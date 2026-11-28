@@ -25139,3 +25139,20 @@ potential, s = 3/2), a discrete set above it (the layers). The layered model's f
 physical identity; D2326 found our potential is not a state of that quantum mechanics — consistent with "below the edge", but the link to 4D layers is
 unshown); the sign of mass-squared in the lattice version; which, if any, observable carries a ratio 1.58-1.93 (log-periodic features in the primordial
 spectrum are the standard signature of a discrete scale ratio — a row to add and check against our held CMB results).
+
+## D2355 (28 Nov 2026) — Junction tests 3 and "which observable": the sign problem dissolves, and the pattern predicts NO visible ripple [CENTRE, reasoning + labelled estimate from held numbers; no search, no locked run]
+**Sign of mass-squared (junction test 3).** K10's tower had negative mass-squared because there the layer coordinate was a PHYSICAL extra dimension and the
+tower states were particles. In the joined picture the layer coordinate is y = the coupling itself (field space), and the lattice's levels are 1/4 + R^2 > 0
+(D2326's moduli-space quantum mechanics: energies, all positive). So there is no tachyon problem — at the price of a change of meaning that must be said
+out loud: **the layers are not a tower of particles; they are the allowed standing patterns of the field on its own lattice.** Whether Danny's package means
+its layers as particles or as patterns decides if this is his model or a neighbour of it (his edited PDFs not yet read).
+**Which observable could carry a layer ratio?** A standing pattern of frequency R on the lattice goes as cos(R ln y). Along our inflation path
+ln y = sqrt(2) * phi (canonical field, D2304), and the field moves d phi/dN = sqrt(r/8) = 0.0074 per e-fold (r = 4.4e-4). So a pattern of frequency R
+turns by R * sqrt(2) * 0.0074 radians per e-fold: 0.10 rad for R = 9.53, 0.14 for R = 13.78 — one full ripple every 62 / 43 e-folds. [estimate, ours]
+The CMB sees about 7 e-folds: about a tenth of one ripple. **So the pattern predicts no visible repeating ripple in the CMB**; at most a slow drift that
+looks like a little extra running. That agrees with the data (no log-periodic feature has been established) and with why our running fits; it is a
+non-prediction, honestly labelled. Where a ratio COULD show: across the whole 50-60 e-folds, i.e. from CMB scales to the smallest scales — about one full
+ripple between the CMB and the end of inflation. That is a small-scale statement (primordial black holes / gravitational-wave background territory): a
+row to add, with amplitude unknown until the pattern's strength is derived.
+**Step back (pattern).** One ripple per whole roll: the layers and the roll are on the same clock — the field crosses about one layer between the sky we
+see and the stop at rho. The outward framework said the same in other words (U24: one source, a few stages). Nothing here is tested; it is consistent.
