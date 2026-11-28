@@ -25669,3 +25669,25 @@ No files found for: flavour-changing currents, Oklo/pulsars, stellar cooling, fe
 **What A13 adds to the pattern (it was there all along).** The basin map is the two-field statement as a computed number: starts near the symmetric line
 go to rho (the inflaton's line), generic starts go to i two times in three — "the neutrino side at i is the natural outcome of the same potential, not
 a separate postulate" (D1606's own words). The 69/31 split is the lens's field-2/field-1 share of starting points.
+
+## D2377 (28 Nov 2026) — Loop tick, ledger row 4: the flux check on the thread's proposed carrier (the i-side shape U3) — FAILS in the fold as built [CENTRE, record first (D933 partial no-go, D508/D772) + a short algebra argument (ours, by hand, not machine-checked); no search, no run]
+**Proposal under test (D2358):** the thread's carrier is the i-side shape modulus U3 — the fold's one free shape — "left unfixed by flux".
+**Record.** D933: on a factorised six-torus no nonzero flux leaves one shape flat for all values of the others; only point-wise flatness at special
+values survives, as a finite search. Our fold is simpler than D933's case: two of its three shapes are frozen at rho by the twist (v4, D1922), so the flux
+superpotential depends on just two fields and is of the form  W = (A + B U3) - S (C + D U3)  with four fixed coefficients.
+**Argument.** For U3 to be a flat direction of a zero-energy vacuum at S = S*, both conditions "no force on S" and "no force on U3" must hold for EVERY
+value of U3. The second reads d ln W / dU3 = 1/(U3 - conj(U3)); the left side is holomorphic in U3 and the right side is not, so on a line of values it can
+hold only if W vanishes identically along the line: A = S* C and B = S* D. The first condition then reduces to C + D U3 = 0 for every U3: C = D = 0, hence
+A = B = 0. **No nonzero flux leaves U3 flat — not even at the special point S = rho.** With the flux switched on (it is: it sets the gravitino mass,
+term 17), U3 acquires a mass of at least the order of that scale — 2.6e5 GeV against the 1e-42 GeV a field that is still rolling today must have.
+If W does not depend on U3 at all, U3 is not flat either: its energy then falls as 1/Im(U3) with the gravitino-scale height (a runaway, not a thread).
+**Verdict.** In the fold as built, U3 cannot be the thread's carrier. D2358's requirement sentence fails its own flux check. With S fixed at rho after
+inflation and every size modulus excluded (D1906b), NO closed-string modulus of this fold can carry the second use. Ledger row 4: requirement -> FAIL
+for all geometric moduli of v4's fold.
+**What is left (stated, not chosen).** The second use needs a field that (i) lives on its own lattice with the same function, (ii) is untouched by the
+bulk flux, (iii) is sequestered from visible matter. Candidates of that KIND: the complexified coupling of a separate (dark) gauge sector, or an
+open-string modulus on the dark stack — both are "the dark side's own torus" in Danny's sense (one torus per use, D2369), and neither is in v4.
+D2358's consequence "the neutrino masses drift" was specific to U3 and falls with it; D2352's "couples to the dark baryon" does not depend on U3 and stands.
+**Step back (pattern).** The one-torus rule cuts here too: I tried to run the second use on a torus that belongs to the first use's geometry (the fold's
+own shape), and the first use's flux pins it. The second use needs its OWN torus. That is consistent with every result today (D2367's rule) and it is the
+honest reading of "the dark thread has no allowed carrier" that the equation document has carried since v4.

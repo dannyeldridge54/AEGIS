@@ -460,7 +460,7 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 | 1 | Why the potential has this function | reduced (D2369): the function is forced by one torus + its two knots + the source power 3/2; the 3/2 is the literature's leading-correction power (cited, D2372); by a lemma (D2373) any scale-free potential with at most two traced derivatives is a function Φ(u) of the one quantity u = y²|∇ ln E|²; still assumed: Φ linear (one exponent p = 1, readable from r) |
 | 2 | The two heights | inputs by construction |
 | 3 | The thread's start (1 in 100) | null — tuned; Danny's reading (D2364, interpretation): not a dial but the observer's position on the line, "you are here" |
-| 4 | The thread's carrier | requirement written (i-side shape modulus) |
+| 4 | The thread's carrier | FAIL for every modulus of the fold: sizes (D1906b), the i-side shape (pinned by flux, D2377); requirement: its own torus on the dark side |
 | 5 | Layers as 4D physics; the law for q | equations match; sky step missing; coupling tension |
 | 6–7 | Weak-coupling Standard-Model geometry, massless hypercharge | in print (arXiv:1708.09452) |
 | 8 | Colour/weak branes migrating from infinity-type to knot-type | in print as one deformation family (arXiv:1905.05174) |
@@ -484,3 +484,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2370a: correction — an unheld dark cycle is NOT covered by our r (the dimension label is about whose coupling rolls); dark cycle during inflation: FAIL with a requirement. If it truly opened, r would be ~5.8e-4, not 4.4e-4.
 - D2374–D2375: one threshold for portal and mixing works with a linear splitting (ε ≈ 1.4e-9, inside the allowed strip at every mass); dark-photon map was already scored on 19 Nov — correction. Untested 23.
 - D2376 file sweep: A13 basin map already computed (69% → i, 31% → ρ); F7 is a recorded MISS + FIT, not untested. Untested 21.
+- D2377: the thread's proposed carrier U₃ fails the flux check (no nonzero flux leaves it flat); the second use needs its own torus.
