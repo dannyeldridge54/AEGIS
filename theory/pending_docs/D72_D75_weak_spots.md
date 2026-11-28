@@ -25460,3 +25460,27 @@ its two worst closure tests removed. This is a change to the package's assumptio
 its own side's matter (dark baryon, neutrinos); the stabiliser of each cycle would read its own knot. Where I assumed one shared thing across both
 sides (one coefficient function; a universal coupling), it failed or was in tension; where the two sides are kept separate and meet only through
 objects charged under both (the quark-doublet pair; the two-ended string of D2366), it works.
+
+## D2368 (28 Nov 2026) — Danny's chain run backwards from the source to the knot — FAIL at the locked tolerance, with the right structure [CENTRE, COMPUTED under PREREG_D2368, one run; continuum answer worked out by hand beforehand (disclosed); the discretisation is mine (second-order differences on the geometric sequence), not the package's finite-volume code]
+Start at the source end with the pure growing profile y^(3/2), step inward along the geometric sequence, require stationarity at the knot i. No other input.
+| ratio q | sites | reflected amplitude R | plateau coefficient (8/3) R |
+| 1.933 (first lattice ratio) | 12 | 3.73 | 9.93 |
+| 1.6 (the package's) | 16 | 3.39 | 9.05 |
+| 1.578 (first even lattice ratio) | 17 | 3.39 | 9.04 |
+| 1.2 | 39 | 3.07 | 8.20 |
+| 1.05 | 143 | 3.006 | 8.016 |
+| 1.01 | 696 | 3.0003 | 8.0007 |
+| exact lattice value | — | 2.7369 = 4 zeta(2)/(2 zeta(3)) | 7.2983 |
+**Verdict by the lock:** FAIL — at q = 1.6 the chain gives 9.05, 24% above 7.2983 (tolerance 15%). The FAIL stands.
+**What the run does show (solid).** (1) Run backwards, the chain needs NOTHING from further out: one starting profile at the source and one condition at
+the knot fix everything in between — the outward-infinity problem is gone in this form, as Danny said. (2) It produces the right STRUCTURE: a growing
+part plus a reflected part, hence a plateau of the form 1 - c/y^2. (3) In the fine-chain limit the coefficient is exactly 8, i.e. R = 3: the backbone alone
+with the knot condition lands 9.6% from the true 7.2983. (4) A coarse chain (few layers) is FARTHER from the truth, not closer: 9.05 at q = 1.6, 9.93 at
+q = 1.933. So the layer ratio is not what fixes the number; on this backbone equation the ratio is still a ruler (as K9 found), and the missing 9.6% is the
+part of the function that depends on the second direction x — the tower of terms the backbone leaves out (the same tower that makes the exact knot at i).
+**Reading.** "Run it backwards from the starting point and the starting sequence" works as a way of posing the problem (two end conditions, nothing
+beyond), and gets the plateau's form and its size to about 10% with zero free numbers. It does not get the 7.2983 that our predictions rest on; that
+needs the full two-direction function. A discrete ratio would only matter if the layers were physical objects rather than a grid — which is the package's
+open blocker ("no microscopic law for q"), unchanged.
+**Step back (pattern).** Source end: one profile. Knot end: one condition. Everything between follows. That is the bridge frame's two end conditions,
+now demonstrated on the simplest piece. The 9.6% is a measured size for "what the second direction adds".

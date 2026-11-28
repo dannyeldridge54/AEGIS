@@ -124,6 +124,8 @@ One tile of the lattice has three special points; everything in the table above 
 
 **As a history (D2366).** source at infinity → S rolls forward, stops at ρ → heat, matter → φ runs the same function in reverse → now. One path, two ends; the only hand-set numbers sit at the ends (the heights at the start, the position at the end). The outward tail never has to be caught: it sums to about 1% and the rest is a bounded remainder.
 
+**Run backwards on the simplest piece (D2368, locked).** Starting profile at the source, one condition at the knot i, nothing else: the chain gives the plateau's form with coefficient 8.0 in the fine limit (exact: 7.2983, so 9.6% from the backbone alone) and 9.05 at the package's ratio 1.6 — FAIL at the 15% tolerance; the ratio acts as a ruler here, and the missing part is the function's dependence on its second direction.
+
 **In one line.**
 
     V  =  V_top · F(S)   +   V_Λ · F(φ)   +   V_hold(T ; coefficients on the same lattice)
