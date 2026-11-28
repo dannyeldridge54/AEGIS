@@ -23878,3 +23878,35 @@ NOT protected by that symmetry (Kahler potential of matter, thresholds) has no c
 bridge-breaker until shown otherwise. Candidate handle: F-theory at rho (row 92), where tau = rho is geometric (a Z3 elliptic fibre) rather than a coupling.
 **Next (replaces "keep widening").** Finish sweep S3-S5 (so the sort is complete) -> full sort table -> CONV locked test -> BASIN map -> bridge-breakers in
 order 62, 64, 72, 68/92, 76.
+
+## D2298 (28 Nov 2026) — Reverse the build: start from the exactly known quantum scalar and stack outward (bottom-up pier of the bridge) [CENTRE, research, CANDIDATE]
+**Asked by Danny (10:39):** we cannot catch the tower by folding layers in from the top; we know exactly what a scalar field does when quantised; reverse what we
+have. New-part rule: research first (2 searches, 1 fetch).
+**What the literature calls this.** Building an extra direction out of a chain of ordinary 4D fields is "dimensional deconstruction"; with a fixed ratio between
+neighbours it is "clockwork". Danny's layered-scalar benchmark (N = 8 sites, geometric ratio q = 1.6) is exactly this class.
+- [peer-reviewed, Craig-Garcia Garcia-Sutherland, JHEP 2017 = arXiv:1704.07831, fetched] Chain L = -1/2 sum (d phi_j)^2 - 1/2 sum m_j^2 (phi_j - q_j phi_{j+1})^2.
+  EXACT results: exactly one massless mode; its profile is c_j = c_0 * prod(1/q_k), i.e. c_j ~ q^(-j) for equal q — exponentially localised on site 0.
+  Limits they prove: clockwork is strictly ABELIAN (scalars, U(1)s) — not Yang-Mills, not gravity; geometry alone does not produce it (needs bulk + brane
+  masses); a deconstructed FLAT dimension gives only 1/sqrt(N); a deconstructed WARPED one gives exponential but site-independent suppression.
+- [literature, cited there; not fetched — arXiv:1610.07962 Giudice-McCullough] conjectured continuum limit: 5D linear-dilaton geometry, holographically related
+  to little string theory. Contested by the paper above. Tag: conjecture.
+- [peer-reviewed, 2501.08230, D2297] Kaluza-Klein-type towers sum convergently; string-type do not.
+**Why this answers "we can never catch it".** In the bottom-up chain the step rule is exact and each layer is down by q^(-1) in amplitude, q^(-2) in weight.
+[computed] for q = 1.6: suppression across 8 sites q^8 = 42.9; the whole infinite tower of weights sums to 1/(1 - q^-2) = 1.641; everything beyond 8 sites adds
+only 8.9e-4. So the tail is a known, tiny, bounded number — X is caught by a geometric series, not by reaching its end. (q = 1.6 is the package's ILLUSTRATIVE
+value, not a fit.)
+**The two-pier bridge (candidate frame; replaces "fold everything in from the top").**
+- Bottom pier (exact, known): one quantised scalar + the chain rule (m, q, N). Abelian only — so it can carry scalars and the dark photon (row 89), NOT the
+  strong/weak forces or gravity. That limit is a theorem-level statement in 1704.07831 and must be respected.
+- Top pier (the fold): supplies what the chain cannot — non-abelian forces, families, gravity.
+- Meeting point: the edge numbers of D2297. The chain's (m, q) must be READ OFF the fold, or the two piers are two theories.
+**Candidate for where q comes from (ANALOGY until tested).** The fold already has a geometric tower: instanton orders weighted e^(-2 pi n Im tau). Ratio per step
+[computed]: e^(2 pi sqrt3/2) = 231 at rho, e^(2 pi) = 535 at i. If the layer ratio is that, q is not free and the tower shrinks ~100x faster than the benchmark;
+the log-periodic spacing would be ln q = 5.44 (rho) or 6.28 (i) in ln k. A flat-torus Kaluza-Klein tower is arithmetic (n/R), not geometric, so it CANNOT be
+the layer tower — that rules out the naive reading of row 17.
+**Tests made clear.** BU1 [locked]: recompute the 8-site benchmark spectrum and zero-mode profile from the chain Lagrangian and compare with the package's
+benchmark_modes.csv and with c_j = q^(-j) (checks the package against the exact result). BU2 [locked]: with q fixed to 231 or 535, is the package's own KiDS
+log-periodic template better or worse than q free? (exploratory data, summary statistic only — cannot be evidence; can only kill.) BU3: does v4's fold contain a
+warped/linear-dilaton throat or only flat tori (decides whether any geometric tower other than instantons exists).
+**Honest limits.** No derivation links q to the fold. The package's physical fit is still not_run. Clockwork cannot carry gravity, so "reverse everything" works
+for the scalar/dark-photon sector only; the rest still needs the top pier. Row 17/59 status: open -> CANDIDATE with three tests.
