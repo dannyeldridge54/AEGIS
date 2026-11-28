@@ -23999,3 +23999,24 @@ site-to-site clockwork couplings before q means anything. It also answers the pa
 Not a criticism of the package's honesty — it labels the benchmark illustrative — but a design fact for the next version.
 **Candidate fix to test next (BU1c, to be locked):** same chain with a warp factor (linear-dilaton or AdS-type weights) — does a geometric tower survive
 refinement, and with what ratio? If the ratio that survives can be set by the fold (231 or 535 from the instanton step, D2298), the two piers meet.
+
+## D2302 (28 Nov 2026) — K10: a single scalar gets a geometric tower only from a scale-invariant well beyond critical strength — and then the tower is of negative mass-squared [CENTRE, COMPUTED under PREREG_D2302, one run]
+Three backgrounds, Schrodinger form on z in [1, 1e6], refined 2000 -> 4000 points (all ratios stable to < 0.01%).
+| Case | Consecutive-state ratios (states 3..7) | Geometric? |
+|---|---|---|
+| A flat (and linear dilaton = flat + constant gap) | 1.78, 1.56, 1.44, 1.36 -> tending to 1 | NO |
+| B AdS5 massless scalar (V = 15/4 z^2) | 1.62, 1.47, 1.38, 1.32 -> tending to 1 | NO |
+| C well V = -(nu^2 + 1/4)/z^2, nu = 3 (bulk mass below the Breitenlohner-Freedman bound) | 0.12306, 0.12314, 0.12314, 0.12315; exact value exp(-2 pi/3) = 0.123145 | YES — 13 states, all NEGATIVE lambda |
+Verdict by the locked rule: GEOMETRIC ONLY WITH NEGATIVE MASS-SQUARED. (The lock's quoted target 0.12312 was a rounding slip for 0.123145; the 5% rule is
+unaffected; noted here rather than edited.)
+**Reading.** Ordinary warping (AdS, linear dilaton) does NOT make layers geometric: those towers space out evenly at high level, like a flat interval. A true
+fixed-ratio tower is the Efimov effect: it needs an inverse-square attraction above the critical strength, the ratio is exp(pi/nu) in mass (exp(2 pi/nu) in
+mass-squared), and the levels are bound states. Taken alone they are tachyons, i.e. an instability, which is why the BF bound exists.
+**Candidate that keeps Danny's layers physical (CANDIDATE, untested):** the same well sitting on a constant positive gap M0^2 (the linear-dilaton piece, which
+case A shows is just a shift). Then m_n^2 = M0^2 - E0 * r^n with r = exp(-2 pi/nu): every mass real if M0^2 > E0, the levels pile up geometrically just below
+the gap, and the model has two parameters with meaning (nu sets the ratio, M0 the edge) instead of a grid ratio q. This is discrete scale invariance with a
+mechanism — the item the package's G7 lists as "assumed, no microscopic law". Stability and matter coupling are NOT shown.
+**Link to the fold (numerology, zero credit until locked):** the fold's instanton step exp(2 pi Im tau) equals the Efimov mass ratio exp(pi/nu) when
+nu = 1/(2 Im tau): 1/sqrt3 = 0.577 at rho, 0.5 at i. Recorded only so the test is defined: does any v4 field have a bulk mass giving nu near those values?
+**Rows.** 17: naive reading closed (D2301); candidate replaced by "gap + supercritical well". 59: the package's DSI gap G7 now has a concrete mechanism to
+test. Engine: K9, K10 to be wired into bridge.py next run.
