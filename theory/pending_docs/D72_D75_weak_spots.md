@@ -25094,3 +25094,26 @@ tracker as a data-driven alternative without a home, and test what the pattern u
 oscillating component) — against the likelihoods we hold. Requirement written; test to be locked next.
 **Status.** D2348 gap (which component) -> requirement fixed. Term 18: thawing thread = field 2 by the pattern (carrier still open: every Kahler
 carrier excluded, D1906b); tracker = alternative shape, source MISS.
+
+## D2353 (28 Nov 2026) — Fitting today's two pieces together: Danny's layered scalar (the one he handed over) and the lens [CENTRE, junction note from our own locked checks K5/K9/K10, D2312, D2326, D2350a; no search, no computation; the handed package's EDITED PDFs were not found on Desktop/Downloads and were not re-read — statements about the package are from the code as checked this morning]
+**What each piece is, from the record.**
+- Layered scalar (handed over): one scalar on layers spaced by a fixed ratio q, running outward without end. Locked checks: as coded it is a flat interval on
+  a geometric grid — q is a ruler (K5, K9); a single scalar gets a REAL geometric tower only in a scale-invariant (inverse-square) well beyond a critical
+  strength (K10); a self-repeating geometry is the second way to get one (D2312).
+- Lens: the modular lattice with its two knots (rho, i) and the point at infinity; field 1 ends at rho, field 2 at i (D2350a).
+**The junction (a statement of fit, to be tested — not a result).** The lattice is exactly the missing ingredient of the layered model: a geometry that
+repeats itself all the way out to infinity, so the layer ratio stops being a ruler. A quantised scalar on that lattice is exactly solvable in the direction of
+infinity: its modes go as y^(1/2 +- i nu), i.e. they repeat every time y grows by the factor q = exp(2 pi / nu) — geometric layers. And the two
+thresholds we met separately are the same number: K10's "critical strength" of the inverse-square well and the edge of the lattice's spectrum (1/4) that D2326
+found our potential sits BELOW. So:
+| layered-scalar piece | lattice piece |
+| the layers running out forever | the modes toward the point at infinity (above the threshold) |
+| the ratio q | exp(2 pi / nu), nu = an allowed frequency of the lattice |
+| the single smooth lowest profile | E(S, 3/2): our potential's function, below the threshold — the classical field, not a layer |
+| where the layers end / reflect | the two knots rho and i (field 1 and field 2) |
+**What this would buy if it holds:** the outward build (layers) and the inward build (bridge) become one object read in two directions — which is what
+Danny said at 15:18. The allowed nu are fixed by the lattice (no dial), so q becomes a prediction instead of an input.
+**Tests, in order (each a lock):** (1) rerun K10's well with the strength set by the lattice's 1/4 threshold: does the tower appear exactly there?
+(2) compute the first allowed nu of the lattice numerically (even and odd under x -> -x) and the q they give; the package's q = 1.6 was labelled
+illustrative, so agreement or not is NOT evidence either way — the lock must say so; (3) K10 found the tower states have negative mass-squared: check the
+sign in the lattice version before anything is claimed. Until (1)-(3) are run this is a fit of shapes, labelled as such.
