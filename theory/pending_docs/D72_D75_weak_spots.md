@@ -25204,3 +25204,26 @@ carrier is excluded, D1906b) and the two heights (inputs) — not its shape.
 **The pattern, now stated once with nothing of mine added:** one source at infinity; one function on the lattice; used twice in opposite directions
 (Danny: "scaled the other way"); the first use stops at rho, the second ends at i; each use has its own cycle, ladder top, leptons and dark-matter
 component (D2351, D2352, D2356); the layered scalar's layers are that same function's family above the lattice's edge (D2354).
+
+## D2357 (28 Nov 2026) — The last mirror (tilt) and the heights: what the pattern fixes and what stays free [CENTRE, own notes first (D1626, D1637, D1638, D1641, D1644, D1658, D1788 revised, D2351); one labelled estimate; no search, no locked run]
+**Tilt — the mirror is present by construction, and invisible.** The Reverse Thread was fitted with the exact SERAPIS curve (D1638), which already carries
+the tilt factor [1 + C (E - E(rho))] with the same C as inflation. On the thread's stretch (close to its floor, coupling of order one) E - E(rho) is of
+order 1-3, so the factor differs from 1 by about C x 3 = 2e-6 [estimate, ours]. No extra dial, no measurable effect, nothing to test. Mirror table: 12 of 12.
+(D1626's "the tilt beta is not identifiable" was about the plateau's exponent, a different thing.)
+**One precision the record forces on the pattern (re-read, not new):** "the thread ends at i" is CONDITIONAL. D1644: on the fitted thread the field reaches
+rho first (at a = 1.9), rolls just past it and comes to rest at the image of i. D1658: with the full-likelihood fits it ends at i for the DES-Y5 and Union3
+supernova sets and at rho for Pantheon+. So the second use of the function goes THROUGH field 1's stopping point and on to i when the data are the ones
+that prefer the thread at all. The two-field statement of D2350a holds with that condition attached; I had been quoting it without the condition.
+**Heights — what is fixed, what is free (nothing new claimed).**
+| quantity | status |
+| plateau height V_inf | INPUT (sets the size of the primordial ripples) |
+| Lambda's size V_Lambda | INPUT; in the record it is tied to the dark cycle size through one instanton (needs 38.6, D1788 revised) |
+| thread's starting height | 1 fitted number (the "1 extra parameter" of the PC runs); tuned to about 1 in 100 (D1628, D1638) — the "it is ending now" coincidence |
+| the two cycle sizes | 2 inputs in v4 -> 1 shared ratio if D2351 is adopted (not adopted) |
+| end-point curvatures | FIXED by the function: at rho 1/4 of the height in both directions (D1641); at i 0.0857 and 1.671 of the height (D2304 x 2) |
+So each use of the function costs one height and one start; everything else about its shape is fixed. The pattern removes no height. The honest count
+for the two uses together is four numbers (two heights, the e-fold count's reheating input, the thread's start), of which the last is finely tuned.
+**Step back.** The pattern is now complete in the sense Danny meant: nothing in the model sits outside "one function, two uses, two knots, one source".
+What is NOT explained by the pattern, said once: (1) why this function (term 7); (2) the two heights; (3) why the thread starts where it does (1 in 100);
+(4) a carrier for the second use (every Kahler carrier excluded); (5) that the layers of the handed model are this function's family in 4D physics, not
+only in equations. These five are the whole remaining list on the structure side; the geometry question (D2349) sits under (4) and the stabiliser rows.
