@@ -457,7 +457,7 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 ## Gap ledger (28 Nov, 16:10 — D2360)
 | # | Gap | Class today |
 |---|---|---|
-| 1 | Why the potential has this function | reduced (D2369): the function is forced by one torus + its two knots + the source power 3/2; still assumed: the 3/2 and the gradient form |
+| 1 | Why the potential has this function | reduced (D2369): the function is forced by one torus + its two knots + the source power 3/2; the 3/2 is the literature's leading-correction power (cited, D2372); still assumed: the gradient form only |
 | 2 | The two heights | inputs by construction |
 | 3 | The thread's start (1 in 100) | null — tuned; Danny's reading (D2364, interpretation): not a dial but the observer's position on the line, "you are here" |
 | 4 | The thread's carrier | requirement written (i-side shape modulus) |
@@ -479,3 +479,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2368–D2369: chain run backwards — one direction only misses (8.0 / 9.05 vs 7.2983); ONE WHOLE TORUS gives 7.298308147311 with no input (PASS, 4e-13); two knots alone 0.13%. Rule: attach each use to one torus.
 - D2370 (ledger 9b): barriers vs inflation energy FAIL — visible 0.69 (marginal), dark 6e-7: the dark cycle is not held during inflation; pattern-consistent reading (untested): it is open during the first use, as our ten-dimensional r already assumes.
 - D2371: threshold weights E_ρ, E_i from the one-torus backward construction (PASS, 1e-12); new written condition on term 11: the additive constant b (α_s = 0.1175 + 0.0032 b).
+- D2372: backward construction general in the source power (3/2, 2, 5/2 all PASS); the power 3/2 is taken from the literature; the one remaining assumed step is the gradient-squared form.

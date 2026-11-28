@@ -25551,3 +25551,23 @@ b-independent statement is the DIFFERENCE between the two fields' weights, 0.021
 **Step back (pattern).** Source profile + one torus + two knots has now produced three numbers we use (7.2983, 1.0335, 1.0547) exactly. What the
 construction cannot produce — an overall constant, an overall height — is exactly the list of things that are inputs in the model (the heights, and
 now b). The pattern is consistent about what it fixes (shapes, ratios, differences) and what it leaves (absolute levels).
+
+## D2372 (28 Nov 2026) — pp: the source power — the backward construction at other powers, and what our record already says about why 3/2 [CENTRE, COMPUTED under PREREG_D2372, one run (agreement expected, disclosed); record lines 7139, 7314, D945 area re-read; no search]
+**Run.** One torus, starting profile y^s, the torus's own symmetry, no input:
+| source power s | reflected amplitude | closed form | approach to the plateau | coefficient |
+| 3/2 | 2.73686555524 | 2.73686555524 | 1 - c / y^2 | 7.2983 |
+| 2 | 1.74456808213 | 1.74456808213 | 1 - c / y^3 | 5.2337 |
+| 5/2 | 1.39170509980 | 1.39170509979 | 1 - c / y^4 | 4.4535 |
+PASS (all to 1e-11 or better). So the method is general: ONE number — the power of the starting profile at the source — fixes the whole function, the
+law by which the plateau is approached, and its coefficient. Everything downstream (r, the tilt relation) follows from that one power.
+**What the record already says about the power (not new).** Line 7139 / 7314 [literature cited there: Green-Gutperle line; arXiv:2310.07213]: the
+functions of this family that actually occur are the coefficients of the leading gravitational correction — power 3/2 for the coupling (the
+ten-dimensional theory), and the constant-source member -log(y |eta|^4) for a torus's shape. D945 [derived there]: for a field propagating in D
+dimensions the lattice sum carries power s = (D - 2)/2 — so 3/2 is the five-dimensional weight and 2 the six-dimensional one (the older SERAPIS-E).
+So the two members we use are exactly the two that the literature attaches to "the coupling" (3/2: the potential, D2369) and "a torus shape"
+(the constant-source one: the force thresholds, D2371). The power is not a free choice in the record; it is taken from the literature.
+**Ledger item 1, updated.** "Why this function" = (the source power 3/2: LITERATURE, cited, not re-derived by us) + (one torus and its knots:
+DEMONSTRATED, D2369) + (the potential is the gradient-squared of the function's logarithm: ASSUMED — the one remaining founding step, unchanged).
+**For the record of what other powers would predict:** power 2 approaches its plateau faster (1/y^3), which is why the older s = 2 variant gave a
+different n_s and r (lines 3074, 5438 area); a measured r therefore reads the source power as well as the dimension label — one more way the
+single number r decides between versions.
