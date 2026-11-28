@@ -379,3 +379,28 @@ COND-with-a-named-test, or MISS-with-a-stated-requirement.
 **Why ten and not thirteen.** Thirteen subject boxes (as in the layered-scalar audit) treat every topic as equal. Here the holding-the-volume problem and the
 assumed step are one keystone, and four other subjects (forces, flavour homes, the fold, the dark sector's stacks) cannot be finished before it. Grouping by
 dependency keeps the quick loops away from questions they cannot settle.
+
+---
+
+## GOALPOSTS (fixed 28 Nov 2026, 11:46 — do not move without Danny saying so)
+
+**Done means all four:**
+1. **No row FAILS.** The six failing rows (alpha_s without the fitted threshold; tadpole; exotics; holding the volume during inflation; control at coupling 1.155; the dark-sector force carrier) are each either fixed, or closed as "open requirement" in one written sentence Danny accepts.
+2. **No row is UNTESTED that we can compute.** The 43 untested rows are run, in batches, each batch under one lock.
+3. **One fit card** (UFE_BEST_FIT) regenerated once after 1 and 2.
+4. **Forward predictions locked** for anything the fit card adds.
+Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are not part of "done".
+
+**Working rules (efficiency):**
+- No self-rescheduling loops. Work is done in batches; one batch = one request, one lock, one run, one report.
+- Before any batch: read our own notes and scripts for that batch first; cite existing locks instead of recomputing.
+- One report per batch, results first, no intermediate messages.
+- If a batch would need more than one lock or a download, stop and say so before spending on it.
+- The list of rows is this file; no new tables.
+
+**Batches, in order:**
+- Batch A — the cheap untested computations, one lock, one run (running of the running; e-fold shift from the axion offset; kination; end of inflation at rho; scalar through BBN; dark-matter mass with the split spectrum; and the rest of the 43 that need no new data).
+- Batch B — the threshold number: derive or bound it.
+- Batch C — the keystone: the potential's origin together with holding the volume.
+- Batch D — tadpole, exotics, control, dark-sector carrier: one yes/no each.
+- Then regenerate the fit card once.
