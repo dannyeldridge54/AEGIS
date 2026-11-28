@@ -24648,3 +24648,21 @@ weak brane = i/Z2)". Term 16 (quark spurion): candidate home = displacement of t
 **Requirement sentence for the flavour layer in Branch B.** "Compute the Yukawa matrices at an E6 point with Z3 monodromy and check whether the
 equal-norm (Koide) condition arises; compute the doublet-only neutrino operator on the type III brane and check for TM1." Both are known types of
 computation in the F-theory literature (monodromy / T-brane Yukawas); neither is done here.
+
+## D2330 (28 Nov 2026) — Flavour in the host, Y1: what is KNOWN about Yukawas at exceptional points — the rung structure has literature support, Koide does not [CENTRE, research; 1 search + 1 fetch]
+[peer-reviewed: Marchesano-Regalado-Zoccarato, "Yukawa hierarchies at the point of E8 in F-theory", JHEP 04 (2015) 179, arXiv:1503.02683; fetched, first part]
+- At tree level "only one family of quarks and leptons is massive"; the other two get mass from non-perturbative effects of strength epsilon, giving the
+  pattern (1, epsilon, epsilon^2); fitting the two heaviest families needs epsilon ~ 1e-4 and large tan beta; different brane profiles give different
+  patterns and "only one choice generates the desired hierarchy for both types of Yukawas".
+- Quark mixing angles are set by the SEPARATION between the up-type and down-type Yukawa points.
+- No special relation among lepton masses is stated; neutrino hierarchies "could be due to a different mechanism".
+**Against our equation.**
+- Term 14 (leptons): v4's "three whole rungs, tau 0, mu 1, e 2" is the same (1, eps, eps^2) ladder this literature derives. That part of term 14 now has
+  a known mechanism in the candidate host. Koide's exact 2/3 and the phase 2/9 are NOT obtained there: they stay an assumed principle plus an input.
+  Honest tension to carry: the literature needs large tan beta for the two heavy families, while v4's Higgs-mass branch uses tan beta ~ 1-4.
+- Term 16 (quarks): "mixing from the separation of the Yukawa points" is the published version of D2329's reading (the spurion |u| as a displacement).
+  The quark number therefore has a candidate geometric meaning; its value 0.0266 is still fitted.
+- Term 15 (neutrinos): a different mechanism is expected, consistent with D2329 (doublet-only operator on the weak brane).
+**Status.** Term 14: "assumed principle + 2 inputs" stays, with the rung ladder now literature-backed. Term 16: FITTED, candidate home upgraded to
+"literature-backed in kind". No term becomes derived. Flavour layer in Branch B: two ticks done -> requirement sentence stands as written in D2329
+(compute the E6-point Yukawas with Z3 and test the equal-norm condition; compute the doublet operator on the type III brane and test TM1).
