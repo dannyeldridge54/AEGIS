@@ -23581,3 +23581,31 @@ what vacua exist and how the early universe could have chosen, not a transport m
 (Montgomery's theorem, here checked numerically). Postulations 1 and B of D2285/D2286 hold in this model: hexagonal interfaces are minima, square ones are
 saddles with one soft direction, and the fold is exact unless something breaks the mirror. This is the first concrete "pattern overlay" on a non-UFE system.
 **Verdict.** PASS. The E/theta toolkit is validated as a lattice-energy calculator for the materials engine.
+
+## D2289 (28 Nov 2026) — Master gap table: every open UFE gap with a candidate solution, and the one candidate that could tie them together [CENTRE, plan]
+**Goal (Danny, 28 Nov).** Do not stop until every UFE gap has a possible solution; aim for one that ties the whole thing together.
+"Possible solution" = a named, testable candidate with its test. None of these is a closure.
+**The tying candidate (H-ONE).** One heterotic-type orbifold fold with a Z3 and a Z2 factor (Z3 x Z6 class, D2275-D2284), in which: the three Kahler
+moduli T_j are the UFE's tau's; the vacuum potential is the Zhinu form |grad ln Lambda_species|^2 (D2270, D2281); flavour comes from modular weights at
+T1 = rho and T2/3 = i-image (D2268a); CP is a symmetry broken only by moduli (D2278); gauge thresholds from the N = 2 sectors fix alpha_s (D2284);
+the tower of Kaluza-Klein/layer states of the same fold is the scalar tower of Danny's layered-scalar model (import note, 28 Nov).
+| # | Gap | Candidate solution | Test | Status |
+|---|---|---|---|---|
+| 1 | No single action | The 4D N = 1 supergravity action of H-ONE: K = -sum ln(2 Im T_j) + matter, W and gauge kinetic functions fixed by the fold | Does Zhinu V0 follow from a K, W of this form? (derive F-term potential, compare) | OPEN — next |
+| 2 | Compactification gap | H-ONE itself | Orbifolder spectrum with 3 generations, no Wilson lines (5 models, D2283) -> exotics decouple? | IN PROGRESS |
+| 3 | alpha_s -4.2 sigma | N = 2 thresholds, Btilde in [-4.34, -2.73] (D2284) | Scorer on the 5 models | IN PROGRESS |
+| 4 | wino vs alpha_s lever | Dissolves if 3 holds (D2284 conflict check PASS) | Same as 3 | CONDITIONAL |
+| 5 | CP phase source (P1 vs gCP) | gCP + a modulus off the mirror (tau_q) feeding leptons (D2278) | One tau_q reproducing CKM phase and delta_CP 262-286 deg | OPEN |
+| 6 | rho vs i | Not a fork: Zhinu holds both (D2269); leptons at rho, neutrinos at i-image | Basin map (loop direction D) | PARTLY CLOSED |
+| 7 | 32 vs 8 (dilaton mass ratio) | Fixed by the dilaton's K and W in H-ONE (S-sector, not Zhinu) | Compute m_S/m_U in the gaugino-condensate S sector | OPEN |
+| 8 | Quark sector dial | Modular weights near a fixed point: coefficient = power of |u| (2212.13336) | Fit CKM + masses with tau_q, one |u| | OPEN |
+| 9 | Higgs mu / electroweak scale | mu forbidden by modular symmetry, generated ~ |u|^n m3/2 (2412.07642) | Assign Higgs weights in a model from 2 | OPEN |
+| 10 | Unchecked math (perturbations, LaSalle, resonance, ADM, quantum probe) | Standard methods exist; no new idea needed | Lock and compute each | OPEN (work, not mystery) |
+| 11 | dS tension / TCC | Zhinu vacua are at V = 0 (D2271); late dark energy from the thawing axion; matter uplift (2304.14437) | V >= 0 everywhere? TCC bound on r with our r = 4.8e-4 | OPEN |
+| 12 | Hubble tension | Axio-dilaton kination at late time (1904.08912) | Timing vs our kination epoch | WEAK |
+| 13 | Initial singularity | BKL billiard = the cusp honeycomb (D2265); CPT-mirror fold (D2286) | Qualitative only | QUALITATIVE |
+| 14 | EFT positivity (new, from the layered-scalar audit) | Check signs of the leading higher-derivative coefficients of H-ONE | Dispersive bounds with graviton-pole care | OPEN |
+| 15 | Decoherence map complete positivity (new) | Only if a reduced map is ever claimed; none is | n/a until claimed | DORMANT |
+| 16 | Scalar trajectory through BBN (new, sharpened) | Moduli at 1e12-1e13 GeV decay long before BBN (D2280); thawing axion negligible then | Quantify energy fraction at T = 1 MeV | LIKELY FINE |
+| 17 | Layered-scalar model link | Its tower = KK/layer states of H-ONE's fold; ratio q from the fold's geometry | Does any Z3 x Z6 radius ratio give a geometric tower? | HYPOTHESIS |
+**Order of attack.** 1 (action from K, W) -> 3/2 (scorer) -> 5 -> 7 -> 11 -> 10 -> 8/9 -> 14 -> 16 -> 17 -> 12.
