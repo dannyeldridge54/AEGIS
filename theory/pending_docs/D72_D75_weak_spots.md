@@ -25655,3 +25655,17 @@ and can only shrink the upper strip; supernova and stellar bounds act below ~0.1
 allowed strip at every mass.
 **Mistake type:** checklist line 2 again — I searched the web and a new repository for tables before grepping our own results for "darkcast". The
 file-level search (`git ls-files | grep`) is now the first step, not only the D-note grep.
+
+## D2376 (28 Nov 2026) — pp: file sweep of the "untested" rows against the repo's own result and lock files — two more rows were already settled [CENTRE, register; `git ls-files | grep` over 28 keywords, then the matching notes read; no search, no run]
+After D2375 (a row marked untested that had been scored nine days earlier), every remaining "untested" row was checked against the file list.
+| row | checklist said | what the files hold | corrected status |
+| A13 basin map | "partly (D1674); full map UNTESTED" | D1605/D1606 (PREREG_YFORK, YFORK2; results/YFORK/basins.json): 2,000 area-uniform starts -> 68.95% end at i, 31.05% at rho, none elsewhere; on the line y = 3 the boundary is at x = 0.356; the rho basin is a strip around x = 1/2, the line the inflaton falls along. Published in the flavour paper v2. | COMPUTED (19 Nov) |
+| F7 CKM phase / Jarlskog | "FIT / UNTESTED under lock" | D1827 (PREREG_D1827_CKM): the forward test of the geometric charges FAILED (V_cb x3.9, V_ub x6.8 off for the primary assignment). The CKM matrix is reproduced only by the fitted spurion (term 16). | MISS for the geometric charges; FIT for the spurion — not "untested" |
+| K5 dark-photon map | untested | D1664/D1685 | LIMIT-OK (D2375) |
+| C3, C4 (K-theory, anomalies) | "untested for v4 (done for the PS model)" | D2117, D2122 are for the Pati-Salam model only | unchanged: untested for v4 |
+| I4, I13, I17, I18, J6 | table text says untested | scored in Batch A (D2315) — only the table text was stale | already counted as done |
+No files found for: flavour-changing currents, Oklo/pulsars, stellar cooling, festina-lente/weak-gravity checks, vacuum stability. Those stay untested.
+**Count.** Untested 23 -> 21 (A13 computed; F7 reclassified as a recorded MISS + FIT). 
+**What A13 adds to the pattern (it was there all along).** The basin map is the two-field statement as a computed number: starts near the symmetric line
+go to rho (the inflaton's line), generic starts go to i two times in three — "the neutrino side at i is the natural outcome of the same potential, not
+a separate postulate" (D1606's own words). The 69/31 split is the lens's field-2/field-1 share of starting points.

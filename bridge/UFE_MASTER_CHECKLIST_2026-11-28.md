@@ -28,7 +28,7 @@
 | A10 | Theta-lattice / Epstein energies, ring removal N = 2, 3, 4 | *file* D2287-88 | HAVE |
 | A11 | u-circle lobes (3 at rho, 2 at i) | *file* D2263 | HAVE |
 | A12 | Functional equation s ↔ 1-s pairing (helix rungs) | *file* D1559 | HAVE |
-| A13 | Basin map: where paths fork, boundary structure, fractions (69% → i) | computed map | partly (D1674); full map UNTESTED |
+| A13 | Basin map: where paths fork, boundary structure, fractions (69% → i) | computed map | COMPUTED (D1605/D1606, 19 Nov): 68.95% of 2,000 starts end at i, 31.05% at ρ; boundary x = 0.356 on y = 3 (D2376) |
 | A14 | Other s values / other automorphic functions as alternatives | survey | partly (lens ladder D1554) |
 
 ## B. The one assumed step and the action
@@ -122,7 +122,7 @@
 | F4 | Koide for pole vs running masses | — | NONE |
 | F5 | Six quark masses | PDG / FLAG | FIT (one spurion |u| ≈ 0.0266) |
 | F6 | CKM three angles | PDG | FIT |
-| F7 | CKM phase / Jarlskog J = 3.1e-5 | *file* | FIT / UNTESTED under lock |
+| F7 | CKM phase / Jarlskog J = 3.1e-5 | *file* | geometric charges: MISS under lock (D1827); spurion: FIT (D2376) |
 | F8 | First-row CKM unitarity | ~2-3σ deficit | SM |
 | F9 | Geometric home of the quark spurion | found | NONE |
 | F10 | Strong CP θ̄ < 1e-10; neutron EDM | < 1.8e-26 e·cm *mem* | COND (θ̄ = 0 from weights) |
@@ -483,3 +483,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2373: lemma — V = Φ(u); the founding assumption is reduced to one exponent (p = 1). The pattern fixes shapes and leaves five absolute levels: V_top, V_Λ, the threshold constant b, p, the thread's position.
 - D2370a: correction — an unheld dark cycle is NOT covered by our r (the dimension label is about whose coupling rolls); dark cycle during inflation: FAIL with a requirement. If it truly opened, r would be ~5.8e-4, not 4.4e-4.
 - D2374–D2375: one threshold for portal and mixing works with a linear splitting (ε ≈ 1.4e-9, inside the allowed strip at every mass); dark-photon map was already scored on 19 Nov — correction. Untested 23.
+- D2376 file sweep: A13 basin map already computed (69% → i, 31% → ρ); F7 is a recorded MISS + FIT, not untested. Untested 21.
