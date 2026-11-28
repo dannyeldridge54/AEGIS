@@ -53,7 +53,7 @@
 | C2 | RR tadpoles (D3, D7), NSNS tadpoles | cancel | MISS → COND (cost 46 vs budget 4-6; B2 route) |
 | C3 | K-theory constraints; Freed-Witten anomalies | satisfied | UNTESTED for v4 (done for the Z2×Z6′ PS model) |
 | C4 | Anomalies: cubic, mixed, gravitational, Witten; Green-Schwarz | cancel | UNTESTED for v4 |
-| C5 | Massless hypercharge U(1)_Y | yes | UNTESTED (P5) |
+| C5 | Massless hypercharge U(1)_Y | yes | COND — exists in a published weak-coupling Standard-Model geometry (arXiv:1708.09452, D2349); not shown for ours |
 | C6 | Hypercharge normalisation k_Y (5/3?) and the fractional step | fixed | UNTESTED |
 | C7 | Three families: mechanism and why three | derived | INPUT-like (flux 9 / M = 4) |
 | C8 | Vector-like exotics removed; fractional-charge relics absent | none light | MISS (B3 scan: 0 hits) |
@@ -449,3 +449,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - **Waiting on Danny:** the dark-energy tracker run on the PC (set up, not launched).
 - D2346–D2347: E18 PASS; K8, F13, E6 LIMIT-OK (estimates). Untested 26.
 - D2348 (rows checked against each other): two new gaps — stabiliser hand-over at the end of inflation; which dark-matter component couples to the dark-energy field. Term 11 restated: one vector-like quark-doublet pair.
+- D2349: the weak-coupling end of the working picture has a published Standard-Model geometry (2 of 4 needed properties). C5 COND. Untested 25.

@@ -24980,3 +24980,23 @@ So far every row was tested against data or literature. This pass asks whether r
 | tan beta | 14-16, 17, host | Higgs mass with 2.6e5 GeV scalars wants tan beta ~ 2-4 (consistent with v4); host Yukawa literature wants it large. Known tension, still unresolved. |
 | reheating / e-folds | 5, 9, 6, 17 | T_R, gravitino decay, wino share, N* were checked together in batches A-D. No conflict found. |
 **Other angles not yet used, named so they are not forgotten:** (1) DISTINCTIVENESS — which of our predictions differ from the nearest standard models (r = 4.4e-4 vs ~3e-3 for Starobinsky-type; sin^2 theta12 = 0.318; 12.8 GeV dark matter; wino 0.687 TeV) and which are shared; only the first kind can ever count as evidence. (2) INDEPENDENT REFEREE — three self-corrections today (D2341, D2344a, D2340); a second reader that did not write the notes would catch what the author cannot. Needs Danny's word (a subagent costs credits).
+
+## D2349 (28 Nov 2026) — G1: does the one geometry exist in the literature? Two of four properties are met by a published model, in a different realisation [CENTRE, 1 extended search + 1 fetch (arXiv:1708.09452, "Weak coupling limit of F-theory models with MSSM spectrum and massless U(1)'s", JHEP02(2018)113; first 100k chars via tool summary)]
+**The model:** F-theory with SU(3) x SU(2) x U(1) and the MSSM matter spectrum. Realised with I_3 (colour) and I_2 (weak) fibres — ordinary branes, NOT
+the type IV / type III of the non-Higgsable class.
+| property we need | status in that paper |
+| (i) weak-coupling (Sen) regime | YES — constructed explicitly; colour = a U(3) stack and its image, weak = an image pair on an invariant divisor (Sp(1)) |
+| (ii) Standard-Model matter where colour and weak branes meet | YES for the spectrum; massless hypercharge Q_Y = (3 Q_V + Q_W)/6 identified; three families possible for one flux choice on one base, "if flux quantisation and the D3-tadpole allow" (not shown). E6 point: not stated. |
+| (iii) two condensing stacks of rank >= 9 | NO — no hidden stacks reported; moduli stabilisation not discussed |
+| (iv) transition to the exceptional branch at rho | NOT discussed |
+**What this changes.**
+1. The weak-coupling end of "A then B" has a PUBLISHED Standard-Model geometry. Our end state (type IV x type III at order-one coupling, D2327) and this
+   one (I_3 x I_2 at weak coupling) are the two known realisations of the same gauge group; whether they are connected by moving in moduli space is
+   exactly property (iv), now a sharp question: "does the I_3/I_2 model deform to the IV/III one as the coupling goes to rho?" D2345 showed IV and III
+   arise on the orientifold locus at finite epsilon; in this paper only the weak brane sits on an invariant divisor — the colour stack does not. So the
+   colour brane's route (U(3) + image -> type IV) is NOT covered by D2345. Open.
+2. Checklist C5 (massless hypercharge): UNTESTED -> COND (exists in the literature realisation at weak coupling; not shown for ours).
+3. tan beta tension: the paper notes that in the type IIB description the down-type Yukawa can be suppressed relative to the up-type — which is what a
+   small tan beta (v4: 1-4) needs. The tension recorded earlier came from the strongly coupled Yukawa literature; at the weak-coupling end it eases. Not resolved.
+4. Hypercharges of the exotics in D2346 were assumed Standard-Model-like; this model gives a definite hypercharge generator to check against. Not done.
+**Verdict:** the one object does not exist ready-made. 2 of 4 properties are in print; (iii) and (iv) are ours to show.
