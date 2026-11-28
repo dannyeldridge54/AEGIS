@@ -25033,3 +25033,24 @@ belongs to one of the three [standard Kodaira classification; rho and i columns 
 **Gaps the lens exposes (new or sharpened):** (a) dark sector unhomed — test "dark sector = E7 rung of field 2" (one locked racetrack run + does 12.8 GeV /
 the dark photon window survive); (b) what sits at the third point for matter (nothing assigned at the cusp); (c) why our path ends at rho when 69% end at i —
 the 6/6 result (term 5) holds for small offsets only; the full basin map is still untested (row A13).
+
+## D2350a (28 Nov 2026) — CORRECTION to D2350, after going back to our own framework (Danny 15:18: "are you sure you're following the same pattern ... go back to that") [CENTRE, correction; own record re-read, no search]
+**Checked against the framework we already built going outward (21 Nov):**
+- U22 (D1817, P-fractal): the equation has an infinite, self-similar edge; every ladder is a cusp orbit ending on a knot.
+- U22' (D1818, inside/outside map): OUTSIDE = the cusp only (one infinite knob: the plateau and the towers); INSIDE = the knots rho (the still point) and
+  i (the crossing hub) plus the closed loops, all of which pass through i and avoid rho.
+- U24 (D1823, P-unfolding): one source unfolds in stages — stop at rho, heat, matter, forces, light, elements, NOW (the thread at i).
+- v4 and the shape ladder: the inflaton S ends at rho; the dark-energy thread ends at i (the neutrino torus is "the dark thread's end").
+**Verdict: D2350's three columns ARE that framework** (infinity = outside knob; rho and i = the two knots). Same pattern, now read inward: the outward
+build went source -> rho -> ... -> i (now); the bridge reads from the data at both ends back to the one source.
+**What D2350 got wrong:** it said the dark sector has "no place assigned". Our own framework already places it: the thread (dark energy) ends at i, and i is
+the hub every loop passes through. So the two fields are, literally: **field 1 = the inflaton, which ends at rho (the early universe); field 2 = the
+thread, which ends at i (the late universe).** One starts everything, the other is what is happening now; the lattice's point at infinity is their common source.
+**Corrected table rows.** Dark sector: i column (thread, per U24/v4) — status: placed by the framework, carrier still open (term 18). The empty E7 rung
+and the dark sector now point to the same place from two directions (D2350 item 4 reached it from the brane list; U24 had it from the unfolding).
+**Straight-shot consequences to test (each a lock, in this order):**
+1. Dark cycle held by the i-ladder top: (E7, E8) pair, one shared coefficient ratio with the visible (E6, E8) pair, both cycle sizes (20.15, 40.3).
+2. The dark-energy carrier question (term 18) and the D2348 gap "which dark-matter component couples" get one answer if the thread is the field-2 scalar at i
+   and the 12.8 GeV state is what lives on the dark (i-side) cycle: the coupled component is the dark baryon, not the wino. Requirement written; not tested.
+3. Row A13 (69% of paths end at i): in the two-field reading this is not a problem to explain away — field 1 must stop at rho, field 2 must end at i; the
+   basin fractions say which initial conditions give our universe. Needs the full basin map (untested).
