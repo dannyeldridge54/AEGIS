@@ -25402,3 +25402,10 @@ interpretation. It predicts one thing only in the weak sense already in the reco
 should look like it is just beginning to change — which is what the data are hinting at and what DESI DR3 will sharpen.
 **What it does not do.** It does not derive the function, the heights, the carrier or the stabiliser's coefficients; "the observer effect scales through the
 universe" has no equation in the record (D1590's node ladder is the nearest computed thing). Nothing here is counted as a fit or a prediction.
+
+## D2365 (28 Nov 2026) — The whole on one page, written into the equation document (section 6) at Danny's request [CENTRE, register; no new content — every line cites its standing]
+V = V_top F(S) + V_Lambda F(phi) + V_hold(T; coefficients on the same lattice), F = (4/9) y^2 |grad ln E(.,3/2)|^2 [1 + C (E - E(rho))];
+S forward to rho, phi in reverse to i. Standing table: lattice and E derived; F assumed; first use computed; second use published and the weakest measured
+part; heights inputs; phi's position tuned (interpretation: the observer); cycles/ladders locked hit p ~ 0.03; parents->children published for the
+Standard-Model pair; V_hold during the roll partial with a failed sudden hand-over; alpha_s conditional; layers an identity; fit chi2 1.93 / 11 dials;
+three distinctive predictions.

@@ -117,3 +117,31 @@ One tile of the lattice has three special points; everything in the table above 
 **The layered scalar joins here (D2353, D2354).** The layers Danny's model stacks outward are the scalar's modes toward the point at infinity; the strength at which a tower switches on equals the lattice's spectral edge 1/4 (locked test PASS, agreement 3e-9 — an identity between equations). The two knots select the allowed layer ratios: 1.93, 1.68, 1.58, 1.55 (in mass-squared; literature frequencies). Our potential's function sits below the edge; the layers sit above it. Not shown: that the 4D tower is this field-space spectrum; any observable carrying the ratio.
 
 **Which predictions are distinctive (D2358).** Only three differ measurably from the nearest standard models: r = 4.4e-4 (plateau models of the Starobinsky type give 3–5e-3), the 12.8 GeV dark-matter state, and the 0.687 TeV wino share. The rest (θ₁₂, Σm_ν, m_ββ, running, thawing dark energy, proton lifetime) are shared with wider classes. Nearest-model values are from memory.
+
+## 6. The whole on one page (28 Nov, 16:20 — written at Danny's request; every line carries its standing)
+
+**In words.** There is one source: the point at infinity of a lattice. One function lives on that lattice. It is used twice, in opposite directions. Used forward at the top of the energy scale it is inflation, and it stops at the knot ρ. Used in reverse at the bottom it is the dark energy acting now, and it is heading for the other knot, i. Each use has its own cycle, its own ladder of forces ending in E6 or E7 under a shared E8, its own leptons (charged at ρ, neutrinos at i) and its own dark matter (the wino share, the 12.8 GeV state). Everything at a knot has an ordinary parent at infinity; nothing jumps on the way. The layered scalar is the same function's family of standing patterns. The stabiliser is the container: it pins the sizes of the six folded dimensions. The observer is a position on the second use: "you are here".
+
+**In one line.**
+
+    V  =  V_top · F(S)   +   V_Λ · F(φ)   +   V_hold(T ; coefficients on the same lattice)
+
+    F(·) = (4/9) y² |∇ ln E(·, 3/2)|² · [1 + C (E − E(ρ))]        S: runs forward, stops at ρ        φ: runs in reverse, ends at i
+
+**Standing of each piece.**
+
+| Piece | Standing |
+|---|---|
+| The lattice, its two knots, the function E and its zeros | derived / computed (terms 1–4) |
+| F as the form of the potential | **assumed** — the founding step; three derivation routes closed |
+| First use: inflation, stops at ρ | computed; n_s fitted with one tilt; r = 4.4e-4 predicted |
+| Second use: the Reverse Thread | computed and published; level with a constant on Planck PR4, ahead on SPT/ACT; weakest measured part |
+| V_top, V_Λ | inputs |
+| Where φ is today | tuned 1 in 100; Danny's reading: the observer's position (interpretation) |
+| Two cycles from one ratio; E6/E7 under E8 | locked test passed, unique among 36 (p ≈ 0.03); end state only |
+| Parents at infinity → children at the knots | published for colour and weak (one deformation family); assumed for the hidden stacks |
+| V_hold during the roll | visible cycle held; dark cycle too light; a sudden hand-over FAILS — coefficients must vary with S (function not in hand) |
+| Forces: α_s shift from the one pair charged under both fields | 0.1175 (−0.54σ), conditional |
+| Layers = standing patterns above the lattice's edge | identity checked (3e-9); as 4D physics not shown; coupling tension with the handed package |
+| Fit to data | χ² 1.93 on seven two-sided rows with 11 dials; all seven limits met — consistency, not evidence |
+| What could count as evidence | r, the 12.8 GeV state, the 0.687 TeV wino share |
