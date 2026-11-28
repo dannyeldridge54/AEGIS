@@ -24020,3 +24020,42 @@ mechanism — the item the package's G7 lists as "assumed, no microscopic law". 
 nu = 1/(2 Im tau): 1/sqrt3 = 0.577 at rho, 0.5 at i. Recorded only so the test is defined: does any v4 field have a bulk mass giving nu near those values?
 **Rows.** 17: naive reading closed (D2301); candidate replaced by "gap + supercritical well". 59: the package's DSI gap G7 now has a concrete mechanism to
 test. Engine: K9, K10 to be wired into bridge.py next run.
+
+## D2303 (28 Nov 2026) — Lenses and candidate fits for the ends still missing [CENTRE, research pass: 4 searches, 3 fetches; estimates labelled; nothing locked or scored here]
+**Asked by Danny (10:54):** review and research possible lensing and fits for the ends we are still missing. Ends = the four of D2297 plus the bottom-up pier.
+**END A — the outer wall / strong coupling (rows 68, 92, 18). Lens: S-folds.**
+- [peer-reviewed, Apruzzi-Giacomelli-Schafer-Nameki, "4d N=2 S-folds", arXiv:2001.00533; fetched] An S-fold is an orientifold-like quotient that also acts by
+  S-duality. It can exist ONLY if the axio-dilaton is frozen: Z3 and Z6 S-folds freeze tau at e^{i pi/3} = rho; Z4 freezes it at i. The background is described
+  by F-theory and "does not need a small string coupling". With a Z3 S-fold only D4 and H1 seven-branes are listed (no E6/E7/E8); the paper is non-compact,
+  N = 2, with several steps conjectural; no compact or N = 1 model is built.
+- Fit to us: this is a literature mechanism that puts S EXACTLY at rho (or i) by the fold itself, with a controlled description at g_s ~ 1. It matches the
+  K3 result (rho -> rho allowed, i -> rho impossible) and v4's Z6 twist.
+- Cost, and it is large: a frozen S cannot roll, so it cannot be the inflaton. v4 needs S to roll from Im S ~ 54 [computed: y* = sqrt(N* x 7.30 x 8)] down to
+  rho. FORK-S, stated plainly: (a) S dynamical — inflation as in SERAPIS, but no control at rho (breaker 68 stays); (b) S frozen by an S-fold — control at
+  rho, inflation must move to another field, and for a torus/Kahler modulus the available function is the s = 1 form, which did not inflate (D1554, INVALID
+  row). No option closes both today. Testable middle: S frozen only AFTER inflation is not a known construction (search found none).
+**END B — the top end / inflation lifts the volume (breaker 62). Lens: an inflaton-dependent superpotential.**
+- [peer-reviewed, He-Kachru-Westphal, arXiv:1003.4265; fetched] The KKLT bound H <~ m_3/2 is evaded if <W> is LARGE during inflation and relaxes to W0
+  afterwards. Their toy model works in principle but is ruled out for TeV gravitinos by n_s and r; it is supergravity, not a string construction.
+- Applied to v4 (ESTIMATES, arithmetic above): (i) the chart's W0 = B e^{-2 pi k Im S}, k = 4 (route B1) goes the WRONG way — at horizon exit it is smaller
+  by e^{-1336}: the barrier vanishes during inflation. New cross-link: B1 (row 63) and breaker 62 pull against each other. (ii) A modular-covariant
+  W ~ eta(S)^{-2} goes the right way: m_3/2 at y* = 54 is larger by ~1.5e11 (need 2.2e7). BUT its own F-term e^K |D_S W|^2 ~ m_3/2(y)^2 would then exceed
+  V_inf by many orders and destroy the plateau (same lesson as D1541: the plateau tolerates |q| <~ 0.03). Verdict: no fit; row 62 stays a breaker.
+  What a solution must look like is now sharp: a sector whose W grows along the inflaton direction while its F_S vanishes there (a no-scale-type
+  cancellation in S), or a stabiliser field outside W(S) (the fitted beta-term of D2070). Neither is derived.
+**END C — the bottom end / dark energy (rows 33, 85, 86). Lens: current data.**
+- [preprint 2026, Montefalcone-Stiskalek, arXiv:2603.25735; fetched] DESI DR2 BAO + compressed Planck + supernovae: w0 = -0.84 +- 0.06, wa = -0.59
+  (+0.21/-0.24) with Pantheon+; w0 = -0.81 +- 0.06, wa = -0.69 (+0.22/-0.25) with DES-Y5. Preference for evolution 2.5-2.9 sigma, "below 3 sigma across all
+  combinations"; marginal phantom hint at higher z. No DESI DR3 cosmology result was found in this search (absence in one search is not proof).
+- Fit [estimate, ignoring the w0-wa correlation]: our thread (w0, wa) ~ (-0.79, -0.36) sits +0.8 / +0.3 sigma in w0 and +1.0 / +1.3 sigma in wa. So the
+  bottom end is compatible at about 1 sigma on these numbers; the "prefers phantom" pressure of row 86 is below 3 sigma. The SIZE of Lambda stays an input.
+  This is a two-sided term the scoreboard does not yet carry — it goes into SCORE+ with its dial cost (thread slope and start value: 2 dials for 2 numbers,
+  so zero net credit until DR3).
+**END D — the bottom-up pier (rows 17, 59). Lens: Efimov physics is established.**
+- [search level, not fetched: arXiv:1711.03113 "Discrete scale invariance in holography revisited"; 1909.05505 "breaking of continuous scale invariance to
+  discrete scale invariance: a universal quantum phase transition"; reviews 1610.09805, 1001.1981] The supercritical inverse-square well of K10 is a known
+  universal transition; below the BF bound the geometric tower signals an instability whose endpoint is a condensed phase. So "gap + well" (D2302) is not
+  new physics; its open question is the standard one: what stops the condensation. Next: fetch 1711.03113 before locking GAPWELL.
+**END E — the precision end (fair score 0.27-0.50).** No lens needed; it needs more two-sided terms and fewer dials. SCORE+ is next.
+**Summary of the ends.** A: lens found, forces a fork (control vs S-inflation). B: lens found, both natural fits fail, requirement sharpened. C: compatible
+at ~1 sigma, zero net credit. D: mechanism is established physics, stability open. E: work, not research. None of the five is closed; three are sharper.
