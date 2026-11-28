@@ -24187,3 +24187,11 @@ and it says where to look: a modular form of S that is FLAT at large Im S and ze
 **Not done (said plainly).** 74 of 85 project docs unread in the sweep; the 30 layered-scalar audit items not mapped; TorsionLambda not in the table;
 K9/K10 not wired into bridge.py; 70 rows have no engine test; SCORE+ (more two-sided terms) not run; "add all to CubeMind" not done; S-fold claims rest on
 one non-compact N = 2 paper; Efimov prior-art paper not read; the 12 forward locks (D2268) are Branch-A numbers and would change under Branch B.
+
+## D2307 (28 Nov 2026) — Master checklist written: one list of everything the equation is measured against [CENTRE, register]
+bridge/UFE_MASTER_CHECKLIST_2026-11-28.md (also project doc claude/UFE_MASTER_CHECKLIST_2026-11-28.md). Sections A-R + Z; merged from the observation ledger,
+the test battery, gap rows 1-100, v4 inputs, filters, forward locks, engine checks, the layered-scalar register and audits, plus a NEW pass of standard tests
+that were in none of our lists (precision electroweak, lepton universality, binary pulsars, stellar-cooling bounds, rotation curves, ISW/kSZ, time delays,
+running of running, preheating, festina lente). Status codes separate real matches from one-sided limits, fitted agreements and inputs. Limits stated in the
+file: values tagged "mem" unverified; 74 of 85 project docs not re-read for it. This supersedes the 100-row table as the reference; rows.json to be regenerated
+from it before the next engine run (under a new lock).

@@ -1,0 +1,352 @@
+# UFE master checklist — everything the equation has to be measured against (28 Nov 2026)
+
+**Why this exists (Danny, 11:06):** one single list, nothing left out, whether or not we have dealt with it yet, so we stop coming back with "oops".
+
+**How it was built.** Merged from: the observation ledger (70 rows), the test battery (about 100 tests), the gap table rows 1-100 (D2289, D2291, D2293, D2295, D2296, D2299), UFE v4 inputs I1-I8, the twin-ladder filters and bridges, the 12 forward locks (D2268, D2268b), the engine checks (K1-K10, G1-G6), Danny's layered-scalar package (13 gap-register items + 7 + 12 audit items), and a final pass adding standard tests that were in none of those lists (marked NEW).
+
+**Honest limits.** Values tagged *file* come from our notes or locked data. Values tagged *mem* are standard numbers written from memory and MUST be re-checked against PDG / the experiment before any scoring. 74 of the 85 project documents have not been re-read line by line; anything they hold that is not in the sources above is still missing. Section Z is the standing reminder of that.
+
+**Status codes.** HAVE = we give a number and it agrees · LIMIT-OK = one-sided bound, not violated (not evidence) · FIT = agrees because a dial was set to it · INPUT = put in by hand · MISS = disagrees · NONE = no account · COND = works only if a named thing holds · UNTESTED = we could compute it and have not · X = parked outside the bridge (named, not computed) · SM = same as the Standard Model / standard cosmology, nothing new claimed.
+
+---
+
+## A. Mathematical foundation (must be exact)
+
+| ID | Item | Target | Standing |
+|---|---|---|---|
+| A1 | rho and i are the only fixed points of the modular group; E_{3/2} critical at both | theorem; gradient < 1e-6 | HAVE (G1: 1e-9) |
+| A2 | Shape at the points: rho round bowl 0.375/0.375, i saddle -0.2196/+0.9696 | *file* D2261 | HAVE (G2) |
+| A3 | Laplace identity y²ΔE = ¾E | exact | HAVE (G3: 1e-8) |
+| A4 | Modular invariance E(τ) = E(-1/τ) = E(τ+1) | exact | HAVE (K7) |
+| A5 | Instanton tower converges (ratio per step) | < 0.1 | HAVE (0.002-0.007) |
+| A6 | Potential zero at rho and i; plateau coefficient 16ζ(2)/(3ζ(3)) = 7.2983 | exact | HAVE (G4) |
+| A7 | Curvature at the vacua: isotropic at rho; ratio 19.5 at i | *file* D2271 | HAVE (G5) |
+| A8 | One convention for masses (three in the notes: ×1, ×2, ×4.5) | one sheet | UNTESTED (bookkeeping) |
+| A9 | Number-field fact: integer maps cannot send i to rho | theorem | HAVE (K3) |
+| A10 | Theta-lattice / Epstein energies, ring removal N = 2, 3, 4 | *file* D2287-88 | HAVE |
+| A11 | u-circle lobes (3 at rho, 2 at i) | *file* D2263 | HAVE |
+| A12 | Functional equation s ↔ 1-s pairing (helix rungs) | *file* D1559 | HAVE |
+| A13 | Basin map: where paths fork, boundary structure, fractions (69% → i) | computed map | partly (D1674); full map UNTESTED |
+| A14 | Other s values / other automorphic functions as alternatives | survey | partly (lens ladder D1554) |
+
+## B. The one assumed step and the action
+
+| ID | Item | Target | Standing |
+|---|---|---|---|
+| B1 | Why V = V∞·|∇ ln Λ|² (species-gradient principle) | derivation | NONE (assumed; row 76) |
+| B2 | Plateau prefactor flat along the inflaton (|q| ≲ 0.03) | *file* D1541 | NONE |
+| B3 | One complete 4D action (K, W, gauge kinetic functions) from one fold | written and checked | NONE (v4 form is assembled, not derived) |
+| B4 | Which field is τ (axio-dilaton vs torus shape vs Kähler) | settled | COND (two branches, D2306) |
+| B5 | Plateau height V∞ (sets A_s) | derived | INPUT (I1) |
+| B6 | Tilt C: needs χ > 0 and volume 1e4-3e5; fitted to which data set | derived; one setting | FIT (two settings in use: 8.0e-7, 1.25e-6) |
+| B7 | Dimension D at horizon exit (10 vs 6) | read from r | COND |
+| B8 | One-loop signs (D = 8 proven; 6/5/4 conditional) | Narain computation | partly |
+| B9 | Rows 62 + 76 as one requirement: W large and flat on the plateau, zero at rho | a function that does it | NONE (D2306a) |
+
+## C. String/geometry consistency of the fold
+
+| ID | Item | Target | Standing |
+|---|---|---|---|
+| C1 | Explicit compactification with exactly the SM spectrum | built | NONE (v4 Z6-II assembled; Orbifolder models are heterotic comparisons) |
+| C2 | RR tadpoles (D3, D7), NSNS tadpoles | cancel | MISS → COND (cost 46 vs budget 4-6; B2 route) |
+| C3 | K-theory constraints; Freed-Witten anomalies | satisfied | UNTESTED for v4 (done for the Z2×Z6′ PS model) |
+| C4 | Anomalies: cubic, mixed, gravitational, Witten; Green-Schwarz | cancel | UNTESTED for v4 |
+| C5 | Massless hypercharge U(1)_Y | yes | UNTESTED (P5) |
+| C6 | Hypercharge normalisation k_Y (5/3?) and the fractional step | fixed | UNTESTED |
+| C7 | Three families: mechanism and why three | derived | INPUT-like (flux 9 / M = 4) |
+| C8 | Vector-like exotics removed; fractional-charge relics absent | none light | MISS (B3 scan: 0 hits) |
+| C9 | All moduli stabilised (S, every T, every U, blow-ups, open-string moduli) | all massive | partly |
+| C10 | Volume held during inflation (H/m₃/₂ = 2.2e7) | m_stab ≥ H | MISS (load-bearing) |
+| C11 | W₀ origin (5.6e-9) | derived | COND (k = 4 instanton, prefactor not computed) |
+| C12 | Uplift to non-negative vacuum energy | controlled | UNTESTED |
+| C13 | Control: g_s = 1.155 > 1 at rho; α′ expansion; backreaction | controlled description | MISS (K6) |
+| C14 | S-fold / F-theory description at rho | exists for our fold | NONE |
+| C15 | Supersymmetry breaking: source, scale, mediation (pure anomaly vs mirage) | derived | COND (KL racetrack B/A = 0.057) |
+| C16 | Soft terms flavour- and CP-safe | bounds met | UNTESTED |
+| C17 | μ-term and Bμ | derived | COND (instanton-natural) |
+| C18 | Gauge thresholds (one number: B̃ = -3.54 ⇔ Δ₃ = +0.044) | derived | NONE |
+| C19 | Dark sector consistency (SU(12) confines; needs separate U(1)) | consistent | MISS (D2098 conflict) |
+| C20 | Dark-glueball safety of every hidden factor | safe | HAVE (listed stacks) |
+| C21 | Tachyon-free spectrum; no runaway directions | none | UNTESTED globally |
+| C22 | Perturbation theory / EFT power counting; cutoff below species scale | stated | partly (D2297) |
+| C23 | Uniqueness / typicality among allowed discrete choices | fraction computed | NONE |
+| C24 | Radiative stability of every fitted number; running to M_Z | done | partly |
+
+## D. Swampland and quantum-gravity checks
+
+| ID | Item | Standing |
+|---|---|---|
+| D1 | Distance conjecture (field range ~ 4 units in ln y) | flag reported |
+| D2 | de Sitter slope / refined dS | flag (violated ×42 in gradient form, like every plateau) |
+| D3 | Trans-Planckian censorship (bound on r) | flag (P-TCC: we assume TCC is not a law) |
+| D4 | Weak gravity (axions f ≲ M_P; U(1)s) | UNTESTED per axion |
+| D5 | No global symmetries; completeness of spectrum; cobordism | UNTESTED |
+| D6 | Species bound Λ_sp ≥ √V/M_P | HAVE (×7.7e4) |
+| D7 | EFT positivity / dispersive bounds on higher-derivative terms | NONE (NEW from layered-scalar audit) |
+| D8 | Emergent-string / tower type consistent with our tower | UNTESTED |
+| D9 | Festina lente / charged-particle bounds in dS | UNTESTED (NEW) |
+| D10 | Black-hole entropy, information, unitarity | X |
+
+## E. Gauge sector and precision electroweak
+
+| ID | Item | Target | Standing |
+|---|---|---|---|
+| E1 | Gauge group SU(3)×SU(2)×U(1) | — | INPUT (hosted) |
+| E2 | α_s(M_Z) | 0.1180 ± 0.0009 *file* | MISS (0.1142, -4.2σ) |
+| E3 | α(0), α(M_Z) | 1/137.036, 1/127.9 *file* | INPUT to running |
+| E4 | sin²θ_W(M_Z) | 0.23122 *file* | INPUT to running |
+| E5 | Unification scale and coupling | 1.07e16 GeV, α⁻¹ = 28.0 *file* | HAVE (derived chain) |
+| E6 | W, Z masses; ρ parameter; oblique S, T, U | PDG | SM (UNTESTED explicitly) NEW |
+| E7 | Z-pole observables, number of light neutrinos = 3 | PDG | SM NEW |
+| E8 | Higgs mass | 125.2 GeV *file* | COND (split SUSY, tan β 1-4) |
+| E9 | Higgs vev 246 GeV / hierarchy M_P/v | — | INPUT (I5, tuned) |
+| E10 | Higgs couplings, self-coupling, width | LHC | SM (UNTESTED) |
+| E11 | Top mass; vacuum stability | PDG | INPUT / UNTESTED |
+| E12 | Charge quantisation; neutrality of atoms | exact | INPUT-like |
+| E13 | Muon g-2 | now ~SM | SM |
+| E14 | Electron g-2 and α determinations | — | SM |
+| E15 | W-mass discrepancy (CDF vs others) | — | SM |
+| E16 | Atomic parity violation (Cs), Møller, running of sin²θ_W | — | SM |
+| E17 | Lepton universality (τ, W, Z, R_K, R_D) | — | SM NEW |
+| E18 | Landau poles / perturbativity up to the unification scale | none | UNTESTED NEW |
+
+## F. Fermion masses and mixing
+
+| ID | Item | Target | Standing |
+|---|---|---|---|
+| F1 | Charged-lepton masses e, μ, τ | PDG | FIT (rungs 0/1/2 + two trust inputs) |
+| F2 | Koide Q = 2/3 | exact to 1e-5 | COND (P-F1 equipartition) |
+| F3 | Koide phase δ = 2/9 | empirical | INPUT (I2) |
+| F4 | Koide for pole vs running masses | — | NONE |
+| F5 | Six quark masses | PDG / FLAG | FIT (one spurion |u| ≈ 0.0266) |
+| F6 | CKM three angles | PDG | FIT |
+| F7 | CKM phase / Jarlskog J = 3.1e-5 | *file* | FIT / UNTESTED under lock |
+| F8 | First-row CKM unitarity | ~2-3σ deficit | SM |
+| F9 | Geometric home of the quark spurion | found | NONE |
+| F10 | Strong CP θ̄ < 1e-10; neutron EDM | < 1.8e-26 e·cm *mem* | COND (θ̄ = 0 from weights) |
+| F11 | Electron EDM | < 4.1e-30 e·cm *file* | LIMIT-OK (5e-34 - 4e-33 est.) |
+| F12 | Flavour-changing neutral currents: ε_K, ΔM_d,s, B_s→μμ, b→sℓℓ, K→πνν̄ | data | SM (PeV scalars) UNTESTED |
+| F13 | Charged-lepton flavour violation: μ→eγ, μ→3e, μ-e conversion, τ decays | bounds | LIMIT-OK expected, UNTESTED |
+| F14 | Proton mass, m_n - m_p, proton spin, proton radius | QCD | SM |
+| F15 | m_p/m_e = 1836.15 | — | NONE as a derivation |
+
+## G. Neutrinos
+
+| ID | Item | Target | Standing |
+|---|---|---|---|
+| G1 | sin²θ₁₂ | 0.3092 ± 0.0087 (JUNO) *file* | HAVE at +1.03σ (0.318) |
+| G2 | sin²θ₁₃ | ~0.022 *mem* | COND (TM1 input/curve) |
+| G3 | sin²θ₂₃ and octant | ~0.45-0.57 *mem* | COND |
+| G4 | δ_CP | -85° (T2K+NOvA) *file* | HAVE (-86°; branch chosen post-data) |
+| G5 | Δm²₂₁, |Δm²₃₁| | PDG / NuFIT | INPUT |
+| G6 | Mass ordering | — | forward lock (normal) |
+| G7 | Σm_ν | < 0.064 eV *file* | LIMIT-OK (0.0588; near edge) |
+| G8 | m_ββ (0νββ) | < 28-122 meV *file* | LIMIT-OK (1.6-3.8 meV) |
+| G9 | m_β (KATRIN) | < 0.45 eV *file* | LIMIT-OK (8.8 meV) |
+| G10 | Dirac vs Majorana; Majorana phases | — | COND (seesaw ⇒ Majorana) |
+| G11 | Heavy neutrino mass M_N = 1.84e11 GeV; fluxes (4,4,8), θ-step 3 | — | FIT (I4) |
+| G12 | Modular S4 for TM1 | derived | NONE (assumed; magnetised case gives level 8) |
+| G13 | Small offset of τ_ν from i | sized | NONE |
+| G14 | Sterile neutrinos (reactor, gallium, short baseline) | none seen conclusively | SM (predict none) |
+| G15 | Non-standard interactions, CEvNS, solar/atmospheric/supernova spectra | data | SM (UNTESTED) NEW |
+| G16 | N_eff and neutrino free-streaming in the CMB | 2.99 ± 0.17 *file* | HAVE (near-null) |
+
+## H. Proton decay, relics, defects
+
+| ID | Item | Target | Standing |
+|---|---|---|---|
+| H1 | p → e⁺π⁰ | > 2.4e34 yr *file* | LIMIT-OK (1.6e35 yr) |
+| H2 | p → K⁺ν̄ (dimension-5) | bound | UNTESTED |
+| H3 | Monopoles | none | LIMIT-OK (diluted) |
+| H4 | Cosmic strings Gμ | bounds | NONE |
+| H5 | Domain walls from the Z3 at rho | none / safe | COND |
+| H6 | Gravitino problem; late decays vs BBN | τ < 0.1 s | HAVE (1.4e-3 s) |
+| H7 | Moduli problem | m ≥ 30 TeV | HAVE |
+| H8 | Stable charged/coloured relics; fractional charges | none | UNTESTED (fails in the PS model) |
+
+## I. Inflation and the primordial universe
+
+| ID | Item | Target | Standing |
+|---|---|---|---|
+| I1 | n_s | 0.9684 ± 0.0030 (CMB) / 0.9728 ± 0.0027 (+DESI) *file* | FIT (0.9706 or 0.9745) |
+| I2 | r | < 0.036 *file* | LIMIT-OK; forward lock 4.8-5.4e-4 |
+| I3 | Running | -0.0045 ± 0.0067 *file* | near-null agree (-1.0e-3) |
+| I4 | Running of running | — | UNTESTED NEW |
+| I5 | A_s = 2.1e-9 | *file* | FIT (V∞) |
+| I6 | Non-Gaussianity f_NL (local, equilateral, orthogonal) | ≈ 0 ± 5 | expected ≈ 0, not computed |
+| I7 | Isocurvature | bounds | UNTESTED for the second modulus direction |
+| I8 | Tensor tilt consistency n_t = -r/8 | future | forward |
+| I9 | Flatness |Ω_k| < 2e-3 | *file* | SM |
+| I10 | Large-angle CMB anomalies | low significance | X |
+| I11 | Number of e-folds N* = 50.3 vs reheating | consistent | COND |
+| I12 | Reheating temperature T_R (3.7e8-8.9e8 GeV), boxed ≤ 3e9 | consistent | COND (two values in use) |
+| I13 | Kination epoch and its GW signal | — | UNTESTED |
+| I14 | Initial conditions / measure / eternal inflation | — | X |
+| I15 | Trans-Planckian modes | — | X |
+| I16 | Full perturbation spectrum by exact mode integration (not slow-roll) | done for D = 10, 6 | HAVE |
+| I17 | Two-field effects (axion direction Re τ during inflation) | computed | UNTESTED |
+| I18 | Preheating / end of inflation at rho | computed | UNTESTED NEW |
+
+## J. Thermal history
+
+| ID | Item | Target | Standing |
+|---|---|---|---|
+| J1 | Baryon asymmetry η = 6.1e-10 | *file* | COND (non-thermal leptogenesis not derived) |
+| J2 | BBN helium Y_p | ~0.245 | SM (0.2445, 0.0025 short) |
+| J3 | BBN deuterium D/H | ~2.5e-5 | SM |
+| J4 | Helium-3 | — | SM NEW |
+| J5 | Lithium-7 | ×3 low | NONE (not ours to fix) |
+| J6 | Scalar trajectory through BBN | energy fraction bound | UNTESTED |
+| J7 | Recombination, T_CMB = 2.7255 K, sound horizon | data | SM |
+| J8 | CMB spectral distortions μ, y | FIRAS bounds | SM |
+| J9 | Reionisation optical depth τ | ~0.054 | SM |
+| J10 | Age of the universe 13.8 Gyr | — | SM |
+
+## K. Dark matter
+
+| ID | Item | Target | Standing |
+|---|---|---|---|
+| K1 | Ω_c h² = 0.120; ratio to baryons 5.36 | *file* | COND (12.8 GeV asymmetric + wino share) |
+| K2 | One dark-matter mass (0.94 / 5.0 / 12.8 GeV in the notes) | one | unresolved |
+| K3 | Wino mass window and share (0.687 TeV, 10-40%) | collider + γ-lines | LIMIT-OK, on the edge |
+| K4 | Direct detection at 12.8 GeV (LZ, XENONnT, PandaX) | bounds | not scorable until ε is fixed |
+| K5 | Dark photon: mass 0.3-12.8 GeV, mixing ε ≲ 3e-9 to 8e-7 | beam-dump, collider, supernova, stellar bounds | UNTESTED against the full exclusion map |
+| K6 | Self-interaction σ/m | < ~1 cm²/g | LIMIT-OK (≤ 2e-3) |
+| K7 | Indirect: γ-lines, dwarf continuum, antiprotons, positrons | bounds | LIMIT-OK partly |
+| K8 | CMB energy injection | bounds | UNTESTED for the wino share |
+| K9 | Small-scale structure: cores, satellites, Lyman-α | cold | SM-like |
+| K10 | Galaxy rotation curves, radial-acceleration relation, Tully-Fisher | data | NONE specific NEW |
+| K11 | Bullet cluster and cluster lensing | collisionless | SM-like |
+| K12 | Galactic-centre excess, 3.5 keV line | — | X (predict astrophysical) |
+| K13 | Dark-sector temperature / ΔN_eff | ≤ 0.086 | COND (brane split) |
+| K14 | Portal and asymmetry transfer (X²LH/M) | derived | COND |
+| K15 | Neutron lifetime beam/bottle; mirror neutrons | — | X (predict none) |
+
+## L. Dark energy and the late universe
+
+| ID | Item | Target | Standing |
+|---|---|---|---|
+| L1 | Size of Λ (1e-122) | — | INPUT (X as a problem) |
+| L2 | w₀, w_a | -0.84 ± 0.06, -0.59 (+0.21/-0.24) DR2+SN *file* | ~1σ (estimate), two dials |
+| L3 | Preference for w < -1 at high z | < 3σ | we never cross -1 |
+| L4 | Thread source (non-Kähler only), slope ≈ 0.95 | derived | NONE |
+| L5 | Thread start value (0.3% coincidence) | explained | NONE |
+| L6 | Coupling of the field to dark matter (b_A) | 0 within errors | not detected |
+| L7 | BAO distances (DESI DR2; DR3 when out) | data | watch task running; forward lock |
+| L8 | Supernovae (Pantheon+, DES-Y5, Union3) | data | partly scored |
+| L9 | H₀ tension | 67 vs 73 | NONE (not solved) |
+| L10 | S₈ / growth rate fσ₈ / CMB lensing A_L | tensions 2-3σ | NONE |
+| L11 | Cosmic birefringence β | 0.277 ± 0.057° *file* | FIT (post-data); ratio 0.997-0.999 forward |
+| L12 | Integrated Sachs-Wolfe, kSZ, cluster counts | data | UNTESTED NEW |
+| L13 | Strong-lensing time delays | data | UNTESTED NEW |
+| L14 | "Why now" coincidence | — | X |
+| L15 | Cosmic dipole anomaly; 21-cm; JWST early galaxies | — | X / SM |
+| L16 | Spatial variation of constants; isotropy tests | bounds | UNTESTED NEW |
+
+## M. Gravity tests
+
+| ID | Item | Target | Standing |
+|---|---|---|---|
+| M1 | Equivalence principle (MICROSCOPE) | |η| < 1e-15 *file* | COND (thread sequestered) |
+| M2 | Composition-dependent WEP per model | — | UNTESTED |
+| M3 | PPN γ (Cassini), β; perihelion; Shapiro delay | |γ-1| < 2.3e-5 *file* | COND |
+| M4 | Lunar laser ranging, Nordtvedt effect, Ġ/G | bounds | SM expected |
+| M5 | Short-range inverse-square law (~50 μm) | bounds | LIMIT-OK (heavy moduli) |
+| M6 | α drift | |ζ| ≲ 1.7e-6 *file* | LIMIT-OK (3.8e-10) |
+| M7 | Variation of m_p/m_e, Oklo, quasar spectra | bounds | UNTESTED separately |
+| M8 | Gravitational-wave speed | |c_g/c - 1| < 1e-15 *file* | SM |
+| M9 | GW polarisations, ringdown, inspiral tests | GR | SM |
+| M10 | Binary pulsars (orbital decay, dipole radiation) | GR | UNTESTED NEW |
+| M11 | Black-hole shadows (EHT) | GR | SM NEW |
+| M12 | Lorentz invariance; CPT | exact | SM |
+| M13 | Black-hole superradiance (ultralight axions) | spin bounds | LIMIT-OK |
+| M14 | Fifth forces, atom interferometry, Casimir | bounds | UNTESTED |
+| M15 | Stochastic GW background (PTA nHz; LISA band; inflation; kination; walls) | data / future | NONE computed |
+| M16 | Primordial black holes | bounds | X |
+
+## N. Astrophysical bounds on light particles (NEW as a group)
+
+| ID | Item | Standing |
+|---|---|---|
+| N1 | Stellar cooling (Sun, red giants, horizontal branch, white dwarfs) vs axion-photon and dark-photon couplings | UNTESTED |
+| N2 | SN1987A energy loss | UNTESTED |
+| N3 | CAST / helioscope and haloscope limits for the photon-axion | LIMIT-OK expected (m ~ 1e-33 eV) |
+| N4 | Axion isocurvature and quality of every axion in the model | UNTESTED |
+| N5 | Ultra-high-energy cosmic rays, 220 PeV neutrino | X |
+| N6 | Primordial magnetic fields | NONE (too weak) |
+
+## O. Quantum foundations and laboratory
+
+| ID | Item | Standing |
+|---|---|---|
+| O1 | Born rule (three-slit bound ~1e-3) | SM; branching layer predicts no departure |
+| O2 | Bell tests / no-signalling | SM |
+| O3 | Measurement problem, decoherence map (complete positivity if ever claimed) | X |
+| O4 | CPT (antihydrogen, kaons), spin-statistics | SM |
+| O5 | Quantum-gravity phenomenology (foam, dispersion) | none expected |
+| O6 | Arrow of time, low-entropy start, why 3+1 | X |
+| O7 | Other universes, timelines, negative space readings | X (typicality test defined) |
+
+## P. Atoms, nuclei, chemistry (derived consequences)
+
+| ID | Item | Standing |
+|---|---|---|
+| P1 | Rydberg, Lamb shift, hyperfine, bond lengths | SM (follow from α, m_e, m_p) |
+| P2 | Nuclear binding, deuteron, Hoyle state window | SM (anthropic window checkable) |
+| P3 | Stellar, s- and r-process element ladder | not built |
+
+## Q. Danny's layered-scalar model (its own gap register + audits)
+
+| ID | Item | Standing |
+|---|---|---|
+| Q1 | G1 dimensional reduction, Planck normalisation | conditional |
+| Q2 | G2 orbifold action, fixed loci, twisted sectors | assumed |
+| Q3 | G3 variational completeness, stability of the action | inconsistent (package's own label) |
+| Q4 | G4 radion kinetic basis, stabilisation, mass | conditional |
+| Q5 | G5 layer discretisation, tower, continuum limit | tested: q is a ruler (K9) |
+| Q6 | G6 dark gauge sector and localised matter | inconsistent |
+| Q7 | G7 discrete scale invariance / log-periodic signal | assumed; mechanism candidate = Efimov well (K10) |
+| Q8 | G8 matter coupling, fifth force, slip, screening | conditional |
+| Q9 | G9 Weyl response closures | inconsistent |
+| Q10 | G10 background, growth, power spectrum, shear | conditional |
+| Q11 | G11 decoherence rate bridge | data-dependent |
+| Q12 | G12 eight consistency claims | assumed |
+| Q13 | G13 meaning of the KiDS summary fit (χ² 113.97 → 106.77, ε at bound) | exploratory only |
+| Q14 | 4th pass: primordial modes of active scalars | open |
+| Q15 | 4th pass: dispersive positivity | open |
+| Q16 | 4th pass: full-sky convergence→shear factor | open |
+| Q17 | 4th pass: composition-dependent WEP | open |
+| Q18 | 4th pass: complete positivity of decoherence map | open |
+| Q19 | 4th pass: scalar/radion effects on BBN | open |
+| Q20 | 4th pass: local-density-conditioned shear | open |
+| Q21-Q32 | 3rd pass (12): brane counterterms; EFT power counting; joint terms; brane dimension vs 4D matter; UV matching of the tower response; initial data; energy exchange; hyperbolicity/well-posedness; unscreened radion local-gravity test; reduced shear; source-lens clustering; global boundedness/metastability | open |
+| Q33 | 2nd pass: equation closure, dimensional consistency | open |
+| Q34 | Physical fit with the official KiDS likelihood, windows, nuisances | not run |
+| Q35 | Gap + supercritical well: all masses real? what stops condensation? | UNTESTED |
+| Q36 | Does the fold supply the ratio (231 / 535) or the well strength? | UNTESTED (numerology until locked) |
+| Q37 | TorsionΛ F(a) expansion-history correction vs the same BAO/SN/CMB data | not in any UFE table yet |
+
+## R. Method, evidence and fairness
+
+| ID | Item | Standing |
+|---|---|---|
+| R1 | Fair score: discriminating two-sided matches ÷ dials | ~0.2 today (2 matches, ≥ 9 dials) |
+| R2 | Full dial list (I1-I8 + C, T_R, s_m32 + edge numbers) | written, not yet one file |
+| R3 | Forward predictions scored on new data (P1-P11 + δ_CP lock) | 0 scored |
+| R4 | Collider predictions (gluino 2.8-3.4 or 4.93 TeV; wino) under lock | gluino not locked; two values |
+| R5 | Look-elsewhere p for every coincidence | partly |
+| R6 | Each data value triangulated from three sources | partly |
+| R7 | Independent replication of code and numbers | NONE |
+| R8 | Independent expert review | NONE |
+| R9 | Non-fits stay listed (X17, GC excess, 3.5 keV, lithium, H₀, S₈) | done here |
+| R10 | Stale numbers retired (α_s 0.1147/0.1158; n_s setting; T_R setting; DM mass) | partly |
+| R11 | Every engine row has a test (16 of 100 today) | open |
+| R12 | Corrections logged, never silent (today: D2294a, D2298a, D2306a) | done |
+| R13 | Branch dependence of every prediction (A: dilaton rolls; B: shape rolls) | not tabulated |
+
+## Z. Known unknowns about this list itself
+
+1. 74 of 85 project documents not re-read line by line for this list (the Weave maps, CubeMind docs, paper notes, older Twist/TorsionΛ files).
+2. About 23,000 lines of D-notes; this list draws on the summary documents, not a full re-read.
+3. Values tagged *mem* need checking; several targets have no number written here at all.
+4. Anything nobody has thought of (old row 60) stays open by definition.
