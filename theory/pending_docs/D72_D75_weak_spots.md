@@ -23609,3 +23609,19 @@ the tower of Kaluza-Klein/layer states of the same fold is the scalar tower of D
 | 16 | Scalar trajectory through BBN (new, sharpened) | Moduli at 1e12-1e13 GeV decay long before BBN (D2280); thawing axion negligible then | Quantify energy fraction at T = 1 MeV | LIKELY FINE |
 | 17 | Layered-scalar model link | Its tower = KK/layer states of H-ONE's fold; ratio q from the fold's geometry | Does any Z3 x Z6 radius ratio give a geometric tower? | HYPOTHESIS |
 **Order of attack.** 1 (action from K, W) -> 3/2 (scorer) -> 5 -> 7 -> 11 -> 10 -> 8/9 -> 14 -> 16 -> 17 -> 12.
+
+## D2290 (28 Nov 2026) — Quick combination trial: one fold-supplied number brings every scored term inside 1 sigma except theta12 [CENTRE, EXPLORATORY, not locked]
+**Asked by Danny:** put the candidates together and try combinations for a full fit, quick, no derivations. This is an exploratory scan after the
+fact (post-data, no lock); it shows what a full fit would need, it is not evidence.
+**Scan.** Rings engine + thresholds (tools/rings/thresholds.py): Btilde in {-4.3, -3.9, -3.54, -3.1, -2.7}, s_m32 in {0.98, 1, 1.02}, C in {1.20, 1.25, 1.30}e-6.
+**Base (today's model):** lnL = -9.80; alpha_s 0.1142 (-4.22 sigma); theta12 0.318 (+1.03); all 11 other terms within 0.6 sigma.
+**Best combination:** Btilde = -3.54, s_m32 = 1.0, C = 1.20e-6 -> lnL = -0.80. alpha_s 0.1180 (0.0), n_s 0.9739 (+0.39), running (+0.52), dNeff (+0.32),
+wino 0.687 (0), gluino, proton, alpha drift, sum m_nu, m_bb, delta_CP all at 0; only theta12 (+1.03) remains at or above 1 sigma.
+**Reading.** One extra number that the fold must supply (the threshold combination Btilde ~ -3.5) does almost all the work; the m3/2 lever stays at 1,
+so the wino is untouched. An extra knob costs about 1.3 in BIC terms (ln N / 2, N = 13), against a gain of 9.0 in lnL.
+**The last piece (theta12) and the one-move idea.** TM1 fixes sin^2 theta12 = 1 - 2/(3(1 - s13^2)) = 0.318; JUNO reads 0.3092 +- 0.0087. A small offset of the
+neutrino modulus from the exact point i breaks TM1 slightly AND is exactly what D2277/D2278 need as a CP source. So ONE small displacement u of the
+neutrino vacuum could (i) pull theta12 toward 0.309, (ii) supply the leptonic CP phase without postulate P1, (iii) keep the strong-CP route. Needs the
+explicit S4 model to compute; candidate only.
+**Full-fit recipe, as a hypothesis (H-ONE-fit).** Fold Z3 x Z6-class with (1) Btilde in [-4.3, -2.7] from its N = 2 sectors, (2) neutrino modulus at
+i(1 + small u) off the mirror, (3) everything else as adopted. Two fold-supplied quantities; both testable (scorer; S4 model with offset).
