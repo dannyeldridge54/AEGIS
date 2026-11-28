@@ -25530,3 +25530,24 @@ automatically a failure — it is a statement about which r we predict, and ours
 at 40 with the right timing is exactly the hand-over problem again (D2362), for the dark side.
 **Ledger.** Row 9: visible = marginal candidate (strength >= 1.21); dark = FAIL as a held cycle; reading "open during the first use" recorded as the
 pattern-consistent option, untested. Row 10 unchanged.
+
+## D2371 (28 Nov 2026) — pp: the two threshold numbers of term 11 from the backward construction on one torus — PASS, and it exposes one hidden convention [CENTRE, COMPUTED under PREREG_D2371, one run; agreement was expected (disclosed)]
+Same method as D2369, for the family's member with a constant source. No input; the torus's own symmetry at 12 points.
+| quantity | from the construction | reference |
+| slope of the growing part | 1.0471975511965 | pi/3 = 1.0471975511966 |
+| first pattern strengths | 4.0000, 6.0000, 5.3333, 7.0000 | 4, 6, 16/3, 7 (four times the divisor sums over n) |
+| value at i | 1.05468828100 | stored 1.05468828100 |
+| value at rho | 1.03351927596 | stored 1.03351927596 |
+So the two numbers E_i and E_rho that weight the two fields in the force threshold come from the SAME one-torus backward construction as the plateau
+coefficient: one method now gives the inflation number (7.2983) and both threshold weights, with nothing put in. That is one function family, two
+members (source power 3/2 for the potential; the constant-source member for the forces), each fixed by one torus and its two knots.
+**The hidden convention (new, and it matters).** The construction fixes the function only up to an added constant b: the torus's symmetry cannot see it.
+Our stored values are the b = 0 choice. The alpha_s prediction uses the ABSOLUTE value (shift = -3 x (E + b)), so [from d2331_crossing.json's slope]:
+alpha_s = 0.11751 + 0.0032 b. Within one sigma of the measurement only for b between -0.13 and +0.44; b = +0.15 would give 0.1180 exactly; b = 1 would
+give 0.1207 (+3 sigma). In the literature such a constant is scheme-dependent and usually absorbed into the definition of the unification scale
+[from memory — to be checked]. So term 11's "no dial" holds only if the b = 0 convention is the right one for the scale our chain uses. The only
+b-independent statement is the DIFFERENCE between the two fields' weights, 0.021169, which shifts alpha_s by 7e-5 between "reads rho" and "reads i".
+**Standing.** Term 11 gains a fourth condition: the additive constant of the threshold function. Not a failure; an assumption now written down.
+**Step back (pattern).** Source profile + one torus + two knots has now produced three numbers we use (7.2983, 1.0335, 1.0547) exactly. What the
+construction cannot produce — an overall constant, an overall height — is exactly the list of things that are inputs in the model (the heights, and
+now b). The pattern is consistent about what it fixes (shapes, ratios, differences) and what it leaves (absolute levels).
