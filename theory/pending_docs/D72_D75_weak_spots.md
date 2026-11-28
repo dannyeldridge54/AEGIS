@@ -24851,3 +24851,23 @@ generically (D2337), which is where such a spectator racetrack could live — NO
 **Also noted (ties term 17):** small W0 is now needed twice — for the light gravitino after inflation and for the flat plateau during it. One tuned input
 doing two jobs is a consistency, not a derivation.
 **Status:** term 12 stays OPEN; the open piece is narrower (kind of stabiliser fixed; location not shown). No row standing change.
+
+## D2341 (28 Nov 2026) — pp / M1: the last "by analogy" step of term 7 does NOT go through for the brane-position candidate — candidate DOWNGRADED [CENTRE, own notes D1540/D1541/D1543 + 1 fetch (Casas-Ibanez 2507.05345, tool summary) + algebra machine-checked (identity check, not a locked test)]
+**Source (Casas-Ibanez, eqs. 4.2-4.6, sec. 6, 8, as relayed):** the species potential is delta V ~ delta g_{i i-bar} F^i F-bar^i — a one-loop correction to the kinetic
+term of modulus i multiplied by THAT modulus's own F-term. "This self-fixing applies only to the moduli contributing to SUSY-breaking"; fields without
+F-terms "do not get any one-loop potential of the type described". It is the leading term only because the tree-level energy cancels (no-scale, V_tree = 0).
+(The tool also flags an unreconciled factor 3 between their eqs. 4.5 and 4.6 — the coefficient was never "1" on firm ground.)
+**Applied to C-D7z (K = -ln(2y - |z|^2) - 3 ln 2t, W = mu^2 z):**
+1. The dilaton's share of the breaking, K_{SSbar}|F^S|^2 / total, is 2|z|^2/y at small z (machine-checked: 0.0040 at y=5, z=0.1; 0.105 at y=20, z=1).
+   It is small and falls with y — the species term would be multiplied by a y-dependent share, not by a flat energy.
+2. Worse: the brane field's flat energy mu^4/(8t^3) is a TREE-LEVEL constant. It is not the species form and does not vanish at rho. The one-loop species
+   term (suppressed by ~4/(8 pi)^2 = 0.006 and by the share in 1.) would be a small ripple on a constant — no exit at rho, not our potential.
+**Verdict: FAILS as proposed.** D2334-D2336 stand as computed (the Kahler form is real; the brane F-term is flat), but the reading "one field supplies the
+flat prefactor of the Zhinu potential" is WITHDRAWN: a flat energy carried by another field is not what the mechanism multiplies.
+**What term 7 now requires, stated exactly (all three at once):** (a) the dilaton's OWN F-term nonzero; (b) tree-level energy cancelling (no-scale), so the
+loop term leads; (c) m_3/2 independent of Im S along the plateau — which D1543 proved impossible for a modular holomorphic W with the tree-level K. The
+only door D1543 left open is a change to K (not W) — and the brane field does change K (it sits inside the dilaton's log). Whether a brane displacement that
+scales with the coupling (|z|^2/2y fixed, i.e. fixed in the tau frame) gives (a)-(c) is untested; logged as a possibility, not a candidate.
+**Knock-on.** D2340's condition "m_3/2 << H" was derived inside the withdrawn reading; in the Casas-Ibanez reading the opposite holds (m_3/2 ~ 62 H/g,
+D1540), which satisfies Kallosh-Linde automatically. So term 12's "kind of stabiliser" conclusion is CONDITIONAL on which reading of term 7 survives.
+Term 7: back to ASSUMED with no candidate origin; exact form (D2334) unaffected.
