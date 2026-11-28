@@ -24790,3 +24790,14 @@ flat energy by K^{SSbar}|d ln Lambda^4|^2 with coefficient 1 (the Casas-Ibanez s
 during inflation relative to mu^2 sqrt(2y) — a new requirement that ties to term 17 (W0 sets the gravitino mass after inflation); (iii) fits D2334's
 zoom-out: brane apart = inflation, brane at the E-point = end.
 **Status.** Term 7: ASSUMED -> "ASSUMED form with a candidate origin: flat prefactor shown, modular factor by analogy". Not derived.
+
+## D2337 (28 Nov 2026) — pp, term 12: E-type condensates in the 4D host — the branes are generic, the condensate itself is not in the literature found [CENTRE, 1 search + 1 fetch, no computation; near-NULL]
+**Own notes first:** D2328 already recorded that the non-Higgsable Standard-Model paper leaves gaugino condensation / Kahler stabilisation open.
+**Literature (Halverson, "Strong Coupling in F-theory and Geometrically Non-Higgsable Seven-branes", arXiv:1603.01639; abstract + tool summary of body):**
+- "essentially all F-theory compactifications have regions with order one string coupling"; non-Higgsable clusters in 98.3% of ~1e5 examples of one class.
+- The geometrically forced groups are E8, E7, E6, F4, SO(8), SU(3), SU(2); SU(3) and SU(2) are the only forced SU(N).
+- Nothing on gaugino condensation; moduli stabilisation only as a motivation.
+**What it gives us.** (i) Term 13: order-one coupling near the branes is the generic situation, not a tuned corner — supports the host, does not supply control of
+OUR numbers. (ii) Term 12: an E6 or E8 hidden brane is generic, so the stabiliser's GROUP (D2317/D2319: E6+E8, m_sigma 5e15 GeV) costs no tuning;
+whether those branes carry no matter (pure gauge, needed to condense), the size of A, B, and the timing problem of D2320 remain open.
+**Verdict:** term 12 stays OPEN; no row change. No paper found that computes a racetrack on non-Higgsable E-type branes — an absence in one search, not a novelty claim.
