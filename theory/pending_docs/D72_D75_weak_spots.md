@@ -24692,3 +24692,27 @@ normalisation, which the host does not guarantee; the size E ~ 1.03 is evaluated
 chance level, not a derivation.
 **Status.** Term 11: FITTED -> CONDITIONAL, FIXED BY GEOMETRY IN THE CANDIDATE HOST (alpha_s = 0.1175, -0.5 sigma, zero dials). Dial count: 12 -> 11 on
 this reading. Exotics row (C8) re-targeted again: the "exotics" wanted are exactly the crossing set (3,2) + 3 + 2.
+
+## D2332 (28 Nov 2026) — Term 18 (dark energy), tick 1: a published non-phantom model recovers most of the gap our thread leaves — and it is the coupled idea we tested, with a different potential [CENTRE, research; own notes first; 1 search + 1 fetch]
+Own record: D1725 (full Planck 2018, CLASS): thawing thread -2.6 / -8.1 / -3.4 vs LCDM; coupling to dark matter NOT detected (b_A +0.004, +0.020, -0.041);
+D1710's compressed-likelihood b = 0.074 did not survive. Barrage D2323 (PR4 CamSpec + DESI DR2): thread +0.13 / -3.38 / -0.82; CPL -11 to -12.
+[literature: Wang-Cai-Guo-Wang, "Resolving the Planck-DESI tension by non-minimally coupled quintessence", arXiv:2508.01759v3; fetched, first part] Field
+coupled ONLY to dark matter, A(phi) = exp(-beta phi/M_P), with an inverse-power-law (Peebles-Ratra, tracker) potential V ~ phi^-n. Data: Planck PR4 CamSpec +
+lensing, DESI DR2 BAO, DES-Y5 supernovae. Result: Delta chi2 = -12.4 vs LCDM (CPL: -17.9); beta = 0.054 (+0.012/-0.008), n = 0.62 +- 0.18, "over 3 sigma"
+for a non-zero coupling; the field's own equation of state never crosses -1 — the apparent crossing in CPL "emerges as a mismatched modeling"; Omega_m 0.302.
+Fifth-force tests are said to be evaded because only dark matter feels it (not examined in the part read).
+**Reading against ours.** (1) The mechanism is the one we derived as "negative space from the coupling" (D1716/17: dark matter loses mass, which a
+CMB-normalised analysis books as an effective negative Lambda at high z) — and the literature's coupling 0.054 sits next to our abandoned 0.074. (2) What
+differs is the POTENTIAL: theirs is a tracker (inverse power law), ours a thawing thread; with the thawing shape the full likelihood sees no coupling
+(D1725). (3) The supernova set matters: they use DES-Y5 (strongest preference); most of our PR4 runs use the recalibrated DES-Dovekie, where even CPL
+gains less. So part of the gap is data choice, part is potential shape.
+**Does it fit our structure?** A dark-matter-only coupling is what the brane split wants (visible and dark on different branes, D1671) and it is exactly
+the "sequestered from the Standard Model" requirement of D2311. But our own no-go D1906b says any Kahler-modulus carrier still couples to visible matter
+through the volume at beta = 0.35 — so the carrier must be a field that changes the dark-matter mass WITHOUT changing the volume (an open-string modulus on
+the dark brane, or a dark-sector scalar), and an inverse-power-law potential is what a confining dark gauge group produces (the E6/E8 or SU(N) condensate
+of the dark sector is a natural source — candidate tie to D2319, untested).
+**Requirement sentence for term 18.** "A dark-sector scalar with a tracker (inverse-power-law, n ~ 0.6) potential and a dark-matter-only coupling
+beta ~ 0.05, not a volume modulus." Test: the same full-likelihood run already set up on Danny's PC (patched CLASS, D1713) with the potential switched from
+thawing to inverse power law — hours of PC time; NOT launched (needs Danny's word). Published expectation for that run: about -12 on PR4 CamSpec + DR2 + DES-Y5.
+**Status.** Term 18: "fitted curve, no allowed carrier" -> same standing, with a literature-backed candidate replacing the thawing shape. Forward lock P11
+(D2268) is unaffected.

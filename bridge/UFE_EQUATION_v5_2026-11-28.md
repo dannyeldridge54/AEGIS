@@ -59,7 +59,7 @@ Four-dimensional N = 1 supergravity on a type IIB six-fold-twisted fold (Z6-II c
 | 15 | Neutrino sector: TM1 at the i-image, fluxes (4,4,8) | **FITTED choices + assumed S4** | θ₁₂, δ_CP, Σm_ν, m_ββ, ordering | +1.03σ, −0.02σ, limits OK; ordering forward |
 | 16 | Quark sector: one spurion |u| = 0.0266 | **FITTED**, no geometric home | CKM + masses | fits by construction |
 | 17 | Soft terms: m₃/₂ = 2.6e5 GeV, wino 0.687 TeV, gluino 4.93 TeV, v/m_SUSY | **DERIVED chain from W₀ + 1 tuned INPUT** | collider limits; proton 1.6e35 yr | inside all limits |
-| 18 | V_DE(φ): dark-energy field (2 dials) | **FITTED curve, no allowed carrier** | w₀, w_a; EP and solar-system tests | +0.8σ, +1.0σ; carrier must be non-Kähler (unnamed) |
+| 18 | V_DE(φ): dark-energy field (2 dials) | **FITTED curve, no allowed carrier; candidate replacement** | full CMB+BAO+SN likelihoods (on the PC) | thawing thread: +0.1 to −3.4 vs constant on Planck PR4, −5 to −7 on SPT/ACT; free two-parameter fit −11 to −12. Candidate (D2332): dark-matter-coupled tracker field (literature: −12.4, coupling 0.054) — a dark-sector scalar, not a volume modulus; the PC run to test it is set up but not launched |
 | 19 | Dark photon, portal scale M | **INPUT window** | mixing 3e-9 … 8e-7 at 0.3-12.8 GeV | open per 2024 tables |
 
 **Scoreboard at this point.** Nine two-sided measurements: χ² = 3.4, all within 2σ, seven within 1σ. Seven one-sided limits satisfied. Twelve dials. Twelve forward predictions locked (D2268), none scored yet.
