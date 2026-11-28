@@ -475,3 +475,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 | 17 | Evidence | three distinctive predictions; wait for experiments |
 - D2361 (ledger 9–10): PARTIAL — visible cycle held during the roll by the parent stacks (3.1e14 GeV); dark cycle too light (4.4e11 GeV); hand-over jumps 14% / 33%.
 - D2362 (ledger 10): FAIL for a sudden hand-over (energy release 370–26,000 × V_inf); requirement: stabiliser coefficients continuous in the rolling field.
+- D2366–D2367: history form (one path, two ends); dark-photon mixing = two-ended strings (pair splitting 3e-6–1e-3 required); one universal coefficient function MISSES for the hand-over (factor 4, exponent-free); package's universal coupling → dark-baryon-only resolves the coupling tension (B → f²B, WEP/BBN closure tests drop out).

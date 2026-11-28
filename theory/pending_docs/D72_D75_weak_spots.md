@@ -25431,3 +25431,32 @@ what unbroken or softly broken symmetry between them gives, and the splitting is
 **What this changes.** Term 19: "input window" -> "input window with a named mechanism (two-ended strings between the visible and dark stacks) and a
 requirement (pair splitting 3e-6 to 1e-3)". The portal that shares the matter asymmetry (term 6) is the same family of states — to be checked, not assumed.
 **What it does not do.** It does not "resolve it all": the function (term 7), the heights and the stabiliser's coefficients are untouched by it.
+
+## D2367 (28 Nov 2026) — Loop tick, two ledger items by reasoning: the simplest continuous-coefficient form MISSES (row 10); the coupling tension with the handed package RESOLVES in a definite way (row 5) [CENTRE; hand arithmetic and reasoning from the package's own closure equations; no search, no locked run — the first result was worked out by hand, so no lock is claimed]
+**1. Row 10 — does one lattice function for the coefficients reproduce both required ranges? NO in its simplest form.**
+D2363's lead: the stabiliser's coefficients carry a power of a lattice function, the same for both cycles. A condensate of a group with number N enters as
+(coefficient)^(1/N)-type, so the ratio of a pair goes as (function)^(c (1/N1 - 1/N2)) with ONE c. Whatever c and whatever the starting point, the
+ratio of the two cycles' changes is then fixed by the group numbers alone:
+    predicted: ln-change(visible) / ln-change(dark) = (1/8 - 1/14)/(1/10 - 1/14) = 1.88
+    required (D2362): ln(426/192) / ln(1185/192) = 0.80 / 1.82 = 0.44
+The visible cycle would have to change MORE than the dark one; the requirement is the other way round, by a factor 4. MISS, independent of the exponent.
+So a single universal coefficient function does not make the hand-over continuous. Left open: each cycle having its own function (the visible reading
+rho, the dark reading i — which is what the pattern would suggest, since the two cycles belong to different fields), not tested; or the parents not being
+the SO-type ones assumed in D2361. Row 10 stays FAIL-with-requirement; one more door closed.
+**2. Row 5 — the package couples its tower to ALL matter; ours says dark-only. Resolution from the package's own equations.**
+Package closure (universal conformal coupling): force response mu = 1 + 2B, lensing response Sigma = 1.
+If only a share f of the matter carries the coupling (the dark baryon: 60-90% of the dark matter, i.e. f = 0.5-0.76 of all matter):
+- light is still unaffected by a conformal coupling: Sigma = 1 stays;
+- the extra force acts only between coupled particles: a coupled particle feels 1 + 2B f, an uncoupled one feels 1; the growth of the total matter
+  responds as mu_eff ~ 1 + 2 B f^2 at leading order [reasoning, ours] — the package's B is replaced by f^2 B = (0.25-0.57) B;
+- ordinary matter (and the wino share) is not coupled at all, so the package's closure tests 4 (composition-dependent free fall) and 6 (element
+  formation) and our own exclusion of universal coupling (D1906) are all satisfied at once — the three hardest constraints on a universally coupled
+  light scalar simply do not apply;
+- the price is a NEW signature the universal version does not have: coupled dark matter and uncoupled ordinary matter fall differently on large scales
+  (a dark-matter/gas offset or bias that grows with the same log-periodic pattern). A row to add; no data compared.
+So the tension is not a contradiction: the package's selected branch survives with "universal" replaced by "dark-baryon only", B rescaled by f^2, and
+its two worst closure tests removed. This is a change to the package's assumption, to be confirmed against Danny's edited version.
+**Step back (pattern).** Both items say the same thing as every junction today: each field has its OWN side. The second use (thread, layers) couples to
+its own side's matter (dark baryon, neutrinos); the stabiliser of each cycle would read its own knot. Where I assumed one shared thing across both
+sides (one coefficient function; a universal coupling), it failed or was in tension; where the two sides are kept separate and meet only through
+objects charged under both (the quark-doublet pair; the two-ended string of D2366), it works.
