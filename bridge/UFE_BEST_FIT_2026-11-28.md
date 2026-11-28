@@ -61,3 +61,12 @@ Seven two-sided terms: chi2 = 1.62 with the fitted threshold, 1.74 with the whol
 
 Reading: the dark-energy field beats a constant on the SPT and ACT sets, but on the full PR4 CamSpec data it gains little and the free fit is ahead by 9-11. This is the weakest measured part of the model.
 Dark matter at 12.8 GeV: below the strongest current limit (LZ 2024, 1.32e-47 cm²); dark-photon window unchanged.
+
+## Both branches at once (D2339, 28 Nov)
+| Model | Dials | Tilt C | Threshold | χ² (7 two-sided rows) | Score |
+|---|---|---|---|---|---|
+| A (threshold fitted) | 12 | 9.0e-7 | −3.54 | 1.63 | −16.65 |
+| A then B (threshold from geometry) | 11 | 9.0e-7 | −3.10 | 1.93 | −15.48 |
+| No threshold | 11 | 9.0e-7 | 0 | 19.46 | −24.2 |
+
+Best point: n_s 0.9708, r 4.4e-4, running −9.1e-4, α_s 0.1175. The n_s width used for the full-likelihood row (0.0040) is assumed. Forward lock for this point: D2343.

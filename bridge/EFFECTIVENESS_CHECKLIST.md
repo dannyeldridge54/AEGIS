@@ -10,3 +10,4 @@
 8. **Stop at a real decision, name it, and say what I would pick.** Do not split work to look busy; do not loop unless Danny asks in that message.
 9. **Update the equation document and the checklist only when a status changes.** No new tables.
 10. **Say corrections out loud, once, with the corrected number.**
+11. **Between ticks, or while anything is running: step back.** Re-read the equation table as a whole — which gaps are still open, did the last result change another row, and can the remaining items be done in ONE pass instead of several? (Danny, 28 Nov 14:55.)

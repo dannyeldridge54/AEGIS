@@ -440,3 +440,10 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - K4 direct detection: LIMIT-OK, verified against LZ 2024, XENONnT 2025, PandaX 2024. K5 ceiling side verified; exclusion-curve side still needs a table.
 - F1/F2 tau mass: +0.42 sigma against PDG 2026. E2 alpha_s: -0.34 sigma with the whole-number threshold option.
 - Data already on the PC (no download ever needed again): all CMB, BAO and supernova likelihood data, KiDS Legacy, and 26 finished fits.
+
+## Status after the derivation loop, D2334–D2346 (28 Nov, 15:00 — step-back review)
+- **Data side:** both branches fitted at once (D2339): "A then B" χ² 1.93 with 11 dials vs 1.63 with 12. Second forward lock written (D2343). E18 PASS (D2346). Untested 29.
+- **Structure side, where every open row now points:** ONE object — an explicit geometry with (i) a weak-coupling (Sen-type) regime, (ii) a colour brane and a weak brane crossing at an E6 point, (iii) two unmagnetised condensing stacks of rank ≥ 9, (iv) a transition to the exceptional branch at ρ. Finding or building it would settle rows for the branch choice, the α_s threshold content, the exotics, holding the volume, and control together (D2344, D2344a, D2345).
+- **Separate and unchanged:** the founding step (why the potential has its form) is ASSUMED; three routes closed this round (D2326, D2341, D2342), all at the dilaton's 1/(2 Im τ).
+- **Corrections made this round:** D2341 (brane-field origin withdrawn), D2344a (stabiliser wording), D2340 made conditional.
+- **Waiting on Danny:** the dark-energy tracker run on the PC (set up, not launched).
