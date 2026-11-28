@@ -212,7 +212,7 @@
 | K2 | One dark-matter mass (0.94 / 5.0 / 12.8 GeV in the notes) | one | unresolved |
 | K3 | Wino mass window and share (0.687 TeV, 10-40%) | collider + γ-lines | LIMIT-OK, on the edge |
 | K4 | Direct detection at 12.8 GeV (LZ, XENONnT, PandaX) | bounds | not scorable until ε is fixed |
-| K5 | Dark photon: mass 0.3-12.8 GeV, mixing ε ≲ 3e-9 to 8e-7 | beam-dump, collider, supernova, stellar bounds | UNTESTED against the full exclusion map |
+| K5 | Dark photon: mass 0.3-12.8 GeV, mixing ε ≲ 3e-9 to 8e-7 | beam-dump, collider, supernova, stellar bounds | LIMIT-OK against 34 published searches (DarkCast tables to 2022; D1664, D1685 — locked 19 Nov); allowed 3e-11–8.8e-8 at 0.3 GeV, 4.6e-12–1.2e-3 at 12.8 GeV (D2375) |
 | K6 | Self-interaction σ/m | < ~1 cm²/g | LIMIT-OK (≤ 2e-3) |
 | K7 | Indirect: γ-lines, dwarf continuum, antiprotons, positrons | bounds | LIMIT-OK partly |
 | K8 | CMB energy injection | bounds | LIMIT-OK, estimate: 3.9e-29 vs 3.2e-28 worst case (D2347) |
@@ -470,7 +470,7 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 | 12 | tan β | eased at weak coupling; unresolved |
 | 13 | Dark energy vs full likelihoods | weakest row; PC run defined, not launched |
 | 14 | Lattice ratios in lensing | data on the PC; not run |
-| 15 | Dark-photon exclusion map | tables owed |
+| 15 | Dark-photon exclusion map | DONE on 19 Nov (D1664/D1685); my "tables owed" was wrong (D2375) |
 | 16 | 24 untested rows | need a spectrum, a table or a PC run |
 | 17 | Evidence | three distinctive predictions; wait for experiments |
 - D2361 (ledger 9–10): PARTIAL — visible cycle held during the roll by the parent stacks (3.1e14 GeV); dark cycle too light (4.4e11 GeV); hand-over jumps 14% / 33%.
@@ -482,3 +482,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2372: backward construction general in the source power (3/2, 2, 5/2 all PASS); the power 3/2 is taken from the literature; the one remaining assumed step is the gradient-squared form.
 - D2373: lemma — V = Φ(u); the founding assumption is reduced to one exponent (p = 1). The pattern fixes shapes and leaves five absolute levels: V_top, V_Λ, the threshold constant b, p, the thread's position.
 - D2370a: correction — an unheld dark cycle is NOT covered by our r (the dimension label is about whose coupling rolls); dark cycle during inflation: FAIL with a requirement. If it truly opened, r would be ~5.8e-4, not 4.4e-4.
+- D2374–D2375: one threshold for portal and mixing works with a linear splitting (ε ≈ 1.4e-9, inside the allowed strip at every mass); dark-photon map was already scored on 19 Nov — correction. Untested 23.

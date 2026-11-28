@@ -25636,3 +25636,22 @@ one threshold; the numbers allow it under the linear condition. A prediction if 
 three decades (0.3 GeV would then be excluded only if the ceiling there, 3.5e-9, tightens by a factor 2.5).
 **Status.** Term 19: window + mechanism + candidate value 1.4e-9 (conditional on the linear tie; estimate). Not adopted; a row for the dark-photon map
 when the right exclusion tables are in hand.
+
+## D2375 (28 Nov 2026) — pp / CORRECTION: the dark-photon exclusion map was ALREADY scored under lock on 19 Nov (D1664, D1685); my "tables owed" statements today were wrong [CENTRE, correction; stored result files read (D1664_G6e_darkcast.json, D1685_G17_window_12p8.json); no search, no run]
+**What I wrote today** (D2358 item 5, D2360 "not filled", ledger row 15, D2374, and to Danny three times): the decaying-dark-photon exclusion tables are
+not in hand and row K5 is untested against the full map.
+**What the record holds.** D1664 (PREREG_D1664_G6E_DARKCAST) laid 34 published searches (DarkCast tables; beam dumps, colliders, fixed-target) over the
+window, and D1685 extended it to 12.8 GeV. Stored allowed intervals for the mixing [read from the result files]:
+| mass | allowed (dim strip) | our ceiling from direct detection (D2323) | candidate 1.4e-9 (D2374) |
+| 0.3 GeV | 3.0e-11 to 8.8e-8 | 3.5e-9 | inside |
+| 0.5 GeV | 2.3e-11 to 1.2e-7 | — | inside |
+| 1 GeV | 1.65e-11 to 2e-3 | 3.9e-8 | inside |
+| 5 GeV | 7.4e-12 to 8.7e-4 | 9.8e-7 | inside |
+| 12.8 GeV | 4.6e-12 to 1.2e-3 | — | inside |
+The floors there (lifetime under one second) agree with the ones I recomputed by hand in D2374 (3.0e-11, 1.6e-11, 7.4e-12, 4.6e-12).
+**Corrected status.** Row K5: UNTESTED -> LIMIT-OK against 34 published searches (tables complete to 2022; newer searches mostly probe larger mixings
+and can only shrink the upper strip; supernova and stellar bounds act below ~0.1-0.2 GeV, outside our 0.3-12.8 GeV range per D1659). Ledger row 15:
+"tables owed" -> DONE (19 Nov), with the 2022 cut-off as its stated limit. Untested rows: 24 -> 23. The candidate mixing 1.4e-9 lies inside the
+allowed strip at every mass.
+**Mistake type:** checklist line 2 again — I searched the web and a new repository for tables before grepping our own results for "darkcast". The
+file-level search (`git ls-files | grep`) is now the first step, not only the D-note grep.
