@@ -23645,3 +23645,33 @@ The exploratory fit of D2290 stands as "what the fold must supply", but whether 
 5. Citing a conjectural or company-reported source as support (D2276) -> tag each source: theorem / peer-reviewed result / preprint / conjecture / self-reported.
 6. Promoting a weak hint (Koide scale, D2268 -> D2279) -> a hint needs an effect larger than its own drift/uncertainty before it is listed as a link.
 7. Silent identification of two different objects (row 18 above) -> when two notes use the same symbol, check they mean the same field.
+
+## D2288 (28 Nov 2026) — Remove a ring: the old points dissolve and new ones appear exactly where the reduced symmetry puts them [CENTRE, IF-UFE]
+**Lock.** `PREREG_D2288_RING_REMOVAL.md` (pushed first); `PREREG_D2288_DEVIATIONS.md` (search guard for y <= 0, written after a crash that produced no
+output, before the rerun). Script `tools/field_engine/ring_removal.py`; output `field_tests/results/d2288_ring_removal.json`.
+**Result for F_N = E(tau,2) + E(N tau,2).** PASS for N = 2, 3, 4:
+- P1: i and rho are no longer critical (relative gradient 0.75-1.64).
+- P2: the Fricke point i/sqrt(N) is critical for every N (gradient < 7e-8) — and it is a SADDLE each time: (0, 0.7071), (0, 0.5774), (0, 0.5).
+- P3: the reduced group's own fixed point is critical: N = 2: (1+i)/2, a MINIMUM; N = 3: 1/2 + 0.2887 i, a MINIMUM and isotropic (1e-7).
+- N = 4 (no fixed point): the minimum sits at a generic place, (0.4359, 0.245), not protected by any symmetry; extra saddles appear.
+**Reading.** Removing a ring moves the bowl to the new group's fixed point while it has one; when no fixed point is left (N = 4) the vacuum is set by
+dynamics alone. The pattern "order-3 point = round bowl, order-2 flip point = saddle or bowl" persists. Matches D2282a F3 (Wilson lines remove protection).
+
+## D2292 (28 Nov 2026) — Gap 19, the heterotic scale mismatch: the fold must supply a second, much larger number [CENTRE, ESTIMATE]
+**Formula sheet (one loop, k_Y = 5/3, MSSM b = (33/5, 1, -3); D2284 conventions).** delta_a = sum_j b'^j_a Ehat_j/(4 pi).
+alpha_s shift: Btilde = sum_j Ehat_j (b'_3 - 12/7 b'_2 + 5/7 b'_1). Meeting-scale shift: Delta ln M12 = -2 pi (delta_1 - delta_2)/(28/5), Dtilde = sum_j Ehat_j (b'_1 - b'_2).
+**Estimate.** Heterotic string scale M_s = 5.27e17 g_s GeV (Kaplunovsky), g_s ~ 0.7 -> 3.7e17 GeV; our couplings meet at M12 = 1e16 GeV. To make them meet
+at M_s the thresholds must give Delta ln M12 = ln(M_s/M12) = 3.61, i.e. delta_1 - delta_2 = -3.22, **Dtilde = -40.4**. With Ehat ~ 2.07 on one plane
+that is b'_1 - b'_2 = -19.5 there (raw N = 2 beta difference about -59 on T1, about -117 on T2 or T3, because of the |G_j|/|G| factor), on top of
+Btilde = -3.5 for alpha_s. Sign is compatible with the proton bound (Dtilde <= 5.3: lifetime only grows).
+**Reading (source tags: Kaplunovsky scale = peer-reviewed result; the rest = our estimate).** At self-dual moduli (T at rho or i) a heterotic fold needs
+beta-coefficient differences of order -20 between hypercharge and SU(2) in its N = 2 sectors. That is the classic heterotic unification problem; the
+literature's ways out are large moduli (T ~ 16-26), Wilson lines (which destroy our protected points, D2282a F3), or leaving the weakly coupled
+heterotic string. So H-ONE in weakly coupled heterotic form is STRAINED: possible only if a model with those large differences exists (the scorer on the
+five models will say), otherwise FAIL.
+**Two better-fitting hosts, both also answering gap 18 (which modulus is tau).**
+ (i) Type IIB / F-theory fold: tau IS the axio-dilaton, E_{3/2}(tau) IS the R^4 / species-scale function (2310.07213), and the string scale is not tied
+     to 5e17 GeV. Flavour would have to come from the axio-dilaton or a complex-structure modulus instead of a Kahler modulus.
+ (ii) Heterotic M-theory (Horava-Witten): the eleventh dimension lowers the unification scale to ~2e16 GeV, the classic fix.
+**Status.** Gap 19: candidate solutions named (large N = 2 differences / IIB-F-theory / heterotic M-theory); weakly coupled heterotic H-ONE conditional
+on the scorer. Gap 18 folded in: host (i) removes it.
