@@ -24871,3 +24871,17 @@ scales with the coupling (|z|^2/2y fixed, i.e. fixed in the tau frame) gives (a)
 **Knock-on.** D2340's condition "m_3/2 << H" was derived inside the withdrawn reading; in the Casas-Ibanez reading the opposite holds (m_3/2 ~ 62 H/g,
 D1540), which satisfies Kallosh-Linde automatically. So term 12's "kind of stabiliser" conclusion is CONDITIONAL on which reading of term 7 survives.
 Term 7: back to ASSUMED with no candidate origin; exact form (D2334) unaffected.
+
+## D2342 (28 Nov 2026) — Loop tick: the possibility logged in D2341 is closed by a three-line argument; I1 (term 10) is NULL [CENTRE, reasoning only; no search, no computation]
+**1. "Brane displacement that scales with the coupling" — CLOSED.** With K = -ln(2y - |z|^2) and S = tau + (1/2)|z|^2-type shift (Jockers-Louis 4.17), the
+argument of the logarithm IS 2 Im(tau), the physical coupling. For any holomorphic W whose size does not grow along the path, m_3/2^2 = e^K |W|^2 ~ 1/(2 Im tau).
+The tower masses, hence E and Lambda, also depend on the physical tau. So "m_3/2 constant along the path" means "Im tau constant along the path" — nothing
+rolls. Moving z to compensate y just renames the coordinate. D1543's no-go is not evaded by this change of K.
+**2. I1, term 10 (plateau height).** The brane-flux reading (V_inf = mu^4/8t^3) fell with D2341. The Casas-Ibanez reading ties V_inf to m_3/2 (~62 H/g,
+D1540), which contradicts term 17's m_3/2 = 2.6e5 GeV by nine orders — already known (D1540-D1543). No route to remove dial 10 found: NULL.
+**Zoom-out.** Three independent attempts on term 7 this round (wavefunction D2326, Hamilton-Jacobi D2334, brane field D2334-D2341) all end at the same wall:
+the dilaton's e^K = 1/(2 Im tau). The pattern says the founding step is not an N = 1 F-term/one-loop effect of the dilaton multiplet as we have written it.
+What is left untested is of a different kind: (i) the potential as a property of the non-supersymmetric/strongly-coupled regime near rho only (no plateau
+claim from supergravity at all — the plateau then is an INPUT form, honestly labelled); (ii) a frame in which the rolling field is not the dilaton of
+this K (S1: what "S rolls" means in the 4D host, where the coupling varies over the base).
+**Status:** term 7 ASSUMED; goalpost reading: "accepted requirement, three routes closed". No row change beyond D2341's.
