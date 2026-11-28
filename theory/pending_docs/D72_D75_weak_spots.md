@@ -23517,3 +23517,26 @@ branching of the N = 2 spectra into SU(3)_c x SU(2)_L x U(1)_Y.
   consistent with b_SU(3) = 31. Log: field_tests/results/orbifolder/model1_sm_identification.log.
 - Scorer plan unchanged: N = 2 sub-orbifold states with internal momenta -> indices T_a(R) = sum_w (w.alpha_a)^2 / 4 with the SM roots and
   q_Y = w.Y / k_Y-normalised -> b'^j_a -> Btilde, Dtilde vs D2284. Paused at Danny's request to return to CubeMind.
+
+## D2285 (28 Nov 2026) — Postulation loop, tick 1: "if the UFE were fully derived and tested" — what follows, and the first real bridge to the lab [CENTRE, conditional]
+**Frame (Danny, 28 Nov).** Postulations conditional on a fully derived and tested UFE. Every item below is tagged IF-UFE; none is a result.
+**P-A (direct consequences, physics).** IF-UFE holds, the twelve locked predictions of D2268/D2268b come out right (theta12, ordering, sum m_nu, m_bb, n_s, r,
+running, birefringence ratio, wino, dark energy, delta_CP) and alpha_s is fixed by the fold (D2284). These are the only DIRECT consequences; their energy
+scales (1e12-1e16 GeV, D2280) are far beyond any bench.
+**P-B (honest negative).** A proven UFE gives no direct recipe for materials, chips or a forge: its dynamics live at energies ~1e12 GeV and above, and
+ordinary matter is governed by electromagnetism and quantum mechanics that the UFE must reproduce unchanged. Claims of the form "the UFE predicts alloy X"
+do not follow.
+**P-C (the real bridge: same mathematics, different scale).** D2261 showed E(tau,s) has its minimum at rho (hexagonal) and a saddle at i (square). The
+identical statement is a theorem of condensed-matter mathematics: among 2D lattices at fixed density the triangular/hexagonal lattice minimises
+theta-function and Epstein-type energies for completely monotonic interactions (Montgomery; Betermin-Zhang arXiv:1502.03839), which is why superconductor
+vortices form the Abrikosov triangular lattice and electrons form Wigner crystals; uniqueness of the hexagonal lattice's universal optimality is still
+being sharpened (arXiv:2611.06278). So the UFE's "rho bowl, i saddle" is the SAME variational problem nature solves in 2D crystals. This is an analogy of
+mathematics, not a derivation of materials from the UFE — but it means our E-function toolkit (tools/serapis_calc, tools/field_engine) is directly usable
+as a lattice-energy calculator for layered materials, vortex lattices and the forge's field-tuning search.
+**Postulations to test (each IF-UFE-pattern, each cheap to check in simulation).**
+ 1. Layered-metal interfaces: hexagonal interface lattices are energy minima and square ones saddles for a given pair potential (testable now with E).
+ 2. D2262's triangle: from a hexagonal minimum the three softest directions run along the mirrors to the saddles — predicts the easy slip/transition
+    paths of a 2D hexagonal layer under a completely monotonic potential.
+ 3. Forge tuning: field patterns that favour hexagonal ordering during solidification (standing acoustic waves at 60 degrees) should refine grains more
+    than square patterns at equal power. A simulation target, then a bench test.
+**Verdict.** Conditional map started. P-B is a firm negative; P-C is a genuine, checkable bridge (shared mathematics).
