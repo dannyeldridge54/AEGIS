@@ -453,3 +453,23 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2350/D2350a/D2351: the lens = our own outward framework read inward (field 1 inflaton → ρ, field 2 thread → i, source at infinity). Locked test PASS: (E6,E8) visible + (E7,E8) dark with one shared ratio, the only one of 36 assignments (p = 0.028).
 - D2353–D2357: the layered scalar joins the lattice (tower onset = spectral edge 1/4, PASS as an identity); mirror table 12 of 12 — one function, two uses (inflation forward, the Reverse Thread in reverse), two knots, one source. Remaining structural list is five items: why this function; the two heights; the thread's 1-in-100 start; a carrier for the thread; the layers as 4D physics.
 - D2358 batch: thread's start NULL (stays tuned); carrier requirement = the i-side shape modulus U3 (varying neutrino masses follow); H2 LIMIT-OK; three distinctive predictions (r, 12.8 GeV, 0.687 TeV wino); dark-photon full map still owed. Untested 24.
+
+## Gap ledger (28 Nov, 16:10 — D2360)
+| # | Gap | Class today |
+|---|---|---|
+| 1 | Why the potential has this function | not fillable now |
+| 2 | The two heights | inputs by construction |
+| 3 | The thread's start (1 in 100) | null — tuned |
+| 4 | The thread's carrier | requirement written (i-side shape modulus) |
+| 5 | Layers as 4D physics; the law for q | equations match; sky step missing; coupling tension |
+| 6–7 | Weak-coupling Standard-Model geometry, massless hypercharge | in print (arXiv:1708.09452) |
+| 8 | Colour/weak branes migrating from infinity-type to knot-type | in print as one deformation family (arXiv:1905.05174) |
+| 9 | Hidden stacks of rank ≥ 9; exceptional stacks at the end | not shown |
+| 10 | Stabiliser hand-over | open |
+| 11 | α_s matter content | eased: the family's own vector-like quark-doublet pair |
+| 12 | tan β | eased at weak coupling; unresolved |
+| 13 | Dark energy vs full likelihoods | weakest row; PC run defined, not launched |
+| 14 | Lattice ratios in lensing | data on the PC; not run |
+| 15 | Dark-photon exclusion map | tables owed |
+| 16 | 24 untested rows | need a spectrum, a table or a PC run |
+| 17 | Evidence | three distinctive predictions; wait for experiments |

@@ -25293,3 +25293,38 @@ is right, the q = 2.9 preference is noise (which is also what the package's own 
 finer sampling, AND the missing step that turns a field-space ratio into a ratio in multipole (I assumed they are equal, as the package's template does;
 that equality is exactly the "microscopic law" still to be derived).
 **Status.** Junction: "equations match (D2354); late-universe placement by the pattern; one tension (universal vs dark-only coupling); no data test yet."
+
+## D2360 (28 Nov 2026) — Fill pass (Danny 16:05: "how much can you put together right now that will fill every gap? Go"): one new fill from the literature, and the full gap ledger with what can and cannot be filled today [CENTRE; 1 search + 1 fetch (Esole-Jagadeesan-Kang, "48 Crepant Paths to SU(2)xSU(3)", arXiv:1905.05174, abstract-level via tool summary); a dark-photon table fetch that turned out to be the wrong mass range; no locked run]
+**NEW FILL — property (iv) for the Standard-Model branes is in print.** That paper studies the six ways two branes can carry SU(2) x SU(3):
+I2+I3 (both ordinary), III+I3, I2+IV, III+IV, and two variants. Its statements: the six "are deformations of one another" (one family, its Figure 1);
+III+IV "is the only one ... that corresponds to a non-Higgsable model"; III+IV has the same intersection numbers as I2+I3. Matter content of the family:
+(2,3) + (2,3-bar) + (1,3) + (1,3-bar) + (2,1) + (3,1) + (1,8).
+In the lens: I2+I3 is the pair "both forces at the point at infinity"; III+IV is "weak force at i, colour at rho". The roll from infinity to the knots, with the
+branes changing type on the way (D2350 item 1, property (iv) of D2349), is a deformation inside ONE published family, ending at its unique rigid member.
+Second thing it supplies: the family's matter contains (2,3) + (2,3-bar) — exactly the ONE vector-like quark-doublet pair that carries the whole alpha_s
+shift (D2348). So the content assumed in term 11 is the content of the published collision, not a choice among seven subsets: the trial-factor caveat of
+D2348 is eased (conditional: the paper's setting is six-dimensional/general-base geometry; the four-dimensional chiral spectrum and the threshold formula
+are still by analogy).
+**Dark-photon map (row K5): not filled.** The public tables fetched (AxionLimits, DarkPhoton folder) cover dark photons as dark matter up to ~10 GeV, not the
+decaying-mediator map (beam dumps, colliders, supernova). Wrong tables for our row; the right ones (DarkCast-type) are still owed. Nothing scored.
+**THE GAP LEDGER (everything open, one line each, honest class).**
+| # | gap | class today |
+| 1 | why the potential has this function (term 7) | NOT FILLABLE now — three routes closed, nothing in hand |
+| 2 | the two heights (plateau, Lambda) | INPUTS by construction (edge numbers); not fillable |
+| 3 | the thread's start (1 in 100) | NULL — stays a tuned initial condition |
+| 4 | the thread's carrier | REQUIREMENT written (the i-side shape modulus); needs a flux check and a neutrino-mass-drift row |
+| 5 | the layers as 4D physics / the law for q | equations match (D2354); the field-space-to-sky step missing; coupling tension with the package |
+| 6 | geometry: weak-coupling regime | IN PRINT (1708.09452) |
+| 7 | geometry: Standard-Model matter + massless hypercharge | IN PRINT at weak coupling (1708.09452) |
+| 8 | geometry: migration of the colour/weak branes from infinity-type to knot-type | IN PRINT as one deformation family (1905.05174) — filled today |
+| 9 | geometry: two hidden stacks of rank >= 9; exceptional stacks at the end | NOT SHOWN anywhere found |
+| 10 | stabiliser hand-over at the end of the roll | OPEN (D2348) |
+| 11 | alpha_s matter content | eased: it is the family's own vector-like pair; threshold formula still by analogy |
+| 12 | tan beta: small (ours) vs large (strong-coupling Yukawa literature) | eased at the weak-coupling end (D2349); unresolved |
+| 13 | dark energy vs the full likelihoods | WEAKEST measured row; a two-component coupled run on the PC is defined, needs a code change and Danny's word |
+| 14 | lattice ratios in lensing | data on the PC (KiDS-Legacy); needs official windows; not run |
+| 15 | dark-photon exclusion map | tables owed |
+| 16 | 24 untested checklist rows | mostly need a spectrum computation, a data table, or a PC run; none left that only needs numbers we hold, as far as found |
+| 17 | evidence | three distinctive predictions (r, 12.8 GeV, 0.687 TeV) — wait for experiments |
+**Count.** Filled or eased today from this ledger: 6, 7, 8, 11, 12 (literature), plus the two cycle sizes (D2351) and the layer onset (D2354).
+Cannot be filled by any amount of work today: 1, 2, 3, 17. Fillable with a construction or a run: 4, 5, 9, 10, 13, 14, 15, 16.
