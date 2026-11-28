@@ -25739,3 +25739,26 @@ for EVERY allowed Phi. My sentence was wrong.
 **Founding step, restated.** Assumed: (a) the energy is scale-free and uses at most two traced derivatives (lemma -> Phi(u)); (b) the knots are ordinary
 massive resting points (-> Phi linear at small u). Neither is derived from an action; both are now explicit, and r does not depend on (b).
 **Ledger.** The five "absolute levels" of D2373 become four numbers (V_top, V_Lambda, b, the thread's position) plus two stated conditions (a), (b).
+
+## D2379 (28 Nov 2026) — pp: does anything already in the record give the dark side its own lattice for the thread? NULL — and the day's register [CENTRE, record + file search; no web search, no run]
+**C2 — NULL.** Searched notes and files for a dark-sector coupling with its own lattice. Found: P-brane (D1671): the dark sector sits on an unfluxed
+seven-brane, so its coupling IS a size modulus (f = T_dark); D1902 ran the thread on exactly that ("one torus factor of the dark fold") and D1906a/b
+excluded it (a rolling size changes the volume: coupling 0.354 to all matter). A size modulus on a torus does have its own lattice, but it is the
+excluded class. Nothing else in the record or in v4 gives the dark side an independent lattice. So D2377's requirement ("its own torus, untouched by
+flux, sequestered") is met by NOTHING we currently have. Said plainly: the second use has a shape (the function), a published fit, and no home.
+**The day's register (D2334-D2379), one line each.**
+SOLID (locked or identity): both branches fitted at once, chi2 1.93 / 11 dials (D2339); forward lock for the new point (D2343); perturbativity and three
+limit rows (D2346, D2347); lens test — (E6,E8) visible, (E7,E8) dark, one ratio, unique among 36, end state only (D2351); layer onset = lattice edge 1/4
+(D2354); ONE WHOLE TORUS run backwards gives 7.298308147311 and both threshold weights with no input (D2369, D2371), any source power (D2372); the
+function = a sum over single strings, three tied at rho, two at i (D2378); lemma V = Phi(u) (D2373).
+FROM THE LITERATURE: weak-coupling Standard-Model geometry with massless hypercharge (1708.09452); the six SU(2)xSU(3) brane collisions are one
+deformation family whose rigid member is the knot-type one, with the vector-like quark-doublet pair in its matter (1905.05174); E-type branes forbid
+weak coupling (1710.09374); kaon-channel proton decay formula (1304.3651); two-ended strings mix the photons (0803.1449).
+FAILED (kept): brane-field origin of the potential (D2341); tracker's condensate source (D2352); sudden stabiliser hand-over (D2362); one universal
+coefficient function (D2367); chain along one direction only, 24% off at the package's ratio (D2368); barriers — visible 0.69, dark 6e-7 (D2370);
+the thread's carrier among the fold's moduli (D2377).
+CORRECTIONS MADE OUT LOUD (12): D2344a, D2350a, D2356a, D2370a, D2373a, D2375, plus D2340 made conditional, D2359 (package is late-universe), D2348
+(threshold is one pair), D2361's "held" -> marginal, D2358's carrier -> failed, and three "tables owed" statements withdrawn.
+WHAT IS LEFT. Numbers the pattern does not fix: V_top, V_Lambda, the threshold constant b, the thread's position. Conditions assumed: scale-free energy
+with at most two traced derivatives; knots are ordinary massive resting points. Real gaps: the container during the first use (and its hand-over);
+a home for the second use; the layers as 4D physics. Evidence would come from r, the 12.8 GeV state and the 0.687 TeV wino share.

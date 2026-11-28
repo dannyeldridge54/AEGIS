@@ -70,3 +70,9 @@ Dark matter at 12.8 GeV: below the strongest current limit (LZ 2024, 1.32e-47 cm
 | No threshold | 11 | 9.0e-7 | 0 | 19.46 | −24.2 |
 
 Best point: n_s 0.9708, r 4.4e-4, running −9.1e-4, α_s 0.1175. The n_s width used for the full-likelihood row (0.0040) is assumed. Forward lock for this point: D2343.
+
+## Structural standing at the end of 28 Nov (D2379)
+- **Solid today:** run backwards on one whole torus, the plateau coefficient 7.298308147311 and both threshold weights come out with no input; the function is a sum over single strings (three tie at ρ, two at i); r does not depend on the one remaining founding choice; the two cycle sizes follow from one ratio with E6/E7 under E8 (unique among 36, end state only).
+- **Failed today (kept):** a sudden stabiliser hand-over; barriers during inflation (visible 0.69 of the inflation energy, dark 6e-7); every modulus of the fold as the thread's carrier; the brane-field origin of the potential.
+- **Not fixed by the pattern:** the two heights, the threshold constant, the thread's position.
+- **Real gaps:** the container during the first use; a home for the second use; the layers as 4D physics.
