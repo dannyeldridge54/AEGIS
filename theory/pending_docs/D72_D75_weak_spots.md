@@ -23941,3 +23941,47 @@ charge-1/2 relics. Since 2305.19155's three-generation vacua are also Pati-Salam
 **4. Prize board.** Mathematics and computation prizes are outside the unified fit (X by scope, not by ignorance). Its physics table agrees with rows 33, 36,
 38, 66, 86; one value differs: alpha_s 0.1158 there vs 0.1142 / 0.1147 in v4 — three quoted values for one prediction; reconcile in S6.
 **Count.** 100 rows. Remaining sweep: CURRENT_STATE, P3_ROADMAP, the Weave maps (shape ladder, mirror symmetries, inside/outside, forward/median), then S4, S5.
+
+## D2300 (28 Nov 2026) — Bridge Engine v1: 100 rows in one registry, eight checks in one pass [CENTRE, COMPUTED under PREREG_D2300; one run, no rerun]
+**Asked by Danny (10:42):** put everything into an engine like the rings and test it all at once. Tool: tools/bridge/bridge.py + rows.json. Lock pushed first
+(commit 8993e238). Result file: field_tests/results/d2300_bridge_engine.json.
+**Registry.** 100 rows: SPAN 45, SUPPORT 36, BREAKER 5, X 14. Only 16 rows have an engine test today; 70 span/support/breaker rows have none yet — that
+number is the real size of the remaining work, and the engine prints it every run.
+**Checks.**
+| Check | Result | Verdict |
+|---|---|---|
+| K1 scoreboard, no threshold | lnL = -9.796; 13 terms, 11 within 1 sigma, 12 within 2; alpha_s -4.22 sigma, theta12 +1.03 | PASS (reproduces D2284) |
+| K2 scoreboard with Btilde = -3.54 | lnL = -0.882, alpha_s = 0.11800 | PASS (exploratory input, no credit) |
+| K3 number-field lock | 13,624 integer maps of i: 0 land on rho, 1,304 land on i. Maps of rho landing on rho exist for |det| = 1, 3, 4, 7, 9, 12, 13, ... | lock i -> rho IMPOSSIBLE (confirms D2299) |
+| K4 rebuild Danny's 8-site chain | masses agree to 1.5e-12, endpoint weights to 4.7e-13 | PASS (package benchmark reproduced independently) |
+| K5 is that chain clockwork? | lowest mode is FLAT (all adjacent ratios 1.000, not 0.625); its mass is exactly m5 = 0.2 | FAIL -> correction D2298a |
+| K6 do the expansion parameters shrink? | instanton 4.3e-3 (rho), 1.9e-3 (i); gauge loop 2.8e-3; tilt 8e-7; string coupling 1.155 | 4 of 5 PASS; string coupling FAILS |
+| K7 instanton series of E_{3/2} | validation exact (E(tau) = E(-1/tau) to machine precision); successive-term ratios 0.0074, 0.0047, 0.0059 at rho and 0.0032, 0.0020, 0.0025 at i; all instantons together are -1.3% (rho) and +0.55% (i) of the zero-mode part | PASS |
+| K8 fair score (descriptive) | 11 terms within 1 sigma / 8 dials = 1.38; / 15 dials (with edge numbers) = 0.73 | — |
+**Honest reading of K8 (post-hoc breakdown, NOT in the lock, labelled as such).** Of the 13 terms, 7 are one-sided limits (r, gluino, proton, alpha drift,
+sum m_nu, m_bb, wino band) that we merely do not violate, and 6 are two-sided measurements (alpha_s, n_s, running, Delta N_eff, theta12, delta_CP). Of those
+6, four sit within 1 sigma. Four genuine matches against 8-15 dials is a ratio of 0.27-0.50: BELOW ONE. By the fairness rule of D2297 the bridge does not yet
+explain more than it puts in. Passing limits is necessary, not evidence. This is the single most important number the engine produced.
+**What the engine says about the frame.**
+- The step rule along the string-coupling direction is confirmed in the one place it is exact: the instanton tower shrinks by ~1/150 to 1/500 per step and
+  totals about 1% — the tail IS caught there (rows 6, 68 partly). The string-loop parameter itself does not shrink (K6), so anything not summed by E_{3/2}
+  remains uncontrolled: row 68 stays a BREAKER.
+- Row 18: i -> rho lock dead; rho -> rho maps exist beyond det 1 (Eisenstein norms 3, 4, 7, ...), which is what candidate T1' (D2299) needs.
+**Next for the engine.** Every new locked test gets a K-number and a row link, so the "no engine test" count falls run by run: T1' flux enumeration (rows 18,
+63, 64), basin/fork map (rows 6, 99), one formula sheet for the threshold (rows 3, 4, 21, 67, 91), more two-sided terms on the scoreboard (CKM, lepton
+masses, w0-wa, birefringence) so the fair score has a chance to rise honestly.
+
+## D2298a (28 Nov 2026) — Correction to D2298: Danny's layered chain is NOT clockwork [CENTRE, correction, from locked check K5]
+D2298 said the layered-scalar benchmark is "exactly this class" (clockwork) and that its tail is bounded by q^(-j). I had not read benchmark_model.py.
+It is a finite-volume discretisation of a FLAT interval on a geometrically spaced grid (interval lengths a0 q^j), with a bulk mass. K5: the lowest mode is flat
+across all sites (ratios 1.000) with mass exactly m5; nothing is localised by q. What IS geometric in the model: the grid, and hence the spread of the
+heavier masses (0.21 ... 1.73) and the endpoint weights (63% of an endpoint source sits in the HEAVIEST mode, 1.2% in the lowest). So:
+- WITHDRAWN: "the infinite tower sums to 1.641; everything past layer 8 adds 0.0009" as a statement about Danny's model. It is a property of a clockwork
+  chain, which this is not. The numbers are arithmetic for a different model.
+- STANDS: the literature result about clockwork (abelian only; exact zero mode) and the two-pier idea as a design option.
+- NEW, accurate statement: in Danny's model as coded the continuum limit is an ordinary flat interval; refinement must converge to the flat-interval
+  Kaluza-Klein spectrum, and the package's own fourth-pass audit lists that convergence test as missing. A geometric grid on a flat interval is a choice of
+  ruler, not physics, unless the geometry is warped. To make the layers physical the model needs either (a) warping (then the grid ratio is real) or (b)
+  clockwork couplings (phi_j - q phi_{j+1})^2. Test BU1 is done (K4, K5); BU1b: refine N = 8 -> 16 -> 32 at fixed total length and see whether the spectrum
+  converges to n*pi/L (if yes, q carries no physics in the present coding).
+Mistake type: checklist point 2 again — I matched on a description instead of reading the code. Checklist gains point 9: read the script before naming the model.

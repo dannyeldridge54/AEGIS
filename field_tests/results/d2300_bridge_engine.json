@@ -1,0 +1,377 @@
+{
+ "checks": {
+  "K1": {
+   "lnL": -9.795547038577341,
+   "n_terms": 13,
+   "n1": 11,
+   "n2": 12,
+   "pulls": {
+    "alpha_s": -4.22222222222222,
+    "n_s": 0.5713748369632459,
+    "r": 0.0,
+    "running": 0.522744360513014,
+    "dNeff": 0.3176470588235294,
+    "wino": 0.0,
+    "gluino": 0.0,
+    "proton": 0.0,
+    "alpha_drift": 0.0,
+    "sum_mnu": 0.0,
+    "theta12": 1.030967961172958,
+    "delta_CP": -0.020202020202020204,
+    "m_bb": 0.0
+   },
+   "verdict": "PASS"
+  },
+  "K2": {
+   "lnL": -0.8819766422068903,
+   "alpha_s": 0.11799600526848808,
+   "verdict": "PASS"
+  },
+  "K3": {
+   "maps_tested_from_i": 13624,
+   "i_to_rho": 0,
+   "i_to_i": 1304,
+   "rho_to_rho_by_absdet": {
+    "1": 372,
+    "3": 116,
+    "4": 116,
+    "7": 104,
+    "9": 52,
+    "12": 36,
+    "13": 56,
+    "16": 20,
+    "19": 24,
+    "21": 40,
+    "25": 20,
+    "27": 12,
+    "28": 24,
+    "31": 24,
+    "36": 20
+   },
+   "verdict": "lock i->rho IMPOSSIBLE"
+  },
+  "K4": {
+   "max_mass_diff": 1.461053500406706e-12,
+   "max_weight_diff": 4.730382752171636e-13,
+   "verdict": "PASS"
+  },
+  "K5": {
+   "adjacent_ratios": [
+    1.0000000000000004,
+    1.0,
+    1.0000000000000004,
+    0.9999999999999996,
+    1.0,
+    0.9999999999999998,
+    0.9999999999999987
+   ],
+   "clockwork_ratio": 0.625,
+   "flatness": 1.1102230246251565e-15,
+   "lowest_mass": 0.2,
+   "verdict": "FAIL"
+  },
+  "K6": {
+   "values": {
+    "Q_inst_rho": 0.004333420509983131,
+    "Q_inst_i": 0.0018674427317079893,
+    "Q_gauge": 0.0028420525552124167,
+    "Q_tilt": 8e-07,
+    "Q_string": 1.1547005383792517
+   },
+   "each": {
+    "Q_inst_rho": "PASS",
+    "Q_inst_i": "PASS",
+    "Q_gauge": "PASS",
+    "Q_tilt": "PASS",
+    "Q_string": "FAIL"
+   },
+   "n_pass": 4,
+   "n": 5,
+   "verdict": "FAIL"
+  },
+  "K7": {
+   "validation_diff": 0.0,
+   "rho": {
+    "terms": [
+     -0.1160412478453259,
+     0.0008622904191735724,
+     -4.024729934647088e-06,
+     2.3659721127943534e-08
+    ],
+    "ratios": [
+     0.0074308957821872055,
+     0.004667487710816071,
+     0.00587858601996314
+    ],
+    "inst_over_zero": -0.012786842638186139
+   },
+   "i": {
+    "terms": [
+     0.04961183302292577,
+     0.00015945439100057326,
+     3.2115941553957353e-07,
+     8.141673927727122e-10
+    ],
+    "ratios": [
+     0.003214039499949315,
+     0.0020141145911649365,
+     0.002535088038458551
+    ],
+    "inst_over_zero": 0.005540120213547884
+   },
+   "verdict": "PASS"
+  },
+  "K8": {
+   "n1": 11,
+   "n2": 12,
+   "n_terms": 13,
+   "dials_min": 8,
+   "dials_max": 15,
+   "score1_min_dials": 1.375,
+   "score1_max_dials": 0.7333333333333333,
+   "score2_min_dials": 1.5,
+   "score2_max_dials": 0.8,
+   "verdict": "DESCRIPTIVE"
+  }
+ },
+ "counts_by_bin": {
+  "SUPPORT": 36,
+  "SPAN": 45,
+  "X": 14,
+  "BREAKER": 5
+ },
+ "counts": [
+  {
+   "bin": "BREAKER",
+   "status": "conditional",
+   "n": 1
+  },
+  {
+   "bin": "BREAKER",
+   "status": "fail",
+   "n": 1
+  },
+  {
+   "bin": "BREAKER",
+   "status": "fit",
+   "n": 1
+  },
+  {
+   "bin": "BREAKER",
+   "status": "open",
+   "n": 2
+  },
+  {
+   "bin": "SPAN",
+   "status": "candidate",
+   "n": 5
+  },
+  {
+   "bin": "SPAN",
+   "status": "conditional",
+   "n": 2
+  },
+  {
+   "bin": "SPAN",
+   "status": "fit",
+   "n": 3
+  },
+  {
+   "bin": "SPAN",
+   "status": "have",
+   "n": 10
+  },
+  {
+   "bin": "SPAN",
+   "status": "none",
+   "n": 2
+  },
+  {
+   "bin": "SPAN",
+   "status": "open",
+   "n": 14
+  },
+  {
+   "bin": "SPAN",
+   "status": "partial",
+   "n": 9
+  },
+  {
+   "bin": "SUPPORT",
+   "status": "candidate",
+   "n": 6
+  },
+  {
+   "bin": "SUPPORT",
+   "status": "conditional",
+   "n": 2
+  },
+  {
+   "bin": "SUPPORT",
+   "status": "fail",
+   "n": 1
+  },
+  {
+   "bin": "SUPPORT",
+   "status": "fit",
+   "n": 1
+  },
+  {
+   "bin": "SUPPORT",
+   "status": "have",
+   "n": 2
+  },
+  {
+   "bin": "SUPPORT",
+   "status": "none",
+   "n": 2
+  },
+  {
+   "bin": "SUPPORT",
+   "status": "open",
+   "n": 14
+  },
+  {
+   "bin": "SUPPORT",
+   "status": "partial",
+   "n": 8
+  },
+  {
+   "bin": "X",
+   "status": "candidate",
+   "n": 1
+  },
+  {
+   "bin": "X",
+   "status": "parked",
+   "n": 13
+  }
+ ],
+ "breakers": [
+  {
+   "id": 62,
+   "label": "Kallosh-Linde: inflation lifts the volume (H/m32 = 2.2e7)",
+   "bin": "BREAKER",
+   "status": "fit",
+   "check": null
+  },
+  {
+   "id": 64,
+   "label": "D3 tadpole",
+   "bin": "BREAKER",
+   "status": "conditional",
+   "check": null
+  },
+  {
+   "id": 68,
+   "label": "g_s > 1: no controlled expansion at rho",
+   "bin": "BREAKER",
+   "status": "open",
+   "check": "K6"
+  },
+  {
+   "id": 72,
+   "label": "Exotics",
+   "bin": "BREAKER",
+   "status": "fail",
+   "check": null
+  },
+  {
+   "id": 76,
+   "label": "Species-gradient principle is assumed",
+   "bin": "BREAKER",
+   "status": "open",
+   "check": null
+  }
+ ],
+ "no_engine_test": [
+  1,
+  2,
+  5,
+  7,
+  8,
+  9,
+  10,
+  11,
+  14,
+  16,
+  19,
+  20,
+  21,
+  22,
+  24,
+  25,
+  26,
+  28,
+  30,
+  31,
+  33,
+  35,
+  37,
+  39,
+  42,
+  43,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  55,
+  56,
+  57,
+  58,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  69,
+  70,
+  71,
+  72,
+  74,
+  75,
+  76,
+  77,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  100
+ ],
+ "with_engine_test": [
+  3,
+  4,
+  6,
+  17,
+  18,
+  23,
+  27,
+  29,
+  32,
+  34,
+  54,
+  59,
+  67,
+  68,
+  78,
+  98
+ ]
+}

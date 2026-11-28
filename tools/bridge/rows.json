@@ -1,0 +1,702 @@
+[
+{
+"id": 1,
+"label": "One action / host fold",
+"bin": "SUPPORT",
+"status": "open",
+"check": null
+},
+{
+"id": 2,
+"label": "Compactification: explicit fold with 3 families",
+"bin": "SUPPORT",
+"status": "open",
+"check": null
+},
+{
+"id": 3,
+"label": "alpha_s -4.2 sigma (threshold Btilde)",
+"bin": "SPAN",
+"status": "candidate",
+"check": "K2"
+},
+{
+"id": 4,
+"label": "wino vs alpha_s lever",
+"bin": "SPAN",
+"status": "conditional",
+"check": "K2"
+},
+{
+"id": 5,
+"label": "CP phase source (gCP + tau_q)",
+"bin": "SPAN",
+"status": "open",
+"check": null
+},
+{
+"id": 6,
+"label": "rho vs i: both held by Zhinu",
+"bin": "SPAN",
+"status": "partial",
+"check": "K7"
+},
+{
+"id": 7,
+"label": "32 vs 8 dilaton mass ratio",
+"bin": "SUPPORT",
+"status": "open",
+"check": null
+},
+{
+"id": 8,
+"label": "Quark sector dial (conflicts with row 94)",
+"bin": "SPAN",
+"status": "open",
+"check": null
+},
+{
+"id": 9,
+"label": "Higgs mu / electroweak scale",
+"bin": "SPAN",
+"status": "open",
+"check": null
+},
+{
+"id": 10,
+"label": "Unchecked maths (perturbations, LaSalle, resonance, ADM)",
+"bin": "SUPPORT",
+"status": "open",
+"check": null
+},
+{
+"id": 11,
+"label": "dS tension / TCC",
+"bin": "SUPPORT",
+"status": "candidate",
+"check": null
+},
+{
+"id": 12,
+"label": "Hubble tension",
+"bin": "X",
+"status": "parked",
+"check": null
+},
+{
+"id": 13,
+"label": "Initial singularity",
+"bin": "X",
+"status": "parked",
+"check": null
+},
+{
+"id": 14,
+"label": "EFT positivity",
+"bin": "SUPPORT",
+"status": "open",
+"check": null
+},
+{
+"id": 15,
+"label": "Decoherence map complete positivity",
+"bin": "X",
+"status": "parked",
+"check": null
+},
+{
+"id": 16,
+"label": "Scalar trajectory through BBN",
+"bin": "SPAN",
+"status": "candidate",
+"check": null
+},
+{
+"id": 17,
+"label": "Layered-scalar link (q from the fold)",
+"bin": "SUPPORT",
+"status": "candidate",
+"check": "K5"
+},
+{
+"id": 18,
+"label": "Which modulus is tau",
+"bin": "SUPPORT",
+"status": "candidate",
+"check": "K3"
+},
+{
+"id": 19,
+"label": "Heterotic scale mismatch (void if IIB host)",
+"bin": "SUPPORT",
+"status": "conditional",
+"check": null
+},
+{
+"id": 20,
+"label": "SUSY-breaking mediation",
+"bin": "SUPPORT",
+"status": "open",
+"check": null
+},
+{
+"id": 21,
+"label": "Hypercharge normalisation k_Y",
+"bin": "SUPPORT",
+"status": "open",
+"check": null
+},
+{
+"id": 22,
+"label": "Gauge group and three families",
+"bin": "SPAN",
+"status": "partial",
+"check": null
+},
+{
+"id": 23,
+"label": "Three gauge couplings at M_Z",
+"bin": "SPAN",
+"status": "partial",
+"check": "K1"
+},
+{
+"id": 24,
+"label": "Charged-lepton masses, Koide 2/3",
+"bin": "SPAN",
+"status": "partial",
+"check": null
+},
+{
+"id": 25,
+"label": "Six quark masses",
+"bin": "SPAN",
+"status": "fit",
+"check": null
+},
+{
+"id": 26,
+"label": "CKM angles and phase",
+"bin": "SPAN",
+"status": "none",
+"check": null
+},
+{
+"id": 27,
+"label": "Neutrino splittings, angles, ordering",
+"bin": "SPAN",
+"status": "have",
+"check": "K1"
+},
+{
+"id": 28,
+"label": "Higgs mass, vev, top mass",
+"bin": "SPAN",
+"status": "none",
+"check": null
+},
+{
+"id": 29,
+"label": "Charge quantisation, anomalies, proton stability",
+"bin": "SPAN",
+"status": "partial",
+"check": "K1"
+},
+{
+"id": 30,
+"label": "Strong-CP angle",
+"bin": "SPAN",
+"status": "candidate",
+"check": null
+},
+{
+"id": 31,
+"label": "Baryon asymmetry",
+"bin": "SPAN",
+"status": "have",
+"check": null
+},
+{
+"id": 32,
+"label": "Dark-matter abundance and identity",
+"bin": "SPAN",
+"status": "have",
+"check": "K1"
+},
+{
+"id": 33,
+"label": "Dark energy size and evolution",
+"bin": "SPAN",
+"status": "partial",
+"check": null
+},
+{
+"id": 34,
+"label": "Inflation A_s, n_s, r, running",
+"bin": "SPAN",
+"status": "have",
+"check": "K1"
+},
+{
+"id": 35,
+"label": "Reheating to BBN, light elements",
+"bin": "SPAN",
+"status": "partial",
+"check": null
+},
+{
+"id": 36,
+"label": "H0 tension",
+"bin": "X",
+"status": "parked",
+"check": null
+},
+{
+"id": 37,
+"label": "Neutrino-mass sum vs cosmology",
+"bin": "SPAN",
+"status": "have",
+"check": null
+},
+{
+"id": 38,
+"label": "S8, A_L, curvature hints",
+"bin": "X",
+"status": "parked",
+"check": null
+},
+{
+"id": 39,
+"label": "Cosmic birefringence",
+"bin": "SPAN",
+"status": "have",
+"check": null
+},
+{
+"id": 40,
+"label": "Gravitational-wave backgrounds",
+"bin": "X",
+"status": "parked",
+"check": null
+},
+{
+"id": 41,
+"label": "PBHs, magnetic fields, early galaxies",
+"bin": "X",
+"status": "parked",
+"check": null
+},
+{
+"id": 42,
+"label": "Flatness, horizon, monopoles",
+"bin": "SPAN",
+"status": "have",
+"check": null
+},
+{
+"id": 43,
+"label": "Recover GR at tested scales",
+"bin": "SPAN",
+"status": "have",
+"check": null
+},
+{
+"id": 44,
+"label": "Quantum gravity UV completion, BH information",
+"bin": "X",
+"status": "parked",
+"check": null
+},
+{
+"id": 45,
+"label": "Arrow of time, why 3+1",
+"bin": "X",
+"status": "parked",
+"check": null
+},
+{
+"id": 46,
+"label": "Cosmological-constant problem proper",
+"bin": "X",
+"status": "parked",
+"check": null
+},
+{
+"id": 47,
+"label": "Measurement problem",
+"bin": "X",
+"status": "parked",
+"check": null
+},
+{
+"id": 48,
+"label": "Swampland checks",
+"bin": "SUPPORT",
+"status": "partial",
+"check": null
+},
+{
+"id": 49,
+"label": "Anomaly-free spectrum, tadpole, modular invariance",
+"bin": "SUPPORT",
+"status": "open",
+"check": null
+},
+{
+"id": 50,
+"label": "Stabilise ALL moduli",
+"bin": "SUPPORT",
+"status": "partial",
+"check": null
+},
+{
+"id": 51,
+"label": "Decouple vector-like exotics",
+"bin": "SUPPORT",
+"status": "open",
+"check": null
+},
+{
+"id": 52,
+"label": "SUSY breaking: scale, flavour and CP safety",
+"bin": "SUPPORT",
+"status": "partial",
+"check": null
+},
+{
+"id": 53,
+"label": "Radiative stability of fitted numbers",
+"bin": "SUPPORT",
+"status": "partial",
+"check": null
+},
+{
+"id": 54,
+"label": "Uniqueness: why this fold; dials vs predictions",
+"bin": "SUPPORT",
+"status": "open",
+"check": "K8"
+},
+{
+"id": 55,
+"label": "Forward predictions scored on new data",
+"bin": "SPAN",
+"status": "open",
+"check": null
+},
+{
+"id": 56,
+"label": "Independent replication",
+"bin": "SUPPORT",
+"status": "none",
+"check": null
+},
+{
+"id": 57,
+"label": "Independent expert review",
+"bin": "SUPPORT",
+"status": "none",
+"check": null
+},
+{
+"id": 58,
+"label": "Look-elsewhere accounting",
+"bin": "SUPPORT",
+"status": "partial",
+"check": null
+},
+{
+"id": 59,
+"label": "Layered-scalar audit items mapped",
+"bin": "SUPPORT",
+"status": "open",
+"check": "K4"
+},
+{
+"id": 60,
+"label": "What our audits have not imagined",
+"bin": "X",
+"status": "parked",
+"check": null
+},
+{
+"id": 61,
+"label": "S-T seam: fields doing two jobs",
+"bin": "SUPPORT",
+"status": "open",
+"check": null
+},
+{
+"id": 62,
+"label": "Kallosh-Linde: inflation lifts the volume (H/m32 = 2.2e7)",
+"bin": "BREAKER",
+"status": "fit",
+"check": null
+},
+{
+"id": 63,
+"label": "W0 origin",
+"bin": "SUPPORT",
+"status": "candidate",
+"check": null
+},
+{
+"id": 64,
+"label": "D3 tadpole",
+"bin": "BREAKER",
+"status": "conditional",
+"check": null
+},
+{
+"id": 65,
+"label": "Mirage / gaugino masses",
+"bin": "SUPPORT",
+"status": "conditional",
+"check": null
+},
+{
+"id": 66,
+"label": "alpha_s on the KL+GM branch; gluino 2.8-3.4 TeV",
+"bin": "SPAN",
+"status": "conditional",
+"check": null
+},
+{
+"id": 67,
+"label": "T1 threshold seam +0.044 (= rows 3-4)",
+"bin": "SUPPORT",
+"status": "fit",
+"check": "K2"
+},
+{
+"id": 68,
+"label": "g_s > 1: no controlled expansion at rho",
+"bin": "BREAKER",
+"status": "open",
+"check": "K6"
+},
+{
+"id": 69,
+"label": "mu-term",
+"bin": "SUPPORT",
+"status": "candidate",
+"check": null
+},
+{
+"id": 70,
+"label": "Dark SU(12) cannot be the dark force",
+"bin": "SUPPORT",
+"status": "fail",
+"check": null
+},
+{
+"id": 71,
+"label": "Dark-glueball safety",
+"bin": "SUPPORT",
+"status": "have",
+"check": null
+},
+{
+"id": 72,
+"label": "Exotics",
+"bin": "BREAKER",
+"status": "fail",
+"check": null
+},
+{
+"id": 73,
+"label": "Hidden-sector signals we do not explain",
+"bin": "X",
+"status": "parked",
+"check": null
+},
+{
+"id": 74,
+"label": "eta_B from the construction",
+"bin": "SPAN",
+"status": "partial",
+"check": null
+},
+{
+"id": 75,
+"label": "Collider predictions not in the forward lock",
+"bin": "SPAN",
+"status": "open",
+"check": null
+},
+{
+"id": 76,
+"label": "Species-gradient principle is assumed",
+"bin": "BREAKER",
+"status": "open",
+"check": null
+},
+{
+"id": 77,
+"label": "Dimension D at horizon exit",
+"bin": "SPAN",
+"status": "have",
+"check": null
+},
+{
+"id": 78,
+"label": "Tilt C needs chi > 0 and volume",
+"bin": "SUPPORT",
+"status": "partial",
+"check": "K6"
+},
+{
+"id": 79,
+"label": "One-loop signs",
+"bin": "SUPPORT",
+"status": "partial",
+"check": null
+},
+{
+"id": 80,
+"label": "Heterotic lens indices by analogy",
+"bin": "SUPPORT",
+"status": "open",
+"check": null
+},
+{
+"id": 81,
+"label": "Koide phase 2/9",
+"bin": "SPAN",
+"status": "open",
+"check": null
+},
+{
+"id": 82,
+"label": "Koide pole vs running",
+"bin": "SPAN",
+"status": "open",
+"check": null
+},
+{
+"id": 83,
+"label": "Modular S4 for TM1 is assumed",
+"bin": "SPAN",
+"status": "open",
+"check": null
+},
+{
+"id": 84,
+"label": "Quark thread, CKM phase with theta-bar = 0",
+"bin": "SPAN",
+"status": "open",
+"check": null
+},
+{
+"id": 85,
+"label": "Dark-energy thread start: 0.3% coincidence",
+"bin": "SPAN",
+"status": "open",
+"check": null
+},
+{
+"id": 86,
+"label": "Data prefer w < -1; coupling not detected",
+"bin": "SPAN",
+"status": "open",
+"check": null
+},
+{
+"id": 87,
+"label": "Dark/visible ratio; DM mass quoted 0.94 / 5.0 / 12.8 GeV",
+"bin": "SPAN",
+"status": "open",
+"check": null
+},
+{
+"id": 88,
+"label": "Cold dark sector (P-brane), portal",
+"bin": "SPAN",
+"status": "candidate",
+"check": null
+},
+{
+"id": 89,
+"label": "Dark photon in the dim strip",
+"bin": "SPAN",
+"status": "candidate",
+"check": null
+},
+{
+"id": 90,
+"label": "Asymmetry from inflaton -> N",
+"bin": "SPAN",
+"status": "have",
+"check": null
+},
+{
+"id": 91,
+"label": "Hypercharge fractional step, massless U(1)_Y",
+"bin": "SUPPORT",
+"status": "candidate",
+"check": null
+},
+{
+"id": 92,
+"label": "F-theory treatment at rho",
+"bin": "SUPPORT",
+"status": "open",
+"check": null
+},
+{
+"id": 93,
+"label": "BBN toolkit; lithium not solved by us",
+"bin": "SPAN",
+"status": "partial",
+"check": null
+},
+{
+"id": 94,
+"label": "Quark sector has no modular home (one spurion)",
+"bin": "SPAN",
+"status": "fit",
+"check": null
+},
+{
+"id": 95,
+"label": "Dark-energy thread: non-Kahler source only",
+"bin": "SPAN",
+"status": "open",
+"check": null
+},
+{
+"id": 96,
+"label": "T_R boxed; non-thermal leptogenesis",
+"bin": "SPAN",
+"status": "open",
+"check": null
+},
+{
+"id": 97,
+"label": "v/m_SUSY tuned (edge number)",
+"bin": "SPAN",
+"status": "fit",
+"check": null
+},
+{
+"id": 98,
+"label": "Honest input list I1-I8",
+"bin": "SUPPORT",
+"status": "have",
+"check": "K8"
+},
+{
+"id": 99,
+"label": "Branching layer: typicality and Born-rule tests",
+"bin": "X",
+"status": "candidate",
+"check": null
+},
+{
+"id": 100,
+"label": "Split-stack caveat: alpha_s a test only for one stack",
+"bin": "SUPPORT",
+"status": "partial",
+"check": null
+}
+]
