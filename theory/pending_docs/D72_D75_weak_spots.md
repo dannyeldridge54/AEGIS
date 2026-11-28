@@ -25185,3 +25185,22 @@ see and the stop at rho. The outward framework said the same in other words (U24
 **Lockable next (uses only what we hold):** replace the fitted thread by "quadratic bowl about i, soft direction only, start value free" and compare with
 the stored PC chi-square table for the thawing thread — if the fitted curve is already indistinguishable from a soft quadratic, the mirror costs nothing and
 removes a dial. Needs the fitted curve's parameters from the PC result files (read-only).
+
+## D2356a (28 Nov 2026) — CORRECTION to D2356 (and to D2352's "straight shot"): the thread ALREADY is the same function, and "dark energy fades at i" is already in our record — and published [CENTRE, correction; own notes D1626-D1638, D1641 area (line 16442), D1658 re-read; no search, no computation]
+**What I wrote:** the mirror "same function for field 2" is MISSING; the thread is "a fitted two-dial curve"; "V is zero at i so dark energy fades" is new.
+**What the record says (19-20 Nov, Danny's "reverse" idea, 15:05):**
+- D1626 "Genesis / reverse thread": the inflation plateau REUSED as late dark energy — the same shape at a far lower height, rolled down only now.
+- D1638: redone with the exact SERAPIS curve (the real function, not the shortcut); it can never go negative; "today is close to the thread's arrival".
+- Line 16442 (computed): the thread does not stop at rho; it settles at the image of i, where the curve is also exactly zero. "Inflation ends at rho; the
+  dark thread ends at i."
+- D1658: with the full-likelihood fits the universe still stops accelerating, later. Published: "The Reverse Thread", doi:10.5281/zenodo.24380387.
+- The PC runs scored exactly this ("W = Weave thread, 1 extra parameter": the start height; the second dial is Lambda's size).
+**So the mirror table reads 11 of 12, not 10:** the function row is PRESENT — one function, used twice, forward at the top (inflation, ends at rho) and in
+reverse at the bottom (dark energy, ends at i). The only missing mirror is the tilt. What stays open on the thread is its CARRIER (every Kahler-modulus
+carrier is excluded, D1906b) and the two heights (inputs) — not its shape.
+**Withdrawn:** D2356 items 2-3 as "new"; D2356's proposed "soft bowl" test (the exact curve is already what was fitted; nothing to replace); the
+"one dial fewer" remark. D2352's closing paragraph ("the straight shot for field 2 is the same function near i") was a rediscovery of D1626/D1638, not a step.
+**Mistake type:** effectiveness-checklist line 2 (is it already done?) — I did not grep "reverse thread" before writing a mirror table about the thread.
+**The pattern, now stated once with nothing of mine added:** one source at infinity; one function on the lattice; used twice in opposite directions
+(Danny: "scaled the other way"); the first use stops at rho, the second ends at i; each use has its own cycle, ladder top, leptons and dark-matter
+component (D2351, D2352, D2356); the layered scalar's layers are that same function's family above the lattice's edge (D2354).
