@@ -25072,3 +25072,25 @@ their own cycle (visible, dark), their own ladder top (E6, E7) and share the one
 inputs tied by a rule in v4, become one number (the shared ratio ~190) — a dial removed IF this is adopted. Every sector now has a column; the one object
 with no column left is the origin of the potential's form (term 7), which belongs to the source itself (the point at infinity).
 **Status.** Term 12 (after the roll): candidate strengthened; dark cycle size 40.3: rule -> candidate consequence. Not adopted into the scored model.
+
+## D2352 (28 Nov 2026) — Field 2 (the thread at i): which dark matter it couples to, and a check on the proposed source of its potential — one answer, one miss [CENTRE, lens first; own notes D2332/D2348/D2351; 1 search + 1 fetch; no computation]
+**Lens placement.** Field 2 sits at i with the dark cycle (D2350a, D2351). The 12.8 GeV dark baryon lives on that dark cycle; the wino is a visible-sector
+(superpartner) state. So the thread couples to the DARK BARYON, not the wino. This closes the D2348 gap as a requirement:
+"the dark-energy field couples to the dark-baryon share only (60-90% of the dark matter); the wino share (10-40%) is uncoupled."
+Consequence [estimate, linear scaling of the background effect with the coupled share — NOT taken from the paper]: to act like the literature's
+all-dark-matter coupling 0.054, the dark baryon needs beta ~ 0.054/f = 0.06-0.09. The PC run, when launched, must use a two-component dark sector
+(one coupled, one not) — the patched code of D1713 couples all of it. That is a code change to make BEFORE the run is worth doing.
+**Check on the source proposed in D2332** ("an inverse-power-law potential is what a confining dark gauge group produces").
+[peer-reviewed, Masiero-Pietroni-Rosati, "SUSY QCD and Quintessence", hep-ph/9905346; fetched] V = Lambda^(4+2g) Phi^(-2g)/2 with g = (N_c+N_f)/(N_c-N_f),
+i.e. exponent n = 2(N_c+N_f)/(N_c-N_f). [ours, from that formula] n > 2 for every N_c > N_f >= 1.
+The dark-matter-coupled fit that motivates the candidate has n = 0.62 +- 0.18 (2508.01759, D2332). So a condensing dark group of this standard kind gives an
+exponent at least 7 sigma (naive Gaussian reading of their error) above the fitted one. **MISS for that source.** The tracker candidate stays a
+literature-backed SHAPE with no source in our structure; "E7 condensate -> tracker" is not supported.
+**Step back (pattern).** Field 1's potential comes from the lattice function and stops at rho. The straight shot for field 2 is the SAME function near i,
+not a new potential from a new gauge group: near i the function has one light and one heavy direction (ratio 19.5, D2304) — a thawing direction is built in.
+Our measured record agrees with the direction of that: the thawing thread beats a constant on SPT/ACT (-5 to -7) and is only level on PR4 CamSpec (D2323);
+the tracker's gain in the literature is tied to one supernova set. So the lens says: keep the thawing thread as field 2 (it is the pattern), treat the
+tracker as a data-driven alternative without a home, and test what the pattern uniquely adds — the 19.5 lopsidedness (a second, heavy direction: an
+oscillating component) — against the likelihoods we hold. Requirement written; test to be locked next.
+**Status.** D2348 gap (which component) -> requirement fixed. Term 18: thawing thread = field 2 by the pattern (carrier still open: every Kahler
+carrier excluded, D1906b); tracker = alternative shape, source MISS.
