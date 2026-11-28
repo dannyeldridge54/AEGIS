@@ -25227,3 +25227,41 @@ for the two uses together is four numbers (two heights, the e-fold count's rehea
 What is NOT explained by the pattern, said once: (1) why this function (term 7); (2) the two heights; (3) why the thread starts where it does (1 in 100);
 (4) a carrier for the second use (every Kahler carrier excluded); (5) that the layers of the handed model are this function's family in 4D physics, not
 only in equations. These five are the whole remaining list on the structure side; the geometry question (D2349) sits under (4) and the stabiliser rows.
+
+## D2358 (28 Nov 2026) — Batch (Danny 16:00: "take care of as much as you can real quick"): five items in one pass [CENTRE; own notes first; 1 search + 1 fetch; hand arithmetic run in code, no locked run — all rows below are literature/estimate grade]
+**1. The thread's start (remaining item 3) — NULL.** Field 1 needs no tuned start because the plateau is an attractor. The reverse use has no such
+protection in our record: the field is frozen by the expansion from early times and its start is simply where it was left (D1626: "frozen at a = 1e-3");
+quantum kicks during inflation move a light field by only ~3e-6 [estimate], far less than the passing window (D1628: 0.8-1.5% of the viable range).
+Nothing in the pattern fixes it. Stays a tuned initial condition; said plainly.
+**2. A carrier for the thread (remaining item 4) — requirement sharpened by the pattern.** Every SIZE (Kahler) modulus is excluded because the volume
+couples to all matter (D1906a/b, coupling 0.354). The record itself runs the thread on a tau (D1644: "within the Re tau = 1/2 slice"), i.e. a SHAPE or
+coupling modulus, and v4 has exactly one free shape: U3, the i-side torus (h21 = 1; "the dark thread's end"). A shape modulus does not enter the volume, so
+the D1906 argument does not apply to it [reasoning; not a computed fifth-force number]. What it costs, stated: (a) fluxes normally fix shape moduli at a
+high scale — our own D508/D772 notes already require "a flux choice leaving U3" free; (b) U3 enters gauge couplings at one loop — the drift bound needs
+sequestering >~ 3e3 (D1749); (c) the neutrinos read U3, so a rolling U3 means slowly VARYING NEUTRINO MASSES — a consequence not in our record (no
+"mass-varying" entry found) and a known class in the literature [from memory: Fardon-Nelson-Weiner]. Requirement sentence for term 18's carrier:
+"the thread is the i-side shape modulus U3, left unfixed by flux, sequestered from the gauge couplings, moving the neutrino masses." Test rows to add:
+drift of neutrino mass with redshift vs cosmological sum-of-masses bounds; D2352's "couples to the dark baryon" must be re-derived for U3 (not done).
+**3. Row H2, p -> K nu (dimension five) — LIMIT-OK from a literature formula.** Hisano-Kobayashi-Kuwahara-Nagata, arXiv:1304.3651 (abstract + tool
+summary of eq. 19): lifetime ~ 4e35 yr x sin^4(2 beta) x (M_S/100 TeV)^2 x (M_HC/1e16 GeV)^2 at A_R = 0.1. With our scalars at 260 TeV:
+tan beta = 1: 2.7e36 yr; 2: 1.1e36; 4: 1.3e35 [computed from that formula; M_HC = 1e16 GeV assumed, higgsino at the scalar scale assumed].
+All above the bound quoted there (4.0e33 yr). Note: at tan beta = 4 this channel (1.3e35) is as fast as our dimension-six number (1.6e35 yr, term 17) —
+Hyper-K would then see the kaon channel alongside the pion one. UNTESTED -> LIMIT-OK (literature formula, two assumptions).
+**4. Distinctiveness (which predictions could ever count as evidence).** Nearest standard models' values are FROM MEMORY unless noted.
+| prediction | ours | nearest standard value | distinct? |
+| r | 4.3-4.4e-4 | Starobinsky-type plateau: 3-5e-3 (12/N^2) | YES — a factor ~8; a LiteBIRD-class detection at 3e-3 would rule us out |
+| n_s | 0.9698-0.9708 | Starobinsky 0.960-0.967 | weakly (0.004-0.010; needs sigma ~0.002) |
+| running | -9.1e-4 | -5 to -8e-4 for plateau models | no |
+| sin^2 theta12 | 0.318 | every TM1 model gives 0.318 | no (shared with the class) |
+| sum of neutrino masses | 0.0588 eV | minimum for normal ordering | no |
+| m_bb | 1.6-3.8 meV | generic normal-ordering range | no |
+| dark matter | 12.8 GeV dark baryon + 10-40% wino at 0.687 TeV | generic asymmetric dark matter ~5 GeV; thermal wino 2.8 TeV | YES — both numbers and the two-component split |
+| alpha_s | 0.1175 (conditional) | measured 0.1180 +- 0.0009 | only if the matter content is confirmed |
+| dark energy | thawing, w >= -1, fades | all thawing models | no (and the fading is untestable now) |
+| proton | 1.6e35 yr (pion), up to comparable kaon channel | generic unified-model range | no |
+Three predictions are distinctive: r, the 12.8 GeV state, the 0.687 TeV wino share. Everything else is shared with a wider class and cannot single us out.
+**5. Row K5, dark photon 0.3-1.5 GeV — partial.** Lifetime at our ceiling mixings (leptonic channel only, an upper bound on the lifetime): 1e-4 s at
+0.3 GeV, 2e-5 s at 1.5 GeV — far shorter than the ~1 s at which decays disturb element formation: LIMIT-OK on that count [computed]. The digitised
+beam-dump / collider / supernova exclusion map is NOT in the cloned repository (only direct-detection plots are); the full-map check is still owed and needs
+a table fetched. Row stays UNTESTED against the full map, with the element-formation part closed.
+**Counts.** Untested 25 -> 24 (H2). Remaining structural list: item 3 NULL (stays), item 4 sharpened.

@@ -158,7 +158,7 @@
 | ID | Item | Target | Standing |
 |---|---|---|---|
 | H1 | p → e⁺π⁰ | > 2.4e34 yr *file* | LIMIT-OK (1.6e35 yr) |
-| H2 | p → K⁺ν̄ (dimension-5) | bound | UNTESTED |
+| H2 | p → K⁺ν̄ (dimension-5) | bound | LIMIT-OK from literature formula: 1.3e35–2.7e36 yr for tan β 4–1 (D2358; M_HC = 1e16 GeV assumed) |
 | H3 | Monopoles | none | LIMIT-OK (diluted) |
 | H4 | Cosmic strings Gμ | bounds | NONE |
 | H5 | Domain walls from the Z3 at rho | none / safe | COND |
@@ -452,3 +452,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2349: the weak-coupling end of the working picture has a published Standard-Model geometry (2 of 4 needed properties). C5 COND. Untested 25.
 - D2350/D2350a/D2351: the lens = our own outward framework read inward (field 1 inflaton → ρ, field 2 thread → i, source at infinity). Locked test PASS: (E6,E8) visible + (E7,E8) dark with one shared ratio, the only one of 36 assignments (p = 0.028).
 - D2353–D2357: the layered scalar joins the lattice (tower onset = spectral edge 1/4, PASS as an identity); mirror table 12 of 12 — one function, two uses (inflation forward, the Reverse Thread in reverse), two knots, one source. Remaining structural list is five items: why this function; the two heights; the thread's 1-in-100 start; a carrier for the thread; the layers as 4D physics.
+- D2358 batch: thread's start NULL (stays tuned); carrier requirement = the i-side shape modulus U3 (varying neutrino masses follow); H2 LIMIT-OK; three distinctive predictions (r, 12.8 GeV, 0.687 TeV wino); dark-photon full map still owed. Untested 24.
