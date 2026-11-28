@@ -24957,3 +24957,12 @@ All couplings stay below 0.3 (limit fixed in the lock) for every M_ex: row E18 U
 Reported, not scored (the lock says this is not a unification test): the lighter the exotics, the wider the one-loop spread at 2e16 GeV (10.5 units at
 2.6e5; 1.6 at 1e14). If the exotics are light matter rather than a string-scale threshold, they sit high (>~1e13 GeV) or the spread must be absorbed
 elsewhere — a constraint to carry into the exotics row, not a result. Untested total: 30 -> 29.
+
+## D2347 (28 Nov 2026) — U2: one pass over three untested rows — all three limits satisfied (estimates) [CENTRE, COMPUTED under PREREG_D2347, one run]
+| row | quantity | worst case computed | limit | margin |
+| K8 | CMB energy injection, wino 687 GeV, share 40%, Sommerfeld x3 | p_ann = 3.9e-29 cm^3/s/GeV | 3.2e-28 | x8 |
+| F13 | mu -> e gamma, scalars at 2.6e5 GeV, maximal mixing | BR = 1.3e-16 (2.1e-15 with tan beta = 4 squared) | 1.5e-13 | x70 worst |
+| E6 | oblique T from the crossing-set exotics at 2.6e5 GeV, Yukawa 1 | 2.9e-6 | 0.1 | x3e4 |
+All three: UNTESTED -> LIMIT-OK (estimate). These are one-sided bounds met with room; they are not evidence. Inputs flagged from memory in the lock:
+f_eff = 0.3, the Sommerfeld bound 3, the MEG II limit 1.5e-13. Left UNTESTED on purpose: F7 Jarlskog (our value is not stored in an engine), H2 p -> K nu
+(needs a formula read from the literature). Untested total: 29 -> 26.

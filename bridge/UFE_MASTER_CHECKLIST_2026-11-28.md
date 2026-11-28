@@ -98,7 +98,7 @@
 | E3 | α(0), α(M_Z) | 1/137.036, 1/127.9 *file* | INPUT to running |
 | E4 | sin²θ_W(M_Z) | 0.23122 *file* | INPUT to running |
 | E5 | Unification scale and coupling | 1.07e16 GeV, α⁻¹ = 28.0 *file* | HAVE (derived chain) |
-| E6 | W, Z masses; ρ parameter; oblique S, T, U | PDG | SM (UNTESTED explicitly) NEW |
+| E6 | W, Z masses; ρ parameter; oblique S, T, U | PDG | LIMIT-OK, estimate: exotics' T ≈ 3e-6 (D2347) |
 | E7 | Z-pole observables, number of light neutrinos = 3 | PDG | SM NEW |
 | E8 | Higgs mass | 125.2 GeV *file* | COND (split SUSY, tan β 1-4) |
 | E9 | Higgs vev 246 GeV / hierarchy M_P/v | — | INPUT (I5, tuned) |
@@ -128,7 +128,7 @@
 | F10 | Strong CP θ̄ < 1e-10; neutron EDM | < 1.8e-26 e·cm *mem* | COND (θ̄ = 0 from weights) |
 | F11 | Electron EDM | < 4.1e-30 e·cm *file* | LIMIT-OK (5e-34 - 4e-33 est.) |
 | F12 | Flavour-changing neutral currents: ε_K, ΔM_d,s, B_s→μμ, b→sℓℓ, K→πνν̄ | data | SM (PeV scalars) UNTESTED |
-| F13 | Charged-lepton flavour violation: μ→eγ, μ→3e, μ-e conversion, τ decays | bounds | LIMIT-OK expected, UNTESTED |
+| F13 | Charged-lepton flavour violation: μ→eγ, μ→3e, μ-e conversion, τ decays | bounds | LIMIT-OK, estimate: BR(μ→eγ) ≤ 2e-15 vs 1.5e-13 (D2347); other channels not computed |
 | F14 | Proton mass, m_n - m_p, proton spin, proton radius | QCD | SM |
 | F15 | m_p/m_e = 1836.15 | — | NONE as a derivation |
 
@@ -215,7 +215,7 @@
 | K5 | Dark photon: mass 0.3-12.8 GeV, mixing ε ≲ 3e-9 to 8e-7 | beam-dump, collider, supernova, stellar bounds | UNTESTED against the full exclusion map |
 | K6 | Self-interaction σ/m | < ~1 cm²/g | LIMIT-OK (≤ 2e-3) |
 | K7 | Indirect: γ-lines, dwarf continuum, antiprotons, positrons | bounds | LIMIT-OK partly |
-| K8 | CMB energy injection | bounds | UNTESTED for the wino share |
+| K8 | CMB energy injection | bounds | LIMIT-OK, estimate: 3.9e-29 vs 3.2e-28 worst case (D2347) |
 | K9 | Small-scale structure: cores, satellites, Lyman-α | cold | SM-like |
 | K10 | Galaxy rotation curves, radial-acceleration relation, Tully-Fisher | data | NONE specific NEW |
 | K11 | Bullet cluster and cluster lensing | collisionless | SM-like |
@@ -447,3 +447,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - **Separate and unchanged:** the founding step (why the potential has its form) is ASSUMED; three routes closed this round (D2326, D2341, D2342), all at the dilaton's 1/(2 Im τ).
 - **Corrections made this round:** D2341 (brane-field origin withdrawn), D2344a (stabiliser wording), D2340 made conditional.
 - **Waiting on Danny:** the dark-energy tracker run on the PC (set up, not launched).
+- D2346–D2347: E18 PASS; K8, F13, E6 LIMIT-OK (estimates). Untested 26.
