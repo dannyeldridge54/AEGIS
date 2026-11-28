@@ -25328,3 +25328,22 @@ decaying-mediator map (beam dumps, colliders, supernova). Wrong tables for our r
 | 17 | evidence | three distinctive predictions (r, 12.8 GeV, 0.687 TeV) — wait for experiments |
 **Count.** Filled or eased today from this ledger: 6, 7, 8, 11, 12 (literature), plus the two cycle sizes (D2351) and the layer onset (D2354).
 Cannot be filled by any amount of work today: 1, 2, 3, 17. Fillable with a construction or a run: 4, 5, 9, 10, 13, 14, 15, 16.
+
+## D2361 (28 Nov 2026) — Ledger rows 9-10: ordinary parents of the hidden stabilisers during the roll — PARTIAL [CENTRE, COMPUTED under PREREG_D2361, one run; sizes estimated by hand beforehand (disclosed), masses not]
+Lens idea: each exceptional stack at a knot has an ordinary parent at the point at infinity (SO(10) -> E6, SO(12) -> E7, SO(16) -> E8; standard chains).
+| stage | visible cycle | dark cycle |
+| during the roll (parents) | (SO(10), SO(16)): size 17.28, modulus mass 3.1e14 GeV — HEAVY ENOUGH (need 5.7e12) | (SO(12), SO(16)): size 31.15, mass 4.4e11 GeV — too light by a factor 13 |
+| after arrival (D2351) | (E6, E8): size 19.65, mass 5.5e15 GeV | (E7, E8): size 41.30, mass 3.8e13 GeV |
+| jump at the hand-over | +14% in size | +33% in size |
+Verdict by the lock: PARTIAL. The visible cycle — the one the inflating field's sector sits on — is held during the roll by the parents, with the same
+shared ratio and no new number. The dark cycle is not: its modulus would be lighter than the expansion rate during inflation.
+**What this does to the ledger.** Row 9 ("hidden stacks of rank >= 9 during the roll"): the visible pair (8, 14) is close to but below D2317's "rank >= 9"
+rule of thumb and still passes when computed — row 9 for the visible cycle: CANDIDATE with a number. Dark cycle: FAILS as a heavy modulus; it would be a
+light spectator during inflation (its fluctuations and its later settling are then a row to check: isocurvature and a moduli-problem bound), or it needs a
+different parent. Row 10 (hand-over): both sizes jump upward at arrival (14%, 33%), so the stabiliser's constant W0 must be re-set at the hand-over
+(1.8e-4 -> 9.8e-3 visible) — the tuning is done twice, which D2348 flagged; now it has numbers. Not solved.
+**Step back (pattern).** The same rule now covers all four brane kinds: every knot-type brane (colour, weak, E6, E7, E8) has an infinity-type parent
+(I3, I2, SO(10), SO(12), SO(16)); the roll from the source to the knots turns parents into children. For the Standard-Model pair this is a published
+family (D2360); for the hidden stacks it is the standard enhancement chain, assumed here, not looked up this tick.
+**Not shown.** That these parent stacks exist in one geometry with the Standard-Model pair; matter on them (they must be matter-free to condense);
+the dark cycle's fate; the dynamics of the hand-over.
