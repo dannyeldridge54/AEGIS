@@ -1,0 +1,9 @@
+{"_source": "Danny's PC, C:/Users/Danny/ufe_data/weave_pc/results/pr4_*.json, read 28 Nov 2026 via the device link; full Cobaya minimisations (Planck PR4 / ACT DR6 / SPT-3G + DESI DR2 BAO + supernovae). chi2 = total at the best fit. L = LambdaCDM, W = Weave thread (1 extra parameter), C = CPL w0wa (2 extra).",
+ "runs": {
+  "camspec_desdovekie": {"L": 12258.388020307259, "W": 12258.51720845954, "C": 12247.423789560115},
+  "camspec_pantheonplus": {"L": 12033.265341065071, "W": 12029.887710956362, "C": 12021.088371995},
+  "camspec_union3": {"L": 10652.531872808822, "W": 10651.710120292028, "C": 10641.430282075105},
+  "spt_desdovekie": {"L": 1862.9309723940446, "W": 1856.3246776949175},
+  "spt_bo4_desdovekie": {"L": 1862.920745350023, "W": 1856.3440091712016},
+  "act_desdovekie": {"L": 1718.1994445546784, "W": 1712.992993830163}
+ }}
