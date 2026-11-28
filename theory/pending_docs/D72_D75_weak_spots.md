@@ -24452,3 +24452,16 @@ flavour rows would all have to be redone.
 **Status.** C10 holding the volume: MISS -> COND (a concrete, literature-backed mechanism with numbers; conditional on a 4D embedding and on Branch B).
 C13 control: MISS -> COND (same). C2 tadpole: COND, tension removed in this description. C19: requirement unchanged, now consistent. The price is paid
 at row B1/B4: choosing this route commits to Branch B and leaves inflation without its derived form.
+
+## D2320 (28 Nov 2026) — Can the branch choice be avoided? The two branches are one family, but the timing does not work [CENTRE, research; one fetch of the same paper; no computation]
+[peer-reviewed, Dasgupta-Mukhi hep-th/9606044, second read] All constant-coupling configurations are one family f = alpha phi^2, g = phi^3: for generic alpha
+the coupling tau is a FREE modulus and the gauge group is SO(8)^4 (Sen's branch; SO(8) has dual Coxeter number 6 — v4's visible rank); at alpha -> 0 the
+coupling is pinned at rho and a 9-dimensional branch opens on which seven-branes regroup into E-type clusters (E8 x E6 x SO(8) at the Z6 point).
+The branches meet where g has four triple zeros.
+Candidate bridge (tested by reasoning, FAILS): "inflation is the roll of tau along Sen's branch (Branch A), ending at rho where the E-type branch opens and
+its E6 + E8 condensates hold the volume (Branch B)". The geometry permits the sequence. But the volume must be held DURING inflation, when the groups are
+still SO(8)^4 with equal exponents (no racetrack) and a sigma = 21 (the light case, 1.6e8 GeV). The heavy stabiliser exists only after arrival. So the
+bridge does not remove breaker C10 for Branch A. Recorded so it is not re-proposed.
+Outcome: the choice stands. Default adopted (Danny said continue twice): Branch A remains the SCORED model (fit card D2314 and the 12 locked forward
+predictions are Branch-A numbers); Branch B is carried as the structural candidate (D2319). Open requirements accepted as written in D2318/D2319 unless
+Danny says otherwise. Round closed at goalposts: failing-with-requirement 2, conditional 5, assumed step open, 30 untested rows needing data or a spectrum.
