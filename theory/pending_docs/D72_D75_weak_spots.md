@@ -24817,3 +24817,18 @@ whether those branes carry no matter (pure gauge, needed to condense), the size 
 sets of gains and concentrates everything unsolved into ONE requirement: hold the volume while the branes are apart.
 **Recommendation (Danny decides):** keep A as the scored model; adopt "A then B" as the working structural picture (label: candidate); do not switch the
 scored threshold from fitted to geometric until the crossing content is read from an actual spectrum. Next structural target = volume during inflation.
+
+## D2339 (28 Nov 2026) — Both branches fitted at once (Danny: "do them both at once and see what the best parameters are") [CENTRE, COMPUTED under PREREG_D2339, one run]
+One likelihood (14 rows: 7 two-sided, 7 one-sided), three models, two versions of the n_s row (compressed 0.9728 +- 0.0029; full-likelihood 0.9707 with an ASSUMED width 0.0040).
+| model | dials | best tilt C | threshold | chi2 (7 two-sided) | score = lnL - (k/2) ln N |
+| A (threshold fitted) | 12 | 1.10e-6 (compressed) / 9.0e-7 (full) | -3.54 (fitted) | 1.63 / 1.64 | -16.65 |
+| AB ("A then B", threshold from the crossing geometry) | 11 | same | -3.10 (fixed) | 1.93 / 1.93 | -15.48 |
+| A0 (no threshold) | 11 | same | 0 | 19.46 | -24.2 |
+**Verdict by the rule fixed in the lock:** score(AB) - score(A) = +1.17 -> AB preferred (just past the "indistinguishable" line of 1): it loses 0.30 in chi2
+(alpha_s moves from 0.0 to -0.54 sigma) and saves one dial. Nothing else moves: the tilt and the threshold are independent in the fit.
+**Best parameters, both at once:** C = 9.0e-7 on the full-likelihood n_s (n_s 0.9708, r 4.4e-4, running -9.1e-4); threshold weight -3 (alpha_s 0.11751); all other dials as v5.
+Note: v5.1 adopted C = 8.0e-7 (n_s 0.9698-0.9706, D2324); this grid's optimum is 9.0e-7 but the difference is 0.003 in lnL per step and rests on an assumed
+width — no change to v5.1; the forward lock still owed should quote the range C = 8-9e-7.
+**Limits.** The score counts dials; it does not price the CONDITIONS on the geometric threshold (formula by analogy, hypercharge normalisation, crossing content
+not read from a spectrum). 7 two-sided rows is a small sample. Structural items (volume during inflation, origin of the potential) are untouched by this fit.
+**Status change.** Term 8: working picture = "A then B" (Danny 14:21), candidate. Term 11 stays CONDITIONAL; dial count 12 -> 11 conditional on it.
