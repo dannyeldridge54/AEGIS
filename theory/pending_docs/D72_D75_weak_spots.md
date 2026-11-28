@@ -24832,3 +24832,22 @@ width — no change to v5.1; the forward lock still owed should quote the range 
 **Limits.** The score counts dials; it does not price the CONDITIONS on the geometric threshold (formula by analogy, hypercharge normalisation, crossing content
 not read from a spectrum). 7 two-sided rows is a small sample. Structural items (volume during inflation, origin of the potential) are untouched by this fit.
 **Status change.** Term 8: working picture = "A then B" (Danny 14:21), candidate. Term 11 stays CONDITIONAL; dial count 12 -> 11 conditional on it.
+
+## D2340 (28 Nov 2026) — V1: holding the volume during the roll — the flatness condition of D2336 selects the KIND of stabiliser; two common schemes are excluded [CENTRE, algebra (ours) + own notes + 1 search, 1 fetch; no computation]
+**1. Algebra (ours, from D2336's analytic form).** V = mu^4/(8t^3) + |W0|^2/(2y 8t^3) = V_inf + m_3/2^2 (M_P = 1), since m_3/2^2 = e^K |W0|^2. So the
+flatness condition |W0|^2 << 2y mu^4 is exactly  **m_3/2 << sqrt(3) H during inflation**  (H = 5.7e12 GeV for V_inf^(1/4) = 4.9e15 GeV).
+With m_3/2 = 2.6e5 GeV (term 17) the spoiling piece is ~1e-15 of the plateau: satisfied with enormous room IF W0 stays at its late-time value.
+**2. Consequence.** Any stabiliser whose modulus mass is tied to the gravitino mass is excluded for the rolling stage: KKLT (needs m_3/2 >~ H) and the Large
+Volume Scenario (m_vol ~ m_3/2/sqrt(Vol)). The He-Kachru-Westphal escape (large <W> during inflation, D2037 area) is ALSO excluded here — large W is what
+tilts the plateau. What remains is a Kallosh-Linde-type supersymmetric racetrack, whose modulus mass is independent of m_3/2. That agrees with D2317.
+**3. Literature precedent (Hebecker et al., "Fluxbranes: Moduli Stabilisation and Inflation", arXiv:1207.2766, JHEP01(2013)095; tool summary of full text).**
+D7-brane-position inflation with the volume held in the Large Volume Scenario; gravitino parametrically heavier than H; inflaton potential a D-term; and they
+state our problem from the other side: with W0 != 0 a generic brane-position Kahler potential gives the inflaton a mass ~ m_3/2 (needs a shift symmetry,
+unresolved there). Their route (heavy gravitino + D-term energy) is not ours (light gravitino + F-term energy); it shows the trade-off is known.
+**4. Requirement sentence for term 12 during the roll (sharpened).** "A supersymmetric racetrack (two condensing groups, ranks >= 9 at sigma ~ 20, D2317) on a
+cycle whose branes do NOT take part in the motion that carries S, so that it exists before arrival at rho; modulus mass >= 5.7e12 GeV with m_3/2 << H."
+D2320's obstruction (on the K3 family all stacks are SO(8) with equal exponents until rho) stands for that family; in the 4D host E-type branes are forced
+generically (D2337), which is where such a spectator racetrack could live — NOT shown; and "S rolls" needs a definition when the coupling varies over the base.
+**Also noted (ties term 17):** small W0 is now needed twice — for the light gravitino after inflation and for the flat plateau during it. One tuned input
+doing two jobs is a consistency, not a derivation.
+**Status:** term 12 stays OPEN; the open piece is narrower (kind of stabiliser fixed; location not shown). No row standing change.
