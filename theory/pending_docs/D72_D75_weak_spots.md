@@ -24088,3 +24088,32 @@ that S can sit frozen at rho? Our own D1552/D1559 found exactly one such alterna
 E_{3/2}. That is the candidate to examine next, by reading those notes first (checklist point 2), then one search, then one locked comparison.
 **Convention note.** bridge/ground.py reports y^2 Hess(V0); D2271's masses are 2x that (kinetic term 1/(4y^2)); v4's are 2.25x D2271's. Three conventions,
 one physics; S6-type sheet should state one.
+
+## D2305 (28 Nov 2026) — Layer 3, first lens-and-fit: can a field other than S carry the plateau so S can sit frozen at rho? [CENTRE, research; one search + one fetch; own notes read first]
+**Loop restarted by Danny (11:00) on ONE track: ground-up order of D2304, starting at layer 3.**
+**Own record (D1552, D1559 — read first).** Two "strands" give the same plateau to 3e-5 in n_s and 0.2% in r: the GRADIENT strand of E_{3/2} (our potential)
+and the RATIO strand e/(e+1), e = lambda (E_2 - E_2(rho)), lambda = 0.063298, of E_2. The ratio form was the older SERAPIS-E postulate; with its own tilt it
+gives r = 5.22e-4 at n_s 0.9706 (vs 5.41e-4). Pairing rule s' = 2s - 1 (3/2 <-> 2). So an E_2 inflaton is already a tested twin of ours.
+**Literature home for E_2 of a torus shape.** [peer-reviewed, A. Basu, "The D^4R^4 term in type IIB string theory on T^2 and U-duality", arXiv:0708.2950;
+fetched] In eight dimensions the D^4R^4 coefficient is E_{5/2}(M)^{SL(3)} - 8 E_2(M^-1)^{SL(3)} * E_2(U)^{SL(2)}, with U the COMPLEX STRUCTURE of the torus;
+the R^4 coefficient is E_{3/2}(M)^{SL(3)} - 2 pi ln(U_2 |eta(U)|^4). The axio-dilaton sits inside the SL(3) matrix M (with the torus volume and B-field), not in U.
+**What this gives layer 3 (CANDIDATE "U-inflaton").**
+- A real field different from S — a torus shape modulus U — has E_2(U) as its own exact modular function, at the next order (D^4R^4) of the same expansion
+  whose first order (R^4) gave us E_{3/2}(S). So "S frozen at rho by an S-fold, U rolls on the E_2 plateau" is a structurally available reading, and our own
+  locked DUAL/HELIX runs already show its inflation numbers are the same as ours to well inside the data.
+- It would dissolve FORK-S: control at rho (S frozen, F-theory description) AND inflation (U).
+**What it costs — four things, stated before any enthusiasm.**
+1. The RATIO form is a postulate with no derivation (the gradient form at least has the species-scale literature behind it). The species-gradient form applied
+   to E_2 has approach y^-3, not y^-2 — a different rung with smaller r. Which form goes with U is not known. This moves the "one assumed step" (row 76); it does not remove it.
+2. E_2(U) comes multiplied by an SL(3) function of (S, volume): with S frozen the prefactor is fixed in S but still depends on the VOLUME — the same
+   inflation-versus-volume coupling as breaker 62, in a new place. Not obviously better.
+3. Endpoint clash: the ratio form has its zero only at rho (E_2 has its minimum at rho, a saddle at i). In v4 the only free shape modulus is U3, and it is
+   meant to END AT i for the neutrinos. So either U3 ends at rho and the neutrinos need a new home, or the inflaton is a shape modulus v4 does not have
+   (tori 1, 2 are frozen at rho by the twist). On the rigid Z6-II fold this candidate does not fit as it stands.
+4. The 8D result is for a plain T^2, 32 supercharges. Its survival in a 4D N = 1 orbifold is an extrapolation (same caveat our 10D lens already carries).
+**Verdict.** Layer 3: OPEN -> ONE CANDIDATE WITH A HOME IN THE LITERATURE AND FOUR NAMED COSTS. Not a fit yet. The decisive, computable sub-question is cost 3
+turned into a test: on a fold where the free shape modulus ends at rho (e.g. Z3-type torus left unfrozen, or a Z2 x Z2' fold with three free U's as in
+2305.19155), do leptons at rho and neutrinos at the i-image still have homes? And cost 1 as a number: gradient-of-E_2 (y^-3 rung) n_s and r from the existing
+DUAL/HELIX engine — if that rung is out of band, only the postulated ratio form can serve.
+**Next (one per tick, this track only):** L3-a locked: gradient-E_2 rung through engine F (n_s, r); L3-b the endpoint question on Z2 x Z2' (read 2305.19155 /
+2001.07972 for which U's are free and where vacua sit — they reported 62% at omega); then layer 4 under each branch of the fork.
