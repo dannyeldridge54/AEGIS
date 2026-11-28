@@ -411,3 +411,8 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - I12/I18 reheating: constraint recorded — inflaton decay must be weaker than gravitational strength (v4's D7 channel satisfies it).
 - K2 dark-matter mass: now MISS — 12.8 GeV used the non-supersymmetric count, but with v4's own heavy-neutrino scale the superpartners are present; recount needed (expected 5-11 GeV).
 - Totals: fails 7 (was 6); untested 30 (was 43).
+
+## Status updates after Batch B (D2316, 28 Nov)
+- C18 force threshold: COND (discrete) — reachable with 1 extra vector-like doublet pair (if the torus-area term is in the formula) or 3 (if not); 14-19% of scanned contents pass, so this is a spectrum question, not evidence.
+- E2 alpha_s: COND on that count (0.1177 or 0.1185, both within 1 sigma). C8 exotics: still MISS, now linked to C18 (same states).
+- Totals: fails 6; untested 30.

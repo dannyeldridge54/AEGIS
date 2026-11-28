@@ -24353,3 +24353,24 @@ numbers: consistency, not evidence. Engine ADOPTED C (1.25e-6) is not the optimu
 1 NEW MISS (K2: the dark-matter mass). Counting honestly: fails go from 6 to 7; untested from 43 to 30.
 **Remaining untested (30) need either data tables (current dark-photon / direct-detection limits; stellar and supernova bounds), a model decision (branch A
 or B), or their own derivation; none can be closed by arithmetic. They are assigned to batches B-D or to a data batch that needs Danny's OK for downloads.**
+
+## D2316 (28 Nov 2026) — Batch B: the force threshold is reachable from DISCRETE content — the fitted dial can become an integer choice [CENTRE, COMPUTED under PREREG_D2316, one run]
+Own record used: D1880/D1881 (two N = 2 planes of the Z6-II fold; physical normalisation), D2284 (target). E_rho = 1.03352, E_i = 1.05469 (recomputed).
+Content beyond the Higgs pair already in v4: extra vector-like doublet pairs (c = -9/7 each) and colour-triplet pairs (c = +9/7) on each plane; 144 contents.
+| Variant | Minimal content that brings alpha_s within 1 sigma | Btilde | alpha_s | Pull | Contents passing |
+|---|---|---|---|---|---|
+| P (as D1880: complex-structure part only), weight 0 | net THREE extra doublet pairs (any split over the two planes) | -3.99 to -4.07 | 0.1185-0.1186 | +0.55 to +0.65 | 20/144 = 13.9% |
+| P, weight -1 | net three triplet pairs | -4.01 | 0.1185 | +0.58 | 4/144 = 2.8% |
+| S (adds ln t_j, t = 4.49 — torus areas ASSUMED from sigma_vis) | ONE extra doublet pair on either plane | -3.26 to -3.29 | 0.1177 | -0.32 to -0.35 | 28/144 = 19.4% |
+Verdict by the locked rule: REACHABLE-DISCRETE.
+**Reading.** (1) Btilde need not be a continuous dial: it comes in steps of about 1.34 (variant P) or 3.3 (variant S), set by how many vector-like doublet
+pairs the visible stack's N = 2 sectors carry. One or three extra pairs land alpha_s inside 1 sigma. (2) This is NOT a derivation: 14-19% of the scanned
+contents pass, so hitting the target is not surprising by itself; what it buys is that the dial becomes a spectrum question with a yes/no answer. (3) It ties
+two checklist rows together: the "exotics" row (vector-like pairs not shown heavy, C8) and the threshold row (C18) are the same states seen twice — the
+vector-like doublets the model was trying to get rid of are exactly what alpha_s wants. (4) Which variant is right depends on whether the D7 threshold
+carries the torus-area logarithm. [from memory, UNVERIFIED: the Lust-Stieberger D-brane form does contain ln(T2 U2 |eta(U)|^4)]. If so, S is the right
+form and ONE extra doublet pair is the prediction — but t_j must then come from the stabilised geometry, not from my assumption.
+**Conditions carried.** (a) the v4 visible stack's actual N = 2 spectrum is not written down; (b) heterotic-form b' carried to D7 by analogy (D1881);
+(c) no control at g_s = 1.155; (d) proton decay and unification scale shift with the companion number Dtilde — not rescanned here.
+**Status.** Row C18 threshold: NONE -> COND (discrete, with a named test: count the vector-like doublet pairs in the N = 2 sectors of the visible stack, and
+fix the torus areas). Row E2 alpha_s: MISS -> COND on that count. Row C8 exotics: unchanged MISS, now linked. Fails: 7 -> 6 (alpha_s moves to conditional).
