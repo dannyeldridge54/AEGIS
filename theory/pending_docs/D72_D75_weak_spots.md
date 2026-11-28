@@ -24258,3 +24258,31 @@ and the decoupling temperature).
 **Section 7 standing.** 21 rows + C19, C20: settled 9; COND 5; UNTESTED 6 (K2 spectrum, K4 and K5 against newest limits, K8, N1/N2 edge, N4); NONE 2; X 3.
 Exit test ("one DM mass; dark-photon window checked against the exclusion map") NOT met: the mass is one locked number with a spectrum caveat, and the window
 check needs readable current limit tables (a data download — needs Danny's OK).
+
+## D2311 (28 Nov 2026) — Section 8 (late universe and gravity): statuses from locked notes [CENTRE, register; no search, no computation]
+**Dark energy (L1-L8).**
+- L1 size of Lambda: INPUT; one attempt to compute it was withdrawn (D1788 -> D1795). Parked as X.
+- L2/L3 evolution: three locked real-data runs. D1694 (BAO + SN + compressed CMB): thread delta-chi2 = -4.84 with ONE extra parameter (rule <= -4: SUPPORTED),
+  CPL -10.84 with two (w0 -0.820, wa -0.641). D1712 (full Planck, exact curve): -2.6 / -8.1 / -3.4 across the three supernova sets, short of w0wa. Reading on
+  file: the CMB distance prefers w < -1 at higher z, which a thawing field can never give. Today's DR2 literature numbers (D2303) put that preference below 3
+  sigma. Status: supported against LambdaCDM, behind CPL; honest "partly".
+- L6 coupling to dark matter: full-Planck CLASS test, NOT detected (D1725, locked verdict fix_fails). The "negative space from the coupling" derivation
+  (D1716/17) therefore has no data support.
+- L4 source: every Kahler-modulus thread FAILS Cassini by ~x6,000 (D1906, D1906a, D1906b: beta = -0.354 along any Kahler direction). Only a non-Kahler source
+  remains, and none is named. So the curve that fits (L2) currently has NO allowed physical carrier. Status NONE — this is the section's real gap.
+- L5 start value: 1-in-300 initial condition (D1642, C-start FALSE). NONE.
+- L7/L8: BAO and supernovae scored in the runs above; DR3 watch task active, forward rule locked (PREREG_WATCH_PURE_DR3).
+**Tensions (L9-L10, L12-L16).** H0 and S8 not solved (stated in the test battery as honest nulls). ISW, kSZ, cluster counts, time delays, variation of
+constants across the sky: nothing on file -> UNTESTED, low priority (the model is LambdaCDM-like there). L14-L15: X / SM.
+**Birefringence (L11).** Bridge locked (D403): beta^2 = 2.5e-3 (c_gamma/f)^2 (1 + w0) deg^2; observed 0.277 deg fixes c_gamma/f ~ 12 -> FIT, post-data.
+Carrier cycle unsettled since D1793 (the photon-axion needs its own cycle at Re T ~ 38.6). Forward ratio 0.997-0.999 locked.
+**Gravity (M1-M16).**
+- M6 alpha drift: D400 (locked) — a rolling modulus coupled through K to the Standard Model is EXCLUDED for every DESI-preferred history; this became filter
+  F1 (zeta <~ 3.6e-6). Our thread's zeta = 3.8e-10 passes only because it is assumed sequestered. LIMIT-OK, conditional on L4.
+- M1-M3 equivalence principle, PPN: same condition — pass if the thread is non-Kahler and sequestered; FAIL (x6,000) for any Kahler thread. COND on L4.
+- M5 short-range gravity, M7 moduli: LIMIT-OK / HAVE (lightest modulus >= 2.6e5 GeV, D1946). M8, M9, M11, M12: SM. M13 LIMIT-OK. M10 binary pulsars,
+  M14 fifth-force interferometry: UNTESTED (follow from the same coupling as M3; no separate number). M15 gravitational-wave backgrounds: "no walls, no
+  strings" argued; the inflationary and kination backgrounds never computed -> NONE. M16 X.
+**Section 8 standing.** 32 rows: settled or SM 13; FIT 1; partly 2; COND 4 (all four hang on L4); UNTESTED 6; NONE 4 (L4 source, L5 start, L9/L10 tensions,
+M15); X 4. Exit test ("thread source named or MISS") resolves to MISS-WITH-REQUIREMENT: a dark-energy carrier that is not a Kahler modulus, with slope ~0.95,
+sequestered from Standard-Model couplings. Until then four gravity rows are conditional and the dark-energy fit is a curve without a field.
