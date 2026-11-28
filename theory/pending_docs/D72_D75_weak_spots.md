@@ -23727,3 +23727,37 @@ model gives a number or mechanism today; "partial"; "none". Nothing here is a cl
 | 60 | Everything our own audits have not yet imagined | by definition open |
 **Count.** 60 rows. Roughly: have 9, partial 17, candidate 6, none/open 28. A single fit must eventually put a number in every "have/partial" row
 with fewer dials than rows; today the scoreboard covers 13 terms with the dials listed in bloom.json.
+
+## D2294 (28 Nov 2026) — Rows 18 and 1 together: which modulus tau is, and the host for H-ONE. Decision: type IIB orientifold with a flux lock S = M(tau) [CENTRE, research, CANDIDATE — permits, does not fix]
+**Checklist first (D2291).** Grepped our own notes before searching: D1535, D1540-D1554, D1583-D1592 already settle half of this.
+- [our record] The Zhinu plateau is built on the 10D IIB R^4 species scale Lambda^6 = 1/E_{3/2}: its tau is the IIB AXIO-DILATON (D1535). The s = 1 form
+  (N = -6 ln(2y|eta|^4), the one that belongs to a 4D Kahler/torus modulus) was tested in D1554 with N0 = 0 and does NOT inflate toward rho (INVALID row, stays so).
+- [literature, peer-reviewed: JHEP04(2025)041 = arXiv:2407.12081, re-read today] Casas-Ibanez build V from the s = 1 object only (eqs. 4.3-4.7; main example
+  type IIA on the Enriques CY, tau = torus volume modulus); E_{3/2} appears only as the 10D IIB example (eq. 2.2). They state the modulus "could be" Kahler,
+  complex-structure or dilaton — a PERMIT, not a derivation. No gauge thresholds in the paper.
+- So row 18 is answered by our own construction: the inflation tau is the IIB axio-dilaton S. The heterotic Z3xZ6 detour (D2282-D2292) put flavour on a
+  Kahler T and the scale on the heterotic dilaton — a different field from S. Same symbol, different field (checklist point 7). That is the root of rows 18-19.
+**New ingredient (one fetch).** [literature, preprint with journal version: arXiv:2305.19155, Kobayashi-Otsuka et al., "Flavor, CP and metaplectic modular
+symmetries in type IIB chiral flux vacua"] On IIB T^6/(Z2xZ2') orientifolds with magnetised D-branes:
+  (i) the modular FLAVOUR symmetry acts on the torus complex structure tau (Yukawas = theta functions, weight 1/2, metaplectic);
+  (ii) W = 0 supersymmetric fluxes fix the axio-dilaton as a Mobius image of it, <S> = (r tau + s)/(u tau + v), integers from flux quanta;
+  (iii) flux vacua cluster on the fixed points, tau = omega (our rho) most often (62.3% / 40.3% for the two flux caps quoted), and three-generation
+       Pati-Salam / left-right models are also peaked there; (iv) CP is the outer automorphism (GL(2,Z)), unified with flavour as an eclectic group;
+  (v) Kahler moduli are fixed separately by non-perturbative effects and can slightly break the Z3.
+**Candidate H-ONE' (replaces the weakly coupled heterotic form of H-ONE).** One IIB toroidal orientifold; ONE complex number tau_cs at an elliptic point;
+flavour reads tau_cs directly, inflation/species scale reads S = M(tau_cs). What this would buy, row by row:
+  - row 18 (which modulus): two fields, one number — tied by fluxes rather than assumed equal. CANDIDATE.
+  - row 19 (scale mismatch, D2292 needed Dtilde ~ -40): absent in IIB — the string scale is set by the volume, not by the gauge coupling. CLOSED IF host adopted.
+  - row 5 / D2290 (small neutrino-modulus offset): item (v) is a named source of a small Z3-breaking shift. CANDIDATE (size not computed).
+  - rows 3-4 (Btilde ~ -3.5): D7 thresholds have the same b^{N=2} ln(Re T |eta(U)|^4) form (our line D-notes ~22625), so the D2284 target carries over. OPEN number.
+  - Pati-Salam: matches the project's older Z2xZ6' PS track.
+**What it does NOT do (honest).** (a) M is an integer matrix but in general det M != 1: then S = M(rho) lies in Q(sqrt(-3)) but is NOT an SL(2,Z) image of
+rho, and E_{3/2} is critical only at images of i and rho. H-ONE' therefore needs det M = 1 (or S landing on an image anyway) — a NECESSARY condition, untested.
+(b) The paper's explicit flavour example has 4 generations; three-generation statements are statistical. (c) Z2xZ2' has no Z3 twist: the Orbifolder Z3xZ6
+models (D2283) do not transfer; they stay as a heterotic comparison, not the host. (d) The plateau prefactor problem (D1541, D1584: P3-L is still a postulate)
+is untouched by any of this. (e) Kallosh-Linde decline the species-scale assumption altogether (D1535).
+**Tests made clear (next ticks).** T1 [locked computation]: enumerate integer flux matrices in the 2305.19155 parametrisation with tau = rho, tadpole within
+their cap, and count how many give S in the SL(2,Z) orbit of rho (or of i). PASS if at least one three-generation-compatible solution exists; FAIL otherwise.
+T2: size of the Kahler-sector Z3 breaking vs the neutrino offset wanted in D2290 (|u| scale), estimate only.
+**Status.** Row 18: none -> CANDIDATE with a clear test (T1). Row 19: -> conditional close. Row 1 (host): DECISION = IIB orientifold with flux lock,
+conditional on T1. Sources tagged: 2407.12081 peer-reviewed; 2305.19155 preprint/journal; own notes D1535-D1592, D2292.
