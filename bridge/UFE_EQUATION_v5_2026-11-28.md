@@ -60,7 +60,7 @@ Four-dimensional N = 1 supergravity on a type IIB six-fold-twisted fold (Z6-II c
 | 16 | Quark sector: one spurion |u| = 0.0266 | **FITTED**, no geometric home | CKM + masses | fits by construction |
 | 17 | Soft terms: m₃/₂ = 2.6e5 GeV, wino 0.687 TeV, gluino 4.93 TeV, v/m_SUSY | **DERIVED chain from W₀ + 1 tuned INPUT** | collider limits; proton 1.6e35 yr | inside all limits |
 | 18 | V_DE(φ): dark-energy field (2 dials: Λ's size and the start) — the SAME function as inflation, run in reverse at low height, ending at i (the Reverse Thread, D1626/D1638, published) | **Shape from the same function; heights INPUT; carrier requirement: the i-side shape modulus U₃, unfixed by flux, sequestered, moving the neutrino masses (D2358) — not shown** | full CMB+BAO+SN likelihoods (on the PC) | thawing thread: +0.1 to −3.4 vs constant on Planck PR4, −5 to −7 on SPT/ACT; free two-parameter fit −11 to −12. By the lens the thread is field 2 at i and couples to the dark baryon only, not the wino (D2352); the PC code must be made two-component before a run. The tracker's proposed source (a condensing dark group) gives exponent > 2 against the fitted 0.62 ± 0.18: MISS (D2352). Candidate (D2332): dark-matter-coupled tracker field (literature: −12.4, coupling 0.054) — a dark-sector scalar, not a volume modulus; the PC run to test it is set up but not launched |
-| 19 | Dark photon, portal scale M | **INPUT window** | mixing 3e-9 … 8e-7 at 0.3-12.8 GeV | open per 2024 tables |
+| 19 | Dark photon, portal scale M — mixing from strings with one end on the visible stack and one on the dark stack (mechanism: arXiv:0803.1449; D2366); fits our window only if those states are paired with splitting 3e-6–1e-3 | **INPUT window, mechanism named** | mixing 3e-9 … 8e-7 at 0.3-12.8 GeV | open per 2024 tables |
 
 **Both branches fitted at once (D2339).** Best parameters: C = 9.0e-7 (n_s 0.9708, r 4.4e-4), threshold weight −3 from geometry (α_s 0.1175); χ² = 1.93 on seven two-sided rows with 11 dials, against 1.63 with 12 dials when the threshold is fitted.
 
@@ -121,6 +121,8 @@ One tile of the lattice has three special points; everything in the table above 
 ## 6. The whole on one page (28 Nov, 16:20 — written at Danny's request; every line carries its standing)
 
 **In words.** There is one source: the point at infinity of a lattice. One function lives on that lattice. It is used twice, in opposite directions. Used forward at the top of the energy scale it is inflation, and it stops at the knot ρ. Used in reverse at the bottom it is the dark energy acting now, and it is heading for the other knot, i. Each use has its own cycle, its own ladder of forces ending in E6 or E7 under a shared E8, its own leptons (charged at ρ, neutrinos at i) and its own dark matter (the wino share, the 12.8 GeV state). Everything at a knot has an ordinary parent at infinity; nothing jumps on the way. The layered scalar is the same function's family of standing patterns. The stabiliser is the container: it pins the sizes of the six folded dimensions. The observer is a position on the second use: "you are here".
+
+**As a history (D2366).** source at infinity → S rolls forward, stops at ρ → heat, matter → φ runs the same function in reverse → now. One path, two ends; the only hand-set numbers sit at the ends (the heights at the start, the position at the end). The outward tail never has to be caught: it sums to about 1% and the rest is a bounded remainder.
 
 **In one line.**
 

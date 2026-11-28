@@ -25409,3 +25409,25 @@ S forward to rho, phi in reverse to i. Standing table: lattice and E derived; F 
 part; heights inputs; phi's position tuned (interpretation: the observer); cycles/ladders locked hit p ~ 0.03; parents->children published for the
 Standard-Model pair; V_hold during the roll partial with a failed sudden hand-over; alpha_s conditional; layers an identity; fit chi2 1.93 / 11 dials;
 three distinctive predictions.
+
+## D2366 (28 Nov 2026) — Danny 16:17: write it as a track from the Big Bang, not an outward chase — "how our string got pulled through the quantum field ... the other end attached to the dark photon, ours to the photon" [CENTRE; record first (D2297 bridge frame, D139, D1659, D2100 area lines 22083-22094); 1 search + 1 fetch (Abel-Goodsell-Jaeckel-Khoze-Ringwald, arXiv:0803.1449, abstract); one labelled estimate; no locked run]
+**1. The history form (nothing new computed — a way of writing what we have).** The model is not a sum over ever-higher layers; it is ONE path with two ends:
+    start: the source (the point at infinity)  ->  S rolls forward, stops at rho  ->  heat, matter  ->  phi runs the same function in reverse  ->  now ("you are here")
+Every quantity is a function of position along that path; the two ends are the only places anything is put in by hand (the heights at the start, the
+position at the end). What lies "further out" never has to be caught: the function's own tail terms shrink by 0.002-0.007 per step and sum to about 1%
+(term 2), and the bridge frame already parks the rest as a bounded remainder (D2297). So the outward-infinity problem is replaced by two end conditions.
+"The string pulled through the field" = this path through the lattice; by D2355 it crosses about one layer between the sky we see and the stop at rho.
+**2. The string with two ends: photon and dark photon (term 19) — a mechanism the record had flagged but not used.** In the brane picture a string has two
+ends, and each end sits on a brane. A string with one end on the visible stack (where the photon lives) and the other on the dark stack (where the dark
+photon lives) is charged under BOTH; such states are exactly what generate a mixing between the two photons [literature: "the exchange of heavy
+messengers", arXiv:0803.1449 abstract; our own D2100-area note already cites it: "vector-like states plus massive string modes generate kinetic mixing"].
+So Danny's sentence is the standard mechanism for the dark photon's mixing, and in the lens it is the SAME kind of object as the quark-doublet pair of
+term 11: a state charged under both fields. Term 11's pair spans colour and weak; this one spans light and dark.
+**Size check against our window [estimate; one-loop formula eps ~ (e g_D/16 pi^2) x (log of the messengers' mass ratio), from memory].** With the dark
+coupling 0.022 the prefactor is 1.0e-3. Our allowed window (ceilings 3.5e-9 at 0.3 GeV, 3.9e-8 at 1 GeV, 9.8e-7 at 5 GeV, D2323) then needs the log
+factor to be 3e-6 to 1e-3: the two-ended states must come in nearly degenerate pairs, split by a few parts in a million to a part in a thousand. A bare
+prefactor-size mixing (1e-3) is excluded by colliders (D1659). So the mechanism fits only if the stretched states are almost exactly paired — which is
+what unbroken or softly broken symmetry between them gives, and the splitting is then a NEW number tied to how that symmetry breaks. Not derived.
+**What this changes.** Term 19: "input window" -> "input window with a named mechanism (two-ended strings between the visible and dark stacks) and a
+requirement (pair splitting 3e-6 to 1e-3)". The portal that shares the matter asymmetry (term 6) is the same family of states — to be checked, not assumed.
+**What it does not do.** It does not "resolve it all": the function (term 7), the heights and the stabiliser's coefficients are untouched by it.
