@@ -23761,3 +23761,39 @@ their cap, and count how many give S in the SL(2,Z) orbit of rho (or of i). PASS
 T2: size of the Kahler-sector Z3 breaking vs the neutrino offset wanted in D2290 (|u| scale), estimate only.
 **Status.** Row 18: none -> CANDIDATE with a clear test (T1). Row 19: -> conditional close. Row 1 (host): DECISION = IIB orientifold with flux lock,
 conditional on T1. Sources tagged: 2407.12081 peer-reviewed; 2305.19155 preprint/journal; own notes D1535-D1592, D2292.
+
+## D2294a (28 Nov 2026) — Correction to D2294: the IIB host is not new; UFE v4 already lives there [CENTRE, correction]
+D2294 presented "type IIB orientifold" as a fresh host decision. Sweep of the project docs (WHOLE_MAP, FRONTIER, ENDPOINTS, HIDDEN_SECTOR, all 22 Nov) shows
+UFE v4 is ALREADY a IIB Z6-II orientifold with the axio-dilaton S at rho (g_s = 2/sqrt3), D7 stacks on T_vis, a dark SU(12), KKLT/KL stabilisation.
+So D2294's real content is narrower: (1) it ends the heterotic detour as host (rows 18-19); (2) it adds ONE new ingredient to v4 — the flux lock
+S = M(tau_cs) of arXiv:2305.19155 as the reason flavour and inflation share a number. Caveat that D2294 missed: v4's Z6-II is RIGID (few or no complex-structure
+moduli), while 2305.19155 works on Z2xZ2' with three free tau's. Whether the lock exists on Z6-II (where tau_cs is frozen at rho by the twist itself, so the
+"lock" may be automatic or empty) is the first thing T1 must settle. Mistake type: checklist point 2 (grep own notes) applied to D-notes but not to project docs.
+Checklist gains point 8: before any "decision", read WHOLE_MAP / FRONTIER / ENDPOINTS.
+
+## D2295 (28 Nov 2026) — Doc-by-doc sweep, part 1 (4 of 85 project docs): rows the 60-row table was missing [CENTRE, register]
+Read in full: WHOLE_MAP_2026-11-22, FRONTIER_2026-11-22, ENDPOINTS_2026-11-22, HIDDEN_SECTOR_2026-11-22. Rows 49-54 of D2293 named these areas only as
+headings; v4's concrete, numbered failures were not in the table. Added (status as recorded in those docs, not re-tested):
+| # | Row | Status in v4 docs | Lead on file |
+|---|---|---|---|
+| 61 | S-T seam: S both inflates and fixes g_s; T_vis is both gauge coupling and stabilised cycle (D2036-D2048) | structural, VERIFIED as the common root | split roles; D2294 flux lock is one way to split S |
+| 62 | Kallosh-Linde: H_inf/m_3/2 = 2.2e7; KL racetrack m_sigma = 1.6e8 GeV still << H_inf | FIT only (beta = 0.019 knob, D2070-71) | inflation sector that does not lift the volume |
+| 63 | W0 origin (5.6e-9 / racetrack-tuned): five routes failed | FAIL | B1: R-symmetry at rho gives W0 ~ eps^k and mu ~ m_3/2 together (MiniLandscape 0812.2120) |
+| 64 | D3 tadpole: |M| = 9 family flux costs 46, budget 4-6 (D2075-76) | FAIL | B2: families from intersections, not flux |
+| 65 | Mirage / gaugino masses: single KKLT gives 12 TeV; KL racetrack on T_vis repairs at cost B/A = 0.057 | CONDITIONAL (D2091) | derive B/A from N = 6, N' = 7 condensates |
+| 66 | alpha_s: -4.3 sigma generic; -1.7 to -2.0 sigma on the KL+GM branch (m_3/2 ~ 0.13 PeV, tan beta ~ 1.9) | CONDITIONAL | same branch; prediction gluino 2.8-3.4 TeV, wino 0.67-0.70 TeV |
+| 67 | T1 threshold seam (+0.044): explicit Z6' thresholds overshoot x15-140 | FIT | this is the SAME object as today's Btilde target (D2284) — must be one number, not two |
+| 68 | g_s = 2/sqrt3 > 1: no weakly coupled SL(2,Z) frame at rho (D2058, D2073) | settled as fact; control of the EFT open | non-perturbative E6/E8 monodromy point |
+| 69 | mu-term: mu = (1 +- 1/x) m_3/2 (D2087) and the mu_W/mu knob (D2100) | partly derived | B1 or B4 (D(-1)/E3 instanton, S_inst ~ 27) |
+| 70 | Dark sector split: SU(12) confines at 2e12-2e13 GeV, so it cannot be the perturbative dark force alpha_D = 0.021 (D2098) | CONFLICT | a separate dark U(1); 12.8 GeV asymmetric DM |
+| 71 | Dark-glueball safety of every confining hidden factor (1609.02151) | SAFE for listed stacks | recheck after any host change |
+| 72 | Exotics: mirror-ring size rule (<= 1/2 visible, D2097); exotic-free scan | open (overlaps row 51) | B3 |
+| 73 | Hidden-sector markers we do NOT explain: X17 (not protophobic), GC GeV excess, 3.5 keV line, mirror neutrons excluded | none claimed — recorded as non-fits | watch only |
+| 74 | Baryon asymmetry value eta_B from the construction (others miss by 1e4) | partial (leptogenesis yield in twin-ladder shared list) | tie to D (dilution) |
+| 75 | Collider-scale forward predictions from v4 (gluino 2.8-3.4 TeV, wino LSP ~0.7 TeV) are not in the D2268 lock list | missing from the lock | add to a new forward lock, do not edit D2268 |
+**Cross-links found (the useful part).** Row 67 = rows 3-4 (Btilde): two notations for one threshold; reconcile +0.044 with Btilde = -3.54 on one formula sheet.
+Row 63's B1 (rho is an R-symmetric point) and D2290's small offset from the fixed point are the same kind of object (a small delta-tau): one epsilon might set
+W0, mu AND the neutrino offset — candidate tie, numerology-level until locked (WHOLE_MAP gives |delta tau| ~ 1e-5 for W0; D2266 wants |u| ~ 0.2 for
+neutrinos — these differ by 1e4, so NOT obviously one number; recorded so it is not re-proposed carelessly).
+**Count.** 75 rows. Sweep continues: next WEAVE_POSTULATES, SERAPIS_FINAL_EQUATION, DERIVATION_PLAN, BREAKTHROUGH_CHART, PRIZE_BOARD, Z2Z6P checklist,
+CURRENT_STATE, P3_ROADMAP; then the 30 layered-scalar audit items (row 59); then TorsionLambda F(a).
