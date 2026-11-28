@@ -25000,3 +25000,36 @@ the type IV / type III of the non-Higgsable class.
    small tan beta (v4: 1-4) needs. The tension recorded earlier came from the strongly coupled Yukawa literature; at the weak-coupling end it eases. Not resolved.
 4. Hypercharges of the exotics in D2346 were assumed Standard-Model-like; this model gives a definite hypercharge generator to check against. Not done.
 **Verdict:** the one object does not exist ready-made. 2 of 4 properties are in print; (iii) and (iv) are ours to show.
+
+## D2350 (28 Nov 2026) — The lens (Danny 15:10): two fields and the lattice that runs through infinity — all previous work re-sorted by it [CENTRE, review; no search, no computation; facts cited to earlier notes, pattern statements labelled]
+**The lens stated exactly.** The lattice is the modular tiling of the coupling's half-plane. One tile has exactly three special points: rho (turn by a
+third, "field 1"), i (turn by a half, "field 2"), and the point at infinity (the cusp, where the tiling runs out to weak coupling). Every seven-brane type
+belongs to one of the three [standard Kodaira classification; rho and i columns verified in D2328 and again in D2344; cusp column = the I_n / I_n* series,
+"minimal coupling 0", D2344]:
+| | at infinity (cusp) | at i (field 2) | at rho (field 1) |
+|---|---|---|---|
+| branes / groups | ordinary stacks I_n, I_n*: SU(N), Sp(N), SO(2N) | type III -> SU(2); E7 | type IV -> SU(3); E6; E8 |
+| coupling | weak | 1 | 2/sqrt(3) |
+| the function E(S,3/2) (terms 1-4) | plateau: V -> 1 - 7.30/y^2 | zero of V, mass ratio 19.5 (lopsided) | zero of V, isotropic |
+| inflation (5, 9, 10) | where it happens | 69% of all paths end here (D1674) | where OUR path ends; the tilt multiplies E - E(rho) |
+| forces (11, 13) | weak-coupling Standard Model with I_3 x I_2 (D2349) | weak force | colour; control question lives here |
+| matter (14-16) | — | neutrinos (TM1, the i-image) | charged leptons (Koide, rungs 0/1/2 = the three turns) |
+| quarks, threshold | — | quark doublets carry BOTH charges: they sit where field 1 meets field 2. D2348: the whole alpha_s shift comes from the one pair that belongs to both; matter belonging to one field only cancels. | (same cell — the crossing) |
+| stabiliser (12) | ranks >= 9 needed during the roll (D2344a) | E7 unused | E6 + E8, 5e15 GeV (D2319) |
+| dark sector (6, 18, 19) | NO PLACE ASSIGNED | NO PLACE ASSIGNED | NO PLACE ASSIGNED |
+**What the lens does in one line each (pattern unless marked).**
+1. "A then B" IS the lens: the field rolls from the point at infinity to rho, and the branes change type with it — cusp-type (I_3, I_2) to rho-type and
+   i-type (IV, III). D2344 (no exceptional branes at infinity), D2345 (IV and III appear at finite coupling), D2349 (the cusp-type Standard Model exists in
+   print) are three views of that one sentence. Property (iv) of the needed geometry = this migration. [organising statement; migration itself NOT shown]
+2. The force threshold is a sum over the two fields (the formula of term 11 literally sums j = rho, i) and only the object charged under both moves it. [fact, D2331/D2348]
+3. Every open STRUCTURAL row sits at a junction of two columns: volume during the roll (infinity -> rho hand-over, D2348 gap), control (rho), origin of
+   the potential (what energy the lattice function multiplies). No open row is inside a single column. [observation]
+4. The lens shows a HOLE: the dark sector (dark-matter mass, dark photon, dark energy) has no column, and one rung is empty — E7 at the top of the i ladder.
+   Coincidence worth one test, NOT a claim: D2317 found the dark cycle (size 40.3) needs a condensing group of dual Coxeter number >= 18 to be heavy; E7's
+   is exactly 18. Hand estimate (ours, not locked): an (E7, E8) pair with the same coefficient ratio 225 that gives the visible cycle 20.15 with (E6, E8)
+   puts the dark cycle at 42.5 — 5% from v4's 40.3; fitting either cycle exactly misses the other by 9-11%. Suggestive, not a match.
+5. Asymmetry the lens predicts and the record shows: field 1 is the round one (isotropic masses, colour, the heavier ladder up to E8); field 2 is the
+   lopsided one (mass ratio 19.5, weak force, ladder stops at E7). [fact for the masses, D2304; reading for the rest]
+**Gaps the lens exposes (new or sharpened):** (a) dark sector unhomed — test "dark sector = E7 rung of field 2" (one locked racetrack run + does 12.8 GeV /
+the dark photon window survive); (b) what sits at the third point for matter (nothing assigned at the cusp); (c) why our path ends at rho when 69% end at i —
+the 6/6 result (term 5) holds for small offsets only; the full basin map is still untested (row A13).

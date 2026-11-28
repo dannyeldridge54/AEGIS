@@ -1,5 +1,6 @@
 # Effectiveness checklist — read before every piece of work (28 Nov 2026, Danny: "refer to it every time")
 
+0. **The lens, before anything else (Danny, 28 Nov 15:10).** Two fields and the lattice that runs through infinity: sort the item under ρ (field 1), i (field 2), the point at infinity (the cusp), or a junction between them (table in D2350). The pattern should give a straight shot; if the item has no place, that is the finding.
 1. **Zoom out.** One line: where does this sit in the whole pattern (geometry → function → field → forces → matter → dark sector)? What else does it touch?
 2. **Is it already done?** Check, in this order: our D-notes (grep), the project docs, the finished runs on the PC (`ufe_data\weave_pc\results`, `ufe_data\packages\data`), the result files in the repo. Cite it; do not recompute it.
 3. **Data question or structure question?** Data → the one scoring pass (`tools/bridge/barrage.py`, `global_fit.py`, `direction.py`). Structure → a verdict and a one-sentence requirement. Never run fit loops on a structure question.

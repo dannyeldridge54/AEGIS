@@ -97,3 +97,19 @@ Four-dimensional N = 1 supergravity on a type IIB six-fold-twisted fold (Z6-II c
 **Flavour in the candidate host (D2329, a permit not a derivation):** renormalisable Yukawas are generated at the E6 crossing of the colour and weak branes (coupling ρ, Z3) — where v4 puts the charged leptons; the doublet-only neutrino mass term lives on the weak brane (coupling i, Z2) — where v4 puts the neutrinos. Quark spurion: candidate reading = small displacement from the E6 point.
 
 The zoomed-out pattern guiding the order (D2319, pattern not evidence): each special point carries a ladder of gauge groups — at ρ: SU(3) → E6 → E8; at i: SU(2) → E7; SO(8) exists at any coupling (corrected D2328; assignments verified from the fibre table). Colour and the weak force sit on the bottom rungs, the hidden stabiliser on the top of the ρ ladder, v4's ranks 6 and 12 on the middle rungs.
+
+## 5. The lens: two fields and the lattice that runs through infinity (D2350)
+
+One tile of the lattice has three special points; everything in the table above sorts under one of them or at a junction.
+
+| | Point at infinity (weak coupling) | i — field 2 | ρ — field 1 |
+|---|---|---|---|
+| Branes | ordinary stacks | weak force SU(2); E7 | colour SU(3); E6; E8 |
+| The potential | plateau | zero, lopsided (mass ratio 19.5) | zero, round |
+| Inflation | happens here | 69% of all paths end here | our path ends here |
+| Matter | — | neutrinos | charged leptons |
+| Quarks and the α_s shift | — | at the meeting of the two fields | (same) |
+| Volume stabiliser | rank ≥ 9 stacks needed | E7 unused | E6 + E8 |
+| Dark sector | no place yet | no place yet | no place yet |
+
+"A then B" is the roll from the point at infinity to ρ, with the branes changing type on the way. Every open structural row sits at a junction between columns. The dark sector has no column, and the E7 rung is empty: one test is defined (pattern, not a claim).
