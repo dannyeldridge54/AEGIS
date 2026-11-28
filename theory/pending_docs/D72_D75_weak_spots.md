@@ -25617,3 +25617,22 @@ units, a radius of about 2.4 string lengths) is far from that. So the two notion
 **Corrected status.** Ledger row 9, dark cycle: FAIL as a held cycle (D2370) — the softening remark is withdrawn. Requirement, stated plainly: something
 other than these racetracks must hold the dark cycle during the first use, or the dark cycle must not exist as a separate size at that stage (a statement
 about the geometry's history, not shown). The visible cycle stays marginal (0.69; passes for strength >= 1.21).
+
+## D2374 (28 Nov 2026) — pp: one heavy threshold for BOTH crossings between the sides? The portal (term 6) and the photon / dark-photon mixing (term 19) [CENTRE, record first (D1671 P-brane, P-portal at line 16656, D1659, D1685); arithmetic from held numbers; estimate grade; no search, no locked run]
+**Record.** P-portal (19 Nov): ONE heavy threshold M ~ M_N = 1.84e11 GeV both makes the matter asymmetry and hands it to the dark side through X^2 L H / M.
+D2366 (today): the photon / dark-photon mixing comes from states with one end on each side, size ~ 1e-3 x (fractional splitting of the pair).
+**Question.** If the two-ended states of D2366 sit at that same threshold, does the mixing land in our window?
+Window [computed from held numbers]: ceiling from direct detection 3.5e-9 (0.3 GeV) to 9.8e-7 (5 GeV) (D2323); floor from the dark photon having to decay
+before element formation (lifetime < 1 s, leptonic channel only — a conservative floor): 3.0e-11 at 0.3 GeV, 1.6e-11 at 1 GeV, 7e-12 at 5 GeV, 4.6e-12 at 12.8 GeV.
+| how the pair's splitting is tied to the two scales we already have (m_3/2 = 2.6e5 GeV, M = 1.84e11 GeV) | splitting | mixing | in the window? |
+| linear: m_3/2 / M | 1.4e-6 | 1.4e-9 | YES at every mass 0.3-12.8 GeV |
+| quadratic: (m_3/2 / M)^2 | 2.0e-12 | 2.0e-15 | NO — three to four orders below the floor: the dark photon would outlive element formation |
+So a single heavy threshold can serve both crossings with NO new scale, but only if the splitting is linear in the ratio of the two scales. Which
+power applies depends on how the pair is split (between two differently charged states: geometric, could be anything; inside one supersymmetric pair:
+typically quadratic) — not derived. This is a consistency window, labelled estimate; the 1e-3 prefactor's formula is from memory (D2366).
+**Pattern.** Three objects now cross between the sides, all "charged under both": the quark-doublet pair (colour x weak: the force threshold), the
+portal state at M_N (visible x dark matter number), the two-ended string (light x dark light). The record's P-portal already wanted the last two to be
+one threshold; the numbers allow it under the linear condition. A prediction if adopted: mixing ~ 1.4e-9 — a definite point in the window instead of
+three decades (0.3 GeV would then be excluded only if the ceiling there, 3.5e-9, tightens by a factor 2.5).
+**Status.** Term 19: window + mechanism + candidate value 1.4e-9 (conditional on the linear tie; estimate). Not adopted; a row for the dark-photon map
+when the right exclusion tables are in hand.
