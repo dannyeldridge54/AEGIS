@@ -25054,3 +25054,21 @@ and the dark sector now point to the same place from two directions (D2350 item 
    and the 12.8 GeV state is what lives on the dark (i-side) cycle: the coupled component is the dark baryon, not the wino. Requirement written; not tested.
 3. Row A13 (69% of paths end at i): in the two-field reading this is not a problem to explain away — field 1 must stop at rho, field 2 must end at i; the
    basin fractions say which initial conditions give our universe. Needs the full basin map (untested).
+
+## D2351 (28 Nov 2026) — The lens test: the dark cycle held by the i-ladder top — PASS, and it is the only one of 36 combinations that passes [CENTRE, COMPUTED under PREREG_D2351, one run; headline number NOT blind (disclosed in the lock)]
+Racetracks from the four ladder groups (SO(8) 6, E6 12, E7 18, E8 30), one shared coefficient ratio for both cycles, targets = v4's cycle sizes (20.15, 40.3).
+| | result |
+| lens combination: visible (E6, E8), dark (E7, E8) | shared ratio 191.7 -> sizes 19.65 and 41.30; both within 2.5% |
+| modulus masses | visible 5.5e15 GeV, dark 3.8e13 GeV (need >= 5.7e12) |
+| look-elsewhere | of the 36 (visible pair, dark pair) combinations, exactly ONE meets "both within 5% with a natural ratio" — the lens one. p = 1/36 = 0.028 |
+**What is solid.** Given the four groups and one ratio, the pattern "rho-ladder top holds the visible cycle, i-ladder top holds the dark cycle" reproduces both
+of v4's cycle sizes and makes both moduli heavy enough. No other assignment does.
+**What is not.** (i) The headline was estimated by hand before the lock. (ii) v4's dark size 40.3 was itself a rule ("twice the visible", D1812), so the test
+partly says: these two pairs give a ratio 2.10 at a shared coefficient ratio. (iii) The choice of four groups and of 5% are mine; p = 0.028 is one
+coincidence at the 2-sigma level, not a derivation. (iv) E7 and E8 exist only at i and rho: this is the END state (after the roll), not the stabiliser
+during the roll. (v) E8 appears in both pairs although it is a rho-point group: the dark racetrack mixes the two fields — to be understood, not hidden.
+**Step back (Danny's instruction: after each solid result, re-read the pattern).** With D2350a: field 1 (inflaton -> rho) and field 2 (thread -> i) each have
+their own cycle (visible, dark), their own ladder top (E6, E7) and share the one group that sits above both (E8). The two cycle sizes, which were two
+inputs tied by a rule in v4, become one number (the shared ratio ~190) — a dial removed IF this is adopted. Every sector now has a column; the one object
+with no column left is the origin of the potential's form (term 7), which belongs to the source itself (the point at infinity).
+**Status.** Term 12 (after the roll): candidate strengthened; dark cycle size 40.3: rule -> candidate consequence. Not adopted into the scored model.

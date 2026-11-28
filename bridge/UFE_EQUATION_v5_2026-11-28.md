@@ -110,6 +110,6 @@ One tile of the lattice has three special points; everything in the table above 
 | Matter | — | neutrinos | charged leptons |
 | Quarks and the α_s shift | — | at the meeting of the two fields | (same) |
 | Volume stabiliser | rank ≥ 9 stacks needed | E7 unused | E6 + E8 |
-| Dark sector | no place yet | no place yet | no place yet |
+| Dark sector | — | the dark-energy thread ends here (our own framework, U24; corrected D2350a); dark cycle held by (E7, E8) | — |
 
-"A then B" is the roll from the point at infinity to ρ, with the branes changing type on the way. Every open structural row sits at a junction between columns. The dark sector has no column, and the E7 rung is empty: one test is defined (pattern, not a claim).
+"A then B" is the roll from the point at infinity to ρ, with the branes changing type on the way. Every open structural row sits at a junction between columns. The two fields are the inflaton (ends at ρ, early universe) and the thread (ends at i, late universe) — the same map as our outward framework (U22′, U24), now read inward. Test (D2351, locked): with one shared coefficient ratio (≈190), (E6, E8) holds the visible cycle and (E7, E8) the dark cycle at v4's sizes within 2.5%, both heavy; it is the only one of 36 assignments that works (p = 0.028; headline not blind; end state only).

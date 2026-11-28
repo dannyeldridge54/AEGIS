@@ -450,3 +450,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2346–D2347: E18 PASS; K8, F13, E6 LIMIT-OK (estimates). Untested 26.
 - D2348 (rows checked against each other): two new gaps — stabiliser hand-over at the end of inflation; which dark-matter component couples to the dark-energy field. Term 11 restated: one vector-like quark-doublet pair.
 - D2349: the weak-coupling end of the working picture has a published Standard-Model geometry (2 of 4 needed properties). C5 COND. Untested 25.
+- D2350/D2350a/D2351: the lens = our own outward framework read inward (field 1 inflaton → ρ, field 2 thread → i, source at infinity). Locked test PASS: (E6,E8) visible + (E7,E8) dark with one shared ratio, the only one of 36 assignments (p = 0.028).
