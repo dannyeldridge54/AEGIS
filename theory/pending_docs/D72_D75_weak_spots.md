@@ -24164,3 +24164,26 @@ to either branch.
 layer-4 requirement with numbers (removes the one failure); (ii) Btilde derived or at least bounded from a brane configuration (turns the one miss into a
 match and removes a dial); (iii) more two-sided measurements scored — charged-lepton masses, CKM, w0-wa, birefringence — each with its dial cost.
 These are derivation-grade tasks: each needs its own lock and a slow, careful run. The quick-pass phase ends here.
+
+## D2306a (28 Nov 2026) — Self-review of today's notes: three overstatements, one missed link, and the list of what is still undone [CENTRE, correction + register]
+**Asked by Danny (11:05):** review for gaps; anything missed?
+**Overstatements corrected.**
+1. D2306 said Branch B "can use the same gradient form as ours". Only mathematically. Our form is justified as the gradient of the SPECIES SCALE, which is read
+   off the R^4 term. In eight dimensions the R^4 term's dependence on the torus shape U is the s = 1 function ln(U_2|eta(U)|^4) (Basu, eq. 18), and that lens
+   did NOT inflate (D1554). E_2(U) sits in the D^4R^4 term, which does not define the species scale. So for Branch B the gradient-of-E_2 potential has no
+   principle behind it at all; it is a second assumption, not the same one. Branch B's r ~ 2.4e-4 stands as arithmetic for that hypothetical form only.
+2. The fair score is still too generous. The tilt C is FITTED to n_s (rings.fit_C) and is not in the 8-dial list; T_R and s_m32 are also set by hand. So n_s
+   is not a free match. Of the remaining two-sided terms, running (~-1e-3 vs a measurement consistent with zero) and Delta N_eff (we predict none) are
+   near-null agreements any standard model shares. The genuinely discriminating two-sided terms today are theta12 (+1.03 sigma) and delta_CP (-0.02 sigma):
+   TWO. Dials >= 9. Honest ratio ~0.2. (Post-hoc reading; the locked K8 numbers stand as printed.)
+3. D2306 "dark-matter mass fixed to 12.8 GeV": that is v4's chain value; I did not test or lock anything. Status remains "three values in the notes; v4 uses 12.8".
+**Missed link (candidate, from our own notes D1540-D1541 and line "I1" of D-series ~D1772).** The one assumed step (row 76) and the load-bearing failure
+(row 62) may be ONE problem. If the potential is derived the Casas-Ibanez way, its height is m_3/2^2-proportional and requires m_3/2 ~ 62 H/g DURING inflation
+— which is exactly what the Kallosh-Linde bound wants (barrier >= H). The price, already computed in D1541: m_3/2 must stay flat along the plateau
+(|q| <~ 0.03) and then fall by ~1e7 as the field reaches rho. So both rows reduce to a single requirement: a superpotential that is large and nearly
+constant along the inflaton direction and collapses at the fixed point. A function vanishing at rho does that naturally (B1's "W vanishes at the R-symmetric
+point"), but the known candidates fail the flatness (eta-type grows exponentially; instanton-type decays). Not solved; but it is one requirement, not two,
+and it says where to look: a modular form of S that is FLAT at large Im S and zero at rho.
+**Not done (said plainly).** 74 of 85 project docs unread in the sweep; the 30 layered-scalar audit items not mapped; TorsionLambda not in the table;
+K9/K10 not wired into bridge.py; 70 rows have no engine test; SCORE+ (more two-sided terms) not run; "add all to CubeMind" not done; S-fold claims rest on
+one non-compact N = 2 paper; Efimov prior-art paper not read; the 12 forward locks (D2268) are Branch-A numbers and would change under Branch B.
