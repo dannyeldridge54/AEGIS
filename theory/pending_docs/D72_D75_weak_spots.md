@@ -23675,3 +23675,55 @@ five models will say), otherwise FAIL.
  (ii) Heterotic M-theory (Horava-Witten): the eleventh dimension lowers the unification scale to ~2e16 GeV, the classic fix.
 **Status.** Gap 19: candidate solutions named (large N = 2 differences / IIB-F-theory / heterotic M-theory); weakly coupled heterotic H-ONE conditional
 on the scorer. Gap 18 folded in: host (i) removes it.
+
+## D2293 (28 Nov 2026) — The gap table widened as far as we can see: everything a single fit would have to cover [CENTRE, register]
+**Asked by Danny:** widen the gaps as far as possible; keep researching and adding. Rows 1-21 are in D2289/D2291. New rows 22-60 below. "Have" = the
+model gives a number or mechanism today; "partial"; "none". Nothing here is a closure. Source for the tensions: Di Valentino review (arXiv:2601.01525).
+**A. Inputs the fit must reproduce (Standard Model numbers).**
+| # | Item | Status |
+|---|---|---|
+| 22 | Gauge group SU(3)xSU(2)xU(1) and why three families | partial (fold models, D2283) |
+| 23 | Three gauge couplings at M_Z (alpha_em, sin^2 theta_W, alpha_s) | partial (alpha_s OUT; rows 3, 19, 21) |
+| 24 | Charged-lepton masses (e, mu, tau) incl. Koide 2/3 | partial (tested, not explained) |
+| 25 | Six quark masses | none beyond one fitted coefficient (row 8) |
+| 26 | CKM angles and phase | none computed |
+| 27 | Neutrino mass splittings, mixing angles, ordering, Majorana or Dirac | have (TM1, sum m_nu, m_bb; theta12 at +1 sigma) |
+| 28 | Higgs mass 125 GeV, vev 246 GeV, top mass | none (rows 9; "electroweak scale not derived") |
+| 29 | Charge quantisation, anomaly cancellation, proton stability | partial (proton lifetime has a number) |
+| 30 | Strong-CP angle < 1e-10 | candidate (gCP, row 5) |
+**B. Cosmology the fit must reproduce.**
+| 31 | Baryon asymmetry 6e-10 | have (leptogenesis; needs the new CP source to be consistent) |
+| 32 | Dark-matter abundance, identity, direct/indirect limits | have (wino 0.687 TeV; mediation open, row 20) |
+| 33 | Dark energy: size (1e-122) AND evolution (DESI 3-4 sigma) | partial (thawing axion gives evolution; the size is unexplained) |
+| 34 | Inflation: A_s, n_s, r, running, non-Gaussianity, initial conditions | have (n_s, r, running); A_s fitted by C; f_NL not computed |
+| 35 | Reheating, kination, the thermal history to BBN; light-element abundances incl. the lithium problem | partial |
+| 36 | H0 tension (7.1 sigma in the review) | weak candidate (row 12) |
+| 37 | Neutrino-mass tension: cosmology prefers sum m_nu < 0.064 eV, ours is 0.0588 | have, close to the edge — watch |
+| 38 | S8 / growth, CMB lensing excess A_L (2.8-3.5 sigma), curvature hints | none |
+| 39 | Cosmic birefringence (0.277 +- 0.057 deg) | have (post-data value; ratio prediction forward) |
+| 40 | Gravitational-wave backgrounds (inflation, phase transitions, strings); pulsar-timing signal | none computed |
+| 41 | Primordial black holes, magnetic fields, early JWST galaxies | none |
+| 42 | Flatness, horizon, monopole problems | have via inflation (standard) |
+**C. Gravity and quantum foundations.**
+| 43 | Recover general relativity exactly at tested scales (PPN, WEP, fifth forces, alpha drift) | have as filters F1-F2 |
+| 44 | Quantum gravity UV completion; black-hole entropy and information | partial (species scale); information none |
+| 45 | Initial singularity; arrow of time; why 3+1 dimensions and this signature | qualitative (D2265, D2286) |
+| 46 | Cosmological-constant problem proper (why vacuum energy does not gravitate at 1e120) | none — no theory has this |
+| 47 | Measurement problem / decoherence | none (row 15 dormant) |
+| 48 | Swampland checks: distance, dS, TCC, weak gravity, no global symmetries, EFT positivity (row 14) | partial (flags reported) |
+**D. Internal consistency of the construction.**
+| 49 | One action; anomaly-free spectrum; modular invariance / tadpole cancellation of the fold | open (rows 1, 2) |
+| 50 | Stabilisation of ALL moduli (three T, three U or frozen, dilaton, blow-up modes) | partial (Zhinu for one tau) |
+| 51 | Decoupling of vector-like exotics (b_SU(3) = 31 in Model_SM1) | open |
+| 52 | SUSY breaking: scale, mediation, flavour and CP safety, gravitino/moduli cosmology | partial (row 20) |
+| 53 | Radiative stability of every fitted number (loops, running to M_Z) | partial |
+| 54 | Uniqueness: why this fold and this vacuum among the landscape; number of free dials vs number of predictions | open |
+**E. Evidence and method.**
+| 55 | Forward predictions scored on new data | 12 locked, 0 scored yet |
+| 56 | Independent replication of the code and numbers | none |
+| 57 | Independent expert review | none |
+| 58 | Look-elsewhere / trials accounting for every post-data fit | partial (labels in notes) |
+| 59 | Link to Danny's layered-scalar model and its 7+12+11 audit items | open (row 17) |
+| 60 | Everything our own audits have not yet imagined | by definition open |
+**Count.** 60 rows. Roughly: have 9, partial 17, candidate 6, none/open 28. A single fit must eventually put a number in every "have/partial" row
+with fewer dials than rows; today the scoreboard covers 13 terms with the dials listed in bloom.json.
