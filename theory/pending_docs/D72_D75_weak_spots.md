@@ -23625,3 +23625,23 @@ neutrino vacuum could (i) pull theta12 toward 0.309, (ii) supply the leptonic CP
 explicit S4 model to compute; candidate only.
 **Full-fit recipe, as a hypothesis (H-ONE-fit).** Fold Z3 x Z6-class with (1) Btilde in [-4.3, -2.7] from its N = 2 sectors, (2) neutrino modulus at
 i(1 + small u) off the mirror, (3) everything else as adopted. Two fold-supplied quantities; both testable (scorer; S4 model with offset).
+
+## D2291 (28 Nov 2026) — Pre-derivation review: four more gaps in H-ONE, and a checklist against our own repeated mistakes [CENTRE, review]
+**Asked by Danny:** quick review for further gaps before deriving; stop repeating the same mistakes. LOOP: read this note together with D2289.
+**New gaps found on review (added to the master table as rows 18-21).**
+| # | Gap | Why it matters | Candidate / test |
+|---|---|---|---|
+| 18 | WHICH modulus is tau? | Zhinu uses E_{3/2}, which in the literature is the type IIB R^4 coefficient as a function of the AXIO-DILATON (2310.07213). Flavour and gauge thresholds in a heterotic fold act on the KAHLER moduli T_j (D2282a F1). H-ONE silently identified the two. | Find the R^4 / species-scale function of T, U for a heterotic or IIB T^2 x T^2 x T^2 orbifold; or move H-ONE to a IIB/F-theory fold where tau is the axio-dilaton and redo flavour there. BLOCKER for "one object". |
+| 19 | The heterotic scale mismatch | Heterotic strings unify near 5e17 GeV x g, the MSSM couplings meet near 2e16 GeV: a factor ~20 that the thresholds must bridge. That is the classic reason large moduli (T ~ 26) or Wilson lines are needed (D2282a F4). D2284 assumed only a SMALL correction (Btilde ~ -3.5) on top of unification at M12 = 1e16. | Recompute the target with M_string as the starting scale: required Delta_a per coupling, not just the alpha_s combination. May be far larger than -3.5. Could FAIL H-ONE in heterotic form. |
+| 20 | SUSY-breaking sector | The wino at 0.687 TeV assumes anomaly mediation (AMSB) with mini-split soft masses. A heterotic fold with gaugino condensation gives dilaton/moduli-mediated masses instead, with different gaugino ratios. | State the mediation in H-ONE; check whether the wino mass ratio survives. |
+| 21 | Hypercharge normalisation | D2284 used k_Y = 5/3. Orbifold models often have k_Y != 5/3, which shifts sin^2 theta_W and the whole unification picture. | Compute k_Y = 2 |Y|^2-type normalisation for each of the 5 models (Y vector printed, D2283b). Cheap. |
+**Reading.** Rows 18 and 19 are the serious ones: they test whether "one fold does everything" survives contact with the standard heterotic numbers.
+The exploratory fit of D2290 stands as "what the fold must supply", but whether a heterotic Z3 x Z6 CAN supply it is now doubtful until row 19 is computed.
+**Our repeated mistakes this week, and the guard for each (checklist for every tick from now on).**
+1. Concluding more than the test showed (D2275, D2282: "rho is free from geometry") -> state what the test PERMITS vs what it FIXES; referee before any structural claim.
+2. Not searching our own notes first (D2264/D2266 missed the two-vacua flavour sector and the Zhinu definition) -> grep the D-notes for the key terms before writing a finding.
+3. Inconsistent normalisations between notes (D2273 vs D2282a F2) -> one formula sheet per quantity, quoted in the lock.
+4. Wrong coordinate for a symmetry test (D2262) -> test a symmetry in the coordinate where it acts linearly.
+5. Citing a conjectural or company-reported source as support (D2276) -> tag each source: theorem / peer-reviewed result / preprint / conjecture / self-reported.
+6. Promoting a weak hint (Koide scale, D2268 -> D2279) -> a hint needs an effect larger than its own drift/uncertainty before it is listed as a link.
+7. Silent identification of two different objects (row 18 above) -> when two notes use the same symbol, check they mean the same field.
