@@ -481,3 +481,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2371: threshold weights E_ρ, E_i from the one-torus backward construction (PASS, 1e-12); new written condition on term 11: the additive constant b (α_s = 0.1175 + 0.0032 b).
 - D2372: backward construction general in the source power (3/2, 2, 5/2 all PASS); the power 3/2 is taken from the literature; the one remaining assumed step is the gradient-squared form.
 - D2373: lemma — V = Φ(u); the founding assumption is reduced to one exponent (p = 1). The pattern fixes shapes and leaves five absolute levels: V_top, V_Λ, the threshold constant b, p, the thread's position.
+- D2370a: correction — an unheld dark cycle is NOT covered by our r (the dimension label is about whose coupling rolls); dark cycle during inflation: FAIL with a requirement. If it truly opened, r would be ~5.8e-4, not 4.4e-4.

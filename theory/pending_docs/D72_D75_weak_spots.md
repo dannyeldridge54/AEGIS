@@ -25599,3 +25599,21 @@ The founding assumption has gone from "a functional form on a two-dimensional sp
 **Step back (pattern).** Same shape as D2371: the construction fixes shapes and leaves levels. Here it fixes WHICH quantity the energy can depend on
 and leaves how strongly (p), next to the two heights and the threshold constant b. The list of things the pattern leaves open is now: V_top, V_Lambda,
 b, p, the thread's position — five numbers, each an "absolute level", none a shape.
+
+## D2370a (28 Nov 2026) — pp / CORRECTION to D2370's step-back remark: "our r is already the all-open, ten-dimensional value" was loose; what the record says, and what an unheld dark cycle would really do [CENTRE, correction; record D1587-D1591 re-read; scaled estimate from the stored ladder; no search, no run]
+**What I wrote in D2370:** a dark cycle open during inflation "is not automatically a failure — our r = 4.4-5.4e-4 is the all-open, ten-dimensional value".
+**What the record says (D1588, D1589, D1591).** The dimension label D is the dimension of the theory WHOSE COUPLING IS THE ROLLING FIELD: r = 8/((D-2) N^2).
+Ours is the ten-dimensional coupling S, and its four-dimensional kinetic term gives the same law — so our r does NOT assume any cycle is open; it is
+equally the value with every cycle held. (Also in the record, Danny at D1588: "that would be the observing effect" — r reads the dimension at horizon
+exit. That is the computed form of the observer idea of D2363-D2364: a measurement of r picks the node.)
+"Open" in that record means lengths of at least 7-31 string lengths (Kaluza-Klein scale below the expansion rate). Our dark cycle (size 31-41 in string
+units, a radius of about 2.4 string lengths) is far from that. So the two notions are different, and D2370's remark conflated them.
+**What an unheld dark cycle would actually mean.**
+- If it merely sits unheld at its small size: the inflation energy pushes it outward with nothing to stop it (D2370: barrier 6e-7 of V_inf) — a runaway
+  during inflation. That IS a failure unless something else holds it.
+- If it truly opened to the "open" size: the rolling coupling would become the eight-dimensional one (four dimensions opened), and by the stored ladder
+  r would rise by 8/6: about 5.8e-4 at our tilt instead of 4.4e-4 [scaled estimate; the stored 8D ladder value is 7.2e-4 at the older tilt]. That would
+  contradict the forward lock D2343 (4.3-4.4e-4) — not by an amount any planned experiment can resolve, but it is a different prediction.
+**Corrected status.** Ledger row 9, dark cycle: FAIL as a held cycle (D2370) — the softening remark is withdrawn. Requirement, stated plainly: something
+other than these racetracks must hold the dark cycle during the first use, or the dark cycle must not exist as a separate size at that stage (a statement
+about the geometry's history, not shown). The visible cycle stays marginal (0.69; passes for strength >= 1.21).
