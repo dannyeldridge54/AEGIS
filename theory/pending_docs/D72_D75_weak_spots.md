@@ -24945,3 +24945,15 @@ host is a different geometry; larger condensing ranks are routinely used in the 
 constructions with SO(24)/Sp(24)-class stacks — NOT re-checked this tick]. Whether a geometry carries the Standard-Model crossing, a Sen-type regime AND two
 rank >= 9 spectator stacks within its tadpole is not shown.
 **Corrected status, term 12 during the roll:** OPEN with a concrete, geometrically allowed requirement (was: "no stabiliser in hand").
+
+## D2346 (28 Nov 2026) — U1, first untested row scored: E18 perturbativity with the crossing-set exotics — PASS [CENTRE, COMPUTED under PREREG_D2346, one run; one-loop]
+Exotics (3,2)+3+2 as vector-like pairs above M_ex (hypercharges assumed Standard-Model-like), split spectrum below 2.6e5 GeV, run to 2e16 GeV.
+| M_ex (GeV) | largest alpha_1, alpha_2, alpha_3 on the way | 1/alpha_(1,2,3) at 2e16 GeV |
+| 2.6e5 | 0.045, 0.084, 0.118 | 22.3, 11.9, 15.6 |
+| 1e8 | 0.043, 0.064, 0.118 | 23.5, 15.7, 18.4 |
+| 1e11 | 0.040, 0.050, 0.118 | 24.8, 20.1, 21.7 |
+| 1e14 | 0.038, 0.041, 0.118 | 26.1, 24.5, 25.0 |
+All couplings stay below 0.3 (limit fixed in the lock) for every M_ex: row E18 UNTESTED -> PASS (one-loop). No Landau pole.
+Reported, not scored (the lock says this is not a unification test): the lighter the exotics, the wider the one-loop spread at 2e16 GeV (10.5 units at
+2.6e5; 1.6 at 1e14). If the exotics are light matter rather than a string-scale threshold, they sit high (>~1e13 GeV) or the spread must be absorbed
+elsewhere — a constraint to carry into the exotics row, not a result. Untested total: 30 -> 29.

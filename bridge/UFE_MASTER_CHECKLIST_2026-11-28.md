@@ -110,7 +110,7 @@
 | E15 | W-mass discrepancy (CDF vs others) | — | SM |
 | E16 | Atomic parity violation (Cs), Møller, running of sin²θ_W | — | SM |
 | E17 | Lepton universality (τ, W, Z, R_K, R_D) | — | SM NEW |
-| E18 | Landau poles / perturbativity up to the unification scale | none | UNTESTED NEW |
+| E18 | Landau poles / perturbativity up to the unification scale | none | PASS one-loop with crossing-set exotics at 2.6e5–1e14 GeV (D2346) |
 
 ## F. Fermion masses and mixing
 
