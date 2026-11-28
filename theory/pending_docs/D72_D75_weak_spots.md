@@ -23835,3 +23835,46 @@ models give level-8 groups, the same obstacle as D1697a — the IIB host does NO
 **Frame agreed with Danny today (10:34-10:36):** after the sweep, sort all rows into SPAN (must be fitted) / BRIDGE SUPPORTS (one number or yes-no each) /
 X (named, bounded where possible, parked); add a convergence test — do successive correction orders shrink? — and the basin map (where paths fork: saddles at i,
 basin boundaries, CP mirror line).
+
+## D2297 (28 Nov 2026) — The bridge frame: simplify inward. Where the endpoints are, what is inside, what is X [CENTRE, DECISION NOTE + research; estimates labelled]
+**Asked by Danny (10:34-10:37):** stop chasing the outward fractal; build a bridge, scale it to a point, call the rest X; make the accounting fair; review what
+we have and what the literature says about building it; decide the endpoints. New-part rule applied: research first.
+**Research (2 searches, 1 fetch; tags).**
+- [peer-reviewed, PRC 92 024005 = arXiv:1506.01343, Furnstahl-Klco-Phillips-Wesolowski] How an effective theory states its own error: write each observable as
+  X = X_ref * sum c_n Q^n with Q = (typical scale)/(breakdown scale); if the c_n are "natural" (order one), the error from stopping at order k is about
+  c * Q^(k+1); the breakdown scale can be INFERRED from how the known orders shrink. This is the recipe for a bounded X. (Abstract/search level; method standard.)
+- [peer-reviewed, JHEP05(2025)212 = arXiv:2501.08230, "EFT & species scale: friends or foes?"; fetched] The species scale is NOT the EFT cutoff; it is the upper
+  bound on where a perturbative gravity description can hold. Heavy towers decouple inside loops; Kaluza-Klein-type towers give convergent sums, string-type
+  towers (exponential degeneracy) do not. Rule: use the species scale as the outer wall, keep only convergent towers, and check the heavy states sit well above
+  the working scale.
+- [our record] primary species bound holds by x7.7e4 at horizon exit (SERAPIS v3 check); D(-1) instanton weight at rho = 4.3e-3 (D2073).
+**DECISION 1 — the bridge (the fixed rule).** One IIB fold (v4: Z6-II class, pending row 1); moduli at the fixed points (S at rho; leptons at rho; neutrinos at
+the i-image); the species-gradient principle (row 76, the one assumed step); the dial list in bloom.json. Nothing else is "the theory".
+**DECISION 2 — the four endpoints of the span.**
+| End | Where it is | Why there | Beyond it |
+|---|---|---|---|
+| Top (highest energy) | horizon exit of inflation: H ~ 5.4e12 GeV, V^(1/4) ~ 4.9e15 GeV | highest scale at which we have data (n_s, r, A_s) | everything between there and the species scale is X_top: seen only through edge numbers V_inf, C, D |
+| Outer wall | the species scale Lambda_sp (>= x7.7e4 above sqrt(V)/M_P) | literature: upper bound of any EFT with gravity | quantum gravity proper, singularity, black-hole information, other universes: X_out, named, not computed |
+| Bottom (lowest energy) | today, H_0 | lowest scale with data (w0, wa, birefringence) | the SIZE of Lambda (1e-122) is an input edge number V_Lambda, not a prediction; row 46 is X |
+| Precision end | each fitted term to its measured error | a fit cannot claim more than the data resolve | theory error per term = c * Q^(k+1) (to be computed, CONV test) |
+**DECISION 3 — edge numbers (how the outside is "detected").** V_inf (plateau height), C (tilt), D (dimension at exit), Btilde (gauge threshold = rows 3-4, 21,
+67, 91), W0 (B, k), m_3/2, V_Lambda, dark-photon mixing eps (row 89), thread start value (row 85). Nine numbers. Each is either fitted to data and counted as
+a dial, or derived later and removed from the dial count. X may only enter through these.
+**DECISION 4 — sorting (first pass; full row-by-row list comes after the sweep ends).**
+- SPAN (must carry a number): rows 22-27, 30-35, 37, 39, 43, 66, 75, 77, 83-90, 93 and their parents 3-9.
+- BRIDGE SUPPORTS (one number or yes/no each, not a programme): 1, 2, 7, 49-54, 61, 63, 65, 67-69, 78-80, 91-92, 18-21.
+- BRIDGE-BREAKERS (cannot be parked; if any stays failed the bridge does not stand): 62 (inflation lifts the volume, H/m_3/2 = 2.2e7), 64 (tadpole,
+  now conditional), 72 (exotics, FAIL), 76 (the principle is assumed), 68 (g_s > 1: see below).
+- X (named, bounded where possible, parked): 13, 15, 36, 38, 40, 41, 44-47, 60, 73, timelines/other-universe readings (D2286), lithium (recorded as not ours).
+**DECISION 5 — fairness rules (so the bridge is scored honestly).** (i) Score = number of independently measured terms inside 1-2 sigma divided by number of
+dials INCLUDING edge numbers fitted to data; today roughly 13 terms / (bloom dials + up to 9 edge numbers) — must be computed, not asserted. (ii) Post-data fits
+earn zero credit until scored on new data (12 forward locks, 0 scored). (iii) Every numerology hit carries its look-elsewhere p (as in the breakthrough chart).
+(iv) X is never used to explain a miss. (v) Non-fits stay listed (row 73).
+**First look at whether the layers shrink (ESTIMATE, not the locked test).** Expansion parameters we already have: D-instanton e^(-2 pi Im S) = 4.3e-3 at rho
+(shrinks fast); gauge loop alpha_G/(4 pi) ~ 2.8e-3 (shrinks); alpha'^3 tilt C ~ 8e-7 (small); BUT the string-loop parameter g_s = 2/sqrt3 = 1.155 > 1 does NOT
+shrink. The construction survives only because E_{3/2} is the exact SL(2,Z)-complete sum in that direction (all loops and instantons already added up), i.e. the
+"step rule" there is the modular symmetry itself, not a small parameter. So: three directions close by smallness, one closes only by symmetry — and any quantity
+NOT protected by that symmetry (Kahler potential of matter, thresholds) has no controlled expansion at rho. That is the true content of row 68 and it is a
+bridge-breaker until shown otherwise. Candidate handle: F-theory at rho (row 92), where tau = rho is geometric (a Z3 elliptic fibre) rather than a coupling.
+**Next (replaces "keep widening").** Finish sweep S3-S5 (so the sort is complete) -> full sort table -> CONV locked test -> BASIN map -> bridge-breakers in
+order 62, 64, 72, 68/92, 76.
