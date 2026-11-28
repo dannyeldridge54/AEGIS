@@ -23540,3 +23540,31 @@ as a lattice-energy calculator for layered materials, vortex lattices and the fo
  3. Forge tuning: field patterns that favour hexagonal ordering during solidification (standing acoustic waves at 60 degrees) should refine grains more
     than square patterns at equal power. A simulation target, then a bench test.
 **Verdict.** Conditional map started. P-B is a firm negative; P-C is a genuine, checkable bridge (shared mathematics).
+
+## D2286 (28 Nov 2026) — The spectrum's ends, the negative space, forward and reverse time, and "other universes": what the geometry allows [CENTRE, map + hypotheses]
+**Danny's picture.** Everything is a spectrum end to end; unlock the ends; check the negative space for other points; not only reverse in time but
+forward; move the field multi-directionally from any point into other universes through one folded field.
+**Mapped onto the modular geometry (facts first).**
+1. *Special points.* For the full symmetry SL(2,Z) the fundamental domain has exactly three special points: i (order 2), rho (order 3) and the cusp
+   i*infinity. This is a theorem; there are no other hidden points. NEW points appear only when the symmetry is reduced: congruence subgroups
+   Gamma0(N) have more cusps (e.g. 0 becomes a separate end) and may lose i and rho (D2282a F3). So "other points" = other ENDS that open when a ring
+   of symmetry is removed. This is the precise version of "change or remove rings".
+2. *The ends of the spectrum.* The cusp is at infinite distance. String theory's Emergent String Conjecture says every infinite-distance end is one of
+   two things: a new dimension opening (decompactification) or a string becoming tensionless (Lee, Lerche, Weigand, arXiv:1910.01135). So an end
+   is not a wall; it is where a different description with more room takes over. "Unlocking the end" has a real meaning: following the field to the cusp.
+3. *Negative space.* The mirror tau -> -conj(tau) is CP (D2261); with CPT, reversing CP is reversing time. The lower half-plane is the mirror sheet.
+   A published cosmology uses exactly this: the universe before the Big Bang as the CPT mirror image of the one after (Boyle, Finn, Turok,
+   arXiv:1803.08928). So reverse time = the mirror sheet; forward time = our sheet; the fold between them is the real axis (the cusps).
+4. *Forward in time.* The Zhinu flow runs from the cusp toward the vacua (inflation, then settling at rho or i). The far future is the late-universe
+   end of the string (dark energy). Both ends of time are cusp-like in our map.
+5. *Other universes.* Two different things: (a) images of the same point under the symmetry (tau and its copies) are the SAME universe described
+   differently; (b) different vacua (rho vs i, different folds, different Gamma0(N)) are genuinely different universes in the string sense, and theory
+   allows transitions by bubble nucleation — rare, random, not steerable.
+**Honest limit.** Nothing here gives a way to move matter or a field deliberately into another universe or along time; (b) is a statement about
+what vacua exist and how the early universe could have chosen, not a transport mechanism.
+**Postulations to test (IF-UFE).**
+ A. Ring removal: compute E-type functions for Gamma0(2), Gamma0(3), Gamma0(4): where do the new minima/saddles sit when a symmetry ring is removed?
+    (cheap, our toolkit). Prediction to check: reduced symmetry moves the vacuum off i/rho toward the new cusp.
+ B. Two-sided cusp: is the Zhinu potential symmetric under the mirror, making the Big Bang a fold between a forward and a reverse sheet (BFT-like)?
+    Check V0(tau) = V0(-conj tau) (expected exact) and what breaks it (the quark modulus phase, D2277).
+ C. End behaviour: V0 toward the cusp -> V_inf (plateau): the "unlocked end" is the inflation plateau; the opposite end (tau -> 0) is its S-image.
