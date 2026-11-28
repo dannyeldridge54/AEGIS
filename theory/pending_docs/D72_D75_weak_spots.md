@@ -24471,3 +24471,9 @@ bridge/UFE_EQUATION_v5_2026-11-28.md (project doc claude/UFE_EQUATION_v5_2026-11
 Stated plainly in the file: ready to test at every point, NOT completely derived. Derivation order fixed (term 7 first). Loop: Danny 12:13 "start the loop and
 don't stop it" — a loop asked for in that message, so allowed by the 28 Nov working rules; each tick = one term, zoom-out line first, own notes first, one
 lock per computation, tick spacing = expected length + 1 minute.
+
+## D2322 (28 Nov 2026) — Test barrage planned: one model evaluation, data tables as filters, one lock, one scoring pass [CENTRE, plan only; nothing downloaded or run]
+bridge/UFE_TEST_BARRAGE_PLAN_2026-11-28.md (project doc). Stage 0: four engine calls -> one hashed model vector. Stage 1: seven tables (PDG, NuFIT, CMB+BAO+SN
+via the already-installed Cobaya/CAMB, direct detection, dark photon, gravity bounds, collider limits) used as filters; four new filter kinds (limit curve,
+correlated set, exact, verdict). Stage 2: one lock, one run -> fit card, direction test, fair score, checklist statuses. Estimated coverage ~150 of 244 rows.
+Five tables need Danny's OK to download; two are typed by hand with citations. PDG programmatic access confirmed to exist (pdg.lbl.gov/api).
