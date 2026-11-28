@@ -25117,3 +25117,25 @@ Danny said at 15:18. The allowed nu are fixed by the lattice (no dial), so q bec
 (2) compute the first allowed nu of the lattice numerically (even and odd under x -> -x) and the q they give; the package's q = 1.6 was labelled
 illustrative, so agreement or not is NOT evidence either way — the lock must say so; (3) K10 found the tower states have negative mass-squared: check the
 sign in the lattice version before anything is claimed. Until (1)-(3) are run this is a fit of shapes, labelled as such.
+
+## D2354 (28 Nov 2026) — Junction test 1: the layered tower switches on exactly at the lattice's spectral edge — PASS [CENTRE, COMPUTED under PREREG_D2354, one run; 1 search + 1 fetch (LMFDB level-1 list) for the reported-only table]
+| box (log-length T) | onset of the first tower state (strength c) | predicted -1/4 - (pi/T)^2 | difference |
+| ln 1e6 | -0.3017089650 | -0.3017089676 | 3e-9 |
+| ln 1e12 | -0.2629272412 | -0.2629272419 | 7e-10 |
+So the onset tends to exactly -1/4 as the box grows: K10's "critical strength" and the edge of the lattice's continuous spectrum are the same number, as
+D2353 said. This is an identity between two equations, now checked with the morning's own code; it is solid as mathematics.
+**Reported only (literature inputs; the lock says this is not evidence):** the lattice's first allowed frequencies and the layer ratio each gives.
+| R (LMFDB level 1) | symmetry under x -> -x | ratio in mass-squared, exp(2 pi/R) | ratio in mass, exp(pi/R) |
+| 9.5337 | odd | 1.933 | 1.390 |
+| 12.1730 | odd | 1.676 | 1.294 |
+| 13.7798 | even | 1.578 | 1.256 |
+| 14.3585 | odd | 1.549 | 1.245 |
+The handed package's illustrative q = 1.6 lies between the second and third; the first EVEN one (the only kind that survives when the axion direction x
+is symmetric) gives 1.578. Not a match to claim — q was a placeholder.
+**Step back (pattern).** What fixes the allowed R is the demand that the mode be the same after the lattice's two turns — the turn at i and the turn at rho.
+So in the joined picture: the source (infinity) supplies the layers; the two knots select which layer ratios exist. One function below the edge (our
+potential, s = 3/2), a discrete set above it (the layers). The layered model's free ratio becomes a short list fixed by the two fields.
+**Still open (junction tests 2b, 3).** Whether the layered model's 4D tower IS field-space quantum mechanics on the lattice (equation identity is not
+physical identity; D2326 found our potential is not a state of that quantum mechanics — consistent with "below the edge", but the link to 4D layers is
+unshown); the sign of mass-squared in the lattice version; which, if any, observable carries a ratio 1.58-1.93 (log-periodic features in the primordial
+spectrum are the standard signature of a discrete scale ratio — a row to add and check against our held CMB results).
