@@ -124,7 +124,7 @@ One tile of the lattice has three special points; everything in the table above 
 
 **As a history (D2366).** source at infinity → S rolls forward, stops at ρ → heat, matter → φ runs the same function in reverse → now. One path, two ends; the only hand-set numbers sit at the ends (the heights at the start, the position at the end). The outward tail never has to be caught: it sums to about 1% and the rest is a bounded remainder.
 
-**Run backwards on the simplest piece (D2368, locked).** Starting profile at the source, one condition at the knot i, nothing else: the chain gives the plateau's form with coefficient 8.0 in the fine limit (exact: 7.2983, so 9.6% from the backbone alone) and 9.05 at the package's ratio 1.6 — FAIL at the 15% tolerance; the ratio acts as a ruler here, and the missing part is the function's dependence on its second direction.
+**Run backwards on the simplest piece (D2368, locked).** Starting profile at the source, one condition at the knot i, nothing else: the chain gives the plateau's form with coefficient 8.0 in the fine limit (exact: 7.2983, so 9.6% from the backbone alone) and 9.05 at the package's ratio 1.6 — FAIL at the 15% tolerance (one direction only). **On one whole torus (D2369, locked, PASS):** the same backward run with both directions of ONE torus and only its own symmetry gives 7.298308147311 (exact 7.298308147308) with no number put in; the two knots alone, with a single pattern, give 7.3079 (0.13%). Nothing from the other tori enters.
 
 **In one line.**
 
@@ -137,7 +137,7 @@ One tile of the lattice has three special points; everything in the table above 
 | Piece | Standing |
 |---|---|
 | The lattice, its two knots, the function E and its zeros | derived / computed (terms 1–4) |
-| F as the form of the potential | **assumed** — the founding step; three derivation routes closed |
+| F as the form of the potential | **assumed** — but the function inside it is forced by one torus, its symmetry and the source power 3/2 (D2369); what stays assumed is the gradient-squared form and the 3/2 |
 | First use: inflation, stops at ρ | computed; n_s fitted with one tilt; r = 4.4e-4 predicted |
 | Second use: the Reverse Thread | computed and published; level with a constant on Planck PR4, ahead on SPT/ACT; weakest measured part |
 | V_top, V_Λ | inputs |

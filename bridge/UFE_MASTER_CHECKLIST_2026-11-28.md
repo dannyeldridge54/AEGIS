@@ -457,7 +457,7 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 ## Gap ledger (28 Nov, 16:10 — D2360)
 | # | Gap | Class today |
 |---|---|---|
-| 1 | Why the potential has this function | not fillable now |
+| 1 | Why the potential has this function | reduced (D2369): the function is forced by one torus + its two knots + the source power 3/2; still assumed: the 3/2 and the gradient form |
 | 2 | The two heights | inputs by construction |
 | 3 | The thread's start (1 in 100) | null — tuned; Danny's reading (D2364, interpretation): not a dial but the observer's position on the line, "you are here" |
 | 4 | The thread's carrier | requirement written (i-side shape modulus) |
@@ -476,3 +476,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2361 (ledger 9–10): PARTIAL — visible cycle held during the roll by the parent stacks (3.1e14 GeV); dark cycle too light (4.4e11 GeV); hand-over jumps 14% / 33%.
 - D2362 (ledger 10): FAIL for a sudden hand-over (energy release 370–26,000 × V_inf); requirement: stabiliser coefficients continuous in the rolling field.
 - D2366–D2367: history form (one path, two ends); dark-photon mixing = two-ended strings (pair splitting 3e-6–1e-3 required); one universal coefficient function MISSES for the hand-over (factor 4, exponent-free); package's universal coupling → dark-baryon-only resolves the coupling tension (B → f²B, WEP/BBN closure tests drop out).
+- D2368–D2369: chain run backwards — one direction only misses (8.0 / 9.05 vs 7.2983); ONE WHOLE TORUS gives 7.298308147311 with no input (PASS, 4e-13); two knots alone 0.13%. Rule: attach each use to one torus.

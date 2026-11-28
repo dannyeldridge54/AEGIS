@@ -25484,3 +25484,25 @@ needs the full two-direction function. A discrete ratio would only matter if the
 open blocker ("no microscopic law for q"), unchanged.
 **Step back (pattern).** Source end: one profile. Knot end: one condition. Everything between follows. That is the bridge frame's two end conditions,
 now demonstrated on the simplest piece. The 9.6% is a measured size for "what the second direction adds".
+
+## D2369 (28 Nov 2026) — One whole torus, run backwards from the source: the exact number comes out with NO input — PASS [CENTRE, COMPUTED under PREREG_D2369, one run; part (b)'s target was expected by a known uniqueness theorem (disclosed), part (a) was not computed beforehand]
+Danny's correction to D2368 (16:24): the unit is ONE torus — both of its directions — and nothing from the other two. Start at the source with y^(3/2);
+allow only the patterns one torus allows; require only that torus's own symmetry at its knots. No zeta values or any other number put in.
+| version | conditions used | reflected amplitude R | plateau coefficient | distance from 7.2983 |
+| D2368: one direction only (backbone) | stationary at i | 3.0000 | 8.000 | 9.6% |
+| (a) one torus, minimal | stationary at BOTH knots, i and rho; one pattern | 2.7405 | 7.3079 | 0.13% |
+| (b) one whole torus | the torus's symmetry at 12 points; six patterns | 2.7368655552416 | 7.298308147311 | 4e-13 |
+| exact lattice value | — | 2.7368655552404 | 7.298308147308 | — |
+The first pattern's strength also comes out: 20.9081127223 against the exact 16 pi/(2 zeta(3)) = 20.9081127213; the higher ones follow n x (divisor sum).
+**What this is.** Mathematically it is the known fact that the function on one torus is unique once its growth at the source is fixed; so (b) is a
+demonstration, not a discovery. What is ours and new in the record: (i) posed BACKWARDS — one starting profile at the source, one torus, its two knots —
+the number our inflation predictions rest on (7.2983, hence r and the tilt relation) follows with nothing else; (ii) the two knots ALONE, with a single
+pattern, already give it to 0.13% — the two fields carry essentially all of it; (iii) nothing from the other two tori enters at any point. Danny's
+statement that the earlier number was off "because it was still trying to receive strings from beyond" is borne out in this precise sense: the 9.6%
+error of D2368 was the missing second direction of the SAME torus, and adding it — not adding other tori — closes the gap completely.
+**Effect on the ledger's item 1 (why this function).** The function is now FORCED by three things: one torus, its symmetry, and the power 3/2 of the
+starting profile at the source. So "why this function" shrinks to two smaller questions: why 3/2 at the source (in the literature this is the power of the
+leading quantum-gravity correction in ten dimensions — cited in our notes, not re-derived here), and why the potential is the gradient-squared of its
+logarithm (term 7's form — still assumed). Item 1: "not fillable" -> "reduced to: the source power 3/2 + the gradient form".
+**Step back (pattern).** One source profile, one torus, two knots — and the two knots do 99.87% of the work. That is the lens (D2350a) turned into a
+calculation. Rule for what follows (Danny's): attach each use to ONE torus; do not sum directions from different tori in one equation.
