@@ -24210,3 +24210,25 @@ Loop restarted by Danny 11:12 on the ten work sections of the master checklist; 
   12.8 GeV. All one-sided or null-type today.
 Section 5 scoring status: neutrino rows and Koide are scored; CKM/quark rows are fits with no predictions; nothing further can be SCORED in this section
 without the "homes" (section 3). Next tick moves to section 6.
+
+## D2309 (28 Nov 2026) — Section 6 (early universe and thermal history): row statuses from our own locked notes; one genuinely untested item isolated [CENTRE, register + one labelled estimate]
+Own notes first. Rows of the master checklist, with the note that settles each:
+- I1 n_s FIT (tilt C); I2 r LIMIT-OK + forward lock; I3 running near-null; I5 A_s FIT; I16 exact mode integration HAVE (D1532, D1593).
+- I4 running of the running: method exists and is validated (D1039, J9/J9b/J11) but was run for the older Janus model, NOT for the present potential -> UNTESTED (cheap).
+- I6 f_NL: locked forecast ~0.012-0.015, physically ~0 (D1797, referee note) -> null-type HAVE.
+- I17 two-field effect of the axion direction: ALREADY TESTED AND LOCKED. D1605 found the fork (x = 1/2 is a ridge for 0.95 < y < 1.9, in the last e-fold);
+  D1606 (PREREG_YFORK2) integrated the two-field motion: the field takes the rho exit in all six cases, transverse offsets 0 to 3e-2 — momentum carries it through.
+  [estimate, new] quantum offset of x at horizon exit ~ H/(2 pi M_P) x sqrt2 x y* ~ 3e-5 per e-fold, i.e. ~1e-4 accumulated: 300x inside the tested range.
+  So no patchwork of rho- and i-regions and no walls from the fork. Status HAVE.
+- I7 isocurvature: the axion direction is effectively massless during inflation (its curvature ~ e^{-2 pi y}, y* ~ 54), so it carries fluctuations ~1e-4.
+  D1606 shows the EXIT is unchanged, but nobody computed how much the offset changes the number of e-folds (delta N from delta x). That is the standard
+  "modulated end of inflation" channel for isocurvature-sourced curvature and f_NL. -> the ONE genuinely UNTESTED physics item of this section. Lockable:
+  rerun the D1606 integrator at delta x = 0, 1e-4, 1e-3, record delta N; pass if the induced power is < 1% of A_s.
+- I11/I12: N* = 50.3; T_R quoted 3.7e8 (v4 chain) and 8.94e8 (engine ADOPTED): two settings -> bookkeeping, to section 10.
+- I13 kination: bound N >= 28-31 e-folds exists for an older setup (D-note ~16288); not redone for v4 -> UNTESTED.
+- I18 preheating: estimate-level "inefficient" for the older model (D641); not redone for the present potential at rho -> UNTESTED.
+- I9, I10, I14, I15: SM / X as listed. H3 monopoles LIMIT-OK; H4 cosmic strings NONE (never computed); H5 walls: no-walls argued (D1753 R3, D1798), with the
+  referee caveat that fluxes break the modular group (so "images are one vacuum" holds only for the unbroken subgroup) -> COND; H6, H7 HAVE (D1946); H8 UNTESTED.
+- J1 eta_B COND; J2-J4 SM (Y_p 0.2445); J5 lithium NONE (ours does not fix it, D1640); J6 scalar through BBN UNTESTED; J7-J10 SM.
+**Section 6 standing.** 31 rows: settled by existing locks or SM = 22; FIT = 3; UNTESTED but cheap = 5 (I4, I7 delta-N, I13, I18, J6); NONE = 1 (strings).
+Exit test not yet met; the five cheap items are computations for a later slow pass (each needs a lock). Nothing here changes the five-line standing.
