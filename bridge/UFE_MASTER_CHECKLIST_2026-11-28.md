@@ -416,3 +416,8 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - C18 force threshold: COND (discrete) — reachable with 1 extra vector-like doublet pair (if the torus-area term is in the formula) or 3 (if not); 14-19% of scanned contents pass, so this is a spectrum question, not evidence.
 - E2 alpha_s: COND on that count (0.1177 or 0.1185, both within 1 sigma). C8 exotics: still MISS, now linked to C18 (same states).
 - Totals: fails 6; untested 30.
+
+## Status updates after Batch C (D2317, 28 Nov)
+- B9 (and B1): NO-GO proven for any holomorphic modular W(S) doing both jobs; the plateau must come from a D-term / non-supersymmetric / loop source. Still NONE, route narrowed.
+- C10 holding the volume: MISS with a numeric requirement — a condensing gauge pair of rank >= 9 on a size-20 cycle (rank >= 18 at size 40); v4 has ranks 6-7 and 12. 74% of natural racetracks are heavy enough in general, so the obstacle is v4's rank budget, not the mechanism.
+- Totals unchanged: fails 6; untested 30.

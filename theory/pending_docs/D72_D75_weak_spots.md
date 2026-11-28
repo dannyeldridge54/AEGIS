@@ -24374,3 +24374,24 @@ form and ONE extra doublet pair is the prediction — but t_j must then come fro
 (c) no control at g_s = 1.155; (d) proton decay and unification scale shift with the companion number Dtilde — not rescanned here.
 **Status.** Row C18 threshold: NONE -> COND (discrete, with a named test: count the vector-like doublet pairs in the N = 2 sectors of the visible stack, and
 fix the torus areas). Row E2 alpha_s: MISS -> COND on that count. Row C8 exotics: unchanged MISS, now linked. Fails: 7 -> 6 (alpha_s moves to conditional).
+
+## D2317 (28 Nov 2026) — Batch C, the keystone: one door closed for good, the other reduced to a single number [CENTRE, COMPUTED under PREREG_D2317, one run; one post-hoc supplementary tabulation, labelled]
+**C1 — NO-GO CONFIRMED.** No holomorphic modular superpotential W(S) can be large and flat along the plateau and vanish at rho. Argument (written in the lock
+before checking): weight -1 and finite at the cusp forces W = c E_4^(-1/4), which is INFINITE at rho and still gives m_3/2^2 falling as 1/y. Checks:
+E_4(rho) = 7e-16, E_6(i) = 7e-16; slope of ln m_3/2^2 for E_4^(-1/4): -1.0000000 at y = 5, 20, 54; for E_4/eta^10: +103.72 (expected 103.72); for
+eta^-2: +19.94 (expected 19.94). Consequences: (i) the "one requirement" of D2306a has NO solution of that type — withdrawn as a route; (ii) the plateau
+cannot be the F-term of a modular W(S) with K = -ln(2y): its origin must be a D-term, a non-supersymmetric sector, or a non-holomorphic (loop) effect whose
+prefactor does not track m_3/2 — which is exactly the Casas-Ibanez "one-loop" reading minus its m_3/2 prefactor, still underived (D1541, D1584). Row B1/B9:
+stays NONE, but the search space is now half as large.
+**C2 — a heavy stabiliser EXISTS with natural numbers.** Racetrack W = W0 + A e^(-aT) - B e^(-bT) built from scratch: 6,118 controlled points; 4,511 (74%)
+have m_sigma >= H = 5.7e12 GeV; sigma_c from 1.05 to 59.6; verdict AVAILABLE. Largest-sigma example: ranks (35, 40), A = 10, B = 3, sigma = 59.6, m = 8.0e12 GeV.
+[post-hoc tabulation of the same population, not in the lock] At v4's cycle sizes: sigma ~ 20 (visible cycle): heavy for ranks N1 >= 9 (a sigma <~ 14),
+light for a sigma >~ 9-14; sigma ~ 40 (dark cycle): heavy needs N1 >= 18. v4 uses ranks (6, 7) on the visible cycle and 12 on the dark cycle, both at
+a sigma = 21.1 — which is why D2037 found only 1.6e8 GeV. So D2037's sentence "no racetrack on that cycle can protect it" was too strong: a racetrack with
+ranks >= (9, 10) on the sigma = 20 cycle does. What blocks it in v4 is the RANK BUDGET (hidden groups limited to about Sp(6) on these folds, D2047 reading;
+tadpole), and the KKLT link x = 21.1 that tied the rank to W0 — a link the racetrack branch no longer needs.
+**The keystone, restated as one number.** Holding the volume needs a condensing pair of rank >= 9 on a cycle of size ~20 (or rank >= 18 at size ~40), with
+m_3/2 then set separately by a small tuned shift of W0 (the known fine-tuning of Kallosh-Linde). Near-miss worth recording: v4's dark SU(12) would qualify
+if its cycle were <= ~25 instead of 40.3 (the size was a consistency rule, D1812, not a derivation).
+**Status.** C10 holding the volume: MISS -> MISS-WITH-REQUIREMENT, now numeric (rank >= 9 at sigma ~ 20). B1/B9 potential's origin: NONE, route narrowed
+by a no-go. Neither is fixed. D2037's wording corrected here.
