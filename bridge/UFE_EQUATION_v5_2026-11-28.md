@@ -1,0 +1,95 @@
+# The UFE, version 5 — the equation with every term tagged and a test at every point (28 Nov 2026)
+
+**Read this first.** Danny asked for a completely derived, ready-to-test equation. This is the equation in its best current form. It is **ready to test at every point** — every term below has a named test and, where it has been run, the result. It is **not completely derived**: 6 of its 19 terms are derived or computed, 5 are fitted, 4 are inputs, and 4 are assumed or open. The derivation loop works on those last 13, in the order at the bottom. Nothing in this file should be quoted as "derived" unless its row says so.
+
+Sources: UFE v4 (21 Nov), the ground-up pass D2304, the global fit D2314, batches A-E (D2315-D2319), D2320.
+
+---
+
+## 1. The equation
+
+Four-dimensional N = 1 supergravity on a type IIB six-fold-twisted fold (Z6-II class), written in one line:
+
+    L/√−g = ½ M_P² R − K_{ij̄} ∂Φⁱ∂Φ̄ʲ − V − ¼ Σ_a Re f_a F_a² + ¼ Σ_a Im f_a F_a F̃_a + (matter kinetic + Yukawa + seesaw)
+
+**Fields.** S (axio-dilaton, the coupling), T_vis and T_dark (cycle sizes), U₃ (the one free torus shape), φ (dark-energy field), matter, X and A′ (dark particle and dark photon), N₁₋₃ (heavy neutrinos).
+
+**Kähler potential.**
+
+    K = −ln(−i(S − S̄)) − 2 ln 𝒱(T_vis, T_dark) − ln(−i(U₃ − Ū₃)) + Σ_α K_α |Φ_α|²
+
+**Gauge kinetic functions.**
+
+    f_vis = T_vis + 9 S + (threshold)        f_dark = T_dark
+
+    threshold:  δ(1/α_s) = B̃/(4π),   B̃ = Σ_{j=ρ,i} E_j · (b′₃ − 12/7 b′₂ + 5/7 b′₁)_j,   E_ρ = 1.0335,  E_i = 1.0547
+
+**Superpotential.**
+
+    W = W₀ + (condensates on T) + Y_q(u) Q H q^c + Y_ℓ(ρ) L H e^c + Y_ν(i) L H N + ½ M_N N N + X² L H / M
+
+**Potential.**
+
+    V = V∞ · (4/9) y² |∇ ln E(S, 3/2)|² · [1 + C (E(S,3/2) − E(ρ,3/2))]  +  V_stab(T)  +  V_DE(φ)  +  V_soft
+
+    E(S, 3/2) = 2ζ(3) y^{3/2} + 4ζ(2) y^{−1/2} + 16π√y Σ_{N≥1} N σ₋₂(N) K₁(2πNy) cos(2πNx),      S = x + i y
+
+**Vacuum.** S = ρ = e^{iπ/3} (g_s = 2/√3), U₃ = i, charged leptons read ρ, neutrinos read the i-image.
+
+---
+
+## 2. Every term: standing and test
+
+| # | Term | Standing | Test | Result so far |
+|---|---|---|---|---|
+| 1 | The two special points ρ, i; E_{3/2} critical there | **DERIVED** (theorem + recomputed) | gradient, shape, Laplace identity | 1e-9; 0.375/0.375 and −0.2196/+0.9696; 1e-8 (D2304) |
+| 2 | E(S,3/2) and its instanton tower | **DERIVED** (exact modular sum) | E(τ) = E(−1/τ); term ratios | machine precision; 0.002-0.007 per step, total ~1% |
+| 3 | V vanishes at ρ and i; plateau 1 − 7.2983 y⁻² | **COMPUTED** | direct evaluation | 1e-17; 7.2976 |
+| 4 | Masses at the vacua (isotropic at ρ; ratio 19.5 at i) | **COMPUTED** | Hessian | isotropy 5e-6; 19.49 |
+| 5 | Field takes the ρ exit at the end of inflation | **COMPUTED** (locked two-field run) | offsets up to 0.03 | ρ in 6/6; isocurvature leak ≤ 6e-8 |
+| 6 | Dark-matter mass 12.811 GeV | **COMPUTED** (given the portal) | recount with superpartners | identical in both counts (D2318) |
+| 7 | WHY V has the species-gradient form | **ASSUMED** — the one founding step | r = 4.6-5.4e-4; a derivation | not derived; proved: cannot be the F-term of any modular W(S) (D2317) |
+| 8 | S as the field that rolls (Branch A) vs frozen (Branch B) | **OPEN choice** | future r: ~5e-4 (A) | A is the scored model; B is the structural candidate |
+| 9 | Tilt C = 1.1e-6 | **FITTED** to n_s | n_s = 0.9729 vs 0.9728 ± 0.0029 | +0.02σ |
+| 10 | Plateau height V∞^{1/4} = 4.9e15 GeV | **INPUT** (sets A_s) | — | — |
+| 11 | Threshold B̃ = −3.54 | **FITTED**; can be an integer count | α_s = 0.1180; count the vector-like doublet pairs (1 or 3) | 0.00σ fitted; −0.3σ / +0.55σ for the integer versions (D2316) |
+| 12 | V_stab(T): holding the volume | **OPEN** | stabiliser ≥ 5.7e12 GeV during inflation | v4 as built: 1.6e8 (fails). E6+E8 on the constant-coupling fold: 5e15 (Branch B only) |
+| 13 | Control at g_s = 1.155 | **OPEN** | a geometric (F-theory) description of the fold | exists for K3 (Dasgupta-Mukhi); not for a 4D model |
+| 14 | Lepton sector: Koide, rungs 0/1/2 | **ASSUMED principle + 2 INPUTS** | m_τ = 1776.969 vs 1776.93 ± 0.09 | +0.43σ |
+| 15 | Neutrino sector: TM1 at the i-image, fluxes (4,4,8) | **FITTED choices + assumed S4** | θ₁₂, δ_CP, Σm_ν, m_ββ, ordering | +1.03σ, −0.02σ, limits OK; ordering forward |
+| 16 | Quark sector: one spurion |u| = 0.0266 | **FITTED**, no geometric home | CKM + masses | fits by construction |
+| 17 | Soft terms: m₃/₂ = 2.6e5 GeV, wino 0.687 TeV, gluino 4.93 TeV, v/m_SUSY | **DERIVED chain from W₀ + 1 tuned INPUT** | collider limits; proton 1.6e35 yr | inside all limits |
+| 18 | V_DE(φ): dark-energy field (2 dials) | **FITTED curve, no allowed carrier** | w₀, w_a; EP and solar-system tests | +0.8σ, +1.0σ; carrier must be non-Kähler (unnamed) |
+| 19 | Dark photon, portal scale M | **INPUT window** | mixing 3e-9 … 8e-7 at 0.3-12.8 GeV | open per 2024 tables |
+
+**Scoreboard at this point.** Nine two-sided measurements: χ² = 3.4, all within 2σ, seven within 1σ. Seven one-sided limits satisfied. Twelve dials. Twelve forward predictions locked (D2268), none scored yet.
+
+## 3. Ready to test — the points that can fail
+
+| Prediction | Value | Decided by |
+|---|---|---|
+| sin²θ₁₂ | 0.318 | JUNO |
+| Neutrino ordering | normal | JUNO / DUNE |
+| Σm_ν | 0.0588 eV | DESI DR3, Euclid |
+| m_ββ | 1.6-3.8 meV | LEGEND-1000, nEXO |
+| r | 4.6-5.4e-4 | LiteBIRD, CMB-S4 |
+| Running; running of running | −1.0e-3; −2.6e-5 | SO / CMB-S4 |
+| Birefringence ratio reionisation/recombination | 0.997-0.999 | LiteBIRD |
+| m_τ | 1776.969 MeV | Belle II |
+| Wino | 0.687 TeV | HL-LHC, CTA |
+| Dark matter | 12.8 GeV | LZ, XLZD |
+| Proton lifetime | 1.6e35 yr | Hyper-K |
+| Extra vector-like doublet pairs | 1 or 3 | collider / threshold |
+
+## 4. Derivation order (what the loop works on, most load-bearing first)
+
+1. Term 7 — origin of the potential (D-term / loop / non-supersymmetric source, since the F-term route is closed).
+2. Term 12 with term 8 — holding the volume; a 4D embedding of the constant-coupling fold, or a heavy stabiliser on Branch A.
+3. Term 13 — control at ρ.
+4. Term 11 — the doublet-pair count from an actual spectrum.
+5. Terms 15, 16 — S4 and the quark home.
+6. Term 18 — a carrier for the dark-energy field.
+7. Term 19 — the dark photon.
+8. Terms 9, 10, 14, 17 inputs — try to remove dials.
+
+The zoomed-out pattern guiding the order (D2319, pattern not evidence): each special point carries a ladder of gauge groups — at ρ: SU(3) → E6 → E8; at i: SU(2) → SO(8) → E7. Colour and the weak force sit on the bottom rungs, the hidden stabiliser on the top of the ρ ladder, v4's ranks 6 and 12 on the middle rungs.

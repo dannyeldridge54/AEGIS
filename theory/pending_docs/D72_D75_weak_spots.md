@@ -24465,3 +24465,9 @@ bridge does not remove breaker C10 for Branch A. Recorded so it is not re-propos
 Outcome: the choice stands. Default adopted (Danny said continue twice): Branch A remains the SCORED model (fit card D2314 and the 12 locked forward
 predictions are Branch-A numbers); Branch B is carried as the structural candidate (D2319). Open requirements accepted as written in D2318/D2319 unless
 Danny says otherwise. Round closed at goalposts: failing-with-requirement 2, conditional 5, assumed step open, 30 untested rows needing data or a spectrum.
+
+## D2321 (28 Nov 2026) — UFE v5 written: the equation with every term tagged and a test at every point; derivation loop started on Danny's word [CENTRE, register]
+bridge/UFE_EQUATION_v5_2026-11-28.md (project doc claude/UFE_EQUATION_v5_2026-11-28.md). 19 terms: 6 derived/computed, 5 fitted, 4 inputs, 4 assumed/open.
+Stated plainly in the file: ready to test at every point, NOT completely derived. Derivation order fixed (term 7 first). Loop: Danny 12:13 "start the loop and
+don't stop it" — a loop asked for in that message, so allowed by the 28 Nov working rules; each tick = one term, zoom-out line first, own notes first, one
+lock per computation, tick spacing = expected length + 1 minute.
