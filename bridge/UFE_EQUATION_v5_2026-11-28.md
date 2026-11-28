@@ -64,7 +64,7 @@ Four-dimensional N = 1 supergravity on a type IIB six-fold-twisted fold (Z6-II c
 
 **Both branches fitted at once (D2339).** Best parameters: C = 9.0e-7 (n_s 0.9708, r 4.4e-4), threshold weight −3 from geometry (α_s 0.1175); χ² = 1.93 on seven two-sided rows with 11 dials, against 1.63 with 12 dials when the threshold is fitted.
 
-**Scoreboard at this point.** Nine two-sided measurements: χ² = 3.4, all within 2σ, seven within 1σ. Seven one-sided limits satisfied. Twelve dials. Twelve forward predictions locked (D2268), none scored yet.
+**Scoreboard at this point.** Nine two-sided measurements: χ² = 3.4, all within 2σ, seven within 1σ. Seven one-sided limits satisfied. Twelve dials. Twelve forward predictions locked (D2268), none scored yet; a second forward lock for the v5.2 point (D2343: n_s 0.9698–0.9708, r 4.3–4.4e-4, α_s 0.1175 conditional) sits beside it.
 
 ## 3. Ready to test — the points that can fail
 

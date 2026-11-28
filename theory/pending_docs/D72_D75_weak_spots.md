@@ -24885,3 +24885,8 @@ What is left untested is of a different kind: (i) the potential as a property of
 claim from supergravity at all — the plateau then is an INPUT form, honestly labelled); (ii) a frame in which the rolling field is not the dilaton of
 this K (S1: what "S rolls" means in the 4D host, where the coupling varies over the base).
 **Status:** term 7 ASSUMED; goalpost reading: "accepted requirement, three routes closed". No row change beyond D2341's.
+
+## D2343 (28 Nov 2026) — pp / F1: the forward lock owed since D2324 is written — PREREG_D2343_FORWARD_V52 [CENTRE, register; no computation, no search]
+Locked for the v5.2 point ("A then B"): n_s 0.9698-0.9708; r 4.3-4.4e-4; running -9.1e-4; alpha_s 0.11751-0.11758 (conditional on the crossing content;
+void, not passed, if a real spectrum differs); exotics = crossing set. D2268 stays locked as written and is scored separately (its n_s 0.9745 is expected
+to do worse). Each has a fail condition. Checklist: "new forward lock owed" -> done.
