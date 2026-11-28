@@ -24421,3 +24421,34 @@ needs a partner and a cycle <= 25), its confinement becomes a feature rather tha
 now with a written requirement: holding the volume, exotics (re-targeted), control at rho, dark force carrier; tadpole conditional. The four requirements are
 not independent: one object — a hidden gauge pair of rank >= 9-12 on a medium-size cycle, plus one vector-like doublet pair and a dark U(1) — would
 answer the volume, the threshold, the exotics target and the dark sector together. That is the single thing to look for in a fold.
+
+## D2319 (28 Nov 2026) — Batch E: a known fold contains the object — exceptional seven-branes at constant coupling rho give a stabiliser 870 times heavier than needed [CENTRE, COMPUTED under PREREG_D2319, one run; literature fetched]
+**Literature (peer-reviewed, Dasgupta-Mukhi, "F-theory at constant coupling", hep-th/9606044; fetched).** F-theory on K3 has constant-coupling branches at
+exactly tau = i and tau = e^{i pi/3}. Orbifold limits: T^4/Z3 at rho: E6 x E6 x E6; **T^4/Z6 at rho: E8 x E6 x SO(8)**; T^4/Z4 at i: E7 x E7 x SO(8).
+Coupling of order one, description geometric (Kodaira fibres). This is the "S frozen at rho" branch (Branch B of D2306) in a COMPACT setting, with a Z6 twist
+like v4's, and it comes with large hidden gauge groups automatically.
+**Computation (same racetrack code as Batch C).** Dual Coxeter numbers SO(8) 6, E6 12, E7 18, E8 30.
+| Pair | Natural prefactors: sigma range, heavy? | At v4's visible cycle sigma = 20.15: A/B needed | m_sigma | Label |
+|---|---|---|---|---|
+| SO(8) + E6 (6, 12), Z6 at rho | 3.4-10.1; 10/10 heavy | 1.9e4 | 3.7e13 GeV | TUNED |
+| SO(8) + E8 (6, 30), Z6 at rho | 6.0-7.4; 3/3 heavy | 4.3e6 | 1.3e16 GeV | TUNED |
+| **E6 + E8 (12, 30), Z6 at rho** | 6.4-17.6; 10/10 heavy | **225** | **5.0e15 GeV** | **MILD** |
+| SO(8) + E7 (6, 18), Z4 at i | 3.1-8.2; 10/10 heavy | 4.3e5 | 1.1e15 GeV | TUNED |
+Verdict by the locked rule: FOUND (E6 + E8 on the rho branch: heavy at sigma = 20.15 with a prefactor ratio 2.2x outside the natural window).
+**What this gives.** (1) Holding the volume (row C10): a stabiliser at 5e15 GeV against H = 5.7e12 GeV, from gauge groups the Z6 fold at rho ALREADY has —
+no extra rank to buy; the "rank >= 9" requirement of Batch C is met by E6 (12) and E8 (30). (2) Control at rho (C13): the same construction is the
+geometric (F-theory) description the requirement asked for. (3) The rank budget / tadpole tension of Batch D dissolves in this description: the 24
+seven-branes are the fold's own, not added stacks. (4) Dark sector (C19): E6/E8 condensing at high scale is the confining hidden sector; the dark force is
+then a separate U(1), as required.
+**Coincidence, recorded with ZERO evidence weight until assessed:** v4 independently arrived at condensate ranks 6 (visible) and 12 (dark, "N_d = 2N") — the
+dual Coxeter numbers of SO(8) and E6, two of the three factors of the Z6 branch. And a sigma for E6 at v4's cycle is 10.55, exactly half of v4's x = 21.10.
+**What it does NOT give (stated before any enthusiasm).** (a) Dasgupta-Mukhi is K3 (8 dimensions, 16 supercharges). A 4D N = 1 model needs a threefold with
+these fibres over a base, fluxes and matter curves; nothing here builds it. (b) S frozen means the inflaton cannot be S: this is Branch B, whose inflaton
+potential has no principle behind it (D2306a) — the assumed step gets HARDER, not easier. (c) |W0| on the racetrack is 8.8e-3; getting m_3/2 = 2.6e5 GeV
+needs the residual W tuned to about one part in 1e6-1e7 — the standard Kallosh-Linde tuning, not removed. (d) m_sigma = 5e15 GeV is within a factor of a
+few of the string scale estimated from v4's volume (~1e16 GeV): the effective description is at its edge. (e) The Standard Model is not placed on these
+branes; E6 could HOST it (E6 unification) but that is a different visible sector from v4's D7 stack with flux 9, so alpha_s, the threshold and the
+flavour rows would all have to be redone.
+**Status.** C10 holding the volume: MISS -> COND (a concrete, literature-backed mechanism with numbers; conditional on a 4D embedding and on Branch B).
+C13 control: MISS -> COND (same). C2 tadpole: COND, tension removed in this description. C19: requirement unchanged, now consistent. The price is paid
+at row B1/B4: choosing this route commits to Branch B and leaves inflation without its derived form.

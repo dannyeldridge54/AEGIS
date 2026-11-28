@@ -427,3 +427,8 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - C2 tadpole: COND, plus the new rank requirement. C8 exotics: re-targeted ("one or three vector-like doublet pairs, nothing else light") — needs a new spectrum computation. C13 control at rho: NO in perturbation theory; requirement = F-theory/S-fold description. C19 dark force: NO as built; requirement = separate dark U(1).
 - Totals: failing with a written requirement 4 (volume, exotics, control, dark force); conditional 2 (alpha_s, tadpole); untested 30 (need data tables, the branch decision, or a spectrum computation).
 - One object would answer four rows at once: a hidden gauge pair of rank >= 9-12 on a medium-size cycle + one vector-like doublet pair + a dark U(1).
+
+## Status updates after Batch E (D2319, 28 Nov)
+- C10 holding the volume: COND — the Z6 constant-coupling fold at rho (literature: E8 x E6 x SO(8)) gives an E6 + E8 stabiliser of 5e15 GeV at v4's cycle size with a mildly non-natural prefactor ratio (225). C13 control: COND (same geometric description). C2 tadpole: COND, rank tension removed there.
+- Cost: this is Branch B (coupling frozen at rho), so the inflaton must be another field and the assumed step (B1) gets harder; the visible sector would have to be rebuilt (E6-type), redoing alpha_s and flavour.
+- Totals: failing with a written requirement 2 (exotics target, dark force); conditional 5 (alpha_s, tadpole, volume, control, + branch choice); NONE on the assumed step B1 (unchanged); untested 30.

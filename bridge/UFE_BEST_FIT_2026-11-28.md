@@ -39,3 +39,12 @@ Without the threshold number: ln L = -10.60, χ² = 21.2 (α_s alone is 17.8 of 
 - Predictions that could still fail on new data are locked separately (D2268): θ₁₂, mass ordering, Σm_ν, m_ββ, r, the birefringence ratio, the wino window.
 - Structural items the fit cannot see (each a yes/no, all still open): the assumed form of the potential; holding the volume during inflation; control at
   coupling 1.155; the tadpole; exotics; a carrier for the dark-energy field; the threshold number's origin.
+
+## After batches A-E (same day)
+The fit numbers above are unchanged. What changed is the structural list:
+- Dark-matter mass 12.8 GeV confirmed with superpartners present. Twelve previously untested rows closed.
+- alpha_s: the fitted threshold can be a whole-number count (one or three extra doublet pairs) instead of a dial.
+- Holding the volume and control at rho: a literature fold (Z6 at constant coupling rho, gauge groups E8 x E6 x SO(8)) supplies a stabiliser of 5e15 GeV —
+  but only on the branch where the coupling is frozen, which leaves inflation without its derived form and needs the visible sector rebuilt.
+- No route gives a single superpotential that both makes the plateau and vanishes at rho (proved).
+- Still open: where the inflation potential comes from; the exotics target; a dark photon; 30 untested rows that need data tables or a spectrum computation.
