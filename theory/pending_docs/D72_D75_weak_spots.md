@@ -24059,3 +24059,32 @@ test. Engine: K9, K10 to be wired into bridge.py next run.
 **END E — the precision end (fair score 0.27-0.50).** No lens needed; it needs more two-sided terms and fewer dials. SCORE+ is next.
 **Summary of the ends.** A: lens found, forces a fork (control vs S-inflation). B: lens found, both natural fits fail, requirement sharpened. C: compatible
 at ~1 sigma, zero net credit. D: mechanism is established physics, stability open. E: work, not research. None of the five is closed; three are sharper.
+
+## D2304 (28 Nov 2026) — Ground-up pass: the structure rebuilt layer by layer, each layer lensed and fitted, with what is solid and what is not [CENTRE; layers 0-2 COMPUTED under PREREG_D2304 (one run); layers 3-8 assessed from locked results K1-K10]
+**Asked by Danny (10:58):** chill on the loop since I had to correct myself; go back and lens and fit the structure from the ground up with everything learned
+and every tool. The self-rescheduling loop is switched OFF (scheduled task disabled). Labels: SOLID (theorem or independently recomputed, no choices),
+CONDITIONAL (holds if a named thing holds), ASSUMED, FAILED, OPEN.
+| Layer | What it is | Lens (what the literature / geometry says) | Fit (what the tools give) | Label |
+|---|---|---|---|---|
+| 0 Geometry | the modular surface; two special points rho (3-fold) and i (2-fold); mirror line | theorem: the only fixed points of SL(2,Z) | G1: E_{3/2} is critical at both to 1e-9. G2: rho is a round bowl (0.375000, 0.375000 = s(s-1)/2), i is a saddle (-0.21961, +0.96961). G3: Laplace identity to 1e-8 | SOLID |
+| 1 The function | E_{3/2} and its instanton tower | exact SL(2,Z)-complete sum (type IIB R^4 term) | K7: tower shrinks 150-500x per step, totals -1.3% (rho) / +0.55% (i); E(tau) = E(-1/tau) to machine precision | SOLID |
+| 2 The potential | V0 = (4/9) y^2 |grad ln E|^2 | species-gradient form (Casas-Ibanez) — as a FORM it is literature; as OUR potential it is the one assumed step | G4: V0 = 0 at rho and i (1e-17); plateau coefficient 7.2976 vs 7.2983. G5: curvature at rho isotropic to 5e-6, at i ratio 19.49; all three values = exactly 1/2 of D2271's (one convention factor, consistent) | maths SOLID; physical origin ASSUMED (row 76) |
+| 2b Inflation numbers | n_s, r, running | plateau class; r reads off the dimension | G6: n_s 0.9745 (+0.57 sigma), r 4.8e-4, running -1.0e-3 (+0.52 sigma) at the engine's adopted tilt | CONDITIONAL on layer 2's assumption; NOTE the engine's n_s 0.9745 differs from the 0.9706 quoted in SERAPIS v3 / v4 docs — two tilt settings in circulation; must be one |
+| 3 Which field rolls | the axio-dilaton S (only field whose function is E_{3/2}) | S-fold lens: rho is where S is FROZEN by a 3- or 6-fold twist; K3: i can never map to rho, rho maps to rho | FORK-S: rolling S = inflation but no control at rho; frozen S = control but no inflation | OPEN — the first unsettled layer |
+| 4 Holding the volume | Kahler moduli, W0, gravitino mass | Kallosh-Linde: H must not exceed the barrier | H/m_3/2 = 2.2e7; B1 W0 route shrinks the barrier during inflation; eta^-2 route swamps the plateau (D2303) | FAILED as it stands (breaker 62) |
+| 5 Forces | gauge couplings, thresholds | unification on one visible stack | K1: alpha_s -4.22 sigma; K2: one threshold number Btilde = -3.54 fixes it — number not derived; g_s > 1 means thresholds have no controlled expansion (K6) | FAILED without Btilde; CONDITIONAL with it |
+| 6 Flavour | leptons at rho, neutrinos at the i-image, quarks | modular flavour; S4 for TM1 assumed | theta12 +1.03 sigma, delta_CP -0.02 sigma, sum m_nu and m_bb inside limits; quarks are one fitted number with no geometric home | neutrinos CONDITIONAL (S4 assumed); quarks FITTED |
+| 7 Dark and late | dark matter, dark-energy field, birefringence | thawing field; DESI DR2 below 3 sigma for evolution | field within ~1 sigma of DR2 (estimate, D2303); size of Lambda input; DM mass quoted three ways | CONDITIONAL; zero net credit |
+| 8 Bottom-up pier | Danny's layer tower | Efimov: fixed-ratio tower only from a supercritical inverse-square well | K4 reproduces the package; K5/K9: q is a ruler as coded; K10: ratio exp(-2 pi/nu) to 4 digits, negative mass-squared | mechanism SOLID as mathematics; physical model OPEN |
+**What the ground-up view shows that the 100-row table hid.**
+1. The foundation is genuinely solid through layer 2's mathematics: every number there was just recomputed with independent code and matches the older notes
+   (including the 19.5 mass ratio at i and the 7.298 plateau coefficient). Nothing in layers 0-2 needed correcting.
+2. Everything above layer 2 hangs on TWO things only: the assumed step (why the potential is the species gradient) and layer 3 (which field). Layers 4-7 are
+   not independent problems; each inherits the fork. If S rolls: layer 4 fails as it stands and layer 5 has no control. If S is frozen: layers 4-5 get
+   easier (no inflation scale fighting the volume, F-theory control), but layer 2b's inflation has to be re-housed.
+3. So the order of work from the ground up is forced: settle layer 3 first. Not the tadpole, not the thresholds, not the doc sweep.
+**The single next question (to lens and fit before anything else):** is there a field OTHER than S whose own modular function gives the same y^-2 plateau, so
+that S can sit frozen at rho? Our own D1552/D1559 found exactly one such alternative — the 8D E_2 "ratio" lens (R2) gave the SAME untilted inflation as
+E_{3/2}. That is the candidate to examine next, by reading those notes first (checklist point 2), then one search, then one locked comparison.
+**Convention note.** bridge/ground.py reports y^2 Hess(V0); D2271's masses are 2x that (kinetic term 1/(4y^2)); v4's are 2.25x D2271's. Three conventions,
+one physics; S6-type sheet should state one.
