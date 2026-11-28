@@ -24555,3 +24555,25 @@ potential)? T7-b (lockable): for the Eisenstein family E_s, the same constructio
 data single out s = 3/2 only through r (5e-4): a clean statement of what is assumed. T7-c: the companion object, eigenvalue + quantum potential, is NOT
 zero at rho; does it play the role of the stabiliser energy? (speculative, flagged).
 **Status.** Term 7: ASSUMED -> ASSUMED, with one candidate origin outside supersymmetry (C-QM) that has a 2026 literature home and an exact identity.
+
+## D2326 (28 Nov 2026) — Term 7, tick 2: the moduli-space quantum-mechanics paper read properly — the "wavefunction" reading FAILS; what survives is a mathematical characterisation [CENTRE, research; one targeted fetch; correction of D2325's hope]
+[preprint 2603.06795, sections III.A.1-4, fetched] H = -(1/2) Laplacian. Physical states are the unitary ones: Eisenstein series with s = 1/2 + i beta
+(continuous, non-normalisable) and Maass cusp forms (discrete; beta = 9.53, 12.17, 13.78). The ground-state energy is 1/4. E_{3/2} appears only as a
+non-normalisable BACKGROUND function (the R^4 coefficient / species scale), explicitly "not square integrable"; its eigenvalue 3/4 corresponds to energy
+-3/4, BELOW the spectrum — it is not a state. Bound states sit at <t> ~ 1.2-1.4 with no dependence on the axion and are NOT localised at rho or i. No
+Hamilton-Jacobi or quantum-potential language; no energy scale is set (no Planck mass, no species scale in H); the SL(2,Z)-invariant potential
+-V0/ln(t|eta|^4) is quoted from a quintessence paper and not analysed. The paper's own SL(2,Z) section has an internal inconsistency (two different
+continuations to s = 3/2).
+**Verdict on C-QM (D2325).** FAIL as stated: psi = E_{3/2} is not a wavefunction of that quantum mechanics, so "our potential is a piece of the wavefunction"
+has no physical content there. D2325's five caveats included "read only through a summary"; this is what the full read shows.
+**What survives (mathematics, exact, ours).** E_{3/2} is a POSITIVE solution of the Laplace eigen-equation at a level below the spectrum. Such a solution is
+exactly what factorises the operator: with w = ln E_{3/2},  -Lap + 3/4 (in units y^2) = A^dagger A-type with A = grad - grad w, and |grad w|^2 is the
+"superpotential-squared" term of that factorisation. So the Zhinu potential is the unique |grad w|^2 built from the positive below-spectrum eigenfunction
+that the R^4 coupling supplies. This is a clean characterisation (it explains why it is real, non-holomorphic, positive, and zero at the stationary points)
+and it is a statement of form, not of origin.
+**Term 7 after two ticks — requirement sentence (per the loop rule).** "A mechanism in which the inflaton's energy density equals V_inf times
+|grad ln E(S,3/2)|^2 with a prefactor that is flat along S: not an F-term of a modular W (D2317), not the Casas-Ibanez m_3/2-weighted loop (D1541), not a
+state of moduli-space quantum mechanics (this note); remaining candidates are a D-term or a non-supersymmetric sector, or a real 'fake superpotential'
+w = ln E in a Hamilton-Jacobi (domain-wall/cosmology correspondence) form of the equations." Last clause is a NEW lead: first-order (Hamilton-Jacobi)
+formulations of scalar cosmology write V in terms of a real function W(phi) — to be looked at when the loop comes back around.
+**Status.** Term 7 stays ASSUMED. Loop moves to term 12.
