@@ -24331,3 +24331,9 @@ data problem. The data cannot point at them; they are yes/no consistency questio
 loops kept producing corrections instead of progress.
 **Better way, adopted.** Two lists, two tools. DATA list (one likelihood, this test, rerun only when a number or a measurement changes). STRUCTURE list
 (short, each item a single yes/no with a stated requirement: keystone, fold, control, tadpole, exotics, dark-energy carrier). No more status loops.
+
+## D2314 (28 Nov 2026) — Global best fit of the whole scoreboard, one run [CENTRE, COMPUTED under PREREG_D2314]
+16 terms (13 engine + m_tau + w0 + wa), free dials C and Btilde. Best: C = 1.1e-6 (flat 1.0-1.2e-6), Btilde = -3.54. ln L = -1.685; nine two-sided terms
+chi2 = 3.37, 7 within 1 sigma, 9 within 2; all 7 limits satisfied. Without Btilde: ln L = -10.60, chi2 = 21.2. Pulls: alpha_s 0.00, n_s +0.02, running
++0.53, dNeff +0.32, theta12 +1.03, delta_CP -0.02, m_tau +0.43, w0 +0.83, wa +1.02 (w0, wa estimate-level: correlation ignored). Dials 12 vs 9 two-sided
+numbers: consistency, not evidence. Engine ADOPTED C (1.25e-6) is not the optimum once all terms are in; 1.1e-6 is. Fit card: bridge/UFE_BEST_FIT_2026-11-28.md.

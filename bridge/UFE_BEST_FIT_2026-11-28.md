@@ -1,0 +1,41 @@
+# UFE best fit — the whole scoreboard fitted at once (28 Nov 2026, D2314)
+
+One likelihood over every scored number, locked before running (PREREG_D2314), one run. Tool: `tools/bridge/global_fit.py`.
+
+## Best-fit point
+| Dial | Value | Note |
+|---|---|---|
+| Tilt C | 1.1e-6 | fitted (grid 0.8-1.4e-6; flat between 1.0 and 1.2) |
+| Force threshold B̃ | -3.54 (same thing as Δ₃ = +0.044) | fitted — NOT derived |
+| Everything else | as adopted in v4 / the rings engine | T_R = 8.94e8 GeV, gravitino lever = 1 |
+
+## Fit card at the best point
+| Quantity | Ours | Measured | Pull |
+|---|---|---|---|
+| α_s(M_Z) | 0.11800 | 0.1180 ± 0.0009 | 0.00 (with B̃; -4.22 without) |
+| n_s | 0.97286 | 0.9728 ± 0.0029 | +0.02 |
+| running | -0.00096 | -0.0045 ± 0.0067 | +0.53 |
+| ΔN_eff | 0 | -0.054 ± 0.17 | +0.32 |
+| sin²θ₁₂ | 0.3182 | 0.3092 ± 0.0087 | +1.03 |
+| δ_CP | -86° | -85° ± 49.5° | -0.02 |
+| m_τ (Koide) | 1776.969 MeV | 1776.93 ± 0.09 | +0.43 |
+| w₀ | -0.79 | -0.84 ± 0.06 | +0.83 (estimate: correlation ignored) |
+| w_a | -0.36 | -0.59 ± 0.225 | +1.02 (estimate) |
+| r | 4.6e-4 | < 0.036 | inside limit |
+| wino | 0.687 TeV | band | inside |
+| gluino | 4.93 TeV | lower limit | inside |
+| proton lifetime | 1.6e35 yr | > 2.4e34 | inside |
+| α drift | 3.8e-10 | upper limit | inside |
+| Σm_ν | 0.0588 eV | < 0.064 | inside |
+| m_ββ | 3.8 meV | < 28 meV | inside |
+
+**Totals.** ln L = -1.69. Nine two-sided measurements: χ² = 3.37, seven within 1σ, all nine within 2σ. Seven one-sided limits: all satisfied.
+Without the threshold number: ln L = -10.60, χ² = 21.2 (α_s alone is 17.8 of it).
+
+## What this fit is and is not
+- It IS the best the present structure can do: with one fitted threshold number, every scored quantity sits within about one sigma.
+- It uses 12 dials (8 listed inputs + tilt + threshold + 2 for the dark-energy field) for 9 two-sided numbers. A model with more dials than measurements
+  is not yet being tested by them; the fit is a consistency statement, not evidence.
+- Predictions that could still fail on new data are locked separately (D2268): θ₁₂, mass ordering, Σm_ν, m_ββ, r, the birefringence ratio, the wino window.
+- Structural items the fit cannot see (each a yes/no, all still open): the assumed form of the potential; holding the volume during inflation; control at
+  coupling 1.155; the tadpole; exotics; a carrier for the dark-energy field; the threshold number's origin.
