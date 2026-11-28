@@ -24716,3 +24716,19 @@ beta ~ 0.05, not a volume modulus." Test: the same full-likelihood run already s
 thawing to inverse power law — hours of PC time; NOT launched (needs Danny's word). Published expectation for that run: about -12 on PR4 CamSpec + DR2 + DES-Y5.
 **Status.** Term 18: "fitted curve, no allowed carrier" -> same standing, with a literature-backed candidate replacing the thawing shape. Forward lock P11
 (D2268) is unaffected.
+
+## D2333 (28 Nov 2026) — Term 19 (dark photon window): what can be said without digitised curves [CENTRE, research; 1 search + 1 fetch; second tick on this table -> requirement sentence]
+[preprint/journal: "Searches for long-lived dark photons at proton accelerator experiments", arXiv:2409.11096v2; fetched] Text statements (the numerical
+limits are only in its figures, which cannot be read from here): the highest mass probed by EXISTING proton beam-dump data is about 0.4-1.5 GeV (BEBC,
+depending on the production model); NA62 dump mode (1-2 GeV), DarkQuest (1-2 GeV), FASER2 (0.4-2 GeV) and SHiP ("as large as 5 GeV") are projections.
+Nothing existing is described for 5-13 GeV at small mixing.
+Against our window (D1688 + D2323: mixing between the decay-before-BBN floor ~1e-11 and the direct-detection ceiling 3.5e-9 at 0.3 GeV, 3.9e-8 at 1 GeV,
+9.8e-7 at 5 GeV; mass up to 12.8 GeV):
+- 1.5-12.8 GeV: no existing beam-dump exclusion reaches there; collider searches constrain only much larger mixing [from memory: ~1e-4 to 1e-3 — unverified
+  number]. Status LIMIT-OK on the literature's own statement of reach.
+- 0.3-1.5 GeV: beam dumps and supernova bounds DO cover parts of this range at small mixing; whether they cut into mixings below our ceiling
+  (3.5e-9 to ~9e-8) cannot be confirmed without the digitised curves. Status UNTESTED, honestly.
+- Forward: SHiP's projected reach (to 5 GeV) overlaps the upper part of our window — a future test, consistent with D1677's note.
+**Requirement sentence (two ticks spent on this table).** "Obtain digitised visible-dark-photon exclusion curves (DarkCast or the experiment papers'
+data files) and run them as a limit-curve filter in the barrage for 0.3-1.5 GeV." A table download; nothing else in the equation waits on it.
+**Status.** Term 19: INPUT window; LIMIT-OK above 1.5 GeV; untested numerically below.
