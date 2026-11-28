@@ -24117,3 +24117,50 @@ turned into a test: on a fold where the free shape modulus ends at rho (e.g. Z3-
 DUAL/HELIX engine — if that rung is out of band, only the postulated ratio form can serve.
 **Next (one per tick, this track only):** L3-a locked: gradient-E_2 rung through engine F (n_s, r); L3-b the endpoint question on Z2 x Z2' (read 2305.19155 /
 2001.07972 for which U's are free and where vacua sit — they reported 62% at omega); then layer 4 under each branch of the fork.
+
+## D2306 (28 Nov 2026) — One pass through layers 3-8: where the fit stands, layer by layer [CENTRE; assessment from locked results + labelled estimates; no new locked computation; engine rerun unchanged and identical]
+**Asked by Danny (11:03):** do it all in one pass (timed loop OFF again; nothing scheduled). Ground-up order of D2304.
+**Layer 3 — which field rolls.**
+- L3-a (cost 1 of D2305, as a number). Slow-roll for a plateau 1 - D y^-k with y = e^{sqrt2 psi}: r = 4/(k^2 N^2), n_s = 1 - 2/N at leading order, independent
+  of D. [checked against three LOCKED rungs, N = 50.32]: k = 2 -> 3.95e-4 (locked 4.036e-4), k = 4 -> 9.87e-5 (locked 1.024e-4), k = 6 -> 4.39e-5 (locked
+  4.590e-5): formula low by 2-4%, as expected at this order. So the gradient form on E_2 (k = 3) gives r ~ 1.8e-4 untilted, ~2.4e-4 tilted to n_s 0.9706
+  [ESTIMATE, +-5%]. Since data give only r < 0.036, EVERY rung is allowed today. Cost 1 is therefore softer than D2305 said: the U-inflaton does not need the
+  postulated ratio form; it can use the same gradient form as ours and simply predicts a smaller r. The rungs are told apart only by a future r measurement:
+  5.4e-4 (S, E_{3/2}) vs ~2.4e-4 (U, E_2 gradient) vs 5.2e-4 (U, E_2 ratio).
+- L3-b (cost 3, endpoints). On v4's rigid Z6-II there is one free shape modulus, wanted at i: no room. On a Z2 x Z2' fold there are three free shape moduli
+  [standard fact; 2305.19155 reports vacua clustering at omega]: in principle one for the inflaton (ends at rho), one for leptons (rho), one for neutrinos (i).
+  That is a PERMIT. It costs v4's derived chain (N = 6, chi = 48, the flux-9 statement "exists only at rho"), and the known three-generation magnetised
+  models there give level-8 flavour groups, not the S4 our neutrino fit assumes (D1697a), and the older Z2 x Z6' Pati-Salam model failed five checks (D2299).
+- L3-c VERDICT. Two branches are carried, explicitly:
+  BRANCH A (scored): v4 as built — S rolls on E_{3/2}, ends at rho. Inflation fits. Open: no control at rho; layer 4 fails.
+  BRANCH B (candidate rebuild, unscored): S frozen at rho by a 3/6-fold S-twist; a torus shape U rolls on E_2; needs a fold with >= 3 free shapes. Buys control
+  at rho. Does NOT buy layer 4 (below). Predicts lower r if the gradient form is used.
+  Label: layer 3 CONDITIONAL-WITH-TEST (the test is r), not settled by theory.
+**Layer 4 — holding the volume.** The Kallosh-Linde bound compares the inflation scale H = 5.7e12 GeV with the barrier set by m_3/2 = 2.6e5 GeV; it does not
+care which field inflates, so Branch B inherits it unchanged. Fits tried and failed: racetrack on the visible cycle (m_sigma 1.6e8), decoupled sector, flux
+scaling, high-scale SUSY (breaks alpha_s), tether (void), B1 instanton W0 (wrong direction), eta^-2 superpotential (swamps the plateau). Label: FAILED-WITH-
+REQUIREMENT. Requirement, sharp: a stabiliser with mass >= 6e12 GeV on a cycle NOT pinned by the visible gauge coupling, while m_3/2 stays ~1e5 GeV — a
+Kallosh-Linde racetrack on a second cycle — OR the fitted beta = 0.019 Kahler coupling derived. This is the structure's weakest load-bearing point.
+**Layer 5 — forces.** One sheet: the threshold in two notations is ONE number. d(1/alpha_s) = Btilde/(4 pi): Btilde = -3.54 gives -0.2817; needed
+1/0.1180 - 1/0.1142 = -0.2820. In the older notation Delta_3 = +0.044, i.e. Btilde = -80.5 x Delta_3. Rows 3, 4, 21, 67, 91 are this one number.
+alpha_s quotes: 0.1142 is the current engine value (gluino 4.93 TeV); 0.1147 and 0.1158 are stale and retired. Label: FAILED without Btilde; CONDITIONAL with
+it; no derivation, and at g_s > 1 (Branch A) no controlled way to derive it; in Branch B it would be an F-theory geometric threshold (not computed).
+**Layer 2b loose end — two tilt settings.** Engine ADOPTED C = 1.25e-6 -> n_s 0.9745: +0.6 sigma against CMB-SPA+DESI (0.9728 +- 0.0027) but +2.0 sigma against
+CMB-SPA alone (0.9684 +- 0.0030). SERAPIS v3's C = 8.0e-7 -> n_s 0.9706: -0.8 / +0.7 sigma. C is one fitted dial; the engine fit it to the SPA+DESI value.
+Both are honest; documents must say which data set C was fitted to. The older value sits better between the two data sets.
+**Layer 6 — flavour.** Unchanged: neutrino terms fit (theta12 +1.03 sigma, delta_CP -0.02 sigma) with S4 assumed; charged leptons with two trust inputs;
+quarks one fitted spurion with no geometric home. Label: CONDITIONAL (neutrinos) / FITTED (quarks). Branch B would have to re-derive all of it.
+**Layer 7 — dark and late.** Thread within ~1 sigma of DESI DR2 (estimate); two dials for two numbers; Lambda's size an input; dark-matter mass must be fixed
+to one value (12.8 GeV is the v4 chain's; 0.94 and 5.0 are superseded options from D1648). Label: CONDITIONAL, zero net credit.
+**Layer 8 — bottom-up pier.** Mechanism (Efimov well) solid as mathematics; as a physical model OPEN: needs the gap + well stability shown. Not yet connected
+to either branch.
+**Where the fit stands (the five lines).**
+1. SOLID: geometry, the function, the potential's mathematics (layers 0-2), all recomputed today.
+2. FITS, conditional on the one assumed step: inflation (n_s, r, running), neutrinos, limits (proton, wino, gluino, sum m_nu, m_bb), dark energy ~1 sigma.
+3. ONE NUMBER SHORT: alpha_s, fixed by Btilde = -3.54 (= Delta_3 +0.044), underived.
+4. LOAD-BEARING FAILURE: holding the volume during inflation (layer 4), in both branches.
+5. FAIR SCORE: 4 two-sided matches for 8-15 dials (0.27-0.50). Not yet earning its dials.
+**What "getting it fitted" now means, concretely.** Three things would move the score, in order of leverage: (i) a second-cycle racetrack that satisfies the
+layer-4 requirement with numbers (removes the one failure); (ii) Btilde derived or at least bounded from a brane configuration (turns the one miss into a
+match and removes a dial); (iii) more two-sided measurements scored — charged-lepton masses, CKM, w0-wa, birefringence — each with its dial cost.
+These are derivation-grade tasks: each needs its own lock and a slow, careful run. The quick-pass phase ends here.
