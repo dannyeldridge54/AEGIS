@@ -24890,3 +24890,25 @@ this K (S1: what "S rolls" means in the 4D host, where the coupling varies over 
 Locked for the v5.2 point ("A then B"): n_s 0.9698-0.9708; r 4.3-4.4e-4; running -9.1e-4; alpha_s 0.11751-0.11758 (conditional on the crossing content;
 void, not passed, if a real spectrum differs); exotics = crossing set. D2268 stays locked as written and is scored separately (its n_s 0.9745 is expected
 to do worse). Each has a fail condition. Checklist: "new forward lock owed" -> done.
+
+## D2344 (28 Nov 2026) — pp / S1: what "the coupling rolls" means in the 4D host — a sharp constraint on "A then B" [CENTRE, 1 search + 1 fetch (Halverson-Long-Sung, "On the Scarcity of Weak Coupling", arXiv:1710.09374; first 100k chars via tool summary); no computation]
+**Literature.**
+- The axio-dilaton is not a single modulus: it "varies over the base"; away from seven-branes it depends on complex-structure moduli and can be fixed by
+  flux; ON a seven-brane it is fixed by the geometry.
+- Their Table 1 (minimal coupling per fibre): E8 and E6 and type IV: tau = e^{2 pi i/3} (= rho up to a shift), g_s = 2/sqrt(3); E7 and type III: tau = i,
+  g_s = 1. Independent confirmation of our ladder (D2328) and of g_s = 1.155 at rho.
+- Exceptional-group seven-branes "forbid either of the weak coupling limits" (Sen limit or global weak coupling). Fraction of their ensemble admitting a
+  Sen limit <= 3e-391. Not settled there: whether type IV / type III branes alone forbid it.
+**Consequences for us.**
+1. The rolling field of Branch A is a COMPLEX-STRUCTURE modulus of the fibration that sets a constant coupling over the base — which exists only on a
+   Sen-type branch where every brane stack is of SO(8) type (as D2320 found on K3). Our plateau (y >> 1) is a global weak-coupling regime.
+2. Therefore E-type branes cannot be present while the field is on the plateau. D2340's "E-type spectator racetrack during the roll" is EXCLUDED by
+   geometry, independently of D2341. Stabilisation during the roll must come from non-exceptional stacks: back to D2317's "ranks >= 9" racetrack, which
+   SO(8)-type stacks (dual Coxeter 6, equal) do not give. The timing obstruction of D2320 is now a statement about the whole 4D class, not just K3.
+3. "A then B" survives only as a TRANSITION: weak-coupling Sen-type branch during inflation -> exceptional branch at the end. Such transitions exist on
+   K3 (the branches meet, D2320); in 4D this is a statement to be shown, and generic geometries (which have exceptional branes always) are NOT of this kind:
+   the working picture needs a rare, tuned starting geometry. Cost recorded honestly: a point against naturalness, of size up to the 1e-391 above.
+4. Colour and weak branes of type IV / III are pinned at rho / i locally at all times; whether they coexist with a global weak-coupling plateau is the
+   one question that paper leaves open and that decides whether the Standard-Model part of the host can be present during inflation.
+**Status.** Term 8: "A then B" stays the working picture with a new condition (transition between branches; tuned start). Term 12 during the roll: OPEN,
+candidate from D2340 removed. Term 13: g_s and ladder independently confirmed.
