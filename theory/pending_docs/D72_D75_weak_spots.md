@@ -24286,3 +24286,25 @@ Carrier cycle unsettled since D1793 (the photon-axion needs its own cycle at Re 
 **Section 8 standing.** 32 rows: settled or SM 13; FIT 1; partly 2; COND 4 (all four hang on L4); UNTESTED 6; NONE 4 (L4 source, L5 start, L9/L10 tensions,
 M15); X 4. Exit test ("thread source named or MISS") resolves to MISS-WITH-REQUIREMENT: a dark-energy carrier that is not a Kahler modulus, with slope ~0.95,
 sequestered from Standard-Model couplings. Until then four gravity rows are conditional and the dark-energy fit is a curve without a field.
+
+## D2312 (28 Nov 2026) — Section 9 (bottom-up pier), part 1: the paper I expected to explain the Efimov tower is about something else — and that something else is a second candidate for Danny's layers [CENTRE, research; one fetch]
+**Correction of an expectation (D2303 listed arXiv:1711.03113 as Efimov prior art at search level, unread).** Fetched now: Flory et al., "Discrete scale
+invariance in holography revisited". It contains NO Breitenlohner-Freedman analysis and NO Efimov tower. What it does: a 5+1-dimensional gravity + axion-like
+scalar model whose warped metric is written with Jacobi elliptic functions, i.e. a geometry that REPEATS ITSELF under a fixed rescaling. Discrete scale
+invariance shows up as complex scaling exponents alpha = -ln(mu)/ln(lambda0) + 2 pi i n / ln(lambda0) and log-periodic oscillation of observables. The
+null energy condition is satisfied (0 <= alpha < sqrt(2/3)); stability is explicitly "left for future research", with the Ooguri-Vafa doubt about
+non-supersymmetric AdS cited.
+**So there are now two distinct, literature-backed ways to get a real fixed ratio into a layered model.**
+| | Mechanism | Ratio set by | Known problem |
+|---|---|---|---|
+| W1 Efimov well (K10) | inverse-square attraction beyond critical strength | well strength nu: exp(2 pi/nu) in mass-squared | levels are negative mass-squared (instability); needs something to stop condensation |
+| W2 self-repeating geometry (1711.03113) | the warp factor itself is periodic in the logarithm of scale | the period of the geometry (lambda0) | stability not shown; needs a compact extra dimension and an axion-like field |
+W2 is closer to what Danny's package actually assumes (a log-periodic factor in the power spectrum with ratio q_osc) and to his picture of layers: the
+SPACE is layered, rather than a potential well. It also needs an axion-like scalar winding a compact direction — which the fold has (the axion Re tau).
+Not a fit: nothing links lambda0 to the fold, and the paper is a bottom-up toy.
+**GAPWELL lock, defined (not run).** For W1 with a constant gap M0^2 added: (i) from the K10 operator read the deepest level lambda_min at cutoffs z0 = 1 and
+z1 = 1e6; masses are all real iff M0^2 >= |lambda_min|; report |lambda_min| in units of 1/z0^2 and how it scales with nu (2, 3, 4); (ii) count levels within
+1% of the gap edge. This is arithmetic on a run we already have and settles only the bookkeeping. The physical question — which background produces
+"gap + inverse-square well" — is NOT answered by it; no such background is on file. Honest status: W1 is mathematics waiting for a home.
+**Next for this section.** One search for W2-type models with a computed particle spectrum ("log-periodic warp factor Kaluza-Klein spectrum", "discrete scale
+invariant extra dimension tower"), before spending a lock on GAPWELL. Section 9 status: OPEN, two candidates, neither tied to the fold.
