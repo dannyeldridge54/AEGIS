@@ -25156,3 +25156,32 @@ ripple between the CMB and the end of inflation. That is a small-scale statement
 row to add, with amplitude unknown until the pattern's strength is derived.
 **Step back (pattern).** One ripple per whole roll: the layers and the roll are on the same clock — the field crosses about one layer between the sky we
 see and the stop at rho. The outward framework said the same in other words (U24: one source, a few stages). Nothing here is tested; it is consistent.
+
+## D2356 (28 Nov 2026) — The mirror table: every field-1 row against its field-2 counterpart [CENTRE, step-back review; numbers from d2304_ground_up.json, D1788 (as revised), D2351; no search, no computation]
+| | Field 1: the inflaton, ends at rho (early) | Field 2: the thread, ends at i (late) | mirror present? |
+|---|---|---|---|
+| the function | species-gradient form of E(S,3/2) (assumed, term 7) | SAME function near i — not used: the thread is a fitted two-dial curve | **MISSING** |
+| end point | zero of V; curvatures 0.1250 / 0.1250 (round) | zero of V; curvatures 0.0429 / 0.8357 (ratio 19.49) | yes (computed, D2304) |
+| height | V_inf^(1/4) = 4.9e15 GeV — input | the size of Lambda, set by the dark cycle through one instanton; needs dark size 38.6 (D1788 revised) — input | yes, both inputs |
+| its cycle | visible, size 20.15, held by (E6, E8) | dark, size 40.3 (41.3 at the shared ratio), held by (E7, E8) | yes (D2351) |
+| ladder | SU(3) -> E6 -> E8 | SU(2) -> E7 | yes |
+| leptons | charged leptons (three-turn symmetry; Koide) | neutrinos (two-turn symmetry; TM1) | yes |
+| tilt | C x (E - E(rho)), fitted to n_s | a tilt on the thread, C2 x (E - E(i)) — not in the model | **MISSING** |
+| dark matter | the wino share (a visible-sector superpartner) | the 12.8 GeV dark baryon (D2352) | yes — one component per field |
+| what it leaves behind | heat: T_R = 8.9e8 GeV, the baryon asymmetry | has not arrived yet: still rolling today | — (prediction below) |
+| which starts get there | 6 of 6 for small offsets | 69% of all starts (9 of 10 for larger offsets, D1653) | yes |
+| next test | r = 4.4e-4 (LiteBIRD-class) | w(z) (DESI DR3, Euclid) | yes |
+**What the mirror says.**
+1. Ten of twelve rows already have a mirror — the two-field pattern was in the model all along (two cycles, two ladders, two lepton families of
+   symmetry, two dark-matter components, two heights). That is the pattern Danny has been pointing at; D2350a found its statement in our own framework.
+2. The two MISSING mirrors are both on the thread: its potential and its tilt. The straight shot is to give field 2 exactly what field 1 has: the same
+   function, expanded about i. Then the thread's shape is no longer two free dials: near i it is a bowl with one soft and one stiff direction (19.49), its
+   height is the Lambda input, and the only free number left is where it starts. One dial fewer, IF the fit survives.
+3. Prediction that follows and is new to the record: V is ZERO at i. If the thread is field 2 of the same function, dark energy is not a constant —
+   the thread is still on its way down and the dark energy fades as it arrives at i (thawing now, vanishing later). Present data cannot see "later"; what it
+   can see is the thawing class, which is what our thread already is and what the PC likelihoods scored (D2323: level on PR4, ahead on SPT/ACT).
+4. The dark size needed for the measured Lambda (38.6) and the size the two-field racetrack gives (40.3-41.3) differ by 4-7%. In the exponent that is 5-7
+   decades in Lambda: the pattern gets the scale of the exponent, not the number. Lambda's size stays an input (bridge frame: an edge number). Said plainly.
+**Lockable next (uses only what we hold):** replace the fitted thread by "quadratic bowl about i, soft direction only, start value free" and compare with
+the stored PC chi-square table for the thawing thread — if the fitted curve is already indistinguishable from a soft quadratic, the mirror costs nothing and
+removes a dial. Needs the fitted curve's parameters from the PC result files (read-only).
