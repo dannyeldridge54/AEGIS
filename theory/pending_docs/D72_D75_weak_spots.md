@@ -24195,3 +24195,18 @@ that were in none of our lists (precision electroweak, lepton universality, bina
 running of running, preheating, festina lente). Status codes separate real matches from one-sided limits, fitted agreements and inputs. Limits stated in the
 file: values tagged "mem" unverified; 74 of 85 project docs not re-read for it. This supersedes the 100-row table as the reference; rows.json to be regenerated
 from it before the next engine run (under a new lock).
+
+## D2308 (28 Nov 2026) — Loop restart, section 5 (flavour, scoring part), tick 1: what is ALREADY locked and scored in our notes but missing from the 13-term scoreboard [CENTRE, register; no new computation]
+Loop restarted by Danny 11:12 on the ten work sections of the master checklist; tick spacing = expected tick length + 1 minute. Checklist point 2 first.
+- Koide tau mass (row F2): prediction 1776.969 MeV from m_e, m_mu and Q = 2/3; PDG 1776.93 +- 0.09 MeV -> +0.43 sigma; Belle II 1777.09 +- 0.14 -> -0.9 sigma.
+  Locked as forecast B1 on 21 Nov (D1797); zero dials, one assumed principle (P-F1). This is a discriminating two-sided term the Bridge Engine's K8 did not
+  count. With it: THREE discriminating matches (theta12, delta_CP, m_tau) for >= 9 dials -> ~0.3. [the lock predates PDG's value? No: PDG 1776.93 is older data,
+  so by rule this is a consistency check, not strict post-lock evidence; Belle II's next m_tau is the forward test.]
+- Koide phase delta = 2/9 (row F3): +0.41 sigma (PDG), -0.88 sigma (Belle II); empirical input, no credit.
+- Earlier inventory (the L1-L7 outputs table, note above D2167): quarks 5 outputs / 0 predictions; neutrinos 6 / 3 (lightest ~0, delta_CP, m_bb); leptons 2 / 1
+  (m_tau); Higgs 2 / 0; forces 6 / 4 structural (borrowed brane model) with 1 miss (alpha_s). Consistent with today's reading: real predictions are few and
+  sit in the lepton/neutrino sector.
+- Other forecasts already locked on 21 Nov and not on the scoreboard: f_NL(local) ~ 0.012, no low-l cut, c_T = c, proton two branches, direct detection at
+  12.8 GeV. All one-sided or null-type today.
+Section 5 scoring status: neutrino rows and Koide are scored; CKM/quark rows are fits with no predictions; nothing further can be SCORED in this section
+without the "homes" (section 3). Next tick moves to section 6.
