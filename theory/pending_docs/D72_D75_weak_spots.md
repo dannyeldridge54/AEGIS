@@ -24760,3 +24760,13 @@ that F_zeta is flat along the whole plateau (the zeta-zeta-bar term also shifts 
 modulus — so that its F-term is S-independent; then V = |F|^2 K^{S Sbar} d ln Lambda^4 d-bar ln Lambda^4 follows from the one-loop tower correction."
 **Next test (lockable, cheap):** with K = -ln(2y - |z|^2) - 3 ln(T + Tbar), W = W0 + mu^2 z: compute |F_z|^2 along y at fixed small z and check flatness
 (target |q| <= 0.03 over y = 1..60). Status: term 7 stays ASSUMED; one concrete candidate sector with a pass/fail test.
+
+## D2335 (28 Nov 2026) — Z1: checking the seven-brane position-modulus metric against Jockers-Louis hep-th/0409098 — PARTIAL support, Kahler potential itself not yet read [CENTRE, 2 fetches (ar5iv chars 300k-500k), no computation]
+**Read (as relayed by the fetch tool, not seen verbatim by us):** in the four-dimensional reduction of the D7-brane action, after the Einstein-frame step (their eq. 3.26),
+the kinetic term of the position moduli zeta (continuation of eq. 3.29) carries the coefficient L_{A B-bar} (e^phi - G_ab B^a B^b), L defined in eq. 3.30.
+At vanishing B this is a zeta metric proportional to e^phi = g_s = 1/Im(tau).
+**What this supports:** the scaling K_{zeta zeta-bar} ~ 1/Im S that D2334's candidate C-D7z needs (D1396's condition).
+**What it does not establish:** (i) the Kahler potential in chiral coordinates (their section 4.3) — not reached; the -ln[-i(S - S-bar) - ...] form stays FROM MEMORY;
+(ii) any volume factor multiplying the metric; (iii) that e^phi here is exactly 1/Im S after their redefinition of S (S differs from tau by a zeta-zeta-bar term).
+**Status:** C-D7z upgraded from "from memory" to "kinetic-term scaling supported by the source, Kahler potential unread". Term 7 stays ASSUMED. No row change.
+**Next:** one fetch at offset 500000 (section 4.3), then the locked flatness test Z2.
