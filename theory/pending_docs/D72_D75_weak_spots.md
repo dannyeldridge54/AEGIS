@@ -23910,3 +23910,34 @@ log-periodic template better or worse than q free? (exploratory data, summary st
 warped/linear-dilaton throat or only flat tori (decides whether any geometric tower other than instantons exists).
 **Honest limits.** No derivation links q to the fold. The package's physical fit is still not_run. Clockwork cannot carry gravity, so "reverse everything" works
 for the scalar/dark-photon sector only; the rest still needs the top pier. Row 17/59 status: open -> CANDIDATE with three tests.
+
+## D2299 (28 Nov 2026) — Doc sweep, part 3 (11 of 85): the v4 unified equation, the Pati-Salam checklist, the prize board — and what they do to D2294 [CENTRE, register + one arithmetic result]
+Read in full: WEAVE_UNIFIED_EQUATION (UFE v4, 21 Nov), Z2Z6P_PS_CHECKLIST, PRIZE_BOARD.
+**1. The flux lock of D2294 against v4's actual geometry (item a2, answered by arithmetic — no computation run).**
+v4: tori 1 and 2 are Z3-twisted with complex structure FROZEN at rho; torus 3 has the only free complex structure U3 (h21 = 1), set to i for the neutrinos; the
+axio-dilaton S sits at rho. The lock of arXiv:2305.19155 is S = (r U + s)/(u U + v) with INTEGER r, s, u, v. An integer Mobius map sends a point of the number
+field Q(i) to another point of Q(i); rho lies in Q(sqrt(-3)), which meets Q(i) only in the rationals. THEREFORE S = M(U3) with U3 = i can never give S = rho.
+  - Verdict: the simple lock "S follows the one free complex structure" FAILS for v4 as it stands. [theorem-level arithmetic; FAIL stays FAIL]
+  - New candidate (CANDIDATE, untested): S is locked not to U3 but to the FROZEN tori. Three-form flux on a Z3-twisted torus has periods in Z[rho], so the
+    flux equations can only fix S inside Q(sqrt(-3)) — the same field as rho. That would make "S at rho" a consequence of the Z3 twist rather than a choice,
+    and "U3 at i" the one independent choice (neutrinos). Test T1' : in the standard W = int G3 ^ Omega on T^6/Z6-II with tori 1,2 at rho, enumerate integer
+    fluxes within the tadpole budget (4-6 after D2076, or the B2-relaxed budget) and list the S values solving D_S W = 0; PASS if S = rho (mod SL(2,Z)) appears
+    with W0 small, FAIL if excluded. This is one lockable computation and it also touches row 63 (W0) and row 64 (tadpole).
+  - Consequence for H-ONE': it does NOT make flavour and inflation one number. It makes them two numbers with two origins: rho forced by the Z3 twist (S,
+    leptons), i chosen on the Z2 torus (neutrinos). That is less unified than D2294 hoped and it is what the geometry says.
+**2. Things in the v4 equation that the table did not carry.**
+| # | Row | Status in v4 | Note |
+|---|---|---|---|
+| 94 | Quark sector has NO modular-tau home (D1922-23); it is one Froggatt-Nielsen spurion |u| in [0.02588, 0.02740], phenomenological | PHEN, home OPEN | row 8's candidate ("modular weights near a fixed point") contradicts this record unless the home is U3 near i or a twisted modulus — fix row 8 |
+| 95 | Dark-energy thread: every Kahler-class thread is excluded (D1906a/b); only a non-Kahler source remains; needs slope ~0.95 | OPEN | five locked must-tests listed in v4 |
+| 96 | Reheating: T_R = 3.7e8 GeV, boxed at <~ 3e9 by gravitino -> wino; leptogenesis must be non-thermal | ESTIMATE / OPEN | N* vs T_R cross-check pending |
+| 97 | Electroweak tuning v/m_SUSY ~ 2.7e-7 is an explicit TRUST input (I5) | tuned | = rows 9, 28; in the bridge frame this is an EDGE NUMBER (tenth) |
+| 98 | Honest input list I1-I8 (V_inf, Koide delta and c_e, |u|, neutrino fluxes (4,4,8) and theta-step 3, v/m_SUSY, thread potential, g_s > 1, sigma_d) | 8 inputs | the fair dial count of D2297 must start from THIS list |
+| 99 | Branching layer (v4 section 9, D1977): one wavefunction over vacua and histories; branches do not interact; adjustable part = the ensemble over DISCRETE choices | CANDIDATE, two tests on file | answers Danny's timelines question with what we already wrote: (1) typicality — fraction of allowed discrete choices that look like ours; (2) any cross-branch ripple needs a Born-rule violation, bounded |kappa| < ~1e-3 in the lab |
+| 100 | Split-stack caveat (D1942): with split stacks unification is NOT predicted and alpha_s becomes a fit | caveat | bears on the fairness score: alpha_s counts as a test only for one visible stack |
+**3. The Z2xZ6' Pati-Salam model (paper v7.1, unpublished) is a SEPARATE model, kept as comparison.** Its failures are a warning list for any IIB Pati-Salam
+host: coupling matching FAIL (robust), M_s ~ 1e13 GeV tension, neutrino seesaw FAIL (m_nu >= 0.21 eV), PS -> SM breaking and quark mixing OBSTRUCTED, stable
+charge-1/2 relics. Since 2305.19155's three-generation vacua are also Pati-Salam-type, item (b) must check these same five points first.
+**4. Prize board.** Mathematics and computation prizes are outside the unified fit (X by scope, not by ignorance). Its physics table agrees with rows 33, 36,
+38, 66, 86; one value differs: alpha_s 0.1158 there vs 0.1142 / 0.1147 in v4 — three quoted values for one prediction; reconcile in S6.
+**Count.** 100 rows. Remaining sweep: CURRENT_STATE, P3_ROADMAP, the Weave maps (shape ladder, mirror symmetries, inside/outside, forward/median), then S4, S5.
