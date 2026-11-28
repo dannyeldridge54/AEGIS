@@ -23985,3 +23985,17 @@ heavier masses (0.21 ... 1.73) and the endpoint weights (63% of an endpoint sour
   clockwork couplings (phi_j - q phi_{j+1})^2. Test BU1 is done (K4, K5); BU1b: refine N = 8 -> 16 -> 32 at fixed total length and see whether the spectrum
   converges to n*pi/L (if yes, q carries no physics in the present coding).
 Mistake type: checklist point 2 again — I matched on a description instead of reading the code. Checklist gains point 9: read the script before naming the model.
+
+## D2301 (28 Nov 2026) — K9: under refinement Danny's layer chain becomes an ordinary flat interval; q is a ruler in the present coding [CENTRE, COMPUTED under PREREG_D2301, one run]
+Split every interval in two, four times (8 -> 113 sites), same length L = 43.07 and bulk mass 0.2. Relative error of modes n = 1..4 against the flat-interval
+values sqrt(m5^2 + (n pi/L)^2) = 0.2129, 0.2476, 0.2964, 0.3537:
+level 0 (the benchmark): 0.3%, 6.2%, 9.9%, 0.2% | level 1: 0.1%, 1.4%, 3.5%, 12.8% | level 2: 0.02%, 0.3%, 0.9%, 2.5% | level 3: 0.01%, 0.08%, 0.2%, 0.6% |
+level 4: 0.00%, 0.02%, 0.05%, 0.14%. Verdict PASS by the locked rule (all four below 2% and below their level-0 error).
+Reading: the spectrum converges (second order) to plain Kaluza-Klein modes of a flat interval. The benchmark's heavier masses (0.53, 0.88, 1.73) are grid
+artefacts of the coarse outer cells, not predictions; the n = 4 agreement at level 0 was accidental (it jumps to 12.8% at level 1 before converging).
+So in the model AS CODED the ratio q has no physical content and cannot source a log-periodic signal; the package's separate q_osc template is, as its own
+text says, an independent assumption. This closes row 17's naive reading and turns row 59 into a concrete requirement: the layers need warping or
+site-to-site clockwork couplings before q means anything. It also answers the package's own missing "refinement/convergence test" (fourth-pass audit).
+Not a criticism of the package's honesty — it labels the benchmark illustrative — but a design fact for the next version.
+**Candidate fix to test next (BU1c, to be locked):** same chain with a warp factor (linear-dilaton or AdS-type weights) — does a geometric tower survive
+refinement, and with what ratio? If the ratio that survives can be set by the fold (231 or 535 from the instanton step, D2298), the two piers meet.
