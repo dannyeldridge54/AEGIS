@@ -23797,3 +23797,41 @@ W0, mu AND the neutrino offset — candidate tie, numerology-level until locked 
 neutrinos — these differ by 1e4, so NOT obviously one number; recorded so it is not re-proposed carelessly).
 **Count.** 75 rows. Sweep continues: next WEAVE_POSTULATES, SERAPIS_FINAL_EQUATION, DERIVATION_PLAN, BREAKTHROUGH_CHART, PRIZE_BOARD, Z2Z6P checklist,
 CURRENT_STATE, P3_ROADMAP; then the 30 layered-scalar audit items (row 59); then TorsionLambda F(a).
+
+## D2296 (28 Nov 2026) — Doc sweep, part 2 (8 of 85): postulates, final equation, derivation plan, breakthrough chart [CENTRE, register]
+Read in full: WEAVE_POSTULATES (D1639), SERAPIS_FINAL_EQUATION (v3), DERIVATION_PLAN, BREAKTHROUGH_CHART_2026-11-22.
+**Status updates to D2295 rows (the chart is later than FRONTIER; D2295 quoted the older status — corrected here, not edited there).**
+- row 63 W0: FAIL -> MARGINAL-NATURAL (B1: W0 = B e^{-2 pi k Im S}, k = 4, B = 5.7-8.1; look-elsewhere p = 0.82, consistency not evidence; prefactor not computed).
+- row 64 tadpole: FAIL -> CONDITIONAL (B2 intersection families: cost 7-16 vs give-back 19-46; conditional on no Z3 division of the family count).
+- row 69 mu knob: instanton-natural (B4: k = 5 or 6, C ~ 1.4; p ~ 0.9, no evidence weight).
+- row 72 exotics: FAIL in the Seed space (B3, 0 hits after the DEVIATIONS rerun).
+**Rows the table lacked as their own lines (some were inside a broad row; split out because each has its own postulate and kill-test).**
+| # | Row | Postulate / status on file | Kill-test on file |
+|---|---|---|---|
+| 76 | The ONE assumed step: species-gradient principle V0 = V_inf |grad ln Lambda|^2 / lambda_sp^2 (P-Z / P3-L) | PRINCIPLE, not derived (D1541, D1584, D1592) | r = 5.4e-4 (10D) or 1.07e-3 (6D) at n_s 0.9706 |
+| 77 | Which dimension D at horizon exit (10 default, 6 alternative; node ladder 4D-10D) | dial with a prediction | an r measurement reads off D |
+| 78 | Tilt C = 8.0e-7: needs chi > 0 and volume 1.4e4-3e5 | ESTIMATE | explicit compactification |
+| 79 | One-loop signs (D = 8 proven positive; D = 6/5/4 conditional on radius; only rectangular B = 0 slice) | partial | Narain-lattice computation |
+| 80 | Heterotic lens indices s = d/2 - 1 by analogy (C-het) | conjecture | theta lifts |
+| 81 | Koide phase delta = 2/9 (C-delta, Berry phase, lambda_B = 1) | not derived; numerology p = 0.08 | m_tau to 0.05 MeV; derive or drop |
+| 82 | Koide for pole vs running masses (C-pole, Sumino family gauge bosons) | not derived | a framework predicting the pole relation |
+| 83 | Modular S4 for TM1 is ASSUMED (P-S4): magnetised three-generation case is level 8, not S4 (D1697a) | assumed | JUNO theta12; TM1 delta_CP 262-286 deg |
+| 84 | Quark thread: tau_q at a generic point, CKM phase with theta-bar = 0 (P-q) | postulate | J = 3.1e-5 reproduced |
+| 85 | Dark-energy thread start: P = 0.3% initial-condition coincidence (C-start FALSE, D1642) | open coincidence | DESI DR3 / Euclid (w0, wa) ~ (-0.79, -0.36), never w < -1 |
+| 86 | Data prefer w < -1 at high z; Arthur-field coupling b_A not detected in full Planck (D1725) | OPEN | DESI DR3 + CMB-S4 |
+| 87 | Dark/visible ratio 5.36: mirror baryons (0.94 GeV) vs minimal dark sector (5 or 12.8 GeV) — two candidates, masses not reconciled across notes | undecided | SuperCDMS / TESSERACT / CRESST 1-10 GeV |
+| 88 | Cold dark sector (Delta N_eff <= 0.086): visible on D3, dark on unfluxed D7 (P-brane); portal X^2 L H / M | postulate | CMB-S4 Delta N_eff |
+| 89 | DARK PHOTON: must sit in the dim strip, eps <~ 3e-9 (0.3 GeV) to 8e-7 (5 GeV) (D1677); it is also row 70's needed separate dark U(1) | candidate with a numeric window | direct detection; beam-dump / supernova bounds |
+| 90 | Asymmetry: inflaton -> N, M in [1.9e10, 2.5e12] GeV, eps = 1.8e-6 (C-asym) | viable | eta = 6.1e-10 reproduced |
+| 91 | Hypercharge: fractional step (1/12 or 1/6 cross term, P2), massless U(1)_Y via Green-Schwarz (P5), windings break alpha_G (P1 FAIL) | candidate / open | exact f2 - f3 formula picks the branch |
+| 92 | F-theory treatment at rho (P9), since g_s > 1 | open research | E(S,3/2) potential and couplings consistent |
+| 93 | BBN toolkit: Y_p 0.2445 (0.0025 short), lithium reproduced as a problem and NOT solved by us | recorded honestly | — |
+**Cross-links.** (i) Row 89 answers Danny's dark-photon question with numbers already on file: it is the carrier that keeps dark and visible sectors in the
+right contact (portal + dim strip), not a source of matter; the source is row 90. (ii) Rows 83 and D2294: the flux-lock paper's own three-generation magnetised
+models give level-8 groups, the same obstacle as D1697a — the IIB host does NOT by itself deliver S4. (iii) Row 91 = row 21 (k_Y) = row 67 (T1 seam) = rows 3-4
+(Btilde): four names, one object — the hypercharge normalisation / threshold; S6 must put them on one sheet. (iv) Row 87's DM mass is quoted as 0.94, 5.0 and
+12.8 GeV in different notes: inconsistency to resolve before any fit uses it.
+**Count.** 93 rows. Sweep continues (S3): PRIZE_BOARD, Z2Z6P checklist, CURRENT_STATE, P3_ROADMAP, WEAVE_UNIFIED_EQUATION.
+**Frame agreed with Danny today (10:34-10:36):** after the sweep, sort all rows into SPAN (must be fitted) / BRIDGE SUPPORTS (one number or yes-no each) /
+X (named, bounded where possible, parked); add a convergence test — do successive correction orders shrink? — and the basin map (where paths fork: saddles at i,
+basin boundaries, CP mirror line).
