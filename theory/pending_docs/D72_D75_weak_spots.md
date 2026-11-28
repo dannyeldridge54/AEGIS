@@ -23568,3 +23568,16 @@ what vacua exist and how the early universe could have chosen, not a transport m
  B. Two-sided cusp: is the Zhinu potential symmetric under the mirror, making the Big Bang a fold between a forward and a reverse sheet (BFT-like)?
     Check V0(tau) = V0(-conj tau) (expected exact) and what breaks it (the quark modulus phase, D2277).
  C. End behaviour: V0 toward the cusp -> V_inf (plateau): the "unlocked end" is the inflation plateau; the opposite end (tau -> 0) is its S-image.
+
+## D2287 (28 Nov 2026) — The pattern laid over a crystal: hexagonal is the bowl, square is the saddle, the mirror is exact [CENTRE]
+**Lock.** `PREREG_D2287_THETA_LATTICE.md`, pushed before the script. Run once. No deviations. Script `tools/field_engine/theta_lattice.py`; output
+`field_tests/results/d2287_theta_lattice.json`.
+**Result (Gaussian pair energy of a unit-area 2D lattice, a = 0.5, 1, 2; mpmath dps 30).** PASS for all three:
+- gradient zero at rho and i (< 1e-30); cross term zero at both (mirror);
+- rho: round bowl, y^2 f_xx/f = y^2 f_yy/f = 0.160, 2.986, 19.06 — the same forced isotropy as D2261;
+- i: saddle, (-0.088, +0.488), (-1.636, +6.200), (-6.001, +33.11): downhill along the mirror arc toward rho, uphill along the axis — the same shape as D2261;
+- theta(rho) < theta(i) every time (hexagonal lower); mirror symmetry exact to 1e-31.
+**Reading.** The UFE's shape-plane pattern (rho bowl, i saddle, exact CP fold) is reproduced, feature for feature, by an ordinary crystal-energy problem
+(Montgomery's theorem, here checked numerically). Postulations 1 and B of D2285/D2286 hold in this model: hexagonal interfaces are minima, square ones are
+saddles with one soft direction, and the fold is exact unless something breaks the mirror. This is the first concrete "pattern overlay" on a non-UFE system.
+**Verdict.** PASS. The E/theta toolkit is validated as a lattice-energy calculator for the materials engine.
