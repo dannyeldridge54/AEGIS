@@ -25571,3 +25571,31 @@ DEMONSTRATED, D2369) + (the potential is the gradient-squared of the function's 
 **For the record of what other powers would predict:** power 2 approaches its plateau faster (1/y^3), which is why the older s = 2 variant gave a
 different n_s and r (lines 3074, 5438 area); a measured r therefore reads the source power as well as the dimension label — one more way the
 single number r decides between versions.
+
+## D2373 (28 Nov 2026) — pp: the gradient form. How much of the founding step is forced, and what exactly is left [CENTRE, reasoning (a lemma with its proof sketch) + identities already checked (D2304 G3: Laplace identity to 1e-8); no search, no run]
+**Question.** With the function E forced (D2369, D2372), is V = (4/9) y^2 |grad ln E|^2 the only potential one can build from it?
+**Lemma (ours; elementary).** Let V be built on one torus from E with these four properties:
+ (a) it respects the torus's own symmetry (same value at equivalent points);
+ (b) it does not depend on the overall SIZE of E — only the starting profile's shape is fixed by the construction, its normalisation is a convention
+     (D2369 used y^(3/2) with coefficient 1, the stored function uses 2 zeta(3); nothing physical can tell them apart);
+ (c) it uses at most two derivatives of E, contracted with the torus's own metric;
+ (d) it is not a constant.
+Then V is a function of ONE quantity only:  u = y^2 |grad ln E|^2.
+Proof sketch. (b) means V depends on E only through ln E up to an added constant, i.e. through derivatives of ln E. The symmetric one-derivative
+combination is u. The symmetric two-derivative (traced) combination is the Laplacian of ln E, and because E is an eigenfunction this is NOT new:
+y^2 Lap(ln E) = s(s-1) - u (our D2304 identity, checked to 1e-8). So everything allowed is a function of u.  []
+(The untraced second-derivative square is a further invariant; it is excluded by (c) as stated. That exclusion is an assumption.)
+**Consequences.**
+1. V = V_top x Phi(u)/Phi(u_inf) for some function Phi of one variable. A plateau at infinity is automatic for ANY Phi (u tends to s^2 = 9/4 there). Zeros at
+   both knots need only Phi(0) = 0 (u vanishes exactly at the knots and nowhere else on the tile).
+2. Our potential is the choice Phi(u) = u — the simplest, and the one the literature mechanism produces (D1540). It is not forced by the lemma.
+   For Phi = u^p the plateau law keeps its 1/y^2 form with coefficient 7.2983 x p, so r and the tilt relation measure p: p = 1 is ours.
+3. The tilt factor [1 + C (E - E(rho))] VIOLATES property (b): it depends on the size of E. So the tilt is the one place where a normalisation enters —
+   which is exactly why it is a fitted dial (term 9) and not derived. Consistent bookkeeping, not a new problem.
+**Ledger item 1, final form for today.** "Why this function" =
+ source power 3/2 [literature] + one torus and its knots [demonstrated] + scale-freedom and at most two traced derivatives [lemma: V = Phi(u)] +
+ Phi linear [ASSUMED; equivalently p = 1, testable through r].
+The founding assumption has gone from "a functional form on a two-dimensional space" to "one exponent".
+**Step back (pattern).** Same shape as D2371: the construction fixes shapes and leaves levels. Here it fixes WHICH quantity the energy can depend on
+and leaves how strongly (p), next to the two heights and the threshold constant b. The list of things the pattern leaves open is now: V_top, V_Lambda,
+b, p, the thread's position — five numbers, each an "absolute level", none a shape.

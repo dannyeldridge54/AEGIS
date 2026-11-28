@@ -137,7 +137,7 @@ One tile of the lattice has three special points; everything in the table above 
 | Piece | Standing |
 |---|---|
 | The lattice, its two knots, the function E and its zeros | derived / computed (terms 1–4) |
-| F as the form of the potential | **assumed** — but the function inside it is forced by one torus, its symmetry and the source power 3/2 (D2369); the 3/2 is the literature's power for the coupling's leading correction (D2372); what stays assumed is the gradient-squared form |
+| F as the form of the potential | **assumed** — but the function inside it is forced by one torus, its symmetry and the source power 3/2 (D2369); the 3/2 is the literature's power for the coupling's leading correction (D2372); by a lemma (D2373) any scale-free potential with at most two traced derivatives is a function Φ(u) of u = y²|∇ ln E|² alone; what stays assumed is Φ linear — one exponent, readable from r |
 | First use: inflation, stops at ρ | computed; n_s fitted with one tilt; r = 4.4e-4 predicted |
 | Second use: the Reverse Thread | computed and published; level with a constant on Planck PR4, ahead on SPT/ACT; weakest measured part |
 | V_top, V_Λ | inputs |
