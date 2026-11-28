@@ -24308,3 +24308,26 @@ z1 = 1e6; masses are all real iff M0^2 >= |lambda_min|; report |lambda_min| in u
 "gap + inverse-square well" — is NOT answered by it; no such background is on file. Honest status: W1 is mathematics waiting for a home.
 **Next for this section.** One search for W2-type models with a computed particle spectrum ("log-periodic warp factor Kaluza-Klein spectrum", "discrete scale
 invariant extra dimension tower"), before spending a lock on GAPWELL. Section 9 status: OPEN, two candidates, neither tied to the fold.
+
+## D2313 (28 Nov 2026) — One consolidated direction test: the data point at exactly one thing [CENTRE, COMPUTED under PREREG_D2313, one run]
+**Asked by Danny (11:36):** a single consolidated test to see which way it is directing; is there a better way than loop after loop. Section loop PAUSED.
+**Method (the standard one in the field — global fits: one likelihood over everything, each candidate change priced per added dial; see the review
+arXiv:2512.14109 "Global fits and the search for new physics" and the GAMBIT programme).** Price per dial (1/2) ln 21 = 1.52.
+**Part 1 — where the misfit sits (baseline ln L = -9.796).** alpha_s 91.0%; theta12 5.4%; n_s 1.7%; running 1.4%; Delta N_eff 0.5%; the other eight terms 0.
+**Part 2 — what each change buys.**
+| Change | Gain in ln L | Dials | Net | Verdict |
+|---|---|---|---|---|
+| a. one threshold number Btilde (best -3.54) | +8.91 | 1 | +7.39 | WORTH IT |
+| b. gravitino-mass lever (best 0.977) | +0.31 | 1 | -1.21 | not worth it |
+| c. both a and b | +8.91 | 2 | +5.87 | worth it, but b adds nothing |
+| d. tilt C: 8.0e-7 / 1.0e-6 / 1.25e-6 / 1.5e-6 | -10.19 / -9.69 / -9.80 / -10.76 | 0 | +0.10 at best | flat: the data barely care |
+| e. reheating temperature 3.7e8 vs 8.94e8 | +0.05 | 0 | — | flat |
+| f. a perfect theta12 (the "small neutrino offset" idea) | +0.53 | 1 | -0.99 | not worth it |
+**DIRECTION (by the locked rule): a — the threshold number. Nothing else on the scoreboard is asking for anything.**
+**Reading.** (1) The scoreboard has ONE message: fix alpha_s. It is 91% of all the misfit; the single number Btilde = -3.54 removes it; no other dial earns its
+price. (2) The neutrino-offset idea (D2290), the tilt setting, the reheating value and the gravitino lever are all below the noise: time spent tuning them is
+wasted. (3) Everything else we have been circling — holding the volume, g_s > 1, tadpole, exotics, the dark-energy carrier, the assumed step — is NOT a
+data problem. The data cannot point at them; they are yes/no consistency questions. Treating them with fit loops was the wrong tool, and it is why the
+loops kept producing corrections instead of progress.
+**Better way, adopted.** Two lists, two tools. DATA list (one likelihood, this test, rerun only when a number or a measurement changes). STRUCTURE list
+(short, each item a single yes/no with a stated requirement: keystone, fold, control, tadpole, exotics, dark-energy carrier). No more status loops.
