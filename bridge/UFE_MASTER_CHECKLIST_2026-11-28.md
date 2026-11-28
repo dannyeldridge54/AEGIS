@@ -421,3 +421,9 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - B9 (and B1): NO-GO proven for any holomorphic modular W(S) doing both jobs; the plateau must come from a D-term / non-supersymmetric / loop source. Still NONE, route narrowed.
 - C10 holding the volume: MISS with a numeric requirement — a condensing gauge pair of rank >= 9 on a size-20 cycle (rank >= 18 at size 40); v4 has ranks 6-7 and 12. 74% of natural racetracks are heavy enough in general, so the obstacle is v4's rank budget, not the mechanism.
 - Totals unchanged: fails 6; untested 30.
+
+## Status updates after Batch D (D2318, 28 Nov)
+- K2 dark-matter mass: HAVE — 12.811 GeV in both the ordinary and the supersymmetric count (Batch A's MISS withdrawn, D2315a).
+- C2 tadpole: COND, plus the new rank requirement. C8 exotics: re-targeted ("one or three vector-like doublet pairs, nothing else light") — needs a new spectrum computation. C13 control at rho: NO in perturbation theory; requirement = F-theory/S-fold description. C19 dark force: NO as built; requirement = separate dark U(1).
+- Totals: failing with a written requirement 4 (volume, exotics, control, dark force); conditional 2 (alpha_s, tadpole); untested 30 (need data tables, the branch decision, or a spectrum computation).
+- One object would answer four rows at once: a hidden gauge pair of rank >= 9-12 on a medium-size cycle + one vector-like doublet pair + a dark U(1).

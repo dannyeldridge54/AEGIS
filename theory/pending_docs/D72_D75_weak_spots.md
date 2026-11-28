@@ -24395,3 +24395,29 @@ m_3/2 then set separately by a small tuned shift of W0 (the known fine-tuning of
 if its cycle were <= ~25 instead of 40.3 (the size was a consistency rule, D1812, not a derivation).
 **Status.** C10 holding the volume: MISS -> MISS-WITH-REQUIREMENT, now numeric (rank >= 9 at sigma ~ 20). B1/B9 potential's origin: NONE, route narrowed
 by a no-go. Neither is fixed. D2037's wording corrected here.
+
+## D2318 (28 Nov 2026) — Batch D: the dark-matter mass survives the recount; four structural rows get their one-sentence verdicts [CENTRE; D1 COMPUTED under PREREG_D2318, one run; D2-D5 verdicts from the locked record]
+**D1 — dark-matter mass with superpartners in the bath.** n_X/(B - L) at portal decoupling: 0.139241 in the Standard-Model bath and 0.139241 in the fully
+supersymmetric bath (identical to 15 digits); final n_X/B = 11/28 in both; m_X = 12.811 GeV in both. As the lock predicted, the supersymmetric weights scale
+every term by the same factor 3, so the constraint matrix is unchanged. Row K2 returns to HAVE.
+**D2315a (correction).** Batch A item A6 marked K2 "MISS pending recount". The recount is done and the number did not move. A6's observation (superpartners
+ARE in the bath at decoupling, T_dec ~ 3e7 GeV) stands; its conclusion (12.8 GeV not self-consistent) is withdrawn. The literature's 5-11 GeV range comes
+from other assumptions (decoupling near the electroweak transition, partial spectra), which do not apply at this decoupling temperature.
+**D2 — tadpole (C2): CONDITIONAL, with a new tension.** As recorded: the flux route costs 46 against a budget of 4-6 (fail); the intersection-family route
+costs 7-16 against a give-back of 19-46 (passes if the family count is not divided by the Z3). New today: Batch C needs a condensing pair of rank >= 9 on the
+visible-size cycle, and hidden ranks on these folds are limited to about 6 (D2047 reading). Requirement sentence: "the fold must admit a hidden gauge pair
+of rank >= 9 on a cycle of size ~20 (or a rank-12 group on a cycle <= 25) within its tadpole budget."
+**D3 — exotics (C8): NO as a blanket 'no exotics' — and that is now the wrong target.** The B3 scan found no exotic-free model that also fits alpha_s; Batch B
+shows alpha_s WANTS one to three vector-like doublet pairs. Requirement sentence: "exactly one (or three) vector-like doublet pair in the N = 2 sectors of
+the visible stack, every other exotic massive, no stable fractionally charged relic." The stored scans cannot be re-filtered for this (they kept chiral
+spectra only), so it needs a new spectrum computation.
+**D4 — control at rho (C13): NO in perturbation theory, by theorem-level fact (no weakly coupled SL(2,Z) frame at rho, D2058).** Requirement sentence: "an
+F-theory or S-fold description of the fold in which the coupling at rho is geometric" — exists in the literature only for non-compact, more supersymmetric
+cases (D2303). Until then every threshold and Kahler-potential statement at rho, including Batch B's, is uncontrolled.
+**D5 — dark-sector force carrier (C19): NO as built (SU(12) confines at 2e12-2e13 GeV, D2098).** Requirement sentence: "a separate massless-to-GeV dark
+U(1) with mixing in the open window, anomaly-free on the dark stack." Link: if the dark SU(12) is instead used as the volume stabiliser of Batch C (it
+needs a partner and a cycle <= 25), its confinement becomes a feature rather than a conflict; the dark force then must be the U(1).
+**Where the goalposts stand after batches A-D.** Fixed or returned to HAVE: 12 rows (11 in A, K2 here). Fail -> conditional: alpha_s. Still failing, each
+now with a written requirement: holding the volume, exotics (re-targeted), control at rho, dark force carrier; tadpole conditional. The four requirements are
+not independent: one object — a hidden gauge pair of rank >= 9-12 on a medium-size cycle, plus one vector-like doublet pair and a dark U(1) — would
+answer the volume, the threshold, the exotics target and the dark sector together. That is the single thing to look for in a fold.

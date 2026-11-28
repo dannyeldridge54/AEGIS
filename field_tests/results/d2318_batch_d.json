@@ -1,0 +1,15 @@
+{
+ "SM_bath": {
+  "B_over_BmL_at_decoupling": 0.3544303797468355,
+  "nX_over_BmL": 0.139240506329114,
+  "nX_over_Bfinal": 0.39285714285714307,
+  "m_X_GeV": 12.810995293090903
+ },
+ "SUSY_bath": {
+  "B_over_BmL_at_decoupling": 0.35443037974683544,
+  "nX_over_BmL": 0.13924050632911394,
+  "nX_over_Bfinal": 0.39285714285714296,
+  "m_X_GeV": 12.810995293090906
+ },
+ "verdict": "K2 returns to HAVE: 12.8 GeV holds with superpartners in the bath"
+}
