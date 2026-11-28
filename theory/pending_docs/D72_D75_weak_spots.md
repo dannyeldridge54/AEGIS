@@ -24232,3 +24232,29 @@ Own notes first. Rows of the master checklist, with the note that settles each:
 - J1 eta_B COND; J2-J4 SM (Y_p 0.2445); J5 lithium NONE (ours does not fix it, D1640); J6 scalar through BBN UNTESTED; J7-J10 SM.
 **Section 6 standing.** 31 rows: settled by existing locks or SM = 22; FIT = 3; UNTESTED but cheap = 5 (I4, I7 delta-N, I13, I18, J6); NONE = 1 (strings).
 Exit test not yet met; the five cheap items are computations for a later slow pass (each needs a lock). Nothing here changes the five-line standing.
+
+## D2310 (28 Nov 2026) — Section 7 (dark sector): statuses from locked notes; the dark-matter mass question answered from the record, with one new flag [CENTRE, register; one search + one fetch, no new numbers]
+**K2 — which dark-matter mass.** The record is clear once read in order: D1648 (19 Nov) left two options, mirror baryons at 0.94 GeV or a minimal dark sector at
+~5 GeV. D1676 (locked PREREG_Q9_KLZ, PASS) then COMPUTED the minimal-sector mass from chemical equilibrium of the portal X^2 L H: n_X/n_B = 11/28, so
+m_X = 5.364 x m_p x 28/11 = 12.8 GeV (the code reproduces the standard 28/79 without X). So 12.8 GeV is the locked value for version (b); 5.0 was the earlier
+placeholder and 0.94 is the separate mirror option (a), disfavoured by the cold-dark-sector requirement (D1661, D1671). Row 87's "three values" is resolved
+as: one value per option, and v4 uses (b) = 12.8 GeV. D2306a item 3 stands corrected in the right direction: it IS a locked number, I had not read the lock.
+**New flag (not in any earlier note).** D1676 itself says the count is for the NON-supersymmetric Standard Model, and that the supersymmetric bookkeeping (KLZ)
+gives 5-11 GeV. v4 is split-supersymmetric with scalars at 0.25-0.7 PeV and the portal scale at 1e10-1e12 GeV. If the portal freezes out above the PeV
+scale, the superpartners are in the bath and the SUSY count applies — the mass would then be nearer 5-11 GeV, not 12.8. Which count applies depends on the
+portal's decoupling temperature, which has not been computed. -> K2 status: COND, with a concrete lockable test (rerun the D1676 code with the split spectrum
+and the decoupling temperature).
+**Row statuses.**
+- K1 abundance COND (asymmetry shared via the portal; wino share 10-40%). K3 wino LIMIT-OK on the edge (D1947). K4 direct detection: LIMIT-OK against LZ 2024
+  (1.3e-47 cm^2 at 12.8 GeV, D1688); not rechecked against the December 2025 limits (owed list item C1) -> UNTESTED against newest data.
+- K5 dark photon: sourced ceiling eps < 3.5e-9 (0.3 GeV), 3.9e-8 (1 GeV), 9.7e-7 (5 GeV); floor from decay before BBN; 2-5 decades open (D1688); up to
+  12.8 GeV open with a table artefact near 10 GeV (D1685). Today's search: the "Heavy Dark Photon Handbook" (arXiv:2511.15785) covers 0.1 MeV-1 GeV with
+  cosmological, supernova and beam-dump bounds; its curves could not be read from here, so NO new numbers. Status stays "open per our 2024-sourced tables;
+  not re-verified against 2025-26 compilations" -> UNTESTED against newest data. The dark photon is also the fix for C19 (SU(12) cannot be the dark force).
+- K6 self-interaction LIMIT-OK (<= 2e-3 cm^2/g, D1795). K7 indirect LIMIT-OK partly (D1947). K8 CMB energy injection from the wino share UNTESTED.
+  K9, K11 SM-like. K10 rotation curves / radial-acceleration relation: NONE specific (cold DM assumed). K12 X. K13 COND (P-brane). K14 COND. K15 X.
+- N1, N2 stellar cooling and SN1987A for the dark photon at these masses: not applicable above ~0.3 GeV for stars; SN1987A reaches ~0.1-0.3 GeV at these
+  mixings — borderline at our lower mass edge -> UNTESTED at 0.3 GeV. N3 LIMIT-OK expected. N4 axion quality/isocurvature UNTESTED. N5 X. N6 NONE.
+**Section 7 standing.** 21 rows + C19, C20: settled 9; COND 5; UNTESTED 6 (K2 spectrum, K4 and K5 against newest limits, K8, N1/N2 edge, N4); NONE 2; X 3.
+Exit test ("one DM mass; dark-photon window checked against the exclusion map") NOT met: the mass is one locked number with a spectrum caveat, and the window
+check needs readable current limit tables (a data download — needs Danny's OK).
