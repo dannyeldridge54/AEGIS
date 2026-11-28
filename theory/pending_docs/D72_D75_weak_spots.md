@@ -24529,3 +24529,29 @@ the neutrino mass sum: when freed, the data land next to our fixed values and fr
 **What the best data sets are, term by term (so nothing is fetched twice).** Tilt, running, neutrino mass sum, dark energy: the PC's full CMB+BAO+SN
 likelihood runs (done). Threshold/alpha_s, tau mass, neutrino angles: PDG 2026 package (installed). Dark matter: LZ 2024 curve (stored, hashed). Dark photon:
 exclusion curves — the only table still missing. Structural terms 7, 12, 13: no data set can settle them.
+
+## D2325 (28 Nov 2026) — Derivation loop, term 7 (origin of the potential), tick 1: a new 2026 lens — moduli-space quantum mechanics — in which our potential is an exact, named piece of an Eisenstein wavefunction [CENTRE, research; 1 search + 2 fetches; candidate, NOT a derivation]
+Effectiveness checklist applied. Zoom-out: term 7 is the keystone under layers 2b-8; F-term origin is closed (D2317); our own escape list (D1584) asked for
+"a prefactor from a sector blind to the dilaton's Kahler potential". Own notes first: the identity V0/V_inf = 1/3 + (4/3) Lap ln Lambda is ours (D1603).
+**Literature (preprint, March 2026: Anchordoqui-Etheredge-Lust, "Moduli Space Quantum Mechanics", arXiv:2603.06795; fetched).** Moduli are treated as the
+coordinates of a quantum particle on moduli space. On the hyperbolic plane with SL(2,Z) duality the wavefunctions ARE Eisenstein series, bound states sit at
+finite interior values of the modulus, the type IIB axio-dilaton with Lambda = E_{3/2}^(-1/6) is the worked case, and a quantum-induced effective potential
+appears (their eq. 104: an axion-momentum term n^2 e^{2 gamma |phi|} plus an input exponential). Their potential is put in by hand; the paper is bosonic
+(footnote: supersymmetry would likely cancel the ground-state energy). (Second fetch, Aoufia-Basile-Leone-Lotito 2603.11157: one-loop worldsheet relations
+between vacuum energy, gauge couplings and higher-derivative coefficients — relevant to term 11/13 later, nothing for term 7 in the part read.)
+**What this lens does for term 7 (exact algebra, ours).** Let psi = E(S, 3/2), an eigenfunction of the moduli-space Laplacian: y^2 Lap psi = (3/4) psi
+(checked to 1e-8, G3). Write psi = e^w. Then identically  y^2 |grad w|^2 = 3/4 - y^2 Lap w,  so
+    V0 / V_inf = (4/9) y^2 |grad ln psi|^2 = (4/9) [ eigenvalue - quantum potential ],   eigenvalue = 3/4,  quantum potential Q = y^2 Lap ln psi.
+In words: the Zhinu potential is the Hamilton-Jacobi ("classical kinetic") part of the automorphic wavefunction psi = E_{3/2} — the Laplace eigenvalue minus
+the quantum potential — normalised so the plateau is 1. It vanishes exactly where the wavefunction is stationary (rho and i), it is real and non-holomorphic
+(so it evades the D2317 no-go, which killed only holomorphic F-terms), and its prefactor is the energy scale of the moduli-space quantum mechanics, which
+does not involve m_3/2 (the property D1584 asked for).
+**Why this is only a candidate.** (a) Nothing yet says the inflaton's potential energy SHOULD equal that piece of the wavefunction; the paper adds its
+potential by hand. (b) The overall scale V_inf is still an input. (c) In a supersymmetric setting the paper itself expects cancellations. (d) Why
+s = 3/2 and not another eigenfunction: in the paper's logic it is the species-scale function, which is our original assumption re-entering by another door.
+(e) I have read the paper only through a summary; its bound-state positions (at rho? at i?) and its section on the SL(2,Z)-invariant case are not yet read.
+**Tests made clear.** T7-a (read, next tick): where do their bound states sit, and does any of their effective potentials reduce to (eigenvalue - quantum
+potential)? T7-b (lockable): for the Eisenstein family E_s, the same construction gives plateaus with approach y^(1-2s) — the helix rungs of D1559; the
+data single out s = 3/2 only through r (5e-4): a clean statement of what is assumed. T7-c: the companion object, eigenvalue + quantum potential, is NOT
+zero at rho; does it play the role of the stabiliser energy? (speculative, flagged).
+**Status.** Term 7: ASSUMED -> ASSUMED, with one candidate origin outside supersymmetry (C-QM) that has a 2026 literature home and an exact identity.
