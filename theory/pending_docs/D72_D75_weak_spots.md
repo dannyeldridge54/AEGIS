@@ -24912,3 +24912,22 @@ to do worse). Each has a fail condition. Checklist: "new forward lock owed" -> d
    one question that paper leaves open and that decides whether the Standard-Model part of the host can be present during inflation.
 **Status.** Term 8: "A then B" stays the working picture with a new condition (transition between branches; tuned start). Term 12 during the roll: OPEN,
 candidate from D2340 removed. Term 13: g_s and ladder independently confirmed.
+
+## D2345 (28 Nov 2026) — pp: can the colour and weak branes be present on the plateau? YES in the Sen ansatz at small finite epsilon — and they sit where v4's SO(8) stack sits [CENTRE, 1 fetch (1710.09374, eq. 2.6 + Table 1 via tool summary) + algebra (ours), machine-checked orders; identity check, not a locked test]
+**Source:** Sen ansatz f = -3h^2 + eps*eta, g = -2h^3 + eps*h*eta - eps^2*chi/12 (their eq. 2.6); Kodaira orders (f, g, Delta): type III = (1, >=2, 3),
+type IV = (>=2, 2, 4). The ordinary (small-eps) Sen limit "can still leave O(1) g_s regions near the f = 0 or g = 0 loci"; only the strict eps -> 0 limit
+is weak everywhere. The paper does not itself say whether types III / IV obstruct the limit.
+**Algebra (ours).** On a divisor s = 0 with h ~ s (i.e. ON the orientifold locus h = 0):
+- eta ~ s^2, chi ~ s^2  ->  orders (2, 2, 4): a type IV fibre (colour, coupling rho on the brane).   [checked symbolically]
+- eta ~ s,   chi ~ s^2  ->  orders (1, 2, 3): a type III fibre (weak force, coupling i on the brane). [checked symbolically]
+- In the strict limit eps -> 0 both go to orders (2, 3, >= 6): an SO(8)-type (I*) stack.
+**Reading.** The Standard-Model branes of the candidate host CAN coexist with a global small-eps (weak-coupling-almost-everywhere) regime: they are what an
+orientifold-plane stack looks like once eps is finite, with the order-one coupling confined to their neighbourhood. So the open question of D2344 item 4 is
+answered in the permitting direction: the Standard-Model part of the host can be present during inflation; only the EXCEPTIONAL (E6/E7/E8) branes cannot.
+**Zoom-out (pattern, not evidence).** v4's visible sector sits on an SO(8)-type stack (dual Coxeter 6, D2320). The same locus at finite eps carries the
+colour brane (type IV) of the host. "A then B" then reads: one stack, seen at weak coupling as SO(8)-type, resolving into the colour/weak branes as the
+coupling grows, with the exceptional enhancement only at the end. That is a single object where we had two descriptions.
+**Not shown.** Global consistency (a base and sections h, eta, chi with these vanishing orders and both a IV and a III locus meeting); that the gauge algebra is
+SU(3)/SU(2) (monodromy conditions); matter at the crossing in this ansatz; how small eps is at our plateau point (eps maps to e^{-pi y}-type; not computed).
+**Status.** Term 8 condition softened: the tuned start is "a geometry with a Sen-type regime", but the Standard-Model branes need not be absent from it.
+Volume during the roll: still no stabiliser in hand.
