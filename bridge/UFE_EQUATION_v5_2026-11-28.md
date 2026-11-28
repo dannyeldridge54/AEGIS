@@ -92,4 +92,6 @@ Four-dimensional N = 1 supergravity on a type IIB six-fold-twisted fold (Z6-II c
 7. Term 19 — the dark photon.
 8. Terms 9, 10, 14, 17 inputs — try to remove dials.
 
+**Flavour in the candidate host (D2329, a permit not a derivation):** renormalisable Yukawas are generated at the E6 crossing of the colour and weak branes (coupling ρ, Z3) — where v4 puts the charged leptons; the doublet-only neutrino mass term lives on the weak brane (coupling i, Z2) — where v4 puts the neutrinos. Quark spurion: candidate reading = small displacement from the E6 point.
+
 The zoomed-out pattern guiding the order (D2319, pattern not evidence): each special point carries a ladder of gauge groups — at ρ: SU(3) → E6 → E8; at i: SU(2) → E7; SO(8) exists at any coupling (corrected D2328; assignments verified from the fibre table). Colour and the weak force sit on the bottom rungs, the hidden stabiliser on the top of the ρ ladder, v4's ranks 6 and 12 on the middle rungs.

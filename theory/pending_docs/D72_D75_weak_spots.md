@@ -24624,3 +24624,27 @@ these as open. A non-Higgsable E6 broken by brane flux is mentioned as a possibi
 and it leaves open exactly the items that are ALSO open in v4 (three generations, hypercharge masslessness, exotics, stabilisation). So adopting it does
 not lose anything v4 had derived at that level, but it does not close those rows either. It also has no right-handed neutrino in the minimal set
 (the singlet listed is the charged-lepton singlet), which matters for the next question (H2: where leptons and neutrinos read their modulus).
+
+## D2329 (28 Nov 2026) — Host check H2: in the non-Higgsable class, where do leptons and neutrinos "read" their special point? The geometry PERMITS v4's assignment, for a reason [CENTRE, reasoning from fetched facts; no search, no computation; a permit, not a derivation]
+Checklist: zoom out — this ties the gauge ladder (D2328) to the flavour layer (terms 14, 15). Facts used (all fetched in D2327-D2328): SU(3) lives on a
+type IV brane (coupling rho there); SU(2) on a type III brane (coupling i there); the crossing of the two carries an E6 point, i.e. fibre type IV*, whose
+coupling is rho with Z3 monodromy; type III has i with Z4 monodromy (Z2 on tau). Matter: (3,2) on the crossing curve, colour triplets on the SU(3) brane,
+weak doublets on the SU(2) brane, singlets off both.
+Reasoning (ours, not in the paper):
+- Yukawa couplings in F-theory are generated at points where matter curves meet and the singularity enhances. The enhancement where the colour brane meets
+  the weak brane is E6: so the renormalisable Yukawas — including the charged-lepton one, L H e^c — are generated at a point whose local coupling is RHO
+  and whose symmetry is Z3. v4's charged-lepton sector "reads rho" and its Koide structure rests on a Z3 (postulate P-F1, equipartition under Z3). MATCH in kind.
+- The neutrino mass term (L L H H / M) involves only weak doublets, which live on the type III brane where the coupling is i and the residual symmetry is
+  Z2. v4's neutrinos "read the i-image" and TM1 is the pattern left by a residual Z2. MATCH in kind.
+- So the split that v4 had to put in by hand — leptons at rho, neutrinos at i — is what this geometry does on its own: renormalisable couplings see the
+  E6 crossing (rho), the doublet-only operator sees the weak brane (i).
+What this does NOT show: (a) the actual Yukawa matrices (no computation; F-theory Yukawas at an E6 point are rank-one at leading order — hierarchy yes,
+Koide's exact 2/3 not shown); (b) the flavour group S4 (still assumed); (c) quarks: their Yukawas would ALSO sit at E6-type points (rho), while v4's quark
+fit wants a generic point with a small spurion |u| = 0.027 — a tension to carry (a small displacement of the quark Yukawa point from the E6 point is the
+natural reading: |u| as a distance); (d) the paper's minimal set has no right-handed neutrino: the heavy-neutrino scale M_N must come from elsewhere.
+**Verdict.** H2: PERMITTED, with a structural reason. Branch B's host is compatible in kind with the flavour assignments our fit uses.
+**Status changes.** Term 14 (leptons at rho) and term 15 (neutrinos at i): "chosen" -> "chosen, and natural in the candidate host (E6 crossing = rho/Z3;
+weak brane = i/Z2)". Term 16 (quark spurion): candidate home = displacement of the quark Yukawa point from the E6 point; untested.
+**Requirement sentence for the flavour layer in Branch B.** "Compute the Yukawa matrices at an E6 point with Z3 monodromy and check whether the
+equal-norm (Koide) condition arises; compute the doublet-only neutrino operator on the type III brane and check for TM1." Both are known types of
+computation in the F-theory literature (monodromy / T-brane Yukawas); neither is done here.
