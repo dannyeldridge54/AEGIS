@@ -24732,3 +24732,31 @@ Against our window (D1688 + D2323: mixing between the decay-before-BBN floor ~1e
 **Requirement sentence (two ticks spent on this table).** "Obtain digitised visible-dark-photon exclusion curves (DarkCast or the experiment papers'
 data files) and run them as a limit-curve filter in the barrage for 0.3-1.5 GeV." A table download; nothing else in the equation waits on it.
 **Status.** Term 19: INPUT window; LIMIT-OK above 1.5 GeV; untested numerically below.
+
+## D2334 (28 Nov 2026) — Term 7, second pass (Hamilton-Jacobi lead): the potential is exactly the dilaton's F-term norm with the tree-level Kahler potential replaced by ln(Lambda^4); the open piece shrinks to one named property of one sector [CENTRE, algebra (ours) + own notes + 1 search, 1 fetch (formula not reached)]
+**1. The gravitational Hamilton-Jacobi form does not fit.** First-order cosmology writes V = 3 H^2 - 2 H'^2 (M_P = 1). Our V0 = V_inf (2/9)(d ln E/d psi)^2 is a
+pure positive gradient-squared; adding the -3W^2 partner (domain-wall/supergravity sign) with W ~ ln E would turn the plateau negative at large field.
+Only the RIGID form V = |dW|^2 fits. Closed as a route.
+**2. Exact identity (ours; checked by hand against G4's plateau value).** With Lambda = E(S,3/2)^(-1/6) and K^{S Sbar} = 4 y^2,
+      V0 / V_inf = K^{S Sbar} d_S ln(Lambda^4) d_Sbar ln(Lambda^4)          (no 4/9, no 1/lambda_sp^2: the normalisation is automatic)
+because Lambda^4 = E^(-2/3) -> 1/y = 2 e^{K_S} at weak coupling, and K^{S Sbar} K_S K_Sbar = 1 for K_S = -ln(2y). In words: the Zhinu potential is the
+standard dilaton F-term norm K^{S Sbar} K_S K_Sbar (which equals 1 at tree level — the "dilaton-dominated" contribution) with the tree-level K_S replaced by its
+SL(2,Z)-complete version ln Lambda^4, the logarithm of the cutoff energy density. That is why the plateau is exactly 1, why it is zero where Lambda is
+stationary, and why the 4 of four dimensions appears. (Equivalent to the Casas-Ibanez form of D1540; the automatic normalisation via Lambda^4 is the new remark.)
+**3. So the whole open question is the PREFACTOR, as D1541 found: the energy multiplying that norm must not depend on S.** Own notes already named the
+only way (D1396): the supersymmetry-breaking sector's own Kahler metric must scale as 1/Im S, so that its F-term |F_X|^2 = e^K K^{X Xbar} |dW/dX|^2 loses the
+dilaton's e^{K_S} = 1/(2y). D-terms fall the wrong way (D1396, D1551) — route closed. Nilpotent constructions reproduce it only as a parametrisation (D1353).
+**4. New candidate for that sector (C-D7z; formula NOT verified this tick).** In type IIB orientifolds the D7-brane transverse position moduli zeta enter the
+Kahler potential inside the dilaton's logarithm, K = -ln[-i(S - Sbar) - (zeta zeta-bar term)] [from memory of Jockers-Louis hep-th/0409098; the fetch reached
+only its introduction, which does say "the dilaton has to be redefined" to couple to brane matter]. If so, K_{zeta zeta-bar} ~ 1/Im S exactly as required,
+and a brane-position field with a linear (flux-induced) superpotential has an S-independent F-term: a flat prefactor.
+Zoom-out fit (pattern, not evidence): seven-brane positions ARE the moduli that take the fold from Sen's SO(8)^4 branch to the E-type branch at rho
+(D2320). A breaking field that is a brane position, large while the branes are apart and zero when they coalesce at rho, would (i) give the flat prefactor
+during inflation, (ii) switch the potential off at the end, and (iii) make the gravitino mass large during inflation and small after — which is the
+Kallosh-Linde requirement (term 12) in the He-Kachru-Westphal form. One field for terms 7 and 12, if it holds.
+**What is NOT shown.** The K formula (must be read from sections 4.3/5.3 of hep-th/0409098); that a linear superpotential in zeta exists with the right size;
+that F_zeta is flat along the whole plateau (the zeta-zeta-bar term also shifts with y); the volume dependence; anything quantitative.
+**Requirement sentence for term 7, sharpened.** "A supersymmetry-breaking field whose Kahler metric scales as 1/Im S — candidate: a seven-brane position
+modulus — so that its F-term is S-independent; then V = |F|^2 K^{S Sbar} d ln Lambda^4 d-bar ln Lambda^4 follows from the one-loop tower correction."
+**Next test (lockable, cheap):** with K = -ln(2y - |z|^2) - 3 ln(T + Tbar), W = W0 + mu^2 z: compute |F_z|^2 along y at fixed small z and check flatness
+(target |q| <= 0.03 over y = 1..60). Status: term 7 stays ASSUMED; one concrete candidate sector with a pass/fail test.
