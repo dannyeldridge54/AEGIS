@@ -24801,3 +24801,19 @@ zoom-out: brane apart = inflation, brane at the E-point = end.
 OUR numbers. (ii) Term 12: an E6 or E8 hidden brane is generic, so the stabiliser's GROUP (D2317/D2319: E6+E8, m_sigma 5e15 GeV) costs no tuning;
 whether those branes carry no matter (pure gauge, needed to condense), the size of A, B, and the timing problem of D2320 remain open.
 **Verdict:** term 12 stays OPEN; no row change. No paper found that computes a racetrack on non-Higgsable E-type branes — an absence in one search, not a novelty claim.
+
+## D2338 (28 Nov 2026) — T8: Branch A vs Branch B decision table for Danny [CENTRE, no computation, no search; assembled from D2306a, D2314, D2317, D2319, D2320, D2331, D2334-D2337]
+| | Branch A: the coupling S rolls (v4, the scored model) | Branch B: S frozen at rho (constant-coupling / non-Higgsable host) | "A then B": S rolls while the seven-branes are apart, host forms at rho when they meet |
+|---|---|---|---|
+| Inflation (n_s, r, running; terms 3,5,9) | kept: r ~ 4.3-5.4e-4, n_s 0.970 | LOST — needs another inflaton; "same form" has no principle (D2306a) | kept |
+| alpha_s threshold (term 11) | a fitted dial (-3.54) | fixed by geometry: 0.1175, -0.54 sigma, no dial (D2331) | fixed by geometry (the end state is B) |
+| Holding the volume after inflation (term 12) | fails as built (1.6e8 vs 5.7e12 GeV); heavy racetrack possible (D2317) | E6+E8: 5e15 GeV | as B |
+| Holding the volume DURING inflation | open | not applicable | OPEN — the E-type stabiliser exists only at rho (D2320); the brane field's energy runs away as 1/t^3 (D2336) |
+| Control at order-one coupling (term 13) | open | candidate host; order-one coupling is generic there (D2337) | as B at the end; open along the roll |
+| Origin of the potential (term 7) | assumed | not needed | candidate: brane-position F-term, flat prefactor shown (D2336); modular factor by analogy |
+| Dials | 12 | fewer by 1 (threshold), but inflation unexplained | 11 if the threshold is taken from geometry |
+| Standing | scored against data | structural candidate only | a pattern assembled from pieces each checked separately; NOT tested as one model |
+**Reading.** B alone gives up the theory's best forward predictions. A alone keeps a fitted threshold and a failing stabiliser. "A then B" keeps both
+sets of gains and concentrates everything unsolved into ONE requirement: hold the volume while the branes are apart.
+**Recommendation (Danny decides):** keep A as the scored model; adopt "A then B" as the working structural picture (label: candidate); do not switch the
+scored threshold from fitted to geometric until the crossing content is read from an actual spectrum. Next structural target = volume during inflation.
