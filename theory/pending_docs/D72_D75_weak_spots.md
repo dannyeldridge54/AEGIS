@@ -25383,3 +25383,22 @@ whose size falls as exp(-pi y/12) toward infinity and equals 0.80 at rho — so 
 at rho, which is the direction D2362 requires (about 430 -> 190 visible, 1,200 -> 190 dark). The size of the effect needs one exponent and the
 starting point y*, neither fixed here. Lockable test once the exponent is read from the literature: does ONE exponent reproduce both required ranges?
 **Status.** Ledger row 10: requirement unchanged; a candidate form for the continuous coefficients is named. Nothing claimed.
+
+## D2364 (28 Nov 2026) — Danny 16:14, the observer reading: "our observational point is the lock at the end ... the container itself ... the marker of you-are-here" [CENTRE, INTERPRETATION recorded as such; record check; no search, no computation]
+**Danny's statement, in his terms.** The observing point is the lock at the END of the sequence; read backwards it runs all the way to the Big Bang; read as
+a field it is the container; the cube at the tail end, inside the 12-13-dimensional picture, is us (six-dimensional "all at the same time"); the observer
+effect is what scales through the whole; on a single timeline it is the marker "you are here".
+**What in the record it lines up with (facts about the record, not proofs of the reading).**
+- U24 (P-unfolding): every stage is a LOCK, and the last stage is "NOW (the thread at i)". The observer sits at the last lock.
+- D139: the whole history is one inward spiral from the rim (inflation) to the centre (today's dark energy) — one line with a position on it.
+- D1638 / D1628: "today is close to the thread's arrival"; the thread's start is tuned to about 1 in 100 — the "it is ending now" coincidence.
+- Dimensions: 4 we move in + 6 folded + the lattice's own 2 = 12 in the host's (F-theory) counting; the six folded ones are present at every point at once.
+- The stabiliser fixes the sizes of the folded six: it is what makes a container with fixed constants (D2363).
+**The one place the reading does work (and what kind of work).** Ledger item 3 — why the thread is where it is today — came back NULL: nothing in the
+pattern fixes it. In Danny's reading it is not a dial at all: it is the observer's own position on the line, the "you are here". Physics has a name
+for that move (an observer-selection, or anthropic, account of the "why now" coincidence). It cannot be tested by itself, and it does not remove the number
+from the count; it changes its CLASS: from "unexplained tuned input" to "marker of where the observation is made". Recorded that way in the ledger, labelled
+interpretation. It predicts one thing only in the weak sense already in the record: observers find themselves near the thread's arrival, so dark energy
+should look like it is just beginning to change — which is what the data are hinting at and what DESI DR3 will sharpen.
+**What it does not do.** It does not derive the function, the heights, the carrier or the stabiliser's coefficients; "the observer effect scales through the
+universe" has no equation in the record (D1590's node ladder is the nearest computed thing). Nothing here is counted as a fit or a prediction.

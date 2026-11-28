@@ -459,7 +459,7 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 |---|---|---|
 | 1 | Why the potential has this function | not fillable now |
 | 2 | The two heights | inputs by construction |
-| 3 | The thread's start (1 in 100) | null — tuned |
+| 3 | The thread's start (1 in 100) | null — tuned; Danny's reading (D2364, interpretation): not a dial but the observer's position on the line, "you are here" |
 | 4 | The thread's carrier | requirement written (i-side shape modulus) |
 | 5 | Layers as 4D physics; the law for q | equations match; sky step missing; coupling tension |
 | 6–7 | Weak-coupling Standard-Model geometry, massless hypercharge | in print (arXiv:1708.09452) |
