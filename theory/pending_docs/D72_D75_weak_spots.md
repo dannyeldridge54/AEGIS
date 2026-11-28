@@ -25506,3 +25506,27 @@ leading quantum-gravity correction in ten dimensions — cited in our notes, not
 logarithm (term 7's form — still assumed). Item 1: "not fillable" -> "reduced to: the source power 3/2 + the gradient form".
 **Step back (pattern).** One source profile, one torus, two knots — and the two knots do 99.87% of the work. That is the lens (D2350a) turned into a
 calculation. Rule for what follows (Danny's): attach each use to ONE torus; do not sum directions from different tori in one equation.
+
+## D2370 (28 Nov 2026) — Ledger row 9b: the stabilisers' barriers against the inflation energy — FAIL, and it corrects D2361's reading [CENTRE, COMPUTED under PREREG_D2370, one run; nothing estimated beforehand]
+Barrier height beyond each racetrack's minimum, against V_inf = 1.64e-11 (same normalisation as D2351-D2362):
+| racetrack | barrier | barrier / V_inf |
+| visible parents (SO(10), SO(16)) — during the roll | 1.13e-11 | 0.69 |
+| dark parents (SO(12), SO(16)) — during the roll | 9.8e-18 | 6e-7 |
+| visible end (E6, E8) | 7.1e-9 | 430 |
+| dark end (E7, E8) | 1.5e-13 | 0.009 |
+FAIL by the lock: neither parent barrier reaches the inflation energy. Reading:
+- **Visible cycle: marginal, not "held".** D2361 said it was held because its modulus is heavier than the expansion rate; the sharper barrier test gives
+  0.69. The barrier scales as the square of the stabiliser's overall strength, so a strength 1.21 instead of 1 passes — inside the natural range, but
+  that is a number chosen, not derived. D2361's "HEAVY ENOUGH" is corrected to "marginal; passes for strength >= 1.21".
+- **Dark cycle: fails by six orders of magnitude** — it would need a strength above ~1,300. And even its END-state pair has a barrier a hundred times
+  below V_inf. No natural choice holds the dark cycle shut against the inflation energy, during or after the roll.
+**So, plainly:** in this racetrack description the dark cycle is NOT held during inflation. Either it is open (large) while the first use runs and only
+closes later, or the inflation energy does not act on it (a separation we have not shown), or the description is wrong for it.
+**Step back (pattern, and the record first).** The pattern's rule is that each use has its own side, and the dark cycle belongs to the SECOND use — the
+one that only acts late. "The dark side is not yet closed while the first use runs" is at least the same shape as two things already in the record:
+Danny's Genesis idea that dark energy "forms late" (D1626), and the dimension label of the plateau (D1590/D1591: the value of r depends on how many
+dimensions are open at horizon exit; our r = 4.4-5.4e-4 is the all-open, ten-dimensional value). So a cycle that is open during inflation is not
+automatically a failure — it is a statement about which r we predict, and ours already assumes the open case. Whether an open dark cycle then closes
+at 40 with the right timing is exactly the hand-over problem again (D2362), for the dark side.
+**Ledger.** Row 9: visible = marginal candidate (strength >= 1.21); dark = FAIL as a held cycle; reading "open during the first use" recorded as the
+pattern-consistent option, untested. Row 10 unchanged.
