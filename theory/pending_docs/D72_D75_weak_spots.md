@@ -25265,3 +25265,31 @@ Three predictions are distinctive: r, the 12.8 GeV state, the 0.687 TeV wino sha
 beam-dump / collider / supernova exclusion map is NOT in the cloned repository (only direct-detection plots are); the full-map check is still owed and needs
 a table fetched. Row stays UNTESTED against the full map, with the element-formation part closed.
 **Counts.** Untested 25 -> 24 (H2). Remaining structural list: item 3 NULL (stays), item 4 sharpened.
+
+## D2359 (28 Nov 2026) — The handed package re-read (imports/layered_scalar_model_2026-11-28: README, import note, fit specification, KiDS exploratory fit): what it is, where it sits in the pattern, and what D2353-D2355 got right and wrong [CENTRE, correction + junction; package files read; hand arithmetic; no search, no locked run. Danny's later PDF edits are NOT in this import (copied 10:16) and remain unread]
+**What the package is (its own words).** A "quantum latticing" layered scalar: a scalar tower from D = 5 + delta with orbifold labels, selected branch = a
+4D canonical scalar tower with UNIVERSAL conformal matter coupling; it changes the growth/force response (mu = 1 + 2B) with the lensing response
+Sigma = 1; its signature is a LOG-PERIODIC ripple in late-universe lensing band powers (ratio q). Status in its own files: physical fit not run,
+"validated_physics_claim: false". Its listed hard blockers: no internal manifold/group action and reduction; unresolved identity of the field chi; no
+radion stabilisation; no derived matter coupling; no physical tower scale; **no microscopic law for the discrete scale ratio**; no official survey likelihood.
+**Correction to D2353-D2355.** I treated the layers as an early-universe/inflation object (D2355's CMB ripple estimate). The package is a LATE-universe
+model. D2354's identity (tower onset = lattice edge 1/4) stands as mathematics; D2355's "no visible CMB ripple" is true but answers a question the package
+does not ask. In the pattern the package belongs with the SECOND use of the function — the bottom, reverse side (field 2, the thread): the thread is the
+smooth part, the layers are its standing patterns, and they act on growth and lensing today.
+**The package's blockers against what the UFE already holds (the fit Danny asked about).**
+| package blocker | what our side supplies | standing |
+| internal manifold and group action | the six-fold-twisted fold; the modular lattice with its two knots | have (v4) |
+| microscopic law for the ratio q | allowed ratios from the lattice: exp(2 pi/R) = 1.933, 1.676, 1.578, 1.549 ... (D2354) | candidate — equations only |
+| identity of the second field (chi) | two fields: the forward use (inflaton) and the reverse use (thread) | pattern; not checked against the package's chi equations |
+| radion / volume stabilisation | the racetrack rows; (E6,E8) and (E7,E8) (D2351) | candidate |
+| physical tower scale | the heights — INPUTS on our side too | not supplied |
+| derived matter coupling | ours says NOT universal: size moduli are excluded at 0.354 (D1906), the thread couples to the dark side / neutrinos (D2352, D2358) | **TENSION** with the package's universal coupling |
+| official survey likelihood | KiDS-Legacy and the Cobaya stack are on the PC (ufe_data) | available, not run |
+**One comparison with a number we hold (cannot support, can only limit).** The package's exploratory KiDS-1000 profile prefers q = 2.915 with the amplitude
+stuck at its imposed bound (improvement 7.2; 5.9 at q = 1.6); its own note gives the data's resolution limit as q ~ 1.97 (eight band centres).
+In the joined picture q = 2.915 would need a lattice frequency R = 2 pi/ln q = 5.87 — BELOW the first allowed one (9.53): not an allowed ratio. And every
+allowed ratio (<= 1.933) lies at or below the resolution limit. So: the existing exploratory fit can neither support nor kill the junction; if the junction
+is right, the q = 2.9 preference is noise (which is also what the package's own caveats say). A real test needs the official band-power windows and
+finer sampling, AND the missing step that turns a field-space ratio into a ratio in multipole (I assumed they are equal, as the package's template does;
+that equality is exactly the "microscopic law" still to be derived).
+**Status.** Junction: "equations match (D2354); late-universe placement by the pattern; one tension (universal vs dark-only coupling); no data test yet."
