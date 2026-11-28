@@ -24666,3 +24666,29 @@ computation in the F-theory literature (monodromy / T-brane Yukawas); neither is
 **Status.** Term 14: "assumed principle + 2 inputs" stays, with the rung ladder now literature-backed. Term 16: FITTED, candidate home upgraded to
 "literature-backed in kind". No term becomes derived. Flavour layer in Branch B: two ticks done -> requirement sentence stands as written in D2329
 (compute the E6-point Yukawas with Z3 and test the equal-norm condition; compute the doublet operator on the type III brane and test TM1).
+
+## D2331 (28 Nov 2026) — Term 11: the matter the host geometry puts at the colour-weak crossing gives the threshold alpha_s needs, with no dial and no choice [CENTRE, COMPUTED under PREREG_D2331, one run]
+Own notes first: D1816 already said the missing threshold "needs b3 - b12 of about -3". Host fact (arXiv:1409.8295): the non-chiral matter at a type IV -
+type III crossing is (3,2) + 3 + 2, multiplicity one each. Group theory (in the lock before running): (3,2) pair c = -3; 3 pair c = +9/7; 2 pair c = -9/7;
+whole set c = -3 EXACTLY (the triplet and doublet cancel).
+Result (E = E_rho = 1.03352 because the crossing is the E6 point): Btilde = -3.101, alpha_s = 0.11751, pull -0.54 sigma (with E_i: -0.47). PASS.
+Look-elsewhere as fixed in the lock: of the 7 non-empty subsets of {(3,2), 3, 2}, 2 pass — the whole set and the (3,2) alone (same c); the other five miss
+by 1.1 to 5.7 sigma.
+| Content | c | alpha_s | pull |
+|---|---|---|---|
+| (3,2) + 3 + 2 (what the geometry gives) | -3 | 0.11751 | -0.54 |
+| (3,2) only | -3 | 0.11751 | -0.54 |
+| (3,2) + 2 | -4.29 | 0.11899 | +1.10 |
+| (3,2) + 3 | -1.71 | 0.11607 | -2.15 |
+| 2 only | -1.29 | 0.11560 | -2.67 |
+| 3 + 2 | 0 | 0.11420 | -4.22 |
+| 3 only | +1.29 | 0.11284 | -5.74 |
+**Reading.** Three independent lines now meet on the same number: our 21 Nov estimate of the missing threshold (about -3, D1816), the fit (-3.54 +- 0.8,
+D2284), and the group theory of the matter a published geometry places at the crossing (-3 exactly). In the candidate host the alpha_s threshold is not a
+dial and not even an integer choice (as in D2316): it is fixed by which branes cross.
+**Conditions (unchanged, and they are real).** The threshold weight is the heterotic-form one carried over by analogy (D1881); hypercharge in the 5/3
+normalisation, which the host does not guarantee; the size E ~ 1.03 is evaluated at order-one coupling without a controlled expansion; the base value
+0.1142 comes from v4's unified chain, which Branch B's host does not obviously reproduce. So: a quantitative coincidence of the right kind with a 2-in-7
+chance level, not a derivation.
+**Status.** Term 11: FITTED -> CONDITIONAL, FIXED BY GEOMETRY IN THE CANDIDATE HOST (alpha_s = 0.1175, -0.5 sigma, zero dials). Dial count: 12 -> 11 on
+this reading. Exotics row (C8) re-targeted again: the "exotics" wanted are exactly the crossing set (3,2) + 3 + 2.
