@@ -25762,3 +25762,24 @@ CORRECTIONS MADE OUT LOUD (12): D2344a, D2350a, D2356a, D2370a, D2373a, D2375, p
 WHAT IS LEFT. Numbers the pattern does not fix: V_top, V_Lambda, the threshold constant b, the thread's position. Conditions assumed: scale-free energy
 with at most two traced derivatives; knots are ordinary massive resting points. Real gaps: the container during the first use (and its hand-over);
 a home for the second use; the layers as 4D physics. Evidence would come from r, the 12.8 GeV state and the 0.687 TeV wino share.
+
+## D2380 (28 Nov 2026) — pp: the handed package's ripple template on the newer KiDS-Legacy band powers, at fixed ratios — NO SUPPORT; the lattice ratios cannot be resolved by these data [CENTRE, COMPUTED under PREREG_D2380, one run, nothing computed beforehand; data: public KiDS-Legacy release, staged read-only from Danny's PC]
+168 E-mode and 168 B-mode band powers (21 bin pairs x 8 bands), full covariance; the package's own template and smooth baseline; amplitude capped at 0.1.
+Resolution limit of the eight band centres (same centres as KiDS-1000): ratios below 1.97 cannot be resolved.
+| ratio | resolved? | E-mode improvement | B-mode (control) | verdict by the lock |
+| 1.933 (first lattice ratio) | no | 1.05 | 0.62 | UNRESOLVED |
+| 1.676 | no | 6.48 | 0.84 | UNRESOLVED |
+| 1.578 | no | 3.23 | 1.28 | UNRESOLVED |
+| 1.549 | no | 2.66 | 0.93 | UNRESOLVED |
+| 1.6 (the package's) | no | 4.05 | 1.23 | UNRESOLVED |
+| 2.915 (KiDS-1000 exploratory best, 7.2 there) | yes | 5.64 | 0.67 | NO SUPPORT; NOT PERSISTENT (rule: >= 6.0) |
+Controls: 20 ratios between 1.97 and 3.3 give improvements rising smoothly from 0.9 to a broad maximum of 6.83 near 2.5-2.6 and falling to 4.2 — a
+wide hump, not a line. B-modes: nothing anywhere (<= 1.3), as they should.
+**Reading.** (1) No ratio earns "support". (2) The KiDS-1000 hint at 2.9 does not persist as a sharper feature in the larger data set: it is part of a
+broad, mild E-mode preference (5.6-6.8 for two extra numbers, before any look-elsewhere correction) for ONE slow wiggle of period about 0.9-1.0 in
+ln(multipole) with amplitude at the cap — the kind of thing a too-simple smooth baseline produces. The 6.5 at the unresolved 1.676 is the same hump seen
+through aliasing [arithmetic: its alias period is 0.98]. (3) The lattice's ratios (all <= 1.933) lie below what eight band centres can resolve: these
+data cannot test the junction of D2354 either way. A real test needs finer multipole sampling (the correlation functions in the same release, or the
+official band-power windows) — and the still-missing step from a field-space ratio to a ratio on the sky.
+**Ledger row 14:** "data on the PC, not run" -> RUN: no support; lattice ratios unresolvable with band powers. Package blocker "no official likelihood"
+unchanged. Nothing here is a detection or an exclusion.

@@ -469,7 +469,7 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 | 11 | α_s matter content | eased: the family's own vector-like quark-doublet pair |
 | 12 | tan β | eased at weak coupling; unresolved |
 | 13 | Dark energy vs full likelihoods | weakest row; PC run defined, not launched |
-| 14 | Lattice ratios in lensing | data on the PC; not run |
+| 14 | Lattice ratios in lensing | RUN on KiDS-Legacy band powers (D2380): no support; the lattice ratios (≤ 1.93) are below what eight bands resolve (1.97); the KiDS-1000 hint at 2.9 does not persist (5.6 vs rule 6.0; broad hump) |
 | 15 | Dark-photon exclusion map | DONE on 19 Nov (D1664/D1685); my "tables owed" was wrong (D2375) |
 | 16 | 24 untested rows | need a spectrum, a table or a PC run |
 | 17 | Evidence | three distinctive predictions; wait for experiments |
@@ -486,3 +486,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2376 file sweep: A13 basin map already computed (69% → i, 31% → ρ); F7 is a recorded MISS + FIT, not untested. Untested 21.
 - D2377: the thread's proposed carrier U₃ fails the flux check (no nonzero flux leaves it flat); the second use needs its own torus.
 - D2373a: correction — r does not read the exponent (plateau coefficient drops out, D1588); r depends only on the source power and one torus. D2378: the function = a sum over single strings (three tie at ρ, two at i); chain from now to the single string written.
+- D2380: KiDS-Legacy fixed-ratio test — NO SUPPORT; lattice ratios unresolved by band powers; B-mode control clean.
