@@ -432,3 +432,9 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - C10 holding the volume: COND — the Z6 constant-coupling fold at rho (literature: E8 x E6 x SO(8)) gives an E6 + E8 stabiliser of 5e15 GeV at v4's cycle size with a mildly non-natural prefactor ratio (225). C13 control: COND (same geometric description). C2 tadpole: COND, rank tension removed there.
 - Cost: this is Branch B (coupling frozen at rho), so the inflaton must be another field and the assumed step (B1) gets harder; the visible sector would have to be rebuilt (E6-type), redoing alpha_s and flavour.
 - Totals: failing with a written requirement 2 (exotics target, dark force); conditional 5 (alpha_s, tadpole, volume, control, + branch choice); NONE on the assumed step B1 (unchanged); untested 30.
+
+## Status updates after barrage run 1 (D2323, 28 Nov)
+- L2/L3 dark energy: measured with the full likelihoods from the PC — ahead of LambdaCDM by 5-7 in chi2 on SPT/ACT sets; only 0-3 on PR4 CamSpec, where CPL is ahead of the thread by 9-11. The earlier "~1 sigma" estimate is withdrawn (D2314a).
+- K4 direct detection: LIMIT-OK, verified against LZ 2024, XENONnT 2025, PandaX 2024. K5 ceiling side verified; exclusion-curve side still needs a table.
+- F1/F2 tau mass: +0.42 sigma against PDG 2026. E2 alpha_s: -0.34 sigma with the whole-number threshold option.
+- Data already on the PC (no download ever needed again): all CMB, BAO and supernova likelihood data, KiDS Legacy, and 26 finished fits.

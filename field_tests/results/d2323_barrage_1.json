@@ -1,0 +1,365 @@
+{
+ "pdg": {
+  "edition": "2026",
+  "m_tau": [
+   1776.93246513409,
+   0.08624757282367232
+  ],
+  "theta12": [
+   0.307,
+   0.012
+  ]
+ },
+ "R1": {
+  "no_threshold": {
+   "rows": [
+    {
+     "id": "alpha_s",
+     "kind": "gauss",
+     "ours": 0.1142,
+     "pull": -4.22222222222222
+    },
+    {
+     "id": "n_s",
+     "kind": "gauss",
+     "ours": 0.9728640291465538,
+     "pull": 0.022079016053031073
+    },
+    {
+     "id": "r",
+     "kind": "upper",
+     "ours": 0.00046277751987235,
+     "pull": 0.0
+    },
+    {
+     "id": "running",
+     "kind": "gauss",
+     "ours": -0.0009623325483058267,
+     "pull": 0.5280100674170407
+    },
+    {
+     "id": "dNeff",
+     "kind": "gauss",
+     "ours": 0.0,
+     "pull": 0.3176470588235294
+    },
+    {
+     "id": "wino",
+     "kind": "band",
+     "ours": 0.687,
+     "pull": 0.0
+    },
+    {
+     "id": "gluino",
+     "kind": "lower",
+     "ours": 4.93,
+     "pull": 0.0
+    },
+    {
+     "id": "proton",
+     "kind": "lower",
+     "ours": 16.0,
+     "pull": 0.0
+    },
+    {
+     "id": "alpha_drift",
+     "kind": "upper",
+     "ours": 3.8e-10,
+     "pull": 0.0
+    },
+    {
+     "id": "sum_mnu",
+     "kind": "upper",
+     "ours": 0.05878431004734465,
+     "pull": 0.0
+    },
+    {
+     "id": "theta12",
+     "kind": "gauss",
+     "ours": 0.3181694212622047,
+     "pull": 1.030967961172958
+    },
+    {
+     "id": "delta_CP",
+     "kind": "gauss",
+     "ours": -86.0,
+     "pull": -0.020202020202020204
+    },
+    {
+     "id": "m_bb",
+     "kind": "upper",
+     "ours": 3.7934989401444064,
+     "pull": 0.0
+    },
+    {
+     "id": "m_tau",
+     "kind": "gauss",
+     "ours": 1776.969,
+     "pull": 0.42360456896177373
+    }
+   ],
+   "n_two": 7,
+   "within1": 5,
+   "within2": 6,
+   "chi2_two": 19.450086151480654,
+   "limits_ok": 7,
+   "n_limits": 7,
+   "theta12_pull_vs_PDG": 0.9307851051837263,
+   "dials": 12
+  },
+  "fitted_Btilde": {
+   "rows": [
+    {
+     "id": "alpha_s",
+     "kind": "gauss",
+     "ours": 0.11799600526848808,
+     "pull": -0.00443859056879307
+    },
+    {
+     "id": "n_s",
+     "kind": "gauss",
+     "ours": 0.9728640291465538,
+     "pull": 0.022079016053031073
+    },
+    {
+     "id": "r",
+     "kind": "upper",
+     "ours": 0.00046277751987235,
+     "pull": 0.0
+    },
+    {
+     "id": "running",
+     "kind": "gauss",
+     "ours": -0.0009623325483058267,
+     "pull": 0.5280100674170407
+    },
+    {
+     "id": "dNeff",
+     "kind": "gauss",
+     "ours": 0.0,
+     "pull": 0.3176470588235294
+    },
+    {
+     "id": "wino",
+     "kind": "band",
+     "ours": 0.687,
+     "pull": 0.0
+    },
+    {
+     "id": "gluino",
+     "kind": "lower",
+     "ours": 4.93,
+     "pull": 0.0
+    },
+    {
+     "id": "proton",
+     "kind": "lower",
+     "ours": 16.0,
+     "pull": 0.0
+    },
+    {
+     "id": "alpha_drift",
+     "kind": "upper",
+     "ours": 3.8e-10,
+     "pull": 0.0
+    },
+    {
+     "id": "sum_mnu",
+     "kind": "upper",
+     "ours": 0.05878431004734465,
+     "pull": 0.0
+    },
+    {
+     "id": "theta12",
+     "kind": "gauss",
+     "ours": 0.3181694212622047,
+     "pull": 1.030967961172958
+    },
+    {
+     "id": "delta_CP",
+     "kind": "gauss",
+     "ours": -86.0,
+     "pull": -0.020202020202020204
+    },
+    {
+     "id": "m_bb",
+     "kind": "upper",
+     "ours": 3.7934989401444064,
+     "pull": 0.0
+    },
+    {
+     "id": "m_tau",
+     "kind": "gauss",
+     "ours": 1776.969,
+     "pull": 0.42360456896177373
+    }
+   ],
+   "n_two": 7,
+   "within1": 6,
+   "within2": 7,
+   "chi2_two": 1.6229453587397529,
+   "limits_ok": 7,
+   "n_limits": 7,
+   "theta12_pull_vs_PDG": 0.9307851051837263,
+   "dials": 12
+  },
+  "one_doublet_pair": {
+   "rows": [
+    {
+     "id": "alpha_s",
+     "kind": "gauss",
+     "ours": 0.11769761211337532,
+     "pull": -0.3359865406940863
+    },
+    {
+     "id": "n_s",
+     "kind": "gauss",
+     "ours": 0.9728640291465538,
+     "pull": 0.022079016053031073
+    },
+    {
+     "id": "r",
+     "kind": "upper",
+     "ours": 0.00046277751987235,
+     "pull": 0.0
+    },
+    {
+     "id": "running",
+     "kind": "gauss",
+     "ours": -0.0009623325483058267,
+     "pull": 0.5280100674170407
+    },
+    {
+     "id": "dNeff",
+     "kind": "gauss",
+     "ours": 0.0,
+     "pull": 0.3176470588235294
+    },
+    {
+     "id": "wino",
+     "kind": "band",
+     "ours": 0.687,
+     "pull": 0.0
+    },
+    {
+     "id": "gluino",
+     "kind": "lower",
+     "ours": 4.93,
+     "pull": 0.0
+    },
+    {
+     "id": "proton",
+     "kind": "lower",
+     "ours": 16.0,
+     "pull": 0.0
+    },
+    {
+     "id": "alpha_drift",
+     "kind": "upper",
+     "ours": 3.8e-10,
+     "pull": 0.0
+    },
+    {
+     "id": "sum_mnu",
+     "kind": "upper",
+     "ours": 0.05878431004734465,
+     "pull": 0.0
+    },
+    {
+     "id": "theta12",
+     "kind": "gauss",
+     "ours": 0.3181694212622047,
+     "pull": 1.030967961172958
+    },
+    {
+     "id": "delta_CP",
+     "kind": "gauss",
+     "ours": -86.0,
+     "pull": -0.020202020202020204
+    },
+    {
+     "id": "m_bb",
+     "kind": "upper",
+     "ours": 3.7934989401444064,
+     "pull": 0.0
+    },
+    {
+     "id": "m_tau",
+     "kind": "gauss",
+     "ours": 1776.969,
+     "pull": 0.42360456896177373
+    }
+   ],
+   "n_two": 7,
+   "within1": 6,
+   "within2": 7,
+   "chi2_two": 1.7358126131810945,
+   "limits_ok": 7,
+   "n_limits": 7,
+   "theta12_pull_vs_PDG": 0.9307851051837263,
+   "dials": 12
+  }
+ },
+ "R2": {
+  "camspec_desdovekie": {
+   "W_minus_L": 0.1291881522811309,
+   "dAIC_W": 2.129188152281131,
+   "preferred": false,
+   "C_minus_L": -10.964230747144029,
+   "dAIC_C": -6.964230747144029,
+   "W_minus_C": 11.09341889942516
+  },
+  "camspec_pantheonplus": {
+   "W_minus_L": -3.377630108709127,
+   "dAIC_W": -1.377630108709127,
+   "preferred": true,
+   "C_minus_L": -12.176969070071209,
+   "dAIC_C": -8.176969070071209,
+   "W_minus_C": 8.799338961362082
+  },
+  "camspec_union3": {
+   "W_minus_L": -0.8217525167947315,
+   "dAIC_W": 1.1782474832052685,
+   "preferred": false,
+   "C_minus_L": -11.101590733716876,
+   "dAIC_C": -7.1015907337168755,
+   "W_minus_C": 10.279838216922144
+  },
+  "spt_desdovekie": {
+   "W_minus_L": -6.606294699127147,
+   "dAIC_W": -4.606294699127147,
+   "preferred": true
+  },
+  "spt_bo4_desdovekie": {
+   "W_minus_L": -6.57673617882142,
+   "dAIC_W": -4.57673617882142,
+   "preferred": true
+  },
+  "act_desdovekie": {
+   "W_minus_L": -5.206450724515435,
+   "dAIC_W": -3.2064507245154346,
+   "preferred": true
+  },
+  "n_preferred": 4,
+  "n_sets": 6
+ },
+ "R3": {
+  "limits_cm2": {
+   "LZ_2024": 1.3202228637362501e-47,
+   "PandaX_2024": 1.8724418249416794e-46,
+   "PandaX_2024_Combined": 1.8724418249416794e-46,
+   "XENONnT_2025": 5.758418571790105e-47,
+   "XENONnT_2025_Combined": 5.758418571790105e-47
+  },
+  "strongest": "LZ_2024",
+  "sigma": 1.3202228637362501e-47,
+  "LZ2024_over_D1688": 1.0155560490278845,
+  "consistent": true,
+  "eps_ceiling": {
+   "0.3GeV": 3.5271180304310184e-09,
+   "1GeV": 3.930217233908849e-08,
+   "5GeV": 9.775155684337394e-07
+  },
+  "scale": 1.0077480086945767
+ }
+}

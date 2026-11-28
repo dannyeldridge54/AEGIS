@@ -19,8 +19,7 @@ One likelihood over every scored number, locked before running (PREREG_D2314), o
 | sin²θ₁₂ | 0.3182 | 0.3092 ± 0.0087 | +1.03 |
 | δ_CP | -86° | -85° ± 49.5° | -0.02 |
 | m_τ (Koide) | 1776.969 MeV | 1776.93 ± 0.09 | +0.43 |
-| w₀ | -0.79 | -0.84 ± 0.06 | +0.83 (estimate: correlation ignored) |
-| w_a | -0.36 | -0.59 ± 0.225 | +1.02 (estimate) |
+| Dark energy | evolving field, 1 extra parameter | full likelihoods, see below | see table below (the earlier w₀/w_a estimate is withdrawn, D2314a) |
 | r | 4.6e-4 | < 0.036 | inside limit |
 | wino | 0.687 TeV | band | inside |
 | gluino | 4.93 TeV | lower limit | inside |
@@ -48,3 +47,17 @@ The fit numbers above are unchanged. What changed is the structural list:
   but only on the branch where the coupling is frozen, which leaves inflation without its derived form and needs the visible sector rebuilt.
 - No route gives a single superpotential that both makes the plateau and vanishes at rho (proved).
 - Still open: where the inflation potential comes from; the exotics target; a dark photon; 30 untested rows that need data tables or a spectrum computation.
+
+## Barrage run 1 (D2323) — measured with the full likelihoods already on Danny's PC
+Seven two-sided terms: chi2 = 1.62 with the fitted threshold, 1.74 with the whole-number option (one extra doublet pair), 19.45 with no threshold. All seven limits satisfied. Tau mass now against PDG 2026 (1776.932 ± 0.086): +0.42σ.
+
+| Cosmology data set | Our field vs constant dark energy (Δχ²) | Free two-parameter fit vs constant | Our field vs free fit |
+|---|---|---|---|
+| PR4 CamSpec + DESI DR2 + DES-Dovekie | +0.13 | −10.96 | +11.09 |
+| PR4 CamSpec + DESI DR2 + Pantheon+ | −3.38 | −12.18 | +8.80 |
+| PR4 CamSpec + DESI DR2 + Union3 | −0.82 | −11.10 | +10.28 |
+| SPT-3G + DESI DR2 + DES-Dovekie | −6.61 | — | — |
+| ACT DR6 lensing + DESI DR2 + DES-Dovekie | −5.21 | — | — |
+
+Reading: the dark-energy field beats a constant on the SPT and ACT sets, but on the full PR4 CamSpec data it gains little and the free fit is ahead by 9-11. This is the weakest measured part of the model.
+Dark matter at 12.8 GeV: below the strongest current limit (LZ 2024, 1.32e-47 cm²); dark-photon window unchanged.

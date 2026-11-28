@@ -24477,3 +24477,34 @@ bridge/UFE_TEST_BARRAGE_PLAN_2026-11-28.md (project doc). Stage 0: four engine c
 via the already-installed Cobaya/CAMB, direct detection, dark photon, gravity bounds, collider limits) used as filters; four new filter kinds (limit curve,
 correlated set, exact, verdict). Stage 2: one lock, one run -> fit card, direction test, fair score, checklist statuses. Estimated coverage ~150 of 244 rows.
 Five tables need Danny's OK to download; two are typed by hand with citations. PDG programmatic access confirmed to exist (pdg.lbl.gov/api).
+
+## D2323 (28 Nov 2026) — Test barrage, run 1: the PC already held the heavy cosmology runs; one pass scores them with the scoreboard, PDG 2026 and current dark-matter limits [CENTRE, COMPUTED under PREREG_D2323, one run]
+**PC inventory (read-only).** C:/Users/Danny/ufe_data/packages/data: Planck 2018, PR4 (HiLLiPoP, LoLLiPoP), NPIPE CamSpec, ACT DR6, DESI DR1 + DR2 BAO,
+Pantheon, Pantheon+, DES-Y5, DES-Dovekie, Union3, JLA, KiDS Legacy. ufe_data/weave_pc/results: 26 finished full-likelihood minimisations (about 80 hours of
+compute). Nothing cosmological needed downloading or rerunning. Not on the PC: particle-data tables, direct-detection curves, dark-photon curves.
+Fetched now (small): PDG 2026 via the official package (bundled database); direct-detection curves (LZ 2024, XENONnT 2025, PandaX 2024).
+**R1 scoreboard (C = 1.1e-6; 7 two-sided terms + 7 limits; m_tau now against PDG 2026 = 1776.932 +- 0.086).**
+| Threshold option | chi2 (7 two-sided) | within 1 sigma | within 2 | limits OK |
+|---|---|---|---|---|
+| none | 19.45 | 5 | 6 | 7/7 |
+| fitted (-3.54) | 1.62 | 6 | 7 | 7/7 |
+| one extra doublet pair (-3.27, no continuous dial) | 1.74 | 6 | 7 | 7/7 |
+Pulls (integer option): alpha_s -0.34, n_s +0.02, running +0.53, dNeff +0.32, theta12 +1.03 (JUNO; +0.93 against the PDG average), delta_CP -0.02, m_tau +0.42.
+**R2 cosmology — the real likelihoods (six matched data sets from the PC).**
+| Data set | Thread - LCDM (chi2) | Delta AIC thread | CPL - LCDM | Thread - CPL |
+|---|---|---|---|---|
+| PR4 CamSpec + DESI DR2 + DES-Dovekie | +0.13 | +2.13 | -10.96 | +11.09 |
+| PR4 CamSpec + DESI DR2 + Pantheon+ | -3.38 | -1.38 | -12.18 | +8.80 |
+| PR4 CamSpec + DESI DR2 + Union3 | -0.82 | +1.18 | -11.10 | +10.28 |
+| SPT-3G + DESI DR2 + DES-Dovekie | -6.61 | -4.61 | — | — |
+| SPT-3G (best of 4) + DESI DR2 + DES-Dovekie | -6.58 | -4.58 | — | — |
+| ACT DR6 lensing + DESI DR2 + DES-Dovekie | -5.21 | -3.21 | — | — |
+Thread preferred over LCDM on 4 of 6 sets by the locked rule — but only 1 of the 3 sets that use the full PR4 CamSpec CMB, and there the two-parameter CPL
+fit is ahead of the thread by 8.8-11.1 in chi2 for one extra parameter.
+**R3 direct detection at 12.811 GeV.** LZ 2024: 1.32e-47 cm^2 (matches D1688's 1.3e-47, ratio 1.016); XENONnT 2025: 5.8e-47; PandaX 2024: 1.9e-46. Strongest is
+still LZ 2024; dark-photon mixing ceilings unchanged: 3.5e-9 (0.3 GeV), 3.9e-8 (1 GeV), 9.8e-7 (5 GeV). Rows K4, K5 (ceiling side): LIMIT-OK, verified.
+## D2314a (correction to D2314 and D2303). The dark-energy rows of the fit card (w0 +0.83 sigma, wa +1.02 sigma) were an estimate that ignored the w0-wa
+correlation, and they flattered the model. The full likelihoods already on the PC say: against the best CMB data the thread gains 0-3 in chi2 over LCDM
+while CPL gains 11-12. Those two rows are removed from the fit card and replaced by the R2 table. Checklist row L2: "~1 sigma" -> "behind CPL by 9-11 in
+chi2 on PR4 CamSpec; ahead of LCDM by 5-7 on the SPT/ACT sets". Lesson (checklist point 2 again): the measured answer was on the PC the whole time.
+**Not in run 1:** dark-photon exclusion curves (no table found yet), the neutrino global fit with correlations, gravity rows (verdicts only).
