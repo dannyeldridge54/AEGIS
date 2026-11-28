@@ -350,3 +350,32 @@
 2. About 23,000 lines of D-notes; this list draws on the summary documents, not a full re-read.
 3. Values tagged *mem* need checking; several targets have no number written here at all.
 4. Anything nobody has thought of (old row 60) stays open by definition.
+
+---
+
+## Work sections for the research-and-fit loops (added 11:12, 28 Nov)
+
+Grouped by what depends on what, not by subject. Ten sections in three lanes. A section is "done for now" when every row in it is HAVE, LIMIT-OK,
+COND-with-a-named-test, or MISS-with-a-stated-requirement.
+
+| # | Section | Checklist rows | Depends on | Loop type | Exit test |
+|---|---|---|---|---|---|
+| 1 | Foundation | A1-A14 | nothing | quick (maintenance only) | one mass convention; basin map done |
+| 2 | Keystone: origin of the potential + holding the volume | B1, B2, B5, B6, B9, C10, C11, C15 | 1 | SLOW (derivation) | a superpotential that is flat on the plateau and zero at rho, or a second-cycle stabiliser with numbers |
+| 3 | Field and fold | B3, B4, B7, B8, C1-C9, C12-C14, C16-C17, C21-C24, D1-D10 | 2 | SLOW | branch A or B chosen; tadpole, anomalies, exotics each yes/no |
+| 4 | Forces | E1-E18, C18, C6, H1, H2 | 3 | quick fits, then SLOW for the threshold | threshold number derived or bounded; one alpha_s value |
+| 5 | Flavour | F1-F15, G1-G16 | 3 for homes; neutrino rows can be scored now | quick (scoring) + SLOW (homes, S4) | lepton masses, CKM and neutrino rows scored with dial costs |
+| 6 | Early universe and thermal history | I1-I18, J1-J10, H3-H8 | 2 for meaning; numbers can be scored now | quick | every row scored or marked SM; two-field and preheating checks run |
+| 7 | Dark sector | K1-K15, N1-N6, C19, C20 | 3 lightly | quick | one dark-matter mass; dark-photon window checked against the exclusion map |
+| 8 | Late universe and gravity | L1-L16, M1-M16 | thread source (L4) | quick | w0-wa, birefringence, EP/PPN rows scored; thread source named or MISS |
+| 9 | Bottom-up pier (Danny's layers, TorsionLambda) | Q1-Q37 | 1 only | quick tests, then SLOW model build | gap + well stability; q or well strength tied to the fold or not |
+| 10 | Scorekeeping | R1-R13, Z, P, O | all | quick, runs after every other section | fair score recomputed; engine registry regenerated from this list |
+
+**Lanes.**
+- Lane 1, the blocking chain (slow, locked): 2 -> 3 -> 4. Nothing above it is settled until section 2 is.
+- Lane 2, data-facing (quick loops, safe to run now because they only score numbers we already have): 5 (scoring part), 6, 7, 8.
+- Lane 3, independent: 9, and 1's leftovers. Section 10 closes every round.
+
+**Why ten and not thirteen.** Thirteen subject boxes (as in the layered-scalar audit) treat every topic as equal. Here the holding-the-volume problem and the
+assumed step are one keystone, and four other subjects (forces, flavour homes, the fold, the dark sector's stacks) cannot be finished before it. Grouping by
+dependency keeps the quick loops away from questions they cannot settle.
