@@ -448,3 +448,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - **Corrections made this round:** D2341 (brane-field origin withdrawn), D2344a (stabiliser wording), D2340 made conditional.
 - **Waiting on Danny:** the dark-energy tracker run on the PC (set up, not launched).
 - D2346–D2347: E18 PASS; K8, F13, E6 LIMIT-OK (estimates). Untested 26.
+- D2348 (rows checked against each other): two new gaps — stabiliser hand-over at the end of inflation; which dark-matter component couples to the dark-energy field. Term 11 restated: one vector-like quark-doublet pair.
