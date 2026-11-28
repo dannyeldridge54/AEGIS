@@ -24770,3 +24770,23 @@ At vanishing B this is a zeta metric proportional to e^phi = g_s = 1/Im(tau).
 (ii) any volume factor multiplying the metric; (iii) that e^phi here is exactly 1/Im S after their redefinition of S (S differs from tau by a zeta-zeta-bar term).
 **Status:** C-D7z upgraded from "from memory" to "kinetic-term scaling supported by the source, Kahler potential unread". Term 7 stays ASSUMED. No row change.
 **Next:** one fetch at offset 500000 (section 4.3), then the locked flatness test Z2.
+
+## D2336 (28 Nov 2026) — Z1b + Z2: the seven-brane position-modulus Kahler potential is confirmed from the source, and its F-term is flat in the dilaton (locked test PASS) [CENTRE, 1 fetch + 1 locked run]
+**Z1b — source read (Jockers-Louis hep-th/0409098, as relayed by the fetch tool).** Eq. 4.17: S = tau + kappa4^2 mu7 L_{A B-bar} zeta^A zeta-bar^B.
+Eq. 4.20: K = K_cs(z) - log[-i(S - S-bar) + 2i kappa4^2 mu7 L_{A B-bar} zeta^A zeta-bar^B] - 2 log[K/6]. So the brane position field sits INSIDE the
+dilaton's logarithm, as D2334 quoted from memory. (Sign/phase of L is their convention; the argument of the log is 2 Im(tau).) Caveat they state: product
+structure holds only for small brane fluctuations and small complex-structure deformations; the volume K/6 also depends on zeta implicitly.
+**Z2 — locked test (PREREG_D2336, pushed before the run; one run).** K = -ln(2y - |z|^2) - 3 ln(2t), W = W0 + mu^2 z, t = 10, |z|^2 = 1e-3, y = 1..60.
+| case | exponent q of |F_z|^2 ~ y^-q | exponent q of full F-term potential |
+| W0 = 0 | 0.0002 (PASS, limit 0.03) | 0.0001 |
+| W0 = 1 (= mu^2) | 0.006 | 0.088 |
+Analytic check (ours): K^{z z-bar} = 2y - |z|^2 exactly cancels e^{K_S}; at z -> 0, V = mu^4/(8 t^3) + |W0|^2/(2y * 8 t^3). The flat piece is the brane
+field's; the constant W0 brings back the usual 1/y dilaton piece, so flatness needs |W0|^2 << 2 y mu^4 along the plateau.
+**Honest size of this result.** The test is close to a tautology of the Kahler form — the content is the SOURCE CHECK (the form is real) plus the W0
+condition. It shows a flat prefactor EXISTS in the candidate host with one condition. It does NOT show: that the one-loop tower correction multiplies this
+flat energy by K^{SSbar}|d ln Lambda^4|^2 with coefficient 1 (the Casas-Ibanez step, still by analogy); that a linear W in zeta of the right size exists
+(flux-induced brane superpotentials do exist in the literature — not checked here); the volume's zeta-dependence; who sets mu (it becomes V_inf: dial 10).
+**Consequences if adopted:** (i) plateau height V_inf = mu^4/(8t^3) — term 10's input gets a name (brane-flux scale), not a value; (ii) W0 must be small
+during inflation relative to mu^2 sqrt(2y) — a new requirement that ties to term 17 (W0 sets the gravitino mass after inflation); (iii) fits D2334's
+zoom-out: brane apart = inflation, brane at the E-point = end.
+**Status.** Term 7: ASSUMED -> "ASSUMED form with a candidate origin: flat prefactor shown, modular factor by analogy". Not derived.
