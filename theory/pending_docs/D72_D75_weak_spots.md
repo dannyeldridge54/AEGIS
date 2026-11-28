@@ -25691,3 +25691,32 @@ D2358's consequence "the neutrino masses drift" was specific to U3 and falls wit
 **Step back (pattern).** The one-torus rule cuts here too: I tried to run the second use on a torus that belongs to the first use's geometry (the fold's
 own shape), and the first use's flux pins it. The second use needs its OWN torus. That is consistent with every result today (D2367's rule) and it is the
 honest reading of "the dark thread has no allowed carrier" that the equation document has carried since v4.
+
+## D2378 (28 Nov 2026) — Danny 16:48: "are you following the lattices into the quantum field all the way to the torus itself, to the singular strings?" — yes, and the chain is now written from now back to the single string [CENTRE, COMPUTED under PREREG_D2378; run 1 FAILED on my own tail estimate, DEVIATIONS D1 written before the one rerun, rerun PASS; the identity itself is known (Green-Gutperle form), agreement expected]
+**The identity (checked).** The function is a sum over single strings, one term per lattice point:
+    E(S, 3/2) = sum over integer pairs (m, n) != (0, 0) of  y^(3/2) / |m + n S|^3
+Each pair is ONE string: m units of the fundamental string bound to n units of the second kind; |m + n S| is its tension (up to a common factor).
+| check | result |
+| lattice sum vs the engine's function at rho | run 1: 3.4e-5 with a faulty tail estimate — FAIL (kept); rerun with extrapolation in the cut-off: 1.6e-7 — PASS |
+| same at i | rerun: 1.6e-7 — PASS |
+| fundamental strings alone (n = 0) vs the starting profile 2 zeta(3) y^(3/2) | 1e-11 — PASS |
+| strings sharing the lowest tension at each knot | THREE at rho, TWO at i — PASS |
+**What that makes of the pattern (every line a fact about this sum).**
+- The SOURCE profile is the fundamental string by itself. Toward the point at infinity every other string becomes infinitely heavy and only it remains:
+  that is why the starting profile is y^(3/2) with coefficient 2 zeta(3) (D2369's one input).
+- The KNOTS are where different strings become equal: at i two kinds have the same tension; at rho three do. "Order two" and "order three" (U22') are
+  literally the number of strings tied together. Field 1 stops where three strings are tied; field 2 ends where two are.
+- Everything between — the reflected part and the patterns (D2369) — is the rest of the lattice of strings entering as the coupling grows.
+**The geometric chain from now back to the Big Bang, with the standing of each link.**
+| level (from now, inward) | what it is | standing |
+| 0 now | the observer: a position on the second use | marker (interpretation, D2364); tuned 1 in 100 |
+| 1 the second use | dark energy: the function run in reverse toward i (two strings tied) | computed and published; carrier OPEN (needs its own torus, D2377) |
+| 2 matter and forces | what sits at the knots and where the sides cross (the quark-doublet pair, the portal, the two-ended string) | fitted / conditional (terms 11, 14-16, 19) |
+| 3 heat | the first use ends at rho (three strings tied) and reheats | computed (D1637, term 5) |
+| 4 the first use | inflation: the roll along ONE torus from the source | computed; n_s fitted with one tilt; r predicted |
+| 5 the energy | V = Phi(u), u = the squared slope of ln E | lemma (D2373) + ONE assumed exponent |
+| 6 the function | forced by the source profile, one torus and its two knots | demonstrated (D2369, D2371, D2372) |
+| 7 the lattice | all strings (m, n) at once | identity (this note) |
+| 8 the single string | one lattice point; at the source only the fundamental one | identity (this note) |
+| container | the sizes held around all of it | FAILS as built during the first use (D2362, D2370) |
+The chain is unbroken from level 8 to level 3 except for one exponent at level 5. It has two real gaps: the container, and a carrier at level 1.

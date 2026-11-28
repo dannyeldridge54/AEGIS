@@ -149,3 +149,20 @@ One tile of the lattice has three special points; everything in the table above 
 | Layers = standing patterns above the lattice's edge | identity checked (3e-9); as 4D physics not shown; coupling tension with the handed package |
 | Fit to data | χ² 1.93 on seven two-sided rows with 11 dials; all seven limits met — consistency, not evidence |
 | What could count as evidence | r, the 12.8 GeV state, the 0.687 TeV wino share |
+
+## 7. From now back to the single string (D2378)
+
+The function is a sum over single strings, one per lattice point: E(S, 3/2) = Σ y^{3/2}/|m + nS|³ (checked: 1.6e-7 after one logged rerun). The source profile is the fundamental string alone; the knots are where strings tie — three at ρ, two at i.
+
+| Level, from now inward | What it is | Standing |
+|---|---|---|
+| 0 Now | the observer: a position on the second use | marker (interpretation); tuned 1 in 100 |
+| 1 Second use | dark energy: the function in reverse, toward i | computed and published; **no carrier** |
+| 2 Matter and forces | what sits at the knots and at the crossings | fitted / conditional |
+| 3 Heat | the first use ends at ρ and reheats | computed |
+| 4 First use | inflation: the roll along one torus from the source | computed; r predicted |
+| 5 The energy | V = Φ(u) | lemma + **one assumed exponent** |
+| 6 The function | forced by the source profile, one torus, two knots | demonstrated |
+| 7 The lattice | all strings at once | identity |
+| 8 The single string | one lattice point; at the source, the fundamental string alone | identity |
+| Container | the sizes held around all of it | **fails as built during the first use** |
