@@ -54,7 +54,7 @@ Four-dimensional N = 1 supergravity on a type IIB six-fold-twisted fold (Z6-II c
 | 10 | Plateau height V∞^{1/4} = 4.9e15 GeV | **INPUT** (sets A_s) | — | — |
 | 11 | Threshold B̃ = −3.54 | **FITTED**; can be an integer count | α_s = 0.1180; count the vector-like doublet pairs (1 or 3) | 0.00σ fitted; −0.3σ / +0.55σ for the integer versions (D2316) |
 | 12 | V_stab(T): holding the volume | **OPEN** | stabiliser ≥ 5.7e12 GeV during inflation | v4 as built: 1.6e8 (fails). E6+E8 on the constant-coupling fold: 5e15 (Branch B only) |
-| 13 | Control at g_s = 1.155 | **OPEN** | a geometric (F-theory) description of the fold | exists for K3 (Dasgupta-Mukhi); not for a 4D model |
+| 13 | Control at g_s = 1.155 | **OPEN, candidate host** | a geometric (F-theory) description of the fold | exists for K3 (Dasgupta-Mukhi) and, in 4D N = 1, as the 'non-Higgsable' class (arXiv:1409.8295): SU(3) on a type IV brane, SU(2) on a type III brane, Standard-Model matter (3,2), 3, 2, 1 where they cross, E6 at the crossing — a candidate host (D2327); hypercharge, generations and our numbers not yet placed in it |
 | 14 | Lepton sector: Koide, rungs 0/1/2 | **ASSUMED principle + 2 INPUTS** | m_τ = 1776.969 vs 1776.93 ± 0.09 | +0.43σ |
 | 15 | Neutrino sector: TM1 at the i-image, fluxes (4,4,8) | **FITTED choices + assumed S4** | θ₁₂, δ_CP, Σm_ν, m_ββ, ordering | +1.03σ, −0.02σ, limits OK; ordering forward |
 | 16 | Quark sector: one spurion |u| = 0.0266 | **FITTED**, no geometric home | CKM + masses | fits by construction |

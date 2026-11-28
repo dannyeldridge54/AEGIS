@@ -24577,3 +24577,31 @@ state of moduli-space quantum mechanics (this note); remaining candidates are a 
 w = ln E in a Hamilton-Jacobi (domain-wall/cosmology correspondence) form of the equations." Last clause is a NEW lead: first-order (Hamilton-Jacobi)
 formulations of scalar cosmology write V in terms of a real function W(phi) — to be looked at when the loop comes back around.
 **Status.** Term 7 stays ASSUMED. Loop moves to term 12.
+
+## D2327 (28 Nov 2026) — Derivation loop, terms 12/13 (and the gauge group itself): the zoomed-out pattern "colour at the 3-fold point, weak force at the 2-fold point" is a published 4D construction with Standard-Model matter at the meeting point [CENTRE, research; 1 search + 1 fetch; literature result, not ours]
+Effectiveness checklist applied (zoom out; strongest evidence = a peer-reviewed construction rather than our analogy).
+**Literature (peer-reviewed: Grassi, Halverson, Shaneson, Taylor, "Non-Higgsable QCD and the Standard Model spectrum in F-theory", JHEP 01 (2015) 086,
+arXiv:1409.8295; fetched, sections I-V read, VI-VII truncated).**
+- In four-dimensional N = 1 F-theory, gauge factors can be forced by the geometry ("non-Higgsable"): SU(3), SU(2), SU(3) x SU(2), and E6, E7, E8 among others.
+- Non-Higgsable SU(3) comes from a Kodaira type IV fibre; SU(2) from a type III fibre (or type IV with monodromy). These "do not admit a weakly coupled type
+  IIB description" — they are intrinsically order-one-coupling seven-branes described geometrically.
+- Where a type IV and a type III brane meet, the matter is exactly (3,2), 3, 2, 1 — "precisely the set of SU(3) x SU(2) representations needed for the
+  standard model matter fields" (sec. IV.B) — and the meeting point carries an E6 singularity.
+- A non-Higgsable QCD sector "does not require stabilization at a special locus in moduli space: a generic point will suffice."
+- Not supplied there: hypercharge embedding (Mordell-Weil or GUT, not explicit), chirality (needs G-flux), number of generations in the part read,
+  gaugino condensation / Kahler stabilisation.
+- [standard classification, from memory — to be verified against a table] Kodaira types II, IV, IV*, II* have J = 0, i.e. the fibre's tau = rho; types III
+  and III* have J = 1728, tau = i. The paper as fetched does not state the tau values; this identification is the classification's, not the paper's.
+**What it does to our picture.** The pattern of D2319 (rho ladder SU(3) -> E6 -> E8; i ladder SU(2) -> SO(8) -> E7) is not only an analogy: its bottom rungs,
+SU(3) on a rho-type brane and SU(2) on an i-type brane with Standard-Model matter where they cross and E6 at the crossing, exist as a 4D N = 1 geometry.
+That is a candidate HOST for Branch B that answers, in one object: the gauge group (checklist E1, was INPUT), control at order-one coupling (term 13: the
+description is geometric), why colour and weak sit at different special points, and where an E6 comes from.
+**What it does not do.** (a) It is a class of geometries, not our model: no inflation sector, no dark sector, no numbers. (b) Hypercharge and three
+generations are not delivered in what I read. (c) It is a different visible sector from v4's unified D7 stack with flux 9: alpha_s by unification, the
+threshold, the proton lifetime and the soft-mass chain would all have to be redone, and gauge unification is not automatic. (d) Stabilisation by
+E-type condensates (D2319) is not discussed in it. (e) The tau = rho / i assignment must be checked before it is used in any statement.
+**Status.** Term 13 (control at rho): OPEN -> CANDIDATE host in the 4D literature. Term 12: unchanged (COND on Branch B) but the host now exists in 4D.
+Checklist E1 gauge group: INPUT -> INPUT with a geometric candidate. The branch choice (term 8) sharpens: Branch B = "non-Higgsable Standard Model" class.
+**Next.** Verify the Kodaira J-values from a source; read sections VI-VII of 1409.8295 (generations, hypercharge, their explicit model); then ask the one
+question that decides whether Branch B can carry our fitted numbers: does any model in that class have the lepton/neutrino structure (charged leptons
+reading rho, neutrinos reading i) or is that incompatible.
