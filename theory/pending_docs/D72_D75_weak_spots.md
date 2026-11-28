@@ -25366,3 +25366,20 @@ coefficients as functions of that field are therefore the next object, and they 
 one-loop function on the lattice, with the two knots as special points). One function family again; not computed.
 **Ledger.** Row 10: OPEN -> FAIL for the sudden version; requirement = continuous coefficients A(S)/B(S). Row 9 (visible) stays a candidate only
 together with that requirement.
+
+## D2363 (28 Nov 2026) — Danny 16:11: "wouldn't the stabiliser be the cube within Metatron's cube, the thing we established as the observer effect?" — what the record says, and the lead it gives [CENTRE, record check + reasoning; no search, no computation; a LEAD, not a result]
+**Record (grep first).** D139: Metatron's cube was Danny's picture for the Twist's history; computed result then: the field space is a disk with a cusp and a
+2-torus; "no 13-circle (Metatron's cube) structure appears in any equation ... recorded as interpretation, not prediction". D1590: "observer effects as
+nodes" — a ladder of discrete values, one node per level; a measurement picks the node. Shape ladder (21 Nov): torus -> pyramid -> CUBE, where the cube is
+the three-torus along which the SHAPES (the tau's) and the SIZES (the T's) are exchanged (mirror symmetry).
+So the record does not contain "the cube inside Metatron's cube = the observer effect" as an established statement; it contains the three pieces above.
+**Where Danny's sentence lands exactly.** The stabiliser holds the SIZES. The rolling field is a SHAPE/coupling. D2362 just showed the size-holder cannot
+be independent of the rolling field: its coefficients must follow it continuously. The one object in our ladder whose job is to tie sizes to shapes is
+the cube. And "observer effect = a node that picks one value out of a ladder" is what a stabiliser does: it pins a size. So, as a reading:
+stabiliser = the pinning node, living on the cube where sizes meet shapes. Consistent with the record's pieces; not derived.
+**The lead it gives (concrete).** If sizes and shapes are tied through the cube, the stabiliser's coefficients are functions on the SAME lattice as the
+potential. The standard form of such a coefficient [from memory, not looked up this tick] goes as a power of the eta function of the shape/coupling,
+whose size falls as exp(-pi y/12) toward infinity and equals 0.80 at rho — so the coefficient ratio is automatically LARGER at the infinity end and smaller
+at rho, which is the direction D2362 requires (about 430 -> 190 visible, 1,200 -> 190 dark). The size of the effect needs one exponent and the
+starting point y*, neither fixed here. Lockable test once the exponent is read from the literature: does ONE exponent reproduce both required ranges?
+**Status.** Ledger row 10: requirement unchanged; a candidate form for the continuous coefficients is named. Nothing claimed.
