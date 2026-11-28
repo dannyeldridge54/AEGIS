@@ -25720,3 +25720,22 @@ Each pair is ONE string: m units of the fundamental string bound to n units of t
 | 8 the single string | one lattice point; at the source only the fundamental one | identity (this note) |
 | container | the sizes held around all of it | FAILS as built during the first use (D2362, D2370) |
 The chain is unbroken from level 8 to level 3 except for one exponent at level 5. It has two real gaps: the container, and a carrier at level 1.
+
+## D2373a (28 Nov 2026) — pp / CORRECTION to D2373 consequence 2 ("r and the tilt relation measure p") — r does NOT read the exponent; and that makes the inflation predictions more robust, not less [CENTRE, correction; record D1588 re-read; reasoning from its formula; no search, no run]
+**What I wrote:** for Phi = u^p the plateau coefficient becomes 7.2983 x p, "so r and the tilt relation measure p".
+**What the record says (D1588, derived there):** for a plateau V = V_top (1 - A e^(-beta psi)), r = 8/(beta^2 N^2) and n_s = 1 - 2/N - 3/(beta^2 N^2):
+"the plateau coefficient A DROPS OUT — only the dimension enters r". Changing Phi changes A only (for any Phi with a non-zero slope at the plateau value,
+V = Phi(u) approaches its plateau with the SAME power 1/y^2 and coefficient A x [u Phi'/Phi]). So at leading order r and the n_s(N) relation are the same
+for EVERY allowed Phi. My sentence was wrong.
+**Corrected consequences.**
+1. The leading inflation predictions (r = 4.4e-4 at our tilt and e-fold count; the bridge relations of term 3) do not depend on the one remaining
+   founding assumption. They need only: the source power 3/2 (which sets the approach power, hence beta) and Phi having a slope at the plateau. That is a
+   stronger statement than the model has made so far: r is a prediction of "source power + one torus", not of the choice Phi = u.
+2. Where the choice of Phi DOES show: (i) the coefficient A, i.e. where on the plateau the observed scales sit (through it the fitted tilt C and the
+   e-fold count shift slightly); (ii) the END: near a knot u -> 0, and V = u^p is an ordinary bowl with a mass only for p = 1 (flatter than any bowl for
+   p > 1, a cusp for p < 1). Our reheating chain uses exactly that mass (curvature = 1/4 of the height, D1641; T_R, D1637).
+3. So the exponent is not a free dial either: "the knots are ordinary resting points with a mass" selects p = 1 within the power family (for a general
+   Phi: a finite non-zero slope at u = 0). That is a regularity condition, not a derivation, but it is one sentence and it is physical.
+**Founding step, restated.** Assumed: (a) the energy is scale-free and uses at most two traced derivatives (lemma -> Phi(u)); (b) the knots are ordinary
+massive resting points (-> Phi linear at small u). Neither is derived from an action; both are now explicit, and r does not depend on (b).
+**Ledger.** The five "absolute levels" of D2373 become four numbers (V_top, V_Lambda, b, the thread's position) plus two stated conditions (a), (b).

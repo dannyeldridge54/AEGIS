@@ -137,7 +137,7 @@ One tile of the lattice has three special points; everything in the table above 
 | Piece | Standing |
 |---|---|
 | The lattice, its two knots, the function E and its zeros | derived / computed (terms 1–4) |
-| F as the form of the potential | **assumed** — but the function inside it is forced by one torus, its symmetry and the source power 3/2 (D2369); the 3/2 is the literature's power for the coupling's leading correction (D2372); by a lemma (D2373) any scale-free potential with at most two traced derivatives is a function Φ(u) of u = y²|∇ ln E|² alone; what stays assumed is Φ linear — one exponent, readable from r |
+| F as the form of the potential | **assumed** — but the function inside it is forced by one torus, its symmetry and the source power 3/2 (D2369); the 3/2 is the literature's power for the coupling's leading correction (D2372); by a lemma (D2373) any scale-free potential with at most two traced derivatives is a function Φ(u) of u = y²|∇ ln E|² alone; what stays assumed is Φ linear near the knots ("the knots are ordinary massive resting points"); r and the n_s–N relation do NOT depend on that choice (corrected D2373a: the plateau coefficient drops out of r, D1588) |
 | First use: inflation, stops at ρ | computed; n_s fitted with one tilt; r = 4.4e-4 predicted |
 | Second use: the Reverse Thread | computed and published; level with a constant on Planck PR4, ahead on SPT/ACT; weakest measured part |
 | V_top, V_Λ | inputs |
@@ -161,7 +161,7 @@ The function is a sum over single strings, one per lattice point: E(S, 3/2) = Σ
 | 2 Matter and forces | what sits at the knots and at the crossings | fitted / conditional |
 | 3 Heat | the first use ends at ρ and reheats | computed |
 | 4 First use | inflation: the roll along one torus from the source | computed; r predicted |
-| 5 The energy | V = Φ(u) | lemma + **one assumed exponent** |
+| 5 The energy | V = Φ(u) | lemma + one regularity condition (knots are ordinary massive resting points); r independent of it |
 | 6 The function | forced by the source profile, one torus, two knots | demonstrated |
 | 7 The lattice | all strings at once | identity |
 | 8 The single string | one lattice point; at the source, the fundamental string alone | identity |

@@ -457,7 +457,7 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 ## Gap ledger (28 Nov, 16:10 — D2360)
 | # | Gap | Class today |
 |---|---|---|
-| 1 | Why the potential has this function | reduced (D2369): the function is forced by one torus + its two knots + the source power 3/2; the 3/2 is the literature's leading-correction power (cited, D2372); by a lemma (D2373) any scale-free potential with at most two traced derivatives is a function Φ(u) of the one quantity u = y²|∇ ln E|²; still assumed: Φ linear (one exponent p = 1, readable from r) |
+| 1 | Why the potential has this function | reduced (D2369): the function is forced by one torus + its two knots + the source power 3/2; the 3/2 is the literature's leading-correction power (cited, D2372); by a lemma (D2373) any scale-free potential with at most two traced derivatives is a function Φ(u) of the one quantity u = y²|∇ ln E|²; still assumed: Φ linear near the knots (a regularity condition); r does NOT depend on it (D2373a) |
 | 2 | The two heights | inputs by construction |
 | 3 | The thread's start (1 in 100) | null — tuned; Danny's reading (D2364, interpretation): not a dial but the observer's position on the line, "you are here" |
 | 4 | The thread's carrier | FAIL for every modulus of the fold: sizes (D1906b), the i-side shape (pinned by flux, D2377); requirement: its own torus on the dark side |
@@ -485,3 +485,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2374–D2375: one threshold for portal and mixing works with a linear splitting (ε ≈ 1.4e-9, inside the allowed strip at every mass); dark-photon map was already scored on 19 Nov — correction. Untested 23.
 - D2376 file sweep: A13 basin map already computed (69% → i, 31% → ρ); F7 is a recorded MISS + FIT, not untested. Untested 21.
 - D2377: the thread's proposed carrier U₃ fails the flux check (no nonzero flux leaves it flat); the second use needs its own torus.
+- D2373a: correction — r does not read the exponent (plateau coefficient drops out, D1588); r depends only on the source power and one torus. D2378: the function = a sum over single strings (three tie at ρ, two at i); chain from now to the single string written.
