@@ -404,3 +404,10 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - Batch C — the keystone: the potential's origin together with holding the volume.
 - Batch D — tadpole, exotics, control, dark-sector carrier: one yes/no each.
 - Then regenerate the fit card once.
+
+## Status updates after Batch A (D2315, 28 Nov)
+- I4 running of the running: LIMIT-OK (beta_s = -2.6e-5). I7 isocurvature leak from the axion offset: HAVE (<= 6e-8 of the power). I13 kination: not applicable to v4.
+- J6 scalars through BBN: HAVE (23 MeV; field negligible). E6, E7, E10, E16, E17, F12, F13: SM (heavy scalars decouple at 1e-7).
+- I12/I18 reheating: constraint recorded — inflaton decay must be weaker than gravitational strength (v4's D7 channel satisfies it).
+- K2 dark-matter mass: now MISS — 12.8 GeV used the non-supersymmetric count, but with v4's own heavy-neutrino scale the superpartners are present; recount needed (expected 5-11 GeV).
+- Totals: fails 7 (was 6); untested 30 (was 43).

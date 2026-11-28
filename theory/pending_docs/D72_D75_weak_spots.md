@@ -24337,3 +24337,19 @@ loops kept producing corrections instead of progress.
 chi2 = 3.37, 7 within 1 sigma, 9 within 2; all 7 limits satisfied. Without Btilde: ln L = -10.60, chi2 = 21.2. Pulls: alpha_s 0.00, n_s +0.02, running
 +0.53, dNeff +0.32, theta12 +1.03, delta_CP -0.02, m_tau +0.43, w0 +0.83, wa +1.02 (w0, wa estimate-level: correlation ignored). Dials 12 vs 9 two-sided
 numbers: consistency, not evidence. Engine ADOPTED C (1.25e-6) is not the optimum once all terms are in; 1.1e-6 is. Fit card: bridge/UFE_BEST_FIT_2026-11-28.md.
+
+## D2315 (28 Nov 2026) — Batch A: the untested rows that need no new data, one lock, one run [CENTRE, COMPUTED under PREREG_D2315; estimates labelled]
+(A key-name syntax error was caught by the compile check before anything executed; fixed; the batch then ran once.)
+| Item | Row | Result | Verdict |
+|---|---|---|---|
+| A1 running of the running | I4 | beta_s = -2.6e-5 (C = 1.1e-6), -2.8e-5 (1.25e-6); alpha_s -9.6e-4; N* 50.24 | LIMIT-OK (far below any sensitivity) |
+| A2 e-fold shift from the axion offset | I7 | stored D1606 runs: |delta N| <= 1.0e-3 for offsets up to 3e-2 (noise-limited, non-monotonic); scaled to the physical 1e-4: delta N <= 1.1e-8, i.e. <= 6e-8 of the power | PASS — no measurable isocurvature leak |
+| A3 kination | I13 | v4's chain has no kination epoch (reheating by inflaton decay); kination belonged to the older Twist model | not applicable to v4 |
+| A4 reheating from the inflaton's own mass [ESTIMATE] | I12, I18 | m = 4.9e12 GeV; with full gravitational-strength decay T_R = 3.8e9 GeV — 4x the adopted 8.94e8 and 1.3x ABOVE the gravitino box 3e9 | MISMATCH by the rule: the decay must be weaker than gravitational strength by >= 1.6 in rate; v4's D7 channel (3.7e8) is, so the chain is consistent only through that channel. Not a failure; a constraint now written down |
+| A5 scalars through BBN [ESTIMATE] | J6 | lightest modulus decays at 23 MeV (lifetime 2.8e-3 s); dark-energy field is 7e-36 of the radiation at 1 MeV | PASS |
+| A6 which count sets the dark-matter mass [ESTIMATE] | K2 | portal decoupling temperature: 8.7e4 GeV (M = 1e10), 3.0e7 GeV (M = M_N = 1.84e11), 8.7e8 GeV (M = 1e12); scalars at 2.5e5-7e5 GeV | MISS pending recount: with v4's own M_N the superpartners are in the bath, so the locked 12.8 GeV (non-supersymmetric count) is not self-consistent; the supersymmetric count gives 5-11 GeV (KLZ). Needs its own lock (MSSM chemical potentials) |
+| A7 heavy-scalar decoupling | E6, E7, E10, E16, E17, F12, F13 | (m_W/m_scalar)^2 = 1.0e-7 | SM-equivalent: these seven rows close as SM |
+**Net.** 13 rows change status: 10 closed (I4, I7, I13, J6, E6, E7, E10, E16, E17, F12, F13 -> closed; that is 11), 1 constraint recorded (I12/I18), and
+1 NEW MISS (K2: the dark-matter mass). Counting honestly: fails go from 6 to 7; untested from 43 to 30.
+**Remaining untested (30) need either data tables (current dark-photon / direct-detection limits; stellar and supernova bounds), a model decision (branch A
+or B), or their own derivation; none can be closed by arithmetic. They are assigned to batches B-D or to a data batch that needs Danny's OK for downloads.**
