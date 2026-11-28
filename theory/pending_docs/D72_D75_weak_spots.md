@@ -24605,3 +24605,22 @@ Checklist E1 gauge group: INPUT -> INPUT with a geometric candidate. The branch 
 **Next.** Verify the Kodaira J-values from a source; read sections VI-VII of 1409.8295 (generations, hypercharge, their explicit model); then ask the one
 question that decides whether Branch B can carry our fitted numbers: does any model in that class have the lepton/neutrino structure (charged leptons
 reading rho, neutrinos reading i) or is that incompatible.
+
+## D2328 (28 Nov 2026) — Host check H1: the rho / i assignment of the gauge ladders verified from the fibre table; what the non-Higgsable Standard-Model paper does and does not deliver [CENTRE, research; 2 fetches]
+**Verification (was "from memory" in D2327).** [lecture notes, Weigand, "TASI lectures on F-theory", arXiv:1806.01854, sec. 2.1 and the Kodaira table, fetched]
+Stated there: E6 stack: tau = e^{i pi/3}, monodromy Z3; E7: tau = i, Z4; E8: tau = e^{i pi/3}, Z6; SO(8): tau ARBITRARY, Z2. Table rows read: type III has
+ord(f) = 1, ord(g) >= 2 (SU(2)); type IV has ord(f) >= 2, ord(g) = 2 (SU(3)). [derived from those orders] J = 4f^3/(4f^3 + 27g^2): for type IV, f^3
+vanishes faster than g^2, so J -> 0, i.e. tau = rho; for type III, g^2 vanishes faster than f^3, so J -> 1 (j = 1728), i.e. tau = i. CONFIRMED:
+colour's brane sits at rho and the weak brane at i.
+**Correction to the ladder as written in D2319 and UFE v5.** SO(8) is NOT an i-rung: it exists at any coupling (it is Sen's generic case). Correct ladders:
+rho: SU(3) (type IV) -> E6 (IV*) -> E8 (II*);  i: SU(2) (type III) -> E7 (III*);  SO(8): any tau. (v4's rank 6 = SO(8) is therefore the generic rung,
+consistent with D2320's reading of inflation as motion along Sen's branch.)
+**Rest of arXiv:1409.8295 (sections VI-VII, conclusions; fetched).** Delivered: anomaly cancellation in the minimal chiral model gives, per generation,
+(3,2)_1 + (3bar,1)_-4 + (3bar,1)_2 + (1,2)_-3 + (1,1)_6 — "precisely a generation of standard model fermions", hypercharges included. NOT delivered:
+the number of generations (N is free; set by G-flux, of which there are "extremely many" choices); an explicit massless hypercharge U(1); absence of
+exotics; whether geometric non-Higgsability survives in 4D physics; anything on gaugino condensation or Kahler stabilisation. The authors list all of
+these as open. A non-Higgsable E6 broken by brane flux is mentioned as a possibility only.
+**Consequence for Branch B.** The host gives the gauge group, the representation content of one generation with correct hypercharges, and control —
+and it leaves open exactly the items that are ALSO open in v4 (three generations, hypercharge masslessness, exotics, stabilisation). So adopting it does
+not lose anything v4 had derived at that level, but it does not close those rows either. It also has no right-handed neutrino in the minimal set
+(the singlet listed is the charged-lepton singlet), which matters for the next question (H2: where leptons and neutrinos read their modulus).
