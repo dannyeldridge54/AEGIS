@@ -24508,3 +24508,24 @@ correlation, and they flattered the model. The full likelihoods already on the P
 while CPL gains 11-12. Those two rows are removed from the fit card and replaced by the R2 table. Checklist row L2: "~1 sigma" -> "behind CPL by 9-11 in
 chi2 on PR4 CamSpec; ahead of LCDM by 5-7 on the SPT/ACT sets". Lesson (checklist point 2 again): the measured answer was on the PC the whole time.
 **Not in run 1:** dark-photon exclusion curves (no table found yet), the neutrino global fit with correlations, gravity rows (verdicts only).
+
+## D2324 (28 Nov 2026) — Best data for the open dials: the finished full-likelihood runs on the PC settle the tilt, and confirm two other numbers [CENTRE; read from existing PC results, no new computation]
+Effectiveness checklist written (bridge/EFFECTIVENESS_CHECKLIST.md) and applied: step 2 (already done?) and step 4 (strongest evidence).
+From ufe_data/weave_pc/results (Weave model with one quantity freed, full Planck PR4 HiLLiPoP or SPT-3G + DESI DR2 + DES-Dovekie):
+| Freed quantity | Best-fit value the data choose | Our model's value | chi2 change from freeing it |
+|---|---|---|---|
+| n_s (Planck PR4) | 0.9707 | 0.9698-0.9706 at C = 8.0e-7; 0.9729 at 1.1e-6; 0.9745 at 1.25e-6 | — |
+| n_s (SPT-3G) | 0.9684 | same | +0.03 (no gain: 1856.38 vs 1856.35) |
+| running (Planck PR4) | -0.0007 | -0.0010 | — |
+| sum of neutrino masses (Planck PR4) | 0.0604 eV | 0.0588 eV | — |
+| sum of neutrino masses (SPT-3G) | 0.0615 eV (D2169-78) | 0.0588 eV | +0.27 (no gain) |
+(Minimiser best fits, no error bars; reference LCDM CamSpec n_s = 0.9653, CPL HiLLiPoP n_s = 0.9696.)
+**Consequences.** (1) TERM 9: the full likelihoods want n_s = 0.968-0.971. SERAPIS v3's original tilt C = 8.0e-7 (n_s 0.9698-0.9706) is the right setting.
+My D2314 "optimum" C = 1.1e-6 came from the compressed SPA+DESI number 0.9728 — weaker evidence — and the engine's ADOPTED 1.25e-6 (n_s 0.9745) is worse
+still. Correction: v5.1 model point uses C = 8.0e-7; n_s 0.9698, r 4.3e-4 (D2313 scan values). (2) The locked forward prediction P5 (n_s = 0.9745, D2268)
+was made at the worse setting; it stays locked as written and will probably fail; a NEW forward lock for v5.1 is owed (n_s 0.970, r 4.3e-4). (3) Running and
+the neutrino mass sum: when freed, the data land next to our fixed values and freeing them buys nothing — two quiet confirmations already on disk.
+(4) Thread amplitude u_i: 0.08-0.17 across runs, consistent.
+**What the best data sets are, term by term (so nothing is fetched twice).** Tilt, running, neutrino mass sum, dark energy: the PC's full CMB+BAO+SN
+likelihood runs (done). Threshold/alpha_s, tau mass, neutrino angles: PDG 2026 package (installed). Dark matter: LZ 2024 curve (stored, hashed). Dark photon:
+exclusion curves — the only table still missing. Structural terms 7, 12, 13: no data set can settle them.

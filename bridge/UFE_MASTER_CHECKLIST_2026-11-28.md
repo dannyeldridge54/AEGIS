@@ -1,5 +1,7 @@
 # UFE master checklist — everything the equation has to be measured against (28 Nov 2026)
 
+**Before any work on this list: read `bridge/EFFECTIVENESS_CHECKLIST.md` (10 lines).**
+
 **Why this exists (Danny, 11:06):** one single list, nothing left out, whether or not we have dealt with it yet, so we stop coming back with "oops".
 
 **How it was built.** Merged from: the observation ledger (70 rows), the test battery (about 100 tests), the gap table rows 1-100 (D2289, D2291, D2293, D2295, D2296, D2299), UFE v4 inputs I1-I8, the twin-ladder filters and bridges, the 12 forward locks (D2268, D2268b), the engine checks (K1-K10, G1-G6), Danny's layered-scalar package (13 gap-register items + 7 + 12 audit items), and a final pass adding standard tests that were in none of those lists (marked NEW).

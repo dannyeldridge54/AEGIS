@@ -50,7 +50,7 @@ Four-dimensional N = 1 supergravity on a type IIB six-fold-twisted fold (Z6-II c
 | 6 | Dark-matter mass 12.811 GeV | **COMPUTED** (given the portal) | recount with superpartners | identical in both counts (D2318) |
 | 7 | WHY V has the species-gradient form | **ASSUMED** — the one founding step | r = 4.6-5.4e-4; a derivation | not derived; proved: cannot be the F-term of any modular W(S) (D2317) |
 | 8 | S as the field that rolls (Branch A) vs frozen (Branch B) | **OPEN choice** | future r: ~5e-4 (A) | A is the scored model; B is the structural candidate |
-| 9 | Tilt C = 1.1e-6 | **FITTED** to n_s | n_s = 0.9729 vs 0.9728 ± 0.0029 | +0.02σ |
+| 9 | Tilt C = 8.0e-7 (v5.1; was 1.1e-6) | **FITTED** to n_s | full CMB likelihoods on the PC with n_s freed prefer 0.9707 (Planck PR4) and 0.9684 (SPT-3G); ours 0.9698-0.9706 | inside both; the compressed value 0.9728 that pulled C to 1.1e-6 is the weaker evidence (D2324) |
 | 10 | Plateau height V∞^{1/4} = 4.9e15 GeV | **INPUT** (sets A_s) | — | — |
 | 11 | Threshold B̃ = −3.54 | **FITTED**; can be an integer count | α_s = 0.1180; count the vector-like doublet pairs (1 or 3) | 0.00σ fitted; −0.3σ / +0.55σ for the integer versions (D2316) |
 | 12 | V_stab(T): holding the volume | **OPEN** | stabiliser ≥ 5.7e12 GeV during inflation | v4 as built: 1.6e8 (fails). E6+E8 on the constant-coupling fold: 5e15 (Branch B only) |
