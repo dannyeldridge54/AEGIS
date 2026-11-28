@@ -24931,3 +24931,17 @@ coupling grows, with the exceptional enhancement only at the end. That is a sing
 SU(3)/SU(2) (monodromy conditions); matter at the crossing in this ansatz; how small eps is at our plateau point (eps maps to e^{-pi y}-type; not computed).
 **Status.** Term 8 condition softened: the tuned start is "a geometry with a Sen-type regime", but the Standard-Model branes need not be absent from it.
 Volume during the roll: still no stabiliser in hand.
+
+## D2344a (28 Nov 2026) — CORRECTION to D2344 item 2 and to row 12's wording: "no stabiliser in hand during the roll" was too strong [CENTRE, pp; own notes D2317/D2320 + the fibre list of D2345; no search, no computation]
+**What I wrote:** on the plateau only SO(8)-type stacks are allowed, they have equal exponents, so no racetrack.
+**What is true:** D2320's "all stacks SO(8), equal exponents" is a property of the exact CONSTANT-coupling K3 family. A weak-coupling (Sen-type) regime
+allows every perturbative stack: I_n fibres (SU(N), Sp(N)) and I_n* fibres (SO(2n+8), dual Coxeter 2n+6) — 1710.09374 lists exactly these as the
+weak-coupling-compatible series. So a Kallosh-Linde racetrack from two such stacks is geometrically allowed during the roll.
+**So the requirement is D2317's, unchanged:** two condensing stacks with ranks >= 9 on a cycle of size ~20 (m_sigma >= 5.7e12 GeV; 74% of the scanned
+population qualifies), unmagnetised (gauge function f = T with NO dilaton term — otherwise the racetrack pushes on S and spoils the plateau: a new, explicit
+condition), with W0 tuned separately.
+**What blocked it in v4 and whether that still applies:** the rank budget of the Z6-II folds (hidden groups up to about Sp(6), tadpole; D2047). The candidate
+host is a different geometry; larger condensing ranks are routinely used in the type IIB / F-theory stabilisation literature [from memory, e.g. explicit
+constructions with SO(24)/Sp(24)-class stacks — NOT re-checked this tick]. Whether a geometry carries the Standard-Model crossing, a Sen-type regime AND two
+rank >= 9 spectator stacks within its tadpole is not shown.
+**Corrected status, term 12 during the roll:** OPEN with a concrete, geometrically allowed requirement (was: "no stabiliser in hand").
