@@ -1,0 +1,56 @@
+{
+  "fit_label": "exploratory effective-center GLS to public KiDS-1000 Blind C PeeE bandpowers; not official likelihood",
+  "source_file": "bp_KIDS1000_BlindC_with_m_bias_V1.0.0A_ugriZYJHKs_photoz_SG_mask_LF_svn_309c_2Dbins_v2_goldclasses_Flag_SOM_Fid.fits",
+  "data_vector": "PeeE",
+  "n_bins": 120,
+  "n_tomographic_pairs": 15,
+  "effective_ell_min": 118.44199221588069,
+  "effective_ell_max": 1266.4427302657955,
+  "covariance_block": "COVMAT[80:200,80:200] under FITS extension ordering PneE then PeeE",
+  "model": "(A_pair+B_pair*ln(ell/300)) * [1+epsilon*cos(2*pi*ln(ell/300)/ln(q)+phase)]",
+  "smooth_null": {
+    "chi2": 113.97087991098181,
+    "linear_parameters": 30,
+    "dof_nominal": 90
+  },
+  "profile_fit": {
+    "epsilon": -0.1,
+    "q": 2.9150040526354255,
+    "phase_rad": 2.2443402732430697,
+    "chi2": 106.76679091910525,
+    "delta_chi2_vs_smooth": 7.20408899187656,
+    "linear_parameters": 30,
+    "dof_nominal": 87,
+    "optimizer_success": true,
+    "optimizer_message": "Optimization terminated successfully.",
+    "naive_delta_AIC_alt_minus_null": -1.2040889918765743,
+    "naive_delta_BIC_alt_minus_null": 7.158386236469596
+  },
+  "q_1p6_profile": {
+    "epsilon": -0.09999999989040774,
+    "phase_rad": 2.205232099546489,
+    "chi2": 108.0798635332529,
+    "delta_chi2_vs_smooth": 5.891016377728903
+  },
+  "relaxed_amplitude_sensitivity_abs_epsilon_le_0p5": {
+    "epsilon": 0.16568892685840728,
+    "q": 2.8963448295589083,
+    "phase_rad": 5.367561481014133,
+    "chi2": 105.46096013847142,
+    "delta_chi2_vs_smooth": 8.509919772510386
+  },
+  "sampling_resolution": {
+    "unique_band_centres": 8,
+    "median_delta_ln_ell": 0.3385062751387844,
+    "approx_log_sampling_nyquist_q": 1.9679896712693985,
+    "q_for_two_cycles_across_range": 3.269941068778483
+  },
+  "limitations": [
+    "Blind C summary product; do not interpret as unblinded cosmological constraints.",
+    "Uses effective band centres only; official bandpower windows/response are not applied.",
+    "Does not include KiDS CAMB/HMcode, redshift-shift, intrinsic-alignment, calibration, or official scale-cut likelihood modules.",
+    "The affine baseline per tomographic pair is descriptive and is not a \u039bCDM prediction.",
+    "Frequency scan incurs a look-elsewhere effect; delta-chi-square is not a calibrated detection significance.",
+    "This fit tests only the log-periodic subtemplate; the lattice mass tower and Weyl coupling are not constrained by it."
+  ]
+}

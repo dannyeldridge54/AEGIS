@@ -1,0 +1,107 @@
+{
+  "specification_version": "1.0",
+  "model": "Layered-scalar lensing model — conditional canonical scalar tower",
+  "status": "not_run",
+  "physical_fit_status": "blocked_pending_inputs",
+  "validated_physics_claim": false,
+  "scope": "A proposed internally consistent test branch, conditional on assumptions below. This specification does not derive the branch from the supplied higher-dimensional action and does not represent a completed physical fit.",
+  "selected_branch": {
+    "name": "4D Einstein-frame canonical scalar tower with universal conformal matter coupling",
+    "assumptions": [
+      "The effective theory is four-dimensional, in the Einstein frame, with positive canonical kinetic terms for the scalar eigenmodes.",
+      "Matter couples universally through a conformal metric A(Q)^2 g_ab; the mode charges beta_k are defined in the normalization used by the conditional closure.",
+      "Perturbations are linear, subhorizon, and quasistatic over the fitted range, with the scalar propagators represented by the stated Yukawa factors.",
+      "The reference Newton constant and slip convention are fixed as specified: eta = Phi/Psi and Sigma = mu(1+eta)/2.",
+      "There is no independently added nonminimal F(Q)R Weyl response, free phenomenological Weyl tower, or unmodeled anisotropic stress in this branch.",
+      "The direct Weyl response Sigma_star = 1 is conditional on these assumptions and the stated G_star normalization; the original higher-dimensional action has not been shown to reduce to this closure."
+    ],
+    "conditional_closure": {
+      "scalar_propagator_factor": "x_k(k,a) = k^2 / (k^2 + a^2 m_k^2)",
+      "weighted_response": "B(k,a) = sum_k beta_k^2 x_k(k,a)",
+      "effective_force": "mu_star(k,a) = 1 + 2 B(k,a)",
+      "slip_convention": "eta_star(k,a) = Phi/Psi = (1 - 2 B(k,a)) / (1 + 2 B(k,a))",
+      "weyl_response": "Sigma_star(k,a) = mu_star(1 + eta_star)/2 = 1",
+      "scope_note": "These are conditional linear-response equations, not results derived from the incomplete higher-dimensional action."
+    }
+  },
+  "alternative_branches_not_combined": [
+    {
+      "name": "Nonminimal-curvature scalar-tensor branch",
+      "status": "not_selected",
+      "reason": "Requires an explicit F(Q)R action and its own variational and perturbation derivation; its Weyl response must not be stacked onto the selected conformal closure without derivation."
+    },
+    {
+      "name": "Free phenomenological Weyl tower",
+      "status": "not_selected",
+      "reason": "An independent observable-level ansatz, not derived from the selected universal conformal branch or the supplied action."
+    }
+  ],
+  "parameter_blocks": [
+    {
+      "block": "geometry_and_reduction",
+      "parameters_or_inputs": ["D", "delta", "internal manifold and metric", "finite-group generator actions", "quotient and warped volume", "boundary/interface data", "localized curvature terms"],
+      "treatment": "required inputs; freeze before physical fitting"
+    },
+    {
+      "block": "tower",
+      "parameters_or_inputs": ["node count N", "interval length or physical tower scale", "q_lat or node locations", "finite-volume weights", "boundary conditions", "kinetic and mass operators", "source location", "normalized mode overlaps"],
+      "treatment": "derive masses m_k and charges beta_k from a specified reduction and boundary problem; benchmark values are not measurements"
+    },
+    {
+      "block": "matter_coupling_and_stability",
+      "parameters_or_inputs": ["matter frame", "A(Q)", "beta_site or beta_k normalization", "radion stabilization potential", "ghost/tachyon checks"],
+      "treatment": "required before defining physical priors or interpreting parameters"
+    },
+    {
+      "block": "optional_DSI_extension",
+      "parameters_or_inputs": ["epsilon_fr", "q_osc", "phase", "pivot k_star", "activation redshift and width"],
+      "treatment": "set epsilon_fr = 0 in the primary tower test; add only as a separately predeclared nested test with null-scan calibration"
+    },
+    {
+      "block": "cosmology_and_survey",
+      "parameters_or_inputs": ["baseline cosmological parameters", "primordial spectrum and transfer function", "growth/nonlinear prescription", "redshift distributions", "intrinsic-alignment model", "shear calibration", "baryonic treatment", "scale cuts", "band-power response/windows", "data vector and full covariance", "nuisance priors and likelihood configuration"],
+      "treatment": "use exact pinned release and reproduce its baseline before adding the tower"
+    }
+  ],
+  "priors": {
+    "status": "not_specified",
+    "note": "No physical priors are invented here. Priors must follow the selected theory parameterization and the pinned survey release, and must be documented before fitting."
+  },
+  "required_inputs_before_fit": [
+    "A complete covariant action, field content and consistent variational boundary/interface prescription.",
+    "A declared internal geometry, quotient action, representations/parities, and dimensional reduction fixing the four-dimensional normalization and canonical modes.",
+    "A stabilized background and explicit 4D matter-frame/conformal coupling derived or clearly adopted as an effective model.",
+    "A physical interval/tower scale, boundary conditions, discretization prescription, mode masses, normalized overlaps, and demonstrated stability/convergence.",
+    "A pinned survey likelihood/release with its response-window matrix, covariance, scale cuts, nuisance model and priors, redshift distributions, and cosmological/nonlinear configuration.",
+    "A reproducible end-to-end forward model for growth, projection, and released bandpowers, plus baseline reproduction and injection/recovery/null calibration."
+  ],
+  "fit_plan": [
+    "Freeze the branch, conventions, geometry, action, boundary conditions, and parameterization.",
+    "Derive and validate the reduced theory, tower spectrum, mode overlaps, stability, and GR/decoupling limits.",
+    "Reproduce the pinned survey baseline without the new tower.",
+    "Forward-model the same data vector through the official response/windows and full covariance, with the same survey nuisances and scale cuts.",
+    "Compare the smooth baseline and tower extension on identical inputs; report likelihood and posterior/profile intervals only after priors are declared.",
+    "Test identifiability, parameter recovery, null calibration, prior sensitivity, and robustness before unblinding or making physical claims."
+  ],
+  "current_blockers": [
+    "No explicit internal manifold, finite-group action, quotient volume, or complete dimensional reduction.",
+    "Incomplete variational action and unresolved scalar-versus-fermion identity for chi.",
+    "No derived stabilization, 4D matter coupling, physical tower scale, or absolute mode-overlap normalization.",
+    "No microscopic discrete-scale-invariance law or justified mapping between q_lat and q_osc.",
+    "The nonminimal-curvature and free Weyl-tower closures are alternatives, not part of this selected branch.",
+    "No complete survey-windowed physical forward model and official nuisance/likelihood inputs are configured in this package."
+  ],
+  "existing_exploratory_fit": {
+    "status": "exploratory_summary_statistic_only",
+    "dataset": "KiDS-1000 Blind C PeeE bandpowers, 120 entries across 15 tomographic pairs, matching 120x120 covariance block",
+    "method": "effective-band-centre profile fit with pair-specific affine baselines and a shared log-periodic template; does not use the official band-power response or full cosmological/survey nuisance likelihood",
+    "smooth_null_chi2_nominal_dof": "113.97 / 90",
+    "free_q_amplitude_bound_profile_chi2_nominal_dof": "106.77 / 87",
+    "free_q_profile_parameters": {
+      "epsilon_at_bound": -0.1,
+      "q": 2.915,
+      "phase_radians": 2.244
+    },
+    "interpretation": "Not a physical fit, detection, posterior, physical constraint, or fit of tower masses or Weyl coupling; amplitude is on the imposed bound and frequency/phase inference is poorly supported by eight distinct effective band centres."
+  }
+}

@@ -1,0 +1,12 @@
+parameter,value,meaning
+N,8,number of layer sites
+q,1.6,ratio of adjacent interval lengths
+a0,1.0,base interval length; code units
+Ltotal_over_a0,43.07257600000001,sum of geometric intervals
+m5_times_a0,0.2,bulk scalar mass in base-spacing units
+epsilon,0.05,log-periodic matter-power amplitude
+phase,0.0,log-periodic phase
+kstar_times_a0,1.0,reference wavenumber product
+alphaW_total,0.1,total assumed Weyl-mode coupling strength
+redshift,0.5,illustrative evaluation redshift
+scale_factor,0.6666666666666666,scale factor at illustrative redshift
