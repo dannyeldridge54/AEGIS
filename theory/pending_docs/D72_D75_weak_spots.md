@@ -25347,3 +25347,22 @@ different parent. Row 10 (hand-over): both sizes jump upward at arrival (14%, 33
 family (D2360); for the hidden stacks it is the standard enhancement chain, assumed here, not looked up this tick.
 **Not shown.** That these parent stacks exist in one geometry with the Standard-Model pair; matter on them (they must be matter-free to condense);
 the dark cycle's fate; the dynamics of the hand-over.
+
+## D2362 (28 Nov 2026) — Ledger row 10: the energy of a SUDDEN stabiliser hand-over — FAIL [CENTRE, COMPUTED under PREREG_D2362, one run; a rough hand estimate preceded the lock (disclosed)]
+End-state potential evaluated where the parents leave each modulus, minus its minimum, against the inflation energy V_inf = 1.64e-11 (Planck units):
+| cycle | size left by the parents -> end-state minimum | energy released | ratio to V_inf |
+| visible | 17.28 -> 19.65 | 4.3e-7 | 26,000 |
+| dark | 31.15 -> 41.30 | 6.0e-9 | 370 |
+FAIL by the rule fixed in the lock: a sudden hand-over would release tens of thousands of times more energy than inflation had. Lowering the overall
+strength of the stabiliser until the release equals V_inf (factor 0.0062) drops the visible parent's mass to 1.9e12 GeV — below the 5.7e12 needed. So
+D2361's partial success and a sudden hand-over cannot both be true. The FAIL stands.
+**What it forces (requirement, not a fix).** The cycle sizes must NOT jump at arrival: the minimum has to move continuously. With the groups fixed by the
+pattern that means the coefficient ratio is not a constant but changes along the roll — from about 430 to 190 for the visible cycle and from about 1,200 to
+190 for the dark cycle [hand arithmetic from the minimum formula, not a locked number]. That is physically reasonable in kind (the coefficients are
+functions of the very field that is rolling) but it is a function we do not have, and D2351's "one shared ratio" is then a statement about the END state only.
+**Step back (pattern).** The pattern keeps saying the same thing at every junction: nothing jumps between the source and the knots — the branes deform
+(D2360), the stabilisers must deform with them, and the one quantity that carries the deformation is the rolling field itself. The stabiliser's
+coefficients as functions of that field are therefore the next object, and they are the same kind of object as the threshold of term 11 (a
+one-loop function on the lattice, with the two knots as special points). One function family again; not computed.
+**Ledger.** Row 10: OPEN -> FAIL for the sudden version; requirement = continuous coefficients A(S)/B(S). Row 9 (visible) stays a candidate only
+together with that requirement.

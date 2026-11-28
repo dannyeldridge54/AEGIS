@@ -474,3 +474,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 | 16 | 24 untested rows | need a spectrum, a table or a PC run |
 | 17 | Evidence | three distinctive predictions; wait for experiments |
 - D2361 (ledger 9–10): PARTIAL — visible cycle held during the roll by the parent stacks (3.1e14 GeV); dark cycle too light (4.4e11 GeV); hand-over jumps 14% / 33%.
+- D2362 (ledger 10): FAIL for a sudden hand-over (energy release 370–26,000 × V_inf); requirement: stabiliser coefficients continuous in the rolling field.
