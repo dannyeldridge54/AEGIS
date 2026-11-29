@@ -28755,3 +28755,9 @@ Where it touches our record (fact vs analogy):
 - FACT (D2589): in the 13-layer cascade the early layers are already met by upstream derivations; only later layers cut — structure is fixed first, finer choices later.
 - STANDARD PHYSICS, same direction: the symmetry-breaking sequence (string/compactification -> electroweak -> QCD confinement -> nucleosynthesis -> atoms -> chemistry) adds bound structure step by step.
 - ANALOGY ONLY: chemistry and life are emergent from the low-energy laws, not further folds of the compact geometry; total entropy rises while local structure grows. Test idea for later: count distinct bound structures per epoch and check for a stepped (layer-like) growth law.
+
+## H-D2591 (HYPOTHESIS, Danny 11:10) — the vortex unfolding of the element table
+Danny: positive and negative poles plus the magnetic fields of all interacting particles produce a vortex; the vortex gives birth (like the Big Bang) and that is the unfolding of the periodic table.
+Supported parts: the heaviest elements (r-process: gold, platinum, uranium) come from spinning, strongly magnetised events — neutron-star mergers, collapsars, magnetorotational supernovae; star formation runs through rotating, magnetised collapse (accretion discs, jets).
+Not supported as stated: the table's order is set by proton number and nuclear binding/shell structure (strong + weak forces under heat and density), not by magnetism; the CMB shows no global rotation of the universe (tight limits), so a single cosmic vortex at the Big Bang is disfavoured.
+Test idea: for each element, the share made in rotating/magnetised sources vs non-rotating ones (BBN, steady stellar burning, s-process) — check whether the vortex share rises in steps with atomic number (e.g. jumps at the r-process peaks A ~ 80, 130, 195).
