@@ -69,6 +69,43 @@ def _lattice(x, y, R=120):
 def _strings():   # fitter: the Fourier series; tester: the direct sum over single strings (D2378)
     return (lambda x, y: E32(x, y)), (lambda x, y: _lattice(x, y))
 
+def _eta_abs(x, y, nmax=200):
+    """|eta(S)| by its product: q^(1/24) prod (1 - q^n), q = exp(2 pi i S)."""
+    import cmath
+    q = cmath.exp(2j * math.pi * complex(x, y)); p = cmath.exp(2j * math.pi * complex(x, y) / 24)
+    for n in range(1, nmax + 1):
+        p *= (1 - q ** n)
+    return abs(p)
+
+def _L_closed(knot):
+    """-ln(y |eta|^4) at the knots from the exact Gamma-function values of |eta|."""
+    if knot == 'i':
+        eta = math.gamma(0.25) / (2 * math.pi ** 0.75); y = 1.0
+    else:
+        eta = 3 ** 0.125 * math.gamma(1 / 3) ** 1.5 / (2 * math.pi); y = math.sqrt(3) / 2
+    return -math.log(y * eta ** 4)
+
+@tool('threshold_weight', 1e-10, lambda k: {'knot': 'i' if k % 2 else 'rho'})
+def _thr():       # fitter: the q-product for eta; tester: the closed Gamma-function values (term 11's weights E_i, E_rho)
+    P = {'rho': (0.5, math.sqrt(3) / 2), 'i': (0.0, 1.0)}
+    return (lambda knot: -math.log(P[knot][1] * _eta_abs(*P[knot]) ** 4)), (lambda knot: _L_closed(knot))
+
+@tool('laplace_eigenvalue', 2e-5, lambda k: {'x': round(0.07 + 0.11 * (k % 8), 3), 'y': round(0.9 + 0.17 * (k % 11), 3)})
+def _lap():       # fitter: y^2 (E_xx + E_yy) / E by finite differences; tester: 3/4 exactly (s(s-1) at s = 3/2)
+    def f(x, y, h=1e-3):
+        e = E32(x, y)
+        return y * y * (E32(x + h, y) + E32(x - h, y) + E32(x, y + h) + E32(x, y - h) - 4 * e) / (h * h) / e
+    return f, (lambda x, y: 0.75)
+
+@tool('knot_is_critical', 1e-7, lambda k: {'knot': 'rho' if k % 2 else 'i'})
+def _crit():      # fitter: 1 + |grad ln E| at the knot; tester: 1 (the gradient vanishes there by the lattice's symmetry)
+    P = {'rho': (0.5, math.sqrt(3) / 2), 'i': (0.0, 1.0)}
+    def f(knot, h=1e-5):
+        x, y = P[knot]; l = lambda a, b: math.log(E32(a, b))
+        gx = (l(x + h, y) - l(x - h, y)) / (2 * h); gy = (l(x, y + h) - l(x, y - h)) / (2 * h)
+        return 1.0 + y * math.hypot(gx, gy)
+    return f, (lambda knot: 1.0)
+
 def run(name, args):
     """Returns (fit, test, verdict). PASS = fitter and tester agree within tolerance; VOID = they disagree (nothing may build on it)."""
     t = TOOLS[name]; f = float(t['fit'](**args)); c = float(t['test'](**args))

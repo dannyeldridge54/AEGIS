@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "Field Toolkit",
-  "version": "0.2 (29 Nov 2026)",
+  "version": "0.3 (29 Nov 2026)",
   "note": "Seeded from UFE_EQUATION_v5 and the D-notes. Standings are copied, not improved."
  },
  "items": [
@@ -12,7 +12,13 @@
    "statement": "The lattice has exactly two special points: rho (three-fold) and i (two-fold).",
    "status": "DERIVED",
    "source": "theorem; D2304",
-   "needs": []
+   "needs": [],
+   "tool": {
+    "name": "knot_is_critical",
+    "args": {
+     "knot": "rho"
+    }
+   }
   },
   {
    "id": "fn.e32",
@@ -328,7 +334,14 @@
     "fn.e32"
    ],
    "value": 0.75,
-   "tol": 1e-09
+   "tol": 1e-09,
+   "tool": {
+    "name": "laplace_eigenvalue",
+    "args": {
+     "x": 0.3,
+     "y": 1.4
+    }
+   }
   },
   {
    "id": "fn.forced",
@@ -628,6 +641,25 @@
    "needs": [
     "lay.edge"
    ]
+  },
+  {
+   "id": "for.weights",
+   "section": "forces",
+   "title": "Threshold weights at the knots",
+   "statement": "E_i = 1.05469, E_rho = 1.03352 from L = -ln(y |eta|^4); they follow from the one-torus backward construction with no input.",
+   "status": "COMPUTED",
+   "source": "D2371; UFE v5 row 11",
+   "needs": [
+    "geo.knots"
+   ],
+   "value": 1.0546882809956717,
+   "tol": 1e-09,
+   "tool": {
+    "name": "threshold_weight",
+    "args": {
+     "knot": "i"
+    }
+   }
   }
  ]
 }

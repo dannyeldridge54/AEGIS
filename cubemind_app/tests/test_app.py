@@ -71,7 +71,7 @@ def test_forwarded_requests_need_a_token(tmp_path):
 
 # ---- toolkit
 def test_toolkit_loads_and_orders():
-    k = Toolkit(PACK); s = k.summary(); assert s['items'] >= 45 and s['with_tool'] >= 5
+    k = Toolkit(PACK); s = k.summary(); assert s['items'] >= 50 and s['with_tool'] >= 8
     pre = k.prerequisites('inf.r'); assert pre.index('fn.e32') < pre.index('pot.form') < pre.index('pot.plateau')
 def test_toolkit_blocks_building_on_failed_steps():
     k = Toolkit(PACK); ok, bad = k.usable('inf.r'); assert not ok and 'hold.plateau' in bad and 'pot.form' in bad

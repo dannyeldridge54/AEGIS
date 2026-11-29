@@ -5,13 +5,13 @@
    "n": 1,
    "what": "Numbers loop: compute, check a second way, file with a fingerprint",
    "state": "running",
-   "how": "4 tools; every result PASS or VOID; nothing is deleted"
+   "how": "8 tools, each with an independent second method; every result PASS or VOID; nothing is deleted"
   },
   {
    "n": 2,
    "what": "Field Toolkit: the whole field as saved items with standing, prerequisites and source",
    "state": "running",
-   "how": "23 items seeded from the equation document; target: every row of it"
+   "how": "52 items in 10 subsets; 8 can be re-checked by a tool"
   },
   {
    "n": 3,
