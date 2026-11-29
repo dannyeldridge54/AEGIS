@@ -26521,3 +26521,20 @@ is complete, and obstacle (iv) — staying light — is not a separate worry for
 **Verdict for the home of the second use: still NULL, now with the one logged candidate struck.** Requirement restated: a field with its own
 lattice whose potential is NOT fed by the volume's stabiliser — in practice an axion-like direction (protected by a shift symmetry), while our
 thread fits move along the other direction (D1644). That mismatch is the open point of term 18, unchanged.
+
+## D2413 (29 Nov 2026) — pp: can the second use run along the PROTECTED (axion) direction of the dark torus? Already answered in the record: no (D1795). One new arithmetic line, labelled a coincidence. NULL [CENTRE; own notes first (lines 17564-17634: D1788 -> D1793 -> D1795); arithmetic by hand; no search, no locked run]
+**The idea (from D2392a's requirement).** The only directions safe from the volume stabiliser's mass are axion-like. The dark stack's coupling is
+the size field of the dark cycle (line 25745), whose axion the function's own ripple lifts by a factor e^(-2 pi x 40.3).
+**Already done (checklist line 2 — this time read BEFORE writing).** D1795, locked, 21 Nov: an axion with the dark-energy height and the dark
+cycle's decay constant (0.022 M_P) has mass 64 times today's expansion rate; it began oscillating at redshift about 15 and behaves like matter,
+not like dark energy. Staying frozen would need a decay constant of 1.4 M_P. Verdict FAIL; "Lambda computed from the dark cycle" was WITHDRAWN.
+Nothing here reopens that.
+**The one new line (arithmetic, mine; a coincidence until shown otherwise).** Taking the height from OUR function instead of a generic instanton:
+the ripple of the potential along the axion at size y is (4/3)(2 pi y) x 8 pi / (2 zeta(3) y^1.5) x e^(-2 pi y) of the plateau; at y = 40.3 that
+is 13.8 e^(-253.2). Times the inflation height (1.64e-11 M_P^4) it gives 2.4e-120 M_P^4 — 3.4 times the observed dark-energy density
+(7.2e-121). An exact match would need y = 40.49 against v4's 40.3 (0.5%).
+Look-elsewhere, roughly: the needed exponent is 251.8; the model offers about six natural exponents (2 pi and 2 pi / N times 20.15 and 40.3);
+landing within 0.6% of one of them by chance is of order 5%. Not evidence. And by D1795 the object with this height is an oscillating field,
+i.e. a small matter-like component, not the dark energy.
+**Verdict: NULL for the home of the second use.** The protected direction is too stiff to be dark energy (D1795); the unprotected one is not
+protected (D2392, D2392a). Term 18 stays: shape from the function, heights input, no carrier.
