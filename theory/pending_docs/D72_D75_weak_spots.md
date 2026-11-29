@@ -27609,3 +27609,13 @@ stricter; D2468's OUT OF REACH unchanged.
 **Reading.** If v4's string scale is its own data-fixed unification scale, the D-term during inflation is small for the aligned cycle (0.6%) and modest even for the others (7-15%);
 at the MSSM scale it would dominate. So v4's low unification scale (D1767) is what keeps the visible SU(2) D-term from spoiling inflation — a cross-sector consistency, not a fit.
 D2487 (running, M_s = 1e16) is the conservative case: it overstates the D-term by (1e16/6.8e15)^4 x 25/28.9 = 4.0x relative to this.
+
+## D2487 (29 Nov 2026) — the visible SU(2) D-term in the two-field run: the aligned cycle (4,-2,6,-3) is SAFE; (7,1,0,0) is UNSAFE — through r, not n_s [CENTRE, COMPUTED; PREREG_D2487 locked first; one run, 2 x ~105 s]
+Result (field_tests/results/d2487_dterm.json; M_s = 1e16 GeV, A = 0.548 in F units; vs D2454 nsr_pi):
+- (4,-2,6,-3): n_s 0.95810 / 0.96205, r 4.438e-4 / 3.637e-4 at N* = 50 / 55; shifts dn_s -2.7e-5 / -1.5e-5, dr -0.07% / -0.08% -> **SAFE**. Total e-folds 71.0 (D2454: 69.5).
+- (7,1,0,0): n_s 0.95825 / 0.96222, r 3.900e-4 / 3.199e-4; dn_s +1.2e-4 / +1.5e-4, dr -12.2% / -12.1% -> **UNSAFE** (r rule). Total e-folds 92.7.
+As disclosed for the verdicts; the failure mode was NOT as expected (I predicted an n_s shift; the D-term instead lengthens inflation by ~23 e-folds and moves N* to
+smaller y, lowering r by 12%, with n_s almost unchanged).
+**Reading.** At the conservative M_s = 1e16 (4x the D-term of v4's data-fixed scale, D2488), a visible SU(2) on a cycle aligned with the roll leaves n_s and r untouched; a
+misaligned cycle changes r beyond the rule. Combined with D2483 (SUSY at rho on varrho = 3/4 cycles) and D2488: the candidate vacuum survives inflation IF the SU(2) cycle is
+aligned like (4,-2,6,-3) — a concrete target for the ABb Standard Model scan.
