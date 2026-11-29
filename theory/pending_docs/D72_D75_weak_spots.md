@@ -26700,3 +26700,19 @@ zeta ~ 4e-7, under 1% of the observed amplitude (well under 1e-4 of the power). 
 **Verdict: the light copy is NOT a problem at this inflation scale** — "light" matters only through quantum wander, and the wander is tiny because H is
 ~1e-6 M_P. D2422's tension (no copy is both heavy and at s*) therefore does not block D2417's candidate; heaviness was a stricter requirement than needed.
 Term 12 owes ONE thing now: the racetrack's coefficients forming continuously over the last few e-folds (D2362's function), and the copy's literature home.
+
+## D2425 (29 Nov 2026) — research hints for term 12's one missing piece: a racetrack switched on by the rolling coupling [CENTRE, LITERATURE; 2 searches + 2 fetches; nothing computed]
+**Hint 1 — the flux route exists in print, with a sign that matters.** D7-brane gauge kinetic function with worldvolume flux: f = T - f_F S (hep-th/0609211,
+eq. 2.65), f_F = (1/2) x (flux x flux x triple intersection numbers), quantised through integer charges Q; the real coupling is g^-2 = Re T - f_F Re S, and
+"the dilaton dependence is often ignored in the literature". So D2424's kappa is -f_F: a racetrack that switches ON as the coupling rolls in (y: 60 -> 3.6)
+needs f_F < 0, and its size is set by flux integers and intersection numbers, not chosen freely. Catch (stated in the same paper): the usual setup puts NO
+flux on the condensing stack, and flux on a condensing stack tends to bring charged matter and a D-term — whether condensation survives is the open point.
+**Hint 2 — the threshold route, modular (closer to our pattern).** One-loop threshold corrections make the condensate's prefactor depend holomorphically
+on other moduli; in the worked D3-D7 example the dependence is through theta functions and the Eisenstein series E_2 of a torus's shape (hep-th/0502001,
+2f = rho - (1/4 pi^2) log theta_1(phi, U); delta(U) contains E_2(U)). For a modulus that is the coupling itself, the same kind of threshold is a modular
+function of S. Reading (NOT computed): a threshold of the Dedekind-eta type, prefactor ~ |eta(S)|^(2 b'), behaves like exp(-pi b' y / 6) at large y —
+exactly D2424's exponential ramp, with kappa fixed by a group-theory coefficient b' rather than free; near the knots it departs from a pure exponential.
+That makes the ramp the same KIND of object as term 11's threshold, as D2362 guessed.
+**What to test next (owed, each its own lock):** (a) D2424's result (running) tells which a kappa range works; (b) translate that range into f_F (flux route)
+or b' (threshold route) and ask whether small integers land there; (c) the eta-type ramp itself in D2418's model, replacing the exponential.
+Sources: arXiv:hep-th/0609211 (D7-brane fluxes, f = T - f_F S), arXiv:hep-th/0502001 (threshold corrections to volume stabilisation, E_2 / theta-function prefactor).
