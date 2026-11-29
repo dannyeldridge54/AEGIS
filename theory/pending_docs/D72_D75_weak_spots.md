@@ -26177,3 +26177,9 @@ So the literature's joint function, taken alone, fails where the postulate passe
 held. What would rescue the joint picture: an extra term that lifts the lower plateau (the order-1 shape term does not involve the size, so it cannot),
 or a start that is already inside the basin of the knot.
 **Owed:** the basin question — from which starts on the rank-three space does the roll reach the rho-line resting point at all (a map like D1605).
+
+## D2399a (29 Nov 2026) — addendum: the last two cases of the two-field roll (same run, nothing rerun)
+| case | e-folds | how it stopped | where | 50 e-folds before the stop |
+| C (size free, start t = -2) | 174+ | RUNAWAY, same track as A and B | y = 2000, t = 7.6, F = 0.336 | r = 1.0e-3, n_s = 1.023 |
+| A with the scheme constant c = 5 | 158+ | RUNAWAY, same track | same end | r = 7.3e-4, n_s = 1.019 |
+All four free-size cases join one track and run out; the constant c does not change that. Verdict of D2399 (FAIL) unchanged.
