@@ -27562,3 +27562,17 @@ structure moduli" (ch. 2 outline); eq. 2.18 defines U^I, T^I from radii with b_I
 Reading (from memory, flagged): the tree potential is V ~ e^(-phi_4) [sum_a N_a |Z_a| - Re Z_O6] = e^(-phi_4) sum_a N_a (|Z_a| - Re Z_a) after tadpole
 cancellation, ~ (1/2) sum N_a Re Z_a theta_a^2 for small angles — the D-term, quadratic in the angle, as D2470 assumed; its prefactor in Einstein-frame units is
 what decides M_s vs M_P, not settled. Triangulation status: 1 of 3 threads (structure), scale open.
+
+## D2485 (29 Nov 2026, pp — counts as Loom tick 2's work) — the D-term's scale: it is the brane tension (string scale), so D2470's M_s^4 estimate has the right form [CENTRE, LITERATURE; 1 search + 1 fetch]
+Source: hep-th/0107138 (Blumenhagen-Körs-Lüst-Ott, "The Standard Model from stable intersecting brane world orbifolds"), eq. 3.7 (string frame, toroidal):
+V(phi, U_2^I) = e^(-phi) [ sum_a N_a prod_I sqrt((n_a^I U_2^I)^2 + ((m_a^I + U_1^I n_a^I)/U_2^I)^2) - 16 prod_I U_2^I ], i.e. e^(-phi)(sum N_a |Z_a| - Re Z_O6); from the DBI
+action with tension T_p (eqs. 3.9-3.10), the slope "set by this tension, which is proportional to the string scale"; on the Z3 orbifold (frozen shapes) local RR
+cancellation <-> SUSY <-> vanishing NS-NS tadpoles (eq. 4.13). No small-angle / FI expansion in the paper.
+**What it settles.** With RR tadpoles cancelled, sum N_a Re Z_a = Re Z_O6, so V = e^(-phi) sum N_a (|Z_a| - Re Z_a) ~ e^(-phi) sum N_a Re Z_a theta_a^2 / 2: the energy is the
+brane TENSION times the angle squared — a string-scale (M_s^4-type) energy, not M_P^4. D2470's estimate (V_D ~ M_s^4 theta^2, comparable to V_inf at M_s ~ 1e16 GeV) has
+the right form; its O(1) prefactor (g_s, volumes) is still not fixed. Triangulation: 2 threads (structure D2484 + scale here); third (a computation of the prefactor
+in Einstein frame) owed.
+**For v4.** Along x = 1/2 the angle of a varrho = 3/4 SU(2) cycle is 0.11-0.21 rad during the roll (D2483), so this tension energy is ~1-2% of the stack's tension
+during inflation and zero at rho — it adds a term that VANISHES at our vacuum and grows away from it, i.e. a second pull toward rho of string-scale strength.
+Whether it is smaller than the plateau needs M_s and the prefactor.
+Sources: arXiv:hep-th/0107138.
