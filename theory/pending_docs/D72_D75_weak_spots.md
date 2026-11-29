@@ -28365,3 +28365,14 @@ claim in the v6 file now matches its D-note — NOT that v6 is complete. v6 stan
 - OBSTRUCTIONS: (1) volume hold — hidden U(4) with N_f = 2 needs a bidoublet meson vev (RISK; cure = hidden divisor with no chiral visible intersection, a CY not a torus); (2) Delta N_eff
   vs the 0.687 TeV wino — TENSION (D2547); (3) the tilt needs chi > 0 while published chiral LVS models have chi < 0 (TENSION, D2538a).
 - OPEN: V5 prefactor, V6/V7 the one fold, V10 DM mass (input), V16 other moduli checks, V17 hold term (reading), C0 along the roll, light-family masses and CKM.
+
+## D2549 (29 Nov 2026) — geometry grown in the engine, no download: 363 distinct Calabi-Yau threefolds (invertible Landau-Ginzburg / weighted-P4 hypersurfaces, exponents <= 9); 7 pass layer 1 (chi = +4..+14): chi = 6, 12, 14 [CENTRE, COMPUTED; PREREG_D2549_GEOMETRY_GROWER]
+Danny 08:29-08:31: walk up the ladder of shapes and check them against each other; "put these in the engine and get stabilizing geometries".
+Method (tools/geometry/cy_grower_d2549.py): W = Fermat / chain / loop blocks on 5 variables, charges q = A^{-1}(1..1), CY condition sum q = 1; Euler number by Vafa's LG-orbifold formula,
+summed in closed form chi = d sum_U prod_{i in U}(-1/q_i)/lcm(den_U)^2. Validation (lock rule) PASSED: quintic -200, P(1,1,1,1,2)[6] -204, P(1,1,2,2,2)[8] -168.
+**Layer 1 survivors (chi in +4..+14), weights [d]:** chi = 14: (8,9,4,21,7)[49]; chi = 12: (16,6,5,9,18)[54], (17,7,63,21,18)[126], (7,63,11,27,18)[126], (13,17,6,54,18)[108];
+chi = 6: (12,15,13,10,25)[75], (8,5,11,12,9)[45]. Positive chi is rare in this family (7 of 363) — exactly the region the tilt asks for.
+**Lock limitation found (no rerun):** the lock's mirror check compared W^T orbifolded by its own J; the true Berglund-Huebsch mirror orbifolds W^T by the DUAL group G^T, which is generally
+larger, so the 179/363 "pass" rate does not test the chi values (they passed the independent validation). Recorded; the mirror test needs the dual-group construction.
+**Next layers (not run):** layer 2 (a del Pezzo divisor not met by the visible stacks) needs each survivor's toric data (the Newton polytope of W and its triangulation) — the next piece of the
+grower; layer 3 (room for the MSSM stacks in the D7 charge budget) needs the second Chern class and intersection numbers; layers 4-5 then go on the engine.

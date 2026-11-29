@@ -573,3 +573,12 @@ One set = one lock, one run, one D-note. The plan stops on its own only for: a d
 | 6 | V6, V7 | literature on the one missing fold | DONE (D2538): TENSION — tilt needs chi > 0, published chiral LVS models have chi < 0 (sign from memory: verify vs hep-th/0204254) |
 | 7 | V12 | independent referee pass | DONE: 5 rounds, round 5 NULL — BALANCED (D2548) |
 | 8 | new (referee) | V13 modulus mass + T_R + which modulus dominates (TABULATED D2541: 14-42 MeV / 2-5e4 GeV / 1e9 GeV for the three record masses; domination fails for the inflation-safe mass); V14 LSP/gravitino yield from modulus decay (D2542: light modulus OVERCLOSES, Omega h^2 1.7-5.1; requirement m_T >~ 1e6-1e7 GeV; gravitino channel not computed); V15 tau -> C_0 dark radiation; V16 T_hid and complex-structure moduli decays | queued |
+
+## GEOMETRY LADDER (29 Nov 2026, 08:31 — Danny: grow the shapes in the engine and check them against each other)
+| Layer | Filter | Status |
+|---|---|---|
+| 1 | chi = +4..+14 (tilt + string scale, D2537) | DONE (D2549): grower built, 363 CYs, 7 survivors (chi 6, 12, 14) |
+| 2 | a del Pezzo divisor the visible stacks do not meet (hold, D2536) | next: needs toric data per survivor |
+| 3 | room for the published MSSM stacks (D7 charges, c2, intersections) | queued |
+| 4 | volume ~1e4 held, modulus mass outside D2547's tension | queued (engine) |
+| 5 | F-theory lift with a constant-coupling fibre at rho | queued |
