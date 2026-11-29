@@ -42,6 +42,7 @@ def make_handler(app):
             if self.path == '/api/asks': return self._send(200, {'asks': st.asks(30, chat_only=True), 'roles': sorted(app['roles'])})
             if self.path == '/api/approvals': return self._send(200, {'approvals': st.approvals()})
             if self.path == '/api/toolkit' and app.get('toolkit'): return self._send(200, app['toolkit'].export())
+            if self.path == '/api/plan': return self._send(200, app['plan']())
             self._send(404, {'error': 'not found'})
         def do_POST(self):
             ok, who, why = self._auth()

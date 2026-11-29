@@ -177,3 +177,17 @@ def test_private_network_sign_in(tmp_path):
     assert not A('127.0.0.1', {'tailscale-user-login': 'someone@else.com'})[0]          # not on the list
     assert not A('100.64.1.2', {'tailscale-user-login': 'danny@example.com'})[0]        # header not from this computer's forwarder
     assert not guard.authorise('127.0.0.1', 'pc.tail1234.ts.net', [], None, d, hosts, header_map={'tailscale-user-login': 'danny@example.com'}, allowed_logins=[])[0]
+
+def test_plan_view_and_settings_reload(tmp_path):
+    cfg = dict(DEFAULT_CONFIG, open_browser=False); (tmp_path / 'config.json').write_text(json.dumps(cfg))
+    app = App(tmp_path, None, post=lambda u, b, t: {'response': 'ok'}); port = app.serve()
+    try:
+        d = json.loads(_req(port, '/api/plan')[1])
+        assert len(d['steps']) >= 10 and d['goal'] and any(o['status'] == 'FAIL' for o in d['open_items']) and 'language' in d['roles']
+        assert _req(port, '/api/status', host='pc.tail9.ts.net')[0] in (401, 403)
+        new = dict(cfg, allowed_hosts=['localhost', '127.0.0.1', 'pc.tail9.ts.net'], roles={'language': {'kind': 'ollama', 'model': 'qwen3:8b'}}, learn_every_min=5)
+        time.sleep(0.05); (tmp_path / 'config.json').write_text(json.dumps(new)); import os; os.utime(tmp_path / 'config.json', (time.time() + 5, time.time() + 5))
+        assert app.reload_settings() and app.oncall.roles['language']['model'] == 'qwen3:8b' and app.engine.learn_every == 300
+        assert _req(port, '/api/status', host='pc.tail9.ts.net')[0] == 401        # host now known; still needs a token or sign-in
+        assert json.loads(_req(port, '/api/plan')[1])['roles']['language'] == 'qwen3:8b'
+    finally: app.stop()

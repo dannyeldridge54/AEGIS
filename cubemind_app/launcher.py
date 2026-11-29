@@ -37,6 +37,8 @@ class App:
         self.toolkit = Toolkit(Path(__file__).resolve().parent / 'core' / 'field_pack.json')
         self._post = post; self.restarts = {'engine': 0, 'oncall': 0}; self.started = time.time(); self.servers = []; self.port = None
         self._spawn_engine(); self._spawn_oncall()
+        try: self._cfg_mtime = (self.home / 'config.json').stat().st_mtime
+        except OSError: self._cfg_mtime = None
 
     def _spawn_engine(self):
         self.engine = Engine(self.store, self.ledger, autoplan=self.cfg.get('autoplan', True), toolkit=self.toolkit, learn_every_min=self.cfg.get('learn_every_min', 0)); self.engine.start()
@@ -53,10 +55,37 @@ class App:
         """Restart any part that has stopped. Called every few seconds by the supervisor."""
         if not self.engine.is_alive(): self.restarts['engine'] += 1; self.store.requeue_running(); self._spawn_engine()
         if not self.oncall.is_alive(): self.restarts['oncall'] += 1; self._spawn_oncall()
+        self.reload_settings()
+
+    def plan(self):
+        try: d = json.loads((Path(__file__).resolve().parent / 'core' / 'plan.json').read_text(encoding='utf-8'))
+        except Exception: d = {'goal': '', 'steps': []}
+        k = self.toolkit; open_items = [{'id': it['id'], 'section': it['section'], 'title': it['title'], 'status': it['status'], 'source': it.get('source', '')}
+                                        for it in k.items.values() if it['status'] in ('ASSUMED', 'OPEN', 'FAIL', 'CONDITIONAL')]
+        d.update(open_items=open_items, waiting=[a for a in self.store.approvals() if a['status'] == 'waiting'], quiz=self.store.score_summary(),
+                 trajectory=self.store.trajectory(14), models=self.oncall.models, roles={r: (c.get('model') or c.get('url') or '') for r, c in self.oncall.roles.items()})
+        return d
+
+    def reload_settings(self):
+        """Pick up edits to config.json without a restart: roles, allowed host names, sign-in list, learning interval."""
+        p = self.home / 'config.json'
+        try: m = p.stat().st_mtime
+        except OSError: return False
+        if m == getattr(self, '_cfg_mtime', None): return False
+        self._cfg_mtime = m
+        try: new = dict(DEFAULT_CONFIG); new.update(json.loads(p.read_text()))
+        except Exception: return False
+        self.cfg = new; self.oncall.roles = dict(DEFAULT_ROLES, **(new.get('roles') or {})); self.oncall.host = new['ollama']; self.oncall.models['checked'] = 0
+        self.engine.learn_every = new.get('learn_every_min', 0) * 60
+        if getattr(self, '_app', None) is not None:
+            self._app['hosts'][:] = new['allowed_hosts']; self._app['logins'][:] = new.get('tailscale_logins', []); self._app['roles'] = self.oncall.roles
+        return True
 
     def as_dict(self):
-        return {'store': self.store, 'devices': self.devices, 'hosts': self.cfg['allowed_hosts'], 'roles': self.oncall.roles, 'tools': tools.TOOLS,
-                'toolkit': self.toolkit, 'health': self.health, 'logins': self.cfg.get('tailscale_logins', []), 'models': lambda: self.oncall.models}
+        self._app = {'store': self.store, 'devices': self.devices, 'hosts': list(self.cfg['allowed_hosts']), 'roles': self.oncall.roles, 'tools': tools.TOOLS,
+                'toolkit': self.toolkit, 'health': self.health, 'logins': list(self.cfg.get('tailscale_logins', [])), 'models': lambda: self.oncall.models,
+                'plan': self.plan}
+        return self._app
 
     def serve(self):
         for addr in self.cfg['listen']:
@@ -68,8 +97,21 @@ class App:
         self.engine.stop_flag.set(); self.oncall.stop_flag.set()
         for s in self.servers: s.shutdown()
 
+def already_running(h):
+    """If another CubeMind is already serving from this data folder, return its address."""
+    try:
+        port = int((h / 'port.txt').read_text().strip()); import urllib.request
+        with urllib.request.urlopen(f'http://127.0.0.1:{port}/api/health', timeout=2) as r:
+            if b'loop' in r.read(): return f'http://127.0.0.1:{port}/'
+    except Exception: pass
+    return None
+
 def main():
+    url = already_running(home())
+    if url:
+        print('CubeMind is already running:', url); webbrowser.open(url); return
     app = App(); port = app.serve(); url = f'http://127.0.0.1:{port}/'
+
     print('CubeMind is running:', url, '\nData folder:', app.home, '\nClose this window to stop.')
     if app.cfg.get('open_browser'): threading.Timer(0.8, lambda: webbrowser.open(url)).start()
     try:
