@@ -26852,3 +26852,14 @@ to 29.5 (a kappa 0.5) as it pins the size and alters that extra energy.
 **Consequence.** D2424's PASS stands for what it tested (the size lands; the CMB window is not pushed at fixed path), but N*, n_s and r of the UFE must be
 recomputed WITH the copy's energy and the racetrack in — the single-field predictions (r = 4.4e-4 etc.) assume neither. a kappa near 1 disturbs least
 (+4.5 e-folds), 0.5 a lot (+29.5). Owed (next test step): n_s and r from the two-field model at a kappa = 1, and the shift in N* for our reheating.
+
+## D2434 (29 Nov 2026, hints loop tick 7) — why D2433's feedback is large: a modulus lighter than H cannot be integrated out [CENTRE, LITERATURE; 1 search + 1 fetch]
+**Source.** arXiv:1404.2275 (supersymmetric moduli stabilisation and high-scale inflation): the inflation energy shifts the stabilised modulus by
+delta rho ~ W_inf / m_rho (eq. 7), expanded in H / m_rho; integrating the modulus out corrects the inflaton potential at order sqrt(V)/m_rho (hybrid: a
+linear term that can change the slope at O(1) and move n_s) or V/m_rho^2 (chaotic); negligible only if the modulus is well above H. (Their own dimensional
+bookkeeping is loose; thresholds are order-of-magnitude.)
+**Bearing (lens).** Our copy at h = 0.1 has m^2/H^2 = 0.22 (D2394a) — below H, the opposite of that paper's safe regime. So its effect on the inflaton is
+not a small correction, which is what D2433 found (+6 e-folds from the copy's energy alone). D2423's "harmless" was about QUANTUM wander of the size and still
+stands; the CLASSICAL backreaction on the roll is not small. Consequence for tick 12's test: do the full two-field run (no integrating out), and report
+n_s, r against the single-field values.
+Source: arXiv:1404.2275.
