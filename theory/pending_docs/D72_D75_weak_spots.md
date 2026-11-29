@@ -26767,3 +26767,15 @@ m = 1: N = 13-42; m = 2: N = 25-84; m = 3: N = 38-126. So a once-magnetised cond
 **Tension to carry.** The hold needs rank >= 9-12 condensates anyway (D2317, D2344); 13-42 overlaps but sits above v4's ranks 6-7 and 12 — the same
 rank-budget pressure as before, now with a number for the switch-on.
 Sources: arXiv:0804.3229 (non-perturbative moduli superpotential with positive exponents).
+
+## D2429 (29 Nov 2026, hints loop tick 2) — where an eta-type threshold in the rolling coupling comes from: D-instanton sums [CENTRE, LITERATURE + one item from memory, flagged; 1 search + 1 fetch]
+**Fetched (arXiv:0806.3102, multi-instanton and string-loop corrections in toroidal orbifolds; first 100k of 611k characters read).** One-loop gauge thresholds
+in these type I / heterotic-dual orbifolds depend on the torus moduli T and U through lattice sums; the dilaton enters the gauge kinetic function linearly
+(k_a Re S) at that order. The NON-perturbative corrections are expected to depend on S, T_1, U_1 together and appear as sums over Hecke operators of an
+exponentiated form exp(2 pi M) — i.e. instanton sums in the dilaton that are organised like the T-dependent lattice sums.
+**From memory, NOT checked here.** In heterotic / type I duality the heterotic one-loop threshold ~ log|eta(T)|^4 Im T maps to a type I sum over Euclidean
+D1-brane instantons in the type I coupling; that is the standard way an eta-function of the coupling appears in a gauge threshold. To be checked before use.
+**Bearing on term 12 (reading).** An eta(S)-type switch-on (D2425 hint 2) is not a free invention: in this family it would be the D-instanton sum to the
+condensing group's coupling. At large Im S it is exp(-2 pi Im S x integer), i.e. D2424's exponential ramp with a kappa fixed by instanton charge — a
+second, independent way to get a fixed a kappa besides D2428's 4 pi m / N. Neither has been placed in OUR fold yet.
+Source: arXiv:0806.3102 (partial read).
