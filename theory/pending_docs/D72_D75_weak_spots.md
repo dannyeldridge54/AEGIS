@@ -26927,3 +26927,15 @@ all 0.18 sigma from the local value [code]. The copy is a second light field (D2
 converts, ~ (zeta_copy / zeta)^2 times O(1): with D2423's zeta_copy <~ 4e-7 against zeta = 5e-5, that is <~ 1e-4 [estimate]. The "modulated end" channel the
 record listed as untested (line ~24225) is therefore closed for the copy at this level; still open for any OTHER light field. **I6: no change (HAVE, null-type).**
 Source: arXiv:1905.05697.
+
+## D2439 (29 Nov 2026, hints loop tick 14) — H4 cosmic strings: never computed; now a bound with a number, and a constraint on the D2431 route [CENTRE, FIT (arithmetic in code) + LITERATURE; 1 search + 1 fetch]
+**Bounds.** CMB: G mu <~ 1e-7 (as cited in arXiv:2404.02705); NANOGrav 15-yr, revised for field-theory strings: upper 68% ends log10 G mu = -9.4 to -7.2 depending
+on the loop model (same paper; the older combined bound was ~1e-10).
+**Ours.** Our inflation scale from A_s = 2.1e-9 and r = 4.4-5.1e-4: V^(1/4) = 1.92-2.00e-3 M_P = 4.7-4.9e15 GeV [code]. If a U(1) were broken at the END of
+inflation at that scale (eta ~ V^(1/4)), a local string has G mu ~ eta^2 / (4 M_P^2) = 9.2e-7 [code; BPS tension 2 pi eta^2, reduced Planck units] — about 9 times
+the CMB bound and far above the pulsar bounds: EXCLUDED.
+**Bearing.** H4 moves from NONE to a requirement: no U(1) may be broken at the end of inflation near the inflation scale (or its strings must be unstable).
+That bites on D2431's route (an anomalous-U(1) D-term with a charged field holding the size): it is safe only if the charged field already has its vev
+DURING inflation (strings formed early and diluted), as in arXiv:hep-th/0503178's setup — not if the U(1) breaks as inflation ends. The copy route has no
+U(1) and makes no strings. Our record's other symmetry breakings (rank-9 condensates, dark U(1)) need the same check when they are placed. [reading]
+Sources: arXiv:2404.02705.

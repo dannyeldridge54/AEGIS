@@ -160,7 +160,7 @@
 | H1 | p → e⁺π⁰ | > 2.4e34 yr *file* | LIMIT-OK (1.6e35 yr) |
 | H2 | p → K⁺ν̄ (dimension-5) | bound | LIMIT-OK from literature formula: 1.3e35–2.7e36 yr for tan β 4–1 (D2358; M_HC = 1e16 GeV assumed) |
 | H3 | Monopoles | none | LIMIT-OK (diluted) |
-| H4 | Cosmic strings Gμ | bounds | NONE |
+| H4 | Cosmic strings Gμ | ≲ 1e-7 (CMB); PTA ~1e-10–1e-7 | REQUIREMENT (D2439): no U(1) broken at the end of inflation near V^1/4 = 4.8e15 GeV (would give Gμ ≈ 9e-7, excluded); copy route makes none |
 | H5 | Domain walls from the Z3 at rho | none / safe | COND |
 | H6 | Gravitino problem; late decays vs BBN | τ < 0.1 s | HAVE (1.4e-3 s) |
 | H7 | Moduli problem | m ≥ 30 TeV | HAVE |
