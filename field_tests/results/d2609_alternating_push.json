@@ -76,5 +76,31 @@
   "dN": 1.0,
   "category": "hold/flip-section",
   "hash": "10ea5a5727c4"
+ },
+ {
+  "m32": 5000000000000.0,
+  "mu": 0.0033297074850994926,
+  "delta": 0.0,
+  "k": 1.0,
+  "beta": 1.5,
+  "status": 1,
+  "N_end": 7.3741431345672455,
+  "held": 1.0,
+  "x_end_over_xmin": 0.9988071554767571,
+  "max_x_over_barrier": 0.9276060622909902,
+  "r_end": 0.0023432152022738917,
+  "r_max": 1.8078884527118863e-05,
+  "G2": false,
+  "freq_measured": 26.670115465330504,
+  "freq_pred": 56.34151887909385,
+  "zero_crossings": 21,
+  "G3": false,
+  "mirror_corr": -0.5437766094321339,
+  "ledger_max": 3744904482.1294346,
+  "ledger_median": 2.8034248311058365e-08,
+  "p0": 2.0,
+  "dN": 1.0,
+  "category": "hold/flip-section",
+  "hash": "f3de92b6565a"
  }
 ]
