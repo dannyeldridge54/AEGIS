@@ -27674,3 +27674,17 @@ A correctly designed test (new lock, shifts at N* = 50, 55 whenever the turnover
 **What is learned anyway.** (1) On the E_2 branch the D-term always creates a hilltop (because its slope falls as 1/y^3, slower than the plateau's 1/y^4): the plateau turns over at
 y_turn, with y_turn ~ 75 at v4's scale and ~600 at 4e15 GeV — so inflation must START below y_turn, a new initial-condition statement. (2) The control's n_s on the asymptotic E_2
 law is 0.980, far from v5's 0.959 — the E_2 branch's own n_s needs DUAL/HELIX's full function, not the asymptotic law [record check owed].
+
+## D2492a (29 Nov 2026) — correction: D2492 is VOID — its script used the wrong canonical field (phi = sqrt2 ln y instead of ln y / sqrt2) [CENTRE, CORRECTION]
+Found by hand-checking D2493's first output against D2491 (y* and r disagreed by factors 1.25 and 4): tools/bridge/e2dterm_d2492.py divided by sqrt2 (and 2) where its own comment
+says multiply. D2492's numbers (control n_s 0.980, y* 13.4, both "UNSAFE (SLOPE REVERSED)") describe a different Kähler weight and are withdrawn; its two qualitative statements
+(the D-term always makes a hilltop on the E_2 branch; the turnover sits far outside the window) are re-confirmed by D2493 below. D2491's analytic y* = 16.8 and r = 1.78e-4 were right.
+
+## D2493 (29 Nov 2026) — SU(2) D-term on the E_2 plateau, window-correct and normalisation-correct: UNSAFE at v4's scale 6.8e15 GeV (r -12%), SAFE at 4.0e15 GeV [CENTRE, COMPUTED; PREREG_D2493 + DEVIATIONS D1 (crash) and D2 (normalisation bug, D2492a); final run]
+Result (field_tests/results/d2493_e2dterm_window.json; plateau 1 - 5.2337/y^3, cycle (4,-2,6,-3), 1/alpha = 28.9):
+- control: y_end 2.76; N* = 50: y 16.82, n_s 0.96031, r 1.745e-4; N* = 55: y 17.36, n_s 0.96389, r 1.444e-4; V_inf^(1/4) = 3.72e15 GeV (matches D2491's analytic 16.8 / 1.78e-4).
+- M_s = 6.8e15 (A = 0.327): hilltop at y_turn = 75.5 (N = 4.1e4, far outside the window); dn_s -0.00095 / -0.00090, dr -11.6% / -12.0% -> **UNSAFE** (r rule).
+- M_s = 4.0e15 (A = 0.039): y_turn = 606; dn_s -0.00010 / -0.00009, dr -1.4% / -1.4% -> **SAFE**.
+As disclosed in the lock. **Reading.** On the U-inflaton (E_2) branch the visible SU(2) D-term, even on the best-aligned cycle, fails at v4's own data-fixed unification scale and passes at
+4e15 GeV: the U-branch package (D2490) needs M_s <~ 5e15 GeV [interpolating ~M_s^4: dr ~ -12% x (M_s/6.8e15)^4 < 10% for M_s < 6.5e15 — so the boundary is just below v4's scale;
+not run]. Also new: the E_2 asymptotic plateau's own n_s at N* = 50 is 0.960 (r 1.7e-4), close to v5's 0.959 — the U branch costs nothing in n_s, as D2305's DUAL/HELIX remark said.
