@@ -19,6 +19,18 @@
   "s_at_end": 3.27499998193103,
   "efolds_total": 97.74926536894077,
   "status": 1,
-  "seconds": 0.9922406673431396
+  "seconds": 0.9922406673431396,
+  "shift_vs_control": 29.47992363503115
+ },
+ "ak1.0": {
+  "a_kappa": 1.0,
+  "racetrack_on": true,
+  "efolds_cmb_to_end": 65.19224015900139,
+  "y_at_end": 2.2420287560792,
+  "s_at_end": 3.274999976613544,
+  "efolds_total": 72.72597144292419,
+  "status": 1,
+  "seconds": 14.72177767753601,
+  "shift_vs_control": 4.458700501917058
  }
 }

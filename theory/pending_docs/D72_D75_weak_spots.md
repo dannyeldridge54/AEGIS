@@ -26833,3 +26833,22 @@ threshold — order-1 (eta's log-derivative is E_2), the same object D2396 alrea
 1.385). So the literature says: a size held by its own lattice's modular function, with critical points at the knots, is standard at order 1; order 3/2 is ours.
 Counts as a finding (narrows the home search), not NULL.
 Source: arXiv:2605.05322.
+
+## D2433 (29 Nov 2026, hints loop tick 6 test step) — D2424 with feedback on the coupling: RELEVANT — the e-fold count moves by 4.5-29.5 [CENTRE, COMPUTED; PREREG_D2433 locked before the run; one run, 16 s]
+Two dynamical fields (coupling u = ln y, size s), V = F_S + F_S s^-3 + h F_T(s) + R(u) K (s - s*)^2, end at eps = 1; CMB point = where the single-field path
+had 55 e-folds left.
+| case | e-folds CMB point -> end | shift vs control | y at end | s at end |
+|---|---|---|---|---|
+| control (racetrack off) | 60.73 | — | 2.221 | 3.661 |
+| a kappa = 0.5 | 90.21 | +29.48 | 2.242 | 3.27500 |
+| a kappa = 1.0 | 65.19 | +4.46 | 2.242 | 3.27500 |
+**Verdict by the lock: RELEVANT** (|shift| far above 0.5 e-fold for both). The end-point flag also fires — but in the control too: with the size's energy
+counted in H, every run ends at y = 2.22-2.24, not 3.60.
+**What the control shows (a finding of its own, not in the verdict).** The control is NOT the single-field path: it gives 60.7 e-folds from the CMB point
+(55 single-field) and ends at y = 2.22 (3.60). Cause: the copy's own energy, h F_T + F_S s^-3, adds 0.061 + 0.019 = 0.080 of the inflation height at
+the start (code: h F_T(3.745) = 0.0612, 3.745^-3 = 0.0190) — an 8% raised plateau that D2418/D2424 left out of H (disclosed in this lock). So the copy at
+h = 0.1 is not a spectator: it changes the e-fold count by ~6 e-folds by itself, and the coupling-switched racetrack changes it by a further 4.5 (a kappa 1)
+to 29.5 (a kappa 0.5) as it pins the size and alters that extra energy.
+**Consequence.** D2424's PASS stands for what it tested (the size lands; the CMB window is not pushed at fixed path), but N*, n_s and r of the UFE must be
+recomputed WITH the copy's energy and the racetrack in — the single-field predictions (r = 4.4e-4 etc.) assume neither. a kappa near 1 disturbs least
+(+4.5 e-folds), 0.5 a lot (+29.5). Owed (next test step): n_s and r from the two-field model at a kappa = 1, and the shift in N* for our reheating.
