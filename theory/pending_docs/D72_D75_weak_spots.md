@@ -28620,3 +28620,6 @@ negative space). Test to lock later: the inflaton's decay branching into these c
 Placement: this is the record's O7 row ("other universes, timelines, negative-space readings": X, typicality test defined) — a branching-history picture (cf. many-worlds decoherence trees).
 Links to the engines: the dark photon's link to negative space (D2564) and the s <-> 1-s mirror (D2567: the mirror side converges in 2 layers) are its nearest computed pieces; the "13 there ->
 13 on the other side" remark (09:48) fits the mirror rule (equal counts across the mirror). Nothing here is testable by the current engines; kept as a hypothesis.
+H-D2572 addendum (Danny 09:54): the layer order as he sees it — dark photon field | quantum | scalar | photon field (read "proton" as photon, speech), with negative space beyond the dark-photon end
+and the positive-space layer (D2575) beyond the photon end. Engine mapping (mine): negative space (psi, D2564) | dark photon (D2563) | quantum/string layer (the E(tau,3/2) string sum, D2568) |
+scalar (inflaton tau + moduli) | photon / visible fields (U(1)_Y ...) | positive space (loop-type layer, D2575, running).
