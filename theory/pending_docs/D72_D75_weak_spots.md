@@ -27536,3 +27536,20 @@ fades with the inflation energy (D2417), and the wall comes after the end.
 is outside every run so far. Owed: extend the two-field run past the end with y and s both dynamical, the hold term turned on as a smooth function of the angle
 theta(y) through zero at y = sqrt3 (lock first), and ask the same two locked questions (size lands at s*, small leftover).
 Status: HYPOTHESIS D2472 now has a concrete, testable form; not run.
+
+## D2483 (29 Nov 2026, pp) — our roll already runs on the TILTED torus: the inflation line x = 1/2 is Re tau_3 = 1/2 (b = 1/2), and the D2475 cycles with varrho = 3/4 are supersymmetric exactly AT our vacuum rho [CENTRE, RECORD + arithmetic in code; no search]
+**Record first.** tools/bridge/two_object_handover.py line 13: X = 0.5 — every term-12 run (D2418-D2454) rolls along x = 1/2, ending at rho = 1/2 + i sqrt3/2.
+With the tilted-torus shape tau_3 = b + i 2 varrho/sqrt3 (D2475 reading), x = 1/2 IS b = 1/2, and y = 2 varrho/sqrt3, so varrho = sqrt3 y / 2: rho (y = 0.866) <-> varrho = 3/4.
+**Arithmetic (angle reading of D2470, b = 1/2).** Along the roll y = 3.6 -> 2.0 -> 1.2 -> 0.866:
+(7,1,0,0): -0.210, -0.195, -0.110, 0.000; (4,-2,6,-3): -0.112, -0.142, -0.108, 0.000; (9,15,-6,-10): +0.116, +0.090, +0.045, 0.000;
+(2,0,3,0) (SUSY at varrho = 1/4 instead): -0.343, -0.477, -0.567, -0.588.
+**Reading.**
+1. If v4's visible SU(2) is one of the 23 varrho = 3/4 cycles (D2475), the brane's SUSY wall sits EXACTLY at our existing SL(2,Z) vacuum rho: no D-term in the vacuum
+   (removes D2470's vacuum problem), the full-symmetry knot survives (no need for the level-3 ring of D2466), and Danny's packing rule (D2474, rho densest) agrees.
+2. The roll does not cross the wall; it ARRIVES at it — the angle shrinks to zero exactly as the field settles at rho. Danny's "where the geometry changes" (D2472)
+   becomes "the roll ends where the geometry changes": the brane becomes supersymmetric at the moment of arrival.
+3. During the roll the angle is 0.1-0.2 rad, so the D-term-during-inflation question of D2470 (size vs V_inf, M_s-dependent) still applies.
+**Caveats.** Tilted wrapping rules, tadpoles and chirality not applied to these cycles (D2475/D2478); whether a full Z6' SM on ABb has its SU(2) on a varrho = 3/4
+cycle is the open scan (TeX source needed). The tau_3 <-> (b, varrho) identification and the angle formula are readings.
+Status: strongest structural result of the night for v4's vacuum — a candidate where SUSY wall, densest packing and our potential's vacuum coincide at rho. Needs the
+ABb Standard Model scan to become more than candidate.
