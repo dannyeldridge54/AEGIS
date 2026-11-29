@@ -54,7 +54,7 @@
 | C3 | K-theory constraints; Freed-Witten anomalies | satisfied | UNTESTED for v4 (done for the Z2×Z6′ PS model) |
 | C4 | Anomalies: cubic, mixed, gravitational, Witten; Green-Schwarz | cancel | UNTESTED for v4 |
 | C5 | Massless hypercharge U(1)_Y | yes | COND — exists in a published weak-coupling Standard-Model geometry (arXiv:1708.09452, D2349); not shown for ours |
-| C6 | Hypercharge normalisation k_Y (5/3?) and the fractional step | fixed | UNTESTED |
+| C6 | Hypercharge normalisation k_Y (5/3?) and the fractional step | fixed | CONDITIONAL (D2387): in the published weak-coupling geometry Q_Y = (3Q_V + Q_W)/6, so the unified normalisation needs the V cycle to be 3× the colour cycle (derivation ours, by hand) |
 | C7 | Three families: mechanism and why three | derived | INPUT-like (flux 9 / M = 4) |
 | C8 | Vector-like exotics removed; fractional-charge relics absent | none light | MISS (B3 scan: 0 hits) |
 | C9 | All moduli stabilised (S, every T, every U, blow-ups, open-string moduli) | all massive | partly |
@@ -493,3 +493,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2384: F12 is CONDITIONAL, not automatically safe — kaon mixing needs first-two-generation squark mixing ≲ 0.15–0.25 at our scalar mass. Untested 18.
 - D2385: D9 — today met trivially; during inflation a conjecture-level FLAG. Untested 17.
 - D2386: N1 closed (axion-photon coupling 7 orders below the stellar bound); M7 LIMIT-OK conditional; D4 FLAG. Untested 14.
+- D2387: C6 hypercharge normalisation is a condition on two cycle sizes (ratio 3) in the published weak-coupling geometry. Untested 13.

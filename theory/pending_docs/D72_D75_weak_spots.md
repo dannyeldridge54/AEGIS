@@ -25873,3 +25873,20 @@ the geometry of D2349; not answered.
 **Count.** Untested 17 -> 14. Remaining untested, all needing real work: A8 (mass convention bookkeeping), C3/C4 (consistency conditions for v4),
 C6 (hypercharge level), C12 (uplift), C16, C21, D5, D8, E10, G15, H8, and the package's own audit items Q-rows.
 **Running tally of conjecture-level flags:** TCC (on r), distance, de Sitter slope, festina lente during inflation (D2385), axion weak gravity (this note).
+
+## D2387 (28 Nov 2026, evening) — pp: row C6 and term 11's condition "hypercharge normalisation" — in the published weak-coupling geometry it is NOT fixed at the unified value; it is a condition on two volumes [CENTRE; 1 fetch (arXiv:1708.09452, sec. 3.2.1, eqs. 3.44-3.45, 3.71-3.72, first 100k chars via tool summary); derivation ours, by hand, standard brane normalisation — NOT machine-checked, convention factors could change the "3"]
+**Source.** Massless hypercharge in that model: Q_Y = (3 Q_V + Q_W)/6 (eq. 3.45), where W carries the three colour branes (a U(3) stack) and V is a single
+brane; multiplicities n_W = 3, n_V = -1. The paper does NOT discuss the hypercharge coupling, the weak mixing angle, or unification.
+**Derivation (ours).** For a stack of N branes the overall U(1) has 1/alpha = 2N/alpha_stack. With Q_Y = Q_W/6 + Q_V/2:
+    1/alpha_Y = (1/36)(6)/alpha_3 + (1/4)(2)/alpha_V = (1/6)/alpha_3 + (1/2)/alpha_V
+so the hypercharge's strength depends on the INDEPENDENT coupling of the V brane, i.e. on the size of the cycle V wraps. The unified normalisation
+(the 5/3 that term 11's threshold weight 5/7 and our whole alpha_s chain assume) holds only if alpha_3/alpha_V = 3 at the unification scale:
+**the V cycle must be three times the size of the colour cycle** (couplings go as one over the cycle size). Otherwise sin^2(theta_W) at the top scale is
+not 3/8 and the chain's starting point moves.
+**What this does to the record.** Term 11 already lists "hypercharge normalisation" as a condition; it now has a concrete form in the one explicit
+geometry we have for the weak-coupling end: a ratio of two cycle sizes equal to 3. That is a new requirement on the geometry of D2349 (alongside
+the two condensing stacks), or else one more number. Row C6: UNTESTED -> CONDITIONAL with a stated requirement. In the knot-type end state the
+hypercharge is still unplaced (D2327) — unchanged.
+**Pattern note (reading only).** A "3" appearing as the ratio between the colour cycle and the cycle that completes the hypercharge is at least the
+right kind of number for field 1's side (three strings tied at rho; three colours); nothing is claimed from that.
+**Count.** Untested 14 -> 13.
