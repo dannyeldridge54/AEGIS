@@ -573,8 +573,56 @@
     "field_tests/results/d2605_flipflop.json",
     "field_tests/results/d2605_table.csv"
    ],
-   "verdict": "RUNNING",
-   "hash": "d71c75a153e8"
+   "verdict": "FAILURES (G3); table",
+   "hash": "cdc6d292744a"
+  },
+  {
+   "id": "D2609",
+   "category": "hold / flip-section",
+   "title": "alternating push",
+   "lock": "field_tests/rules/PREREG_D2609_ALTERNATING_PUSH.md",
+   "script": "tools/bridge/alternating_push_d2609.py",
+   "results": [
+    "field_tests/results/d2609_alternating_push.json"
+   ],
+   "verdict": "FLIP-PARTIAL",
+   "hash": "a2227081329b"
+  },
+  {
+   "id": "D2613",
+   "category": "engine / package",
+   "title": "regression",
+   "lock": "field_tests/rules/PREREG_D2613_ENGINE_PACKAGE.md",
+   "script": null,
+   "results": [
+    "field_tests/results/d2613_regression.json"
+   ],
+   "verdict": "NOT-VALIDATED as locked; reproduces D2605 at stop 100",
+   "hash": "1b44312447b9"
+  },
+  {
+   "id": "D2614",
+   "category": "hold / response",
+   "title": "package response + decays",
+   "lock": "field_tests/rules/PREREG_D2614_PACKAGE_RESPONSE.md",
+   "script": null,
+   "results": [
+    "field_tests/results/d2614_package_response.json"
+   ],
+   "verdict": "FAST-INVALID (S4 3%); tolerance table",
+   "hash": "94c78013be50"
+  },
+  {
+   "id": "D2615",
+   "category": "inflation / tilt",
+   "title": "tilt re-score",
+   "lock": "field_tests/rules/PREREG_D2615_TILT_UPLIFTED.md",
+   "script": null,
+   "results": [
+    "field_tests/results/d2615_tilt_uplifted.json"
+   ],
+   "verdict": "CHI12-PASSES; centring chi 16-20",
+   "hash": "5850d1c734ce"
   },
   {
    "id": "D2608",
@@ -711,6 +759,18 @@
   ],
   "hold / flip-flop": [
    "D2605"
+  ],
+  "hold / flip-section": [
+   "D2609"
+  ],
+  "engine / package": [
+   "D2613"
+  ],
+  "hold / response": [
+   "D2614"
+  ],
+  "inflation / tilt": [
+   "D2615"
   ],
   "hold / volume-bracket": [
    "D2608"

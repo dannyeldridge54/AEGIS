@@ -5,8 +5,8 @@ Status codes: DERIVED · CONDITIONAL (derived given a named condition) · REQUIR
 |---|---|---|---|---|
 | U1 | Knots rho, i; E(tau,3/2); plateau 7.2983 | inflation | DERIVED (A1-A6) | — |
 | U2 | Why V = V_inf |grad ln E|^2 (founding step B1) | inflation | OPEN (reduced to one exponent, D2373) | species-scale derivation |
-| U3 | Tilt C = chi/(4(2pi)^3 Vol) with the UPLIFTED volume | inflation x volume | REQUIREMENT: re-score (D2603b: Vol 1.4-1.9e4) | D2615 (now) |
-| U4 | n_s, r, running from U1-U3 | inflation | DERIVED at Vol_AdS (D2556); redo after U3 | D2615 |
+| U3 | Tilt C = chi/(4(2pi)^3 Vol) with the UPLIFTED volume | inflation x volume | DERIVED-CONDITIONAL (D2615): chi 12 passes at all volumes; centred chi 16 (u/x^{4/3}) / 20 (u/x^2) | find a chi 16-20 + P^2 shape |
+| U4 | n_s, r, running from U1-U3 | inflation | DERIVED (D2556, re-scored D2615, triangulated) | — |
 | U5 | Overall volume during inflation | volume | REQUIREMENT n_X = 2 (zero bracket, D2608) or bond beta with alignment (D2614 table) | Kahler potential K(T_b, T_vis, tau, X) |
 | U6 | Alignment of the two holds (lock and key) | volume_release | REQUIREMENT <= 2% (5e12) ... 40% (1.4e15) (D2614) | from U5's K |
 | U7 | Visible cycle as a moving part (copy + racetrack) | visible_cycle | OPEN (D2602a) | two-field release engine |

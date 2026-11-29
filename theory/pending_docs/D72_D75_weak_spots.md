@@ -29049,3 +29049,11 @@ GC compass (delta 0.01, 0.1, 0.3): engine (V1) and the 7-integrator rotation (V3
  (SPLIT 2.3x, 0.51x, 0.62x; arrows V2 up at 1% and 10%, down at 30%). Rotation: cycle exhausted with 6 trailing nulls.
 ## D2604c (CORRECTION, from the compass) — the analytic residual r = (sqrt(2/3) delta)^2/6 is wrong in shape: the engine gives r = 0.598 delta^2.68 (3.3x lower at 1%, 1.5x lower at 10%, 2.6x higher at 30%).
  D2604's alignment tolerances (1.3% ... 140%) are replaced by the D2614 end-to-end table (2% ... 40%).
+
+## D2615 (LEFT) — goalpost U3/U4: tilt re-scored with the uplifted volume (PREREG_D2615_TILT_UPLIFTED) — CHI12-PASSES at every volume; the centring chi moves
+Visible engine, dN = 0.134 and 0.166 (identical windows): Vol_AdS 1.111e4 -> chi 6-16 pass, centred 12 (reproduces D2556); Vol_up(4/3) 1.400e4 -> chi 8-22, centred 16; Vol_up(2) 1.920e4 -> chi 12-30, centred 20.
+ chi = 12 still passes everywhere (at the low edge for u/x^2). String scale moves: M_s 6.76e15 -> 6.02e15 -> 5.14e15 GeV.
+Compass: engine-centring chi vs analytic chi_needed = 12 Vol/Vol_AdS (12.0, 15.1, 20.7) agree within one step; engine n_s at the analytic chi 0.97274 / 0.97341 / 0.97234 vs reference 0.97274 — TRIANGULATED.
+Reading: the uplift does not break the tilt; it prefers a CY with chi ~ 16-20 if the uplift is u/x^{4/3} or u/x^2. The carried shapes (chi 12) stay inside; a chi = 16-20 shape with a P^2 point would centre it (search the 773-shape library next).
+## INDEX NOTE (aegis_index_v1, 29 Nov) — 952 nodes (773 shapes, 78 stored runs, 49 catalogued runs, 26 fields, 26 terms), 111 edges; integers flagged: 1,542; prime fraction 3.8% vs a parity- and
+ magnitude-matched null 6.8-8.2% -> the engine's integers (mostly CY degrees, chi, Hodge numbers) are prime LESS often than chance (shared factors). Observation only (H-D2558 stays untested by a lock).

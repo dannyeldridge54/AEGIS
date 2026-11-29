@@ -49,7 +49,11 @@ RUNS = [
  ('D2602', 'hold / centre', 'joint potential', 'PREREG_D2602_CENTRE_JOINT_POTENTIAL', 'joint_potential_d2602', 'WITHDRAWN (D2602a)'),
  ('D2603', 'hold / barrier', 'volume during inflation', 'PREREG_D2603_VOLUME_BARRIER', 'volume_barrier_d2603', 'NOT-HELD (D2603b)'),
  ('D2604', 'hold / routes', 'routes 1 and 2', 'PREREG_D2604_VOLUME_HOLD_ROUTES', 'volume_routes_d2604', 'Route 1 HELD-ALIGNED (D2604b)'),
- ('D2605', 'hold / flip-flop', 'flip-flop engine', 'PREREG_D2605_FLIPFLOP_ENGINE', 'flipflop_d2605', 'RUNNING'),
+ ('D2605', 'hold / flip-flop', 'flip-flop engine', 'PREREG_D2605_FLIPFLOP_ENGINE', 'flipflop_d2605', 'FAILURES (G3); table'),
+ ('D2609', 'hold / flip-section', 'alternating push', 'PREREG_D2609_ALTERNATING_PUSH', 'alternating_push_d2609', 'FLIP-PARTIAL'),
+ ('D2613', 'engine / package', 'regression', 'PREREG_D2613_ENGINE_PACKAGE', 'test_regression', 'NOT-VALIDATED as locked; reproduces D2605 at stop 100'),
+ ('D2614', 'hold / response', 'package response + decays', 'PREREG_D2614_PACKAGE_RESPONSE', 'd2614_response', 'FAST-INVALID (S4 3%); tolerance table'),
+ ('D2615', 'inflation / tilt', 'tilt re-score', 'PREREG_D2615_TILT_UPLIFTED', 'd2615_tilt', 'CHI12-PASSES; centring chi 16-20'),
  ('D2608', 'hold / volume-bracket', 'zero bracket', 'PREREG_D2608_ZERO_BRACKET', 'zero_bracket_d2608', 'BRACKET-NEEDS-n_X=2'),
 ]
 HYP = ['H-D2555', 'H-D2558', 'H-D2560', 'H-D2561', 'H-D2566', 'H-D2570', 'H-D2572', 'H-D2573', 'H-D2578', 'H-D2582', 'H-D2590', 'H-D2591', 'H-D2592', 'H-D2593', 'H-D2605', 'H-D2606', 'H-D2607', 'H-D2608']

@@ -1041,9 +1041,37 @@
   {
    "kind": "run",
    "id": "D2605",
-   "hash": "d71c75a153e8",
+   "hash": "cdc6d292744a",
    "category": "hold / flip-flop",
-   "verdict": "RUNNING"
+   "verdict": "FAILURES (G3); table"
+  },
+  {
+   "kind": "run",
+   "id": "D2609",
+   "hash": "a2227081329b",
+   "category": "hold / flip-section",
+   "verdict": "FLIP-PARTIAL"
+  },
+  {
+   "kind": "run",
+   "id": "D2613",
+   "hash": "1b44312447b9",
+   "category": "engine / package",
+   "verdict": "NOT-VALIDATED as locked; reproduces D2605 at stop 100"
+  },
+  {
+   "kind": "run",
+   "id": "D2614",
+   "hash": "94c78013be50",
+   "category": "hold / response",
+   "verdict": "FAST-INVALID (S4 3%); tolerance table"
+  },
+  {
+   "kind": "run",
+   "id": "D2615",
+   "hash": "5850d1c734ce",
+   "category": "inflation / tilt",
+   "verdict": "CHI12-PASSES; centring chi 16-20"
   },
   {
    "kind": "run",
@@ -1597,6 +1625,594 @@
    "hash": "a2c0bf6214bd5ebf",
    "category": "hold/response",
    "lock": "PREREG_D2614"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:71e056abd1e4ceca",
+   "hash": "71e056abd1e4ceca",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:6a854d575f64702d",
+   "hash": "6a854d575f64702d",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:7f0e19b262ec37a4",
+   "hash": "7f0e19b262ec37a4",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:51b7a78291f93077",
+   "hash": "51b7a78291f93077",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:e44c01605ced2c16",
+   "hash": "e44c01605ced2c16",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:1d81a0018e42eb1c",
+   "hash": "1d81a0018e42eb1c",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:24328548e57b5333",
+   "hash": "24328548e57b5333",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:951bc2183afe40fa",
+   "hash": "951bc2183afe40fa",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:db9a15a00ad69a53",
+   "hash": "db9a15a00ad69a53",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:4b8521227acabc48",
+   "hash": "4b8521227acabc48",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:cda39b243203b146",
+   "hash": "cda39b243203b146",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:9c0859d4eeff84ff",
+   "hash": "9c0859d4eeff84ff",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:ffb1b2a9b384e15b",
+   "hash": "ffb1b2a9b384e15b",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:4b2f1231a142acd2",
+   "hash": "4b2f1231a142acd2",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:f5dcb27604b4a8ba",
+   "hash": "f5dcb27604b4a8ba",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:7a7720706893e9cc",
+   "hash": "7a7720706893e9cc",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:d07936fa3b6e476d",
+   "hash": "d07936fa3b6e476d",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:b4c346f29661d0df",
+   "hash": "b4c346f29661d0df",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:7579c944c139215b",
+   "hash": "7579c944c139215b",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:50c5c11cb94ce32f",
+   "hash": "50c5c11cb94ce32f",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:bf91de6f53e258ff",
+   "hash": "bf91de6f53e258ff",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:9a8d618780a0fa9e",
+   "hash": "9a8d618780a0fa9e",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:84dd613f14def9a0",
+   "hash": "84dd613f14def9a0",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:efa4a1a7799d67a2",
+   "hash": "efa4a1a7799d67a2",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:dc7ed1aceebb956f",
+   "hash": "dc7ed1aceebb956f",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:4ce98ebadeac555b",
+   "hash": "4ce98ebadeac555b",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:092dcf4089d246aa",
+   "hash": "092dcf4089d246aa",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:f02a816c557afa70",
+   "hash": "f02a816c557afa70",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:9bbd27c9edc34b9e",
+   "hash": "9bbd27c9edc34b9e",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:2077ca5b2ee49aaa",
+   "hash": "2077ca5b2ee49aaa",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:e79677544ac597d4",
+   "hash": "e79677544ac597d4",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:29a8cc3281971ca3",
+   "hash": "29a8cc3281971ca3",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:99f7e912eabd4884",
+   "hash": "99f7e912eabd4884",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:6ae0539a419fc0c4",
+   "hash": "6ae0539a419fc0c4",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:35d6f187845af10c",
+   "hash": "35d6f187845af10c",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:f74b14cc7d053cc7",
+   "hash": "f74b14cc7d053cc7",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:aed0c1bec8e53694",
+   "hash": "aed0c1bec8e53694",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:949acc972be9b926",
+   "hash": "949acc972be9b926",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:063c37d4afa94b32",
+   "hash": "063c37d4afa94b32",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:24604d2c6bcaac01",
+   "hash": "24604d2c6bcaac01",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:353ba84cf6203f7d",
+   "hash": "353ba84cf6203f7d",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:6be1468532952ae4",
+   "hash": "6be1468532952ae4",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:b35e106b688b7be7",
+   "hash": "b35e106b688b7be7",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:6cbc0d1f89469368",
+   "hash": "6cbc0d1f89469368",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:a0e8e6f9d42e2395",
+   "hash": "a0e8e6f9d42e2395",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:714346667f1b6fd3",
+   "hash": "714346667f1b6fd3",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:1ec650cf60b11b5c",
+   "hash": "1ec650cf60b11b5c",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:d1738e081e7b1025",
+   "hash": "d1738e081e7b1025",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:ba4b8dd6c55680be",
+   "hash": "ba4b8dd6c55680be",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:7e3efe6994d62630",
+   "hash": "7e3efe6994d62630",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:2a5be2cd81387146",
+   "hash": "2a5be2cd81387146",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:6c370d56cba5bb64",
+   "hash": "6c370d56cba5bb64",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:3a9d713e109a0798",
+   "hash": "3a9d713e109a0798",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:eda7fe2642978d5d",
+   "hash": "eda7fe2642978d5d",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:43f452d1a89fb521",
+   "hash": "43f452d1a89fb521",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:70dc1863ae72a5fa",
+   "hash": "70dc1863ae72a5fa",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:c629b81a731879c4",
+   "hash": "c629b81a731879c4",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:0823bcb65462782f",
+   "hash": "0823bcb65462782f",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:5918d1c0f3c37b6a",
+   "hash": "5918d1c0f3c37b6a",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:c44e63a844225c22",
+   "hash": "c44e63a844225c22",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:cfd61959b487a81d",
+   "hash": "cfd61959b487a81d",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:9d4a0c46f138af00",
+   "hash": "9d4a0c46f138af00",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:b3721310edca199c",
+   "hash": "b3721310edca199c",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:c5a8741e33a12f10",
+   "hash": "c5a8741e33a12f10",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:f853b5768dffe888",
+   "hash": "f853b5768dffe888",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:049abaddc99e126f",
+   "hash": "049abaddc99e126f",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:445883c28809046c",
+   "hash": "445883c28809046c",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:9215c45163d8ec0a",
+   "hash": "9215c45163d8ec0a",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:d69b4f81642d2fb3",
+   "hash": "d69b4f81642d2fb3",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:48abbd314502c1e8",
+   "hash": "48abbd314502c1e8",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:72409d48dfff3937",
+   "hash": "72409d48dfff3937",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:406ea777c504c69c",
+   "hash": "406ea777c504c69c",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:479642b0e01fb010",
+   "hash": "479642b0e01fb010",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:0b176c86153f4121",
+   "hash": "0b176c86153f4121",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:2c1586d5b08bece9",
+   "hash": "2c1586d5b08bece9",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:75643a79f5d967ee",
+   "hash": "75643a79f5d967ee",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:d2879b3ac76eecf7",
+   "hash": "d2879b3ac76eecf7",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:ed4db4d3c2ad5a1d",
+   "hash": "ed4db4d3c2ad5a1d",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:469aa021a8976f13",
+   "hash": "469aa021a8976f13",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:f43ce5d573157115",
+   "hash": "f43ce5d573157115",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:b56d22586fb91202",
+   "hash": "b56d22586fb91202",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:5447cb893db101a7",
+   "hash": "5447cb893db101a7",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:2ff6dfec6420d0c2",
+   "hash": "2ff6dfec6420d0c2",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
+  },
+  {
+   "kind": "stored-run",
+   "id": "tilt:73908f8e4ea78f44",
+   "hash": "73908f8e4ea78f44",
+   "category": "inflation/tilt",
+   "lock": "PREREG_D2615"
   },
   {
    "kind": "shape",
@@ -20060,6 +20676,426 @@
    "kind": "computed-by"
   },
   {
+   "a": "volume_release",
+   "b": "tilt:71e056abd1e4ceca",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:6a854d575f64702d",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:7f0e19b262ec37a4",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:51b7a78291f93077",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:e44c01605ced2c16",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:1d81a0018e42eb1c",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:24328548e57b5333",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:951bc2183afe40fa",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:db9a15a00ad69a53",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:4b8521227acabc48",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:cda39b243203b146",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:9c0859d4eeff84ff",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:ffb1b2a9b384e15b",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:4b2f1231a142acd2",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:f5dcb27604b4a8ba",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:7a7720706893e9cc",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:d07936fa3b6e476d",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:b4c346f29661d0df",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:7579c944c139215b",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:50c5c11cb94ce32f",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:bf91de6f53e258ff",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:9a8d618780a0fa9e",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:84dd613f14def9a0",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:efa4a1a7799d67a2",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:dc7ed1aceebb956f",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:4ce98ebadeac555b",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:092dcf4089d246aa",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:f02a816c557afa70",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:9bbd27c9edc34b9e",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:2077ca5b2ee49aaa",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:e79677544ac597d4",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:29a8cc3281971ca3",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:99f7e912eabd4884",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:6ae0539a419fc0c4",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:35d6f187845af10c",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:f74b14cc7d053cc7",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:aed0c1bec8e53694",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:949acc972be9b926",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:063c37d4afa94b32",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:24604d2c6bcaac01",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:353ba84cf6203f7d",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:6be1468532952ae4",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:b35e106b688b7be7",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:6cbc0d1f89469368",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:a0e8e6f9d42e2395",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:714346667f1b6fd3",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:1ec650cf60b11b5c",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:d1738e081e7b1025",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:ba4b8dd6c55680be",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:7e3efe6994d62630",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:2a5be2cd81387146",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:6c370d56cba5bb64",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:3a9d713e109a0798",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:eda7fe2642978d5d",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:43f452d1a89fb521",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:70dc1863ae72a5fa",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:c629b81a731879c4",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:0823bcb65462782f",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:5918d1c0f3c37b6a",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:c44e63a844225c22",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:cfd61959b487a81d",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:9d4a0c46f138af00",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:b3721310edca199c",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:c5a8741e33a12f10",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:f853b5768dffe888",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:049abaddc99e126f",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:445883c28809046c",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:9215c45163d8ec0a",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:d69b4f81642d2fb3",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:48abbd314502c1e8",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:72409d48dfff3937",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:406ea777c504c69c",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:479642b0e01fb010",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:0b176c86153f4121",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:2c1586d5b08bece9",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:75643a79f5d967ee",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:d2879b3ac76eecf7",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:ed4db4d3c2ad5a1d",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:469aa021a8976f13",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:f43ce5d573157115",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:b56d22586fb91202",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:5447cb893db101a7",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:2ff6dfec6420d0c2",
+   "kind": "computed-by"
+  },
+  {
+   "a": "volume_release",
+   "b": "tilt:73908f8e4ea78f44",
+   "kind": "computed-by"
+  },
+  {
    "a": "moduli",
    "b": "e300b44ea36f",
    "kind": "carried-forward geometry (v6 4b)"
@@ -20121,7 +21157,7 @@
     "connection_number": null,
     "connection_class": null,
     "definition": "Euler number",
-    "frequency_in_notes": 301990,
+    "frequency_in_notes": 302109,
     "hash": "724aafe141e2"
    },
    {
@@ -20187,7 +21223,7 @@
     "connection_number": 2,
     "connection_class": "mirror pair",
     "definition": "orbifold point; Z2",
-    "frequency_in_notes": 174761,
+    "frequency_in_notes": 174824,
     "hash": "80421d5694f4"
    },
    {
@@ -20220,7 +21256,7 @@
     "connection_number": null,
     "connection_class": null,
     "definition": "Euler number of the carried-forward CY",
-    "frequency_in_notes": 1,
+    "frequency_in_notes": 2,
     "hash": "f1ec6a42d984"
    },
    {
@@ -20231,7 +21267,7 @@
     "connection_number": null,
     "connection_class": null,
     "definition": "two-term AdS minimum 1.111e4",
-    "frequency_in_notes": 0,
+    "frequency_in_notes": 2,
     "hash": "12801eaa59cd"
    },
    {
@@ -20242,7 +21278,7 @@
     "connection_number": null,
     "connection_class": null,
     "definition": "Minkowski-uplifted minimum 1.920e4 (D2603b)",
-    "frequency_in_notes": 0,
+    "frequency_in_notes": 2,
     "hash": "558e1081f006"
    },
    {
@@ -20319,7 +21355,7 @@
     "connection_number": 3,
     "connection_class": "triangle / compass triad",
     "definition": "triple modular redundancy: three vectors + voter (COMPASS_STANDARD)",
-    "frequency_in_notes": 51,
+    "frequency_in_notes": 52,
     "hash": "038f67b61b35"
    },
    {
