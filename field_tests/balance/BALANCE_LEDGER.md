@@ -5,6 +5,10 @@ Danny 22:24: every part set; every time something is off balance, log and record
 - W1 RECORDS (D-notes, locks, fit JSONs): axes = numbers, labels (P/F/I/C), wording/claims.
 - W2 OUTSIDE WORLD (literature, newest data): axes = prior work/credit, current limits, status of experiments.
 - W3 ENGINE (recompute every number in code): axes = arithmetic, units, definitions.
+- W4 PATTERN WHEEL (D2624, Danny 14:10): the shapes the derivations repeat. Every new result is spun against these six spokes before it is SET:
+  PW1 rate gate (Γ=H, m=H, force=heat) · PW2 gap growth (share x growth between gates, in the era where shares diverge) · PW3 smear (Gamma-function non-sudden factors)
+  · PW4 knee (linear -> back-reaction -0.39 s -> saturation) · PW5 fail edge (a locked FAIL marks a regime boundary) · PW6 exponents (2/3, 1/2, 3, 4).
+  Inner spin: when a result fits a spoke, predict its knee and its edge, lock them and test them.
 A claim is SET when all three wheels agree. A fix on one axis is re-checked on the other wheels (inner spin): a fix can unbalance another axis.
 Stop rule: a full turn of all three wheels returns NULL.
 

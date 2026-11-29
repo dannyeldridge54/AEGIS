@@ -29171,3 +29171,18 @@ Physical reading:
  - the s >= 1 points give Delta N_eff 1.1 and 2.2, far outside the CMB/BBN allowance (Delta N_eff ≲ 0.3);
  - in the allowed region (s ≲ 0.2) the derived predictor holds to <= 0.4% with NO fitted constant except k.
  Status: closed form DERIVED for the observationally allowed region; the dominated regime (s >= 1) needs the full early-matter-domination form (entropy injection) — OPEN, not needed for the UFE window.
+
+## H-D2624 (CENTRE, pattern — Danny 14:10 "what pattern are you seeing") — the pattern wheel (W4)
+What repeats across D2603-D2623 (observed, each backed by a locked run; the wheel itself is a reading frame, not a derivation):
+ PW1 rate gate: every connection is a rate equality. Release = force/heat balance (D2618); capture = m = H; decay and reheating = Gamma = H.
+ PW2 gap growth: an observable = (share at gate 1) x (growth between gates), and the growth counts only in the era where the shares diverge. The radiation-era gap is right (D2621, 1.8%); the matter-era gap is off by 3e5-8e6.
+ PW3 smear: each sudden gate needs an order-1 Gamma-function factor: sqrt2 Gamma(3/2) = 1.2533 (decay in radiation), F_inf = 0.939 (reheating). With them C is derived to 0.02% (D2622).
+ PW4 knee: the same three-regime shape in every sector:
+  - residual r vs delta: power law, then oscillation (D2604c);
+  - volume hold: holds for H <= ~0.1 m_vol, then breaks (D2603);
+  - Delta N_eff vs s: linear, knee -0.39 s, saturation at s >= 1 (D2623).
+ PW5 fail edge: locked FAILs land exactly on regime edges (D2622 G2, D2623 s>=1, D2605 G3, D2614 heavy end). A FAIL is a map of the boundary, not noise.
+ PW6 exponents: the engine is assembled from a few scaling powers — 2/3 (matter, t), 1/2 (radiation), 3 (curv_hold ∝ a^3, D2620a), 4 (radiation dilution) — and Gamma functions of them.
+Vortex-lens reading (Danny's frame, not derived): expand (the share grows) -> knee (the mirror / back-reaction pushes back) -> fold (saturation turns it inward).
+Added to: the BALANCE_LEDGER as wheel W4; lexicon terms PW1-PW6 (tokenized for CubeMind).
+Use: every new result is spun against W4 — find its gates, its growth era, its smear factor, then PREDICT its knee and edge and lock them.

@@ -41,6 +41,13 @@ TERMS = [
  ('observer-centre', '⊙', None, 'structure', 0, 'central connection point (H-D2606)'),
  ('twin-ladder', '‖', None, 'structure', 13, 'left 6 + right 6 + centre'),
  ('doubling-circle', '⬡', None, 'structure', 6, 'Rodin circle = orbit of 2 mod 9 (D2593)'),
+ # pattern wheel (D2624): shapes the derivations keep repeating
+ ('PW1_rate_gate', 'Γ=H', None, 'pattern', 1, 'every connection is a rate equality: release (force=heat), capture (m=H), decay/reheat (Γ=H)'),
+ ('PW2_gap_growth', 'r·(a2/a1)', None, 'pattern', 2, 'observable = share at gate 1 x growth between gates, counted only in the era where shares diverge (radiation: a ∝ H^-1/2)'),
+ ('PW3_smear', 'Γ(3/2)√2', 1.2533141373155003, 'pattern', 3, 'non-sudden smear: Gamma-function factors of order 1 correct each sudden gate (also F_inf 0.939)'),
+ ('PW4_knee', 's/(1+ks)', 0.39, 'pattern', 3, 'linear plateau -> back-reaction knee (-0.39 s) -> saturation where the formula breaks'),
+ ('PW5_fail_edge', '∂lock', None, 'pattern', 2, 'locked tests fail exactly at regime edges: a FAIL marks the boundary'),
+ ('PW6_exponents', '{2/3,1/2,3,4}', None, 'pattern', 4, 'the engine is built from scaling powers: matter a^-3 (t^2/3), radiation a^-4 (t^1/2); curv_hold ∝ a^3'),
 ]
 def _h(*parts): return hashlib.sha256('|'.join(map(str, parts)).encode()).hexdigest()[:12]
 def build():
