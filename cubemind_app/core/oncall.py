@@ -44,7 +44,7 @@ class OnCall(threading.Thread):
         super().__init__(daemon=True, name='oncall')
         self.store, self.roles, self.host, self.idle, self.post = store, dict(DEFAULT_ROLES, **(roles or {})), host, idle, post
         self.stop_flag = threading.Event(); self.beat = time.time(); self.toolkit = toolkit; self.status = status; self.get = get
-        self.models = {'checked': 0, 'reachable': None, 'present': []}
+        self.models = {'checked': 0, 'reachable': None, 'present': []}; self.catalog = None; self.ledger = None; self.last_lookup = None
     def check_models(self):
         """Is the model service up, and which of the configured models does it have? Never fatal."""
         try:
@@ -59,9 +59,18 @@ class OnCall(threading.Thread):
         """Look-up first: the matching toolkit records, the live status and the last turns go in front of the question."""
         parts = [RULES]
         if self.toolkit is not None:
-            hits = self.toolkit.search(question, 3)
+            if getattr(self, 'catalog', None) is not None:      # our pattern first: closest records by geometric address AND tokens
+                hits, addr, toks = self.catalog.pattern_first(question, 4)
+                self.last_lookup = {'address': addr, 'tokens': toks, 'hits': hits}
+                if self.ledger is not None:
+                    try: self.ledger.stamp('lookup', inputs={'question': question[:500]}, outputs={'hits': hits},
+                                           tags=dict({'producer': 'pattern_first'}, **{k: str(v) for k, v in addr.items()}))
+                    except Exception: pass
+                head = 'OUR PATTERN FIRST (start from these; build only on what they allow). Address: ' + ', '.join(f'{k}={v}' for k, v in addr.items())
+            else:
+                hits = self.toolkit.search(question, 3); head = 'RECORDS:'
             if hits:
-                parts.append('RECORDS:\n' + '\n---\n'.join(self.toolkit.lesson(i) for i in hits))
+                parts.append(head + '\n' + '\n---\n'.join(self.toolkit.lesson(i) for i in hits))
                 miss = self.store.missed(hits)     # its own mistake notebook: items it answered wrong last time it was quizzed
                 if miss: parts.append('CAREFUL: last time you were quizzed on ' + ', '.join(miss) + ' you answered wrong. Use the record above exactly.')
         if self.status is not None: parts.append('STATUS NOW: ' + json.dumps(self.status(), default=str))

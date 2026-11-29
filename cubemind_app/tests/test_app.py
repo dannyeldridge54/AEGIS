@@ -273,3 +273,15 @@ def test_prompt_sets_context_and_keeps_mistake_notebook(tmp_path):
     p = o.build_prompt('plateau coefficient'); assert 'CAREFUL' in p and hits[0] in p and p.rstrip().endswith('do not know.')
     oncall.call({'kind': 'ollama', 'model': 'x'}, 'hi', post=lambda u, b, t: sent.update(b) or {'response': 'ok'})
     assert sent['options']['num_ctx'] == 8192
+
+def test_pattern_first_catalog(tmp_path):
+    from cubemind_app.core.toolkit import Toolkit
+    from cubemind_app.core.geometry import Catalog, address
+    from cubemind_app.core import oncall
+    tk = Toolkit(PACK); st = Store(tmp_path / 'a.sqlite'); c = Catalog(tk, st)
+    assert st.catalog_count() == len(tk.items) and st.log_catalog(c.rows) == 0          # logged once; unchanged items not re-logged
+    hits, a, toks = c.pattern_first('how do we build the container to hold the volume')
+    assert a['layer'] == 'container' and hits and all(h.startswith('hold.') for h in hits)
+    assert address('the knot rho')['anchor'] == 'rho'
+    o = oncall.OnCall(st, toolkit=tk, status=lambda: {}); o.catalog = c
+    p = o.build_prompt('lens on inflation tilt'); assert p.startswith(oncall.RULES) and 'OUR PATTERN FIRST' in p and o.last_lookup['hits'][0].startswith('inf.')

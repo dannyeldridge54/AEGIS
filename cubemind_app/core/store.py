@@ -8,6 +8,7 @@ CREATE TABLE IF NOT EXISTS jobs(id INTEGER PRIMARY KEY, tool TEXT NOT NULL, args
 CREATE TABLE IF NOT EXISTS asks(id INTEGER PRIMARY KEY, role TEXT NOT NULL, prompt TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'queued',
   created REAL NOT NULL, finished REAL, answer TEXT, model TEXT, error TEXT, meta TEXT);
 CREATE TABLE IF NOT EXISTS scores(id INTEGER PRIMARY KEY, created REAL NOT NULL, item TEXT NOT NULL, section TEXT, kind TEXT, correct INTEGER NOT NULL, model TEXT, mode TEXT DEFAULT 'closed');
+CREATE TABLE IF NOT EXISTS catalog(item TEXT PRIMARY KEY, sha TEXT NOT NULL, address TEXT NOT NULL, tokens TEXT NOT NULL, logged REAL NOT NULL);
 CREATE TABLE IF NOT EXISTS trajectory(day TEXT PRIMARY KEY, created REAL NOT NULL, line TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS approvals(id INTEGER PRIMARY KEY, kind TEXT NOT NULL, detail TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'waiting',
   created REAL NOT NULL, decided REAL, decided_by TEXT);
@@ -71,6 +72,14 @@ class Store:
     # scores (how the on-call model does on the toolkit's quizzes) and the daily trajectory line
     def add_score(self, item, section, kind, correct, model, mode='closed'):
         self._x('INSERT INTO scores(created,item,section,kind,correct,model,mode) VALUES(?,?,?,?,?,?,?)', (time.time(), item, section, kind, int(bool(correct)), model, mode))
+    def log_catalog(self, rows):
+        """Hash + geometry + token log of every toolkit item; a row is rewritten only when the item's content hash changed."""
+        old = {r['item']: r['sha'] for r in self._rows('SELECT item, sha FROM catalog')}; n = 0
+        for i, r in rows.items():
+            if old.get(i) != r['sha']:
+                self._x('INSERT OR REPLACE INTO catalog(item,sha,address,tokens,logged) VALUES(?,?,?,?,?)', (i, r['sha'], json.dumps(r['address']), json.dumps(r['tokens']), time.time())); n += 1
+        return n
+    def catalog_count(self): return self._rows('SELECT COUNT(*) n FROM catalog')[0]['n']
     def missed(self, items):
         """Of these toolkit items, which did the model get wrong the last time it was quizzed on them?"""
         out = []

@@ -53,7 +53,11 @@ class App:
     def _spawn_oncall(self):
         kw = {'post': self._post} if self._post else {}
         self.oncall = OnCall(self.store, roles=self.cfg.get('roles'), host=self.cfg['ollama'], toolkit=self.toolkit,
-                             status=lambda: {'health': self.health(), 'counts': self.store.job_counts()}, **kw); self.oncall.start()
+                             status=lambda: {'health': self.health(), 'counts': self.store.job_counts()}, **kw)
+        if self.toolkit is not None:
+            from cubemind_app.core.geometry import Catalog
+            self.oncall.catalog = Catalog(self.toolkit, self.store); self.oncall.ledger = self.ledger
+        self.oncall.start()
 
     def health(self):
         return {'loop': 'running' if self.engine.is_alive() else 'stopped', 'on-call': 'ready' if self.oncall.is_alive() else 'stopped',
@@ -78,7 +82,7 @@ class App:
         except Exception: d = {'goal': '', 'steps': []}
         k = self.toolkit; open_items = [{'id': it['id'], 'section': it['section'], 'title': it['title'], 'status': it['status'], 'source': it.get('source', '')}
                                         for it in k.items.values() if it['status'] in ('ASSUMED', 'OPEN', 'FAIL', 'CONDITIONAL')]
-        d.update(versions=self.store.versions(8), settings=dict(tools.SETTINGS), discoveries=self.store.discoveries(6), modes=self.store.mode_summary(), progress=self.store.section_progress(), open_items=open_items, waiting=[a for a in self.store.approvals() if a['status'] == 'waiting'], quiz=self.store.score_summary(),
+        d.update(catalog={'items': self.store.catalog_count(), 'last_lookup': self.oncall.last_lookup}, versions=self.store.versions(8), settings=dict(tools.SETTINGS), discoveries=self.store.discoveries(6), modes=self.store.mode_summary(), progress=self.store.section_progress(), open_items=open_items, waiting=[a for a in self.store.approvals() if a['status'] == 'waiting'], quiz=self.store.score_summary(),
                  trajectory=self.store.trajectory(14), models=self.oncall.models, roles={r: (c.get('model') or c.get('url') or '') for r, c in self.oncall.roles.items()})
         return d
 
