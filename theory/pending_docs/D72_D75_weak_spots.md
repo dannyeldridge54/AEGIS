@@ -27088,3 +27088,5 @@ leaves more oscillation energy, which may add back e-folds].
 (m = 1) or 6-12 (m = 2). The window now comfortably contains v4's own group sizes (6-7, 12) and smaller ones.
 **Status.** Term 12's numbers are robust across a factor 2 in the switch-on strength. Owed (tick 36): refit the tilt C in the two-field model with copy +
 racetrack (a kappa = 3) so n_s returns to the v5 value; report r and running there (FITTED).
+
+- Hints loop tick 31 (29 Nov 08:37Z): prep for the tick-36 tilt refit (record, no search). The v5 tilt is V = V_inf (2/3 y dlnE/dy)^2 [1 + C (E(tau,3/2) - E(rho,3/2))] along Re tau = 1/2 (tools/serapis_calc/p3s.py lines 4, 76; C = w chi / (4 (2 pi)^3 V), the BBHL alpha^3 tilt, D1566); p3s.tilt_for_ns bisects C for a target n_s (0.97065), and the v5.1 point uses C = 8.0e-7 (D2324). The two-field model's F_S(u) is the same (2/3 y dlnE/dy)^2 on x = 1/2, so the refit multiplies F_S by [1 + C (E(y) - E_rho)] with p3s's own E normalisation (its _An, _Bn, E_RHO) - to be checked against Fline before the lock (same function, possibly different overall normalisation; only the ratio E - E_rho matters through C).
