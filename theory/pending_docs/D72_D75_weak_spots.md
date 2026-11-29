@@ -26956,3 +26956,11 @@ coupling of the photon-axion to matter. Was UNTESTED.
 CMB-calibrated one, ~67.4-68.0 [record]. Pull against TDCOSMO: -1.27 to -1.09 sigma (lower error) [code]. At this precision lensing time delays do not separate
 our model from LambdaCDM and do not decide the H0 tension. **L13: UNTESTED -> scored, consistent (~1.2 sigma); inherits L9.**
 Source: arXiv:2506.03023.
+
+## D2442 (29 Nov 2026, hints loop tick 17) — L16 spatial variation of constants / isotropy: closed by structure from M6, M7 [CENTRE, RECORD; no search, no computation]
+A SPATIAL variation of alpha or m_p/m_e needs a light field coupled to the gauge kinetic function (or masses) that differs from place to place. The record:
+the only light field today is the thread, sequestered (zeta = 3.8e-10 against the 3.6e-6 bound, M6; m_p/m_e drift ~2e-11 over the Oklo look-back, M7,
+D2386); all other moduli are heavy (H7) and sit at their minima everywhere; the size's quantum wander from inflation is ~2e-6 of itself (D2423) and is damped
+to the racetrack minimum after the hand-over (D2418), so it leaves no frozen spatial pattern. A spatial gradient is then at most the thread's own variation
+times zeta: far below any time-variation bound, and the time bounds are the stronger ones here. Isotropy: nothing in the model picks a direction (no vector
+condensate; the photon-axion is a pseudoscalar with m ~ 1e-33 eV). **L16: LIMIT-OK by structure**, on the same condition as M6/M7 (a sequestered thread). Was UNTESTED.

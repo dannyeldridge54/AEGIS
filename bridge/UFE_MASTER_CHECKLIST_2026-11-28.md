@@ -243,7 +243,7 @@
 | L13 | Strong-lensing time delays | TDCOSMO 2025: 71.6 +3.9/−3.3 | scored (D2441): ours ~67.4–68.0, −1.1 to −1.3σ; inherits L9 |
 | L14 | "Why now" coincidence | — | X |
 | L15 | Cosmic dipole anomaly; 21-cm; JWST early galaxies | — | X / SM |
-| L16 | Spatial variation of constants; isotropy tests | bounds | UNTESTED NEW |
+| L16 | Spatial variation of constants; isotropy tests | bounds | LIMIT-OK by structure (D2442): only light field is the sequestered thread (ζ = 3.8e-10); size wander damped after the hand-over; no preferred direction |
 
 ## M. Gravity tests
 
