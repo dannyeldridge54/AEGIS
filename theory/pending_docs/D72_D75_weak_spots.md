@@ -27096,3 +27096,20 @@ racetrack (a kappa = 3) so n_s returns to the v5 value; report r and running the
 - Hints loop tick 34 (29 Nov 08:56Z): NULL. The checklist's remaining untested rows (C3, C4, D5) all need v4's explicit brane configuration, which no search supplies; the copy's home at order 3/2 was searched at D2432 with no new lead since. NULL ticks in a row: 1. D2452 (tilt refit) running.
 
 - Hints loop tick 35 (29 Nov 09:02Z): NULL (no new target beyond the brane-configuration rows). Two NULL research ticks in a row: the 5-min research loop STOPS here. Test steps continue only while a concrete owed test exists (tick 36: write up D2452).
+
+## D2452 (29 Nov 2026, hints loop test step) — tilt C refit with the copy + racetrack in: ABSORBED by the existing tilt [CENTRE, COMPUTED, FITTED; PREREG_D2452 locked before the run; one run, 53 min]
+Two-field model with the v5 tilt factor [1 + C (E - E(rho))], start y = 80, C bisected so that n_s(N* = 50) = 0.97065.
+| case | C_fit | total e-folds | N* = 50: n_s / r / running | N* = 55: n_s / r / running |
+|---|---|---|---|---|
+| control (single field) | 8.81e-7 | 80.47 | 0.97065 / 5.76e-4 / -1.02e-3 | 0.97540 / 5.03e-4 / -8.75e-4 |
+| copy + racetrack (a kappa 3) | 1.087e-6 | 83.20 | 0.97065 / 6.20e-4 / -1.09e-3 | 0.97573 / 5.42e-4 / -9.48e-4 |
+Check: the control's C_fit 8.81e-7 sits between v5's 8.0e-7 (D2324) and the 9.0e-7 grid optimum (D2339) — the code reproduces v5's tilt.
+**Verdict by the lock: ABSORBED** — C moves by +23% (< 30%) and r by +7.6% at both N* (< 10%) [code]; running moves by -7e-5. The copy + racetrack cost no
+new dial: the existing tilt takes them in with a ~23% larger value.
+**Effect on the forward prediction.** At fixed n_s, r is about 7.6% higher with the copy + racetrack than without, in the same code. The locked forward
+prediction (D2343: r 4.3-4.4e-4) was made in the single-field model at its own N*; this code's absolute r (5.8e-4 control) is computed at N* = 50 from a start at
+y = 80 with the tilt, so the absolute values are not directly comparable to D2343's — the RATIO (+7.6%) is the result to carry. Recorded before any new r
+data, as the lock requires: if term 12 is realised this way, the r prediction rises by ~8% relative to the single-field one.
+**Term 12 (holding the volume) at the end of tonight:** CONDITIONAL, with a full classical account that lands the size, costs no new dial, and shifts r by
+~+8%; open: (i) v4's explicit brane configuration with a fluxed condensing stack (dual Coxeter 3-12) parallel to and separated from the visible branes, (ii) the
+copy's literature home at order 3/2.
