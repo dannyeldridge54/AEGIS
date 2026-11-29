@@ -26919,3 +26919,11 @@ the end (+4.5), which move the CMB point down the potential (y 53.1 -> 49.2 at N
 is a re-mapping of N*: about -0.004 in n_s (~1.3 CMB sigma) and +20% in r, from the same model. Two exits on record: a stronger switch-on (a kappa > 1:
 fewer extra e-folds, D2433's trend) or folding the shift into the tilt C (row 9, already fitted) — which would spend the fitted dial differently, not add one.
 Owed: whether a kappa ~ 2 (still switching on in the last fraction of an e-fold, D2424 limit) keeps D2424's PASS and brings the n_s shift under 0.0015.
+
+## D2438 (29 Nov 2026, hints loop tick 13) — I6 non-Gaussianity with the new second light field (the copy): unchanged, null-type [CENTRE, FIT (arithmetic in code) + LITERATURE; 1 search + 1 fetch; record first: I6 already HAVE with a locked ~0.012 forecast, line ~24218]
+**Data.** Planck 2018 IX (arXiv:1905.05697 abstract): f_NL local = -0.9 +- 5.1, equilateral -26 +- 47, orthogonal -38 +- 24 (68% CL, statistical).
+**Ours.** Single-field squeezed limit (5/12)(1 - n_s): 0.0122 at n_s 0.9706 (v5 fit), 0.0170 at the D2437 control, 0.0187 at D2437's copy + racetrack point —
+all 0.18 sigma from the local value [code]. The copy is a second light field (D2394a); a light field can source local f_NL only through the curvature it
+converts, ~ (zeta_copy / zeta)^2 times O(1): with D2423's zeta_copy <~ 4e-7 against zeta = 5e-5, that is <~ 1e-4 [estimate]. The "modulated end" channel the
+record listed as untested (line ~24225) is therefore closed for the copy at this level; still open for any OTHER light field. **I6: no change (HAVE, null-type).**
+Source: arXiv:1905.05697.
