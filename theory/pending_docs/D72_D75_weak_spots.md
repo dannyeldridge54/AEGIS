@@ -28456,3 +28456,17 @@ integer. Correction to D2550/D2552's emphasis: chi = 6 (the standout, chosen wit
 of which the library has 9 shapes (4 with a P^2 point: none — the P^2 shapes are chi = 6, 6, 12, 12: P(8,20,17,9,6)[60] and P(11,5,11,27,6)[60] are chi = 12 WITH a P^2 point).
 **So the shapes to carry forward:** P(8,20,17,9,6)[60] and P(11,5,11,27,6)[60] — chi = 12 (tilt centred), a P^2 point (hidden-stack home); their h11 is not yet known (they have a
 non-isolated point / curve, outside G1's counter). Caveats: C from BBHL + Green-Gutperle reading (from memory, flagged); g_s ~ 1 at rho; Delta N_eff dialled.
+
+## D2557 (29 Nov 2026) — every generated shape is now indexed by a symmetry signature and a hash (storage for the hypothesis section) [CENTRE, BOOKKEEPING; tools/geometry/index_d2557.py; no test]
+Danny 08:58: tag each number set the generator turns into a shape with a hash showing its symmetry/catalogue, for easy access, and store it with the hypotheses for later data-gathering.
+File: geometry/cy_index_v1.json — 773 shapes, 773 unique hashes. Signature = CY3 | degree d | the five charges (sorted fractions summing to 1) | chi | singular-point orders Z_g | number of
+singular curves | P^2 flag; hash = first 12 hex characters of sha256(signature). Each entry also stores: weights, block structure + exponents (to regrow it), denominators, which are prime,
+which are Mersenne numbers, d prime or not, Hodge numbers where known (D2554), and the UFE tilt verdicts (D2556) for window shapes; plus the source D-notes.
+Carry-forward shapes by hash: e300b44ea36f = P(8,20,17,9,6)[60] (chi +12, Z2.3.4.8.9.17, one curve, P^2); 59cd5a95d4a1 = P(11,5,11,27,6)[60] (chi +12, Z3.11.27, P^2);
+70ddd85daa95 = P(8,5,11,12,9)[45] (chi +6, Z3.8.11.12, P^2, (h11, h21) = (19, 16)).
+
+## H-D2558 (29 Nov 2026, HYPOTHESIS — Danny, for CubeMind; storage, not tested) — there is a shape that shows the prime numbers even at the quantum level, if they are folded
+Statement (Danny): there has to be a shape that can show these prime numbers even at the quantum level if they're just folded; gather more data on it (this is his CubeMind hypothesis).
+Storage: geometry/cy_index_v1.json (D2557) — per shape: charges, denominators, prime and Mersenne-number denominators, point orders. Related: H-D2555 (axis = meeting of + and - sequences).
+Recorded so far (not support): D2554's six prime/Mersenne statistics on 773 shapes were NULL for the UFE window; D1999/D2004 (Mersenne digit rules) NULL. A fair future test must name its
+statistic before looking, and compare against the whole index (and a second family, e.g. CICY or toric, to avoid one family's quirks).
