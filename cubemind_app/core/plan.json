@@ -46,8 +46,8 @@
   {
    "n": 8,
    "what": "Phone: Status, Ask, Approve from anywhere, private",
-   "state": "waiting",
-   "how": "needs Tailscale installed and signed in on the PC and the phone \u2014 waiting for Danny's yes to the download and his own sign-in"
+   "state": "done",
+   "how": "confirmed by Danny 2026-11-28: works on the phone over the private Tailscale address"
   },
   {
    "n": 9,
