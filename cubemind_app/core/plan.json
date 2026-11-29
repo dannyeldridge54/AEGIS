@@ -1,20 +1,95 @@
 {
  "goal": "A system that runs itself off numbers, keeps the whole field as saved, checked items, calls a model only when words or pictures are needed, and can be watched and talked to from the phone.",
  "steps": [
-  {"n": 1, "what": "Numbers loop: compute, check a second way, file with a fingerprint", "state": "running", "how": "4 tools; every result PASS or VOID; nothing is deleted"},
-  {"n": 2, "what": "Field Toolkit: the whole field as saved items with standing, prerequisites and source", "state": "running", "how": "23 items seeded from the equation document; target: every row of it"},
-  {"n": 3, "what": "On-call models: language, coder, vision, picture — loaded only when asked", "state": "running", "how": "models chosen to fit the graphics card whole; a missing model is reported, never fatal"},
-  {"n": 4, "what": "Chat with look-up first: answers quote the records and their standing", "state": "running", "how": "matching toolkit items, live status and the last turns go in front of every question"},
-  {"n": 5, "what": "Learning: the language model is quizzed on the toolkit and graded", "state": "running", "how": "one question every 30 minutes; score per subset on this page"},
-  {"n": 6, "what": "Trajectory: one line per day showing whether it is advancing", "state": "running", "how": "checks, pass share, toolkit size, quiz score"},
-  {"n": 7, "what": "Starts by itself when the computer starts", "state": "next", "how": "a start-up entry; removable with one click"},
-  {"n": 8, "what": "Phone: Status, Ask, Approve from anywhere, private", "state": "waiting", "how": "needs Tailscale installed and signed in on the PC and the phone — Danny's step"},
-  {"n": 9, "what": "Grow the toolkit until every row of the equation document is an item with a tool where one exists", "state": "next", "how": "from the master checklist and the D-notes"},
-  {"n": 10, "what": "Go where progress is: spend cycles on the subsets whose scores are moving", "state": "next", "how": "a table of recent pass and quiz rates; a fifth of the time on everything else"},
-  {"n": 11, "what": "Find formulas from its own numbers, accepted only on inputs the search never saw", "state": "later", "how": "background job for the on-call coder"},
-  {"n": 12, "what": "Improve its own tools against their testers; keep every working version", "state": "later", "how": "the testers, the guard, the ledger and the selection rule stay read-only to it"},
-  {"n": 13, "what": "First approval action: install a listed package after a yes on the Approve screen", "state": "next", "how": "nothing is installed, downloaded or put live without that yes"},
-  {"n": 14, "what": "A local picture-maker for the picture role", "state": "later", "how": "none chosen yet"},
-  {"n": 15, "what": "One .exe", "state": "next", "how": "recipe and build script are in the folder; runs from Python today"}
+  {
+   "n": 1,
+   "what": "Numbers loop: compute, check a second way, file with a fingerprint",
+   "state": "running",
+   "how": "4 tools; every result PASS or VOID; nothing is deleted"
+  },
+  {
+   "n": 2,
+   "what": "Field Toolkit: the whole field as saved items with standing, prerequisites and source",
+   "state": "running",
+   "how": "23 items seeded from the equation document; target: every row of it"
+  },
+  {
+   "n": 3,
+   "what": "On-call models: language, coder, vision, picture \u2014 loaded only when asked",
+   "state": "running",
+   "how": "language = qwen3:8b (fits the card whole), coder = qwen2.5-coder:14b; the 30b coder only fits a third on this card (6.3 of 19 GB), so it is not used here"
+  },
+  {
+   "n": 4,
+   "what": "Chat with look-up first: answers quote the records and their standing",
+   "state": "running",
+   "how": "matching toolkit items, live status and the last turns go in front of every question"
+  },
+  {
+   "n": 5,
+   "what": "Learning: the language model is quizzed on the toolkit and graded",
+   "state": "running",
+   "how": "one question every 30 minutes; score per subset on this page"
+  },
+  {
+   "n": 6,
+   "what": "Trajectory: one line per day showing whether it is advancing",
+   "state": "running",
+   "how": "checks, pass share, toolkit size, quiz score"
+  },
+  {
+   "n": 7,
+   "what": "Starts by itself when the computer starts",
+   "state": "running",
+   "how": "start-up entry installed 28 Nov; remove with REMOVE_AUTOSTART.bat"
+  },
+  {
+   "n": 8,
+   "what": "Phone: Status, Ask, Approve from anywhere, private",
+   "state": "waiting",
+   "how": "needs Tailscale installed and signed in on the PC and the phone \u2014 waiting for Danny's yes to the download and his own sign-in"
+  },
+  {
+   "n": 9,
+   "what": "Grow the toolkit until every row of the equation document is an item with a tool where one exists",
+   "state": "next",
+   "how": "from the master checklist and the D-notes"
+  },
+  {
+   "n": 10,
+   "what": "Go where progress is: spend cycles on the subsets whose scores are moving",
+   "state": "next",
+   "how": "a table of recent pass and quiz rates; a fifth of the time on everything else"
+  },
+  {
+   "n": 11,
+   "what": "Find formulas from its own numbers, accepted only on inputs the search never saw",
+   "state": "later",
+   "how": "background job for the on-call coder"
+  },
+  {
+   "n": 12,
+   "what": "Improve its own tools against their testers; keep every working version",
+   "state": "later",
+   "how": "the testers, the guard, the ledger and the selection rule stay read-only to it"
+  },
+  {
+   "n": 13,
+   "what": "First approval action: install a listed package after a yes on the Approve screen",
+   "state": "next",
+   "how": "nothing is installed, downloaded or put live without that yes"
+  },
+  {
+   "n": 14,
+   "what": "A local picture-maker for the picture role",
+   "state": "later",
+   "how": "none chosen yet"
+  },
+  {
+   "n": 15,
+   "what": "One .exe",
+   "state": "next",
+   "how": "recipe and build script are in the folder; runs from Python today"
+  }
  ]
 }
