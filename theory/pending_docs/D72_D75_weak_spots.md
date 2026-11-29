@@ -27018,3 +27018,16 @@ no charged matter the anomalous U(1) has no field to give a vev, so its D-term v
 separated from the visible stacks, carrying one unit of worldvolume flux? That is a question about v4's brane list, answerable from the record's geometry
 files (next test step or a record check), not a literature question.
 Source: arXiv:hep-th/0407130.
+
+## D2447 (29 Nov 2026, hints loop tick 23) — D2446's owed check against v4's brane list: the list is not written; one candidate on record [CENTRE, RECORD + arithmetic in code; no search]
+**Record.** v4's explicit brane configuration (stacks, wrappings, worldvolume fluxes on Z6-II / Omega R) has been owed since D2064-area notes (Q4/Q5 merged:
+"write v4's explicit brane configuration"); the visible sector must be split stacks (D2064); the visible three-family flux |M| = 9 gives D3 charge 46 for
+N_vis = 5; the dark sector has an SU(12) stack on the dark cycle (sigma_d = 40.3 = 2 sigma_vis, D1812), and "no published example carries a hidden stack
+anywhere near SU(12)" — its fit inside Z6-II's tadpole is unshown and doubtful (line ~20704).
+**Candidate.** SU(12) has dual Coxeter number 12: with m = 2 units of worldvolume flux, a kappa = 4 pi m / N = 2.09 (m = 1: 1.05) [code] — inside the
+range D2443 found to pass both rules (a kappa = 2). It also sits on the dark cycle, a torus with no visible stack at all (D1887), which is exactly D2446's
+"parallel and separated" geometry, so its flux would bring no chiral matter with the visible branes.
+**But.** It holds the DARK cycle (D1812), not the visible size that term 12 is about; the visible size's racetrack needs its own condensing stack(s), whose
+dual Coxeter 6-7 (m = 1) or ~12 (m = 2) is the same rank class v4's other groups have — still not placed. And the dark SU(12)'s own tadpole fit is doubtful.
+**Status.** Item (i) of term 12 reduces to the long-owed task "write v4's explicit brane configuration", now with a concrete target: a fluxed condensing
+stack of dual Coxeter 6-7 (m = 1) or ~12 (m = 2), parallel to and separated from the visible stacks, on the visible size's cycle, inside the tadpole.
