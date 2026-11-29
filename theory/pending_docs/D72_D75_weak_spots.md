@@ -26263,3 +26263,22 @@ it. But the barrier on the large-size side falls from 8% at the knot to a millio
 - The first-use and end-state stabilisers are now ONE object with a continuously moving minimum — the requirement written in D2362.
 **Owed:** (1) the roll WITH inertia on F' from y = 60 in the valley and displaced from it (does it stay; n_s, r) — one locked run; (2) the size's
 mass along the valley against the expansion rate; (3) where the power 1/2 comes from (reduction from eight to four dimensions).
+
+## D2404 (29 Nov 2026) — pp while D2403 runs: what the "chosen" power 1/2 IS — dividing by the torus's volume [CENTRE, DERIVED BY HAND from the definition of nu fetched in D2399 (Basu eq. 17: nu = 1/(tau_2 V^2), V in string units); no search, no run]
+**Step 1.** nu^(-1/2) = tau_2^(1/2) x V.
+**Step 2.** Going from string units to ten-dimensional Einstein units rescales lengths by tau_2^(1/4) (metric factor e^(-phi/2), with e^(-phi) = tau_2),
+so a two-dimensional volume picks up tau_2^(1/2). Hence nu^(-1/2) = V_E, the torus's volume in ten-dimensional Einstein units.
+**Step 3.** The joint function's leading term is nu^(-1/2) x E(S,3/2) = V_E x (the ten-dimensional coefficient): the eight-dimensional coefficient is
+the ten-dimensional one integrated over the torus, plus finite-size corrections.
+**So** E' = nu^(1/2) x E(joint) = E(joint) / V_E = the coefficient PER UNIT VOLUME of the torus: the ten-dimensional function E(S,3/2) plus everything the
+finite torus adds to it. The frame factor of D2402 is not an arbitrary power; it is "measure the function per unit volume".
+**What this settles and what it does not.**
+- Settles: why 1/2 and no other power; and why the large-size corner gives back exactly our potential — at infinite size E' IS E(S,3/2).
+- Reads D2402 in plain terms: our founding rule (energy = slope-squared of the logarithm of the function) applied to the per-volume function gives
+  our potential at infinite size, and at finite size the corrections create the resting point. The size is fixed where the finite-size corrections
+  stop changing the per-volume function: d(ln E')/d(size) = 0.
+- Does not settle: WHY the energy should be built from the per-volume function rather than the total (this is part of the founding assumption, term
+  7); and the loss of the lattice's full symmetry is now understood, not removed — "per unit volume of this torus" singles the torus out.
+- The scheme constant c: in E' it enters as c / V_E, a pure finite-size term that vanishes at infinite size. So c does not touch our inflation
+  potential at all; it only moves the resting size. [by hand]
+**Resting size in these units.** t0 = -0.743 means V_E = e^(0.37) = 1.45 at both knots (c = 0); with c = 5, V_E = 2.6.
