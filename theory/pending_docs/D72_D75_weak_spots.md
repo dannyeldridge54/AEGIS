@@ -28844,3 +28844,12 @@ Variants: M_s x 2 pi -> S 1.12%, U 0.53% (upper m3/2 edge -> 10^15.65); barrier 
 Flags (unresolved, not vetoes): g_s = 1.155 > 1 at rho (C13; needs the F-theory description); sqrt(F)/M_s ~ 10; H_inf/m_vol 1.2-1.3 (volume not heavy during inflation; phi0 ~ M_P is an assumption on the safe side of the barrier); near-maximal CP asymmetry (eps >= 0.6-0.7 eps_DI).
 Forward statement (replaces D2598's): Delta N_eff = 0.11-0.29 with the Giudice-Masiero coefficient Z >= 2.6-3.2; Z = 1 excluded; no TeV superpartners; heavy neutrino ~1e12 GeV; T_R ~ 1e9 GeV.
 Survivor-fraction history (referee m4): Z range, phi0 rule, M1 dial, n, kappa and the m3/2 range were added/widened across D2585-D2599 after failures; 0.14-0.25% is quoted with that history.
+
+## D2599a (CORRECTION, referee round 2: NOT BALANCED — 1 major, 3 minors)
+R2-1 MAJOR CONFIRMED: the LVS barrier layer M_P (m3/2/M_P)^{3/2} equals m3/2 sqrt(c_K W0/Vol) = 5.4-7.3 m_vol here, ~6x too generous; the barrier is set by V_b ~ m_vol^2 M_P^2 x O(0.1-1),
+ i.e. H_inf <~ m_vol; across the S region H_inf/m_vol = 1.05-1.93 (the "1.2-1.3" quoted were medians only). With a consistent coefficient both scenarios EMPTY (cf. the c_b = 0.1 variant).
+R2-2: scenario U is inconsistent with the model's own x (f_vis on the small cycle) -> reference only; quote S. R2-3: Z >= 3.2 is unnatural for a Giudice-Masiero coefficient; the Z range was widened after round 1 (in the lock).
+R2-4: with g_s = 1.155 and sqrt(F)/M_s ~ 10 the verdict can only be CLOSED-CONDITIONAL. D2599's "CLOSED" is downgraded.
+Zoom-out (builder): the record already has the inflation-time hold — term 12, the copy + racetrack (D2417/D2418/D2454, CONDITIONAL/RISK): during the roll the volume is NOT held by the LVS barrier, and
+ after the hand-over the size is caught with leftover energy 3.4e-4 (k = 3), 1.0e-6 (k = 3, soft racetrack), 5.2e-14 (k = 10) in inflation-height units (D2418, step size checked D2421).
+ D2594's phi0 ~ M_P (the standard moduli problem) ignored this. The leftover sets the modulus's starting energy fraction r0 directly. Next: D2600.
