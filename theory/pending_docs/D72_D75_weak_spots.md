@@ -25819,3 +25819,14 @@ missing. (Aside, not ours to interpret: the lowest B-mode, n = 1, is high — 53
 **Ledger row 14:** band powers: no support (D2380); high COSEBI modes: no excess (D2382). Both candidate laws for q (D2354, D2381) remain untested below 1.65.
 **Step back.** Two data looks today, both empty. For the layered model the honest position is: a mechanism candidate on paper (the lattice's own
 ratios), no signal in the lensing data we hold, and no quantitative bound yet. The model's evidence still rests on the three distinctive numbers.
+
+## D2383 (28 Nov 2026, evening) — pp: three untested rows closed by structure, from the record (no run) [CENTRE; record D2088, D1659, D1906a/b, D2352, D2377; two reference values from memory, flagged]
+| row | what the model contains | status |
+| E11 vacuum stability | The Higgs self-coupling is set POSITIVE by the superpartner boundary at 1.3-2.6e5 GeV (D2088: m_h = 125.1 GeV needs tan beta ~ 1.9 there; tools/seed/mh.py). In the Standard Model alone it would turn negative only near 1e10 GeV [from memory] — five orders above our boundary. So the instability scale is never reached. | LIMIT-OK by structure (was INPUT / UNTESTED) |
+| M10 binary pulsars | Dipole radiation and extra orbital decay need a LIGHT scalar coupled to ordinary matter. In the model as it stands none exists: the coupling S and the sizes are heavy after inflation (or the size-type thread is excluded, D1906a/b), and the thread couples to the dark baryon only (D2352) and has no carrier among fields that touch ordinary matter (D2377). | LIMIT-OK by structure — conditional on the thread's eventual carrier staying dark-only (was UNTESTED) |
+| N1 stellar cooling | Dark photon: 0.3-12.8 GeV is far above stellar and supernova temperatures; our own D1659 already notes those bounds act below ~0.1-0.2 GeV. Axion-photon part: needs our photon-axion's coupling against the helioscope / horizontal-branch bound (~6.6e-11 per GeV [from memory]) — not done. | dark-photon part LIMIT-OK; axion part still UNTESTED |
+Not attempted (need real work, not a sentence): F12 flavour-changing currents with our soft terms; M7 Oklo / mass-ratio drift as a separate row; D4, D9
+swampland-type checks; C3, C4 consistency conditions for v4.
+**Count.** Untested 21 -> 19 (E11, M10), with N1 half-closed.
+**Note for the pattern.** M10's condition is the same sentence as D2367's rule from the other side: the model passes the precision gravity tests exactly
+because each use keeps to its own side; any future carrier for the thread that touches ordinary matter would reopen this row.

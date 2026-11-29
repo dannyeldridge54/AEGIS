@@ -103,7 +103,7 @@
 | E8 | Higgs mass | 125.2 GeV *file* | COND (split SUSY, tan β 1-4) |
 | E9 | Higgs vev 246 GeV / hierarchy M_P/v | — | INPUT (I5, tuned) |
 | E10 | Higgs couplings, self-coupling, width | LHC | SM (UNTESTED) |
-| E11 | Top mass; vacuum stability | PDG | INPUT / UNTESTED |
+| E11 | Top mass; vacuum stability | PDG | LIMIT-OK by structure: quartic set positive at the 1.3–2.6e5 GeV boundary (D2088, D2383) |
 | E12 | Charge quantisation; neutrality of atoms | exact | INPUT-like |
 | E13 | Muon g-2 | now ~SM | SM |
 | E14 | Electron g-2 and α determinations | — | SM |
@@ -258,7 +258,7 @@
 | M7 | Variation of m_p/m_e, Oklo, quasar spectra | bounds | UNTESTED separately |
 | M8 | Gravitational-wave speed | |c_g/c - 1| < 1e-15 *file* | SM |
 | M9 | GW polarisations, ringdown, inspiral tests | GR | SM |
-| M10 | Binary pulsars (orbital decay, dipole radiation) | GR | UNTESTED NEW |
+| M10 | Binary pulsars (orbital decay, dipole radiation) | GR | LIMIT-OK by structure — no light scalar coupled to ordinary matter; conditional on a dark-only thread carrier (D2383) |
 | M11 | Black-hole shadows (EHT) | GR | SM NEW |
 | M12 | Lorentz invariance; CPT | exact | SM |
 | M13 | Black-hole superradiance (ultralight axions) | spin bounds | LIMIT-OK |
@@ -489,3 +489,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2380: KiDS-Legacy fixed-ratio test — NO SUPPORT; lattice ratios unresolved by band powers; B-mode control clean.
 - D2381: the lattice of strings rescales into itself only at the knots — by √2 at i, by √3 at ρ (rerun PASS after a logged deviation): a second candidate law for the package's ratio q. Not tested on the sky.
 - D2382: KiDS-Legacy high COSEBI modes (n = 7–20) against zero: χ² 311.5/294 (p = 0.23), control 304.0/294 — NO EXCESS; ratios 1.65–2.2 show nothing; below 1.65 untested.
+- D2383: E11 and M10 closed by structure; N1 half-closed (dark-photon part). Untested 19.
