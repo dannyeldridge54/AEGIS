@@ -1,9 +1,9 @@
 # The UFE, version 6: the combined equation, with every term tagged (29 Nov 2026)
 
-**Read this first.** Danny asked for the full equation, built so that everything we are already sure of rolls in first and only small numbers are left to dial (07:28–07:31). This is it — but after the referee rounds (29 Nov 08:10–08:40) it has two open obstructions: the volume hold (term 12, RISK) and the extra radiation (ΔN_eff, FAIL as written). It is v5 with three changes from tonight's work, D2453–D2518:
+**Read this first.** Danny asked for the full equation, built so that everything we are already sure of rolls in first and only small numbers are left to dial (07:28–07:31). This is it — but after the referee rounds (29 Nov 08:10–08:40) it has one open obstruction, the volume hold (term 12, RISK), and the extra radiation is CONDITIONAL on the modulus mass (D2546: passes at m_T ~ 1e9–1e10 GeV). It is v5 with three changes from tonight's work, D2453–D2518:
 1. **One field.** The rolling coupling is the F-theory fibre. In F-theory the axio-dilaton *is* a torus shape, so branches (a) and (b) become one object (D2497, D2509).
 2. **Visible sector = v5's supersymmetric fluxed 7-branes, f_vis = T_vis + 9S, S = −iτ (Re S = Im τ)** (corrected 29 Nov 07:45, D2520: a single-torus flux is not supersymmetric (hep-th/0406092 eq. 2.17), and it is not needed — the visible coupling's Kähler offset makes its slope harmless, so D2508a and D2509's d2 are withdrawn). The visible branes' SUSY condition involves only Kähler moduli, so there is still **no D-term along the roll**.
-3. **ΔN_eff: the engine accepts 0.04–0.29 (D2515; best ≈ 0.12), and v6's own modulus decay does NOT supply it cleanly:** after the referee's correction (D2519a, D2540) only the band with gauginos open and an undiluted T coupling passes (0.22–0.25); v6's f_vis = T + 9S dilutes it (x = 0.44–0.86) and gives 0.29–0.68 (FAIL, D2540a).
+3. **ΔN_eff: the engine accepts 0.04–0.29 (D2515; best ≈ 0.12), and v6's own modulus decay does NOT supply it cleanly:** after the referee's correction (D2519a, D2540) with the dilution factor at the right T_R (D2546), a modulus of m_T ~ 4.3e9 GeV (T_R ~ 1e4 GeV, MSSM g*) gives 0.16–0.27 and every goal is met even with v6's dilution x = 0.72; it fails for x ≲ 0.7 (range 0.44–0.86) and for a light modulus (D2542).
 
 Sources: UFE v5 (bridge/UFE_EQUATION_v5_2026-11-28.md), tonight's D2453–D2518, and engine runs D2510, D2513, D2516, D2517.
 
@@ -34,14 +34,14 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
 
 **Superpotential.**
 
-    W = W₀ + A e^{−(2π/4) f_hid} [energy ∝ e^{−(4π/4) Re f}: aκ = 4π/N refers to |W|²] + (racetrack partner) + Y_q(u) Q H q^c + Y_ℓ(ρ) L H e^c + Y_ν(i) L H N + ½ M_N N N + …
+    W = W₀ + A e^{−(2π/4) f_hid} [on the plateau the cross term W₀·A e^{−(2π/N)Re f} dominates, so the switch-on exponent is aκ = 2π/(N_c − N_f) (D2543; replaces the |W|² reading 4π/N); its phase cos(a Im f_hid + arg) contains C₀, which must be stabilised along the roll] + (racetrack partner) + Y_q(u) Q H q^c + Y_ℓ(ρ) L H e^c + Y_ν(i) L H N + ½ M_N N N + …
 
 **Potential.**
 
     V = V∞ · (4/9) y² |∇ ln E(τ, 3/2)|² · [1 + C (E(τ,3/2) − E(ρ,3/2))]  +  V_hold(s; τ)  +  V_DE(φ)  +  V_soft
 
     E(τ, 3/2) = Σ′ y^{3/2}/|m + nτ|³  =  −4π² × (regularised total tension of all (m,n) branes)   (D2500–D2501, PASS)
-    V_hold = h·F_T(s) (the copy, during the roll) + e^{−aκ(y − y_end)} K (s − s*)²,  aκ = 4π·1/h∨ = π   (D2454 PASS for a massive-flavour condensate; as built the hidden sector has N_f = 2 → RISK, D2535a; which term dominates V is open, V17)
+    V_hold = h·F_T(s) (the copy, during the roll) + e^{−aκ(y − y_end)} K (s − s*)²,  aκ = 4π·1/h∨ = π   (D2454's PASS value; with D2543's cross-term reading the as-built N_f = 2 gives exactly aκ = π; RISK stands because det M ≠ 0 needs a bidoublet vev, D2535a)
 
 **Vacuum.** τ = ρ = e^{iπ/3}. Several independent statements single out this point:
 - it is the densest packing (D2474);
@@ -49,7 +49,7 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
 - it is a knot of our potential;
 - F-theory puts a non-Higgsable SU(3) there (D2327).
 
-**Extra radiation (D2540/D2540a, after referee):** the modulus-decay source gives 0.22–0.25 (gauginos open, x = 1; PASS), 0.39–0.44 (no gauginos), and with v6's dilution x = 0.44–0.86 0.29–0.68 (FAIL); a light modulus also over-closes the wino (D2542); the D2533 value 0.08–0.09 is VOID. Earlier text: the size modulus decays mostly into the 12 visible gauge bosons (it sits in f_vis) and a little into its own axion — computed band 0.08–0.43, 4 of 6 cases inside the D/H window (D2518, D2519).
+**Extra radiation (D2546, after three referee rounds):** with m_T ~ 4.3e9 GeV (T_R ~ 1e4 GeV, MSSM g*) the modulus gives 0.16–0.27, PASS at x = 0.72–1; FAIL for x ≲ 0.7 or a light modulus (wino over-closure, D2542); the D2533 value 0.08–0.09 is VOID. Earlier text: the size modulus decays mostly into the 12 visible gauge bosons (it sits in f_vis) and a little into its own axion — computed band 0.08–0.43, 4 of 6 cases inside the D/H window (D2518, D2519).
 
 ---
 
@@ -63,13 +63,13 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
 | 8 | Which field rolls | **One object: the F-theory fibre τ** (branches (a) and (b) merged) | D2497, D2509 |
 | 9 | Tilt C | FITTED. **Its function is forced to be a leftover of the tension sum; the sign is open.** | D2511 |
 | 11 | Threshold | CONDITIONAL, geometric (α_s = 0.1175). **The engine needs no dial for it.** | v5, D2517 |
-| 12 | Holding the volume | **RISK (D2535a): the hidden U(4) has N_f = 2 chiral flavours (one crossing with each SU(2), which are their own images); the ADS exponent 2π is outside the window and det M needs a bidoublet vev; needs a non-chiral hidden divisor (D2536).** Earlier: CONDITIONAL → consistent: copy + hidden SU(4) racetrack, aκ = π PASS; the visible slope (9τ) is harmless because of the Kähler offset (D2520); one-loop holomorphic f adds no τ (0705.2366). | D2454, D2512, D2520 |
+| 12 | Holding the volume | **RISK (D2535a, D2543): the hidden U(4) has N_f = 2 chiral flavours; the exponent is fine (aκ = π, cross term), but det M ≠ 0 needs a (2_L, 2_R) bidoublet vev that breaks SU(2)_L × SU(2)_R at ~1e14 GeV; needs a non-chiral hidden divisor (D2536).** Earlier: CONDITIONAL → consistent: copy + hidden SU(4) racetrack, aκ = π PASS; the visible slope (9τ) is harmless because of the Kähler offset (D2520); one-loop holomorphic f adds no τ (0705.2366). | D2454, D2512, D2520 |
 | 13 | Control at ρ | CONDITIONAL: F-theory geometric description (O(1) coupling is generic, 1603.01639). No inflation construction in print. | D2497, D2498 |
 | — | Visible D-term along the roll | **Absent:** the SUSY condition f^i/Im T^i = −f^j/Im T^j involves Kähler moduli only | D2520 |
 | — | Reheating survives | **SAFE:** T_R/T_crit = 7e-4 to 5e-3 | D2506 |
 | — | Yukawa structure | **tree-level RANK 1 (D2534, D2534a):** left families on T3, right on T2; one bidoublet → Y_u = Y_d = Y_e, no CKM, m1 = m2 = 0 at tree level |
 | — | Three families | g = 3, I = 3 (hep-th/0412150; D2524, D2534) | D2524 |
-| — | ΔN_eff | **REQUIRED 0.04–0.29; source after correction 0.22–0.68; only gauginos-open + x = 1 passes; v6's x = 0.72 FAILS; LSP/gravitino yield and T_R not computed** | D2540, D2519a |
+| — | ΔN_eff | **CONDITIONAL: 0.16–0.27 at m_T ~ 1e9–1e10 GeV passes (D2546); light modulus excluded (D2542); gravitino channel not computed** | D2546, D2541a, D2519a |
 | 14–19 | Leptons, neutrinos, quarks, soft terms, dark energy, dark photon | unchanged from v5 | v5 |
 
 **What v6 gives up from tonight's branch (b):** the coincidence that the visible branes become supersymmetric exactly at ρ (D2483). In v6 their supersymmetry does not depend on τ at all, so there is no D-term cost either (D2520).
@@ -103,7 +103,7 @@ The four candidate branches were compared on one board (D2510, corrected by D250
 4. An F-theory construction in which τ rolls on the plateau (term 13; none in print, D2498).
 5. A cosmic-time integrator for the period after inflation (D2507 VOID). This matters only for the cooling-switch variant.
 6. ~~Engine fitter second order~~ closed (D2533): the main engine already uses the exact background.
-7. **NEW, top priority (D2535a–D2536):** the hidden condensate is blocked on the torus (N_f = 2 chiral flavours: ADS exponent 2π outside the window, and det M ≠ 0 needs a (2_L, 2_R) bidoublet vev that breaks SU(2)_L × SU(2)_R at the hidden scale ~1e14 GeV). Needs ONE Calabi-Yau/F-theory fold with the visible MSSM stacks, a separated del Pezzo hidden stack with τ-dependent non-chiral flux, and a constant-coupling fibre at ρ — the same object items 4 and term 13 need.
+7. **NEW, top priority (D2535a–D2536):** the hidden condensate is blocked on the torus (N_f = 2 chiral flavours: exponent fine by D2543's cross-term reading, but det M ≠ 0 needs a (2_L, 2_R) bidoublet vev that breaks SU(2)_L × SU(2)_R at the hidden scale ~1e14 GeV). Needs ONE Calabi-Yau/F-theory fold with the visible MSSM stacks, a separated del Pezzo hidden stack with τ-dependent non-chiral flux, and a constant-coupling fibre at ρ — the same object items 4 and term 13 need.
 
 ## 5. Forward tests (unchanged from v5 unless noted)
 
@@ -117,4 +117,4 @@ The four candidate branches were compared on one board (D2510, corrected by D250
 - wino 0.687 TeV
 - dark matter 12.8 GeV
 - proton 1.6e35 yr
-- ~~ΔN_eff = 0.08–0.09~~ withdrawn (D2533a). No ΔN_eff forward number until D2540's obstruction is resolved.
+- ~~ΔN_eff = 0.08–0.09~~ withdrawn (D2533a). Provisional: ΔN_eff = 0.16–0.27, conditional on m_T ~ 1e9–1e10 GeV (D2546) — not yet locked as a forward test.

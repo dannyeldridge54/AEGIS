@@ -28326,3 +28326,21 @@ moduli are fixed by the 3-form flux (the D3 budget N_flux = 112-116, D2524/D2535
 D2541's lightest row) — and so inherit D2542's wino over-closure unless heavier. (3) A T6 has three Kaehler moduli; v6's K keeps two combinations (T_vis, T_hid): the third must be fixed
 and its decay counted — owed.
 V16: READING; owed checks: C20 for the v6 hidden U(4); complex-structure masses vs D2542; the third Kaehler modulus.
+
+## D2541a — correction (referee round 3, T1/T4): the dilution factor depends on T_R
+D2541's "factor 3.12-3.48 applies" for m_T = 4.3e9 GeV was wrong: (43/7)(10.75/g*)^{1/3} = 2.86 (SM, g* = 106.75) or 2.22 (MSSM, g* = 228.75, the wino being below T_R ~ 1e4 GeV).
+Also the width omitted the Higgs channel and used the SM g* at high T (10-20% on T_R; no conclusion changes).
+
+## D2546 (29 Nov 2026) — Delta N_eff per modulus mass: on the heavy, displaced branch (m_T = 4.3e9 GeV, T_R ~ 1e4 GeV) v6 PASSES with its own dilution — V2 is OPEN-PASSABLE, not FAIL [CENTRE, COMPUTED; PREREG_D2546_NEFF_BY_MASS]
+Gauginos open, ratio 12x^2 + 2 (tools/rings/neff_by_mass_d2546.py; engine at alpha_s = 0.1175):
+| g* | x = 1 | x = 0.86 | x = 0.722 (v6) |
+| 228.75 (MSSM, adopted) | 0.158 PASS | 0.204 PASS | 0.269 PASS (N_eff +1.90, Y_p +1.92, D/H -0.19) |
+| 106.75 (SM) | 0.204 PASS | 0.263 PASS | 0.346 FAIL (N_eff +2.35, Y_p +2.25) |
+**Verdict (lock): OPEN-PASSABLE.** With the MSSM g* (the 0.687 TeV wino is lighter than T_R), v6's own size-modulus decay gives Delta N_eff = 0.16-0.27 and every engine goal is met, at
+m_T ~ 4.3e9 GeV (the record's natural racetrack mass, D2093), which is also heavy enough to avoid D2542's wino over-closure (T_R ~ 1e4 GeV, thermal freeze-out first).
+Conditions: (1) m_T ~ 1e9-1e10 GeV must be the actual modulus mass (it is BELOW H_inf = 5.7e12, so it is displaced during inflation and dominates later — the D2541 reading — but the
+hold must then not be the inflation-safe one); (2) the gravitino channel (BR ~ 1%) not computed; (3) x has a range 0.44-0.86 (S5): at x = 0.44, ratio 4.32, Delta N_eff = 0.51 (FAIL), so
+the pass needs x >~ 0.7. D2540/D2540a's "V2 FAIL as v6 stands" is replaced by this (it used the low-T_R factor).
+Forward number (provisional, with systematics): Delta N_eff = 0.16-0.27 (x 0.72-1, MSSM g*), conditional on m_T ~ 1e9-1e10 GeV.
+Caveats added (round 3, T5): D2542 — <sigma v> = 3e-24 is from memory and Sommerfeld enhancement at T_R of tens of MeV could lower Omega by a few; over-closure most likely stands.
+D2543 — the cross term goes as cos(a Im f_hid + arg) and Im f_hid contains Re S-axion = C_0 (tau's axion), so C_0 enters the hold along the roll; its stabilisation and sign are owed.
