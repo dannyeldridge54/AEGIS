@@ -28310,3 +28310,11 @@ sign: the exponent is fine; what remains is the meson det M != 0 needing a (2_L,
 (3) D2428's conversion and every a kappa quoted from it (D2443, D2448, D2454's m/N reading) must be re-read with the factor 1/2 — the NUMBERS of D2454 (a kappa = pi PASS) are
 unaffected, only their translation to group data changes.
 Status: V17 READING (cross term dominates on the plateau); D2428 flagged for correction (D2428a owed with a locked check of the switch-on profile).
+
+## D2544 (29 Nov 2026, V15 — referee R4) — the inflaton cannot decay into its own axion: at rho the two directions of tau have EQUAL mass (the bowl is round, A2/A7), so tau -> C_0 C_0 is kinematically closed [CENTRE, REASONING on recorded results]
+Kinetic coupling from K = -ln(-i(tau - taubar)) would give Gamma(phi -> a a) = m^3/(16 pi M_P^2) (n = 1 form, D2519a), which would beat the visible channel (S's share of f_vis is
+1 - x = 0.14-0.56, so its gauge width carries d^2 = 4(1 - x)^2 = 0.08-1.2): if open, the inflaton's energy would go mostly into dark radiation (fatal). It is NOT open: the checklist's A2/A7
+(D2261, D2271) record that the potential's curvature at rho is isotropic (0.375/0.375): m_axion = m_phi, so phi -> 2a needs m_phi > 2 m_a — false. Decays then go to visible gauge bosons/
+gauginos (and via mixing with T). Caveats: (1) isotropy holds for the potential's Hessian at rho; kinetic mixing of tau with T (through f_vis) is not included; (2) the leading
+gravitational-strength visible decay of the inflaton must reproduce the record's reheating T_R = 3.7-8.9e8 GeV (I12) — not rechecked here.
+V15: CLOSED kinematically (reading on recorded numbers).
