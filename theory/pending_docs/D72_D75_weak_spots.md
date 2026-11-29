@@ -27824,3 +27824,16 @@ stops short.
 the copy's push fades with F and the size slides from 3.66 to 1.74 (toward the copy's own minimum). So "switch at arrival" fails here on timing: arrival is too slow and too late. The
 D2418 / D2454 lesson stands — the hold has to be in place BEFORE the end of inflation (ramp over the last e-folds), not at arrival. [Single run; wall position and width as locked;
 the shape's late creep is a property of this model's post-inflation dynamics (no reheating/decay term) and could change with one.]
+
+## D2505 (29 Nov 2026) — Danny's mirror test (logged by voice ~06:45): NULL — the s <-> 1 - s mirror keeps the knots but rescales every energy by 1/(4 pi^2), which does not give the dark/visible mass ratio 13.65 [CENTRE, DERIVED + COMPUTED; PREREG_D2505 locked first; one run]
+Danny (voice, 06:3x-06:45): quantum side (dark photon) vs scalar side (proton) as mirror images, "we should be able to see it on the other side"; logged in his doc "Mirror test — dark sector at the
+s <-> 1-s image"; 06:47: "Lock and run the test."
+**Derived (in the lock).** From E*(s) = E*(1 - s): E(tau, 1 - s) = kappa(s) E(tau, s), kappa(s) = pi^(1-2s) Gamma(s)/Gamma(1 - s), INDEPENDENT of tau — so the mirror sector sits at the SAME
+knots (rho, i), with every E-built energy multiplied by kappa. At s = 3/2: kappa = -1/(4 pi^2) = -0.0253303; checked against D2501's regularised tension sums: -0.0253334 at rho, -0.0253336 at i
+(1.3e-4, the regulator's residual).
+**Comparison (3 exponents fixed in the lock).** Record m_X/m_p = 12.811/0.93827 = 13.654 (K2). |kappa|^-p: p = 1: 39.48 (miss 189%); p = 1/2: 2 pi = 6.283 (54%); p = 1/4: 2.507 (82%).
+**Verdict: NULL** (none within 5%; 3 comparisons). As disclosed.
+**What is learned anyway.** (1) The mirror is a GLOBAL rescaling, not a relocation: whatever lives on the mirror side has the same vacuum points (rho, i) and the same plateau shape — so a mirror
+dark sector would share our knots and our potential's shape exactly; only its overall energy scale (by 4 pi^2) and SIGN differ (kappa < 0: the tension side is the negative-energy mirror of the
+packing side). (2) The dark-matter mass in the record (12.8 GeV) comes from a different chain (asymmetric DM, D2315a), not from this mirror; a mirror-sector reading would need its own
+mass law, not a power of kappa. Not tested: a mirror acting on another weight (e.g. the E_2 / s = 2 member maps to s = -1, where kappa = 0 — the mirror of the next-order term vanishes).
