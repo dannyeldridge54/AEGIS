@@ -28926,3 +28926,16 @@ Requirement (term 12 / row C10 for the volume): a stabiliser giving the overall 
  condensate acting on tau_b), OR an inflation energy that does not push the volume (scaling assumption (x_min/x)^2 is the string-frame plateau ∝ M_s^4 — a sequestered inflaton would change it),
  OR H_inf lower by ~10x (r <~ 4e-6 — not v6's r = 4e-4). Caveat: m_vol = 0.348 m3/2/sqrt(Vol) normalisation flagged (D2577).
 This is now the binding obstruction of v6's modulus sector; D2601's post-inflation requirement sits downstream of it.
+
+## D2604 (CENTRE + DEEP) — the routes past D2603 (PREREG_D2604_VOLUME_HOLD_ROUTES)
+ROUTE 2 (weaker push from a sequestered inflaton, V_inf (x_min/x)^p): p = 2 -> m3/2 >= 1.56e16; 4/3 -> 1.66e16; 1 -> 1.61e16; 2/3 -> 1.46e16; 1/3 -> 1.14e16 GeV — all NOT-HELD (above M_KK and the W0 cap).
+ Only p = 0 (inflation energy fully independent of the volume) holds. A partly sequestered inflaton is not enough; it must be exactly volume-blind.
+ROUTE 1 (Kallosh-Linde-type Kahler coupling K ⊃ -beta (T+Tbar)|X|^2 to the inflation field, arXiv 1112.4488): held during inflation for beta_eff >= 1.5 (m^2 >= 9 H^2, independent of m3/2 — evades H <~ m3/2).
+ Price = alignment: the inflation-time minimum x_inf must match x_min to |ln(x_inf/x_min)| <= 0.0128 (1.3%) at m3/2 = 5e12, 0.105 (11%) at 8.5e13, 0.574 (78%) at 8.1e14, 0.877 (140%) at 1.41e15.
+ Verdict HELD-ALIGNED (>= 1% everywhere; comfortable at the top of the m3/2 window). Requirement: v6's plateau must be written as the F-term of a field X with that Kahler coupling (the record has the
+ plateau as the tau-fibre potential, not an X F-term) — this is a structural task, not a tuning; the 1112.4488 no-overshoot condition (sigma_0 ~ sigma_inf) is the same alignment.
+BEYOND (literature, not scored): (i) perturbative LVS (alpha'^3 + log loops, arXiv 2505.01246) fixes Vol = exp(0.365381/g_s^2 + 7/3) -> Vol = 1.11e4 needs g_s = 0.229, vs v6's g_s = 1.155 at rho:
+ the volume hold wants a weakly coupled dilaton, the inflaton wants tau at rho — one more sign that the hold's coupling and the rolling fibre must be different fields (C13).
+ (ii) Volume-modulus (inflection-point) inflation in perturbative LVS (2505.01246, 1509.07748): the volume is itself the inflaton — no destabilisation, n_s ~ 0.96, r ~ 1e-5 — would replace v6's r = 4e-4 (a different model).
+ (iii) CKLQ (0806.0809): in standard LVS H <~ m3/2^{3/2}; our D2603 number (H <= 0.1 m_vol) is the same physics in v6's potential.
+Standing: v6's overall-volume hold has ONE viable route found — a Kahler-coupled inflation sector (Route 1), comfortable for m3/2 >~ 1e14 GeV (alignment >= 17%); next derivation = write the tau plateau as an F-term with that coupling.
