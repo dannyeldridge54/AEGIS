@@ -28639,3 +28639,22 @@ the full two-modulus numerical scan (D2575) was stopped before finishing. (3) c 
 and M_s = 6.75e15 are partly built in; the real content is that an O(1), natural positive layer is enough — no tuning of its strength.
 **Status of the hold:** CONDITIONAL-PASS in the analytic four-engine model (a positive loop-type layer of natural size holds chi = +12 at the right volume); to become a result it needs the full
 numerical two-modulus check (D2575 rerun) and the loop coefficient's sign and size for an actual shape.
+
+## D2577 (29 Nov 2026) — outside-in: both outer layers run inward and meet at the centre with the identical fixed point (to 0); every particle re-read with its numbers; the complete-fit checklist written; one NEW tension found: the held volume's modulus (~6.6 TeV, estimate) decays at ~0.06 MeV, below the BBN floor [CENTRE, COMPUTED; PREREG_D2577_OUTSIDE_IN; tools/rings/outside_in_d2577.py; geometry/field_registry_v2.json; bridge/UFE_COMPLETE_FIT_CHECKLIST.md]
+A: branch L (negative space -> dark photon) and branch R (positive space) meet at the visible centre: every passed quantity equals D2576's fixed point exactly — PASS.
+Volume modulus (from the two-term hold, canonical sqrt(2/3) ln Vol): m ~ 0.35 m_3/2/sqrt(Vol) = 6.6e3 GeV at m_3/2 = 2e6 -> decays at ~0.06 MeV (scaled from D2541): BELOW the 5 MeV BBN floor and
+below the 30 TeV moduli bound (H7) — the cosmological moduli problem, an estimate (normalisation flagged). It needs m_vol >~ 1.3e5 GeV -> m_3/2 ~ 4e7 GeV at this volume, the same range D2547
+found for a gravitino that decays before freeze-out of the wino (2.4e7): one heavier gravitino would fix both; the wino would then have to stay at 0.687 TeV by a non-AMSB mass (already in S3).
+Complete-fit checklist: every parameter with value, status and source (bridge/UFE_COMPLETE_FIT_CHECKLIST.md): DERIVED 6, COMPUTED 15, CHOSEN-natural 4, CHOSEN-scenario 3, INPUT 9, OPEN 7, TENSION 1.
+
+## H-D2578 (29 Nov 2026, CATALOGUE — Danny 10:04; report-only) — every connection point or axis counts as a number, every connection is a string with a + end and a - end; primes as shapes: 1, 2, 3 = triangle; 4 = cube; the cube's centre connecting to the triangle = 5
+Connection graph of the field (points = particles + fields, strings = particle-field connections, each with one + end and one - end), outside in (D2577):
+| layer | particles | fields | points | strings | ends | cumulative points | cumulative strings | prime counts |
+| L1 negative space | 1 | 1 | 2 | 1 | 2 | 2 | 1 | points 2, ends 2 |
+| L2 dark photon | 2 | 3 | 5 | 4 | 8 | 6 | 5 | particles 2, fields 3, points 5, cum. strings 5 |
+| L3 centre (visible + observer) | 13 | 3 | 16 | 25 | 50 | 21 | 30 | particles 13, fields 3 |
+| L4 inner (string/scalar) | 7 | 5 | 12 | 11 | 22 | 30 | 41 | particles 7, fields 5, strings 11, cum. strings 41 |
+| L5 positive space | 0 | 1 | 1 | 1 | 2 | 30 | 42 | ends 2 |
+Cumulative points 2, 6, 21, 30, 30: Danny's 3 -> 4 -> 5 step does not appear as a run; the counts 2, 3, 5, 7, 11, 13, 41 do appear as layer counts (catalogued, not scored — no null; the counts depend on
+how the registry groups particles, e.g. "squarks, sleptons" as one row). Lattice strings by orientation (D2568): every pulse has equal + and - ends (the (m,n) <-> (-m,-n) pairing), e.g. pulse 14:
+536,903,680 each. Stored in field_tests/results/d2577_outside_in.json.

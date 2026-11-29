@@ -1,0 +1,505 @@
+{
+ "registry": [
+  {
+   "name": "inflaton tau",
+   "kind": "postulated",
+   "mass_GeV": 4401827515400.411,
+   "mass_tag": "estimate (round bowl at rho)",
+   "connections": {
+    "SU(3)": true,
+    "SU(2)": true,
+    "U(1)_Y": true,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": true
+   },
+   "origin": "F-theory fibre; E(tau,3/2) over all strings",
+   "event": "inflation ends, reheats",
+   "T_event_GeV": 890000000.0,
+   "event_tag": "record T_R (I12)",
+   "numbers": {
+    "n_s": 0.9727420442310561,
+    "running": -0.0009601866864636869
+   },
+   "hash": "e9bd0d8efe3d"
+  },
+  {
+   "name": "C0 axion",
+   "kind": "postulated",
+   "mass_GeV": 4401827515400.411,
+   "mass_tag": "equal to inflaton (round bowl)",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": false,
+    "U(1)_Y": false,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": true
+   },
+   "origin": "Re tau",
+   "event": "decays with the inflaton (phi -> aa closed)",
+   "T_event_GeV": 890000000.0,
+   "event_tag": "record",
+   "hash": "9072d40d3d88"
+  },
+  {
+   "name": "hidden U(4) gluons",
+   "kind": "postulated",
+   "mass_GeV": null,
+   "mass_tag": "confine at Lambda_h",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": false,
+    "U(1)_Y": false,
+    "dark U(1)": false,
+    "hidden U(4)": true,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "hidden stack (torus: blocked; P^2 home needed)",
+   "event": "confinement -> glueballs",
+   "T_event_GeV": 300000000000000.0,
+   "event_tag": "record 1e14-1e15 (D2529/30)",
+   "hash": "2e012537c597"
+  },
+  {
+   "name": "volume modulus",
+   "kind": "postulated",
+   "mass_GeV": 6599.703047888983,
+   "mass_tag": "ESTIMATE m ~ k m_3/2/sqrt(Vol), k = 0.348 (normalisation flagged)",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": false,
+    "U(1)_Y": false,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": true
+   },
+   "origin": "CY volume 1.1e4",
+   "event": "decays (reheats)",
+   "T_event_GeV": 5.661801070848611e-05,
+   "event_tag": "scaled from D2541",
+   "numbers": {
+    "Vol": 11111.718849203182,
+    "M_s": 6754928454074319.0,
+    "c": 1.62,
+    "xi": -0.10755175305420628
+   },
+   "hash": "d845e0c39dc3"
+  },
+  {
+   "name": "P^2 blow-up modulus",
+   "kind": "postulated",
+   "mass_GeV": null,
+   "mass_tag": "UNKNOWN (hold fails)",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": false,
+    "U(1)_Y": false,
+    "dark U(1)": false,
+    "hidden U(4)": true,
+    "negative-space link": false,
+    "gravity/moduli": true
+   },
+   "origin": "Z3 point -> P^2",
+   "event": "held by condensate",
+   "T_event_GeV": null,
+   "event_tag": "open",
+   "hash": "33e27a29a2cf"
+  },
+  {
+   "name": "negative-space psi",
+   "kind": "negative-space",
+   "mass_GeV": 0.0,
+   "mass_tag": "massless",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": false,
+    "U(1)_Y": false,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": true,
+    "gravity/moduli": false
+   },
+   "origin": "beyond the dark photon (D2564)",
+   "event": "dark sector decouples from visible",
+   "T_event_GeV": 3000.0,
+   "event_tag": "above superpartners (D2564 assumption)",
+   "numbers": {
+    "DeltaNeff": 0.13405541100248422,
+    "g_dec": 228.75,
+    "source": "D2576/D2577 computed"
+   },
+   "hash": "ec5b6cb3cc29"
+  },
+  {
+   "name": "gluino",
+   "kind": "postulated",
+   "mass_GeV": 4930.0,
+   "mass_tag": "engine (record)",
+   "connections": {
+    "SU(3)": true,
+    "SU(2)": false,
+    "U(1)_Y": false,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "U(3) gaugino",
+   "event": "freeze-out / decays",
+   "T_event_GeV": 246.5,
+   "event_tag": "x_f = 20",
+   "hash": "c7af5145a369"
+  },
+  {
+   "name": "wino",
+   "kind": "postulated",
+   "mass_GeV": 687.0,
+   "mass_tag": "engine forward test",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": true,
+    "U(1)_Y": false,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "SU(2)_L gaugino (non-AMSB in S3)",
+   "event": "freeze-out, then decays into X",
+   "T_event_GeV": 34.35,
+   "event_tag": "x_f = 20",
+   "hash": "b009fdcb7844"
+  },
+  {
+   "name": "gravitino",
+   "kind": "postulated",
+   "mass_GeV": 2000000.0,
+   "mass_tag": "S3",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": false,
+    "U(1)_Y": false,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": true
+   },
+   "origin": "local SUSY",
+   "event": "decays (winos -> X)",
+   "T_event_GeV": 0.7040425567474062,
+   "event_tag": "computed",
+   "hash": "f6bf59959d81"
+  },
+  {
+   "name": "squarks, sleptons",
+   "kind": "postulated",
+   "mass_GeV": 2000000.0,
+   "mass_tag": "~m_3/2 (S3)",
+   "connections": {
+    "SU(3)": true,
+    "SU(2)": true,
+    "U(1)_Y": true,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "scalar superpartners",
+   "event": "decay early",
+   "T_event_GeV": 100000.0,
+   "event_tag": "order of magnitude",
+   "hash": "34c71bcff863"
+  },
+  {
+   "name": "top quark",
+   "kind": "observed",
+   "mass_GeV": 172.6,
+   "mass_tag": "PDG input",
+   "connections": {
+    "SU(3)": true,
+    "SU(2)": true,
+    "U(1)_Y": true,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "U(4)-SU(2) crossings (rank-1 Yukawa: the heavy one)",
+   "event": "annihilates / decays",
+   "T_event_GeV": 8.629999999999999,
+   "event_tag": "standard",
+   "hash": "8d816c6c30c4"
+  },
+  {
+   "name": "W, Z",
+   "kind": "observed",
+   "mass_GeV": 85.0,
+   "mass_tag": "PDG (80.4/91.2)",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": true,
+    "U(1)_Y": true,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "SU(2)_L on the O7-plane",
+   "event": "massive at EW breaking",
+   "T_event_GeV": 160.0,
+   "event_tag": "standard (lattice)",
+   "hash": "8d3d515be73f"
+  },
+  {
+   "name": "Higgs",
+   "kind": "observed",
+   "mass_GeV": 125.2,
+   "mass_tag": "PDG; model conditional",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": true,
+    "U(1)_Y": true,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "L-R N = 2 sector",
+   "event": "electroweak symmetry breaking (vev)",
+   "T_event_GeV": 160.0,
+   "event_tag": "standard",
+   "hash": "88864b679c97"
+  },
+  {
+   "name": "dark particle X",
+   "kind": "postulated",
+   "mass_GeV": 12.8,
+   "mass_tag": "INPUT (asymmetric)",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": false,
+    "U(1)_Y": false,
+    "dark U(1)": true,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "off-plane filler pair",
+   "event": "freeze-out (asymmetric relic)",
+   "T_event_GeV": 0.512,
+   "event_tag": "x_f = 25",
+   "hash": "613af5b67809"
+  },
+  {
+   "name": "dark photon A",
+   "kind": "postulated",
+   "mass_GeV": 1.0,
+   "mass_tag": "chosen 1 GeV (band 0.3-12.8)",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": false,
+    "U(1)_Y": true,
+    "dark U(1)": true,
+    "hidden U(4)": false,
+    "negative-space link": true,
+    "gravity/moduli": false
+   },
+   "origin": "off-plane pair; eps from stretched strings",
+   "event": "decays to psi (and e+e- at eps^2)",
+   "T_event_GeV": 12730171.976811279,
+   "event_tag": "computed, eps 1e-06, alpha_N 0.001",
+   "numbers": {
+    "eps": 8.081420495632497e-08,
+    "f_ee": 4.765854025746948e-14,
+    "cmb_p": 3.6408265244291235e-39,
+    "source": "computed (alpha_D 0.01, delta 1e-4, alpha_N 1e-3 chosen)"
+   },
+   "hash": "387db3faaeae"
+  },
+  {
+   "name": "b, c quarks; tau",
+   "kind": "observed",
+   "mass_GeV": 3.0,
+   "mass_tag": "PDG (4.18, 1.27, 1.777)",
+   "connections": {
+    "SU(3)": true,
+    "SU(2)": true,
+    "U(1)_Y": true,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "crossings (light families need corrections)",
+   "event": "annihilate",
+   "T_event_GeV": 0.15,
+   "event_tag": "standard",
+   "hash": "5a0a19358957"
+  },
+  {
+   "name": "gluons -> hadrons",
+   "kind": "observed",
+   "mass_GeV": 0.0,
+   "mass_tag": "massless gauge",
+   "connections": {
+    "SU(3)": true,
+    "SU(2)": false,
+    "U(1)_Y": false,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "U(4) -> U(3) x U(1)",
+   "event": "QCD confinement",
+   "T_event_GeV": 0.155,
+   "event_tag": "standard (lattice)",
+   "hash": "b3ebaaca95e9"
+  },
+  {
+   "name": "muon",
+   "kind": "observed",
+   "mass_GeV": 0.1057,
+   "mass_tag": "PDG",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": true,
+    "U(1)_Y": true,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "crossings",
+   "event": "annihilates",
+   "T_event_GeV": 0.005285,
+   "event_tag": "standard",
+   "hash": "87020d68a5c5"
+  },
+  {
+   "name": "neutrinos",
+   "kind": "observed",
+   "mass_GeV": 0.0196,
+   "mass_tag": "Sum 0.0588 eV (model)",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": true,
+    "U(1)_Y": true,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "L doublets + N at the i knot",
+   "event": "decouple",
+   "T_event_GeV": 0.001,
+   "event_tag": "standard",
+   "hash": "1befe12e8d82"
+  },
+  {
+   "name": "electron",
+   "kind": "observed",
+   "mass_GeV": 0.000511,
+   "mass_tag": "PDG",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": true,
+    "U(1)_Y": true,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "crossings",
+   "event": "e+e- annihilation heats photons",
+   "T_event_GeV": 0.00017033333333333332,
+   "event_tag": "standard",
+   "hash": "87020d68a5c5"
+  },
+  {
+   "name": "nuclei (BBN)",
+   "kind": "observed",
+   "mass_GeV": 0.938,
+   "mass_tag": "proton",
+   "connections": {
+    "SU(3)": true,
+    "SU(2)": false,
+    "U(1)_Y": true,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "bound states",
+   "event": "deuterium bottleneck / BBN",
+   "T_event_GeV": 7e-05,
+   "event_tag": "standard",
+   "hash": "479751a0e766"
+  },
+  {
+   "name": "photon / atoms",
+   "kind": "observed",
+   "mass_GeV": 0.0,
+   "mass_tag": "massless",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": false,
+    "U(1)_Y": true,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": false
+   },
+   "origin": "hypercharge massless (D2527)",
+   "event": "recombination",
+   "T_event_GeV": 2.6e-10,
+   "event_tag": "standard (0.26 eV)",
+   "hash": "18e5bbac89ff"
+  },
+  {
+   "name": "dark energy field phi",
+   "kind": "postulated",
+   "mass_GeV": null,
+   "mass_tag": "extremely light",
+   "connections": {
+    "SU(3)": false,
+    "SU(2)": false,
+    "U(1)_Y": false,
+    "dark U(1)": false,
+    "hidden U(4)": false,
+    "negative-space link": false,
+    "gravity/moduli": true
+   },
+   "origin": "carrier open",
+   "event": "thaws today",
+   "T_event_GeV": 2.35e-13,
+   "event_tag": "T_CMB today",
+   "hash": "2b27a165987f"
+  }
+ ],
+ "fixed_point": {
+  "dN": 0.13405541100248422,
+  "eps": 8.081420495632497e-08,
+  "f_e": 4.765854025746948e-14,
+  "p_ann": 3.6408265244291235e-39,
+  "Vol": 11111.718849203182,
+  "n_s": 0.9727420442310561,
+  "alpha_s_out": 0.11750000000000001,
+  "running": -0.0009601866864636869,
+  "pull_DH": -1.117599546655399,
+  "pull_Yp": 1.3266374850453482,
+  "M_s": 6754928454074319.0
+ },
+ "volume_modulus": {
+  "k": 0.34784440440111053,
+  "mass_GeV": 6599.703047888983,
+  "T_decay_GeV": 5.661801070848611e-05,
+  "BBN_safe": false,
+  "moduli_bound_30TeV": false
+ }
+}

@@ -343,6 +343,18 @@
    ],
    "verdict": "SAME-RESULTS; hold CONDITIONAL-PASS (analytic)",
    "hash": "3f0c00e5ebc2"
+  },
+  {
+   "id": "D2577",
+   "category": "outside-in / registry / checklist",
+   "title": "outer layers inward",
+   "lock": "field_tests/rules/PREREG_D2577_OUTSIDE_IN.md",
+   "script": "tools/rings/outside_in_d2577.py",
+   "results": [
+    "field_tests/results/d2577_outside_in.json"
+   ],
+   "verdict": "PASS; new TENSION: volume modulus below BBN",
+   "hash": "3c620ff71afb"
   }
  ],
  "by_category": {
@@ -420,6 +432,9 @@
   ],
   "four-engine system": [
    "D2576"
+  ],
+  "outside-in / registry / checklist": [
+   "D2577"
   ]
  },
  "hypotheses": [
@@ -430,12 +445,15 @@
   "H-D2566",
   "H-D2570",
   "H-D2572",
-  "H-D2573"
+  "H-D2573",
+  "H-D2578"
  ],
  "data_stores": [
   "geometry/cy_library_v1.json",
   "geometry/cy_index_v1.json",
   "geometry/field_registry_v1.json",
-  "geometry/field_timeline_v1.json"
+  "geometry/field_timeline_v1.json",
+  "geometry/field_registry_v2.json",
+  "bridge/UFE_COMPLETE_FIT_CHECKLIST.md"
  ]
 }

@@ -31,8 +31,9 @@ RUNS = [
  ('D2574', 'hold', 'strong-coupling xi', 'PREREG_D2574_FULL_E_HOLD', 'full_e_hold_d2574', 'STOPPED (Danny)'),
  ('D2575', 'hold / positive space', 'positive layer', 'PREREG_D2575_POSITIVE_SPACE_ENGINE', 'positive_space_d2575', 'STOPPED (Danny)'),
  ('D2576', 'four-engine system', 'forward/backward/reverse', 'PREREG_D2576_FOUR_ENGINE', 'four_engine_d2576', 'SAME-RESULTS; hold CONDITIONAL-PASS (analytic)'),
+ ('D2577', 'outside-in / registry / checklist', 'outer layers inward', 'PREREG_D2577_OUTSIDE_IN', 'outside_in_d2577', 'PASS; new TENSION: volume modulus below BBN'),
 ]
-HYP = ['H-D2555', 'H-D2558', 'H-D2560', 'H-D2561', 'H-D2566', 'H-D2570', 'H-D2572', 'H-D2573']
+HYP = ['H-D2555', 'H-D2558', 'H-D2560', 'H-D2561', 'H-D2566', 'H-D2570', 'H-D2572', 'H-D2573', 'H-D2578']
 def find(name, folder):
     if not name: return None
     for d, _, fs in os.walk(os.path.join(ROOT, folder)):
@@ -46,6 +47,6 @@ for d, c, t, lock, script, verdict in RUNS:
 by = {}
 for r in cat: by.setdefault(r['category'], []).append(r['id'])
 json.dump(dict(note='Catalogue of the 29 Nov 2026 engine runs; hypotheses stored in the D-notes as H-D####.', runs=cat, by_category=by, hypotheses=HYP,
-               data_stores=['geometry/cy_library_v1.json', 'geometry/cy_index_v1.json', 'geometry/field_registry_v1.json', 'geometry/field_timeline_v1.json']),
+               data_stores=['geometry/cy_library_v1.json', 'geometry/cy_index_v1.json', 'geometry/field_registry_v1.json', 'geometry/field_timeline_v1.json', 'geometry/field_registry_v2.json', 'bridge/UFE_COMPLETE_FIT_CHECKLIST.md']),
           open(os.path.join(ROOT, 'geometry/engine_runs_catalog.json'), 'w'), indent=1)
 print(len(cat), 'runs catalogued in', len(by), 'categories')

@@ -1,0 +1,278 @@
+{
+ "A_outside_in": {
+  "dN": {
+   "outside_in": 0.13405541100248422,
+   "d2576": 0.13405541100248422,
+   "rel": 0.0
+  },
+  "eps": {
+   "outside_in": 8.081420495632497e-08,
+   "d2576": 8.081420495632497e-08,
+   "rel": 0.0
+  },
+  "f_e": {
+   "outside_in": 4.765854025746948e-14,
+   "d2576": 4.765854025746948e-14,
+   "rel": 0.0
+  },
+  "p_ann": {
+   "outside_in": 3.6408265244291235e-39,
+   "d2576": 3.6408265244291235e-39,
+   "rel": 0.0
+  },
+  "Vol": {
+   "outside_in": 11111.718849203182,
+   "d2576": 11111.718849203182,
+   "rel": 0.0
+  },
+  "n_s": {
+   "outside_in": 0.9727420442310561,
+   "d2576": 0.9727420442310561,
+   "rel": 0.0
+  },
+  "alpha_s_out": {
+   "outside_in": 0.11750000000000001,
+   "d2576": 0.11750000000000001,
+   "rel": 0.0
+  },
+  "running": {
+   "outside_in": -0.0009601866864636869,
+   "d2576": -0.0009601866864636869,
+   "rel": 0.0
+  },
+  "pull_DH": {
+   "outside_in": -1.117599546655399,
+   "d2576": -1.117599546655399,
+   "rel": 0.0
+  },
+  "pull_Yp": {
+   "outside_in": 1.3266374850453482,
+   "d2576": 1.3266374850453482,
+   "rel": 0.0
+  },
+  "M_s": {
+   "outside_in": 6754928454074319.0,
+   "d2576": 6754928454074319.0,
+   "rel": 0.0
+  }
+ },
+ "A_pass": true,
+ "volume_modulus": {
+  "k": 0.34784440440111053,
+  "mass_GeV": 6599.703047888983,
+  "T_decay_GeV": 5.661801070848611e-05,
+  "BBN_safe": false,
+  "moduli_bound_30TeV": false
+ },
+ "connection_layers": [
+  {
+   "layer": "L1 negative space",
+   "particles": 1,
+   "fields": 1,
+   "points": 2,
+   "strings": 1,
+   "ends": 2,
+   "plus_ends": 1,
+   "minus_ends": 1,
+   "cum_points": 2,
+   "cum_strings": 1,
+   "cum_ends": 2,
+   "prime": {
+    "particles": false,
+    "fields": false,
+    "points": true,
+    "strings": false,
+    "ends": true,
+    "cum_points": true,
+    "cum_strings": false,
+    "cum_ends": true
+   }
+  },
+  {
+   "layer": "L2 dark photon",
+   "particles": 2,
+   "fields": 3,
+   "points": 5,
+   "strings": 4,
+   "ends": 8,
+   "plus_ends": 4,
+   "minus_ends": 4,
+   "cum_points": 6,
+   "cum_strings": 5,
+   "cum_ends": 10,
+   "prime": {
+    "particles": true,
+    "fields": true,
+    "points": true,
+    "strings": false,
+    "ends": false,
+    "cum_points": false,
+    "cum_strings": true,
+    "cum_ends": false
+   }
+  },
+  {
+   "layer": "L3 centre (visible + observer)",
+   "particles": 13,
+   "fields": 3,
+   "points": 16,
+   "strings": 25,
+   "ends": 50,
+   "plus_ends": 25,
+   "minus_ends": 25,
+   "cum_points": 21,
+   "cum_strings": 30,
+   "cum_ends": 60,
+   "prime": {
+    "particles": true,
+    "fields": true,
+    "points": false,
+    "strings": false,
+    "ends": false,
+    "cum_points": false,
+    "cum_strings": false,
+    "cum_ends": false
+   }
+  },
+  {
+   "layer": "L4 inner (string/scalar)",
+   "particles": 7,
+   "fields": 5,
+   "points": 12,
+   "strings": 11,
+   "ends": 22,
+   "plus_ends": 11,
+   "minus_ends": 11,
+   "cum_points": 30,
+   "cum_strings": 41,
+   "cum_ends": 82,
+   "prime": {
+    "particles": true,
+    "fields": true,
+    "points": false,
+    "strings": true,
+    "ends": false,
+    "cum_points": false,
+    "cum_strings": true,
+    "cum_ends": false
+   }
+  },
+  {
+   "layer": "L5 positive space (loop layer; no particle yet)",
+   "particles": 0,
+   "fields": 1,
+   "points": 1,
+   "strings": 1,
+   "ends": 2,
+   "plus_ends": 1,
+   "minus_ends": 1,
+   "cum_points": 30,
+   "cum_strings": 42,
+   "cum_ends": 84,
+   "prime": {
+    "particles": false,
+    "fields": false,
+    "points": false,
+    "strings": false,
+    "ends": true,
+    "cum_points": false,
+    "cum_strings": false,
+    "cum_ends": false
+   }
+  }
+ ],
+ "cum_points_sequence": [
+  2,
+  6,
+  21,
+  30,
+  30
+ ],
+ "has_3_4_5": false,
+ "lattice_string_ends": [
+  {
+   "pulse": 1,
+   "strings": 24,
+   "plus": 12,
+   "minus": 12
+  },
+  {
+   "pulse": 2,
+   "strings": 80,
+   "plus": 40,
+   "minus": 40
+  },
+  {
+   "pulse": 3,
+   "strings": 288,
+   "plus": 144,
+   "minus": 144
+  },
+  {
+   "pulse": 4,
+   "strings": 1088,
+   "plus": 544,
+   "minus": 544
+  },
+  {
+   "pulse": 5,
+   "strings": 4224,
+   "plus": 2112,
+   "minus": 2112
+  },
+  {
+   "pulse": 6,
+   "strings": 16640,
+   "plus": 8320,
+   "minus": 8320
+  },
+  {
+   "pulse": 7,
+   "strings": 66048,
+   "plus": 33024,
+   "minus": 33024
+  },
+  {
+   "pulse": 8,
+   "strings": 263168,
+   "plus": 131584,
+   "minus": 131584
+  },
+  {
+   "pulse": 9,
+   "strings": 1050624,
+   "plus": 525312,
+   "minus": 525312
+  },
+  {
+   "pulse": 10,
+   "strings": 4198400,
+   "plus": 2099200,
+   "minus": 2099200
+  },
+  {
+   "pulse": 11,
+   "strings": 16785408,
+   "plus": 8392704,
+   "minus": 8392704
+  },
+  {
+   "pulse": 12,
+   "strings": 67125248,
+   "plus": 33562624,
+   "minus": 33562624
+  },
+  {
+   "pulse": 13,
+   "strings": 268468224,
+   "plus": 134234112,
+   "minus": 134234112
+  },
+  {
+   "pulse": 14,
+   "strings": 1073807360,
+   "plus": 536903680,
+   "minus": 536903680
+  }
+ ]
+}
