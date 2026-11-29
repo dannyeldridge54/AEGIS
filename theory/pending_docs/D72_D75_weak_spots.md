@@ -25904,3 +25904,22 @@ of the handed package's audit rows (Q21-Q36) are not yet mapped.
 **Count.** Untested 13 -> 7.
 **The one new FAIL-class entry worth noticing:** C21. The checklist now says in its own row what D2370 found: as built, the model has a runaway
 direction during inflation. It is the same gap as "the container" in the chain of D2378, now carried where a reader of the checklist will see it.
+
+## D2389 (28 Nov 2026, evening) — pp: the handed package's audit rows mapped against today's results (the mapping owed since this morning) [CENTRE, register; no new content — each line points to the note that carries it]
+| package audit row | what today adds |
+| Q2 orbifold action | our side supplies a candidate geometry (the fold; the lattice and its knots) — not checked against the package's equations |
+| Q5 layers / continuum limit | q is a ruler — found twice (K9; D2368 run backwards) |
+| Q7 discrete scale ratio | critical strength = lattice edge 1/4 (D2354); two candidate laws for the ratio (D2354 field patterns; D2381 string-lattice self-similarity sqrt2 / sqrt3) |
+| Q8 matter coupling | resolved against our record by dark-baryon-only coupling: Sigma = 1 stays, B -> f^2 B (D2367) |
+| Q13 KiDS exploratory hint | not persistent on KiDS-Legacy (5.6 vs rule 6.0; broad hump) (D2380) |
+| Q14 primordial modes | nothing visible in the CMB window (D2355, estimate) |
+| Q17, Q19 free fall, element formation | pass IF dark-only; open for universal coupling (D2367) |
+| Q34 official likelihood | not run; two public-data looks: no support, no excess (D2380, D2382) |
+| Q35 are the tower masses real | as particles: tachyonic (K10); as standing patterns on the lattice: positive (D2355) — depends on what the package means |
+| Q36 does the fold supply the ratio or the strength | strength: yes (1/4); ratio: candidates only |
+Unchanged and still the package's own open list: Q1, Q3, Q4, Q6, Q9-Q12, Q15, Q16, Q18, Q20-Q33. Q37 (the TorsionLambda expansion-history correction
+against the same data) is still in no table.
+**Our own table:** 5 rows untested — A8, C3, C4, C12, D5. Everything else has a status and a note.
+**Honest summary for the package.** Today gave it: a geometry candidate, an exact identity for its critical strength, two parameter-free candidates for
+its ratio, and a way out of its three hardest constraints (dark-only coupling). Today took from it: its ratio as a physical input (a ruler, twice),
+and its one data hint (not persistent). It still has no derived action, no official fit, and Danny's edited PDFs remain unread.

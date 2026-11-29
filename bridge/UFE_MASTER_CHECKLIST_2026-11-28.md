@@ -302,30 +302,30 @@
 | ID | Item | Standing |
 |---|---|---|
 | Q1 | G1 dimensional reduction, Planck normalisation | conditional |
-| Q2 | G2 orbifold action, fixed loci, twisted sectors | assumed |
+| Q2 | G2 orbifold action, fixed loci, twisted sectors | assumed in the package; our side supplies a candidate (the six-fold twist and the lattice with its two knots, D2359) — not checked against the package's equations |
 | Q3 | G3 variational completeness, stability of the action | inconsistent (package's own label) |
 | Q4 | G4 radion kinetic basis, stabilisation, mass | conditional |
-| Q5 | G5 layer discretisation, tower, continuum limit | tested: q is a ruler (K9) |
+| Q5 | G5 layer discretisation, tower, continuum limit | tested twice: q is a ruler (K9; and D2368 — run backwards, coarser layers land further from the exact value) |
 | Q6 | G6 dark gauge sector and localised matter | inconsistent |
-| Q7 | G7 discrete scale invariance / log-periodic signal | assumed; mechanism candidate = Efimov well (K10) |
-| Q8 | G8 matter coupling, fifth force, slip, screening | conditional |
+| Q7 | G7 discrete scale invariance / log-periodic signal | assumed; the well's critical strength equals the lattice's spectral edge 1/4 (D2354, identity); two candidate laws for the ratio: field patterns 1.93/1.68/1.58 (D2354) and the string lattice's self-similarity √2 at i, √3 at ρ (D2381); neither tested on the sky |
+| Q8 | G8 matter coupling, fifth force, slip, screening | conditional; resolved against our record by coupling the tower to the dark baryon only: Σ = 1 stays, B → f²B with f = 0.5–0.76 (D2367, reasoning) |
 | Q9 | G9 Weyl response closures | inconsistent |
 | Q10 | G10 background, growth, power spectrum, shear | conditional |
 | Q11 | G11 decoherence rate bridge | data-dependent |
 | Q12 | G12 eight consistency claims | assumed |
-| Q13 | G13 meaning of the KiDS summary fit (χ² 113.97 → 106.77, ε at bound) | exploratory only |
-| Q14 | 4th pass: primordial modes of active scalars | open |
+| Q13 | G13 meaning of the KiDS summary fit (χ² 113.97 → 106.77, ε at bound) | exploratory only; on KiDS-Legacy the same ratio gives 5.6 (rule 6.0): NOT persistent, part of a broad hump (D2380) |
+| Q14 | 4th pass: primordial modes of active scalars | estimate: one ripple per 43–62 e-folds along our path — nothing visible in the CMB window (D2355) |
 | Q15 | 4th pass: dispersive positivity | open |
 | Q16 | 4th pass: full-sky convergence→shear factor | open |
-| Q17 | 4th pass: composition-dependent WEP | open |
+| Q17 | 4th pass: composition-dependent WEP | passes trivially IF the coupling is dark-baryon only (D2367); open for the package's universal coupling |
 | Q18 | 4th pass: complete positivity of decoherence map | open |
-| Q19 | 4th pass: scalar/radion effects on BBN | open |
+| Q19 | 4th pass: scalar/radion effects on BBN | passes IF the coupling is dark-baryon only (D2367); open otherwise |
 | Q20 | 4th pass: local-density-conditioned shear | open |
 | Q21-Q32 | 3rd pass (12): brane counterterms; EFT power counting; joint terms; brane dimension vs 4D matter; UV matching of the tower response; initial data; energy exchange; hyperbolicity/well-posedness; unscreened radion local-gravity test; reduced shear; source-lens clustering; global boundedness/metastability | open |
 | Q33 | 2nd pass: equation closure, dimensional consistency | open |
-| Q34 | Physical fit with the official KiDS likelihood, windows, nuisances | not run |
-| Q35 | Gap + supercritical well: all masses real? what stops condensation? | UNTESTED |
-| Q36 | Does the fold supply the ratio (231 / 535) or the well strength? | UNTESTED (numerology until locked) |
+| Q34 | Physical fit with the official KiDS likelihood, windows, nuisances | official likelihood not run; two public-data looks on KiDS-Legacy: band powers — no support (D2380); high COSEBI modes — no excess, 311.5/294 (D2382) |
+| Q35 | Gap + supercritical well: all masses real? what stops condensation? | as particles in an extra dimension: tachyonic (K10, stands); as standing patterns on the coupling's own lattice: all levels positive (D2355) — which one the package means is the open point |
+| Q36 | Does the fold supply the ratio (231 / 535) or the well strength? | well strength: YES — it is the lattice's edge 1/4 (D2354, locked identity); ratio: two candidates on record (D2354, D2381), none equal to the package's placeholder, none tested |
 | Q37 | TorsionΛ F(a) expansion-history correction vs the same BAO/SN/CMB data | not in any UFE table yet |
 
 ## R. Method, evidence and fairness
@@ -495,3 +495,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2386: N1 closed (axion-photon coupling 7 orders below the stellar bound); M7 LIMIT-OK conditional; D4 FLAG. Untested 14.
 - D2387: C6 hypercharge normalisation is a condition on two cycle sizes (ratio 3) in the published weak-coupling geometry. Untested 13.
 - D2388: C16 conditional, C21 FAIL during inflation / OK end state, D8 consistent, E10, G15, H8 limit-OK. Untested 7 (A8, C3, C4, C12, D5, unmapped package audit rows).
+- D2389: the handed package's audit rows mapped against today's results (Q2, Q5, Q7, Q8, Q13, Q14, Q17, Q19, Q34, Q35, Q36). Untested in our own table: 5 (A8, C3, C4, C12, D5); Q37 (TorsionΛ) still not in any table.
