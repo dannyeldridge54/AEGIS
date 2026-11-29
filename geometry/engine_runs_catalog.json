@@ -1,0 +1,426 @@
+{
+ "note": "Catalogue of the 29 Nov 2026 engine runs; hypotheses stored in the D-notes as H-D####.",
+ "runs": [
+  {
+   "id": "D2533",
+   "category": "engine / dials",
+   "title": "V2 + V8",
+   "lock": "field_tests/rules/PREREG_D2533_SET1_DEVIATIONS.md",
+   "script": "tools/rings/set1_d2533.py",
+   "results": [
+    "field_tests/results/d2533_set1.json"
+   ],
+   "verdict": "V2 VOID (D2533a); V8 closed",
+   "hash": "771a4ab69961"
+  },
+  {
+   "id": "D2534",
+   "category": "geometry / flavour",
+   "title": "family tori",
+   "lock": "field_tests/rules/PREREG_D2534_SET2.md",
+   "script": "tools/seed/family_tori_d2534.py",
+   "results": [
+    "field_tests/results/d2534_family_tori.json"
+   ],
+   "verdict": "rank-1 Yukawa",
+   "hash": "46eaf1972035"
+  },
+  {
+   "id": "D2535",
+   "category": "geometry / hold",
+   "title": "hidden flavours",
+   "lock": "field_tests/rules/PREREG_D2535_SET3.md",
+   "script": "tools/seed/hidden_flavours_d2535.py",
+   "results": [
+    "field_tests/results/d2535_hidden_flavours.json"
+   ],
+   "verdict": "RISK (N_f = 2 after D2535a)",
+   "hash": "69935e071c48"
+  },
+  {
+   "id": "D2537",
+   "category": "geometry / tilt",
+   "title": "tilt = alpha-prime^3",
+   "lock": "field_tests/rules/PREREG_D2537_SET4.md",
+   "script": "tools/bridge/tilt_volume_d2537.py",
+   "results": [
+    "field_tests/results/d2537_tilt_volume.json"
+   ],
+   "verdict": "CONSISTENT chi 4-14",
+   "hash": "41334edb7494"
+  },
+  {
+   "id": "D2540",
+   "category": "radiation",
+   "title": "Delta N_eff redo",
+   "lock": "field_tests/rules/PREREG_D2540_NEFF_REDO.md",
+   "script": "tools/rings/neff_redo_d2540.py",
+   "results": [
+    "field_tests/results/d2540_neff_redo.json",
+    "field_tests/results/d2540_rerun_D1.txt"
+   ],
+   "verdict": "superseded by D2546/D2547",
+   "hash": "24a752db4f0a"
+  },
+  {
+   "id": "D2541",
+   "category": "radiation",
+   "title": "modulus T_R",
+   "lock": "field_tests/rules/PREREG_D2541_V13.md",
+   "script": "tools/bridge/modulus_TR_d2541.py",
+   "results": [
+    "field_tests/results/d2541_modulus_TR.json"
+   ],
+   "verdict": "tabulated",
+   "hash": "907ecffddcb6"
+  },
+  {
+   "id": "D2542",
+   "category": "dark matter",
+   "title": "wino yield",
+   "lock": "field_tests/rules/PREREG_D2542_V14.md",
+   "script": null,
+   "results": [
+    "field_tests/results/d2542_wino_yield.txt"
+   ],
+   "verdict": "OVERCLOSE (light modulus)",
+   "hash": "af430ca14830"
+  },
+  {
+   "id": "D2546",
+   "category": "radiation",
+   "title": "Delta N_eff by mass",
+   "lock": "field_tests/rules/PREREG_D2546_NEFF_BY_MASS.md",
+   "script": "tools/rings/neff_by_mass_d2546.py",
+   "results": [
+    "field_tests/results/d2546_neff_by_mass.json"
+   ],
+   "verdict": "superseded by D2547",
+   "hash": "3b41e33a35b8"
+  },
+  {
+   "id": "D2547",
+   "category": "dark matter",
+   "title": "g* + gravitino",
+   "lock": "field_tests/rules/PREREG_D2547_GSTAR_GRAVITINO.md",
+   "script": "tools/rings/gstar_gravitino_d2547.py",
+   "results": [
+    "field_tests/results/d2547_gstar_gravitino.json"
+   ],
+   "verdict": "TENSION",
+   "hash": "77cdd1c74707"
+  },
+  {
+   "id": "D2549",
+   "category": "geometry / grower",
+   "title": "CY grower",
+   "lock": "field_tests/rules/PREREG_D2549_GEOMETRY_GROWER.md",
+   "script": "tools/geometry/cy_grower_d2549.py",
+   "results": [
+    "field_tests/results/d2549_cy_grower.json"
+   ],
+   "verdict": "FOUND 7",
+   "hash": "10f2a2e82e36"
+  },
+  {
+   "id": "D2550",
+   "category": "geometry / library",
+   "title": "CY library",
+   "lock": "field_tests/rules/PREREG_D2550_CY_LIBRARY.md",
+   "script": "tools/geometry/cy_library_d2550.py",
+   "results": [],
+   "verdict": "BUILT 773",
+   "hash": "720eda5c2303"
+  },
+  {
+   "id": "D2551",
+   "category": "side test (nuclear)",
+   "title": "magic ladder",
+   "lock": "field_tests/rules/PREREG_D2551_MAGIC_LADDER.md",
+   "script": "tools/field_engine/magic_ladder_d2551.py",
+   "results": [
+    "field_tests/results/d2551_magic_ladder.json"
+   ],
+   "verdict": "FAIL as locked",
+   "hash": "8c6cba3262dc"
+  },
+  {
+   "id": "D2552",
+   "category": "geometry / layer 2",
+   "title": "singular points",
+   "lock": "field_tests/rules/PREREG_D2552_LAYER2.md",
+   "script": "tools/geometry/layer2_d2552.py",
+   "results": [
+    "field_tests/results/d2552_layer2.json"
+   ],
+   "verdict": "14/14 compact, 4 P^2",
+   "hash": "19332ee74b5b"
+  },
+  {
+   "id": "D2553",
+   "category": "geometry / Hodge",
+   "title": "Hodge v1",
+   "lock": "field_tests/rules/PREREG_D2553_HODGE.md",
+   "script": "tools/geometry/hodge_d2553.py",
+   "results": [
+    "field_tests/results/d2553_hodge.json"
+   ],
+   "verdict": "VOID",
+   "hash": "5cff35f05797"
+  },
+  {
+   "id": "D2554",
+   "category": "geometry x primes",
+   "title": "tandem",
+   "lock": "field_tests/rules/PREREG_D2554_TANDEM.md",
+   "script": "tools/geometry/tandem_d2554.py",
+   "results": [
+    "field_tests/results/d2554_tandem.json"
+   ],
+   "verdict": "all NULL; Hodge fixed",
+   "hash": "d4faea2aaf5d"
+  },
+  {
+   "id": "D2556",
+   "category": "geometry -> UFE",
+   "title": "tilt from chi",
+   "lock": "field_tests/rules/PREREG_D2556_GEOMETRY_FILLS_TILT.md",
+   "script": "tools/rings/geometry_tilt_d2556.py",
+   "results": [
+    "field_tests/results/d2556_geometry_tilt.json"
+   ],
+   "verdict": "GEOMETRY-FIT chi 8/12/14",
+   "hash": "4d2b18e96025"
+  },
+  {
+   "id": "D2559",
+   "category": "hold",
+   "title": "hold chi = +12",
+   "lock": "field_tests/rules/PREREG_D2559_HOLD_ENGINE_DEVIATIONS.md",
+   "script": "tools/rings/hold_engine_d2559.py",
+   "results": [
+    "field_tests/results/d2559_hold_engine.json"
+   ],
+   "verdict": "NONE",
+   "hash": "4fb29c3fbea5"
+  },
+  {
+   "id": "D2562",
+   "category": "reverse",
+   "title": "reverse run",
+   "lock": "field_tests/rules/PREREG_D2562_REVERSE.md",
+   "script": "tools/rings/reverse_d2562.py",
+   "results": [
+    "field_tests/results/d2562_reverse.json"
+   ],
+   "verdict": "no point with collider limits",
+   "hash": "65e9b19cf030"
+  },
+  {
+   "id": "D2563",
+   "category": "dark side",
+   "title": "dark-photon engine",
+   "lock": "field_tests/rules/PREREG_D2563_DARK_ENGINE.md",
+   "script": "tools/rings/dark_engine_d2563.py",
+   "results": [
+    "field_tests/results/d2563_dark_engine.json"
+   ],
+   "verdict": "NONE (CMB)",
+   "hash": "d61f803b3000"
+  },
+  {
+   "id": "D2564",
+   "category": "negative space",
+   "title": "negative-space engine",
+   "lock": "field_tests/rules/PREREG_D2564_NEGATIVE_SPACE_ENGINE.md",
+   "script": "tools/rings/negative_space_d2564.py",
+   "results": [
+    "field_tests/results/d2564_negative_space.json"
+   ],
+   "verdict": "FIT dN 0.134",
+   "hash": "a39bc0ef40c0"
+  },
+  {
+   "id": "D2565",
+   "category": "full field",
+   "title": "full field S1-S3",
+   "lock": "field_tests/rules/PREREG_D2565_FULL_FIELD.md",
+   "script": "tools/rings/full_field_d2565.py",
+   "results": [
+    "field_tests/results/d2565_full_field.json"
+   ],
+   "verdict": "S3 21/22",
+   "hash": "a2cae62f50a7"
+  },
+  {
+   "id": "D2566",
+   "category": "hold",
+   "title": "mirror hold",
+   "lock": "field_tests/rules/PREREG_D2566_MIRROR_HOLD.md",
+   "script": "tools/rings/mirror_hold_d2566.py",
+   "results": [
+    "field_tests/results/d2566_mirror_hold.json"
+   ],
+   "verdict": "holds only at g_s 0.1",
+   "hash": "21d75ce09feb"
+  },
+  {
+   "id": "D2567",
+   "category": "pulse",
+   "title": "three engines (capped)",
+   "lock": "field_tests/rules/PREREG_D2567_THREE_ENGINE_PULSE.md",
+   "script": "tools/rings/three_engine_pulse_d2567.py",
+   "results": [
+    "field_tests/results/d2567_three_engine_pulse.json"
+   ],
+   "verdict": "NOT-STABLE by 12",
+   "hash": "cc71994e1be7"
+  },
+  {
+   "id": "D2568",
+   "category": "pulse",
+   "title": "three engines (uncapped)",
+   "lock": "field_tests/rules/PREREG_D2568_PULSE_UNCAPPED.md",
+   "script": "tools/rings/pulse_uncapped_d2568.py",
+   "results": [
+    "field_tests/results/d2568_pulse_uncapped.json"
+   ],
+   "verdict": "STABLE at 14",
+   "hash": "56fe2684297a"
+  },
+  {
+   "id": "D2569",
+   "category": "round trip",
+   "title": "backwards/forwards x2",
+   "lock": "field_tests/rules/PREREG_D2569_ROUND_TRIP.md",
+   "script": "tools/rings/round_trip_d2569.py",
+   "results": [
+    "field_tests/results/d2569_round_trip.json"
+   ],
+   "verdict": "CLOSES",
+   "hash": "27cd37d30e86"
+  },
+  {
+   "id": "D2571",
+   "category": "full read",
+   "title": "timeline",
+   "lock": "field_tests/rules/PREREG_D2571_FULL_READ.md",
+   "script": "tools/rings/full_read_d2571.py",
+   "results": [
+    "field_tests/results/d2571_full_read.json"
+   ],
+   "verdict": "CONSISTENT",
+   "hash": "b0d67dc2402f"
+  },
+  {
+   "id": "D2574",
+   "category": "hold",
+   "title": "strong-coupling xi",
+   "lock": "field_tests/rules/PREREG_D2574_FULL_E_HOLD.md",
+   "script": "tools/rings/full_e_hold_d2574.py",
+   "results": [],
+   "verdict": "pending",
+   "hash": "f89e628f3172"
+  },
+  {
+   "id": "D2575",
+   "category": "hold / positive space",
+   "title": "positive layer",
+   "lock": "field_tests/rules/PREREG_D2575_POSITIVE_SPACE_ENGINE.md",
+   "script": "tools/rings/positive_space_d2575.py",
+   "results": [],
+   "verdict": "pending",
+   "hash": "856537f5b46c"
+  }
+ ],
+ "by_category": {
+  "engine / dials": [
+   "D2533"
+  ],
+  "geometry / flavour": [
+   "D2534"
+  ],
+  "geometry / hold": [
+   "D2535"
+  ],
+  "geometry / tilt": [
+   "D2537"
+  ],
+  "radiation": [
+   "D2540",
+   "D2541",
+   "D2546"
+  ],
+  "dark matter": [
+   "D2542",
+   "D2547"
+  ],
+  "geometry / grower": [
+   "D2549"
+  ],
+  "geometry / library": [
+   "D2550"
+  ],
+  "side test (nuclear)": [
+   "D2551"
+  ],
+  "geometry / layer 2": [
+   "D2552"
+  ],
+  "geometry / Hodge": [
+   "D2553"
+  ],
+  "geometry x primes": [
+   "D2554"
+  ],
+  "geometry -> UFE": [
+   "D2556"
+  ],
+  "hold": [
+   "D2559",
+   "D2566",
+   "D2574"
+  ],
+  "reverse": [
+   "D2562"
+  ],
+  "dark side": [
+   "D2563"
+  ],
+  "negative space": [
+   "D2564"
+  ],
+  "full field": [
+   "D2565"
+  ],
+  "pulse": [
+   "D2567",
+   "D2568"
+  ],
+  "round trip": [
+   "D2569"
+  ],
+  "full read": [
+   "D2571"
+  ],
+  "hold / positive space": [
+   "D2575"
+  ]
+ },
+ "hypotheses": [
+  "H-D2555",
+  "H-D2558",
+  "H-D2560",
+  "H-D2561",
+  "H-D2566",
+  "H-D2570",
+  "H-D2572",
+  "H-D2573"
+ ],
+ "data_stores": [
+  "geometry/cy_library_v1.json",
+  "geometry/cy_index_v1.json",
+  "geometry/field_registry_v1.json",
+  "geometry/field_timeline_v1.json"
+ ]
+}
