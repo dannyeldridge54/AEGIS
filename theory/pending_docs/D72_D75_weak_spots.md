@@ -28156,3 +28156,22 @@ dimension operators, or off-diagonal flux/Wilson lines) — so v5's flavour INPU
 pair per L-R sector at a zero-index torus) is MSSM-like. Literature on curing rank-1 in magnetised/intersecting models (from memory, unchecked): Wilson lines
 and multiple Higgs pairs; to verify before use.
 Sources: arXiv:hep-th/0404229 (Yukawa factorisation), arXiv:hep-th/0412150 (model); search pointer arXiv:2206.08538 (mass matrices with CP phase on magnetised tori).
+
+## D2535 (29 Nov 2026, Set 3 — V3 rest) — RISK for the volume hold: the hidden SU(4) has exactly 4 chiral flavours (= N_c) from its crossings with the two SU(2)s, and they can only get mass from the Higgs, so the gaugino condensate that holds the volume is not there as written [CENTRE, COMPUTED + standard SQCD rule from memory (flagged); PREREG_D2535_SET3]
+Per-torus indices with the hidden U(4)_h (tools/seed/hidden_flavours_d2535.py): h-L (1,-1,-1), h-L' (-1,-1,1), h-R (1,-1,1), h-R' (-1,1,1): all CHIRAL, |product| 1 each -> 2 (4_h, 2_L) + 2 (4bar_h, 2_R) =
+4 flavours of SU(4)_h. h-U4 (0,-2,2), h-U4' (0,-4,4), h-h' (0,-2,2): N = 2 sectors (zero on T1) — 40 hypermultiplet pairs, liftable by separating the stacks on T1 (allowed).
+**Why it matters.** SU(N_c) SQCD with N_f = N_c massless flavours has a quantum-modified moduli space and NO gaugino-condensate superpotential (Intriligator-Seiberg;
+from memory). The only mass term for these flavours is (4_h 2_L)(4bar_h 2_R) H, i.e. proportional to the Higgs vev — zero at the condensation scale. So the hidden
+racetrack term A e^{-(2 pi/4) f_hid} of v6's W is NOT generated as written. This also corrects D2525's "the switch can stay a pure condensate" (D2525a below).
+**Analytic scan (same frame):** in direction 1 the SU(2) crossings are chiral for every hidden flux choice (T1 index 1, T2 index -m2 = +-1, T3 index -n3), so N_f >= 4;
+directions 2 and 3 cross colour chirally (D2525). Raising the hidden rank gives N_f = 4 < N_c (U(5): tadpole -10, D3 +10; U(6): -12, +12 — both fit), but then
+massless flavours give the ADS form with exponent 4 pi/(N_c - N_f) = 4 pi or 2 pi, OUTSIDE the passing window a kappa = 2-4 (D2448). With flavour masses above
+Lambda_h the exponent returns to 4 pi/N_c (U(5) 2.51, U(6) 2.09 — inside the window).
+**Requirement (new, written).** The hidden flavours need a mass above the condensation scale from something other than the Higgs (candidates to check: a hidden-
+sector singlet from the N = 2 h-h' sector with a vev; an E3-instanton mass term; a different hidden placement outside this toroidal frame). Until then the
+volume hold (C10/term 12) is downgraded from "consistent" to RISK.
+
+## D2525a (29 Nov 2026) — correction to D2525
+D2525 called the hidden stack's SU(2) crossings harmless ("vector-like") and concluded the switch could stay a pure condensate. The crossings are chiral sector by
+sector and, taken together, give N_f = N_c = 4 flavours whose only mass is Higgs-proportional (D2535). The condensate conclusion is withdrawn; the SUSY + tadpole +
+chirality-of-the-visible-spectrum statements of D2525 stand.

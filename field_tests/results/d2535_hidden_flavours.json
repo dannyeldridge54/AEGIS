@@ -1,0 +1,79 @@
+{
+ "rows": {
+  "U4": {
+   "per_torus": [
+    0,
+    -2,
+    2
+   ],
+   "product": 0,
+   "kind": "N=2",
+   "su4_fund_count": 16
+  },
+  "U4'": {
+   "per_torus": [
+    0,
+    -4,
+    4
+   ],
+   "product": 0,
+   "kind": "N=2",
+   "su4_fund_count": 64
+  },
+  "L": {
+   "per_torus": [
+    1,
+    -1,
+    -1
+   ],
+   "product": 1,
+   "kind": "chiral",
+   "su4_fund_count": 2
+  },
+  "L'": {
+   "per_torus": [
+    -1,
+    -1,
+    1
+   ],
+   "product": 1,
+   "kind": "chiral",
+   "su4_fund_count": 2
+  },
+  "R": {
+   "per_torus": [
+    1,
+    -1,
+    1
+   ],
+   "product": -1,
+   "kind": "chiral",
+   "su4_fund_count": 2
+  },
+  "R'": {
+   "per_torus": [
+    -1,
+    1,
+    1
+   ],
+   "product": -1,
+   "kind": "chiral",
+   "su4_fund_count": 2
+  },
+  "h'": {
+   "per_torus": [
+    0,
+    -2,
+    2
+   ],
+   "product": 0,
+   "kind": "N=2",
+   "su4_fund_count": 0
+  }
+ },
+ "fundamentals_chiral": 8,
+ "fundamentals_N2": 80,
+ "Nf_chiral_pairs": 4.0,
+ "Nf_N2_pairs": 40.0,
+ "verdict": "RISK (needs the chiral flavours massive)"
+}

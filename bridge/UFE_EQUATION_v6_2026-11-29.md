@@ -49,7 +49,7 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
 - it is a knot of our potential;
 - F-theory puts a non-Higgsable SU(3) there (D2327).
 
-**Extra radiation.** ΔN_eff ≈ 0.12 required; the size modulus decays mostly into the 12 visible gauge bosons (it sits in f_vis) and a little into its own axion — computed band 0.08–0.43, 4 of 6 cases inside the D/H window (D2518, D2519).
+**Extra radiation (updated D2533):** ΔN_eff = 0.08–0.09 for n = 1 with gauginos open, every engine goal still met — no dial. Earlier: ΔN_eff ≈ 0.12 required; the size modulus decays mostly into the 12 visible gauge bosons (it sits in f_vis) and a little into its own axion — computed band 0.08–0.43, 4 of 6 cases inside the D/H window (D2518, D2519).
 
 ---
 
@@ -63,10 +63,11 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
 | 8 | Which field rolls | **One object: the F-theory fibre τ** (branches (a) and (b) merged) | D2497, D2509 |
 | 9 | Tilt C | FITTED. **Its function is forced to be a leftover of the tension sum; the sign is open.** | D2511 |
 | 11 | Threshold | CONDITIONAL, geometric (α_s = 0.1175). **The engine needs no dial for it.** | v5, D2517 |
-| 12 | Holding the volume | **CONDITIONAL → consistent:** copy + hidden SU(4) racetrack, aκ = π PASS; the visible slope (9τ) is harmless because of the Kähler offset (D2520); one-loop holomorphic f adds no τ (0705.2366). | D2454, D2512, D2520 |
+| 12 | Holding the volume | **RISK (D2535): the hidden SU(4) has N_f = N_c = 4 chiral flavours (crossings with the SU(2)s), massive only via the Higgs, so the condensate is not generated as written; needs a non-Higgs flavour mass.** Earlier: CONDITIONAL → consistent: copy + hidden SU(4) racetrack, aκ = π PASS; the visible slope (9τ) is harmless because of the Kähler offset (D2520); one-loop holomorphic f adds no τ (0705.2366). | D2454, D2512, D2520 |
 | 13 | Control at ρ | CONDITIONAL: F-theory geometric description (O(1) coupling is generic, 1603.01639). No inflation construction in print. | D2497, D2498 |
 | — | Visible D-term along the roll | **Absent:** the SUSY condition f^i/Im T^i = −f^j/Im T^j involves Kähler moduli only | D2520 |
 | — | Reheating survives | **SAFE:** T_R/T_crit = 7e-4 to 5e-3 | D2506 |
+| — | Yukawa structure | **tree-level RANK 1 (D2534):** left families on T3, right on T2 → one heavy family; light masses need corrections |
 | — | Three families | from v5's flux 9 / M = 4 (C7, INPUT-like); D2509's single-torus toy withdrawn (D2520) | v5, D2520 |
 | — | ΔN_eff | **REQUIRED ≈ 0.12; source band 0.08–0.43** from published widths (hep-ph/0602081), window met in 4/6 cases | D2516–D2519 |
 | 14–19 | Leptons, neutrinos, quarks, soft terms, dark energy, dark photon | unchanged from v5 | v5 |
