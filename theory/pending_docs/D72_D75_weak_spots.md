@@ -26889,3 +26889,16 @@ an eta-type potential, where the field STARTS. So the two are mirror-reversed, n
 carry over, and our 1-in-100 start (gap 3) stays tuned (D2358 NULL stands). D2435's lens line ("a hilltop start is natural ... IF our thread is on the
 hilltop side") is answered NO. What survives from D2435: a second published modular dark-energy potential (eta-type, order 1) exists, with i as a
 turning point of the field's history in both pictures.
+
+## D2436 (29 Nov 2026, hints loop tick 11) — alpha_s (row E2): a second bearing from the lattice, and where our two options sit [CENTRE, FIT (arithmetic in code) + LITERATURE; 1 search + 1 fetch]
+**Bearings.** PDG: 0.1180 +- 0.0009 (as already in E2). FLAG lattice average, quoted in arXiv:2512.23792 ("it recently reports"): 0.1183 +- 0.0007.
+That paper's own global-fit combination (CT25): 0.1183 +0.0023/-0.0020. [The PDG edition is not named in the source; the FLAG number is quoted second-hand.]
+**Our options (D2316, D2371).** Pulls computed in code:
+| our value | vs PDG | vs FLAG |
+|---|---|---|
+| 0.1177 (one vector-like doublet pair, with the torus-area term) | -0.33 sigma | -0.86 sigma |
+| 0.1185 (three pairs / other count) | +0.56 sigma | +0.29 sigma |
+| 0.1142 (no threshold; the old MISS) | -4.2 sigma | -5.9 sigma |
+In D2371's form alpha_s = 0.1175 + 0.0032 b, the lattice centre needs b = 0.25 and the PDG centre b = 0.16. Both options stay within 1 sigma of both bearings;
+the lattice nudges toward the higher option. No status change (E2 stays COND on the matter count); the no-threshold value is now -5.9 sigma against the lattice.
+Source: arXiv:2512.23792 (quoting PDG and FLAG).
