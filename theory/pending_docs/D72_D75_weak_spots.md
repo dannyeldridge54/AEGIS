@@ -27073,3 +27073,18 @@ explicit brane configuration (the long-owed task, D2447).
 Source: arXiv:1611.03864.
 
 - Hints loop tick 30 (29 Nov 08:31Z, test step): D2448 (a kappa 3, 4) still finishing its last case (n_s/r at a kappa 4) - written up on completion. The next owed test (refit the tilt C in the two-field model with the copy + racetrack) needs the tilt factor [1 + C (E - E(rho))] added to the two-field code first; moved to tick 36 so it can be built and locked properly rather than rushed.
+
+## D2448 (29 Nov 2026, hints loop tick 24 test step) — a kappa = 3 and 4: both pass both locked rules; the n_s margin is widest at 3 [CENTRE, COMPUTED; PREREG_D2448 locked before the run; one run, ~40 min]
+| a kappa | size miss | leftover | backreaction 50 / 60 / max(5-60) | n_s shift N*50 / 55 | r shift N*50 / 55 | total e-folds | verdict |
+|---|---|---|---|---|---|---|---|
+| 2 (D2443) | -0.0003% | 1.8e-5 | 7e-36 / 3e-40 / 2.7e-5 | -0.00139 / -0.00114 | +7.0% / +6.3% | 69.83 | PASS + SAFE |
+| 3 | -0.0022% | 9.8e-4 | 1e-57 / 3e-64 / 4.3e-11 | -0.00107 / -0.00089 | +5.4% / +4.9% | 69.48 | PASS + SAFE |
+| 4 | -0.0074% | 0.0105 | 1e-79 / 2e-88 / 5.9e-17 | -0.00140 / -0.00115 | +7.0% / +6.4% | 69.84 | PASS + SAFE |
+All solver status 0 [code]. **Verdict: a kappa = 2-4 passes both rules; the n_s margin is widest at a kappa = 3** (shift -0.00107 vs the 0.0015 limit). As
+expected by hand, the leftover grows as the switch-on gets sharper (2e-5 -> 1e-3 -> 1e-2, still far below 1); NOT as expected, the n_s shift is not monotonic:
+it is smallest at 3 and returns to the a kappa = 2 value at 4 (the extra e-folds are 69.83 / 69.48 / 69.84) [the cause is not computed; a sharper switch-on
+leaves more oscillation energy, which may add back e-folds].
+**In group terms (D2428).** a kappa = 3: one flux unit on dual Coxeter ~4 (SU(4), Sp(3)) or two on ~8 (SU(8), SO(10)); a kappa = 2-4 spans dual Coxeter 3-6
+(m = 1) or 6-12 (m = 2). The window now comfortably contains v4's own group sizes (6-7, 12) and smaller ones.
+**Status.** Term 12's numbers are robust across a factor 2 in the switch-on strength. Owed (tick 36): refit the tilt C in the two-field model with copy +
+racetrack (a kappa = 3) so n_s returns to the v5 value; report r and running there (FITTED).
