@@ -8,6 +8,7 @@ CREATE TABLE IF NOT EXISTS jobs(id INTEGER PRIMARY KEY, tool TEXT NOT NULL, args
 CREATE TABLE IF NOT EXISTS asks(id INTEGER PRIMARY KEY, role TEXT NOT NULL, prompt TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'queued',
   created REAL NOT NULL, finished REAL, answer TEXT, model TEXT, error TEXT, meta TEXT);
 CREATE TABLE IF NOT EXISTS scores(id INTEGER PRIMARY KEY, created REAL NOT NULL, item TEXT NOT NULL, section TEXT, kind TEXT, correct INTEGER NOT NULL, model TEXT, mode TEXT DEFAULT 'closed');
+CREATE TABLE IF NOT EXISTS research(id INTEGER PRIMARY KEY, created REAL NOT NULL, name TEXT NOT NULL, attempt INTEGER NOT NULL, verdict TEXT NOT NULL, why TEXT, result TEXT, checks TEXT);
 CREATE TABLE IF NOT EXISTS catalog(item TEXT PRIMARY KEY, sha TEXT NOT NULL, address TEXT NOT NULL, tokens TEXT NOT NULL, logged REAL NOT NULL);
 CREATE TABLE IF NOT EXISTS trajectory(day TEXT PRIMARY KEY, created REAL NOT NULL, line TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS approvals(id INTEGER PRIMARY KEY, kind TEXT NOT NULL, detail TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'waiting',
@@ -28,6 +29,7 @@ class Store:
             self._db.execute('PRAGMA journal_mode=WAL'); self._db.executescript(SCHEMA)
             cols = {r[1] for r in self._db.execute('PRAGMA table_info(scores)')}
             if 'mode' not in cols: self._db.execute("ALTER TABLE scores ADD COLUMN mode TEXT DEFAULT 'closed'")
+            if 'checked' not in {r[1] for r in self._db.execute('PRAGMA table_info(asks)')}: self._db.execute('ALTER TABLE asks ADD COLUMN checked TEXT')
 
     def _x(self, sql, args=()):
         with self._lock: return self._db.execute(sql, args)
@@ -72,6 +74,12 @@ class Store:
     # scores (how the on-call model does on the toolkit's quizzes) and the daily trajectory line
     def add_score(self, item, section, kind, correct, model, mode='closed'):
         self._x('INSERT INTO scores(created,item,section,kind,correct,model,mode) VALUES(?,?,?,?,?,?,?)', (time.time(), item, section, kind, int(bool(correct)), model, mode))
+    def add_research(self, name, attempt, verdict, why, result, checks):
+        return self._x('INSERT INTO research(created,name,attempt,verdict,why,result,checks) VALUES(?,?,?,?,?,?,?)',
+                       (time.time(), name, attempt, verdict, why, json.dumps(result, default=str), json.dumps(checks, default=str))).lastrowid
+    def research_attempts(self, name): return self._rows('SELECT COUNT(*) n FROM research WHERE name=?', (name,))[0]['n']
+    def research(self, n=10):
+        return [dict(r, checks=json.loads(r['checks'] or '[]')) for r in self._rows('SELECT id,created,name,attempt,verdict,why,checks FROM research ORDER BY id DESC LIMIT ?', (n,))]
     def log_catalog(self, rows):
         """Hash + geometry + token log of every toolkit item; a row is rewritten only when the item's content hash changed."""
         old = {r['item']: r['sha'] for r in self._rows('SELECT item, sha FROM catalog')}; n = 0

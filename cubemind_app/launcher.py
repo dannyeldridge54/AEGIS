@@ -43,8 +43,9 @@ class App:
         self.ledger = fingerprint.Index(str(self.home / 'ledger.sqlite'), owner=self.cfg['owner'], key_file=str(self.home / 'owner.key'))
         self.devices = guard.Devices(self.home / 'devices.json')
         self.toolkit = Toolkit(Path(__file__).resolve().parent / 'core' / 'field_pack.json')
-        self._post = post; self.restarts = {'engine': 0, 'oncall': 0}; self.started = time.time(); self.servers = []; self.port = None
+        self._post = post; self.restarts = {'engine': 0, 'oncall': 0}; self.started = time.time(); self.last_backup = None; self.servers = []; self.port = None
         self._spawn_engine(); self._spawn_oncall(); self.actions = Actions(self.store); self.actions.start()
+        from cubemind_app.core.research import Runner; self.research = Runner(self.home, self.store, self.ledger); self.research.start()
         try: self._cfg_mtime = (self.home / 'config.json').stat().st_mtime
         except OSError: self._cfg_mtime = None
 
@@ -61,7 +62,16 @@ class App:
 
     def health(self):
         return {'loop': 'running' if self.engine.is_alive() else 'stopped', 'on-call': 'ready' if self.oncall.is_alive() else 'stopped',
-                'checks done': self.engine.done, 'restarts': sum(self.restarts.values()), 'up for': f"{int((time.time() - self.started) // 60)} min"}
+                'checks done': self.engine.done, 'restarts': sum(self.restarts.values()), 'up for': f"{int((time.time() - self.started) // 60)} min",
+                'backup': ('FAILED: ' + self.last_backup['error']) if (self.last_backup or {}).get('error') else
+                          (time.strftime('%Y-%m-%d %H:%M', time.localtime(self.last_backup['when'])) if self.last_backup else 'not yet today'),
+                'disk free': self._disk()}
+
+    def _disk(self):
+        try:
+            from cubemind_app.core import backup
+            d = backup.disk(self.home); return f"{d['free_gb']} GB ({d['free_share']:.0%})" + (' - LOW, clear space' if d['warning'] else '')
+        except Exception: return 'unknown'
 
     def code_changed(self):
         """True when any of CubeMind's own code files changed since start-up (new version copied in)."""
@@ -75,14 +85,21 @@ class App:
         if not self.engine.is_alive(): self.restarts['engine'] += 1; self.store.requeue_running(); self._spawn_engine()
         if not self.oncall.is_alive(): self.restarts['oncall'] += 1; self._spawn_oncall()
         if not self.actions.is_alive(): self.actions = Actions(self.store); self.actions.start()
+        if not self.research.is_alive():
+            from cubemind_app.core.research import Runner; self.research = Runner(self.home, self.store, self.ledger); self.research.start()
         self.reload_settings()
+        if time.time() - self.started > 120 and time.time() - (self.last_backup or {}).get('when', 0) > 86400:   # once a day, 2 min after start
+            try:
+                from cubemind_app.core import backup
+                self.last_backup = backup.run(self.home, self.cfg.get('backup_dir'))
+            except Exception as e: self.last_backup = {'when': time.time(), 'error': str(e)[:200]}
 
     def plan(self):
         try: d = json.loads((Path(__file__).resolve().parent / 'core' / 'plan.json').read_text(encoding='utf-8'))
         except Exception: d = {'goal': '', 'steps': []}
         k = self.toolkit; open_items = [{'id': it['id'], 'section': it['section'], 'title': it['title'], 'status': it['status'], 'source': it.get('source', '')}
                                         for it in k.items.values() if it['status'] in ('ASSUMED', 'OPEN', 'FAIL', 'CONDITIONAL')]
-        d.update(catalog={'items': self.store.catalog_count(), 'last_lookup': self.oncall.last_lookup}, versions=self.store.versions(8), settings=dict(tools.SETTINGS), discoveries=self.store.discoveries(6), modes=self.store.mode_summary(), progress=self.store.section_progress(), open_items=open_items, waiting=[a for a in self.store.approvals() if a['status'] == 'waiting'], quiz=self.store.score_summary(),
+        d.update(research={'running': self.research.current, 'inbox': str(self.research.inbox), 'done': self.store.research(10)}, catalog={'items': self.store.catalog_count(), 'last_lookup': self.oncall.last_lookup}, versions=self.store.versions(8), settings=dict(tools.SETTINGS), discoveries=self.store.discoveries(6), modes=self.store.mode_summary(), progress=self.store.section_progress(), open_items=open_items, waiting=[a for a in self.store.approvals() if a['status'] == 'waiting'], quiz=self.store.score_summary(),
                  trajectory=self.store.trajectory(14), models=self.oncall.models, roles={r: (c.get('model') or c.get('url') or '') for r, c in self.oncall.roles.items()})
         return d
 
@@ -114,7 +131,7 @@ class App:
         (self.home / 'port.txt').write_text(str(self.port)); return self.port
 
     def stop(self):
-        self.engine.stop_flag.set(); self.oncall.stop_flag.set(); self.actions.stop_flag.set()
+        self.engine.stop_flag.set(); self.oncall.stop_flag.set(); self.actions.stop_flag.set(); self.research.stop_flag.set()
         for s in self.servers: s.shutdown()
 
 def already_running(h):

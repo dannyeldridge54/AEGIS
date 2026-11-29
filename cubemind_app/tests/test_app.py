@@ -285,3 +285,37 @@ def test_pattern_first_catalog(tmp_path):
     assert address('the knot rho')['anchor'] == 'rho'
     o = oncall.OnCall(st, toolkit=tk, status=lambda: {}); o.catalog = c
     p = o.build_prompt('lens on inflation tilt'); assert p.startswith(oncall.RULES) and 'OUR PATTERN FIRST' in p and o.last_lookup['hits'][0].startswith('inf.')
+
+def test_backup_copies_records_key_and_keeps_seven(tmp_path):
+    from cubemind_app.core import backup
+    home = tmp_path / 'h'; home.mkdir(); st = Store(home / 'cubemind.sqlite'); st.add_job('koide', {})
+    (home / 'owner.key').write_text('k'); dest = tmp_path / 'b'
+    for d in range(9): (dest / f'2026-01-0{d + 1}' if d < 9 else dest).mkdir(parents=True, exist_ok=True)
+    r = backup.run(home, dest); day = Path(r['folder'])
+    assert (day / 'owner.key').read_text() == 'k' and 'cubemind.sqlite' in r['copied']
+    import sqlite3; assert sqlite3.connect(str(day / 'cubemind.sqlite')).execute('select count(*) from jobs').fetchone()[0] == 1
+    assert len([p for p in dest.iterdir() if p.is_dir()]) == 7
+    assert 'free_gb' in backup.disk(home)
+
+def test_research_job_lock_first_one_run_fixed_rule(tmp_path):
+    import hashlib
+    from cubemind_app.core import research
+    st = Store(tmp_path / 'a.sqlite'); f = tmp_path / 'job'; f.mkdir()
+    (f / 'PREREG.md').write_text('pass if x within 1 of 3'); sha = hashlib.sha256((f / 'PREREG.md').read_bytes()).hexdigest()
+    (f / 'run.py').write_text('import json; print("working"); print(json.dumps({"x": 3.2, "deep": {"y": 5}}))')
+    job = {'name': 't1', 'lock_sha256': sha, 'timeout_min': 1, 'pass': [{'key': 'x', 'op': '<=', 'value': 4}, {'key': 'deep.y', 'op': '==', 'value': 5}]}
+    (f / 'job.json').write_text(json.dumps(job))
+    research.run_job(f, st); r = st.research(5); assert r[0]['verdict'] == 'PASS'
+    assert research.run_job(f, st) is None and st.research_attempts('t1') == 1          # never rerun
+    job['rerun'] = 1; (f / 'job.json').write_text(json.dumps(job)); research.run_job(f, st)
+    assert st.research(1)[0]['verdict'] == 'REFUSED'                                     # rerun without DEVIATIONS
+    g = tmp_path / 'job2'; g.mkdir(); (g / 'PREREG.md').write_text('changed'); (g / 'run.py').write_text('print(1)')
+    (g / 'job.json').write_text(json.dumps(dict(job, name='t2', rerun=0))); research.run_job(g, st)
+    assert st.research(1)[0]['verdict'] == 'REFUSED'                                     # lock changed
+    assert research.judge({'x': 9}, job['pass'])[0] == 'FAIL'                            # missing key fails, never skipped
+
+def test_chat_numbers_traced_to_records():
+    from cubemind_app.core.oncall import check_numbers
+    src = 'Plateau coefficient 7.2983 (DERIVED). r = 0.0035. In 2026 there were 3 knots.'
+    assert check_numbers('It is 7.298, and r is 0.0035, as of 2026; 3 knots.', src)['ok']
+    c = check_numbers('It is 7.4512 and n_s is 0.9649.', src); assert not c['ok'] and '7.4512' in c['unsupported'] and '0.9649' in c['unsupported']

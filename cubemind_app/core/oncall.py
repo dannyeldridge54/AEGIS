@@ -32,6 +32,26 @@ def call(role_cfg, prompt, host='http://127.0.0.1:11434', timeout=600, post=_pos
         return json.dumps(out)[:4000], role_cfg['url']
     raise RuntimeError('unknown role kind')
 
+_NUM = re.compile(r'(?<![\w.])[-+]?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?%?')
+def check_numbers(answer, source):
+    """Code check on a chat answer: every number in it with 3+ significant digits must appear in the records it was given
+    (to 0.5%, so honest rounding passes). Small counts and years are not judged. Returns {'ok', 'unsupported', 'judged'}."""
+    def vals(t):
+        out = []
+        for m in _NUM.findall(t):
+            try: out.append(float(m.rstrip('%')))
+            except ValueError: pass
+        return out
+    have = vals(source); bad, judged = [], 0
+    for m in _NUM.findall(answer):
+        digits = len(m.lstrip('+-').replace('.', '').lstrip('0').rstrip('%').split('e')[0].split('E')[0])
+        try: v = float(m.rstrip('%'))
+        except ValueError: continue
+        if digits < 3 or (1900 <= v <= 2100 and float(v).is_integer()): continue
+        judged += 1
+        if not any(abs(v - h) <= 0.005 * max(abs(h), 1e-300) for h in have): bad.append(m)
+    return {'ok': not bad, 'unsupported': bad[:10], 'judged': judged}
+
 RULES = ("You are CubeMind's on-call voice. Numbers come from the records below, never from memory. Every record has a standing: "
          "say it. If a record is ASSUMED, OPEN or FAIL, say so plainly. If the records do not cover the question, say you do not know. Be brief.")
 
@@ -95,7 +115,9 @@ class OnCall(threading.Thread):
                 else:
                     m = re.findall(r'DERIVED|COMPUTED|FITTED|INPUT|ASSUMED|CONDITIONAL|OPEN|FAIL', ans.upper()); ans = m[-1] if m else ''
                 self.store.add_score(q['id'], self.toolkit.get(q['id'])['section'], q['kind'], self.toolkit.grade(q, ans), model, meta.get('mode', 'closed'))
-            self.store.finish_ask(a['id'], answer=text, model=model)
+            chk = None
+            if not meta and a['role'] == 'language': chk = json.dumps(check_numbers(text, prompt))   # every number traced to the records
+            self.store.finish_ask(a['id'], answer=text, model=model, checked=chk)
         except Exception as e:
             self.store.finish_ask(a['id'], status='unavailable', error=str(e)[:300])
         return True
