@@ -28965,3 +28965,15 @@ H-D2606 addendum (Danny 12:23): ... with an opposite energy that then connects f
  Physics counterpart: run the D2605 history backwards from its endpoint. It retraces only if the energy taken by expansion (Hubble friction -> the bath) is handed back, so the "opposite energy" of the
  return path = what the forward path gave to the bath. Test idea (not yet locked): ledger around the loop, E_phi + E_bond + E_bath = constant, and a time-reversed integration from the endpoint
  with the bath term reversed must land on the starting point.
+
+## H-D2607 (HYPOTHESIS + ZOOM-OUT, Danny 12:24) — the helix as the centre axis: a magnetic lining binding the two strands, plus a centre -> outside -> centre link
+Danny: the helix is the centre axis — a magnetic lining that binds the two strands (like the two strands of a gene sequence); and probably another link that goes from the centre out to the two outside strands and back.
+Zoom-out map onto what the engines now contain (FACT = in the record; ANALOGY = the reading):
+ Strand A = the inflation-time hold (Kahler-coupled inflation sector, Route 1, D2604); Strand B = the late-time hold (two-term LVS potential, P engine, D2603).
+ Base pairs = the bond E_bond: in every D2605 run so far its energy moves equal and opposite to the volume's (corr ~ -0.999) (FACT).
+ Pairing rule (lock and key) = alignment: the two strands' minima must match to 1.3% (light end) ... 140% (heavy end) (D2604, D2605 runs 1-7) (FACT).
+ Centre axis = the volume itself (the one field both strands act on). Third link (centre -> outside -> centre) = the visible cycle held by the copy + visible racetrack (D2602a), plus the bath/expansion loop (H-D2606).
+What is missing (the gap the pattern shows): v6 has the three holds as separate pieces. Nothing yet derives (1) the bond itself (the Kahler coupling beta (T + Tbar)|X|^2), (2) the alignment of the two strands' minima,
+ (3) the link between the visible cycle and the volume (D2602a), (4) the post-uplift volume shift 1.11e4 -> 1.40-1.92e4 (D2603b), (5) the two different couplings (hold wants g_s ~ 0.23, inflaton at rho g_s = 1.155).
+ All five are entries of ONE object: a single Kahler potential K(T_b, T_vis, tau, X) (+ W) from which all three holds follow. If the pairing (alignment) comes out of that K instead of being tuned, the helix
+ picture is realised in the model. Next lock proposed: build that K (LVS-type -2 ln(Vol + xi/2) + visible-cycle racetrack + K_X = |X|^2 (1 - beta ln Vol)) and compute all minima together.
