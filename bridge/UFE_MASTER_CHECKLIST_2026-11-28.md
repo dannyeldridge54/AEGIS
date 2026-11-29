@@ -567,4 +567,4 @@ One set = one lock, one run, one D-note. The plan stops on its own only for: a d
 | 5 | V10 | dark-matter mass | DONE (D2538): home type = stretched/filler state; mass INPUT (free brane distance) |
 | 6 | V6, V7 | literature on the one missing fold | DONE (D2538): TENSION — tilt needs chi > 0, published chiral LVS models have chi < 0 (sign from memory: verify vs hep-th/0204254) |
 | 7 | V12 | independent referee pass | ROUND 1 DONE: NOT BALANCED (2 blockers, 5 majors) -> corrections D2519a, D2533a, D2534a, D2535a, D2540; round 2 next |
-| 8 | new (referee) | V13 modulus mass + T_R + which modulus dominates; V14 LSP/gravitino yield from modulus decay; V15 tau -> C_0 dark radiation; V16 T_hid and complex-structure moduli decays | queued |
+| 8 | new (referee) | V13 modulus mass + T_R + which modulus dominates (TABULATED D2541: 14-42 MeV / 2-5e4 GeV / 1e9 GeV for the three record masses; domination fails for the inflation-safe mass); V14 LSP/gravitino yield from modulus decay; V15 tau -> C_0 dark radiation; V16 T_hid and complex-structure moduli decays | queued |

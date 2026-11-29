@@ -1,0 +1,242 @@
+[
+ {
+  "m": 260000.0,
+  "n": 1,
+  "x": 1.0,
+  "gauginos": false,
+  "T_R_GeV": 0.030426934981659638,
+  "BBN_safe": true,
+  "late": true,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 260000.0,
+  "n": 1,
+  "x": 1.0,
+  "gauginos": true,
+  "T_R_GeV": 0.041464922939956746,
+  "BBN_safe": true,
+  "late": true,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 260000.0,
+  "n": 1,
+  "x": 0.722,
+  "gauginos": false,
+  "T_R_GeV": 0.02336487487312877,
+  "BBN_safe": true,
+  "late": true,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 260000.0,
+  "n": 1,
+  "x": 0.722,
+  "gauginos": true,
+  "T_R_GeV": 0.030977053528929984,
+  "BBN_safe": true,
+  "late": true,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 260000.0,
+  "n": 3,
+  "x": 1.0,
+  "gauginos": false,
+  "T_R_GeV": 0.01756699910227643,
+  "BBN_safe": true,
+  "late": true,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 260000.0,
+  "n": 3,
+  "x": 1.0,
+  "gauginos": true,
+  "T_R_GeV": 0.023939784421311113,
+  "BBN_safe": true,
+  "late": true,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 260000.0,
+  "n": 3,
+  "x": 0.722,
+  "gauginos": false,
+  "T_R_GeV": 0.013489716797582818,
+  "BBN_safe": true,
+  "late": true,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 260000.0,
+  "n": 3,
+  "x": 0.722,
+  "gauginos": true,
+  "T_R_GeV": 0.017884610193629174,
+  "BBN_safe": true,
+  "late": true,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 4300000000.0,
+  "n": 1,
+  "x": 1.0,
+  "gauginos": false,
+  "T_R_GeV": 36455.328246979414,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 4300000000.0,
+  "n": 1,
+  "x": 1.0,
+  "gauginos": true,
+  "T_R_GeV": 49680.23816473738,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 4300000000.0,
+  "n": 1,
+  "x": 0.722,
+  "gauginos": false,
+  "T_R_GeV": 27994.084302705236,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 4300000000.0,
+  "n": 1,
+  "x": 0.722,
+  "gauginos": true,
+  "T_R_GeV": 37114.440057866064,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 4300000000.0,
+  "n": 3,
+  "x": 1.0,
+  "gauginos": false,
+  "T_R_GeV": 21047.49357678973,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 4300000000.0,
+  "n": 3,
+  "x": 1.0,
+  "gauginos": true,
+  "T_R_GeV": 28682.898877815845,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 4300000000.0,
+  "n": 3,
+  "x": 0.722,
+  "gauginos": false,
+  "T_R_GeV": 16162.392107883947,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 4300000000.0,
+  "n": 3,
+  "x": 0.722,
+  "gauginos": true,
+  "T_R_GeV": 21428.031958231204,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 5700000000000.0,
+  "n": 1,
+  "x": 1.0,
+  "gauginos": false,
+  "T_R_GeV": 1759424410.56137,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 5700000000000.0,
+  "n": 1,
+  "x": 1.0,
+  "gauginos": true,
+  "T_R_GeV": 2397691310.234847,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 5700000000000.0,
+  "n": 1,
+  "x": 0.722,
+  "gauginos": false,
+  "T_R_GeV": 1351063826.3851995,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 5700000000000.0,
+  "n": 1,
+  "x": 0.722,
+  "gauginos": true,
+  "T_R_GeV": 1791234778.6235301,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 5700000000000.0,
+  "n": 3,
+  "x": 1.0,
+  "gauginos": false,
+  "T_R_GeV": 1015804157.0564055,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 5700000000000.0,
+  "n": 3,
+  "x": 1.0,
+  "gauginos": true,
+  "T_R_GeV": 1384307723.3977158,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 5700000000000.0,
+  "n": 3,
+  "x": 0.722,
+  "gauginos": false,
+  "T_R_GeV": 780037063.8558607,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ },
+ {
+  "m": 5700000000000.0,
+  "n": 3,
+  "x": 0.722,
+  "gauginos": true,
+  "T_R_GeV": 1034169881.6201148,
+  "BBN_safe": true,
+  "late": false,
+  "m_gt_Hinf": false
+ }
+]

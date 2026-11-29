@@ -28273,3 +28273,12 @@ superpotential", D2539's baryonic-branch argument and D2525a's count are superse
 R3 (CONFIRMED): SUSY forces f^k f^l < 0, so a fluxed SUSY D7 gets +|ff| tau: f_hid = T_hid + tau (the file's "- tau" was wrong). With +tau the hidden coupling weakens at large y and
 strengthens as y falls — the switch-on direction D2424 used ("f = T + kappa S"). R9: no discrepancy — W ~ e^{-(2 pi/N) f}, the energy |W|^2 ~ e^{-(4 pi/N) Re f}, so a kappa = 4 pi/N
 refers to the energy (D2428); now defined in the file. R8: stale lines unified. R12: the family line now reads g = 3, I = 3 (hep-th/0412150).
+
+## D2541 (29 Nov 2026, V13 — referee R4) — the modulus's reheating temperature for the record's three candidate masses: 14-42 MeV (m ~ m_3/2), 1.6-5.0e4 GeV (4.3e9 GeV), 0.8-2.4e9 GeV (= H_inf); the ΔN_eff source only works if the modulus DOMINATES, which the inflation-safe mass undercuts [CENTRE, COMPUTED; PREREG_D2541_V13]
+Widths as D2519a (n = 1, 3; x = 1, 0.72; gauginos open or not), T_R = (90/pi^2 g*)^{1/4} sqrt(Gamma M_P) (tools/bridge/modulus_TR_d2541.py):
+| m_T (record) | T_R | reading |
+| 2.6e5 GeV (~ m_3/2) | 13.5-41.5 MeV | BBN-safe but LATE: g* ~ 10.75 changes D2518's dilution factor; a 0.687 TeV wino produced in the decay at T_R ~ 10-40 MeV is the moduli-induced LSP problem (R6, not computed) |
+| 4.3e9 GeV (natural racetrack, D2093) | 1.6-5.0e4 GeV | factor 3.12-3.48 applies (SM g*); but m < H_inf -> displaced during inflation, dominates; ΔN_eff 0.22-0.84 (D2540) |
+| 5.7e12 GeV (= H_inf, inflation-safe) | 0.8-2.4e9 GeV | about the inflaton's own reheating (3.7-8.9e8 GeV, I12); m >= H_inf -> the modulus tracks its minimum, is barely displaced and need not dominate -> its ΔN_eff is suppressed by its energy fraction (not computed) |
+**Status.** V13 tabulated, not closed. The engine's need for ΔN_eff ~ 0.12-0.25 then has no source in the inflation-safe case, and in the displaced case D2540's dilution pushes it out of the window.
+Either way, v6's extra radiation is now an open requirement, not a prediction.
