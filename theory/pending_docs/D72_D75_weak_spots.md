@@ -28387,3 +28387,14 @@ Owed per entry (listed in the file): h11/h21, del Pezzo divisors (layer 2), c2 +
 **Danny 08:36 idea (recorded as an IDEA, not a result):** the same "growing shapes and keeping the stable ones" approach as a way to compress / predict superheavy elements beyond the
 table. Honest note: those are set by nuclear forces at MeV scales, not by the extra-dimensional shapes; the bridge is the PACKING / shell-closure idea (D2474), which has a clean test:
 does a packing ladder reproduce the known magic numbers 2, 8, 20, 28, 50, 82, 126 and then say where the next closures (Z = 114/120/126, N = 184 in the literature) sit?
+
+## D2551 (29 Nov 2026) — packing ladder for nuclear shells: rung 1 (pure packing) gets 2, 8, 20 and then fails (40, 70, 112); rung 2 as LOCKED (the magnetic-type drop merged into the shell below) gets 28, 50, 82, 126 but LOSES 20 -> FAIL by the lock [CENTRE, COMPUTED; PREREG_D2551_MAGIC_LADDER; tools/field_engine/magic_ladder_d2551.py]
+Rung 1 (isotropic oscillator = packing of states in a sphere): closures 2, 8, 20, 40, 70, 112, 168, 240 — matches the first three magic numbers only.
+Rung 2 (top level j = N + 1/2 of each shell N >= 3 drops one shell): closures 2, 8, 28, 50, 82, 126, 184, 258, 350 — five of the seven higher ones right, but 20 disappears because the
+dropped f7/2 level was merged into the N = 2 shell. Lock rule: all 7 exactly -> FAIL. No rerun.
+**Lesson (post-data reading, NOT scored).** In the real nucleus the dropped level sits in a gap of its own (between 20 and 28), so it forms a small shell by itself; with that second rule
+the ladder gives 2, 8, 20, 28, 50, 82, 126 — which is the Mayer-Jensen shell model (1949), not new physics. Its next closures, 184 (neutrons) and 258, are the textbook ones, so they would
+not be our predictions. The honest mapping to the Weave picture: packing alone builds the light elements; a magnetic-type coupling (spin-orbit) is what makes the heavy magic numbers —
+the same "missing term is magnetism" pattern as D2500, on a nuclear scale. For superheavy elements the extra ingredients are Coulomb repulsion between protons and deformation (both
+absent here); literature proton closures beyond 82 are Z = 114, 120 or 126 depending on the model.
+Status: idea tested; FAIL as locked; mapping recorded; no prediction claimed.
