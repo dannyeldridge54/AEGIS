@@ -173,16 +173,16 @@
 | I1 | n_s | 0.9684 ± 0.0030 (CMB) / 0.9728 ± 0.0027 (+DESI) *file* | FIT (0.9706 or 0.9745) |
 | I2 | r | < 0.036 *file* | LIMIT-OK; forward lock 4.8-5.4e-4 |
 | I3 | Running | -0.0045 ± 0.0067 *file* | near-null agree (-1.0e-3) |
-| I4 | Running of running | — | UNTESTED NEW |
+| I4 | Running of running | — | LIMIT-OK (D2315: beta_s = −2.6e-5) |
 | I5 | A_s = 2.1e-9 | *file* | FIT (V∞) |
 | I6 | Non-Gaussianity f_NL (local, equilateral, orthogonal) | ≈ 0 ± 5 | expected ≈ 0, not computed |
-| I7 | Isocurvature | bounds | UNTESTED for the second modulus direction |
+| I7 | Isocurvature | bounds | HAVE for the axion offset (D2315: ≤ 6e-8 of the power); the copy (second light field during inflation) wanders ~2e-6 of the size and is damped after the hand-over (D2423, D2438) |
 | I8 | Tensor tilt consistency n_t = -r/8 | future | forward |
 | I9 | Flatness |Ω_k| < 2e-3 | *file* | SM |
 | I10 | Large-angle CMB anomalies | low significance | X |
 | I11 | Number of e-folds N* = 50.3 vs reheating | consistent | COND |
 | I12 | Reheating temperature T_R (3.7e8-8.9e8 GeV), boxed ≤ 3e9 | consistent | COND (two values in use) |
-| I13 | Kination epoch and its GW signal | — | UNTESTED |
+| I13 | Kination epoch and its GW signal | — | not applicable to v4 (D2315) |
 | I14 | Initial conditions / measure / eternal inflation | — | X |
 | I15 | Trans-Planckian modes | — | X |
 | I16 | Full perturbation spectrum by exact mode integration (not slow-roll) | done for D = 10, 6 | HAVE |
@@ -198,7 +198,7 @@
 | J3 | BBN deuterium D/H | ~2.5e-5 | SM |
 | J4 | Helium-3 | — | SM NEW |
 | J5 | Lithium-7 | ×3 low | NONE (not ours to fix) |
-| J6 | Scalar trajectory through BBN | energy fraction bound | UNTESTED |
+| J6 | Scalar trajectory through BBN | energy fraction bound | HAVE (D2315: 23 MeV; field negligible) |
 | J7 | Recombination, T_CMB = 2.7255 K, sound horizon | data | SM |
 | J8 | CMB spectral distortions μ, y | FIRAS bounds | SM |
 | J9 | Reionisation optical depth τ | ~0.054 | SM |

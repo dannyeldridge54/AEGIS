@@ -27046,3 +27046,5 @@ against a source before using the 1.26e-3, and state at which scale our rung mec
 I wrote D2449 before grepping (checklist line 2 skipped). D1615 (19 Nov) already has it: Koide's Q = 2/3 holds for pole masses and is 0.6678 on running masses
 at M_Z (arXiv:2609.09262, footnote 2), with the same caveat for our high-scale Z3 circulant. D2449's computed 0.66793 (from memory running masses) agrees with
 that sourced 0.6678, so the "from memory" flag is now backed by the record's source. Nothing new in D2449 except the code check; the table row was stale, not untested.
+
+- Hints loop tick 26 (29 Nov 08:06Z): record sync, no search. Checklist table rows I4, I7, I13, J6 still said UNTESTED although Batch A (D2315) had settled them; table updated from the record (I7 also notes the copy, D2423/D2438). Lesson from D2449a applied: grep the record before any row.
