@@ -16,8 +16,8 @@ def model(A):
     grid = [yend*(1e3/yend)**(i/2000) for i in range(2001)]; sg = [Vp(y) for y in grid]
     turn = next((grid[i] for i in range(1, len(grid)) if sg[i]*sg[i-1] <= 0), None)
     top = turn if turn is not None else 1e3
-    N = lambda y: quad(lambda l: V(math.exp(l))/Vp(math.exp(l))/R2, math.log(yend), math.log(y), limit=200)[0]   # dN = (V/V') dphi, dphi = dln y / sqrt2
-    out = {'y_end': yend, 'y_turn': turn, 'N_at_turn': (N(turn*0.999) if turn else None)}
+    N = lambda y: quad(lambda l: V(math.exp(l))/math.copysign(max(abs(Vp(math.exp(l))), 1e-300), Vp(math.exp(l)))/R2, math.log(yend), math.log(y), limit=200)[0]   # dN = (V/V') dphi, dphi = dln y / sqrt2
+    out = {'y_end': yend, 'y_turn': turn, 'N_at_turn': (N(turn*0.99) if turn else None)}
     if turn is not None and out['N_at_turn'] < 55: out['verdict'] = 'UNSAFE (TURNS OVER IN WINDOW)'; return out
     for Ns in (50, 55):
         y = brentq(lambda y: N(y) - Ns, yend*1.01, top*0.999)
