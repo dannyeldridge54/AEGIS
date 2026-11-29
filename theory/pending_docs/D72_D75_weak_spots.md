@@ -26538,3 +26538,10 @@ landing within 0.6% of one of them by chance is of order 5%. Not evidence. And b
 i.e. a small matter-like component, not the dark energy.
 **Verdict: NULL for the home of the second use.** The protected direction is too stiff to be dark energy (D1795); the unprotected one is not
 protected (D2392, D2392a). Term 18 stays: shape from the function, heights input, no carrier.
+
+## D2414 (29 Nov 2026) — pp: the last unplaced row, Q37 (TorsionLambda) — placed from the record, no new work [CENTRE; own notes only: D715, D1025 (locked, with DEVIATIONS D1-D3), line 10260]
+- D715 and D1025 (first-principles redo with our own recombination and sound horizon): TorsionLambda's correction F(a) is, at background level,
+  equivalent to rescaling the matter density, and it cannot reach H0 near 73 against the CMB acoustic scale; the first-principles chain made the
+  miss larger, not smaller. Standing: MISS, under lock.
+- Line 10260 (Danny, 17 Nov): TorsionLambda is an old model, no longer a target or test case; those lines are archival.
+**Row Q37: ARCHIVAL.** With this, every row of the master checklist has a standing; "not in any table" no longer applies to anything.

@@ -326,7 +326,7 @@
 | Q34 | Physical fit with the official KiDS likelihood, windows, nuisances | official likelihood not run; two public-data looks on KiDS-Legacy: band powers — no support (D2380); high COSEBI modes — no excess, 311.5/294 (D2382) |
 | Q35 | Gap + supercritical well: all masses real? what stops condensation? | as particles in an extra dimension: tachyonic (K10, stands); as standing patterns on the coupling's own lattice: all levels positive (D2355) — which one the package means is the open point |
 | Q36 | Does the fold supply the ratio (231 / 535) or the well strength? | well strength: YES — it is the lattice's edge 1/4 (D2354, locked identity); ratio: two candidates on record (D2354, D2381), none equal to the package's placeholder, none tested |
-| Q37 | TorsionΛ F(a) expansion-history correction vs the same BAO/SN/CMB data | not in any UFE table yet |
+| Q37 | TorsionΛ F(a) expansion-history correction vs the same BAO/SN/CMB data | ARCHIVAL (D2414): already tested under lock (D715, D1025) — its correction is equivalent to rescaling the matter density at background level and cannot reach H0 ≈ 73 against the CMB acoustic scale: MISS; retired as a target by Danny on 17 Nov (record line 10260). Not part of the UFE |
 
 ## R. Method, evidence and fairness
 
@@ -518,3 +518,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2411: separate-copy container — size during inflation is set by the strength (h ≈ 0.1 → v4's size, heavy), but the end state relaxes to the knot: 1/α(unified) 8.7–13.8 vs 27.94: MISS ×2–3; D2395's '1/28' was a misreading (corrected). Term 12 requirement: one object holding the size at ~20 during AND after the roll.
 - D2392a: from-memory facts checked (hep-th/0703088) — flat at leading order CONFIRMED, Kähler form CONFIRMED, but the volume's stabiliser depends on the brane position and confines it: the probe-brane candidate for the second use is struck. Home for the second use: NULL.
 - D2413: axion direction of the dark torus as the second use — already FAIL in the record (D1795: oscillates, matter-like); new labelled coincidence: V_top × the function's own ripple at y = 40.3 is 3.4× the dark-energy density (exact at 40.49); look-elsewhere ~5%. NULL.
+- D2414: Q37 closed as ARCHIVAL from the record (D715, D1025, line 10260) — no new work. Every row of the checklist now has a standing.
