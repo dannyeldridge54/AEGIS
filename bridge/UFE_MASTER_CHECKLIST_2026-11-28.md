@@ -562,7 +562,7 @@ One set = one lock, one run, one D-note. The plan stops on its own only for: a d
 | 1 | V2, V8 | Delta N_eff reading + engine check; second-order fitter vs exact tester | DONE (D2533): V2 PASS (0.08-0.09); V8 closed (exact background) |
 | 2 | V9 | family tori and Yukawa structure | DONE (D2534): RANK-1 at tree level |
 | 3 | V3 rest | hidden-sector flavours | DONE (D2535): RISK — N_f = N_c = 4; hold needs a non-Higgs flavour mass (new set 3b) |
-| 3b | C10/V3 | a mass source for the 4 hidden flavours above Lambda_h (singlet from h-h', E3-instanton, other placement) | next |
+| 3b | C10/V3 | a mass source for the hidden flavours | DONE (D2536): known obstruction (1110.3333); cure = hidden stack on a del Pezzo divisor with no chiral visible intersection -> needs a CY/F-theory fold, not the torus; V6, V7 and the hold now point at ONE missing geometry |
 | 4 | V4, V5 | the tilt's size from the tension leftover; plateau prefactor A | queued (may be NULL) |
 | 5 | V10 | dark-matter mass from the off-plane filler pair | queued |
 | 6 | V6, V7 | literature: constant-coupling fibre at rho with a rolling start | queued (literature only) |

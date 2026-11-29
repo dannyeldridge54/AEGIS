@@ -28175,3 +28175,17 @@ volume hold (C10/term 12) is downgraded from "consistent" to RISK.
 D2525 called the hidden stack's SU(2) crossings harmless ("vector-like") and concluded the switch could stay a pure condensate. The crossings are chiral sector by
 sector and, taken together, give N_f = N_c = 4 flavours whose only mass is Higgs-proportional (D2535). The condensate conclusion is withdrawn; the SUSY + tadpole +
 chirality-of-the-visible-spectrum statements of D2525 stand.
+
+## D2536 (29 Nov 2026, Set 3b — C10) — D2535's obstruction is a KNOWN one ("chirality versus non-perturbative moduli stabilisation"); the published cure is a hidden stack on a del Pezzo divisor with NO chiral intersection with the visible stacks — which a factorisable torus cannot offer, and which usually sets the hidden flux to zero, killing v6's tau-switch [CENTRE, LITERATURE; 1 search + 1 fetch]
+Source: arXiv:1110.3333 (Cicoli, Mayrhofer, Valandro et al., "Moduli Stabilisation for Chiral Global Models"), sec. 2.2: chiral intersections between the condensing/instanton
+divisor and the visible divisor "induce a prefactor" depending on chiral-matter vevs, which must vanish, killing the non-perturbative term (credited to their ref. [32]; name not
+read). Sec. 2.3.2 + eq. 4.7: resolution = hidden D7 stack on a "diagonal" del Pezzo divisor with fluxes chosen so there is no chiral intersection with the visible stack, and
+total hidden flux zero (pure SYM, no FI term). Our D2535 (N_f = N_c, Higgs-proportional mass) is the same obstruction seen from the hidden side — independent triangulation.
+**What it means for v6.** (1) On a factorisable T6/orientifold every D7 direction meets the others (D2535 scan), so the toroidal v6 cannot hold the volume with a condensate.
+(2) A Calabi-Yau with a del Pezzo divisor separated from the visible stacks (as in 1110.3333's K3-fibred h11 = 4 example) can. (3) v6 additionally needs hidden flux that
+puts tau into f_hid (the switch-on). Requirement written: a hidden del Pezzo stack with flux that is NON-CHIRAL with respect to the visible stacks and whose FI term is
+cancelled or harmless. 1110.3333's footnote 5 points to h11_- != 0 compactifications as an alternative (not read).
+**Status.** C10 / term 12 stays RISK in the toroidal frame; the cure moves v6 from a torus to a Calabi-Yau/F-theory geometry — the same move V6/V7 already require, so the
+three items now point at ONE missing object: an F-theory/CY fold with (i) the visible MSSM stacks, (ii) a separated del Pezzo hidden stack with tau-dependent, non-chiral
+flux, (iii) a constant-coupling fibre at rho at the end.
+Sources: arXiv:1110.3333; search pointer arXiv:0707.0497 (massive-flavour condensates).
