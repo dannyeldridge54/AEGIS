@@ -26117,3 +26117,35 @@ coupling is order one, i.e. at OUR knot.]
 coupling itself. D2394/D2395 used the two-lattice function for the size; the right object is now the rank-three function.
 **Next (one locked run):** the container test on the rank-three 3/2 function — coupling and size together: is the size held at every strength, where
 does it rest, and does the coupling's plateau (7.2983, r) survive when the size is allowed to move?
+
+## D2398 (29 Nov 2026) — loop tick: container test on the rank-three 3/2 function (coupling and size in ONE lattice): CONDITIONAL — held at the knots, but the plateau is no longer one-field [CENTRE, COMPUTED under PREREG_D2398 (pushed before the run); one run; verdict predicted by hand in the lock]
+**New fact met while locking (not anticipated in D2397).** On the rank-three lattice the power 3/2 sits exactly at the edge of convergence: the sum has
+a pole whose residue does not depend on the fields, and the usable function is its finite part — defined up to ONE additive constant c (a scheme
+number, the same kind of object as the threshold constant b). Headline c = 0 (plain finite part); sensitivity c = -5, 5, 20.
+**Q1 sanity.** Unchanged under two integer changes of basis: exact (0.0, 0.0) — the formula is the lattice function. The limit check (ratio to the
+rank-two function at t = -6) gave 0.83, OUTSIDE its 2% tolerance: that check FAILED as written [my reading, not verified: the finite part carries a
+term linear in t — a logarithm of the size — which the tolerance ignored]. Reported, not repaired.
+**Q2 end state (c = 0).** On the rho line: one zero, at t = -0.0144, curvature in the size direction +1.89. On the i line: one zero at t = 0 (the cubic
+lattice), curvature +1.84. HELD AT THE KNOT: yes, on both lines — the size has a resting point with positive mass, from the one function, no added term.
+**Q3 ends.** t -> -8: F = 0.38 (tending to 1/3); t -> +8: F = 1.338 (tending to 4/3, from above, hump 1.55). The zero is the lowest point on both lines.
+**Q4 plateau (c = 0, size at its resting value).**
+| y | F | coupling-direction slope | size-direction slope |
+| 5 | 1.2486 | +0.031 | -0.60 |
+| 10 | 1.2473 | -0.005 | -0.38 |
+(same on x = 0 and x = 1/2.) The size direction is 20-75 times steeper than the coupling direction on the plateau.
+**Sensitivity.** c = -5: the function is negative at the knots, logarithm undefined — FAIL there (needs c > -3.67). c = 5, 20: same resting points,
+softer (curvature 0.34, 0.046).
+**Verdict by the lock: CONDITIONAL.** The joint function DOES close the container at the end state (which no racetrack did during the roll, and which
+D2394 only postulated) — but on the plateau the size moves faster than the coupling, so inflation on this object is a TWO-field roll. The single-field
+numbers (plateau coefficient 7.2983, r = 4.4e-4, n_s) are NOT carried over to it; they hold only if something else keeps the size fixed during the
+roll, which is the original problem.
+**Step back (the pattern).** One lattice per torus now reads: coupling + that torus's size = one rank-three lattice; shape = its own rank-two one.
+The two candidate containers stand as:
+| | separate copy on the size's lattice (D2394) | joint rank-three function (D2398) |
+| literature home | none | yes (eight dimensions, by analogy) |
+| holds the size at the end | yes | yes |
+| holds it during the roll | yes (any strength) | NO — the size rolls too, faster |
+| extra number | strength h | scheme constant c (> -3.67) |
+| single-field r survives | yes | not shown |
+**Owed next (one locked run):** the two-field roll on the rank-three function from the plateau: which knot it ends at, and n_s and r along the
+actual path. Until then term 12 stays OPEN and r = 4.4e-4 stays conditional on the size being held by something outside the joint function.
