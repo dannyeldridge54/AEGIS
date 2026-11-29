@@ -28041,3 +28041,12 @@ I_ab = prod_j (f_a^j m_b^j - f_b^j m_a^j) = -t x (an integer)^2 up to the wrappi
 **The record already said 3 is the wrong raw target:** D1697a/D1700 — magnetised T^2/Z2 with M = 4 gives a Z2-even triplet + an odd singlet, i.e. THREE generations from a raw index of FOUR after the orbifold
 projection. So the necessary condition for three families on T6/(Z2xZ2) is |I_ab| = 4 before projection, which IS in the list (it occurs). The lock asked the wrong question; the verdict NONE stands for "3", and the
 "4" version needs its own lock (D2523), not a rerun.
+
+## D2523 (29 Nov 2026) — V3 with the record's family target (|I_ab| = 4): EXISTS by the lock (832 sets), but every set carries >= 16 extra doublets from the mirror crossing — so same-direction D7 stacks cannot be v6's visible sector [CENTRE, COMPUTED; PREREG_D2523 locked first; one run]
+Result (field_tests/results/d2523_d7_stacks_4.json): 832 sets of SUSY D7_3 stacks with |I_ab| = 4, visible a (S = 9), hidden U(4) (S = 1), tadpole and D3 budget allowed; smallest D3 budget 30, filler
+from 0 up; **verdict EXISTS (necessary conditions only)**. Reported (as locked): the mirror crossing a-b' gives |I_ab'| in {16, 64, 100, 196} — never 0 or small.
+**Reading (checked after the verdict, not part of the lock).** Total quark doublets = |I_ab| + |I_ab'| >= 4 + 16 = 20 before projection: far too many — chiral exotics in every set. Also, in 320 of the 832
+sets the U(2) stack has a NEGATIVE S-coefficient (Re f = |mm|(T - 16 y)), which turns its gauge coupling non-physical somewhere on the plateau (y up to ~60); the 512 sets with both visible S >= 0 still have
+|I_ab'| >= 16. So with all stacks in ONE direction (D7_3) and one Kahler ratio, v6's visible sector does not work. **V3 result: same-direction stacks EXCLUDED (exotics).**
+**Next (the obvious fix):** put the U(2) on a DIFFERENT direction (D7_1 or D7_2): intersecting D7s of different directions meet on a 2-torus, the chirality comes from the flux on the shared torus only, and the
+mirror problem changes. That is the textbook arrangement for D7 Standard-Model-like stacks [standard, from memory]; needs its own index formula from a source before a lock (D2524).
