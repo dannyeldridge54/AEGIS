@@ -26663,3 +26663,22 @@ does not depend on the grid. [The monotonic trend is read from the run's ends an
 copy as built (same function on the size's lattice, i line), those two needs pull h in opposite directions. D2418's classical run can pass anyway
 (the copy's resting point drifts to 3.28 as the push fades) — but with a light size field during inflation. Term 12 stays OPEN; the copy as the
 during-roll holder is now under a written tension, not just a caveat.
+
+## D2418 (29 Nov 2026) — locked run of D2417: fading copy + racetrack ramped in over the last k e-folds — PASS by the lock, with two caveats [CENTRE, COMPUTED; PREREG_D2418 + DEVIATIONS (D1 tabulation; two time-limit kills, identical reruns); one completed run]
+**Result (field_tests/results/d2418_two_object_handover.json; h = 0.1; size in condensate units; energy in inflation-height units, 3 e-folds after the end):**
+| case | size at end of inflation | size 3 e-folds later | miss | leftover energy | solver |
+|---|---|---|---|---|---|
+| k = 0 (one-step) | 3.697 | 3.697 | +12.9% | 2.98e4 | status -1: UNRELIABLE (flagged, not rerun) |
+| k = 1 | 3.204 | 3.2742 | -0.024% | 0.104 | ok |
+| k = 3 | 3.279 | 3.27504 | +0.0013% | 3.4e-4 | ok |
+| k = 10 | 3.27500 | 3.27500 | -0.0000017% | 5.2e-14 | ok |
+| k = 3, racetrack x 0.01 | 3.2734 | 3.27500 | -0.00002% | 1.0e-6 | ok |
+The size starts at the copy's resting point 3.745 and dips to 2.94-3.00 during the roll before settling. **Verdict by the lock: PASS** (k = 3 and k = 10
+end within 1% of s* = 3.275 with leftover energy below 1). As disclosed in the lock, this confirms the by-hand argument of D2417 rather than discovering
+anything: a gradually forming racetrack catches the size with almost nothing released, even over one e-fold, and even when 100 times softer.
+**Caveat 1 (D2421, running):** the solver's steps (up to 0.05 e-folds) are longer than the racetrack's oscillation period (~0.003); the step-size check
+of the k = 1 case decides whether these leftover numbers are resolved. Until it reports, the leftover column is labelled UNCHECKED FOR STEP SIZE.
+**Caveat 2 (D2394a, D2422):** this run is classical. At h = 0.1 the copy is light during inflation (m^2/H^2 = 0.22), and no copy strength is both heavy
+and resting at the racetrack minimum (D2422). So the PASS shows the hand-over works; it does not show the size is held against fluctuations during the roll.
+**Still owed for term 12:** the racetrack's coefficients forming continuously in the rolling field (D2362's function, not in hand), and a copy (or other
+holder) that is heavy during the roll. Term 12: OPEN, narrowed to those two.
