@@ -1,0 +1,73 @@
+TOTAL rows 243 {'MET': 92, 'CONDITIONAL': 43, 'OPEN/NONE': 41, 'INPUT/FIT': 17, 'FAIL/MISS': 7, 'OTHER': 43}
+A. Mathematical foundation (must be e    {'MET': 13, 'CONDITIONAL': 1}
+B. The one assumed step and the actio    {'OPEN/NONE': 4, 'CONDITIONAL': 3, 'INPUT/FIT': 2}
+C. String/geometry consistency of the    {'CONDITIONAL': 14, 'INPUT/FIT': 1, 'FAIL/MISS': 3, 'OTHER': 2, 'OPEN/NONE': 3, 'MET': 1}
+D. Swampland and quantum-gravity chec    {'OTHER': 7, 'MET': 2, 'OPEN/NONE': 1}
+E. Gauge sector and precision electro    {'INPUT/FIT': 5, 'FAIL/MISS': 1, 'MET': 10, 'CONDITIONAL': 1, 'OTHER': 1}
+F. Fermion masses and mixing             {'INPUT/FIT': 3, 'CONDITIONAL': 3, 'MET': 5, 'OTHER': 2, 'OPEN/NONE': 2}
+G. Neutrinos                             {'MET': 8, 'CONDITIONAL': 3, 'INPUT/FIT': 2, 'OTHER': 1, 'OPEN/NONE': 2}
+H. Proton decay, relics, defects         {'MET': 6, 'CONDITIONAL': 2}
+I. Inflation and the primordial unive    {'INPUT/FIT': 2, 'MET': 6, 'OTHER': 5, 'OPEN/NONE': 3, 'CONDITIONAL': 2}
+J. Thermal history                       {'CONDITIONAL': 1, 'MET': 8, 'OPEN/NONE': 1}
+K. Dark matter                           {'CONDITIONAL': 3, 'OTHER': 2, 'MET': 7, 'OPEN/NONE': 3}
+L. Dark energy and the late universe     {'INPUT/FIT': 2, 'OTHER': 6, 'OPEN/NONE': 6, 'CONDITIONAL': 1, 'MET': 1}
+M. Gravity tests                         {'CONDITIONAL': 2, 'MET': 12, 'OPEN/NONE': 2}
+N. Astrophysical bounds on light part    {'MET': 4, 'OPEN/NONE': 2}
+O. Quantum foundations and laboratory    {'MET': 3, 'OPEN/NONE': 4}
+P. Atoms, nuclei, chemistry (derived     {'MET': 2, 'OTHER': 1}
+Q. Danny's layered-scalar model (its     {'CONDITIONAL': 4, 'OTHER': 11, 'FAIL/MISS': 3, 'OPEN/NONE': 5, 'MET': 2}
+R. Method, evidence and fairness         {'OTHER': 5, 'CONDITIONAL': 3, 'OPEN/NONE': 3, 'MET': 2}
+
+FAIL/MISS rows:
+  C8 MISS (B3 scan: 0 hits)
+  C13 MISS (K6); branch note (D2490): g_s = 1.155 is the S-rolling branch; on the U-inflaton branch g_s is set by the flux-fix
+  C19 FAIL as written (D2453): hidden rank ≤ 3 on Z6-II with a three-generation visible sector — v4's dark SU(12) cannot exist
+  E2 MISS (0.1142, -4.2σ)
+  Q3 inconsistent (package's own label)
+  Q6 inconsistent
+  Q9 inconsistent
+
+OTHER rows:
+  C10 ≥ 3; U normalisation open (D2456–D2460a); TENSION on Z6′ (D2467): with the visible SU(3) a
+  C21 racetrack version: **FAIL during inflation** (D2370); same-function version (postulate, D2
+  D1 flag reported
+  D2 flag (violated ×42 in gradient form, like every plateau)
+  D3 flag (P-TCC: we assume TCC is not a law)
+  D4 FLAG: photon-axion f = 0.022 M_P is 5.4× above M_P/S (computed 21 Nov, line 17630; D2386)
+  D5 UNTESTED
+  D8 CONSISTENT: at the source only the fundamental string's tower is light (D2378, D2388)
+  D9 today LIMIT-OK (needs ≥ 1.6e-12 GeV); during inflation FLAG — would need ≥ 3e15 GeV or no 
+  E18 PASS one-loop with crossing-set exotics at 2.6e5–1e14 GeV (D2346)
+  F5 ≈ 0.0266)
+  F7 geometric charges: MISS under lock (D1827); spurion: FIT (D2376)
+  G6 forward lock (normal)
+  I3 near-null agree (-1.0e-3)
+  I6 expected ≈ 0, not computed
+  I8 forward
+  I13 not applicable to v4 (D2315)
+  I18 CONSTRAINT recorded (D2315): inflaton decay must be weaker than gravitational strength (v4
+  K2 unresolved
+  K4 not scorable until ε is fixed
+  L2 ~1σ (estimate), two dials
+  L3 we never cross -1
+  L6 not detected
+  L7 watch task running; forward lock
+  L12 cluster counts: estimate ~1.7σ low (D2444; our S8 ≈ CMB value, taken from memory, to be co
+  L13 scored (D2441): ours ~67.4–68.0, −1.1 to −1.3σ; inherits L9
+  P3 not built
+  Q2 assumed in the package; our side supplies a candidate (the six-fold twist and the lattice 
+  Q5 tested twice: q is a ruler (K9; and D2368 — run backwards, coarser layers land further fro
+  Q7 assumed; the well's critical strength equals the lattice's spectral edge 1/4 (D2354, ident
+  Q11 data-dependent
+  Q12 assumed
+  Q13 exploratory only; on KiDS-Legacy the same ratio gives 5.6 (rule 6.0): NOT persistent, part
+  Q14 estimate: one ripple per 43–62 e-folds along our path — nothing visible in the CMB window 
+  Q34 official likelihood not run; two public-data looks on KiDS-Legacy: band powers — no suppor
+  Q35 as particles in an extra dimension: tachyonic (K10, stands); as standing patterns on the c
+  Q36 well strength: YES — it is the lattice's edge 1/4 (D2354, locked identity); ratio: two can
+  Q37 ARCHIVAL (D2414): already tested under lock (D715, D1025) — its correction is equivalent t
+  R1 ~0.2 today (2 matches, ≥ 9 dials)
+  R2 written, not yet one file
+  R3 0 scored
+  R4 gluino not locked; two values
+  R13 not tabulated
