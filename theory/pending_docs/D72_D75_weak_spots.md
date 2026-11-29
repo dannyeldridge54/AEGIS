@@ -25890,3 +25890,17 @@ hypercharge is still unplaced (D2327) — unchanged.
 **Pattern note (reading only).** A "3" appearing as the ratio between the colour cycle and the cycle that completes the hypercharge is at least the
 right kind of number for field 1's side (three strings tied at rho; three colours); nothing is claimed from that.
 **Count.** Untested 14 -> 13.
+
+## D2388 (28 Nov 2026, evening) — pp: six more "untested" rows given their status from today's results and the record (no run; estimates flagged) [CENTRE; D2370, D2378, D2384, D2346, D2088, line 7314; arithmetic by hand]
+| row | basis | status |
+| C16 soft terms flavour- and CP-safe | D2384: kaon mixing reaches our scalar mass for generic flavour violation | CONDITIONAL — needs first-two-generation squark mixing x phase <~ 0.15-0.25 (same requirement as F12) |
+| C21 tachyon-free, no runaway directions | D2370/D2370a: during inflation the dark cycle is not held (barrier 6e-7 of the inflation energy) and the visible one is marginal (0.69); end state: both racetrack minima exist with positive masses (D2351) | FAIL during the first use (dark cycle runaway); OK in the end state |
+| D8 tower type consistent with an emergent-string limit | D2378: toward the source every string but the fundamental one decouples and its tower gives the starting profile; the record's line 7314 cites the literature that this function is the species scale of exactly that weak-coupling limit | CONSISTENT (identity + cited literature) |
+| E10 Higgs couplings, self-coupling, width | all extra scalars at 1.3-2.6e5 GeV (D2088): deviations of order (125 GeV / 2e5 GeV)^2 ~ 4e-7 [estimate]; the light wino and gluino do not couple to the Higgs at tree level | LIMIT-OK by decoupling (estimate) |
+| G15 non-standard neutrino interactions | heavy neutrinos at 1.8e11 GeV; a dark photon of 0.3 GeV with mixing 1.4e-9 gives an effective strength ~ (0.3 x 1.4e-9)^2/(0.09 GeV^2 x 1.17e-5 GeV^-2) ~ 2e-13 of the weak force [estimate] | LIMIT-OK by decoupling (estimate) |
+| H8 stable charged or coloured relics | v4 has no fractional charges; the extra vector-like quark-doublet pair sits at or near the unification scale (D2346/D2348), far above the reheating temperature 8.9e8 GeV, so it is never produced; the 4.9 TeV gluino decays through 2.6e5 GeV squarks well before element formation [estimate, standard scaling from memory] | LIMIT-OK for v4, conditional on the pair being heavier than the reheating temperature (the host's own spectrum: unknown) |
+Left untested (7): A8 mass-convention bookkeeping; C3, C4 consistency conditions for v4; C12 uplift; D5 completeness/no-global-symmetry; and whatever
+of the handed package's audit rows (Q21-Q36) are not yet mapped.
+**Count.** Untested 13 -> 7.
+**The one new FAIL-class entry worth noticing:** C21. The checklist now says in its own row what D2370 found: as built, the model has a runaway
+direction during inflation. It is the same gap as "the container" in the chain of D2378, now carried where a reader of the checklist will see it.

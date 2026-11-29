@@ -64,12 +64,12 @@
 | C13 | Control: g_s = 1.155 > 1 at rho; α′ expansion; backreaction | controlled description | MISS (K6) |
 | C14 | S-fold / F-theory description at rho | exists for our fold | NONE |
 | C15 | Supersymmetry breaking: source, scale, mediation (pure anomaly vs mirage) | derived | COND (KL racetrack B/A = 0.057) |
-| C16 | Soft terms flavour- and CP-safe | bounds met | UNTESTED |
+| C16 | Soft terms flavour- and CP-safe | bounds met | CONDITIONAL: squark mixing × phase ≲ 0.15–0.25 needed (D2384, D2388) |
 | C17 | μ-term and Bμ | derived | COND (instanton-natural) |
 | C18 | Gauge thresholds (one number: B̃ = -3.54 ⇔ Δ₃ = +0.044) | derived | NONE |
 | C19 | Dark sector consistency (SU(12) confines; needs separate U(1)) | consistent | MISS (D2098 conflict) |
 | C20 | Dark-glueball safety of every hidden factor | safe | HAVE (listed stacks) |
-| C21 | Tachyon-free spectrum; no runaway directions | none | UNTESTED globally |
+| C21 | Tachyon-free spectrum; no runaway directions | none | **FAIL during inflation** (dark cycle not held, D2370); OK in the end state (D2351) |
 | C22 | Perturbation theory / EFT power counting; cutoff below species scale | stated | partly (D2297) |
 | C23 | Uniqueness / typicality among allowed discrete choices | fraction computed | NONE |
 | C24 | Radiative stability of every fitted number; running to M_Z | done | partly |
@@ -85,7 +85,7 @@
 | D5 | No global symmetries; completeness of spectrum; cobordism | UNTESTED |
 | D6 | Species bound Λ_sp ≥ √V/M_P | HAVE (×7.7e4) |
 | D7 | EFT positivity / dispersive bounds on higher-derivative terms | NONE (NEW from layered-scalar audit) |
-| D8 | Emergent-string / tower type consistent with our tower | UNTESTED |
+| D8 | Emergent-string / tower type consistent with our tower | CONSISTENT: at the source only the fundamental string's tower is light (D2378, D2388) |
 | D9 | Festina lente / charged-particle bounds in dS | today LIMIT-OK (needs ≥ 1.6e-12 GeV); during inflation FLAG — would need ≥ 3e15 GeV or no unbroken U(1) with light charges (conjecture; D2385) |
 | D10 | Black-hole entropy, information, unitarity | X |
 
@@ -102,7 +102,7 @@
 | E7 | Z-pole observables, number of light neutrinos = 3 | PDG | SM NEW |
 | E8 | Higgs mass | 125.2 GeV *file* | COND (split SUSY, tan β 1-4) |
 | E9 | Higgs vev 246 GeV / hierarchy M_P/v | — | INPUT (I5, tuned) |
-| E10 | Higgs couplings, self-coupling, width | LHC | SM (UNTESTED) |
+| E10 | Higgs couplings, self-coupling, width | LHC | LIMIT-OK by decoupling, deviations ~4e-7 (estimate, D2388) |
 | E11 | Top mass; vacuum stability | PDG | LIMIT-OK by structure: quartic set positive at the 1.3–2.6e5 GeV boundary (D2088, D2383) |
 | E12 | Charge quantisation; neutrality of atoms | exact | INPUT-like |
 | E13 | Muon g-2 | now ~SM | SM |
@@ -150,7 +150,7 @@
 | G12 | Modular S4 for TM1 | derived | NONE (assumed; magnetised case gives level 8) |
 | G13 | Small offset of τ_ν from i | sized | NONE |
 | G14 | Sterile neutrinos (reactor, gallium, short baseline) | none seen conclusively | SM (predict none) |
-| G15 | Non-standard interactions, CEvNS, solar/atmospheric/supernova spectra | data | SM (UNTESTED) NEW |
+| G15 | Non-standard interactions, CEvNS, solar/atmospheric/supernova spectra | data | LIMIT-OK by decoupling, ~2e-13 of the weak force (estimate, D2388) |
 | G16 | N_eff and neutrino free-streaming in the CMB | 2.99 ± 0.17 *file* | HAVE (near-null) |
 
 ## H. Proton decay, relics, defects
@@ -164,7 +164,7 @@
 | H5 | Domain walls from the Z3 at rho | none / safe | COND |
 | H6 | Gravitino problem; late decays vs BBN | τ < 0.1 s | HAVE (1.4e-3 s) |
 | H7 | Moduli problem | m ≥ 30 TeV | HAVE |
-| H8 | Stable charged/coloured relics; fractional charges | none | UNTESTED (fails in the PS model) |
+| H8 | Stable charged/coloured relics; fractional charges | none | LIMIT-OK for v4, conditional on the extra pair being heavier than the reheating temperature (D2388); fails in the PS model |
 
 ## I. Inflation and the primordial universe
 
@@ -494,3 +494,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2385: D9 — today met trivially; during inflation a conjecture-level FLAG. Untested 17.
 - D2386: N1 closed (axion-photon coupling 7 orders below the stellar bound); M7 LIMIT-OK conditional; D4 FLAG. Untested 14.
 - D2387: C6 hypercharge normalisation is a condition on two cycle sizes (ratio 3) in the published weak-coupling geometry. Untested 13.
+- D2388: C16 conditional, C21 FAIL during inflation / OK end state, D8 consistent, E10, G15, H8 limit-OK. Untested 7 (A8, C3, C4, C12, D5, unmapped package audit rows).
