@@ -27237,3 +27237,17 @@ SO/Sp stacks need a modified treatment (sec. 3); the resolved Z6 orbifold has al
 **Status.** Term 12 CONDITIONAL; new carried tension T-S: "flux fixes S in the IIB Z6-II frame where S is modular". This bears on the whole rolling-S premise of
 v4, not just term 12 — added to the open list.
 Sources: hep-th/0609013.
+
+## D2460a (29 Nov 2026) — correction to D2428, D2459 and D2460: the record already says our rolling field is NOT the dilaton but a T^2 complex structure U; the hidden stack's coupling to it is the U-term [CENTRE, RECORD + reasoning]
+**What I missed.** D929 (line ~9476, citing ~5236): "The axio-dilaton is excluded as the rolling field (fixed by GKP fluxes) ... the inflaton must be the complex
+structure U of a T^2 factor (n = 1)"; D2362-era note (~25376): "The rolling field is a SHAPE/coupling." D2460's "new tension" is the same fact rediscovered,
+and D2428's and D2459's identification "Re S = y" contradicts our own record. Lesson repeated from D2449a: grep the record before reading a source as new.
+**Withdrawn.** D2459's "clean prediction" for a hidden D3 stack (f = S contains no U, so a D3 condensate does not switch on along our roll). D2460 point 2 is
+not new and not a tension for v4 as recorded (S is fixed; U rolls).
+**What survives and improves (reasoning on quoted formulas).** On Z6', 1109.3192 sec. 3.2.2 gives Re f_a = (1 / (k_a c_a)) (S X0_a - U X1_a) with ONE untwisted
+complex-structure modulus U — exactly one rolling shape modulus, as D929 requires (n = 1 on the Z2-twisted T^2) [the n = 1 Kähler form for that U is my reading].
+So the switch-on coefficient of our y is m = -X1_a / (k_a c_a), and D2428's a kappa = 4 pi m / h^vee carries over with S -> U: for a fractional SO/Sp(6) stack
+a kappa = pi |X1| / 4, and the switch-on (energy growing toward the end of the roll) needs X1_a < 0 for that stack. D2455's P = 3-5 becomes |X1| = 3-5;
+D2454's two cases are |X1| = 4 and 2. The 4 pi normalisation question (D2456-D2458) still applies to U.
+**Status.** Term 12 CONDITIONAL; condition restated: a fractional hidden SO/Sp(6) stack on Z6' with X1 = -(3 to 5) (U-coefficient), plus the absolute
+normalisation of U in f.
