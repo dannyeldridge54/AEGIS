@@ -28669,3 +28669,11 @@ string on the rho lattice (12 solutions each; e.g. 31 = (-6, 1), 2147483647 = (-
 because 2^p - 1 = 1 (mod 3) and = 3 (mod 4) for odd p. Reading for H-D2558 / H-D2570 / H-D2578 (interpretation): in this field the Mersenne primes are real strings at the knot where the roll
 ends (rho, the Z3 point) and absent at the other knot (i) — a structural link between the prime sequence and the field's vacuum, true for ALL Mersenne primes, not a statistical pattern.
 CubeMind was also given: the four-engine guide (how to use the index, how to add categories, how to add engines as the web grows through the scalar field and time) and categories.json.
+
+## H-D2582 (29 Nov 2026, DESIGN IDEA — Danny 10:32) — an evolving engine: once a pattern is recognised at a layer, the engine can FOLD (absorb it) or SPLIT (divide like a cell)
+Statement (Danny): one pattern is recognised at each layer; then it can fold or split, like a cell.
+Design mapping (mine): each layer runs, measures what it sees, and makes one of three moves — (1) FOLD: a pattern that always holds is folded into the layer below as a rule (e.g. a
+residue class that never holds a factor becomes part of the wheel; a field quantity that never changes becomes a frozen input); (2) SPLIT: a layer whose results split into two distinct
+populations divides into two child engines, each specialised to one (e.g. factors that split at rho vs at i; exponents by class; a field sector that behaves differently on the dark and the
+light side); (3) KEEP. A move is kept only if a locked before/after measurement shows it helps (speed or accuracy), the same rule as the five-ring engine's grower (FIVE_RING_ENGINE_DESIGN S5).
+First prototype target: the Mersenne engine — rings added/folded only when they pay, workers split by wheel class; then the field engines (a new engine born where a layer's variance is high).
