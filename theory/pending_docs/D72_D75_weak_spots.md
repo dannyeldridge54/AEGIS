@@ -28578,3 +28578,11 @@ Strings counted at pulse 12: 67,125,248 per string engine; 2.75e10 divisor-weigh
 (negative space, the wound/mirror strings) is complete after two layers — and it agrees with the string side. In Danny's picture: the outer (negative-space) layer is what makes the field
 stable quickly; the inner string layers keep adding ever-smaller corrections. (This is also why E is computed via the Chowla-Selberg series in practice: a standard fact, now seen as the
 engine's own behaviour.)
+
+## D2569 (29 Nov 2026) — the round trip at the stable field CLOSES: backwards then forwards, twice, every dial comes back (chi 12.00005 / 12.00003, Delta N_eff 0.134000, alpha_s 0.11750) and every output reproduces to <= 3e-7; run on the observed data, the dials land at chi = 11.94, alpha_s = 0.1180, Delta N_eff = 0.30 [CENTRE, COMPUTED; PREREG_D2569_ROUND_TRIP; tools/rings/round_trip_d2569.py; 10 s]
+Passes 1-4: recovered dials within 4e-6 (chi), 1e-9 (Delta N_eff), 0 (alpha_s) of pass 0; forward outputs within 2e-8 (n_s), 3e-7 (running), 2e-9 (D/H pull). Verdict CLOSES: the chain is invertible and
+self-consistent — each dial is pinned by its own observable, with no hidden degeneracy.
+**Data round trip (reported, not pass/fail).** Solving the same three dials from the OBSERVED values: n_s = 0.9728 asks for chi = 11.94 at the string-scale volume (the geometry gives the integer
+12); alpha_s = 0.1180 asks for the threshold value 0.1180 (geometry 0.1175, -0.56 sigma); D/H at its central value asks for Delta N_eff = 0.30 (the negative-space layer gives 0.134, D/H pull
+-1.12; 0.30 sits just above the 0.29 window edge set by Y_p/N_eff). Caveat on chi: the volume is uncertain by ~+-6% (1.03-1.16e4), so the data's chi is 11.2-12.6 — consistent with 12, not a
+precision test (an even integer within +-0.06 by chance ~6%).
