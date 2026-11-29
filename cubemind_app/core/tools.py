@@ -117,3 +117,19 @@ def run(name, args):
     t = TOOLS[name]; f = float(t['fit'](**args)); c = float(t['test'](**args))
     ok = math.isfinite(f) and math.isfinite(c) and abs(f - c) <= t['tol'] * max(1.0, abs(c))
     return f, c, 'PASS' if ok else 'VOID'
+
+
+# ---- the earlier Field Engine's UFE pack (tools/field_engine/ufe_pack.py), reused as-is: fitter + an independent tester per relation,
+# each with its status, the model it belongs to, and what it must NOT be read as. The tester there is a yes/no check, so a failed
+# check returns NaN here and the run is VOID.
+import random as _random
+from . import ufe_pack as _up
+META = {}
+def _adopt(name, fit, chk, tol, sampler):
+    def f(**a): return float(fit(a))
+    def t(**a):
+        v = float(fit(a)); return v if chk(a, v) else float('nan')
+    TOOLS[name] = {'fit': f, 'test': t, 'tol': tol, 'sweep': lambda k: sampler(_random.Random(1000 + k), k % 3)}
+for _n, (_sec, _q, _fit, _chk, _tol, _smp) in _up.TOOLS.items():
+    if _up.META.get(_n, {}).get('status') in ('DERIVED', 'CONDITIONAL'):
+        _adopt(_n, _fit, _chk, _tol, _smp); META[_n] = _up.META[_n]

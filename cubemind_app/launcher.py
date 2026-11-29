@@ -61,13 +61,18 @@ class App:
             if self.cfg.get('outer_miner', True):
                 from cubemind_app.core.outer import Miner; self.miner = Miner(self.store, self.toolkit, self.oncall.catalog); self.miner.start()
         self.oncall.start()
+        try:                                                       # Loom C7: the textbook formulas must reproduce their reference numbers first
+            from cubemind_app.core.referee import c7_benchmarks
+            self.bench = {k: v[0] for k, v in c7_benchmarks().items()}
+            self.ledger.stamp('benchmarks', outputs=self.bench, tags={'producer': 'referee_c7', 'all_pass': str(all(self.bench.values()))})
+        except Exception as e: self.bench = {'error': str(e)[:100]}
 
     def health(self):
         return {'loop': 'running' if self.engine.is_alive() else 'stopped', 'on-call': 'ready' if self.oncall.is_alive() else 'stopped',
                 'checks done': self.engine.done, 'restarts': sum(self.restarts.values()), 'up for': f"{int((time.time() - self.started) // 60)} min",
                 'backup': ('FAILED: ' + self.last_backup['error']) if (self.last_backup or {}).get('error') else
                           (time.strftime('%Y-%m-%d %H:%M', time.localtime(self.last_backup['when'])) if self.last_backup else 'not yet today'),
-                'disk free': self._disk()}
+                'disk free': self._disk(), 'benchmarks': 'all pass' if self.bench and all(v is True for v in self.bench.values()) else f'CHECK: {self.bench}'}
 
     def _disk(self):
         try:

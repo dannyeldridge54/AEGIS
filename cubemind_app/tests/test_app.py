@@ -330,3 +330,14 @@ def test_outer_miner_files_leads_on_open_items(tmp_path):
     m = outer.Miner(st, tk, c, get=lambda u: urls.append(u) or feed)
     for _ in range(len(m.open_items())): m.step()
     assert urls and 'export.arxiv.org' in urls[0] and m.open_items() and st.papers()
+
+def test_reused_engine_parts():
+    from cubemind_app.core import referee
+    ufe = [n for n in tools.TOOLS if n.startswith('ufe_')]; assert len(ufe) == 7
+    assert all(tools.run(n, tools.TOOLS[n]['sweep'](3))[2] == 'PASS' for n in ufe)
+    good = tools.TOOLS['ufe_growth']; bad = dict(good, fit=lambda **a: good['fit'](**a) * 1.05)   # a wrong formula is caught
+    tools.TOOLS['_bad'] = bad
+    try: assert tools.run('_bad', good['sweep'](1))[2] == 'VOID'
+    finally: del tools.TOOLS['_bad']
+    assert all(v[0] for v in referee.c7_benchmarks().values())
+    assert not referee.c5_lint('This proves the theory.')[0]

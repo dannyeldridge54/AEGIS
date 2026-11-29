@@ -116,7 +116,10 @@ class OnCall(threading.Thread):
                     m = re.findall(r'DERIVED|COMPUTED|FITTED|INPUT|ASSUMED|CONDITIONAL|OPEN|FAIL', ans.upper()); ans = m[-1] if m else ''
                 self.store.add_score(q['id'], self.toolkit.get(q['id'])['section'], q['kind'], self.toolkit.grade(q, ans), model, meta.get('mode', 'closed'))
             chk = None
-            if not meta and a['role'] == 'language': chk = json.dumps(check_numbers(text, prompt))   # every number traced to the records
+            if not meta and a['role'] == 'language':                   # every number traced to the records; overclaim words flagged (Loom C5)
+                from .referee import c5_lint
+                c = check_numbers(text, prompt); ok5, msg5 = c5_lint(text); c['lint'] = None if ok5 else msg5; c['ok'] = c['ok'] and ok5
+                chk = json.dumps(c)
             self.store.finish_ask(a['id'], answer=text, model=model, checked=chk)
         except Exception as e:
             self.store.finish_ask(a['id'], status='unavailable', error=str(e)[:300])
