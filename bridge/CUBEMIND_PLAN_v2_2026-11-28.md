@@ -1,0 +1,154 @@
+# CubeMind plan v2 — the 28 Nov ideas fitted onto what is already built (28 Nov 2026)
+
+**What this is.** A continuation of `CUBEMIND_BLUEPRINT.md` and `FIVE_RING_ENGINE_DESIGN.md` (both 25 Nov). Those stay in force. This file adds
+Danny's 28 Nov ideas — a physics core at the centre, one engine per field with its own catalogue, the laptop fit, phone control, the engineering
+fields, and the engineering-and-documents version — and puts them in build order. Nothing here has been run on Danny's machine. Nothing is to be
+downloaded until Danny says so.
+
+Labels: BUILT = exists and tested in the repo · SPEC = written, not built · NEW = added today · UNMEASURED = depends on the machine.
+
+---
+
+## 1. Where things stand (short)
+
+| Piece | State |
+|---|---|
+| Node 1 (ring R1, anchor rho), ledger with fingerprints, neural web with the seven scales, status page | BUILT, installed on the PC |
+| Tool hub with regulator (GPU / RAM / CPU shares) | SPEC |
+| Outer miners (arXiv, Semantic Scholar, OpenAlex, GitHub) | SPEC (Node 1 has plain GitHub search) |
+| Knowledge pack (every D-note, lock and result in one searchable file with its status label) | SPEC |
+| Remote guard (tailnet-only, device token, refuses public addresses) | BUILT as pure logic, 6 tests; not wired to a live page |
+| Learning ladder (nuclear → reactors → fields → circuits → logic → CPU), 13 tracks | BUILT; last grade C+ (23 Nov) |
+| First real run of the field engine on local models | never done — every speed and accuracy figure is UNMEASURED |
+
+The honest headline: the design is far ahead of the measurements. The first job is still a real run.
+
+## 2. The shape, with today's ideas placed
+
+```
+                         phone (status · ask · approve)            <- over the private tailnet only
+                                   |
+   FIELD ENGINES (one per field, each with its own catalogue and saved parameters)
+     nuclear · energy transfer · circuits · materials · quantum computing · quantum chemistry (medicine)
+                                   |   through named quantities only
+   RINGS R1–R5 (the unified-field work: SERAPIS-E, Weave, late thread, matter, bridges and limits)
+                                   |
+   CENTRE = PHYSICS / MATHS CORE:  tools (formulas with testers) · records (every result with its label) · ledger · planner
+```
+
+- **Centre (NEW wording, same machine).** The centre is the physics and mathematics core. It holds the field three ways, in this order of
+  trust: as tools (a formula with an independent tester), as records (the text with its label), as lessons (weakest). The labels include FAIL:
+  today's record has several (for example the container tests D2396–D2399), and the core must carry them as they are, so no engine builds on a
+  step that did not pass.
+- **Field engines (NEW).** Each field outside the core is one engine. An engine is a folder with four things:
+  1. a **catalogue** — one table: quantity, value, unit, uncertainty, source, date, status, fingerprint;
+  2. **saved parameters** — the settings its tools were checked with;
+  3. **tools** — each with a second, independent method as tester;
+  4. a **baseline** — a locked list of known values the engine must reproduce.
+- **"Nothing counts until it is catalogued" (Danny's rule, made testable).** An engine is CLOSED until its baseline passes. While closed, agents
+  may read and catalogue but no result from it is used anywhere else. It opens when every baseline value is reproduced within its stated
+  tolerance, twice in a row. A new result enters the catalogue only with a source or a passing tester.
+- **Fields reach each other only through named quantities.** A fusion rate needs no unified-field input, so the nuclear engine stands alone and
+  is never fed untested theory. The same rule keeps the materials and circuit engines honest.
+
+## 3. The field engines: order, baseline, candidate tools
+
+Order is by what already exists and what later fields need. Tool names are candidates from the public scientific Python stack; licences, sizes
+and Windows support are to be checked in the research step **before** any download (section 7, step 3).
+
+| # | Engine | Starts from | First baseline (examples of known values to reproduce) | Candidate free tools and catalogues (to verify) |
+|---|---|---|---|---|
+| 1 | Physics core | the repo's own tools | E_2(rho), E_{3/2}(rho), plateau coefficient 7.2983, Koide ratio | mpmath, sympy, scipy (already in the blueprint) |
+| 2 | Nuclear | the learning ladder, NUBASE2020, OPEN-ADAS (on the PC) | binding energies, half-lives, D–T reactivity at a set temperature | existing reactor chain |
+| 3 | Energy transfer | new | steam-table points, a heat-exchanger worked example, Carnot limits | CoolProp (fluid properties), Cantera (combustion, kinetics) |
+| 4 | Circuits and wiring | ladder tracks | Ohm/Kirchhoff worked cases, RC and RLC responses, a transistor bias point | ngspice with a Python wrapper, KiCad for drawings |
+| 5 | Materials | new | lattice constants, densities, elastic constants of common metals; one phase-diagram point | pymatgen, ASE, the Materials Project database (free account; Danny creates the key himself) |
+| 6 | Quantum computing | new | Bell state, Grover on 2–3 qubits, a small error-correction code — all on a simulator | Qiskit or PennyLane (simulators only) |
+| 7 | Quantum chemistry (medicine) | new | hydrogen and water ground-state energies, a small molecule's geometry | PySCF, RDKit, PubChem (catalogue) |
+
+**Danny's three material ideas** (a grown-crystal processor from cheap materials; better layered or folded alloys and new polymers; a "material
+forge" using electromagnetic fields, sound and pressure) enter as **postulates in engine 5**, each with a kill-test written first. What I can say
+now, plainly: chip-grade crystals need purity and defect control that is the expensive part, not the raw material, so the first question for
+that postulate is what performance a much less pure crystal can still reach. Layered and folded metals are an old, real technique with measured
+gains, so that one has literature to catalogue first. The forge idea needs a specific material and a specific measurable claim before it can be
+tested. None of these is ruled out; none has a number yet.
+
+## 4. The staged swarm ("hive"), with programs between the stages
+
+Danny's aim: carry an idea from learning to ready-to-use engineering while keeping the model workload on the computer low. So every stage hands
+the next a **file with a fixed layout**, checked by plain code, and a model is loaded only where judgement is needed.
+
+| Stage | Does | Who does the work | Hands on |
+|---|---|---|---|
+| 1 Learn | read, catalogue, build the baseline | miners (code) + small model to frame | catalogue rows |
+| 2 Propose | one postulate with its kill-test, locked | model (lens) | lock record |
+| 3 Calculate | fitter and independent tester | code only | result with verdict |
+| 4 Challenge | argue it is wrong | model (referee) | NULL or FINDING |
+| 5 Design | turn a passing result into a design: schematic, part list, drawing | code tools driven by a coder model | design files |
+| 6 Simulate | run the design in the field's simulator against its requirement | code only | pass/fail with numbers |
+| 7 Document | design report with every number traced to its record | model drafts, code checks the numbers | report draft |
+| 8 Lab plan | bill of materials, safety notes, suppliers, cost | model drafts from catalogues | plan draft |
+
+Stages 3 and 6 use no model at all. One model is loaded at a time; jobs for the same model are grouped (already the hub's rule).
+
+## 5. The second version: engineering and documents ("CubeMind-E")
+
+Same centre, same ledger, different outer rings: **Design · Simulate · Document · Fund · Lab**. It takes over at stage 5 above.
+- **Fund** means drafts: grant and award applications written from the records, with every claim carrying its label. Danny reads, edits and
+  submits them himself; the machine never submits anything or creates accounts.
+- **Lab** means a plan on paper: equipment, materials, safety, cost, suppliers. Buying is Danny's step.
+- It ships only after the core version has passed its locked exam (blueprint step 8), so it never documents results the core has not checked.
+
+## 6. Fitting the machine, and the phone
+
+**Measure first.** The notes record 64 GB of system memory and an NVIDIA card, but not the card's memory, and they call the machine both "PC"
+and "laptop". The whole fit depends on that one number, so step 1 below is a read-only probe (card model and memory, cores, free disk, the
+models already pulled).
+
+**How the fit follows from the card's memory** (public guide, updated 11 Nov 2026; figures are that guide's, not measured here):
+| Card memory | Coder | Agent / tools | Note |
+|---|---|---|---|
+| 8 GB | qwen2.5-coder:7b (4.7 GB) | granite4.2:3b (2.2 GB) | small models lose most at 4-bit; prefer the largest that fits whole |
+| 12 GB | deepseek-coder-v2:16b (8.9 GB) | granite4.2:8b or qwen3.5:9b | |
+| 16 GB | qwen2.5-coder:14b (9.0 GB) | gpt-oss:20b (14 GB) | |
+| 24 GB | qwen3-coder:30b (19 GB) or qwen3.6:27b (17 GB) | devstral:24b (14 GB) | the blueprint's current trio fits only here |
+- A model that does not fit whole on the card runs several times slower; `ollama ps` must show 100% GPU.
+- The default context is only 4,096 tokens; raise it deliberately, and set the cache type to q8_0 to roughly halve its memory.
+- The blueprint's trio (qwen3:14b, qwen3-coder:30b, gpt-oss:20b) is right only for a 24 GB card. On a smaller card the 30b coder is the wrong
+  choice and the roles should drop one tier. This is the single most likely cause of slow runs so far — UNMEASURED until the probe.
+- With 64 GB of system memory, everything that is read again (ledger, web, catalogues, result cache) can live in memory; that part of the
+  blueprint stands.
+
+**Phone.** Use the guard already built: the page is reachable only over Danny's private tailnet, with a per-device token he can revoke, and it
+refuses to listen on a public address. Three screens: **Status** (what each node did, grades, questions), **Ask** (send a question or a new
+equation), **Approve** (the queue of things waiting for his yes: installs, code going live, downloads). Nothing else is exposed.
+
+**On acting without asking.** Danny wants CubeMind self-directing. The plan keeps that for everything inside its own folder: choosing work,
+researching, computing, cataloguing, proposing, writing drafts. It keeps Danny's yes for four things only, because they reach outside: installing
+software, running code found online, putting new code live, and anything that sends, buys or submits. The Approve screen makes those one tap.
+
+## 7. Build order from here (each step has a gate)
+
+| # | Step | Gate | Needs Danny |
+|---|---|---|---|
+| 1 | Hardware probe (read-only script: card, memory, cores, disk, pulled models) | a one-page fact sheet | his word to run it |
+| 2 | First real run of Node 1 on the models that fit the card whole | speed, single-model accuracy, agreement rate recorded | his word to start |
+| 3 | Research pass for engines 3–7: licences, sizes, Windows support, catalogue access; one page per engine | pages written; download list with sizes | none (no downloads) |
+| 4 | Engine template (catalogue table, baseline file, open/closed gate) built on engine 1, the physics core | core baseline passes twice | none |
+| 5 | Knowledge pack with status labels, FAILs included | a locked quiz beats the model-memory score (0.20 → target ≥ 0.75, the earlier look-up figure) | none |
+| 6 | Hub and regulator | 20 jobs from 4 nodes, none starved, CPU under its ceiling | none |
+| 7 | Engine 2 (nuclear) moved onto the template | baseline passes; engine opens | none |
+| 8 | Phone page behind the guard | reachable from the phone on the tailnet, refused from outside | Tailscale sign-in is his |
+| 9 | Engines 3–7, one at a time, each only after its download list is approved | each baseline passes | approve each download list |
+| 10 | Stages 5–8 and CubeMind-E | one small design carried end to end (suggested: an RC filter from requirement to report) | review of the first report |
+
+## 8. What is not settled
+- The card's memory (step 1 settles it).
+- Whether the neural web's seven scales help accuracy: no before/after measurement exists yet.
+- Whether small local models can do stage 5 (driving design tools) reliably: unknown; the RC-filter trial in step 10 is the test.
+- The name of the machine: Danny has not chosen one.
+
+## Sources
+- Model sizes by card memory: https://www.morphllm.com/best-ollama-models (updated 11 Nov 2026)
+- Earlier design: `bridge/CUBEMIND_BLUEPRINT.md`, `bridge/FIVE_RING_ENGINE_DESIGN.md`, project docs `FIELD_MACHINE_PLAN.md`, `CUBEMIND_BUILD_CLOUD.md`
+- Tool names in section 3 are from general knowledge of the public scientific Python stack and are to be verified in step 3.
