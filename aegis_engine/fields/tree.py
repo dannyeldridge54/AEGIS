@@ -11,7 +11,7 @@ register(Field('late_universe', 'universe', status='stub', notes='dark energy th
 # moduli sector (zoom level 2)
 register(Field('volume', 'moduli', status='built', notes='fields/volume.py: two-term hold + Minkowski uplift (D2603b)',
                goalposts=[Goalpost('held_during_inflation', lambda o: o.get('held', False), 'D2603/D2604/D2605')]))
-register(Field('volume_release', 'volume', status='built', notes='fields/release.py: Route-1 Kahler bond release (D2605/D2612)'))
+register(Field('volume_release', 'volume', status='built', notes='fields/release.py: Route-1 Kahler bond release; reproduces D2605 exactly (D2613); response curve D2614 (S4 heavy end 3%)'))
 register(Field('visible_cycle', 'moduli', status='stub', notes='copy + visible E6/E8 racetrack (D2417/D2418, D2602a) — not yet a moving part'))
 register(Field('fibre_tau', 'moduli', status='stub', notes='the rolling coupling; vacuum at rho (orbifold point)'))
 register(Field('hidden_U4', 'moduli', status='stub', notes='hidden condensate, N_f = 2 (D2535a)'))

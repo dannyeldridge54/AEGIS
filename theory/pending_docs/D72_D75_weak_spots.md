@@ -29033,3 +29033,19 @@ The real finding (Danny's mirror counted): the instantaneous volume-only residua
 ## D2605b (CORRECTION) — the D2605 residuals used r1 at m/H = 100: they lie within ~10-15% of the converged r_osc (2.87e-6 vs 3.39e-6; 8.03e-4 vs 7.35e-4; 0.196 vs 0.204); every D2605 pass/fail stands.
 ## D2612a — STOPPED and superseded: its curve used r1 at m/H = 50 (biased up to ~45% at 1% misalignment). The package redoes it as D2614 with r_osc at m/H = 200.
 Package defaults now: MH_STOP = 200, residual = r_osc. Field tree: volume, volume_release, reheating -> 'built' (validation pending D2614).
+
+## D2614 (CENTRE + ENGINE) — response curve on the package, end-to-end with decays (PREREG_D2614_PACKAGE_RESPONSE) — FAST-INVALID as locked (S4 heavy end 3.08% > 2%); everything else passes; 225 s total
+S2 (mass invariance, mu = 0.00333 vs 0.0566): 0.09%, 0.87%, 0.63% PASS. S4 (start N0 = -5 vs -1): 0.86% (mu 0.0566), 0.70% (0.3), 3.08% (0.94) — the heavy-end curve carries a ~3% start sensitivity.
+Fit (mu = 0.0566): r_osc = 0.598 delta^2.68.
+S3 END-TO-END (inflaton decay at T_rh 5e8 GeV, modulus decay (Z^2+1) m^3/(48 pi M_P^2), Z = 1), per mass:
+| m3/2 (GeV) | delta_max (alignment tolerance) | set by | Delta N_eff at 1% | dilution D at 1% |
+| 5e12 | 2.0% | Delta N_eff > 0.286 | 0.166 | 1.009 |
+| 2e13 | 5.2% | Delta N_eff | 0.138 | 1.001 |
+| 8.5e13 | 11.5% | Delta N_eff | 0.1345 | 1.000 |
+| 3.5e14 | 22% | Delta N_eff | 0.1341 | 1.000 |
+| 1.41e15 | 40% | Delta N_eff | 0.1340 | 1.000 |
+ The volume is held at every tolerance edge; the modulus never dominates (D ~ 1); what limits the alignment is the dark radiation from the volume axion. Baryon room (D <= 1e3) never binds.
+GC compass (delta 0.01, 0.1, 0.3): engine (V1) and the 7-integrator rotation (V3) agree to 0.07%, 0.86%, 0.63% — the engine is solid; the analytic small-oscillation estimate (V2) is the outlier
+ (SPLIT 2.3x, 0.51x, 0.62x; arrows V2 up at 1% and 10%, down at 30%). Rotation: cycle exhausted with 6 trailing nulls.
+## D2604c (CORRECTION, from the compass) — the analytic residual r = (sqrt(2/3) delta)^2/6 is wrong in shape: the engine gives r = 0.598 delta^2.68 (3.3x lower at 1%, 1.5x lower at 10%, 2.6x higher at 30%).
+ D2604's alignment tolerances (1.3% ... 140%) are replaced by the D2614 end-to-end table (2% ... 40%).
