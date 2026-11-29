@@ -26224,3 +26224,42 @@ or 0.866 to three figures), and then the size drifts with nothing holding it —
 **Standing.** With the eight-dimensional function taken as it stands, the size is held only inside a small region around the knots; from the plateau
 the roll never gets there. D2401's frame factor is the open question that decides whether this FAIL is physical or an artefact of using the
 function without its volume factor.
+
+## D2402 (29 Nov 2026) — "our potential plus 1/3" confirmed; with the frame factor the size HAS a resting point and a valley all the way up the plateau — CONDITIONAL (the barrier thins out on the plateau) [CENTRE, COMPUTED under PREREG_D2402 (pushed before the run); one run; hand expectation disclosed in the lock]
+**Part 1 — D2401's argument: PASS.** R = F(joint) - F(single-field) - 1/3:
+| point | t = -2 | -4 | -6 | -8 | -12 |
+| (0.3, 3) | 0.646 | 0.336 | 0.154 | 0.069 | 0.013 |
+| (0.3, 6) | 0.310 | 0.182 | 0.090 | 0.042 | 0.008 |
+| rho | 0.424 | 0.242 | 0.107 | 0.047 | 0.009 |
+| i | 0.406 | 0.236 | 0.105 | 0.046 | 0.009 |
+In the large-size corner the joint function IS our single-field potential plus the constant 1/3, to 1% at t = -12, off the knots as well as on them.
+**Part 2 — with the frame factor nu^(1/2) (chosen as the unique power that removes the 1/3; NOT derived; it keeps only the part of the lattice's
+symmetry that preserves this corner).**
+| line | resting size t0 | energy there | barrier toward large size | wall toward small size (t = +4) |
+| rho, c = 0 | -0.743 | exactly 0 | 0.086 of the inflation height (at t = -2.1) | 3.17 |
+| i, c = 0 | -0.745 | exactly 0 | 0.080 | 3.16 |
+| rho, c = 5 | -1.925 | 0 | 0.011 | 3.00 |
+| i, c = 5 | -1.925 | 0 | 0.011 | 3.00 |
+So the energy now vanishes at the knots at a FINITE size, with a wall on one side and a real barrier on the other. The resting size is set by the
+scheme constant c: that constant is what fixes the size. (My hand figure 0.0015 for the barrier was its value at t = -8, not its maximum; the
+maximum is 50 times larger.) In string units the resting torus is order one: t0 = -0.74 at rho gives volume about 1.6 [arithmetic from
+nu = 1/(coupling x volume^2)] — again not v4's 20 or 40.
+**Part 3 — the valley during the roll (x = 0.3, c = 0).**
+| y | valley position t0(y) | energy in the valley | barrier toward large size |
+| 2 | -0.79 | = single-field value 0.2101 | 0.032 |
+| 5 | -1.04 | 0.7542 | 0.0023 |
+| 10 | -1.35 | 0.9302 | 2.7e-4 |
+| 30 | -1.98 | 0.9919 | 8.5e-6 |
+| 60 | -2.44 | 0.9980 | 8.8e-7 |
+A valley exists at every y, and along it the potential is EXACTLY our single-field one (identity), so n_s and r are recovered if the field stays in
+it. But the barrier on the large-size side falls from 8% at the knot to a millionth at y = 60.
+**Verdict by the lock: CONDITIONAL** (zeros and valley exist; barriers below 1% on the plateau).
+**Reading.**
+- This is the first container in the record that has all of: a literature home for the function, zero energy at the knots, a finite resting size,
+  a continuous valley from the plateau to the knot (no hand-over jump), and our single-field potential along it.
+- What it costs: one chosen power (1/2) and one free constant (c). What is not shown: that a millionth-high barrier holds anything. [estimates,
+  mine: the barrier at y = 60 is still about 5e5 times the fourth power of the expansion rate, so quantum kicks alone do not cross it; the valley
+  moves by 1.7 in t over the whole roll, which adds roughly 5% to the kinetic energy and so of order 5% to r. Neither is computed.]
+- The first-use and end-state stabilisers are now ONE object with a continuously moving minimum — the requirement written in D2362.
+**Owed:** (1) the roll WITH inertia on F' from y = 60 in the valley and displaced from it (does it stay; n_s, r) — one locked run; (2) the size's
+mass along the valley against the expansion rate; (3) where the power 1/2 comes from (reduction from eight to four dimensions).
