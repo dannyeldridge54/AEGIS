@@ -23,7 +23,7 @@
 | A5 | Instanton tower converges (ratio per step) | < 0.1 | HAVE (0.002-0.007) |
 | A6 | Potential zero at rho and i; plateau coefficient 16ζ(2)/(3ζ(3)) = 7.2983 | exact | HAVE (G4) |
 | A7 | Curvature at the vacua: isotropic at rho; ratio 19.5 at i | *file* D2271 | HAVE (G5) |
-| A8 | One convention for masses (three in the notes: ×1, ×2, ×4.5) | one sheet | UNTESTED (bookkeeping) |
+| A8 | One convention for masses (three in the notes: ×1, ×2, ×4.5) | one sheet | DONE (D2391): lattice ruler ×1 (0.125 at ρ), physical canonical ×2 (0.25 = D1641's exact 1/4), bare slope-squared ×4.5; use the physical one |
 | A9 | Number-field fact: integer maps cannot send i to rho | theorem | HAVE (K3) |
 | A10 | Theta-lattice / Epstein energies, ring removal N = 2, 3, 4 | *file* D2287-88 | HAVE |
 | A11 | u-circle lobes (3 at rho, 2 at i) | *file* D2263 | HAVE |
@@ -497,3 +497,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2388: C16 conditional, C21 FAIL during inflation / OK end state, D8 consistent, E10, G15, H8 limit-OK. Untested 7 (A8, C3, C4, C12, D5, unmapped package audit rows).
 - D2389: the handed package's audit rows mapped against today's results (Q2, Q5, Q7, Q8, Q13, Q14, Q17, Q19, Q34, Q35, Q36). Untested in our own table: 5 (A8, C3, C4, C12, D5); Q37 (TorsionΛ) still not in any table.
 - D2390: C12 uplift = a requirement with a number, (1.05e12 GeV)⁴. Untested 4 (A8, C3, C4, D5).
+- D2391: A8 mass-convention sheet done. Untested 3 (C3, C4, D5) — all need the actual brane configuration, the same missing object as the geometry.

@@ -25939,3 +25939,16 @@ alpha_s chain shift; they keep their present values only if the visible cycle is
 Not derived; no longer blank. Untested rows in our own table: 4 (A8 bookkeeping; C3, C4 consistency conditions for v4; D5 completeness).
 **Step back.** The uplift is one more "absolute level" the pattern does not fix — but unlike the two heights it is tied to a number we already carry
 (the gravitino mass), so it adds a condition, not a dial.
+
+## D2391 (28 Nov 2026, evening) — pp: row A8, ONE convention for the masses at the knots (the bookkeeping sheet owed) [CENTRE, register; reconciles D2304's stored numbers with D1641's exact result; the reading of the third convention is an inference, flagged; no run]
+Three sets of numbers for "the curvature at a knot" circulate in the notes, differing by x1, x2, x4.5. They are the same quantity in three normalisations:
+| convention | what is differentiated, with which ruler | at rho | at i (soft / stiff) | where it appears |
+| (1) lattice ruler | V/V_top, distances measured with the lattice's own metric (dx^2 + dy^2)/y^2 | 0.1250 / 0.1250 | 0.0429 / 0.8357 | d2304_ground_up.json (G4); D2356's table |
+| (2) PHYSICAL (canonical field) | V/V_top, distances in the canonically normalised field (the kinetic term from K = -ln: half the lattice metric) = (1) x 2 | 0.2500 / 0.2500 | 0.0857 / 1.6714 | D1641 ("exactly 1/4", checked to 25 digits); D1637's reheating; D2357 |
+| (3) bare slope-squared | u = y^2 |grad ln E|^2 without the 4/9 in front, canonical field = (2) x 9/4 = (1) x 4.5 | 0.5625 / 0.5625 | 0.193 / 3.76 | older notes that quote the gradient form unnormalised [inference from the factor; not traced note by note] |
+**The sheet (use this one):** physical mass-squared at a knot = convention (2) x V_top (in Planck units): m^2 = V_top/4 at rho in both directions
+(m = 0.866 H, D1641); at i, 0.0857 V and 1.671 V (ratio 19.49 in every convention). Check: (1) x 2 at rho = 0.2500 reproduces D1641's exact 1/4.
+**Consistency of today's notes:** D2356 quoted convention (1) and D2357 convention (2), each labelled; the ratio 19.49 and every conclusion are
+convention-independent. No number in the equation document changes.
+**Row A8:** UNTESTED (bookkeeping) -> DONE. Untested rows in our own table: 3 (C3, C4 — consistency conditions for v4; D5 — completeness / no global
+symmetries). All three need the actual brane configuration of v4 or of the host, which is the same missing object as the geometry of D2349.
