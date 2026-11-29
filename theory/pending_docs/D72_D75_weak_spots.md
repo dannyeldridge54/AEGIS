@@ -26282,3 +26282,24 @@ finite torus adds to it. The frame factor of D2402 is not an arbitrary power; it
 - The scheme constant c: in E' it enters as c / V_E, a pure finite-size term that vanishes at infinite size. So c does not touch our inflation
   potential at all; it only moves the resting size. [by hand]
 **Resting size in these units.** t0 = -0.743 means V_E = e^(0.37) = 1.45 at both knots (c = 0); with c = 5, V_E = 2.6.
+
+## D2405 (29 Nov 2026) — loop tick: the size's mass along the valley of the per-volume potential: HEAVY at the knots, VERY LIGHT on the plateau [CENTRE, COMPUTED under PREREG_D2405 (pushed before the run); one run; hand expectation disclosed]
+| where | valley position | mass^2 / (expansion rate)^2 | word |
+| rho knot, c = 0 | -0.743 | 11.6 (against the inflation rate) | HEAVY |
+| i knot, c = 0 | -0.745 | 10.7 | HEAVY |
+| rho, i knots, c = 5 | -1.925 | 0.95, 0.90 | just LIGHT |
+| y = 2 | -0.79 | 19.6 | HEAVY |
+| y = 5 | -1.04 | 0.44 | LIGHT |
+| y = 10 | -1.35 | 0.046 | LIGHT |
+| y = 30 | -1.98 | 0.0014 | VERY LIGHT |
+| y = 60 | -2.44 | 0.00014 | VERY LIGHT |
+(Hand figure for the knots was 1.7: seven times too low; the plateau figure 2e-5 was seven times too low as well. Same direction as the barrier
+underestimate of D2402.)
+**Reading.** The per-volume function holds the size firmly only once the coupling is within y of about 2-3 of its knot. Over the observable part of
+inflation (y from about 54 down to about 5) the size is a second LIGHT field: it does not run away on its own (friction freezes it), but
+(i) it does not follow the valley, and (ii) it picks up its own fluctuations, which the single-path formulas for n_s and r do not include.
+The mass falls roughly as y^-3 along the plateau [read off the table: 0.44 -> 0.00014 from y = 5 to 60].
+**For the end state:** with c = 0 the size at the knots is ten times heavier than the inflation rate — a real stabiliser there; with c = 5 it is
+marginal. So c is bounded above if the end state is to be held: c of order a few at most [two points only].
+**Standing of the per-volume container.** End state: held (heavy). Last stretch (y < 3): held. Plateau: not held, but frozen. Whether "frozen, then
+caught" works is exactly what D2403 (running) tests.
