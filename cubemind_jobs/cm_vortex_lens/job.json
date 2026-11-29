@@ -1,0 +1,1 @@
+{"name": "cm_vortex_lens", "script": "run.py", "lock": "PREREG.md", "lock_sha256": "02a5da32df2bb9b3f5b7f30b9343e33d1a1a4d3048c21b18044ec93bf88c835d", "timeout_min": 120, "priority": "after the Mersenne range job; finds 20 Mersenne primes first (Danny 11:11)", "pass": [{"key":"c1_ok","op":"==","value":1},{"key":"c2_ok","op":"==","value":1},{"key":"c3_ok","op":"==","value":1}]}
