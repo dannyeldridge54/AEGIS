@@ -1,0 +1,2 @@
+# DEVIATIONS — PREREG D2399 (written 29 Nov 2026, before any rerun)
+D1. Run 1 was killed by my own 570-second shell time limit before it finished. No script change. Rerun = the SAME script, unchanged, started in the background with no time limit below 30 minutes. Any cases that run 1 had already written to the result file are overwritten by the identical computation; if run 1's partial file is looked at, that is disclosed in the note.
