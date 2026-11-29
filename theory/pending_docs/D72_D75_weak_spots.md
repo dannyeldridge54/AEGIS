@@ -26865,3 +26865,18 @@ n_s, r against the single-field values.
 Source: arXiv:1404.2275.
 
 - Hints loop tick 8 (29 Nov 06:13Z): NULL — search for S-dependent condensates in Z6-II / toroidal orientifolds returned only papers already cited in the notes (hep-th/0506090, hep-th/9405031, 1009.3931). NULL ticks in a row: 1.
+
+## D2435 (29 Nov 2026, hints loop tick 9) — term 18 (the thread's carrier): a published modular quintessence that starts on the hilltop at the self-dual point [CENTRE, LITERATURE + LENS; 1 search + 1 fetch; notes checked first (Leedom-Righi-Westphal already cited, D538/D553)]
+**Source.** arXiv:2506.02731 (JHEP 09 (2025) 128): dark energy V ~ -1/log[|eta(S)|^4 (S + S-bar)] x 1/R^4 with Lambda ~ lambda/R^4, lambda ~ 1e-3,
+R micron-scale (dark-dimension picture); the dilaton s = Re S rolls, the axion sits at its minimum (a = 0); the field STARTS near the self-dual point S = 1
+"at the top of the hill". Compared with DESI DR2 through an axion-like stand-in (w_0 = -0.79 in their w(z) approximation): within 1 sigma for
+DESI + CMB + Union3, just outside for PantheonPlus and DES-Y5. They give no fitted w_a for the modular potential itself.
+**Lens (reading, not computed).** In tau = i S conventions the self-dual point S = 1 is OUR knot i. So the literature's modular quintessence is "field 2 starts
+on the i-hilltop and rolls away" — the mirror of our thread (which runs the same function in reverse and ends near i, D2357), and it gives the start a
+reason: an unstable top is where a field sits until it doesn't. That bears on gap 3 (the thread's 1-in-100 start, D2358 NULL/tuned; Danny's "you are here",
+D2364) — a hilltop start is natural rather than tuned, IF our thread is on the hilltop side. It does NOT supply our carrier: their rolling field is the
+dilaton, which in our model is the inflaton (used up at rho); our requirement (D2377, D2392) stays "its own torus on the dark side". What it adds is a
+second published modular potential for a rolling dark-energy field (eta-type, order 1), next to our E_{3/2} thread.
+**Owed (cheap, locked):** is our thread's start on the i-hilltop side (top of the function near i) or in a valley? A one-line check of the second derivative
+of our potential at the thread's stored start (D2358's numbers) decides whether the 1-in-100 start is "hilltop-natural".
+Source: arXiv:2506.02731.
