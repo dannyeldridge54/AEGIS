@@ -579,7 +579,16 @@ One set = one lock, one run, one D-note. The plan stops on its own only for: a d
 |---|---|---|
 | 1 | chi = +4..+14 (tilt + string scale, D2537) | DONE (D2549): grower built, 363 CYs, 7 survivors (chi 6, 12, 14) |
 | 2 | a del Pezzo divisor the visible stacks do not meet (hold, D2536) | DONE as a proxy (D2552): all 14 have compact exceptional surfaces at isolated points; 4 have a P^2 point; standout chi = 6 P(8,5,11,12,9)[45] (no singular curves) |
-| 2b | h11, h21, divisor list, rigidity/diagonality of the P^2 | next: toric data for the two chi = 6 shapes |
+| 2b | h11, h21, divisor list, rigidity/diagonality of the P^2 | h11/h21 DONE for 74 shapes (D2554); standout chi = 6 has (19, 16): ~15 extra moduli to pin; divisor rigidity next |
 | 3 | room for the published MSSM stacks (D7 charges, c2, intersections) | queued |
 | 4 | volume ~1e4 held, modulus mass outside D2547's tension | queued (engine) |
 | 5 | F-theory lift with a constant-coupling fibre at rho | queued |
+
+## GEOMETRY SEQUENCING x PRIMES x MERSENNE (29 Nov 2026, 08:53 — Danny)
+| # | Item | Status |
+|---|---|---|
+| G1 | Hodge counter (points from the actual restriction) | DONE (D2554), validated; 74 shapes |
+| G2 | Per-shape numbers: d, chi, point orders, (h11, h21); window ranked by h11 | DONE (D2554) |
+| U1 | UFE integers fixed before looking: 2 (i), 3 (rho), 3 families, 9 flux, 4 hidden | fixed in lock |
+| P1 | S1 d prime / S2 d Mersenne / S3 Mersenne-prime point order / S4 Z3 / S5 Z2 / S6 chi/2 Mersenne | ALL NULL (D2554) |
+| P2 | A new family (CICY or toric) or new statistics | only with a new lock written BEFORE looking |

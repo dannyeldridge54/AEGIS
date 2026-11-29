@@ -28414,3 +28414,21 @@ Checklist now: 1 DONE (D2550), 2-3 DONE (this note), 4 next (h11, h21, divisor l
 Validations PASSED first: P(1,1,1,6,9)[18] -> (2, 272, chi -540); P(1,1,1,1,4)[8] -> (1, 149, -296). The target failed the lock's integer check, so no Hodge numbers are claimed. The
 fix (count the points of each stratum from the actual restricted polynomial, here the vertex x5 = 0 plus one root of x4^3 + x5^4) changes the method, so it needs a new lock — not done
 here. Item 4 stays OPEN.
+
+## D2554 (29 Nov 2026) — UFE x geometry in tandem, with primes and Mersenne numbers: all six alignment statistics NULL; the Hodge counter is fixed (74 shapes) and the chi = 6 standout has (h11, h21) = (19, 16) [CENTRE, COMPUTED; PREREG_D2554_TANDEM; tools/geometry/tandem_d2554.py]
+Danny 08:53: run the UFE and geometry sequencing side by side for aligning symmetries and numbers; checklist for geometry sequencing + primes + the Mersenne sequence.
+**G1 (Hodge counter fixed).** Points per stratum from the actual restricted polynomial; validations PASSED ((2, 272), (1, 149)). Applies to 74 of the 773 shapes (isolated singularities only).
+The standout P(8,5,11,12,9)[45]: (h11, h21) = (19, 16), consistent with chi = 2(19 - 16) = 6. So it has 19 size moduli: the UFE's ~4 working nodes plus ~15 that must be pinned.
+**Tandem test (window of 14 shapes vs all 773; one-sided hypergeometric; ALIGN needs p < 0.0017):**
+| statistic | library rate | window | p | verdict |
+| S1 degree d prime | 4.7% | 0/14 | 1.0 | NULL |
+| S2 d a Mersenne number | 2.6% | 0/14 | 1.0 | NULL |
+| S3 a singular point of Mersenne-prime order (3, 7, 31, 127) | 66% | 12/14 | 0.091 | NULL |
+| S4 a Z3 point (UFE rho alignment) | 51% | 9/14 | 0.24 | NULL |
+| S5 a Z2 point (UFE i alignment) | 52% | 7/14 | 0.66 | NULL |
+| S6 chi/2 a Mersenne number | — | 1 of 1 with h11 (chi/2 = 3) | — | reported only (and trivially small) |
+**Reading.** In this family the shapes the UFE selects (chi = +4..+14) carry no excess of primes, Mersenne numbers or the UFE's own symmetry orders over the whole library. The largest
+effect (S3) comes from Z3 and Z7 points being common everywhere. Consistent with the record's earlier Mersenne tests (D1999, D2004: NULL). This does not rule out a pattern in another
+family or another statistic, but any new statistic must be locked before looking.
+**Lowest-h11 shapes** found (fewest moduli): h11 = 1-2, all with large NEGATIVE chi (-200 to -296) — few size moduli means many shape moduli; the UFE's positive small chi needs h11 just above
+h21, which in this family comes at h11 ~ 19.
