@@ -81,7 +81,7 @@
 | D1 | Distance conjecture (field range ~ 4 units in ln y) | flag reported |
 | D2 | de Sitter slope / refined dS | flag (violated ×42 in gradient form, like every plateau) |
 | D3 | Trans-Planckian censorship (bound on r) | flag (P-TCC: we assume TCC is not a law) |
-| D4 | Weak gravity (axions f ≲ M_P; U(1)s) | UNTESTED per axion |
+| D4 | Weak gravity (axions f ≲ M_P; U(1)s) | FLAG: photon-axion f = 0.022 M_P is 5.4× above M_P/S (computed 21 Nov, line 17630; D2386) |
 | D5 | No global symmetries; completeness of spectrum; cobordism | UNTESTED |
 | D6 | Species bound Λ_sp ≥ √V/M_P | HAVE (×7.7e4) |
 | D7 | EFT positivity / dispersive bounds on higher-derivative terms | NONE (NEW from layered-scalar audit) |
@@ -255,7 +255,7 @@
 | M4 | Lunar laser ranging, Nordtvedt effect, Ġ/G | bounds | SM expected |
 | M5 | Short-range inverse-square law (~50 μm) | bounds | LIMIT-OK (heavy moduli) |
 | M6 | α drift | |ζ| ≲ 1.7e-6 *file* | LIMIT-OK (3.8e-10) |
-| M7 | Variation of m_p/m_e, Oklo, quasar spectra | bounds | UNTESTED separately |
+| M7 | Variation of m_p/m_e, Oklo, quasar spectra | bounds | LIMIT-OK conditional on a sequestered thread (ζ = 3.8e-10 vs 3.6e-6; drift ~2e-11 over the Oklo look-back; D2386) |
 | M8 | Gravitational-wave speed | |c_g/c - 1| < 1e-15 *file* | SM |
 | M9 | GW polarisations, ringdown, inspiral tests | GR | SM |
 | M10 | Binary pulsars (orbital decay, dipole radiation) | GR | LIMIT-OK by structure — no light scalar coupled to ordinary matter; conditional on a dark-only thread carrier (D2383) |
@@ -492,3 +492,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2383: E11 and M10 closed by structure; N1 half-closed (dark-photon part). Untested 19.
 - D2384: F12 is CONDITIONAL, not automatically safe — kaon mixing needs first-two-generation squark mixing ≲ 0.15–0.25 at our scalar mass. Untested 18.
 - D2385: D9 — today met trivially; during inflation a conjecture-level FLAG. Untested 17.
+- D2386: N1 closed (axion-photon coupling 7 orders below the stellar bound); M7 LIMIT-OK conditional; D4 FLAG. Untested 14.

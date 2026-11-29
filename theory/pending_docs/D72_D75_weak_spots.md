@@ -25864,3 +25864,12 @@ string is light and the branes that carry our forces are still of the infinity t
 final form only at the knots. Whether the infinity-type parents carry an unbroken U(1) with light charges during the roll is a definite question for
 the geometry of D2349; not answered.
 **Row D9:** UNTESTED -> today LIMIT-OK; inflation FLAG (conjecture). Untested 18 -> 17.
+
+## D2386 (28 Nov 2026, evening) — pp: three more untested rows settled from numbers already in the record [CENTRE; record lines 17362, 17412, 17630, 17633, 24280-24281; arithmetic in code; two bounds from memory, flagged; no run]
+| row | numbers we hold | status |
+| N1 (axion part) stellar cooling | photon-axion coupling c_gamma/f = 6.5-12.1 per Planck mass (D1760, D403 form) = 2.7e-18 to 5.0e-18 per GeV (3e-21 to 6e-21 with the alpha/2pi convention). Helioscope / horizontal-branch bound ~6.6e-11 per GeV [from memory]. | LIMIT-OK by seven orders or more — N1 now fully closed |
+| M7 Oklo, mass-ratio and fine-structure drift | Same quantity as row M6 (D400, locked): the thread's coupling zeta = 3.8e-10 against the filter 3.6e-6; over the Oklo look-back the field moves ~0.05 [estimate], giving a drift ~2e-11 against ~1e-8 [bound from memory]. Passes only because the thread is ASSUMED sequestered (as M6 says) — and after D2377 the thread has no carrier at all, so the row is moot until one exists. | LIMIT-OK, conditional (same condition as M6, M10) |
+| D4 weak-gravity-type bound on axions | Line 17630 (our own computation): the photon-axion's f = 0.022 M_P is 5.4 times ABOVE the bound's value M_P/S for its instanton action. | FLAG (conjecture-level; already computed on 21 Nov, the row was simply not updated) |
+**Count.** Untested 17 -> 14. Remaining untested, all needing real work: A8 (mass convention bookkeeping), C3/C4 (consistency conditions for v4),
+C6 (hypercharge level), C12 (uplift), C16, C21, D5, D8, E10, G15, H8, and the package's own audit items Q-rows.
+**Running tally of conjecture-level flags:** TCC (on r), distance, de Sitter slope, festina lente during inflation (D2385), axion weak gravity (this note).
