@@ -27595,3 +27595,17 @@ inflation at 1e16. [Angle formula, tau_3 <-> varrho map and alpha_2 are readings
 **Status.** New constraint on v4 (vacuum candidate D2483): the visible SU(2) cycle must be nearly aligned with the roll and M_s <~ 1e16 GeV, or the D-term spoils n_s.
 Testable by adding V_D to the two-field run (lock first).
 Sources: arXiv:hep-th/0201205.
+
+## D2488 (29 Nov 2026, pp) — the record's own unification numbers replace my memory values: with v4's data-fixed scale (6.8e15 GeV) the D-term drops to 0.6-15% of the plateau slope [CENTRE, RECORD + arithmetic in code; no search]
+Record: D1767 (data-fixed unification point M12 = 6.6-7.0e15 GeV, 1/alpha = 28.9); line ~17269 (MSSM alpha_GUT = 1/24.3 at 2e16 GeV); D1377/D1378 (1/alpha_GUT 25 physical, ~50 tree).
+D2486 used 1/alpha_2 = 25 and M_s = 1e16 from memory; D2467 used 1/alpha_3 = 20-25.
+Rescaled (V_D ~ (1/alpha) M_s^4, taking M_s = the unification scale [assumption]):
+| SU(2) cycle | MSSM point (24.3, 2e16) | v4 data-fixed (28.9, 6.8e15) |
+| (4,-2,6,-3) | 0.36 | 0.0058 |
+| (7,1,0,0) | 4.6 | 0.073 |
+| (9,15,-6,-10) | 9.2 | 0.15 |
+(slope of the D-term over the plateau slope at N* = 50, opposite sign). D2467's needed hidden/visible slope ratio with the record's 1/alpha_3: 0.030-0.045 (was 0.035-0.055) — slightly
+stricter; D2468's OUT OF REACH unchanged.
+**Reading.** If v4's string scale is its own data-fixed unification scale, the D-term during inflation is small for the aligned cycle (0.6%) and modest even for the others (7-15%);
+at the MSSM scale it would dominate. So v4's low unification scale (D1767) is what keeps the visible SU(2) D-term from spoiling inflation — a cross-sector consistency, not a fit.
+D2487 (running, M_s = 1e16) is the conservative case: it overstates the D-term by (1e16/6.8e15)^4 x 25/28.9 = 4.0x relative to this.
