@@ -28783,3 +28783,15 @@ C: non-thermal leptogenesis in the decay (modulus -> N N, Davidson-Ibarra eps, B
  The shortfall falls ~x6 per half-decade; straight extrapolation (NOT computed) would cross 1 near m3/2 ~ 10^13.5 GeV.
 Reading: the inflation layer fixes phi0 ~ M_P; then the field needs either (i) m3/2 just above 1e13 GeV with Z ~ 3 so the decay itself makes the baryons, or (ii) another baryogenesis in/after the decay
  (Affleck-Dine, or the decay into heavier states), or (iii) a mechanism that keeps the volume heavy during inflation (needs m_vol > H_inf, i.e. m3/2 ~ 1.5e15 GeV at this Vol). Next goalposts: extend the m3/2 range to 1e15 and re-run the 13-layer cascade with phi0 fixed by A and the leptogenesis layer added.
+
+## D2595 (CENTRE) — full ladder, 17 layers + Sets 2-4 under one lock (PREREG_D2595_FULL_LADDER) — VERDICT CLOSED
+Set 1 cascade (57 x 31 x 33 grid over log m3/2 9-16, Z 0-3, log M1 8-16; phi0 from inflation, H_inf = 4.96e12 GeV). Cutting layers only: L4 EFT (96.5%), L5 flux W0 in [0.1, 100] (42.1%; m3/2 median -> 10^14.2),
+ L7 baryogenesis (5.7%; m3/2 -> 10^15.1, M1 -> 1e11), R9 Y_p (4.16%; Z -> 2.0). All others ratio 1. Final 4.16%. Reverse order -> same set; four-engine forward = backward; half-resolution check passes (C16 PASS).
+Set 2 confirmed edges (helix, flips at +-1e-4): log m3/2 13.78-15.67; Z >= 0.867 (to range end 3); log M1 10.00-12.22.
+ Median predictions: m3/2 = 1e15 GeV, W0 = 21.3, Z = 2.0, M1 = 1e11 GeV, m_vol = 3.3e12 GeV, T_R = 5.5e8 GeV, D = 3.9e5, phi0 = M_P (inflation), Delta N_eff = 0.156, Y_B(max eps, Br_N = 1) = 8.7e-10
+ (10x the need -> needs Br_N x eps/eps_max >= 0.10), n_s 0.97274, r 4e-4, M_s 6.75e15. Baryons made by the decay (non-thermal leptogenesis); thermal route not needed.
+ H-D2592 funnel test: CV of cutting-layer ratios 0.55 vs random-order 5th percentile 0.49 -> NO-FUNNEL (the stack order is not a constant-ratio funnel; recorded against the hypothesis).
+Set 3 robustness: c_K x0.5 2.8%, x2 4.6%, phi0 0.1 M_P 4.2%, r 3e-4 and 5e-4 4.2% — region survives every variation; median stays at m3/2 10^14.75-10^15.1, Z 2, M1 1e11.
+Set 4 at the median: L0-R15 all PASS. FLAG: sequestered gaugino scale M_1/2 ~ m3/2/sqrt(Vol) = 9.5e12 GeV vs the v6 wino 0.687 TeV — the v6 wino cannot be this SUSY breaking's gaugino.
+Remaining derivations (next sets): (S5) the wino: either it is not at 0.687 TeV (high-scale SUSY; drop the wino share of DM) or a separate light-gaugino mechanism is needed;
+ (S6) Higgs mass 125 GeV with SUSY at ~1e15 GeV (high-scale SUSY needs tan beta near 1 — check against the bidoublet Y_u = Y_d); (S7) gravitino abundance from inflaton/thermal production at T_R 5.5e8.

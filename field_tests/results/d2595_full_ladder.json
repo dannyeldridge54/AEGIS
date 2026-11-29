@@ -1,0 +1,396 @@
+{
+ "SET1": {
+  "H_inf": 4957622834093.03,
+  "forward": [
+   {
+    "layer": "L0 inflation H<M_s",
+    "fraction": 1.0,
+    "n": 58311,
+    "ratio": 1.0,
+    "median": {
+     "log_m32": 12.5,
+     "Z": 1.5,
+     "log_M1": 12.0
+    },
+    "iqr": {
+     "log_m32": 3.5,
+     "Z": 1.6,
+     "log_M1": 4.0
+    }
+   },
+   {
+    "layer": "L1 tilt",
+    "fraction": 1.0,
+    "n": 58311,
+    "ratio": 1.0,
+    "median": {
+     "log_m32": 12.5,
+     "Z": 1.5,
+     "log_M1": 12.0
+    },
+    "iqr": {
+     "log_m32": 3.5,
+     "Z": 1.6,
+     "log_M1": 4.0
+    }
+   },
+   {
+    "layer": "L2 alpha_s",
+    "fraction": 1.0,
+    "n": 58311,
+    "ratio": 1.0,
+    "median": {
+     "log_m32": 12.5,
+     "Z": 1.5,
+     "log_M1": 12.0
+    },
+    "iqr": {
+     "log_m32": 3.5,
+     "Z": 1.6,
+     "log_M1": 4.0
+    }
+   },
+   {
+    "layer": "L3 hold",
+    "fraction": 1.0,
+    "n": 58311,
+    "ratio": 1.0,
+    "median": {
+     "log_m32": 12.5,
+     "Z": 1.5,
+     "log_M1": 12.0
+    },
+    "iqr": {
+     "log_m32": 3.5,
+     "Z": 1.6,
+     "log_M1": 4.0
+    }
+   },
+   {
+    "layer": "L4 EFT m<M_s",
+    "fraction": 0.9649122807017544,
+    "n": 56265,
+    "ratio": 0.9649122807017544,
+    "median": {
+     "log_m32": 12.375,
+     "Z": 1.5,
+     "log_M1": 12.0
+    },
+    "iqr": {
+     "log_m32": 3.5,
+     "Z": 1.6,
+     "log_M1": 4.0
+    }
+   },
+   {
+    "layer": "L5 flux W0",
+    "fraction": 0.42105263157894735,
+    "n": 24552,
+    "ratio": 0.43636363636363634,
+    "median": {
+     "log_m32": 14.1875,
+     "Z": 1.5,
+     "log_M1": 12.0
+    },
+    "iqr": {
+     "log_m32": 1.4375,
+     "Z": 1.6,
+     "log_M1": 4.0
+    }
+   },
+   {
+    "layer": "L6 T_R>5MeV",
+    "fraction": 0.42105263157894735,
+    "n": 24552,
+    "ratio": 1.0,
+    "median": {
+     "log_m32": 14.1875,
+     "Z": 1.5,
+     "log_M1": 12.0
+    },
+    "iqr": {
+     "log_m32": 1.4375,
+     "Z": 1.6,
+     "log_M1": 4.0
+    }
+   },
+   {
+    "layer": "L7 baryogenesis",
+    "fraction": 0.057004681792457684,
+    "n": 3324,
+    "ratio": 0.135386119257087,
+    "median": {
+     "log_m32": 15.125,
+     "Z": 1.6,
+     "log_M1": 11.0
+    },
+    "iqr": {
+     "log_m32": 0.75,
+     "Z": 1.5000000000000002,
+     "log_M1": 1.0
+    }
+   },
+   {
+    "layer": "L8 D/H",
+    "fraction": 0.057004681792457684,
+    "n": 3324,
+    "ratio": 1.0,
+    "median": {
+     "log_m32": 15.125,
+     "Z": 1.6,
+     "log_M1": 11.0
+    },
+    "iqr": {
+     "log_m32": 0.75,
+     "Z": 1.5000000000000002,
+     "log_M1": 1.0
+    }
+   },
+   {
+    "layer": "R9 Y_p",
+    "fraction": 0.04157020116273087,
+    "n": 2424,
+    "ratio": 0.7292418772563177,
+    "median": {
+     "log_m32": 15.0,
+     "Z": 2.0,
+     "log_M1": 11.0
+    },
+    "iqr": {
+     "log_m32": 0.75,
+     "Z": 1.0999999999999999,
+     "log_M1": 1.0
+    }
+   },
+   {
+    "layer": "R10 N_eff",
+    "fraction": 0.04157020116273087,
+    "n": 2424,
+    "ratio": 1.0,
+    "median": {
+     "log_m32": 15.0,
+     "Z": 2.0,
+     "log_M1": 11.0
+    },
+    "iqr": {
+     "log_m32": 0.75,
+     "Z": 1.0999999999999999,
+     "log_M1": 1.0
+    }
+   },
+   {
+    "layer": "R11 gravitino<freeze-out",
+    "fraction": 0.04157020116273087,
+    "n": 2424,
+    "ratio": 1.0,
+    "median": {
+     "log_m32": 15.0,
+     "Z": 2.0,
+     "log_M1": 11.0
+    },
+    "iqr": {
+     "log_m32": 0.75,
+     "Z": 1.0999999999999999,
+     "log_M1": 1.0
+    }
+   },
+   {
+    "layer": "R12 Omega_wino",
+    "fraction": 0.04157020116273087,
+    "n": 2424,
+    "ratio": 1.0,
+    "median": {
+     "log_m32": 15.0,
+     "Z": 2.0,
+     "log_M1": 11.0
+    },
+    "iqr": {
+     "log_m32": 0.75,
+     "Z": 1.0999999999999999,
+     "log_M1": 1.0
+    }
+   },
+   {
+    "layer": "R13 dark-photon CMB",
+    "fraction": 0.04157020116273087,
+    "n": 2424,
+    "ratio": 1.0,
+    "median": {
+     "log_m32": 15.0,
+     "Z": 2.0,
+     "log_M1": 11.0
+    },
+    "iqr": {
+     "log_m32": 0.75,
+     "Z": 1.0999999999999999,
+     "log_M1": 1.0
+    }
+   },
+   {
+    "layer": "R14 particle items",
+    "fraction": 0.04157020116273087,
+    "n": 2424,
+    "ratio": 1.0,
+    "median": {
+     "log_m32": 15.0,
+     "Z": 2.0,
+     "log_M1": 11.0
+    },
+    "iqr": {
+     "log_m32": 0.75,
+     "Z": 1.0999999999999999,
+     "log_M1": 1.0
+    }
+   },
+   {
+    "layer": "R15 no modulus->gravitinos",
+    "fraction": 0.04157020116273087,
+    "n": 2424,
+    "ratio": 1.0,
+    "median": {
+     "log_m32": 15.0,
+     "Z": 2.0,
+     "log_M1": 11.0
+    },
+    "iqr": {
+     "log_m32": 0.75,
+     "Z": 1.0999999999999999,
+     "log_M1": 1.0
+    }
+   }
+  ],
+  "same_final_set_reverse": true,
+  "resolution_check": true,
+  "four_engine_same": true,
+  "median_passes_itself": true,
+  "C16": true
+ },
+ "SET2": {
+  "start": {
+   "log_m32": 15.0,
+   "Z": 2.0,
+   "log_M1": 11.0
+  },
+  "edges": {
+   "log_m32_low": {
+    "edge": 13.78211224079132,
+    "at_range_end": false,
+    "confirmed": true
+   },
+   "log_m32_high": {
+    "edge": 15.672290325164795,
+    "at_range_end": false,
+    "confirmed": true
+   },
+   "Z_low": {
+    "edge": 0.8665575981140137,
+    "at_range_end": false,
+    "confirmed": true
+   },
+   "Z_high": {
+    "edge": 3,
+    "at_range_end": true
+   },
+   "log_M1_low": {
+    "edge": 10.00139319896698,
+    "at_range_end": false,
+    "confirmed": true
+   },
+   "log_M1_high": {
+    "edge": 12.217887699604034,
+    "at_range_end": false,
+    "confirmed": true
+   }
+  },
+  "edges_confirmed": true,
+  "predictions": {
+   "m32": 1000000000000000.0,
+   "W0": 21.267148271795453,
+   "Z": 2.0,
+   "M1": 100000000000.0,
+   "m_vol": 3303069825218.697,
+   "T_R": 546636748.162002,
+   "D": 386370.26946666185,
+   "phi0": 1.0,
+   "dN": 0.1555724670155483,
+   "Y_B_decay_max": 8.672137913954459e-10,
+   "thermal_route": false,
+   "n_s": 0.9727420442310561,
+   "r": 0.0004,
+   "M_s": 6754928454074319.0,
+   "M_half_sequestered": 9491579957524.99
+  },
+  "funnel": {
+   "cv_stack": 0.5498079763196566,
+   "cv_random_p5": 0.4882081651886587,
+   "verdict": "NO-FUNNEL"
+  }
+ },
+ "SET3": {
+  "cK_x0.5": {
+   "fraction": 0.0282793983982439,
+   "median": {
+    "log_m32": 14.75,
+    "Z": 2.0,
+    "log_M1": 11.0
+   },
+   "emptied_at": null
+  },
+  "cK_x2": {
+   "fraction": 0.046114798237039324,
+   "median": {
+    "log_m32": 15.125,
+    "Z": 2.0,
+    "log_M1": 11.0
+   },
+   "emptied_at": null
+  },
+  "phi0_0.1": {
+   "fraction": 0.04157020116273087,
+   "median": {
+    "log_m32": 15.0,
+    "Z": 2.0,
+    "log_M1": 11.0
+   },
+   "emptied_at": null
+  },
+  "r_3e-4": {
+   "fraction": 0.04157020116273087,
+   "median": {
+    "log_m32": 15.0,
+    "Z": 2.0,
+    "log_M1": 11.0
+   },
+   "emptied_at": null
+  },
+  "r_5e-4": {
+   "fraction": 0.04157020116273087,
+   "median": {
+    "log_m32": 15.0,
+    "Z": 2.0,
+    "log_M1": 11.0
+   },
+   "emptied_at": null
+  }
+ },
+ "SET4": {
+  "L0 inflation H<M_s": "PASS",
+  "L1 tilt": "PASS",
+  "L2 alpha_s": "PASS",
+  "L3 hold": "PASS",
+  "L4 EFT m<M_s": "PASS",
+  "L5 flux W0": "PASS",
+  "L6 T_R>5MeV": "PASS",
+  "L7 baryogenesis": "PASS",
+  "L8 D/H": "PASS",
+  "R9 Y_p": "PASS",
+  "R10 N_eff": "PASS",
+  "R11 gravitino<freeze-out": "PASS",
+  "R12 Omega_wino": "PASS",
+  "R13 dark-photon CMB": "PASS",
+  "R14 particle items": "PASS",
+  "R15 no modulus->gravitinos": "PASS",
+  "FLAG gaugino scale": "M_1/2 ~ 9.49e+12 GeV vs v6 wino 687 GeV"
+ },
+ "verdict": "CLOSED"
+}
