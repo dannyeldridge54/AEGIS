@@ -1,0 +1,258 @@
+{
+ "build_seconds": 0.05947422981262207,
+ "spin": {
+  "outputs": {
+   "U3 tilt": {
+    "C": 1.0885981469351764e-06
+   },
+   "U4 n_s, r, running": {
+    "n_s": 0.9727437309422414,
+    "running": -0.0009605771131970791
+   },
+   "U9 gravitino": {
+    "m32": 100000000000000.0
+   },
+   "U17 dark matter": {
+    "nX_B": 0.39285714285714285
+   },
+   "U5 volume mode": {
+    "m_vol": 330158296049.09973
+   }
+  },
+  "unspun": {
+   "U10 \u0394N_eff (modulus)": [
+    "Ginf",
+    "Gphi",
+    "r_mod"
+   ],
+   "U11 baryogenesis": [
+    "Br_N",
+    "T_rh",
+    "eps",
+    "k_B",
+    "m_inf"
+   ]
+  }
+ },
+ "n_s_check": {
+  "n_s": 0.9727437309422414,
+  "ref": 0.9727437309422414
+ },
+ "links": [
+  {
+   "src": "U3 tilt",
+   "dst": "U4 n_s, r, running",
+   "via": "C",
+   "kind": "auto"
+  },
+  {
+   "src": "U9 gravitino",
+   "dst": "U5 volume mode",
+   "via": "m32",
+   "kind": "auto"
+  },
+  {
+   "src": "U3 tilt",
+   "dst": "U5 volume mode",
+   "via": "Vol",
+   "kind": "shared dial"
+  },
+  {
+   "src": "U3 tilt",
+   "dst": "U9 gravitino",
+   "via": "Vol",
+   "kind": "shared dial"
+  },
+  {
+   "src": "U5 volume mode",
+   "dst": "U9 gravitino",
+   "via": "Vol",
+   "kind": "shared dial"
+  }
+ ],
+ "shadow": {
+  "U1 knots/plateau": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U2 founding step B1": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U3 tilt": {
+   "stops": [
+    "U4 n_s, r, running"
+   ],
+   "strings_lost": 3
+  },
+  "U4 n_s, r, running": {
+   "stops": [],
+   "strings_lost": 1
+  },
+  "U5 volume mode": {
+   "stops": [],
+   "strings_lost": 3
+  },
+  "U6 hold alignment": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U7 visible cycle": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U8 two couplings": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U9 gravitino": {
+   "stops": [
+    "U5 volume mode"
+   ],
+   "strings_lost": 3
+  },
+  "U10 \u0394N_eff (modulus)": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U11 baryogenesis": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U12 Higgs Z": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U13 m_h": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U14 alpha_s threshold": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U15 hidden condensate": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U16 families": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U17 dark matter": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U18 dark energy": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U19 BBN": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U20 proton": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U21a Hodge counter": {
+   "stops": [],
+   "strings_lost": 0
+  },
+  "U21 one fold": {
+   "stops": [],
+   "strings_lost": 0
+  }
+ },
+ "tilt": {
+  "dials": [
+   "Vol",
+   "W0",
+   "dN_eff"
+  ],
+  "outputs": [
+   "U3 tilt:C",
+   "U4 n_s, r, running:n_s",
+   "U4 n_s, r, running:running",
+   "U9 gravitino:m32",
+   "U17 dark matter:nX_B",
+   "U5 volume mode:m_vol"
+  ],
+  "singular": [
+   2.4221,
+   0.6193,
+   0.0
+  ],
+  "stiffest": {
+   "Vol": 0.84,
+   "W0": -0.543
+  },
+  "sloppiest": {
+   "dN_eff": 1.0
+  }
+ },
+ "strings_off_spun": [
+  "U17 dark matter",
+  "U3 tilt",
+  "U9 gravitino"
+ ],
+ "swap_inputs": [
+  "T_R",
+  "T_rh",
+  "r_mod"
+ ],
+ "save_load_same_spin": true,
+ "units_fix": {
+  "ok": true,
+  "balanced": false,
+  "missing_dimension": {
+   "GeV": 1
+  },
+  "simplest_fixes": [
+   "M_P^1"
+  ]
+ },
+ "units_ok": {
+  "ok": true,
+  "balanced": true
+ },
+ "sums": {
+  "seconds": 0.013700246810913086,
+  "equation": "49.9991 + 0.333292*ln(T_rh)",
+  "terms": [
+   "ln(T_rh)"
+  ],
+  "coefficients": [
+   49.999088395949556,
+   0.33329181013030984
+  ],
+  "score_bits": 110.4055362757262,
+  "control_best_bits": 235895.55071020612,
+  "look_elsewhere_p": 0.0196078431372549,
+  "candidates": 254,
+  "verdict": "REAL PATTERN"
+ },
+ "sums_coeff_form": {
+  "form": "1/3",
+  "value": 0.3333333333333333,
+  "rel": 0.00012456960907047954,
+  "bits": 3.0
+ },
+ "sums_null": {
+  "equation": "55.1973 + 3.39592e+12*T_rh^-2 + -2.66597e+06*T_rh^-1",
+  "terms": [
+   "T_rh^-2",
+   "T_rh^-1"
+  ],
+  "coefficients": [
+   55.19733656660833,
+   3395924253803.85,
+   -2665968.5736305607
+  ],
+  "score_bits": 142164.1111346158,
+  "control_best_bits": 123894.61376922144,
+  "look_elsewhere_p": 0.9019607843137255,
+  "candidates": 254,
+  "verdict": "NOT BEYOND CHANCE"
+ }
+}

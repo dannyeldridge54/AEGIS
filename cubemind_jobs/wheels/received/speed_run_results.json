@@ -1,0 +1,88 @@
+{
+ "sweep_real_s": 5.746647119522095,
+ "sweep_memo_repeat_s": 0.0026092529296875,
+ "surrogate_all_outputs": {
+  "ok": false,
+  "by_output": {
+   "n_s": 1.2253528152996402e-06,
+   "running": 0.0038277957530774057
+  }
+ },
+ "surrogate": {
+  "build_s": 5.1021575927734375e-05,
+  "max_rel_err": 1.2253528152996402e-06,
+  "ok": true,
+  "by_output": {
+   "n_s": 1.2253528152996402e-06
+  }
+ },
+ "sweep_fast_s": 0.0031828880310058594,
+ "fast_vs_real_max_rel": 1.211189339711538e-06,
+ "array_10k_s": 0.0002155303955078125,
+ "speedup_per_point": 13331407.632743364,
+ "changed_only": {
+  "first": [
+   "U3 tilt",
+   "U4 n_s, r, running",
+   "U9 gravitino",
+   "U17 dark matter"
+  ],
+  "after_W0": [
+   "U9 gravitino"
+  ],
+  "seconds": 6.222724914550781e-05
+ },
+ "uncertainty": {
+  "U3 tilt:C": 0.05,
+  "U4 n_s, r, running:n_s": 0.000588,
+  "U4 n_s, r, running:running": 0.0,
+  "U9 gravitino:m32": 0.111803,
+  "U17 dark matter:nX_B": 0.0,
+  "U5 volume mode:m_vol": 0.125
+ },
+ "solve_U9_for_Vol": [
+  "C_K*M_P*W0/m32"
+ ],
+ "U9_window_in_W0": {
+  "dial": "W0",
+  "lo": 0.12877598171605378,
+  "hi": 47.21785996255306,
+  "formula": "Vol*m32/(C_K*M_P)"
+ },
+ "lights_n_s": {
+  "CMB+DESI 0.9728\u00b10.0029": {
+   "z": -0.019,
+   "light": "IN"
+  },
+  "P-ACT-LB 0.9752\u00b10.0030": {
+   "z": -0.819,
+   "light": "IN"
+  },
+  "CMB only 0.9682\u00b10.0032": {
+   "z": 1.42,
+   "light": "EDGE"
+  }
+ },
+ "chi_scan": {
+  "4": "outside stand-in range",
+  "6": 0.96719,
+  "8": 0.96901,
+  "10": 0.97086,
+  "12": 0.97274,
+  "14": 0.97467,
+  "16": 0.97664,
+  "18": 0.97865,
+  "20": 0.98071,
+  "22": 0.98281,
+  "24": 0.98497,
+  "26": 0.98717,
+  "28": 0.98944,
+  "30": 0.99175
+ },
+ "chi_scan_real_check": {
+  "4": 0.96541,
+  "12": 0.97274,
+  "20": 0.98071,
+  "28": 0.98944
+ }
+}

@@ -1,0 +1,444 @@
+{
+ "U3 tilt": {
+  "equation": "Eq(C, chi/(32*pi**3*Vol))",
+  "rings": {
+   "0": [
+    "R:="
+   ],
+   "1": [
+    "S:C",
+    "O:*"
+   ],
+   "2": [
+    "N:1/32",
+    "S:chi",
+    "O:^",
+    "O:^"
+   ],
+   "3": [
+    "C:pi",
+    "E:-3",
+    "S:Vol",
+    "E:-1"
+   ]
+  },
+  "readings": {
+   "structure": {
+    "tokens": 11,
+    "depth": 3,
+    "kinds": {
+     "RELATION": 1,
+     "SYMBOL": 3,
+     "OPERATOR": 3,
+     "NUMBER": 1,
+     "CONSTANT": 1,
+     "EXPONENT": 2
+    }
+   },
+   "scaling": {
+    "Vol": -1.0,
+    "chi": 1.0
+   },
+   "numbers": [
+    {
+     "value": 0.03125,
+     "nearest": "sqrt2",
+     "rel": 0.9779029130879204
+    }
+   ],
+   "units": {
+    "ok": true,
+    "result": {}
+   }
+  },
+  "spin": 1.0885981469351764e-06,
+  "spin_up": {
+   "Vol": {
+    "elasticity": -0.9999999999999997,
+    "y_lo": 1.7947949200967688e-06,
+    "y_hi": 6.602681522225428e-07
+   },
+   "chi": {
+    "elasticity": 0.9999999999999958,
+    "y_lo": 6.602681522225428e-07,
+    "y_hi": 1.7947949200967688e-06
+   }
+  }
+ },
+ "U9 gravitino": {
+  "equation": "Eq(m32, C_K*M_P*W0/Vol)",
+  "rings": {
+   "0": [
+    "R:="
+   ],
+   "1": [
+    "S:m32",
+    "O:*"
+   ],
+   "2": [
+    "S:C_K",
+    "S:M_P",
+    "S:W0",
+    "O:^"
+   ],
+   "3": [
+    "S:Vol",
+    "E:-1"
+   ]
+  },
+  "readings": {
+   "structure": {
+    "tokens": 9,
+    "depth": 3,
+    "kinds": {
+     "RELATION": 1,
+     "SYMBOL": 5,
+     "OPERATOR": 2,
+     "EXPONENT": 1
+    }
+   },
+   "scaling": {
+    "C_K": 1.0,
+    "M_P": 1.0,
+    "Vol": -1.0,
+    "W0": 1.0
+   },
+   "numbers": [],
+   "units": {
+    "ok": true,
+    "result": {
+     "GeV": 1
+    }
+   }
+  },
+  "spin": 117413.19925123174,
+  "spin_up": {
+   "C_K": {
+    "elasticity": 1.0000000000000027,
+    "y_lo": 71214.70520082046,
+    "y_hi": 193581.63906645813
+   },
+   "M_P": {
+    "elasticity": 1.0000000000000007,
+    "y_lo": 71214.70520082046,
+    "y_hi": 193581.63906645813
+   },
+   "Vol": {
+    "elasticity": -0.9999999999999986,
+    "y_lo": 193581.6390664581,
+    "y_hi": 71214.70520082046
+   },
+   "W0": {
+    "elasticity": 1.0000000000000058,
+    "y_lo": 71214.70520082046,
+    "y_hi": 193581.63906645813
+   }
+  }
+ },
+ "U5 volume mode": {
+  "equation": "Eq(m_vol, 0.348*m32/sqrt(Vol))",
+  "rings": {
+   "0": [
+    "R:="
+   ],
+   "1": [
+    "S:m_vol",
+    "O:*"
+   ],
+   "2": [
+    "N:0.348000000000000",
+    "S:m32",
+    "O:^"
+   ],
+   "3": [
+    "S:Vol",
+    "E:-1/2"
+   ]
+  },
+  "readings": {
+   "structure": {
+    "tokens": 8,
+    "depth": 3,
+    "kinds": {
+     "RELATION": 1,
+     "SYMBOL": 3,
+     "OPERATOR": 2,
+     "NUMBER": 1,
+     "EXPONENT": 1
+    }
+   },
+   "scaling": {
+    "Vol": -0.5,
+    "m32": 1.0
+   },
+   "numbers": [
+    {
+     "value": 0.348,
+     "nearest": "sqrt2",
+     "rel": 0.7539268401470816
+    }
+   ],
+   "units": {
+    "ok": true,
+    "result": {
+     "GeV": 1
+    }
+   }
+  },
+  "spin": 330158296049.09973,
+  "spin_up": {
+   "Vol": {
+    "elasticity": -0.5000000000000001,
+    "y_lo": 423931643657.36,
+    "y_hi": 257127539500.55957
+   },
+   "m32": {
+    "elasticity": 0.9999999999999987,
+    "y_lo": 200251129112.25937,
+    "y_hi": 544339005394.2608
+   }
+  }
+ },
+ "string scale": {
+  "equation": "Eq(M_s, M_P*g_s**(1/4)/(2*sqrt(pi)*sqrt(Vol)))",
+  "rings": {
+   "0": [
+    "R:="
+   ],
+   "1": [
+    "S:M_s",
+    "O:*"
+   ],
+   "2": [
+    "N:1/2",
+    "S:M_P",
+    "O:^",
+    "O:^",
+    "O:^"
+   ],
+   "3": [
+    "C:pi",
+    "E:-1/2",
+    "S:Vol",
+    "E:-1/2",
+    "S:g_s",
+    "E:1/4"
+   ]
+  },
+  "readings": {
+   "structure": {
+    "tokens": 14,
+    "depth": 3,
+    "kinds": {
+     "RELATION": 1,
+     "SYMBOL": 4,
+     "OPERATOR": 4,
+     "NUMBER": 1,
+     "CONSTANT": 1,
+     "EXPONENT": 3
+    }
+   },
+   "scaling": {
+    "M_P": 1.0,
+    "Vol": -0.5,
+    "g_s": 0.25
+   },
+   "numbers": [
+    {
+     "value": 0.5,
+     "nearest": "sqrt2",
+     "rel": 0.6464466094067263
+    }
+   ],
+   "units": {
+    "ok": true,
+    "result": {
+     "GeV": 1
+    }
+   }
+  },
+  "spin": 4513037716903462.0,
+  "spin_up": {
+   "M_P": {
+    "elasticity": 0.9999999999999925,
+    "y_lo": 2737295743741454.0,
+    "y_hi": 7440741279330682.0
+   },
+   "Vol": {
+    "elasticity": -0.5000000000000011,
+    "y_lo": 5794855134974463.0,
+    "y_hi": 3514757307955202.0
+   },
+   "g_s": {
+    "elasticity": 0.2500000000000083,
+    "y_lo": 3982741806414760.0,
+    "y_hi": 5113941707541400.0
+   }
+  }
+ },
+ "step_back_n_s": {
+  "C": 1.0885981469351764e-06,
+  "C_repo": 1.0885981469351764e-06,
+  "n_s": 0.9727437309422414,
+  "target": 0.9727437309422414,
+  "rel": 0.0
+ },
+ "strings": [
+  {
+   "a": "U3 tilt",
+   "b": "U9 gravitino",
+   "symbol": "Vol",
+   "pull_a": -1.0,
+   "pull_b": -1.0
+  },
+  {
+   "a": "U3 tilt",
+   "b": "U5 volume mode",
+   "symbol": "Vol",
+   "pull_a": -1.0,
+   "pull_b": -0.5
+  },
+  {
+   "a": "U3 tilt",
+   "b": "string scale",
+   "symbol": "Vol",
+   "pull_a": -1.0,
+   "pull_b": -0.5
+  },
+  {
+   "a": "U9 gravitino",
+   "b": "U5 volume mode",
+   "symbol": "Vol",
+   "pull_a": -1.0,
+   "pull_b": -0.5
+  },
+  {
+   "a": "U9 gravitino",
+   "b": "string scale",
+   "symbol": "M_P",
+   "pull_a": 1.0,
+   "pull_b": 1.0
+  },
+  {
+   "a": "U9 gravitino",
+   "b": "string scale",
+   "symbol": "Vol",
+   "pull_a": -1.0,
+   "pull_b": -0.5
+  },
+  {
+   "a": "U5 volume mode",
+   "b": "string scale",
+   "symbol": "Vol",
+   "pull_a": -0.5,
+   "pull_b": -0.5
+  }
+ ],
+ "hubs": [
+  [
+   "Vol",
+   [
+    "U3 tilt",
+    "U9 gravitino",
+    "U5 volume mode",
+    "string scale"
+   ]
+  ],
+  [
+   "M_P",
+   [
+    "U9 gravitino",
+    "string scale"
+   ]
+  ]
+ ],
+ "tilt": {
+  "dials": [
+   "C_K",
+   "M_P",
+   "Vol",
+   "W0",
+   "chi",
+   "g_s",
+   "m32"
+  ],
+  "singular": [
+   2.280145104325769,
+   1.3128109217974133,
+   1.000000000000088,
+   0.7999786164817879
+  ],
+  "directions": [
+   {
+    "C_K": -0.368,
+    "M_P": -0.534,
+    "Vol": 0.642,
+    "W0": -0.368,
+    "chi": -0.153,
+    "m32": -0.076
+   },
+   {
+    "C_K": -0.285,
+    "M_P": -0.374,
+    "Vol": -0.453,
+    "W0": -0.285,
+    "chi": 0.627,
+    "m32": 0.313
+   },
+   {
+    "chi": 0.447,
+    "m32": -0.894
+   },
+   {
+    "C_K": -0.494,
+    "M_P": 0.653,
+    "W0": -0.494,
+    "g_s": 0.287
+   }
+  ]
+ },
+ "reverse_tilt": {
+  "equation": "0.00100778 * chi^1 * Vol^-1",
+  "exps": {
+   "chi": 1.0,
+   "Vol": -1.0,
+   "g_s": 0.0
+  },
+  "const": 0.0010077841717268208,
+  "score_bits": 73.58094744603355,
+  "chi2": 48.05185188326535,
+  "arrangements": 1331,
+  "control_best_bits": 303047.6576368287,
+  "control_median_bits": 343600.1793336976,
+  "look_elsewhere_p": 0.0196078431372549,
+  "verdict": "REAL PATTERN",
+  "const_target": 0.0010078604510374842,
+  "const_rel": 7.568439716520992e-05
+ },
+ "reverse_null": {
+  "equation": "0.0692364 * Vol^-0.5",
+  "exps": {
+   "chi": 0.0,
+   "Vol": -0.5,
+   "g_s": 0.0
+  },
+  "const": 0.06923639904407129,
+  "score_bits": 536794.4686495706,
+  "chi2": 744104.601464785,
+  "arrangements": 1331,
+  "control_best_bits": 443304.25223403476,
+  "control_median_bits": 534076.2904340804,
+  "look_elsewhere_p": 0.5686274509803921,
+  "verdict": "NOT BEYOND CHANCE"
+ },
+ "speed": {
+  "naive_s": 0.86,
+  "vectorised_s": 0.117,
+  "speedup": 7.4
+ },
+ "compression_tilt": {
+  "equation_bits": 100.5,
+  "raw_bits": 3840,
+  "ratio": 38.2
+ }
+}

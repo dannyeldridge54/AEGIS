@@ -1,0 +1,141 @@
+<title>Potter's Wheel Board</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: an instrument panel. Canvas stage on top, controls in one wrapping row, details card under it. */
+:root{
+  --bg:#eef0f4; --panel:#ffffff; --ink:#17202e; --muted:#5b6578; --line:#cfd5e0; --accent:#2f5bd3;
+  --derived:#1f8a52; --cond:#c58a12; --req:#7a56c9; --open:#c23b3b; --input:#6b7280;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1420; --panel:#171e2c; --ink:#e7ebf3; --muted:#97a2b8; --line:#2a3447; --accent:#7ea2ff;
+  --derived:#46c381; --cond:#e2a93a; --req:#a98cf0; --open:#f06b6b; --input:#9aa3b2; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1420; --panel:#171e2c; --ink:#e7ebf3; --muted:#97a2b8; --line:#2a3447; --accent:#7ea2ff;
+  --derived:#46c381; --cond:#e2a93a; --req:#a98cf0; --open:#f06b6b; --input:#9aa3b2; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:16px 28px}
+.wrap{max-width:980px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+h1{font-family:var(--display);font-size:1.5rem;margin:0;text-wrap:balance;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:2px 0 0;font-size:.92rem;line-height:1.45;max-width:65ch}
+.stage{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;touch-action:none}
+canvas{display:block;width:100%;height:min(62vh,560px);cursor:grab}
+canvas:active{cursor:grabbing}
+.hint{position:absolute;left:10px;bottom:8px;font-size:.75rem;color:var(--muted);pointer-events:none}
+.controls{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 .82rem var(--body);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--panel)}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.8rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card h2{font-family:var(--display);font-size:1.1rem;margin:0}
+.pill{font:600 .72rem var(--body);letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:999px;color:var(--panel);align-self:flex-start}
+.eq{font-family:var(--mono);font-size:.85rem;overflow-x:auto;white-space:nowrap;padding:8px 10px;border:1px solid var(--line);border-radius:6px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;margin:0;font-size:.88rem}
+dt{color:var(--muted)} dd{margin:0;font-variant-numeric:tabular-nums;min-width:0;overflow-wrap:anywhere}
+.axes{font-size:.8rem;color:var(--muted);line-height:1.5}
+</style>
+<div class="wrap">
+  <div>
+    <h1>Potter's Wheel Board</h1>
+    <p class="sub">All 22 UFE goalposts as wheels (25 with U10 split into its chain), spun at the uplifted volume 1.92e4 and m3/2 = 1e14 GeV. Depth runs through time, from inflation to the late universe; height shows how derived each wheel is. Strings are the wiring between them. Drag to turn it, and tap a wheel to read it.</p>
+  </div>
+  <div class="stage"><canvas id="c" aria-label="3D view of the goalpost board"></canvas><div class="hint">drag to rotate · pinch or scroll to zoom</div></div>
+  <div class="controls" role="group" aria-label="View">
+    <button id="v-iso" aria-pressed="true">Angled</button>
+    <button id="v-time">Side: through time</button>
+    <button id="v-top">Top down</button>
+    <button id="v-spot">Spotlight tilt</button>
+    <button id="t-spin" aria-pressed="true">Spin wheels</button>
+    <button id="t-str" aria-pressed="true">Strings</button>
+    <button id="t-open" aria-pressed="false">Open only</button>
+  </div>
+  <div class="legend" id="legend"></div>
+  <div class="card" id="detail"></div>
+  <div class="axes">Time layers: 0 inflation · 1 moduli and volume · 2 reheating and relics · 3 visible sector · 4 nuclei · 5 late universe. Marks come from the goalpost board as reproduced on 29 Nov 2026; 10 wheels spin to numbers and 15 have no equation yet. U10's chain reproduces the repo's stored D2621 predictions exactly.</div>
+</div>
+<script>
+const DATA = {"wheels": [{"id": "U1", "name": "knots/plateau", "mark": "DERIVED", "note": "A1-A6; reproduced", "epoch": 0, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}, {"id": "U2", "name": "founding step B1", "mark": "OPEN", "note": "species-scale derivation", "epoch": 0, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}, {"id": "U3", "name": "tilt", "mark": "CONDITIONAL", "note": "D2615 reproduced", "epoch": 0, "tokens": ["C", "chi", "4", "2", "pi", "3", "Vol", "-1"], "eq": "C = chi/((4*Vol*(2*pi)**3))", "out": {"C": 6.299127818984276e-07}, "missing": null, "stops": ["U4 n_s, r, running"]}, {"id": "U4", "name": "n_s, r, running", "mark": "DERIVED", "note": "D2556/D2615 reproduced", "epoch": 0, "tokens": ["C", "dN_eff", "→", "n_s", "running"], "eq": "engine: C, dN_eff → n_s, running", "out": {"n_s": 0.9680437218131616, "running": -0.000853830531155404}, "missing": null, "stops": []}, {"id": "U5", "name": "volume mode", "mark": "CONDITIONAL", "note": "D2617; beta from K(T_b,X) owed", "epoch": 1, "tokens": ["m_vol", "0.348000000000000", "m32", "Vol", "1/2", "-1"], "eq": "m_vol = 0.348*m32/(sqrt(Vol))", "out": {"m_vol": 251147367097.48715}, "missing": null, "stops": []}, {"id": "U6", "name": "hold alignment", "mark": "REQUIREMENT", "note": "<=2%..40% (D2614)", "epoch": 1, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}, {"id": "U7", "name": "visible cycle", "mark": "DECOUPLED", "note": "mass ratio >= 169 (D2617)", "epoch": 1, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}, {"id": "U8", "name": "two couplings", "mark": "OPEN", "note": "F-theory/dilaton split", "epoch": 1, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}, {"id": "U9", "name": "gravitino", "mark": "CONDITIONAL", "note": "window 2.7e12-9.9e14 GeV (D2616)", "epoch": 1, "tokens": ["W0", "m32", "Vol", "C_K", "M_P", "-1"], "eq": "W0 = Vol*m32/((C_K*M_P))", "out": {"W0": 8.242487078535296}, "missing": null, "stops": []}, {"id": "U10a", "name": "modulus mass ratio", "mark": "CONDITIONAL", "note": "D2621 line 14", "epoch": 2, "tokens": ["mu", "0.348000000000000", "m32", "Vol", "1/2", "-1", "H_INF", "-1"], "eq": "mu = 0.348*m32/(H_INF*(sqrt(Vol)))", "out": {"mu": 0.05065882893921945}, "missing": null, "stops": ["U10 ΔN_eff (modulus)", "U10b modulus decay rate", "U10c release residual"]}, {"id": "U10b", "name": "modulus decay rate", "mark": "CONDITIONAL", "note": "D2621 line 16", "epoch": 2, "tokens": ["Gphi", "2", "mu", "3", "H_INF", "M_P", "-1", "2", "48", "pi", "-1"], "eq": "Gphi = 2*mu**3*(H_INF/M_P)**2/((48*pi))", "out": {"Gphi": 7.147486764767618e-18}, "missing": null, "stops": ["U10 ΔN_eff (modulus)"]}, {"id": "U10c", "name": "release residual", "mark": "CONDITIONAL", "note": "stored release runs (D2614 S1), interpolated", "epoch": 2, "tokens": ["delta", "mu", "→", "r_mod"], "eq": "engine: delta, mu → r_mod", "out": {"r_mod": 1.4691826726346087e-05}, "missing": null, "stops": ["U10 ΔN_eff (modulus)"]}, {"id": "U10", "name": "ΔN_eff (modulus)", "mark": "CONDITIONAL", "note": "Z-mid predictor D2621", "epoch": 2, "tokens": ["dN_mod", "1.65000000000000", "r_mod", "Ginf", "Gphi", "-1", "1/2"], "eq": "dN_mod = 1.65*r_mod*sqrt(Ginf/Gphi)", "out": {"dN_mod": 0.0024136434855720748}, "missing": null, "stops": []}, {"id": "U11", "name": "baryogenesis", "mark": "REQUIREMENT", "note": "lookup of the locked D2616 table: minimum Br(inflaton -> N N) at M1 ~ 2.2e12", "epoch": 2, "tokens": ["T_rh", "→", "Br_min"], "eq": "engine: T_rh → Br_min", "out": {"Br_min": 0.006647657711244905}, "missing": null, "stops": []}, {"id": "U12", "name": "Higgs Z", "mark": "OPEN", "note": "magnetised-D7 Kahler metric", "epoch": 3, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}, {"id": "U13", "name": "m_h", "mark": "CONDITIONAL", "note": "1706.00013", "epoch": 3, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}, {"id": "U14", "name": "alpha_s threshold", "mark": "CONDITIONAL", "note": "D2316", "epoch": 3, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}, {"id": "U15", "name": "hidden condensate", "mark": "OPEN", "note": "del Pezzo hidden stack", "epoch": 3, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}, {"id": "U16", "name": "families", "mark": "INPUT", "note": "corrections owed", "epoch": 3, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}, {"id": "U17", "name": "dark matter", "mark": "CONDITIONAL", "note": "holds if T_dec < T_rh", "epoch": 2, "tokens": ["nX_B", "11", "28", "-1"], "eq": "nX_B = 11/28", "out": {"nX_B": 0.39285714285714285}, "missing": null, "stops": []}, {"id": "U18", "name": "dark energy", "mark": "OPEN", "note": "carrier", "epoch": 5, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}, {"id": "U19", "name": "BBN", "mark": "CONDITIONAL", "note": "PASS via ΔN_eff pulls; network owed", "epoch": 4, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}, {"id": "U20", "name": "proton", "mark": "STUB", "note": "lattice-informed estimate", "epoch": 4, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}, {"id": "U21a", "name": "Hodge counter", "mark": "OPEN", "note": "blocks chi 18 + P^2 candidate", "epoch": 1, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}, {"id": "U21", "name": "one fold", "mark": "OPEN", "note": "explicit CY/F-theory", "epoch": 1, "tokens": [], "eq": null, "out": null, "missing": null, "stops": []}], "links": [{"a": "U3", "b": "U4", "via": "C", "kind": "auto"}, {"a": "U10a", "b": "U10b", "via": "mu", "kind": "auto"}, {"a": "U10a", "b": "U10c", "via": "mu", "kind": "auto"}, {"a": "U10b", "b": "U10", "via": "Gphi", "kind": "auto"}, {"a": "U10c", "b": "U10", "via": "r_mod", "kind": "auto"}, {"a": "U3", "b": "U5", "via": "Vol", "kind": "shared dial"}, {"a": "U3", "b": "U9", "via": "Vol", "kind": "shared dial"}, {"a": "U3", "b": "U10a", "via": "Vol", "kind": "shared dial"}, {"a": "U5", "b": "U9", "via": "Vol", "kind": "shared dial"}, {"a": "U5", "b": "U9", "via": "m32", "kind": "shared dial"}, {"a": "U5", "b": "U10a", "via": "Vol", "kind": "shared dial"}, {"a": "U5", "b": "U10a", "via": "m32", "kind": "shared dial"}, {"a": "U9", "b": "U10a", "via": "Vol", "kind": "shared dial"}, {"a": "U9", "b": "U10a", "via": "m32", "kind": "shared dial"}, {"a": "U9", "b": "U10b", "via": "M_P", "kind": "shared dial"}, {"a": "U10a", "b": "U10b", "via": "H_INF", "kind": "shared dial"}, {"a": "U10b", "b": "U10c", "via": "mu", "kind": "shared dial"}]};
+const MARK = {DERIVED:{h:3,c:'--derived'},CONDITIONAL:{h:2,c:'--cond'},REQUIREMENT:{h:1.3,c:'--req'},DECOUPLED:{h:1.3,c:'--req'},INPUT:{h:.6,c:'--input'},STUB:{h:0,c:'--input'},OPEN:{h:0,c:'--open'}};
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+// place wheels: z = time layer, x spread within layer, y = how derived
+const byEpoch = {}; DATA.wheels.forEach(w => (byEpoch[w.epoch] ||= []).push(w));
+Object.values(byEpoch).forEach(ws => ws.forEach((w,i) => { w.x = (i - (ws.length-1)/2) * 2.3; w.z = (w.epoch - 2.5) * 2.6; w.y = MARK[w.mark].h * 1.1 - 1.6; }));
+const idx = Object.fromEntries(DATA.wheels.map(w => [w.id, w]));
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+let yaw = -0.6, pitch = 0.45, zoom = 1, spin = true, strings = true, openOnly = false, sel = 'U5', t0 = performance.now();
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches; if (reduce) { spin = false; document.getElementById('t-spin').setAttribute('aria-pressed','false'); }
+function size(){ const r = cv.getBoundingClientRect(), d = devicePixelRatio || 1; cv.width = r.width*d; cv.height = r.height*d; ctx.setTransform(d,0,0,d,0,0); }
+function proj(x,y,z){ const cy=Math.cos(yaw), sy=Math.sin(yaw), cp=Math.cos(pitch), sp=Math.sin(pitch);
+  let X = x*cy - z*sy, Z = x*sy + z*cy; let Y = y*cp - Z*sp; Z = y*sp + Z*cp;
+  const r = cv.getBoundingClientRect(), f = Math.min(r.width, r.height) * 0.085 * zoom, s = 14/(14+Z);
+  return [r.width/2 + X*f*s, r.height/2 - Y*f*s, Z, s*zoom]; }
+function draw(now){
+  const r = cv.getBoundingClientRect(); ctx.clearRect(0,0,r.width,r.height);
+  const ink = css('--ink'), muted = css('--muted'), line = css('--line'), accent = css('--accent');
+  const ang = spin ? (now - t0)/2600 : 0;
+  // floor grid per time layer
+  ctx.lineWidth = 1; ctx.strokeStyle = line;
+  for (let e=0;e<6;e++){ const z=(e-2.5)*2.6; const a=proj(-6,-1.9,z), b=proj(6,-1.9,z); ctx.beginPath(); ctx.moveTo(a[0],a[1]); ctx.lineTo(b[0],b[1]); ctx.stroke();
+    ctx.fillStyle = muted; ctx.font = '11px Inter, system-ui'; ctx.fillText('layer '+e, b[0]+4, b[1]); }
+  const vis = w => !openOnly || ['OPEN','STUB'].includes(w.mark);
+  if (strings) DATA.links.forEach(l => { const a = idx[l.a], b = idx[l.b]; if (!vis(a)||!vis(b)) return;
+    const p = proj(a.x,a.y,a.z), q = proj(b.x,b.y,b.z), m = proj((a.x+b.x)/2,(a.y+b.y)/2+1.2,(a.z+b.z)/2);
+    ctx.strokeStyle = l.kind==='shared dial' ? muted : accent; ctx.setLineDash(l.kind==='shared dial'?[4,4]:[]); ctx.lineWidth = l.kind==='shared dial'?1:2;
+    ctx.beginPath(); ctx.moveTo(p[0],p[1]); ctx.quadraticCurveTo(m[0],m[1],q[0],q[1]); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = muted; ctx.font = '11px "JetBrains Mono", monospace'; ctx.fillText(l.via, m[0]+3, m[1]); });
+  const order = DATA.wheels.filter(vis).map(w => [w, proj(w.x,w.y,w.z)]).sort((a,b) => b[1][2]-a[1][2]);
+  order.forEach(([w,c]) => {
+    const col = css(MARK[w.mark].c), R = 0.85, n = 40, pts = [];
+    for (let i=0;i<=n;i++){ const t=i/n*Math.PI*2; pts.push(proj(w.x+R*Math.cos(t), w.y, w.z+R*Math.sin(t))); }
+    ctx.beginPath(); pts.forEach((p,i)=> i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));
+    ctx.fillStyle = col + '22'; ctx.fill(); ctx.strokeStyle = col; ctx.lineWidth = w.id===sel?3.5:2; ctx.stroke();
+    // spokes, so the turning reads even with no tokens
+    for (let k=0;k<6;k++){ const t=ang+k*Math.PI/3, p=proj(w.x+R*Math.cos(t), w.y, w.z+R*Math.sin(t)); ctx.beginPath(); ctx.moveTo(c[0],c[1]); ctx.lineTo(p[0],p[1]); ctx.strokeStyle=col+'66'; ctx.lineWidth=1; ctx.stroke(); }
+    // tokens ride the rim
+    const tk = w.tokens.slice(0,8); ctx.font = `${Math.max(9, 11*c[3])}px "JetBrains Mono", monospace`; ctx.fillStyle = ink;
+    tk.forEach((s,k) => { const t = ang + k/tk.length*Math.PI*2, p = proj(w.x+(R+.28)*Math.cos(t), w.y, w.z+(R+.28)*Math.sin(t)); ctx.fillText(s, p[0]-ctx.measureText(s).width/2, p[1]+4); });
+    ctx.font = `600 ${Math.max(10, 12*c[3])}px "Space Grotesk", system-ui`; ctx.fillStyle = ink;
+    ctx.fillText(w.id, c[0]-ctx.measureText(w.id).width/2, c[1]-R*28*c[3]-6);
+    w._c = c;
+  });
+  if (spin) requestAnimationFrame(draw);
+}
+function redraw(){ if (!spin) draw(performance.now()); }
+function detail(id){
+  const w = idx[id]; sel = id; const d = document.getElementById('detail');
+  const outs = w.out ? Object.entries(w.out).map(([k,v]) => `<dt>${k}</dt><dd>${Math.abs(v)<1e-3||Math.abs(v)>1e4 ? v.toExponential(4) : v.toPrecision(6)}</dd>`).join('') : '';
+  const linked = DATA.links.filter(l => l.a===id || l.b===id).map(l => `${l.a===id?l.b:l.a} (${l.via}, ${l.kind})`).join(', ') || 'none yet';
+  d.innerHTML = `<span class="pill" style="background:var(${MARK[w.mark].c})">${w.mark}</span><h2>${w.id} · ${w.name}</h2>`
+    + (w.eq ? `<div class="eq">${w.eq}</div>` : `<div class="eq">no equation on this wheel yet</div>`)
+    + `<dl><dt>Board note</dt><dd>${w.note}</dd>${outs}`
+    + (w.missing ? `<dt>Needs dials</dt><dd>${w.missing.join(', ')}</dd>` : '')
+    + `<dt>Strings</dt><dd>${linked}</dd><dt>If removed</dt><dd>${w.stops.length ? 'stops ' + w.stops.join(', ') : 'nothing else stops'}</dd></dl>`;
+  redraw();
+}
+// legend
+document.getElementById('legend').innerHTML = [['DERIVED','--derived'],['CONDITIONAL','--cond'],['REQUIREMENT / DECOUPLED','--req'],['INPUT / STUB','--input'],['OPEN','--open']]
+  .map(([n,c]) => `<span><i class="dot" style="background:var(${c})"></i>${n.toLowerCase()}</span>`).join('') + '<span>solid string = output feeds input · dashed = shared dial</span>';
+// interaction
+let drag = null, pinch = null;
+cv.addEventListener('pointerdown', e => { drag = {x:e.clientX, y:e.clientY, yaw, pitch, moved:false}; cv.setPointerCapture(e.pointerId); });
+cv.addEventListener('pointermove', e => { if (!drag) return; const dx=e.clientX-drag.x, dy=e.clientY-drag.y; if (Math.abs(dx)+Math.abs(dy)>4) drag.moved=true;
+  yaw = drag.yaw + dx*0.008; pitch = Math.max(-1.45, Math.min(1.45, drag.pitch + dy*0.006)); setView(null); redraw(); });
+cv.addEventListener('pointerup', e => { if (drag && !drag.moved){ const r=cv.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top;
+  let best=null, bd=1e9; DATA.wheels.forEach(w => { if (!w._c) return; const d=Math.hypot(w._c[0]-x, w._c[1]-y); if (d<bd){bd=d;best=w;} }); if (best && bd<60) detail(best.id); } drag=null; });
+cv.addEventListener('wheel', e => { e.preventDefault(); zoom = Math.max(.5, Math.min(2.5, zoom*Math.exp(-e.deltaY*0.0015))); redraw(); }, {passive:false});
+cv.addEventListener('touchstart', e => { if (e.touches.length===2) pinch = {d:Math.hypot(e.touches[0].clientX-e.touches[1].clientX, e.touches[0].clientY-e.touches[1].clientY), z:zoom}; }, {passive:true});
+cv.addEventListener('touchmove', e => { if (pinch && e.touches.length===2){ const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX, e.touches[0].clientY-e.touches[1].clientY); zoom=Math.max(.5,Math.min(2.5,pinch.z*d/pinch.d)); redraw(); } }, {passive:true});
+cv.addEventListener('touchend', () => pinch = null);
+const views = {'v-iso':[-0.6,0.45], 'v-time':[-Math.PI/2,0.05], 'v-top':[0,1.4], 'v-spot':[0.9,-0.35]};
+function setView(id){ Object.keys(views).forEach(k => document.getElementById(k).setAttribute('aria-pressed', String(k===id))); }
+Object.entries(views).forEach(([id,[y,p]]) => document.getElementById(id).onclick = () => { yaw=y; pitch=p; setView(id); redraw(); });
+const tog = (id, fn) => document.getElementById(id).onclick = e => { const v = e.currentTarget.getAttribute('aria-pressed')!=='true'; e.currentTarget.setAttribute('aria-pressed', String(v)); fn(v); };
+tog('t-spin', v => { spin = v; if (v) requestAnimationFrame(draw); else redraw(); });
+tog('t-str', v => { strings = v; redraw(); });
+tog('t-open', v => { openOnly = v; redraw(); });
+addEventListener('resize', () => { size(); redraw(); });
+size(); detail('U5'); draw(performance.now());
+</script>

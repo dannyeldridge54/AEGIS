@@ -29215,3 +29215,17 @@ Result: from the release-point offset to Delta N_eff the whole sector is closed 
  So W0 is order one across the U9 window (the other chat's ~8 is the same order; its normalisation is unstated).
  The checklist row C11 "W0 origin (5.6e-9)" comes from the 25 Nov low-scale copilot report (x = 21.10) and is STALE for v6. Marked for replacement; |W0| ~ O(1) needs no instanton suppression, so C11's k = 4 instanton story no longer applies.
 4. Still to check once the tarball lands: the U10 chain reproducing D2621 to 1e-16; the four_engine `running` jitter (~0.4%); chi 12 vs 20-22 n_s at the uplifted volume (stated as consistent with D2615).
+
+## D2628 (CENTRE, tool) — Potter's Wheel engine (Wheel Engine v6) received from Danny's read-only chat; installed in cubemind_jobs/wheels/, reproduced here
+Files: wheel_engine.py, practice/improve/board/speed/fix/memory/upgrade runs, board3d.html, results (originals kept in received/).
+ MISSING: wheel_memory.py (and HANDOFF.md, the cubemind_wheels/ export), so memory_run and upgrade_run cannot run yet. Asked Danny for it.
+Reproduced here (run from the repo root, paths repointed):
+ - fix_run: the U10 chain (mu -> Gphi, r from D2614 S1) matches all six D2621 predictions to max 4.4e-16 — CONFIRMED.
+ - At the uplifted volume 1.92e4, chi 12: n_s 0.96804 (CMB+DESI EDGE, P-ACT OUT); at the AdS volume, n_s 0.97274 (both IN) — matches D2615.
+ - speed_run: the n_s stand-in agrees with the engine to 1.2e-6; the four_engine `running` output fails the stand-in check at 0.38% — CONFIRMED (evaluator noise, not physics). running is not to be quoted below the ~0.4% level.
+ - chi scan (AdS volume): n_s 0.9654 / 0.9727 / 0.9807 / 0.9894 at chi 4 / 12 / 20 / 28.
+Discrepancy flagged (not decided):
+ - The board's C_K uses g_s = 0.23 and gives W0 = 8.24 at m3/2 1e14.
+ - aegis_engine/constants.py uses g_s = 1.1547 (= 2/sqrt3, the tau = rho value) and gives W0 = 3.68 (D2627).
+ - The factor is sqrt(1.1547/0.23) = 2.24. W0 is order one either way. Which g_s v6 adopts is the U8 "two couplings" question: g_s > 1 was referee finding M3 (round 1).
+Next on the board: replace U10's fixed 1.65 wheel by the derived D2626 form (R^4 = s^4(1+R), Delta N = 2.858 y/(1+y)).

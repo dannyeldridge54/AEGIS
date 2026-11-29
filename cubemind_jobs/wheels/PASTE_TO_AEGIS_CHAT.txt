@@ -1,0 +1,14 @@
+Attached: wheel_engine_v6.zip (Wheel Engine + Wheel Memory, built in a read-only cloud chat on 29 Nov; nothing was pushed from there).
+
+1. Unpack into cubemind_jobs/wheels/ and commit.
+2. Repoint HERE in the scripts (it says /home/claude/wheels) to the unpacked folder, then run from repo root:
+   memory_run.py, then upgrade_run.py. Both should end with export pass=True.
+3. Hand cubemind_wheels/ to CubeMind per its HANDOFF.md. Token ids are append-only (0-93 reserved);
+   learn only from VERIFIED:1; merges are priors, never evidence.
+
+Findings to check on our side:
+- U10 chain (mu -> Gphi, r from D2614 S1) reproduces all six D2621 predictions to 1e-16.
+- The four_engine `running` output jitters ~0.4% point to point (numerical noise); n_s noise floor ~1e-6.
+- At m3/2 = 1e14 and Vol 1.92e4, our normalisation gives W0 ~ 8 (order one). The old "W0 = 5.6e-9" gap row may be stale from the low-scale era. Please confirm.
+- At the uplifted volume, chi 12 gives n_s 0.9680 (EDGE CMB+DESI, OUT P-ACT); chi 20-22 pass both, consistent with D2615.
+- Only 1 goalpost is registered in aegis_engine (volume); inflation node still says stub. D2620/D2620a lens scripts crash on a renamed key (lambda_ratio).

@@ -1,0 +1,381 @@
+{
+ "as_written_vs_canonical": {
+  "U3 tilt": {
+   "as_written": "Eq(C, chi/((4*Vol*(2*pi)**3)))",
+   "canonical": "Eq(C, chi/(32*pi**3*Vol))",
+   "rings": {
+    "0": [
+     "R:="
+    ],
+    "1": [
+     "S:C",
+     "O:*"
+    ],
+    "2": [
+     "S:chi",
+     "O:^"
+    ],
+    "3": [
+     "O:*",
+     "E:-1"
+    ],
+    "4": [
+     "N:4",
+     "O:^",
+     "S:Vol"
+    ],
+    "5": [
+     "O:*",
+     "E:3"
+    ],
+    "6": [
+     "N:2",
+     "C:pi"
+    ]
+   }
+  },
+  "U9 gravitino": {
+   "as_written": "Eq(m32, C_K*M_P*W0/Vol)",
+   "canonical": "Eq(m32, C_K*M_P*W0/Vol)",
+   "rings": {
+    "0": [
+     "R:="
+    ],
+    "1": [
+     "S:m32",
+     "O:*"
+    ],
+    "2": [
+     "S:C_K",
+     "S:W0",
+     "S:M_P",
+     "O:^"
+    ],
+    "3": [
+     "S:Vol",
+     "E:-1"
+    ]
+   }
+  },
+  "U5 volume mode": {
+   "as_written": "Eq(m_vol, 0.348*m32/(sqrt(Vol)))",
+   "canonical": "Eq(m_vol, 0.348*m32/sqrt(Vol))",
+   "rings": {
+    "0": [
+     "R:="
+    ],
+    "1": [
+     "S:m_vol",
+     "O:*"
+    ],
+    "2": [
+     "N:0.348000000000000",
+     "S:m32",
+     "O:^"
+    ],
+    "3": [
+     "O:^",
+     "E:-1"
+    ],
+    "4": [
+     "S:Vol",
+     "E:1/2"
+    ]
+   }
+  },
+  "string scale": {
+   "as_written": "Eq(M_s, M_P*g_s**(1/4)/(sqrt(4*pi*Vol)))",
+   "canonical": "Eq(M_s, M_P*g_s**(1/4)/(2*sqrt(pi)*sqrt(Vol)))",
+   "rings": {
+    "0": [
+     "R:="
+    ],
+    "1": [
+     "S:M_s",
+     "O:*"
+    ],
+    "2": [
+     "O:^",
+     "S:M_P",
+     "O:^"
+    ],
+    "3": [
+     "S:g_s",
+     "E:1/4",
+     "O:^",
+     "E:-1"
+    ],
+    "4": [
+     "O:*",
+     "O:*",
+     "E:1/2"
+    ],
+    "5": [
+     "N:1",
+     "O:^",
+     "N:4",
+     "C:pi",
+     "S:Vol"
+    ],
+    "6": [
+     "N:4",
+     "E:-1"
+    ]
+   }
+  }
+ },
+ "chains": [
+  {
+   "source": "U9 gravitino",
+   "target": "U5 volume mode",
+   "through": "m32"
+  }
+ ],
+ "vocab": {
+  "size": 23,
+  "round_trips": {
+   "U3 tilt": {
+    "ids": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     5,
+     8,
+     9
+    ],
+    "round_trip": true
+   },
+   "U9 gravitino": {
+    "ids": [
+     0,
+     10,
+     2,
+     11,
+     12,
+     13,
+     5,
+     8,
+     9
+    ],
+    "round_trip": true
+   },
+   "U5 volume mode": {
+    "ids": [
+     0,
+     14,
+     15,
+     16,
+     10,
+     5,
+     8,
+     17
+    ],
+    "round_trip": true
+   },
+   "string scale": {
+    "ids": [
+     0,
+     18,
+     19,
+     20,
+     12,
+     5,
+     6,
+     17,
+     5,
+     8,
+     17,
+     5,
+     21,
+     22
+    ],
+    "round_trip": true
+   }
+  },
+  "table": [
+   {
+    "id": 0,
+    "token": "Eq/2",
+    "kind": "OPERATOR"
+   },
+   {
+    "id": 1,
+    "token": "C",
+    "kind": "SYMBOL"
+   },
+   {
+    "id": 2,
+    "token": "Mul/4",
+    "kind": "OPERATOR"
+   },
+   {
+    "id": 3,
+    "token": "1/32",
+    "kind": "NUMBER"
+   },
+   {
+    "id": 4,
+    "token": "chi",
+    "kind": "SYMBOL"
+   },
+   {
+    "id": 5,
+    "token": "Pow/2",
+    "kind": "OPERATOR"
+   },
+   {
+    "id": 6,
+    "token": "pi",
+    "kind": "CONSTANT"
+   },
+   {
+    "id": 7,
+    "token": "-3",
+    "kind": "NUMBER"
+   },
+   {
+    "id": 8,
+    "token": "Vol",
+    "kind": "SYMBOL"
+   },
+   {
+    "id": 9,
+    "token": "-1",
+    "kind": "NUMBER"
+   },
+   {
+    "id": 10,
+    "token": "m32",
+    "kind": "SYMBOL"
+   },
+   {
+    "id": 11,
+    "token": "C_K",
+    "kind": "SYMBOL"
+   },
+   {
+    "id": 12,
+    "token": "M_P",
+    "kind": "SYMBOL"
+   },
+   {
+    "id": 13,
+    "token": "W0",
+    "kind": "SYMBOL"
+   },
+   {
+    "id": 14,
+    "token": "m_vol",
+    "kind": "SYMBOL"
+   },
+   {
+    "id": 15,
+    "token": "Mul/3",
+    "kind": "OPERATOR"
+   },
+   {
+    "id": 16,
+    "token": "0.348",
+    "kind": "NUMBER"
+   },
+   {
+    "id": 17,
+    "token": "-1/2",
+    "kind": "NUMBER"
+   },
+   {
+    "id": 18,
+    "token": "M_s",
+    "kind": "SYMBOL"
+   },
+   {
+    "id": 19,
+    "token": "Mul/5",
+    "kind": "OPERATOR"
+   },
+   {
+    "id": 20,
+    "token": "1/2",
+    "kind": "NUMBER"
+   },
+   {
+    "id": 21,
+    "token": "g_s",
+    "kind": "SYMBOL"
+   },
+   {
+    "id": 22,
+    "token": "1/4",
+    "kind": "NUMBER"
+   }
+  ]
+ },
+ "speed_3dial": {
+  "naive": 0.8638126850128174,
+  "v1": 0.11208677291870117,
+  "v2": 0.0035486221313476562,
+  "v2_vs_naive": 243.42199677506048,
+  "v2_vs_v1": 31.585998387530235,
+  "same_answer": true
+ },
+ "reverse_v2": {
+  "equation": "0.00100778 * chi^1 * Vol^-1",
+  "exps": {
+   "chi": 1.0,
+   "Vol": -1.0,
+   "g_s": 0.0
+  },
+  "const": 0.001007784171726819,
+  "score_bits": 73.58094744627444,
+  "control_best_bits": 303047.65763682866,
+  "look_elsewhere_p": 0.0196078431372549,
+  "arrangements": 1331,
+  "verdict": "REAL PATTERN"
+ },
+ "stress_4dial": {
+  "seconds": 0.048252105712890625,
+  "equation": "0.00100778 * chi^1 * Vol^-1",
+  "exps": {
+   "chi": 1.0,
+   "Vol": -1.0,
+   "g_s": 0.0,
+   "W0": 0.0
+  },
+  "const": 0.001007784171726819,
+  "score_bits": 73.58094744627444,
+  "control_best_bits": 303047.65763682866,
+  "look_elsewhere_p": 0.0196078431372549,
+  "arrangements": 14641,
+  "verdict": "REAL PATTERN"
+ },
+ "null_v2": {
+  "equation": "0.0010193",
+  "exps": {
+   "chi": 0.0,
+   "Vol": 0.0,
+   "g_s": 0.0
+  },
+  "const": 0.0010192952566758665,
+  "score_bits": 453736.1218030249,
+  "control_best_bits": 392330.4637993597,
+  "look_elsewhere_p": 0.7843137254901961,
+  "arrangements": 1331,
+  "verdict": "NOT BEYOND CHANCE"
+ },
+ "constant": {
+  "fitted": 0.001007784171726819,
+  "form": "1/8 * pi^-3 * 2^-2",
+  "value": 0.0010078604510374842,
+  "rel": 7.568439716698627e-05,
+  "bits": 12.2,
+  "control": {
+   "bits": 12.2,
+   "p": 0.417910447761194
+  }
+ }
+}
