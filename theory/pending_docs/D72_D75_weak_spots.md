@@ -27425,3 +27425,14 @@ slow exponential — so the switch-on might be the recombination itself rather t
 wall (y = sqrt3 = the level-3 Fricke point, D2466) rather than at rho.
 Owed: settle the y convention; the spectrum of b-c / b-d states that recombine (Higgs or not); a locked toy run with a step/kink at y = sqrt3 in place of the
 exp ramp. HYPOTHESIS, not a result.
+
+## D2473 (29 Nov 2026) — Danny's zoom-out: each change of geometry is constituents gathering into a new particle [CENTRE, IDEA; reasoning + one fact from the builder]
+Danny (05:31): "Zoom out each evolution of geometry is the quarks gathering making new particle." Standard physics that matches the picture: (i) at a wall of
+marginal stability the BPS spectrum jumps — bound states of branes form or fall apart (D-brane bound states); (ii) brane recombination is the condensation of the
+open string stretched between the two stacks (a charged field at their intersection), i.e. the matter that lives between them gathers and the two branes become
+one; (iii) a hidden-group condensate is the confining version (QCD-like gathering). [General statements from memory, no source fetched this cycle.]
+Fact (builder, D2461/D2464): in the published Z6' SM only stack b has a shape-dependent phase, so along our roll there is exactly ONE such wall (at varrho = 1/2) —
+one "gathering" event, involving the states at b's intersections (b-c, b-d, b-b': Higgs / lepton sector), not the quarks at a-b.
+Caveat: the visible quarks are a-b strings; the gathering at this wall is of b's partners. Whether more walls (more gatherings) appear depends on the model.
+Testable form: count walls along the roll path per model and list which intersection states condense at each; a model whose walls line up with the epochs
+(end of inflation, reheating, EW) would turn "evolution of geometry" into a spectrum timeline. HYPOTHESIS.
