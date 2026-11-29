@@ -27493,3 +27493,12 @@ Status: an ABb builder now needs only the exceptional-cycle tables at b = 1/2 (t
 in the chunks read (0-500k of 1.04M). The usual practice (from memory, NOT applied) is to use the tilted torus's effective wrapping (n3, M3 = 2 m3 + n3, D2477) in the
 parity table — not safe to assume for the exceptional signs. The arXiv TeX source (used for D2147, tar SHA-256 631a85bb...) has the tables verbatim; re-downloading it
 needs Danny's OK. The ABb builder is blocked on this one input.
+
+## D2479 (29 Nov 2026, pp) — 1109.3192 eq. 80: S ~ e^(-phi4)/sqrt r, U ~ e^(-phi4) sqrt r on Z6'; with S held fixed, U is linear in the T3 radius ratio — D2467/D2468's premise checks out [CENTRE, LITERATURE + reasoning; 1 fetch]
+Source: arXiv:1109.3192 eq. 80 (Z6' and Z2xZ6'): S ~ e^(-phi_4)/sqrt(r), U ~ e^(-phi_4) sqrt(r), "r is the ratio of radii on the one two-torus where only a Z2
+symmetry acts" (T3); eq. 81: Re f ~ (1/(k c)) (S X0 - U X1), X0, X1 in table 34 (app. B.2, not reached). Real parts geometric, imaginary parts axions (sec. 3.2.1).
+Reasoning: U / S = r, so if S is fixed (the record's premise, D929/D2460a: flux / racetrack fix S, the shape rolls) then U = S r is linear in r, and every coupling
+1/g^2 = (S/(k c))(X0 - r X1) is linear in the rolling ratio — exactly D2467's "1/alpha proportional to y" (plus a constant X0-part, which D2468 showed does not
+help). Had phi_4 been held instead, U ~ sqrt r and D2467's ratios would change by ~2 (the slope requirement would relax to ~0.14-0.22) — so the premise matters
+and is now tied to "S fixed". Whether r = R2/R1 or R1/R2 (D2470's two columns, D2472's wall crossing) is defined in app. B — still open.
+Sources: arXiv:1109.3192.
