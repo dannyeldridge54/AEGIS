@@ -28201,3 +28201,19 @@ the PRIMARY source (that reading stays as an alternative; both give C > 0 only f
 sharp requirement on the missing fold (D2536): a CY (or F-theory base) with small positive Euler number (h11 slightly above h21). Caveats: the M_s-volume formula and the BBHL
 normalisation are from memory; g_s ~ 1 at rho is outside the regime where BBHL is controlled (C13). The pass criterion is weak (a wide range); the content is the integer.
 V4: function DERIVED (standard correction), size TIED to chi and Vol (chi ~ 4-14). V5: prefactor still not derived, but its volume is now the same Vol.
+
+## D2538 (29 Nov 2026, Sets 5 + 6 — V10, V6/V7 literature) — the dark-matter mass stays an input (its home is a stretched-string state whose mass is a free brane distance); and the one missing fold now has a sign tension: the tilt needs chi > 0, but every published chiral global model with stabilised volume found so far has chi < 0 [CENTRE, REASONING + LITERATURE; 1 search + 1 fetch; no computation]
+**Set 5, V10 (dark matter).** In the D2529 home (a filler pair moved off its O7-plane -> dark U(1)), the lightest dark-charged state is a string stretched between the pair and its image
+or a filler-group bound state; its mass is set by the off-plane distance (an open-string modulus), not by anything computed. So 12.8 GeV (D2318) has a HOME TYPE but its value is
+INPUT-like (it would need the distance ~1e-15 of the string length if it is the stretched state; a confining filler group would instead need its own scale). V10: CANDIDATE home,
+mass INPUT. No lock was spent (nothing to compute without a modulus value).
+**Set 6, V6/V7 + the D2536/D2537 requirement (literature).** arXiv:2106.11964 (global chiral MSSM from D3s at a dP5 singularity, LVS + T-brane de Sitter): CY with
+(h11, h21) = (4, 52), chi = -96; its E3-instantons are required to have "zero chiral modes" with the D7s (flux pullback zero) — the same cure as D2536. arXiv:1110.3333: K3-fibred
+h11 = 4 examples. LVS needs xi > 0, i.e. chi < 0 (standard, from memory).
+**Tension found (TENSION, not FAIL).** D2537's tilt sign needs chi > 0 (xi < 0) in K = -2 ln(Vol + xi/2); the LVS class — where all the chiral, condensate-safe global models found so
+far live — needs chi < 0. v6 holds its volume with a racetrack/copy (KKLT-like), which does NOT require chi < 0, so the tension is "no published example", not a no-go. If the BBHL
+sign or the e^K-factor reading in D2537 were flipped (both from memory), the tension would turn into agreement with chi ~ -4 to -14 — so this sign is the first thing to verify
+against the source (BBHL hep-th/0204254).
+**The missing object, now fully specified (one line):** a CY / F-theory fold with chi = +4..+14 (or -4..-14 if the sign check flips), Vol ~ 1e4, the published magnetised-D7 MSSM
+stacks, a hidden stack on a divisor with no chiral intersection and tau-dependent flux, and a constant-coupling fibre at rho at the end of the roll.
+Sources: arXiv:2106.11964, arXiv:1110.3333, arXiv:0908.1784 (search pointer).

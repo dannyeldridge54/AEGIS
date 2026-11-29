@@ -564,6 +564,6 @@ One set = one lock, one run, one D-note. The plan stops on its own only for: a d
 | 3 | V3 rest | hidden-sector flavours | DONE (D2535): RISK — N_f = N_c = 4; hold needs a non-Higgs flavour mass (new set 3b) |
 | 3b | C10/V3 | a mass source for the hidden flavours | DONE (D2536): known obstruction (1110.3333); cure = hidden stack on a del Pezzo divisor with no chiral visible intersection -> needs a CY/F-theory fold, not the torus; V6, V7 and the hold now point at ONE missing geometry |
 | 4 | V4, V5 | the tilt's size; plateau prefactor | DONE (D2537): tilt = alpha'^3 factor, chi = 4-14 at Vol ~ 1.1e4; prefactor still open |
-| 5 | V10 | dark-matter mass from the off-plane filler pair | queued |
-| 6 | V6, V7 | literature: constant-coupling fibre at rho with a rolling start | queued (literature only) |
-| 7 | V12 | independent referee pass | needs Danny's OK (one background agent) |
+| 5 | V10 | dark-matter mass | DONE (D2538): home type = stretched/filler state; mass INPUT (free brane distance) |
+| 6 | V6, V7 | literature on the one missing fold | DONE (D2538): TENSION — tilt needs chi > 0, published chiral LVS models have chi < 0 (sign from memory: verify vs hep-th/0204254) |
+| 7 | V12 | independent referee pass | RUNNING (Danny 08:05: "do it all") |
