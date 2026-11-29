@@ -32,8 +32,27 @@ RUNS = [
  ('D2575', 'hold / positive space', 'positive layer', 'PREREG_D2575_POSITIVE_SPACE_ENGINE', 'positive_space_d2575', 'STOPPED (Danny)'),
  ('D2576', 'four-engine system', 'forward/backward/reverse', 'PREREG_D2576_FOUR_ENGINE', 'four_engine_d2576', 'SAME-RESULTS; hold CONDITIONAL-PASS (analytic)'),
  ('D2577', 'outside-in / registry / checklist', 'outer layers inward', 'PREREG_D2577_OUTSIDE_IN', 'outside_in_d2577', 'PASS; new TENSION: volume modulus below BBN'),
+ ('D2585', 'radiation', 'gravitino scan', 'PREREG_D2585_GRAVITINO_SCAN', 'gravitino_scan_d2585', 'axion channel >= 0.31'),
+ ('D2586', 'helix bracket', 'endpoints', 'PREREG_D2586_HELIX_BRACKET', 'helix_bracket_d2586', 'ENDPOINTS-FOUND'),
+ ('D2587', 'full web', 'coupled web', 'PREREG_D2587_FULL_WEB', 'full_web_d2587', 'NOT-CLOSED (one combination)'),
+ ('D2588', 'centre engines', 'X, A, F', 'PREREG_D2588_CENTRE_ENGINES', 'centre_engines_d2588', 'NOT-CLOSED'),
+ ('D2589', 'cascade', '13-point cascade', 'PREREG_D2589_CASCADE_13', 'cascade13_d2589', 'PATTERN'),
+ ('D2593', 'vortex math (parked)', 'dual engine', 'PREREG_D2593_VORTEX_DUAL_ENGINE', 'vortex_dual_d2593', 'MAPS-EXACTLY'),
+ ('D2594', 'hold / phi0', 'phi0 + baryogenesis', 'PREREG_D2594_PHI0_BARYO', 'phi0_baryo_d2594', 'phi0 ~ M_P; ROUTE-CLOSED'),
+ ('D2595', 'ladder', '17 layers', 'PREREG_D2595_FULL_LADDER', 'full_ladder_d2595', 'SUPERSEDED (D2601a)'),
+ ('D2596', 'ladder', 'sets 5-8', 'PREREG_D2596_SETS_5_8', 'sets5_8_d2596', 'SUPERSEDED (D2601a)'),
+ ('D2597', 'ladder', 'EFT control', 'PREREG_D2597_EFT_CONTROL', 'eft_control_d2597', 'SUPERSEDED (D2601a)'),
+ ('D2598', 'ladder', 'soft Majorana', 'PREREG_D2598_SOFT_MAJORANA', 'soft_majorana_d2598', 'SUPERSEDED (D2598a/D2601a)'),
+ ('D2599', 'ladder', 'post-referee', 'PREREG_D2599_POST_REFEREE', 'post_referee_d2599', 'SUPERSEDED (D2599a)'),
+ ('D2600', 'hold / start', 'hand-over start', 'PREREG_D2600_HANDOVER_START', 'handover_start_d2600', 'WITHDRAWN (D2600a)'),
+ ('D2601', 'hold / requirement', 'modulus fraction', 'PREREG_D2601_MODULUS_FRACTION_REQ', 'modulus_fraction_d2601', 'REQUIREMENT-STATED (referee BALANCED)'),
+ ('D2602', 'hold / centre', 'joint potential', 'PREREG_D2602_CENTRE_JOINT_POTENTIAL', 'joint_potential_d2602', 'WITHDRAWN (D2602a)'),
+ ('D2603', 'hold / barrier', 'volume during inflation', 'PREREG_D2603_VOLUME_BARRIER', 'volume_barrier_d2603', 'NOT-HELD (D2603b)'),
+ ('D2604', 'hold / routes', 'routes 1 and 2', 'PREREG_D2604_VOLUME_HOLD_ROUTES', 'volume_routes_d2604', 'Route 1 HELD-ALIGNED (D2604b)'),
+ ('D2605', 'hold / flip-flop', 'flip-flop engine', 'PREREG_D2605_FLIPFLOP_ENGINE', 'flipflop_d2605', 'RUNNING'),
+ ('D2608', 'hold / volume-bracket', 'zero bracket', 'PREREG_D2608_ZERO_BRACKET', 'zero_bracket_d2608', 'BRACKET-NEEDS-n_X=2'),
 ]
-HYP = ['H-D2555', 'H-D2558', 'H-D2560', 'H-D2561', 'H-D2566', 'H-D2570', 'H-D2572', 'H-D2573', 'H-D2578']
+HYP = ['H-D2555', 'H-D2558', 'H-D2560', 'H-D2561', 'H-D2566', 'H-D2570', 'H-D2572', 'H-D2573', 'H-D2578', 'H-D2582', 'H-D2590', 'H-D2591', 'H-D2592', 'H-D2593', 'H-D2605', 'H-D2606', 'H-D2607', 'H-D2608']
 def find(name, folder):
     if not name: return None
     for d, _, fs in os.walk(os.path.join(ROOT, folder)):

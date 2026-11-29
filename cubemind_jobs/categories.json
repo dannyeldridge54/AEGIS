@@ -1,10 +1,87 @@
-{"categories": {
- "geometry/shapes": {"desc": "Calabi-Yau shapes grown by the engine", "parent": "geometry", "points_to": ["cy_index_v1.json"]},
- "geometry/strings": {"desc": "strings of the coupling torus at rho and i (the end-cache index)", "parent": "geometry", "points_to": ["index_rho.jsonl", "index_i.jsonl"]},
- "engine/four": {"desc": "the four-engine system N, D, V, P and its fixed point", "parent": "engine", "points_to": ["fixed_point.json"]},
- "field/particles": {"desc": "every particle with symmetry, origin, numbers", "parent": "field", "points_to": ["field_registry_v2.json"]},
- "field/timeline": {"desc": "when each particle condenses", "parent": "field", "points_to": ["field_timeline_v1.json"]},
- "hold": {"desc": "holding the volume (the one failing link)", "parent": "engine", "points_to": []},
- "primes/strings": {"desc": "prime and Mersenne strings on the lattices", "parent": "primes", "points_to": ["index_rho.jsonl", "index_i.jsonl"]},
- "hypothesis": {"desc": "Danny's hypotheses; never promoted without a locked test with a null", "parent": null, "points_to": []}
-}}
+{
+ "categories": {
+  "geometry/shapes": {
+   "desc": "Calabi-Yau shapes grown by the engine",
+   "parent": "geometry",
+   "points_to": [
+    "cy_index_v1.json"
+   ]
+  },
+  "geometry/strings": {
+   "desc": "strings of the coupling torus at rho and i (the end-cache index)",
+   "parent": "geometry",
+   "points_to": [
+    "index_rho.jsonl",
+    "index_i.jsonl"
+   ]
+  },
+  "engine/four": {
+   "desc": "the four-engine system N, D, V, P and its fixed point",
+   "parent": "engine",
+   "points_to": [
+    "fixed_point.json"
+   ]
+  },
+  "field/particles": {
+   "desc": "every particle with symmetry, origin, numbers",
+   "parent": "field",
+   "points_to": [
+    "field_registry_v2.json"
+   ]
+  },
+  "field/timeline": {
+   "desc": "when each particle condenses",
+   "parent": "field",
+   "points_to": [
+    "field_timeline_v1.json"
+   ]
+  },
+  "hold": {
+   "desc": "holding the volume (the one failing link)",
+   "parent": "engine",
+   "points_to": []
+  },
+  "primes/strings": {
+   "desc": "prime and Mersenne strings on the lattices",
+   "parent": "primes",
+   "points_to": [
+    "index_rho.jsonl",
+    "index_i.jsonl"
+   ]
+  },
+  "hypothesis": {
+   "desc": "Danny's hypotheses; never promoted without a locked test with a null",
+   "parent": null,
+   "points_to": []
+  },
+  "hold/requirement": {
+   "desc": "modulus energy-fraction requirement after inflation (D2601)",
+   "parent": "hold",
+   "points_to": [
+    "d2601_modulus_fraction.json"
+   ]
+  },
+  "hold/barrier": {
+   "desc": "overall volume during inflation vs the two-term barrier (D2603b, D2604b)",
+   "parent": "hold",
+   "points_to": [
+    "d2603_volume_barrier.json",
+    "d2604b_volume_routes.json"
+   ]
+  },
+  "hold/flip-flop": {
+   "desc": "volume released from the Kahler-coupled inflation hold into the late hold; wave + mirror (D2605)",
+   "parent": "hold",
+   "points_to": [
+    "d2605_flipflop.json"
+   ]
+  },
+  "hold/volume-bracket": {
+   "desc": "the zero bracket: inflation-energy volume push cancelled, bond centred on the late minimum (D2608)",
+   "parent": "hold",
+   "points_to": [
+    "d2608_zero_bracket.json"
+   ]
+  }
+ }
+}

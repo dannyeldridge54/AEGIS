@@ -28977,3 +28977,17 @@ What is missing (the gap the pattern shows): v6 has the three holds as separate 
  (3) the link between the visible cycle and the volume (D2602a), (4) the post-uplift volume shift 1.11e4 -> 1.40-1.92e4 (D2603b), (5) the two different couplings (hold wants g_s ~ 0.23, inflaton at rho g_s = 1.155).
  All five are entries of ONE object: a single Kahler potential K(T_b, T_vis, tau, X) (+ W) from which all three holds follow. If the pairing (alignment) comes out of that K instead of being tuned, the helix
  picture is realised in the model. Next lock proposed: build that K (LVS-type -2 ln(Vol + xi/2) + visible-cycle racetrack + K_X = |X|^2 (1 - beta ln Vol)) and compute all minima together.
+
+## D2608 (CENTRE) — the zero bracket (PREREG_D2608_ZERO_BRACKET): Danny's "0 in parentheses" read as the inflation energy's volume push cancelled (e^K x 1/K_XXbar volume-blind) with the bond centred on the late minimum
+Static inflation-time engine on the D2603b potential (x_min = 1.92e4); p = 2 - n_X (inflation energy ∝ Vol^-p); bond beta; 60 cases, each hashed and filed under hold/volume-bracket.
+ Held AND aligned at ALL three masses (5e12, 8.5e13, 1.41e15 GeV): only p = 0 (any beta, incl. beta = 0) — the volume sits exactly at its late minimum during inflation (misalignment 0), mass^2/H^2 = 0 (beta = 0) to 30 (beta = 5).
+ With a push (p > 0) the bond must pull it back: passes at 8.5e13 only for p <= 2/3 with beta = 5; at 1.41e15 for p <= 4/3 with beta >= 1.5 and even p = 2 with beta = 5; never at 5e12 (the light end's 1.3% tolerance).
+Verdict: BRACKET-NEEDS-n_X=2 — the bracket closes everywhere only if the inflation field's Kahler metric scales as Vol^-2 (so its energy is volume-blind). Natural matter metrics (n_X ~ 1/3-2/3) do not give that;
+ v6's plateau V_inf = A M_s^4 is the p = 2 case (G5: passes only at the heavy end with a strong bond). Requirement for the model: n_X = 2 (derive), or the heavy end m3/2 ~ 1e15 with beta >= 1.5-5.
+Indexing: categories hold/requirement, hold/barrier, hold/flip-flop, hold/volume-bracket added to cubemind_jobs/categories.json; runs D2585-D2608 added to geometry/engine_runs_catalog.json (49 runs, 38 categories).
+
+## H-D2608 (HYPOTHESIS, Danny 12:25-12:26) — the centre as "(0)", or "1 >= / negative", or a sign that flip-flops per section
+Danny: it would be like a 0, or a flip-flop with parentheses around it; like 1 equal-or-greater / negative; or it flip-flops per section.
+ Reading 1 (run, D2608): (0) = the two factors of the inflation energy cancel their volume dependence -> volume-blind (needs n_X = 2).
+ Reading 2 (test idea, not run): the push alternates sign section by section (outward in one block, inward in the next, p -> -p), so the volume sees zero net push over each pair of sections —
+ the same p = 0 on average without n_X = 2. Test: D2605's engine with p(N) switching sign every Delta N e-folds; goalposts as D2605; pass if held and aligned at all three masses.

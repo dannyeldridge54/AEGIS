@@ -355,6 +355,237 @@
    ],
    "verdict": "PASS; new TENSION: volume modulus below BBN",
    "hash": "3c620ff71afb"
+  },
+  {
+   "id": "D2585",
+   "category": "radiation",
+   "title": "gravitino scan",
+   "lock": "field_tests/rules/PREREG_D2585_GRAVITINO_SCAN.md",
+   "script": "tools/rings/gravitino_scan_d2585.py",
+   "results": [
+    "field_tests/results/d2585_gravitino_scan.json"
+   ],
+   "verdict": "axion channel >= 0.31",
+   "hash": "836c4140afca"
+  },
+  {
+   "id": "D2586",
+   "category": "helix bracket",
+   "title": "endpoints",
+   "lock": "field_tests/rules/PREREG_D2586_HELIX_BRACKET.md",
+   "script": "tools/rings/helix_bracket_d2586.py",
+   "results": [
+    "field_tests/results/d2586_helix_bracket.json"
+   ],
+   "verdict": "ENDPOINTS-FOUND",
+   "hash": "ccca89ee7271"
+  },
+  {
+   "id": "D2587",
+   "category": "full web",
+   "title": "coupled web",
+   "lock": "field_tests/rules/PREREG_D2587_FULL_WEB.md",
+   "script": "tools/rings/full_web_d2587.py",
+   "results": [
+    "field_tests/results/d2587_full_web.json"
+   ],
+   "verdict": "NOT-CLOSED (one combination)",
+   "hash": "620b9b74a8bd"
+  },
+  {
+   "id": "D2588",
+   "category": "centre engines",
+   "title": "X, A, F",
+   "lock": "field_tests/rules/PREREG_D2588_CENTRE_ENGINES.md",
+   "script": "tools/rings/centre_engines_d2588.py",
+   "results": [
+    "field_tests/results/d2588_centre_engines.json"
+   ],
+   "verdict": "NOT-CLOSED",
+   "hash": "246f4bf79b46"
+  },
+  {
+   "id": "D2589",
+   "category": "cascade",
+   "title": "13-point cascade",
+   "lock": "field_tests/rules/PREREG_D2589_CASCADE_13.md",
+   "script": "tools/rings/cascade13_d2589.py",
+   "results": [
+    "field_tests/results/d2589_cascade13.json"
+   ],
+   "verdict": "PATTERN",
+   "hash": "7baa9ba317c3"
+  },
+  {
+   "id": "D2593",
+   "category": "vortex math (parked)",
+   "title": "dual engine",
+   "lock": "field_tests/rules/PREREG_D2593_VORTEX_DUAL_ENGINE.md",
+   "script": "tools/vortex_dual_d2593.py",
+   "results": [
+    "field_tests/results/d2593_vortex_dual.json"
+   ],
+   "verdict": "MAPS-EXACTLY",
+   "hash": "77dbd727d675"
+  },
+  {
+   "id": "D2594",
+   "category": "hold / phi0",
+   "title": "phi0 + baryogenesis",
+   "lock": "field_tests/rules/PREREG_D2594_PHI0_BARYO.md",
+   "script": "tools/rings/phi0_baryo_d2594.py",
+   "results": [
+    "field_tests/results/d2594_phi0_baryo.json"
+   ],
+   "verdict": "phi0 ~ M_P; ROUTE-CLOSED",
+   "hash": "bd0a9102a41d"
+  },
+  {
+   "id": "D2595",
+   "category": "ladder",
+   "title": "17 layers",
+   "lock": "field_tests/rules/PREREG_D2595_FULL_LADDER.md",
+   "script": "tools/rings/full_ladder_d2595.py",
+   "results": [
+    "field_tests/results/d2595_full_ladder.json"
+   ],
+   "verdict": "SUPERSEDED (D2601a)",
+   "hash": "5079d93950db"
+  },
+  {
+   "id": "D2596",
+   "category": "ladder",
+   "title": "sets 5-8",
+   "lock": "field_tests/rules/PREREG_D2596_SETS_5_8_DEVIATIONS.md",
+   "script": "tools/rings/sets5_8_d2596.py",
+   "results": [
+    "field_tests/results/d2596_edges.json",
+    "field_tests/results/d2596_sets5_8.json"
+   ],
+   "verdict": "SUPERSEDED (D2601a)",
+   "hash": "4e6ed25c8e36"
+  },
+  {
+   "id": "D2597",
+   "category": "ladder",
+   "title": "EFT control",
+   "lock": "field_tests/rules/PREREG_D2597_EFT_CONTROL.md",
+   "script": "tools/rings/eft_control_d2597.py",
+   "results": [
+    "field_tests/results/d2597_eft_control.json"
+   ],
+   "verdict": "SUPERSEDED (D2601a)",
+   "hash": "84766e550e03"
+  },
+  {
+   "id": "D2598",
+   "category": "ladder",
+   "title": "soft Majorana",
+   "lock": "field_tests/rules/PREREG_D2598_SOFT_MAJORANA.md",
+   "script": "tools/rings/soft_majorana_d2598.py",
+   "results": [
+    "field_tests/results/d2598_soft_majorana.json"
+   ],
+   "verdict": "SUPERSEDED (D2598a/D2601a)",
+   "hash": "a66801fd38a5"
+  },
+  {
+   "id": "D2599",
+   "category": "ladder",
+   "title": "post-referee",
+   "lock": "field_tests/rules/PREREG_D2599_POST_REFEREE.md",
+   "script": "tools/rings/post_referee_d2599.py",
+   "results": [
+    "field_tests/results/d2599_post_referee.json"
+   ],
+   "verdict": "SUPERSEDED (D2599a)",
+   "hash": "3f0a65fbf541"
+  },
+  {
+   "id": "D2600",
+   "category": "hold / start",
+   "title": "hand-over start",
+   "lock": "field_tests/rules/PREREG_D2600_HANDOVER_START.md",
+   "script": "tools/rings/handover_start_d2600.py",
+   "results": [
+    "field_tests/results/d2600_handover_start.json"
+   ],
+   "verdict": "WITHDRAWN (D2600a)",
+   "hash": "a9ead1ef2467"
+  },
+  {
+   "id": "D2601",
+   "category": "hold / requirement",
+   "title": "modulus fraction",
+   "lock": "field_tests/rules/PREREG_D2601_MODULUS_FRACTION_REQ.md",
+   "script": "tools/rings/modulus_fraction_d2601.py",
+   "results": [
+    "field_tests/results/d2601_modulus_fraction.json"
+   ],
+   "verdict": "REQUIREMENT-STATED (referee BALANCED)",
+   "hash": "f4467521f295"
+  },
+  {
+   "id": "D2602",
+   "category": "hold / centre",
+   "title": "joint potential",
+   "lock": "field_tests/rules/PREREG_D2602_CENTRE_JOINT_POTENTIAL.md",
+   "script": "tools/bridge/joint_potential_d2602.py",
+   "results": [
+    "field_tests/results/d2602_joint_handover.json",
+    "field_tests/results/d2602_joint_potential.json"
+   ],
+   "verdict": "WITHDRAWN (D2602a)",
+   "hash": "bb8608cab949"
+  },
+  {
+   "id": "D2603",
+   "category": "hold / barrier",
+   "title": "volume during inflation",
+   "lock": "field_tests/rules/PREREG_D2603_VOLUME_BARRIER.md",
+   "script": "tools/bridge/volume_barrier_d2603.py",
+   "results": [
+    "field_tests/results/d2603_volume_barrier.json"
+   ],
+   "verdict": "NOT-HELD (D2603b)",
+   "hash": "219bc521a387"
+  },
+  {
+   "id": "D2604",
+   "category": "hold / routes",
+   "title": "routes 1 and 2",
+   "lock": "field_tests/rules/PREREG_D2604_VOLUME_HOLD_ROUTES.md",
+   "script": "tools/bridge/volume_routes_d2604.py",
+   "results": [
+    "field_tests/results/d2604_volume_routes.json",
+    "field_tests/results/d2604b_volume_routes.json"
+   ],
+   "verdict": "Route 1 HELD-ALIGNED (D2604b)",
+   "hash": "a8851b986336"
+  },
+  {
+   "id": "D2605",
+   "category": "hold / flip-flop",
+   "title": "flip-flop engine",
+   "lock": "field_tests/rules/PREREG_D2605_FLIPFLOP_ENGINE.md",
+   "script": "tools/bridge/flipflop_d2605.py",
+   "results": [
+    "field_tests/results/d2605_flipflop.json"
+   ],
+   "verdict": "RUNNING",
+   "hash": "3a64768cb0c5"
+  },
+  {
+   "id": "D2608",
+   "category": "hold / volume-bracket",
+   "title": "zero bracket",
+   "lock": "field_tests/rules/PREREG_D2608_ZERO_BRACKET.md",
+   "script": "tools/bridge/zero_bracket_d2608.py",
+   "results": [
+    "field_tests/results/d2608_zero_bracket.json"
+   ],
+   "verdict": "BRACKET-NEEDS-n_X=2",
+   "hash": "0a32555fb823"
   }
  ],
  "by_category": {
@@ -373,7 +604,8 @@
   "radiation": [
    "D2540",
    "D2541",
-   "D2546"
+   "D2546",
+   "D2585"
   ],
   "dark matter": [
    "D2542",
@@ -435,6 +667,52 @@
   ],
   "outside-in / registry / checklist": [
    "D2577"
+  ],
+  "helix bracket": [
+   "D2586"
+  ],
+  "full web": [
+   "D2587"
+  ],
+  "centre engines": [
+   "D2588"
+  ],
+  "cascade": [
+   "D2589"
+  ],
+  "vortex math (parked)": [
+   "D2593"
+  ],
+  "hold / phi0": [
+   "D2594"
+  ],
+  "ladder": [
+   "D2595",
+   "D2596",
+   "D2597",
+   "D2598",
+   "D2599"
+  ],
+  "hold / start": [
+   "D2600"
+  ],
+  "hold / requirement": [
+   "D2601"
+  ],
+  "hold / centre": [
+   "D2602"
+  ],
+  "hold / barrier": [
+   "D2603"
+  ],
+  "hold / routes": [
+   "D2604"
+  ],
+  "hold / flip-flop": [
+   "D2605"
+  ],
+  "hold / volume-bracket": [
+   "D2608"
   ]
  },
  "hypotheses": [
@@ -446,7 +724,16 @@
   "H-D2570",
   "H-D2572",
   "H-D2573",
-  "H-D2578"
+  "H-D2578",
+  "H-D2582",
+  "H-D2590",
+  "H-D2591",
+  "H-D2592",
+  "H-D2593",
+  "H-D2605",
+  "H-D2606",
+  "H-D2607",
+  "H-D2608"
  ],
  "data_stores": [
   "geometry/cy_library_v1.json",
