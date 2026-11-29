@@ -28658,3 +28658,14 @@ Connection graph of the field (points = particles + fields, strings = particle-f
 Cumulative points 2, 6, 21, 30, 30: Danny's 3 -> 4 -> 5 step does not appear as a run; the counts 2, 3, 5, 7, 11, 13, 41 do appear as layer counts (catalogued, not scored — no null; the counts depend on
 how the registry groups particles, e.g. "squarks, sleptons" as one row). Lattice strings by orientation (D2568): every pulse has equal + and - ends (the (m,n) <-> (-m,-n) pairing), e.g. pulse 14:
 536,903,680 each. Stored in field_tests/results/d2577_outside_in.json.
+
+## D2579 (29 Nov 2026) — CubeMind on the PC runs three new locked research jobs, given priority, and all PASS: the four-engine fixed point is re-derived independently, the whole string field is mapped into an end-cache index, and every Mersenne prime is a prime string at rho and never a string at i [CENTRE, COMPUTED on Danny's PC by CubeMind's research runner; jobs in cubemind_jobs/ and Desktop\CubeMind_App\data\research\inbox]
+cm_four_engine PASS: N, D, P re-derived in pure Python on the PC; Delta N_eff 0.134055411002 (err 5e-13), eps 8.0814e-8, Vol 11111.72, M_s 6.75e15 GeV (all to <= 6e-14); CMB clean; forward and
+backward orders identical.
+cm_field_map PASS: 2 x 1,050,624 strings (reach 512, rho and i) each with a hash, orientation, norm, primitive / prime / Mersenne flags -> index_rho.jsonl, index_i.jsonl (end-cache index); + and -
+strings equal at both knots; the Eisenstein-prime counts 16, 44, 118, 360, 1134, 3702 reproduce the cloud engine's D2567 exactly (independent replication).
+cm_mersenne_strings PASS (a number-theory fact verified, not a physics result): every Mersenne prime 2^p - 1 with p odd (p = 3, 5, 7, 13, 17, 19, 31; up to 2,147,483,647) is the norm of a prime
+string on the rho lattice (12 solutions each; e.g. 31 = (-6, 1), 2147483647 = (-48511, 4698)), M_2 = 3 is the special ramified string (6 solutions), and NONE is a string at i (0 solutions):
+because 2^p - 1 = 1 (mod 3) and = 3 (mod 4) for odd p. Reading for H-D2558 / H-D2570 / H-D2578 (interpretation): in this field the Mersenne primes are real strings at the knot where the roll
+ends (rho, the Z3 point) and absent at the other knot (i) — a structural link between the prime sequence and the field's vacuum, true for ALL Mersenne primes, not a statistical pattern.
+CubeMind was also given: the four-engine guide (how to use the index, how to add categories, how to add engines as the web grows through the scalar field and time) and categories.json.
