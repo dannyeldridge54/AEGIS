@@ -28432,3 +28432,11 @@ effect (S3) comes from Z3 and Z7 points being common everywhere. Consistent with
 family or another statistic, but any new statistic must be locked before looking.
 **Lowest-h11 shapes** found (fewest moduli): h11 = 1-2, all with large NEGATIVE chi (-200 to -296) — few size moduli means many shape moduli; the UFE's positive small chi needs h11 just above
 h21, which in this family comes at h11 ~ 19.
+
+## H-D2555 (29 Nov 2026, HYPOTHESIS — Danny 08:54-08:56; set aside, not tested) — each geometry axis is the meeting point of a positive and a negative number sequence
+Statement (Danny): each axis of a shape is where a positive and a negative sequence of numbers meet; the quantum pattern is whole numbers split into fractions; a pattern should tie to a shape.
+Mapping to the maths (mine): a shape = 1 split into five charges q_i (sum = 1, the CY condition). Each axis gives a positive sequence {l q_i} and a negative one {-l q_i} = 1 - {l q_i}; they
+meet (both integral) exactly at the steps l where the axis is fixed. Vafa's chi is built from those meetings: each fixed axis contributes (1 - 1/q) = -(1 - q)/q (negative part over
+positive part); singular points = several axes meeting at one step; the mirror swaps the sequences and flips the sign of chi.
+Test to lock later: each shape's meeting pattern (the denominators of its five q) and its true mirror's (dual group); does the UFE window (chi +4..+14) align with the UFE's own meeting
+points 2 (knot i) and 3 (knot rho) beyond the library rate? Also the Egyptian-fraction / Sylvester (2, 3, 7, 43, 1807) structure of the Fermat shapes.
