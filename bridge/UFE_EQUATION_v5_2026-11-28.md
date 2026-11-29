@@ -74,7 +74,7 @@ Four-dimensional N = 1 supergravity on a type IIB six-fold-twisted fold (Z6-II c
 | Neutrino ordering | normal | JUNO / DUNE |
 | Σm_ν | 0.0588 eV | DESI DR3, Euclid |
 | m_ββ | 1.6-3.8 meV | LEGEND-1000, nEXO |
-| r | 4.6-5.4e-4 (flag, D2407: 1.8–2.9e-4 if the literature's joint function applies with torus volume 20–40) | LiteBIRD, CMB-S4 |
+| r | 4.6-5.4e-4 (flag, D2407/D2408: lower by 1–4% if the literature's joint function applies and the paired torus is one of v4's two large ones; 1.8–2.9e-4 only for a torus of volume 20–40, which the dictionary makes unlikely) | LiteBIRD, CMB-S4 |
 | Running; running of running | −1.0e-3; −2.6e-5 | SO / CMB-S4 |
 | Birefringence ratio reionisation/recombination | 0.997-0.999 | LiteBIRD |
 | m_τ | 1776.969 MeV | Belle II |
@@ -182,4 +182,5 @@ The function is a sum over single strings, one per lattice point: E(S, 3/2) = Σ
 - **What the factor is (D2404, by hand):** ν^(−1/2) is the torus's volume in ten-dimensional Einstein units, so the frame-factored function is the joint function PER UNIT VOLUME — E(S,3/2) plus finite-size corrections. The power 1/2 is therefore fixed; what stays assumed is that the energy is built from the per-volume function. The constant c enters as c/volume and does not touch the inflation potential.
 - **Valley potential, computed (D2406, locked, NO ROOM):** with the per-volume function the valley potential has a hump at y = 3.8 (height 1.18) and only 7 e-folds inside it; it differs from our potential by up to 0.72 where the size is order one. The joint function returns our potential only when the torus is large (1% at volume 400), but left to itself it parks the torus at volume 1.5–3. So the size must be held by something other than this function.
 - **Finite-size shift (D2407, locked, LARGE):** size held from outside at volume V; the joint function's finite-size terms lower r by about 11/V of itself and n_s by about 0.1/V: V = 400 → −3.6% in r; V = 40 → −28% (r 2.9e-4, n_s −0.002); V = 20 → −54% (r 1.8e-4, n_s −0.007); V = 5 → fewer than 50 e-folds. The separate-copy container has no such shift, so r discriminates between the two pictures. The forward lock D2343 is unchanged; this is a flag beside it. The dictionary between v4's cycle sizes and V is not worked out.
-- **Being derived next:** that dictionary; then r under each picture in the prediction table; the uniqueness argument for the size's own space; the refit; both sizes with the coupling rolling through the hand-over.
+- **Dictionary (D2408, by hand):** torus area = sqrt(T_j T_k / T_i); v4 fixes only two of the three cycles. If all three are alike (20–40) the tori have volume 3–6 and inflation does not fit; with the record's own total volume 1e4–3e5 two tori are large (r lower by only 1–4%) and the third is far below the string length. Open: which torus pairs with the coupling; what the very small one does.
+- **Being derived next:** the coupling's potential with the size frozen small (volume 0.08, 0.015); the uniqueness argument for the size's own space; the refit; both sizes with the coupling rolling through the hand-over.

@@ -26396,3 +26396,26 @@ them has not been worked out, so I cannot yet say which row of the table v4 sits
 shift by construction — there the coupling's function does not know about the size at all. So r now DISCRIMINATES between the two pictures.
 **Owed:** the dictionary between v4's cycle sizes and V; then one line in the forward-prediction table: r under "joint function" against
 r under "separate copy".
+
+## D2408 (29 Nov 2026) — pp: the dictionary between v4's cycle sizes and the torus volume V of D2407 — it needs the THIRD cycle, which v4 does not fix [CENTRE, BY HAND from the record (lines 20321, 20914, 25166; checklist row B6) + one convention from memory; no search, no run]
+**Dictionary.** On three tori the four-dimensional size fields are the four-cycle volumes, each the product of the areas of the OTHER two tori:
+T_1 = A_2 A_3 and cyclic, so A_i = sqrt(T_j T_k / T_i), and the total volume is sqrt(T_1 T_2 T_3). [Convention, from memory and unchecked: the
+record's sizes (gauge coupling 1/alpha = T_vis + 9 Im S = 20.15 + 7.8 = 28) are Einstein-frame volumes in the same string units as V, up to a
+possible factor 2 from the orientifold.]
+**v4 gives two of the three:** T_vis = 20.15, T_dark = 40.3. The third is not in the record. Two ways to close it:
+| assumption for the third cycle | the three torus areas | total volume | which rows of D2407's table |
+| "all alike": third cycle about 20-40 | about 3, 6, 6 | about 130-180 | V = 3-6: FEWER THAN 50 E-FOLDS — our inflation does not fit at all |
+| the record's own requirement on the total volume, 1e4-3e5 (needed by the tilt dial, row B6) | 250-1,400 and 500-2,700 for two tori; 0.08-0.015 for the third | 1e4-3e5 | two tori are LARGE: r lower by 2-4% and 0.8-2% each [11/V rule]; the third is far below the string length |
+**Reading.**
+1. The joint-function picture and v4 are compatible ONLY in the second case — the one the record already needs for the tilt. That is a consistency
+   point for the big-volume branch and a strike against the "all alike" one.
+2. In that case the finite-size shift from a large torus is a few percent in r: 4.0e-4 x (0.96-0.99), inside the forward lock's own band. The flag
+   in the prediction table (1.8-2.9e-4) applies only if the torus that pairs with the coupling has volume 20-40, which this dictionary makes unlikely.
+3. The price: one torus is 12-70 times SMALLER than the string length. Its effect is not in D2407's table (that table has volumes of 5 and up). In
+   the joint function a very small torus is the corner t = +5 to +8.5, where D2402 found the wall (energy about 3 at t = +4). So everything now
+   hangs on which torus is paired with the coupling, and what the small one does.
+**Not settled, said plainly.** (a) the factor-2 convention; (b) which of the three tori is "the one torus" of the first use (by the one-torus
+rule it is one, not all three); (c) whether, in four dimensions, each torus contributes its own finite-size term (analogy with eight dimensions
+gives no answer).
+**Owed (one locked run):** the coupling's potential with the size frozen SMALL (V = 0.08, 0.015, i.e. t = +5, +8.4): is there a plateau at all,
+and what are n_s and r — so that the table of D2407 covers all three of v4's tori.
