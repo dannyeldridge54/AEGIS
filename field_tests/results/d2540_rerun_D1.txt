@@ -1,0 +1,4 @@
+x=0.722 no_gaugino: ratio 5.13 -> 0.608-0.679 FAIL [(0.608, ['dNeff', 'pull_Yp', 'pull_DH'], 3.9, 3.36, 2.09), (0.679, ['dNeff', 'pull_Yp', 'pull_DH'], 4.31, 3.65, 2.55)]
+x=0.722 gaugino_open: ratio 8.26 -> 0.378-0.422 FAIL [(0.378, ['dNeff', 'pull_Yp'], 2.54, 2.39, 0.56), (0.422, ['dNeff', 'pull_Yp'], 2.8, 2.57, 0.85)]
+x=0.86 no_gaugino: ratio 6.44 -> 0.485-0.541 FAIL [(0.485, ['dNeff', 'pull_Yp'], 3.17, 2.84, 1.28), (0.541, ['dNeff', 'pull_Yp'], 3.5, 3.07, 1.65)]
+x=0.86 gaugino_open: ratio 10.88 -> 0.287-0.320 FAIL [(0.287, ['dNeff'], 2.01, 2.0, -0.06), (0.32, ['dNeff', 'pull_Yp'], 2.2, 2.14, 0.17)]

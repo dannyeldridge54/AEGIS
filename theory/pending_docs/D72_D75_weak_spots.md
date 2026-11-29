@@ -28289,3 +28289,12 @@ Moroi-Randall saturation Y = H/(<sigma v> s) at T_R, <sigma v> = 3e-24 cm^3/s (p
 precedes; m_T = 5.7e12: T_R ~ 1e9) avoid it, but then (D2541) either the D2540 ΔN_eff dilution problem or the no-domination problem applies. So among the three record masses, none gives
 v6 both its extra radiation and a safe LSP — written as one requirement: m_T >~ 1e6-1e7 GeV (T_R >~ GeV, thermal wino), displaced during inflation, with x ~ 1 (undiluted T coupling).
 The gravitino channel (BR ~ 1%, hep-ph/0602081 abstract) is not computed here.
+
+## D2540a (29 Nov 2026, referee round 2 S1/S5) — the Higgs channel is not diluted; corrected x < 1 bands still FAIL
+Ratio = 6x^2 + 2 / 12x^2 + 2 (DEVIATIONS D1; field_tests/results/d2540_rerun_D1.txt). x = 0.722: 0.61-0.68 (no gauginos) / 0.38-0.42 (gauginos open), both FAIL; x = 0.86 (top of the
+x range 0.44-0.86, S5): 0.49-0.54 / 0.29-0.32, both FAIL (the latter by N_eff +2.0-2.2 only). D2540's 0.75-0.84 / 0.43-0.48 were too high; verdicts unchanged: V2 FAIL as v6 stands;
+only x -> 1 with gauginos open passes.
+
+## Referee round 2 — remaining items
+S4 (SUSPECTED, recorded): with W0 != 0 the leading hold term in V may be the cross term W0 A e^{-(2 pi/N) Re f} (linear), not |A|^2 e^{-(4 pi/N) Re f}; then the energy exponent is 2 pi/N
+(pi/2 massive, pi for ADS N_f = 2) and the window verdicts of D2448/D2535a flip. Which term dominates along the roll is now an OPEN item (V17). S2, S3, S6, S7: v6 file and checklist edited.

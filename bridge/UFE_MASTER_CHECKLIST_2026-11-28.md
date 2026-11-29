@@ -542,7 +542,7 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 CONDITIONAL; tilt C, plateau height, lepton/neutrino/quark inputs are FITTED/INPUT; Delta N_eff is a REQUIRED number with a computed source band (D2519). Every engine goal is met (D2517).
 | # | Step to "ready to present" | Status (29 Nov 07:40) |
 | V1 | Every engine goal met with no fitted threshold | DONE (D2517) |
-| V2 | Delta N_eff source computed | FAIL as v6 stands (D2540, after referee R1/R5): branching ratio n-independent (D2519a); bands 0.22-0.25 (PASS, needs gauginos open + undiluted T) / 0.39-0.84 (FAIL); D2533 VOID |
+| V2 | Delta N_eff source computed | FAIL as v6 stands (D2540, after referee R1/R5): branching ratio n-independent (D2519a); bands 0.22-0.25 (PASS, needs gauginos open + undiluted T) / 0.29-0.68 with v6's dilution x = 0.44-0.86 (FAIL, D2540a); D2533 VOID |
 | V3 | Tadpoles, orientifold images, hypercharge, K-theory for v6's brane stacks (magnetised 7-branes / F-theory) | PARTLY: SUSY rule applied (single-torus flux not SUSY -> D2509 d2 withdrawn; v5 stacks kept, D2520); tadpole budget written (D2521); same-direction D7 stacks: |I_ab| = 3 impossible (D2522), |I_ab| = 4 exists but always >= 16 mirror doublets — EXCLUDED (D2523); visible = published magnetised-D7 MSSM hep-th/0412150 (f_1 = T_1 + 9S, g = 3, 3 generations), tadpoles fillable with unfluxed fillers, D3 budget 112 (D2524); hidden U(4) in direction 1 (flux (1,1)): crossings with U(4)_vis non-chiral, with the SU(2)s vector-like (D2525) — consistent at the level of SUSY + tadpoles + chirality; K-theory parity PASS (D2526); U(4) -> U(3) x U(1) by moving one brane on T1, B-L and hypercharge massless (D2527) — V3 CONDITIONAL-PASS; D2535a (referee): SU(2)s are self-image -> N_f = 2 hidden flavours; ADS exponent 2 pi outside the window, meson = bidoublet (RISK); N = 2 sectors (40 pairs) liftable by T1 separation |
 | V4 | Tilt C's size and sign | FUNCTION DERIVED (D2537): the alpha'^3 (BBHL) Kaehler factor with its E(tau,3/2) completion, C = chi/(4(2pi)^3 Vol); size CONSISTENT: Vol ~ 1.0-1.2e4 from the string scale needs chi = 4-14 (small, positive) |
 | V5 | Plateau height V_inf (sets A_s) from the construction | natural size: V_inf = A M_s^4, A = 0.19-0.24 at v4's unification scale (D2528, estimate); prefactor not derived |
@@ -552,7 +552,12 @@ CONDITIONAL; tilt C, plateau height, lepton/neutrino/quark inputs are FITTED/INP
 | V9 | Flavour inputs (Koide, quark spurion, neutrino fluxes) from v6's brane geometry | STRUCTURE FOUND (D2534/D2534a): tree Yukawa RANK 1; one bidoublet -> Y_u = Y_d = Y_e, no CKM at tree level; light masses, mixing, Koide, spurion need corrections — stay INPUT |
 | V10 | Dark sector re-homed without SU(12) (C19), consistent with v6's hidden SU(4) | CANDIDATE: the O7 tadpole fillers (8, 15, 15 unfluxed branes, f = T only) + a dark U(1) from a pair moved off the plane (D2529); DM mass not derived |
 | V11 | One fit card regenerated (GOALPOSTS step 3) and forward predictions locked incl. Delta N_eff (step 4) | DONE: fit card = D2517; forward lock PREREG_D2531_FORWARD_v6 (12 predictions, 2 new) |
-| V12 | Independent referee pass on v6 (fresh context) | OPEN |
+| V12 | Independent referee pass on v6 (fresh context) | ROUND 2 of n: round 1 NOT BALANCED (2 blockers, 5 majors), round 2 NOT BALANCED (1 major S1 fixed D2540a; S2/S3/S6/S7 fixed; S4 -> V17) |
+| V13 | Modulus mass, T_R, which modulus dominates | TABULATED (D2541); domination fails for the inflation-safe mass |
+| V14 | LSP/gravitino yield from modulus decay | light modulus OVERCLOSES (D2542, Omega h^2 1.7-5.1); needs m_T >~ 1e6-1e7 GeV; gravitino channel open |
+| V15 | tau -> C_0 axion dark radiation (the inflaton's own decay) | OPEN |
+| V16 | T_hid and complex-structure moduli decays | OPEN |
+| V17 | Which term dominates the hold potential (W0 x A cross term vs |A|^2) — decides the a kappa window | OPEN (referee S4) |
 
 
 ## v6 RUN PLAN (29 Nov 2026, 07:57 — Danny: "review all the other steps ... keep running until you get the next set ... full plan ... start the engine and run")
