@@ -124,7 +124,8 @@ The four candidate branches were compared on one board (D2510, corrected by D250
 - ~~ΔN_eff = 0.08–0.09~~ withdrawn (D2533a). No ΔN_eff forward number (TENSION, D2547).
 
 ## 6. Volume-modulus sector after the closure sets and four referee rounds (D2585-D2601a, 29 Nov 2026; referee NULL — BALANCED)
-- Not closed; stated as ONE requirement (D2601): the canonical volume modulus's energy fraction at the start of the radiation era must be below 1.8e-5 (m3/2 ~ 5e12 GeV) to 8.6e-2 (m3/2 ~ 1.4e15) for Z = 1
+- BINDING OBSTRUCTION (D2603): the overall volume is NOT held during inflation by v6's own pieces in the 4D window — the two-term hold survives only for H_inf <= 0.1 m_vol (m3/2 >= 1.55e16 GeV, above M_KK); the copy + visible racetrack hold the visible cycle, not the volume (D2602a). Requirement: a volume stabiliser with m >~ 5e13 GeV during inflation, a sequestered inflaton, or ~10x lower H_inf.
+- Downstream, stated as ONE requirement (D2601): the canonical volume modulus's energy fraction at the start of the radiation era must be below 1.8e-5 (m3/2 ~ 5e12 GeV) to 8.6e-2 (m3/2 ~ 1.4e15) for Z = 1
   (band +-0.2 dex from T_rh) — equivalently the LVS and racetrack minima differ by <~ 0.01-0.7 M_P. Needs one post-inflation potential containing both the racetrack (term 12) and the LVS pieces (referee R3-2).
 - A gradual hand-over (k ~ 10, D2418) and the quantum floor sit far below the bound; a fast hand-over (k = 3) is excluded.
 - In the allowed branch: Delta N_eff stays at the negative-space value 0.134 (not a new modulus prediction); m3/2 4.7e12 - 1.43e15 GeV (flux W0 >= 0.1 to the KK scale); gauginos >= 5e10 GeV.

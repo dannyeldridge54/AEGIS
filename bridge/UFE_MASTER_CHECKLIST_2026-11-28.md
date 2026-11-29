@@ -631,6 +631,8 @@ the wino -> dark decay channel, psi's place in the geometry, a referee pass on D
 - [x] phi0 derived from inflation ~ M_P (D2594); [x] 17-layer ladder CLOSED, robust (D2595); [x] wino withdrawn, gravitino ok, N-branching (D2596)
 - [x] EFT/KK control (D2597); [x] soft-scale Majorana (D2598) — both SUPERSEDED after referee rounds 1-4 by the D2601 requirement
 - [x] referee pass on D2585-D2601: rounds 1-3 NOT BALANCED (D2598a, D2599a, D2600a), round 4 NULL — BALANCED (D2601a)
+- [x] D2602 joint potential: DERIVED-PASS WITHDRAWN (racetrack holds the visible cycle, D2602a)
+- [ ] BINDING (D2603): hold the overall volume during inflation (m_vol >~ 10 H_inf ~ 5e13 GeV inside the 4D window, or sequestered inflaton, or lower H_inf)
 - [ ] ONE post-inflation potential with racetrack + LVS pieces giving the volume modulus an energy fraction below the D2601 table (dphi <~ 0.01-0.7 M_P)
 - [ ] Z (Higgs-modulus coefficient) — only matters if the modulus fraction is near the D2601 bound
 - [ ] tan beta ~ 1 + non-degenerate spectrum for m_h = 125 GeV at M_S ~ 1e13 GeV
