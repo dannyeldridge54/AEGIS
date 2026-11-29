@@ -28477,3 +28477,6 @@ fused brane carries the combined flux); the split = a geometric (e.g. conifold) 
 type for another (chi changes by a fixed step) — the particle "folds back" into the new topology. Status vs observation: standard in string mathematics (the connected web of CY
 shapes); not observed; any such transition in our history must finish before BBN (extra light states would spoil D/H, Y_p). Test to lock later: are the carry-forward chi = 12 shapes
 linked to the library's chi = 6 / 14 shapes by transitions with the predicted chi steps?
+H-D2560 addendum (Danny 09:09): the picture as a growing field — a torus (or a single magnetic field) grows until it reaches a full, coherent form (like a full sphere); then one of its
+bands/links/strings expands into the next layer. Mapping (mine): a coherent closed configuration = a stable vacuum of one shape; the expanding band = the cycle that shrinks/grows through
+the transition to the next shape. Kept in mind; not tested.
