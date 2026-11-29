@@ -27688,3 +27688,5 @@ Result (field_tests/results/d2493_e2dterm_window.json; plateau 1 - 5.2337/y^3, c
 As disclosed in the lock. **Reading.** On the U-inflaton (E_2) branch the visible SU(2) D-term, even on the best-aligned cycle, fails at v4's own data-fixed unification scale and passes at
 4e15 GeV: the U-branch package (D2490) needs M_s <~ 5e15 GeV [interpolating ~M_s^4: dr ~ -12% x (M_s/6.8e15)^4 < 10% for M_s < 6.5e15 — so the boundary is just below v4's scale;
 not run]. Also new: the E_2 asymptotic plateau's own n_s at N* = 50 is 0.960 (r 1.7e-4), close to v5's 0.959 — the U branch costs nothing in n_s, as D2305's DUAL/HELIX remark said.
+D2493 clarification (same day): the "needs M_s <~ 5e15" in D2493's reading is loose; by the r rule and the checked M_s^4 scaling (1.4% / 11.6% = 0.121 vs (4/6.8)^4 = 0.120) the boundary
+is M_s ~ 6.55e15 GeV — just below v4's data-fixed 6.6-7.0e15 window. So the U-branch package is marginal at v4's scale, not excluded by a wide margin.
