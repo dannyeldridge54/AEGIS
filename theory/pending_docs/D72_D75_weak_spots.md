@@ -27690,3 +27690,13 @@ As disclosed in the lock. **Reading.** On the U-inflaton (E_2) branch the visibl
 not run]. Also new: the E_2 asymptotic plateau's own n_s at N* = 50 is 0.960 (r 1.7e-4), close to v5's 0.959 — the U branch costs nothing in n_s, as D2305's DUAL/HELIX remark said.
 D2493 clarification (same day): the "needs M_s <~ 5e15" in D2493's reading is loose; by the r rule and the checked M_s^4 scaling (1.4% / 11.6% = 0.121 vs (4/6.8)^4 = 0.120) the boundary
 is M_s ~ 6.55e15 GeV — just below v4's data-fixed 6.6-7.0e15 window. So the U-branch package is marginal at v4's scale, not excluded by a wide margin.
+
+## D2494 (29 Nov 2026, Loom tick 4 work, manual "Continue") — the record's HELIX: E_2(U) in the RATIO form approaches the plateau as 1/y^2, exactly like E_{3/2}; so D2493's verdict holds only for the GRADIENT form [CENTRE, RECORD; no search]
+Record D1559 (HELIX, PREREG_HELIX, field_tests/results/HELIX + D1552): rung 1 pairs the gradient strand of E_{3/2} (G: n_s 0.960064, r 4.036e-4) with the RATIO strand of E_2,
+e/(e+1) with e = lambda (E_2 - E_2(rho)), lambda = 0.063298 (R: n_s 0.960030, r 4.045e-4); the ratio strand approaches 1 - y^(-s')/(2 zeta(2s') lambda) = 1 - c/y^2 for s' = 2. D2305 cost 1
+already said: "the species-gradient form applied to E_2 has approach y^-3 ... Which form goes with U is not known."
+**Consequence for tonight.** D2491-D2493 used the GRADIENT form of E_2 (plateau 1 - 5.23/y^3, r 1.7e-4). In the RATIO form (HELIX rung 1, r 4.0e-4, same as v5) the plateau slope falls as
+1/y^3 like the D-term's, so D2489's fixed-ratio result applies and D2487's numbers carry over almost unchanged: the k = 1/sqrt3 SU(2) cycle is SAFE (ratio 0.006 at v4's scale) and
+k = 2/sqrt3 is safe at v4's scale [by D2489's argument; the ratio strand's coefficient c = 1/(2 zeta(4) lambda) = 7.30 matches v5's 7.2983 by construction of the pairing].
+So the U-branch verdict on the D-term is FORM-DEPENDENT: ratio form — safe at v4's scale; gradient form — marginal, needs M_s < 6.55e15 GeV (D2493). This makes "which form goes
+with U" (D2305 cost 1) a question the visible brane sector now cares about.
