@@ -28866,3 +28866,12 @@ Reading: with the gradual hand-over (k = 10, the D2418 PASS case) the moduli pro
  inflation because term 12's copy holds the size (term 12 stays CONDITIONAL/RISK).
 Conditions carried: term 12 (copy + gradual racetrack, D2418/D2454); v6's own baryogenesis (J1, COND) must make the asymmetry; g_s = 1.155 (C13); sqrt(F)/M_s 2.7-9.6.
 Forward statement (replaces D2599's): Delta N_eff = 0.134-0.156 (gradual hand-over) — a sharp prediction from the negative-space engine; larger values (0.11-0.29 with Z >= 3.2) only if the hand-over is fast (k ~ 3).
+
+## D2600a (CORRECTION, referee round 3: NOT BALANCED — 2 majors, 4 minors; D2600 reproduced exactly, lock/DEVIATIONS clean)
+R3-1: the D2418 leftover is in fixed inflation-height units 3 e-folds after the end; as a fraction of the (redshifted) total it is larger by ~e^9-e^12 (8e3-1.6e5), and it grows against radiation from
+ inflaton reheating, not from H = m_vol. Rough effect (referee estimate, not run): k = 10 median D ~ 0.06, axions add ~0.17/Z^2 -> Z >~ 1 needed; k = 3 rows D ~ 1e6-2e7 -> baryon-survival route closes.
+R3-2: the field caught in D2418 is racetrack-held (s* = 3.275, period ~0.003 e-folds -> mass ~2e3 H_inf ~ 1e16 GeV), not the LVS volume modulus of the ladder (m_vol ~ 1e11-1e12, W0 ~ 20);
+ transferring its leftover to the LVS modulus is not derived. Needs ONE post-inflation potential containing racetrack and LVS pieces.
+R3-3: the copy's quantum floor rho/V_inf ~ H^2/(16 pi^2 M_P^2) = 2.6e-14 ~ the k = 10 leftover. R3-4: baryons in the k = 10 branch rest on J1 (not derived; needs T_rh,inf >= M1 for thermal).
+R3-5: sub-dominant axion share should be Gamma_a/(Gamma_a + Gamma_H). R3-6: Delta N_eff 0.134-0.156 is the D2576 negative-space value with the modulus off, not a new modulus prediction.
+Status: D2600 verdicts withdrawn as derived results; kept as a requirement scan. Next: D2601 states the requirement on the post-inflation modulus energy fraction with the corrected tracking.
