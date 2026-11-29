@@ -27502,3 +27502,15 @@ Reasoning: U / S = r, so if S is fixed (the record's premise, D929/D2460a: flux 
 help). Had phi_4 been held instead, U ~ sqrt r and D2467's ratios would change by ~2 (the slope requirement would relax to ~0.14-0.22) — so the premise matters
 and is now tied to "S fixed". Whether r = R2/R1 or R1/R2 (D2470's two columns, D2472's wall crossing) is defined in app. B — still open.
 Sources: arXiv:1109.3192.
+
+## D2480 (29 Nov 2026, pp) — 1109.3192 app. B.2 / table 34: r = R2/R1 and X1 = (V~ - U~)/2 on AB lattices; the convention question becomes "which end of the roll is r -> infinity" [CENTRE, LITERATURE + reasoning; 1 fetch]
+Source: arXiv:1109.3192 app. B.2: "complex structure r = R2/R1" on the Z2-only torus (that paper labels it the first torus; 0708.2285 labels it T3); P = n1 X,
+Q = n1 Y, U = m1 X, V = m1 Y with X = n2 n3 - m2 m3, Y = n2 m3 + m2 n3 + m2 m3; U~ = U + bP, V~ = V + bQ; c_lattice = 3 for a/bAB; table 34 (a/bAB):
+X0 = (P + Q)/2, X1 = (V~ - U~)/2. With eq. 80-81 and S fixed: Re f ~ (S / (2 k c)) [(P + Q) - r (V~ - U~)] — the same form as 0708.2285's SUSY inequality,
+(P + Q) - (2 varrho/3)(V - U + b(Q - P)), with r = 2 varrho/sqrt3 up to the sqrt3/c_lattice factor [match is my reading; the sign of b(Q - P) vs b(P - Q) not reconciled].
+**What it settles.** In the coupling formula the rolling ratio is r = R2/R1 (the "y = R2/R1" column of D2470).
+**What it does not.** Our potential F is SL(2,Z)-invariant, so F(y) = F(1/y) on the imaginary axis, but the branes are not: their couplings and D-terms depend on r
+itself. So our roll y: 3.60 -> 0.866 maps to EITHER r: 3.60 -> 0.866 (no wall crossed, theta -0.27 -> -0.22, D2470) OR r = 1/y: 0.278 -> 1.15 (crosses the SUSY wall
+r = 1/sqrt3 = 0.577, D2472). Which one is physical is decided by whether the plateau (cusp) of our F is the r -> infinity or the r -> 0 corner of the brane
+geometry — a modelling choice v4 has not made. Danny's wall-crossing picture (D2472) needs the second.
+Sources: arXiv:1109.3192.
