@@ -26207,3 +26207,20 @@ factor was NOT included in D2398-D2400 (the eight-dimensional function was used 
 **Owed (one locked run):** (1) F(joint) - F(single) - 1/3 against t at four points (does it fall to zero as t -> minus infinity, and how fast);
 (2) the same test with the function multiplied by nu^(+1/2) (the candidate frame factor): is F then equal to our potential in the corner, and what
 does the size feel at next order.
+
+## D2400 (29 Nov 2026) — basin map on the rank-three slice: NARROW — a resting point is reached only from close in [CENTRE, COMPUTED under PREREG_D2400 + DEVIATIONS D1 (step shortening near a zero, written before the run); one run; expectation "NARROW" disclosed in the lock]
+45 starts, steepest descent of F (no inertia; no e-folds or n_s from this run).
+| outcome | count | from where |
+| reaches the cubic resting point (i-type, t = 0) | 7 | x = 0.3, y = 1.5 with t = -1..2; y = 2.5 with t = -1..1 |
+| reaches the hexagonal resting point (rho-type, t = -0.014) | 3 | x = 0.45, y = 2.5, t = -1..1 |
+| runs away to weak coupling on the track of D2399 (y > 300, t = 5.66) | 23 | every start with y >= 4 and t >= -1; also y = 2.5 with t = 2 or 4 |
+| runs away to the large-size corner (t < -10) with the inner field parked exactly at a knot (y = 1.000 or 0.866) | 11 | every start with t = -4, and most with t = -2 |
+| runs out in y at negative t | 1 | (0.3, 8, -2) |
+**Verdict by the lock: NARROW.** No start with y >= 4 reaches a resting point. Our inflation starts near y = 54-60 (D2399 control), far outside.
+**Two things the map shows beyond the verdict.**
+1. Which knot is reached follows the start's x exactly as in the single-field basin map (D1605): x = 0.3 goes to i, x = 0.45 goes to rho.
+2. The eleven large-size runaways behave exactly as D2401 argued before these numbers were read: the inner field goes to its knot first (y = 1.000
+or 0.866 to three figures), and then the size drifts with nothing holding it — "our potential at its zero, plus a constant".
+**Standing.** With the eight-dimensional function taken as it stands, the size is held only inside a small region around the knots; from the plateau
+the roll never gets there. D2401's frame factor is the open question that decides whether this FAIL is physical or an artefact of using the
+function without its volume factor.
