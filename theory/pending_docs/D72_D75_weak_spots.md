@@ -27340,3 +27340,20 @@ As disclosed in the lock. Reading with D2455-D2460a: a fractional hidden SO/Sp(6
 the window is now pi (|X1| = 4) up to 4 (D2448), i.e. |X1| = 4 or 5 (3 gives 2.36, inside the tested 2-4 PASS range). The published model's hidden stack has a
 shape coefficient of 4 in builder units (D2461) — the right size if the builder-unit-to-X1 map is 1 (not checked; the stored-doubled convention may halve it).
 **Status.** Term 12 CONDITIONAL, narrower: needs |X1| >= 3 for a fractional SO/Sp(6) hidden stack, plus the open U normalisation (D2456-D2458).
+
+## D2467 (29 Nov 2026, pp) — a normalisation-free test of term 12 on Z6': the hidden stack must be ~25x more strongly coupled than the visible SU(3) [CENTRE, LITERATURE + ESTIMATE in code; 1 fetch]
+**Source.** arXiv:1109.3192 eq. 82: on Z6 / Z2xZ6' Re f_SU(Na) ~ S X0 / (k c); eq. 81 points to table 34 (app. B.2) for the Z6' X0, X1 (not reached); eq. 102, the
+Z6' SM: f_SU(3)a^tree = const * U and f_U(1)a^tree = const * 6U — "do at tree level not depend on the dilaton S". So on Z6' the visible SU(3) coupling sits on the
+same untwisted U that v4 rolls (D2460a), exactly as the builder showed (D2461: stack a has P + Q = 0, shape part only).
+**Why this removes the normalisation problem (D2456-D2458).** If both the hidden and the visible SU(3) couplings are proportional to the rolling y, the switch-on
+exponent is physical: |W_np|^2 ~ exp(-4 pi / (h^vee alpha_h)), and with 1/alpha_h proportional to y this is exp(-a kappa y) with a kappa y = 4 pi / (h^vee alpha_h(y)) —
+no S-to-y factor appears. So a kappa fixes 1/alpha_h at the end of inflation: 1/alpha_h(y_end) = a kappa h^vee y_end / (4 pi).
+**Arithmetic (in code; h^vee = 4, y_end = 3.60, vacuum at rho y = 0.866).** a kappa = pi: 1/alpha_h(end) = 3.60 (0.87 at rho); a kappa = 4: 4.58 (1.10 at rho).
+The visible SU(3) on the same U: 1/alpha_3 at the vacuum ~ 20-25 [string-scale value, FROM MEMORY, flagged] -> 83-104 at y_end. So the hidden / visible coefficient
+ratio must be 0.035-0.055 (times their k c factors). The published model's hidden stack e has ratio 4.0 / 1.33 = 3.0 to stack a — the wrong way by ~60-90x.
+**Reading.** With both couplings on the rolling shape, term 12's switch-on needs a hidden group that is very strongly coupled while the visible SU(3) is weak —
+a coefficient ratio of ~1/25, which integer wrapping coefficients of order 1-6 cannot give (only the k c factors, at most 1/8, help). Unless the hidden stack has
+a sizeable S-part (an offset not proportional to y), the window pi-4 is out of reach on this class. [Assumes 1/alpha proportional to y exactly, tree level,
+and that y_end and rho are both in the same y; the alpha_3 value is from memory.]
+**Status.** Term 12: CONDITIONAL -> TENSION on Z6' (new normalisation-free constraint). Ways out: a hidden stack with X0 != 0 (S-part), a hidden sector whose
+coupling grows with y in another way, or the switch-on not from a condensate. Next: the stored survivors' hidden stacks — any with P + Q != 0 and small shape part?
