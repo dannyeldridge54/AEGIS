@@ -28078,3 +28078,10 @@ with each SU(2) the brane and its mirror cross with opposite index (-1, +1). Sin
 pair [reading: the Sp/image bookkeeping is from memory], which can be massive. Then below that mass the hidden SU(4) is pure super-Yang-Mills and condenses as term 12 needs (a kappa = pi). The D7_1 tadpole:
 visible -8 + hidden -8 = -16 of -32 -> 8 unfluxed fillers (D2524 arithmetic). **V3 status: a consistent placement exists at the level checked** (SUSY, tadpoles, chirality); K-theory, hypercharge and the
 masses of the vector-like pairs not checked.
+
+## D2526 (29 Nov 2026, pp — V3, K-theory) — the v6 brane set passes the K-theory parity check against every Sp(2) probe [CENTRE, ARITHMETIC; rule from memory (Uranga, hep-th/0011048: for every probe brane, sum_a N_a I(a, probe) summed with mirrors must be even), flagged]
+Stacks: U(4)_vis (n,m) = (1,0),(3,1),(3,-1), N = 4; SU(2)_a (0,1),(1,0),(0,-1); SU(2)_b (0,1),(0,-1),(1,0); hidden U(4) (1,0),(1,1),(1,-1), N = 4 (unfluxed fillers add 0 to these sums).
+Probes and sums (brane + mirror, mirror = m -> -m): D3: 0; D9: 80 (U(4)_vis 72 + hidden 8); D7_1: 0; D7_2: 0; D7_3: 0 — **all even: PASS.**
+V3 now: SUSY, tadpoles (with fillers), chirality (3 generations, no chiral exotics), K-theory parity all satisfied at the level checked. Left in V3: hypercharge — the published model is Pati-Salam-like,
+U(4) x SU(2) x SU(2), so reaching the Standard Model needs U(4) -> U(3) x U(1) (splitting the stack by a Wilson line / position on T1, the standard move [from memory]) and a massless B - L / Y combination;
+and the masses of D2525's vector-like pairs.
