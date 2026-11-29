@@ -1,6 +1,6 @@
 # The UFE, version 6: the combined equation, with every term tagged (29 Nov 2026)
 
-**Read this first.** Danny asked for the full equation, built so that everything we are already sure of rolls in first and only small numbers are left to dial (07:28–07:31). This is it — but after the referee rounds (29 Nov 08:10–08:40) it has one open obstruction, the volume hold (term 12, RISK), and the extra radiation is in TENSION with the 0.687 TeV wino (D2547): no modulus mass gives both. It is v5 with three changes from tonight's work, D2453–D2518:
+**Read this first.** Danny asked for the full equation, built so that everything we are already sure of rolls in first (07:28–07:31). This is it — but after the referee rounds (29 Nov 08:10–08:40) it has one open obstruction, the volume hold (term 12, RISK), and the extra radiation is in TENSION with the 0.687 TeV wino (D2547): no modulus mass gives both. It is v5 with three changes from tonight's work, D2453–D2518:
 1. **One field.** The rolling coupling is the F-theory fibre. In F-theory the axio-dilaton *is* a torus shape, so branches (a) and (b) become one object (D2497, D2509).
 2. **Visible sector = v5's supersymmetric fluxed 7-branes, f_vis = T_vis + 9S, S = −iτ (Re S = Im τ)** (corrected 29 Nov 07:45, D2520: a single-torus flux is not supersymmetric (hep-th/0406092 eq. 2.17), and it is not needed — the visible coupling's Kähler offset makes its slope harmless, so D2508a and D2509's d2 are withdrawn). The visible branes' SUSY condition involves only Kähler moduli, so there is still **no D-term along the roll**.
 3. **ΔN_eff: the engine accepts 0.04–0.29 (D2515; best ≈ 0.12); status TENSION (D2547):** after the referee's correction (D2519a, D2540) a modulus of m_T ~ 4.3e9 GeV (T_R ~ 1e4 GeV, scalars above T_R) gives 0.19–0.32: PASS only for x ≳ 0.8 (v6's x = 0.72 FAILS), and its 1% gravitino channel over-closes the wino (Ω h² ≈ 2.1); a light modulus over-closes directly (D2542).
@@ -41,7 +41,7 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
     V = V∞ · (4/9) y² |∇ ln E(τ, 3/2)|² · [1 + C (E(τ,3/2) − E(ρ,3/2))]  +  V_hold(s; τ)  +  V_DE(φ)  +  V_soft
 
     E(τ, 3/2) = Σ′ y^{3/2}/|m + nτ|³  =  −4π² × (regularised total tension of all (m,n) branes)   (D2500–D2501, PASS)
-    V_hold = h·F_T(s) (the copy, during the roll) + e^{−aκ(y − y_end)} K (s − s*)²,  aκ = 4π·1/h∨ = π   (D2454's PASS value; with D2543's cross-term reading the as-built N_f = 2 gives exactly aκ = π; RISK stands because det M ≠ 0 needs a bidoublet vev, D2535a)
+    V_hold = h·F_T(s) (the copy, during the roll) + e^{−aκ(y − y_end)} K (s − s*)²,  aκ = 2π/(N_c − N_f) = π   (D2543 cross-term form; D2454's PASS value; with D2543's cross-term reading the as-built N_f = 2 gives exactly aκ = π; RISK stands because det M ≠ 0 needs a bidoublet vev, D2535a)
 
 **Vacuum.** τ = ρ = e^{iπ/3}. Several independent statements single out this point:
 - it is the densest packing (D2474);
@@ -69,7 +69,7 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
 | — | Reheating survives | **SAFE:** T_R/T_crit = 7e-4 to 5e-3 | D2506 |
 | — | Yukawa structure | **tree-level RANK 1 (D2534, D2534a):** left families on T3, right on T2; one bidoublet → Y_u = Y_d = Y_e, no CKM, m1 = m2 = 0 at tree level |
 | — | Three families | g = 3, I = 3 (hep-th/0412150; D2524, D2534) | D2524 |
-| — | ΔN_eff | **TENSION (D2547): no modulus mass gives both ΔN_eff and a safe 0.687 TeV wino; exits: m_3/2 ≳ 1e6–2.4e7 GeV with another LSP, gravitino BR ≪ 1%, or another ΔN_eff source** | D2547, D2546, D2541a |
+| — | ΔN_eff | **TENSION (D2547): none of the record's three modulus masses (D2541) gives both ΔN_eff and a safe 0.687 TeV wino; exits: m_3/2 ≳ 1e6–2.4e7 GeV with another LSP, gravitino BR ≪ 1%, or another ΔN_eff source** | D2547, D2546, D2541a |
 | 14–19 | Leptons, neutrinos, quarks, soft terms, dark energy, dark photon | unchanged from v5 | v5 |
 
 **What v6 gives up from tonight's branch (b):** the coincidence that the visible branes become supersymmetric exactly at ρ (D2483). In v6 their supersymmetry does not depend on τ at all, so there is no D-term cost either (D2520).

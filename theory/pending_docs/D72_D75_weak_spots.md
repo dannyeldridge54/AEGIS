@@ -28355,3 +28355,13 @@ the gravitino channel over-closes the wino; inflation-safe modulus (5.7e12) -> n
 radiation from the size modulus. Exits (each a real change): (i) m_3/2 >~ 1e6-2.4e7 GeV with a non-wino or heavier LSP (changes the wino forward test); (ii) a gravitino branching ratio
 << 1% (needs a reason); (iii) ΔN_eff from another source, or the engine's D/H-Y_p pull accepted at ΔN_eff = 0.
 V2 status: TENSION (supersedes D2546's OPEN-PASSABLE).
+
+## D2548 (29 Nov 2026) — referee round 5 on v6: NULL — BALANCED; the v6 run plan is complete
+Five rounds (fresh-context referee): round 1 (2 blockers, 5 majors) -> D2519a, D2533a, D2534a, D2535a, D2540; round 2 (S1) -> D2540a; round 3 (T1) -> D2541a, D2546; round 4 (U1, U2) ->
+D2547; round 5: no blocker/major; three minors fixed (line-72 scope "none of the record's three masses", a kappa printed as 2 pi/(N_c - N_f) = pi, headline framing). Balanced means every
+claim in the v6 file now matches its D-note — NOT that v6 is complete. v6 standing after the run:
+- DONE / derived: knots and plateau; tilt function = alpha'^3 Kaehler factor with chi = 4-14 at Vol ~ 1e4 (D2537); tadpoles/K-theory/hypercharge at toroidal level; families on two tori
+  (rank-1 Yukawa, Y_u = Y_d = Y_e at tree level); inflaton -> own axion closed (D2544); fit card + forward lock (D2531, minus the withdrawn Delta N_eff entry).
+- OBSTRUCTIONS: (1) volume hold — hidden U(4) with N_f = 2 needs a bidoublet meson vev (RISK; cure = hidden divisor with no chiral visible intersection, a CY not a torus); (2) Delta N_eff
+  vs the 0.687 TeV wino — TENSION (D2547); (3) the tilt needs chi > 0 while published chiral LVS models have chi < 0 (TENSION, D2538a).
+- OPEN: V5 prefactor, V6/V7 the one fold, V10 DM mass (input), V16 other moduli checks, V17 hold term (reading), C0 along the roll, light-family masses and CKM.

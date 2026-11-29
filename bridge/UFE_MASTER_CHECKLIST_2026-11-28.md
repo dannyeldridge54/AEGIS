@@ -552,7 +552,7 @@ CONDITIONAL; tilt C, plateau height, lepton/neutrino/quark inputs are FITTED/INP
 | V9 | Flavour inputs (Koide, quark spurion, neutrino fluxes) from v6's brane geometry | STRUCTURE FOUND (D2534/D2534a): tree Yukawa RANK 1; one bidoublet -> Y_u = Y_d = Y_e, no CKM at tree level; light masses, mixing, Koide, spurion need corrections — stay INPUT |
 | V10 | Dark sector re-homed without SU(12) (C19), consistent with v6's hidden SU(4) | CANDIDATE: the O7 tadpole fillers (8, 15, 15 unfluxed branes, f = T only) + a dark U(1) from a pair moved off the plane (D2529); DM mass not derived |
 | V11 | One fit card regenerated (GOALPOSTS step 3) and forward predictions locked incl. Delta N_eff (step 4) | DONE: fit card = D2517; forward lock PREREG_D2531_FORWARD_v6 (12 predictions, 2 new) |
-| V12 | Independent referee pass on v6 (fresh context) | round 1 NOT BALANCED (2 blockers, 5 majors), round 2 (1 major S1 -> D2540a), round 3 (T1 -> D2541a + D2546), round 4 (U1/U2 -> D2547: V2 TENSION; U3 edits); round 5 pending |
+| V12 | Independent referee pass on v6 (fresh context) | round 1 NOT BALANCED (2 blockers, 5 majors), round 2 (1 major S1 -> D2540a), round 3 (T1 -> D2541a + D2546), round 4 (U1/U2 -> D2547: V2 TENSION), round 5: NULL — BALANCED (3 minors fixed) — DONE |
 | V13 | Modulus mass, T_R, which modulus dominates | TABULATED (D2541); domination fails for the inflation-safe mass |
 | V14 | LSP/gravitino yield from modulus decay | light modulus OVERCLOSES (D2542, Omega h^2 1.7-5.1); needs m_T >~ 1e6-1e7 GeV; gravitino channel open |
 | V15 | tau -> C_0 axion dark radiation (the inflaton's own decay) | CLOSED kinematically (D2544): the bowl at rho is round, m_axion = m_phi, so phi -> 2a is forbidden; kinetic tau-T mixing not included |
@@ -571,5 +571,5 @@ One set = one lock, one run, one D-note. The plan stops on its own only for: a d
 | 4 | V4, V5 | the tilt's size; plateau prefactor | DONE (D2537): tilt = alpha'^3 factor, chi = 4-14 at Vol ~ 1.1e4; prefactor still open |
 | 5 | V10 | dark-matter mass | DONE (D2538): home type = stretched/filler state; mass INPUT (free brane distance) |
 | 6 | V6, V7 | literature on the one missing fold | DONE (D2538): TENSION — tilt needs chi > 0, published chiral LVS models have chi < 0 (sign from memory: verify vs hep-th/0204254) |
-| 7 | V12 | independent referee pass | ROUND 1 DONE: NOT BALANCED (2 blockers, 5 majors) -> corrections D2519a, D2533a, D2534a, D2535a, D2540; round 2 next |
+| 7 | V12 | independent referee pass | DONE: 5 rounds, round 5 NULL — BALANCED (D2548) |
 | 8 | new (referee) | V13 modulus mass + T_R + which modulus dominates (TABULATED D2541: 14-42 MeV / 2-5e4 GeV / 1e9 GeV for the three record masses; domination fails for the inflation-safe mass); V14 LSP/gravitino yield from modulus decay (D2542: light modulus OVERCLOSES, Omega h^2 1.7-5.1; requirement m_T >~ 1e6-1e7 GeV; gravitino channel not computed); V15 tau -> C_0 dark radiation; V16 T_hid and complex-structure moduli decays | queued |
