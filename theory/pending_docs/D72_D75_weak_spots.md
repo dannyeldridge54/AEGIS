@@ -28586,3 +28586,7 @@ self-consistent — each dial is pinned by its own observable, with no hidden de
 12); alpha_s = 0.1180 asks for the threshold value 0.1180 (geometry 0.1175, -0.56 sigma); D/H at its central value asks for Delta N_eff = 0.30 (the negative-space layer gives 0.134, D/H pull
 -1.12; 0.30 sits just above the 0.29 window edge set by Y_p/N_eff). Caveat on chi: the volume is uncertain by ~+-6% (1.03-1.16e4), so the data's chi is 11.2-12.6 — consistent with 12, not a
 precision test (an even integer within +-0.06 by chance ~6%).
+
+## D2568 (29 Nov 2026) — uncapped three-engine pulse: the whole field is STABLE at pulse 14 (negative space at 2, dark at 13, visible at 14 — as predicted from D2567's halving); 1,073,807,360 strings per string engine; the two sides agree to 4.0e-5 [CENTRE, COMPUTED; PREREG_D2568_PULSE_UNCAPPED; tools/rings/pulse_uncapped_d2568.py; 2.6 min]
+Last changes: V 8.4e-5, D 3.8e-5, N 0 (rule < 1e-4); cross-check N vs V/D 4.0e-5 (rule < 1e-3). Wound strings (divisor-weighted) in N at pulse 14: 1.76e12. No per-pulse count is a Mersenne number.
+The round trip D2569 (CLOSES) was run on this stable field.
