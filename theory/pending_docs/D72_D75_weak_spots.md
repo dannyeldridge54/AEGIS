@@ -27553,3 +27553,12 @@ With the tilted-torus shape tau_3 = b + i 2 varrho/sqrt3 (D2475 reading), x = 1/
 cycle is the open scan (TeX source needed). The tau_3 <-> (b, varrho) identification and the angle formula are readings.
 Status: strongest structural result of the night for v4's vacuum — a candidate where SUSY wall, densest packing and our potential's vacuum coincide at rho. Needs the
 ABb Standard Model scan to become more than candidate.
+
+## D2484 (29 Nov 2026, Loom tick 1; median = the visible SU(2) D-term during the roll, D2470/D2483) — the scale of the D-term: not found; the tree-level form is the NS-NS tadpole [CENTRE, LITERATURE; 1 search + 1 fetch; mostly NULL]
+Danny 05:54: "Loom loop 3 min." Median (most-strained item with no blocker): D2470/D2483's D-term during inflation — its scale decides whether it is ~V_inf (M_s ~ 1e16)
+or ~1e10 V_inf (if xi ~ M_P^2, the 4D supergravity form for a modulus-dependent FI term [from memory]).
+Source: hep-th/0309107 (thesis on IIA intersecting D6 orientifolds): away from SUSY the NS-NS tadpole "delivers the scalar potential for the dilaton and the complex
+structure moduli" (ch. 2 outline); eq. 2.18 defines U^I, T^I from radii with b_I in {0, 1/2}; the potential itself (sec. 5.2) was past the excerpt.
+Reading (from memory, flagged): the tree potential is V ~ e^(-phi_4) [sum_a N_a |Z_a| - Re Z_O6] = e^(-phi_4) sum_a N_a (|Z_a| - Re Z_a) after tadpole
+cancellation, ~ (1/2) sum N_a Re Z_a theta_a^2 for small angles — the D-term, quadratic in the angle, as D2470 assumed; its prefactor in Einstein-frame units is
+what decides M_s vs M_P, not settled. Triangulation status: 1 of 3 threads (structure), scale open.
