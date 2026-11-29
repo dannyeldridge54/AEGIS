@@ -36,3 +36,15 @@ TEST: per element, the share made in rotating/magnetised sources; check for step
 2. File every result under hypothesis/<id> with hash = first 12 hex of sha256 of its sorted JSON. Never move a hypothesis result into a results category unless a locked test with a null comparison passes.
 3. Read new runs through the vortex lens (expansion forward, compression backward; narrowing to a point), and say in the result which parts are FACT and which are ANALOGY.
 4. Downloads (abundance tables, PARI) need Danny's yes. No publishing. One run per lock; reruns need DEVIATIONS.md.
+
+## H-D2593 (HYPOTHESIS + D2593 RESULT, Danny 11:19) — vortex arithmetic: two engines (+ and -) with a tandem gatherer; every return to centre forms the next, bigger shape
+Danny: take Rodin's circle; every time it comes back to the centre it forms a new geometry (like molecular bonding), scaling outward (the outermost dark-proton particles = the first 1-2-3 then back to 1); run a positive and a negative engine side by side and a third in tandem gathering — quick calculations. Layer it with numbers, symbols and letters.
+Notation (numbers + symbols + letters): letter = layer (A: blocks of 1 digit, B: 2, C: 4, D: 8, ...); symbol = engine (+ positive / digit-block sum, - negative / alternating block sum, x tandem / CRT gatherer); digits = the residue.
+ Example x = 1234 at layer B: +B 46 (12 + 34 mod 99), -B 22 (34 - 12 mod 101), xB -> 1234 (exact, mod 9999).
+D2593 result (PREREG_D2593_VORTEX_DUAL_ENGINE): MAPS-EXACTLY.
+ T1 return to centre: the doubling circle mod 3^k closes back to 1 after exactly 2*3^(k-1) steps, k = 1..8 (2, 6 = Rodin's 1-2-4-8-7-5, 18, 54, ...): every return to centre triples the circle.
+ T2 reverse = compression: the halving circle is the doubling circle read backwards, k = 1..8.
+ T3 dual engines: + and - engines multiply only residues; the tandem gatherer returns a*b exactly in 5000/5000 trials (k = 1..16 digits).
+ T4 layering: the + and - engines of layer k fuse into the + engine of layer 2k, because 10^2k - 1 = (10^k - 1)(10^k + 1): 4000/4000. This is the "back to the middle, flip into a more complex shape" step, exactly.
+Labels: all known number theory (2 is a primitive root mod 3^k; casting out nines and elevens; Chinese remainder theorem; residue number systems — used in real fast parallel hardware arithmetic). New here is the mapping of Danny's picture onto it, which is exact. Speed not tested (gain comes from parallel hardware). Molecular bonding = ANALOGY. D2004 still stands: digital roots alone do not find Mersenne primes.
+Next (optional): run the Lucas-Lehmer squaring in the +/- residue engines in parallel on the PC GPU (residue-number-system LL), compared against the folded LL for speed at the same exponent.
