@@ -28398,3 +28398,14 @@ not be our predictions. The honest mapping to the Weave picture: packing alone b
 the same "missing term is magnetism" pattern as D2500, on a nuclear scale. For superheavy elements the extra ingredients are Coulomb repulsion between protons and deformation (both
 absent here); literature proton closures beyond 82 are Z = 114, 120 or 126 depending on the model.
 Status: idea tested; FAIL as locked; mapping recorded; no prediction claimed.
+
+## D2552 (29 Nov 2026, UFE geometry layer 2) — all 14 saved shapes have compact exceptional surfaces at isolated singular points (12-23 each), and 4 carry a P^2 (dP0) point — the standard hidden-stack home; the cleanest candidate is chi = 6, P(8,5,11,12,9)[45] [CENTRE, COMPUTED; PREREG_D2552_LAYER2; tools/geometry/layer2_d2552.py]
+Sanity check (lock rule) PASSED: P(1,1,1,6,9)[18] shows its Z_3 (1,1,1) point -> P^2 (the LVS example).
+Per shape: isolated points C^3/Z_g (a1,a2,a3) from |I| = 2 strata and vertices; compact exceptional divisors = age-1 interior elements. Every shape: HAS-COMPACT (counts 12-23).
+P^2 points: the lock flagged only (1,1,1) mod 3, which marks 1 shape (chi = 6, P(12,15,13,10,25)[75]); the type (2,2,2) mod 3 is the SAME group with generator k = 2 (a definitional
+equivalence, not a retune), which adds 3 more: P(8,20,17,9,6)[60] (chi 12), P(8,5,11,12,9)[45] (chi 6), P(11,5,11,27,6)[60] (chi 12). So 4 of 14 have a P^2 point.
+**Standout.** P(8,5,11,12,9)[45]: chi = 6 (the value best centred on the string-scale volume, D2550: needs Vol 4.8e3-1.8e4 vs 1.03-1.16e4), a P^2 point, and NO curves of singularities
+(isolated points only: Z_8 (3,4,1), Z_11 (8,5,9), Z_12 (8,5,11), Z_3 (2,2,2)). The second chi = 6 shape, P(12,15,13,10,25)[75], also has a P^2 but one singular curve.
+Caveats: counts are per stratum, not per point (the number of points on each stratum is not counted); whether the exceptional surfaces are rigid del Pezzos that a condensing stack can
+wrap (and whether the P^2 is "diagonal" in the 1110.3333 sense) needs the toric data (checklist item 4); h11 is not yet known.
+Checklist now: 1 DONE (D2550), 2-3 DONE (this note), 4 next (h11, h21, divisor list for the two chi = 6 shapes first), 5-7 queued.

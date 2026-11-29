@@ -578,7 +578,8 @@ One set = one lock, one run, one D-note. The plan stops on its own only for: a d
 | Layer | Filter | Status |
 |---|---|---|
 | 1 | chi = +4..+14 (tilt + string scale, D2537) | DONE (D2549): grower built, 363 CYs, 7 survivors (chi 6, 12, 14) |
-| 2 | a del Pezzo divisor the visible stacks do not meet (hold, D2536) | next: needs toric data per survivor |
+| 2 | a del Pezzo divisor the visible stacks do not meet (hold, D2536) | DONE as a proxy (D2552): all 14 have compact exceptional surfaces at isolated points; 4 have a P^2 point; standout chi = 6 P(8,5,11,12,9)[45] (no singular curves) |
+| 2b | h11, h21, divisor list, rigidity/diagonality of the P^2 | next: toric data for the two chi = 6 shapes |
 | 3 | room for the published MSSM stacks (D7 charges, c2, intersections) | queued |
 | 4 | volume ~1e4 held, modulus mass outside D2547's tension | queued (engine) |
 | 5 | F-theory lift with a constant-coupling fibre at rho | queued |
