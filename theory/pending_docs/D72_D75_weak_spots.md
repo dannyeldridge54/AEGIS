@@ -26508,3 +26508,16 @@ So each candidate now fails somewhere different: racetracks during the roll, the
 D2362 seen from both sides: what holds the size during inflation is not what sets it today.
 **Owed:** none new. The honest row for term 12 is: OPEN, with the requirement "one object that holds the size at about 20 both while the
 coupling rolls and after it stops".
+
+## D2392a (29 Nov 2026) — pp: check of D2392's three from-memory facts about a probe three-brane as the home of the second use [CENTRE, literature; one search, one fetch: Baumann, Dymarsky, Klebanov, McAllister, hep-th/0703088, first part of the page only]
+| fact as I wrote it from memory | what the paper says | standing |
+| (ii) the brane's position is not fixed by the bulk flux at leading order | "D3-branes feel no potential (to leading order...)" in a no-scale flux background (sec. 1; again sec. 2.2 for the self-dual background, eq. 2.7) | CONFIRMED |
+| (iii) its place in the Kahler potential is of the sequestered form | K = -3 log(rho + rho-bar - gamma k(Y, Y-bar)/3), eq. 2.20 — the form I meant; the paper does not use the word "sequestered" | form CONFIRMED, the word is mine |
+| (implicit) so it has no direct coupling to what holds the volume | WRONG as a conclusion: the stabiliser's own prefactor "also depends on the positions of any D3-branes" (citing Ganor); once the volume is held the brane "feels a force from nonperturbative effects that confines it to certain restricted loci", and away from them it breaks supersymmetry | CORRECTED |
+| the resulting mass is of order the expansion rate or the gravitino mass | not in the part of the page read | still FROM MEMORY |
+**What changes in D2392.** The candidate is weaker than I logged it: requirement (ii) holds only before the volume is stabilised. The very thing
+that holds the volume grips the brane's position too. So the probe brane does NOT meet "untouched by what fixes everything else" once the model
+is complete, and obstacle (iv) — staying light — is not a separate worry for it but a direct consequence of this coupling.
+**Verdict for the home of the second use: still NULL, now with the one logged candidate struck.** Requirement restated: a field with its own
+lattice whose potential is NOT fed by the volume's stabiliser — in practice an axion-like direction (protected by a shift symmetry), while our
+thread fits move along the other direction (D1644). That mismatch is the open point of term 18, unchanged.
