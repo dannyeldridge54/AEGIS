@@ -12,6 +12,7 @@ CREATE TABLE IF NOT EXISTS trajectory(day TEXT PRIMARY KEY, created REAL NOT NUL
 CREATE TABLE IF NOT EXISTS approvals(id INTEGER PRIMARY KEY, kind TEXT NOT NULL, detail TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'waiting',
   created REAL NOT NULL, decided REAL, decided_by TEXT);
 CREATE TABLE IF NOT EXISTS action_log(approval INTEGER PRIMARY KEY, created REAL NOT NULL, outcome TEXT NOT NULL, output TEXT);
+CREATE TABLE IF NOT EXISTS discoveries(id INTEGER PRIMARY KEY, created REAL NOT NULL, target TEXT, formula TEXT, held_err REAL, train_err REAL, accepted INTEGER, known TEXT);
 CREATE INDEX IF NOT EXISTS j_s ON jobs(status); CREATE INDEX IF NOT EXISTS a_s ON asks(status);
 """
 
@@ -84,6 +85,10 @@ class Store:
             a = sum(new) / len(new); b = (sum(old) / len(old)) if old else None
             res[sec] = {'n': len(xs), 'recent': round(a, 3), 'before': None if b is None else round(b, 3), 'progress': None if b is None else round(a - b, 3)}
         return res
+    def add_discovery(self, r):
+        self._x('INSERT INTO discoveries(created,target,formula,held_err,train_err,accepted,known) VALUES(?,?,?,?,?,?,?)',
+                (time.time(), r['target'], r['formula'], r['held_err'], r['train_err'], int(r['accepted']), r['known']))
+    def discoveries(self, limit=10): return self._rows('SELECT * FROM discoveries ORDER BY id DESC LIMIT ?', (limit,))
     def set_trajectory(self, day, line):
         self._x('INSERT INTO trajectory(day,created,line) VALUES(?,?,?) ON CONFLICT(day) DO UPDATE SET created=excluded.created, line=excluded.line', (day, time.time(), json.dumps(line)))
     def trajectory(self, limit=14):

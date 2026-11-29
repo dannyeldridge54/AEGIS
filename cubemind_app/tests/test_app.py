@@ -234,3 +234,12 @@ def test_quiz_alternates_memory_and_open_record(tmp_path):
         assert ('RECORD:' in a['prompt']) == (m == 'open'); oc.step()
         import time as _t; _t.sleep(0.01)
     assert sum(v['n'] for v in st.mode_summary().values()) == 4
+
+def test_formula_finder_recovers_known_form_and_rejects_bad_fit():
+    import math
+    from cubemind_app.core import discover
+    r = discover.discover('E32 far out (x = 0)')
+    assert r['accepted'] and {r['a'], r['b']} == {1.5, -0.5}
+    c = {r['a']: r['c1'], r['b']: r['c2']}
+    assert abs(c[1.5] - 2 * 1.2020569031595942) < 1e-5 and abs(c[-0.5] - 4 * math.pi ** 2 / 6) < 1e-4
+    assert not discover.discover('potential far out (x = 0)')['accepted']     # two powers cannot carry the higher terms: rejected, not forced

@@ -64,8 +64,8 @@
   {
    "n": 11,
    "what": "Find formulas from its own numbers, accepted only on inputs the search never saw",
-   "state": "later",
-   "how": "background job for the on-call coder"
+   "state": "running",
+   "how": "once an hour, no model: two-term power formulas fitted on one range, accepted only if they fit a range never seen; first target recovers 2 zeta(3) and 4 zeta(2)"
   },
   {
    "n": 12,
