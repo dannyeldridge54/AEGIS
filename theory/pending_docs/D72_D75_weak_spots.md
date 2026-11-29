@@ -26970,7 +26970,7 @@ condensate; the photon-axion is a pseudoscalar with m ~ 1e-33 eV). **L16: LIMIT-
 precision with the state-of-the-art CMB measurements".
 **Ours.** The model's late universe is LambdaCDM-like plus the thawing thread, which lowers S8 slightly (record line ~22199: growth checks against DES Y3 /
 KiDS-Legacy, |Delta chi^2| <= 1.5). Its S8 is therefore close to the CMB-calibrated value; I use Planck's LambdaCDM S8 = 0.832 +- 0.013 [FROM MEMORY, unchecked
-here]. Pull against eROSITA: -2.8 sigma with eROSITA's error alone, -1.72 sigma with both errors combined [code]; the thread's slight lowering would widen it a
+here]. Pull against eROSITA: -2.8 sigma with eROSITA's error alone, -1.71 sigma with both errors combined [code]; the thread's slight lowering would widen it a
 little [not computed].
 **Reading.** Cluster counts pull S8 UP, weak lensing pulls it DOWN (L10); a model that sits at the CMB value is between the two and is not singled out by either.
 **L12 (cluster-count part): UNTESTED -> scored as an estimate, ~1.7 sigma low against eROSITA**; ISW and kSZ parts remain untested. To harden: our own S8
