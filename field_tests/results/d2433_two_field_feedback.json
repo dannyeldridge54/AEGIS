@@ -1,0 +1,24 @@
+{
+ "y_end_single_field": 3.6006430335511364,
+ "u_cmb": 4.042663540133232,
+ "control": {
+  "a_kappa": null,
+  "racetrack_on": false,
+  "efolds_cmb_to_end": 60.73353965708433,
+  "y_at_end": 2.2207408947978684,
+  "s_at_end": 3.6612710790060974,
+  "efolds_total": 68.26727094100713,
+  "status": 1,
+  "seconds": 0.5827846527099609
+ },
+ "ak0.5": {
+  "a_kappa": 0.5,
+  "racetrack_on": true,
+  "efolds_cmb_to_end": 90.21346329211548,
+  "y_at_end": 2.242028755349149,
+  "s_at_end": 3.27499998193103,
+  "efolds_total": 97.74926536894077,
+  "status": 1,
+  "seconds": 0.9922406673431396
+ }
+}
