@@ -69,7 +69,7 @@
 | C18 | Gauge thresholds (one number: B̃ = -3.54 ⇔ Δ₃ = +0.044) | derived | NONE |
 | C19 | Dark sector consistency (SU(12) confines; needs separate U(1)) | consistent | MISS (D2098 conflict) |
 | C20 | Dark-glueball safety of every hidden factor | safe | HAVE (listed stacks) |
-| C21 | Tachyon-free spectrum; no runaway directions | none | **FAIL during inflation** (dark cycle not held, D2370); OK in the end state (D2351) |
+| C21 | Tachyon-free spectrum; no runaway directions | none | racetrack version: **FAIL during inflation** (D2370); same-function version (postulate, D2394): no runaway at any strength — PASS under lock; end state OK |
 | C22 | Perturbation theory / EFT power counting; cutoff below species scale | stated | partly (D2297) |
 | C23 | Uniqueness / typicality among allowed discrete choices | fraction computed | NONE |
 | C24 | Radiative stability of every fitted number; running to M_Z | done | partly |
@@ -499,3 +499,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2390: C12 uplift = a requirement with a number, (1.05e12 GeV)⁴. Untested 4 (A8, C3, C4, D5).
 - D2391: A8 mass-convention sheet done. Untested 3 (C3, C4, D5) — all need the actual brane configuration, the same missing object as the geometry.
 - D2392: a home for the second use — NULL. Requirement now has four parts (own lattice; untouched by flux; hidden from ordinary matter; stays lighter than today's expansion rate); the fourth has no answer. Logged candidate for the first three: a probe three-brane's position (facts from memory, unchecked).
+- D2393–D2394: the coupling's space is a finite-area container (π/3) with one infinite neck; the SAME function on the size's own lattice holds the size for every strength tried (0.01–100), heavy for ≥ 0.1, hand-over continuous — locked PASS; a postulate; size-scale mismatch with v4 (order one vs 20/40) open.

@@ -144,7 +144,7 @@ One tile of the lattice has three special points; everything in the table above 
 | Where φ is today | tuned 1 in 100; Danny's reading: the observer's position (interpretation) |
 | Two cycles from one ratio; E6/E7 under E8 | locked test passed, unique among 36 (p ≈ 0.03); end state only |
 | Parents at infinity → children at the knots | published for colour and weak (one deformation family); assumed for the hidden stacks |
-| V_hold during the roll | visible cycle held; dark cycle too light; a sudden hand-over FAILS — coefficients must vary with S (function not in hand) |
+| V_hold during the roll | racetrack version: visible marginal, dark not held, sudden hand-over FAILS. Same-function version (Danny's postulate, D2394): PASS — held for every strength tried, hand-over continuous; size-scale mismatch with v4 open |
 | Forces: α_s shift from the one pair charged under both fields | 0.1175 (−0.54σ), conditional |
 | Layers = standing patterns above the lattice's edge | identity checked (3e-9); as 4D physics not shown; coupling tension with the handed package |
 | Fit to data | χ² 1.93 on seven two-sided rows with 11 dials; all seven limits met — consistency, not evidence |
@@ -165,4 +165,4 @@ The function is a sum over single strings, one per lattice point: E(S, 3/2) = Σ
 | 6 The function | forced by the source profile, one torus, two knots | demonstrated |
 | 7 The lattice | all strings at once | identity |
 | 8 The single string | one lattice point; at the source, the fundamental string alone | identity |
-| Container | the sizes held around all of it | **fails as built during the first use** |
+| Container | the sizes held around all of it | racetracks fail during the first use; **candidate that passes (D2394, locked): the same function on the size's own lattice** — no runaway at any strength, heavy for strength ≥ 0.1 of the inflation height, continuous hand-over; a postulate; holds sizes at order one, not v4's 20 and 40 |

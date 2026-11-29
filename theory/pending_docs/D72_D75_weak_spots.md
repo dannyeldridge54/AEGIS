@@ -25999,3 +25999,34 @@ surface) — is a fair next question; for the size moduli the relevant neck is t
 thin neck, not that the field is held out of it. So: a statement about measure, not about forces.
 **A known neighbour [from memory]:** "the space of couplings has finite total volume" is itself one of the conjectured general properties of
 consistent theories; ours satisfies it exactly, by this integral.
+
+## D2394 (28 Nov 2026) — "Wrap it all together in one run": the SAME function on the size's own lattice as the container — PASS [CENTRE, COMPUTED under PREREG_D2394, one run; one hand asymptotic argument disclosed in the lock, no number computed beforehand]
+**Model (Danny's postulate, D2393 -> 18:40).** One torus per job: the coupling S on its lattice (inflation) and the size T on its OWN lattice, each with the
+same function F. While S is on its plateau the size sees U(y) = (y0/y)^3 + h F(T), h = (height of the size's potential)/(inflation height).
+| h | line through knot i: minimum at y = | mass^2 / (expansion rate)^2 | line through knot rho: minimum at y = | mass^2 / H^2 |
+| 0.01 | 21.0 | 0.07 | 14.0 | 0.16 |
+| 0.1 | 3.75 | 3.0 | 3.11 | 4.6 |
+| 1 | 1.80 | 14.5 | 1.65 | 17.4 |
+| 10 | 1.21 | 38.7 | 1.16 | 39.9 |
+| 100 | 1.03 | 193 | 0.96 | 92 |
+In every case the minimum lies BELOW the value at infinity. Verdict by the lock (both lines, h = 1: minimum, below infinity, heavier than H): **PASS.**
+**What the run shows.**
+1. With the same function on the size's lattice there is NO runaway for any strength, even a hundred times weaker than inflation: the function climbs
+   to its plateau as 1/y^2 while every energy dilutes as 1/y^3, so far out the function always pushes back. The neck is uphill. This is the first
+   version of the container that does not fail (compare D2362: sudden hand-over; D2370: barriers 0.69 and 6e-7).
+2. For h >= 0.1 the size is also HEAVY during inflation (3 to 190 times H^2): it does not wander.
+3. The hand-over is CONTINUOUS by construction: the pushing term is proportional to F(S), so as the coupling rolls to its knot the size slides smoothly
+   from its displaced minimum back to its own knot, where the energy is exactly zero. No jump, no second tuning, no uplift needed at that point.
+4. It is the pattern with nothing added: one function, each torus its own lattice and its own two knots (D2369's rule), the two meeting only through
+   the one universal fact that energy dilutes with size.
+**What it does NOT show (said in the lock in advance).**
+- The size's potential being this function is a POSTULATE (Danny's), not derived. [Neighbour from memory: lattice-symmetric potentials that hold a size
+  near its self-dual value are a classic result for this class of folds; not looked up this tick.]
+- It holds the size near its knot — at ORDER ONE in lattice units after inflation. v4's cycle sizes are 20 and 40, and our gauge couplings and D2351's
+  racetrack result are built on those. That mismatch is real and unresolved: either the lattice units of the size are not the units of v4's cycle
+  sizes (a normalisation to be worked out), or the two pictures of the container are alternatives.
+- One coincidence, flagged and NOT claimed: at h = 0.01 on the i line the displaced minimum during inflation sits at 21.0, and v4's visible cycle
+  parameter is 21.10. That is one hit among ten grid cells I chose; and it holds during inflation only (afterwards the size returns to its knot).
+- A single size modulus; the dark cycle would be a second copy with its own h.
+**Status.** Ledger rows 9-10 and checklist row C21: a container candidate that PASSES its test now exists (same function on the size's lattice), next to
+the racetrack candidates that failed during inflation. Term 12: OPEN -> "candidate (postulate) with a locked pass; size scale mismatch open".
