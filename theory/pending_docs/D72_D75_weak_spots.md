@@ -27878,3 +27878,31 @@ below any near-term sensitivity.
 hard cost is control at rho, which F-theory makes a conditional route rather than a wall. (b) wins the geometry rows (supersymmetric vacuum at rho on a concrete brane cycle, safe D-term) but its
 switch-on fails on the only class we can scan and its function is postulated. (c) is dominated by (b). So the line-up, best first: (a), then (b), then (c). The natural next step is to ask whether (a)'s
 F-theory torus can carry (b)'s geometry — the F-theory fibre IS a torus shape (D2497), so the SUSY-wall-at-rho result might transfer. [Review; all numbers cited from the listed notes.]
+
+## D2509 (29 Nov 2026) — POSTULATE (d), Danny 07:02: one model that combines (a) and (b) and keeps the rows that already pass ("leaves the green") — and its first tests [CENTRE, POSTULATE + arithmetic in code + cited results; no new lock run]
+Danny: "make a third postulate and start testing it with the others ... combines the two and leaves the green sector" (read as: keep every row that is green in D2508's table).
+**Postulate (d).** IIB / F-theory frame, so the rolling "shape" IS the coupling (D2497):
+ d1. The rolling field is the F-theory fibre tau = the axio-dilaton (branch (a)), on the E_{3/2} gradient plateau (v5) — natural function: species scale of the F/M torus (D2496) = summed (m,n) brane tensions (D2501).
+ d2. Visible stacks are magnetised D7s with worldvolume flux on ONE two-torus each (different tori for the two stacks). Their gauge kinetic function f = |n^k n^l| (T^j - f^k f^l S) (hep-th/0406092 eq. 3.34,
+     D2459) has f^k f^l = 0, so the visible couplings do NOT ride the roll: D2467-D2469's slope-ratio problem and D2486-D2493's roll-dependent D-term are absent by construction.
+ d3. The hidden stack is a magnetised U(4) / SU(4) (h^vee = 4) with flux on BOTH tori, product 1: f contains 1 x S, so a kappa = 4 pi m / h^vee = pi — the case that PASSED both locked rules (D2454).
+     (Not an SO/Sp stack: an orientifold-invariant stack cannot carry flux, which is odd under the orientifold [standard, from memory] — so the Z6' rank-3 SO/Sp hidden sector of D2453 does not apply here.)
+ d4. The copy holds the size during the roll; the fluxed hidden racetrack takes over at the end (term 12 as D2417-D2454).
+ d5. Vacuum: tau settles at rho (densest packing D2474, species desert D2496, our F's knot); control there by the F-theory geometric description (D2497, conditional).
+**Toy check (in code).** Wrapping/flux per torus (n, m): visible a U(3) = [(1,3), (1,0)], visible b U(2) = [(1,0), (1,-1)], hidden U(4) = [(1,1), (1,1)]. S-coefficients: a 0, b 0, hidden 1;
+chirality I_ab = prod (m_a n_b - n_a m_b) = 3 x 1 = **3 families**; a kappa = pi. [TOY: RR tadpoles, K-theory, the orientifold images and hypercharge NOT checked; flux quanta chosen by hand.]
+**Row-by-row, against (a) and (b):**
+| row | (d) | source |
+| n_s, r | = (a): 0.9601, 4.0e-4 untilted, v5 tilt absorbs | D1552, D2452 |
+| function | natural (species + tensions) | D2496, D2501 |
+| switch-on | PASS (a kappa = pi, hidden fluxed on both tori) | D2454 |
+| visible slope problem | absent (f_vis = T) | d2 |
+| visible D-term along the roll | absent at tree level (FI depends on flux and Kahler moduli, not tau) [reading] | d2 |
+| vacuum at rho | packing + species desert + F's knot | D2474, D2496 |
+| SUSY of visible branes AT rho specifically | not singled out: with f_vis = T the visible SUSY condition does not depend on tau, so (b)'s "SUSY wall exactly at rho" is LOST — but so is its D-term cost | — |
+| control at g_s = 1.155 | conditional (F-theory) | D2497 |
+| reheating | safe | D2506 |
+| three families | yes in the toy (I_ab = 3) | this note |
+**Reading.** (d) keeps every green row of (a), removes (b)'s two red rows (slope ratio, D-term) by putting the visible flux on single tori, and gets three families from the flux in the toy. What it gives
+up is (b)'s coincidence that the visible branes become supersymmetric exactly at rho. Open, in order: (1) tadpoles + orientifold images for the toy stacks (a builder for magnetised D7 on T^4 / T^6
+orientifolds exists in the record? check tools/seed before writing one); (2) one-loop / threshold tau-dependence of f_vis (the slope problem could come back at loop level); (3) the F-theory lift.
