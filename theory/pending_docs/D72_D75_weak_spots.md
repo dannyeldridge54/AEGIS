@@ -27071,3 +27071,5 @@ three times above the ~100 MeV reach of the published SN1987A bound, so the supe
 reach quoted is the paper's own]. **N2: UNTESTED -> LIMIT-OK (out of reach)**. The only rows still untested in the table are C3, C4, D5 — all three need v4's
 explicit brane configuration (the long-owed task, D2447).
 Source: arXiv:1611.03864.
+
+- Hints loop tick 30 (29 Nov 08:31Z, test step): D2448 (a kappa 3, 4) still finishing its last case (n_s/r at a kappa 4) - written up on completion. The next owed test (refit the tilt C in the two-field model with the copy + racetrack) needs the tilt factor [1 + C (E - E(rho))] added to the two-field code first; moved to tick 36 so it can be built and locked properly rather than rushed.
