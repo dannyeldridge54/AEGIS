@@ -28486,3 +28486,10 @@ Mapping (mine): cross-layer "viruses" = states charged under two sectors (bifund
 they block the hold) and the dark-photon mixing strings (D2529, harmless). Recursive growth = the basic string interaction (one string splits into two / two join); "keeps going" = the
 exponential (Hagedorn) growth of string states with level, which sets a maximum temperature; "every string reaching out" = E(tau, 3/2) as a sum over all (m, n) strings (D2501).
 Tests to lock later: (a) count hidden-P^2 / visible cross-links per carry-forward shape (good shapes: none or harmless); (b) compare a layer growth rate with the Hagedorn growth.
+
+## H-D2561 (29 Nov 2026, HYPOTHESIS — Danny 09:12; not tested) — each shape is a quantum particle, from the triangle up
+Honest count: observed fundamental particles = 17 named (61 counting colours and antiparticles); "shapes from the triangle up" has no unique count (polygons unbounded, 5 Platonic, 13
+Archimedean), so a numeric match is not meaningful unless the shape -> particle rule is fixed first. Structural fit (standard intersecting-brane physics): particles sit at the CROSSINGS
+of brane shapes (family number = crossing number; our index gives 3), and each Yukawa coupling ~ exp(-area of the triangle) whose corners are the three crossings (left field, right field,
+Higgs). Reading: each particle is a meeting point of shapes, its mass set by a triangle. Test to lock later: v6's tree-level Yukawa is rank 1 (D2534); the triangle picture says the light
+families' couplings come from larger triangles — compute the triangle areas on the v6 tori (and with corrections) and compare with the observed mass ratios.
