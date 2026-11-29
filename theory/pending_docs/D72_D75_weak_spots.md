@@ -28102,3 +28102,12 @@ i.e. V_inf = A M_s^4 with **A = 0.19-0.24**. For comparison, the brane-tension r
 to come from the number of brane charges / the volume normalisation [not derived].
 **Reading.** The plateau height is not a tuned number in v6: an O(0.2) fraction of M_s^4 is what a string-scale potential naturally has, and the two scales agree to a factor ~1.5 in V^(1/4). V5 goes from "INPUT" to
 "natural size, prefactor not derived". This is also a consistency check between two independent data-fixed numbers (A_s from the CMB, M12 from the gauge couplings). [ESTIMATE; M_s = M12 assumed.]
+
+## D2529 (29 Nov 2026, pp — V10, the dark sector without SU(12)) — v6's tadpole fillers ARE a hidden sector of the right type: unfluxed 7-branes on the O7-planes, couplings f = T only (off the roll), with room for a dark U(1) [CENTRE, ARITHMETIC (D2524/D2525 tadpoles) + REASONING; candidate]
+Fillers required by the D7 tadpoles (sum_a N_a m m = -16 per direction, mirrors in the factor 2): direction 1: -16 - (-4 visible U(4)) - (-4 hidden U(4)) = -8 -> 8 unfluxed branes; directions 2 and 3: -16 - (-1) = -15 -> 15 each
+[arithmetic on D2524's stacks; the paper counts each SU(2) as "1 copy"]. Branes sitting ON an O7-plane give SO / Sp groups; a pair moved OFF the plane gives U(N) [standard, from memory].
+**What this offers C19 / V10.** (1) A dark gauge sector with f = T_i only: it does not ride the roll (no switch-on side effect) and its strength is set by the cycle sizes. (2) Moving one filler pair off its O7-plane
+gives a U(1) — a dark photon — whose kinetic mixing with hypercharge comes from strings stretched between it and the visible stack (the record's mechanism, D2366 / arXiv:0803.1449). (3) The record's dark
+matter (12.8 GeV asymmetric, D2318/D2315a) and dark-photon window (0.3-12.8 GeV) then need a home in one of these filler groups instead of SU(12) — the group, its confinement scale and the 12.8 GeV are NOT
+derived here. **C19:** from "FAIL as written" to "re-home candidate: the O7 filler sector" (CONDITIONAL). Constraint to check next: the filler groups' rank (8, 15, 15 branes) must not over-close or
+over-heat (Delta N_eff from light dark glue is bounded by D2515's window, which v6 already partly spends on the size modulus' axion).
