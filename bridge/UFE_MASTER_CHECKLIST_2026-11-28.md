@@ -614,3 +614,9 @@ the 0.687 TeV wino (D2547 TENSION); (3) tilt needs chi > 0 vs published chiral L
 | N6 | A second shape family (CICY or toric) — needs a download (ask first) or another in-engine grower | check that chi = 12 + P^2 is not a quirk of one family |
 | N7 | F-theory lift with constant coupling at rho (V6/V7) | control at rho |
 | N8 | Referee pass on D2549-D2557 | before anything is called a result |
+
+## FULL FIELD (29 Nov 2026, 09:22 — D2565): one sequence, no fitting; registry geometry/field_registry_v1.json
+- Every engine goal met (n_s +0.02 with chi = 12). Scenario S3 (gravitino ~2e6 GeV, wino 0.687 TeV decaying into the 12.8 GeV dark LSP, negative-space radiation 0.134): 21/22 — only the
+  volume hold fails. S1 (record AMSB wino) and S2 (heavy AMSB wino) fail the dark matter.
+- Open, in order: (1) the volume hold (chi-sign clash, D2559) — the one failing link; (2) the wino -> dark decay channel and its timing (thin margin 0.70 vs 0.64 GeV); (3) a non-AMSB wino
+  mass source; (4) place psi in the geometry; (5) referee pass on D2549-D2565.

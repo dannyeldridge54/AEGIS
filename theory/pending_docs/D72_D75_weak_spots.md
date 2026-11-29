@@ -28535,3 +28535,21 @@ use the volume modulus at all.
 Caveats (flagged): (1) the modulus decay also makes radiation (D2562: 0.15-0.22) and, if it dominates and reheats only the visible side, it DILUTES the dark layer's contribution — the two
 sources cannot both be counted at full strength; which history holds needs the modulus mass (still open after D2559); (2) entropy counting assumes instant decoupling and no dark-sector
 number changes beyond those listed; (3) psi is new matter not yet placed in the brane geometry (a fourth stack or a closed-string sector). Interpretation of "negative space" is mine.
+
+## D2565 (29 Nov 2026) — the full field in one sequence (geometry -> visible UFE -> dark side -> negative space), no fitting: every engine goal met (n_s pull +0.02 with the tilt from chi = 12), and with the dark-LSP scenario S3 every check passes except the recorded volume hold — 21/22 [CENTRE, COMPUTED; PREREG_D2565_FULL_FIELD; tools/rings/full_field_d2565.py; registry geometry/field_registry_v1.json]
+Inputs (all recorded): chi = 12, Vol = 1.1e4 (string scale) -> C = 1.10e-6; alpha_s = 0.1175 (geometric threshold); Delta N_eff = 0.134 (negative-space layer, D2564).
+Engine pulls: alpha_s -0.56, n_s +0.02, running +0.53, N_eff +1.11, Y_p +1.33, D/H -1.12, theta12 +1.03, delta_CP -0.02; r, wino, gluino, proton, alpha drift, Sum m_nu, m_bb within bounds.
+| scenario | m_3/2 | wino | gravitino decays at | Omega_wino | score | failing |
+| S1 record (AMSB wino LSP) | 2.5e5 | 0.687 TeV | 31 MeV | 2.2 | 19/21 | dark matter, hold |
+| S2 heavy gravitino (AMSB) | 2e6 | 5.6 TeV | 0.70 GeV | 19.7 | 19/21 | dark matter (thermal 5.6 TeV wino over-closes), hold |
+| S3 dark LSP (wino 0.687 TeV decays into X) | 2e6 | 0.687 TeV | 0.70 GeV (> X freeze-out 0.64) | (0.037, converted to X) | 21/22 | hold only |
+**Verdict (lock): S3 FIELD-CLOSES except the recorded hold.** The congruent picture: a chi = 12 shape sets the tilt; the visible UFE meets all its goals; the gravitino at ~2e6 GeV decays at 0.70 GeV,
+just before the dark particle freezes out, so the winos it makes feed the dark sector harmlessly; the dark photon links the sectors with mixing in the allowed band; and the negative-space
+layer beyond it supplies the extra radiation (0.134) and keeps the CMB clean. Remaining failure: holding the volume (D2559), which is the same chi-sign clash as before.
+Caveats: S3 needs a non-AMSB wino mass (0.687 TeV at m_3/2 = 2e6) and a wino -> dark decay before 0.64 GeV — the decay channel is not computed; the "0.64 GeV" margin is thin (0.70 vs 0.64);
+the negative-space radiation assumes no dilution by the modulus (consistent only if the modulus does not dominate, which needs the hold); X's 12.8 GeV and its asymmetry are inputs.
+**Registry (symmetry cache, 17 particles, each hashed by symmetry + origin):** MET 8 (leptons, gluons, W/Z/photon, inflaton, C0, tilt, dark photon, negative-space psi), COND 1 (Higgs),
+PARTIAL 1 (quarks: rank-1 Yukawa), SCENARIO 2 (gauginos, gravitino), INPUT 1 (X), OPEN 1 (dark energy), FAIL 3 (volume modulus, P^2 modulus, hidden U(4) — all the hold).
+**Step pattern (Danny 09:22, lock-and-key / fracture / mutation; stored in the registry):** step 1 single string -> coupling torus (key: SL(2,Z), fracture at the Z3 point rho);
+step 2 torus -> CY chi = 12 (key: charges sum to 1, fracture Z3 point -> P^2) [the hold fails here]; step 3 branes -> Standard Model (key: index/tadpole matching; fractures = crossings);
+step 4 visible -> dark (key: stretched strings; fracture = mixing eps); step 5 dark -> negative space (key: dark-photon strings to psi; carries the extra radiation); step 6 dark energy (open).

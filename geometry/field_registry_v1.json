@@ -1,0 +1,367 @@
+{
+ "inputs": {
+  "chi": 12,
+  "Vol": 11000.0,
+  "C": 1.0994841284045282e-06,
+  "alpha_s": 0.1175,
+  "DeltaNeff": 0.134
+ },
+ "engine_pulls": {
+  "alpha_s": -0.5555555555555406,
+  "n_s": 0.0202225498408939,
+  "r": "ok",
+  "running": 0.5280644678511323,
+  "dNeff": 1.1058823529411763,
+  "wino": "ok",
+  "gluino": "ok",
+  "proton": "ok",
+  "alpha_drift": "ok",
+  "sum_mnu": "ok",
+  "theta12": 1.030967961172958,
+  "delta_CP": -0.020202020202020204,
+  "m_bb": "ok",
+  "pull_Yp": 1.3263925069575375,
+  "pull_DH": -1.1179875422340089
+ },
+ "engine_unmet": [],
+ "scenarios": {
+  "S1 record": {
+   "m32": 250000.0,
+   "m_wino": 687.0,
+   "T_d_gravitino": 0.031114579132500354,
+   "Omega_wino": 2.226508685171108,
+   "checks": {
+    "engine:alpha_s": true,
+    "engine:n_s": true,
+    "engine:r": true,
+    "engine:running": true,
+    "engine:dNeff": true,
+    "engine:wino": true,
+    "engine:gluino": true,
+    "engine:proton": true,
+    "engine:alpha_drift": true,
+    "engine:sum_mnu": true,
+    "engine:theta12": true,
+    "engine:delta_CP": true,
+    "engine:m_bb": true,
+    "engine:pull_Yp": true,
+    "engine:pull_DH": true,
+    "DM: Omega_wino <= 0.12": false,
+    "collider: wino >= 0.66 TeV": true,
+    "dark photon eps in band (D2563 interweave)": true,
+    "CMB p_ann (negative-space f_e, D2564)": true,
+    "Delta N_eff 0.04-0.29 (negative space 0.134)": true,
+    "volume hold (D2559)": false
+   },
+   "score": "19/21",
+   "failing": [
+    "DM: Omega_wino <= 0.12",
+    "volume hold (D2559)"
+   ],
+   "verdict": "OPEN"
+  },
+  "S2 heavy gravitino": {
+   "m32": 2000000.0,
+   "m_wino": 5555.555555555556,
+   "T_d_gravitino": 0.7040425567474062,
+   "Omega_wino": 19.700411013268795,
+   "checks": {
+    "engine:alpha_s": true,
+    "engine:n_s": true,
+    "engine:r": true,
+    "engine:running": true,
+    "engine:dNeff": true,
+    "engine:wino": true,
+    "engine:gluino": true,
+    "engine:proton": true,
+    "engine:alpha_drift": true,
+    "engine:sum_mnu": true,
+    "engine:theta12": true,
+    "engine:delta_CP": true,
+    "engine:m_bb": true,
+    "engine:pull_Yp": true,
+    "engine:pull_DH": true,
+    "DM: Omega_wino <= 0.12": false,
+    "collider: wino >= 0.66 TeV": true,
+    "dark photon eps in band (D2563 interweave)": true,
+    "CMB p_ann (negative-space f_e, D2564)": true,
+    "Delta N_eff 0.04-0.29 (negative space 0.134)": true,
+    "volume hold (D2559)": false
+   },
+   "score": "19/21",
+   "failing": [
+    "DM: Omega_wino <= 0.12",
+    "volume hold (D2559)"
+   ],
+   "verdict": "OPEN"
+  },
+  "S3 dark LSP": {
+   "m32": 2000000.0,
+   "m_wino": 687.0,
+   "T_d_gravitino": 0.7040425567474062,
+   "Omega_wino": 0.03725315106403771,
+   "checks": {
+    "engine:alpha_s": true,
+    "engine:n_s": true,
+    "engine:r": true,
+    "engine:running": true,
+    "engine:dNeff": true,
+    "engine:wino": true,
+    "engine:gluino": true,
+    "engine:proton": true,
+    "engine:alpha_drift": true,
+    "engine:sum_mnu": true,
+    "engine:theta12": true,
+    "engine:delta_CP": true,
+    "engine:m_bb": true,
+    "engine:pull_Yp": true,
+    "engine:pull_DH": true,
+    "DM: winos -> X before X freeze-out (T_d > 0.64 GeV)": true,
+    "DM: Omega_LSP <= 0.12 (X carries 0.12 by asymmetry)": true,
+    "collider: wino >= 0.66 TeV": true,
+    "dark photon eps in band (D2563 interweave)": true,
+    "CMB p_ann (negative-space f_e, D2564)": true,
+    "Delta N_eff 0.04-0.29 (negative space 0.134)": true,
+    "volume hold (D2559)": false
+   },
+   "score": "21/22",
+   "failing": [
+    "volume hold (D2559)"
+   ],
+   "verdict": "FIELD-CLOSES (except the recorded hold)"
+  }
+ },
+ "registry": [
+  {
+   "hash": "b049fd59d0e8",
+   "name": "quarks (u,d,s,c,b,t)",
+   "kind": "observed",
+   "symmetry": "SU(3)xSU(2)xU(1): Q(3,2), u^c, d^c",
+   "origin": "U(4) stack crossing SU(2)_L (T3) / SU(2)_R (T2), 3 families from the index",
+   "target": "masses, CKM",
+   "model": "rank-1 Yukawa at tree level (D2534)",
+   "verdict": "PARTIAL",
+   "step": "step 3"
+  },
+  {
+   "hash": "1c554f5b8a03",
+   "name": "leptons (e, mu, tau, 3 nu)",
+   "kind": "observed",
+   "symmetry": "SU(2) doublets L, e^c, N^c (4th colour of U(4))",
+   "origin": "same crossings as quarks (Pati-Salam)",
+   "target": "theta12 0.3092, delta_CP -85 deg, Sum m_nu < 0.064",
+   "model": "theta12 pull 1.03, delta_CP pull -0.02, Sum m_nu ok",
+   "verdict": "MET",
+   "step": "step 3"
+  },
+  {
+   "hash": "057cec018207",
+   "name": "gluons (8)",
+   "kind": "observed",
+   "symmetry": "SU(3) adjoint",
+   "origin": "U(4) -> U(3) x U(1) on T1 (D2527)",
+   "target": "alpha_s(M_Z) 0.1180 +- 0.0009",
+   "model": "pull -0.56",
+   "verdict": "MET",
+   "step": "step 3"
+  },
+  {
+   "hash": "0811642d0375",
+   "name": "W, Z, photon",
+   "kind": "observed",
+   "symmetry": "SU(2)xU(1)_Y adjoints",
+   "origin": "SU(2)_L on D7_2 (O-plane, Sp(2)); hypercharge massless (D2527)",
+   "target": "precision EW",
+   "model": "SM-like (decoupled scalars)",
+   "verdict": "MET",
+   "step": "step 3"
+  },
+  {
+   "hash": "c1107681ed06",
+   "name": "Higgs",
+   "kind": "observed",
+   "symmetry": "(2_L, 2_R) bidoublet",
+   "origin": "N = 2 sector L-R (zero index on T1), one pair",
+   "target": "125.2 GeV",
+   "model": "conditional (split SUSY, tan beta 1-4)",
+   "verdict": "COND",
+   "step": "step 3"
+  },
+  {
+   "hash": "8866414b6080",
+   "name": "inflaton tau = coupling",
+   "kind": "postulated",
+   "symmetry": "SL(2,Z) modulus; Z3 at rho",
+   "origin": "F-theory fibre / axio-dilaton; potential = E(tau,3/2) sum over all (m,n) strings",
+   "target": "n_s, r, running",
+   "model": "n_s pull 0.02, r ok, running pull 0.53",
+   "verdict": "MET",
+   "step": "step 1"
+  },
+  {
+   "hash": "2db63c0fe766",
+   "name": "C0 axion",
+   "kind": "postulated",
+   "symmetry": "shift symmetry of tau",
+   "origin": "Re tau",
+   "target": "no dark radiation from inflaton",
+   "model": "phi -> aa closed (round bowl, D2544)",
+   "verdict": "MET",
+   "step": "step 1"
+  },
+  {
+   "hash": "c0d609b1b7cd",
+   "name": "volume modulus",
+   "kind": "postulated",
+   "symmetry": "Kaehler modulus (h11 = big cycle)",
+   "origin": "CY volume ~1.1e4 (string scale)",
+   "target": "held at ~1e4",
+   "model": "NO hold for chi = +12 (D2559)",
+   "verdict": "FAIL",
+   "step": "step 2"
+  },
+  {
+   "hash": "972ade01f67a",
+   "name": "P^2 blow-up modulus",
+   "kind": "postulated",
+   "symmetry": "Z3 point (1,1,1)/3 -> P^2 (dP0)",
+   "origin": "isolated singular point of the chi = 12 shape (D2552)",
+   "target": "held by hidden condensate",
+   "model": "not held (D2559)",
+   "verdict": "FAIL",
+   "step": "step 2"
+  },
+  {
+   "hash": "c9cca3c6596c",
+   "name": "tilt (alpha-prime^3 term)",
+   "kind": "postulated",
+   "symmetry": "SL(2,Z): xi ~ chi E(tau,3/2)",
+   "origin": "Euler number chi = 12 of the shape",
+   "target": "n_s centred",
+   "model": "C = 1.1e-06, n_s pull 0.02",
+   "verdict": "MET",
+   "step": "step 2"
+  },
+  {
+   "hash": "b648733d8c54",
+   "name": "gauginos (wino, gluino, bino)",
+   "kind": "postulated",
+   "symmetry": "adjoints",
+   "origin": "gaugino masses from SUSY breaking",
+   "target": "wino >= 0.66 TeV, Omega <= 0.12",
+   "model": "scenario-dependent (S1-S3)",
+   "verdict": "SCENARIO",
+   "step": "step 3"
+  },
+  {
+   "hash": "cd21a0a98a06",
+   "name": "gravitino",
+   "kind": "postulated",
+   "symmetry": "local SUSY",
+   "origin": "m_3/2 from W0 / flux",
+   "target": "decays early enough",
+   "model": "S1 33 MeV (too late) / S2, S3 0.70 GeV",
+   "verdict": "SCENARIO",
+   "step": "step 3"
+  },
+  {
+   "hash": "95eb00672eee",
+   "name": "hidden U(4) gluons",
+   "kind": "postulated",
+   "symmetry": "U(4)_h on D7_1 (flux (1,1)(1,-1))",
+   "origin": "hidden stack (on the torus: N_f = 2 cross-links, D2535a)",
+   "target": "condensate holds volume",
+   "model": "blocked on the torus; P^2 home needed",
+   "verdict": "FAIL",
+   "step": "step 2"
+  },
+  {
+   "hash": "f7387fa7d028",
+   "name": "dark particle X",
+   "kind": "postulated",
+   "symmetry": "dark U(1) charge, asymmetric",
+   "origin": "filler pair off its O7-plane (D2529)",
+   "target": "Omega 0.12 at 12.8 GeV",
+   "model": "mass INPUT (D2538)",
+   "verdict": "INPUT",
+   "step": "step 4"
+  },
+  {
+   "hash": "cfd0aee9e0de",
+   "name": "dark photon A",
+   "kind": "postulated",
+   "symmetry": "dark U(1) gauge boson",
+   "origin": "off-plane filler pair; mixing from stretched strings (interweave)",
+   "target": "eps in allowed band, tau < 1 s",
+   "model": "eps = g_Y g_D delta/16pi^2 in band for 358 points (D2563)",
+   "verdict": "MET",
+   "step": "step 4"
+  },
+  {
+   "hash": "e07d3939129d",
+   "name": "negative-space states psi",
+   "kind": "negative-space",
+   "symmetry": "massless, charged only under the dark photon link",
+   "origin": "the layer beyond the dark photon (D2564); not yet placed in the geometry",
+   "target": "CMB safe; Delta N_eff 0.04-0.29",
+   "model": "Delta N_eff 0.134, CMB passes",
+   "verdict": "MET",
+   "step": "step 5"
+  },
+  {
+   "hash": "979540fbfa54",
+   "name": "dark energy field phi",
+   "kind": "postulated",
+   "symmetry": "shift symmetry (thread)",
+   "origin": "carrier open (record L4)",
+   "target": "w0, wa",
+   "model": "two dials (record)",
+   "verdict": "OPEN",
+   "step": "step 6"
+  }
+ ],
+ "steps": [
+  {
+   "step": "step 1",
+   "layer": "the single string -> the coupling torus",
+   "key": "SL(2,Z) invariance: E(tau,3/2) over all (m,n) strings",
+   "fracture": "the roll ends at the Z3 point rho (densest packing)",
+   "carries": "tau, C0"
+  },
+  {
+   "step": "step 2",
+   "layer": "torus -> Calabi-Yau (chi = 12)",
+   "key": "CY condition: 5 charges summing to 1; chi from the meetings of +/- sequences",
+   "fracture": "Z3 point -> P^2 surface (a new cycle)",
+   "carries": "the tilt (alpha-prime^3), the volume and P^2 moduli [hold FAILS here]"
+  },
+  {
+   "step": "step 3",
+   "layer": "branes on the shape -> the Standard Model",
+   "key": "index / tadpole / flux matching (3 families, hypercharge massless)",
+   "fracture": "crossings of stacks (families); N = 2 sector (Higgs)",
+   "carries": "quarks, leptons, gauge bosons, Higgs; cross-links to the hidden stack"
+  },
+  {
+   "step": "step 4",
+   "layer": "visible -> dark",
+   "key": "stretched strings between the visible and the off-plane filler pair",
+   "fracture": "kinetic mixing eps (the interweave)",
+   "carries": "dark photon, X"
+  },
+  {
+   "step": "step 5",
+   "layer": "dark -> negative space",
+   "key": "the dark photon strings linking to massless psi",
+   "fracture": "A -> psi psi",
+   "carries": "dark radiation = Delta N_eff 0.134"
+  },
+  {
+   "step": "step 6",
+   "layer": "late universe",
+   "key": "the thread (dark energy)",
+   "fracture": "\u2014",
+   "carries": "open"
+  }
+ ]
+}
