@@ -28553,3 +28553,8 @@ PARTIAL 1 (quarks: rank-1 Yukawa), SCENARIO 2 (gauginos, gravitino), INPUT 1 (X)
 **Step pattern (Danny 09:22, lock-and-key / fracture / mutation; stored in the registry):** step 1 single string -> coupling torus (key: SL(2,Z), fracture at the Z3 point rho);
 step 2 torus -> CY chi = 12 (key: charges sum to 1, fracture Z3 point -> P^2) [the hold fails here]; step 3 branes -> Standard Model (key: index/tadpole matching; fractures = crossings);
 step 4 visible -> dark (key: stretched strings; fracture = mixing eps); step 5 dark -> negative space (key: dark-photon strings to psi; carries the extra radiation); step 6 dark energy (open).
+
+## H-D2566 (29 Nov 2026, HYPOTHESIS — Danny 09:24) — the hold is the last step: one more point wraps entirely around negative space, which also acts as the control stick for the field's movements
+Mapping (mine): the hold fails because the tilt needs chi > 0 while the standard volume hold needs chi < 0 (D2559); the chi < 0 side is the MIRROR (the +/- sequences swapped, H-D2555), so
+"wrapping around negative space" = the volume is held through the mirror (chi < 0) side while the tilt is set on the chi > 0 side. A second reading: a D-term from the dark/negative-space
+U(1) (psi charged) whose FI term depends on the volume — the "control stick". Test now (D2566): does the hold work at the string-scale volume on the chi = -12 side?
