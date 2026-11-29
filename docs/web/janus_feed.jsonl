@@ -1,12 +1,3 @@
-{"k": "pulse", "s": "tests_lhc", "t": "tests_lhc", "w": 1.0, "why": "tool lhc_panel ok", "ts": 1795044124.453727}
-{"k": "pulse", "s": "tests_lhc", "t": "tests_lhc", "w": 1.0, "why": "tool lhc_future ok", "ts": 1795044125.161324}
-{"k": "pulse", "s": "X_rule", "t": "X_rule", "w": 1.0, "why": "tool lattice_lab ok", "ts": 1795044125.5392501}
-{"k": "pulse", "s": "X_rule", "t": "X_rule", "w": 1.0, "why": "tool lattice_lab ok", "ts": 1795044125.6243174}
-{"k": "pulse", "s": "X_rule", "t": "X_rule", "w": 1.0, "why": "tool lattice_lab ok", "ts": 1795044125.7095866}
-{"k": "pulse", "s": "X_rule", "t": "X_rule", "w": 1.0, "why": "tool lattice_lab ok", "ts": 1795044125.796699}
-{"k": "pulse", "s": "X_rule", "t": "X_rule", "w": 1.0, "why": "tool lattice_lab ok", "ts": 1795044125.9299834}
-{"k": "pulse", "s": "X_rule", "t": "X_rule", "w": 1.0, "why": "tool lattice_lab ok", "ts": 1795044126.2756782}
-{"k": "pulse", "s": "X_rule", "t": "X_rule", "w": 1.0, "why": "tool lattice_lab ok", "ts": 1795044126.9406574}
 {"k": "pulse", "s": "kaluza", "t": "kaluza", "w": 1.0, "why": "tool kaluza_stable ok", "ts": 1795044131.3876476}
 {"k": "pulse", "s": "serapis_point", "t": "string_meter", "w": 1.0, "why": "tool string_meter ok", "ts": 1795044131.420728}
 {"k": "pulse", "s": "serapis_e", "t": "serapis_point", "w": 1.0, "why": "tool serapis_emulator ok", "ts": 1795044131.5113957}
@@ -498,3 +489,12 @@
 {"k": "pulse", "s": "serapis_e", "t": "serapis_point", "w": 1.0, "why": "tool serapis_point ok", "ts": 1795452406.588172}
 {"k": "pulse", "s": "janus_lt", "t": "janus_lt", "w": 1.0, "why": "tool janus_lt ok", "ts": 1795452406.9054267}
 {"k": "pulse", "s": "tests_lhc", "t": "tests_lhc", "w": 1.0, "why": "tool lhc_xsec ok", "ts": 1795452407.219402}
+{"k": "pulse", "s": "serapis_e", "t": "serapis_point", "w": 1.0, "why": "tool serapis_point ok", "ts": 1795927933.21723}
+{"k": "pulse", "s": "janus_lt", "t": "janus_lt", "w": 1.0, "why": "tool janus_lt ok", "ts": 1795927933.7606547}
+{"k": "pulse", "s": "tests_lhc", "t": "tests_lhc", "w": 1.0, "why": "tool lhc_xsec ok", "ts": 1795927934.2270381}
+{"k": "pulse", "s": "serapis_e", "t": "serapis_point", "w": 1.0, "why": "tool serapis_point ok", "ts": 1795927961.6074219}
+{"k": "pulse", "s": "janus_lt", "t": "janus_lt", "w": 1.0, "why": "tool janus_lt ok", "ts": 1795927962.082567}
+{"k": "pulse", "s": "tests_lhc", "t": "tests_lhc", "w": 1.0, "why": "tool lhc_xsec ok", "ts": 1795927962.6760168}
+{"k": "pulse", "s": "serapis_e", "t": "serapis_point", "w": 1.0, "why": "tool serapis_point ok", "ts": 1795928011.561076}
+{"k": "pulse", "s": "janus_lt", "t": "janus_lt", "w": 1.0, "why": "tool janus_lt ok", "ts": 1795928012.1989267}
+{"k": "pulse", "s": "tests_lhc", "t": "tests_lhc", "w": 1.0, "why": "tool lhc_xsec ok", "ts": 1795928012.665631}

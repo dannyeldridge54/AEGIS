@@ -14,9 +14,9 @@
   "DH": 0.0
  },
  "H3": {
-  "cold_s": 2.819,
-  "warm_ms": 0.378,
-  "round_s": 4.06
+  "cold_s": 1.569,
+  "warm_ms": 0.235,
+  "round_s": 3.93
  },
  "H4": {
   "rounds": 1,
@@ -54,12 +54,6 @@
     "target_after": -22.157426858553038,
     "lnL_after": -8.457075888797636,
     "decision": "REJECT"
-   },
-   {
-    "round": 1,
-    "node": "N7 container",
-    "why": "FLAG term 12: no copy strength in 0.01-100 is both heavy (m^2/H^2 >= 9/4) and resting within 1% of s* = 3.275. Heavy from h = 0.631 (rests at s = 2.003); never matched.",
-    "decision": "FLAG"
    }
   ],
   "ended_null": true
@@ -77,9 +71,9 @@
  "verdict": {
   "H1": true,
   "H2": true,
-  "H3": false,
+  "H3": true,
   "H4": true,
   "H5": true,
-  "PASS": false
+  "PASS": true
  }
 }
