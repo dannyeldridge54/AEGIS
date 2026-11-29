@@ -27933,3 +27933,15 @@ What it buys: the tilt's FUNCTION stops being a choice (it is forced to be E(tau
 the hidden/visible tension scales to the plateau scale, times 1/(4 pi^2) — not computed (needs M_s and the brane tensions in plateau units). Note the sign: the regularised tension is NEGATIVE
 (D2505's kappa < 0), while C > 0 — so the leftover must be a NEGATIVE share of the subtracted bulk (the orientifold side over-cancelling), or the sign flip must come from the multiplicative
 coupling. Flagged as the first thing to check. HYPOTHESIS, no run.
+
+## D2512 (29 Nov 2026, Loom tick 12) — postulate (d)'s loop check: the ONE-LOOP holomorphic gauge kinetic function does not depend on the rolling field; only a universal one-loop shift could, and it is small [CENTRE, LITERATURE; 1 search + 1 fetch]
+Source: arXiv:0705.2366 (Akerblom, Blumenhagen, Lust, Plauschinn, Schmidt-Sommerfeld, "Instantons and holomorphic couplings in intersecting D-brane models"), IIA frame: eq. 2.7
+f_a = sum_I M_a^I U_I^c + f_a^1-loop(e^(-T_i^c)) + f_a^np; "must not depend on the complex structure moduli"; T^c "do not contain the dilaton"; N=2 sectors (3.5): holomorphic part ~ ln eta(i T^c);
+N=1 sectors (3.6): a Gamma-function of the angles, "non-holomorphic in U", so the holomorphic f^1-loop VANISHES there; universal one-loop redefinitions of S and U in sec. 5 (not reached).
+**Translation to (d) (T-duality dictionary, from memory, flagged):** IIA's U^c (which carries the 4D dilaton) <-> IIB's S and T; IIA's T^c <-> IIB's complex structure. So the holomorphic one-loop f depends on
+IIB complex-structure moduli only, NOT on the IIB axio-dilaton that rolls in (d): the visible coupling stays off the roll at one loop (D2509's d2 holds at this order). The angle/U dependence that does
+appear is non-holomorphic (Kähler-metric), not a slope of f.
+**Residual risk (reading).** A UNIVERSAL one-loop shift of S (sec. 5) would give every group the same small S-coefficient delta: visible slope delta, hidden 1 + delta; D2467's requirement then reads
+delta/(1 + delta) <~ 0.03-0.04 — satisfied for any loop-sized delta ~ O(1/(16 pi^2)) x group factors [estimate, not computed].
+**Status.** (d) passes the loop check at the holomorphic level; next: its tadpoles in the T-dual IIA frame (tools/seed CSU builder).
+Sources: arXiv:0705.2366.
