@@ -1,0 +1,7 @@
+# PREREG D2409 — the coupling's potential with the size frozen SMALL — locked 29 Nov 2026 02:12Z, before any run
+
+**Setting.** As PREREG_D2407 (size frozen, x = 0.3, single-field metric, same stencils, same slow-roll code, potential P1 = coupling part of the joint function), at torus volumes V_E = 1, 0.3, 0.08, 0.015 (t = -2 ln V_E = 0, +2.41, +5.05, +8.40). The last two are v4's third torus under D2408's big-volume case.
+**Reported for each.** P1 at twelve y values from 1.5 to 300; its smallest and largest value and where; whether it rises to a plateau; if the slow-roll code can run: hump, e-folds available, and n_s, r at 50 e-folds with shifts against the control (0.96010, 3.986e-4). If the code cannot run because the shape is not "zero near the knot, plateau far out", that is reported as NO PLATEAU, not patched.
+**Words fixed now (judged at 0.08 and 0.015).** SAME = 50 e-folds with |n_s shift| < 0.001 and |r shift| < 5%. SHIFTED = 50 e-folds with larger shifts. NO PLATEAU = no 50 e-folds or wrong shape.
+**Disclosed before the run.** No hand calculation. The lattice's own symmetry relates a very small torus to a large one at a different coupling, so some plateau may exist in other variables, but at fixed Einstein-frame volume I do not know what the coupling sees. D2402 found energy about 3 at t = +4 on the knot lines for the FULL expression; that was dominated by the size-slope term, which P1 does not include. No number computed.
+**One run.** tools/bridge/small_torus.py -> field_tests/results/d2409_small_torus.json.
