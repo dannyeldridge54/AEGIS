@@ -27781,3 +27781,19 @@ monopoles, the origin of cosmic magnetic fields, and strongly coupled magnets. B
 E(tau, 3/2) by a theorem, not by choice — giving the weight 3/2 a source on the brane side (D2369's "source power 3/2" and D2495's missing link). Caveats: zeta regularisation (the raw sum
 diverges, the sign is negative), a finite model has finitely many stacks (a complete (m, n) family needs bound states / (p,q) objects), and the potential uses the GRADIENT of ln E, not E
 itself. Next: lock a test — does the gradient form built from the truncated tension sum over |m|, |n| <= N converge to v5's F as N grows (shape and the 7.2983 coefficient)?
+
+## D2501 (29 Nov 2026, Loom tick 6) — Danny's magnetism idea TESTED: the regularised total tension of all (m,n) magnetised branes reproduces E(tau, 3/2), and our potential F from it, to 1e-4 / 1e-3 — PASS [CENTRE, COMPUTED; PREREG_D2501 locked first; run 1 FAIL on a buggy tail check (kept), DEVIATIONS D1 written first, rerun PASS]
+Result (field_tests/results/d2501_tension_sum.json): R_eps(tau) = sum' |w| e^(-eps |w|^2) - (pi^(3/2)/2) eps^(-3/2), w = (m + n tau)/sqrt(Im tau) (each term = the DBI tension of a brane
+with charges (m, n) on a unit-area torus), against -E(tau, 3/2)/(4 pi^2):
+| tau | target | R at eps = 1e-1 ... 1e-3 | rel. err. at 1e-3 |
+| rho | -0.225256 | -0.228052 -> -0.225283 | 1.2e-4 |
+| i | -0.228824 | -0.231848 -> -0.228854 | 1.3e-4 |
+| 1/2 + 2i | -0.290091 | -0.297918 -> -0.290165 | 2.5e-4 |
+| 0.3 + 1.5i | -0.247941 | -0.252325 -> -0.247983 | 1.7e-4 |
+converging monotonically as eps -> 0. Potential on x = 1/2: F from the tension sum vs v5's F: y = 2: 0.210363 vs 0.210131 (1.1e-3); y = 4: 0.649337 vs 0.648415 (1.4e-3).
+Run 1 met these same numbers but its tail check (an ad-hoc formula) failed; the fixed check (smallest omitted |w|^2 on the box boundary) passes. **Verdict: PASS.**
+**What it means (stated carefully).** The weight-3/2 function our whole potential is built from IS, numerically, the regularised total tension (magnetic-flux energy, in the magnetised-brane
+picture) of the complete family of (m, n) branes on the torus — a modular-invariant regulator, the tau-independent bulk term removed, and the remainder is E(tau, 3/2) up to -1/(4 pi^2),
+which drops out of F. This gives D2369's "source power 3/2" a physical origin on the brane side, alongside the Green-Gutperle instanton side. Not shown: that a real compactification contains
+the whole (m, n) family as physical states (bound states / (p,q) objects needed), nor why the bulk term is cancelled (here subtracted by hand; in a consistent model it is a tadpole-type
+constant). HYPOTHESIS D2500 -> computed identity PASS; physics status: a candidate origin, CONDITIONAL on the full family and the bulk cancellation.
