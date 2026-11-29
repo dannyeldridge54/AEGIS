@@ -8,7 +8,7 @@ ns = {'__name__': 'm'}; exec(src, ns)
 Fline, X, FT, dFT, SSTAR, K, U62 = ns['Fline'], ns['X'], ns['FT'], ns['dFT'], ns['SSTAR'], ns['K0'], ns['U62']
 ug = np.linspace(math.log(0.75), math.log(80.0), 4000); FSu = CubicSpline(ug, [Fline(X, math.exp(v)) for v in ug])
 R2, R3 = math.sqrt(2.0), math.sqrt(1.5); h = 0.1; YW, WW = 1.0, 0.05
-W = lambda y: 0.5*(1 + math.tanh((YW - y)/WW)); dW = lambda y: -0.5/WW/math.cosh((YW - y)/WW)**2
+W = lambda y: 0.5*(1 + math.tanh((YW - y)/WW)); dW = lambda y: 0.0 if abs((YW - y)/WW) > 300 else -0.5/WW/math.cosh((YW - y)/WW)**2
 def V(u, s): y = math.exp(u); f = float(FSu(u)); return f + f*s**-3 + h*FT(s) + W(y)*K*(s - SSTAR)**2
 def grad(u, s):
     y = math.exp(u); f, fp = float(FSu(u)), float(FSu(u, 1))
