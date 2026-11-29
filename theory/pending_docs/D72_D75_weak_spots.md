@@ -28590,3 +28590,8 @@ precision test (an even integer within +-0.06 by chance ~6%).
 ## D2568 (29 Nov 2026) — uncapped three-engine pulse: the whole field is STABLE at pulse 14 (negative space at 2, dark at 13, visible at 14 — as predicted from D2567's halving); 1,073,807,360 strings per string engine; the two sides agree to 4.0e-5 [CENTRE, COMPUTED; PREREG_D2568_PULSE_UNCAPPED; tools/rings/pulse_uncapped_d2568.py; 2.6 min]
 Last changes: V 8.4e-5, D 3.8e-5, N 0 (rule < 1e-4); cross-check N vs V/D 4.0e-5 (rule < 1e-3). Wound strings (divisor-weighted) in N at pulse 14: 1.76e12. No per-pulse count is a Mersenne number.
 The round trip D2569 (CLOSES) was run on this stable field.
+
+## H-D2570 (29 Nov 2026, HYPOTHESIS — Danny 09:45; saved for later) — Mersenne numbers as strings: one string is one number, at any scale (1, 0.1, 0.01 ...); connecting to more and more shapes gives a stepping pattern
+Mapping (mine, for the later test): M_p = 2^p - 1 = "111...1" (p ones in binary) = p unit strings in a row; read as a fraction, (2^p - 1)/2^p = 0.111...1 (binary) = 1/2 + 1/4 + ... + 1/2^p = 1 - 2^-p:
+a stepping pattern climbing toward 1 — the same "parts summing to 1" rule the Calabi-Yau charges obey (sum q = 1, D2549). Test to lock later: shapes whose charges are dyadic steps (q = 1/2^k)
+and whether the Mersenne exponents p (primes) mark the steps that close into consistent shapes; compare with the index (geometry/cy_index_v1.json). Earlier Mersenne tests: D1999, D2004, D2554 (NULL).
