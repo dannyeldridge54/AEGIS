@@ -1,0 +1,34 @@
+{"surface": ["pi", "\u03c0"], "hash": "b1566e6d5959", "kind": "constant", "conn": null, "freq": 3031}
+{"surface": ["e", "e"], "hash": "724aafe141e2", "kind": "constant", "conn": null, "freq": 301990}
+{"surface": ["zeta3", "\u03b6(3)"], "hash": "df774f4e5a8d", "kind": "constant", "conn": null, "freq": 65}
+{"surface": ["zeta2", "\u03b6(2)"], "hash": "e95fb1de2bc2", "kind": "constant", "conn": null, "freq": 18}
+{"surface": ["E_rho_3/2", "E(\u03c1,3/2)"], "hash": "fbf4bb4873a7", "kind": "constant", "conn": null, "freq": 2}
+{"surface": ["plateau_7.2983", "16\u03b6(2)/(3\u03b6(3))"], "hash": "b13b0100b6e9", "kind": "constant", "conn": null, "freq": 2}
+{"surface": ["rho", "\u03c1"], "hash": "f2a8dd1582da", "kind": "point", "conn": 3, "freq": 872}
+{"surface": ["i", "i"], "hash": "80421d5694f4", "kind": "point", "conn": 2, "freq": 174761}
+{"surface": ["sqrt3/2", "\u221a3/2"], "hash": "60df1738dc7b", "kind": "constant", "conn": null, "freq": 27}
+{"surface": ["x_dilution", "x"], "hash": "7a0190ea4fbb", "kind": "derived", "conn": null, "freq": 0}
+{"surface": ["chi12", "\u03c7"], "hash": "f1ec6a42d984", "kind": "integer", "conn": null, "freq": 1}
+{"surface": ["vol_ads", "Vol_AdS"], "hash": "12801eaa59cd", "kind": "derived", "conn": null, "freq": 0}
+{"surface": ["vol_up", "Vol_up"], "hash": "558e1081f006", "kind": "derived", "conn": null, "freq": 0}
+{"surface": ["r_osc_fit", "r = 0.598 \u03b4^2.68"], "hash": "073ab92fe7cd", "kind": "law", "conn": null, "freq": 0}
+{"surface": ["flip-flop", "\u21c4"], "hash": "ee1d9d8c8f1e", "kind": "structure", "conn": 1, "freq": 8}
+{"surface": ["torus", "\u25ce"], "hash": "588043aa2bd7", "kind": "structure", "conn": 1, "freq": 460}
+{"surface": ["mirror", "\u27f7"], "hash": "cc58c2f1f75b", "kind": "structure", "conn": 2, "freq": 270}
+{"surface": ["bond", "\u2248"], "hash": "fcf8e4fc3971", "kind": "structure", "conn": 2, "freq": 28}
+{"surface": ["zero-bracket", "(0)"], "hash": "f8c4b5f977dc", "kind": "structure", "conn": 0, "freq": 31}
+{"surface": ["compass", "\u25b3"], "hash": "038f67b61b35", "kind": "structure", "conn": 3, "freq": 51}
+{"surface": ["helix", "\u29d6"], "hash": "e9afdc821466", "kind": "structure", "conn": 2, "freq": 37}
+{"surface": ["vortex", "\ud83c\udf00"], "hash": "2ba48ac9705f", "kind": "structure", "conn": 1, "freq": 10}
+{"surface": ["lock-and-key", "\u26bf"], "hash": "a46476441375", "kind": "structure", "conn": 2, "freq": 10}
+{"surface": ["observer-centre", "\u2299"], "hash": "5afffa99d4bf", "kind": "structure", "conn": 0, "freq": 0}
+{"surface": ["twin-ladder", "\u2016"], "hash": "6d43067f914d", "kind": "structure", "conn": 13, "freq": 4}
+{"surface": ["doubling-circle", "\u2b21"], "hash": "87d9fbdc8e92", "kind": "structure", "conn": 6, "freq": 0}
+{"surface": ["zero bracket (0)"], "hash": "99101d6ea06d", "kind": "connection-class", "conn": 0}
+{"surface": ["flip-flop / torus"], "hash": "85ce44e09cf7", "kind": "connection-class", "conn": 1}
+{"surface": ["mirror pair"], "hash": "bfe6f91ae916", "kind": "connection-class", "conn": 2}
+{"surface": ["triangle / compass triad"], "hash": "9fcdd0f7d7f5", "kind": "connection-class", "conn": 3}
+{"surface": ["cube"], "hash": "96362312362d", "kind": "connection-class", "conn": 4}
+{"surface": ["cube + centre"], "hash": "3f15e24afa9b", "kind": "connection-class", "conn": 5}
+{"surface": ["hexagon / doubling circle"], "hash": "677664ebd532", "kind": "connection-class", "conn": 6}
+{"surface": ["thirteen-point ladder"], "hash": "ac2b2644fd6d", "kind": "connection-class", "conn": 13}

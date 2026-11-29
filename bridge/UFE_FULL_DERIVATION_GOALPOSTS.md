@@ -1,0 +1,28 @@
+# UFE full derivation — goalpost board (staged 29 Nov 2026, Danny 13:08: "stage all the goalposts and get it going ... I want a fully derived UFE")
+Rule: a row is DERIVED only when a locked run (PREREG + sha256) or a cited theorem gives it with no fitted dial, and the compass (COMPASS_STANDARD) triangulates it. Engine home = aegis_engine field node.
+Status codes: DERIVED · CONDITIONAL (derived given a named condition) · REQUIREMENT (we know the number it must have) · OPEN · INPUT (put in by hand).
+| # | Goalpost | Engine node | Status now | Next lock |
+|---|---|---|---|---|
+| U1 | Knots rho, i; E(tau,3/2); plateau 7.2983 | inflation | DERIVED (A1-A6) | — |
+| U2 | Why V = V_inf |grad ln E|^2 (founding step B1) | inflation | OPEN (reduced to one exponent, D2373) | species-scale derivation |
+| U3 | Tilt C = chi/(4(2pi)^3 Vol) with the UPLIFTED volume | inflation x volume | REQUIREMENT: re-score (D2603b: Vol 1.4-1.9e4) | D2615 (now) |
+| U4 | n_s, r, running from U1-U3 | inflation | DERIVED at Vol_AdS (D2556); redo after U3 | D2615 |
+| U5 | Overall volume during inflation | volume | REQUIREMENT n_X = 2 (zero bracket, D2608) or bond beta with alignment (D2614 table) | Kahler potential K(T_b, T_vis, tau, X) |
+| U6 | Alignment of the two holds (lock and key) | volume_release | REQUIREMENT <= 2% (5e12) ... 40% (1.4e15) (D2614) | from U5's K |
+| U7 | Visible cycle as a moving part (copy + racetrack) | visible_cycle | OPEN (D2602a) | two-field release engine |
+| U8 | Two couplings: hold g_s ~ 0.23 vs fibre at rho g_s = 1.155 | fibre_tau | OPEN (C13, D2604 beyond) | F-theory/dilaton split |
+| U9 | Gravitino scale / W0 | moduli | CONDITIONAL 4.7e12 - 1.4e15 GeV (D2600-D2614) | from U5 |
+| U10 | Delta N_eff | negative_space + volume | CONDITIONAL 0.134 (heavy) - 0.166 (light, 1%) (D2614) | follows U6 |
+| U11 | Baryogenesis (J1) | reheating | OPEN (needed; D <= 1e3 holds) | leptogenesis at T_rh 5e8, M1 |
+| U12 | Higgs coupling Z (Giudice-Masiero) | visible | OPEN (Z = 1 used; intersection Higgs, 1204.2551) | magnetised-D7 Kahler metric |
+| U13 | m_h = 125 GeV at high-scale SUSY (tan beta ~ 1, non-degenerate) | visible | CONDITIONAL (1706.00013) | spectrum run |
+| U14 | alpha_s threshold (one vector-like pair) | visible | CONDITIONAL (D2316) | spectrum |
+| U15 | Hidden condensate N_f = 2, bidoublet vev (term 12 RISK) | hidden_U4 | OPEN | del Pezzo hidden stack |
+| U16 | Three families, rank-1 Yukawa, masses/mixing | electron, neutrinos | INPUT (corrections owed) | — |
+| U17 | Dark matter 12.8 GeV + dark photon eps | dark_matter, dark_photon | CONDITIONAL | portal derivation |
+| U18 | Dark energy thread | late_universe | OPEN (carrier, D2392) | — |
+| U19 | Nucleosynthesis network (D/H, Y_p, Li) from the field's T(t) | nucleosynthesis | stub (windows only) | network engine (feeds fusion/medical) |
+| U20 | Proton (QCD) from the gauge sector | proton | stub | lattice-informed estimate |
+| U21 | One explicit CY/F-theory fold hosting all of the above | moduli | OPEN (carried: e300b44ea36f, 59cd5a95d4a1 chi 12 + P^2) | geometry ladder layers 3-5 |
+Index: geometry/aegis_index_v1.json (fields, runs, stored runs, 773 shapes, terms; prime flags vs a matched null); terminology: aegis_engine/lexicon.py; tokens: geometry/aegis_tokens.jsonl.
+Languages: a separate language model layer later (Danny 13:08); the science layer keeps symbols, numbers and terms only.
