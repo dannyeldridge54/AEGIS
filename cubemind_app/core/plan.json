@@ -88,8 +88,8 @@
   {
    "n": 15,
    "what": "One .exe",
-   "state": "next",
-   "how": "recipe and build script are in the folder; runs from Python today"
+   "state": "done",
+   "how": "built on the PC 2026-11-28: CubeMind_App\\dist\\CubeMind\\CubeMind.exe (all tests passed first). The running copy still starts from Python; the .exe keeps its data in %LOCALAPPDATA%\\CubeMind"
   }
  ]
 }
