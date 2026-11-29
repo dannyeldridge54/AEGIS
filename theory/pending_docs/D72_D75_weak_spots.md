@@ -29009,3 +29009,14 @@ Finding: the residual r depends on the misalignment, not on m3/2 (2.9e-6 at 1%, 
 ## D2604a (CORRECTION from D2605) — Route 1 alignment tolerances
 D2604 used r = dphi^2/6 (small-oscillation estimate). The dynamics give r ~ 8e-4 at 10% (estimate 1.1e-3: fine) but r ~ 0.2 at 50% (estimate 0.028: 7x too small; the bond exp[beta dphi^2] and the
  anharmonic potential add energy). So D2604's "140% at the heavy end" is WRONG: the dynamical tolerance at 1.41e15 is between 10% and 50%; at 5e12 it is between 1% and 10% (estimate 1.3% stands).
+
+## D2609 (CENTRE) — H-D2608 reading 2: the push flips sign each half-section (PREREG_D2609_ALTERNATING_PUSH) — FLIP-PARTIAL
+24 runs (the lock's "48" miscounted 3 x 2 x 2 x 2 = 24; all 24 run). The volume is held in 21/24 (fails only for dN = 1 sections without the bond, and one heavy-end case), but the residual energy fails
+ the D2601 bound in 22/24: the alternating push PUMPS the volume (a parametric drive) — r = 1.7e-4 to 3.7e-2 at 5e12 (bound 1.8e-5), 2.8e-3 to 7.7e-2 at 8.5e13 (bound 1.2e-3), 4.1e-2 to 0.47 at 1.41e15 (bound 0.085).
+ Passes only at the heavy end with p0 = 4/3 and half-sections of 0.25 e-fold (dN = 0.5), r = 4.1e-2 / 4.6e-2. Shorter sections always do better (closer to the averaged p = 0); the bond helps at the light end
+ and hurts at the heavy end. Mirror: anti-correlated (-0.5 to -0.7) at the light end, but IN PHASE (+0.6 to +0.98) at the heavy end — the bond is driven with the volume there, not against it.
+ Ledger residual is huge (up to 1e10) because the sign switch is a jump (as built); flagged.
+Reading: flip-flopping the push section by section approaches the (0) bracket only when the sections are short compared with an oscillation; otherwise it resonates and pumps energy in.
+ The fast-switching limit is the D2608 p = 0 result (holds everywhere); so the requirement stands: an averaged (volume-blind) inflation energy.
+Also recorded: COMPASS STANDARD (bridge/COMPASS_STANDARD.md, Danny 12:35) — every engine result from D2611 on gets three vectors (engine / analytic / independent integrator) with a 7-null rotation;
+ D2610 was locked but never run and is superseded by D2611.
