@@ -49,10 +49,10 @@
 
 | ID | Item | Target | Standing |
 |---|---|---|---|
-| C1 | Explicit compactification with exactly the SM spectrum | built | NONE (v4 Z6-II assembled; Orbifolder models are heterotic comparisons) |
+| C1 | Explicit compactification with exactly the SM spectrum | built | CONDITIONAL (D2453): a published four-stack MSSM on our own orbifold, Z6′ = Z6-II (arXiv:0705.0646), tadpoles cancelled; v4 must be one of that class |
 | C2 | RR tadpoles (D3, D7), NSNS tadpoles | cancel | MISS → COND (cost 46 vs budget 4-6; B2 route) |
-| C3 | K-theory constraints; Freed-Witten anomalies | satisfied | UNTESTED for v4 (done for the Z2×Z6′ PS model) |
-| C4 | Anomalies: cubic, mixed, gravitational, Witten; Green-Schwarz | cancel | UNTESTED for v4 |
+| C3 | K-theory constraints; Freed-Witten anomalies | satisfied | CONDITIONAL (D2453): trivially satisfied in the Z6′ SM-like class (arXiv:0806.3039); v4 must be one of it |
+| C4 | Anomalies: cubic, mixed, gravitational, Witten; Green-Schwarz | cancel | CONDITIONAL (D2453): RR tadpoles + generalised Green-Schwarz with no FI term in the Z6′ class (arXiv:0806.3039) |
 | C5 | Massless hypercharge U(1)_Y | yes | COND — exists in a published weak-coupling Standard-Model geometry (arXiv:1708.09452, D2349); not shown for ours |
 | C6 | Hypercharge normalisation k_Y (5/3?) and the fractional step | fixed | CONDITIONAL (D2387): in the published weak-coupling geometry Q_Y = (3Q_V + Q_W)/6, so the unified normalisation needs the V cycle to be 3× the colour cycle (derivation ours, by hand) |
 | C7 | Three families: mechanism and why three | derived | INPUT-like (flux 9 / M = 4) |
@@ -67,7 +67,7 @@
 | C16 | Soft terms flavour- and CP-safe | bounds met | CONDITIONAL: squark mixing × phase ≲ 0.15–0.25 needed (D2384, D2388) |
 | C17 | μ-term and Bμ | derived | COND (instanton-natural) |
 | C18 | Gauge thresholds (one number: B̃ = -3.54 ⇔ Δ₃ = +0.044) | derived | NONE |
-| C19 | Dark sector consistency (SU(12) confines; needs separate U(1)) | consistent | MISS (D2098 conflict) |
+| C19 | Dark sector consistency (SU(12) confines; needs separate U(1)) | consistent | FAIL as written (D2453): hidden rank ≤ 3 on Z6-II with a three-generation visible sector — v4's dark SU(12) cannot exist there; dark sector to be re-homed |
 | C20 | Dark-glueball safety of every hidden factor | safe | HAVE (listed stacks) |
 | C21 | Tachyon-free spectrum; no runaway directions | none | racetrack version: **FAIL during inflation** (D2370); same-function version (postulate, D2394): no runaway at any strength — PASS under lock; end state OK |
 | C22 | Perturbation theory / EFT power counting; cutoff below species scale | stated | partly (D2297) |

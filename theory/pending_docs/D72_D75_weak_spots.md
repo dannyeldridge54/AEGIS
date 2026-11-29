@@ -27113,3 +27113,37 @@ data, as the lock requires: if term 12 is realised this way, the r prediction ri
 **Term 12 (holding the volume) at the end of tonight:** CONDITIONAL, with a full classical account that lands the size, costs no new dial, and shifts r by
 ~+8%; open: (i) v4's explicit brane configuration with a fluxed condensing stack (dual Coxeter 3-12) parallel to and separated from the visible branes, (ii) the
 copy's literature home at order 3/2.
+
+## D2453 (29 Nov 2026) — v4's explicit brane configuration, first pass: adopt the published Z6' (= Z6-II) construction; what it fixes and what it breaks [CENTRE, LITERATURE; 2 searches + 3 fetches; Danny 04:35 CST: "do it"]
+**Why from the literature, not from scratch.** v4 sits on T6/Z6-II with an orientifold. Writing its brane stacks by hand means solving the bulk AND exceptional
+(twisted) tadpole conditions of that orbifold — the step every published model does with a computer search. Those searches exist for exactly this orbifold
+(Z6' = Z6-II, IIA intersecting D6-branes; the T-dual of IIB magnetised D7/D9), so the honest first pass is to take their solution space as v4's.
+**The visible sector (arXiv:0705.0646, Gmeiner-Honecker).** Four stacks: U(3)_a x U(2)_b x U(1)_c x U(1)_d -> SU(3) x SU(2) x U(1)_Y x U(1)^3; the MSSM spectrum
+with one Higgs pair and no right-handed neutrinos; RR tadpoles cancel ("the overall homology class of the D6-branes and O6-plane must vanish", bulk and
+exceptional parts separately); U(1)_a anomalous and massive (Green-Schwarz), U(1)_d massless (one unwanted U(1) coupling only to Higgs doublets); complex
+structure fixed by the orbifold, Kähler moduli and dilaton NOT stabilised. This is v4's "split stacks" requirement (D2064) met, in print.
+**The hidden sector (arXiv:0806.3039, statistics of 7.1e6 three-generation models with no chiral exotics).** 99.1% carry a hidden sector, ALL of it SO/Sp(2N)
+with at most three extra branes (rank <= 3: rank 1 in 93%, 2 in 34%, 3 in 6.2%); hidden matter is non-chiral, vector-like ((1,2;6), (1,1;15) examples); "the
+K-theory condition turns out to be trivially fulfilled"; the Green-Schwarz mechanism gives massive U(1)s with no FI term when supersymmetry holds; hypercharge
+stays massless when its three-cycle is Omega R-invariant.
+**What this fixes in our checklist (as rows for v4 IF v4 is one of these models).**
+- C1 (explicit SM spectrum): an example exists on our orbifold (four stacks) — CONDITIONAL on v4 being such a model.
+- C3 (K-theory): trivially satisfied in this class (0806.3039) — CONDITIONAL likewise.
+- C4 (anomalies): RR tadpole cancellation + generalised Green-Schwarz with no FI term (0806.3039) — CONDITIONAL likewise.
+- C5 (massless U(1)_Y): Omega R-invariant hypercharge cycle (0806.3039) — CONDITIONAL likewise. D5 stays untested (global symmetries need the full spectrum).
+**What it breaks — stated plainly.**
+1. **v4's dark SU(12) cannot exist** on this orbifold with a three-generation visible sector: the hidden rank is at most 3 (tadpole). Every part of the record that
+   uses the dark SU(12) (the dark cycle's condensate at sigma_d = 40.3, D1812; the thread on the dark SU(12) cycle, D1887; the dark-photon stack) needs re-homing.
+   This confirms the earlier "doubtful" (line ~20704) as a FAIL for v4's dark sector AS WRITTEN on Z6-II.
+2. **The old volume stabiliser (rank >= 9 condensates, D2317/D2344) is impossible here** — but tonight's term-12 route no longer needs it: the copy holds the size
+   during the roll and the coupling-switched racetrack needs a group of dual Coxeter 3-12 (D2448). The largest hidden group allowed, SO(6) / Sp(6), has dual
+   Coxeter number 4: with one unit of S-coupling that is a kappa = pi, inside the passing window 2-4; with half a unit (the SO/Sp normalisation kappa = 2, if it
+   halves the S-coefficient — not checked) it is pi/2, below it. D2454 (locked, running) tests both.
+3. **The gauge couplings in this class depend on the complex structure, not the dilaton**, once the dilaton is traded for M_string / M_Planck (0806.3039, eq. 33) —
+   so whether a hidden stack's coupling contains OUR rolling S (the premise of D2424-D2448) has to be read off the IIA-IIB dictionary for these stacks; in IIA the
+   tree-level f carries S times a wrapping product plus U-terms [reading, not checked].
+**Net.** First pass done: v4's visible sector and its consistency conditions (tadpoles, K-theory, anomalies, massless hypercharge) have a published home on its own
+orbifold; its hidden sector is forced to be small (rank <= 3), which kills the dark SU(12) but is exactly the size term 12's switch-on can use (pending D2454 and the
+S-coefficient). Owed: (a) pick one concrete model from that class with a rank-3 hidden stack and write its wrapping numbers; (b) the IIA-IIB map of its hidden
+gauge coupling to read the S-coefficient; (c) re-home the dark sector (thread carrier, dark photon, dark matter's 12.8 GeV) without SU(12).
+Sources: arXiv:0705.0646, arXiv:0806.3039.
