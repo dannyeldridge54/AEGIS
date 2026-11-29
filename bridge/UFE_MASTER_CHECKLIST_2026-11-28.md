@@ -625,3 +625,12 @@ the 0.687 TeV wino (D2547 TENSION); (3) tilt needs chi > 0 vs published chiral L
 Negative space -> dark photon -> visible -> positive space, forward and backward, then reversed: SAME RESULTS. Fixed point meets every engine goal, CMB clean, volume held at 1.11e4 by a natural
 (O(1)) positive loop-type layer — the hold is CONDITIONAL-PASS in the analytic model. Owed: full two-modulus numerical check (rerun D2575), the loop coefficient's sign/size for a real shape,
 the wino -> dark decay channel, psi's place in the geometry, a referee pass on D2549-D2576.
+
+## CLOSURE SETS (29 Nov 2026, D2587-D2598)
+- [x] Full web coupled (D2587) - one combination closed; [x] centre engines X, A, F (D2588); [x] 13-layer cascade PATTERN (D2589)
+- [x] phi0 derived from inflation ~ M_P (D2594); [x] 17-layer ladder CLOSED, robust (D2595); [x] wino withdrawn, gravitino ok, N-branching (D2596)
+- [x] EFT/KK control CONTROLLED (D2597); [x] soft-scale Majorana CLOSED-NATURAL (D2598)
+- [ ] Z (Higgs-modulus coefficient at the intersection) -> fixes Delta N_eff 0.09-0.29
+- [ ] tan beta ~ 1 + non-degenerate spectrum for m_h = 125 GeV at M_S ~ 1e13 GeV
+- [ ] kappa ~ 0.1 from the N sector
+- [ ] referee pass on D2549-D2598

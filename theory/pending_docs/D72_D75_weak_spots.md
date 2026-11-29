@@ -28811,3 +28811,12 @@ Survivors (n = volume power in M_N): (a) n=1 0.057% (log m3/2 15.0-15.125, log M
 Minimum n for a controlled region: 1 under both estimates. Continuous requirement at m3/2 just under M_KK(a), Z = 2: n >= 0.763.
 Reading: the closure stays inside 4D control, tightly at n = 1 (m3/2/M_KK(a) ~ 0.7-0.93), comfortably for n >= 2. Numerical observation: the needed M1 ~ 1e12 GeV is close to M_P/Vol^{3/2} = 2.1e12 —
  i.e. a Majorana mass at the soft (gaugino) scale, M_N ~ kappa M_1/2, which would give n = 3/2 (> 0.763). Next set (D2598): tie M1 to the soft scale and remove it as a free dial.
+
+## D2598 (CENTRE) — Set 10: Majorana mass at the soft scale, M1 = kappa m3/2/sqrt(Vol) (PREREG_D2598_SOFT_MAJORANA) — CLOSED-NATURAL
+Cutting layers: L4 EFT 97.3%, L4b KK 87.6%, L5 flux 35.4%, L7 baryogenesis 0.58%, R9 Y_p 0.37% (final).
+Confirmed edges: log m3/2 14.802 (baryogenesis) - 15.155 (KK control) -> m3/2 = 6.3e14 - 1.43e15 GeV; log kappa -1.147 to -0.799 -> kappa = 0.071 - 0.159 (both baryogenesis); Z >= 0.867 (N_eff) to range end 3.
+Median predictions: m3/2 1.0e15 GeV, W0 21.3, kappa 0.10, M1 9.5e11 GeV, m_vol 3.3e12 GeV, T_R 5.1e8 GeV, Y_B 1.7e-10 (2x need), y_nu3 0.040, M_1/2 9.5e12 GeV, m3/2/M_KK 0.70.
+Read-out (not a new test): Delta N_eff depends only on Z across the region: Z 0.87 -> 0.286, 1.0 -> 0.269, 1.5 -> 0.206, 2.0 -> 0.156, 2.5 -> 0.118, 3.0 -> 0.091.
+Status after Sets 1-10: every scannable layer closed; three theory items remain: (1) Z (Higgs-modulus Giudice-Masiero coefficient at the intersection) — fixes Delta N_eff;
+ (2) tan beta ~ 1 and a non-degenerate spectrum for m_h = 125 GeV at M_S ~ 1e13 (1706.00013); (3) the Majorana coefficient kappa ~ 0.1 from the N-sector Kahler/superpotential.
+v6 forward-test changes: wino 0.687 TeV WITHDRAWN (gauginos ~1e13 GeV); new: Delta N_eff 0.09-0.29 (Z-dependent), no TeV superpartners, r 4e-4 unchanged, n_s 0.97274 unchanged.

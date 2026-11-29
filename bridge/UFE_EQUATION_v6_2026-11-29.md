@@ -122,3 +122,10 @@ The four candidate branches were compared on one board (D2510, corrected by D250
 - dark matter 12.8 GeV
 - proton 1.6e35 yr
 - ~~ΔN_eff = 0.08–0.09~~ withdrawn (D2533a). No ΔN_eff forward number (TENSION, D2547).
+
+## 6. Closure of the volume-modulus sector (D2585-D2598, 29 Nov 2026)
+- Inflation fixes the modulus start phi0 ~ M_P (m_vol << H_inf = 4.96e12 GeV) — D2594.
+- Baryons come from the modulus decay into heavy neutrinos (non-thermal leptogenesis) — D2595/D2596.
+- Closed, natural region (D2598): m3/2 = 6.3e14 - 1.43e15 GeV (W0 ~ 20), Majorana M1 = kappa m3/2/sqrt(Vol) with kappa 0.07-0.16 (M1 ~ 1e12 GeV), T_R ~ 5e8 GeV, inside 4D control (m3/2/M_KK ~ 0.7).
+- Forward tests changed: the 0.687 TeV wino is WITHDRAWN (gauginos ~1e13 GeV, no TeV superpartners); Delta N_eff = 0.09-0.29, set by the Higgs coefficient Z (Z = 2 -> 0.156).
+- Open theory items: Z; tan beta ~ 1 with a non-degenerate spectrum for m_h = 125 GeV (arXiv 1706.00013); kappa ~ 0.1.

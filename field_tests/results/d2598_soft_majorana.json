@@ -1,0 +1,101 @@
+{
+ "cascade": [
+  {
+   "layer": "L4 EFT m<M_s",
+   "fraction": 0.9734513274336283
+  },
+  {
+   "layer": "L4b KK control",
+   "fraction": 0.8761061946902655
+  },
+  {
+   "layer": "L5 flux W0",
+   "fraction": 0.35398230088495575
+  },
+  {
+   "layer": "L7 baryogenesis",
+   "fraction": 0.005849786833767777
+  },
+  {
+   "layer": "R9 Y_p",
+   "fraction": 0.00366898630213915
+  }
+ ],
+ "final_fraction": 0.00366898630213915,
+ "ranges": {
+  "log_m32": [
+   14.75,
+   15.125
+  ],
+  "Z": [
+   0.9,
+   3.0
+  ],
+  "log_kappa": [
+   -1.2,
+   -0.7999999999999998
+  ]
+ },
+ "start": [
+  15.0,
+  1.75,
+  -1.0
+ ],
+ "edges": {
+  "log_m32_low": {
+   "edge": 14.802430272102356,
+   "confirmed": true,
+   "set_by": [
+    "L7 baryogenesis"
+   ]
+  },
+  "log_m32_high": {
+   "edge": 15.155404567718506,
+   "confirmed": true,
+   "set_by": [
+    "L4b KK control"
+   ]
+  },
+  "Z_low": {
+   "edge": 0.8665581345558167,
+   "confirmed": true,
+   "set_by": [
+    "R10 N_eff"
+   ]
+  },
+  "Z_high": {
+   "edge": 3,
+   "at_range_end": true
+  },
+  "log_kappa_low": {
+   "edge": -1.1468815803527832,
+   "confirmed": true,
+   "set_by": [
+    "L7 baryogenesis"
+   ]
+  },
+  "log_kappa_high": {
+   "edge": -0.7990508079528809,
+   "confirmed": true,
+   "set_by": [
+    "L7 baryogenesis"
+   ]
+  }
+ },
+ "predictions": {
+  "m32": 1000000000000000.0,
+  "W0": 21.267148271795453,
+  "Z": 1.75,
+  "kappa": 0.1,
+  "M1": 949157995752.499,
+  "m_vol": 3303069825218.697,
+  "T_R": 511928089.79675746,
+  "dN": 0.17914580520944692,
+  "Y_B": 1.721368836849661e-10,
+  "y_nu3": 0.039591778325053575,
+  "M_half": 9491579957524.99,
+  "m32_over_MKK": 0.6991898950799006
+ },
+ "natural_kappa_inside": true,
+ "verdict": "CLOSED-NATURAL"
+}
