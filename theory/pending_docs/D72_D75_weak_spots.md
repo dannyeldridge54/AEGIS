@@ -28132,3 +28132,16 @@ sit away from the O7s (they carry flux or are moved), so locally the cancellatio
 orientifold-limit treatment — and it is exactly where control at rho (V7) and the rolling (V6) meet: at the end of the roll the fold must become a constant-coupling configuration at rho (E6-type fibres where colour sits, D2327).
 **Status.** V6 sharpened, not solved: a construction needs (i) local 4-per-O7 cancellation for the fillers, (ii) the flux-carrying stacks' local tau profile kept small during the roll, (iii) at rho, the transition to a
 constant-coupling fibre. None of the three is computed.
+
+## D2533 (29 Nov 2026, Set 1 of the v6 run plan) — V2: Delta N_eff fixed at 0.08-0.09 and every engine goal still met (PASS); V8: the next slow-roll order cannot fix the fitter (FAIL by breakdown) — the engine must use the exact background [CENTRE, COMPUTED; PREREG_D2533_SET1 + DEVIATIONS D1-D2]
+Danny 07:57: "review all the other steps ... once these numbers are locked, keep running until you get the next set ... full plan ... start the engine and run."
+**Part A (V2), PASS.** Reading fixed in the lock: f_vis sits on one Kaehler modulus with K = -ln(T + Tbar) (n = 1); the modulus (> 30 TeV) can decay to TeV gauginos, so
+that channel is open -> D2519's row: Delta N_eff = 0.08-0.09. Layered engine at the geometric threshold (alpha_s = 0.1175): Delta N_eff 0.080 / 0.085 / 0.090 all
+PASS (no goal unmet); pulls N_eff +0.79/+0.82/+0.85, Y_p +1.09/+1.11/+1.13, D/H -1.50/-1.46/-1.43, alpha_s -0.56, n_s +0.57, theta12 +1.03. So v6 needs NO
+Delta N_eff dial: its own size-modulus decay supplies a value that meets every goal. Forward number: Delta N_eff = 0.085 +- 0.005 (stat. of the reading only; the
+axion-width normalisation for general n stays flagged, D2519). D2531's forward entry "~0.12" is superseded in favour of 0.08-0.09 — recorded here BEFORE any new data.
+**Part B (V8), FAIL by breakdown.** The truncated second-order Hubble epsilon (Liddle-Parsons-Barrow) never reaches 1 (D1) and goes negative in the last e-fold once
+the end is put at eps_V = 1 (D2), so the e-fold count is undefined. Lesson (the lock's FAIL branch): the 5% disagreement in r in D2510 is an END-of-inflation /
+e-fold-mapping error, which no slow-roll order repairs. The main engine (rings.pattern -> janus_calc spectra3) already uses the EXACT background with third-order
+Hubble-flow n_s and second-order r, so the engine's own numbers are not affected; only D2510's side fitter is. V8 closes as: "use the exact background" (DONE in the
+main engine); D2510's tester numbers stand.

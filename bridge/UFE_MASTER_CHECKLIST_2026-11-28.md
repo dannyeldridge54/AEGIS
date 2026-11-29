@@ -542,15 +542,27 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 CONDITIONAL; tilt C, plateau height, lepton/neutrino/quark inputs are FITTED/INPUT; Delta N_eff is a REQUIRED number with a computed source band (D2519). Every engine goal is met (D2517).
 | # | Step to "ready to present" | Status (29 Nov 07:40) |
 | V1 | Every engine goal met with no fitted threshold | DONE (D2517) |
-| V2 | Delta N_eff source computed | DONE as a band 0.08-0.43, window met for 4/6 cases (D2519); fix n and gaugino masses -> one number |
+| V2 | Delta N_eff source computed | DONE: n = 1, gauginos open -> 0.08-0.09; every engine goal met at 0.080/0.085/0.090 (D2533 PASS); no Delta N_eff dial left |
 | V3 | Tadpoles, orientifold images, hypercharge, K-theory for v6's brane stacks (magnetised 7-branes / F-theory) | PARTLY: SUSY rule applied (single-torus flux not SUSY -> D2509 d2 withdrawn; v5 stacks kept, D2520); tadpole budget written (D2521); same-direction D7 stacks: |I_ab| = 3 impossible (D2522), |I_ab| = 4 exists but always >= 16 mirror doublets — EXCLUDED (D2523); visible = published magnetised-D7 MSSM hep-th/0412150 (f_1 = T_1 + 9S, g = 3, 3 generations), tadpoles fillable with unfluxed fillers, D3 budget 112 (D2524); hidden U(4) in direction 1 (flux (1,1)): crossings with U(4)_vis non-chiral, with the SU(2)s vector-like (D2525) — consistent at the level of SUSY + tadpoles + chirality; K-theory parity PASS (D2526); U(4) -> U(3) x U(1) by moving one brane on T1, B-L and hypercharge massless (D2527) — V3 CONDITIONAL-PASS; open: vector-like (2,4_h) masses, full N=2/adjoint spectrum |
 | V4 | Tilt C's size and sign from the tension leftover | sign EXPLAINED as O-plane over-cancellation (reading, D2521); size delta = 4 pi^2 C ~ 1.3-4.9e-5 OPEN |
 | V5 | Plateau height V_inf (sets A_s) from the construction | natural size: V_inf = A M_s^4, A = 0.19-0.24 at v4's unification scale (D2528, estimate); prefactor not derived |
 | V6 | F-theory construction with a rolling fibre tau on the plateau | OPEN, sharpened (D2532): needs local 4-D7-per-O7 cancellation for the fillers (tau a constant modulus), small local tau profiles near the fluxed stacks, and a constant-coupling fibre at rho at the end |
 | V7 | Control at rho (F-theory geometric description for OUR fold) | CONDITIONAL (D2497) |
-| V8 | Engine fitter at second-order slow roll (r agreement to 5%) | OPEN (D2510 lesson) |
+| V8 | Engine fitter at second-order slow roll (r agreement to 5%) | CLOSED (D2533): next order breaks down at the end of inflation (FAIL by breakdown); the main engine already uses the exact background — only D2510's side fitter was affected |
 | V9 | Flavour inputs (Koide, quark spurion, neutrino fluxes) from v6's brane geometry | OPEN (inputs in v5) |
 | V10 | Dark sector re-homed without SU(12) (C19), consistent with v6's hidden SU(4) | CANDIDATE: the O7 tadpole fillers (8, 15, 15 unfluxed branes, f = T only) + a dark U(1) from a pair moved off the plane (D2529); DM mass not derived |
 | V11 | One fit card regenerated (GOALPOSTS step 3) and forward predictions locked incl. Delta N_eff (step 4) | DONE: fit card = D2517; forward lock PREREG_D2531_FORWARD_v6 (12 predictions, 2 new) |
 | V12 | Independent referee pass on v6 (fresh context) | OPEN |
 
+
+## v6 RUN PLAN (29 Nov 2026, 07:57 — Danny: "review all the other steps ... keep running until you get the next set ... full plan ... start the engine and run")
+One set = one lock, one run, one D-note. The plan stops on its own only for: a download, a subagent (V12), or a set that returns NULL.
+| Set | Items | What is computed | Status |
+|---|---|---|---|
+| 1 | V2, V8 | Delta N_eff reading + engine check; second-order fitter vs exact tester | DONE (D2533): V2 PASS (0.08-0.09); V8 closed (exact background) |
+| 2 | V9 | Yukawa ratios from g = 3 magnetised zero-mode overlaps (theta functions) at tau = rho on the visible tori | next |
+| 3 | V3 rest | non-chiral (N = 2) sector counts for every stack pair with a zero index on one torus; mass of the vector-like (2,4_h) pairs vs brane separation | queued |
+| 4 | V4, V5 | the tilt's size from the tension leftover; plateau prefactor A | queued (may be NULL) |
+| 5 | V10 | dark-matter mass from the off-plane filler pair | queued |
+| 6 | V6, V7 | literature: constant-coupling fibre at rho with a rolling start | queued (literature only) |
+| 7 | V12 | independent referee pass | needs Danny's OK (one background agent) |
