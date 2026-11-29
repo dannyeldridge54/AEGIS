@@ -28111,3 +28111,10 @@ gives a U(1) — a dark photon — whose kinetic mixing with hypercharge comes f
 matter (12.8 GeV asymmetric, D2318/D2315a) and dark-photon window (0.3-12.8 GeV) then need a home in one of these filler groups instead of SU(12) — the group, its confinement scale and the 12.8 GeV are NOT
 derived here. **C19:** from "FAIL as written" to "re-home candidate: the O7 filler sector" (CONDITIONAL). Constraint to check next: the filler groups' rank (8, 15, 15 branes) must not over-close or
 over-heat (Delta N_eff from light dark glue is bounded by D2515's window, which v6 already partly spends on the size modulus' axion).
+
+## D2530 (29 Nov 2026, pp — V10 constraint) — the O7 filler groups confine at ~1e14-1e15 GeV: no extra radiation from them, but also too heavy to be the 12.8 GeV dark matter [CENTRE, ESTIMATE in code; one-loop pure-SYM running, b = 3 h^vee]
+Couplings: direction-1 fillers share T1 with the visible colour stack (whose 1/alpha ~ 17 + 9 x 0.866 = 25 at rho, D2520) -> filler 1/alpha ~ 17; direction-2/3 fillers share T2, T3 with the weak SU(2)s (f = T only)
+-> 1/alpha ~ 25 [readings; M_s = 6.8e15 GeV, D2488]. Lambda = M_s exp(-2 pi (1/alpha) / b): SO(16) 5.4e14, Sp(16) 1.3e14 (direction 1); SO(30) 1.1e15, Sp(30) 2.6e14 GeV (directions 2, 3).
+**Reading.** (1) Their glueballs sit at ~1e14-1e15 GeV and decay long before BBN: they add NOTHING to Delta N_eff — D2515's window stays for the size modulus' axion (D2519). (2) They cannot hold 12.8 GeV dark matter: the
+dark matter must live in a small sector — e.g. a filler pair moved off the plane (a U(1) or small U(N) with a low confinement scale or no confinement) — the 12.8 GeV is still not derived. V10: constraint PASS,
+DM home narrowed to "a small off-plane piece of the filler sector".
