@@ -29081,3 +29081,13 @@ F4 (U19 via the conjoining axis Delta N_eff): visible-engine BBN pulls across th
  0.257: -0.26, +1.87, +1.83 — all goals met (BBN-PASS-ACROSS-BAND); Y_p climbs toward its limit at the light end.
 F5: 0e52f78c5ce6 (chi 18) has 36 Kahler moduli (h11) to fix vs 21 for e300b44ea36f (chi 12): the tilt-centring shape costs 15 more moduli.
 ## D2554a (CORRECTION) — 70ddd85daa95: (h11, h21) = (16, 13), not (19, 16) (the isolated counter counted the Z4 curve's points as isolated). v6 doc section 4b to be updated.
+
+## D2618 (CENTRE) — the triple point (PREREG_D2618_TRIPLE_POINT; probes twist/curvature/force/heat now in aegis_engine) — CROSSINGS-SPREAD, but the crossings come in TWO PAIRS
+Eight releases (mu 0.0566, 0.3 x delta 0.01-0.3). The four crossings (e-folds after inflation ends):
+ X1 force (bond = hold, envelopes): 0.548-0.568 in all eight; X4 heat (friction heat = bond work): 0.794-0.798 in all eight -> an EARLY energy-flow point, universal (independent of delta and mu).
+ X2 curvature (bond = hold): 3.17-3.70 (mu 0.0566), 2.05-2.58 (mu 0.3); X3 twist (winding rate = 1): 3.36-3.39 / 2.25-2.28 -> a LATE shape point, set by mu (the hold's mass), within 0.03-0.3 e-fold of each other.
+ Extra (not scored): the hold's own frequency = H at 2.44-3.55 / 1.33-2.43, next to the shape point.
+T1 (all four within 0.25 e-fold): FAIL (spread 1.7-3.1). T2 (residual read off the mean crossing): FAIL (the energy is still in transit there; the bond part is negative mid-hand-over).
+Reading: the three engines meet in two places, not one — first where force and heat balance (the moment the bath lets go, ~0.55-0.8 e-fold, universal), then where curvature and twist balance
+ (the moment the late hold takes over, set by the hold's mass). The residual is decided between the two. Total winding ~20 turns in every run is an artefact of the stop rule (m/H = 200).
+Next (test idea, not locked): read the residual from the pair of points (the force/heat point fixes the release, the curvature/twist point the capture) — e.g. r vs the e-fold gap between them.
