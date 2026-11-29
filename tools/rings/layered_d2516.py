@@ -29,7 +29,7 @@ E2 = ev(0.0, 0.0); p2 = pulls(E2); L['layer2'] = dict(pulls=p2, unmet=unmet(p2),
 d3 = 0.0
 if 'alpha_s' in L['layer2']['unmet']:
     f = lambda x: pulls(ev(x, 0.0))['alpha_s']
-    d3_small = brentq(lambda x: f(x) + 2.0, 0.0, 1.0); d3_centre = brentq(f, 0.0, 1.0); d3 = d3_small
+    d3_small = brentq(lambda x: f(x) + 1.999, 0.0, 1.0); d3_centre = brentq(f, 0.0, 1.0); d3 = d3_small
     L['3a'] = dict(Delta3_smallest=d3_small, Delta3_centred=d3_centre, alpha_s_smallest=1/(1/AS0 - d3_small), alpha_s_centred=1/(1/AS0 - d3_centre))
 p = pulls(ev(d3, 0.0)); dn = 0.0
 if 'pull_DH' in unmet(p):

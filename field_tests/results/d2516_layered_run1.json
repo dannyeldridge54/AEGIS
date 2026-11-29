@@ -1,0 +1,71 @@
+{
+ "layers": {
+  "layer2": {
+   "pulls": {
+    "alpha_s": -3.93333333333332,
+    "n_s": 0.5713748369632459,
+    "r": "ok",
+    "running": 0.522744360513014,
+    "dNeff": 0.3176470588235294,
+    "wino": "ok",
+    "gluino": "ok",
+    "proton": "ok",
+    "alpha_drift": "ok",
+    "sum_mnu": "ok",
+    "theta12": 1.030967961172958,
+    "delta_CP": -0.020202020202020204,
+    "m_bb": "ok",
+    "pull_Yp": 0.7282695363064733,
+    "pull_DH": -2.0655020561318627
+   },
+   "unmet": [
+    "alpha_s",
+    "pull_DH"
+   ],
+   "target": -20.79561209811297
+  },
+  "3a": {
+   "Delta3_smallest": 0.13082458888741505,
+   "Delta3_centred": 0.2621002970470021,
+   "alpha_s_smallest": 0.11619999999999903,
+   "alpha_s_centred": 0.118
+  },
+  "3b": {
+   "DeltaNeff": 0.11579946054061946,
+   "worst_pull": 1.2458216065811245
+  },
+  "3c": {
+   "still_unmet": [
+    "alpha_s"
+   ]
+  }
+ },
+ "final": {
+  "pulls": {
+   "alpha_s": -2.000000000001075,
+   "n_s": 0.5713748369632459,
+   "r": "ok",
+   "running": 0.522744360513014,
+   "dNeff": 0.9988203561212908,
+   "wino": "ok",
+   "gluino": "ok",
+   "proton": "ok",
+   "alpha_drift": "ok",
+   "sum_mnu": "ok",
+   "theta12": 1.030967961172958,
+   "delta_CP": -0.020202020202020204,
+   "m_bb": "ok",
+   "pull_Yp": 1.2458216065811245,
+   "pull_DH": -1.2455994090543412
+  },
+  "unmet": [
+   "alpha_s"
+  ],
+  "target": -15.060056542559614,
+  "dials_moved": 2,
+  "Delta3": 0.13082458888741505,
+  "DeltaNeff": 0.11579946054061946,
+  "alpha_s": 0.11619999999999903
+ },
+ "verdict": "FAIL"
+}
