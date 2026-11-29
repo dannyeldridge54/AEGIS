@@ -27807,3 +27807,11 @@ Eisenstein series as the R^4 threshold); 10D f_10 = sum' tau_2^(3/2)/|m + n tau|
 the regularised total TENSION (energy) of the (m,n) family", checked numerically — a reading, not a new identity; the overlap with (p,q)-string resummation is likely and was not excluded.
 Label for any write-up: "consistent with / a restatement of known results", not a discovery. D2501's PASS stands as a check.
 Sources: arXiv:hep-th/9707018.
+
+## D2503 (29 Nov 2026, pp) — why D2501's bulk term must cancel, and what cancels it: the tau-independent piece is the tadpole-type part; the O-planes' share in D2485's formula is the natural partner [CENTRE, REASONING on quoted formulas; no search]
+(1) The bulk term (pi^(3/2)/2) eps^(-3/2) is tau-INDEPENDENT because w = (m + n tau)/sqrt(Im tau) is a unit-covolume lattice for every tau: by Poisson summation the divergent part of any lattice
+sum is (1/covolume) x the integral — a number fixed by the AREA, not the shape. (2) It is essential that it cancels: F uses d ln(T), and with a large constant left in T, d ln T -> 0 and
+the plateau disappears; with it removed, D2501 gives v5's F. (3) In D2485's tree potential, V = e^(-phi) [sum_a N_a |Z_a| - Re Z_O6], the O-plane term is fixed by RR charge (topology), not
+by the shape; RR tadpole cancellation (sum N_a Re Z_a = Re Z_O6) is exactly the statement that a shape-independent total is removed. So the reading "the tension of the whole (m, n) family,
+with the shape-independent (tadpole-type) total cancelled by the orientifold planes, leaves E(tau, 3/2)" is structurally the same move as RR tadpole cancellation [reading, not derived for an
+infinite family]. (4) What stays unexplained: a finite model has finitely many stacks; the infinite family plus its regulator is an idealisation (D2501's caveat).

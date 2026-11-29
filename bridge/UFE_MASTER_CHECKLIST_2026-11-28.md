@@ -457,7 +457,7 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 ## Gap ledger (28 Nov, 16:10 — D2360)
 | # | Gap | Class today |
 |---|---|---|
-| 1 | Why the potential has this function | reduced (D2369): the function is forced by one torus + its two knots + the source power 3/2; the 3/2 is the literature's leading-correction power (cited, D2372); by a lemma (D2373) any scale-free potential with at most two traced derivatives is a function Φ(u) of the one quantity u = y²|∇ ln E|²; still assumed: Φ linear near the knots (a regularity condition); r does NOT depend on it (D2373a) |
+| 1 | Why the potential has this function | reduced (D2369): the function is forced by one torus + its two knots + the source power 3/2; the 3/2 is the literature's leading-correction power (cited, D2372); by a lemma (D2373) any scale-free potential with at most two traced derivatives is a function Φ(u) of the one quantity u = y²|∇ ln E|²; still assumed: Φ linear near the knots (a regularity condition); r does NOT depend on it (D2373a); brane-side reading (Danny 06:28, D2500–D2503): E(τ,3/2) = −4π² × the regularised total tension (magnetic-flux energy) of all (m,n) branes — PASS to 1e-4, F to 1e-3 (D2501); identity classical (Epstein functional equation), physics close to Kiritsis–Pioline (p,q)-strings (D2502); bulk term = tadpole-type constant (D2503) |
 | 2 | The two heights | inputs by construction |
 | 3 | The thread's start (1 in 100) | null — tuned; Danny's reading (D2364, interpretation): not a dial but the observer's position on the line, "you are here" |
 | 4 | The thread's carrier | FAIL for every modulus of the fold: sizes (D1906b), the i-side shape (pinned by flux, D2377); requirement: its own torus on the dark side |
