@@ -26149,3 +26149,31 @@ The two candidate containers stand as:
 | single-field r survives | yes | not shown |
 **Owed next (one locked run):** the two-field roll on the rank-three function from the plateau: which knot it ends at, and n_s and r along the
 actual path. Until then term 12 stays OPEN and r = 4.4e-4 stays conditional on the size being held by something outside the joint function.
+
+## D2399 (29 Nov 2026) — pp: the roll on the rank-three function with the size FREE: FAIL — it does not end at a knot; it runs out along a second, lower plateau [CENTRE, COMPUTED under PREREG_D2399 (pushed before the run); run 1 killed by my own shell time limit with nothing seen, DEVIATIONS D1, identical rerun; cases C and A_c5 still running when this was written — addendum to follow]
+| case | e-folds | how it stopped | where | 50 e-folds before the stop |
+| CONTROL (size frozen, rank-two function) | 63.4 | end of inflation, heading to the knot | y = 2.4 | r = 4.2e-4, n_s = 0.959 (hand estimate in the lock: 4.0e-4, 0.960) |
+| A (size free, start t = 0) | 138+ | RUNAWAY (y passed 2000) | y = 2000, t = 7.6, F = 0.336 | r = 1.0e-3, n_s = 1.023, size carries 25% of the motion |
+| B (start t = +2) | 134+ | RUNAWAY, same track | same | same |
+**Verdict by the lock: FAIL** (start A runs away). The control reproduces the single-field numbers, so the code is not the cause.
+**What happens.** From our plateau the field does not go down to rho. Coupling and size move together (weaker coupling, larger t, in the fixed
+proportion 3 : 1 in motion) onto a different flat region where F tends to 1/3 — a quarter of the level 4/3 it started near — and keeps going. At the
+stop two of the lattice's three scales have become equal and small (both e^-5.07) and the third large: the lattice is degenerating in TWO directions
+at once. So the rank-three space has two kinds of far region: the one our plateau sits on (one direction opening) and a lower one (two directions
+opening), and the lower one wins.
+**Conventions checked this tick** [Basu arXiv:0708.2950 eqs. 16-19, fetched]: my lattice matrix is the paper's with the B-fields set to zero;
+nu = 1 / (coupling x volume^2) with the volume in string units; tree term 2 zeta(3) x coupling^2 x volume, as used. The paper's footnote says the
+3/2 series "is divergent and must be regularised" — the pole and the constant c of D2398 are real, not my artefact. The second term is twice the
+order-1 function of the size modulus T [the fetch tool's own expansion of the paper's eq. 100, not a quoted line] — consistent with the failed 2%
+limit check of D2398 (a size-dependent logarithm).
+**In physical terms** [reading, from nu's definition]: larger t at weaker coupling means the torus SHRINKS in string units — the roll heads for the
+small-torus corner, which string theory relates to a large torus in the dual description. So the size is NOT contained by the joint function alone.
+**Standing after D2394-D2399.**
+| container | holds at the end | holds during the roll | home in the literature |
+| racetracks | yes (E6/E7 + E8) | no | yes |
+| separate 3/2 copy on the size's lattice (Danny's postulate) | yes | yes, any strength | none found |
+| joint rank-three 3/2 function | yes (resting point, positive mass) | NO — runs away | yes (eight dimensions) |
+So the literature's joint function, taken alone, fails where the postulate passes. Term 12 stays OPEN; r = 4.4e-4 stays conditional on the size being
+held. What would rescue the joint picture: an extra term that lifts the lower plateau (the order-1 shape term does not involve the size, so it cannot),
+or a start that is already inside the basin of the knot.
+**Owed:** the basin question — from which starts on the rank-three space does the roll reach the rho-line resting point at all (a map like D1605).
