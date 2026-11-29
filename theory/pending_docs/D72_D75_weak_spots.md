@@ -27762,3 +27762,22 @@ fit: their V0 is constant in the inflaton, ours would have to carry the Eisenste
 (3) A D-term with a U(1) that breaks at the end makes cosmic strings (their xi bound); v4's visible SU(2) D-term vanishes at rho WITHOUT a waterfall (D2483), so no string bound applies to it
 [reading].
 Sources: arXiv:1405.0283.
+
+## D2500 (29 Nov 2026) — Danny's idea: the missing term is MAGNETIC — and the brane picture says the visible D-term IS magnetic flux; summed over all (m,n) charges the brane tensions give our weight-3/2 function by the Eisenstein functional equation [CENTRE, IDEA + DERIVED (theorem) + arithmetic in code; HYPOTHESIS for the physics]
+Danny (06:28): "what's the part of the quantum spectrum that explains magnetism ... what if this extra force or whatever is the magnetic field ... the strong coupling at this point is totally good."
+**What is standard (stated plainly).** Magnetism itself is well understood at the quantum level (QED: the photon's magnetic part, spin magnetic moments); the open questions are magnetic
+monopoles, the origin of cosmic magnetic fields, and strongly coupled magnets. But in our setting Danny's guess lands on something exact:
+1. **The brane angle is a magnetic flux.** Intersecting D6-branes at angles (IIA, our Z6' frame) are T-dual to magnetised D9/D7-branes; the angle theta of a stack is the worldvolume
+   MAGNETIC flux in the dual picture (tan theta ~ flux / area) [standard T-duality, from memory]. So tonight's visible SU(2) D-term (D2470-D2493) is the energy of a magnetic flux on a brane
+   that is not quite at its supersymmetric value; fluxbrane inflation's plateau is exactly such a flux D-term (D2499, V0 = g^2 xi^2 / 2). And the knots are where electric and magnetic
+   charges are on equal footing: S-duality tau -> -1/tau swaps them, i is its fixed point, rho the fixed point of ST [standard].
+2. **New (derived).** A brane of charges (m, n) on a torus of shape tau (unit area) has DBI tension proportional to |m + n tau| / sqrt(Im tau) — the summand of hep-th/0107138 eq. 3.7 (D2485),
+   with Im tau = U_2^2 in that paper's variables (checked by expanding). Summed over ALL charges (m, n) != (0, 0) this is the Epstein/Eisenstein sum at s = -1/2:
+   sum' |m + n tau| / sqrt(Im tau) = E(tau, -1/2) (zeta-regularised). By the functional equation pi^-s Gamma(s) E(s) = pi^-(1-s) Gamma(1-s) E(1-s):
+   **E(tau, -1/2) = -(1/(4 pi^2)) E(tau, 3/2)** (constant -0.0253303 = -1/(4 pi^2), in code).
+   So the total (regularised) tension of a complete SL(2,Z) family of magnetised branes / (p,q) objects is, up to a constant, exactly the weight-3/2 function our potential is built from —
+   the same number as the Green-Gutperle D-instanton sum, reached from the energy side instead of the instanton side.
+**Reading (HYPOTHESIS).** Danny's "extra force = magnetism" becomes: the plateau's function could be the summed magnetic-flux (tension) energy of a full family of branes, which is
+E(tau, 3/2) by a theorem, not by choice — giving the weight 3/2 a source on the brane side (D2369's "source power 3/2" and D2495's missing link). Caveats: zeta regularisation (the raw sum
+diverges, the sign is negative), a finite model has finitely many stacks (a complete (m, n) family needs bound states / (p,q) objects), and the potential uses the GRADIENT of ln E, not E
+itself. Next: lock a test — does the gradient form built from the truncated tension sum over |m|, |n| <= N converge to v5's F as N grows (shape and the 7.2983 coefficient)?
