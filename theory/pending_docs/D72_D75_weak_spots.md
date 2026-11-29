@@ -28567,3 +28567,14 @@ at rho, where g_s ~ 1.15. So the hold and the inflaton pull on the coupling the 
 not the rolling tau (they would be different fields — e.g. tau the F-theory fibre of ANOTHER torus, as in branch (b)); (2) a non-perturbative completion: at g_s ~ 1 the alpha'^3 term is the
 full E(tau,3/2) (Green-Gutperle), and E(rho,3/2)/E-at-weak-coupling changes xi's size — compute the hold with xi(tau) = -chi E(tau,3/2)/(4(2pi)^3) at tau = rho instead of the weak-coupling
 xi (next lock). And the tilt sign on the mirror side still needs its other source (D2521).
+
+## D2567 (29 Nov 2026) — three engines pulsing side by side (visible at rho, dark at i, negative space = the s <-> 1-s mirror): the negative-space engine stabilises at pulse 2; the visible and dark string engines are still settling at pulse 12 (6.7e7 strings each) — NOT-STABLE by the lock; the two sides agree on the field to 1.6e-4 [CENTRE, COMPUTED; PREREG_D2567_THREE_ENGINE_PULSE; tools/rings/three_engine_pulse_d2567.py]
+Per pulse the string engines' outputs change by 24%, 15%, 7.9%, 4.1%, ..., 6.7e-4, 3.4e-4 (V) and 13%, ..., 1.5e-4 (D): halving every pulse (the 1/reach tail of a direct string sum). At that rate V
+reaches the 1e-4 rule at pulse ~14 and D at ~13 (not run: the lock capped at 12). The negative-space engine (wound strings, Bessel series) changes by 2e-5 at pulse 2 and 1e-10 at pulse 3, then
+0: stable at pulse 2. Cross-check (the D2501 identity, N vs V/D): 0.35, 0.17, ..., 1.6e-4 — holds within the lock's 1e-3 from pulse 11.
+Strings counted at pulse 12: 67,125,248 per string engine; 2.75e10 divisor-weighted wound strings in N. Eisenstein-prime strings on V: 16, 44, 118, 360, 1134, 3702, 12302, 42778, 150324, 535952
+(pulses 1-10) — their share falls slowly (67% -> 12.8%), as the prime number theorem for this lattice predicts; no per-pulse count is a Mersenne number (H-D2558, report only).
+**Reading.** The field built up string by string (the two inner engines) converges, but only slowly: each layer of reach halves what is left. The same field built from the other side
+(negative space, the wound/mirror strings) is complete after two layers — and it agrees with the string side. In Danny's picture: the outer (negative-space) layer is what makes the field
+stable quickly; the inner string layers keep adding ever-smaller corrections. (This is also why E is computed via the Chowla-Selberg series in practice: a standard fact, now seen as the
+engine's own behaviour.)
