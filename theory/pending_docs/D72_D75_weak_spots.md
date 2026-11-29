@@ -27401,3 +27401,15 @@ FI term — and the fields charged under stack b's U(1) are the Higgs doublets' 
 **Status.** Upgrades D2465/D2466 from "hint" to "needed": with Z6' visible stacks, v4's shape must settle at i/sqrt3 (level-3 ring, Gamma_0(3)), not at rho. The SL(2,Z)
 knot vacuum carries a string-scale D-term (estimate). And the D-term during the roll must be included in the inflation potential. Both are model changes that need
 a locked re-run before adoption. Term 12 TENSION unchanged.
+
+## D2471 (29 Nov 2026, pp) — checking D2470's angle reading: the calibration phase is standard; the FI normalisation is not found [CENTRE, LITERATURE; 1 search + 1 fetch; mostly NULL]
+**Source.** hep-th/0409284 (Lawrence-McGreevy, "D-terms and D-strings in open string models"): SUSY needs Re(e^{i theta} Omega)|_Sigma = vol Sigma and
+Im(e^{i theta} Omega)|_Sigma = 0 with theta = sum_i theta_i, two stacks preserving N=1 when their phases match; the FI term "can be tuned by hand" across a
+broken / unbroken SUSY transition where the branes become singular (recombination); one-loop FI only for anomalous spectra, its divergence "cancelled when the
+tadpole is cancelled".
+**What it settles.** D2470's angle theta = atan(Im/Re) of the calibration is the standard phase (qualitatively confirmed); the relative normalisation of 0708.2285's two
+parts and xi(theta, M_s) are still not quoted — D2470 stays an order-of-magnitude ESTIMATE.
+**New (reading).** For one sign of the mismatch, stack b can recombine with a charged open-string state (the singular transition) — a third route for D2470's vacuum
+D-term besides the level-3 SUSY vacuum: Higgsing of stack b's U(1) by b-c / b-d states. Whether those are the Higgs doublets (EW broken at M_s) or other states
+needs the spectrum.
+Sources: hep-th/0409284.
