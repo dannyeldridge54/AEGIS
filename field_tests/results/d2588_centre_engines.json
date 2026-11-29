@@ -1,0 +1,108 @@
+{
+ "x_derived": 0.7216346916407161,
+ "pass_fraction": 0.46605067064083455,
+ "pass_fraction_with_G5": 0.1768107302533532,
+ "Z_min_at_phi0_MP": {
+  "9": {
+   "edge": 2.4593735933303833,
+   "pass_side": "high",
+   "confirmed": true
+  },
+  "10": {
+   "edge": 1.6946872472763062,
+   "pass_side": "high",
+   "confirmed": true
+  },
+  "11": {
+   "edge": 1.368148684501648,
+   "pass_side": "high",
+   "confirmed": true
+  },
+  "12": {
+   "edge": 0.8665577173233032,
+   "pass_side": "high",
+   "confirmed": true
+  },
+  "13": {
+   "edge": 0.8665577173233032,
+   "pass_side": "high",
+   "confirmed": true
+  }
+ },
+ "Z1_phi0_MP": {
+  "9": {
+   "ok": false,
+   "ok5": false,
+   "D": 259976000186.87762,
+   "f": 6.026830670398649e-16,
+   "dN": 0.6360697070813713,
+   "T_R": 0.8123987888724855,
+   "Omega": 0.06731761789910641
+  },
+  "10": {
+   "ok": false,
+   "ok5": false,
+   "D": 35759811705.8492,
+   "f": 8.488019504968582e-15,
+   "dN": 0.41580409158746434,
+   "T_R": 18.677007864380908,
+   "Omega": 0.007769037037037036
+  },
+  "11": {
+   "ok": false,
+   "ok5": false,
+   "D": 4100416323.8235884,
+   "f": 1.5236880505301248e-13,
+   "dN": 0.3464536315239756,
+   "T_R": 515.0798626486471,
+   "Omega": 0.007769037037037036
+  },
+  "12": {
+   "ok": true,
+   "ok5": false,
+   "D": 496108032.24350756,
+   "f": 2.5462340524176293e-12,
+   "dN": 0.26872869613521466,
+   "T_R": 13462.5170537675,
+   "Omega": 0.007769037037037036
+  },
+  "13": {
+   "ok": true,
+   "ok5": false,
+   "D": 49610803.224350765,
+   "f": 5.485694971469e-11,
+   "dN": 0.2687286961422244,
+   "T_R": 425722.1692876479,
+   "Omega": 0.007769037037037036
+  }
+ },
+ "log_phi0_max_G5_at_Z1": {
+  "9": {
+   "edge": null,
+   "passes_everywhere": false
+  },
+  "10": {
+   "edge": null,
+   "passes_everywhere": false
+  },
+  "11": {
+   "edge": null,
+   "passes_everywhere": false
+  },
+  "12": {
+   "edge": null,
+   "passes_everywhere": false
+  },
+  "13": {
+   "edge": null,
+   "passes_everywhere": false
+  }
+ },
+ "flat_directions": [],
+ "constraining_directions": [
+  "log_m32",
+  "Z",
+  "log_phi0"
+ ],
+ "verdict": "NOT-CLOSED"
+}

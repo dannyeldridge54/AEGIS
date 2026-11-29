@@ -28723,3 +28723,15 @@ Zoom: the max-min margin saturates at 0.50 (the dN-window margin peaks at the wi
 At the forward centre: all goalposts pass, four-engine forward = backward with the coupled dN (G1), T_R 143 GeV, dN 0.148, Omega_wino 0.0078, n_s 0.97274, pull D/H -1.02, pull Y_p +1.39; one confirmed edge a_max = 0.305; every other edge reaches its range end.
 Verdict (as locked): NOT-CLOSED. Reading: the data close only ONE combination of the four dials (total extra radiation inside the V window); the other three directions are flat. More scanning cannot close it. The web needs three independent derivations: a (axion channel fraction) and x (visible dilution) from the geometry, f from the dark-sector thermal history. Those become the next goalposts.
 Files: tools/rings/full_web_d2587.py, field_tests/results/d2587_full_web.json.
+
+## D2588 (CENTRE) — the three open sections each put in a centre engine (PREREG_D2588_CENTRE_ENGINES)
+X: x = 1 - 9 sqrt(3)/56 = 0.72163 (v6 formula at rho; no freedom).
+A: the volume-axion channel cannot be closed (massless axion, Gamma = m^3/(48 pi M_P^2), CCQ 1208.3562 Eq. 6) -> a = 1. The balancing channel is the Giudice-Masiero Higgs decay 2 Z^2 m^3/(48 pi M_P^2) (Eq. 12); our old model had Z^2 = 1/2.
+ Note: the fetched summary flags a factor-2 inconsistency inside CCQ between their kappa formula and Eqs. 21/23; we use Eqs. 6 and 12 directly, which avoids it.
+F: modulus oscillation from phi0 dilutes earlier radiation by D = T_eq/T_R; f = D^(-4/3). At phi0 = M_P, D = 2.6e11 (1e9) ... 5.0e7 (1e13) -> f <= 5e-11: the negative-space radiation is erased; all extra radiation comes from the modulus axions.
+Results: pass fraction 46.6% of the (m3/2, Z, phi0) grid; 17.7% with G5 (D <= 1e3).
+ Z_min at phi0 = M_P (confirmed edges): 2.459 (1e9), 1.695 (1e10), 1.368 (1e11), 0.867 (1e12 and 1e13; the gauge channel is open and g* saturated there).
+ Shift-symmetric Higgs Z = 1 at phi0 = M_P passes only for m3/2 >= 1e12, giving Delta N_eff = 0.269 (T_R 1.3e4 GeV at 1e12), near the top of the V window (0.286).
+ G5: with Z = 1 no phi0 passes at any m3/2 (small phi0 keeps f ~ 1 and dN = 0.269 + 0.134 breaks the window; large phi0 gives D >> 1e3). G5 needs Z > 1 or a baryon asymmetry made at/after modulus decay.
+Verdict (as locked): NOT-CLOSED — three dials (m3/2, Z, phi0) still constrain; none fixed by a derivation yet. Note: an unused placeholder line ("flat = ...") in the script has no effect on the output.
+Reading: the outward push (axion radiation) is curved back by (1) the Higgs coupling Z, which routes the modulus energy into visible matter, and (2) the modulus's own matter-like energy, which dilutes everything made before it decays. Cleanest near-closed point: Z = 1, phi0 ~ M_P, m3/2 >= 1e12 -> Delta N_eff = 0.27 (testable by CMB-S4/Simons Observatory). Next derivations: Z from where the Higgs sits in the geometry (shift symmetry?), and baryogenesis under D ~ 1e8.
