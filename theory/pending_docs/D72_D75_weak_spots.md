@@ -28595,3 +28595,16 @@ The round trip D2569 (CLOSES) was run on this stable field.
 Mapping (mine, for the later test): M_p = 2^p - 1 = "111...1" (p ones in binary) = p unit strings in a row; read as a fraction, (2^p - 1)/2^p = 0.111...1 (binary) = 1/2 + 1/4 + ... + 1/2^p = 1 - 2^-p:
 a stepping pattern climbing toward 1 — the same "parts summing to 1" rule the Calabi-Yau charges obey (sum q = 1, D2549). Test to lock later: shapes whose charges are dyadic steps (q = 1/2^k)
 and whether the Mersenne exponents p (primes) mark the steps that close into consistent shapes; compare with the index (geometry/cy_index_v1.json). Earlier Mersenne tests: D1999, D2004, D2554 (NULL).
+
+## D2571 (29 Nov 2026) — full read of the stable field: 23 particles with masses, field connections and condensation events, sorted as the universe cools; the known sequence is reproduced and S3's ordering holds (gravitino decays at 0.70 GeV, before X freezes out at 0.51 GeV) — CONSISTENT; two unknowns, both the hold [CENTRE, COMPUTED + record values; PREREG_D2571_FULL_READ; tools/rings/full_read_d2571.py; geometry/field_timeline_v1.json]
+Timeline (condensation temperature, what condenses, which fields it connects through):
+3e14 GeV hidden U(4) confines (hidden U(4)) -> 8.9e8 inflation ends at rho and reheats (inflaton mass 4.4e12 GeV, estimate; C0 axion equal mass, so no dark radiation) -> ~1e5 squarks/sleptons
+decay (SU(3), SU(2), U(1)_Y) -> ~3e3 the dark sector and its negative-space layer separate from ours -> 246 gluino freeze-out (SU(3)) -> 160 electroweak breaking: Higgs vev, W/Z massive ->
+34 wino freeze-out (SU(2)) -> 8.6 top -> 0.70 gravitino decays, its winos turn into dark particles X (gravity) -> 0.51 X freezes out as the asymmetric dark matter (dark U(1)) -> ~0.3 the dark
+photon decays into negative space (dark U(1) x negative-space link; mixing eps with U(1)_Y) -> 0.155 QCD confinement (SU(3)) -> 0.15 b, c, tau -> 5 MeV muon -> 1 MeV neutrinos decouple
+-> 0.17 MeV e+e- heat the photons -> 0.07 MeV BBN -> 0.26 eV recombination -> today: the dark-energy thread thaws.
+Correction inside the note: the dark photon's Gamma = H temperature (1.3e7 GeV) is above its mass, i.e. it sits in equilibrium with psi and actually disappears when T falls below its mass
+(~0.3 GeV for m_A' = 1 GeV), not at 1.3e7 GeV; the timeline above uses ~0.3 GeV.
+Connection matrix (particle x {SU(3), SU(2), U(1)_Y, dark U(1), hidden U(4), negative-space link, gravity/moduli}) saved in the file. Bridges between sectors: the dark photon (U(1)_Y <-> dark U(1)
+<-> negative space), the inflaton (gravity <-> all visible gauge fields through f_vis), the gravitino (gravity -> winos -> X), and on the torus the harmful hidden-visible flavours (D2535a).
+Unknown: the volume and P^2 moduli (the hold, D2559). Tags: masses from the engine, PDG inputs, S3 choices, or estimates as marked in the file.
