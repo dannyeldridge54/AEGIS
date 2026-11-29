@@ -9,7 +9,7 @@ class Engine(threading.Thread):
         self.store, self.ledger, self.idle, self.autoplan = store, ledger, idle, autoplan
         self.stop_flag = threading.Event(); self.beat = time.time(); self._k = 0; self.done = 0; self._ledger_lock = threading.Lock()
         self.toolkit, self.learn_every, self._last_learn, self._last_traj = toolkit, learn_every_min * 60, 0.0, 0.0
-        self._last_disc, self._disc_k = 0.0, 0
+        self._last_disc, self._disc_k, self._last_tune = 0.0, 0, 0.0
 
     def housekeeping(self):
         """Every ten minutes: today's trajectory line. Every learn_every minutes (if set): one learning question for the on-call model."""
@@ -21,6 +21,12 @@ class Engine(threading.Thread):
             sc = self.store.score_summary(); n = sum(r['n'] for r in sc)
             line['quiz_share'] = round(sum(r['good'] or 0 for r in sc) / n, 3) if n else None; line['quiz_n'] = n
             self.store.set_trajectory(day, line)
+        if now - self._last_tune > 6 * 3600:          # four times a day: try to make its own tools faster, judged by the testers
+            self._last_tune = now
+            try:
+                from .tuner import Tuner
+                Tuner(self.store).step()
+            except Exception: pass
         if now - self._last_disc > 3600:              # once an hour: look for a formula in its own numbers, judged on held-out points
             self._last_disc = now
             try:

@@ -243,3 +243,16 @@ def test_formula_finder_recovers_known_form_and_rejects_bad_fit():
     c = {r['a']: r['c1'], r['b']: r['c2']}
     assert abs(c[1.5] - 2 * 1.2020569031595942) < 1e-5 and abs(c[-0.5] - 4 * math.pi ** 2 / 6) < 1e-4
     assert not discover.discover('potential far out (x = 0)')['accepted']     # two powers cannot carry the higher terms: rejected, not forced
+
+def test_tuner_keeps_only_safe_faster_settings(tmp_path):
+    from cubemind_app.core import tuner
+    st = Store(tmp_path / 'a.sqlite'); before = dict(tools.SETTINGS)
+    try:
+        tu = tuner.Tuner(st); assert tu.reference_ok
+        tu.step(); vs = st.versions(50); assert vs and all(v['testers_pass'] and v['matches_reference'] for v in vs if v['kept'])
+        tools.SETTINGS.update({'E32_nmax': 2})                       # a setting far too coarse ...
+        ok, out, _ = tuner._measure()
+        bad = any(abs(out[k] - r) > 1e-9 * max(1, abs(r)) for k, r in tu.reference.items())
+        assert bad                                                   # ... is caught by the frozen reference
+    finally:
+        tools.SETTINGS.clear(); tools.SETTINGS.update(before)

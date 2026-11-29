@@ -13,6 +13,7 @@ CREATE TABLE IF NOT EXISTS approvals(id INTEGER PRIMARY KEY, kind TEXT NOT NULL,
   created REAL NOT NULL, decided REAL, decided_by TEXT);
 CREATE TABLE IF NOT EXISTS action_log(approval INTEGER PRIMARY KEY, created REAL NOT NULL, outcome TEXT NOT NULL, output TEXT);
 CREATE TABLE IF NOT EXISTS discoveries(id INTEGER PRIMARY KEY, created REAL NOT NULL, target TEXT, formula TEXT, held_err REAL, train_err REAL, accepted INTEGER, known TEXT);
+CREATE TABLE IF NOT EXISTS versions(id INTEGER PRIMARY KEY, created REAL NOT NULL, settings TEXT NOT NULL, seconds REAL, seconds_before REAL, testers_pass INTEGER, matches_reference INTEGER, kept INTEGER);
 CREATE INDEX IF NOT EXISTS j_s ON jobs(status); CREATE INDEX IF NOT EXISTS a_s ON asks(status);
 """
 
@@ -89,6 +90,11 @@ class Store:
         self._x('INSERT INTO discoveries(created,target,formula,held_err,train_err,accepted,known) VALUES(?,?,?,?,?,?,?)',
                 (time.time(), r['target'], r['formula'], r['held_err'], r['train_err'], int(r['accepted']), r['known']))
     def discoveries(self, limit=10): return self._rows('SELECT * FROM discoveries ORDER BY id DESC LIMIT ?', (limit,))
+    def add_version(self, settings, secs, secs_before, testers_pass, match, kept):
+        self._x('INSERT INTO versions(created,settings,seconds,seconds_before,testers_pass,matches_reference,kept) VALUES(?,?,?,?,?,?,?)',
+                (time.time(), settings, secs, secs_before, int(testers_pass), int(match), int(kept)))
+    def version_tried(self, settings): return bool(self._rows('SELECT 1 FROM versions WHERE settings=?', (settings,)))
+    def versions(self, limit=12): return self._rows('SELECT * FROM versions ORDER BY id DESC LIMIT ?', (limit,))
     def set_trajectory(self, day, line):
         self._x('INSERT INTO trajectory(day,created,line) VALUES(?,?,?) ON CONFLICT(day) DO UPDATE SET created=excluded.created, line=excluded.line', (day, time.time(), json.dumps(line)))
     def trajectory(self, limit=14):

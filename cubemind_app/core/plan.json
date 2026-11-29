@@ -70,8 +70,8 @@
   {
    "n": 12,
    "what": "Improve its own tools against their testers; keep every working version",
-   "state": "later",
-   "how": "the testers, the guard, the ledger and the selection rule stay read-only to it"
+   "state": "running",
+   "how": "four times a day, no model: may change only numerical settings; kept only if testers pass twice, answers match the shipped version to 1e-9, and it is 10% faster; every attempt recorded"
   },
   {
    "n": 13,

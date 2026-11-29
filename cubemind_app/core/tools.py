@@ -2,7 +2,12 @@
 Standard library only, so the packaged program needs nothing else."""
 import math
 
-def _K1(z, n=400, T=12.0):
+# Numerical settings the tuner may change (never the testers, never the tolerances).
+SETTINGS = {"K1_n": 400, "E32_nmax": 60}
+SHIPPED = dict(SETTINGS)     # the reference is always made with these
+
+def _K1(z, n=None, T=12.0):
+    n = n or SETTINGS['K1_n']
     """Modified Bessel K1 by its integral: K1(z) = int_0^inf exp(-z cosh t) cosh t dt (trapezoid)."""
     h = T / n; s = 0.5 * math.exp(-z)
     for k in range(1, n + 1):
@@ -14,7 +19,8 @@ def _K1(z, n=400, T=12.0):
 _Z3, _Z2 = 1.2020569031595942, math.pi ** 2 / 6
 def _sig(N): return sum(d ** -2.0 for d in range(1, N + 1) if N % d == 0)
 
-def E32(x, y, nmax=60):
+def E32(x, y, nmax=None):
+    nmax = nmax or SETTINGS['E32_nmax']
     """E(S,3/2), S = x + iy, by its Fourier series (the UFE's function)."""
     s = 2 * _Z3 * y ** 1.5 + 4 * _Z2 * y ** -0.5
     for N in range(1, nmax + 1):

@@ -39,6 +39,7 @@ class App:
     def __init__(self, h=None, config=None, post=None):
         self.home = Path(h) if h else home(); self.cfg = config or load_config(self.home)
         self.store = Store(self.home / 'cubemind.sqlite'); self.store.requeue_running()
+        from cubemind_app.core.tuner import load_kept; load_kept(self.store)
         self.ledger = fingerprint.Index(str(self.home / 'ledger.sqlite'), owner=self.cfg['owner'], key_file=str(self.home / 'owner.key'))
         self.devices = guard.Devices(self.home / 'devices.json')
         self.toolkit = Toolkit(Path(__file__).resolve().parent / 'core' / 'field_pack.json')
@@ -77,7 +78,7 @@ class App:
         except Exception: d = {'goal': '', 'steps': []}
         k = self.toolkit; open_items = [{'id': it['id'], 'section': it['section'], 'title': it['title'], 'status': it['status'], 'source': it.get('source', '')}
                                         for it in k.items.values() if it['status'] in ('ASSUMED', 'OPEN', 'FAIL', 'CONDITIONAL')]
-        d.update(discoveries=self.store.discoveries(6), modes=self.store.mode_summary(), progress=self.store.section_progress(), open_items=open_items, waiting=[a for a in self.store.approvals() if a['status'] == 'waiting'], quiz=self.store.score_summary(),
+        d.update(versions=self.store.versions(8), settings=dict(tools.SETTINGS), discoveries=self.store.discoveries(6), modes=self.store.mode_summary(), progress=self.store.section_progress(), open_items=open_items, waiting=[a for a in self.store.approvals() if a['status'] == 'waiting'], quiz=self.store.score_summary(),
                  trajectory=self.store.trajectory(14), models=self.oncall.models, roles={r: (c.get('model') or c.get('url') or '') for r, c in self.oncall.roles.items()})
         return d
 
