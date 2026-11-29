@@ -13,3 +13,4 @@
 9. **Update the equation document and the checklist only when a status changes.** No new tables.
 10. **Say corrections out loud, once, with the corrected number.**
 11. **Between ticks, or while anything is running: step back.** Re-read the equation table as a whole — which gaps are still open, did the last result change another row, and can the remaining items be done in ONE pass instead of several? (Danny, 28 Nov 14:55.)
+12. **No column without a computation (D2402a).** Never print a number in a results table that the run did not compute, and never write 'identity' or 'exactly' for something checked only in a limit. If it is an identity, the run can confirm it for free — add the column.

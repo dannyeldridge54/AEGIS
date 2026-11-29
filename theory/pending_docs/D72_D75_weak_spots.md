@@ -26303,3 +26303,28 @@ The mass falls roughly as y^-3 along the plateau [read off the table: 0.44 -> 0.
 marginal. So c is bounded above if the end state is to be held: c of order a few at most [two points only].
 **Standing of the per-volume container.** End state: held (heavy). Last stretch (y < 3): held. Plateau: not held, but frozen. Whether "frozen, then
 caught" works is exactly what D2403 (running) tests.
+
+## D2402a (29 Nov 2026) — CORRECTION to D2402 Part 3 and to D2404's reading: "along the valley the potential is EXACTLY our single-field one" was asserted, not computed, and is wrong
+**What I wrote:** in the valley (size-slope term zero) F' equals the single-field value "by identity", and the table's third column printed the
+single-field numbers.
+**What is true:** in the valley F' equals the COUPLING part of the joint function's slope-squared, which equals our single-field potential only in
+the infinite-size limit (D2402 Part 1: to 1% at t = -12). At the valley's actual position (t0 = -2.4 at y = 60) it differs. The run never
+evaluated it there; the column was copied from the single-field function. Evidence it differs: D2402's own stored end values (F' at t = -12 is
+0.99822 at y = 60 against the single-field 0.99798), and D2403 below (the start in the valley has slope OUTWARD and energy above 1).
+**Mistake type:** an identity claimed by eye and written into a results table without a computed column. Rule added to the checklist.
+**Stands from D2402:** Part 1; the zeros at the knots, their barriers and wall; the existence and positions of the valley. **Withdrawn:** "n_s and r
+are recovered along the valley".
+
+## D2403 (29 Nov 2026) — the valley roll on the per-volume potential: FAIL — from y = 60 the field rolls OUTWARD [CENTRE, COMPUTED under PREREG_D2403; one run; case V finished, L and X still running — addendum to follow; my disclosed lean was FAIL, for a different reason]
+| case | e-folds | how it stopped | path |
+| V (start in the valley, y = 60, t = -2.438) | 400 (limit) | still moving outward | y: 60 -> 105 -> 142 -> 175 -> 205 -> 234 -> 260 -> 286 -> 310; t: -2.44 -> -3.04; energy at the stop 1.00046 |
+At the stop: r = 1.2e-5, n_s = 1.005. By the lock: FAIL (the roll does not end).
+**Why (read from the path, not what I predicted).** I expected the size to freeze and fall out of a moving valley. What happened instead: at the
+valley the potential is ABOVE its far value (1.0005 at y = 310 and still falling outward), so the plateau is approached from above — there is a
+hump in the coupling direction somewhere inside y = 60, and the start lies on its outer slope. The same overshoot the power-1 member showed in
+D2396; here it comes from the finite-size terms inside the joint function.
+**Standing of the per-volume container after D2402-D2405.** End state: zero energy, finite size, heavy (stands). Plateau: the finite-size terms
+tilt it outward at y = 60 — inflation as we run it does not start there. Open, and decisive: where the hump is, how high, and whether a start
+INSIDE it gives our numbers or different ones.
+**Owed (one locked run):** the potential along the valley, computed this time: F'(y, t0(y)) for y from 1.5 to 200; position and height of the
+hump; e-folds, n_s and r for a start just inside it.
