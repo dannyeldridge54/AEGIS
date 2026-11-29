@@ -2,7 +2,7 @@
 from 4.5 e-folds before the end onward (the racetrack's period there is ~3e-3), 0.05 before that as in D2418."""
 import numpy as np, json, time
 from scipy.integrate import solve_ivp
-src = open('tools/bridge/two_object_handover.py').read().split('out={')[0]
+src = open('tools/bridge/two_object_handover.py').read().split("\nout={'path'")[0]
 ns = {}; exec(src, ns)
 run = ns['run']; K0 = ns['K0']
 # rebuild run with a two-piece max_step: patch solve_ivp inside run's globals
