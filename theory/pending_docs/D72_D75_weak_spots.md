@@ -26093,3 +26093,27 @@ that 3/2 for a SIZE is the postulate; the member with a literature home needs a 
 **For the derivation list.** (i) done: the choice is the source power only. New item (i'): is there a setting in which a size modulus carries the
 3/2 member? [pointer, from the record: line 6729 — in eight dimensions the next gravitational correction mixes powers 5/2 and 2 across the coupling and
 the torus; which powers reach the sizes in OUR fold is a literature question, one search, next tick.]
+
+## D2397 (28 Nov 2026) — pp / item (i'): does any setting put the 3/2 member on a SIZE? Yes — but jointly with the coupling, in ONE larger lattice, not on the size's own [CENTRE, literature + our own record; one search, one fetch; no computation]
+**Already in our record (line 24097-24099; Basu arXiv:0708.2950, fetched then).** For the ten-dimensional theory on ONE torus (eight dimensions) the same
+gravitational correction has the exact coefficient  E_{3/2}(M) [three-by-three lattice]  -  2 pi ln(U_2 |eta(U)|^4),  where the matrix M holds the
+coupling S, the torus's SIZE and its B-field together, and U is the torus's SHAPE.
+**Confirmed today** [Kiritsis-Pioline hep-th/9707018, introduction, fetched: "the threshold [is] the sum of an order-3/2" three-lattice series "and an
+order-1" two-lattice series; T = B + iV defined as the size modulus, eq. 3.3]. Which moduli sit in which piece: from Basu (our record), not re-read today.
+**Reading through the lens.**
+| Field | Which member it carries (eight dimensions, exact) |
+| coupling S | power 3/2 |
+| SIZE of the torus | power 3/2 — the SAME function, in the same lattice as the coupling (rank three instead of two) |
+| SHAPE of the torus | power 1 (the threshold member of D2371 / D2396) |
+So Danny's postulate (D2394: the size carries the 3/2 function) HAS a literature home, in a stronger form than postulated: the size is not wrapped in
+a second copy of the function on its own lattice — coupling and size are two directions of ONE lattice carrying ONE 3/2 function. And the power-1
+member tested in D2396 belongs to the SHAPE, not the size; D2396's "literature's member for a torus size" was the wrong attribution for type IIB
+[correction of D2396's table row 'has a home'; D2396's numbers stand].
+[from memory, not checked today: at weak coupling the three-lattice function splits into the tree term (size x 2 zeta(3) / coupling^2), a term
+-2 pi ln(T_2 |eta(T)|^4) in the size, and instantons — which would mean the size shows power 1 at weak coupling and the full 3/2 only when the
+coupling is order one, i.e. at OUR knot.]
+**Consistent with the one-torus rule (D2369):** the larger lattice joins the coupling to ONE torus's size, never two tori at once.
+**Limits.** Eight dimensions, one torus, maximal supersymmetry; ours is four dimensions on a twisted fold — carried over by analogy, as for the
+coupling itself. D2394/D2395 used the two-lattice function for the size; the right object is now the rank-three function.
+**Next (one locked run):** the container test on the rank-three 3/2 function — coupling and size together: is the size held at every strength, where
+does it rest, and does the coupling's plateau (7.2983, r) survive when the size is allowed to move?
