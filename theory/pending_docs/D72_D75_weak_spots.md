@@ -27094,3 +27094,5 @@ racetrack (a kappa = 3) so n_s returns to the v5 value; report r and running the
 - Hints loop tick 32 (29 Nov 08:43Z): normalisation check for the tilt refit [code]. The two-field model's F_S (Fline on x = 1/2) equals p3s.V_np(C = 0) to 1.6e-8 or better at y = 1.2, 3.6, 10, 30, 55 (with phi = 2 ln y / sqrt 8, D = 10), and both codes give E(rho) = 8.89274510039729. So the tilt factor [1 + C (E - E_rho)] can use the hand-over code's own E2 with C on the SAME scale as v5's 8.0e-7. Ready to lock at tick 36.
 
 - Hints loop tick 34 (29 Nov 08:56Z): NULL. The checklist's remaining untested rows (C3, C4, D5) all need v4's explicit brane configuration, which no search supplies; the copy's home at order 3/2 was searched at D2432 with no new lead since. NULL ticks in a row: 1. D2452 (tilt refit) running.
+
+- Hints loop tick 35 (29 Nov 09:02Z): NULL (no new target beyond the brane-configuration rows). Two NULL research ticks in a row: the 5-min research loop STOPS here. Test steps continue only while a concrete owed test exists (tick 36: write up D2452).
