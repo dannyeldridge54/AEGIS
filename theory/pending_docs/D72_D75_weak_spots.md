@@ -27649,3 +27649,16 @@ the U-inflaton candidate. Consequences, stated plainly:
    varrho = 3/4, k = 1/sqrt3 cycle is SUSY exactly there; the hidden-condensate switch-on fails (D2468) and Danny's wall-arrival (D2472/D2483) is the remaining switch.
 **Owed.** Rerun D2487's D-term case on the E_2(U) plateau (lock first; the plateau law changes from 1/y^2 to 1/y^3, which changes D2489's fixed-ratio argument: the D-term's
 1/y^3 slope would then DOMINATE the plateau's 1/y^4 at large y — a sharper constraint, to be computed).
+
+## D2491 (29 Nov 2026, pp) — on the U-branch's E_2 plateau the SU(2) D-term is NOT a fixed fraction: even the best cycle is 23-92% of the plateau slope at N* = 50; it needs M_s <~ 4e15 GeV [CENTRE, ESTIMATE in code (slow-roll, analytic); no search; lock owed for the full run]
+Inputs: E_2 plateau F ~ 1 - c2/y^3, c2 = 5.2337 (D2372 table); slow roll with canonical phi = ln y / sqrt2: N = y^3 / (18 c2), eps = 9 c2^2 / y^6 [derived here].
+N* = 50: y* = 16.8, r = 1.78e-4, V_inf^(1/4) = 3.73e15 GeV (lower than the E_{3/2} branch's 4.63e15). D-term (D2486/D2489 form) with the best cycle k^2 = 1/3:
+slope ratio = 2 A k^2 y* / (3 c2) — grows with y (the D2490 flag), so it is evaluated at y*:
+| M_s, 1/alpha | A | ratio at N* = 50 |
+| 1e16, 25 | 1.30 | 0.92 |
+| 6.8e15, 28.9 (v4 data-fixed, D2488) | 0.32 | 0.23 |
+Ratio <= 0.025 (the D2487-calibrated safe level) needs M_s <= 3.9-4.1e15 GeV.
+**Reading.** On the E_{3/2} branch the D-term rode along as a fixed fraction (D2489); on the E_2 / U-inflaton branch (where tonight's frame puts us, D2490) it grows relative to
+the plateau toward horizon exit, and even the most aligned SU(2) cycle at v4's own unification scale shifts the slope by ~23%. So the U-branch package of D2490 needs a string
+scale ~4e15 GeV or below — below v4's data-fixed 6.6-7.0e15 GeV unification point — OR a visible SU(2) whose angle vanishes faster than 1/y (none among the 23 varrho = 3/4
+classes: all have theta ~ k/y with k != 0). A real tension for the U-branch, by estimate; a locked two-field run on the E_2 plateau would confirm or remove it.
