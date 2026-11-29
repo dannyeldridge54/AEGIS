@@ -27292,3 +27292,12 @@ term is not computed; the identification of our tau with the T3 shape and the -1
 (ii) the rolling shape is not the T3 one; (iii) a Fayet-Iliopoulos term cancelled by a charged field vev. (i) is a scan our builder can do (D2152 survivors).
 **Status.** New tension for v4: "visible SUSY pins the rolling shape at y = sqrt3". Term 12 unchanged (CONDITIONAL).
 Sources: ar5iv.arxiv.org/html/0708.2285 (eq. 2.9).
+
+## D2464 (29 Nov 2026, pp) — shape-free visible sectors in the stored Z6' sample: none; the SU(2) stack always pins the shape [CENTRE, ENGINE (PREREG_D2464 locked first; tools/seed/z6p_shapefree_d2464.py; one run)]
+Result (field_tests/results/d2464_shapefree.json): of the 2,000 stored survivors, stack a (U(3)) is shape-free in all 2,000; b (U(2)), c, d in 0. N_b = 0, N_all = 0:
+**CLOSED for the sample** by the locked rule (first 2,000 of 3.7e6 stored, not random — not a class-wide result).
+Reading: in every stored model the visible SU(2) (and both U(1)s) need a definite varrho for SUSY, as the published model does (D2463). The 4 shape-free bulk cycles
+have zero bulk intersection with each other, so a shape-free a-b pair would get its 3 doublets only from exceptional cycles; the sample has none.
+**Consequence.** Way-out (i) of D2463 does not show up; the tension "visible SUSY pins the shape" stands for this class. Remaining: (ii) the rolling shape is not T3's
+(Z6' has only one untwisted complex structure, so it would have to be a twisted modulus or a different factor); (iii) a D-term cancelled by a charged vev,
+leaving the visible SUSY point as a constraint on WHERE the roll ends (y = sqrt3 equivalent) — which would have to be compared with our knots.

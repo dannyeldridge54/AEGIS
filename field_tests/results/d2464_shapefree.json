@@ -1,0 +1,12 @@
+{
+ "n": 2000,
+ "N_b": 0,
+ "N_all": 0,
+ "per_stack_free": {
+  "a": 2000,
+  "b": 0,
+  "c": 0,
+  "d": 0
+ },
+ "verdict": "CLOSED (sample)"
+}
