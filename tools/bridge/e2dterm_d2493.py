@@ -9,8 +9,8 @@ def theta(y, c=(4, -2, 6, -3)):
 def model(A):
     V = lambda y: 1 - c2/y**3 + A*theta(y)**2
     def d(f, y, h=1e-4): return (f(y*(1 + h)) - f(y*(1 - h)))/(2*h)           # d/d ln y
-    Vp = lambda y: d(V, y)/R2                                                 # d/dphi = sqrt2 d/d ln y
-    Vpp = lambda y: (d(V, y*(1 + 1e-3)) - d(V, y*(1 - 1e-3)))/(2e-3)/2        # d2/dphi2
+    Vp = lambda y: d(V, y)*R2                                                 # d/dphi = sqrt2 d/d ln y
+    Vpp = lambda y: (d(V, y*(1 + 1e-3)) - d(V, y*(1 - 1e-3)))/(2e-3)*2        # d2/dphi2
     eps = lambda y: 0.5*(Vp(y)/V(y))**2
     yend = brentq(lambda y: eps(y) - 1, 1.2, 50)
     grid = [yend*(1e3/yend)**(i/2000) for i in range(2001)]; sg = [Vp(y) for y in grid]
