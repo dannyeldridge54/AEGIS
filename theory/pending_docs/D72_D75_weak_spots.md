@@ -29125,3 +29125,20 @@ Exponential detector:
  - T4 Mersenne exponents grow x1.489 per index (SPLIT, spread 0.15). The Lenstra-Pomerance-Wagstaff conjecture gives 2^(e^-gamma) = 1.4758, so the lens recovers a known law to 0.9% — the lens works.
  - T1 hold curvature grows as e^(3.01 N) (TRIANGULATED, spread 0.005). That is a^3, the matter-dilution power. READING, not derived: the hold-side curvature tracks the volume ratio a^3.
 Status: lens v2 is the tool to ship. In-house fractal / log-periodic claims: NONE.
+
+## D2621 (CENTRE, Z-mid) — the modulus-share connection holds as a locked predictor: PASS
+Lock PREREG_D2621_ZMID_PREDICTOR.md (C = 1.65 fixed from D2619; six new points, none used before).
+Rule: Delta N_eff(modulus) = 1.65 r sqrt(Gamma_inf/Gamma_phi)   [= 1.65 r T_rh/T_R; valid while Gamma_phi < Gamma_inf]
+Points (pred/actual - 1):
+ - delta 0.01, r 3.3e-6: m3/2 5e12 -0.7% (dN 0.0496), 3e13 -1.8%, 3e14 -1.8%, 6e14 -1.2%;
+ - delta 0.02, r 1.47e-5: 1e13 -0.07% (dN 0.0764), 1e14 -1.8%.
+ Max error 1.8% vs 10% tolerance -> PASS.
+Compass:
+ - V1 predictor and V2 engine agree.
+ - V3, the matter-era-gap form, is off by a factor of 3e5-8e6. This confirms that the shares grow only in the radiation era.
+Chain now closed form, from bend to observable:
+ - r = 0.598 delta^2.68 (D2604c);
+ - Gamma_phi = 2 mu^3 H_inf^2/(48 pi M_P^2), with mu = 0.348 m3/2/(sqrt(1.92e4) H_inf);
+ - Delta N_eff(mod) = 1.65 r sqrt(Gamma_inf/Gamma_phi), giving dN ∝ delta^2.68 m3/2^(-3/2).
+ So (delta, m3/2) -> Delta N_eff with no ODE solve.
+Open: derive C = 1.65 analytically (sudden-decay estimate owed); the -1.8% bias is systematic (it does not change sign), a candidate O(r) or g* correction.
