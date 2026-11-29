@@ -28608,3 +28608,10 @@ Correction inside the note: the dark photon's Gamma = H temperature (1.3e7 GeV) 
 Connection matrix (particle x {SU(3), SU(2), U(1)_Y, dark U(1), hidden U(4), negative-space link, gravity/moduli}) saved in the file. Bridges between sectors: the dark photon (U(1)_Y <-> dark U(1)
 <-> negative space), the inflaton (gravity <-> all visible gauge fields through f_vis), the gravitino (gravity -> winos -> X), and on the torus the harmful hidden-visible flavours (D2535a).
 Unknown: the volume and P^2 moduli (the hold, D2559). Tags: masses from the engine, PDG inputs, S3 choices, or estimates as marked in the file.
+
+## H-D2572 (29 Nov 2026, HYPOTHESIS — Danny 09:47) — the same lock-and-key / fracture pattern runs through the scalar field: it fractures at the beginning into (probably) five rings — sound, light, radiation, electricity, ...
+Mapping (mine): the scalar field's "beginning fracture" = the end of inflation at rho, where the inflaton's energy splits into channels (reheating). Candidate rings, each with an observable the
+engine already scores: (1) sound = the acoustic waves of the photon-baryon plasma (CMB peaks, BAO sound horizon; J7, L7); (2) light = the photons released at recombination (the CMB itself);
+(3) radiation = neutrinos + dark/negative-space radiation (N_eff, D2564); (4) electricity = the electromagnetic U(1) after electroweak breaking (alpha, hypercharge massless D2527); (5) open —
+candidates: matter/gravity (structure growth) or the dark ring. Related: the project's existing FIVE_RING_ENGINE_DESIGN (R1 SERAPIS-E, R2 Weave, R3 late thread, R4 matter, R5 bridges &
+negative space). Test to lock later: the inflaton's decay branching into these channels at reheating (does the model's split give five distinct, separately-conserved channels?).
