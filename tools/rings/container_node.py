@@ -52,10 +52,10 @@ class Container:
             c = copy_state(round(h, 12)); rows.append(dict(h=h, s=c['s'], m2_over_H2=c['m2_over_H2'], heavy=c['m2_over_H2'] >= 2.25, matched=abs(c['s'] / SSTAR - 1) <= 0.01))
         return rows
     def postulates(self, bus, knobs):
-        rows = self.scan(); both = [r for r in rows if r['heavy'] and r['matched']]
+        rows = self.scan(); both = [r for r in rows if r['heavy'] and r['matched']]; SSTAR = _ft()[2]
         if both: return [dict(node=self.name, why=f"copy strength h = {both[0]['h']:.3g} is heavy and rests at the racetrack minimum", knobs=None)]
         heavy = [r for r in rows if r['heavy']]; match = [r for r in rows if r['matched']]
-        why = ('FLAG term 12: no copy strength in 0.01-100 is both heavy (m^2/H^2 >= 9/4) and resting within 1% of s* = %.3f. ' % SSTAR +
+        why = (f'FLAG term 12: no copy strength in 0.01-100 is both heavy (m^2/H^2 >= 9/4) and resting within 1% of s* = {SSTAR:.3f}. ' +
                (f"Heavy from h = {heavy[0]['h']:.3g} (rests at s = {heavy[0]['s']:.3f}); " if heavy else 'never heavy; ') +
                (f"matched near h = {match[0]['h']:.3g} (m^2/H^2 = {match[0]['m2_over_H2']:.2f})." if match else 'never matched.'))
         return [dict(node=self.name, why=why, knobs=None)]
