@@ -27003,3 +27003,18 @@ N*, D2437), a magnetised condensing stack of the size v4 already has switches th
 flux without chiral zero modes (D2426), and the copy's literature home at order 3/2 (D2432). Term 12: OPEN -> CONDITIONAL on those two.
 
 - Hints loop tick 21 (29 Nov 07:35Z): step back (checklist line 11) - term 12 changed status, so the equation document row 12 was updated to CONDITIONAL with the D2417-D2443 chain (rule 9). No search this tick.
+
+## D2446 (29 Nov 2026, hints loop tick 22) — the chirality condition for the switch-on stack: two ways it is met [CENTRE, LITERATURE + READING; 1 search + 1 fetch]
+**Source.** arXiv:hep-th/0407130 (F-theory on K3 x K3 with flux): bulk flux stabilises D7 stacks at loci of enhanced gauge symmetry, "the fluxes lift the D7
+brane matter fields", and the resulting pure gauge theories condense — so a condensing D7 stack free of its own (adjoint) matter is standard. It does not
+treat worldvolume flux or intersections with Standard-Model branes.
+**Reading (not computed): the D2426 index can vanish geometrically, not only by tuning the flux.** The charged zero modes between the condensing stack a and
+the Standard-Model stack b count N_a N_b int c1(F_a - F_b) ^ [D_a] ^ [D_b]-type intersection numbers. If the condensing stack wraps a 4-cycle PARALLEL to the
+Standard-Model stack's and sits at a different point of the transverse torus (in a toroidal orientifold: the same two tori, displaced on the third), the two
+do not intersect at all, so there are no bifundamental zero modes WHATEVER its worldvolume flux — while that flux still puts S into its gauge coupling
+(D2428). Flux on the condensing stack alone also leaves the mixed FI/D-term question (D2426, D2439: no U(1) broken at the end of inflation) — for a stack with
+no charged matter the anomalous U(1) has no field to give a vev, so its D-term vanishes at the minimum [reading].
+**Bearing on term 12, open item (i).** The requirement becomes concrete and geometric: in v4 (Z6-II), is there a stack of dual Coxeter 6-7 PARALLEL to and
+separated from the visible stacks, carrying one unit of worldvolume flux? That is a question about v4's brane list, answerable from the record's geometry
+files (next test step or a record check), not a literature question.
+Source: arXiv:hep-th/0407130.
