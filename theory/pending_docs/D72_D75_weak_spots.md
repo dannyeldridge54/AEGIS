@@ -28626,3 +28626,5 @@ scalar (inflaton tau + moduli) | photon / visible fields (U(1)_Y ...) | positive
 H-D2572 addendum 2 (Danny 09:55): the human mind / observer point sits collapsed at the CENTRE of the layered field (between the dark end and the light end). Placement: the record's D2364
 reading ("you are here": the thread's start as the observer's position) and the checklist rows O3/O6 (measurement, arrow of time: X). In the layer table the centre falls between the quantum
 (string) layer and the scalar layer — where the roll ends at rho. Kept as an interpretation; no engine tests it.
+
+## D2574 / D2575 (29 Nov 2026) — STOPPED at Danny's request (09:57) before finishing; no results; locks stand unused. Replaced by the four-engine forward/backward run (D2576).
