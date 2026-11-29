@@ -27458,3 +27458,16 @@ lattices loosest). So D2470's "vacuum must be the SUSY point i/sqrt3" and the pa
 where Re tau_3 = 1/2 like tau0) was not tested and is the natural place where the two could meet: is there a Z6' SM on ABb whose SU(2) SUSY point is tau0?
 That is the next test (builder + 0708.2285 eq. 2.9 with b = 1/2).
 Sources: arXiv:1504.01153, arXiv:2611.06278.
+
+## D2475 (29 Nov 2026, pp) — on the tilted T3 the SUSY condition CAN land on the densest packing: 25 cycle classes at varrho = 1/4 (tau0), 23 at 3/4 (rho) [CENTRE, ENGINE; PREREG_D2475 locked first; one run]
+Result (field_tests/results/d2475_tilted.json; eq. 2.9 with b = 1/2, tau_3 = 1/2 + i 2 varrho/sqrt3; wrapping numbers in [-3,3]): pinned (shape-dependent) bulk cycles
+whose SUSY point is exactly varrho = 1/4 (tau_3 = tau0, the level-3 packing vacuum): 25 distinct (P,Q,U,V), e.g. (2,0,3,0), (4,0,6,0), (5,3,0,0), (6,2,3,1);
+at varrho = 3/4 (tau_3 = rho): 23, e.g. (7,1,0,0), (4,-2,6,-3). Control: at b = 0, varrho = 1/2 contains (3,0,3,0) (stack b) — PASS. **Verdict: EXISTS.**
+Note: (2,0,3,0) on the tilted lattice is the same shape of cycle as the published SU(2) stack (3,0,3,0) on the untilted one — so an SU(2)-like stack can be
+supersymmetric exactly at the densest packing when T3 is tilted.
+**Caveats (from the lock).** Tilted-torus wrapping conventions (half-integer m on T3) were not applied, and no tadpole, chirality or K-theory check was made: these are
+solutions of the SUSY equation, not consistent branes or a Standard Model.
+**What it means.** D2474's tension (packing picks tau0, untilted visible SUSY picks i/sqrt3) is not forced: on ABb lattices, D2470's "vacuum must be the SUSY point"
+and Danny's packing rule can agree, at tau0 (level 3) or at rho (level 1). Next: a full ABb visible scan (builder with b = 1/2: tilted wrapping, tadpoles, 3 families)
+asking for an SM whose SU(2) stack is SUSY at varrho = 1/4 or 3/4. Gmeiner-Honecker list ABb among the Z6' lattices with SM-like solutions (0806.3039) [from the
+earlier fetch, lattice-by-lattice counts not checked].
