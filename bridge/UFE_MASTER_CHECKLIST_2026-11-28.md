@@ -86,7 +86,7 @@
 | D6 | Species bound Λ_sp ≥ √V/M_P | HAVE (×7.7e4) |
 | D7 | EFT positivity / dispersive bounds on higher-derivative terms | NONE (NEW from layered-scalar audit) |
 | D8 | Emergent-string / tower type consistent with our tower | UNTESTED |
-| D9 | Festina lente / charged-particle bounds in dS | UNTESTED (NEW) |
+| D9 | Festina lente / charged-particle bounds in dS | today LIMIT-OK (needs ≥ 1.6e-12 GeV); during inflation FLAG — would need ≥ 3e15 GeV or no unbroken U(1) with light charges (conjecture; D2385) |
 | D10 | Black-hole entropy, information, unitarity | X |
 
 ## E. Gauge sector and precision electroweak
@@ -491,3 +491,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2382: KiDS-Legacy high COSEBI modes (n = 7–20) against zero: χ² 311.5/294 (p = 0.23), control 304.0/294 — NO EXCESS; ratios 1.65–2.2 show nothing; below 1.65 untested.
 - D2383: E11 and M10 closed by structure; N1 half-closed (dark-photon part). Untested 19.
 - D2384: F12 is CONDITIONAL, not automatically safe — kaon mixing needs first-two-generation squark mixing ≲ 0.15–0.25 at our scalar mass. Untested 18.
+- D2385: D9 — today met trivially; during inflation a conjecture-level FLAG. Untested 17.

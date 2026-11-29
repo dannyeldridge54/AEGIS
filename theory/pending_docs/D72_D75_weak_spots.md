@@ -25847,3 +25847,20 @@ scalar masses inherit that same small parameter, the mixing is of order 0.03 —
 row into a concrete requirement: "squark mass mixing in the first two generations <~ 0.15-0.25, e.g. of the order of the quark spurion".
 **Count.** Untested 19 -> 18 (F12 now CONDITIONAL with a stated requirement). A forward handle: the same paper's point is that kaon, charm and
 dipole-moment experiments are the low-energy probes of exactly our scalar mass range.
+
+## D2385 (28 Nov 2026, evening) — pp: row D9, the "festina lente" bound on charged particles in an accelerating universe — today: trivially met; during inflation: a FLAG [CENTRE; conjecture-level check; the bound's form m^2 >= sqrt(6) g q M_P H is FROM MEMORY (Montero-Van Riet-Venken line), not re-fetched; arithmetic in code; no lock — nothing of ours is compared with data]
+The bound (a conjecture of the swampland kind, in our record's class "report, not veto") says every particle charged under an unbroken U(1) must be
+heavier than m_min = sqrt(sqrt(6) g M_P H).
+| epoch | expansion rate H | m_min for the photon's coupling | for the dark photon's (0.022) | our lightest charged states |
+| today | 1.4e-42 GeV | 1.6e-12 GeV | 2.1e-12 GeV | electron 5.1e-4 GeV; dark baryon 12.8 GeV — met by eight orders or more |
+| inflation | 5.7e12 GeV | 3.2e15 GeV | 4.2e15 GeV | NOT met by any light charged particle if the same U(1)s are unbroken then |
+**Reading.** Today the row is trivially satisfied, including for the dark sector. During the first use the conjecture would require that no U(1) with
+light charged matter is unbroken — in practice that the electroweak symmetry and the dark U(1) are broken, or the charged states are heavier than
+about 3e15 GeV, while the field is on the plateau. Nothing in the model addresses this either way. This is a known general tension between this
+conjecture and high-scale inflation [from memory], not something specific to us; it joins the other conjecture-level flags (TCC on r, distance, de Sitter
+slope) already carried.
+**Pattern note (reading only).** In the pattern's own terms the answer would be "yes, they are broken or absent then": at the source only the fundamental
+string is light and the branes that carry our forces are still of the infinity type (D2360, D2361) — the gauge groups and their charged matter take their
+final form only at the knots. Whether the infinity-type parents carry an unbroken U(1) with light charges during the roll is a definite question for
+the geometry of D2349; not answered.
+**Row D9:** UNTESTED -> today LIMIT-OK; inflation FLAG (conjecture). Untested 18 -> 17.
