@@ -26808,3 +26808,16 @@ count N* and the end point — would shift. Owed: the same run with the coupling
 **Term 12 status.** The hand-over now has a standard mechanism (a magnetised condensing stack whose coupling contains the rolling S) that works for a
 group of dual Coxeter number ~13-25 with one unit of flux, does not touch observable inflation, and lands the size exactly; open: the feedback on the
 roll's last e-folds, the stack's presence in OUR fold (ranks there are 6-12), the chirality condition (D2426), and the copy's literature home.
+
+## D2431 (29 Nov 2026, hints loop tick 4) — a literature holder for the size DURING the roll: "assisted" stabilisation by a D-term and the inflation energy [CENTRE, LITERATURE; 1 search + 1 fetch]
+**Source.** arXiv:hep-th/0503178 (racetrack inflation and assisted moduli stabilisation): the volume T is NOT held by fluxes or condensates there; a T-dependent
+D-term from an anomalous U(1), with a charged matter field Phi whose kinetic term depends on T, fixes t relative to <Phi>; the inflation energy itself adds
+a term ~ |Phi|^2, so the matter vev "assists" in freezing t during inflation ("moduli can get masses without supersymmetry breaking if non-moduli fields
+acquire vevs"). Same paper: the condensation scale depends on another modulus through a threshold factor (alpha + beta chi)^(-2 gamma) — D2429's kind
+of switch, written out; dilaton overshoot handled by topological inflation on domain walls.
+**Bearing on term 12 (lens).** The during-roll holder now has two candidates: (i) our separate copy (works classically, D2418; light but harmless, D2423;
+no literature home), (ii) an anomalous-U(1) D-term with a charged field, fed by the inflation energy — in print, and it uses exactly the D-term that
+D2426 warned a magnetised (chiral) condensing stack brings. So the flux that switches the racetrack on (D2424/D2428) and the D-term that could hold the size
+during the roll may be the SAME object. [reading, not computed] Owed: whether one magnetised stack can give both (FI term holding t during the roll, condensate
+switching on at the end) without the chiral zero modes killing the condensate.
+Source: arXiv:hep-th/0503178.
