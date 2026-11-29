@@ -28773,3 +28773,13 @@ D2593 result (PREREG_D2593_VORTEX_DUAL_ENGINE): MAPS-EXACTLY.
  T4 layering: the + and - engines of layer k fuse into the + engine of layer 2k, because 10^2k - 1 = (10^k - 1)(10^k + 1): 4000/4000. This is the "back to the middle, flip into a more complex shape" step, exactly.
 Labels: all known number theory (2 is a primitive root mod 3^k; casting out nines and elevens; Chinese remainder theorem; residue number systems — used in real fast parallel hardware arithmetic). New here is the mapping of Danny's picture onto it, which is exact. Speed not tested (gain comes from parallel hardware). Molecular bonding = ANALOGY. D2004 still stands: digital roots alone do not find Mersenne primes.
 Next (optional): run the Lucas-Lehmer squaring in the +/- residue engines in parallel on the PC GPU (residue-number-system LL), compared against the folded LL for speed at the same exponent.
+
+## D2594 (LEFT/CENTRE) — phi0 derived from inflation; baryogenesis in the modulus decay (PREREG_D2594_PHI0_BARYO)
+A: H_inf = pi M_P sqrt(A_s r/2) = 4.96e12 GeV (r = 4e-4, A_s = 2.10e-9). m_vol = 3.3e6 (m3/2 1e9) ... 3.3e10 GeV (1e13) — always << H_inf, so the volume is light during inflation and is knocked
+ O(M_P) from its minimum (band 0.1-1 M_P). DERIVED: phi0 ~ M_P. Dilution D = 3.5e5 - 2.5e11 over the range. The D2589 median (phi0 = 6e-5 M_P) is NOT what inflation gives.
+B: baryon room (D <= 1e3) holds nowhere at the derived phi0 -> any baryon asymmetry made before the modulus decays is erased.
+C: non-thermal leptogenesis in the decay (modulus -> N N, Davidson-Ibarra eps, Br_N = 1, no washout M1 > T_R): 39,004 candidate points pass the other goalposts; 0 reach Y_B = 8.7e-11. ROUTE-CLOSED in range.
+ Shortfall factor (needed / max) vs log m3/2: 9.0: 5.6e6; 10.0: 1.7e5; 11.0: 5.9e3; 12.0: 220; 12.5: 38; 13.0: 6.7 (best at Z = 3, M1 = 1.2e10 GeV, T_R = 7.0e5 GeV, dN 0.091).
+ The shortfall falls ~x6 per half-decade; straight extrapolation (NOT computed) would cross 1 near m3/2 ~ 10^13.5 GeV.
+Reading: the inflation layer fixes phi0 ~ M_P; then the field needs either (i) m3/2 just above 1e13 GeV with Z ~ 3 so the decay itself makes the baryons, or (ii) another baryogenesis in/after the decay
+ (Affleck-Dine, or the decay into heavier states), or (iii) a mechanism that keeps the volume heavy during inflation (needs m_vol > H_inf, i.e. m3/2 ~ 1.5e15 GeV at this Vol). Next goalposts: extend the m3/2 range to 1e15 and re-run the 13-layer cascade with phi0 fixed by A and the leptogenesis layer added.
