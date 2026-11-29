@@ -27972,3 +27972,24 @@ Final: no goal unmet; engine target -20.80 -> -15.06 (the two dials pay for them
 (1) one gauge threshold, 0.13-0.26 in 1/alpha_s (~1.5-3% of 1/alpha_s = 8.74) — the checklist's C18 "one number"; (2) Delta N_eff ~ 0.12 of extra radiation — which v4's dark sector currently sets to 0.
 Both are REQUIREMENTS now, with sizes: the next derivation targets are (i) derive the threshold (C18, Batch B), (ii) find a light species in v4 worth ~0.12 of a neutrino (a light axion/modulus from the
 brane sector is the obvious candidate). Labels: FITTED / REQUIRED, not predictions. Hoyle and the other derived-only items ride along (not independent).
+
+## D2508a (29 Nov 2026) — correction to D2508 / D2510: v5 AS WRITTEN has f_vis = T_vis + 9 S, so branch (a)'s visible coupling DOES ride the rolling S (coefficient 9) [CENTRE, CORRECTION (read bridge/UFE_EQUATION_v5)]
+D2508 credited branch (a) with "hidden on S, visible on T, so D2467's ratio argument does not apply". v5's gauge kinetic function (section 1) is f_vis = T_vis + 9 S + threshold. With the hidden racetrack's S-coefficient
+m = 1, the slope ratio hidden/visible is 1/9 — the D2467 problem in another form (needed ~1/25 with the hidden steeper; here the visible is 9x steeper). So (a)-as-v5 does NOT pass the switch-on row;
+D2454's PASS is a pass of the term-12 dynamics, not of a brane realisation with v5's f_vis. Postulate (d) (D2509) is exactly the fix: move the visible flux onto single tori so f_vis = T_vis. D2510's board row
+R3 for (a) should read FAIL-as-written; its tally becomes (a) 1 PASS / 4 OPEN / 1 FAIL; (d)'s lead widens. Consequence for v6: the "9 S" leaves f_vis, so 1/g^2_vis is carried by Re T_vis alone (~25-29 at
+the unification point instead of T_vis ~ 17 + 9 x 0.866).
+
+## D2517 (29 Nov 2026) — the v6 point on the engine: PASS with NO fitted threshold — v5 row 11's geometric threshold (alpha_s = 0.1175) plus Delta N_eff = 0.12 meets every goal [CENTRE, COMPUTED; PREREG_D2517; one run]
+Result (field_tests/results/d2517_v6_point.json): alpha_s -0.56, n_s +0.57, running +0.52, N_eff +1.02, theta12 +1.03, delta_CP -0.02, Y_p +1.26, D/H -1.22; all bounds met (r, wino, gluino, proton, alpha
+drift, sum m_nu, m_bb). No goal unmet; engine target -13.21 (vs -20.80 at the adopted point, -15.06 with D2516's fitted dial). The threshold is the record's CONDITIONAL geometric value (crossing
+matter weight -3, v5 row 11), not a dial; Delta N_eff is a REQUIREMENT whose source is D2518.
+
+## D2518 (29 Nov 2026) — a source for Delta N_eff ~ 0.12 inside postulate (d): the size modulus decays mostly into the 12 visible gauge bosons (because f_vis = T) and a little into its own axion [CENTRE, LITERATURE + ESTIMATE; 1 search + 1 fetch]
+Source: arXiv:1208.3562 (Cicoli-Conlon-Quevedo, dark radiation in LARGE volume models): modulus -> its axion (width ~ 1/48 pi) vs -> Higgs (2 Z^2 / 48 pi); f_hidden = 1/(1 + 2Z^2) (eq. 21);
+Delta N_eff = (43/7) [f_h/(1 - f_h)] (g(T_dec)/g(T_reheat))^(1/3) (eq. 22) = 3.12-3.48 kappa, kappa = (1 + 9 n_a/16)/(n_H Z^2); minimal LVS (Higgs channel only): 1.56-1.74 — too big.
+**For (d).** In LVS the SM sits on a SMALL cycle, so the volume modulus barely couples to SM gauge bosons and the Higgs channel dominates the visible width. In (d) the visible stacks have f_vis = T_vis:
+the size modulus appears directly in the visible gauge kinetic function, so it decays into all N_g = 12 SM gauge bosons at tree level. Then kappa ~ 1/(n_H Z^2 + c N_g) with c = O(1) [ESTIMATE: c not computed]:
+c = 1 -> kappa ~ 0.07, Delta N_eff ~ 0.23; c = 2 -> 0.04, ~ 0.13. The requirement 0.12 (D2516/D2517) needs kappa = 0.036, i.e. c ~ 2.2 with n_H Z^2 = 2. So (d)'s own brane sector naturally makes
+Delta N_eff of the size required — the same move (f_vis = T) that fixed the switch-on also sets the dark radiation small but non-zero. [Estimate; the gauge-boson width coefficient c is the number to compute.]
+Sources: arXiv:1208.3562.
