@@ -26755,3 +26755,15 @@ knot (y = 3.6) to 1,318 at y = 60, so the volume's minimum would move by e^1300 
 **Net.** Both hints act at the END of the roll; neither holds the size during it. The copy (D2417) remains the only during-roll holder on record, still
 without a literature home; D2423 says its lightness is harmless.
 Sources: arXiv:hep-th/0511160 (KKLT with moduli-mixing superpotential), arXiv:2203.03362 (stabilising all Kähler moduli in perturbative LVS).
+
+## D2428 (29 Nov 2026, hints loop tick 1) — the switch-on strength in flux integers: a kappa = 4 pi m / N [CENTRE, LITERATURE + arithmetic in code; 1 search + 1 fetch]
+**Source.** arXiv:0804.3229 (eqs. 1-5): magnetised D7 gauge kinetic function f_a = m_a S + w_a T (m, w positive rational numbers from magnetic flux and
+winding), 4 pi / g^2 = Re f, and the condensate W_np = A exp(-(2 pi / N) f). Valid outside strong coupling, m Re S - w Re T >~ 1 (their eq. 8).
+**Translation (mine).** The racetrack's energy goes as |W|^2, so along our path it switches on as exp(-(4 pi m / N) Re S). With the axio-dilaton
+S = e^(-phi) + i C_0 and tau = C_0 + i e^(-phi), Re S = Im tau = y, so D2424's a kappa = 4 pi m / N [conditional on S being OUR rolling field and on the
+condensing stack being magnetised; curvature terms can shift m, their footnote 5]. The window D2424 tests (0.3-1.0) then needs:
+m = 1: N = 13-42; m = 2: N = 25-84; m = 3: N = 38-126. So a once-magnetised condensing group of rank ~13-42 switches the racetrack on over the last
+~1-10 e-folds of our roll; the naive 2.6-6.6 of D2425a used 8 pi^2 instead of 4 pi and is superseded.
+**Tension to carry.** The hold needs rank >= 9-12 condensates anyway (D2317, D2344); 13-42 overlaps but sits above v4's ranks 6-7 and 12 — the same
+rank-budget pressure as before, now with a number for the switch-on.
+Sources: arXiv:0804.3229 (non-perturbative moduli superpotential with positive exponents).
