@@ -1,0 +1,2 @@
+# DEVIATIONS — PREREG D2400 (written 29 Nov 2026, before the run)
+D1. The lock says "steps of fixed length 0.04". The script as committed shortens the step once F < 0.01 (to half of F divided by its slope, plus 0.001, never above 0.04) so that the path can land on a zero instead of stepping across it. Direction, stop rules, starts and classification are unchanged. Written before any number was seen.
