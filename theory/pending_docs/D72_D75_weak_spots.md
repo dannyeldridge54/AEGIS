@@ -26472,3 +26472,39 @@ closes term 12. What the thread DID settle: the frame factor (D2404), the 1/3 id
 (D2402/D2405), and a finite-size law for r (D2407) that turns "which container" into something r can test.
 **Next by the checklist (go back to our own framework when the literature runs out):** the gauge-chain refit in the "coupling mostly from 9S"
 version, which the separate-copy container requires (owed since D2395).
+
+## D2411 (29 Nov 2026) — pp: the gauge coupling under the separate-copy container — the "size mismatch" is a dial during inflation, but the END state misses the unified coupling by a factor 2-3 [CENTRE, BY HAND from stored results (d2394 file) and the record (lines 17325, 20321, 20491-20498); no search, no run]
+**Read first (checklist line 2).** The owed "refit in the 'coupling mostly from 9S' version" (D2395) rested on my reading of line 20491 as "the
+unified coupling stays 1/28". Re-read: that line says the coupling WOULD come mostly from 9S and the chain "must be recomputed". With the record's
+own normalisation (line 17325: the flux part is 9 x Im S = 7.79 at rho) the 9S part alone gives 1/alpha = 7.8, not 28. My D2395 sentence
+"unified coupling 1/28 against the data-fixed 1/28.9" was a MISREADING. Corrected here.
+**During inflation — the size is where the strength puts it** (stored D2394 numbers, never read this way before):
+| strength h | resting size, i line | rho line | mass^2/H^2 (i, rho) |
+| 0.01 | 21.0 | 14.0 | 0.07, 0.16 (light) |
+| 0.1 | 3.75 | 3.11 | 3.0, 4.6 (heavy) |
+| 1 | 1.80 | 1.65 | 14, 17 |
+| 10 | 1.22 | 1.16 | 39, 40 |
+v4's visible cycle is 20.15 in its own units, i.e. 3.36 in units of the condensate's argument (20.15 / 6). So the separate-copy container reaches
+v4's size DURING inflation with h about 0.09-0.14 (and heavy) if the lattice variable is the condensate's argument, or about 0.01 (and light) if
+it is the cycle size itself [interpolated between stored points; not a run]. The "order one against 20 and 40" mismatch flagged since D2394 was
+the strength dial, not a contradiction.
+**After inflation — the push is gone.** In that container the outward push on the size is the inflation energy itself. When the coupling reaches
+rho that energy is zero, and the size relaxes to its knot (0.87 or 1). Then
+| lattice variable | size at the end | 1/alpha (unified) = size + 7.79 | needed (v4's fit) | off by |
+| the cycle size | 0.87-1.0 | 8.7-8.8 | 27.94 | factor 3.2 |
+| the condensate's argument (x 6) | 5.2-6.0 | 13.0-13.8 | 27.94 | factor 2.0-2.1 |
+**Verdict: MISS in the end state.** A unified coupling that strong would put the measured couplings past a pole before the weak scale unless extra
+charged matter is added [one-loop arithmetic, mine: the shift of 14-19 in 1/alpha is what four complete vector-like pairs at about 1e5-1e6 GeV
+would give — recorded as arithmetic, not proposed].
+**Requirement, one sentence.** For the separate-copy container to keep v4's forces, something must keep pushing the size outward AFTER inflation
+with a strength of about a tenth of the container's own — and the only energy left then is the uplift, 2e-15 of the inflation height (D2390),
+thirteen orders too small for a container strong enough to work during inflation.
+**Standing of the container table, last column added.**
+| candidate | during the roll | end-state size | today's unified coupling |
+| racetracks | fails | 20.15 (by construction) | 27.94: fits |
+| separate 3/2 copy | held; size set by h | relaxes to the knot | 8.7-13.8: MISS |
+| joint function per unit volume | hump, no room | volume 1.45 | not computed |
+So each candidate now fails somewhere different: racetracks during the roll, the separate copy at the end. That is the hand-over problem of
+D2362 seen from both sides: what holds the size during inflation is not what sets it today.
+**Owed:** none new. The honest row for term 12 is: OPEN, with the requirement "one object that holds the size at about 20 both while the
+coupling rolls and after it stops".
