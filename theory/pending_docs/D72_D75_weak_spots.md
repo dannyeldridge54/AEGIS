@@ -28695,3 +28695,5 @@ Fixes (D2581a, applied to every Mersenne script: tools/, cubemind_jobs/, the Cub
 (the PC range job reported used_gmpy2 = false and ~minutes per exponent); the scripts now look there, and the Primes-tab helix starts without -I.
 The PC range job (cm_mersenne_range, attempt 0) was started with the old code; it will crash at 2^110503 - 1. Its run.py is fixed (the lock, PREREG.md, is unchanged); a CubeMind restart
 reruns attempt 0 with the fixed code (it has not been filed yet).
+
+## D2584 (29 Nov 2026) — gmpy2 install queued on the PC as a CubeMind research job (Danny 10:47 gave permission): pip install --user gmpy2 if not importable, then proves 2^44497 - 1 prime as the check; queued FIRST (oldest folder). The range job (attempt 0, no gmpy2) is at 56 of 3,418 exponents after 14 min (~30 s per Lucas-Lehmer test); CubeMind's runner does one job at a time, so a CubeMind restart is needed: then the install runs first, the range job reruns with the fixes and gmpy2, and the Primes tab appears.
