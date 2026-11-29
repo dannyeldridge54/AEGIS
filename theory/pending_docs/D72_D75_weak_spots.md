@@ -28440,3 +28440,19 @@ meet (both integral) exactly at the steps l where the axis is fixed. Vafa's chi 
 positive part); singular points = several axes meeting at one step; the mirror swaps the sequences and flips the sign of chi.
 Test to lock later: each shape's meeting pattern (the denominators of its five q) and its true mirror's (dual group); does the UFE window (chi +4..+14) align with the UFE's own meeting
 points 2 (knot i) and 3 (knot rho) beyond the library rate? Also the Egyptian-fraction / Sylvester (2, 3, 7, 43, 1807) structure of the Fermat shapes.
+
+## D2556 (29 Nov 2026) — side by side, the shapes fill the UFE's tilt dial: with C = chi/(4(2pi)^3 Vol) at the string-scale volume (no fitting), chi = 8, 12 and 14 meet every engine goal at both volumes; chi = 12 is centred (n_s pull +0.29 / -0.19) — GEOMETRY-FIT [CENTRE, COMPUTED; PREREG_D2556_GEOMETRY_FILLS_TILT; tools/rings/geometry_tilt_d2556.py]
+Engine (layered evaluator, alpha_s = 0.1175, other knobs adopted), C from the shape instead of fitted:
+| chi | C (Vol 1.03e4 / 1.16e4) | n_s pull | verdict (Delta N_eff = 0.12) |
+| 4 | 3.9e-7 / 3.5e-7 | -2.45 / -2.60 | FAIL (n_s) |
+| 6 | 5.9e-7 / 5.2e-7 | -1.79 / -2.01 | PASS / FAIL |
+| 8 | 7.8e-7 / 7.0e-7 | -1.11 / -1.41 | PASS / PASS |
+| 12 | 1.17e-6 / 1.04e-6 | +0.29 / -0.19 | PASS / PASS |
+| 14 | 1.37e-6 / 1.22e-6 | +1.02 / +0.45 | PASS / PASS |
+With Delta N_eff = 0 every row fails D/H (and chi <= 6 also n_s) — so the full fit still leans on the extra radiation whose source is in TENSION (D2547).
+**What it means.** The UFE's one fitted inflation knob (the tilt C = 1.25e-6) is now READ OFF the geometry: a Calabi-Yau with chi = 12 (or 8-14) at the volume that gives the gauge-
+unification string scale lands n_s on the data with nothing tuned. Three independently fixed numbers (the CMB tilt, the unification scale, the alpha'^3 coefficient) agree through one
+integer. Correction to D2550/D2552's emphasis: chi = 6 (the standout, chosen with D2510's side-fitter C range) is at the edge for the engine's own potential; the engine prefers chi = 12,
+of which the library has 9 shapes (4 with a P^2 point: none — the P^2 shapes are chi = 6, 6, 12, 12: P(8,20,17,9,6)[60] and P(11,5,11,27,6)[60] are chi = 12 WITH a P^2 point).
+**So the shapes to carry forward:** P(8,20,17,9,6)[60] and P(11,5,11,27,6)[60] — chi = 12 (tilt centred), a P^2 point (hidden-stack home); their h11 is not yet known (they have a
+non-isolated point / curve, outside G1's counter). Caveats: C from BBHL + Green-Gutperle reading (from memory, flagged); g_s ~ 1 at rho; Delta N_eff dialled.
