@@ -27331,3 +27331,12 @@ the plateau value, n_s/r runs, term 12's s* and the D2454 runs) assumes the full
 Also unsettled: which of the two level-3 vacua the roll reaches, and whether the plateau 16 zeta(2)/(3 zeta(3)) survives (E3 has two cusps, D1608).
 **Status.** HINT (D2465) upgraded to a computed structural match: "level-3 ring puts a vacuum of F exactly at visible SUSY". Promotion into the model needs the
 re-run of the inflation pipeline on E3 (big job; lock first).
+
+## D2454 (29 Nov 2026) — a kappa = pi PASSES both rules; pi/2 passes the hand-over but FAILS the n_s rule [CENTRE, COMPUTED; PREREG_D2454 locked first (sha dc37b09b...); one run, ~75 min]
+Result (field_tests/results/d2454_akpi.json; control n_s 0.95920 / 0.96295, r 4.213e-4 / 3.470e-4 at N* = 50 / 55):
+- **pi:** hand-over PASS (miss -0.0020%, leftover 9.2e-4, backreaction 7.8e-61 / 1.0e-67); n_s/r SAFE (dn_s -0.00107 / -0.00088, dr +5.4% / +4.9%).
+- **pi/2:** hand-over PASS (miss -0.00006%, leftover 8.6e-7, backreaction 1.6e-26 / 6.6e-30); n_s/r **UNSAFE** (dn_s -0.00186 / -0.00153 > 0.0015; dr +9.4% / +8.5%).
+As disclosed in the lock. Reading with D2455-D2460a: a fractional hidden SO/Sp(6) stack on Z6' gives a kappa = pi |X1| / 4, so |X1| = 4 is SAFE and |X1| = 2 is not;
+the window is now pi (|X1| = 4) up to 4 (D2448), i.e. |X1| = 4 or 5 (3 gives 2.36, inside the tested 2-4 PASS range). The published model's hidden stack has a
+shape coefficient of 4 in builder units (D2461) — the right size if the builder-unit-to-X1 map is 1 (not checked; the stored-doubled convention may halve it).
+**Status.** Term 12 CONDITIONAL, narrower: needs |X1| >= 3 for a fractional SO/Sp(6) hidden stack, plus the open U normalisation (D2456-D2458).
