@@ -26562,3 +26562,27 @@ the form. Term 7 stays ASSUMED.
 the equation document's rows, tonight's container results with their standings (three FAILs, one OPEN requirement), the dark-energy carrier
 failures, and the layer rows. New tool: the function as a direct sum over single strings against its series (agrees to 1e-6). 28 tests pass.
 No physics claim is changed by this; standings are copied.
+
+## D2416 (29 Nov 2026) — cycle (L): can any sky data test the layer ratios? The CMB searches formally cover our frequencies but cannot see them [CENTRE, literature + arithmetic from D2355; one search, two fetches (abstract of arXiv:2606.28310; arXiv:2507.17276 tables)]
+**What the searches did.** The standard test multiplies the primordial spectrum by 1 + A cos(w ln k + phase) and scans the frequency w from 0 to 100.
+| data | 95% bound on the amplitude A |
+| Planck | < 0.039 |
+| SPT-3G + ACT DR6 | < 0.034 |
+| Planck + SPT + ACT | < 0.029 ("below 0.05 at every frequency") |
+| Planck 2018 + ACT DR6 + DESI DR2 (2026) | < 0.022 |
+No preferred frequency is reported; the evidence mildly prefers no oscillation.
+**Where we sit in that scan [arithmetic, mine, from D2355's numbers].** A lattice pattern cos(R ln y) turns into w = R x 0.0105 in ln k along our path
+(the field moves 0.0074 per e-fold, and ln y = sqrt(2) x field):
+| law for the ratio | R | w in ln k | turn across the CMB's 7 e-folds |
+| field patterns (D2354): 9.53, 13.78 | 9.5-13.8 | 0.10-0.145 | 0.7-1.0 radian |
+| string lattice self-similarity (D2381): sqrt(3), sqrt(2) | 11.4, 18.1 | 0.12, 0.19 | 0.8-1.3 radian |
+At such low frequencies a ripple is not a ripple inside the CMB window: it is a slight extra tilt (up to A x w) and extra running (up to A x w^2).
+With the published bounds' A = 0.02-0.03 that is a running of at most 2e-4 to 1e-3 — below today's error on the running (0.0067) and below the
+next generation's (about 0.002-0.003). Turned round: the running measurement only limits a layer amplitude to A below about 0.3-0.7. So the CMB
+places NO useful limit on the layer patterns, now or with the planned instruments.
+**What data could.** Only something that compares scales about 50 e-folds apart — CMB scales against the smallest scales (primordial black holes,
+a gravitational-wave background from the end of inflation) — sees a full turn. No such comparison exists with the needed precision, and our
+model does not yet give the amplitude. For the late-universe (lensing) reading, KiDS-Legacy already showed nothing for ratios 1.65-2.2 (D2380,
+D2382); ratios 1.41-1.65 remain unresolved by eight band powers.
+**Verdict: NULL for a test.** Row "layers as 4D physics" stays OPEN with a sharper statement: the two candidate laws are unfalsifiable by the CMB;
+the only handle is a derived amplitude plus a small-scale probe. This confirms D2355's estimate against published bounds.
