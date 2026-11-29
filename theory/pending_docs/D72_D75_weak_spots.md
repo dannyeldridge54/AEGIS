@@ -28746,3 +28746,12 @@ C13: reverse-order cascade reaches the same final set; four-engine forward = bac
 Final median point (itself passes all 13): m3/2 = 5.0e11 GeV, Z = 2.38, phi0 = 6.3e-5 M_P, T_R = 6.8 TeV, D = 2.8, Delta N_eff = 0.161, Omega_wino = 0.0078 (sub-dominant; rest of DM elsewhere), n_s = 0.97274, M_s = 6.75e15 GeV.
 Pattern: only three of the 13 layers cut, and they come one from each end plus one trim — early side L5 (baryon room) fixes the starting displacement phi0; late side R7 (helium) fixes the Higgs coupling Z; L6 (deuterium) trims the low edge. The other ten are already satisfied by the derivations upstream. The field's open freedom is now (m3/2 along its IQR 1.75 dex) with Z ~ 2.4 +- 0.4 and phi0 ~ 1e-4 M_P.
 Prediction carried: Delta N_eff ~ 0.16 (median), testable by Simons Observatory / CMB-S4 (sigma ~ 0.03-0.05). Next: derive Z (intersection-Higgs coupling to the volume modulus) and phi0 (why the volume starts ~1e-4 M_P from its minimum — e.g. inflation with the modulus held near its minimum).
+
+## H-D2590 (HYPOTHESIS, Danny 11:04) — the unfolding field: two poles, the quantum field between, lensing to the orbifold, complexity growing with time
+Danny: next to the dark proton, a single unit has only two poles (positive/negative); between them is the quantum field, unfolding in geometric patterns, lensing down at the end onto the orbifold point(s).
+The scalar field progresses from the Big Bang forward already "up to" that geometry; as time goes on the geometry gets more complex — elements, minerals, then life combining them into still more complex shapes.
+Where it touches our record (fact vs analogy):
+- FACT in v6: the fibre modulus tau rolls and comes to rest at rho = e^{2 pi i/3}, an orbifold (Z3 fixed) point of the modular domain — "lensing to the orbifold" is literally where v6's vacuum sits.
+- FACT (D2589): in the 13-layer cascade the early layers are already met by upstream derivations; only later layers cut — structure is fixed first, finer choices later.
+- STANDARD PHYSICS, same direction: the symmetry-breaking sequence (string/compactification -> electroweak -> QCD confinement -> nucleosynthesis -> atoms -> chemistry) adds bound structure step by step.
+- ANALOGY ONLY: chemistry and life are emergent from the low-energy laws, not further folds of the compact geometry; total entropy rises while local structure grows. Test idea for later: count distinct bound structures per epoch and check for a stepped (layer-like) growth law.
