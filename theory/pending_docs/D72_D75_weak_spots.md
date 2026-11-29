@@ -28953,3 +28953,11 @@ Proper Minkowski uplift (V = V' = 0 at the new minimum): x_up = 1.728 x_AdS = 1.
  instead of 12) — to be re-scored.
 D2604b (corrected, p = 2 uplift): Route 2 still NOT-HELD for every p > 0 (m3/2_min = 1.20e16 (p = 2), 1.08e16 (4/3), 9.8e15 (1), 8.4e15 (2/3), 6.1e15 (1/3)); p = 0 holds. Critical V_inf/m^2 = 0.047 (p = 2):
  held only for H_inf <= 0.125 m_vol. D2603's verdict NOT-HELD stands with these numbers. Route 1 unchanged (alignment table depends only on D2601): HELD-ALIGNED, tolerance >= 1.3%.
+
+## H-D2606 (HYPOTHESIS, Danny 12:22) — the central connection point: the observer at the centre of the eternal vortex / eternal weave, linked from the beginning straight to the top of the field
+Danny: right in the centre is a connection point — the central observer, the centre of the eternal vortex (the eternal weave) — connected straight from the beginning all the way to the top point
+ of the observer effect at the top of the field.
+Where it touches the record: the four-engine system already places the observer point at the visible centre V (D2576 guide: "strings + scalar + photon field; the observer point"); every balanced
+ result in this programme is defined at a centre (the null of the two poles); in D2605 the volume's energy and the bond's energy move equal and opposite (correlation ~ -0.999) around a fixed centre.
+Physics counterpart worth testing (not the hypothesis itself): a quantity carried unchanged from the start of the history to the end — for a slowly released oscillator the adiabatic invariant
+ E/omega. Test idea: in the D2605 traces, check that E_phi/omega stays constant through the release (a "straight line" from the beginning to the end). ANALOGY until that test is locked and run.
