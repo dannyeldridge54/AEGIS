@@ -27576,3 +27576,22 @@ in Einstein frame) owed.
 during inflation and zero at rho — it adds a term that VANISHES at our vacuum and grows away from it, i.e. a second pull toward rho of string-scale strength.
 Whether it is smaller than the plateau needs M_s and the prefactor.
 Sources: arXiv:hep-th/0107138.
+
+## D2486 (29 Nov 2026, pp) — the D-term with its prefactor: it pushes AGAINST the roll, and at M_s = 1e16 GeV it is 2-60% of the plateau's slope at N* = 50, depending on the SU(2) cycle [CENTRE, LITERATURE + ESTIMATE in code; 1 fetch]
+Source: hep-th/0201205 (Cremades-Ibanez-Marchesano, "SUSY quivers, intersecting branes and the modest hierarchy problem"): eq. 5.30 xi_a / g_a^2 = -sin(pi delta) M_s^2 / (2 pi g_a^2),
+small delta (5.31) alpha' xi_a ~ -delta/2 (delta = distance from the SUSY wall, angles in units of pi); eq. 5.22 V_FI = (1/(2 g_a^2)) (sum q |phi|^2 + xi_a)^2; eq. 5.40 (DBI, small
+separation) V ~ (1/2) sum_a (1/g_a^2) (delta_a / (2 alpha'))^2. Third thread for D2484/D2485: structure, tension scale, explicit prefactor now all from sources -> the form is
+triangulated (literature threads; no independent computation).
+**Estimate (in code).** V_D = (1/(2 g^2)) (delta M_s^2 / 2)^2, delta = theta/pi, theta from D2483's angle along x = 1/2, 1/g^2 = (1/alpha_2 = 25)/(4 pi) [alpha_2 at M_s from memory];
+V_inf^(1/4) = 4.63e15 GeV; plateau slope dF/dy = 14.6 / y^3 (F ~ 1 - 7.3/y^2) at y = 53 (N* = 50, D2454 control):
+| cycle | theta(53) | V_D/V_inf at y=53 / 3.6 (M_s = 1e16) | slope ratio at y=53 (1e16) | (3e16) |
+| (7,1,0,0) | -0.039 | 8.5e-4 / 0.024 | -0.30 | -24 |
+| (4,-2,6,-3) | -0.011 | 6.2e-5 / 0.0069 | -0.023 | -1.9 |
+| (9,15,-6,-10) | +0.072 | 2.8e-3 / 0.0074 | -0.59 | -48 |
+**Reading.** (1) The D-term grows as the roll proceeds (|theta| rises toward the end) and only falls to zero at rho — it opposes the inflaton's slope during inflation (negative
+ratio). (2) For n_s to survive, the slope ratio must be small (a few % at most, given D2454's n_s margin of ~0.0004 at aκ = pi): that needs M_s <~ 1e16 GeV AND an SU(2) cycle
+close to the plateau's direction, like (4,-2,6,-3) (2.3%); (7,1,0,0) and (9,15,-6,-10) are already excluded at 1e16. (3) It also adds ~0.7-2.4% of V_inf at the end of
+inflation at 1e16. [Angle formula, tau_3 <-> varrho map and alpha_2 are readings / memory; M_s not fixed in v4.]
+**Status.** New constraint on v4 (vacuum candidate D2483): the visible SU(2) cycle must be nearly aligned with the roll and M_s <~ 1e16 GeV, or the D-term spoils n_s.
+Testable by adding V_D to the two-field run (lock first).
+Sources: arXiv:hep-th/0201205.
