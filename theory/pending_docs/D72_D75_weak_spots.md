@@ -28506,3 +28506,19 @@ DARK MATTER with an AMSB-tied wino, because gravitino- and modulus-made winos ov
 **Exits it points to (each a real model change, to test under a new lock):** (1) decouple the wino from m_3/2 (non-AMSB gaugino masses); (2) make the LSP the record's own 12.8 GeV dark
 particle (winos decay into the dark sector, turning the excess into dark-sector abundance — must then match the asymmetric 12.8 GeV story); (3) kill the gravitino channel (m_T < 2 m_3/2
 with m_3/2 > 2.4e7 GeV). (E4, Hubble tension: not resolvable by Delta N_eff inside the BBN window — standard, from memory; no number computed.)
+
+## D2559 result (29 Nov 2026) — N3 on the engine: NONE — a chi = +12 shape cannot hold its volume with flux + condensates; the large-volume minimum exists only for chi < 0, so the tilt (needs chi > 0) and the hold (needs chi < 0) pull on the same integer in opposite directions [CENTRE, COMPUTED; PREREG_D2559_HOLD_ENGINE + DEVIATIONS D1-D3]
+Validation: the textbook minimum found (tau_s = 4.79, Hessian positive), at Vol = 29.6, below the lock's own "Vol > 100" bar — flagged, not loosened silently (D3). No-scale check exact.
+Target, chi = +12, g_s = 1.1547 (xi = -0.0234): variant A (P^2 condensate, N_s 2-8, W0 1e-4..10): NO stable minimum anywhere; variant B (+ a big-cycle condensate, N_b 10-300): NO stable
+minimum. Prediction written in the lock ("A finds NONE for chi > 0") confirmed, and B adds that a second condensate does not rescue it in this range.
+**Meaning.** D2538's sign tension is now a computed obstruction: the integer chi that sets the CMB tilt (D2556: chi = 12 centres n_s) is the one that removes the standard volume hold. Exits:
+(1) the tilt's sign from another source (D2521's O-plane over-cancellation reading) so the shape can have chi < 0 and an LVS hold; (2) a hold that does not rely on xi (string loops, D-terms,
+the record's "copy" container); (3) a different visible/hidden coupling so the tilt function enters with the opposite sign. Caveat: the Swiss-cheese volume form is the P(1,1,1,6,9) proxy.
+
+## D2563 (29 Nov 2026) — the dark-side engine, centred on the dark photon: the interweaving works (358 points put the mixing in the allowed band, the dark photon decays in time and the dark sector absorbs the excess winos), but the CMB kills every point: the leftover dark-matter annihilation injects 120x the Planck limit [CENTRE, COMPUTED; PREREG_D2563_DARK_ENGINE; tools/rings/dark_engine_d2563.py]
+epsilon = g_Y g_D delta/(16 pi^2) from the stretched-string pair; grid 8 alpha_D x 4 m_A' x 33 delta. Passing D1 (allowed band), D2 (A' lifetime < 1 s) and D3 (symmetric leftover <= 10%):
+358 points. D4 (CMB): p_ann = 3.8e-26 at every alpha_D, against 3.2e-28 — FAIL everywhere, exactly as predicted in the lock (r <sigma v> = H/(s Y_asym) at the injection, independent of
+alpha_D). So the dark side can take the winos only if they arrive BEFORE X freezes out (T > 0.64 GeV): that needs a gravitino >~ 1.9e6 GeV (or the A' to decay mostly into dark radiation, f -> 0).
+**Where the two engines interweave.** The interweave condition itself is easy (delta ~ small splitting of the linking strings, as D2374 found); the constraint that binds both sides is
+TIMING: the visible side's late decays (gravitino at 33 MeV) are too late for the dark side. A heavier gravitino (>~ 2e6 GeV) fixes the dark side and D2562's gravitino channel at once, but
+moves an AMSB wino to ~5 TeV (out of the 0.687 TeV forward test).

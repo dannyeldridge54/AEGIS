@@ -608,8 +608,8 @@ the 0.687 TeV wino (D2547 TENSION); (3) tilt needs chi > 0 vs published chiral L
 |---|---|---|
 | N1 | Hodge counter for non-isolated points (singular curves) | get (h11, h21) for the two chi = 12 carry-forward shapes |
 | N2 | Is the P^2 rigid and away from the visible stacks (toric divisor data) | the hold's cure |
-| N3 | Engine: hold the volume ~1e4 + stabilise the P^2 blow-up with the hidden condensate (cross-term form, D2543) | obstruction 1 |
-| N4 | Modulus mass from that hold -> T_R -> Delta N_eff and wino yield (D2541-D2547 machinery) | obstruction 2: does the geometry pick a mass that resolves it? |
+| N3 | Engine: hold the volume ~1e4 + stabilise the P^2 blow-up with the hidden condensate (cross-term form, D2543) | DONE (D2559): NONE for chi = +12 — the tilt's chi > 0 removes the hold; exits listed |
+| N4 | Modulus mass -> T_R -> Delta N_eff and wino yield | REVERSED (D2562): radiation fits for almost any modulus mass; dark matter with an AMSB wino does not. Dark-side engine (D2563): interweave works, CMB kills late injection; needs m_3/2 >~ 2e6 GeV |
 | N5 | Mirror pairing with the dual group; test H-D2555 (meeting patterns vs 2 and 3) | hypothesis + obstruction 3 (chi sign) |
 | N6 | A second shape family (CICY or toric) — needs a download (ask first) or another in-engine grower | check that chi = 12 + P^2 is not a quirk of one family |
 | N7 | F-theory lift with constant coupling at rho (V6/V7) | control at rho |
