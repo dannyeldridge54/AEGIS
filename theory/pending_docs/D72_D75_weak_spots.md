@@ -26948,3 +26948,11 @@ ordinary matter (D2377). The one ultralight field that does touch ordinary physi
 (spin-independent) force on matter needs an extra CP-violating scalar coupling the model does not contain [reading; the axion's spin-dependent dipole
 couplings are not computed]. **M14: LIMIT-OK by structure**, conditional on (i) the thread's carrier staying dark-only (as M10) and (ii) no CP-even
 coupling of the photon-axion to matter. Was UNTESTED.
+
+## D2441 (29 Nov 2026, hints loop tick 16) — L13 strong-lensing time delays: scored, consistent at ~1.2 sigma [CENTRE, FIT (arithmetic in code) + LITERATURE; 1 search + 1 fetch]
+**Data.** TDCOSMO 2025 (arXiv:2506.03023, abstract): H0 = 71.6 +3.9/-3.3 km/s/Mpc (TDCOSMO-2025 + Pantheon+ Omega_m, flat LambdaCDM; 4.6% with SLACS and SL2S;
+"very similar" with DES-SN5YR or DESI-DR2 BAO; robust across their cosmological models).
+**Ours.** The model does not change H0 (row L9: NONE, the tension is not solved); its late universe is LambdaCDM-like plus the thread, so its H0 is the
+CMB-calibrated one, ~67.4-68.0 [record]. Pull against TDCOSMO: -1.27 to -1.09 sigma (lower error) [code]. At this precision lensing time delays do not separate
+our model from LambdaCDM and do not decide the H0 tension. **L13: UNTESTED -> scored, consistent (~1.2 sigma); inherits L9.**
+Source: arXiv:2506.03023.
