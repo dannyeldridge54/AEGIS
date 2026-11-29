@@ -27062,3 +27062,12 @@ Axions in the model and what N4 asks of each:
   in the main branch; the record's branch B (a diluted QCD axion with f_a ~ 1e17 GeV, line ~17389) would bring both isocurvature and quality checks if adopted.
 **N4: UNTESTED -> LIMIT-OK by structure for the main branch** (no dark-matter axion; Re tau leak tiny), with two inherited conditions: F10's theta-bar = 0, and the
 photon-axion's D4 flag. Branch B would reopen it.
+
+## D2451 (29 Nov 2026, hints loop tick 29) — N2 SN1987A: out of reach of our dark photon [CENTRE, LITERATURE + RECORD; 1 search + 1 fetch; record first (line ~16549, ~24256)]
+**Source.** arXiv:1611.03864 (revisiting SN1987A constraints on dark photons): the constraint covers dark photons "with masses below ~100 MeV". The record
+(line ~16549) already listed SN1987A at 1e-10 - 1e-6 mixing below ~100 MeV, and line ~24256 left N2 open only as an "edge at ~0.1-0.3 GeV".
+**Ours.** Our dark photon is 0.3 - 12.8 GeV (K5; allowed mixing 3e-11 - 8.8e-8 at 0.3 GeV, D2375, scored against 34 published searches). Its LOWEST mass is about
+three times above the ~100 MeV reach of the published SN1987A bound, so the supernova cannot produce it efficiently enough to constrain it [reading: the
+reach quoted is the paper's own]. **N2: UNTESTED -> LIMIT-OK (out of reach)**. The only rows still untested in the table are C3, C4, D5 — all three need v4's
+explicit brane configuration (the long-owed task, D2447).
+Source: arXiv:1611.03864.
