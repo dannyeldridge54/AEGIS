@@ -28409,3 +28409,8 @@ equivalence, not a retune), which adds 3 more: P(8,20,17,9,6)[60] (chi 12), P(8,
 Caveats: counts are per stratum, not per point (the number of points on each stratum is not counted); whether the exceptional surfaces are rigid del Pezzos that a condensing stack can
 wrap (and whether the P^2 is "diagonal" in the 1110.3333 sense) needs the toric data (checklist item 4); h11 is not yet known.
 Checklist now: 1 DONE (D2550), 2-3 DONE (this note), 4 next (h11, h21, divisor list for the two chi = 6 shapes first), 5-7 queued.
+
+## D2553 (29 Nov 2026, checklist item 4) — Hodge numbers of P(8,5,11,12,9)[45]: VOID by the lock (the point-count formula assumes a generic restriction; on the (x4, x5) stratum W restricts to x5 (x4^3 + x5^4), non-generic, n = 1.25) [CENTRE, COMPUTED; PREREG_D2553_HODGE]
+Validations PASSED first: P(1,1,1,6,9)[18] -> (2, 272, chi -540); P(1,1,1,1,4)[8] -> (1, 149, -296). The target failed the lock's integer check, so no Hodge numbers are claimed. The
+fix (count the points of each stratum from the actual restricted polynomial, here the vertex x5 = 0 plus one root of x4^3 + x5^4) changes the method, so it needs a new lock — not done
+here. Item 4 stays OPEN.

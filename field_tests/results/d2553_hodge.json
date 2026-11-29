@@ -1,0 +1,43 @@
+{
+ "validation": [
+  [
+   2,
+   272,
+   -540
+  ],
+  [
+   1,
+   149,
+   -296
+  ]
+ ],
+ "target": {
+  "weights": [
+   8,
+   5,
+   11,
+   12,
+   9
+  ],
+  "d": 45,
+  "struct": [
+   [
+    "chain",
+    2
+   ],
+   [
+    "chain",
+    3
+   ]
+  ],
+  "exps": [
+   5,
+   9,
+   3,
+   3,
+   5
+  ],
+  "result": null,
+  "detail": "non-integer n at {'I': [3, 4], 'g': 3, 'a': [2, 2, 2], 'compact_divisors': 1, 'P2': False}"
+ }
+}
