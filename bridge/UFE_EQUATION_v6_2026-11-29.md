@@ -123,9 +123,10 @@ The four candidate branches were compared on one board (D2510, corrected by D250
 - proton 1.6e35 yr
 - ~~ΔN_eff = 0.08–0.09~~ withdrawn (D2533a). No ΔN_eff forward number (TENSION, D2547).
 
-## 6. Closure of the volume-modulus sector (D2585-D2598, 29 Nov 2026)
-- Inflation fixes the modulus start phi0 ~ M_P (m_vol << H_inf = 4.96e12 GeV) — D2594.
-- Baryons come from the modulus decay into heavy neutrinos (non-thermal leptogenesis) — D2595/D2596.
-- Closed, natural region (D2598): m3/2 = 6.3e14 - 1.43e15 GeV (W0 ~ 20), Majorana M1 = kappa m3/2/sqrt(Vol) with kappa 0.07-0.16 (M1 ~ 1e12 GeV), T_R ~ 5e8 GeV, inside 4D control (m3/2/M_KK ~ 0.7).
-- Forward tests changed: the 0.687 TeV wino is WITHDRAWN (gauginos ~1e13 GeV, no TeV superpartners); Delta N_eff = 0.09-0.29, set by the Higgs coefficient Z (Z = 2 -> 0.156).
-- Open theory items: Z; tan beta ~ 1 with a non-degenerate spectrum for m_h = 125 GeV (arXiv 1706.00013); kappa ~ 0.1.
+## 6. Volume-modulus sector after the closure sets and four referee rounds (D2585-D2601a, 29 Nov 2026; referee NULL — BALANCED)
+- Not closed; stated as ONE requirement (D2601): the canonical volume modulus's energy fraction at the start of the radiation era must be below 1.8e-5 (m3/2 ~ 5e12 GeV) to 8.6e-2 (m3/2 ~ 1.4e15) for Z = 1
+  (band +-0.2 dex from T_rh) — equivalently the LVS and racetrack minima differ by <~ 0.01-0.7 M_P. Needs one post-inflation potential containing both the racetrack (term 12) and the LVS pieces (referee R3-2).
+- A gradual hand-over (k ~ 10, D2418) and the quantum floor sit far below the bound; a fast hand-over (k = 3) is excluded.
+- In the allowed branch: Delta N_eff stays at the negative-space value 0.134 (not a new modulus prediction); m3/2 4.7e12 - 1.43e15 GeV (flux W0 >= 0.1 to the KK scale); gauginos >= 5e10 GeV.
+- Withdrawn: the 0.687 TeV wino (forward test); the D2595/D2598/D2599 "closed" verdicts (superseded).
+- Carried conditions: term 12 (copy + racetrack, CONDITIONAL); baryogenesis J1 (not derived); g_s = 1.155 > 1 (C13, needs the F-theory description); sqrt(F)/M_s up to ~10.

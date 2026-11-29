@@ -28888,3 +28888,9 @@ Copy quantum floor (R3-3 x R3-1 factor): 2e-10 - 4e-9; D2418 k = 10 leftover res
 Reading: the closure needs a gradual hand-over (k ~ 10) AND R3-2: one post-inflation potential containing the racetrack and the LVS pieces that gives the canonical volume modulus an energy fraction below
  the table (1.8e-5 at the low-m3/2 end, 8.6e-2 at the top, for Z = 1). This is now the single structural requirement of the modulus sector. In that branch Delta N_eff stays at the negative-space
  value 0.134 (not a new modulus prediction, R3-6) up to the modulus's small addition; baryogenesis rests on J1 (not derived, needs T_rh,inf >= M1 for the thermal route; R3-4).
+
+## D2601a (referee round 4: NULL — BALANCED; minors folded in as text, no rerun)
+R4-1: for T_R > T_rh (top rows) the axion share is r (T_rh/T_R)^{4/3}; the code's r T_rh/T_R over-counts by (T_R/T_rh)^{1/3} ~ 1.2-1.3 -> those r_max are slightly too strict (safe side).
+ r_eff is defined as the matter-extrapolated fraction at T_rh. R4-2: the share switch at ratio = 1 is conservative; no r_max sits near it. R4-3: T_rh band 3.7e8-8.9e8 -> r_max band ~ +-0.2 dex.
+ Concrete form of the structural requirement (R3-2): r ~ dphi^2/(6 M_P^2), so the LVS and racetrack minima must differ by <~ 0.01 M_P (m3/2 ~ 5e12) to ~0.7 M_P (m3/2 ~ 1.4e15) for Z = 1. Quantum floor with the copy's mass ~2e-13 (FLOOR-OK either way).
+Supersessions: the CLOSED / CLOSED-NATURAL verdicts of D2595 and D2598, and D2599's CLOSED-CONDITIONAL, are SUPERSEDED by the D2601 requirement statement. The referee chain on D2585-D2601 is balanced (rounds 1-4).

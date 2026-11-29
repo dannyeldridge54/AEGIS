@@ -629,8 +629,10 @@ the wino -> dark decay channel, psi's place in the geometry, a referee pass on D
 ## CLOSURE SETS (29 Nov 2026, D2587-D2598)
 - [x] Full web coupled (D2587) - one combination closed; [x] centre engines X, A, F (D2588); [x] 13-layer cascade PATTERN (D2589)
 - [x] phi0 derived from inflation ~ M_P (D2594); [x] 17-layer ladder CLOSED, robust (D2595); [x] wino withdrawn, gravitino ok, N-branching (D2596)
-- [x] EFT/KK control CONTROLLED (D2597); [x] soft-scale Majorana CLOSED-NATURAL (D2598)
-- [ ] Z (Higgs-modulus coefficient at the intersection) -> fixes Delta N_eff 0.09-0.29
+- [x] EFT/KK control (D2597); [x] soft-scale Majorana (D2598) — both SUPERSEDED after referee rounds 1-4 by the D2601 requirement
+- [x] referee pass on D2585-D2601: rounds 1-3 NOT BALANCED (D2598a, D2599a, D2600a), round 4 NULL — BALANCED (D2601a)
+- [ ] ONE post-inflation potential with racetrack + LVS pieces giving the volume modulus an energy fraction below the D2601 table (dphi <~ 0.01-0.7 M_P)
+- [ ] Z (Higgs-modulus coefficient) — only matters if the modulus fraction is near the D2601 bound
 - [ ] tan beta ~ 1 + non-degenerate spectrum for m_h = 125 GeV at M_S ~ 1e13 GeV
-- [ ] kappa ~ 0.1 from the N sector
-- [ ] referee pass on D2549-D2598
+- [ ] baryogenesis J1 (inflaton era) derived
+- [ ] referee pass on D2549-D2584
