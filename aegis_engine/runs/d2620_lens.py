@@ -23,7 +23,7 @@ def show(k):
     for c, s in t['scaling'].items():
         if s: print('  scaling', c, round(s['exponent'], 3), s['compass']['verdict'], round(s['compass']['spread'], 3), 'breaks', [round(b, 3) for b in s['breakpoints'][:5]])
     for c, s in t['log_periodic'].items():
-        if s: print('  logper', c, s['verdict'], 'lambda', round(s['lambda_ratio'], 3), 'p', s['p_value'])
+        if s: print('  logper', c, s['verdict'], 'lambda', round(s.get('lambda_ratio', float('nan')), 3), 'p', s.get('p_value', s.get('n')))
     print('  hurst', {c: (round(v, 3) if v else v) for c, v in t['hurst'].items()})
     for c, s in t['integers'].items(): print('  ints', c, s and {kk: (round(vv, 4) if isinstance(vv, float) else vv) for kk, vv in s.items()})
 for k in out: show(k)

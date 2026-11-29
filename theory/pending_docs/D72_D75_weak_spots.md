@@ -29207,3 +29207,11 @@ Lock PREREG_D2626_UNIVERSAL_F.md.
  Old D2625 points through the same formula: max 3.1%. The D2625 Pade errs up to -10.4%.
 Result: from the release-point offset to Delta N_eff the whole sector is closed form, with no fitted constant:
  r(delta) -> s = r sqrt(Gamma_inf/Gamma_phi) -> R^4 = s^4(1+R) -> Delta N = 2.858 y/(1+y).
+
+## D2627 (CENTRE, audit) — checks relayed from Danny's other (read-only) chat; the wheel_engine_v6 tarball has not arrived yet
+1. Lens scripts: the D2620/D2620a print line crashed on 'too-short' results (no lambda_ratio key) — CONFIRMED. A print-only bug: the JSON is written before the print, so the results are unchanged. Fixed with .get (D2620b, no rerun).
+2. Registry: aegis_engine.registry.REGISTRY is empty on bare import (goalposts register only when the field modules load); the inflation node is status 'stub' — CONFIRMED. Owed: register every goalpost centrally and promote inflation (layered_d2516) to a built engine.
+3. W0: with our normalisation m3/2 = sqrt(g_s/8pi) W0 M_P/Vol (g_s 1.1547, Vol 1.920e4), W0 = 0.100 / 3.68 / 36.5 at m3/2 2.72e12 / 1e14 / 9.93e14.
+ So W0 is order one across the U9 window (the other chat's ~8 is the same order; its normalisation is unstated).
+ The checklist row C11 "W0 origin (5.6e-9)" comes from the 25 Nov low-scale copilot report (x = 21.10) and is STALE for v6. Marked for replacement; |W0| ~ O(1) needs no instanton suppression, so C11's k = 4 instanton story no longer applies.
+4. Still to check once the tarball lands: the U10 chain reproducing D2621 to 1e-16; the four_engine `running` jitter (~0.4%); chi 12 vs 20-22 n_s at the uplifted volume (stated as consistent with D2615).

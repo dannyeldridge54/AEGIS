@@ -59,7 +59,7 @@
 | C8 | Vector-like exotics removed; fractional-charge relics absent | none light | MISS (B3 scan: 0 hits) |
 | C9 | All moduli stabilised (S, every T, every U, blow-ups, open-string moduli) | all massive | partly |
 | C10 | Volume held during inflation (H/m₃/₂ = 2.2e7) | m_stab ≥ H | CONDITIONAL (D2443, D2448, D2454): copy during the roll + racetrack switched on by the rolling shape; passes both locked rules for aκ = π…4 (π PASS+SAFE, π/2 fails n_s); a fractional hidden SO/Sp(6) on Z6′ gives aκ = π|X1|/4, so needs |X1| ≥ 3; U normalisation open (D2456–D2460a); TENSION on Z6′ (D2467): with the visible SU(3) also on the rolling shape, the hidden/visible coupling ratio must be ~1/25 |
-| C11 | W₀ origin (5.6e-9) | derived | COND (k = 4 instanton, prefactor not computed) |
+| C11 | W₀ origin | derived | STALE row (5.6e-9 was the low-scale era); v6 needs |W₀| ≈ 0.1–37 across the window, order one — D2627 |
 | C12 | Uplift to non-negative vacuum energy | controlled | REQUIREMENT with a number (D2390): 3 m₃/₂² = (1.05e12 GeV)⁴, 2e-15 of the inflation energy; source unspecified; must leave the visible cycle's F-term untouched or the gaugino masses move |
 | C13 | Control: g_s = 1.155 > 1 at rho; α′ expansion; backreaction | controlled description | MISS (K6); branch note (D2490): g_s = 1.155 is the S-rolling branch; on the U-inflaton branch g_s is set by the flux-fixed S (not computed); F-theory route (D2497): O(1) coupling generic and geometric (arXiv:1603.01639), host candidate D2327 — CONDITIONAL route on the S branch |
 | C14 | S-fold / F-theory description at rho | exists for our fold | NONE; candidate host: non-Higgsable SU(3)(τ=ρ)×SU(2)(τ=i) F-theory geometry (arXiv:1409.8295, D2327, D2497) — no inflation sector |
