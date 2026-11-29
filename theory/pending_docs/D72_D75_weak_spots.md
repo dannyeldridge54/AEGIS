@@ -28697,3 +28697,10 @@ The PC range job (cm_mersenne_range, attempt 0) was started with the old code; i
 reruns attempt 0 with the fixed code (it has not been filed yet).
 
 ## D2584 (29 Nov 2026) — gmpy2 install queued on the PC as a CubeMind research job (Danny 10:47 gave permission): pip install --user gmpy2 if not importable, then proves 2^44497 - 1 prime as the check; queued FIRST (oldest folder). The range job (attempt 0, no gmpy2) is at 56 of 3,418 exponents after 14 min (~30 s per Lucas-Lehmer test); CubeMind's runner does one job at a time, so a CubeMind restart is needed: then the install runs first, the range job reruns with the fixes and gmpy2, and the Primes tab appears.
+
+## D2585 (29 Nov 2026) — open item 1: a heavier gravitino does NOT rescue the volume modulus on its own — NONE: above m_3/2 ~ 1e8 GeV the light elements, the wino and the gravitino are all safe, but the modulus's own axion channel always makes too much extra radiation (Delta N_eff >= 0.31, the window ends at 0.29) [CENTRE, COMPUTED; PREREG_D2585_GRAVITINO_SCAN; tools/rings/gravitino_scan_d2585.py]
+m_3/2 1e6 -> 1e13 GeV (m_vol = 0.348 m_3/2/sqrt(Vol)): BBN safe from m_3/2 ~ 6e7 (T_R > 5 MeV); gravitino before wino freeze-out from ~3e7; wino safe (thermal 0.0078) from ~1e9. The binding check is
+the modulus -> axion branch: Delta N_eff = 0.85 (T_R < 0.15 GeV) falling only to 0.31 (all superpartners below T_R, g* = 228.75) — never inside 0.04-0.29, with or without the negative-space 0.134.
+Exits (each a model change for the next lock): (a) less dilution of T's visible coupling (x -> 1 gives visible/axion 14 -> Delta N_eff 0.22 at g* = 228.75); (b) the volume axion made heavy or eaten
+(e.g. by an anomalous U(1) on the hidden stack), closing the channel; (c) the modulus not dominating (needs m_vol >~ H_inf — far heavier). Note: with (a)-(c) the modulus would stop being a Delta N_eff
+source and the negative-space layer (0.134) would carry the extra radiation alone, as in S3.
