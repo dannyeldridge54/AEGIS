@@ -27436,3 +27436,25 @@ one "gathering" event, involving the states at b's intersections (b-c, b-d, b-b'
 Caveat: the visible quarks are a-b strings; the gathering at this wall is of b's partners. Whether more walls (more gatherings) appear depends on the model.
 Testable form: count walls along the roll path per model and list which intersection states condense at each; a model whose walls line up with the epochs
 (end of inflation, reheating, EW) would turn "evolution of geometry" into a spectrum timeline. HYPOTHESIS.
+
+## D2474 (29 Nov 2026) — Danny's packing test: PACKING RULE HOLDS — every minimum of our field is where each lattice it contains is the densest (hexagonal) packing; the SUSY saddle is the loosest [CENTRE, COMPUTED; PREREG_D2474 locked first; one run]
+Danny (05:34): "Like denser elements have tightly packed molecules think of it like this test."
+**Result (field_tests/results/d2474_packing.json; d = pi (lambda1/2)^2 / Im tau; hexagonal max pi/(2 sqrt3) = 0.90690):**
+| point | density | E(tau, 3/2) |
+| rho (SL(2,Z) vacuum) | 0.90690 | 8.892745 |
+| i | 0.78540 | 9.033622 |
+| tau0 = 1/2 + i/(2 sqrt3) (level-3 minimum, D2466) | 0.90690 | 8.892745 |
+| 3 tau0 | 0.90690 | 8.892745 |
+| Fricke i/sqrt3 (level-3 saddle; visible SUSY, D2463) | 0.45345 | 10.480201 |
+| i sqrt3 | 0.45345 | 10.480201 |
+T1, T2, T3 all pass: **PACKING RULE HOLDS** by the locked rule. As disclosed, tau0 is SL(2,Z)-equivalent to rho (tau -> -1/tau, then +2), and so is 3 tau0: at the level-3
+minimum BOTH lattices (Lambda and 3 Lambda) are hexagonal at once; at the Fricke saddle both are rectangular with ratio sqrt3, half as dense (0.453).
+**Literature (theorem, cited by search; statements from memory, not fetched):** the lattice energy E(tau, s) is minimised by the hexagonal lattice for every s > 1
+(Rankin 1953, Cassels 1959, Ennola 1964, Diananda; Montgomery 1988 for theta functions) — reviewed in Blanc-Lewin, "The Crystallization Conjecture: A Review"
+(arXiv:1504.01153); hexagonal universal optimality uniqueness, arXiv:2611.06278. So Danny's picture is exactly what our potential's building block measures: E is a
+packing energy, and our vacua are the tightest packings — on both rings.
+**What it changes (stated plainly).** On the level-3 ring the packing rule picks tau0 (both lattices densest) as the vacuum, NOT the visible-SUSY Fricke point (both
+lattices loosest). So D2470's "vacuum must be the SUSY point i/sqrt3" and the packing rule disagree for the untilted T3 (b = 0). The tilted T3 (b = 1/2, ABb lattices,
+where Re tau_3 = 1/2 like tau0) was not tested and is the natural place where the two could meet: is there a Z6' SM on ABb whose SU(2) SUSY point is tau0?
+That is the next test (builder + 0708.2285 eq. 2.9 with b = 1/2).
+Sources: arXiv:1504.01153, arXiv:2611.06278.
