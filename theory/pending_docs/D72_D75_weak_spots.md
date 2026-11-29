@@ -27711,3 +27711,14 @@ coefficient, i.e. through -ln(U_2 |eta|^4) — the s = 1 member, which our recor
 (D2305 cost 1 restated, now with the reason); the D-term verdict (D2494: safe in the ratio form, marginal in the gradient form) inherits that postulate.
 **Next.** Fetch 2310.07213 sec. 3.3 (M-theory on T^2: the species scale's dependence on the torus shape explicitly) to confirm the leading-order statement.
 Sources: arXiv:2310.07213.
+
+## D2496 (29 Nov 2026, pp) — 2310.07213 sec. 3.3: for M-theory on T^2 the torus SHAPE enters the species scale through E_{3/2}(tau), with the desert point at tau = rho — but that torus's shape is the IIB axio-dilaton, not a geometric IIA torus [CENTRE, LITERATURE; 2 fetches]
+Source: arXiv:2310.07213 eq. 3.33 (9d, M-theory on T^2): Lambda_s = (4 pi^2 V)^(-1/7) [ (3/(2 pi^2)) E_{3/2}(tau, taubar) / V^(3/2) + 1 ]^(-1/6); tau (the T^2 complex structure)
+enters ONLY through E_{3/2}; the desert point is tau = rho (sec. 3.3), V = 1.009 (eq. 3.41), Lambda_s = 0.513 (3.42); slope bound |grad Lambda_s|^2/Lambda_s^2 <= 1/7 (3.40); tau = i is a
+saddle (IIB discussion near eq. 3.25). Eq. 3.19: IIB R^4 coefficient E_{3/2}(tau) of the axio-dilaton.
+**What this does to D2495.** D2495 stands for a GEOMETRIC torus of IIA/IIB (its shape U enters R^4 as -ln(U_2 |eta|^4), D2305), and so for our Z6' T3 (D2460a). But it shows where
+v5's choice is natural: a torus shape with E_{3/2} and its maximum at rho is exactly the M-theory T^2 (= the F-theory fibre, whose shape IS the IIB axio-dilaton). So the two
+branches read: (a) the rolling "shape" is the M/F-theory torus = IIB tau: E_{3/2} natural, desert (species-scale maximum) at rho — matches v5 and our knot — but it is the dilaton
+(C13's g_s = 1.155 problem, FORK-S (a)); (b) a geometric torus shape (tonight's Z6' T3): log-eta at leading order, E_2 only at next order, plateau form postulated (D2495).
+Note: the species-scale desert at rho for E_{3/2} is the same point as our vacuum and Danny's densest packing (D2474) — a third independent "rho is special" statement in print.
+Sources: arXiv:2310.07213.
