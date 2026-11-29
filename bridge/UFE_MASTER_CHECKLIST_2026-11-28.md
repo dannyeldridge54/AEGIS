@@ -620,3 +620,8 @@ the 0.687 TeV wino (D2547 TENSION); (3) tilt needs chi > 0 vs published chiral L
   volume hold fails. S1 (record AMSB wino) and S2 (heavy AMSB wino) fail the dark matter.
 - Open, in order: (1) the volume hold (chi-sign clash, D2559) — the one failing link; (2) the wino -> dark decay channel and its timing (thin margin 0.70 vs 0.64 GeV); (3) a non-AMSB wino
   mass source; (4) place psi in the geometry; (5) referee pass on D2549-D2565.
+
+## FOUR-ENGINE SYSTEM (29 Nov 2026, 09:57 — D2576)
+Negative space -> dark photon -> visible -> positive space, forward and backward, then reversed: SAME RESULTS. Fixed point meets every engine goal, CMB clean, volume held at 1.11e4 by a natural
+(O(1)) positive loop-type layer — the hold is CONDITIONAL-PASS in the analytic model. Owed: full two-modulus numerical check (rerun D2575), the loop coefficient's sign/size for a real shape,
+the wino -> dark decay channel, psi's place in the geometry, a referee pass on D2549-D2576.

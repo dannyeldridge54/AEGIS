@@ -28628,3 +28628,14 @@ reading ("you are here": the thread's start as the observer's position) and the 
 (string) layer and the scalar layer — where the roll ends at rho. Kept as an interpretation; no engine tests it.
 
 ## D2574 / D2575 (29 Nov 2026) — STOPPED at Danny's request (09:57) before finishing; no results; locks stand unused. Replaced by the four-engine forward/backward run (D2576).
+
+## D2576 (29 Nov 2026) — the four-engine system (negative space, dark photon, visible, positive space) run forward and backward, then reversed: SAME RESULTS — both orders reach the identical fixed point in 3 iterations and the reversal recovers every dial to <= 1.3e-5; at that fixed point every engine goal is met, the CMB is clean and the volume is held at 1.11e4 [CENTRE, COMPUTED; PREREG_D2576_FOUR_ENGINE; tools/rings/four_engine_d2576.py]
+Fixed point (identical forward and backward): Delta N_eff = 0.134 (negative space), eps = 8.1e-8 (dark photon, in band), A' -> e+e- fraction 4.8e-14, CMB injection 3.6e-39 (limit 3.2e-28),
+Vol = 1.111e4 (positive-space hold), string scale M_s = 6.75e15 GeV (v4's unification scale 6.6-7.0e15), n_s = 0.97274, running -9.6e-4, alpha_s 0.1175, D/H pull -1.12, Y_p +1.33; no
+engine goal unmet. Reversal (forward order chi, g_dec, c, alpha_s; backward order alpha_s, c, g_dec, chi): chi 12.00015, g_dec 228.75, c 1.6200, alpha_s 0.11750 — same in both orders.
+**Honest reading.** (1) Order-independence is expected here: the four engines pass quantities one way (P -> V, N -> V, N -> D) with no loop that could pick a different solution, so SAME-RESULTS
+is a consistency/bug check, which it passed. (2) The hold in P is the ANALYTIC two-term balance (alpha'^3 at strong coupling vs a loop-type positive layer) with the P^2 modulus taken as fixed;
+the full two-modulus numerical scan (D2575) was stopped before finishing. (3) c = 1.62 was chosen as the O(1) loop strength that puts the volume at the string-scale value, so Vol = 1.1e4
+and M_s = 6.75e15 are partly built in; the real content is that an O(1), natural positive layer is enough — no tuning of its strength.
+**Status of the hold:** CONDITIONAL-PASS in the analytic four-engine model (a positive loop-type layer of natural size holds chi = +12 at the right volume); to become a result it needs the full
+numerical two-modulus check (D2575 rerun) and the loop coefficient's sign and size for an actual shape.

@@ -319,8 +319,8 @@
    "lock": "field_tests/rules/PREREG_D2574_FULL_E_HOLD.md",
    "script": "tools/rings/full_e_hold_d2574.py",
    "results": [],
-   "verdict": "pending",
-   "hash": "f89e628f3172"
+   "verdict": "STOPPED (Danny)",
+   "hash": "d628eb2573d7"
   },
   {
    "id": "D2575",
@@ -329,8 +329,20 @@
    "lock": "field_tests/rules/PREREG_D2575_POSITIVE_SPACE_ENGINE.md",
    "script": "tools/rings/positive_space_d2575.py",
    "results": [],
-   "verdict": "pending",
-   "hash": "856537f5b46c"
+   "verdict": "STOPPED (Danny)",
+   "hash": "b063396a01c3"
+  },
+  {
+   "id": "D2576",
+   "category": "four-engine system",
+   "title": "forward/backward/reverse",
+   "lock": "field_tests/rules/PREREG_D2576_FOUR_ENGINE.md",
+   "script": "tools/rings/four_engine_d2576.py",
+   "results": [
+    "field_tests/results/d2576_four_engine.json"
+   ],
+   "verdict": "SAME-RESULTS; hold CONDITIONAL-PASS (analytic)",
+   "hash": "3f0c00e5ebc2"
   }
  ],
  "by_category": {
@@ -405,6 +417,9 @@
   ],
   "hold / positive space": [
    "D2575"
+  ],
+  "four-engine system": [
+   "D2576"
   ]
  },
  "hypotheses": [

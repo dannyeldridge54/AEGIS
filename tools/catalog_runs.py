@@ -28,8 +28,9 @@ RUNS = [
  ('D2568', 'pulse', 'three engines (uncapped)', 'PREREG_D2568_PULSE_UNCAPPED', 'pulse_uncapped_d2568', 'STABLE at 14'),
  ('D2569', 'round trip', 'backwards/forwards x2', 'PREREG_D2569_ROUND_TRIP', 'round_trip_d2569', 'CLOSES'),
  ('D2571', 'full read', 'timeline', 'PREREG_D2571_FULL_READ', 'full_read_d2571', 'CONSISTENT'),
- ('D2574', 'hold', 'strong-coupling xi', 'PREREG_D2574_FULL_E_HOLD', 'full_e_hold_d2574', 'pending'),
- ('D2575', 'hold / positive space', 'positive layer', 'PREREG_D2575_POSITIVE_SPACE_ENGINE', 'positive_space_d2575', 'pending'),
+ ('D2574', 'hold', 'strong-coupling xi', 'PREREG_D2574_FULL_E_HOLD', 'full_e_hold_d2574', 'STOPPED (Danny)'),
+ ('D2575', 'hold / positive space', 'positive layer', 'PREREG_D2575_POSITIVE_SPACE_ENGINE', 'positive_space_d2575', 'STOPPED (Danny)'),
+ ('D2576', 'four-engine system', 'forward/backward/reverse', 'PREREG_D2576_FOUR_ENGINE', 'four_engine_d2576', 'SAME-RESULTS; hold CONDITIONAL-PASS (analytic)'),
 ]
 HYP = ['H-D2555', 'H-D2558', 'H-D2560', 'H-D2561', 'H-D2566', 'H-D2570', 'H-D2572', 'H-D2573']
 def find(name, folder):
