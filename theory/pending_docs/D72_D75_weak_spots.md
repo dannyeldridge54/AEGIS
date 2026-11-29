@@ -27202,3 +27202,20 @@ stacks (D2453) AND a modular 10D tau (our E(S, 3/2)) — the two need a common f
 **Status.** Term 12 CONDITIONAL; open item renamed: "the frame in which our modular y is the S of the hidden stack's f". Next step: a source treating Z6'
 (or T6/Z6-II) in the IIB frame with D7/D3 and the 10D axio-dilaton, or an S-duality-covariant f.
 Sources: hep-th/0610327.
+
+## D2459 (29 Nov 2026, pp) — the modular frame exists: IIB D3/D7, where S IS the 10D tau; a hidden D3 stack would give a kappa = 4 pi / h^vee with no wrapping freedom [CENTRE, LITERATURE + reasoning; 1 search + 1 fetch]
+**Source.** hep-th/0406092 (Lüst-Reffert-Stieberger, flux-induced soft terms in IIB orientifolds with D3/D7): eq. 2.22, S = tau = C0 + i e^(-phi_10) (the 10D
+axio-dilaton, the field our SL(2,Z) acts on); eq. 3.34, f_D7j = |m^k m^l| (T^j - alpha'^-2 f^k f^l S) (the S-term comes only from worldvolume flux f^k f^l);
+eq. 3.35, f_D3 = S; normalisation g^-2 = Im f in their convention (no 4 pi written). Explicit model Z2xZ2 only; Z6 / Z6' not treated.
+**What it settles (D2458's open item).** There IS a frame where the S in the hidden coupling is exactly our modular y: IIB with D3 / D7 branes. In that frame
+D2428's reading stands (S-term from flux on a D7), and a D3 stack has f = S exactly.
+**Consequence (reasoning; the 4 pi convention from memory: g_YM^2 = 4 pi g_s for D3-branes, so 4 pi / g^2 = Im tau = y).** A hidden D3-brane stack's condensate
+switches on as exp(-(4 pi / h^vee) y): a kappa = 4 pi / h^vee with NO wrapping or flux freedom. For h^vee = 4 (SO(6) / Sp(6)): a kappa = pi, the centre of the
+passing window, D2454's first case. If the SO/Sp halving (k = 2, 1109.3192) applies to D3s at an O3-plane too: pi/2, D2454's second case. Either way D2454's
+two cases are exactly the two readings.
+**Tension kept.** v4's visible sector is the IIA D6 Z6' class (D2453), whose IIB dual is D9/D5, not D3/D7 — so a D3/D7 hidden sector needs v4's visible
+stacks in the same IIB D3/D7 frame (a different orientifold projection), or a mixed frame; not shown. Fractional D3s on an orbifold carry their own factor
+(c_a), not checked.
+**Status.** Term 12 CONDITIONAL; the condition is now a choice of frame, with a clean prediction in the D3 frame: a kappa = pi (or pi/2), fixed by group theory
+alone. D2454 (running) decides which of the two passes.
+Sources: hep-th/0406092.
