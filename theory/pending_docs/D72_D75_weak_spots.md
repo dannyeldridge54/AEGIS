@@ -27923,3 +27923,13 @@ near-term reach. The physics rows R3-R8 do the discriminating.
 the ones (d) fills.
 **MISSING (open for every branch):** R7 control at rho. Also missing from the board for all, by construction: the TILT's origin (R2's C is fitted on every branch, never derived — D2452 already said
 "absorbed by the existing tilt"), and a tadpole-checked visible sector in the IIB / F-theory frame for (d). These three are the shared gaps; the first and third are the next work.
+
+## D2511 (29 Nov 2026) — the shared gap "where does the tilt come from" meets Danny's magnetism result: the tilt term C (E - E(rho)) has EXACTLY the form of a small unsubtracted share of the brane-tension sum [CENTRE, REASONING on D2501; HYPOTHESIS]
+v5's tilt (D2452, applied to every branch in D2510's R2): V = F [1 + C (E(tau, 3/2) - E(rho, 3/2))], C fitted (3.37e-7 for (a)/(d) at n_s(55) = 0.9684).
+D2501 (PASS): the regularised total tension of the (m, n) brane family = -E(tau, 3/2)/(4 pi^2) (in tension units). So a term proportional to E(tau, 3/2) - E(rho, 3/2) is the tension energy of the whole family
+measured from its value at the vacuum — the same function, not a new one. Reading: the plateau F is the (log-gradient) "packing" side; the tilt is a small leftover of the "tension" side, entering
+multiplicatively; it vanishes at rho (vacuum untouched) and grows toward the cusp like y^(3/2) — the shape the fit needed.
+What it buys: the tilt's FUNCTION stops being a choice (it is forced to be E(tau, 3/2) by D2501); only its SIZE C (one number, ~3e-7) is left. What it does not: C's value. A natural size would be a ratio of
+the hidden/visible tension scales to the plateau scale, times 1/(4 pi^2) — not computed (needs M_s and the brane tensions in plateau units). Note the sign: the regularised tension is NEGATIVE
+(D2505's kappa < 0), while C > 0 — so the leftover must be a NEGATIVE share of the subtracted bulk (the orientifold side over-cancelling), or the sign flip must come from the multiplicative
+coupling. Flagged as the first thing to check. HYPOTHESIS, no run.
