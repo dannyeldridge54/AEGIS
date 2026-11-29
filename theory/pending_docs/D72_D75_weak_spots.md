@@ -27487,3 +27487,9 @@ sum N(-V - bQ) = 8(1 - b); BBa/b: sum N(P + 2Q) = 24, sum N(U + bP) = 8(1 - b). 
 ..., full list in the fetch). Tilted rule: M3 = (m3 + b n3)/(1 - b), i.e. M3 = 2 m3 + n3 at b = 1/2; table 8 relates P, Q, U, V to wrapping numbers for (n1, m1) = (odd, odd).
 At b = 0 the ABa bulk pair is (P + Q) = 8 and (U - V) = 24 — consistent with the builder's O6_ABa = rho1 + rho2 + 3(rho3 - rho4) up to its doubled storage.
 Status: an ABb builder now needs only the exceptional-cycle tables at b = 1/2 (table 5 analogues) and a positive control. Not built this cycle.
+
+## D2478 (29 Nov 2026, pp) — the tilted (b = 1/2) exceptional-cycle tables: not in the ar5iv text read so far; NULL [CENTRE, LITERATURE; 1 fetch]
+0708.2285 chars 100-200k give Table 2 (fixed points d_ij traversed, by parities of (n1, m1) and (n3, m3)) with no b-dependence stated; no tilted table and no Table 5
+in the chunks read (0-500k of 1.04M). The usual practice (from memory, NOT applied) is to use the tilted torus's effective wrapping (n3, M3 = 2 m3 + n3, D2477) in the
+parity table — not safe to assume for the exceptional signs. The arXiv TeX source (used for D2147, tar SHA-256 631a85bb...) has the tables verbatim; re-downloading it
+needs Danny's OK. The ABb builder is blocked on this one input.
