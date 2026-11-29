@@ -28875,3 +28875,16 @@ R3-2: the field caught in D2418 is racetrack-held (s* = 3.275, period ~0.003 e-f
 R3-3: the copy's quantum floor rho/V_inf ~ H^2/(16 pi^2 M_P^2) = 2.6e-14 ~ the k = 10 leftover. R3-4: baryons in the k = 10 branch rest on J1 (not derived; needs T_rh,inf >= M1 for thermal).
 R3-5: sub-dominant axion share should be Gamma_a/(Gamma_a + Gamma_H). R3-6: Delta N_eff 0.134-0.156 is the D2576 negative-space value with the modulus off, not a new modulus prediction.
 Status: D2600 verdicts withdrawn as derived results; kept as a requirement scan. Next: D2601 states the requirement on the post-inflation modulus energy fraction with the corrected tracking.
+
+## D2601 (CENTRE) — requirement on the volume modulus's energy fraction after inflation (PREREG_D2601_MODULUS_FRACTION_REQ) — REQUIREMENT-STATED, FLOOR-OK
+Corrected tracking (R3-1/R3-5): r_eff = rho_mod/rho_total at the start of the radiation era (T_rh = 5e8 GeV); D = max(1, r_eff T_rh/T_R); axion share Gamma_a/(Gamma_a + Gamma_H) when sub-dominant.
+Maximum allowed r_eff (all D2600 layers + D <= 1e3; confirmed flips; the binding layer is Delta N_eff in every row):
+| Z | m3/2 = 5.0e12 GeV | m3/2 = 1.41e15 GeV |
+| 0.5 | 8.9e-6 | 4.2e-2 |
+| 1 | 1.8e-5 | 8.6e-2 |
+| 2 | 7.1e-5 | 0.34 |
+| 3 | 2.0e-4 | 0.96 |
+Copy quantum floor (R3-3 x R3-1 factor): 2e-10 - 4e-9; D2418 k = 10 leftover rescaled: 4e-10 - 8e-9 -> both far below the requirement (FLOOR-OK); k = 3 leftover rescaled: 3 - 50 -> EXCLUDED.
+Reading: the closure needs a gradual hand-over (k ~ 10) AND R3-2: one post-inflation potential containing the racetrack and the LVS pieces that gives the canonical volume modulus an energy fraction below
+ the table (1.8e-5 at the low-m3/2 end, 8.6e-2 at the top, for Z = 1). This is now the single structural requirement of the modulus sector. In that branch Delta N_eff stays at the negative-space
+ value 0.134 (not a new modulus prediction, R3-6) up to the modulus's small addition; baryogenesis rests on J1 (not derived, needs T_rh,inf >= M1 for the thermal route; R3-4).
