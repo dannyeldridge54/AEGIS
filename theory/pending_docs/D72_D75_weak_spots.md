@@ -27749,3 +27749,16 @@ that remains v4's own postulate on branch (a), as FORK-S already said ("S frozen
 **Status.** C14 unchanged (host for the knots, no inflation sector); branch (a)'s rolling-tau stays a POSTULATE. Next cheap check would be the D7-brane-moduli inflation literature
 (1405.0283: fluxbrane / axion monodromy) for a saxion-type 7-brane inflaton.
 Sources: arXiv:1404.4268.
+
+## D2499 (29 Nov 2026, pp) — D7-brane inflation in print (1405.0283): the inflaton is again axion-like, but fluxbrane inflation's PLATEAU is a flux D-term — the source type our record's B9 no-go requires [CENTRE, LITERATURE; 1 fetch (prepared by the tick-6 note)]
+Source: arXiv:1405.0283 (Arends, Hebecker, Heimpel, Kraus, Lust, Mayrhofer, Schick, Weigand, "D7-brane moduli space in axion monodromy and fluxbrane inflation"): inflaton phi ~ Re(c) of a
+D7 deformation modulus (axion-like; motion along the T^3 fibre, a Wilson line on the mirror D6), Im(c) kept large; K ⊃ -ln(-i(S - Sbar) - k_D7(z, zbar; c - cbar)), shift-symmetric at
+weak coupling / large complex structure; W must not depend on c (flux choice); V = V0 (1 - alpha cos(phi/f)) (eq. 2.2); in FLUXBRANE inflation V0 = g_YM^2 xi^2 / 2, a flux-induced D-term,
+ending by a waterfall (hybrid) (eq. 2.5); r <~ 2.6e-5, cosmic-string bound xi/4 <~ 1.3e-7 (eq. 2.7); brane motion changes bulk moduli via backreaction (sec. 3.2.1).
+**For v4.** (1) No saxion-type 7-brane inflaton here either (cf. D2498): the published 7-brane inflatons are axions; v4's rolling saxion on an Eisenstein plateau stays its own postulate.
+(2) But the checklist's B9 (line 423: no holomorphic modular W(S) can make the plateau; "the plateau must come from a D-term / non-supersymmetric / loop source") now has a published
+IIB example of a D-term-sourced plateau from brane flux — the same kind of term (g^2 xi^2 / 2, FI from flux / brane angle) we met tonight as the visible SU(2) D-term (D2486). A pointer, not a
+fit: their V0 is constant in the inflaton, ours would have to carry the Eisenstein shape.
+(3) A D-term with a U(1) that breaks at the end makes cosmic strings (their xi bound); v4's visible SU(2) D-term vanishes at rho WITHOUT a waterfall (D2483), so no string bound applies to it
+[reading].
+Sources: arXiv:1405.0283.
