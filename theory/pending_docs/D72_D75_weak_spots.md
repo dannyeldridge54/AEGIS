@@ -26976,3 +26976,14 @@ little [not computed].
 **L12 (cluster-count part): UNTESTED -> scored as an estimate, ~1.7 sigma low against eROSITA**; ISW and kSZ parts remain untested. To harden: our own S8
 from the thread's growth function (the D-note at ~22199's code) instead of Planck's LambdaCDM number.
 Source: arXiv:2402.08458.
+
+## D2445 (29 Nov 2026, hints loop tick 20) — D7 positivity of higher-derivative terms: our R^4 coefficient is positive everywhere by construction [CENTRE, LITERATURE (abstract only) + computation; 1 search + 1 fetch]
+**Source.** arXiv:hep-th/0612015 (causality constrains higher-curvature corrections): "causality constrains the sign of quartic Riemann corrections to the
+Einstein-Hilbert action". The abstract does not say which sign; that the allowed sign is POSITIVE and that string theory's ζ(3) R^4 term has it is FROM MEMORY,
+unchecked here.
+**Ours.** The R^4 coefficient of type IIB is E(S, 3/2) — our function. As a lattice sum of positive terms (y^s / |m + n tau|^(2s)) it is positive at every
+point of the coupling's space, not only at the knots; the code check on the boundary arc and up the i line confirms a positive minimum (E at rho = 8.89,
+D2259 normalisation). So IF the causality sign is positive, our coefficient satisfies it everywhere, including along the whole inflationary roll and at both
+knots. Our scalar sector itself has no higher-derivative terms (the potential is a function of the fields, not of their spacetime derivatives), so there is
+nothing else in the model for the dispersive bounds to bite on at this order. **D7: NONE -> LIMIT-OK by construction, conditional on the sign (memory).**
+Source: arXiv:hep-th/0612015 (abstract).

@@ -84,7 +84,7 @@
 | D4 | Weak gravity (axions f ≲ M_P; U(1)s) | FLAG: photon-axion f = 0.022 M_P is 5.4× above M_P/S (computed 21 Nov, line 17630; D2386) |
 | D5 | No global symmetries; completeness of spectrum; cobordism | UNTESTED |
 | D6 | Species bound Λ_sp ≥ √V/M_P | HAVE (×7.7e4) |
-| D7 | EFT positivity / dispersive bounds on higher-derivative terms | NONE (NEW from layered-scalar audit) |
+| D7 | EFT positivity / dispersive bounds on higher-derivative terms | LIMIT-OK by construction (D2445): the R⁴ coefficient is E(S,3/2), a positive lattice sum everywhere; conditional on the causality sign being positive (from memory) |
 | D8 | Emergent-string / tower type consistent with our tower | CONSISTENT: at the source only the fundamental string's tower is light (D2378, D2388) |
 | D9 | Festina lente / charged-particle bounds in dS | today LIMIT-OK (needs ≥ 1.6e-12 GeV); during inflation FLAG — would need ≥ 3e15 GeV or no unbroken U(1) with light charges (conjecture; D2385) |
 | D10 | Black-hole entropy, information, unitarity | X |
