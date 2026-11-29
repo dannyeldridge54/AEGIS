@@ -28050,3 +28050,18 @@ sets the U(2) stack has a NEGATIVE S-coefficient (Re f = |mm|(T - 16 y)), which 
 |I_ab'| >= 16. So with all stacks in ONE direction (D7_3) and one Kahler ratio, v6's visible sector does not work. **V3 result: same-direction stacks EXCLUDED (exotics).**
 **Next (the obvious fix):** put the U(2) on a DIFFERENT direction (D7_1 or D7_2): intersecting D7s of different directions meet on a 2-torus, the chirality comes from the flux on the shared torus only, and the
 mirror problem changes. That is the textbook arrangement for D7 Standard-Model-like stacks [standard, from memory]; needs its own index formula from a source before a lock (D2524).
+
+## D2524 (29 Nov 2026, V3) — v5's visible sector IS a published magnetised-D7 MSSM: f_1 = T_1 + g^2 S with g = 3 (= "9 S"), three generations; its tadpoles can be filled; the open V3 item is now only the hidden stack's crossings [CENTRE, LITERATURE + tadpole arithmetic; 1 search + 1 fetch]
+Source: hep-th/0412150 ("SUSY-breaking soft terms in a MSSM magnetized D7-brane model"), sec. 2, eqs. 2.1-2.6 and table 1: three stacks — D7_1: 4 branes, U(4), (n, m) = (1,0), (g,1), (g,-1) [n = flux, m = wrapping
+in their convention]; D7_2: 1 brane, Sp(2) = SU(2), (0,1), (1,0), (0,-1); D7_3: 1 brane, Sp(2), (0,1), (0,-1), (1,0); g = 3 gives three generations (Q_L, E_L, U_R, D_R, E_R, N_R from D7_1-D7_2 and D7_1-D7_3; H, Hbar from
+D7_2-D7_3); SUSY eq. 2.3 sum psi = 3 pi/2 mod 2 pi, D7_1 needs A_2 = A_3 (2.5); eq. 3.22: **f_1 = T_1 + g^2 S, f_2 = T_2, f_3 = T_3**; the paper says its configuration "has R-R tadpoles so some additional ('hidden') brane
+system should be added" (not done there).
+**What it settles for v6.** v5's "f_vis = T_vis + 9 S" and "three families" are exactly this model at g = 3 (a Pati-Salam-like U(4) x SU(2) x SU(2) on D7s) — so v6's visible sector has a published local home, and the
+weak SU(2)s are unfluxed (f = T only). The colour stack's S-dependence (9 S) rides the roll harmlessly (D2520).
+**Tadpoles (hep-th/0406092 eq. 2.14, mirrors counted; arithmetic):** direction 1: 2 x 4 x (m^2 m^3 = -1) = -8 of the required -32 -> -24 more; direction 2: 2 x 1 x (-1) = -2 -> -30 more; direction 3: -2 -> -30 more.
+All three can be completed by unfluxed filler D7s on the O7-planes (they add no D3 charge and no S-coupling) plus the hidden switch stack. D3: N_flux + N_D3 = 32 + 2 x 4 x g^2 = 32 + 72 = 104, plus the hidden stack's own
+share (+8 for a U(4) with g = 1) = 112 [sign convention as D2521; allowed]. K-theory, hypercharge (Pati-Salam -> SM breaking) not checked.
+**The one open V3 item.** The hidden SU(4) switch stack needs flux on both of its tori (S-coefficient 1). A hidden D7 in direction 1 next to the visible U(4) has flux-density difference (3 - 1) on T2 and T3: chiral
+(4, 4bar_h) states, ~|(3-1)(-3+1)| = 4 (and more from the mirror) [index formula from memory] — visible-hidden exotics. In directions 2 or 3 it shares one torus with the visible stack; whether those crossings are
+chiral depends on the flux on the shared torus. Placing the hidden stack so that every visible-hidden crossing is non-chiral (zero flux difference on each shared torus) is the remaining construction problem.
+Sources: arXiv:hep-th/0412150, arXiv:hep-th/0406092.
