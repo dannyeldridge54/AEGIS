@@ -487,3 +487,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2377: the thread's proposed carrier U₃ fails the flux check (no nonzero flux leaves it flat); the second use needs its own torus.
 - D2373a: correction — r does not read the exponent (plateau coefficient drops out, D1588); r depends only on the source power and one torus. D2378: the function = a sum over single strings (three tie at ρ, two at i); chain from now to the single string written.
 - D2380: KiDS-Legacy fixed-ratio test — NO SUPPORT; lattice ratios unresolved by band powers; B-mode control clean.
+- D2381: the lattice of strings rescales into itself only at the knots — by √2 at i, by √3 at ρ (rerun PASS after a logged deviation): a second candidate law for the package's ratio q. Not tested on the sky.

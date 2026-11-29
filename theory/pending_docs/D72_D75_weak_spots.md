@@ -25783,3 +25783,23 @@ data cannot test the junction of D2354 either way. A real test needs finer multi
 official band-power windows) — and the still-missing step from a field-space ratio to a ratio on the sky.
 **Ledger row 14:** "data on the PC, not run" -> RUN: no support; lattice ratios unresolvable with band powers. Package blocker "no official likelihood"
 unchanged. Nothing here is a detection or an exclusion.
+
+## D2381 (28 Nov 2026, evening) — pp: a discrete scale ratio built into the lattice of strings itself — only at the two knots [CENTRE, COMPUTED under PREREG_D2381; run 1's rho line was a mis-specified test (my lock named the wrong multiplier), DEVIATIONS D1 written before the one rerun; rerun PASS. A known property of these two lattices; the KiDS comparison below is POST HOC]
+**Result.** The lattice of strings {m + n S} (D2378) is carried into itself by a turn-plus-rescaling ONLY at the knots:
+| where | multiplier | every tension rescaled by | all images back on the lattice? |
+| knot i | (1 + i) | sqrt(2) = 1.4142 | yes (169 of 169) |
+| knot rho | (1 + rho) | sqrt(3) = 1.7321 | yes (rerun; 169 of 169) |
+| a generic coupling (0.3 + 1.3 i) | either | — | no (1-2% of points) |
+Shells of equal tension (tension squared : number of strings): at i — 1:4, 2:4, 4:4, 5:8, 8:4, 9:4, 10:8, 13:8; at rho — 1:6, 3:6, 4:6, 7:12, 9:6, 12:6, 13:12.
+**Why it matters for the handed package.** Its hard blocker is "no microscopic law for the discrete scale ratio q". Here is one that needs no input:
+at a knot the whole spectrum of strings repeats itself under a fixed rescaling — by sqrt(2) where two strings tie, by sqrt(3) where three tie — and
+nowhere else. The package's illustrative q = 1.6 sits between them. This is a different candidate from D2354's (standing patterns on field space,
+1.93, 1.68, ...): that one was about the field's wave patterns; this one is about the strings' own masses, which is closer to what the package's tower is.
+For the second use (the thread, heading for i, where two strings tie) the pattern picks sqrt(2) in tension, 2 in tension squared.
+**Honest limits.** (1) It is exact only AT a knot; the thread is still on its way to i, so today the self-similarity would be approximate. (2) The shells
+are not a pure geometric ladder (1, 2, 4, 5, 8, ...): the rescaling maps the set of shells into itself, it does not make every step equal. (3) Which
+quantity on the sky would carry the ratio is still the package's open step.
+**Post-hoc look at numbers already seen (no weight).** D2380's control scan gives E-mode improvements of 0.9-1.1 near a sky ratio of 2.0 and about 5.3
+near 3.0 (inside the broad hump). So neither "2" nor "3" stands out in KiDS-Legacy band powers; sqrt(2) and sqrt(3) themselves are below the 1.97
+resolution limit. No support, no exclusion.
+**Ledger row 5:** two candidate laws for q now on record (field patterns; lattice self-similarity at the knots), neither tested on the sky.
