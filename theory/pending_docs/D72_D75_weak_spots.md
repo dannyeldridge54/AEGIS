@@ -28344,3 +28344,14 @@ the pass needs x >~ 0.7. D2540/D2540a's "V2 FAIL as v6 stands" is replaced by th
 Forward number (provisional, with systematics): Delta N_eff = 0.16-0.27 (x 0.72-1, MSSM g*), conditional on m_T ~ 1e9-1e10 GeV.
 Caveats added (round 3, T5): D2542 — <sigma v> = 3e-24 is from memory and Sommerfeld enhancement at T_R of tens of MeV could lower Omega by a few; over-closure most likely stands.
 D2543 — the cross term goes as cos(a Im f_hid + arg) and Im f_hid contains Re S-axion = C_0 (tau's axion), so C_0 enters the hold along the roll; its stabilisation and sign are owed.
+
+## D2547 (29 Nov 2026, referee round 4 U1/U2) — with the record's spectrum (scalars ~ m_3/2 above T_R) v6's own x = 0.72 FAILS the radiation goal, and on the heavy-modulus branch the 1% gravitino channel over-closes the wino anyway (Omega h^2 = 2.1): no modulus mass gives v6 both its extra radiation and a safe 0.687 TeV wino [CENTRE, COMPUTED; PREREG_D2547_GSTAR_GRAVITINO]
+U1 (tools/rings/gstar_gravitino_d2547.py): g* = 134.75 (gauginos + higgsinos light, scalars ~ 2.6e5 GeV above T_R), factor 2.64: Delta N_eff 0.189 (x = 1) PASS, 0.243 (x = 0.86) PASS, 0.320 (x = 0.722)
+FAIL (N_eff +2.2, Y_p over). So D2546's x = 0.72 pass needed ALL superpartners below T_R — not v6's spectrum (referee U1 confirmed).
+U2: Y_3/2 = 2 B (3/4) T_R/m_T = 5.6e-8 - 1.7e-7 (B = 0.01); gravitinos of 2.6e5 GeV decay at T_d = 33 MeV; the winos they make saturate at the annihilation limit Y = 1.1e-11 ->
+Omega h^2 = 2.1 (OVERCLOSE, ~18x). T_d reaches the freeze-out regime (~27 GeV) only for m_3/2 >~ 2.4e7 GeV.
+**Joint verdict, D2541 + D2542 + D2546 + D2547 (TENSION, recorded as an obstruction):** light modulus -> wino over-closure; heavy displaced modulus (4.3e9) -> ΔN_eff fine only for x >~ 0.8, and
+the gravitino channel over-closes the wino; inflation-safe modulus (5.7e12) -> no domination, no ΔN_eff. With an AMSB-like wino at 0.687 TeV (m_3/2 ~ 2.6e5 GeV) v6 cannot get its extra
+radiation from the size modulus. Exits (each a real change): (i) m_3/2 >~ 1e6-2.4e7 GeV with a non-wino or heavier LSP (changes the wino forward test); (ii) a gravitino branching ratio
+<< 1% (needs a reason); (iii) ΔN_eff from another source, or the engine's D/H-Y_p pull accepted at ΔN_eff = 0.
+V2 status: TENSION (supersedes D2546's OPEN-PASSABLE).

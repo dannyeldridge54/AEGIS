@@ -1,9 +1,9 @@
 # The UFE, version 6: the combined equation, with every term tagged (29 Nov 2026)
 
-**Read this first.** Danny asked for the full equation, built so that everything we are already sure of rolls in first and only small numbers are left to dial (07:28–07:31). This is it — but after the referee rounds (29 Nov 08:10–08:40) it has one open obstruction, the volume hold (term 12, RISK), and the extra radiation is CONDITIONAL on the modulus mass (D2546: passes at m_T ~ 1e9–1e10 GeV). It is v5 with three changes from tonight's work, D2453–D2518:
+**Read this first.** Danny asked for the full equation, built so that everything we are already sure of rolls in first and only small numbers are left to dial (07:28–07:31). This is it — but after the referee rounds (29 Nov 08:10–08:40) it has one open obstruction, the volume hold (term 12, RISK), and the extra radiation is in TENSION with the 0.687 TeV wino (D2547): no modulus mass gives both. It is v5 with three changes from tonight's work, D2453–D2518:
 1. **One field.** The rolling coupling is the F-theory fibre. In F-theory the axio-dilaton *is* a torus shape, so branches (a) and (b) become one object (D2497, D2509).
 2. **Visible sector = v5's supersymmetric fluxed 7-branes, f_vis = T_vis + 9S, S = −iτ (Re S = Im τ)** (corrected 29 Nov 07:45, D2520: a single-torus flux is not supersymmetric (hep-th/0406092 eq. 2.17), and it is not needed — the visible coupling's Kähler offset makes its slope harmless, so D2508a and D2509's d2 are withdrawn). The visible branes' SUSY condition involves only Kähler moduli, so there is still **no D-term along the roll**.
-3. **ΔN_eff: the engine accepts 0.04–0.29 (D2515; best ≈ 0.12), and v6's own modulus decay does NOT supply it cleanly:** after the referee's correction (D2519a, D2540) with the dilution factor at the right T_R (D2546), a modulus of m_T ~ 4.3e9 GeV (T_R ~ 1e4 GeV, MSSM g*) gives 0.16–0.27 and every goal is met even with v6's dilution x = 0.72; it fails for x ≲ 0.7 (range 0.44–0.86) and for a light modulus (D2542).
+3. **ΔN_eff: the engine accepts 0.04–0.29 (D2515; best ≈ 0.12); status TENSION (D2547):** after the referee's correction (D2519a, D2540) a modulus of m_T ~ 4.3e9 GeV (T_R ~ 1e4 GeV, scalars above T_R) gives 0.19–0.32: PASS only for x ≳ 0.8 (v6's x = 0.72 FAILS), and its 1% gravitino channel over-closes the wino (Ω h² ≈ 2.1); a light modulus over-closes directly (D2542).
 
 Sources: UFE v5 (bridge/UFE_EQUATION_v5_2026-11-28.md), tonight's D2453–D2518, and engine runs D2510, D2513, D2516, D2517.
 
@@ -49,7 +49,7 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
 - it is a knot of our potential;
 - F-theory puts a non-Higgsable SU(3) there (D2327).
 
-**Extra radiation (D2546, after three referee rounds):** with m_T ~ 4.3e9 GeV (T_R ~ 1e4 GeV, MSSM g*) the modulus gives 0.16–0.27, PASS at x = 0.72–1; FAIL for x ≲ 0.7 or a light modulus (wino over-closure, D2542); the D2533 value 0.08–0.09 is VOID. Earlier text: the size modulus decays mostly into the 12 visible gauge bosons (it sits in f_vis) and a little into its own axion — computed band 0.08–0.43, 4 of 6 cases inside the D/H window (D2518, D2519).
+**Extra radiation (D2547, after four referee rounds):** TENSION — heavy displaced modulus: 0.19–0.32 (PASS only x ≳ 0.8) with gravitino-induced wino over-closure; light modulus: direct over-closure; inflation-safe modulus: no domination; the D2533 value 0.08–0.09 is VOID. Earlier text: the size modulus decays mostly into the 12 visible gauge bosons (it sits in f_vis) and a little into its own axion — computed band 0.08–0.43, 4 of 6 cases inside the D/H window (D2518, D2519).
 
 ---
 
@@ -69,7 +69,7 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
 | — | Reheating survives | **SAFE:** T_R/T_crit = 7e-4 to 5e-3 | D2506 |
 | — | Yukawa structure | **tree-level RANK 1 (D2534, D2534a):** left families on T3, right on T2; one bidoublet → Y_u = Y_d = Y_e, no CKM, m1 = m2 = 0 at tree level |
 | — | Three families | g = 3, I = 3 (hep-th/0412150; D2524, D2534) | D2524 |
-| — | ΔN_eff | **CONDITIONAL: 0.16–0.27 at m_T ~ 1e9–1e10 GeV passes (D2546); light modulus excluded (D2542); gravitino channel not computed** | D2546, D2541a, D2519a |
+| — | ΔN_eff | **TENSION (D2547): no modulus mass gives both ΔN_eff and a safe 0.687 TeV wino; exits: m_3/2 ≳ 1e6–2.4e7 GeV with another LSP, gravitino BR ≪ 1%, or another ΔN_eff source** | D2547, D2546, D2541a |
 | 14–19 | Leptons, neutrinos, quarks, soft terms, dark energy, dark photon | unchanged from v5 | v5 |
 
 **What v6 gives up from tonight's branch (b):** the coincidence that the visible branes become supersymmetric exactly at ρ (D2483). In v6 their supersymmetry does not depend on τ at all, so there is no D-term cost either (D2520).
@@ -78,7 +78,7 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
 
 - **Layer 1, frozen:** maths, inputs, adopted knobs.
 - **Layer 2, derived:** 13 of the 15 goals met with no help.
-- **Layer 3:** with the geometric threshold and ΔN_eff = 0.12 **dialled (no source in v6 as written, D2540a)**, every goal is met (D2517). Pulls:
+- **Layer 3:** with the geometric threshold and ΔN_eff = 0.12 **dialled (source in TENSION, D2547)**, every goal is met (D2517). Pulls:
 
 | Goal | Pull |
 |---|---|
@@ -91,7 +91,7 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
 | Y_p | +1.26 |
 | D/H | −1.22 |
 
-All one-sided bounds are met. The engine target goes from −20.80 (adopted point) to −13.21. (Pulls above are D2517 at ΔN_eff = 0.12; at 0.22–0.25 D2540 gives N_eff +1.6–1.8, Y_p +1.7–1.8, D/H −0.5/−0.3.)
+All one-sided bounds are met. The engine target goes from −20.80 (adopted point) to −13.21. (Pulls above are D2517 at ΔN_eff = 0.12; D2547 at 0.19/0.24 gives N_eff +1.43/+1.75, both PASS; at 0.32 FAIL.)
 
 The four candidate branches were compared on one board (D2510, corrected by D2508a). v6 = postulate (d) leads.
 
@@ -117,4 +117,4 @@ The four candidate branches were compared on one board (D2510, corrected by D250
 - wino 0.687 TeV
 - dark matter 12.8 GeV
 - proton 1.6e35 yr
-- ~~ΔN_eff = 0.08–0.09~~ withdrawn (D2533a). Provisional: ΔN_eff = 0.16–0.27, conditional on m_T ~ 1e9–1e10 GeV (D2546) — not yet locked as a forward test.
+- ~~ΔN_eff = 0.08–0.09~~ withdrawn (D2533a). No ΔN_eff forward number (TENSION, D2547).
