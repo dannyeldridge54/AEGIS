@@ -1,5 +1,5 @@
 import numpy as np, json
-src=open('tools/bridge/valley_potential.py').read().split("out={}")[0]
+src=open("tools/bridge/valley_potential.py").read().split("\nout={}\n")[0]
 ns={}; exec(src,ns); A=ns['A']; G=ns['G']; Fs=ns['Fs']; slowroll=ns['slowroll']
 x=0.3; us=np.linspace(np.log(1.5),np.log(300),60); out={}
 S=np.array([Fs(x,u) for u in us]); out['control']=slowroll(us,S,None); print('control',out['control'])
