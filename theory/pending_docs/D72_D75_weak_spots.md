@@ -28939,3 +28939,9 @@ BEYOND (literature, not scored): (i) perturbative LVS (alpha'^3 + log loops, arX
  (ii) Volume-modulus (inflection-point) inflation in perturbative LVS (2505.01246, 1509.07748): the volume is itself the inflaton — no destabilisation, n_s ~ 0.96, r ~ 1e-5 — would replace v6's r = 4e-4 (a different model).
  (iii) CKLQ (0806.0809): in standard LVS H <~ m3/2^{3/2}; our D2603 number (H <= 0.1 m_vol) is the same physics in v6's potential.
 Standing: v6's overall-volume hold has ONE viable route found — a Kahler-coupled inflation sector (Route 1), comfortable for m3/2 >~ 1e14 GeV (alignment >= 17%); next derivation = write the tau plateau as an F-term with that coupling.
+
+## H-D2605 (HYPOTHESIS, Danny 12:14) — the flip-flop and its mirror: the visible oscillation shows a wave; the hidden layer is its equal-and-opposite partner (the thermodynamic bond)
+Danny: the volume probably flip-flops between the inflation-time hold and the late hold; in the engine we will see an oscillation / wave frequency, and its mirror image — what we do not see — is the hidden
+ layer, the equal and opposite reaction, the thermodynamic bond.
+Mapped onto D2605: the wave = phi - phi_min oscillation; the mirror = E_bond, the energy held in the Kahler bond to the inflation sector; "equal and opposite" = a negative correlation between d(rho_phi)/dN and
+ d(E_bond)/dN during the release (goalpost G4, null = no correlation); the "thermodynamic bond" ledger = the continuity residual (G5). FACT/ANALOGY split is decided by the run, recorded in D2605.
