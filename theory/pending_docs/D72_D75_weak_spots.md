@@ -29102,3 +29102,26 @@ Z-out (inflation -> reheating): N_reh = 20.2 e-folds of matter-like reheating (G
  V*/V_end 1-5 — v6's N* = 50.3 is consistent; dN*/d ln T_rh = 1/3 (band shift 0.29 e-fold). CONNECTED (by construction in the record).
 Where it is "measured in real time": every connection is a rate equality — force/heat balance (release), m = H and curvature balance (capture), Gamma = H (decay, reheating). The observable is set by the
  gap between the two equalities only when the gap is short (Z-in) or when the gap is counted in the era where the shares actually grow (Z-mid).
+
+## D2620 (CENTRE, tool) — fractal pattern lens v1 on four in-house data sets
+Lock PREREG_D2620_FRACTAL_LENS.md. Tool aegis_engine/lens.py: crossings, scaling exponents with compass (OLS / Theil-Sen / finite-difference, breakpoints), log-periodicity, Hurst, integer structure vs matched null.
+T1 release trace: 213 crossings (first force_bond = force_hold at 0.808 shifted e-folds); scaling SPLIT on all columns; Hurst 0.75-1.0.
+T2 residual law: exponent 2.585, TRIANGULATED (spread 0.043) — agrees with D2604c (2.68) inside the compass spread of the two data sets.
+T3 CY Hodge (773 shapes): prime fractions h11 0.351, h21 0.415, chi 0 — all CHANCE vs matched null; degree 0.047 BELOW-CHANCE (null 0.099-0.140).
+T4 Mersenne exponents: prime fraction 1.0 (a theorem, not a finding).
+Log-periodic verdicts: v1 flagged every T1 column and the short T2/T4 series — VOID (see D2620a).
+
+## D2620a (CENTRE, correction) — lens v2: red-noise null; log-periodic flags all withdrawn
+Deviations PREREG_D2620_DEVIATIONS.md, written before the rerun. v1's shuffle null destroys autocorrelation, so any smooth residual looked significant.
+v2: AR(1) null with the residual's own lag-1 correlation; raw n >= 32; at least 2 periods; plus an exponential-law detector and a known-fact list.
+A phase-randomised null was tried first and rejected before the targets were read: it keeps the power spectrum, so it cannot see a real ripple.
+Synthetic validation: lambda=2 ripple -> found (1.995); weak lambda=3 ripple in noise -> found (3.16); noise, smooth curvature, sin(x) -> none.
+Rerun (results d2620a_fractal_lens_v2.json):
+ - T1: all six columns none (p 0.38-0.81).
+ - T2 and T4: too-short (n 16, 26).
+ - T3 h21: none (p 0.48).
+ => No log-periodic structure in any in-house data set.
+Exponential detector:
+ - T4 Mersenne exponents grow x1.489 per index (SPLIT, spread 0.15). The Lenstra-Pomerance-Wagstaff conjecture gives 2^(e^-gamma) = 1.4758, so the lens recovers a known law to 0.9% — the lens works.
+ - T1 hold curvature grows as e^(3.01 N) (TRIANGULATED, spread 0.005). That is a^3, the matter-dilution power. READING, not derived: the hold-side curvature tracks the volume ratio a^3.
+Status: lens v2 is the tool to ship. In-house fractal / log-periodic claims: NONE.
