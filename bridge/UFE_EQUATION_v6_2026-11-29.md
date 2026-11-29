@@ -102,7 +102,8 @@ The four candidate branches were compared on one board (D2510, corrected by D250
 3. The tilt's size and sign from the tension leftover (D2511).
 4. An F-theory construction in which τ rolls on the plateau (term 13; none in print, D2498).
 5. A cosmic-time integrator for the period after inflation (D2507 VOID). This matters only for the cooling-switch variant.
-6. The engine's fitter needs second-order slow roll before 5% agreement in r can be demanded (D2510 lesson).
+6. ~~Engine fitter second order~~ closed (D2533): the main engine already uses the exact background.
+7. **NEW, top priority (D2535–D2536):** the hidden condensate is blocked on the torus (N_f = N_c = 4 chiral flavours). Needs ONE Calabi-Yau/F-theory fold with the visible MSSM stacks, a separated del Pezzo hidden stack with τ-dependent non-chiral flux, and a constant-coupling fibre at ρ — the same object items 4 and term 13 need.
 
 ## 5. Forward tests (unchanged from v5 unless noted)
 
@@ -116,4 +117,4 @@ The four candidate branches were compared on one board (D2510, corrected by D250
 - wino 0.687 TeV
 - dark matter 12.8 GeV
 - proton 1.6e35 yr
-- **new: ΔN_eff ≈ 0.12** (CMB-S4-class σ(N_eff) ≈ 0.03 would see it at about 4σ; this is a PREDICTION of v6 once D2518's c is computed)
+- **new: ΔN_eff = 0.08–0.09** (D2533; supersedes ≈ 0.12, recorded before new data; CMB-S4-class σ(N_eff) ≈ 0.03 would see it at about 3σ)
