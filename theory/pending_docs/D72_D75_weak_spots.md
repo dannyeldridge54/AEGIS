@@ -28714,3 +28714,12 @@ No boundary (fails everywhere in range): x_min with f = 1 (all masses); a_max wi
 Reading: v6 as written (x = 0.722, a = 1) fails; the closest exits are (i) close at least ~67-78% of the volume-axion channel while keeping negative-space radiation, or (ii) fully open axion channel needs x >= 0.95 (1e10) or >= 0.744 (1e12) with negative space diluted. Heavier gravitino widens both windows.
 Verdict: ENDPOINTS-FOUND. Next helix layer: joint (a, x) bracket and f_max at found a_max.
 Files: tools/rings/helix_bracket_d2586.py, field_tests/results/d2586_helix_bracket.json.
+
+## D2587 (CENTRE) — full derivation web, all layer goalposts at once, coupled and helix-zoomed (PREREG_D2587_FULL_WEB, one lock)
+Coupling: modulus-layer total Delta N_eff fed into the visible engine V. V's own pass window in dN: 0.00918-0.28600 (bisection; 200/200 direct samples agree). Fixed layers: Vol 1.111e4 (G2 pass), p_ann 3.6e-39 (G3 pass).
+Stage 1 (17x21x25x11 grid over log m3/2 9-13, a, x, f): 54.3% of the grid passes every goalpost. At every m3/2 from 10^9.25 up, the full ranges of a, x and f appear somewhere in the passing set; at 10^9 a <= 0.70.
+v6 point (x = 0.722, a = 1, f = 1): outside at every m3/2 9-13 (as D2585/D2586).
+Zoom: the max-min margin saturates at 0.50 (the dN-window margin peaks at the window centre), so the "median" is a whole 3-surface (total dN ~ 0.148), not a point. Forward zoom stopped on a tie at (m3/2 5.6e10, a 0.15, x 0.45, f 0.10); reverse zoom landed at (1e9, 0.10, 1.00, 0.80). Reverse does NOT agree.
+At the forward centre: all goalposts pass, four-engine forward = backward with the coupled dN (G1), T_R 143 GeV, dN 0.148, Omega_wino 0.0078, n_s 0.97274, pull D/H -1.02, pull Y_p +1.39; one confirmed edge a_max = 0.305; every other edge reaches its range end.
+Verdict (as locked): NOT-CLOSED. Reading: the data close only ONE combination of the four dials (total extra radiation inside the V window); the other three directions are flat. More scanning cannot close it. The web needs three independent derivations: a (axion channel fraction) and x (visible dilution) from the geometry, f from the dark-sector thermal history. Those become the next goalposts.
+Files: tools/rings/full_web_d2587.py, field_tests/results/d2587_full_web.json.
