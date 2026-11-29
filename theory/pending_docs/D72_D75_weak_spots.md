@@ -26371,3 +26371,28 @@ needs the size LARGE or decoupled. So the size must be held by something that is
 (sizes 20 and 40) and Danny's separate-copy postulate both say in different ways.
 **Owed (one locked run, and it bears on a prediction):** if the size IS held large from outside — at v4's volumes 20 and 40 — how much do the
 joint function's finite-size terms change our plateau, n_s and r? (At volume 400 the change is 1%; at 20 it may not be small.)
+
+## D2407 (29 Nov 2026) — pp: with the size held large from outside, the joint function's finite-size terms shift n_s and r: LARGE at volume 20 [CENTRE, COMPUTED under PREREG_D2407; run 1 crashed on loading its helper with nothing computed, DEVIATIONS D1, rerun; lean "VISIBLE or LARGE" disclosed]
+Size frozen at volume V (ten-dimensional Einstein units); coupling rolls as in our model; slow-roll code of D2406; 50 e-folds before the end.
+| volume V | hump in the plateau at | y at 50 e-folds | n_s | shift | r | shift |
+| control (infinite size) | none | 54.1 | 0.9601 | — | 3.99e-4 | — |
+| 400 | beyond 300 | 52.2 | 0.9598 | -0.0003 | 3.84e-4 | -3.6% |
+| 40 | y = 167 | 41.6 | 0.9579 | -0.0022 | 2.86e-4 | -28% |
+| 20 | y = 59 | 33.0 | 0.9528 | -0.0074 | 1.84e-4 | -54% |
+| 5 | y = 9.6 | — | — | fewer than 50 e-folds (49.9 available) | — | — |
+The two versions of the potential (coupling part alone; full per-volume expression) agree to four figures: at fixed large size the size-slope
+term does nothing.
+**Verdict by the lock: LARGE** (n_s shift above 0.005 at volume 20; VISIBLE at 40).
+**Pattern in the numbers [read off the table, not fitted under lock].** The shifts scale roughly as 1/V: r lower by about 11/V of itself,
+n_s lower by about 0.1/V. The finite-size terms ADD to the potential near the knot more than far out, so the plateau is entered lower down and
+flatter — r falls.
+**What it means for the headline prediction.** IF the literature's joint function is the right completion of ours for a finite torus (eight
+dimensions, by analogy; one torus) AND the size is held at V by something else, then r is not 4.0-4.4e-4 but about that times (1 - 11/V):
+1.8e-4 at V = 20, 2.9e-4 at V = 40, and only reaches our value for V in the hundreds. n_s moves down by 0.002-0.007 before the tilt dial is
+refitted (refitting it will move r again; not done here).
+**What it does not mean.** (i) The forward lock D2343 (r 4.3-4.4e-4) is unchanged — a lock is a lock; this note is a flag beside it. (ii) v4's
+"sizes 20 and 40" are in different units (cycle sizes in the four-dimensional description) from the volume V used here; the dictionary between
+them has not been worked out, so I cannot yet say which row of the table v4 sits in. (iii) Danny's separate-copy container (D2394) has no such
+shift by construction — there the coupling's function does not know about the size at all. So r now DISCRIMINATES between the two pictures.
+**Owed:** the dictionary between v4's cycle sizes and V; then one line in the forward-prediction table: r under "joint function" against
+r under "separate copy".
