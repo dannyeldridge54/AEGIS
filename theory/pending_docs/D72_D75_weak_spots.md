@@ -27849,3 +27849,13 @@ gravitational decay, line ~24348). T_R / T_crit = 7e-4 to 5e-3: the held volume 
 **And the cold side (the switch).** The binding instinct from the voice talk — the hold switching on as the universe cools — is the energy-scale switch Loom tick 9 locks and runs (H below a binding scale).
 Together: cooling turns the hold ON (tick 9, to test), reheating's heat does NOT turn it off (this note). [IDEA + literature; no new run here.]
 Sources: arXiv:hep-th/0411109, arXiv:hep-th/0404168.
+
+## D2507 (29 Nov 2026, Loom tick 9) — the cooling switch (hold on when H falls below a binding scale): VOID twice — the e-fold-time solver cannot follow a heavy hold switching on after inflation [CENTRE, COMPUTED-VOID; PREREG_D2507 + DEVIATIONS D1; two runs, both crashed]
+Run 1: crash "0.0 cannot be raised to a negative power" (span to 300 e-folds; size collapsed in the hold-off pass). DEVIATIONS D1 (span [0, 80], size-floor event). Run 2: the same crash,
+preceded by overflow in p^2. **Verdict: VOID** — no size, leftover or W numbers were produced; no third run without a new lock.
+**Diagnosis (reasoning, not a result).** After inflation H^2 ~ V/3 is small while the hold's curvature is 2K = 3.3e5 (plateau units), so once it switches on the size's mass^2/H^2 ~ 1e6: the size
+oscillates many times per e-fold, its kinetic term drives eps to the code's 2.99 cap, and the e-fold-time equations (H^2 = V/(3 - eps)) break. D2418/D2454 avoided this because their ramp
+finished while H was still the inflation scale. So the cooling switch needs a cosmic-time (or averaged-oscillation) integrator — a different code, to be locked separately.
+**Danny's note (06:54, recorded as IDEA):** "below that, there's probably like negative space particles that act like they do on the scalar field versus the quantum ... it probably just fractures
+infinitely." In the record's language: D2505 found the mirror side is the NEGATIVE-energy image (kappa = -1/(4 pi^2)) at the same knots, and the Eisenstein function is itself an infinite
+sum over every (m, n) — a lattice that repeats into the cusp without end (each fundamental-domain copy a "fracture" image). HYPOTHESIS, no test yet.
