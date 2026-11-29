@@ -26880,3 +26880,12 @@ second published modular potential for a rolling dark-energy field (eta-type, or
 **Owed (cheap, locked):** is our thread's start on the i-hilltop side (top of the function near i) or in a valley? A one-line check of the second derivative
 of our potential at the thread's stored start (D2358's numbers) decides whether the 1-in-100 start is "hilltop-natural".
 Source: arXiv:2506.02731.
+
+## D2435a (29 Nov 2026, hints loop tick 10) — D2435's owed check answered from the record: our thread does NOT start on a hilltop [CENTRE, RECORD; no search, no new computation]
+The record (D2357-D2358, D1626, D1638, D1644): the thread is our function F run in reverse, on the Re tau = 1/2 slice; it is frozen by the expansion from early
+times ("frozen at a = 1e-3", D1626) and starts where it was left, on the slope; it rolls THROUGH rho and on TO i for the data sets that prefer it (D1644).
+At the knots F = 0 (A6: zero at rho and i) — i is the BOTTOM of our function, where the thread ENDS. In arXiv:2506.02731 the self-dual point is the TOP of
+an eta-type potential, where the field STARTS. So the two are mirror-reversed, not the same picture: the literature's "hilltop start is natural" does not
+carry over, and our 1-in-100 start (gap 3) stays tuned (D2358 NULL stands). D2435's lens line ("a hilltop start is natural ... IF our thread is on the
+hilltop side") is answered NO. What survives from D2435: a second published modular dark-energy potential (eta-type, order 1) exists, with i as a
+turning point of the field's history in both pictures.
