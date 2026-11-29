@@ -31,7 +31,8 @@ def strata_count(w, d, mons):
                 P, Q = J; al = min(m[P] for m in RJ); be = min(m[Q] for m in RJ); Dh = d - al*w[P] - be*w[Q]
                 g = math.gcd(w[P], w[Q]); n = F(Dh*g, w[P]*w[Q])
                 if n.denominator != 1: return None, f'non-integer point count {n} on {J}'
-                comps = int(n); normal = [i for i in range(N) if i not in J]; dim = 0
+                comps = int(n) + (1 if be > 0 else 0) + (1 if al > 0 else 0)   # interior points + vertices of the line lying on X
+                normal = [i for i in range(N) if i not in J]; dim = 0
         elif len(J) == 3:
             if zero: return None, f'surface of singularities {J}'
             normal = [i for i in range(N) if i not in J]; comps = 1; dim = 1
