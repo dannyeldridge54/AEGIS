@@ -28318,3 +28318,11 @@ Kinetic coupling from K = -ln(-i(tau - taubar)) would give Gamma(phi -> a a) = m
 gauginos (and via mixing with T). Caveats: (1) isotropy holds for the potential's Hessian at rho; kinetic mixing of tau with T (through f_vis) is not included; (2) the leading
 gravitational-strength visible decay of the inflaton must reproduce the record's reheating T_R = 3.7-8.9e8 GeV (I12) — not rechecked here.
 V15: CLOSED kinematically (reading on recorded numbers).
+
+## D2545 (29 Nov 2026, V16 — referee "missing" list) — the other moduli: T_hid decays mainly into the hidden sector (glueballs, then into the visible sector); complex-structure moduli are flux-fixed and heavy — reading only; one real check owed [CENTRE, REASONING; not computed]
+(1) T_hid sits in f_hid = T_hid + S, so its gauge width goes into hidden gluons; below Lambda_h (~1e14-1e15 GeV, D2529/D2530) these are glueballs. The record's C20 ("dark-glueball safety
+of every hidden factor", HAVE for the listed stacks) covers their decay to the visible sector; it was done for v4's stacks, not re-checked for v6's hidden U(4). (2) Complex-structure
+moduli are fixed by the 3-form flux (the D3 budget N_flux = 112-116, D2524/D2535) at masses ~ m_3/2 x O(1) or above; with m_3/2 = 2.6e5 GeV they decay before BBN (T_R ~ 10 MeV-scale as in
+D2541's lightest row) — and so inherit D2542's wino over-closure unless heavier. (3) A T6 has three Kaehler moduli; v6's K keeps two combinations (T_vis, T_hid): the third must be fixed
+and its decay counted — owed.
+V16: READING; owed checks: C20 for the v6 hidden U(4); complex-structure masses vs D2542; the third Kaehler modulus.

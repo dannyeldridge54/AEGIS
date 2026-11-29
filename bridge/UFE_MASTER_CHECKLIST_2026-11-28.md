@@ -556,7 +556,7 @@ CONDITIONAL; tilt C, plateau height, lepton/neutrino/quark inputs are FITTED/INP
 | V13 | Modulus mass, T_R, which modulus dominates | TABULATED (D2541); domination fails for the inflation-safe mass |
 | V14 | LSP/gravitino yield from modulus decay | light modulus OVERCLOSES (D2542, Omega h^2 1.7-5.1); needs m_T >~ 1e6-1e7 GeV; gravitino channel open |
 | V15 | tau -> C_0 axion dark radiation (the inflaton's own decay) | CLOSED kinematically (D2544): the bowl at rho is round, m_axion = m_phi, so phi -> 2a is forbidden; kinetic tau-T mixing not included |
-| V16 | T_hid and complex-structure moduli decays | OPEN |
+| V16 | T_hid and complex-structure moduli decays | READING (D2545): T_hid -> hidden glueballs (C20 to redo for v6's U(4)); complex structure ~ m_3/2 -> inherits D2542's over-closure unless heavier; third Kaehler modulus unfixed |
 | V17 | Which term dominates the hold potential | READING (D2543): the W0·A cross term dominates on the plateau -> a kappa = 2 pi/(N_c - N_f): as-built N_f = 2 gives pi (inside the window); the meson bidoublet vev problem stands; D2428a owed |
 
 
