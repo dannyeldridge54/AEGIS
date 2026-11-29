@@ -29059,3 +29059,12 @@ Reading: the uplift does not break the tilt; it prefers a CY with chi ~ 16-20 if
  magnitude-matched null 6.8-8.2% -> the engine's integers (mostly CY degrees, chi, Hodge numbers) are prime LESS often than chance (shared factors). Observation only (H-D2558 stays untested by a lock).
 D2615 addendum (library read-out, no new computation): in the 773-shape index, chi in {16, 18, 20} gives 7 shapes; only 0e52f78c5ce6 (chi = 18, degree 81) has a P^2 point AND no singular curves —
  the one candidate that centres the uplifted tilt (chi 16-20) and keeps a home for the hidden stack. Its Hodge numbers are not yet computed (hodge counter, D2554). Carried forward next to e300b44ea36f / 59cd5a95d4a1.
+
+## D2616 (CENTRE) — batch U9 + U11 (PREREG_D2616_BATCH_U9_U11)
+U9 gravitino window = [W0 >= 0.1, min(W0 <= 100, M_KK(a))]: Vol_up(2) 1.920e4: M_s 5.14e15, M_KK 9.93e14 -> m3/2 2.72e12 - 9.93e14 GeV; Vol_up(4/3) 1.400e4: 3.73e12 - 1.23e15; Vol_AdS: 4.70e12 - 1.43e15.
+ End-to-end alignment tolerance (Vol_up(2)): 1.1% at the low edge (Delta N_eff(1%) 0.257), 2.7% at 1e13 (0.152), 11% at 1e14 (0.1346), 30% at the top (0.134). The uplift trims the top of the window (KK scale drops).
+U11 baryogenesis: thermal leptogenesis FAILS across v6's whole T_rh band (3.7e8-8.9e8 < 1e9 GeV). Non-thermal from inflaton -> N N (m_inf 4.40e12, Davidson-Ibarra eps, no washout):
+ Br_N,min = 0.90% / 0.67% / 0.37% at T_rh 3.7e8 / 5e8 / 8.9e8 (best at M1 ~ 2.2e12 = m_inf/2); at v6's M_N = 1.84e11: 11.7% / 8.6% / 4.9%. Requirement stated (U11 = REQUIREMENT).
+ DEVIATION (reported, not fixed): the locked compass for U11 (two-fluid V2, band-edge V3) was not run in this batch — owed; the band-edge rows above give V3's direction (higher T_rh -> lower Br_N).
+New goalpost N1 (geometry): the chi = 18 + P^2 candidate 0e52f78c5ce6 has a non-isolated Z4 locus (a = (0,1,3) at x4) — the Hodge counter refuses it ("non-isolated"); a non-isolated counter
+ (curves of A_{g-1} singularities: h11 += (g-1) per component, h21 from chi) is needed before its Hodge numbers exist.

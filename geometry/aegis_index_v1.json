@@ -21157,7 +21157,7 @@
     "connection_number": null,
     "connection_class": null,
     "definition": "Euler number",
-    "frequency_in_notes": 302109,
+    "frequency_in_notes": 302250,
     "hash": "724aafe141e2"
    },
    {
@@ -21223,7 +21223,7 @@
     "connection_number": 2,
     "connection_class": "mirror pair",
     "definition": "orbifold point; Z2",
-    "frequency_in_notes": 174824,
+    "frequency_in_notes": 174883,
     "hash": "80421d5694f4"
    },
    {
@@ -21267,7 +21267,7 @@
     "connection_number": null,
     "connection_class": null,
     "definition": "two-term AdS minimum 1.111e4",
-    "frequency_in_notes": 2,
+    "frequency_in_notes": 3,
     "hash": "12801eaa59cd"
    },
    {
@@ -21278,7 +21278,7 @@
     "connection_number": null,
     "connection_class": null,
     "definition": "Minkowski-uplifted minimum 1.920e4 (D2603b)",
-    "frequency_in_notes": 2,
+    "frequency_in_notes": 5,
     "hash": "558e1081f006"
    },
    {
@@ -21355,7 +21355,7 @@
     "connection_number": 3,
     "connection_class": "triangle / compass triad",
     "definition": "triple modular redundancy: three vectors + voter (COMPASS_STANDARD)",
-    "frequency_in_notes": 52,
+    "frequency_in_notes": 53,
     "hash": "038f67b61b35"
    },
    {

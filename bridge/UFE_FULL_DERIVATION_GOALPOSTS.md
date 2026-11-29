@@ -11,9 +11,9 @@ Status codes: DERIVED · CONDITIONAL (derived given a named condition) · REQUIR
 | U6 | Alignment of the two holds (lock and key) | volume_release | REQUIREMENT <= 2% (5e12) ... 40% (1.4e15) (D2614) | from U5's K |
 | U7 | Visible cycle as a moving part (copy + racetrack) | visible_cycle | OPEN (D2602a) | two-field release engine |
 | U8 | Two couplings: hold g_s ~ 0.23 vs fibre at rho g_s = 1.155 | fibre_tau | OPEN (C13, D2604 beyond) | F-theory/dilaton split |
-| U9 | Gravitino scale / W0 | moduli | CONDITIONAL 4.7e12 - 1.4e15 GeV (D2600-D2614) | from U5 |
+| U9 | Gravitino scale / W0 | moduli | CONDITIONAL window 2.7e12 - 9.9e14 GeV with the uplifted volume (D2616) | from U5 |
 | U10 | Delta N_eff | negative_space + volume | CONDITIONAL 0.134 (heavy) - 0.166 (light, 1%) (D2614) | follows U6 |
-| U11 | Baryogenesis (J1) | reheating | OPEN (needed; D <= 1e3 holds) | leptogenesis at T_rh 5e8, M1 |
+| U11 | Baryogenesis (J1) | reheating | REQUIREMENT (D2616): thermal fails (T_rh < 1e9); inflaton -> N N needs Br_N >= 0.4-0.9% (M1 ~ 2e12) or 5-12% at M_N 1.84e11 | inflaton-N coupling |
 | U12 | Higgs coupling Z (Giudice-Masiero) | visible | OPEN (Z = 1 used; intersection Higgs, 1204.2551) | magnetised-D7 Kahler metric |
 | U13 | m_h = 125 GeV at high-scale SUSY (tan beta ~ 1, non-degenerate) | visible | CONDITIONAL (1706.00013) | spectrum run |
 | U14 | alpha_s threshold (one vector-like pair) | visible | CONDITIONAL (D2316) | spectrum |
@@ -23,6 +23,7 @@ Status codes: DERIVED · CONDITIONAL (derived given a named condition) · REQUIR
 | U18 | Dark energy thread | late_universe | OPEN (carrier, D2392) | — |
 | U19 | Nucleosynthesis network (D/H, Y_p, Li) from the field's T(t) | nucleosynthesis | stub (windows only) | network engine (feeds fusion/medical) |
 | U20 | Proton (QCD) from the gauge sector | proton | stub | lattice-informed estimate |
+| U21a | Non-isolated Hodge counter (curves of singularities) | moduli | OPEN — blocks Hodge numbers of the chi 18 + P^2 candidate | build + validate |
 | U21 | One explicit CY/F-theory fold hosting all of the above | moduli | OPEN (carried: e300b44ea36f, 59cd5a95d4a1 chi 12 + P^2) | geometry ladder layers 3-5 |
 Index: geometry/aegis_index_v1.json (fields, runs, stored runs, 773 shapes, terms; prime flags vs a matched null); terminology: aegis_engine/lexicon.py; tokens: geometry/aegis_tokens.jsonl.
 Languages: a separate language model layer later (Danny 13:08); the science layer keeps symbols, numbers and terms only.
