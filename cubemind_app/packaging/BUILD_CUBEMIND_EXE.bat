@@ -7,7 +7,7 @@ python --version || (echo Python 3.10 or newer is needed. & pause & exit /b 1)
 python -m venv build_env || (pause & exit /b 1)
 call build_env\Scripts\activate.bat
 python -m pip install --quiet pyinstaller pytest || (echo Could not install the build tool. & pause & exit /b 1)
-python -m pytest cubemind_app\tests -q || (echo TESTS FAILED - not building. & pause & exit /b 1)
+python -m pytest cubemind_app\tests -q -p no:cacheprovider --basetemp=build_env\test_tmp || (echo TESTS FAILED - not building. & pause & exit /b 1)
 pyinstaller cubemind_app\packaging\cubemind.spec --noconfirm || (pause & exit /b 1)
 echo.
 echo Done. The program is in:  %cd%\dist\CubeMind\CubeMind.exe
