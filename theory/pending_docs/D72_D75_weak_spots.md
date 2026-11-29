@@ -26732,3 +26732,26 @@ paper; its eta(S)-type form is from memory and unchecked.]
 the Standard-Model branes vanishes (quadratic flux without linear chirality), or an S-modular threshold with stated weights. D2424 (running) gives the
 range of a kappa that works; translating it into f_F with small integers is the next locked step.
 Sources: arXiv:0711.3389, arXiv:hep-th/9506207, arXiv:hep-th/0609211 (from D2425).
+
+## D2425a (29 Nov 2026) — correction to D2425's sign condition: it is a convention, and the standard magnetised D7 already has the right sign [CENTRE, LITERATURE]
+D2425 said the racetrack switches on as the coupling rolls in only if f_F < 0 in f = T - f_F S (hep-th/0609211's convention). In the magnetised-brane
+literature the same object is written f_mD7 = |m_7| S + |w_7| T with m_7 a positive flux integer (hep-th/0511160, sec. 3-4), so the condensate carries
+e^{-c |m| S}: with S ~ 1/g_s, the condensate GROWS as the coupling rolls in (y: 60 -> 3.6). So no special sign is needed; the "f_F < 0" condition in
+D2425 was a reading of one paper's convention, withdrawn. What remains open is the size: c = 8 pi^2 / N, and the normalisation between their S and our y
+is not checked; naively a kappa ~ 8 pi^2 m / N = 2.6-6.6 for N = 12-30, m = 1, above D2424's tested 0.3-1.0 (it would switch on in the last fraction of an
+e-fold) — NOT a result until the normalisation is fixed.
+
+## D2427 (29 Nov 2026) — research round 3: two more hints for term 12 [CENTRE, LITERATURE; 2 searches + 2 fetches; one line of arithmetic in code]
+**Hint A — moduli-mixing racetracks already make the size's minimum TRACK the coupling.** In KKLT-type models with f = mS + wT (hep-th/0511160, eq. 52),
+the racetrack fixes <Re T> ~ m_b N_a / (N_b - w_b N_a) <Re S>: the size's minimum is PROPORTIONAL to the coupling. That is the kind of object D2362 asked
+for (a minimum that moves continuously with the rolling field) - in print, with S frozen there; with S rolling, the size would be carried along. Owed:
+whether the proportionality can take the size from the copy's ~3.7 to 3.275 as y goes 60 -> 3.6 (it moves the wrong amount if T ~ y, a factor 17 - so
+it can only work for the END-stage switch-on, as D2424 assumes, not as a holder during the whole roll) [reading, not computed].
+**Hint B — the perturbative volume of "LVS without exponentials" sits on the same zeta ratio as our plateau.** arXiv:2203.03362: the alpha'^3 term's
+SL(2,Z) completion is E_{3/2}(S) and, with the log loop term, the volume settles at V ~ exp(a / g_s^2 + 7/3) with a = zeta(3) / (2 zeta(2)) = 0.36538.
+Our plateau coefficient 16 zeta(2) / (3 zeta(3)) = 7.29831 = 8 / (3a) exactly [arithmetic, code] — the same two constant terms of E_{3/2}, so it is a
+shared ORIGIN, not a new coincidence. But it rules this mechanism out as our holder during the roll: with g_s = 1/y, a y^2 + 7/3 goes from 7.1 at the
+knot (y = 3.6) to 1,318 at y = 60, so the volume's minimum would move by e^1300 during inflation. It could hold the END state at most.
+**Net.** Both hints act at the END of the roll; neither holds the size during it. The copy (D2417) remains the only during-roll holder on record, still
+without a literature home; D2423 says its lightness is harmless.
+Sources: arXiv:hep-th/0511160 (KKLT with moduli-mixing superpotential), arXiv:2203.03362 (stabilising all Kähler moduli in perturbative LVS).
