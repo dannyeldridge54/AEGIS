@@ -27471,3 +27471,12 @@ solutions of the SUSY equation, not consistent branes or a Standard Model.
 and Danny's packing rule can agree, at tau0 (level 3) or at rho (level 1). Next: a full ABb visible scan (builder with b = 1/2: tilted wrapping, tadpoles, 3 families)
 asking for an SM whose SU(2) stack is SUSY at varrho = 1/4 or 3/4. Gmeiner-Honecker list ABb among the Z6' lattices with SM-like solutions (0806.3039) [from the
 earlier fetch, lattice-by-lattice counts not checked].
+
+## D2476 (29 Nov 2026, pp) — inputs for a tilted (ABb) builder gathered; tadpole conditions not reached [CENTRE, LITERATURE; 1 fetch, chars 200-300k of 0708.2285; partial]
+From 0708.2285 table 3 (ABa/b and BAa/b): Omega R images rho1 -> rho2 - 2b rho4, rho2 -> rho1 - 2b rho3, rho3 -> -rho4, rho4 -> -rho3; hence (my arithmetic)
+(P,Q,U,V)' = (Q, P, -V - 2bQ, -U - 2bP), and Pi + Pi' = (P+Q)(rho1+rho2) + (U - V - 2bQ) rho3 + (V - U - 2bP) rho4. At b = 0 this is z6p.image_ABa's bulk part.
+Table 4 (ABa/b): O6 row 1 wrapping (1,0; 1,1; 1/(1-b), -b/(1-b)), cycle (rho1 + rho2 - b(rho3 + rho4))/(1-b), N_O6 = 2(1-b) parallel planes; row 2 (1,1; -1,2; 0,-1),
+cycle 3(rho3 - rho4), b-independent. At b = 1/2 row 1 has integer (n3, m3) = (2, -1).
+Not reached: the bulk tadpole equations and the tilted-torus wrapping rule (sec. 2.2-2.3 beyond 300k? or earlier). The builder's O6 normalisation (stored doubled) must be
+re-derived for b = 1/2 before any ABb scan — a guessed tadpole would make the scan meaningless, so no scan this cycle.
+Next: one fetch for the tadpole section, then an ABb builder with its own positive control (a published ABb model, if 0708.2285 lists one).
