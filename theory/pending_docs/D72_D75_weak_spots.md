@@ -29057,3 +29057,5 @@ Compass: engine-centring chi vs analytic chi_needed = 12 Vol/Vol_AdS (12.0, 15.1
 Reading: the uplift does not break the tilt; it prefers a CY with chi ~ 16-20 if the uplift is u/x^{4/3} or u/x^2. The carried shapes (chi 12) stay inside; a chi = 16-20 shape with a P^2 point would centre it (search the 773-shape library next).
 ## INDEX NOTE (aegis_index_v1, 29 Nov) — 952 nodes (773 shapes, 78 stored runs, 49 catalogued runs, 26 fields, 26 terms), 111 edges; integers flagged: 1,542; prime fraction 3.8% vs a parity- and
  magnitude-matched null 6.8-8.2% -> the engine's integers (mostly CY degrees, chi, Hodge numbers) are prime LESS often than chance (shared factors). Observation only (H-D2558 stays untested by a lock).
+D2615 addendum (library read-out, no new computation): in the 773-shape index, chi in {16, 18, 20} gives 7 shapes; only 0e52f78c5ce6 (chi = 18, degree 81) has a P^2 point AND no singular curves —
+ the one candidate that centres the uplifted tilt (chi 16-20) and keeps a home for the hidden stack. Its Hodge numbers are not yet computed (hodge counter, D2554). Carried forward next to e300b44ea36f / 59cd5a95d4a1.
