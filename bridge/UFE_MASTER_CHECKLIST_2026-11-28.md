@@ -50,7 +50,7 @@
 | ID | Item | Target | Standing |
 |---|---|---|---|
 | C1 | Explicit compactification with exactly the SM spectrum | built | CONDITIONAL (D2453): a published four-stack MSSM on our own orbifold, Z6′ = Z6-II (arXiv:0705.0646), tadpoles cancelled; v4 must be one of that class |
-| C2 | RR tadpoles (D3, D7), NSNS tadpoles | cancel | MISS → COND (cost 46 vs budget 4-6; B2 route) |
+| C2 | RR tadpoles (D3, D7), NSNS tadpoles | cancel | MISS → COND (cost 46 vs budget 4-6; B2 route); NSNS part = the visible D-term (hep-th/0107138 eq. 3.7, D2485): zero at rho if the SU(2) sits on a varrho = 3/4 cycle of the tilted T3 (our roll line x = 1/2 is the tilt, D2483); during the roll a fixed fraction 2Ak²/14.6 of the plateau slope — safe for k = 1/√3 (D2487 SAFE) and 2/√3 at v4's scale (D2489) |
 | C3 | K-theory constraints; Freed-Witten anomalies | satisfied | CONDITIONAL (D2453): trivially satisfied in the Z6′ SM-like class (arXiv:0806.3039); v4 must be one of it |
 | C4 | Anomalies: cubic, mixed, gravitational, Witten; Green-Schwarz | cancel | CONDITIONAL (D2453): RR tadpoles + generalised Green-Schwarz with no FI term in the Z6′ class (arXiv:0806.3039) |
 | C5 | Massless hypercharge U(1)_Y | yes | COND — exists in a published weak-coupling Standard-Model geometry (arXiv:1708.09452, D2349); not shown for ours |
@@ -63,7 +63,7 @@
 | C12 | Uplift to non-negative vacuum energy | controlled | REQUIREMENT with a number (D2390): 3 m₃/₂² = (1.05e12 GeV)⁴, 2e-15 of the inflation energy; source unspecified; must leave the visible cycle's F-term untouched or the gaugino masses move |
 | C13 | Control: g_s = 1.155 > 1 at rho; α′ expansion; backreaction | controlled description | MISS (K6) |
 | C14 | S-fold / F-theory description at rho | exists for our fold | NONE |
-| C15 | Supersymmetry breaking: source, scale, mediation (pure anomaly vs mirage) | derived | COND (KL racetrack B/A = 0.057) |
+| C15 | Supersymmetry breaking: source, scale, mediation (pure anomaly vs mirage) | derived | COND (KL racetrack B/A = 0.057); vacuum candidate (D2483): SUSY wall, densest packing (D2474) and our F vacuum coincide at rho for varrho = 3/4 SU(2) cycles — needs the ABb Standard Model scan |
 | C16 | Soft terms flavour- and CP-safe | bounds met | CONDITIONAL: squark mixing × phase ≲ 0.15–0.25 needed (D2384, D2388) |
 | C17 | μ-term and Bμ | derived | COND (instanton-natural) |
 | C18 | Gauge thresholds (one number: B̃ = -3.54 ⇔ Δ₃ = +0.044) | derived | NONE |
