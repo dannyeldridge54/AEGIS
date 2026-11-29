@@ -28961,3 +28961,7 @@ Where it touches the record: the four-engine system already places the observer 
  result in this programme is defined at a centre (the null of the two poles); in D2605 the volume's energy and the bond's energy move equal and opposite (correlation ~ -0.999) around a fixed centre.
 Physics counterpart worth testing (not the hypothesis itself): a quantity carried unchanged from the start of the history to the end — for a slowly released oscillator the adiabatic invariant
  E/omega. Test idea: in the D2605 traces, check that E_phi/omega stays constant through the release (a "straight line" from the beginning to the end). ANALOGY until that test is locked and run.
+H-D2606 addendum (Danny 12:23): ... with an opposite energy that then connects from the endpoint back to the beginning (a closed loop: out along the line, back along the mirror).
+ Physics counterpart: run the D2605 history backwards from its endpoint. It retraces only if the energy taken by expansion (Hubble friction -> the bath) is handed back, so the "opposite energy" of the
+ return path = what the forward path gave to the bath. Test idea (not yet locked): ledger around the loop, E_phi + E_bond + E_bath = constant, and a time-reversed integration from the endpoint
+ with the bath term reversed must land on the starting point.
