@@ -1,0 +1,421 @@
+{
+ "r0=0.00034": {
+  "final_fraction": 0.013407982164440353,
+  "cuts": [
+   [
+    "L4 EFT",
+    0.9802
+   ],
+   [
+    "L4b KK",
+    0.91089
+   ],
+   [
+    "L5 flux W0",
+    0.24752
+   ],
+   [
+    "L7 baryogenesis",
+    0.02107
+   ],
+   [
+    "L8 D/H",
+    0.01738
+   ],
+   [
+    "R9 Y_p",
+    0.01341
+   ]
+  ],
+  "emptied_at": null,
+  "ranges": {
+   "log_m32": [
+    14.700000000000001,
+    15.1
+   ],
+   "Z": [
+    3.2,
+    5.0
+   ],
+   "log_kappa": [
+    -3.0,
+    0.0
+   ]
+  },
+  "min_M_half": 4757058701664.024,
+  "TeV_wino_possible": 0.0,
+  "dN_range": [
+   0.11433042418409757,
+   0.27912041711108126
+  ],
+  "start": [
+   15.0,
+   4.2,
+   -1.5
+  ],
+  "predictions": {
+   "m32": 1000000000000000.0,
+   "Z": 4.2,
+   "M1": 300150112593.8321,
+   "m_vol": 3303069825218.697,
+   "T_R": 731220347.8549985,
+   "D": 589.229421947669,
+   "dN": 0.1620409338150422,
+   "M_half": 9491579957524.99,
+   "H_over_mvol": 1.5009137246333524,
+   "sqrtF_over_Ms": 9.614007201287114,
+   "baryons": "earlier asymmetry survives (D<=1e3)"
+  },
+  "edges": {
+   "log_m32_low": {
+    "edge": 14.770284622907639,
+    "confirmed": true,
+    "set_by": [
+     "L7 baryogenesis"
+    ]
+   },
+   "log_m32_high": {
+    "edge": 15.155404567718506,
+    "confirmed": true,
+    "set_by": [
+     "L4b KK"
+    ]
+   },
+   "Z_low": {
+    "edge": 3.161234986782074,
+    "confirmed": true,
+    "set_by": [
+     "R10 N_eff"
+    ]
+   },
+   "Z_high": {
+    "edge": 5,
+    "at_range_end": true
+   },
+   "log_kappa_low": {
+    "edge": -3,
+    "at_range_end": true
+   },
+   "log_kappa_high": {
+    "edge": 0,
+    "at_range_end": true
+   }
+  },
+  "verdict": "CLOSED-CONDITIONAL"
+ },
+ "r0=1e-06": {
+  "final_fraction": 0.0891089108910891,
+  "cuts": [
+   [
+    "L4 EFT",
+    0.9802
+   ],
+   [
+    "L4b KK",
+    0.91089
+   ],
+   [
+    "L5 flux W0",
+    0.24752
+   ],
+   [
+    "L7 baryogenesis",
+    0.24384
+   ],
+   [
+    "L8 D/H",
+    0.1392
+   ],
+   [
+    "R9 Y_p",
+    0.0893
+   ],
+   [
+    "R10 N_eff",
+    0.08911
+   ]
+  ],
+  "emptied_at": null,
+  "ranges": {
+   "log_m32": [
+    12.7,
+    15.1
+   ],
+   "Z": [
+    3.2,
+    5.0
+   ],
+   "log_kappa": [
+    -3.0,
+    0.0
+   ]
+  },
+  "min_M_half": 47570587016.64005,
+  "TeV_wino_possible": 0.0,
+  "dN_range": [
+   0.11438586840410941,
+   0.28457154938729795
+  ],
+  "start": [
+   13.9,
+   4.1000000000000005,
+   -1.5
+  ],
+  "predictions": {
+   "m32": 79432823472428.22,
+   "Z": 4.1000000000000005,
+   "M1": 23841770908.895317,
+   "m_vol": 262372162343.70105,
+   "T_R": 16001373.916971538,
+   "D": 22.320118785275113,
+   "dN": 0.1721455723328501,
+   "M_half": 753942995240.5203,
+   "H_over_mvol": 18.89538428851559,
+   "sqrtF_over_Ms": 2.7095953797161156,
+   "baryons": "earlier asymmetry survives (D<=1e3)"
+  },
+  "edges": {
+   "log_m32_low": {
+    "edge": 12.672291201353074,
+    "confirmed": true,
+    "set_by": [
+     "L5 flux W0"
+    ]
+   },
+   "log_m32_high": {
+    "edge": 15.15540481805801,
+    "confirmed": true,
+    "set_by": [
+     "L4b KK"
+    ]
+   },
+   "Z_low": {
+    "edge": 3.1697354912757874,
+    "confirmed": true,
+    "set_by": [
+     "R10 N_eff"
+    ]
+   },
+   "Z_high": {
+    "edge": 5,
+    "at_range_end": true
+   },
+   "log_kappa_low": {
+    "edge": -3,
+    "at_range_end": true
+   },
+   "log_kappa_high": {
+    "edge": 0,
+    "at_range_end": true
+   }
+  },
+  "verdict": "CLOSED-CONDITIONAL"
+ },
+ "r0=5.2e-14": {
+  "final_fraction": 0.24267132595612503,
+  "cuts": [
+   [
+    "L4 EFT",
+    0.9802
+   ],
+   [
+    "L4b KK",
+    0.91089
+   ],
+   [
+    "L5 flux W0",
+    0.24752
+   ],
+   [
+    "L8 D/H",
+    0.24267
+   ]
+  ],
+  "emptied_at": null,
+  "ranges": {
+   "log_m32": [
+    12.7,
+    15.1
+   ],
+   "Z": [
+    0.1,
+    5.0
+   ],
+   "log_kappa": [
+    -3.0,
+    0.0
+   ]
+  },
+  "min_M_half": 47570587016.64005,
+  "TeV_wino_possible": 0.0,
+  "dN_range": [
+   0.1340000069287634,
+   0.15607606820151182
+  ],
+  "start": [
+   13.9,
+   2.55,
+   -1.5
+  ],
+  "predictions": {
+   "m32": 79432823472428.22,
+   "Z": 2.55,
+   "M1": 23841770908.895317,
+   "m_vol": 262372162343.70105,
+   "T_R": 10385521.667761534,
+   "D": 1.0,
+   "dN": 0.13400078595747922,
+   "M_half": 753942995240.5203,
+   "H_over_mvol": 18.89538428851559,
+   "sqrtF_over_Ms": 2.7095953797161156,
+   "baryons": "earlier asymmetry survives (D<=1e3)"
+  },
+  "edges": {
+   "log_m32_low": {
+    "edge": 12.672291201353074,
+    "confirmed": true,
+    "set_by": [
+     "L5 flux W0"
+    ]
+   },
+   "log_m32_high": {
+    "edge": 15.15540481805801,
+    "confirmed": true,
+    "set_by": [
+     "L4b KK"
+    ]
+   },
+   "Z_low": {
+    "edge": 0.009596461057662964,
+    "confirmed": true,
+    "set_by": [
+     "R9 Y_p",
+     "R10 N_eff"
+    ]
+   },
+   "Z_high": {
+    "edge": 5,
+    "at_range_end": true
+   },
+   "log_kappa_low": {
+    "edge": -3,
+    "at_range_end": true
+   },
+   "log_kappa_high": {
+    "edge": 0,
+    "at_range_end": true
+   }
+  },
+  "verdict": "CLOSED-CONDITIONAL"
+ },
+ "r0=0.167": {
+  "final_fraction": 0.0008704855305264872,
+  "cuts": [
+   [
+    "L4 EFT",
+    0.9802
+   ],
+   [
+    "L4b KK",
+    0.91089
+   ],
+   [
+    "L5 flux W0",
+    0.24752
+   ],
+   [
+    "L7 baryogenesis",
+    0.00469
+   ],
+   [
+    "L8 D/H",
+    0.00165
+   ],
+   [
+    "R9 Y_p",
+    0.00087
+   ]
+  ],
+  "emptied_at": null,
+  "ranges": {
+   "log_m32": [
+    14.8,
+    15.1
+   ],
+   "Z": [
+    3.2,
+    5.0
+   ],
+   "log_kappa": [
+    -1.0999999999999999,
+    -0.7999999999999998
+   ]
+  },
+  "min_M_half": 5988782084921.403,
+  "TeV_wino_possible": 0.0,
+  "dN_range": [
+   0.11431695127053144,
+   0.2790941047316242
+  ],
+  "start": [
+   15.0,
+   3.9000000000000004,
+   -1.0
+  ],
+  "predictions": {
+   "m32": 1000000000000000.0,
+   "Z": 3.9000000000000004,
+   "M1": 949157995752.499,
+   "m_vol": 3303069825218.697,
+   "T_R": 681893925.3212322,
+   "D": 309731.7336977839,
+   "dN": 0.18789767652726502,
+   "M_half": 9491579957524.99,
+   "H_over_mvol": 1.5009137246333524,
+   "sqrtF_over_Ms": 9.614007201287114,
+   "baryons": "decay"
+  },
+  "edges": {
+   "log_m32_low": {
+    "edge": 14.88957479596138,
+    "confirmed": true,
+    "set_by": [
+     "L7 baryogenesis"
+    ]
+   },
+   "log_m32_high": {
+    "edge": 15.155404567718506,
+    "confirmed": true,
+    "set_by": [
+     "L4b KK"
+    ]
+   },
+   "Z_low": {
+    "edge": 3.1611295580863956,
+    "confirmed": true,
+    "set_by": [
+     "R10 N_eff"
+    ]
+   },
+   "Z_high": {
+    "edge": 5,
+    "at_range_end": true
+   },
+   "log_kappa_low": {
+    "edge": -1.088758945465088,
+    "confirmed": true,
+    "set_by": [
+     "L7 baryogenesis"
+    ]
+   },
+   "log_kappa_high": {
+    "edge": -0.8129792213439941,
+    "confirmed": true,
+    "set_by": [
+     "L7 baryogenesis"
+    ]
+   }
+  },
+  "verdict": "CLOSED-CONDITIONAL"
+ }
+}

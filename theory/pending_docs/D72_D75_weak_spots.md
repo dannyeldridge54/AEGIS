@@ -28853,3 +28853,16 @@ R2-4: with g_s = 1.155 and sqrt(F)/M_s ~ 10 the verdict can only be CLOSED-CONDI
 Zoom-out (builder): the record already has the inflation-time hold — term 12, the copy + racetrack (D2417/D2418/D2454, CONDITIONAL/RISK): during the roll the volume is NOT held by the LVS barrier, and
  after the hand-over the size is caught with leftover energy 3.4e-4 (k = 3), 1.0e-6 (k = 3, soft racetrack), 5.2e-14 (k = 10) in inflation-height units (D2418, step size checked D2421).
  D2594's phi0 ~ M_P (the standard moduli problem) ignored this. The leftover sets the modulus's starting energy fraction r0 directly. Next: D2600.
+
+## D2600 (CENTRE) — modulus start from v6's own hand-over (PREREG_D2600_HANDOVER_START; DEVIATIONS D1 before running) — all four starts CLOSED-CONDITIONAL
+Scenario S (sequestered). r0 = modulus energy fraction left by the copy -> racetrack hand-over (D2418):
+| r0 | survivors | log m3/2 (confirmed edges, setter) | Z | Delta N_eff | dilution D at median | baryons |
+| 5.2e-14 (k = 10) | 24.3% | 12.672 (flux W0 >= 0.1) - 15.155 (KK) | >= 0.0096 (Y_p/N_eff) — any O(1) Z | 0.134-0.156 | 1 (modulus never dominates) | earlier asymmetry survives |
+| 1.0e-6 (k = 3 soft) | 8.9% | 12.672 - 15.155 | >= 3.170 | 0.114-0.285 | 22 | earlier asymmetry survives |
+| 3.4e-4 (k = 3) | 1.34% | 14.770 (baryogenesis) - 15.155 | >= 3.161 | 0.114-0.279 | 589 | earlier asymmetry survives |
+| 1/6 (phi0 = M_P, reference) | 0.087% | 14.890 - 15.155 | >= 3.161 | 0.114-0.279 | 3.1e5 | decay leptogenesis |
+Reading: with the gradual hand-over (k = 10, the D2418 PASS case) the moduli problem is gone — the volume modulus never dominates, Delta N_eff returns to the negative-space value 0.134 (the D2576 fixed point),
+ the Higgs coefficient Z is unconstrained (Z = 1 allowed), and m3/2 is free over 4.7e12 - 1.43e15 GeV. Gauginos >= 4.8e10 GeV (no TeV wino anywhere). The LVS-barrier objection does not apply during
+ inflation because term 12's copy holds the size (term 12 stays CONDITIONAL/RISK).
+Conditions carried: term 12 (copy + gradual racetrack, D2418/D2454); v6's own baryogenesis (J1, COND) must make the asymmetry; g_s = 1.155 (C13); sqrt(F)/M_s 2.7-9.6.
+Forward statement (replaces D2599's): Delta N_eff = 0.134-0.156 (gradual hand-over) — a sharp prediction from the negative-space engine; larger values (0.11-0.29 with Z >= 3.2) only if the hand-over is fast (k ~ 3).
