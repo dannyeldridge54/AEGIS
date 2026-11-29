@@ -29186,3 +29186,15 @@ What repeats across D2603-D2623 (observed, each backed by a locked run; the whee
 Vortex-lens reading (Danny's frame, not derived): expand (the share grows) -> knee (the mirror / back-reaction pushes back) -> fold (saturation turns it inward).
 Added to: the BALANCE_LEDGER as wheel W4; lexicon terms PW1-PW6 (tokenized for CubeMind).
 Use: every new result is spun against W4 — find its gates, its growth era, its smear factor, then PREDICT its knee and edge and lock them.
+
+## D2625 (CENTRE, Z-mid, W4 used in advance) — the saturation edge predicted exactly; the knee within 20%; one universal curve
+Lock PREREG_D2625_ZMID_EDGE_KNEE.md (predictions written before the run). 22 points: m3/2 1e13, 1e14 x delta 0.025-0.6; s from 0.0023 to 1390.
+G1 EDGE PASS: Delta N_sat = (43/7) Br_a/(1 - Br_a) (10.75/106.75)^(1/3) = 2.858.
+ Engine at s = 101, 361, 1390: 2.846, 2.856, 2.858 (frac 0.9959, 0.9993, 0.9999).
+G2 PASS: monotone in s, never above the edge.
+G3 KNEE PASS (narrow): s_half = 1.384 (1e13) and 1.391 (1e14) vs predicted 1.699 (-18.5%, -18.1%; tolerance 20%).
+G4 SHAPE FAIL (report goal 5%): the parameter-free Pade C_A s/(1 + C_A s/sat) is too soft at the knee; it errs up to -10.9% at s ~ 3. The real curve turns over sooner and saturates harder.
+New (after the data, to lock next): Delta N/Delta N_sat is ONE universal function f(s) of the share alone — the two masses' s_half agree to 0.5% and their frac(s) lie on one curve.
+ Anchors: f(0.073) 0.042, f(0.32) 0.166, f(1.0) 0.409, f(1.63) 0.544, f(4.0) 0.780, f(11) 0.93, f(32) 0.981, f(101) 0.996.
+W4 check: PW4 (knee/edge) predicted the edge with no fitted number — the wheel works as a forecasting tool.
+ PW5: the failed shape goal again marks the knee.
