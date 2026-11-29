@@ -28735,3 +28735,14 @@ Results: pass fraction 46.6% of the (m3/2, Z, phi0) grid; 17.7% with G5 (D <= 1e
  G5: with Z = 1 no phi0 passes at any m3/2 (small phi0 keeps f ~ 1 and dN = 0.269 + 0.134 breaks the window; large phi0 gives D >> 1e3). G5 needs Z > 1 or a baryon asymmetry made at/after modulus decay.
 Verdict (as locked): NOT-CLOSED — three dials (m3/2, Z, phi0) still constrain; none fixed by a derivation yet. Note: an unused placeholder line ("flat = ...") in the script has no effect on the output.
 Reading: the outward push (axion radiation) is curved back by (1) the Higgs coupling Z, which routes the modulus energy into visible matter, and (2) the modulus's own matter-like energy, which dilutes everything made before it decays. Cleanest near-closed point: Z = 1, phi0 ~ M_P, m3/2 >= 1e12 -> Delta N_eff = 0.27 (testable by CMB-S4/Simons Observatory). Next derivations: Z from where the Higgs sits in the geometry (shift symmetry?), and baryogenesis under D ~ 1e8.
+
+## D2589 (CENTRE) — 13-point layered median cascade (PREREG_D2589_CASCADE_13; DEVIATIONS D1 = namespace lookup fix before any output)
+Z input: 1204.2551 — the Z = 1 shift symmetry belongs to D7 Wilson-line moduli; intersection (bifundamental) states break it. Our Higgs is an intersection bidoublet -> Z not fixed by v6 (Z = 1 is NOT derived; H-level only).
+V windows in Delta N_eff (200/200 samples each): D/H 0.0092-0.594; Y_p 0-0.288; N_eff 0-0.286. All dN-independent items pass (none failing).
+Cascade (grid 81 x 121 x 61; survivor %, then medians log m3/2, Z, log phi0/M_P):
+ L1-L4 100% (pre-filled by earlier derivations). L5 baryon room 45.4% (phi0 median -3 -> -4.7). L6 D/H 43.6%. R7 Y_p 18.1% (Z median 1.58 -> 2.35, IQR halves). R8 N_eff 17.85%. R9-R12 17.85% (no further cuts).
+ Without L5: 47.0%, median (11.3, 2.25, -2.5).
+C13: reverse-order cascade reaches the same final set; four-engine forward = backward at the final median; resolution check (41x61x31) within 2%. Verdict: PATTERN.
+Final median point (itself passes all 13): m3/2 = 5.0e11 GeV, Z = 2.38, phi0 = 6.3e-5 M_P, T_R = 6.8 TeV, D = 2.8, Delta N_eff = 0.161, Omega_wino = 0.0078 (sub-dominant; rest of DM elsewhere), n_s = 0.97274, M_s = 6.75e15 GeV.
+Pattern: only three of the 13 layers cut, and they come one from each end plus one trim — early side L5 (baryon room) fixes the starting displacement phi0; late side R7 (helium) fixes the Higgs coupling Z; L6 (deuterium) trims the low edge. The other ten are already satisfied by the derivations upstream. The field's open freedom is now (m3/2 along its IQR 1.75 dex) with Z ~ 2.4 +- 0.4 and phi0 ~ 1e-4 M_P.
+Prediction carried: Delta N_eff ~ 0.16 (median), testable by Simons Observatory / CMB-S4 (sigma ~ 0.03-0.05). Next: derive Z (intersection-Higgs coupling to the volume modulus) and phi0 (why the volume starts ~1e-4 M_P from its minimum — e.g. inflation with the modulus held near its minimum).
