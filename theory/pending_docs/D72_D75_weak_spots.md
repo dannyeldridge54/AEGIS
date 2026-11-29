@@ -26183,3 +26183,27 @@ or a start that is already inside the basin of the knot.
 | C (size free, start t = -2) | 174+ | RUNAWAY, same track as A and B | y = 2000, t = 7.6, F = 0.336 | r = 1.0e-3, n_s = 1.023 |
 | A with the scheme constant c = 5 | 158+ | RUNAWAY, same track | same end | r = 7.3e-4, n_s = 1.019 |
 All four free-size cases join one track and run out; the constant c does not change that. Verdict of D2399 (FAIL) unchanged.
+
+## D2401 (29 Nov 2026) — step back while D2400 runs: WHY the lower plateau sits at 1/3 — in the large-size corner the joint function is our own potential plus a constant [CENTRE, ARGUMENT by hand from the lattice sum + three numbers already on file; no new run; to be tested under lock]
+**Argument.** In the corner where the third lattice direction is long (t -> minus infinity; by nu = 1/(coupling x volume^2), D2399, that is the LARGE-
+torus corner), the lattice points with m3 = 0 dominate the sum and E(joint) = nu^(-1/2) x E(S, 3/2) + corrections. Then ln E = ln E(S,3/2) - t/2, the
+size's slope is the constant -1/2, and with the coset metric
+    F(joint) = F(our single-field potential)(S) + 1/3 + corrections.
+So in that corner (i) the coupling sees exactly our potential, (ii) the size feels NO force at leading order — it contributes a constant, (iii) the
+constant 1/3 does not vanish at the knots.
+**Numbers already on file that fit.** D2398: on the knot lines at t = -8, F = 0.380 and 0.379 (prediction 0 + 1/3 = 0.333; the excess 0.047 is the
+size of the correction there). Plateau at fixed size tends to 4/3 = 1 + 1/3. D2399: the runaway track ends at F = 0.336 — the same 1/3, reached in a
+mirror-image corner (two directions short instead of one long; the lattice's own symmetry maps one to the other [my reading, not checked]) with the
+inner coupling-like field sitting at ITS knot.
+**What this explains.** The runaway of D2399 is not a new plateau unrelated to ours: it is "our potential at its zero, plus the 1/3". The field found
+the place where the inner potential vanishes and then drifts along the direction that has no leading force.
+**What it costs.** (a) The joint function never reaches zero energy in the large-size corner: the end of our inflation would sit at one third of the
+inflation height, not at zero — no graceful exit there. (b) [hand estimate] with the constant added the plateau is 4/3 high and the slope unchanged,
+so r would be (3/4)^2 x 4.2e-4 = 2.4e-4 in that corner, not 4.4e-4.
+**What it suggests (pattern, not result).** The 1/3 is exactly the size's kinetic weight (the 1/3 in dt^2/3) times its slope squared. A term that
+removes the size's leading slope — i.e. the right power of the volume multiplying the whole function, which is what going from string units to the
+four-dimensional units does — would delete the 1/3 and leave precisely our single-field potential with the size flat at leading order. That frame
+factor was NOT included in D2398-D2400 (the eight-dimensional function was used as it stands). This is the first thing to check.
+**Owed (one locked run):** (1) F(joint) - F(single) - 1/3 against t at four points (does it fall to zero as t -> minus infinity, and how fast);
+(2) the same test with the function multiplied by nu^(+1/2) (the candidate frame factor): is F then equal to our potential in the corner, and what
+does the size feel at next order.
