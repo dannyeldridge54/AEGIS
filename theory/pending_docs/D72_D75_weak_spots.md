@@ -28006,3 +28006,20 @@ Requirement (D2516/D2517) 0.12 with the D/H-Y_p-N_eff window 0.04-0.29 (D2515): 
 **Reading.** With f_vis = T, v6's size modulus gives Delta N_eff of the right size automatically for the natural cases; it is a PREDICTION band ~0.1-0.25 once n and whether gauginos are lighter than m_s/2
 are fixed by the construction. (The axion-width normalisation for general n is the remaining flag.)
 Sources: arXiv:hep-ph/0602081, arXiv:1208.3562.
+
+## D2520 (29 Nov 2026, v6 step V3, first part) — the magnetised-D7 rules from the source: single-torus flux is NOT supersymmetric; and two corrections follow (D2508b, D2509a) [CENTRE, LITERATURE + reasoning; 1 fetch]
+Source: hep-th/0406092 (Lust-Reffert-Stieberger), T6/(Z2xZ2) with O3/O7: D3 tadpole (2.28) N_flux + N_D3 + (2/((2 pi)^4 alpha'^2)) sum_i sum_a N_a^i m^j m^k int F ^ F = 32 (flux-free form (2.13));
+D7_i tadpoles (2.14) 2 sum_a N_a^i m^j m^k = -32 for each i; mirrors (m^i, m^j) -> (-m^i, -m^j) counted by the factor 2; SUSY for a magnetised D7 (2.17): f^i / Im T^i = -f^j / Im T^j; V_D = 0 when tadpoles
+and (2.17) hold; relative angle (3.16) theta^j_ab = (1/pi)[arctan(f_b^j/Im T^j) - arctan(f_a^j/Im T^j)].
+**Finding 1 (V3, SUSY).** (2.17) forbids flux on ONE torus only: f^i != 0 with f^j = 0 gives a non-zero FI term ~ f^i / Im T^i. So D2509's visible stacks (single-torus fluxes) are not supersymmetric; their
+D-term sits at the string scale and could only be absorbed by vevs of fields charged under the visible U(1)s (quark / doublet sector) — not acceptable. Any SUSY fluxed D7 has f^i f^j < 0, so |f^k f^l| >= 1
+and its S-coefficient is non-zero.
+**Finding 2 (it does not matter — and D2508a was wrong).** D2467's "hidden must be ~25x steeper" argument assumed the visible coupling is PURELY proportional to the rolling field (no constant part, true
+for the Z6' SU(3) stack, A = 0). With D7s the visible coupling has the Kahler offset: 1/alpha_vis = Re T_vis + |f f|_vis y. Then the visible slope is harmless: v5's f_vis = T_vis + 9S gives 1/alpha_vis ~ 17 + 7.8 = 25
+at rho and ~17 + 32 = 49 at y_end — the visible sector is just weaker during inflation, while the hidden (pure m S, no offset, or a small T_hid) reaches strong coupling at the end exactly as D2424-D2454
+modelled. The switch-on works for (a) as written.
+**Corrections.** D2508b: D2508a is WITHDRAWN — v5's f_vis = T + 9S does not break the switch (the ratio argument needs A = 0); D2508's original row for (a) stands. D2509a: postulate (d)'s d2 ("flux on one torus
+so f_vis = T") is withdrawn — not supersymmetric and not needed. (d) becomes (a)'s visible sector (v5, SUSY fluxes on both tori, f_vis = T + 9S) + the F-theory reading of tau + the hidden SU(4) switch;
+the toy "I_ab = 3 from single-torus flux" is withdrawn (v5's three families come from flux 9 / M = 4, C7).
+**What survives in (d).** The visible D-term along the roll stays ABSENT for SUSY fluxes: (2.17) involves only the Kahler moduli Im T, not tau, so the visible branes stay supersymmetric all along the roll
+(no D2486-type cost). D2518/D2519's Delta N_eff source survives (the size modulus is still in f_vis). The v6 engine point (D2517) is unaffected (it used alpha_s, Delta N_eff only).
