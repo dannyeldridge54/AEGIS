@@ -28522,3 +28522,16 @@ alpha_D). So the dark side can take the winos only if they arrive BEFORE X freez
 **Where the two engines interweave.** The interweave condition itself is easy (delta ~ small splitting of the linking strings, as D2374 found); the constraint that binds both sides is
 TIMING: the visible side's late decays (gravitino at 33 MeV) are too late for the dark side. A heavier gravitino (>~ 2e6 GeV) fixes the dark side and D2562's gravitino channel at once, but
 moves an AMSB wino to ~5 TeV (out of the 0.687 TeV forward test).
+
+## D2564 (29 Nov 2026) — third engine, the layer beyond the dark photon ("negative space", Danny 09:18): linking the dark photon's strings to a massless hidden layer psi removes D2563's CMB killer for every point, and that layer's own radiation gives Delta N_eff = 0.134-0.138 — right where the engine wants it (~0.12) — if the dark sector decoupled above the superpartner masses [CENTRE, COMPUTED; PREREG_D2564_NEGATIVE_SPACE_ENGINE; tools/rings/negative_space_d2564.py]
+Reading: negative space = massless states psi linked only to the dark photon (A' -> psi psi with coupling alpha_N). Then A' -> e+e- is a fraction f_e = alpha eps^2/(alpha eps^2 + alpha_N) of its
+decays: on all 358 D1-D3 points of D2563 and every alpha_N = 1e-6..0.1, the CMB injection drops below the Planck limit (all 3938 combinations pass D4).
+The cost is dark radiation, computed by entropy counting (dark sector A' + X + psi decoupled at g_vis,dec, later heating psi): Delta N_eff = 0.370 / 0.380 (decoupling with the SM count,
+g = 106.75; FAIL, above 0.29) and **0.134 / 0.138 (decoupling above the superpartners, g = 228.75; inside the window, near the engine's preferred 0.12)**, for one / two Weyl psi.
+Verdict (lock): NEGATIVE-SPACE-FIT.
+**What it means.** The three engines interweave: the visible side needs extra radiation, the dark side needs somewhere to dump its annihilation energy, and the negative-space layer does
+both at once — its radiation IS the extra radiation, with the right size if the dark sector decoupled early (above ~TeV superpartners). That is a candidate source for Delta N_eff that does not
+use the volume modulus at all.
+Caveats (flagged): (1) the modulus decay also makes radiation (D2562: 0.15-0.22) and, if it dominates and reheats only the visible side, it DILUTES the dark layer's contribution — the two
+sources cannot both be counted at full strength; which history holds needs the modulus mass (still open after D2559); (2) entropy counting assumes instant decoupling and no dark-sector
+number changes beyond those listed; (3) psi is new matter not yet placed in the brane geometry (a fourth stack or a closed-string sector). Interpretation of "negative space" is mine.
