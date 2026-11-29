@@ -28122,3 +28122,13 @@ DM home narrowed to "a small off-plane piece of the filler sector".
 ## D2531 (29 Nov 2026, pp — V11) — v6's forward lock written and hashed (12 predictions, two new: Delta N_eff 0.08-0.25 and no light chiral visible-hidden exotics); the fit card is D2517 [CENTRE, LOCK]
 field_tests/rules/PREREG_D2531_FORWARD_v6.md (+ .sha256). The fit card for v6 is D2517's engine point (every goal met, no fitted threshold, Delta N_eff = 0.12). V11: DONE for the fit card + forward lock
 (GOALPOSTS steps 3-4), CONDITIONAL on V3's open items (vector-like masses, full spectrum).
+
+## D2532 (29 Nov 2026, pp — V6, can tau roll in F-theory?) — the condition is LOCAL 7-brane cancellation: where each O7 carries its own four D7s, tau is constant over the fold and is a genuine, flat 4D modulus that our potential can lift; v6's stacks break that locally [CENTRE, REASONING; standard F-theory facts from memory (Sen's orientifold limit; Dasgupta-Mukhi constant coupling), flagged]
+Standard facts: in Sen's weak-coupling limit, an O7-plane with four D7-branes on top (an SO(8) / Kodaira I0* fibre) cancels the 7-brane charge LOCALLY, the axio-dilaton is then CONSTANT over the base and its value is a free
+modulus (any tau); moving D7s off the O7s makes tau vary over the base (monodromy) [from memory]. Constant-coupling F-theory also exists at tau = rho and i, with E6/E7/E8-type fibres (Dasgupta-Mukhi, D2327/D2497).
+**For v6.** (1) A rolling tau in 4D needs tau to be a modulus, i.e. constant over the fold: v6's filler sector (D2529) should sit as four D7s per O7 wherever possible. (2) The visible U(4), the two SU(2)s and the hidden U(4)
+sit away from the O7s (they carry flux or are moved), so locally the cancellation is broken near them and tau varies there — at weak coupling this is a small, local backreaction (the Sen-limit picture), but near tau = rho
+(g_s ~ 1) the local profile is O(1) [reading]. (3) So the F-theory statement v6 needs is: "tau = constant modulus except near the visible/hidden stacks, with the 4D field = its asymptotic value", which is the standard
+orientifold-limit treatment — and it is exactly where control at rho (V7) and the rolling (V6) meet: at the end of the roll the fold must become a constant-coupling configuration at rho (E6-type fibres where colour sits, D2327).
+**Status.** V6 sharpened, not solved: a construction needs (i) local 4-per-O7 cancellation for the fillers, (ii) the flux-carrying stacks' local tau profile kept small during the roll, (iii) at rho, the transition to a
+constant-coupling fibre. None of the three is computed.
