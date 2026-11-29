@@ -27736,3 +27736,16 @@ rolls" are the same kind of object there; (3) O(1) coupling at rho is generic an
 construction; C14 (F-theory description at rho): candidate host D2327 (no inflation sector in it). Owed: whether the fibre's tau can ROLL in F-theory (moving 7-branes / complex
 structure of the elliptic CY4) on the scale of inflation, and the IIA-Z6' results of tonight (D2453-D2495) have no direct F-theory dual stated — they belong to branch (b).
 Sources: arXiv:1603.01639, arXiv:1409.8295 (via D2327).
+
+## D2498 (29 Nov 2026, pp) — can the F-theory fibre tau ROLL? The closest published inflation in F-theory (Grimm) keeps tau's complex structure fixed by flux and inflates an AXION, preferring strong coupling [CENTRE, LITERATURE; 1 search + 1 fetch]
+Source: arXiv:1404.4268 (T. W. Grimm, "Axion inflation in F-theory"): the inflaton is an axion (real part of G^a, from harmonic three-forms; IIB two-form axions and 7-brane Wilson lines),
+not a 7-brane deformation; the fourfold's complex-structure moduli z^k "are stabilized by background fluxes"; tau varies over the base and f^2 ~ (1/V_b) int (Im tau)^-1 J_b ^ w~^2 is
+LARGE where Im tau is small (strong coupling, e.g. at exceptional points on GUT stacks); V(theta) = Lambda0^4 + sum Lambda_n^4 (1 - cos(n theta/f)) (natural inflation, no plateau);
+weak coupling is "the problem, not the solution" for large f.
+**For v4 (branch (a) in F-theory, D2497).** (1) The published route does not roll tau's modulus; it keeps complex structure flux-fixed and rolls an axion — opposite to v4, whose inflaton is
+the SAXION (Im tau or Im U) on an Eisenstein plateau. (2) But it supports two v4 features: strong coupling is where F-theory physics wants to be, and the coupling-dependent decay constant ties
+the axion sector to Im tau (cf. our axion rows). (3) No published F-theory construction found (this search) in which the fibre's tau rolls from large Im tau to rho on an Eisenstein plateau —
+that remains v4's own postulate on branch (a), as FORK-S already said ("S frozen only AFTER inflation is not a known construction").
+**Status.** C14 unchanged (host for the knots, no inflation sector); branch (a)'s rolling-tau stays a POSTULATE. Next cheap check would be the D7-brane-moduli inflation literature
+(1405.0283: fluxbrane / axion monodromy) for a saxion-type 7-brane inflaton.
+Sources: arXiv:1404.4268.
