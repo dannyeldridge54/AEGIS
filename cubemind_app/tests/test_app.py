@@ -256,3 +256,9 @@ def test_tuner_keeps_only_safe_faster_settings(tmp_path):
         assert bad                                                   # ... is caught by the frozen reference
     finally:
         tools.SETTINGS.clear(); tools.SETTINGS.update(before)
+
+def test_pictures_are_drawn_from_numbers():
+    from cubemind_app.core import pictures
+    s = pictures.field_svg(); assert s.startswith('<svg') and s.count('<rect') > 100 and 'rho' in s
+    t = pictures.trajectory_svg([{'day': '2026-11-28', 'checks': 10, 'pass_share': 0.9}, {'day': '2026-11-29', 'checks': 12, 'pass_share': 1.0}])
+    assert '<polyline' in t

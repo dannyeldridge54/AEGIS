@@ -51,6 +51,10 @@ def make_handler(app):
             if self.path == '/api/approvals': return self._send(200, {'approvals': st.approvals_with_outcome()})
             if self.path == '/api/toolkit' and app.get('toolkit'): return self._send(200, app['toolkit'].export())
             if self.path == '/api/plan': return self._send(200, app['plan']())
+            if self.path == '/api/picture/field.svg':
+                from cubemind_app.core import pictures; return self._send(200, pictures.field_svg().encode(), 'image/svg+xml')
+            if self.path == '/api/picture/trajectory.svg':
+                from cubemind_app.core import pictures; return self._send(200, pictures.trajectory_svg(st.trajectory(14)).encode(), 'image/svg+xml')
             self._send(404, {'error': 'not found'})
         def do_POST(self):
             ok, who, why = self._auth()

@@ -82,8 +82,8 @@
   {
    "n": 14,
    "what": "A local picture-maker for the picture role",
-   "state": "later",
-   "how": "none chosen yet"
+   "state": "running",
+   "how": "model-free: draws its own computed numbers as pictures (the potential over the home region with the knots; daily pass share); an image model stays optional"
   },
   {
    "n": 15,
