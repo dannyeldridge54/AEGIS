@@ -28623,3 +28623,6 @@ Links to the engines: the dark photon's link to negative space (D2564) and the s
 H-D2572 addendum (Danny 09:54): the layer order as he sees it — dark photon field | quantum | scalar | photon field (read "proton" as photon, speech), with negative space beyond the dark-photon end
 and the positive-space layer (D2575) beyond the photon end. Engine mapping (mine): negative space (psi, D2564) | dark photon (D2563) | quantum/string layer (the E(tau,3/2) string sum, D2568) |
 scalar (inflaton tau + moduli) | photon / visible fields (U(1)_Y ...) | positive space (loop-type layer, D2575, running).
+H-D2572 addendum 2 (Danny 09:55): the human mind / observer point sits collapsed at the CENTRE of the layered field (between the dark end and the light end). Placement: the record's D2364
+reading ("you are here": the thread's start as the observer's position) and the checklist rows O3/O6 (measurement, arrow of time: X). In the layer table the centre falls between the quantum
+(string) layer and the scalar layer — where the roll ends at rho. Kept as an interpretation; no engine tests it.
