@@ -31,10 +31,12 @@ def obj(p):
     val = -(tg - 100*len(u))
     if val < best.get('val', 1e99): best.update(val=val, p=list(map(float, p)), unmet=u, target=tg)
     return val
-def cb(xk, convergence=None): return bool(best.get('unmet') == [])
+RESF = os.path.join(H.AEGIS, 'field_tests/results/d2513_goal_search_progress.json')
+def cb(xk, convergence=None):
+    json.dump(best, open(RESF, 'w'), indent=1, default=float); return bool(best.get('unmet') == [])
 bounds = [(-8, -5), (8, math.log10(4e9)), (math.log10(0.3), math.log10(3)), (-1, 1)]
 E0 = H.evaluate(dict(H.ADOPTED)); start = dict(unmet=unmet(E0), target=E0['target'], local=E0['local'].get('N1 nuclear'))
-res = differential_evolution(obj, bounds, seed=2026, popsize=15, maxiter=200, callback=cb, polish=False, tol=1e-10)
+res = differential_evolution(obj, bounds, seed=2026, popsize=8, maxiter=8, callback=cb, polish=False, tol=1e-10)
 p = best['p']; Eb, tgb = run(p)
 need = {}
 ad = [math.log10(H.ADOPTED['C']), math.log10(H.ADOPTED['T_R']), math.log10(H.ADOPTED['s_m32']), 0.0]
