@@ -186,8 +186,8 @@
 | I14 | Initial conditions / measure / eternal inflation | — | X |
 | I15 | Trans-Planckian modes | — | X |
 | I16 | Full perturbation spectrum by exact mode integration (not slow-roll) | done for D = 10, 6 | HAVE |
-| I17 | Two-field effects (axion direction Re τ during inflation) | computed | UNTESTED |
-| I18 | Preheating / end of inflation at rho | computed | UNTESTED NEW |
+| I17 | Two-field effects (axion direction Re τ during inflation) | computed | HAVE — tested and locked (D1605: x = 1/2 is a ridge only for 0.95 < y < 1.9, in the last e-fold; D2315) |
+| I18 | Preheating / end of inflation at rho | computed | CONSTRAINT recorded (D2315): inflaton decay must be weaker than gravitational strength (v4's D7 channel satisfies it) |
 
 ## J. Thermal history
 
@@ -250,7 +250,7 @@
 | ID | Item | Target | Standing |
 |---|---|---|---|
 | M1 | Equivalence principle (MICROSCOPE) | |η| < 1e-15 *file* | COND (thread sequestered) |
-| M2 | Composition-dependent WEP per model | — | UNTESTED |
+| M2 | Composition-dependent WEP per model | — | passes trivially IF the dark-energy thread couples to the dark baryon only (D2367, as Q17); open otherwise |
 | M3 | PPN γ (Cassini), β; perihelion; Shapiro delay | |γ-1| < 2.3e-5 *file* | COND |
 | M4 | Lunar laser ranging, Nordtvedt effect, Ġ/G | bounds | SM expected |
 | M5 | Short-range inverse-square law (~50 μm) | bounds | LIMIT-OK (heavy moduli) |
@@ -270,7 +270,7 @@
 
 | ID | Item | Standing |
 |---|---|---|
-| N1 | Stellar cooling (Sun, red giants, horizontal branch, white dwarfs) vs axion-photon and dark-photon couplings | UNTESTED |
+| N1 | Stellar cooling (Sun, red giants, horizontal branch, white dwarfs) vs axion-photon and dark-photon couplings | LIMIT-OK — dark-photon part (D2383) and axion part by seven orders or more (D2386) |
 | N2 | SN1987A energy loss | UNTESTED |
 | N3 | CAST / helioscope and haloscope limits for the photon-axion | LIMIT-OK expected (m ~ 1e-33 eV) |
 | N4 | Axion isocurvature and quality of every axion in the model | UNTESTED |

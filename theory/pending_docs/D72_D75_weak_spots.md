@@ -27048,3 +27048,5 @@ at M_Z (arXiv:2609.09262, footnote 2), with the same caveat for our high-scale Z
 that sourced 0.6678, so the "from memory" flag is now backed by the record's source. Nothing new in D2449 except the code check; the table row was stale, not untested.
 
 - Hints loop tick 26 (29 Nov 08:06Z): record sync, no search. Checklist table rows I4, I7, I13, J6 still said UNTESTED although Batch A (D2315) had settled them; table updated from the record (I7 also notes the copy, D2423/D2438). Lesson from D2449a applied: grep the record before any row.
+
+- Hints loop tick 27 (29 Nov 08:13Z): record sync continued, no search. Table rows I17 (D1605/D2315), I18 (D2315 constraint), N1 (D2383 + D2386: fully closed), M2 (D2367, as Q17) were settled in the record; table updated. Truly untested in the table now: C3, C4, D5 (need v4 brane configuration), N2 (SN1987A edge at 0.3 GeV), N4 (axion quality/isocurvature).
