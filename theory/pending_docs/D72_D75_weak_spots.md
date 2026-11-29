@@ -27251,3 +27251,20 @@ a kappa = pi |X1| / 4, and the switch-on (energy growing toward the end of the r
 D2454's two cases are |X1| = 4 and 2. The 4 pi normalisation question (D2456-D2458) still applies to U.
 **Status.** Term 12 CONDITIONAL; condition restated: a fractional hidden SO/Sp(6) stack on Z6' with X1 = -(3 to 5) (U-coefficient), plus the absolute
 normalisation of U in f.
+
+## D2461 (29 Nov 2026, pp) — our own Z6' builder on the published SM: the hidden stack couples ONLY to the shape; and the visible SU(2) stack's SUSY pins the shape [CENTRE, ENGINE read-out (tools/seed/z6p.py, D2147 control model) + reasoning; no search]
+**Record first (D2460a lesson).** D2147 already built Gmeiner-Honecker's Z6' SM (0708.2285 table 13, lattice ABa, varrho = 1/4) in tools/seed/z6p.py; the control
+checked tadpoles and chirality, not the SUSY function. Bulk coefficients (stored doubled, x = 2 Pi; ratios unaffected): a (0,0,1,-1), b (3,0,3,0), c (1,1,0,0),
+d (0,0,3,-3), e (0,0,3,-3) as (P, Q, U, V).
+**Read-out (arithmetic in code).** Using the builder's calibration line (P + Q) - (2/3) varrho (V - U) > 0 as the cycle volume (S-like part P + Q, shape part
+-(2/3)(V - U) per unit varrho) [reading: the volume is the gauge coupling up to the overall dilaton factor]:
+a: 0 | 1.33; b: 3 | 2.0; c: 2 | 0; d: 0 | 4.0; e: 0 | 4.0.
+So the hidden stack e (and d) has NO S-like part: its whole tree coupling is the shape term, coefficient 4 (builder units) — the same thing 0806.3039 says
+(couplings depend on complex structure), now seen on a concrete model, and the U-term switch-on D2460a needs exists in print with |coefficient| = 4.
+**Tension found.** Only stack b (the SU(2)) has U + V != 0, so only its SUSY condition involves varrho: (P - Q)/(2 varrho) = U + V. The Z6' untwisted complex
+structure is varrho on T3 — v4's single rolling shape (D2460a). So at the end of our roll varrho must land on b's SUSY value, and during the roll b's D-term
+(angle mismatch, an FI-like term) is non-zero and adds to the potential [reasoning, not computed].
+**Tool flag.** The builder's susy_ABa gives varrho = 1/2 for b, not the published 1/4 — a factor-2 transcription or convention error in the SUSY line, never tested
+(the D2147 control did not check it). The shape-part coefficients above carry that factor too. To fix before any number from it is used.
+**Status.** Term 12 CONDITIONAL; two new items: (i) map varrho to our y and fix the builder's SUSY line against the published 1/4; (ii) the visible D-term
+during the roll.
