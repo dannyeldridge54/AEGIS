@@ -536,3 +536,21 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2448: a kappa 2-4 all pass both rules; widest n_s margin at a kappa 3 (n_s -0.00107, r +5.4%); window = dual Coxeter 3-6 (one flux unit) or 6-12 (two) - contains v4's group sizes. D2446/D2447: chirality met by a parallel separated stack; v4's brane list still to be written. Untested rows left: C3, C4, D5 (all need that list).
 - D2452: tilt refit with copy + racetrack - ABSORBED (C +23%, r +7.6% at fixed n_s, running -7e-5); no new dial; r prediction rises ~8% if term 12 is realised this way (recorded before new data).
 - Hints loop (29 Nov 05:28-09:55Z) ended: research ticks stopped after two NULLs; remaining untested rows C3, C4, D5 need v4's explicit brane configuration; term 12 open items: that configuration and the copy's home at order 3/2.
+
+## v6 READINESS (added 29 Nov 2026, 07:35 — Danny: "is it fully derived ... what other steps until the figure is ready to present"; equation: bridge/UFE_EQUATION_v6_2026-11-29.md)
+**Honest standing:** v6 is NOT fully derived. It is fully TAGGED: maths/knots DERIVED; the function has two candidate origins (species scale, brane tensions); the hold, threshold and control are
+CONDITIONAL; tilt C, plateau height, lepton/neutrino/quark inputs are FITTED/INPUT; Delta N_eff is a REQUIRED number with a computed source band (D2519). Every engine goal is met (D2517).
+| # | Step to "ready to present" | Status (29 Nov 07:40) |
+| V1 | Every engine goal met with no fitted threshold | DONE (D2517) |
+| V2 | Delta N_eff source computed | DONE as a band 0.08-0.43, window met for 4/6 cases (D2519); fix n and gaugino masses -> one number |
+| V3 | Tadpoles, orientifold images, hypercharge, K-theory for v6's brane stacks (magnetised 7-branes / F-theory) | OPEN — needs a magnetised-brane builder (our IIA builder needs T-dualising) |
+| V4 | Tilt C's size and sign from the tension leftover | OPEN (D2511: function forced, sign open) |
+| V5 | Plateau height V_inf (sets A_s) from the construction | OPEN (INPUT in v5 and v6) |
+| V6 | F-theory construction with a rolling fibre tau on the plateau | OPEN (none in print, D2498) |
+| V7 | Control at rho (F-theory geometric description for OUR fold) | CONDITIONAL (D2497) |
+| V8 | Engine fitter at second-order slow roll (r agreement to 5%) | OPEN (D2510 lesson) |
+| V9 | Flavour inputs (Koide, quark spurion, neutrino fluxes) from v6's brane geometry | OPEN (inputs in v5) |
+| V10 | Dark sector re-homed without SU(12) (C19), consistent with v6's hidden SU(4) | OPEN |
+| V11 | One fit card regenerated (GOALPOSTS step 3) and forward predictions locked incl. Delta N_eff (step 4) | OPEN — after V3 |
+| V12 | Independent referee pass on v6 (fresh context) | OPEN |
+

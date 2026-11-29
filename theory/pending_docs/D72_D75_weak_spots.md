@@ -27993,3 +27993,16 @@ the size modulus appears directly in the visible gauge kinetic function, so it d
 c = 1 -> kappa ~ 0.07, Delta N_eff ~ 0.23; c = 2 -> 0.04, ~ 0.13. The requirement 0.12 (D2516/D2517) needs kappa = 0.036, i.e. c ~ 2.2 with n_H Z^2 = 2. So (d)'s own brane sector naturally makes
 Delta N_eff of the size required — the same move (f_vis = T) that fixed the switch-on also sets the dark radiation small but non-zero. [Estimate; the gauge-boson width coefficient c is the number to compute.]
 Sources: arXiv:1208.3562.
+
+## D2519 (29 Nov 2026) — D2518's width coefficient computed from a published formula: v6's Delta N_eff lands at 0.08-0.43, the D/H window 0.04-0.29 holds for 4 of 6 cases [CENTRE, LITERATURE + arithmetic in code; 1 search + 1 fetch]
+Source: hep-ph/0602081 (Endo-Hamaguchi-Takahashi), eq. 8: Gamma(X -> gg) = (N_G/128 pi) d_g^2 m_X^3/M_P^2, N_G = 12 (MSSM); eq. 9 for K = -n log(X + Xbar), f = X: d_g = 2/sqrt(n); eq. 27 the gaugino
+channel equals the gauge one (total N_G d_g^2/64 pi) when open. Axion channel 1/48 pi and Higgs 2Z^2/48 pi as in 1208.3562 (Z = 1) [that paper's normalisation for its volume modulus, used here for all n — flagged].
+kappa = Gamma_axion / Gamma_visible, Delta N_eff = 3.12-3.48 kappa (1208.3562 eq. 23):
+| n (K = -n ln) | gauginos open? | visible/axion | Delta N_eff |
+| 1 | no / yes | 20 / 38 | 0.16-0.17 / 0.08-0.09 |
+| 2 | no / yes | 11 / 20 | 0.28-0.32 / 0.16-0.17 |
+| 3 | no / yes | 8 / 14 | 0.39-0.43 / 0.22-0.25 |
+Requirement (D2516/D2517) 0.12 with the D/H-Y_p-N_eff window 0.04-0.29 (D2515): met for n = 1 (both), n = 2 (gauginos open), n = 3 (gauginos open); n = 2 / 3 without gauginos too large.
+**Reading.** With f_vis = T, v6's size modulus gives Delta N_eff of the right size automatically for the natural cases; it is a PREDICTION band ~0.1-0.25 once n and whether gauginos are lighter than m_s/2
+are fixed by the construction. (The axion-width normalisation for general n is the remaining flag.)
+Sources: arXiv:hep-ph/0602081, arXiv:1208.3562.
