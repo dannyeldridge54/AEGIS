@@ -28894,3 +28894,16 @@ R4-1: for T_R > T_rh (top rows) the axion share is r (T_rh/T_R)^{4/3}; the code'
  r_eff is defined as the matter-extrapolated fraction at T_rh. R4-2: the share switch at ratio = 1 is conservative; no r_max sits near it. R4-3: T_rh band 3.7e8-8.9e8 -> r_max band ~ +-0.2 dex.
  Concrete form of the structural requirement (R3-2): r ~ dphi^2/(6 M_P^2), so the LVS and racetrack minima must differ by <~ 0.01 M_P (m3/2 ~ 5e12) to ~0.7 M_P (m3/2 ~ 1.4e15) for Z = 1. Quantum floor with the copy's mass ~2e-13 (FLOOR-OK either way).
 Supersessions: the CLOSED / CLOSED-NATURAL verdicts of D2595 and D2598, and D2599's CLOSED-CONDITIONAL, are SUPERSEDED by the D2601 requirement statement. The referee chain on D2585-D2601 is balanced (rounds 1-4).
+
+## D2602 (CENTRE) — one post-inflation potential: racetrack (term 12) + two-term LVS-type hold, derived and run (PREREG_D2602_CENTRE_JOINT_POTENTIAL) — DERIVED-PASS
+A/B: at D2418's strength the racetrack gives the volume m_rt = 1.33e16 GeV (> M_KK). Inside 4D control needs sigma <= 0.0116 (M_KK(a) = 1.43e15) or <= 0.136 (M_KK(b)).
+C (engine, D2418 code unchanged, k = 10, h = 0.1): sigma = 1e-2 -> caught at s = 3.27499 (miss -0.0002%), leftover 1.36e-12; sigma = 1e-3 -> miss -0.0018%, leftover 1.33e-14 (below the copy's quantum floor 2.6e-14:
+ floor-limited). r_eff = leftover x 1.6e5 <= 2.2e-7 (sigma 1e-2) / 2.1e-9 (1e-3) vs the D2601 bound 1.8e-5 (m3/2 5e12) ... 8.6e-2 (1.4e15): passes everywhere by >= 80x.
+D: the racetrack curvature dominates (m_rt^2 >> m_2t^2), so the joint minimum sits at the racetrack minimum; a dictionary misalignment of the two minima is tolerated up to |delta| >= 4.7e3 in ln s
+ (far beyond the scanned |delta| <= 3) -> the energy-fraction requirement is met for any alignment.
+Physical reading: after inflation the volume is held by the softened racetrack (m_rt = 4.2e14 - 1.3e15 GeV), not by the LVS piece; the modulus is heavy, decays early, and never dominates. The ladder's
+ m_vol = 0.348 m3/2/sqrt(Vol) is replaced by m_rt (heavier -> only safer). The remaining condition moves to the dictionary: the racetrack minimum must sit at the string-scale volume,
+ lambda s* = Vol^{2/3} = 497 (lambda = 152), or M_s and the tilt C move.
+Caveats: sigma = 1e-2 oscillation period (~0.03 e-folds) is below the solver's max step 0.05 (same class as D2418's caveat; D2421 found such cases resolved, not re-checked here); term 12 itself stays CONDITIONAL;
+ the racetrack strength window 1e-3 <~ sigma <~ 1e-2 (lower end tested only to 1e-3).
+Verdict: DERIVED-PASS — the modulus-sector requirement of D2601 is met by v6's own hold once the racetrack is softened into the 4D window. Open: the dictionary condition (s* <-> Vol 1.11e4), term 12, J1, g_s, sqrt F/M_s.
