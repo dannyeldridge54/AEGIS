@@ -319,3 +319,14 @@ def test_chat_numbers_traced_to_records():
     src = 'Plateau coefficient 7.2983 (DERIVED). r = 0.0035. In 2026 there were 3 knots.'
     assert check_numbers('It is 7.298, and r is 0.0035, as of 2026; 3 knots.', src)['ok']
     c = check_numbers('It is 7.4512 and n_s is 0.9649.', src); assert not c['ok'] and '7.4512' in c['unsupported'] and '0.9649' in c['unsupported']
+
+def test_outer_miner_files_leads_on_open_items(tmp_path):
+    from cubemind_app.core.toolkit import Toolkit
+    from cubemind_app.core.geometry import Catalog
+    from cubemind_app.core import outer
+    tk = Toolkit(PACK); st = Store(tmp_path / 'a.sqlite'); c = Catalog(tk, st); urls = []
+    feed = ('<feed xmlns="http://www.w3.org/2005/Atom"><entry><id>http://arxiv.org/abs/2611.00001v1</id><title>Racetrack stabilisation of the volume modulus</title>'
+            '<summary>We hold the volume with a racetrack and a plateau potential; dark energy carrier late thread.</summary><published>2026-11-20T00:00:00Z</published></entry></feed>')
+    m = outer.Miner(st, tk, c, get=lambda u: urls.append(u) or feed)
+    for _ in range(len(m.open_items())): m.step()
+    assert urls and 'export.arxiv.org' in urls[0] and m.open_items() and st.papers()

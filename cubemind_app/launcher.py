@@ -58,6 +58,8 @@ class App:
         if self.toolkit is not None:
             from cubemind_app.core.geometry import Catalog
             self.oncall.catalog = Catalog(self.toolkit, self.store); self.oncall.ledger = self.ledger
+            if self.cfg.get('outer_miner', True):
+                from cubemind_app.core.outer import Miner; self.miner = Miner(self.store, self.toolkit, self.oncall.catalog); self.miner.start()
         self.oncall.start()
 
     def health(self):
@@ -99,7 +101,7 @@ class App:
         except Exception: d = {'goal': '', 'steps': []}
         k = self.toolkit; open_items = [{'id': it['id'], 'section': it['section'], 'title': it['title'], 'status': it['status'], 'source': it.get('source', '')}
                                         for it in k.items.values() if it['status'] in ('ASSUMED', 'OPEN', 'FAIL', 'CONDITIONAL')]
-        d.update(research={'running': self.research.current, 'inbox': str(self.research.inbox), 'done': self.store.research(10)}, catalog={'items': self.store.catalog_count(), 'last_lookup': self.oncall.last_lookup}, versions=self.store.versions(8), settings=dict(tools.SETTINGS), discoveries=self.store.discoveries(6), modes=self.store.mode_summary(), progress=self.store.section_progress(), open_items=open_items, waiting=[a for a in self.store.approvals() if a['status'] == 'waiting'], quiz=self.store.score_summary(),
+        d.update(papers={'last': getattr(getattr(self, 'miner', None), 'last', None), 'list': self.store.papers(12)}, research={'running': self.research.current, 'inbox': str(self.research.inbox), 'done': self.store.research(10)}, catalog={'items': self.store.catalog_count(), 'last_lookup': self.oncall.last_lookup}, versions=self.store.versions(8), settings=dict(tools.SETTINGS), discoveries=self.store.discoveries(6), modes=self.store.mode_summary(), progress=self.store.section_progress(), open_items=open_items, waiting=[a for a in self.store.approvals() if a['status'] == 'waiting'], quiz=self.store.score_summary(),
                  trajectory=self.store.trajectory(14), models=self.oncall.models, roles={r: (c.get('model') or c.get('url') or '') for r, c in self.oncall.roles.items()})
         return d
 

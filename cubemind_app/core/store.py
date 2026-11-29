@@ -9,6 +9,7 @@ CREATE TABLE IF NOT EXISTS asks(id INTEGER PRIMARY KEY, role TEXT NOT NULL, prom
   created REAL NOT NULL, finished REAL, answer TEXT, model TEXT, error TEXT, meta TEXT);
 CREATE TABLE IF NOT EXISTS scores(id INTEGER PRIMARY KEY, created REAL NOT NULL, item TEXT NOT NULL, section TEXT, kind TEXT, correct INTEGER NOT NULL, model TEXT, mode TEXT DEFAULT 'closed');
 CREATE TABLE IF NOT EXISTS research(id INTEGER PRIMARY KEY, created REAL NOT NULL, name TEXT NOT NULL, attempt INTEGER NOT NULL, verdict TEXT NOT NULL, why TEXT, result TEXT, checks TEXT);
+CREATE TABLE IF NOT EXISTS papers(id INTEGER PRIMARY KEY, created REAL NOT NULL, item TEXT NOT NULL, arxiv TEXT NOT NULL, title TEXT, published TEXT, summary TEXT, address TEXT, geo INTEGER, tok INTEGER, UNIQUE(item, arxiv));
 CREATE TABLE IF NOT EXISTS catalog(item TEXT PRIMARY KEY, sha TEXT NOT NULL, address TEXT NOT NULL, tokens TEXT NOT NULL, logged REAL NOT NULL);
 CREATE TABLE IF NOT EXISTS trajectory(day TEXT PRIMARY KEY, created REAL NOT NULL, line TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS approvals(id INTEGER PRIMARY KEY, kind TEXT NOT NULL, detail TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'waiting',
@@ -80,6 +81,10 @@ class Store:
     def research_attempts(self, name): return self._rows('SELECT COUNT(*) n FROM research WHERE name=?', (name,))[0]['n']
     def research(self, n=10):
         return [dict(r, checks=json.loads(r['checks'] or '[]')) for r in self._rows('SELECT id,created,name,attempt,verdict,why,checks FROM research ORDER BY id DESC LIMIT ?', (n,))]
+    def add_paper(self, item, p, addr, geo, tok):
+        self._x('INSERT OR IGNORE INTO papers(created,item,arxiv,title,published,summary,address,geo,tok) VALUES(?,?,?,?,?,?,?,?,?)',
+                (time.time(), item, p['arxiv'], p['title'], p['published'], p['summary'], json.dumps(addr), geo, tok))
+    def papers(self, n=12): return self._rows('SELECT item,arxiv,title,published,geo,tok,created FROM papers ORDER BY id DESC LIMIT ?', (n,))
     def log_catalog(self, rows):
         """Hash + geometry + token log of every toolkit item; a row is rewritten only when the item's content hash changed."""
         old = {r['item']: r['sha'] for r in self._rows('SELECT item, sha FROM catalog')}; n = 0
