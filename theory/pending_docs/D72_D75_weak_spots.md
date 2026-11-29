@@ -27815,3 +27815,12 @@ the plateau disappears; with it removed, D2501 gives v5's F. (3) In D2485's tree
 by the shape; RR tadpole cancellation (sum N_a Re Z_a = Re Z_O6) is exactly the statement that a shape-independent total is removed. So the reading "the tension of the whole (m, n) family,
 with the shape-independent (tadpole-type) total cancelled by the orientifold planes, leaves E(tau, 3/2)" is structurally the same move as RR tadpole cancellation [reading, not derived for an
 infinite family]. (4) What stays unexplained: a finite model has finitely many stacks; the infinite family plus its regulator is an idealisation (D2501's caveat).
+
+## D2504 (29 Nov 2026) — Danny's wall as the switch, followed past the end of inflation: NO-SETTLE — the shape stalls at y ~ 1.45, never reaches the wall, and the size falls 47% [CENTRE, COMPUTED; PREREG_D2504 + DEVIATIONS D1 (start-up overflow, nothing computed); one completed run, 7.6 s]
+Result (field_tests/results/d2504_arrival.json): N_end = 68.27; (y, s) at N_end +0 / +2 / +4 / +6: (2.220, 3.661), (1.434, 2.323), (1.446, 1.795), (1.448, 1.742); min y 1.291; y does not
+settle near rho within the window; s miss at +6: -46.8%. **Verdict: NO-SETTLE** (by the lock). My stated guess (DRIFT) was half right: the size does drift — strongly — but the shape also
+stops short.
+**Reading.** After inflation ends the shape's kinetic energy redshifts away and it creeps at y ~ 1.3-1.45, ABOVE the wall at y_w = 1.0, so the hold never switches on in the window, while
+the copy's push fades with F and the size slides from 3.66 to 1.74 (toward the copy's own minimum). So "switch at arrival" fails here on timing: arrival is too slow and too late. The
+D2418 / D2454 lesson stands — the hold has to be in place BEFORE the end of inflation (ramp over the last e-folds), not at arrival. [Single run; wall position and width as locked;
+the shape's late creep is a property of this model's post-inflation dynamics (no reheating/decay term) and could change with one.]
