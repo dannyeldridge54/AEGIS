@@ -27662,3 +27662,15 @@ Ratio <= 0.025 (the D2487-calibrated safe level) needs M_s <= 3.9-4.1e15 GeV.
 the plateau toward horizon exit, and even the most aligned SU(2) cycle at v4's own unification scale shifts the slope by ~23%. So the U-branch package of D2490 needs a string
 scale ~4e15 GeV or below — below v4's data-fixed 6.6-7.0e15 GeV unification point — OR a visible SU(2) whose angle vanishes faster than 1/y (none among the 23 varrho = 3/4
 classes: all have theta ~ k/y with k != 0). A real tension for the U-branch, by estimate; a locked two-field run on the E_2 plateau would confirm or remove it.
+
+## D2492 (29 Nov 2026, pp) — SU(2) D-term on the E_2 plateau: UNSAFE for both cases BY THE LOCKED RULE — but the rule I added in DEVIATIONS was stricter than its own rationale [CENTRE, COMPUTED; PREREG_D2492 + DEVIATIONS D1 (crash, written before the rerun); one completed run]
+Result (field_tests/results/d2492_e2dterm.json): control (no D-term, plateau 1 - 5.2337/y^3): y_end 2.36; N* = 50: y 13.38, n_s 0.9802, r 1.73e-4; N* = 55: y 13.81, n_s 0.9820, r 1.43e-4;
+V_inf^(1/4) = 3.71e15 GeV. With the D-term ((4,-2,6,-3), 1/alpha = 28.9): M_s = 6.8e15 (A = 0.330): slope reverses at y = 75; M_s = 4.0e15 (A = 0.040): slope reverses at y = 600.
+Both are UNSAFE (SLOPE REVERSED) by the mapping written in DEVIATIONS D1.
+**Design error, disclosed (not rerun).** D1's rationale said a potential that turns over BEFORE N* = 55 cannot be SAFE, but its scan ran to y = 1e3. Both turnovers lie FAR outside the
+observable window (y(N*=55) = 13.8): at M_s = 4e15 the hilltop is at y = 600, which leaves ~10^6 e-folds of plateau below it — physically harmless; at 6.8e15 the hilltop at y = 75 still
+leaves N ~ 75^3/(18 x 5.23) ~ 4.5e3 e-folds [estimate]. So the locked verdicts stand as UNSAFE, but they do NOT show n_s/r are spoiled; the shifts inside the window were not computed.
+A correctly designed test (new lock, shifts at N* = 50, 55 whenever the turnover is beyond y(N* = 55), turnover reported separately) is owed.
+**What is learned anyway.** (1) On the E_2 branch the D-term always creates a hilltop (because its slope falls as 1/y^3, slower than the plateau's 1/y^4): the plateau turns over at
+y_turn, with y_turn ~ 75 at v4's scale and ~600 at 4e15 GeV — so inflation must START below y_turn, a new initial-condition statement. (2) The control's n_s on the asymptotic E_2
+law is 0.980, far from v5's 0.959 — the E_2 branch's own n_s needs DUAL/HELIX's full function, not the asymptotic law [record check owed].
