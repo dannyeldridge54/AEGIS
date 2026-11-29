@@ -28470,3 +28470,10 @@ Statement (Danny): there has to be a shape that can show these prime numbers eve
 Storage: geometry/cy_index_v1.json (D2557) — per shape: charges, denominators, prime and Mersenne-number denominators, point orders. Related: H-D2555 (axis = meeting of + and - sequences).
 Recorded so far (not support): D2554's six prime/Mersenne statistics on 773 shapes were NULL for the UFE window; D1999/D2004 (Mersenne digit rules) NULL. A fair future test must name its
 statistic before looking, and compare against the whole index (and a second family, e.g. CICY or toric, to avoid one family's quirks).
+
+## H-D2560 (29 Nov 2026, HYPOTHESIS — Danny 09:07; kept in mind, not tested) — lock and key from the single string up: shapes are where fields connect and particles combine; at each split to the next geometry a particle is sent off and folded back into the new geometry
+Mapping (mine): lock and key = the index/tadpole/flux matching that decides which brane combinations exist; joining = brane recombination (strings at an intersection condense, the
+fused brane carries the combined flux); the split = a geometric (e.g. conifold) transition: a cycle shrinks, wrapped branes become massless particles, and the shape trades one modulus
+type for another (chi changes by a fixed step) — the particle "folds back" into the new topology. Status vs observation: standard in string mathematics (the connected web of CY
+shapes); not observed; any such transition in our history must finish before BBN (extra light states would spoil D/H, Y_p). Test to lock later: are the carry-forward chi = 12 shapes
+linked to the library's chi = 6 / 14 shapes by transitions with the predicted chi steps?
