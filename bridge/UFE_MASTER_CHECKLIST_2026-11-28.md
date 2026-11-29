@@ -488,3 +488,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2373a: correction — r does not read the exponent (plateau coefficient drops out, D1588); r depends only on the source power and one torus. D2378: the function = a sum over single strings (three tie at ρ, two at i); chain from now to the single string written.
 - D2380: KiDS-Legacy fixed-ratio test — NO SUPPORT; lattice ratios unresolved by band powers; B-mode control clean.
 - D2381: the lattice of strings rescales into itself only at the knots — by √2 at i, by √3 at ρ (rerun PASS after a logged deviation): a second candidate law for the package's ratio q. Not tested on the sky.
+- D2382: KiDS-Legacy high COSEBI modes (n = 7–20) against zero: χ² 311.5/294 (p = 0.23), control 304.0/294 — NO EXCESS; ratios 1.65–2.2 show nothing; below 1.65 untested.

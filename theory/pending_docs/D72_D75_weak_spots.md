@@ -25803,3 +25803,19 @@ quantity on the sky would carry the ratio is still the package's open step.
 near 3.0 (inside the broad hump). So neither "2" nor "3" stands out in KiDS-Legacy band powers; sqrt(2) and sqrt(3) themselves are below the 1.97
 resolution limit. No support, no exclusion.
 **Ledger row 5:** two candidate laws for q now on record (field patterns; lattice self-similarity at the knots), neither tested on the sky.
+
+## D2382 (28 Nov 2026, evening) — pp: finer-grained look for a log-periodic ripple — the high COSEBI modes of KiDS-Legacy: NO EXCESS SEEN [CENTRE, COMPUTED under PREREG_D2382, one run; only the file's structure was inspected beforehand; data staged read-only from Danny's PC]
+Model-free test against zero, no theory curve: E-modes n = 7..20 for all 21 bin pairs (294 numbers, full covariance), B-modes as the control.
+| block | chi-square / numbers | probability |
+| E-modes, n = 7..20 | 311.5 / 294 | 0.23 |
+| B-modes, n = 7..20 (control) | 304.0 / 294 | 0.33 |
+Per mode (21 numbers each): the modes where ratios 1.93, sqrt(3), 1.68 would sit (n about 15, 18, 19) give 13.4, 18.5, 17.1 — all BELOW their
+expected 21. The only mild rise is spread over n = 9..12 (27-39 per mode), where a smooth cosmology still leaks some signal; it is not a narrow window.
+Verdict by the lock: NO EXCESS SEEN.
+**Reading.** The best-sampled public lensing statistic we hold shows nothing ripple-like at the ratios the lattice offers and that it can resolve
+(about 1.65 to 2.2). Ratios below ~1.65 (sqrt(2), 1.58, 1.55, the package's 1.6) need modes above 20 and remain untested. This is a null WITHOUT a number:
+turning it into a limit on the ripple's amplitude needs the COSEBI filter functions and a baseline cosmology — the official pipeline the package lists as
+missing. (Aside, not ours to interpret: the lowest B-mode, n = 1, is high — 53.8 for 21 — in the public file.)
+**Ledger row 14:** band powers: no support (D2380); high COSEBI modes: no excess (D2382). Both candidate laws for q (D2354, D2381) remain untested below 1.65.
+**Step back.** Two data looks today, both empty. For the layered model the honest position is: a mechanism candidate on paper (the lattice's own
+ratios), no signal in the lensing data we hold, and no quantitative bound yet. The model's evidence still rests on the three distinctive numbers.
