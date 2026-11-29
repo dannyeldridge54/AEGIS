@@ -2,7 +2,7 @@
 
 **Read this first.** Danny asked for the full equation, built so that everything we are already sure of rolls in first and only small numbers are left to dial (07:28–07:31). This is it. It is v5 with three changes from tonight's work, D2453–D2518:
 1. **One field.** The rolling coupling is the F-theory fibre. In F-theory the axio-dilaton *is* a torus shape, so branches (a) and (b) become one object (D2497, D2509).
-2. **Visible flux on single tori.** v5's f_vis = T + 9S becomes f_vis = T. The visible couplings stop riding the roll, and with that two of v5's problems go away: the switch-on slope ratio and the D-term during the roll (D2508a, D2509).
+2. **Visible sector = v5's supersymmetric fluxed 7-branes, f_vis = T_vis + 9τ** (corrected 29 Nov 07:45, D2520: a single-torus flux is not supersymmetric (hep-th/0406092 eq. 2.17), and it is not needed — the visible coupling's Kähler offset makes its slope harmless, so D2508a and D2509's d2 are withdrawn). The visible branes' SUSY condition involves only Kähler moduli, so there is still **no D-term along the roll**.
 3. **Only one small dial is left, and it now has a source.** The engine meets every goal with the geometric threshold plus ΔN_eff = 0.12 (D2517). The size modulus's decay supplies that ΔN_eff naturally (D2518).
 
 Sources: UFE v5 (bridge/UFE_EQUATION_v5_2026-11-28.md), tonight's D2453–D2518, and engine runs D2510, D2513, D2516, D2517.
@@ -28,7 +28,7 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
 
 **Gauge kinetic functions.** Magnetised 7-branes; f = |n^k n^l| (T − f^k f^l τ) (hep-th/0406092 eq. 3.34).
 
-    f_vis = T_vis + (threshold)        flux on ONE two-torus per visible stack → no τ term
+    f_vis = T_vis + 9τ + (threshold)   v5's fluxed visible stacks; SUSY (eq. 2.17) fixed by Kähler ratios, not by τ
     f_hid = T_hid − τ                  hidden SU(4) (h∨ = 4), flux on BOTH tori, product 1
     threshold:  δ(1/α_s) = B̃/(4π), crossing-matter weight −3 → α_s = 0.1175 (v5 row 11, CONDITIONAL)
 
@@ -49,7 +49,7 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
 - it is a knot of our potential;
 - F-theory puts a non-Higgsable SU(3) there (D2327).
 
-**Extra radiation.** ΔN_eff ≈ 0.12, from the size modulus decaying mostly into the 12 visible gauge bosons (because f_vis = T) and a little into its own axion (1208.3562 + D2518, ESTIMATE).
+**Extra radiation.** ΔN_eff ≈ 0.12 required; the size modulus decays mostly into the 12 visible gauge bosons (it sits in f_vis) and a little into its own axion — computed band 0.08–0.43, 4 of 6 cases inside the D/H window (D2518, D2519).
 
 ---
 
@@ -63,15 +63,15 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
 | 8 | Which field rolls | **One object: the F-theory fibre τ** (branches (a) and (b) merged) | D2497, D2509 |
 | 9 | Tilt C | FITTED. **Its function is forced to be a leftover of the tension sum; the sign is open.** | D2511 |
 | 11 | Threshold | CONDITIONAL, geometric (α_s = 0.1175). **The engine needs no dial for it.** | v5, D2517 |
-| 12 | Holding the volume | **CONDITIONAL → consistent in (d):** copy + hidden racetrack, aκ = π PASS. The visible-slope problem is gone (f_vis = T); the one-loop holomorphic f is off the roll (0705.2366). | D2454, D2509, D2512 |
+| 12 | Holding the volume | **CONDITIONAL → consistent:** copy + hidden SU(4) racetrack, aκ = π PASS; the visible slope (9τ) is harmless because of the Kähler offset (D2520); one-loop holomorphic f adds no τ (0705.2366). | D2454, D2512, D2520 |
 | 13 | Control at ρ | CONDITIONAL: F-theory geometric description (O(1) coupling is generic, 1603.01639). No inflation construction in print. | D2497, D2498 |
-| — | Visible D-term along the roll | **Absent** (the FI term depends on flux and Kähler moduli, not τ) | D2509 |
+| — | Visible D-term along the roll | **Absent:** the SUSY condition f^i/Im T^i = −f^j/Im T^j involves Kähler moduli only | D2520 |
 | — | Reheating survives | **SAFE:** T_R/T_crit = 7e-4 to 5e-3 | D2506 |
-| — | Three families | **Toy: I_ab = 3** from single-torus fluxes. Brane charges (tadpoles), orientifold images and hypercharge are NOT yet checked. | D2509 |
-| — | ΔN_eff | **REQUIRED ≈ 0.12. Natural source:** the size modulus decaying mostly into visible gauge bosons (the width coefficient c ~ 2 is not computed) | D2516–D2518 |
+| — | Three families | from v5's flux 9 / M = 4 (C7, INPUT-like); D2509's single-torus toy withdrawn (D2520) | v5, D2520 |
+| — | ΔN_eff | **REQUIRED ≈ 0.12; source band 0.08–0.43** from published widths (hep-ph/0602081), window met in 4/6 cases | D2516–D2519 |
 | 14–19 | Leptons, neutrinos, quarks, soft terms, dark energy, dark photon | unchanged from v5 | v5 |
 
-**What v6 gives up from v5's tonight-branch (b):** the coincidence that the visible branes become supersymmetric exactly at ρ (D2483). In v6 their supersymmetry does not depend on τ at all, so there is no D-term cost either (D2509).
+**What v6 gives up from tonight's branch (b):** the coincidence that the visible branes become supersymmetric exactly at ρ (D2483). In v6 their supersymmetry does not depend on τ at all, so there is no D-term cost either (D2520).
 
 ## 3. The engine (one board, layered)
 
