@@ -27522,3 +27522,17 @@ The visible SU(3) (stack a, A = 0) has s_3 = (1/alpha_3 at vacuum) / r_vac. Path
 s_3 = 17-22. Needed |s_h| / s_3: path A 0.035-0.055, path B 0.045-0.073 (in code). Either way well below the stored sample's 1.0 even with the k c allowance (<= 8x).
 So the sign of the hidden slope (s_h opposite to s_3 just picks which path works) and the r convention do NOT rescue term 12's condensate switch-on: D2468 stands.
 Side fact: on path B the visible SU(3) starts the roll at 1/alpha_3 ~ 4.8-6.0 (r = 0.278) — strongly coupled during inflation but still perturbative.
+
+## D2482 (29 Nov 2026, pp) — Danny's wall as term 12's switch: where it falls in the record's two hand-over cases, and what the existing code cannot test [CENTRE, RECORD + reasoning; no search, no run]
+**Record first.** D2417: a hand-over can be (a) SUDDEN — the released energy grows as the square of the mismatch, so the copy's resting size must sit within ~0.015
+units of s* (h tuned to ~0.1%, "not natural"); or (b) GRADUAL — the size follows the combined minimum and nothing is released. D2418 / D2424 / D2443-D2454
+tested (b) with ramps over the last 1-10 e-folds of inflation (exp ramps in y), all inside inflation.
+**Where the wall sits.** On path B (D2480/D2481, r = 1/y) the SU(2) wall is at y = sqrt3 = 1.73, i.e. AFTER inflation ends (y_end = 3.60), on the way to the vacuum.
+**Reading.** A brane recombination at a wall is normally continuous: the FI term grows linearly with the angle mismatch through zero, and the recombination is the
+smooth (second-order) condensation of the intersection state [standard statement from memory; D2471's "singular transition" refers to the brane geometry, not a
+jump in energy]. So the wall switch is of type (b), not (a) — the good case — PROVIDED the size is still held by the copy when the wall is reached. But the copy
+fades with the inflation energy (D2417), and the wall comes after the end.
+**What the code cannot test.** coupled_ramp.py stops tracking y at the end of inflation (ramp = 1 afterwards, H falls as e^-3N), so a switch at y = 1.73 after the end
+is outside every run so far. Owed: extend the two-field run past the end with y and s both dynamical, the hold term turned on as a smooth function of the angle
+theta(y) through zero at y = sqrt3 (lock first), and ask the same two locked questions (size lands at s*, small leftover).
+Status: HYPOTHESIS D2472 now has a concrete, testable form; not run.
