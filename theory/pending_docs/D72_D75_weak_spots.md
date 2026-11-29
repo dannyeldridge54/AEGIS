@@ -26068,3 +26068,28 @@ and elementary; it rests on K = -3 ln(size) for the dilution law and on the post
 **Next derivations, in order:** (i) the size's own space is the same negatively curved surface only if its kinetic term is -3 ln, not -ln: redo
 D2369's uniqueness argument with that weight and see whether the forced function has power 3/2 in the size's canonical variable; (ii) the refit of
 item 2; (iii) two sizes at once (visible and dark) with the coupling rolling — one dynamical run through the hand-over.
+
+## D2396 (28 Nov 2026) — pp / derivation (i): WHICH member of the family holds the size? The power-1 member (the literature's choice for a torus) is a CONDITIONAL container; the 3/2 member stays the only unconditional one [CENTRE, COMPUTED under PREREG_D2396; run 1 crashed on a numerical underflow before any number was seen, DEVIATIONS D1 (numerical form only), rerun; predictions disclosed in the lock]
+**Settled by argument (in the lock).** The uniqueness of D2369 does not depend on how the size's kinetic term is normalised: the forced function is the
+same function of position for a size as for the coupling. The only open choice for the size is its source power.
+**Run: the constant-source ("power 1") member** — the one the record's literature attaches to a torus modulus, the same function that gives the force
+thresholds (D2371): F_1 = y^2 |grad ln L|^2, L = -ln(y |eta|^4).
+- It OVERSHOOTS: F_1 rises to 1.385 at y = 6.36 and then comes down to 1 from above (1.006 at y = 2000). So beyond the hump its own push is outward.
+| strength h | line through i | line through rho |
+| 0.01 | not held (no minimum) | not held |
+| 0.1 | not held | a local resting point at 2.55, but ABOVE the value at infinity (0.132 vs 0.1): not held |
+| 1 | held at 1.44, mass^2/H^2 = 20 | held at 1.34, 24 |
+| 10 | held at 1.08, 84 | held at 1.03, 61 |
+| 100 | held at 1.01, 630 | held at 0.90, 180 |
+Verdict by the lock: CONDITIONAL — the power-1 member holds the size only for a strength between 0.1 and 1 of the inflation height or more.
+**Reading.** Two candidates for the size's function now stand side by side:
+| | power 3/2 (Danny's postulate, D2394) | power 1 (the literature's member for a torus) |
+| holds for any strength | YES | no — needs >~ 0.1-1 of the inflation height |
+| far out | pushes back (plateau approached from below) | lets go (plateau approached from above, a hump of 1.385 in between) |
+| has a home in the record's literature | for the coupling, not (yet) for a size | yes, for a torus modulus |
+| depends on the threshold constant b | no | YES (the logarithm sees b; b = 0 used) |
+So the lemma's statement sharpens: "unconditional container" singles out 3/2 not only against 2 and 5/2 (D2395) but also against 1. The price is
+that 3/2 for a SIZE is the postulate; the member with a literature home needs a strength condition and brings the constant b in as a physical number.
+**For the derivation list.** (i) done: the choice is the source power only. New item (i'): is there a setting in which a size modulus carries the
+3/2 member? [pointer, from the record: line 6729 — in eight dimensions the next gravitational correction mixes powers 5/2 and 2 across the coupling and
+the torus; which powers reach the sizes in OUR fold is a literature question, one search, next tick.]
