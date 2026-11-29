@@ -28907,3 +28907,12 @@ Physical reading: after inflation the volume is held by the softened racetrack (
 Caveats: sigma = 1e-2 oscillation period (~0.03 e-folds) is below the solver's max step 0.05 (same class as D2418's caveat; D2421 found such cases resolved, not re-checked here); term 12 itself stays CONDITIONAL;
  the racetrack strength window 1e-3 <~ sigma <~ 1e-2 (lower end tested only to 1e-3).
 Verdict: DERIVED-PASS — the modulus-sector requirement of D2601 is met by v6's own hold once the racetrack is softened into the 4D window. Open: the dictionary condition (s* <-> Vol 1.11e4), term 12, J1, g_s, sqrt F/M_s.
+
+## D2602a (CORRECTION, referee round 5: NOT BALANCED — DERIVED-PASS WITHDRAWN)
+R5-1 CONFIRMED: the racetrack of D2418/D2351 is the visible (E6, E8) pair holding the visible small cycle at 19.65 (s* = 19.65/6) — the same Re T_vis ~ 20 that x = 0.722 implies — not the overall
+ volume tau_b = 497. A dictionary lambda = 152 would make one racetrack fix both: a contradiction. A racetrack on tau_b ~ 497 with E6/E8 exponents is suppressed by e^-104 (needs A/B ~ e^156).
+ So the LVS volume modulus stays light (m_vol = 0.348 m3/2/sqrt(Vol)) and R3-2 / the D2601 requirement is OPEN again.
+R5-2: "LVS irrelevant" clashes with v6's LVS inputs (m3/2 = c_K W0/Vol, sequestering, M_s, M_KK, tilt C, massless volume axion). R5-3: m_rt formula correct; sigma = 1e-2 sits at 0.93 M_KK(a).
+R5-4/5: leftover numbers fine (sigma = 1e-3 floor-limited); an early heavy decay would not change T_rh or Delta N_eff. D2602's arithmetic stands; its physical identification does not.
+Consequence (builder zoom-out): during inflation the copy holds the visible cycle; the OVERALL volume is held only by the LVS two-term potential. This is checklist row C10 / term 12 for the volume itself.
+ Next: D2603 computes that barrier against V_inf from the P-engine potential directly.
