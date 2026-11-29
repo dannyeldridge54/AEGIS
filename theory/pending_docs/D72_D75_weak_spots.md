@@ -25973,3 +25973,29 @@ probe-brane position is logged as the one object that would meet the first three
 **Step back (pattern).** The first use is safe from this problem because it happens at high energy, above every mass that could spoil it. The second
 use runs at the lowest energy there is, below everything. "Used twice in opposite directions" is exact for the SHAPE; for the protection it is an
 asymmetry the pattern does not remove. That is the honest state of term 18 and of level 1 in the chain of D2378.
+
+## D2393 (28 Nov 2026, 18:38) — Danny's postulate: "take the entire scalar field, enrapture it in the quantum field with its latticing structure, and encase that with the negative space field itself — would that go on infinitely, or would that be the container?" [CENTRE; exact geometry by hand (one elementary integral); record D1606, D2326, D2354; no search, no run]
+**Reading in our terms.** The scalar is the coupling S. Its "latticing" is the lattice of strings (D2378), which tiles the space S lives in. That space
+is not flat: it is a surface of constant NEGATIVE curvature (the metric (dx^2 + dy^2)/y^2 that every result today has used). So the scalar wrapped in its
+lattice is ALREADY encased in a negatively curved space — this is not an extra layer to add, it is where the function lives.
+**Answer: both, exactly.** One tile of the lattice on that negatively curved surface
+- reaches INFINITELY far: the neck toward the source (y -> infinity) has infinite length; and
+- holds a FINITE amount: its area is  integral over -1/2 < x < 1/2 of dx / sqrt(1 - x^2)  =  pi/3  (elementary; equivalently "pi minus the corner angles":
+  pi - pi/3 - pi/3 - 0). The neck gets thin faster than it gets long: the area above height y is exactly 1/y.
+So negative curvature turns "goes on infinitely" into "a container with one infinitely long, infinitely thin neck". In flat space the same strip would have
+infinite area; it is the negative curvature that closes it.
+**Three things already in our results that ARE this fact.**
+1. The basin shares (D1606): "2,000 area-uniform starts -> 69% end at i, 31% at rho". Area-uniform only makes sense because the total area is finite;
+   the shares are fractions of pi/3.
+2. The spectrum (D2326, D2354): a field quantised on a finite-area surface with one neck has one settled state at the bottom, a band of states that
+   escape up the neck beginning exactly at the edge 1/4, and a discrete set trapped inside (9.53, 12.17, 13.78, ...). The edge 1/4 is a property of the
+   NECK; the trapped set exists because the rest is closed. That is the container, seen by a wave.
+3. The source (D2378): the point at infinity is the END of the neck — infinitely far, yet carrying zero area. "One source, with nothing beyond it to
+   catch" is this geometry.
+**What it is NOT (kept separate on purpose).** This container is in FIELD space — it bounds where the coupling can be. The failing "container" of the
+ledger (D2362, D2370) is the one that holds the SIZES of the six folded dimensions during inflation. The postulate does not fix that one. Whether the
+two are related — whether the sizes' own space is similarly closed by negative curvature (each size-shape pair of a torus has the same kind of
+surface) — is a fair next question; for the size moduli the relevant neck is the large-volume direction, and "finite area" says the runaway region is a
+thin neck, not that the field is held out of it. So: a statement about measure, not about forces.
+**A known neighbour [from memory]:** "the space of couplings has finite total volume" is itself one of the conjectured general properties of
+consistent theories; ours satisfies it exactly, by this integral.
