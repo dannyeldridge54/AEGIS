@@ -234,12 +234,40 @@ and one toolkit that holds the whole field and its subsets as saved items the mo
 to an on-call model and records its score per subset; (4) wire the first approval action (install a listed package) behind the Approve gate;
 (5) choose and plug in a local picture-maker for the image role.
 
+## 15. What to set up so it keeps advancing on its own (research, 28 Nov night)
+
+The program now runs itself; this section is about making it get BETTER by itself, with numbers as the judge. Five patterns from the literature,
+in the order I would add them. Each needs only things the program already has: tools with testers, the ledger, the toolkit, an on-call coder.
+
+| # | Pattern (source) | What it is | How it fits CubeMind | Evidence and limits |
+|---|---|---|---|---|
+| T1 | **Go where progress is** (MAGELLAN, ICML 2025) | Keep an estimate of how good the system is at each kind of task; "progress" is how much that estimate changed lately; pick the next work in proportion to progress, with some random exploration (starting high, settling at 20%) | Replace the loop's round-robin with this: per toolkit subset and per tool, track the recent pass rate and its change; spend most cycles where the number is moving, a fifth on everything else. No model needed. This is what gives the system a direction | The only method without hand-made task groups to reach 90% in every category on a 25,000-goal test; tested in a small text world, with a learned estimator — ours would start as a plain table |
+| T2 | **Keep every working version, breed from the archive** (Darwin Gödel Machine, ICLR 2026) | Never overwrite: every variant that still works goes into an archive; parents are picked by score but with fewer-children ones favoured, and nobody is ever excluded, so odd side-branches can pay off later | The ledger is already append-only. Add an archive of TOOL versions: a new version of a calculation is kept beside the old one with its score. **The part that judges and the part that selects are outside what the system may change** — the paper fixed those too | Success 20% → 50% on a coding benchmark; without the archive 23%, without self-change 39%. Cost: about two weeks and large paid-model bills per run — so for us this is slow background work on the on-call coder, not the main loop. Risk named by the authors: optimising only the score can drift from what is wanted |
+| T3 | **Evolve the code against the testers** (AlphaEvolve pattern; open version OpenEvolve) | Mark a block of code as changeable; a coder model proposes edits; an evaluator scores each; the best are kept in a database and fed back as examples | Our testers ARE evaluators. Mark a tool's body as changeable and let the on-call coder try to make it faster or more accurate; a change is kept only if the tester still passes on the whole sweep and the score improves | The open version matched a published record to 0.04% (circle packing 2.634 vs 2.635). It needs many rounds, so speed of the model matters. The page shows hosted models only; whether it runs well on a local 14B model is NOT shown — to be measured, not assumed |
+| T4 | **Let it find formulas from its own numbers** (LLM-SRBench, 2025) | A model proposes candidate formulas; a search loop scores them against data and refines; best current methods get the right formula on about 30% of hard problems; plain formula-search (PySR) fits numbers well but rarely finds the true form outside physics; asking a model without data scores near zero | A new job kind for the loop: given a table of numbers from a tool, search for a formula, and accept it ONLY if it also fits a range of inputs the search never saw. That held-out test is the paper's main lesson — models recall famous formulas instead of discovering them | 239 problems; about 1,000 model calls per problem — again background work. The held-out check is cheap and is ours to add now |
+| T5 | **Machine-checked proofs** (Lean4Physics, 2025) | Write physics statements in a proof language and have the computer verify each step | NOT now. Best open small model proved 14.5% of 200 statements; even the best large model 39.5% | Our two-method numeric check stays the standard. Revisit when open provers improve |
+
+**The one number that shows the trajectory.** A daily line in the ledger: (items in the toolkit) · (items with a tool) · (share PASS on
+re-check) · (exam score and its consistency across reworded variants) · (median time per check). If those do not move over a week, the system is
+running but not advancing, and the Status page should say so.
+
+**Rules that keep self-improvement honest** (from the sources' own safety notes plus our existing rules):
+1. The testers, the guard, the ledger and the selection rule are read-only to the system. It may propose changes to them; only Danny approves.
+2. Every candidate runs in a scratch copy with a time limit; nothing replaces a live tool until its tester passes on the whole sweep, twice.
+3. Never overwrite: old versions stay in the archive with their scores.
+4. A new formula or skill counts only after it passes on inputs it was not built on (T4) and a fresh run reproduces it (finding 7).
+5. Score is necessary, not sufficient: anything that raises a score by changing what is measured is rejected by rule 1.
+
+**Build order for these.** T1 (a table and thirty lines; no model) → the daily trajectory line → T4's held-out formula job → T3 on ONE tool as a
+trial, with the local coder, measuring whether a 14B model can improve anything → T2's archive when T3 has produced more than one version.
+
 ## Sources
 - Orchestrator-first small agents: https://iclr.cc/virtual/2026/10018422 · OrchSLM: https://neurips.cc/virtual/2026/173771 · TeLLAgent: https://pubs.rsc.org/en/content/articlelanding/2026/sc/d5sc09883a
 - AnalogAgent: https://arxiv.org/pdf/2603.23910v1 · reSolve skills: https://arxiv.org/pdf/2608.28638 · Agent Zero Memory: https://arxiv.org/pdf/2608.29606 · memory cost study: https://arxiv.org/html/2601.07978v2 · force-model benchmark: https://arxiv.org/abs/2607.07647 · Tailscale security guide: https://tailscale.com/docs/reference/best-practices/security
 - Matbench Discovery board: https://matbench-discovery.materialsproject.org/ · QUASAR: https://arxiv.org/html/2602.00185v1 · tuning vs look-up at 4B: https://arxiv.org/pdf/2604.23801 · single-GPU quantum simulation: https://www.amd.com/en/developer/resources/technical-articles/2026/largest-single-gpu-quantum-simulation-on-amd-by-bluequbit.html · perovskite single-crystal transistors review: https://pubs.rsc.org/en/content/articlehtml/2026/ma/d5ma00713e
 - Multi-field sintering (press release): https://www.eurekalert.org/news-releases/1121487 · heterostructured metals review (RETRACTED, not used): https://journal.hep.com.cn/jocsu/EN/10.1007/s11771-026-6385-0 · xTB benchmark: https://arxiv.org/html/2505.09606v2 · CoolProp: https://pypi.org/project/CoolProp/
 - Ultrasonic-assisted hot pressing (press release): https://www.eurekalert.org/news-releases/1112225 · H-Net: https://arxiv.org/html/2507.07955v2 · SymPyBench: https://arxiv.org/html/2512.05954v1 · desktop build write-up: https://aiechoes.substack.com/p/building-production-ready-desktop
+- MAGELLAN: https://arxiv.org/html/2502.07709v3 · Darwin Gödel Machine: https://arxiv.org/html/2505.22954v3 · OpenEvolve: https://huggingface.co/blog/codelion/openevolve · LLM-SRBench: https://arxiv.org/pdf/2504.10415 · Lean4Physics: https://arxiv.org/html/2510.26094v1
 - Local retrieval: https://arxiv.org/pdf/2604.15484 · Ollama vs llama.cpp: https://glukhov.org/llm-hosting/comparisons/llama-cpp-vs-ollama/
 - Model sizes by card memory: https://www.morphllm.com/best-ollama-models (updated 11 Nov 2026)
 - Earlier design: `bridge/CUBEMIND_BLUEPRINT.md`, `bridge/FIVE_RING_ENGINE_DESIGN.md`, project docs `FIELD_MACHINE_PLAN.md`, `CUBEMIND_BUILD_CLOUD.md`
