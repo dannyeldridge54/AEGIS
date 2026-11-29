@@ -19,8 +19,11 @@ def call(role_cfg, prompt, host='http://127.0.0.1:11434', timeout=600, post=_pos
     kind = role_cfg.get('kind')
     if kind == 'ollama':
         if not role_cfg.get('model'): raise RuntimeError('this role has no model set')
+        # num_ctx set on every request: otherwise Ollama uses 4096 tokens on cards under 24 GB and silently cuts the FRONT
+        # of a longer prompt (the rules and records). 8192 fits an 8B model in about 8 GB of video memory.
         out = post(host + '/api/generate', {'model': role_cfg['model'], 'prompt': prompt, 'stream': False, 'think': False,
-                                            'keep_alive': role_cfg.get('keep_alive', 0)}, timeout)
+                                            'keep_alive': role_cfg.get('keep_alive', 0),
+                                            'options': {'num_ctx': int(role_cfg.get('num_ctx', 8192))}}, timeout)
         return out.get('response', ''), role_cfg['model']
     if kind == 'http':
         if not role_cfg.get('url'): raise RuntimeError('this role has no address set')
@@ -57,10 +60,15 @@ class OnCall(threading.Thread):
         parts = [RULES]
         if self.toolkit is not None:
             hits = self.toolkit.search(question, 3)
-            if hits: parts.append('RECORDS:\n' + '\n---\n'.join(self.toolkit.lesson(i) for i in hits))
+            if hits:
+                parts.append('RECORDS:\n' + '\n---\n'.join(self.toolkit.lesson(i) for i in hits))
+                miss = self.store.missed(hits)     # its own mistake notebook: items it answered wrong last time it was quizzed
+                if miss: parts.append('CAREFUL: last time you were quizzed on ' + ', '.join(miss) + ' you answered wrong. Use the record above exactly.')
         if self.status is not None: parts.append('STATUS NOW: ' + json.dumps(self.status(), default=str))
         for t in self.store.recent_turns(3): parts.append('EARLIER — asked: ' + t['prompt'][:400] + '\nanswered: ' + (t['answer'] or '')[:400])
-        parts.append('QUESTION: ' + question); return '\n\n'.join(parts)
+        parts.append('QUESTION: ' + question)
+        parts.append('Remember: numbers only from the records, give each one its standing, say plainly when you do not know.')   # rules again at the end
+        return '\n\n'.join(parts)
     def step(self):
         self.beat = time.time()
         if time.time() - self.models['checked'] > 120: self.check_models()

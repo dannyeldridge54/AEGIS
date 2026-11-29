@@ -71,6 +71,13 @@ class Store:
     # scores (how the on-call model does on the toolkit's quizzes) and the daily trajectory line
     def add_score(self, item, section, kind, correct, model, mode='closed'):
         self._x('INSERT INTO scores(created,item,section,kind,correct,model,mode) VALUES(?,?,?,?,?,?,?)', (time.time(), item, section, kind, int(bool(correct)), model, mode))
+    def missed(self, items):
+        """Of these toolkit items, which did the model get wrong the last time it was quizzed on them?"""
+        out = []
+        for i in items:
+            r = self._rows('SELECT correct FROM scores WHERE item=? ORDER BY id DESC LIMIT 1', (i,))
+            if r and not r[0]['correct']: out.append(i)
+        return out
     def mode_summary(self):
         return {r['mode']: {'n': r['n'], 'good': r['good'] or 0} for r in self._rows('SELECT mode, COUNT(*) n, SUM(correct) AS good FROM scores GROUP BY mode')}
     def score_summary(self):

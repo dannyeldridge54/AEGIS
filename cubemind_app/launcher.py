@@ -130,13 +130,14 @@ def main():
 
     print('CubeMind is running:', url, '\nData folder:', app.home, '\nClose this window to stop.')
     if app.cfg.get('open_browser'): threading.Timer(0.8, lambda: webbrowser.open(url)).start()
+    if getattr(sys, 'frozen', False): app.code_changed = lambda: False   # the .exe's code never changes in place
     app.code_changed()
     try:
         while True:
             time.sleep(5); app.watch_once()
             if app.code_changed():          # a new version was copied in: restart on it, same window, same port
                 print('New version found - restarting.'); app.stop(); time.sleep(1)
-                os.execv(sys.executable, [sys.executable, '-m', 'cubemind_app.launcher'])
+                sys.exit(3)                 # START_CUBEMIND.bat starts it again on exit code 3 (os.execv was unreliable on Windows)
     except KeyboardInterrupt: app.stop()
 
 if __name__ == '__main__': main()

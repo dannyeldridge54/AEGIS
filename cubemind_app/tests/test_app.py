@@ -262,3 +262,14 @@ def test_pictures_are_drawn_from_numbers():
     s = pictures.field_svg(); assert s.startswith('<svg') and s.count('<rect') > 100 and 'rho' in s
     t = pictures.trajectory_svg([{'day': '2026-11-28', 'checks': 10, 'pass_share': 0.9}, {'day': '2026-11-29', 'checks': 12, 'pass_share': 1.0}])
     assert '<polyline' in t
+
+def test_prompt_sets_context_and_keeps_mistake_notebook(tmp_path):
+    from cubemind_app.core import oncall
+    from cubemind_app.core.toolkit import Toolkit
+    tk = Toolkit(PACK); st = Store(tmp_path / 'a.sqlite'); sent = {}
+    o = oncall.OnCall(st, toolkit=tk, status=lambda: {})
+    hits = tk.search('plateau coefficient', 3); assert hits
+    st.add_score(hits[0], tk.get(hits[0])['section'], 'number', False, 'm')
+    p = o.build_prompt('plateau coefficient'); assert 'CAREFUL' in p and hits[0] in p and p.rstrip().endswith('do not know.')
+    oncall.call({'kind': 'ollama', 'model': 'x'}, 'hi', post=lambda u, b, t: sent.update(b) or {'response': 'ok'})
+    assert sent['options']['num_ctx'] == 8192
