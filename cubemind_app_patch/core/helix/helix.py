@@ -1,9 +1,14 @@
 import hashlib, json, math, os, sys, time
+import sys as _sys
+_sys.set_int_max_str_digits(0) if hasattr(_sys, 'set_int_max_str_digits') else None   # big strings: no 4300-digit limit (D2581 crash)
 from multiprocessing import Pool, cpu_count
 try:
     import gmpy2; from gmpy2 import mpz; GM = True
 except Exception:
-    mpz = int; GM = False
+    try:   # isolated mode hides the user site-packages; look there for gmpy2 (read-only import of an installed package)
+        import site; _sys.path.append(site.getusersitepackages()); import gmpy2; from gmpy2 import mpz; GM = True
+    except Exception:
+        mpz = int; GM = False
 START = int(sys.argv[1]) if len(sys.argv) > 1 else 140001
 BATCH = int(sys.argv[2]) if len(sys.argv) > 2 else 8
 RINGS0 = [17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61]
@@ -53,7 +58,10 @@ def rho_string(M):
             while tt != 1: tt = tt*tt % P; i += 1
             b = pow(c, 1 << (Mx - i - 1), P); Mx, c, t, R = i, b*b % P, t*b*b % P, R*b % P
         return R
-    x0 = int(tonelli((-3) % M, M))
+    if M % 4 == 3:   # every Mersenne prime is 3 mod 4: sqrt(-3) = (-3)^((M+1)/4) mod M, one power (fast with gmpy2)
+        x0 = int(pow(mpz((-3) % M), (mpz(M) + 1)//4, mpz(M)))
+        if (x0*x0 - (-3)) % M: x0 = int(tonelli((-3) % M, M))
+    else: x0 = int(tonelli((-3) % M, M))
     if x0 % 2 != 1: x0 = M - x0
     N4 = 4*M; r0, r1 = N4, x0; lim = isqrt(N4)
     while r1 > lim: r0, r1 = r1, r0 % r1

@@ -1,5 +1,7 @@
 """D2580 (PREREG_D2580_MERSENNE_ENGINE): sieve -> trial factor -> Lucas-Lehmer -> rho string, two workers, 90-minute wall clock."""
 import hashlib, json, math, os, sys, time
+import sys as _sys
+_sys.set_int_max_str_digits(0) if hasattr(_sys, 'set_int_max_str_digits') else None   # big strings: no 4300-digit limit (D2581 crash)
 from multiprocessing import Pool
 import gmpy2
 from gmpy2 import mpz

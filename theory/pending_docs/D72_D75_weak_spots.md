@@ -28688,3 +28688,10 @@ singular-point order or a charge denominator (7: 222 shapes, 31: 25, 127 and abo
 Tests: cloud end-to-end (found 1279-4423 from p = 1000 in 20 s; second start refused while running); the app's own suite on the PC copy: 41 of 42 pass; the failing one
 (test_supervisor_restarts_a_dead_loop) fails identically WITHOUT this change (an engine-stop timing in the test environment) — pre-existing, not caused here.
 Also queued earlier: cm_tokenize (built and dry-tested; the dry run found the registry hash collision fixed in D2577a) — not yet sent to the PC.
+
+## D2581 result + D2581a (29 Nov 2026) — the folded engine found 26 Mersenne primes from scratch (2^2 - 1 ... 2^23209 - 1, each with a verified rho string; the fold was 3.1-3.5x faster than D2580) and then CRASHED on the 27th: Lucas-Lehmer proved 2^44497 - 1 prime, but saving its rho string hit Python's 4300-digit integer-to-text limit (VOID by the lock; no rerun to chase it)
+Fixes (D2581a, applied to every Mersenne script: tools/, cubemind_jobs/, the CubeMind app's helix): (1) lift the 4300-digit limit; (2) every Mersenne prime is 3 mod 4, so sqrt(-3) mod M is one power
+(-3)^((M+1)/4) — 2^44497 - 1's rho string now takes 6 s (hash 4dc7c0074bf0, verified); (3) gmpy2 fallback: the PC job runs in isolated mode, which hides gmpy2 in the user site-packages
+(the PC range job reported used_gmpy2 = false and ~minutes per exponent); the scripts now look there, and the Primes-tab helix starts without -I.
+The PC range job (cm_mersenne_range, attempt 0) was started with the old code; it will crash at 2^110503 - 1. Its run.py is fixed (the lock, PREREG.md, is unchanged); a CubeMind restart
+reruns attempt 0 with the fixed code (it has not been filed yet).

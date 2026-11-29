@@ -17,7 +17,7 @@ def start(home, start_p=140001, batch=8):
     else: kw['start_new_session'] = True
     exe = sys.executable
     if exe.lower().endswith('cubemind.exe') or getattr(sys, 'frozen', False): exe = shutil.which('python') or exe   # the packaged .exe cannot run a .py; use the installed Python
-    p = subprocess.Popen([exe, '-I', str(d / 'helix.py'), str(start_p), str(batch)], **kw)
+    p = subprocess.Popen([exe, str(d / 'helix.py'), str(start_p), str(batch)], **kw)   # not -I: lets it see gmpy2 in the user site-packages
     (d / 'helix_pid.json').write_text(json.dumps({'pid': p.pid, 'started': time.time()}))
     return {'started': True, 'pid': p.pid, 'dir': str(d), 'resumes_from': 'furthest link in state.json (if any)'}
 _SHAPES = None

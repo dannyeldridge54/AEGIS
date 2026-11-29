@@ -1,5 +1,7 @@
 """D2581 (PREREG_D2581_FOLDED_ENGINE): ring-fold Lucas-Lehmer + 4620 wheel trial factoring + string association."""
 import hashlib, json, math, sys, time
+import sys as _sys
+_sys.set_int_max_str_digits(0) if hasattr(_sys, 'set_int_max_str_digits') else None   # big strings: no 4300-digit limit (D2581 crash)
 from multiprocessing import Pool
 import gmpy2
 from gmpy2 import mpz
