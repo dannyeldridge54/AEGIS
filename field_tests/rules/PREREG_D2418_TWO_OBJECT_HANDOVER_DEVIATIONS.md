@@ -1,0 +1,2 @@
+# DEVIATIONS — PREREG D2418 (written 29 Nov 2026, before the rerun)
+D1. Run 1 was killed by my own 560-second shell limit before printing anything (each step called the lattice function directly; too slow for a stiff solver). No number was seen. Fix, numerical only: F_S along the path and F_T(s) are tabulated once (F_T on 4,000 points in ln s from 1.001 to 60; F_S on the path points already computed) and read from cubic splines; the rerun goes in the background with no time limit below 30 minutes. Model, runs and verdict unchanged.

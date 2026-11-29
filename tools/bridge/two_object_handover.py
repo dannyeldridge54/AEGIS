@@ -1,6 +1,7 @@
 import numpy as np, json
 from scipy.integrate import solve_ivp
 from scipy.optimize import brentq, minimize_scalar
+from scipy.interpolate import CubicSpline
 src=open('tools/bridge/rank3_container.py').read().split("out={}")[0]
 ns={}; exec(src,ns); E2=ns['E2']
 h_=1e-4
@@ -16,11 +17,13 @@ Ns=[0.0]; us=[ue]; u=ue
 while Ns[-1]<62:                                     # integrate outward in "e-folds before the end"
     du=0.01; d=dlnF_du(u); dN=du/(2*abs(d)); u+=du; Ns.append(Ns[-1]+dN); us.append(u)
 Ns=np.array(Ns); us=np.array(us)
-FS_of_left=lambda nl: Fline(X,np.exp(np.interp(nl,Ns,us))) if nl>0 else Fline(X,np.exp(ue))
+_FS=CubicSpline(Ns,[Fline(X,np.exp(v)) for v in us])
+FS_of_left=lambda nl: float(_FS(min(max(nl,0.0),Ns[-1])))
 # 2) size
 SSTAR=19.65/6; K0=1.67e5
-def FT(s): return Fline(0.0,s)
-def dFT(s): return (FT(s*(1+1e-5))-FT(s*(1-1e-5)))/(2e-5*s)
+_lg=np.linspace(np.log(1.001),np.log(60),4000); _FT=CubicSpline(_lg,[Fline(0.0,np.exp(v)) for v in _lg])
+def FT(s): return float(_FT(np.log(s)))
+def dFT(s): return float(_FT(np.log(s),1))/s
 def run(h,k,K=K0,N0=60.0,Nafter=3.0):
     def ramp(left): return 0.0 if left>k else (1.0 if k==0 or left<=0 else 1-left/k)
     def V_and_dV(s,left):
