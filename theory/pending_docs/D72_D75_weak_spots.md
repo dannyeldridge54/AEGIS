@@ -26586,3 +26586,25 @@ model does not yet give the amplitude. For the late-universe (lensing) reading, 
 D2382); ratios 1.41-1.65 remain unresolved by eight band powers.
 **Verdict: NULL for a test.** Row "layers as 4D physics" stays OPEN with a sharper statement: the two candidate laws are unfalsifiable by the CMB;
 the only handle is a derived amplitude plus a small-scale probe. This confirms D2355's estimate against published bounds.
+
+## D2417 (29 Nov 2026) — cycle: term 12 as TWO objects in sequence (separate copy during the roll + racetrack at the end) — a candidate, with its price stated [CENTRE, BY HAND from stored numbers (D2362, D2394 file, D2411); no search, no run]
+**Idea (the step back from D2411).** Each candidate fails in a different place: racetracks during the roll, the separate copy at the end. Use both:
+the copy holds the size while the inflation energy is there; the end-state racetrack (E6+E8 / E7+E8, D2351) holds it afterwards.
+**What the stored numbers give.**
+- The copy's resting size during inflation is set by its strength h (D2394 file): 3.11-3.75 in condensate units at h = 0.1 (heavy, mass^2/H^2 3.0-4.6).
+  The racetrack's end minimum is 19.65 / 6 = 3.275 in the same units. So an h near 0.1 puts the two at about the same place [interpolation].
+- The copy's push is the inflation energy itself, so it FADES continuously as the coupling reaches rho; it does not switch off.
+**The price, two ways the hand-over can go.**
+(a) SUDDEN (the racetrack appears at arrival, as in D2362): the release grows like the square of the mismatch. D2362's 2.37-unit mismatch released
+26,000 times the inflation energy, so staying below 1 times needs the copy's resting point within about 2.37 / sqrt(26,000) = 0.015 cycle units
+of the racetrack's minimum — a 0.07% coincidence, i.e. h tuned to about 0.1% [arithmetic; quadratic approximation]. Not natural.
+(b) GRADUAL (the racetrack is present throughout, its coefficients following the rolling field as D2362 required, and the copy fading): the
+size follows the combined minimum adiabatically as long as the combined mass stays above the rate at which the minimum moves. Then nothing is
+released. This needs exactly the function D2362 asked for (coefficients continuous in the rolling field) — still not in hand — but the copy
+removes the need for that function to be strong DURING inflation (the copy does that job), so only its end-stage shape matters.
+**Verdict: CANDIDATE, not a result.** Term 12 restated: "a fading copy plus a gradually forming racetrack" meets every requirement found tonight
+(held during the roll; held at about 20 at the end; no jump) IF the racetrack's coefficients form continuously over the last few e-folds. The
+copy's literature home is still missing, and its strength h becomes a tuned number in case (a).
+**Owed (one locked run, the cheapest that can fail it):** a one-dimensional size field with V = V_top F(y(N)) U_copy(size; h) + V_rt(size; ramp(N))
+along the stored single-field path y(N), with the racetrack ramped in over the last k e-folds (k = 1, 3, 10): does the size end at 3.275 with
+released energy below the inflation energy, and how small can k be.
