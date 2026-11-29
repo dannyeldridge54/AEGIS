@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "Field Toolkit",
-  "version": "0.1 (29 Nov 2026)",
+  "version": "0.2 (29 Nov 2026)",
   "note": "Seeded from UFE_EQUATION_v5 and the D-notes. Standings are copied, not improved."
  },
  "items": [
@@ -298,6 +298,336 @@
    "status": "INPUT",
    "source": "D2358",
    "needs": []
+  },
+  {
+   "id": "fn.strings",
+   "section": "function",
+   "title": "The function is a sum over single strings",
+   "statement": "E(S,3/2) = sum over lattice points of y^(3/2)/|m+nS|^3; three strings tie at rho, two at i.",
+   "status": "COMPUTED",
+   "source": "D2378",
+   "needs": [
+    "fn.e32"
+   ],
+   "tool": {
+    "name": "e32_single_strings",
+    "args": {
+     "x": 0.5,
+     "y": 0.8660254037844386
+    }
+   }
+  },
+  {
+   "id": "fn.laplace",
+   "section": "function",
+   "title": "The function obeys y^2 Laplacian E = (3/4) E",
+   "statement": "Eigenvalue 3/4; the same number is the ten-dimensional member of the literature chain.",
+   "status": "DERIVED",
+   "source": "checklist A3; D2410",
+   "needs": [
+    "fn.e32"
+   ],
+   "value": 0.75,
+   "tol": 1e-09
+  },
+  {
+   "id": "fn.forced",
+   "section": "function",
+   "title": "The function is forced by one torus, its symmetry and the source power 3/2",
+   "statement": "Backward construction on one whole torus gives the plateau coefficient with no input.",
+   "status": "COMPUTED",
+   "source": "D2369",
+   "needs": [
+    "fn.e32"
+   ],
+   "value": 7.298308147311,
+   "tol": 1e-09
+  },
+  {
+   "id": "pot.lemma",
+   "section": "potential",
+   "title": "Any scale-free potential with at most two traced derivatives is a function of one quantity",
+   "statement": "V = Phi(u), u = y^2 |grad ln E|^2.",
+   "status": "DERIVED",
+   "source": "D2373 (lemma)",
+   "needs": [
+    "fn.e32"
+   ]
+  },
+  {
+   "id": "pot.masses",
+   "section": "potential",
+   "title": "Masses at the knots",
+   "statement": "Isotropic at rho; ratio 19.5 at i.",
+   "status": "COMPUTED",
+   "source": "UFE v5 row 4",
+   "needs": [
+    "pot.zero"
+   ],
+   "value": 19.49,
+   "tol": 0.01
+  },
+  {
+   "id": "inf.branch",
+   "section": "inflation",
+   "title": "A then B: the coupling rolls, then the host forms at rho",
+   "statement": "Working picture; preferred by the both-branch fit with one dial fewer.",
+   "status": "CONDITIONAL",
+   "source": "UFE v5 row 8; D2339",
+   "needs": [
+    "inf.exit"
+   ]
+  },
+  {
+   "id": "inf.tilt",
+   "section": "inflation",
+   "title": "Tilt dial C",
+   "statement": "Fitted to n_s.",
+   "status": "FITTED",
+   "source": "UFE v5 row 9",
+   "needs": [],
+   "value": 8e-07,
+   "tol": 0.2
+  },
+  {
+   "id": "inf.running",
+   "section": "inflation",
+   "title": "Running of the tilt",
+   "statement": "Prediction.",
+   "status": "COMPUTED",
+   "source": "UFE v5 section 3",
+   "needs": [
+    "pot.plateau"
+   ],
+   "value": -0.001,
+   "tol": 0.1
+  },
+  {
+   "id": "inf.control",
+   "section": "inflation",
+   "title": "Single-field control run",
+   "statement": "Size frozen: 63.4 e-folds, r = 4.2e-4, n_s = 0.959 (no tilt dial).",
+   "status": "COMPUTED",
+   "source": "D2399 control",
+   "needs": [
+    "pot.plateau"
+   ],
+   "value": 0.000421,
+   "tol": 0.02
+  },
+  {
+   "id": "hold.racetrack",
+   "section": "container",
+   "title": "Racetracks hold the end state",
+   "statement": "(E6,E8) visible and (E7,E8) dark with one shared ratio; unique among 36 assignments.",
+   "status": "COMPUTED",
+   "source": "D2351",
+   "needs": [
+    "geo.knots"
+   ]
+  },
+  {
+   "id": "hold.copy",
+   "section": "container",
+   "title": "Separate 3/2 copy on the size's own lattice",
+   "statement": "Holds the size at any strength during inflation; resting size set by the strength; no literature home.",
+   "status": "CONDITIONAL",
+   "source": "D2394, D2395 (postulate)",
+   "needs": [
+    "fn.e32"
+   ]
+  },
+  {
+   "id": "hold.copy_end",
+   "section": "container",
+   "title": "Separate-copy container: unified coupling at the end",
+   "statement": "After inflation the size relaxes to its knot; 1/alpha = 8.7 to 13.8 against 27.94.",
+   "status": "FAIL",
+   "source": "D2411",
+   "needs": [
+    "hold.copy"
+   ]
+  },
+  {
+   "id": "hold.hump",
+   "section": "container",
+   "title": "Per-volume function: the valley potential",
+   "statement": "Hump at y = 3.8, 7 e-folds inside: no room for our inflation.",
+   "status": "FAIL",
+   "source": "D2406",
+   "needs": [
+    "hold.factor"
+   ],
+   "value": 3.82,
+   "tol": 0.02
+  },
+  {
+   "id": "hold.law",
+   "section": "container",
+   "title": "Finite-size law for r",
+   "statement": "Size held at volume V from outside: r lower by about 11/V of itself (read off a table, not fitted under lock).",
+   "status": "CONDITIONAL",
+   "source": "D2407",
+   "needs": [
+    "hold.third"
+   ],
+   "value": 11.0,
+   "tol": 0.2
+  },
+  {
+   "id": "hold.onefn",
+   "section": "container",
+   "title": "The tori do not add",
+   "statement": "In the maximal case the correction is one function on the whole space (E7 in four dimensions).",
+   "status": "DERIVED",
+   "source": "D2410 (literature: arXiv:1004.0163)",
+   "needs": [
+    "fn.laplace"
+   ]
+  },
+  {
+   "id": "hold.need",
+   "section": "container",
+   "title": "What term 12 needs",
+   "statement": "One object that holds the size at about 20 both while the coupling rolls and after it stops.",
+   "status": "OPEN",
+   "source": "D2411",
+   "needs": [
+    "hold.plateau"
+   ]
+  },
+  {
+   "id": "for.unif",
+   "section": "forces",
+   "title": "Unified coupling",
+   "statement": "1/alpha = T_vis + 9 Im S = 20.15 + 7.79.",
+   "status": "FITTED",
+   "source": "record line 20914",
+   "needs": [],
+   "value": 27.94,
+   "tol": 0.01
+  },
+  {
+   "id": "for.control",
+   "section": "forces",
+   "title": "Control at coupling 1.155",
+   "statement": "Needs a geometric (F-theory) description; a candidate host exists in the literature.",
+   "status": "OPEN",
+   "source": "UFE v5 row 13",
+   "needs": []
+  },
+  {
+   "id": "for.proton",
+   "section": "forces",
+   "title": "Proton lifetime",
+   "statement": "1.6e35 years.",
+   "status": "CONDITIONAL",
+   "source": "UFE v5 row 17",
+   "needs": [],
+   "value": 1.6e+35,
+   "unit": "yr",
+   "tol": 0.3
+  },
+  {
+   "id": "mat.tau",
+   "section": "matter",
+   "title": "Tau mass",
+   "statement": "1776.969 MeV.",
+   "status": "CONDITIONAL",
+   "source": "UFE v5 row 14",
+   "needs": [
+    "mat.koide"
+   ],
+   "value": 1776.969,
+   "unit": "MeV",
+   "tol": 0.0001
+  },
+  {
+   "id": "mat.numass",
+   "section": "matter",
+   "title": "Sum of neutrino masses",
+   "statement": "0.0588 eV.",
+   "status": "FITTED",
+   "source": "UFE v5 row 15",
+   "needs": [],
+   "value": 0.0588,
+   "unit": "eV",
+   "tol": 0.02
+  },
+  {
+   "id": "mat.quark",
+   "section": "matter",
+   "title": "Quark spurion",
+   "statement": "|u| = 0.0266, fitted, no geometric home.",
+   "status": "FITTED",
+   "source": "UFE v5 row 16",
+   "needs": [],
+   "value": 0.0266,
+   "tol": 0.02
+  },
+  {
+   "id": "dark.photon",
+   "section": "dark sector",
+   "title": "Dark photon window",
+   "statement": "Mixing 3e-9 to 8e-7 at 0.3 to 12.8 GeV; allowed against 34 published searches.",
+   "status": "INPUT",
+   "source": "UFE v5 row 19; D2375",
+   "needs": []
+  },
+  {
+   "id": "dark.axion",
+   "section": "dark sector",
+   "title": "The dark cycle's axion cannot be the dark energy",
+   "statement": "It would be 64 times too heavy and behave like matter.",
+   "status": "FAIL",
+   "source": "D1795 (locked); D2413",
+   "needs": [
+    "late.thread"
+   ]
+  },
+  {
+   "id": "late.brane",
+   "section": "late universe",
+   "title": "A probe brane as the carrier",
+   "statement": "Flat only before the volume is held; the stabiliser grips its position.",
+   "status": "FAIL",
+   "source": "D2392a",
+   "needs": [
+    "late.carrier"
+   ]
+  },
+  {
+   "id": "late.torsion",
+   "section": "late universe",
+   "title": "TorsionLambda",
+   "statement": "Old model: equivalent to rescaling the matter density; misses the CMB acoustic scale; retired 17 Nov.",
+   "status": "FAIL",
+   "source": "D715, D1025, D2414",
+   "needs": []
+  },
+  {
+   "id": "lay.edge",
+   "section": "layers",
+   "title": "Layer onset equals the lattice's spectral edge",
+   "statement": "The strength at which a tower switches on is 1/4 (an identity between equations).",
+   "status": "DERIVED",
+   "source": "D2354",
+   "needs": [
+    "geo.knots"
+   ],
+   "value": 0.25,
+   "tol": 1e-08
+  },
+  {
+   "id": "lay.sky",
+   "section": "layers",
+   "title": "Layer ratios on the sky",
+   "statement": "KiDS-Legacy band powers and high modes: no support, no excess.",
+   "status": "OPEN",
+   "source": "D2380, D2382",
+   "needs": [
+    "lay.edge"
+   ]
   }
  ]
 }

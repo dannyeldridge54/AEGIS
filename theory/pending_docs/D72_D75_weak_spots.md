@@ -26545,3 +26545,20 @@ protected (D2392, D2392a). Term 18 stays: shape from the function, heights input
   miss larger, not smaller. Standing: MISS, under lock.
 - Line 10260 (Danny, 17 Nov): TorsionLambda is an old model, no longer a target or test case; those lines are archival.
 **Row Q37: ARCHIVAL.** With this, every row of the master checklist has a standing; "not in any table" no longer applies to anything.
+
+## D2415 (29 Nov 2026) — loop cycle: (F) the founding step re-read against tonight's identities — NULL, with one small exact relation; (K) the field toolkit grown to 51 items [CENTRE; by hand from A3, D2401, D2404, D2410; no search, no locked run]
+**(F) Does tonight say anything new about WHY the energy is the slope-squared of the logarithm? No.**
+What tonight's results give is a cleaner way to WRITE the founding form, already implicit in row 7:
+    y^2 |grad ln E|^2 = (3/4) - y^2 Laplacian(ln E)        [exact, from y^2 Laplacian E = (3/4) E]
+so F = 1/3 - (4/9) y^2 Laplacian(ln E): the energy is the amount by which the LOGARITHM of the function fails to obey the function's own
+equation. Zero energy at a knot means the logarithm has curvature exactly 3/4 there.
+One exact relation is new [by hand]: the "1/3" that the joint function adds in the large-size corner (D2401) and the "1/3" in the line above are
+the same number for the same reason only when the source power is 3/2. The size's contribution is (weight 3) x (slope s - 1)^2; the eigenvalue
+term is s (s - 1); they are equal exactly when 3 (s - 1) = s, i.e. s = 3/2. So for 3/2, and only for 3/2, the joint function in the corner is
+"the eigenvalue counted twice, minus the logarithm's curvature", and dividing by the volume (D2404) removes exactly one copy. This is a third
+place where 3/2 is singled out (after the plateau, D2369, and the container lemma, D2395). It is an identity about the form; it does not derive
+the form. Term 7 stays ASSUMED.
+**(K) Field toolkit** (cubemind_app/core/field_pack.json, version 0.2): 51 items across 10 subsets, 5 with a re-check tool. Added the rest of
+the equation document's rows, tonight's container results with their standings (three FAILs, one OPEN requirement), the dark-energy carrier
+failures, and the layer rows. New tool: the function as a direct sum over single strings against its series (agrees to 1e-6). 28 tests pass.
+No physics claim is changed by this; standings are copied.

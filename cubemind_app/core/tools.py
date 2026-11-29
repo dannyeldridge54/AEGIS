@@ -53,6 +53,22 @@ def _knots():     # fitter: the potential at the knot; tester: zero
 def _koide():     # fitter: Q from the three masses; tester: 2/3
     return (lambda me, mmu, mtau: (me + mmu + mtau) / (math.sqrt(me) + math.sqrt(mmu) + math.sqrt(mtau)) ** 2), (lambda me, mmu, mtau: 2 / 3)
 
+def _lattice(x, y, R=120):
+    """E(S,3/2) as a plain sum over single strings (m, n) inside radius R, plus the smooth tail beyond it."""
+    tot = 0.0; R2 = R * R; nmax = int(R / y) + 1
+    for n in range(-nmax, nmax + 1):
+        ny2 = (n * y) ** 2
+        if ny2 > R2: continue
+        w = math.sqrt(R2 - ny2); lo = math.ceil(-w - n * x); hi = math.floor(w - n * x)
+        for m in range(lo, hi + 1):
+            q = (m + n * x) ** 2 + ny2
+            if q > 0: tot += q ** -1.5
+    return y ** 1.5 * (tot + 2 * math.pi / (y * R))      # tail: integral of r^-3 over the plane outside R, per unit cell area y
+
+@tool('e32_single_strings', 2e-4, lambda k: {'x': [0.0, 0.5, 0.3, 0.15][k % 4], 'y': [1.0, 0.8660254037844386, 1.4, 2.2][k % 4]})
+def _strings():   # fitter: the Fourier series; tester: the direct sum over single strings (D2378)
+    return (lambda x, y: E32(x, y)), (lambda x, y: _lattice(x, y))
+
 def run(name, args):
     """Returns (fit, test, verdict). PASS = fitter and tester agree within tolerance; VOID = they disagree (nothing may build on it)."""
     t = TOOLS[name]; f = float(t['fit'](**args)); c = float(t['test'](**args))
