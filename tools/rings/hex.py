@@ -116,6 +116,8 @@ class Late(Node):
         return dict(sum_mnu_seen=bus.get('sum_mnu'))
 
 NODES = [Forces(), Nuclear(), Neutrinos(), Inflation(), Dark(), Late()]
+from container_node import Container   # D2422: term 12 as a node (flags only, no data term)
+NODES.append(Container())
 
 # ------------------------------------------------------------------ the centre
 def centre_publish(bus, knobs):
