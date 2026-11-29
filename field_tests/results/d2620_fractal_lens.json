@@ -1,0 +1,4294 @@
+{
+ "T1": {
+  "name": "release_trace",
+  "n": 3000,
+  "crossings": [
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 0.001
+   },
+   {
+    "a": "force_bond",
+    "b": "bond_work",
+    "x": 0.001
+   },
+   {
+    "a": "heat",
+    "b": "bond_work",
+    "x": 0.001
+   },
+   {
+    "a": "heat",
+    "b": "bond_work",
+    "x": 0.4570852629382445
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 0.8080695614061667
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 1.3201768284724087
+   },
+   {
+    "a": "heat",
+    "b": "bond_work",
+    "x": 1.7353451243375224
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 3.4696437127069197
+   },
+   {
+    "a": "force_bond",
+    "b": "bond_work",
+    "x": 3.587559051082967
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 3.622216143500167
+   },
+   {
+    "a": "force_hold",
+    "b": "bond_work",
+    "x": 3.7398387882040187
+   },
+   {
+    "a": "curv_bond",
+    "b": "curv_hold",
+    "x": 4.332590050105421
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 4.647056350102323
+   },
+   {
+    "a": "heat",
+    "b": "bond_work",
+    "x": 4.738162932951795
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 4.870211997851548
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 4.875941347038144
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 4.88146179858535
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 4.887095558645102
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 5.0174877883245435
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.116104762268616
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.118309308540152
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.12698417868829
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.129277527197194
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 5.253892058344829
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.345440104229718
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.345931936493926
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.349127249344701
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.349612767972578
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 5.4281870633353435
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.493014731862185
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.494156933386064
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.496844681452397
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.497948462574957
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 5.567208005213584
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 5.605284775107038
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.62526879153237
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.6255044222173085
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.627248278073074
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.627525765744302
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 5.6508787739588335
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 5.681462440269476
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.728534151628114
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.7292681410425805
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.7305916081497275
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.731297127663554
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 5.779661816317245
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 5.798857313954983
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.822291753161231
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.822649906429252
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.82357454454234
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.823791510929677
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 5.848809903657777
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 5.864709620003835
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.90151181414293
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.9022818596875535
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.90272434303267
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.903275971244646
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 5.940584680359936
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 5.952263394961406
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.9744325595136845
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.974685787851962
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 5.975257022619867
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 5.975504611786704
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 5.99838991193208
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.008331905012365
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.038514351536521
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.038953377573324
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.039313157047489
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.039676731364408
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.070145541614238
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.078011624562761
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.098127577557812
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.098718269463916
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.098812060202301
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.099015728459455
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.119600402497919
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.126445037991743
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.152014522694309
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.152908936364757
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.178591426818263
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.184252588150552
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.20258326529578
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.203213125112272
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.2217474342859065
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.226753699081345
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.248986716907289
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.249147818978676
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.24922727037246
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.249635784189798
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.271847440141946
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.276117851885557
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.2928459925017535
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.292976473583195
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.293053966290113
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.2933038090266225
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.310101198963221
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.313928235616446
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.333593817982563
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.333771649104753
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.3338361212661765
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.334101544784863
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.35364928480114
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.356985351898036
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.372307914446703
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.3724204687965145
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.372469794951447
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.37263150377537
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.387990449214599
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.391012604360797
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.408537871362383
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.408674543575254
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.4086878758358985
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.4088674423547225
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.426504625274857
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.429183309856013
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.44316199038444
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.443575963420521
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.457653669720526
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.460101684035391
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.476224623860956
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.476377733879836
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.492178544454868
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.494376684750812
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.507310986056552
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.507418421550802
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.5206752952390135
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.5226991701768835
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.53717514855166
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.537278244670556
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.537289371064517
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.537516579238536
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.551960325136996
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.553796655042612
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.565884092987121
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.5659571284281295
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.565970298370558
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.566034699566736
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.578219706236348
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.579920701015876
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.593195127526694
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.593223600066224
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.606820553199494
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.608377491159975
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.61962656107456
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.619731675106385
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.631166679447056
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.632616975717097
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.644933723071957
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.645213905655865
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.65750819101996
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.658845094802294
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.669425311680278
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.669488589930263
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.669497389194567
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.669549976119755
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.680200500435872
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.681451576781843
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.693020582074314
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.693160205837196
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.704613277706193
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.705773606123794
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.725861169043282
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.726952038808596
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.737684465948046
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.7379114766663095
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.748608927223725
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.749625692052191
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.768585701784567
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.769544606879588
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.779655236333851
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.779709090156684
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.779717751967241
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.779789377949453
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.789880283336815
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.790778470306469
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.799668406719228
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.7998120945626495
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.808728907737716
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.809578772081509
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.828745146231097
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.829544538039965
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.838031493953233
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.838152460327718
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.846586153090888
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.847344433424812
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.85640967684801
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.856487971959183
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.865468748619398
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.866184348136954
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.874256276118055
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.874296216043564
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.874301335323863
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.87433726911496
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.882404098550284
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.883085047144863
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.891679534496982
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.891745220397899
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.90027469056313
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.900919405976755
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.908590941557921
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.908621496278021
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.916391941875982
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.917006732253465
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.925115270600481
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.9251704972479144
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.93335341078331
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.933937242883832
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.941301733833908
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.941317364846736
+   },
+   {
+    "a": "force_bond",
+    "b": "heat",
+    "x": 6.941318372244702
+   },
+   {
+    "a": "force_hold",
+    "b": "heat",
+    "x": 6.941348065465857
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.94872782766636
+   },
+   {
+    "a": "force_bond",
+    "b": "force_hold",
+    "x": 6.949285718427341
+   }
+  ],
+  "gaps": [
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=bond_work",
+    "gap": 0.0
+   },
+   {
+    "frm": "force_bond=bond_work",
+    "to": "heat=bond_work",
+    "gap": 0.0
+   },
+   {
+    "frm": "heat=bond_work",
+    "to": "heat=bond_work",
+    "gap": 0.4560852629382445
+   },
+   {
+    "frm": "heat=bond_work",
+    "to": "force_bond=force_hold",
+    "gap": 0.35098429846792223
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.512107267066242
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "heat=bond_work",
+    "gap": 0.4151682958651137
+   },
+   {
+    "frm": "heat=bond_work",
+    "to": "force_bond=heat",
+    "gap": 1.7342985883693973
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=bond_work",
+    "gap": 0.11791533837604717
+   },
+   {
+    "frm": "force_bond=bond_work",
+    "to": "force_hold=heat",
+    "gap": 0.034657092417200275
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=bond_work",
+    "gap": 0.11762264470385153
+   },
+   {
+    "frm": "force_hold=bond_work",
+    "to": "curv_bond=curv_hold",
+    "gap": 0.5927512619014021
+   },
+   {
+    "frm": "curv_bond=curv_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.31446629999690234
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "heat=bond_work",
+    "gap": 0.0911065828494717
+   },
+   {
+    "frm": "heat=bond_work",
+    "to": "force_bond=heat",
+    "gap": 0.13204906489975343
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.0057293491865957336
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 0.005520451547205596
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.005633760059752468
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.1303922296794413
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.09861697394407276
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.0022045462715354347
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 0.008674870148138503
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.0022933485089042804
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.12461453114763454
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=heat",
+    "gap": 0.09154804588488918
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.0004918322642080142
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 0.0031953128507744566
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.0004855186278769352
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.07857429536276594
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.06482766852684119
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.0011422015238791161
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 0.0026877480663332065
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.0011037811225600436
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.0692595426386271
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0380767698934541
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.01998401642533132
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.00023563068493892558
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 0.0017438558557651973
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00027748767122837137
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.023353008214531457
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.030583666310642244
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.047071711358638524
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.0007339894144662296
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 0.001323467107146925
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.0007055195138265802
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.04836468865369081
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.01919549763773798
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.023434439206248214
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.00035815326802079994
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 0.0009246381130880721
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00021696638733725848
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.025018392728100025
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.015899716346058135
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.0368021941390948
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.0007700455446233434
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 0.00044248334511642895
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.0005516282119764071
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.037308709115289496
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.011678714601470297
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.022169164552278353
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.0002532283382778999
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 0.0005712347679045493
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.0002475891668369812
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.02288530014537571
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.009941993080285094
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.030182446524156248
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.0004390260368030141
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 0.0003597794741647675
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.0003635743169194683
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.030468810249829836
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.007866082948522646
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.020115952995051423
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.0005906919061038352
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 9.379073838466923e-05
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00020366825715445458
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.020584674038463646
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0068446354938238585
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.025569484702566037
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 0.0008944136704487349
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.025682490453506013
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.005661161332288778
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.018330677145227625
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 0.0006298598164926617
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.018534309173634078
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.005006264795438753
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.022233017825943335
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.000161102071387198
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 7.945139378406907e-05
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00040851381733819636
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.022211655952148135
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.004270411743610758
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.01672814061619654
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.00013048108144175785
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 7.749270691803645e-05
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.0002498427365091871
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.01679738993659896
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0038270366532247024
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.01966558236611693
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.00017783112218960895
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 6.447216142380086e-05
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00026542351868652503
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.019547740016276904
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.003336067096896045
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.015322562548667484
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.00011255434981105594
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 4.932615493213888e-05
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00016170882392341213
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.01535894543922911
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.003022155146197747
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.017525267001586187
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.00013667221287061437
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 1.3332260644816074e-05
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00017956651882400365
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.01763718292013472
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0026786845811557214
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.013978680528427212
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00041397303608103897
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.0140777063000046
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.002448014314865077
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.01612293982556512
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00015311001888029807
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.015800810575031576
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0021981402959445617
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.012934301305739915
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00010743549424940824
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.013256873688211712
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0020238749378700405
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.014475978374776766
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 0.0001030961188961399
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 1.1126393960836367e-05
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 0.0002272081740191112
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.014443745898459426
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0018363299056165516
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.012087437944508395
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 7.303544100878412e-05
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 1.31699424281706e-05
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 6.44011961785651e-05
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.012185006669612086
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0017009947795276759
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.013274426510817783
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 2.847253953053297e-05
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.013596953133269807
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.001556937960480731
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.011249069914585519
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00010511403182444923
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.011435004340671462
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.001450296270040674
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.012316747354859992
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00028018258390805073
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.012294285364094826
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0013369037823345309
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.01058021687798405
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 6.327824998475506e-05
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 8.799264303860355e-06
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 5.258692518772534e-05
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.010650524316117682
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0012510763459703256
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.011569005292471068
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00013962376288212397
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.011453071868997355
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.001160328417600276
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0200875629194881
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0010908697653144728
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.010732427139449996
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00022701071826336516
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.010697450557415777
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0010167648284653552
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.018960009732376548
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0009589050950209455
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.010110629454262998
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 5.3853822833183074e-05
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 8.661810556809257e-06
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 7.162598221199801e-05
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.01009090538736146
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0008981869696542688
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.008889936412758814
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00014368784342178031
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.008916813175066984
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.000849864343792639
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.019166374149587995
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0007993918088677887
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.00848695591326809
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 0.00012096637448522074
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.008433692763169631
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0007582803339243327
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.0090652434231977
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 7.829511117307675e-05
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.008980776660215462
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0007155995175560648
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.008071927981100124
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 3.9939925509102636e-05
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 5.119280299226148e-06
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 3.5933791097342294e-05
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.008066829435323442
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0006809485945789007
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.008594487352119096
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 6.568590091760029e-05
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.008529470165230535
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0006447154136255406
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.007671535581165401
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 3.055472009982907e-05
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.007770445597961029
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.000614790377483132
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.008108538347015859
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_hold=heat",
+    "gap": 5.5226647433848086e-05
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.008182913535395464
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0005838321005224856
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_hold=heat",
+    "gap": 0.0073644909500751865
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=heat",
+    "gap": 1.5631012828087876e-05
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_bond=heat",
+    "gap": 1.0073979659352972e-06
+   },
+   {
+    "frm": "force_bond=heat",
+    "to": "force_hold=heat",
+    "gap": 2.9693221155646654e-05
+   },
+   {
+    "frm": "force_hold=heat",
+    "to": "force_bond=force_hold",
+    "gap": 0.0073797622005029595
+   },
+   {
+    "frm": "force_bond=force_hold",
+    "to": "force_bond=force_hold",
+    "gap": 0.0005578907609811168
+   }
+  ],
+  "scaling": {
+   "force_bond": {
+    "exponent": -18.139179954428457,
+    "compass": {
+     "V1_ols": -3.5377461865789566,
+     "V2_theil_sen": -18.888048761708106,
+     "V3_finite_diff": -18.139179954428457,
+     "spread": 0.8049665863910201,
+     "verdict": "SPLIT"
+    },
+    "breakpoints": []
+   },
+   "force_hold": {
+    "exponent": -2.5947402446175825,
+    "compass": {
+     "V1_ols": -2.5947402446175825,
+     "V2_theil_sen": -8.980911626229581,
+     "V3_finite_diff": -0.041193196214736154,
+     "spread": 2.4611987249424043,
+     "verdict": "SPLIT"
+    },
+    "breakpoints": [
+     5.292462239573572,
+     5.294804172612565,
+     5.298317072171055,
+     5.300659005210048,
+     5.303000938249041,
+     5.305342871288035,
+     5.393020926187096,
+     5.395319676986276,
+     5.397618427785455,
+     5.401066553984224,
+     5.403365304783402,
+     5.40566405558258,
+     5.407962806381761,
+     5.5790216768512115,
+     5.580826423616332,
+     5.582328430773239,
+     5.583830437930146,
+     5.586083448665504,
+     5.587585455822412,
+     5.589087462979318,
+     5.590589470136224,
+     5.661734510766265,
+     5.663285130876461,
+     5.665611061041755,
+     5.667161681151951,
+     5.668712301262147,
+     5.670262921372343,
+     5.672588851537637,
+     5.674139471647833,
+     5.67569009175803,
+     5.78332934904546,
+     5.784468037321364,
+     5.786176069735219,
+     5.788453446287025,
+     5.789592134562929,
+     5.791300166976782,
+     5.792438855252685,
+     5.793577543528588,
+     5.7947162318044905,
+     5.852803433503672,
+     5.854043156035457,
+     5.855179596133455,
+     5.856212753797668,
+     5.85776249029399,
+     5.858795647958203,
+     5.859828805622416,
+     5.860861963286631,
+     5.862411699782951,
+     5.863444857447165,
+     5.864478015111379,
+     5.941781075371806,
+     5.942784688680068,
+     5.94378830198833,
+     5.945293721950723,
+     5.946297335258984,
+     5.947300948567246,
+     5.948304561875509,
+     5.949809981837901,
+     5.950813595146162,
+     5.9518172084544245,
+     5.999903512545907,
+     6.000741752776559,
+     6.001579993007211,
+     6.002418233237865,
+     6.003675593583845,
+     6.004513833814498,
+     6.005352074045151,
+     6.006190314275804,
+     6.007447674621783,
+     6.008285914852436,
+     6.009124155083089,
+     6.06968334391431,
+     6.070481299755418,
+     6.07167823351708,
+     6.072476189358188,
+     6.073274145199296,
+     6.074072101040404,
+     6.075269034802066,
+     6.076066990643175,
+     6.076864946484282,
+     6.0776629023253905,
+     6.0784608581664985,
+     6.118152630990829,
+     6.118940773128598,
+     6.120122986335253,
+     6.120911128473022,
+     6.122487412748563,
+     6.123669625955217,
+     6.124457768092988,
+     6.125245910230758,
+     6.126034052368528,
+     6.127216265575183,
+     6.128004407712954,
+     6.128792549850723,
+     6.176973547425252,
+     6.177686347762393,
+     6.178755548268103,
+     6.179468348605243,
+     6.180181148942385,
+     6.180893949279525,
+     6.181963149785236,
+     6.182675950122377,
+     6.184101550796658,
+     6.184814351133799,
+     6.1858835516395105,
+     6.187309152313791,
+     6.219969447688685,
+     6.220668502420151,
+     6.22171708451735,
+     6.222416139248819,
+     6.223115193980284,
+     6.223814248711752,
+     6.22486283080895,
+     6.225561885540417,
+     6.226959995003349,
+     6.227950664814912,
+     6.2285338949751035,
+     6.229117125135296,
+     6.270608320579096,
+     6.2712377916609165,
+     6.272181998283645,
+     6.272811469365464,
+     6.273440940447282,
+     6.2740704115291,
+     6.275014618151829,
+     6.275644089233648,
+     6.276273560315467,
+     6.276903031397286,
+     6.277532502479104,
+     6.278476709101833,
+     6.307405430814619,
+     6.308822222611754,
+     6.309388939330609,
+     6.309955656049463,
+     6.310522372768316,
+     6.311372447846599,
+     6.311939164565453,
+     6.312505881284306,
+     6.313072598003161,
+     6.313922673081442,
+     6.314489389800295,
+     6.315056106519151,
+     6.315622823238004,
+     6.35189905163975,
+     6.352468781426549,
+     6.353038511213351,
+     6.353608241000151,
+     6.355032565467151,
+     6.355602295253953,
+     6.3561720250407525,
+     6.357026619720953,
+     6.3575963495077525,
+     6.358166079294554,
+     6.358641651447546,
+     6.359117223600541,
+     6.386197770058102,
+     6.386672222399655,
+     6.387146674741207,
+     6.387858353253537,
+     6.38833280559509,
+     6.3888072579366435,
+     6.389281710278197,
+     6.389993388790527,
+     6.3904678411320806,
+     6.390942293473633,
+     6.391416745815186,
+     6.392128424327516,
+     6.392602876669069,
+     6.393077329010623,
+     6.3935517813521745,
+     6.423938525556227,
+     6.424425573522031,
+     6.425156145470735,
+     6.42564319343654,
+     6.426130241402341,
+     6.426617289368145,
+     6.427347861316852,
+     6.427834909282655,
+     6.428321957248458,
+     6.42880900521426,
+     6.429296053180065,
+     6.43002662512877,
+     6.430513673094573,
+     6.431000721060376,
+     6.431487769026179,
+     6.455898626747701,
+     6.456327361533882,
+     6.456970463713155,
+     6.4573991984993375,
+     6.457827933285518,
+     6.458256668071699,
+     6.458899770250973,
+     6.459328505037154,
+     6.459757239823336,
+     6.460185974609516,
+     6.460829076788789,
+     6.461257811574971,
+     6.461686546361152,
+     6.462115281147333,
+     6.462544015933515,
+     6.489938812054649,
+     6.4904118025829005,
+     6.490884793111153,
+     6.49159427890353,
+     6.491988781891486,
+     6.492383284879444,
+     6.492777787867401,
+     6.4933695423493365,
+     6.4937640453372945,
+     6.494158548325251,
+     6.494553051313207,
+     6.494947554301165,
+     6.4955393087831,
+     6.4959338117710566,
+     6.496328314759015,
+     6.496722817746971,
+     6.518439533298449,
+     6.518883775485195,
+     6.519328017671943,
+     6.5199943809520615,
+     6.52043862313881,
+     6.520882865325557,
+     6.521327107512304,
+     6.521993470792423,
+     6.52243771297917,
+     6.522881955165919,
+     6.523326197352665,
+     6.523992560632784,
+     6.524436802819533,
+     6.524881045006279,
+     6.525325287193026,
+     6.5500464132778,
+     6.550439040690125,
+     6.551027981808611,
+     6.551420609220936,
+     6.5518132366332615,
+     6.552205864045585,
+     6.552794805164072,
+     6.553187432576396,
+     6.55358005998872,
+     6.553972687401046,
+     6.55436531481337,
+     6.5549542559318565,
+     6.555346883344181,
+     6.555739510756505,
+     6.55613213816883,
+     6.576241130860955,
+     6.576603865963245,
+     6.5771479686166785,
+     6.577510703718968,
+     6.577873438821256,
+     6.578236173923547,
+     6.57878027657698,
+     6.579143011679269,
+     6.5795057467815585,
+     6.579868481883848,
+     6.580412584537281,
+     6.580775319639571,
+     6.581138054741859,
+     6.581500789844149,
+     6.581863524946438,
+     6.582407627599873,
+     6.583133097804451,
+     6.604799052106315,
+     6.60513378008647,
+     6.6054685080666244,
+     6.605970600036857,
+     6.606305328017012,
+     6.6066400559971665,
+     6.607309511957476,
+     6.607811603927708,
+     6.608146331907864,
+     6.608481059888019,
+     6.608815787868173,
+     6.6093178798384065,
+     6.6096526078185605,
+     6.609987335798715,
+     6.61032206377887,
+     6.6108241557491025,
+     6.611493611709412,
+     6.6287946086450065,
+     6.629174013631712,
+     6.629553418618415,
+     6.6301225260984715,
+     6.630501931085176,
+     6.63088133607188,
+     6.6312607410585835,
+     6.631829848538641,
+     6.632209253525345,
+     6.632588658512049,
+     6.632968063498755,
+     6.633347468485459,
+     6.633916575965515,
+     6.634295980952218,
+     6.634675385938923,
+     6.635023551907652,
+     6.655456295892034,
+     6.6557735205863695,
+     6.656090745280707,
+     6.656566582322212,
+     6.656883807016549,
+     6.657201031710887,
+     6.657518256405222,
+     6.65783548109956,
+     6.658311318141064,
+     6.658628542835402,
+     6.6589457675297385,
+     6.659262992224075,
+     6.65973882926558,
+     6.660056053959917,
+     6.660373278654254,
+     6.660690503348592,
+     6.661166340390096,
+     6.661483565084432,
+     6.661800789778769,
+     6.677977286900729,
+     6.678327522077942,
+     6.678677757255157,
+     6.6792031100209766,
+     6.67955334519819,
+     6.679903580375404,
+     6.680253815552618,
+     6.680779168318439,
+     6.681129403495653,
+     6.681479638672868,
+     6.68182987385008,
+     6.6821801090272945,
+     6.682705461793115,
+     6.683055696970328,
+     6.683405932147543,
+     6.6837561673247565,
+     6.684281520090578,
+     6.684981990445005,
+     6.702478863292635,
+     6.702775003625179,
+     6.7030711439577235,
+     6.703515354456539,
+     6.703811494789084,
+     6.704107635121629,
+     6.704403775454172,
+     6.704699915786716,
+     6.705144126285534,
+     6.705440266618078,
+     6.705736406950623,
+     6.706032547283167,
+     6.706476757781982,
+     6.706772898114528,
+     6.707069038447073,
+     6.707365178779616,
+     6.707809389278433,
+     6.708105529610976,
+     6.708401669943522,
+     6.72351461598146,
+     6.723839589593221,
+     6.724164563204982,
+     6.724652023622625,
+     6.724976997234385,
+     6.725301970846147,
+     6.7256269444579075,
+     6.726114404875549,
+     6.726439378487309,
+     6.726764352099071,
+     6.727089325710832,
+     6.727414299322593,
+     6.727901759740234,
+     6.728226733351995,
+     6.728551706963756,
+     6.728876680575517,
+     6.729364140993159,
+     6.72968911460492,
+     6.730014088216681,
+     6.746342228797147,
+     6.746650160653543,
+     6.747112058438136,
+     6.747419990294532,
+     6.747727922150928,
+     6.748035854007325,
+     6.748497751791918,
+     6.748805683648313,
+     6.74911361550471,
+     6.749421547361106,
+     6.7497294792175015,
+     6.7501913770020945,
+     6.750499308858491,
+     6.750807240714887,
+     6.751115172571283,
+     6.751577070355876,
+     6.751885002212273,
+     6.752192934068668,
+     6.766324038189295,
+     6.766595309254175,
+     6.767002215851496,
+     6.767273486916377,
+     6.767544757981257,
+     6.767816029046139,
+     6.768222935643459,
+     6.768494206708339,
+     6.768765477773219,
+     6.769036748838099,
+     6.7694436554354205,
+     6.769714926500301,
+     6.769986197565181,
+     6.770257468630061,
+     6.770528739694943,
+     6.770935646292264,
+     6.771206917357143,
+     6.771478188422024,
+     6.771749459486904,
+     6.772698908213985,
+     6.787418802295007,
+     6.7876797978187655,
+     6.788071291104399,
+     6.788332286628156,
+     6.788593282151912,
+     6.788854277675671,
+     6.789245770961304,
+     6.7895067664850615,
+     6.789767762008818,
+     6.790028757532575,
+     6.790289753056332,
+     6.790681246341967,
+     6.790942241865722,
+     6.79120323738948,
+     6.7914642329132375,
+     6.791855726198871,
+     6.792116721722628,
+     6.792377717246385,
+     6.792638712770141,
+     6.793030206055777,
+     6.793291201579534,
+     6.793552197103289,
+     6.806566466333305,
+     6.806826636780421,
+     6.807216892451093,
+     6.807477062898209,
+     6.807737233345324,
+     6.807997403792439,
+     6.808387659463112,
+     6.8086478299102255,
+     6.8089080003573415,
+     6.8091681708044565,
+     6.809428341251572,
+     6.809818596922244,
+     6.810078767369359,
+     6.810338937816474,
+     6.810599108263589,
+     6.810989363934262,
+     6.8112495343813775,
+     6.811509704828491,
+     6.8117698752756075,
+     6.81268047184051,
+     6.826692124421314,
+     6.826942487971301,
+     6.827318033296283,
+     6.827568396846271,
+     6.827818760396259,
+     6.828069123946247,
+     6.828319487496235,
+     6.828695032821215,
+     6.8289453963712035,
+     6.829195759921191,
+     6.829446123471179,
+     6.8298216687961615,
+     6.830072032346149,
+     6.830322395896135,
+     6.830572759446124,
+     6.8309483047711055,
+     6.831198668321092,
+     6.831449031871082,
+     6.831699395421069,
+     6.832575667846026,
+     6.844428015868576,
+     6.844699013157051,
+     6.845105509089762,
+     6.845376506378237,
+     6.845647503666711,
+     6.845918500955186,
+     6.846324996887898,
+     6.846595994176371,
+     6.846866991464847,
+     6.847137988753322,
+     6.847408986041796,
+     6.847815481974507,
+     6.848086479262982,
+     6.848357476551455,
+     6.84862847383993,
+     6.849034969772643,
+     6.849305967061117,
+     6.84957696434959,
+     6.8498479616380665,
+     6.850796452147725,
+     6.862894960972878,
+     6.863462478730623,
+     6.863689485833721,
+     6.863916492936818,
+     6.864143500039914,
+     6.864484010694561,
+     6.864711017797657,
+     6.864938024900756,
+     6.865165032003853,
+     6.865392039106951,
+     6.8657325497615975,
+     6.865959556864694,
+     6.8661865639677915,
+     6.866413571070889,
+     6.866754081725534,
+     6.8669810888286325,
+     6.867208095931729,
+     6.867435103034828,
+     6.8677756136894725,
+     6.868002620792571,
+     6.868229627895668,
+     6.868456634998766,
+     6.869251159859607,
+     6.880376700478697,
+     6.8805929495304365,
+     6.880917323108046,
+     6.881133572159785,
+     6.881349821211524,
+     6.881566070263262,
+     6.881782319315002,
+     6.882106692892611,
+     6.88232294194435,
+     6.88253919099609,
+     6.882755440047829,
+     6.883079813625438,
+     6.883296062677176,
+     6.883512311728916,
+     6.883728560780655,
+     6.884052934358265,
+     6.884269183410004,
+     6.884485432461743,
+     6.884701681513482,
+     6.885026055091091,
+     6.88524230414283,
+     6.885458553194568,
+     6.897839369677845,
+     6.898063624623672,
+     6.8982878795695,
+     6.898624261988241,
+     6.898848516934069,
+     6.899072771879895,
+     6.899297026825723,
+     6.899633409244463,
+     6.899857664190291,
+     6.9000819191361185,
+     6.900306174081947,
+     6.900642556500687,
+     6.900866811446513,
+     6.9010910663923415,
+     6.901315321338168,
+     6.90165170375691,
+     6.901875958702736,
+     6.902100213648565,
+     6.902324468594393,
+     6.902660851013134,
+     6.90288510595896,
+     6.903109360904788,
+     6.903333615850616,
+     6.914581952548504,
+     6.914777166009974,
+     6.914972379471441,
+     6.915265199663644,
+     6.915460413125113,
+     6.915655626586583,
+     6.915850840048051,
+     6.916143660240253,
+     6.916338873701722,
+     6.916534087163191,
+     6.9167293006246595,
+     6.917022120816862,
+     6.917217334278331,
+     6.9174125477398,
+     6.917607761201268,
+     6.917900581393471,
+     6.918095794854941,
+     6.918291008316409,
+     6.9184862217778775,
+     6.9187790419700805,
+     6.918974255431549,
+     6.919169468893018,
+     6.930718419073537,
+     6.931264774392999,
+     6.931483316520784,
+     6.9317018586485695,
+     6.931920400776354,
+     6.932248213968031,
+     6.932466756095815,
+     6.932685298223599,
+     6.9329038403513845,
+     6.933231653543062,
+     6.933450195670846,
+     6.93366873779863,
+     6.933887279926416,
+     6.934215093118092,
+     6.9344336352458775,
+     6.934652177373662,
+     6.934870719501447,
+     6.935198532693123,
+     6.935417074820909,
+     6.9356356169486935,
+     6.935854159076479,
+     6.936181972268154,
+     6.93640051439594,
+     6.936619056523725,
+     6.946409425395723,
+     6.946606008385157,
+     6.946900882869308,
+     6.947097465858741,
+     6.947294048848175,
+     6.947490631837608,
+     6.947785506321758,
+     6.947982089311193,
+     6.948178672300626,
+     6.948375255290059,
+     6.948670129774208,
+     6.948866712763643,
+     6.949063295753076,
+     6.9492598787425095,
+     6.949554753226661,
+     6.949751336216093,
+     6.949947919205528,
+     6.95014450219496,
+     6.950439376679111,
+     6.950635959668544,
+     6.9508325426579765
+    ]
+   },
+   "curv_bond": {
+    "exponent": 0.004892568386352915,
+    "compass": {
+     "V1_ols": 0.008849011541183855,
+     "V2_theil_sen": 0.004892568386352915,
+     "V3_finite_diff": -0.002019307425494329,
+     "spread": 1.4127295245814353,
+     "verdict": "SPLIT"
+    },
+    "breakpoints": []
+   },
+   "curv_hold": {
+    "exponent": 18.47879073101902,
+    "compass": {
+     "V1_ols": 6.8393283911067035,
+     "V2_theil_sen": 18.966974247720042,
+     "V3_finite_diff": 18.47879073101902,
+     "spread": 0.6298822530834421,
+     "verdict": "SPLIT"
+    },
+    "breakpoints": [
+     1.364399209100271
+    ]
+   },
+   "heat": {
+    "exponent": 5.81856865447531,
+    "compass": {
+     "V1_ols": 5.81856865447531,
+     "V2_theil_sen": 1.5232162540574818,
+     "V3_finite_diff": 12.63306117791858,
+     "spread": 1.1711630347784556,
+     "verdict": "SPLIT"
+    },
+    "breakpoints": [
+     4.870675153331219,
+     4.874772602079845,
+     4.877099518329198,
+     4.879021718328819,
+     4.880943918328441,
+     4.884090563928931,
+     4.886539455130664,
+     4.888988346332398,
+     5.117431002703603,
+     5.1191046544871215,
+     5.121615132162399,
+     5.122872273761296,
+     5.124129415360192,
+     5.125386556959088,
+     5.127693630429374,
+     5.129231679409566,
+     5.130943847549561,
+     5.341428110833781,
+     5.343019441817171,
+     5.345072216316174,
+     5.346440732648842,
+     5.347575946683253,
+     5.348477858419405,
+     5.350225092225142,
+     5.351389914762299,
+     5.352840455768648,
+     5.49091586716682,
+     5.49209895790478,
+     5.49328204864274,
+     5.494465139380701,
+     5.495703222981595,
+     5.496528612048857,
+     5.4974510550218465,
+     5.498470551900559,
+     5.500213209967171,
+     5.501446119594426,
+     5.502679029221681,
+     5.622294925489619,
+     5.6234486483670265,
+     5.625029616280289,
+     5.625884106352,
+     5.626738596423712,
+     5.627593086495423,
+     5.629933677221762,
+     5.630992532840533,
+     5.6323145113145605,
+     5.724418331671947,
+     5.725415713855024,
+     5.726911787129638,
+     5.7279091693127135,
+     5.728769690282785,
+     5.729493350039853,
+     5.730578839675454,
+     5.7313024994325215,
+     5.732112716586697,
+     5.73300949113798,
+     5.734354652964904,
+     5.735467920124681,
+     5.736581187284461,
+     5.819175939712604,
+     5.8200566772552405,
+     5.8213777835691936,
+     5.822880715342363,
+     5.823502909572896,
+     5.824436200918697,
+     5.825217601169992,
+     5.826089141752437,
+     5.82705082266603,
+     5.89745774191586,
+     5.898251740667087,
+     5.899442738793929,
+     5.900236737545155,
+     5.9010307362963825,
+     5.901715234973917,
+     5.902577732879676,
+     5.903152731483516,
+     5.903793621600099,
+     5.904500403229426,
+     5.90570380640166,
+     5.90664867840253,
+     5.907807236901551,
+     5.971637292417351,
+     5.972473559333312,
+     5.973204726878681,
+     5.9741438291408455,
+     5.974769897315621,
+     5.9752041851699325,
+     5.975716257201711,
+     5.976665234695572,
+     5.977383477264812,
+     5.978330926486141,
+     5.979766079005847,
+     6.035334145875886,
+     6.035977809633765,
+     6.036621473391645,
+     6.037586969028463,
+     6.038230632786342,
+     6.038785657447347,
+     6.039252043011478,
+     6.040001334514134,
+     6.040567146391186,
+     6.041208712703766,
+     6.04192603345188,
+     6.043346436946985,
+     6.044505347538377,
+     6.045466285538189,
+     6.094723554169057,
+     6.095342839093913,
+     6.0962717664811965,
+     6.096891051406052,
+     6.097510336330907,
+     6.098129621255763,
+     6.0987883089856805,
+     6.0992274341389585,
+     6.09976123166867,
+     6.100408759969799,
+     6.101601646097658,
+     6.102389788235427,
+     6.103177930373198,
+     6.103966072510968,
+     6.148633375028781,
+     6.1492905080677565,
+     6.15027620762622,
+     6.150933340665195,
+     6.151428667485068,
+     6.151923994304943,
+     6.1526669845347515,
+     6.153162311354626,
+     6.153657638174499,
+     6.154262690251111,
+     6.155589537311033,
+     6.1563023376481745,
+     6.157015137985315,
+     6.198773498963801,
+     6.199367511525417,
+     6.200258530367844,
+     6.20085254292946,
+     6.201446555491078,
+     6.202040568052695,
+     6.202693733219746,
+     6.203129176664448,
+     6.203564620109147,
+     6.204066733269618,
+     6.205094549401695,
+     6.205988353059356,
+     6.206687407790822,
+     6.2073864625222885,
+     6.245447569620673,
+     6.246030799780865,
+     6.246905645021153,
+     6.247488875181345,
+     6.248072105341537,
+     6.249157520099218,
+     6.249514951837593,
+     6.249920008394323,
+     6.250427080005616,
+     6.25155659668807,
+     6.25235365920635,
+     6.252983130288168,
+     6.253612601369986,
+     6.28954661664247,
+     6.290071293648721,
+     6.2908583091580965,
+     6.291382986164347,
+     6.291907663170598,
+     6.292432340176848,
+     6.2930030648091595,
+     6.293383547897368,
+     6.293802212664528,
+     6.294331634745242,
+     6.295504379718684,
+     6.296071096437538,
+     6.296637813156392,
+     6.297204529875246,
+     6.330796611880238,
+     6.331235765832265,
+     6.331894496760303,
+     6.3323336507123305,
+     6.332772804664357,
+     6.333211958616382,
+     6.333795671453761,
+     6.334084789224467,
+     6.334456303995844,
+     6.3349213757321925,
+     6.3359466176093395,
+     6.33651634739614,
+     6.33708607718294,
+     6.337655806969741,
+     6.369342024889893,
+     6.3698175970428865,
+     6.370530955272377,
+     6.37100652742537,
+     6.371482099578364,
+     6.371900092680263,
+     6.372440713756469,
+     6.372801127807275,
+     6.373203023034169,
+     6.373752101615777,
+     6.374372401119181,
+     6.374904363909553,
+     6.375436326699925,
+     6.375968289490298,
+     6.405887542232558,
+     6.4063619945741115,
+     6.406836446915665,
+     6.407548125427994,
+     6.407964342462948,
+     6.408322324191303,
+     6.408680305919658,
+     6.40921727851219,
+     6.409621278519672,
+     6.410195497079804,
+     6.410788230479533,
+     6.411275278445336,
+     6.412005850394042,
+     6.4124928983598455,
+     6.412979946325649,
+     6.439767584444838,
+     6.440145617855525,
+     6.440712667971557,
+     6.441090701382244,
+     6.44146873479293,
+     6.441846768203617,
+     6.442413818319648,
+     6.442791851730336,
+     6.443169885141023,
+     6.44354791855171,
+     6.444114968667741,
+     6.444508318573405,
+     6.444877176882224,
+     6.445391928249334,
+     6.445906679616445,
+     6.4466788066671095,
+     6.447193558034218,
+     6.447708309401327,
+     6.473262385588054,
+     6.4736911203742356,
+     6.474119855160417,
+     6.47476295733969,
+     6.475191692125871,
+     6.47556742972518,
+     6.475890170137616,
+     6.476374280756269,
+     6.476697021168706,
+     6.477641058320105,
+     6.478114048848357,
+     6.4788235346407355,
+     6.479296525168986,
+     6.479769515697237,
+     6.5048101290000915,
+     6.5052046319880485,
+     6.505599134976005,
+     6.506190889457941,
+     6.506585392445898,
+     6.507319874388293,
+     6.507748056769671,
+     6.508077960833547,
+     6.50844408409664,
+     6.508888326283387,
+     6.509332568470135,
+     6.509998931750254,
+     6.510443173937001,
+     6.510887416123749,
+     6.534039191716683,
+     6.534410202778964,
+     6.5349667193723855,
+     6.535337730434667,
+     6.535708741496948,
+     6.536079752559228,
+     6.53663626915265,
+     6.537007280214932,
+     6.537281717743153,
+     6.537556155271375,
+     6.538076254517832,
+     6.53866021832039,
+     6.539052845732714,
+     6.539445473145039,
+     6.539838100557364,
+     6.54042704167585,
+     6.540819669088176,
+     6.5412122965005,
+     6.562770187462705,
+     6.563089581443747,
+     6.563568672415312,
+     6.563888066396354,
+     6.564207460377397,
+     6.56452685435844,
+     6.565005945330004,
+     6.565325339311047,
+     6.56564473329209,
+     6.565964127273132,
+     6.566443218244697,
+     6.566800416911747,
+     6.567236979206453,
+     6.567673541501158,
+     6.568110103795863,
+     6.568764947237922,
+     6.569201509532627,
+     6.569638071827334,
+     6.589662329645657,
+     6.59056916740138,
+     6.590931902503669,
+     6.591294637605959,
+     6.591657372708248,
+     6.592201475361682,
+     6.592564210463971,
+     6.593197188460909,
+     6.593602552802882,
+     6.593910099895041,
+     6.594255120731437,
+     6.594589848711591,
+     6.594924576691747,
+     6.595426668661977,
+     6.595761396642133,
+     6.596096124622289,
+     6.5964308526024436,
+     6.617183987372045,
+     6.6175187153522,
+     6.617853443332356,
+     6.6183555353025865,
+     6.618690263282742,
+     6.619024991262897,
+     6.619359719243052,
+     6.619650254692026,
+     6.620019769068711,
+     6.6203700448898415,
+     6.620674750912758,
+     6.621016806417568,
+     6.621585913897624,
+     6.621965318884329,
+     6.622344723871033,
+     6.6227241288577385,
+     6.623293236337793,
+     6.624052046311203,
+     6.641837481348865,
+     6.642154408299621,
+     6.642629798725751,
+     6.642946725676507,
+     6.643263652627259,
+     6.643580579578014,
+     6.644055970004145,
+     6.6443728969549,
+     6.6446898239056535,
+     6.644966541379666,
+     6.6452030493769385,
+     6.645653756329429,
+     6.645978140341702,
+     6.646358336677642,
+     6.646738533013583,
+     6.647308827517491,
+     6.64768902385343,
+     6.64806922018937,
+     6.648449416525309,
+     6.666083323152317,
+     6.666876384888159,
+     6.667193609582496,
+     6.6675108342768326,
+     6.667828058971169,
+     6.668303896012675,
+     6.668621120707011,
+     6.668938345401348,
+     6.669255570095684,
+     6.669493395616645,
+     6.669874144768621,
+     6.670160536907612,
+     6.670447230590633,
+     6.670797465767847,
+     6.671322818533668,
+     6.671673053710881,
+     6.672023288888095,
+     6.672373524065309,
+     6.672898876831129,
+     6.673599347185556,
+     6.690506083121286,
+     6.6907985301123105,
+     6.691237200598845,
+     6.69152964758987,
+     6.6918220945808935,
+     6.692114541571918,
+     6.692553212058454,
+     6.692845659049476,
+     6.6931381060405,
+     6.693430553031524,
+     6.693742723482577,
+     6.694186933981395,
+     6.694483074313938,
+     6.694779214646483,
+     6.695075354979027,
+     6.695519565477844,
+     6.6958157058103875,
+     6.696111846142932,
+     6.712399564432871,
+     6.713436055596775,
+     6.713732195929319,
+     6.714028336261864,
+     6.714472546760679,
+     6.714768687093225,
+     6.715064827425769,
+     6.7156571080908565,
+     6.715980819569192,
+     6.71624693148657,
+     6.716527683328599,
+     6.716852656940361,
+     6.717340117358003,
+     6.7176650909697635,
+     6.717990064581525,
+     6.718315038193286,
+     6.718802498610927,
+     6.719127472222687,
+     6.719452445834449,
+     6.734320683381459,
+     6.735270144303302,
+     6.735541418852399,
+     6.735812693401497,
+     6.736219605225144,
+     6.736490879774243,
+     6.73676215432334,
+     6.737033428872438,
+     6.737440340696085,
+     6.737711615245181,
+     6.737905819164488,
+     6.738139563315722,
+     6.738447962752448,
+     6.7388258888708465,
+     6.739105830171844,
+     6.73941376202824,
+     6.739721693884635,
+     6.740183591669229,
+     6.740491523525625,
+     6.74079945538202,
+     6.756350014130013,
+     6.756657945986408,
+     6.757119843771003,
+     6.757393690579549,
+     6.757633452340244,
+     6.7578732141009406,
+     6.758232856741985,
+     6.7584726185026796,
+     6.758712380263376,
+     6.758952142024072,
+     6.759311784665116,
+     6.759622599088814,
+     6.759949168164606,
+     6.760220439229485,
+     6.760491710294366,
+     6.760898616891687,
+     6.761169887956567,
+     6.761441159021447,
+     6.761712430086328,
+     6.762661878813408,
+     6.776361067589871,
+     6.777310516316954,
+     6.777581787381834,
+     6.7778530584467145,
+     6.778259965044035,
+     6.778531236108916,
+     6.778802507173797,
+     6.7790737782386765,
+     6.779480684835998,
+     6.7797128077211655,
+     6.779905782426622,
+     6.780205717606166,
+     6.780549815903628,
+     6.781024411962969,
+     6.781285407486727,
+     6.781546403010482,
+     6.781807398534239,
+     6.782198891819874,
+     6.78245988734363,
+     6.782720882867387,
+     6.7970756366740055,
+     6.797336632197763,
+     6.797728125483397,
+     6.797989121007154,
+     6.7982501165309115,
+     6.798511112054667,
+     6.798902605340302,
+     6.79916360086406,
+     6.799424596387817,
+     6.799685591911573,
+     6.799870528062229,
+     6.800192290378988,
+     6.8004524608261026,
+     6.800712631273219,
+     6.8009728017203335,
+     6.801363057391006,
+     6.801623227838122,
+     6.801883398285236,
+     6.802143568732351,
+     6.802533824403023,
+     6.803054165297254,
+     6.816192772876561,
+     6.816452943323677,
+     6.8168431989943485,
+     6.8171033694414644,
+     6.817363539888579,
+     6.8176237103356945,
+     6.818013966006367,
+     6.818274136453482,
+     6.818534306900598,
+     6.818794477347713,
+     6.819054647794827,
+     6.819338385879873,
+     6.819634005276658,
+     6.819932308571645,
+     6.820182672121632,
+     6.820558217446614,
+     6.820808580996601,
+     6.821058944546589,
+     6.821309308096578,
+     6.821684853421558,
+     6.8219352169715455,
+     6.822185580521534,
+     6.8348289397959165,
+     6.835705212220873,
+     6.8359555757708605,
+     6.836205939320849,
+     6.83658148464583,
+     6.836831848195818,
+     6.8370822117458045,
+     6.837332575295793,
+     6.837582938845781,
+     6.837958484170763,
+     6.8381452957265205,
+     6.838364897994279,
+     6.8386015741663755,
+     6.839008070099087,
+     6.839279067387562,
+     6.839550064676036,
+     6.839821061964511,
+     6.840227557897222,
+     6.840498555185697,
+     6.840769552474171,
+     6.853235427743996,
+     6.853912920965183,
+     6.854183918253657,
+     6.854432520908881,
+     6.854658728930856,
+     6.8549980409638165,
+     6.855224248985793,
+     6.855450457007765,
+     6.8556766650297405,
+     6.856015977062703,
+     6.856242185084677,
+     6.856468393106651,
+     6.856694601128625,
+     6.856992776292346,
+     6.857333286946993,
+     6.8575602940500895,
+     6.857787301153187,
+     6.858014308256284,
+     6.858354818910931,
+     6.858581826014029,
+     6.858808833117125,
+     6.859035840220223,
+     6.871294223787484,
+     6.872088748648324,
+     6.872315755751422,
+     6.87254276285452,
+     6.872883273509166,
+     6.873110280612264,
+     6.87333728771536,
+     6.873564294818457,
+     6.873791301921554,
+     6.874101858163993,
+     6.8742989108548835,
+     6.874495963545774,
+     6.8747542251334774,
+     6.875078598711086,
+     6.8752948477628255,
+     6.875511096814565,
+     6.875727345866304,
+     6.876051719443913,
+     6.876267968495652,
+     6.87648421754739,
+     6.8767004665991305,
+     6.877457338280217,
+     6.889351036125875,
+     6.889567285177614,
+     6.889783534229353,
+     6.8901079078069625,
+     6.890324156858703,
+     6.89054040591044,
+     6.890756654962179,
+     6.891081028539789,
+     6.891297277591528,
+     6.8915135266432666,
+     6.891729775695007,
+     6.892051837875464,
+     6.892321213687385,
+     6.8925905894993065,
+     6.892859965311228,
+     6.89326402902911,
+     6.8935334048410315,
+     6.893802780652953,
+     6.89402703559878,
+     6.894363418017521,
+     6.894811927909175,
+     6.906136802673457,
+     6.906361057619284,
+     6.906585312565111,
+     6.906921694983852,
+     6.90714594992968,
+     6.907370204875508,
+     6.907594459821335,
+     6.907930842240075,
+     6.908155097185904,
+     6.908379352131731,
+     6.908603607077558,
+     6.908939989496298,
+     6.909115975627382,
+     6.909311189088849,
+     6.909506402550319,
+     6.909799222742522,
+     6.909994436203991,
+     6.910189649665459,
+     6.910384863126928,
+     6.910677683319131,
+     6.9108728967805995,
+     6.911068110242068,
+     6.922878524660923,
+     6.923073738122391,
+     6.923366558314594,
+     6.923561771776063,
+     6.923756985237532,
+     6.923952198699001,
+     6.924245018891203,
+     6.924440232352672,
+     6.924635445814141,
+     6.92483065927561,
+     6.925123479467811,
+     6.925318692929281,
+     6.9255826790705965,
+     6.925801221198382,
+     6.926129034390058,
+     6.926347576517844,
+     6.926566118645628,
+     6.926784660773413,
+     6.92711247396509,
+     6.927331016092873,
+     6.92754955822066,
+     6.927768100348443,
+     6.938804477801571,
+     6.9390230199293566,
+     6.939350833121034,
+     6.9395693752488175,
+     6.939787917376603,
+     6.940006459504389,
+     6.940334272696064,
+     6.94055281482385,
+     6.940771356951634,
+     6.940989899079419,
+     6.941317712271095,
+     6.941536254398881,
+     6.941789725144036,
+     6.941986308133472,
+     6.942281182617621,
+     6.9424777656070535,
+     6.942674348596489,
+     6.942870931585922,
+     6.943165806070072,
+     6.943362389059505,
+     6.943558972048939,
+     6.943755555038372
+    ]
+   },
+   "bond_work": {
+    "exponent": 7.503936185281039,
+    "compass": {
+     "V1_ols": 7.503936185281039,
+     "V2_theil_sen": 1.5942777625060311,
+     "V3_finite_diff": 11.912128454424662,
+     "spread": 0.7875411353265515,
+     "verdict": "SPLIT"
+    },
+    "breakpoints": [
+     4.648855570252681,
+     4.657514928617773,
+     4.665305681665415,
+     4.672227829395609,
+     4.682611050990902,
+     4.689533198721096,
+     4.696455346451291,
+     4.703377494181486,
+     6.270608320579096,
+     6.273440940447282,
+     6.350474727172749,
+     6.353038511213351,
+     6.355602295253953,
+     6.423938525556227,
+     6.426130241402341,
+     6.428321957248458,
+     6.42880900521426,
+     6.488283345205769,
+     6.4904118025829005,
+     6.492383284879444,
+     6.494158548325251,
+     6.54827958992234,
+     6.5500464132778,
+     6.550439040690125,
+     6.551420609220936,
+     6.5518132366332615,
+     6.552205864045585,
+     6.552794805164072,
+     6.553187432576396,
+     6.55358005998872,
+     6.553972687401046,
+     6.555739510756505,
+     6.603627504175772,
+     6.60513378008647,
+     6.6054685080666244,
+     6.605970600036857,
+     6.606305328017012,
+     6.6066400559971665,
+     6.6069747839773205,
+     6.607309511957476,
+     6.607811603927708,
+     6.608146331907864,
+     6.608481059888019,
+     6.609987335798715,
+     6.654346009461855,
+     6.655456295892034,
+     6.6557735205863695,
+     6.656090745280707,
+     6.656566582322212,
+     6.656883807016549,
+     6.657201031710887,
+     6.657518256405222,
+     6.65783548109956,
+     6.658311318141064,
+     6.658628542835402,
+     6.6589457675297385,
+     6.659262992224075,
+     6.660373278654254,
+     6.70144237212873,
+     6.702478863292635,
+     6.702775003625179,
+     6.7030711439577235,
+     6.703515354456539,
+     6.703811494789084,
+     6.704107635121629,
+     6.704403775454172,
+     6.704699915786716,
+     6.705144126285534,
+     6.705440266618078,
+     6.705736406950623,
+     6.706032547283167,
+     6.706476757781982,
+     6.706772898114528,
+     6.707069038447073,
+     6.708401669943522,
+     6.7449565354433645,
+     6.746034296940751,
+     6.746342228797147,
+     6.746650160653543,
+     6.747112058438136,
+     6.747419990294532,
+     6.747727922150928,
+     6.748035854007325,
+     6.748497751791918,
+     6.748805683648313,
+     6.74911361550471,
+     6.749421547361106,
+     6.7497294792175015,
+     6.7501913770020945,
+     6.750499308858491,
+     6.750807240714887,
+     6.751115172571283,
+     6.752192934068668,
+     6.786244322438103,
+     6.787418802295007,
+     6.7876797978187655,
+     6.788071291104399,
+     6.788332286628156,
+     6.788593282151912,
+     6.788854277675671,
+     6.789245770961304,
+     6.7895067664850615,
+     6.789767762008818,
+     6.790028757532575,
+     6.790289753056332,
+     6.790681246341967,
+     6.790942241865722,
+     6.79120323738948,
+     6.7914642329132375,
+     6.791855726198871,
+     6.792116721722628,
+     6.792377717246385,
+     6.793552197103289,
+     6.825565488446369,
+     6.826441760871325,
+     6.826692124421314,
+     6.826942487971301,
+     6.827318033296283,
+     6.827568396846271,
+     6.827818760396259,
+     6.828069123946247,
+     6.828319487496235,
+     6.828695032821215,
+     6.8289453963712035,
+     6.829195759921191,
+     6.829446123471179,
+     6.8298216687961615,
+     6.830072032346149,
+     6.830322395896135,
+     6.830572759446124,
+     6.8309483047711055,
+     6.831198668321092,
+     6.831449031871082,
+     6.862894960972878,
+     6.863121968075976,
+     6.863462478730623,
+     6.863689485833721,
+     6.863916492936818,
+     6.864143500039914,
+     6.864484010694561,
+     6.864711017797657,
+     6.864938024900756,
+     6.865165032003853,
+     6.865392039106951,
+     6.8657325497615975,
+     6.865959556864694,
+     6.8661865639677915,
+     6.866413571070889,
+     6.866754081725534,
+     6.8669810888286325,
+     6.867208095931729,
+     6.867435103034828,
+     6.8677756136894725,
+     6.868002620792571,
+     6.868229627895668,
+     6.896830222421622,
+     6.897615114732018,
+     6.897839369677845,
+     6.898063624623672,
+     6.8982878795695,
+     6.898624261988241,
+     6.898848516934069,
+     6.899072771879895,
+     6.899297026825723,
+     6.899633409244463,
+     6.899857664190291,
+     6.9000819191361185,
+     6.900306174081947,
+     6.900642556500687,
+     6.900866811446513,
+     6.9010910663923415,
+     6.901315321338168,
+     6.90165170375691,
+     6.901875958702736,
+     6.902100213648565,
+     6.902324468594393,
+     6.902660851013134,
+     6.90288510595896,
+     6.903109360904788,
+     6.930718419073537,
+     6.930936961201322,
+     6.931264774392999,
+     6.931483316520784,
+     6.9317018586485695,
+     6.931920400776354,
+     6.932248213968031,
+     6.932466756095815,
+     6.932685298223599,
+     6.9329038403513845,
+     6.933231653543062,
+     6.933450195670846,
+     6.93366873779863,
+     6.933887279926416,
+     6.934215093118092,
+     6.9344336352458775,
+     6.934652177373662,
+     6.934870719501447,
+     6.935198532693123,
+     6.935417074820909,
+     6.9356356169486935,
+     6.935854159076479,
+     6.936619056523725
+    ]
+   }
+  },
+  "log_periodic": {
+   "force_bond": {
+    "period_in_ln_x": 6.0836300336576254,
+    "lambda_ratio": 438.6185082902458,
+    "peak_power_share": 0.7354598483256282,
+    "p_value": 0.0,
+    "verdict": "LOG-PERIODIC"
+   },
+   "force_hold": {
+    "period_in_ln_x": 8.846681859339723,
+    "lambda_ratio": 6951.285318264519,
+    "peak_power_share": 0.8188959459037047,
+    "p_value": 0.0,
+    "verdict": "LOG-PERIODIC"
+   },
+   "curv_bond": {
+    "period_in_ln_x": 8.846681859339723,
+    "lambda_ratio": 6951.285318264519,
+    "peak_power_share": 0.8289788245364316,
+    "p_value": 0.0,
+    "verdict": "LOG-PERIODIC"
+   },
+   "curv_hold": {
+    "period_in_ln_x": 8.846681859339723,
+    "lambda_ratio": 6951.285318264519,
+    "peak_power_share": 0.8099468718680338,
+    "p_value": 0.0,
+    "verdict": "LOG-PERIODIC"
+   },
+   "heat": {
+    "period_in_ln_x": 6.0836300336576254,
+    "lambda_ratio": 438.6185082902458,
+    "peak_power_share": 0.5382951905149926,
+    "p_value": 0.0,
+    "verdict": "LOG-PERIODIC"
+   },
+   "bond_work": {
+    "period_in_ln_x": 6.0836300336576254,
+    "lambda_ratio": 438.6185082902458,
+    "peak_power_share": 0.6601057906733134,
+    "p_value": 0.0,
+    "verdict": "LOG-PERIODIC"
+   }
+  },
+  "hurst": {
+   "force_bond": 0.990966377536504,
+   "force_hold": 0.977067005125074,
+   "curv_bond": 0.9592326100824159,
+   "curv_hold": 1.0023555014645815,
+   "heat": 0.7540090205826884,
+   "bond_work": 0.8951454240368336
+  },
+  "integers": {},
+  "hash": "47335dd74b23"
+ },
+ "T2": {
+  "name": "residual_law",
+  "n": 16,
+  "crossings": [],
+  "gaps": [],
+  "scaling": {
+   "r": {
+    "exponent": 2.585244645917485,
+    "compass": {
+     "V1_ols": 2.6782842435858267,
+     "V2_theil_sen": 2.585244645917485,
+     "V3_finite_diff": 2.474736296908833,
+     "spread": 0.042745799390057584,
+     "verdict": "TRIANGULATED"
+    },
+    "breakpoints": []
+   }
+  },
+  "log_periodic": {
+   "r": {
+    "period_in_ln_x": 4.787491742782047,
+    "lambda_ratio": 120.00000000000009,
+    "peak_power_share": 0.6048951803141336,
+    "p_value": 0.0,
+    "verdict": "LOG-PERIODIC"
+   }
+  },
+  "hurst": {
+   "r": null
+  },
+  "integers": {},
+  "hash": "8ac790ced3e6"
+ },
+ "T3": {
+  "name": "cy_hodge",
+  "n": 773,
+  "crossings": [],
+  "gaps": [],
+  "scaling": {
+   "h21": {
+    "exponent": NaN,
+    "compass": {
+     "V1_ols": -0.980478136466262,
+     "V2_theil_sen": -1.0,
+     "V3_finite_diff": NaN,
+     "spread": NaN,
+     "verdict": "SPLIT"
+    },
+    "breakpoints": [
+     2.0,
+     2.0,
+     2.0,
+     3.0000000000000004,
+     3.0000000000000004,
+     3.0000000000000004,
+     4.0,
+     4.0,
+     4.0,
+     4.0,
+     4.999999999999999,
+     4.999999999999999,
+     4.999999999999999,
+     4.999999999999999,
+     4.999999999999999,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.0,
+     6.999999999999999,
+     6.999999999999999,
+     6.999999999999999,
+     7.999999999999998,
+     7.999999999999998,
+     7.999999999999998,
+     7.999999999999998,
+     9.000000000000002,
+     9.000000000000002,
+     9.000000000000002,
+     9.000000000000002,
+     10.000000000000002,
+     10.000000000000002,
+     10.000000000000002,
+     10.000000000000002,
+     10.000000000000002,
+     11.000000000000002,
+     11.000000000000002,
+     11.000000000000002,
+     11.000000000000002,
+     12.0,
+     12.0,
+     12.0,
+     12.0,
+     12.0,
+     13.0,
+     13.0,
+     13.0,
+     13.0,
+     13.0,
+     13.999999999999996,
+     13.999999999999996,
+     13.999999999999996,
+     13.999999999999996,
+     13.999999999999996,
+     15.0,
+     15.0,
+     15.0,
+     15.0,
+     15.0,
+     15.999999999999998,
+     15.999999999999998,
+     15.999999999999998,
+     15.999999999999998,
+     17.0,
+     17.0,
+     17.0,
+     17.0,
+     17.0,
+     17.999999999999996,
+     17.999999999999996,
+     17.999999999999996,
+     17.999999999999996,
+     18.999999999999996,
+     18.999999999999996,
+     18.999999999999996,
+     18.999999999999996,
+     18.999999999999996,
+     19.999999999999996,
+     19.999999999999996,
+     19.999999999999996,
+     19.999999999999996,
+     19.999999999999996,
+     21.0,
+     21.0,
+     21.0,
+     21.0,
+     21.0,
+     22.000000000000004,
+     22.000000000000004,
+     22.000000000000004,
+     22.000000000000004,
+     22.000000000000004,
+     23.0,
+     23.0,
+     23.0,
+     23.0,
+     23.0,
+     24.000000000000004,
+     24.000000000000004,
+     24.000000000000004,
+     24.000000000000004,
+     24.000000000000004,
+     24.999999999999996,
+     24.999999999999996,
+     24.999999999999996,
+     24.999999999999996,
+     26.000000000000004,
+     26.000000000000004,
+     26.000000000000004,
+     26.000000000000004,
+     26.000000000000004,
+     27.0,
+     27.0,
+     27.0,
+     27.0,
+     27.0,
+     27.999999999999996,
+     27.999999999999996,
+     27.999999999999996,
+     27.999999999999996,
+     27.999999999999996,
+     29.000000000000004,
+     29.000000000000004,
+     29.000000000000004,
+     29.000000000000004,
+     29.000000000000004,
+     30.000000000000004,
+     31.0,
+     31.0,
+     31.0,
+     31.0,
+     31.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     33.0,
+     33.0,
+     33.0,
+     33.0,
+     33.0,
+     34.00000000000001,
+     34.00000000000001,
+     34.00000000000001,
+     34.00000000000001,
+     34.00000000000001,
+     34.99999999999999,
+     34.99999999999999,
+     34.99999999999999,
+     34.99999999999999,
+     34.99999999999999,
+     36.0,
+     36.0,
+     36.99999999999999,
+     36.99999999999999,
+     36.99999999999999,
+     37.99999999999999,
+     37.99999999999999,
+     37.99999999999999,
+     37.99999999999999,
+     37.99999999999999,
+     38.99999999999999,
+     38.99999999999999,
+     38.99999999999999,
+     38.99999999999999,
+     38.99999999999999,
+     40.0,
+     40.0,
+     40.0,
+     41.00000000000001,
+     41.00000000000001,
+     41.00000000000001,
+     41.00000000000001,
+     42.00000000000001,
+     42.00000000000001,
+     43.0,
+     43.0,
+     43.0,
+     43.0,
+     43.0,
+     43.99999999999999,
+     43.99999999999999,
+     43.99999999999999,
+     43.99999999999999,
+     43.99999999999999,
+     44.99999999999999,
+     44.99999999999999,
+     44.99999999999999,
+     44.99999999999999,
+     46.0,
+     46.0,
+     46.0,
+     46.99999999999999,
+     46.99999999999999,
+     46.99999999999999,
+     46.99999999999999,
+     46.99999999999999,
+     48.00000000000001,
+     48.00000000000001,
+     48.99999999999999,
+     48.99999999999999,
+     48.99999999999999,
+     48.99999999999999,
+     49.99999999999999,
+     49.99999999999999,
+     49.99999999999999,
+     49.99999999999999,
+     49.99999999999999,
+     51.0,
+     51.0,
+     52.00000000000001,
+     53.00000000000001,
+     53.00000000000001,
+     53.00000000000001,
+     54.00000000000001,
+     54.00000000000001,
+     54.00000000000001,
+     54.00000000000001,
+     54.00000000000001,
+     55.000000000000014,
+     56.00000000000002,
+     56.00000000000002,
+     57.00000000000001,
+     57.00000000000001,
+     57.00000000000001,
+     57.00000000000001,
+     59.000000000000014,
+     59.000000000000014,
+     59.999999999999986,
+     59.999999999999986,
+     59.999999999999986,
+     61.00000000000001,
+     62.99999999999999,
+     63.99999999999998,
+     63.99999999999998,
+     63.99999999999998,
+     63.99999999999998,
+     64.99999999999999,
+     64.99999999999999,
+     64.99999999999999,
+     64.99999999999999,
+     64.99999999999999,
+     65.99999999999997,
+     65.99999999999997,
+     65.99999999999997,
+     65.99999999999997,
+     65.99999999999997,
+     66.99999999999997,
+     66.99999999999997,
+     66.99999999999997,
+     66.99999999999997,
+     68.00000000000001,
+     68.00000000000001,
+     68.00000000000001,
+     69.00000000000001,
+     69.00000000000001,
+     69.00000000000001,
+     69.00000000000001,
+     69.00000000000001,
+     71.0,
+     72.99999999999999,
+     72.99999999999999,
+     72.99999999999999,
+     74.00000000000003,
+     74.00000000000003,
+     74.99999999999997,
+     74.99999999999997,
+     74.99999999999997,
+     77.00000000000001,
+     77.00000000000001,
+     79.0,
+     79.0,
+     79.0,
+     79.99999999999997,
+     79.99999999999997,
+     83.00000000000003,
+     83.00000000000003,
+     83.00000000000003,
+     83.00000000000003,
+     83.99999999999999,
+     85.00000000000001,
+     85.00000000000001,
+     85.00000000000001,
+     85.99999999999997,
+     85.99999999999997,
+     85.99999999999997,
+     85.99999999999997,
+     85.99999999999997,
+     87.0,
+     88.99999999999999,
+     88.99999999999999,
+     88.99999999999999,
+     90.0,
+     90.0,
+     90.99999999999997,
+     90.99999999999997,
+     90.99999999999997,
+     90.99999999999997,
+     92.00000000000001,
+     94.0,
+     94.0,
+     94.0,
+     94.0,
+     95.0,
+     95.0,
+     95.0,
+     95.0,
+     97.0,
+     98.99999999999999,
+     98.99999999999999,
+     98.99999999999999,
+     98.99999999999999,
+     101.00000000000003,
+     101.00000000000003,
+     101.00000000000003,
+     101.99999999999996,
+     103.00000000000001,
+     103.00000000000001,
+     103.00000000000001,
+     103.99999999999999,
+     104.99999999999997,
+     104.99999999999997,
+     105.99999999999997,
+     105.99999999999997,
+     108.99999999999997,
+     111.99999999999996,
+     111.99999999999996,
+     111.99999999999996,
+     117.00000000000003,
+     117.00000000000003,
+     117.00000000000003,
+     119.99999999999997,
+     122.00000000000003,
+     122.00000000000003,
+     122.00000000000003,
+     122.00000000000003,
+     122.00000000000003,
+     122.99999999999994,
+     122.99999999999994,
+     122.99999999999994,
+     127.99999999999997,
+     127.99999999999997,
+     128.99999999999997,
+     128.99999999999997,
+     138.00000000000006,
+     144.0,
+     144.0,
+     144.0,
+     144.99999999999997,
+     149.0,
+     151.0,
+     151.0,
+     164.99999999999994,
+     164.99999999999994,
+     164.99999999999994
+    ]
+   }
+  },
+  "log_periodic": {
+   "h21": {
+    "period_in_ln_x": 5.153291594497779,
+    "lambda_ratio": 173.00000000000006,
+    "peak_power_share": 0.0699086147009152,
+    "p_value": 0.02,
+    "verdict": "none"
+   }
+  },
+  "hurst": {
+   "h21": 0.8783178407840204
+  },
+  "integers": {
+   "h11": {
+    "n": 769,
+    "prime_fraction": 0.3511053315994798,
+    "null_95": [
+     0.3237971391417425,
+     0.372334200260078
+    ],
+    "verdict": "CHANCE",
+    "mersenne_prime_hits": 36,
+    "connection_classes": {
+     "mirror pair": 9,
+     "triangle / compass triad": 13,
+     "cube": 12,
+     "cube + centre": 22,
+     "hexagon / doubling circle": 14,
+     "thirteen-point ladder": 14
+    }
+   },
+   "h21": {
+    "n": 761,
+    "prime_fraction": 0.4152431011826544,
+    "null_95": [
+     0.3997700394218134,
+     0.4454664914586071
+    ],
+    "verdict": "CHANCE",
+    "mersenne_prime_hits": 60,
+    "connection_classes": {
+     "thirteen-point ladder": 15,
+     "hexagon / doubling circle": 12,
+     "cube + centre": 40,
+     "triangle / compass triad": 34,
+     "cube": 20,
+     "mirror pair": 31
+    }
+   },
+   "chi": {
+    "n": 736,
+    "prime_fraction": 0.0,
+    "null_95": [
+     0.0,
+     0.002717391304347826
+    ],
+    "verdict": "CHANCE",
+    "mersenne_prime_hits": 0,
+    "connection_classes": {
+     "hexagon / doubling circle": 6,
+     "cube": 2
+    }
+   },
+   "degree": {
+    "n": 773,
+    "prime_fraction": 0.04657179818887452,
+    "null_95": [
+     0.09919146183699871,
+     0.14042690815006467
+    ],
+    "verdict": "BELOW-CHANCE",
+    "mersenne_prime_hits": 4,
+    "connection_classes": {
+     "hexagon / doubling circle": 1,
+     "cube + centre": 1,
+     "thirteen-point ladder": 4
+    }
+   }
+  },
+  "hash": "b70805e4412b"
+ },
+ "T4": {
+  "name": "mersenne_exponents",
+  "n": 26,
+  "crossings": [],
+  "gaps": [],
+  "scaling": {
+   "p": {
+    "exponent": 3.4283898278975697,
+    "compass": {
+     "V1_ols": 3.4283898278975697,
+     "V2_theil_sen": 4.831024702116068,
+     "V3_finite_diff": 2.076847091123377,
+     "spread": 0.409123508302509,
+     "verdict": "SPLIT"
+    },
+    "breakpoints": []
+   }
+  },
+  "log_periodic": {
+   "p": {
+    "period_in_ln_x": 3.258096538021482,
+    "lambda_ratio": 26.000000000000004,
+    "peak_power_share": 0.37856395343078075,
+    "p_value": 0.0,
+    "verdict": "LOG-PERIODIC"
+   }
+  },
+  "hurst": {
+   "p": null
+  },
+  "integers": {
+   "p": {
+    "n": 26,
+    "prime_fraction": 1.0,
+    "null_95": [
+     0.2692307692307692,
+     0.5682692307692306
+    ],
+    "verdict": "ABOVE-CHANCE",
+    "mersenne_prime_hits": 4,
+    "connection_classes": {
+     "mirror pair": 1,
+     "triangle / compass triad": 1,
+     "cube + centre": 1,
+     "thirteen-point ladder": 1
+    }
+   }
+  },
+  "hash": "da708365c10b"
+ }
+}
