@@ -27383,3 +27383,21 @@ rate, so the exponent and its y-slope are both fixed.
   amplitude unless the hidden tree coupling is tiny.
 **Status.** Of the four ways out of D2468, (b) and (c) look closed by estimate; left: (d) a visible class with a zero-slope SU(3) (then D2467's premise fails), and
 a switch-on from the visible SU(2) D-term (D2463) itself. Term 12 on Z6': TENSION, strengthened.
+
+## D2470 (29 Nov 2026, pp) — the visible SU(2) D-term along the roll and in the vacuum: as large as inflation for M_s ~ 1e16, and non-zero at our knots [CENTRE, ESTIMATE in code; no search]
+**Inputs.** V_inf = (3 pi^2/2) A_s r M_P^4 with A_s = 2.1e-9, r = 4.2e-4 (D2454 control): V_inf^(1/4) = 4.6e15 GeV. Stack b's angle from the two parts of 0708.2285 eq. 2.9
+[READING: tan theta = Im / Re with Im = (P - Q)/(2 varrho) - (U + V), Re = (P + Q) - (2 varrho/3)(V - U), b = 0; the relative normalisation of the two parts is not checked].
+Stack b (3,0,3,0): theta = 0 at varrho = 1/2.
+| point | y = R2/R1 | y = R1/R2 |
+| y_end = 3.60 | -0.27 | +0.75 |
+| rho (0.866) | -0.22 | -0.29 |
+| i (1) | -0.26 | -0.26 |
+| sqrt3 | -0.32 | 0 (SUSY) |
+D-term V_D ~ (g^2/2) xi^2 with xi ~ theta M_s^2, g^2 ~ 0.5 [order of magnitude]: V_D / V_inf ~ 0.2-3 at M_s = 1e16 GeV, ~2e3-3e4 at M_s = 1e17 GeV.
+**Reading.** (1) During the roll the SU(2) D-term is not small: it is comparable to or larger than the inflation energy unless M_s is below ~1e16 GeV — it would reshape
+the plateau (not in any of our runs). (2) At both knots theta = 0.22-0.29 rad, so v4's vacuum at rho or i carries a string-scale D-term unless charged fields absorb the
+FI term — and the fields charged under stack b's U(1) are the Higgs doublets' sector (b-c, b-d intersections), whose vevs at ~M_s would break electroweak at M_s.
+(3) The only clean vacuum is at the SUSY point itself, y = sqrt3 (or i/sqrt3) — which D2466 found to be a vacuum of F on the level-3 ring.
+**Status.** Upgrades D2465/D2466 from "hint" to "needed": with Z6' visible stacks, v4's shape must settle at i/sqrt3 (level-3 ring, Gamma_0(3)), not at rho. The SL(2,Z)
+knot vacuum carries a string-scale D-term (estimate). And the D-term during the roll must be included in the inflation potential. Both are model changes that need
+a locked re-run before adoption. Term 12 TENSION unchanged.
