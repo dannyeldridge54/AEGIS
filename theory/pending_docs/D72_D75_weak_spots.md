@@ -28916,3 +28916,13 @@ R5-2: "LVS irrelevant" clashes with v6's LVS inputs (m3/2 = c_K W0/Vol, sequeste
 R5-4/5: leftover numbers fine (sigma = 1e-3 floor-limited); an early heavy decay would not change T_rh or Delta N_eff. D2602's arithmetic stands; its physical identification does not.
 Consequence (builder zoom-out): during inflation the copy holds the visible cycle; the OVERALL volume is held only by the LVS two-term potential. This is checklist row C10 / term 12 for the volume itself.
  Next: D2603 computes that barrier against V_inf from the P-engine potential directly.
+
+## D2603 (CENTRE) — does the two-term hold keep the OVERALL volume during inflation? (PREREG_D2603_VOLUME_BARRIER; DEVIATIONS D1: bracket bug, first output invalid, fixed before the rerun) — NOT-HELD
+P-engine potential V = -(3 xi/4)/x^3 + c/x^{10/3} (x = Vol, min at 1.111e4), uplifted to zero (u/x^2; variant u/x^{4/3}), canonical phi = sqrt(2/3) ln x.
+ Barrier/curvature b = V_b/m^2 = 2.4e-4 (p = 2), 5.3e-3 (p = 4/3). With the inflation energy entering as V_inf (x_min/x)^2, the local minimum survives up to V_inf/m^2 = 0.0277 (p = 2) / 0.0282 (p = 4/3).
+ -> held during inflation only if H_inf <= m_vol sqrt(0.028/3) ~ 0.097 m_vol, i.e. m_vol >= 5.1e13 GeV, m3/2 >= 1.55e16 GeV — above M_KK(a) 1.43e15, M_KK(b) 4.89e15 and the W0 <= 100 cap (4.7e15).
+Verdict: NOT-HELD. The overall volume is not held during inflation by v6's own pieces anywhere in the 4D window (the copy + visible racetrack hold the visible cycle only, D2602a).
+Requirement (term 12 / row C10 for the volume): a stabiliser giving the overall volume m >= ~10 H_inf ~ 5e13 GeV during inflation inside the 4D window (e.g. Kallosh-Linde-type strong stabilisation, or a
+ condensate acting on tau_b), OR an inflation energy that does not push the volume (scaling assumption (x_min/x)^2 is the string-frame plateau ∝ M_s^4 — a sequestered inflaton would change it),
+ OR H_inf lower by ~10x (r <~ 4e-6 — not v6's r = 4e-4). Caveat: m_vol = 0.348 m3/2/sqrt(Vol) normalisation flagged (D2577).
+This is now the binding obstruction of v6's modulus sector; D2601's post-inflation requirement sits downstream of it.
