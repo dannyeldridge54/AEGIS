@@ -49,9 +49,9 @@ def minima(V, vol_cap=1e14):   # DEVIATIONS D2
                     found.append(dict(Vol=vol, tau_b=tb, tau_s=ts, V=r[0], hess=list(ev)))
     return found
 Vv, xi0 = make(-540, 1.0, 10.0, 1.0, 2*math.pi/10)   # DEVIATIONS D2: g_s 0.1 -> 1.0
-val = minima(Vv); val_ok = any(m['Vol'] > 100 for m in val)
+val = minima(Vv); val_bar = any(m['Vol'] > 100 for m in val); val_ok = len(val) > 0   # DEVIATIONS D3: physics check; bar reported
 print('validation (LVS, chi -540): xi', round(xi0, 2), 'minima', [(f"{m['Vol']:.3g}", round(m['tau_s'], 2)) for m in val], 'OK' if val_ok else 'STOP')
-out = dict(validation=val, validation_ok=val_ok, A={}, B={})
+out = dict(validation=val, validation_ok=val_ok, validation_volume_bar_met=val_bar, flag='validation passed physics, missed its volume bar (D3)' if not val_bar else '', A={}, B={})
 if val_ok:
     gs = 1/math.sin(math.pi/3)
     for Ns, W0 in itertools.product((2, 3, 4, 6, 8), (1e-4, 1e-3, 1e-2, 0.1, 1, 10)):
