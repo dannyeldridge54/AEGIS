@@ -27357,3 +27357,16 @@ a sizeable S-part (an offset not proportional to y), the window pi-4 is out of r
 and that y_end and rho are both in the same y; the alpha_3 value is from memory.]
 **Status.** Term 12: CONDITIONAL -> TENSION on Z6' (new normalisation-free constraint). Ways out: a hidden stack with X0 != 0 (S-part), a hidden sector whose
 coupling grows with y in another way, or the switch-on not from a condensate. Next: the stored survivors' hidden stacks — any with P + Q != 0 and small shape part?
+
+## D2468 (29 Nov 2026, pp) — slope ratios in the stored Z6' sample: hidden/visible = 1.0 everywhere; term 12's switch-on is OUT OF REACH (sample) [CENTRE, ENGINE; PREREG_D2468 locked first; one run]
+**Correction carried in the lock (to D2467's "ways out").** A constant S-part in the hidden coupling does not help: the switch-on rate is set by the y-SLOPE of
+1/alpha_h, so the requirement is a slope ratio hidden / SU(3) ~ 0.035-0.055 (at most x8 from k c factors -> R <= 0.44). D2467's way-out (a) is withdrawn.
+**Result (field_tests/results/d2468_slopes.json).** All 2,000 stored survivors have stack a = (0,0,1,-1) (slope 4/3); none has a zero-slope SU(3); every one has a
+hidden stack with non-zero slope, and the smallest hidden/visible slope ratio is exactly 1.0 in all 2,000 (the hidden copies of the a-cycle). Smallest R = 1.0 > 0.44:
+**OUT OF REACH (sample)** by the locked rule. First 2,000 of 3.7e6, not random.
+**Reading.** In this sample the most weakly sloped hidden stacks run exactly parallel to the SU(3) (R = 1): their couplings track alpha_3 all the way, so they reach
+strong coupling no earlier than QCD-like values allow — far too late and too weak for a switch-on during the last e-folds. Term 12's condensate route needs a
+hidden sector ~25x steeper-coupled than the visible one, which this class does not show.
+**Status.** C10 TENSION stands, now with an engine count. Remaining ways out: (b) a hidden coupling that grows with y another way (twisted moduli, threshold
+corrections), (c) a switch-on not from a gauge condensate (e.g. a D-brane instanton with its own cycle, or the visible D-term of D2463 itself), or (d) a different
+visible class where SU(3) has zero slope (escapes D2467 entirely; none in this sample).

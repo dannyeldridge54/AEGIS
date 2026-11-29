@@ -1,0 +1,13 @@
+{
+ "n": 2000,
+ "a_cycles": {
+  "(0, 0, 1, -1)": 2000
+ },
+ "zero_slope_SU3": 0,
+ "n_with_hidden_slope": 2000,
+ "R_min_smallest": 1.0,
+ "R_min_hist": {
+  "1.0": 2000
+ },
+ "verdict": "OUT OF REACH (sample)"
+}
