@@ -26779,3 +26779,14 @@ D1-brane instantons in the type I coupling; that is the standard way an eta-func
 condensing group's coupling. At large Im S it is exp(-2 pi Im S x integer), i.e. D2424's exponential ramp with a kappa fixed by instanton charge — a
 second, independent way to get a fixed a kappa besides D2428's 4 pi m / N. Neither has been placed in OUR fold yet.
 Source: arXiv:0806.3102 (partial read).
+
+## D2430 (29 Nov 2026, hints loop tick 3) — are condensing groups of "rank" 13-42 available? Yes in general, not yet in our fold [CENTRE, LITERATURE; 1 search + 1 fetch]
+**Source.** arXiv:1208.3208 (scan of ~1e5 type IIB / F-theory hypersurface models, toward explicit de Sitter): D7 stacks on a divisor carry Sp(N) (transverse
+to the O7), SU(N) after gauge flux, or SO(2N) (on the O7); the number in the condensate's exponent is the dual Coxeter number: N + 1, N, 2N - 2. The largest
+factor is bounded by holomorphicity (N_i <= 3 n_xi / n_i); "many models" have a largest gauge factor exceeding rank one hundred. The same paper notes that the
+gauge flux which rigidifies a divisor can also add the chiral zero modes that spoil pure condensation (the D2426 catch again).
+**Bearing.** D2428's window (dual Coxeter number 13-42 with one unit of flux) is ordinary in the landscape at large, so the switch-on strength is not an
+exotic requirement. It is NOT shown for our fold: v4's groups have ranks 6-7 and 12 (D2317, D2344), and the toroidal Z6-II orbifold's tadpole budget is far
+smaller than these hypersurfaces'. "N" in D2428 should be read as the dual Coxeter number (SU(N): N; Sp(N): N + 1; SO(2N): 2N - 2), e.g. SO(16) gives 14,
+SO(24) gives 22 — within the window with m = 1. [reading]
+Source: arXiv:1208.3208 (first 100k of 935k characters read).
