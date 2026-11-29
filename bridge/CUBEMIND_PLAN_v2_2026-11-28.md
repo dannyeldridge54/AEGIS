@@ -148,7 +148,25 @@ software, running code found online, putting new code live, and anything that se
 - Whether small local models can do stage 5 (driving design tools) reliably: unknown; the RC-filter trial in step 10 is the test.
 - The name of the machine: Danny has not chosen one.
 
+## 9. Improvements found online (28 Nov, evening) — each is a change to test, not a claim
+
+| # | Finding (source) | Change to the plan | How we check it |
+|---|---|---|---|
+| 1 | Small multi-agent systems beat much larger single models on tool-heavy tasks; the gain comes mainly from the ORCHESTRATOR's reasoning; reasoning switched on in the sub-agents helps little and can hurt (ICLR 2026, abstract only — no numbers seen) | Give the centre planner the largest model that fits the card whole; node workers get smaller models with thinking off (the blueprint already sends `think: false`) | step 2: same 40 points, big-planner/small-workers against the current even split |
+| 2 | For small models, interaction-heavy methods (debate, iterative verification between models) are hard to use; independent answers combined by a router work, and the samples can be cached so re-combining costs no model calls (NeurIPS 2026 workshop, abstract only) | Keep "no debate"; add a sample cache: every model answer is stored, and the selector can be re-run over stored answers for free | compare selectors offline on the cached answers from step 2 |
+| 3 | A planner/executor pair with a SMALL curated tool set (30 tools) and a recover-from-failure loop was reliable enough that one of its designs was made and measured in a lab (TeLLAgent, Chemical Science 2026; uses large hosted models, so the result does not transfer to local models automatically) | Cap each node's visible tool list (start at 30 or fewer, the ones for its field); add one retry path that re-plans after a tool error instead of repeating the call | count tool-call failures before and after on the same task list |
+| 4 | Local retrieval: keyword + vector search fused by rank (k = 60) with a small embedding model, plus the neighbouring chunk on each side of a hit. Off-the-shelf rerankers made results WORSE on technical text (0.3–3.1%) and added 0.5–2 seconds. On small collections vector-only sometimes beat the hybrid. "Invest in better embeddings over more complex scoring" (arXiv 2604.15484; small test sets, an LLM judge) | Knowledge pack: hybrid with rank fusion, neighbour expansion, NO reranker. Try two small embedders (the blueprint's nomic-embed-text and bge-small) and keep the one that wins on our own quiz. Later option: tune the embedder on our own notes | step 5's locked quiz, run once per configuration |
+| 5 | Ollama and llama.cpp's own server are near parity in speed on one card; Ollama is simpler for one model at a time; the other gives per-model cache and context settings and visible slot state. Ollama now reports cached prompt tokens. Agent work is advised to have a large context (64K), but only if model + context + cache still fit the card (glukhov.org comparison, no speed numbers) | Stay on Ollama. Put a fixed block (rules + tool list) at the start of every prompt so the prompt cache is reused, and log the cached-token count to confirm it. Set context per role on purpose, never by default. Measure cold start and warm running separately | step 2 logs: cached tokens, tokens per second cold and warm, `ollama ps` showing 100% GPU |
+
+**What did not turn up:** nothing that replaces the plan's main rule (code decides, models propose). Every source above points the same way: small
+tool lists, independent answers, a strong planner, checks done by code.
+
+**Limits of this pass.** Three of the five sources were read as abstracts or summaries only; none was tested here. The scientific-tool list in
+section 3 still needs its own research pass (step 3).
+
 ## Sources
+- Orchestrator-first small agents: https://iclr.cc/virtual/2026/10018422 · OrchSLM: https://neurips.cc/virtual/2026/173771 · TeLLAgent: https://pubs.rsc.org/en/content/articlelanding/2026/sc/d5sc09883a
+- Local retrieval: https://arxiv.org/pdf/2604.15484 · Ollama vs llama.cpp: https://glukhov.org/llm-hosting/comparisons/llama-cpp-vs-ollama/
 - Model sizes by card memory: https://www.morphllm.com/best-ollama-models (updated 11 Nov 2026)
 - Earlier design: `bridge/CUBEMIND_BLUEPRINT.md`, `bridge/FIVE_RING_ENGINE_DESIGN.md`, project docs `FIELD_MACHINE_PLAN.md`, `CUBEMIND_BUILD_CLOUD.md`
 - Tool names in section 3 are from general knowledge of the public scientific Python stack and are to be verified in step 3.
