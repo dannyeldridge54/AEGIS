@@ -28558,3 +28558,12 @@ step 4 visible -> dark (key: stretched strings; fracture = mixing eps); step 5 d
 Mapping (mine): the hold fails because the tilt needs chi > 0 while the standard volume hold needs chi < 0 (D2559); the chi < 0 side is the MIRROR (the +/- sequences swapped, H-D2555), so
 "wrapping around negative space" = the volume is held through the mirror (chi < 0) side while the tilt is set on the chi > 0 side. A second reading: a D-term from the dark/negative-space
 U(1) (psi charged) whose FI term depends on the volume — the "control stick". Test now (D2566): does the hold work at the string-scale volume on the chi = -12 side?
+
+## D2566 (29 Nov 2026) — the hold on the mirror (chi = -12) side: MIRROR-HOLDS, but only at weak coupling g_s = 0.1 (Vol = 1.23e4, tau_s = 3.4, N = 2, W0 = 10) — not at the UFE's own coupling at rho (g_s = 1.15) [CENTRE, COMPUTED; PREREG_D2566_MIRROR_HOLD; tools/rings/mirror_hold_d2566.py]
+Window hit (5e3-5e4): one, g_s = 0.1, P^2 condensate with N = 2, W0 = 10: Vol 1.23e4 — at the string-scale volume — with both Hessian eigenvalues positive. At g_s = 1.15 (tau = rho) and 0.3: no
+minimum in the window. The many "minima" at Vol ~1e12-1e14 are flat-region stops of the minimiser near the search cap (Hessians ~0) — not counted (flagged as numerical artefacts).
+**Meaning for H-D2566.** Holding through the mirror side works — at exactly the volume the string scale wants — but it needs the dilaton weakly coupled, while in v6 the rolling coupling ENDS
+at rho, where g_s ~ 1.15. So the hold and the inflaton pull on the coupling the way the tilt and the hold pulled on chi. Two exits it points to: (1) the field that sets xi (the 10D dilaton) is
+not the rolling tau (they would be different fields — e.g. tau the F-theory fibre of ANOTHER torus, as in branch (b)); (2) a non-perturbative completion: at g_s ~ 1 the alpha'^3 term is the
+full E(tau,3/2) (Green-Gutperle), and E(rho,3/2)/E-at-weak-coupling changes xi's size — compute the hold with xi(tau) = -chi E(tau,3/2)/(4(2pi)^3) at tau = rho instead of the weak-coupling
+xi (next lock). And the tilt sign on the mirror side still needs its other source (D2521).
