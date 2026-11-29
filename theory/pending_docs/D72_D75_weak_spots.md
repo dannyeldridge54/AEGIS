@@ -27619,3 +27619,16 @@ smaller y, lowering r by 12%, with n_s almost unchanged).
 **Reading.** At the conservative M_s = 1e16 (4x the D-term of v4's data-fixed scale, D2488), a visible SU(2) on a cycle aligned with the roll leaves n_s and r untouched; a
 misaligned cycle changes r beyond the rule. Combined with D2483 (SUSY at rho on varrho = 3/4 cycles) and D2488: the candidate vacuum survives inflation IF the SU(2) cycle is
 aligned like (4,-2,6,-3) — a concrete target for the ABb Standard Model scan.
+
+## D2489 (29 Nov 2026, pp) — what "aligned" means: at large y the SU(2) angle is theta ~ k/y, so the D-term tracks the plateau's 1/y^3 slope with a FIXED ratio 2 A k^2 / 14.6; k is quantised (1/sqrt3, 2/sqrt3, 4/sqrt3, 12/sqrt3) [CENTRE, DERIVED + arithmetic in code; no search]
+**Derivation (from D2483's angle, b = 1/2, varrho = sqrt3 y/2).** At large y, Im -> -(U + V + b(P + Q)), Re -> -(y/sqrt3)(V - U + b(Q - P)), so theta ~ k / y with
+k = sqrt3 (U + V + b(P + Q)) / (V - U + b(Q - P)). Then V_D = A theta^2 ~ A k^2 / y^2 has slope -2 A k^2 / y^3, the SAME power as the plateau's dF/dy = 14.6 / y^3:
+the ratio is y-independent, -2 A k^2 / 14.6 = -0.075 k^2 at M_s = 1e16 GeV (A = 0.548, D2487), -0.019 k^2 at v4's data-fixed scale (D2488; ~4x smaller).
+Check against D2486's direct numbers at y = 53: (4,-2,6,-3) predicted 0.025 vs computed 0.023 (ok); (7,1,0,0) 0.40 vs 0.30 (finite-y effect, same order).
+**The 23 varrho = 3/4 classes (D2475) fall into four k values only:** |k| = 1/sqrt3 (6 classes, all multiples of (4,-2,6,-3)): ratio 0.025 / 0.006; 2/sqrt3 (6, e.g. (-2,10,3,-15),
+(10,-2,5,-1)): 0.100 / 0.025; 4/sqrt3 (9, e.g. (7,1,0,0), (1,7,-1,-7)): 0.40 / 0.10; 12/sqrt3 (2, (9,15,-6,-10), (15,9,-5,-3)): 3.6 / 0.91 (at 1e16 / at v4 scale).
+**With D2487 as the calibration** (ratio 0.023 SAFE, 0.30 UNSAFE at 1e16): at M_s = 1e16 only |k| = 1/sqrt3 is safe; at v4's own scale |k| = 1/sqrt3 and 2/sqrt3 are (0.006, 0.025),
+4/sqrt3 is borderline (0.10), 12/sqrt3 is excluded.
+**Reading.** The D-term is a fixed fraction of the inflaton's own slope all along the plateau, so it acts like a small rescaling of the plateau coefficient (7.3 -> 7.3(1 - ratio))
+rather than a new shape — explaining why D2487's failing case moved r and the e-fold count, not n_s. The quantised k gives the ABb scan a short list: SU(2) on a k = 1/sqrt3 or
+2/sqrt3 cycle. [k from the angle reading; tilted wrapping rules still not applied to these classes.]
