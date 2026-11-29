@@ -28023,3 +28023,12 @@ so f_vis = T") is withdrawn — not supersymmetric and not needed. (d) becomes (
 the toy "I_ab = 3 from single-torus flux" is withdrawn (v5's three families come from flux 9 / M = 4, C7).
 **What survives in (d).** The visible D-term along the roll stays ABSENT for SUSY fluxes: (2.17) involves only the Kahler moduli Im T, not tau, so the visible branes stay supersymmetric all along the roll
 (no D2486-type cost). D2518/D2519's Delta N_eff source survives (the size modulus is still in f_vis). The v6 engine point (D2517) is unaffected (it used alpha_s, Delta N_eff only).
+
+## D2521 (29 Nov 2026, v6 steps V3 rest + V4) — the tadpole budget for v6 written down (V3 left needing a full stack list); the tilt's sign has a natural reading (V4) [CENTRE, LITERATURE (hep-th/0406092) + arithmetic + reasoning]
+**V3, budget (eqs. 2.14, 2.28).** With mirrors counted, each D7_i direction: sum_a N_a m^j m^k = -16 (O7 charge); D3: N_flux + N_D3 = 32 - 2 sum_a N_a m^j m^k f^j f^k-type flux terms. For SUSY fluxes f^j f^k < 0 (D2520), every
+fluxed stack ADDS to the D3 budget: N_flux + N_D3 = 32 + 2 sum_a N_a |m m f f|. Example: a visible stack with |f f| = 9 and N = 5 plus the hidden SU(4) with |f f| = 1 needs N_flux + N_D3 = 32 + 90 + 8 = 130 —
+allowed (both are non-negative), but it puts a lot of 3-form flux / D3 charge in the fold, which pulls against v4's tiny W0 = 5.6e-9 (C11) [reading]. **V3 cannot be closed without the explicit visible stack list**
+(wrappings m, fluxes f, multiplicities) of v4/v5 — it is not written in the record in that form (C1/C7 give "flux 9, M = 4", D1697a/D1700 the T^2/Z2 level). Status: V3 OPEN, now with the exact conditions to check.
+**V4, the tilt's sign.** D2511 found the tilt term has the form of a leftover of the brane-tension sum, but the regularised tension is negative while C > 0. Reading: the tau-independent bulk is cancelled by the
+O-planes (negative tension, D2503); if they over-cancel by a fraction delta, the leftover is +delta x (-regularised tension) = +delta E/(4 pi^2) — POSITIVE, as the fit needs. Size: delta = 4 pi^2 C = 1.3e-5 (C = 3.4e-7, D2510)
+to 4.9e-5 (C = 1.25e-6, engine). [Reading; delta not derived. A natural source of a fraction ~1e-5 would be the next thing to find.] V4: sign EXPLAINED (reading), size OPEN.

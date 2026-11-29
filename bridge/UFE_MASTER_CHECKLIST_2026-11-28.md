@@ -543,8 +543,8 @@ CONDITIONAL; tilt C, plateau height, lepton/neutrino/quark inputs are FITTED/INP
 | # | Step to "ready to present" | Status (29 Nov 07:40) |
 | V1 | Every engine goal met with no fitted threshold | DONE (D2517) |
 | V2 | Delta N_eff source computed | DONE as a band 0.08-0.43, window met for 4/6 cases (D2519); fix n and gaugino masses -> one number |
-| V3 | Tadpoles, orientifold images, hypercharge, K-theory for v6's brane stacks (magnetised 7-branes / F-theory) | OPEN — needs a magnetised-brane builder (our IIA builder needs T-dualising) |
-| V4 | Tilt C's size and sign from the tension leftover | OPEN (D2511: function forced, sign open) |
+| V3 | Tadpoles, orientifold images, hypercharge, K-theory for v6's brane stacks (magnetised 7-branes / F-theory) | PARTLY: SUSY rule applied (single-torus flux not SUSY -> D2509 d2 withdrawn; v5 stacks kept, D2520); tadpole budget written (N_flux + N_D3 = 32 + 2 sum N|mmff|, D2521); needs the explicit v4/v5 stack list |
+| V4 | Tilt C's size and sign from the tension leftover | sign EXPLAINED as O-plane over-cancellation (reading, D2521); size delta = 4 pi^2 C ~ 1.3-4.9e-5 OPEN |
 | V5 | Plateau height V_inf (sets A_s) from the construction | OPEN (INPUT in v5 and v6) |
 | V6 | F-theory construction with a rolling fibre tau on the plateau | OPEN (none in print, D2498) |
 | V7 | Control at rho (F-theory geometric description for OUR fold) | CONDITIONAL (D2497) |
