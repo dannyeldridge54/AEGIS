@@ -27315,3 +27315,19 @@ automatically. It is a SADDLE in D2288 (weight 2), so it is not by itself a vacu
 full SL(2,Z) ring (knots i, rho) it is a mismatch; with the level-3 ring the SUSY point is one of the field's own critical points.
 **Next cheap test (lock first):** E(tau,3/2) + E(3 tau,3/2) at tau = i/sqrt3 — critical? minimum or saddle? and is the level-3 minimum (1/2 + i/(2 sqrt3)) SUSY for
 stack b (it has varrho' from its own R2/R1)?
+
+## D2466 (29 Nov 2026, pp) — weight 3/2 on the level-3 ring: our potential F is ZERO exactly at the visible-SUSY shape [CENTRE, COMPUTED; PREREG_D2466 locked first; one run]
+Result (field_tests/results/d2466_fricke32.json), E3 = E(tau,3/2) + E(3 tau,3/2):
+- Fricke tau = i/sqrt3 (visible SU(2) SUSY point): rel. gradient 2.0e-8 -> CRITICAL; Hessian of E3 (-34.6, 81.8, 0) -> SADDLE of E3; F = 1.7e-16 (zero).
+- Gamma_0(3) fixed point 1/2 + i/(2 sqrt3): gradient 2.3e-8, CRITICAL, isotropic MINIMUM of E3 (80.035 vs 80.035); F = 2.3e-16 (zero).
+- i: gradient 0.665, F = 0.196; rho: gradient 0.567, F = 0.143 -> NOT critical (as at weight 2, D2288).
+**Verdict by the lock: VACUUM AT SUSY POINT.** As disclosed, criticality at the Fricke point is forced by the Fricke symmetry (a derivation check); the new facts are
+the weight-3/2 types and values.
+**Reading.** Because F = (4/9) y^2 |d ln E3|^2 >= 0, every critical point of E3, saddle included, is a zero of F — a global minimum of our potential shape. So on the
+level-3 ring, the shape the visible SU(2) stack needs for SUSY (tau_3 = i/sqrt3) is one of the two vacua of our own potential. D2463's mismatch disappears IF v4's
+shape lives on Gamma_0(3) rather than SL(2,Z).
+**Cost, stated plainly.** On the level-3 ring i and rho are no longer vacua (F = 0.196, 0.143). Everything calibrated at the knot rho (the v5 tilt C(E - E(rho)),
+the plateau value, n_s/r runs, term 12's s* and the D2454 runs) assumes the full SL(2,Z) ring and would have to be redone on E3 before this can replace v5.
+Also unsettled: which of the two level-3 vacua the roll reaches, and whether the plateau 16 zeta(2)/(3 zeta(3)) survives (E3 has two cusps, D1608).
+**Status.** HINT (D2465) upgraded to a computed structural match: "level-3 ring puts a vacuum of F exactly at visible SUSY". Promotion into the model needs the
+re-run of the inflation pipeline on E3 (big job; lock first).
