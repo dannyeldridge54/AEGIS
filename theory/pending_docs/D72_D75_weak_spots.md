@@ -27050,3 +27050,15 @@ that sourced 0.6678, so the "from memory" flag is now backed by the record's sou
 - Hints loop tick 26 (29 Nov 08:06Z): record sync, no search. Checklist table rows I4, I7, I13, J6 still said UNTESTED although Batch A (D2315) had settled them; table updated from the record (I7 also notes the copy, D2423/D2438). Lesson from D2449a applied: grep the record before any row.
 
 - Hints loop tick 27 (29 Nov 08:13Z): record sync continued, no search. Table rows I17 (D1605/D2315), I18 (D2315 constraint), N1 (D2383 + D2386: fully closed), M2 (D2367, as Q17) were settled in the record; table updated. Truly untested in the table now: C3, C4, D5 (need v4 brane configuration), N2 (SN1987A edge at 0.3 GeV), N4 (axion quality/isocurvature).
+
+## D2450 (29 Nov 2026, hints loop tick 28) — N4 axion isocurvature and quality: closed by structure from the record, one flag kept [CENTRE, RECORD; no search]
+Axions in the model and what N4 asks of each:
+- **Re tau (the coupling's axion) during inflation:** effectively massless then, carries fluctuations ~1e-4, but its isocurvature leak is <= 6e-8 of the power
+  (D2315, row I7) — HAVE.
+- **The photon-axion** (m ~ 1e-33 eV, f = 0.022 M_P, row N3): at that mass it behaves as dark energy / a frozen field, not as dark matter, so it seeds no
+  dark-matter isocurvature [reading]. Its "quality" (protection of its potential from other shift-breaking terms) is not tested; the record already FLAGS it under
+  the weak-gravity-type bound (D4: f is 5.4 times above M_P/S, line ~17630) — kept as that flag, not a new failure.
+- **A QCD axion:** v4 sets theta-bar = 0 from the weights (row F10, COND), so it does not need a QCD axion and the usual QCD-axion quality problem does not arise
+  in the main branch; the record's branch B (a diluted QCD axion with f_a ~ 1e17 GeV, line ~17389) would bring both isocurvature and quality checks if adopted.
+**N4: UNTESTED -> LIMIT-OK by structure for the main branch** (no dark-matter axion; Re tau leak tiny), with two inherited conditions: F10's theta-bar = 0, and the
+photon-axion's D4 flag. Branch B would reopen it.

@@ -273,7 +273,7 @@
 | N1 | Stellar cooling (Sun, red giants, horizontal branch, white dwarfs) vs axion-photon and dark-photon couplings | LIMIT-OK — dark-photon part (D2383) and axion part by seven orders or more (D2386) |
 | N2 | SN1987A energy loss | UNTESTED |
 | N3 | CAST / helioscope and haloscope limits for the photon-axion | LIMIT-OK expected (m ~ 1e-33 eV) |
-| N4 | Axion isocurvature and quality of every axion in the model | UNTESTED |
+| N4 | Axion isocurvature and quality of every axion in the model | LIMIT-OK by structure (D2450): no dark-matter axion in the main branch; Re τ leak ≤ 6e-8; conditional on F10 (θ̄ = 0) and the photon-axion's D4 flag; branch B would reopen |
 | N5 | Ultra-high-energy cosmic rays, 220 PeV neutrino | X |
 | N6 | Primordial magnetic fields | NONE (too weak) |
 
