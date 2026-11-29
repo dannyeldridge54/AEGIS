@@ -29091,3 +29091,14 @@ T1 (all four within 0.25 e-fold): FAIL (spread 1.7-3.1). T2 (residual read off t
 Reading: the three engines meet in two places, not one — first where force and heat balance (the moment the bath lets go, ~0.55-0.8 e-fold, universal), then where curvature and twist balance
  (the moment the late hold takes over, set by the hold's mass). The residual is decided between the two. Total winding ~20 turns in every run is an artefact of the stop rule (m/H = 200).
 Next (test idea, not locked): read the residual from the pair of points (the force/heat point fixes the release, the curvature/twist point the capture) — e.g. r vs the e-fold gap between them.
+
+## D2619 (LADDER) — zoom ladder: release/capture points at three scales (PREREG_D2619_ZOOM_LADDER) — ladder ends at Z-in as locked; Z-mid connects once its gap is counted right; Z-out connects (record)
+Z-in (the release, delta 0.1): gap between the force point and the curvature point 2.77 / 1.65 / 0.89 e-folds at mu 0.0566 / 0.3 / 0.94; residual change vs mu = 0.0566: 0, -0.5%, +17%.
+ Strict lock (monotone, > 3% noise): NOT-CONNECTED. Reading: the residual ignores the gap while it is > ~1.5 e-folds and responds only when capture comes within ~1 e-fold of release (heavy end).
+Z-mid (modulus decay): the locked predictor r e^{g} (gap in ln a, start of oscillation -> decay) FAILS (ratio spread 2.5x). Diagnosis after the run (not scored): growth of the modulus share against radiation only
+ happens in the radiation era (T_rh -> T_R); with that gap, (Delta N_eff - 0.134)/(r T_rh/T_R) = 1.63, 1.68, 1.68, 1.64 at m3/2 2.7e12, 1e13, 1e14, 9.9e14 — constant to 3%: the connection holds:
+ Delta N_eff(modulus) ≈ 1.65 r (T_rh/T_R) (sub-dominant regime). (Matches the D2601 form; recorded as a derived rule, to be locked as a predictor next time.)
+Z-out (inflation -> reheating): N_reh = 20.2 e-folds of matter-like reheating (Gamma_inf/H_inf = 7.1e-14); N* from the record's matching equation (tools/serapis_calc/nstar.py) = 49.7-50.5 for T_rh 3.7e8-8.9e8 and
+ V*/V_end 1-5 — v6's N* = 50.3 is consistent; dN*/d ln T_rh = 1/3 (band shift 0.29 e-fold). CONNECTED (by construction in the record).
+Where it is "measured in real time": every connection is a rate equality — force/heat balance (release), m = H and curvature balance (capture), Gamma = H (decay, reheating). The observable is set by the
+ gap between the two equalities only when the gap is short (Z-in) or when the gap is counted in the era where the shares actually grow (Z-mid).

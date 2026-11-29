@@ -27,3 +27,13 @@ Status codes: DERIVED · CONDITIONAL (derived given a named condition) · REQUIR
 | U21 | One explicit CY/F-theory fold hosting all of the above | moduli | OPEN; candidates with Hodge numbers: e300b44ea36f chi 12 (21,15), 59cd5a95d4a1 chi 12 (25,19), 0e52f78c5ce6 chi 18 (36,27) | layer 3: room for the MSSM stacks |
 Index: geometry/aegis_index_v1.json (fields, runs, stored runs, 773 shapes, terms; prime flags vs a matched null); terminology: aegis_engine/lexicon.py; tokens: geometry/aegis_tokens.jsonl.
 Languages: a separate language model layer later (Danny 13:08); the science layer keeps symbols, numbers and terms only.
+
+## Connection points per goalpost (release / capture = the two rate equalities where it is measured; D2618-D2619)
+| Goalpost | Release point | Capture point | Gap rule found |
+|---|---|---|---|
+| U4 n_s, r | end of inflation (epsilon = 1) | reheating (Gamma_inf = H) | N* = ... + 1/12 ln(rho_th/rho_end): dN*/d ln T_rh = 1/3 (D2619 Z-out) |
+| U5/U6 volume hold, alignment | force/heat balance, 0.55-0.80 e-fold after inflation (universal, D2618) | curvature/twist balance, m_hold ~ H (mass-set) | residual set at release unless the gap < ~1 e-fold (D2619 Z-in) |
+| U10 Delta N_eff | modulus starts as matter | modulus decay Gamma_phi = H | Delta N_eff(mod) ≈ 1.65 r T_rh/T_R in the sub-dominant regime (D2619 Z-mid) |
+| U11 baryogenesis | inflaton -> N N at reheating | sphaleron freeze-out | Y_B ∝ eps Br_N T_rh/m_inf (D2616) |
+| U19 BBN | weak freeze-out (Gamma_weak = H) | deuterium bottleneck | via Delta N_eff (D2617 F4) |
+| U17 dark matter | portal decoupling T_dec ~ 3e7 GeV | sphalerons | n_X/B = 11/28 holds if T_dec < T_rh (3e7 < 3.7e8: holds) |
