@@ -1,0 +1,171 @@
+{
+ "brackets": {
+  "1e+09": {
+   "a_max(x=0.722,f=1.0)": {
+    "boundary": 0.2157130241394043,
+    "pass_side": "low",
+    "turns": 20,
+    "reverse_confirms": true,
+    "reverse": {
+     "below": true,
+     "above": false
+    }
+   },
+   "x_min(a=1,f=1.0)": {
+    "boundary": null,
+    "passes_everywhere": false,
+    "turns": 0
+   },
+   "a_max(x=0.722,f=0.0)": {
+    "boundary": null,
+    "passes_everywhere": false,
+    "turns": 0
+   },
+   "x_min(a=1,f=0.0)": {
+    "boundary": null,
+    "passes_everywhere": false,
+    "turns": 0
+   }
+  },
+  "1e+10": {
+   "a_max(x=0.722,f=1.0)": {
+    "boundary": 0.3299832344055176,
+    "pass_side": "low",
+    "turns": 20,
+    "reverse_confirms": true,
+    "reverse": {
+     "below": true,
+     "above": false
+    }
+   },
+   "x_min(a=1,f=1.0)": {
+    "boundary": null,
+    "passes_everywhere": false,
+    "turns": 0
+   },
+   "a_max(x=0.722,f=0.0)": {
+    "boundary": null,
+    "passes_everywhere": false,
+    "turns": 0
+   },
+   "x_min(a=1,f=0.0)": {
+    "boundary": 0.9498940467834474,
+    "pass_side": "high",
+    "turns": 20,
+    "reverse_confirms": true,
+    "reverse": {
+     "below": false,
+     "above": true
+    }
+   }
+  },
+  "1e+12": {
+   "a_max(x=0.722,f=1.0)": {
+    "boundary": 0.5105834007263184,
+    "pass_side": "low",
+    "turns": 20,
+    "reverse_confirms": true,
+    "reverse": {
+     "below": true,
+     "above": false
+    }
+   },
+   "x_min(a=1,f=1.0)": {
+    "boundary": null,
+    "passes_everywhere": false,
+    "turns": 0
+   },
+   "a_max(x=0.722,f=0.0)": {
+    "boundary": null,
+    "passes_everywhere": false,
+    "turns": 0
+   },
+   "x_min(a=1,f=0.0)": {
+    "boundary": 0.7440886497497559,
+    "pass_side": "high",
+    "turns": 20,
+    "reverse_confirms": true,
+    "reverse": {
+     "below": false,
+     "above": true
+    }
+   }
+  }
+ },
+ "found": [
+  [
+   "1e+09",
+   "a_max(x=0.722,f=1.0)",
+   0.2157130241394043,
+   "low",
+   true
+  ],
+  [
+   "1e+10",
+   "a_max(x=0.722,f=1.0)",
+   0.3299832344055176,
+   "low",
+   true
+  ],
+  [
+   "1e+10",
+   "x_min(a=1,f=0.0)",
+   0.9498940467834474,
+   "high",
+   true
+  ],
+  [
+   "1e+12",
+   "a_max(x=0.722,f=1.0)",
+   0.5105834007263184,
+   "low",
+   true
+  ],
+  [
+   "1e+12",
+   "x_min(a=1,f=0.0)",
+   0.7440886497497559,
+   "high",
+   true
+  ]
+ ],
+ "no_boundary": [
+  [
+   "1e+09",
+   "x_min(a=1,f=1.0)",
+   false
+  ],
+  [
+   "1e+09",
+   "a_max(x=0.722,f=0.0)",
+   false
+  ],
+  [
+   "1e+09",
+   "x_min(a=1,f=0.0)",
+   false
+  ],
+  [
+   "1e+10",
+   "x_min(a=1,f=1.0)",
+   false
+  ],
+  [
+   "1e+10",
+   "a_max(x=0.722,f=0.0)",
+   false
+  ],
+  [
+   "1e+12",
+   "x_min(a=1,f=1.0)",
+   false
+  ],
+  [
+   "1e+12",
+   "a_max(x=0.722,f=0.0)",
+   false
+  ]
+ ],
+ "all_confirmed": true,
+ "verdict": "ENDPOINTS-FOUND"
+}

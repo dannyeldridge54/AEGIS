@@ -28704,3 +28704,13 @@ the modulus -> axion branch: Delta N_eff = 0.85 (T_R < 0.15 GeV) falling only to
 Exits (each a model change for the next lock): (a) less dilution of T's visible coupling (x -> 1 gives visible/axion 14 -> Delta N_eff 0.22 at g* = 228.75); (b) the volume axion made heavy or eaten
 (e.g. by an anomalous U(1) on the hidden stack), closing the channel; (c) the modulus not dominating (needs m_vol >~ H_inf — far heavier). Note: with (a)-(c) the modulus would stop being a Delta N_eff
 source and the negative-space layer (0.134) would carry the extra radiation alone, as in S3.
+
+## D2586 (CENTRE) — helix bracketing engine: the endpoints the field needs (PREREG_D2586_HELIX_BRACKET, locked before computing)
+Method: two strands start at opposite ends of a dial, test the median each turn, the strand on the median's side moves in, stop at a bracket < 1e-6 wide; then reverse-confirm at boundary +- 1e-4 (classification must flip). Model = D2585's.
+Found (all reverse-confirmed):
+- a_max (axion channel open fraction; x = 0.722, negative-space radiation surviving f = 1): 0.2157 at m3/2 = 1e9, 0.3300 at 1e10, 0.5106 at 1e12 GeV. Passes below.
+- x_min (visible-coupling dilution; a = 1, f = 0): 0.9499 at 1e10, 0.7441 at 1e12. Passes above.
+No boundary (fails everywhere in range): x_min with f = 1 (all masses); a_max with f = 0 (all masses — with negative space fully diluted the total Delta N_eff falls under the 0.04 floor or T_R/Omega fails before the axion budget matters); x_min at 1e9 with f = 0. f_max bracket not reached (needs a_max(f=0), none).
+Reading: v6 as written (x = 0.722, a = 1) fails; the closest exits are (i) close at least ~67-78% of the volume-axion channel while keeping negative-space radiation, or (ii) fully open axion channel needs x >= 0.95 (1e10) or >= 0.744 (1e12) with negative space diluted. Heavier gravitino widens both windows.
+Verdict: ENDPOINTS-FOUND. Next helix layer: joint (a, x) bracket and f_max at found a_max.
+Files: tools/rings/helix_bracket_d2586.py, field_tests/results/d2586_helix_bracket.json.
