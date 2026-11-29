@@ -26716,3 +26716,19 @@ That makes the ramp the same KIND of object as term 11's threshold, as D2362 gue
 **What to test next (owed, each its own lock):** (a) D2424's result (running) tells which a kappa range works; (b) translate that range into f_F (flux route)
 or b' (threshold route) and ask whether small integers land there; (c) the eta-type ramp itself in D2418's model, replacing the exponential.
 Sources: arXiv:hep-th/0609211 (D7-brane fluxes, f = T - f_F S), arXiv:hep-th/0502001 (threshold corrections to volume stabilisation, E_2 / theta-function prefactor).
+
+## D2426 (29 Nov 2026) — research hints, round 2: what limits each route to a coupling-switched racetrack [CENTRE, LITERATURE; 2 searches + 2 fetches; nothing computed]
+**Route 1 (flux on the condensing stack, D2425) — its catch is real but has a gap.** arXiv:0711.3389 (moduli stabilisation versus chirality): a chiral D7
+sector brings a Fayet-Iliopoulos D-term at order 1/V^2 (lower than the 1/V^3 that sets a large-volume minimum) and charged zero modes that spoil a clean
+condensate unless the condensing stack has NO chiral intersection with the Standard-Model branes (index N_a int c_1(L_a) ^ [D_a] ^ [D] = 0) and vanishing
+FI terms. The gap (my reading, not computed): that index is LINEAR in the flux, while the coupling to S, f_F = (1/2) f f K (hep-th/0609211), is QUADRATIC.
+So a flux whose chiral index vanishes but whose f_F is nonzero (and negative, D2425) is not excluded by this argument — that is the precise object to look for.
+**Route 2 (modular threshold) — the literature's own constraint.** arXiv:hep-th/9506207 (S-duality constraints on gaugino condensation): with SL(2,Z) acting on
+the dilaton, the condensate composite carries weight under S (U -> (icS + d)^2 U) and the usual Veneziano-Yankielowicz form is NOT S-dual at weak coupling;
+the condensation superpotential "must explicitly break duality" through e^K. The paper does not single out the self-dual points. For us this means a
+modular racetrack in S is allowed only with explicit weights; it does not pick rho for us. [I did not fetch the original 1990 duality-invariant condensation
+paper; its eta(S)-type form is from memory and unchecked.]
+**What this narrows.** Term 12's missing piece = a condensing stack whose coupling depends on the rolling S with f_F < 0, wrapped so its chiral index with
+the Standard-Model branes vanishes (quadratic flux without linear chirality), or an S-modular threshold with stated weights. D2424 (running) gives the
+range of a kappa that works; translating it into f_F with small integers is the next locked step.
+Sources: arXiv:0711.3389, arXiv:hep-th/9506207, arXiv:hep-th/0609211 (from D2425).
