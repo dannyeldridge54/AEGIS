@@ -26630,3 +26630,19 @@ k = 10 come back far below 0.1, that reading gains weight; it would then need it
 **Side check (diagnostic, not part of the verdict).** The locked file printed a finite-difference check of F_T'' that disagreed with the spline
 (-0.027 vs -0.100 at s = 3); that check was itself wrong (uneven step). A symmetric difference agrees with the spline to 1e-7 at s = 2, 3, 3.275, 5.
 So D2419's copy mass (m^2/H^2 = 0.24-0.54) is not a spline error; its disagreement with D2411's reading of the D2394 file (3.0-4.6) stays open.
+
+## D2394a (29 Nov 2026) — correction to D2394's mass column: the expansion rate left out the inflation energy [CENTRE, COMPUTED from the stored D2394 file; diagnostic, no new model]
+Found while checking D2419's flag. D2394's "mass^2 / (expansion rate)^2" is reproduced EXACTLY on the i line (all five h, to 4 digits) by
+m^2 / H^2 = (2/3) y^2 U''(y_min) / (U_min / 3) — that is, H^2 taken from the size's own energy U_min only. But D2394's setting is "while S is on its
+plateau", where the inflation energy (height 1 in these units) dominates: H^2 = (1 + U_min) / 3, as D2418's own lock uses. Redone that way:
+| h | i line: stored | corrected | rho line: stored | corrected (approximate: my rho-line reproduction of the stored value is off by 1.1-3x, so these are indicative) |
+| 0.01 | 0.068 | 0.001 | 0.158 | 0.005 |
+| 0.1 | 3.0 | **0.22** | 4.6 | **0.57** |
+| 1 | 14.5 | 3.5 | 17.4 | 5.0 |
+| 10 | 38.7 | 16.2 | 39.9 | 17.6 |
+| 100 | 193 | 94 | 92 | 47 |
+**Consequences.** D2394's lock verdict (h = 1: minimum, below infinity, heavier than H) still holds on the i line (3.5 > 1) and indicatively on the rho line
+(5.0). But D2411 and D2417 read "h = 0.1: heavy, m^2/H^2 3.0-4.6" — corrected, the copy at h = 0.1 is LIGHT (0.22-0.57, below the 9/4 that keeps a field
+from fluctuating freely). So the D2417 candidate with h = 0.1 has a light size field during inflation: classical runs like D2418 do not see the
+problem (they have no fluctuations), and a heavier copy (h near 1) rests near 1.8, far from the racetrack's 3.275, which brings back the hand-over cost.
+D2418 is unaffected as a classical test and runs on; its PASS, if it comes, will be read with this caveat. D2419's 0.24-0.54 agrees with this correction.
