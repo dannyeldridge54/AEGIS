@@ -30,12 +30,14 @@ gx0, _ = grad(U62, s0, 0.0); px0 = -gx0/V0(U62, s0)
 def end(N, Y): return 0.5*(Y[2]**2 + Y[3]**2) - 1.0
 end.direction = 1
 t0 = time.time(); out = {}
-def solve(): return solve_ivp(rhs, [0, 300], [U62/R2, R3*math.log(s0), px0, 0.0], method='Radau', rtol=1e-8, atol=1e-11, max_step=0.05, dense_output=True, events=[end])
+def tiny(N, Y): return Y[1] - math.sqrt(1.5)*math.log(1e-3)
+tiny.terminal = True
+def solve(): return solve_ivp(rhs, [0, 80], [U62/R2, R3*math.log(s0), px0, 0.0], method='Radau', rtol=1e-8, atol=1e-11, max_step=0.05, dense_output=True, events=[end, tiny])
 try:
     ON[0] = False; s1 = solve(); Ne1 = float(s1.t_events[0][0]); Y = s1.sol(Ne1); u1, ss1 = R2*Y[0], math.exp(Y[1]/R3)
     Hend = math.sqrt(V0(u1, ss1)/(3 - min(0.5*(Y[2]**2 + Y[3]**2), 2.99))); HB = 0.3*Hend; ON[0] = True
     out_pre = dict(N_end_holdoff=Ne1, H_end=Hend, H_b=HB)
-    sol = solve_ivp(rhs, [0, 300], [U62/R2, R3*math.log(s0), px0, 0.0], method='Radau', rtol=1e-8, atol=1e-11, max_step=0.05, dense_output=True, events=[end])
+    sol = solve()
     Ne = float(sol.t_events[0][0]) if len(sol.t_events[0]) else None
     out = dict(status=int(sol.status), N_end=Ne, t_last=float(sol.t[-1]), seconds=time.time() - t0, **out_pre)
     global_HB = HB
