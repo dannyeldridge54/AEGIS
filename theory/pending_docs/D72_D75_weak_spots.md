@@ -27700,3 +27700,14 @@ already said: "the species-gradient form applied to E_2 has approach y^-3 ... Wh
 k = 2/sqrt3 is safe at v4's scale [by D2489's argument; the ratio strand's coefficient c = 1/(2 zeta(4) lambda) = 7.30 matches v5's 7.2983 by construction of the pairing].
 So the U-branch verdict on the D-term is FORM-DEPENDENT: ratio form — safe at v4's scale; gradient form — marginal, needs M_s < 6.55e15 GeV (D2493). This makes "which form goes
 with U" (D2305 cost 1) a question the visible brane sector now cares about.
+
+## D2495 (29 Nov 2026, pp) — which E_2 form goes with U? The species-scale route points to neither: at leading order the shape's species function is the log-eta (s = 1) member [CENTRE, LITERATURE + RECORD; 1 search + 1 fetch; partial]
+Source: arXiv:2310.07213 (van de Heisteeg-Vafa-Wiesner-Wu, "Species scale in diverse dimensions"): eq. 2.4 Lambda_s / M_pl,d = (a_n0(phi)/a^_n0)^(1/(2 - 2 n0)), n0 = 4 for maximal
+/ half-maximal supergravity (the R^4 coefficient sets the species scale); torus compactifications' species scales are generalised Eisenstein series; the toroidal sections (3.3, 3.4,
+app. A) were past the excerpt. Record D2305 (8D): R^4 coefficient = E_{3/2}^{SL(3)}(M) - 2 pi ln(U_2 |eta(U)|^4); E_2(U) appears only at the next order (D^4R^4).
+**Reading (from these two).** If the plateau is the species-scale gradient (the form with literature behind it, Casas-Ibanez / van de Heisteeg et al.), the shape U enters through the R^4
+coefficient, i.e. through -ln(U_2 |eta|^4) — the s = 1 member, which our record found does NOT inflate (D1554, INVALID row). E_2(U) needs the next-order coefficient — neither the
+"gradient E_2" of D2491-D2493 nor the "ratio E_2" of HELIX (D1559) is what the species scale gives at leading order. So on the U branch the plateau's form is a POSTULATE either way
+(D2305 cost 1 restated, now with the reason); the D-term verdict (D2494: safe in the ratio form, marginal in the gradient form) inherits that postulate.
+**Next.** Fetch 2310.07213 sec. 3.3 (M-theory on T^2: the species scale's dependence on the torus shape explicitly) to confirm the leading-order statement.
+Sources: arXiv:2310.07213.
