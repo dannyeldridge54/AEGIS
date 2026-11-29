@@ -107,7 +107,8 @@ The four candidate branches were compared on one board (D2510, corrected by D250
 
 ## 4b. Geometry carried forward (D2549–D2557; index geometry/cy_index_v1.json)
 - e300b44ea36f P(8,20,17,9,6)[60] and 59cd5a95d4a1 P(11,5,11,27,6)[60]: χ = +12 (tilt centred) with a P² point (hidden-stack home); Hodge numbers not yet computed.
-- 70ddd85daa95 P(8,5,11,12,9)[45]: χ = +6, P², (h¹¹, h²¹) = (19, 16) — edge of the tilt window.
+- 70ddd85daa95 P(8,5,11,12,9)[45]: χ = +6, P², (h¹¹, h²¹) = (16, 13) (corrected D2554a; was (19, 16)) — edge of the tilt window.
+- Hodge numbers (D2617): e300b44ea36f (21, 15); 59cd5a95d4a1 (25, 19); 0e52f78c5ce6 (χ = 18, P², centres the uplifted tilt) (36, 27).
 
 ## 5. Forward tests (unchanged from v5 unless noted)
 

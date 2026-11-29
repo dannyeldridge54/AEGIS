@@ -29068,3 +29068,16 @@ U11 baryogenesis: thermal leptogenesis FAILS across v6's whole T_rh band (3.7e8-
  DEVIATION (reported, not fixed): the locked compass for U11 (two-fluid V2, band-edge V3) was not run in this batch — owed; the band-edge rows above give V3's direction (higher T_rh -> lower Br_N).
 New goalpost N1 (geometry): the chi = 18 + P^2 candidate 0e52f78c5ce6 has a non-isolated Z4 locus (a = (0,1,3) at x4) — the Hodge counter refuses it ("non-isolated"); a non-isolated counter
  (curves of A_{g-1} singularities: h11 += (g-1) per component, h21 from chi) is needed before its Hodge numbers exist.
+
+## D2617 (GRAND FOLD) — five folds under one lock (PREREG_D2617_GRAND_FOLD; DEVIATIONS D1 line-vertex points, fixed before the rerun)
+F1 (U21a) curve-aware Hodge counter (Reid count, points + curves): validated 6/6 known models; applied to all 773 shapes — 773 with Hodge numbers (no failures); chi from the Vafa sum 773/773.
+ Compass: vs D2554 on its 11 isolated shapes 10/11; the one split (70ddd85daa95) is decided by a third vector, h21 from the Jacobian ring (= h21 when no genus > 0 curve; 138/138 such shapes agree):
+ h21_poly = 13 -> 70ddd85daa95 = (16, 13), D2554's (19, 16) was WRONG (correction below). Carried shapes: e300b44ea36f (chi 12, P^2) = (21, 15); 59cd5a95d4a1 (chi 12, P^2) = (25, 19);
+ 0e52f78c5ce6 (chi 18, P^2) = (36, 27); 70ddd85daa95 (chi 6) = (16, 13). Index v2: geometry/cy_index_v2.json.
+F2 (U5 via the fold: v6's own plateau p = 2 + Kahler bond) at the top of the U9 window: m3/2 9.93e14 — beta 1.5 not held, beta 3 misaligned 50% (tol 30%), beta 5 misaligned 29.9% PASS, beta 10 15% PASS;
+ m3/2 5e14 — beta 5 30% vs tol 24.5% FAIL, beta 10 15% PASS. Verdict P2-CLOSES: the zero bracket (n_X = 2) is NOT required if the bond is strong (beta >= 5 at ~1e15 GeV, >= 10 at 5e14).
+F3 (U7 via the bend = mass hierarchy): visible-cycle racetrack mass / m_vol >= 169 across the window and the 4D sigma range -> DECOUPLED: the single-field release is valid.
+F4 (U19 via the conjoining axis Delta N_eff): visible-engine BBN pulls across the band: dN 0.134: D/H -1.12, Y_p +1.33, N_eff +1.11; 0.152: -0.99, +1.41, +1.21; 0.200: -0.66, +1.62, +1.49;
+ 0.257: -0.26, +1.87, +1.83 — all goals met (BBN-PASS-ACROSS-BAND); Y_p climbs toward its limit at the light end.
+F5: 0e52f78c5ce6 (chi 18) has 36 Kahler moduli (h11) to fix vs 21 for e300b44ea36f (chi 12): the tilt-centring shape costs 15 more moduli.
+## D2554a (CORRECTION) — 70ddd85daa95: (h11, h21) = (16, 13), not (19, 16) (the isolated counter counted the Z4 curve's points as isolated). v6 doc section 4b to be updated.

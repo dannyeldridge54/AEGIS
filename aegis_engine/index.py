@@ -33,7 +33,7 @@ def build():
     for r in store.query():
         k = store.key(r['engine'], 'any', r['inputs']); nodes.append(dict(kind='stored-run', id=r['engine'] + ':' + k, hash=k, category=r['category'], lock=r['lock']))
         edges.append(dict(a='volume_release', b=r['engine'] + ':' + k, kind='computed-by'))
-    cy = json.load(open(os.path.join(ROOT, 'geometry/cy_index_v1.json')))['by_hash']
+    cy = json.load(open(os.path.join(ROOT, 'geometry/cy_index_v2.json')))['by_hash']
     for h, s in cy.items():
         ints = [flags(s['d']), flags(s['chi'])] + ([flags(s['hodge'][0]), flags(s['hodge'][1])] if s.get('hodge') else [])
         nodes.append(dict(kind='shape', id=h, hash=h, chi=s['chi'], d=s['d'], hodge=s.get('hodge'), P2=s.get('P2'), ints=ints))

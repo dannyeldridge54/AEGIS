@@ -7,9 +7,9 @@ Status codes: DERIVED · CONDITIONAL (derived given a named condition) · REQUIR
 | U2 | Why V = V_inf |grad ln E|^2 (founding step B1) | inflation | OPEN (reduced to one exponent, D2373) | species-scale derivation |
 | U3 | Tilt C = chi/(4(2pi)^3 Vol) with the UPLIFTED volume | inflation x volume | DERIVED-CONDITIONAL (D2615): chi 12 passes at all volumes; centred chi 16 (u/x^{4/3}) / 20 (u/x^2) | candidate found: 0e52f78c5ce6 (chi 18, P^2, no singular curves) — compute its Hodge numbers |
 | U4 | n_s, r, running from U1-U3 | inflation | DERIVED (D2556, re-scored D2615, triangulated) | — |
-| U5 | Overall volume during inflation | volume | REQUIREMENT n_X = 2 (zero bracket, D2608) or bond beta with alignment (D2614 table) | Kahler potential K(T_b, T_vis, tau, X) |
+| U5 | Overall volume during inflation | volume | CONDITIONAL (D2617 F2): v6's own p = 2 plateau + Kahler bond beta >= 5 (m3/2 ~ 1e15) / >= 10 (5e14); zero bracket not required | derive beta from K(T_b, X) |
 | U6 | Alignment of the two holds (lock and key) | volume_release | REQUIREMENT <= 2% (5e12) ... 40% (1.4e15) (D2614) | from U5's K |
-| U7 | Visible cycle as a moving part (copy + racetrack) | visible_cycle | OPEN (D2602a) | two-field release engine |
+| U7 | Visible cycle as a moving part (copy + racetrack) | visible_cycle | DECOUPLED (D2617 F3: mass ratio >= 169) — single-field release valid | — |
 | U8 | Two couplings: hold g_s ~ 0.23 vs fibre at rho g_s = 1.155 | fibre_tau | OPEN (C13, D2604 beyond) | F-theory/dilaton split |
 | U9 | Gravitino scale / W0 | moduli | CONDITIONAL window 2.7e12 - 9.9e14 GeV with the uplifted volume (D2616) | from U5 |
 | U10 | Delta N_eff | negative_space + volume | CONDITIONAL 0.134 (heavy) - 0.166 (light, 1%) (D2614) | follows U6 |
@@ -21,9 +21,9 @@ Status codes: DERIVED · CONDITIONAL (derived given a named condition) · REQUIR
 | U16 | Three families, rank-1 Yukawa, masses/mixing | electron, neutrinos | INPUT (corrections owed) | — |
 | U17 | Dark matter 12.8 GeV + dark photon eps | dark_matter, dark_photon | CONDITIONAL | portal derivation |
 | U18 | Dark energy thread | late_universe | OPEN (carrier, D2392) | — |
-| U19 | Nucleosynthesis network (D/H, Y_p, Li) from the field's T(t) | nucleosynthesis | stub (windows only) | network engine (feeds fusion/medical) |
+| U19 | Nucleosynthesis network (D/H, Y_p, Li) from the field's T(t) | nucleosynthesis | PASS across the Delta N_eff band via the engine's BBN pulls (D2617 F4); explicit network still owed | network engine (feeds fusion/medical) |
 | U20 | Proton (QCD) from the gauge sector | proton | stub | lattice-informed estimate |
 | U21a | Non-isolated Hodge counter (curves of singularities) | moduli | OPEN — blocks Hodge numbers of the chi 18 + P^2 candidate | build + validate |
-| U21 | One explicit CY/F-theory fold hosting all of the above | moduli | OPEN (carried: e300b44ea36f, 59cd5a95d4a1 chi 12 + P^2) | geometry ladder layers 3-5 |
+| U21 | One explicit CY/F-theory fold hosting all of the above | moduli | OPEN; candidates with Hodge numbers: e300b44ea36f chi 12 (21,15), 59cd5a95d4a1 chi 12 (25,19), 0e52f78c5ce6 chi 18 (36,27) | layer 3: room for the MSSM stacks |
 Index: geometry/aegis_index_v1.json (fields, runs, stored runs, 773 shapes, terms; prime flags vs a matched null); terminology: aegis_engine/lexicon.py; tokens: geometry/aegis_tokens.jsonl.
 Languages: a separate language model layer later (Danny 13:08); the science layer keeps symbols, numbers and terms only.

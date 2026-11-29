@@ -1,0 +1,282 @@
+{
+ "F1": {
+  "n": 773,
+  "with_hodge": 773,
+  "chi_vafa_matches": "773/773",
+  "agree_with_D2554": "10/11",
+  "carried": {
+   "0e52f78c5ce6": {
+    "hash": "0e52f78c5ce6",
+    "weights": [
+     24,
+     9,
+     37,
+     7,
+     4
+    ],
+    "d": 81,
+    "chi": 18,
+    "chi_vafa": 18,
+    "hodge": [
+     36,
+     27
+    ],
+    "why": null,
+    "old_hodge": null,
+    "P2": true,
+    "curves": 0
+   },
+   "e300b44ea36f": {
+    "hash": "e300b44ea36f",
+    "weights": [
+     8,
+     20,
+     17,
+     9,
+     6
+    ],
+    "d": 60,
+    "chi": 12,
+    "chi_vafa": 12,
+    "hodge": [
+     21,
+     15
+    ],
+    "why": null,
+    "old_hodge": null,
+    "P2": true,
+    "curves": 1
+   },
+   "59cd5a95d4a1": {
+    "hash": "59cd5a95d4a1",
+    "weights": [
+     11,
+     5,
+     11,
+     27,
+     6
+    ],
+    "d": 60,
+    "chi": 12,
+    "chi_vafa": 12,
+    "hodge": [
+     25,
+     19
+    ],
+    "why": null,
+    "old_hodge": null,
+    "P2": true,
+    "curves": 0
+   },
+   "70ddd85daa95": {
+    "hash": "70ddd85daa95",
+    "weights": [
+     8,
+     5,
+     11,
+     12,
+     9
+    ],
+    "d": 45,
+    "chi": 6,
+    "chi_vafa": 6,
+    "hodge": [
+     16,
+     13
+    ],
+    "why": null,
+    "old_hodge": [
+     19,
+     16
+    ],
+    "P2": true,
+    "curves": 0
+   }
+  },
+  "window_P2": [
+   {
+    "hash": "e300b44ea36f",
+    "weights": [
+     8,
+     20,
+     17,
+     9,
+     6
+    ],
+    "d": 60,
+    "chi": 12,
+    "chi_vafa": 12,
+    "hodge": [
+     21,
+     15
+    ],
+    "why": null,
+    "old_hodge": null,
+    "P2": true,
+    "curves": 1
+   },
+   {
+    "hash": "59cd5a95d4a1",
+    "weights": [
+     11,
+     5,
+     11,
+     27,
+     6
+    ],
+    "d": 60,
+    "chi": 12,
+    "chi_vafa": 12,
+    "hodge": [
+     25,
+     19
+    ],
+    "why": null,
+    "old_hodge": null,
+    "P2": true,
+    "curves": 0
+   },
+   {
+    "hash": "0e52f78c5ce6",
+    "weights": [
+     24,
+     9,
+     37,
+     7,
+     4
+    ],
+    "d": 81,
+    "chi": 18,
+    "chi_vafa": 18,
+    "hodge": [
+     36,
+     27
+    ],
+    "why": null,
+    "old_hodge": null,
+    "P2": true,
+    "curves": 0
+   }
+  ],
+  "failures": {
+   "surface": 0,
+   "no transverse": 0,
+   "non-integer": 0,
+   "error": 0
+  },
+  "compass": {
+   "V1_new_counter": 773,
+   "V2_D2554_overlap": "10/11",
+   "V3_chi": "773/773",
+   "verdict": "SPLIT"
+  }
+ },
+ "F2": {
+  "9.93e+14,beta=1.5": {
+   "held": false
+  },
+  "9.93e+14,beta=3": {
+   "held": true,
+   "misalign": 0.499073828615259,
+   "tol": 0.3028,
+   "aligned": false
+  },
+  "9.93e+14,beta=5": {
+   "held": true,
+   "misalign": 0.29909470187804,
+   "tol": 0.3028,
+   "aligned": true
+  },
+  "9.93e+14,beta=10": {
+   "held": true,
+   "misalign": 0.14964202117013758,
+   "tol": 0.3028,
+   "aligned": true
+  },
+  "5e+14,beta=1.5": {
+   "held": false
+  },
+  "5e+14,beta=3": {
+   "held": true,
+   "misalign": 0.4997338257332052,
+   "tol": 0.24538302226577302,
+   "aligned": false
+  },
+  "5e+14,beta=5": {
+   "held": true,
+   "misalign": 0.2997546989959845,
+   "tol": 0.24538302226577302,
+   "aligned": false
+  },
+  "5e+14,beta=10": {
+   "held": true,
+   "misalign": 0.14993535322255783,
+   "tol": 0.24538302226577302,
+   "aligned": true
+  }
+ },
+ "F2_verdict": "P2-CLOSES",
+ "F3": {
+  "rows": {
+   "2.72e+12": {
+    "m_vol": 6831208385.05165,
+    "ratio_sigma_1e-3": 61567.86692713583,
+    "ratio_sigma_0.0116": 209692.59872562758
+   },
+   "1e+13": {
+    "m_vol": 25114736709.74872,
+    "ratio_sigma_1e-3": 16746.45980418094,
+    "ratio_sigma_0.0116": 57036.386853370685
+   },
+   "1e+14": {
+    "m_vol": 251147367097.48715,
+    "ratio_sigma_1e-3": 1674.6459804180945,
+    "ratio_sigma_0.0116": 5703.63868533707
+   },
+   "9.93e+14": {
+    "m_vol": 2493893355278.048,
+    "ratio_sigma_1e-3": 168.64511383868017,
+    "ratio_sigma_0.0116": 574.3845604569052
+   }
+  },
+  "min_ratio": 168.64511383868017,
+  "verdict": "DECOUPLED"
+ },
+ "F4": {
+  "0.134": {
+   "pull_DH": -1.1179875422340089,
+   "pull_Yp": 1.3263925069575375,
+   "pull_Neff": 1.1058823529411763,
+   "unmet": []
+  },
+  "0.152": {
+   "pull_DH": -0.9921130235393395,
+   "pull_Yp": 1.4058713557004625,
+   "pull_Neff": 1.2117647058823529,
+   "unmet": []
+  },
+  "0.2": {
+   "pull_DH": -0.6580486380876263,
+   "pull_Yp": 1.616828683734183,
+   "pull_Neff": 1.4941176470588236,
+   "unmet": []
+  },
+  "0.257": {
+   "pull_DH": -0.2643470912090754,
+   "pull_Yp": 1.865496594695484,
+   "pull_Neff": 1.8294117647058823,
+   "unmet": []
+  }
+ },
+ "F4_verdict": "BBN-PASS-ACROSS-BAND",
+ "F5": {
+  "shape": "0e52f78c5ce6",
+  "hodge": [
+   36,
+   27
+  ],
+  "why": null,
+  "chi": 18,
+  "tilt_note": "chi 18 between the centring 16 (u/x^4/3) and 20 (u/x^2), D2615"
+ }
+}
