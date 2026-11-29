@@ -26439,3 +26439,36 @@ and what are n_s and r — so that the table of D2407 covers all three of v4's t
 **Table of D2407 + D2409 together (size frozen, joint function, 50 e-folds):** volume 400: r -3.6%; 40: -28%; 20: -54%; 5 and below: no room.
 **Owed:** the four-dimensional statement of how three tori enter (one search: the R^4-type threshold on T^6 or on T^2 x T^2 x T^2 orbifolds —
 is it a sum over tori, and with what weights).
+
+## D2410 (29 Nov 2026) — pp: do the tori ADD? Literature answer for the maximal case: no — one function on the whole space [CENTRE, literature; one search, one fetch (Green-Miller-Russo-Vanhove arXiv:1004.0163, introduction only — the page was cut off before the explicit limit formulas)]
+**What the paper states** (the same gravitational correction, type II on a d-torus, D = 10 - d dimensions):
+- The coefficient is ONE automorphic function on the full space of couplings, sizes and shapes; for four dimensions the symmetry group is E7.
+  No sum over separate tori appears.
+- It obeys (eq. 1.4):  (Laplacian - 3(11-D)(D-8)/(D-2)) E = 6 pi x [only in D = 8].
+- When one circle becomes large, the function turns into a finite sum of powers of the radius times functions of the next dimension up, with
+  some logarithms (introduction, item i; explicit formulas not in the part read).
+**Two checks against our own record (arithmetic on eq. 1.4, mine).**
+| dimension | eigenvalue from eq. 1.4 | our record |
+| 10 | 3 x 1 x 2 / 8 = 3/4 | row A3: y^2 Laplacian E = (3/4) E — the same |
+| 8 | 0, with a source 6 pi | D2398: the 3/2 power sits at the edge of convergence, a pole and a logarithm — the same fact |
+| 4 | 3 x 7 x (-4) / 2 = -42 | not in the record |
+So the function we have been using in ten and eight dimensions is the top of this one chain.
+**Consequences.**
+1. D2409's item 3 ("if every torus adds its own term with equal weight, r moves by tens of percent") used the wrong model: the tori do not add.
+   WITHDRAWN as an estimate; the table of D2409 itself stands.
+2. The right object for three tori is the four-dimensional member of the chain. It cannot be computed with the tools here (a lattice sum on a
+   56-dimensional representation). What CAN be said from the chain's structure: when every circle is large the leading term is the total
+   volume times our ten-dimensional function E(S,3/2), and the corrections fall with the sizes — which is D2402 part 1 and D2407 (1/V) again.
+3. v4's third torus is far below the string length (D2408), where "every circle large" fails. The lattice's symmetry would trade it for a large
+   one at a different coupling [general property of these functions; the trade for our case NOT worked out]. Until it is, the size of the
+   finite-size shift of r in v4 is OPEN: between a few percent (if only the two large tori matter) and "no plateau" (D2409, if the small one is
+   taken at face value).
+4. All of this is the maximally supersymmetric chain. Ours is a twisted fold with a quarter of that symmetry; the chain is an analogy for it, as
+   it has been since D2372.
+**Step back (the pattern).** Tonight's container thread, D2394-D2410, in one line: the literature's function, followed all the way, reproduces our
+inflation exactly where the sizes are large and decoupled, and nowhere else; it does not itself make them large. The separate-copy postulate
+(D2394) holds the size at every strength but has no literature home; the joint function has a home but needs the size held from outside. Neither
+closes term 12. What the thread DID settle: the frame factor (D2404), the 1/3 identity (D2401/D2402), the end-state resting point and its mass
+(D2402/D2405), and a finite-size law for r (D2407) that turns "which container" into something r can test.
+**Next by the checklist (go back to our own framework when the literature runs out):** the gauge-chain refit in the "coupling mostly from 9S"
+version, which the separate-copy container requires (owed since D2395).
