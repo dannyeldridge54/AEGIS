@@ -28991,3 +28991,21 @@ Danny: it would be like a 0, or a flip-flop with parentheses around it; like 1 e
  Reading 1 (run, D2608): (0) = the two factors of the inflation energy cancel their volume dependence -> volume-blind (needs n_X = 2).
  Reading 2 (test idea, not run): the push alternates sign section by section (outward in one block, inward in the next, p -> -p), so the volume sees zero net push over each pair of sections —
  the same p = 0 on average without n_X = 2. Test: D2605's engine with p(N) switching sign every Delta N e-folds; goalposts as D2605; pass if held and aligned at all three masses.
+
+## D2605 (CENTRE) — the flip-flop engine, 18 runs (PREREG_D2605_FLIPFLOP_ENGINE; DEVIATIONS D1 uplift fix, first 12 runs void) — verdict as locked: FAILURES (G3 everywhere; G2 at the light end)
+Full table: field_tests/results/d2605_table.csv. Summary (beta = 1.5; k = hand-over e-folds):
+| m3/2 | 1% misalign | 10% | 50% |
+| 5e12 | held, r 2.9e-6 <= 1.8e-5 PASS | held, r 8.0e-4 > 1.8e-5 FAIL | not held (x 1.1% off), r 0.20 FAIL |
+| 8.5e13 | PASS, r 2.9e-6 (bound 1.2e-3) | PASS, r 8.0e-4 | FAIL, r 0.20 |
+| 1.41e15 | PASS, r 3.8e-6 / 4.7e-7 (k = 3) | PASS, r 9.2e-4 / 2.6e-4 | FAIL, r 0.20 / 0.18 (bound 0.085) |
+ G3 (wave frequency) FAILS in all 18: measured zero-crossing frequency 21-35 per e-fold vs predicted mean(m_vol/H) 58-66 — the locked definition averages m/H over a window where it grows exponentially
+ (the prediction is dominated by the window's end, the crossings by its middle); recorded as FAIL, not re-defined.
+ G4 mirror (thermodynamic bond): correlation -0.999 to -1.000 at the light and middle masses; -0.80 to -0.95 at the heavy end (there the late two-term hold is comparable to the bond, so the exchange is
+ three-way). H-D2605's "equal and opposite" partner is seen in every run (strongly anti-correlated).
+ G5 ledger: max continuity residual 6e-4 - 1.3e-2 (the prescribed bath's exchange).
+Finding: the residual r depends on the misalignment, not on m3/2 (2.9e-6 at 1%, ~8e-4 at 10%, ~0.2 at 50%); the bound grows with m3/2, so the allowed misalignment widens from < 10% (light end)
+ to between 10% and 50% (middle and heavy).
+
+## D2604a (CORRECTION from D2605) — Route 1 alignment tolerances
+D2604 used r = dphi^2/6 (small-oscillation estimate). The dynamics give r ~ 8e-4 at 10% (estimate 1.1e-3: fine) but r ~ 0.2 at 50% (estimate 0.028: 7x too small; the bond exp[beta dphi^2] and the
+ anharmonic potential add energy). So D2604's "140% at the heavy end" is WRONG: the dynamical tolerance at 1.41e15 is between 10% and 50%; at 5e12 it is between 1% and 10% (estimate 1.3% stands).
