@@ -27175,3 +27175,15 @@ carries that unknown. (2) The sign: P can be zero or negative for a given stack,
 along our path. (3) Which hidden stacks of the Z6' class have P = 3-5 still needs the wrapping tables.
 **Status.** Term 12 CONDITIONAL; condition now: fractional hidden SO/Sp(6) with S-coefficient P/4 in the window after the S-y normalisation is fixed.
 Sources: arXiv:1109.3192.
+
+## D2457 (29 Nov 2026, pp) — the S-to-y normalisation: not fixed by a second source; the IIB form is confirmed [CENTRE, LITERATURE; 1 search + 1 fetch; mostly NULL]
+**Source.** arXiv:0902.1694 eq. 23 (rigid magnetised D9-branes, the IIB T-dual of our IIA D6 picture): f_D9 = n1 n2 n3 S - n1 m2 m3 T1 - m1 n2 m3 T2 - m1 m2 n3 T3
++ twisted-moduli terms (constants alpha_1, alpha_2 not given). Same structure as 1109.3192 eq. 49 (S times the wrapping product P, minus moduli terms).
+**Not found.** Neither source fixes whether Re f is 1/g^2, 4 pi/g^2 or 8 pi^2/g^2 in absolute terms, nor Re S in terms of e^(-phi) and volumes in the visible
+text; 0902.1694 writes instanton factors as e^(-S_E1) with "a positive normalisation constant" sigma.
+**Flag (from memory, not checked here).** For D9 / D6 couplings the S that multiplies P is the 4D dilaton (e^(-phi) times the compact volume in string units),
+not the bare 10D e^(-phi). If our rolling y is the 10D Im tau, the switch-on exponent picks up the volume, which the copy (D2394a) is holding fixed — so it
+would be a constant factor, not a change of shape; but it moves the needed P.
+**Status.** D2456's open item (1) stays open; next cheap step is a textbook source (Ibanez-Uranga ch. 10, or Blumenhagen-Kors-Lust-Stieberger review) for the
+absolute normalisation.
+Sources: arXiv:0902.1694.
