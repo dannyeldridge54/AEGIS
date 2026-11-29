@@ -29198,3 +29198,12 @@ New (after the data, to lock next): Delta N/Delta N_sat is ONE universal functio
  Anchors: f(0.073) 0.042, f(0.32) 0.166, f(1.0) 0.409, f(1.63) 0.544, f(4.0) 0.780, f(11) 0.93, f(32) 0.981, f(101) 0.996.
 W4 check: PW4 (knee/edge) predicted the edge with no fitted number — the wheel works as a forecasting tool.
  PW5: the failed shape goal again marks the knee.
+
+## D2626 (CENTRE, Z-mid) — universal curve f(s) derived, parameter-free: PASS
+Lock PREREG_D2626_UNIVERSAL_F.md.
+ f = y/(1+y), y = 0.5 F_mod F_inf R, where R solves R^4 = s^4 (1+R) (sudden decay with the modulus's own weight in H).
+16 new points (m3/2 3e13, 5e13; s 0.02-124): max error +3.0% (tolerance 4%) -> PASS.
+ The errors are all small and positive, peaking at the knee (s 1-2): the remaining smear change once the modulus dominates.
+ Old D2625 points through the same formula: max 3.1%. The D2625 Pade errs up to -10.4%.
+Result: from the release-point offset to Delta N_eff the whole sector is closed form, with no fitted constant:
+ r(delta) -> s = r sqrt(Gamma_inf/Gamma_phi) -> R^4 = s^4(1+R) -> Delta N = 2.858 y/(1+y).
