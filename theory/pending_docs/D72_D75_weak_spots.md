@@ -27906,3 +27906,20 @@ chirality I_ab = prod (m_a n_b - n_a m_b) = 3 x 1 = **3 families**; a kappa = pi
 **Reading.** (d) keeps every green row of (a), removes (b)'s two red rows (slope ratio, D-term) by putting the visible flux on single tori, and gets three families from the flux in the toy. What it gives
 up is (b)'s coincidence that the visible branes become supersymmetric exactly at rho. Open, in order: (1) tadpoles + orientifold images for the toy stacks (a builder for magnetised D7 on T^4 / T^6
 orientifolds exists in the record? check tools/seed before writing one); (2) one-loop / threshold tau-dependence of f_vis (the slope problem could come back at loop level); (3) the F-theory lift.
+
+## D2510 (29 Nov 2026) — the four branches on one board, fitter + independent tester, one pass: (d) leads (4 PASS, 0 FAIL); only r discriminates the inflation rows; "control at rho" is open for all [CENTRE, COMPUTED + cited; PREREG_D2510 + DEVIATIONS D1-D4 (tester start point, tilt bracket x2; R1 tolerance NOT changed); final run]
+Danny 07:06: "level playing field ... lock them into our engine ... variance, balance, what we're missing; add what's missing and run it."
+**Engine rule result (R1).** Fitter (first-order slow roll) vs tester (exact background, Hubble-flow) agree on n_s to 8.6e-4 but differ in r by ~5.4-5.8% (> the locked 5%) for every branch — the known O(eps)
+gap of first-order slow roll; so R1 is VOID by the lock and the TESTER's numbers are quoted (the tester reproduces D2454's control exactly: 0.95919 / 4.213e-4 at N* = 50). Engine lesson: the
+fitter needs the next slow-roll order before 5% agreement in r can be demanded.
+**R1 (tester, untilted, N* = 50 / 55):** (a) = (d): n_s 0.95919 / 0.96295, r 4.21e-4 / 3.47e-4; (b): 0.95915 / 0.96291, 4.22e-4 / 3.48e-4; (c): 0.95921 / 0.96297, 1.87e-4 / 1.54e-4.
+Pull at N* = 50 vs SPA / SPA+DESI: -3.07 / -5.04 (a, d), -3.08 / -5.06 (b), -3.06 / -5.03 (c).
+**R2 (ADDED — the gap seen at once: each branch given v5's tilt form with ITS OWN function, C solved so n_s(55) = 0.9684 by the fitter) [FITTED]:** C = 3.37e-7 (a, d), 3.13e-8 (b), 2.84e-7 (c);
+at that C the tester gives n_s 0.96754 / 0.96750 / 0.96755 and r 3.99e-4 (a, d), 3.93e-4 (b), 1.78e-4 (c); pulls -0.29 / -1.95 sigma (SPA / SPA+DESI) for all. So a one-parameter tilt of each branch's own
+function brings every branch within 0.3 sigma of CMB-SPA and ~2 sigma of SPA+DESI; none is preferred by n_s.
+**VARIANCE (which rows discriminate).** n_s spread across branches at N* = 50: 6.5e-5 (none); r: max/min 2.26 untilted, 2.24 at matched n_s — only (c) vs the rest, at r ~ 1.8e-4 vs ~4e-4, below
+near-term reach. The physics rows R3-R8 do the discriminating.
+**BALANCE (tally of R3-R8, cited):** (d) 4 PASS / 2 OPEN / 0 FAIL; (b) 3 / 2 / 1; (a) 2 / 4 / 0; (c) 2 / 2 / 2. Order: (d), (b), (a), (c). (d) = (a)'s inflation + D2509's brane sector, so (a)'s OPEN rows are
+the ones (d) fills.
+**MISSING (open for every branch):** R7 control at rho. Also missing from the board for all, by construction: the TILT's origin (R2's C is fitted on every branch, never derived — D2452 already said
+"absorbed by the existing tilt"), and a tadpole-checked visible sector in the IIB / F-theory frame for (d). These three are the shared gaps; the first and third are the next work.
