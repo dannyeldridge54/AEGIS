@@ -26987,3 +26987,17 @@ D2259 normalisation). So IF the causality sign is positive, our coefficient sati
 knots. Our scalar sector itself has no higher-derivative terms (the potential is a function of the fields, not of their spacetime derivatives), so there is
 nothing else in the model for the dispersive bounds to bite on at this order. **D7: NONE -> LIMIT-OK by construction, conditional on the sign (memory).**
 Source: arXiv:hep-th/0612015 (abstract).
+
+## D2443 (29 Nov 2026, hints loop tick 18 test step) — a kappa = 2 passes BOTH locked rules: the switch-on fits the group sizes v4 already has [CENTRE, COMPUTED; PREREG_D2443 locked before the run; one run, ~15 min]
+**Hand-over (D2424's model and rule).** Ramp at 1 / 3 / 10 / 50 e-folds before the end: 8.2e-5 / 2.0e-9 / 8.4e-19 / 8.7e-45. Size 3 e-folds after: 3.27499
+(miss -0.0003%); leftover 1.8e-5; backreaction at 50 / 60 e-folds 7e-36 / 3e-40, and at most 2.7e-5 anywhere from 5 to 60 e-folds (the late push of
+D2424's a kappa 0.5-1 is gone); status 0. **PASS.**
+**n_s and r (D2437's two-field model and rule).** Against the same control: N* = 50: n_s -0.00139, r +7.0%; N* = 55: n_s -0.00114, r +6.3% [code]; total
+e-folds 69.83 vs 64.40. **SAFE** (limits 0.0015 and 10%) — inside, but with less than 10% room on n_s at N* = 50.
+**Verdict: a kappa = 2 works on both counts.** Through D2428 (a kappa = 4 pi m / N): one unit of flux on a condensing group of dual Coxeter number
+4 pi / 2 = 6.28, i.e. 6-7 (e.g. SU(6), SU(7), SO(8) with 6, Sp(5) with 6); or two units on N ~ 12.6 (SU(12)/SU(13), SO(14) with 12). **Those are the group sizes
+the v4 model already has (ranks 6-7 and 12, D2317/D2344)** — the rank pressure of D2428/D2430 disappears for a kappa = 2.
+**Term 12 now.** A complete classical story with numbers: the copy holds the size during the roll (light but harmless, D2423; invisible in n_s, r at fixed
+N*, D2437), a magnetised condensing stack of the size v4 already has switches the racetrack on in the last fraction of an e-fold through the rolling coupling
+(D2424, D2443), the size lands on s* with ~2e-5 left over, and n_s, r move by -0.0014 / +7% at most. Still owed, unchanged: whether v4's stacks can carry that
+flux without chiral zero modes (D2426), and the copy's literature home at order 3/2 (D2432). Term 12: OPEN -> CONDITIONAL on those two.

@@ -58,7 +58,7 @@
 | C7 | Three families: mechanism and why three | derived | INPUT-like (flux 9 / M = 4) |
 | C8 | Vector-like exotics removed; fractional-charge relics absent | none light | MISS (B3 scan: 0 hits) |
 | C9 | All moduli stabilised (S, every T, every U, blow-ups, open-string moduli) | all massive | partly |
-| C10 | Volume held during inflation (H/m₃/₂ = 2.2e7) | m_stab ≥ H | MISS (load-bearing) |
+| C10 | Volume held during inflation (H/m₃/₂ = 2.2e7) | m_stab ≥ H | CONDITIONAL (D2443): copy during the roll + racetrack switched on by the rolling coupling (one flux unit on a group of dual Coxeter 6-7); open: chirality of the fluxed stack, the copy's home |
 | C11 | W₀ origin (5.6e-9) | derived | COND (k = 4 instanton, prefactor not computed) |
 | C12 | Uplift to non-negative vacuum energy | controlled | REQUIREMENT with a number (D2390): 3 m₃/₂² = (1.05e12 GeV)⁴, 2e-15 of the inflation energy; source unspecified; must leave the visible cycle's F-term untouched or the gaugino masses move |
 | C13 | Control: g_s = 1.155 > 1 at rho; α′ expansion; backreaction | controlled description | MISS (K6) |
@@ -531,3 +531,5 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2433: two-field feedback run — RELEVANT: the copy's own energy (8% of the plateau at h = 0.1) adds ~6 e-folds by itself; the coupling-switched racetrack adds +4.5 (a kappa 1) to +29.5 (0.5). UFE's N*, n_s, r must be recomputed with the copy and racetrack in (owed).
 - D2437: n_s, r with copy + racetrack (two fields) — copy invisible at fixed N*; the racetrack's extra end e-folds re-map N*: n_s -0.004, r +20% (SHIFTED). Exits: stronger switch-on (a kappa > 1) or absorb in the tilt C; owed: a kappa ~ 2.
 - D2436: alpha_s second bearing FLAG 0.1183 +- 0.0007; our options 0.1177 / 0.1185 within 1 sigma of PDG and FLAG.
+- D2443: a kappa = 2 passes both locked rules (hand-over: lands, 2e-5 left, no push on the roll; n_s -0.0014, r +7%: SAFE). That is one unit of flux on a group of dual Coxeter number 6-7 (or two on ~12): the sizes v4 already has. Term 12: OPEN -> CONDITIONAL on (i) flux on v4's stacks without chiral zero modes, (ii) the copy's literature home at order 3/2.
+- D2444, D2445: L12 cluster counts estimated (~1.7 sigma low vs eROSITA); D7 positivity LIMIT-OK by construction (conditional).
