@@ -26616,3 +26616,17 @@ released energy below the inflation energy, and how small can k be.
 - the size's mass from the copy alone comes out m^2/H^2 = 0.24-0.54 at the ramp start, below 9. That does not match D2411's reading of the D2394 file (3.0-4.6). Either my second derivative of F_T on its spline, or a different convention in D2394, is off. Not resolved here; flagged.
 **Calibration case (k = 1, already known from D2418):** the screen's raw numbers would give a leftover energy of about 3e-10 against D2418's 0.10 — eight orders of magnitude short — so the tracking picture misses whatever leaves D2418's 0.10 (most likely the end-of-inflation step and the oscillation after it, which the screen does not follow).
 **Verdict: FAIL as a fast evaluator.** No knob search on this screen. D2418 continues; its verdict is untouched by this. Next cheapest fast evaluator, if wanted: the same ODE with a non-stiff variable (s - s_min) or the racetrack mass integrated out after the ramp — to be locked separately.
+
+## D2420 (29 Nov 2026) — hybrid fast evaluator (exact solve, then WKB) for the D2418 container [CENTRE, COMPUTED; PREREG_D2420 locked before the run; one run, ~6 s total]
+**Result (field_tests/results/d2420_hybrid_screen.json).** Leftover energy 3 e-folds after the end (inflation-height units):
+k = 1: 5.1e-5 (switch to WKB 0.73 e-folds before the end); k = 3: 2.7e-7; k = 10: 3.9e-14; k = 3 soft racetrack: 7.0e-7; size band within +-0.001% of s* in all four.
+k = 0: the exact phase's solver failed (as D2418's k = 0 did, status -1).
+**Verdict by the locked rule: REJECTED.** Test (1) fails: on the known case k = 1 it gives 5.1e-5 against D2418's 0.104 — about 2,000 times smaller,
+far outside the factor 3. No knob search on this method; rejection is final for it.
+**The k = 3, 10 and soft-racetrack numbers above are on record, committed before D2418 reports those cases.** They are not predictions of an accepted
+method. One reading worth testing later, NOT a result: D2418 uses Radau with max_step 0.05 e-folds, while the racetrack's oscillation period here is
+about 2 pi / (m/H) ~ 0.003 e-folds, so D2418's k = 1 leftover could be partly a numerical effect of under-resolved oscillation. If D2418's k = 3 and
+k = 10 come back far below 0.1, that reading gains weight; it would then need its own locked resolution test (smaller step) — not a rescue of either verdict.
+**Side check (diagnostic, not part of the verdict).** The locked file printed a finite-difference check of F_T'' that disagreed with the spline
+(-0.027 vs -0.100 at s = 3); that check was itself wrong (uneven step). A symmetric difference agrees with the spline to 1e-7 at s = 2, 3, 3.275, 5.
+So D2419's copy mass (m^2/H^2 = 0.24-0.54) is not a spline error; its disagreement with D2411's reading of the D2394 file (3.0-4.6) stays open.
