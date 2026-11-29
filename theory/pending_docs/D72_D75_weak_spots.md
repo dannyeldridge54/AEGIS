@@ -28217,3 +28217,11 @@ against the source (BBHL hep-th/0204254).
 **The missing object, now fully specified (one line):** a CY / F-theory fold with chi = +4..+14 (or -4..-14 if the sign check flips), Vol ~ 1e4, the published magnetised-D7 MSSM
 stacks, a hidden stack on a divisor with no chiral intersection and tau-dependent flux, and a constant-coupling fibre at rho at the end of the roll.
 Sources: arXiv:2106.11964, arXiv:1110.3333, arXiv:0908.1784 (search pointer).
+
+## D2538a (29 Nov 2026) — sign check of D2537/D2538 against the source: CONFIRMED — the chi-sign tension stands
+hep-th/0204254 (BBHL), sec. on the corrected Kaehler potential: K = phi0 - 2 ln(Vhat + (1/2) xi e^{-3 phi0/2}) - ln[-i int Omega ^ Omegabar], with xi = -(chi/2) zeta(3) (their units). So
+e^K ~ (Vol + xi/2)^{-2} -> the plateau is multiplied by (1 - xi/Vol) = 1 + chi zeta(3) g_s^{-3/2}/(2 Vol) [their normalisation]: the tilt is POSITIVE only for chi > 0, as D2537 used.
+LVS needs xi > 0, i.e. chi < 0 — so D2538's tension (tilt chi > 0 vs published chiral LVS models chi < 0) is confirmed, not a sign slip. Normalisation: BBHL's xi has no (2 pi)^3 in string-
+frame units; D2537 used the LVS-literature pairing xi = -chi zeta(3)/(2(2 pi)^3) with M_s = g_s^{1/4} M_P/sqrt(4 pi Vol) (both in units l_s = 2 pi sqrt(alpha')) — consistent with each other,
+but the chi = 4-14 VALUE depends on keeping that pairing; mixing conventions would change chi by (2 pi)^3. The E(tau,3/2) completion was not in the fetched part (it is in the Green-
+Gutperle line, record line 14747). Source: arXiv:hep-th/0204254 (ar5iv, characters 100000-200000).
