@@ -28032,3 +28032,12 @@ allowed (both are non-negative), but it puts a lot of 3-form flux / D3 charge in
 **V4, the tilt's sign.** D2511 found the tilt term has the form of a leftover of the brane-tension sum, but the regularised tension is negative while C > 0. Reading: the tau-independent bulk is cancelled by the
 O-planes (negative tension, D2503); if they over-cancel by a fraction delta, the leftover is +delta x (-regularised tension) = +delta E/(4 pi^2) — POSITIVE, as the fit needs. Size: delta = 4 pi^2 C = 1.3e-5 (C = 3.4e-7, D2510)
 to 4.9e-5 (C = 1.25e-6, engine). [Reading; delta not derived. A natural source of a fraction ~1e-5 would be the next thing to find.] V4: sign EXPLAINED (reading), size OPEN.
+
+## D2522 (29 Nov 2026, pp — v6 step V3) — SUSY magnetised D7_3 stacks at one Kahler ratio: NONE with |I_ab| = 3; the index is structurally k^2 x t, and the record says the right target is 4, not 3 [CENTRE, COMPUTED; PREREG_D2522 locked first; one run]
+Result (field_tests/results/d2522_d7_stacks.json): 2,608 SUSY single-stack candidates (|m| <= 2, |f| <= 9); 48 with S-coefficient 9 (v5's visible), 16 with S-coefficient 1 (hidden SU(4)); 96 visible-hidden pairs
+at a common Kahler ratio t; **0 solutions** with |I_ab| = 3. Verdict: NONE (by the lock).
+**Why (diagnostic read after the verdict).** The |I_ab| values that occur are only {0, 1, 2, 4, 8, 9, 16, 18, 25, ...}: at a common t, SUSY ties each stack's flux ratio to t, so
+I_ab = prod_j (f_a^j m_b^j - f_b^j m_a^j) = -t x (an integer)^2 up to the wrapping factors; the available t (1, 2, 1/2 from the hidden stack; 1, 2, 9, 18 and inverses from the visible) never give 3.
+**The record already said 3 is the wrong raw target:** D1697a/D1700 — magnetised T^2/Z2 with M = 4 gives a Z2-even triplet + an odd singlet, i.e. THREE generations from a raw index of FOUR after the orbifold
+projection. So the necessary condition for three families on T6/(Z2xZ2) is |I_ab| = 4 before projection, which IS in the list (it occurs). The lock asked the wrong question; the verdict NONE stands for "3", and the
+"4" version needs its own lock (D2523), not a rerun.
