@@ -26902,3 +26902,20 @@ That paper's own global-fit combination (CT25): 0.1183 +0.0023/-0.0020. [The PDG
 In D2371's form alpha_s = 0.1175 + 0.0032 b, the lattice centre needs b = 0.25 and the PDG centre b = 0.16. Both options stay within 1 sigma of both bearings;
 the lattice nudges toward the higher option. No status change (E2 stays COND on the matter count); the no-threshold value is now -5.9 sigma against the lattice.
 Source: arXiv:2512.23792 (quoting PDG and FLAG).
+
+## D2437 (29 Nov 2026, hints loop tick 12 test step) — n_s and r with the copy and the coupling-switched racetrack: the copy is invisible, the racetrack SHIFTS n_s by -0.004 [CENTRE, COMPUTED; PREREG_D2437 locked before the run; one run, 28 s]
+Two-field model of D2433; Hubble-flow n_s and r along the actual trajectory, adiabatic part only (isocurvature transfer not computed).
+| case | total e-folds | N* = 50: n_s / r / y | N* = 55: n_s / r / y |
+|---|---|---|---|
+| control (single-field potential) | 64.40 | 0.95920 / 4.21e-4 / 53.14 | 0.96295 / 3.47e-4 / 55.80 |
+| copy only (h = 0.1) | 68.27 | 0.95915 / 4.22e-4 / 51.57 | 0.96291 / 3.48e-4 / 54.15 |
+| copy + racetrack (a kappa = 1) | 72.73 | 0.95508 / 5.11e-4 / 49.15 | 0.95959 / 4.13e-4 / 51.86 |
+Code check by the lock: the control reproduces the record's single-field values (D2399: 0.960, 3.99e-4 at N = 50) within 0.0008 and 5.6% — VALID.
+The size carries < 1e-5 of the motion at the CMB point in every case.
+**Verdict by the lock: SHIFTED.** Copy + racetrack vs control: n_s -0.0041 (N* 50) / -0.0034 (55), above the 0.0015 limit; r +21% / +19%, above 10%.
+**What it means.** The copy alone is invisible at fixed N* (n_s -0.00005, r +0.3%): its extra ~4 e-folds come at the end and do not touch the CMB scales'
+local slope. The racetrack is not visible at the CMB point either (its ramp there is ~e^-45); the shift comes entirely from the EXTRA e-folds it adds at
+the end (+4.5), which move the CMB point down the potential (y 53.1 -> 49.2 at N* 50) where it is steeper. So the price of the coupling-switched racetrack
+is a re-mapping of N*: about -0.004 in n_s (~1.3 CMB sigma) and +20% in r, from the same model. Two exits on record: a stronger switch-on (a kappa > 1:
+fewer extra e-folds, D2433's trend) or folding the shift into the tilt C (row 9, already fitted) — which would spend the fitted dial differently, not add one.
+Owed: whether a kappa ~ 2 (still switching on in the last fraction of an e-fold, D2424 limit) keeps D2424's PASS and brings the n_s shift under 0.0015.
