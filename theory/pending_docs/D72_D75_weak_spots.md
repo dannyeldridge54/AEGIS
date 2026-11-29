@@ -27001,3 +27001,5 @@ the v4 model already has (ranks 6-7 and 12, D2317/D2344)** — the rank pressure
 N*, D2437), a magnetised condensing stack of the size v4 already has switches the racetrack on in the last fraction of an e-fold through the rolling coupling
 (D2424, D2443), the size lands on s* with ~2e-5 left over, and n_s, r move by -0.0014 / +7% at most. Still owed, unchanged: whether v4's stacks can carry that
 flux without chiral zero modes (D2426), and the copy's literature home at order 3/2 (D2432). Term 12: OPEN -> CONDITIONAL on those two.
+
+- Hints loop tick 21 (29 Nov 07:35Z): step back (checklist line 11) - term 12 changed status, so the equation document row 12 was updated to CONDITIONAL with the D2417-D2443 chain (rule 9). No search this tick.
