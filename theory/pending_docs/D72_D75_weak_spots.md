@@ -27514,3 +27514,11 @@ itself. So our roll y: 3.60 -> 0.866 maps to EITHER r: 3.60 -> 0.866 (no wall cr
 r = 1/sqrt3 = 0.577, D2472). Which one is physical is decided by whether the plateau (cusp) of our F is the r -> infinity or the r -> 0 corner of the brane
 geometry — a modelling choice v4 has not made. Danny's wall-crossing picture (D2472) needs the second.
 Sources: arXiv:1109.3192.
+
+## D2481 (29 Nov 2026, pp) — D2468 is robust to the sign of the hidden slope and to which roll end is r -> infinity [CENTRE, REASONING + arithmetic in code; no search]
+Check: D2468 compared |slopes|. With signs, 1/alpha_h = A_h + s_h r (A_h from the S-part, any sign allowed as long as Re Z > 0). The switch-on needs the hidden coupling
+to get STRONGER toward the end of the roll at rate (4 pi / h^vee) |s_h| = a kappa, whatever the sign of A_h: |s_h| = a kappa h^vee / (4 pi) = 1.00 (pi) - 1.27 (4).
+The visible SU(3) (stack a, A = 0) has s_3 = (1/alpha_3 at vacuum) / r_vac. Path A (r: 3.60 -> 0.866): s_3 = 23-29 per unit r; path B (r = 1/y: 0.278 -> 1.155):
+s_3 = 17-22. Needed |s_h| / s_3: path A 0.035-0.055, path B 0.045-0.073 (in code). Either way well below the stored sample's 1.0 even with the k c allowance (<= 8x).
+So the sign of the hidden slope (s_h opposite to s_3 just picks which path works) and the r convention do NOT rescue term 12's condensate switch-on: D2468 stands.
+Side fact: on path B the visible SU(3) starts the roll at 1/alpha_3 ~ 4.8-6.0 (r = 0.278) — strongly coupled during inflation but still perturbative.
