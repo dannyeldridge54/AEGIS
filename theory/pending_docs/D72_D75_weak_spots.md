@@ -27859,3 +27859,22 @@ finished while H was still the inflation scale. So the cooling switch needs a co
 **Danny's note (06:54, recorded as IDEA):** "below that, there's probably like negative space particles that act like they do on the scalar field versus the quantum ... it probably just fractures
 infinitely." In the record's language: D2505 found the mirror side is the NEGATIVE-energy image (kappa = -1/(4 pi^2)) at the same knots, and the Eisenstein function is itself an infinite
 sum over every (m, n) — a lattice that repeats into the cusp without end (each fundamental-domain copy a "fracture" image). HYPOTHESIS, no test yet.
+
+## D2508 (29 Nov 2026, Danny 06:59 "quick review ... which one is lining up best") — the three live branches side by side, from tonight's results; branch (a) lines up best on the hard rows, branch (b) on the geometry rows [CENTRE, REVIEW + arithmetic in code; no new lock]
+Untilted n_s, r at N* = 50 (record runs) and pull vs CMB-SPA (0.9684 +- 0.0030) / SPA + DESI (0.9728 +- 0.0027):
+(a) S rolls, E_{3/2} gradient (v5; D1552): 0.96006, 4.04e-4, -2.78 / -4.72 sigma;
+(b) U rolls, E_2 ratio form (HELIX R, D1559): 0.96003, 4.05e-4, -2.79 / -4.73;
+(c) U rolls, E_2 gradient (D2493 control): 0.96031, 1.75e-4, -2.70 / -4.63.
+n_s does NOT discriminate (identical within 0.0003; v5's tilt C, D2452, absorbs the offset for (a); an analogous tilt for (b), (c) is assumed, not built); r separates (c) from (a)/(b) by 2.3x —
+below any near-term sensitivity.
+| row | (a) S rolls, E_3/2 | (b) U rolls, E_2 ratio | (c) U rolls, E_2 gradient |
+| why this function | natural: species-scale function of the F/M torus, desert at rho (D2496); = summed brane tensions (D2501 PASS) | postulate (D2495) | postulate (D2495) |
+| volume-hold switch-on | WORKS in principle: hidden coupling on S (f = m S), visible on T, so D2467's ratio argument does not apply; a kappa = 4 pi m / h^vee = pi for m = 1, h^vee = 4 PASSES (D2454) | FAILS on Z6': hidden/visible slope ratio 1.0 vs needed ~1/25 (D2467-D2469, D2481) | same as (b) |
+| visible SU(2) D-term | not computed on this branch (the Z6' story belongs to (b)/(c)) | safe at v4's scale on k = 1/sqrt3, 2/sqrt3 cycles (D2489, D2494) | marginal: needs M_s < 6.55e15 (D2493) |
+| vacuum at rho = SUSY wall + densest packing | packing + species desert at rho (D2474, D2496) | yes, on varrho = 3/4 tilted cycles (D2483) + packing | same as (b) |
+| control at rho | g_s = 1.155: conditional F-theory route (D2497), no inflation construction (D2498) | g_s set by flux-fixed S, not computed (D2490) | same as (b) |
+| reheating survives | yes (D2506) | yes | yes |
+**Reading.** (a) wins the two rows that are hardest to fix — a working switch-on with a passing locked run, and a natural origin for the function (species scale + brane tensions) — and its one
+hard cost is control at rho, which F-theory makes a conditional route rather than a wall. (b) wins the geometry rows (supersymmetric vacuum at rho on a concrete brane cycle, safe D-term) but its
+switch-on fails on the only class we can scan and its function is postulated. (c) is dominated by (b). So the line-up, best first: (a), then (b), then (c). The natural next step is to ask whether (a)'s
+F-theory torus can carry (b)'s geometry — the F-theory fibre IS a torus shape (D2497), so the SUSY-wall-at-rho result might transfer. [Review; all numbers cited from the listed notes.]
