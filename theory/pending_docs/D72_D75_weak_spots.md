@@ -26337,3 +26337,37 @@ hump; e-folds, n_s and r for a start just inside it.
 All three move OUTWARD in the coupling and toward larger size; none ends. The energy sits just above 1 everywhere they go: on the per-volume
 function the plateau is approached from above at every size tried, not only in the valley. Verdict of D2403 (FAIL) unchanged. The hump question
 (where the potential turns over, and what a start inside it gives) stays the one owed run.
+
+## D2406 (29 Nov 2026) — the potential along the valley of the per-volume function, computed: NO ROOM — the hump is at y = 3.8 and leaves 7 e-folds [CENTRE, COMPUTED under PREREG_D2406 (pushed before the run); one run; expectation "CHANGED or NO ROOM" disclosed]
+| y | valley position | W = potential in the valley (computed) | our single-field potential | difference |
+| 1.5 | -0.76 | 0.443 | 0.072 | +0.37 |
+| 2.5 | -0.83 | 1.068 | 0.344 | +0.72 |
+| 4.1 | -0.97 | 1.180 | 0.656 | +0.52 |
+| 6.7 | -1.16 | 1.128 | 0.852 | +0.28 |
+| 11 | -1.40 | 1.072 | 0.942 | +0.13 |
+| 18 | -1.68 | 1.037 | 0.978 | +0.059 |
+| 30 | -1.98 | 1.018 | 0.992 | +0.026 |
+| 49 | -2.30 | 1.0086 | 0.9969 | +0.012 |
+| 80 | -2.64 | 1.0039 | 0.9989 | +0.005 |
+| 132 | -2.99 | 1.0018 | 0.9996 | +0.002 |
+(identical on x = 0.3 and x = 0.5 to six figures away from the knots.)
+- **Hump:** at y = 3.82, height 1.181. Inside it: 6.9 e-folds before the end. Outside it the potential falls toward 1 from above (roughly as
+  8.6 / y^1.7 [read off the table]) — the outward roll of D2403.
+- **Control (same code on the single-field potential):** 50 e-folds at y = 54.1, n_s = 0.9600, r = 3.99e-4 (full-equation values on file: 0.9592,
+  4.21e-4 — the slow-roll formulas differ by 5% in r, as expected at this order).
+**Verdict by the lock: NO ROOM.** With the per-volume function the plateau our inflation needs is not there: the valley potential differs from
+ours by tens of percent wherever the size is order one — which is where the valley itself sits. D2402's "exactly our potential" was wrong by up to
+0.72 (correction D2402a stands, now with numbers).
+**Why, in one line.** The joint function gives back our potential only when the torus is LARGE (1% at volume 400, D2402 part 1); left to itself
+it parks the torus at volume 1.5-3, where the finite-size terms are as big as the potential.
+**Standing of the container question after D2394-D2406.**
+| candidate | end state | during the roll | our inflation survives | literature home |
+| racetracks | held | not held (dark cycle), jump at hand-over | yes if held | yes |
+| separate 3/2 copy on the size's own lattice (Danny's postulate) | held | held at any strength | yes | none found |
+| joint function as it stands | resting point, but energy 1/3 floor in the corner | runs away | no | yes |
+| joint function per unit volume | zero energy, finite size, heavy | hump at y = 3.8; rolls outward beyond | no (7 e-folds) | yes |
+**What this says through the lens (reading, not result).** The literature's own object wants the size SMALL and then has no plateau; our inflation
+needs the size LARGE or decoupled. So the size must be held by something that is not this function — which is what the record's v4 picture
+(sizes 20 and 40) and Danny's separate-copy postulate both say in different ways.
+**Owed (one locked run, and it bears on a prediction):** if the size IS held large from outside — at v4's volumes 20 and 40 — how much do the
+joint function's finite-size terms change our plateau, n_s and r? (At volume 400 the change is 1%; at 20 it may not be small.)
