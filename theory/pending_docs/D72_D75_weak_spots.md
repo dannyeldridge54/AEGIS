@@ -29142,3 +29142,21 @@ Chain now closed form, from bend to observable:
  - Delta N_eff(mod) = 1.65 r sqrt(Gamma_inf/Gamma_phi), giving dN ∝ delta^2.68 m3/2^(-3/2).
  So (delta, m3/2) -> Delta N_eff with no ODE solve.
 Open: derive C = 1.65 analytically (sudden-decay estimate owed); the -1.8% bias is systematic (it does not change sign), a candidate O(r) or g* correction.
+
+## D2622 (CENTRE, Z-mid) — C derived from first principles: G1 PASS; G2 FAIL as locked
+Lock PREREG_D2622_C_DERIVATION.md.
+C_A = (43/7) Br_a (10.75/106.75)^(1/3) F_mod F_inf, where:
+ - F_mod = sqrt2 Gamma(3/2) = 1.2533 (exact, matter decaying in radiation);
+ - F_inf = (A_sudden/A_exact)^(3/4) = 0.9392 (numerical; start-independent to 0.07%, V3 0.9386; the matter-era analytic V2 0.8816 is too crude).
+ => C_A = 1.4290 x 1.2533 x 0.9392 = 1.682. G1: 1.682/1.65 - 1 = +1.9% (<= 3%) PASS.
+The engine's C(m) at delta 0.01 (dev vs C_A):
+ - 3e11: 0.918 (-45%); 1e12: 1.475 (-12.3%); 2.72e12: 1.633 (-2.9%); 1e13: 1.675 (-0.4%);
+ - 1e14: 1.6818 (-0.02%); 9.93e14: 1.636 (-2.7%).
+ The plateau equals C_A to 0.02%: the constant is DERIVED. The D2621 "-1.8% bias" was 1.65 < 1.682, not physics.
+G2 (the deviation grows with Gamma_phi/Gamma_inf, |dev(3e11)| <= 1%): FAIL. The large deviations are at LOW mass.
+Diagnosis (after the data, not scored):
+ - the modulus share at decay s = r sqrt(Gamma_inf/Gamma_phi) is 2.03, 0.33, 0.074, 0.0105 at the four light masses;
+ - dev/s = -0.37, -0.39, -0.40 at the three sub-dominant masses: domination back-reaction;
+ - C_A/(1 + 0.39 s) gives -44% at s = 2.03 (engine -45%).
+ Heavy end: -2.7% at Gamma_phi/Gamma_inf = 0.099 (decay overlaps reheating; one point).
+Next: lock dN_mod = C_A s/(1 + 0.39 s) on new points (D2623).
