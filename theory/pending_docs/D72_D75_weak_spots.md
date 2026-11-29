@@ -28095,3 +28095,10 @@ have identical (n, m), every coupling of B - L = (1/3) Q_a - Q_d is (1/3)(3) - (
 scale by the N_R sector (v5's seesaw, M_N ~ 4e11-1e12 GeV) — consistent [reading].
 **V3 standing:** SUSY, tadpoles (fillers), 3 chiral generations, no chiral exotics, K-theory parity, massless hypercharge — all satisfied at the level checked. Remaining in V3: the masses of D2525's vector-like (2, 4_h)
 pairs (need a superpotential term or a Wilson line; not shown) and a full spectrum count of the N = 2 / adjoint sectors (the paper's untwisted adjoints C_j). V3 -> CONDITIONAL-PASS.
+
+## D2528 (29 Nov 2026, pp — V5, the plateau height) — the plateau's height is a natural fraction of the string scale: V_inf = A M_s^4 with A = 0.19-0.24 at v4's own unification scale [CENTRE, ARITHMETIC; ESTIMATE]
+Inputs: V_inf^(1/4) = 4.63e15 GeV (A_s, r from D2454's control; D2486); M_s = v4's data-fixed unification scale 6.6-7.0e15 GeV (D1767, D2488; assumed equal to the string scale). Then V_inf^(1/4)/M_s = 0.66-0.70,
+i.e. V_inf = A M_s^4 with **A = 0.19-0.24**. For comparison, the brane-tension reading of the plateau (D2500/D2501) carries a 1/(4 pi^2) = 0.0253 in its normalisation; A / 0.0253 = 7.5-9.6, an O(10) factor that would have
+to come from the number of brane charges / the volume normalisation [not derived].
+**Reading.** The plateau height is not a tuned number in v6: an O(0.2) fraction of M_s^4 is what a string-scale potential naturally has, and the two scales agree to a factor ~1.5 in V^(1/4). V5 goes from "INPUT" to
+"natural size, prefactor not derived". This is also a consistency check between two independent data-fixed numbers (A_s from the CMB, M12 from the gauge couplings). [ESTIMATE; M_s = M12 assumed.]
