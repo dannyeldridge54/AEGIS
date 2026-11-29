@@ -4,8 +4,16 @@ import numpy as np
 from scipy.optimize import minimize_scalar
 XI = 12*8.89274510040/(4*(2*math.pi)**3); C = 1.62; MP = 2.435e18; H = 4.96e12; VOL = 1.11e4
 def V0(x): return -(3*XI/4)/x**3 + C/x**(10/3)
-xm = minimize_scalar(V0, bounds=(10, 1e6), method='bounded', options={'xatol': 1e-6}).x
-u = -V0(xm)*xm**2
+def _uplift(p):
+    from scipy.optimize import brentq as _bq
+    dV0 = lambda x: (9*XI/4)/x**4 - (10/3)*C/x**(13/3)
+    g = lambda x: V0(x) + x*dV0(x)/p
+    x0 = minimize_scalar(V0, bounds=(10, 1e6), method='bounded', options={'xatol': 1e-8}).x
+    xs = [x0*1.0001*1.01**i for i in range(3000)]
+    for a, b in zip(xs, xs[1:]):
+        if g(a)*g(b) < 0: xu = _bq(g, a, b, xtol=1e-10); break
+    return xu, xu**(p + 1)*dV0(xu)/p
+xm, u = _uplift(2.0)
 V = lambda x: V0(x) + u/x**2
 f0 = math.sqrt(2/3)*math.log(xm); xph = lambda f: math.exp(f/math.sqrt(2/3)); hh = 1e-4
 m2 = (V(xph(f0 + hh)) - 2*V(xph(f0)) + V(xph(f0 - hh)))/hh**2
@@ -34,5 +42,5 @@ mintol = min(v['ln_alignment_tol'] for v in R1['rows'].values())
 R1['min_tolerance'] = mintol; R1['verdict'] = 'HELD-ALIGNED' if mintol >= 0.01 else 'HELD-TUNED'
 gs = math.sqrt(0.365381/(math.log(VOL) - 7/3))
 res = dict(x_min=xm, m2=m2, V_barrier=Vb, route2=R2, route1=R1, beyond=dict(g_s_pLVS_for_Vol=gs, g_s_v6=2/math.sqrt(3)))
-json.dump(res, open('field_tests/results/d2604_volume_routes.json', 'w'), indent=1, default=float)
+json.dump(res, open('field_tests/results/d2604b_volume_routes.json', 'w'), indent=1, default=float)
 print(json.dumps(res, indent=1, default=float))

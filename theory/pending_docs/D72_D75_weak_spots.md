@@ -28945,3 +28945,11 @@ Danny: the volume probably flip-flops between the inflation-time hold and the la
  layer, the equal and opposite reaction, the thermodynamic bond.
 Mapped onto D2605: the wave = phi - phi_min oscillation; the mirror = E_bond, the energy held in the Kahler bond to the inflation sector; "equal and opposite" = a negative correlation between d(rho_phi)/dN and
  d(E_bond)/dN during the release (goalpost G4, null = no correlation); the "thermodynamic bond" ledger = the continuity residual (G5). FACT/ANALOGY split is decided by the run, recorded in D2605.
+
+## D2603b / D2604b (CORRECTION: wrong uplift found while running D2605; DEVIATIONS D2605 D1)
+The "uplift to zero" in D2603/D2604 set V(x_AdS) = 0 at the AdS point, but the uplift moves the minimum: the potential kept an AdS minimum near 1.1 x_AdS and m^2 was taken where the slope is non-zero.
+Proper Minkowski uplift (V = V' = 0 at the new minimum): x_up = 1.728 x_AdS = 1.920e4 (u/x^2) or 1.260 x_AdS = 1.400e4 (u/x^{4/3}).
+ NEW FLAG for v6: the P-engine volume 1.11e4 is the AdS point; after a Minkowski uplift the volume is 1.40e4-1.92e4, which moves M_s, M_KK and the tilt C = chi/(4(2pi)^3 Vol) (at fixed C, chi ~ 15-21
+ instead of 12) — to be re-scored.
+D2604b (corrected, p = 2 uplift): Route 2 still NOT-HELD for every p > 0 (m3/2_min = 1.20e16 (p = 2), 1.08e16 (4/3), 9.8e15 (1), 8.4e15 (2/3), 6.1e15 (1/3)); p = 0 holds. Critical V_inf/m^2 = 0.047 (p = 2):
+ held only for H_inf <= 0.125 m_vol. D2603's verdict NOT-HELD stands with these numbers. Route 1 unchanged (alignment table depends only on D2601): HELD-ALIGNED, tolerance >= 1.3%.
