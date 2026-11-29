@@ -27162,3 +27162,16 @@ Gmeiner-Honecker class is now the concrete question (needs their wrapping-number
 **Status.** Term 12 stays CONDITIONAL, with a sharper condition: hidden SO/Sp(6), fractional, bulk wrapping product 3-5, and its S-coefficient to be confirmed from
 section 3.1 of 1109.3192. D2454 (running) maps onto P = 4 and P = 2.
 Sources: arXiv:1109.3192.
+
+## D2456 (29 Nov 2026, pp) — D2455's reading confirmed from the source; one normalisation left open [CENTRE, LITERATURE; 1 fetch]
+**Source.** arXiv:1109.3192 section 3.1: eq. 41, 1/g^2_tree = ((2 pi)^(3/2) / (c_a k_a)) (S prod U_l)^(1/4) prod sqrt(V_aa^(i)) = Re f_a^tree; eq. 49 (T6/Z2xZ2),
+Re f_a ~ (1 / (k_a c_a)) (S X0_a - sum_i U_i Xi_a), with X0_a = prod_i n_a^i (eq. 46); c_a = 1, 2, 4 for bulk, fractional, rigid branes; section 3.2.2 gives
+the Z6' form (1 / (k_a c_a)) (S X0_a - U X1_a) with one complex-structure modulus U.
+**Confirmed.** The coefficient of S is X0 / (k c) = P / (k c) with P = n1 n2 n3: D2455's quarter for a fractional SO/Sp stack is the source's own formula, no
+longer my reading. Rigid branes (c = 4, e.g. on Z2xZ6') would give an eighth.
+**Still open (disclosed).** (1) The source normalises f to 1/g^2 with a "~" in eq. 49, while D2428 used 0804.3229's 4 pi / g^2 = Re f and Re S = y. The
+RELATIVE factor 1/(k c) is settled; the ABSOLUTE match between this S and our rolling y (a possible 4 pi or (2 pi)^(3/2) factor) is not, so D2455's P = 3-5
+carries that unknown. (2) The sign: P can be zero or negative for a given stack, and the U-term also contributes; the switch-on needs the S-part to dominate
+along our path. (3) Which hidden stacks of the Z6' class have P = 3-5 still needs the wrapping tables.
+**Status.** Term 12 CONDITIONAL; condition now: fractional hidden SO/Sp(6) with S-coefficient P/4 in the window after the S-y normalisation is fixed.
+Sources: arXiv:1109.3192.
