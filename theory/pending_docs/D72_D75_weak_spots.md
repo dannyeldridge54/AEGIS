@@ -28804,3 +28804,10 @@ S7 gravitino abundance: m3/2 > 10 T_R and m_vol < 2 m3/2 over the whole region -
 S8 physical Phi -> N N branching (Gamma_N = n^2 m M1^2 (1-4M1^2/m^2)^{3/2}/(16 pi M_P^2)): region survives but shrinks — n = 1/3: 0.009%; n = 1: 0.34%; n = 2: 0.68%.
  n = 1 confirmed edges: log m3/2 15.097-15.659 (both set by baryogenesis), Z >= 0.867 (set by N_eff; to range end 3), log M1 12.177-12.699 (baryogenesis). Median (15.5, 1.8, 12.25). Seesaw y_nu3 = 0.054 (natural). SURVIVES.
 New strain found: m3/2 = 1.25e15 - 4.6e15 GeV sits at or above the KK scale (M_s/Vol^{1/6} = 1.4e15; M_P/Vol^{2/3} = 4.9e15) and within a factor ~1.5-5 of M_s = 6.75e15 -> 4D supergravity control is marginal. Next set (D2597): EFT-control layer.
+
+## D2597 (CENTRE) — Set 9 EFT control (PREREG_D2597_EFT_CONTROL) — CONTROLLED
+M_KK(a) = M_s/Vol^{1/6} = 1.43e15 GeV (conservative); M_KK(b) = M_P/Vol^{2/3} = 4.89e15. Layer L4b: m3/2, m_vol, H_inf < M_KK.
+Survivors (n = volume power in M_N): (a) n=1 0.057% (log m3/2 15.0-15.125, log M1 12.0-12.25), n=2 0.26%, n=3 0.44%, n=4 0.56% (down to 10^14.25); (b) n=1 0.34% ... n=4 1.10%.
+Minimum n for a controlled region: 1 under both estimates. Continuous requirement at m3/2 just under M_KK(a), Z = 2: n >= 0.763.
+Reading: the closure stays inside 4D control, tightly at n = 1 (m3/2/M_KK(a) ~ 0.7-0.93), comfortably for n >= 2. Numerical observation: the needed M1 ~ 1e12 GeV is close to M_P/Vol^{3/2} = 2.1e12 —
+ i.e. a Majorana mass at the soft (gaugino) scale, M_N ~ kappa M_1/2, which would give n = 3/2 (> 0.763). Next set (D2598): tie M1 to the soft scale and remove it as a free dial.
