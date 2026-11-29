@@ -1,0 +1,64 @@
+{
+ "start": {
+  "unmet": [
+   "alpha_s",
+   "pull_DH"
+  ],
+  "target": -20.79561209811297,
+  "local": {
+   "pull_Yp": 0.7282695363064733,
+   "pull_DH": -2.0655020561318627,
+   "hoyle_inside": false,
+   "hoyle_note": "restates the forces alpha_s tension; not independent (DEV-3)"
+  }
+ },
+ "found": false,
+ "best_knobs": {
+  "C": 1.2060543747852839e-06,
+  "T_R": 266487539.99580273,
+  "s_m32": 0.994797218948527,
+  "Delta3": 0.2913429977448305,
+  "alpha_s": 0.11840858524456649
+ },
+ "best_unmet": [
+  "pull_DH"
+ ],
+ "best_target": -19.13407585755677,
+ "nfev": 288,
+ "unmet_if_knob_reset": {
+  "C": [
+   "pull_DH"
+  ],
+  "T_R": [
+   "pull_DH"
+  ],
+  "s_m32": [
+   "pull_DH"
+  ],
+  "Delta3": [
+   "alpha_s",
+   "pull_DH"
+  ]
+ },
+ "terms": {
+  "alpha_s": 0.11842427490182118,
+  "n_s": 0.9735894963671279,
+  "r": 0.0004808567574412506,
+  "running": -0.0009971653333505765,
+  "dNeff": 0.0,
+  "wino": 0.6834256894176381,
+  "gluino": 4.904350289416238,
+  "proton": 16.107188554755737,
+  "alpha_drift": 3.8e-10,
+  "sum_mnu": 0.05878431004734465,
+  "theta12": 0.3181694212622047,
+  "delta_CP": -86.0,
+  "m_bb": 3.7934989401444064
+ },
+ "nuclear": {
+  "pull_Yp": 0.7282695363064733,
+  "pull_DH": -2.0655020561318627,
+  "hoyle_inside": true,
+  "hoyle_note": "restates the forces alpha_s tension; not independent (DEV-3)"
+ }
+}

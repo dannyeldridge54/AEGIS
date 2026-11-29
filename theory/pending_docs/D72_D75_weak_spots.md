@@ -27945,3 +27945,17 @@ appear is non-holomorphic (Kähler-metric), not a slope of f.
 delta/(1 + delta) <~ 0.03-0.04 — satisfied for any loop-sized delta ~ O(1/(16 pi^2)) x group factors [estimate, not computed].
 **Status.** (d) passes the loop check at the holomorphic level; next: its tadpoles in the T-dual IIA frame (tools/seed CSU builder).
 Sources: arXiv:0705.2366.
+
+## D2513 (29 Nov 2026) — goal-locked engine search: every engine goal met EXCEPT D/H; only ONE knob is actually needed — the gauge threshold — and it fixes alpha_s (and puts the Hoyle state inside) [CENTRE, COMPUTED-FIT; PREREG_D2513 + DEVIATIONS D1 (budget cut before any result); one completed run, 288 evaluations]
+Result (field_tests/results/d2513_goal_search.json): start (adopted knobs) unmet: alpha_s (-3.93 sigma), D/H (-2.07). Best point: C = 1.206e-6, T_R = 2.66e8 GeV, s_m32 = 0.995, Delta3 = +0.291 (alpha_s = 0.11841);
+unmet: D/H only; engine target -20.80 -> -19.13 (better even after paying for the extra knob). Knob-by-knob reset: resetting C, T_R or s_m32 to adopted values changes NOTHING (still only D/H unmet);
+resetting Delta3 brings alpha_s back. So **the only knob the goals need is the gauge threshold Delta3 ~ +0.29 in 1/alpha_s** (lock's expectation +0.26; the record's C18 "one number"), and with it the
+nuclear node reports the Hoyle state INSIDE its window (flagged by the node itself as not independent of alpha_s). n_s 0.97359 at the best point (engine's own tilt convention). All values FITTED.
+**Verdict by the lock: NOT FOUND** — no point in the knob box meets every goal; D/H is the structural miss for these knobs (as disclosed).
+
+## D2515 (29 Nov 2026) — scan (not locked, arithmetic on the engine's own BBN formulas): D/H is fixed by ONE extra ingredient — a little dark radiation, Delta N_eff = 0.04-0.29 — with Y_p and N_eff still inside 2 sigma [CENTRE, SCAN; no lock — a requirement, not a result]
+Engine's BBN (tools/janus_astro/bbn, PRIMAT error + omega_b error as in hex.py; obs Y_p 0.245 +- 0.003, D/H 2.547e-5 +- 2.5e-7; N_eff goal -0.054 +- 0.17), omega_b h^2 = 0.02237 fixed:
+| Delta N_eff | D/H pull | Y_p pull | N_eff pull |  0: -2.07, 0.73, 0.32 | 0.1: -1.36, 1.18, 0.91 | 0.2: -0.66, 1.62, 1.49 | 0.3: +0.03, 2.05, 2.08 | 0.4: 0.71, 2.48, 2.67 |
+All three within 2 sigma for Delta N_eff ~ 0.04-0.29. **Reading.** With the threshold (D2513) and ~0.1-0.2 of extra radiation, every goal on the engine's scoreboard is met. But v4's dark node predicts
+Delta N_eff = 0 (the massive dark photon, D1657/D1659), so this is a REQUIREMENT on the model (a light dark-radiation component, or a D/H nuclear-rate systematic — the d(p,gamma)3He rate is the known
+culprit in the literature [from memory]), not a fit we can claim. Next, properly: lock a run with Delta N_eff as a fifth knob, and look for a source inside v4 (e.g. a light axion from the brane tensions).
