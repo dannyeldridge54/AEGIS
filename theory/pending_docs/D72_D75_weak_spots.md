@@ -28833,3 +28833,14 @@ M5 SUSPECTED: m3/2/M_KK 0.7; sqrt(F) ~ 6.5e16 ~ 10 M_s; M_s convention differs b
 Minors: wino-era layers (R11, R12, wino/gluino items) still counted; Phi -> N N coupling misses the canonical factor sqrt(3/2) (width x1.5, favourable); "CLOSED-NATURAL" generous (kappa median exactly 0.10);
  the D2585-D2598 path added a dial or range after each failure — the 0.37% survivor fraction must be quoted with that history; needs eps >= 0.5 eps_DI. Dark matter: with the wino gone, DM rests on the 12.8 GeV asymmetric state (K1).
 Status: D2595-D2598 verdicts SUSPENDED pending D2599 (post-referee ladder). Sources: arXiv 1208.3562; arXiv 0806.0809.
+
+## D2599 (CENTRE) — post-referee ladder (PREREG_D2599_POST_REFEREE): both sequestering scenarios survive the D2598a fixes
+Fixes in: gaugino channel and g* follow the superpartner scale; one light Higgs doublet; N-coupling x1.5; wino layers removed; LVS barrier layer (H_inf < M_P (m3/2/M_P)^{3/2}) added; Z range [0, 5] (set in the lock).
+S (sequestered, no tree gauge channel, M_1/2 = m3/2/sqrt(Vol), M1 = kappa M_1/2): CLOSED 0.25%. Cuts: EFT 95%, KK 79%, LVS barrier 14.8%, baryogenesis 1.26%, D/H 0.47%, Y_p 0.25%.
+ Confirmed edges: log m3/2 14.893 (baryogenesis) - 15.155 (KK); Z >= 3.161 (N_eff); kappa 0.076-0.157 (baryogenesis). Median: m3/2 1.12e15, Z 3.95, M1 1.06e12, T_R 8.2e8 GeV, Delta N_eff 0.183, eps >= 0.58 eps_DI.
+ Delta N_eff vs Z (forward relation, S): 3.16 -> 0.286, 3.5 -> 0.233, 4 -> 0.179, 5 -> 0.114 (~2.86/Z^2).
+U (unsequestered, gauge channel on, M_1/2 = m3/2, M1 free): CLOSED 0.144%. Edges: log m3/2 14.884-15.155; Z >= 2.621; log M1 11.94-12.28. Median: m3/2 1.26e15, Z 3.8, M1 1e12, T_R 1.0e9, dN 0.163, eps >= 0.72 eps_DI.
+Variants: M_s x 2 pi -> S 1.12%, U 0.53% (upper m3/2 edge -> 10^15.65); barrier c_b = 10 unchanged; c_b = 0.1 EMPTIES both (barrier is the fragile layer: needs m3/2 >~ 4e14 GeV); n_H = 2: Z_min 2.3 (S) / 1.9 (U).
+Flags (unresolved, not vetoes): g_s = 1.155 > 1 at rho (C13; needs the F-theory description); sqrt(F)/M_s ~ 10; H_inf/m_vol 1.2-1.3 (volume not heavy during inflation; phi0 ~ M_P is an assumption on the safe side of the barrier); near-maximal CP asymmetry (eps >= 0.6-0.7 eps_DI).
+Forward statement (replaces D2598's): Delta N_eff = 0.11-0.29 with the Giudice-Masiero coefficient Z >= 2.6-3.2; Z = 1 excluded; no TeV superpartners; heavy neutrino ~1e12 GeV; T_R ~ 1e9 GeV.
+Survivor-fraction history (referee m4): Z range, phi0 rule, M1 dial, n, kappa and the m3/2 range were added/widened across D2585-D2599 after failures; 0.14-0.25% is quoted with that history.
