@@ -25923,3 +25923,19 @@ against the same data) is still in no table.
 **Honest summary for the package.** Today gave it: a geometry candidate, an exact identity for its critical strength, two parameter-free candidates for
 its ratio, and a way out of its three hardest constraints (dark-only coupling). Today took from it: its ratio as a physical input (a ruler, twice),
 and its one data hint (not persistent). It still has no derived action, no official fit, and Danny's edited PDFs remain unread.
+
+## D2390 (28 Nov 2026, evening) — pp: row C12, the uplift — what the record already fixes, with its number [CENTRE; record lines 18904 (D2271), 20307-20311, D868-D870, D2317; arithmetic in code; no search, no run]
+**What needs lifting, and by how much.** Two statements from the record: (i) both knots are exact zero-energy vacua of the potential (line 18904: "no new
+uplift is needed at i"); (ii) the volume is held by a Kallosh-Linde racetrack, whose minimum is at zero energy with unbroken supersymmetry BEFORE the
+constant W0 is detuned to give the gravitino its mass (D2317). The detuning lowers the vacuum by 3 m_3/2^2:
+    with m_3/2 = 2.6e5 GeV:  3.4e-26 in Planck units = (1.05e12 GeV)^4 = 2e-15 of the inflation energy.
+So the model needs an uplift of exactly that size and no more — fifteen orders below the plateau, which is why it cannot disturb inflation (unlike the
+standard construction, where the uplift is as large as the barrier).
+**What is not fixed.** Its SOURCE. Candidates already in the record: a distant warped throat (shielded, D869), a T-brane (D868), matter F-terms
+(2304.14437, used at line 18510). And one consequence that depends on the choice (line 20311, flagged there as "the most serious open referee item"):
+if the uplift is of the anti-brane type AND the visible cycle carries an F-term, the gaugino masses (wino 0.687 TeV, gluino 4.93 TeV) and the
+alpha_s chain shift; they keep their present values only if the visible cycle is not the one that feels it.
+**Status.** C12: UNTESTED -> REQUIREMENT with a number: "an uplift of (1.05e12 GeV)^4 from a source that leaves the visible cycle's F-term untouched".
+Not derived; no longer blank. Untested rows in our own table: 4 (A8 bookkeeping; C3, C4 consistency conditions for v4; D5 completeness).
+**Step back.** The uplift is one more "absolute level" the pattern does not fix — but unlike the two heights it is tied to a number we already carry
+(the gravitino mass), so it adds a condition, not a dial.

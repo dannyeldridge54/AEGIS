@@ -60,7 +60,7 @@
 | C9 | All moduli stabilised (S, every T, every U, blow-ups, open-string moduli) | all massive | partly |
 | C10 | Volume held during inflation (H/m₃/₂ = 2.2e7) | m_stab ≥ H | MISS (load-bearing) |
 | C11 | W₀ origin (5.6e-9) | derived | COND (k = 4 instanton, prefactor not computed) |
-| C12 | Uplift to non-negative vacuum energy | controlled | UNTESTED |
+| C12 | Uplift to non-negative vacuum energy | controlled | REQUIREMENT with a number (D2390): 3 m₃/₂² = (1.05e12 GeV)⁴, 2e-15 of the inflation energy; source unspecified; must leave the visible cycle's F-term untouched or the gaugino masses move |
 | C13 | Control: g_s = 1.155 > 1 at rho; α′ expansion; backreaction | controlled description | MISS (K6) |
 | C14 | S-fold / F-theory description at rho | exists for our fold | NONE |
 | C15 | Supersymmetry breaking: source, scale, mediation (pure anomaly vs mirage) | derived | COND (KL racetrack B/A = 0.057) |
@@ -496,3 +496,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2387: C6 hypercharge normalisation is a condition on two cycle sizes (ratio 3) in the published weak-coupling geometry. Untested 13.
 - D2388: C16 conditional, C21 FAIL during inflation / OK end state, D8 consistent, E10, G15, H8 limit-OK. Untested 7 (A8, C3, C4, C12, D5, unmapped package audit rows).
 - D2389: the handed package's audit rows mapped against today's results (Q2, Q5, Q7, Q8, Q13, Q14, Q17, Q19, Q34, Q35, Q36). Untested in our own table: 5 (A8, C3, C4, C12, D5); Q37 (TorsionΛ) still not in any table.
+- D2390: C12 uplift = a requirement with a number, (1.05e12 GeV)⁴. Untested 4 (A8, C3, C4, D5).
