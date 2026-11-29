@@ -3,6 +3,13 @@ import hashlib, json, os, sqlite3, time
 DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'geometry', 'aegis_runs.sqlite')
 def _con():
     c = sqlite3.connect(DB); c.execute('CREATE TABLE IF NOT EXISTS runs (key TEXT PRIMARY KEY, engine TEXT, version TEXT, category TEXT, inputs TEXT, outputs TEXT, lock TEXT, t REAL)'); return c
+def put_bins(run_key, quantity_bins):
+    with _con() as c:
+        c.execute('CREATE TABLE IF NOT EXISTS bins (run_key TEXT, n_lo REAL, n_hi REAL, quantity TEXT, value REAL, direction TEXT)')
+        for b in quantity_bins:
+            for q, v in b.items():
+                if q in ('N_lo', 'N_hi', 'direction'): continue
+                c.execute('INSERT INTO bins VALUES (?,?,?,?,?,?)', (run_key, b['N_lo'], b['N_hi'], q, float(v), b.get('direction', '')))
 def key(engine, version, inputs): return hashlib.sha256(json.dumps([engine, version, inputs], sort_keys=True, default=float).encode()).hexdigest()[:16]
 def get(engine, version, inputs):
     with _con() as c:
