@@ -22,7 +22,13 @@ DEFAULT_CONFIG = {'owner': 'Danny Eldridge', 'listen': ['127.0.0.1'], 'allowed_h
                   'tailscale_logins': [], 'learn_every_min': 0}
 
 def home():
-    return Path(os.environ.get('CUBEMIND_HOME') or (Path(os.environ.get('LOCALAPPDATA', Path.home())) / 'CubeMind'))
+    """Data folder: CUBEMIND_HOME if set; for the packaged .exe, the 'data' folder of the CubeMind_App it was built in; else LOCALAPPDATA."""
+    if os.environ.get('CUBEMIND_HOME'): return Path(os.environ['CUBEMIND_HOME'])
+    if getattr(sys, 'frozen', False):
+        exe = Path(sys.executable).resolve()
+        for up in (exe.parent, exe.parent.parent, exe.parent.parent.parent):
+            if (up / 'data' / 'config.json').exists(): return up / 'data'
+    return Path(os.environ.get('LOCALAPPDATA', Path.home())) / 'CubeMind'
 
 def load_config(h):
     p = h / 'config.json'
