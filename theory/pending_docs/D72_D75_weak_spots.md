@@ -28480,3 +28480,9 @@ linked to the library's chi = 6 / 14 shapes by transitions with the predicted ch
 H-D2560 addendum (Danny 09:09): the picture as a growing field — a torus (or a single magnetic field) grows until it reaches a full, coherent form (like a full sphere); then one of its
 bands/links/strings expands into the next layer. Mapping (mine): a coherent closed configuration = a stable vacuum of one shape; the expanding band = the cycle that shrinks/grows through
 the transition to the next shape. Kept in mind; not tested.
+H-D2560 addendum 2 (Danny 09:10-09:11, analogy): the unified field is a growing layered field built by lock and key; like viruses, states from one layer enter the next and embed,
+making connections back to themselves; the first string is built, a string from it reaches out for connections, that builds a second string, and so on indefinitely.
+Mapping (mine): cross-layer "viruses" = states charged under two sectors (bifundamental strings between sectors): in our record the hidden flavours (4_h, 2_L)/(4bar_h, 2_R) (D2535a, harmful:
+they block the hold) and the dark-photon mixing strings (D2529, harmless). Recursive growth = the basic string interaction (one string splits into two / two join); "keeps going" = the
+exponential (Hagedorn) growth of string states with level, which sets a maximum temperature; "every string reaching out" = E(tau, 3/2) as a sum over all (m, n) strings (D2501).
+Tests to lock later: (a) count hidden-P^2 / visible cross-links per carry-forward shape (good shapes: none or harmless); (b) compare a layer growth rate with the Hagedorn growth.
