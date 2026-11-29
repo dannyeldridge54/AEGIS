@@ -24,15 +24,15 @@ def fitter(Varr):
     if uend is None: return None
     N = lambda u: quad(lambda v: V0(v)/(2*V1(v)), uend, u, limit=400)[0]
     out = {'y_end': math.exp(uend)}
-    for Ns in (50, 55):
+    for Ns in (50, 55, 70):
         u = brentq(lambda v: N(v) - Ns, uend + 1e-4, ug[-300]); out[f'N{Ns}'] = dict(y=math.exp(u), n_s=1 - 6*eps(u) + 2*eta(u), r=16*eps(u))
     return out
-def tester(Varr):
+def tester(Varr, y70):
     S = CubicSpline(ug, Varr); R2 = math.sqrt(2)
     def rhs(N, Y):
         phi, p = Y; u = R2*phi; Vv = float(S(u)); Vp = R2*float(S(u, 1)); ep = 0.5*p*p
         return [p, -(3 - ep)*(p + Vp/Vv)]
-    u0 = ug[-400]; Vv = float(S(u0)); p0 = -R2*float(S(u0, 1))/Vv
+    u0 = math.log(y70); Vv = float(S(u0)); p0 = -R2*float(S(u0, 1))/Vv
     def end(N, Y): return 0.5*Y[1]**2 - 1
     end.terminal = True; end.direction = 1
     sol = solve_ivp(rhs, [0, 5000], [u0/R2, p0], method='LSODA', rtol=1e-10, atol=1e-12, dense_output=True, events=[end])
@@ -43,20 +43,20 @@ def tester(Varr):
     return out
 board = {}
 for b in ('a', 'b', 'c', 'd'):
-    f = fitter(V[b]); t = tester(V[b]); ok = all(abs(f[N]['n_s'] - t[N]['n_s']) < 1e-3 and abs(f[N]['r']/t[N]['r'] - 1) < 0.05 for N in ('N50', 'N55'))
+    f = fitter(V[b]); t = tester(V[b], f['N70']['y']); ok = all(abs(f[N]['n_s'] - t[N]['n_s']) < 1e-3 and abs(f[N]['r']/t[N]['r'] - 1) < 0.05 for N in ('N50', 'N55'))
     row = dict(fit=f, test=t, R1_valid=ok)
-    row['pull_SPA_N50'] = (f['N50']['n_s'] - 0.9684)/0.0030; row['pull_SPADESI_N50'] = (f['N50']['n_s'] - 0.9728)/0.0027
+    row['pull_SPA_N50_test'] = (t['N50']['n_s'] - 0.9684)/0.0030; row['pull_SPADESI_N50_test'] = (t['N50']['n_s'] - 0.9728)/0.0027
     E_, Er = Efun[b]
     def ns55(C):
         r_ = fitter(V[b]*(1 + C*(E_ - Er)))
         return (r_['N55']['n_s'] - 0.9684) if r_ else 1.0
     Cmax = 0.3/float(np.interp(math.log(f['N55']['y']), ug, E_ - Er))
     try:
-        C = brentq(ns55, 0.0, Cmax, xtol=1e-14); ft = fitter(V[b]*(1 + C*(E_ - Er))); tt = tester(V[b]*(1 + C*(E_ - Er)))
+        C = brentq(ns55, -Cmax, Cmax, xtol=1e-14); ft = fitter(V[b]*(1 + C*(E_ - Er))); tt = tester(V[b]*(1 + C*(E_ - Er)), ft['N70']['y'])
         row['R2'] = dict(C=C, n_s_fit=ft['N55']['n_s'], r_fit=ft['N55']['r'], n_s_test=tt['N55']['n_s'], r_test=tt['N55']['r'], y55=ft['N55']['y'],
                          valid=abs(ft['N55']['n_s'] - tt['N55']['n_s']) < 1e-3 and abs(ft['N55']['r']/tt['N55']['r'] - 1) < 0.05)
     except Exception as ex: row['R2'] = dict(error=str(ex)[:200])
-    board[b] = row; print(b, json.dumps({k: row[k] for k in ('R1_valid', 'pull_SPA_N50', 'pull_SPADESI_N50', 'R2')}, default=float), flush=True)
+    board[b] = row; print(b, json.dumps({k: row[k] for k in ('R1_valid', 'pull_SPA_N50_test', 'pull_SPADESI_N50_test', 'R2')}, default=float), flush=True)
 cited = {   # R3-R8, fixed in the lock: PASS / OPEN / FAIL with sources
  'R3_switch_on':      {'a': 'PASS (D2454)', 'b': 'FAIL (D2468, D2481)', 'c': 'FAIL (D2468, D2481)', 'd': 'PASS (D2454, D2509)'},
  'R4_visible_Dterm':  {'a': 'OPEN (visible sector unspecified)', 'b': 'PASS (D2489, D2494)', 'c': 'FAIL at v4 scale (D2493)', 'd': 'PASS (absent, D2509)'},
@@ -65,8 +65,8 @@ cited = {   # R3-R8, fixed in the lock: PASS / OPEN / FAIL with sources
  'R7_control_at_rho': {'a': 'OPEN (F-theory route, D2497)', 'b': 'OPEN (S value, D2490)', 'c': 'OPEN (S value, D2490)', 'd': 'OPEN (F-theory route, D2497)'},
  'R8_three_families': {'a': 'OPEN', 'b': 'PASS (Z6 class, D2453)', 'c': 'PASS (Z6 class, D2453)', 'd': 'PASS (toy, D2509; tadpoles open)'}}
 tally = {b: {k: sum(1 for r in cited.values() if r[b].startswith(k)) for k in ('PASS', 'OPEN', 'FAIL')} for b in board}
-var = {'R1_n_s_N50_spread': max(board[b]['fit']['N50']['n_s'] for b in board) - min(board[b]['fit']['N50']['n_s'] for b in board),
-       'R1_r_N50_ratio_max_min': max(board[b]['fit']['N50']['r'] for b in board)/min(board[b]['fit']['N50']['r'] for b in board),
+var = {'R1_n_s_N50_spread': max(board[b]['test']['N50']['n_s'] for b in board) - min(board[b]['test']['N50']['n_s'] for b in board),
+       'R1_r_N50_ratio_max_min': max(board[b]['test']['N50']['r'] for b in board)/min(board[b]['test']['N50']['r'] for b in board),
        'R2_r_matched_ratio_max_min': (max(board[b]['R2'].get('r_fit', float('nan')) for b in board)/min(board[b]['R2'].get('r_fit', float('nan')) for b in board))}
 missing = [k for k, r in cited.items() if all(v.startswith('OPEN') for v in r.values())]
 out = dict(board=board, cited=cited, tally=tally, variance=var, missing_for_all=missing)
