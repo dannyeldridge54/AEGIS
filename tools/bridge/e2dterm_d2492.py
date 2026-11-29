@@ -13,6 +13,9 @@ def model(A):
     Vpp = lambda y: (d(V, y*(1 + 1e-3)) - d(V, y*(1 - 1e-3)))/(2e-3)/2        # d2/dphi2
     eps = lambda y: 0.5*(Vp(y)/V(y))**2
     yend = brentq(lambda y: eps(y) - 1, 1.2, 50)
+    grid = [yend*(1e3/yend)**(i/2000) for i in range(2001)]; sg = [Vp(y) for y in grid]
+    turn = next((grid[i] for i in range(1, len(grid)) if sg[i]*sg[i-1] <= 0), None)
+    if turn is not None: return {'y_end': yend, 'slope_reversed_at_y': turn, 'verdict': 'UNSAFE (SLOPE REVERSED)'}
     N = lambda y: quad(lambda l: V(math.exp(l))/Vp(math.exp(l))/R2, math.log(yend), math.log(y), limit=200)[0]   # dN = (V/V') dphi, dphi = dln y / sqrt2
     out = {'y_end': yend}
     for Ns in (50, 55):
@@ -23,6 +26,7 @@ ctrl = model(0.0); rc = ctrl['N50']['r']; Vinf = 1.5*math.pi**2*AS*rc*MP**4
 res = {'control': ctrl, 'V_inf_quarter': Vinf**0.25}
 for name, Ms, inv in (('Ms6.8e15', 6.8e15, 28.9), ('Ms4.0e15', 4.0e15, 28.9)):
     A = (inv/(4*math.pi))*Ms**4/(8*math.pi**2*Vinf); o = model(A); o['A'] = A
+    if 'slope_reversed_at_y' in o: res[name] = o; continue
     sh = {N: dict(dns=o[N]['n_s'] - ctrl[N]['n_s'], dr=o[N]['r']/ctrl[N]['r'] - 1) for N in ('N50', 'N55')}
     o['shift'] = sh; o['verdict'] = 'SAFE' if all(abs(v['dns']) < 0.0015 and abs(v['dr']) < 0.10 for v in sh.values()) else 'UNSAFE'; res[name] = o
 json.dump(res, open('field_tests/results/d2492_e2dterm.json', 'w'), indent=1)
