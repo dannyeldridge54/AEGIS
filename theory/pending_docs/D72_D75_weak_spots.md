@@ -26682,3 +26682,9 @@ of the k = 1 case decides whether these leftover numbers are resolved. Until it 
 and resting at the racetrack minimum (D2422). So the PASS shows the hand-over works; it does not show the size is held against fluctuations during the roll.
 **Still owed for term 12:** the racetrack's coefficients forming continuously in the rolling field (D2362's function, not in hand), and a copy (or other
 holder) that is heavy during the roll. Term 12: OPEN, narrowed to those two.
+
+## D2421 (29 Nov 2026) — step-size check of D2418's k = 1 case: RESOLVED [CENTRE, COMPUTED; PREREG_D2421 + DEVIATIONS D1 (load crash, nothing computed); one run, 20 min]
+Same model and solver as D2418, largest step cut from 0.05 to 5e-4 e-folds over the last 4.5 e-folds of inflation and the 3 after.
+Leftover energy 0.103948 vs D2418's 0.103983 (0.03% apart); miss -0.023712% vs -0.023715%; status 0. **Verdict by the lock: RESOLVED** (within the factor 1.5).
+So D2418's numbers are not a step-size effect: its UNCHECKED label is lifted. It also settles D2420's open reading: the hybrid evaluator's 5e-5 was the
+evaluator's error, not D2418's — the oscillation is excited at the ramp's start, before the WKB switch could carry it.
