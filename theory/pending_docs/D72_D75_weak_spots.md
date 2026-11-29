@@ -28493,3 +28493,16 @@ Archimedean), so a numeric match is not meaningful unless the shape -> particle 
 of brane shapes (family number = crossing number; our index gives 3), and each Yukawa coupling ~ exp(-area of the triangle) whose corners are the three crossings (left field, right field,
 Higgs). Reading: each particle is a meeting point of shapes, its mass set by a triangle. Test to lock later: v6's tree-level Yukawa is rank 1 (D2534); the triangle picture says the light
 families' couplings come from larger triangles — compute the triangle areas on the v6 tori (and with corrections) and compare with the observed mass ratios.
+
+## D2562 (29 Nov 2026) — the reverse run: from the observed effects back to the unseen particles. The radiation window is NOT the problem (Delta N_eff 0.15-0.22 almost everywhere); the dark matter is: with a wino tied to the gravitino mass, no modulus/gravitino mass pair gives the dark-matter amount, the BBN window and the collider limits together [CENTRE, COMPUTED + one normalisation error found and corrected in the reading; PREREG_D2562_REVERSE; tools/rings/reverse_d2562.py]
+Grid 33 x 26 (m_T 1e5-1e13, m_3/2 1e4-1e9 GeV), wino = m_3/2/360, v6's dilution x = 0.722. As locked: REGION-FOUND, 203 of 858 points meet E1-E3 (fails: E1 dark matter 590, E3 radiation
+113, E2 T_R 26); region m_3/2 1e4-1.6e5 GeV, winos 28-440 GeV, m_T 1e6-1e13, Delta N_eff 0.15-0.22. At the record's wino (0.70 TeV): E2, E3 pass everywhere, Omega_wino = 0.152 > 0.12 (E1 fails).
+**Error found after the run (recorded, no silent rerun):** the lock's annihilation cross-section line was garbled, and the code scaled <sigma v> = 3e-24 cm^3/s from 2.7 TeV down as 1/m^2,
+giving 4.6e-23 at 0.69 TeV — 15x D2542's value (3e-24 at 0.69 TeV; tree-level pure wino ~1.3e-24). With D2542's normalisation every non-thermal Omega is x15.4: the record point gives
+Omega ~ 2.3 (matches D2547's 2.1), and the surviving region shrinks to winos <~ 70 GeV.
+**Collider limits (not in the lock; from memory, flagged):** charged winos are excluded below ~103.5 GeV (LEP) and pure winos below ~0.66 TeV (LHC disappearing tracks). So, corrected and with
+collider limits: NO point survives. The reverse map's message: the extra radiation fits naturally (0.15-0.22 inside the window for almost every modulus mass); what cannot be reproduced is the
+DARK MATTER with an AMSB-tied wino, because gravitino- and modulus-made winos over-close.
+**Exits it points to (each a real model change, to test under a new lock):** (1) decouple the wino from m_3/2 (non-AMSB gaugino masses); (2) make the LSP the record's own 12.8 GeV dark
+particle (winos decay into the dark sector, turning the excess into dark-sector abundance — must then match the asymmetric 12.8 GeV story); (3) kill the gravitino channel (m_T < 2 m_3/2
+with m_3/2 > 2.4e7 GeV). (E4, Hubble tension: not resolvable by Delta N_eff inside the BBN window — standard, from memory; no number computed.)
