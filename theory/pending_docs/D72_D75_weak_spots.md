@@ -26964,3 +26964,15 @@ D2386); all other moduli are heavy (H7) and sit at their minima everywhere; the 
 to the racetrack minimum after the hand-over (D2418), so it leaves no frozen spatial pattern. A spatial gradient is then at most the thread's own variation
 times zeta: far below any time-variation bound, and the time bounds are the stronger ones here. Isotropy: nothing in the model picks a direction (no vector
 condensate; the photon-axion is a pseudoscalar with m ~ 1e-33 eV). **L16: LIMIT-OK by structure**, on the same condition as M6/M7 (a sequestered thread). Was UNTESTED.
+
+## D2444 (29 Nov 2026, hints loop tick 19) — L12 cluster counts: eROSITA's S8 sits ABOVE the CMB value; ours inherits the CMB value [CENTRE, FIT estimate (arithmetic in code) + LITERATURE; 1 search + 1 fetch]
+**Data.** eROSITA all-sky cluster abundances (arXiv:2402.08458, abstract): Omega_m = 0.29 +0.01/-0.02, S8 = 0.86 +- 0.01, "consistent and at a similar
+precision with the state-of-the-art CMB measurements".
+**Ours.** The model's late universe is LambdaCDM-like plus the thawing thread, which lowers S8 slightly (record line ~22199: growth checks against DES Y3 /
+KiDS-Legacy, |Delta chi^2| <= 1.5). Its S8 is therefore close to the CMB-calibrated value; I use Planck's LambdaCDM S8 = 0.832 +- 0.013 [FROM MEMORY, unchecked
+here]. Pull against eROSITA: -2.8 sigma with eROSITA's error alone, -1.72 sigma with both errors combined [code]; the thread's slight lowering would widen it a
+little [not computed].
+**Reading.** Cluster counts pull S8 UP, weak lensing pulls it DOWN (L10); a model that sits at the CMB value is between the two and is not singled out by either.
+**L12 (cluster-count part): UNTESTED -> scored as an estimate, ~1.7 sigma low against eROSITA**; ISW and kSZ parts remain untested. To harden: our own S8
+from the thread's growth function (the D-note at ~22199's code) instead of Planck's LambdaCDM number.
+Source: arXiv:2402.08458.

@@ -239,7 +239,7 @@
 | L9 | H₀ tension | 67 vs 73 | NONE (not solved) |
 | L10 | S₈ / growth rate fσ₈ / CMB lensing A_L | tensions 2-3σ | NONE |
 | L11 | Cosmic birefringence β | 0.277 ± 0.057° *file* | FIT (post-data); ratio 0.997-0.999 forward |
-| L12 | Integrated Sachs-Wolfe, kSZ, cluster counts | data | UNTESTED NEW |
+| L12 | Integrated Sachs-Wolfe, kSZ, cluster counts | eROSITA S8 0.86 ± 0.01 | cluster counts: estimate ~1.7σ low (D2444; our S8 ≈ CMB value, taken from memory, to be computed); ISW, kSZ untested |
 | L13 | Strong-lensing time delays | TDCOSMO 2025: 71.6 +3.9/−3.3 | scored (D2441): ours ~67.4–68.0, −1.1 to −1.3σ; inherits L9 |
 | L14 | "Why now" coincidence | — | X |
 | L15 | Cosmic dipole anomaly; 21-cm; JWST early galaxies | — | X / SM |
