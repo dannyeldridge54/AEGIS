@@ -1,0 +1,41 @@
+{
+ "V_inf": 1.24476301708908e-11,
+ "A": {
+  "sigma=1": {
+   "m_rt": 1.3276427006088648e+16,
+   "ok_KKa": false,
+   "ok_KKb": false
+  },
+  "sigma=0.1": {
+   "m_rt": 4198374852821029.0,
+   "ok_KKa": false,
+   "ok_KKb": true
+  },
+  "sigma=0.01": {
+   "m_rt": 1327642700608864.8,
+   "ok_KKa": true,
+   "ok_KKb": true
+  },
+  "sigma=0.001": {
+   "m_rt": 419837485282102.94,
+   "ok_KKa": true,
+   "ok_KKb": true
+  },
+  "sigma=0.0001": {
+   "m_rt": 132764270060886.48,
+   "ok_KKa": true,
+   "ok_KKb": true
+  }
+ },
+ "sigma_max_KKa": 0.011601379962520968,
+ "sigma_max_KKb": 0.1356610874868197,
+ "E": {
+  "sigma=0.01": "C pending",
+  "sigma=0.001": "C pending"
+ },
+ "dictionary": {
+  "lambda_needed": 151.93949602162843,
+  "tau_b": 497.6018494708331
+ },
+ "verdict": "pending"
+}
