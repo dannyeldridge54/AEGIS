@@ -28234,3 +28234,42 @@ flux corrections to f exist (sec. 2.4, eq. 2.65).
 at the condensation scale (unacceptable). With N_f = N_c = 4 the baryon B ~ (Q_L)^4 is a visible singlet (colour antisymmetry forces flavour-SU(2) antisymmetry), so the baryonic
 branch det M = 0, B Bbar = -Lambda^8 keeps the visible group intact — but there W = X(det M - B Bbar - Lambda^8) has no T-dependence in the vacuum energy: the volume is NOT held.
 **Verdict.** NULL for a rescue inside the toroidal frame: D2535/D2536 stand. The hold needs the fold of D2538 (hidden divisor with no chiral intersection).
+
+## REFEREE ROUND 1 on v6 (29 Nov 2026, 08:10) — NOT BALANCED: 2 blockers, 5 majors, 6 minors (background referee, fresh context; scratch /tmp/claude-0/referee/check.py). Corrections below (D2519a, D2533a, D2534a, D2535a, D2540, v6-file fixes); each confirmed finding was checked by the builder before acting.
+
+## D2519a — correction (referee R1, CONFIRMED by the builder): the axion width scales as 1/n
+For K = -n ln(T + Tbar), f = T: Gamma(T -> axions) = m^3/(16 pi n M_P^2) and Gamma(T -> gg) = N_g m^3/(32 pi n M_P^2) (= hep-ph/0602081 eq. 8 with d_g = 2/sqrt n); at n = 3 the first is
+1208.3562's 1/(48 pi). D2519 used 1/(48 pi) for every n while letting d_g vary, so its n = 1, 2 rows are wrong: the branching ratio is n-INDEPENDENT and every n equals the n = 3 row
+(visible/axion 8 or 14; Delta N_eff 0.39-0.43 without gauginos, 0.22-0.25 with). Also mis-cited: hep-ph/0602081 is Nakamura-Yamaguchi (not Endo-Hamaguchi-Takahashi) and the
+gaugino result is its eq. 13 (not 27).
+
+## D2533a — correction: Part A (V2 PASS at 0.08-0.09) is VOID
+It used D2519's wrong n = 1 row. The forward number 0.085 +- 0.005 is withdrawn (it was also too tight: systematics 0.1-0.3, referee R11). Replaced by D2540.
+
+## D2540 (29 Nov 2026) — Delta N_eff redone: only ONE band passes the engine (gauginos open, x = 1: 0.22-0.25), and the dilution of T's coupling by the 9 tau term pushes even that out (0.43-0.48, FAIL) [CENTRE, COMPUTED; PREREG_D2540_NEFF_REDO]
+x = Re T / Re f_vis = 1 - 9 Im rho / 28.0 = 0.722 (threshold ignored, convention 4 pi/g^2 = Re f from 0804.3229; flagged). Engine (alpha_s = 0.1175):
+| band | Delta N_eff | verdict (pulls N_eff, Y_p, D/H) |
+| no gauginos, x = 1 | 0.39-0.44 | FAIL (N_eff +2.6-2.9, Y_p +2.4-2.6) |
+| no gauginos, x = 0.72 | 0.75-0.84 | FAIL (+4.7-5.2, +3.9-4.3, +3.0-3.6) |
+| gauginos open, x = 1 | 0.22-0.25 | PASS (+1.6-1.8, +1.7-1.8, -0.5/-0.3) |
+| gauginos open, x = 0.72 | 0.43-0.48 | FAIL (+2.8-3.1, +2.6-2.8) |
+**Status of V2: FAIL as v6 stands** (x < 1 is v6's own f_vis = T + 9 tau). The one passing band needs x ~ 1 AND the gaugino channel open — and the gaugino channel sends ~half the width
+into superpartners, which brings the moduli-induced LSP/gravitino problem (referee R6, not computed; a 687 GeV wino from decays at T_R ~ MeV would likely over-close). Also open (R4):
+the modulus mass and T_R (at 30 TeV, T_R ~ 1.6 MeV is below the BBN floor and the dilution factor doubles), whether tau or T dominates, and tau's own decay to its axion C_0.
+Delta N_eff is no longer "a prediction with no dial": it is an open problem with a computed obstruction.
+
+## D2534a — correction and addition (referee R2, R7)
+The SU(2) stacks sit ON the O7-planes (Sp(2) = SU(2), hep-th/0412150) and are their own images: L' = L, R' = R (checked: two sign flips give the same oriented brane). So "L-R and L-R'"
+are ONE Higgs sector (one Pati-Salam bidoublet). Rank 1 stands (left families on T3, right on T2; the N = 2 Higgs carries no family index). Uncounted consequences now recorded: with one
+bidoublet, Y_u = Y_d = Y_e at tree level -> no CKM mixing, m_t/m_b = tan beta, b-tau unification; and rank 1 gives m1 = m2 = 0, not "m3 >> m2 >> m1" (that reading is withdrawn).
+
+## D2535a — correction (referee R2, CONFIRMED): N_f = 2, not 4; the RISK stands for a different reason
+With L, R self-image the hidden U(4) has one (4_h, 2_L) and one (4bar_h, 2_R): N_f = 2 < N_c = 4. SQCD then gives the ADS superpotential W ~ (Lambda^10/det M)^{1/2}: the energy exponent
+becomes 4 pi/(N_c - N_f) = 2 pi (in D2428's convention a kappa = 4 pi m/N for |W|^2), OUTSIDE the passing window 2-4 (D2448), and det M != 0 needs a (2_L, 2_R) bidoublet meson vev,
+which breaks SU(2)_L x SU(2)_R (D2539's meson argument carries over). Massive flavours would restore 4 pi/N_c = pi, but their only mass is Higgs-like. D2535's "N_f = N_c, no
+superpotential", D2539's baryonic-branch argument and D2525a's count are superseded by this; D2536's literature cure (hidden divisor with no chiral intersection) stands.
+
+## v6-file fixes (referee R3, R8, R9, R12)
+R3 (CONFIRMED): SUSY forces f^k f^l < 0, so a fluxed SUSY D7 gets +|ff| tau: f_hid = T_hid + tau (the file's "- tau" was wrong). With +tau the hidden coupling weakens at large y and
+strengthens as y falls — the switch-on direction D2424 used ("f = T + kappa S"). R9: no discrepancy — W ~ e^{-(2 pi/N) f}, the energy |W|^2 ~ e^{-(4 pi/N) Re f}, so a kappa = 4 pi/N
+refers to the energy (D2428); now defined in the file. R8: stale lines unified. R12: the family line now reads g = 3, I = 3 (hep-th/0412150).
