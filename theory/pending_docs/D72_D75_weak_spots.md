@@ -25952,3 +25952,24 @@ Three sets of numbers for "the curvature at a knot" circulate in the notes, diff
 convention-independent. No number in the equation document changes.
 **Row A8:** UNTESTED (bookkeeping) -> DONE. Untested rows in our own table: 3 (C3, C4 — consistency conditions for v4; D5 — completeness / no global
 symmetries). All three need the actual brane configuration of v4 or of the host, which is the same missing object as the geometry of D2349.
+
+## D2392 (28-29 Nov 2026) — Loop tick, S2: a home for the second use in the strings picture — one candidate of the right kind, and the general obstacle said plainly; verdict NULL [CENTRE, reasoning; three literature facts FROM MEMORY and flagged; no search, no run]
+**Question (from D2377).** The second use needs a field that (i) lives on its own lattice with the same kind of function, (ii) is untouched by the bulk
+flux, (iii) is hidden from ordinary matter — and (iv), implicit all along, stays lighter than today's expansion rate (1e-42 GeV).
+**Candidate of the right KIND: a probe three-brane's position.** In the host geometry the coupling varies from place to place and equals i exactly on a
+weak-type brane and rho on a colour-type one (D2344). A small brane free to move through the geometry FEELS the local coupling at its position: as it
+moves, its own coupling travels across the lattice, and it arrives at i when it reaches a weak-type brane — "ends where two strings tie", literally.
+From memory, to be checked before any use: (ii) such positions are not fixed by the bulk flux at leading order (the standard flux vacua leave them flat);
+(iii) their place in the Kahler potential is of the "sequestered" form, with no direct coupling to matter on other branes; and the brane's own little
+world near a weak-type or colour-type brane is a well-studied system with its own torus (the curve whose shape IS the local coupling). So (i)-(iii)
+look satisfiable by an object that is not in v4 but is native to the host of D2327/D2349.
+**The general obstacle, (iv).** Not specific to this candidate: in any theory with broken supersymmetry a scalar that is not protected by a shift symmetry
+picks up a mass of the order of the gravitino mass (2.6e5 GeV here) from the same effects that hold the volume — forty-seven orders above what a field
+still rolling today can have. Axion-like directions are protected; the thread's motion in our fits is along the NON-axion direction (D1644: it moves at
+fixed real part). So every candidate carrier, this one included, faces the same question: what keeps the thread's direction light? Nothing in the
+record answers it (no entry found on corrections to the thread's mass).
+**Verdict: NULL** — no home found. What the tick adds: the requirement list for the second use is now four items, and the fourth is the hard one; the
+probe-brane position is logged as the one object that would meet the first three if the from-memory facts hold.
+**Step back (pattern).** The first use is safe from this problem because it happens at high energy, above every mass that could spoil it. The second
+use runs at the lowest energy there is, below everything. "Used twice in opposite directions" is exact for the SHAPE; for the protection it is an
+asymmetry the pattern does not remove. That is the honest state of term 18 and of level 1 in the chain of D2378.

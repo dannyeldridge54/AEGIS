@@ -498,3 +498,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2389: the handed package's audit rows mapped against today's results (Q2, Q5, Q7, Q8, Q13, Q14, Q17, Q19, Q34, Q35, Q36). Untested in our own table: 5 (A8, C3, C4, C12, D5); Q37 (TorsionΛ) still not in any table.
 - D2390: C12 uplift = a requirement with a number, (1.05e12 GeV)⁴. Untested 4 (A8, C3, C4, D5).
 - D2391: A8 mass-convention sheet done. Untested 3 (C3, C4, D5) — all need the actual brane configuration, the same missing object as the geometry.
+- D2392: a home for the second use — NULL. Requirement now has four parts (own lattice; untouched by flux; hidden from ordinary matter; stays lighter than today's expansion rate); the fourth has no answer. Logged candidate for the first three: a probe three-brane's position (facts from memory, unchecked).
