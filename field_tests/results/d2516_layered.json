@@ -1,0 +1,65 @@
+{
+ "layers": {
+  "layer2": {
+   "pulls": {
+    "alpha_s": -3.93333333333332,
+    "n_s": 0.5713748369632459,
+    "r": "ok",
+    "running": 0.522744360513014,
+    "dNeff": 0.3176470588235294,
+    "wino": "ok",
+    "gluino": "ok",
+    "proton": "ok",
+    "alpha_drift": "ok",
+    "sum_mnu": "ok",
+    "theta12": 1.030967961172958,
+    "delta_CP": -0.020202020202020204,
+    "m_bb": "ok",
+    "pull_Yp": 0.7282695363064733,
+    "pull_DH": -2.0655020561318627
+   },
+   "unmet": [
+    "alpha_s",
+    "pull_DH"
+   ],
+   "target": -20.79561209811297
+  },
+  "3a": {
+   "Delta3_smallest": 0.1308912429906214,
+   "Delta3_centred": 0.2621002970470021,
+   "alpha_s_smallest": 0.116200899999999,
+   "alpha_s_centred": 0.118
+  },
+  "3b": {
+   "DeltaNeff": 0.11579946054061946,
+   "worst_pull": 1.2458216065811245
+  },
+  "3c": "not needed"
+ },
+ "final": {
+  "pulls": {
+   "alpha_s": -1.999000000001108,
+   "n_s": 0.5713748369632459,
+   "r": "ok",
+   "running": 0.522744360513014,
+   "dNeff": 0.9988203561212908,
+   "wino": "ok",
+   "gluino": "ok",
+   "proton": "ok",
+   "alpha_drift": "ok",
+   "sum_mnu": "ok",
+   "theta12": 1.030967961172958,
+   "delta_CP": -0.020202020202020204,
+   "m_bb": "ok",
+   "pull_Yp": 1.2458216065811245,
+   "pull_DH": -1.2455994090543412
+  },
+  "unmet": [],
+  "target": -15.058057042559678,
+  "dials_moved": 2,
+  "Delta3": 0.1308912429906214,
+  "DeltaNeff": 0.11579946054061946,
+  "alpha_s": 0.116200899999999
+ },
+ "verdict": "PASS"
+}

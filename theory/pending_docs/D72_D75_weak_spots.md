@@ -27959,3 +27959,16 @@ Engine's BBN (tools/janus_astro/bbn, PRIMAT error + omega_b error as in hex.py; 
 All three within 2 sigma for Delta N_eff ~ 0.04-0.29. **Reading.** With the threshold (D2513) and ~0.1-0.2 of extra radiation, every goal on the engine's scoreboard is met. But v4's dark node predicts
 Delta N_eff = 0 (the massive dark photon, D1657/D1659), so this is a REQUIREMENT on the model (a light dark-radiation component, or a D/H nuclear-rate systematic — the d(p,gamma)3He rate is the known
 culprit in the literature [from memory]), not a fit we can claim. Next, properly: lock a run with Delta N_eff as a fifth knob, and look for a source inside v4 (e.g. a light axion from the brane tensions).
+
+## D2516 (29 Nov 2026) — the LAYERED engine run: PASS — every goal on the engine's board met with TWO small dials, the gauge threshold and a little dark radiation; nothing else moved [CENTRE, COMPUTED-FIT; PREREG_D2516 + DEVIATIONS D1 (edge tie: run 1 FAIL at pull -2.000000000001, kept); rerun PASS]
+Danny 07:28-07:29: layer the equation (surest parts first, dial down to tiny numbers); "make one that isn't a structural mess."
+Layer 1 frozen (function, knots, inputs, adopted C = 1.25e-6, T_R = 8.94e8 GeV, s_m32 = 1). Layer 2 (as derived): unmet alpha_s (-3.93 sigma) and D/H (-2.07); everything else inside
+(n_s +0.57, running +0.52, theta12 +1.03, delta_CP -0.02, all bounds met). Layer 3, smallest dials in fixed order:
+- 3a forces: Delta3 = +0.131 (smallest, alpha_s 0.1162, pull -1.999) [centred would be +0.262, alpha_s 0.1180];
+- 3b BBN: Delta N_eff = 0.116 (minimises the worst of D/H, Y_p, N_eff): D/H -1.25, Y_p +1.25, N_eff +1.00;
+- 3c: not needed — C, T_R, s_m32 untouched.
+Final: no goal unmet; engine target -20.80 -> -15.06 (the two dials pay for themselves by a wide margin). **Verdict: PASS, 2 dials.**
+**What the layers say.** The "pretty sure" layers (exact maths, inputs, derived chains) carry 13 of the 15 goals unaided. The whole remaining strain sits in exactly two tiny numbers:
+(1) one gauge threshold, 0.13-0.26 in 1/alpha_s (~1.5-3% of 1/alpha_s = 8.74) — the checklist's C18 "one number"; (2) Delta N_eff ~ 0.12 of extra radiation — which v4's dark sector currently sets to 0.
+Both are REQUIREMENTS now, with sizes: the next derivation targets are (i) derive the threshold (C18, Batch B), (ii) find a light species in v4 worth ~0.12 of a neutrino (a light axion/modulus from the
+brane sector is the obvious candidate). Labels: FITTED / REQUIRED, not predictions. Hoyle and the other derived-only items ride along (not independent).
