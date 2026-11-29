@@ -28282,3 +28282,10 @@ Widths as D2519a (n = 1, 3; x = 1, 0.72; gauginos open or not), T_R = (90/pi^2 g
 | 5.7e12 GeV (= H_inf, inflation-safe) | 0.8-2.4e9 GeV | about the inflaton's own reheating (3.7-8.9e8 GeV, I12); m >= H_inf -> the modulus tracks its minimum, is barely displaced and need not dominate -> its ΔN_eff is suppressed by its energy fraction (not computed) |
 **Status.** V13 tabulated, not closed. The engine's need for ΔN_eff ~ 0.12-0.25 then has no source in the inflation-safe case, and in the displaced case D2540's dilution pushes it out of the window.
 Either way, v6's extra radiation is now an open requirement, not a prediction.
+
+## D2542 (29 Nov 2026, V14 — referee R6) — OVERCLOSE: if the visible modulus is light (~ m_3/2) and decays at T_R = 14-42 MeV, the annihilation-limited wino relic is Omega h^2 = 1.7-5.1, 14-43x the dark-matter density [CENTRE, ESTIMATE in code; PREREG_D2542_V14]
+Moroi-Randall saturation Y = H/(<sigma v> s) at T_R, <sigma v> = 3e-24 cm^3/s (pure wino, order of magnitude; from memory), m = 687 GeV, g* = 10.75: Y = 2.7e-11 / 8.9e-12, Omega h^2 = 5.13 / 1.67.
+**Consequence.** The light-modulus branch of D2541 is EXCLUDED for v6 as written (wino LSP at 0.687 TeV). The heavier branches (m_T = 4.3e9 GeV: T_R ~ 1e4 GeV, thermal wino freeze-out
+precedes; m_T = 5.7e12: T_R ~ 1e9) avoid it, but then (D2541) either the D2540 ΔN_eff dilution problem or the no-domination problem applies. So among the three record masses, none gives
+v6 both its extra radiation and a safe LSP — written as one requirement: m_T >~ 1e6-1e7 GeV (T_R >~ GeV, thermal wino), displaced during inflation, with x ~ 1 (undiluted T coupling).
+The gravitino channel (BR ~ 1%, hep-ph/0602081 abstract) is not computed here.

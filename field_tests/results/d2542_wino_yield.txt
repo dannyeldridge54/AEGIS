@@ -1,0 +1,2 @@
+T_R=13.5 MeV: sigma v=2.57e-07 GeV^-2, Y=2.73e-11, Omega h^2=5.13
+T_R=41.5 MeV: sigma v=2.57e-07 GeV^-2, Y=8.87e-12, Omega h^2=1.67
