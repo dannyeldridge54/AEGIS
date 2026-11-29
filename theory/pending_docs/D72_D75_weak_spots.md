@@ -27041,3 +27041,8 @@ set at the compactification scale; running from there to the low scale moves Q b
 mechanism must be stated for pole masses (unusual for a high-scale origin), or the 2/3 at the pole is a coincidence our high-scale picture does not explain.
 This is the standard objection to any high-scale origin of Koide. **F4: NONE -> computed, with a stated tension for F2.** Owed: check the running masses
 against a source before using the 1.26e-3, and state at which scale our rung mechanism sets Q.
+
+## D2449a (29 Nov 2026) — correction: F4 was already in the record (D1615), with a source [CENTRE, RECORD]
+I wrote D2449 before grepping (checklist line 2 skipped). D1615 (19 Nov) already has it: Koide's Q = 2/3 holds for pole masses and is 0.6678 on running masses
+at M_Z (arXiv:2609.09262, footnote 2), with the same caveat for our high-scale Z3 circulant. D2449's computed 0.66793 (from memory running masses) agrees with
+that sourced 0.6678, so the "from memory" flag is now backed by the record's source. Nothing new in D2449 except the code check; the table row was stale, not untested.
