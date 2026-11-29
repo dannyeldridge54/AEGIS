@@ -116,8 +116,7 @@ class Late(Node):
         return dict(sum_mnu_seen=bus.get('sum_mnu'))
 
 NODES = [Forces(), Nuclear(), Neutrinos(), Inflation(), Dark(), Late()]
-from container_node import Container   # D2422: term 12 as a node (flags only, no data term)
-NODES.append(Container())
+# D2422: N7 container (tools/rings/container_node.py) was tried as a node and REMOVED by its lock: with it in, test H3 (cold start <= 2 s) fails.
 
 # ------------------------------------------------------------------ the centre
 def centre_publish(bus, knobs):

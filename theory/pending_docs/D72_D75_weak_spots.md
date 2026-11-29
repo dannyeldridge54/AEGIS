@@ -26646,3 +26646,20 @@ plateau", where the inflation energy (height 1 in these units) dominates: H^2 = 
 from fluctuating freely). So the D2417 candidate with h = 0.1 has a light size field during inflation: classical runs like D2418 do not see the
 problem (they have no fluctuations), and a heavier copy (h near 1) rests near 1.8, far from the racetrack's 3.275, which brings back the hand-over cost.
 D2418 is unaffected as a classical test and runs on; its PASS, if it comes, will be read with this caveat. D2419's 0.24-0.54 agrees with this correction.
+
+## D2422 (29 Nov 2026) — term 12 as a node in the Hexagon engine: the copy can't be heavy AND sit at the racetrack [CENTRE, COMPUTED; PREREG_D2422 + DEVIATIONS D1 (message crash, no number seen); one run, 17 s]
+**What was added (Danny 22:51: "get it with the engine").** Node N7 "container" (tools/rings/container_node.py): the separate copy's resting size and
+mass during inflation (D2394a convention: expansion rate includes the inflation energy), the racetrack minimum s* = 3.275, D2418's stored runs on the
+bus, and a postulate step that scans the copy strength h (81 values, 0.01-100) for one that is BOTH heavy (m^2/H^2 >= 9/4) AND rests within 1% of s*.
+**Engine checks.** E2 PASS: N7 reproduces D2394a (0.2232 at h = 0.1, 3.519 at h = 1; locked targets 0.223, 3.528, within 1%). E3 PASS: the loop ends
+NULL after 1 round; N7 only FLAGs, never moves a knob. **E1 FAIL: with N7 in, the engine's own test H3 fails** (cold start must be <= 2 s; N7 builds the
+F_T table at start, field_tests/results/hex1.json). By the lock **N7 is REMOVED from the engine's default node list**; the module stays for opt-in runs.
+**The scan's answer: NO.** No h in 0.01-100 is both. The copy becomes heavy from h = 0.63 (m^2/H^2 = 2.38), where it rests at s = 2.00 — 39% below
+s* = 3.275. At h = 0.1 it rests at 3.75 (14% above s*) with m^2/H^2 = 0.22. Disclosed grid limit: the scan found NO h resting within 1% of s* at all
+(the window between h = 0.1 and 0.63 falls between grid points, ~4% in s per step), so "matched" is grid-limited; but along the grid the resting
+size falls and the mass rises steadily with h, so wherever the match lies (h between 0.1 and 0.63) the copy is lighter than 2.38 there — the NO
+does not depend on the grid. [The monotonic trend is read from the run's ends and its first-heavy point, not proven.]
+**Reading.** Term 12's two-object candidate (D2417) needs a copy that is heavy during inflation and rests where the racetrack takes over. With the
+copy as built (same function on the size's lattice, i line), those two needs pull h in opposite directions. D2418's classical run can pass anyway
+(the copy's resting point drifts to 3.28 as the push fades) — but with a light size field during inflation. Term 12 stays OPEN; the copy as the
+during-roll holder is now under a written tension, not just a caveat.

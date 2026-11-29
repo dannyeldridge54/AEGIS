@@ -1,0 +1,45 @@
+{
+ "E1_hex_tests": {
+  "verdict": {
+   "H1": true,
+   "H2": true,
+   "H3": false,
+   "H4": true,
+   "H5": true,
+   "PASS": false
+  },
+  "stderr": ""
+ },
+ "E2_reproduce_D2394a": {
+  "h0p1": 0.22322014069299087,
+  "h1": 3.5186922965167424,
+  "ok": "True"
+ },
+ "E3_loop": {
+  "rounds": 1,
+  "ended_null": true,
+  "n7_entries": [
+   {
+    "round": 1,
+    "node": "N7 container",
+    "why": "FLAG term 12: no copy strength in 0.01-100 is both heavy (m^2/H^2 >= 9/4) and resting within 1% of s* = 3.275. Heavy from h = 0.631 (rests at s = 2.003); never matched.",
+    "decision": "FLAG"
+   }
+  ],
+  "n7_only_flags": true
+ },
+ "scan": {
+  "answer": "NO",
+  "both": [],
+  "first_heavy": {
+   "h": 0.6309573444801934,
+   "s": 2.00338278194915,
+   "m2_over_H2": 2.3789055793332308,
+   "heavy": "True",
+   "matched": "False"
+  },
+  "matched": []
+ },
+ "board": "Hexagon: knobs {'C': 1.25e-06, 'T_R': 894000000.0, 's_m32': 1.0}  settled in 2 sweeps  lnL -8.618  target -20.796 (k=8, N=21)\n  N2 forces: alpha_s=0.11446, m_wino_TeV=0.687, m_gluino_TeV=4.93, wino_xsec_fb_13p6=17.881, wino_events_3ab=53644   local {'pull_alpha_s': -3.93333333333332}\n  N1 nuclear: hoyle_radius=7.0996, hoyle_inside=False, dmq_over_Lambda=-0.17749, dm_p_MeV=not wired (DEV-1), Yp=0.24719, DH=2.4483e-05   local {'pull_Yp': 0.7282695363064733, 'pull_DH': -2.0655020561318627, 'hoyle_inside': False, 'hoyle_note': 'restates the forces alpha_s tension; not independent (DEV-3)'}\n  N3 neutrinos: theta12=0.31817, m_bb_meV=3.7935, sum_mnu=0.058784, koide_Q_leptons=0.66666   local {'koide_dev': -2.2032521665993343e-06}\n  N4 inflation: ns=0.97446, r=0.00048137, running=-0.00099761, Nstar=50.245   local {'pull_ns': 0.5713748369632459}\n  N5 dark sector: dNeff=0, genesis_viable=True, eps_needed=1.8121e-06   local {'genesis_viable': True}\n  N6 late universe: DM_Mpc_z0.5=1953.3, f_z0.5=0.75993, DM_Mpc_z1.0=3405.4, f_z1.0=0.87585, alpha_drift=3.8e-10   local {'sum_mnu_seen': 0.05878431004734465}\n  N7 container: copy_h=0.1, copy_rest_s=3.7486, copy_m2_over_H2=0.22322, racetrack_s_star=3.275, rest_mismatch_pct=14.461, handover_h0.1_k0_K167000_leftover=29762, handover_h0.1_k1_K167000_leftover=0.10398, handover_h0.1_k3_K167000_leftover=0.00034452   local {'copy_heavy': np.False_, 'rest_matches_racetrack': np.False_}",
+ "seconds": 16.59520145500028
+}

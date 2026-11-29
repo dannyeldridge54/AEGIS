@@ -14,9 +14,9 @@
   "DH": 0.0
  },
  "H3": {
-  "cold_s": 0.717,
-  "warm_ms": 0.157,
-  "round_s": 2.11
+  "cold_s": 2.819,
+  "warm_ms": 0.378,
+  "round_s": 4.06
  },
  "H4": {
   "rounds": 1,
@@ -28,11 +28,11 @@
     "knobs": {
      "C": 1.25e-06,
      "T_R": 894000000.0,
-     "s_m32": 0.2756250997120628
+     "s_m32": 0.30144087133117536
     },
-    "target_before": -21.973636789471033,
-    "target_after": -1169.9096037894965,
-    "lnL_after": -1156.209252819741,
+    "target_before": -20.79561209811297,
+    "target_after": -1086.1806273491584,
+    "lnL_after": -1072.480276379403,
     "decision": "REJECT"
    },
    {
@@ -50,30 +50,36 @@
      "T_R": 894000000.0,
      "s_m32": 1.0
     },
-    "target_before": -21.973636789471033,
-    "target_after": -23.335451549911106,
-    "lnL_after": -9.635100580155704,
+    "target_before": -20.79561209811297,
+    "target_after": -22.157426858553038,
+    "lnL_after": -8.457075888797636,
     "decision": "REJECT"
+   },
+   {
+    "round": 1,
+    "node": "N7 container",
+    "why": "FLAG term 12: no copy strength in 0.01-100 is both heavy (m^2/H^2 >= 9/4) and resting within 1% of s* = 3.275. Heavy from h = 0.631 (rests at s = 2.003); never matched.",
+    "decision": "FLAG"
    }
   ],
   "ended_null": true
  },
  "H5": {
-  "hoyle_radius": 7.621087225025508,
+  "hoyle_radius": 7.099644414892164,
   "hoyle_inside": false,
   "dm_p": "not wired (DEV-1)",
   "Yp": 0.2471871417270726,
   "DH": 2.4482576081094778e-05,
-  "pull_Yp": 0.7284368456149976,
-  "pull_DH": -2.500029607061328,
+  "pull_Yp": 0.7282695363064733,
+  "pull_DH": -2.0655020561318627,
   "note": "restates the forces alpha_s tension; not independent (DEV-3)"
  },
  "verdict": {
   "H1": true,
   "H2": true,
-  "H3": true,
+  "H3": false,
   "H4": true,
   "H5": true,
-  "PASS": true
+  "PASS": false
  }
 }
