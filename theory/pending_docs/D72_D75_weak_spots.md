@@ -27268,3 +27268,10 @@ structure is varrho on T3 — v4's single rolling shape (D2460a). So at the end 
 (the D2147 control did not check it). The shape-part coefficients above carry that factor too. To fix before any number from it is used.
 **Status.** Term 12 CONDITIONAL; two new items: (i) map varrho to our y and fix the builder's SUSY line against the published 1/4; (ii) the visible D-term
 during the roll.
+
+## D2462 (29 Nov 2026, pp) — fixing the builder's SUSY line: source not reached; NULL [CENTRE, LITERATURE; 1 search + 3 fetches of ar5iv 0708.2285, chars 0-300k of 1.04M]
+Got: eq. 2.3 bulk coefficients P = (n1 n2 - m1 m2) n3, Q = (n1 m2 + m1 n2 + m1 m2) n3, U = (n1 n2 - m1 m2) m3, V = (n1 m2 + m1 n2 + m1 m2) m3 (matches
+z6p.bulk); eq. 2.4 intersection form (matches z6p.BULK); Pi_frac = (1/2) Pi_bulk + (1/2) Pi_Z2; table 4 O6 data (ABa first row P = Q = 1/(1-b), U = V = -b/(1-b)).
+Not reached: the SUSY equality / inequality and the definition of varrho. The TeX source used in D2147 is no longer on disk (session container). D2461's
+factor-2 flag stays open; cheapest fix is the TeX source again (a download — needs Danny's OK) or a targeted fetch further into the page.
+Sources: ar5iv.arxiv.org/html/0708.2285.
