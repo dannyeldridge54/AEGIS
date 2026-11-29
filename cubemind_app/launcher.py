@@ -52,6 +52,13 @@ class App:
         return {'loop': 'running' if self.engine.is_alive() else 'stopped', 'on-call': 'ready' if self.oncall.is_alive() else 'stopped',
                 'checks done': self.engine.done, 'restarts': sum(self.restarts.values()), 'up for': f"{int((time.time() - self.started) // 60)} min"}
 
+    def code_changed(self):
+        """True when any of CubeMind's own code files changed since start-up (new version copied in)."""
+        root = Path(__file__).resolve().parent
+        now = max((f.stat().st_mtime for f in root.rglob('*') if f.suffix in ('.py', '.json', '.html') and 'tests' not in f.parts), default=0)
+        if not hasattr(self, '_code_mtime'): self._code_mtime = now; return False
+        return now > self._code_mtime
+
     def watch_once(self):
         """Restart any part that has stopped. Called every few seconds by the supervisor."""
         if not self.engine.is_alive(): self.restarts['engine'] += 1; self.store.requeue_running(); self._spawn_engine()
@@ -116,8 +123,13 @@ def main():
 
     print('CubeMind is running:', url, '\nData folder:', app.home, '\nClose this window to stop.')
     if app.cfg.get('open_browser'): threading.Timer(0.8, lambda: webbrowser.open(url)).start()
+    app.code_changed()
     try:
-        while True: time.sleep(5); app.watch_once()
+        while True:
+            time.sleep(5); app.watch_once()
+            if app.code_changed():          # a new version was copied in: restart on it, same window, same port
+                print('New version found - restarting.'); app.stop(); time.sleep(1)
+                os.execv(sys.executable, [sys.executable, '-m', 'cubemind_app.launcher'])
     except KeyboardInterrupt: app.stop()
 
 if __name__ == '__main__': main()
