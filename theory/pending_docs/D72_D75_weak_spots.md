@@ -28225,3 +28225,12 @@ LVS needs xi > 0, i.e. chi < 0 — so D2538's tension (tilt chi > 0 vs published
 frame units; D2537 used the LVS-literature pairing xi = -chi zeta(3)/(2(2 pi)^3) with M_s = g_s^{1/4} M_P/sqrt(4 pi Vol) (both in units l_s = 2 pi sqrt(alpha')) — consistent with each other,
 but the chi = 4-14 VALUE depends on keeping that pairing; mixing conventions would change chi by (2 pi)^3. The E(tau,3/2) completion was not in the fetched part (it is in the Green-
 Gutperle line, record line 14747). Source: arXiv:hep-th/0204254 (ar5iv, characters 100000-200000).
+
+## D2539 (29 Nov 2026, Set 8 — can the toroidal hold be rescued?) — NO: the published treatment of condensing magnetised D7s with chiral matter (ADS with a charged meson prefactor) needs meson vevs, and here the mesons are visible SU(2)_L x SU(2)_R bidoublets; the baryonic branch keeps the visible group but gives no potential for the volume [CENTRE, LITERATURE + REASONING; 1 search + 1 fetch]
+Source: arXiv:hep-th/0609211 (gaugino condensation on magnetised D7s): chiral bifundamentals between the condensing and flavour stacks fixed by an index theorem (sec. 3); ADS
+superpotential with det(M) prefactor whose U(1) charge compensates that of e^{-alpha T} (eq. 1.7, abstract); D-term V_D ~ [q d_T K + sum q_I |Phi_I|^2]^2 (eq. 1.5); dilaton-dependent
+flux corrections to f exist (sec. 2.4, eq. 2.65).
+**Applied to D2535 (reasoning).** The hidden flavours are 2 x (4_h, 2_L) + 2 x (4bar_h, 2_R): every meson M = Q Qbar is a (2_L, 2_R) bidoublet, so a meson vev breaks SU(2)_L x SU(2)_R
+at the condensation scale (unacceptable). With N_f = N_c = 4 the baryon B ~ (Q_L)^4 is a visible singlet (colour antisymmetry forces flavour-SU(2) antisymmetry), so the baryonic
+branch det M = 0, B Bbar = -Lambda^8 keeps the visible group intact — but there W = X(det M - B Bbar - Lambda^8) has no T-dependence in the vacuum energy: the volume is NOT held.
+**Verdict.** NULL for a rescue inside the toroidal frame: D2535/D2536 stand. The hold needs the fold of D2538 (hidden divisor with no chiral intersection).
