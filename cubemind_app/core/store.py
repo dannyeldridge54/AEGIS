@@ -7,7 +7,7 @@ CREATE TABLE IF NOT EXISTS jobs(id INTEGER PRIMARY KEY, tool TEXT NOT NULL, args
   created REAL NOT NULL, finished REAL, fit REAL, test REAL, verdict TEXT, record TEXT, error TEXT, source TEXT DEFAULT 'auto');
 CREATE TABLE IF NOT EXISTS asks(id INTEGER PRIMARY KEY, role TEXT NOT NULL, prompt TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'queued',
   created REAL NOT NULL, finished REAL, answer TEXT, model TEXT, error TEXT, meta TEXT);
-CREATE TABLE IF NOT EXISTS scores(id INTEGER PRIMARY KEY, created REAL NOT NULL, item TEXT NOT NULL, section TEXT, kind TEXT, correct INTEGER NOT NULL, model TEXT);
+CREATE TABLE IF NOT EXISTS scores(id INTEGER PRIMARY KEY, created REAL NOT NULL, item TEXT NOT NULL, section TEXT, kind TEXT, correct INTEGER NOT NULL, model TEXT, mode TEXT DEFAULT 'closed');
 CREATE TABLE IF NOT EXISTS trajectory(day TEXT PRIMARY KEY, created REAL NOT NULL, line TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS approvals(id INTEGER PRIMARY KEY, kind TEXT NOT NULL, detail TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'waiting',
   created REAL NOT NULL, decided REAL, decided_by TEXT);
@@ -23,6 +23,8 @@ class Store:
         self._lock = threading.Lock()
         with self._lock:
             self._db.execute('PRAGMA journal_mode=WAL'); self._db.executescript(SCHEMA)
+            cols = {r[1] for r in self._db.execute('PRAGMA table_info(scores)')}
+            if 'mode' not in cols: self._db.execute("ALTER TABLE scores ADD COLUMN mode TEXT DEFAULT 'closed'")
 
     def _x(self, sql, args=()):
         with self._lock: return self._db.execute(sql, args)
@@ -65,8 +67,10 @@ class Store:
     def open_quiz(self): return self._rows("SELECT COUNT(*) n FROM asks WHERE meta IS NOT NULL AND status IN ('queued','running')")[0]['n']
 
     # scores (how the on-call model does on the toolkit's quizzes) and the daily trajectory line
-    def add_score(self, item, section, kind, correct, model):
-        self._x('INSERT INTO scores(created,item,section,kind,correct,model) VALUES(?,?,?,?,?,?)', (time.time(), item, section, kind, int(bool(correct)), model))
+    def add_score(self, item, section, kind, correct, model, mode='closed'):
+        self._x('INSERT INTO scores(created,item,section,kind,correct,model,mode) VALUES(?,?,?,?,?,?,?)', (time.time(), item, section, kind, int(bool(correct)), model, mode))
+    def mode_summary(self):
+        return {r['mode']: {'n': r['n'], 'good': r['good'] or 0} for r in self._rows('SELECT mode, COUNT(*) n, SUM(correct) AS good FROM scores GROUP BY mode')}
     def score_summary(self):
         return self._rows('SELECT section, COUNT(*) n, SUM(correct) AS good FROM scores GROUP BY section ORDER BY section')
     def section_progress(self, window=6):

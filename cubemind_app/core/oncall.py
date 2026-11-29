@@ -77,7 +77,7 @@ class OnCall(threading.Thread):
                     m = re.findall(r'[-+]?\d*\.?\d+(?:[eE][-+]?\d+)?', ans); ans = m[-1] if m else ''
                 else:
                     m = re.findall(r'DERIVED|COMPUTED|FITTED|INPUT|ASSUMED|CONDITIONAL|OPEN|FAIL', ans.upper()); ans = m[-1] if m else ''
-                self.store.add_score(q['id'], self.toolkit.get(q['id'])['section'], q['kind'], self.toolkit.grade(q, ans), model)
+                self.store.add_score(q['id'], self.toolkit.get(q['id'])['section'], q['kind'], self.toolkit.grade(q, ans), model, meta.get('mode', 'closed'))
             self.store.finish_ask(a['id'], answer=text, model=model)
         except Exception as e:
             self.store.finish_ask(a['id'], status='unavailable', error=str(e)[:300])

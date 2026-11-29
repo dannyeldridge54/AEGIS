@@ -224,3 +224,13 @@ def test_install_runs_only_after_yes_and_only_once(tmp_path):
     st.decide(aid, True, 'phone'); assert act.step() and ran == ['sympy']
     assert not act.step() and ran == ['sympy']                       # runs once
     r = [x for x in st.approvals_with_outcome() if x['id'] == aid][0]; assert r['outcome'] == 'done'
+
+def test_quiz_alternates_memory_and_open_record(tmp_path):
+    k = Toolkit(PACK); st = Store(tmp_path / 'a.sqlite'); e = Engine(st, None, toolkit=k, learn_every_min=1, autoplan=False)
+    oc = OnCall(st, post=lambda u, b, t: {'response': 'COMPUTED'}, toolkit=k, get=lambda u: {'models': []})
+    modes = set()
+    for i in range(4):
+        e._last_learn = 0; e.housekeeping(); a = st.asks()[0]; m = json.loads(a['meta'])['mode']; modes.add(m)
+        assert ('RECORD:' in a['prompt']) == (m == 'open'); oc.step()
+        import time as _t; _t.sleep(0.01)
+    assert sum(v['n'] for v in st.mode_summary().values()) == 4

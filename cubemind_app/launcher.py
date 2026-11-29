@@ -71,7 +71,7 @@ class App:
         except Exception: d = {'goal': '', 'steps': []}
         k = self.toolkit; open_items = [{'id': it['id'], 'section': it['section'], 'title': it['title'], 'status': it['status'], 'source': it.get('source', '')}
                                         for it in k.items.values() if it['status'] in ('ASSUMED', 'OPEN', 'FAIL', 'CONDITIONAL')]
-        d.update(progress=self.store.section_progress(), open_items=open_items, waiting=[a for a in self.store.approvals() if a['status'] == 'waiting'], quiz=self.store.score_summary(),
+        d.update(modes=self.store.mode_summary(), progress=self.store.section_progress(), open_items=open_items, waiting=[a for a in self.store.approvals() if a['status'] == 'waiting'], quiz=self.store.score_summary(),
                  trajectory=self.store.trajectory(14), models=self.oncall.models, roles={r: (c.get('model') or c.get('url') or '') for r, c in self.oncall.roles.items()})
         return d
 

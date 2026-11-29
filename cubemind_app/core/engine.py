@@ -23,7 +23,10 @@ class Engine(threading.Thread):
         if self.learn_every and self.toolkit is not None and now - self._last_learn > self.learn_every and self.store.open_quiz() == 0:
             self._last_learn = now; q = self.choose_question(int(now))
             tail = ' Answer with the number only.' if q['kind'] == 'number' else ' Answer with the one word only.'
-            self.store.add_ask('language', q['question'] + tail, meta={'quiz': q})
+            mode = 'open' if (int(now) // max(int(self.learn_every), 1)) % 2 else 'closed'      # alternate: from memory / with the record in hand
+            prompt = q['question'] + tail
+            if mode == 'open': prompt = 'RECORD:\n' + self.toolkit.lesson(q['id']) + '\n\nUsing only the record above. ' + prompt
+            self.store.add_ask('language', prompt, meta={'quiz': q, 'mode': mode})
 
     def choose_question(self, seed):
         """Go where progress is: subsets never asked come first; then subsets weighted by |learning progress| plus a floor,
