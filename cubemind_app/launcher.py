@@ -14,6 +14,7 @@ from cubemind_app.core.engine import Engine
 from cubemind_app.core.oncall import OnCall, DEFAULT_ROLES
 from cubemind_app.core.toolkit import Toolkit
 from cubemind_app.core import tools, fingerprint
+from cubemind_app.core.actions import Actions, propose_install, ALLOWED_PACKAGES
 from cubemind_app.service import guard, server
 
 DEFAULT_CONFIG = {'owner': 'Danny Eldridge', 'listen': ['127.0.0.1'], 'allowed_hosts': ['localhost', '127.0.0.1'], 'preferred_port': 8765,
@@ -36,7 +37,7 @@ class App:
         self.devices = guard.Devices(self.home / 'devices.json')
         self.toolkit = Toolkit(Path(__file__).resolve().parent / 'core' / 'field_pack.json')
         self._post = post; self.restarts = {'engine': 0, 'oncall': 0}; self.started = time.time(); self.servers = []; self.port = None
-        self._spawn_engine(); self._spawn_oncall()
+        self._spawn_engine(); self._spawn_oncall(); self.actions = Actions(self.store); self.actions.start()
         try: self._cfg_mtime = (self.home / 'config.json').stat().st_mtime
         except OSError: self._cfg_mtime = None
 
@@ -55,6 +56,7 @@ class App:
         """Restart any part that has stopped. Called every few seconds by the supervisor."""
         if not self.engine.is_alive(): self.restarts['engine'] += 1; self.store.requeue_running(); self._spawn_engine()
         if not self.oncall.is_alive(): self.restarts['oncall'] += 1; self._spawn_oncall()
+        if not self.actions.is_alive(): self.actions = Actions(self.store); self.actions.start()
         self.reload_settings()
 
     def plan(self):
@@ -84,7 +86,7 @@ class App:
     def as_dict(self):
         self._app = {'store': self.store, 'devices': self.devices, 'hosts': list(self.cfg['allowed_hosts']), 'roles': self.oncall.roles, 'tools': tools.TOOLS,
                 'toolkit': self.toolkit, 'health': self.health, 'logins': list(self.cfg.get('tailscale_logins', [])), 'models': lambda: self.oncall.models,
-                'plan': self.plan}
+                'plan': self.plan, 'propose': lambda p, w: propose_install(self.store, p, w), 'allowed': ALLOWED_PACKAGES}
         return self._app
 
     def serve(self):
@@ -94,7 +96,7 @@ class App:
         (self.home / 'port.txt').write_text(str(self.port)); return self.port
 
     def stop(self):
-        self.engine.stop_flag.set(); self.oncall.stop_flag.set()
+        self.engine.stop_flag.set(); self.oncall.stop_flag.set(); self.actions.stop_flag.set()
         for s in self.servers: s.shutdown()
 
 def already_running(h):

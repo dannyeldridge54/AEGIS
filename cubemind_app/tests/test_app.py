@@ -211,3 +211,16 @@ def test_learning_goes_where_progress_is(tmp_path):
     p = st.section_progress(); assert p['forces']['progress'] < 0 and p['geometry']['progress'] == 0
     picks = [k.get(e.choose_question(1000 + i)['id'])['section'] for i in range(300)]
     assert picks.count('forces') > 3 * (300 / len(k.sections())) * 0.5   # chosen far more often than an even share
+
+def test_install_runs_only_after_yes_and_only_once(tmp_path):
+    from cubemind_app.core.actions import Actions, propose_install
+    st = Store(tmp_path / 'a.sqlite'); ran = []
+    act = Actions(st, runner=lambda p: (ran.append(p), (0, 'ok'))[1])
+    try: propose_install(st, 'evil-package', 'x'); assert False
+    except ValueError: pass
+    aid = propose_install(st, 'sympy', 'check derivations'); bid = propose_install(st, 'networkx', 'web')
+    assert not act.step() and ran == []                              # nothing approved yet
+    st.decide(bid, False, 'phone'); assert not act.step() and ran == []   # declined never runs
+    st.decide(aid, True, 'phone'); assert act.step() and ran == ['sympy']
+    assert not act.step() and ran == ['sympy']                       # runs once
+    r = [x for x in st.approvals_with_outcome() if x['id'] == aid][0]; assert r['outcome'] == 'done'

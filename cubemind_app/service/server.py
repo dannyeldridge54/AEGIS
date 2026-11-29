@@ -48,7 +48,7 @@ def make_handler(app):
                                                                      'toolkit': app['toolkit'].summary() if app.get('toolkit') else None,
                                                                      'trajectory': st.trajectory(7), 'quiz': st.score_summary(), 'progress': st.section_progress(), 'models': app['models']()})
             if self.path == '/api/asks': return self._send(200, {'asks': st.asks(30, chat_only=True), 'roles': sorted(app['roles'])})
-            if self.path == '/api/approvals': return self._send(200, {'approvals': st.approvals()})
+            if self.path == '/api/approvals': return self._send(200, {'approvals': st.approvals_with_outcome()})
             if self.path == '/api/toolkit' and app.get('toolkit'): return self._send(200, app['toolkit'].export())
             if self.path == '/api/plan': return self._send(200, app['plan']())
             self._send(404, {'error': 'not found'})
@@ -66,6 +66,10 @@ def make_handler(app):
                 tool, args = str(b.get('tool', '')), b.get('args', {})
                 if tool not in app['tools'] or not isinstance(args, dict): return self._send(400, {'error': 'unknown tool'})
                 return self._send(200, {'id': st.add_job(tool, args, source=who)})
+            if self.path == '/api/propose_install':
+                try: aid = app['propose'](str(b.get('package', '')), str(b.get('why', ''))[:500])
+                except ValueError as e: return self._send(400, {'error': str(e)})
+                return self._send(200, {'id': aid})
             if self.path == '/api/approve':
                 try: aid, yes = int(b['id']), bool(b['yes'])
                 except Exception: return self._send(400, {'error': 'bad request'})

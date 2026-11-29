@@ -11,6 +11,7 @@ CREATE TABLE IF NOT EXISTS scores(id INTEGER PRIMARY KEY, created REAL NOT NULL,
 CREATE TABLE IF NOT EXISTS trajectory(day TEXT PRIMARY KEY, created REAL NOT NULL, line TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS approvals(id INTEGER PRIMARY KEY, kind TEXT NOT NULL, detail TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'waiting',
   created REAL NOT NULL, decided REAL, decided_by TEXT);
+CREATE TABLE IF NOT EXISTS action_log(approval INTEGER PRIMARY KEY, created REAL NOT NULL, outcome TEXT NOT NULL, output TEXT);
 CREATE INDEX IF NOT EXISTS j_s ON jobs(status); CREATE INDEX IF NOT EXISTS a_s ON asks(status);
 """
 
@@ -94,5 +95,13 @@ class Store:
                       ('approved' if yes else 'declined', time.time(), who, aid))
         return cur.rowcount == 1
     def approvals(self, limit=50): return self._rows('SELECT * FROM approvals ORDER BY (status!="waiting"), id DESC LIMIT ?', (limit,))
+    def action_done(self, aid): return bool(self._rows('SELECT 1 FROM action_log WHERE approval=?', (aid,)))
+    def record_action(self, aid, outcome, output):
+        self._x('INSERT OR IGNORE INTO action_log(approval,created,outcome,output) VALUES(?,?,?,?)', (aid, time.time(), outcome, (output or '')[-3000:]))
+    def approvals_with_outcome(self, limit=50):
+        rows = self.approvals(limit); log = {r['approval']: r for r in self._rows('SELECT * FROM action_log')}
+        for r in rows:
+            l = log.get(r['id']); r['outcome'] = l['outcome'] if l else None; r['output'] = l['output'][-600:] if l else None
+        return rows
     def is_approved(self, aid):
         r = self._rows('SELECT status FROM approvals WHERE id=?', (aid,)); return bool(r) and r[0]['status'] == 'approved'
