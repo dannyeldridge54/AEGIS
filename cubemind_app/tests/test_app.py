@@ -191,3 +191,12 @@ def test_plan_view_and_settings_reload(tmp_path):
         assert _req(port, '/api/status', host='pc.tail9.ts.net')[0] == 401        # host now known; still needs a token or sign-in
         assert json.loads(_req(port, '/api/plan')[1])['roles']['language'] == 'qwen3:8b'
     finally: app.stop()
+
+def test_home_screen_files_are_served_without_data(tmp_path):
+    app = App(tmp_path, dict(DEFAULT_CONFIG, open_browser=False)); port = app.serve()
+    try:
+        c, b = _req(port, '/manifest.webmanifest'); assert c == 200 and json.loads(b)['display'] == 'standalone'
+        c, b = _req(port, '/icon.svg'); assert c == 200 and b.startswith(b'<svg')
+        assert b'manifest.webmanifest' in _req(port, '/')[1]
+        assert _req(port, '/manifest.webmanifest', host='evil.example')[0] == 403
+    finally: app.stop()

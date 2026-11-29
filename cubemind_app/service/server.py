@@ -6,6 +6,12 @@ from . import guard
 
 UI = Path(__file__).resolve().parent.parent / 'ui' / 'index.html'
 
+ICON = (b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#14130f"/>'
+        b'<g fill="none" stroke="#e0a95a" stroke-width="22" stroke-linejoin="round"><path d="M256 96 396 176v160L256 416 116 336V176z"/>'
+        b'<path d="M256 96v160m0 0 140-80M256 256l-140-80M256 256v160"/></g><circle cx="256" cy="256" r="26" fill="#e0a95a"/></svg>')
+MANIFEST = json.dumps({'name': 'CubeMind', 'short_name': 'CubeMind', 'start_url': '/', 'display': 'standalone', 'background_color': '#14130f',
+                       'theme_color': '#14130f', 'icons': [{'src': '/icon.svg', 'sizes': 'any', 'type': 'image/svg+xml', 'purpose': 'any maskable'}]}).encode()
+
 def free_port(addr, preferred=8765, tries=20):
     for p in [preferred + i for i in range(tries)] + [0]:
         s = socket.socket()
@@ -32,6 +38,8 @@ def make_handler(app):
         def do_GET(self):
             if not guard.host_allowed(self.headers.get('Host'), app['hosts']): return self._send(403, {'error': 'host not allowed'})
             if self.path in ('/', '/index.html'): return self._send(200, UI.read_bytes(), 'text/html; charset=utf-8')   # the page itself holds no data
+            if self.path == '/manifest.webmanifest': return self._send(200, MANIFEST, 'application/manifest+json')    # lets a phone add it to the home screen
+            if self.path in ('/icon.svg', '/favicon.ico'): return self._send(200, ICON, 'image/svg+xml')
             if self.path == '/api/health': return self._send(200, app['health']())
             ok, who, why = self._auth()
             if not ok: return self._send(401, {'error': why})
