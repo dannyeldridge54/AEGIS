@@ -1,0 +1,11 @@
+# PREREG D2399 — the roll on the rank-three function with the size free — locked 29 Nov 2026 01:00Z, before any run
+
+**Question (owed by D2398).** With coupling and size in one lattice and nothing else holding the size: where does the roll end, how many e-folds, and what are n_s and r 50 e-folds before the end, against the same code run on the rank-two function (size frozen).
+**Object.** F(x, u = ln y, t) from tools/bridge/rank3_container.py (finite part, c = 0 headline; c = 5 as one sensitivity run of start A only). Potential V = V_top F.
+**Kinetic terms (assumption, stated).** L = (1/2) g dphi dphi with g = (1/2)[ dx^2/y^2 + du^2 + dt^2/3 ] — the coupling's known normalisation (gives r = 1/N^2 for the rank-two plateau, checked by hand) extended to the whole coset with ONE overall factor. Not derived for our fold.
+**Equations.** Full background equations in e-fold time: phi'' = -Gamma phi' phi' - (3 - eps)(phi' + g^-1 grad ln V), eps = (1/2) g phi' phi'; start on the slow-roll velocity; scipy solve_ivp RK45, rtol 1e-7. Stop at eps = 1, or N = 400, or |t| > 15, or y > 2000.
+**Starts.** x = 0.3, y = 60: A t = 0; B t = +2; C t = -2. CONTROL: rank-two function (t frozen), same x, y.
+**Reported.** Total e-folds; end point (x, y, t), F there, and which zero it is nearest (rho line t = -0.0144 / i line t = 0 / neither); 50 e-folds before the end: position, eps, r = 16 eps, n_s = 1 - 2 eps - dln(eps)/dN (single-trajectory formula; turning/isocurvature effects NOT included — flagged), and the share of eps carried by the size direction.
+**Verdict rule.** SURVIVES = A, B, C each give >= 60 e-folds, end at a zero, and at N-50 have r within a factor 2 and n_s within 0.01 of CONTROL. CHANGED = >= 60 e-folds and ends at a zero but numbers outside those bands. FAIL = start A gives < 60 e-folds, or runs away (|t| > 15 or y > 2000), or stops with F > 0.01 away from a zero.
+**Disclosed before the run.** CONTROL expected by hand: r = 1/N^2 = 4.0e-4, n_s about 0.960 at N = 50 without the tilt C. For the free size: from D2398 the size-direction slow-roll parameter at y = 5-10 is about 0.36 by hand, so I expect the size to move first and fast; I have NO hand estimate of what follows. No number seen.
+**One run.** tools/bridge/two_field_roll.py -> field_tests/results/d2399_two_field_roll.json.
