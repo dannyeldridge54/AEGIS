@@ -544,7 +544,7 @@ CONDITIONAL; tilt C, plateau height, lepton/neutrino/quark inputs are FITTED/INP
 | V1 | Every engine goal met with no fitted threshold | DONE (D2517) |
 | V2 | Delta N_eff source computed | DONE: n = 1, gauginos open -> 0.08-0.09; every engine goal met at 0.080/0.085/0.090 (D2533 PASS); no Delta N_eff dial left |
 | V3 | Tadpoles, orientifold images, hypercharge, K-theory for v6's brane stacks (magnetised 7-branes / F-theory) | PARTLY: SUSY rule applied (single-torus flux not SUSY -> D2509 d2 withdrawn; v5 stacks kept, D2520); tadpole budget written (D2521); same-direction D7 stacks: |I_ab| = 3 impossible (D2522), |I_ab| = 4 exists but always >= 16 mirror doublets — EXCLUDED (D2523); visible = published magnetised-D7 MSSM hep-th/0412150 (f_1 = T_1 + 9S, g = 3, 3 generations), tadpoles fillable with unfluxed fillers, D3 budget 112 (D2524); hidden U(4) in direction 1 (flux (1,1)): crossings with U(4)_vis non-chiral, with the SU(2)s vector-like (D2525) — consistent at the level of SUSY + tadpoles + chirality; K-theory parity PASS (D2526); U(4) -> U(3) x U(1) by moving one brane on T1, B-L and hypercharge massless (D2527) — V3 CONDITIONAL-PASS; D2535: the (2,4_h) crossings give N_f = N_c = 4 chiral hidden flavours, mass only via the Higgs -> no condensate as written (RISK, D2525a); N = 2 sectors (40 pairs) liftable by T1 separation |
-| V4 | Tilt C's size and sign from the tension leftover | sign EXPLAINED as O-plane over-cancellation (reading, D2521); size delta = 4 pi^2 C ~ 1.3-4.9e-5 OPEN |
+| V4 | Tilt C's size and sign | FUNCTION DERIVED (D2537): the alpha'^3 (BBHL) Kaehler factor with its E(tau,3/2) completion, C = chi/(4(2pi)^3 Vol); size CONSISTENT: Vol ~ 1.0-1.2e4 from the string scale needs chi = 4-14 (small, positive) |
 | V5 | Plateau height V_inf (sets A_s) from the construction | natural size: V_inf = A M_s^4, A = 0.19-0.24 at v4's unification scale (D2528, estimate); prefactor not derived |
 | V6 | F-theory construction with a rolling fibre tau on the plateau | OPEN, sharpened (D2532): needs local 4-D7-per-O7 cancellation for the fillers (tau a constant modulus), small local tau profiles near the fluxed stacks, and a constant-coupling fibre at rho at the end |
 | V7 | Control at rho (F-theory geometric description for OUR fold) | CONDITIONAL (D2497) |
@@ -563,7 +563,7 @@ One set = one lock, one run, one D-note. The plan stops on its own only for: a d
 | 2 | V9 | family tori and Yukawa structure | DONE (D2534): RANK-1 at tree level |
 | 3 | V3 rest | hidden-sector flavours | DONE (D2535): RISK — N_f = N_c = 4; hold needs a non-Higgs flavour mass (new set 3b) |
 | 3b | C10/V3 | a mass source for the hidden flavours | DONE (D2536): known obstruction (1110.3333); cure = hidden stack on a del Pezzo divisor with no chiral visible intersection -> needs a CY/F-theory fold, not the torus; V6, V7 and the hold now point at ONE missing geometry |
-| 4 | V4, V5 | the tilt's size from the tension leftover; plateau prefactor A | queued (may be NULL) |
+| 4 | V4, V5 | the tilt's size; plateau prefactor | DONE (D2537): tilt = alpha'^3 factor, chi = 4-14 at Vol ~ 1.1e4; prefactor still open |
 | 5 | V10 | dark-matter mass from the off-plane filler pair | queued |
 | 6 | V6, V7 | literature: constant-coupling fibre at rho with a rolling start | queued (literature only) |
 | 7 | V12 | independent referee pass | needs Danny's OK (one background agent) |

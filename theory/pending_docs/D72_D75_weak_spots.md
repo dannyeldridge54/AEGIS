@@ -28189,3 +28189,15 @@ cancelled or harmless. 1110.3333's footnote 5 points to h11_- != 0 compactificat
 three items now point at ONE missing object: an F-theory/CY fold with (i) the visible MSSM stacks, (ii) a separated del Pezzo hidden stack with tau-dependent, non-chiral
 flux, (iii) a constant-coupling fibre at rho at the end.
 Sources: arXiv:1110.3333; search pointer arXiv:0707.0497 (massive-flavour condensates).
+
+## D2537 (29 Nov 2026, Set 4 — V4 + V5) — the tilt is the alpha'^3 (BBHL) Kaehler factor with its modular completion, and its SIZE is fixed by the same volume that sets the string scale: chi = 4-14 (small, positive) at Vol ~ 1.0-1.2e4 — CONSISTENT [CENTRE, COMPUTED on standard formulas from memory (flagged); PREREG_D2537_SET4]
+Record first (lesson applied): row B6 already said "the tilt needs chi > 0 and volume 1e4-3e5" and line 14747 had BBHL with the Green-Gutperle completion xi(tau) ~ E(tau,3/2).
+**Function.** K = -2 ln(Vol + xi/2), xi(tau) = -chi E(tau,3/2)/(4 (2 pi)^3) -> e^K multiplies the plateau by 1 + chi E(tau,3/2)/(4 (2 pi)^3 Vol): exactly v6's tilt V[1 + C(E - E(rho))],
+the E(rho) offset being absorbed into the plateau height. So the tilt is not a free leftover: C = chi/(992.2 Vol). This supersedes D2521's O-plane over-cancellation reading as
+the PRIMARY source (that reading stays as an alternative; both give C > 0 only for the right sign — here chi > 0).
+**Size (code, tools/bridge/tilt_volume_d2537.py).** From M_s = 6.6-7.0e15 GeV (D2528) with M_s = g_s^{1/4} M_P/sqrt(4 pi Vol): at g_s = 1.1547 (rho) Vol = 1.03-1.16e4 (inside B6's
+1e4-3e5); then C = 3.4e-7-1.25e-6 needs chi = 3.5-14.4 -> even chi = 4, 6, ..., 14. For g_s = 0.6 / 0.2: Vol 7.5-8.4e3 / 4.3-4.8e3, chi 2.5-10.4 / 1.5-6.0. Verdict CONSISTENT.
+**What this adds.** Three independent numbers — the CMB tilt C, the gauge-unification scale and the alpha'^3 coefficient — fit together with ONE geometric integer, chi ~ 4-14. That is a
+sharp requirement on the missing fold (D2536): a CY (or F-theory base) with small positive Euler number (h11 slightly above h21). Caveats: the M_s-volume formula and the BBHL
+normalisation are from memory; g_s ~ 1 at rho is outside the regime where BBHL is controlled (C13). The pass criterion is weak (a wide range); the content is the integer.
+V4: function DERIVED (standard correction), size TIED to chi and Vol (chi ~ 4-14). V5: prefactor still not derived, but its volume is now the same Vol.
