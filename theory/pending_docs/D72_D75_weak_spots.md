@@ -26419,3 +26419,23 @@ rule it is one, not all three); (c) whether, in four dimensions, each torus cont
 gives no answer).
 **Owed (one locked run):** the coupling's potential with the size frozen SMALL (V = 0.08, 0.015, i.e. t = +5, +8.4): is there a plateau at all,
 and what are n_s and r — so that the table of D2407 covers all three of v4's tori.
+
+## D2409 (29 Nov 2026) — pp: the coupling's potential with the size frozen SMALL: NO PLATEAU inside y = 300 [CENTRE, COMPUTED under PREREG_D2409 (pushed before the run); one run; no hand expectation, as disclosed]
+| torus volume | shape of the coupling's potential (y from 1.5 to 300) | e-folds available |
+| 1 | rises to a hump of 1.12 at y = 4.2, then sags to 0.988 and creeps back up | 7.9 |
+| 0.3 | slow steady rise: 0.01 -> 0.24 (y = 6) -> 0.67 (y = 55) -> 0.90 (y = 300); no flat part yet | 8.1 |
+| 0.08 | very low and still climbing: 4e-5 -> 0.003 (y = 6) -> 0.115 (y = 55) -> 0.38 (y = 300) | 1.2 |
+| 0.015 | tiny, a power law (about y^2.4): 5e-8 -> 4e-6 (y = 6) -> 4.6e-4 (y = 55) -> 0.011 (y = 300); slow-roll code could not run (no end point in range) | — |
+**Verdict by the lock: NO PLATEAU** at 0.08 and 0.015 (and at 1 and 0.3).
+**Reading.**
+1. A small torus pushes the whole potential OUTWARD in the coupling: the smaller the torus, the weaker the coupling has to be before the plateau
+   appears [consistent with the lattice's symmetry trading a small torus for a large one at a different coupling; not checked quantitatively].
+2. So the torus paired with the coupling for our inflation cannot be v4's small one; it must be one of the two large ones (D2408), where the
+   shift in r is 1-4%.
+3. IF every torus adds its own term with equal weight (not known — D2408 item c), the small torus's term at y = 55 is 4.6e-4 with a slope of
+   about 1e-3 per unit of ln y at volume 0.015, against our plateau's own slope of about 5e-3 there: a 20% change in slope, so roughly +40% in r
+   [estimate from the table]. At volume 0.08 it would swamp the plateau (0.115). So the open question "do the tori add" is now the one that
+   decides whether r moves by percents or by tens of percents.
+**Table of D2407 + D2409 together (size frozen, joint function, 50 e-folds):** volume 400: r -3.6%; 40: -28%; 20: -54%; 5 and below: no room.
+**Owed:** the four-dimensional statement of how three tori enter (one search: the R^4-type threshold on T^6 or on T^2 x T^2 x T^2 orbifolds —
+is it a sum over tori, and with what weights).
