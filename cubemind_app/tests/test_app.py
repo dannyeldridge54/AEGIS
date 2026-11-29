@@ -200,3 +200,14 @@ def test_home_screen_files_are_served_without_data(tmp_path):
         assert b'manifest.webmanifest' in _req(port, '/')[1]
         assert _req(port, '/manifest.webmanifest', host='evil.example')[0] == 403
     finally: app.stop()
+
+def test_learning_goes_where_progress_is(tmp_path):
+    k = Toolkit(PACK); st = Store(tmp_path / 'a.sqlite'); e = Engine(st, None, toolkit=k, learn_every_min=1, autoplan=False)
+    first = {k.get(e.choose_question(i)['id'])['section'] for i in range(40)}
+    assert len(first) >= 5                                  # unseen subsets are explored first
+    for sec in k.sections():                                # flat history everywhere ...
+        for _ in range(12): st.add_score('x', sec, 'standing', 1, 'm')
+    for _ in range(6): st.add_score('x', 'forces', 'standing', 0, 'm')   # ... except a subset that just got worse
+    p = st.section_progress(); assert p['forces']['progress'] < 0 and p['geometry']['progress'] == 0
+    picks = [k.get(e.choose_question(1000 + i)['id'])['section'] for i in range(300)]
+    assert picks.count('forces') > 3 * (300 / len(k.sections())) * 0.5   # chosen far more often than an even share

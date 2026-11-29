@@ -21,9 +21,23 @@ class Engine(threading.Thread):
             line['quiz_share'] = round(sum(r['good'] or 0 for r in sc) / n, 3) if n else None; line['quiz_n'] = n
             self.store.set_trajectory(day, line)
         if self.learn_every and self.toolkit is not None and now - self._last_learn > self.learn_every and self.store.open_quiz() == 0:
-            self._last_learn = now; q = self.toolkit.quiz(1, seed=int(now))[0]
+            self._last_learn = now; q = self.choose_question(int(now))
             tail = ' Answer with the number only.' if q['kind'] == 'number' else ' Answer with the one word only.'
             self.store.add_ask('language', q['question'] + tail, meta={'quiz': q})
+
+    def choose_question(self, seed):
+        """Go where progress is: subsets never asked come first; then subsets weighted by |learning progress| plus a floor,
+        with one question in five chosen uniformly at random (exploration)."""
+        import random
+        rnd = random.Random(seed); secs = self.toolkit.sections(); prog = self.store.section_progress()
+        unseen = [s for s in secs if s not in prog]
+        if unseen: sec = rnd.choice(unseen)
+        elif rnd.random() < 0.2: sec = rnd.choice(secs)
+        else:
+            w = [abs(prog[s]['progress'] or 0) + 0.05 + (1 - prog[s]['recent']) * 0.1 for s in secs]
+            sec = rnd.choices(secs, weights=w)[0]
+        qs = self.toolkit.quiz(50, section=sec, seed=seed)
+        return qs[0] if qs else self.toolkit.quiz(1, seed=seed)[0]
 
     def step(self):
         """One job. Returns True if a job was done."""

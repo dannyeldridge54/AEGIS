@@ -68,6 +68,17 @@ class Store:
         self._x('INSERT INTO scores(created,item,section,kind,correct,model) VALUES(?,?,?,?,?,?)', (time.time(), item, section, kind, int(bool(correct)), model))
     def score_summary(self):
         return self._rows('SELECT section, COUNT(*) n, SUM(correct) AS good FROM scores GROUP BY section ORDER BY section')
+    def section_progress(self, window=6):
+        """Per subset: recent success rate, the one before it, and their difference (learning progress)."""
+        out = {}
+        for r in self._rows('SELECT section, correct FROM scores ORDER BY id'):
+            out.setdefault(r['section'], []).append(r['correct'])
+        res = {}
+        for sec, xs in out.items():
+            new, old = xs[-window:], xs[-2 * window:-window]
+            a = sum(new) / len(new); b = (sum(old) / len(old)) if old else None
+            res[sec] = {'n': len(xs), 'recent': round(a, 3), 'before': None if b is None else round(b, 3), 'progress': None if b is None else round(a - b, 3)}
+        return res
     def set_trajectory(self, day, line):
         self._x('INSERT INTO trajectory(day,created,line) VALUES(?,?,?) ON CONFLICT(day) DO UPDATE SET created=excluded.created, line=excluded.line', (day, time.time(), json.dumps(line)))
     def trajectory(self, limit=14):

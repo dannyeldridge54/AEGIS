@@ -46,7 +46,7 @@ def make_handler(app):
             st = app['store']
             if self.path == '/api/status': return self._send(200, {'who': who, 'health': app['health'](), 'counts': st.job_counts(), 'jobs': st.jobs(25),
                                                                      'toolkit': app['toolkit'].summary() if app.get('toolkit') else None,
-                                                                     'trajectory': st.trajectory(7), 'quiz': st.score_summary(), 'models': app['models']()})
+                                                                     'trajectory': st.trajectory(7), 'quiz': st.score_summary(), 'progress': st.section_progress(), 'models': app['models']()})
             if self.path == '/api/asks': return self._send(200, {'asks': st.asks(30, chat_only=True), 'roles': sorted(app['roles'])})
             if self.path == '/api/approvals': return self._send(200, {'approvals': st.approvals()})
             if self.path == '/api/toolkit' and app.get('toolkit'): return self._send(200, app['toolkit'].export())

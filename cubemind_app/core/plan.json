@@ -53,13 +53,13 @@
    "n": 9,
    "what": "Grow the toolkit until every row of the equation document is an item with a tool where one exists",
    "state": "next",
-   "how": "from the master checklist and the D-notes"
+   "how": "51 items in 10 subsets (29 Nov); 5 with a re-check tool"
   },
   {
    "n": 10,
    "what": "Go where progress is: spend cycles on the subsets whose scores are moving",
-   "state": "next",
-   "how": "a table of recent pass and quiz rates; a fifth of the time on everything else"
+   "state": "running",
+   "how": "subsets never asked go first; then weighted by how much the recent score moved; one question in five at random"
   },
   {
    "n": 11,
