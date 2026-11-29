@@ -27632,3 +27632,20 @@ Check against D2486's direct numbers at y = 53: (4,-2,6,-3) predicted 0.025 vs c
 **Reading.** The D-term is a fixed fraction of the inflaton's own slope all along the plateau, so it acts like a small rescaling of the plateau coefficient (7.3 -> 7.3(1 - ratio))
 rather than a new shape — explaining why D2487's failing case moved r and the e-fold count, not n_s. The quantised k gives the ABb scan a short list: SU(2) on a k = 1/sqrt3 or
 2/sqrt3 cycle. [k from the angle reading; tilted wrapping rules still not applied to these classes.]
+
+## D2490 (29 Nov 2026, pp) — zoom-out: tonight's Z6' chain (D2453-D2489) lives on the record's "U-inflaton" branch of FORK-S; what that does to C13 and to the weight [CENTRE, RECORD; no search]
+Record: FORK-S (line ~24034): (a) S rolls (E_{3/2}(S), SERAPIS) but no control at rho (g_s = 1/Im S = 1.155, C13 MISS, line 17268); (b) S frozen at rho by an S-fold,
+inflation moved to another field. D2305 (line ~24098): the "U-inflaton" candidate — the torus SHAPE U has E_2(U) as its own modular function (8D D^4R^4 coefficient
+E_{5/2}^{SL(3)} - 8 E_2^{SL(3)} E_2(U); R^4 has -2 pi ln(U_2 |eta(U)|^4)), and our DUAL/HELIX runs give the same inflation numbers to well inside the data; four costs listed there.
+Record line 7139/7314 + D945: weight 3/2 is the coupling's (10D) function; a shape's natural members are s = 1 (log eta) and, at next order, s = 2.
+**Where tonight sits.** D2460a fixed the rolling field as the T3 shape U (S fixed), D2479 tied U to the radius ratio, D2483 put the roll on the tilted T3. That IS branch (b) /
+the U-inflaton candidate. Consequences, stated plainly:
+1. C13's g_s = 1.155 is a branch-(a) number; on this branch g_s is set by the flux-fixed S, not by the knot — C13 becomes "depends on the S value fluxes pick", not MISS by
+   construction [reading; the S value is not computed].
+2. Tonight's runs used v5's F built from E(., 3/2). On the U branch the shape's own function is E_2(U) (or the log-eta member). Robust anyway: D2466 (criticality by the Fricke
+   symmetry, any s), D2474 (hexagonal minimises E(tau, s) for every s > 1), D2475/D2483/D2489 (pure brane geometry). Not automatically carried over: D2454 and D2487 numbers
+   (n_s, r, e-folds) — they need the E_2 version (DUAL/HELIX says close; not rerun with the D-term).
+3. So the coherent package tonight points to is: S frozen at rho-or-wherever by fluxes / S-fold; the tilted T3 shape rolls on an E_2-type plateau to rho; the visible SU(2) on a
+   varrho = 3/4, k = 1/sqrt3 cycle is SUSY exactly there; the hidden-condensate switch-on fails (D2468) and Danny's wall-arrival (D2472/D2483) is the remaining switch.
+**Owed.** Rerun D2487's D-term case on the E_2(U) plateau (lock first; the plateau law changes from 1/y^2 to 1/y^3, which changes D2489's fixed-ratio argument: the D-term's
+1/y^3 slope would then DOMINATE the plateau's 1/y^4 at large y — a sharper constraint, to be computed).
