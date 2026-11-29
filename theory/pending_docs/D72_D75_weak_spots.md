@@ -29020,3 +29020,16 @@ Reading: flip-flopping the push section by section approaches the (0) bracket on
  The fast-switching limit is the D2608 p = 0 result (holds everywhere); so the requirement stands: an averaged (volume-blind) inflation energy.
 Also recorded: COMPASS STANDARD (bridge/COMPASS_STANDARD.md, Danny 12:35) — every engine result from D2611 on gets three vectors (engine / analytic / independent integrator) with a 7-null rotation;
  D2610 was locked but never run and is superseded by D2611.
+
+## D2613 (ENGINE) — aegis_engine package regression (PREREG_D2613_ENGINE_PACKAGE) — NOT-VALIDATED as locked (R3), engine itself reproduces D2605 exactly; residual definition corrected
+R1 x_min 1.920105e4 PASS; R2 curvature 5.6973620e-15 vs old 5.6973619e-15 PASS. R3 (stop at m/H = 20, "adiabatic switch") FAILS: r1 = 7.38e-6 / 6.78e-4 / 0.255 vs D2605's 2.87e-6 / 8.03e-4 / 0.196.
+Diagnosis (same package, varied one thing at a time, delta = 0.1): forced max_step: no change (0.00067829 both); start N0 = -5 vs -1: 8.0347e-4 vs 8.0349e-4; stop at m/H = 100 (D2605's): 8.0349e-4 = D2605's 8.034e-4 —
+ the package reproduces D2605 exactly at D2605's stop, with 27k function evaluations in 0.67 s (the old engine took minutes per run): speed-up ~100x from exact derivatives + free step size.
+R4 speed: 0.65 s for three cases in parallel.
+The real finding (Danny's mirror counted): the instantaneous volume-only residual r1 = (K + V_2t)/rho keeps oscillating with the stop point (m/H 20-800: 6.8e-4 ... 1.0e-3 ... 7.2e-4 at 10%) because the volume still
+ trades energy with the bond. The conserved residual includes the bond's oscillating part, r_osc = (K + V_2t + rho_inf [e^{beta(phi-phi_inf)^2} - e^{beta(phi_min-phi_inf)^2}])/rho:
+ 1%: 3.10e-6, 3.28e-6, 3.35e-6, 3.39e-6, 3.39e-6 (m/H 50-800); 10%: 6.68e-4, 7.38e-4, 7.28e-4, 7.36e-4, 7.35e-4; 50%: 0.203, 0.205, 0.205, 0.203, 0.204 — converged to ~2% from m/H ~ 100.
+ (The full bond energy would also count the static bath offset, which decays with the inflaton, not the modulus: r_tot 1.07e-2 at 10% — not the modulus residual.)
+## D2605b (CORRECTION) — the D2605 residuals used r1 at m/H = 100: they lie within ~10-15% of the converged r_osc (2.87e-6 vs 3.39e-6; 8.03e-4 vs 7.35e-4; 0.196 vs 0.204); every D2605 pass/fail stands.
+## D2612a — STOPPED and superseded: its curve used r1 at m/H = 50 (biased up to ~45% at 1% misalignment). The package redoes it as D2614 with r_osc at m/H = 200.
+Package defaults now: MH_STOP = 200, residual = r_osc. Field tree: volume, volume_release, reheating -> 'built' (validation pending D2614).

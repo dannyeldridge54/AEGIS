@@ -3,7 +3,7 @@ import math
 import numpy as np
 from .. import solvers
 from . import volume as Vm
-MH_STOP = 20.0
+MH_STOP = 200.0   # D2613: residual converges from m/H ~ 100 (r_osc); 20 was too early
 def run(mu, delta, beta=1.5, k=1.0, N0=-1.0, method='Radau', rtol=1e-9):
     pinf = Vm.PHI_MIN + math.sqrt(2/3)*delta
     s = lambda N: 0.0 if N < 0 else (N*N/(2*k) if N <= k else N - k/2); w = lambda N: -1.0 if N < 0 else -1.0 + min(1.0, N/k)
@@ -22,5 +22,5 @@ def run(mu, delta, beta=1.5, k=1.0, N0=-1.0, method='Radau', rtol=1e-9):
     last = N > N[0] + 0.9*(N[-1] - N[0])
     win = (Hh <= 3*mu) & (Hh >= mu/3)
     corr = float(np.corrcoef(np.gradient(rphi[win], N[win]), np.gradient(Eb[win], N[win]))[0, 1]) if win.sum() > 10 else float('nan')
-    return dict(r1=float(rphi[-1]/(3*H2[-1])), held=bool(F.max() < Vm.PHI_BARRIER) and abs(np.mean(F[last]) - Vm.PHI_MIN)/math.sqrt(2/3) < 0.01,
+    return dict(r1=float(rphi[-1]/(3*H2[-1])), r_tot=float((rphi[-1] + Eb[-1])/(3*H2[-1])), r_osc=float((rphi[-1] + ri[-1]*(e[-1] - math.exp(beta*(Vm.PHI_MIN - pinf)**2)))/(3*H2[-1])), held=bool(F.max() < Vm.PHI_BARRIER) and abs(np.mean(F[last]) - Vm.PHI_MIN)/math.sqrt(2/3) < 0.01,
                 rho_inf=float(ri[-1]*e[-1]), rho_phi=float(rphi[-1]), H=float(Hh[-1]), mirror=corr, N_end=float(N[-1]), nfev=int(sol.nfev), status=int(sol.status))

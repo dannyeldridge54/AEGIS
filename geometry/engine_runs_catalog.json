@@ -570,10 +570,11 @@
    "lock": "field_tests/rules/PREREG_D2605_FLIPFLOP_ENGINE.md",
    "script": "tools/bridge/flipflop_d2605.py",
    "results": [
-    "field_tests/results/d2605_flipflop.json"
+    "field_tests/results/d2605_flipflop.json",
+    "field_tests/results/d2605_table.csv"
    ],
    "verdict": "RUNNING",
-   "hash": "3a64768cb0c5"
+   "hash": "d71c75a153e8"
   },
   {
    "id": "D2608",
