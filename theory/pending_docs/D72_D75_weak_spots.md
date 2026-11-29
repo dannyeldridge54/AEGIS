@@ -26030,3 +26030,41 @@ In every case the minimum lies BELOW the value at infinity. Verdict by the lock 
 - A single size modulus; the dark cycle would be a second copy with its own h.
 **Status.** Ledger rows 9-10 and checklist row C21: a container candidate that PASSES its test now exists (same function on the size's lattice), next to
 the racetrack candidates that failed during inflation. Term 12: OPEN -> "candidate (postulate) with a locked pass; size scale mismatch open".
+
+## D2395 (28 Nov 2026) — The same-function container: lensing, what the fits need, and the first derivation (the container lemma) — lemma PASS [CENTRE; COMPUTED under PREREG_D2395, one run, all predictions derived by hand before the lock (disclosed); record lines 17341-17362, 18313, 20311-20321, 20484-20491 re-read; no search]
+**1. LENS — where it sits in the pattern.** One function, now on three kinds of torus variable, each with its own lattice and two knots:
+| variable | job | direction | where it ends |
+| the coupling S | first use: inflation | forward, from its point at infinity | rho |
+| the thread | second use: dark energy | in reverse | i (for the data sets that prefer it) |
+| each size T | the container | pushed outward by any energy present, pulled back by the function | its own knot, where its energy is zero |
+The sizes meet the other two only through one universal fact (energy dilutes as 1/size^3). That is D2367's rule with nothing added.
+A fact from v4 that fits and was not used before: in the lattice's natural units (cycle size divided by its group number) the visible and the dark
+cycle are EQUAL: 20.15/6 = 40.3/12 = 3.36 — v4 imposed that as a rule ("twice the size for twice the group", D1812). In the same-function picture two
+identical copies give identical sizes automatically. [observation; the value 3.36 itself is not explained — see 2.]
+**2. FITS — what changes and what is owed (from the record; nothing refitted here).**
+- Untouched: everything from the first use (n_s, r, running; the plateau coefficient does not involve the sizes), the neutrino and lepton rows, the
+  dark-matter mass, the forward lock D2343.
+- Changes: after inflation the size sits at its knot (about 1), not at 20. Our own record already met this case and named it: line 20491, "the visible
+  gauge coupling would come mostly from 9S — the 'f_vis ~ S' mutation, so alpha_G = 1/28 and the whole gauge chain must be recomputed". The
+  data-fixed value is 1/28.9 (D1767). So on its face the unified coupling survives (3% from the data value), by that note's own number — NOT
+  re-derived here; its normalisation was the subject of the D1757a correction and must be checked before use.
+- Gaugino masses: v4 took the visible cycle to be the one held by a condensate, which feeds the gluino and wino (line 20321). A size sitting at a
+  zero-energy knot of its own function carries no such term, leaving the loop-induced values the record lists: wino 0.69 TeV (unchanged), gluino 5.67 TeV
+  (was 4.93), bino 2.33 TeV (line 18313). The wino — one of our three distinctive numbers — does not move.
+- Owed, as ONE locked refit: the gauge chain (alpha_s, the unification scale, proton lifetime) in the "coupling mostly from 9S" version, with the
+  threshold of term 11 unchanged; then the fit card of D2339 again. Not run tonight: it needs the engine's switch for that version identified first.
+- The size scale: lattice units put the cycles at 3.36 today in v4; the same-function container puts them at ~1 after inflation. During inflation
+  it gives 3.36 for a size-potential height of about 0.1 of the inflation height (D2394 table: 3.75 / 3.11 at 0.1). So 3.36 is natural DURING inflation
+  and wrong AFTER it, unless the gauge coupling no longer needs the large size — which is what the previous bullet says. Consistent, not yet shown.
+**3. DERIVATION started — the container lemma (checked, PASS).**
+Far from its knots F = 1 - c(s)/y^(2s-1), and energy dilutes as (y0/y)^3. Hence:
+ (a) source power 3/2: restoring force ~ 1/y^3 against 1/y^4 — CONFINING for every strength h > 0; minimum at y* = 3 y0^3/(2 c h) for small h.
+     Check: predicted 20.55 and 13.35; run (D2394) 21.00 and 13.98 — within 2.1% and 4.5%.
+ (b) source power 2: both forces ~ 1/y^4 — confining only above a critical strength h = y0^3/c(2) = 0.191. Check: outward at h = 0.01, inward at h = 1. Yes.
+ (c) source power 5/2: restoring force falls faster — NOT confining far out for any strength. Check: outward at every tested size. Yes.
+**So the container exists unconditionally only for the source power 3/2** — the same 3/2 that the literature attaches to the coupling's leading
+correction (D2372) and that fixes r. One number now does three jobs: it shapes the plateau, it sets r, and it closes the container. The lemma is ours
+and elementary; it rests on K = -3 ln(size) for the dilution law and on the postulate that the size's potential is the same function.
+**Next derivations, in order:** (i) the size's own space is the same negatively curved surface only if its kinetic term is -3 ln, not -ln: redo
+D2369's uniqueness argument with that weight and see whether the forced function has power 3/2 in the size's canonical variable; (ii) the refit of
+item 2; (iii) two sizes at once (visible and dark) with the coupling rolling — one dynamical run through the hand-over.

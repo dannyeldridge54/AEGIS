@@ -166,3 +166,11 @@ The function is a sum over single strings, one per lattice point: E(S, 3/2) = Σ
 | 7 The lattice | all strings at once | identity |
 | 8 The single string | one lattice point; at the source, the fundamental string alone | identity |
 | Container | the sizes held around all of it | racetracks fail during the first use; **candidate that passes (D2394, locked): the same function on the size's own lattice** — no runaway at any strength, heavy for strength ≥ 0.1 of the inflation height, continuous hand-over; a postulate; holds sizes at order one, not v4's 20 and 40 |
+
+## 8. The same-function container: what is shown, what the fits need, what is being derived (D2394, D2395)
+
+- **Shown (locked):** with the same function on the size's own lattice the size cannot run away at any strength; it is heavy during inflation for strengths ≥ 0.1 of the inflation height; the hand-over at the end of inflation is continuous.
+- **Container lemma (locked, ours):** this works unconditionally only for the source power 3/2. For power 2 it needs a minimum strength (0.19); for 5/2 it fails far out. So the one number 3/2 shapes the plateau, sets r, and closes the container.
+- **Fits:** inflation, neutrinos, leptons, dark matter and the forward lock are untouched. The size ends at its knot (≈ 1) instead of 20, which is the case our record already named "the gauge coupling comes mostly from 9S" (unified coupling 1/28 against the data-fixed 1/28.9 by that note's own number — to be re-derived). Wino unchanged at 0.69 TeV; gluino 5.67 TeV instead of 4.93. One locked refit of the gauge chain is owed.
+- **Postulate, not derived:** that the size's potential is this function.
+- **Being derived next:** the uniqueness argument for the size's own space; the refit; both sizes with the coupling rolling through the hand-over.
