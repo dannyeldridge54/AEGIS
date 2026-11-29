@@ -27187,3 +27187,18 @@ would be a constant factor, not a change of shape; but it moves the needed P.
 **Status.** D2456's open item (1) stays open; next cheap step is a textbook source (Ibanez-Uranga ch. 10, or Blumenhagen-Kors-Lust-Stieberger review) for the
 absolute normalisation.
 Sources: arXiv:0902.1694.
+
+## D2458 (29 Nov 2026, pp) — S-to-y normalisation, third try: the Kähler form matches but cannot fix the scale; the question sharpens to "which S" [CENTRE, LITERATURE + reasoning; 1 search + 2 fetches; partial]
+**Source.** hep-th/0610327 (Blumenhagen-Körs-Lüst-Stieberger review): eq. 2.114 / 2.205, kappa_4^2 K = -ln(S + Sbar) - sum ln(T + Tbar) - sum ln(U + Ubar) on
+toroidal orbifolds, S "involves the dilaton"; eq. 2.105 gauge term -(1/8) Re f F F; eq. 2.49 D9 coupling g^-2 = mu_9 (2 pi alpha')^2 e^(-Phi). The fetches did
+not reach the D6 gauge-coupling section (3.1.6).
+**What it settles.** Our u = ln y with canonical u / sqrt2 is exactly the kinetic term of K = -ln(S + Sbar): so our y has the right Kähler form to be an S.
+**What it cannot settle.** K = -ln(S + Sbar) is unchanged (up to a Kähler shift) under S -> c S, so the Kähler form never fixes the scale; only the modular
+symmetry (ours: SL(2,Z) on tau = C0 + i e^(-phi), the 10D axio-dilaton) or the gauge coupling convention does.
+**Sharpened question (reasoning, standard facts from memory, flagged).** Which S multiplies P depends on the dual picture: (a) IIB D3 / magnetised D7
+(0804.3229, the basis of D2428): the flux term multiplies the 10D tau, whose scale our modular symmetry fixes, and 4 pi / g^2 = Re f; (b) IIA D6 on Z6' or its
+full T-dual IIB D9 / D5 (1109.3192, 0902.1694): the S is the 4D dilaton ~ e^(-phi_4) / sqrt(r1 r2 r3), not modular in the same way. v4 uses Z6' IIA SM-like
+stacks (D2453) AND a modular 10D tau (our E(S, 3/2)) — the two need a common frame before P can be read. This is the real open item behind D2455-D2457.
+**Status.** Term 12 CONDITIONAL; open item renamed: "the frame in which our modular y is the S of the hidden stack's f". Next step: a source treating Z6'
+(or T6/Z6-II) in the IIB frame with D7/D3 and the 10D axio-dilaton, or an S-duality-covariant f.
+Sources: hep-th/0610327.
