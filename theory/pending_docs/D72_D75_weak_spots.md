@@ -27275,3 +27275,20 @@ z6p.bulk); eq. 2.4 intersection form (matches z6p.BULK); Pi_frac = (1/2) Pi_bulk
 Not reached: the SUSY equality / inequality and the definition of varrho. The TeX source used in D2147 is no longer on disk (session container). D2461's
 factor-2 flag stays open; cheapest fix is the TeX source again (a download — needs Danny's OK) or a targeted fetch further into the page.
 Sources: ar5iv.arxiv.org/html/0708.2285.
+
+## D2461a (29 Nov 2026) — correction to D2461's tool flag: the builder's SUSY line is right; the published varrho is 1/2, not 1/4 [CENTRE, LITERATURE + RECORD]
+0708.2285 sec. 2.4, eq. 2.9 (ar5iv, chars 300-400k): ABa/b, BAa/b: (1/(2 varrho))(P - Q) - (U + V + b(P + Q)) = 0; inequality (P + Q) - (2 varrho/3)(V - U + b(Q - P)) > 0;
+varrho defined by R2/R1 = 2 varrho / sqrt3. With b = 0 this is exactly z6p.susy_ABa. The "varrho = 1/4" came from the summariser read in D2146 (line ~21897) and
+was already superseded in the record by the TeX-source result (D2147, D2148: "all SUSY at varrho = 1/2"). D2461's flag is withdrawn; its shape-part numbers
+(hidden stack e: 0 | 4.0) stand. Lesson (third time tonight): grep the record, including the later lines, before flagging.
+
+## D2463 (29 Nov 2026, pp) — where visible SUSY wants the rolling shape: tau_3 = i sqrt3 (or i/sqrt3), not at our knots [CENTRE, LITERATURE (eq. 2.9) + arithmetic in code; 1 fetch]
+**Arithmetic.** Stack b (SU(2)), bulk (3, 0, 3, 0): SUSY needs varrho = (P - Q)/(2(U + V)) = 1/2, so R2/R1 = 2 varrho / sqrt3 = 0.577 on T3; the shape tau_3 = i R2/R1
+(rectangular, b = 0) is i/sqrt3, equivalent under tau -> -1/tau to i sqrt3 (y = 1.732). Our knots: rho (y = 0.866) and i (y = 1).
+**Reading.** If v4's single rolling shape (D2460a) is this T3 shape, the visible SU(2) stack is supersymmetric only at y = sqrt3, which is neither knot — so at our
+vacuum (a knot) stack b carries a non-zero D-term / angle mismatch, a SUSY-breaking energy in the vacuum, not only during the roll [reasoning; the size of that
+term is not computed; the identification of our tau with the T3 shape and the -1/tau map are readings].
+**Ways out (not checked).** (i) a different visible model in the D2147-D2152 family whose SU(2) stack has U + V = 0 (SUSY for any varrho), as stacks a, c, d, e do;
+(ii) the rolling shape is not the T3 one; (iii) a Fayet-Iliopoulos term cancelled by a charged field vev. (i) is a scan our builder can do (D2152 survivors).
+**Status.** New tension for v4: "visible SUSY pins the rolling shape at y = sqrt3". Term 12 unchanged (CONDITIONAL).
+Sources: ar5iv.arxiv.org/html/0708.2285 (eq. 2.9).
