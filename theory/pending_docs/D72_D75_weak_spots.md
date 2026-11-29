@@ -28065,3 +28065,16 @@ share (+8 for a U(4) with g = 1) = 112 [sign convention as D2521; allowed]. K-th
 (4, 4bar_h) states, ~|(3-1)(-3+1)| = 4 (and more from the mirror) [index formula from memory] — visible-hidden exotics. In directions 2 or 3 it shares one torus with the visible stack; whether those crossings are
 chiral depends on the flux on the shared torus. Placing the hidden stack so that every visible-hidden crossing is non-chiral (zero flux difference on each shared torus) is the remaining construction problem.
 Sources: arXiv:hep-th/0412150, arXiv:hep-th/0406092.
+
+## D2525 (29 Nov 2026, pp — V3, the hidden stack) — placing the hidden SU(4): in direction 1 beside the visible U(4) every crossing is non-chiral or vector-like, so the switch can stay a pure condensate [CENTRE, ARITHMETIC (index formula validated on the published model) + reading]
+Index I_ab = prod_k (n_a m_b - m_a n_b) (per torus: n = flux, m = wrapping, hep-th/0412150's convention; formula from memory) — VALIDATED on the paper's own spectrum: D7_1-D7_2 = 3, D7_1-D7_3 = -3 (the three
+left- and right-handed generations), D7_2-D7_3 = 0 (the Higgs pair comes from a non-chiral N = 2 sector, as the paper says). Hidden U(4) with flux (1, 1) (S-coefficient 1, a kappa = pi), crossings (with h, with its mirror h'):
+| hidden placed in | vs U(4)_vis | vs SU(2) (D7_2) | vs SU(2) (D7_3) |
+| direction 1 (beside U(4)_vis) | (0, 0) | (-1, +1) | (+1, -1) |
+| direction 2 | (2, 4) | (0, 0) | (+1, -1) |
+| direction 3 | (-4, -2) | (+1, -1) | (0, 0) |
+**Reading.** Directions 2 and 3 give CHIRAL (4_vis, 4bar_h) exotics (2-4 copies): excluded. Direction 1: zero index with the visible U(4) (parallel on T1; separating them on T1 makes the N = 2 states massive), and
+with each SU(2) the brane and its mirror cross with opposite index (-1, +1). Since the SU(2)s are Sp stacks (their own images) and h, h' make one U(4)_h, the two crossings give (2, 4_h) + (2, 4bar_h): a VECTOR-LIKE
+pair [reading: the Sp/image bookkeeping is from memory], which can be massive. Then below that mass the hidden SU(4) is pure super-Yang-Mills and condenses as term 12 needs (a kappa = pi). The D7_1 tadpole:
+visible -8 + hidden -8 = -16 of -32 -> 8 unfluxed fillers (D2524 arithmetic). **V3 status: a consistent placement exists at the level checked** (SUSY, tadpoles, chirality); K-theory, hypercharge and the
+masses of the vector-like pairs not checked.
