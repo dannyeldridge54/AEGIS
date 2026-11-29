@@ -27370,3 +27370,16 @@ hidden sector ~25x steeper-coupled than the visible one, which this class does n
 **Status.** C10 TENSION stands, now with an engine count. Remaining ways out: (b) a hidden coupling that grows with y another way (twisted moduli, threshold
 corrections), (c) a switch-on not from a gauge condensate (e.g. a D-brane instanton with its own cycle, or the visible D-term of D2463 itself), or (d) a different
 visible class where SU(3) has zero slope (escapes D2467 entirely; none in this sample).
+
+## D2469 (29 Nov 2026, pp) — the two other switch-on routes, estimated: instanton is 4x worse; threshold needs a near-zero tree hidden coupling [CENTRE, ESTIMATE in code; no search]
+Both requirements (D2467/D2468, amplitude A = 0 premise of D2428 kept): at the end of inflation the switch-on energy factor is exp(-a kappa y_end) with the stated
+rate, so the exponent and its y-slope are both fixed.
+- **(c) D-brane (E2) instanton instead of a condensate.** Energy ~ exp(-2 S_E2), S_E2 = 2 pi / alpha_E (no 1/h^vee): 1/alpha_E(end) = a kappa y_end / (4 pi) =
+  0.90 (pi) to 1.15 (4); slope ratio to SU(3) 0.009-0.014 — about h^vee = 4 times harder than the condensate. Worse, not a way out.
+- **(b) one-loop threshold slope.** If a hidden stack has zero tree slope (shape-free cycle such as (1,1,0,0)), its y-dependence comes from the threshold
+  ~ (b_h/4 pi) ln(y |eta(iy)|^4), whose large-y slope is ~ b_h / 12 [eta asymptotics from memory; N=2-sector coefficient b_h, sign not fixed here]. Needed slope
+  d(1/alpha_h)/dy = 1.00-1.27, i.e. |b_h| ~ 12-15, AND a tree 1/alpha_h near zero at the end (the A = 0 premise) — but a shape-free hidden cycle's tree coupling is
+  its S-part, of the same order as the visible ones (~20+). So the threshold route gives the right slope only for a large N=2 beta coefficient and fails the
+  amplitude unless the hidden tree coupling is tiny.
+**Status.** Of the four ways out of D2468, (b) and (c) look closed by estimate; left: (d) a visible class with a zero-slope SU(3) (then D2467's premise fails), and
+a switch-on from the visible SU(2) D-term (D2463) itself. Term 12 on Z6': TENSION, strengthened.
