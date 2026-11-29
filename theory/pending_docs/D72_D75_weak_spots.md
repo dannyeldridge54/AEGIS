@@ -27480,3 +27480,10 @@ cycle 3(rho3 - rho4), b-independent. At b = 1/2 row 1 has integer (n3, m3) = (2,
 Not reached: the bulk tadpole equations and the tilted-torus wrapping rule (sec. 2.2-2.3 beyond 300k? or earlier). The builder's O6 normalisation (stored doubled) must be
 re-derived for b = 1/2 before any ABb scan — a guessed tadpole would make the scan meaningless, so no scan this cycle.
 Next: one fetch for the tadpole section, then an ABb builder with its own positive control (a published ABb model, if 0708.2285 lists one).
+
+## D2477 (29 Nov 2026, pp) — ABb builder inputs complete at the bulk level: tadpoles (eq. 2.7) and the tilted wrapping rule [CENTRE, LITERATURE; 2 fetches]
+0708.2285 eq. 2.7 (bulk): ABa/b: sum_a N_a (P_a + Q_a) = 8 and sum_a N_a (U_a - V_a + b(P_a - Q_a)) = 3 * 8 (1 - b) (BA: factor 1); AAa/b: sum N(2P + Q) = 8,
+sum N(-V - bQ) = 8(1 - b); BBa/b: sum N(P + 2Q) = 24, sum N(U + bP) = 8(1 - b). Eq. 2.8: exceptional sums = 0 (ABa/b: delta_1 = d1 - e1, delta_2 = d2 - e2 + 2b(e2 - e3),
+..., full list in the fetch). Tilted rule: M3 = (m3 + b n3)/(1 - b), i.e. M3 = 2 m3 + n3 at b = 1/2; table 8 relates P, Q, U, V to wrapping numbers for (n1, m1) = (odd, odd).
+At b = 0 the ABa bulk pair is (P + Q) = 8 and (U - V) = 24 — consistent with the builder's O6_ABa = rho1 + rho2 + 3(rho3 - rho4) up to its doubled storage.
+Status: an ABb builder now needs only the exceptional-cycle tables at b = 1/2 (table 5 analogues) and a positive control. Not built this cycle.
