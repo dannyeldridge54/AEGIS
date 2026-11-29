@@ -27147,3 +27147,18 @@ orbifold; its hidden sector is forced to be small (rank <= 3), which kills the d
 S-coefficient). Owed: (a) pick one concrete model from that class with a rank-3 hidden stack and write its wrapping numbers; (b) the IIA-IIB map of its hidden
 gauge coupling to read the S-coefficient; (c) re-home the dark sector (thread carrier, dark photon, dark matter's 12.8 GeV) without SU(12).
 Sources: arXiv:0705.0646, arXiv:0806.3039.
+
+## D2455 (29 Nov 2026, pp) — the S-coefficient of a hidden SO/Sp(6) stack on Z6': a quarter per unit of wrapping, so a kappa = pi P / 4 [CENTRE, LITERATURE + arithmetic in code; 1 search + 1 fetch]
+**Gap.** D2453 left open whether the largest allowed hidden group gives a kappa = pi (one unit of S) or less, the deciding number for term 12's switch-on.
+**Source.** arXiv:1109.3192 (Honecker, gauge kinetic functions on toroidal orbifolds incl. Z6'), eq. 18: 4 pi / g^2 = (1 / (2 sqrt2 k_a c_a)) (M_Pl / M_s)
+prod_i sqrt(V_aa^(i)), with k_a = 1 for SU(N), 2 for SO/Sp ("reduced by the factor one-half" since the orientifold image is not separate) and c_a = 1 bulk,
+2 fractional. The fetch did not reach section 3.1 (the S and U_i split of f_a); reading the S-part as the bulk wrapping product P = |n1 n2 n3| times
+1 / (k_a c_a) is MINE, the standard form, not quoted.
+**Arithmetic (in code).** With D2428's a kappa = 4 pi m / h^vee, m = P / (k c) = P / 4 for a fractional SO/Sp stack, and h^vee = 4 for SO(6) / Sp(6):
+a kappa = pi P / 4. P = 1: 0.785; 2: 1.571; 3: 2.356; 4: 3.142; 5: 3.927; 6: 4.712. The passing window 2-4 (D2443, D2448) needs P = 3, 4 or 5.
+**What it changes.** The halving I flagged as "not checked" in D2453 is real, and fractional branes (the ones Z6' SM-like models use) halve it again. So one unit
+of wrapping is NOT enough: a kappa = pi needs P = 4, and pi/2 (also under test in D2454) is P = 2. Whether a rank-3 hidden stack with P = 3-5 exists in the
+Gmeiner-Honecker class is now the concrete question (needs their wrapping-number tables).
+**Status.** Term 12 stays CONDITIONAL, with a sharper condition: hidden SO/Sp(6), fractional, bulk wrapping product 3-5, and its S-coefficient to be confirmed from
+section 3.1 of 1109.3192. D2454 (running) maps onto P = 4 and P = 2.
+Sources: arXiv:1109.3192.
