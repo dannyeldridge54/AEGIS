@@ -28085,3 +28085,13 @@ Probes and sums (brane + mirror, mirror = m -> -m): D3: 0; D9: 80 (U(4)_vis 72 +
 V3 now: SUSY, tadpoles (with fillers), chirality (3 generations, no chiral exotics), K-theory parity all satisfied at the level checked. Left in V3: hypercharge — the published model is Pati-Salam-like,
 U(4) x SU(2) x SU(2), so reaching the Standard Model needs U(4) -> U(3) x U(1) (splitting the stack by a Wilson line / position on T1, the standard move [from memory]) and a massless B - L / Y combination;
 and the masses of D2525's vector-like pairs.
+
+## D2527 (29 Nov 2026, pp — V3, hypercharge) — splitting U(4) -> U(3)_a x U(1)_d by moving one brane on T1: B - L = Q_a/3 - Q_d stays massless automatically, and hypercharge Y = (B - L)/2 + T3_R is massless [CENTRE, REASONING on the published geometry; standard mechanism from memory, flagged]
+Geometry: the visible U(4) stack is D7_1 — a POINT on T1 — so moving one of its four branes to another point on T1 splits U(4) -> U(3)_a x U(1)_d with the SAME wrapping and flux (n, m) on T2, T3 for a and d; the
+a-d strings (the Pati-Salam leptoquark bosons) get masses ~ separation x M_s^2 [standard]. The two SU(2)s are Sp(2) stacks (their own images): no U(1)s.
+Massless U(1)s: a U(1) combination sum_a c_a Q_a stays massless iff its couplings to every RR axion cancel; each coupling is c_a N_a x (a geometric factor fixed by the stack's (n, m)) [GS mechanism, from memory]. Because a and d
+have identical (n, m), every coupling of B - L = (1/3) Q_a - Q_d is (1/3)(3) - (1)(1) = 0 times the same factor: **B - L is massless for every RR field**, whatever the factors are. The orthogonal combination
+(Q_a + Q_d, baryon + lepton number) is the anomalous, massive one. Then Y = (B - L)/2 + T3_R (T3_R from SU(2)_R) is massless: **hypercharge PASS** (structural). B - L is then broken at the heavy-neutrino
+scale by the N_R sector (v5's seesaw, M_N ~ 4e11-1e12 GeV) — consistent [reading].
+**V3 standing:** SUSY, tadpoles (fillers), 3 chiral generations, no chiral exotics, K-theory parity, massless hypercharge — all satisfied at the level checked. Remaining in V3: the masses of D2525's vector-like (2, 4_h)
+pairs (need a superpotential term or a Wilson line; not shown) and a full spectrum count of the N = 2 / adjoint sectors (the paper's untwisted adjoints C_j). V3 -> CONDITIONAL-PASS.
