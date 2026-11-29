@@ -28615,3 +28615,8 @@ engine already scores: (1) sound = the acoustic waves of the photon-baryon plasm
 (3) radiation = neutrinos + dark/negative-space radiation (N_eff, D2564); (4) electricity = the electromagnetic U(1) after electroweak breaking (alpha, hypercharge massless D2527); (5) open —
 candidates: matter/gravity (structure growth) or the dark ring. Related: the project's existing FIVE_RING_ENGINE_DESIGN (R1 SERAPIS-E, R2 Weave, R3 late thread, R4 matter, R5 bridges &
 negative space). Test to lock later: the inflaton's decay branching into these channels at reheating (does the model's split give five distinct, separately-conserved channels?).
+
+## H-D2573 (29 Nov 2026, HYPOTHESIS — Danny 09:48; not tested) — the dark photon moves through negative space in the opposite direction and is fractal: every choice made here fractures the opposite way in the quantum field, making breaks in space-time — the timeline in the centre (like a tree) fractures out to all the ending threads
+Placement: this is the record's O7 row ("other universes, timelines, negative-space readings": X, typicality test defined) — a branching-history picture (cf. many-worlds decoherence trees).
+Links to the engines: the dark photon's link to negative space (D2564) and the s <-> 1-s mirror (D2567: the mirror side converges in 2 layers) are its nearest computed pieces; the "13 there ->
+13 on the other side" remark (09:48) fits the mirror rule (equal counts across the mirror). Nothing here is testable by the current engines; kept as a hypothesis.
