@@ -27413,3 +27413,15 @@ parts and xi(theta, M_s) are still not quoted — D2470 stays an order-of-magnit
 D-term besides the level-3 SUSY vacuum: Higgsing of stack b's U(1) by b-c / b-d states. Whether those are the Higgs doublets (EW broken at M_s) or other states
 needs the spectrum.
 Sources: hep-th/0409284.
+
+## D2472 (29 Nov 2026) — Danny's suggestion: the SU(2) SUSY point is where the geometry changes — a wall the roll crosses [CENTRE, IDEA + arithmetic from D2470; HYPOTHESIS]
+Danny (05:29): "Wouldn't it be where the geometry changes." Reading: the point where stack b's phase theta crosses zero is a wall of marginal stability in the shape
+space — on one side b and a partner stay separate branes (FI of one sign, broken SUSY), on the other they can recombine into ONE smooth cycle (D2471, the singular
+transition): the brane geometry and the gauge group change there. From D2470's table in the y = R1/R2 reading, theta = +0.75 at y_end = 3.60, 0 at y = sqrt3,
+-0.29 at rho: the roll crosses the wall at y = sqrt3, AFTER inflation ends and before the knot. (In the y = R2/R1 reading theta stays negative on [0.866, 3.6]
+and the wall at 0.577 is not crossed — the convention decides; not settled.)
+Why it matters: term 12 wants something to switch on right at the end of the roll (D2424 ramp centred at y_end); a geometry change at a wall is a switch, not a
+slow exponential — so the switch-on might be the recombination itself rather than a hidden condensate (escaping D2467-D2469), and the vacuum would sit at the
+wall (y = sqrt3 = the level-3 Fricke point, D2466) rather than at rho.
+Owed: settle the y convention; the spectrum of b-c / b-d states that recombine (Higgs or not); a locked toy run with a step/kink at y = sqrt3 in place of the
+exp ramp. HYPOTHESIS, not a result.
