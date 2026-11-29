@@ -27219,3 +27219,21 @@ stacks in the same IIB D3/D7 frame (a different orientifold projection), or a mi
 **Status.** Term 12 CONDITIONAL; the condition is now a choice of frame, with a clean prediction in the D3 frame: a kappa = pi (or pi/2), fixed by group theory
 alone. D2454 (running) decides which of the two passes.
 Sources: hep-th/0406092.
+
+## D2460 (29 Nov 2026, pp) — the IIB O3/O7 frame on Z6-II exists in print, but there 3-form flux FIXES S — a direct tension with our rolling S [CENTRE, LITERATURE; 1 search + 1 fetch; excerpt-limited]
+**Source.** hep-th/0609013 (Lüst-Reffert-Scheidegger-Schulgin-Stieberger, moduli stabilisation in IIB orientifolds II): treats T6/Z6-II as an O3/O7 orientifold
+(sec. 2.1, eq. 2.2); untwisted h11 = 3, h21 = 1, twisted 22-32 / 0-10 by lattice (table 3); (h11+, h11-) = (19,6), (23,6), (21,8), (25,8) (table 4); O7 charge
+cancelled by 8 D7s per fixed divisor, each an SO(8) (sec. 5.1); D7 condensates go as e^(-T/b), b_SU(M) = M / 2 pi (sec. 2.2) — on the Kähler modulus T, not S;
+SO/Sp stacks need a modified treatment (sec. 3); the resolved Z6 orbifold has all moduli fixed by "a combination of fluxes and racetrack superpotential"
+(abstract). The Z6-II-specific sections 5.3-5.4 were past the excerpt.
+**What it says for us.**
+1. Positive: v4's orbifold has a published IIB O3/O7 version with flux + racetrack stabilisation — a home for "racetrack + flux" in the same frame where S is
+   the modular tau (D2459).
+2. **Tension (new, important):** in that frame the flux superpotential W0 = int G3 ^ Omega fixes S and the complex structure at tree level (eq. 2.14). Our model
+   ROLLS S (y from the cusp to the knot) during inflation. A flux-fixed S cannot roll. Either the fluxes that fix S are absent or switched off during the roll
+   (and v4's racetrack fixes S at s* instead), or the rolling field is not the IIB tau. Not resolved; carried.
+3. D7 condensates sit on T, so in this frame our switch-on (exp(-a kappa y)) needs magnetised D7s (S-term from flux, D2459) or D3s; the O7 SO(8) stacks
+   (h^vee = 6) would give a kappa = 4 pi / 6 = 2.09 if they coupled to S with unit coefficient — inside the window, but they couple to T [arithmetic; reading].
+**Status.** Term 12 CONDITIONAL; new carried tension T-S: "flux fixes S in the IIB Z6-II frame where S is modular". This bears on the whole rolling-S premise of
+v4, not just term 12 — added to the open list.
+Sources: hep-th/0609013.
