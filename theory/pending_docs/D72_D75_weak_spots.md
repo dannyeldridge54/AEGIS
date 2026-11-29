@@ -26328,3 +26328,12 @@ tilt it outward at y = 60 — inflation as we run it does not start there. Open,
 INSIDE it gives our numbers or different ones.
 **Owed (one locked run):** the potential along the valley, computed this time: F'(y, t0(y)) for y from 1.5 to 200; position and height of the
 hump; e-folds, n_s and r for a start just inside it.
+
+## D2403a (29 Nov 2026) — addendum: the other two cases of the valley roll (same run, nothing rerun)
+| case | start t | after 400 e-folds | energy | share of motion in the size |
+| V (in the valley) | -2.44 | y = 310, t = -3.04 | 1.0005 | 0.5% |
+| L (inside the barrier) | -3.44 | y = 210, t = -4.74 | 1.0005 | 26% |
+| X (beyond the barrier) | -5.00 | y = 91, t = -6.60 | 1.0003 | 99% |
+All three move OUTWARD in the coupling and toward larger size; none ends. The energy sits just above 1 everywhere they go: on the per-volume
+function the plateau is approached from above at every size tried, not only in the valley. Verdict of D2403 (FAIL) unchanged. The hump question
+(where the potential turns over, and what a start inside it gives) stays the one owed run.

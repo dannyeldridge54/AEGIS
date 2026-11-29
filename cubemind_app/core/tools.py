@@ -1,0 +1,60 @@
+"""Numeric tools. Each tool = a fitter (the answer) + a tester (a second, independent way) + a tolerance. Code decides; no model is involved.
+Standard library only, so the packaged program needs nothing else."""
+import math
+
+def _K1(z, n=400, T=12.0):
+    """Modified Bessel K1 by its integral: K1(z) = int_0^inf exp(-z cosh t) cosh t dt (trapezoid)."""
+    h = T / n; s = 0.5 * math.exp(-z)
+    for k in range(1, n + 1):
+        c = math.cosh(k * h); e = -z * c
+        if e < -700: break
+        s += math.exp(e) * c
+    return s * h
+
+_Z3, _Z2 = 1.2020569031595942, math.pi ** 2 / 6
+def _sig(N): return sum(d ** -2.0 for d in range(1, N + 1) if N % d == 0)
+
+def E32(x, y, nmax=60):
+    """E(S,3/2), S = x + iy, by its Fourier series (the UFE's function)."""
+    s = 2 * _Z3 * y ** 1.5 + 4 * _Z2 * y ** -0.5
+    for N in range(1, nmax + 1):
+        a = 2 * math.pi * N * y
+        if a > 700: break
+        s += 16 * math.pi * math.sqrt(y) * N * _sig(N) * _K1(a) * math.cos(2 * math.pi * N * x)
+    return s
+
+def _inv(x, y): d = x * x + y * y; return -x / d, y / d   # S -> -1/S
+
+def _F(x, y, h=1e-4):
+    l = lambda a, b: math.log(E32(a, b)); u = math.log(y)
+    dx = (l(x + h, y) - l(x - h, y)) / (2 * h); du = (l(x, math.exp(u + h)) - l(x, math.exp(u - h))) / (2 * h)
+    return 4 / 9 * (y * y * dx * dx + du * du)
+
+TOOLS = {}
+def tool(name, tol, sweep):
+    def deco(pair): TOOLS[name] = {'fit': pair()[0], 'test': pair()[1], 'tol': tol, 'sweep': sweep}; return pair
+    return deco
+
+@tool('e32_invariance', 1e-9, lambda k: {'x': round(0.05 + 0.09 * (k % 10), 4), 'y': round(0.7 + 0.13 * (k % 17), 4)})
+def _e32():   # fitter: the function; tester: the same function at the mirrored point (must agree exactly: the lattice's symmetry)
+    return (lambda x, y: E32(x, y)), (lambda x, y: E32(*_inv(x, y)))
+
+@tool('plateau_coefficient', 2e-3, lambda k: {'y': 12.0 + (k % 9)})
+def _plateau():   # fitter: read the coefficient off the potential far out; tester: the closed form 16 zeta(2) / (3 zeta(3))
+    c = lambda y: (1 - _F(0.0, y)) * y * y          # approaches the coefficient like 1/y^2, so two distances remove the leading error
+    return (lambda y: (4 * c(2 * y) - c(y)) / 3), (lambda y: 16 * _Z2 / (3 * _Z3))
+
+@tool('zero_at_knots', 1e-10, lambda k: {'knot': 'rho' if k % 2 else 'i'})
+def _knots():     # fitter: the potential at the knot; tester: zero
+    P = {'rho': (0.5, math.sqrt(3) / 2), 'i': (0.0, 1.0)}
+    return (lambda knot: 1.0 + _F(*P[knot])), (lambda knot: 1.0)
+
+@tool('koide', 1e-4, lambda k: {'me': 0.51099895, 'mmu': 105.6583755, 'mtau': 1776.93})
+def _koide():     # fitter: Q from the three masses; tester: 2/3
+    return (lambda me, mmu, mtau: (me + mmu + mtau) / (math.sqrt(me) + math.sqrt(mmu) + math.sqrt(mtau)) ** 2), (lambda me, mmu, mtau: 2 / 3)
+
+def run(name, args):
+    """Returns (fit, test, verdict). PASS = fitter and tester agree within tolerance; VOID = they disagree (nothing may build on it)."""
+    t = TOOLS[name]; f = float(t['fit'](**args)); c = float(t['test'](**args))
+    ok = math.isfinite(f) and math.isfinite(c) and abs(f - c) <= t['tol'] * max(1.0, abs(c))
+    return f, c, 'PASS' if ok else 'VOID'

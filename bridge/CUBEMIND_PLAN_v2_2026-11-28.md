@@ -93,11 +93,8 @@ Stages 3 and 6 use no model at all. One model is loaded at a time; jobs for the 
 
 ## 5. The second version: engineering and documents ("CubeMind-E")
 
-Same centre, same ledger, different outer rings: **Design · Simulate · Document · Fund · Lab**. It takes over at stage 5 above.
-- **Fund** means drafts: grant and award applications written from the records, with every claim carrying its label. Danny reads, edits and
-  submits them himself; the machine never submits anything or creates accounts.
-- **Lab** means a plan on paper: equipment, materials, safety, cost, suppliers. Buying is Danny's step.
-- It ships only after the core version has passed its locked exam (blueprint step 8), so it never documents results the core has not checked.
+Same centre, same ledger, different outer rings: **Design · Simulate · Document · Lab**. It takes over at stage 5 above. Parked until the core
+program below is running on Danny's machine. (Funding and grant work removed from the plan at Danny's instruction, 28 Nov.)
 
 ## 6. Fitting the machine, and the phone
 
@@ -140,7 +137,7 @@ software, running code found online, putting new code live, and anything that se
 | 7 | Engine 2 (nuclear) moved onto the template | baseline passes; engine opens | none |
 | 8 | Phone page behind the guard | reachable from the phone on the tailnet, refused from outside | Tailscale sign-in is his |
 | 9 | Engines 3–7, one at a time, each only after its download list is approved | each baseline passes | approve each download list |
-| 10 | Stages 5–8 and CubeMind-E | one small design carried end to end (suggested: an RC filter from requirement to report) | review of the first report |
+| 10 | Stages 5–8 | one small design carried end to end (suggested: an RC filter from requirement to report) | review of the first report |
 
 ## 8. What is not settled
 - The card's memory (step 1 settles it).
@@ -193,7 +190,7 @@ scoped down to one light model.
 computing (small, exact baselines), then quantum chemistry, then energy transfer — unless Danny's next equation needs one of them sooner.
 The Field Machine plan's "fine-tune: LATER, pays in speed" is replaced by "after the locked exam, test a tuned adapter on reasoning questions".
 
-## 12. Fourth search pass (28 Nov, evening) — the forge idea, layered metals, the remaining engines, grants
+## 12. Fourth search pass (28 Nov, evening) — the forge idea, layered metals, the remaining engines
 
 | # | Finding (source) | Change to the plan | How we check it |
 |---|---|---|---|
@@ -201,13 +198,10 @@ The Field Machine plan's "fine-tune: LATER, pays in speed" is replaced by "after
 | 18 | **Layered and folded metals.** The technique is established (repeated roll-bonding for layers; several routes for graded structures) and the open problems the reviews name are scalable manufacture and stable interfaces. The one 2026 review that came up is marked RETRACTED on its own page, so nothing is taken from it | Postulate stays; its first catalogue rows must come from other reviews (a 2020 Nature Reviews Materials article and a copper–niobium layered-composite paper came up and are unread). The retraction is the reason for a standing rule: every catalogue source is checked for a retraction notice before its numbers enter | the miner's source check flags a retracted paper |
 | 19 | **Quantum chemistry engine, speed and accuracy on ordinary processors.** The fast tight-binding family (xTB) against full calculations: energy-gap error from about 0.09 eV to 1.5 eV depending on the molecule set and method; time per molecule from 15 seconds to about 27 minutes on 8 cores, against about 2.8 hours for the full calculation on larger molecules (arXiv 2505.09606; processors only, no graphics card needed) | Engine 7 uses the fast family for screening and a full calculation (PySCF) only for the few that pass — the same "cheap first, exact for the survivors" shape as the rest of the machine. Runs on the processor, so it does not compete with the language model for the card | hydrogen and water against exact reference energies; one gap against a published value |
 | 20 | **Energy-transfer engine, first tool confirmed.** CoolProp 8.1.0 (released 23 Nov 2026): MIT licence, Windows installers, about 11 MB (the package index page) | First row of the step-3 research page is filled: licence fine, size small. Cantera and the heat-transfer libraries still to check | steam-table points |
-| 21 | **Grants.** A study of US federal proposals: at NIH, proposals with more signs of AI-assisted writing were four percentage points more likely to be funded; at NSF no effect; in both, they were LESS distinctive — closer to what had already been funded (Northwestern, Aug 2026; no base rates or sample sizes in the article). A grant-search-and-drafting tool over 11.8 thousand US opportunities exists as a demo (GRAIL, IJCAI 2026; no evaluation, openness not stated) | The Fund ring's rule: the machine drafts the supporting sections (methods, numbers traced to records, budget tables), and the distinctive part — the idea and why it matters — is written from Danny's own words and marked so it is not smoothed away. Which programmes accept an individual without an institution is still unsearched and decides whether this ring is useful at all | none yet |
 
-**Standing after four passes.** Every part of the 28 Nov design now has at least one outside reference except three: which grant programmes an
-individual can apply to; tools for combustion and heat transfer beyond the first; and what sound adds in field-assisted processing. Nothing found
-contradicts the design; the two corrections so far are the tuning line (finding 14) and the place of graph memory (finding 9).
+**Standing after four passes.** Nothing found contradicts the design; the two corrections so far are the tuning line (finding 14) and the place of graph memory (finding 9).
 
-## 13. Fifth search pass (28 Nov, evening) — sound in the forge, the "own encoding" idea, an exam for the physics core, the Windows program, grants for individuals
+## 13. Fifth search pass (28 Nov, evening) — sound in the forge, the "own encoding" idea, an exam for the physics core, the Windows program
 
 | # | Finding (source) | Change to the plan | How we check it |
 |---|---|---|---|
@@ -215,18 +209,37 @@ contradicts the design; the two corrections so far are the tuning line (finding 
 | 23 | **"A different encoding instead of the usual one."** A model that reads raw bytes and LEARNS where to cut them into pieces, in nested stages (H-Net), beat a standard tokenised model at the same compute; a two-stage version matched a standard model twice its size; much more robust to noisy text; 3.6 times more data-efficient on DNA. Code and trained models are public (arXiv 2507.07955; sizes around a billion parameters and up; key efficiency numbers were past the part of the page I read) | Danny's idea of a nested, self-similar encoding has a working relative. Training one from nothing is beyond one graphics card, so this stays a LATER item — but it is the reference to read first, and a small one could be tried on our own notes once the rest runs | none yet |
 | 24 | **An exam for the physics core.** SymPyBench: 15,045 university physics problems, each with code that computes the right answer and with reworded and re-numbered variants. Open models: a 7B model got 16% fully right and stayed right across variants on only 6% of problem groups; 70B-class models 54–62% right, 28–38% consistent (arXiv 2512.05954; non-commercial licence; download link not on the page) | Two things. (a) It measures exactly the weakness our rule guards against — models that get one wording right and the next wrong — so "consistency across variants" becomes a score on our own locked exam: every exam question gets three variants. (b) It sets expectations: a 14B-class local model alone will be right well under half the time on physics; the tools and look-up must carry the rest | our exam reports exact-match AND consistency, with and without tools |
 | 25 | **The Windows program.** A common build: a small native window (Tauri) + a local Python service + the Python frozen into one program started alongside. Named traps: the default one-file build misses needed libraries; a busy port makes the service fail silently; if the service crashes the window stays up with nothing behind it; text-encoding crashes on Windows unless UTF-8 is forced; 5–10 seconds to start; models are fetched on first run, not packed in (one developer's write-up, not a study) | Step for the display: keep Ollama as the model service (already decided), freeze only our own Python, and add three things the write-up lacks — a health check, an automatic restart, and picking a free port instead of a fixed one | the display survives killing the service by hand |
-| 26 | **Grants an individual can apply for.** One listing site shows about 800 science-and-technology opportunities overall, but on its first page only 4 of 20 were open to individuals, and none of those four fits this work (the largest is an open-source AI programme aimed at developers and organisations). I did not find a clean list (the listing site, first page only) | Honest standing: unknown, leaning thin. The Fund ring is NOT worth building until a proper pass shows at least a handful of real programmes. That pass is its own task: prizes and fellowships for unaffiliated people, small-business research awards (which need a registered company), and private science funders | a table of at least five programmes with eligibility quoted from the programme's own page — or the ring is dropped |
 
-**Standing after five passes.** Two of Danny's own ideas now have direct published relatives (the forge: findings 17 and 22; the nested encoding:
-finding 23), and one has a published starting point well short of the goal (the grown crystal: finding 16). The weakest part of the plan is the
-funding ring. The firmest new instruction for the build is the exam design in finding 24.
+**Standing after five passes.** Two of Danny's own ideas have direct published relatives (the forge: findings 17 and 22; the nested encoding: finding 23), and one has a published starting point well short of the goal (the grown crystal: finding 16). The firmest new instruction for the build is the exam design in finding 24.
+
+## 14. BUILT (28 Nov, night): the one program — `cubemind_app/`
+
+Danny, 19:49–19:51: drop the grant material; stop researching the outer nodes; build just CubeMind as one .exe with the phone connection; a
+system that runs itself off numbers, with other models kept in the background and called only for certain tasks (language, text files, pictures);
+and one toolkit that holds the whole field and its subsets as saved items the model can use, learn from and be tested against.
+
+| Asked for | Built | State |
+|---|---|---|
+| Runs itself off numbers | `core/engine.py` + `core/tools.py`: take a job, compute, check a second way, PASS or VOID, fingerprint it; when idle it sets its own next points. No model is in this loop | tested |
+| Models in the background, called on demand | `core/oncall.py`: roles language / coder / vision / image; one at a time; loaded for the one request and released; a missing model is reported, never fatal; services must be on this computer | tested with stand-in models; never run against real Ollama here |
+| One toolkit for the whole field | `core/toolkit.py` + `core/field_pack.json`: 23 saved items across 9 subsets, each with standing, value, tool, prerequisites, source. It can look up, list what an item rests on, refuse to build on FAIL / OPEN / ASSUMED steps, re-check every item that has a tool, make quizzes, grade answers, and write a lesson text for a language model | tested; the pack is a first seed, not the full record |
+| Phone | `service/guard.py`, `service/server.py`, `ui/index.html`: Status, Ask, Approve; listens only on this computer or the private tailnet; address check; device tokens stored as hashes and revocable; anything arriving through the tailnet needs the token | tested end to end on one machine; not tried on a real phone |
+| One .exe, nothing to navigate | `launcher.py` (supervisor: restarts a stopped part, free port, UTF-8), `packaging/cubemind.spec`, `packaging/BUILD_CUBEMIND_EXE.bat` (runs the tests, refuses to build if any fail) | test-built on Linux here (34 MB folder; started, served the page, ran the loop, refused a wrong address). A Windows .exe can only be built on Windows: one double-click on Danny's PC |
+| Nothing else needed | standard library only — no packages to install to run it | — |
+
+22 tests pass, including the whole program started and driven over its own page. What it does NOT do yet is listed in `cubemind_app/README.md`.
+
+**Next for the program (no outer-node research):** (1) Danny builds and starts it once on his PC — that is the first real measurement;
+(2) grow the pack from the equation document and the checklist until every row is an item; (3) a "learn" job kind: the loop feeds toolkit quizzes
+to an on-call model and records its score per subset; (4) wire the first approval action (install a listed package) behind the Approve gate;
+(5) choose and plug in a local picture-maker for the image role.
 
 ## Sources
 - Orchestrator-first small agents: https://iclr.cc/virtual/2026/10018422 · OrchSLM: https://neurips.cc/virtual/2026/173771 · TeLLAgent: https://pubs.rsc.org/en/content/articlelanding/2026/sc/d5sc09883a
 - AnalogAgent: https://arxiv.org/pdf/2603.23910v1 · reSolve skills: https://arxiv.org/pdf/2608.28638 · Agent Zero Memory: https://arxiv.org/pdf/2608.29606 · memory cost study: https://arxiv.org/html/2601.07978v2 · force-model benchmark: https://arxiv.org/abs/2607.07647 · Tailscale security guide: https://tailscale.com/docs/reference/best-practices/security
 - Matbench Discovery board: https://matbench-discovery.materialsproject.org/ · QUASAR: https://arxiv.org/html/2602.00185v1 · tuning vs look-up at 4B: https://arxiv.org/pdf/2604.23801 · single-GPU quantum simulation: https://www.amd.com/en/developer/resources/technical-articles/2026/largest-single-gpu-quantum-simulation-on-amd-by-bluequbit.html · perovskite single-crystal transistors review: https://pubs.rsc.org/en/content/articlehtml/2026/ma/d5ma00713e
-- Multi-field sintering (press release): https://www.eurekalert.org/news-releases/1121487 · heterostructured metals review (RETRACTED, not used): https://journal.hep.com.cn/jocsu/EN/10.1007/s11771-026-6385-0 · xTB benchmark: https://arxiv.org/html/2505.09606v2 · CoolProp: https://pypi.org/project/CoolProp/ · AI and grant outcomes: https://news.northwestern.edu/stories/2026/08-2/chatbots-are-changing-who-wins-research-grants-study-finds · GRAIL: https://www.ijcai.org/proceedings/2026/998
-- Ultrasonic-assisted hot pressing (press release): https://www.eurekalert.org/news-releases/1112225 · H-Net: https://arxiv.org/html/2507.07955v2 · SymPyBench: https://arxiv.org/html/2512.05954v1 · desktop build write-up: https://aiechoes.substack.com/p/building-production-ready-desktop · grants listing: https://grantexec.com/grants/issue/science-and-technology/eligibility/individuals?page=1
+- Multi-field sintering (press release): https://www.eurekalert.org/news-releases/1121487 · heterostructured metals review (RETRACTED, not used): https://journal.hep.com.cn/jocsu/EN/10.1007/s11771-026-6385-0 · xTB benchmark: https://arxiv.org/html/2505.09606v2 · CoolProp: https://pypi.org/project/CoolProp/
+- Ultrasonic-assisted hot pressing (press release): https://www.eurekalert.org/news-releases/1112225 · H-Net: https://arxiv.org/html/2507.07955v2 · SymPyBench: https://arxiv.org/html/2512.05954v1 · desktop build write-up: https://aiechoes.substack.com/p/building-production-ready-desktop
 - Local retrieval: https://arxiv.org/pdf/2604.15484 · Ollama vs llama.cpp: https://glukhov.org/llm-hosting/comparisons/llama-cpp-vs-ollama/
 - Model sizes by card memory: https://www.morphllm.com/best-ollama-models (updated 11 Nov 2026)
 - Earlier design: `bridge/CUBEMIND_BLUEPRINT.md`, `bridge/FIVE_RING_ENGINE_DESIGN.md`, project docs `FIELD_MACHINE_PLAN.md`, `CUBEMIND_BUILD_CLOUD.md`

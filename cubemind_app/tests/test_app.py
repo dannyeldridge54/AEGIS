@@ -1,0 +1,140 @@
+import json, math, sys, time, urllib.request, urllib.error
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from cubemind_app.core import tools
+from cubemind_app.core.store import Store
+from cubemind_app.core.engine import Engine
+from cubemind_app.core.oncall import OnCall, call
+from cubemind_app.core.toolkit import Toolkit
+from cubemind_app.service import guard
+from cubemind_app.launcher import App, DEFAULT_CONFIG
+
+PACK = Path(__file__).resolve().parents[1] / 'core' / 'field_pack.json'
+
+# ---- numbers
+def test_function_known_value():           # E(rho,3/2) = 8.89274510040 (FIVE_RING design, gate S1)
+    assert abs(tools.E32(0.5, math.sqrt(3) / 2) - 8.89274510040) < 1e-9
+def test_every_tool_passes_on_its_sweep():
+    for name, t in tools.TOOLS.items():
+        for k in range(4): assert tools.run(name, t['sweep'](k))[2] == 'PASS', (name, k)
+def test_void_when_fitter_and_tester_disagree():
+    tools.TOOLS['_bad'] = {'fit': lambda: 1.0, 'test': lambda: 2.0, 'tol': 1e-6, 'sweep': lambda k: {}}
+    try: assert tools.run('_bad', {})[2] == 'VOID'
+    finally: tools.TOOLS.pop('_bad')
+
+# ---- engine: runs itself, no model, survives a bad job
+def test_engine_runs_itself_and_skips_bad_jobs(tmp_path):
+    st = Store(tmp_path / 'a.sqlite'); e = Engine(st, None)
+    st.add_job('no_such_tool', {}, source='test'); st.add_job('koide', {'me': 0.51099895, 'mmu': 105.6583755, 'mtau': 1776.93}, source='test')
+    assert e.step() and e.step()
+    assert not e.step()                      # queue empty -> it plans its own next sweep
+    for _ in range(len(tools.TOOLS)): assert e.step()
+    c = st.job_counts(); assert c.get('error') == 1 and c.get('PASS') == 1 + len(tools.TOOLS)
+def test_user_jobs_go_before_auto_jobs(tmp_path):
+    st = Store(tmp_path / 'a.sqlite'); st.add_job('koide', {}, source='auto'); j = st.add_job('zero_at_knots', {'knot': 'i'}, source='phone')
+    assert st.next_job()['id'] == j
+def test_crash_recovery_requeues(tmp_path):
+    st = Store(tmp_path / 'a.sqlite'); st.add_job('zero_at_knots', {'knot': 'i'}); st.next_job(); st.requeue_running()
+    assert st.next_job() is not None
+
+# ---- on-call models: outside the loop, unloaded after use, failures recorded
+def test_oncall_uses_role_model_and_unloads(tmp_path):
+    seen = {}
+    def post(url, body, timeout): seen.update(body, url=url); return {'response': 'hello'}
+    st = Store(tmp_path / 'a.sqlite'); oc = OnCall(st, post=post); a = st.add_ask('language', 'say hello'); assert oc.step()
+    r = st.asks()[0]; assert r['status'] == 'done' and r['answer'] == 'hello' and seen['keep_alive'] == 0 and seen['url'].startswith('http://127.0.0.1')
+def test_oncall_failure_is_recorded_not_fatal(tmp_path):
+    def post(url, body, timeout): raise OSError('connection refused')
+    st = Store(tmp_path / 'a.sqlite'); oc = OnCall(st, post=post); st.add_ask('language', 'x'); st.add_ask('image', 'a cube'); oc.step(); oc.step()
+    assert [a['status'] for a in st.asks()] == ['unavailable', 'unavailable']
+def test_oncall_refuses_services_off_this_computer():
+    try: call({'kind': 'http', 'url': 'http://example.com/gen'}, 'x', post=lambda *a: {}); assert False
+    except RuntimeError as e: assert 'this computer' in str(e)
+
+# ---- guard
+def test_bind_rules():
+    assert guard.bind_allowed('127.0.0.1') and guard.bind_allowed('100.101.102.103')
+    for bad in ('0.0.0.0', '192.168.1.5', '8.8.8.8', '::', 'nonsense'): assert not guard.bind_allowed(bad)
+def test_host_header_rules():
+    assert guard.host_allowed('localhost:8765', ['localhost']) and guard.host_allowed('PC.tail1234.ts.net', ['pc.tail1234.ts.net'])
+    assert not guard.host_allowed('evil.example:8765', ['localhost']) and not guard.host_allowed(None, ['localhost'])
+def test_tokens_hashed_and_revocable(tmp_path):
+    d = guard.Devices(tmp_path / 'd.json'); t = d.add('phone')
+    assert t not in (tmp_path / 'd.json').read_text() and d.who(t) == 'phone' and d.who('wrong') is None
+    assert guard.Devices(tmp_path / 'd.json').who(t) == 'phone' and d.revoke('phone') and d.who(t) is None
+def test_forwarded_requests_need_a_token(tmp_path):
+    d = guard.Devices(tmp_path / 'd.json'); hosts = ['localhost', '127.0.0.1', 'pc.tail1234.ts.net']
+    assert guard.authorise('127.0.0.1', 'localhost:8765', ['Host'], None, d, hosts)[0]
+    assert not guard.authorise('127.0.0.1', 'pc.tail1234.ts.net', ['Host'], None, d, hosts)[0]            # came through the tailnet name
+    assert not guard.authorise('127.0.0.1', 'localhost:8765', ['Host', 'X-Forwarded-For'], None, d, hosts)[0]
+    t = d.add('phone'); assert guard.authorise('100.64.1.2', 'pc.tail1234.ts.net', ['Host'], t, d, hosts)[:2] == (True, 'phone')
+
+# ---- toolkit
+def test_toolkit_loads_and_orders():
+    k = Toolkit(PACK); s = k.summary(); assert s['items'] >= 20 and s['with_tool'] >= 4
+    pre = k.prerequisites('inf.r'); assert pre.index('fn.e32') < pre.index('pot.form') < pre.index('pot.plateau')
+def test_toolkit_blocks_building_on_failed_steps():
+    k = Toolkit(PACK); ok, bad = k.usable('inf.r'); assert not ok and 'hold.plateau' in bad and 'pot.form' in bad
+    assert k.usable('fn.invariance')[0]
+def test_toolkit_rechecks_every_item_that_has_a_tool():
+    res = Toolkit(PACK).check_all(); assert len(res) >= 4 and all(r['verdict'] == 'PASS' for r in res)
+def test_toolkit_quiz_and_grade():
+    k = Toolkit(PACK); qs = k.quiz(50, seed=1); assert len(qs) >= 30
+    for q in qs:
+        it = k.get(q['id']); right = it['status'] if q['kind'] == 'standing' else it['value']
+        assert k.grade(q, right) and not k.grade(q, 'DERIVED-ISH' if q['kind'] == 'standing' else it['value'] * 3 + 1)
+def test_toolkit_lesson_names_what_is_not_solid():
+    t = Toolkit(PACK).lesson('inf.r'); assert 'CONDITIONAL' in t and 'FAIL' in t and 'Source:' in t
+def test_toolkit_rejects_circular_packs(tmp_path):
+    p = tmp_path / 'p.json'; p.write_text(json.dumps({'items': [{'id': 'a', 'section': 's', 'title': 'a', 'statement': '', 'status': 'OPEN', 'needs': ['b']},
+                                                                 {'id': 'b', 'section': 's', 'title': 'b', 'statement': '', 'status': 'OPEN', 'needs': ['a']}]}))
+    try: Toolkit(p); assert False
+    except ValueError: pass
+
+# ---- the whole program, end to end on this machine
+def _req(port, path, body=None, token=None, host=None):
+    h = {'Content-Type': 'application/json'}
+    if token: h['Authorization'] = 'Bearer ' + token
+    if host: h['Host'] = host
+    r = urllib.request.Request(f'http://127.0.0.1:{port}{path}', data=json.dumps(body).encode() if body is not None else None, headers=h)
+    try:
+        with urllib.request.urlopen(r, timeout=10) as f: return f.status, f.read()
+    except urllib.error.HTTPError as e: return e.code, e.read()
+
+def test_end_to_end(tmp_path):
+    cfg = dict(DEFAULT_CONFIG, open_browser=False, allowed_hosts=['localhost', '127.0.0.1', 'pc.tail1234.ts.net'])
+    app = App(tmp_path, cfg, post=lambda url, body, timeout: {'response': 'four'}); port = app.serve()
+    try:
+        assert _req(port, '/')[0] == 200 and b'CubeMind' in _req(port, '/')[1]
+        assert _req(port, '/api/status', host='evil.example')[0] in (401, 403)
+        assert _req(port, '/api/status', host='pc.tail1234.ts.net')[0] == 401               # phone without a token
+        tok = app.devices.add('phone'); code, body = _req(port, '/api/status', token=tok, host='pc.tail1234.ts.net')
+        assert code == 200 and json.loads(body)['who'] == 'phone' and json.loads(body)['toolkit']['items'] >= 20
+        assert _req(port, '/api/job', {'tool': 'rm -rf', 'args': {}})[0] == 400
+        assert _req(port, '/api/job', {'tool': 'zero_at_knots', 'args': {'knot': 'rho'}})[0] == 200
+        assert _req(port, '/api/ask', {'role': 'language', 'prompt': 'what is two plus two'})[0] == 200
+        aid = app.store.add_approval('install', 'pip install sympy'); assert not app.store.is_approved(aid)
+        assert json.loads(_req(port, '/api/approve', {'id': aid, 'yes': True}, token=tok, host='pc.tail1234.ts.net')[1])['changed'] and app.store.is_approved(aid)
+        assert not json.loads(_req(port, '/api/approve', {'id': aid, 'yes': False})[1])['changed']   # a decision cannot be flipped
+        t0 = time.time()
+        while time.time() - t0 < 20:
+            st = json.loads(_req(port, '/api/status')[1]); asks = json.loads(_req(port, '/api/asks')[1])['asks']
+            if st['counts'].get('PASS', 0) >= 5 and asks and asks[0]['status'] == 'done': break
+            time.sleep(0.3)
+        assert st['counts'].get('PASS', 0) >= 5 and asks[0]['answer'] == 'four'
+        assert app.ledger.stats() is not None
+    finally: app.stop()
+
+def test_supervisor_restarts_a_dead_loop(tmp_path):
+    app = App(tmp_path, dict(DEFAULT_CONFIG, open_browser=False))
+    try:
+        app.engine.stop_flag.set(); app.engine.join(5); assert not app.engine.is_alive()
+        app.watch_once(); assert app.engine.is_alive() and app.restarts['engine'] == 1 and app.health()['loop'] == 'running'
+    finally: app.stop()
+
+def test_refuses_public_listen(tmp_path):
+    app = App(tmp_path, dict(DEFAULT_CONFIG, open_browser=False, listen=['0.0.0.0']))
+    try:
+        try: app.serve(); assert False
+        except ValueError as e: assert 'refusing' in str(e)
+    finally: app.stop()

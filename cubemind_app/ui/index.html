@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CubeMind</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fffdf8;--fg:#1d1b16;--mut:#6b665b;--line:#d9d3c4;--acc:#7a4b12;--ok:#1f6b3a;--bad:#9a2b1f;--warn:#8a6a00}
+@media (prefers-color-scheme:dark){:root{--bg:#14130f;--card:#1d1b16;--fg:#ece7da;--mut:#a39d8d;--line:#35312a;--acc:#e0a95a;--ok:#6fcf8f;--bad:#f08a7c;--warn:#e6c35a;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,Segoe UI,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:14px max(16px,env(safe-area-inset-left)) 40px max(16px,env(safe-area-inset-right))}
+h1{font-size:20px;margin:6px 0 2px}.sub{color:var(--mut);font-size:13px;margin-bottom:12px}
+nav{display:flex;gap:6px;margin:10px 0}nav button{flex:1;padding:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;font:inherit}
+nav button[aria-selected=true]{border-color:var(--acc);color:var(--acc);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0}
+.row{display:flex;flex-wrap:wrap;gap:8px}.pill{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px}
+.PASS,.approved,.done{color:var(--ok)}.VOID,.error,.declined,.unavailable,.FAIL{color:var(--bad)}.queued,.running,.waiting{color:var(--warn)}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;padding:5px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.scroll{overflow-x:auto}textarea,select,input{width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit}
+button.go{padding:10px 14px;border:0;border-radius:8px;background:var(--acc);color:var(--bg);font:inherit;font-weight:600}
+button.no{padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--fg);font:inherit}
+pre{white-space:pre-wrap;word-break:break-word;margin:6px 0 0;font:13px/1.4 ui-monospace,Consolas,monospace}.mut{color:var(--mut)}
+</style></head><body><div class="wrap">
+<h1>CubeMind</h1><div class="sub" id="who">connecting…</div>
+<nav><button data-t="status" aria-selected="true">Status</button><button data-t="ask">Ask</button><button data-t="approve">Approve</button></nav>
+<section id="status"><div class="card"><div class="row" id="health"></div></div><div class="card"><b>Results so far</b><div class="row" id="counts" style="margin-top:8px"></div></div>
+<div class="card"><b>Field Toolkit</b><div class="row" id="kit" style="margin-top:8px"></div></div>
+<div class="card"><b>Latest checks</b><div class="scroll"><table id="jobs"></table></div></div></section>
+<section id="ask" hidden><div class="card"><label>Who should answer<select id="role"></select></label><div style="height:8px"></div>
+<textarea id="prompt" rows="4" placeholder="Type a question, or a new equation to look at"></textarea><div style="height:8px"></div><button class="go" id="send">Send</button>
+<div class="mut" style="margin-top:8px">A model is loaded only for this request and released afterwards. The numbers loop keeps running.</div></div><div id="asks"></div></section>
+<section id="approve" hidden><div id="apps"></div></section>
+<div class="card" id="tokbox" hidden><b>This device needs its token</b><div class="mut">Shown once when the device was added on the computer.</div>
+<input id="tok" placeholder="device token" autocomplete="off"><div style="height:8px"></div><button class="go" id="savetok">Save</button></div>
+</div><script>
+let token='';try{token=localStorage.getItem('cm_token')||''}catch(e){}
+const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function api(path,body){const h={'Content-Type':'application/json'};if(token)h.Authorization='Bearer '+token;
+ const r=await fetch(path,{method:body?'POST':'GET',headers:h,body:body?JSON.stringify(body):undefined});if(r.status===401){$('tokbox').hidden=false;throw new Error('token')}
+ $('tokbox').hidden=true;return r.json()}
+const ago=t=>{if(!t)return'';const s=Date.now()/1000-t;return s<90?Math.round(s)+' s ago':s<5400?Math.round(s/60)+' min ago':Math.round(s/3600)+' h ago'};
+async function status(){const d=await api('/api/status');$('who').textContent='Signed in as '+d.who;
+ $('health').innerHTML=Object.entries(d.health).map(([k,v])=>`<span class="pill">${esc(k)}: <b>${esc(v)}</b></span>`).join('');
+ $('counts').innerHTML=Object.entries(d.counts).map(([k,v])=>`<span class="pill ${esc(k)}">${esc(k)} <b>${v}</b></span>`).join('')||'<span class="mut">nothing yet</span>';
+ const k=d.toolkit;$('kit').innerHTML=k?`<span class="pill">${k.items} items</span><span class="pill">${k.with_tool} re-checkable</span>`+Object.entries(k.by_status).map(([a,b])=>`<span class="pill ${a}">${a} <b>${b}</b></span>`).join(''):'<span class="mut">not loaded</span>';
+ $('jobs').innerHTML='<tr><th>tool</th><th></th><th>answer</th><th>check</th><th>inputs</th><th></th></tr>'+d.jobs.map(j=>`<tr><td>${esc(j.tool)}</td><td class="${esc(j.verdict||j.status)}"><b>${esc(j.verdict||j.status)}</b></td><td>${j.fit==null?'':Number(j.fit).toPrecision(10)}</td><td>${j.test==null?'':Number(j.test).toPrecision(10)}</td><td class="mut">${esc(j.args)}</td><td class="mut">${ago(j.finished||j.created)}</td></tr>`).join('')}
+async function asks(){const d=await api('/api/asks');if(!$('role').options.length)$('role').innerHTML=d.roles.map(r=>`<option>${esc(r)}</option>`).join('');
+ $('asks').innerHTML=d.asks.map(a=>`<div class="card"><span class="pill">${esc(a.role)}</span> <span class="${esc(a.status)}"><b>${esc(a.status)}</b></span> <span class="mut">${ago(a.created)}</span><pre>${esc(a.prompt)}</pre>${a.answer?`<pre>${esc(a.answer)}</pre>`:''}${a.error?`<pre class="unavailable">${esc(a.error)}</pre>`:''}</div>`).join('')}
+async function apps(){const d=await api('/api/approvals');$('apps').innerHTML=d.approvals.map(a=>`<div class="card"><span class="pill">${esc(a.kind)}</span> <span class="${esc(a.status)}"><b>${esc(a.status)}</b></span> <span class="mut">${ago(a.created)}</span><pre>${esc(a.detail)}</pre>${a.status==='waiting'?`<div class="row" style="margin-top:8px"><button class="go" data-a="${a.id}" data-y="1">Approve</button><button class="no" data-a="${a.id}" data-y="0">Decline</button></div>`:''}</div>`).join('')||'<div class="card mut">Nothing is waiting for you.</div>'}
+let tab='status';const load=()=>({status,ask:asks,approve:apps}[tab])().catch(()=>{});
+document.querySelector('nav').onclick=e=>{const t=e.target.dataset.t;if(!t)return;tab=t;document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));
+ ['status','ask','approve'].forEach(s=>$(s).hidden=s!==t);load()};
+$('send').onclick=async()=>{const p=$('prompt').value.trim();if(!p)return;await api('/api/ask',{role:$('role').value,prompt:p});$('prompt').value='';asks()};
+$('apps').onclick=async e=>{const a=e.target.dataset.a;if(!a)return;await api('/api/approve',{id:+a,yes:e.target.dataset.y==='1'});apps()};
+$('savetok').onclick=()=>{token=$('tok').value.trim();try{localStorage.setItem('cm_token',token)}catch(e){}load()};
+load();setInterval(load,4000);
+</script></body></html>

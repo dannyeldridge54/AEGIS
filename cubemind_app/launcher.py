@@ -1,0 +1,76 @@
+"""Start CubeMind: the numbers loop, the on-call model worker, and the local page. One program, one window.
+It watches its own parts and restarts any that stop. Run:  python -m cubemind_app.launcher   (or the packaged CubeMind.exe)"""
+import json, os, sys, threading, time, webbrowser
+from pathlib import Path
+
+if os.name == 'nt':                       # Windows consoles: force UTF-8 so odd characters never crash the program
+    os.environ.setdefault('PYTHONUTF8', '1')
+    for s in (sys.stdout, sys.stderr):
+        try: s.reconfigure(encoding='utf-8', errors='replace')
+        except Exception: pass
+
+from cubemind_app.core.store import Store
+from cubemind_app.core.engine import Engine
+from cubemind_app.core.oncall import OnCall, DEFAULT_ROLES
+from cubemind_app.core.toolkit import Toolkit
+from cubemind_app.core import tools, fingerprint
+from cubemind_app.service import guard, server
+
+DEFAULT_CONFIG = {'owner': 'Danny Eldridge', 'listen': ['127.0.0.1'], 'allowed_hosts': ['localhost', '127.0.0.1'], 'preferred_port': 8765,
+                  'ollama': 'http://127.0.0.1:11434', 'roles': DEFAULT_ROLES, 'open_browser': True, 'autoplan': True}
+
+def home():
+    return Path(os.environ.get('CUBEMIND_HOME') or (Path(os.environ.get('LOCALAPPDATA', Path.home())) / 'CubeMind'))
+
+def load_config(h):
+    p = h / 'config.json'
+    if not p.exists(): h.mkdir(parents=True, exist_ok=True); p.write_text(json.dumps(DEFAULT_CONFIG, indent=1))
+    cfg = dict(DEFAULT_CONFIG); cfg.update(json.loads(p.read_text())); return cfg
+
+class App:
+    def __init__(self, h=None, config=None, post=None):
+        self.home = Path(h) if h else home(); self.cfg = config or load_config(self.home)
+        self.store = Store(self.home / 'cubemind.sqlite'); self.store.requeue_running()
+        self.ledger = fingerprint.Index(str(self.home / 'ledger.sqlite'), owner=self.cfg['owner'], key_file=str(self.home / 'owner.key'))
+        self.devices = guard.Devices(self.home / 'devices.json')
+        self.toolkit = Toolkit(Path(__file__).resolve().parent / 'core' / 'field_pack.json')
+        self._post = post; self.restarts = {'engine': 0, 'oncall': 0}; self.started = time.time(); self.servers = []; self.port = None
+        self._spawn_engine(); self._spawn_oncall()
+
+    def _spawn_engine(self): self.engine = Engine(self.store, self.ledger, autoplan=self.cfg.get('autoplan', True)); self.engine.start()
+    def _spawn_oncall(self):
+        kw = {'post': self._post} if self._post else {}
+        self.oncall = OnCall(self.store, roles=self.cfg.get('roles'), host=self.cfg['ollama'], **kw); self.oncall.start()
+
+    def health(self):
+        return {'loop': 'running' if self.engine.is_alive() else 'stopped', 'on-call': 'ready' if self.oncall.is_alive() else 'stopped',
+                'checks done': self.engine.done, 'restarts': sum(self.restarts.values()), 'up for': f"{int((time.time() - self.started) // 60)} min"}
+
+    def watch_once(self):
+        """Restart any part that has stopped. Called every few seconds by the supervisor."""
+        if not self.engine.is_alive(): self.restarts['engine'] += 1; self.store.requeue_running(); self._spawn_engine()
+        if not self.oncall.is_alive(): self.restarts['oncall'] += 1; self._spawn_oncall()
+
+    def as_dict(self):
+        return {'store': self.store, 'devices': self.devices, 'hosts': self.cfg['allowed_hosts'], 'roles': self.oncall.roles, 'tools': tools.TOOLS,
+                'toolkit': self.toolkit, 'health': self.health}
+
+    def serve(self):
+        for addr in self.cfg['listen']:
+            httpd, port = server.serve(self.as_dict(), addr, self.port or server.free_port(addr, self.cfg['preferred_port']))
+            self.port = port; self.servers.append(httpd)
+        (self.home / 'port.txt').write_text(str(self.port)); return self.port
+
+    def stop(self):
+        self.engine.stop_flag.set(); self.oncall.stop_flag.set()
+        for s in self.servers: s.shutdown()
+
+def main():
+    app = App(); port = app.serve(); url = f'http://127.0.0.1:{port}/'
+    print('CubeMind is running:', url, '\nData folder:', app.home, '\nClose this window to stop.')
+    if app.cfg.get('open_browser'): threading.Timer(0.8, lambda: webbrowser.open(url)).start()
+    try:
+        while True: time.sleep(5); app.watch_once()
+    except KeyboardInterrupt: app.stop()
+
+if __name__ == '__main__': main()
