@@ -26821,3 +26821,15 @@ D2426 warned a magnetised (chiral) condensing stack brings. So the flux that swi
 during the roll may be the SAME object. [reading, not computed] Owed: whether one magnetised stack can give both (FI term holding t during the roll, condensate
 switching on at the end) without the chiral zero modes killing the condensate.
 Source: arXiv:hep-th/0503178.
+
+## D2432 (29 Nov 2026, hints loop tick 5) — the copy's literature home: not at order 3/2; nearest in print is the heterotic eta(T) / Siegel threshold [CENTRE, LITERATURE; 1 search + 1 fetch]
+**Source.** arXiv:2605.05322 (Automorphic structures of heterotic vacua, 2026): the size's own lattice potentials in heterotic vacua are built from
+-b ln((-iT + iT-bar)|eta(T)|^4) at one loop (SL(2,Z) limit) and Siegel forms (E4, E6, chi10, chi12) at genus 2; the fixed points of the duality group are
+critical points of the potential (the same knot logic as ours: rho and i), and a genus-2 no-go forbids de Sitter at a fixed point unless dilaton
+supersymmetry is broken by a non-perturbative Kähler term (A(S, S-bar) > 3 gives metastable dS near T = U). The dilaton S appears only in Omega(S) and
+k(S, S-bar), in no modular form. **No non-holomorphic Eisenstein series of order 3/2 in a Kähler modulus appears.**
+**Bearing.** The copy (D2394, D2417: E(T, 3/2) on the size's own lattice) still has no home at order 3/2. Its nearest relative in print is the eta(T)
+threshold — order-1 (eta's log-derivative is E_2), the same object D2396 already tested as "power 1": CONDITIONAL (needs strength >~ 0.1-1, overshoots to
+1.385). So the literature says: a size held by its own lattice's modular function, with critical points at the knots, is standard at order 1; order 3/2 is ours.
+Counts as a finding (narrows the home search), not NULL.
+Source: arXiv:2605.05322.
