@@ -557,7 +557,7 @@ CONDITIONAL; tilt C, plateau height, lepton/neutrino/quark inputs are FITTED/INP
 | V14 | LSP/gravitino yield from modulus decay | light modulus OVERCLOSES (D2542, Omega h^2 1.7-5.1); needs m_T >~ 1e6-1e7 GeV; gravitino channel open |
 | V15 | tau -> C_0 axion dark radiation (the inflaton's own decay) | OPEN |
 | V16 | T_hid and complex-structure moduli decays | OPEN |
-| V17 | Which term dominates the hold potential (W0 x A cross term vs |A|^2) — decides the a kappa window | OPEN (referee S4) |
+| V17 | Which term dominates the hold potential | READING (D2543): the W0·A cross term dominates on the plateau -> a kappa = 2 pi/(N_c - N_f): as-built N_f = 2 gives pi (inside the window); the meson bidoublet vev problem stands; D2428a owed |
 
 
 ## v6 RUN PLAN (29 Nov 2026, 07:57 — Danny: "review all the other steps ... keep running until you get the next set ... full plan ... start the engine and run")

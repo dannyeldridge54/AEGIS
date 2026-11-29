@@ -28298,3 +28298,15 @@ only x -> 1 with gauginos open passes.
 ## Referee round 2 — remaining items
 S4 (SUSPECTED, recorded): with W0 != 0 the leading hold term in V may be the cross term W0 A e^{-(2 pi/N) Re f} (linear), not |A|^2 e^{-(4 pi/N) Re f}; then the energy exponent is 2 pi/N
 (pi/2 massive, pi for ADS N_f = 2) and the window verdicts of D2448/D2535a flip. Which term dominates along the roll is now an OPEN item (V17). S2, S3, S6, S7: v6 file and checklist edited.
+
+## D2543 (29 Nov 2026, V17 — referee S4) — during the switch-on the CROSS term W0·A e^{-(2pi/N) Re f} dominates the hold, so the physical energy exponent is a kappa = 2 pi m/N (linear), not 4 pi m/N: the window verdicts flip — massive-flavour SU(4) gives pi/2 (FAILS n_s, D2454), the as-built ADS case (N_f = 2) gives pi (PASSES) [CENTRE, REASONING on standard KKLT structure; not computed]
+V_F = e^K(|DW|^2 - 3|W|^2) with W = W0 + A e^{-a f}: the f-dependent part is |A|^2 e^{-2a Re f}(...) + 2 Re[W0bar A e^{-a f}](...). At the KKLT minimum a Re f ~ ln(A/W0), so the two are
+comparable there; on the plateau (Re f_hid = T_hid + Im tau large) e^{-a Re f} << W0/A and the CROSS term dominates by e^{+a Re f} W0/A. So the switch-on strength along the roll scales as
+e^{-a Re f} with a = 2 pi/(N_c - N_f) (ADS) or 2 pi/N_c (massive flavours) — the record's "a kappa = 4 pi m/N" (D2428: "the racetrack's energy goes as |W|^2") was the wrong term for
+the switch-on phase.
+**Consequences (reading; each needs its own locked rerun before it is a result).** (1) D2448's window a kappa = 2-4 now reads N = (2 pi m)/(2-4): for m = 1, N_eff = N_c - N_f = 1.6-3.1.
+(2) As built: SU(4) with N_f = 2 -> a kappa = 2 pi/2 = pi — INSIDE the window (D2454's PASS value). Massive flavours (N = 4): pi/2 — FAILS n_s. So the obstruction of D2535a flips
+sign: the exponent is fine; what remains is the meson det M != 0 needing a (2_L, 2_R) vev, which breaks SU(2)_L x SU(2)_R at the hidden scale — that part of the RISK stands.
+(3) D2428's conversion and every a kappa quoted from it (D2443, D2448, D2454's m/N reading) must be re-read with the factor 1/2 — the NUMBERS of D2454 (a kappa = pi PASS) are
+unaffected, only their translation to group data changes.
+Status: V17 READING (cross term dominates on the plateau); D2428 flagged for correction (D2428a owed with a locked check of the switch-on profile).
