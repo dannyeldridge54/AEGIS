@@ -26790,3 +26790,21 @@ exotic requirement. It is NOT shown for our fold: v4's groups have ranks 6-7 and
 smaller than these hypersurfaces'. "N" in D2428 should be read as the dual Coxeter number (SU(N): N; Sp(N): N + 1; SO(2N): 2N - 2), e.g. SO(16) gives 14,
 SO(24) gives 22 — within the window with m = 1. [reading]
 Source: arXiv:1208.3208 (first 100k of 935k characters read).
+
+## D2424 (29 Nov 2026) — racetrack switched on by the rolling coupling itself (f = T + kappa S): PASS for a kappa = 0.5 and 1.0, FAIL for 0.3 [CENTRE, COMPUTED; PREREG_D2424 locked before the run; one run, 29 min]
+D2418's model with the linear ramp replaced by exp(-a kappa (y(N) - y_end)), y_end = 3.60; h = 0.1, K = 1.67e5. Backreaction = the racetrack term's push on
+the coupling over inflation's own slope, at fixed size, along the solution.
+| a kappa | ramp at 1 / 3 / 10 / 50 e-folds before the end | size 3 e-folds after | leftover | backreaction at 50 / 60 | max backreaction, 5-60 | verdict |
+|---|---|---|---|---|---|---|
+| 0.3 | 0.24 / 0.050 / 1.9e-3 / 2.5e-7 | 3.27500 | 5.0e-15 | 0.97 / 8.4 | 8.4 | FAIL (pushes on observable inflation) |
+| 0.5 | 0.095 / 6.7e-3 / 3.0e-5 / 9.6e-12 | 3.27500 | 5.0e-15 | 0.0020 / 0.0002 | 2.0 | PASS |
+| 1.0 | 9.0e-3 / 4.5e-5 / 9.2e-10 / 9.3e-23 | 3.27500 | 1.6e-11 | 4e-14 / 3e-16 | 2.0 | PASS |
+All solver status 0. **Verdict by the lock: PASS for a kappa = 0.5 and 1.0; FAIL for 0.3** — the size lands on s* with essentially nothing left in every case;
+what separates them is whether the switch-on leans on the coupling during the CMB window (50-60 e-folds). As disclosed: 0.3 failed on backreaction, 0.5-1.0 passed.
+With D2428 (a kappa = 4 pi m / N, N the dual Coxeter number): m = 1 needs N = 13-25 (e.g. SO(16): 14, SO(24): 22, SU(13)-SU(25)); m = 2 needs N = 25-50.
+**New flag (in the run, not in the verdict).** In both passing cases the racetrack term pushes on the coupling about twice as hard as inflation's own slope
+somewhere in the last 5 e-folds. This model holds the coupling's path fixed (no feedback), so the last few e-folds of the roll — and with them the e-fold
+count N* and the end point — would shift. Owed: the same run with the coupling free (two fields, feedback on), and the shift in N* and n_s.
+**Term 12 status.** The hand-over now has a standard mechanism (a magnetised condensing stack whose coupling contains the rolling S) that works for a
+group of dual Coxeter number ~13-25 with one unit of flux, does not touch observable inflation, and lands the size exactly; open: the feedback on the
+roll's last e-folds, the stack's presence in OUR fold (ranks there are 6-12), the chirality condition (D2426), and the copy's literature home.

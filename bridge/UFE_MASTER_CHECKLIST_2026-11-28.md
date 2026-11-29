@@ -526,3 +526,5 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2419, D2420: two fast evaluators for an engine knob search, both REJECTED by their locks (D2420 gives 5e-5 for k = 1 vs 0.10).
 - D2394a: correction — the copy is LIGHT at strength 0.1 (0.22-0.57 x H^2, not 3.0-4.6); heavy only near strength 1, where it rests near 1.8. Caveat on D2417.
 - D2421: step-size check of D2418 k = 1 — RESOLVED (leftover 0.10395 vs 0.10398 with 100x smaller steps).
+- D2424: racetrack switched on by the rolling coupling (f = T + kappa S): PASS for a kappa 0.5-1.0 (lands exactly, nothing left, CMB window untouched), FAIL for 0.3; with D2428 that is one unit of flux on a group of dual Coxeter number 13-25. New flag: in the last 5 e-folds it pushes on the coupling ~2x inflation's slope - two-field run with feedback owed.
+- D2425-D2430: literature hints for the switch-on (flux route f = |m|S + |w|T; D-instanton / eta-type thresholds; chirality condition; large-rank groups common in F-theory but not in our fold).
