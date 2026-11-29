@@ -28820,3 +28820,16 @@ Read-out (not a new test): Delta N_eff depends only on Z across the region: Z 0.
 Status after Sets 1-10: every scannable layer closed; three theory items remain: (1) Z (Higgs-modulus Giudice-Masiero coefficient at the intersection) — fixes Delta N_eff;
  (2) tan beta ~ 1 and a non-degenerate spectrum for m_h = 125 GeV at M_S ~ 1e13 (1706.00013); (3) the Majorana coefficient kappa ~ 0.1 from the N-sector Kahler/superpotential.
 v6 forward-test changes: wino 0.687 TeV WITHDRAWN (gauginos ~1e13 GeV); new: Delta N_eff 0.09-0.29 (Z-dependent), no TeV superpartners, r 4e-4 unchanged, n_s 0.97274 unchanged.
+
+## D2598a (CORRECTION, referee round on D2585-D2598: NOT BALANCED — 0 blockers, 5 majors, 4 minors; all numbers reproduced, locks clean)
+M1 CONFIRMED: after the wino was withdrawn the model kept (i) the gaugino-doubled gauge width whenever m_vol > 2 x 687 GeV (but gauginos sit ~1e13 > m_vol -> channel shut) and (ii) g* = 228.75 above 3 TeV
+ (only the SM 106.75 is present below the superpartner scale). Referee patch: Z_min 0.867 -> 1.52 (doubling removed) -> 1.85 (+ SM g*); Delta N_eff(Z=2) ~ 0.26, not 0.156.
+ => the D2598 forward band "Delta N_eff 0.09-0.29, Z = 2 -> 0.156" is WITHDRAWN.
+M2 SUSPECTED: the dominant visible gauge channel (12 (4/3) x^2/(128 pi)) is not in CCQ — there the volume modulus couples to gauge bosons only at loop level; x = 0.722 implies f_vis on a small cycle
+ (Re T_vis ~ 20), so the channel needs a derived mixing of the canonical volume into T_vis. With it off (sequestered), the region survives only for Z >= 2.0-2.25, and is EMPTY with one light Higgs doublet.
+M3 CONFIRMED: g_s = 2/sqrt3 = 1.155 > 1 at rho (the known checklist row C13); the LVS expansions need g_s < 1. Not tested by any layer.
+M4 SUSPECTED: H_inf/m_vol is 1.05-2.4 over the region, not "<<"; no LVS destabilisation layer (Conlon-Kallosh-Linde-Quevedo 0806.0809: barrier ~ m3/2^3 M_P); phi0 ~ M_P is not derived if the volume can run away.
+M5 SUSPECTED: m3/2/M_KK 0.7; sqrt(F) ~ 6.5e16 ~ 10 M_s; M_s convention differs by 2 pi from Conlon-Quevedo (4.2e16); an unsequestered f_vis (needed for M2's channel) gives M_1/2 ~ m3/2, conflicting with the soft-scale M_N = kappa m3/2/sqrt(Vol).
+Minors: wino-era layers (R11, R12, wino/gluino items) still counted; Phi -> N N coupling misses the canonical factor sqrt(3/2) (width x1.5, favourable); "CLOSED-NATURAL" generous (kappa median exactly 0.10);
+ the D2585-D2598 path added a dial or range after each failure — the 0.37% survivor fraction must be quoted with that history; needs eps >= 0.5 eps_DI. Dark matter: with the wino gone, DM rests on the 12.8 GeV asymmetric state (K1).
+Status: D2595-D2598 verdicts SUSPENDED pending D2599 (post-referee ladder). Sources: arXiv 1208.3562; arXiv 0806.0809.
