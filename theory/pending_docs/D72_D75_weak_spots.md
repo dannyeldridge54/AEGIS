@@ -26688,3 +26688,15 @@ Same model and solver as D2418, largest step cut from 0.05 to 5e-4 e-folds over 
 Leftover energy 0.103948 vs D2418's 0.103983 (0.03% apart); miss -0.023712% vs -0.023715%; status 0. **Verdict by the lock: RESOLVED** (within the factor 1.5).
 So D2418's numbers are not a step-size effect: its UNCHECKED label is lifted. It also settles D2420's open reading: the hybrid evaluator's 5e-5 was the
 evaluator's error, not D2418's — the oscillation is excited at the ramp's start, before the WKB switch could carry it.
+
+## D2423 (29 Nov 2026) — is the light copy actually a problem? Quantum wander of the size during inflation [CENTRE, ESTIMATE; arithmetic in code, standard light-field formulas; no lock (no model choice, by-hand estimate)]
+**Question (from D2394a/D2422).** At h = 0.1 the size's mass during inflation is m^2/H^2 = 0.22-0.57, below 9/4, so it fluctuates freely. Does that undo the hold?
+**Numbers.** H from the record's A_s = 2.1e-9 and r = 4.4-5.4e-4: H = 2.1-2.4e-6 M_P. A light field's spread: equilibrium sqrt(3/(8 pi^2 m^2/H^2)) H = 5.5e-7 - 9.8e-7 M_P;
+the 60-e-fold random walk sqrt(60) H / 2 pi = 2.6-2.9e-6 M_P. In the size: delta s / s = delta phi / sqrt(3/2) <= 2.4e-6.
+**Reading.** That is four thousand times smaller than D2418's 1% band, and D2418's racetrack then pulls every patch to the same 3.275 (heavy after the ramp,
+fluctuations damped). The size's own energy after the hand-over is <= 3e-4 of the inflation height (D2418, k >= 3), so a 2e-6 variation in it changes the
+curvature by ~1e-9 - against the observed 5e-5. If the size modulated the decay rate at reheating (not in D2418's model), delta Gamma / Gamma ~ 2e-6 gives
+zeta ~ 4e-7, under 1% of the observed amplitude (well under 1e-4 of the power). [estimate; the modulated-decay coefficient of order one is assumed]
+**Verdict: the light copy is NOT a problem at this inflation scale** — "light" matters only through quantum wander, and the wander is tiny because H is
+~1e-6 M_P. D2422's tension (no copy is both heavy and at s*) therefore does not block D2417's candidate; heaviness was a stricter requirement than needed.
+Term 12 owes ONE thing now: the racetrack's coefficients forming continuously over the last few e-folds (D2362's function), and the copy's literature home.
