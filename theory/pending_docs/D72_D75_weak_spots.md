@@ -28145,3 +28145,14 @@ the end is put at eps_V = 1 (D2), so the e-fold count is undefined. Lesson (the 
 e-fold-mapping error, which no slow-roll order repairs. The main engine (rings.pattern -> janus_calc spectra3) already uses the EXACT background with third-order
 Hubble-flow n_s and second-order r, so the engine's own numbers are not affected; only D2510's side fitter is. V8 closes as: "use the exact background" (DONE in the
 main engine); D2510's tester numbers stand.
+
+## D2534 (29 Nov 2026, Set 2 — V9) — v6's visible families live on two DIFFERENT tori (left-handed on T3, right-handed on T2), so the tree-level Yukawa matrix is RANK 1: one heavy family, two massless at leading order [CENTRE, COMPUTED + cited rule; PREREG_D2534_SET2]
+Per-torus indices (code, tools/seed/family_tori_d2534.py): U4-L (1, -1, -3), U4-L' (-1, -1, 3) -> families on T3; U4-R (1, -3, 1), U4-R' (-1, 3, 1) -> families on T2;
+Higgs sector L-R (0, -1, 1) and L-R' (0, 1, 1): non-chiral (zero on T1), one vector-like pair per sector from |I2 I3| = 1.
+By the factorisation rule of hep-th/0404229 (one theta factor per torus; the family label of each sector sits on its own torus), Y_ij = u_i v_j: RANK-1 (lock verdict).
+**Reading.** (1) Good: a natural top/bottom/tau-heavy pattern with the other two families light, which is the observed shape (m3 >> m2 >> m1). (2) Cost: the first-
+and second-family masses, the Koide relation and the quark spurion are NOT produced at tree level; they must come from corrections (E3-instantons, higher-
+dimension operators, or off-diagonal flux/Wilson lines) — so v5's flavour INPUTS stay inputs in v6, now with a stated mechanism slot. (3) The Higgs count (one
+pair per L-R sector at a zero-index torus) is MSSM-like. Literature on curing rank-1 in magnetised/intersecting models (from memory, unchecked): Wilson lines
+and multiple Higgs pairs; to verify before use.
+Sources: arXiv:hep-th/0404229 (Yukawa factorisation), arXiv:hep-th/0412150 (model); search pointer arXiv:2206.08538 (mass matrices with CP phase on magnetised tori).

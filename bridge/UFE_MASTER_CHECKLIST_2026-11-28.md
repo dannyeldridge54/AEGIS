@@ -549,7 +549,7 @@ CONDITIONAL; tilt C, plateau height, lepton/neutrino/quark inputs are FITTED/INP
 | V6 | F-theory construction with a rolling fibre tau on the plateau | OPEN, sharpened (D2532): needs local 4-D7-per-O7 cancellation for the fillers (tau a constant modulus), small local tau profiles near the fluxed stacks, and a constant-coupling fibre at rho at the end |
 | V7 | Control at rho (F-theory geometric description for OUR fold) | CONDITIONAL (D2497) |
 | V8 | Engine fitter at second-order slow roll (r agreement to 5%) | CLOSED (D2533): next order breaks down at the end of inflation (FAIL by breakdown); the main engine already uses the exact background — only D2510's side fitter was affected |
-| V9 | Flavour inputs (Koide, quark spurion, neutrino fluxes) from v6's brane geometry | OPEN (inputs in v5) |
+| V9 | Flavour inputs (Koide, quark spurion, neutrino fluxes) from v6's brane geometry | STRUCTURE FOUND (D2534): left families on T3, right on T2 -> tree Yukawa RANK 1 (one heavy family); light-family masses, Koide, spurion need corrections — stay INPUT |
 | V10 | Dark sector re-homed without SU(12) (C19), consistent with v6's hidden SU(4) | CANDIDATE: the O7 tadpole fillers (8, 15, 15 unfluxed branes, f = T only) + a dark U(1) from a pair moved off the plane (D2529); DM mass not derived |
 | V11 | One fit card regenerated (GOALPOSTS step 3) and forward predictions locked incl. Delta N_eff (step 4) | DONE: fit card = D2517; forward lock PREREG_D2531_FORWARD_v6 (12 predictions, 2 new) |
 | V12 | Independent referee pass on v6 (fresh context) | OPEN |
@@ -560,8 +560,8 @@ One set = one lock, one run, one D-note. The plan stops on its own only for: a d
 | Set | Items | What is computed | Status |
 |---|---|---|---|
 | 1 | V2, V8 | Delta N_eff reading + engine check; second-order fitter vs exact tester | DONE (D2533): V2 PASS (0.08-0.09); V8 closed (exact background) |
-| 2 | V9 | Yukawa ratios from g = 3 magnetised zero-mode overlaps (theta functions) at tau = rho on the visible tori | next |
-| 3 | V3 rest | non-chiral (N = 2) sector counts for every stack pair with a zero index on one torus; mass of the vector-like (2,4_h) pairs vs brane separation | queued |
+| 2 | V9 | family tori and Yukawa structure | DONE (D2534): RANK-1 at tree level |
+| 3 | V3 rest | non-chiral (N = 2) sector counts for every stack pair with a zero index on one torus; mass of the vector-like (2,4_h) pairs vs brane separation | next |
 | 4 | V4, V5 | the tilt's size from the tension leftover; plateau prefactor A | queued (may be NULL) |
 | 5 | V10 | dark-matter mass from the off-plane filler pair | queued |
 | 6 | V6, V7 | literature: constant-coupling fibre at rho with a rolling start | queued (literature only) |
