@@ -27837,3 +27837,15 @@ knots (rho, i), with every E-built energy multiplied by kappa. At s = 3/2: kappa
 dark sector would share our knots and our potential's shape exactly; only its overall energy scale (by 4 pi^2) and SIGN differ (kappa < 0: the tension side is the negative-energy mirror of the
 packing side). (2) The dark-matter mass in the record (12.8 GeV) comes from a different chain (asymmetric DM, D2315a), not from this mirror; a mirror-sector reading would need its own
 mass law, not a power of kappa. Not tested: a mirror acting on another weight (e.g. the E_2 / s = 2 member maps to s = -1, where kappa = 0 — the mirror of the next-order term vanishes).
+
+## D2506 (29 Nov 2026) — Danny's reheating picture ("like water acting like ice at extreme heat"): reheating as a phase change for the held volume; the hot side is SAFE by the published maximal-temperature bound [CENTRE, IDEA + LITERATURE + arithmetic in code; 1 search + 1 fetch]
+Danny (06:52): "as they're getting pulled up through ... the quantum lens itself, that is when it goes from ... below Celsius ... to where atoms or molecules start acting differently. Just like in
+extreme heats, water will kind of look like ice."
+**Physics it maps to (standard).** A held modulus is an ORDERED phase: a minimum with a barrier. Heat adds a thermal free energy ~T^4 that can tilt the barrier away, so above a critical temperature the
+volume "melts" and runs to decompactification (hep-th/0404168 dilaton destabilisation; hep-th/0411109 eq. 6: T_crit ~ sqrt(m_3/2 M_P), because the barrier height is set by the gravitino mass).
+Danny's "hot ice" is the other side of the same physics: a phase that stays ordered even when hot, because the barrier (pressure) is high enough — here, because T stays below T_crit.
+**Check (in code).** v4's gravitino mass 2.5-7e5 GeV (record, line ~17379) gives T_crit = 7.8e11-1.3e12 GeV. v4's reheating temperature T_R = 8.9e8 GeV (adopted; up to 3.8e9 with full
+gravitational decay, line ~24348). T_R / T_crit = 7e-4 to 5e-3: the held volume stays "frozen" through reheating by a factor 200-1400 in temperature [O(1) constant in T_crit not fixed].
+**And the cold side (the switch).** The binding instinct from the voice talk — the hold switching on as the universe cools — is the energy-scale switch Loom tick 9 locks and runs (H below a binding scale).
+Together: cooling turns the hold ON (tick 9, to test), reheating's heat does NOT turn it off (this note). [IDEA + literature; no new run here.]
+Sources: arXiv:hep-th/0411109, arXiv:hep-th/0404168.
