@@ -22,7 +22,7 @@
     "n_s": 0.9727420442310561,
     "running": -0.0009601866864636869
    },
-   "hash": "e9bd0d8efe3d"
+   "hash": "8cdd8c5fba93"
   },
   {
    "name": "C0 axion",
@@ -42,7 +42,7 @@
    "event": "decays with the inflaton (phi -> aa closed)",
    "T_event_GeV": 890000000.0,
    "event_tag": "record",
-   "hash": "9072d40d3d88"
+   "hash": "30c9b593387e"
   },
   {
    "name": "hidden U(4) gluons",
@@ -62,7 +62,7 @@
    "event": "confinement -> glueballs",
    "T_event_GeV": 300000000000000.0,
    "event_tag": "record 1e14-1e15 (D2529/30)",
-   "hash": "2e012537c597"
+   "hash": "ffc2af977a35"
   },
   {
    "name": "volume modulus",
@@ -88,7 +88,7 @@
     "c": 1.62,
     "xi": -0.10755175305420628
    },
-   "hash": "d845e0c39dc3"
+   "hash": "a66fbc9e3ea3"
   },
   {
    "name": "P^2 blow-up modulus",
@@ -108,7 +108,7 @@
    "event": "held by condensate",
    "T_event_GeV": null,
    "event_tag": "open",
-   "hash": "33e27a29a2cf"
+   "hash": "6a421f581e12"
   },
   {
    "name": "negative-space psi",
@@ -133,7 +133,7 @@
     "g_dec": 228.75,
     "source": "D2576/D2577 computed"
    },
-   "hash": "ec5b6cb3cc29"
+   "hash": "dea2fcd34fce"
   },
   {
    "name": "gluino",
@@ -153,7 +153,7 @@
    "event": "freeze-out / decays",
    "T_event_GeV": 246.5,
    "event_tag": "x_f = 20",
-   "hash": "c7af5145a369"
+   "hash": "839de978c1a6"
   },
   {
    "name": "wino",
@@ -173,7 +173,7 @@
    "event": "freeze-out, then decays into X",
    "T_event_GeV": 34.35,
    "event_tag": "x_f = 20",
-   "hash": "b009fdcb7844"
+   "hash": "e88cf7b2ce53"
   },
   {
    "name": "gravitino",
@@ -193,7 +193,7 @@
    "event": "decays (winos -> X)",
    "T_event_GeV": 0.7040425567474062,
    "event_tag": "computed",
-   "hash": "f6bf59959d81"
+   "hash": "ca8c6872cc50"
   },
   {
    "name": "squarks, sleptons",
@@ -213,7 +213,7 @@
    "event": "decay early",
    "T_event_GeV": 100000.0,
    "event_tag": "order of magnitude",
-   "hash": "34c71bcff863"
+   "hash": "9c7ad950a851"
   },
   {
    "name": "top quark",
@@ -233,7 +233,7 @@
    "event": "annihilates / decays",
    "T_event_GeV": 8.629999999999999,
    "event_tag": "standard",
-   "hash": "8d816c6c30c4"
+   "hash": "f0dbc2aff729"
   },
   {
    "name": "W, Z",
@@ -253,7 +253,7 @@
    "event": "massive at EW breaking",
    "T_event_GeV": 160.0,
    "event_tag": "standard (lattice)",
-   "hash": "8d3d515be73f"
+   "hash": "e69c6d9d0098"
   },
   {
    "name": "Higgs",
@@ -273,7 +273,7 @@
    "event": "electroweak symmetry breaking (vev)",
    "T_event_GeV": 160.0,
    "event_tag": "standard",
-   "hash": "88864b679c97"
+   "hash": "2040ee02b17e"
   },
   {
    "name": "dark particle X",
@@ -293,7 +293,7 @@
    "event": "freeze-out (asymmetric relic)",
    "T_event_GeV": 0.512,
    "event_tag": "x_f = 25",
-   "hash": "613af5b67809"
+   "hash": "d930b1d4369a"
   },
   {
    "name": "dark photon A",
@@ -319,7 +319,7 @@
     "cmb_p": 3.6408265244291235e-39,
     "source": "computed (alpha_D 0.01, delta 1e-4, alpha_N 1e-3 chosen)"
    },
-   "hash": "387db3faaeae"
+   "hash": "b42540ecb13d"
   },
   {
    "name": "b, c quarks; tau",
@@ -339,7 +339,7 @@
    "event": "annihilate",
    "T_event_GeV": 0.15,
    "event_tag": "standard",
-   "hash": "5a0a19358957"
+   "hash": "329d5a196a7e"
   },
   {
    "name": "gluons -> hadrons",
@@ -359,7 +359,7 @@
    "event": "QCD confinement",
    "T_event_GeV": 0.155,
    "event_tag": "standard (lattice)",
-   "hash": "b3ebaaca95e9"
+   "hash": "1578ccf5605d"
   },
   {
    "name": "muon",
@@ -379,7 +379,7 @@
    "event": "annihilates",
    "T_event_GeV": 0.005285,
    "event_tag": "standard",
-   "hash": "87020d68a5c5"
+   "hash": "72b0454c9c6f"
   },
   {
    "name": "neutrinos",
@@ -399,7 +399,7 @@
    "event": "decouple",
    "T_event_GeV": 0.001,
    "event_tag": "standard",
-   "hash": "1befe12e8d82"
+   "hash": "ea1f1807e577"
   },
   {
    "name": "electron",
@@ -419,7 +419,7 @@
    "event": "e+e- annihilation heats photons",
    "T_event_GeV": 0.00017033333333333332,
    "event_tag": "standard",
-   "hash": "87020d68a5c5"
+   "hash": "230a326bcd03"
   },
   {
    "name": "nuclei (BBN)",
@@ -439,7 +439,7 @@
    "event": "deuterium bottleneck / BBN",
    "T_event_GeV": 7e-05,
    "event_tag": "standard",
-   "hash": "479751a0e766"
+   "hash": "b6306722e120"
   },
   {
    "name": "photon / atoms",
@@ -459,7 +459,7 @@
    "event": "recombination",
    "T_event_GeV": 2.6e-10,
    "event_tag": "standard (0.26 eV)",
-   "hash": "18e5bbac89ff"
+   "hash": "0131790bc920"
   },
   {
    "name": "dark energy field phi",
@@ -479,7 +479,7 @@
    "event": "thaws today",
    "T_event_GeV": 2.35e-13,
    "event_tag": "T_CMB today",
-   "hash": "2b27a165987f"
+   "hash": "98bd50b946f8"
   }
  ],
  "fixed_point": {
@@ -501,5 +501,6 @@
   "T_decay_GeV": 5.661801070848611e-05,
   "BBN_safe": false,
   "moduli_bound_30TeV": false
- }
+ },
+ "hash_rule": "sha256(name|connections|origin)[:12] (D2577a: the name was added; before, muon and electron collided)"
 }

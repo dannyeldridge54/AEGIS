@@ -28677,3 +28677,14 @@ residue class that never holds a factor becomes part of the wheel; a field quant
 populations divides into two child engines, each specialised to one (e.g. factors that split at rho vs at i; exponents by class; a field sector that behaves differently on the dark and the
 light side); (3) KEEP. A move is kept only if a locked before/after measurement shows it helps (speed or accuracy), the same rule as the five-ring engine's grower (FIVE_RING_ENGINE_DESIGN S5).
 First prototype target: the Mersenne engine — rings added/folded only when they pay, workers split by wheel class; then the field engines (a new engine born where a layer's variance is high).
+
+## D2577a (29 Nov 2026) — correction: the particle registry's hashes collided for the muon and the electron (same connections and origin); the hash rule now includes the name (sha256(name|connections|origin)[:12]); geometry/field_registry_v2.json rehashed, all 23 unique. Found by the tokenizer's dry run (cm_tokenize).
+
+## D2583 (29 Nov 2026) — CubeMind gets a "Primes" tab with a button for prime sequencing, geometry and super geometry attached (Danny 10:36) [BUILD; files in cubemind_app_patch/, deployed to Desktop\CubeMind_App\cubemind_app]
+New core/primes.py + core/helix/ (the double-helix engine and a slim copy of the 773-shape index): the button starts the helix as its own background process (endless; strands A p = 1 mod 4,
+B p = 3 mod 4 take turns; resets to the furthest link in state.json); the tab shows both strands' furthest p, turns, exponents tested, factors with their string type (split at rho / at i),
+the folds tried and kept, and every Mersenne prime found with its rho string (verified, hashed) and its SUPER GEOMETRY = the Calabi-Yau shapes in which the Mersenne prime itself is a
+singular-point order or a charge denominator (7: 222 shapes, 31: 25, 127 and above: none in this library). Server: GET /api/primes, POST /api/primes/start; launcher passes the data folder.
+Tests: cloud end-to-end (found 1279-4423 from p = 1000 in 20 s; second start refused while running); the app's own suite on the PC copy: 41 of 42 pass; the failing one
+(test_supervisor_restarts_a_dead_loop) fails identically WITHOUT this change (an engine-stop timing in the test environment) — pre-existing, not caused here.
+Also queued earlier: cm_tokenize (built and dry-tested; the dry run found the registry hash collision fixed in D2577a) — not yet sent to the PC.
