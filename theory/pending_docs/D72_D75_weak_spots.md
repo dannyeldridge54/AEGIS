@@ -26863,3 +26863,5 @@ not a small correction, which is what D2433 found (+6 e-folds from the copy's en
 stands; the CLASSICAL backreaction on the roll is not small. Consequence for tick 12's test: do the full two-field run (no integrating out), and report
 n_s, r against the single-field values.
 Source: arXiv:1404.2275.
+
+- Hints loop tick 8 (29 Nov 06:13Z): NULL — search for S-dependent condensates in Z6-II / toroidal orientifolds returned only papers already cited in the notes (hep-th/0506090, hep-th/9405031, 1009.3931). NULL ticks in a row: 1.
