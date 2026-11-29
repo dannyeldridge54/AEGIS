@@ -127,7 +127,7 @@
 | F9 | Geometric home of the quark spurion | found | NONE |
 | F10 | Strong CP θ̄ < 1e-10; neutron EDM | < 1.8e-26 e·cm *mem* | COND (θ̄ = 0 from weights) |
 | F11 | Electron EDM | < 4.1e-30 e·cm *file* | LIMIT-OK (5e-34 - 4e-33 est.) |
-| F12 | Flavour-changing neutral currents: ε_K, ΔM_d,s, B_s→μμ, b→sℓℓ, K→πνν̄ | data | SM (PeV scalars) UNTESTED |
+| F12 | Flavour-changing neutral currents: ε_K, ΔM_d,s, B_s→μμ, b→sℓℓ, K→πνν̄ | data | CONDITIONAL (D2384): kaon mixing reaches ~1 PeV for generic flavour violation (arXiv:1308.3653 abstract); at our 0.26 PeV the squark mixing × phase must be ≲ 0.15–0.25 |
 | F13 | Charged-lepton flavour violation: μ→eγ, μ→3e, μ-e conversion, τ decays | bounds | LIMIT-OK, estimate: BR(μ→eγ) ≤ 2e-15 vs 1.5e-13 (D2347); other channels not computed |
 | F14 | Proton mass, m_n - m_p, proton spin, proton radius | QCD | SM |
 | F15 | m_p/m_e = 1836.15 | — | NONE as a derivation |
@@ -490,3 +490,4 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2381: the lattice of strings rescales into itself only at the knots — by √2 at i, by √3 at ρ (rerun PASS after a logged deviation): a second candidate law for the package's ratio q. Not tested on the sky.
 - D2382: KiDS-Legacy high COSEBI modes (n = 7–20) against zero: χ² 311.5/294 (p = 0.23), control 304.0/294 — NO EXCESS; ratios 1.65–2.2 show nothing; below 1.65 untested.
 - D2383: E11 and M10 closed by structure; N1 half-closed (dark-photon part). Untested 19.
+- D2384: F12 is CONDITIONAL, not automatically safe — kaon mixing needs first-two-generation squark mixing ≲ 0.15–0.25 at our scalar mass. Untested 18.

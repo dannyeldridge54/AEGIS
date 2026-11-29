@@ -25830,3 +25830,20 @@ swampland-type checks; C3, C4 consistency conditions for v4.
 **Count.** Untested 21 -> 19 (E11, M10), with N1 half-closed.
 **Note for the pattern.** M10's condition is the same sentence as D2367's rule from the other side: the model passes the precision gravity tests exactly
 because each use keeps to its own side; any future carrier for the thread that touches ordinary matter would reopen this row.
+
+## D2384 (28 Nov 2026, evening) — pp: row F12, flavour-changing neutral currents with our heavy scalars — NOT automatically safe: CONDITIONAL [CENTRE; 1 search + 1 fetch (Altmannshofer-Harnik-Zupan, "Low Energy Probes of PeV Scale Sfermions", arXiv:1308.3653, ABSTRACT ONLY); one scaling estimate (ours); no run]
+**Literature (abstract):** in this kind of spectrum, "a sensitivity to PeV squark masses is obtained at present from kaon mixing measurements"; neutron
+electric dipole moments, mu -> e transitions and charm mixing "will start probing sfermion masses in the 100 TeV-1000 TeV range". The flavour-violation
+assumptions behind the kaon number are not in the abstract (generic, order-one mixing with phases is the usual meaning; not verified from the body).
+**Ours.** Scalars at 2.6e5 GeV = 0.26 PeV (1.3-1.6e5 GeV in the D2088 branch) — BELOW the kaon reach for generic flavour violation.
+[estimate, ours: the kaon effect scales as (mixing x phase)^2 / mass^2, so a bound "mass >~ 1 PeV at order-one mixing" becomes
+"mixing x phase <~ 0.26 at 0.26 PeV" (<~ 0.15 in the D2088 branch).]
+**Verdict.** F12 is not "Standard-Model-like by decoupling", as the checklist assumed. It is CONDITIONAL: the scalar masses must be aligned or
+near-universal in the first two generations at the 15-25% level (in mixing times CP phase). The other channels (B mesons, mu -> e gamma: D2347's
+2e-15 vs 1.5e-13; dipole moments: batch rows) are below present reach.
+**Does the model supply the alignment?** Term 17's soft terms come from the gravitino scale with gaugino masses by the loop effect; nothing in the
+record makes the scalar masses flavour-universal. By the pattern, quarks sit at the crossing with one small displacement (|u| = 0.0266, term 16): if the
+scalar masses inherit that same small parameter, the mixing is of order 0.03 — comfortably inside. That is a reading, not a computation; it turns the
+row into a concrete requirement: "squark mass mixing in the first two generations <~ 0.15-0.25, e.g. of the order of the quark spurion".
+**Count.** Untested 19 -> 18 (F12 now CONDITIONAL with a stated requirement). A forward handle: the same paper's point is that kaon, charm and
+dipole-moment experiments are the low-energy probes of exactly our scalar mass range.
