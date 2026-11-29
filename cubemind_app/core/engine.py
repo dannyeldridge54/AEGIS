@@ -4,14 +4,30 @@ import json, threading, time, traceback
 from . import tools
 
 class Engine(threading.Thread):
-    def __init__(self, store, ledger=None, idle=2.0, autoplan=True):
+    def __init__(self, store, ledger=None, idle=2.0, autoplan=True, toolkit=None, learn_every_min=0):
         super().__init__(daemon=True, name='engine')
         self.store, self.ledger, self.idle, self.autoplan = store, ledger, idle, autoplan
         self.stop_flag = threading.Event(); self.beat = time.time(); self._k = 0; self.done = 0; self._ledger_lock = threading.Lock()
+        self.toolkit, self.learn_every, self._last_learn, self._last_traj = toolkit, learn_every_min * 60, 0.0, 0.0
+
+    def housekeeping(self):
+        """Every ten minutes: today's trajectory line. Every learn_every minutes (if set): one learning question for the on-call model."""
+        now = time.time()
+        if now - self._last_traj > 600:
+            self._last_traj = now; day = time.strftime('%Y-%m-%d'); line = self.store.job_stats(now - 86400)
+            if self.toolkit is not None:
+                k = self.toolkit.summary(); line.update(items=k['items'], with_tool=k['with_tool'])
+            sc = self.store.score_summary(); n = sum(r['n'] for r in sc)
+            line['quiz_share'] = round(sum(r['good'] or 0 for r in sc) / n, 3) if n else None; line['quiz_n'] = n
+            self.store.set_trajectory(day, line)
+        if self.learn_every and self.toolkit is not None and now - self._last_learn > self.learn_every and self.store.open_quiz() == 0:
+            self._last_learn = now; q = self.toolkit.quiz(1, seed=int(now))[0]
+            tail = ' Answer with the number only.' if q['kind'] == 'number' else ' Answer with the one word only.'
+            self.store.add_ask('language', q['question'] + tail, meta={'quiz': q})
 
     def step(self):
         """One job. Returns True if a job was done."""
-        self.beat = time.time()
+        self.beat = time.time(); self.housekeeping()
         job = self.store.next_job()
         if job is None:
             if not self.autoplan: return False

@@ -40,9 +40,20 @@ def is_local_desktop(client_ip, host_header, headers):
     fwd = any(k.lower() in ('x-forwarded-for', 'forwarded', 'tailscale-user-login', 'x-forwarded-host') for k in headers)
     return loop and not fwd and host_allowed(host_header, ['localhost', '127.0.0.1'])
 
-def authorise(client_ip, host_header, headers, token, devices, allowed_hosts):
+def tailnet_login(client_ip, header_map, allowed_logins):
+    """Tailscale's own forwarder (tailscale serve) runs on this computer and stamps each request with the signed-in account.
+    It removes any copy of that header sent by the caller. So: accept it only from this computer, and only for listed accounts."""
+    try:
+        if not ipaddress.ip_address(client_ip).is_loopback: return None
+    except ValueError: return None
+    login = (header_map.get('tailscale-user-login') or '').strip().lower()
+    return login if login and login in {a.lower() for a in (allowed_logins or [])} else None
+
+def authorise(client_ip, host_header, headers, token, devices, allowed_hosts, header_map=None, allowed_logins=None):
     """Returns (ok, who, reason)."""
     if not host_allowed(host_header, allowed_hosts): return False, None, 'host not allowed'
     if is_local_desktop(client_ip, host_header, headers): return True, 'desktop', ''
+    login = tailnet_login(client_ip, header_map or {}, allowed_logins)
+    if login: return True, login, ''
     who = devices.who(token)
     return (True, who, '') if who else (False, None, 'device token needed')

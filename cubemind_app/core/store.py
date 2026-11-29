@@ -6,7 +6,9 @@ SCHEMA = """
 CREATE TABLE IF NOT EXISTS jobs(id INTEGER PRIMARY KEY, tool TEXT NOT NULL, args TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'queued',
   created REAL NOT NULL, finished REAL, fit REAL, test REAL, verdict TEXT, record TEXT, error TEXT, source TEXT DEFAULT 'auto');
 CREATE TABLE IF NOT EXISTS asks(id INTEGER PRIMARY KEY, role TEXT NOT NULL, prompt TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'queued',
-  created REAL NOT NULL, finished REAL, answer TEXT, model TEXT, error TEXT);
+  created REAL NOT NULL, finished REAL, answer TEXT, model TEXT, error TEXT, meta TEXT);
+CREATE TABLE IF NOT EXISTS scores(id INTEGER PRIMARY KEY, created REAL NOT NULL, item TEXT NOT NULL, section TEXT, kind TEXT, correct INTEGER NOT NULL, model TEXT);
+CREATE TABLE IF NOT EXISTS trajectory(day TEXT PRIMARY KEY, created REAL NOT NULL, line TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS approvals(id INTEGER PRIMARY KEY, kind TEXT NOT NULL, detail TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'waiting',
   created REAL NOT NULL, decided REAL, decided_by TEXT);
 CREATE INDEX IF NOT EXISTS j_s ON jobs(status); CREATE INDEX IF NOT EXISTS a_s ON asks(status);
@@ -45,7 +47,8 @@ class Store:
         return c
 
     # asks (on-call models, never part of the numeric loop)
-    def add_ask(self, role, prompt): return self._x('INSERT INTO asks(role,prompt,created) VALUES(?,?,?)', (role, prompt, time.time())).lastrowid
+    def add_ask(self, role, prompt, meta=None):
+        return self._x('INSERT INTO asks(role,prompt,created,meta) VALUES(?,?,?,?)', (role, prompt, time.time(), json.dumps(meta) if meta else None)).lastrowid
     def next_ask(self):
         with self._lock:
             r = self._db.execute("SELECT * FROM asks WHERE status='queued' ORDER BY id LIMIT 1").fetchone()
@@ -54,7 +57,24 @@ class Store:
     def finish_ask(self, aid, **kw):
         kw['finished'] = time.time(); kw.setdefault('status', 'done')
         self._x('UPDATE asks SET ' + ','.join(k + '=?' for k in kw) + ' WHERE id=?', (*kw.values(), aid))
-    def asks(self, limit=20): return self._rows('SELECT * FROM asks ORDER BY id DESC LIMIT ?', (limit,))
+    def asks(self, limit=20, chat_only=False):
+        return self._rows('SELECT * FROM asks ' + ('WHERE meta IS NULL ' if chat_only else '') + 'ORDER BY id DESC LIMIT ?', (limit,))
+    def recent_turns(self, n=3):
+        r = self._rows("SELECT prompt, answer FROM asks WHERE meta IS NULL AND status='done' AND role='language' ORDER BY id DESC LIMIT ?", (n,)); return r[::-1]
+    def open_quiz(self): return self._rows("SELECT COUNT(*) n FROM asks WHERE meta IS NOT NULL AND status IN ('queued','running')")[0]['n']
+
+    # scores (how the on-call model does on the toolkit's quizzes) and the daily trajectory line
+    def add_score(self, item, section, kind, correct, model):
+        self._x('INSERT INTO scores(created,item,section,kind,correct,model) VALUES(?,?,?,?,?,?)', (time.time(), item, section, kind, int(bool(correct)), model))
+    def score_summary(self):
+        return self._rows('SELECT section, COUNT(*) n, SUM(correct) AS good FROM scores GROUP BY section ORDER BY section')
+    def set_trajectory(self, day, line):
+        self._x('INSERT INTO trajectory(day,created,line) VALUES(?,?,?) ON CONFLICT(day) DO UPDATE SET created=excluded.created, line=excluded.line', (day, time.time(), json.dumps(line)))
+    def trajectory(self, limit=14):
+        return [dict(day=r['day'], **json.loads(r['line'])) for r in self._rows('SELECT * FROM trajectory ORDER BY day DESC LIMIT ?', (limit,))]
+    def job_stats(self, since):
+        r = self._rows("SELECT COUNT(*) n, SUM(verdict='PASS') p, AVG(finished-created) t FROM jobs WHERE finished>=? AND verdict IS NOT NULL", (since,))[0]
+        return {'checks': r['n'] or 0, 'pass_share': round((r['p'] or 0) / r['n'], 4) if r['n'] else None, 'mean_seconds': round(r['t'], 4) if r['t'] is not None else None}
 
     # approvals
     def add_approval(self, kind, detail): return self._x('INSERT INTO approvals(kind,detail,created) VALUES(?,?,?)', (kind, detail, time.time())).lastrowid

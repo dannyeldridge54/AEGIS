@@ -1,7 +1,7 @@
 """On-call models. They are NOT in the numbers loop. A model is loaded only when someone asks for it (the Ask page, or a job that needs
 words or a picture), does its one task, and is unloaded again so the card is free.
 Roles are set in config: language (talking, writing text files), coder, vision (reading pictures), image (making pictures)."""
-import json, threading, time, urllib.request
+import json, re, threading, time, urllib.request
 
 DEFAULT_ROLES = {
     'language': {'kind': 'ollama', 'model': 'qwen3:14b'},
@@ -29,18 +29,55 @@ def call(role_cfg, prompt, host='http://127.0.0.1:11434', timeout=600, post=_pos
         return json.dumps(out)[:4000], role_cfg['url']
     raise RuntimeError('unknown role kind')
 
+RULES = ("You are CubeMind's on-call voice. Numbers come from the records below, never from memory. Every record has a standing: "
+         "say it. If a record is ASSUMED, OPEN or FAIL, say so plainly. If the records do not cover the question, say you do not know. Be brief.")
+
+def _get(url, timeout=3):
+    with urllib.request.urlopen(url, timeout=timeout) as r: return json.loads(r.read().decode())
+
 class OnCall(threading.Thread):
     """Serves the ask queue one at a time, so only one model is ever loaded."""
-    def __init__(self, store, roles=None, host='http://127.0.0.1:11434', idle=1.0, post=_post):
+    def __init__(self, store, roles=None, host='http://127.0.0.1:11434', idle=1.0, post=_post, toolkit=None, status=None, get=_get):
         super().__init__(daemon=True, name='oncall')
         self.store, self.roles, self.host, self.idle, self.post = store, dict(DEFAULT_ROLES, **(roles or {})), host, idle, post
-        self.stop_flag = threading.Event(); self.beat = time.time()
+        self.stop_flag = threading.Event(); self.beat = time.time(); self.toolkit = toolkit; self.status = status; self.get = get
+        self.models = {'checked': 0, 'reachable': None, 'present': []}
+    def check_models(self):
+        """Is the model service up, and which of the configured models does it have? Never fatal."""
+        try:
+            names = {m.get('name', '') for m in self.get(self.host + '/api/tags').get('models', [])}
+            want = {r: c.get('model') for r, c in self.roles.items() if c.get('kind') == 'ollama' and c.get('model')}
+            self.models = {'checked': time.time(), 'reachable': True, 'present': sorted(r for r, m in want.items() if m in names),
+                           'missing': sorted(r for r, m in want.items() if m not in names)}
+        except Exception:
+            self.models = {'checked': time.time(), 'reachable': False, 'present': [], 'missing': []}
+        return self.models
+    def build_prompt(self, question):
+        """Look-up first: the matching toolkit records, the live status and the last turns go in front of the question."""
+        parts = [RULES]
+        if self.toolkit is not None:
+            hits = self.toolkit.search(question, 3)
+            if hits: parts.append('RECORDS:\n' + '\n---\n'.join(self.toolkit.lesson(i) for i in hits))
+        if self.status is not None: parts.append('STATUS NOW: ' + json.dumps(self.status(), default=str))
+        for t in self.store.recent_turns(3): parts.append('EARLIER — asked: ' + t['prompt'][:400] + '\nanswered: ' + (t['answer'] or '')[:400])
+        parts.append('QUESTION: ' + question); return '\n\n'.join(parts)
     def step(self):
-        self.beat = time.time(); a = self.store.next_ask()
+        self.beat = time.time()
+        if time.time() - self.models['checked'] > 120: self.check_models()
+        a = self.store.next_ask()
         if a is None: return False
         try:
             if a['role'] not in self.roles: raise RuntimeError('unknown role ' + a['role'])
-            text, model = call(self.roles[a['role']], a['prompt'], host=self.host, post=self.post)
+            meta = json.loads(a['meta']) if a.get('meta') else None
+            prompt = a['prompt'] if (meta or a['role'] != 'language') else self.build_prompt(a['prompt'])
+            text, model = call(self.roles[a['role']], prompt, host=self.host, post=self.post)
+            if meta and meta.get('quiz') and self.toolkit is not None:      # a learning question: grade it against the toolkit
+                q = meta['quiz']; ans = text.strip().split('\n')[-1].strip()
+                if q['kind'] == 'number':
+                    m = re.findall(r'[-+]?\d*\.?\d+(?:[eE][-+]?\d+)?', ans); ans = m[-1] if m else ''
+                else:
+                    m = re.findall(r'DERIVED|COMPUTED|FITTED|INPUT|ASSUMED|CONDITIONAL|OPEN|FAIL', ans.upper()); ans = m[-1] if m else ''
+                self.store.add_score(q['id'], self.toolkit.get(q['id'])['section'], q['kind'], self.toolkit.grade(q, ans), model)
             self.store.finish_ask(a['id'], answer=text, model=model)
         except Exception as e:
             self.store.finish_ask(a['id'], status='unavailable', error=str(e)[:300])

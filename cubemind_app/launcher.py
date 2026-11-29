@@ -17,7 +17,8 @@ from cubemind_app.core import tools, fingerprint
 from cubemind_app.service import guard, server
 
 DEFAULT_CONFIG = {'owner': 'Danny Eldridge', 'listen': ['127.0.0.1'], 'allowed_hosts': ['localhost', '127.0.0.1'], 'preferred_port': 8765,
-                  'ollama': 'http://127.0.0.1:11434', 'roles': DEFAULT_ROLES, 'open_browser': True, 'autoplan': True}
+                  'ollama': 'http://127.0.0.1:11434', 'roles': DEFAULT_ROLES, 'open_browser': True, 'autoplan': True,
+                  'tailscale_logins': [], 'learn_every_min': 0}
 
 def home():
     return Path(os.environ.get('CUBEMIND_HOME') or (Path(os.environ.get('LOCALAPPDATA', Path.home())) / 'CubeMind'))
@@ -37,10 +38,12 @@ class App:
         self._post = post; self.restarts = {'engine': 0, 'oncall': 0}; self.started = time.time(); self.servers = []; self.port = None
         self._spawn_engine(); self._spawn_oncall()
 
-    def _spawn_engine(self): self.engine = Engine(self.store, self.ledger, autoplan=self.cfg.get('autoplan', True)); self.engine.start()
+    def _spawn_engine(self):
+        self.engine = Engine(self.store, self.ledger, autoplan=self.cfg.get('autoplan', True), toolkit=self.toolkit, learn_every_min=self.cfg.get('learn_every_min', 0)); self.engine.start()
     def _spawn_oncall(self):
         kw = {'post': self._post} if self._post else {}
-        self.oncall = OnCall(self.store, roles=self.cfg.get('roles'), host=self.cfg['ollama'], **kw); self.oncall.start()
+        self.oncall = OnCall(self.store, roles=self.cfg.get('roles'), host=self.cfg['ollama'], toolkit=self.toolkit,
+                             status=lambda: {'health': self.health(), 'counts': self.store.job_counts()}, **kw); self.oncall.start()
 
     def health(self):
         return {'loop': 'running' if self.engine.is_alive() else 'stopped', 'on-call': 'ready' if self.oncall.is_alive() else 'stopped',
@@ -53,7 +56,7 @@ class App:
 
     def as_dict(self):
         return {'store': self.store, 'devices': self.devices, 'hosts': self.cfg['allowed_hosts'], 'roles': self.oncall.roles, 'tools': tools.TOOLS,
-                'toolkit': self.toolkit, 'health': self.health}
+                'toolkit': self.toolkit, 'health': self.health, 'logins': self.cfg.get('tailscale_logins', []), 'models': lambda: self.oncall.models}
 
     def serve(self):
         for addr in self.cfg['listen']:

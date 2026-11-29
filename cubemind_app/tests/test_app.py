@@ -138,3 +138,42 @@ def test_refuses_public_listen(tmp_path):
         try: app.serve(); assert False
         except ValueError as e: assert 'refusing' in str(e)
     finally: app.stop()
+
+# ---- chat with look-up first, learning questions, trajectory, private-network sign-in
+def test_chat_prompt_carries_records_status_and_rules(tmp_path):
+    seen = {}
+    def post(url, body, timeout): seen.update(body); return {'response': 'r is conditional'}
+    st = Store(tmp_path / 'a.sqlite'); oc = OnCall(st, post=post, toolkit=Toolkit(PACK), status=lambda: {'loop': 'running'}, get=lambda u: {'models': []})
+    st.add_ask('language', 'what is the tensor ratio r and can I build on it?'); oc.step()
+    p = seen['prompt']; assert 'RECORDS:' in p and 'Tensor-to-scalar ratio' in p and 'CONDITIONAL' in p and 'STATUS NOW' in p and 'never from memory' in p
+    st.add_ask('language', 'and the plateau?'); oc.step(); assert 'EARLIER' in seen['prompt']
+
+def test_learning_question_is_asked_graded_and_kept_out_of_chat(tmp_path):
+    k = Toolkit(PACK); st = Store(tmp_path / 'a.sqlite'); e = Engine(st, None, toolkit=k, learn_every_min=1, autoplan=False)
+    e.housekeeping(); a = st.asks()[0]; q = json.loads(a['meta'])['quiz']; it = k.get(q['id'])
+    right = str(it['status'] if q['kind'] == 'standing' else it['value'])
+    oc = OnCall(st, post=lambda u, b, t: {'response': 'I think the answer is\n' + right}, toolkit=k, get=lambda u: {'models': []}); oc.step()
+    s = st.score_summary(); assert sum(r['n'] for r in s) == 1 and sum(r['good'] for r in s) == 1
+    assert st.asks(chat_only=True) == [] and e.store.open_quiz() == 0
+    e.housekeeping(); assert len(st.asks()) == 1          # not yet time for the next one
+
+def test_trajectory_line_written(tmp_path):
+    st = Store(tmp_path / 'a.sqlite'); e = Engine(st, None, toolkit=Toolkit(PACK)); e.step()
+    for _ in range(6): e.step()
+    e._last_traj = 0; e.housekeeping(); t = st.trajectory()
+    assert len(t) == 1 and t[0]['items'] >= 20 and t[0]['checks'] >= 4 and t[0]['pass_share'] == 1.0
+
+def test_model_check_reports_missing_and_unreachable(tmp_path):
+    st = Store(tmp_path / 'a.sqlite')
+    oc = OnCall(st, get=lambda u: {'models': [{'name': 'qwen3:14b'}]}); m = oc.check_models()
+    assert m['reachable'] and 'language' in m['present'] and 'coder' in m['missing']
+    def down(u): raise OSError('refused')
+    assert OnCall(st, get=down).check_models()['reachable'] is False
+
+def test_private_network_sign_in(tmp_path):
+    d = guard.Devices(tmp_path / 'd.json'); hosts = ['localhost', 'pc.tail1234.ts.net']; ok = ['danny@example.com']
+    A = lambda ip, hm: guard.authorise(ip, 'pc.tail1234.ts.net', list(hm), None, d, hosts, header_map=hm, allowed_logins=ok)
+    assert A('127.0.0.1', {'tailscale-user-login': 'Danny@Example.com'})[:2] == (True, 'danny@example.com')
+    assert not A('127.0.0.1', {'tailscale-user-login': 'someone@else.com'})[0]          # not on the list
+    assert not A('100.64.1.2', {'tailscale-user-login': 'danny@example.com'})[0]        # header not from this computer's forwarder
+    assert not guard.authorise('127.0.0.1', 'pc.tail1234.ts.net', [], None, d, hosts, header_map={'tailscale-user-login': 'danny@example.com'}, allowed_logins=[])[0]

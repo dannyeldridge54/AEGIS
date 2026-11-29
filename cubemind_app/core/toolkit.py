@@ -58,6 +58,15 @@ class Toolkit:
             by[it['status']] = by.get(it['status'], 0) + 1; sec[it['section']] = sec.get(it['section'], 0) + 1
         return {'name': self.meta.get('name'), 'version': self.meta.get('version'), 'items': len(self.items), 'by_status': by, 'by_section': sec,
                 'with_tool': sum(1 for it in self.items.values() if it.get('tool'))}
+    def search(self, text, k=3):
+        """The k items whose words best match the text (plain word overlap; no model)."""
+        words = {w for w in ''.join(c.lower() if c.isalnum() else ' ' for c in text).split() if len(w) > 2}
+        scored = []
+        for it in self.items.values():
+            hay = (it['title'] + ' ' + it['statement'] + ' ' + it['section'] + ' ' + it['id']).lower()
+            n = sum(1 for w in words if w in hay)
+            if n: scored.append((n, it['id']))
+        return [i for _, i in sorted(scored, reverse=True)[:k]]
     def export(self): return {'meta': self.meta, 'items': list(self.items.values())}
 
     # learning and testing

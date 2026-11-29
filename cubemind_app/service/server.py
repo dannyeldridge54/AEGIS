@@ -23,7 +23,8 @@ def make_handler(app):
             self.send_header('Cache-Control', 'no-store'); self.send_header('X-Content-Type-Options', 'nosniff'); self.end_headers(); self.wfile.write(b)
         def _auth(self):
             tok = (self.headers.get('Authorization') or '').removeprefix('Bearer ').strip() or None
-            return guard.authorise(self.client_address[0], self.headers.get('Host'), list(self.headers.keys()), tok, app['devices'], app['hosts'])
+            return guard.authorise(self.client_address[0], self.headers.get('Host'), list(self.headers.keys()), tok, app['devices'], app['hosts'],
+                                   header_map={k.lower(): v for k, v in self.headers.items()}, allowed_logins=app.get('logins'))
         def _body(self):
             n = int(self.headers.get('Content-Length') or 0)
             if n > 200_000: raise ValueError('too large')
@@ -36,8 +37,9 @@ def make_handler(app):
             if not ok: return self._send(401, {'error': why})
             st = app['store']
             if self.path == '/api/status': return self._send(200, {'who': who, 'health': app['health'](), 'counts': st.job_counts(), 'jobs': st.jobs(25),
-                                                                     'toolkit': app['toolkit'].summary() if app.get('toolkit') else None})
-            if self.path == '/api/asks': return self._send(200, {'asks': st.asks(), 'roles': sorted(app['roles'])})
+                                                                     'toolkit': app['toolkit'].summary() if app.get('toolkit') else None,
+                                                                     'trajectory': st.trajectory(7), 'quiz': st.score_summary(), 'models': app['models']()})
+            if self.path == '/api/asks': return self._send(200, {'asks': st.asks(30, chat_only=True), 'roles': sorted(app['roles'])})
             if self.path == '/api/approvals': return self._send(200, {'approvals': st.approvals()})
             if self.path == '/api/toolkit' and app.get('toolkit'): return self._send(200, app['toolkit'].export())
             self._send(404, {'error': 'not found'})
