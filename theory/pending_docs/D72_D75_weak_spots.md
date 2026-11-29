@@ -27722,3 +27722,17 @@ branches read: (a) the rolling "shape" is the M/F-theory torus = IIB tau: E_{3/2
 (C13's g_s = 1.155 problem, FORK-S (a)); (b) a geometric torus shape (tonight's Z6' T3): log-eta at leading order, E_2 only at next order, plateau form postulated (D2495).
 Note: the species-scale desert at rho for E_{3/2} is the same point as our vacuum and Danny's densest packing (D2474) — a third independent "rho is special" statement in print.
 Sources: arXiv:2310.07213.
+
+## D2497 (29 Nov 2026, pp) — zoom-out on FORK-S: in F-theory the "dilaton" IS a torus shape, O(1) coupling is generic, and the record already has a host (D2327) — so C13's g_s = 1.155 at rho is not by itself a pathology [CENTRE, LITERATURE + RECORD; 1 search + 1 fetch]
+Source: arXiv:1603.01639 (Halverson, "Strong coupling in F-theory and geometrically non-Higgsable seven-branes"), abstract/intro: near non-Higgsable seven-branes "the string coupling is
+O(1)", and "essentially all F-theory compactifications have regions with order one string coupling"; non-Higgsable seven-branes are "generic" in 6D and 4D F-theory; axiodilaton
+profiles computed in sec. 3.3-3.4 (J = 1, J = 0 cases; not reached). Record D2327 (Grassi-Halverson-Shaneson-Taylor, arXiv:1409.8295): non-Higgsable SU(3) on a type IV fibre and SU(2)
+on type III, SM matter (3,2), 3, 2, 1 at their crossing, E6 there, "do not admit a weakly coupled type IIB description", described geometrically; Kodaira J = 0 <-> tau = rho, J = 1728
+<-> tau = i [classification, from memory, flagged there].
+**Pattern (Danny's zoom-out rule).** Tonight's three threads meet here: (1) 2310.07213 (D2496): a torus shape with E_{3/2} and the species-scale maximum at rho is the M/F-theory torus,
+whose shape IS the IIB axio-dilaton; (2) in F-theory that torus is the elliptic fibre — the dilaton is literally a complex-structure modulus, so FORK-S's "(a) S rolls" and "(b) a shape
+rolls" are the same kind of object there; (3) O(1) coupling at rho is generic and geometrically controlled (1603.01639), with a published SM-like host at the rho/i points (D2327).
+**For the checklist.** C13 (control at g_s = 1.155): on branch (a) the answer to look for is the F-theory geometric description, not weak coupling — a CONDITIONAL route, not a MISS by
+construction; C14 (F-theory description at rho): candidate host D2327 (no inflation sector in it). Owed: whether the fibre's tau can ROLL in F-theory (moving 7-branes / complex
+structure of the elliptic CY4) on the scale of inflation, and the IIA-Z6' results of tonight (D2453-D2495) have no direct F-theory dual stated — they belong to branch (b).
+Sources: arXiv:1603.01639, arXiv:1409.8295 (via D2327).
