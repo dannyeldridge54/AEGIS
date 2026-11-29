@@ -1,0 +1,95 @@
+{
+ "S5": {
+  "M_half_band": [
+   57471264325.54801,
+   446302002811145.5
+  ],
+  "reaches_wino": false,
+  "verdict": "WITHDRAW-WINO"
+ },
+ "S6": {
+  "M_S_band": [
+   57471264325.54801,
+   446302002811145.5
+  ],
+  "rule": "1706.00013: tan beta ~ 1; degenerate OK near 1e10 GeV; non-degeneracy xi >~ 10-100 needed toward 1e16 GeV",
+  "verdict": "CONDITIONAL"
+ },
+ "S7": {
+  "all_pass": true,
+  "verdict": "PASS"
+ },
+ "S8": {
+  "n=0.333": {
+   "final_fraction": 8.574711460959339e-05,
+   "median": {
+    "log_m32": 15.625,
+    "Z": 1.1,
+    "log_M1": 12.75
+   },
+   "L7_fraction": 0.00024009192090686149,
+   "ranges": {
+    "log_m32": [
+     15.625,
+     15.625
+    ],
+    "Z": [
+     0.9,
+     1.3
+    ],
+    "log_M1": [
+     12.75,
+     12.75
+    ]
+   }
+  },
+  "n=1": {
+   "final_fraction": 0.0034298845843837356,
+   "median": {
+    "log_m32": 15.5,
+    "Z": 1.8,
+    "log_M1": 12.25
+   },
+   "L7_fraction": 0.005127677453653685,
+   "ranges": {
+    "log_m32": [
+     15.0,
+     15.625
+    ],
+    "Z": [
+     0.9,
+     3.0
+    ],
+    "log_M1": [
+     12.0,
+     12.75
+    ]
+   }
+  },
+  "n=2": {
+   "final_fraction": 0.006791171477079796,
+   "median": {
+    "log_m32": 15.3125,
+    "Z": 1.9000000000000001,
+    "log_M1": 12.125
+   },
+   "L7_fraction": 0.010015262986400507,
+   "ranges": {
+    "log_m32": [
+     14.625,
+     15.625
+    ],
+    "Z": [
+     0.9,
+     3.0
+    ],
+    "log_M1": [
+     11.75,
+     12.75
+    ]
+   }
+  },
+  "seesaw_y_at_median": 0.05419207169771741,
+  "verdict": "SURVIVES"
+ }
+}

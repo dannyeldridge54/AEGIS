@@ -28795,3 +28795,12 @@ Set 3 robustness: c_K x0.5 2.8%, x2 4.6%, phi0 0.1 M_P 4.2%, r 3e-4 and 5e-4 4.2
 Set 4 at the median: L0-R15 all PASS. FLAG: sequestered gaugino scale M_1/2 ~ m3/2/sqrt(Vol) = 9.5e12 GeV vs the v6 wino 0.687 TeV — the v6 wino cannot be this SUSY breaking's gaugino.
 Remaining derivations (next sets): (S5) the wino: either it is not at 0.687 TeV (high-scale SUSY; drop the wino share of DM) or a separate light-gaugino mechanism is needed;
  (S6) Higgs mass 125 GeV with SUSY at ~1e15 GeV (high-scale SUSY needs tan beta near 1 — check against the bidoublet Y_u = Y_d); (S7) gravitino abundance from inflaton/thermal production at T_R 5.5e8.
+
+## D2596 (CENTRE) — Sets 5-8 after the closure (PREREG_D2596_SETS_5_8; DEVIATIONS D1: edges read out separately, nothing rerun)
+S5 wino: sequestered gaugino band M_1/2 = m3/2/sqrt(Vol) x[0.1, 10] = 5.7e10 - 4.5e14 GeV over the region — never 0.687 TeV. WITHDRAW-WINO: the v6 forward test "wino 0.687 TeV" is withdrawn under the
+ D2595 closure (unless a separate light-gaugino mechanism is derived); wino DM share = 0.
+S6 Higgs: M_S in the same band. Per arXiv 1706.00013, m_h = 125 GeV at such scales needs tan beta ~ 1 and, toward 1e16 GeV, a non-degenerate spectrum (xi >~ 10-100); degenerate works near 1e10. CONDITIONAL.
+S7 gravitino abundance: m3/2 > 10 T_R and m_vol < 2 m3/2 over the whole region -> no thermal or decay gravitinos. PASS.
+S8 physical Phi -> N N branching (Gamma_N = n^2 m M1^2 (1-4M1^2/m^2)^{3/2}/(16 pi M_P^2)): region survives but shrinks — n = 1/3: 0.009%; n = 1: 0.34%; n = 2: 0.68%.
+ n = 1 confirmed edges: log m3/2 15.097-15.659 (both set by baryogenesis), Z >= 0.867 (set by N_eff; to range end 3), log M1 12.177-12.699 (baryogenesis). Median (15.5, 1.8, 12.25). Seesaw y_nu3 = 0.054 (natural). SURVIVES.
+New strain found: m3/2 = 1.25e15 - 4.6e15 GeV sits at or above the KK scale (M_s/Vol^{1/6} = 1.4e15; M_P/Vol^{2/3} = 4.9e15) and within a factor ~1.5-5 of M_s = 6.75e15 -> 4D supergravity control is marginal. Next set (D2597): EFT-control layer.

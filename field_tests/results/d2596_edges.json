@@ -1,0 +1,41 @@
+{
+ "log_m32_low": {
+  "edge": 15.097304672002792,
+  "confirmed": true,
+  "set_by": [
+   "L7 baryogenesis"
+  ]
+ },
+ "log_m32_high": {
+  "edge": 15.659281253814697,
+  "confirmed": true,
+  "set_by": [
+   "L7 baryogenesis"
+  ]
+ },
+ "Z_low": {
+  "edge": 0.8665642261505127,
+  "confirmed": true,
+  "set_by": [
+   "R10 N_eff"
+  ]
+ },
+ "Z_high": {
+  "edge": 3,
+  "at_range_end": true
+ },
+ "log_M1_low": {
+  "edge": 12.17685417830944,
+  "confirmed": true,
+  "set_by": [
+   "L7 baryogenesis"
+  ]
+ },
+ "log_M1_high": {
+  "edge": 12.699164062738419,
+  "confirmed": true,
+  "set_by": [
+   "L7 baryogenesis"
+  ]
+ }
+}
