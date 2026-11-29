@@ -26939,3 +26939,12 @@ That bites on D2431's route (an anomalous-U(1) D-term with a charged field holdi
 DURING inflation (strings formed early and diluted), as in arXiv:hep-th/0503178's setup — not if the U(1) breaks as inflation ends. The copy route has no
 U(1) and makes no strings. Our record's other symmetry breakings (rank-9 condensates, dark U(1)) need the same check when they are placed. [reading]
 Sources: arXiv:2404.02705.
+
+## D2440 (29 Nov 2026, hints loop tick 15) — M14 fifth forces / atom interferometry / Casimir: closed by structure, same condition as M10 [CENTRE, RECORD; no search, no computation]
+These tests need a LIGHT field with a long-range, composition- or mass-coupled (monopole) force on ordinary matter. What the model has today: the coupling S
+and every size heavy after inflation (H7: >= 30 TeV, so ranges far below a micron, as M5 already says); the size held by the copy / racetrack is heavy after
+the hand-over (D2418: racetrack stiffness 1.67e5); the dark-energy thread couples to the dark baryon only (D2352) with no carrier among fields touching
+ordinary matter (D2377). The one ultralight field that does touch ordinary physics is the photon-axion (m ~ 1e-33 eV, N3): a pseudoscalar, so a monopole
+(spin-independent) force on matter needs an extra CP-violating scalar coupling the model does not contain [reading; the axion's spin-dependent dipole
+couplings are not computed]. **M14: LIMIT-OK by structure**, conditional on (i) the thread's carrier staying dark-only (as M10) and (ii) no CP-even
+coupling of the photon-axion to matter. Was UNTESTED.

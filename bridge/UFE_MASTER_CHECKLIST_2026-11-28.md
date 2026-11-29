@@ -262,7 +262,7 @@
 | M11 | Black-hole shadows (EHT) | GR | SM NEW |
 | M12 | Lorentz invariance; CPT | exact | SM |
 | M13 | Black-hole superradiance (ultralight axions) | spin bounds | LIMIT-OK |
-| M14 | Fifth forces, atom interferometry, Casimir | bounds | UNTESTED |
+| M14 | Fifth forces, atom interferometry, Casimir | bounds | LIMIT-OK by structure (D2440): every scalar touching matter is heavy; conditional on a dark-only thread carrier and no CP-even coupling of the photon-axion |
 | M15 | Stochastic GW background (PTA nHz; LISA band; inflation; kination; walls) | data / future | NONE computed |
 | M16 | Primordial black holes | bounds | X |
 
