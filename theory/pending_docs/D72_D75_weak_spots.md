@@ -28376,3 +28376,14 @@ chi = 6: (12,15,13,10,25)[75], (8,5,11,12,9)[45]. Positive chi is rare in this f
 larger, so the 179/363 "pass" rate does not test the chi values (they passed the independent validation). Recorded; the mirror test needs the dual-group construction.
 **Next layers (not run):** layer 2 (a del Pezzo divisor not met by the visible stacks) needs each survivor's toric data (the Newton polytope of W and its triangulation) — the next piece of the
 grower; layer 3 (room for the MSSM stacks in the D7 charge budget) needs the second Chern class and intersection numbers; layers 4-5 then go on the engine.
+
+## D2550 (29 Nov 2026) — the Calabi-Yau library is built and saved: 773 shapes, 14 in the tilt's window (chi = 4, 6, 8, 12, 14), 16 on the sign-tension side (chi = -4..-14), each with engine-ready numbers [CENTRE, COMPUTED; PREREG_D2550_CY_LIBRARY]
+Danny 08:34: "build a few, get them calculated and save them for later ... whenever we finalize the field, we start testing other probabilities."
+Grower of D2549 at exponent cap 12 (validation passed again; 1 min 51 s). Every model checked: c/3 = sum(1 - 2q) = 3 and integer Milnor number — 0 failures (verdict BUILT).
+File: geometry/cy_library_v1.json — all 773 models (structure, exponents, weights, degree, chi, c/3, Milnor number), the 14 positive-window survivors with the tilt C at Vol 1.03-1.16e4 and the
+volume each needs for the engine's C = 3.4e-7..1.25e-6, and the 16 negative partners. Volumes needed: chi = 4: 3.2e3-1.2e4; 6: 4.8e3-1.8e4; 8: 6.5e3-2.4e4; 12: 9.7e3-3.6e4; 14: 1.1e4-4.2e4 —
+the string-scale volume 1.03-1.16e4 (D2537) sits inside the ranges for chi = 4-14 (best centred for chi ~ 6-8).
+Owed per entry (listed in the file): h11/h21, del Pezzo divisors (layer 2), c2 + intersection numbers (layer 3), the true mirror (dual group).
+**Danny 08:36 idea (recorded as an IDEA, not a result):** the same "growing shapes and keeping the stable ones" approach as a way to compress / predict superheavy elements beyond the
+table. Honest note: those are set by nuclear forces at MeV scales, not by the extra-dimensional shapes; the bridge is the PACKING / shell-closure idea (D2474), which has a clean test:
+does a packing ladder reproduce the known magic numbers 2, 8, 20, 28, 50, 82, 126 and then say where the next closures (Z = 114/120/126, N = 184 in the literature) sit?
