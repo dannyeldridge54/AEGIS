@@ -521,3 +521,7 @@ Rows marked INPUT, SM, X or NONE-with-no-known-theory stay as labelled; they are
 - D2414: Q37 closed as ARCHIVAL from the record (D715, D1025, line 10260) — no new work. Every row of the checklist now has a standing.
 - D2415/D2416: founding step re-read — NULL (one 3/2 identity); layers — published log-periodic searches (A < 0.022–0.039) cover our frequencies (0.10–0.19 in ln k) only formally: at that slowness a layer pattern looks like tilt/running and is limited only to A ≲ 0.3–0.7. No CMB test possible; needs a derived amplitude and a small-scale probe.
 - D2417: term 12 candidate — separate copy during the roll + racetrack at the end; sudden hand-over needs h tuned to 0.1%; gradual (racetrack forming over the last e-folds) needs no tuning but needs the coefficient function D2362 asked for. One cheap locked run owed (ramp k = 1, 3, 10 e-folds).
+- D2418: that locked run, running (k = 0 unreliable solver; k = 1 miss -0.024%, leftover 0.10; k = 3, 10 pending).
+- D2419, D2420: two fast evaluators for an engine knob search, both REJECTED by their locks (D2420 gives 5e-5 for k = 1 vs 0.10).
+- D2394a: correction — the copy is LIGHT at strength 0.1 (0.22-0.57 x H^2, not 3.0-4.6); heavy only near strength 1, where it rests near 1.8. Caveat on D2417.
+- D2421: step-size check of D2418 k = 1, running (D2418's steps 0.05 vs the racetrack's ~0.003 period).

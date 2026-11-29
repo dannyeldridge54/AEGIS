@@ -1,7 +1,7 @@
 {
  "meta": {
   "name": "Field Toolkit",
-  "version": "0.3 (29 Nov 2026)",
+  "version": "0.4",
   "note": "Seeded from UFE_EQUATION_v5 and the D-notes. Standings are copied, not improved."
  },
  "items": [
@@ -443,9 +443,9 @@
    "id": "hold.copy",
    "section": "container",
    "title": "Separate 3/2 copy on the size's own lattice",
-   "statement": "Holds the size at any strength during inflation; resting size set by the strength; no literature home.",
+   "statement": "Has a resting point at any strength during inflation, set by the strength; but with the inflation energy in the expansion rate it is LIGHT at strength 0.1 (mass^2/H^2 about 0.22-0.57, below 9/4) and heavy only near strength 1 (about 3.5-5), where it rests near 1.8. No literature home.",
    "status": "CONDITIONAL",
-   "source": "D2394, D2395 (postulate)",
+   "source": "D2394, D2394a (correction), D2395 (postulate)",
    "needs": [
     "fn.e32"
    ]
@@ -660,6 +660,18 @@
      "knot": "i"
     }
    }
+  },
+  {
+   "id": "hold.twoobj",
+   "section": "container",
+   "title": "Two objects in sequence: fading copy + racetrack ramped in",
+   "statement": "Candidate for term 12: the copy holds the size during the roll, a racetrack forming over the last k e-folds holds it after. Locked test D2418 running; caveat D2394a: at strength 0.1 the copy is light during inflation.",
+   "status": "OPEN",
+   "source": "D2417, D2418 (running), D2394a",
+   "needs": [
+    "hold.copy",
+    "hold.racetrack"
+   ]
   }
  ]
 }
