@@ -27031,3 +27031,13 @@ range D2443 found to pass both rules (a kappa = 2). It also sits on the dark cyc
 dual Coxeter 6-7 (m = 1) or ~12 (m = 2) is the same rank class v4's other groups have — still not placed. And the dark SU(12)'s own tadpole fit is doubtful.
 **Status.** Item (i) of term 12 reduces to the long-owed task "write v4's explicit brane configuration", now with a concrete target: a fluxed condensing
 stack of dual Coxeter 6-7 (m = 1) or ~12 (m = 2), parallel to and separated from the visible stacks, on the visible size's cycle, inside the tadpole.
+
+## D2449 (29 Nov 2026, hints loop tick 25) — F4 Koide for pole vs running masses: computed; it holds only for pole masses [CENTRE, FIT (arithmetic in code); no search; the running masses are FROM MEMORY and flagged]
+Q = (m_e + m_mu + m_tau) / (sqrt m_e + sqrt m_mu + sqrt m_tau)^2 [code]:
+- pole masses (PDG: 0.51099895, 105.6583755, 1776.93 MeV): Q - 2/3 = -2.2e-6 (the same deviation the Hexagon engine's N3 node reports: koide_dev -2.20e-6);
+- running masses at M_Z (0.48657, 102.718, 1746.24 MeV — FROM MEMORY, the usual MS-bar values, unchecked here): Q - 2/3 = +1.26e-3, about 600 times larger.
+**Bearing.** The relation is a pole-mass relation. Our record reads the lepton masses at rho through "rungs" (F1, F2: COND on equipartition), i.e. a mechanism
+set at the compactification scale; running from there to the low scale moves Q by more than the 1e-3 seen already between the pole and M_Z. So either the
+mechanism must be stated for pole masses (unusual for a high-scale origin), or the 2/3 at the pole is a coincidence our high-scale picture does not explain.
+This is the standard objection to any high-scale origin of Koide. **F4: NONE -> computed, with a stated tension for F2.** Owed: check the running masses
+against a source before using the 1.26e-3, and state at which scale our rung mechanism sets Q.

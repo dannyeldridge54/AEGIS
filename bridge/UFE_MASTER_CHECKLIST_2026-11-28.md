@@ -119,7 +119,7 @@
 | F1 | Charged-lepton masses e, μ, τ | PDG | FIT (rungs 0/1/2 + two trust inputs) |
 | F2 | Koide Q = 2/3 | exact to 1e-5 | COND (P-F1 equipartition) |
 | F3 | Koide phase δ = 2/9 | empirical | INPUT (I2) |
-| F4 | Koide for pole vs running masses | — | NONE |
+| F4 | Koide for pole vs running masses | — | COMPUTED (D2449): pole Q−2/3 = −2.2e-6; running at M_Z +1.26e-3 (masses from memory) — a pole-mass relation; tension for a high-scale origin (F2) |
 | F5 | Six quark masses | PDG / FLAG | FIT (one spurion |u| ≈ 0.0266) |
 | F6 | CKM three angles | PDG | FIT |
 | F7 | CKM phase / Jarlskog J = 3.1e-5 | *file* | geometric charges: MISS under lock (D1827); spurion: FIT (D2376) |
