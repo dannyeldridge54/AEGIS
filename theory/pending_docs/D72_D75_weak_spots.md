@@ -29160,3 +29160,14 @@ Diagnosis (after the data, not scored):
  - C_A/(1 + 0.39 s) gives -44% at s = 2.03 (engine -45%).
  Heavy end: -2.7% at Gamma_phi/Gamma_inf = 0.099 (decay overlaps reheating; one point).
 Next: lock dN_mod = C_A s/(1 + 0.39 s) on new points (D2623).
+
+## D2623 (CENTRE, Z-mid) — saturated predictor C_A s/(1 + 0.39 s): FAIL as locked (passes for s <= 0.5)
+Lock PREREG_D2623_ZMID_SATURATED.md; six new points; tolerance 3%.
+Errors vs engine:
+ - s 0.0089: +0.01%; s 0.030: +0.04%; s 0.18: +0.4%; s 0.52: +1.7%;
+ - s 0.94: +4.0% (FAIL); s 4.1: +18.6% (FAIL).
+ Verdict FAIL (max 18.6%). The fixed-C D2621 form errs +5% at s 0.18 and +204% at s 4.1, so the 1/(1+ks) back-reaction is real but under-corrects once the modulus dominates.
+Physical reading:
+ - the s >= 1 points give Delta N_eff 1.1 and 2.2, far outside the CMB/BBN allowance (Delta N_eff ≲ 0.3);
+ - in the allowed region (s ≲ 0.2) the derived predictor holds to <= 0.4% with NO fitted constant except k.
+ Status: closed form DERIVED for the observationally allowed region; the dominated regime (s >= 1) needs the full early-matter-domination form (entropy injection) — OPEN, not needed for the UFE window.
