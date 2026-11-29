@@ -27797,3 +27797,13 @@ picture) of the complete family of (m, n) branes on the torus — a modular-inva
 which drops out of F. This gives D2369's "source power 3/2" a physical origin on the brane side, alongside the Green-Gutperle instanton side. Not shown: that a real compactification contains
 the whole (m, n) family as physical states (bound states / (p,q) objects needed), nor why the bulk term is cancelled (here subtracted by hand; in a consistent model it is a tadpole-type
 constant). HYPOTHESIS D2500 -> computed identity PASS; physics status: a candidate origin, CONDITIONAL on the full family and the bulk cancellation.
+
+## D2502 (29 Nov 2026, pp — Loom tick 7's novelty check) — D2501's identity is NOT new as mathematics, and its physics reading is close to the published (p,q)-string story; what is ours is only its use as the plateau's origin [CENTRE, LITERATURE; 1 search + 1 fetch; novelty check before any claim]
+Source: hep-th/9707018 (Kiritsis-Pioline, "On R^4 threshold corrections in IIB string theory and (p,q) string instantons"): eq. 1.2 E_{3/2}(M) = sum_m [m^i M_ij m^j]^(-3/2) (order-3/2
+Eisenstein series as the R^4 threshold); 10D f_10 = sum' tau_2^(3/2)/|m + n tau|^3 with expansion (2.15) 2 zeta(3) tau_2^(3/2) + (2 pi^2/3) tau_2^(-1/2) + D-instanton K_1 terms; in 8D the
+(p,q)-strings wrapping T^2 give the SL(3) x SL(2) threshold "from first principles". The (p,q)-tension derivation itself (sec. 3) was past the excerpt.
+**Novelty verdict.** (1) E(s) <-> E(1 - s) (so E(-1/2) prop. to E(3/2)) is the classical Epstein / Eisenstein functional equation (math, 1903 onwards) — not ours. (2) Building R^4's E_{3/2} out of
+(p,q)-objects on a torus is the published Kiritsis-Pioline / Green-Gutperle line (instantons and wrapped (p,q)-strings). (3) What D2500/D2501 add is only the reading "the plateau function =
+the regularised total TENSION (energy) of the (m,n) family", checked numerically — a reading, not a new identity; the overlap with (p,q)-string resummation is likely and was not excluded.
+Label for any write-up: "consistent with / a restatement of known results", not a discovery. D2501's PASS stands as a check.
+Sources: arXiv:hep-th/9707018.
