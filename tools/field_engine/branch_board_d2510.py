@@ -48,11 +48,22 @@ for b in ('a', 'b', 'c', 'd'):
     row['pull_SPA_N50_test'] = (t['N50']['n_s'] - 0.9684)/0.0030; row['pull_SPADESI_N50_test'] = (t['N50']['n_s'] - 0.9728)/0.0027
     E_, Er = Efun[b]
     def ns55(C):
-        r_ = fitter(V[b]*(1 + C*(E_ - Er)))
-        return (r_['N55']['n_s'] - 0.9684) if r_ else 1.0
+        try: r_ = fitter(V[b]*(1 + C*(E_ - Er)))
+        except Exception: return None
+        return (r_['N55']['n_s'] - 0.9684) if r_ else None
     Cmax = 0.3/float(np.interp(math.log(f['N55']['y']), ug, E_ - Er))
     try:
-        C = brentq(ns55, -Cmax, Cmax, xtol=1e-14); ft = fitter(V[b]*(1 + C*(E_ - Er))); tt = tester(V[b]*(1 + C*(E_ - Er)), ft['N70']['y'])
+        base = ns55(0.0); bracket = None
+        for sg in (1, -1):
+            prev = (0.0, base)
+            for C_ in [sg*Cmax*10**(-k/4) for k in range(40, -1, -1)]:
+                v_ = ns55(C_)
+                if v_ is None: break
+                if v_*prev[1] < 0: bracket = (prev[0], C_); break
+                prev = (C_, v_)
+            if bracket: break
+        if not bracket: raise ValueError('no tilt of this form reaches n_s = 0.9684 at N* = 55 (base %.5f)' % (base + 0.9684))
+        C = brentq(ns55, min(bracket), max(bracket), xtol=1e-16); ft = fitter(V[b]*(1 + C*(E_ - Er))); tt = tester(V[b]*(1 + C*(E_ - Er)), ft['N70']['y'])
         row['R2'] = dict(C=C, n_s_fit=ft['N55']['n_s'], r_fit=ft['N55']['r'], n_s_test=tt['N55']['n_s'], r_test=tt['N55']['r'], y55=ft['N55']['y'],
                          valid=abs(ft['N55']['n_s'] - tt['N55']['n_s']) < 1e-3 and abs(ft['N55']['r']/tt['N55']['r'] - 1) < 0.05)
     except Exception as ex: row['R2'] = dict(error=str(ex)[:200])
