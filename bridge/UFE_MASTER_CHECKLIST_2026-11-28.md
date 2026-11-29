@@ -551,6 +551,6 @@ CONDITIONAL; tilt C, plateau height, lepton/neutrino/quark inputs are FITTED/INP
 | V8 | Engine fitter at second-order slow roll (r agreement to 5%) | OPEN (D2510 lesson) |
 | V9 | Flavour inputs (Koide, quark spurion, neutrino fluxes) from v6's brane geometry | OPEN (inputs in v5) |
 | V10 | Dark sector re-homed without SU(12) (C19), consistent with v6's hidden SU(4) | CANDIDATE: the O7 tadpole fillers (8, 15, 15 unfluxed branes, f = T only) + a dark U(1) from a pair moved off the plane (D2529); DM mass not derived |
-| V11 | One fit card regenerated (GOALPOSTS step 3) and forward predictions locked incl. Delta N_eff (step 4) | OPEN — after V3 |
+| V11 | One fit card regenerated (GOALPOSTS step 3) and forward predictions locked incl. Delta N_eff (step 4) | DONE: fit card = D2517; forward lock PREREG_D2531_FORWARD_v6 (12 predictions, 2 new) |
 | V12 | Independent referee pass on v6 (fresh context) | OPEN |
 

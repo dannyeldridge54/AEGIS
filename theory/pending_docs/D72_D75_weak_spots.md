@@ -28118,3 +28118,7 @@ Couplings: direction-1 fillers share T1 with the visible colour stack (whose 1/a
 **Reading.** (1) Their glueballs sit at ~1e14-1e15 GeV and decay long before BBN: they add NOTHING to Delta N_eff — D2515's window stays for the size modulus' axion (D2519). (2) They cannot hold 12.8 GeV dark matter: the
 dark matter must live in a small sector — e.g. a filler pair moved off the plane (a U(1) or small U(N) with a low confinement scale or no confinement) — the 12.8 GeV is still not derived. V10: constraint PASS,
 DM home narrowed to "a small off-plane piece of the filler sector".
+
+## D2531 (29 Nov 2026, pp — V11) — v6's forward lock written and hashed (12 predictions, two new: Delta N_eff 0.08-0.25 and no light chiral visible-hidden exotics); the fit card is D2517 [CENTRE, LOCK]
+field_tests/rules/PREREG_D2531_FORWARD_v6.md (+ .sha256). The fit card for v6 is D2517's engine point (every goal met, no fitted threshold, Delta N_eff = 0.12). V11: DONE for the fit card + forward lock
+(GOALPOSTS steps 3-4), CONDITIONAL on V3's open items (vector-like masses, full spectrum).
