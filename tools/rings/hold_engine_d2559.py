@@ -18,13 +18,13 @@ def make(chi, gs, W0, As, a_s, Ab=0.0, a_b=1.0):
         W = W0 - As*es - Ab*eb; dW = np.array([a_b*Ab*eb, a_s*As*es]); DW = dW + Ki*W
         return math.exp(-2*math.log(f))*(DW @ np.linalg.solve(Kij, DW) - 3*W*W), f
     return V, xi
-def minima(V, vol_cap=1e7):
+def minima(V, vol_cap=1e14):   # DEVIATIONS D2
     found = []
     def obj(p):
         tb, ts = math.exp(p[0]), math.exp(p[1]); r = V(tb, ts)
         return 1e3 if r is None else r[0]*1e12
-    for ts0 in (1.5, 3, 6, 10, 20, 40, 60):
-        for vol0 in (1e2, 1e3, 1e4, 1e5, 1e6):
+    for ts0 in (1.5, 3, 6, 10, 20, 40, 60, 80, 100):   # DEVIATIONS D2
+        for vol0 in (1e2, 1e3, 1e4, 1e5, 1e6, 1e8, 1e10, 1e13):   # DEVIATIONS D2
             tb0 = (vol0*NRM + ts0**1.5)**(2/3)
             res = minimize(obj, [math.log(tb0), math.log(ts0)], method='Nelder-Mead', options=dict(xatol=1e-9, fatol=1e-30, maxiter=4000))
             tb, ts = math.exp(res.x[0]), math.exp(res.x[1]); r = V(tb, ts)
@@ -48,7 +48,7 @@ def minima(V, vol_cap=1e7):
                 if key not in [(round(math.log10(x['Vol']), 2), round(x['tau_s'], 2)) for x in found]:
                     found.append(dict(Vol=vol, tau_b=tb, tau_s=ts, V=r[0], hess=list(ev)))
     return found
-Vv, xi0 = make(-540, 0.1, 10.0, 1.0, 2*math.pi/10)
+Vv, xi0 = make(-540, 1.0, 10.0, 1.0, 2*math.pi/10)   # DEVIATIONS D2: g_s 0.1 -> 1.0
 val = minima(Vv); val_ok = any(m['Vol'] > 100 for m in val)
 print('validation (LVS, chi -540): xi', round(xi0, 2), 'minima', [(f"{m['Vol']:.3g}", round(m['tau_s'], 2)) for m in val], 'OK' if val_ok else 'STOP')
 out = dict(validation=val, validation_ok=val_ok, A={}, B={})
