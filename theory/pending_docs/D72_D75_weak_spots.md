@@ -27301,3 +27301,17 @@ have zero bulk intersection with each other, so a shape-free a-b pair would get 
 **Consequence.** Way-out (i) of D2463 does not show up; the tension "visible SUSY pins the shape" stands for this class. Remaining: (ii) the rolling shape is not T3's
 (Z6' has only one untwisted complex structure, so it would have to be a twisted modulus or a different factor); (iii) a D-term cancelled by a charged vev,
 leaving the visible SUSY point as a constraint on WHERE the roll ends (y = sqrt3 equivalent) — which would have to be compared with our knots.
+
+## D2465 (29 Nov 2026, pp) — the visible SUSY point IS the level-3 Fricke point our own engine found as a critical point (D2288) [CENTRE, RECORD + arithmetic in code; HINT]
+**Record first.** D2288 (28 Nov, PREREG_D2288, tools/field_engine/ring_removal.py): for F_3 = E(tau,2) + E(3 tau,2) (one ring removed, level 3, Gamma_0(3)), the
+Fricke point tau = i/sqrt3 = (0, 0.5774) is critical (gradient < 7e-8) and a SADDLE; i and rho stop being critical; the minimum moves to 1/2 + 0.2887 i.
+**Match (arithmetic in code).** D2463: the visible SU(2) stack b of the published Z6' SM (and, by D2464, every stored survivor's b) is SUSY at varrho = 1/2, i.e.
+R2/R1 = 2 varrho / sqrt3 = 0.57735 = 1/sqrt3, so tau_3 = i/sqrt3 — exactly D2288's level-3 Fricke point, to all digits (both are 1/sqrt3 algebraically).
+**Reading (labelled HINT, structural guess).** The sqrt3 in R2/R1 = 2 varrho/sqrt3 comes from the Z3-symmetric T1 x T2 lattices (A/B orientations differ by a
+sqrt3 rotation), the same 3 that makes Gamma_0(3) and its Fricke point — so the coincidence is likely geometric, not luck. If v4's shape potential lives on
+the level-3 ring (Wilson lines / Z3 fixed tori reduce SL(2,Z) to Gamma_0(3), D1608, D2282a), the place visible SUSY wants is a critical point of that potential
+automatically. It is a SADDLE in D2288 (weight 2), so it is not by itself a vacuum; the weight-3/2 version (ours) was not computed.
+**What it changes.** D2463/D2464's tension ("visible SUSY wants a point that is not our knot") becomes a question about WHICH ring the vacuum sits on: with the
+full SL(2,Z) ring (knots i, rho) it is a mismatch; with the level-3 ring the SUSY point is one of the field's own critical points.
+**Next cheap test (lock first):** E(tau,3/2) + E(3 tau,3/2) at tau = i/sqrt3 — critical? minimum or saddle? and is the level-3 minimum (1/2 + i/(2 sqrt3)) SUSY for
+stack b (it has varrho' from its own R2/R1)?
