@@ -593,3 +593,24 @@ One set = one lock, one run, one D-note. The plan stops on its own only for: a d
 | U1 | UFE integers fixed before looking: 2 (i), 3 (rho), 3 families, 9 flux, 4 hidden | fixed in lock |
 | P1 | S1 d prime / S2 d Mersenne / S3 Mersenne-prime point order / S4 Z3 / S5 Z2 / S6 chi/2 Mersenne | ALL NULL (D2554) |
 | P2 | A new family (CICY or toric) or new statistics | only with a new lock written BEFORE looking |
+
+## WHERE WE ARE (29 Nov 2026, 09:00) and NEXT STEPS
+**Overall.** v6 is fully tagged and referee-balanced (5 rounds, D2548). Since then the geometry ladder fills the tilt dial: the one fitted inflation knob is now read off a Calabi-Yau
+(chi = 12 at the string-scale volume, D2556). Every engine goal is met — with Delta N_eff = 0.12 still dialled.
+**Solid:** knots and plateau; the 3/2 function (two candidate origins); the tilt = alpha'^3 factor sized by chi and the volume (D2537, D2556); toroidal tadpoles/K-theory/hypercharge;
+families on two tori (rank-1 Yukawa); inflaton cannot decay to its own axion (D2544); 773 shapes grown, indexed and hashed (D2549-D2557).
+**Obstructions (3):** (1) volume hold on the torus (hidden N_f = 2 needs a bidoublet vev; cure = a separate P^2/del Pezzo surface — candidates now exist in the library); (2) Delta N_eff vs
+the 0.687 TeV wino (D2547 TENSION); (3) tilt needs chi > 0 vs published chiral LVS models chi < 0 (D2538a).
+**Inputs still:** plateau prefactor, light-family masses + CKM, Koide, DM mass, neutrino fluxes.
+**Hypotheses stored (untested):** H-D2555 (axis = meeting of + and - sequences), H-D2558 (a folded shape shows the primes; CubeMind) — data store geometry/cy_index_v1.json.
+### Next steps (in order; each = one lock, one run, one D-note, index updated)
+| # | Step | Why |
+|---|---|---|
+| N1 | Hodge counter for non-isolated points (singular curves) | get (h11, h21) for the two chi = 12 carry-forward shapes |
+| N2 | Is the P^2 rigid and away from the visible stacks (toric divisor data) | the hold's cure |
+| N3 | Engine: hold the volume ~1e4 + stabilise the P^2 blow-up with the hidden condensate (cross-term form, D2543) | obstruction 1 |
+| N4 | Modulus mass from that hold -> T_R -> Delta N_eff and wino yield (D2541-D2547 machinery) | obstruction 2: does the geometry pick a mass that resolves it? |
+| N5 | Mirror pairing with the dual group; test H-D2555 (meeting patterns vs 2 and 3) | hypothesis + obstruction 3 (chi sign) |
+| N6 | A second shape family (CICY or toric) — needs a download (ask first) or another in-engine grower | check that chi = 12 + P^2 is not a quirk of one family |
+| N7 | F-theory lift with constant coupling at rho (V6/V7) | control at rho |
+| N8 | Referee pass on D2549-D2557 | before anything is called a result |

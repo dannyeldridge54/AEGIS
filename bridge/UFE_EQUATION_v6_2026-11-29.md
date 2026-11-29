@@ -61,7 +61,7 @@ Four-dimensional N = 1 supergravity from a type IIB / F-theory fold:
 | 5 | Exit at ρ | COMPUTED (unchanged) | v5 |
 | 7 | Why E(τ,3/2) | **CANDIDATE ORIGIN, two independent readings:** (1) the species-scale function of the F/M-theory torus, which peaks at ρ (2310.07213); (2) the regularised total tension of all (m,n) branes, PASS to 1e-4 (D2501). The identity is classical (Epstein); the physics is close to Kiritsis–Pioline (D2502). | D2496, D2501–D2503 |
 | 8 | Which field rolls | **One object: the F-theory fibre τ** (branches (a) and (b) merged) | D2497, D2509 |
-| 9 | Tilt C | FITTED. **Its function is forced to be a leftover of the tension sum; the sign is open.** | D2511 |
+| 9 | Tilt C | **READ OFF THE GEOMETRY (D2556): C = χ/(4(2π)³𝒱), the α′³ Kähler factor (D2537); χ = 12 at the string-scale volume 𝒱 ≈ 1.1e4 puts n_s at +0.3/−0.2σ with no fit (χ = 8–14 all pass).** Sign needs χ > 0 (TENSION with published chiral LVS models, D2538a). | D2537, D2556 |
 | 11 | Threshold | CONDITIONAL, geometric (α_s = 0.1175). **The engine needs no dial for it.** | v5, D2517 |
 | 12 | Holding the volume | **RISK (D2535a, D2543): the hidden U(4) has N_f = 2 chiral flavours; the exponent is fine (aκ = π, cross term), but det M ≠ 0 needs a (2_L, 2_R) bidoublet vev that breaks SU(2)_L × SU(2)_R at ~1e14 GeV; needs a non-chiral hidden divisor (D2536).** Earlier: CONDITIONAL → consistent: copy + hidden SU(4) racetrack, aκ = π PASS; the visible slope (9τ) is harmless because of the Kähler offset (D2520); one-loop holomorphic f adds no τ (0705.2366). | D2454, D2512, D2520 |
 | 13 | Control at ρ | CONDITIONAL: F-theory geometric description (O(1) coupling is generic, 1603.01639). No inflation construction in print. | D2497, D2498 |
@@ -104,6 +104,10 @@ The four candidate branches were compared on one board (D2510, corrected by D250
 5. A cosmic-time integrator for the period after inflation (D2507 VOID). This matters only for the cooling-switch variant.
 6. ~~Engine fitter second order~~ closed (D2533): the main engine already uses the exact background.
 7. **NEW, top priority (D2535a–D2536):** the hidden condensate is blocked on the torus (N_f = 2 chiral flavours: exponent fine by D2543's cross-term reading, but det M ≠ 0 needs a (2_L, 2_R) bidoublet vev that breaks SU(2)_L × SU(2)_R at the hidden scale ~1e14 GeV). Needs ONE Calabi-Yau/F-theory fold with the visible MSSM stacks, a separated del Pezzo hidden stack with τ-dependent non-chiral flux, and a constant-coupling fibre at ρ — the same object items 4 and term 13 need.
+
+## 4b. Geometry carried forward (D2549–D2557; index geometry/cy_index_v1.json)
+- e300b44ea36f P(8,20,17,9,6)[60] and 59cd5a95d4a1 P(11,5,11,27,6)[60]: χ = +12 (tilt centred) with a P² point (hidden-stack home); Hodge numbers not yet computed.
+- 70ddd85daa95 P(8,5,11,12,9)[45]: χ = +6, P², (h¹¹, h²¹) = (19, 16) — edge of the tilt window.
 
 ## 5. Forward tests (unchanged from v5 unless noted)
 
