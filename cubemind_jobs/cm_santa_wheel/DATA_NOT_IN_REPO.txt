@@ -1,0 +1,1 @@
+Competition data, the public submission and the per-puzzle map are not in the repo (Kaggle rules); they were delivered to the PC job folder only.

@@ -1,0 +1,5 @@
+data/
+public/
+map_scored.jsonl
+compass_groups.json
+out/
