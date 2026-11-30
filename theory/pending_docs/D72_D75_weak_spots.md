@@ -29229,3 +29229,11 @@ Discrepancy flagged (not decided):
  - aegis_engine/constants.py uses g_s = 1.1547 (= 2/sqrt3, the tau = rho value) and gives W0 = 3.68 (D2627).
  - The factor is sqrt(1.1547/0.23) = 2.24. W0 is order one either way. Which g_s v6 adopts is the U8 "two couplings" question: g_s > 1 was referee finding M3 (round 1).
 Next on the board: replace U10's fixed 1.65 wheel by the derived D2626 form (R^4 = s^4(1+R), Delta N = 2.858 y/(1+y)).
+
+## D2629 (CENTRE, prize lens) — cm_vortex_lens run under its lock (PREREG sha 02a5da32…) in the cloud, since CubeMind was stopped (Danny 19:11): C1-C3 all PASS
+ - C1: the first 20 Mersenne exponents found by Lucas-Lehmer from p = 2 match the reference list.
+ - C2: E(rho,3/2) = 6 (sqrt3/2)^1.5 zeta(3/2) L(3/2, chi_-3) = 8.8927451004 (the v6 value) to 1e-9.
+ - C3: zeros of zeta(s) L(s, chi_-3) on Re s = 1/2 up to t = 30. All 11 are found, each matching the reference to 1e-6, and none lie off the line nearby (|zK| > 1e-3 at Re s = 0.4 and 0.6):
+   8.0397 11.2492 14.1347 15.7046 18.2620 20.4558 21.0220 24.0594 25.0109 26.5779 28.2182 (zeta's own: 14.13, 21.02, 25.01; the rest are L(chi_-3)'s).
+ Result hash a72eb5f75ee5.
+Reading: this VERIFIES known mathematics (the identity is classical, the Epstein zeta of the hexagonal lattice; the zeros are known). It shows the v6 vacuum number E(rho,3/2) IS a Dedekind zeta value of Q(sqrt-3), so the UFE sits directly on the Riemann/GRH object. It proves nothing about RH: Clay pays for proofs, not for zeros checked on the line.
