@@ -1,0 +1,13 @@
+{
+ "n_classes": 33,
+ "consistency": true,
+ "rank_H2_from_form": 29,
+ "rank_odd": 10,
+ "chi_single_copy": {
+  "14.0": 3.0,
+  "15.0": 7.0,
+  "16.0": 4.0,
+  "17.0": 4.0,
+  "18.0": 4.0
+ }
+}
