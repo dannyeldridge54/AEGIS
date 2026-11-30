@@ -1089,3 +1089,11 @@ at Planck h 0.6736: 15.3. IN (chronometers cannot tell the thread from LCDM; err
 Breaking-point meter (chronometer.py <cand>): string scale 1.8e-39 s -> inflation end 1.3e-37 -> PS 2.7e-33 -> reheating 2e-25 -> SUSY 1.1e-24 -> EW 9e-12 ->
 QCD 1.3e-5 -> nu decoupling 0.74 s ~ dark hydrogen condenses 0.86 s (quiver_mirror dark wall) -> BBN 269 s -> equality 5.1e4 yr -> recombination 3.7e5 yr ->
 first stars -> dark energy era -> today 13.8 Gyr. Log-time steps 0.1 to 12.9 decades, rms 3.8 -> not one lattice (same verdict as C118: each layer has its own step).
+
+## C128 — the sound of the early universe: CMB acoustic scale + DESI DR2 BAO (lock PREREG_C128_SOUND) (2026-11-30)
+U50 / sound.py: one ruler r_d (Aubourg fit) = 146.96 Mpc read by the CMB (100 theta* 1.04110 +- 0.00031) and DESI DR2 (2503.14738 Table 4, 13 numbers with r_MH).
+Harmonic ladder l_A = 301.8 -> acoustic notes l_n ~ 220, 522, 824, 1126, 1427, 1729.
+The field's thread (w0 -0.789, wa -0.355, inherited D1638): chi2 37.4 / 13 dof (h 0.646) -> OUT; LCDM 24.0 (h 0.678). Worst notes: BGS +2.8, LRG3+ELG1 D_M +2.9, LRG2 D_M +2.4.
+BREATH over (omega_m, w0, wa), h fitted: chi2 7.2 at omega_m 0.1426, w0 -0.53, wa -1.37, h 0.645; every note within 1.5 sigma.
+Triangulation: DR2 + theta* put the dark-energy thread at (w0, wa) ~ (-0.53, -1.37), not at the inherited (-0.79, -0.36). G30 updated. (theta* only from the CMB,
+no full CMB likelihood; h low vs SH0ES - Hubble tension stays.)

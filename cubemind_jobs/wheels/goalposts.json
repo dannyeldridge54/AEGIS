@@ -293,10 +293,11 @@
    "lights": [
     "U18:PantheonP",
     "U18:Union3",
-    "U18:DESY5"
+    "U18:DESY5",
+    "U50:sound"
    ],
    "kind": "theory",
-   "next": "derive w0, wa from the thread on this host (U18 floats on inherited values)"
+   "next": "C128: DESI DR2 + CMB theta* want w0 ~ -0.53, wa ~ -1.37 (omega_m 0.1426, h 0.645); the inherited thread (-0.789, -0.355) gives chi2 37 vs LCDM 24. Re-derive the thread on this host and land on the breath point."
   },
   {
    "id": "G31",
