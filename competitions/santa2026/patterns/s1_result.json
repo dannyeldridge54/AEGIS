@@ -1,0 +1,33 @@
+{
+ "multiplicative": {
+  "puzzles": 40,
+  "share_ge3": 0.05,
+  "max": 4,
+  "mean": 1.38
+ },
+ "mixed": {
+  "puzzles": 48,
+  "share_ge3": 0.2917,
+  "max": 6,
+  "mean": 2.02
+ },
+ "shared": {
+  "puzzles": 51,
+  "share_ge3": 0.7059,
+  "max": 8,
+  "mean": 3.67
+ },
+ "independent": {
+  "puzzles": 45,
+  "share_ge3": 0.0,
+  "max": 2,
+  "mean": 1.33
+ },
+ "scored": {
+  "puzzles": 1000,
+  "share_ge3": 0.255,
+  "max": 11,
+  "mean": 2.17
+ },
+ "verdict": "PASS"
+}
