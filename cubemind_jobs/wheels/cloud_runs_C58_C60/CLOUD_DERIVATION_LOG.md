@@ -995,3 +995,10 @@ yt_hi 0.55-0.98; c_H > 0 needed (U29); rotation_mechanism needed (matter asymmet
 Cups nothing catches (FREE): MR_mechanism, beta_c_gamma, kin_mix_tree_zero, hidden_curlyF0, fw_visible, hidden_clean_n, hidden_tau_max, dark_abund_lo,
 tanb_in, wino_target_hi -> no lens on the quiver branch tests them (dead for this branch or missing lenses).
 Data no lens tests: delta_CP, eta_B, NANOGrav, m_tau/m_mu, alpha_s_lattice; copied in code: N_eff, m_bb, gluino/wino limits, DESI (U18). U18 floats (fed only by inherited thread).
+
+## C117 — atoms and light lane (lock PREREG_C117_ATOMS) (2026-11-30)
+Lens U46 + lane 10. Controls from CODATA constants: hydrogen ionization 13.598287 vs 13.598434 eV (pull -0.11 in 1e-4 band), 21 cm 1420.485 vs 1420.406 MHz
+(pull +0.06 in 1e-3 band). Null tests of the static thread: Delta alpha/alpha quasar (ESPRESSO) pull -0.9 IN; Delta mu/mu methanol z 0.89 IN.
+Element/light unfolding order listed (recombination -> H2 -> first stars (Hoyle carbon) -> supernova C/O/Si/Fe and water -> dust and ices -> white-dwarf
+plasma crystallization), inherited astrophysics, no lights. Registry 77.
+Weight: the UFE enters atoms only through alpha and m_p/m_e and whether they drift; the controls check the pipeline, the drift tests check the static thread.

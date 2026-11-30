@@ -57,6 +57,22 @@ def rails(M_s, H_INF, M_PS, T_rh, m32, Vol, f_a, theta_a, Om_axion):
     add('dark matter', 'Omega_c h2 from the field (axion)', 'disc' if pc is not None else 'open', (1 if abs(pc) <= 2 else -1 if abs(pc) <= 3 else 0) if pc is not None else -1, Om_axion, 'Omega_c/Omega_b data = %.2f; eta_B not derived -> ratio open' % rc)
     add('dark energy', 'Omega_Lambda', 'open', -1, R['Omega_L'][0], 'not derived (cosmological constant); w0-wa thread is U18')
     return rows
+def atoms(thread_static):
+    R = REG(); a = 1/R['alpha_inv'][0]; me_mp = R['me_over_mp'][0]; rows = []
+    E = a*a*R['m_e_MeV'][0]*1e6/2/(1 + me_mp); pE = (E - R['E_H_ion'][0])/R['E_H_ion'][0]/1e-4
+    nu = 8/3*R['g_p'][0]*me_mp*a*a*R['cRinf_Hz'][0]*(1 + R['a_e'][0])*(1 + me_mp)**-3/1e6; pn = (nu - R['nu_21cm'][0])/R['nu_21cm'][0]/1e-3
+    rows.append(dict(name='hydrogen ionization', cls='control', pred=E, data=R['E_H_ion'][0], pull=pE))
+    rows.append(dict(name='21 cm line', cls='control', pred=nu, data=R['nu_21cm'][0], pull=pn))
+    st = thread_static >= 0.5
+    rows.append(dict(name='alpha drift (quasars)', cls='null' if st else 'open', pred=0.0, data=R['dalpha_quasar'][0], pull=(0 - R['dalpha_quasar'][0])/R['dalpha_quasar'][1] if st else 0.0))
+    rows.append(dict(name='m_p/m_e drift (methanol)', cls='null' if st else 'open', pred=0.0, data=R['dmu_methanol'][0], pull=(0 - R['dmu_methanol'][0])/R['dmu_methanol'][1] if st else 0.0))
+    for r in rows: r['light'] = lt(r['pull']) if r['cls'] != 'open' else 1.0
+    return rows
+UNFOLD = [('z ~ 1090', 'recombination: hydrogen atoms form, light decouples (CMB)'), ('z ~ 100-20', 'first molecules: H2 and HD cool the gas'),
+          ('z ~ 20-10', 'first stars: carbon via the Hoyle state, oxygen'), ('z ~ 10-6', 'first supernovae seed C, O, Si, Fe; water forms in molecular clouds'),
+          ('z < 6', 'dust grains and ices (crystal lattices) in clouds and disks'), ('late', 'white-dwarf cores: a plasma freezes into a crystal (Coulomb coupling > ~175; seen by Gaia)')]
+def board_u46(thread_static):
+    return {'light_' + r['name'].split(' (')[0].replace(' ', '_').replace('/', '_'): r['light'] for r in atoms(thread_static)}
 def board_u43(m32, Vol, seq_power, tanb_in, M_PS, M_s_in):
     rows = contain(m32, Vol, seq_power, tanb_in, M_PS, f_a=M_s_in)
     out = {}
@@ -80,6 +96,9 @@ if __name__ == '__main__':
     for r in contain(d['m32'], d['Vol'], d['seq_power'], d.get('tanb_in', 10), d['M_PS'], d.get('M_s_in', 0)):
         print(f"  {r['species']:9s} {r['prop']:20s} {r['cls']:9s} {N[r['light']]:4s} pull {r['pull']:+.2g}  pred {r['pred'] if r['pred'] is None else f'{r[chr(112)+chr(114)+chr(101)+chr(100)]:.3g}'}  data {r['data']:.4g} {r['note']}")
     fa = d.get('M_s_in', 0); th = d.get('theta_a', 0)
+    print('ATOMS AND LIGHT')
+    for r in atoms(d.get('thread_static', 1.0)): print(f"  {r['name']:26s} {r['cls']:8s} {N[r['light']]:4s} pull {r['pull']:+.2g}  pred {r['pred']:.10g}  data {r['data']:.10g}")
+    print('ELEMENT / LIGHT UNFOLDING (inherited astrophysics, order only)'); [print(f'  {z:12s} {t}') for z, t in UNFOLD]
     print('RAILS (unfolding ladder)')
     for r in rails(d.get('M_s_in', 2.4e18/math.sqrt(d['Vol'])), der['H_INF'], d['M_PS'], d['T_rh'], d['m32'], d['Vol'], fa, th, 0.12*th**2*(fa/1e12)**(7/6) if th > 0 else 0.12):
         print(f"  {r['epoch']:14s} {r['check']:36s} {r['cls']:9s} {N[r['light']]:4s} {r['val']:.3g} {r['note']}")
