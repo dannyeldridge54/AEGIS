@@ -1404,3 +1404,19 @@ All knobs at their windows: one-host 85/11/10 -> 88/11/7 (counted lights; not cl
 Hints the knobs give (not claims): M_N3 ~ 1e13 GeV sits at the mirror's PS scale (7.7e12); the up-type radiative power q ~ 1.10 is close to Vol^-1, down-type 0.65 close to Vol^-2/3 (= 1/tau_b) - the two natural LVS suppressions.
 Teething fixes found by turning knobs: board dials leaked between candidates/pulses (the mirror inherited one-host's hypercharge lens) - every spin now restarts from the board's own values; mirror na list gains U53:hypercharge_D7.
 Loop split into a FAST track (knots, knob+dial breath, gates, gap map, teething, push) and a SLOW track (controls, compass, both-SN song fits).
+
+## C162 — a knob on every gap, every knob fitted by turning it, the fits kept as containers (2026-11-30)
+PREREG_C162_KNOBS_EVERY_GAP (cc72930). 33 knobs, each wired into the real calculation of its lens (U42 in knob mode with the fermion wheel's own anchors/weights; U43 beam lifetime;
+U44 Li7 and Omega_Lambda; U48 S8; U36 birefringence, W0 flux, O3 count; U38 EWSB; U41 thermal leptogenesis; U22 hidden scale; U50/U51 dark energy; the dark Higgs sign).
+Every knob rolled across its box with its group held at the data centres, edges bisected (knobs_session.fit_all; C162_knob_fits_<cand>.json). Fit windows (one-host; mirror in its file):
+- hypercharge D7 cycle tau_Y 75.6-91.0 | nu_3 partner 8.1-9.0e12 GeV | nu_2 partner 1.9-2.2e13 GeV | dark share at reheating <= 0.65 % | AD CP phase >= 0.039 (mirror >= 0.956)
+- flavour: eps up/down/lepton 0.0032-0.0043 / 0.016-0.022 / 0.051-0.068; radiative power q 1.09-1.12 / 0.636-0.664 / 0.749-0.777; b/tau 1.2-2.2
+- CKM 12/23/13/delta and PMNS 12/13/23 windows = their data bands (no structure yet - the mixing has to come from the quiver)
+- neutron dark branch 0.19-1.4 % (beam vs bottle) | Li7 destruction x2.4-5.6 | Omega_Lambda 0.670-0.699 | S8 extra suppression 2.3-3.1 % (DES and Planck BOTH IN there)
+- birefringence 0.16-0.39 deg | EWSB crossing factor <= 7e-6 | hidden scale x0.002-0.48 | dark energy w0 -1.03..-1.10, wa -0.06..-0.38 (joint band, 32 cells IN: C162_w0wa_joint)
+- dark Higgs sign: only +1 works (the unbroken branch fails self-interaction, condensation, S8) | EMPTY: thermal leptogenesis (M1 >= 1e9 GeV needs T_rh > 1e9; one-host 6.3e8) - the asymmetry must be Affleck-Dine
+All knobs at their window centres: one-host 85/11/10 -> 103/2/1, mirror 99/10/7 -> 112/3/1 (knob-lit, not counted). What no knob fixes: thermal leptogenesis (empty, by design superseded).
+Containers (containers.py, CONTAINERS_<cand>.json): each window is the target its derivation must land in; status open / tied / broken / empty / n/a; every container is a gap-map
+item that closes itself when tied; new goalposts G57 neutron dark decay, G58 Li7 destruction, G59 birefringence, G60 O3 count, G61 hidden scale, G62 dark energy.
+The engine: the slow track refits every knob (knots -> knobs_session -> containers) whenever the field's code or data change; the fast track breathes, gates, maps, teethes, pushes.
+Teething: (1) C161 deviation D1 - knobs are OFF in the counted field, so they no longer reopen gates (92/116 and 79/106 restored); (2) teeth skips knob units; all checks PASS except the repo copy, fixed by this push.

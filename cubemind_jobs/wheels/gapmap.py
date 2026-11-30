@@ -27,6 +27,20 @@ def build(cand='quiver_mirror'):
         gp = g['gap'].split()[0] if g['source'] == 'D goalpost' else None
         items[key] = dict(source=g['source'], kind=g['kind'], closes=g['closes'], goalpost=gp, status=prev.get('status', 'open'), note=prev.get('note', ''),
                           prepared=PREPARED.get(gp, []) if gp else [])
+    # C158: every OPEN referee gate is a live item; when its conditions are met the gate closes and the item closes with it (automatic)
+    gf = os.path.join(HERE, f'gates_{cand}.json')
+    if os.path.exists(gf):
+        for lens, card in json.load(open(gf)).items():
+            if card.get('gate') == 'OPEN':
+                key = f'[gate] {lens}'; prev = old.get('items', {}).get(key, {})
+                items[key] = dict(source='referee gate', kind='gate', closes='; '.join(card.get('cups', [])), goalpost=None, status='open', note=prev.get('note', ''), prepared=[])
+    # C162: every container is an item; it closes by itself when its derivation lands inside the window
+    cf = os.path.join(HERE, 'cloud_runs', f'CONTAINERS_{cand}.json')
+    if os.path.exists(cf):
+        for kk, cv in json.load(open(cf)).items():
+            if cv.get('status') not in ('tied', 'n/a'):
+                key = f'[container] {kk}'; prev = old.get('items', {}).get(key, {})
+                items[key] = dict(source='container', kind='derivation', closes=f"derive {cv['derived_string']} into {cv['window']} ({cv['status']})", goalpost=None, status='open', note=prev.get('note', ''), prepared=[])
     # gaps that vanished since last time are closed by the wheel itself
     for key, prev in old.get('items', {}).items():
         if key not in items and prev.get('status') != 'closed': items[key] = dict(prev, status='closed', note=(prev.get('note', '') + ' | closed by the wheel ' + time.strftime('%Y-%m-%d %H:%M')).strip(' |'))

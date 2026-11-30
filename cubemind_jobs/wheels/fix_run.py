@@ -6,7 +6,7 @@
 Check: U10 must reproduce the repo's stored D2621 predictions."""
 import contextlib, io, json, math, os, sys
 import numpy as np
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+HERE = '/home/claude/wheels'; sys.path.insert(0, HERE)
 import wheel_engine as W
 g = {'__file__': os.path.join(HERE, 'board_run.py'), '__name__': 'b'}
 with contextlib.redirect_stdout(io.StringIO()): exec(open(os.path.join(HERE, 'board_run.py')).read(), g)

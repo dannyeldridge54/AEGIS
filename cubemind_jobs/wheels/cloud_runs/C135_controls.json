@@ -42,5 +42,32 @@
   "M_PS": 7749259403273.303,
   "a": 41.29694722541299,
   "PASS": true
+ },
+ "c_mh": {
+  "back_to_boundary": 0.0,
+  "instability_scale": 5522863913.921798,
+  "PASS": true
+ },
+ "c_boltz": {
+  "PASS": true,
+  "zstar": 1089.90673,
+  "rstar": 144.44312,
+  "thetastar": 1.0412,
+  "rdrag": 147.10275,
+  "DAstar": 13.87278,
+  "sigma8": 0.81098,
+  "S8": 0.83126
+ },
+ "c_darkmirror": {
+  "PASS": true,
+  "Lambda_vis": 0.14251055643892516
+ },
+ "c_adgen": {
+  "PASS": true,
+  "hand_over_target": 4.440201969353352
+ },
+ "c_dark_radiation": {
+  "PASS": true,
+  "dNeff": 7.402975106614504
  }
 }

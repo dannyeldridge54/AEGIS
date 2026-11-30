@@ -66,7 +66,7 @@ def cards(cand='quiver_mirror'):
         c['2 locked'] = LOCK.get(u) or ('C144 retro' if u in RETRO else None)
         c['3 controlled'] = CONTROL.get(u) or ('c_mh (Higgs RG engine)' if u in ('U12h', 'U12t', 'U13', 'U13w', 'U13w0', 'U38') else ('algebra (no engine; checked by inspection)' if u in ALGEBRA else None))
         if FLIPS is not None:
-            bad = [i for i, fl in FLIPS.items() if k in fl and ROLE.get(i) in ('assumption', 'inherited', 'knob')]
+            bad = [i for i, fl in FLIPS.items() if k in fl and ROLE.get(i) in ('assumption', 'inherited')]   # C162 deviation: knobs are OFF in the counted field, so they are not inputs of a counted light
             chosen = [i for i, fl in FLIPS.items() if k in fl and ROLE.get(i) == 'master' and not (comp and i in comp and comp[i]['low'] != ['box edge'] and comp[i]['high'] != ['box edge'])]
         else:
             bad = [i for i in ins if where.get(i) in ('assumption', 'inherited')]

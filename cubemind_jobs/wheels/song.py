@@ -10,7 +10,16 @@ import sound as SO, chronometer as CH, interlace as IL
 C = 299792.458; PAN = '/home/claude/data_ext/pantheon'
 USE_CAMB = os.environ.get('SONG_CAMB', '1') == '1'   # C143: Boltzmann code by default
 # ---------------- data ----------------
+def load_sn_des():   # C157: DES-SN5YR Dovekie (github des-science/DES-SN5YR), inverse STAT+SYS covariance, offset marginalised the same way
+    import csv; D = '/home/claude/data_ext/desy5/DES-SN5YR/4_DISTANCES_COVMAT'
+    L_ = [l.split() for l in open(f'{D}/DES-Dovekie_HD.csv') if l.startswith(('VARNAMES', 'SN:'))]; hd = L_[0][1:]; rows = [dict(zip(hd, r[1:])) for r in L_[1:]]
+    z = np.array([float(r['zHD']) for r in rows]); zh = np.array([float(r['zHEL']) for r in rows]); m = np.array([float(r['MU']) for r in rows])
+    d = np.load(f'{D}/STAT+SYS.npz'); n = int(d[d.files[0]][0]); Ci = np.zeros((n, n)); Ci[np.triu_indices(n)] = d[d.files[1]]; il = np.tril_indices(n, -1); Ci[il] = Ci.T[il]
+    keep = z > 0; Ci = Ci[np.ix_(keep, keep)]; Ck = np.linalg.inv(Ci)
+    return dict(z=z[keep], zh=zh[keep], m=m[keep], C=Ck, Ci=Ci, e1=Ci.sum(), L=np.linalg.cholesky(Ck))
 def load_sn():
+    if os.environ.get('SONG_SN') == 'desy5': return load_sn_des()
+
     cols = open(f'{PAN}/PantheonPlus.dat').readline().split(); rows = [l.split() for l in open(f'{PAN}/PantheonPlus.dat').readlines()[1:]]
     iz, im, ic = cols.index('zHD'), cols.index('m_b_corr'), cols.index('IS_CALIBRATOR'); izh = cols.index('zHEL')
     raw = open(f'{PAN}/PantheonPlus_STATSYS.cov').read().split(); n = int(raw[0]); Cv = np.array(raw[1:], float).reshape(n, n)
@@ -20,7 +29,7 @@ def load_sn():
     return dict(z=z, zh=zh, m=m, C=Ck, Ci=Ci, e1=Ci.sum(), L=np.linalg.cholesky(Ck))
 CMBP = dict(mean=np.array([1.7493, 301.462, 0.02239]), sig=np.array([0.00465, 0.0895, 0.00015]), corr=np.array([[1, 0.47, -0.66], [0.47, 1, -0.34], [-0.66, -0.34, 1]]))
 CMBP['C'] = CMBP['corr']*np.outer(CMBP['sig'], CMBP['sig']); CMBP['Ci'] = np.linalg.inv(CMBP['C'])
-LENS = [('DES Y3', 0.776, 0.017), ('KiDS-Legacy', 0.815, 0.0185)]
+LENS = [('DES Y6', 0.789, 0.012), ('KiDS-Legacy', 0.815, 0.0185)]   # C157: DES Y3 -> Y6 (2601.14559), as the registry
 H0N = [('SH0ES', 73.04, 1.04), ('CCHP JWST', 69.96, 1.53)]
 # ---------------- cosmology on a grid ----------------
 OG = 2.469e-5
@@ -178,4 +187,4 @@ if __name__ == '__main__':
     if cmd in ('tests', 'all'):
         print('LEAVE-ONE-FAMILY-OUT (w0waCDM):'); R['loo'] = loo(SN, q)
         print('INJECTION-RECOVERY (5 mock skies from the w0waCDM best fit):'); R['inject'] = inject(SN, q)
-    json.dump(R, open(os.path.join(HERE, 'cloud_runs', 'C132_song.json'), 'w'), indent=1, default=float)
+    json.dump(R, open(os.path.join(HERE, 'cloud_runs', 'C132_song.json' if os.environ.get('SONG_SN') != 'desy5' else 'C157_song_desy5.json'), 'w'), indent=1, default=float)

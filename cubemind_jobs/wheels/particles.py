@@ -27,7 +27,7 @@ def contain(m32, Vol, seq_power, tanb, M_PS, f_a=0.0):
     tau = 4908.6/(R['Vud'][0]**2*(1 + 3*R['gA_lambda'][0]**2))
     st = tau*math.hypot(2*R['Vud'][1]/R['Vud'][0], 2*3*R['gA_lambda'][0]**2/(1 + 3*R['gA_lambda'][0]**2)*R['gA_lambda'][1]/R['gA_lambda'][0])
     add('neutron', 'lifetime (bottle)', 'disc', (tau - R['tau_n_bottle'][0])/math.hypot(st, R['tau_n_bottle'][1]), tau, R['tau_n_bottle'][0])
-    add('neutron', 'lifetime (beam)', 'disc', (tau - R['tau_n_beam'][0])/math.hypot(st, R['tau_n_beam'][1]), tau, R['tau_n_beam'][0], 'no dark n decay on the field')
+    _tb = tau/(1 - globals().get('KNOB_N_DARK', 0.0)); add('neutron', 'lifetime (beam)', 'disc', (_tb - R['tau_n_beam'][0])/math.hypot(st, R['tau_n_beam'][1]), _tb, R['tau_n_beam'][0], 'beam sees only n -> p (C162 knob: dark branch)')
     tnn = M_PS**5/0.25**6*GEV_S
     add('neutron', 'n-nbar', 'null', ub(R['nnbar_free_90'][0], tnn), tnn, R['nnbar_free_90'][0], 'lifetime: pull = bound/pred')
     add('neutron', 'm_n - m_p', 'inherited', 0.0, None, R['m_n_minus_m_p'][0])
@@ -46,7 +46,7 @@ def rails(M_s, H_INF, M_PS, T_rh, m32, Vol, f_a, theta_a, Om_axion):
     add('gravitino', 'decays before BBN', 'disc', 1 if T32 > 5e-3 else 0, T32)
     add('electroweak', 'M_PS > 160 GeV', 'disc', 1 if M_PS > 160 else 0, M_PS)
     # elements
-    pLi = (R['Li7_H_SBBN'][0] - R['Li7_H'][0])/math.hypot(R['Li7_H_SBBN'][1], R['Li7_H'][1])
+    _f = globals().get('KNOB_LI7', 0.0) or 1.0; pLi = (R['Li7_H_SBBN'][0]/_f - R['Li7_H'][0])/math.hypot(R['Li7_H_SBBN'][1]/_f, R['Li7_H'][1])
     add('BBN elements', 'Li7/H (SBBN, no late decays)', 'disc', 1 if abs(pLi) <= 2 else (-1 if abs(pLi) <= 3 else 0), pLi, 'lithium problem: field adds nothing after BBN')
     # C143: the same lithium with stellar diffusion (separate container; the raw lens above stays as locked in C115)
     pLd = (math.log10(R['Li7_H_SBBN'][0]) - math.log10(R['Li7_H_diffusion'][0]))/math.hypot(R['Li7_H_diffusion'][1], R['Li7_H_SBBN'][1]/R['Li7_H_SBBN'][0]/math.log(10))
@@ -58,7 +58,9 @@ def rails(M_s, H_INF, M_PS, T_rh, m32, Vol, f_a, theta_a, Om_axion):
     rc = R['omega_c'][0]/R['omega_b'][0]
     pc = (Om_axion - R['omega_c'][0])/R['omega_c'][1] if Om_axion > 0 else None
     add('dark matter', 'Omega_c h2 from the field (axion)', 'disc' if pc is not None else 'open', (1 if abs(pc) <= 2 else -1 if abs(pc) <= 3 else 0) if pc is not None else -1, Om_axion, 'Omega_c/Omega_b data = %.2f; eta_B not derived -> ratio open' % rc)
-    add('dark energy', 'Omega_Lambda', 'open', -1, R['Omega_L'][0], 'not derived (cosmological constant); w0-wa thread is U18')
+    _ol = globals().get('KNOB_OL', 0.0)
+    if _ol: _pl = (_ol - R['Omega_L'][0])/R['Omega_L'][1]; add('dark energy', 'Omega_Lambda', 'disc', 1 if abs(_pl) <= 2 else (-1 if abs(_pl) <= 3 else 0), _pl, 'C162 knob: vacuum energy the uplift/thread must give')
+    else: add('dark energy', 'Omega_Lambda', 'open', -1, R['Omega_L'][0], 'not derived (cosmological constant); w0-wa thread is U18')
     return rows
 def atoms(thread_static):
     R = REG(); a = 1/R['alpha_inv'][0]; me_mp = R['me_over_mp'][0]; rows = []
@@ -92,7 +94,8 @@ def board_u47(thread_static):
                               light_H2_BO_lattice=o['H2_BO']['light'], light_H2_BO_step=o['H2_BO']['step_light'])
 def board_u46(thread_static):
     return {'light_' + r['name'].split(' (')[0].replace(' ', '_').replace('/', '_'): r['light'] for r in atoms(thread_static)}
-def board_u43(m32, Vol, seq_power, tanb_in, M_PS, M_s_in):
+def board_u43(m32, Vol, seq_power, tanb_in, M_PS, M_s_in, knob_n_dark=0.0):
+    global KNOB_N_DARK; KNOB_N_DARK = knob_n_dark   # C162 knob
     rows = contain(m32, Vol, seq_power, tanb_in, M_PS, f_a=M_s_in)
     out = {}
     for r in rows:
@@ -100,7 +103,8 @@ def board_u43(m32, Vol, seq_power, tanb_in, M_PS, M_s_in):
         k = 'light_' + (r['species'] + '_' + r['prop']).replace(' ', '_').replace('-', '_').replace('>', '').replace(',', '').replace('(', '').replace(')', '')
         out[k] = r['light']
     return out
-def board_u44(M_s_in, H_INF, M_PS, T_rh, m32, Vol, theta_a):
+def board_u44(M_s_in, H_INF, M_PS, T_rh, m32, Vol, theta_a, knob_Li7=0.0, knob_OmegaL=0.0):
+    global KNOB_LI7, KNOB_OL; KNOB_LI7, KNOB_OL = knob_Li7, knob_OmegaL   # C162 knobs
     fa = M_s_in; th = theta_a; Om = 0.12*th**2*(fa/1e12)**(7/6) if th > 0 else 0.12   # theta_a = 0 means tuned to 0.12 (U41 carries the tuning/isocurvature cost)
     rows = rails(M_s_in, H_INF, M_PS, T_rh, m32, Vol, fa, th, Om); out = {}
     for r in rows:

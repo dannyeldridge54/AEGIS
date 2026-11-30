@@ -304,7 +304,7 @@
    "name": "hypercharge massless at the dP3 point",
    "lights": [],
    "kind": "geometry",
-   "next": "map dual-collection c1 classes onto the host lattice; anomaly-free combination on the trivial 2-cycle"
+   "next": "map dual-collection c1 classes onto the host lattice; anomaly-free combination on the trivial 2-cycle C159: hypercharge at dP3 needs k_Y 2.265 (D3 nodes give 1.123). One D7 U(1) works only on a 4-cycle of size tau_Y = 20.8/c^2 (c = 1/2 -> 83, c = 1 -> 21); the two LVS cycles (1.64, 1270) miss it. a723d5aa1c7b:x2 has h11 = 13, so 11 further Kahler moduli exist: stabilise one at tau_Y (D-term or loop) and check the hypercharge combination stays massless (Stueckelberg)."
   },
   {
    "id": "G32",
@@ -326,7 +326,7 @@
     "U28:PS_scale"
    ],
    "kind": "calculation",
-   "next": "SM-like quiver: gauge couplings from fractional-brane volumes (blow-up modes); redo running_unify for U(3)xU(2)xU(1)s; monopole/PS lenses n/a if PS dropped"
+   "next": "SM-like quiver: gauge couplings from fractional-brane volumes (blow-up modes); redo running_unify for U(3)xU(2)xU(1)s; monopole/PS lenses n/a if PS dropped C159: hypercharge at dP3 needs k_Y 2.265 (D3 nodes give 1.123). One D7 U(1) works only on a 4-cycle of size tau_Y = 20.8/c^2 (c = 1/2 -> 83, c = 1 -> 21); the two LVS cycles (1.64, 1270) miss it. a723d5aa1c7b:x2 has h11 = 13, so 11 further Kahler moduli exist: stabilise one at tau_Y (D-term or loop) and check the hypercharge combination stays massless (Stueckelberg)."
   },
   {
    "id": "G34",
@@ -494,6 +494,42 @@
    "lights": [],
    "kind": "assembly",
    "next": "build the dP3 + swapped-dP1 candidate on a723d5aa1c7b:x2 and rerun everything there"
+  },
+  {
+   "id": "G57",
+   "name": "neutron dark decay",
+   "status": "open",
+   "next": "beam vs bottle lifetime: a dark n branch of ~0.2-1.4 % (knob container)"
+  },
+  {
+   "id": "G58",
+   "name": "lithium-7 destruction",
+   "status": "open",
+   "next": "late Li7 destruction factor 2.4-5.6 (knob container)"
+  },
+  {
+   "id": "G59",
+   "name": "birefringence angle",
+   "status": "open",
+   "next": "a light-axion rotation of 0.16-0.39 deg if the angle is calibrated (knob container)"
+  },
+  {
+   "id": "G60",
+   "name": "isolated O3 points",
+   "status": "open",
+   "next": "count the O3 fixed points on the host (knob container)"
+  },
+  {
+   "id": "G61",
+   "name": "hidden condensate scale",
+   "status": "open",
+   "next": "hidden sector scale x0.002-0.5 of the LVS estimate (knob container)"
+  },
+  {
+   "id": "G62",
+   "name": "dark energy (w0, wa)",
+   "status": "open",
+   "next": "sound + growth prefer w0 ~ -1.03..-1.1, wa ~ -0.06..-0.38 (joint band C162_w0wa_joint)"
   }
  ]
 }

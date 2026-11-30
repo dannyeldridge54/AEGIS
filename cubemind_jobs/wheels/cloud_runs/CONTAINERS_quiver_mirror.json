@@ -1,0 +1,389 @@
+{
+ "knob_tauY": {
+  "window": null,
+  "source": "not a gap on this candidate (the knob moves no lens)",
+  "derived_string": "tauY_derived",
+  "derived": null,
+  "status": "n/a",
+  "goalpost": "G33",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_branch": {
+  "window": [
+   1e-06,
+   0.0064516079551994975
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "branch_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G27",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_MN3": {
+  "window": [
+   5720662005596.091,
+   6309573444801.935
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "MN3_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G49",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_cpAD": {
+  "window": [
+   0.9557176132461008,
+   1.0
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "cpAD_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G24",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_eps_up": {
+  "window": [
+   0.0031687313214063834,
+   0.004277257185705259
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "eps_up_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G48",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_eps_down": {
+  "window": [
+   0.016158160849471984,
+   0.02181081404229345
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "eps_down_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G48",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_eps_lepton": {
+  "window": [
+   0.050670957920210626,
+   0.06839731642965452
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "eps_lepton_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G48",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_q_up": {
+  "window": [
+   1.0517757754260493,
+   1.0787834038273492
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "q_up_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G48",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_q_down": {
+  "window": [
+   0.6136294436629613,
+   0.6406384885404315
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "q_down_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G48",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_q_lepton": {
+  "window": [
+   0.7233179355831789,
+   0.7503295378995812
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "q_lepton_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G48",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_MN2": {
+  "window": [
+   13424469589348.213,
+   15596740779572.898
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "MN2_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G49",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_btau": {
+  "window": [
+   1.215100113667656,
+   2.214041141147945
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "btau_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G48",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_ckm12": {
+  "window": [
+   0.18008010687044518,
+   0.2701199574521891
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "ckm12_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G48",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_ckm23": {
+  "window": [
+   0.03354419302383059,
+   0.050315823851729696
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "ckm23_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G48",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_ckm13": {
+  "window": [
+   0.002960033798822571,
+   0.004439990687853252
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "ckm13_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G48",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_ckmd": {
+  "window": [
+   0.13901611328125002,
+   2.13896484375
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "ckmd_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G48",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_pmns12": {
+  "window": [
+   0.24288110351562503,
+   0.3643173828124999
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "pmns12_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G49",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_pmns13": {
+  "window": [
+   0.017560217879728255,
+   0.026339809230566356
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "pmns13_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G49",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_pmns23": {
+  "window": [
+   0.4610045572916668,
+   0.661
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "pmns23_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G49",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_nuCP": {
+  "window": [
+   1.0,
+   359.0
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "nuCP_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G49",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_n_dark": {
+  "window": [
+   0.0019226982579441483,
+   0.014077020471613709
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "n_dark_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G57",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_Li7": {
+  "window": [
+   2.405999722516165,
+   5.593985729935206
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "Li7_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G58",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_OmegaL": {
+  "window": [
+   0.6701005859375,
+   0.6992998046874999
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "OmegaL_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G45",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_S8": {
+  "window": [
+   0.022836674998630003,
+   0.03124958843613649
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "S8_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G22",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_beta": {
+  "window": [
+   0.16300362610305158,
+   0.3909920875675212
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "beta_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G59",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_W0flux": {
+  "window": [
+   0.5,
+   1.0
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "W0flux_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G26",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_NO3": {
+  "window": null,
+  "source": "not a gap on this candidate (the knob moves no lens)",
+  "derived_string": "NO3_derived",
+  "derived": null,
+  "status": "n/a",
+  "goalpost": "G60",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_EWSB": {
+  "window": [
+   1e-12,
+   9.110270035699162e-06
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "EWSB_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G44",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_M1": {
+  "window": null,
+  "source": "EMPTY: no value of the knob lights its lens",
+  "derived_string": "M1_derived",
+  "derived": null,
+  "status": "empty",
+  "goalpost": "G24",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_hid": {
+  "window": [
+   0.001,
+   0.5092071946802564
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "hid_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G61",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_w0": {
+  "window": [
+   -1.105474283854167,
+   -1.0310810546875002
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "w0_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G62",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_wa": {
+  "window": [
+   -0.3777180989583333,
+   -0.05677083333333344
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "wa_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G62",
+  "t": "2026-11-30 15:43"
+ },
+ "knob_dark_sign": {
+  "window": [
+   1.0,
+   1.0
+  ],
+  "source": "knob fit C162 (rolled with its group held at data centres)",
+  "derived_string": "dark_sign_derived",
+  "derived": null,
+  "status": "open",
+  "goalpost": "G27",
+  "t": "2026-11-30 15:43"
+ }
+}

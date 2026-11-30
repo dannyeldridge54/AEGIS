@@ -25,7 +25,7 @@ def _bin(v):
 
 class WheelMemory:
     def __init__(self, path='wheels_runs.sqlite'):
-        self.path = path; self.c = sqlite3.connect(path)
+        self.path = path; self.c = sqlite3.connect(path, timeout=120); self.c.execute('PRAGMA journal_mode=WAL')   # C159: loop and edits share the memory without 'database is locked'
         self.c.executescript('''
           CREATE TABLE IF NOT EXISTS runs (key TEXT PRIMARY KEY, engine TEXT, version TEXT, category TEXT, inputs TEXT, outputs TEXT, lock TEXT, t REAL);
           CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, verified INTEGER, hits INTEGER, seconds REAL);

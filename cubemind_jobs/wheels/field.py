@@ -139,6 +139,7 @@ def strings(master, src, branch):
     inflated = d['M_PS'] > 3*H and T_rh < d['M_PS']
     d['Omega_mono_in'] = 0.0 if inflated else 2.74e8*(4*math.pi*d['M_PS']/math.sqrt(0.5))*104*(d['M_PS']/MP)**3
     # dark wall: gravity weighs both walls -> kappa_D fixed by Omega_m (C119)
+    if (master.get('knob_dark_sign') or 1.0) < 0: master = dict(master, vD_ratio=1e-3)   # C162: dark EW unbroken until dark QCD
     if master.get('vD_ratio') is None and master.get('dark_mismatch') is not None:   # C153: r from the soft scale, r = sqrt(Delta) M_soft / v
         master = dict(master, vD_ratio=math.sqrt(master['dark_mismatch'])*d['m32']*Vol**(-d['seq_power'])/246.0); d['vD_ratio'] = master['vD_ratio']
     if master.get('vD_ratio') is not None:   # C151 (PREREG_C151_DARK_MIRROR): exact quiver copy broken by one number -> the three dilations are strings
@@ -187,6 +188,13 @@ def strings(master, src, branch):
         d['nu_m3_knob'] = (_y*174)**2*(d['m32']/math.sqrt(Vol))/master['knob_MN3']**2*1e9
     if master.get('knob_cpAD') is not None and d.get('AD_delta_needed') is not None:
         d['rotation_mechanism'] = 1.0 if d['AD_delta_needed'] <= master['knob_cpAD'] and master.get('nu1_cubic_Ms', 1.0) else 0.0
+    if master.get('knob_MN2'):   # C162: heavy partner of nu_2
+        _y2 = math.sqrt(8*math.pi/d['alpha_G_inv']) if d.get('alpha_G_inv') == d.get('alpha_G_inv') and d.get('alpha_G_inv') else 0.8
+        d['nu_m2_knob'] = (_y2*174)**2*(d['m32']/math.sqrt(Vol))/master['knob_MN2']**2*1e9
+    d.setdefault('nu_m2_knob', 0.0)
+    if master.get('knob_w0'): d['w0_thread'] = master['knob_w0']   # C162: dark energy not from the thread
+    if master.get('knob_wa') is not None and master.get('knob_w0'): d['wa_thread'] = master['knob_wa']
+    for k_ in KNOB_ARGS: d[k_] = master.get(k_) or 0.0   # C162: every knob reaches its unit (0 = off)
     for s_ in ('up', 'down', 'lepton'):
         d[f'knob_eps_{s_}'] = master.get(f'knob_eps_{s_}') or 0.0; d[f'knob_q_{s_}'] = master.get(f'knob_q_{s_}') or 0.0   # 0 = off (the memory layer stores floats)
     d.setdefault('nu_m3_knob', 0.0)
@@ -195,6 +203,8 @@ def strings(master, src, branch):
     d['dN_base'] = 0.0 if src.get('psi_massive', 1.0) >= 0.5 else 0.134
     return d
 
+KNOB_ARGS = ('knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd', 'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'knob_nuCP', 'knob_beta', 'knob_W0flux', 'knob_NO3',
+             'knob_EWSB', 'knob_M1', 'knob_hid', 'knob_n_dark', 'knob_Li7', 'knob_OmegaL', 'knob_S8')
 ROLE_ORDER = ('master', 'registry', 'geometry', 'string', 'inherited', 'assumption', 'target', 'constant', 'inert', 'UNWIRED')
 _SRC = {}
 def wire(cand, quiet=False, over=None):

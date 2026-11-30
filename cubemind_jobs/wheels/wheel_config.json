@@ -1147,6 +1147,78 @@
   },
   "nu_m3_knob": {
    "role": "string"
+  },
+  "knob_MN2": {
+   "role": "knob"
+  },
+  "knob_btau": {
+   "role": "knob"
+  },
+  "knob_ckm12": {
+   "role": "knob"
+  },
+  "knob_ckm23": {
+   "role": "knob"
+  },
+  "knob_ckm13": {
+   "role": "knob"
+  },
+  "knob_ckmd": {
+   "role": "knob"
+  },
+  "knob_pmns12": {
+   "role": "knob"
+  },
+  "knob_pmns13": {
+   "role": "knob"
+  },
+  "knob_pmns23": {
+   "role": "knob"
+  },
+  "knob_nuCP": {
+   "role": "knob"
+  },
+  "knob_n_dark": {
+   "role": "knob"
+  },
+  "knob_Li7": {
+   "role": "knob"
+  },
+  "knob_OmegaL": {
+   "role": "knob"
+  },
+  "knob_S8": {
+   "role": "knob"
+  },
+  "knob_beta": {
+   "role": "knob"
+  },
+  "knob_W0flux": {
+   "role": "knob"
+  },
+  "knob_NO3": {
+   "role": "knob"
+  },
+  "knob_EWSB": {
+   "role": "knob"
+  },
+  "knob_M1": {
+   "role": "knob"
+  },
+  "knob_hid": {
+   "role": "knob"
+  },
+  "knob_w0": {
+   "role": "knob"
+  },
+  "knob_wa": {
+   "role": "knob"
+  },
+  "knob_dark_sign": {
+   "role": "knob"
+  },
+  "nu_m2_knob": {
+   "role": "string"
   }
  },
  "scan_lanes": {
@@ -1340,6 +1412,98 @@
   "knob_q_lepton": [
    0.1,
    3.0
+  ],
+  "knob_MN2": [
+   100000000000.0,
+   1000000000000000.0
+  ],
+  "knob_btau": [
+   0.3,
+   10.0
+  ],
+  "knob_ckm12": [
+   0.02,
+   0.6
+  ],
+  "knob_ckm23": [
+   0.003,
+   0.3
+  ],
+  "knob_ckm13": [
+   0.0001,
+   0.05
+  ],
+  "knob_ckmd": [
+   0.1,
+   3.1
+  ],
+  "knob_pmns12": [
+   0.05,
+   0.9
+  ],
+  "knob_pmns13": [
+   0.001,
+   0.2
+  ],
+  "knob_pmns23": [
+   0.1,
+   0.9
+  ],
+  "knob_nuCP": [
+   1.0,
+   359.0
+  ],
+  "knob_n_dark": [
+   0.0001,
+   0.1
+  ],
+  "knob_Li7": [
+   1.0,
+   10.0
+  ],
+  "knob_OmegaL": [
+   0.5,
+   0.9
+  ],
+  "knob_S8": [
+   0.001,
+   0.3
+  ],
+  "knob_beta": [
+   0.01,
+   1.0
+  ],
+  "knob_W0flux": [
+   0.5,
+   1.0
+  ],
+  "knob_NO3": [
+   0.5,
+   64.0
+  ],
+  "knob_EWSB": [
+   1e-12,
+   1.0
+  ],
+  "knob_M1": [
+   10000000.0,
+   100000000000000.0
+  ],
+  "knob_hid": [
+   0.001,
+   1000.0
+  ],
+  "knob_w0": [
+   -1.3,
+   -0.6
+  ],
+  "knob_wa": [
+   -1.5,
+   0.5
+  ],
+  "knob_dark_sign": [
+   -1.0,
+   1.0
   ]
  }
 }

@@ -32,6 +32,7 @@ def slow_stages(ev):
       'controls': (['controls.py', 'boltz.py', 'song.py', 'breath.py', 'field.py', 'darkmirror.py', 'adgen.py', 'data_registry.json'], [['python', 'controls.py']]),
       'compass': (['field.py', 'wheel_config.json', 'live_board.py', 'breath.py', 'data_registry.json', 'compass_field.py'], [['python', 'compass_field.py', 'quiver_onehost', '2'], ['python', 'compass_field.py', 'quiver_mirror', '2']]),
       'song': (['song.py', 'thread.py', 'boltz.py', 'data_registry.json'], [['python', 'song.py', 'fits'], ['env', 'SONG_SN=desy5', 'python', 'song.py', 'fits']]),
+      'knobfit': (['field.py', 'live_board.py', 'breath.py', 'particles.py', 'knobs_session.py', 'data_registry.json', 'wheel_config.json'], [['python', 'knots.py'], ['python', 'knobs_session.py', 'quiver_onehost', 'quiver_mirror'], ['python', 'containers.py']]),   # C162: refit every knob's window when the field changes
     }
     for name, (files, cmds) in stages.items():
         fp = subfp(files)
@@ -62,7 +63,7 @@ def turn():
     for c in cands: sh('python', 'knots.py', c)   # C161: every underived piece measured from data as a knot (feeds the knob breath)
     before = {c: snapshot(c) for c in cands}
     for c in cands:
-        res, off = BA.run(c)
+        res, off = BA.run(c); sh('python', 'containers.py', c)   # C162: fit windows kept as containers
         for cmd in (['python', 'scanner.py', c], ['python', 'gates.py', c], ['python', 'gapmap.py', c]): sh(*cmd)
         after = snapshot(c)
         for k, (gate, light) in after.items():
@@ -75,7 +76,7 @@ def turn():
     open(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), 'a').write(f'\n## AUTO turn {stamp}\n' + '\n'.join('- ' + e for e in ev) + '\n')
     for f in glob.glob(os.path.join(HERE, '*.py')) + [os.path.join(HERE, x) for x in ('wheel_config.json', 'data_registry.json', 'goalposts.json')] + glob.glob(os.path.join(HERE, 'gates_quiver_*.json')) + glob.glob(os.path.join(HERE, 'gapmap_quiver_*.json')):
         if '_pre_' not in f and os.path.basename(f) not in set(json.load(open(os.path.join(HERE, 'wheel_config.json'))).get('out_of_scope_files', [])): shutil.copy(f, W)
-    for f in glob.glob(os.path.join(HERE, 'cloud_runs', 'C158_*')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'KNOTS_*.json')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'SCAN_quiver_*.json')) + [os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md')]: shutil.copy(f, os.path.join(W, 'cloud_runs'))
+    for f in glob.glob(os.path.join(HERE, 'cloud_runs', 'C158_*')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'KNOTS_*.json')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'CONTAINERS_*.json')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'SCAN_quiver_*.json')) + [os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md')]: shutil.copy(f, os.path.join(W, 'cloud_runs'))
     for f in glob.glob(os.path.join(HERE, 'UFE_DERIVATION_*.md')): shutil.copy(f, os.path.join(REPO, 'theory'))
     r = sh('python', 'teeth.py', t=3600)
     fails = [l for l in r.stdout.splitlines() if ' FAIL ' in l]

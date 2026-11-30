@@ -52,6 +52,14 @@ def build(cand='quiver_mirror'):
     import gates as GT_
     GC = GT_.cards(cand); w(f"\n## 8. Referee gates: {sum(1 for x in GC.values() if x['gate'] == 'CLOSED')} closed of {len(GC)} lenses (sourced, locked, controlled, derived, independent, ladder, lit)")
     w(f'\n## 9. Open gaps: {len(G) + len(D)} (register {len(G)} + deep {len(D)}); full list in gaps_{cand}.json. Locked forward predictions: PREREG C133 (P1-P10).')
+    w('\n## 10. Derived numbers reported (no lens scores them directly)')
+    _d = FD.strings(F['master'], FD._SRC.get(cand) or FD.wire(cand)[3], F['source']['type'])
+    for k in WH.CFG.get('reported_strings', []):
+        if k in _d and _d[k] is not None: w(f"- {k}: {_d[k]:.4g}" if isinstance(_d[k], (int, float)) else f"- {k}: {_d[k]}")
+    w('\n## 11. Containers (fit windows measured by turning the knobs; a derivation must land inside)')
+    _cf = os.path.join(HERE, 'cloud_runs', f'CONTAINERS_{cand}.json')
+    if os.path.exists(_cf):
+        for k_, c_ in json.load(open(_cf)).items(): w(f"- {k_}: window {c_['window']} [{c_['status']}] from {c_['source']}; goalpost {c_['goalpost']}")
     fn = os.path.join(HERE, f'UFE_DERIVATION_{cand}.md'); open(fn, 'w').write('\n'.join(out)); return fn, out
 if __name__ == '__main__':
     fn, out = build(sys.argv[1] if len(sys.argv) > 1 else 'quiver_mirror'); print('\n'.join(out[:60])); print('...\nwritten', fn)

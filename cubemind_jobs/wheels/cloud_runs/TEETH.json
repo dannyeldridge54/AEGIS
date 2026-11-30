@@ -1,0 +1,70 @@
+{
+ "quiver_mirror": {
+  "T1 controls": {
+   "PASS": true,
+   "detail": "14/14 PASS "
+  },
+  "T2 wiring": {
+   "PASS": true,
+   "detail": "unwired dials []; loose data/strings []"
+  },
+  "T3 rules": {
+   "PASS": true,
+   "detail": "no lock []; no control []"
+  },
+  "T4 votes": {
+   "PASS": true,
+   "detail": "dedupe names missing lenses []"
+  },
+  "T5 gates": {
+   "PASS": true,
+   "detail": "closed but should not be []; gate cards out of step with lenses []"
+  },
+  "T6 numbers": {
+   "PASS": true,
+   "detail": "crashed []; non-finite outputs []"
+  },
+  "T7 field": {
+   "PASS": true,
+   "detail": "{'chi': 72.0, 'fold_room_whitney': 264.0, 'room_left': 240.0}"
+  },
+  "T8 mirror": {
+   "PASS": false,
+   "detail": "differ ['gates.py', 'field.py', 'knobs_session.py', 'breath.py', 'fix_run.py', 'upgrade_run.py', 'wheel_memory.py', 'song.py', 'live_board.py', 'gapmap.py', 'memory_run.py', 'adgen.py', 'auto.py', 'particles.py', 'controls.py', 'equation.py', 'wheel_config.json', 'goalposts.json']; not in repo ['breathe_all.py', 'containers.py', 'teeth.py']"
+  }
+ },
+ "quiver_onehost": {
+  "T1 controls": {
+   "PASS": true,
+   "detail": "14/14 PASS "
+  },
+  "T2 wiring": {
+   "PASS": true,
+   "detail": "unwired dials []; loose data/strings []"
+  },
+  "T3 rules": {
+   "PASS": true,
+   "detail": "no lock []; no control []"
+  },
+  "T4 votes": {
+   "PASS": true,
+   "detail": "dedupe names missing lenses []"
+  },
+  "T5 gates": {
+   "PASS": true,
+   "detail": "closed but should not be []; gate cards out of step with lenses []"
+  },
+  "T6 numbers": {
+   "PASS": true,
+   "detail": "crashed []; non-finite outputs []"
+  },
+  "T7 field": {
+   "PASS": true,
+   "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
+  },
+  "T8 mirror": {
+   "PASS": false,
+   "detail": "differ ['gates.py', 'field.py', 'knobs_session.py', 'breath.py', 'fix_run.py', 'upgrade_run.py', 'wheel_memory.py', 'song.py', 'live_board.py', 'gapmap.py', 'memory_run.py', 'adgen.py', 'auto.py', 'particles.py', 'controls.py', 'equation.py', 'wheel_config.json', 'goalposts.json']; not in repo ['breathe_all.py', 'containers.py', 'teeth.py']"
+  }
+ }
+}

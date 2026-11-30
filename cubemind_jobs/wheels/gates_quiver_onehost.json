@@ -866,7 +866,7 @@
  "U52:fifth_force": {
   "gate": "CLOSED",
   "checks": {
-   "1 sourced": "registry: EotWash_lambda_um",
+   "1 sourced": "registry: EotWash_lambda_um, GW_speed_bound",
    "2 locked": "C146",
    "3 controlled": "algebra (no engine; checked by inspection)",
    "4 derived": "all inputs derived or data-pinned",
@@ -881,7 +881,7 @@
  "U52:moduli_BBN": {
   "gate": "CLOSED",
   "checks": {
-   "1 sourced": "registry: EotWash_lambda_um",
+   "1 sourced": "registry: EotWash_lambda_um, GW_speed_bound",
    "2 locked": "C146",
    "3 controlled": "algebra (no engine; checked by inspection)",
    "4 derived": "all inputs derived or data-pinned",
@@ -896,9 +896,54 @@
  "U52:GW_speed": {
   "gate": "CLOSED",
   "checks": {
-   "1 sourced": "registry: EotWash_lambda_um",
+   "1 sourced": "registry: EotWash_lambda_um, GW_speed_bound",
    "2 locked": "C146",
    "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U54:0vbb": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: theta12, m_bb_90, wino_lower, NANOGrav_A_GWB",
+   "2 locked": "C160",
+   "3 controlled": "c_adgen + algebra",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U54:LHC_wino": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: theta12, m_bb_90, wino_lower, NANOGrav_A_GWB",
+   "2 locked": "C160",
+   "3 controlled": "c_adgen + algebra",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U54:nHz_GW": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: theta12, m_bb_90, wino_lower, NANOGrav_A_GWB",
+   "2 locked": "C160",
+   "3 controlled": "c_adgen + algebra",
    "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
@@ -941,6 +986,25 @@
   "open_slits": [],
   "cups": [],
   "light": "IN"
+ },
+ "U53:hypercharge_D7": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: sin2w_MZ, alpha2_inv_MZ",
+   "2 locked": "C148 (rule fixed after the dP3 computation)",
+   "3 controlled": "AIQU k_Y control (11/3, 3/14)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
  },
  "U42:nu_CP": {
   "gate": "OPEN",

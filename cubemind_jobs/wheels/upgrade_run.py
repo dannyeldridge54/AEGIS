@@ -1,7 +1,7 @@
 """Upgrade without a reset: build the memory (tokenizer v1), then upgrade the tokenizer and re-file every memory in place.
 Run from the AEGIS repo root."""
 import contextlib, io, json, math, os, sys, time
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+HERE = '/home/claude/wheels'; sys.path.insert(0, HERE)
 g = {'__file__': os.path.join(HERE, 'memory_run.py'), '__name__': 'm'}
 t = time.time()
 with contextlib.redirect_stdout(io.StringIO()): exec(open(os.path.join(HERE, 'memory_run.py')).read(), g)

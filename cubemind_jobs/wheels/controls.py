@@ -72,9 +72,15 @@ def c_mh():
 def c_boltz():
     """CAMB (boltz.py): Planck 2018 best fit -> theta*, r_drag, sigma8."""
     import boltz as B; return B.control()
+def c_darkmirror():   # C151: r = 1 returns the visible copy exactly; one-loop Lambda_3 sane
+    import darkmirror as DM; r = DM.control(); return dict(PASS=r['PASS'], Lambda_vis=r['Lambda_vis_GeV'])
+def c_adgen():        # C155: Fujii-Hamaguchi-Yanagida benchmark reproduced; hand estimate within the declared 5x
+    import adgen as AD; r = AD.control(); return dict(PASS=r['PASS'], hand_over_target=r['r']['hand_over_target'])
+def c_dark_radiation():   # C152: r = 1 full mirror reproduces D1646 case A (dN_eff 7.40)
+    import darkmirror as DM; v = DM.dark_radiation(1.0)['dNeff']; return dict(PASS=abs(v - 7.403) < 0.01, dNeff=v)
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

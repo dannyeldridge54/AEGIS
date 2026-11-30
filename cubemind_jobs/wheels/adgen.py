@@ -1,6 +1,8 @@
 """C155 (PREREG_C155_AFFLECK_DINE): Affleck-Dine leptogenesis along L Hu. ad(T_R, m_soft, M_N) -> required m_nu1, validity."""
 import math
-MP = 2.435e18; VU = 174.0; TARGET = 8.7e-11
+import json as _j, os as _o
+MP = 2.435e18; VU = 174.0
+TARGET = _j.load(open(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)), 'data_registry.json')))['eta_B'][0]/7.04   # C160: n_B/s from the registry 'eta_B'
 def ad(T_R, m_soft, M_N=None, delta=1.0, mu=None, y_nu1=None):
     """C155 D1: V1 is y_nu1^2 > m_soft/mu (lightest-flavour heavy partner); M_N kept only for the old proxy"""
     m1 = 1e-9*1.0e-10*delta*(T_R/1e6)/TARGET          # eV, FHY normalisation solved for m_nu1
