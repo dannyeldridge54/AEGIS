@@ -29444,3 +29444,29 @@ Reading: known mathematics (the explicit formula for prime races; Rubinstein-Sar
   - the smooth part is the Chebyshev bias (inert leads);
   - the oscillation is the knot zeros.
  This is the consistent rolling pattern; it is predictable at any height from the zeros alone.
+
+## D2645 (CENTRE, RH ladder R3b closed) — tau sweep: line holds only at the arithmetic points; off-line zeros confirmed and located
+Locked: field_tests/rules/PREREG_D2633_RH_SWEEP_FIT_GEOM.md (+ D1-D3 in PREREG_D2633_DEVIATIONS.md, written before the run).
+Result file: field_tests/results/d2633_rh_r3b_sweep.json (T = 30, per D3). Compass V1/V2 = sign changes on Re s = 1/2, V3 = argument principle.
+| tau | on line | V3 total | off line |
+| rho (arc0, x^2+xy+y^2) | 11 | 11 | 0 |
+| arc1 | 12 | 12 | 0 |
+| arc2 | 12 | 13 | 1 (odd: FLAG, boundary/grid artifact; pairs s, 1-s force even) |
+| arc3, arc4 | 11 | 13 | 2 |
+| arc5 | 13 | 13 | 0 |
+| i (arc6, x^2+y^2) | 13 | 13 | 0 |
+| 1.25i | 9 | 15 | 6 |
+| 1.5i | 11 | 17 | 6 |
+| 2.0i | V1 20 / V2 18 | 20 | 1 (odd: FLAG, V2 grid 0.1 too coarse) |
+| 3.0i | 20 | 22 | 2 |
+Locked rule answer: first tau with off-line zeros (to T = 30) = arc2 (flagged); first robust = arc3.
+Confirmation (D2633a, aegis_engine/runs/riemann/locate_offline.py, field_tests/results/d2633a_offline_located.json): for tau = 1.25i,
+three zeros located by findroot with relative residual < 1e-25: s = 0.6925 + 9.1962i, 0.9546 + 17.2028i, 1.2959 + 23.0297i;
+with their mirrors 1 - s that is 6 off-line zeros = the V3 count. One lies at Re s > 1.
+Reading: this is the known picture, not new mathematics. Epstein zeta functions of forms without an Euler product have zeros off the
+line, even with Re s > 1 (Potter-Titchmarsh 1935, Davenport-Heilbronn 1936; Gonek-Lee arXiv 1204.6297; McPhedran et al. arXiv 1601.01724,
+"Zeros of lattice sums: zeros off the critical line", same rectangular family). The line survives exactly at rho and i, where the lattice sum
+factors as zeta x L(chi). So in our framework the Riemann property belongs to the arithmetic (Euler-product) points, not to the geometry
+of the lattice in general. No claim about RH is made. Verdict: R3b PASS as a calibration (engine reproduces the known off-line zeros);
+two odd counts FLAGGED as resolution artifacts.
+Next: R5 reproducibles (folder + hashes, rerun for identical hashes), then the RH summary.
