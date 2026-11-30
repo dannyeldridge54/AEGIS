@@ -14,7 +14,7 @@ def chain_prog(base, steps, dst, reg):
         prog.append(['*', reg[base] if first else dst, reg[m], dst]); first = False
         if r: prog.append([sg, dst, reg[r], dst])
     return prog
-def solve_big(p, D, H, use_gaps=True, use_factors=True, w=16, use_hidden=True, use_smooth=True, use_xhc=True, anchors=1):
+def solve_big(p, D, H, use_gaps=True, use_factors=True, w=16, use_hidden=True, use_smooth=True, use_xhc=True, anchors=3):
     SLOTS = [ACC - k for k in range(anchors)]; LIM = SLOTS[-1]
     S, T, L = p['start'], p['targets'], p['limit']
     D = min(D, L); reg = {}; nxt = 0
