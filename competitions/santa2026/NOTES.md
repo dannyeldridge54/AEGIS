@@ -13,3 +13,12 @@ edges already captured most of it. Hidden-X is real but not the lever. Kept in c
 Wall: chain programs (ACC = ACC op register) carry at most ~7.6 bits/instruction (log2 of 4 ops x 48 registers); we run at
 ~4.1 bits/instruction on independent puzzles (47.5 bits at 11.6 instr/target). 123,456 total needs ~9.5 bits/instruction,
 above the chain ceiling, so it needs tree-shaped expressions (both operands free registers) plus dynamic registers.
+## Compass over the scored set + split check (29 Nov 2026)
+Compass: V1 kNN type, V2 relation geometry, V3 factor geometry. Triangulated shared 86, triangulated independent 63, majority 595, split 240.
+(Flaw: V2 has no multiplicative vote, so multiplicative never triangulates.)
+Split vs controls (mean per puzzle):            primes obs/exp   2-adic zeros  longest relation chain  chain>=3
+ triangulated independent (null)                 0.028/0.027       1.02          1.1                     0%
+ split                                           0.033/0.044       1.43          2.4                     35%
+ triangulated shared                             0.021/0.040       1.69          5.0                     99%
+Divisible-by-a-seed is mostly chance (1.3-1.4x, from small seeds); no seed >= 50 divides targets above chance.
+Reading: split puzzles are built (fewer primes, extra factors of 2) and a third carry relation strings; independent = truly random.
