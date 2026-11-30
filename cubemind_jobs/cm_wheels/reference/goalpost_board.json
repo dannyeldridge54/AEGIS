@@ -1,0 +1,239 @@
+{
+ "switches": {
+  "structure": true,
+  "scaling": true,
+  "units": true,
+  "numbers": true,
+  "auto_strings": true,
+  "as_written": true
+ },
+ "values": {
+  "chi": 12,
+  "Vol": 19200.0,
+  "C_K": 0.09566299821657265,
+  "M_P": 2.435e+18,
+  "dN_eff": 0.134,
+  "H_INF": 4957622834093.03,
+  "Ginf": 7.08565690487663e-14,
+  "m32": 100000000000000.0,
+  "delta": 0.02,
+  "T_rh": 500000000.0
+ },
+ "frozen": [
+  "C_K",
+  "Ginf",
+  "H_INF",
+  "M_P",
+  "chi"
+ ],
+ "wires": [],
+ "dims": {
+  "chi": {},
+  "Vol": {},
+  "W0": {},
+  "g_s": {},
+  "C_K": {},
+  "M_P": {
+   "GeV": 1
+  },
+  "m32": {
+   "GeV": 1
+  },
+  "m_vol": {
+   "GeV": 1
+  },
+  "T_rh": {
+   "GeV": 1
+  },
+  "m_inf": {
+   "GeV": 1
+  },
+  "eps": {},
+  "Br_N": {},
+  "k_B": {},
+  "r_mod": {},
+  "Ginf": {
+   "GeV": 1
+  },
+  "Gphi": {
+   "GeV": 1
+  }
+ },
+ "wheels": [
+  {
+   "name": "U1 knots/plateau",
+   "status": "DERIVED",
+   "note": "A1-A6; reproduced",
+   "text": null,
+   "engine": false
+  },
+  {
+   "name": "U2 founding step B1",
+   "status": "OPEN",
+   "note": "species-scale derivation",
+   "text": null,
+   "engine": false
+  },
+  {
+   "name": "U3 tilt",
+   "status": "CONDITIONAL",
+   "note": "D2615 reproduced",
+   "text": "Eq(C, chi/((4*Vol*(2*pi)**3)))",
+   "engine": false
+  },
+  {
+   "name": "U4 n_s, r, running",
+   "status": "DERIVED",
+   "note": "D2556/D2615 reproduced",
+   "text": null,
+   "engine": true
+  },
+  {
+   "name": "U5 volume mode",
+   "status": "CONDITIONAL",
+   "note": "D2617; beta from K(T_b,X) owed",
+   "text": "Eq(m_vol, 0.348*m32/(sqrt(Vol)))",
+   "engine": false
+  },
+  {
+   "name": "U6 hold alignment",
+   "status": "REQUIREMENT",
+   "note": "<=2%..40% (D2614)",
+   "text": null,
+   "engine": false
+  },
+  {
+   "name": "U7 visible cycle",
+   "status": "DECOUPLED",
+   "note": "mass ratio >= 169 (D2617)",
+   "text": null,
+   "engine": false
+  },
+  {
+   "name": "U8 two couplings",
+   "status": "OPEN",
+   "note": "F-theory/dilaton split",
+   "text": null,
+   "engine": false
+  },
+  {
+   "name": "U9 gravitino",
+   "status": "CONDITIONAL",
+   "note": "window 2.7e12-9.9e14 GeV (D2616)",
+   "text": "Eq(W0, Vol*m32/((C_K*M_P)))",
+   "engine": false
+  },
+  {
+   "name": "U10a modulus mass ratio",
+   "status": "CONDITIONAL",
+   "note": "D2621 line 14",
+   "text": "Eq(mu, 0.348*m32/(H_INF*(sqrt(Vol))))",
+   "engine": false
+  },
+  {
+   "name": "U10b modulus decay rate",
+   "status": "CONDITIONAL",
+   "note": "D2621 line 16",
+   "text": "Eq(Gphi, 2*mu**3*(H_INF/M_P)**2/((48*pi)))",
+   "engine": false
+  },
+  {
+   "name": "U10c release residual",
+   "status": "CONDITIONAL",
+   "note": "stored release runs (D2614 S1), interpolated",
+   "text": null,
+   "engine": true
+  },
+  {
+   "name": "U10 \u0394N_eff (modulus)",
+   "status": "CONDITIONAL",
+   "note": "Z-mid predictor D2621",
+   "text": "Eq(dN_mod, 1.65*r_mod*sqrt(Ginf/Gphi))",
+   "engine": false
+  },
+  {
+   "name": "U11 baryogenesis",
+   "status": "REQUIREMENT",
+   "note": "lookup of the locked D2616 table: minimum Br(inflaton -> N N) at M1 ~ 2.2e12",
+   "text": null,
+   "engine": true
+  },
+  {
+   "name": "U12 Higgs Z",
+   "status": "OPEN",
+   "note": "magnetised-D7 Kahler metric",
+   "text": null,
+   "engine": false
+  },
+  {
+   "name": "U13 m_h",
+   "status": "CONDITIONAL",
+   "note": "1706.00013",
+   "text": null,
+   "engine": false
+  },
+  {
+   "name": "U14 alpha_s threshold",
+   "status": "CONDITIONAL",
+   "note": "D2316",
+   "text": null,
+   "engine": false
+  },
+  {
+   "name": "U15 hidden condensate",
+   "status": "OPEN",
+   "note": "del Pezzo hidden stack",
+   "text": null,
+   "engine": false
+  },
+  {
+   "name": "U16 families",
+   "status": "INPUT",
+   "note": "corrections owed",
+   "text": null,
+   "engine": false
+  },
+  {
+   "name": "U17 dark matter",
+   "status": "CONDITIONAL",
+   "note": "holds if T_dec < T_rh",
+   "text": "Eq(nX_B, 11/28)",
+   "engine": false
+  },
+  {
+   "name": "U18 dark energy",
+   "status": "OPEN",
+   "note": "carrier",
+   "text": null,
+   "engine": false
+  },
+  {
+   "name": "U19 BBN",
+   "status": "CONDITIONAL",
+   "note": "PASS via \u0394N_eff pulls; network owed",
+   "text": null,
+   "engine": false
+  },
+  {
+   "name": "U20 proton",
+   "status": "STUB",
+   "note": "lattice-informed estimate",
+   "text": null,
+   "engine": false
+  },
+  {
+   "name": "U21a Hodge counter",
+   "status": "OPEN",
+   "note": "blocks chi 18 + P^2 candidate",
+   "text": null,
+   "engine": false
+  },
+  {
+   "name": "U21 one fold",
+   "status": "OPEN",
+   "note": "explicit CY/F-theory",
+   "text": null,
+   "engine": false
+  }
+ ]
+}

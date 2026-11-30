@@ -1,0 +1,65 @@
+{
+ "v1": {
+  "records_in": 132,
+  "records_out": 132,
+  "vocab": 259,
+  "reserved": 94,
+  "round_trip_mismatches": 0,
+  "dup_hashes": 0,
+  "tokenizer": "1",
+  "superseded": 0,
+  "verified": 131,
+  "pass": true
+ },
+ "refile": {
+  "refiled": 132,
+  "seconds": 0.03190422058105469,
+  "tokenizer": 2,
+  "vs_recompute_s": 4.259777069091797,
+  "speedup": 133.5
+ },
+ "v2": {
+  "records_in": 132,
+  "records_out": 132,
+  "vocab": 291,
+  "reserved": 94,
+  "round_trip_mismatches": 0,
+  "dup_hashes": 0,
+  "tokenizer": "2",
+  "superseded": 0,
+  "verified": 131,
+  "pass": true
+ },
+ "ids_unchanged": true,
+ "new_tokens": [
+  "LIGHT:CMB:EDGE",
+  "LIGHT:CMB:IN",
+  "LIGHT:CMB:OUT",
+  "LIGHT:CMBDESI:EDGE",
+  "LIGHT:CMBDESI:IN",
+  "LIGHT:CMBDESI:OUT",
+  "LIGHT:PACTLB:EDGE",
+  "LIGHT:PACTLB:IN",
+  "LIGHT:PACTLB:OUT",
+  "NOISE:running:0.4pct",
+  "TENSION:CMB:-1",
+  "TENSION:CMB:0"
+ ],
+ "new_ids_start_at": 259,
+ "query_v2": {
+  "U4_IN_for_CMBDESI": 7,
+  "U4_OUT_for_PACTLB": 6,
+  "U4_IN_both": 4
+ },
+ "U4_IN_both_C": [
+  0.001,
+  0.001,
+  0.001,
+  0.001
+ ],
+ "supersede_test": {
+  "marked": 1,
+  "visible_after": 0,
+  "kept_on_record": 1
+ }
+}

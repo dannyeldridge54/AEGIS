@@ -1,0 +1,1 @@
+{"name": "cm_wheels", "script": "run.py", "lock": "PREREG.md", "lock_sha256": "75f8d327b3f6029275924eacc3e81d7078206c33d9b9946e652c8017c0b4e373", "timeout_min": 20, "priority": "high (Danny 18:02): hand over the Potter's Wheel engine; read HANDOFF.md", "pass": [{"key":"c1_ok","op":"==","value":1},{"key":"c2_ok","op":"==","value":1},{"key":"c3_ok","op":"==","value":1}]}

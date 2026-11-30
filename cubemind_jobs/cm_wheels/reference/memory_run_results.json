@@ -1,0 +1,130 @@
+{
+ "first_pass_s": 4.259777069091797,
+ "second_pass_s": 0.05355358123779297,
+ "spins": 576,
+ "recall": {
+  "first": {
+   "miss": 132,
+   "hit": 5628
+  },
+  "total": {
+   "miss": 132,
+   "hit": 11388
+  }
+ },
+ "index": {
+  "seconds": 0.0006196498870849609,
+  "U10a_verified_Vol_bin_4": 12,
+  "U4_runs": 16,
+  "U4_inside_2sigma_CMB_DESI": 11,
+  "chi_C_inside": [
+   6.3e-07,
+   7.26e-07,
+   7.35e-07
+  ]
+ },
+ "merges": [
+  {
+   "a": "OP:Pow/2",
+   "b": "SYM:Vol",
+   "merged": "OP:Pow/2+SYM:Vol",
+   "wheels": 3
+  },
+  {
+   "a": "OP:Pow/2",
+   "b": "CONST:pi",
+   "merged": "OP:Pow/2+CONST:pi",
+   "wheels": 2
+  },
+  {
+   "a": "NUM:0.348000000000000",
+   "b": "SYM:m32",
+   "merged": "NUM:0.348000000000000+SYM:m32",
+   "wheels": 2
+  },
+  {
+   "a": "OP:Pow/2+SYM:Vol",
+   "b": "NUM:-1/2",
+   "merged": "OP:Pow/2+SYM:Vol+NUM:-1/2",
+   "wheels": 2
+  },
+  {
+   "a": "NUM:-1",
+   "b": "OP:Pow/2",
+   "merged": "NUM:-1+OP:Pow/2",
+   "wheels": 2
+  }
+ ],
+ "prior_bits": {
+  "U3": {
+   "raw": 38.5,
+   "with_merges": 31.5
+  },
+  "U5": {
+   "raw": 28.0,
+   "with_merges": 17.5
+  },
+  "U9": {
+   "raw": 38.5,
+   "with_merges": 35.0
+  },
+  "U10a": {
+   "raw": 38.5,
+   "with_merges": 28.0
+  },
+  "U10b": {
+   "raw": 56.0,
+   "with_merges": 49.0
+  },
+  "U10": {
+   "raw": 42.0,
+   "with_merges": 42.0
+  },
+  "U17": {
+   "raw": 10.5,
+   "with_merges": 10.5
+  }
+ },
+ "learning_curve": [
+  {
+   "runs": 2,
+   "max_rel_err": 0.003545167926623627
+  },
+  {
+   "runs": 3,
+   "max_rel_err": 0.00045702758784094133
+  },
+  {
+   "runs": 4,
+   "max_rel_err": 6.482924943163049e-05
+  },
+  {
+   "runs": 6,
+   "max_rel_err": 1.4780952708459694e-06
+  },
+  {
+   "runs": 8,
+   "max_rel_err": 1.5478368269317144e-06
+  },
+  {
+   "runs": 12,
+   "max_rel_err": 1.3352455608961478e-06
+  },
+  {
+   "runs": 16,
+   "max_rel_err": 1.3222318775429898e-06
+  }
+ ],
+ "export": {
+  "records_in": 132,
+  "records_out": 132,
+  "vocab": 259,
+  "reserved": 94,
+  "round_trip_mismatches": 0,
+  "dup_hashes": 0,
+  "tokenizer": "1",
+  "superseded": 0,
+  "verified": 131,
+  "pass": true
+ }
+}
