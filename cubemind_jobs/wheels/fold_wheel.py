@@ -26,10 +26,20 @@ from scipy.optimize import linprog
 L = {'IN': 0.0, 'EDGE': 1.0, 'OUT': 2.0}
 
 class FoldWheel:
-    def __init__(self, coords, o7_ray, clusters, pair=((0, 1), (2, 3)), h11_minus=None, h21_minus=None):
+    def __init__(self, coords, o7_ray, clusters, pair=((0, 1), (2, 3)), h11_minus=None, h21_minus=None, phase=0):
         from cytools import Polytope, config
         config.enable_experimental_features()
-        self.cy = Polytope(coords).dual().triangulate().get_cy()
+        P = Polytope(coords).dual(); self.phase = phase
+        if phase == 0: T = P.triangulate()
+        else:   # C101 phase dial: another fine regular star triangulation = another Kahler-cone phase (flops)
+            seen, Ts = set(), []
+            for T_ in [P.triangulate()] + list(P.random_triangulations_fast(N=40, seed=7)):
+                k = frozenset(frozenset(s_) for s_ in T_.sr_ideal())
+                if k not in seen: seen.add(k); Ts.append(T_)
+            self.n_phases = len(Ts)
+            if phase >= len(Ts): raise ValueError(f'phase {phase} not available ({len(Ts)} found)')
+            T = Ts[phase]
+        self.cy = T.get_cy()
         self.K = np.array(self.cy.intersection_numbers(in_basis=False, format='dense')); self.c2 = np.array(self.cy.second_chern_class(in_basis=False))
         self.n = self.K.shape[0]; self.o7 = o7_ray; self.CL = dict(clusters); self.h11m = h11_minus
         # C72: pairing per cluster ray (dict ray -> tuple of copy pairs; () = sigma-fixed copies); a tuple keeps the old global behaviour

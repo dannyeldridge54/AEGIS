@@ -827,3 +827,14 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   (sequestered, branes at a singularity) - the 467f route (PS on Z11 dP1 copies) had that but no SM breaking; the new folds have SM breaking but no LVS balance.
   Next target spec: PS + breaking curve + Higgs curve on a LOCAL (shrinkable, blow-up/copy) cycle set, D-term compatible with a large volume.
 - New unit U35 volume_balance. Fold 45: OUT (reach 108 vs 1.44e5).
+
+## C100–C101 (30 Nov 2026) — on the wheel: local-volume gates, phases, nested flip cycle, neutrino instanton
+- fold_board gained local_volume (visible cycles small while Vol grows, R_MIN dial) and volume_balance (same on the U(4) D-term slice) + LOCAL dial (sigma-fixed copies as stack sites).
+  176 rows, 7 compass rounds (KBOX 1-2, R_MIN 550 and 100, bulk x0.5): binding local_volume ~142-147, flux_linear ~20-31, room 2-8; ZERO all-IN at any dial. Wall is general.
+- Phase dial (flops) in fold_wheel (phase = k-th distinct FRST): the six leading folds each have ONE phase -> no flop escape for them.
+- wheel.py cycle (nested wheels: outer layer first -> centre flip -> outward, on spin_changed): fold 45 leveled in one cycle; the Vol ~ 1e2 flip breaks the inflation
+  engine (C leaves its domain). The particle side wants Vol ~ 1e2, the CMB side 1.4e5: the two ends pull the volume apart.
+- Neutrino E3 check (self-check by charge): E3 charges under U(1)_A are multiples of N_A = 4 (Blumenhagen-Cvetic-Weigand); nu_R nu_R in (4bar,1,2)^2 carries -2:
+  a single E3 cannot generate M_R (D7: I(E,A) = -2, D17: +3; both rigid, chi(O) = 1). C98's "mechanism available" is WITHDRAWN -> U34 neutrino_mass OUT for E3-direct.
+  Alternatives (derive-next): inverse seesaw with portal singlets, or Dirac neutrinos with suppressed Yukawa (breaks Y_nu = Y_u at the PS scale).
+- build_rings.py (wheel infra): phases + caching the 773-index rings (orbifold-rich, 467f family) for the fold board - running.

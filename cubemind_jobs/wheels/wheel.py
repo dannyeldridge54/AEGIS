@@ -7,6 +7,7 @@
     python wheel.py layers [candidate]     layered filtration: wheel sets in sequence (geometry -> particles -> cosmology -> data); a layer only
                                            passes its survivors to the next; back-and-forth until the set stops changing
     python wheel.py triangulate [candidate] balance: all derived requirements at ONE Kahler point (the C99 test)
+    python wheel.py cycle  [candidate]     nested wheels: outer layer spins first -> centre turns and flips -> the flip drives the layers back out
     python wheel.py twist  [candidate]     measure the twist: flux per stack (c_A = -F^2/2), D-term planes, B-field classes, chiral indices
 
 Parameters live in wheel_config.json (dials, candidates, dial sequences, layer sets). Data live in data_registry.json.
@@ -50,6 +51,46 @@ def status():
 def board(cand=None):
     g = _board(); L, o = _lights(g, _dials(g, cand)); print(_count(L)); [print(f'  {k}: {v}') for k, v in L.items() if v != 'IN']; return L
 
+def _fast_lights(g, d, last):
+    import wheel_engine as WE
+    NAME = {0.0: 'IN', 1.0: 'EDGE', 2.0: 'OUT'}; B = g['B']; cwd = os.getcwd(); os.chdir(REPO)
+    try:
+        B.set(**d); done, last, fired = WE.spin_changed(B, last)
+    finally: os.chdir(cwd)
+    L = {f'{n.split()[0]}:{k[6:]}': NAME[x] for n, dd in done.items() for k, x in dd.items() if k.startswith('light_') and x in NAME}
+    return L, last, fired
+
+def _score(L, units=None):
+    sel = {k: v for k, v in L.items() if units is None or k.split(':')[0] in units}
+    return 4*sum(v == 'OUT' for v in sel.values()) + sum(v == 'EDGE' for v in sel.values())
+
+def cycle(cand=None):
+    """Nested wheels (Danny, 30 Nov): the OUTER wheel spins first and passes inward to the CENTRE; the centre turns and FLIPS (wall crossing / flop /
+    candidate phase); the flip then drives the wheels back outward. Each layer turns only its own dials (config cycle.layer_dials) to lower its own
+    OUT/EDGE score; spin_changed re-fires only the wheels a move reaches. Repeats until a full in-out cycle changes nothing."""
+    C = CFG['cycle']; g = _board(); d = _dials(g, cand); last = {}; L, last, _ = _fast_lights(g, d, last)
+    print('start', _count(L)); order = C['layers_out_in']; hist = []
+    for it in range(C.get('max_cycles', 4)):
+        changed = False
+        for phase, seq in (('in', order[:-1]), ('centre', [order[-1]]), ('out', list(reversed(order[:-1])))):
+            for layer in seq:
+                units = CFG['layers'][layer]; moves = C['layer_dials'].get(layer, {})
+                if phase == 'centre': opts = [dict(f) for f in C['flips']]
+                else: opts = [{k: v} for k, vals in moves.items() for v in vals]
+                base_score = _score(L, units); best = (base_score, None, L)
+                for o in opts:
+                    try: Lt, last, fired = _fast_lights(g, dict(d, **o), last)
+                    except (ValueError, ZeroDivisionError, OverflowError) as ex:
+                        print(f'  {layer} option {o}: the engine breaks ({type(ex).__name__}) -> OUT'); continue
+                    sc = _score(Lt, units) + 0.25*_score(Lt)            # own layer first, whole board as tie-break
+                    if sc < best[0] - 1e-9: best = (sc, o, Lt)
+                if best[1] is not None:
+                    d.update(best[1]); L = best[2]; changed = True
+                    print(f'cycle {it} {phase:6s} {layer:10s} -> {best[1]}  board {_count(L)}')
+        hist.append(_count(L))
+        if not changed: print('leveled after', it + 1, 'cycles'); break
+    print('final', _count(L), 'OUT:', [k for k, v in L.items() if v == 'OUT']); return d, L
+
 def compass(cand=None):
     g = _board(); base = _dials(g, cand); L0, _ = _lights(g, base); print('rest', _count(L0))
     for order in ('A', 'B'):
@@ -77,4 +118,4 @@ def run(cmd, *a):
 
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'status'; a = sys.argv[2:]
-    {'status': status, 'board': board, 'compass': compass, 'layers': layers}.get(cmd, lambda *x: run(cmd, *x))(*a)
+    {'status': status, 'board': board, 'compass': compass, 'layers': layers, 'cycle': cycle}.get(cmd, lambda *x: run(cmd, *x))(*a)
