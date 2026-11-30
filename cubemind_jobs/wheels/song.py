@@ -60,6 +60,12 @@ def rs_cal():   # C135 calibration (deviation 1): early-neutrino treatment; Plan
         RS_CAL = 1.0; E, DMf, _ = cosmo(-1.0, 0.0, 0.1430, 0.02237, 0.6736); zs = zstar_hs(0.1430, 0.02237)
         RS_CAL = (math.pi*DMf(zs)/301.471)/rs(zs, 0.1430, 0.02237, 0.6736, E)     # Planck LCDM must reproduce the prior's own l_A
     return RS_CAL
+def _early(ob, oc, H, w0, wa):   # C164 speed: early-universe numbers from the CAMB grid where dark energy cannot act before recombination (w0 + wa <= -0.5,
+    # checked: <= 1e-5, 30x below Planck's error on l_A); everywhere else CAMB directly
+    if w0 + wa <= -0.5:
+        import boltz_grid as BG; g = BG.derived(ob, oc)
+        if g: return g
+    import boltz as BZ; return BZ.derived(round(ob, 6), round(oc, 6), round(H, 4), round(w0, 4), round(wa, 4))
 def chi_families(p, SN, only=None, mock=None):
     amp = p[5] if len(p) > 5 else None; w0, wa, om, ob, h = p[:5]
     if not (0.5 < h < 0.85 and 0.10 < om < 0.20 and 0.018 < ob < 0.027 and -3 < w0 < 0.5 and -5 < wa < 3 and w0 + wa < 0): return None
@@ -77,14 +83,14 @@ def chi_families(p, SN, only=None, mock=None):
         a = d @ SN['Ci'] @ d; b = d @ SN['Ci'].sum(1); out['SN'] = float(a - b*b/SN['e1'])
     if 'CMB' in fam:
         if USE_CAMB:        # C143: z* and r_s* from CAMB (Boltzmann), not Hu-Sugiyama + calibration
-            import boltz as BZ; bz = BZ.derived(round(ob, 6), round(om - ob - 0.00064, 6), round(100*h, 4), round(w0, 4), round(wa, 4))
+            bz = _early(ob, om - ob - 0.00064, 100*h, w0, wa)
             zs, rsv = bz['zstar'], bz['rstar']
         else: zs = zstar(om, ob); rsv = None
         dm = DM(zs); v = np.array([math.sqrt(om)*100/C*dm, math.pi*dm/(rsv if rsv else rs(zs, om, ob, h, E)), ob])
         d = M.get('CMB', CMBP['mean']) - v; out['CMB'] = float(d @ CMBP['Ci'] @ d)
     if 'DESI' in fam:
         if USE_CAMB:
-            import boltz as BZ; rd = BZ.derived(round(ob, 6), round(om - ob - 0.00064, 6), round(100*h, 4), round(w0, 4), round(wa, 4))['rdrag']
+            rd = _early(ob, om - ob - 0.00064, 100*h, w0, wa)['rdrag']
         else: rd = 55.154*math.exp(-72.3*(0.00064 + 0.0006)**2)/((om - 0.00064)**0.25351*ob**0.12807)
         c = 0.0; md = M.get('DESI')
         for j, (name, z, kind, A, sa, B, sb, r) in enumerate(SO.DESI):

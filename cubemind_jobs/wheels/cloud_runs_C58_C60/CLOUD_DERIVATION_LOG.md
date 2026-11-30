@@ -1429,3 +1429,10 @@ Profile of a spin: half in the dark-mirror QCD running (a 20 000-step walk), ~40
 C163 (cont.): an in-process result layer in front of the memory database (same key, same answer): a repeated spin 0.0009 s, a fresh one 0.005 s. The breath builds its dial list once
 per pass (was once per dial, 0.55 s each) and its workers start fresh. A full breath of one-host (48 dials and knobs, both directions) now takes 56 s.
 A setting outside a wheel's domain is now a wall in the breath, not a crash: W0 shows a SECOND island 4.35-5.83 besides 9.90-14.72 (walls U4 n_s, U39 r); g_s is pinned at 0.1187-0.1201.
+
+## C164 — the slow track's bottleneck removed: the song's CAMB numbers from a checked grid (2026-11-30)
+The song (cosmology fits) called CAMB (0.1 s) on every step for z*, r_s*, r_drag. Those depend on omega_b and omega_c only, as long as dark energy cannot act before
+recombination. Checked on CAMB itself: varying H0 62-76 and (w0, wa) changes them by <= 2e-6 while w0 + wa <= -0.5 (at -0.5: 4e-6; -0.4: 3e-5; the grid is NOT used above -0.5).
+boltz_grid.py: a 25 x 25 CAMB grid (omega_b 0.0195-0.0255, omega_c 0.095-0.145; built in 21 s), bicubic splines: error <= 3e-6 against direct CAMB at random points.
+Outside the grid or for w0 + wa > -0.5 the song calls CAMB directly (exact). Total error <= 1e-5, 30x below Planck's error on l_A.
+Result: LCDM fit 8 s, w0waCDM 25 s; chi2 1443.49 (same as direct CAMB) and 1439.62 (direct 1439.61); w0 -0.949, wa -0.306 as before.
