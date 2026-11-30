@@ -1,0 +1,107 @@
+"""The breathing cell (C119, lock PREREG_C119_BREATHING_CELL + deviations 1-2). Danny's model as stated; data enter only as the lenses at the end.
+  walls       proton (x = +1) and dark proton (x = -1); centre x = 0 is the singularity / flip axis
+  roof/floor  the electric field and the dark electric field, joined across the centre
+  partners    every visible particle has a dark partner (dilated mirror copy), laced across the centre by its portal, as the Higgs is:
+              photon-dark photon (eps), Higgs-dark Higgs (lambda_HD), neutrino-dark neutrino (theta2); quarks, leptons, W, Z ride those three; gravity laces all
+  tissue      points between the walls; each measures its side's binding, condensation temperature, atom size (the cups)
+  breath      from the perfect mirror (every dilation 1), each dial breathes out and in over +-3 decades
+  fracture    wherever a light changes between neighbouring breath points, the interval is split and measured again, 6 levels deep
+  lenses      dark matter amount, gravity (Omega_m h2), lensing (S8), extra radiation (N_eff), dark condensation timing, self-interaction, the three laces
+python breath.py   -> cloud_runs/C119_breath.json ; lens U48 puts the cell on the board"""
+import json, os, sys, math
+HERE = os.path.dirname(os.path.abspath(__file__))
+def REG(): return json.load(open(os.path.join(HERE, 'data_registry.json')))
+NAME = {0.0: 'IN', 1.0: 'EDGE', 2.0: 'OUT'}
+MIRROR = dict(d_p=1.0, d_e=1.0, d_a=1.0, xi=1.0, kappa=1.0, eps=0.0, lam_HD=0.0, theta2=0.0)
+SPECIES = ['up', 'down', 'strange', 'charm', 'bottom', 'top', 'electron', 'muon', 'tau', 'nu_e', 'nu_mu', 'nu_tau', 'photon', 'gluon', 'W', 'Z', 'Higgs', 'proton', 'neutron']
+LACE = dict(photon='eps', Higgs='lam_HD', nu_e='theta2', nu_mu='theta2', nu_tau='theta2', gluon='gravity')
+def lace_of(s): return LACE.get(s, {'electron': 'eps', 'muon': 'eps', 'tau': 'eps', 'proton': 'eps', 'W': 'lam_HD', 'Z': 'lam_HD'}.get(s, 'lam_HD'))
+def side(x, P):
+    """constants on the side of point x (mirror: each side takes its wall's constants)."""
+    R = REG(); a = 1/R['alpha_inv'][0]; me = R['m_e_MeV'][0]*1e-3; mp = R['m_p_GeV'][0]
+    if x >= 0: return dict(a=a, me=me, mp=mp, T=1.0)
+    return dict(a=a*P['d_a'], me=me*P['d_e'], mp=mp*P['d_p'], T=P['xi'])
+def tissue(P, n=9):
+    pts = []
+    for i in range(n):
+        x = -1 + 2*i/(n - 1); s = side(x, P); mu = s['me']*s['mp']/(s['me'] + s['mp'])
+        B = s['a']**2*mu*1e9/2; Tc = B/52; a0 = 1.97327e-14/(s['a']*mu)        # eV, eV, cm
+        pts.append(dict(x=x, B_eV=B, Tc_eV=Tc, T_seen_eV=Tc/s['T'], a_cm=a0, wall='dark proton' if x == -1 else 'proton' if x == 1 else 'centre' if x == 0 else ''))
+    return pts
+def lenses(P):
+    R = REG(); L = {}
+    if P.get('gravity_match'): P = dict(P, kappa=(R['omega_m'][0]/R['omega_b'][0] - 1)/P['d_p'])   # gravity weighs both walls: kappa fixed by Omega_m
+    def pl(p): return 0.0 if abs(p) <= 2 else 1.0 if abs(p) <= 3 else 2.0
+    ratio = P['kappa']*P['d_p']; rc = R['omega_c'][0]/R['omega_b'][0]; src = rc*math.hypot(R['omega_c'][1]/R['omega_c'][0], R['omega_b'][1]/R['omega_b'][0])
+    L['dark_amount'] = pl((ratio - rc)/src)
+    wm = R['omega_b'][0]*(1 + ratio); L['gravity_omega_m'] = pl((wm - R['omega_m'][0])/R['omega_m'][1])
+    t = tissue(P, 3); dark = t[0]; Tseen = dark['T_seen_eV']
+    S8 = 0.832*(1 - 0.10*min(1.0, 0.8/Tseen)); L['lensing_S8_DES'] = pl((S8 - R['S8_DESY3'][0])/R['S8_DESY3'][1]); L['lensing_S8_Planck'] = pl((S8 - R['S8_Planck'][0])/R['S8_Planck'][1])
+    dN = 6.14*P['xi']**4; L['extra_radiation'] = pl((3.044 + dN - R['N_eff'][0])/R['N_eff'][1])
+    L['dark_condensation'] = 0.0 if Tseen > 0.8 else (1.0 if Tseen > 0.8/3 else 2.0)
+    sig_m = math.pi*dark['a_cm']**2/(R['m_p_GeV'][0]*P['d_p']*1.783e-24)
+    L['self_interaction'] = 0.0 if sig_m <= 1 else (1.0 if sig_m <= 10 else 2.0)
+    L['lace_photon_eps'] = 0.0 if P['eps'] <= 1e-9 else (1.0 if P['eps'] <= 1e-7 else 2.0)
+    br = P['lam_HD']**2*(246/R['m_h'][0])**2/(4*math.pi)*1e2; L['lace_Higgs'] = 0.0 if br <= R['BR_h_inv_95'][0] else 2.0
+    L['lace_neutrino'] = 0.0 if P['theta2'] <= 1e-3 else (1.0 if P['theta2'] <= 1e-2 else 2.0)
+    vals = dict(Omega_D_over_b=ratio, omega_m=wm, S8=S8, dN_eff=dN, T_dark_condense_seen_eV=Tseen, sigma_over_m_cm2_g=sig_m, BR_h_dark=br)
+    return L, vals
+def score(L): return sum({0.0: 0, 1.0: 4, 2.0: 16}[v] for v in L.values())
+BREATH = dict(d_p=(1e-3, 1e3, 'log'), d_e=(1e-3, 1e3, 'log'), d_a=(1e-3, 1e3, 'log'), xi=(1e-3, 1.0, 'log'), kappa=(1e-3, 1e3, 'log'),
+              eps=(1e-12, 1e-5, 'log'), lam_HD=(1e-4, 1.0, 'log'), theta2=(1e-6, 1e-1, 'log'))
+def val(k, u): lo, hi, _ = BREATH[k]; return lo*(hi/lo)**u
+def breathe(P0, k, n=25, depth=6):
+    """breathe dial k out and in; fracture every interval where a light changes."""
+    pts = {}
+    def meas(u):
+        if u not in pts: P = dict(P0); P[k] = val(k, u); pts[u] = lenses(P)[0]
+        return pts[u]
+    us = [i/(n - 1) for i in range(n)]
+    for u in us: meas(u)
+    for _ in range(depth):
+        us = sorted(pts); new = []
+        for a, b in zip(us, us[1:]):
+            if pts[a] != pts[b]: new.append((a + b)/2)
+        if not new: break
+        for u in new: meas(u)
+    us = sorted(pts); best = min(score(pts[u]) for u in us); band = [u for u in us if score(pts[u]) == best]
+    edges = []
+    for a, b in zip(us, us[1:]):
+        flips = [l for l in pts[a] if pts[a][l] != pts[b][l]]
+        if flips: edges.append(dict(at=val(k, (a + b)/2), flips=flips))
+    return dict(best=best, band=(val(k, min(band)), val(k, max(band))), edges=edges, points=len(pts))
+def run():
+    L0, v0 = lenses(MIRROR); out = dict(mirror=dict(lights={k: NAME[x] for k, x in L0.items()}, values=v0, tissue=tissue(MIRROR)))
+    print('PERFECT MIRROR (every dilation 1):', {k: NAME[x] for k, x in L0.items()})
+    print('  values:', {k: f'{x:.3g}' for k, x in v0.items()})
+    print('  tissue (x from dark wall to proton wall):'); [print(f"    x {p['x']:+.2f} {p['wall']:12s} B {p['B_eV']:.3g} eV  condenses {p['Tc_eV']:.3g} eV (seen {p['T_seen_eV']:.3g})  size {p['a_cm']:.3g} cm") for p in out['mirror']['tissue']]
+    # joint breath: seeds over the five dilations together (corners, axis ends, centre, then a scattered fill), then breathe each dial from the best
+    import itertools, random
+    rnd_ = random.Random(119); base = dict(MIRROR); base.update(eps=1e-12, lam_HD=1e-4, theta2=1e-6, gravity_match=1); K = ['d_p', 'd_e', 'd_a', 'xi']
+    seeds = [dict(base)] + [dict(base, **{k: val(k, u) for k, u in zip(K, c)}) for c in itertools.product((0.0, 0.5, 1.0), repeat=4)]
+    seeds += [dict(base, **{k: val(k, rnd_.random()) for k in K}) for _ in range(1500)]
+    sc = sorted(((score(lenses(p)[0]), i) for i, p in enumerate(seeds)))
+    P = dict(seeds[sc[0][1]]); out['seeds'] = dict(n=len(seeds), best=sc[0][0], n_best=sum(1 for s_, _ in sc if s_ == sc[0][0]))
+    good = [seeds[i] for s_, i in sc if s_ == sc[0][0]]
+    out['seed_family'] = {k: (min(p[k] for p in good), max(p[k] for p in good)) for k in K}
+    print(f"JOINT SEEDS: {len(seeds)} cells, best score {sc[0][0]} reached by {out['seeds']['n_best']}")
+    print('  family of best cells (range of each dilation):', {k: f'{a:.3g}..{b:.3g}' for k, (a, b) in out['seed_family'].items()})
+    for rnd in (1, 2):
+        out[f'breath_{rnd}'] = {}
+        for k in [kk for kk in BREATH if kk != 'kappa']:
+            b = breathe(P, k); out[f'breath_{rnd}'][k] = b
+            lo, hi = b['band']; cur = P[k]
+            if not (lo <= cur <= hi): P[k] = math.sqrt(lo*hi)
+        print(f'BREATH {rnd}:')
+        for k, b in out[f'breath_{rnd}'].items():
+            print(f"  {k:7s} band {b['band'][0]:.3g} .. {b['band'][1]:.3g}  (score {b['best']}, {b['points']} pts)  edges: " + '; '.join(f"{e['at']:.3g} {e['flips']}" for e in b['edges'][:4]))
+    P['kappa'] = (REG()['omega_m'][0]/REG()['omega_b'][0] - 1)/P['d_p']; Lf, vf = lenses(P); out['cell'] = dict(dials=P, lights={k: NAME[x] for k, x in Lf.items()}, values=vf, tissue=tissue(P))
+    print('CELL AFTER TWO BREATHS:', {k: f'{x:.3g}' for k, x in P.items()})
+    print('  lights:', {k: NAME[x] for k, x in Lf.items()}); print('  values:', {k: f'{x:.3g}' for k, x in vf.items()})
+    print('  partners and laces:', {s: lace_of(s) for s in SPECIES})
+    json.dump(out, open(os.path.join(HERE, 'cloud_runs', 'C119_breath.json'), 'w'), indent=1, default=float)
+    return out
+def board_u48(xi_D, dD_p, dD_e, dD_a, kappa_D, eps_D, lamHD, theta2_D):
+    L, v = lenses(dict(xi=xi_D, d_p=dD_p, d_e=dD_e, d_a=dD_a, kappa=kappa_D, eps=eps_D, lam_HD=lamHD, theta2=theta2_D))
+    return {'light_' + k: x for k, x in L.items()}
+if __name__ == '__main__': run()

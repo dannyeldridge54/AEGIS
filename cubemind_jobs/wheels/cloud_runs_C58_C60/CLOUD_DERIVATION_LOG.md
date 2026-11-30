@@ -1010,3 +1010,14 @@ Lens U47 (reported, not scored: same for every candidate). log10 steps between r
  inside one molecule (H2, Born-Oppenheimer electronic -> vibration -> rotation): 1.32, 1.56 dex, rms 0.12 -> IN; mean 1.44 vs predicted log10 (mu/m_e)^(1/2) = 1.48 -> IN.
 Reading: inside one force's layer the unfolding IS a geometric lattice, with the step fixed by the mass ratio (m_e/mu)^(1/2) ~ 1/30.
 Across layers it is not: one 5.7-decade jump where the strong force hands over to electromagnetism, then atoms, molecules and crystals all sit within ~1.5 decades.
+
+## C119 — the breathing cell (Danny's model; lock PREREG_C119 + deviations 1-2 written before measuring) (2026-11-30)
+breath.py (wheel.py breath): walls = proton / dark proton, centre = flip axis, roof/floor = electric and dark electric fields; every species has a dark partner
+laced across the centre (photon eps, Higgs lambda_HD, neutrinos theta2, gluon gravity only; the rest ride those); gravity weighs both walls (kappa fixed by
+Omega_m h2). Breath = seeds over the dilations (1582 cells) + per-dial breathing with fracture (split wherever a light changes, 6 levels).
+Perfect mirror (everything = 1): OUT on dark amount (1 vs 5.33), gravity, extra radiation (Delta N_eff 6.1), self-interaction (5e7 cm2/g), dark condensation.
+After breathing, with gravity matching: 9 IN / 1 OUT, reached by a broad family (118 cells). The fracture edges say what the dark wall must be:
+  kappa d_p = 5.36 (gravity); xi = T_dark/T <= 0.34 (extra radiation); dark atoms smaller/tighter than ours: d_e >= 7 at d_p = d_a = 1, or d_p >= 0.026
+  (self-interaction <= 1 cm2/g); d_a >= 0.004; laces eps <= 1e-9, lambda_HD <= 0.059, theta2 <= 1e-3.
+The one OUT: lensing S8 vs DES Y3 (cell gives 0.832, sides with Planck). Suppressing S8 to DES needs dark recombination near equality, which inside the
+scan box makes the atoms too big (self-interaction); it needs d_p >~ 3e4 m_p, outside the box. Reported, not scored on the candidates (hypothesis cell).
