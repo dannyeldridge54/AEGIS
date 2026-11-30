@@ -54,3 +54,8 @@ Bits/instruction by type (median / p90 / best): independent 4.47/4.64/4.86, mixe
 Tight spread inside each type -> the limit is the solver's program shape, not the puzzles.
 Stairs (each puzzle lifted to a percentile of its own type): p50 218k, p75 213k, p90 206k, p99 194k. Tuning the current shape tops out near 190-195k;
 123,456 needs a different program class (tree-shaped, two free registers on most instructions).
+## Register redesign step 2: exact tree search (30 Nov 2026) — mitm.py
+Levels of single-register trees from the register set (k instructions): sizes ~[45, 1.0-1.5k, 25-50k, 0.3-0.9M] — the value limit and
+dedupe keep them far below the counting estimate (184x per level), so trees cannot reach 40+ bit targets in <= 7 instructions.
+Probe vs beam on the same registers (2 practice puzzles per type, 12 targets each): independent 0%, mixed -0.5%, shared -3.2%,
+multiplicative -6.6%. Wired into v16 as a per-target candidate (t = X op Y, X in ACC, Y in the scratch register). A/B running.
