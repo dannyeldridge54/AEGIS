@@ -1,0 +1,33 @@
+{
+ "rows": 1000000,
+ "totals": {
+  "prime": 78498,
+  "rho_split": 39231,
+  "i_split": 39175,
+  "both_split": 19564,
+  "mersenne_exp": 33,
+  "mersenne_prime": 7
+ },
+ "columns": [
+  "n",
+  "prime",
+  "rho_split",
+  "i_split",
+  "both_split",
+  "inert_both",
+  "mersenne_exp",
+  "mersenne_num",
+  "mersenne_prime",
+  "digital_root",
+  "mod9",
+  "shape_order",
+  "shape_den",
+  "shape_chi",
+  "shape_h11",
+  "shape_h21",
+  "shape_deg",
+  "zeta_zeros",
+  "knot_rho_zeros",
+  "knot_i_zeros"
+ ]
+}

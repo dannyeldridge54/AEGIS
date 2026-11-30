@@ -29420,3 +29420,27 @@ B. Riemann zeros (smooth law inverted, no earlier zeros computed): PASS.
  The 10-millionth zero is located to 0.21 spacings without computing the 9,999,999 before it. The error IS the oscillating remainder S(t), which stays below one spacing here.
  Known mathematics (Riemann-von Mangoldt + Gram points), used as a jump tool.
 Net: the "smooth + oscillating remainder" pattern (PW9) is the one that scales and skips. The "exponential growth" pattern scales only statistically.
+
+## D2644 (CENTRE, bottom-up sweep) — the rolling pattern found: the rho/i prime races ring at exactly the zeros of the UFE knot L-functions, with the explicit-formula amplitudes: PASS
+Lock PREREG_D2644 (one crash fix before any output: the root finder searched t only and left the line; it now searches in complex s).
+Part 1, index: geometry/pattern_index.sqlite, every n <= 1e6, 20 markers (prime; rho/i split; Mersenne exponent/number/prime; digital root, mod 9; shape links (order, denominator, |chi|, h11, h21, degree); zeta zeros per integer height; knot-function zeros).
+ Indexed; built in 5 s. Totals: 78498 primes (39231 split at rho, 39175 at i, 19564 at both); 33 Mersenne exponents; 7 Mersenne primes. Summary: geometry/pattern_index_summary.json.
+Part 2, the races to 1e8 (5,761,455 primes), E(x) = (inert - split) ln x/sqrt x over 2^15 points in ln x (resolution 0.546):
+ Race at i (mod 4):
+  - inert leads 99.88% of the sample (Rubinstein-Sarnak density 0.9959);
+  - first sign change x = 26861, exactly as expected.
+  - Spectral lines: 6.003, 10.369, 13.098, 16.372, 18.009, 21.284, 23.467, 25.649 vs the L(chi_-4) zeros 6.021, 10.244, 12.988, 16.343, 18.292, 21.451, 23.278, 25.729: first 4 hit.
+  - LSQ amplitudes at the zeros: 0.330 0.200 0.153 0.125 0.107 0.100 vs the explicit formula 2/|rho|: 0.331 0.195 0.154 0.122 0.109 0.093 (within ~3% for the first five).
+  - R^2 0.672, above 100% of 200 random-ordinate nulls.
+ Race at rho (mod 3):
+  - inert leads 100% (RS 0.9990).
+  - Lines: 8.186, 11.46, 15.826, 18.009, 20.192, 24.012, 26.741, 28.378 vs the L(chi_-3) zeros 8.040, 11.249, 15.705, 18.262, 20.456, 24.059, 26.578, 28.218: first 4 hit.
+  - Amplitudes 0.246 0.176 0.127 0.110 0.096 0.085 vs 2/|rho| 0.248 0.178 0.127 0.109 0.098 0.083 (within ~2%).
+  - R^2 0.599, above 100% of nulls.
+ Compass: periodogram peaks / amplitude fit / random-ordinate null all agree -> TRIANGULATED.
+ Zeta zeros cancel as predicted: 14.13 and 25.01 sit at 0.11-1.2x the median. 21.02 shows 3.5x in the i-race, but it is 0.43 from the L(chi_-4) zero 21.45 (inside one resolution bin): leakage, not zeta.
+Reading: known mathematics (the explicit formula for prime races; Rubinstein-Sarnak 1994).
+ What it shows for the UFE: the two knot functions E(rho,s), E(i,s) carry, inside them, exactly the L-functions whose zeros set the rolling bias of primes splitting at rho and at i. The pattern wheel's rho/i spoke (PW8) and the "smooth + oscillating remainder" spoke (PW9) are one phenomenon:
+  - the smooth part is the Chebyshev bias (inert leads);
+  - the oscillation is the knot zeros.
+ This is the consistent rolling pattern; it is predictable at any height from the zeros alone.
