@@ -1,0 +1,43 @@
+{
+ "R2": {
+  "0.05": {
+   "chi2_dof_montgomery": 1.1856109400140034,
+   "chi2_dof_poisson": 10.548070175438596,
+   "bins": 58
+  },
+  "0.1": {
+   "chi2_dof_montgomery": 1.60266823419913,
+   "chi2_dof_poisson": 20.829642857142854,
+   "bins": 29
+  },
+  "0.15": {
+   "chi2_dof_montgomery": 1.845549726842273,
+   "chi2_dof_poisson": 40.31877192982456,
+   "bins": 20
+  }
+ },
+ "R2_verdict": "PASS",
+ "n_shapes": 0,
+ "geometry": {
+  "h11": {
+   "obs": 0.0,
+   "null_median": 0.0,
+   "p": 1.0,
+   "hit": false
+  },
+  "h21": {
+   "obs": 0.0,
+   "null_median": 0.0,
+   "p": 1.0,
+   "hit": false
+  },
+  "chi": {
+   "obs": 0.0,
+   "null_median": 0.0,
+   "p": 1.0,
+   "hit": false
+  }
+ },
+ "geometry_verdict": "NULL",
+ "lock": "PREREG_D2633_RH_SWEEP_FIT_GEOM"
+}
