@@ -1,0 +1,834 @@
+{
+ "spin_seconds": 0.10951709747314453,
+ "memory": {
+  "miss": 5,
+  "hit": 43
+ },
+ "spun": 48,
+ "unspun": {},
+ "lights": {
+  "U1 knots/plateau": {},
+  "U3 tilt": {},
+  "U30 fold library": {
+   "library_coverage": "EDGE",
+   "PS_to_SM_library": "EDGE"
+  },
+  "U31 candidate fold": {
+   "PS_coupling_match": "OUT",
+   "higgs_count": "OUT",
+   "hidden_clean": "EDGE",
+   "dark_mixing": "EDGE",
+   "hidden_weak": "EDGE",
+   "thread_visible": "IN"
+  },
+  "U32 fold observables vs data": {
+   "KL_mue": "IN",
+   "alpha_drift": "IN",
+   "EP": "IN",
+   "monopole_flux": "IN",
+   "GW_PS": "IN"
+  },
+  "U33 dark ladder": {
+   "dark_slot": "OUT",
+   "dark_decoupled": "EDGE",
+   "dark_abundance": "EDGE",
+   "dark_Neff": "EDGE"
+  },
+  "U34 flavour and dark abundance": {
+   "yukawa": "OUT",
+   "light_generation": "EDGE",
+   "neutrino_mass": "OUT",
+   "dark_abundance_band": "EDGE"
+  },
+  "U35 volume balance": {
+   "volume_balance": "EDGE"
+  },
+  "U36 refraction, poles, twist, spin": {
+   "birefringence": "EDGE",
+   "cosmic_strings": "IN",
+   "G3_room": "OUT",
+   "W0_explicit": "EDGE",
+   "O3_poles": "EDGE",
+   "matter_asymmetry": "EDGE"
+  },
+  "U37 fold fibre inflation": {
+   "fibre_ns": "EDGE",
+   "fibre_r": "EDGE",
+   "fibre_W0": "EDGE",
+   "fibre_EFT": "EDGE",
+   "fibre_visible": "IN"
+  },
+  "U38 soft masses and zero crossing": {
+   "soft_scale": "OUT",
+   "no_tachyon": "IN",
+   "radiative_EWSB": "EDGE"
+  },
+  "U39 SUSY vs inflation scale": {
+   "susy_inflation": "OUT",
+   "r_prediction": "IN"
+  },
+  "U40 quiver extras": {
+   "nu_PSvev": "OUT",
+   "nu_inverse": "OUT",
+   "mono_r": "EDGE"
+  },
+  "U29 inflaton-breaking coupling": {
+   "breaking_during_inflation": "EDGE"
+  },
+  "U28 PS scalar/quantum axes": {
+   "PS_scale": "IN",
+   "monopoles": "EDGE"
+  },
+  "U27 families on the fold": {
+   "families_bifund": "IN",
+   "families_clean": "IN",
+   "hypercharge": "IN",
+   "hidden_sector": "IN",
+   "FW_visible": "IN",
+   "D7_tadpole": "IN",
+   "PS_vectorlike": "OUT",
+   "v6_fS": "EDGE"
+  },
+  "U4 n_s, r, running": {
+   "alpha_s": "IN",
+   "n_s": "IN",
+   "r": "IN",
+   "running": "EDGE",
+   "dNeff": "IN",
+   "alpha_drift": "IN",
+   "sum_mnu": "IN",
+   "theta12": "OUT",
+   "delta_CP": "IN",
+   "m_bb": "IN",
+   "Yp": "IN",
+   "DH": "EDGE"
+  },
+  "U5 volume mode": {},
+  "U5h hold strength": {},
+  "U6 hold alignment": {
+   "centring": "IN"
+  },
+  "U7 visible cycle": {},
+  "U8 two couplings": {},
+  "U9 gravitino": {},
+  "U9w window": {
+   "window": "IN"
+  },
+  "U10a modulus mass ratio": {},
+  "U10b modulus decay rate": {},
+  "U10c release residual": {},
+  "U10 \u0394N_eff (modulus)": {},
+  "U11 baryogenesis": {},
+  "U12 Higgs split": {},
+  "U12h tan beta from the Higgs mass": {
+   "higgs_tanb": "IN"
+  },
+  "U13 Higgs vs stability": {
+   "stability": "IN"
+  },
+  "U13w0 wino (anomaly only)": {
+   "wino0": "IN"
+  },
+  "U12t tan beta (RG)": {
+   "ewsb": "IN"
+  },
+  "U13s dilaton gaugino (1409.1931)": {},
+  "U13w wino": {
+   "wino": "IN"
+  },
+  "U14 alpha_s threshold": {},
+  "U23 R-parity, gluino, proton (high-scale)": {
+   "gluino": "IN",
+   "proton": "IN"
+  },
+  "U24 dark-radiation decoupling": {
+   "decoupling": "IN",
+   "Neff": "IN"
+  },
+  "U25 visible sector placement": {
+   "visible": "IN"
+  },
+  "U26 assumption lights": {
+   "tadpole_room": "IN",
+   "FW": "IN",
+   "decoupling_assumption": "IN",
+   "sequestering": "IN"
+  },
+  "U15 hidden condensate": {},
+  "U16 families": {
+   "pattern": "IN"
+  },
+  "U22 hidden glueballs": {
+   "hidden_cosmo": "IN",
+   "hidden_EFT": "EDGE"
+  },
+  "U17 dark matter": {},
+  "U18 dark energy": {
+   "PantheonP": "EDGE",
+   "Union3": "EDGE",
+   "DESY5": "EDGE"
+  },
+  "U19 BBN": {
+   "Yp19": "IN",
+   "DH19": "EDGE"
+  },
+  "U20 proton": {
+   "mp": "IN"
+  }
+ },
+ "edges": [
+  "U30 fold library:library_coverage",
+  "U30 fold library:PS_to_SM_library",
+  "U31 candidate fold:hidden_clean",
+  "U31 candidate fold:dark_mixing",
+  "U31 candidate fold:hidden_weak",
+  "U33 dark ladder:dark_decoupled",
+  "U33 dark ladder:dark_abundance",
+  "U33 dark ladder:dark_Neff",
+  "U34 flavour and dark abundance:light_generation",
+  "U34 flavour and dark abundance:dark_abundance_band",
+  "U35 volume balance:volume_balance",
+  "U36 refraction, poles, twist, spin:birefringence",
+  "U36 refraction, poles, twist, spin:W0_explicit",
+  "U36 refraction, poles, twist, spin:O3_poles",
+  "U36 refraction, poles, twist, spin:matter_asymmetry",
+  "U37 fold fibre inflation:fibre_ns",
+  "U37 fold fibre inflation:fibre_r",
+  "U37 fold fibre inflation:fibre_W0",
+  "U37 fold fibre inflation:fibre_EFT",
+  "U38 soft masses and zero crossing:radiative_EWSB",
+  "U40 quiver extras:mono_r",
+  "U29 inflaton-breaking coupling:breaking_during_inflation",
+  "U28 PS scalar/quantum axes:monopoles",
+  "U27 families on the fold:v6_fS",
+  "U4 n_s, r, running:running",
+  "U4 n_s, r, running:DH",
+  "U22 hidden glueballs:hidden_EFT",
+  "U18 dark energy:PantheonP",
+  "U18 dark energy:Union3",
+  "U18 dark energy:DESY5",
+  "U19 BBN:DH19"
+ ],
+ "conflicts": [
+  "U4: theta12 OUT",
+  "NOTE wino target retired (C47): branch predicts m_wino = 1.5e+09 GeV; heavy LSP + volume-modulus decay require R-parity violation (U17 DM is the dark baryon)"
+ ],
+ "dials": {
+  "chi": {
+   "value": 24,
+   "source": "C56: fold 467f6f7cb2fc (29,17), O7 x0=0: Lefschetz PASS, tadpole 8, dP1+P2 at each of 4 Z11 points (2 swapped pairs) (C52/C53)"
+  },
+  "Vol": {
+   "value": 20550.0,
+   "source": "C56 rotation rest (A, centre-out); near the derived uplift 1.92e4 (D2616)"
+  },
+  "m32": {
+   "value": 38200000000000.0,
+   "source": "C56 rotation rest (A) inside the U9 window 2.72e12-9.93e14"
+  },
+  "dN_base": {
+   "value": 0.0,
+   "source": "C56: no psi radiation (psi massive, D1657/D1664); was 0.134 = DNEFF_NEG_SPACE"
+  },
+  "delta": {
+   "value": 0.02,
+   "source": "release offset (D2621)"
+  },
+  "T_rh": {
+   "value": 894000000.0,
+   "source": "C56: derived band 7.7e8-3.9e9 from the inflaton width (D1637), adopted end"
+  },
+  "tau_x": {
+   "value": 0.5,
+   "source": "knot rho"
+  },
+  "tau_y": {
+   "value": 0.8660254037844386,
+   "source": "knot rho"
+  },
+  "sigma_rt": {
+   "value": 0.001,
+   "source": "visible racetrack (D2602)"
+  },
+  "C_K": {
+   "value": 0.09566299821657265,
+   "source": "aegis_engine.constants"
+  },
+  "M_P": {
+   "value": 2.435e+18,
+   "source": "reduced Planck mass"
+  },
+  "n1": {
+   "value": 0.0,
+   "source": "X metric exponent (KL, 1112.4488)"
+  },
+  "n2": {
+   "value": -1.0,
+   "source": "X metric exponent (KL)"
+  },
+  "eps_centre": {
+   "value": 0.0,
+   "source": "KL centring offset; unknown (C5) - 0 = perfectly centred"
+  },
+  "seq_power": {
+   "value": 1.0,
+   "source": "soft mass = m3/2 x Vol^-p; p = 1 strong sequestering (0906.3297, C17)"
+  },
+  "m_t": {
+   "value": 172.6,
+   "source": "PDG 2026 (172.60 +- 0.27)"
+  },
+  "m_h": {
+   "value": 125.13,
+   "source": "PDG 2026 (125.13 +- 0.11)"
+  },
+  "alpha_s_in": {
+   "value": 0.118,
+   "source": "PDG"
+  },
+  "NY_u": {
+   "value": 0.0,
+   "source": "C63: = 0 DERIVED in Pati-Salam (Y non-abelian, no hypercharge flux; H_u, H_d in one bidoublet)"
+  },
+  "NY_d": {
+   "value": 0.0,
+   "source": "C63: = 0 DERIVED in Pati-Salam (same)"
+  },
+  "w0_thread": {
+   "value": -0.789,
+   "source": "reverse thread (D1638)"
+  },
+  "wa_thread": {
+   "value": -0.355,
+   "source": "reverse thread (D1638)"
+  },
+  "rho_w": {
+   "value": -0.85,
+   "source": "assumed w0-wa correlation (C21)"
+  },
+  "alpha_G_inv": {
+   "value": 41.2,
+   "source": "C69 DERIVED: one-loop running with M_SUSY ~ 1e13 gives alpha^-1(M_s) = 41.2 (27.944 was a v4 TeV-SUSY legacy, E6; no light moves)"
+  },
+  "wino_target_lo": {
+   "value": 670.0,
+   "source": "ATLAS 2603.08315 / v6 band"
+  },
+  "wino_target_hi": {
+   "value": 700.0,
+   "source": "v6 band"
+  },
+  "mu_ratio": {
+   "value": 1.0898,
+   "source": "C56: connected to the Higgs mass (U12h mu_needed, equal flux) at the committed rest point"
+  },
+  "mu_sign": {
+   "value": -1.0,
+   "source": "sign of mu relative to the anomaly piece (C42)"
+  },
+  "cS": {
+   "value": 0.0,
+   "source": "dilaton F-term F^S in units of m3/2/Vol (C41; 0 = none)"
+  },
+  "c_tree": {
+   "value": 0.0,
+   "source": "tree dS-sequestered gaugino piece, units m3/2^2/M_P (1409.1931; 0 = off)"
+  },
+  "omega_p": {
+   "value": 1.0,
+   "source": "omega'_S = 3 - 2 omega_S (1409.1931 Eq 3.13); C60: = 1 DERIVED-CONDITIONAL (alpha' term gives omega_S = 1; A_s S-independent because hidden curly F = 0, f = T; W_dS shift assumed small)"
+  },
+  "a_s": {
+   "value": 6.283185307179586,
+   "source": "small-cycle exponent (E3 instanton; 2pi/N for SU(N))"
+  },
+  "phi_dil": {
+   "value": 0.279,
+   "source": "C57: v6 normalisation alpha_G^-1 = Re T_vis + 9 Re S (u20_chain.py): 9/g_s = 7.79 of 27.94 -> Re T_vis = 20.15"
+  },
+  "psi_massive": {
+   "value": 1.0,
+   "source": "C52 switch: 0 = massless negative-space psi (D2576), 1 = massive / no psi radiation (D1657/D1664)"
+  },
+  "visible_mode": {
+   "value": 1.0,
+   "source": "C52 switch: 0 = D3 at C^3/Z3 (AIQU), 1 = D7 on a shrinking dP_n (n>=1)"
+  },
+  "dPn_available": {
+   "value": 1.0,
+   "source": "C52: does the active fold have a dP_n with n>=1 point (set by the library scan)"
+  },
+  "fold_tadpole": {
+   "value": 8.0,
+   "source": "C53: N_D3 + N_flux for 467f (SO(8) value; Whitney raises it)"
+  },
+  "fold_h21m": {
+   "value": 11.0,
+   "source": "C53: h21_- of 467f"
+  },
+  "fold_room_whitney": {
+   "value": 13.0,
+   "source": "C58: chi(Y4)/24 = (6 c2.D0 + 180 D0^3)/24 on 467f (Whitney/F-theory room)"
+  },
+  "fam_cost_bifund": {
+   "value": 3.5,
+   "source": "C58h: cheapest I=3 U(3)xU(2) flux, FW + joint D-terms"
+  },
+  "fam_cost_clean": {
+   "value": 3.0,
+   "source": "C60d: with sigma-odd B-field, U(3)@E15 x U(2)@E16 (C59b no-B value 5.75): refined 29-class ring; U(3) on dP1 copy E16, U(2) on chi-7 copy E15 (C58l toric-only value was 19.5)"
+  },
+  "hidden_curlyF0": {
+   "value": 1.0,
+   "source": "C60j: hidden SU(N) on a k=2 copy, B-field makes curly F = 0: non-chiral, no D-term, rigid dP"
+  },
+  "M_PS": {
+   "value": 6550000000000.0,
+   "source": "C69 SCALAR axis: PS breaking VEV from g_L = g_R at M_s (Sp(1) x Sp(1), zero flux, equal volumes), one-loop"
+  },
+  "d_a4_aL": {
+   "value": 0.55,
+   "source": "C69: alpha_4^-1 - alpha_L^-1 at M_s (= c_A Re S if T_A = T_L)"
+  },
+  "c_H": {
+   "value": 0.0,
+   "source": "C71: Hubble-induced mass of the PS breaking field during inflation, m^2 = -c_H H^2; sign set by the Kahler coupling to the inflaton sector (derive-next; 0 = not derived)"
+  },
+  "N_star": {
+   "value": 55.0,
+   "source": "pivot e-folds (U4 band 50-60)"
+  },
+  "d7_tadpole_eff": {
+   "value": 1.0,
+   "source": "C61a: residual D7 class 8D0 - sum N(D+D') effective for visible + hidden SU(N<=5); meets O7 in an even curve"
+  },
+  "fw_visible": {
+   "value": 1.0,
+   "source": "C58-C60: visible stacks FW-quantised"
+  },
+  "Y_massless_clean": {
+   "value": 1.0,
+   "source": "C61e: Pati-Salam U(4)@E17 x U(2)L@E16 x U(2)R@E18 (beta 00010): Y = T3R + (B-L)/2 inside SU(4)xSU(2)R, massless; 3 families, anomaly-free, all U(1)s massive, budget 9.68/13 (C59-C60 abelian routes OUT)"
+  },
+  "whitney_flux_ok": {
+   "value": 1.0,
+   "source": "C61g: half-integral sigma-odd Whitney flux cancels every Whitney-sector chirality, int_W F_W^2 = 0"
+  },
+  "ps_vectorlike": {
+   "value": -1.0,
+   "source": "C63: PS->SM needs vector-like (4,1,2)+(4bar,1,2bar); every copy curve is one P1 (none); only D2-D7 (g=3) and D4-D5/D5-D10..13 (reducible) can carry them, and every such placement exceeds the room 13 or forces exotics; no spin invariant divisor, so no Sp(1) stacks"
+  },
+  "fS_fold_over_v6": {
+   "value": 0.17,
+   "source": "C61h: fold f_i = T_i + c_i S with c = (0, 1.5, 1.0) vs v6 f_vis = T + 9S (torus-derived)"
+  },
+  "lib_pairs_screened": {
+   "value": 77.0,
+   "source": "C66: (fold, O7) pairs passing the stage-1 toric screen of the C52 library"
+  },
+  "lib_pairs_closed": {
+   "value": 75.0,
+   "source": "C72-C78: pairs run through the refined, tadpole-gated stage 3 (per-cluster pairing) with a verdict"
+  },
+  "lib_stage4_survivors": {
+   "value": 0.0,
+   "source": "C72-C78: pairs passing stage 3 AND stage 4 (D7 tadpole, Higgs B-C meet, Whitney, anomaly); 084c x2 passed stage 3, failed stage 4"
+  },
+  "ps_baryon_protected": {
+   "value": 0.0,
+   "source": "C93: 1 if the visible sector is PS with Stuckelberg-massive U(1)_B (no X bosons; B perturbatively exact)"
+  },
+  "ps_coupling_match": {
+   "value": 0.0,
+   "source": "C92: SU(2)_L/R strengths match at some M_PS"
+  },
+  "higgs_genus": {
+   "value": 0.0,
+   "source": "C92: genus of B\u2229C"
+  },
+  "higgs_parity": {
+   "value": -1.0,
+   "source": "C93: theta-characteristic parity on B\u2229C (-1 not derived)"
+  },
+  "hidden_clean_n": {
+   "value": 0.0,
+   "source": "C92: clean rigid hidden cycles"
+  },
+  "M_s_in": {
+   "value": 1.7e+16,
+   "source": "string scale used by U40"
+  },
+  "quiver_singlets": {
+   "value": 0.0,
+   "source": "C110: 77-sector SM singlets available for inverse seesaw"
+  },
+  "visible_p": {
+   "value": 0.0,
+   "source": "C108: sequestering power of the visible class (0 bulk D7, 1 local D7, 2 D3 at a singularity)"
+  },
+  "r_infl": {
+   "value": 0.0054,
+   "source": "C105 fibre benchmark"
+  },
+  "KL_bound": {
+   "value": 1.0,
+   "source": "C108: m32 >= H_inf"
+  },
+  "visible_local": {
+   "value": 0.0,
+   "source": "C107: visible stacks on a shrinkable/local cycle (sequestered gauginos)"
+  },
+  "soft_corr_sign": {
+   "value": 1.0,
+   "source": "C107: sign of the residual soft mass^2 after the no-scale cancellation"
+  },
+  "tanb_in": {
+   "value": 1.0,
+   "source": "C107"
+  },
+  "fibre_present": {
+   "value": 0.0,
+   "source": "C105: fold has a D^2 = 0 divisor"
+  },
+  "N_e_fibre": {
+   "value": 58.0,
+   "source": "C105 benchmark N_e (0808.0691)"
+  },
+  "C_loop": {
+   "value": 1.0,
+   "source": "C105: O(1) loop coefficient in V0"
+  },
+  "beta_c_gamma": {
+   "value": 1.0,
+   "source": "anomaly coefficient of the light axion to photons"
+  },
+  "beta_dtheta": {
+   "value": 0.0,
+   "source": "record lock BIREF-NULL: no light rolling axion since recombination -> 0"
+  },
+  "beta_calibrated": {
+   "value": 0.0,
+   "source": "no absolutely calibrated beta yet"
+  },
+  "strings_scale": {
+   "value": 0.0,
+   "source": "0 none, 1 string scale, 2 PS scale"
+  },
+  "room_left": {
+   "value": 0.0,
+   "source": "D3 room - visible budget"
+  },
+  "bulk_min": {
+   "value": 4.68,
+   "source": "0.39(h21- + 1)"
+  },
+  "W0_explicit": {
+   "value": 0.0,
+   "source": "explicit G3 flux not yet solved"
+  },
+  "N_O3": {
+   "value": -1.0,
+   "source": "isolated O3 candidates from poles.py (-1 not counted)"
+  },
+  "rotation_mechanism": {
+   "value": 0.0,
+   "source": "no matter-asymmetry mechanism on the wheel yet"
+  },
+  "vol_balance_max": {
+   "value": -1.0,
+   "source": "C99: max Vol/tau_B^1.5 on the U(4) D-term slice (-1 not computed)"
+  },
+  "yukawa_points": {
+   "value": 0.0,
+   "source": "C98: A.B.C triple points"
+  },
+  "MR_mechanism": {
+   "value": 0.0,
+   "source": "C98: E3 instanton cycle for M_R"
+  },
+  "dark_abund_lo": {
+   "value": 0.0,
+   "source": "C98"
+  },
+  "dark_abund_hi": {
+   "value": 0.0,
+   "source": "C98"
+  },
+  "dark_slot_decoupled": {
+   "value": 0.0,
+   "source": "C97: weakly coupled hidden slots missing all visible stacks"
+  },
+  "dark_slot_portal": {
+   "value": 0.0,
+   "source": "C97: weakly coupled hidden slots meeting the SU(2) stacks"
+  },
+  "m_dark_glueball": {
+   "value": 0.0,
+   "source": "C97: dark glueball mass (GeV) on the chosen slot"
+  },
+  "thread_static": {
+   "value": 1.0,
+   "source": "record: tau_1 sits at its minimum after inflation (V = 0); C95 fold 45 has the U(4) on the fibre"
+  },
+  "Omega_mono_in": {
+   "value": 0.0,
+   "source": "C96: monopole relic Omega h^2 fed from U28"
+  },
+  "ps_first_order": {
+   "value": 0.0,
+   "source": "C96: is the PS transition first order (0 = SUSY PS, second order / crossover)"
+  },
+  "hidden_tau_max": {
+   "value": -1.0,
+   "source": "C95: largest alpha_h^-1 on a clean hidden cycle over the D-term region (-1 not computed)"
+  },
+  "thread_on_visible": {
+   "value": 0.0,
+   "source": "C95: a D^2 = 0 fibre (fibre-inflation thread) carries a visible stack"
+  },
+  "kin_mix_tree_zero": {
+   "value": 0.0,
+   "source": "C92: hidden cycle misses all visible stacks"
+  },
+  "fold_O7_spin": {
+   "value": 0.0,
+   "source": "C53: O7 D0 has (-3) curves -> not spin -> half-integral flux (FW)"
+  },
+  "yt_hi": {
+   "value": 0.55,
+   "source": "top Yukawa between M_S and M_X (leading log)"
+  },
+  "rigid_divisor": {
+   "value": 1.0,
+   "source": "C16/C20: rigid divisors off the O7 on d2b3"
+  },
+  "dP_available": {
+   "value": 1.0,
+   "source": "C48/C50: P2 pairs at the 8 Z5 points of d7141 (sigma-swapped; D7 condensate)"
+  }
+ },
+ "key_outputs": {
+  "U1 knots/plateau": {
+   "E_32": 8.89274510039729,
+   "P": 7.298308147307765
+  },
+  "U3 tilt": {
+   "C": 1.1770633004817332e-06
+  },
+  "U30 fold library": {
+   "coverage": 0.974025974025974
+  },
+  "U31 candidate fold": {},
+  "U32 fold observables vs data": {
+   "BR_KL_mue": 3.3277221829882927e-38,
+   "reach_factor": 1.4123775187805498e+26,
+   "z_alpha_dot": -0.9090909090909092,
+   "z_EP": 0.5555555555555555,
+   "monopole_flux": 0.0,
+   "GW_peak_Hz_beta100": 1080750.0
+  },
+  "U33 dark ladder": {
+   "m_dark_over_Hinf": 0.0,
+   "rung_dark": 0.0
+  },
+  "U34 flavour and dark abundance": {},
+  "U35 volume balance": {
+   "Vol_reach": 0.0
+  },
+  "U36 refraction, poles, twist, spin": {
+   "beta_pred_deg": 0.0,
+   "z_birefringence": -4.859649122807018,
+   "Gmu": 0.0,
+   "room_shift_O3": -0.25,
+   "flux_margin": -4.68
+  },
+  "U37 fold fibre inflation": {
+   "ns_fibre": 0.97,
+   "ns_leading_order": 0.9628418549346017,
+   "r_fibre": 0.00540000000000001,
+   "W0_needed": 199.76607645697868,
+   "M_inf": 8764960844097767.0,
+   "M_s_over_Minf": 1.9379522502541797
+  },
+  "U38 soft masses and zero crossing": {
+   "M_half": 38200000000000.0,
+   "m0_sq": 7.1009245742092454e+22,
+   "m_stop": 81034875265195.19,
+   "Q_cross": 1.698309172510365e+16,
+   "log10_MS_soft": 13.908671967959066
+  },
+  "U39 SUSY vs inflation scale": {
+   "H_inf": 18215469421047.82,
+   "r_used": 0.0054,
+   "m32_min": 18215469421047.82,
+   "m_stop_min": 38252485784200.42,
+   "r_max_for_Higgs": 1.9692388482832505e-09
+  },
+  "U40 quiver extras": {
+   "M_R_PSvev": 2523676470.5882354,
+   "m_nu_PSvev_eV": 11804.508361983566,
+   "r_max_monopole": 7.75805965918018e-05,
+   "mu_S": 266475600650.5895,
+   "m3_inverse_eV": 0.1850360856555575,
+   "sum_mnu_eV": 0.19363608565555748
+  },
+  "U29 inflaton-breaking coupling": {
+   "c_H_min": 0.18506356750923736,
+   "N_roll": Infinity
+  },
+  "U28 PS scalar/quantum axes": {
+   "M_PS_over_H": 1.3211977230208731,
+   "c_A_needed": 0.6351039260969977,
+   "Omega_monopole": 64562013.647325814
+  },
+  "U27 families on the fold": {
+   "budget_bifund": 8.18,
+   "budget_clean": 7.68
+  },
+  "U4 n_s, r, running": {
+   "alpha_s": 0.11750000000000001,
+   "n_s": 0.9736797598034682,
+   "r": 0.0004722189278016054,
+   "running": -0.0009762500059061537,
+   "dNeff": 0.0,
+   "legacy_wino": 0.687,
+   "legacy_gluino": 4.93,
+   "legacy_proton": 16.0,
+   "alpha_drift": 3.8e-10,
+   "sum_mnu": 0.05878431004734465,
+   "theta12": 0.3181694212622047,
+   "delta_CP": -86.0,
+   "m_bb": 3.7934989401444064,
+   "pull_running_ACT": -1.3800480780588757,
+   "pull_theta12_JUNO": 2.2764720722194887
+  },
+  "U5 volume mode": {
+   "m_vol": 92733509026.40515
+  },
+  "U5h hold strength": {
+   "beta_eff": 4.0,
+   "held": 1.0,
+   "mT_over_H": 4.898979485566356
+  },
+  "U6 hold alignment": {
+   "eps_allowed": 0.051819309683011294
+  },
+  "U7 visible cycle": {
+   "rt_ratio": 4535.393227518617
+  },
+  "U8 two couplings": {
+   "gs_fibre": 1.1547005383792517,
+   "gs_hold": 0.21930262552679167
+  },
+  "U9 gravitino": {
+   "W0": 3.370018115375517
+  },
+  "U9w window": {},
+  "U10a modulus mass ratio": {
+   "mu": 0.01870523678983543
+  },
+  "U10b modulus decay rate": {
+   "Gphi": 3.5981358161252555e-19
+  },
+  "U10c release residual": {
+   "r_mod": 1.4691826726346087e-05
+  },
+  "U10 \u0394N_eff (modulus)": {
+   "dN_mod": 0.010757491844281462
+  },
+  "U11 baryogenesis": {
+   "Br_min": NaN
+  },
+  "U12 Higgs split": {
+   "cos2b": 0.0,
+   "lambda_tree_over_g": 0.0
+  },
+  "U12h tan beta from the Higgs mass": {
+   "tanb_Higgs": 1.2584753929564187,
+   "mu_needed": 0.7066652247775593
+  },
+  "U13 Higgs vs stability": {
+   "M_S": 1858880778.5888078,
+   "log10_bound": 10.355601424235408
+  },
+  "U13w0 wino (anomaly only)": {
+   "m_wino": 4973458.769451067
+  },
+  "U12t tan beta (RG)": {
+   "tanb": 1.156725970246672,
+   "mA": 3634419117.7987013,
+   "mu_h": 2025808272.506083
+  },
+  "U13s dilaton gaugino (1409.1931)": {
+   "M_dil": 1545757968.8646808,
+   "M12_S3": 5540351142.88416,
+   "omega_needed": 4.4444215319464516e-07
+  },
+  "U13w wino": {
+   "m_wino2": 1541636406.5926638,
+   "A": 4973458.769451067,
+   "T": -9095021.041468017,
+   "D": 1545757968.8646808,
+   "A_tree": 0.0
+  },
+  "U14 alpha_s threshold": {
+   "alpha_s": 0.11750000000000001
+  },
+  "U23 R-parity, gluino, proton (high-scale)": {
+   "m_gluino": 1545757968.8646808,
+   "tau_p_yr": 6.782782316175527e+35,
+   "tau_p_lo": 6.782782316175527e+34,
+   "tau_p_hi": 6.782782316175527e+36,
+   "M_V": 1.6986075591209042e+16,
+   "m_LSP": 1545757968.8646808,
+   "lambda_RPV_min": 4.626399364126029e-16,
+   "lam_prime_lam_dprime_max": 3.455437749006933e-13
+  },
+  "U24 dark-radiation decoupling": {
+   "g_dec": 106.75,
+   "dN_dark": 0.3703468376038558,
+   "dN_total24": 0.010757491844281462,
+   "z_Neff": 0.9251070263468754,
+   "g_dec_for_2sd": 352.7580360992978,
+   "m32_max_for_MSSM_plasma": NaN
+  },
+  "U25 visible sector placement": {
+   "sin2w_Ms": 0.4048591295685372,
+   "sin2w_Z3": 0.21428571428571427
+  },
+  "U26 assumption lights": {
+   "N_flux_min": 4.68
+  },
+  "U15 hidden condensate": {
+   "rigid_ok": 1.0,
+   "dP_ok": 1.0
+  },
+  "U16 families": {
+   "eps": 0.15579423821243896
+  },
+  "U22 hidden glueballs": {
+   "Lambda_hid": 4865959536863308.0,
+   "m_glueball": 3.1434098608136964e+16,
+   "M_s": 1.6986075591209042e+16,
+   "M_KK": 3245570755080660.5,
+   "V_clean": 825390.7144101831
+  },
+  "U17 dark matter": {
+   "nX_B": 0.39285714285714285
+  },
+  "U18 dark energy": {
+   "dchi2_PantheonP": 4.910542373885477,
+   "rho_PantheonP": -0.55,
+   "dchi2_Union3": 5.637361417683019,
+   "rho_Union3": -0.54,
+   "dchi2_DESY5": 5.461660320001798,
+   "rho_DESY5": -0.59
+  },
+  "U19 BBN": {
+   "dN_total": 0.010757491844281462
+  },
+  "U20 proton": {
+   "m_p": 916.0569919556523
+  }
+ }
+}
