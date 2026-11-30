@@ -8,3 +8,8 @@
    quarks, leptons, W, Z     laced only through the three portals above (reported)
    gravity                   laces everything               (reported)
    Every lace is a cup: the scanner catches what each one is tied to.
+2. (Danny, 10:53, before measuring) Match both sides to gravity and to how they interact; lensing.
+   gravity weighs both walls together: omega_m = omega_b (1 + kappa d_p) vs Planck Omega_m h^2 = 0.1430 +- 0.0011 (2 sigma IN).
+   lensing (toy, labelled): dark atoms still bound to dark radiation at matter-radiation equality smooth small-scale clustering:
+     S8 = 0.832 x (1 - 0.10 min(1, 0.8 eV / T_seen)), T_seen = T_c,D/xi; scored against DES Y3 3x2pt 0.776 +- 0.017 and Planck 0.832 +- 0.013
+     (both shown; the two data sets disagree, so the lens reports which one the cell sides with).
