@@ -29352,3 +29352,12 @@ Lock PREREG_D2638.
 Re-scored against D2087's tan beta: 145 TeV (3.0) is now INSIDE the V2 band [2.86, 3.69]; 124 TeV (1.5) and 156 TeV (4.0) are outside.
 The corrected low-scale match is better than D2088 stated.
 v6 no longer uses that scale (U9 window 2.7e12-9.9e14), so this corrects the historical record only. tools/seed/mh.py: lam_bdy is to be fixed to the consistent form (V2) for any future use.
+
+## D2639 (U13, literature vector) — what the Higgs mass needs in the U9 window
+Ellis & Wells, arXiv:1706.00013, as fetched:
+ - fully degenerate spectra reproduce m_h = 125 at ~1e10 GeV (tan beta = 1);
+ - at 1e16 GeV, tan beta ~ 1 needs non-degeneracy xi >~ 10 (1 sigma), >~ 45 (within 1 GeV), >~ 100 (central), with higgsinos light and gauginos heavy (mu/M_a >~ 50);
+ - strong dependence on m_t.
+This TRIANGULATES with our wheel (D2637): degenerate high-scale SUSY fails across 2.7e12-9.9e14, consistent with "degenerate only near 1e10".
+U13 status: CONDITIONAL on tan beta ~ 1 plus a non-degenerate spectrum, with xi growing from ~1 at 1e10 to ~10-100 at 1e16 (inside the window, by interpolation, ~ a few to ~30; NOT computed).
+Next to make it a spinning wheel: the split-spectrum threshold set (higgsino/gaugino EFT RGEs), and a v6 reason for light higgsinos (mu << m3/2).

@@ -37,3 +37,17 @@ Languages: a separate language model layer later (Danny 13:08); the science laye
 | U11 baryogenesis | inflaton -> N N at reheating | sphaleron freeze-out | Y_B ∝ eps Br_N T_rh/m_inf (D2616) |
 | U19 BBN | weak freeze-out (Gamma_weak = H) | deuterium bottleneck | via Delta N_eff (D2617 F4) |
 | U17 dark matter | portal decoupling T_dec ~ 3e7 GeV | sphalerons | n_X/B = 11/28 holds if T_dec < T_rh (3e7 < 3.7e8: holds) |
+
+## Status after the Potter's Wheel sequence (29 Nov, D2636-D2639)
+| U | Wheel result |
+|---|---|
+| U8 | two couplings (hold 0.23, fibre 1.155) confirmed; W0 order one with either (0.10-36.5 / 0.23-82) — OPEN which enters m3/2 |
+| U10 | closed form (D2626) triangulated with the engine wherever s <= 0.075 |
+| U11 | Br_min 0.37-0.90% triangulated — feasible |
+| U13 | FAIL degenerate high-scale; CONDITIONAL tan beta ~ 1 + non-degenerate spectrum (1706.00013); a mh.py factor-2 bug fixed (D2638) |
+| U14 | alpha_s 0.1177 (record values triangulated), IN vs PDG |
+| U17 | m_X 12.8 GeV triangulated (Planck18, Planck18+BAO, record) |
+| U19 | Y_p codes agree; D/H codes disagree by 5.6% (literature tension); NEW limit: delta <~ 0.015 at m3/2 ~ 2.7e12 |
+| U20 | Lambda^(3) 334 MeV from the UFE alpha_s (FLAG 343) -> m_p 914 MeV, IN within the lattice error |
+| U21 | 6 candidates (P^2, chi +-12/+-18), incl. the mirror pair 0e52f78c5ce6 / 63dba0b6e40c |
+| U2, U5, U12, U15, U16, U18, U21-L3 | empty wheels: research-level derivations, each with its need named |
