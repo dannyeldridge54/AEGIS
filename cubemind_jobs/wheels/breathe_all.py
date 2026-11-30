@@ -7,14 +7,16 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import protonbreath as PB, wheel as WH
 REPO = '/home/claude/dannyeldridge54/aegis'; W = os.path.join(REPO, 'cubemind_jobs', 'wheels')
 def live_cands(): return [c for c, v in WH.CFG['candidates'].items() if 'field' in v and not v.get('superseded_by')]
+def _init():
+    os.environ['LB_TRACK'] = os.environ.get('LB_TRACK', '') + f'_w{os.getpid()}'
 def _one(cand, name):
     D = PB.auto_dials(cand)[name]
     try: return name, PB.breathe(cand, name, D=D)
     except Exception as e: return name, dict(error=f'{type(e).__name__}: {e}', trace=traceback.format_exc()[-400:])
 def run(cand):
     dials = PB.auto_dials(cand); t0 = time.time()
-    from multiprocessing import Pool
-    with Pool(max(1, os.cpu_count() or 1)) as P:                     # every dial pulsed at once (independent)
+    import multiprocessing as _mp
+    with _mp.get_context('spawn').Pool(max(1, os.cpu_count() or 1), initializer=_init) as P:   # C162: fresh workers, each with its own cache (forked sqlite handles corrupt the file)                     # every dial pulsed at once (independent)
         out = P.starmap(_one, [(cand, name) for name in dials])
     res = dict(out); json.dump(res, open(os.path.join(HERE, 'cloud_runs', f'C158_breath_{cand}.json'), 'w'), indent=1, default=float)
     md = [f'# Breath of every open dial — `{cand}` ({time.strftime("%Y-%m-%d %H:%M")}, {len(dials)} dials, {time.time() - t0:.0f} s)', '',
