@@ -48,3 +48,9 @@ Instructions per target, old net (248,224) -> new net (226,493):
  shared: string 7.39 -> 5.36 (-27%), smooth 7.70 -> 7.17, rough 8.54 -> 8.04; setup 44 -> 46
  independent: rough 11.41 -> 10.34 (-9%); setup 44 -> 50
 String targets now run at 6.6-7.1 bits/instruction (structure used); rough targets still ~5.0 bits/instruction (the ceiling problem).
+## Wheel + stairs over the 223,453 net (30 Nov 2026)
+Overall 995,267 target bits / 223,453 instructions = 4.45 bits/instruction (setup included). 123,456 needs 8.06 — above the 7.6 chain ceiling.
+Bits/instruction by type (median / p90 / best): independent 4.47/4.64/4.86, mixed 4.41/4.79/5.41, multiplicative 4.03/4.35/4.67, shared 4.80/5.73/6.74.
+Tight spread inside each type -> the limit is the solver's program shape, not the puzzles.
+Stairs (each puzzle lifted to a percentile of its own type): p50 218k, p75 213k, p90 206k, p99 194k. Tuning the current shape tops out near 190-195k;
+123,456 needs a different program class (tree-shaped, two free registers on most instructions).
