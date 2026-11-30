@@ -589,3 +589,24 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   - Non-universal c_i split the couplings at M_s by Delta(1/alpha) <= 1.3: a threshold to carry into unification.
 - **New EDGE U27:PS_vectorlike:** the Higgs (1,2,2) and the PS-breaking (4,1,2) + (4bar,1,2bar) are vector-like; the index cannot count them (needs line-bundle cohomology on the copies).
 - **Board:** 36 IN / 9 EDGE / **0 OUT**. Compass A/B null, loss 1.9615 (was 5.9615).
+
+## C62–C63 — zoom-out wheel, data refresh, Pati–Salam breaking (exploratory; no prereg)
+- **C62 zoom-out wheel (valleys + switch sweep + assumption register + freshness).** Stiff: m32 only. Flat: omega_p, mu, phi_dil, T_rh, eps_centre, plus the Vol–delta pair.
+  - Twelve discrete switches each hold a light IN.
+  - Five assumptions remain.
+  - Eleven data inputs are more than a year old.
+- **C63 data refresh:**
+  - running dn_s/dlnk: Planck 2018 replaced by ACT DR6 (2503.14454) 0.0062 +- 0.0052. Prediction -0.00098, pull -1.38: **U4:running IN -> EDGE**.
+  - PDG 2026: m_h 125.13 +- 0.11, m_t 172.60 +- 0.27 (U12h boundary and U13 updated). Higgs and stability lights stay IN.
+  - Super-K p -> e+ pi0: no newer limit found; 2604.10975 is the e+ pi0 pi0 channel.
+- **N_Y,u = N_Y,d = 0 DERIVED in Pati–Salam:** there is no hypercharge flux, and H_u and H_d share one bidoublet.
+- **Pati–Salam -> SM breaking: OUT on 467f (light_PS_vectorlike).**
+  - It needs a vector-like (4,1,2) + (4bar,1,2bar) pair. Separate (4,1,1) + (1,1,2) VEVs break T15 and T3R independently, so no Y survives. A single (4bar,1,2) VEV is not D-flat.
+  - Every copy–copy and copy–plain curve is one P1 (2g - 2 = -2), so it carries no vector-like pairs.
+  - Only D2–D7 (2g - 2 = 4) and D4–D5, D5–D10..13 (reducible) qualify. Each placement there exceeds the room 13 even with zero bulk flux (D4 + D5 = 13.0 before U(2)_L), or forces exotics (D2, D10–13: no clean flux).
+  - No invariant divisor is spin, and an odd B cannot cancel the even D/2 shift, so Sp(1) stacks are impossible on this fold.
+- **c61k:** 2 PS models carry both the bidoublet Higgs and a clean Whitney sector (budget 12.18), but they cannot break to the SM.
+- **Board:** 35 IN / 9 EDGE / 1 OUT (PS_vectorlike). Compass A/B null, loss 5.9615.
+- **Verdict on fold 467f:**
+  - The visible sector cannot reach the SM within the D3 room: abelian routes (Stuckelberg / Kahler cone), U(5) (I_A parity) and Pati–Salam (no breaking pair) are all closed.
+  - Remaining levers: a sharper Whitney room (13 is the smooth-formula estimate, and the O3 points may raise it); fold f3bb510d7d6a.

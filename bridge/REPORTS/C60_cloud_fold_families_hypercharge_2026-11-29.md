@@ -70,3 +70,13 @@ Next hypercharge routes: Pati–Salam / flipped SU(5) on D4/D7 (2 + 1 split); U(
 | C61h | v6 gauge kinetic function | fold c_S = (0, 1.5, 1.0) vs v6's 9 (torus); no light changes; phi_dil 0.279 -> <= 0.046 | EDGE |
 
 **v6 amendment candidate:** on fold 467f the visible sector is Pati–Salam on rigid dP1 copies at a Z11 point, f_i = T_i + c_i S with c_i <= 1.5, not U(3)xU(2) with f = T + 9S. The referee should check whether v6's alpha_G^-1 = 27.94 is kept (Re T_vis ~ 27–28) and how the c_i splitting enters unification.
+
+## C62–C63 (29 Nov 2026, 21:25 CST) — board 35 IN / 9 EDGE / 1 OUT; compass null
+- Data refresh: running from ACT DR6 (0.0062 +- 0.0052) moves U4:running IN -> EDGE (pred -0.001, pull 1.4). PDG 2026 m_h 125.13, m_t 172.60: Higgs and stability lights stay IN.
+- N_Y,u = N_Y,d = 0 derived (Pati–Salam has no hypercharge flux).
+- **Pati–Salam -> SM breaking OUT on 467f.**
+  - The breaking pair (4,1,2) + (4bar,1,2bar) must be vector-like. Every curve touching a copy is one P1, so it has none.
+  - The only curves that can carry it (D2–D7 g = 3; D4–D5, D5–D10..13 reducible) cost more than the room 13 or force exotics.
+  - No invariant divisor is spin, so no Sp(1) stacks.
+- **Fold verdict:** 467f cannot host a visible sector that reaches the SM within the D3 room. Closed: abelian, U(5) and Pati–Salam.
+- Levers left: the Whitney room beyond the smooth formula (O3 points), and fold f3bb.

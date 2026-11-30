@@ -77,3 +77,11 @@ Status key: DECISIVE = a planned measurement settles it; PRESSURE = current data
 | All U(1)s massive | IN | rank 3 |
 | PS Higgs / breaking fields | EDGE | vector-like; needs cohomology |
 | v6 f_vis = T + 9S | EDGE | fold: c_S = 0, 1.5, 1.0 |
+
+### C62–C63
+| Goalpost | Light | Number |
+|---|---|---|
+| running (ACT DR6) | EDGE | pred -0.001 vs 0.0062 +- 0.0052, pull 1.4 |
+| Higgs / stability (PDG 2026) | IN | m_h 125.13, m_t 172.60 |
+| N_Y,u, N_Y,d | DERIVED | 0 in Pati–Salam |
+| PS -> SM breaking on 467f | OUT | no vector-like (4,1,2) within the room 13 |
