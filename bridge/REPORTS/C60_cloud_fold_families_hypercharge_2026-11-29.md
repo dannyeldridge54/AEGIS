@@ -19,9 +19,15 @@ Geometry: P(11,11,13,5,4)[44] orientifold, O7 = D0, from C53.
 | C59b | clean families on the copies | U(3)@E16^0 (dP1) x U(2)@E15^0 (chi 7); images on disjoint copies that miss the O7, so no sym/antisym matter; cost 5.75, budget 10.4 / 13 | IN |
 | C59c | hypercharge room = h11(D) - rank(H2(X)\|_D) | 0 on every copy and on D3; D2 10, D4 3, D5 15, D7 13 (clean U(3) there costs too much) | — |
 | C59d | Stuckelberg cancellation across E16/E15 with extra U(1)s | 16 massless-Y splittings, all with chiral Y = +-4/3 or +-3/2 exotics; 0 exotic-free | OUT |
-| C60a | sigma-odd B-field (half-shift on E^0 - E^1), all 32 choices | cheapest clean I = 3 drops to cost 2.0 (U(3)@E17^0, U(2)@E18^0, beta = (0,0,0,1,0)) | in progress |
+| C60a/d | sigma-odd B-field (half-shift on E^0 - E^1), all 32 choices | clean I = 3 cost 2.0 (U3@E17 x U2@E18); 3.0 with U3 on E15 (x U2@E16); budget 7.7 / 13 | IN |
+| C60b–f | hypercharge with extra U(1)s | q_b != 0: Y = 4/3 exotics always; q_b = 0: 166 exotic-free spectra | — |
+| C60i | D-terms in a necessary Kahler-cone test (J > 0 on all 105 curves where two prime divisors meet, blow-up moduli included) | 0 / 166 solvable (1110.3333 shrinking); two fluxes on a dP1 copy cannot both be J-orthogonal | OUT |
+| C60k | singlet-VEV escape (sourced sign, 1110.3333 eqs 2.5–2.6) | 0 / 166 (opposite sign 88: convention check only) | OUT |
+| C60j | hidden SU(N) on a k=2 copy, B' makes curly F = 0 | non-chiral, no D-term, rigid, misses visible and O7, on all 5 rays | IN |
+| C60 | omega'_S from 1409.1931 eqs 2.18–2.19 | = 1 (alpha' piece; A_s S-independent since f = T); assumes the W_dS shift is small | DERIVED-COND |
+| C60 | compass A (centre-out) and B (outside-in) | null both ways, loss 5.9615; board 33 IN / 8 EDGE / 1 OUT | at rest |
 
-## C60 rotation (running)
+## C60 rotation (done; the plan as run)
 - A (done): B-field lowers the visible cost, leaving tadpole room for extra U(1) stacks.
 - B: hypercharge with more U(1) stacks across copies of different rays. Gate: no chiral state with a non-SM hypercharge, and tadpole within the budget.
 - C: hidden sector on the k = 2 copies. B = 1/2(E^2 - E^3) makes curly F = 0, so the sector is non-chiral and has no D-term (the 1110.3333 issue is avoided).
@@ -33,3 +39,12 @@ Geometry: P(11,11,13,5,4)[44] orientifold, O7 = D0, from C53.
 - The Whitney room 13 uses the smooth F-theory formula. B has O3 points.
 - The bulk flux minimum 0.39(h21- + 1) = 4.68 is an estimate. The hypercharge budget depends on it.
 - The Kahler point uses the toric subcone only, which is conservative.
+
+## Status after C60: 33 IN / 8 EDGE / 1 OUT
+- OUT: U27:hypercharge. All three escapes tried on the local copy model are closed (C59d, C60i, C60k).
+- Open, workable:
+  - Hypercharge off the local model: U(3) on D5/D7 (Y room 15/13), which needs a lower bulk-flux minimum than 0.39(h21- + 1); or vector-like pairs; or fold f3bb.
+  - Whitney flux quantisation.
+  - eps_centre.
+  - U22 hidden_EFT from vol(E^2).
+- Data waits: theta12 (JUNO), D/H x2, DESI DR3 x3.

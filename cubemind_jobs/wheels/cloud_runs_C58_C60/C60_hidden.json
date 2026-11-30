@@ -1,0 +1,42 @@
+{
+ "14": {
+  "curlyF_zero": true,
+  "touches_visible_copies": [],
+  "touches_O7": false,
+  "chi": 3.0,
+  "chiO": 1.0,
+  "surface": "P2"
+ },
+ "15": {
+  "curlyF_zero": true,
+  "touches_visible_copies": [],
+  "touches_O7": false,
+  "chi": 7.0,
+  "chiO": 1.0,
+  "surface": "chi7 (dP4-like)"
+ },
+ "16": {
+  "curlyF_zero": true,
+  "touches_visible_copies": [],
+  "touches_O7": false,
+  "chi": 4.0,
+  "chiO": 1.0,
+  "surface": "dP1"
+ },
+ "17": {
+  "curlyF_zero": true,
+  "touches_visible_copies": [],
+  "touches_O7": false,
+  "chi": 4.0,
+  "chiO": 1.0,
+  "surface": "dP1"
+ },
+ "18": {
+  "curlyF_zero": true,
+  "touches_visible_copies": [],
+  "touches_O7": false,
+  "chi": 4.0,
+  "chiO": 1.0,
+  "surface": "dP1"
+ }
+}

@@ -1,0 +1,555 @@
+# Cloud derivation log, 29 Nov 2026, 15:30–16:05 CT (cloud chat; numbering C1.. is kept separate from the PC session's D-numbers)
+Every round was locked (PREREG + sha256 in this folder) before computing. The branch at start was unify-bg 089cd96 (D2628).
+
+## C1 — full-equation lens pass: PASS on all four phases
+- **Phase A: 5/5 PASS.** E(ρ,3/2) = 8.89274510040 (3e-13); plateau 7.29831; aκ = π; g_s(ρ) = 2/√3; n_X/B = 11/28.
+- **Phase B.** No observable is OUT at χ = 12, at either volume, for ΔN_eff 0.134 or 0.166. EDGE: ΔN_eff +1.1σ, θ12 +1.0σ, Y_p +1.3σ, D/H −1.1σ (and n_s, at the uplifted volume only).
+- **Phase C.** 22 of 32 settings have zero OUT, and the only blocker anywhere is n_s. **χ 12–16 passes at both volumes.**
+- **Phase D.** No unit clashes. Hubs: 𝒱 (5 pieces), Im τ (3 pieces).
+
+## C2 — narrow U21 to the χ window
+- 14 of the 773 shapes have χ ∈ {12, 14, 16}. **Two have a P² point (the hidden-stack home): e300b44ea36f (h11, h21) = (21, 15) and 59cd5a95d4a1 (25, 19).** The second has no singular curves.
+- χ = 2(h11 − h21) holds for all 14.
+- **U21a is stale on the board.** The χ 18 + P² candidate 0e52f78c5ce6 already has (36, 27) from D2617's counter (validated 6/6). Proposed mark: CLOSED-BY-D2617 (PC session to confirm). The χ 18 candidate passes n_s only at the uplifted volume (C1).
+
+## C3 — the alignment law: PASS (both tests)
+- **Derived:** with φ = √(2/3) ln 𝒱, an effective bond e^{β δφ²} centred on the late minimum, plus the plateau's 𝒱⁻² pull, gives **misalign = 3/(2β), at any m3/2.**
+- Test 1: the six D2617 cases agree to 0.3%. Test 2: 8 new engine points agree to 0.16%.
+- In that parametrisation, U6 needs β ≥ 3/(2 δ_max): 134 / 55 / 13.5 / 4.95 across the U9 window (bottom to top).
+
+## C4 — the bond from K: PASS (3 tests)
+F-term plateau V_inf ∝ e^K/K_XX̄ ∝ τ⁻³/K_XX̄.
+- **No-go:** a metric that is a sum of positive powers of τ can never hold the volume, because (ln V)'' = −Var ≤ 0. 200 random metrics confirm it.
+- **Closed form:** for K_XX̄ = A τ^{−n1} − B τ^{−n2} (n2 < n1 < 3), **β_eff = (3 − n1)(3 − n2)/3**. A/B sets only where the minimum sits. The symbolic identity is exact; numerics agree to 8e-8.
+- **Kallosh–Linde / Antusch–Dutta–Halter** (K ⊃ −β(T+T̄)|X|², arXiv:1112.4488) is (n1, n2) = (0, −1): **β_eff = 4**, minimum at β_KL(T+T̄) = 3/4 (order one), m_T² = 6 β_eff H² = 24 H². The paper states an O(10) H² mass, which agrees.
+
+## C5 — Kallosh–Linde inside the repo's volume engine: FAIL as locked (20 of 21), the miss in the safe direction
+- The C4 potential was added to volume.V at m3/2 = 9.93e14, 1e14 and 2.72e12, with the centre offset ε in {0, ±1%, ±10%, ±30%}.
+- **All 21 cases are held.** 20 of 21 match the prediction misalign = (3/2)|ln(1 + ε)| within 5%. ε = 0 gives misalign 0.
+- The miss is at 9.93e14, ε = +30%: 0.340 against a predicted 0.394. The late potential pulls back when the plateau does not dominate, so the law is a conservative upper bound at the heavy end.
+- **So alignment is a centring condition, not a strength condition.** β_KL must sit on 3/(8 τ_min) = 5.23e-4 (τ_min = 717) within 0.75% (m3/2 2.7e12), 1.8% (1e13), 7.7% (1e14) or 22% (9.9e14).
+
+## Proposed board marks (for the PC session to confirm and commit)
+| Row | Now on board | Proposed | Why |
+|---|---|---|---|
+| U5 | CONDITIONAL (β ≥ 5–10 owed) | **DERIVED-CONDITIONAL**: held for any Kallosh–Linde-type X metric, β_eff = 4, m_T = 4.9 H | C4, C5, 1112.4488. Condition: a type IIB / F-theory origin of the −β(T+T̄)\|X\|² term. In print it comes only from heterotic loops; IIB is left as future work. |
+| U6 | REQUIREMENT (≤ 2–40%) | **REQUIREMENT, sharpened**: centring β_KL(T+T̄) = 3/4 within 0.75%–22% across the U9 window | C5 |
+| U21a | OPEN | **CLOSED-BY-D2617** | C2 Q5 |
+| U21 | OPEN | OPEN, **narrowed to 2 shapes**: 59cd5a95d4a1 (25, 19) first (no singular curves), then e300b44ea36f (21, 15) | C1 + C2 |
+
+## Where the loop stopped (the NULL rule)
+Every row that can be moved by computation from this seat has been moved. What remains needs new input:
+- U2: the species-scale derivation of the plateau's form. Hourly literature checks have come back NULL before.
+- U8 and U13: the F-theory description at ρ.
+- U12: the magnetised-D7 Higgs metric.
+- U15: a non-chiral hidden divisor on one of the two C2 shapes.
+- U18: the dark-energy carrier.
+- U21: building the MSSM stacks on 59cd5a95d4a1.
+- U5's condition: a IIB origin for the Kallosh–Linde coupling.
+Each is a construction or a literature result, not an engine run. That is where this loop ends.
+
+## C6 — goalpost integration pass 1: 8 of 8 PASS (U1, U2, U6, U7, U8, U14, U19, U21a now wheels; 18 wheels spin)
+- U2: the founding form reproduces the plateau coefficient to 7.29830 (Richardson). Why V has this form stays OPEN.
+- U8: two separate couplings are confirmed: fibre 1.155 against hold 0.229 (0.220 at the uplifted volume), a ratio of about 5.
+- U19: BBN is now wired to the ΔN_eff chain.
+## C7 — pass 2: 7 of 7 PASS (U12, U13, U15, U16, U18, U20, U21). All 25 rows now have a wheel.
+- **U13 [estimate]:** the stability bound on M_S at m_t = 172.52 is about 7e13 GeV (1σ band 5e12–1e15). Needs a two-loop run.
+- **U16:** ε = √α_GUT = 0.189; CKM coefficients 1.19, 1.15, 0.56.
+- **U20:** m_p ≈ 912 MeV (−2.8%, inside the 3.5% lattice error).
+- **U21:** 59cd has no mirror partner in the library; e300's mirror partner is 88a3129f98f3. The library has 147 mirror pairs among 377 distinct Hodge pairs.
+## C8 — literature inputs into U12 and U15: PASS
+- **U15:** the P² point gives a rigid dP0 divisor on both candidates, which satisfies 1 of 4 conditions. Still owed: O(1) instanton, odd flux, no vector-like zero modes (all set by the orientifold).
+- **U12:** a bulk-D7 Higgs gives cos 2β = 0 exactly at every m3/2 (tan β = 1, λ_tree = 0). The required non-degeneracy therefore needs an intersection-curve Higgs, whose metric is still open.
+
+## C9 — corrections from the referee (REFEREE_C1_C7.md checkpoint); the builder accepts each one
+- **C1 bug fixed:** the memory dropped the light labels on cache hits. They are now stored as numeric codes. Rerun: **Y_p, ΔN_eff and θ12 are EDGE in every setting** (previously reported as "none always EDGE"). OUT counts unchanged; 22 of 32 settings still pass.
+- **U5:** the condition list was incomplete. It also needs (D2604) the τ-fibre plateau rewritten as the F-term of an X field. Extra caveats: K_XX̄ = 1 − 2βτ crosses zero at τ = (4/3)τ_min (ghost wall); the KL term is 75% of |X|² at the minimum, so it is not perturbative; and a natural single-power IIB metric is exactly the no-go case.
+- **U6:** C5 moves the fine-tuning rather than removing it. It is carried as a **TUNING** of about 1 in 130 at m3/2 = 2.7e12 and about 1 in 4.5 at 9.9e14, not as closed.
+- **U13: BROKEN as stated in C7.** The ≥2e16 anchor needs large trilinears plus a low m_t, which contradicts X_t = 0; the straight chord also overestimates a convex bound. Withdrawn pending the referee's literature number. What stands: 1e11 GeV at m_t = 173.34 with X_t = 0, which is below the U9 window → TENSION unless thresholds or a lower m_t lift it.
+- **U20:** the shift is about −2.2% (Λ⁽³⁾ matching plus σ-terms), not −2.8%. Still a PASS, but it only restates the α_s pull; it is not independent.
+- **U16:** "not falsified" only. Any α_GUT⁻¹ from 20 to 73 passes, and Heckman–Vafa is a local F-theory result being applied to tori (an unstated assumption).
+
+## C10 — literature round for the open goalposts (U13 left to the referee). All [literature]; none is scored as evidence.
+- **U5 (the IIB origin of the inflaton–volume coupling):** arXiv:2506.08083 (Hai, Kamal, Shamma, Shuvo, "Perturbative Kähler Moduli Inflation") couples the inflaton to the volume through τ_s + β ln τ_b in K, inside IIB perturbative LVS. **This is a IIB coupling of a new kind: logarithmic, not a power.** C4's no-go covers only power-law metrics, so a ln τ_b metric is the next thing to test for β_eff (lock first). Not cited in the repo yet.
+- **U12 (Higgs split):** arXiv:1404.0817. A Higgs on an unmagnetised matter curve gets m_H² = 0 and B_H = 0, with no correction linear in flux. The split m_Hu² ≠ m_Hd² can only come from quadratic or hypercharge-flux effects (their §5.1). So U12's non-degeneracy points to **hypercharge flux on the Higgs curve.** Not cited yet.
+- **U18 (dark-energy goalpost made numeric):** arXiv:2504.16337 (de Souza, Rodrigues, Alcaniz): DESI DR2 + CMB + Pantheon+ CPL best fit w0 = −0.863, wa = −0.496; thawing w = −1 + α(1+z)^−β is preferred (α ≈ 0.11–0.16, β ≈ 6–10). **The repo's reverse thread (D1638 best) has w0 = −0.789, wa = −0.355:** the same quadrant, about +0.07 in w0 and +0.14 in wa from that best fit (≈1σ by eye; [estimate], needs the real DESI posterior, as SPACE_HUNT already plans). The carrier is still open.
+- **U8 (two couplings):** arXiv:2407.20788 (Chen, Lou, Wang). At τ = e^{iπ/3} the F-theory side is strongly coupled, but the heterotic dual is weakly coupled for a suitable base volume. **A weakly coupled dual description exists,** which supports reading U8 as a description gap. Not cited yet.
+- **U21 / U15 (the construction template):** arXiv:0811.4599 (Collinucci, Kreuzer, Mayrhofer, Walliser): explicit h11 = 4 Swiss-cheese chiral models. The E3 sits on one small del Pezzo divisor, the MSSM-like D7 stacks on two others, plus a hidden Whitney brane for tadpoles. Constraints: Freed–Witten half-integral flux, no chiral E3–D7 intersection, the Kähler cone, D-terms. CP² divisors are confirmed del Pezzo, but not every rigid small cycle is. **Template for 59cd / e300 (h11 = 25, 21): pick 3 small rigid divisors (one dP for the E3, two for the stacks) and check those four constraints.** Not cited yet.
+
+## C11 — a logarithmic coupling holds the volume: PASS (T1 exact symbolic, T2 four numeric cases to 4e-7)
+- For K_XX̄ = (c + b ln τ)^q with b < 0: the minimum sits at c + b ln τ = −qb/3, and **β_eff = 3/q** (independent of b and c). There is no hold for q < 0.
+- It holds (β_eff ≥ 1.5) for 0 < q ≤ 2, and q = 3/4 gives the KL value 4.
+- **This is a second route for U5.** The log form is the IIB perturbative-LVS type (2506.08083's τ_s + β ln τ_b); KL has only a heterotic origin in print.
+- Still owed: confirm that 2506.08083's coupling enters an X F-term metric in exactly this form [literature, unverified], plus the D2604 requirement that the plateau be written as an X F-term.
+
+## C12 — the referee's final report (REFEREE_C1_C7.md), accepted
+- **U13: BROKEN, and the corrected reading is worse for the model.**
+  - With tan β = 1 the bound is essentially where the SM Higgs quartic hits zero: about 10^11.0–11.3 GeV at m_t = 172.52. This is the Buttazzo fit (1307.3536), recalled from memory by the referee; to be checked against the paper. arXiv:2609.28740 places the zero at 1e9–1e12 GeV.
+  - **If M_S ≈ m3/2, the whole U9 gravitino window (2.7e12–9.9e14) is excluded.** This agrees with the repo's own 1706.00013 note (a degenerate spectrum works only near 1e10).
+  - U13 → **TENSION.** The way out is soft masses ≲ 1e11 GeV below m3/2 (sequestering), checked with a two-loop matching run. M_S = m3/2 was an unstated assumption in C7.
+- **U5: conflict with the repo.** The KL hold gives m_T = 4.9 H = 2.4e13 GeV (H_inf = 4.96e12). That passes D2604's m ≥ 3H but is below v6 §6's 5e13 GeV hold requirement (D2603). The two notes need reconciling.
+- **U20:** the corrected shift is about −1.8% to −2.3% (Λ⁽³⁾ with two-loop thresholds; the quark-mass part does not scale). PASS stands, but it is not independent.
+- **Confirmed:** C4's algebra, E(ρ), the n_s values, and the C6 rerun (48/48 identical). The C1 bug is fixed in C9.
+- **Reproducibility:** c6_pass1.py and fix_run.py rewrite files on every run; rerun from a copy.
+
+## C13 — the fold candidates built on the wheel from their polynomials: V PASS 8/8
+- My own Reid counter reproduces h11 for six textbook shapes and both candidates (25, 21). The first version missed line endpoints on X; this was fixed and recorded.
+- **59cd5a95d4a1**, W = x0⁵x1 + x1¹² + x2³x3 + x3²x4 + x4¹⁰. Divisors: 12 over the ℤ27 point, 10 over the ℤ11 rational curve, **2 P² (dP0)** over two ℤ3 points.
+- **e300b44ea36f**, W = x0⁵x1 + x1³ + x2³x3 + x3⁶x4 + x4¹⁰. Divisors: 8 + 2 + 2 + 1 (curve) + 3 + **4 P²**.
+- **Symmetries.** The invertible polynomials have no σ with σ*Ω = −Ω. 59cd's one flip (x2, x3) preserves Ω (O5 type); e300 has none.
+- **BHK mirrors.** Dual charges sum to 1 in both cases; |G^T| = 60 (59cd) and 45 (e300).
+## C14 — single-flip O7 orientifolds in the candidates' families: quasi-smooth test V PASS 9/9; result NONE
+- All 10 single flips force a singular member, for both P² candidates.
+## C15 — wide scan (single + triple flips, all 15 shapes with χ 12–18)
+- **The P² shapes (59cd, e300) have no O7 at all.**
+- **Seven shapes do have quasi-smooth O7 involutions:** d7141c5b52c9, d41d93e6ced7, 05e9f3341f91, d2b32128761b, db7872918577, c9d8b18b345d, fbfa7d4cccaa.
+- Four shapes skipped (odd number of odd weights: d0f026f98428, 8569b789782b, 2201558dbfee, 0e52f78c5ce6).
+## C16 — rigid divisors on the O7 shapes (Reid counter, h11 checks 7/7)
+- Every O7 shape carries 18–30 rigid point-divisors. Off a given O7, 5–16 are free, except 05e9 with O7 at x3 = 0, which has 0.
+- **New leading U21 candidate: d2b32128761b** (χ 12, (22, 16), the fewest moduli). Both of its O7 choices (x0 = 0, x4 = 0) leave 5 rigid divisors free for the E3 (U15) and the stacks.
+- **Trade-off made explicit.** The P² point was the board's "hidden-stack home", but no P² shape admits the orientifold. U15 needs a rigid divisor, not specifically a P², and the O7 shapes provide rigid toric ones.
+- **Owed for the PC session:** which of the 5 are del Pezzo, the O7 tadpole, the Freed–Witten flux, and chiral intersections (the 0811.4599 checklist).
+
+## C17 — roadmap rung 1 (U13): A PASS; U13 moves from TENSION to CONDITIONAL on sequestering
+- Buttazzo fit (1307.3536) at m_h 125.20, m_t 172.52, α_s 0.1180: log10 Λ_V = 10.18 (Λ_λ ≈ 10^10.48), matching arXiv:2609.28740 (zero at 10^(10.5 ± 0.7); 2σ 1.1e9–8.4e11 GeV).
+- Soft mass M_S = m3/2 · s, with 𝒱 = 1.92e4:
+
+| s | U9 window (2.7e12–9.9e14) |
+|---|---|
+| 1 | all OUT |
+| 𝒱^−1/2 | IN at 2.7e12; EDGE up to 1e14; OUT at 9.9e14 (allowed up to m3/2 4.4e12 central, 1.2e14 at 2σ) |
+| 𝒱^−1 | IN up to 1e14; EDGE (1σ) at 9.9e14 (allowed up to 6.1e14 central) |
+
+- 0906.3297 (Blumenhagen, Conlon, Krippendorf, Moster, Quevedo): LVS brane soft terms are suppressed by at least 𝒱^−1/2 relative to m3/2, possibly 𝒱^−1.
+- **Requirement:** strong sequestering (M_P/𝒱²). With only 𝒱^−1/2, the window shrinks to m3/2 ≲ 1e14.
+- **Feeds:** gauginos scale the same way, so the 0.687 TeV wino must be re-derived under sequestering.
+
+## C18 — roadmap rung 2 (U5 hold-mass "conflict"): RESOLVED, no contradiction [derived from C5 + the repo notes]
+- D2603's m ≳ 10 H (5e13 GeV) is the condition for the LATE two-term potential's shallow barrier (b = 2.4e-4) to survive the inflation push. It applies to a stabiliser added on top of the late potential.
+- Route 1 (KL, D2604) builds the minimum into V_inf itself: m_T² = 24 H² (C4).
+- C5 ran the full late potential plus V_inf(KL) and found the minimum held in **21 of 21 cases across the whole window**, down to m3/2 = 2.7e12, far below D2603's 1.55e16.
+- On the large-volume side the X metric's zero (τ = (4/3)τ_min) sends V_inf → +∞. That wall blocks decompactification; it is also where the EFT ends, which is a caveat. Quantum kicks H/2π ≈ 3e-7 M_P are negligible against the 0.35 M_P distance to the wall.
+- Board: the U5 "5e13" line belongs to Routes 2/3, not Route 1.
+
+## C19 — roadmap rung 3 (U5 plateau as an X F-term): REDUCED to one named object [derived, algebraic]
+- E(τ,3/2) is non-holomorphic, so |∂_X W|² with holomorphic W cannot produce (4/9)y²|∇ln E|². The fibre dependence has to sit in K.
+- Take K_XX̄ = h(τ_b) · g(S, S̄) with g = [(4/9) y² |∇ ln E|²]^−1 and a constant F_X. Then V_inf = e^K |F_X|²/(h g) reproduces v6's plateau exactly, and the volume factor h is untouched, so **C4, C5 and C11 carry over unchanged** (the product separates).
+- What remains open is one object: **an X Kähler metric ∝ 1/|∇ ln E(S)|²**. The natural place to look is the species-scale literature (2407.12081, 2411.08467: Λ_sp is built from the same E); this is also U2's open question, so rungs 3 and 10 merge.
+
+## C20 — roadmap rung 5 (U21/U15): divisor types on d2b32128761b (one fine Delaunay resolution; other phases may differ)
+- **Validation.** (1/3)(1,1,1) → P² ✓. (1/5)(1,1,3) → P² + F3 ✓ (the known resolution). (1/7)(1,2,4) → three rigid Hirzebruch-type surfaces.
+- **O7 at x0 = 0.** The Z11 point (1/11)(1,4,6) gives 5 rigid divisors, matching Reid's count of 5. **One is dP1** (b = 0, 1, 0, −1); four are not del Pezzo (Hirzebruch-type, with b down to −4).
+- **O7 at x4 = 0.** The 5 Z6 points (1/6)(5,4,3) give one divisor each (count matches). Each has k = 5 with a −2 curve, so it is **rigid but not del Pezzo.**
+- **Flag.** At the Z16 point (stratum x1, which neither O7 choice needs), my resolution finds 7 interior divisors against Reid's 6. This is unresolved and does not touch the divisors used here.
+- **Pick for the construction: O7 at x0 = 0, with the E3 on the dP1 at the Z11 point.** This is the 0811.4599 template.
+- **Still owed:** the O7 tadpole, Freed–Witten flux, chiral E3–D7 intersections, and the MSSM stacks on two further small divisors.
+
+## C21 — (a) the wino against the current window: the 0.687 TeV wino is STALE for the high-scale branch; (b) the reverse thread against DESI DR2 [estimate]
+(a)
+- AMSB check: (g2²/16π²) × 2.6e5 = 696 GeV, which reproduces v5 row 17 (m3/2 = 2.6e5 GeV, the low-scale chain).
+- Across the current U9 window (2.7e12–9.9e14): s = 1 gives 7e9–3e12 GeV; 𝒱^−1/2 gives 5e7–2e10; 𝒱^−1 gives 4e5–1.4e8.
+- Reaching 0.687 TeV needs an extra m_wino/m3/2 suppression of 9.4e-8 (window bottom) to 2.6e-10 (top), which sits between 𝒱^−1.6 and 𝒱^−2.2 and would be a tuned exponent.
+- **So the "0.687 TeV wino share", one of v6's three distinctive predictions, is not produced by the current high-scale branch.** The repo engine's wino term is a fixed input from the old chain, so C1's IN light for the wino does not test the current window. The v6 ΔN_eff-vs-wino tension inherits the same staleness.
+- **For the PC session:** decide between restoring a low-scale branch and re-deriving the LSP / dark-matter story at high scale.
+
+(b)
+- Gaussian with an assumed correlation ρ (−0.8 / −0.9; the real value was not in the fetched text). Thread (−0.789, −0.355) against DESI DR2 + CMB:
+  - +Pantheon+ (−0.838 ± 0.055, −0.62 +0.22/−0.19): thread off by 2.9σ / 4.3σ; ΛCDM by 2.6σ / 2.5σ.
+  - +Union3 (−0.667 ± 0.088, −1.09 +0.31/−0.27): thread off by 2.0σ / 2.5σ; ΛCDM by 3.4σ.
+- The thread's w0 and wa are both high, against the negative correlation, so the result depends strongly on ρ. Replace with the real chains (as SPACE_HUNT plans).
+
+## C22 — U12 Higgs split [literature, 1404.0817 §5.1–5.2]
+- Soft masses shift linearly with hypercharge flux N_Y by tens of percent (example: sleptons and H_d 25–35% below). The H_u mass does not depend on the sign of N_Y.
+- **H_u and H_d sit on different matter curves, so they can feel different hypercharge flux. That makes m_Hu² ≠ m_Hd² (tan β ≠ 1) natural.** The μ-term then needs the two curves to overlap, or a non-perturbative source (the paper suggests an SU(7) point with a singlet).
+- U12 → OPEN, with a mechanism. Owed: which curves on d2b3 host H_u and H_d, and their N_Y.
+
+## C23 — rungs 3/10 (U2 + plateau as an F-term): WALL, with the mapping made exact [literature + derived]
+- The UFE form V ∝ y²|∇ ln E(τ,3/2)|² is the Casas–Ibáñez proposal (2407.12081: V = μ² M_P² G^{ττ̄} ∂ ln Λ_sp ∂̄ ln Λ_sp) with the IIB species scale Λ⁶ = 1/E_{3/2} (2310.07708). **The repo already has this** (DERIVATION_LOG l.3067; D2373); nothing new on the identification.
+- C19's supergravity embedding maps onto D2373's one open exponent: K_XX̄ ∝ u^−p with u = |∇ ln E|² gives V ∝ u^p, and the UFE / Casas–Ibáñez case is p = 1.
+- **Wall:** nothing in hand fixes p = 1. The proposal is swampland-motivated, not derived in supergravity. Rungs 3 and 10 stay OPEN, as one exponent.
+
+## C24 — full sweep of the live board (960 settings, 7 s; memory 23,574 hits / 451 misses)
+- **Core pass (no OUT apart from DE and the wino): 459 of 960.** Every χ 8–22 and every sequestering p 0.5–2 appear, at both volumes, with m3/2 5e12–5e14.
+- Blockers: n_s at the wrong χ for the volume (300); stability (72, at weak sequestering); Y_p / D/H (192); the window edge (96, from grid rounding at 2.72e12).
+- **Sequestering needed across the U9 window [derived]:** stability needs p ≥ 0.46 (m3/2 2.7e12) up to 1.05 (9.9e14). The 0.687 TeV wino needs p = 1.64–2.24.
+- **Wino island:** at p_wino, M_S = m_wino/0.0027 ≈ 250 TeV. Mini-split (1210.0555) says m_h = 125 there needs tan β ≈ 2–3 (cos 2β 0.6–0.8), a large H_u/H_d split, well beyond the tens-of-percent hypercharge shifts of 1404.0817. Published LVS sequestering reaches p ≈ 1 at most (M_P/𝒱² ≈ m3/2/𝒱 here, 0906.3297), not 1.6–2.2.
+- **Verdict: the 0.687 TeV wino is not reachable with known mechanisms on the high-scale branch** (it stays STALE). The rest of the board has a large passing region.
+
+## C26 — the Riemann zeros as resonances of the UFE's own surface: S1 PASS, S2 PASS (bridge built; RH not proved)
+- **S1:** averaging our engine's E(x+iy, s) over x and solving at two heights gives the scattering ratio φ(s) = √π Γ(s−½) ζ(2s−1)/(Γ(s) ζ(2s)) to 1e-31 at s = 0.75, 1.5, 2 and 0.8+3i.
+  - Caveat: the engine builds E from the Chowla–Selberg form, which contains that constant term by construction. S1 confirms the wheel's structure; it is not an independent theorem check.
+- **S2:** φ has simple poles at s = ρ_k/2 for the first three zeros (|φ| grows ×100.02 per ×100 approach). The Riemann zeros are the scattering resonances of SL(2,Z)\H, the surface the UFE field lives on (Faddeev–Pavlov; the Lax–Phillips approach to RH).
+- **Combined with the knot identity** (E(ρ,s) = (√3/2)^s · 6ζ(s) L(s, χ−3), on the repo's prize board): the zeros of ζ and of L(s, χ−3) set both the UFE knot and the surface's resonances.
+- **Next (not yet run):** the operator side.
+  - (1) The Laplacian's discrete spectrum on the modular surface (Maass cusp forms; first eigenvalue r ≈ 9.5337, Hejhal's method) put on the wheel.
+  - (2) The Lax–Phillips semigroup: RH ⇔ a statement about its spectrum; set out exactly which statement, and what the wheel could test.
+  - (3) The de Bruijn–Newman heat-flow form (Λ ≥ 0 proven by Rodgers–Tao 2018; RH ⇔ Λ = 0).
+
+## C27 — the first 500 Riemann zeros on the wheel, folded into shapes and catalogued (86 s; locked first)
+- **L1 spacing geometry:** KS distance to GUE 0.050, to Poisson 0.331. The zeros carry random-matrix rigidity (Montgomery–Odlyzko), seen directly.
+- **L3 the primes rebuilt from the zeros:** the 12 strongest peaks of −Σ cos(t_k u) sit at ln 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41 (score 12/12). Control max 0.83 (40 Poisson + GUE controls); p = 0.024. **PASS:** this is the explicit-formula link from zeros to primes, recovered on the wheel.
+- **Polygon catalog (windows of n = 3–8 zeros wrapped once around a circle; solid = R_n ≥ 0.95):**
+
+| n | Solid | Poisson | GUE | Light |
+|---|---|---|---|---|
+| 3 | 12 / 497 | 11–30 | 9–38 | OUT |
+| 4–8 | 0 | 0–9 | 0–12 | OUT |
+
+  - The most regular shapes are logged: triangle at zero #342 (t = 601.6, R = 0.994); square and pentagon at zero #207 (R 0.949, 0.925); hexagon at zero #370 (R 0.881).
+  - **This fold finds no coherent polygons beyond chance.** The zeros' geometry is in their spacing statistics and their link to the primes, not in this polygon wrap.
+- **Next lenses to try (not run):** folding by the primes (the angles t_k ln p mod 2π for small p); the 2D Hodge-style plane (t_k, spacing); higher zeros (10⁶+, from Odlyzko's tables) where GUE is sharper.
+
+## C28 — the reverse strand: primes → zeros, quantified (locked first)
+- F_X(t) = −Σ_{n≤X} Λ(n) n^−½ cos(t ln n); a zero counts as located if a peak lies within 0.15 of the local spacing. Covers all 79 zeros below t = 200.
+
+| X | Prime powers | Located | Position error (fraction of a spacing) | Control max | p |
+|---|---|---|---|---|---|
+| 1e2 | 35 | 92% | 0.033 | 54% | 0.048 |
+| 1e3 | 193 | 100% | 0.021 | 76% | 0.048 |
+| 1e4 | 1,280 | 100% | 0.015 | 97% | 0.048 |
+| 1e5 | 9,700 | 100% | 0.022 | 100% | 0.33 |
+
+- At 1e5 the lens saturates: the peaks are so dense that the controls hit everything. The clean range is X ≤ 1e4.
+- **Both strands are now quantified:** 500 zeros → primes up to 41 (C27, 12/12); primes ≤ 100 → 92% of the zeros below 200 (C28). These "how much of one strand rebuilds the other" counts are the numbers to catalogue across heights to get the scaling laws.
+- **Next:** repeat at higher heights (zeros near 10⁴–10⁶), and fold by the primes (the phases t_k ln p mod 2π) to catalogue shapes on the prime wheels.
+
+## C29 — prime wheels and high-zero scaling (locked first)
+- **A. Low zeros (1–500):** every prime and prime power leans toward π (2: −4.9σ, 3: −6.9σ, 5: −7.2σ, 7: −6.6σ, 11: −5.8σ, 13: −6.2σ; 4, 8, 9: −2.0 to −3.4σ). The non-prime-powers 6, 10, 12 show none (±0.1σ). The wheels separate primes from composites by shape alone.
+  - **FAIL as locked on 5 rows:** the locked prediction used the mean of 1/ln(t/2πe) over the zeros, so every lean came out 0.74× predicted, the same constant ratio on all rows.
+  - The correct Landau normalisation, 1/ln(T/2πe) at the top height (post-hoc, NOT locked), matches within 1–3% on all 12 rows (n = 2: −0.1269 measured vs −0.1270).
+- **B. High zeros (10000–10199, t ≈ 9.9e3):** leans 2: −0.058, 3: −0.089, 4: −0.054, 6: +0.006. Consistent with the local Landau form (−0.067, −0.086, −0.047, 0) within the 200-zero noise.
+  - **Primes → zeros up high:** X = 100 locates 20% (92% at the bottom); X = 1000 locates 52%. **More primes are needed as the height grows** (a scaling number for the catalogue).
+- **Interpretation (Danny's "pass-through" picture = von Mangoldt):** prime powers lie on one prime axis and carry Λ = ln p; composites lie between axes and carry 0. The Euler product is one factor per prime axis, each twisting at rate ln p. Re s = ½ is the mirror line of s ↔ 1 − s. At the UFE knot ρ the lattice is Z[ω]: p ≡ 1 (mod 3) splits into two axes, p ≡ 2 stays one, 3 ramifies, and ζ_K = ζ · L(χ−3) counts them.
+- **Next:** spin the Euler product of prime axes along Re s = ½ (and the Z[ω] version) and score its dips against the zeros, with controls.
+
+## C30 — Wheel Core v7 (memory and scale) and the prime-axis product (locked first)
+- **M1 symbols:** 700 zeros as compressed symbols take 4.4 kB, against 13.4 kB as JSON (3.05×). The zero bank round trip is exact. The whole store (zeros + sieve to 1e6) holds 4.0 MB in 0.29 MB (13.7×).
+- **M2 streaming:** Σ over 78,734 prime powers on 500 points peaks at 153 MB streamed vs 601 MB naive (identical to 1e-9). Smaller chunks give a lower peak.
+- **M3 lazy families:** 100,000 prime-axis wheels requested, at most 4,096 held at once.
+- **E prime axes:** log|Π_{p≤X} (1 − p^{−½−it})^{−1}| on the critical line; minima vs the 79 zeros below 200:
+
+| X | Prime axes | Located | Dips | Random-odd-integer control max |
+|---|---|---|---|---|
+| 100 | 25 | 90% | 104 | 77% |
+| 1,000 | 168 | 100% | 151 | 77% |
+| 10,000 | 1,229 | 100% | 219 | 84% |
+
+  - **PASS: the prime axes beat every control.** The truncated product also creates extra dips; it does not converge on the line (Gonek–Hughes–Keating).
+- **Files:** wheel_core.py (SymbolStore, ZeroBank, WheelFamily, stream_sum, von_mangoldt) and symbols.sqlite.
+- **Next:** the Z[ω] (hexagonal, UFE knot) version, with split primes as two axes, against the zeros of ζ and of L(s, χ−3); then the operator test.
+C33 found finder bugs: close pairs missed on coarse grids (5229.198/5229.242), one unconverged root (5321.536). Finder v2: dip hunt + full convergence + half-open segments.
+
+## C31 — Wheel Core v8 speedups (PREREG 071c6f6b)
+- S1 fast wave sums (finufft): PASS. 78,734 prime terms x 1e5 points: 6,481x faster, rel err 1.3e-10; 9,700 terms 1,024x; 500 zeros 34x.
+- S2 Riemann-Siegel zero finder: FAIL as locked (marginal): 1..500 all found, err 9.8e-5 at t<100 (pass), 1.15e-6 at t>=100 (bar 1e-6).
+  At 1e4 matched to 4.3e-10; ~10,000x faster per zero than mpmath. The "201 vs 200" was the harness margin catching true zero #10200.
+  Run-1 bugs (grid step, 0/0, NameError) logged as FAIL and fixed.
+- S3 gap storage: FAIL as locked: 1.70x smaller (bar 2x), round trip 5e-10 exact. At 1e-9 resolution gaps are near their entropy limit.
+## C32 — Mersenne wheel (PREREG 0274b48a)
+- M1 PASS: LL over all 2,262 prime p <= 20000 found exactly the 24 known exponents, 83 s on 2 cores.
+- M2 PASS: Wagstaff slope 0.531 vs 1/e^gamma = 0.5615 (-5.4%).
+- M3 FAIL as locked: trial factoring (k<=2000) removed 45% of composites (bar 50%).
+## C33 — do more wheels speed it up? (PREREG d9d534cd)
+- E1 FAIL as locked: on one core, splitting into 1..32 segment wheels gave 1.02x; on 2 cores 1.8x; from cache ~800x.
+  Zero sets disagreed at seams -> exposed finder bugs: missed close pairs (5229.198/5229.242, gap 0.044) and an unconverged root.
+  Finder v2 (post-hoc fix): same-sign |Z| dip hunt (x32 zoom) + polish to convergence. Now K=1,2,8,32 all give 22,491 zeros on
+  [14,20000], agreeing to 7e-11; old finder had missed 4. idx 10000-10199 match 4.3e-10; count vs smooth N(T): -0.41 (|S|<1, consistent).
+  v2 cost 3.2 s (K=1) vs 2.6 s (K=8): 1.23x from segment wheels.
+- E2 PASS: Mersenne prefilter wheels (p<=8000): kmax 2000 is 1.70x faster than no prefilter, identical IN sets.
+
+## C34 — prime shape wheels (PREREG a8c84c9d)
+- G1 PASS: own segmented sieve, pi(1e9)=50,847,534 exact in 5 s. Shapes vs Hardy-Littlewood: twins 3,424,506 (-0.023%), triplet A 379,508 (-0.078%),
+  triplet B 379,748 (-0.014%), quadruplets 28,388 (-0.031%). HL constants computed: 1.320324, 2.858249, 2.858249, 4.151181.
+- G2 FAIL as locked (bar badly set): spokes even to 0.004%/0.015%/0.077% for W=6/30/210; W=2310 0.50%, W=30030 2.16% max dev, which is ~2 counting-noise sd
+  (expected for a max over 480/5760 spokes) -> consistent with even filling; the 1% bar ignored counting noise.
+- G3 PASS: quadruplet hunt by spokes mod 210 + 9,592 sieve wheels + MR(25): 1e15: 299 vs 291.7 (+0.4 sd, 0.09 s); 1e30: 188 vs 182.3 (+0.4 sd, 0.5 s);
+  1e50: 20 vs 23.6 (-0.7 sd, 0.7 s, 23,330 of 1e9 numbers tested). Full lists in C34_results.json.
+
+## C35 — exponent wheel k*2^n +- 1 (PREREG b925073b), module exponent_wheel.py
+- V1 PASS: n=200, odd k<=2e5: 13 twins == brute force; 0 proof mismatches; sieve cut 100,000 k to 1,448 in 3 ms.
+- V2 PASS: 3*2^n+1, n<=1500: 19 exponents == brute force (note: n=1, N=7, is added by hand because the sieve strikes N=q itself).
+- V3 PASS: covering detector re-derived 78557 {3,5,7,13,19,37,73} period 36; 271129 and 509203 {3,5,7,13,17,241} period 24; 0 false flags.
+- V4 PASS: Gerbicz checkpoints caught 20/20 injected faults, rolled back to the correct verdict; 0 false alarms in 20 clean runs.
+- H: n=3000, odd k<=6e6. Sieve stages to B=3e7 (break-even NOT reached: 596 removals/s vs 91 tests/s -> deeper sieve still pays).
+  8,441 candidates tested in 50 s on 2 cores. Guardrail PASS: 120 proven + side primes vs 124.5 expected (-0.4 sd).
+  PROVEN TWIN PRIMES (910 digits, Proth + LLR, each notch-rechecked with independent witnesses):
+  1298973*2^3000 +- 1, 1383837*2^3000 +- 1, 4215393*2^3000 +- 1 (1.8 expected).
+## C36 — the lens over existing numbers (PREREG 14904296)
+- L1 IN (Mersenne exponents = 1 mod 4: 0.63 vs model 0.34-0.69). L2 IN (spacing KS 0.090 inside 0.051-0.244). L3 IN at band edge
+  (9 near powers of 2: 3,5,7,13,17,19,31,61,127 - all tiny; band 3-9). L5 IN (3*2^n+1 spacing and parity).
+  => no hidden pattern in the known special numbers beyond the random (Wagstaff) model.
+- L4 measured: Chebyshev bias to 1e9: 3 mod 4 leads at 99.98% of sample points (lead 551 at 1e9); 2 mod 3 leads at 100% (lead 2,106).
+  This one is a REAL pattern, and it is driven by zeros of L-functions -> natural bridge to the zero wheel.
+
+## C37 — compiled deep sieve + L(s,chi_-4) zeros predict Chebyshev's bias (PREREG 7031ce3c)
+- D1 FAIL as locked: numba sieve identical survivors (8,441) but 3.8x faster (bar 10x); its timing includes generating its own primes.
+- D2 PASS: deep sieve to B=1e9 in 26.5 s: 5,789 survivors (5,826 predicted); all 3 known 910-digit twins survive.
+  Break-even at B ~ 1.68e8 (removal rate falls below 2 cores' test rate) -> optimal depth for n=3000 is ~1.7e8, not 1e9.
+- Z1 PASS: 289 zeros of L(s,chi_-4) on (0,400] (smooth count 288.9); first 6.020948904697597.
+- Z2 FAIL as locked (sign error in MY prereg formula): prediction had the oscillating sum with a minus; result r = -0.981
+  (controls max |r| 0.58). Derivation: pi(x,chi) ln x ~ theta(x,chi) = psi(x,chi) - sqrt(x) - ..., psi(x,chi) = -sum x^rho/rho
+  => pi(x;4,3)-pi(x;4,1) ~ (sqrt x/ln x)[1 + sum x^(i gamma)/rho]. Post-hoc corrected: r = +0.977, rms 0.21, of which 0.18 is a
+  constant offset (second-order pi-vs-li / prime-power terms); rms about the offset 0.09. lfunction_wheel.py fixed.
+  => 289 L-function zeros reproduce the prime race curve to 1e9: a primes <-> zeros bridge both ways.
+
+## C38 — Birch & Swinnerton-Dyer on the wheel (PREREG 7a90c68f), module bsd_wheel.py
+- E0 PASS: modularity: theta-ratio w = +-1 to <=1.6e-14 for all 6 curves, w = (-1)^rank. a_p match recalled q-expansions (11a1, 37a1).
+- E1 PASS: Sato-Tate: 37a1 a_p/2sqrt(p), p<2e5, vs semicircle KS p = 0.75; 32a (CM): a_p = 0 exactly iff p = 3 mod 4.
+- E2 PASS: original BSD product slope (X 1e3..2e5): 0.022, 1.127, 2.007, 3.037, 4.259 for ranks 0..4.
+- E3 PASS: analytic rank = algebraic rank for ranks 0..4. L(11a1,1)=0.2538418609, L'(37a1,1)=0.3059997738 (match literature to 10 digits),
+  L''(389a1,1)/2!=0.7593165003, L'''(5077a1,1)/3!=1.7318499001, L''''(234446a1,1)/4!=8.9438473959; vanishing lower derivatives |.|<=7e-15.
+  Caveat: ranks are the published algebraic ranks; we did not find the rational points ourselves (next: point search + full strong-BSD formula).
+- Literature: murmurations (He-Lee-Oliver-Pozdnyakov 2204.10140; case study 2603.09680), strong BSD for infinite twist families
+  (Banwait-Huang 2601.16044, after Burungale-Skinner-Tian-Wan), Navier-Stokes unstable singularities (2509.14185).
+
+## C39 — Yang-Mills mass gap on the wheel, SU(2) lattice (PREREG d63fc5ac), module ym_wheel.py — all 7 lights IN
+- YM1 gauge invariance exact; YM2 beta=0.5 P=0.1232 vs I2/I1=0.1237; YM3 P(2.3,2.4,2.5)=0.6024, 0.6302, 0.6526 vs 0.6024, 0.6300, 0.6522.
+- YM4 Creutz chi(2,2), chi(3,3): beta 2.3: 0.318+-0.001, 0.217+-0.002; 2.4: 0.251+-0.001, 0.145+-0.002 (area law, sigma>0).
+- YM5 8^3x4 Polyakov |L|: 0.0317 (beta 2.1) -> 0.3604 (beta 2.6), x11.4.
+- YM6 0++ glueball, 8^3x16, beta 2.3, APE x4: C(t)=19.76, 4.50, 1.39, 0.53, 0.28; a m_eff = 1.481+-0.027, 1.176+-0.110, 0.956+-0.227
+  -> gap > 0 at >10 sd. m/sqrt(chi33) = 2.52; chi(3,3) overestimates sigma (Coulomb); with literature sigma a^2 ~0.136, ~3.2 (continuum ~3.7).
+  m_eff still falling: plateau not reached (needs larger lattice / variational basis).
+- YM7 sigma ratio 2.3/2.4 = 1.50 vs two-loop 1.65 (within 30%).
+- Bridge to UFE: hidden sector U15 is a confining YM on a D7 (f_hid = T_hid + S); lattice ratios (m_G/sqrt sigma, T_c/sqrt sigma) + UFE scale -> hidden glueballs.
+
+## C40 — step back over the UFE board (PREREG 47294044)
+- Sweep anatomy (960): wino + both DESI lights OUT everywhere; U4 dNeff/Yp/DH/theta12 EDGE everywhere; stability 61% set by p; BBN/U9 by m3/2.
+- F1 PASS: on the line p = ln(0.0027 m32/687)/ln Vol, wino = 0.681 TeV IN with no OUT but DESI for m3/2 = 7.9e12 .. 5.8e14 (10/12 points).
+  BUT p = 1.75-2.19 there, while published sequestered LVS (1409.1931; 0906.3297) gives M_1/2 ~ m3/2/V (p = 1) in both split and MSSM-like cases.
+  => the wino conflict reduces to the p wall: keep 0.687 TeV (needs an unpublished V^-2 mechanism) or retire it on the high-scale branch (DECISION: Danny).
+- F2: dN_base alone moves U4 dNeff/Yp/DH and U19 (see-saw: <=0.06 -> dNeff, Yp IN, DH EDGE; 0.2 -> DH IN, dNeff EDGE; no value makes all IN);
+  delta moves only U19 DH; rho_w/w0/wa move only U18 (rho_w = 0 -> Pantheon+ IN, Union3 OUT); T_rh, sigma_rt, eps_centre move none of these.
+  theta12 EDGE moved by no scanned dial -> structural; next: inspect the flavour engine input that sets it.
+- F3 whole: 14 lights IN at every F1/F2 setting: U13 stability, U16 pattern, U20 proton, U4 alpha_drift, alpha_s, delta_CP, gluino, m_bb, proton, r, running, sum_mnu, wino(U4), U9 window.
+
+## C41 — the wino's string connections (PREREG ba202c6d) — a map, no pass bar
+- Pieces at m3/2=1e14, Vol=1.92e4: Weyl-anomaly A = 1.39e7 GeV (board's wino); tree dS piece A' = c*4.1e9; dilaton (f_vis = T_vis + 9S) D = c_S*1.05e10;
+  Higgsino threshold T = (g^2/16pi^2) mu sin2b f(mA/mu) ~ 1.4e7 scale (same size as A, either sign).
+- 0.687 TeV only via A-T cancellation, only for m3/2 <= ~3e13 (none at >= 9.4e13): P(band) = 7.5e-6, 2.5e-6, 1.0e-6 at m3/2 = 2.7e12, 8.9e12, 2.9e13;
+  cancellation depth 1.9e-3 .. 1.8e-4; prefers tanbeta ~ 24-28, mA ~ 3.6-5 mu. With the dilaton piece at natural size (c_S ~ U[0,1]): zero hits.
+- Flux link: sqrt(g_s) W0 = m3/2 Vol/(0.2 M_P) = 0.11 .. 39 across the U9 window (3.7 at default).
+- Wires of the wino: m3/2, Vol, W0/g_s, tanbeta <- hypercharge flux (U12), mu, mA, F^S (9S), uplift type.
+  => the wino conflict and the U12 Higgs split are one problem: tanbeta from the hypercharge flux on the d2b3 Higgs curves. Next: compute it.
+
+## C42 — wino connections layered into the live board (PREREG cfcd8217)
+- New wheels: U12t tan beta (RG: hypercharge-flux boundary masses at M_X = M_P/sqrt Vol, leading-log top running, det=0 light Higgs), U13w wino (layered:
+  anomaly + tree dS + dilaton 9S + Higgsino threshold with mA, mu from U12t); old anomaly-only wino kept as U13w0. New dials mu_ratio, mu_sign, cS, c_tree, yt_hi.
+- K1 PASS: all pre-existing wheels' outputs unchanged. Defaults: tan beta (RG) = 1.16 (was 1); wino = |1.39e7 - 2.41e7| = 1.02e7 GeV (A and T partly cancel).
+- K2: 15,744-point layered scan: tan beta 0.47..58 reachable; grid never inside the 30 GeV band (it is a line). Root-solving the line (C42b):
+  384 exact 0.687 TeV solutions, 288 with no other OUT (DESI apart); all mu_sign = -1, tan beta 0.71..2.22, mA/mu ~ 2-3;
+  best at m3/2 ~ 7.95e12 with flux (0,1)/(0,0)/(0,2), mu/M_S ~ 0.42-0.48; tuning d ln M2/d ln mu = 834 (best) .. 1.7e5.
+  => 0.687 TeV wino reachable on the layered board at the low end of the U9 window, at a 1-in-~800 mu tuning (not yet a prediction).
+- Next connection: the mu-generating Higgs Kahler coupling Z H_u H_d (Giudice-Masiero) on the d2b3 Higgs curves would fix mu/M_S (needs ~0.43, mu<0).
+
+## C43 — string-consistent soft terms (1409.1931) on the UFE board (PREREG 5808893f)
+- Literature: M_1/2 = F^S/2s = 3 omega'_S/(16 a_s^1.5) m3/2/(Vol eps_s^1.5) (Eq 3.13); local m0^2 = 5(c_s-1/3)/omega' m3/2 M_1/2 (3.15, omega' cancels -> m0 ~ m3/2/sqrt Vol);
+  ultra-local dS1 m0^2 = 6 eps_s/omega' m3/2 M_1/2 (3.19); ultra-local dS2 (c_dS=1/3) m0 ~ M_1/2 (3.17); F^S/s eq 3.4.
+- Stability selects the scenario: S1 local stable <= 8% (fails), S2 only at lowest m3/2, S3 ultra-local dS2 stable 100% at low m3/2 (43% at 1.2e14)
+  -> the board's p = 1 IS S3.
+- H1 CONFIRMED (stronger than locked): TeV wino frequency <= 5e-6 (1 hit in 2.4e6, S3 at 2.3e13); needs |omega'_S| < 1.8e-9 .. 6.4e-7 (bar was 1e-4).
+  Natural omega': wino ~ 4.5e8 .. 2.9e11 GeV, i.e. with the scalars (high-scale SUSY, stable Higgs).
+- Board: new wheel U13s (dilaton gaugino), dials omega_p=1, a_s=2pi, phi_dil=1; U13w now includes M_dil: wino = 1.54e10 GeV at defaults,
+  TeV needs |omega'| < 4.5e-8. Only U13w output changed.
+- RECOMMENDATION (Danny's decision): retire the 0.687 TeV wino target on the high-scale branch; the branch's prediction is a ~1e10 GeV wino with the scalars,
+  unless a symmetry fixes omega_S = 3/2 to ~1e-8.
+
+## C44 — theta12, the structural EDGE (note; no new computation)
+- Set by ring1 TM1: sin^2 theta12 = 1 - 2/(3(1 - s13^2)) = 0.3182 (s13^2 = 0.02224, NuFIT 6.0); no board dial moves it.
+- Data: JUNO first result 0.3092 +- 0.0087 (59.1 d, 2511.14593) -> 1.0 sd; JUNO + NuFIT-6.1 0.3096 +0.0057/-0.0073 (2601.09791) -> ~1.5 sd (rough).
+- The UFE's sharpest near-term falsifier: JUNO's sub-percent goal decides TM1 within a few years (>5 sd exclusion if the central value stays ~0.309).
+  Do not tune; light stays EDGE until the next JUNO release.
+
+## C45 — U22 hidden glueballs: UFE scale x lattice ratios (PREREG 62f3421a)
+- Lambda_hid = M_P (kappa W0/Vol^2)^(1/3): median 6.9e15 GeV (95%: 3.3e15-1.4e16); m_0++ = 3.2-3.55 sqrt(sigma), sqrt(sigma) = 1.9 Lambda
+  -> m_glueball median 4.6e16 GeV (2.2e16-9.6e16); T_c 8.4e15.
+- Cosmology lights all IN (100% of prior): T_rh << T_c, m_vol << 2 m_G, H_INF/m_G ~ 1e-4, lifetime ~2e-26 s. => no hidden DM / dark radiation.
+- Unlocked consistency flag: m_G ~ 2.6 M_s (M_s = 1.76e16) at Vol 1.92e4 -> the hidden YM confines at the compactification scale (U15 condensate EFT marginal).
+  m_G/M_s = 6.46 W0^(1/3) Vol^(-1/6) -> clean (m_G < M_s) for Vol > (6.46 W0^(1/3))^6 ~ 5e6 (W0 = 8.24). (Bulk M_KK comparison is Vol-independent and
+  not the relevant scale for a theory on the small divisor; corrected in the wheel.)
+- Board: new wheel U22 (lights hidden_cosmo IN, hidden_EFT EDGE); no other wheel changed.
+C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -> fixed in v2.
+
+## C46 — whole-board compass + DESI triangulation (PREREG 22120eee) — with two corrections
+- A (compass, v2 after the one-sided fix): direction/headroom/top dials for 16 continuous lights. Clean read: n_s (-1.64) wants chi up or Vol down
+  (+-2.17 per e-fold): chi ~16 (C1: chi 12-16 passes) or Vol ~1.4e4 turns it IN with no new OUT. BBN/dNeff: only dN_base (see-saw). U22 EFT: m3/2 or Vol down.
+  wino: only string params (a_s up, omega' down). theta12: nothing (TM1). The naive per-dial MEDIAN notch is NOT valid (ignores IN lights; drags p down and
+  breaks stability) -> discarded; a constrained (all-light) triangulation is the right tool.
+- B: pivot-estimated rho (a_p = 0.75) = -0.93/-0.82/-0.94 gave dchi2 32/6.6/23 -> WRONG: superseded by the repo's sourced D1627 calibration to DESI Table VI
+  (rho = -0.55/-0.54/-0.59). Geometric median of the three centres (-0.752, -0.86); compass thread -> median (+0.04, -0.50) in (w0, wa).
+- Board U18 now: three SN sets with D1627 rho: dchi2 4.91/5.64/5.46 (D1638: 4.98/5.64/5.48) -> all EDGE (was OUT). Full-likelihood verdict stays D1636
+  (beats LCDM on all three, DESY5 strong; not competitive with w0wa; tuned ~1-2 %).
+- ENGINE BUG FIXED (wheel_memory.instrument): EngineWheel version hashed only name+IO, so editing a wheel's code served stale cached answers (that kept the old
+  U18 numbers). Version now includes the wheel's source. Earlier runs checked: only U18 changed code without changing IO, so C40-C45 are unaffected.
+- Board: 17 IN, 11 EDGE, 2 OUT; conflicts down to the wino and the U12 flux.
+
+## C47 — connect established points to the open ones (PREREG d83f3477)
+- K1 PASS: chi = 16 turns n_s IN with no light worse (better: U4 n_s only). chi = 16 O7 shapes (C15/C16): d7141c5b52c9 (31,23) O7 x0=0 (8 rigid divisors off O7)
+  or x2=0 (16); c9d8b18b345d (32,24) O7 x4=0 (12). U15 rigid divisor kept; dP availability NOT yet checked on these (C20 did d2b3 only) -> next.
+- K2 PASS: Higgs mass -> tan beta: mh.py lambda_SM(M_S=5.21e9) = 1.30e-4 -> cos^2 2b = 1.07e-3 -> tan beta = 1.033. The old U12 "degenerate tan beta = 1"
+  conflict is what the Higgs mass demands. 13 flux/mu solutions (NY_u, NY_d in 0..3), e.g. equal flux (0,0) with mu = 2.68 M_S. Board: new wheel U12h
+  (tan beta from the Higgs mass, mu_needed), light IN.
+- K3: 0.687 TeV wino target RETIRED on the high-scale branch (Danny: "take the best course"). Wino lights = collider bound (>= 700 GeV). Branch prediction
+  m_wino ~ 1.5e10 GeV. NEW LINK (estimate): heavy LSP + volume-modulus (2.5e11 GeV) decay overproduces stable LSPs by ~1e15 -> R-parity must be violated
+  (UFE DM is the U17 dark baryon, so no stable superpartner is needed; RPV at M_S ~ 1e10 is proton-safe). Recorded as a board NOTE.
+- Board: 31 wheels; chi=12: 20 IN, 11 EDGE, 0 OUT; chi=16: 21 IN, 10 EDGE, 0 OUT. Remaining EDGEs are all understood:
+  BBN/dNeff see-saw (data tension), theta12 (TM1 vs JUNO), DESI (2 sd, tuned), U22 EFT (volume), n_s at chi=12.
+
+## C48 — walls with every wiring, recompass, evened board, derivation pass (PREREG 71a56e9a)
+- D (dP on chi=16 O7 shapes, fold_agent_toric routines, 1 triangulation each): scripted bar compared C16 counts to ALL junior points (incl. boundary) -> bar bug;
+  compact-divisor counts match C16 exactly (8, 16, 12). d7141 O7 x0=0: 8 rigid non-dP. d7141 O7 x2=0: each of the 8 Z5 points (1/5)(3,4,3) gives 1 rigid
+  non-dP + 1 P2 -> P2 divisors off the O7 (LVS small-cycle template). c9d8 O7 x4=0: 12 rigid non-dP. => PASS (corrected): d7141 with O7 x2=0 hosts the E3/condensate.
+  Caveat: sigma pairs the Z5 points -> instantons on sigma-image pairs; check at the tadpole/FW step.
+- W1 p RESOLVED (S3). W2 hold: all 10 ordered pairs of standard open-string modular weights {0,-1/3,-1/2,-2/3,-1} with n2<n1 hold (beta_eff 3.33-4.89) ->
+  the IIB-origin wall reduces to "X sees two moduli with different weights" (generic). W3 centring tolerance 3.7 % (evened) .. 22.4 % (m3/2 = 9.9e14).
+  W4 omega_S demoted. W5 U22 EFT IN only for m3/2 <= 5.9e12 (both chi) -> costs BBN; stays EDGE.
+- Evened point (most IN, no OUT): chi = 16 (d7141, O7 x2=0), m3/2 = 2.12e13 GeV -> 22 IN, 9 EDGE, 0 OUT. Set as board defaults.
+- Derivation pass: UFE_EVENED_DERIVATION.md (n_s 0.9702, r 4.3e-4, W0 1.75, M_S 1.1e9, wino 3.3e9, tan beta 1.20, mu/M_S 0.94, alpha_s 0.1175,
+  sin^2 th12 0.3182, sum m_nu 0.0588 eV, Lambda_hid 4.1e15, DE thread dchi2 4.9/5.6/5.5).
+- Flag: U4's internal particle items (wino 0.687 / gluino 4.93 TeV / proton) are the old low-scale four-engine values; marked superseded on the board.
+
+## C49 — gaps before testing
+- Legacy U4 particle lights (wino 0.687 / gluino 4.93 TeV / proton, old low-scale four-engine) removed from the lights (kept as legacy_* outputs).
+- New wheel U23 (high-scale branch): gluino = universal dilaton gaugino 3.3e9 GeV (IN); proton p->e+pi0 tau ~ 3.6e35 yr (x10 band, ESTIMATE: 3e34 (M_V/1e16)^4 (0.04/alpha_G)^2,
+  M_V = M_s) vs Super-K 2.4e34 (IN; Hyper-K edge); RPV must be single-type (lambda' lambda'' < 1.2e-13 at M_S = 1.1e9); LSP (~1.1e9) decays before BBN for lambda > 5.5e-16.
+- ENGINE BUG 2 FIXED: memory key now also hashes one level of functions the wheel calls (U4's wrapper hid the u4() edit).
+- Data references checked current (SPA n_s, JUNO, T2K+NOvA, DESI DR2 Sum m_nu, KamLAND-Zen, PDG/lattice alpha_s).
+- Board: 31 wheels, 21 IN, 9 EDGE, 0 OUT. UFE_TEST_SHEET.md: 15 predictions with data now and the deciding experiment.
+  Pressure points: dN_eff vs ACT DR6 (+2.4 sd), Sum m_nu 0.0588 vs DESI FC profile < 0.053 (true of any normal-ordering model), alpha_s vs 2026 lattice (-2.2 sd).
+- Reconcile: U17 m_X ~ 12.8 GeV (n_X/n_B = 11/28) vs D1646's 5 GeV example.
+
+## C50 — orientifold of d7141c5b52c9 (PREREG 8541edea) — Lefschetz PASS, tadpole 12
+- sigma: x2 -> -x2 == x3 -> -x3 (lambda = -1, both weight 5) -> O7 = D2 + D3, separated after resolving the Z2 curve {x2=x3=0}.
+- E1: O7 component = P(9,2,5,4)[20] (K_D = O(0)): chi_sing = 11 by Jacobian (dims 1,6,1) and orbifold formula; singular points Z9 vertex + 5 A1.
+  Resolved chi = 11 + 8 (Z18 vertex curves on the ray) + 5x1 (Z4 points) = 24 each -> K3, as predicted.
+- E2: sigma-fixed charts Z18 (1/18)(5,5,8) and 5x Z4 (1/4)(2,1,1): fixed rays x2, x3 only, O3 = 0, no fixed curves (1 phase each). Z5 points swapped -> h11 = 23+/8-.
+- E3: Jacobian at degree 40 split by x2 parity: even 15 (h21_-), odd 8 (h21_+), total 23 = h21 (all polynomial).
+- E4 Lefschetz: chi(Fix) = 48 = 4 + 2(23-8) - 2(8-15) = 48 -> PASS.  E5 D3 tadpole N_D3 + N_flux = 12.  E6 FW: K3 spin -> no half-flux; tadpole conjecture 0.39x16 ~ 6.2 <= 12.
+- Condensate: D7 U(N) on a sigma-swapped P2 pair (no O7 intersection -> pure SU(N)); an E3 on a swapped pair is a U(1) instanton (no W) -> the D7 condensate is the mechanism.
+  Visible: D3s at a collapsed P2 pair (C^3/Z3) fits S3 sequestering and phi_dil = 1.
+- Data pressure found while checking: N_eff = 2.990 +- 0.070 (2603.13226, via D1654) -> UFE dN_eff 0.134-0.159 is +2.7..+3.0 sd high (biggest pressure point).
+  Dark sector adds ~0 (massive dark photon, D1657/D1664). m_X = 12.8 GeV (weave v4, 11/28) vs D1646's 5 GeV = separate P-M branch.
+
+## C51 — remaining gaps (PREREG ca1f50ca)
+- G1 dN_eff (TOP RESULT, NEGATIVE): dN_base 0.134 = DNEFF_NEG_SPACE, the four-engine negative-space fixed point: massless psi decoupling at g_dec = 228.75 (MSSM in plasma, D2564).
+  On the high-scale branch T_rh = 5e8 < M_S (1.1e9 at the evened point) -> no MSSM in the plasma -> g_dec = 106.75 -> dN_dark = 0.370, total 0.395 = 6.4 sd vs
+  N_eff 2.990 +- 0.070 (2603.13226). MSSM plasma needs m3/2 < T_rh Vol ~ 9.2e12; there dN_mod grows -> total >= 0.22 (>= 3.9 sd). U24 is OUT across the whole window
+  (chi 12 and 16). 2 sd needs g_dec >= 412. Without psi radiation (D1657/D1664 massive dark photon decaying visibly via eps) dN = dN_mod = 0.025 -> 1.1 sd (EDGE).
+  => DECISION for Danny: the massless negative-space psi is excluded by today's N_eff data unless psi is massive / the dark sector is colder (g_dec >= 412).
+  Board: new wheel U24 (lights decoupling, Neff) -> 2 OUT. The U4 dNeff light (Planck-only) had hidden this.
+- G3 flux vacua: b3_- = 2(h21_- + 1) = 32; Ashok-Douglas N ~ (2 pi L)^32/32! ~ 4e24 (L = 12), ~5e20 (L = 9 after 3 D3s); |W0| ~ 1.75 within ~1 % -> plentiful. PASS (estimate).
+- G4 D7 tadpole with the hidden U(N) on a sigma-swapped P2 pair: needs O7-stack recombination into a Whitney brane (raises the D3 budget above SO(8)'s 12, CDE);
+  class/Kahler-cone check needs intersection numbers -> PLAUSIBLE, not computed.
+- G5 visible sector (open, literature): D3 at C^3/Z3 is the unique N=1 orbifold with 3 families (AIQU hep-th/0005067) and fits S3 sequestering, but predicts
+  sin^2 th_W = 3/14 at the string scale -> clashes with the board's GUT-like alpha_s unification at M_s ~ 1e16 (U14). D7s on a collapsing P2 pair match f_vis = T_vis + 9S and
+  are sequestered (0906.3297) but P2 has one class -> hypercharge flux there makes U(1)_Y massive (no SU(5)+flux; needs U(3)xU(2)xU(1) stacks).
+  R-parity: gauged anomalous U(1) forbids B, L violation to dim 6 (Ibanez-Quevedo hep-ph/9908305); D-instantons e^{-2 pi tau} ~ 1e-14 give the LSP decay (needs > 5.5e-16)
+  with lambda' lambda'' ~ 1e-27 << 1e-13 -> LSP decays before BBN, proton safe. PASS (estimate).
+
+## C52 — decisions on dials + library scan for the fold we need (PREREG afb609d1)
+- New dials: psi_massive, visible_mode, dPn_available; new wheel U25 (visible placement). D3 at C^3/Z3: sin^2 th_W(M_s) = 0.404 from running vs AIQU 3/14 = 0.214 -> OUT.
+  Board: as built 3 OUT (U24 x2, U25); psi_massive=1 -> 1 OUT (U25); + visible_mode=1 with a dP_n fold -> 0 OUT.
+- Library scan (69 shapes with chi = 2(h11-h21) in [12,30]; 6 s cap per chart, flagged incomplete where hit): 14 WANT (O7 flip + dP_n n>=1 + second rigid dP).
+  With the dP points required OFF the O7: 4 shape/O7 choices pass: f3bb510d7d6a chi 20 (29,19) w(25,10,9,11,55)[110] O7 x4=0, 2 x Z11 (1/11)(3,10,9) with dP1/P2;
+  467f6f7cb2fc chi 24 (29,17) w(11,11,13,5,4)[44] O7 x0=0 or x1=0, 4 x Z11 with dP1/P2, no singular curves; cc3099cdf770 chi 24 (41,29) O7 x0=0, Z14 vertex with dP2 + 2 x Z7 P2.
+- Board at chi = 16/20/24 with the switches: 0 OUT each; chi = 20 gives n_s = 0.9723 vs 0.9728 +- 0.0029 (-0.2 sd, centre).
+- Fully consistent wiring (psi massive -> dN_base = 0): chi = 20 -> 25 IN, 7 EDGE, 1 OUT = U4 D/H (the BBN see-saw: D/H wants dN ~0.1-0.2, N_eff data wants ~0;
+  U19 with dN_mod 0.025 has D/H EDGE). The remaining tension is BBN nuclear physics vs CMB, not geometry.
+- RECOMMENDATION: psi massive (D1657/D1664 dark photon), visible D7s on a dP_n, fold f3bb510d7d6a (chi 20, O7 x4=0) as the lead; 467f6f7cb2fc as the clean (no-curve) backup.
+  Next: the C50 orientifold battery (O7 chi, O3, h11/h21 split, Lefschetz, tadpole, FW) on f3bb510d7d6a and 467f6f7cb2fc; check whether sigma fixes or swaps the Z11 points.
+
+## C54/C55 — rotating layered compass, BBN layer, valley detector, protocol
+- C54 (PREREG d01522fd): A centre-out and B outside-in (separate memory after an sqlite lock) both rest at loss 5.9615: B moved delta 0.02 -> 0.015 (chi 16, Vol 1.92e4);
+  A moved Vol -> 1.42e4, m3/2 -> 2.84e13 and chose chi 12: same chi/Vol (~8.4e-4) -> the TILT VALLEY (n_s fixes C = chi/(4(2pi)^3 Vol)); for chi = 20 -> Vol ~ 2.4e4.
+- BBN layer: D/H pull at dN 0.025: PRIMAT obs-only -2.35, +PRIMAT theory -1.48, +Yeh -0.63; PArthENoPE obs-only +2.24, +PRIMAT theory +1.37 -> the codes bracket Cooke 2018;
+  the U4/U19 D/H lights now use the PRIMAT theory sigma (repo convention PREREG_W5_BBN_THEORY). With the switches (psi massive, D7 on dP_n): 25 IN, 8 EDGE, 0 OUT.
+- C55 valleys at rest (8 free dials): exactly flat: omega_p, mu_ratio, phi_dil, T_rh, eps_centre (data-blind -> derive next); near-flat (m3/2, delta) lambda 0.045;
+  stiff: two Vol-led directions (9.1, 47). chi with Vol fixed: 12 worse, 16/20/24 equal.
+- wheel_protocol.py (effects E1-E10 as functions) + WHEEL_PROTOCOL.md (the cycle, 13 effects, upgrade queue, derive-next list).
+
+## C56 — long session: connections, commitments, assumption lights, data freshness, rotation, valleys
+- Connections: T_rh -> 8.94e8 (D1637 derived band 7.7e8-3.9e9; board's 5e8 was below it); mu/M_S -> Higgs-mass value (U12h); phi_dil = 1 (shrinking-dP visible
+  sector; the 9S normalisation vs g_s is owed).
+- Committed (reversible, per "take the best course"): psi_massive = 1 (dN_base 0), visible_mode = 1, dPn_available = 1, fold 467f6f7cb2fc (chi 24; C53 battery PASS).
+- New wheel U26 assumption lights: tadpole room (needs >= 0.39(h21_-+1) = 4.7 <= 8: IN), FW (O7 non-spin -> half-flux / Whitney: EDGE), decoupling assumption (IN), sequestering (IN).
+- Data freshness (data_registry.json + wheel_protocol.stale): D/H refreshed to 2.510 +- 0.028 (Pettini & Cooke 2025, 8 systems) with omega_b 0.02250 (Planck+ACT DR6);
+  proton (Super-K 2020), KamLAND-Zen, DESI DR2 re-checked: no newer results (DESI DR3 not out).
+- Rotation both directions (C56 A/B): same rest loss 1.9615 = data floor; A: Vol 2.055e4 (near the derived uplift 1.92e4), m3/2 3.82e13 -> 29 IN, 8 EDGE, 0 OUT (committed).
+- Valleys at rest: one stiff direction (m3/2); flat: omega_p, mu, phi_dil, T_rh, eps_centre, a Vol-led n_s valley and a (Vol, delta) valley. chi with chi/Vol fixed: all equal.
+- UFE_EVENED_DERIVATION.md regenerated at the committed board.
+
+## C57 — "make it fit": checked against the UFE logs (bridge/UFE_EQUATION_v6, master checklist)
+- v6 facts: visible = magnetised (fluxed) 7-branes, f = |n n|(T - f f tau) (hep-th/0406092 3.34); f_vis = T_vis + 9S, Re S = Im rho = 0.866 (g_s 1.155);
+  three families g = 3, I = 3 (hep-th/0412150, D2524) at toroidal level; v6 owed item 7 = a fold with the MSSM stacks plus a separated, NON-chiral del Pezzo hidden stack
+  -> 467f's P2 pairs (off the O7, no intersections) supply the hidden half. v6 section 6 had already withdrawn the 0.687 TeV wino (gauginos >= 5e10).
+- phi_dil DERIVED from v6's normalisation alpha_G^-1 = Re T_vis + 9 Re S (theory/tests/u20_chain.py): 9/g_s = 7.79 of 27.94 -> Re T_vis = 20.15, phi_dil = 0.279.
+- tau_vis = 20 is not a shrinking cycle: 1110.3333 (Cicoli-Mayrhofer-Valandro): vanishing D-terms shrink a rigid visible divisor; avoided with r < n D-terms on n intersecting
+  divisors, flat directions fixed perturbatively; hidden on a non-chiral dP -> the v6 + 467f configuration is a published type. Soft terms then sit in 0906.3297's range
+  m3/2 V^-1/2 .. m3/2 V^-1 (p in [1/2, 1]).
+- STALE INPUT FIXED: U12h ran mh.py from m_t = 173.1 (old Buttazzo boundary) while U13 uses PDG 2025 172.52 -> U12h now uses the 1307.3536 boundary fits at PDG 2025
+  (y_t, lambda at m_t). Result: the board fits for p >= 0.70 (0 OUT; tan beta 1.09) and p >= 0.76 (29 IN, 8 EDGE, 0 OUT; tan beta 1.14-1.27); p = 0.5-0.6 fail
+  (M_S past the Higgs crossing at high m3/2; at the window bottom the volume modulus gives dN_eff 0.39-0.54). => condition: the dS lift must give p >~ 0.7.
+- Owed for families on the fold: v6's I = 3 lives on intersecting divisors; 467f's dP1 pairs are isolated (disjoint) -> the visible magnetised stacks go on intersecting
+  toric divisors (1110.3333 route), whose intersection numbers (and the hypercharge-flux class) are the next computation.
+
+## C58 — families on the fold 467f6f7cb2fc (exploratory; no prereg, so nothing here counts as a locked pass)
+- CYTools on the Newton polytope of P(11,11,13,5,4)[44]: reflexive, h11 = 29, h21 = 17, chi = 24, matching the Reid counter. Non-favourable: 15 non-toric classes.
+- O7 divisor D0 (ray 1): D0^3 = 1, c2.D0 = 22, chi = 23 (matches C53).
+- D3 room with the D7s recombined into a Whitney brane: chi(Y4)/24 = (6 c2.D0 + 180 D0^3)/24 = **13** (double cover B = X/sigma, c1(B) -> D0; approximate, because B has O3 points). The SO(8) value was 8.
+- **I = 3 bifundamentals (c58d–h):**
+  - 978 flux setups over 28 stack pairs.
+  - Cheapest with FW quantisation on both stacks and ONE strict-interior Kahler point solving both D-terms: U(3) on D3, U(2) on D4, cost 3.5. Budget with bulk flux (0.39(h21- + 1) = 4.68) is 8.2 <= 13: **IN**.
+- **Exotics check, sourced from 1209.3740 eq. 4** (I_S,A = -/+ 1/2 int D_a D_O7 F - int D_a^2 F):
+  - The cheapest configs carry chiral symmetric matter (a 6 of SU(3), a triplet of SU(2)).
+  - Only D3 and D5 can be made symmetric-free. Over the toric lattice F = D_a/2 + sum n_j B_j with |n_j| <= 1, the cheapest clean U(3) costs 6.5 per brane: total >= 19.5, budget 24.2 > 13. **OUT** on the toric flux lattice.
+- **Integrality flag:** stacks 2, 8 and 9 give quarter-valued I_S. The flux lattice used is incomplete on those divisors: it needs the orientifold-odd refinement plus the 15 non-toric classes.
+- **Board:** U27 added. 30 IN / 8 EDGE / 1 OUT. The OUT is U27:families_clean.
+- **Next routes:**
+  - (i) Non-toric classes (h11 29 vs 14 toric) for cheaper, clean fluxes and for the hypercharge class.
+  - (ii) Visible U(2) as Sp(1) on an invariant divisor.
+  - (iii) Fold f3bb510d7d6a.
+- Files: C58_toric.json, C58_families2.json, C58_families_FW.json, C58_tadpole.json, C58_families_cheapest.json, C58_joint_dterm.json, C58_families_sourced.json, C58_families_lattice.json, C58_board.json; scripts c58*.py.
+
+## C59 — the 15 non-toric classes added; families and hypercharge (exploratory; no prereg)
+- **Refined ring (c59a).** Each Z11-cluster ray (14–18) splits into 4 disjoint, locally identical copies E^k. kappa = 1/4 x toric when one copy index appears, 0 when two different copies appear. Checks:
+  - Sum of copies reproduces the toric numbers.
+  - Rank 29 = h11; sigma (k 0<->1, 2<->3) gives an odd rank of 10 = h11- (C53).
+  - All triple intersections are integers, and Riemann–Roch gives an integer chi(O_D) for every generator and every pair.
+  - Copies: E14 = P2, E16–18 = dP1 (chi 4), E15 has chi 7 (h11 5). All rigid (chi(O) = 1); none meets the O7.
+- **Families (c59b).** U(3) on the dP1 copy E16^0, U(2) on the chi-7 copy E15^0. Results:
+  - Ichiral = 3. The images sit on the partner copies, which are disjoint and miss the O7, so there is no symmetric or antisymmetric matter at all.
+  - FW-quantised, with one interior Kahler point solving both D-terms.
+  - Cost 5.75; budget 10.4 / room 13. **IN**, replacing C58's 19.5 OUT.
+  - This is a local model at the Z11 point on rigid del Pezzos, consistent with visible_mode (sequestered visible sector).
+- **Hypercharge (c59c, c59d).**
+  - Room = h11(D) - rank(H2(X)|_D) is 0 on every copy and on D3. A Y-flux on its own is therefore massive there.
+  - Cancelling the Stuckelberg masses across the two copies (U(3)+U(1) on E16, U(2)+U(1) on E15) works in one overlap direction: 16 integer splittings found. Every one has chiral a–c / b–d matter with Y = +-4/3 or +-3/2, which is exotic. With the exotic-free condition imposed: 0. **U27:hypercharge OUT.**
+  - Divisors that do have room (D2: 10, D4: 3, D5: 15, D7: 13) are cost-blocked for a clean U(3): D5 needs 13.5 + 4.7 > 13.
+- **Board:** 31 IN / 8 EDGE / 1 OUT. The OUT is U27:hypercharge.
+- **Next:** more U(1) stacks across copies of different rays (E17 shares a curve with E16 and with E15), so other stacks can absorb the odd/even Stuckelberg terms; Y-flux on D5 with a lighter bulk flux; fold f3bb510d7d6a.
+- Files: C59_ring.json/.npz, C59_families_refined.json, C59_hypercharge_room.json, C59_hypercharge.json, C59_board.json; scripts c59a–d.py.
+
+## C60 — rotation: B-field, hypercharge escapes, hidden sector, omega'_S, compass (exploratory; no prereg)
+- **c60a/d: sigma-odd B-field (half-shift on E^0 - E^1), all 32 choices.**
+  - Clean I = 3 cost drops: best 2.0 (U3@E17, U2@E18); with U(3) on the rank-5 copy E15, 3.0 (U2@E16).
+  - Board fam_cost_clean = 3.0, budget 7.7 / 13: IN.
+- **c60b/c/e/f: hypercharge with extra U(1)s on a third copy.**
+  - With q_b != 0, the forced U(1) beside U(2) gives Y = +-4/3 exotics in every case.
+  - With q_b = 0 (Y = 1/6 Q_a - 1/2 Q_c + x(Q_e - Q_f)): 166 setups have an exotic-free spectrum.
+- **c60i: D-terms, tested in a necessary Kahler-cone test** (J positive on all 105 curves where two prime divisors meet; 10 even blow-up moduli included). 0 of the 166 are solvable: the D-terms force J outside the cone (the 1110.3333 shrinking mechanism).
+  - On a dP1 copy (rank 2), two different fluxes cannot both be J-orthogonal. That kills U(3)+U(1) on dP1, so they must sit on E15.
+- **c60k: singlet-VEV escape** (U3/U2 D-terms exactly zero; U(1) FI terms cancelled by Y = 0 singlet VEVs).
+  - With the sourced convention (1110.3333 eqs 2.5–2.6: V_D = g^2/2 (sum c|phi|^2 - xi)^2, xi = int D J F / 4piV; I_ABbar counts (N_A, Nbar_B)): **0**.
+  - Opposite sign: 88, recorded only as a convention check.
+  - **U27:hypercharge OUT stands, with this escape closed.**
+- **c60j: hidden sector IN.** Every copy at the k = 2 pair: B' = 1/2 (E^2 - E^3) makes curly F = 0 reachable.
+  - Non-chiral, no D-term, misses the visible copies and the O7, rigid dP (chi(O) = 1): pure SU(N) condenses.
+  - Visible and hidden B-fields sit on independent odd classes, so they are compatible.
+- **omega'_S = 1, DERIVED-CONDITIONAL.** 1409.1931 eqs 2.18–2.19: the alpha' piece gives omega_S = 1, and the s d_s ln A_s piece vanishes because the hidden curly F = 0 gives f = T. Assumes the W_dS dilaton shift is small (the paper leaves it uncomputed). This matches the board value (omega_p = 1).
+- **U27 lights:** FW_visible IN. U26:FW EDGE now covers only the Whitney brane flux.
+- **Board:** 33 IN / 8 EDGE / 1 OUT. Compass A (centre-out) and B (outside-in): null, loss 5.9615 both ways, board at rest.
+- **Still open:**
+  - (1) Hypercharge: needs a non-local option (U(3) on a big divisor with Y room, D5/D7, after cutting the bulk flux minimum), vector-like pairs, or another fold.
+  - (2) Whitney flux quantisation.
+  - (3) eps_centre.
+  - (4) U22 hidden_EFT from vol(E^2) at the Kahler point.
+  - (5) Data waits: theta12 (JUNO), D/H x2, DESI DR3 x3.
