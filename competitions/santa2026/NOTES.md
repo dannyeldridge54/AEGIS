@@ -18,3 +18,10 @@
 - field/field_scan.py — targets laid flat; axes X1 common factor (gcd ≥ 2^10), X2 near-multiple b = k·a + r (k ≤ 4096, |r| ≤ 4096), X3 common step, X4 exact divisor. Practice families: multiplicative ≈ 42 X2 edges/puzzle (affine chains), shared ≈ 6.5 X2 + 5.1 X1 (common-factor hubs), mixed ≈ 2, independent ≈ 0.
 - field/edge_use.py — scored set: 12,041 X2 edges; 3,174 used by the 125,288 programs, 8,859 unused; 622 looked cheaper via a than b's private cone (optimistic).
 - field/splice.py — exact test (drop what only b needs, splice b = a·k ± r where a, k, r are available, replay): 0 gains. Reason (300 edges): dropping a target frees only 0–3 steps (0: 129, 1: 102, 2: 65, 3: 4) because targets are themselves helpers for later targets; the a→b chain costs ≥ 2. The frontier's sharing web already harvests the field's connections.
+
+## 30 Nov 2026 — whole-sheet lens with null controls (correction to the field scan above)
+- Practice lower_bound = number of targets in 200/200 puzzles: trivial, carries no hidden-construction information.
+- Factor lens vs same-size random control: smooth-target share multiplicative 0.72 (ctrl 0.60), shared 0.36 (0.24), mixed 0.17 (0.14), independent 0.05 (0.05) — mostly a size effect. Large primes shared between targets: shared family 23 vs 3 control (real), multiplicative 7 vs 2.
+- CORRECTION: near-multiple 'split' edges (X2) in the multiplicative family are mostly chance: 42.0 real vs 35.5 control. Real signals after control: common factors X1 — multiplicative 4.1 vs 0.1, shared 5.1 vs 0.2, mixed 0.9 vs 0.2; X2 in shared 6.5 vs 1.6.
+- Hub test (field/hub_splice.py): 1,822 unbuilt common-factor hubs (gcd ≥ 1024 of ≥ 2 targets, value never computed by the 125,288 programs). Exact routing (drop what only those targets need, build g in ≤ 3 ops, each t = g·m with m ≤ 1 op, replay): 0 gains. Hubs are large and not cheaply reachable; freed steps rarely exceed the cost.
+- No sheet-wide pattern beyond per-family common factors was found; targets otherwise behave like same-size random integers.
