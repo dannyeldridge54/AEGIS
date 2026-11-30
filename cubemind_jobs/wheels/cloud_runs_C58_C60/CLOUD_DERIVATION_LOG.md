@@ -656,3 +656,18 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   - **Undetermined at toric level:** it needs curve-level geometry (each component's normal bundle, h0/h1 of the line bundle), which CYTools does not provide.
 - **Status of the SM search:** no fold in the C52 library yet gives a verified Pati–Salam -> SM model. The one claimed route (reducible breaking curves) rests on a per-component assumption that the integrality check contradicts.
   - The next tool needed: explicit component curves (algebraic, e.g. Macaulay2/Singular on the hypersurface restricted to A∩C), or a different breaking mechanism.
+
+## C68–C69 — curve wheel (sourced per-component rule) and the scalar + quantum axes for Pati–Salam (exploratory; no prereg)
+- **Per-component rule, sourced: 0811.2936 eq. (33) and Sec. 3.2.** Zero modes are H^i(C, L_a^v (x) L_b (x) K_C^1/2), evaluated per component.
+  - On a P1 component, adjunction gives (A + C).gamma_k = -2, so the bundle is genuine only if d_k is an integer. The C67 gate was right: the half-integer setups violate FW per component.
+  - The fix is the sigma-odd B-field (eq. 8). Copy differences separate the components and can shift them by -+1/2, but Sp(1) needs B|_C = B|_B = 0.
+  - C68 stage 3c (B-field loop) is running on the 4 leads.
+- **C69 scalar axis: PS breaking VEV.**
+  - Sp(1)_L, Sp(1)_R carry zero flux; with equal volumes, g_L = g_R at M_s. One loop (MSSM above M_SUSY = 1e13, non-SUSY PS between M_PS and M_SUSY, SUSY PS above) gives **M_PS = 6.55e12 GeV**.
+  - At M_s: alpha_4^-1 = 41.76 against alpha_L^-1 = alpha_R^-1 = 41.20, near-unification. The 0.55 gap needs c_A ~ 0.64 if T_A = T_L.
+- **C69 quantum axis:**
+  - Running: PDG MS-bar inputs; b_PS(SUSY) = (-4, 1, 5); non-SUSY band (-31/3, -3, -7/3).
+  - M_PS lies inside (2e6 leptoquark bound, M_s), and every coupling stays perturbative: **U28:PS_scale IN**.
+- **Monopoles (scalar layer link):** SU(4) x SU(2)_R -> SM makes monopoles, and H_inf = 4.96e12, so M_PS / H_inf = 1.32: breaking right at the inflation scale. **U28:monopoles EDGE.** It depends on Hubble-induced masses; T_rh = 8.9e8 << M_PS, so no restoration at reheating.
+- **alpha_G_inv: 27.944 -> 41.2 (DERIVED).** The old value was a v4 TeV-SUSY legacy (E6). No light moves; the flavour eps goes 0.189 -> 0.156 and stays IN.
+- **Board:** 36 IN / 10 EDGE / 1 OUT.
