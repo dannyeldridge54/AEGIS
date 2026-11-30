@@ -1373,3 +1373,20 @@ Fragility: the mirror needs near-maximal CP (0.95, or 0.21 with the hand normali
 Forward prediction (both): m_nu1 ~ 2-3e-8 eV, sum m_nu = 0.0588 eV (normal ordering minimum). The heavier two neutrinos still need the D7 lepton sector (G49); U40's oscillation-scale lens unchanged.
 Scanner fixes found on the way: (1) assumption masters that feed strings (nu1_cubic_Ms, dark_mismatch, kappa_decay) were never pulsed, so lenses fed by them could pass the derived gate -
 they are now cups with their own role; (2) continuous dials sitting at 1.0 were pulsed as on/off switches (to 0), which crashed; they now pulse x3 and /3.
+
+## C158-C160 — the wheel runs itself; proton dials; hypercharge D7 test; teething (2026-11-30)
+- C158 engine: protonbreath.py (our proton = mp_scale dial on U20 and U48; dark proton = dD_p with its own amount), breathe_all.py (every open dial: pulse first, quiet dials skipped,
+  the rest breathed inside-out and outside-in, per-lens flips and best islands), auto.py (watches every input; on change runs controls, compass, song on BOTH SN sets with the C157
+  verdict, the breath, scanner, gates, gap map, write-up, teething, then commits and pushes). Gates now drive the gap map: every open gate is an item and closes when the gate closes.
+  First manual breath: our proton is pinned (band 0.993 .. 1.067 of the QCD-derived mass, U20); the dark proton has two best islands - heavy (>= 2.4 m_p, where the derivation puts it)
+  and ~1e-3 m_p, where DES lensing turns IN but self-interaction turns OUT (same score: a trade, reported).
+- C157 data: DES-SN5YR Dovekie loaded in song.py (1820 SNe, inverse STAT+SYS); song lensing note DES Y3 -> Y6. The fit runs inside the loop.
+- C159 (lock a72f3e9): the weight hypercharge still needs at dP3: k_Y 2.265 (have 1.123). One D7 U(1) with an allowed coefficient on an available cycle: best c = 1/6 on tau_b,
+  70 % off -> U53:hypercharge_D7 OUT. Requirement now explicit: a third 4-cycle at tau = 20.8 / c^2 (c = 1/2 -> 83; c = 1 -> 21). One-host 82/11/9 -> 82/11/10 (new lens).
+- C160 (lock b7dbe12) teething, every loose end found by the scanner wired: m_bb (0vbb 1.5-3.7 meV vs 28 meV IN), LHC wino (soft scale 1.2e10 vs 670 GeV IN), nHz GW (no source of ours: IN as
+  astrophysical), GW speed read from the registry, AD target from registry eta_B; m_tau/m_mu and alpha_s_lattice retired (duplicate votes). New controls c_darkmirror, c_adgen,
+  c_dark_radiation: 14/14 PASS. Reported strings listed in the write-up (section 10).
+- Teething bugs fixed: (1) gates.py wrote its card file AFTER printing, so every 'gates.py | head -1' I ran could lose the file (the mirror's U54 cards were missing) - now written first;
+  (2) the shared memory database locked when the loop and an edit ran together - WAL + timeout; (3) teeth.py checks: controls, wiring, locks, votes, gate logic, finite numbers,
+  field embedding, repo mirror - runs every turn; a FAIL is logged and holds verdicts.
+- Lights now: mirror 99/10/7 (113 -> 116 lenses), one-host 85/11/10 (102 -> 106). Gates: mirror 92/116, one-host 79/106.
