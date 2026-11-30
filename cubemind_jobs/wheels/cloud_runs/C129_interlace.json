@@ -1,0 +1,314 @@
+{
+ "thread (inherited -0.789, -0.355)": {
+  "bands": [
+   {
+    "band": "today",
+    "n": 1,
+    "mean": -0.9342105263157894,
+    "spread": 0.0,
+    "chi2": 0.8727493074792242,
+    "verdict": "consonant"
+   },
+   {
+    "band": "near (z 0.05-0.5)",
+    "n": 25,
+    "mean": 0.11483327674195974,
+    "spread": 0.7485661446396469,
+    "chi2": 14.338448858699001,
+    "verdict": "off-key one way"
+   },
+   {
+    "band": "middle (z 0.5-1)",
+    "n": 19,
+    "mean": 0.47332582891830227,
+    "spread": 1.0292294771414154,
+    "chi2": 24.383662481821798,
+    "verdict": "off-key one way"
+   },
+   {
+    "band": "far (z 1-2.5)",
+    "n": 14,
+    "mean": -0.28782501051725573,
+    "spread": 0.9076600877576392,
+    "chi2": 12.693661002224491,
+    "verdict": "consonant"
+   },
+   {
+    "band": "recombination",
+    "n": 1,
+    "mean": 2.0196491319281957,
+    "spread": 0.0,
+    "chi2": 4.0789826160983145,
+    "verdict": "off-key one way"
+   },
+   {
+    "band": "first minutes",
+    "n": 2,
+    "mean": 0.9853396369109805,
+    "spread": 0.21391106548241157,
+    "chi2": 2.033304288007367,
+    "verdict": "consonant"
+   }
+  ],
+  "total_chi2": 58.4008085543302,
+  "n": 62,
+  "growth": [
+   [
+    "growth 6dFGS z0.067",
+    0.54
+   ],
+   [
+    "growth SDSS-MGS z0.15",
+    -0.2
+   ],
+   [
+    "growth GAMA z0.18",
+    1.14
+   ],
+   [
+    "growth GAMA z0.38",
+    0.47
+   ],
+   [
+    "growth BOSS z0.38",
+    -0.64
+   ],
+   [
+    "growth BOSS z0.51",
+    0.17
+   ],
+   [
+    "growth BOSS z0.61",
+    0.68
+   ],
+   [
+    "growth WiggleZ z0.44",
+    0.68
+   ],
+   [
+    "growth WiggleZ z0.6",
+    1.11
+   ],
+   [
+    "growth WiggleZ z0.73",
+    0.18
+   ],
+   [
+    "growth VIPERS z0.8",
+    -0.33
+   ],
+   [
+    "growth FastSound z1.4",
+    -0.87
+   ]
+  ]
+ },
+ "LCDM": {
+  "bands": [
+   {
+    "band": "today",
+    "n": 1,
+    "mean": -0.9342105263157894,
+    "spread": 0.0,
+    "chi2": 0.8727493074792242,
+    "verdict": "consonant"
+   },
+   {
+    "band": "near (z 0.05-0.5)",
+    "n": 25,
+    "mean": 0.07607325887895346,
+    "spread": 0.5220787240954808,
+    "chi2": 6.958833371740735,
+    "verdict": "consonant"
+   },
+   {
+    "band": "middle (z 0.5-1)",
+    "n": 19,
+    "mean": 0.4643097095765572,
+    "spread": 0.9633266992214767,
+    "chi2": 21.72805488096023,
+    "verdict": "off-key one way"
+   },
+   {
+    "band": "far (z 1-2.5)",
+    "n": 14,
+    "mean": -0.25247334408634015,
+    "spread": 0.8866147031777911,
+    "chi2": 11.89759789911255,
+    "verdict": "consonant"
+   },
+   {
+    "band": "recombination",
+    "n": 1,
+    "mean": 0.8757255492104989,
+    "spread": 0.0,
+    "chi2": 0.76689523754003,
+    "verdict": "consonant"
+   },
+   {
+    "band": "first minutes",
+    "n": 2,
+    "mean": 0.9853396369109805,
+    "spread": 0.21391106548241157,
+    "chi2": 2.033304288007367,
+    "verdict": "consonant"
+   }
+  ],
+  "total_chi2": 44.257434984840145,
+  "n": 62,
+  "growth": [
+   [
+    "growth 6dFGS z0.067",
+    0.3
+   ],
+   [
+    "growth SDSS-MGS z0.15",
+    -0.24
+   ],
+   [
+    "growth GAMA z0.18",
+    1.1
+   ],
+   [
+    "growth GAMA z0.38",
+    0.55
+   ],
+   [
+    "growth BOSS z0.38",
+    -0.53
+   ],
+   [
+    "growth BOSS z0.51",
+    0.36
+   ],
+   [
+    "growth BOSS z0.61",
+    0.9
+   ],
+   [
+    "growth WiggleZ z0.44",
+    0.75
+   ],
+   [
+    "growth WiggleZ z0.6",
+    1.23
+   ],
+   [
+    "growth WiggleZ z0.73",
+    0.28
+   ],
+   [
+    "growth VIPERS z0.8",
+    -0.24
+   ],
+   [
+    "growth FastSound z1.4",
+    -0.84
+   ]
+  ]
+ },
+ "breath point (C128)": {
+  "bands": [
+   {
+    "band": "today",
+    "n": 1,
+    "mean": -0.9342105263157894,
+    "spread": 0.0,
+    "chi2": 0.8727493074792242,
+    "verdict": "consonant"
+   },
+   {
+    "band": "near (z 0.05-0.5)",
+    "n": 25,
+    "mean": 0.10910999376580119,
+    "spread": 0.4957373408353568,
+    "chi2": 6.441512545952099,
+    "verdict": "consonant"
+   },
+   {
+    "band": "middle (z 0.5-1)",
+    "n": 19,
+    "mean": 0.11005422435854317,
+    "spread": 0.711543960336775,
+    "chi2": 9.84972805602715,
+    "verdict": "consonant"
+   },
+   {
+    "band": "far (z 1-2.5)",
+    "n": 14,
+    "mean": -0.2646148777563272,
+    "spread": 0.8590330007761671,
+    "chi2": 11.311422219335029,
+    "verdict": "consonant"
+   },
+   {
+    "band": "recombination",
+    "n": 1,
+    "mean": 0.02849912540654261,
+    "spread": 0.0,
+    "chi2": 0.0008122001489378424,
+    "verdict": "consonant"
+   },
+   {
+    "band": "first minutes",
+    "n": 2,
+    "mean": 0.9853396369109805,
+    "spread": 0.21391106548241157,
+    "chi2": 2.033304288007367,
+    "verdict": "consonant"
+   }
+  ],
+  "total_chi2": 30.509528616949805,
+  "n": 62,
+  "growth": [
+   [
+    "growth 6dFGS z0.067",
+    0.46
+   ],
+   [
+    "growth SDSS-MGS z0.15",
+    -0.26
+   ],
+   [
+    "growth GAMA z0.18",
+    1.04
+   ],
+   [
+    "growth GAMA z0.38",
+    0.35
+   ],
+   [
+    "growth BOSS z0.38",
+    -0.8
+   ],
+   [
+    "growth BOSS z0.51",
+    0.09
+   ],
+   [
+    "growth BOSS z0.61",
+    0.68
+   ],
+   [
+    "growth WiggleZ z0.44",
+    0.61
+   ],
+   [
+    "growth WiggleZ z0.6",
+    1.1
+   ],
+   [
+    "growth WiggleZ z0.73",
+    0.23
+   ],
+   [
+    "growth VIPERS z0.8",
+    -0.26
+   ],
+   [
+    "growth FastSound z1.4",
+    -0.78
+   ]
+  ]
+ }
+}

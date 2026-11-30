@@ -1097,3 +1097,14 @@ The field's thread (w0 -0.789, wa -0.355, inherited D1638): chi2 37.4 / 13 dof (
 BREATH over (omega_m, w0, wa), h fitted: chi2 7.2 at omega_m 0.1426, w0 -0.53, wa -1.37, h 0.645; every note within 1.5 sigma.
 Triangulation: DR2 + theta* put the dark-energy thread at (w0, wa) ~ (-0.53, -1.37), not at the inherited (-0.79, -0.36). G30 updated. (theta* only from the CMB,
 no full CMB likelihood; h low vs SH0ES - Hubble tension stays.)
+
+## C129 — growth notes and the interlace map (lock PREREG_C129_INTERLACE) (2026-11-30)
+U51: 12 independent f sigma8 points (growth ODE in the model's H(z), sigma8 normalised to Planck LCDM at z 1000) + lunar-ranging dG/dt (static thread: pull -0.9). Both IN.
+interlace.py: 62 notes on one redshift axis (33 chronometers, 13 DESI + theta*, 12 growth, BBN Y_p, N_eff, G drift), banded:
+ thread: total chi2 58.4; near and middle bands off-key one way (DESI notes), recombination +2.0 (theta*).
+ LCDM: 44.3; middle band (z 0.5-1) off-key one way.
+ breath point (C128): 30.5; every band consonant.
+Fair test (the 48 notes NOT used to find the breath point): thread 23.5, LCDM 23.6, breath 23.4 - indistinguishable; growth 5.3 / 5.8 / 4.9, chronometers 15.3 / 14.9 / 15.6.
+Reading: the notes interlace at z 0.5-1, where DESI, BOSS/WiggleZ growth and the chronometers overlap; that band is where the thread and LCDM go off-key
+and the breath point fixes it. The advantage comes from DESI + theta* alone; growth, chronometers, BBN, N_eff and G drift are consonant with all three
+(they cannot yet tell the models apart).
