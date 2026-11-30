@@ -38,11 +38,13 @@ def auto_dials(cand):
         else: out[k] = dict(key=k, box=box, force=(lambda kk: (lambda v_: {kk: v_}))(k), label=role)
     return out
 def lights(cand, f, over=False):
-    if over: L, *_ = S.spin(cand, over=f); return S.dedupe(L)
-    L, *_ = S.spin(cand, force=f); return S.dedupe(L)
+    try:
+        if over: L, *_ = S.spin(cand, over=f); return S.dedupe(L)
+        L, *_ = S.spin(cand, force=f); return S.dedupe(L)
+    except Exception as e: return {'CRASH:' + type(e).__name__: 'OUT'}   # C163: a setting outside a wheel's domain is a wall, not a crash of the breath
 def breathe(cand, name, n=17, D=None):
     D = D or DIALS[name]; g, d0, *_ = FD.wire(cand); c = float(D['centre']) if D.get('centre') is not None else float(d0.get(D['key'], WH.CFG['candidates'][cand]['field']['master'].get(D['key'], 1.0))); lo, hi = D['box']
-    ov = D.get('over', False); F = (lambda v: {D['key']: v}) if ov else D['force']; lights_ = lambda x: lights(cand, F(x), ov)
+    ov = D.get('over', False); F = (lambda v: {D['key']: v}) if (ov or not D.get('force')) else D['force']; lights_ = lambda x: lights(cand, F(x), ov)
     L0 = lights_(c); s0 = S.score(L0)
     probe = [x for x in ((lo, c - (hi - lo)/4, c + (hi - lo)/4, hi) if (lo <= 0 or hi/lo < 20) else (lo, c/3, c*3, hi)) if lo <= x <= hi]; pp = {x: lights_(x) for x in probe}
     if all(L == L0 for L in pp.values()):   # C158 pulse first: nothing on any wheel answers -> quiet dial, no breath needed

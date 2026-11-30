@@ -10,6 +10,7 @@ Every time a wheel fires, the run goes through five layers:
   L5 learning  stand-ins refit from stored runs, so accuracy grows as more real runs pile up
 Export: vocab.json, tokens.jsonl, stats.json, merges.json in CubeMind's format, checked by the same three pass rules
 (every record out, exact round trip, unique hashes)."""
+_L0 = {}   # C163: per-process result layer (unit, version, inputs) -> outputs
 import collections, hashlib, json, math, os, sqlite3, time
 import numpy as np
 import sympy as sp
@@ -183,10 +184,15 @@ def instrument(board, mem, epochs, verified=(), locks=None):
         ctx = dict(epoch=epochs.get(n.split()[0], '?'), status=board.status[n], verified=n in verified, lock=locks.get(n, ''), category=n.split()[0])
         def run(_n=n, _v=version, _fn=fn, _ctx=ctx, **kw):
             inputs = {k: float(v) for k, v in kw.items()}
+            k0 = (_n, _v, tuple(sorted(inputs.items())))   # C163 speed: in-process layer in front of the database (same key, same answer)
+            if k0 in _L0: return dict(_L0[k0])
             k, hit = mem.recall(_n, _v, inputs)
-            if hit is not None: return hit
+            if hit is not None:
+                if len(_L0) > 200000: _L0.clear()
+                _L0[k0] = hit; return dict(hit)
             t = time.time(); res = {a: float(b) for a, b in _fn(**kw).items()}; mem.record(_n, _v, inputs, res, time.time() - t, _ctx)
-            return res
+            if len(_L0) > 200000: _L0.clear()
+            _L0[k0] = res; return dict(res)
         ew = W.EngineWheel(n, ins, outs, run, dict(getattr(w, 'readings', {}), version=version)); ew._instrumented = True
         board.wheels[n] = ew
     return board

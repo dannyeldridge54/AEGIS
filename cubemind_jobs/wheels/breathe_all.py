@@ -9,15 +9,15 @@ REPO = '/home/claude/dannyeldridge54/aegis'; W = os.path.join(REPO, 'cubemind_jo
 def live_cands(): return [c for c, v in WH.CFG['candidates'].items() if 'field' in v and not v.get('superseded_by')]
 def _init():
     os.environ['LB_TRACK'] = os.environ.get('LB_TRACK', '') + f'_w{os.getpid()}'
-def _one(cand, name):
-    D = PB.auto_dials(cand)[name]
+def _one(cand, name, D=None):
+    D = PB.DIALS[name] if name in PB.DIALS else (D or PB.auto_dials(cand)[name])   # C163: the dial list is built once, not once per dial
     try: return name, PB.breathe(cand, name, D=D)
     except Exception as e: return name, dict(error=f'{type(e).__name__}: {e}', trace=traceback.format_exc()[-400:])
 def run(cand):
     dials = PB.auto_dials(cand); t0 = time.time()
     import multiprocessing as _mp
     with _mp.get_context('spawn').Pool(max(1, os.cpu_count() or 1), initializer=_init) as P:   # C162: fresh workers, each with its own cache (forked sqlite handles corrupt the file)                     # every dial pulsed at once (independent)
-        out = P.starmap(_one, [(cand, name) for name in dials])
+        out = P.starmap(_one, [(cand, name, None if name in PB.DIALS else {k: v for k, v in D_.items() if k != 'force'}) for name, D_ in dials.items()])
     for f in glob.glob('/tmp/wheel_lb_*_w*.sqlite*'):   # worker caches are throw-away
         try: os.remove(f)
         except OSError: pass

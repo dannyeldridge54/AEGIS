@@ -1426,3 +1426,6 @@ Profile of a spin: half in the dark-mirror QCD running (a 20 000-step walk), ~40
 - darkmirror: one-loop alpha_s^-1 is linear in ln mu between thresholds -> solved exactly segment by segment (agrees with the walk to 1e-4, the walk's own step error; control and
   D1646 7.40 reproduced), results cached. thread.E_of, the Higgs top coupling and the registry read are cached (registry keyed by file time, so a data change is picked up at once).
 - Counts unchanged (one-host 85/11/10, mirror 99/10/7); 14/14 controls PASS. Every stage built on spins (breath, knob fits, compass, scanner) speeds up the same way.
+C163 (cont.): an in-process result layer in front of the memory database (same key, same answer): a repeated spin 0.0009 s, a fresh one 0.005 s. The breath builds its dial list once
+per pass (was once per dial, 0.55 s each) and its workers start fresh. A full breath of one-host (48 dials and knobs, both directions) now takes 56 s.
+A setting outside a wheel's domain is now a wall in the breath, not a crash: W0 shows a SECOND island 4.35-5.83 besides 9.90-14.72 (walls U4 n_s, U39 r); g_s is pinned at 0.1187-0.1201.
