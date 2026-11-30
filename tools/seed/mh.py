@@ -19,7 +19,8 @@ def run(mu, l0=Y0[4]):
     y0 = Y0[:4] + [l0]; return solve_ivp(beta, (math.log(MT), math.log(mu)), y0, rtol=1e-10, atol=1e-12).y[:, -1]
 def lam_bdy(y, tb, c):
     gp, g, g3, yt, l = y; c2b = (1 - tb*tb)/(1 + tb*tb); xt = -c/tb
-    return (g*g + gp*gp)/4*c2b**2 + 3*yt**4/(8*math.pi**2)*(xt**2 - xt**4/12)
+    # D2638 (D2088a): consistent with lambda in m_h^2 = 2 lambda v^2 (Buttazzo); was /4 and /(8 pi^2) (factor-2 bug)
+    return (g*g + gp*gp)/8*c2b**2 + 3*yt**4/(16*math.pi**2)*(xt**2 - xt**4/12)
 if __name__ == '__main__':
     cross = math.exp(brentq(lambda t: run(math.exp(t))[4], math.log(1e6), math.log(1e15)))
     print('CONTROL lambda=0 crossing: %.2e GeV' % cross, 'PASS' if 3e8 <= cross <= 3e11 else 'FAIL')

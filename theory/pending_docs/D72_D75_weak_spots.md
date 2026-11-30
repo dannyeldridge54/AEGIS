@@ -29342,3 +29342,13 @@ U21 fold candidates (P^2, chi in {+-12, +-16, +-18, +-20}, Hodge known): 6. All 
   0e52f78c5ce6 chi 18 (36,27); 63dba0b6e40c chi -18 (27,36) — this is its MIRROR pair, both in the index;
   e300b44ea36f chi 12 (21,15); 59cd5a95d4a1 chi 12 (25,19); 32f5f6907df9 chi -12 (25,31); 05c6de9d77f1 chi -12 (33,39).
 Empty wheels (OPEN, each with its need): U2 species-scale derivation; U5 beta from K(T_b,X); U12 magnetised-D7 Kahler metric; U15 del Pezzo hidden stack; U16 family corrections; U18 dark-energy carrier; U21 layer 3 (MSSM stack room).
+
+## D2638 = D2088a (correction, low-scale era) — the Higgs boundary convention fixed: tan beta for m_h = 125.1 at M_S 124-156 TeV is 3.2-3.3, not 1.9
+Lock PREREG_D2638.
+ - V1 (tool as written, /4) reproduces D2088: 1.90-1.93.
+ - V2 (consistent /8, /16pi^2): 3.17-3.33 (band 2.82-3.84).
+ - V3 (V2 at 1-loop): 2.74-2.88.
+ So V1 is SPLIT from V2/V3 by the factor-2 bug.
+Re-scored against D2087's tan beta: 145 TeV (3.0) is now INSIDE the V2 band [2.86, 3.69]; 124 TeV (1.5) and 156 TeV (4.0) are outside.
+The corrected low-scale match is better than D2088 stated.
+v6 no longer uses that scale (U9 window 2.7e12-9.9e14), so this corrects the historical record only. tools/seed/mh.py: lam_bdy is to be fixed to the consistent form (V2) for any future use.
