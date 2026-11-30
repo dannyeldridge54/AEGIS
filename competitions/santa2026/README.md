@@ -21,3 +21,4 @@ Largest prime factor share of bits: shared 0.51, mixed 0.53 vs ~0.62 for random 
 - tick 3 setup shrink: lighter setups (32-38 registers) worse overall (+0.6%) but -1.0% on multiplicative; v11 now adds them only for puzzles with targets < 2^42
 - v11 (anchors=3, extra HC, smooth spoke, lighter setups for small puzzles) beam 32: 227,019; net (v1,v2,v4,v7,v11) 226,934; polished 226,493
 - v13 = v11 + addends from any register (r_all): practice sample 11,454 vs v11 w32 11,617 (-1.4%; independent -2.0%); beam 64 alone -0.18%. Full scored run started.
+- v13 scored 223,899; net (v1,v2,v4,v7,v11,v13) 223,860; polished 223,453 (delivered santa2026_submission_v13net.csv)
