@@ -1,0 +1,926 @@
+[
+ {
+  "hash": "02f1ef1c1c85",
+  "O7": "x0",
+  "weights": [
+   5,
+   5,
+   14,
+   12,
+   4
+  ],
+  "hodge": [
+   32,
+   20
+  ],
+  "nontoric": 16,
+  "room": 6.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "02f1ef1c1c85",
+  "O7": "x2",
+  "weights": [
+   5,
+   5,
+   14,
+   12,
+   4
+  ],
+  "hodge": [
+   32,
+   20
+  ],
+  "nontoric": 16,
+  "room": 12.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "084cfcc067e4",
+  "O7": "x0",
+  "weights": [
+   15,
+   15,
+   8,
+   12,
+   10
+  ],
+  "hodge": [
+   29,
+   17
+  ],
+  "nontoric": 13,
+  "room": 6.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "084cfcc067e4",
+  "O7": "x2",
+  "weights": [
+   15,
+   15,
+   8,
+   12,
+   10
+  ],
+  "hodge": [
+   29,
+   17
+  ],
+  "nontoric": 13,
+  "room": 59.0,
+  "n_models": 2,
+  "best": {
+   "U4": 1,
+   "SpL": 9,
+   "SpR": 7,
+   "curve": [
+    "irr",
+    2
+   ],
+   "budget": 28.0
+  },
+  "headroom": 31.0,
+  "PASS2": true
+ },
+ {
+  "hash": "0a8255ca471e",
+  "O7": "x0",
+  "weights": [
+   10,
+   12,
+   5,
+   27,
+   18
+  ],
+  "hodge": [
+   27,
+   15
+  ],
+  "nontoric": 1,
+  "room": 6.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "18c598f72c25",
+  "O7": "x2",
+  "weights": [
+   33,
+   6,
+   16,
+   8,
+   9
+  ],
+  "hodge": [
+   38,
+   26
+  ],
+  "nontoric": 9,
+  "room": -8.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "1eb6d54e99e5",
+  "O7": "x2",
+  "weights": [
+   27,
+   6,
+   5,
+   10,
+   12
+  ],
+  "hodge": [
+   33,
+   21
+  ],
+  "nontoric": 14,
+  "room": 31.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "41fe58b3c5aa",
+  "O7": "x0",
+  "weights": [
+   7,
+   7,
+   4,
+   18,
+   6
+  ],
+  "hodge": [
+   33,
+   21
+  ],
+  "nontoric": 17,
+  "room": 6.0,
+  "n_models": 1,
+  "best": {
+   "U4": 6,
+   "SpL": 13,
+   "SpR": 16,
+   "curve": [
+    "P1s",
+    6
+   ],
+   "budget": 6.0
+  },
+  "headroom": 0.0,
+  "PASS2": true
+ },
+ {
+  "hash": "41fe58b3c5aa",
+  "O7": "x2",
+  "weights": [
+   7,
+   7,
+   4,
+   18,
+   6
+  ],
+  "hodge": [
+   33,
+   21
+  ],
+  "nontoric": 17,
+  "room": -25.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "4fceffa78421",
+  "O7": "x3",
+  "weights": [
+   21,
+   6,
+   5,
+   8,
+   8
+  ],
+  "hodge": [
+   33,
+   21
+  ],
+  "nontoric": 15,
+  "room": -1.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "69aa84e610c1",
+  "O7": "x0",
+  "weights": [
+   7,
+   28,
+   13,
+   8,
+   56
+  ],
+  "hodge": [
+   38,
+   26
+  ],
+  "nontoric": 11,
+  "room": 17.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "69aa84e610c1",
+  "O7": "x2",
+  "weights": [
+   7,
+   28,
+   13,
+   8,
+   56
+  ],
+  "hodge": [
+   38,
+   26
+  ],
+  "nontoric": 11,
+  "room": 31.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "6c15f5777cb8",
+  "O7": "x0",
+  "weights": [
+   33,
+   66,
+   10,
+   12,
+   11
+  ],
+  "hodge": [
+   39,
+   27
+  ],
+  "nontoric": 10,
+  "room": 9.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "6c15f5777cb8",
+  "O7": "x2",
+  "weights": [
+   33,
+   66,
+   10,
+   12,
+   11
+  ],
+  "hodge": [
+   39,
+   27
+  ],
+  "nontoric": 10,
+  "room": 59.0,
+  "n_models": 2,
+  "best": {
+   "U4": 1,
+   "SpL": 5,
+   "SpR": 2,
+   "curve": [
+    "irr",
+    5
+   ],
+   "budget": 24.0
+  },
+  "headroom": 35.0,
+  "PASS2": true
+ },
+ {
+  "hash": "6c564a0f9918",
+  "O7": "x0",
+  "weights": [
+   9,
+   30,
+   11,
+   10,
+   60
+  ],
+  "hodge": [
+   38,
+   26
+  ],
+  "nontoric": 9,
+  "room": 59.0,
+  "n_models": 2,
+  "best": {
+   "U4": 7,
+   "SpL": 10,
+   "SpR": 3,
+   "curve": [
+    "P1s",
+    2
+   ],
+   "budget": 26.0
+  },
+  "headroom": 33.0,
+  "PASS2": true
+ },
+ {
+  "hash": "6c564a0f9918",
+  "O7": "x4",
+  "weights": [
+   9,
+   30,
+   11,
+   10,
+   60
+  ],
+  "hodge": [
+   38,
+   26
+  ],
+  "nontoric": 9,
+  "room": 108.0,
+  "n_models": 4,
+  "best": {
+   "U4": 17,
+   "SpL": 21,
+   "SpR": 31,
+   "curve": [
+    "P1s",
+    2
+   ],
+   "budget": 13.0
+  },
+  "headroom": 95.0,
+  "PASS2": true
+ },
+ {
+  "hash": "89c977cfd5da",
+  "O7": "x2",
+  "weights": [
+   5,
+   8,
+   7,
+   20,
+   8
+  ],
+  "hodge": [
+   29,
+   17
+  ],
+  "nontoric": 10,
+  "room": -39.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "9be7f79a6c20",
+  "O7": "x0",
+  "weights": [
+   24,
+   24,
+   7,
+   9,
+   8
+  ],
+  "hodge": [
+   34,
+   22
+  ],
+  "nontoric": 14,
+  "room": 33.0,
+  "n_models": 2,
+  "best": {
+   "U4": 20,
+   "SpL": 21,
+   "SpR": 19,
+   "curve": [
+    "P1s",
+    3
+   ],
+   "budget": 15.0
+  },
+  "headroom": 18.0,
+  "PASS2": true
+ },
+ {
+  "hash": "9be7f79a6c20",
+  "O7": "x4",
+  "weights": [
+   24,
+   24,
+   7,
+   9,
+   8
+  ],
+  "hodge": [
+   34,
+   22
+  ],
+  "nontoric": 14,
+  "room": -32.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "a33147d49be7",
+  "O7": "x2",
+  "weights": [
+   21,
+   14,
+   15,
+   20,
+   70
+  ],
+  "hodge": [
+   32,
+   20
+  ],
+  "nontoric": 3,
+  "room": 10.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "a6119dcda2dc",
+  "O7": "x0",
+  "weights": [
+   19,
+   12,
+   18,
+   63,
+   14
+  ],
+  "hodge": [
+   26,
+   14
+  ],
+  "nontoric": 2,
+  "room": 24.0,
+  "n_models": 1,
+  "best": {
+   "U4": 9,
+   "SpL": 13,
+   "SpR": 16,
+   "curve": [
+    "P1s",
+    3
+   ],
+   "budget": 12.0
+  },
+  "headroom": 12.0,
+  "PASS2": true
+ },
+ {
+  "hash": "b4eb2133cf50",
+  "O7": "x0",
+  "weights": [
+   15,
+   12,
+   5,
+   32,
+   8
+  ],
+  "hodge": [
+   32,
+   20
+  ],
+  "nontoric": 2,
+  "room": 6.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "ba62db3455d4",
+  "O7": "x0",
+  "weights": [
+   15,
+   60,
+   11,
+   10,
+   24
+  ],
+  "hodge": [
+   29,
+   17
+  ],
+  "nontoric": 6,
+  "room": -18.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "ba62db3455d4",
+  "O7": "x2",
+  "weights": [
+   15,
+   60,
+   11,
+   10,
+   24
+  ],
+  "hodge": [
+   29,
+   17
+  ],
+  "nontoric": 6,
+  "room": 59.0,
+  "n_models": 6,
+  "best": {
+   "U4": 6,
+   "SpL": 1,
+   "SpR": 26,
+   "curve": [
+    "P1s",
+    2
+   ],
+   "budget": 9.0
+  },
+  "headroom": 50.0,
+  "PASS2": true
+ },
+ {
+  "hash": "c0cb932e7d16",
+  "O7": "x3",
+  "weights": [
+   25,
+   8,
+   36,
+   27,
+   12
+  ],
+  "hodge": [
+   32,
+   20
+  ],
+  "nontoric": 6,
+  "room": -18.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "c6330e4f427f",
+  "O7": "x1",
+  "weights": [
+   20,
+   20,
+   9,
+   6,
+   5
+  ],
+  "hodge": [
+   34,
+   22
+  ],
+  "nontoric": 16,
+  "room": 33.0,
+  "n_models": 4,
+  "best": {
+   "U4": 9,
+   "SpL": 15,
+   "SpR": 14,
+   "curve": [
+    "P1s",
+    3
+   ],
+   "budget": 18.0
+  },
+  "headroom": 15.0,
+  "PASS2": true
+ },
+ {
+  "hash": "c6330e4f427f",
+  "O7": "x4",
+  "weights": [
+   20,
+   20,
+   9,
+   6,
+   5
+  ],
+  "hodge": [
+   34,
+   22
+  ],
+  "nontoric": 16,
+  "room": -67.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "c74a794f2c84",
+  "O7": "x1",
+  "weights": [
+   12,
+   48,
+   17,
+   11,
+   8
+  ],
+  "hodge": [
+   29,
+   17
+  ],
+  "nontoric": 6,
+  "room": 71.0,
+  "n_models": 8,
+  "best": {
+   "U4": 7,
+   "SpL": 14,
+   "SpR": 8,
+   "curve": [
+    "P1s",
+    2
+   ],
+   "budget": 12.0
+  },
+  "headroom": 59.0,
+  "PASS2": true
+ },
+ {
+  "hash": "cc3099cdf770",
+  "O7": "x3",
+  "weights": [
+   14,
+   21,
+   15,
+   50,
+   5
+  ],
+  "hodge": [
+   41,
+   29
+  ],
+  "nontoric": 3,
+  "room": 70.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "d41d93e6ced7",
+  "O7": "x1",
+  "weights": [
+   7,
+   63,
+   11,
+   27,
+   18
+  ],
+  "hodge": [
+   29,
+   23
+  ],
+  "nontoric": 3,
+  "room": 36.0,
+  "n_models": 2,
+  "best": {
+   "U4": 7,
+   "SpL": 20,
+   "SpR": 27,
+   "curve": [
+    "P1s",
+    2
+   ],
+   "budget": 14.0
+  },
+  "headroom": 22.0,
+  "PASS2": true
+ },
+ {
+  "hash": "d7141c5b52c9",
+  "O7": "x3",
+  "weights": [
+   18,
+   4,
+   5,
+   5,
+   8
+  ],
+  "hodge": [
+   31,
+   23
+  ],
+  "nontoric": 18,
+  "room": 6.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "d730870e5a19",
+  "O7": "x1",
+  "weights": [
+   9,
+   54,
+   25,
+   8,
+   12
+  ],
+  "hodge": [
+   30,
+   18
+  ],
+  "nontoric": 6,
+  "room": 43.0,
+  "n_models": 1,
+  "best": {
+   "U4": 6,
+   "SpL": 2,
+   "SpR": 26,
+   "curve": [
+    "P1s",
+    2
+   ],
+   "budget": 14.0
+  },
+  "headroom": 29.0,
+  "PASS2": true
+ },
+ {
+  "hash": "db7872918577",
+  "O7": "x2",
+  "weights": [
+   17,
+   7,
+   63,
+   21,
+   18
+  ],
+  "hodge": [
+   32,
+   26
+  ],
+  "nontoric": 6,
+  "room": 84.0,
+  "n_models": 1,
+  "best": {
+   "U4": 9,
+   "SpL": 3,
+   "SpR": 20,
+   "curve": [
+    "P1s",
+    2
+   ],
+   "budget": 17.5
+  },
+  "headroom": 66.5,
+  "PASS2": true
+ },
+ {
+  "hash": "e1d9118b0622",
+  "O7": "x2",
+  "weights": [
+   23,
+   5,
+   60,
+   20,
+   12
+  ],
+  "hodge": [
+   39,
+   27
+  ],
+  "nontoric": 10,
+  "room": 129.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "e1d9118b0622",
+  "O7": "x4",
+  "weights": [
+   23,
+   5,
+   60,
+   20,
+   12
+  ],
+  "hodge": [
+   39,
+   27
+  ],
+  "nontoric": 10,
+  "room": 3.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "e82797ccd34c",
+  "O7": "x1",
+  "weights": [
+   9,
+   18,
+   17,
+   4,
+   24
+  ],
+  "hodge": [
+   28,
+   16
+  ],
+  "nontoric": 11,
+  "room": -8.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "f3bb510d7d6a",
+  "O7": "x0",
+  "weights": [
+   25,
+   10,
+   9,
+   11,
+   55
+  ],
+  "hodge": [
+   29,
+   19
+  ],
+  "nontoric": 5,
+  "room": -67.0,
+  "n_models": 0,
+  "best": null,
+  "headroom": null,
+  "PASS2": false
+ },
+ {
+  "hash": "fbfa7d4cccaa",
+  "O7": "x3",
+  "weights": [
+   13,
+   17,
+   6,
+   54,
+   18
+  ],
+  "hodge": [
+   32,
+   26
+  ],
+  "nontoric": 6,
+  "room": 84.0,
+  "n_models": 3,
+  "best": {
+   "U4": 11,
+   "SpL": 20,
+   "SpR": 13,
+   "curve": [
+    "P1s",
+    2
+   ],
+   "budget": 11.5
+  },
+  "headroom": 72.5,
+  "PASS2": true
+ }
+]

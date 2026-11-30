@@ -636,3 +636,10 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
 - **Verdict:** f3bb opens the budget (85) and Sp stacks, but Pati–Salam -> SM breaking is still blocked: the elliptic curve carries no pair, and the reducible placement has the wrong parity.
   - On both folds the obstruction to the SM is the same: no vector-like (4,1,2) where the families live.
 - Files: c65a–h.py, C65_f3bb_toric.json, C65_f3bb_wheel.json, C65_f3bb_PS_big.json, C65_f3bb_PS_mitm*.json.
+
+## C66 — fold-library screen for an SM-reachable Pati–Salam (exploratory; no prereg; toric ring only)
+- Stage 1 (structural gates: spin divisors, breaking-capable curve, n_L/n_R parity) over 69 folds / 113 O7 choices: 77 pass (33 folds), 0 errors.
+- Stage 2 (actual U(4) flux with I_S = 0, F^2 < 0, n_L = +-3 and n_R = -+3; D-term solved in the toric curve cone; budget <= room) leaves 24 fold/O7 choices on **17 folds**.
+  - Leads by headroom: 6c564a0f9918 (room 108, budget 13), 6c15f5777cb8 (108 / 21), fbfa7d4cccaa (84 / 11.5), ba62db3455d4 and c74a794f2c84 (71 / 12), 89c977cfd5da (59 / 4, a 6-component curve), 4fceffa78421 (57 / 3, a 6-component curve).
+- **Caveat, the next gate:** a breaking curve made of n disjoint P1 copies receives equal degrees from toric (pulled-back) flux, so it gives no vector-like pair. Unequal degrees per component need the non-toric copy classes, which needs each lead's refined ring through fold_wheel (clusters, pairing, h11_-, h21_-).
+  - Bulk flux is not yet subtracted (h21_- per fold unknown).
