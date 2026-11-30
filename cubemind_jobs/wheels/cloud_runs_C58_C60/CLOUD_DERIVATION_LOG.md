@@ -1343,3 +1343,4 @@ The dark copy matches it only if the two points' soft terms agree to that precis
 S8_DESY6 = 0.789 +- 0.012 (DES Y6 3x2pt, LCDM; arXiv 2601.14559, Jan 2026) added; U48:lensing_S8_DES now reads the newest DES (Y3 0.776 +- 0.017 kept on record).
 The heavy dark atoms of C151-C153 recombine early, so they give no suppression: S8 = 0.832, 3.6 sigma above DES Y6 (was 3.3 vs Y3) and on Planck. Light OUT before and after.
 The paper itself puts DES Y6 vs Planck+ACT+SPT at 2.6 sigma in S8 alone. The lensing wall is therefore the generic LCDM S8 difference, not something the dark wall adds or removes now.
+Fix (same commit series): the C154 edit put a comment in front of the Planck S8 lens on the same line and silenced it (IN 95->94 caught at respin); moved the comment to line end. Counts back to 95/11/7 and 81/12/9.
