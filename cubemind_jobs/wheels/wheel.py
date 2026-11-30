@@ -28,7 +28,15 @@ CFG = json.load(open(os.path.join(HERE, 'wheel_config.json')))
 sys.path.insert(0, HERE)
 
 def _board():
-    os.environ.setdefault('LB_MEM', '/tmp/wheel_lb.sqlite'); cwd = os.getcwd(); os.chdir(REPO)
+    # C138: memory keyed to a fingerprint of every data file and lens module the board reads, so a data or code change can never replay a stale result
+    import hashlib, glob as _g
+    fp = hashlib.sha1()
+    for f in sorted([os.path.join(HERE, 'data_registry.json'), os.path.join(HERE, 'wheel_config.json')] + _g.glob(os.path.join(HERE, '*.py')) + _g.glob(os.path.join(HERE, 'cloud_runs', 'C1*.json'))):
+        if '_pre_' in f: continue
+        try: fp.update(open(f, 'rb').read())
+        except Exception: pass
+    if not os.environ.get('LB_MEM_FIXED'): os.environ['LB_MEM'] = f'/tmp/wheel_lb_{fp.hexdigest()[:16]}.sqlite'
+    cwd = os.getcwd(); os.chdir(REPO)
     g = {'__file__': os.path.join(HERE, 'live_board.py'), '__name__': 'lb'}
     with contextlib.redirect_stdout(io.StringIO()): exec(open(os.path.join(HERE, 'live_board.py')).read(), g)
     os.chdir(cwd); return g

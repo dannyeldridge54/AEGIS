@@ -317,7 +317,7 @@ def u40(M_PS, M_s_in, H_INF, quiver_singlets, m32, Vol, w0_thread=-0.789):
     MR = M_PS**2/max(M_s_in, 1.0); mnu = 172.6**2/MR; rmax = 2*(M_PS/3)**2/(math.pi**2*2.1e-9*2.435e18**2)
     # C111 inverse seesaw: nu_R pairs with the 77 singlet S through <H(4,1,2)> ~ M_PS; S gets a Majorana mass mu at the unsequestered bulk-D7 soft scale m32/sqrt(Vol)
     mu = m32/math.sqrt(Vol); m3 = 172.6**2*mu/M_PS**2*1e9   # eV
-    R = json.load(open(os.path.join(HERE, 'data_registry.json'))); smax = R['sum_mnu_95'][0] if abs(w0_thread + 1) < 1e-9 else R['sum_mnu_95_w0wa'][0]; ssum = m3 + 0.0086   # C132: the limit depends on the dark energy the field carries (DESI DR2: 0.064 LCDM, 0.16 w0wa)   # normal ordering: m3 + m2 (m1 ~ 0)
+    R = json.load(open(os.path.join(HERE, 'data_registry.json'))); smax = R['sum_mnu_95'][0] if abs(w0_thread + 1) < 0.02 else R['sum_mnu_95_w0wa'][0]; ssum = m3 + 0.0086   # C138: evolving only if |w0 + 1| > 0.02; normal ordering m3 + m2 (m1 ~ 0)
     return dict(M_R_PSvev=MR, m_nu_PSvev_eV=mnu*1e9, r_max_monopole=rmax, mu_S=mu, m3_inverse_eV=m3, sum_mnu_eV=ssum,
                 light_nu_PSvev=L['IN'] if mnu*1e9 < 0.12 else L['OUT'], light_nu_inverse=((L['IN'] if (0.03 <= m3 and ssum <= smax) else L['EDGE']) if quiver_singlets >= 0.5 else L['OUT']),
                 light_mono_r=L['IN'] if H_INF <= M_PS/3 else L['EDGE'])

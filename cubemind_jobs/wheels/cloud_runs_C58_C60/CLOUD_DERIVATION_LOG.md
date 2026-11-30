@@ -1193,3 +1193,14 @@ Each sector couples to ONE Higgs (the arrow from its own node), so its two masse
 Verdict: at every del Pezzo point checked (Z3, dP1, dP3) the cubic superpotential cannot make the hierarchy; it needs quartic terms with a blow-up VEV
 (Phi/Lambda, the r of the M5 fit) and D7/non-perturbative states for the lightest family. Leptons: the only U2-U1 arrows are the three Higgs candidates, so
 lepton doublets and e_R must come from D7 states. New goalposts G48 (quartic terms), G49 (leptons). dpsuper.py superseded (its control gap closed).
+
+## C138 — gap sweep 3: stale memory found and fixed; correction to C136 (2026-11-30)
+X stale memory (integrity bug): changing a registry value read inside a lens (bottle neutron lifetime 877.75 -> 900 s) did NOT change the lens - the wheel memory
+replayed the stored output, keyed only on dial inputs. Fix (wheel.py _board): the memory file is keyed to a fingerprint of the registry, config, every wheel
+module and the C1xx result files; a data or code change starts a fresh memory. Retest: lens goes IN -> OUT -> IN with the change and its undo. Every candidate
+respun from clean memory: quiver_mirror 85 / 16 / 7 unchanged (earlier counts stand).
+CORRECTION to C136: "Sound lens U50 IN" was wrong - with the thread at its cosmological-constant end U50 is EDGE (chi2 24.0 over 13 dof = 1.85, EDGE band).
+U40 fix: the neutrino-sum limit switched to the loose w0wa value whenever w0 != -1 exactly; now only if |w0 + 1| > 0.02. On quiver_mirror the strings give
+m3 = 0.0486 eV, sum 0.057 eV < 0.064 (LCDM limit): IN on its own (G09 tension closed by g_s = 0.12). New flag: m3 is 3% below sqrt(dm31^2) = 0.0503 eV.
+Other sweep findings (registered as gaps): one-geometry mismatch of quiver_mirror; double counting (N_eff x3, Y_p x2, D/H x2); PREREG_D633 hash mismatch
+(older branch, left untouched); 44 older locks without hashes (none in this branch); superseded candidates still on the inherited thread.
