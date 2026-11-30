@@ -1,0 +1,23 @@
+{
+ "note": "Potter's Wheel parameters. Candidates carry the dials a fold sets on the live board; compass lists the dials turned (A centre-out, B reversed); layers are wheel sets read in order.",
+ "candidates": {
+  "fold45": {"fold": "w1-3-6-13-22d45:x4", "model": "U4@D5 x Sp(1)L@D4 x Sp(1)R@D3",
+   "dials": {"chi": 168, "Vol": 143850.0, "M_PS": 6.31e6, "fold_room_whitney": 683.0, "fold_h21m": 66.0, "fold_tadpole": 604.9, "ps_vectorlike": 1.0,
+             "Y_massless_clean": 1.0, "lib_stage4_survivors": 1.0, "lib_pairs_closed": 77.0, "ps_baryon_protected": 1.0, "ps_coupling_match": 1.0,
+             "higgs_genus": 7.0, "higgs_parity": -1.0, "hidden_clean_n": 5.0, "kin_mix_tree_zero": 1.0, "fS_fold_over_v6": -1.0, "hidden_tau_max": 0.5,
+             "thread_on_visible": 1.0, "dark_slot_decoupled": 0.0, "dark_slot_portal": 2.0, "m_dark_glueball": 9.6e12, "yukawa_points": 2.0,
+             "MR_mechanism": 1.0, "dark_abund_lo": 43.0, "dark_abund_hi": 2.2e4, "vol_balance_max": 0.415, "Omega_mono_in": 1e-20}}
+ },
+ "compass": [
+  {"dial": "Vol", "values": [1.0e4, 1.0e5, 1.0e6]},
+  {"dial": "M_PS", "values": [2.0e6, 6.3e6, 1.0e9, 1.0e13]},
+  {"dial": "T_rh", "values": [7.7e8, 3.9e9]},
+  {"dial": "c_H", "values": [0.0, 0.2, 1.0]}
+ ],
+ "layers": {
+  "geometry": ["U26", "U27", "U30", "U31", "U35"],
+  "particles": ["U12", "U12t", "U12h", "U13", "U23", "U28", "U32", "U34"],
+  "dark": ["U22", "U24", "U33"],
+  "cosmology": ["U4", "U5", "U13w", "U18", "U19", "U29"]
+ }
+}
