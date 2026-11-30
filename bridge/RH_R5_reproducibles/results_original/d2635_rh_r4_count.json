@@ -1,0 +1,11 @@
+{
+ "T": 100.0,
+ "V1_on_line": 75,
+ "V2_total": 75,
+ "N_zeta": 29,
+ "N_L_arg": 45.99999999999981,
+ "V3_smooth": 74.61464480295368,
+ "all_on_line": true,
+ "verdict": "PASS",
+ "lock": "PREREG_D2635_RH_R4_COUNT"
+}

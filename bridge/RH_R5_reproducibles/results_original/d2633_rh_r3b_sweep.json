@@ -1,0 +1,138 @@
+{
+ "rows": [
+  {
+   "tau": "arc0",
+   "tx": -0.4999999999999998,
+   "ty": 0.8660254037844387,
+   "V1_signs_005": 11,
+   "V2_signs_0025": 11,
+   "V3_arg_total": 11.0,
+   "on_line": 11,
+   "off_line": 0,
+   "spotcheck_rel": 1.1276295497293047e-20
+  },
+  {
+   "tau": "arc1",
+   "tx": -0.42261826174069933,
+   "ty": 0.90630778703665,
+   "V1_signs_005": 12,
+   "V2_signs_0025": 12,
+   "V3_arg_total": 12.0,
+   "on_line": 12,
+   "off_line": 0,
+   "spotcheck_rel": 6.659338388102158e-21
+  },
+  {
+   "tau": "arc2",
+   "tx": -0.3420201433256687,
+   "ty": 0.9396926207859084,
+   "V1_signs_005": 12,
+   "V2_signs_0025": 12,
+   "V3_arg_total": 13.0,
+   "on_line": 12,
+   "off_line": 1,
+   "spotcheck_rel": 1.2307188819613147e-20
+  },
+  {
+   "tau": "arc3",
+   "tx": -0.25881904510252085,
+   "ty": 0.9659258262890683,
+   "V1_signs_005": 11,
+   "V2_signs_0025": 11,
+   "V3_arg_total": 13.0,
+   "on_line": 11,
+   "off_line": 2,
+   "spotcheck_rel": 5.228884800967314e-21
+  },
+  {
+   "tau": "arc4",
+   "tx": -0.1736481776669303,
+   "ty": 0.984807753012208,
+   "V1_signs_005": 11,
+   "V2_signs_0025": 11,
+   "V3_arg_total": 13.0,
+   "on_line": 11,
+   "off_line": 2,
+   "spotcheck_rel": 1.8348376831407945e-20
+  },
+  {
+   "tau": "arc5",
+   "tx": -0.08715574274765824,
+   "ty": 0.9961946980917455,
+   "V1_signs_005": 13,
+   "V2_signs_0025": 13,
+   "V3_arg_total": 13.0,
+   "on_line": 13,
+   "off_line": 0,
+   "spotcheck_rel": 8.500769609190364e-21
+  },
+  {
+   "tau": "arc6",
+   "tx": 6.123233995736766e-17,
+   "ty": 1.0,
+   "V1_signs_005": 13,
+   "V2_signs_0025": 13,
+   "V3_arg_total": 13.0,
+   "on_line": 13,
+   "off_line": 0,
+   "spotcheck_rel": 8.98338542366689e-21
+  },
+  {
+   "tau": "axis1.25",
+   "tx": 0.0,
+   "ty": 1.25,
+   "V1_signs_005": 9,
+   "V2_signs_0025": 9,
+   "V3_arg_total": 15.0,
+   "on_line": 9,
+   "off_line": 6,
+   "spotcheck_rel": 1.0434873523622567e-20
+  },
+  {
+   "tau": "axis1.5",
+   "tx": 0.0,
+   "ty": 1.5,
+   "V1_signs_005": 11,
+   "V2_signs_0025": 11,
+   "V3_arg_total": 17.0,
+   "on_line": 11,
+   "off_line": 6,
+   "spotcheck_rel": 3.927094252802463e-20
+  },
+  {
+   "tau": "axis2.0",
+   "tx": 0.0,
+   "ty": 2.0,
+   "V1_signs_005": 20,
+   "V2_signs_0025": 18,
+   "V3_arg_total": 20.0,
+   "on_line": 19,
+   "off_line": 1,
+   "spotcheck_rel": 5.3605890784092664e-20
+  },
+  {
+   "tau": "axis3.0",
+   "tx": 0.0,
+   "ty": 3.0,
+   "V1_signs_005": 20,
+   "V2_signs_0025": 20,
+   "V3_arg_total": 22.0,
+   "on_line": 20,
+   "off_line": 2,
+   "spotcheck_rel": 2.02874916182578e-20
+  }
+ ],
+ "first_off_line": {
+  "tau": "arc2",
+  "tx": -0.3420201433256687,
+  "ty": 0.9396926207859084,
+  "V1_signs_005": 12,
+  "V2_signs_0025": 12,
+  "V3_arg_total": 13.0,
+  "on_line": 12,
+  "off_line": 1,
+  "spotcheck_rel": 1.2307188819613147e-20
+ },
+ "verdict": "OFF-LINE ZEROS FOUND",
+ "lock": "PREREG_D2633_RH_SWEEP_FIT_GEOM"
+}
