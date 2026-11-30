@@ -16,3 +16,4 @@ Next: deltas from any kept earlier target, smarter tables (include seeds, non-co
 ## Pattern scan (29 Nov 2026), target pairs with a hidden small-ratio relation (excess > 12 bits)
 independent 0.30% (null control) | mixed 2.0% | shared 7.2% | multiplicative 7.9% | scored set 4.85%
 Largest prime factor share of bits: shared 0.51, mixed 0.53 vs ~0.62 for random integers (smoother -> built from products).
+- v7 beam 32 on scored set: 231,208; net (v1,v2,v4,v7) 230,594; after polish 230,358 (-14.6% vs baseline-era v2 269,707)
