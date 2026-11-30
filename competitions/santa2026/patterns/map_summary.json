@@ -1,0 +1,56 @@
+{
+ "classifier": "kNN k=7 on z-scored markers bits,lim_bits,link_share,hidden_x,lpf_med,lpf_low,gap_med,near_dup,seeds",
+ "practice_loo_accuracy": 0.799,
+ "types": {
+  "independent": {
+   "puzzles": 232,
+   "mean_conf": 0.88,
+   "cost_total": 77161,
+   "cost_per_target": 11.56,
+   "hidden_x_ge3": 0.0,
+   "link_share": 0.0017,
+   "lpf_med": 0.617,
+   "bits": 47.5
+  },
+  "mixed": {
+   "puzzles": 210,
+   "mean_conf": 0.68,
+   "cost_total": 61455,
+   "cost_per_target": 10.16,
+   "hidden_x_ge3": 0.329,
+   "link_share": 0.014,
+   "lpf_med": 0.609,
+   "bits": 51.4
+  },
+  "multiplicative": {
+   "puzzles": 336,
+   "mean_conf": 0.71,
+   "cost_total": 57220,
+   "cost_per_target": 6.95,
+   "hidden_x_ge3": 0.045,
+   "link_share": 0.0055,
+   "lpf_med": 0.548,
+   "bits": 36.4
+  },
+  "shared": {
+   "puzzles": 206,
+   "mean_conf": 0.8,
+   "cost_total": 52331,
+   "cost_per_target": 8.86,
+   "hidden_x_ge3": 0.83,
+   "link_share": 0.0548,
+   "lpf_med": 0.562,
+   "bits": 49.8
+  },
+  "tiny": {
+   "puzzles": 16,
+   "mean_conf": 1.0,
+   "cost_total": 57,
+   "cost_per_target": 1.27,
+   "hidden_x_ge3": 0.0,
+   "link_share": 0.0,
+   "lpf_med": 0.613,
+   "bits": 2.9
+  }
+ }
+}
