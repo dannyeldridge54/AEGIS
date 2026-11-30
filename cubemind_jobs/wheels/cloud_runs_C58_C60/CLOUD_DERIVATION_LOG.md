@@ -917,3 +917,13 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   tan beta 1.3 from m_h, stability IN, EWSB IN: G07 (SUSY vs Higgs) IN. Board 54 IN / 28 EDGE / 4 OUT; OUT: neutrino mass (E3 rule carried over - to redo for the quiver),
   theta12 (TM1 ring), monopole/PS-scale items per below. Most EDGE are global-embedding unknowns (the CY hosting the Z_3 point: chi_eff ~ 69 needed for n_s, room, flux).
 - Monopoles: M_PS/H_inf = 1.5, breaking after inflation -> Kibble relic overcloses; needs c_H >= 0.2 (breaking during inflation) - the old c_H item is back.
+
+## C110 (30 Nov 2026) — sequence run: inflation thread tied, global hosts for the quiver, neutrino and monopole units
+- Inflation-scale thread tied: U39 reads the board's H_INF (5.0e12 -> r 4e-4) unless a branch sets r (fibre). One thread now.
+- U40 quiver extras: PS-VEV Majorana mass M_R = M_PS^2/M_s = 5.8e9 GeV -> m_nu = m_t^2/M_R ~ 5 keV: OUT. Inverse seesaw with 77-sector singlets available: EDGE.
+  Monopoles: PS must break during inflation -> H_inf <= M_PS/3 = 2.5e12 GeV -> r <= 1.0e-4 (quiver PREDICTION; the record's thread r 5.4e-4 is 5x too high: EDGE).
+- embed_screen.py over the ring cache (1277 rows): 493 fold/O7 pairs carry an invariant, non-fixed P^2 (a Z_3 point). chi_eff = 72 (n_s needs ~69 at Vol 5.9e4) with room >= 170:
+  02f107a598fb x1, 1fc04cbda39d x1, 8a75f0913562 x1, a1edba97382a x1, adf9c88ce30c x1, e820784fe8c5 x1 - all with the P^2 shrinkable at large volume
+  (Vol/tau_P2^1.5 up to 1e17-1e23) and extra rigid dP divisors for LVS stabilisation. Chosen host: adf9c88ce30c = P(5,20,3,4,8)[40], h11 9, h21 45, O7 x1, P^2 = D5,
+  LVS cycle D6 (dP8), room 264, h21- ~ 28.
+- Board quiverZ3_host: 55 IN / 30 EDGE / 4 OUT. OUT: neutrino (E3 light; inverse seesaw EDGE), theta12 (TM1 ring), +2 fold-45-specific lights not applicable to the quiver.

@@ -124,9 +124,50 @@
     "strings_scale": 2,
     "thread_on_visible": 0.0,
     "vol_balance_max": -1.0,
-    "N_O3": -1.0
+    "N_O3": -1.0,
+    "r_infl": 0.0,
+    "M_s_in": 1e+16,
+    "quiver_singlets": 1.0
    },
    "note": "chi dial = the chi_eff the global CY must supply so that n_s (thread branch, C fixed) holds at Vol 5.9e4; higgs_parity 1 = bidoublets exist in the 33 sector (3 pairs); soft exponents set to the cited strong-sequestering value p = 1 (0906.3297) for both gauginos and scalars (not 2)"
+  },
+  "quiverZ3_host": {
+   "fold": "adf9c88ce30c (P(5, 20, 3, 4, 8)[40]) O7 x1: Z3 point = invariant shrinkable P^2 D5 (Vol/tau^1.5 up to 4e17), LVS cycle D6 (dP8), room 264",
+   "model": "D3 Pati-Salam at a singularity (PREREG C109)",
+   "dials": {
+    "Vol": 59300.0,
+    "chi": 72.0,
+    "M_PS": 7600000000000.0,
+    "alpha_G_inv": 41.3,
+    "d_a4_aL": 0.05,
+    "visible_p": 1.0,
+    "seq_power": 1.0,
+    "ps_vectorlike": 1.0,
+    "Y_massless_clean": 1.0,
+    "ps_baryon_protected": 1.0,
+    "ps_coupling_match": 1.0,
+    "higgs_genus": 1.0,
+    "higgs_parity": 1.0,
+    "yukawa_points": 2.0,
+    "fS_fold_over_v6": -1.0,
+    "visible_local": 1.0,
+    "soft_corr_sign": 1.0,
+    "lib_stage4_survivors": 1.0,
+    "lib_pairs_closed": 77.0,
+    "strings_scale": 2,
+    "thread_on_visible": 0.0,
+    "vol_balance_max": -1.0,
+    "N_O3": -1.0,
+    "r_infl": 0.0,
+    "M_s_in": 1e+16,
+    "quiver_singlets": 1.0,
+    "fold_room_whitney": 264.0,
+    "fold_h21m": 28.0,
+    "fold_tadpole": 252.0,
+    "room_left": 252.0,
+    "bulk_min": 11.31
+   },
+   "note": "quiver on its global host; chi_eff 72 (n_s needs ~69 at Vol 5.9e4: inside the 20% resonance radius); D7 cost of the quiver taken as 12 units (estimate)"
   }
  },
  "compass": [

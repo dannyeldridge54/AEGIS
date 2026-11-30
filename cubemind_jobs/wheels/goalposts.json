@@ -69,7 +69,7 @@
     "U39:susy_inflation"
    ],
    "kind": "theory",
-   "next": "C108: fold 45 (bulk D7, p=0) needs r <= 2e-9 -> OUT. Requires a D3-at-singularity visible sector (p=2, any r) or local D7 (p=1) with Vol >= ~3e3 and r <= 2e-3. Next machinery: D3 quivers at dP singularities with PS + breaking + Higgs."
+   "next": "IN for the quiver (sequestered p = 1, m_stop 1.5e9, tan beta 1.3). Fold 45 (bulk D7) OUT."
   },
   {
    "id": "G08",
@@ -84,10 +84,11 @@
    "id": "G09",
    "name": "neutrino masses",
    "lights": [
-    "U34:neutrino_mass"
+    "U34:neutrino_mass",
+    "U40:nu_inverse"
    ],
    "kind": "theory",
-   "next": "inverse seesaw with portal singlets (E3 route charge-forbidden)"
+   "next": "D7 folds: E3 charge-forbidden. Quiver: PS-VEV Majorana gives m_nu ~ 5 keV (OUT); inverse seesaw with 77-sector singlets available (EDGE) - quantify"
   },
   {
    "id": "G10",
@@ -196,10 +197,11 @@
     "U36:cosmic_strings",
     "U23:proton",
     "U32:EP",
-    "U32:alpha_drift"
+    "U32:alpha_drift",
+    "U40:mono_r"
    ],
    "kind": "theory",
-   "next": "done"
+   "next": "quiver: PS broken during inflation needs H_inf <= M_PS/3 -> r <= 1.0e-4 (prediction); fold 45 done"
   }
  ]
 }
