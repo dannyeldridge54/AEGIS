@@ -1002,3 +1002,11 @@ Lens U46 + lane 10. Controls from CODATA constants: hydrogen ionization 13.59828
 Element/light unfolding order listed (recombination -> H2 -> first stars (Hoyle carbon) -> supernova C/O/Si/Fe and water -> dust and ices -> white-dwarf
 plasma crystallization), inherited astrophysics, no lights. Registry 77.
 Weight: the UFE enters atoms only through alpha and m_p/m_e and whether they drift; the controls check the pipeline, the drift tests check the static thread.
+
+## C118 — is the unfolding after capture a lattice? (lock PREREG_C118_LADDER) (2026-11-30)
+Lens U47 (reported, not scored: same for every candidate). log10 steps between rungs:
+ across the chain, energies (He-4 binding/nucleon -> H ionization -> H2 bond -> ice cohesion): steps 5.72, 0.48, 0.93 dex, rms 2.37 -> OUT (no single ratio).
+ across the chain, lengths (ice lattice -> O-H -> H2 bond -> Bohr radius -> He-4 nucleus): 0.67, 0.11, 0.15, 4.50 dex, rms 1.83 -> OUT.
+ inside one molecule (H2, Born-Oppenheimer electronic -> vibration -> rotation): 1.32, 1.56 dex, rms 0.12 -> IN; mean 1.44 vs predicted log10 (mu/m_e)^(1/2) = 1.48 -> IN.
+Reading: inside one force's layer the unfolding IS a geometric lattice, with the step fixed by the mass ratio (m_e/mu)^(1/2) ~ 1/30.
+Across layers it is not: one 5.7-decade jump where the strong force hands over to electromagnetism, then atoms, molecules and crystals all sit within ~1.5 decades.

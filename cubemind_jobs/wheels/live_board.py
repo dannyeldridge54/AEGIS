@@ -420,6 +420,7 @@ rows = [
  ('U44 unfolding rails', E('U44', ['M_s_in', 'H_INF', 'M_PS', 'T_rh', 'm32', 'Vol', 'theta_a'], list(__import__('particles').board_u44(9e15, 5e12, 7.7e12, 9e8, 4.5e13, 6.6e4, 0.0)), __import__('particles').board_u44), 'OPEN'),
  ('U45 LVS closure', E('U45', ['chi', 'Vol', 'W0_m', 'gs_m'], ['xi', 'tau_s', 'Vol_LVS', 'gs_needed', 'tau_s_needed', 'light_LVS_closure', 'light_small_cycle_control'], u45), 'OPEN'),
  ('U46 atoms and light', E('U46', ['thread_static'], list(__import__('particles').board_u46(1.0)), __import__('particles').board_u46), 'OPEN'),
+ ('U47 unfolding lattice', E('U47', ['thread_static'], list(__import__('particles').board_u47(1.0)), __import__('particles').board_u47), 'OPEN'),
  ('U42 fermion wheel', E('U42', ['fermion_model'], ['chi2_f', 'k_f', 'light_fcontrol', 'light_up_masses', 'light_down_masses', 'light_lepton_masses', 'light_b_tau', 'light_CKM', 'light_nu_split', 'light_PMNS'], u42), 'OPEN'),
  ('U41 quiver flavour, axion DM, leptogenesis', E('U41', ['M_s_in', 'H_INF', 'theta_a', 'T_rh', 'M_PS', 'quiver_flavour_corr'], ['theta_needed', 'Omega_axion', 'beta_iso', 'light_flavour_hierarchy', 'light_nu_ordering', 'light_axion_DM', 'light_leptogenesis'], u41), 'CONDITIONAL'),
  ('U29 inflaton-breaking coupling', E('U29', ['c_H', 'M_PS', 'H_INF', 'T_rh', 'N_star'], ['c_H_min', 'N_roll', 'light_breaking_during_inflation'], u29), 'CONDITIONAL'),
@@ -465,7 +466,7 @@ for k, (v, _) in DIALS.items(): B.set(**{k: v})
 B.set(H_INF=KC.H_INF, Ginf=decays.GINF)
 mem = M.WheelMemory(os.environ.get('LB_MEM', os.path.join(HERE, 'live_board.sqlite')))
 epochs = {'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
-          'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U45': 1, 'U46': 4, 'U18': 7, 'U19': 4, 'U20': 4}
+          'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U45': 1, 'U46': 4, 'U47': 4, 'U18': 7, 'U19': 4, 'U20': 4}
 M.instrument(B, mem, epochs, verified={n for n, _, s in rows if s in ('DERIVED', 'CONDITIONAL')})
 
 t = time.time(); s = B.spin(); secs = time.time() - t; mem.flush(); o = s['outputs']

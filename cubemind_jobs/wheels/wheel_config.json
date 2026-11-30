@@ -481,9 +481,13 @@
     "U33:dark_Neff",
     "U34:dark_abundance_band",
     "U41:flavour_hierarchy",
-    "U41:nu_ordering"
+    "U41:nu_ordering",
+    "U47:chain_energy_lattice",
+    "U47:chain_length_lattice",
+    "U47:H2_BO_lattice",
+    "U47:H2_BO_step"
    ],
-   "why": "alternatives superseded inside the quiver branch: E3 and PS-VEV neutrino routes (inverse seesaw U40 is the quiver's), fold-45 hidden/dark slots, the D7 volume slice, the fibre branch, and the TM1 ring (the quiver's own flavour lens U41 replaces it); C114: D7-fold family budget (U27 families/hidden/FW) and the D7 fold library (U30) do not apply to D3 matter at the singularity (families are fixed at 3 by Z3, quiver lens U42 counts them); fold-45 dark slot abundance lenses (quiver DM is U41 axion); U41 flavour/ordering superseded by the full fermion wheel U42"
+   "why": "alternatives superseded inside the quiver branch: E3 and PS-VEV neutrino routes (inverse seesaw U40 is the quiver's), fold-45 hidden/dark slots, the D7 volume slice, the fibre branch, and the TM1 ring (the quiver's own flavour lens U41 replaces it); C114: D7-fold family budget (U27 families/hidden/FW) and the D7 fold library (U30) do not apply to D3 matter at the singularity (families are fixed at 3 by Z3, quiver lens U42 counts them); fold-45 dark slot abundance lenses (quiver DM is U41 axion); U41 flavour/ordering superseded by the full fermion wheel U42; U47 tests the unfolding-lattice hypothesis (C118), the same for every candidate, so it is reported, not scored"
   },
   "fold": {
    "na": [
@@ -503,9 +507,13 @@
     "U42:nu_split",
     "U42:PMNS",
     "U45:LVS_closure",
-    "U45:small_cycle_control"
+    "U45:small_cycle_control",
+    "U47:chain_energy_lattice",
+    "U47:chain_length_lattice",
+    "U47:H2_BO_lattice",
+    "U47:H2_BO_step"
    ],
-   "why": "quiver-only lenses; U45 standard-LVS closure does not apply to the fibre branch (its volume is set by fibre inflation, U37)"
+   "why": "quiver-only lenses; U45 standard-LVS closure does not apply to the fibre branch (its volume is set by fibre inflation, U37); U47 tests the unfolding-lattice hypothesis (C118), the same for every candidate, so it is reported, not scored"
   }
  },
  "dial_roles": {
@@ -818,7 +826,8 @@
    "U18"
   ],
   "10 atoms/light": [
-   "U46"
+   "U46",
+   "U47"
   ]
  }
 }

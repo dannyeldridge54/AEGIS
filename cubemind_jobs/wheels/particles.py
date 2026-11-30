@@ -71,6 +71,22 @@ def atoms(thread_static):
 UNFOLD = [('z ~ 1090', 'recombination: hydrogen atoms form, light decouples (CMB)'), ('z ~ 100-20', 'first molecules: H2 and HD cool the gas'),
           ('z ~ 20-10', 'first stars: carbon via the Hoyle state, oxygen'), ('z ~ 10-6', 'first supernovae seed C, O, Si, Fe; water forms in molecular clouds'),
           ('z < 6', 'dust grains and ices (crystal lattices) in clouds and disks'), ('late', 'white-dwarf cores: a plasma freezes into a crystal (Coulomb coupling > ~175; seen by Gaia)')]
+def ladder():
+    import statistics as S
+    R = REG(); lg = lambda x: math.log10(x)
+    def lat(vals):
+        st = [lg(a) - lg(b) for a, b in zip(vals, vals[1:])]; m = S.mean(st); rms = math.sqrt(S.mean([(x - m)**2 for x in st])); return st, m, rms
+    E = [R['He4_BperA_MeV'][0]*1e6, R['E_H_ion'][0], R['H2_D0_eV'][0], R['ice_sub_eV'][0]]
+    Lr = [R['ice_a_A'][0], R['OH_bond_A'][0], R['H2_bond_A'][0], R['a0_A'][0], R['He4_radius_fm'][0]*1e-5]
+    H = [R['H2_Te_B_eV'][0], R['H2_omega_e_eV'][0], R['H2_2Be_eV'][0]]
+    k = math.sqrt(R['me_over_mp'][0]*2); out = {}
+    for name, v in (('chain_energy', E), ('chain_length', Lr), ('H2_BO', H)):
+        st, m, rms = lat(v); out[name] = dict(steps=[round(x, 2) for x in st], mean=m, rms=rms, light=0.0 if rms <= 0.3 else (1.0 if rms <= 0.6 else 2.0))
+    out['H2_BO']['predicted_step'] = -lg(k); out['H2_BO']['step_light'] = 0.0 if abs(out['H2_BO']['mean'] + lg(k)) <= 0.3 else 2.0
+    return out
+def board_u47(thread_static):
+    o = ladder(); return dict(light_chain_energy_lattice=o['chain_energy']['light'], light_chain_length_lattice=o['chain_length']['light'],
+                              light_H2_BO_lattice=o['H2_BO']['light'], light_H2_BO_step=o['H2_BO']['step_light'])
 def board_u46(thread_static):
     return {'light_' + r['name'].split(' (')[0].replace(' ', '_').replace('/', '_'): r['light'] for r in atoms(thread_static)}
 def board_u43(m32, Vol, seq_power, tanb_in, M_PS, M_s_in):
