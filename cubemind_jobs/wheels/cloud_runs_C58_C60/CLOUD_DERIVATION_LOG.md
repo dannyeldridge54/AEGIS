@@ -1452,3 +1452,16 @@ Result: LCDM fit 8 s, w0waCDM 25 s; chi2 1443.49 (same as direct CAMB) and 1439.
   Lean found: with the inner rings at their centres the dark-energy window moves (one-host wa -0.54..-0.17; mirror w0 -1.07..-0.95, wa -0.25..-0.03) - the inner layers push on dark energy.
 - Engine: slow track = controls | compass (both candidates side by side) | song (both SN sets) | knots -> lungs (side by side) -> containers (lungs windows first). 14/14 controls,
   teething 0 FAIL, lights unchanged (85/11/10, 99/10/7), gates 79/106 and 92/116.
+
+## C167 — the breath runs from the Big Bang outward, a compass at every catch, a closing joint breath (2026-11-30)
+- Rings now ordered by TIME, not by hand: every unit carries the temperature at which the physics it tests happens (wheel_config epoch_T_GeV); a container sits in the ring of the
+  hottest lens its walls touch. R1 at the Big Bang (strings, inflation, unification) -> R2 the first fracture (PS breaking, seesaw, asymmetry, reheating) -> R3 the particles ->
+  R4 nucleons and nuclei -> R5 atoms and the dark wall -> R6 the sky. Each ring finishes before the next; inner rings held at their centres.
+- A compass at every catch: the moment a wall is first caught it is squeezed to full depth (1 %) against the whole field out to the sky. Rings settle in 2 beats (was 9-14).
+- Exhale skipped where the wall did not move (its outside view is known). Cosmology fits warm-start from the last best answer (w0waCDM 18 s -> 12 s, chi2 identical 1439.617).
+- CLOSING BREATH: every container of every ring squeezed at once. Cross-ring couplings found: dark energy wa on both candidates (one-host -0.68..-0.27, mirror -0.41..-0.08 when
+  everything is in), W0 on one-host (narrows to 10.2-14.3).
+- Wiring found by the joint breath and fixed: two pairs were the same physics twice - the dark-share knob sets xi_D (xi_D no longer breathes beside it), and the dark-proton dial
+  overrides the dark proton derived from dark_mismatch (it biased dark_mismatch's wall to 3e-13 instead of 1.2e-9). The dark proton now breathes last as a free explorer
+  (home from 2.4 m_p up). Windows compared on log scale for dials spanning decades.
+- Both candidates breathed side by side in ~75-100 s. 14/14 controls, teething 0 FAIL, lights 85/11/10 and 99/10/7, gates 79/106 and 92/116.

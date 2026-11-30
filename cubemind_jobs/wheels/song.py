@@ -117,9 +117,16 @@ MODELS = {'LCDM': (lambda q: (-1.0, 0.0, q[0], q[1], q[2]), [0.143, 0.0224, 0.68
           'thread_field': (lambda q: (-1.0, 0.0, q[0], q[1], q[2], q[3]), [0.142, 0.0225, 0.68, 0.1])}
 def total(model, q, SN, only=None, mock=None):
     f = chi_families(MODELS[model][0](q), SN, only, mock); return (sum(f.values()) if f else 1e12), f
+def _warm(model, only, mock):   # C167: start from the last best answer for this model and SN set (full fits only)
+    if only or mock or x0_off(): return None
+    fn = os.path.join(HERE, 'cloud_runs', 'C132_song.json' if os.environ.get('SONG_SN') != 'desy5' else 'C157_song_desy5.json')
+    try: b = json.load(open(fn))['fits'][model]['best']; return [b[n] for n in NAMES[model]]
+    except Exception: return None
+def x0_off(): return os.environ.get('SONG_COLD') == '1'
 def fit(model, SN, only=None, mock=None, x0=None):
-    best = None
-    for start in ([x0] if x0 is not None else []) + [MODELS[model][1]]:
+    best = None; w = _warm(model, only, mock) if x0 is None else None
+    starts = ([x0] if x0 is not None else []) + ([w] if w is not None else [MODELS[model][1]])   # warm start replaces the cold start when a last answer exists
+    for start in starts:
         r = minimize(lambda q: total(model, q, SN, only, mock)[0], start, method='Nelder-Mead', options=dict(maxiter=4000, xatol=1e-6, fatol=1e-4))
         r = minimize(lambda q: total(model, q, SN, only, mock)[0], r.x, method='Nelder-Mead', options=dict(maxiter=4000, xatol=1e-7, fatol=1e-5))
         if best is None or r.fun < best.fun: best = r

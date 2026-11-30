@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-11-30 17:26",
+ "t": "2026-11-30 17:44",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1334,24 +1334,6 @@
    "note": "",
    "prepared": []
   },
-  "lungs.py not in the repo copy": {
-   "source": "M repo sync",
-   "kind": "wiring",
-   "closes": "copy and commit",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "squeeze.py not in the repo copy": {
-   "source": "M repo sync",
-   "kind": "wiring",
-   "closes": "copy and commit",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U36:birefringence": {
    "source": "referee gate",
    "kind": "gate",
@@ -1598,7 +1580,7 @@
   "[container] knob_tauY": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive tauY_derived into [75.60005917095407, 90.96486889517553] (open)",
+   "closes": "derive tauY_derived into [76.02468921073459, 90.44044937788861] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1616,7 +1598,7 @@
   "[container] knob_MN3": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN3_derived into [8146053642446.7705, 9005411876223.37] (open)",
+   "closes": "derive MN3_derived into [7704061878833.79, 9587896309828.389] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1625,7 +1607,7 @@
   "[container] knob_cpAD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive cpAD_derived into [0.03870295639260585, 1.0] (open)",
+   "closes": "derive cpAD_derived into [0.04339041068376457, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1634,7 +1616,7 @@
   "[container] knob_eps_up": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive eps_up_derived into [0.0031687313214063834, 0.004277257185705259] (open)",
+   "closes": "derive eps_up_derived into [0.0031743645876343156, 0.004269666712781552] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1661,7 +1643,7 @@
   "[container] knob_q_up": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive q_up_derived into [1.0896770966473144, 1.1176579598609941] (open)",
+   "closes": "derive q_up_derived into [1.0705054820405397, 1.092442392336345] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1670,7 +1652,7 @@
   "[container] knob_q_down": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive q_down_derived into [0.6357384003911319, 0.6637187391095948] (open)",
+   "closes": "derive q_down_derived into [0.6269336330515316, 0.6495779318227742] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1679,7 +1661,7 @@
   "[container] knob_q_lepton": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive q_lepton_derived into [0.7493789486321254, 0.7773637740442236] (open)",
+   "closes": "derive q_lepton_derived into [0.739000297149313, 0.7583924088920824] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1688,7 +1670,7 @@
   "[container] knob_MN2": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN2_derived into [19295884059795.617, 22209381198597.633] (open)",
+   "closes": "derive MN2_derived into [19330951408808.62, 22326756315966.06] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1805,7 +1787,7 @@
   "[container] knob_S8": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive S8_derived into [0.022836674998630003, 0.03124958843613649] (open)",
+   "closes": "derive S8_derived into [0.022836674998630003, 0.031161340554473903] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1841,7 +1823,7 @@
   "[container] knob_EWSB": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive EWSB_derived into [1e-12, 7.088378097931288e-06] (open)",
+   "closes": "derive EWSB_derived into [1e-12, 9.43436836269247e-06] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1859,7 +1841,7 @@
   "[container] knob_hid": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive hid_derived into [0.002445498738253912, 0.47256206603405343] (open)",
+   "closes": "derive hid_derived into [0.0025877663766306932, 0.4582091840995466] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1868,7 +1850,7 @@
   "[container] knob_w0": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive w0_derived into [-1.014482803185781, -0.862412276585897] (open)",
+   "closes": "derive w0_derived into [-0.9803627072309842, -0.8186622765858969] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1877,7 +1859,7 @@
   "[container] knob_wa": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive wa_derived into [-0.5411017735799155, -0.1691240956385931] (open)",
+   "closes": "derive wa_derived into [-0.6536017735799157, -0.24263500183285117] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1890,6 +1872,24 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "lungs.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 17:44",
+   "prepared": []
+  },
+  "squeeze.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 17:44",
    "prepared": []
   },
   "breathe_all.py not in the repo copy": {

@@ -76,7 +76,16 @@ def breathe_layer(cand, name, members, held, prev, max_beats=14):
                     wl['inside'] = x
                     if x in B[wl['k']]: wl['done'] = True; wl['wall'] = ['box edge']
                     wl['step'] = wl['step']*4 if wl['lin'] else wl['step']**4
-                else: wl['outside'] = x; wl['wall_L'] = L
+                else:
+                    wl['outside'] = x; wl['wall_L'] = L
+                    while True:   # C167: a compass at the catch - squeeze this wall to full depth now, against the whole field out to the sky
+                        gap_ = abs(wl['outside'] - wl['inside']) if wl['lin'] else max(wl['outside'], wl['inside'])/min(wl['outside'], wl['inside']) - 1
+                        wl['levels'].append(dict(beat=beat, inside=wl['inside'], outside=wl['outside'], half_gap=gap_/2))
+                        if (gap_ <= TOL*(B[wl['k']][1] - B[wl['k']][0])) if wl['lin'] else (gap_ <= TOL): wl['done'] = True; break
+                        m_ = mid(wl['lin'], wl['inside'], wl['outside']); s_, L_ = score(cand, {**held, **snap, wl['k']: m_})
+                        if s_ <= s_ref: wl['inside'] = m_
+                        else: wl['outside'] = m_; wl['wall_L'] = L_
+                    continue
             else:
                 if good: wl['inside'] = x
                 else: wl['outside'] = x; wl['wall_L'] = L
@@ -92,6 +101,8 @@ def breathe_layer(cand, name, members, held, prev, max_beats=14):
     exhale = {}
     for k in members:
         lo, hi = inhale[k]; lin = walls[(k, 'lo')]['lin']; res = []
+        pw, pe = prev.get(k, {}).get('window'), prev.get(k, {}).get('exhale_reach')
+        if pw and pe and all(abs(a - b) <= 0.02*max(abs(a), abs(b), 1e-12) for a, b in zip((lo, hi), pw)): exhale[k] = tuple(pe); continue   # C167: wall did not move -> its outside view is known
         for side, x0, sgn in (('lo', lo, -1), ('hi', hi, +1)):
             x = x0; step = TOL*(B[k][1] - B[k][0]) if lin else 1 + TOL; last_good = x0
             for _ in range(12):
@@ -110,6 +121,25 @@ def breathe_layer(cand, name, members, held, prev, max_beats=14):
     return out, log, centre
 def _wall(wl, Lref):
     L = wl.get('wall_L'); return wl.get('wall') or ([x for x in (L or {}) if S.SC[L[x]] > S.SC[Lref.get(x, 'IN')]][:3] if L else ['box edge'])
+def epoch_rings(cand, prev):
+    """C167: rings ordered from the Big Bang outward - each container sits in the ring of the hottest (earliest) lens its walls touch; the dark twin goes with it."""
+    T = WH.CFG.get('epoch_T_GeV', {}); R = WH.CFG.get('epoch_rings', []); allc = [k for _, v, d in LAYERS for k in v + d]
+    def hottest(k):
+        w = prev.get(k, {}).get('walls', {}); lz = [x for s in ('lo', 'hi') for x in w.get(s, []) if ':' in x]
+        ts = [T.get(l.split(':')[0]) for l in lz if T.get(l.split(':')[0]) is not None]
+        if ts: return max(ts)
+        for i, (_, v, d) in enumerate(LAYERS):   # nothing caught yet: fall back to the particle ring it was born in
+            if k in v + d: return [1e2, 1.0, 1e-3, 1e-12][i]
+    rings = [[name, [], []] for _, name in R]
+    for k in allc:
+        t = hottest(k); i = next(j for j, (lo, _) in enumerate(R) if t >= lo)
+        (rings[i][2] if any(k in d for _, _, d in LAYERS) else rings[i][1]).append(k)
+    return [tuple(r) for r in rings if r[1] or r[2]]
+def moved(a, b, k):   # C167: compare windows on the dial's own scale (log for dials that span decades)
+    B = boxes_cache.get(k)
+    if B and not is_lin(k, B) and min(list(a) + list(b)) > 0: return any(abs(math.log(x/y)) > 0.05 for x, y in zip(a, b))
+    return any(abs(x - y) > 0.05*max(abs(x), abs(y), 1e-12) for x, y in zip(a, b))
+boxes_cache = {}
 def run(cand):
     pf = os.path.join(HERE, 'cloud_runs', f'C166_lungs_{cand}.json'); prev = {}
     if os.path.exists(pf):
@@ -117,15 +147,26 @@ def run(cand):
     else:
         kf = os.path.join(HERE, 'cloud_runs', f'C162_knob_fits_{cand}.json')
         if os.path.exists(kf): prev = {k: dict(window=v['window']) for k, v in json.load(open(kf))['windows'].items() if v.get('window') and not v.get('empty')}
-    t0 = time.time(); held = {}; rep = dict(candidate=cand, t=time.strftime('%Y-%m-%d %H:%M'), layers={}, leans=[])
-    for name, vis, dark in LAYERS:
+    boxes_cache.update(boxes(cand)); t0 = time.time(); held = {}; rep = dict(candidate=cand, t=time.strftime('%Y-%m-%d %H:%M'), layers={}, leans=[])
+    for name, vis, dark in epoch_rings(cand, prev):   # C167: from the Big Bang outward
+        vis = [k for k in vis if k not in ('xi_D', 'dark_proton')]; dark = [k for k in dark if k not in ('xi_D', 'dark_proton')]   # xi_D is set by knob_branch; the dark proton is derived from dark_mismatch - both breathe elsewhere
+        if not vis and not dark: continue
         members = vis + dark; res, log, centre = breathe_layer(cand, name, members, held, prev)
         rep['layers'][name] = dict(visible=vis, dark_twin=dark, containers=res, beats=log)
         held.update(centre)   # the inner ring is held at its centres while the next ring breathes
         # LEANS: a container's window moves when the inner layer is held at its new centres vs the old -> who pushes whom
         for k, r_ in res.items():
             p = prev.get(k, {}).get('window')
-            if p and any(abs(a - b) > 0.05*max(abs(a), abs(b), 1e-12) for a, b in zip(r_['window'], p)): rep['leans'].append(dict(container=k, layer=name, was=p, now=r_['window']))
+            if p and moved(r_['window'], p, k): rep['leans'].append(dict(container=k, layer=name, was=p, now=r_['window']))
+    # C167 CLOSING BREATH: every container of every ring squeezed at once (all walls on the same beat) - walls that move now are couplings between rings
+    SUPERSEDED = {'xi_D': 'knob_branch'}   # same physics twice: the knob sets xi_D; dark_mismatch derives the dark proton - only one breathes jointly
+    allprev = {k: v for L_ in rep['layers'].values() for k, v in L_['containers'].items() if not (k in SUPERSEDED and SUPERSEDED[k] in [kk for L2 in rep['layers'].values() for kk in L2['containers']])}
+    joint, jlog, _ = breathe_layer(cand, 'JOINT all rings at once', list(allprev), {}, allprev, max_beats=10)
+    rep['joint'] = dict(containers=joint, beats=jlog, cross_ring=[dict(container=k, ring_window=allprev[k]['window'], joint_window=v['window']) for k, v in joint.items()
+                         if moved(v['window'], allprev[k]['window'], k)])
+    # EXPLORER: the dark proton turned freely (it overrides the derived one while turned) - maps its homes; never held
+    ex, _, _ = breathe_layer(cand, 'explore dark proton', ['dark_proton'], {k: v['centre'] for k, v in joint.items()}, prev, max_beats=8)
+    rep['explore'] = ex
     rep['seconds'] = time.time() - t0; json.dump(rep, open(pf, 'w'), indent=1, default=float); return rep
 if __name__ == '__main__':
     for c in (sys.argv[1:] or ['quiver_onehost', 'quiver_mirror']):
@@ -133,3 +174,5 @@ if __name__ == '__main__':
         for name, L_ in r['layers'].items():
             print(f"  {name}: {len(L_['containers'])} containers, {len(L_['beats'])} beats, not solid both ways: {[k for k, v in L_['containers'].items() if not v['solid']]}")
         print('  leans (windows that moved when the inner rings were held at their new centres):', [(x['container'], [round(v, 4) for v in x['now']]) for x in r['leans']][:10])
+        print('  explorer dark proton:', {k: ([round(x, 4) for x in v['window']], 'solid' if v['solid'] else 'NOT solid (second home)') for k, v in r.get('explore', {}).items()})
+        print('  closing joint breath: cross-ring couplings', [(x['container'], [round(v, 4) for v in x['joint_window']]) for x in r['joint']['cross_ring']][:10])

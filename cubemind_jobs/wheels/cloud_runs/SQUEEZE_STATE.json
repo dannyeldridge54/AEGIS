@@ -4,8 +4,8 @@
   "stable": 2
  },
  "compass|quiver_onehost|g_s": {
-  "sig": "26e78b606c1bb8fb",
-  "stable": 2
+  "sig": "124f44ea5b8db4ce",
+  "stable": 3
  },
  "compass|quiver_onehost|p": {
   "sig": "0f29de731d8d4e7f",
@@ -266,5 +266,155 @@
    0.47747451396451757
   ],
   "stable": 2
+ },
+ "breath|quiver_mirror|dark_proton": {
+  "sig": "2cda7a3c1e442e02"
+ },
+ "breath|quiver_mirror|proton": {
+  "sig": "2e7af0f0d31fee12"
+ },
+ "breath|quiver_mirror|knob_tauY": {
+  "sig": "10f6e3bdc1f0cdb0"
+ },
+ "breath|quiver_mirror|knob_branch": {
+  "sig": "4d7a1e33177d7246"
+ },
+ "breath|quiver_mirror|knob_MN3": {
+  "sig": "71bd1ea9b9be882c"
+ },
+ "breath|quiver_mirror|knob_cpAD": {
+  "sig": "a446f2e280ec99e1"
+ },
+ "breath|quiver_mirror|knob_eps_up": {
+  "sig": "a892c27d0d38e838"
+ },
+ "breath|quiver_mirror|knob_eps_down": {
+  "sig": "9101fbbdfa28c916"
+ },
+ "breath|quiver_mirror|knob_eps_lepton": {
+  "sig": "17733cdd6e09143f"
+ },
+ "breath|quiver_mirror|knob_q_up": {
+  "sig": "d7d42b80019abf86"
+ },
+ "breath|quiver_mirror|knob_q_down": {
+  "sig": "42b160c20b5acad9"
+ },
+ "breath|quiver_mirror|knob_q_lepton": {
+  "sig": "ee116de2ecf75d40"
+ },
+ "breath|quiver_mirror|knob_MN2": {
+  "sig": "7edc369bb3a3eb83"
+ },
+ "breath|quiver_mirror|knob_btau": {
+  "sig": "de97592468cee234"
+ },
+ "breath|quiver_mirror|knob_ckm12": {
+  "sig": "f3660e74a1b7f229"
+ },
+ "breath|quiver_mirror|knob_ckm23": {
+  "sig": "d93cd4a3931449dd"
+ },
+ "breath|quiver_mirror|knob_ckm13": {
+  "sig": "335f823998ca4678"
+ },
+ "breath|quiver_mirror|knob_ckmd": {
+  "sig": "8134e926a13a73b3"
+ },
+ "breath|quiver_mirror|knob_pmns12": {
+  "sig": "174cd120ddeb9621"
+ },
+ "breath|quiver_mirror|knob_pmns13": {
+  "sig": "adea1a879b10a3fc"
+ },
+ "breath|quiver_mirror|knob_pmns23": {
+  "sig": "c7e0a09af4821fdb"
+ },
+ "breath|quiver_mirror|knob_nuCP": {
+  "sig": "d3fade6c161947fe"
+ },
+ "breath|quiver_mirror|knob_n_dark": {
+  "sig": "c5f3d4406d328cff"
+ },
+ "breath|quiver_mirror|knob_Li7": {
+  "sig": "0f5f364a9191452b"
+ },
+ "breath|quiver_mirror|knob_OmegaL": {
+  "sig": "f212bfee547a6438"
+ },
+ "breath|quiver_mirror|knob_S8": {
+  "sig": "5e661c12ca812e64"
+ },
+ "breath|quiver_mirror|knob_beta": {
+  "sig": "91d03f36c3b4b5c6"
+ },
+ "breath|quiver_mirror|knob_W0flux": {
+  "sig": "9f45c0f0844bfe19"
+ },
+ "breath|quiver_mirror|knob_NO3": {
+  "sig": "09f4c09144985e37"
+ },
+ "breath|quiver_mirror|knob_EWSB": {
+  "sig": "cf42d45f05e13481"
+ },
+ "breath|quiver_mirror|knob_M1": {
+  "sig": "c0b5abb3f310fb3d"
+ },
+ "breath|quiver_mirror|knob_hid": {
+  "sig": "1a1b8efa62ada045"
+ },
+ "breath|quiver_mirror|knob_w0": {
+  "sig": "a7d4c2ce88ddf3e1"
+ },
+ "breath|quiver_mirror|knob_wa": {
+  "sig": "7270ccb130e05764"
+ },
+ "breath|quiver_mirror|knob_dark_sign": {
+  "sig": "9ddd74da4c90439c"
+ },
+ "breath|quiver_mirror|mu_ratio": {
+  "sig": "9b410c0a82839998"
+ },
+ "breath|quiver_mirror|N_star": {
+  "sig": "4e2d303239fd2ad6"
+ },
+ "breath|quiver_mirror|tanb_in": {
+  "sig": "c46aa47a5566b67f"
+ },
+ "breath|quiver_mirror|dD_nu": {
+  "sig": "e00d9bb555ad0d98"
+ },
+ "breath|quiver_mirror|xi_D": {
+  "sig": "f0f94e6b4baa27f2"
+ },
+ "breath|quiver_mirror|eps_D": {
+  "sig": "e03f06c1a82ab684"
+ },
+ "breath|quiver_mirror|lamHD": {
+  "sig": "19ce022b137bbe71"
+ },
+ "breath|quiver_mirror|theta2_D": {
+  "sig": "b08e2ab6dc65011e"
+ },
+ "breath|quiver_mirror|r": {
+  "sig": "647d0660247535f1"
+ },
+ "breath|quiver_mirror|W0": {
+  "sig": "404bbc0d97f0053c"
+ },
+ "breath|quiver_mirror|g_s": {
+  "sig": "17d63ba3a8d66136"
+ },
+ "breath|quiver_mirror|p": {
+  "sig": "97f1a6e225b197fa"
+ },
+ "breath|quiver_mirror|thread_amp": {
+  "sig": "8850d233a22852b8"
+ },
+ "breath|quiver_mirror|kappa_decay": {
+  "sig": "a5fe7f65d4a7a8b1"
+ },
+ "breath|quiver_mirror|dark_mismatch": {
+  "sig": "d18b95bcfb629c2f"
  }
 }
