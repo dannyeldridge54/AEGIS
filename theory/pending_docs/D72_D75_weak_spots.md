@@ -29470,3 +29470,14 @@ factors as zeta x L(chi). So in our framework the Riemann property belongs to th
 of the lattice in general. No claim about RH is made. Verdict: R3b PASS as a calibration (engine reproduces the known off-line zeros);
 two odd counts FLAGGED as resolution artifacts.
 Next: R5 reproducibles (folder + hashes, rerun for identical hashes), then the RH summary.
+
+## D2646 (CENTRE, RH ladder R5) — reproducibles: 4/4 cheap steps reproduce
+Folder: bridge/RH_R5_reproducibles (scripts, locked PREREGs, results_original/, SHA256SUMS.txt, rerun.sh, RERUN_RESULT_2026-11-30.txt).
+Fresh rerun from the repo scripts, outputs compared by sha256 with the originals:
+ R2 pair correlation + geometry (d2633_rh_r2_geometry.json): IDENTICAL
+ R4 zero count (d2635_rh_r4_count.json): IDENTICAL
+ D2633a off-line zero locator, tau = 1.25i (d2633a_offline_located.json): IDENTICAL
+ R1 lens (d2630_rh_r1_lens.json): hash differs ONLY in the wall-clock "seconds" field (302 s first run vs 1.8 s from the zero cache); every computed number identical.
+Not rerun (cost): R3a (D2631/D2632) and the R3b tau sweep (D2645, ~4 h); their scripts and outputs are in the folder with hashes.
+Verdict: R5 PASS for the rerun set. RH ladder status: R1-R5 done; framework reproduces known results (GUE/Montgomery, zeros on the line for
+zeta x L(chi_-3) to T = 100, prime races at L-zeros, off-line Epstein zeros at non-arithmetic tau). No claim about RH.

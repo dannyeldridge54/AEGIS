@@ -1,0 +1,8 @@
+r1_lens exit 0
+r2_geom exit 0
+r4_count exit 0
+locate_offline exit 0
+DIFFERENT d2630_rh_r1_lens.json orig 1e1fdc49f593d224 rerun af088e01f075705e
+IDENTICAL d2633_rh_r2_geometry.json 499f9caf1a2f6a12
+IDENTICAL d2635_rh_r4_count.json 96359df0ea2ae19c
+IDENTICAL d2633a_offline_located.json 67004d3c4ab058fa
