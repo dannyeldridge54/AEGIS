@@ -1,0 +1,78 @@
+[
+ {
+  "hash": "8b04259a2e7c",
+  "O7": "x3",
+  "model": "U4@D1 x Sp(1)L@D5 x Sp(1)R@D2",
+  "budget": 59.59,
+  "room": 266.0,
+  "hidden_room": 206.41,
+  "higgs_2g2": -2.0,
+  "n_J": 353,
+  "volB_over_volC": [
+   1.045751631620058e-09,
+   0.0908512764604144
+  ],
+  "gL_eq_gR_possible": false,
+  "volA_over_volB": [
+   0.001266666666879054,
+   130484685.14984825
+  ]
+ },
+ {
+  "hash": "43f5eb249b87",
+  "O7": "x3",
+  "model": "U4@D1 x Sp(1)L@D15 x Sp(1)R@D7",
+  "budget": 95.31,
+  "room": 105.0,
+  "hidden_room": 9.689999999999998,
+  "higgs_2g2": -2.0,
+  "n_J": 347,
+  "volB_over_volC": [
+   0.00014293655185438551,
+   6735.966901571772
+  ],
+  "gL_eq_gR_possible": true,
+  "volA_over_volB": [
+   0.002495732361589725,
+   12637953.004329797
+  ]
+ },
+ {
+  "hash": "90221f256e1c",
+  "O7": "x2",
+  "model": "U4@D7 x Sp(1)L@D11 x Sp(1)R@D12",
+  "budget": 50.14,
+  "room": 195.0,
+  "hidden_room": 144.86,
+  "higgs_2g2": -4.0,
+  "n_J": 360,
+  "volB_over_volC": [
+   0.44850674682283853,
+   5735.680031842991
+  ],
+  "gL_eq_gR_possible": true,
+  "volA_over_volB": [
+   0.09515584490923064,
+   4624.033774903542
+  ]
+ },
+ {
+  "hash": "76d81854c6a2",
+  "O7": "x3",
+  "model": "U4@D4 x Sp(1)L@D11 x Sp(1)R@D5",
+  "budget": 45.82,
+  "room": 215.0,
+  "hidden_room": 169.18,
+  "higgs_2g2": -2.0,
+  "n_J": 360,
+  "volB_over_volC": [
+   7.452035048264366e-08,
+   0.3299242670867862
+  ],
+  "gL_eq_gR_possible": false,
+  "volA_over_volB": [
+   5.050353822337994,
+   48034905.09241646
+  ]
+ }
+]

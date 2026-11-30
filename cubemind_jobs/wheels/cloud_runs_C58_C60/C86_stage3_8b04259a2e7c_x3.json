@@ -1,0 +1,86 @@
+[
+ {
+  "hash": "8b04259a2e7c",
+  "O7": "x3",
+  "weights": [
+   1,
+   4,
+   1,
+   6,
+   4
+  ],
+  "clusters": {
+   "9": 4
+  },
+  "pairing": {
+   "9": "fixed"
+  },
+  "h11_minus": 0,
+  "h21_minus": 80,
+  "nontoric_check": true,
+  "guardrails": {
+   "ring_rank": 8,
+   "h11": 8,
+   "odd_rank": 0,
+   "h11_minus": 0,
+   "integral": true,
+   "riemann_roch": true,
+   "relations": true,
+   "light_guardrails": 0.0
+  },
+  "room": 266.0,
+  "bulk": 31.59,
+  "spin_refined": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "stage": "search",
+  "found": {
+   "U4": 1,
+   "SpL": 5,
+   "SpR": 2,
+   "components": 1,
+   "genus": 2.0,
+   "budget": 59.59,
+   "room": 266.0,
+   "degrees": null,
+   "F": [
+    0.0,
+    0.5,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -2.0,
+    -2.0,
+    0.0,
+    0.0
+   ],
+   "IS_IA": [
+    -0.0,
+    0.0
+   ]
+  },
+  "PASS3": true,
+  "gate_counts": {
+   "A_tadpole_ok": 7,
+   "ABC_tadpole_BC_meet": 1,
+   "AC": 1,
+   "breaking_curve": 1,
+   "B_ok_for_SpR": 1,
+   "B_classes": 1,
+   "IS0_nR3": 65,
+   "budget": 65,
+   "mixed_degrees": 65,
+   "nL": 3
+  }
+ }
+]

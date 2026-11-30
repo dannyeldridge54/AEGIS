@@ -1,0 +1,91 @@
+[
+ {
+  "hash": "43f5eb249b87",
+  "O7": "x3",
+  "model": "U4@D1 x Sp(1)L@D15 x Sp(1)R@D7",
+  "budget": 95.31,
+  "room": 105.0,
+  "d7_tadpole": true,
+  "W_O7_even": true,
+  "n_L": -3.0,
+  "n_R": 3.0,
+  "I_AW_F0": 0.0,
+  "whitney_flux": [
+   -0.0,
+   1.0
+  ],
+  "anomaly_free_with_FW": true,
+  "BC_meet": true,
+  "BC_2g2": -2.0,
+  "I_S": -0.0,
+  "I_A_sixes": 0.0,
+  "degrees": null,
+  "ALL": true
+ },
+ {
+  "hash": "76d81854c6a2",
+  "O7": "x3",
+  "model": "U4@D4 x Sp(1)L@D11 x Sp(1)R@D5",
+  "budget": 45.82,
+  "room": 215.0,
+  "d7_tadpole": true,
+  "W_O7_even": true,
+  "n_L": -3.0,
+  "n_R": 3.0,
+  "I_AW_F0": 16.0,
+  "whitney_flux": null,
+  "anomaly_free_with_FW": false,
+  "BC_meet": true,
+  "BC_2g2": -2.0,
+  "I_S": 0.0,
+  "I_A_sixes": 2.0,
+  "degrees": null,
+  "ALL": false
+ },
+ {
+  "hash": "8b04259a2e7c",
+  "O7": "x3",
+  "model": "U4@D1 x Sp(1)L@D5 x Sp(1)R@D2",
+  "budget": 59.59,
+  "room": 266.0,
+  "d7_tadpole": true,
+  "W_O7_even": true,
+  "n_L": -3.0,
+  "n_R": 3.0,
+  "I_AW_F0": 0.0,
+  "whitney_flux": [
+   -0.0,
+   1.0
+  ],
+  "anomaly_free_with_FW": true,
+  "BC_meet": true,
+  "BC_2g2": -2.0,
+  "I_S": -0.0,
+  "I_A_sixes": 0.0,
+  "degrees": null,
+  "ALL": true
+ },
+ {
+  "hash": "90221f256e1c",
+  "O7": "x2",
+  "model": "U4@D7 x Sp(1)L@D11 x Sp(1)R@D12",
+  "budget": 50.14,
+  "room": 195.0,
+  "d7_tadpole": true,
+  "W_O7_even": true,
+  "n_L": -3.0,
+  "n_R": 3.0,
+  "I_AW_F0": 0.0,
+  "whitney_flux": [
+   -0.0,
+   1.0
+  ],
+  "anomaly_free_with_FW": true,
+  "BC_meet": true,
+  "BC_2g2": -4.0,
+  "I_S": -0.0,
+  "I_A_sixes": 0.0,
+  "degrees": null,
+  "ALL": true
+ }
+]

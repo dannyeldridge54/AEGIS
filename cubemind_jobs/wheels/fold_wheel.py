@@ -117,6 +117,47 @@ class FoldWheel:
     def index_SA(self, A, F, c=None):
         assert self.sig[A] == A, 'sa_index: sigma-invariant divisor only'
         Fp = -(F @ self.S.T); return sa_index(self.Ke, self.I[A], self.I[self.O], F, Fp, c)
+
+    # ---------- C87: exact lattice solve for the flux (replaces brute-force |c| <= 2 search) ----------
+    def solve_flux(self, A, C, Bs, Bv, room, c=None, kbox=1, kdim=10, maxsol=20):
+        """U(4)@A x Sp(1)_L@b x Sp(1)_R@C: integer c with F = D_A/2 - Bv + c.G (G = refined lattice of A) and
+        I_S(F) = 0, n_R = F.A.C = s, n_L = F.A.b = -s (s = +-3), for each b in Bs. Linear part solved exactly (Smith normal form),
+        unbounded in c; the quadratic gate F^2 < 0, 4(-F^2/2) + bulk <= room is searched on an LLL-reduced kernel (|k| <= kbox, first kdim vectors).
+        Returns (signals, solutions)."""
+        import sympy as sp
+        from sympy.matrices.normalforms import smith_normal_decomp
+        from sympy.polys.matrices import DomainMatrix
+        from sympy import ZZ
+        Ke, I = self.Ke, self.I; G = self.lat(A); F0 = 0.5*I[A] - Bv; sig = dict(solvable=0, quad_window=0)
+        def lin(F):
+            F = np.atleast_2d(F); MF = F @ Ke[A]; IS = self.index_SA(A, F, c)[0]
+            return np.column_stack([IS, MF @ I[C]] + [MF @ I[b] for b in Bs])
+        L0 = lin(F0)[0]; Lg = lin(G) - 0*L0   # homogeneous: lin is linear in F
+        sols = []
+        for bi, b in enumerate(Bs):
+            for s in (3.0, -3.0):
+                rows = [0, 1, 2 + bi]; tgt = np.array([0.0, s, -s]) - L0[rows]; M = Lg[:, rows].T   # M c = tgt
+                den = 2; Mi = np.round(M*den).astype(int); ti = np.round(tgt*den).astype(int)
+                if not (np.allclose(Mi, M*den) and np.allclose(ti, tgt*den)): den = 4; Mi = np.round(M*den).astype(int); ti = np.round(tgt*den).astype(int)
+                Ms = sp.Matrix(Mi.tolist()); D, U, V = smith_normal_decomp(Ms, domain=ZZ)
+                ut = U*sp.Matrix(ti.tolist()); r = sum(1 for i in range(min(D.shape)) if D[i, i] != 0)
+                if any(ut[i] != 0 for i in range(r, D.shape[0])) or any(ut[i] % D[i, i] != 0 for i in range(r)): continue
+                y0 = sp.zeros(V.shape[0], 1)
+                for i in range(r): y0[i] = ut[i]//D[i, i]
+                c0 = np.array((V*y0).tolist(), dtype=float).ravel(); sig['solvable'] += 1
+                Kb = V[:, r:]
+                if Kb.shape[1]:
+                    Kr = np.array(DomainMatrix.from_Matrix(Kb.T).convert_to(ZZ).lll().to_Matrix().tolist(), dtype=float)
+                    Kr = Kr[np.argsort(np.abs(Kr).sum(1))][:kdim]
+                    ks = np.array(list(itertools.product(range(-kbox, kbox + 1), repeat=len(Kr))), dtype=float)
+                    Cc = c0 + ks @ Kr
+                else: Cc = c0[None, :]
+                F = F0 + Cc @ G; F2 = np.einsum('ij,ij->i', F @ Ke[A], F); cost = 4*(-0.5*F2) + self.bulk
+                ok = (F2 < -1e-9) & (cost <= room + 1e-9)
+                sig['quad_window'] += int(ok.sum())
+                for j in np.where(ok)[0][:maxsol]: sols.append(dict(b=int(b), s=s, F=F[j], budget=float(cost[j])))
+        return sig, sols
+
     def chi(self, i, j, Fi, Fj): return float(Fi @ self.Ke[i] @ self.I[j] - Fj @ self.Ke[j] @ self.I[i])
     def genus_term(self, a, b): return float(np.einsum('ijk,i,j,k', self.Ke, self.I[a], self.I[b], self.I[a] + self.I[b]))
 

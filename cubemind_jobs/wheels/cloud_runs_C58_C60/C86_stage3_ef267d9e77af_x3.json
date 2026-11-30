@@ -1,0 +1,55 @@
+[
+ {
+  "hash": "ef267d9e77af",
+  "O7": "x3",
+  "weights": [
+   12,
+   18,
+   5,
+   45,
+   10
+  ],
+  "clusters": {
+   "17": 2
+  },
+  "pairing": {
+   "17": "fixed"
+  },
+  "h11_minus": 0,
+  "h21_minus": 16,
+  "nontoric_check": true,
+  "guardrails": {
+   "ring_rank": 17,
+   "h11": 17,
+   "odd_rank": 0,
+   "h11_minus": 0,
+   "integral": true,
+   "riemann_roch": true,
+   "relations": true,
+   "light_guardrails": 0.0
+  },
+  "room": 87.0,
+  "bulk": 6.63,
+  "spin_refined": [
+   10,
+   13,
+   14,
+   15,
+   19
+  ],
+  "stage": "search",
+  "found": null,
+  "PASS3": false,
+  "gate_counts": {
+   "A_tadpole_ok": 17,
+   "ABC_tadpole_BC_meet": 14,
+   "AC": 14,
+   "breaking_curve": 10,
+   "B_ok_for_SpR": 10,
+   "B_classes": 10,
+   "IS0_nR3": 4,
+   "budget": 4,
+   "mixed_degrees": 4
+  }
+ }
+]

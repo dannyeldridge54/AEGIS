@@ -733,9 +733,14 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
 - Search limit (not structural): flux coefficients |c| <= 2 on a331 and d730. Larger |c| raises -F^2 and the budget, so a pass there is unlikely but not excluded.
 - c_H wheel not run: it was conditional on a stage-4 survivor.
 
-## C77–C80 + review + D2629 (30 Nov 2026)
-- C77: refined, tadpole-gated stage 3 on the 62 unrun (fold, O7) pairs: 60 no pass, 2 timeouts (69aa x4, e1d9 x2; internal alarm). C78 B-field class dedupe (validated on fbfa x3). C80 rerun with long alarm: pending.
-- U30 fold-library unit on the board (36 IN / 13 EDGE / 1 OUT).
-- Review: no positive control, small library, model class fixed early, estimates near the edge, nothing pre-registered since C58.
-- **D2629: positive control (0811.2936) reproduces geometry and spectrum, but the engine's O7 coefficient (1/2) gives a non-integer index; coefficient 1 gives the paper's answer.
-  All I_S / I_A based verdicts C58–C80 are suspended until rerun.**
+## C81–C87 (30 Nov 2026) — corrected-index rerun (PREREG C81), needs wheel, triangle screen, filtration wheel
+- C81 (locked, sha 40caecaf): fold_wheel.sa_index (O7C = 1) + positive_control gate (0811.2936) in every script. Library 77 pairs: 76 no pass, 69aa x4 OPEN (timeout). 467f: no pass (no spin Sp(1)_R partner).
+  R1 467f PS on copies stands (copies miss O7 and images). R2 U(5): with O7C = 1, I_A = 2 int D.D_O7.F when I_S = 0 -> three 10s impossible (parity, exact).
+- C83 needs wheel: stop gates room 23, U(4) tadpole 20, tadpole+Higgs-meet 16, I_S/n_R 10, breaking 6, n_L 2. Compass: room rho +0.76 (deep median 77 vs 6), h11- +0.36.
+  On the two deepest pairs the only Sp(1)_L allowed by tadpole + B-C meet never meets the U(4): n_L = 0 identically.
+- C84 flux-free triangle screen over cy_index_v2 (517 folds, h11 <= 45; split cluster rays excluded): 1101 pairs, 187 PASS on 148 folds, rooms up to ~1000.
+- C86 (same locked gates, wider population): 4 PASS3; stage 4 ALL for 43f5 x3, 8b04 x3, 90221 x2 (76d8 fails Whitney). All have B∩C = P1(s): no Higgs zero modes (h0(K^1/2) = 0).
+- C87: exact Smith-normal-form flux solver (fold_wheel.solve_flux; regression: reproduces C72's old-coefficient pass, none at O7C = 1) + Higgs gate H1 (B∩C genus >= 1).
+  Filtration wheel on all 187: 186 closed EXACTLY (124 linear system unsolvable, 54 no Higgs curve, 6 tadpole/meet, 2 breaking), 1 (047f x2) reaches the quadratic window
+  but every solution fails per-component integral degrees (kbox 1..3). No fold with families + breaking + Higgs in the index (h11 <= 45).
+- C88 board fit (scalar axis): 90221 x2 allows g_L = g_R in its D-term Kahler region, hidden room 145/195 -> best partial; 43f5 room nearly full; 8b04, 76d8 cannot reach g_L = g_R.

@@ -1,0 +1,3777 @@
+{
+ "rounds": [
+  {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "n": 187,
+   "PASS3": 0,
+   "widen": 0,
+   "closed_exact": 186
+  }
+ ],
+ "state": {
+  "6cb696cc92b9:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 6,
+    "AC": 6,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 10,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "6cb696cc92b9:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 6,
+    "AC": 6,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 10,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "6cb696cc92b9:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 6,
+    "AC": 6,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 10,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "cf68feac3fd2:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 4,
+    "ABC_tadpole_BC_meet": 4,
+    "AC": 4,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 4,
+    "B_classes": 4,
+    "H1_higgs_curve": 4,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "cf68feac3fd2:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 18,
+    "AC": 18,
+    "breaking_curve": 18,
+    "B_ok_for_SpR": 18,
+    "B_classes": 18,
+    "H1_higgs_curve": 36,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "cf68feac3fd2:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 4,
+    "ABC_tadpole_BC_meet": 4,
+    "AC": 4,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 4,
+    "B_classes": 4,
+    "H1_higgs_curve": 4,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "1e3c4c1b933b:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 9,
+    "AC": 9,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 8,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "3faee73b4535:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 3
+   },
+   "found": null
+  },
+  "3faee73b4535:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 4
+   },
+   "found": null
+  },
+  "74b9039204c7:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 16,
+    "AC": 16,
+    "breaking_curve": 8,
+    "B_ok_for_SpR": 13,
+    "B_classes": 13,
+    "H1_higgs_curve": 17,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "74b9039204c7:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 4,
+    "ABC_tadpole_BC_meet": 11,
+    "AC": 11,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 3,
+    "B_classes": 3,
+    "H1_higgs_curve": 6,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "a79b896f499d:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 7,
+    "ABC_tadpole_BC_meet": 32,
+    "AC": 32,
+    "breaking_curve": 12,
+    "B_ok_for_SpR": 12,
+    "B_classes": 12,
+    "H1_higgs_curve": 14,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "61bcebd43baa:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 16,
+    "AC": 16,
+    "breaking_curve": 8,
+    "B_ok_for_SpR": 8,
+    "B_classes": 8,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "7afc6d0fd35e:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 8,
+    "ABC_tadpole_BC_meet": 10,
+    "AC": 10,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 4,
+    "B_classes": 4,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "a947ffb550ba:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 8,
+    "ABC_tadpole_BC_meet": 42,
+    "AC": 42,
+    "breaking_curve": 12,
+    "B_ok_for_SpR": 12,
+    "B_classes": 12,
+    "H1_higgs_curve": 23,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "b57fdcc3a073:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 8,
+    "ABC_tadpole_BC_meet": 12,
+    "AC": 12,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 3,
+    "B_classes": 3,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "eb1140c26889:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 12,
+    "AC": 12,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 8,
+    "B_classes": 8,
+    "H1_higgs_curve": 9,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "eb1140c26889:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 12,
+    "AC": 12,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 8,
+    "B_classes": 8,
+    "H1_higgs_curve": 9,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "0beb0afc4ba4:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 6,
+    "AC": 6,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 5,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "0beb0afc4ba4:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 6,
+    "AC": 6,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 5,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "0beb0afc4ba4:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 7,
+    "ABC_tadpole_BC_meet": 13,
+    "AC": 13,
+    "breaking_curve": 13,
+    "B_ok_for_SpR": 26,
+    "B_classes": 22,
+    "H1_higgs_curve": 17,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "86fd99c9f3c5:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 3
+   },
+   "found": null
+  },
+  "86fd99c9f3c5:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 3
+   },
+   "found": null
+  },
+  "86fd99c9f3c5:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 5,
+    "AC": 5,
+    "breaking_curve": 5,
+    "B_ok_for_SpR": 20,
+    "B_classes": 18,
+    "H1_higgs_curve": 5,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "86fd99c9f3c5:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 4,
+    "ABC_tadpole_BC_meet": 2,
+    "AC": 2,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "dca682622912:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 5,
+    "AC": 5,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "dca682622912:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 7,
+    "ABC_tadpole_BC_meet": 12,
+    "AC": 12,
+    "breaking_curve": 9,
+    "B_ok_for_SpR": 15,
+    "B_classes": 15,
+    "H1_higgs_curve": 8,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "316eaf936f60:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 8,
+    "ABC_tadpole_BC_meet": 20,
+    "AC": 20,
+    "breaking_curve": 8,
+    "B_ok_for_SpR": 13,
+    "B_classes": 13,
+    "H1_higgs_curve": 5,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "316eaf936f60:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 8,
+    "AC": 8,
+    "breaking_curve": 1,
+    "B_ok_for_SpR": 1,
+    "B_classes": 1,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "48dfb57d2593:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 10,
+    "ABC_tadpole_BC_meet": 12,
+    "AC": 12,
+    "breaking_curve": 5,
+    "B_ok_for_SpR": 5,
+    "B_classes": 5,
+    "H1_higgs_curve": 3,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "e19fa1b78492:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 10,
+    "ABC_tadpole_BC_meet": 48,
+    "AC": 48,
+    "breaking_curve": 32,
+    "B_ok_for_SpR": 32,
+    "B_classes": 32,
+    "H1_higgs_curve": 51,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "a1edba97382a:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 9,
+    "ABC_tadpole_BC_meet": 6,
+    "AC": 6,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 12,
+    "B_classes": 9,
+    "H1_higgs_curve": 6,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "018d563ebd2e:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 10,
+    "ABC_tadpole_BC_meet": 29,
+    "AC": 29,
+    "breaking_curve": 5,
+    "B_ok_for_SpR": 5,
+    "B_classes": 5,
+    "H1_higgs_curve": 6,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "229a59ed34fd:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 11,
+    "ABC_tadpole_BC_meet": 5,
+    "AC": 5,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 3,
+    "B_classes": 3,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "49d7193708b3:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 12,
+    "ABC_tadpole_BC_meet": 36,
+    "AC": 36,
+    "breaking_curve": 17,
+    "B_ok_for_SpR": 17,
+    "B_classes": 17,
+    "H1_higgs_curve": 24,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "c809d793b4a1:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 12,
+    "ABC_tadpole_BC_meet": 44,
+    "AC": 44,
+    "breaking_curve": 21,
+    "B_ok_for_SpR": 21,
+    "B_classes": 21,
+    "H1_higgs_curve": 23,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "3ada28b6c021:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 7
+   },
+   "found": null
+  },
+  "07d041a45957:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 8,
+    "AC": 8,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 12,
+    "B_classes": 12,
+    "H1_higgs_curve": 1,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "07d041a45957:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 10,
+    "ABC_tadpole_BC_meet": 50,
+    "AC": 50,
+    "breaking_curve": 16,
+    "B_ok_for_SpR": 16,
+    "B_classes": 16,
+    "H1_higgs_curve": 19,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "27f0d9ac94f4:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 10,
+    "ABC_tadpole_BC_meet": 9,
+    "AC": 9,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 3,
+    "B_classes": 3,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "27f0d9ac94f4:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 8,
+    "ABC_tadpole_BC_meet": 9,
+    "AC": 9,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 12,
+    "B_classes": 12,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "4de622d4c948:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 13,
+    "ABC_tadpole_BC_meet": 70,
+    "AC": 70,
+    "breaking_curve": 39,
+    "B_ok_for_SpR": 39,
+    "B_classes": 39,
+    "H1_higgs_curve": 48,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "5732208658cd:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 14,
+    "ABC_tadpole_BC_meet": 8,
+    "AC": 8,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 6,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "63af9b187bf7:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 9,
+    "ABC_tadpole_BC_meet": 3,
+    "AC": 3,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 3,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "63af9b187bf7:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 9,
+    "ABC_tadpole_BC_meet": 3,
+    "AC": 3,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 3,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "79452f1a3624:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 13,
+    "ABC_tadpole_BC_meet": 16,
+    "AC": 16,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 4,
+    "B_classes": 4,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "8939cb43d061:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 14,
+    "ABC_tadpole_BC_meet": 16,
+    "AC": 16,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "122f94455e0a:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 9,
+    "ABC_tadpole_BC_meet": 8,
+    "AC": 8,
+    "breaking_curve": 5,
+    "B_ok_for_SpR": 28,
+    "B_classes": 15,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "042dbd0e33ec:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 8,
+    "ABC_tadpole_BC_meet": 11,
+    "AC": 11,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 3,
+    "B_classes": 3,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "042dbd0e33ec:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 12,
+    "ABC_tadpole_BC_meet": 25,
+    "AC": 25,
+    "breaking_curve": 10,
+    "B_ok_for_SpR": 28,
+    "B_classes": 28,
+    "H1_higgs_curve": 6,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "1fc04cbda39d:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 12,
+    "ABC_tadpole_BC_meet": 10,
+    "AC": 10,
+    "breaking_curve": 10,
+    "B_ok_for_SpR": 40,
+    "B_classes": 14,
+    "H1_higgs_curve": 12,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "76d81854c6a2:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 11,
+    "ABC_tadpole_BC_meet": 5,
+    "AC": 5,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "a08ee806beca:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 13,
+    "ABC_tadpole_BC_meet": 70,
+    "AC": 70,
+    "breaking_curve": 27,
+    "B_ok_for_SpR": 27,
+    "B_classes": 27,
+    "H1_higgs_curve": 24,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "25b5971a62ad:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 16,
+    "ABC_tadpole_BC_meet": 38,
+    "AC": 38,
+    "breaking_curve": 38,
+    "B_ok_for_SpR": 38,
+    "B_classes": 38,
+    "H1_higgs_curve": 54,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "84cdd01edb43:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 7,
+    "ABC_tadpole_BC_meet": 27,
+    "AC": 27,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 80,
+    "B_classes": 80,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "aa7dd0e24f00:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 16,
+    "ABC_tadpole_BC_meet": 47,
+    "AC": 47,
+    "breaking_curve": 19,
+    "B_ok_for_SpR": 19,
+    "B_classes": 19,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "bf3724d012d5:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 17,
+    "ABC_tadpole_BC_meet": 31,
+    "AC": 31,
+    "breaking_curve": 10,
+    "B_ok_for_SpR": 10,
+    "B_classes": 10,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "d5123e4eaa00:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 13,
+    "ABC_tadpole_BC_meet": 30,
+    "AC": 30,
+    "breaking_curve": 15,
+    "B_ok_for_SpR": 15,
+    "B_classes": 15,
+    "H1_higgs_curve": 9,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "8b1f4f21dba8:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 17,
+    "ABC_tadpole_BC_meet": 30,
+    "AC": 30,
+    "breaking_curve": 22,
+    "B_ok_for_SpR": 22,
+    "B_classes": 22,
+    "H1_higgs_curve": 28,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "be7a842949ca:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 14,
+    "ABC_tadpole_BC_meet": 10,
+    "AC": 10,
+    "breaking_curve": 7,
+    "B_ok_for_SpR": 28,
+    "B_classes": 16,
+    "H1_higgs_curve": 8,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "d9777206a663:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 17,
+    "ABC_tadpole_BC_meet": 45,
+    "AC": 45,
+    "breaking_curve": 27,
+    "B_ok_for_SpR": 27,
+    "B_classes": 27,
+    "H1_higgs_curve": 39,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "91c9405e7ede:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 17,
+    "ABC_tadpole_BC_meet": 24,
+    "AC": 24,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 12,
+    "B_classes": 7,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "91c9405e7ede:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 12,
+    "ABC_tadpole_BC_meet": 16,
+    "AC": 16,
+    "breaking_curve": 5,
+    "B_ok_for_SpR": 5,
+    "B_classes": 5,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "11598d007676:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 15,
+    "ABC_tadpole_BC_meet": 19,
+    "AC": 19,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "18ba1b940256:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 16,
+    "ABC_tadpole_BC_meet": 15,
+    "AC": 15,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 4,
+    "B_classes": 4,
+    "H1_higgs_curve": 4,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "6ce98955057b:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 14,
+    "ABC_tadpole_BC_meet": 18,
+    "AC": 18,
+    "breaking_curve": 12,
+    "B_ok_for_SpR": 80,
+    "B_classes": 29,
+    "H1_higgs_curve": 10,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "ef267d9e77af:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 17,
+    "ABC_tadpole_BC_meet": 14,
+    "AC": 14,
+    "breaking_curve": 10,
+    "B_ok_for_SpR": 10,
+    "B_classes": 10,
+    "H1_higgs_curve": 12,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "2cea7f2fc4c0:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 15,
+    "ABC_tadpole_BC_meet": 10,
+    "AC": 10,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "c6e9b3454e08:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 20,
+    "ABC_tadpole_BC_meet": 8,
+    "AC": 8,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 4,
+    "B_classes": 4,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "b06188a40203:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 17,
+    "ABC_tadpole_BC_meet": 13,
+    "AC": 13,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 3,
+    "B_classes": 3,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "88cea154a007:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 9,
+    "ABC_tadpole_BC_meet": 3,
+    "AC": 3,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 192,
+    "B_classes": 9,
+    "H1_higgs_curve": 3,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "88cea154a007:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 9,
+    "ABC_tadpole_BC_meet": 3,
+    "AC": 3,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 192,
+    "B_classes": 9,
+    "H1_higgs_curve": 3,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "047f09706ed5:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 13,
+    "ABC_tadpole_BC_meet": 70,
+    "AC": 70,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 3,
+    "B_classes": 3,
+    "H1_higgs_curve": 6,
+    "solvable": 4,
+    "quad_window": 34,
+    "dk_nonint": 34
+   },
+   "found": null
+  },
+  "b59d4a408729:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 18,
+    "ABC_tadpole_BC_meet": 52,
+    "AC": 52,
+    "breaking_curve": 24,
+    "B_ok_for_SpR": 90,
+    "B_classes": 90,
+    "H1_higgs_curve": 25,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "d4698eb8f771:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 20,
+    "ABC_tadpole_BC_meet": 38,
+    "AC": 38,
+    "breaking_curve": 8,
+    "B_ok_for_SpR": 8,
+    "B_classes": 8,
+    "H1_higgs_curve": 4,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "90221f256e1c:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 11,
+    "ABC_tadpole_BC_meet": 24,
+    "AC": 24,
+    "breaking_curve": 1,
+    "B_ok_for_SpR": 1,
+    "B_classes": 1,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "90221f256e1c:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 15,
+    "ABC_tadpole_BC_meet": 38,
+    "AC": 38,
+    "breaking_curve": 8,
+    "B_ok_for_SpR": 128,
+    "B_classes": 128,
+    "H1_higgs_curve": 6,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "43f5eb249b87:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 10,
+    "ABC_tadpole_BC_meet": 42,
+    "AC": 42,
+    "breaking_curve": 5,
+    "B_ok_for_SpR": 14,
+    "B_classes": 14,
+    "H1_higgs_curve": 4,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "d4ed1522e2d0:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 25,
+    "ABC_tadpole_BC_meet": 20,
+    "AC": 20,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 4,
+    "B_classes": 4,
+    "H1_higgs_curve": 4,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "eef4ca7ccc46:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 4,
+    "AC": 4,
+    "breaking_curve": 1,
+    "B_ok_for_SpR": 4,
+    "B_classes": 4,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "a0491b510dbb:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 19,
+    "ABC_tadpole_BC_meet": 45,
+    "AC": 45,
+    "breaking_curve": 14,
+    "B_ok_for_SpR": 14,
+    "B_classes": 14,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "c95049e60e4f:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 23,
+    "ABC_tadpole_BC_meet": 22,
+    "AC": 22,
+    "breaking_curve": 7,
+    "B_ok_for_SpR": 28,
+    "B_classes": 10,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "e0db64d880f1:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 18,
+    "ABC_tadpole_BC_meet": 52,
+    "AC": 52,
+    "breaking_curve": 21,
+    "B_ok_for_SpR": 912,
+    "B_classes": 176,
+    "H1_higgs_curve": 12,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "e0db64d880f1:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 15,
+    "ABC_tadpole_BC_meet": 18,
+    "AC": 18,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 6,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "6e7760201510:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 30,
+    "ABC_tadpole_BC_meet": 55,
+    "AC": 55,
+    "breaking_curve": 22,
+    "B_ok_for_SpR": 22,
+    "B_classes": 22,
+    "H1_higgs_curve": 4,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "c6b5a46581ee:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 18,
+    "ABC_tadpole_BC_meet": 31,
+    "AC": 31,
+    "breaking_curve": 7,
+    "B_ok_for_SpR": 56,
+    "B_classes": 16,
+    "H1_higgs_curve": 3,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "2cd59d346d29:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 21,
+    "ABC_tadpole_BC_meet": 22,
+    "AC": 22,
+    "breaking_curve": 5,
+    "B_ok_for_SpR": 80,
+    "B_classes": 56,
+    "H1_higgs_curve": 3,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "75afd462739f:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 30,
+    "ABC_tadpole_BC_meet": 10,
+    "AC": 10,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 12,
+    "B_classes": 12,
+    "H1_higgs_curve": 4,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "d7141c5b52c9:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 13,
+    "ABC_tadpole_BC_meet": 57,
+    "AC": 57,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "db7872918577:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 23,
+    "ABC_tadpole_BC_meet": 29,
+    "AC": 29,
+    "breaking_curve": 23,
+    "B_ok_for_SpR": 1424,
+    "B_classes": 173,
+    "H1_higgs_curve": 30,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "1eb6d54e99e5:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 19,
+    "ABC_tadpole_BC_meet": 17,
+    "AC": 17,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "2f65180ce057:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 26,
+    "ABC_tadpole_BC_meet": 59,
+    "AC": 59,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 4,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "e39b9326d686:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 33,
+    "ABC_tadpole_BC_meet": 30,
+    "AC": 30,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 12,
+    "B_classes": 5,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "078ed95bcfb6:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 34,
+    "ABC_tadpole_BC_meet": 90,
+    "AC": 90,
+    "breaking_curve": 26,
+    "B_ok_for_SpR": 208,
+    "B_classes": 208,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "6c564a0f9918:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 22,
+    "ABC_tadpole_BC_meet": 41,
+    "AC": 41,
+    "breaking_curve": 14,
+    "B_ok_for_SpR": 5760,
+    "B_classes": 576,
+    "H1_higgs_curve": 10,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "6c15f5777cb8:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 18,
+    "ABC_tadpole_BC_meet": 17,
+    "AC": 17,
+    "breaking_curve": 7,
+    "B_ok_for_SpR": 7,
+    "B_classes": 7,
+    "H1_higgs_curve": 5,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "6c15f5777cb8:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 21,
+    "ABC_tadpole_BC_meet": 23,
+    "AC": 23,
+    "breaking_curve": 10,
+    "B_ok_for_SpR": 8192,
+    "B_classes": 64,
+    "H1_higgs_curve": 10,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "e1d9118b0622:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 22,
+    "ABC_tadpole_BC_meet": 14,
+    "AC": 14,
+    "breaking_curve": 14,
+    "B_ok_for_SpR": 14336,
+    "B_classes": 4992,
+    "H1_higgs_curve": 18,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "344d2abc357f:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 20,
+    "ABC_tadpole_BC_meet": 17,
+    "AC": 17,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 12288,
+    "B_classes": 1152,
+    "H1_higgs_curve": 2,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "ae61958c5948:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 28,
+    "ABC_tadpole_BC_meet": 25,
+    "AC": 25,
+    "breaking_curve": 9,
+    "B_ok_for_SpR": 9,
+    "B_classes": 9,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "e0751d005148:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 33,
+    "ABC_tadpole_BC_meet": 71,
+    "AC": 71,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "7667a0ba12c8:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 13,
+    "ABC_tadpole_BC_meet": 7,
+    "AC": 7,
+    "breaking_curve": 1,
+    "B_ok_for_SpR": 64,
+    "B_classes": 1,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "8a4bdceab39a:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 13,
+    "ABC_tadpole_BC_meet": 7,
+    "AC": 7,
+    "breaking_curve": 1,
+    "B_ok_for_SpR": 64,
+    "B_classes": 16,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "9989d062708d:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 27,
+    "ABC_tadpole_BC_meet": 38,
+    "AC": 38,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "781874d6e3df:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 41,
+    "ABC_tadpole_BC_meet": 41,
+    "AC": 41,
+    "breaking_curve": 8,
+    "B_ok_for_SpR": 8,
+    "B_classes": 8,
+    "H1_higgs_curve": 6,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "d1b8c11e4557:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 4,
+    "ABC_tadpole_BC_meet": 12,
+    "AC": 12,
+    "breaking_curve": 12,
+    "B_ok_for_SpR": 12,
+    "B_classes": 12,
+    "H1_higgs_curve": 24,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "2a7909335ba0:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 21,
+    "AC": 21,
+    "breaking_curve": 7,
+    "B_ok_for_SpR": 7,
+    "B_classes": 7,
+    "H1_higgs_curve": 5,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "2a7909335ba0:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 28,
+    "AC": 28,
+    "breaking_curve": 12,
+    "B_ok_for_SpR": 12,
+    "B_classes": 12,
+    "H1_higgs_curve": 13,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "3b09b1101511:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 11,
+    "AC": 11,
+    "breaking_curve": 9,
+    "B_ok_for_SpR": 9,
+    "B_classes": 9,
+    "H1_higgs_curve": 14,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "3b09b1101511:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 11,
+    "AC": 11,
+    "breaking_curve": 9,
+    "B_ok_for_SpR": 9,
+    "B_classes": 9,
+    "H1_higgs_curve": 14,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "3b09b1101511:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 11,
+    "AC": 11,
+    "breaking_curve": 9,
+    "B_ok_for_SpR": 9,
+    "B_classes": 9,
+    "H1_higgs_curve": 14,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "720c0e5a78ff:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 28,
+    "AC": 28,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 12,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "be035e9266e0:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 28,
+    "AC": 28,
+    "breaking_curve": 18,
+    "B_ok_for_SpR": 18,
+    "B_classes": 18,
+    "H1_higgs_curve": 36,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "c95144d73926:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 9,
+    "AC": 9,
+    "breaking_curve": 9,
+    "B_ok_for_SpR": 9,
+    "B_classes": 9,
+    "H1_higgs_curve": 11,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "783eb89c7310:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 7,
+    "ABC_tadpole_BC_meet": 19,
+    "AC": 19,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 3,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "e67791335ac5:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 7,
+    "ABC_tadpole_BC_meet": 19,
+    "AC": 19,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 4,
+    "B_classes": 4,
+    "H1_higgs_curve": 2,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "7a634b246249:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 8,
+    "ABC_tadpole_BC_meet": 12,
+    "AC": 12,
+    "breaking_curve": 9,
+    "B_ok_for_SpR": 9,
+    "B_classes": 9,
+    "H1_higgs_curve": 11,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "94a3d738a8b0:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 8,
+    "ABC_tadpole_BC_meet": 10,
+    "AC": 10,
+    "breaking_curve": 7,
+    "B_ok_for_SpR": 7,
+    "B_classes": 7,
+    "H1_higgs_curve": 8,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "a0d4a21f18bb:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 8,
+    "ABC_tadpole_BC_meet": 42,
+    "AC": 42,
+    "breaking_curve": 12,
+    "B_ok_for_SpR": 12,
+    "B_classes": 12,
+    "H1_higgs_curve": 13,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "a0d4a21f18bb:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 4,
+    "ABC_tadpole_BC_meet": 4,
+    "AC": 4,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "a0d4a21f18bb:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 22,
+    "AC": 22,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 4,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "a0d4a21f18bb:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 4,
+    "ABC_tadpole_BC_meet": 4,
+    "AC": 4,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "da39ce47a23e:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 8,
+    "ABC_tadpole_BC_meet": 18,
+    "AC": 18,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 6,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "da39ce47a23e:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 7,
+    "AC": 7,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 2,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "04ca7ce62b5e:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 7,
+    "ABC_tadpole_BC_meet": 28,
+    "AC": 28,
+    "breaking_curve": 20,
+    "B_ok_for_SpR": 33,
+    "B_classes": 33,
+    "H1_higgs_curve": 31,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "aa02e076ede1:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 8,
+    "AC": 8,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 3,
+    "B_classes": 3,
+    "H1_higgs_curve": 3,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "aa02e076ede1:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 6,
+    "ABC_tadpole_BC_meet": 16,
+    "AC": 16,
+    "breaking_curve": 9,
+    "B_ok_for_SpR": 9,
+    "B_classes": 9,
+    "H1_higgs_curve": 11,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "aa02e076ede1:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 7,
+    "ABC_tadpole_BC_meet": 20,
+    "AC": 20,
+    "breaking_curve": 10,
+    "B_ok_for_SpR": 17,
+    "B_classes": 17,
+    "H1_higgs_curve": 14,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "aa02e076ede1:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 3,
+    "ABC_tadpole_BC_meet": 6,
+    "AC": 6,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 2,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "c2fa6f323502:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 10,
+    "ABC_tadpole_BC_meet": 20,
+    "AC": 20,
+    "breaking_curve": 5,
+    "B_ok_for_SpR": 5,
+    "B_classes": 5,
+    "H1_higgs_curve": 2,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "8b04259a2e7c:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 13,
+    "AC": 13,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 8,
+    "B_classes": 8,
+    "H1_higgs_curve": 2,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "8b04259a2e7c:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 7,
+    "ABC_tadpole_BC_meet": 32,
+    "AC": 32,
+    "breaking_curve": 8,
+    "B_ok_for_SpR": 8,
+    "B_classes": 8,
+    "H1_higgs_curve": 8,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "8b04259a2e7c:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 13,
+    "AC": 13,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 8,
+    "B_classes": 8,
+    "H1_higgs_curve": 2,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "f24e91104615:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 9,
+    "ABC_tadpole_BC_meet": 10,
+    "AC": 10,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 2,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "f24e91104615:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 11,
+    "ABC_tadpole_BC_meet": 16,
+    "AC": 16,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 6,
+    "B_classes": 6,
+    "H1_higgs_curve": 6,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "f86b424e9695:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 11,
+    "ABC_tadpole_BC_meet": 37,
+    "AC": 37,
+    "breaking_curve": 12,
+    "B_ok_for_SpR": 12,
+    "B_classes": 12,
+    "H1_higgs_curve": 6,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "2f22c7ecccf6:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 11,
+    "ABC_tadpole_BC_meet": 8,
+    "AC": 8,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 4,
+    "B_classes": 4,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "4919c522c735:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 7,
+    "ABC_tadpole_BC_meet": 32,
+    "AC": 32,
+    "breaking_curve": 10,
+    "B_ok_for_SpR": 62,
+    "B_classes": 62,
+    "H1_higgs_curve": 10,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "7ec1041b1055:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 11,
+    "ABC_tadpole_BC_meet": 52,
+    "AC": 52,
+    "breaking_curve": 28,
+    "B_ok_for_SpR": 47,
+    "B_classes": 47,
+    "H1_higgs_curve": 33,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "02f107a598fb:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 10,
+    "ABC_tadpole_BC_meet": 10,
+    "AC": 10,
+    "breaking_curve": 10,
+    "B_ok_for_SpR": 40,
+    "B_classes": 29,
+    "H1_higgs_curve": 12,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "0b3acb91ef9c:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 10,
+    "ABC_tadpole_BC_meet": 23,
+    "AC": 23,
+    "breaking_curve": 11,
+    "B_ok_for_SpR": 38,
+    "B_classes": 23,
+    "H1_higgs_curve": 11,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "53f0a198d2f8:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 14,
+    "ABC_tadpole_BC_meet": 32,
+    "AC": 32,
+    "breaking_curve": 11,
+    "B_ok_for_SpR": 11,
+    "B_classes": 11,
+    "H1_higgs_curve": 12,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "dc054fcb937a:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 8,
+    "ABC_tadpole_BC_meet": 33,
+    "AC": 33,
+    "breaking_curve": 8,
+    "B_ok_for_SpR": 8,
+    "B_classes": 8,
+    "H1_higgs_curve": 14,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "36e9580ad186:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 13,
+    "ABC_tadpole_BC_meet": 33,
+    "AC": 33,
+    "breaking_curve": 10,
+    "B_ok_for_SpR": 16,
+    "B_classes": 16,
+    "H1_higgs_curve": 9,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "8a75f0913562:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 13,
+    "ABC_tadpole_BC_meet": 26,
+    "AC": 26,
+    "breaking_curve": 26,
+    "B_ok_for_SpR": 52,
+    "B_classes": 41,
+    "H1_higgs_curve": 36,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "63b44fbecd51:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 15,
+    "ABC_tadpole_BC_meet": 10,
+    "AC": 10,
+    "breaking_curve": 5,
+    "B_ok_for_SpR": 5,
+    "B_classes": 5,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "7cdbad1dbab8:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 12,
+    "ABC_tadpole_BC_meet": 22,
+    "AC": 22,
+    "breaking_curve": 16,
+    "B_ok_for_SpR": 58,
+    "B_classes": 31,
+    "H1_higgs_curve": 19,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "a723d5aa1c7b:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 14,
+    "ABC_tadpole_BC_meet": 29,
+    "AC": 29,
+    "breaking_curve": 13,
+    "B_ok_for_SpR": 26,
+    "B_classes": 19,
+    "H1_higgs_curve": 11,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "19540acce337:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 17,
+    "ABC_tadpole_BC_meet": 43,
+    "AC": 43,
+    "breaking_curve": 20,
+    "B_ok_for_SpR": 20,
+    "B_classes": 20,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "4aa29fffb75e:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 16,
+    "ABC_tadpole_BC_meet": 24,
+    "AC": 24,
+    "breaking_curve": 14,
+    "B_ok_for_SpR": 14,
+    "B_classes": 14,
+    "H1_higgs_curve": 18,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "e43e813aa65a:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 11,
+    "ABC_tadpole_BC_meet": 9,
+    "AC": 9,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 32,
+    "B_classes": 6,
+    "H1_higgs_curve": 6,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "e43e813aa65a:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 10,
+    "ABC_tadpole_BC_meet": 6,
+    "AC": 6,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 3,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "e820784fe8c5:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 17,
+    "ABC_tadpole_BC_meet": 39,
+    "AC": 39,
+    "breaking_curve": 14,
+    "B_ok_for_SpR": 14,
+    "B_classes": 14,
+    "H1_higgs_curve": 4,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "bf6ec260d24a:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 10,
+    "ABC_tadpole_BC_meet": 18,
+    "AC": 18,
+    "breaking_curve": 11,
+    "B_ok_for_SpR": 104,
+    "B_classes": 52,
+    "H1_higgs_curve": 3,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "d3b3ffa52781:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 8
+   },
+   "found": null
+  },
+  "851a4ac0e20f:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 17,
+    "ABC_tadpole_BC_meet": 7,
+    "AC": 7,
+    "breaking_curve": 1,
+    "B_ok_for_SpR": 2,
+    "B_classes": 1,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "5b19cd8cd479:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 14,
+    "ABC_tadpole_BC_meet": 12,
+    "AC": 12,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 32,
+    "B_classes": 10,
+    "H1_higgs_curve": 4,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "921836b8db22:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 17,
+    "ABC_tadpole_BC_meet": 45,
+    "AC": 45,
+    "breaking_curve": 18,
+    "B_ok_for_SpR": 18,
+    "B_classes": 18,
+    "H1_higgs_curve": 9,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "3f0c9477b6a4:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 19,
+    "ABC_tadpole_BC_meet": 36,
+    "AC": 36,
+    "breaking_curve": 12,
+    "B_ok_for_SpR": 24,
+    "B_classes": 15,
+    "H1_higgs_curve": 9,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "68fe8fb144a6:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 15,
+    "ABC_tadpole_BC_meet": 14,
+    "AC": 14,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 3,
+    "B_classes": 3,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "89c77372f498:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 17,
+    "ABC_tadpole_BC_meet": 31,
+    "AC": 31,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 4,
+    "B_classes": 4,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "a65863cec13b:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 4,
+    "AC": 4
+   },
+   "found": null
+  },
+  "a65863cec13b:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 5,
+    "ABC_tadpole_BC_meet": 4,
+    "AC": 4
+   },
+   "found": null
+  },
+  "8f71ae5fef2e:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 16,
+    "ABC_tadpole_BC_meet": 33,
+    "AC": 33,
+    "breaking_curve": 22,
+    "B_ok_for_SpR": 160,
+    "B_classes": 46,
+    "H1_higgs_curve": 18,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "1e982408d5d0:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 20,
+    "ABC_tadpole_BC_meet": 41,
+    "AC": 41,
+    "breaking_curve": 17,
+    "B_ok_for_SpR": 57,
+    "B_classes": 57,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "9ab820e01e5e:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 21,
+    "ABC_tadpole_BC_meet": 42,
+    "AC": 42,
+    "breaking_curve": 10,
+    "B_ok_for_SpR": 10,
+    "B_classes": 10,
+    "H1_higgs_curve": 12,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "282037209cf8:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 19,
+    "ABC_tadpole_BC_meet": 49,
+    "AC": 49,
+    "breaking_curve": 28,
+    "B_ok_for_SpR": 180,
+    "B_classes": 112,
+    "H1_higgs_curve": 13,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "c51e7ddd2643:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 17,
+    "ABC_tadpole_BC_meet": 27,
+    "AC": 27,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 44,
+    "B_classes": 35,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "cbd48b8cb7ef:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 17,
+    "ABC_tadpole_BC_meet": 52,
+    "AC": 52,
+    "breaking_curve": 20,
+    "B_ok_for_SpR": 20,
+    "B_classes": 20,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "cbd48b8cb7ef:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 11,
+    "ABC_tadpole_BC_meet": 34,
+    "AC": 34,
+    "breaking_curve": 20,
+    "B_ok_for_SpR": 20,
+    "B_classes": 20,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "6dbf818310b7:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 15,
+    "ABC_tadpole_BC_meet": 39,
+    "AC": 39,
+    "breaking_curve": 13,
+    "B_ok_for_SpR": 104,
+    "B_classes": 36,
+    "H1_higgs_curve": 10,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "2a36e7581b76:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 14,
+    "ABC_tadpole_BC_meet": 66,
+    "AC": 66,
+    "breaking_curve": 8,
+    "B_ok_for_SpR": 8,
+    "B_classes": 8,
+    "H1_higgs_curve": 8,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "a8540e8a438d:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 18,
+    "ABC_tadpole_BC_meet": 28,
+    "AC": 28,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 48,
+    "B_classes": 14,
+    "H1_higgs_curve": 3,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "ba62db3455d4:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 20,
+    "ABC_tadpole_BC_meet": 17,
+    "AC": 17,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 192,
+    "B_classes": 16,
+    "H1_higgs_curve": 2,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "c74a794f2c84:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 19,
+    "ABC_tadpole_BC_meet": 3,
+    "AC": 3,
+    "breaking_curve": 1,
+    "B_ok_for_SpR": 16,
+    "B_classes": 2,
+    "H1_higgs_curve": 1,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "f3bb510d7d6a:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 22,
+    "ABC_tadpole_BC_meet": 30,
+    "AC": 30,
+    "breaking_curve": 1,
+    "B_ok_for_SpR": 32,
+    "B_classes": 4,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "d730870e5a19:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 23,
+    "ABC_tadpole_BC_meet": 19,
+    "AC": 19,
+    "breaking_curve": 1,
+    "B_ok_for_SpR": 8,
+    "B_classes": 8,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "9c2e2e3e3b85:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 29,
+    "ABC_tadpole_BC_meet": 50,
+    "AC": 50,
+    "breaking_curve": 22,
+    "B_ok_for_SpR": 60,
+    "B_classes": 60,
+    "H1_higgs_curve": 10,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "a33147d49be7:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 28,
+    "ABC_tadpole_BC_meet": 22,
+    "AC": 22,
+    "breaking_curve": 6,
+    "B_ok_for_SpR": 48,
+    "B_classes": 12,
+    "H1_higgs_curve": 10,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "fbfa7d4cccaa:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 22,
+    "ABC_tadpole_BC_meet": 7,
+    "AC": 7,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 128,
+    "B_classes": 28,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "e32b49237435:x1": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 17,
+    "ABC_tadpole_BC_meet": 10,
+    "AC": 10,
+    "breaking_curve": 3,
+    "B_ok_for_SpR": 96,
+    "B_classes": 48,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "1ac8f16a55f2:x3": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 26,
+    "ABC_tadpole_BC_meet": 54,
+    "AC": 54,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 4,
+    "B_classes": 4,
+    "H1_higgs_curve": 3,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "95ef1b75cc57:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 23,
+    "ABC_tadpole_BC_meet": 10,
+    "AC": 10,
+    "breaking_curve": 2,
+    "B_ok_for_SpR": 2,
+    "B_classes": 2,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  },
+  "ffede78ddbe0:x2": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 34,
+    "ABC_tadpole_BC_meet": 47,
+    "AC": 47,
+    "breaking_curve": 17,
+    "B_ok_for_SpR": 68,
+    "B_classes": 20,
+    "H1_higgs_curve": 15,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "18c598f72c25:x0": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 29,
+    "ABC_tadpole_BC_meet": 23,
+    "AC": 23,
+    "breaking_curve": 4,
+    "B_ok_for_SpR": 4,
+    "B_classes": 4,
+    "H1_higgs_curve": 2,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "69aa84e610c1:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 19,
+    "ABC_tadpole_BC_meet": 37,
+    "AC": 37,
+    "breaking_curve": 19,
+    "B_ok_for_SpR": 26768,
+    "B_classes": 26768,
+    "H1_higgs_curve": 18,
+    "solvable": 0,
+    "quad_window": 0
+   },
+   "found": null
+  },
+  "892016a54f1b:x4": {
+   "round": 0,
+   "dial": {
+    "KBOX": 1,
+    "KDIM": 10
+   },
+   "PASS3": false,
+   "error": "",
+   "gates": {
+    "A_tadpole_ok": 12,
+    "ABC_tadpole_BC_meet": 9,
+    "AC": 9,
+    "breaking_curve": 1,
+    "B_ok_for_SpR": 64,
+    "B_classes": 4,
+    "H1_higgs_curve": 0
+   },
+   "found": null
+  }
+ }
+}
