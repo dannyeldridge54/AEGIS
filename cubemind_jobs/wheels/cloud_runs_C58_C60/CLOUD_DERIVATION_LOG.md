@@ -732,3 +732,10 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   The wall is the D7 tadpole (8 D_O7 cannot absorb a U(4) on a divisor big enough to carry the breaking curve) together with the D3 room.
 - Search limit (not structural): flux coefficients |c| <= 2 on a331 and d730. Larger |c| raises -F^2 and the budget, so a pass there is unlikely but not excluded.
 - c_H wheel not run: it was conditional on a stage-4 survivor.
+
+## C77–C80 + review + D2629 (30 Nov 2026)
+- C77: refined, tadpole-gated stage 3 on the 62 unrun (fold, O7) pairs: 60 no pass, 2 timeouts (69aa x4, e1d9 x2; internal alarm). C78 B-field class dedupe (validated on fbfa x3). C80 rerun with long alarm: pending.
+- U30 fold-library unit on the board (36 IN / 13 EDGE / 1 OUT).
+- Review: no positive control, small library, model class fixed early, estimates near the edge, nothing pre-registered since C58.
+- **D2629: positive control (0811.2936) reproduces geometry and spectrum, but the engine's O7 coefficient (1/2) gives a non-integer index; coefficient 1 gives the paper's answer.
+  All I_S / I_A based verdicts C58–C80 are suspended until rerun.**

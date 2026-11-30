@@ -56,3 +56,4 @@ the theory must. Near-flat: (m3/2, delta) valley. Tilt valley: chi/Vol fixed by 
 
 E19 (C74). Placement gates before flux: any light that depends only on which divisors carry the stacks (D7 tadpole, Higgs-curve meet, spin) runs before the flux enumeration. C72 found a stage-3 "pass" that the tadpole killed at stage 4.
 E20 (C76). Expensive geometry is lazy: build cone generators etc. only when a light reads them (cytools dualize hung at large h11).
+E21 (D2629). Positive control first: the fold wheel must reproduce a published global model (standing control: 0811.2936 Sec. 5, two chiral 10s, I_S = 0) before any physics verdict. The O7 term in I_S/I_A carries coefficient 1 (0811.2936 Table 1), not 1/2.

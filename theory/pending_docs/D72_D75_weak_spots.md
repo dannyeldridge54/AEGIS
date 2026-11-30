@@ -29229,3 +29229,19 @@ Discrepancy flagged (not decided):
  - aegis_engine/constants.py uses g_s = 1.1547 (= 2/sqrt3, the tau = rho value) and gives W0 = 3.68 (D2627).
  - The factor is sqrt(1.1547/0.23) = 2.24. W0 is order one either way. Which g_s v6 adopts is the U8 "two couplings" question: g_s > 1 was referee finding M3 (round 1).
 Next on the board: replace U10's fixed 1.65 wheel by the derived D2626 form (R^4 = s^4(1+R), Delta N = 2.858 y/(1+y)).
+
+## D2629 — positive control for the fold wheel: 0811.2936 Sec. 5 global GUT reproduced; engine O7 coefficient fails it (30 Nov 2026, pp)
+Gap: the fold wheel had never been run on a published global model (review after C78). Status: **correction pending (engine-wide).**
+- Benchmark: Blumenhagen–Braun–Grimm–Weigand 0811.2936, M2 = P(1,1,1,6,9)[18] blown up over dP2, dP9^2 phase, GLSM eq. (83), SR ideal eq. (93),
+  involution x3 -> -x3, O7 = D3 + D7, U(5) on a dP9 (x5 or x8), L_a = O(-D6 - D_a), B = 1/2 D_a (eq. 146).
+- Geometry (computed, CYTools, cloud_runs_C58_C60/pp/d2629_control.py): h11 4, h21 214, chi -420; SR ideal matched exactly; D5, D7, D8 dP9 (chi 12, D^3 0),
+  D6 dP2 (chi 5, D^3 7), D3 K3; eq. (86) intersections D6^3 = 7, D5^2 D6 = -1, D5 D6 D7 = +1 reproduced. **Geometry: PASS.**
+- Spectrum: Riemann–Roch on the dP9, chi(L^2) - chi(L^-2) = 2 L.c1(S) = -2: two chiral 10s, matching eq. (154) (h1 6 vs 4). **PASS.**
+- Engine index (1209.3740 eq. 4, coefficient 1/2 on the O7 term, as used in every stage script): I_A = -1.50, I_S = -0.50. **Non-integer: FAIL.**
+- 0811.2936 Table 1 / eq. (36): multiplicities 1/2 (I_a'a +- 2 I_O7,a), i.e. coefficient 1 on int D_a D_O7 F, same tadpole normalisation sum N (D + D') = 8 D_O7.
+  With coefficient 1: I_A = -2, I_S = 0, exactly the paper's spectrum. (Sources differ by a factor 2 in the O7 term; integrality and the explicit model pick coefficient 1.)
+- Consequence: every gate built on I_S / I_A used half the O7 term: 467f families and Pati–Salam (C58–C61), the U(5) "I_A even" closure (C61c/d), and the I_S = 0 / n_R gates
+  of stages 2–4 (C66–C78), including the 0 / 77 library verdict. Those verdicts are **suspended, not retracted**, until rerun with the corrected term.
+  (Where D_a . D_O7 . F = 0 nothing changes.)
+- Protocol E21: no physics verdict from the fold wheel before it passes a published positive control; this one (0811.2936 Sec. 5) is now the standing control.
+Sources: arXiv:0811.2936 (eqs. 13, 36, 83, 86, 93, 146, 154; Table 1); arXiv:1209.3740 eq. 4.
