@@ -1,0 +1,59 @@
+{
+ "set_467f": [
+  4,
+  5,
+  11,
+  13,
+  17,
+  24,
+  29,
+  44
+ ],
+ "n": 773,
+ "F1": {
+  "value": 3,
+  "null_median": 1.0,
+  "p_ge": 0.13195342820181113,
+  "p_le": 0.9741267787839586,
+  "p_two_sided": 0.26390685640362227,
+  "notable": false
+ },
+ "F2": {
+  "value": 0,
+  "null_median": 1.0,
+  "p_ge": 1.0,
+  "p_le": 0.351875808538163,
+  "p_two_sided": 0.703751617076326,
+  "notable": false
+ },
+ "F3": {
+  "value": 0,
+  "null_median": 0.0,
+  "p_ge": 1.0,
+  "p_le": 0.5148771021992238,
+  "p_two_sided": 1,
+  "notable": false
+ },
+ "F4": {
+  "value": 0.2,
+  "null_median": 0.3333333333333333,
+  "p_ge": 0.5388059701492537,
+  "p_le": 0.46417910447761196,
+  "p_two_sided": 0.9283582089552239,
+  "notable": false
+ },
+ "verdict": "NULL",
+ "descriptive_ring": {
+  "classes": 33,
+  "rank": 29,
+  "odd": 10,
+  "copy_chi": [
+   3,
+   7,
+   4,
+   4,
+   4
+  ],
+  "note": "3 and 7 are Mersenne primes (2^2-1, 2^3-1); no null exists for ring data"
+ }
+}

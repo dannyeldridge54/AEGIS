@@ -29375,3 +29375,14 @@ Tilt check (four_engine, chi/(4(2pi)^3 Vol), Delta N_eff 0.134):
  Together, 467f is the best-centred fold on n_s. U21's lead moves to 467f.
  467f's own status (other chat, exploratory, NOT pre-registered): three clean families IN; massless hypercharge OUT on the 4-stack model (C59d); B-field cost 2.0 (C60a).
 Owed: the referee pass F1 on C58-C60 (copy-ring assumption, Whitney room 13 formula, the 1209.3740 index), then lock the 467f checks.
+
+## D2641 (CENTRE, Mersenne lens) — the stitched fold 467f vs all 773 shapes: NULL
+Lock PREREG_D2641. 467f's values {4, 5, 11, 13, 17, 24, 29, 44}.
+ - F1, Mersenne exponents: 3 (5, 13, 17) vs null median 1; 13% of shapes have >= 3. Two-sided p 0.26.
+ - F2, numbers 2^k - 1: 0 (p 0.70).
+ - F3, Mersenne primes: 0 (p 1.0).
+ - F4, fraction of primes splitting at rho (q = 1 mod 3): 0.20 vs median 0.33 (p 0.93).
+ Nothing survives the Bonferroni x4 -> NULL: on the Mersenne lens 467f is an ordinary shape.
+The stitched ring (the other chat's C59): copy chi {3, 7, 4, 4, 4} contains the Mersenne primes 3 and 7 (the U(2) stack sits on the chi-7 copy).
+ This is DESCRIPTIVE only. Small chi values like 3 and 7 are common, and no other shape has a stitched ring to compare against, so there is no null and no claim.
+ To score it: stitch the ring for a matched set of shapes (same Z11-type points) and compare.
