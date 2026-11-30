@@ -29269,3 +29269,14 @@ Next ticks:
 - Fractal lens v2: no log-periodicity (p 0.995).
 - Hurst 0.13: strongly anti-persistent. The zeros repel and self-correct (spectral rigidity); a W4 "knee"-type restoring force.
 Known mathematics (Montgomery-Odlyzko), reproduced: this calibrates our lens on the zeros. Not evidence for RH.
+
+## D2633 (RH R2 + geometry sweep; R3b tau sweep running) — pair correlation PASS; geometry NULL
+R2: pair correlation of the 2000 zeta zeros vs Montgomery 1 - (sin pi u/pi u)^2.
+ chi2/dof by bin width: 1.19 (0.05), 1.60 (0.10), 1.85 (0.15) -> compass TRIANGULATED, PASS.
+ Poisson gives chi2/dof 10.5 / 20.8 / 40.3. Known mathematics (Montgomery 1973, Odlyzko), reproduced.
+Geometry sweep (after the D2 loader fix): do the 11 zero heights of zeta x L(chi_-3) appear among the shapes' invariants (773 shapes) beyond a uniform-height null?
+ - h11: 0.175 vs null 0.158, p 0.24;
+ - h21: 0.195 vs 0.195, p 0.51;
+ - |chi|: 0.147 vs 0.031, p 0.13.
+ None survives Bonferroni -> NULL. The |chi| excess comes from small even chi values (12, 14, 18, 20, ...) colliding with the rounded heights; p 0.13 is not significant.
+R3b: the tau sweep (rho -> i arc, i -> 3i axis, T = 40; compass = sign changes at 0.05 and 0.025 plus an argument-principle total) is running with V1 at 20 + t digits (D2633 D1).
