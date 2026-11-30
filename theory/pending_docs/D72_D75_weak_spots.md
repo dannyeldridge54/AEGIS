@@ -29399,3 +29399,24 @@ Library null (773 shapes):
  - share of factors splitting at rho: 0.20 vs 0.14 (p 0.99).
  -> NULL: through the big-number engine, 467f is typical.
 The stitched ring's copy chi values 3 and 7 are both Mersenne-prime EXPONENTS whose M_p are prime (7, 127) — descriptive only, no matched null (see D2641).
+
+## D2643 (CENTRE, patterns scaled up) — skipping works for the zeros (smooth + remainder), and only on average for Mersenne primes
+Lock PREREG_D2643_SCALE_UP_SKIP.
+A. Mersenne exponents (trained on the first 20 only, predict 21-52): PASS as locked.
+ - Within a factor of 4: 65.6%; within a factor of 2: only 18.8%.
+ - Count of exponents up to 136279841: LPW 48.1 vs the true 52 (-7.4%); our 20-point fit gives 42.9.
+ - Compass on the growth slope: OLS 0.435, Theil-Sen 0.431, finite-difference 0.344 (SPLIT); LPW theory 0.389.
+   The 20-point fit overshoots (ratio 1.539 per index vs LPW 1.476), so its p_52 is 6.9e9 vs the true 1.36e8.
+ Reading: the growth pattern scales the COUNT (how many Mersenne primes lie below x, to ~7%) but cannot pinpoint WHICH exponents. They sit like random points in ln ln p.
+ So no skipping to the next Mersenne prime is possible; only testing finds it (GIMPS). LPW also tells where it is likely: ~1.5x the last, i.e. p ~ 2e8 for #53.
+B. Riemann zeros (smooth law inverted, no earlier zeros computed): PASS.
+ | n | predicted t_n | actual (mpmath) | error (mean spacings) | Gram's law |
+ |---|---|---|---|---|
+ | 1e3 | 1419.518 | 1419.423 | +0.08 | yes |
+ | 1e4 | 9877.630 | 9877.783 | -0.18 | yes |
+ | 1e5 | 74920.891 | 74920.828 | +0.10 | yes |
+ | 1e6 | 600269.638 | 600269.677 | -0.07 | yes |
+ | 1e7 | 4992381.111 | 4992381.014 | +0.21 | yes |
+ The 10-millionth zero is located to 0.21 spacings without computing the 9,999,999 before it. The error IS the oscillating remainder S(t), which stays below one spacing here.
+ Known mathematics (Riemann-von Mangoldt + Gram points), used as a jump tool.
+Net: the "smooth + oscillating remainder" pattern (PW9) is the one that scales and skips. The "exponential growth" pattern scales only statistically.
