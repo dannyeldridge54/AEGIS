@@ -6,7 +6,7 @@ V3 knots only: tau = rho -> 6 (sqrt3/2)^s zeta(s) L(s,chi_-3); tau = i -> 4 zeta
 import mpmath as mp
 mp.mp.dps = 20
 def _pts(tau, R, Qmax=14):
-    x, y = float(mp.re(tau)), float(mp.im(tau)); out = []
+    x, y = mp.re(tau), mp.im(tau); out = []          # D2631: Q in mpmath (float tau cost 1e-7 at t >= 14)
     for m in range(-R, R + 1):
         for n in range(-R, R + 1):
             if m == 0 and n == 0: continue
