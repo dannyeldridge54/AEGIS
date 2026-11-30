@@ -330,10 +330,10 @@
     },
     "master": {
      "inflation": "thread",
-     "r": 5e-05,
-     "W0": 10.0,
-     "g_s": 0.12,
-     "p": 1.0,
+     "r": 4.869675251658631e-06,
+     "W0": 10.026646925176768,
+     "g_s": 0.12006688592959408,
+     "p": 0.75,
      "T_rh": 894000000.0,
      "tanb_in": null,
      "mu_sign": -1.0,
@@ -379,7 +379,8 @@
     ],
     "inert_why": "C124: sonar showed these move no applicable lens on the quiver branch (D7-fold hidden/dark slots, E3 M_R, birefringence anomaly coefficient)",
     "master_notes": {
-     "thread_amp": "C136 song: best 0 (cosmological-constant end); amp <= ~0.12 within 1 sigma; SN+DESI prefer ~0.15, CMB+H0 push back"
+     "thread_amp": "C136 song: best 0 (cosmological-constant end); amp <= ~0.12 within 1 sigma; SN+DESI prefer ~0.15, CMB+H0 push back",
+     "compass_C139": "settled by compass_field.py in 2 cycles; r 5e-5 -> 4.9e-6 (N_eff wall, 1-sigma ladder), p 1 -> 0.75 (between stability/soft scale and the r prediction)"
     }
    }
   },

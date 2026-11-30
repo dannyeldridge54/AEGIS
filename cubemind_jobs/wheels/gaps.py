@@ -65,7 +65,7 @@ if __name__ == '__main__':
 # ---------------- deep passes (C135) ----------------
 CONTROLS = {'fold_wheel.py': 'positive_control (0811.2936)', 'quiver.py': 'validate (AIQU SM/LR tadpoles)', 'fermion.py': 'control (anchors back + eps SVD)',
             'dpquiver.py': 'control (P^2 -> C^3/Z3) + known dP field counts', 'song.py': 'injection-recovery', 'particles.py': 'hydrogen + 21 cm controls (U46)'}
-NEED_CONTROL = ['scanner.py (known-cup recovery)']   # C137: dimer.py replaces dpsuper.py and has the C^3/Z3 control (PASS)   # C135: chronometer, sound/song, interlace growth, breath, embed_screen, U45 now controlled (controls.py)
+NEED_CONTROL = []   # C139: scanner control PASS (monopole wall bisected at the analytic r_max)   # C137: dimer.py replaces dpsuper.py and has the C^3/Z3 control (PASS)   # C135: chronometer, sound/song, interlace growth, breath, embed_screen, U45 now controlled (controls.py)
 def deep(cand):
     out = []
     def add(src, what, kind, closes): out.append(dict(source=src, gap=what, kind=kind, closes=closes))

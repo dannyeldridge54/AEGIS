@@ -14,7 +14,7 @@ import json, os, sys, math, re, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import field as FD, wheel as WH
 SC = {'IN': 0, 'EDGE': 4, 'OUT': 16}
-MASTER_STRINGS = ('r', 'W0', 'g_s', 'T_rh', 'p', 'theta_a', 'N_e', 'dD_p')
+MASTER_STRINGS = ('r', 'W0', 'g_s', 'T_rh', 'p', 'theta_a', 'N_e', 'dD_p', 'thread_amp')
 def spin(cand, over=None, force=None):
     g, d, der, src, where, F = FD.wire(cand, over=over)
     if force: d.update(force)

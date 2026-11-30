@@ -1204,3 +1204,14 @@ U40 fix: the neutrino-sum limit switched to the loose w0wa value whenever w0 != 
 m3 = 0.0486 eV, sum 0.057 eV < 0.064 (LCDM limit): IN on its own (G09 tension closed by g_s = 0.12). New flag: m3 is 3% below sqrt(dm31^2) = 0.0503 eV.
 Other sweep findings (registered as gaps): one-geometry mismatch of quiver_mirror; double counting (N_eff x3, Y_p x2, D/H x2); PREREG_D633 hash mismatch
 (older branch, left untouched); 44 older locks without hashes (none in this branch); superseded candidates still on the inherited thread.
+
+## C139 — last control closed; the whole field breathed by the compass until still (2026-11-30)
+Scanner control (E21): with the N_eff wall isolated, the scanner's bisection puts the monopole wall at r = 1.086e-4 = analytic r_max (M_PS > 3 H_inf) to 1e-4. PASS.
+(First attempt "failed" correctly: the stricter U24 N_eff wall cuts r first.) No module is left without a positive control.
+compass_field.py: every master dial breathed out over its range (fractured at score edges) and back in to the nearest point of its best band; compass order
+rotated each cycle; stop when a cycle moves nothing. quiver_mirror settled in 2 cycles: score 176 -> 168, 85/16/7 -> 87/14/7.
+ Moved: r 5e-5 -> 4.9e-6 (wall U24 N_eff, 1-sigma ladder); p 1 -> 0.75 (band 0.63-0.75: soft scale / stability below, r prediction above).
+ Pinned by data: W0 10-11.4 (N_eff | nu_inverse), g_s 0.120-0.146 (N_eff | LVS closure), p 0.63-0.75, r <= 4.9e-6, xi_D <= 0.34, lam_HD <= 2.8e-6,
+   theta2_D <= 3.6e-20, thread_amp <= 0.13 (sound), dark e and alpha dilations >= 78 at d_p = 1, d_p >= 0.65 (self-interaction).
+ Free inside the box (nothing catches them): T_rh 1e5-1e12, mu_ratio 0.3-3 -> derivations owed (reheating G43; mu from the quiver G44).
+Settled state written to quiver_mirror's master (notes in master_notes).

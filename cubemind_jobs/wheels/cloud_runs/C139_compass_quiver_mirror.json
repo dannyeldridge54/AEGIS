@@ -1,0 +1,408 @@
+{
+ "state": {
+  "r": 4.869675251658631e-06,
+  "W0": 10.026646925176768,
+  "g_s": 0.12006688592959408,
+  "T_rh": 894000000.0,
+  "p": 0.75,
+  "mu_ratio": 1.0898,
+  "xi_D": 0.2,
+  "dD_p": 1.0,
+  "dD_e": 100.0,
+  "dD_a": 100.0,
+  "lamHD": 1e-06,
+  "thread_amp": 0.0001,
+  "theta2_D": 1e-20
+ },
+ "history": [
+  {
+   "cycle": 1,
+   "order": [
+    "r",
+    "W0",
+    "g_s",
+    "T_rh",
+    "p",
+    "mu_ratio",
+    "xi_D",
+    "dD_p",
+    "dD_e",
+    "dD_a",
+    "lamHD",
+    "thread_amp",
+    "theta2_D"
+   ],
+   "moved": [
+    [
+     "r",
+     5e-05,
+     4.869675251658631e-06
+    ],
+    [
+     "W0",
+     10.0,
+     10.026646925176768
+    ],
+    [
+     "g_s",
+     0.12,
+     0.12006688592959408
+    ],
+    [
+     "p",
+     1.0,
+     0.75
+    ]
+   ],
+   "score": 168,
+   "counts": {
+    "IN": 87,
+    "EDGE": 14,
+    "OUT": 7
+   },
+   "walls": {
+    "r": {
+     "band": [
+      1e-07,
+      4.869675251658631e-06
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U24:Neff"
+     ]
+    },
+    "W0": {
+     "band": [
+      10.026646925176768,
+      11.362809919299389
+     ],
+     "low": [
+      "U24:Neff"
+     ],
+     "high": [
+      "U40:nu_inverse"
+     ]
+    },
+    "g_s": {
+     "band": [
+      0.12006688592959408,
+      0.14570596576087097
+     ],
+     "low": [
+      "U24:Neff"
+     ],
+     "high": [
+      "U45:LVS_closure"
+     ]
+    },
+    "T_rh": {
+     "band": [
+      100000.0,
+      1000000000000.0
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "p": {
+     "band": [
+      0.6324906400877498,
+      0.75
+     ],
+     "low": [
+      "U38:soft_scale",
+      "U13:stability"
+     ],
+     "high": [
+      "U39:r_prediction"
+     ]
+    },
+    "mu_ratio": {
+     "band": [
+      0.3,
+      3.0000000000000004
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "xi_D": {
+     "band": [
+      0.001,
+      0.3390661063224878
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:extra_radiation"
+     ]
+    },
+    "dD_p": {
+     "band": [
+      0.6493816315762113,
+      10000000000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "dD_e": {
+     "band": [
+      77.73650302387762,
+      10000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "dD_a": {
+     "band": [
+      78.20403594647392,
+      1000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "lamHD": {
+     "band": [
+      1e-09,
+      2.7881266654131332e-06
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:lace_Higgs"
+     ]
+    },
+    "thread_amp": {
+     "band": [
+      1e-06,
+      0.12995486754381358
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U50:sound"
+     ]
+    },
+    "theta2_D": {
+     "band": [
+      1e-25,
+      3.608208843997362e-20
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:lace_neutrino"
+     ]
+    }
+   }
+  },
+  {
+   "cycle": 2,
+   "order": [
+    "W0",
+    "g_s",
+    "T_rh",
+    "p",
+    "mu_ratio",
+    "xi_D",
+    "dD_p",
+    "dD_e",
+    "dD_a",
+    "lamHD",
+    "thread_amp",
+    "theta2_D",
+    "r"
+   ],
+   "moved": [],
+   "score": 168,
+   "counts": {
+    "IN": 87,
+    "EDGE": 14,
+    "OUT": 7
+   },
+   "walls": {
+    "W0": {
+     "band": [
+      10.026646925176768,
+      11.362809919299389
+     ],
+     "low": [
+      "U24:Neff"
+     ],
+     "high": [
+      "U40:nu_inverse"
+     ]
+    },
+    "g_s": {
+     "band": [
+      0.12006688592959408,
+      0.14570596576087097
+     ],
+     "low": [
+      "U24:Neff"
+     ],
+     "high": [
+      "U45:LVS_closure"
+     ]
+    },
+    "T_rh": {
+     "band": [
+      100000.0,
+      1000000000000.0
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "p": {
+     "band": [
+      0.6324906400877498,
+      0.75
+     ],
+     "low": [
+      "U38:soft_scale",
+      "U13:stability"
+     ],
+     "high": [
+      "U39:r_prediction"
+     ]
+    },
+    "mu_ratio": {
+     "band": [
+      0.3,
+      3.0000000000000004
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "xi_D": {
+     "band": [
+      0.001,
+      0.3390661063224878
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:extra_radiation"
+     ]
+    },
+    "dD_p": {
+     "band": [
+      0.6493816315762113,
+      10000000000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "dD_e": {
+     "band": [
+      77.73650302387762,
+      10000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "dD_a": {
+     "band": [
+      78.20403594647392,
+      1000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "lamHD": {
+     "band": [
+      1e-09,
+      2.7881266654131332e-06
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:lace_Higgs"
+     ]
+    },
+    "thread_amp": {
+     "band": [
+      1e-06,
+      0.12995486754381358
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U50:sound"
+     ]
+    },
+    "theta2_D": {
+     "band": [
+      1e-25,
+      3.608208843997362e-20
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:lace_neutrino"
+     ]
+    },
+    "r": {
+     "band": [
+      1e-07,
+      4.869675251658631e-06
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U24:Neff"
+     ]
+    }
+   }
+  }
+ ]
+}
