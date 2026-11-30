@@ -794,3 +794,14 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
 - New unit U32 (fold observables vs data): K_L -> mu e from M_PS (BR ~ 4.7e-12 (1.9e6/M_PS)^4), alpha drift and EP (static thread -> 0), monopole flux, GW peak of the PS transition.
 - Fold 45 (M_PS 6.3e6): BR(K_L -> mu e) = 3.9e-14 (IN; 120x below the bound; at M_PS = 2e6 it reaches the bound), alpha drift IN, EP IN, monopole flux IN, GW IN (SUSY PS: not first order).
   Board: 49 IN / 10 EDGE / 2 OUT (theta12, hidden_weak). w1-1-4-6-12d24: 46 / 14 / 1 (theta12). Two candidates now OUT on K_L -> mu e (M_PS too low).
+
+## C97 (30 Nov 2026) — dark ladder on the wheel (fold 45)
+- Decoupled hidden slots (miss A, B, C): 5 (D12, 19, 20, 21, 23), all dP-type with tau_H <= 0.50: strongly coupled. No decoupled weak dark ladder.
+- The wheel bounces to PORTAL slots: weakly coupled divisors that meet visible stacks. Cleanest: D15 meets only the two SU(2) divisors (B = D4, C = D3, whose meeting
+  curve is the Higgs curve), tau_H <= 8.07, SU(N <= 10), no chiral (4, N) messengers (vector-like (2, N) only); D6 meets only SU(2)_L, tau <= 4.11.
+- Dark ladder on D15 at tau_max: glueball 9.6e12 (SU(2)), 1.6e14 (SU(3)), 1.5e15 (SU(5)) GeV; volume rungs 1.05 / 0.81 / 0.62. SU(2) sits on the inflation rung (H_inf 5e12, rung 1.10):
+  superheavy dark matter made gravitationally at the end of inflation (Chung-Kolb-Riotto 1998) is natural for m ~ H_inf. Abundance not yet computed.
+  Heavy and confined: no N_eff, cold in lensing (no small-scale suppression). "Reverse thread": the dark ladder sits at the UV end, the visible ladder below.
+- U33 dark ladder unit. Fold 45 board: 51 IN / 12 EDGE / 2 OUT (theta12 TM1, hidden_weak on decoupled cycles).
+- Volume-rung ladder (M_P Vol^-k): string 0.5, inflation 1.1, PS 2.3, EW 3.1, proton 3.6, electron 4.2, neutrino 5.6, dark energy 5.8. NUMEROLOGY unless a mechanism
+  fixes the power; only mechanism-backed rungs may be scored (rule to be locked before any use).
