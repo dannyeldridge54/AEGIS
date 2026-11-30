@@ -5,18 +5,19 @@ V2 Chowla-Selberg Fourier series in x (Bessel K).
 V3 knots only: tau = rho -> 6 (sqrt3/2)^s zeta(s) L(s,chi_-3); tau = i -> 4 zeta(s) L(s,chi_-4)."""
 import mpmath as mp
 mp.mp.dps = 20
-def _pts(tau, R):
+def _pts(tau, R, Qmax=14):
     x, y = float(mp.re(tau)), float(mp.im(tau)); out = []
     for m in range(-R, R + 1):
         for n in range(-R, R + 1):
             if m == 0 and n == 0: continue
             Q = ((m + n*x)**2 + (n*y)**2)/y
-            if Q < 14: out.append(Q)
+            if Q < Qmax: out.append(Q)
     return out
 _cache = {}
-def lam_v1(tau, s, R=12):
-    key = (complex(tau), R)
-    if key not in _cache: _cache[key] = _pts(tau, R)
+def lam_v1(tau, s, R=None):
+    T = abs(float(mp.im(s))); Qmax = 14 + T; R = R or 12 + int(T)          # D2631 D2: cutoff grows with |t| (1/|Gamma| ~ e^(pi|t|/2))
+    key = (complex(tau), R, Qmax)
+    if key not in _cache: _cache[key] = _pts(tau, R, Qmax)
     tot = -1/s - 1/(1 - s)
     for Q in _cache[key]:
         a = mp.pi*Q; tot += mp.gammainc(s, a)*a**(-s) + mp.gammainc(1 - s, a)*a**(s - 1)
