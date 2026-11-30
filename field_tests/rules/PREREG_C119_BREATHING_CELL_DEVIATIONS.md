@@ -13,3 +13,5 @@
    lensing (toy, labelled): dark atoms still bound to dark radiation at matter-radiation equality smooth small-scale clustering:
      S8 = 0.832 x (1 - 0.10 min(1, 0.8 eV / T_seen)), T_seen = T_c,D/xi; scored against DES Y3 3x2pt 0.776 +- 0.017 and Planck 0.832 +- 0.013
      (both shown; the two data sets disagree, so the lens reports which one the cell sides with).
+3. (C124, found by the two-slit screen) Higgs lace made resonant: theta = lam_HD v v_D/|m_h^2 - m_hD^2 + i m_h G_h| with m_hD = m_h d_p, v_D = v d_p (mirror scaling);
+   BR(h -> dark) = sin^2 theta (cap 1/2) + the original non-resonant piece. At the exact mirror (d_p = 1) this tightens lam_HD by ~4 decades.
