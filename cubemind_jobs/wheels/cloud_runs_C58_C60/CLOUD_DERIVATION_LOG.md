@@ -927,3 +927,9 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   (Vol/tau_P2^1.5 up to 1e17-1e23) and extra rigid dP divisors for LVS stabilisation. Chosen host: adf9c88ce30c = P(5,20,3,4,8)[40], h11 9, h21 45, O7 x1, P^2 = D5,
   LVS cycle D6 (dP8), room 264, h21- ~ 28.
 - Board quiverZ3_host: 55 IN / 30 EDGE / 4 OUT. OUT: neutrino (E3 light; inverse seesaw EDGE), theta12 (TM1 ring), +2 fold-45-specific lights not applicable to the quiver.
+
+## C111 (30 Nov 2026) — neutrino masses in the quiver: inverse seesaw quantified
+- nu_R (in (4b,1,2)) pairs with a 77-sector singlet S through <H(4,1,2)> ~ M_PS = 7.6e12; S has a Majorana mass mu at the bulk-D7 (unsequestered) soft scale
+  mu = m32/sqrt(Vol) = 1.6e11 GeV; PS fixes m_D(nu_3) ~ m_t. m3 = m_t^2 mu / M_PS^2 = 0.081 eV (atmospheric scale 0.05 eV: within a factor 1.6, O(1) couplings not fixed).
+  Normal-ordering sum 0.090 eV vs DESI DR2+CMB 0.064 (95%): EDGE (needs an O(1) coupling ~0.6). No new scale was put in: the neutrino mass scale comes out of
+  M_PS (unification), m32 and Vol (the board).

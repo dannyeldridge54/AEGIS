@@ -304,13 +304,16 @@ def u39(Vol, visible_p, r_infl, KL_bound, H_INF):
                 light_susy_inflation=L['IN'] if mst <= 2.3e10 else (L['EDGE'] if rmax > 1e-6 else L['OUT']),
                 light_r_prediction=L['IN'] if rmax <= r95 else L['EDGE'])
 
-def u40(M_PS, M_s_in, H_INF, quiver_singlets):
+def u40(M_PS, M_s_in, H_INF, quiver_singlets, m32, Vol):
     """C110 quiver extras. Neutrinos: PS fixes m_D(nu_tau) ~ m_t; the PS-VEV Majorana mass M_R ~ M_PS^2/M_s gives m_nu = m_t^2/M_R; inverse seesaw needs
     77-sector singlets S coupling (4b,1,2) nu_R . H(4,1,2) . S (quiver_singlets = 1 when present). Monopoles: PS broken during inflation needs M_PS >= 3 H_inf
     with no positive Hubble mass; r_max_mono = 2 (M_PS/3)^2/(pi^2 A_s M_P^2)."""
     MR = M_PS**2/max(M_s_in, 1.0); mnu = 172.6**2/MR; rmax = 2*(M_PS/3)**2/(math.pi**2*2.1e-9*2.435e18**2)
-    return dict(M_R_PSvev=MR, m_nu_PSvev_eV=mnu*1e9, r_max_monopole=rmax,
-                light_nu_PSvev=L['IN'] if mnu*1e9 < 0.12 else L['OUT'], light_nu_inverse=L['EDGE'] if quiver_singlets >= 0.5 else L['OUT'],
+    # C111 inverse seesaw: nu_R pairs with the 77 singlet S through <H(4,1,2)> ~ M_PS; S gets a Majorana mass mu at the unsequestered bulk-D7 soft scale m32/sqrt(Vol)
+    mu = m32/math.sqrt(Vol); m3 = 172.6**2*mu/M_PS**2*1e9   # eV
+    R = json.load(open(os.path.join(HERE, 'data_registry.json'))); smax = R['sum_mnu_95'][0]; ssum = m3 + 0.0086   # normal ordering: m3 + m2 (m1 ~ 0)
+    return dict(M_R_PSvev=MR, m_nu_PSvev_eV=mnu*1e9, r_max_monopole=rmax, mu_S=mu, m3_inverse_eV=m3, sum_mnu_eV=ssum,
+                light_nu_PSvev=L['IN'] if mnu*1e9 < 0.12 else L['OUT'], light_nu_inverse=((L['IN'] if (0.03 <= m3 and ssum <= smax) else L['EDGE']) if quiver_singlets >= 0.5 else L['OUT']),
                 light_mono_r=L['IN'] if H_INF <= M_PS/3 else L['EDGE'])
 
 def u29(c_H, M_PS, H_INF, T_rh, N_star):
@@ -362,7 +365,7 @@ rows = [
  ('U37 fold fibre inflation', E('U37', ['Vol', 'fibre_present', 'N_e_fibre', 'C_loop', 'thread_on_visible'], ['ns_fibre', 'ns_leading_order', 'r_fibre', 'W0_needed', 'M_inf', 'M_s_over_Minf', 'light_fibre_ns', 'light_fibre_r', 'light_fibre_W0', 'light_fibre_EFT', 'light_fibre_visible'], u37), 'CONDITIONAL'),
  ('U38 soft masses and zero crossing', E('U38', ['m32', 'Vol', 'visible_local', 'soft_corr_sign', 'tanb_in', 'seq_power'], ['M_half', 'm0_sq', 'm_stop', 'Q_cross', 'log10_MS_soft', 'light_soft_scale', 'light_no_tachyon', 'light_radiative_EWSB'], u38), 'CONDITIONAL'),
  ('U39 SUSY vs inflation scale', E('U39', ['Vol', 'visible_p', 'r_infl', 'KL_bound', 'H_INF'], ['H_inf', 'r_used', 'm32_min', 'm_stop_min', 'r_max_for_Higgs', 'light_susy_inflation', 'light_r_prediction'], u39), 'CONDITIONAL'),
- ('U40 quiver extras', E('U40', ['M_PS', 'M_s_in', 'H_INF', 'quiver_singlets'], ['M_R_PSvev', 'm_nu_PSvev_eV', 'r_max_monopole', 'light_nu_PSvev', 'light_nu_inverse', 'light_mono_r'], u40), 'CONDITIONAL'),
+ ('U40 quiver extras', E('U40', ['M_PS', 'M_s_in', 'H_INF', 'quiver_singlets', 'm32', 'Vol'], ['M_R_PSvev', 'm_nu_PSvev_eV', 'r_max_monopole', 'mu_S', 'm3_inverse_eV', 'sum_mnu_eV', 'light_nu_PSvev', 'light_nu_inverse', 'light_mono_r'], u40), 'CONDITIONAL'),
  ('U29 inflaton-breaking coupling', E('U29', ['c_H', 'M_PS', 'H_INF', 'T_rh', 'N_star'], ['c_H_min', 'N_roll', 'light_breaking_during_inflation'], u29), 'CONDITIONAL'),
  ('U28 PS scalar/quantum axes', E('U28', ['M_PS', 'H_INF', 'T_rh', 'Vol', 'd_a4_aL'], ['M_PS_over_H', 'c_A_needed', 'Omega_monopole', 'light_PS_scale', 'light_monopoles'], u28), 'CONDITIONAL'),
  ('U27 families on the fold', E('U27', ['fold_room_whitney', 'fold_h21m', 'fam_cost_bifund', 'fam_cost_clean', 'Y_massless_clean', 'hidden_curlyF0', 'fw_visible', 'd7_tadpole_eff', 'ps_vectorlike', 'fS_fold_over_v6'], ['budget_bifund', 'budget_clean', 'light_families_bifund', 'light_families_clean', 'light_hypercharge', 'light_hidden_sector', 'light_FW_visible', 'light_D7_tadpole', 'light_PS_vectorlike', 'light_v6_fS'], u27), 'CONDITIONAL'),
