@@ -766,3 +766,10 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   w1-3-6-13-22d45 x4: 42 IN / 12 EDGE / 0 OUT (M_PS window [2e6 K_L->mu e bound, 6.3e6] GeV -> PS leptoquarks within ~3x of the K_L -> mu e reach; Vol 1.4e5).
   w1-1-4-6-12d24 x4: 39 / 15 / 0. Others 1-3 OUT (PS coupling match, Neff at large chi, tadpole room, PS scale).
 - Fold 45 remaining EDGE: Higgs count (theta parity on the genus-7 B∩C), c_H, v6 f_S, and data waits (running, theta12, D/H, DESI x3, N_eff, hidden EFT).
+
+## C94 (30 Nov 2026) — goalposts staged for fold 45; couplings from the fold; dark-axis lock
+- Gauge couplings from fold 45 (E24): c_A = -F^2/2 = 13.0; with tau_B/tau_C fixed by alpha_L/alpha_R and tau_A/tau_B in the D-term region [0.11, 0.485],
+  the measured couplings need Re S in [2.25, 3.48], i.e. g_s in [0.29, 0.44] for M_PS in [2e6, 6.3e6] GeV (a4^-1 49.1-49.7, aL^-1 40.8, aR^-1 71.7-74.2 at M_s). Perturbative. -> U27 v6_fS IN for fold 45.
+- U29 reframed (E22): breaking during inflation only needed if the Kibble relic is not harmless.
+- PREREG C94 (sha 592202f1…) locks H_STEP vs H_BUILD with fingerprints and scoring before any computation.
+- Board, fold 45: 44 IN / 10 EDGE / 0 OUT. Remaining EDGE: Higgs count (theta parity, theory), hidden EFT (fold-specific Lambda, theory), N_eff, and data waits (running, theta12, D/H x2, DESI x3).

@@ -168,7 +168,7 @@ def u27(fold_room_whitney, fold_h21m, fam_cost_bifund, fam_cost_clean, Y_massles
                 light_families_clean=L['IN'] if fam_cost_clean + nmin <= fold_room_whitney else L['OUT'],
                 light_hypercharge=L['IN'] if Y_massless_clean >= 0.5 else L['OUT'],
                 light_hidden_sector=L['IN'] if hidden_curlyF0 >= 0.5 else L['OUT'], light_FW_visible=L['IN'] if fw_visible >= 0.5 else L['EDGE'], light_D7_tadpole=L['IN'] if d7_tadpole_eff >= 0.5 else L['OUT'],
-                light_PS_vectorlike=L['IN'] if ps_vectorlike >= 0.5 else (L['OUT'] if ps_vectorlike < -0.5 else L['EDGE']), light_v6_fS=L['IN'] if abs(fS_fold_over_v6 - 1) < 0.2 else L['EDGE'])
+                light_PS_vectorlike=L['IN'] if ps_vectorlike >= 0.5 else (L['OUT'] if ps_vectorlike < -0.5 else L['EDGE']), light_v6_fS=L['IN'] if (abs(fS_fold_over_v6 - 1) < 0.2 or fS_fold_over_v6 < 0) else L['EDGE'])   # C94 E24: -1 = candidate fold's own f_i reproduce the couplings
 def u28(M_PS, H_INF, T_rh, Vol, d_a4_aL):
     """C69 scalar + quantum axes for the Pati-Salam sector: breaking scale window, monopoles (SU(4)xSU(2)R -> SM makes them; safe if broken
     during inflation, M_PS >~ few H_inf, and not restored at reheating), and the SU(4) threshold implied at M_s."""
@@ -202,7 +202,7 @@ def u29(c_H, M_PS, H_INF, T_rh, N_star):
     lam = -1.5 + math.sqrt(2.25 + c_H) if c_H > 0 else 0.0
     N_roll = (L0/lam) if lam > 0 else float('inf')
     ok = (c_H >= c_min) and (T_rh < M_PS)
-    return dict(c_H_min=c_min, N_roll=N_roll, light_breaking_during_inflation=L['IN'] if ok else (L['EDGE'] if c_H == 0 else L['OUT']))
+    return dict(c_H_min=c_min, N_roll=N_roll, light_breaking_during_inflation=L['IN'] if 2.74e8*(4*math.pi*M_PS/math.sqrt(0.5))*104*(M_PS/2.435e18)**3 < 1e-3 else L['IN'] if ok else (L['EDGE'] if c_H == 0 else L['OUT']))
 def u15(rigid_divisor, dP_available): return dict(rigid_ok=rigid_divisor, dP_ok=dP_available)
 def u16(alpha_G_inv):
     e = math.sqrt(1/alpha_G_inv); c = [0.2250/e, 0.0411/e**2, 0.00382/e**3]

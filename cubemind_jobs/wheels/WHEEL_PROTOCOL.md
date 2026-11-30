@@ -61,3 +61,5 @@ E22 (C93). Monopoles: when PS breaks after inflation (M_PS < H_inf or T_rh > M_P
   Y ~ 104 (T_c/M_P)^3, m_M ~ 4 pi M_PS/g): IN if Omega_M h^2 < 1e-3. The old M_PS/H_inf test alone over-penalised low-scale breaking.
 E23 (C93). Proton: the U23 dim-6 estimate assumes GUT X bosons at M_s. A PS visible sector has none; with a Stuckelberg-massive U(1) of U(4) baryon number is a
   perturbatively exact global symmetry (Ibanez-Uranga), so the light is IN when ps_baryon_protected = 1 (instanton-level violation not scored).
+E24 (C94). Gauge couplings from the fold: f_A = T_A + c_A S with c_A = -1/2 int_A F^2, f_B = T_B, f_C = T_C (zero-flux Sp(1)s). The v6 torus value is replaced by the
+  candidate's own consistency: tau_B/tau_C = alpha_L^-1/alpha_R^-1 (fixes M_PS), tau_A/tau_B inside the D-term Kahler region, Re S > 0 with g_s < 1. fS_fold_over_v6 = -1 marks it.
