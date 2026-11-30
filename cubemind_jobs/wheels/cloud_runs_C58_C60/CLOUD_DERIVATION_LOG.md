@@ -1338,3 +1338,8 @@ The dark copy matches it only if the two points' soft terms agree to that precis
 - Compass: the wall stays IN for Delta >= 6.3e-9 (mirror) / 1.6e-9 (onehost) — matches the hand estimate (1969 v / M_soft)^2 exactly. So any mismatch larger than about one part in a billion works; r = 1 needs a 1e-15 coincidence.
 - Lights unchanged (95/11/7, 81/12/9). Gates unchanged (a master became an assumption). Stated open branch: if the mismatch has the other sign the dark electroweak symmetry stays unbroken and the wall fails (not modelled).
 - Data check for beta_calibrated: no absolutely calibrated birefringence angle exists yet (POLOCALC, arXiv 2606.20171, is a calibrator project targeting 0.01 deg; COSMOCal 2607.12698 status report). The slit stays open on data.
+
+## C154 — registry refresh: DES Year 6 (2026-11-30)
+S8_DESY6 = 0.789 +- 0.012 (DES Y6 3x2pt, LCDM; arXiv 2601.14559, Jan 2026) added; U48:lensing_S8_DES now reads the newest DES (Y3 0.776 +- 0.017 kept on record).
+The heavy dark atoms of C151-C153 recombine early, so they give no suppression: S8 = 0.832, 3.6 sigma above DES Y6 (was 3.3 vs Y3) and on Planck. Light OUT before and after.
+The paper itself puts DES Y6 vs Planck+ACT+SPT at 2.6 sigma in S8 alone. The lensing wall is therefore the generic LCDM S8 difference, not something the dark wall adds or removes now.
