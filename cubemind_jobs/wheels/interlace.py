@@ -61,3 +61,58 @@ def u51(w0_thread, wa_thread):
     R = SO.REG(); ps = [p for _, _, p in fs8_notes(0.646, R['omega_m'][0], w0_thread, wa_thread)]; c = sum(p*p for p in ps)
     g = (0 - 7.1e-14)/7.6e-14
     return dict(chi2_growth=c, pull_G_drift=g, light_growth=0.0 if c/len(ps) <= 1.5 else (1.0 if c/len(ps) <= 2 else 2.0), light_G_drift=0.0 if abs(g) <= 2 else 2.0)
+
+# ---------------- C131 dark-energy ping-pong across every tone (Danny) ----------------
+DK = ['w0', 'wa', 'om', 'h']
+def total(x):
+    w0, wa, om, h = x
+    if not (0.55 < h < 0.8 and 0.12 < om < 0.17 and -3 < w0 < 0.5 and -4 < wa < 2 and w0 + wa < 0): return 1e9, None
+    N = notes_all(h, om, w0, wa); return sum(p*p for _, _, p in N), N
+def pingpong(rounds=6):
+    from scipy.optimize import minimize
+    R = SO.REG(); thread = [-0.789, -0.355, R['omega_m'][0], 0.646]
+    # data end: best over all 62 notes (seeds = thread, LCDM, C128 breath point)
+    B = json.load(open(os.path.join(HERE, 'cloud_runs', 'C128_sound_quiver_mirror.json')))['breath']
+    ends = []
+    for x0 in (thread, [-1.0, 0.0, R['omega_m'][0], 0.678], [B['w0'], B['wa'], B['omega_m'], B['h']]):
+        r = minimize(lambda x: total(x)[0], x0, method='Nelder-Mead', options=dict(maxiter=600, xatol=1e-4, fatol=1e-3)); ends.append(r)
+    data = min(ends, key=lambda r: r.fun); cmin = data.fun; x = list(data.x); path = [dict(stroke='data end', x=list(x), chi2=cmin)]
+    orders = [[0, 1, 2, 3], [1, 0, 3, 2], [2, 3, 0, 1], [3, 2, 1, 0]]          # compass: rotate the order each round
+    for r in range(rounds):
+        walls = {}
+        for i in orders[r % 4]:
+            lo, hi = 0.0, 1.0
+            for _ in range(22):
+                mid = (lo + hi)/2; t = list(x); t[i] = x[i] + mid*(thread[i] - x[i])
+                if total(t)[0] <= cmin + 1.0: lo = mid
+                else: hi = mid
+            t = list(x); t[i] = x[i] + lo*(thread[i] - x[i]); tb = list(x); tb[i] = x[i] + min(1.0, hi + 1e-3)*(thread[i] - x[i])
+            _, Nin = total(t); _, Nout = total(tb)
+            if Nin and Nout:
+                d = {n: pb*pb - pa*pa for (n, _, pa), (_, _, pb) in zip(Nin, Nout)}; walls[DK[i]] = sorted(d, key=lambda k: -d[k])[:3]
+            x = t
+        c, N = total(x); path.append(dict(stroke=f'{r + 1} toward the thread (order {[DK[i] for i in orders[r % 4]]})', x=list(x), chi2=c, walls=walls))
+        # out stroke: re-relax to the data with the dials that are back at the thread held, others free
+        held = [i for i in range(4) if abs(x[i] - thread[i]) < 1e-6]; free = [i for i in range(4) if i not in held]
+        if free:
+            def f(y):
+                t = list(x)
+                for k, i in enumerate(free): t[i] = y[k]
+                return total(t)[0]
+            rr = minimize(f, [x[i] for i in free], method='Nelder-Mead', options=dict(maxiter=300, xatol=1e-4, fatol=1e-3))
+            if rr.fun < c:
+                for k, i in enumerate(free): x[i] = rr.x[k]
+        path.append(dict(stroke=f'{r + 1} back out to the data', x=list(x), chi2=total(x)[0]))
+        if r >= 3 and max(abs(a - b) for a, b in zip(path[-1]['x'], path[-3]['x'])) < 1e-4: break
+    return path, thread, cmin
+if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] == 'pingpong':
+    path, thread, cmin = pingpong()
+    print(f'thread end: w0 {thread[0]}, wa {thread[1]}, omega_m {thread[2]}, h {thread[3]}  chi2 {total(thread)[0]:.1f}   data end chi2 {cmin:.1f} (62 notes)')
+    for p in path:
+        print(f"  {p['stroke']:58s} chi2 {p['chi2']:6.2f}  " + '  '.join(f'{k} {v:+.4f}' for k, v in zip(DK, p['x'])))
+        if p.get('walls'): print('      walls: ' + '; '.join(f'{k}: {w}' for k, w in p['walls'].items()))
+    x = path[-1]['x']; c, N = total(x); br = band_report(N)
+    a_cross = 1 - (-1 - x[0])/x[1] if x[1] else None
+    print(f"SETTLED: w0 {x[0]:.3f}  wa {x[1]:.3f}  omega_m {x[2]:.4f}  h {x[3]:.4f}  chi2 {c:.1f}/62" + (f"   w crosses -1 at z = {1/a_cross - 1:.2f}" if a_cross and 0 < a_cross < 1 else ''))
+    for b in br: print(f"   {b['band']:22s} {b['n']:2d} notes  mean {b['mean']:+.2f}  chi2 {b['chi2']:5.1f}  {b['verdict']}")
+    json.dump(dict(path=path, settled=dict(zip(DK, x)), chi2=c, bands=br), open(os.path.join(HERE, 'cloud_runs', 'C131_de_pingpong.json'), 'w'), indent=1, default=float)

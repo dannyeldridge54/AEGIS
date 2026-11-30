@@ -297,7 +297,7 @@
     "U50:sound"
    ],
    "kind": "theory",
-   "next": "C128: DESI DR2 + CMB theta* want w0 ~ -0.53, wa ~ -1.37 (omega_m 0.1426, h 0.645); the inherited thread (-0.789, -0.355) gives chi2 37 vs LCDM 24. Re-derive the thread on this host and land on the breath point."
+   "next": "C131 ping-pong over all 62 notes (4 compass orders agree): the thread must land at w0 -0.550, wa -1.256 (omega_m 0.1420, h 0.646), crossing w = -1 at z 0.56; walls: CMB theta* and DESI LRG1-LRG3+ELG1 (middle band). Derive the torsion thread F(a) on this host and test whether it gives that point."
   },
   {
    "id": "G31",

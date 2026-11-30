@@ -1121,3 +1121,12 @@ same score has DES lensing OUT instead -> the two endpoints trade one OUT. Reach
 Observation (post hoc, not a test): the dark proton mass 3.3e8 GeV sits within a factor 2 of the field's soft (superpartner) scale 6.8e8 GeV on quiver_mirror.
 Caveats: the S8 lens is the C119 toy formula; the self-interaction bound is the Bullet-cluster scale for a non-dissipative halo.
 Correction (same day): on quiver_mirror (g_s 0.12) the soft scale is 3.8e8 GeV, not 6.8e8 (that was quiver_field): the dark proton 3.3e8 GeV sits within 15% of it. Still post hoc.
+
+## C131 — dark-energy ping-pong across every tone (2026-11-30)
+interlace.py pingpong: ends = the inherited thread (w0 -0.789, wa -0.355; chi2 58.4/62) and the data end (best over all 62 notes, 3 seeds; chi2 30.4).
+Each round slides every dial back toward the thread by bisection (2^-22) while chi2 stays within +1 of the data end, compass order rotated each round
+(4 orders), then relaxes back out. All rounds and all orders settle on the same point:
+  w0 = -0.550, wa = -1.256, omega_m h^2 = 0.1420, h = 0.646; chi2 30.4/62; every band consonant; w crosses -1 at z = 0.56.
+Walls (notes that stop the slide toward the thread): w0, wa: CMB theta*, DESI LRG2 D_H, LRG3+ELG1 D_M/D_H, LRG1 D_M; omega_m: theta*, BGS D_V, chronometer z 1.53;
+h: BGS, LRG1. The thread cannot move toward its inherited values by more than ~0.01 in w0 or ~0.03 in wa before the middle band objects.
+Target for G30: the derived thread must give (w0, wa) ~ (-0.55, -1.26). Caveat: theta* only from the CMB; DESI-compressed U18 left out (would double count DESI).
