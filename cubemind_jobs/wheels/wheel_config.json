@@ -962,7 +962,7 @@
    "role": "assumption"
   },
   "rotation_mechanism": {
-   "role": "assumption"
+   "role": "string"
   },
   "MR_mechanism": {
    "role": "assumption"
@@ -1074,6 +1074,9 @@
   },
   "dark_mismatch": {
    "role": "assumption"
+  },
+  "mnu1_AD_max_eV": {
+   "role": "string"
   }
  },
  "scan_lanes": {

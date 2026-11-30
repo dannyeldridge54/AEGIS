@@ -38,7 +38,8 @@
    "vD_ratio",
    "m_inflaton",
    "T_max",
-   "ps_restored"
+   "ps_restored",
+   "mnu1_AD_max_eV"
   ],
   "floating_lenses": [],
   "unplaced_units": []
@@ -260,31 +261,6 @@
     "registry": []
    }
   },
-  "rotation_mechanism": {
-   "role": "assumption",
-   "v0": 0.0,
-   "flips": [
-    "U36:matter_asymmetry"
-   ],
-   "wave": [],
-   "best_score": 152,
-   "reservoir": [
-    0.5,
-    1.0
-   ],
-   "at_locked": 156,
-   "wall_low": [
-    "U36:matter_asymmetry"
-   ],
-   "wall_high": [
-    "scan edge"
-   ],
-   "reach": {
-    "geometry": [],
-    "strings": [],
-    "registry": []
-   }
-  },
   "whitney_flux_ok": {
    "role": "inherited",
    "v0": 1.0,
@@ -369,7 +345,8 @@
      "M_PS",
      "Vol",
      "W0_explicit",
-     "room_left"
+     "room_left",
+     "rotation_mechanism"
     ],
     "registry": []
    }
@@ -545,7 +522,8 @@
      "M_PS",
      "Vol",
      "W0_explicit",
-     "room_left"
+     "room_left",
+     "rotation_mechanism"
     ],
     "registry": []
    }
@@ -916,6 +894,7 @@
     "U13:stability",
     "U13w0:wino0",
     "U13w:wino",
+    "U36:matter_asymmetry",
     "U38:soft_scale",
     "U39:r_prediction",
     "U39:susy_inflation",

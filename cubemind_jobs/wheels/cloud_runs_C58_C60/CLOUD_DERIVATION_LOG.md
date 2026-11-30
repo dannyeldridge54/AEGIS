@@ -1344,3 +1344,11 @@ S8_DESY6 = 0.789 +- 0.012 (DES Y6 3x2pt, LCDM; arXiv 2601.14559, Jan 2026) added
 The heavy dark atoms of C151-C153 recombine early, so they give no suppression: S8 = 0.832, 3.6 sigma above DES Y6 (was 3.3 vs Y3) and on Planck. Light OUT before and after.
 The paper itself puts DES Y6 vs Planck+ACT+SPT at 2.6 sigma in S8 alone. The lensing wall is therefore the generic LCDM S8 difference, not something the dark wall adds or removes now.
 Fix (same commit series): the C154 edit put a comment in front of the Planck S8 lens on the same line and silenced it (IN 95->94 caught at respin); moved the comment to line end. Counts back to 95/11/7 and 81/12/9.
+
+## C155 — matter asymmetry: Affleck-Dine along L Hu works on the one-host, fails on the mirror (2026-11-30)
+PREREG_C155_AFFLECK_DINE locked and pushed first (e268514). adgen.py: control (FHY benchmark T_R 1e6, m_nu1 1e-9 eV -> 1e-10) PASS; hand cross-check 4.4x the published normalisation (inside the declared ~5x).
+- quiver_onehost (T_R 6.3e8, M_soft 1.2e10, heavy-neutrino scale 1.15e16): phi_osc 7.1e14 GeV; V1-V3 all hold -> mechanism on the wheel; rotation_mechanism derived = 1;
+  U36:matter_asymmetry EDGE -> IN. Lights 81/12/9 -> 82/11/9. Gates 76 -> 77 / 102.
+  Forward prediction (scored on future data only): the lightest neutrino is essentially massless, m_nu1 <= 7.3e-7 eV (delta_eff <= 1); so sum m_nu = 0.0588 eV (normal) or 0.099 eV (inverted) at the minimum.
+- quiver_mirror (T_R 1.9e7): needs M_eff 1.4e21, phi_osc 2.9e15 GeV above its heavy-neutrino scale 7.7e12 (V1 fails) -> the effective operator does not hold; stays EDGE.
+- Caveats (in the lock): thermal-log early oscillation and Q-balls not modelled; for one-host the heavy-neutrino scale is the wheel's unification string (its D7 lepton sector, G49, is not built).
