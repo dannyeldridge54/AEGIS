@@ -1120,3 +1120,4 @@ same score has DES lensing OUT instead -> the two endpoints trade one OUT. Reach
   Walls at the settled point: d_p held by self_interaction, xi by Planck lensing, d_a by DES lensing.
 Observation (post hoc, not a test): the dark proton mass 3.3e8 GeV sits within a factor 2 of the field's soft (superpartner) scale 6.8e8 GeV on quiver_mirror.
 Caveats: the S8 lens is the C119 toy formula; the self-interaction bound is the Bullet-cluster scale for a non-dissipative halo.
+Correction (same day): on quiver_mirror (g_s 0.12) the soft scale is 3.8e8 GeV, not 6.8e8 (that was quiver_field): the dark proton 3.3e8 GeV sits within 15% of it. Still post hoc.
