@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-11-30 13:13",
+ "t": "2026-11-30 13:17",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -823,8 +823,8 @@
    "kind": "geometry",
    "closes": "map dual-collection c1 classes onto the host lattice; anomaly-free combination on the trivial 2-cycle",
    "goalpost": "G31",
-   "status": "open",
-   "note": "",
+   "status": "working",
+   "note": "C148: hypercharge solutions on the dP3 quiver found (12, one up to relabelling), k_Y min 1.123; trivial-cycle check pending",
    "prepared": []
   },
   "G32 dP3 18-field superpotential -> Yukawas": {
@@ -841,8 +841,8 @@
    "kind": "calculation",
    "closes": "SM-like quiver: gauge couplings from fractional-brane volumes (blow-up modes); redo running_unify for U(3)xU(2)xU(1)s; monopole/PS lenses n/a if PS dropped",
    "goalpost": "G33",
-   "status": "open",
-   "note": "",
+   "status": "working",
+   "note": "C148: alpha2/alpha3 meet at M_s to 2.6% (IN); hypercharge k_Y >= 1.12 at the singular point -> sin2 0.342 vs 0.231 (OUT); rescue = blow-up shifted couplings or D7 U(1)s in hypercharge",
    "prepared": []
   },
   "G34 D7 tadpole 24 on 8a75f0913562:x1": {
@@ -928,8 +928,8 @@
    "kind": "theory",
    "closes": "which field inflates (thread branch), its potential on the host, and the r <= 5e-5 prediction from it, not a dial",
    "goalpost": "G42",
-   "status": "open",
-   "note": "",
+   "status": "closed",
+   "note": "C148: on quiver_onehost the SERAPIS plateau is the inflaton, r = 5.37e-4 derived, T_rh 6.3e8 GeV; on quiver_mirror r <= 4.9e-6 excludes it (open there)",
    "prepared": [
     "inflaton potential on the host",
     "n_s and running from that inflaton",
@@ -992,8 +992,8 @@
    "kind": "theory",
    "closes": "gauge-invariant 4- and 5-loops of the 18-field quiver times blow-up modes; their coefficient Phi/Lambda sets m2/m3 = 3.6e-3 (up), 1.9e-2 (down)",
    "goalpost": "G48",
-   "status": "open",
-   "note": "",
+   "status": "working",
+   "note": "C148: no length-4/5 loops at dP3 (only triangles) -> quartic D3 terms impossible; hierarchy must come from Kahler normalisation at a blown-up point (the r of M5) or D7 states",
    "prepared": [
     "quartic coefficient Phi/Lambda from a blow-up VEV: is it dynamically small?",
     "CKM from the quartic terms (no longer identity)",
@@ -1521,6 +1521,33 @@
    "goalpost": null,
    "status": "closed",
    "note": "opened when G56 closed | closed by the wheel 2026-11-30 13:12",
+   "prepared": []
+  },
+  "[G42 opened] inflaton potential on the host": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "inflaton potential on the host",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G42 closed",
+   "prepared": []
+  },
+  "[G42 opened] n_s and running from that inflaton": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "n_s and running from that inflaton",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G42 closed",
+   "prepared": []
+  },
+  "[G42 opened] reheating re-derived (kappa from the inflaton couplings)": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "reheating re-derived (kappa from the inflaton couplings)",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G42 closed",
    "prepared": []
   }
  }

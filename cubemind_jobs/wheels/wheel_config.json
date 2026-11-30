@@ -220,7 +220,9 @@
      "U48:self_interaction",
      "U48:lace_photon_eps",
      "U48:lace_Higgs",
-     "U48:lace_neutrino"
+     "U48:lace_neutrino",
+     "U53:sin2w",
+     "U53:a2_a3_meet"
     ],
     "inert": [
      "MR_mechanism",
@@ -312,7 +314,9 @@
      "U48:self_interaction",
      "U48:lace_photon_eps",
      "U48:lace_Higgs",
-     "U48:lace_neutrino"
+     "U48:lace_neutrino",
+     "U53:sin2w",
+     "U53:a2_a3_meet"
     ]
    },
    "superseded_by": "quiver_mirror"
@@ -366,7 +370,9 @@
     "locked": {},
     "na": [
      "U41:axion_DM",
-     "U44:dark_matter_Omega_c_h2_from_the_field"
+     "U44:dark_matter_Omega_c_h2_from_the_field",
+     "U53:sin2w",
+     "U53:a2_a3_meet"
     ],
     "inert": [
      "MR_mechanism",
@@ -428,7 +434,9 @@
     "locked": {},
     "na": [
      "U41:axion_DM",
-     "U44:dark_matter_Omega_c_h2_from_the_field"
+     "U44:dark_matter_Omega_c_h2_from_the_field",
+     "U53:sin2w",
+     "U53:a2_a3_meet"
     ],
     "inert": [
      "MR_mechanism",
@@ -455,8 +463,7 @@
      "host": "a723d5aa1c7b:x2"
     },
     "master": {
-     "inflation": "thread",
-     "r": 4.869675251658631e-06,
+     "inflation": "serapis",
      "W0": 10.026646925176768,
      "g_s": 0.12006688592959408,
      "p": 0.75,
@@ -1047,6 +1054,12 @@
   "kappa_decay": {
    "role": "assumption",
    "note": "Planck-suppressed decay strength (D1637 band 7.7e8-3.9e9 GeV at m = 5e12 corresponds to kappa ~1.4-37)"
+  },
+  "sin2w_pred": {
+   "role": "string"
+  },
+  "a23_split": {
+   "role": "string"
   }
  },
  "scan_lanes": {
@@ -1100,7 +1113,8 @@
    "U23",
    "U38",
    "U20",
-   "U43"
+   "U43",
+   "U53"
   ],
   "6 flavour": [
    "U16",

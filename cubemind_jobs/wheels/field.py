@@ -93,6 +93,12 @@ def strings(master, src, branch):
         chi_ = src['chi_geom']; gs_ = master.get('g_s', 0.12); W0_ = master.get('W0', 10.0); a_ = 2*math.pi
         xi_ = abs(chi_)*1.2020569/(2*(2*math.pi)**3); ts_ = (xi_/(2*gs_**1.5))**(2/3); Vol_ = 3*W0_*math.sqrt(ts_)/(4*a_)*math.exp(a_*ts_)
         d.update(Vol=Vol_, M_s_in=MP/math.sqrt(Vol_), M_PS=MP/math.sqrt(Vol_), alpha_G_inv=float('nan'), d_a4_aL=0.0, ps_coupling_match=1.0, tau_s_LVS=ts_)
+        # C148: sin^2 theta_W from the dP quiver at its singular point (equal couplings, k_Y = 1.123 from the dP3 hypercharge solution)
+        Ms_ = MP/math.sqrt(Vol_); Msoft_ = (math.sqrt(gs_/(8*math.pi))*W0_*MP/Vol_)*Vol_**(-master.get('p', 1.0))
+        t1_ = math.log(min(Msoft_, Ms_)/91.19)/(2*math.pi); t2_ = max(0.0, math.log(Ms_/Msoft_))/(2*math.pi)
+        a2_ = 29.59 - (-19/6)*t1_ - 1*t2_; a3_ = 8.47 - (-7)*t1_ - (-3)*t2_; aG_ = (a2_ + a3_)/2
+        aY_MZ = 1.123*aG_ + (3/5)*(33/5)*t2_ + (3/5)*(41/10)*t1_
+        d['sin2w_pred'] = (1/aY_MZ)/((1/aY_MZ) + 1/29.59); d['a23_split'] = abs(a2_ - a3_)/aG_; d['alpha_G_inv'] = aG_
     elif branch == 'quiver':
         u = running_unify(); d['ps_coupling_match'] = 1.0 if u['unif_resid'] < 0.5 else 0.0; d.update(M_s_in=u['M_s'], M_PS=u['M_PS'], alpha_G_inv=u['alpha_inv'], d_a4_aL=u['unif_resid'], Vol=(MP/u['M_s'])**2)
     else: d.update(Vol=master['Vol'], M_s_in=MP/math.sqrt(master['Vol']), M_PS=master.get('M_PS', 6.55e12))
@@ -100,6 +106,8 @@ def strings(master, src, branch):
     # inflation branch -> H_inf, r (one thread)
     if master.get('inflation') == 'fibre':
         N = master.get('N_e', 58); ns = 0.970 + ((1 - 2/N - 9/N**2) - (1 - 2/58 - 9/58**2)); r = 6*(ns - 1)**2
+    elif master.get('inflation') == 'serapis':
+        r = 5.37e-4      # C148 G42: the plateau inflaton's own prediction (D1637: r 5.33-5.42e-4 across the derived reheating band) - derived, not chosen
     else: r = master.get('r', 4.0e-4)
     H = math.sqrt(math.pi**2*2.1e-9*r/2)*MP; d.update(r_infl=r, H_INF=H)
     # W0 -> m32 (one thread); soft masses follow from m32 in the lenses

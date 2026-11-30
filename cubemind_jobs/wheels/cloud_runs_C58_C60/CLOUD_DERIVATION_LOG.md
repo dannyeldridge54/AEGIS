@@ -1276,3 +1276,17 @@ Compass guarded: a pulse that crashes a wheel is a wall (the SERAPIS N* engine t
 Map: G50, G54, G55, G56 closed; G51 working.
 C147 (wiring): live_board.py parsed ANY command-line argument containing '=' as a dial (it leaked in from calc/gapmap arguments). Now only its own command line
 sets dials. Earlier calc runs used overrides that are not board dials (unaffected). gapmap: prepared cups of closed goalposts become live items (G56 opened 5).
+
+## C148 — dP3 quartics, unification, hypercharge, the inflaton (2026-11-30)
+G48: the 18-field dP3 quiver has only length-3 closed loops (108); no length-4 or 5 loop -> quartic D3 superpotential terms cannot exist there. The hierarchy has
+to come from the Kahler side (field normalisations split by a small blow-up of the dP3 point - the r of the M5 fit) or from D7 states. Re-scoped.
+G33 (one-loop, SM below the soft scale 1.2e10, MSSM above): at the host M_s 1.15e16, alpha2^-1 36.8, alpha3^-1 35.9 - they meet to 2.6% (exact crossing 5.1e16).
+G31: hypercharge on the dP3 quiver (U3 node 5, U2 node 3, up/down right quarks on two U(1) nodes): 12 solutions (one up to relabelling), q = (2/3, -1/3, 0, 1/6, 0, 0);
+ k_Y = 2 sum N q^2 (control: AIQU C^3/Z3 gives 11/3 and sin^2 3/14, PASS), minimised over free nodes and the common shift: 1.123.
+ Equal couplings at the singular point then predict sin^2 theta_W(M_Z) = 0.342 vs 0.231 (alpha_1^-1(M_Z) 94.7 vs 59.0): OUT. Needed k_Y ~ 0.5.
+ Lens U53 (PREREG C148, rule fixed after this computation - labelled): quiver_onehost sin2w OUT, a2_a3_meet IN. PS candidates n/a.
+ Trade-off now explicit: PS at Z3 unifies but has no flavour route; SM at dP3 has one host and a flavour route but needs the hypercharge coupling shifted
+ (blow-up modes or D7 U(1)s mixing into Y) - the same blow-up flavour needs.
+G42: on quiver_onehost the SERAPIS plateau is the inflaton: r = 5.37e-4 derived (D1637), T_rh 6.3e8 GeV; masters 21 -> 20; no light worsens.
+ PREREG C148 PRED: r separates the candidates (onehost 5.37e-4 vs mirror <= 4.9e-6) - LiteBIRD / CMB-S4 / SO decide.
+quiver_onehost 81 IN / 12 EDGE / 9 OUT; quiver_mirror 95 / 11 / 7.
