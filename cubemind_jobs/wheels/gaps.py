@@ -16,7 +16,6 @@ CAVEATS = [
  ('Injection-recovery only 5 mock skies', 'test', '>= 100 mocks, coverage test'),
  ('Fermion wheel: running M_Z -> M_s replaced by a 0.15 dex width', 'derivation', 'two-loop RGE of Yukawas to the string scale'),
  ('Fermion wheel: dP1 matrix is a realisation of published eigenvalues (basis/mixing caveat)', 'derivation', 'G32 superpotential gives the actual matrix'),
- ('dP3 superpotential: toric rule necessary, not sufficient (>= 2000 solutions)', 'derivation', 'dimer cyclic-order condition (G32)'),
  ('dP_n hosts identified numerically (D^3, c2.D); topology and collapse to a point unchecked', 'derivation', 'divisor topology from the polytope + shrink-to-point test'),
  ('Massless-U(1) count uses toric divisors only', 'derivation', 'non-toric divisor classes (G31)'),
  ('quiver_dP1 still carries C^3/Z3 spectrum and tadpole facts', 'wiring', 'dpquiver facts into source_quiver'),
@@ -60,7 +59,7 @@ if __name__ == '__main__':
 # ---------------- deep passes (C135) ----------------
 CONTROLS = {'fold_wheel.py': 'positive_control (0811.2936)', 'quiver.py': 'validate (AIQU SM/LR tadpoles)', 'fermion.py': 'control (anchors back + eps SVD)',
             'dpquiver.py': 'control (P^2 -> C^3/Z3) + known dP field counts', 'song.py': 'injection-recovery', 'particles.py': 'hydrogen + 21 cm controls (U46)'}
-NEED_CONTROL = ['scanner.py (known-cup recovery)', 'dpsuper.py (C^3/Z3 limit must give eps_ijk)']   # C135: chronometer, sound/song, interlace growth, breath, embed_screen, U45 now controlled (controls.py)
+NEED_CONTROL = ['scanner.py (known-cup recovery)']   # C137: dimer.py replaces dpsuper.py and has the C^3/Z3 control (PASS)   # C135: chronometer, sound/song, interlace growth, breath, embed_screen, U45 now controlled (controls.py)
 def deep(cand):
     out = []
     def add(src, what, kind, closes): out.append(dict(source=src, gap=what, kind=kind, closes=closes))

@@ -214,7 +214,7 @@
     "U42:PMNS"
    ],
    "kind": "theory+geometry",
-   "next": "STAGED C122: dP3 18-field quiver gives the full SM-like spectrum from D3s (3 Q_L, 9 right quarks, 3 Higgs, 24 D7) on host 8a75f0913562:x1 (one CY-trivial 2-cycle -> massless hypercharge room). Next: (a) fractional-brane c1 classes -> hypercharge combination must sit on the trivial cycle; (b) superpotential of the 18-field phase -> Yukawa matrices; (c) rerun fermion wheel"
+   "next": "C137: at every dP point checked (Z3, dP1 eq. 47, dP3 unique tiling) the cubic superpotential leaves (0, M, M); one higher-order ratio Phi/Lambda splits M -> (m, M); lightest family from D7/non-perturbative states. Next: G32 quartic terms."
   },
   {
    "id": "G22",
@@ -316,7 +316,7 @@
     "U42:CKM"
    ],
    "kind": "theory",
-   "next": "closed loops of the quiver (cubic/quartic terms) with toric sign rule; mass matrices from Higgs vevs; fit vs PREREG C114"
+   "next": "C137: superpotential DERIVED and unique (dimer face rule; Z3 control PASS). Cubic order: each sector rank 2 with a DEGENERATE pair (one Higgs per U(1) node) - hierarchy needs quartic terms with a blow-up VEV (Phi/Lambda, the r of M5). Next: enumerate gauge-invariant quartic loops at the dP3 point, then rerun the fermion wheel with them."
   },
   {
    "id": "G33",
@@ -425,6 +425,26 @@
    "lights": [],
    "kind": "assembly",
    "next": "one document: every derived piece, its number, the notes that test it, the ledger of chosen vs derived; regenerate from the wheel"
+  },
+  {
+   "id": "G48",
+   "name": "quartic superpotential at the dP3 point (hierarchy source)",
+   "lights": [
+    "U42:up_masses",
+    "U42:down_masses"
+   ],
+   "kind": "theory",
+   "next": "gauge-invariant 4- and 5-loops of the 18-field quiver times blow-up modes; their coefficient Phi/Lambda sets m2/m3 = 3.6e-3 (up), 1.9e-2 (down)"
+  },
+  {
+   "id": "G49",
+   "name": "leptons at the dP3 point",
+   "lights": [
+    "U42:lepton_masses",
+    "U42:PMNS"
+   ],
+   "kind": "theory",
+   "next": "U2-U1 arrows are only the 3 Higgs candidates a_i3: lepton doublets and e_R must come from D7 (37) states - place them and their Yukawas"
   }
  ]
 }

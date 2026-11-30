@@ -1182,3 +1182,14 @@ Reading: the inherited CPL point (-0.789, -0.355) was a DESI-only fit; played as
 amp <= ~0.12 at 1 sigma. Its fate is tied to the Hubble tension.
 Wiring: w0_thread, wa_thread are now strings from thread_amp (master) through thread.py; quiver_mirror thread_amp = 1e-4. Sound lens U50 IN.
 quiver_mirror 85 IN / 16 EDGE / 7 OUT; gaps 132 + 11 = 143 open.
+
+## C137 — the dP3 superpotential derived (brane tiling) (2026-11-30)
+dimer.py: superpotential from three rules - toric (two exact covers of the fields by triangles, one +, one -), Euler (#terms = fields - nodes), and the face rule
+(around every gauge node the term-links of its fields form ONE closed cycle). Control: C^3/Z3 -> 72 tilings, all eps_ijk, masses (|v|, |v|, 0): PASS.
+dP3 18-field phase: 36 triangles, 288 exact covers, 576 tilings pass the face rule - ONE tiling up to relabelling (singular-value invariant) -> unique, as expected.
+W = sum over i in {0,1,2}, j in {3,4}: a_ij c_j,k b_i,alpha with the alternating signs of the example (in C137_dimer.json).
+SM assignments (48 with 3 quark doublets; U3 = node 5, U2 = node 3 or 4; up and down right quarks on different U(1) nodes): rank Y_u = rank Y_d = 2 at best.
+Each sector couples to ONE Higgs (the arrow from its own node), so its two masses are EXACTLY degenerate: (0, M, M) per sector - the same wall as C^3/Z3.
+Verdict: at every del Pezzo point checked (Z3, dP1, dP3) the cubic superpotential cannot make the hierarchy; it needs quartic terms with a blow-up VEV
+(Phi/Lambda, the r of the M5 fit) and D7/non-perturbative states for the lightest family. Leptons: the only U2-U1 arrows are the three Higgs candidates, so
+lepton doublets and e_R must come from D7 states. New goalposts G48 (quartic terms), G49 (leptons). dpsuper.py superseded (its control gap closed).
