@@ -49,5 +49,5 @@ Languages: a separate language model layer later (Danny 13:08); the science laye
 | U17 | m_X 12.8 GeV triangulated (Planck18, Planck18+BAO, record) |
 | U19 | Y_p codes agree; D/H codes disagree by 5.6% (literature tension); NEW limit: delta <~ 0.015 at m3/2 ~ 2.7e12 |
 | U20 | Lambda^(3) 334 MeV from the UFE alpha_s (FLAG 343) -> m_p 914 MeV, IN within the lattice error |
-| U21 | 6 candidates (P^2, chi +-12/+-18), incl. the mirror pair 0e52f78c5ce6 / 63dba0b6e40c |
+| U21 | LEAD: 467f6f7cb2fc (chi 24, (29,17); n_s 0.9746 IN at the uplifted volume, D2640; families IN, hypercharge OUT per cloud C58-C60); 6 P^2 candidates (chi +-12/+-18) as backups |
 | U2, U5, U12, U15, U16, U18, U21-L3 | empty wheels: research-level derivations, each with its need named |

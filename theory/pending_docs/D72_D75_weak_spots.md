@@ -29361,3 +29361,17 @@ Ellis & Wells, arXiv:1706.00013, as fetched:
 This TRIANGULATES with our wheel (D2637): degenerate high-scale SUSY fails across 2.7e12-9.9e14, consistent with "degenerate only near 1e10".
 U13 status: CONDITIONAL on tan beta ~ 1 plus a non-degenerate spectrum, with xi growing from ~1 at 1e10 to ~10-100 at 1e16 (inside the window, by interpolation, ~ a few to ~30; NOT computed).
 Next to make it a spinning wheel: the split-spectrum threshold set (higgsino/gaugino EFT RGEs), and a v6 reason for light higgsinos (mu << m3/2).
+
+## D2640 (CENTRE, cross-chat) — the other chat's fold 467f (branch cloud-C58-C60, merged) checked against today's tilt: IN at the uplifted volume only
+Merged branch cloud-C58-C60 (session …Gbsth7…, 20:24). Fold 467f6f7cb2fc: P(11,11,13,5,4)[44], h11 29, h21 17, chi 24.
+ Its chi and Hodge numbers match our index (CYTools confirms). It is P2 = False, so D2637's U21 filter (P2 true) had excluded it.
+Tilt check (four_engine, chi/(4(2pi)^3 Vol), Delta N_eff 0.134):
+ - chi 24 at the AdS volume 1.111e4: n_s 0.98497 (CMB+DESI +4.2 sigma, OUT);
+ - chi 24 at the UPLIFTED volume 1.92e4: n_s 0.97456 (CMB+DESI +0.61, P-ACT -0.21) -> IN for both.
+ For comparison at 1.92e4: chi 18 gives 0.97125 (-0.54 / -1.32); chi 12 gives 0.96804 (-1.64 / -2.39).
+=> Two independent lines meet:
+ - today's uplift fix (D2605) moves the volume to 1.92e4 and centres chi at 16-24 (D2615);
+ - the other chat's visible-sector work picked fold 467f with chi 24.
+ Together, 467f is the best-centred fold on n_s. U21's lead moves to 467f.
+ 467f's own status (other chat, exploratory, NOT pre-registered): three clean families IN; massless hypercharge OUT on the 4-stack model (C59d); B-field cost 2.0 (C60a).
+Owed: the referee pass F1 on C58-C60 (copy-ring assumption, Whitney room 13 formula, the 1209.3740 index), then lock the 467f checks.
