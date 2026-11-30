@@ -758,3 +758,11 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
 - Open for every candidate: Higgs count h0(K_C^{1/2}) (spin structure on B∩C; genus 1 -> 0 or 1, higher genus may give too many doublets); U(1) masses; the dark axis
   (b from the hidden cycle, kinetic mixing = 0 at tree level for clean hidden cycles); monopole dilution (late modulus decay) for low M_PS.
 - NOTE: board chi = 24 for 467f used the sign h11 > h21 (chi > 0, xi < 0); flagged, not changed.
+
+## C93 (30 Nov 2026) — the open items put on the wheel
+- New board unit U31 (candidate fold): PS_coupling_match, higgs_count (h0(K^1/2) on B∩C, generic = theta parity; parity not derived -> EDGE), hidden_clean, dark_mixing.
+- U28 monopoles upgraded (E22, Kibble relic, Preskill 1979); U23 proton upgraded (E23, PS + Stuckelberg-massive U(1)_B; all 10 candidates have it massive).
+- Board, per candidate (C fixed, chi -> 2(h21-h11), M_PS = top of its derived window):
+  w1-3-6-13-22d45 x4: 42 IN / 12 EDGE / 0 OUT (M_PS window [2e6 K_L->mu e bound, 6.3e6] GeV -> PS leptoquarks within ~3x of the K_L -> mu e reach; Vol 1.4e5).
+  w1-1-4-6-12d24 x4: 39 / 15 / 0. Others 1-3 OUT (PS coupling match, Neff at large chi, tadpole room, PS scale).
+- Fold 45 remaining EDGE: Higgs count (theta parity on the genus-7 B∩C), c_H, v6 f_S, and data waits (running, theta12, D/H, DESI x3, N_eff, hidden EFT).

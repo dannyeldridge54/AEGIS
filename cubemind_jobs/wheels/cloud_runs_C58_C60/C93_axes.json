@@ -1,0 +1,117 @@
+[
+ {
+  "hash": "w1-1-12-16-18d48",
+  "O7": "x4",
+  "u1B_massive": true,
+  "higgs_genus": 29.0,
+  "higgs_parity": -1,
+  "hidden_clean": 0,
+  "kin_mix_tree_zero": false,
+  "M_PS_window": [
+   79432823.47242822,
+   177827941003.89227
+  ]
+ },
+ {
+  "hash": "w1-1-4-12-18d36",
+  "O7": "x4",
+  "u1B_massive": true,
+  "higgs_genus": 17.0,
+  "higgs_parity": -1,
+  "hidden_clean": 0,
+  "kin_mix_tree_zero": false,
+  "M_PS_window": null
+ },
+ {
+  "hash": "w1-1-4-6-12d24",
+  "O7": "x4",
+  "u1B_massive": true,
+  "higgs_genus": 11.0,
+  "higgs_parity": -1,
+  "hidden_clean": 0,
+  "kin_mix_tree_zero": false,
+  "M_PS_window": [
+   1000.0,
+   630957344.4801943
+  ]
+ },
+ {
+  "hash": "w1-1-4-8-10d24",
+  "O7": "x4",
+  "u1B_massive": true,
+  "higgs_genus": 13.0,
+  "higgs_parity": -1,
+  "hidden_clean": 0,
+  "kin_mix_tree_zero": false,
+  "M_PS_window": [
+   1000.0,
+   70794.57843841374
+  ]
+ },
+ {
+  "hash": "w1-1-5-6-12d25",
+  "O7": "x4",
+  "u1B_massive": true,
+  "higgs_genus": 1.0,
+  "higgs_parity": -1,
+  "hidden_clean": 0,
+  "kin_mix_tree_zero": false,
+  "M_PS_window": null
+ },
+ {
+  "hash": "w1-1-8-10-20d40",
+  "O7": "x3",
+  "u1B_massive": true,
+  "higgs_genus": 57.0,
+  "higgs_parity": -1,
+  "hidden_clean": 0,
+  "kin_mix_tree_zero": false,
+  "M_PS_window": null
+ },
+ {
+  "hash": "w1-1-8-20-30d60",
+  "O7": "x4",
+  "u1B_massive": true,
+  "higgs_genus": 29.0,
+  "higgs_parity": -1,
+  "hidden_clean": 0,
+  "kin_mix_tree_zero": false,
+  "M_PS_window": null
+ },
+ {
+  "hash": "w1-2-10-12-25d50",
+  "O7": "x4",
+  "u1B_massive": true,
+  "higgs_genus": 1.0,
+  "higgs_parity": -1,
+  "hidden_clean": 0,
+  "kin_mix_tree_zero": false,
+  "M_PS_window": null
+ },
+ {
+  "hash": "w1-3-6-13-22d45",
+  "O7": "x4",
+  "u1B_massive": true,
+  "higgs_genus": 7.0,
+  "higgs_parity": -1,
+  "hidden_clean": 5,
+  "kin_mix_tree_zero": true,
+  "M_PS_window": [
+   1000.0,
+   6309573.44480193
+  ]
+ },
+ {
+  "hash": "w1-3-7-14-24d49",
+  "O7": "x4",
+  "u1B_massive": true,
+  "higgs_genus": 7.0,
+  "higgs_parity": -1,
+  "hidden_clean": 4,
+  "kin_mix_tree_zero": true,
+  "M_PS_window": [
+   1000.0,
+   15848.93192461114
+  ]
+ }
+]

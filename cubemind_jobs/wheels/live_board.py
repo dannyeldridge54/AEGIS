@@ -27,7 +27,7 @@ DIALS = {
  'psi_massive': (1.0, 'C52 switch: 0 = massless negative-space psi (D2576), 1 = massive / no psi radiation (D1657/D1664)'),
  'visible_mode': (1.0, 'C52 switch: 0 = D3 at C^3/Z3 (AIQU), 1 = D7 on a shrinking dP_n (n>=1)'),
  'dPn_available': (1.0, 'C52: does the active fold have a dP_n with n>=1 point (set by the library scan)'),
- 'fold_tadpole': (8.0, 'C53: N_D3 + N_flux for 467f (SO(8) value; Whitney raises it)'), 'fold_h21m': (11.0, 'C53: h21_- of 467f'), 'fold_room_whitney': (13.0, 'C58: chi(Y4)/24 = (6 c2.D0 + 180 D0^3)/24 on 467f (Whitney/F-theory room)'), 'fam_cost_bifund': (3.5, 'C58h: cheapest I=3 U(3)xU(2) flux, FW + joint D-terms'), 'fam_cost_clean': (3.0, 'C60d: with sigma-odd B-field, U(3)@E15 x U(2)@E16 (C59b no-B value 5.75): refined 29-class ring; U(3) on dP1 copy E16, U(2) on chi-7 copy E15 (C58l toric-only value was 19.5)'), 'hidden_curlyF0': (1.0, 'C60j: hidden SU(N) on a k=2 copy, B-field makes curly F = 0: non-chiral, no D-term, rigid dP'), 'M_PS': (6.55e12, 'C69 SCALAR axis: PS breaking VEV from g_L = g_R at M_s (Sp(1) x Sp(1), zero flux, equal volumes), one-loop'), 'd_a4_aL': (0.55, 'C69: alpha_4^-1 - alpha_L^-1 at M_s (= c_A Re S if T_A = T_L)'), 'c_H': (0.0, 'C71: Hubble-induced mass of the PS breaking field during inflation, m^2 = -c_H H^2; sign set by the Kahler coupling to the inflaton sector (derive-next; 0 = not derived)'), 'N_star': (55.0, 'pivot e-folds (U4 band 50-60)'), 'd7_tadpole_eff': (1.0, 'C61a: residual D7 class 8D0 - sum N(D+D\') effective for visible + hidden SU(N<=5); meets O7 in an even curve'), 'fw_visible': (1.0, 'C58-C60: visible stacks FW-quantised'), 'Y_massless_clean': (1.0, 'C61e: Pati-Salam U(4)@E17 x U(2)L@E16 x U(2)R@E18 (beta 00010): Y = T3R + (B-L)/2 inside SU(4)xSU(2)R, massless; 3 families, anomaly-free, all U(1)s massive, budget 9.68/13 (C59-C60 abelian routes OUT)'), 'whitney_flux_ok': (1.0, 'C61g: half-integral sigma-odd Whitney flux cancels every Whitney-sector chirality, int_W F_W^2 = 0'), 'ps_vectorlike': (-1.0, 'C63: PS->SM needs vector-like (4,1,2)+(4bar,1,2bar); every copy curve is one P1 (none); only D2-D7 (g=3) and D4-D5/D5-D10..13 (reducible) can carry them, and every such placement exceeds the room 13 or forces exotics; no spin invariant divisor, so no Sp(1) stacks'), 'fS_fold_over_v6': (0.17, 'C61h: fold f_i = T_i + c_i S with c = (0, 1.5, 1.0) vs v6 f_vis = T + 9S (torus-derived)'), 'lib_pairs_screened': (77.0, 'C66: (fold, O7) pairs passing the stage-1 toric screen of the C52 library'), 'lib_pairs_closed': (75.0, 'C72-C78: pairs run through the refined, tadpole-gated stage 3 (per-cluster pairing) with a verdict'), 'lib_stage4_survivors': (0.0, 'C72-C78: pairs passing stage 3 AND stage 4 (D7 tadpole, Higgs B-C meet, Whitney, anomaly); 084c x2 passed stage 3, failed stage 4'), 'fold_O7_spin': (0.0, 'C53: O7 D0 has (-3) curves -> not spin -> half-integral flux (FW)'),
+ 'fold_tadpole': (8.0, 'C53: N_D3 + N_flux for 467f (SO(8) value; Whitney raises it)'), 'fold_h21m': (11.0, 'C53: h21_- of 467f'), 'fold_room_whitney': (13.0, 'C58: chi(Y4)/24 = (6 c2.D0 + 180 D0^3)/24 on 467f (Whitney/F-theory room)'), 'fam_cost_bifund': (3.5, 'C58h: cheapest I=3 U(3)xU(2) flux, FW + joint D-terms'), 'fam_cost_clean': (3.0, 'C60d: with sigma-odd B-field, U(3)@E15 x U(2)@E16 (C59b no-B value 5.75): refined 29-class ring; U(3) on dP1 copy E16, U(2) on chi-7 copy E15 (C58l toric-only value was 19.5)'), 'hidden_curlyF0': (1.0, 'C60j: hidden SU(N) on a k=2 copy, B-field makes curly F = 0: non-chiral, no D-term, rigid dP'), 'M_PS': (6.55e12, 'C69 SCALAR axis: PS breaking VEV from g_L = g_R at M_s (Sp(1) x Sp(1), zero flux, equal volumes), one-loop'), 'd_a4_aL': (0.55, 'C69: alpha_4^-1 - alpha_L^-1 at M_s (= c_A Re S if T_A = T_L)'), 'c_H': (0.0, 'C71: Hubble-induced mass of the PS breaking field during inflation, m^2 = -c_H H^2; sign set by the Kahler coupling to the inflaton sector (derive-next; 0 = not derived)'), 'N_star': (55.0, 'pivot e-folds (U4 band 50-60)'), 'd7_tadpole_eff': (1.0, 'C61a: residual D7 class 8D0 - sum N(D+D\') effective for visible + hidden SU(N<=5); meets O7 in an even curve'), 'fw_visible': (1.0, 'C58-C60: visible stacks FW-quantised'), 'Y_massless_clean': (1.0, 'C61e: Pati-Salam U(4)@E17 x U(2)L@E16 x U(2)R@E18 (beta 00010): Y = T3R + (B-L)/2 inside SU(4)xSU(2)R, massless; 3 families, anomaly-free, all U(1)s massive, budget 9.68/13 (C59-C60 abelian routes OUT)'), 'whitney_flux_ok': (1.0, 'C61g: half-integral sigma-odd Whitney flux cancels every Whitney-sector chirality, int_W F_W^2 = 0'), 'ps_vectorlike': (-1.0, 'C63: PS->SM needs vector-like (4,1,2)+(4bar,1,2bar); every copy curve is one P1 (none); only D2-D7 (g=3) and D4-D5/D5-D10..13 (reducible) can carry them, and every such placement exceeds the room 13 or forces exotics; no spin invariant divisor, so no Sp(1) stacks'), 'fS_fold_over_v6': (0.17, 'C61h: fold f_i = T_i + c_i S with c = (0, 1.5, 1.0) vs v6 f_vis = T + 9S (torus-derived)'), 'lib_pairs_screened': (77.0, 'C66: (fold, O7) pairs passing the stage-1 toric screen of the C52 library'), 'lib_pairs_closed': (75.0, 'C72-C78: pairs run through the refined, tadpole-gated stage 3 (per-cluster pairing) with a verdict'), 'lib_stage4_survivors': (0.0, 'C72-C78: pairs passing stage 3 AND stage 4 (D7 tadpole, Higgs B-C meet, Whitney, anomaly); 084c x2 passed stage 3, failed stage 4'), 'ps_baryon_protected': (0.0, 'C93: 1 if the visible sector is PS with Stuckelberg-massive U(1)_B (no X bosons; B perturbatively exact)'), 'ps_coupling_match': (0.0, 'C92: SU(2)_L/R strengths match at some M_PS'), 'higgs_genus': (0.0, 'C92: genus of B∩C'), 'higgs_parity': (-1.0, 'C93: theta-characteristic parity on B∩C (-1 not derived)'), 'hidden_clean_n': (0.0, 'C92: clean rigid hidden cycles'), 'kin_mix_tree_zero': (0.0, 'C92: hidden cycle misses all visible stacks'), 'fold_O7_spin': (0.0, 'C53: O7 D0 has (-3) curves -> not spin -> half-integral flux (FW)'),
  'yt_hi': (0.55, 'top Yukawa between M_S and M_X (leading log)'),
  'rigid_divisor': (1.0, 'C16/C20: rigid divisors off the O7 on d2b3'), 'dP_available': (1.0, 'C48/C50: P2 pairs at the 8 Z5 points of d7141 (sigma-swapped; D7 condensate)'),
 }
@@ -126,13 +126,13 @@ def u12h(m32, Vol, seq_power, NY_u, NY_d, yt_hi):
         if vs[i] == vs[i] and vs[i+1] == vs[i+1] and vs[i]*vs[i+1] < 0:
             return dict(tanb_Higgs=tbH, mu_needed=10**brentq(f, xs[i], xs[i+1]), light_higgs_tanb=L['IN'])
     return dict(tanb_Higgs=tbH, mu_needed=float('nan'), light_higgs_tanb=L['OUT'])
-def u23(M_dil, M_S, Vol, alpha_G_inv):
+def u23(M_dil, M_S, Vol, alpha_G_inv, ps_baryon_protected=0.0):
     """C49 high-scale branch: gluino = universal dilaton gaugino; proton p->e+pi0 from dim-6 gauge exchange at M_V = M_s (ESTIMATE, x10 band):
     tau ~ 3e34 yr (M_V/1e16)^4 (0.04 alpha_G_inv)^2 ... ; RPV must be single-type (B or L); minimal RPV coupling for the LSP to decay before BBN."""
     MV = 2.435e18/math.sqrt(Vol); aG = 1/alpha_G_inv; tau = 3e34*(MV/1e16)**4*(0.04/aG)**2
     mLSP = min(M_dil, M_S); lam_min = math.sqrt(16*math.pi/(mLSP*0.1/6.582e-25)); prod_max = 1e-27*(M_S/100.0)**2
     return dict(m_gluino=M_dil, tau_p_yr=tau, tau_p_lo=tau/10, tau_p_hi=tau*10, M_V=MV, m_LSP=mLSP, lambda_RPV_min=lam_min, lam_prime_lam_dprime_max=prod_max,
-                light_gluino=L['IN'] if M_dil >= 2300 else L['OUT'], light_proton=L['IN'] if tau/10 >= 2.4e34 else (L['EDGE'] if tau >= 2.4e34 else L['OUT']))
+                light_gluino=L['IN'] if M_dil >= 2300 else L['OUT'], light_proton=L['IN'] if (ps_baryon_protected >= 0.5 or tau/10 >= 2.4e34) else (L['EDGE'] if tau >= 2.4e34 else L['OUT']))   # C93 E23: PS + massive U(1)_B: no X bosons, B perturbatively exact
 def u24(M_S, T_rh, dN_mod, psi_massive=0.0):
     """C51: dark-radiation decoupling consistency. g_dec = 228.75 only if the MSSM is in the plasma (M_S < T_rh), else 106.75.
     dN from the four-engine N engine (dN_of); scored vs N_eff 2.990 +- 0.070 (2603.13226, LBT Y_p + CMB)."""
@@ -173,15 +173,26 @@ def u28(M_PS, H_INF, T_rh, Vol, d_a4_aL):
     """C69 scalar + quantum axes for the Pati-Salam sector: breaking scale window, monopoles (SU(4)xSU(2)R -> SM makes them; safe if broken
     during inflation, M_PS >~ few H_inf, and not restored at reheating), and the SU(4) threshold implied at M_s."""
     Ms = 2.435e18/math.sqrt(Vol); r = M_PS/H_INF
-    return dict(M_PS_over_H=r, c_A_needed=d_a4_aL/0.866,
-                light_PS_scale=L['IN'] if 2e6 < M_PS < Ms else L['OUT'],
-                light_monopoles=(L['IN'] if r > 3 else (L['EDGE'] if r > 1 else L['OUT'])) if T_rh < M_PS else L['OUT'])
+    # C93 (E22): if breaking happens after inflation, monopoles form by the Kibble mechanism (Preskill 1979): one per horizon at T_c ~ M_PS,
+    # Y = n/s ~ 104 (T_c/M_P)^3 (g* ~ 100), m_M ~ 4 pi M_PS/g with g^2 ~ 0.5 -> Omega_M h^2 = 2.74e8 m_M Y. Low-scale PS makes a harmless relic.
+    Y = 104*(M_PS/2.435e18)**3; mM = 4*math.pi*M_PS/math.sqrt(0.5); Om = 2.74e8*mM*Y
+    inflated = (r > 3 and T_rh < M_PS)
+    lm = L['IN'] if (inflated or Om < 1e-3) else (L['EDGE'] if (r > 1 and T_rh < M_PS) or Om < 0.12 else L['OUT'])
+    return dict(M_PS_over_H=r, c_A_needed=d_a4_aL/0.866, Omega_monopole=Om,
+                light_PS_scale=L['IN'] if 2e6 < M_PS < Ms else L['OUT'], light_monopoles=lm)
 def u30(lib_pairs_screened, lib_pairs_closed, lib_stage4_survivors):
     """C79 fold library (geometry axis): does any screened (fold, O7) carry PS U(4) x Sp(1)_L x Sp(1)_R -> SM with D7 tadpole, Higgs, 3 families?
     OUT only when every screened pair has a verdict and none survives; EDGE while pairs are open."""
     cov = lib_pairs_closed/max(lib_pairs_screened, 1)
     lib = L['IN'] if lib_stage4_survivors >= 1 else (L['OUT'] if cov >= 1 - 1e-9 else L['EDGE'])
     return dict(coverage=cov, light_library_coverage=L['IN'] if cov >= 1 - 1e-9 else L['EDGE'], light_PS_to_SM_library=lib)
+
+def u31(ps_coupling_match, higgs_genus, higgs_parity, hidden_clean_n, kin_mix_tree_zero):
+    """C93 candidate-fold axes: SU(2)_L/SU(2)_R strengths matched by running at some M_PS; Higgs doublet count h0(K^1/2) on B∩C (generic = theta parity,
+    -1 = parity not derived); hidden sector on a clean rigid cycle (no bifundamentals, no tree-level kinetic mixing with the visible stacks)."""
+    hl = L['OUT'] if higgs_genus < 1 else (L['IN'] if higgs_parity == 1 else (L['OUT'] if higgs_parity == 0 else L['EDGE']))
+    return dict(light_PS_coupling_match=L['IN'] if ps_coupling_match >= 0.5 else L['OUT'], light_higgs_count=hl,
+                light_hidden_clean=L['IN'] if hidden_clean_n >= 1 else L['EDGE'], light_dark_mixing=L['IN'] if kin_mix_tree_zero >= 0.5 else L['EDGE'])
 
 def u29(c_H, M_PS, H_INF, T_rh, N_star):
     """C71 inflaton-breaking coupling (scalar x quantum): with m^2 = -c_H H^2 (c_H > 0) the PS field grows from H/2pi to M_PS at
@@ -223,8 +234,9 @@ rows = [
  ('U1 knots/plateau', E('U1', ['tau_x', 'tau_y'], ['E_32', 'P'], u1), 'DERIVED'),
  ('U3 tilt', 'C = χ/(4(2π)³·Vol)', 'CONDITIONAL'),
  ('U30 fold library', E('U30', ['lib_pairs_screened', 'lib_pairs_closed', 'lib_stage4_survivors'], ['coverage', 'light_library_coverage', 'light_PS_to_SM_library'], u30), 'CONDITIONAL'),
+ ('U31 candidate fold', E('U31', ['ps_coupling_match', 'higgs_genus', 'higgs_parity', 'hidden_clean_n', 'kin_mix_tree_zero'], ['light_PS_coupling_match', 'light_higgs_count', 'light_hidden_clean', 'light_dark_mixing'], u31), 'CONDITIONAL'),
  ('U29 inflaton-breaking coupling', E('U29', ['c_H', 'M_PS', 'H_INF', 'T_rh', 'N_star'], ['c_H_min', 'N_roll', 'light_breaking_during_inflation'], u29), 'CONDITIONAL'),
- ('U28 PS scalar/quantum axes', E('U28', ['M_PS', 'H_INF', 'T_rh', 'Vol', 'd_a4_aL'], ['M_PS_over_H', 'c_A_needed', 'light_PS_scale', 'light_monopoles'], u28), 'CONDITIONAL'),
+ ('U28 PS scalar/quantum axes', E('U28', ['M_PS', 'H_INF', 'T_rh', 'Vol', 'd_a4_aL'], ['M_PS_over_H', 'c_A_needed', 'Omega_monopole', 'light_PS_scale', 'light_monopoles'], u28), 'CONDITIONAL'),
  ('U27 families on the fold', E('U27', ['fold_room_whitney', 'fold_h21m', 'fam_cost_bifund', 'fam_cost_clean', 'Y_massless_clean', 'hidden_curlyF0', 'fw_visible', 'd7_tadpole_eff', 'ps_vectorlike', 'fS_fold_over_v6'], ['budget_bifund', 'budget_clean', 'light_families_bifund', 'light_families_clean', 'light_hypercharge', 'light_hidden_sector', 'light_FW_visible', 'light_D7_tadpole', 'light_PS_vectorlike', 'light_v6_fS'], u27), 'CONDITIONAL'),
  ('U4 n_s, r, running', E('U4', ['C', 'dN_base'], [], lambda C, dN_base: u4(C, dN_base)), 'DERIVED'),
  ('U5 volume mode', 'm_vol = 0.348·m32/√(Vol)', 'CONDITIONAL'),
@@ -247,7 +259,7 @@ rows = [
  ('U13s dilaton gaugino (1409.1931)', E('U13s', ['m32', 'Vol', 'omega_p', 'a_s', 'phi_dil'], ['M_dil', 'M12_S3', 'omega_needed'], u13s), 'CONDITIONAL'),
  ('U13w wino', E('U13w', ['m32', 'Vol', 'seq_power', 'tanb', 'mA', 'mu_h', 'mu_sign', 'cS', 'c_tree', 'alpha_G_inv', 'wino_target_lo', 'wino_target_hi', 'M_dil'], ['m_wino2', 'A', 'T', 'D', 'A_tree', 'light_wino'], wino2), 'OPEN'),
  ('U14 alpha_s threshold', E('U14', ['tau_x'], ['alpha_s'], lambda tau_x: dict(alpha_s=1/(1/EN['AS0'] - d3))), 'CONDITIONAL'),
- ('U23 R-parity, gluino, proton (high-scale)', E('U23', ['M_dil', 'M_S', 'Vol', 'alpha_G_inv'], ['m_gluino', 'tau_p_yr', 'tau_p_lo', 'tau_p_hi', 'M_V', 'm_LSP', 'lambda_RPV_min', 'lam_prime_lam_dprime_max', 'light_gluino', 'light_proton'], u23), 'CONDITIONAL'),
+ ('U23 R-parity, gluino, proton (high-scale)', E('U23', ['M_dil', 'M_S', 'Vol', 'alpha_G_inv', 'ps_baryon_protected'], ['m_gluino', 'tau_p_yr', 'tau_p_lo', 'tau_p_hi', 'M_V', 'm_LSP', 'lambda_RPV_min', 'lam_prime_lam_dprime_max', 'light_gluino', 'light_proton'], u23), 'CONDITIONAL'),
  ('U24 dark-radiation decoupling', E('U24', ['M_S', 'T_rh', 'dN_mod', 'psi_massive'], ['g_dec', 'dN_dark', 'dN_total24', 'z_Neff', 'g_dec_for_2sd', 'light_decoupling', 'light_Neff'], u24), 'CONDITIONAL'),
  ('U25 visible sector placement', E('U25', ['M_S', 'Vol', 'visible_mode', 'dPn_available'], ['sin2w_Ms', 'sin2w_Z3', 'light_visible'], u25), 'OPEN'),
  ('U26 assumption lights', E('U26', ['fold_tadpole', 'fold_h21m', 'fold_O7_spin', 'psi_massive', 'M_S', 'T_rh', 'visible_mode', 'whitney_flux_ok'], ['N_flux_min', 'light_tadpole_room', 'light_FW', 'light_decoupling_assumption', 'light_sequestering'], u26), 'CONDITIONAL'),
@@ -266,7 +278,7 @@ for k, (v, _) in DIALS.items(): B.set(**{k: v})
 B.set(H_INF=KC.H_INF, Ginf=decays.GINF)
 mem = M.WheelMemory(os.environ.get('LB_MEM', os.path.join(HERE, 'live_board.sqlite')))
 epochs = {'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
-          'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U18': 7, 'U19': 4, 'U20': 4}
+          'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U18': 7, 'U19': 4, 'U20': 4}
 M.instrument(B, mem, epochs, verified={n for n, _, s in rows if s in ('DERIVED', 'CONDITIONAL')})
 
 t = time.time(); s = B.spin(); secs = time.time() - t; mem.flush(); o = s['outputs']

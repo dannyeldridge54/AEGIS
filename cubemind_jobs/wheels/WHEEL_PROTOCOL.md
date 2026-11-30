@@ -57,3 +57,7 @@ the theory must. Near-flat: (m3/2, delta) valley. Tilt valley: chi/Vol fixed by 
 E19 (C74). Placement gates before flux: any light that depends only on which divisors carry the stacks (D7 tadpole, Higgs-curve meet, spin) runs before the flux enumeration. C72 found a stage-3 "pass" that the tadpole killed at stage 4.
 E20 (C76). Expensive geometry is lazy: build cone generators etc. only when a light reads them (cytools dualize hung at large h11).
 E21 (D2629). Positive control first: the fold wheel must reproduce a published global model (standing control: 0811.2936 Sec. 5, two chiral 10s, I_S = 0) before any physics verdict. The O7 term in I_S/I_A carries coefficient 1 (0811.2936 Table 1), not 1/2.
+E22 (C93). Monopoles: when PS breaks after inflation (M_PS < H_inf or T_rh > M_PS), score the Kibble relic (Preskill 1979: one per horizon at T_c ~ M_PS,
+  Y ~ 104 (T_c/M_P)^3, m_M ~ 4 pi M_PS/g): IN if Omega_M h^2 < 1e-3. The old M_PS/H_inf test alone over-penalised low-scale breaking.
+E23 (C93). Proton: the U23 dim-6 estimate assumes GUT X bosons at M_s. A PS visible sector has none; with a Stuckelberg-massive U(1) of U(4) baryon number is a
+  perturbatively exact global symmetry (Ibanez-Uranga), so the light is IN when ps_baryon_protected = 1 (instanton-level violation not scored).
