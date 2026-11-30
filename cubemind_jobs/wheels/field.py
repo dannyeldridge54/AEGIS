@@ -93,6 +93,11 @@ def strings(master, src, branch):
     # dark wall: gravity weighs both walls -> kappa_D fixed by Omega_m (C119)
     if 'dD_p' in master:
         R_ = json.load(open(os.path.join(HERE, 'data_registry.json'))); d['kappa_D'] = (R_['omega_m'][0]/R_['omega_b'][0] - 1)/master['dD_p']
+    # C136: the dark-energy thread as a field: (w0, wa) come from its starting height through thread.py, not carried over
+    if master.get('thread_amp') is not None:
+        import thread as TH_
+        h_ = master.get('h_thread', 0.688); _, inf_ = TH_.E_of(max(master['thread_amp'], 1e-6), 0.1402/h_**2, 2.469e-5*(1 + 0.2271*3.046)/h_**2)
+        d['w0_thread'] = inf_['w0']; d['wa_thread'] = inf_['wa_eff']
     # provenance threads
     d['W0_explicit'] = 1.0 if master.get('W0_from') == 'flux' else 0.0
     d['dN_base'] = 0.0 if src.get('psi_massive', 1.0) >= 0.5 else 0.134

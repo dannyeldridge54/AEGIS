@@ -23,10 +23,13 @@ LENS = [('DES Y3', 0.776, 0.017), ('KiDS-Legacy', 0.815, 0.0185)]
 H0N = [('SH0ES', 73.04, 1.04), ('CCHP JWST', 69.96, 1.53)]
 # ---------------- cosmology on a grid ----------------
 OG = 2.469e-5
-def cosmo(w0, wa, om, ob, h):
+def cosmo(w0, wa, om, ob, h, amp=None):
     Or = OG*(1 + 0.2271*3.046)/h/h; Om = om/h/h; Ol = 1 - Om - Or
-    def E(z):
-        a = 1/(1 + z); return np.sqrt(Om*(1 + z)**3 + Or*(1 + z)**4 + Ol*a**(-3*(1 + w0 + wa))*np.exp(-3*wa*(1 - a)))
+    if amp is not None:                       # C136: the reverse thread as a field (thread.py), starting height amp
+        import thread as TH; E, _ = TH.E_of(amp, Om, Or)
+    else:
+        def E(z):
+            a = 1/(1 + z); return np.sqrt(Om*(1 + z)**3 + Or*(1 + z)**4 + Ol*a**(-3*(1 + w0 + wa))*np.exp(-3*wa*(1 - a)))
     zg = np.concatenate([np.linspace(0, 3, 3001), np.geomspace(3.001, 1200, 3000)])
     inv = 1/E(zg); chi = np.concatenate([[0], np.cumsum(0.5*(inv[1:] + inv[:-1])*np.diff(zg))])*C/(100*h)
     DM = lambda z: np.interp(z, zg, chi); DH = lambda z: C/(100*h)/E(z)
@@ -48,9 +51,16 @@ def rs_cal():   # C135 calibration (deviation 1): early-neutrino treatment; Plan
         RS_CAL = (math.pi*DMf(zs)/301.471)/rs(zs, 0.1430, 0.02237, 0.6736, E)     # Planck LCDM must reproduce the prior's own l_A
     return RS_CAL
 def chi_families(p, SN, only=None, mock=None):
-    w0, wa, om, ob, h = p
+    amp = p[5] if len(p) > 5 else None; w0, wa, om, ob, h = p[:5]
     if not (0.5 < h < 0.85 and 0.10 < om < 0.20 and 0.018 < ob < 0.027 and -3 < w0 < 0.5 and -5 < wa < 3 and w0 + wa < 0): return None
-    E, DM, DH = cosmo(w0, wa, om, ob, h); out = {}; M = mock or {}
+    if amp is not None:
+        if not (0 < amp < 1): return None
+        try:
+            import thread as TH; _, info = TH.E_of(amp, om/h/h, OG*(1 + 0.2271*3.046)/h/h)
+            if not info['viable']: return None
+            w0, wa = info['w0'], info['wa_eff']          # growth/lensing use the thread's CPL-equivalent (labelled approximation)
+        except Exception: return None
+    E, DM, DH = cosmo(w0, wa, om, ob, h, amp); out = {}; M = mock or {}
     fam = only or ('SN', 'CMB', 'DESI', 'CC', 'GROWTH', 'LENSING', 'H0')
     if 'SN' in fam:
         mu = 5*np.log10((1 + SN['zh'])*DM(SN['z'])) + 25; d = M.get('SN', SN['m']) - mu
@@ -80,7 +90,8 @@ def chi_families(p, SN, only=None, mock=None):
     return out
 MODELS = {'LCDM': (lambda q: (-1.0, 0.0, q[0], q[1], q[2]), [0.143, 0.0224, 0.68]),
           'w0waCDM': (lambda q: (q[3], q[4], q[0], q[1], q[2]), [0.143, 0.0224, 0.66, -0.6, -1.2]),
-          'thread': (lambda q: (-0.789, -0.355, q[0], q[1], q[2]), [0.143, 0.0224, 0.66])}
+          'thread': (lambda q: (-0.789, -0.355, q[0], q[1], q[2]), [0.143, 0.0224, 0.66]),
+          'thread_field': (lambda q: (-1.0, 0.0, q[0], q[1], q[2], q[3]), [0.142, 0.0225, 0.68, 0.1])}
 def total(model, q, SN, only=None, mock=None):
     f = chi_families(MODELS[model][0](q), SN, only, mock); return (sum(f.values()) if f else 1e12), f
 def fit(model, SN, only=None, mock=None, x0=None):
@@ -99,7 +110,7 @@ def laplace(model, q, SN, only=None):
             if i == j: H[i, i] = (f(st[i], 0) - 2*f0 + f(-st[i], 0))/st[i]**2
             else: H[i, j] = H[j, i] = (f(st[i], st[j]) - f(st[i], -st[j]) - f(-st[i], st[j]) + f(-st[i], -st[j]))/(4*st[i]*st[j])
     cov = np.linalg.inv(H/2); return np.sqrt(np.clip(np.diag(cov), 0, None))
-NAMES = dict(LCDM=['omega_m', 'omega_b', 'h'], w0waCDM=['omega_m', 'omega_b', 'h', 'w0', 'wa'], thread=['omega_m', 'omega_b', 'h'])
+NAMES = dict(LCDM=['omega_m', 'omega_b', 'h'], w0waCDM=['omega_m', 'omega_b', 'h', 'w0', 'wa'], thread=['omega_m', 'omega_b', 'h'], thread_field=['omega_m', 'omega_b', 'h', 'amp'])
 def run_fits(SN):
     res = {}; N = len(SN['z']) + 3 + 13 + 33 + 12 + 2 + 2
     for m in MODELS:
@@ -138,6 +149,16 @@ def inject(SN, truth_q, trials=5, seed=11):
         out.append(dict(fit=list(r.x), pulls=list(pulls))); print(f'  mock {t + 1}: ' + '  '.join(f'{n} {pp:+.2f} sigma' for n, pp in zip(NAMES['w0waCDM'], pulls)))
     allp = np.array([o['pulls'] for o in out]); print('  recovery: mean pull ' + '  '.join(f'{n} {m:+.2f}' for n, m in zip(NAMES['w0waCDM'], allp.mean(0))) + '   rms ' + f'{np.sqrt((allp**2).mean()):.2f} (honest machine: ~1)')
     return out
+if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] == 'thread':
+    SN = load_sn(); r = fit('thread_field', SN); err = laplace('thread_field', r.x, SN); _, fam = total('thread_field', r.x, SN)
+    import thread as TH; _, info = TH.E_of(r.x[3], r.x[0]/r.x[2]**2, OG*(1 + 0.2271*3.046)/r.x[2]**2)
+    rl = fit('LCDM', SN); N = len(SN['z']) + 65
+    print(f"thread_field chi2 {r.fun:.1f} (k 4, AIC {r.fun + 8:.1f}, BIC {r.fun + 4*math.log(N):.1f})  vs LCDM {rl.fun:.1f} (AIC {rl.fun + 6:.1f}, BIC {rl.fun + 3*math.log(N):.1f})")
+    print('  best: ' + '  '.join(f'{n} {v:.4f}+-{e:.4f}' for n, v, e in zip(NAMES['thread_field'], r.x, err)) + f"   -> w0 {info['w0']:+.3f}, wa_eff {info['wa_eff']:+.3f}")
+    print('  families: ' + '  '.join(f'{k} {v:.1f}' for k, v in fam.items()))
+    json.dump(dict(chi2=r.fun, best=dict(zip(NAMES['thread_field'], r.x)), err=dict(zip(NAMES['thread_field'], err)), w0=info['w0'], wa_eff=info['wa_eff'], LCDM_chi2=rl.fun, families=fam),
+              open(os.path.join(HERE, 'cloud_runs', 'C136_thread_field.json'), 'w'), indent=1, default=float)
+    sys.exit()
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'all'; SN = load_sn(); print(f'SN: {len(SN["z"])} Hubble-flow supernovae, full STAT+SYS covariance')
     R = {}

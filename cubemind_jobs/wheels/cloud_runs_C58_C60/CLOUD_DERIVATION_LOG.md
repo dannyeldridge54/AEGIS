@@ -1170,3 +1170,15 @@ Count on quiver_mirror: 136 (register) + 14 (deep: 12 conditional INs, 2 missing
 C135 song rerun (calibrated CMB block): LCDM chi2 1445.4 (AIC 1451.4); w0waCDM 1441.4 (AIC 1451.4, tie; BIC prefers LCDM by 10.8): w0 -0.944 +- 0.047,
 wa -0.32 +- 0.19, crossing z 0.21; thread 1491.0 (OUT). Without H0 notes: H0 67.92 +- 0.55, SH0ES tension 4.4 sigma. Leave-one-out unchanged in pattern
 (drop DESI -> -0.82, -1.02; drop SN -> -1.08, +0.01). Injection-recovery rms 0.92. Conclusions of C132 stand: evolution allowed at ~1.2 sigma in w0, not required.
+
+## C136 — the reverse thread played as a field across the whole song (lock PREREG_C136_THREAD_FIELD) (2026-11-30)
+thread.py: V = V_L (1 - 7.30 e^(-2 sqrt2 phi)) (D1626/D1638 shortcut, 10D), frozen at a = 1e-3 at height amp, V_L shot to flatness, Klein-Gordon in ln a.
+Control amp -> 0 gives LCDM exactly (PASS). Viable up to amp ~ 0.2 (w0 -0.66, wa_eff -0.63); beyond it no flat solution (rolls off the edge).
+Song (all 1645 notes, k 4): best amp -> 0 (chi2 1445.4 = LCDM; AIC +2, BIC +7.5 vs LCDM). Profile (each point refit):
+ amp 0.05 1445.6 | 0.10 1446.3 (w0 -0.98) | 0.15 1451.5 (w0 -0.91, wa -0.15) | 0.18 1466.4 | 0.20 1498.7.
+ SN and DESI prefer thawing (SN 1390.6 -> 1386.3, DESI 10.6 -> 9.2 at 0.15); the H0 notes (17 -> 26) and CMB (5.2 -> 8.0) push back: thawing lowers H0.
+ Without the H0 notes the thread would gain ~3 at amp 0.15 (mild).
+Reading: the inherited CPL point (-0.789, -0.355) was a DESI-only fit; played as a field against everything, the thread sits at its cosmological-constant end,
+amp <= ~0.12 at 1 sigma. Its fate is tied to the Hubble tension.
+Wiring: w0_thread, wa_thread are now strings from thread_amp (master) through thread.py; quiver_mirror thread_amp = 1e-4. Sound lens U50 IN.
+quiver_mirror 85 IN / 16 EDGE / 7 OUT; gaps 132 + 11 = 143 open.

@@ -349,7 +349,8 @@
      "eps_D": 1e-12,
      "lamHD": 1e-06,
      "theta2_D": 1e-20,
-     "dD_nu": 1.0
+     "dD_nu": 1.0,
+     "thread_amp": 0.0001
     },
     "fixed": {
      "strings_scale": 2,
@@ -376,7 +377,10 @@
      "fam_cost_bifund",
      "fam_cost_clean"
     ],
-    "inert_why": "C124: sonar showed these move no applicable lens on the quiver branch (D7-fold hidden/dark slots, E3 M_R, birefringence anomaly coefficient)"
+    "inert_why": "C124: sonar showed these move no applicable lens on the quiver branch (D7-fold hidden/dark slots, E3 M_R, birefringence anomaly coefficient)",
+    "master_notes": {
+     "thread_amp": "C136 song: best 0 (cosmological-constant end); amp <= ~0.12 within 1 sigma; SN+DESI prefer ~0.15, CMB+H0 push back"
+    }
    }
   },
   "quiver_dP1": {
@@ -888,10 +892,12 @@
    "role": "assumption"
   },
   "w0_thread": {
-   "role": "inherited"
+   "role": "string",
+   "note": "C136: from thread_amp through thread.py"
   },
   "wa_thread": {
-   "role": "inherited"
+   "role": "string",
+   "note": "C136: from thread_amp through thread.py"
   },
   "delta": {
    "role": "inert"
@@ -946,6 +952,9 @@
    "role": "string"
   },
   "dD_nu": {
+   "role": "master"
+  },
+  "thread_amp": {
    "role": "master"
   }
  },
