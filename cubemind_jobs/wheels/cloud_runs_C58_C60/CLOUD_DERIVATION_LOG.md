@@ -1053,3 +1053,13 @@ Massless-U(1) room (rank of D_a.D_b.D_dP restricted lattice; control P^2 host: 0
   dP3 hosts 8a75f0913562:x1 and a723d5aa1c7b:x2 have 1 trivial 2-cycle -> room for a massless hypercharge. Toric divisors only (non-toric cycles unchecked).
 Verdict: PS at a single dP point lacks either families or Higgs; the route that survives is SM-like at the dP3 18-field point of 8a75f0913562:x1.
 Staged G31-G34: hypercharge on the trivial cycle, 18-field superpotential -> Yukawas, unification without PS, D7 tadpole 24.
+
+## C123 — centre pulse through two slits (probe, no data scored) (2026-11-30)
+breath.py slits: a pulse of amplitude a from the centre dilates the proton wall (left slit), the dark wall (right slit), or both; the screen reads 6 numbers.
+Containment readout first (from the C116 sonar on quiver_mirror): g_s, W0 leak most (contained 0.33-0.35, 20 wheels, 6 lanes), r 0.42, p 0.64; the dark-wall
+dials are sealed (1.00, dark lane only); nearly every assumption is sealed (one wheel) -> weakly tested.
+Slits: one-sided readings (visible binding, dark binding, dark self-interaction) see only their own slit. Every two-sided reading (dark/visible mass ratio = gravity,
+condensation gap, atom-size ratio) shows a DARK FRINGE: the symmetric pulse cancels exactly (both = 0 while each slit alone moves it by up to 0.9 dex).
+Interference term = 0 at every amplitude: the walls' readings are power laws, so the two paths add in log; nothing couples the walls nonlinearly yet.
+Reading: the two-sided screens measure only the DIFFERENCE between the walls (blind to a mirror-symmetric shift). Real interference needs a lace-mediated
+reading (eps, lambda_HD, theta2 acting on both sides at once) - none on the screen yet (same gap the containment readout found).

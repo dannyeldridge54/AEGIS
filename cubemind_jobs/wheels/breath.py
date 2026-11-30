@@ -104,4 +104,37 @@ def run():
 def board_u48(xi_D, dD_p, dD_e, dD_a, kappa_D, eps_D, lamHD, theta2_D):
     L, v = lenses(dict(xi=xi_D, d_p=dD_p, d_e=dD_e, d_a=dD_a, kappa=kappa_D, eps=eps_D, lam_HD=lamHD, theta2=theta2_D))
     return {'light_' + k: x for k, x in L.items()}
-if __name__ == '__main__': run()
+if __name__ == '__main__' and len(sys.argv) == 1: run()
+
+# ---------------- C123 centre pulse through two slits (Danny: pulse in the centre, split experiment going outwards) ----------------
+def screen(P, v):
+    """what the screen reads when the visible wall is dilated by v (probe only) and the dark wall by P: numbers that see one side or both."""
+    R = REG(); a = 1/R['alpha_inv'][0]; me = R['m_e_MeV'][0]*1e-3; mp = R['m_p_GeV'][0]
+    def atom(al, m_e, m_p):
+        mu = m_e*m_p/(m_e + m_p); B = al*al*mu*1e9/2; return B, B/52, 1.97327e-14/(al*mu)
+    Bv, Tv, av = atom(a*v, me*v, mp*v)
+    Bd, Td, ad = atom(a*P['d_a'], me*P['d_e'], mp*P['d_p'])
+    return dict(visible_binding=Bv, dark_binding=Bd, ratio_dark_to_visible_mass=P['kappa']*P['d_p']/v,
+                condense_gap=math.log10((Td/P['xi'])/Tv), size_ratio=ad/av, self_int=math.pi*ad**2/(mp*P['d_p']*1.783e-24))
+def slits(amps=(-0.5, -0.3, -0.1, -0.03, 0.03, 0.1, 0.3, 0.5, 1.0)):
+    """pulse amplitude a from the centre. both: visible and dark walls both dilate by (1 + a); left: visible only; right: dark only.
+    interference = log response(both) - [log response(left) + log response(right)] per screen reading (0 = the two paths just add)."""
+    P0 = dict(d_p=1.0, d_e=100.0, d_a=100.0, xi=0.2, kappa=5.36, eps=1e-12, lam_HD=1e-3, theta2=1e-6)
+    base = screen(P0, 1.0); rows = []
+    def dark(f): return dict(P0, d_p=P0['d_p']*f, d_e=P0['d_e']*f, d_a=P0['d_a']*f)
+    for a in amps:
+        f = 1 + a; both = screen(dark(f), f); left = screen(P0, f); right = screen(dark(f), 1.0)
+        lg = lambda s, k: math.log10(abs(s[k])/abs(base[k])) if k != 'condense_gap' else s[k] - base[k]
+        row = dict(a=a)
+        for k in base:
+            row[k] = dict(both=lg(both, k), left=lg(left, k), right=lg(right, k), interference=lg(both, k) - lg(left, k) - lg(right, k))
+        rows.append(row)
+    print('CENTRE PULSE through two slits (left = proton wall, right = dark wall); numbers are log10 shifts on the screen')
+    for k in base:
+        print(f'  {k}:')
+        for r in rows:
+            x = r[k]; tag = 'DARK FRINGE (paths cancel)' if abs(x['both']) < 1e-9 and (abs(x['left']) > 1e-6 or abs(x['right']) > 1e-6) else ('interference' if abs(x['interference']) > 1e-6 else '')
+            print(f"    a {r['a']:+.2f}  both {x['both']:+.3f}  left {x['left']:+.3f}  right {x['right']:+.3f}  interference {x['interference']:+.3f}  {tag}")
+    json.dump(rows, open(os.path.join(HERE, 'cloud_runs', 'C123_slits.json'), 'w'), indent=1)
+    return rows
+if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] == 'slits': slits()
