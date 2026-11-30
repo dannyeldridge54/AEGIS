@@ -174,7 +174,15 @@
    "field": {
     "source": {
      "type": "quiver",
-     "host": "adf9c88ce30c:x1"
+     "host": "adf9c88ce30c:x1",
+     "weights": [
+      5,
+      20,
+      3,
+      4,
+      8
+     ],
+     "degree": 40
     },
     "master": {
      "inflation": "thread",
@@ -182,15 +190,22 @@
      "W0": 10.0,
      "g_s": 0.38,
      "p": 1.0,
-     "visible_budget": 12.0
+     "T_rh": 894000000.0,
+     "tanb_in": null,
+     "mu_sign": -1.0,
+     "mu_ratio": 1.0898,
+     "theta_a": 0.0,
+     "beta_dtheta": 0.0,
+     "eps_centre": 0.0,
+     "fermion_model": 2.0
     },
     "fixed": {
-     "ps_coupling_match": 1.0,
      "strings_scale": 2,
      "lib_stage4_survivors": 1.0,
      "lib_pairs_closed": 77.0,
      "soft_corr_sign": 1.0
-    }
+    },
+    "locked": {}
    }
   },
   "fold45_field": {
@@ -214,7 +229,15 @@
       "ps_baryon_protected": 1.0,
       "fS_fold_over_v6": -1.0,
       "chi_geom": 0.126
-     }
+     },
+     "weights": [
+      1,
+      3,
+      6,
+      13,
+      22
+     ],
+     "degree": 45
     },
     "master": {
      "inflation": "fibre",
@@ -224,7 +247,14 @@
      "g_s": 0.38,
      "p": 0.0,
      "M_PS": 6310000.0,
-     "visible_budget": 78.1
+     "visible_budget": 78.1,
+     "T_rh": 894000000.0,
+     "tanb_in": null,
+     "mu_sign": -1.0,
+     "mu_ratio": 1.0898,
+     "beta_dtheta": 0.0,
+     "eps_centre": 0.0,
+     "C_loop": null
     },
     "fixed": {
      "ps_coupling_match": 1.0,
@@ -235,6 +265,11 @@
      "visible_local": 0.0,
      "dark_slot_portal": 2.0,
      "m_dark_glueball": 9600000000000.0
+    },
+    "locked": {
+     "p": "bulk D7 visible stack: no sequestering, p = 0 (C95)",
+     "W0": "set by fibre inflation W0_needed (U37, C105)",
+     "N_e": "fibre n_s lock"
     }
    }
   }
@@ -435,9 +470,20 @@
     "U37:fibre_W0",
     "U37:fibre_EFT",
     "U37:fibre_visible",
-    "U4:theta12"
+    "U4:theta12",
+    "U27:families_bifund",
+    "U27:families_clean",
+    "U27:hidden_sector",
+    "U27:FW_visible",
+    "U30:library_coverage",
+    "U30:PS_to_SM_library",
+    "U33:dark_abundance",
+    "U33:dark_Neff",
+    "U34:dark_abundance_band",
+    "U41:flavour_hierarchy",
+    "U41:nu_ordering"
    ],
-   "why": "alternatives superseded inside the quiver branch: E3 and PS-VEV neutrino routes (inverse seesaw U40 is the quiver's), fold-45 hidden/dark slots, the D7 volume slice, the fibre branch, and the TM1 ring (the quiver's own flavour lens U41 replaces it)"
+   "why": "alternatives superseded inside the quiver branch: E3 and PS-VEV neutrino routes (inverse seesaw U40 is the quiver's), fold-45 hidden/dark slots, the D7 volume slice, the fibre branch, and the TM1 ring (the quiver's own flavour lens U41 replaces it); C114: D7-fold family budget (U27 families/hidden/FW) and the D7 fold library (U30) do not apply to D3 matter at the singularity (families are fixed at 3 by Z3, quiver lens U42 counts them); fold-45 dark slot abundance lenses (quiver DM is U41 axion); U41 flavour/ordering superseded by the full fermion wheel U42"
   },
   "fold": {
    "na": [
@@ -447,9 +493,248 @@
     "U41:flavour_hierarchy",
     "U41:nu_ordering",
     "U41:axion_DM",
-    "U41:leptogenesis"
+    "U41:leptogenesis",
+    "U42:fcontrol",
+    "U42:up_masses",
+    "U42:down_masses",
+    "U42:lepton_masses",
+    "U42:b_tau",
+    "U42:CKM",
+    "U42:nu_split",
+    "U42:PMNS"
    ],
    "why": "quiver-only lenses"
+  }
+ },
+ "dial_roles": {
+  "m_t": {
+   "role": "registry",
+   "key": "m_t"
+  },
+  "m_h": {
+   "role": "registry",
+   "key": "m_h"
+  },
+  "alpha_s_in": {
+   "role": "registry",
+   "key": "alpha_s"
+  },
+  "wino_target_lo": {
+   "role": "registry",
+   "key": "wino_lower"
+  },
+  "M_P": {
+   "role": "constant"
+  },
+  "C_K": {
+   "role": "constant"
+  },
+  "wino_target_hi": {
+   "role": "target",
+   "note": "v6 band upper edge (model target, not data)"
+  },
+  "N_star": {
+   "role": "target",
+   "note": "pivot e-folds, U4 band 50-60"
+  },
+  "vol_balance_max": {
+   "role": "target",
+   "note": "gate threshold"
+  },
+  "T_rh": {
+   "role": "master"
+  },
+  "tanb_in": {
+   "role": "master"
+  },
+  "mu_sign": {
+   "role": "master"
+  },
+  "mu_ratio": {
+   "role": "master"
+  },
+  "theta_a": {
+   "role": "master"
+  },
+  "beta_dtheta": {
+   "role": "master"
+  },
+  "eps_centre": {
+   "role": "master"
+  },
+  "N_e_fibre": {
+   "role": "master"
+  },
+  "C_loop": {
+   "role": "master"
+  },
+  "visible_mode": {
+   "role": "geometry"
+  },
+  "dPn_available": {
+   "role": "geometry"
+  },
+  "d7_tadpole_eff": {
+   "role": "geometry"
+  },
+  "N_O3": {
+   "role": "geometry"
+  },
+  "NY_u": {
+   "role": "geometry"
+  },
+  "NY_d": {
+   "role": "geometry"
+  },
+  "fold_O7_spin": {
+   "role": "geometry"
+  },
+  "W0_explicit": {
+   "role": "geometry"
+  },
+  "dN_base": {
+   "role": "geometry"
+  },
+  "fam_cost_bifund": {
+   "role": "inherited"
+  },
+  "fam_cost_clean": {
+   "role": "inherited"
+  },
+  "lib_pairs_screened": {
+   "role": "inherited"
+  },
+  "hidden_clean_n": {
+   "role": "inherited"
+  },
+  "hidden_tau_max": {
+   "role": "inherited"
+  },
+  "fw_visible": {
+   "role": "inherited"
+  },
+  "whitney_flux_ok": {
+   "role": "inherited"
+  },
+  "d_a4_aL": {
+   "role": "inherited"
+  },
+  "alpha_G_inv": {
+   "role": "inherited"
+  },
+  "quiver_singlets": {
+   "role": "inherited"
+  },
+  "dark_slot_decoupled": {
+   "role": "inherited"
+  },
+  "dark_slot_portal": {
+   "role": "inherited"
+  },
+  "m_dark_glueball": {
+   "role": "inherited"
+  },
+  "dark_abund_lo": {
+   "role": "inherited"
+  },
+  "dark_abund_hi": {
+   "role": "inherited"
+  },
+  "yt_hi": {
+   "role": "inherited"
+  },
+  "rigid_divisor": {
+   "role": "inherited"
+  },
+  "dP_available": {
+   "role": "inherited"
+  },
+  "fibre_present": {
+   "role": "inherited"
+  },
+  "omega_p": {
+   "role": "inherited"
+  },
+  "a_s": {
+   "role": "inherited"
+  },
+  "phi_dil": {
+   "role": "inherited"
+  },
+  "psi_massive": {
+   "role": "inherited"
+  },
+  "hidden_curlyF0": {
+   "role": "assumption"
+  },
+  "cS": {
+   "role": "assumption"
+  },
+  "c_tree": {
+   "role": "assumption"
+  },
+  "c_H": {
+   "role": "assumption"
+  },
+  "thread_static": {
+   "role": "assumption"
+  },
+  "ps_first_order": {
+   "role": "inherited"
+  },
+  "kin_mix_tree_zero": {
+   "role": "assumption"
+  },
+  "rotation_mechanism": {
+   "role": "assumption"
+  },
+  "MR_mechanism": {
+   "role": "assumption"
+  },
+  "quiver_flavour_corr": {
+   "role": "inert",
+   "note": "superseded by fermion_model (U42)"
+  },
+  "beta_c_gamma": {
+   "role": "assumption"
+  },
+  "beta_calibrated": {
+   "role": "assumption"
+  },
+  "KL_bound": {
+   "role": "target",
+   "note": "rule switch m32 >= H_inf (Kallosh-Linde)"
+  },
+  "rho_w": {
+   "role": "assumption"
+  },
+  "w0_thread": {
+   "role": "inherited"
+  },
+  "wa_thread": {
+   "role": "inherited"
+  },
+  "delta": {
+   "role": "inert"
+  },
+  "tau_x": {
+   "role": "inert"
+  },
+  "tau_y": {
+   "role": "inert"
+  },
+  "sigma_rt": {
+   "role": "inert"
+  },
+  "n1": {
+   "role": "inert"
+  },
+  "n2": {
+   "role": "inert"
+  },
+  "fermion_model": {
+   "role": "master",
+   "note": "Yukawa structure choice"
   }
  }
 }

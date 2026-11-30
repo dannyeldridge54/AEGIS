@@ -1,0 +1,99 @@
+{
+ "candidate": "quiver_field",
+ "locked": {
+  "S": 188,
+  "counts": {
+   "IN": 50,
+   "EDGE": 19,
+   "OUT": 7
+  }
+ },
+ "best": {
+  "S": 160,
+  "counts": {
+   "IN": 54,
+   "EDGE": 16,
+   "OUT": 6
+  },
+  "master": {
+   "T_rh": 893999999.9999995,
+   "W0": 9.99999999999999,
+   "beta_dtheta": 0.0,
+   "g_s": 0.38,
+   "mu_ratio": 1.0898,
+   "p": 1.0,
+   "r": 1e-05,
+   "theta_a": 0.01
+  },
+  "OUT": [
+   "U42:up_masses",
+   "U42:down_masses",
+   "U42:lepton_masses",
+   "U42:CKM",
+   "U42:PMNS",
+   "U41:axion_DM"
+  ],
+  "EDGE": [
+   "U36:birefringence",
+   "U36:W0_explicit",
+   "U36:matter_asymmetry",
+   "U38:radiative_EWSB",
+   "U39:r_prediction",
+   "U40:nu_inverse",
+   "U42:nu_split",
+   "U41:leptogenesis",
+   "U29:breaking_during_inflation",
+   "U4:running",
+   "U4:DH",
+   "U22:hidden_EFT",
+   "U18:PantheonP",
+   "U18:Union3",
+   "U18:DESY5",
+   "U19:DH19"
+  ]
+ },
+ "k": 12,
+ "n": 76,
+ "AIC": 184,
+ "BIC": 211.96880008343598,
+ "leave_one_out": {
+  "T_rh": {
+   "dS": 0,
+   "flips": []
+  },
+  "W0": {
+   "dS": 0,
+   "flips": []
+  },
+  "beta_dtheta": {
+   "dS": 0,
+   "flips": []
+  },
+  "g_s": {
+   "dS": 0,
+   "flips": []
+  },
+  "mu_ratio": {
+   "dS": 0,
+   "flips": []
+  },
+  "p": {
+   "dS": 0,
+   "flips": []
+  },
+  "r": {
+   "dS": 28,
+   "flips": [
+    "U24:Neff",
+    "U28:monopoles",
+    "U32:monopole_flux",
+    "U40:mono_r"
+   ]
+  },
+  "theta_a": {
+   "dS": 0,
+   "flips": []
+  }
+ },
+ "nseeds": 82
+}

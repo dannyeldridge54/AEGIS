@@ -202,5 +202,107 @@
   0.01,
   "PDG: m_tau/m_mu",
   "2024"
+ ],
+ "y_u": [
+  7.04e-06,
+  1.5e-07,
+  "2510.01312 (Antusch et al., updated running parameters, 2024 PDG input), M_Z, SM MS-bar",
+  "2025-10"
+ ],
+ "y_c": [
+  0.00356,
+  6e-05,
+  "2510.01312 (Antusch et al., updated running parameters, 2024 PDG input), M_Z, SM MS-bar",
+  "2025-10"
+ ],
+ "y_t": [
+  0.967,
+  0.004,
+  "2510.01312 (Antusch et al., updated running parameters, 2024 PDG input), M_Z, SM MS-bar",
+  "2025-10"
+ ],
+ "y_d": [
+  1.54e-05,
+  2e-07,
+  "2510.01312 (Antusch et al., updated running parameters, 2024 PDG input), M_Z, SM MS-bar",
+  "2025-10"
+ ],
+ "y_s": [
+  0.000306,
+  4e-06,
+  "2510.01312 (Antusch et al., updated running parameters, 2024 PDG input), M_Z, SM MS-bar",
+  "2025-10"
+ ],
+ "y_b": [
+  0.0163,
+  9e-05,
+  "2510.01312 (Antusch et al., updated running parameters, 2024 PDG input), M_Z, SM MS-bar",
+  "2025-10"
+ ],
+ "y_e": [
+  2.77713e-06,
+  3.6e-10,
+  "2510.01312 (Antusch et al., updated running parameters, 2024 PDG input), M_Z, SM MS-bar",
+  "2025-10"
+ ],
+ "y_mu": [
+  0.000585042,
+  7.5e-08,
+  "2510.01312 (Antusch et al., updated running parameters, 2024 PDG input), M_Z, SM MS-bar",
+  "2025-10"
+ ],
+ "y_tau": [
+  0.0099378,
+  1.4e-06,
+  "2510.01312 (Antusch et al., updated running parameters, 2024 PDG input), M_Z, SM MS-bar",
+  "2025-10"
+ ],
+ "ckm_th12": [
+  0.2251,
+  0.0008,
+  "2510.01312 eqs 5-7 (UTfit 2023 input), radians",
+  "2025-10"
+ ],
+ "ckm_th23": [
+  0.04193,
+  0.00041,
+  "2510.01312 eqs 5-7 (UTfit 2023 input), radians",
+  "2025-10"
+ ],
+ "ckm_th13": [
+  0.0037,
+  8e-05,
+  "2510.01312 eqs 5-7 (UTfit 2023 input), radians",
+  "2025-10"
+ ],
+ "ckm_delta": [
+  1.139,
+  0.023,
+  "2510.01312 eqs 5-7 (UTfit 2023 input), radians",
+  "2025-10"
+ ],
+ "s2th13": [
+  0.02195,
+  0.00058,
+  "NuFIT 6.0, 2410.05380, IC19 normal ordering",
+  "2024-10"
+ ],
+ "s2th23": [
+  0.561,
+  0.05,
+  "NuFIT 6.0, 2410.05380, IC19 normal ordering; width 0.05 covers IC24 0.470 (octant)",
+  "2024-10"
+ ],
+ "dm21": [
+  7.49e-05,
+  1.9e-06,
+  "NuFIT 6.0, 2410.05380, IC19 normal ordering",
+  "2024-10"
+ ],
+ "dm3l": [
+  0.002534,
+  2.5e-05,
+  "NuFIT 6.0, 2410.05380, IC19 normal ordering",
+  "2024-10"
  ]
 }

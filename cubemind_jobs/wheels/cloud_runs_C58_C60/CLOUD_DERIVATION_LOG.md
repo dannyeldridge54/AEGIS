@@ -942,3 +942,26 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   53 IN / 22 EDGE / 4 OUT with 5 master choices against 31 anchors. OUT: monopole flux (the one-thread relic exposed it: with r = 4e-4 PS breaks after inflation
   and the Kibble relic overcloses - the hand-set Omega in quiverZ3_host had hidden this), flavour hierarchy + neutrino ordering (eps_ijk leading order), axion DM (isocurvature).
 - fold45_field (fibre, Vol 108): 62 IN / 18 EDGE / 6 OUT: Higgs/SUSY (bulk D7), neutrino (E3), theta12 (TM1).
+
+## C114 — field mirror completed: every dial wired, fermion wheel, joint score, live loop (2026-11-30)
+Audit (Danny: "I said everything"): the C113 field fed only 31/100 dials; 52 hand-set dials were read by applicable lenses.
+Fix: `dial_roles` in wheel_config.json gives every dial a role (master / registry / geometry / string / inherited / assumption / target / constant / inert);
+field.py builds the board from roles and flags anything without one as UNWIRED. Result: 0 holes.
+Bugs the wiring exposed (all fixed):
+- quiver_field read visible_mode = 1 (D7 on dP_n); geometry now sets mode 2 (D3 PS quiver at C3/Z3, needs the host's shrinkable P2: C110 shrink screen).
+- H_INF was a board constant (KC.H_INF), not a dial: the r -> H_inf string never reached U28/U29/U33/U39/U40/U41. Now routed. (At r = 4e-4 the constant happened to equal the string.)
+- Omega_mono_in ignored inflationary dilution; now uses the U28 rule (M_PS > 3 H and T_rh < M_PS -> 0).
+- fold45 joint scan moved p and W0, which are physics-locked there (bulk D7 p = 0; W0 from fibre inflation): new `locked` list.
+New geometry computed (not typed): O7 spin (refined ring incl. copies), N_O3 (poles.py), D7 tadpole from the quiver solutions (min 12, 4404 anomaly-free), dP availability, NY = 0 (PS), W0_explicit provenance.
+Registry: +17 anchors (9 Yukawas at M_Z, 4 CKM: 2510.01312; s2th13, s2th23, dm21, dm3l: NuFIT 6.0 2410.05380). Now 48.
+Fermion wheel fermion.py / lens U42 (lock PREREG_C114_FERMION, 1 deviation): control M0 PASS (anchors back to 1e-11, eps SVD (|v|,|v|,0)).
+  M1 quiver LO: chi2 34014, k 8, n 15 — OUT (degenerate heavy pairs, massless lightest).  M2 + LS cubic h: chi2 557, k 10 — still OUT (m_c/m_t +15 sigma, m_s/m_b +10, PMNS).
+  M3 + q-deformation: chi2 662 — OUT. Verdict: C3/Z3 33-sector Yukawas (with one shared deformation) cannot make the flavour hierarchy.
+  Literature route: toric del Pezzo phases give a massless lightest family with the other two hierarchically separated (1002.1790) -> move the visible quiver to a dP_n (n >= 1) singularity.
+Joint score joint.py (IN 0 / EDGE 4 / OUT 16; seeds = centre + axis ends + corners; breathing descent; leave-one-out):
+  quiver_field locked S 188 (50/19/7) -> best S 160 (54/16/6) at r <= 1e-4 (monopoles inflated away); k 12, n 76, AIC 184, BIC 212. r is the only choice that buys lenses.
+  OUT at best: U42 up/down/lepton masses, CKM, PMNS; U41 axion DM (isocurvature).
+  fold45_field (p, W0 locked): 168 -> 164 (63/17/6), k 12; OUT: neutrino mass, soft scale, SUSY vs inflation, theta12, Higgs tan beta, stability.
+Live loop live.py: respins every field candidate when registry/config/board/fermion results change; alerts on any flipped lens (snapshot cloud_runs/LIVE_state.json).
+wheel.py modes: joint, live, fermion.
+Robustness: M2 fitted to the up sector ALONE (m_u/m_t, m_c/m_t only, 12 starts) still misses by sqrt(3.79) = 1.9 dex -> structural, not an optimiser failure.

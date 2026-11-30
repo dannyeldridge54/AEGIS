@@ -1,0 +1,77 @@
+{
+ "candidate": "fold45_field",
+ "locked": {
+  "S": 168,
+  "counts": {
+   "IN": 62,
+   "EDGE": 18,
+   "OUT": 6
+  }
+ },
+ "best": {
+  "S": 164,
+  "counts": {
+   "IN": 63,
+   "EDGE": 17,
+   "OUT": 6
+  },
+  "master": {
+   "T_rh": 893999999.9999995,
+   "beta_dtheta": 0.0,
+   "g_s": 0.1,
+   "mu_ratio": 1.0898
+  },
+  "OUT": [
+   "U34:neutrino_mass",
+   "U38:soft_scale",
+   "U39:susy_inflation",
+   "U4:theta12",
+   "U12h:higgs_tanb",
+   "U13:stability"
+  ],
+  "EDGE": [
+   "U31:higgs_count",
+   "U31:hidden_weak",
+   "U31:thread_visible",
+   "U33:dark_decoupled",
+   "U33:dark_abundance",
+   "U34:dark_abundance_band",
+   "U36:birefringence",
+   "U36:W0_explicit",
+   "U36:matter_asymmetry",
+   "U37:fibre_visible",
+   "U38:radiative_EWSB",
+   "U4:running",
+   "U4:DH",
+   "U18:PantheonP",
+   "U18:Union3",
+   "U18:DESY5",
+   "U19:DH19"
+  ]
+ },
+ "k": 15,
+ "n": 86,
+ "AIC": 194,
+ "BIC": 230.81520944380262,
+ "leave_one_out": {
+  "T_rh": {
+   "dS": 0,
+   "flips": []
+  },
+  "beta_dtheta": {
+   "dS": 0,
+   "flips": []
+  },
+  "g_s": {
+   "dS": 4,
+   "flips": [
+    "U22:hidden_EFT"
+   ]
+  },
+  "mu_ratio": {
+   "dS": 0,
+   "flips": []
+  }
+ },
+ "nseeds": 26
+}

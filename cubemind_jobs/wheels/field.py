@@ -13,25 +13,45 @@ import wheel as WH
 MP = 2.435e18
 
 # ---------------- sources: geometry facts computed from the geometry ----------------
+def _ring(key):
+    h, O7 = key.split(':'); return pickle.load(open(f'{CR}/ring_cache/{h}_{O7}.pkl', 'rb'))
+def o7_spin(c):
+    """necessary spin test on the refined ring incl. copy classes: w2(O7) = D|_D mod 2 (CY) -> every D.D.D_j even."""
+    st = c['state']; Ke = st['Ke']; o = st['O']
+    import numpy as np; v = np.rint(Ke[o, o, :]).astype(int); return 1.0 if all(x % 2 == 0 for x in v) else 0.0
+def n_o3(weights, deg, k):
+    import poles; return float(sum(1 for c in poles.fixed_components(weights, deg, k) if c['dim'] == 0))
 def source_quiver(spec):
     import quiver as Q
     assert Q.validate()['PASS'], 'quiver control failed'
-    host = spec.get('host'); out = dict(visible_local=1.0, quiver_singlets=1.0, higgs_genus=1.0, higgs_parity=1.0, yukawa_points=2.0,
-                                        ps_vectorlike=1.0, Y_massless_clean=1.0, ps_baryon_protected=1.0, fS_fold_over_v6=-1.0, thread_on_visible=0.0)
+    S = Q.pati_salam(); ok = [x for x in S if x['anomaly_ok']]
+    out = dict(visible_local=1.0, quiver_singlets=1.0, higgs_genus=1.0, higgs_parity=1.0, yukawa_points=2.0,
+               ps_vectorlike=1.0, Y_massless_clean=1.0, ps_baryon_protected=1.0, fS_fold_over_v6=-1.0, thread_on_visible=0.0,
+               visible_mode=2.0, NY_u=0.0, NY_d=0.0,                      # D3 Pati-Salam quiver: no hypercharge flux exists (Y non-abelian)
+               quiver_D7_min=float(min(x['D7'] for x in ok)) if ok else -1.0, quiver_tadpole_solutions=float(len(ok)))
+    host = spec.get('host')
     if host:
-        h, O7 = host.split(':'); c = pickle.load(open(f'{CR}/ring_cache/{h}_{O7}.pkl', 'rb')); st = c['state']
+        h, O7 = host.split(':'); c = _ring(host); st = c['state']
         hod = None
         for f in glob.glob(f'{CR}/C84_triangle_[01].json') + glob.glob(f'{CR}/C90tri_[01].json'):
             for r in json.load(open(f)):
                 if r.get('hash') == h and r.get('hodge'): hod = r['hodge']
         if hod is None: hod = json.load(open(f'{CR}/c90_index.json')).get(h, {}).get('hodge')
-        out.update(chi_geom=2.0*(hod[1] - hod[0]), fold_room_whitney=c['room'], fold_h21m=st['bulk']/0.39 - 1, bulk_min=st['bulk'])
+        emb = {r['key']: r for r in json.load(open(f'{CR}/C110_embed_shrink.json'))}.get(host, {})
+        out.update(chi_geom=2.0*(hod[1] - hod[0]), fold_room_whitney=c['room'], fold_h21m=st['bulk']/0.39 - 1, bulk_min=st['bulk'],
+                   dPn_available=1.0 if emb.get('P2') else 0.0, fold_O7_spin=o7_spin(c),
+                   d7_tadpole_eff=1.0 if (ok and out['quiver_D7_min'] <= c['room']) else 0.0)
+        if spec.get('weights'): out['N_O3'] = n_o3(spec['weights'], spec['degree'], int(O7[1:]))
     return out
 def source_fold(spec):
-    h, O7 = spec['fold'].split(':'); c = pickle.load(open(f'{CR}/ring_cache/{h}_{O7}.pkl', 'rb')); st = c['state']
-    return dict(fold_room_whitney=c['room'], fold_h21m=st['bulk']/0.39 - 1, bulk_min=st['bulk'], **spec.get('facts', {}))
+    c = _ring(spec['fold']); st = c['state']
+    out = dict(fold_room_whitney=c['room'], fold_h21m=st['bulk']/0.39 - 1, bulk_min=st['bulk'], fold_O7_spin=o7_spin(c), visible_mode=1.0, NY_u=0.0, NY_d=0.0)
+    if spec.get('weights'): out['N_O3'] = n_o3(spec['weights'], spec['degree'], int(spec['fold'].split(':')[1][1:]))
+    out.update(spec.get('facts', {})); return out
 
 # ---------------- strings: one thread per quantity ----------------
+import functools
+@functools.lru_cache(None)
 def running_unify():
     """quiver: g4 = gL = gR at M_s (all D3 factors share the dilaton) -> (M_s, M_PS, alpha^-1) from the C69 running."""
     from scipy.optimize import brentq
@@ -47,7 +67,7 @@ def running_unify():
 def strings(master, src, branch):
     d = {}
     if branch == 'quiver':
-        u = running_unify(); d.update(M_s_in=u['M_s'], M_PS=u['M_PS'], alpha_G_inv=u['alpha_inv'], d_a4_aL=u['unif_resid'], Vol=(MP/u['M_s'])**2)
+        u = running_unify(); d['ps_coupling_match'] = 1.0 if u['unif_resid'] < 0.5 else 0.0; d.update(M_s_in=u['M_s'], M_PS=u['M_PS'], alpha_G_inv=u['alpha_inv'], d_a4_aL=u['unif_resid'], Vol=(MP/u['M_s'])**2)
     else: d.update(Vol=master['Vol'], M_s_in=MP/math.sqrt(master['Vol']), M_PS=master.get('M_PS', 6.55e12))
     Vol = d['Vol']
     # inflation branch -> H_inf, r (one thread)
@@ -61,29 +81,76 @@ def strings(master, src, branch):
     # chi_eff: the global geometry's own value (no longer a free dial)
     d['chi'] = src.get('chi_geom', master.get('chi', 24.0))
     # D3 budget threads
-    if 'fold_room_whitney' in src: d['room_left'] = src['fold_room_whitney'] - master.get('visible_budget', 12.0); d['fold_tadpole'] = d['room_left']
+    budget = src['quiver_D7_min'] if branch == 'quiver' and src.get('quiver_D7_min', -1) > 0 else master.get('visible_budget', 12.0); d['visible_budget'] = budget
+    if 'fold_room_whitney' in src: d['room_left'] = src['fold_room_whitney'] - budget; d['fold_tadpole'] = d['room_left']
     # monopole relic from M_PS (one thread)
-    d['Omega_mono_in'] = 2.74e8*(4*math.pi*d['M_PS']/math.sqrt(0.5))*104*(d['M_PS']/MP)**3
+    # Kibble relic only if PS breaks after inflation; same rule as U28 (M_PS > 3 H_inf and T_rh < M_PS -> diluted away)
+    T_rh = master.get('T_rh', 8.94e8); inflated = d['M_PS'] > 3*H and T_rh < d['M_PS']
+    d['Omega_mono_in'] = 0.0 if inflated else 2.74e8*(4*math.pi*d['M_PS']/math.sqrt(0.5))*104*(d['M_PS']/MP)**3
+    # provenance threads
+    d['W0_explicit'] = 1.0 if master.get('W0_from') == 'flux' else 0.0
+    d['dN_base'] = 0.0 if src.get('psi_massive', 1.0) >= 0.5 else 0.134
     return d
 
-def spin_field(cand):
-    C = WH.CFG['candidates'][cand]; F = C.get('field')
-    if not F: raise SystemExit(f'{cand}: no field spec (master/source) yet')
-    src = source_quiver(F['source']) if F['source']['type'] == 'quiver' else source_fold(F['source'])
+ROLE_ORDER = ('master', 'registry', 'geometry', 'string', 'inherited', 'assumption', 'target', 'constant', 'inert', 'UNWIRED')
+_SRC = {}
+def wire(cand, quiet=False, over=None):
+    """build every dial the lenses read from its role; anything without a role is UNWIRED (a hole in the field)."""
+    import copy
+    C = WH.CFG['candidates'][cand]; F = copy.deepcopy(C['field']); roles = WH.CFG.get('dial_roles', {})
+    if over: F['master'].update(over)
+    if cand not in _SRC: _SRC[cand] = source_quiver(F['source']) if F['source']['type'] == 'quiver' else source_fold(F['source'])
+    src = _SRC[cand]
     der = strings(F['master'], src, F['source']['type'])
-    g = WH._board(); d = WH._dials(g, None)
-    d.update({k: v for k, v in src.items() if k in d}); d.update({k: v for k, v in der.items() if k in d}); d.update({k: v for k, v in F.get('fixed', {}).items()})
+    if 'g' not in _SRC: _SRC['g'] = WH._board()
+    g = _SRC['g']; d = WH._dials(g, None); R = json.load(open(os.path.join(HERE, 'data_registry.json')))
+    where = {}
+    for k in list(d):
+        ro = roles.get(k, {}).get('role')
+        if k in F.get('fixed', {}): d[k] = F['fixed'][k]; where[k] = 'assumption' if ro == 'assumption' else 'inherited'
+        elif k in der: d[k] = der[k]; where[k] = 'string'
+        elif k in src: d[k] = src[k]; where[k] = 'geometry'
+        elif ro == 'registry': d[k] = R[roles[k]['key']][0]; where[k] = 'registry'
+        elif ro == 'master':
+            if F["master"].get(k) is not None: d[k] = F["master"][k]
+            where[k] = 'master'
+        elif ro: where[k] = ro
+        else: where[k] = 'UNWIRED'
+    # threads that are board inputs but not DIALS (e.g. H_INF was a board constant): the string must reach every lens that reads it
+    if 'inputs' not in _SRC:
+        _SRC['inputs'] = set()
+        for n in g['B'].order: _SRC['inputs'] |= set(g['B']._io(n)[0])
+    for k in der:
+        if k not in d and k in _SRC['inputs']: d[k] = der[k]; where[k] = 'string'
+    for k in F['master']:
+        if F['master'][k] is not None: where.setdefault('master:' + k, 'master')
+    return g, d, der, src, where, F
+def spin_field(cand, quiet=False, over=None):
+    g, d, der, src, where, F = wire(cand, over=over)
     L, o = WH._lights(g, d)
     na = set(WH.CFG.get('applies', {}).get(F['source']['type'], {}).get('na', [])); L = {k: v for k, v in L.items() if k not in na}
-    free = [k for k in F['master'] if F['master'][k] is not None and k not in ('inflation',)]
-    R = json.load(open(os.path.join(HERE, 'data_registry.json')))
-    print(f'FIELD {cand}: {WH._count(L)}   (lenses not applicable to this branch: {len(na)})')
-    print('  derived threads:', {k: (f'{v:.3g}' if isinstance(v, float) else v) for k, v in der.items()})
-    print('  geometry facts :', {k: (f'{v:.3g}' if isinstance(v, float) else v) for k, v in src.items()})
-    print(f'  ledger: {len(free)} master choices {free}  vs {len(R)} registry anchors')
-    print('  OUT:', [k for k, v in L.items() if v == 'OUT'])
-    print('  EDGE:', [k for k, v in L.items() if v == 'EDGE'])
-    return L, der, src
+    # which dials does an applicable lens actually read
+    B = g['B']; reads = {}
+    for n in B.order:
+        ins, _ = B._io(n)
+        for i_ in ins: reads.setdefault(i_, set()).add(n.split()[0])
+    app = {k.split(':')[0] for k in L}
+    live = {k: r for k, r in where.items() if not k.startswith('master:') and reads.get(k, set()) & app}
+    led = {r: sorted(k for k, v in live.items() if v == r) for r in ROLE_ORDER}
+    lk = F.get('locked', {}); masters = sorted((set(k for k, v in F['master'].items() if v is not None and k != 'inflation') | set(led['master'])) - set(lk))
+    Rn = len(json.load(open(os.path.join(HERE, 'data_registry.json'))))
+    if not quiet:
+        print(f'FIELD {cand}: {WH._count(L)}   (lenses not applicable to this branch: {len(na)})')
+        print('  derived threads:', {k: (f'{v:.3g}' if isinstance(v, float) else v) for k, v in der.items()})
+        print('  geometry facts :', {k: (f'{v:.3g}' if isinstance(v, float) else v) for k, v in src.items()})
+        print(f'  LEDGER  free master choices: {len(masters)} {masters}')
+        for r in ROLE_ORDER[1:]:
+            if led[r] and r not in ('inert',): print(f'          {r:10s} {len(led[r]):2d}: {led[r]}')
+        print(f'          registry anchors available: {Rn}')
+        print('  OUT:', [k for k, v in L.items() if v == 'OUT'])
+        print('  EDGE:', [k for k, v in L.items() if v == 'EDGE'])
+        if led['UNWIRED']: print('  !! UNWIRED dials (holes):', led['UNWIRED'])
+    return dict(L=L, der=der, src=src, ledger=led, masters=masters, d=d)
 
 if __name__ == '__main__':
     spin_field(sys.argv[1] if len(sys.argv) > 1 else 'quiver_field')
