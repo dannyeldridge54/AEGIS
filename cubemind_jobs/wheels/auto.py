@@ -5,6 +5,7 @@ Loop: fingerprint every input (code, config, registry, locks, data). When anythi
 Each turn's event list (gates that closed / opened, lights that flipped, dials off their best island) goes to cloud_runs/AUTO_LOG.md.
 python auto.py [--once] [--every SECONDS]"""
 import os, sys, json, time, hashlib, glob, subprocess, shutil
+os.environ['LB_TRACK'] = '_slow' if '--slow' in sys.argv else ('_fast' if '--fast' in sys.argv else '_auto')   # C162: each track its own cache (children inherit)
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 REPO = '/home/claude/dannyeldridge54/aegis'; W = os.path.join(REPO, 'cubemind_jobs', 'wheels')
 WATCH = ['*.py', 'wheel_config.json', 'data_registry.json', 'goalposts.json']
