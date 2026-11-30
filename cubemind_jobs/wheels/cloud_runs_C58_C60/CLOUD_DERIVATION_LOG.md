@@ -1290,3 +1290,11 @@ G31: hypercharge on the dP3 quiver (U3 node 5, U2 node 3, up/down right quarks o
 G42: on quiver_onehost the SERAPIS plateau is the inflaton: r = 5.37e-4 derived (D1637), T_rh 6.3e8 GeV; masters 21 -> 20; no light worsens.
  PREREG C148 PRED: r separates the candidates (onehost 5.37e-4 vs mirror <= 4.9e-6) - LiteBIRD / CMB-S4 / SO decide.
 quiver_onehost 81 IN / 12 EDGE / 9 OUT; quiver_mirror 95 / 11 / 7.
+
+## C149 — what hypercharge needs; sourcing wired; gate reader fixed (2026-11-30)
+Hypercharge at the dP3 point with the non-abelian nodes kept equal (alpha2 = alpha3): k_Y = 0.505 needs the U(1)-node couplings at 0.415 x alpha_G^-1,
+i.e. 2.41 times stronger - a 59% shift of the dilaton piece. Flavour needs a SMALL blow-up (r ~ 0.004-0.02). One blow-up cannot do both: hypercharge must take
+in D7 U(1)s (couplings set by their own 4-cycle volume) or the visible sector needs another point. Recorded on G33.
+Wiring: U12h (Higgs/tan beta) reads m_t, m_h, alpha_s from the registry; U24 reads N_eff and its error from the registry (both were typed in; same values, no light moved).
+Gate bug: board units are exec'd, so inspect could not read their source and registry use looked absent - gates now cut the function text out of
+live_board.py. U34, U6, U9w classed internal. Gates: quiver_mirror 61 -> 75 of 113 closed; quiver_onehost (with its own scan) 27 -> 62 of 102.

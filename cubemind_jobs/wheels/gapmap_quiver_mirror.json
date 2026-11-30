@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-11-30 13:17",
+ "t": "2026-11-30 13:20",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -842,7 +842,7 @@
    "closes": "SM-like quiver: gauge couplings from fractional-brane volumes (blow-up modes); redo running_unify for U(3)xU(2)xU(1)s; monopole/PS lenses n/a if PS dropped",
    "goalpost": "G33",
    "status": "working",
-   "note": "C148: alpha2/alpha3 meet at M_s to 2.6% (IN); hypercharge k_Y >= 1.12 at the singular point -> sin2 0.342 vs 0.231 (OUT); rescue = blow-up shifted couplings or D7 U(1)s in hypercharge",
+   "note": "C149: hypercharge needs the U(1)-node couplings 2.41x stronger than the non-abelian ones (59% shift) - one small blow-up cannot do both flavour (r ~ 0.004-0.02) and this; route = D7 U(1)s in hypercharge, or another point",
    "prepared": []
   },
   "G34 D7 tadpole 24 on 8a75f0913562:x1": {
@@ -1528,8 +1528,8 @@
    "kind": "derivation",
    "closes": "inflaton potential on the host",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G42 closed",
+   "status": "closed",
+   "note": "opened when G42 closed | closed by the wheel 2026-11-30 13:20",
    "prepared": []
   },
   "[G42 opened] n_s and running from that inflaton": {
@@ -1537,8 +1537,8 @@
    "kind": "derivation",
    "closes": "n_s and running from that inflaton",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G42 closed",
+   "status": "closed",
+   "note": "opened when G42 closed | closed by the wheel 2026-11-30 13:20",
    "prepared": []
   },
   "[G42 opened] reheating re-derived (kappa from the inflaton couplings)": {
@@ -1546,8 +1546,8 @@
    "kind": "derivation",
    "closes": "reheating re-derived (kappa from the inflaton couplings)",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G42 closed",
+   "status": "closed",
+   "note": "opened when G42 closed | closed by the wheel 2026-11-30 13:20",
    "prepared": []
   }
  }

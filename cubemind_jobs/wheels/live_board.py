@@ -121,8 +121,9 @@ def u12h(m32, Vol, seq_power, NY_u, NY_d, yt_hi):
     from scipy.optimize import brentq
     MS = m32*Vol**(-seq_power)
     # C57: boundary refreshed to PDG 2025 (m_t 172.52, m_h 125.20, alpha_s 0.1180) with the Buttazzo et al. 1307.3536 fits (mh.py starts at m_t = 173.1)
-    y0 = list(mh.Y0); y0[3] = 0.93690 + 0.00556*(172.60 - 173.34) - 0.00042*(0.1180 - 0.1184)/0.0007
-    l0 = 0.12604 + 0.00206*(125.13 - 125.15) - 0.00004*(172.60 - 173.34); keep = mh.Y0; mh.Y0 = y0   # C63: PDG 2026
+    _mt, _mh, _as = _REG['m_t'][0], _REG['m_h'][0], _REG['alpha_s'][0]   # C149: read live from the registry (were typed in)
+    y0 = list(mh.Y0); y0[3] = 0.93690 + 0.00556*(_mt - 173.34) - 0.00042*(_as - 0.1184)/0.0007
+    l0 = 0.12604 + 0.00206*(_mh - 125.15) - 0.00004*(_mt - 173.34); keep = mh.Y0; mh.Y0 = y0   # C63: PDG 2026
     try: gp, gw, g3, yt, lam = mh.run(MS, l0)
     finally: mh.Y0 = keep
     c2 = 4*lam/(gw*gw + gp*gp)
@@ -145,9 +146,9 @@ def u24(M_S, T_rh, dN_mod, psi_massive=0.0):
     """C51: dark-radiation decoupling consistency. g_dec = 228.75 only if the MSSM is in the plasma (M_S < T_rh), else 106.75.
     dN from the four-engine N engine (dN_of); scored vs N_eff 2.990 +- 0.070 (2603.13226, LBT Y_p + CMB)."""
     gp = 7/8*2; gD = 3 + gp + 7/8*4; dn = lambda g: 4/7*gp*(gD/gp)**(4/3)*(10.75/g)**(4/3)
-    g = 228.75 if M_S < T_rh else 106.75; d = (0.0 if psi_massive >= 0.5 else dn(g)) + dN_mod; z = (d - (2.990 - 3.044))/0.070
+    g = 228.75 if M_S < T_rh else 106.75; d = (0.0 if psi_massive >= 0.5 else dn(g)) + dN_mod; _Ne, _sNe = _REG['N_eff'][0], _REG['N_eff'][1]; z = (d - (_Ne - 3.044))/_sNe   # C149: registry
     from scipy.optimize import brentq
-    tgt = 2.990 - 3.044 + 2*0.070; g2 = brentq(lambda gg: dn(gg) + dN_mod - tgt, 50, 1e7) if dN_mod < tgt else float('inf')   # inf: the modulus alone exceeds 2 sd
+    tgt = _Ne - 3.044 + 2*_sNe; g2 = brentq(lambda gg: dn(gg) + dN_mod - tgt, 50, 1e7) if dN_mod < tgt else float('inf')   # inf: the modulus alone exceeds 2 sd
     return dict(g_dec=g, dN_dark=dn(g), dN_total24=d, z_Neff=z, g_dec_for_2sd=g2, m32_max_for_MSSM_plasma=T_rh*0 + float('nan'),
                 light_decoupling=L['IN'] if (M_S < T_rh or psi_massive >= 0.5) else L['OUT'], light_Neff=L['IN'] if abs(z) <= 2 else (L['EDGE'] if abs(z) <= 3 else L['OUT']))   # C144 LADDER
 def u25(M_S, Vol, visible_mode, dPn_available):

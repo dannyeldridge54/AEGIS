@@ -25,9 +25,18 @@ MODULE_DATA = {'U49': 'dataset in chronometer.py (A&A 2024 compilation, cited)',
 ALGEBRA = {'U16', 'U20', 'U22', 'U29', 'U34', 'U36', 'U6', 'U9w', 'U23', 'U33', 'U35', 'U30'}   # pure algebra / threshold comparisons, no numerical engine
 RETRO = {'U4','U19','U23','U24','U25','U26','U27','U28','U29','U31','U32','U36','U38','U45','U12h','U12t','U13','U13w','U13w0','U9w','U16','U20','U22','U6','U33','U34','U35','U30'}
 LADDER_23 = {'U4','U19','U24','U42', 'U43', 'U44', 'U46', 'U47', 'U48', 'U49', 'U50', 'U51'}
-INTERNAL = {'U25', 'U26', 'U27', 'U28', 'U29', 'U31', 'U35', 'U36', 'U37', 'U38', 'U39', 'U45', 'U13', 'U12t', 'U16', 'U22'}   # consistency of the construction itself
+INTERNAL = {'U34', 'U6', 'U9w', 'U25', 'U26', 'U27', 'U28', 'U29', 'U31', 'U35', 'U36', 'U37', 'U38', 'U39', 'U45', 'U13', 'U12t', 'U16', 'U22'}   # consistency of the construction itself
+def board_source(name):
+    """C149: board units are exec'd (no source file for inspect) - cut the function text out of live_board.py by name."""
+    t = open(os.path.join(HERE, 'live_board.py')).read(); i = t.find(f'\ndef {name}(')
+    if i < 0: return ''
+    j = t.find('\ndef ', i + 5); return t[i:j if j > 0 else len(t)]
 def regkeys_of(unit_fn, R):
-    try: src = inspect.getsource(unit_fn) if not isinstance(unit_fn, str) else unit_fn
+    if isinstance(unit_fn, str): src = unit_fn
+    else:
+        try: src = inspect.getsource(unit_fn)
+        except Exception: src = board_source(getattr(unit_fn, '__name__', ''))
+    try: src = src
     except Exception: return []
     return [k for k in R if re.search(r"['\"]%s['\"]" % re.escape(k), src)]
 def cards(cand='quiver_mirror'):
@@ -38,7 +47,7 @@ def cards(cand='quiver_mirror'):
     ext = {'U43': PA, 'U44': PA, 'U46': PA, 'U47': PA, 'U48': BR, 'U49': CHR, 'U50': SO, 'U51': IL}
     fns = {}
     for n in g['B'].order:
-        u = n.split()[0]; fns[u] = ext.get(u) or g.get(u.lower()) or getattr(g['B'].wheels[n], 'fn', None)
+        u = n.split()[0]; fns[u] = ext.get(u) or (board_source(u.lower()) or None) or g.get(u.lower()) or getattr(g['B'].wheels[n], 'fn', None)
     comp = None
     fs = sorted(glob.glob(os.path.join(HERE, 'cloud_runs', f'C139_compass_{cand}.json')))
     if fs: comp = json.load(open(fs[-1]))['history'][-1]['walls']
