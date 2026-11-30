@@ -168,5 +168,29 @@
    }
   ],
   "max_cycles": 4
- }
+ },
+ "breathe_dials": [
+  "Vol",
+  "chi",
+  "M_PS",
+  "T_rh",
+  "N_star",
+  "m32",
+  "W0",
+  "H_INF",
+  "c_H",
+  "fold_room_whitney",
+  "fold_tadpole",
+  "m_dark_glueball",
+  "room_left",
+  "bulk_min",
+  "phi_dil",
+  "omega_p",
+  "mu_ratio",
+  "delta",
+  "eps_centre",
+  "alpha_G_inv",
+  "M_dil",
+  "M_S"
+ ]
 }

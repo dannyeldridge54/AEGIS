@@ -8,6 +8,7 @@
                                            passes its survivors to the next; back-and-forth until the set stops changing
     python wheel.py triangulate [candidate] balance: all derived requirements at ONE Kahler point (the C99 test)
     python wheel.py cycle  [candidate]     nested wheels: outer layer spins first -> centre turns and flips -> the flip drives the layers back out
+    python wheel.py breathe [candidate]    whole field at once, breathing in and out: coherence radius + per-dial resonance radii
     python wheel.py twist  [candidate]     measure the twist: flux per stack (c_A = -F^2/2), D-term planes, B-field classes, chiral indices
 
 Parameters live in wheel_config.json (dials, candidates, dial sequences, layer sets). Data live in data_registry.json.
@@ -91,6 +92,43 @@ def cycle(cand=None):
         if not changed: print('leveled after', it + 1, 'cycles'); break
     print('final', _count(L), 'OUT:', [k for k, v in L.items() if v == 'OUT']); return d, L
 
+def breathe(cand=None, dials=None):
+    """Breathing scan (Danny, 30 Nov): the WHOLE board at once, resonating in and out around the candidate's rest point.
+    1) cohesive breath: every continuous dial scaled together by (1 - a) (inhale) and (1 + a) (exhale), a = 2%, 5%, 10%, 20%, 50%, 100%;
+       reports how far the whole field can breathe before any light flips (the board's coherence radius).
+    2) per-dial breath: each dial alone, in and out, until its first light flip -> the 'resonance radius' of every dial (small = the field is tuned there,
+       large = slack). Ranks where the field is stiff and where it is loose. Runs on spin_changed (only touched wheels re-fire)."""
+    g = _board(); base = _dials(g, cand); last = {}; L0, last, _ = _fast_lights(g, base, last)
+    amps = [0.02, 0.05, 0.1, 0.2, 0.5, 1.0]
+    cont = [k for k, v in base.items() if isinstance(v, (int, float)) and not isinstance(v, bool) and v > 0 and k in (dials or CFG.get('breathe_dials', base.keys()))]
+    def flips(L): return {k: (L0[k], L[k]) for k in L0 if k in L and L0[k] != L[k]}
+    print('rest', _count(L0), '| breathing', len(cont), 'dials')
+    coh = None
+    for a in amps:
+        for sgn, nm in ((-1, 'in'), (1, 'out')):
+            d = {k: (base[k]*(1 + sgn*a) if k in cont else base[k]) for k in base}
+            try: L, last, _ = _fast_lights(g, d, last)
+            except Exception as ex: print(f'  cohesive {nm} {a:.0%}: engine breaks ({type(ex).__name__})'); coh = coh or a; continue
+            f = flips(L)
+            if f and coh is None: coh = a
+            print(f'  cohesive {nm:3s} {a:5.0%}: {_count(L)}  flips {len(f)} {list(f)[:4]}')
+    print('coherence radius (first flip of the whole field):', coh)
+    res = {}
+    for k in cont:
+        r = None
+        for a in amps:
+            for sgn in (-1, 1):
+                try: L, last, _ = _fast_lights(g, dict(base, **{k: base[k]*(1 + sgn*a)}), last)
+                except Exception: r = r or (a, 'engine'); continue
+                f = flips(L)
+                if f and r is None: r = (a, ('in' if sgn < 0 else 'out'), list(f)[:3])
+            if r: break
+        res[k] = r
+    stiff = sorted([(v[0], k, v[1:]) for k, v in res.items() if v], key=lambda t: t[0])
+    print('resonance radii (stiffest first):'); [print(f'  {k:22s} {a:5.0%} {rest}') for a, k, rest in stiff[:15]]
+    print('slack dials (no flip up to 100%):', [k for k, v in res.items() if not v][:30])
+    return coh, res
+
 def compass(cand=None):
     g = _board(); base = _dials(g, cand); L0, _ = _lights(g, base); print('rest', _count(L0))
     for order in ('A', 'B'):
@@ -118,4 +156,4 @@ def run(cmd, *a):
 
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'status'; a = sys.argv[2:]
-    {'status': status, 'board': board, 'compass': compass, 'layers': layers, 'cycle': cycle}.get(cmd, lambda *x: run(cmd, *x))(*a)
+    {'status': status, 'board': board, 'compass': compass, 'layers': layers, 'cycle': cycle, 'breathe': breathe}.get(cmd, lambda *x: run(cmd, *x))(*a)

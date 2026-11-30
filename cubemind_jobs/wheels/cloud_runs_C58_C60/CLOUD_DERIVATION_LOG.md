@@ -848,3 +848,10 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   room shift +N_O3/4 = +0.25 (negligible). 467f x0: one O7 + one O3 candidate on the (x0, x4) stratum (1 point). IN.
 - Spin: eta_B = 6.12e-10 registered; no mechanism on the wheel (leptogenesis blocked with the E3 route; axiogenesis/Affleck-Dine derive-next): EDGE.
 - Fold 45 board: 56 IN / 16 EDGE / 4 OUT.
+
+## C103 (30 Nov 2026) — breathing scan (whole field at once), wheel.py breathe
+- Cohesive breath (16 continuous dials scaled together): fold 45's board holds with ZERO flips from -50% to +20% and +50% flips only Y_p (EDGE); +100% flips N_eff, pattern,
+  BBN; -100% breaks the engine (C ~ chi/Vol divides by zero). Coherence radius 50%: the field is cohesive.
+- Per-dial resonance radii (stiffest first): chi 20% (n_s), Vol 20% (n_s), m32 20% (Y_p), delta 20% (Y_p); everything else >= 100% or engine-limited; slack: N_star, bulk_min.
+- Reading: the tuned direction is chi/Vol (n_s fixes C = chi/(4(2pi)^3 Vol)); a cohesive breath keeps that ratio and the board does not notice. The volume wall (C99)
+  is exactly a push along Vol alone - the one direction the field is stiff in.
