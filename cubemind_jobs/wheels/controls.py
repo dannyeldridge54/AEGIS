@@ -1,0 +1,67 @@
+"""C135 positive controls (E21) for the modules that had none. Each must PASS before its verdicts count. python controls.py"""
+import math, json, os, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+def c_ruler():
+    """sound.py / song.py ruler: Planck 2018 LCDM (omega_cb 0.1424, omega_b 0.02237, sum m_nu 0.06) must give r_d = 147.09 +- 0.26 Mpc (Planck 2018 Table 2)."""
+    import sound as S; _, _, rd = S.model(0.6736, 0.1430, 0.02237, -1.0, 0.0); return dict(r_d=rd, PASS=abs(rd - 147.09) < 2*0.26 + 0.5)
+def c_cmb_priors():
+    """song.py CMB block: Planck LCDM best fit must land inside the Planck LCDM distance priors (R 1.7502 +- 0.0046, l_A 301.471 +- 0.09) within 2 sigma."""
+    import song as SG; E, DM, DH = SG.cosmo(-1.0, 0.0, 0.1430, 0.02237, 0.6736); zs = SG.zstar(0.1430, 0.02237); dm = DM(zs)
+    R = math.sqrt(0.1430)*100/SG.C*dm; lA = math.pi*dm/SG.rs(zs, 0.1430, 0.02237, 0.6736, E)
+    return dict(z_star=zs, R=R, l_A=lA, PASS=abs(R - 1.7502) < 0.0046 and abs(lA - 301.471) < 0.09)
+def c_growth():
+    """interlace.py growth ODE: in LCDM the growth rate f(z) must follow Omega_m(z)^0.55 to 1% (Linder 2005) at z = 0, 0.5, 1."""
+    import interlace as IL; h, om = 0.6736, 0.1430; G = IL.growth(h, om, -1.0, 0.0); Om = om/h/h; bad = []
+    for z in (0.0, 0.5, 1.0):
+        D, Dp = G(z); f = Dp/D; Omz = Om*(1 + z)**3/(Om*(1 + z)**3 + 1 - Om); bad.append(abs(f/Omz**0.55 - 1))
+    return dict(max_rel_dev=max(bad), PASS=max(bad) < 0.01)
+def c_chronometer():
+    """chronometer.py: H(z) of Planck LCDM at z = 0 must equal 100 h, and E(z=1) must match the closed form."""
+    import chronometer as CH; h = 0.6736; Om = 0.1430/h/h; e1 = math.sqrt(Om*8 + 4.18e-5/h/h*16 + 1 - Om - 4.18e-5/h/h)
+    return dict(E0=CH.E(0, h, -1, 0), E1=CH.E(1, h, -1, 0), PASS=abs(CH.E(0, h, -1, 0) - 1) < 1e-12 and abs(CH.E(1, h, -1, 0) - e1) < 1e-12)
+def c_breath():
+    """breath.py: the visible wall must reproduce hydrogen (binding 13.598 eV within 1e-4, condensation 0.26 eV) and the exact mirror must equal it."""
+    import breath as B; t = B.tissue(dict(d_p=1, d_e=1, d_a=1, xi=1, kappa=1), 3)
+    return dict(B_visible=t[2]['B_eV'], B_dark=t[0]['B_eV'], PASS=abs(t[2]['B_eV'] - 13.5983)/13.5983 < 1e-4 and abs(t[0]['B_eV'] - t[2]['B_eV']) < 1e-12)
+def c_dpsuper_old():
+    """dpsuper.py: applied to the C^3/Z3 quiver logic, the toric zero mode must appear: every accepted superpotential has det Y_u = 0 for random vevs."""
+    import dpsuper as D, numpy as np; S = D.solutions(50); rng = np.random.default_rng(1); ok = True
+    for s in S:
+        v = rng.normal(size=3) + 1j*rng.normal(size=3); Y = D.yukawa(s, v)
+        if np.linalg.svd(Y, compute_uv=False).min() > 1e-9*np.abs(Y).max(): ok = False
+    return dict(n=len(S), PASS=ok)
+def c_embed():
+    """embed_screen.py: its del Pezzo numerics on the known P^2 host must find the P^2 (D^3 = 9, c2.D = -6) at (5, -1)."""
+    import pickle; c = pickle.load(open(os.path.join(HERE, 'cloud_runs', 'ring_cache', 'adf9c88ce30c_x1.pkl'), 'rb')); st = c['state']
+    x = [i for i, l in enumerate(st['lab']) if tuple(l) == (5, -1)][0]; return dict(D3=float(st['Ke'][x, x, x]), c2D=float(st['c2e'][x]), PASS=abs(st['Ke'][x, x, x] - 9) < 1e-9 and abs(st['c2e'][x] + 6) < 1e-9)
+def c_lvs():
+    """U45 LVS closure, two ways (skill rule): the closed form tau_s^(3/2) = xi/(2 g_s^(3/2)) must match a numeric minimisation of the leading LVS potential
+    V = 8 a^2 A^2 sqrt(tau) e^(-2 a tau)/(3 Vol) - 4 a A W0 tau e^(-a tau)/Vol^2 + 3 xi W0^2/(4 g_s^(3/2) Vol^3) at large a tau (tolerance 15%)."""
+    from scipy.optimize import minimize
+    a, A, W0, gs, xi = 2*math.pi, 1.0, 10.0, 0.12, 0.1745
+    def V(x):
+        t, lv = x
+        if t <= 0.1 or t > 300 or lv < 0 or lv > 80: return 1e9
+        Vol = math.exp(lv)
+        return 8*a*a*A*A*math.sqrt(t)*math.exp(-2*a*t)/(3*Vol) - 4*a*A*W0*t*math.exp(-a*t)/Vol**2 + 3*xi*W0**2/(4*gs**1.5*Vol**3)
+    best = None
+    for t0 in (5, 10, 20, 40):
+        for lv0 in (5, 10, 15, 20):
+            r = minimize(V, [t0, lv0], method='Nelder-Mead', options=dict(maxiter=20000, xatol=1e-10, fatol=1e-30))
+            if best is None or r.fun < best.fun: best = r
+    t_num = best.x[0]; t_closed = (xi/(2*gs**1.5))**(2/3)
+    return dict(tau_numeric=t_num, tau_closed=t_closed, a_tau=a*t_num, PASS=abs(t_num/t_closed - 1) < 0.15)
+def c_joint():
+    """joint.py ladder: all-IN scores 0, one EDGE 4, one OUT 16."""
+    import joint as J; return dict(PASS=sum(J.W[v] for v in ('IN', 'IN')) == 0 and J.W['EDGE'] == 4 and J.W['OUT'] == 16)
+def c_field():
+    """field.py: the quiver strings must reproduce the C113 unification (M_s 9.44e15, M_PS 7.75e12, alpha^-1 41.3) within 1%."""
+    import field as FD; u = FD.running_unify()
+    return dict(M_s=u['M_s'], M_PS=u['M_PS'], a=u['alpha_inv'], PASS=abs(u['M_s']/9.44e15 - 1) < 0.01 and abs(u['M_PS']/7.75e12 - 1) < 0.01 and abs(u['alpha_inv']/41.3 - 1) < 0.01)
+if __name__ == '__main__':
+    res = {}
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field):
+        try: r = f()
+        except Exception as e: r = dict(PASS=False, error=repr(e))
+        res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")
+    json.dump(res, open(os.path.join(HERE, 'cloud_runs', 'C135_controls.json'), 'w'), indent=1, default=float)

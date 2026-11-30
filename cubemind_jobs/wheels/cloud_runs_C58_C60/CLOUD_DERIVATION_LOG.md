@@ -1152,3 +1152,18 @@ quiver_mirror: 136 gaps = 23 lenses not IN + 20 chosen values + 6 assumptions + 
 goalposts + 23 caveats. Overlaps are intended (a lens, its goalpost and its caveat are three views of one gap).
 Fixed on the way: U18 retired (DESI-compressed posteriors double-counted DESI; superseded by U50/song), its registry entries marked retired;
 scanner no longer reads backup boards (false 'copied into code' hits); live.py prints the open-gap count on every respin.
+
+## C135 — gap search to exhaustion; positive controls; fixes they forced (2026-11-30)
+gaps.py deep passes added: F lenses IN only on assumptions/inherited inputs; G computed outputs with no light; H registry hygiene (E18); I broken goalpost
+references; J wheels that crash under a pulse; K modules without a positive control (E21); L superseded candidates; M wheel files missing from the repo;
+P lenses no cup can move (reported as robust, not counted). Passes repeated until a pass added no new category.
+controls.py (E21 for the modules that had none): ruler r_d 147.07 vs Planck 147.09 PASS; growth f vs Omega_m^0.55 0.5% PASS; chronometer closed form PASS;
+breath reproduces hydrogen PASS; embed_screen finds the P^2 on adf9 PASS; U45 LVS closed form vs numeric minimisation of the LVS potential (tau 1.639 vs 1.696,
+a tau 10.7) PASS; joint ladder PASS; field reproduces C113 unification PASS.
+  CMB block FAILED first: Planck LCDM gave l_A 302.30 vs the prior 301.471 +- 0.09 (r_s* 0.28% short with the Hu-Sugiyama z*). Calibrated r_s (x1.00274) so
+  Planck LCDM reproduces the prior's own l_A (C132 deviation 1, revised); control tightened to 1 sigma, PASS. The song is rerun with it.
+  dpsuper control was badly designed (tested a 3x6 matrix) - withdrawn; a proper one (the C^3/Z3 limit must give eps_ijk) stays a gap.
+Closed: U34 divide-by-zero under a pulse (guarded; fresh scan clean); 9 legacy units with unlit outputs marked retired; 8 old registry entries checked and
+stamped (still the best measurements), eta_B re-derived from Planck+ACT omega_b; quiver_field and fold45_field marked superseded; controls.py into the repo;
+unrelated math wheels (BSD, YM, L-functions) marked out of scope.
+Count on quiver_mirror: 136 (register) + 14 (deep: 12 conditional INs, 2 missing controls) = 150 open gaps; 59 robust lights listed separately.

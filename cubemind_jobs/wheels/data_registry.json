@@ -165,7 +165,8 @@
   1.4e-16,
   null,
   "MACRO, Eur.Phys.J. C25 (2002) 511: Phi < 1.4e-16 cm^-2 s^-1 sr^-1 (beta > 4e-5)",
-  "2002"
+  "2002",
+  "checked 2026-11-30: still the best/standard measurement"
  ],
  "NANOGrav_A_GWB": [
   2.4e-15,
@@ -186,16 +187,17 @@
   "2023"
  ],
  "eta_B": [
-  6.12e-10,
-  4e-12,
-  "Planck 2018 + BBN (omega_b) baryon-to-photon ratio",
-  "2018"
+  6.162749999999999e-10,
+  3.0129e-12,
+  "derived from omega_b (Planck+ACT DR6, Louis 2025): eta = 273.9e-10 omega_b",
+  "2025-06"
  ],
  "beta_iso_axion": [
   0.038,
   null,
   "Planck 2018 X: CDM isocurvature fraction beta_iso < 0.038 (95%, uncorrelated, k = 0.05/Mpc)",
-  "2018"
+  "2018",
+  "checked 2026-11-30: still the best/standard measurement"
  ],
  "m_tau_over_m_mu": [
   16.82,
@@ -345,7 +347,8 @@
   887.7,
   2.2,
   "NIST beam (Yue et al. PRL 2013), s",
-  "2013-11"
+  "2013-11",
+  "checked 2026-11-30: still the best/standard measurement"
  ],
  "Vud": [
   0.97367,
@@ -477,7 +480,8 @@
   0.0,
   1e-07,
   "PKS1830-211 methanol z=0.89 (Bagdonaite et al. Science 2013)",
-  "2013"
+  "2013",
+  "checked 2026-11-30: still the best/standard measurement"
  ],
  "He4_BperA_MeV": [
   7.0739,
@@ -489,13 +493,15 @@
   4.4781,
   0.0001,
   "NIST/Herzberg",
-  "2010"
+  "2010",
+  "checked 2026-11-30: still the best/standard measurement"
  ],
  "ice_sub_eV": [
   0.53,
   0.005,
   "ice Ih sublimation enthalpy 51.1 kJ/mol",
-  "2005"
+  "2005",
+  "checked 2026-11-30: still the best/standard measurement"
  ],
  "He4_radius_fm": [
   1.6755,
@@ -513,7 +519,8 @@
   0.7414,
   0.0001,
   "NIST",
-  "2010"
+  "2010",
+  "checked 2026-11-30: still the best/standard measurement"
  ],
  "OH_bond_A": [
   0.9572,
@@ -525,7 +532,8 @@
   4.518,
   0.002,
   "ice Ih (~250 K)",
-  "2000"
+  "2000",
+  "checked 2026-11-30: still the best/standard measurement"
  ],
  "H2_Te_B_eV": [
   11.37,

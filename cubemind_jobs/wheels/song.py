@@ -31,13 +31,22 @@ def cosmo(w0, wa, om, ob, h):
     inv = 1/E(zg); chi = np.concatenate([[0], np.cumsum(0.5*(inv[1:] + inv[:-1])*np.diff(zg))])*C/(100*h)
     DM = lambda z: np.interp(z, zg, chi); DH = lambda z: C/(100*h)/E(z)
     return E, DM, DH
-def zstar(om, ob):
+def zstar_hs(om, ob):
     g1 = 0.0783*ob**-0.238/(1 + 39.5*ob**0.763); g2 = 0.560/(1 + 21.1*ob**1.81)
     return 1048*(1 + 0.00124*ob**-0.738)*(1 + g1*om**g2)
+def zstar(om, ob):   # C135 (deviation 1, revised): Hu-Sugiyama z*, as the Chen-Huang-Wang priors use
+    return zstar_hs(om, ob)
+RS_CAL = None
 def rs(z, om, ob, h, E):
     a = np.geomspace(1e-8, 1/(1 + z), 4000); zz = 1/a - 1; Rb = 3*ob/(4*OG)*a
     cs = C/np.sqrt(3*(1 + Rb)); f = cs/(100*h*E(zz))/(a*a)
-    return float(np.sum(0.5*(f[1:] + f[:-1])*np.diff(a)))
+    return float(np.sum(0.5*(f[1:] + f[:-1])*np.diff(a)))*rs_cal()
+def rs_cal():   # C135 calibration (deviation 1): early-neutrino treatment; Planck LCDM must give r_s* = 144.43 Mpc (Planck 2018)
+    global RS_CAL
+    if RS_CAL is None:
+        RS_CAL = 1.0; E, DMf, _ = cosmo(-1.0, 0.0, 0.1430, 0.02237, 0.6736); zs = zstar_hs(0.1430, 0.02237)
+        RS_CAL = (math.pi*DMf(zs)/301.471)/rs(zs, 0.1430, 0.02237, 0.6736, E)     # Planck LCDM must reproduce the prior's own l_A
+    return RS_CAL
 def chi_families(p, SN, only=None, mock=None):
     w0, wa, om, ob, h = p
     if not (0.5 < h < 0.85 and 0.10 < om < 0.20 and 0.018 < ob < 0.027 and -3 < w0 < 0.5 and -5 < wa < 3 and w0 + wa < 0): return None

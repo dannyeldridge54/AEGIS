@@ -232,7 +232,8 @@
      "fam_cost_bifund",
      "fam_cost_clean"
     ]
-   }
+   },
+   "superseded_by": "quiver_mirror"
   },
   "fold45_field": {
    "model": "D7 Pati-Salam on w1-3-6-13-22d45 x4, fibre branch (field mirror)",
@@ -309,7 +310,8 @@
      "U48:lace_Higgs",
      "U48:lace_neutrino"
     ]
-   }
+   },
+   "superseded_by": "quiver_mirror"
   },
   "quiver_mirror": {
    "model": "D3 Pati-Salam quiver + mirror dark wall (C119) as its dark sector; visible flavour from a dP1 singularity (M5) - host still has only a P2 point (G21 host screen)",
@@ -1033,5 +1035,27 @@
   "DESI_w0wa_Union3",
   "DESI_w0wa_DESY5"
  ],
- "registry_retired_why": "C134: compressed DESI w0wa posteriors; superseded by the raw DESI DR2 + Pantheon+ in U50/song.py (no double count)"
+ "registry_retired_why": "C134: compressed DESI w0wa posteriors; superseded by the raw DESI DR2 + Pantheon+ in U50/song.py (no double count)",
+ "out_of_scope_files": [
+  "bsd_wheel.py",
+  "exponent_wheel.py",
+  "lfunction_wheel.py",
+  "ym_wheel.py",
+  "pc_twin_hunt.py",
+  "live_board_v1.py",
+  "sweep_board.py",
+  "wheel_core.py",
+  "wheel_protocol.py"
+ ],
+ "retired_units": {
+  "U1": "v-era knots/plateau",
+  "U5h": "D7 hold strength",
+  "U7": "visible cycle ratio",
+  "U8": "two-coupling fibre/hold",
+  "U11": "v-era baryogenesis Br_min",
+  "U12": "Higgs split (superseded by U12h/U12t)",
+  "U13s": "dilaton gaugino (cS = 0 branch)",
+  "U15": "hidden condensate flags",
+  "U17": "v-era dark matter count"
+ }
 }

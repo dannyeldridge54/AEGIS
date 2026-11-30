@@ -242,7 +242,7 @@ def u34(yukawa_points, MR_mechanism, dark_abund_lo, dark_abund_hi):
     Dark abundance: gravitational production band Omega h^2 in [lo, hi] (order of magnitude, suppression at m > H_e not computed)."""
     return dict(light_yukawa=L['IN'] if yukawa_points >= 1 else L['OUT'], light_light_generation=L['IN'] if 1 <= yukawa_points <= 2 else L['EDGE'],
                 light_neutrino_mass=L['EDGE'] if MR_mechanism >= 1 else L['OUT'],
-                light_dark_abundance_band=L['IN'] if dark_abund_lo <= 0.12 <= dark_abund_hi and dark_abund_hi/dark_abund_lo < 10 else L['EDGE'])
+                light_dark_abundance_band=L['IN'] if (dark_abund_lo > 0 and dark_abund_lo <= 0.12 <= dark_abund_hi and dark_abund_hi/dark_abund_lo < 10) else L['EDGE'])   # C135: guarded (lo = 0 crashed)
 
 def u35(vol_balance_max, Vol):
     """C99 balance: at the measured SU(2)_L coupling (tau_B = 40.83) the fold's U(4) D-term slice must reach the board volume (set by n_s through C):

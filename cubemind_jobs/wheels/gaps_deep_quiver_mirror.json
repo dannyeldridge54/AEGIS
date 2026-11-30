@@ -1,0 +1,440 @@
+[
+ {
+  "source": "F conditional IN",
+  "gap": "U32 IN rests on ['thread_static', 'ps_first_order']",
+  "kind": "derivation",
+  "closes": "derive those inputs; the IN is conditional until then"
+ },
+ {
+  "source": "F conditional IN",
+  "gap": "U36 IN rests on ['beta_calibrated', 'strings_scale', 'rotation_mechanism']",
+  "kind": "derivation",
+  "closes": "derive those inputs; the IN is conditional until then"
+ },
+ {
+  "source": "F conditional IN",
+  "gap": "U38 IN rests on ['soft_corr_sign']",
+  "kind": "derivation",
+  "closes": "derive those inputs; the IN is conditional until then"
+ },
+ {
+  "source": "F conditional IN",
+  "gap": "U40 IN rests on ['w0_thread']",
+  "kind": "derivation",
+  "closes": "derive those inputs; the IN is conditional until then"
+ },
+ {
+  "source": "F conditional IN",
+  "gap": "U46 IN rests on ['thread_static']",
+  "kind": "derivation",
+  "closes": "derive those inputs; the IN is conditional until then"
+ },
+ {
+  "source": "F conditional IN",
+  "gap": "U49 IN rests on ['w0_thread', 'wa_thread']",
+  "kind": "derivation",
+  "closes": "derive those inputs; the IN is conditional until then"
+ },
+ {
+  "source": "F conditional IN",
+  "gap": "U51 IN rests on ['w0_thread', 'wa_thread']",
+  "kind": "derivation",
+  "closes": "derive those inputs; the IN is conditional until then"
+ },
+ {
+  "source": "F conditional IN",
+  "gap": "U12h IN rests on ['yt_hi']",
+  "kind": "derivation",
+  "closes": "derive those inputs; the IN is conditional until then"
+ },
+ {
+  "source": "F conditional IN",
+  "gap": "U12t IN rests on ['yt_hi']",
+  "kind": "derivation",
+  "closes": "derive those inputs; the IN is conditional until then"
+ },
+ {
+  "source": "F conditional IN",
+  "gap": "U13w IN rests on ['cS', 'c_tree']",
+  "kind": "derivation",
+  "closes": "derive those inputs; the IN is conditional until then"
+ },
+ {
+  "source": "F conditional IN",
+  "gap": "U24 IN rests on ['psi_massive']",
+  "kind": "derivation",
+  "closes": "derive those inputs; the IN is conditional until then"
+ },
+ {
+  "source": "F conditional IN",
+  "gap": "U26 IN rests on ['psi_massive', 'whitney_flux_ok']",
+  "kind": "derivation",
+  "closes": "derive those inputs; the IN is conditional until then"
+ },
+ {
+  "source": "K no control",
+  "gap": "scanner.py (known-cup recovery): no positive control (E21)",
+  "kind": "test",
+  "closes": "add a control that must PASS before its verdicts count"
+ },
+ {
+  "source": "K no control",
+  "gap": "dpsuper.py (C^3/Z3 limit must give eps_ijk): no positive control (E21)",
+  "kind": "test",
+  "closes": "add a control that must PASS before its verdicts count"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U31:PS_coupling_match is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U31:higgs_count is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U31:thread_visible is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U32:KL_mue is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U34:yukawa is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U34:light_generation is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U36:cosmic_strings is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U36:G3_room is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U36:O3_poles is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U38:no_tachyon is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U43:muon_g_2 is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U43:muon_mu_e_gamma is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U43:electron_EDM is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U43:neutron_EDM is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U43:neutron_lifetime_bottle is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U43:neutron_n_nbar is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U44:inflation_H_inf_lt_M_s is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U44:reheating_T_rh_gt_5_MeV is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U44:PS_breaking_T_rh_lt_M_PS is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U44:moduli_volume_modulus_decays_before_BBN is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U44:gravitino_decays_before_BBN is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U44:electroweak_M_PS_gt_160_GeV is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U46:hydrogen_ionization is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U46:21_cm_line is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U48:dark_amount is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U48:gravity_omega_m is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U48:lensing_S8_Planck is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U48:dark_condensation is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U48:lace_photon_eps is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U48:lace_neutrino is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U49:chronometers is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U51:G_drift is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U28:PS_scale is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U27:hypercharge is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U27:D7_tadpole is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U27:PS_vectorlike is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U27:v6_fS is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U4:alpha_s is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U4:n_s is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U4:r is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U4:dNeff is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U4:alpha_drift is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U4:sum_mnu is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U4:delta_CP is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U4:m_bb is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U4:DH is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U9w:window is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U13w0:wino0 is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U23:gluino is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U23:proton is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U24:decoupling is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U25:visible is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U26:tadpole_room is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U26:decoupling_assumption is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U26:sequestering is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U16:pattern is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U22:hidden_cosmo is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U19:DH19 is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ },
+ {
+  "source": "P robust (info)",
+  "gap": "U20:mp is IN and no cup moves it",
+  "kind": "info",
+  "closes": "tie it to a derived quantity or count it as a fixed check, not evidence"
+ }
+]
