@@ -163,7 +163,7 @@ def strings(master, src, branch):
     if src.get('kind') in ('dP3', 'Z3', 'dP1') or master.get('quiver') or 'quiver' in str(src.get('type', '')): d['psi_massive'] = 1.0
     # C155 (PREREG_C155_AFFLECK_DINE): matter asymmetry by Affleck-Dine along L Hu; the mechanism counts only if its validity checks hold
     try:
-        import adgen as AD_; _a = AD_.ad(T_rh, d['m32']*Vol**(-d['seq_power']), d['M_PS'])
+        import adgen as AD_; _a = AD_.ad(T_rh, d['m32']*Vol**(-d['seq_power']), mu=d['m32']/math.sqrt(Vol), y_nu1=master.get('y_nu1'))   # C155 D1
         d['rotation_mechanism'] = 1.0 if _a['valid'] else 0.0; d['mnu1_AD_max_eV'] = _a['m_nu1_max_eV']
     except Exception: pass
     # provenance threads

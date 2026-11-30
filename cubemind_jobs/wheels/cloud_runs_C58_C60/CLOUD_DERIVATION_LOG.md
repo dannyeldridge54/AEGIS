@@ -1352,3 +1352,10 @@ PREREG_C155_AFFLECK_DINE locked and pushed first (e268514). adgen.py: control (F
   Forward prediction (scored on future data only): the lightest neutrino is essentially massless, m_nu1 <= 7.3e-7 eV (delta_eff <= 1); so sum m_nu = 0.0588 eV (normal) or 0.099 eV (inverted) at the minimum.
 - quiver_mirror (T_R 1.9e7): needs M_eff 1.4e21, phi_osc 2.9e15 GeV above its heavy-neutrino scale 7.7e12 (V1 fails) -> the effective operator does not hold; stays EDGE.
 - Caveats (in the lock): thermal-log early oscillation and Q-balls not modelled; for one-host the heavy-neutrino scale is the wheel's unification string (its D7 lepton sector, G49, is not built).
+
+## C155 correction (deviation D1) — the one-host IN is withdrawn (2026-11-30)
+V1 used the wheel's unification scale as the heavy-neutrino mass; that was a proxy. The AD direction is the lightest neutrino's, so the right test is against its own heavy partner.
+With the inverse seesaw the condition reduces exactly to y_nu1^2 > m_soft / mu (mu = m32/sqrt(Vol)): one-host y_nu1 > 0.26, mirror y_nu1 > 0.25 (checked numerically).
+That Yukawa lives in the D7 lepton sector (G49), not yet built. So the mechanism is CONDITIONAL on both candidates: matter_asymmetry back to EDGE on one-host
+(lights 82/11/9 -> 81/12/9, gates 77 -> 76); the mirror's earlier V1 failure is withdrawn too. The m_nu1 upper bound (7.3e-7 eV one-host) stands as the condition's companion.
+The clean statement: Affleck-Dine gives the observed matter if the lightest neutrino is nearly massless AND its Dirac Yukawa is above ~0.26 - a target for G49.

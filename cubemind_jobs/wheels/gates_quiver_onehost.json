@@ -164,7 +164,7 @@
   "light": "EDGE"
  },
  "U36:matter_asymmetry": {
-  "gate": "CLOSED",
+  "gate": "OPEN",
   "checks": {
    "1 sourced": "internal check",
    "2 locked": "C144 retro",
@@ -172,11 +172,15 @@
    "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
-   "7 lit": "IN"
+   "7 lit": null
   },
-  "open_slits": [],
-  "cups": [],
-  "light": "IN"
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
  },
  "U38:soft_scale": {
   "gate": "CLOSED",

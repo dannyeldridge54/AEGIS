@@ -1077,6 +1077,9 @@
   },
   "mnu1_AD_max_eV": {
    "role": "string"
+  },
+  "y_nu1": {
+   "role": "assumption"
   }
  },
  "scan_lanes": {
