@@ -1,2 +1,4 @@
 {"tau": "arc1", "tx": -0.42261826174069933, "ty": 0.90630778703665, "V1_signs_005": 12, "V2_signs_0025": 12, "V3_arg_total": 12.0, "on_line": 12, "off_line": 0, "spotcheck_rel": 6.659338388102158e-21}
 {"tau": "arc0", "tx": -0.4999999999999998, "ty": 0.8660254037844387, "V1_signs_005": 11, "V2_signs_0025": 11, "V3_arg_total": 11.0, "on_line": 11, "off_line": 0, "spotcheck_rel": 1.1276295497293047e-20}
+{"tau": "arc3", "tx": -0.25881904510252085, "ty": 0.9659258262890683, "V1_signs_005": 11, "V2_signs_0025": 11, "V3_arg_total": 13.0, "on_line": 11, "off_line": 2, "spotcheck_rel": 5.228884800967314e-21}
+{"tau": "arc2", "tx": -0.3420201433256687, "ty": 0.9396926207859084, "V1_signs_005": 12, "V2_signs_0025": 12, "V3_arg_total": 13.0, "on_line": 12, "off_line": 1, "spotcheck_rel": 1.2307188819613147e-20}
