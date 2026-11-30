@@ -87,7 +87,8 @@
     "visible_local": 0.0,
     "soft_corr_sign": 1.0,
     "N_e_fibre": 60.0,
-    "seq_power": 1.0
+    "seq_power": 1.0,
+    "visible_p": 0.0
    },
    "notes": {
     "MR_mechanism": "C101: E3 charges under U(1)_A are multiples of N_A = 4 (BCW); nu_R nu_R carries -2 -> forbidden. D7: I(E,A) = -2, D17: +3. Inverse seesaw with portal singlets = derive-next.",

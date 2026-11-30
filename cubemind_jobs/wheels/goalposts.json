@@ -1,0 +1,205 @@
+{
+ "note": "Every UFE goalpost on the machine: the light(s) that score it, what kind of work closes it, and the next action. wheel.py goalposts reads the live lights.",
+ "goalposts": [
+  {
+   "id": "G01",
+   "name": "3 families, no exotics",
+   "lights": [
+    "U27:hypercharge",
+    "U30:PS_to_SM_library"
+   ],
+   "kind": "theory",
+   "next": "done on fold 45 (stage 4)"
+  },
+  {
+   "id": "G02",
+   "name": "PS -> SM breaking curve",
+   "lights": [
+    "U27:PS_vectorlike"
+   ],
+   "kind": "theory",
+   "next": "done on fold 45"
+  },
+  {
+   "id": "G03",
+   "name": "Higgs curve (genus >= 1)",
+   "lights": [
+    "U31:higgs_count"
+   ],
+   "kind": "tool",
+   "next": "theta parity on B\u2229C needs line-bundle cohomology (install a cohomology tool)"
+  },
+  {
+   "id": "G04",
+   "name": "gauge couplings / g_s",
+   "lights": [
+    "U27:v6_fS",
+    "U31:PS_coupling_match"
+   ],
+   "kind": "theory",
+   "next": "done: g_s 0.29-0.44"
+  },
+  {
+   "id": "G05",
+   "name": "volume balance",
+   "lights": [
+    "U35:volume_balance"
+   ],
+   "kind": "theory",
+   "next": "done on the fibre branch (Vol ~ 100)"
+  },
+  {
+   "id": "G06",
+   "name": "inflation n_s, r",
+   "lights": [
+    "U37:fibre_ns",
+    "U37:fibre_r",
+    "U4:n_s"
+   ],
+   "kind": "data",
+   "next": "r ~ 0.005: Simons Observatory / LiteBIRD"
+  },
+  {
+   "id": "G07",
+   "name": "SUSY scale vs Higgs mass",
+   "lights": [
+    "U38:soft_scale",
+    "U13:stability",
+    "U12h:higgs_tanb",
+    "U39:susy_inflation"
+   ],
+   "kind": "theory",
+   "next": "C108: fold 45 (bulk D7, p=0) needs r <= 2e-9 -> OUT. Requires a D3-at-singularity visible sector (p=2, any r) or local D7 (p=1) with Vol >= ~3e3 and r <= 2e-3. Next machinery: D3 quivers at dP singularities with PS + breaking + Higgs."
+  },
+  {
+   "id": "G08",
+   "name": "radiative EWSB at the weak scale",
+   "lights": [
+    "U38:radiative_EWSB"
+   ],
+   "kind": "theory",
+   "next": "after G07: m_Hu^2 zero crossing near 1e2-1e3 GeV"
+  },
+  {
+   "id": "G09",
+   "name": "neutrino masses",
+   "lights": [
+    "U34:neutrino_mass"
+   ],
+   "kind": "theory",
+   "next": "inverse seesaw with portal singlets (E3 route charge-forbidden)"
+  },
+  {
+   "id": "G10",
+   "name": "neutrino mixing theta12",
+   "lights": [
+    "U4:theta12"
+   ],
+   "kind": "theory",
+   "next": "derive mixing from the fold (replace the imposed TM1 ring)"
+  },
+  {
+   "id": "G11",
+   "name": "dark matter identity + abundance",
+   "lights": [
+    "U33:dark_abundance",
+    "U34:dark_abundance_band",
+    "U31:hidden_weak"
+   ],
+   "kind": "theory",
+   "next": "Bogoliubov integral for the portal dark glueballs; or LSP/axion DM"
+  },
+  {
+   "id": "G12",
+   "name": "matter asymmetry eta_B",
+   "lights": [
+    "U36:matter_asymmetry"
+   ],
+   "kind": "theory",
+   "next": "axiogenesis / Affleck-Dine unit (rotating field)"
+  },
+  {
+   "id": "G13",
+   "name": "explicit flux W0 (twist / torsion)",
+   "lights": [
+    "U36:W0_explicit"
+   ],
+   "kind": "theory",
+   "next": "solve G3 = F3 - tau H3 for W0 ~ 0.03 inside the D3 room"
+  },
+  {
+   "id": "G14",
+   "name": "thread static after inflation",
+   "lights": [
+    "U31:thread_visible",
+    "U37:fibre_visible",
+    "U32:alpha_drift"
+   ],
+   "kind": "theory",
+   "next": "fibre modulus minimum + mass after inflation"
+  },
+  {
+   "id": "G15",
+   "name": "birefringence",
+   "lights": [
+    "U36:birefringence"
+   ],
+   "kind": "data",
+   "next": "calibrated beta (SO / CLASS); record lock BIREF-NULL"
+  },
+  {
+   "id": "G16",
+   "name": "dark energy evolution",
+   "lights": [
+    "U18:PantheonP",
+    "U18:Union3",
+    "U18:DESY5"
+   ],
+   "kind": "data",
+   "next": "DESI DR3"
+  },
+  {
+   "id": "G17",
+   "name": "BBN / N_eff",
+   "lights": [
+    "U4:DH",
+    "U19:DH19",
+    "U19:Yp19",
+    "U24:Neff"
+   ],
+   "kind": "data",
+   "next": "D/H, Y_p, N_eff refreshes"
+  },
+  {
+   "id": "G18",
+   "name": "running of n_s",
+   "lights": [
+    "U4:running"
+   ],
+   "kind": "data",
+   "next": "ACT/SO running"
+  },
+  {
+   "id": "G19",
+   "name": "PS leptoquarks K_L -> mu e",
+   "lights": [
+    "U32:KL_mue"
+   ],
+   "kind": "data",
+   "next": "fold 45 predicts BR 4e-14 .. 4e-12: next K_L -> mu e search"
+  },
+  {
+   "id": "G20",
+   "name": "monopoles, strings, proton, EP, clocks",
+   "lights": [
+    "U28:monopoles",
+    "U36:cosmic_strings",
+    "U23:proton",
+    "U32:EP",
+    "U32:alpha_drift"
+   ],
+   "kind": "theory",
+   "next": "done"
+  }
+ ]
+}

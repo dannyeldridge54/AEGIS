@@ -895,3 +895,11 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   Zero crossing of m_Hu^2 (leading log): Q_x ~ 2e9-4e10 GeV for local visible with s > 0 - far above the weak scale (EDGE).
 - Reading: the root is m32 ~ 1e14 GeV, tied to the high fibre-inflation scale (M_inf 8.8e15). Even sequestered (p = 1) and with the no-scale zero, the stops
   sit 70x above the Higgs-stability bound. The Higgs rung needs soft masses ~ m32/Vol^2 (p ~ 2) or an inflation sector whose scale does not set m32.
+
+## C108 (30 Nov 2026) — all goalposts on the machine; SUSY-vs-inflation escape test (PREREG C108, sha 5afb2919…)
+- goalposts.json (G01-G20) + wheel.py goalposts: every goalpost with its live lights, kind (theory / data / tool) and next action. fold45_fibre: 62 IN / 16 EDGE / 6 OUT;
+  open theory OUT: G07 SUSY vs Higgs, G09 nu masses, G10 theta12, G11 DM; EDGE theory: G03 (tool), G08, G12, G13, G14; data waits: G15-G18; IN: G01, G02, G04, G05, G06, G19, G20.
+- U39 (locked): H_inf from the fibre r = 0.0054 is 1.8e13 GeV; with m32 >= H_inf (Kallosh-Linde) and stops 2.1 m32/Vol^p:
+  bulk D7 (p = 0, fold 45 as it is): Higgs needs r <= 2e-9 -> OUT;  local D7 (p = 1): r <= 2e-5 (Vol 1e2) .. 2e-3 (Vol 1e3);  D3 at a singularity (p = 2): any r.
+- Sharp statement: a tensor signal r ~ 5e-3 (fibre benchmark, SO/LiteBIRD reach) forces the visible sector onto D3-branes at a singularity (p = 2) or a local D7 sector
+  at Vol >~ 3e3. Fold 45's D7-on-the-fibre visible sector cannot hold the Higgs with its own inflation. Next machinery: D3 quivers at dP singularities (PS + breaking + Higgs).
