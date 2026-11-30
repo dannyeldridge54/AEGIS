@@ -190,5 +190,17 @@
   4e-12,
   "Planck 2018 + BBN (omega_b) baryon-to-photon ratio",
   "2018"
+ ],
+ "beta_iso_axion": [
+  0.038,
+  null,
+  "Planck 2018 X: CDM isocurvature fraction beta_iso < 0.038 (95%, uncorrelated, k = 0.05/Mpc)",
+  "2018"
+ ],
+ "m_tau_over_m_mu": [
+  16.82,
+  0.01,
+  "PDG: m_tau/m_mu",
+  "2024"
  ]
 }
