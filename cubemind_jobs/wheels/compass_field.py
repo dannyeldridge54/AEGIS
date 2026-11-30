@@ -6,7 +6,7 @@ import json, os, sys, math
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import scanner as S, field as FD, wheel as WH
 BOX = dict(r=(1e-7, 1e-3), W0=(0.1, 300), g_s=(0.05, 0.6), T_rh=(1e5, 1e12), p=(0.5, 2.0), mu_ratio=(0.3, 3), xi_D=(1e-3, 0.5), dD_p=(1e-2, 1e10),
-           dD_e=(0.1, 1e4), dD_a=(0.01, 1e3), lamHD=(1e-9, 1e-2), thread_amp=(1e-6, 0.19), vD_ratio=(1.0, 1e6), theta2_D=(1e-25, 1e-3), tanb_in=(1.5, 50))
+           dD_e=(0.1, 1e4), dD_a=(0.01, 1e3), lamHD=(1e-9, 1e-2), thread_amp=(1e-6, 0.19), vD_ratio=(1.0, 1e6), dark_mismatch=(1e-14, 1.0), theta2_D=(1e-25, 1e-3), tanb_in=(1.5, 50))
 def grid(k, n=25):
     lo, hi = BOX[k]; return [lo*(hi/lo)**(i/(n - 1)) for i in range(n)] if lo > 0 and hi/lo > 20 else [lo + (hi - lo)*i/(n - 1) for i in range(n)]
 def score_at(cand, over):

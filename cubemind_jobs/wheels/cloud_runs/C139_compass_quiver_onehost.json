@@ -7,7 +7,7 @@
   "xi_D": 0.2,
   "lamHD": 1e-06,
   "thread_amp": 0.0001,
-  "vD_ratio": 10000.0,
+  "dark_mismatch": 1.0,
   "theta2_D": 1e-20
  },
  "history": [
@@ -21,7 +21,7 @@
     "xi_D",
     "lamHD",
     "thread_amp",
-    "vD_ratio",
+    "dark_mismatch",
     "theta2_D"
    ],
    "moved": [],
@@ -119,10 +119,10 @@
       "U46:alpha_drift"
      ]
     },
-    "vD_ratio": {
+    "dark_mismatch": {
      "band": [
-      1980.9567785503384,
-      1000000.0
+      1.6350900158505009e-09,
+      1.0
      ],
      "low": [
       "U48:self_interaction"
@@ -154,7 +154,7 @@
     "xi_D",
     "lamHD",
     "thread_amp",
-    "vD_ratio",
+    "dark_mismatch",
     "theta2_D",
     "W0"
    ],
@@ -241,10 +241,10 @@
       "U46:alpha_drift"
      ]
     },
-    "vD_ratio": {
+    "dark_mismatch": {
      "band": [
-      1980.9567785503384,
-      1000000.0
+      1.6350900158505009e-09,
+      1.0
      ],
      "low": [
       "U48:self_interaction"

@@ -35,6 +35,7 @@
   "unread_strings": [
    "visible_budget",
    "walls",
+   "vD_ratio",
    "m_inflaton",
    "T_max",
    "ps_restored"
@@ -920,7 +921,10 @@
     "U39:susy_inflation",
     "U43:electron_EDM",
     "U43:muon_mu_e_gamma",
-    "U43:neutron_EDM"
+    "U43:neutron_EDM",
+    "U48:lensing_S8_DES",
+    "U48:lensing_S8_Planck",
+    "U48:self_interaction"
    ],
    "wave": [
     "U12h",
@@ -996,29 +1000,6 @@
     "U32:alpha_drift",
     "U46:alpha_drift",
     "U46:m_p_m_e_drift"
-   ],
-   "reach": {
-    "geometry": [],
-    "strings": [],
-    "registry": []
-   }
-  },
-  "vD_ratio": {
-   "role": "master",
-   "v0": 10000.0,
-   "flips": [],
-   "wave": [],
-   "best_score": 156,
-   "reservoir": [
-    3162.2776601683795,
-    10000000.0
-   ],
-   "at_locked": 156,
-   "wall_low": [
-    "U48:self_interaction"
-   ],
-   "wall_high": [
-    "scan edge"
    ],
    "reach": {
     "geometry": [],

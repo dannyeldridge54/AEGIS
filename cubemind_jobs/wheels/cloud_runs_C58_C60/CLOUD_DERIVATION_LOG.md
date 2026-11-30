@@ -1330,3 +1330,11 @@ rotation_mechanism, eps_centre, c_H and whitney_flux_ok (mirror only).
   control r = 1 reproduces D1646 case A (dN_eff 7.40); r = 1e3 .. 1e5 gives dN_eff 9.6 (dark photons heated by dark e, u, d, gluons after the dark neutrinos leave).
   With N_eff = 2.99 +- 0.07 (registry), Gamma_D / Gamma_V <= 0.9 %. So the inflaton must couple ~110x more strongly to our dP3 point than to the dark one.
   BHK/SERAPIS was built as a torus complex-structure modulus; on a723 its location relative to the two points is not derived. xi_D stays chosen; requirement logged on G27.
+
+## C153 — the dark Higgs size comes from the soft scale; an exact mirror copy is the tuned case (2026-11-30)
+PREREG_C153_DARK_HIGGS_UNTUNED (locked before wiring). Our Higgs is tuned to v^2 / M_soft^2 = 1.6e-15 (mirror, M_soft 6.1e9 GeV) / 4.2e-16 (onehost, M_soft 1.2e10 GeV).
+The dark copy matches it only if the two points' soft terms agree to that precision. With a relative mismatch Delta, generic symmetry breaking gives r = sqrt(Delta) M_soft / v.
+- r is now a string of the soft scale; Delta is an assumption dial (default 1: untuned dark Higgs) -> r = 2.5e7 (mirror), 4.9e7 (onehost); dark proton ~3e5 GeV (three heavy dark quarks), dark QCD scale ~50 GeV, d_a 1.08.
+- Compass: the wall stays IN for Delta >= 6.3e-9 (mirror) / 1.6e-9 (onehost) — matches the hand estimate (1969 v / M_soft)^2 exactly. So any mismatch larger than about one part in a billion works; r = 1 needs a 1e-15 coincidence.
+- Lights unchanged (95/11/7, 81/12/9). Gates unchanged (a master became an assumption). Stated open branch: if the mismatch has the other sign the dark electroweak symmetry stays unbroken and the wall fails (not modelled).
+- Data check for beta_calibrated: no absolutely calibrated birefringence angle exists yet (POLOCALC, arXiv 2606.20171, is a calibrator project targeting 0.01 deg; COSMOCal 2607.12698 status report). The slit stays open on data.

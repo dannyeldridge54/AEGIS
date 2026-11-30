@@ -118,7 +118,7 @@ def strings(master, src, branch):
     d['chi'] = src.get('chi_geom', master.get('chi', 24.0))
     # D3 budget threads
     budget = src['quiver_D7_min'] if branch == 'quiver' and src.get('quiver_D7_min', -1) > 0 else master.get('visible_budget', 12.0); d['visible_budget'] = budget
-    walls = 2 if (master.get('dD_p') is not None or master.get('vD_ratio') is not None) else 1      # C146: a mirror dark wall needs its own copy of the visible quiver's charge
+    walls = 2 if any(master.get(k) is not None for k in ('dD_p', 'vD_ratio', 'dark_mismatch')) else 1      # C146: a mirror dark wall needs its own copy of the visible quiver's charge
     d['walls'] = walls
     if 'fold_room_whitney' in src: d['room_left'] = src['fold_room_whitney'] - walls*budget; d['fold_tadpole'] = d['room_left']
     # monopole relic from M_PS (one thread)
@@ -129,6 +129,8 @@ def strings(master, src, branch):
     inflated = d['M_PS'] > 3*H and T_rh < d['M_PS']
     d['Omega_mono_in'] = 0.0 if inflated else 2.74e8*(4*math.pi*d['M_PS']/math.sqrt(0.5))*104*(d['M_PS']/MP)**3
     # dark wall: gravity weighs both walls -> kappa_D fixed by Omega_m (C119)
+    if master.get('vD_ratio') is None and master.get('dark_mismatch') is not None:   # C153: r from the soft scale, r = sqrt(Delta) M_soft / v
+        master = dict(master, vD_ratio=math.sqrt(master['dark_mismatch'])*d['m32']*Vol**(-d['seq_power'])/246.0); d['vD_ratio'] = master['vD_ratio']
     if master.get('vD_ratio') is not None:   # C151 (PREREG_C151_DARK_MIRROR): exact quiver copy broken by one number -> the three dilations are strings
         import darkmirror as DM_; _D = DM_.dilations(master['vD_ratio']); master = dict(master, dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'])
         d.update(dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'], dD_h=master['vD_ratio'])

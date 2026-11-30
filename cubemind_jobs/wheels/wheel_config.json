@@ -357,7 +357,7 @@
      "dD_nu": 1.0,
      "thread_amp": 0.0001,
      "kappa_decay": 1.0,
-     "vD_ratio": 10000.0
+     "dark_mismatch": 1.0
     },
     "fixed": {
      "strings_scale": 2,
@@ -481,7 +481,7 @@
      "dD_nu": 1.0,
      "thread_amp": 0.0001,
      "kappa_decay": 1.0,
-     "vD_ratio": 10000.0
+     "dark_mismatch": 1.0
     },
     "fixed": {
      "strings_scale": 2,
@@ -1067,10 +1067,13 @@
    "role": "string"
   },
   "vD_ratio": {
-   "role": "master"
+   "role": "string"
   },
   "dD_h": {
    "role": "string"
+  },
+  "dark_mismatch": {
+   "role": "assumption"
   }
  },
  "scan_lanes": {
