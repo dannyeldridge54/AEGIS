@@ -1,0 +1,954 @@
+[
+ {
+  "id": "X001",
+  "source": "A lens",
+  "gap": "U36:birefringence is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X002",
+  "source": "A lens",
+  "gap": "U36:W0_explicit is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X003",
+  "source": "A lens",
+  "gap": "U36:matter_asymmetry is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X004",
+  "source": "A lens",
+  "gap": "U38:radiative_EWSB is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X005",
+  "source": "A lens",
+  "gap": "U39:r_prediction is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X006",
+  "source": "A lens",
+  "gap": "U43:neutron_lifetime_beam is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X007",
+  "source": "A lens",
+  "gap": "U44:BBN_elements_Li7H is OUT",
+  "kind": "derivation",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X008",
+  "source": "A lens",
+  "gap": "U44:dark_energy_Omega_Lambda is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X009",
+  "source": "A lens",
+  "gap": "U48:lensing_S8_DES is OUT",
+  "kind": "derivation",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X010",
+  "source": "A lens",
+  "gap": "U50:sound is OUT",
+  "kind": "derivation",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X011",
+  "source": "A lens",
+  "gap": "U42:up_masses is OUT",
+  "kind": "derivation",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X012",
+  "source": "A lens",
+  "gap": "U42:down_masses is OUT",
+  "kind": "derivation",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X013",
+  "source": "A lens",
+  "gap": "U42:lepton_masses is OUT",
+  "kind": "derivation",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X014",
+  "source": "A lens",
+  "gap": "U42:CKM is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X015",
+  "source": "A lens",
+  "gap": "U42:nu_split is OUT",
+  "kind": "derivation",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X016",
+  "source": "A lens",
+  "gap": "U42:PMNS is OUT",
+  "kind": "derivation",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X017",
+  "source": "A lens",
+  "gap": "U41:leptogenesis is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X018",
+  "source": "A lens",
+  "gap": "U29:breaking_during_inflation is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X019",
+  "source": "A lens",
+  "gap": "U4:running is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X020",
+  "source": "A lens",
+  "gap": "U4:Yp is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X021",
+  "source": "A lens",
+  "gap": "U24:Neff is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X022",
+  "source": "A lens",
+  "gap": "U22:hidden_EFT is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X023",
+  "source": "A lens",
+  "gap": "U19:Yp19 is EDGE",
+  "kind": "fit",
+  "closes": "see goalposts"
+ },
+ {
+  "id": "X024",
+  "source": "B chosen",
+  "gap": "T_rh is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X025",
+  "source": "B chosen",
+  "gap": "W0 is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X026",
+  "source": "B chosen",
+  "gap": "beta_dtheta is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X027",
+  "source": "B chosen",
+  "gap": "dD_a is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X028",
+  "source": "B chosen",
+  "gap": "dD_e is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X029",
+  "source": "B chosen",
+  "gap": "dD_nu is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X030",
+  "source": "B chosen",
+  "gap": "dD_p is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X031",
+  "source": "B chosen",
+  "gap": "eps_D is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X032",
+  "source": "B chosen",
+  "gap": "eps_centre is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X033",
+  "source": "B chosen",
+  "gap": "fermion_model is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X034",
+  "source": "B chosen",
+  "gap": "g_s is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X035",
+  "source": "B chosen",
+  "gap": "lamHD is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X036",
+  "source": "B chosen",
+  "gap": "mu_ratio is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X037",
+  "source": "B chosen",
+  "gap": "mu_sign is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X038",
+  "source": "B chosen",
+  "gap": "p is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X039",
+  "source": "B chosen",
+  "gap": "r is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X040",
+  "source": "B chosen",
+  "gap": "tanb_in is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X041",
+  "source": "B chosen",
+  "gap": "theta2_D is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X042",
+  "source": "B chosen",
+  "gap": "theta_a is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X043",
+  "source": "B chosen",
+  "gap": "xi_D is chosen, not derived",
+  "kind": "derivation",
+  "closes": "derive from the host / dynamics"
+ },
+ {
+  "id": "X044",
+  "source": "B assumption",
+  "gap": "beta_calibrated is assumption",
+  "kind": "derivation",
+  "closes": "compute on this host"
+ },
+ {
+  "id": "X045",
+  "source": "B assumption",
+  "gap": "cS is assumption",
+  "kind": "derivation",
+  "closes": "compute on this host"
+ },
+ {
+  "id": "X046",
+  "source": "B assumption",
+  "gap": "c_H is assumption",
+  "kind": "derivation",
+  "closes": "compute on this host"
+ },
+ {
+  "id": "X047",
+  "source": "B assumption",
+  "gap": "c_tree is assumption",
+  "kind": "derivation",
+  "closes": "compute on this host"
+ },
+ {
+  "id": "X048",
+  "source": "B assumption",
+  "gap": "rotation_mechanism is assumption",
+  "kind": "derivation",
+  "closes": "compute on this host"
+ },
+ {
+  "id": "X049",
+  "source": "B assumption",
+  "gap": "thread_static is assumption",
+  "kind": "derivation",
+  "closes": "compute on this host"
+ },
+ {
+  "id": "X050",
+  "source": "B inherited",
+  "gap": "ps_first_order is inherited",
+  "kind": "derivation",
+  "closes": "compute on this host"
+ },
+ {
+  "id": "X051",
+  "source": "B inherited",
+  "gap": "psi_massive is inherited",
+  "kind": "derivation",
+  "closes": "compute on this host"
+ },
+ {
+  "id": "X052",
+  "source": "B inherited",
+  "gap": "soft_corr_sign is inherited",
+  "kind": "derivation",
+  "closes": "compute on this host"
+ },
+ {
+  "id": "X053",
+  "source": "B inherited",
+  "gap": "strings_scale is inherited",
+  "kind": "derivation",
+  "closes": "compute on this host"
+ },
+ {
+  "id": "X054",
+  "source": "B inherited",
+  "gap": "w0_thread is inherited",
+  "kind": "derivation",
+  "closes": "compute on this host"
+ },
+ {
+  "id": "X055",
+  "source": "B inherited",
+  "gap": "wa_thread is inherited",
+  "kind": "derivation",
+  "closes": "compute on this host"
+ },
+ {
+  "id": "X056",
+  "source": "B inherited",
+  "gap": "whitney_flux_ok is inherited",
+  "kind": "derivation",
+  "closes": "compute on this host"
+ },
+ {
+  "id": "X057",
+  "source": "B inherited",
+  "gap": "yt_hi is inherited",
+  "kind": "derivation",
+  "closes": "compute on this host"
+ },
+ {
+  "id": "X058",
+  "source": "B target",
+  "gap": "KL_bound is target",
+  "kind": "fit",
+  "closes": "source the target value"
+ },
+ {
+  "id": "X059",
+  "source": "B target",
+  "gap": "N_star is target",
+  "kind": "fit",
+  "closes": "source the target value"
+ },
+ {
+  "id": "X060",
+  "source": "C data",
+  "gap": "registry alpha_s_lattice: no lens tests it",
+  "kind": "container",
+  "closes": "add a lens"
+ },
+ {
+  "id": "X061",
+  "source": "C data",
+  "gap": "registry NANOGrav_A_GWB: no lens tests it",
+  "kind": "container",
+  "closes": "add a lens"
+ },
+ {
+  "id": "X062",
+  "source": "C data",
+  "gap": "registry eta_B: no lens tests it",
+  "kind": "container",
+  "closes": "add a lens"
+ },
+ {
+  "id": "X063",
+  "source": "C data",
+  "gap": "registry m_tau_over_m_mu: no lens tests it",
+  "kind": "container",
+  "closes": "add a lens"
+ },
+ {
+  "id": "X064",
+  "source": "C data",
+  "gap": "registry m_bb_90: copied into code, not read live",
+  "kind": "wiring",
+  "closes": "read from the registry"
+ },
+ {
+  "id": "X065",
+  "source": "C data",
+  "gap": "registry wino_lower: copied into code, not read live",
+  "kind": "wiring",
+  "closes": "read from the registry"
+ },
+ {
+  "id": "X066",
+  "source": "C string",
+  "gap": "thread visible_budget: no lens reads it",
+  "kind": "wiring",
+  "closes": "add the lens that uses it"
+ },
+ {
+  "id": "X067",
+  "source": "C lens",
+  "gap": "U46 fed only by assumptions/inherited values",
+  "kind": "derivation",
+  "closes": "derive its inputs"
+ },
+ {
+  "id": "X068",
+  "source": "C lens",
+  "gap": "U49 fed only by assumptions/inherited values",
+  "kind": "derivation",
+  "closes": "derive its inputs"
+ },
+ {
+  "id": "X069",
+  "source": "C lens",
+  "gap": "U50 fed only by assumptions/inherited values",
+  "kind": "derivation",
+  "closes": "derive its inputs"
+ },
+ {
+  "id": "X070",
+  "source": "C lens",
+  "gap": "U51 fed only by assumptions/inherited values",
+  "kind": "derivation",
+  "closes": "derive its inputs"
+ },
+ {
+  "id": "X071",
+  "source": "D goalpost",
+  "gap": "G03 Higgs curve (genus >= 1)",
+  "kind": "tool",
+  "closes": "theta parity on B\u2229C needs line-bundle cohomology (install a cohomology tool)"
+ },
+ {
+  "id": "X072",
+  "source": "D goalpost",
+  "gap": "G06 inflation n_s, r",
+  "kind": "data",
+  "closes": "r ~ 0.005: Simons Observatory / LiteBIRD"
+ },
+ {
+  "id": "X073",
+  "source": "D goalpost",
+  "gap": "G07 SUSY scale vs Higgs mass",
+  "kind": "theory",
+  "closes": "IN for the quiver (sequestered p = 1, m_stop 1.5e9, tan beta 1.3). Fold 45 (bulk D7) OUT."
+ },
+ {
+  "id": "X074",
+  "source": "D goalpost",
+  "gap": "G08 radiative EWSB at the weak scale",
+  "kind": "theory",
+  "closes": "after G07: m_Hu^2 zero crossing near 1e2-1e3 GeV"
+ },
+ {
+  "id": "X075",
+  "source": "D goalpost",
+  "gap": "G09 neutrino masses",
+  "kind": "theory",
+  "closes": "D7 folds: E3 charge-forbidden. Quiver: PS-VEV Majorana gives m_nu ~ 5 keV (OUT); inverse seesaw with 77-sector singlets available (EDGE) - quantify"
+ },
+ {
+  "id": "X076",
+  "source": "D goalpost",
+  "gap": "G10 neutrino mixing theta12",
+  "kind": "theory",
+  "closes": "derive mixing from the fold (replace the imposed TM1 ring)"
+ },
+ {
+  "id": "X077",
+  "source": "D goalpost",
+  "gap": "G11 dark matter identity + abundance",
+  "kind": "theory",
+  "closes": "Bogoliubov integral for the portal dark glueballs; or LSP/axion DM"
+ },
+ {
+  "id": "X078",
+  "source": "D goalpost",
+  "gap": "G12 matter asymmetry eta_B",
+  "kind": "theory",
+  "closes": "axiogenesis / Affleck-Dine unit (rotating field)"
+ },
+ {
+  "id": "X079",
+  "source": "D goalpost",
+  "gap": "G13 explicit flux W0 (twist / torsion)",
+  "kind": "theory",
+  "closes": "solve G3 = F3 - tau H3 for W0 ~ 0.03 inside the D3 room"
+ },
+ {
+  "id": "X080",
+  "source": "D goalpost",
+  "gap": "G14 thread static after inflation",
+  "kind": "theory",
+  "closes": "fibre modulus minimum + mass after inflation"
+ },
+ {
+  "id": "X081",
+  "source": "D goalpost",
+  "gap": "G15 birefringence",
+  "kind": "data",
+  "closes": "calibrated beta (SO / CLASS); record lock BIREF-NULL"
+ },
+ {
+  "id": "X082",
+  "source": "D goalpost",
+  "gap": "G16 dark energy evolution",
+  "kind": "data",
+  "closes": "DESI DR3"
+ },
+ {
+  "id": "X083",
+  "source": "D goalpost",
+  "gap": "G17 BBN / N_eff",
+  "kind": "data",
+  "closes": "D/H, Y_p, N_eff refreshes"
+ },
+ {
+  "id": "X084",
+  "source": "D goalpost",
+  "gap": "G18 running of n_s",
+  "kind": "data",
+  "closes": "ACT/SO running"
+ },
+ {
+  "id": "X085",
+  "source": "D goalpost",
+  "gap": "G19 PS leptoquarks K_L -> mu e",
+  "kind": "data",
+  "closes": "fold 45 predicts BR 4e-14 .. 4e-12: next K_L -> mu e search"
+ },
+ {
+  "id": "X086",
+  "source": "D goalpost",
+  "gap": "G20 monopoles, strings, proton, EP, clocks",
+  "kind": "theory",
+  "closes": "quiver: PS broken during inflation needs H_inf <= M_PS/3 -> r <= 1.0e-4 (prediction); fold 45 done"
+ },
+ {
+  "id": "X087",
+  "source": "D goalpost",
+  "gap": "G21 flavour hierarchy (masses, CKM, PMNS)",
+  "kind": "theory+geometry",
+  "closes": "STAGED C122: dP3 18-field quiver gives the full SM-like spectrum from D3s (3 Q_L, 9 right quarks, 3 Higgs, 24 D7) on host 8a75f0913562:x1 (one CY-trivial 2-cycl"
+ },
+ {
+  "id": "X088",
+  "source": "D goalpost",
+  "gap": "G22 lensing S8 (dark wall vs DES)",
+  "kind": "calculation",
+  "closes": "replace the toy S8 formula with a dark-acoustic transfer function; scan d_p > 1e3 (DES needs ~3e4)"
+ },
+ {
+  "id": "X089",
+  "source": "D goalpost",
+  "gap": "G23 lithium-7",
+  "kind": "data+calculation",
+  "closes": "stellar-depletion container (Spite plateau systematics) or a late decay on the field"
+ },
+ {
+  "id": "X090",
+  "source": "D goalpost",
+  "gap": "G24 matter asymmetry eta_B (both walls)",
+  "kind": "theory",
+  "closes": "one mechanism that makes visible and dark asymmetries together (kappa = 5.36 from gravity); wire eta_B registry"
+ },
+ {
+  "id": "X091",
+  "source": "D goalpost",
+  "gap": "G25 Hubble mass of the PS field c_H > 0",
+  "kind": "calculation",
+  "closes": "derive c_H from the Kahler coupling of the PS field to the inflaton sector"
+ },
+ {
+  "id": "X092",
+  "source": "D goalpost",
+  "gap": "G26 explicit W0 in 10-100 at g_s = 0.12",
+  "kind": "calculation",
+  "closes": "flux solve on adf9c88ce30c:x1 with W0 window 10-100, g_s 0.12"
+ },
+ {
+  "id": "X093",
+  "source": "D goalpost",
+  "gap": "G27 dark wall from geometry",
+  "kind": "geometry",
+  "closes": "find the mirror quiver at the orientifold image; derive d_p, d_e, d_a, xi instead of choosing them (needs d_e^2 d_a^2 d_p >~ 5e7, xi <= 0.34)"
+ },
+ {
+  "id": "X094",
+  "source": "D goalpost",
+  "gap": "G28 uncaught data",
+  "kind": "wiring",
+  "closes": "lenses for delta_CP, eta_B, NANOGrav, m_tau/m_mu, alpha_s lattice; read m_bb, gluino/wino limits from the registry"
+ },
+ {
+  "id": "X095",
+  "source": "D goalpost",
+  "gap": "G29 free cups",
+  "kind": "wiring",
+  "closes": "MR mechanism, beta_c_gamma, tan beta, laces eps/theta2: add lenses that catch them or mark inert on this branch"
+ },
+ {
+  "id": "X096",
+  "source": "D goalpost",
+  "gap": "G30 dark energy from the geometry",
+  "kind": "theory",
+  "closes": "C131 ping-pong over all 62 notes (4 compass orders agree): the thread must land at w0 -0.550, wa -1.256 (omega_m 0.1420, h 0.646), crossing w = -1 at z 0.56; wa"
+ },
+ {
+  "id": "X097",
+  "source": "D goalpost",
+  "gap": "G31 hypercharge massless at the dP3 point",
+  "kind": "geometry",
+  "closes": "map dual-collection c1 classes onto the host lattice; anomaly-free combination on the trivial 2-cycle"
+ },
+ {
+  "id": "X098",
+  "source": "D goalpost",
+  "gap": "G32 dP3 18-field superpotential -> Yukawas",
+  "kind": "theory",
+  "closes": "closed loops of the quiver (cubic/quartic terms) with toric sign rule; mass matrices from Higgs vevs; fit vs PREREG C114"
+ },
+ {
+  "id": "X099",
+  "source": "D goalpost",
+  "gap": "G33 unification without PS",
+  "kind": "calculation",
+  "closes": "SM-like quiver: gauge couplings from fractional-brane volumes (blow-up modes); redo running_unify for U(3)xU(2)xU(1)s; monopole/PS lenses n/a if PS dropped"
+ },
+ {
+  "id": "X100",
+  "source": "D goalpost",
+  "gap": "G34 D7 tadpole 24 on 8a75f0913562:x1",
+  "kind": "geometry",
+  "closes": "place 24 D7 intersections (anomaly vector) within room 225 + Whitney/FW checks"
+ },
+ {
+  "id": "X101",
+  "source": "D goalpost",
+  "gap": "G35 full CMB power spectra (TT/TE/EE) + CMB lensing",
+  "kind": "data",
+  "closes": "Planck/ACT likelihood (or a CAMB-based compressed set with amplitude, n_s, N_eff, Y_p) - replaces distance priors and the toy S8"
+ },
+ {
+  "id": "X102",
+  "source": "D goalpost",
+  "gap": "G36 supernova systematics swap",
+  "kind": "test",
+  "closes": "rerun the song with Union3 and DES-Y5 in place of Pantheon+; the w0,wa answer must not hinge on one SN set"
+ },
+ {
+  "id": "X103",
+  "source": "D goalpost",
+  "gap": "G37 real error bars",
+  "kind": "test",
+  "closes": "MCMC (or nested sampling with evidence) over the master state, replacing the Laplace approximation; Bayesian evidence vs LCDM"
+ },
+ {
+  "id": "X104",
+  "source": "D goalpost",
+  "gap": "G38 dark-wall direct detection",
+  "kind": "data",
+  "closes": "heavy dark proton (~3e8 GeV) with millicharge eps: XENONnT/LZ/PandaX limits and their reach"
+ },
+ {
+  "id": "X105",
+  "source": "D goalpost",
+  "gap": "G39 dark-wall small-scale structure",
+  "kind": "data",
+  "closes": "Lyman-alpha forest power, Milky Way satellites, dwarf-galaxy cores, Gaia dark-disk limits: dark atoms that cool and clump"
+ },
+ {
+  "id": "X106",
+  "source": "D goalpost",
+  "gap": "G40 GW backgrounds as notes",
+  "kind": "data",
+  "closes": "NANOGrav/PTA spectrum, LIGO-Virgo O4 stochastic limit, LISA band forecast: one note per breaking point"
+ },
+ {
+  "id": "X107",
+  "source": "D goalpost",
+  "gap": "G41 neutrino oscillation full fit",
+  "kind": "data",
+  "closes": "NuFIT/JUNO/T2K/NOvA likelihood for ordering, delta_CP and the dark-neutrino lace (pseudo-Dirac search)"
+ },
+ {
+  "id": "X108",
+  "source": "D goalpost",
+  "gap": "G42 the inflaton of the quiver branch",
+  "kind": "theory",
+  "closes": "which field inflates (thread branch), its potential on the host, and the r <= 5e-5 prediction from it, not a dial"
+ },
+ {
+  "id": "X109",
+  "source": "D goalpost",
+  "gap": "G43 reheating derived",
+  "kind": "theory",
+  "closes": "T_rh from the inflaton decay width on the host (now a free master choice)"
+ },
+ {
+  "id": "X110",
+  "source": "D goalpost",
+  "gap": "G44 Higgs mass and EWSB from the quiver",
+  "kind": "theory",
+  "closes": "radiative EWSB is EDGE: soft terms at the dP point -> m_h 125 GeV"
+ },
+ {
+  "id": "X111",
+  "source": "D goalpost",
+  "gap": "G45 the size of dark energy itself",
+  "kind": "theory",
+  "closes": "Omega_Lambda is open: the uplift / vacuum energy on the host (the cosmological constant problem); the song says it is near-constant"
+ },
+ {
+  "id": "X112",
+  "source": "D goalpost",
+  "gap": "G46 scalar field on both sides",
+  "kind": "theory",
+  "closes": "the visible and dark scalar potentials mirrored across the flip with the bounce dilations; dark breaking points on the same clock"
+ },
+ {
+  "id": "X113",
+  "source": "D goalpost",
+  "gap": "G47 the equation write-up",
+  "kind": "assembly",
+  "closes": "one document: every derived piece, its number, the notes that test it, the ledger of chosen vs derived; regenerate from the wheel"
+ },
+ {
+  "id": "X114",
+  "source": "E caveat",
+  "gap": "S8 lens on the dark wall is a toy formula (C119)",
+  "kind": "derivation",
+  "closes": "dark-acoustic transfer function / G35 lensing"
+ },
+ {
+  "id": "X115",
+  "source": "E caveat",
+  "gap": "Self-interaction bound assumes a non-dissipative halo",
+  "kind": "derivation",
+  "closes": "dissipative dark-atom halo model (G39)"
+ },
+ {
+  "id": "X116",
+  "source": "E caveat",
+  "gap": "Cosmology uses Planck distance priors, not full CMB spectra",
+  "kind": "data",
+  "closes": "G35"
+ },
+ {
+  "id": "X117",
+  "source": "E caveat",
+  "gap": "r_d from the Aubourg fitting formula, z* from Hu-Sugiyama",
+  "kind": "derivation",
+  "closes": "Boltzmann code (CAMB/CLASS) on the wheel"
+ },
+ {
+  "id": "X118",
+  "source": "E caveat",
+  "gap": "Chronometer covariance not used (diagonal)",
+  "kind": "data",
+  "closes": "Moresco covariance (systematics) into U49/song"
+ },
+ {
+  "id": "X119",
+  "source": "E caveat",
+  "gap": "Growth f sigma8 without Alcock-Paczynski correction; BOSS/WiggleZ overlap ignored",
+  "kind": "data",
+  "closes": "AP rescaling + overlap covariance"
+ },
+ {
+  "id": "X120",
+  "source": "E caveat",
+  "gap": "Error bars are Laplace (Hessian), not sampled",
+  "kind": "test",
+  "closes": "G37"
+ },
+ {
+  "id": "X121",
+  "source": "E caveat",
+  "gap": "Injection-recovery only 5 mock skies",
+  "kind": "test",
+  "closes": ">= 100 mocks, coverage test"
+ },
+ {
+  "id": "X122",
+  "source": "E caveat",
+  "gap": "Fermion wheel: running M_Z -> M_s replaced by a 0.15 dex width",
+  "kind": "derivation",
+  "closes": "two-loop RGE of Yukawas to the string scale"
+ },
+ {
+  "id": "X123",
+  "source": "E caveat",
+  "gap": "Fermion wheel: dP1 matrix is a realisation of published eigenvalues (basis/mixing caveat)",
+  "kind": "derivation",
+  "closes": "G32 superpotential gives the actual matrix"
+ },
+ {
+  "id": "X124",
+  "source": "E caveat",
+  "gap": "dP3 superpotential: toric rule necessary, not sufficient (>= 2000 solutions)",
+  "kind": "derivation",
+  "closes": "dimer cyclic-order condition (G32)"
+ },
+ {
+  "id": "X125",
+  "source": "E caveat",
+  "gap": "dP_n hosts identified numerically (D^3, c2.D); topology and collapse to a point unchecked",
+  "kind": "derivation",
+  "closes": "divisor topology from the polytope + shrink-to-point test"
+ },
+ {
+  "id": "X126",
+  "source": "E caveat",
+  "gap": "Massless-U(1) count uses toric divisors only",
+  "kind": "derivation",
+  "closes": "non-toric divisor classes (G31)"
+ },
+ {
+  "id": "X127",
+  "source": "E caveat",
+  "gap": "quiver_dP1 still carries C^3/Z3 spectrum and tadpole facts",
+  "kind": "wiring",
+  "closes": "dpquiver facts into source_quiver"
+ },
+ {
+  "id": "X128",
+  "source": "E caveat",
+  "gap": "quiver_mirror uses dP1 Yukawas on a P^2 host (geometry mismatch)",
+  "kind": "wiring",
+  "closes": "move to the dP3 route once G32 lands"
+ },
+ {
+  "id": "X129",
+  "source": "E caveat",
+  "gap": "Dark wall laces use mirror scaling (m_hD = m_h d_p) - a modelling choice",
+  "kind": "derivation",
+  "closes": "G27 dark wall from the swapped dP1 pair"
+ },
+ {
+  "id": "X130",
+  "source": "E caveat",
+  "gap": "Neutrino lace solar bound 1e-12 eV^2 is approximate",
+  "kind": "data",
+  "closes": "pseudo-Dirac solar/KamLAND limits (G41)"
+ },
+ {
+  "id": "X131",
+  "source": "E caveat",
+  "gap": "LVS closure at leading order (CQS), A = 1, a = 2 pi",
+  "kind": "derivation",
+  "closes": "non-perturbative prefactor and E3/gaugino choice on the host"
+ },
+ {
+  "id": "X132",
+  "source": "E caveat",
+  "gap": "Board lights use a 1/2-sigma ladder (gl) in older lenses, 2/3-sigma in C114+",
+  "kind": "test",
+  "closes": "one ladder for all lenses (protocol decision, then rerun)"
+ },
+ {
+  "id": "X133",
+  "source": "E caveat",
+  "gap": "U18 DESI-compressed w0wa lens duplicates DESI used in U50/song",
+  "kind": "wiring",
+  "closes": "retire U18 or mark it superseded"
+ },
+ {
+  "id": "X134",
+  "source": "E caveat",
+  "gap": "Lithium-7 scored with no stellar-depletion allowance",
+  "kind": "container",
+  "closes": "stellar-depletion container (G23)"
+ },
+ {
+  "id": "X135",
+  "source": "E caveat",
+  "gap": "Dark proton ~ superpartner scale is a post-hoc observation",
+  "kind": "derivation",
+  "closes": "derive m_pD on the dark wall (G27)"
+ },
+ {
+  "id": "X136",
+  "source": "E caveat",
+  "gap": "PREREG C133 P2 point not supported by the full song (note filed)",
+  "kind": "fit",
+  "closes": "rebuild the thread (G30) and re-lock"
+ }
+]

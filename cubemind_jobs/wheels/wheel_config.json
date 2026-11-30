@@ -646,9 +646,12 @@
     "U47:chain_energy_lattice",
     "U47:chain_length_lattice",
     "U47:H2_BO_lattice",
-    "U47:H2_BO_step"
+    "U47:H2_BO_step",
+    "U18:PantheonP",
+    "U18:Union3",
+    "U18:DESY5"
    ],
-   "why": "alternatives superseded inside the quiver branch: E3 and PS-VEV neutrino routes (inverse seesaw U40 is the quiver's), fold-45 hidden/dark slots, the D7 volume slice, the fibre branch, and the TM1 ring (the quiver's own flavour lens U41 replaces it); C114: D7-fold family budget (U27 families/hidden/FW) and the D7 fold library (U30) do not apply to D3 matter at the singularity (families are fixed at 3 by Z3, quiver lens U42 counts them); fold-45 dark slot abundance lenses (quiver DM is U41 axion); U41 flavour/ordering superseded by the full fermion wheel U42; U47 tests the unfolding-lattice hypothesis (C118), the same for every candidate, so it is reported, not scored"
+   "why": "alternatives superseded inside the quiver branch: E3 and PS-VEV neutrino routes (inverse seesaw U40 is the quiver's), fold-45 hidden/dark slots, the D7 volume slice, the fibre branch, and the TM1 ring (the quiver's own flavour lens U41 replaces it); C114: D7-fold family budget (U27 families/hidden/FW) and the D7 fold library (U30) do not apply to D3 matter at the singularity (families are fixed at 3 by Z3, quiver lens U42 counts them); fold-45 dark slot abundance lenses (quiver DM is U41 axion); U41 flavour/ordering superseded by the full fermion wheel U42; U47 tests the unfolding-lattice hypothesis (C118), the same for every candidate, so it is reported, not scored; C134: U18 (DESI-compressed w0wa posteriors) retired - superseded by U50 sound and song.py, which use the DESI and SN data directly (no double count)"
   },
   "fold": {
    "na": [
@@ -672,9 +675,12 @@
     "U47:chain_energy_lattice",
     "U47:chain_length_lattice",
     "U47:H2_BO_lattice",
-    "U47:H2_BO_step"
+    "U47:H2_BO_step",
+    "U18:PantheonP",
+    "U18:Union3",
+    "U18:DESY5"
    ],
-   "why": "quiver-only lenses; U45 standard-LVS closure does not apply to the fibre branch (its volume is set by fibre inflation, U37); U47 tests the unfolding-lattice hypothesis (C118), the same for every candidate, so it is reported, not scored"
+   "why": "quiver-only lenses; U45 standard-LVS closure does not apply to the fibre branch (its volume is set by fibre inflation, U37); U47 tests the unfolding-lattice hypothesis (C118), the same for every candidate, so it is reported, not scored; C134: U18 (DESI-compressed w0wa posteriors) retired - superseded by U50 sound and song.py, which use the DESI and SN data directly (no double count)"
   }
  },
  "dial_roles": {
@@ -1021,5 +1027,11 @@
    "U46",
    "U47"
   ]
- }
+ },
+ "registry_retired": [
+  "DESI_w0wa_PantheonP",
+  "DESI_w0wa_Union3",
+  "DESI_w0wa_DESY5"
+ ],
+ "registry_retired_why": "C134: compressed DESI w0wa posteriors; superseded by the raw DESI DR2 + Pantheon+ in U50/song.py (no double count)"
 }

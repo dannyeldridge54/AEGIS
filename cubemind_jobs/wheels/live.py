@@ -5,7 +5,7 @@ candidate, compares with the last snapshot (cloud_runs/LIVE_state.json) and prin
   python live.py watch [sec]    keep checking every sec seconds (default 300)"""
 import json, os, sys, time, hashlib
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-WATCH = ['data_registry.json', 'wheel_config.json', 'live_board.py', 'field.py', 'cloud_runs/C114_fermion.json']
+WATCH = ['data_registry.json', 'wheel_config.json', 'live_board.py', 'field.py', 'cloud_runs/C114_fermion.json', 'goalposts.json', 'gaps.py']
 STATE = os.path.join(HERE, 'cloud_runs', 'LIVE_state.json')
 def fingerprint(): return {f: hashlib.sha1(open(os.path.join(HERE, f), 'rb').read()).hexdigest()[:12] for f in WATCH if os.path.exists(os.path.join(HERE, f))}
 def once(force=False):
@@ -18,6 +18,9 @@ def once(force=False):
         for k, v in L.items():
             if prev.get(k) and prev[k] != v: alerts.append(f'{c} {k}: {prev[k]} -> {v}')
         print(f'live {c}: {WH._count(L)}')
+    try:
+        import gaps as GP; n = len(GP.build('quiver_mirror')); print(f'open gaps on quiver_mirror: {n}')
+    except Exception as e: print('gap count failed:', e)
     changed = [f for f in fp if old.get('fp', {}).get(f) != fp[f]]
     print('changed inputs:', changed); print('ALERTS:' if alerts else 'no lens flipped', *alerts, sep='\n  ')
     json.dump(dict(fp=fp, lights=snap, t=time.strftime('%Y-%m-%d %H:%M'), alerts=alerts), open(STATE, 'w'), indent=1)

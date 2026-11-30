@@ -38,14 +38,15 @@ def cups(cand):
     open_lenses = {k: v for k, v in L.items() if v != 'IN'}
     # registry data no lens reads (search the board, the wheel modules and their support scripts for the key)
     R = json.load(open(os.path.join(HERE, 'data_registry.json')))
-    code = ''.join(open(f).read() for f in glob.glob(os.path.join(HERE, '*.py')) + glob.glob(os.path.join(HERE, 'cloud_runs', '*.py')) if 'scanner.py' not in f)
+    code = ''.join(open(f).read() for f in glob.glob(os.path.join(HERE, '*.py')) + glob.glob(os.path.join(HERE, 'cloud_runs', '*.py')) if 'scanner.py' not in f and '_pre_' not in f and 'gaps.py' not in f)
     code = code.replace("'%s'" % 'x', '')
     def caught(k):
         if re.search(r"['\"]%s['\"]" % re.escape(k), code): return 'registry'
         v = R[k][0]
         if isinstance(v, (int, float)) and any(t in code for t in {repr(v), ('%g' % v)}): return 'hard-coded copy'
         return None
-    uncaught = [k for k in R if caught(k) is None]; hardcoded = [k for k in R if caught(k) == 'hard-coded copy']
+    retired = set(WH.CFG.get('registry_retired', []))
+    uncaught = [k for k in R if caught(k) is None and k not in retired]; hardcoded = [k for k in R if caught(k) == 'hard-coded copy']
     # strings no lens reads
     der = FD.strings(F['master'], FD._SRC[cand], F['source']['type'])
     unread = [k for k in der if not reads.get(k, set()) & app]

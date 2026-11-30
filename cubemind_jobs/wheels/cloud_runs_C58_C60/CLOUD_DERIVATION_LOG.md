@@ -1144,3 +1144,11 @@ DESI DR2 (13), chronometers (33), growth (12), lensing S8 (DES Y3, KiDS-Legacy),
 Consequence: the C128/C131 breath point (-0.55, -1.26) was a DESI + theta* artefact of using partial notes; the full song resolves near LCDM.
 (DESI's own DESI+CMB+SN analysis finds 2.8-4.2 sigma for evolution with the full CMB likelihood and no H0/CC/growth notes; this song uses distance priors only.)
 U40: neutrino-sum limit now follows the field's dark energy (LCDM 0.064 eV, w0wa 0.16 eV; registry sum_mnu_95_w0wa). PREREG C133: predictions P1-P10 locked; see notes file.
+
+## C134 — the gap register (machine-generated) (2026-11-30)
+gaps.py (wheel.py gaps <cand>) builds the register from the wheel itself: lenses not IN, chosen/assumed/inherited/target values in the ledger, data no lens reads,
+data copied into code, strings no lens reads, lenses fed only by assumptions, open goalposts, and the caveat list (approximations taken in this log).
+quiver_mirror: 136 gaps = 23 lenses not IN + 20 chosen values + 6 assumptions + 8 inherited + 2 targets + 6 data + 1 string + 4 floating lenses + 43 open
+goalposts + 23 caveats. Overlaps are intended (a lens, its goalpost and its caveat are three views of one gap).
+Fixed on the way: U18 retired (DESI-compressed posteriors double-counted DESI; superseded by U50/song), its registry entries marked retired;
+scanner no longer reads backup boards (false 'copied into code' hits); live.py prints the open-gap count on every respin.
