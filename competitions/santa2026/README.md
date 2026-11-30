@@ -19,3 +19,4 @@ Largest prime factor share of bits: shared 0.51, mixed 0.53 vs ~0.62 for random 
 - v7 beam 32 on scored set: 231,208; net (v1,v2,v4,v7) 230,594; after polish 230,358 (-14.6% vs baseline-era v2 269,707)
 - v12 multi-start order (cheapest/smallest/largest first): 11,706 vs v11 11,708 on practice sample (-0.02%, 3x time) — not adopted; default starts=(None,) = v11
 - tick 3 setup shrink: lighter setups (32-38 registers) worse overall (+0.6%) but -1.0% on multiplicative; v11 now adds them only for puzzles with targets < 2^42
+- v11 (anchors=3, extra HC, smooth spoke, lighter setups for small puzzles) beam 32: 227,019; net (v1,v2,v4,v7,v11) 226,934; polished 226,493
