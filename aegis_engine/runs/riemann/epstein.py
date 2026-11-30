@@ -15,6 +15,9 @@ def _pts(tau, R, Qmax=14):
     return out
 _cache = {}
 def lam_v1(tau, s, R=None):
+    with mp.workdps(20 + int(abs(float(mp.im(s))))):      # D2633 D1: Lambda ~ e^(-pi t/4) cancels O(1) terms; digits must grow with t
+        return _lam_v1(tau, s, R)
+def _lam_v1(tau, s, R=None):
     T = abs(float(mp.im(s))); Qmax = 14 + T; R = R or 12 + int(T)          # D2631 D2: cutoff grows with |t| (1/|Gamma| ~ e^(pi|t|/2))
     key = (complex(tau), R, Qmax)
     if key not in _cache: _cache[key] = _pts(tau, R, Qmax)
