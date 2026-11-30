@@ -48,6 +48,9 @@ def rails(M_s, H_INF, M_PS, T_rh, m32, Vol, f_a, theta_a, Om_axion):
     # elements
     pLi = (R['Li7_H_SBBN'][0] - R['Li7_H'][0])/math.hypot(R['Li7_H_SBBN'][1], R['Li7_H'][1])
     add('BBN elements', 'Li7/H (SBBN, no late decays)', 'disc', 1 if abs(pLi) <= 2 else (-1 if abs(pLi) <= 3 else 0), pLi, 'lithium problem: field adds nothing after BBN')
+    # C143: the same lithium with stellar diffusion (separate container; the raw lens above stays as locked in C115)
+    pLd = (math.log10(R['Li7_H_SBBN'][0]) - math.log10(R['Li7_H_diffusion'][0]))/math.hypot(R['Li7_H_diffusion'][1], R['Li7_H_SBBN'][1]/R['Li7_H_SBBN'][0]/math.log(10))
+    add('BBN elements', 'Li7/H with stellar diffusion', 'disc', 1 if abs(pLd) <= 2 else (-1 if abs(pLd) <= 3 else 0), pLd, 'Korn 2006 depletion-corrected')
     # light
     Trec = R['T_cmb'][0]*8.617e-5*(1 + R['z_star'][0])
     add('recombination', 'T_cmb (1+z*) ~ 0.26 eV', 'inherited', 1 if abs(Trec - 0.2595) < 0.01 else 0, Trec)

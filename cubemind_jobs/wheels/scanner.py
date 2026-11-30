@@ -20,7 +20,17 @@ def spin(cand, over=None, force=None):
     if force: d.update(force)
     L, o = WH._lights(g, d); na = set(WH.CFG['applies'].get(F['source']['type'], {}).get('na', [])) | set(F.get('na', []))
     return {k: v for k, v in L.items() if k not in na}, o, d, where, F, g
-def score(L): return sum(SC[v] for v in L.values()) + (10**6 if any(k.startswith('CRASH') for k in L) else 0)
+def dedupe(L):
+    """C143: one datum, one vote - keep the worst light of each group in wheel_config 'dedupe'."""
+    L = dict(L)
+    for grp in WH.CFG.get('dedupe', {}).values():
+        have = [k for k in grp if k in L]
+        if len(have) > 1:
+            worst = max(have, key=lambda k: SC[L[k]])
+            for k in have:
+                if k != worst: L.pop(k)
+    return L
+def score(L): L = dedupe(L); return sum(SC[v] for v in L.values()) + (10**6 if any(k.startswith('CRASH') for k in L) else 0)
 def unit_io(g):
     io = {}
     for n in g['B'].order: io[n.split()[0]] = g['B']._io(n)

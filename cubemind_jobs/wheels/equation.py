@@ -49,7 +49,9 @@ def build(cand='quiver_mirror'):
     w('\n## 7. What is still OUT / EDGE')
     for k, v_ in L.items():
         if v_ != 'IN': w(f"- {k}: {v_}")
-    w(f'\n## 8. Open gaps: {len(G) + len(D)} (register {len(G)} + deep {len(D)}); full list in gaps_{cand}.json. Locked forward predictions: PREREG C133 (P1-P10).')
+    import gates as GT_
+    GC = GT_.cards(cand); w(f"\n## 8. Referee gates: {sum(1 for x in GC.values() if x['gate'] == 'CLOSED')} closed of {len(GC)} lenses (sourced, locked, controlled, derived, independent, ladder, lit)")
+    w(f'\n## 9. Open gaps: {len(G) + len(D)} (register {len(G)} + deep {len(D)}); full list in gaps_{cand}.json. Locked forward predictions: PREREG C133 (P1-P10).')
     fn = os.path.join(HERE, f'UFE_DERIVATION_{cand}.md'); open(fn, 'w').write('\n'.join(out)); return fn, out
 if __name__ == '__main__':
     fn, out = build(sys.argv[1] if len(sys.argv) > 1 else 'quiver_mirror'); print('\n'.join(out[:60])); print('...\nwritten', fn)

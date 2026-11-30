@@ -58,9 +58,23 @@ def c_field():
     """field.py: the quiver strings must reproduce the C113 unification (M_s 9.44e15, M_PS 7.75e12, alpha^-1 41.3) within 1%."""
     import field as FD; u = FD.running_unify()
     return dict(M_s=u['M_s'], M_PS=u['M_PS'], a=u['alpha_inv'], PASS=abs(u['M_s']/9.44e15 - 1) < 0.01 and abs(u['M_PS']/7.75e12 - 1) < 0.01 and abs(u['alpha_inv']/41.3 - 1) < 0.01)
+def c_mh():
+    """Higgs/EW engine (mh.py, used by U12h, U12t, U13, U13w, U13w0, U38): (a) run to M_t returns its own boundary (Buttazzo 1307.3536);
+    (b) the SM quartic turns negative between 1e9 and 1e11 GeV (Buttazzo et al.: instability scale ~1e10-1e11 GeV at m_t ~ 173)."""
+    import sys as _s, os as _o; _s.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/seed'); import mh
+    y = mh.run(mh.MT); back = max(abs(a - b) for a, b in zip(y, mh.Y0))
+    lo, hi = 1e6, 1e18
+    for _ in range(60):
+        mid = math.sqrt(lo*hi)
+        if mh.run(mid)[4] > 0: lo = mid
+        else: hi = mid
+    return dict(back_to_boundary=back, instability_scale=lo, PASS=back < 1e-6 and 1e9 < lo < 1e12)
+def c_boltz():
+    """CAMB (boltz.py): Planck 2018 best fit -> theta*, r_drag, sigma8."""
+    import boltz as B; return B.control()
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

@@ -14,7 +14,7 @@ def stage(name, fn):
 if __name__ == '__main__':
     cand = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else 'quiver_mirror'; quick = '--quick' in sys.argv; rep = dict(candidate=cand, t=time.strftime('%Y-%m-%d %H:%M'))
     import controls as CT
-    rep['controls'] = stage('controls (E21)', lambda: {f.__name__: f()['PASS'] for f in (CT.c_ruler, CT.c_cmb_priors, CT.c_growth, CT.c_chronometer, CT.c_breath, CT.c_embed, CT.c_lvs, CT.c_joint, CT.c_field)})
+    rep['controls'] = stage('controls (E21)', lambda: {f.__name__: f()['PASS'] for f in (CT.c_ruler, CT.c_cmb_priors, CT.c_growth, CT.c_chronometer, CT.c_breath, CT.c_embed, CT.c_lvs, CT.c_joint, CT.c_field, CT.c_mh, CT.c_boltz)})
     if not all(rep['controls']['result'].values()) if isinstance(rep['controls']['result'], dict) else True: print('a control FAILED - verdicts below do not count')
     import dpquiver as DQ, dimer as DM, thread as TH
     rep['derive_dP'] = stage('dP quivers from geometry', lambda: DQ.control())
@@ -36,9 +36,11 @@ if __name__ == '__main__':
     if not quick:
         import compass_field as CF
         rep['compass'] = stage('compass breath', lambda: CF.run(cand, 4)[0])
+    import gates as GT
+    rep['gates'] = stage('referee gates', lambda: (lambda C: dict(closed=sum(1 for v in C.values() if v['gate'] == 'CLOSED'), total=len(C)))(GT.cards(cand)))
     import gaps as GP
     rep['gaps'] = stage('gap register', lambda: dict(register=len(GP.build(cand)), deep=sum(1 for x in GP.deep(cand) if x['kind'] != 'info')))
     import equation as EQ
     rep['equation'] = stage('equation write-up (G47)', lambda: EQ.build(cand)[0])
     fn = os.path.join(HERE, 'cloud_runs', f"RUN_{time.strftime('%Y%m%d_%H%M')}_{cand}.json"); json.dump(rep, open(fn, 'w'), indent=1, default=str)
-    print('field:', rep['field']['result']); print('gaps:', rep['gaps']['result']); print('report:', fn)
+    print('field:', rep['field']['result']); print('gates:', rep['gates']['result']); print('gaps:', rep['gaps']['result']); print('report:', fn)

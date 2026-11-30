@@ -52,7 +52,7 @@ D16 = json.load(open('field_tests/results/d2616_batch.json'))['U9']['Vol_up_2'][
 pts16 = sorted((float(k), v['delta_max']) for k, v in D16.items())
 T11 = json.load(open('field_tests/results/d2616_batch.json'))['U11']; pts11 = sorted((float(k.split('=')[1]), v['Br_min_best']['Br_min']) for k, v in T11.items())
 L = {'IN': 0.0, 'EDGE': 1.0, 'OUT': 2.0}
-def gl(z): return L['IN'] if abs(z) <= 1 else (L['EDGE'] if abs(z) <= 2 else L['OUT'])
+def gl(z): return L['IN'] if abs(z) <= 2 else (L['EDGE'] if abs(z) <= 3 else L['OUT'])   # C144 LADDER: uniform 2/3 sigma (was 1/2)
 
 # ---------------------------------------------------------------- engine wheels (closures)
 def u1(tau_x, tau_y):
@@ -149,7 +149,7 @@ def u24(M_S, T_rh, dN_mod, psi_massive=0.0):
     from scipy.optimize import brentq
     tgt = 2.990 - 3.044 + 2*0.070; g2 = brentq(lambda gg: dn(gg) + dN_mod - tgt, 50, 1e7) if dN_mod < tgt else float('inf')   # inf: the modulus alone exceeds 2 sd
     return dict(g_dec=g, dN_dark=dn(g), dN_total24=d, z_Neff=z, g_dec_for_2sd=g2, m32_max_for_MSSM_plasma=T_rh*0 + float('nan'),
-                light_decoupling=L['IN'] if (M_S < T_rh or psi_massive >= 0.5) else L['OUT'], light_Neff=L['IN'] if abs(z) <= 1 else (L['EDGE'] if abs(z) <= 2 else L['OUT']))
+                light_decoupling=L['IN'] if (M_S < T_rh or psi_massive >= 0.5) else L['OUT'], light_Neff=L['IN'] if abs(z) <= 2 else (L['EDGE'] if abs(z) <= 3 else L['OUT']))   # C144 LADDER
 def u25(M_S, Vol, visible_mode, dPn_available):
     """C52 visible-sector placement. mode 0: D3 at C^3/Z3 predicts sin^2 th_W = 3/14 at the string scale (AIQU); compare SM (mh.py) to M_S + MSSM 1-loop to M_s.
     mode 1: D7 on a shrinking dP_n, n >= 1 (hypercharge flux on a class trivial in X) -> needs dPn_available."""

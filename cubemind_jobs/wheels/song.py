@@ -8,6 +8,7 @@ from scipy.optimize import minimize
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import sound as SO, chronometer as CH, interlace as IL
 C = 299792.458; PAN = '/home/claude/data_ext/pantheon'
+USE_CAMB = os.environ.get('SONG_CAMB', '1') == '1'   # C143: Boltzmann code by default
 # ---------------- data ----------------
 def load_sn():
     cols = open(f'{PAN}/PantheonPlus.dat').readline().split(); rows = [l.split() for l in open(f'{PAN}/PantheonPlus.dat').readlines()[1:]]
@@ -66,10 +67,17 @@ def chi_families(p, SN, only=None, mock=None):
         mu = 5*np.log10((1 + SN['zh'])*DM(SN['z'])) + 25; d = M.get('SN', SN['m']) - mu
         a = d @ SN['Ci'] @ d; b = d @ SN['Ci'].sum(1); out['SN'] = float(a - b*b/SN['e1'])
     if 'CMB' in fam:
-        zs = zstar(om, ob); dm = DM(zs); v = np.array([math.sqrt(om)*100/C*dm, math.pi*dm/rs(zs, om, ob, h, E), ob])
+        if USE_CAMB:        # C143: z* and r_s* from CAMB (Boltzmann), not Hu-Sugiyama + calibration
+            import boltz as BZ; bz = BZ.derived(round(ob, 6), round(om - ob - 0.00064, 6), round(100*h, 4), round(w0, 4), round(wa, 4))
+            zs, rsv = bz['zstar'], bz['rstar']
+        else: zs = zstar(om, ob); rsv = None
+        dm = DM(zs); v = np.array([math.sqrt(om)*100/C*dm, math.pi*dm/(rsv if rsv else rs(zs, om, ob, h, E)), ob])
         d = M.get('CMB', CMBP['mean']) - v; out['CMB'] = float(d @ CMBP['Ci'] @ d)
     if 'DESI' in fam:
-        rd = 55.154*math.exp(-72.3*(0.00064 + 0.0006)**2)/((om - 0.00064)**0.25351*ob**0.12807); c = 0.0; md = M.get('DESI')
+        if USE_CAMB:
+            import boltz as BZ; rd = BZ.derived(round(ob, 6), round(om - ob - 0.00064, 6), round(100*h, 4), round(w0, 4), round(wa, 4))['rdrag']
+        else: rd = 55.154*math.exp(-72.3*(0.00064 + 0.0006)**2)/((om - 0.00064)**0.25351*ob**0.12807)
+        c = 0.0; md = M.get('DESI')
         for j, (name, z, kind, A, sa, B, sb, r) in enumerate(SO.DESI):
             if kind == 'V':
                 t = (z*DM(z)**2*DH(z))**(1/3)/rd; A_ = md[j][0] if md else A; c += ((t - A_)/sa)**2
@@ -160,7 +168,7 @@ if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] == 'thread':
               open(os.path.join(HERE, 'cloud_runs', 'C136_thread_field.json'), 'w'), indent=1, default=float)
     sys.exit()
 if __name__ == '__main__':
-    cmd = sys.argv[1] if len(sys.argv) > 1 else 'all'; SN = load_sn(); print(f'SN: {len(SN["z"])} Hubble-flow supernovae, full STAT+SYS covariance')
+    cmd = sys.argv[1] if len(sys.argv) > 1 else 'all'; SN = load_sn(); print('ruler and last scattering from', 'CAMB' if USE_CAMB else 'fits + calibration'); print(f'SN: {len(SN["z"])} Hubble-flow supernovae, full STAT+SYS covariance')
     R = {}
     R['fits'] = run_fits(SN); q = [R['fits']['w0waCDM']['best'][n] for n in NAMES['w0waCDM']]
     # H0 tension: refit without the H0 notes, compare to SH0ES

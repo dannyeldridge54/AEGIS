@@ -1239,3 +1239,20 @@ equation.py (wheel.py equation; now the last stage of wheel.py run) regenerates 
 scales (M_s 9.44e15, M_PS 7.75e12, alpha^-1 41.3, Vol 6.65e4, m32 2.54e13, H_inf 5.47e11, T_rh 1.86e7, r 4.9e-6, soft scale 6.1e9 GeV), particles, dark wall,
 cosmology (song), the ledger (21 master, 6 assumed, 6 carried, 20 geometry, 24 strings, 4 registry), compass bands, every non-IN lens, the gap count.
 No number in it is typed by hand. G47 closed as a tool (the document regenerates on every run).
+
+## C143 — Boltzmann code on the wheel; lithium with stellar diffusion; one datum one vote (2026-11-30)
+boltz.py (CAMB 2.0.5). Control: Planck 2018 best fit -> 100 theta* 1.0412, r_drag 147.10, sigma8 0.811 PASS. The song's z*, r_s* and r_drag now come from CAMB
+(C132 deviation 2). Rerun: LCDM 1444.5; w0waCDM 1440.8, w0 -0.951 +- 0.050, wa -0.30 +- 0.18 (AIC tie, BIC LCDM); thread_field amp 0.0025 (Lambda end);
+H0 without H0 notes 67.99 +- 0.55, SH0ES 4.3 sigma. Same conclusions as the calibrated run: they do not hinge on the fitting formulas.
+Lithium (PREREG C143): separate container with stellar diffusion (Korn 2006, A(Li) 2.54 +- 0.10): IN. Raw lens (C115) stays OUT. A referee sees both.
+Dedupe (wheel_config 'dedupe'): N_eff, Y_p, D/H each count once (worst light) in the scanner and joint scores: 109 votes -> 105.
+
+## C144 — referee gates, retro locks, one ladder, shakedown (2026-11-30)
+gates.py (wheel.py gates): one card per lens with 7 checks - sourced, locked, controlled, derived (light level, from the sonar: an unproven input counts only if
+pulsing it flips that light), independent, ladder, lit. CLOSED only if all pass; otherwise an open slit with the cups it still needs.
+PREREG C144: retro locks for the 28 older units (labelled RETRO - written after scoring) and the uniform ladder decision (locked before applying).
+Ladder applied: old 89/14/7 -> uniform 92/11/7 (U4 running, U4 Yp, U19 Yp19, U24 Neff EDGE -> IN). Threshold/yes-no lenses marked n/a for the ladder.
+New control c_mh (Higgs RG engine: back to its boundary exactly; quartic turns negative at 5.5e9 GeV, one-loop, inside the published range) PASS; c_boltz in the set.
+Gates: 4 -> 16 -> 61 closed of 110. Open slits: 18 not lit (physics), 28 rest on an unproven input that flips them, 18 data not sourced live, 4 duplicates (by design).
+Shakedown: status, controls (11/11 PASS), boltz, gates, calc, field, equation, live, observer, dimer, thread, chronometer, particles, gaps - all exit 0;
+status / field / calc / equation agree: quiver_mirror 92 IN / 11 EDGE / 7 OUT. Gates and the gate count are now stages of wheel.py run and the write-up.

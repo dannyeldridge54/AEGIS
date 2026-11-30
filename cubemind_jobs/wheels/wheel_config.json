@@ -1077,5 +1077,20 @@
   "U13s": "dilaton gaugino (cS = 0 branch)",
   "U15": "hidden condensate flags",
   "U17": "v-era dark matter count"
+ },
+ "dedupe": {
+  "N_eff": [
+   "U4:dNeff",
+   "U24:Neff",
+   "U48:extra_radiation"
+  ],
+  "Y_p": [
+   "U4:Yp",
+   "U19:Yp19"
+  ],
+  "D/H": [
+   "U4:DH",
+   "U19:DH19"
+  ]
  }
 }
