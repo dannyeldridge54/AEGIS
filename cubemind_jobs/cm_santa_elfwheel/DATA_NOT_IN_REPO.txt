@@ -1,0 +1,1 @@
+Data, start file and binaries stay off the repo (competition data).
