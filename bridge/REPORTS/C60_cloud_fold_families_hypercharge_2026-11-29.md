@@ -48,3 +48,13 @@ Geometry: P(11,11,13,5,4)[44] orientifold, O7 = D0, from C53.
   - eps_centre.
   - U22 hidden_EFT from vol(E^2).
 - Data waits: theta12 (JUNO), D/H x2, DESI DR3 x3.
+
+## C61 rotation (29 Nov 2026, 20:50 CST) — board 34 IN / 8 EDGE / 1 OUT, compass null both ways
+| Run | What | Result | Light |
+|---|---|---|---|
+| C61a | D7 tadpole: residual 8D0 - sum N(D+D') effective (prime-divisor cone, toric relations) | effective for all visible choices + hidden SU(N), N <= 5; even curve on the O7 | IN |
+| C61 | U22 hidden EFT with the hidden sector placed on the LVS small cycle | Lambda/M_s = W0^(1/3) Vol^(-1/6) = 0.29; glueball ~ 1.9 M_s; IN needs Vol > 8e5 | EDGE (structural) |
+| C61 | a_s = 2pi/N vs 2pi | no light changes for N = 1..5; M1/2 5.5e9 -> 6.2e10 GeV | robust |
+| C61b | clean U(N) on the big divisors (full even lattice, curve-cone D-terms) | D4 1.0/brane, D7 2.25, D5 4.5, D2 none | — |
+| C61c/d | U(5) GUT with Y-flux on D4/D7 | I_A even (+-2, 0, 4) wherever I_S = 0: three 10s impossible | OUT |
+Next hypercharge routes: Pati–Salam / flipped SU(5) on D4/D7 (2 + 1 split); U(3)@D4 with Y-flux; fold f3bb.

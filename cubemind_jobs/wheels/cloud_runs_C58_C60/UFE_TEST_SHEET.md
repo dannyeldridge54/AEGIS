@@ -60,3 +60,11 @@ Status key: DECISIVE = a planned measurement settles it; PRESSURE = current data
 | Hidden sector | IN | curly F = 0 on a k=2 copy: non-chiral, no D-term |
 | omega'_S | DERIVED-COND | = 1 (alpha' term; A_s S-independent) |
 | Compass A/B | null | 5.9615 both directions |
+
+### C61
+| Goalpost | Light | Number |
+|---|---|---|
+| D7 tadpole (residual class effective) | IN | all visible choices + hidden N <= 5 |
+| Hidden EFT | EDGE (structural) | Lambda/M_s = 0.29; IN needs Vol > 8e5 |
+| a_s choice (E3 vs hidden SU(N)) | robust | no light changes for N = 1..5 |
+| U(5) GUT with Y-flux on D4/D7 | OUT | I_A even (2 or 4), never 3 |

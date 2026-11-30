@@ -553,3 +553,22 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   - (3) eps_centre.
   - (4) U22 hidden_EFT from vol(E^2) at the Kahler point.
   - (5) Data waits: theta12 (JUNO), D/H x2, DESI DR3 x3.
+
+## C61 — rotation: D7 tadpole, hidden EFT, a_s robustness, hypercharge off the local model (exploratory; no prereg)
+- **c61a D7 tadpole: IN.** The residual class W = 8 D0 - sum N (D + D') is effective for every visible choice, with a hidden SU(N) for N <= 5 (fails at N = 6 on rays 14 and 15).
+  - Linear relations taken from the polytope points; they vanish exactly against the refined ring.
+  - W meets the O7 in an even curve (the copies miss the O7), as a Whitney-type brane needs.
+- **U22 hidden_EFT: structural EDGE.** The hidden condensate on the k = 2 copy pair is the LVS small-cycle effect. Lambda/M_s = W0^(1/3) Vol^(-1/6) = 0.29 and m_glueball ~ 1.9 M_s.
+  - IN would need Vol > V_clean ~ 8e5, but n_s fixes Vol ~ 2e4. Not removable on this branch.
+- **a_s = 2 pi / N (hidden condensate) vs 2 pi (E3):** N = 1..5 changes no light. M1/2 (S3) goes 5.5e9 -> 6.2e10 GeV; omega_needed stays << 1.
+- **c61b, big divisors (Y room) with the full even lattice and the curve-cone D-term.**
+  - Cheapest clean U(N) flux per brane: D4 1.0 (C59b's 9.0 used the toric-only lattice), D7 2.25, D5 4.5, D2 none.
+  - The B-field does not help on these invariant divisors.
+- **c61c/d, Georgi–Glashow U(5) on D4/D7 with a hypercharge flux trivial in X.** No U(5) flux gives three 10s:
+  - Where I_S = 0, I_A is even: +-2 on D4, 0 or 4 on D7 (|n| <= 1 lattice, all 32 B-fields).
+  - **The GUT route is closed by this parity obstruction.**
+- **Board:** 34 IN / 8 EDGE / 1 OUT (light_D7_tadpole added). Compass A/B null, loss 5.9615.
+- **Hypercharge routes still untried:**
+  - (i) Pati–Salam or flipped SU(5) on D4/D7: the two-10 parity fits a 2 + 1 split.
+  - (ii) U(3) on D4 (cost 3.0) x U(2) elsewhere, with Y-flux in D4's 3 room classes.
+  - (iii) Fold f3bb510d7d6a.
