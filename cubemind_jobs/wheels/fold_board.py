@@ -7,7 +7,7 @@ Dials: KBOX, KDIM (quad window), HIDDEN (room reserved for a hidden sector), HIG
 Compass leveling: spin the board at a sequence of dial settings, centre-out (A) and outside-in (B); every light flip is logged (notify), and the
 binding gate per row is the first non-IN light. Stops when a full A+B rotation flips nothing."""
 import glob, json, pickle, itertools, sys, os, time, numpy as np
-sys.path.insert(0, '/home/claude/wheels'); import fold_wheel as fw
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import fold_wheel as fw
 from fold_wheel import FoldWheel
 assert fw.positive_control()['PASS'], 'E21 control failed'
 IN, EDGE, OUT = 'IN', 'EDGE', 'OUT'
@@ -122,7 +122,7 @@ def spin_board(rows, dial, prev=None, note=None):
         if best and note: note.write(json.dumps(dict(t=time.strftime('%H:%M:%S'), ALERT='ALL GATES IN', row=key, dial=dial, best={k: v for k, v in best.items() if k != 'F'})) + '\n'); note.flush()
     return out
 if __name__ == '__main__':
-    os.chdir('/home/claude/wheels/cloud_runs')
+    os.chdir(os.path.join(HERE, 'cloud_runs'))
     rows = {}
     PART, NPRT = int(os.environ.get('PART', 0)), int(os.environ.get('NPRT', 1))
     for p in sorted(glob.glob('ring_cache/*.pkl'))[PART::NPRT]:

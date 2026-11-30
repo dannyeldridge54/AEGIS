@@ -1,0 +1,18425 @@
+[
+ {
+  "hash": "93be003a1e94",
+  "weights": [
+   1,
+   2,
+   1,
+   1,
+   1
+  ],
+  "d": 6,
+  "hodge": [
+   1,
+   103
+  ],
+  "O7": "x0",
+  "room": 33.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "93be003a1e94",
+  "weights": [
+   1,
+   2,
+   1,
+   1,
+   1
+  ],
+  "d": 6,
+  "hodge": [
+   1,
+   103
+  ],
+  "O7": "x2",
+  "room": 33.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "93be003a1e94",
+  "weights": [
+   1,
+   2,
+   1,
+   1,
+   1
+  ],
+  "d": 6,
+  "hodge": [
+   1,
+   103
+  ],
+  "O7": "x3",
+  "room": 33.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "93be003a1e94",
+  "weights": [
+   1,
+   2,
+   1,
+   1,
+   1
+  ],
+  "d": 6,
+  "hodge": [
+   1,
+   103
+  ],
+  "O7": "x4",
+  "room": 33.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "e02da548f64e",
+  "weights": [
+   1,
+   5,
+   1,
+   2,
+   1
+  ],
+  "d": 10,
+  "hodge": [
+   1,
+   145
+  ],
+  "O7": "x0",
+  "room": 16.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "e02da548f64e",
+  "weights": [
+   1,
+   5,
+   1,
+   2,
+   1
+  ],
+  "d": 10,
+  "hodge": [
+   1,
+   145
+  ],
+  "O7": "x1",
+  "room": 980.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "e02da548f64e",
+  "weights": [
+   1,
+   5,
+   1,
+   2,
+   1
+  ],
+  "d": 10,
+  "hodge": [
+   1,
+   145
+  ],
+  "O7": "x2",
+  "room": 16.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "e02da548f64e",
+  "weights": [
+   1,
+   5,
+   1,
+   2,
+   1
+  ],
+  "d": 10,
+  "hodge": [
+   1,
+   145
+  ],
+  "O7": "x4",
+  "room": 16.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2101551f2b6a",
+  "weights": [
+   1,
+   7,
+   1,
+   3,
+   2
+  ],
+  "d": 14,
+  "hodge": [
+   2,
+   132
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2101551f2b6a",
+  "weights": [
+   1,
+   7,
+   1,
+   3,
+   2
+  ],
+  "d": 14,
+  "hodge": [
+   2,
+   132
+  ],
+  "O7": "x1",
+  "room": 894.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2101551f2b6a",
+  "weights": [
+   1,
+   7,
+   1,
+   3,
+   2
+  ],
+  "d": 14,
+  "hodge": [
+   2,
+   132
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2101551f2b6a",
+  "weights": [
+   1,
+   7,
+   1,
+   3,
+   2
+  ],
+  "d": 14,
+  "hodge": [
+   2,
+   132
+  ],
+  "O7": "x3",
+  "room": 84.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6cb696cc92b9",
+  "weights": [
+   2,
+   2,
+   1,
+   2,
+   1
+  ],
+  "d": 8,
+  "hodge": [
+   2,
+   86
+  ],
+  "O7": "x0",
+  "room": 74.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [
+   [
+    2,
+    5,
+    4,
+    "irr",
+    3
+   ],
+   [
+    2,
+    6,
+    4,
+    "irr",
+    3
+   ],
+   [
+    2,
+    4,
+    5,
+    "irr",
+    3
+   ],
+   [
+    2,
+    6,
+    5,
+    "irr",
+    3
+   ],
+   [
+    2,
+    4,
+    6,
+    "irr",
+    3
+   ],
+   [
+    2,
+    5,
+    6,
+    "irr",
+    3
+   ],
+   [
+    3,
+    5,
+    4,
+    "irr",
+    3
+   ],
+   [
+    3,
+    6,
+    4,
+    "irr",
+    3
+   ],
+   [
+    3,
+    4,
+    5,
+    "irr",
+    3
+   ],
+   [
+    3,
+    6,
+    5,
+    "irr",
+    3
+   ]
+  ],
+  "n_tri": 12,
+  "stop": "PASS"
+ },
+ {
+  "hash": "6cb696cc92b9",
+  "weights": [
+   2,
+   2,
+   1,
+   2,
+   1
+  ],
+  "d": 8,
+  "hodge": [
+   2,
+   86
+  ],
+  "O7": "x1",
+  "room": 74.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [
+   [
+    2,
+    4,
+    1,
+    "irr",
+    3
+   ],
+   [
+    2,
+    6,
+    1,
+    "irr",
+    3
+   ],
+   [
+    2,
+    1,
+    4,
+    "irr",
+    3
+   ],
+   [
+    2,
+    6,
+    4,
+    "irr",
+    3
+   ],
+   [
+    2,
+    1,
+    6,
+    "irr",
+    3
+   ],
+   [
+    2,
+    4,
+    6,
+    "irr",
+    3
+   ],
+   [
+    3,
+    4,
+    1,
+    "irr",
+    3
+   ],
+   [
+    3,
+    6,
+    1,
+    "irr",
+    3
+   ],
+   [
+    3,
+    1,
+    4,
+    "irr",
+    3
+   ],
+   [
+    3,
+    6,
+    4,
+    "irr",
+    3
+   ]
+  ],
+  "n_tri": 12,
+  "stop": "PASS"
+ },
+ {
+  "hash": "6cb696cc92b9",
+  "weights": [
+   2,
+   2,
+   1,
+   2,
+   1
+  ],
+  "d": 8,
+  "hodge": [
+   2,
+   86
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6cb696cc92b9",
+  "weights": [
+   2,
+   2,
+   1,
+   2,
+   1
+  ],
+  "d": 8,
+  "hodge": [
+   2,
+   86
+  ],
+  "O7": "x3",
+  "room": 74.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [
+   [
+    2,
+    5,
+    1,
+    "irr",
+    3
+   ],
+   [
+    2,
+    6,
+    1,
+    "irr",
+    3
+   ],
+   [
+    2,
+    1,
+    5,
+    "irr",
+    3
+   ],
+   [
+    2,
+    6,
+    5,
+    "irr",
+    3
+   ],
+   [
+    2,
+    1,
+    6,
+    "irr",
+    3
+   ],
+   [
+    2,
+    5,
+    6,
+    "irr",
+    3
+   ],
+   [
+    3,
+    5,
+    1,
+    "irr",
+    3
+   ],
+   [
+    3,
+    6,
+    1,
+    "irr",
+    3
+   ],
+   [
+    3,
+    1,
+    5,
+    "irr",
+    3
+   ],
+   [
+    3,
+    6,
+    5,
+    "irr",
+    3
+   ]
+  ],
+  "n_tri": 12,
+  "stop": "PASS"
+ },
+ {
+  "hash": "6cb696cc92b9",
+  "weights": [
+   2,
+   2,
+   1,
+   2,
+   1
+  ],
+  "d": 8,
+  "hodge": [
+   2,
+   86
+  ],
+  "O7": "x4",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "cf68feac3fd2",
+  "weights": [
+   2,
+   6,
+   1,
+   2,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   2,
+   128
+  ],
+  "O7": "x0",
+  "room": 43.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [
+   [
+    2,
+    6,
+    4,
+    "irr",
+    2
+   ],
+   [
+    2,
+    4,
+    6,
+    "irr",
+    2
+   ],
+   [
+    3,
+    6,
+    4,
+    "irr",
+    2
+   ],
+   [
+    3,
+    4,
+    6,
+    "irr",
+    2
+   ]
+  ],
+  "n_tri": 4,
+  "stop": "PASS"
+ },
+ {
+  "hash": "cf68feac3fd2",
+  "weights": [
+   2,
+   6,
+   1,
+   2,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   2,
+   128
+  ],
+  "O7": "x1",
+  "room": 849.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [
+   [
+    1,
+    4,
+    2,
+    "irr",
+    2
+   ],
+   [
+    1,
+    6,
+    2,
+    "irr",
+    2
+   ],
+   [
+    1,
+    4,
+    3,
+    "irr",
+    2
+   ],
+   [
+    1,
+    6,
+    3,
+    "irr",
+    2
+   ],
+   [
+    1,
+    2,
+    4,
+    "irr",
+    5
+   ],
+   [
+    1,
+    3,
+    4,
+    "irr",
+    5
+   ],
+   [
+    1,
+    6,
+    4,
+    "irr",
+    5
+   ],
+   [
+    1,
+    2,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    3,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    4,
+    6,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 42,
+  "stop": "PASS"
+ },
+ {
+  "hash": "cf68feac3fd2",
+  "weights": [
+   2,
+   6,
+   1,
+   2,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   2,
+   128
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "cf68feac3fd2",
+  "weights": [
+   2,
+   6,
+   1,
+   2,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   2,
+   128
+  ],
+  "O7": "x3",
+  "room": 43.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [
+   [
+    2,
+    6,
+    1,
+    "irr",
+    2
+   ],
+   [
+    2,
+    1,
+    6,
+    "irr",
+    2
+   ],
+   [
+    3,
+    6,
+    1,
+    "irr",
+    2
+   ],
+   [
+    3,
+    1,
+    6,
+    "irr",
+    2
+   ]
+  ],
+  "n_tri": 4,
+  "stop": "PASS"
+ },
+ {
+  "hash": "cf68feac3fd2",
+  "weights": [
+   2,
+   6,
+   1,
+   2,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   2,
+   128
+  ],
+  "O7": "x4",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dc40af8a512e",
+  "weights": [
+   2,
+   2,
+   1,
+   7,
+   2
+  ],
+  "d": 14,
+  "hodge": [
+   2,
+   122
+  ],
+  "O7": "x0",
+  "room": 26.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dc40af8a512e",
+  "weights": [
+   2,
+   2,
+   1,
+   7,
+   2
+  ],
+  "d": 14,
+  "hodge": [
+   2,
+   122
+  ],
+  "O7": "x1",
+  "room": 26.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dc40af8a512e",
+  "weights": [
+   2,
+   2,
+   1,
+   7,
+   2
+  ],
+  "d": 14,
+  "hodge": [
+   2,
+   122
+  ],
+  "O7": "x2",
+  "room": 66.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dc40af8a512e",
+  "weights": [
+   2,
+   2,
+   1,
+   7,
+   2
+  ],
+  "d": 14,
+  "hodge": [
+   2,
+   122
+  ],
+  "O7": "x3",
+  "room": 504.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dc40af8a512e",
+  "weights": [
+   2,
+   2,
+   1,
+   7,
+   2
+  ],
+  "d": 14,
+  "hodge": [
+   2,
+   122
+  ],
+  "O7": "x4",
+  "room": 26.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "02ae27913f16",
+  "weights": [
+   3,
+   3,
+   1,
+   5,
+   3
+  ],
+  "d": 15,
+  "hodge": [
+   3,
+   75
+  ],
+  "O7": "x0",
+  "room": 33.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "02ae27913f16",
+  "weights": [
+   3,
+   3,
+   1,
+   5,
+   3
+  ],
+  "d": 15,
+  "hodge": [
+   3,
+   75
+  ],
+  "O7": "x1",
+  "room": 33.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "02ae27913f16",
+  "weights": [
+   3,
+   3,
+   1,
+   5,
+   3
+  ],
+  "d": 15,
+  "hodge": [
+   3,
+   75
+  ],
+  "O7": "x2",
+  "room": 66.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "02ae27913f16",
+  "weights": [
+   3,
+   3,
+   1,
+   5,
+   3
+  ],
+  "d": 15,
+  "hodge": [
+   3,
+   75
+  ],
+  "O7": "x4",
+  "room": 33.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "1e3c4c1b933b",
+  "weights": [
+   2,
+   2,
+   3,
+   1,
+   8
+  ],
+  "d": 16,
+  "hodge": [
+   3,
+   103
+  ],
+  "O7": "x0",
+  "room": 16.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "1e3c4c1b933b",
+  "weights": [
+   2,
+   2,
+   3,
+   1,
+   8
+  ],
+  "d": 16,
+  "hodge": [
+   3,
+   103
+  ],
+  "O7": "x1",
+  "room": 16.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "1e3c4c1b933b",
+  "weights": [
+   2,
+   2,
+   3,
+   1,
+   8
+  ],
+  "d": 16,
+  "hodge": [
+   3,
+   103
+  ],
+  "O7": "x4",
+  "room": 670.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [
+   [
+    2,
+    7,
+    5,
+    "irr",
+    3
+   ],
+   [
+    2,
+    3,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    5,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    7,
+    5,
+    "irr",
+    3
+   ],
+   [
+    4,
+    3,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    5,
+    7,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 6,
+  "stop": "PASS"
+ },
+ {
+  "hash": "3faee73b4535",
+  "weights": [
+   3,
+   6,
+   1,
+   1,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   3,
+   165
+  ],
+  "O7": "x0",
+  "room": 159.0,
+  "nontoric": 1,
+  "clusters": [
+   6
+  ],
+  "nspin": 4,
+  "triangles": [
+   [
+    2,
+    3,
+    5,
+    "irr",
+    15
+   ],
+   [
+    2,
+    4,
+    5,
+    "irr",
+    15
+   ],
+   [
+    3,
+    2,
+    5,
+    "irr",
+    15
+   ],
+   [
+    3,
+    4,
+    5,
+    "irr",
+    15
+   ],
+   [
+    4,
+    2,
+    5,
+    "irr",
+    15
+   ],
+   [
+    4,
+    3,
+    5,
+    "irr",
+    15
+   ]
+  ],
+  "n_tri": 6,
+  "stop": "PASS"
+ },
+ {
+  "hash": "3faee73b4535",
+  "weights": [
+   3,
+   6,
+   1,
+   1,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   3,
+   165
+  ],
+  "O7": "x1",
+  "room": 1128.0,
+  "nontoric": 1,
+  "clusters": [
+   6
+  ],
+  "nspin": 4,
+  "triangles": [
+   [
+    1,
+    3,
+    2,
+    "irr",
+    5
+   ],
+   [
+    1,
+    4,
+    2,
+    "irr",
+    5
+   ],
+   [
+    1,
+    2,
+    3,
+    "irr",
+    5
+   ],
+   [
+    1,
+    4,
+    3,
+    "irr",
+    5
+   ],
+   [
+    1,
+    2,
+    4,
+    "irr",
+    5
+   ],
+   [
+    1,
+    3,
+    4,
+    "irr",
+    5
+   ],
+   [
+    2,
+    3,
+    1,
+    "irr",
+    5
+   ],
+   [
+    2,
+    4,
+    1,
+    "irr",
+    5
+   ],
+   [
+    3,
+    2,
+    1,
+    "irr",
+    5
+   ],
+   [
+    3,
+    4,
+    1,
+    "irr",
+    5
+   ]
+  ],
+  "n_tri": 12,
+  "stop": "PASS"
+ },
+ {
+  "hash": "3faee73b4535",
+  "weights": [
+   3,
+   6,
+   1,
+   1,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   3,
+   165
+  ],
+  "O7": "x2",
+  "room": 9.0,
+  "nontoric": 1,
+  "clusters": [
+   6
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "3faee73b4535",
+  "weights": [
+   3,
+   6,
+   1,
+   1,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   3,
+   165
+  ],
+  "O7": "x3",
+  "room": 9.0,
+  "nontoric": 1,
+  "clusters": [
+   6
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "3faee73b4535",
+  "weights": [
+   3,
+   6,
+   1,
+   1,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   3,
+   165
+  ],
+  "O7": "x4",
+  "room": 9.0,
+  "nontoric": 1,
+  "clusters": [
+   6
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "807317c55cf6",
+  "weights": [
+   3,
+   2,
+   1,
+   10,
+   4
+  ],
+  "d": 20,
+  "hodge": [
+   3,
+   99
+  ],
+  "O7": "x0",
+  "room": 16.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "807317c55cf6",
+  "weights": [
+   3,
+   2,
+   1,
+   10,
+   4
+  ],
+  "d": 20,
+  "hodge": [
+   3,
+   99
+  ],
+  "O7": "x2",
+  "room": 3.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "807317c55cf6",
+  "weights": [
+   3,
+   2,
+   1,
+   10,
+   4
+  ],
+  "d": 20,
+  "hodge": [
+   3,
+   99
+  ],
+  "O7": "x3",
+  "room": 653.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "bea3ff3e15b2",
+  "weights": [
+   3,
+   1,
+   2,
+   2,
+   2
+  ],
+  "d": 10,
+  "hodge": [
+   3,
+   75
+  ],
+  "O7": "x2",
+  "room": 33.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "bea3ff3e15b2",
+  "weights": [
+   3,
+   1,
+   2,
+   2,
+   2
+  ],
+  "d": 10,
+  "hodge": [
+   3,
+   75
+  ],
+  "O7": "x3",
+  "room": 33.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "bea3ff3e15b2",
+  "weights": [
+   3,
+   1,
+   2,
+   2,
+   2
+  ],
+  "d": 10,
+  "hodge": [
+   3,
+   75
+  ],
+  "O7": "x4",
+  "room": 33.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dacadb65cc26",
+  "weights": [
+   5,
+   2,
+   1,
+   3,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   3,
+   105
+  ],
+  "O7": "x0",
+  "room": 401.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dacadb65cc26",
+  "weights": [
+   5,
+   2,
+   1,
+   3,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   3,
+   105
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dacadb65cc26",
+  "weights": [
+   5,
+   2,
+   1,
+   3,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   3,
+   105
+  ],
+  "O7": "x3",
+  "room": 84.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dacadb65cc26",
+  "weights": [
+   5,
+   2,
+   1,
+   3,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   3,
+   105
+  ],
+  "O7": "x4",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "346b9e8529d1",
+  "weights": [
+   3,
+   3,
+   1,
+   1,
+   1
+  ],
+  "d": 9,
+  "hodge": [
+   4,
+   112
+  ],
+  "O7": "x0",
+  "room": 225.0,
+  "nontoric": 2,
+  "clusters": [
+   6
+  ],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "346b9e8529d1",
+  "weights": [
+   3,
+   3,
+   1,
+   1,
+   1
+  ],
+  "d": 9,
+  "hodge": [
+   4,
+   112
+  ],
+  "O7": "x1",
+  "room": 225.0,
+  "nontoric": 2,
+  "clusters": [
+   6
+  ],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "346b9e8529d1",
+  "weights": [
+   3,
+   3,
+   1,
+   1,
+   1
+  ],
+  "d": 9,
+  "hodge": [
+   4,
+   112
+  ],
+  "O7": "x2",
+  "room": 9.0,
+  "nontoric": 2,
+  "clusters": [
+   6
+  ],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "346b9e8529d1",
+  "weights": [
+   3,
+   3,
+   1,
+   1,
+   1
+  ],
+  "d": 9,
+  "hodge": [
+   4,
+   112
+  ],
+  "O7": "x3",
+  "room": 9.0,
+  "nontoric": 2,
+  "clusters": [
+   6
+  ],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "346b9e8529d1",
+  "weights": [
+   3,
+   3,
+   1,
+   1,
+   1
+  ],
+  "d": 9,
+  "hodge": [
+   4,
+   112
+  ],
+  "O7": "x4",
+  "room": 9.0,
+  "nontoric": 2,
+  "clusters": [
+   6
+  ],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "74b9039204c7",
+  "weights": [
+   1,
+   8,
+   1,
+   4,
+   2
+  ],
+  "d": 16,
+  "hodge": [
+   4,
+   148
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 1,
+  "clusters": [
+   7
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "74b9039204c7",
+  "weights": [
+   1,
+   8,
+   1,
+   4,
+   2
+  ],
+  "d": 16,
+  "hodge": [
+   4,
+   148
+  ],
+  "O7": "x1",
+  "room": 1004.0,
+  "nontoric": 1,
+  "clusters": [
+   7
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    1,
+    2,
+    3,
+    "irr",
+    3
+   ],
+   [
+    1,
+    6,
+    3,
+    "irr",
+    3
+   ],
+   [
+    2,
+    1,
+    3,
+    "irr",
+    7
+   ],
+   [
+    2,
+    4,
+    3,
+    "irr",
+    7
+   ],
+   [
+    3,
+    2,
+    1,
+    "irr",
+    3
+   ],
+   [
+    3,
+    6,
+    1,
+    "irr",
+    3
+   ],
+   [
+    3,
+    1,
+    2,
+    "irr",
+    7
+   ],
+   [
+    3,
+    4,
+    2,
+    "irr",
+    7
+   ],
+   [
+    3,
+    2,
+    4,
+    "irr",
+    3
+   ],
+   [
+    3,
+    6,
+    4,
+    "irr",
+    3
+   ]
+  ],
+  "n_tri": 16,
+  "stop": "PASS"
+ },
+ {
+  "hash": "74b9039204c7",
+  "weights": [
+   1,
+   8,
+   1,
+   4,
+   2
+  ],
+  "d": 16,
+  "hodge": [
+   4,
+   148
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 1,
+  "clusters": [
+   7
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "74b9039204c7",
+  "weights": [
+   1,
+   8,
+   1,
+   4,
+   2
+  ],
+  "d": 16,
+  "hodge": [
+   4,
+   148
+  ],
+  "O7": "x3",
+  "room": 142.0,
+  "nontoric": 1,
+  "clusters": [
+   7
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    1,
+    2,
+    5,
+    "irr",
+    9
+   ],
+   [
+    1,
+    6,
+    5,
+    "irr",
+    9
+   ],
+   [
+    4,
+    2,
+    5,
+    "irr",
+    9
+   ],
+   [
+    4,
+    6,
+    5,
+    "irr",
+    9
+   ],
+   [
+    6,
+    1,
+    5,
+    "P1s",
+    4
+   ],
+   [
+    6,
+    4,
+    5,
+    "P1s",
+    4
+   ]
+  ],
+  "n_tri": 6,
+  "stop": "PASS"
+ },
+ {
+  "hash": "74b9039204c7",
+  "weights": [
+   1,
+   8,
+   1,
+   4,
+   2
+  ],
+  "d": 16,
+  "hodge": [
+   4,
+   148
+  ],
+  "O7": "x4",
+  "room": 12.0,
+  "nontoric": 1,
+  "clusters": [
+   7
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a79b896f499d",
+  "weights": [
+   3,
+   2,
+   3,
+   2,
+   10
+  ],
+  "d": 20,
+  "hodge": [
+   4,
+   70
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a79b896f499d",
+  "weights": [
+   3,
+   2,
+   3,
+   2,
+   10
+  ],
+  "d": 20,
+  "hodge": [
+   4,
+   70
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a79b896f499d",
+  "weights": [
+   3,
+   2,
+   3,
+   2,
+   10
+  ],
+  "d": 20,
+  "hodge": [
+   4,
+   70
+  ],
+  "O7": "x4",
+  "room": 356.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 7,
+  "triangles": [
+   [
+    3,
+    5,
+    8,
+    "irr",
+    4
+   ],
+   [
+    3,
+    7,
+    8,
+    "irr",
+    4
+   ],
+   [
+    4,
+    5,
+    8,
+    "irr",
+    4
+   ],
+   [
+    4,
+    7,
+    8,
+    "irr",
+    4
+   ],
+   [
+    5,
+    2,
+    6,
+    "P1s",
+    6
+   ],
+   [
+    5,
+    3,
+    6,
+    "P1s",
+    6
+   ],
+   [
+    5,
+    4,
+    6,
+    "P1s",
+    6
+   ],
+   [
+    5,
+    3,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    4,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    2,
+    5,
+    "P1s",
+    6
+   ]
+  ],
+  "n_tri": 24,
+  "stop": "PASS"
+ },
+ {
+  "hash": "dc3a7487cc99",
+  "weights": [
+   5,
+   2,
+   3,
+   1,
+   11
+  ],
+  "d": 22,
+  "hodge": [
+   4,
+   102
+  ],
+  "O7": "x0",
+  "room": 74.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dc3a7487cc99",
+  "weights": [
+   5,
+   2,
+   3,
+   1,
+   11
+  ],
+  "d": 22,
+  "hodge": [
+   4,
+   102
+  ],
+  "O7": "x4",
+  "room": 691.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "248b641ee7e1",
+  "weights": [
+   2,
+   14,
+   5,
+   3,
+   4
+  ],
+  "d": 28,
+  "hodge": [
+   5,
+   57
+  ],
+  "O7": "x0",
+  "room": -11.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "248b641ee7e1",
+  "weights": [
+   2,
+   14,
+   5,
+   3,
+   4
+  ],
+  "d": 28,
+  "hodge": [
+   5,
+   57
+  ],
+  "O7": "x1",
+  "room": 357.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "4463433054e9",
+  "weights": [
+   6,
+   1,
+   3,
+   1,
+   2
+  ],
+  "d": 13,
+  "hodge": [
+   5,
+   117
+  ],
+  "O7": "x0",
+  "room": 618.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "4463433054e9",
+  "weights": [
+   6,
+   1,
+   3,
+   1,
+   2
+  ],
+  "d": 13,
+  "hodge": [
+   5,
+   117
+  ],
+  "O7": "x4",
+  "room": 12.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "61bcebd43baa",
+  "weights": [
+   5,
+   1,
+   4,
+   5,
+   1
+  ],
+  "d": 16,
+  "hodge": [
+   5,
+   101
+  ],
+  "O7": "x2",
+  "room": 18.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 8,
+  "triangles": [
+   [
+    5,
+    2,
+    6,
+    "P1s",
+    3
+   ],
+   [
+    5,
+    7,
+    6,
+    "P1s",
+    3
+   ],
+   [
+    5,
+    6,
+    7,
+    "P1s",
+    3
+   ],
+   [
+    6,
+    2,
+    5,
+    "P1s",
+    3
+   ],
+   [
+    6,
+    7,
+    5,
+    "P1s",
+    3
+   ],
+   [
+    6,
+    2,
+    9,
+    "P1s",
+    3
+   ],
+   [
+    6,
+    7,
+    9,
+    "P1s",
+    3
+   ],
+   [
+    7,
+    6,
+    5,
+    "P1s",
+    3
+   ],
+   [
+    7,
+    6,
+    9,
+    "P1s",
+    3
+   ],
+   [
+    9,
+    2,
+    6,
+    "P1s",
+    3
+   ]
+  ],
+  "n_tri": 12,
+  "stop": "PASS"
+ },
+ {
+  "hash": "7afc6d0fd35e",
+  "weights": [
+   3,
+   1,
+   6,
+   4,
+   2
+  ],
+  "d": 16,
+  "hodge": [
+   5,
+   73
+  ],
+  "O7": "x2",
+  "room": 198.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [
+   [
+    1,
+    8,
+    2,
+    "irr",
+    2
+   ],
+   [
+    3,
+    2,
+    8,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "7afc6d0fd35e",
+  "weights": [
+   3,
+   1,
+   6,
+   4,
+   2
+  ],
+  "d": 16,
+  "hodge": [
+   5,
+   73
+  ],
+  "O7": "x4",
+  "room": -8.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "92e61192231e",
+  "weights": [
+   3,
+   3,
+   1,
+   4,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   5,
+   89
+  ],
+  "O7": "x0",
+  "room": 81.0,
+  "nontoric": 3,
+  "clusters": [
+   6
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "92e61192231e",
+  "weights": [
+   3,
+   3,
+   1,
+   4,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   5,
+   89
+  ],
+  "O7": "x1",
+  "room": 81.0,
+  "nontoric": 3,
+  "clusters": [
+   6
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "92e61192231e",
+  "weights": [
+   3,
+   3,
+   1,
+   4,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   5,
+   89
+  ],
+  "O7": "x2",
+  "room": -1.0,
+  "nontoric": 3,
+  "stop": "room"
+ },
+ {
+  "hash": "92e61192231e",
+  "weights": [
+   3,
+   3,
+   1,
+   4,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   5,
+   89
+  ],
+  "O7": "x4",
+  "room": -1.0,
+  "nontoric": 3,
+  "stop": "room"
+ },
+ {
+  "hash": "96ed57f80e27",
+  "weights": [
+   3,
+   4,
+   1,
+   4,
+   4
+  ],
+  "d": 16,
+  "hodge": [
+   5,
+   65
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "96ed57f80e27",
+  "weights": [
+   3,
+   4,
+   1,
+   4,
+   4
+  ],
+  "d": 16,
+  "hodge": [
+   5,
+   65
+  ],
+  "O7": "x1",
+  "room": 50.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "96ed57f80e27",
+  "weights": [
+   3,
+   4,
+   1,
+   4,
+   4
+  ],
+  "d": 16,
+  "hodge": [
+   5,
+   65
+  ],
+  "O7": "x2",
+  "room": 38.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "96ed57f80e27",
+  "weights": [
+   3,
+   4,
+   1,
+   4,
+   4
+  ],
+  "d": 16,
+  "hodge": [
+   5,
+   65
+  ],
+  "O7": "x3",
+  "room": 50.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "96ed57f80e27",
+  "weights": [
+   3,
+   4,
+   1,
+   4,
+   4
+  ],
+  "d": 16,
+  "hodge": [
+   5,
+   65
+  ],
+  "O7": "x4",
+  "room": 50.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a1d448191074",
+  "weights": [
+   4,
+   6,
+   3,
+   3,
+   2
+  ],
+  "d": 18,
+  "hodge": [
+   5,
+   53
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 8,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a1d448191074",
+  "weights": [
+   4,
+   6,
+   3,
+   3,
+   2
+  ],
+  "d": 18,
+  "hodge": [
+   5,
+   53
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 8,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a1d448191074",
+  "weights": [
+   4,
+   6,
+   3,
+   3,
+   2
+  ],
+  "d": 18,
+  "hodge": [
+   5,
+   53
+  ],
+  "O7": "x3",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 8,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a947ffb550ba",
+  "weights": [
+   1,
+   6,
+   1,
+   8,
+   2
+  ],
+  "d": 18,
+  "hodge": [
+   5,
+   161
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 8,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a947ffb550ba",
+  "weights": [
+   1,
+   6,
+   1,
+   8,
+   2
+  ],
+  "d": 18,
+  "hodge": [
+   5,
+   161
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 8,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a947ffb550ba",
+  "weights": [
+   1,
+   6,
+   1,
+   8,
+   2
+  ],
+  "d": 18,
+  "hodge": [
+   5,
+   161
+  ],
+  "O7": "x3",
+  "room": 762.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 8,
+  "triangles": [
+   [
+    1,
+    3,
+    2,
+    "irr",
+    4
+   ],
+   [
+    1,
+    7,
+    2,
+    "irr",
+    4
+   ],
+   [
+    1,
+    9,
+    2,
+    "irr",
+    4
+   ],
+   [
+    1,
+    2,
+    3,
+    "irr",
+    9
+   ],
+   [
+    1,
+    4,
+    3,
+    "irr",
+    9
+   ],
+   [
+    1,
+    9,
+    3,
+    "irr",
+    9
+   ],
+   [
+    1,
+    3,
+    4,
+    "irr",
+    4
+   ],
+   [
+    1,
+    7,
+    4,
+    "irr",
+    4
+   ],
+   [
+    1,
+    9,
+    4,
+    "irr",
+    4
+   ],
+   [
+    1,
+    2,
+    7,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 38,
+  "stop": "PASS"
+ },
+ {
+  "hash": "b57fdcc3a073",
+  "weights": [
+   6,
+   1,
+   4,
+   1,
+   1
+  ],
+  "d": 13,
+  "hodge": [
+   5,
+   173
+  ],
+  "O7": "x0",
+  "room": 917.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [
+   [
+    1,
+    9,
+    5,
+    "irr",
+    6
+   ],
+   [
+    3,
+    9,
+    5,
+    "irr",
+    6
+   ],
+   [
+    4,
+    9,
+    5,
+    "irr",
+    6
+   ]
+  ],
+  "n_tri": 3,
+  "stop": "PASS"
+ },
+ {
+  "hash": "eb1140c26889",
+  "weights": [
+   4,
+   4,
+   1,
+   2,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   5,
+   101
+  ],
+  "O7": "x0",
+  "room": 201.0,
+  "nontoric": 2,
+  "clusters": [
+   7
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    2,
+    4,
+    5,
+    "irr",
+    4
+   ],
+   [
+    2,
+    6,
+    5,
+    "irr",
+    4
+   ],
+   [
+    3,
+    4,
+    5,
+    "irr",
+    4
+   ],
+   [
+    3,
+    6,
+    5,
+    "irr",
+    4
+   ],
+   [
+    4,
+    2,
+    5,
+    "irr",
+    10
+   ],
+   [
+    4,
+    3,
+    5,
+    "irr",
+    10
+   ],
+   [
+    6,
+    2,
+    5,
+    "P1s",
+    3
+   ],
+   [
+    6,
+    3,
+    5,
+    "P1s",
+    3
+   ]
+  ],
+  "n_tri": 8,
+  "stop": "PASS"
+ },
+ {
+  "hash": "eb1140c26889",
+  "weights": [
+   4,
+   4,
+   1,
+   2,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   5,
+   101
+  ],
+  "O7": "x1",
+  "room": 201.0,
+  "nontoric": 2,
+  "clusters": [
+   7
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    2,
+    4,
+    1,
+    "irr",
+    4
+   ],
+   [
+    2,
+    6,
+    1,
+    "irr",
+    4
+   ],
+   [
+    3,
+    4,
+    1,
+    "irr",
+    4
+   ],
+   [
+    3,
+    6,
+    1,
+    "irr",
+    4
+   ],
+   [
+    4,
+    2,
+    1,
+    "irr",
+    10
+   ],
+   [
+    4,
+    3,
+    1,
+    "irr",
+    10
+   ],
+   [
+    6,
+    2,
+    1,
+    "P1s",
+    3
+   ],
+   [
+    6,
+    3,
+    1,
+    "P1s",
+    3
+   ]
+  ],
+  "n_tri": 8,
+  "stop": "PASS"
+ },
+ {
+  "hash": "eb1140c26889",
+  "weights": [
+   4,
+   4,
+   1,
+   2,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   5,
+   101
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 2,
+  "clusters": [
+   7
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "eb1140c26889",
+  "weights": [
+   4,
+   4,
+   1,
+   2,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   5,
+   101
+  ],
+  "O7": "x3",
+  "room": 12.0,
+  "nontoric": 2,
+  "clusters": [
+   7
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "eb1140c26889",
+  "weights": [
+   4,
+   4,
+   1,
+   2,
+   1
+  ],
+  "d": 12,
+  "hodge": [
+   5,
+   101
+  ],
+  "O7": "x4",
+  "room": 6.0,
+  "nontoric": 2,
+  "clusters": [
+   7
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "0beb0afc4ba4",
+  "weights": [
+   4,
+   4,
+   1,
+   12,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   6,
+   90
+  ],
+  "O7": "x0",
+  "room": 26.0,
+  "nontoric": 1,
+  "clusters": [
+   9
+  ],
+  "nspin": 7,
+  "triangles": [
+   [
+    2,
+    6,
+    4,
+    "irr",
+    2
+   ],
+   [
+    2,
+    4,
+    6,
+    "irr",
+    2
+   ],
+   [
+    2,
+    5,
+    6,
+    "irr",
+    2
+   ],
+   [
+    6,
+    5,
+    2,
+    "irr",
+    2
+   ],
+   [
+    6,
+    2,
+    5,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    7,
+    5,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    5,
+    7,
+    "irr",
+    2
+   ],
+   [
+    7,
+    6,
+    5,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    8,
+    5,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    5,
+    6,
+    "irr",
+    2
+   ]
+  ],
+  "n_tri": 11,
+  "stop": "PASS"
+ },
+ {
+  "hash": "0beb0afc4ba4",
+  "weights": [
+   4,
+   4,
+   1,
+   12,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   6,
+   90
+  ],
+  "O7": "x1",
+  "room": 26.0,
+  "nontoric": 1,
+  "clusters": [
+   9
+  ],
+  "nspin": 7,
+  "triangles": [
+   [
+    2,
+    6,
+    4,
+    "irr",
+    2
+   ],
+   [
+    2,
+    1,
+    6,
+    "irr",
+    2
+   ],
+   [
+    2,
+    4,
+    6,
+    "irr",
+    2
+   ],
+   [
+    6,
+    2,
+    1,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    7,
+    1,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    1,
+    2,
+    "irr",
+    2
+   ],
+   [
+    6,
+    1,
+    7,
+    "irr",
+    2
+   ],
+   [
+    7,
+    6,
+    1,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    8,
+    1,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    1,
+    6,
+    "irr",
+    2
+   ]
+  ],
+  "n_tri": 11,
+  "stop": "PASS"
+ },
+ {
+  "hash": "0beb0afc4ba4",
+  "weights": [
+   4,
+   4,
+   1,
+   12,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   6,
+   90
+  ],
+  "O7": "x2",
+  "room": 17.0,
+  "nontoric": 1,
+  "clusters": [
+   9
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "0beb0afc4ba4",
+  "weights": [
+   4,
+   4,
+   1,
+   12,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   6,
+   90
+  ],
+  "O7": "x3",
+  "room": 570.0,
+  "nontoric": 1,
+  "clusters": [
+   9
+  ],
+  "nspin": 7,
+  "triangles": [
+   [
+    1,
+    5,
+    3,
+    "irr",
+    2
+   ],
+   [
+    1,
+    8,
+    3,
+    "irr",
+    2
+   ],
+   [
+    1,
+    2,
+    5,
+    "irr",
+    3
+   ],
+   [
+    1,
+    3,
+    5,
+    "irr",
+    3
+   ],
+   [
+    1,
+    6,
+    5,
+    "irr",
+    3
+   ],
+   [
+    1,
+    7,
+    5,
+    "irr",
+    3
+   ],
+   [
+    1,
+    8,
+    5,
+    "irr",
+    3
+   ],
+   [
+    1,
+    2,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    5,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    7,
+    6,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 70,
+  "stop": "PASS"
+ },
+ {
+  "hash": "0beb0afc4ba4",
+  "weights": [
+   4,
+   4,
+   1,
+   12,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   6,
+   90
+  ],
+  "O7": "x4",
+  "room": 6.0,
+  "nontoric": 1,
+  "clusters": [
+   9
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2321dced3086",
+  "weights": [
+   7,
+   3,
+   3,
+   3,
+   8
+  ],
+  "d": 24,
+  "hodge": [
+   6,
+   90
+  ],
+  "O7": "x1",
+  "room": 9.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2321dced3086",
+  "weights": [
+   7,
+   3,
+   3,
+   3,
+   8
+  ],
+  "d": 24,
+  "hodge": [
+   6,
+   90
+  ],
+  "O7": "x2",
+  "room": 9.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2321dced3086",
+  "weights": [
+   7,
+   3,
+   3,
+   3,
+   8
+  ],
+  "d": 24,
+  "hodge": [
+   6,
+   90
+  ],
+  "O7": "x3",
+  "room": 9.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2f7efb04486f",
+  "weights": [
+   2,
+   2,
+   3,
+   7,
+   2
+  ],
+  "d": 16,
+  "hodge": [
+   6,
+   90
+  ],
+  "O7": "x0",
+  "room": 9.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2f7efb04486f",
+  "weights": [
+   2,
+   2,
+   3,
+   7,
+   2
+  ],
+  "d": 16,
+  "hodge": [
+   6,
+   90
+  ],
+  "O7": "x1",
+  "room": 9.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2f7efb04486f",
+  "weights": [
+   2,
+   2,
+   3,
+   7,
+   2
+  ],
+  "d": 16,
+  "hodge": [
+   6,
+   90
+  ],
+  "O7": "x4",
+  "room": 9.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "7438c2a81bed",
+  "weights": [
+   9,
+   2,
+   2,
+   2,
+   5
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   120
+  ],
+  "O7": "x0",
+  "room": 77.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "7438c2a81bed",
+  "weights": [
+   9,
+   2,
+   2,
+   2,
+   5
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   120
+  ],
+  "O7": "x1",
+  "room": 9.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "7438c2a81bed",
+  "weights": [
+   9,
+   2,
+   2,
+   2,
+   5
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   120
+  ],
+  "O7": "x2",
+  "room": 9.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "7438c2a81bed",
+  "weights": [
+   9,
+   2,
+   2,
+   2,
+   5
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   120
+  ],
+  "O7": "x3",
+  "room": 9.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "7438c2a81bed",
+  "weights": [
+   9,
+   2,
+   2,
+   2,
+   5
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   120
+  ],
+  "O7": "x4",
+  "room": -4.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "86fd99c9f3c5",
+  "weights": [
+   2,
+   2,
+   1,
+   10,
+   5
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   120
+  ],
+  "O7": "x0",
+  "room": 9.0,
+  "nontoric": 2,
+  "clusters": [
+   7,
+   8
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    2,
+    5,
+    6,
+    "irr",
+    4
+   ]
+  ],
+  "n_tri": 1,
+  "stop": "PASS"
+ },
+ {
+  "hash": "86fd99c9f3c5",
+  "weights": [
+   2,
+   2,
+   1,
+   10,
+   5
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   120
+  ],
+  "O7": "x1",
+  "room": 9.0,
+  "nontoric": 2,
+  "clusters": [
+   7,
+   8
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    2,
+    1,
+    6,
+    "irr",
+    4
+   ]
+  ],
+  "n_tri": 1,
+  "stop": "PASS"
+ },
+ {
+  "hash": "86fd99c9f3c5",
+  "weights": [
+   2,
+   2,
+   1,
+   10,
+   5
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   120
+  ],
+  "O7": "x2",
+  "room": -11.0,
+  "nontoric": 2,
+  "stop": "room"
+ },
+ {
+  "hash": "86fd99c9f3c5",
+  "weights": [
+   2,
+   2,
+   1,
+   10,
+   5
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   120
+  ],
+  "O7": "x3",
+  "room": 787.0,
+  "nontoric": 2,
+  "clusters": [
+   7,
+   8
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    1,
+    5,
+    3,
+    "irr",
+    4
+   ],
+   [
+    1,
+    6,
+    3,
+    "irr",
+    4
+   ],
+   [
+    1,
+    2,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    3,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    5,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    1,
+    6,
+    "irr",
+    4
+   ],
+   [
+    2,
+    5,
+    6,
+    "irr",
+    4
+   ],
+   [
+    3,
+    5,
+    1,
+    "irr",
+    4
+   ],
+   [
+    3,
+    6,
+    1,
+    "irr",
+    4
+   ],
+   [
+    3,
+    1,
+    5,
+    "irr",
+    4
+   ]
+  ],
+  "n_tri": 28,
+  "stop": "PASS"
+ },
+ {
+  "hash": "86fd99c9f3c5",
+  "weights": [
+   2,
+   2,
+   1,
+   10,
+   5
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   120
+  ],
+  "O7": "x4",
+  "room": 77.0,
+  "nontoric": 2,
+  "clusters": [
+   7,
+   8
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    1,
+    2,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    5,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    1,
+    4,
+    "irr",
+    4
+   ],
+   [
+    2,
+    5,
+    4,
+    "irr",
+    4
+   ],
+   [
+    2,
+    6,
+    4,
+    "irr",
+    4
+   ],
+   [
+    2,
+    1,
+    6,
+    "irr",
+    4
+   ],
+   [
+    2,
+    4,
+    6,
+    "irr",
+    4
+   ],
+   [
+    2,
+    5,
+    6,
+    "irr",
+    4
+   ],
+   [
+    5,
+    1,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    2,
+    6,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 16,
+  "stop": "PASS"
+ },
+ {
+  "hash": "a4eddd18c82d",
+  "weights": [
+   5,
+   5,
+   3,
+   5,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   48
+  ],
+  "O7": "x0",
+  "room": 33.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a4eddd18c82d",
+  "weights": [
+   5,
+   5,
+   3,
+   5,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   48
+  ],
+  "O7": "x1",
+  "room": 33.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a4eddd18c82d",
+  "weights": [
+   5,
+   5,
+   3,
+   5,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   48
+  ],
+  "O7": "x2",
+  "room": 17.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a4eddd18c82d",
+  "weights": [
+   5,
+   5,
+   3,
+   5,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   48
+  ],
+  "O7": "x3",
+  "room": 33.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a4eddd18c82d",
+  "weights": [
+   5,
+   5,
+   3,
+   5,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   6,
+   48
+  ],
+  "O7": "x4",
+  "room": 38.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dca682622912",
+  "weights": [
+   5,
+   4,
+   1,
+   12,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   6,
+   102
+  ],
+  "O7": "x0",
+  "room": 43.0,
+  "nontoric": 1,
+  "clusters": [
+   9
+  ],
+  "nspin": 2,
+  "triangles": [
+   [
+    4,
+    2,
+    8,
+    "irr",
+    2
+   ]
+  ],
+  "n_tri": 1,
+  "stop": "PASS"
+ },
+ {
+  "hash": "dca682622912",
+  "weights": [
+   5,
+   4,
+   1,
+   12,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   6,
+   102
+  ],
+  "O7": "x2",
+  "room": -4.0,
+  "nontoric": 1,
+  "stop": "room"
+ },
+ {
+  "hash": "dca682622912",
+  "weights": [
+   5,
+   4,
+   1,
+   12,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   6,
+   102
+  ],
+  "O7": "x3",
+  "room": 677.0,
+  "nontoric": 1,
+  "clusters": [
+   9
+  ],
+  "nspin": 3,
+  "triangles": [
+   [
+    2,
+    8,
+    6,
+    "irr",
+    5
+   ],
+   [
+    2,
+    6,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    2,
+    6,
+    "irr",
+    2
+   ],
+   [
+    4,
+    2,
+    8,
+    "irr",
+    2
+   ],
+   [
+    6,
+    8,
+    2,
+    "irr",
+    5
+   ],
+   [
+    6,
+    2,
+    8,
+    "irr",
+    2
+   ],
+   [
+    8,
+    6,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    8,
+    2,
+    6,
+    "irr",
+    2
+   ]
+  ],
+  "n_tri": 8,
+  "stop": "PASS"
+ },
+ {
+  "hash": "dca682622912",
+  "weights": [
+   5,
+   4,
+   1,
+   12,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   6,
+   102
+  ],
+  "O7": "x4",
+  "room": -8.0,
+  "nontoric": 1,
+  "stop": "room"
+ },
+ {
+  "hash": "11b347acd6a1",
+  "weights": [
+   9,
+   3,
+   2,
+   10,
+   6
+  ],
+  "d": 30,
+  "hodge": [
+   7,
+   55
+  ],
+  "O7": "x2",
+  "room": 45.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "316eaf936f60",
+  "weights": [
+   1,
+   8,
+   4,
+   5,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   7,
+   79
+  ],
+  "O7": "x0",
+  "room": 3.0,
+  "nontoric": 1,
+  "clusters": [
+   10
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "316eaf936f60",
+  "weights": [
+   1,
+   8,
+   4,
+   5,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   7,
+   79
+  ],
+  "O7": "x1",
+  "room": 260.0,
+  "nontoric": 1,
+  "clusters": [
+   10
+  ],
+  "nspin": 4,
+  "triangles": [
+   [
+    1,
+    9,
+    4,
+    "irr",
+    5
+   ],
+   [
+    3,
+    4,
+    1,
+    "irr",
+    2
+   ],
+   [
+    3,
+    9,
+    1,
+    "irr",
+    2
+   ],
+   [
+    4,
+    9,
+    1,
+    "irr",
+    5
+   ],
+   [
+    4,
+    1,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    4,
+    1,
+    "irr",
+    2
+   ],
+   [
+    5,
+    9,
+    1,
+    "irr",
+    2
+   ],
+   [
+    5,
+    1,
+    4,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    8,
+    4,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    9,
+    4,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 11,
+  "stop": "PASS"
+ },
+ {
+  "hash": "316eaf936f60",
+  "weights": [
+   1,
+   8,
+   4,
+   5,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   7,
+   79
+  ],
+  "O7": "x3",
+  "room": 43.0,
+  "nontoric": 1,
+  "clusters": [
+   10
+  ],
+  "nspin": 4,
+  "triangles": [
+   [
+    5,
+    8,
+    4,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 1,
+  "stop": "PASS"
+ },
+ {
+  "hash": "316eaf936f60",
+  "weights": [
+   1,
+   8,
+   4,
+   5,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   7,
+   79
+  ],
+  "O7": "x4",
+  "room": -8.0,
+  "nontoric": 1,
+  "stop": "room"
+ },
+ {
+  "hash": "48dfb57d2593",
+  "weights": [
+   9,
+   6,
+   2,
+   4,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   7,
+   55
+  ],
+  "O7": "x0",
+  "room": 57.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [
+   [
+    2,
+    3,
+    11,
+    "irr",
+    7
+   ]
+  ],
+  "n_tri": 1,
+  "stop": "PASS"
+ },
+ {
+  "hash": "48dfb57d2593",
+  "weights": [
+   9,
+   6,
+   2,
+   4,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   7,
+   55
+  ],
+  "O7": "x2",
+  "room": 3.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "48dfb57d2593",
+  "weights": [
+   9,
+   6,
+   2,
+   4,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   7,
+   55
+  ],
+  "O7": "x3",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "48dfb57d2593",
+  "weights": [
+   9,
+   6,
+   2,
+   4,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   7,
+   55
+  ],
+  "O7": "x4",
+  "room": 3.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c2e5df355f11",
+  "weights": [
+   4,
+   8,
+   3,
+   6,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   7,
+   55
+  ],
+  "O7": "x0",
+  "room": 59.0,
+  "nontoric": 2,
+  "clusters": [
+   9
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c2e5df355f11",
+  "weights": [
+   4,
+   8,
+   3,
+   6,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   7,
+   55
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 2,
+  "clusters": [
+   9
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c2e5df355f11",
+  "weights": [
+   4,
+   8,
+   3,
+   6,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   7,
+   55
+  ],
+  "O7": "x3",
+  "room": 12.0,
+  "nontoric": 2,
+  "clusters": [
+   9
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c2e5df355f11",
+  "weights": [
+   4,
+   8,
+   3,
+   6,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   7,
+   55
+  ],
+  "O7": "x4",
+  "room": 6.0,
+  "nontoric": 2,
+  "clusters": [
+   9
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "e19fa1b78492",
+  "weights": [
+   5,
+   5,
+   2,
+   20,
+   8
+  ],
+  "d": 40,
+  "hodge": [
+   7,
+   63
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "e19fa1b78492",
+  "weights": [
+   5,
+   5,
+   2,
+   20,
+   8
+  ],
+  "d": 40,
+  "hodge": [
+   7,
+   63
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "e19fa1b78492",
+  "weights": [
+   5,
+   5,
+   2,
+   20,
+   8
+  ],
+  "d": 40,
+  "hodge": [
+   7,
+   63
+  ],
+  "O7": "x2",
+  "room": 59.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "e19fa1b78492",
+  "weights": [
+   5,
+   5,
+   2,
+   20,
+   8
+  ],
+  "d": 40,
+  "hodge": [
+   7,
+   63
+  ],
+  "O7": "x3",
+  "room": 325.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 10,
+  "triangles": [
+   [
+    1,
+    2,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    7,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    6,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    8,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    7,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    9,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    3,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    8,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    3,
+    10,
+    "irr",
+    2
+   ],
+   [
+    1,
+    11,
+    10,
+    "irr",
+    2
+   ]
+  ],
+  "n_tri": 64,
+  "stop": "PASS"
+ },
+ {
+  "hash": "1af72c663a11",
+  "weights": [
+   6,
+   2,
+   1,
+   9,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   8,
+   122
+  ],
+  "O7": "x2",
+  "room": 38.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "1af72c663a11",
+  "weights": [
+   6,
+   2,
+   1,
+   9,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   8,
+   122
+  ],
+  "O7": "x3",
+  "room": 428.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "256dea8d2dfa",
+  "weights": [
+   7,
+   7,
+   3,
+   7,
+   4
+  ],
+  "d": 28,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x0",
+  "room": 26.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "256dea8d2dfa",
+  "weights": [
+   7,
+   7,
+   3,
+   7,
+   4
+  ],
+  "d": 28,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x1",
+  "room": 26.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "256dea8d2dfa",
+  "weights": [
+   7,
+   7,
+   3,
+   7,
+   4
+  ],
+  "d": 28,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x2",
+  "room": 66.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "256dea8d2dfa",
+  "weights": [
+   7,
+   7,
+   3,
+   7,
+   4
+  ],
+  "d": 28,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x3",
+  "room": 26.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6c7131f0170f",
+  "weights": [
+   4,
+   5,
+   6,
+   3,
+   3
+  ],
+  "d": 21,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x0",
+  "room": 10.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "9b46671e3bf7",
+  "weights": [
+   7,
+   3,
+   4,
+   8,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 2,
+  "clusters": [
+   10
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "9b46671e3bf7",
+  "weights": [
+   7,
+   3,
+   4,
+   8,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x4",
+  "room": -4.0,
+  "nontoric": 2,
+  "stop": "room"
+ },
+ {
+  "hash": "a1edba97382a",
+  "weights": [
+   3,
+   18,
+   5,
+   6,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x0",
+  "room": -4.0,
+  "nontoric": 1,
+  "stop": "room"
+ },
+ {
+  "hash": "a1edba97382a",
+  "weights": [
+   3,
+   18,
+   5,
+   6,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x1",
+  "room": 257.0,
+  "nontoric": 1,
+  "clusters": [
+   11
+  ],
+  "nspin": 2,
+  "triangles": [
+   [
+    4,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    9,
+    10,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 4,
+  "stop": "PASS"
+ },
+ {
+  "hash": "a1edba97382a",
+  "weights": [
+   3,
+   18,
+   5,
+   6,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x2",
+  "room": 10.0,
+  "nontoric": 1,
+  "clusters": [
+   11
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dacb213dbabe",
+  "weights": [
+   8,
+   12,
+   3,
+   9,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dacb213dbabe",
+  "weights": [
+   8,
+   12,
+   3,
+   9,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x2",
+  "room": 45.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dacb213dbabe",
+  "weights": [
+   8,
+   12,
+   3,
+   9,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x3",
+  "room": -1.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "f60315e8ccef",
+  "weights": [
+   5,
+   8,
+   4,
+   7,
+   4
+  ],
+  "d": 28,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x0",
+  "room": 59.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "f60315e8ccef",
+  "weights": [
+   5,
+   8,
+   4,
+   7,
+   4
+  ],
+  "d": 28,
+  "hodge": [
+   8,
+   44
+  ],
+  "O7": "x3",
+  "room": 10.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "018d563ebd2e",
+  "weights": [
+   5,
+   2,
+   9,
+   4,
+   2
+  ],
+  "d": 22,
+  "hodge": [
+   9,
+   79
+  ],
+  "O7": "x0",
+  "room": -18.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "018d563ebd2e",
+  "weights": [
+   5,
+   2,
+   9,
+   4,
+   2
+  ],
+  "d": 22,
+  "hodge": [
+   9,
+   79
+  ],
+  "O7": "x2",
+  "room": 43.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [
+   [
+    7,
+    3,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    4,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    8,
+    3,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    8,
+    4,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    10,
+    3,
+    5,
+    "P1s",
+    2
+   ],
+   [
+    10,
+    4,
+    5,
+    "P1s",
+    2
+   ],
+   [
+    11,
+    3,
+    5,
+    "P1s",
+    2
+   ],
+   [
+    11,
+    4,
+    5,
+    "P1s",
+    2
+   ],
+   [
+    12,
+    3,
+    5,
+    "P1s",
+    2
+   ],
+   [
+    12,
+    4,
+    5,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 10,
+  "stop": "PASS"
+ },
+ {
+  "hash": "229a59ed34fd",
+  "weights": [
+   13,
+   4,
+   2,
+   6,
+   5
+  ],
+  "d": 30,
+  "hodge": [
+   9,
+   57
+  ],
+  "O7": "x0",
+  "room": 71.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [
+   [
+    1,
+    8,
+    9,
+    "irr",
+    12
+   ],
+   [
+    3,
+    8,
+    9,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "229a59ed34fd",
+  "weights": [
+   13,
+   4,
+   2,
+   6,
+   5
+  ],
+  "d": 30,
+  "hodge": [
+   9,
+   57
+  ],
+  "O7": "x4",
+  "room": 10.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "49d7193708b3",
+  "weights": [
+   5,
+   20,
+   3,
+   7,
+   5
+  ],
+  "d": 40,
+  "hodge": [
+   9,
+   49
+  ],
+  "O7": "x0",
+  "room": -1.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "49d7193708b3",
+  "weights": [
+   5,
+   20,
+   3,
+   7,
+   5
+  ],
+  "d": 40,
+  "hodge": [
+   9,
+   49
+  ],
+  "O7": "x1",
+  "room": 239.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 9,
+  "triangles": [
+   [
+    2,
+    4,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    11,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    10,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    12,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    5,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    11,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    4,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    10,
+    9,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 16,
+  "stop": "PASS"
+ },
+ {
+  "hash": "49d7193708b3",
+  "weights": [
+   5,
+   20,
+   3,
+   7,
+   5
+  ],
+  "d": 40,
+  "hodge": [
+   9,
+   49
+  ],
+  "O7": "x4",
+  "room": -1.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "5dc4933ec2d5",
+  "weights": [
+   1,
+   3,
+   7,
+   1,
+   3
+  ],
+  "d": 15,
+  "hodge": [
+   9,
+   117
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 4,
+  "clusters": [
+   8
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "5dc4933ec2d5",
+  "weights": [
+   1,
+   3,
+   7,
+   1,
+   3
+  ],
+  "d": 15,
+  "hodge": [
+   9,
+   117
+  ],
+  "O7": "x1",
+  "room": 60.0,
+  "nontoric": 4,
+  "clusters": [
+   8
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "5dc4933ec2d5",
+  "weights": [
+   1,
+   3,
+   7,
+   1,
+   3
+  ],
+  "d": 15,
+  "hodge": [
+   9,
+   117
+  ],
+  "O7": "x2",
+  "room": 635.0,
+  "nontoric": 4,
+  "clusters": [
+   8
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "5dc4933ec2d5",
+  "weights": [
+   1,
+   3,
+   7,
+   1,
+   3
+  ],
+  "d": 15,
+  "hodge": [
+   9,
+   117
+  ],
+  "O7": "x3",
+  "room": 6.0,
+  "nontoric": 4,
+  "clusters": [
+   8
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "5dc4933ec2d5",
+  "weights": [
+   1,
+   3,
+   7,
+   1,
+   3
+  ],
+  "d": 15,
+  "hodge": [
+   9,
+   117
+  ],
+  "O7": "x4",
+  "room": 60.0,
+  "nontoric": 4,
+  "clusters": [
+   8
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "9eac73ef7716",
+  "weights": [
+   11,
+   2,
+   5,
+   4,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   9,
+   93
+  ],
+  "O7": "x0",
+  "room": 84.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "9eac73ef7716",
+  "weights": [
+   11,
+   2,
+   5,
+   4,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   9,
+   93
+  ],
+  "O7": "x1",
+  "room": -1.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "9eac73ef7716",
+  "weights": [
+   11,
+   2,
+   5,
+   4,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   9,
+   93
+  ],
+  "O7": "x2",
+  "room": 17.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "9eac73ef7716",
+  "weights": [
+   11,
+   2,
+   5,
+   4,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   9,
+   93
+  ],
+  "O7": "x4",
+  "room": -1.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "b2d692d6b986",
+  "weights": [
+   7,
+   1,
+   10,
+   2,
+   2
+  ],
+  "d": 22,
+  "hodge": [
+   9,
+   129
+  ],
+  "O7": "x2",
+  "room": 600.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "b2d692d6b986",
+  "weights": [
+   7,
+   1,
+   10,
+   2,
+   2
+  ],
+  "d": 22,
+  "hodge": [
+   9,
+   129
+  ],
+  "O7": "x3",
+  "room": 9.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "b2d692d6b986",
+  "weights": [
+   7,
+   1,
+   10,
+   2,
+   2
+  ],
+  "d": 22,
+  "hodge": [
+   9,
+   129
+  ],
+  "O7": "x4",
+  "room": 9.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c809d793b4a1",
+  "weights": [
+   9,
+   4,
+   3,
+   4,
+   20
+  ],
+  "d": 40,
+  "hodge": [
+   9,
+   57
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c809d793b4a1",
+  "weights": [
+   9,
+   4,
+   3,
+   4,
+   20
+  ],
+  "d": 40,
+  "hodge": [
+   9,
+   57
+  ],
+  "O7": "x2",
+  "room": 45.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 8,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c809d793b4a1",
+  "weights": [
+   9,
+   4,
+   3,
+   4,
+   20
+  ],
+  "d": 40,
+  "hodge": [
+   9,
+   57
+  ],
+  "O7": "x4",
+  "room": 242.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 8,
+  "triangles": [
+   [
+    3,
+    5,
+    10,
+    "irr",
+    4
+   ],
+   [
+    3,
+    7,
+    10,
+    "irr",
+    4
+   ],
+   [
+    4,
+    5,
+    12,
+    "irr",
+    4
+   ],
+   [
+    4,
+    7,
+    12,
+    "irr",
+    4
+   ],
+   [
+    5,
+    11,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    10,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    12,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    4,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    11,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    2,
+    5,
+    "P1s",
+    4
+   ]
+  ],
+  "n_tri": 38,
+  "stop": "PASS"
+ },
+ {
+  "hash": "ead67ee9ceaf",
+  "weights": [
+   4,
+   9,
+   6,
+   3,
+   11
+  ],
+  "d": 33,
+  "hodge": [
+   9,
+   39
+  ],
+  "O7": "x0",
+  "room": 45.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "3ada28b6c021",
+  "weights": [
+   2,
+   18,
+   3,
+   9,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   10,
+   70
+  ],
+  "O7": "x0",
+  "room": 3.0,
+  "nontoric": 3,
+  "clusters": [
+   9,
+   10,
+   11
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "3ada28b6c021",
+  "weights": [
+   2,
+   18,
+   3,
+   9,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   10,
+   70
+  ],
+  "O7": "x1",
+  "room": 429.0,
+  "nontoric": 3,
+  "clusters": [
+   9,
+   10,
+   11
+  ],
+  "nspin": 3,
+  "triangles": [
+   [
+    4,
+    7,
+    3,
+    "irr",
+    2
+   ],
+   [
+    4,
+    7,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    3,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    6,
+    7,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 4,
+  "stop": "PASS"
+ },
+ {
+  "hash": "3ada28b6c021",
+  "weights": [
+   2,
+   18,
+   3,
+   9,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   10,
+   70
+  ],
+  "O7": "x2",
+  "room": -18.0,
+  "nontoric": 3,
+  "stop": "room"
+ },
+ {
+  "hash": "3ada28b6c021",
+  "weights": [
+   2,
+   18,
+   3,
+   9,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   10,
+   70
+  ],
+  "O7": "x3",
+  "room": 33.0,
+  "nontoric": 3,
+  "clusters": [
+   9,
+   10,
+   11
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "b6539d2f0451",
+  "weights": [
+   6,
+   6,
+   5,
+   4,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   10,
+   34
+  ],
+  "O7": "x0",
+  "room": 23.0,
+  "nontoric": 3,
+  "clusters": [
+   11
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "b6539d2f0451",
+  "weights": [
+   6,
+   6,
+   5,
+   4,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   10,
+   34
+  ],
+  "O7": "x1",
+  "room": 23.0,
+  "nontoric": 3,
+  "clusters": [
+   11
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "b6539d2f0451",
+  "weights": [
+   6,
+   6,
+   5,
+   4,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   10,
+   34
+  ],
+  "O7": "x2",
+  "room": 17.0,
+  "nontoric": 3,
+  "clusters": [
+   11
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "b6539d2f0451",
+  "weights": [
+   6,
+   6,
+   5,
+   4,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   10,
+   34
+  ],
+  "O7": "x4",
+  "room": -18.0,
+  "nontoric": 3,
+  "stop": "room"
+ },
+ {
+  "hash": "07d041a45957",
+  "weights": [
+   8,
+   4,
+   3,
+   18,
+   3
+  ],
+  "d": 36,
+  "hodge": [
+   11,
+   59
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 3,
+  "clusters": [
+   12
+  ],
+  "nspin": 10,
+  "triangles": [
+   [
+    2,
+    5,
+    7,
+    "P1s",
+    4
+   ],
+   [
+    7,
+    5,
+    2,
+    "P1s",
+    4
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "07d041a45957",
+  "weights": [
+   8,
+   4,
+   3,
+   18,
+   3
+  ],
+  "d": 36,
+  "hodge": [
+   11,
+   59
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 3,
+  "clusters": [
+   12
+  ],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "07d041a45957",
+  "weights": [
+   8,
+   4,
+   3,
+   18,
+   3
+  ],
+  "d": 36,
+  "hodge": [
+   11,
+   59
+  ],
+  "O7": "x3",
+  "room": 266.0,
+  "nontoric": 3,
+  "clusters": [
+   12
+  ],
+  "nspin": 10,
+  "triangles": [
+   [
+    2,
+    3,
+    7,
+    "P1s",
+    4
+   ],
+   [
+    2,
+    4,
+    7,
+    "P1s",
+    4
+   ],
+   [
+    2,
+    5,
+    7,
+    "P1s",
+    4
+   ],
+   [
+    2,
+    3,
+    8,
+    "irr",
+    5
+   ],
+   [
+    2,
+    4,
+    8,
+    "irr",
+    5
+   ],
+   [
+    3,
+    2,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    10,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    6,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    8,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    2,
+    8,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 34,
+  "stop": "PASS"
+ },
+ {
+  "hash": "07d041a45957",
+  "weights": [
+   8,
+   4,
+   3,
+   18,
+   3
+  ],
+  "d": 36,
+  "hodge": [
+   11,
+   59
+  ],
+  "O7": "x4",
+  "room": 6.0,
+  "nontoric": 3,
+  "clusters": [
+   12
+  ],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "27f0d9ac94f4",
+  "weights": [
+   11,
+   2,
+   3,
+   6,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   11,
+   83
+  ],
+  "O7": "x0",
+  "room": 170.0,
+  "nontoric": 3,
+  "clusters": [
+   10
+  ],
+  "nspin": 6,
+  "triangles": [
+   [
+    1,
+    4,
+    3,
+    "irr",
+    2
+   ],
+   [
+    1,
+    4,
+    5,
+    "irr",
+    2
+   ],
+   [
+    2,
+    3,
+    8,
+    "irr",
+    15
+   ],
+   [
+    2,
+    5,
+    8,
+    "irr",
+    15
+   ]
+  ],
+  "n_tri": 4,
+  "stop": "PASS"
+ },
+ {
+  "hash": "27f0d9ac94f4",
+  "weights": [
+   11,
+   2,
+   3,
+   6,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   11,
+   83
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 3,
+  "clusters": [
+   10
+  ],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "27f0d9ac94f4",
+  "weights": [
+   11,
+   2,
+   3,
+   6,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   11,
+   83
+  ],
+  "O7": "x2",
+  "room": 31.0,
+  "nontoric": 3,
+  "clusters": [
+   10
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "27f0d9ac94f4",
+  "weights": [
+   11,
+   2,
+   3,
+   6,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   11,
+   83
+  ],
+  "O7": "x3",
+  "room": 60.0,
+  "nontoric": 3,
+  "clusters": [
+   10
+  ],
+  "nspin": 7,
+  "triangles": [
+   [
+    2,
+    3,
+    8,
+    "irr",
+    15
+   ],
+   [
+    2,
+    5,
+    8,
+    "irr",
+    15
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "27f0d9ac94f4",
+  "weights": [
+   11,
+   2,
+   3,
+   6,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   11,
+   83
+  ],
+  "O7": "x4",
+  "room": 6.0,
+  "nontoric": 3,
+  "clusters": [
+   10
+  ],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "38ab2fce3ace",
+  "weights": [
+   3,
+   5,
+   12,
+   8,
+   4
+  ],
+  "d": 32,
+  "hodge": [
+   11,
+   35
+  ],
+  "O7": "x4",
+  "room": -39.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "4de622d4c948",
+  "weights": [
+   7,
+   28,
+   6,
+   8,
+   7
+  ],
+  "d": 56,
+  "hodge": [
+   11,
+   43
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 14,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "4de622d4c948",
+  "weights": [
+   7,
+   28,
+   6,
+   8,
+   7
+  ],
+  "d": 56,
+  "hodge": [
+   11,
+   43
+  ],
+  "O7": "x1",
+  "room": 142.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 14,
+  "triangles": [
+   [
+    2,
+    6,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    9,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    8,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    11,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    10,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    12,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    11,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    13,
+    12,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 79,
+  "stop": "PASS"
+ },
+ {
+  "hash": "4de622d4c948",
+  "weights": [
+   7,
+   28,
+   6,
+   8,
+   7
+  ],
+  "d": 56,
+  "hodge": [
+   11,
+   43
+  ],
+  "O7": "x2",
+  "room": 59.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 14,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "4de622d4c948",
+  "weights": [
+   7,
+   28,
+   6,
+   8,
+   7
+  ],
+  "d": 56,
+  "hodge": [
+   11,
+   43
+  ],
+  "O7": "x4",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 14,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "5732208658cd",
+  "weights": [
+   15,
+   5,
+   3,
+   5,
+   7
+  ],
+  "d": 35,
+  "hodge": [
+   11,
+   43
+  ],
+  "O7": "x0",
+  "room": 129.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [
+   [
+    1,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    9,
+    10,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 4,
+  "stop": "PASS"
+ },
+ {
+  "hash": "5732208658cd",
+  "weights": [
+   15,
+   5,
+   3,
+   5,
+   7
+  ],
+  "d": 35,
+  "hodge": [
+   11,
+   43
+  ],
+  "O7": "x2",
+  "room": 59.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "63af9b187bf7",
+  "weights": [
+   6,
+   6,
+   7,
+   3,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   11,
+   47
+  ],
+  "O7": "x0",
+  "room": 33.0,
+  "nontoric": 3,
+  "clusters": [
+   12
+  ],
+  "nspin": 4,
+  "triangles": [
+   [
+    10,
+    9,
+    8,
+    "irr",
+    3
+   ],
+   [
+    10,
+    8,
+    9,
+    "P1s",
+    4
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "63af9b187bf7",
+  "weights": [
+   6,
+   6,
+   7,
+   3,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   11,
+   47
+  ],
+  "O7": "x1",
+  "room": 33.0,
+  "nontoric": 3,
+  "clusters": [
+   12
+  ],
+  "nspin": 4,
+  "triangles": [
+   [
+    10,
+    9,
+    8,
+    "irr",
+    3
+   ],
+   [
+    10,
+    8,
+    9,
+    "P1s",
+    4
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "63af9b187bf7",
+  "weights": [
+   6,
+   6,
+   7,
+   3,
+   2
+  ],
+  "d": 24,
+  "hodge": [
+   11,
+   47
+  ],
+  "O7": "x4",
+  "room": 10.0,
+  "nontoric": 3,
+  "clusters": [
+   12
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "79452f1a3624",
+  "weights": [
+   3,
+   13,
+   2,
+   6,
+   4
+  ],
+  "d": 28,
+  "hodge": [
+   11,
+   63
+  ],
+  "O7": "x3",
+  "room": 26.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 6,
+  "triangles": [
+   [
+    5,
+    8,
+    4,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    12,
+    4,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    4,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    13,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    12,
+    13,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 5,
+  "stop": "PASS"
+ },
+ {
+  "hash": "8939cb43d061",
+  "weights": [
+   4,
+   7,
+   16,
+   3,
+   5
+  ],
+  "d": 35,
+  "hodge": [
+   11,
+   33
+  ],
+  "O7": "x2",
+  "room": 168.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [
+   [
+    2,
+    8,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    7,
+    8,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "99ec4e76b75d",
+  "weights": [
+   12,
+   4,
+   5,
+   3,
+   4
+  ],
+  "d": 28,
+  "hodge": [
+   11,
+   43
+  ],
+  "O7": "x0",
+  "room": 129.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "cc9b6f8a0955",
+  "weights": [
+   9,
+   15,
+   4,
+   20,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   11,
+   35
+  ],
+  "O7": "x2",
+  "room": 10.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "ee57c8774a1b",
+  "weights": [
+   10,
+   15,
+   6,
+   9,
+   5
+  ],
+  "d": 45,
+  "hodge": [
+   11,
+   35
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "ee57c8774a1b",
+  "weights": [
+   10,
+   15,
+   6,
+   9,
+   5
+  ],
+  "d": 45,
+  "hodge": [
+   11,
+   35
+  ],
+  "O7": "x2",
+  "room": 45.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "f89beb2e33b0",
+  "weights": [
+   3,
+   4,
+   3,
+   4,
+   14
+  ],
+  "d": 28,
+  "hodge": [
+   11,
+   43
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 6,
+  "clusters": [
+   9
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "f89beb2e33b0",
+  "weights": [
+   3,
+   4,
+   3,
+   4,
+   14
+  ],
+  "d": 28,
+  "hodge": [
+   11,
+   43
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 6,
+  "clusters": [
+   9
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "f89beb2e33b0",
+  "weights": [
+   3,
+   4,
+   3,
+   4,
+   14
+  ],
+  "d": 28,
+  "hodge": [
+   11,
+   43
+  ],
+  "O7": "x4",
+  "room": 142.0,
+  "nontoric": 6,
+  "clusters": [
+   9
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "122f94455e0a",
+  "weights": [
+   9,
+   4,
+   2,
+   20,
+   5
+  ],
+  "d": 40,
+  "hodge": [
+   12,
+   56
+  ],
+  "O7": "x0",
+  "room": 9.0,
+  "nontoric": 3,
+  "clusters": [
+   11,
+   12,
+   13
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "122f94455e0a",
+  "weights": [
+   9,
+   4,
+   2,
+   20,
+   5
+  ],
+  "d": 40,
+  "hodge": [
+   12,
+   56
+  ],
+  "O7": "x2",
+  "room": -25.0,
+  "nontoric": 3,
+  "stop": "room"
+ },
+ {
+  "hash": "122f94455e0a",
+  "weights": [
+   9,
+   4,
+   2,
+   20,
+   5
+  ],
+  "d": 40,
+  "hodge": [
+   12,
+   56
+  ],
+  "O7": "x3",
+  "room": 350.0,
+  "nontoric": 3,
+  "clusters": [
+   11,
+   12,
+   13
+  ],
+  "nspin": 3,
+  "triangles": [
+   [
+    1,
+    3,
+    10,
+    "irr",
+    4
+   ],
+   [
+    3,
+    6,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    3,
+    10,
+    "irr",
+    4
+   ],
+   [
+    10,
+    6,
+    3,
+    "P1s",
+    2
+   ],
+   [
+    10,
+    3,
+    6,
+    "irr",
+    4
+   ]
+  ],
+  "n_tri": 5,
+  "stop": "PASS"
+ },
+ {
+  "hash": "122f94455e0a",
+  "weights": [
+   9,
+   4,
+   2,
+   20,
+   5
+  ],
+  "d": 40,
+  "hodge": [
+   12,
+   56
+  ],
+  "O7": "x4",
+  "room": -32.0,
+  "nontoric": 3,
+  "stop": "room"
+ },
+ {
+  "hash": "582663c300d1",
+  "weights": [
+   5,
+   10,
+   2,
+   10,
+   3
+  ],
+  "d": 30,
+  "hodge": [
+   12,
+   48
+  ],
+  "O7": "x0",
+  "room": -1.0,
+  "nontoric": 4,
+  "stop": "room"
+ },
+ {
+  "hash": "582663c300d1",
+  "weights": [
+   5,
+   10,
+   2,
+   10,
+   3
+  ],
+  "d": 30,
+  "hodge": [
+   12,
+   48
+  ],
+  "O7": "x1",
+  "room": 88.0,
+  "nontoric": 4,
+  "clusters": [
+   11,
+   12
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "582663c300d1",
+  "weights": [
+   5,
+   10,
+   2,
+   10,
+   3
+  ],
+  "d": 30,
+  "hodge": [
+   12,
+   48
+  ],
+  "O7": "x2",
+  "room": 17.0,
+  "nontoric": 4,
+  "clusters": [
+   11,
+   12
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "582663c300d1",
+  "weights": [
+   5,
+   10,
+   2,
+   10,
+   3
+  ],
+  "d": 30,
+  "hodge": [
+   12,
+   48
+  ],
+  "O7": "x3",
+  "room": 88.0,
+  "nontoric": 4,
+  "clusters": [
+   11,
+   12
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "582663c300d1",
+  "weights": [
+   5,
+   10,
+   2,
+   10,
+   3
+  ],
+  "d": 30,
+  "hodge": [
+   12,
+   48
+  ],
+  "O7": "x4",
+  "room": -18.0,
+  "nontoric": 4,
+  "stop": "room"
+ },
+ {
+  "hash": "a4998327ff67",
+  "weights": [
+   5,
+   4,
+   5,
+   4,
+   6
+  ],
+  "d": 24,
+  "hodge": [
+   12,
+   24
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 5,
+  "clusters": [
+   11
+  ],
+  "nspin": 9,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a4998327ff67",
+  "weights": [
+   5,
+   4,
+   5,
+   4,
+   6
+  ],
+  "d": 24,
+  "hodge": [
+   12,
+   24
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 5,
+  "clusters": [
+   11
+  ],
+  "nspin": 9,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a4998327ff67",
+  "weights": [
+   5,
+   4,
+   5,
+   4,
+   6
+  ],
+  "d": 24,
+  "hodge": [
+   12,
+   24
+  ],
+  "O7": "x4",
+  "room": -109.0,
+  "nontoric": 5,
+  "stop": "room"
+ },
+ {
+  "hash": "f2e6aac826ea",
+  "weights": [
+   5,
+   5,
+   6,
+   2,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   12,
+   54
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 6,
+  "clusters": [
+   8,
+   9
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "f2e6aac826ea",
+  "weights": [
+   5,
+   5,
+   6,
+   2,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   12,
+   54
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 6,
+  "clusters": [
+   8,
+   9
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "f2e6aac826ea",
+  "weights": [
+   5,
+   5,
+   6,
+   2,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   12,
+   54
+  ],
+  "O7": "x3",
+  "room": -22.0,
+  "nontoric": 6,
+  "stop": "room"
+ },
+ {
+  "hash": "f2e6aac826ea",
+  "weights": [
+   5,
+   5,
+   6,
+   2,
+   2
+  ],
+  "d": 20,
+  "hodge": [
+   12,
+   54
+  ],
+  "O7": "x4",
+  "room": -22.0,
+  "nontoric": 6,
+  "stop": "room"
+ },
+ {
+  "hash": "042dbd0e33ec",
+  "weights": [
+   11,
+   4,
+   3,
+   24,
+   6
+  ],
+  "d": 48,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 2,
+  "clusters": [
+   13,
+   15
+  ],
+  "nspin": 8,
+  "triangles": [
+   [
+    2,
+    4,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    2,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    9,
+    4,
+    2,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 3,
+  "stop": "PASS"
+ },
+ {
+  "hash": "042dbd0e33ec",
+  "weights": [
+   11,
+   4,
+   3,
+   24,
+   6
+  ],
+  "d": 48,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x2",
+  "room": -11.0,
+  "nontoric": 2,
+  "stop": "room"
+ },
+ {
+  "hash": "042dbd0e33ec",
+  "weights": [
+   11,
+   4,
+   3,
+   24,
+   6
+  ],
+  "d": 48,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x3",
+  "room": 260.0,
+  "nontoric": 2,
+  "clusters": [
+   13,
+   15
+  ],
+  "nspin": 8,
+  "triangles": [
+   [
+    2,
+    4,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    2,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    10,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    7,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    8,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    2,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    11,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    11,
+    10,
+    "irr",
+    3
+   ],
+   [
+    9,
+    4,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    10,
+    11,
+    7,
+    "irr",
+    3
+   ]
+  ],
+  "n_tri": 12,
+  "stop": "PASS"
+ },
+ {
+  "hash": "042dbd0e33ec",
+  "weights": [
+   11,
+   4,
+   3,
+   24,
+   6
+  ],
+  "d": 48,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x4",
+  "room": -8.0,
+  "nontoric": 2,
+  "stop": "room"
+ },
+ {
+  "hash": "1fc04cbda39d",
+  "weights": [
+   3,
+   30,
+   5,
+   10,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x0",
+  "room": 59.0,
+  "nontoric": 2,
+  "clusters": [
+   14,
+   15
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "1fc04cbda39d",
+  "weights": [
+   3,
+   30,
+   5,
+   10,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x1",
+  "room": 246.0,
+  "nontoric": 2,
+  "clusters": [
+   14,
+   15
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    4,
+    7,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    6,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    9,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    7,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    3,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    8,
+    7,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    8,
+    6,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    8,
+    9,
+    7,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 13,
+  "stop": "PASS"
+ },
+ {
+  "hash": "1fc04cbda39d",
+  "weights": [
+   3,
+   30,
+   5,
+   10,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x2",
+  "room": 10.0,
+  "nontoric": 2,
+  "clusters": [
+   14,
+   15
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "1fc04cbda39d",
+  "weights": [
+   3,
+   30,
+   5,
+   10,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x3",
+  "room": -1.0,
+  "nontoric": 2,
+  "stop": "room"
+ },
+ {
+  "hash": "417491597aa0",
+  "weights": [
+   11,
+   2,
+   4,
+   4,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   13,
+   61
+  ],
+  "O7": "x0",
+  "room": 136.0,
+  "nontoric": 5,
+  "clusters": [
+   12
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "417491597aa0",
+  "weights": [
+   11,
+   2,
+   4,
+   4,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   13,
+   61
+  ],
+  "O7": "x2",
+  "room": 16.0,
+  "nontoric": 5,
+  "clusters": [
+   12
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "417491597aa0",
+  "weights": [
+   11,
+   2,
+   4,
+   4,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   13,
+   61
+  ],
+  "O7": "x3",
+  "room": 16.0,
+  "nontoric": 5,
+  "clusters": [
+   12
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "417491597aa0",
+  "weights": [
+   11,
+   2,
+   4,
+   4,
+   3
+  ],
+  "d": 24,
+  "hodge": [
+   13,
+   61
+  ],
+  "O7": "x4",
+  "room": 24.0,
+  "nontoric": 5,
+  "clusters": [
+   12
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "76d81854c6a2",
+  "weights": [
+   3,
+   6,
+   5,
+   14,
+   2
+  ],
+  "d": 30,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x0",
+  "room": -4.0,
+  "nontoric": 4,
+  "stop": "room"
+ },
+ {
+  "hash": "76d81854c6a2",
+  "weights": [
+   3,
+   6,
+   5,
+   14,
+   2
+  ],
+  "d": 30,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 4,
+  "clusters": [
+   13
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "76d81854c6a2",
+  "weights": [
+   3,
+   6,
+   5,
+   14,
+   2
+  ],
+  "d": 30,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x3",
+  "room": 215.0,
+  "nontoric": 4,
+  "clusters": [
+   13
+  ],
+  "nspin": 4,
+  "triangles": [
+   [
+    4,
+    11,
+    5,
+    "irr",
+    2
+   ],
+   [
+    8,
+    11,
+    5,
+    "irr",
+    2
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "a08ee806beca",
+  "weights": [
+   5,
+   30,
+   8,
+   12,
+   5
+  ],
+  "d": 60,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 1,
+  "clusters": [
+   16
+  ],
+  "nspin": 14,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a08ee806beca",
+  "weights": [
+   5,
+   30,
+   8,
+   12,
+   5
+  ],
+  "d": 60,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x1",
+  "room": 145.0,
+  "nontoric": 1,
+  "clusters": [
+   16
+  ],
+  "nspin": 14,
+  "triangles": [
+   [
+    2,
+    6,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    9,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    8,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    11,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    4,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    10,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    6,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    9,
+    8,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 55,
+  "stop": "PASS"
+ },
+ {
+  "hash": "a08ee806beca",
+  "weights": [
+   5,
+   30,
+   8,
+   12,
+   5
+  ],
+  "d": 60,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x2",
+  "room": 59.0,
+  "nontoric": 1,
+  "clusters": [
+   16
+  ],
+  "nspin": 14,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a08ee806beca",
+  "weights": [
+   5,
+   30,
+   8,
+   12,
+   5
+  ],
+  "d": 60,
+  "hodge": [
+   13,
+   49
+  ],
+  "O7": "x4",
+  "room": 6.0,
+  "nontoric": 1,
+  "clusters": [
+   16
+  ],
+  "nspin": 14,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "d18181a655f7",
+  "weights": [
+   4,
+   7,
+   3,
+   14,
+   7
+  ],
+  "d": 35,
+  "hodge": [
+   13,
+   41
+  ],
+  "O7": "x0",
+  "room": 24.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "25b5971a62ad",
+  "weights": [
+   11,
+   33,
+   5,
+   11,
+   6
+  ],
+  "d": 66,
+  "hodge": [
+   14,
+   44
+  ],
+  "O7": "x0",
+  "room": 9.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "25b5971a62ad",
+  "weights": [
+   11,
+   33,
+   5,
+   11,
+   6
+  ],
+  "d": 66,
+  "hodge": [
+   14,
+   44
+  ],
+  "O7": "x1",
+  "room": 159.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 10,
+  "triangles": [
+   [
+    2,
+    8,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    7,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    9,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    8,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    11,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    10,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    12,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    11,
+    12,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 36,
+  "stop": "PASS"
+ },
+ {
+  "hash": "25b5971a62ad",
+  "weights": [
+   11,
+   33,
+   5,
+   11,
+   6
+  ],
+  "d": 66,
+  "hodge": [
+   14,
+   44
+  ],
+  "O7": "x2",
+  "room": 59.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "25b5971a62ad",
+  "weights": [
+   11,
+   33,
+   5,
+   11,
+   6
+  ],
+  "d": 66,
+  "hodge": [
+   14,
+   44
+  ],
+  "O7": "x3",
+  "room": 9.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "61425da98d6f",
+  "weights": [
+   5,
+   4,
+   2,
+   22,
+   11
+  ],
+  "d": 44,
+  "hodge": [
+   14,
+   62
+  ],
+  "O7": "x0",
+  "room": -32.0,
+  "nontoric": 5,
+  "stop": "room"
+ },
+ {
+  "hash": "61425da98d6f",
+  "weights": [
+   5,
+   4,
+   2,
+   22,
+   11
+  ],
+  "d": 44,
+  "hodge": [
+   14,
+   62
+  ],
+  "O7": "x2",
+  "room": -25.0,
+  "nontoric": 5,
+  "stop": "room"
+ },
+ {
+  "hash": "61425da98d6f",
+  "weights": [
+   5,
+   4,
+   2,
+   22,
+   11
+  ],
+  "d": 44,
+  "hodge": [
+   14,
+   62
+  ],
+  "O7": "x3",
+  "room": 381.0,
+  "nontoric": 5,
+  "clusters": [
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "61425da98d6f",
+  "weights": [
+   5,
+   4,
+   2,
+   22,
+   11
+  ],
+  "d": 44,
+  "hodge": [
+   14,
+   62
+  ],
+  "O7": "x4",
+  "room": 9.0,
+  "nontoric": 5,
+  "clusters": [
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6cc02ebbce8e",
+  "weights": [
+   15,
+   10,
+   3,
+   7,
+   5
+  ],
+  "d": 40,
+  "hodge": [
+   14,
+   34
+  ],
+  "O7": "x0",
+  "room": 50.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6cc02ebbce8e",
+  "weights": [
+   15,
+   10,
+   3,
+   7,
+   5
+  ],
+  "d": 40,
+  "hodge": [
+   14,
+   34
+  ],
+  "O7": "x2",
+  "room": 45.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "84cdd01edb43",
+  "weights": [
+   3,
+   10,
+   3,
+   4,
+   20
+  ],
+  "d": 40,
+  "hodge": [
+   14,
+   50
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 5,
+  "clusters": [
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "84cdd01edb43",
+  "weights": [
+   3,
+   10,
+   3,
+   4,
+   20
+  ],
+  "d": 40,
+  "hodge": [
+   14,
+   50
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 5,
+  "clusters": [
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "84cdd01edb43",
+  "weights": [
+   3,
+   10,
+   3,
+   4,
+   20
+  ],
+  "d": 40,
+  "hodge": [
+   14,
+   50
+  ],
+  "O7": "x4",
+  "room": 201.0,
+  "nontoric": 5,
+  "clusters": [
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "nspin": 7,
+  "triangles": [
+   [
+    5,
+    2,
+    6,
+    "P1s",
+    12
+   ],
+   [
+    5,
+    3,
+    6,
+    "P1s",
+    12
+   ],
+   [
+    5,
+    4,
+    6,
+    "P1s",
+    12
+   ],
+   [
+    6,
+    2,
+    7,
+    "P1s",
+    10
+   ],
+   [
+    7,
+    2,
+    6,
+    "P1s",
+    10
+   ],
+   [
+    7,
+    3,
+    6,
+    "P1s",
+    10
+   ],
+   [
+    7,
+    4,
+    6,
+    "P1s",
+    10
+   ]
+  ],
+  "n_tri": 7,
+  "stop": "PASS"
+ },
+ {
+  "hash": "aa7dd0e24f00",
+  "weights": [
+   16,
+   3,
+   5,
+   8,
+   3
+  ],
+  "d": 35,
+  "hodge": [
+   14,
+   38
+  ],
+  "O7": "x0",
+  "room": 77.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 8,
+  "triangles": [
+   [
+    2,
+    3,
+    14,
+    "P1s",
+    9
+   ],
+   [
+    2,
+    4,
+    14,
+    "P1s",
+    9
+   ],
+   [
+    2,
+    6,
+    14,
+    "P1s",
+    9
+   ],
+   [
+    4,
+    5,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    9,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    8,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    5,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    9,
+    8,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 25,
+  "stop": "PASS"
+ },
+ {
+  "hash": "bf3724d012d5",
+  "weights": [
+   15,
+   3,
+   7,
+   5,
+   3
+  ],
+  "d": 33,
+  "hodge": [
+   14,
+   50
+  ],
+  "O7": "x0",
+  "room": 170.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [
+   [
+    8,
+    5,
+    4,
+    "P1s",
+    2
+   ],
+   [
+    8,
+    13,
+    4,
+    "P1s",
+    2
+   ],
+   [
+    8,
+    5,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    8,
+    13,
+    7,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 4,
+  "stop": "PASS"
+ },
+ {
+  "hash": "bf3724d012d5",
+  "weights": [
+   15,
+   3,
+   7,
+   5,
+   3
+  ],
+  "d": 33,
+  "hodge": [
+   14,
+   50
+  ],
+  "O7": "x2",
+  "room": -32.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "d5123e4eaa00",
+  "weights": [
+   16,
+   4,
+   3,
+   9,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   14,
+   50
+  ],
+  "O7": "x0",
+  "room": 170.0,
+  "nontoric": 3,
+  "clusters": [
+   15
+  ],
+  "nspin": 7,
+  "triangles": [
+   [
+    1,
+    3,
+    5,
+    "irr",
+    4
+   ],
+   [
+    1,
+    8,
+    5,
+    "irr",
+    4
+   ],
+   [
+    3,
+    1,
+    5,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    6,
+    5,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    5,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    3,
+    1,
+    "irr",
+    4
+   ],
+   [
+    5,
+    8,
+    1,
+    "irr",
+    4
+   ],
+   [
+    5,
+    1,
+    3,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    6,
+    3,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    3,
+    6,
+    "irr",
+    4
+   ]
+  ],
+  "n_tri": 24,
+  "stop": "PASS"
+ },
+ {
+  "hash": "d5123e4eaa00",
+  "weights": [
+   16,
+   4,
+   3,
+   9,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   14,
+   50
+  ],
+  "O7": "x2",
+  "room": 59.0,
+  "nontoric": 3,
+  "clusters": [
+   15
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "d5123e4eaa00",
+  "weights": [
+   16,
+   4,
+   3,
+   9,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   14,
+   50
+  ],
+  "O7": "x3",
+  "room": -1.0,
+  "nontoric": 3,
+  "stop": "room"
+ },
+ {
+  "hash": "e5ea8b220f78",
+  "weights": [
+   5,
+   3,
+   13,
+   7,
+   5
+  ],
+  "d": 33,
+  "hodge": [
+   14,
+   26
+  ],
+  "O7": "x0",
+  "room": -1.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "e5ea8b220f78",
+  "weights": [
+   5,
+   3,
+   13,
+   7,
+   5
+  ],
+  "d": 33,
+  "hodge": [
+   14,
+   26
+  ],
+  "O7": "x4",
+  "room": -1.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "fbdf833c9de3",
+  "weights": [
+   3,
+   8,
+   3,
+   14,
+   4
+  ],
+  "d": 32,
+  "hodge": [
+   14,
+   38
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 3,
+  "clusters": [
+   14
+  ],
+  "nspin": 13,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "fbdf833c9de3",
+  "weights": [
+   3,
+   8,
+   3,
+   14,
+   4
+  ],
+  "d": 32,
+  "hodge": [
+   14,
+   38
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 3,
+  "clusters": [
+   14
+  ],
+  "nspin": 13,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2e7825dc2591",
+  "weights": [
+   7,
+   3,
+   7,
+   3,
+   4
+  ],
+  "d": 24,
+  "hodge": [
+   15,
+   27
+  ],
+  "O7": "x4",
+  "room": -109.0,
+  "nontoric": 7,
+  "stop": "room"
+ },
+ {
+  "hash": "6d07a2ec5dfa",
+  "weights": [
+   8,
+   16,
+   9,
+   3,
+   12
+  ],
+  "d": 48,
+  "hodge": [
+   15,
+   39
+  ],
+  "O7": "x0",
+  "room": 38.0,
+  "nontoric": 4,
+  "clusters": [
+   13,
+   14
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6d07a2ec5dfa",
+  "weights": [
+   8,
+   16,
+   9,
+   3,
+   12
+  ],
+  "d": 48,
+  "hodge": [
+   15,
+   39
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 4,
+  "clusters": [
+   13,
+   14
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6d07a2ec5dfa",
+  "weights": [
+   8,
+   16,
+   9,
+   3,
+   12
+  ],
+  "d": 48,
+  "hodge": [
+   15,
+   39
+  ],
+  "O7": "x3",
+  "room": 3.0,
+  "nontoric": 4,
+  "clusters": [
+   13,
+   14
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6d07a2ec5dfa",
+  "weights": [
+   8,
+   16,
+   9,
+   3,
+   12
+  ],
+  "d": 48,
+  "hodge": [
+   15,
+   39
+  ],
+  "O7": "x4",
+  "room": -12.0,
+  "nontoric": 4,
+  "stop": "room"
+ },
+ {
+  "hash": "8b1f4f21dba8",
+  "weights": [
+   9,
+   45,
+   8,
+   18,
+   10
+  ],
+  "d": 90,
+  "hodge": [
+   15,
+   39
+  ],
+  "O7": "x0",
+  "room": -4.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "8b1f4f21dba8",
+  "weights": [
+   9,
+   45,
+   8,
+   18,
+   10
+  ],
+  "d": 90,
+  "hodge": [
+   15,
+   39
+  ],
+  "O7": "x1",
+  "room": 77.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 10,
+  "triangles": [
+   [
+    4,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    11,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    10,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    12,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    11,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    13,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    12,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    14,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    13,
+    14,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 14,
+  "stop": "PASS"
+ },
+ {
+  "hash": "8b1f4f21dba8",
+  "weights": [
+   9,
+   45,
+   8,
+   18,
+   10
+  ],
+  "d": 90,
+  "hodge": [
+   15,
+   39
+  ],
+  "O7": "x2",
+  "room": 45.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 11,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "be7a842949ca",
+  "weights": [
+   5,
+   35,
+   9,
+   7,
+   14
+  ],
+  "d": 70,
+  "hodge": [
+   15,
+   35
+  ],
+  "O7": "x0",
+  "room": 45.0,
+  "nontoric": 2,
+  "clusters": [
+   16,
+   17
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "be7a842949ca",
+  "weights": [
+   5,
+   35,
+   9,
+   7,
+   14
+  ],
+  "d": 70,
+  "hodge": [
+   15,
+   35
+  ],
+  "O7": "x1",
+  "room": 122.0,
+  "nontoric": 2,
+  "clusters": [
+   16,
+   17
+  ],
+  "nspin": 3,
+  "triangles": [
+   [
+    1,
+    8,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    7,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    9,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    8,
+    9,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 4,
+  "stop": "PASS"
+ },
+ {
+  "hash": "d1d8ae70a143",
+  "weights": [
+   5,
+   10,
+   6,
+   6,
+   3
+  ],
+  "d": 30,
+  "hodge": [
+   15,
+   39
+  ],
+  "O7": "x0",
+  "room": 66.0,
+  "nontoric": 8,
+  "clusters": [
+   9,
+   10,
+   11
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "d1d8ae70a143",
+  "weights": [
+   5,
+   10,
+   6,
+   6,
+   3
+  ],
+  "d": 30,
+  "hodge": [
+   15,
+   39
+  ],
+  "O7": "x2",
+  "room": 9.0,
+  "nontoric": 8,
+  "clusters": [
+   9,
+   10,
+   11
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "d1d8ae70a143",
+  "weights": [
+   5,
+   10,
+   6,
+   6,
+   3
+  ],
+  "d": 30,
+  "hodge": [
+   15,
+   39
+  ],
+  "O7": "x3",
+  "room": 9.0,
+  "nontoric": 8,
+  "clusters": [
+   9,
+   10,
+   11
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "d1d8ae70a143",
+  "weights": [
+   5,
+   10,
+   6,
+   6,
+   3
+  ],
+  "d": 30,
+  "hodge": [
+   15,
+   39
+  ],
+  "O7": "x4",
+  "room": -46.0,
+  "nontoric": 8,
+  "stop": "room"
+ },
+ {
+  "hash": "d9777206a663",
+  "weights": [
+   18,
+   9,
+   4,
+   9,
+   5
+  ],
+  "d": 45,
+  "hodge": [
+   15,
+   39
+  ],
+  "O7": "x0",
+  "room": 77.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 11,
+  "triangles": [
+   [
+    1,
+    6,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    9,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    8,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    11,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    10,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    12,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    11,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    13,
+    12,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 26,
+  "stop": "PASS"
+ },
+ {
+  "hash": "d9777206a663",
+  "weights": [
+   18,
+   9,
+   4,
+   9,
+   5
+  ],
+  "d": 45,
+  "hodge": [
+   15,
+   39
+  ],
+  "O7": "x2",
+  "room": 59.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 11,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "eebb815f7107",
+  "weights": [
+   5,
+   6,
+   5,
+   16,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   15,
+   27
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 1,
+  "clusters": [
+   17
+  ],
+  "nspin": 16,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "eebb815f7107",
+  "weights": [
+   5,
+   6,
+   5,
+   16,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   15,
+   27
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 1,
+  "clusters": [
+   17
+  ],
+  "nspin": 16,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "20a6af6f2738",
+  "weights": [
+   10,
+   8,
+   15,
+   3,
+   12
+  ],
+  "d": 48,
+  "hodge": [
+   16,
+   28
+  ],
+  "O7": "x0",
+  "room": 3.0,
+  "nontoric": 1,
+  "clusters": [
+   19
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "20a6af6f2738",
+  "weights": [
+   10,
+   8,
+   15,
+   3,
+   12
+  ],
+  "d": 48,
+  "hodge": [
+   16,
+   28
+  ],
+  "O7": "x4",
+  "room": -29.0,
+  "nontoric": 1,
+  "stop": "room"
+ },
+ {
+  "hash": "91c9405e7ede",
+  "weights": [
+   7,
+   2,
+   20,
+   4,
+   11
+  ],
+  "d": 44,
+  "hodge": [
+   16,
+   52
+  ],
+  "O7": "x0",
+  "room": -39.0,
+  "nontoric": 1,
+  "stop": "room"
+ },
+ {
+  "hash": "91c9405e7ede",
+  "weights": [
+   7,
+   2,
+   20,
+   4,
+   11
+  ],
+  "d": 44,
+  "hodge": [
+   16,
+   52
+  ],
+  "O7": "x2",
+  "room": 198.0,
+  "nontoric": 1,
+  "clusters": [
+   17
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    5,
+    4,
+    9,
+    "P1s",
+    4
+   ],
+   [
+    8,
+    15,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    14,
+    15,
+    7,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 3,
+  "stop": "PASS"
+ },
+ {
+  "hash": "91c9405e7ede",
+  "weights": [
+   7,
+   2,
+   20,
+   4,
+   11
+  ],
+  "d": 44,
+  "hodge": [
+   16,
+   52
+  ],
+  "O7": "x4",
+  "room": 2.0,
+  "nontoric": 1,
+  "clusters": [
+   17
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    5,
+    4,
+    9,
+    "P1s",
+    4
+   ],
+   [
+    14,
+    15,
+    7,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "11598d007676",
+  "weights": [
+   17,
+   6,
+   4,
+   8,
+   5
+  ],
+  "d": 40,
+  "hodge": [
+   17,
+   29
+  ],
+  "O7": "x0",
+  "room": 54.0,
+  "nontoric": 4,
+  "clusters": [
+   16
+  ],
+  "nspin": 6,
+  "triangles": [
+   [
+    2,
+    8,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    4,
+    11,
+    "P1s",
+    5
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "11598d007676",
+  "weights": [
+   17,
+   6,
+   4,
+   8,
+   5
+  ],
+  "d": 40,
+  "hodge": [
+   17,
+   29
+  ],
+  "O7": "x4",
+  "room": 10.0,
+  "nontoric": 4,
+  "clusters": [
+   16
+  ],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "18ba1b940256",
+  "weights": [
+   15,
+   6,
+   8,
+   4,
+   3
+  ],
+  "d": 36,
+  "hodge": [
+   17,
+   41
+  ],
+  "O7": "x0",
+  "room": 74.0,
+  "nontoric": 3,
+  "clusters": [
+   18
+  ],
+  "nspin": 7,
+  "triangles": [
+   [
+    1,
+    3,
+    9,
+    "irr",
+    3
+   ],
+   [
+    3,
+    9,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    8,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    9,
+    8,
+    3,
+    "P1s",
+    2
+   ],
+   [
+    9,
+    3,
+    8,
+    "irr",
+    3
+   ],
+   [
+    12,
+    7,
+    3,
+    "P1s",
+    4
+   ]
+  ],
+  "n_tri": 6,
+  "stop": "PASS"
+ },
+ {
+  "hash": "18ba1b940256",
+  "weights": [
+   15,
+   6,
+   8,
+   4,
+   3
+  ],
+  "d": 36,
+  "hodge": [
+   17,
+   41
+  ],
+  "O7": "x2",
+  "room": -8.0,
+  "nontoric": 3,
+  "stop": "room"
+ },
+ {
+  "hash": "18ba1b940256",
+  "weights": [
+   15,
+   6,
+   8,
+   4,
+   3
+  ],
+  "d": 36,
+  "hodge": [
+   17,
+   41
+  ],
+  "O7": "x4",
+  "room": 10.0,
+  "nontoric": 3,
+  "clusters": [
+   18
+  ],
+  "nspin": 8,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "5d8f2d2675c4",
+  "weights": [
+   10,
+   8,
+   3,
+   21,
+   6
+  ],
+  "d": 48,
+  "hodge": [
+   17,
+   41
+  ],
+  "O7": "x0",
+  "room": -18.0,
+  "nontoric": 0,
+  "stop": "room"
+ },
+ {
+  "hash": "5d8f2d2675c4",
+  "weights": [
+   10,
+   8,
+   3,
+   21,
+   6
+  ],
+  "d": 48,
+  "hodge": [
+   17,
+   41
+  ],
+  "O7": "x2",
+  "room": 3.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "5d8f2d2675c4",
+  "weights": [
+   10,
+   8,
+   3,
+   21,
+   6
+  ],
+  "d": 48,
+  "hodge": [
+   17,
+   41
+  ],
+  "O7": "x3",
+  "room": 81.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6ce98955057b",
+  "weights": [
+   10,
+   30,
+   9,
+   6,
+   5
+  ],
+  "d": 60,
+  "hodge": [
+   17,
+   35
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 3,
+  "clusters": [
+   16,
+   17,
+   18
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6ce98955057b",
+  "weights": [
+   10,
+   30,
+   9,
+   6,
+   5
+  ],
+  "d": 60,
+  "hodge": [
+   17,
+   35
+  ],
+  "O7": "x1",
+  "room": 153.0,
+  "nontoric": 3,
+  "clusters": [
+   16,
+   17,
+   18
+  ],
+  "nspin": 8,
+  "triangles": [
+   [
+    2,
+    5,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    11,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    10,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    13,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    11,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    14,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    13,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    2,
+    14,
+    "irr",
+    2
+   ],
+   [
+    5,
+    2,
+    10,
+    "irr",
+    2
+   ],
+   [
+    5,
+    12,
+    10,
+    "irr",
+    2
+   ]
+  ],
+  "n_tri": 39,
+  "stop": "PASS"
+ },
+ {
+  "hash": "6ce98955057b",
+  "weights": [
+   10,
+   30,
+   9,
+   6,
+   5
+  ],
+  "d": 60,
+  "hodge": [
+   17,
+   35
+  ],
+  "O7": "x2",
+  "room": 17.0,
+  "nontoric": 3,
+  "clusters": [
+   16,
+   17,
+   18
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6ce98955057b",
+  "weights": [
+   10,
+   30,
+   9,
+   6,
+   5
+  ],
+  "d": 60,
+  "hodge": [
+   17,
+   35
+  ],
+  "O7": "x4",
+  "room": -4.0,
+  "nontoric": 3,
+  "stop": "room"
+ },
+ {
+  "hash": "700133375e9c",
+  "weights": [
+   3,
+   10,
+   3,
+   16,
+   8
+  ],
+  "d": 40,
+  "hodge": [
+   17,
+   33
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 3,
+  "clusters": [
+   13,
+   14,
+   16
+  ],
+  "nspin": 14,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "700133375e9c",
+  "weights": [
+   3,
+   10,
+   3,
+   16,
+   8
+  ],
+  "d": 40,
+  "hodge": [
+   17,
+   33
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 3,
+  "clusters": [
+   13,
+   14,
+   16
+  ],
+  "nspin": 14,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a2117f57e89d",
+  "weights": [
+   10,
+   20,
+   9,
+   15,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   17,
+   29
+  ],
+  "O7": "x0",
+  "room": 24.0,
+  "nontoric": 4,
+  "clusters": [
+   15,
+   16
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a2117f57e89d",
+  "weights": [
+   10,
+   20,
+   9,
+   15,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   17,
+   29
+  ],
+  "O7": "x2",
+  "room": 24.0,
+  "nontoric": 4,
+  "clusters": [
+   15,
+   16
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a2117f57e89d",
+  "weights": [
+   10,
+   20,
+   9,
+   15,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   17,
+   29
+  ],
+  "O7": "x3",
+  "room": -15.0,
+  "nontoric": 4,
+  "stop": "room"
+ },
+ {
+  "hash": "a2117f57e89d",
+  "weights": [
+   10,
+   20,
+   9,
+   15,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   17,
+   29
+  ],
+  "O7": "x4",
+  "room": 3.0,
+  "nontoric": 4,
+  "clusters": [
+   15,
+   16
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c5835a6172a0",
+  "weights": [
+   8,
+   8,
+   5,
+   7,
+   4
+  ],
+  "d": 32,
+  "hodge": [
+   17,
+   29
+  ],
+  "O7": "x0",
+  "room": 16.0,
+  "nontoric": 6,
+  "clusters": [
+   14,
+   15
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c5835a6172a0",
+  "weights": [
+   8,
+   8,
+   5,
+   7,
+   4
+  ],
+  "d": 32,
+  "hodge": [
+   17,
+   29
+  ],
+  "O7": "x1",
+  "room": 16.0,
+  "nontoric": 6,
+  "clusters": [
+   14,
+   15
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "ef267d9e77af",
+  "weights": [
+   12,
+   18,
+   5,
+   45,
+   10
+  ],
+  "d": 90,
+  "hodge": [
+   17,
+   41
+  ],
+  "O7": "x0",
+  "room": 45.0,
+  "nontoric": 1,
+  "clusters": [
+   17
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "ef267d9e77af",
+  "weights": [
+   12,
+   18,
+   5,
+   45,
+   10
+  ],
+  "d": 90,
+  "hodge": [
+   17,
+   41
+  ],
+  "O7": "x2",
+  "room": 24.0,
+  "nontoric": 1,
+  "clusters": [
+   17
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "ef267d9e77af",
+  "weights": [
+   12,
+   18,
+   5,
+   45,
+   10
+  ],
+  "d": 90,
+  "hodge": [
+   17,
+   41
+  ],
+  "O7": "x3",
+  "room": 87.0,
+  "nontoric": 1,
+  "clusters": [
+   17
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    4,
+    13,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    10,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    14,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    13,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    15,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    14,
+    15,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 6,
+  "stop": "PASS"
+ },
+ {
+  "hash": "fd4794a10397",
+  "weights": [
+   16,
+   8,
+   7,
+   5,
+   4
+  ],
+  "d": 40,
+  "hodge": [
+   17,
+   29
+  ],
+  "O7": "x0",
+  "room": 71.0,
+  "nontoric": 2,
+  "clusters": [
+   18,
+   19
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "fd4794a10397",
+  "weights": [
+   16,
+   8,
+   7,
+   5,
+   4
+  ],
+  "d": 40,
+  "hodge": [
+   17,
+   29
+  ],
+  "O7": "x4",
+  "room": -25.0,
+  "nontoric": 2,
+  "stop": "room"
+ },
+ {
+  "hash": "2cea7f2fc4c0",
+  "weights": [
+   15,
+   6,
+   5,
+   6,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   18,
+   30
+  ],
+  "O7": "x0",
+  "room": 33.0,
+  "nontoric": 5,
+  "clusters": [
+   17
+  ],
+  "nspin": 3,
+  "triangles": [
+   [
+    13,
+    12,
+    11,
+    "P1s",
+    6
+   ],
+   [
+    13,
+    11,
+    12,
+    "P1s",
+    6
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "2cea7f2fc4c0",
+  "weights": [
+   15,
+   6,
+   5,
+   6,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   18,
+   30
+  ],
+  "O7": "x2",
+  "room": 24.0,
+  "nontoric": 5,
+  "clusters": [
+   17
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "559cfae35759",
+  "weights": [
+   5,
+   8,
+   5,
+   18,
+   12
+  ],
+  "d": 48,
+  "hodge": [
+   18,
+   18
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 1,
+  "clusters": [
+   20
+  ],
+  "nspin": 19,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "559cfae35759",
+  "weights": [
+   5,
+   8,
+   5,
+   18,
+   12
+  ],
+  "d": 48,
+  "hodge": [
+   18,
+   18
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 1,
+  "clusters": [
+   20
+  ],
+  "nspin": 19,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "805ce019d35a",
+  "weights": [
+   2,
+   15,
+   5,
+   11,
+   2
+  ],
+  "d": 35,
+  "hodge": [
+   18,
+   66
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 2,
+  "clusters": [
+   19,
+   20
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "805ce019d35a",
+  "weights": [
+   2,
+   15,
+   5,
+   11,
+   2
+  ],
+  "d": 35,
+  "hodge": [
+   18,
+   66
+  ],
+  "O7": "x4",
+  "room": 6.0,
+  "nontoric": 2,
+  "clusters": [
+   19,
+   20
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c6e9b3454e08",
+  "weights": [
+   4,
+   5,
+   12,
+   21,
+   3
+  ],
+  "d": 45,
+  "hodge": [
+   18,
+   42
+  ],
+  "O7": "x0",
+  "room": 3.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c6e9b3454e08",
+  "weights": [
+   4,
+   5,
+   12,
+   21,
+   3
+  ],
+  "d": 45,
+  "hodge": [
+   18,
+   42
+  ],
+  "O7": "x2",
+  "room": 33.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [
+   [
+    16,
+    9,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    16,
+    7,
+    9,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "03bc5bd99997",
+  "weights": [
+   10,
+   6,
+   11,
+   3,
+   6
+  ],
+  "d": 36,
+  "hodge": [
+   19,
+   49
+  ],
+  "O7": "x1",
+  "room": 9.0,
+  "nontoric": 5,
+  "clusters": [
+   18
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "03bc5bd99997",
+  "weights": [
+   10,
+   6,
+   11,
+   3,
+   6
+  ],
+  "d": 36,
+  "hodge": [
+   19,
+   49
+  ],
+  "O7": "x4",
+  "room": 9.0,
+  "nontoric": 5,
+  "clusters": [
+   18
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "24868aecbc27",
+  "weights": [
+   9,
+   9,
+   2,
+   12,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   19,
+   43
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 11,
+  "clusters": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "24868aecbc27",
+  "weights": [
+   9,
+   9,
+   2,
+   12,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   19,
+   43
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 11,
+  "clusters": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "24868aecbc27",
+  "weights": [
+   9,
+   9,
+   2,
+   12,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   19,
+   43
+  ],
+  "O7": "x2",
+  "room": -25.0,
+  "nontoric": 11,
+  "stop": "room"
+ },
+ {
+  "hash": "24868aecbc27",
+  "weights": [
+   9,
+   9,
+   2,
+   12,
+   4
+  ],
+  "d": 36,
+  "hodge": [
+   19,
+   43
+  ],
+  "O7": "x4",
+  "room": 6.0,
+  "nontoric": 11,
+  "clusters": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "7a580319d156",
+  "weights": [
+   13,
+   9,
+   12,
+   8,
+   6
+  ],
+  "d": 48,
+  "hodge": [
+   19,
+   19
+  ],
+  "O7": "x3",
+  "room": -11.0,
+  "nontoric": 4,
+  "stop": "room"
+ },
+ {
+  "hash": "7a580319d156",
+  "weights": [
+   13,
+   9,
+   12,
+   8,
+   6
+  ],
+  "d": 48,
+  "hodge": [
+   19,
+   19
+  ],
+  "O7": "x4",
+  "room": -18.0,
+  "nontoric": 4,
+  "stop": "room"
+ },
+ {
+  "hash": "a16f168ecf5b",
+  "weights": [
+   4,
+   20,
+   3,
+   27,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   19,
+   67
+  ],
+  "O7": "x0",
+  "room": 45.0,
+  "nontoric": 2,
+  "clusters": [
+   20
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a16f168ecf5b",
+  "weights": [
+   4,
+   20,
+   3,
+   27,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   19,
+   67
+  ],
+  "O7": "x2",
+  "room": 38.0,
+  "nontoric": 2,
+  "clusters": [
+   20
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a16f168ecf5b",
+  "weights": [
+   4,
+   20,
+   3,
+   27,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   19,
+   67
+  ],
+  "O7": "x3",
+  "room": 201.0,
+  "nontoric": 2,
+  "clusters": [
+   20
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "b06188a40203",
+  "weights": [
+   3,
+   11,
+   18,
+   8,
+   4
+  ],
+  "d": 44,
+  "hodge": [
+   19,
+   29
+  ],
+  "O7": "x2",
+  "room": 43.0,
+  "nontoric": 4,
+  "clusters": [
+   18
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    5,
+    14,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    13,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    15,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    14,
+    15,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 4,
+  "stop": "PASS"
+ },
+ {
+  "hash": "f3e956a1fe60",
+  "weights": [
+   6,
+   5,
+   17,
+   7,
+   6
+  ],
+  "d": 41,
+  "hodge": [
+   19,
+   19
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "f3e956a1fe60",
+  "weights": [
+   6,
+   5,
+   17,
+   7,
+   6
+  ],
+  "d": 41,
+  "hodge": [
+   19,
+   19
+  ],
+  "O7": "x4",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "429a1303e997",
+  "weights": [
+   10,
+   4,
+   3,
+   3,
+   4
+  ],
+  "d": 24,
+  "hodge": [
+   20,
+   32
+  ],
+  "O7": "x0",
+  "room": 77.0,
+  "nontoric": 12,
+  "clusters": [
+   11,
+   12
+  ],
+  "nspin": 9,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "429a1303e997",
+  "weights": [
+   10,
+   4,
+   3,
+   3,
+   4
+  ],
+  "d": 24,
+  "hodge": [
+   20,
+   32
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 12,
+  "clusters": [
+   11,
+   12
+  ],
+  "nspin": 9,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "429a1303e997",
+  "weights": [
+   10,
+   4,
+   3,
+   3,
+   4
+  ],
+  "d": 24,
+  "hodge": [
+   20,
+   32
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 12,
+  "clusters": [
+   11,
+   12
+  ],
+  "nspin": 9,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "429a1303e997",
+  "weights": [
+   10,
+   4,
+   3,
+   3,
+   4
+  ],
+  "d": 24,
+  "hodge": [
+   20,
+   32
+  ],
+  "O7": "x3",
+  "room": 6.0,
+  "nontoric": 12,
+  "clusters": [
+   11,
+   12
+  ],
+  "nspin": 9,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "429a1303e997",
+  "weights": [
+   10,
+   4,
+   3,
+   3,
+   4
+  ],
+  "d": 24,
+  "hodge": [
+   20,
+   32
+  ],
+  "O7": "x4",
+  "room": 6.0,
+  "nontoric": 12,
+  "clusters": [
+   11,
+   12
+  ],
+  "nspin": 9,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "88cea154a007",
+  "weights": [
+   5,
+   3,
+   12,
+   16,
+   12
+  ],
+  "d": 48,
+  "hodge": [
+   20,
+   32
+  ],
+  "O7": "x2",
+  "room": 23.0,
+  "nontoric": 9,
+  "clusters": [
+   13,
+   14,
+   15
+  ],
+  "nspin": 2,
+  "triangles": [
+   [
+    10,
+    12,
+    11,
+    "P1s",
+    4
+   ],
+   [
+    10,
+    11,
+    12,
+    "P1s",
+    4
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "88cea154a007",
+  "weights": [
+   5,
+   3,
+   12,
+   16,
+   12
+  ],
+  "d": 48,
+  "hodge": [
+   20,
+   32
+  ],
+  "O7": "x4",
+  "room": 23.0,
+  "nontoric": 9,
+  "clusters": [
+   13,
+   14,
+   15
+  ],
+  "nspin": 2,
+  "triangles": [
+   [
+    10,
+    12,
+    11,
+    "P1s",
+    4
+   ],
+   [
+    10,
+    11,
+    12,
+    "P1s",
+    4
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "c26d97b470b2",
+  "weights": [
+   7,
+   4,
+   3,
+   14,
+   4
+  ],
+  "d": 32,
+  "hodge": [
+   20,
+   32
+  ],
+  "O7": "x0",
+  "room": 9.0,
+  "nontoric": 7,
+  "clusters": [
+   17
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c26d97b470b2",
+  "weights": [
+   7,
+   4,
+   3,
+   14,
+   4
+  ],
+  "d": 32,
+  "hodge": [
+   20,
+   32
+  ],
+  "O7": "x2",
+  "room": -67.0,
+  "nontoric": 7,
+  "stop": "room"
+ },
+ {
+  "hash": "047f09706ed5",
+  "weights": [
+   3,
+   3,
+   8,
+   14,
+   2
+  ],
+  "d": 30,
+  "hodge": [
+   21,
+   57
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 9,
+  "clusters": [
+   12
+  ],
+  "nspin": 14,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "047f09706ed5",
+  "weights": [
+   3,
+   3,
+   8,
+   14,
+   2
+  ],
+  "d": 30,
+  "hodge": [
+   21,
+   57
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 9,
+  "clusters": [
+   12
+  ],
+  "nspin": 14,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "047f09706ed5",
+  "weights": [
+   3,
+   3,
+   8,
+   14,
+   2
+  ],
+  "d": 30,
+  "hodge": [
+   21,
+   57
+  ],
+  "O7": "x2",
+  "room": 43.0,
+  "nontoric": 9,
+  "clusters": [
+   12
+  ],
+  "nspin": 14,
+  "triangles": [
+   [
+    6,
+    1,
+    2,
+    "P1s",
+    10
+   ],
+   [
+    6,
+    3,
+    2,
+    "P1s",
+    10
+   ],
+   [
+    6,
+    4,
+    2,
+    "P1s",
+    10
+   ],
+   [
+    10,
+    1,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    10,
+    3,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    10,
+    4,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    10,
+    11,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    11,
+    1,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    11,
+    3,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    11,
+    7,
+    2,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 11,
+  "stop": "PASS"
+ },
+ {
+  "hash": "722c91a19b55",
+  "weights": [
+   11,
+   5,
+   28,
+   4,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   21,
+   33
+  ],
+  "O7": "x2",
+  "room": 126.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "b59d4a408729",
+  "weights": [
+   5,
+   40,
+   11,
+   14,
+   10
+  ],
+  "d": 80,
+  "hodge": [
+   21,
+   33
+  ],
+  "O7": "x0",
+  "room": 3.0,
+  "nontoric": 2,
+  "clusters": [
+   20,
+   21
+  ],
+  "nspin": 13,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "b59d4a408729",
+  "weights": [
+   5,
+   40,
+   11,
+   14,
+   10
+  ],
+  "d": 80,
+  "hodge": [
+   21,
+   33
+  ],
+  "O7": "x1",
+  "room": 94.0,
+  "nontoric": 2,
+  "clusters": [
+   20,
+   21
+  ],
+  "nspin": 13,
+  "triangles": [
+   [
+    2,
+    3,
+    13,
+    "irr",
+    3
+   ],
+   [
+    3,
+    2,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    14,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    13,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    15,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    14,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    16,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    4,
+    16,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    15,
+    16,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    3,
+    16,
+    "irr",
+    3
+   ]
+  ],
+  "n_tri": 35,
+  "stop": "PASS"
+ },
+ {
+  "hash": "b59d4a408729",
+  "weights": [
+   5,
+   40,
+   11,
+   14,
+   10
+  ],
+  "d": 80,
+  "hodge": [
+   21,
+   33
+  ],
+  "O7": "x2",
+  "room": 45.0,
+  "nontoric": 2,
+  "clusters": [
+   20,
+   21
+  ],
+  "nspin": 12,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "d4698eb8f771",
+  "weights": [
+   11,
+   4,
+   3,
+   18,
+   12
+  ],
+  "d": 48,
+  "hodge": [
+   21,
+   33
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 3,
+  "clusters": [
+   22
+  ],
+  "nspin": 8,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "d4698eb8f771",
+  "weights": [
+   11,
+   4,
+   3,
+   18,
+   12
+  ],
+  "d": 48,
+  "hodge": [
+   21,
+   33
+  ],
+  "O7": "x2",
+  "room": -32.0,
+  "nontoric": 3,
+  "stop": "room"
+ },
+ {
+  "hash": "d4698eb8f771",
+  "weights": [
+   11,
+   4,
+   3,
+   18,
+   12
+  ],
+  "d": 48,
+  "hodge": [
+   21,
+   33
+  ],
+  "O7": "x3",
+  "room": 43.0,
+  "nontoric": 3,
+  "clusters": [
+   22
+  ],
+  "nspin": 9,
+  "triangles": [
+   [
+    2,
+    16,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    15,
+    16,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    17,
+    16,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    16,
+    17,
+    "P1s",
+    2
+   ],
+   [
+    10,
+    11,
+    4,
+    "irr",
+    2
+   ],
+   [
+    15,
+    16,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    16,
+    15,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    16,
+    17,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    17,
+    16,
+    2,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 9,
+  "stop": "PASS"
+ },
+ {
+  "hash": "08fa9d6578d3",
+  "weights": [
+   4,
+   4,
+   7,
+   15,
+   6
+  ],
+  "d": 36,
+  "hodge": [
+   22,
+   34
+  ],
+  "O7": "x0",
+  "room": -1.0,
+  "nontoric": 8,
+  "stop": "room"
+ },
+ {
+  "hash": "08fa9d6578d3",
+  "weights": [
+   4,
+   4,
+   7,
+   15,
+   6
+  ],
+  "d": 36,
+  "hodge": [
+   22,
+   34
+  ],
+  "O7": "x1",
+  "room": -1.0,
+  "nontoric": 8,
+  "stop": "room"
+ },
+ {
+  "hash": "31a7c4dbf01b",
+  "weights": [
+   4,
+   8,
+   9,
+   21,
+   6
+  ],
+  "d": 48,
+  "hodge": [
+   22,
+   34
+  ],
+  "O7": "x0",
+  "room": 10.0,
+  "nontoric": 5,
+  "clusters": [
+   18
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "31a7c4dbf01b",
+  "weights": [
+   4,
+   8,
+   9,
+   21,
+   6
+  ],
+  "d": 48,
+  "hodge": [
+   22,
+   34
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 5,
+  "clusters": [
+   18
+  ],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "90221f256e1c",
+  "weights": [
+   17,
+   4,
+   36,
+   9,
+   6
+  ],
+  "d": 72,
+  "hodge": [
+   22,
+   34
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 5,
+  "clusters": [
+   13,
+   16,
+   18,
+   20,
+   21
+  ],
+  "nspin": 11,
+  "triangles": [
+   [
+    3,
+    2,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    2,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    9,
+    2,
+    3,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 3,
+  "stop": "PASS"
+ },
+ {
+  "hash": "90221f256e1c",
+  "weights": [
+   17,
+   4,
+   36,
+   9,
+   6
+  ],
+  "d": 72,
+  "hodge": [
+   22,
+   34
+  ],
+  "O7": "x2",
+  "room": 195.0,
+  "nontoric": 5,
+  "clusters": [
+   13,
+   16,
+   18,
+   20,
+   21
+  ],
+  "nspin": 11,
+  "triangles": [
+   [
+    3,
+    2,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    2,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    12,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    11,
+    12,
+    "irr",
+    2
+   ],
+   [
+    7,
+    11,
+    12,
+    "irr",
+    2
+   ],
+   [
+    9,
+    2,
+    3,
+    "P1s",
+    2
+   ],
+   [
+    11,
+    7,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    12,
+    11,
+    7,
+    "irr",
+    2
+   ],
+   [
+    12,
+    7,
+    11,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 9,
+  "stop": "PASS"
+ },
+ {
+  "hash": "90221f256e1c",
+  "weights": [
+   17,
+   4,
+   36,
+   9,
+   6
+  ],
+  "d": 72,
+  "hodge": [
+   22,
+   34
+  ],
+  "O7": "x3",
+  "room": -25.0,
+  "nontoric": 5,
+  "stop": "room"
+ },
+ {
+  "hash": "90221f256e1c",
+  "weights": [
+   17,
+   4,
+   36,
+   9,
+   6
+  ],
+  "d": 72,
+  "hodge": [
+   22,
+   34
+  ],
+  "O7": "x4",
+  "room": -25.0,
+  "nontoric": 5,
+  "stop": "room"
+ },
+ {
+  "hash": "d2b32128761b",
+  "weights": [
+   11,
+   16,
+   12,
+   15,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   22,
+   16
+  ],
+  "O7": "x0",
+  "room": 31.0,
+  "nontoric": 4,
+  "clusters": [
+   19
+  ],
+  "nspin": 8,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "d2b32128761b",
+  "weights": [
+   11,
+   16,
+   12,
+   15,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   22,
+   16
+  ],
+  "O7": "x3",
+  "room": -60.0,
+  "nontoric": 4,
+  "stop": "room"
+ },
+ {
+  "hash": "d2b32128761b",
+  "weights": [
+   11,
+   16,
+   12,
+   15,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   22,
+   16
+  ],
+  "O7": "x4",
+  "room": -25.0,
+  "nontoric": 4,
+  "stop": "room"
+ },
+ {
+  "hash": "43f5eb249b87",
+  "weights": [
+   5,
+   5,
+   2,
+   12,
+   6
+  ],
+  "d": 30,
+  "hodge": [
+   23,
+   35
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 12,
+  "clusters": [
+   10,
+   11,
+   12,
+   14
+  ],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "43f5eb249b87",
+  "weights": [
+   5,
+   5,
+   2,
+   12,
+   6
+  ],
+  "d": 30,
+  "hodge": [
+   23,
+   35
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 12,
+  "clusters": [
+   10,
+   11,
+   12,
+   14
+  ],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "43f5eb249b87",
+  "weights": [
+   5,
+   5,
+   2,
+   12,
+   6
+  ],
+  "d": 30,
+  "hodge": [
+   23,
+   35
+  ],
+  "O7": "x3",
+  "room": 105.0,
+  "nontoric": 12,
+  "clusters": [
+   10,
+   11,
+   12,
+   14
+  ],
+  "nspin": 10,
+  "triangles": [
+   [
+    1,
+    5,
+    7,
+    "irr",
+    2
+   ],
+   [
+    1,
+    15,
+    7,
+    "irr",
+    2
+   ],
+   [
+    2,
+    5,
+    7,
+    "irr",
+    2
+   ],
+   [
+    2,
+    15,
+    7,
+    "irr",
+    2
+   ],
+   [
+    5,
+    1,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    2,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    15,
+    1,
+    "irr",
+    2
+   ],
+   [
+    7,
+    15,
+    2,
+    "irr",
+    2
+   ]
+  ],
+  "n_tri": 8,
+  "stop": "PASS"
+ },
+ {
+  "hash": "d4ed1522e2d0",
+  "weights": [
+   15,
+   20,
+   7,
+   70,
+   28
+  ],
+  "d": 140,
+  "hodge": [
+   23,
+   31
+  ],
+  "O7": "x0",
+  "room": 45.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "d4ed1522e2d0",
+  "weights": [
+   15,
+   20,
+   7,
+   70,
+   28
+  ],
+  "d": 140,
+  "hodge": [
+   23,
+   31
+  ],
+  "O7": "x2",
+  "room": 10.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "d4ed1522e2d0",
+  "weights": [
+   15,
+   20,
+   7,
+   70,
+   28
+  ],
+  "d": 140,
+  "hodge": [
+   23,
+   31
+  ],
+  "O7": "x3",
+  "room": 77.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 9,
+  "triangles": [
+   [
+    3,
+    12,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    9,
+    12,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "eef4ca7ccc46",
+  "weights": [
+   9,
+   9,
+   8,
+   4,
+   6
+  ],
+  "d": 36,
+  "hodge": [
+   23,
+   23
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 12,
+  "clusters": [
+   11,
+   12,
+   13,
+   14
+  ],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "eef4ca7ccc46",
+  "weights": [
+   9,
+   9,
+   8,
+   4,
+   6
+  ],
+  "d": 36,
+  "hodge": [
+   23,
+   23
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 12,
+  "clusters": [
+   11,
+   12,
+   13,
+   14
+  ],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "eef4ca7ccc46",
+  "weights": [
+   9,
+   9,
+   8,
+   4,
+   6
+  ],
+  "d": 36,
+  "hodge": [
+   23,
+   23
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 12,
+  "clusters": [
+   11,
+   12,
+   13,
+   14
+  ],
+  "nspin": 10,
+  "triangles": [
+   [
+    5,
+    6,
+    10,
+    "P1s",
+    4
+   ],
+   [
+    10,
+    6,
+    5,
+    "P1s",
+    4
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "eef4ca7ccc46",
+  "weights": [
+   9,
+   9,
+   8,
+   4,
+   6
+  ],
+  "d": 36,
+  "hodge": [
+   23,
+   23
+  ],
+  "O7": "x4",
+  "room": -109.0,
+  "nontoric": 12,
+  "stop": "room"
+ },
+ {
+  "hash": "47749ed45c3d",
+  "weights": [
+   4,
+   4,
+   3,
+   11,
+   22
+  ],
+  "d": 44,
+  "hodge": [
+   24,
+   44
+  ],
+  "O7": "x0",
+  "room": -1.0,
+  "nontoric": 15,
+  "stop": "room"
+ },
+ {
+  "hash": "47749ed45c3d",
+  "weights": [
+   4,
+   4,
+   3,
+   11,
+   22
+  ],
+  "d": 44,
+  "hodge": [
+   24,
+   44
+  ],
+  "O7": "x1",
+  "room": -1.0,
+  "nontoric": 15,
+  "stop": "room"
+ },
+ {
+  "hash": "47749ed45c3d",
+  "weights": [
+   4,
+   4,
+   3,
+   11,
+   22
+  ],
+  "d": 44,
+  "hodge": [
+   24,
+   44
+  ],
+  "O7": "x4",
+  "room": 239.0,
+  "nontoric": 15,
+  "clusters": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "638e7b502e40",
+  "weights": [
+   19,
+   15,
+   12,
+   18,
+   8
+  ],
+  "d": 72,
+  "hodge": [
+   24,
+   12
+  ],
+  "O7": "x3",
+  "room": -39.0,
+  "nontoric": 3,
+  "stop": "room"
+ },
+ {
+  "hash": "a0491b510dbb",
+  "weights": [
+   21,
+   6,
+   7,
+   6,
+   8
+  ],
+  "d": 48,
+  "hodge": [
+   24,
+   24
+  ],
+  "O7": "x0",
+  "room": 26.0,
+  "nontoric": 7,
+  "clusters": [
+   21
+  ],
+  "nspin": 9,
+  "triangles": [
+   [
+    1,
+    5,
+    16,
+    "P1s",
+    8
+   ],
+   [
+    1,
+    12,
+    16,
+    "P1s",
+    8
+   ],
+   [
+    1,
+    13,
+    16,
+    "P1s",
+    8
+   ],
+   [
+    3,
+    5,
+    16,
+    "irr",
+    3
+   ],
+   [
+    3,
+    11,
+    16,
+    "irr",
+    3
+   ],
+   [
+    3,
+    13,
+    16,
+    "irr",
+    3
+   ],
+   [
+    5,
+    2,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    2,
+    5,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    2,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    6,
+    5,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 27,
+  "stop": "PASS"
+ },
+ {
+  "hash": "a0491b510dbb",
+  "weights": [
+   21,
+   6,
+   7,
+   6,
+   8
+  ],
+  "d": 48,
+  "hodge": [
+   24,
+   24
+  ],
+  "O7": "x2",
+  "room": 31.0,
+  "nontoric": 7,
+  "clusters": [
+   21
+  ],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a0491b510dbb",
+  "weights": [
+   21,
+   6,
+   7,
+   6,
+   8
+  ],
+  "d": 48,
+  "hodge": [
+   24,
+   24
+  ],
+  "O7": "x4",
+  "room": -109.0,
+  "nontoric": 7,
+  "stop": "room"
+ },
+ {
+  "hash": "c95049e60e4f",
+  "weights": [
+   13,
+   4,
+   24,
+   8,
+   7
+  ],
+  "d": 56,
+  "hodge": [
+   24,
+   32
+  ],
+  "O7": "x0",
+  "room": -11.0,
+  "nontoric": 2,
+  "stop": "room"
+ },
+ {
+  "hash": "c95049e60e4f",
+  "weights": [
+   13,
+   4,
+   24,
+   8,
+   7
+  ],
+  "d": 56,
+  "hodge": [
+   24,
+   32
+  ],
+  "O7": "x2",
+  "room": 74.0,
+  "nontoric": 2,
+  "clusters": [
+   22,
+   23
+  ],
+  "nspin": 6,
+  "triangles": [
+   [
+    6,
+    4,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    15,
+    14,
+    8,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 2,
+  "stop": "PASS"
+ },
+ {
+  "hash": "c95049e60e4f",
+  "weights": [
+   13,
+   4,
+   24,
+   8,
+   7
+  ],
+  "d": 56,
+  "hodge": [
+   24,
+   32
+  ],
+  "O7": "x4",
+  "room": 17.0,
+  "nontoric": 2,
+  "clusters": [
+   22,
+   23
+  ],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "31fb06d10265",
+  "weights": [
+   4,
+   18,
+   5,
+   9,
+   18
+  ],
+  "d": 54,
+  "hodge": [
+   25,
+   31
+  ],
+  "O7": "x2",
+  "room": 24.0,
+  "nontoric": 8,
+  "clusters": [
+   17,
+   19,
+   20,
+   21
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "31fb06d10265",
+  "weights": [
+   4,
+   18,
+   5,
+   9,
+   18
+  ],
+  "d": 54,
+  "hodge": [
+   25,
+   31
+  ],
+  "O7": "x3",
+  "room": 6.0,
+  "nontoric": 8,
+  "clusters": [
+   17,
+   19,
+   20,
+   21
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "299f8a583771",
+  "weights": [
+   9,
+   4,
+   17,
+   6,
+   4
+  ],
+  "d": 40,
+  "hodge": [
+   26,
+   38
+  ],
+  "O7": "x0",
+  "room": 59.0,
+  "nontoric": 9,
+  "clusters": [
+   21
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "299f8a583771",
+  "weights": [
+   9,
+   4,
+   17,
+   6,
+   4
+  ],
+  "d": 40,
+  "hodge": [
+   26,
+   38
+  ],
+  "O7": "x2",
+  "room": -2.0,
+  "nontoric": 9,
+  "stop": "room"
+ },
+ {
+  "hash": "57c90cbded5e",
+  "weights": [
+   19,
+   4,
+   6,
+   7,
+   6
+  ],
+  "d": 42,
+  "hodge": [
+   26,
+   32
+  ],
+  "O7": "x0",
+  "room": 57.0,
+  "nontoric": 12,
+  "clusters": [
+   16,
+   18
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "57c90cbded5e",
+  "weights": [
+   19,
+   4,
+   6,
+   7,
+   6
+  ],
+  "d": 42,
+  "hodge": [
+   26,
+   32
+  ],
+  "O7": "x3",
+  "room": 10.0,
+  "nontoric": 12,
+  "clusters": [
+   16,
+   18
+  ],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "8dd14f2f706e",
+  "weights": [
+   6,
+   5,
+   16,
+   3,
+   5
+  ],
+  "d": 35,
+  "hodge": [
+   26,
+   28
+  ],
+  "O7": "x2",
+  "room": 70.0,
+  "nontoric": 12,
+  "clusters": [
+   17,
+   18
+  ],
+  "nspin": 8,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a6119dcda2dc",
+  "weights": [
+   19,
+   12,
+   18,
+   63,
+   14
+  ],
+  "d": 126,
+  "hodge": [
+   26,
+   14
+  ],
+  "O7": "x0",
+  "room": 24.0,
+  "nontoric": 2,
+  "clusters": [
+   27
+  ],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "a6119dcda2dc",
+  "weights": [
+   19,
+   12,
+   18,
+   63,
+   14
+  ],
+  "d": 126,
+  "hodge": [
+   26,
+   14
+  ],
+  "O7": "x3",
+  "room": -15.0,
+  "nontoric": 2,
+  "stop": "room"
+ },
+ {
+  "hash": "cc81570c3e74",
+  "weights": [
+   22,
+   19,
+   6,
+   9,
+   7
+  ],
+  "d": 63,
+  "hodge": [
+   26,
+   14
+  ],
+  "O7": "x0",
+  "room": -15.0,
+  "nontoric": 2,
+  "stop": "room"
+ },
+ {
+  "hash": "0a8255ca471e",
+  "weights": [
+   10,
+   12,
+   5,
+   27,
+   18
+  ],
+  "d": 72,
+  "hodge": [
+   27,
+   15
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 1,
+  "clusters": [
+   29
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "e0db64d880f1",
+  "weights": [
+   4,
+   44,
+   7,
+   11,
+   22
+  ],
+  "d": 88,
+  "hodge": [
+   27,
+   39
+  ],
+  "O7": "x0",
+  "room": 59.0,
+  "nontoric": 6,
+  "clusters": [
+   19,
+   20,
+   21,
+   22,
+   23,
+   25
+  ],
+  "nspin": 18,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "e0db64d880f1",
+  "weights": [
+   4,
+   44,
+   7,
+   11,
+   22
+  ],
+  "d": 88,
+  "hodge": [
+   27,
+   39
+  ],
+  "O7": "x1",
+  "room": 201.0,
+  "nontoric": 6,
+  "clusters": [
+   19,
+   20,
+   21,
+   22,
+   23,
+   25
+  ],
+  "nspin": 18,
+  "triangles": [
+   [
+    1,
+    3,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    8,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    7,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    9,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    8,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    11,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    10,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    12,
+    11,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 64,
+  "stop": "PASS"
+ },
+ {
+  "hash": "e0db64d880f1",
+  "weights": [
+   4,
+   44,
+   7,
+   11,
+   22
+  ],
+  "d": 88,
+  "hodge": [
+   27,
+   39
+  ],
+  "O7": "x2",
+  "room": 31.0,
+  "nontoric": 6,
+  "clusters": [
+   19,
+   20,
+   21,
+   22,
+   23,
+   25
+  ],
+  "nspin": 18,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "e0db64d880f1",
+  "weights": [
+   4,
+   44,
+   7,
+   11,
+   22
+  ],
+  "d": 88,
+  "hodge": [
+   27,
+   39
+  ],
+  "O7": "x3",
+  "room": -8.0,
+  "nontoric": 6,
+  "stop": "room"
+ },
+ {
+  "hash": "e0db64d880f1",
+  "weights": [
+   4,
+   44,
+   7,
+   11,
+   22
+  ],
+  "d": 88,
+  "hodge": [
+   27,
+   39
+  ],
+  "O7": "x4",
+  "room": 12.0,
+  "nontoric": 6,
+  "clusters": [
+   19,
+   20,
+   21,
+   22,
+   23,
+   25
+  ],
+  "nspin": 18,
+  "triangles": [
+   [
+    4,
+    3,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    8,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    7,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    9,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    8,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    3,
+    4,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    8,
+    4,
+    "P1s",
+    2
+   ],
+   [
+    8,
+    7,
+    4,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 20,
+  "stop": "PASS"
+ },
+ {
+  "hash": "51b8142b90a4",
+  "weights": [
+   9,
+   8,
+   37,
+   6,
+   20
+  ],
+  "d": 80,
+  "hodge": [
+   28,
+   24
+  ],
+  "O7": "x0",
+  "room": 24.0,
+  "nontoric": 1,
+  "clusters": [
+   29
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "51b8142b90a4",
+  "weights": [
+   9,
+   8,
+   37,
+   6,
+   20
+  ],
+  "d": 80,
+  "hodge": [
+   28,
+   24
+  ],
+  "O7": "x2",
+  "room": 2.0,
+  "nontoric": 1,
+  "clusters": [
+   29
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6e7760201510",
+  "weights": [
+   16,
+   28,
+   19,
+   7,
+   70
+  ],
+  "d": 140,
+  "hodge": [
+   28,
+   26
+  ],
+  "O7": "x4",
+  "room": 77.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 15,
+  "triangles": [
+   [
+    2,
+    4,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    9,
+    8,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    23,
+    22,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    22,
+    23,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    16,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    5,
+    14,
+    16,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    2,
+    23,
+    "irr",
+    2
+   ],
+   [
+    8,
+    4,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    8,
+    9,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    8,
+    2,
+    9,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 22,
+  "stop": "PASS"
+ },
+ {
+  "hash": "e82797ccd34c",
+  "weights": [
+   9,
+   18,
+   17,
+   4,
+   24
+  ],
+  "d": 72,
+  "hodge": [
+   28,
+   16
+  ],
+  "O7": "x0",
+  "room": -4.0,
+  "nontoric": 11,
+  "stop": "room"
+ },
+ {
+  "hash": "e82797ccd34c",
+  "weights": [
+   9,
+   18,
+   17,
+   4,
+   24
+  ],
+  "d": 72,
+  "hodge": [
+   28,
+   16
+  ],
+  "O7": "x1",
+  "room": -8.0,
+  "nontoric": 11,
+  "stop": "room"
+ },
+ {
+  "hash": "e82797ccd34c",
+  "weights": [
+   9,
+   18,
+   17,
+   4,
+   24
+  ],
+  "d": 72,
+  "hodge": [
+   28,
+   16
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 11,
+  "clusters": [
+   16,
+   17,
+   18,
+   19
+  ],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "29c35c907db3",
+  "weights": [
+   11,
+   33,
+   10,
+   6,
+   6
+  ],
+  "d": 66,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x0",
+  "room": 59.0,
+  "nontoric": 15,
+  "clusters": [
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "29c35c907db3",
+  "weights": [
+   11,
+   33,
+   10,
+   6,
+   6
+  ],
+  "d": 66,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x1",
+  "room": -34.0,
+  "nontoric": 15,
+  "stop": "room"
+ },
+ {
+  "hash": "29c35c907db3",
+  "weights": [
+   11,
+   33,
+   10,
+   6,
+   6
+  ],
+  "d": 66,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x2",
+  "room": -95.0,
+  "nontoric": 15,
+  "stop": "room"
+ },
+ {
+  "hash": "29c35c907db3",
+  "weights": [
+   11,
+   33,
+   10,
+   6,
+   6
+  ],
+  "d": 66,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x3",
+  "room": -8.0,
+  "nontoric": 15,
+  "stop": "room"
+ },
+ {
+  "hash": "29c35c907db3",
+  "weights": [
+   11,
+   33,
+   10,
+   6,
+   6
+  ],
+  "d": 66,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x4",
+  "room": -8.0,
+  "nontoric": 15,
+  "stop": "room"
+ },
+ {
+  "hash": "39a15e979543",
+  "weights": [
+   6,
+   12,
+   7,
+   25,
+   10
+  ],
+  "d": 60,
+  "hodge": [
+   29,
+   17
+  ],
+  "O7": "x0",
+  "room": -18.0,
+  "nontoric": 8,
+  "stop": "room"
+ },
+ {
+  "hash": "569ea3fff76e",
+  "weights": [
+   17,
+   15,
+   6,
+   22,
+   6
+  ],
+  "d": 66,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x2",
+  "room": -1.0,
+  "nontoric": 10,
+  "stop": "room"
+ },
+ {
+  "hash": "569ea3fff76e",
+  "weights": [
+   17,
+   15,
+   6,
+   22,
+   6
+  ],
+  "d": 66,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x4",
+  "room": -1.0,
+  "nontoric": 10,
+  "stop": "room"
+ },
+ {
+  "hash": "7452ad13a4a5",
+  "weights": [
+   8,
+   13,
+   6,
+   9,
+   9
+  ],
+  "d": 45,
+  "hodge": [
+   29,
+   17
+  ],
+  "O7": "x0",
+  "room": 59.0,
+  "nontoric": 12,
+  "clusters": [
+   17,
+   19,
+   21
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "89c977cfd5da",
+  "weights": [
+   5,
+   8,
+   7,
+   20,
+   8
+  ],
+  "d": 48,
+  "hodge": [
+   29,
+   17
+  ],
+  "O7": "x0",
+  "room": 59.0,
+  "nontoric": 10,
+  "clusters": [
+   21,
+   23
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "89c977cfd5da",
+  "weights": [
+   5,
+   8,
+   7,
+   20,
+   8
+  ],
+  "d": 48,
+  "hodge": [
+   29,
+   17
+  ],
+  "O7": "x2",
+  "room": -39.0,
+  "nontoric": 10,
+  "stop": "room"
+ },
+ {
+  "hash": "939229ce06f8",
+  "weights": [
+   11,
+   11,
+   5,
+   3,
+   3
+  ],
+  "d": 33,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x0",
+  "room": 43.0,
+  "nontoric": 20,
+  "clusters": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "939229ce06f8",
+  "weights": [
+   11,
+   11,
+   5,
+   3,
+   3
+  ],
+  "d": 33,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x1",
+  "room": 43.0,
+  "nontoric": 20,
+  "clusters": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "939229ce06f8",
+  "weights": [
+   11,
+   11,
+   5,
+   3,
+   3
+  ],
+  "d": 33,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x2",
+  "room": -172.0,
+  "nontoric": 20,
+  "stop": "room"
+ },
+ {
+  "hash": "939229ce06f8",
+  "weights": [
+   11,
+   11,
+   5,
+   3,
+   3
+  ],
+  "d": 33,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x3",
+  "room": -15.0,
+  "nontoric": 20,
+  "stop": "room"
+ },
+ {
+  "hash": "939229ce06f8",
+  "weights": [
+   11,
+   11,
+   5,
+   3,
+   3
+  ],
+  "d": 33,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x4",
+  "room": -15.0,
+  "nontoric": 20,
+  "stop": "room"
+ },
+ {
+  "hash": "c6b5a46581ee",
+  "weights": [
+   5,
+   15,
+   4,
+   24,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x0",
+  "room": 59.0,
+  "nontoric": 9,
+  "clusters": [
+   17,
+   19,
+   20,
+   21,
+   23
+  ],
+  "nspin": 9,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c6b5a46581ee",
+  "weights": [
+   5,
+   15,
+   4,
+   24,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x1",
+  "room": -8.0,
+  "nontoric": 9,
+  "stop": "room"
+ },
+ {
+  "hash": "c6b5a46581ee",
+  "weights": [
+   5,
+   15,
+   4,
+   24,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x3",
+  "room": 74.0,
+  "nontoric": 9,
+  "clusters": [
+   17,
+   19,
+   20,
+   21,
+   23
+  ],
+  "nspin": 9,
+  "triangles": [
+   [
+    1,
+    7,
+    3,
+    "irr",
+    2
+   ],
+   [
+    3,
+    7,
+    1,
+    "irr",
+    2
+   ],
+   [
+    3,
+    1,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    7,
+    3,
+    "irr",
+    2
+   ],
+   [
+    4,
+    3,
+    7,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    1,
+    3,
+    "P1s",
+    2
+   ],
+   [
+    9,
+    24,
+    2,
+    "irr",
+    2
+   ],
+   [
+    10,
+    1,
+    3,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 8,
+  "stop": "PASS"
+ },
+ {
+  "hash": "dfbaa96aa456",
+  "weights": [
+   13,
+   8,
+   12,
+   15,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   29,
+   17
+  ],
+  "O7": "x0",
+  "room": 59.0,
+  "nontoric": 12,
+  "clusters": [
+   18,
+   20,
+   21
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "dfbaa96aa456",
+  "weights": [
+   13,
+   8,
+   12,
+   15,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   29,
+   17
+  ],
+  "O7": "x3",
+  "room": -46.0,
+  "nontoric": 12,
+  "stop": "room"
+ },
+ {
+  "hash": "f55a2d17d74b",
+  "weights": [
+   9,
+   17,
+   10,
+   4,
+   4
+  ],
+  "d": 44,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x3",
+  "room": -1.0,
+  "nontoric": 10,
+  "stop": "room"
+ },
+ {
+  "hash": "f55a2d17d74b",
+  "weights": [
+   9,
+   17,
+   10,
+   4,
+   4
+  ],
+  "d": 44,
+  "hodge": [
+   29,
+   29
+  ],
+  "O7": "x4",
+  "room": -1.0,
+  "nontoric": 10,
+  "stop": "room"
+ },
+ {
+  "hash": "05e9f3341f91",
+  "weights": [
+   11,
+   27,
+   6,
+   10,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   31,
+   25
+  ],
+  "O7": "x2",
+  "room": -1.0,
+  "nontoric": 9,
+  "stop": "room"
+ },
+ {
+  "hash": "05e9f3341f91",
+  "weights": [
+   11,
+   27,
+   6,
+   10,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   31,
+   25
+  ],
+  "O7": "x3",
+  "room": -81.0,
+  "nontoric": 9,
+  "stop": "room"
+ },
+ {
+  "hash": "05e9f3341f91",
+  "weights": [
+   11,
+   27,
+   6,
+   10,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   31,
+   25
+  ],
+  "O7": "x4",
+  "room": -1.0,
+  "nontoric": 9,
+  "stop": "room"
+ },
+ {
+  "hash": "2cd59d346d29",
+  "weights": [
+   16,
+   24,
+   5,
+   60,
+   15
+  ],
+  "d": 120,
+  "hodge": [
+   31,
+   31
+  ],
+  "O7": "x0",
+  "room": 17.0,
+  "nontoric": 6,
+  "clusters": [
+   20,
+   22,
+   23,
+   24,
+   25,
+   27
+  ],
+  "nspin": 12,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2cd59d346d29",
+  "weights": [
+   16,
+   24,
+   5,
+   60,
+   15
+  ],
+  "d": 120,
+  "hodge": [
+   31,
+   31
+  ],
+  "O7": "x2",
+  "room": 31.0,
+  "nontoric": 6,
+  "clusters": [
+   20,
+   22,
+   23,
+   24,
+   25,
+   27
+  ],
+  "nspin": 11,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2cd59d346d29",
+  "weights": [
+   16,
+   24,
+   5,
+   60,
+   15
+  ],
+  "d": 120,
+  "hodge": [
+   31,
+   31
+  ],
+  "O7": "x3",
+  "room": 94.0,
+  "nontoric": 6,
+  "clusters": [
+   20,
+   22,
+   23,
+   24,
+   25,
+   27
+  ],
+  "nspin": 11,
+  "triangles": [
+   [
+    2,
+    5,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    2,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    14,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    10,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    16,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    14,
+    16,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    18,
+    16,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    16,
+    18,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    2,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    14,
+    10,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 11,
+  "stop": "PASS"
+ },
+ {
+  "hash": "2cd59d346d29",
+  "weights": [
+   16,
+   24,
+   5,
+   60,
+   15
+  ],
+  "d": 120,
+  "hodge": [
+   31,
+   31
+  ],
+  "O7": "x4",
+  "room": -1.0,
+  "nontoric": 6,
+  "stop": "room"
+ },
+ {
+  "hash": "75afd462739f",
+  "weights": [
+   5,
+   60,
+   7,
+   36,
+   12
+  ],
+  "d": 120,
+  "hodge": [
+   31,
+   43
+  ],
+  "O7": "x0",
+  "room": 31.0,
+  "nontoric": 2,
+  "clusters": [
+   31,
+   33
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "75afd462739f",
+  "weights": [
+   5,
+   60,
+   7,
+   36,
+   12
+  ],
+  "d": 120,
+  "hodge": [
+   31,
+   43
+  ],
+  "O7": "x1",
+  "room": 187.0,
+  "nontoric": 2,
+  "clusters": [
+   31,
+   33
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    4,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    11,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    10,
+    11,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 4,
+  "stop": "PASS"
+ },
+ {
+  "hash": "75afd462739f",
+  "weights": [
+   5,
+   60,
+   7,
+   36,
+   12
+  ],
+  "d": 120,
+  "hodge": [
+   31,
+   43
+  ],
+  "O7": "x2",
+  "room": 24.0,
+  "nontoric": 2,
+  "clusters": [
+   31,
+   33
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "d7141c5b52c9",
+  "weights": [
+   18,
+   4,
+   5,
+   5,
+   8
+  ],
+  "d": 40,
+  "hodge": [
+   31,
+   23
+  ],
+  "O7": "x0",
+  "room": 77.0,
+  "nontoric": 18,
+  "clusters": [
+   15,
+   16,
+   17
+  ],
+  "nspin": 13,
+  "triangles": [
+   [
+    6,
+    1,
+    8,
+    "P1s",
+    8
+   ],
+   [
+    6,
+    2,
+    8,
+    "P1s",
+    8
+   ],
+   [
+    6,
+    4,
+    8,
+    "P1s",
+    8
+   ],
+   [
+    6,
+    7,
+    8,
+    "P1s",
+    8
+   ],
+   [
+    7,
+    2,
+    8,
+    "P1s",
+    8
+   ],
+   [
+    7,
+    4,
+    8,
+    "P1s",
+    8
+   ],
+   [
+    7,
+    6,
+    8,
+    "P1s",
+    8
+   ],
+   [
+    7,
+    9,
+    8,
+    "P1s",
+    8
+   ],
+   [
+    8,
+    1,
+    6,
+    "P1s",
+    8
+   ],
+   [
+    8,
+    2,
+    6,
+    "P1s",
+    8
+   ]
+  ],
+  "n_tri": 22,
+  "stop": "PASS"
+ },
+ {
+  "hash": "d7141c5b52c9",
+  "weights": [
+   18,
+   4,
+   5,
+   5,
+   8
+  ],
+  "d": 40,
+  "hodge": [
+   31,
+   23
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 18,
+  "clusters": [
+   15,
+   16,
+   17
+  ],
+  "nspin": 13,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "d7141c5b52c9",
+  "weights": [
+   18,
+   4,
+   5,
+   5,
+   8
+  ],
+  "d": 40,
+  "hodge": [
+   31,
+   23
+  ],
+  "O7": "x3",
+  "room": 6.0,
+  "nontoric": 18,
+  "clusters": [
+   15,
+   16,
+   17
+  ],
+  "nspin": 13,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "02f1ef1c1c85",
+  "weights": [
+   5,
+   5,
+   14,
+   12,
+   4
+  ],
+  "d": 40,
+  "hodge": [
+   32,
+   20
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 16,
+  "clusters": [
+   12,
+   13,
+   14
+  ],
+  "nspin": 16,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "02f1ef1c1c85",
+  "weights": [
+   5,
+   5,
+   14,
+   12,
+   4
+  ],
+  "d": 40,
+  "hodge": [
+   32,
+   20
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 16,
+  "clusters": [
+   12,
+   13,
+   14
+  ],
+  "nspin": 16,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "02f1ef1c1c85",
+  "weights": [
+   5,
+   5,
+   14,
+   12,
+   4
+  ],
+  "d": 40,
+  "hodge": [
+   32,
+   20
+  ],
+  "O7": "x2",
+  "room": 12.0,
+  "nontoric": 16,
+  "clusters": [
+   12,
+   13,
+   14
+  ],
+  "nspin": 16,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "9b83a6b9e08a",
+  "weights": [
+   14,
+   25,
+   6,
+   27,
+   9
+  ],
+  "d": 81,
+  "hodge": [
+   32,
+   20
+  ],
+  "O7": "x0",
+  "room": 45.0,
+  "nontoric": 6,
+  "clusters": [
+   21,
+   25,
+   28
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "b4eb2133cf50",
+  "weights": [
+   15,
+   12,
+   5,
+   32,
+   8
+  ],
+  "d": 72,
+  "hodge": [
+   32,
+   20
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 2,
+  "clusters": [
+   29,
+   31
+  ],
+  "nspin": 8,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "b4eb2133cf50",
+  "weights": [
+   15,
+   12,
+   5,
+   32,
+   8
+  ],
+  "d": 72,
+  "hodge": [
+   32,
+   20
+  ],
+  "O7": "x2",
+  "room": 10.0,
+  "nontoric": 2,
+  "clusters": [
+   29,
+   31
+  ],
+  "nspin": 9,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c9d8b18b345d",
+  "weights": [
+   5,
+   29,
+   6,
+   16,
+   8
+  ],
+  "d": 64,
+  "hodge": [
+   32,
+   24
+  ],
+  "O7": "x4",
+  "room": -39.0,
+  "nontoric": 9,
+  "stop": "room"
+ },
+ {
+  "hash": "db7872918577",
+  "weights": [
+   17,
+   7,
+   63,
+   21,
+   18
+  ],
+  "d": 126,
+  "hodge": [
+   32,
+   26
+  ],
+  "O7": "x2",
+  "room": 84.0,
+  "nontoric": 6,
+  "clusters": [
+   19,
+   20,
+   23,
+   24,
+   26,
+   28
+  ],
+  "nspin": 8,
+  "triangles": [
+   [
+    6,
+    14,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    13,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    15,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    14,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    16,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    15,
+    16,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    17,
+    16,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    16,
+    17,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    18,
+    17,
+    "P1s",
+    2
+   ],
+   [
+    6,
+    17,
+    18,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 21,
+  "stop": "PASS"
+ },
+ {
+  "hash": "db7872918577",
+  "weights": [
+   17,
+   7,
+   63,
+   21,
+   18
+  ],
+  "d": 126,
+  "hodge": [
+   32,
+   26
+  ],
+  "O7": "x3",
+  "room": -15.0,
+  "nontoric": 6,
+  "stop": "room"
+ },
+ {
+  "hash": "e4254ca8c0ff",
+  "weights": [
+   5,
+   24,
+   36,
+   12,
+   7
+  ],
+  "d": 84,
+  "hodge": [
+   32,
+   32
+  ],
+  "O7": "x0",
+  "room": 52.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "e4254ca8c0ff",
+  "weights": [
+   5,
+   24,
+   36,
+   12,
+   7
+  ],
+  "d": 84,
+  "hodge": [
+   32,
+   32
+  ],
+  "O7": "x4",
+  "room": 24.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 1,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "0126849e8161",
+  "weights": [
+   5,
+   20,
+   11,
+   36,
+   8
+  ],
+  "d": 80,
+  "hodge": [
+   33,
+   21
+  ],
+  "O7": "x0",
+  "room": 17.0,
+  "nontoric": 6,
+  "clusters": [
+   27,
+   28
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "0126849e8161",
+  "weights": [
+   5,
+   20,
+   11,
+   36,
+   8
+  ],
+  "d": 80,
+  "hodge": [
+   33,
+   21
+  ],
+  "O7": "x1",
+  "room": -22.0,
+  "nontoric": 6,
+  "stop": "room"
+ },
+ {
+  "hash": "0126849e8161",
+  "weights": [
+   5,
+   20,
+   11,
+   36,
+   8
+  ],
+  "d": 80,
+  "hodge": [
+   33,
+   21
+  ],
+  "O7": "x2",
+  "room": 10.0,
+  "nontoric": 6,
+  "clusters": [
+   27,
+   28
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "0fdcbebd9a5d",
+  "weights": [
+   24,
+   20,
+   19,
+   7,
+   70
+  ],
+  "d": 140,
+  "hodge": [
+   33,
+   11
+  ],
+  "O7": "x4",
+  "room": 30.0,
+  "nontoric": 3,
+  "clusters": [
+   22,
+   24,
+   32
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "1eb6d54e99e5",
+  "weights": [
+   27,
+   6,
+   5,
+   10,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   33,
+   21
+  ],
+  "O7": "x0",
+  "room": 43.0,
+  "nontoric": 14,
+  "clusters": [
+   20,
+   22,
+   23
+  ],
+  "nspin": 5,
+  "triangles": [
+   [
+    9,
+    1,
+    6,
+    "P1s",
+    6
+   ],
+   [
+    9,
+    7,
+    6,
+    "P1s",
+    6
+   ],
+   [
+    9,
+    6,
+    7,
+    "P1s",
+    6
+   ]
+  ],
+  "n_tri": 3,
+  "stop": "PASS"
+ },
+ {
+  "hash": "1eb6d54e99e5",
+  "weights": [
+   27,
+   6,
+   5,
+   10,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   33,
+   21
+  ],
+  "O7": "x2",
+  "room": 31.0,
+  "nontoric": 14,
+  "clusters": [
+   20,
+   22,
+   23
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "1eb6d54e99e5",
+  "weights": [
+   27,
+   6,
+   5,
+   10,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   33,
+   21
+  ],
+  "O7": "x3",
+  "room": -29.0,
+  "nontoric": 14,
+  "stop": "room"
+ },
+ {
+  "hash": "4fceffa78421",
+  "weights": [
+   21,
+   6,
+   5,
+   8,
+   8
+  ],
+  "d": 48,
+  "hodge": [
+   33,
+   21
+  ],
+  "O7": "x0",
+  "room": 57.0,
+  "nontoric": 15,
+  "clusters": [
+   18,
+   19,
+   21
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "4fceffa78421",
+  "weights": [
+   21,
+   6,
+   5,
+   8,
+   8
+  ],
+  "d": 48,
+  "hodge": [
+   33,
+   21
+  ],
+  "O7": "x2",
+  "room": 17.0,
+  "nontoric": 15,
+  "clusters": [
+   18,
+   19,
+   21
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "4fceffa78421",
+  "weights": [
+   21,
+   6,
+   5,
+   8,
+   8
+  ],
+  "d": 48,
+  "hodge": [
+   33,
+   21
+  ],
+  "O7": "x3",
+  "room": -1.0,
+  "nontoric": 15,
+  "stop": "room"
+ },
+ {
+  "hash": "4fceffa78421",
+  "weights": [
+   21,
+   6,
+   5,
+   8,
+   8
+  ],
+  "d": 48,
+  "hodge": [
+   33,
+   21
+  ],
+  "O7": "x4",
+  "room": -1.0,
+  "nontoric": 15,
+  "stop": "room"
+ },
+ {
+  "hash": "882d2a81a173",
+  "weights": [
+   8,
+   24,
+   23,
+   5,
+   60
+  ],
+  "d": 120,
+  "hodge": [
+   33,
+   21
+  ],
+  "O7": "x0",
+  "room": -18.0,
+  "nontoric": 10,
+  "stop": "room"
+ },
+ {
+  "hash": "882d2a81a173",
+  "weights": [
+   8,
+   24,
+   23,
+   5,
+   60
+  ],
+  "d": 120,
+  "hodge": [
+   33,
+   21
+  ],
+  "O7": "x4",
+  "room": 81.0,
+  "nontoric": 10,
+  "clusters": [
+   17,
+   22,
+   23,
+   24
+  ],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "ef4690457768",
+  "weights": [
+   18,
+   8,
+   9,
+   35,
+   10
+  ],
+  "d": 80,
+  "hodge": [
+   33,
+   17
+  ],
+  "O7": "x0",
+  "room": 9.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "151ca301457d",
+  "weights": [
+   35,
+   15,
+   18,
+   12,
+   40
+  ],
+  "d": 120,
+  "hodge": [
+   34,
+   22
+  ],
+  "O7": "x2",
+  "room": -25.0,
+  "nontoric": 2,
+  "stop": "room"
+ },
+ {
+  "hash": "9be7f79a6c20",
+  "weights": [
+   24,
+   24,
+   7,
+   9,
+   8
+  ],
+  "d": 72,
+  "hodge": [
+   34,
+   22
+  ],
+  "O7": "x0",
+  "room": 33.0,
+  "nontoric": 14,
+  "clusters": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "9be7f79a6c20",
+  "weights": [
+   24,
+   24,
+   7,
+   9,
+   8
+  ],
+  "d": 72,
+  "hodge": [
+   34,
+   22
+  ],
+  "O7": "x1",
+  "room": 33.0,
+  "nontoric": 14,
+  "clusters": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "9be7f79a6c20",
+  "weights": [
+   24,
+   24,
+   7,
+   9,
+   8
+  ],
+  "d": 72,
+  "hodge": [
+   34,
+   22
+  ],
+  "O7": "x4",
+  "room": -32.0,
+  "nontoric": 14,
+  "stop": "room"
+ },
+ {
+  "hash": "c6330e4f427f",
+  "weights": [
+   20,
+   20,
+   9,
+   6,
+   5
+  ],
+  "d": 60,
+  "hodge": [
+   34,
+   22
+  ],
+  "O7": "x0",
+  "room": 33.0,
+  "nontoric": 16,
+  "clusters": [
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c6330e4f427f",
+  "weights": [
+   20,
+   20,
+   9,
+   6,
+   5
+  ],
+  "d": 60,
+  "hodge": [
+   34,
+   22
+  ],
+  "O7": "x1",
+  "room": 33.0,
+  "nontoric": 16,
+  "clusters": [
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c6330e4f427f",
+  "weights": [
+   20,
+   20,
+   9,
+   6,
+   5
+  ],
+  "d": 60,
+  "hodge": [
+   34,
+   22
+  ],
+  "O7": "x2",
+  "room": 17.0,
+  "nontoric": 16,
+  "clusters": [
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "nspin": 0,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "c6330e4f427f",
+  "weights": [
+   20,
+   20,
+   9,
+   6,
+   5
+  ],
+  "d": 60,
+  "hodge": [
+   34,
+   22
+  ],
+  "O7": "x4",
+  "room": -67.0,
+  "nontoric": 16,
+  "stop": "room"
+ },
+ {
+  "hash": "fafd70f45845",
+  "weights": [
+   22,
+   4,
+   4,
+   15,
+   3
+  ],
+  "d": 48,
+  "hodge": [
+   34,
+   46
+  ],
+  "O7": "x0",
+  "room": 170.0,
+  "nontoric": 13,
+  "clusters": [
+   20,
+   25
+  ],
+  "nspin": 5,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "fafd70f45845",
+  "weights": [
+   22,
+   4,
+   4,
+   15,
+   3
+  ],
+  "d": 48,
+  "hodge": [
+   34,
+   46
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 13,
+  "clusters": [
+   20,
+   25
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "fafd70f45845",
+  "weights": [
+   22,
+   4,
+   4,
+   15,
+   3
+  ],
+  "d": 48,
+  "hodge": [
+   34,
+   46
+  ],
+  "O7": "x2",
+  "room": 6.0,
+  "nontoric": 13,
+  "clusters": [
+   20,
+   25
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "18a4e26b7a5b",
+  "weights": [
+   5,
+   10,
+   21,
+   18,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   35,
+   17
+  ],
+  "O7": "x0",
+  "room": 31.0,
+  "nontoric": 12,
+  "clusters": [
+   19,
+   20,
+   21
+  ],
+  "nspin": 14,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "18a4e26b7a5b",
+  "weights": [
+   5,
+   10,
+   21,
+   18,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   35,
+   17
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 12,
+  "clusters": [
+   19,
+   20,
+   21
+  ],
+  "nspin": 13,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "18a4e26b7a5b",
+  "weights": [
+   5,
+   10,
+   21,
+   18,
+   6
+  ],
+  "d": 60,
+  "hodge": [
+   35,
+   17
+  ],
+  "O7": "x2",
+  "room": 9.0,
+  "nontoric": 12,
+  "clusters": [
+   19,
+   20,
+   21
+  ],
+  "nspin": 14,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2f65180ce057",
+  "weights": [
+   7,
+   21,
+   12,
+   40,
+   4
+  ],
+  "d": 84,
+  "hodge": [
+   35,
+   35
+  ],
+  "O7": "x0",
+  "room": 45.0,
+  "nontoric": 9,
+  "clusters": [
+   26,
+   27,
+   28
+  ],
+  "nspin": 17,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2f65180ce057",
+  "weights": [
+   7,
+   21,
+   12,
+   40,
+   4
+  ],
+  "d": 84,
+  "hodge": [
+   35,
+   35
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 9,
+  "clusters": [
+   26,
+   27,
+   28
+  ],
+  "nspin": 16,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "2f65180ce057",
+  "weights": [
+   7,
+   21,
+   12,
+   40,
+   4
+  ],
+  "d": 84,
+  "hodge": [
+   35,
+   35
+  ],
+  "O7": "x3",
+  "room": 139.0,
+  "nontoric": 9,
+  "clusters": [
+   26,
+   27,
+   28
+  ],
+  "nspin": 17,
+  "triangles": [
+   [
+    1,
+    2,
+    7,
+    "irr",
+    3
+   ],
+   [
+    9,
+    7,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    9,
+    2,
+    7,
+    "irr",
+    3
+   ],
+   [
+    17,
+    5,
+    2,
+    "P1s",
+    2
+   ],
+   [
+    17,
+    2,
+    5,
+    "irr",
+    3
+   ],
+   [
+    17,
+    30,
+    5,
+    "irr",
+    3
+   ]
+  ],
+  "n_tri": 6,
+  "stop": "PASS"
+ },
+ {
+  "hash": "58af26fcee14",
+  "weights": [
+   12,
+   12,
+   11,
+   5,
+   20
+  ],
+  "d": 60,
+  "hodge": [
+   35,
+   11
+  ],
+  "O7": "x0",
+  "room": -1.0,
+  "nontoric": 20,
+  "stop": "room"
+ },
+ {
+  "hash": "58af26fcee14",
+  "weights": [
+   12,
+   12,
+   11,
+   5,
+   20
+  ],
+  "d": 60,
+  "hodge": [
+   35,
+   11
+  ],
+  "O7": "x1",
+  "room": -1.0,
+  "nontoric": 20,
+  "stop": "room"
+ },
+ {
+  "hash": "7ce067054f9c",
+  "weights": [
+   12,
+   9,
+   10,
+   5,
+   9
+  ],
+  "d": 45,
+  "hodge": [
+   35,
+   11
+  ],
+  "O7": "x2",
+  "room": -1.0,
+  "nontoric": 18,
+  "stop": "room"
+ },
+ {
+  "hash": "c43ba36bb07e",
+  "weights": [
+   11,
+   28,
+   16,
+   8,
+   9
+  ],
+  "d": 72,
+  "hodge": [
+   35,
+   11
+  ],
+  "O7": "x0",
+  "room": -11.0,
+  "nontoric": 6,
+  "stop": "room"
+ },
+ {
+  "hash": "c43ba36bb07e",
+  "weights": [
+   11,
+   28,
+   16,
+   8,
+   9
+  ],
+  "d": 72,
+  "hodge": [
+   35,
+   11
+  ],
+  "O7": "x4",
+  "room": -25.0,
+  "nontoric": 6,
+  "stop": "room"
+ },
+ {
+  "hash": "e39b9326d686",
+  "weights": [
+   11,
+   17,
+   4,
+   32,
+   8
+  ],
+  "d": 72,
+  "hodge": [
+   35,
+   35
+  ],
+  "O7": "x3",
+  "room": 77.0,
+  "nontoric": 2,
+  "clusters": [
+   28,
+   34
+  ],
+  "nspin": 8,
+  "triangles": [
+   [
+    2,
+    3,
+    15,
+    "P1s",
+    3
+   ],
+   [
+    2,
+    4,
+    15,
+    "P1s",
+    3
+   ],
+   [
+    13,
+    24,
+    5,
+    "irr",
+    4
+   ]
+  ],
+  "n_tri": 3,
+  "stop": "PASS"
+ },
+ {
+  "hash": "f7b8ac1f7de6",
+  "weights": [
+   16,
+   12,
+   5,
+   15,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   35,
+   11
+  ],
+  "O7": "x2",
+  "room": 59.0,
+  "nontoric": 18,
+  "clusters": [
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "nspin": 6,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "f7b8ac1f7de6",
+  "weights": [
+   16,
+   12,
+   5,
+   15,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   35,
+   11
+  ],
+  "O7": "x3",
+  "room": -29.0,
+  "nontoric": 18,
+  "stop": "room"
+ },
+ {
+  "hash": "0fc6754e94b7",
+  "weights": [
+   5,
+   10,
+   9,
+   24,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   37,
+   13
+  ],
+  "O7": "x0",
+  "room": 17.0,
+  "nontoric": 14,
+  "clusters": [
+   18,
+   20,
+   21,
+   22,
+   23,
+   25
+  ],
+  "nspin": 11,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "0fc6754e94b7",
+  "weights": [
+   5,
+   10,
+   9,
+   24,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   37,
+   13
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 14,
+  "clusters": [
+   18,
+   20,
+   21,
+   22,
+   23,
+   25
+  ],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "0fc6754e94b7",
+  "weights": [
+   5,
+   10,
+   9,
+   24,
+   12
+  ],
+  "d": 60,
+  "hodge": [
+   37,
+   13
+  ],
+  "O7": "x2",
+  "room": -25.0,
+  "nontoric": 14,
+  "stop": "room"
+ },
+ {
+  "hash": "4db7f415abc4",
+  "weights": [
+   27,
+   12,
+   11,
+   10,
+   60
+  ],
+  "d": 120,
+  "hodge": [
+   37,
+   13
+  ],
+  "O7": "x0",
+  "room": -46.0,
+  "nontoric": 8,
+  "stop": "room"
+ },
+ {
+  "hash": "4db7f415abc4",
+  "weights": [
+   27,
+   12,
+   11,
+   10,
+   60
+  ],
+  "d": 120,
+  "hodge": [
+   37,
+   13
+  ],
+  "O7": "x2",
+  "room": -11.0,
+  "nontoric": 8,
+  "stop": "room"
+ },
+ {
+  "hash": "4db7f415abc4",
+  "weights": [
+   27,
+   12,
+   11,
+   10,
+   60
+  ],
+  "d": 120,
+  "hodge": [
+   37,
+   13
+  ],
+  "O7": "x4",
+  "room": 92.0,
+  "nontoric": 8,
+  "clusters": [
+   23,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33
+  ],
+  "nspin": 2,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "078ed95bcfb6",
+  "weights": [
+   19,
+   7,
+   70,
+   32,
+   12
+  ],
+  "d": 140,
+  "hodge": [
+   38,
+   14
+  ],
+  "O7": "x2",
+  "room": 43.0,
+  "nontoric": 3,
+  "clusters": [
+   36,
+   38,
+   39
+  ],
+  "nspin": 18,
+  "triangles": [
+   [
+    4,
+    3,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    4,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    9,
+    11,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    10,
+    11,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    10,
+    9,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    10,
+    12,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    11,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    11,
+    12,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    11,
+    10,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    11,
+    13,
+    12,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 45,
+  "stop": "PASS"
+ },
+ {
+  "hash": "37078b8e417f",
+  "weights": [
+   21,
+   12,
+   7,
+   40,
+   16
+  ],
+  "d": 96,
+  "hodge": [
+   38,
+   14
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 3,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "37078b8e417f",
+  "weights": [
+   21,
+   12,
+   7,
+   40,
+   16
+  ],
+  "d": 96,
+  "hodge": [
+   38,
+   14
+  ],
+  "O7": "x2",
+  "room": 3.0,
+  "nontoric": 0,
+  "clusters": [],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "5a0c536618d1",
+  "weights": [
+   19,
+   32,
+   12,
+   27,
+   18
+  ],
+  "d": 108,
+  "hodge": [
+   38,
+   8
+  ],
+  "O7": "x0",
+  "room": 45.0,
+  "nontoric": 5,
+  "clusters": [
+   23,
+   26,
+   30,
+   34
+  ],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "5a0c536618d1",
+  "weights": [
+   19,
+   32,
+   12,
+   27,
+   18
+  ],
+  "d": 108,
+  "hodge": [
+   38,
+   8
+  ],
+  "O7": "x3",
+  "room": -39.0,
+  "nontoric": 5,
+  "stop": "room"
+ },
+ {
+  "hash": "5a0c536618d1",
+  "weights": [
+   19,
+   32,
+   12,
+   27,
+   18
+  ],
+  "d": 108,
+  "hodge": [
+   38,
+   8
+  ],
+  "O7": "x4",
+  "room": -32.0,
+  "nontoric": 5,
+  "stop": "room"
+ },
+ {
+  "hash": "6c564a0f9918",
+  "weights": [
+   9,
+   30,
+   11,
+   10,
+   60
+  ],
+  "d": 120,
+  "hodge": [
+   38,
+   26
+  ],
+  "O7": "x0",
+  "room": 59.0,
+  "nontoric": 9,
+  "clusters": [
+   24,
+   25,
+   26,
+   27,
+   29,
+   30,
+   31,
+   32,
+   33
+  ],
+  "nspin": 16,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6c564a0f9918",
+  "weights": [
+   9,
+   30,
+   11,
+   10,
+   60
+  ],
+  "d": 120,
+  "hodge": [
+   38,
+   26
+  ],
+  "O7": "x2",
+  "room": 3.0,
+  "nontoric": 9,
+  "clusters": [
+   24,
+   25,
+   26,
+   27,
+   29,
+   30,
+   31,
+   32,
+   33
+  ],
+  "nspin": 16,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6c564a0f9918",
+  "weights": [
+   9,
+   30,
+   11,
+   10,
+   60
+  ],
+  "d": 120,
+  "hodge": [
+   38,
+   26
+  ],
+  "O7": "x4",
+  "room": 108.0,
+  "nontoric": 9,
+  "clusters": [
+   24,
+   25,
+   26,
+   27,
+   29,
+   30,
+   31,
+   32,
+   33
+  ],
+  "nspin": 17,
+  "triangles": [
+   [
+    2,
+    3,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    14,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    13,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    15,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    14,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    16,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    15,
+    16,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    18,
+    16,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    16,
+    18,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    19,
+    18,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 37,
+  "stop": "PASS"
+ },
+ {
+  "hash": "a360fd80864c",
+  "weights": [
+   17,
+   5,
+   6,
+   14,
+   14
+  ],
+  "d": 56,
+  "hodge": [
+   38,
+   14
+  ],
+  "O7": "x3",
+  "room": -1.0,
+  "nontoric": 18,
+  "stop": "room"
+ },
+ {
+  "hash": "a360fd80864c",
+  "weights": [
+   17,
+   5,
+   6,
+   14,
+   14
+  ],
+  "d": 56,
+  "hodge": [
+   38,
+   14
+  ],
+  "O7": "x4",
+  "room": -1.0,
+  "nontoric": 18,
+  "stop": "room"
+ },
+ {
+  "hash": "f33fb90c017a",
+  "weights": [
+   12,
+   12,
+   11,
+   7,
+   42
+  ],
+  "d": 84,
+  "hodge": [
+   38,
+   14
+  ],
+  "O7": "x0",
+  "room": -1.0,
+  "nontoric": 21,
+  "stop": "room"
+ },
+ {
+  "hash": "f33fb90c017a",
+  "weights": [
+   12,
+   12,
+   11,
+   7,
+   42
+  ],
+  "d": 84,
+  "hodge": [
+   38,
+   14
+  ],
+  "O7": "x1",
+  "room": -1.0,
+  "nontoric": 21,
+  "stop": "room"
+ },
+ {
+  "hash": "f33fb90c017a",
+  "weights": [
+   12,
+   12,
+   11,
+   7,
+   42
+  ],
+  "d": 84,
+  "hodge": [
+   38,
+   14
+  ],
+  "O7": "x4",
+  "room": 8.0,
+  "nontoric": 21,
+  "clusters": [
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "24aab2bb83a3",
+  "weights": [
+   25,
+   15,
+   14,
+   6,
+   30
+  ],
+  "d": 90,
+  "hodge": [
+   39,
+   15
+  ],
+  "O7": "x2",
+  "room": -60.0,
+  "nontoric": 10,
+  "stop": "room"
+ },
+ {
+  "hash": "450aa8e2e113",
+  "weights": [
+   5,
+   5,
+   18,
+   14,
+   8
+  ],
+  "d": 50,
+  "hodge": [
+   39,
+   15
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 18,
+  "clusters": [
+   16,
+   17
+  ],
+  "nspin": 22,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "450aa8e2e113",
+  "weights": [
+   5,
+   5,
+   18,
+   14,
+   8
+  ],
+  "d": 50,
+  "hodge": [
+   39,
+   15
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 18,
+  "clusters": [
+   16,
+   17
+  ],
+  "nspin": 22,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6c15f5777cb8",
+  "weights": [
+   33,
+   66,
+   10,
+   12,
+   11
+  ],
+  "d": 132,
+  "hodge": [
+   39,
+   27
+  ],
+  "O7": "x0",
+  "room": 9.0,
+  "nontoric": 10,
+  "clusters": [
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "nspin": 16,
+  "triangles": [
+   [
+    9,
+    3,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    9,
+    10,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    10,
+    9,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    10,
+    11,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    11,
+    10,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    11,
+    13,
+    12,
+    "P1s",
+    2
+   ],
+   [
+    12,
+    3,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    12,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    12,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    12,
+    11,
+    10,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 14,
+  "stop": "PASS"
+ },
+ {
+  "hash": "6c15f5777cb8",
+  "weights": [
+   33,
+   66,
+   10,
+   12,
+   11
+  ],
+  "d": 132,
+  "hodge": [
+   39,
+   27
+  ],
+  "O7": "x1",
+  "room": 108.0,
+  "nontoric": 10,
+  "clusters": [
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "nspin": 15,
+  "triangles": [
+   [
+    1,
+    3,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    9,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    11,
+    10,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    10,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    13,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    11,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    14,
+    13,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    13,
+    14,
+    "P1s",
+    2
+   ],
+   [
+    1,
+    15,
+    14,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 34,
+  "stop": "PASS"
+ },
+ {
+  "hash": "6c15f5777cb8",
+  "weights": [
+   33,
+   66,
+   10,
+   12,
+   11
+  ],
+  "d": 132,
+  "hodge": [
+   39,
+   27
+  ],
+  "O7": "x2",
+  "room": 59.0,
+  "nontoric": 10,
+  "clusters": [
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "nspin": 15,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "6c15f5777cb8",
+  "weights": [
+   33,
+   66,
+   10,
+   12,
+   11
+  ],
+  "d": 132,
+  "hodge": [
+   39,
+   27
+  ],
+  "O7": "x4",
+  "room": -18.0,
+  "nontoric": 10,
+  "stop": "room"
+ },
+ {
+  "hash": "b0da25b7daec",
+  "weights": [
+   11,
+   77,
+   17,
+   35,
+   14
+  ],
+  "d": 154,
+  "hodge": [
+   39,
+   17
+  ],
+  "O7": "x0",
+  "room": 31.0,
+  "nontoric": 5,
+  "clusters": [
+   34,
+   35,
+   36,
+   37,
+   38
+  ],
+  "nspin": 8,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "b0da25b7daec",
+  "weights": [
+   11,
+   77,
+   17,
+   35,
+   14
+  ],
+  "d": 154,
+  "hodge": [
+   39,
+   17
+  ],
+  "O7": "x1",
+  "room": 26.0,
+  "nontoric": 5,
+  "clusters": [
+   34,
+   35,
+   36,
+   37,
+   38
+  ],
+  "nspin": 8,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "d64bbd6860e1",
+  "weights": [
+   16,
+   32,
+   15,
+   21,
+   12
+  ],
+  "d": 96,
+  "hodge": [
+   39,
+   15
+  ],
+  "O7": "x0",
+  "room": 17.0,
+  "nontoric": 12,
+  "clusters": [
+   24,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "nspin": 4,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "e1d9118b0622",
+  "weights": [
+   23,
+   5,
+   60,
+   20,
+   12
+  ],
+  "d": 120,
+  "hodge": [
+   39,
+   27
+  ],
+  "O7": "x2",
+  "room": 129.0,
+  "nontoric": 10,
+  "clusters": [
+   20,
+   22,
+   23,
+   24,
+   26,
+   27,
+   28,
+   30,
+   31,
+   33
+  ],
+  "nspin": 10,
+  "triangles": [
+   [
+    2,
+    16,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    2,
+    15,
+    16,
+    "irr",
+    2
+   ],
+   [
+    3,
+    5,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    16,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    17,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    18,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    19,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    15,
+    16,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    17,
+    16,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    15,
+    17,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 42,
+  "stop": "PASS"
+ },
+ {
+  "hash": "e1d9118b0622",
+  "weights": [
+   23,
+   5,
+   60,
+   20,
+   12
+  ],
+  "d": 120,
+  "hodge": [
+   39,
+   27
+  ],
+  "O7": "x3",
+  "room": -15.0,
+  "nontoric": 10,
+  "stop": "room"
+ },
+ {
+  "hash": "e1d9118b0622",
+  "weights": [
+   23,
+   5,
+   60,
+   20,
+   12
+  ],
+  "d": 120,
+  "hodge": [
+   39,
+   27
+  ],
+  "O7": "x4",
+  "room": 3.0,
+  "nontoric": 10,
+  "clusters": [
+   20,
+   22,
+   23,
+   24,
+   26,
+   27,
+   28,
+   30,
+   31,
+   33
+  ],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "22716618795d",
+  "weights": [
+   14,
+   7,
+   6,
+   27,
+   9
+  ],
+  "d": 63,
+  "hodge": [
+   41,
+   17
+  ],
+  "O7": "x0",
+  "room": -8.0,
+  "nontoric": 12,
+  "stop": "room"
+ },
+ {
+  "hash": "22716618795d",
+  "weights": [
+   14,
+   7,
+   6,
+   27,
+   9
+  ],
+  "d": 63,
+  "hodge": [
+   41,
+   17
+  ],
+  "O7": "x2",
+  "room": 3.0,
+  "nontoric": 12,
+  "clusters": [
+   23,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "nspin": 11,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "344d2abc357f",
+  "weights": [
+   19,
+   6,
+   60,
+   20,
+   15
+  ],
+  "d": 120,
+  "hodge": [
+   41,
+   17
+  ],
+  "O7": "x0",
+  "room": 31.0,
+  "nontoric": 12,
+  "clusters": [
+   19,
+   20,
+   22,
+   23,
+   24,
+   26,
+   27,
+   28,
+   30,
+   31,
+   32,
+   33
+  ],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "344d2abc357f",
+  "weights": [
+   19,
+   6,
+   60,
+   20,
+   15
+  ],
+  "d": 120,
+  "hodge": [
+   41,
+   17
+  ],
+  "O7": "x2",
+  "room": 102.0,
+  "nontoric": 12,
+  "clusters": [
+   19,
+   20,
+   22,
+   23,
+   24,
+   26,
+   27,
+   28,
+   30,
+   31,
+   32,
+   33
+  ],
+  "nspin": 11,
+  "triangles": [
+   [
+    3,
+    16,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    9,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    7,
+    6,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    8,
+    9,
+    6,
+    "P1s",
+    2
+   ],
+   [
+    8,
+    6,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    15,
+    18,
+    16,
+    "P1s",
+    2
+   ],
+   [
+    15,
+    5,
+    18,
+    "P1s",
+    2
+   ],
+   [
+    15,
+    16,
+    18,
+    "P1s",
+    2
+   ],
+   [
+    16,
+    18,
+    15,
+    "P1s",
+    2
+   ],
+   [
+    16,
+    18,
+    17,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 17,
+  "stop": "PASS"
+ },
+ {
+  "hash": "344d2abc357f",
+  "weights": [
+   19,
+   6,
+   60,
+   20,
+   15
+  ],
+  "d": 120,
+  "hodge": [
+   41,
+   17
+  ],
+  "O7": "x3",
+  "room": -25.0,
+  "nontoric": 12,
+  "stop": "room"
+ },
+ {
+  "hash": "344d2abc357f",
+  "weights": [
+   19,
+   6,
+   60,
+   20,
+   15
+  ],
+  "d": 120,
+  "hodge": [
+   41,
+   17
+  ],
+  "O7": "x4",
+  "room": -32.0,
+  "nontoric": 12,
+  "stop": "room"
+ },
+ {
+  "hash": "ae61958c5948",
+  "weights": [
+   7,
+   10,
+   37,
+   6,
+   20
+  ],
+  "d": 80,
+  "hodge": [
+   41,
+   21
+  ],
+  "O7": "x0",
+  "room": 45.0,
+  "nontoric": 12,
+  "clusters": [
+   30,
+   31,
+   32,
+   33
+  ],
+  "nspin": 8,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "ae61958c5948",
+  "weights": [
+   7,
+   10,
+   37,
+   6,
+   20
+  ],
+  "d": 80,
+  "hodge": [
+   41,
+   21
+  ],
+  "O7": "x2",
+  "room": 43.0,
+  "nontoric": 12,
+  "clusters": [
+   30,
+   31,
+   32,
+   33
+  ],
+  "nspin": 8,
+  "triangles": [
+   [
+    2,
+    7,
+    11,
+    "P1s",
+    2
+   ],
+   [
+    3,
+    5,
+    10,
+    "P1s",
+    4
+   ],
+   [
+    4,
+    7,
+    8,
+    "irr",
+    2
+   ]
+  ],
+  "n_tri": 3,
+  "stop": "PASS"
+ },
+ {
+  "hash": "cc3099cdf770",
+  "weights": [
+   14,
+   21,
+   15,
+   50,
+   5
+  ],
+  "d": 105,
+  "hodge": [
+   41,
+   29
+  ],
+  "O7": "x0",
+  "room": 45.0,
+  "nontoric": 3,
+  "clusters": [
+   30,
+   31,
+   32
+  ],
+  "nspin": 11,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "cc3099cdf770",
+  "weights": [
+   14,
+   21,
+   15,
+   50,
+   5
+  ],
+  "d": 105,
+  "hodge": [
+   41,
+   29
+  ],
+  "O7": "x3",
+  "room": 70.0,
+  "nontoric": 3,
+  "clusters": [
+   30,
+   31,
+   32
+  ],
+  "nspin": 11,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "f87d8901579e",
+  "weights": [
+   11,
+   9,
+   28,
+   8,
+   8
+  ],
+  "d": 64,
+  "hodge": [
+   41,
+   13
+  ],
+  "O7": "x3",
+  "room": -1.0,
+  "nontoric": 14,
+  "stop": "room"
+ },
+ {
+  "hash": "f87d8901579e",
+  "weights": [
+   11,
+   9,
+   28,
+   8,
+   8
+  ],
+  "d": 64,
+  "hodge": [
+   41,
+   13
+  ],
+  "O7": "x4",
+  "room": -1.0,
+  "nontoric": 14,
+  "stop": "room"
+ },
+ {
+  "hash": "8d1f181a31dd",
+  "weights": [
+   17,
+   18,
+   30,
+   40,
+   15
+  ],
+  "d": 120,
+  "hodge": [
+   42,
+   6
+  ],
+  "O7": "x0",
+  "room": 59.0,
+  "nontoric": 12,
+  "clusters": [
+   23,
+   28,
+   29,
+   33
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "8d1f181a31dd",
+  "weights": [
+   17,
+   18,
+   30,
+   40,
+   15
+  ],
+  "d": 120,
+  "hodge": [
+   42,
+   6
+  ],
+  "O7": "x4",
+  "room": -18.0,
+  "nontoric": 12,
+  "stop": "room"
+ },
+ {
+  "hash": "35187d71267c",
+  "weights": [
+   30,
+   10,
+   9,
+   7,
+   14
+  ],
+  "d": 70,
+  "hodge": [
+   43,
+   11
+  ],
+  "O7": "x0",
+  "room": -2.0,
+  "nontoric": 16,
+  "stop": "room"
+ },
+ {
+  "hash": "b4ed06397a8c",
+  "weights": [
+   31,
+   27,
+   12,
+   30,
+   20
+  ],
+  "d": 120,
+  "hodge": [
+   43,
+   7
+  ],
+  "O7": "x3",
+  "room": -32.0,
+  "nontoric": 6,
+  "stop": "room"
+ },
+ {
+  "hash": "b4ed06397a8c",
+  "weights": [
+   31,
+   27,
+   12,
+   30,
+   20
+  ],
+  "d": 120,
+  "hodge": [
+   43,
+   7
+  ],
+  "O7": "x4",
+  "room": -11.0,
+  "nontoric": 6,
+  "stop": "room"
+ },
+ {
+  "hash": "d45ae82b1d69",
+  "weights": [
+   49,
+   21,
+   18,
+   24,
+   56
+  ],
+  "d": 168,
+  "hodge": [
+   43,
+   19
+  ],
+  "O7": "x2",
+  "room": -18.0,
+  "nontoric": 1,
+  "stop": "room"
+ },
+ {
+  "hash": "e0751d005148",
+  "weights": [
+   33,
+   6,
+   5,
+   22,
+   6
+  ],
+  "d": 72,
+  "hodge": [
+   43,
+   31
+  ],
+  "O7": "x0",
+  "room": 77.0,
+  "nontoric": 11,
+  "clusters": [
+   36
+  ],
+  "nspin": 13,
+  "triangles": [
+   [
+    19,
+    4,
+    17,
+    "P1s",
+    12
+   ],
+   [
+    19,
+    7,
+    17,
+    "P1s",
+    12
+   ],
+   [
+    19,
+    18,
+    17,
+    "P1s",
+    12
+   ],
+   [
+    19,
+    4,
+    18,
+    "P1s",
+    12
+   ],
+   [
+    19,
+    7,
+    18,
+    "P1s",
+    12
+   ],
+   [
+    19,
+    17,
+    18,
+    "P1s",
+    12
+   ]
+  ],
+  "n_tri": 6,
+  "stop": "PASS"
+ },
+ {
+  "hash": "e0751d005148",
+  "weights": [
+   33,
+   6,
+   5,
+   22,
+   6
+  ],
+  "d": 72,
+  "hodge": [
+   43,
+   31
+  ],
+  "O7": "x2",
+  "room": 31.0,
+  "nontoric": 11,
+  "clusters": [
+   36
+  ],
+  "nspin": 13,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "7667a0ba12c8",
+  "weights": [
+   7,
+   21,
+   20,
+   24,
+   12
+  ],
+  "d": 84,
+  "hodge": [
+   44,
+   8
+  ],
+  "O7": "x0",
+  "room": 59.0,
+  "nontoric": 15,
+  "clusters": [
+   21,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "nspin": 12,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "7667a0ba12c8",
+  "weights": [
+   7,
+   21,
+   20,
+   24,
+   12
+  ],
+  "d": 84,
+  "hodge": [
+   44,
+   8
+  ],
+  "O7": "x1",
+  "room": 6.0,
+  "nontoric": 15,
+  "clusters": [
+   21,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "nspin": 12,
+  "triangles": [
+   [
+    10,
+    1,
+    3,
+    "P1s",
+    3
+   ]
+  ],
+  "n_tri": 1,
+  "stop": "PASS"
+ },
+ {
+  "hash": "8a4bdceab39a",
+  "weights": [
+   14,
+   7,
+   15,
+   18,
+   9
+  ],
+  "d": 63,
+  "hodge": [
+   44,
+   8
+  ],
+  "O7": "x0",
+  "room": 6.0,
+  "nontoric": 15,
+  "clusters": [
+   21,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "nspin": 12,
+  "triangles": [
+   [
+    10,
+    1,
+    3,
+    "P1s",
+    3
+   ]
+  ],
+  "n_tri": 1,
+  "stop": "PASS"
+ },
+ {
+  "hash": "9989d062708d",
+  "weights": [
+   41,
+   6,
+   22,
+   11,
+   8
+  ],
+  "d": 88,
+  "hodge": [
+   44,
+   24
+  ],
+  "O7": "x0",
+  "room": 50.0,
+  "nontoric": 15,
+  "clusters": [
+   23,
+   25,
+   28,
+   31,
+   33
+  ],
+  "nspin": 10,
+  "triangles": [
+   [
+    4,
+    6,
+    20,
+    "P1s",
+    2
+   ],
+   [
+    14,
+    5,
+    8,
+    "P1s",
+    4
+   ],
+   [
+    14,
+    9,
+    8,
+    "P1s",
+    4
+   ],
+   [
+    14,
+    8,
+    9,
+    "P1s",
+    4
+   ],
+   [
+    14,
+    10,
+    9,
+    "P1s",
+    4
+   ],
+   [
+    14,
+    9,
+    10,
+    "P1s",
+    4
+   ],
+   [
+    14,
+    11,
+    10,
+    "P1s",
+    4
+   ],
+   [
+    14,
+    10,
+    11,
+    "P1s",
+    4
+   ],
+   [
+    14,
+    12,
+    11,
+    "P1s",
+    4
+   ],
+   [
+    14,
+    11,
+    12,
+    "P1s",
+    4
+   ]
+  ],
+  "n_tri": 10,
+  "stop": "PASS"
+ },
+ {
+  "hash": "9989d062708d",
+  "weights": [
+   41,
+   6,
+   22,
+   11,
+   8
+  ],
+  "d": 88,
+  "hodge": [
+   44,
+   24
+  ],
+  "O7": "x3",
+  "room": 3.0,
+  "nontoric": 15,
+  "clusters": [
+   23,
+   25,
+   28,
+   31,
+   33
+  ],
+  "nspin": 10,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "efd774b3bbe3",
+  "weights": [
+   15,
+   12,
+   13,
+   20,
+   12
+  ],
+  "d": 72,
+  "hodge": [
+   44,
+   8
+  ],
+  "O7": "x0",
+  "room": 59.0,
+  "nontoric": 15,
+  "clusters": [
+   30,
+   32,
+   33
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "efd774b3bbe3",
+  "weights": [
+   15,
+   12,
+   13,
+   20,
+   12
+  ],
+  "d": 72,
+  "hodge": [
+   44,
+   8
+  ],
+  "O7": "x2",
+  "room": 24.0,
+  "nontoric": 15,
+  "clusters": [
+   30,
+   32,
+   33
+  ],
+  "nspin": 7,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "781874d6e3df",
+  "weights": [
+   55,
+   10,
+   16,
+   24,
+   15
+  ],
+  "d": 120,
+  "hodge": [
+   45,
+   21
+  ],
+  "O7": "x0",
+  "room": 26.0,
+  "nontoric": 3,
+  "clusters": [
+   36,
+   40,
+   45
+  ],
+  "nspin": 16,
+  "triangles": [
+   [
+    15,
+    4,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    15,
+    10,
+    9,
+    "P1s",
+    2
+   ],
+   [
+    15,
+    9,
+    10,
+    "P1s",
+    2
+   ]
+  ],
+  "n_tri": 3,
+  "stop": "PASS"
+ },
+ {
+  "hash": "781874d6e3df",
+  "weights": [
+   55,
+   10,
+   16,
+   24,
+   15
+  ],
+  "d": 120,
+  "hodge": [
+   45,
+   21
+  ],
+  "O7": "x2",
+  "room": 3.0,
+  "nontoric": 3,
+  "clusters": [
+   36,
+   40,
+   45
+  ],
+  "nspin": 16,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "781874d6e3df",
+  "weights": [
+   55,
+   10,
+   16,
+   24,
+   15
+  ],
+  "d": 120,
+  "hodge": [
+   45,
+   21
+  ],
+  "O7": "x4",
+  "room": 3.0,
+  "nontoric": 3,
+  "clusters": [
+   36,
+   40,
+   45
+  ],
+  "nspin": 16,
+  "triangles": [],
+  "n_tri": 0,
+  "stop": "triangle"
+ },
+ {
+  "hash": "d11159e8fb00",
+  "weights": [
+   36,
+   24,
+   17,
+   11,
+   8
+  ],
+  "d": 96,
+  "hodge": [
+   45,
+   9
+  ],
+  "O7": "x0",
+  "room": -8.0,
+  "nontoric": 6,
+  "stop": "room"
+ }
+]

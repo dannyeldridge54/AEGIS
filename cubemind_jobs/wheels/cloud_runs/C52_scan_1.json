@@ -1,0 +1,2628 @@
+[
+ {
+  "hash": "467f6f7cb2fc",
+  "chi": 24,
+  "hodge": [
+   29,
+   17
+  ],
+  "weights": [
+   11,
+   11,
+   13,
+   5,
+   4
+  ],
+  "d": 44,
+  "curves": 0,
+  "flips": [
+   "x0",
+   "x1"
+  ],
+  "points": [
+   {
+    "where": "vertex x2",
+    "n": 13,
+    "a": [
+     11,
+     11,
+     4
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "vertex x3",
+    "n": 5,
+    "a": [
+     1,
+     1,
+     3
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "edge x0x1",
+    "n": 11,
+    "a": [
+     2,
+     5,
+     4
+    ],
+    "count": 4,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 5
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 6,
+  "WANT": true,
+  "incomplete": false
+ },
+ {
+  "hash": "0126849e8161",
+  "chi": 24,
+  "hodge": [
+   33,
+   21
+  ],
+  "weights": [
+   5,
+   20,
+   11,
+   36,
+   8
+  ],
+  "d": 80,
+  "curves": 1,
+  "flips": [
+   "x0",
+   "x1",
+   "x2"
+  ],
+  "points": [
+   {
+    "where": "vertex x2",
+    "n": 11,
+    "a": [
+     5,
+     9,
+     8
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 5
+   },
+   {
+    "where": "vertex x3",
+    "n": 36,
+    "a": [
+     5,
+     20,
+     11
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "SKIPPED (junior > 14)"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "edge x0x1",
+    "n": 5,
+    "a": [
+     1,
+     1,
+     3
+    ],
+    "count": 4,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 5,
+  "WANT": true,
+  "incomplete": true
+ },
+ {
+  "hash": "7452ad13a4a5",
+  "chi": 24,
+  "hodge": [
+   29,
+   17
+  ],
+  "weights": [
+   8,
+   13,
+   6,
+   9,
+   9
+  ],
+  "d": 45,
+  "curves": 1,
+  "flips": [
+   "x0"
+  ],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 8,
+    "a": [
+     6,
+     1,
+     1
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "vertex x1",
+    "n": 13,
+    "a": [
+     8,
+     9,
+     9
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "vertex x2",
+    "n": 6,
+    "a": [
+     2,
+     1,
+     3
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 5
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 2,
+  "WANT": true,
+  "incomplete": false
+ },
+ {
+  "hash": "6c564a0f9918",
+  "chi": 24,
+  "hodge": [
+   38,
+   26
+  ],
+  "weights": [
+   9,
+   30,
+   11,
+   10,
+   60
+  ],
+  "d": 120,
+  "curves": 2,
+  "flips": [
+   "x0",
+   "x2",
+   "x4"
+  ],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 9,
+    "a": [
+     2,
+     1,
+     6
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 6
+   },
+   {
+    "where": "vertex x2",
+    "n": 11,
+    "a": [
+     9,
+     8,
+     5
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 5
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 2,
+  "WANT": true,
+  "incomplete": false
+ },
+ {
+  "hash": "d2b32128761b",
+  "chi": 12,
+  "hodge": [
+   22,
+   16
+  ],
+  "weights": [
+   11,
+   16,
+   12,
+   15,
+   6
+  ],
+  "d": 60,
+  "curves": 2,
+  "flips": [
+   "x0",
+   "x3",
+   "x4"
+  ],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 11,
+    "a": [
+     1,
+     4,
+     6
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 5
+   },
+   {
+    "where": "vertex x1",
+    "n": 16,
+    "a": [
+     11,
+     15,
+     6
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     3,
+     4
+    ],
+    "types": [
+     "F0",
+     "P2",
+     "dP1 (=F1)",
+     "dP2 (toric)",
+     "rigid, not dP"
+    ],
+    "phases": 37
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 2,
+  "WANT": true,
+  "incomplete": false
+ },
+ {
+  "hash": "0e52f78c5ce6",
+  "chi": 18,
+  "hodge": [
+   36,
+   27
+  ],
+  "weights": [
+   24,
+   9,
+   37,
+   7,
+   4
+  ],
+  "d": 81,
+  "curves": 0,
+  "flips": [],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 24,
+    "a": [
+     13,
+     7,
+     4
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "vertex x2",
+    "n": 37,
+    "a": [
+     24,
+     9,
+     4
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "SKIPPED (junior > 14)"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "vertex x3",
+    "n": 7,
+    "a": [
+     3,
+     2,
+     2
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "edge x0x1",
+    "n": 3,
+    "a": [
+     1,
+     1,
+     1
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": false,
+  "rigid_dP_points": 2,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "2201558dbfee",
+  "chi": 16,
+  "hodge": [
+   31,
+   23
+  ],
+  "weights": [
+   6,
+   13,
+   3,
+   22,
+   11
+  ],
+  "d": 55,
+  "curves": 0,
+  "flips": [],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 6,
+    "a": [
+     3,
+     4,
+     5
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 5
+   },
+   {
+    "where": "vertex x1",
+    "n": 13,
+    "a": [
+     6,
+     9,
+     11
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 7
+   },
+   {
+    "where": "vertex x3",
+    "n": 22,
+    "a": [
+     6,
+     13,
+     3
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "edge x3x4",
+    "n": 11,
+    "a": [
+     6,
+     2,
+     3
+    ],
+    "count": 2,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 5
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 4,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "4fceffa78421",
+  "chi": 24,
+  "hodge": [
+   33,
+   21
+  ],
+  "weights": [
+   21,
+   6,
+   5,
+   8,
+   8
+  ],
+  "d": 48,
+  "curves": 1,
+  "flips": [
+   "x0",
+   "x2",
+   "x3",
+   "x4"
+  ],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 21,
+    "a": [
+     5,
+     8,
+     8
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "vertex x2",
+    "n": 5,
+    "a": [
+     1,
+     1,
+     3
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "edge x0x1",
+    "n": 3,
+    "a": [
+     2,
+     2,
+     2
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": false,
+  "rigid_dP_points": 3,
+  "WANT": false,
+  "incomplete": false
+ },
+ {
+  "hash": "d7141c5b52c9",
+  "chi": 16,
+  "hodge": [
+   31,
+   23
+  ],
+  "weights": [
+   18,
+   4,
+   5,
+   5,
+   8
+  ],
+  "d": 40,
+  "curves": 1,
+  "flips": [
+   "x0",
+   "x2",
+   "x3"
+  ],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 18,
+    "a": [
+     5,
+     5,
+     8
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "edge x2x3",
+    "n": 5,
+    "a": [
+     3,
+     4,
+     3
+    ],
+    "count": 8,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": false,
+  "rigid_dP_points": 8,
+  "WANT": false,
+  "incomplete": false
+ },
+ {
+  "hash": "1133cad4b2c3",
+  "chi": 24,
+  "hodge": [
+   27,
+   15
+  ],
+  "weights": [
+   8,
+   6,
+   5,
+   5,
+   6
+  ],
+  "d": 30,
+  "curves": 1,
+  "flips": [
+   "x2",
+   "x3"
+  ],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 8,
+    "a": [
+     5,
+     5,
+     6
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "edge x2x3",
+    "n": 5,
+    "a": [
+     3,
+     1,
+     1
+    ],
+    "count": 6,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": false,
+  "rigid_dP_points": 6,
+  "WANT": false,
+  "incomplete": false
+ },
+ {
+  "hash": "36e84bf7f5e8",
+  "chi": 24,
+  "hodge": [
+   27,
+   15
+  ],
+  "weights": [
+   18,
+   6,
+   11,
+   5,
+   20
+  ],
+  "d": 60,
+  "curves": 1,
+  "flips": [],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 18,
+    "a": [
+     11,
+     5,
+     2
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "vertex x2",
+    "n": 11,
+    "a": [
+     7,
+     6,
+     9
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 5
+   },
+   {
+    "where": "edge x3x4",
+    "n": 5,
+    "a": [
+     3,
+     1,
+     1
+    ],
+    "count": 3,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 4,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "b4eb2133cf50",
+  "chi": 24,
+  "hodge": [
+   32,
+   20
+  ],
+  "weights": [
+   15,
+   12,
+   5,
+   32,
+   8
+  ],
+  "d": 72,
+  "curves": 1,
+  "flips": [
+   "x0",
+   "x2"
+  ],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 15,
+    "a": [
+     5,
+     2,
+     8
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "vertex x3",
+    "n": 32,
+    "a": [
+     15,
+     12,
+     5
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "SKIPPED (junior > 14)"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "edge x0x1",
+    "n": 3,
+    "a": [
+     2,
+     2,
+     2
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": false,
+  "rigid_dP_points": 1,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "d5c903935bae",
+  "chi": 24,
+  "hodge": [
+   32,
+   20
+  ],
+  "weights": [
+   9,
+   24,
+   7,
+   40,
+   16
+  ],
+  "d": 96,
+  "curves": 1,
+  "flips": [
+   "x0",
+   "x2"
+  ],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 9,
+    "a": [
+     7,
+     4,
+     7
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "vertex x2",
+    "n": 7,
+    "a": [
+     2,
+     3,
+     2
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "vertex x3",
+    "n": 40,
+    "a": [
+     9,
+     24,
+     7
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "SKIPPED (junior > 14)"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "edge x0x1",
+    "n": 3,
+    "a": [
+     1,
+     1,
+     1
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": false,
+  "rigid_dP_points": 3,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "89c977cfd5da",
+  "chi": 24,
+  "hodge": [
+   29,
+   17
+  ],
+  "weights": [
+   5,
+   8,
+   7,
+   20,
+   8
+  ],
+  "d": 48,
+  "curves": 1,
+  "flips": [
+   "x0",
+   "x2"
+  ],
+  "points": [
+   {
+    "where": "vertex x2",
+    "n": 7,
+    "a": [
+     5,
+     1,
+     1
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "vertex x3",
+    "n": 20,
+    "a": [
+     5,
+     7,
+     8
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     2,
+     4
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   }
+  ],
+  "has_dPn": false,
+  "rigid_dP_points": 1,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "c68410de5db1",
+  "chi": 24,
+  "hodge": [
+   29,
+   17
+  ],
+  "weights": [
+   10,
+   35,
+   21,
+   33,
+   6
+  ],
+  "d": 105,
+  "curves": 1,
+  "flips": [],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 10,
+    "a": [
+     1,
+     3,
+     6
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 6
+   },
+   {
+    "where": "vertex x3",
+    "n": 33,
+    "a": [
+     10,
+     2,
+     21
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "SKIPPED (junior > 14)"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "vertex x4",
+    "n": 6,
+    "a": [
+     4,
+     5,
+     3
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     3
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 5
+   },
+   {
+    "where": "edge x0x1",
+    "n": 5,
+    "a": [
+     1,
+     3,
+     1
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "edge x1x2",
+    "n": 7,
+    "a": [
+     3,
+     5,
+     6
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     3,
+     4
+    ],
+    "types": [
+     "rigid, not dP"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 3,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "55dbb2f23743",
+  "chi": 24,
+  "hodge": [
+   26,
+   14
+  ],
+  "weights": [
+   5,
+   11,
+   26,
+   14,
+   10
+  ],
+  "d": 66,
+  "curves": 1,
+  "flips": [],
+  "points": [
+   {
+    "where": "vertex x2",
+    "n": 26,
+    "a": [
+     5,
+     11,
+     10
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "vertex x3",
+    "n": 14,
+    "a": [
+     5,
+     11,
+     12
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "F0",
+     "P2",
+     "dP1 (=F1)",
+     "dP2 (toric)",
+     "rigid, not dP"
+    ],
+    "phases": 38
+   },
+   {
+    "where": "vertex x4",
+    "n": 10,
+    "a": [
+     5,
+     1,
+     4
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     3
+    ],
+    "types": [
+     "F0",
+     "P2",
+     "dP1 (=F1)",
+     "dP2 (toric)",
+     "rigid, not dP"
+    ],
+    "phases": 31
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 2,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "c9d8b18b345d",
+  "chi": 16,
+  "hodge": [
+   32,
+   24
+  ],
+  "weights": [
+   5,
+   29,
+   6,
+   16,
+   8
+  ],
+  "d": 64,
+  "curves": 1,
+  "flips": [
+   "x4"
+  ],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 5,
+    "a": [
+     1,
+     1,
+     3
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "vertex x1",
+    "n": 29,
+    "a": [
+     5,
+     16,
+     8
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     3,
+     4
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "vertex x2",
+    "n": 6,
+    "a": [
+     5,
+     5,
+     2
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "rigid, not dP"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": false,
+  "rigid_dP_points": 1,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "8871917b2f77",
+  "chi": 24,
+  "hodge": [
+   26,
+   14
+  ],
+  "weights": [
+   5,
+   9,
+   10,
+   24,
+   16
+  ],
+  "d": 64,
+  "curves": 1,
+  "flips": [],
+  "points": [
+   {
+    "where": "vertex x1",
+    "n": 9,
+    "a": [
+     5,
+     6,
+     7
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 6
+   },
+   {
+    "where": "vertex x2",
+    "n": 10,
+    "a": [
+     5,
+     9,
+     6
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "F0",
+     "P2",
+     "dP1 (=F1)",
+     "dP2 (toric)",
+     "rigid, not dP"
+    ],
+    "phases": 31
+   },
+   {
+    "where": "vertex x3",
+    "n": 24,
+    "a": [
+     5,
+     9,
+     10
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 2,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "9be7f79a6c20",
+  "chi": 24,
+  "hodge": [
+   34,
+   22
+  ],
+  "weights": [
+   24,
+   24,
+   7,
+   9,
+   8
+  ],
+  "d": 72,
+  "curves": 2,
+  "flips": [
+   "x0",
+   "x1",
+   "x4"
+  ],
+  "points": [
+   {
+    "where": "vertex x2",
+    "n": 7,
+    "a": [
+     3,
+     3,
+     1
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": false,
+  "rigid_dP_points": 1,
+  "WANT": false,
+  "incomplete": false
+ },
+ {
+  "hash": "1eb6d54e99e5",
+  "chi": 24,
+  "hodge": [
+   33,
+   21
+  ],
+  "weights": [
+   27,
+   6,
+   5,
+   10,
+   12
+  ],
+  "d": 60,
+  "curves": 2,
+  "flips": [
+   "x0",
+   "x2",
+   "x3"
+  ],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 27,
+    "a": [
+     5,
+     10,
+     12
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "edge x2x3",
+    "n": 5,
+    "a": [
+     2,
+     1,
+     2
+    ],
+    "count": 6,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": false,
+  "rigid_dP_points": 6,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "d730870e5a19",
+  "chi": 24,
+  "hodge": [
+   30,
+   18
+  ],
+  "weights": [
+   9,
+   54,
+   25,
+   8,
+   12
+  ],
+  "d": 108,
+  "curves": 2,
+  "flips": [
+   "x0",
+   "x1",
+   "x2"
+  ],
+  "points": [
+   {
+    "where": "vertex x2",
+    "n": 25,
+    "a": [
+     9,
+     4,
+     12
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "vertex x3",
+    "n": 8,
+    "a": [
+     1,
+     6,
+     1
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "rigid, not dP"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": false,
+  "rigid_dP_points": 0,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "0a8255ca471e",
+  "chi": 24,
+  "hodge": [
+   27,
+   15
+  ],
+  "weights": [
+   10,
+   12,
+   5,
+   27,
+   18
+  ],
+  "d": 72,
+  "curves": 2,
+  "flips": [
+   "x0"
+  ],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 10,
+    "a": [
+     5,
+     7,
+     8
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "F0",
+     "P2",
+     "dP1 (=F1)",
+     "dP2 (toric)",
+     "rigid, not dP"
+    ],
+    "phases": 31
+   },
+   {
+    "where": "vertex x3",
+    "n": 27,
+    "a": [
+     10,
+     12,
+     5
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 1,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "e1b4ceb21dc0",
+  "chi": 24,
+  "hodge": [
+   27,
+   15
+  ],
+  "weights": [
+   7,
+   9,
+   14,
+   30,
+   12
+  ],
+  "d": 72,
+  "curves": 2,
+  "flips": [],
+  "points": [
+   {
+    "where": "vertex x2",
+    "n": 14,
+    "a": [
+     7,
+     9,
+     12
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "vertex x3",
+    "n": 30,
+    "a": [
+     7,
+     9,
+     14
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "SKIPPED (junior > 14)"
+    ],
+    "phases": 0
+   }
+  ],
+  "has_dPn": false,
+  "rigid_dP_points": 0,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "049f9c3c75ba",
+  "chi": 24,
+  "hodge": [
+   34,
+   22
+  ],
+  "weights": [
+   13,
+   33,
+   6,
+   12,
+   8
+  ],
+  "d": 72,
+  "curves": 2,
+  "flips": [
+   "x3"
+  ],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 13,
+    "a": [
+     6,
+     12,
+     8
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 7
+   },
+   {
+    "where": "vertex x1",
+    "n": 33,
+    "a": [
+     13,
+     12,
+     8
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     3,
+     4
+    ],
+    "types": [
+     "SKIPPED (junior > 14)"
+    ],
+    "phases": 0
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 1,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "00047f17fc18",
+  "chi": 24,
+  "hodge": [
+   46,
+   34
+  ],
+  "weights": [
+   14,
+   8,
+   88,
+   55,
+   11
+  ],
+  "d": 176,
+  "curves": 2,
+  "flips": [
+   "x0",
+   "x2"
+  ],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 14,
+    "a": [
+     4,
+     13,
+     11
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "F0",
+     "P2",
+     "dP1 (=F1)",
+     "dP2 (toric)",
+     "rigid, not dP"
+    ],
+    "phases": 38
+   },
+   {
+    "where": "vertex x3",
+    "n": 55,
+    "a": [
+     14,
+     8,
+     33
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "SKIPPED (junior > 14)"
+    ],
+    "phases": 0
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 1,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "6c15f5777cb8",
+  "chi": 24,
+  "hodge": [
+   39,
+   27
+  ],
+  "weights": [
+   33,
+   66,
+   10,
+   12,
+   11
+  ],
+  "d": 132,
+  "curves": 3,
+  "flips": [
+   "x0",
+   "x1",
+   "x2",
+   "x4"
+  ],
+  "points": [
+   {
+    "where": "vertex x2",
+    "n": 10,
+    "a": [
+     3,
+     6,
+     1
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 6
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 1,
+  "WANT": false,
+  "incomplete": false
+ },
+ {
+  "hash": "084cfcc067e4",
+  "chi": 24,
+  "hodge": [
+   29,
+   17
+  ],
+  "weights": [
+   15,
+   15,
+   8,
+   12,
+   10
+  ],
+  "d": 60,
+  "curves": 3,
+  "flips": [
+   "x0",
+   "x1",
+   "x2",
+   "x4"
+  ],
+  "points": [
+   {
+    "where": "vertex x2",
+    "n": 8,
+    "a": [
+     7,
+     7,
+     2
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "rigid, not dP"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": false,
+  "rigid_dP_points": 0,
+  "WANT": false,
+  "incomplete": false
+ },
+ {
+  "hash": "ba62db3455d4",
+  "chi": 24,
+  "hodge": [
+   29,
+   17
+  ],
+  "weights": [
+   15,
+   60,
+   11,
+   10,
+   24
+  ],
+  "d": 120,
+  "curves": 3,
+  "flips": [
+   "x0",
+   "x1",
+   "x2"
+  ],
+  "points": [
+   {
+    "where": "vertex x2",
+    "n": 11,
+    "a": [
+     4,
+     5,
+     2
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 5
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 1,
+  "WANT": false,
+  "incomplete": false
+ },
+ {
+  "hash": "8569b789782b",
+  "chi": 14,
+  "hodge": [
+   26,
+   19
+  ],
+  "weights": [
+   8,
+   9,
+   4,
+   21,
+   7
+  ],
+  "d": 49,
+  "curves": 0,
+  "flips": [],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 8,
+    "a": [
+     4,
+     5,
+     7
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 6
+   },
+   {
+    "where": "vertex x1",
+    "n": 9,
+    "a": [
+     8,
+     3,
+     7
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 6
+   },
+   {
+    "where": "vertex x3",
+    "n": 21,
+    "a": [
+     8,
+     9,
+     4
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "edge x3x4",
+    "n": 7,
+    "a": [
+     1,
+     2,
+     4
+    ],
+    "count": 2,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "rigid, not dP"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 2,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "6af57b6e3af8",
+  "chi": 12,
+  "hodge": [
+   28,
+   22
+  ],
+  "weights": [
+   16,
+   12,
+   17,
+   9,
+   6
+  ],
+  "d": 60,
+  "curves": 2,
+  "flips": [],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 16,
+    "a": [
+     1,
+     9,
+     6
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "vertex x2",
+    "n": 17,
+    "a": [
+     16,
+     12,
+     6
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "F0",
+     "P2",
+     "dP1 (=F1)",
+     "dP2 (toric)",
+     "rigid, not dP"
+    ],
+    "phases": 32
+   },
+   {
+    "where": "vertex x3",
+    "n": 9,
+    "a": [
+     7,
+     3,
+     8
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 6
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 2,
+  "WANT": false,
+  "incomplete": true
+ },
+ {
+  "hash": "db7872918577",
+  "chi": 12,
+  "hodge": [
+   32,
+   26
+  ],
+  "weights": [
+   17,
+   7,
+   63,
+   21,
+   18
+  ],
+  "d": 126,
+  "curves": 2,
+  "flips": [
+   "x2",
+   "x3"
+  ],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 17,
+    "a": [
+     12,
+     4,
+     1
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "F0",
+     "P2",
+     "dP1 (=F1)",
+     "dP2 (toric)",
+     "rigid, not dP"
+    ],
+    "phases": 40
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 1,
+  "WANT": false,
+  "incomplete": false
+ },
+ {
+  "hash": "42cb5aab5efa",
+  "chi": 30,
+  "hodge": [
+   34,
+   19
+  ],
+  "weights": [
+   10,
+   5,
+   19,
+   17,
+   4
+  ],
+  "d": 55,
+  "curves": 0,
+  "flips": [],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 10,
+    "a": [
+     9,
+     7,
+     4
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 6
+   },
+   {
+    "where": "vertex x2",
+    "n": 19,
+    "a": [
+     10,
+     5,
+     4
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     4
+    ],
+    "types": [
+     "F0",
+     "P2",
+     "dP1 (=F1)",
+     "dP2 (toric)",
+     "rigid, not dP"
+    ],
+    "phases": 40
+   },
+   {
+    "where": "vertex x3",
+    "n": 17,
+    "a": [
+     10,
+     5,
+     2
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "F0",
+     "P2",
+     "dP1 (=F1)",
+     "dP2 (toric)",
+     "rigid, not dP"
+    ],
+    "phases": 32
+   },
+   {
+    "where": "vertex x4",
+    "n": 4,
+    "a": [
+     2,
+     1,
+     1
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     3
+    ],
+    "types": [
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "edge x0x1",
+    "n": 5,
+    "a": [
+     4,
+     2,
+     4
+    ],
+    "count": 5,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 8,
+  "WANT": false,
+  "incomplete": false
+ },
+ {
+  "hash": "8681f6739448",
+  "chi": 30,
+  "hodge": [
+   29,
+   14
+  ],
+  "weights": [
+   25,
+   11,
+   6,
+   7,
+   12
+  ],
+  "d": 61,
+  "curves": 0,
+  "flips": [],
+  "points": [
+   {
+    "where": "vertex x0",
+    "n": 25,
+    "a": [
+     6,
+     7,
+     12
+    ],
+    "count": 1,
+    "coords": [
+     2,
+     3,
+     4
+    ],
+    "types": [
+     "TIMEOUT"
+    ],
+    "phases": 0
+   },
+   {
+    "where": "vertex x1",
+    "n": 11,
+    "a": [
+     3,
+     7,
+     1
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     3,
+     4
+    ],
+    "types": [
+     "P2",
+     "dP1 (=F1)",
+     "rigid, not dP"
+    ],
+    "phases": 5
+   },
+   {
+    "where": "vertex x3",
+    "n": 7,
+    "a": [
+     4,
+     4,
+     6
+    ],
+    "count": 1,
+    "coords": [
+     0,
+     1,
+     2
+    ],
+    "types": [
+     "P2",
+     "rigid, not dP"
+    ],
+    "phases": 1
+   },
+   {
+    "where": "vertex x4",
+    "n": 12,
+    "a": [
+     11,
+     6,
+     7
+    ],
+    "count": 1,
+    "coords": [
+     1,
+     2,
+     3
+    ],
+    "types": [
+     "F0",
+     "P2",
+     "dP1 (=F1)",
+     "dP2 (toric)",
+     "rigid, not dP"
+    ],
+    "phases": 39
+   }
+  ],
+  "has_dPn": true,
+  "rigid_dP_points": 3,
+  "WANT": false,
+  "incomplete": true
+ }
+]

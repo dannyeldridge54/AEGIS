@@ -1,0 +1,53 @@
+[
+ {
+  "hash": "w1-2-13-17-20d53",
+  "O7": "x4",
+  "weights": [
+   1,
+   2,
+   13,
+   17,
+   20
+  ],
+  "clusters": {},
+  "pairing": {},
+  "h11_minus": 0,
+  "h21_minus": 81,
+  "nontoric_check": true,
+  "guardrails": {
+   "ring_rank": 25,
+   "h11": 25,
+   "odd_rank": 0,
+   "h11_minus": 0,
+   "integral": true,
+   "riemann_roch": true,
+   "relations": true,
+   "light_guardrails": 0.0
+  },
+  "room": 362.0,
+  "bulk": 31.98,
+  "spin_refined": [
+   2,
+   7,
+   19,
+   20,
+   25,
+   27,
+   29
+  ],
+  "stage": "search",
+  "found": null,
+  "PASS3": false,
+  "gate_counts": {
+   "A_tadpole_ok": 28,
+   "ABC_tadpole_BC_meet": 41,
+   "AC": 41,
+   "breaking_curve": 5,
+   "B_ok_for_SpR": 5,
+   "B_classes": 5,
+   "H1_higgs_curve": 1,
+   "solvable": 0,
+   "quad_window": 0
+  }
+ }
+]

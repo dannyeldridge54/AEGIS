@@ -1,0 +1,20 @@
+[
+ {
+  "hash": "49d7193708b3",
+  "O7": "x1",
+  "weights": [
+   5,
+   20,
+   3,
+   7,
+   5
+  ],
+  "clusters": {},
+  "pairing": {},
+  "h11_minus": 0,
+  "h21_minus": 25,
+  "nontoric_check": true,
+  "error": "ValueError('max() iterable argument is empty')",
+  "gate_counts": {}
+ }
+]

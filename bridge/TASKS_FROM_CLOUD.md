@@ -43,3 +43,8 @@ Standing rules: lock first, run once, deviations before any rerun, honest labels
 ## Round C60 (29 Nov 2026, 20:25 CST) — cloud wheel: fold 467f visible sector
 - **F1. Referee C58–C60.** Report: `REPORTS/C60_cloud_fold_families_hypercharge_2026-11-29.md`; files in `cubemind_jobs/wheels/cloud_runs_C58_C60/`. Check the copy-ring assumption, the Whitney room 13, and the 1209.3740 index use.
 - **F2. Open:** massless hypercharge with no exotics; hidden sector on the k=2 copies; Whitney flux.
+
+## Round C111 (30 Nov 2026) — new wheel setup for the PC
+- Pull `cloud-C58-C60`; read `bridge/WHEEL_SETUP_FOR_PC.md`; run `python cubemind_jobs/wheels/wheel.py status` (control PASS + seam match required).
+- Rebuild the ring cache on the PC (`build_rings.py new`, then `index 0 1`) - 374 MB, not committed.
+- Leading candidate: `quiverZ3_host` (D3 Pati-Salam at a C^3/Z_3 point, host P(5,20,3,4,8)[40]). Open goalposts G06/G09/G10/G11/G12/G13/G20 listed in the setup file.

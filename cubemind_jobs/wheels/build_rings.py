@@ -9,6 +9,7 @@ IDX = json.load(open('c90_index.json'))
 class TO(Exception): pass
 def _h(a, b): raise TO()
 signal.signal(signal.SIGALRM, _h)
+os.makedirs('ring_cache', exist_ok=True)
 def build(h, O7, phase=0, jac=False, h21m=None):
     e = IDX[h]; inp = inputs(e['weights'], e['d'], int(O7[1:]), jac=jac)
     if not inp['nontoric_check']: return None, 'nontoric mismatch'
@@ -33,6 +34,16 @@ if __name__ == '__main__':
                 except TO: print(key, 'phase', p, 'timeout', flush=True)
                 except Exception as ex: print(key, 'phase', p, 'error', repr(ex)[:80], flush=True)
                 signal.alarm(0)
+    elif mode == 'new':   # the generated folds (C90) that passed the triangle screen
+        import glob
+        keys = sorted({f"{r['hash']}:{r['O7']}" for f in glob.glob('C90tri_[01].json') for r in json.load(open(f)) if r.get('stop') == 'PASS'})
+        for key in keys:
+            h, O7 = key.split(':')
+            if os.path.exists(f'ring_cache/{h}_{O7}.pkl'): continue
+            signal.alarm(900)
+            try: W, why = build(h, O7, 0, jac=True); print(key, why, flush=True)
+            except Exception as ex: print(key, 'error', repr(ex)[:80], flush=True)
+            signal.alarm(0)
     elif mode == 'index':
         part, NP = int(sys.argv[2]), int(sys.argv[3]); G = {}; exec(open('c14_orientifold.py').read().split("out = {'validation'")[0], G)
         import itertools

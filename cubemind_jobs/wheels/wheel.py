@@ -19,7 +19,10 @@ Parameters live in wheel_config.json (dials, candidates, dial sequences, layer s
 Gates and rules live in WHEEL_PROTOCOL.md (E1-E24); every run asserts the positive control (E21) before any verdict.
 """
 import json, os, sys, subprocess, contextlib, io, math, time
-HERE = os.path.dirname(os.path.abspath(__file__)); REPO = '/home/claude/dannyeldridge54/aegis'
+HERE = os.path.dirname(os.path.abspath(__file__))
+# portable: AEGIS_REPO env, else the repo that contains this folder (cubemind_jobs/wheels), else the cloud path
+_up = os.path.abspath(os.path.join(HERE, '..', '..'))
+REPO = os.environ.get('AEGIS_REPO') or (_up if os.path.isdir(os.path.join(_up, 'tools', 'rings')) else '/home/claude/dannyeldridge54/aegis')
 CFG = json.load(open(os.path.join(HERE, 'wheel_config.json')))
 sys.path.insert(0, HERE)
 

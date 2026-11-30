@@ -1,0 +1,90 @@
+[
+ {
+  "hash": "w1-1-4-8-10d24",
+  "O7": "x4",
+  "weights": [
+   1,
+   1,
+   4,
+   8,
+   10
+  ],
+  "clusters": {
+   "11": 3
+  },
+  "pairing": {
+   "11": "fixed"
+  },
+  "h11_minus": 0,
+  "h21_minus": 114,
+  "nontoric_check": true,
+  "guardrails": {
+   "ring_rank": 9,
+   "h11": 9,
+   "odd_rank": 0,
+   "h11_minus": 0,
+   "integral": true,
+   "riemann_roch": true,
+   "relations": true,
+   "light_guardrails": 0.0
+  },
+  "room": 579.0,
+  "bulk": 44.85,
+  "spin_refined": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "stage": "search",
+  "found": {
+   "U4": 2,
+   "SpL": 3,
+   "SpR": 1,
+   "components": 1,
+   "genus": 3.0,
+   "budget": 504.85,
+   "room": 579.0,
+   "degrees": null,
+   "F": [
+    0.0,
+    -4.0,
+    0.5,
+    1.0,
+    0.0,
+    -1.0,
+    2.0,
+    5.0,
+    0.0,
+    0.0,
+    0.0,
+    11.0,
+    -2.0,
+    0.0
+   ],
+   "IS_IA": [
+    -0.0,
+    0.0
+   ],
+   "higgs_2g2": 24.0
+  },
+  "PASS3": true,
+  "gate_counts": {
+   "A_tadpole_ok": 9,
+   "ABC_tadpole_BC_meet": 5,
+   "AC": 5,
+   "breaking_curve": 3,
+   "B_ok_for_SpR": 3,
+   "B_classes": 3,
+   "H1_higgs_curve": 2,
+   "solvable": 2,
+   "quad_window": 4562,
+   "mixed_degrees": 1
+  }
+ }
+]
