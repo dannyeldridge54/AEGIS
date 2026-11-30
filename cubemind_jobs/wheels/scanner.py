@@ -14,7 +14,8 @@ import json, os, sys, math, re, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import field as FD, wheel as WH
 SC = {'IN': 0, 'EDGE': 4, 'OUT': 16}
-MASTER_STRINGS = ('r', 'W0', 'g_s', 'T_rh', 'p', 'theta_a', 'N_e', 'dD_p', 'vD_ratio', 'thread_amp')
+MASTER_STRINGS = ('r', 'W0', 'g_s', 'T_rh', 'p', 'theta_a', 'N_e', 'dD_p', 'vD_ratio', 'thread_amp', 'dark_mismatch', 'nu1_cubic_Ms', 'kappa_decay')
+CONTINUOUS = {'dark_mismatch', 'kappa_decay', 'dD_nu', 'p', 'r'}   # C156: dials whose value 1.0 is a number, not a switch (pulse x3 and /3)
 def spin(cand, over=None, force=None):
     g, d, der, src, where, F = FD.wire(cand, over=over)
     if force: d.update(force)
@@ -44,7 +45,7 @@ def cups(cand):
         for i in ins: reads.setdefault(i, set()).add(u)
     unknown = {k: r for k, r in where.items() if not k.startswith('master:') and r in ('master', 'assumption', 'inherited', 'target') and reads.get(k, set()) & app}
     for k in F['master']:
-        if k in MASTER_STRINGS and F['master'].get(k) is not None and k not in F.get('locked', {}): unknown[k] = 'master'
+        if k in MASTER_STRINGS and F['master'].get(k) is not None and k not in F.get('locked', {}): unknown[k] = WH.CFG.get('dial_roles', {}).get(k, {}).get('role', 'master') if WH.CFG.get('dial_roles', {}).get(k, {}).get('role') in ('assumption', 'inherited') else 'master'   # C156: assumption masters feeding strings keep their role
     open_lenses = {k: v for k, v in L.items() if v != 'IN'}
     # registry data no lens reads (search the board, the wheel modules and their support scripts for the key)
     R = json.load(open(os.path.join(HERE, 'data_registry.json')))
@@ -75,7 +76,7 @@ def _set(cand, k, v):
         return {'CRASH:' + type(e).__name__: 'OUT'}, {}, {}, {}, None, None
 def sonar(cand, k):
     L0, o0, d0, *_ = spin(cand); v0 = d0.get(k, WH.CFG['candidates'][cand]['field']['master'].get(k, 0.0))
-    if v0 in (0.0, 1.0) or k in ('mu_sign',): pulses = [1.0 - v0 if v0 in (0.0, 1.0) else -v0]
+    if (v0 in (0.0, 1.0) and k not in CONTINUOUS) or k in ('mu_sign',): pulses = [1.0 - v0 if v0 in (0.0, 1.0) else -v0]
     else: pulses = [v0*3, v0/3] if v0 else [1.0, -1.0]
     flips, moved = set(), set()
     for p in pulses:
@@ -88,7 +89,7 @@ def sonar(cand, k):
                     if abs(x - x0) > 0.01*max(abs(x0), 1e-300): moved.add(u.split()[0])
     return dict(v0=v0, flips=sorted(flips), wave=sorted(moved))
 def sweep_out(cand, k, v0):
-    if v0 in (0.0, 1.0): grid = [0.0, 0.5, 1.0]
+    if v0 in (0.0, 1.0) and k not in CONTINUOUS: grid = [0.0, 0.5, 1.0]
     elif v0 > 0: grid = [v0*10**(e/4) for e in range(-12, 13)]
     else: grid = [v0*x for x in (-1, 0.5, 1, 2)]
     pts = []

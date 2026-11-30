@@ -163,7 +163,10 @@ def strings(master, src, branch):
     if src.get('kind') in ('dP3', 'Z3', 'dP1') or master.get('quiver') or 'quiver' in str(src.get('type', '')): d['psi_massive'] = 1.0
     # C155 (PREREG_C155_AFFLECK_DINE): matter asymmetry by Affleck-Dine along L Hu; the mechanism counts only if its validity checks hold
     try:
-        import adgen as AD_; _a = AD_.ad(T_rh, d['m32']*Vol**(-d['seq_power']), mu=d['m32']/math.sqrt(Vol), y_nu1=master.get('y_nu1'))   # C155 D1
+        import adgen as AD_; _y1 = master.get('y_nu1') or math.sqrt(2)*math.sqrt(4*math.pi/d['alpha_G_inv']); d['y_nu1'] = _y1   # C156 A1: quiver coupling at the singular point
+        _a = AD_.ad(T_rh, d['m32']*Vol**(-d['seq_power']), M_N=MP/math.sqrt(Vol), mu=d['m32']/math.sqrt(Vol), y_nu1=_y1)   # C156 A2: heavy partner at M_s
+        d['mnu1_pred_eV'] = _a['m_nu1_pred_eV']; d['AD_delta_needed'] = _a['delta_needed']
+        if not master.get('nu1_cubic_Ms', 1.0): _a['valid'] = False   # C156 assumptions A1+A2 as one assumption dial (1 = adopted)
         d['rotation_mechanism'] = 1.0 if _a['valid'] else 0.0; d['mnu1_AD_max_eV'] = _a['m_nu1_max_eV']
     except Exception: pass
     # provenance threads

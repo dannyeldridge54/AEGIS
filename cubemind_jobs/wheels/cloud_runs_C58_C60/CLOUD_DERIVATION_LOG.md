@@ -1359,3 +1359,17 @@ With the inverse seesaw the condition reduces exactly to y_nu1^2 > m_soft / mu (
 That Yukawa lives in the D7 lepton sector (G49), not yet built. So the mechanism is CONDITIONAL on both candidates: matter_asymmetry back to EDGE on one-host
 (lights 82/11/9 -> 81/12/9, gates 77 -> 76); the mirror's earlier V1 failure is withdrawn too. The m_nu1 upper bound (7.3e-7 eV one-host) stands as the condition's companion.
 The clean statement: Affleck-Dine gives the observed matter if the lightest neutrino is nearly massless AND its Dirac Yukawa is above ~0.26 - a target for G49.
+
+## C156 — the lightest neutrino from the string scale closes the Affleck-Dine condition on both candidates (2026-11-30)
+PREREG_C156_LIGHTEST_NEUTRINO locked and pushed first (19eaacb). Assumptions, one dial nu1_cubic_Ms (role assumption):
+A1 the lightest neutrino's Dirac term is a cubic quiver coupling at the singular point, y = sqrt(2) g at M_s (N=4 normalisation; exact at orbifolds, approximate at dP3);
+A2 its heavy partner sits at M_s (inverse seesaw with the wheel's mu = m32/sqrt(Vol)).
+| | y_nu1 | needs > | m_nu1 predicted | m_nu1 allowed (AD) | CP factor needed | phi_osc vs M_s |
+| one-host | 0.83 | 0.26 | 2.8e-8 eV | <= 7.3e-7 eV | 0.038 | 7.1e14 < 1.15e16 |
+| mirror   | 0.78 | 0.25 | 2.0e-8 eV | <= 2.1e-8 eV | 0.95  | 2.9e15 < 9.4e15 |
+The inverse seesaw with a string-scale partner gives exactly U40's tiny value (it was compared to m3 and failed; it is the natural LIGHTEST neutrino). All validity checks hold:
+U36:matter_asymmetry IN on both. Lights: mirror 95/11/7 -> 96/10/7; one-host 81/12/9 -> 82/11/9. Gates unchanged in count (the lens is lit but its derived slit stays open on the assumption dial - honest bookkeeping).
+Fragility: the mirror needs near-maximal CP (0.95, or 0.21 with the hand normalisation) and a decay strength kappa >= 1; the scanner finds kappa/3 turns it off. One-host has a 26x margin.
+Forward prediction (both): m_nu1 ~ 2-3e-8 eV, sum m_nu = 0.0588 eV (normal ordering minimum). The heavier two neutrinos still need the D7 lepton sector (G49); U40's oscillation-scale lens unchanged.
+Scanner fixes found on the way: (1) assumption masters that feed strings (nu1_cubic_Ms, dark_mismatch, kappa_decay) were never pulsed, so lenses fed by them could pass the derived gate -
+they are now cups with their own role; (2) continuous dials sitting at 1.0 were pulsed as on/off switches (to 0), which crashed; they now pulse x3 and /3.
