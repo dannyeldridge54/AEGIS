@@ -29,3 +29,10 @@ targets are small (11-36 bits), so q ~ a gives X = 1 trivially. With the hidden 
 So links are one-step only (no deeper hidden ratios), and the multiplicative share in the earlier pair scan (7.9%) was mostly
 this artifact; shared (~6.7%) and mixed (~2.1%) are robust. Solution-pattern scan: our programs spend ~4.7-5.3 bits per
 instruction on every kind of target (string, smooth, rough) and 44 setup instructions per puzzle (18% of the score).
+## Number / multiplier / variable lens (29 Nov 2026)
+Divisor enrichment over chance (targets divisible by d vs 1/d): built types carry highly composite divisors at 7-18x chance
+(practice shared 864 18x, 756/840/672/900 ~14x; multiplicative 720/960/1008/840 ~15x; scored shared 720/792/960/1008/840 ~10x);
+independent control: none. Mod 32 residue 16 at 1.5-2.2x (exactly four factors of 2). No other additive residue above chance.
+Coverage is small: targets divisible by one of our HC multipliers >= 240: shared 7.5%, multiplicative 7.3%, mixed 5.2%, control 1.6%.
+Reading: the generator multiplies by highly composite numbers (why the HC wheel gave -8%); several enriched ones are missing
+from our list (576, 672, 756, 792, 864, 880, 896, 924, 936, 952, 960, 968, 980, 1008 partly). Seeds carry nothing above chance.
