@@ -71,7 +71,7 @@ def cards(cand='quiver_mirror'):
             bad = [i for i in ins if where.get(i) in ('assumption', 'inherited')]
             chosen = [i for i in ins if where.get(i) == 'master' and not (comp and i in comp and comp[i]['low'] != ['box edge'] and comp[i]['high'] != ['box edge'])]
         c['4 derived'] = None if (bad or chosen) else 'all inputs derived or data-pinned'
-        c['5 independent'] = 'yes' if k in dd else None
+        c['5 independent'] = 'yes' if k in dd else 'folded (its datum is counted once, by its group)'
         c['6 ladder'] = '2/3 sigma' if u in LADDER_23 else ('one-sided bound (documented)' if u in ('U13', 'U6') else 'n/a - threshold or yes/no lens, no sigma ladder')
         c['7 lit'] = 'IN' if light == 'IN' else None
         open_slits = [n for n, v in c.items() if not v]

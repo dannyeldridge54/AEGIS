@@ -455,12 +455,13 @@
    }
   },
   "quiver_onehost": {
-   "model": "ONE HOST (G56): SM-like D3 quiver at the dP3 point of a723d5aa1c7b:x2 (18-field phase, unique superpotential), dark wall at the swapped dP1 pair (16,0)<->(16,1); volume from the LVS closure",
+   "model": "ONE HOST (G56): SM-like D3 quiver at the dP3 point (1,-1) of a723d5aa1c7b:x2 (18-field phase, unique superpotential); dark wall = the same quiver at a SECOND invariant dP3 point ((5,-1), (9,-1) or (14,-1)) - C150 correction: a sigma-swapped pair is one sector (image branes), not two; volume from the LVS closure",
    "field": {
     "source": {
      "type": "quiver",
      "kind": "dP3",
-     "host": "a723d5aa1c7b:x2"
+     "host": "a723d5aa1c7b:x2",
+     "dark_point": "(9,-1)"
     },
     "master": {
      "inflation": "serapis",
@@ -918,7 +919,8 @@
    "role": "inherited"
   },
   "yt_hi": {
-   "role": "inherited"
+   "role": "string",
+   "note": "C150: derived (thread field / Higgs RG engine)"
   },
   "rigid_divisor": {
    "role": "inherited"
@@ -954,7 +956,8 @@
    "role": "assumption"
   },
   "thread_static": {
-   "role": "assumption"
+   "role": "string",
+   "note": "C150: derived (thread field / Higgs RG engine)"
   },
   "ps_first_order": {
    "role": "inherited"

@@ -1298,3 +1298,12 @@ in D7 U(1)s (couplings set by their own 4-cycle volume) or the visible sector ne
 Wiring: U12h (Higgs/tan beta) reads m_t, m_h, alpha_s from the registry; U24 reads N_eff and its error from the registry (both were typed in; same values, no light moved).
 Gate bug: board units are exec'd, so inspect could not read their source and registry use looked absent - gates now cut the function text out of
 live_board.py. U34, U6, U9w classed internal. Gates: quiver_mirror 61 -> 75 of 113 closed; quiver_onehost (with its own scan) 27 -> 62 of 102.
+Correction (C149): gates are 74 / 113 (quiver_mirror) and 61 / 102 (quiver_onehost), not 75 / 62.
+
+## C150 — two more derived inputs; CORRECTION on where the dark wall lives (2026-11-30)
+thread_static is now derived from the thread field (static iff |w0 + 1| < 0.02 and |wa| < 0.05: = 1 at the settled start); yt_hi from the Higgs RG engine at the
+soft scale (0.540; the carried value was 0.55). Both leave the assumption/inherited lists. quiver_mirror gates 76 -> 83 / 113 (duplicates now pass as 'folded').
+CORRECTION (C121/C124/C146 wording): the sigma-swapped dP1 pair (16,0) <-> (16,1) cannot host an independent dark wall - branes at a point and at its orientifold image
+are ONE gauge sector. A genuine second sector needs a second INVARIANT singular point. a723d5aa1c7b:x2 has four invariant dP3 points ((1,-1), (5,-1), (9,-1), (14,-1)):
+visible at (1,-1), dark at (9,-1) - an exact copy of the visible quiver, equal couplings at M_s. The compass's large dark dilations (d_e, d_alpha >= 78) must then come
+from different breaking on the dark point - a new tension (G27 rewritten). quiver_onehost re-labelled; its lights do not change (the dark lens uses dials).

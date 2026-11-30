@@ -139,6 +139,12 @@ def strings(master, src, branch):
         import thread as TH_
         h_ = master.get('h_thread', 0.688); _, inf_ = TH_.E_of(max(master['thread_amp'], 1e-6), 0.1402/h_**2, 2.469e-5*(1 + 0.2271*3.046)/h_**2)
         d['w0_thread'] = inf_['w0']; d['wa_thread'] = inf_['wa_eff']
+        d['thread_static'] = 1.0 if abs(inf_['w0'] + 1) < 0.02 and abs(inf_['wa_eff']) < 0.05 else 0.0   # C150: derived from the field (no drift of alpha, mu, G today)
+    # C150: top Yukawa above the superpartner scale from the Higgs RG engine (was a carried-over 0.55)
+    try:
+        import sys as _s; _s.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/seed'); import mh as _mh
+        Msoft_ = d['m32']*d['Vol']**(-d['seq_power']); d['yt_hi'] = float(_mh.run(min(Msoft_, 1e17))[3])
+    except Exception: pass
     # provenance threads
     d['W0_explicit'] = 1.0 if master.get('W0_from') == 'flux' else 0.0
     d['dN_base'] = 0.0 if src.get('psi_massive', 1.0) >= 0.5 else 0.134

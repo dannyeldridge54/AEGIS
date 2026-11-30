@@ -271,7 +271,7 @@
     "U48:extra_radiation"
    ],
    "kind": "geometry",
-   "next": "find the mirror quiver at the orientifold image; derive d_p, d_e, d_a, xi instead of choosing them (needs d_e^2 d_a^2 d_p >~ 5e7, xi <= 0.34)"
+   "next": "C150 CORRECTION: the dark wall cannot sit at a sigma-swapped pair (image branes = the same sector). Home = a second INVARIANT dP3 point of a723 ((5,-1), (9,-1), (14,-1)): the dark quiver is an exact copy of the visible one, equal couplings at M_s -> the dilations (compass: d_e, d_alpha >= 78 at d_p = 1) must come from different breaking/blow-ups on the dark point. Derive them there; tension: large dilations from an identical quiver."
   },
   {
    "id": "G28",
