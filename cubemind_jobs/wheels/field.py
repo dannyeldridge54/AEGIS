@@ -96,9 +96,10 @@ def strings(master, src, branch):
         # C148: sin^2 theta_W from the dP quiver at its singular point (equal couplings, k_Y = 1.123 from the dP3 hypercharge solution)
         Ms_ = MP/math.sqrt(Vol_); Msoft_ = (math.sqrt(gs_/(8*math.pi))*W0_*MP/Vol_)*Vol_**(-master.get('p', 1.0))
         t1_ = math.log(min(Msoft_, Ms_)/91.19)/(2*math.pi); t2_ = max(0.0, math.log(Ms_/Msoft_))/(2*math.pi)
-        a2_ = 29.59 - (-19/6)*t1_ - 1*t2_; a3_ = 8.47 - (-7)*t1_ - (-3)*t2_; aG_ = (a2_ + a3_)/2
+        _R = json.load(open(os.path.join(HERE, 'data_registry.json'))); _a2 = _R['alpha2_inv_MZ'][0]; _a3 = 1/_R['alpha_s'][0]   # C151: anchors from the registry
+        a2_ = _a2 - (-19/6)*t1_ - 1*t2_; a3_ = _a3 - (-7)*t1_ - (-3)*t2_; aG_ = (a2_ + a3_)/2
         aY_MZ = 1.123*aG_ + (3/5)*(33/5)*t2_ + (3/5)*(41/10)*t1_
-        d['sin2w_pred'] = (1/aY_MZ)/((1/aY_MZ) + 1/29.59); d['a23_split'] = abs(a2_ - a3_)/aG_; d['alpha_G_inv'] = aG_
+        d['sin2w_pred'] = (1/aY_MZ)/((1/aY_MZ) + 1/_a2); d['a23_split'] = abs(a2_ - a3_)/aG_; d['alpha_G_inv'] = aG_
     elif branch == 'quiver':
         u = running_unify(); d['ps_coupling_match'] = 1.0 if u['unif_resid'] < 0.5 else 0.0; d.update(M_s_in=u['M_s'], M_PS=u['M_PS'], alpha_G_inv=u['alpha_inv'], d_a4_aL=u['unif_resid'], Vol=(MP/u['M_s'])**2)
     else: d.update(Vol=master['Vol'], M_s_in=MP/math.sqrt(master['Vol']), M_PS=master.get('M_PS', 6.55e12))
@@ -117,7 +118,7 @@ def strings(master, src, branch):
     d['chi'] = src.get('chi_geom', master.get('chi', 24.0))
     # D3 budget threads
     budget = src['quiver_D7_min'] if branch == 'quiver' and src.get('quiver_D7_min', -1) > 0 else master.get('visible_budget', 12.0); d['visible_budget'] = budget
-    walls = 2 if master.get('dD_p') is not None else 1      # C146: a mirror dark wall needs its own copy of the visible quiver's charge
+    walls = 2 if (master.get('dD_p') is not None or master.get('vD_ratio') is not None) else 1      # C146: a mirror dark wall needs its own copy of the visible quiver's charge
     d['walls'] = walls
     if 'fold_room_whitney' in src: d['room_left'] = src['fold_room_whitney'] - walls*budget; d['fold_tadpole'] = d['room_left']
     # monopole relic from M_PS (one thread)
@@ -128,6 +129,9 @@ def strings(master, src, branch):
     inflated = d['M_PS'] > 3*H and T_rh < d['M_PS']
     d['Omega_mono_in'] = 0.0 if inflated else 2.74e8*(4*math.pi*d['M_PS']/math.sqrt(0.5))*104*(d['M_PS']/MP)**3
     # dark wall: gravity weighs both walls -> kappa_D fixed by Omega_m (C119)
+    if master.get('vD_ratio') is not None:   # C151 (PREREG_C151_DARK_MIRROR): exact quiver copy broken by one number -> the three dilations are strings
+        import darkmirror as DM_; _D = DM_.dilations(master['vD_ratio']); master = dict(master, dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'])
+        d.update(dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'])
     if 'dD_p' in master:
         R_ = json.load(open(os.path.join(HERE, 'data_registry.json'))); d['kappa_D'] = (R_['omega_m'][0]/R_['omega_b'][0] - 1)/master['dD_p']
     # C140: reheating derived (D1637/D1641): inflaton mass m = 0.866 H_inf (plateau curvature V''/V = 1/4 at rho, 10D), Planck-suppressed decay
@@ -145,6 +149,16 @@ def strings(master, src, branch):
         import sys as _s; _s.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/seed'); import mh as _mh
         Msoft_ = d['m32']*d['Vol']**(-d['seq_power']); d['yt_hi'] = float(_mh.run(min(Msoft_, 1e17))[3])
     except Exception: pass
+    # C151: PS transition after inflation? Maximum temperature during reheating (Giudice-Kolb-Riotto): T_max = 0.8 g*^(-1/4) (T_rh^2 H_inf M_P)^(1/4).
+    # If T_max < M_PS the PS symmetry is never restored after inflation -> no thermal PS transition at all -> no PS gravitational-wave signal (ps_first_order = 0, derived).
+    if T_rh and H and d.get('M_PS'):
+        Tm = 0.8*228.75**-0.25*(T_rh**2*H*MP)**0.25
+        Tm2 = T_rh*(H/(math.sqrt(math.pi**2*228.75/90)*T_rh**2/MP))**0.25   # self-check: T_rh (H_inf/H(T_rh))^(1/4), same scaling
+        d['T_max'] = max(Tm, Tm2); d['ps_restored'] = 1.0 if d['T_max'] > d['M_PS'] else 0.0
+        if d['ps_restored'] == 0.0: d['ps_first_order'] = 0.0
+    # C151: psi (the negative-space field of the fold-era construction) - a quiver candidate's spectrum is fixed by the quiver + closed strings;
+    # no psi state exists there. Its light-field dark radiation is the modulus axion (dN_mod, U10) and the mirror wall (U48), both counted elsewhere.
+    if src.get('kind') in ('dP3', 'Z3', 'dP1') or master.get('quiver') or 'quiver' in str(src.get('type', '')): d['psi_massive'] = 1.0
     # provenance threads
     d['W0_explicit'] = 1.0 if master.get('W0_from') == 'flux' else 0.0
     d['dN_base'] = 0.0 if src.get('psi_massive', 1.0) >= 0.5 else 0.134

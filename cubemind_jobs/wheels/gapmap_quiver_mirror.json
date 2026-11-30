@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-11-30 13:20",
+ "t": "2026-11-30 13:41",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -182,34 +182,7 @@
    "note": "",
    "prepared": []
   },
-  "dD_a is chosen, not derived": {
-   "source": "B chosen",
-   "kind": "derivation",
-   "closes": "derive from the host / dynamics",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "dD_e is chosen, not derived": {
-   "source": "B chosen",
-   "kind": "derivation",
-   "closes": "derive from the host / dynamics",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "dD_nu is chosen, not derived": {
-   "source": "B chosen",
-   "kind": "derivation",
-   "closes": "derive from the host / dynamics",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "dD_p is chosen, not derived": {
    "source": "B chosen",
    "kind": "derivation",
    "closes": "derive from the host / dynamics",
@@ -344,6 +317,15 @@
    "note": "",
    "prepared": []
   },
+  "vD_ratio is chosen, not derived": {
+   "source": "B chosen",
+   "kind": "derivation",
+   "closes": "derive from the host / dynamics",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "xi_D is chosen, not derived": {
    "source": "B chosen",
    "kind": "derivation",
@@ -398,33 +380,6 @@
    "note": "",
    "prepared": []
   },
-  "thread_static is assumption": {
-   "source": "B assumption",
-   "kind": "derivation",
-   "closes": "compute on this host",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "ps_first_order is inherited": {
-   "source": "B inherited",
-   "kind": "derivation",
-   "closes": "compute on this host",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "psi_massive is inherited": {
-   "source": "B inherited",
-   "kind": "derivation",
-   "closes": "compute on this host",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "soft_corr_sign is inherited": {
    "source": "B inherited",
    "kind": "derivation",
@@ -444,15 +399,6 @@
    "prepared": []
   },
   "whitney_flux_ok is inherited": {
-   "source": "B inherited",
-   "kind": "derivation",
-   "closes": "compute on this host",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "yt_hi is inherited": {
    "source": "B inherited",
    "kind": "derivation",
    "closes": "compute on this host",
@@ -569,10 +515,19 @@
    "note": "",
    "prepared": []
   },
-  "U46 fed only by assumptions/inherited values": {
-   "source": "C lens",
-   "kind": "derivation",
-   "closes": "derive its inputs",
+  "thread T_max: no lens reads it": {
+   "source": "C string",
+   "kind": "wiring",
+   "closes": "add the lens that uses it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "thread ps_restored: no lens reads it": {
+   "source": "C string",
+   "kind": "wiring",
+   "closes": "add the lens that uses it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -785,10 +740,10 @@
   "G27 dark wall from geometry": {
    "source": "D goalpost",
    "kind": "geometry",
-   "closes": "find the mirror quiver at the orientifold image; derive d_p, d_e, d_a, xi instead of choosing them (needs d_e^2 d_a^2 d_p >~ 5e7, xi <= 0.34)",
+   "closes": "C151: exact copy at a second invariant dP3 point (a723) broken by ONE number r = v_D/v gives d_e = r, d_a = 1.07, d_p = 70 at r = 1e4 (QED/QCD running with thre",
    "goalpost": "G27",
-   "status": "open",
-   "note": "",
+   "status": "working",
+   "note": "C151: dilations from one number r; r and xi_D still chosen",
    "prepared": []
   },
   "G28 uncaught data": {
@@ -1352,15 +1307,6 @@
    "note": "",
    "prepared": []
   },
-  "U32 IN rests on ['thread_static', 'ps_first_order']": {
-   "source": "F conditional IN",
-   "kind": "derivation",
-   "closes": "derive those inputs; the IN is conditional until then",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "U36 IN rests on ['beta_calibrated', 'strings_scale', 'rotation_mechanism']": {
    "source": "F conditional IN",
    "kind": "derivation",
@@ -1379,33 +1325,6 @@
    "note": "",
    "prepared": []
   },
-  "U46 IN rests on ['thread_static']": {
-   "source": "F conditional IN",
-   "kind": "derivation",
-   "closes": "derive those inputs; the IN is conditional until then",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "U12h IN rests on ['yt_hi']": {
-   "source": "F conditional IN",
-   "kind": "derivation",
-   "closes": "derive those inputs; the IN is conditional until then",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "U12t IN rests on ['yt_hi']": {
-   "source": "F conditional IN",
-   "kind": "derivation",
-   "closes": "derive those inputs; the IN is conditional until then",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "U13w IN rests on ['cS', 'c_tree']": {
    "source": "F conditional IN",
    "kind": "derivation",
@@ -1415,7 +1334,7 @@
    "note": "",
    "prepared": []
   },
-  "U24 IN rests on ['psi_massive']": {
+  "U26 IN rests on ['whitney_flux_ok']": {
    "source": "F conditional IN",
    "kind": "derivation",
    "closes": "derive those inputs; the IN is conditional until then",
@@ -1424,13 +1343,148 @@
    "note": "",
    "prepared": []
   },
+  "darkmirror.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "dD_a is chosen, not derived": {
+   "source": "B chosen",
+   "kind": "derivation",
+   "closes": "derive from the host / dynamics",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:41",
+   "prepared": []
+  },
+  "dD_e is chosen, not derived": {
+   "source": "B chosen",
+   "kind": "derivation",
+   "closes": "derive from the host / dynamics",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:41",
+   "prepared": []
+  },
+  "dD_p is chosen, not derived": {
+   "source": "B chosen",
+   "kind": "derivation",
+   "closes": "derive from the host / dynamics",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:41",
+   "prepared": []
+  },
+  "ps_first_order is inherited": {
+   "source": "B inherited",
+   "kind": "derivation",
+   "closes": "compute on this host",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:41",
+   "prepared": []
+  },
+  "psi_massive is inherited": {
+   "source": "B inherited",
+   "kind": "derivation",
+   "closes": "compute on this host",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:41",
+   "prepared": []
+  },
+  "U32 IN rests on ['ps_first_order']": {
+   "source": "F conditional IN",
+   "kind": "derivation",
+   "closes": "derive those inputs; the IN is conditional until then",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:41",
+   "prepared": []
+  },
+  "U24 IN rests on ['psi_massive']": {
+   "source": "F conditional IN",
+   "kind": "derivation",
+   "closes": "derive those inputs; the IN is conditional until then",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:41",
+   "prepared": []
+  },
   "U26 IN rests on ['psi_massive', 'whitney_flux_ok']": {
    "source": "F conditional IN",
    "kind": "derivation",
    "closes": "derive those inputs; the IN is conditional until then",
    "goalpost": null,
-   "status": "open",
-   "note": "",
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:41",
+   "prepared": []
+  },
+  "thread_static is assumption": {
+   "source": "B assumption",
+   "kind": "derivation",
+   "closes": "compute on this host",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:25",
+   "prepared": []
+  },
+  "yt_hi is inherited": {
+   "source": "B inherited",
+   "kind": "derivation",
+   "closes": "compute on this host",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:25",
+   "prepared": []
+  },
+  "U46 fed only by assumptions/inherited values": {
+   "source": "C lens",
+   "kind": "derivation",
+   "closes": "derive its inputs",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:25",
+   "prepared": []
+  },
+  "U32 IN rests on ['thread_static', 'ps_first_order']": {
+   "source": "F conditional IN",
+   "kind": "derivation",
+   "closes": "derive those inputs; the IN is conditional until then",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:25",
+   "prepared": []
+  },
+  "U46 IN rests on ['thread_static']": {
+   "source": "F conditional IN",
+   "kind": "derivation",
+   "closes": "derive those inputs; the IN is conditional until then",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:25",
+   "prepared": []
+  },
+  "U12h IN rests on ['yt_hi']": {
+   "source": "F conditional IN",
+   "kind": "derivation",
+   "closes": "derive those inputs; the IN is conditional until then",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:25",
+   "prepared": []
+  },
+  "U12t IN rests on ['yt_hi']": {
+   "source": "F conditional IN",
+   "kind": "derivation",
+   "closes": "derive those inputs; the IN is conditional until then",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 13:25",
    "prepared": []
   },
   "gapmap.py not in the repo copy": {

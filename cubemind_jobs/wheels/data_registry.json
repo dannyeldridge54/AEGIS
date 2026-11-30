@@ -608,5 +608,17 @@
   "GW170817/GRB170817A: -3e-15 < c_g/c - 1 < 7e-16 (Abbott et al. ApJL 848 L13)",
   "2017",
   "checked 2026-11-30: still the best bound"
+ ],
+ "sin2w_MZ": [
+  0.23129,
+  4e-05,
+  "PDG 2024 Electroweak review, MSbar sin^2 theta_W(M_Z)",
+  "2024"
+ ],
+ "alpha2_inv_MZ": [
+  29.59,
+  0.02,
+  "PDG 2024: alpha^-1(M_Z)=127.951 (MSbar) x sin^2 theta_W(M_Z)=0.23129 -> alpha_2^-1 = 29.59",
+  "2024"
  ]
 }

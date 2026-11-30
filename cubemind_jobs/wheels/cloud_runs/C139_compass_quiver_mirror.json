@@ -3,15 +3,12 @@
   "r": 4.869675251658631e-06,
   "W0": 10.026646925176768,
   "g_s": 0.12006688592959408,
-  "T_rh": 894000000.0,
   "p": 0.75,
   "mu_ratio": 1.0898,
   "xi_D": 0.2,
-  "dD_p": 1.0,
-  "dD_e": 100.0,
-  "dD_a": 100.0,
   "lamHD": 1e-06,
   "thread_amp": 0.0001,
+  "vD_ratio": 10000.0,
   "theta2_D": 1e-20
  },
  "history": [
@@ -21,92 +18,59 @@
     "r",
     "W0",
     "g_s",
-    "T_rh",
     "p",
     "mu_ratio",
     "xi_D",
-    "dD_p",
-    "dD_e",
-    "dD_a",
     "lamHD",
     "thread_amp",
+    "vD_ratio",
     "theta2_D"
    ],
-   "moved": [
-    [
-     "r",
-     5e-05,
-     4.869675251658631e-06
-    ],
-    [
-     "W0",
-     10.0,
-     10.026646925176768
-    ],
-    [
-     "g_s",
-     0.12,
-     0.12006688592959408
-    ],
-    [
-     "p",
-     1.0,
-     0.75
-    ]
-   ],
-   "score": 168,
+   "moved": [],
+   "score": 156,
    "counts": {
-    "IN": 87,
-    "EDGE": 14,
+    "IN": 95,
+    "EDGE": 11,
     "OUT": 7
    },
    "walls": {
     "r": {
      "band": [
       1e-07,
-      4.869675251658631e-06
+      0.00010746078283213174
      ],
      "low": [
       "box edge"
      ],
      "high": [
-      "U24:Neff"
+      "U32:monopole_flux",
+      "U40:mono_r",
+      "U28:monopoles"
      ]
     },
     "W0": {
      "band": [
-      10.026646925176768,
+      9.41869453783566,
       11.362809919299389
      ],
      "low": [
-      "U24:Neff"
+      "U40:nu_osc_scale"
      ],
      "high": [
-      "U40:nu_inverse"
+      "U40:nu_inverse",
+      "U40:nu_osc_scale"
      ]
     },
     "g_s": {
      "band": [
-      0.12006688592959408,
+      0.10385692941490171,
       0.14570596576087097
      ],
      "low": [
-      "U24:Neff"
+      "U40:nu_osc_scale"
      ],
      "high": [
       "U45:LVS_closure"
-     ]
-    },
-    "T_rh": {
-     "band": [
-      100000.0,
-      1000000000000.0
-     ],
-     "low": [
-      "box edge"
-     ],
-     "high": [
-      "box edge"
      ]
     },
     "p": {
@@ -146,64 +110,42 @@
       "U48:extra_radiation"
      ]
     },
-    "dD_p": {
-     "band": [
-      0.6493816315762113,
-      10000000000.0
-     ],
-     "low": [
-      "U48:self_interaction"
-     ],
-     "high": [
-      "box edge"
-     ]
-    },
-    "dD_e": {
-     "band": [
-      77.73650302387762,
-      10000.0
-     ],
-     "low": [
-      "U48:self_interaction"
-     ],
-     "high": [
-      "box edge"
-     ]
-    },
-    "dD_a": {
-     "band": [
-      78.20403594647392,
-      1000.0
-     ],
-     "low": [
-      "U48:self_interaction"
-     ],
-     "high": [
-      "box edge"
-     ]
-    },
     "lamHD": {
      "band": [
       1e-09,
-      2.7881266654131332e-06
+      0.01
      ],
      "low": [
       "box edge"
      ],
      "high": [
-      "U48:lace_Higgs"
+      "box edge"
      ]
     },
     "thread_amp": {
      "band": [
       1e-06,
-      0.12995486754381358
+      0.09174412332604175
      ],
      "low": [
       "box edge"
      ],
      "high": [
-      "U50:sound"
+      "U32:alpha_drift",
+      "U32:EP",
+      "U46:alpha_drift"
+     ]
+    },
+    "vD_ratio": {
+     "band": [
+      1980.9567785503384,
+      1000000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
      ]
     },
     "theta2_D": {
@@ -225,60 +167,46 @@
    "order": [
     "W0",
     "g_s",
-    "T_rh",
     "p",
     "mu_ratio",
     "xi_D",
-    "dD_p",
-    "dD_e",
-    "dD_a",
     "lamHD",
     "thread_amp",
+    "vD_ratio",
     "theta2_D",
     "r"
    ],
    "moved": [],
-   "score": 168,
+   "score": 156,
    "counts": {
-    "IN": 87,
-    "EDGE": 14,
+    "IN": 95,
+    "EDGE": 11,
     "OUT": 7
    },
    "walls": {
     "W0": {
      "band": [
-      10.026646925176768,
+      9.41869453783566,
       11.362809919299389
      ],
      "low": [
-      "U24:Neff"
+      "U40:nu_osc_scale"
      ],
      "high": [
-      "U40:nu_inverse"
+      "U40:nu_inverse",
+      "U40:nu_osc_scale"
      ]
     },
     "g_s": {
      "band": [
-      0.12006688592959408,
+      0.10385692941490171,
       0.14570596576087097
      ],
      "low": [
-      "U24:Neff"
+      "U40:nu_osc_scale"
      ],
      "high": [
       "U45:LVS_closure"
-     ]
-    },
-    "T_rh": {
-     "band": [
-      100000.0,
-      1000000000000.0
-     ],
-     "low": [
-      "box edge"
-     ],
-     "high": [
-      "box edge"
      ]
     },
     "p": {
@@ -318,64 +246,42 @@
       "U48:extra_radiation"
      ]
     },
-    "dD_p": {
-     "band": [
-      0.6493816315762113,
-      10000000000.0
-     ],
-     "low": [
-      "U48:self_interaction"
-     ],
-     "high": [
-      "box edge"
-     ]
-    },
-    "dD_e": {
-     "band": [
-      77.73650302387762,
-      10000.0
-     ],
-     "low": [
-      "U48:self_interaction"
-     ],
-     "high": [
-      "box edge"
-     ]
-    },
-    "dD_a": {
-     "band": [
-      78.20403594647392,
-      1000.0
-     ],
-     "low": [
-      "U48:self_interaction"
-     ],
-     "high": [
-      "box edge"
-     ]
-    },
     "lamHD": {
      "band": [
       1e-09,
-      2.7881266654131332e-06
+      0.01
      ],
      "low": [
       "box edge"
      ],
      "high": [
-      "U48:lace_Higgs"
+      "box edge"
      ]
     },
     "thread_amp": {
      "band": [
       1e-06,
-      0.12995486754381358
+      0.09174412332604175
      ],
      "low": [
       "box edge"
      ],
      "high": [
-      "U50:sound"
+      "U32:alpha_drift",
+      "U32:EP",
+      "U46:alpha_drift"
+     ]
+    },
+    "vD_ratio": {
+     "band": [
+      1980.9567785503384,
+      1000000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
      ]
     },
     "theta2_D": {
@@ -393,13 +299,15 @@
     "r": {
      "band": [
       1e-07,
-      4.869675251658631e-06
+      0.00010746078283213174
      ],
      "low": [
       "box edge"
      ],
      "high": [
-      "U24:Neff"
+      "U32:monopole_flux",
+      "U40:mono_r",
+      "U28:monopoles"
      ]
     }
    }

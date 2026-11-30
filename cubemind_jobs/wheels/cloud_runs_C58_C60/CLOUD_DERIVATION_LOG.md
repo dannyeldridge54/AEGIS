@@ -1307,3 +1307,19 @@ CORRECTION (C121/C124/C146 wording): the sigma-swapped dP1 pair (16,0) <-> (16,1
 are ONE gauge sector. A genuine second sector needs a second INVARIANT singular point. a723d5aa1c7b:x2 has four invariant dP3 points ((1,-1), (5,-1), (9,-1), (14,-1)):
 visible at (1,-1), dark at (9,-1) - an exact copy of the visible quiver, equal couplings at M_s. The compass's large dark dilations (d_e, d_alpha >= 78) must then come
 from different breaking on the dark point - a new tension (G27 rewritten). quiver_onehost re-labelled; its lights do not change (the dark lens uses dials).
+
+## C151 — three more inputs derived; the dark wall's three dilations collapse to one number (2026-11-30)
+Derived inputs (lights unchanged, gates up):
+- ps_first_order: the largest temperature during reheating, T_max = 0.8 g*^-1/4 (T_rh^2 H_inf M_P)^1/4 (checked a second way, T_rh (H_inf/H(T_rh))^1/4; the larger is used),
+  is 9.8e10 GeV (mirror) / 1.0e12 GeV (onehost), below M_PS by 79x / 11,000x -> Pati-Salam symmetry is never restored after inflation -> no thermal PS transition, no PS GW signal.
+- psi_massive: a quiver candidate's spectrum is fixed by the quiver + closed strings; the fold-era psi field is not in it. Its dark-radiation role is carried by the modulus axion (U10 dN_mod) and the dark wall (U48).
+- U53 data now read from the registry: sin2w_MZ 0.23129 +- 0.00004 and alpha2_inv_MZ 29.59 (PDG 2024); alpha_3 from registry alpha_s. U53 'sourced' slits closed.
+Dark wall (PREREG_C151_DARK_MIRROR, locked and pushed before computing, commit 79c2a5a): exact copy of the visible quiver, the only difference the dark electroweak VEV v_D = r v.
+- darkmirror.py: d_e = r; d_a from QED running with charged thresholds x r; d_p from the dark QCD scale (thresholds x r), or 3 dark light quarks if heavier. Control (r = 1 -> all 1; Lambda_3 = 143 MeV one-loop) PASS.
+- r = 1e4: d_e 1e4, d_a 1.074, d_p 70.4 (dark proton ~66 GeV, dark QCD scale 2.5 GeV), kappa_D 0.076. Self-interaction IN for r >= 1969 (EDGE from 858; exact copy r = 1 is OUT at sigma/m ~ 5e7 cm2/g).
+- Outcome (a) of the lock: masters dD_p, dD_e, dD_a -> strings of one master vD_ratio (compass band 1.98e3 .. box edge). Lights unchanged: mirror 95/11/7, onehost 81/12/9.
+  Side effect: walls are no longer degenerate, so the Higgs lace has no resonance and lamHD loses its upper wall.
+- Caveat (stated in the lock's spirit): U48 still uses m_hD = m_h d_p for the Higgs lace; in the one-number model it should be m_h r. Not changed (scoring unchanged by the lock); a deviation for the next lock.
+- quiver_mirror: host adf9 has one invariant singular point, so its dark wall has no geometric home (gap logged on G27).
+Gates: quiver_mirror 83 -> 89 / 113; quiver_onehost 70 -> 76 / 102. Remaining derived-gate blockers: fermion_model (9 lenses, flavour wall G48/G49), xi_D, beta_calibrated,
+rotation_mechanism, eps_centre, c_H and whitney_flux_ok (mirror only).

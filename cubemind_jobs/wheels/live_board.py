@@ -345,7 +345,7 @@ def u52(m32, Vol):
                 light_moduli_BBN=L['IN'] if mV > 3e4 else L['OUT'], light_GW_speed=L['IN'])
 def u53(sin2w_pred, a23_split):
     """C148 (PREREG_C148): weak mixing angle and alpha2/alpha3 meeting at the string scale for a del Pezzo quiver (singular point, equal couplings)."""
-    dev = abs(sin2w_pred - 0.2312)/0.2312
+    _s2 = _REG['sin2w_MZ'][0] if 'sin2w_MZ' in _REG else 0.2312; dev = abs(sin2w_pred - _s2)/_s2   # C151: registry 'sin2w_MZ'; the alpha_2 anchor 'alpha2_inv_MZ' feeds a23_split via field.py
     return dict(sin2w_dev=dev, light_sin2w=L['IN'] if dev <= 0.03 else (L['EDGE'] if dev <= 0.10 else L['OUT']),
                 light_a2_a3_meet=L['IN'] if a23_split <= 0.03 else (L['EDGE'] if a23_split <= 0.08 else L['OUT']))
 def u42(fermion_model):

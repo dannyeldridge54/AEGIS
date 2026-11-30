@@ -351,15 +351,13 @@
      "eps_centre": 0.0,
      "fermion_model": 5.0,
      "xi_D": 0.2,
-     "dD_p": 1.0,
-     "dD_e": 100.0,
-     "dD_a": 100.0,
      "eps_D": 1e-12,
      "lamHD": 1e-06,
      "theta2_D": 1e-20,
      "dD_nu": 1.0,
      "thread_amp": 0.0001,
-     "kappa_decay": 1.0
+     "kappa_decay": 1.0,
+     "vD_ratio": 10000.0
     },
     "fixed": {
      "strings_scale": 2,
@@ -477,15 +475,13 @@
      "eps_centre": 0.0,
      "fermion_model": 5.0,
      "xi_D": 0.2,
-     "dD_p": 1.0,
-     "dD_e": 100.0,
-     "dD_a": 100.0,
      "eps_D": 1e-12,
      "lamHD": 1e-06,
      "theta2_D": 1e-20,
      "dD_nu": 1.0,
      "thread_amp": 0.0001,
-     "kappa_decay": 1.0
+     "kappa_decay": 1.0,
+     "vD_ratio": 10000.0
     },
     "fixed": {
      "strings_scale": 2,
@@ -941,7 +937,7 @@
    "role": "inherited"
   },
   "psi_massive": {
-   "role": "inherited"
+   "role": "string"
   },
   "hidden_curlyF0": {
    "role": "assumption"
@@ -960,7 +956,7 @@
    "note": "C150: derived (thread field / Higgs RG engine)"
   },
   "ps_first_order": {
-   "role": "inherited"
+   "role": "string"
   },
   "kin_mix_tree_zero": {
    "role": "assumption"
@@ -1028,13 +1024,13 @@
    "role": "master"
   },
   "dD_p": {
-   "role": "master"
+   "role": "string"
   },
   "dD_e": {
-   "role": "master"
+   "role": "string"
   },
   "dD_a": {
-   "role": "master"
+   "role": "string"
   },
   "eps_D": {
    "role": "master"
@@ -1063,6 +1059,15 @@
   },
   "a23_split": {
    "role": "string"
+  },
+  "T_max": {
+   "role": "string"
+  },
+  "ps_restored": {
+   "role": "string"
+  },
+  "vD_ratio": {
+   "role": "master"
   }
  },
  "scan_lanes": {

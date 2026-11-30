@@ -1,55 +1,37 @@
 {
  "state": {
-  "r": 4.869675251658631e-06,
   "W0": 10.026646925176768,
   "g_s": 0.12006688592959408,
   "p": 0.75,
   "mu_ratio": 1.0898,
   "xi_D": 0.2,
-  "dD_p": 1.0,
-  "dD_e": 100.0,
-  "dD_a": 100.0,
   "lamHD": 1e-06,
   "thread_amp": 0.0001,
+  "vD_ratio": 10000.0,
   "theta2_D": 1e-20
  },
  "history": [
   {
    "cycle": 1,
    "order": [
-    "r",
     "W0",
     "g_s",
     "p",
     "mu_ratio",
     "xi_D",
-    "dD_p",
-    "dD_e",
-    "dD_a",
     "lamHD",
     "thread_amp",
+    "vD_ratio",
     "theta2_D"
    ],
    "moved": [],
    "score": 192,
    "counts": {
-    "IN": 79,
+    "IN": 81,
     "EDGE": 12,
     "OUT": 9
    },
    "walls": {
-    "r": {
-     "band": [
-      1e-07,
-      0.001
-     ],
-     "low": [
-      "box edge"
-     ],
-     "high": [
-      "box edge"
-     ]
-    },
     "W0": {
      "band": [
       10.026646925176768,
@@ -111,64 +93,42 @@
       "U48:extra_radiation"
      ]
     },
-    "dD_p": {
-     "band": [
-      0.6493816315762113,
-      10000000000.0
-     ],
-     "low": [
-      "U48:self_interaction"
-     ],
-     "high": [
-      "box edge"
-     ]
-    },
-    "dD_e": {
-     "band": [
-      77.73650302387762,
-      10000.0
-     ],
-     "low": [
-      "U48:self_interaction"
-     ],
-     "high": [
-      "box edge"
-     ]
-    },
-    "dD_a": {
-     "band": [
-      78.20403594647392,
-      1000.0
-     ],
-     "low": [
-      "U48:self_interaction"
-     ],
-     "high": [
-      "box edge"
-     ]
-    },
     "lamHD": {
      "band": [
       1e-09,
-      2.7881266654131332e-06
+      0.01
      ],
      "low": [
       "box edge"
      ],
      "high": [
-      "U48:lace_Higgs"
+      "box edge"
      ]
     },
     "thread_amp": {
      "band": [
       1e-06,
-      0.12995486754381358
+      0.09174412332604175
      ],
      "low": [
       "box edge"
      ],
      "high": [
-      "U50:sound"
+      "U32:alpha_drift",
+      "U32:EP",
+      "U46:alpha_drift"
+     ]
+    },
+    "vD_ratio": {
+     "band": [
+      1980.9567785503384,
+      1000000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
      ]
     },
     "theta2_D": {
@@ -188,39 +148,24 @@
   {
    "cycle": 2,
    "order": [
-    "W0",
     "g_s",
     "p",
     "mu_ratio",
     "xi_D",
-    "dD_p",
-    "dD_e",
-    "dD_a",
     "lamHD",
     "thread_amp",
+    "vD_ratio",
     "theta2_D",
-    "r"
+    "W0"
    ],
    "moved": [],
    "score": 192,
    "counts": {
-    "IN": 79,
+    "IN": 81,
     "EDGE": 12,
     "OUT": 9
    },
    "walls": {
-    "W0": {
-     "band": [
-      10.026646925176768,
-      14.59304027032915
-     ],
-     "low": [
-      "U4:n_s"
-     ],
-     "high": [
-      "U39:r_prediction"
-     ]
-    },
     "g_s": {
      "band": [
       0.11716929162461283,
@@ -270,64 +215,42 @@
       "U48:extra_radiation"
      ]
     },
-    "dD_p": {
-     "band": [
-      0.6493816315762113,
-      10000000000.0
-     ],
-     "low": [
-      "U48:self_interaction"
-     ],
-     "high": [
-      "box edge"
-     ]
-    },
-    "dD_e": {
-     "band": [
-      77.73650302387762,
-      10000.0
-     ],
-     "low": [
-      "U48:self_interaction"
-     ],
-     "high": [
-      "box edge"
-     ]
-    },
-    "dD_a": {
-     "band": [
-      78.20403594647392,
-      1000.0
-     ],
-     "low": [
-      "U48:self_interaction"
-     ],
-     "high": [
-      "box edge"
-     ]
-    },
     "lamHD": {
      "band": [
       1e-09,
-      2.7881266654131332e-06
+      0.01
      ],
      "low": [
       "box edge"
      ],
      "high": [
-      "U48:lace_Higgs"
+      "box edge"
      ]
     },
     "thread_amp": {
      "band": [
       1e-06,
-      0.12995486754381358
+      0.09174412332604175
      ],
      "low": [
       "box edge"
      ],
      "high": [
-      "U50:sound"
+      "U32:alpha_drift",
+      "U32:EP",
+      "U46:alpha_drift"
+     ]
+    },
+    "vD_ratio": {
+     "band": [
+      1980.9567785503384,
+      1000000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
      ]
     },
     "theta2_D": {
@@ -342,16 +265,16 @@
       "U48:lace_neutrino"
      ]
     },
-    "r": {
+    "W0": {
      "band": [
-      1e-07,
-      0.001
+      10.026646925176768,
+      14.59304027032915
      ],
      "low": [
-      "box edge"
+      "U4:n_s"
      ],
      "high": [
-      "box edge"
+      "U39:r_prediction"
      ]
     }
    }

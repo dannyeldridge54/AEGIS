@@ -271,7 +271,7 @@
     "U48:extra_radiation"
    ],
    "kind": "geometry",
-   "next": "C150 CORRECTION: the dark wall cannot sit at a sigma-swapped pair (image branes = the same sector). Home = a second INVARIANT dP3 point of a723 ((5,-1), (9,-1), (14,-1)): the dark quiver is an exact copy of the visible one, equal couplings at M_s -> the dilations (compass: d_e, d_alpha >= 78 at d_p = 1) must come from different breaking/blow-ups on the dark point. Derive them there; tension: large dilations from an identical quiver."
+   "next": "C151: exact copy at a second invariant dP3 point (a723) broken by ONE number r = v_D/v gives d_e = r, d_a = 1.07, d_p = 70 at r = 1e4 (QED/QCD running with thresholds x r); self-interaction IN for r >= 1969 (EDGE from 858). Three masters -> one. Open: derive r (dark Higgs mass parameter at the dark point) and xi_D (asymmetric reheating between the two points). quiver_mirror: its host adf9 has only ONE invariant singular point (P2) -> its dark wall has no geometric home (a gap; the wall is carried as a hypothesis there)."
   },
   {
    "id": "G28",
