@@ -1,0 +1,262 @@
+{
+ "U13": [
+  {
+   "M_S": 2720000000000.0,
+   "lam_SM_2loopish": -0.009674439554849753,
+   "lam_SM_1loop": -0.027050041662123405,
+   "X=0.00": {
+    "V1_tool": null,
+    "V2_consistent": null,
+    "V3_consistent_1loop": null,
+    "thr_V1": 0.1191812568303316,
+    "thr_V2": 0.0595906284151658
+   },
+   "X=2.45": {
+    "V1_tool": null,
+    "V2_consistent": null,
+    "V3_consistent_1loop": null,
+    "thr_V1": 0.12528473469764015,
+    "thr_V2": 0.06264236734882007
+   },
+   "X=3.50": {
+    "V1_tool": null,
+    "V2_consistent": null,
+    "V3_consistent_1loop": null,
+    "thr_V1": 0.11866203735898069,
+    "thr_V2": 0.059331018679490345
+   }
+  },
+  {
+   "M_S": 10000000000000.0,
+   "lam_SM_2loopish": -0.010899359331599032,
+   "lam_SM_1loop": -0.028708898600435986,
+   "X=0.00": {
+    "V1_tool": null,
+    "V2_consistent": null,
+    "V3_consistent_1loop": null,
+    "thr_V1": 0.1188992691407045,
+    "thr_V2": 0.05944963457035225
+   },
+   "X=2.45": {
+    "V1_tool": null,
+    "V2_consistent": null,
+    "V3_consistent_1loop": null,
+    "thr_V1": 0.12447743683006214,
+    "thr_V2": 0.06223871841503107
+   },
+   "X=3.50": {
+    "V1_tool": null,
+    "V2_consistent": null,
+    "V3_consistent_1loop": null,
+    "thr_V1": 0.1184247375143529,
+    "thr_V2": 0.05921236875717645
+   }
+  },
+  {
+   "M_S": 100000000000000.0,
+   "lam_SM_2loopish": -0.012554934085815258,
+   "lam_SM_1loop": -0.03099259993618052,
+   "X=0.00": {
+    "V1_tool": null,
+    "V2_consistent": null,
+    "V3_consistent_1loop": null,
+    "thr_V1": 0.11857461454877828,
+    "thr_V2": 0.05928730727438914
+   },
+   "X=2.45": {
+    "V1_tool": null,
+    "V2_consistent": null,
+    "V3_consistent_1loop": null,
+    "thr_V1": 0.12335915202676553,
+    "thr_V2": 0.06167957601338277
+   },
+   "X=3.50": {
+    "V1_tool": null,
+    "V2_consistent": null,
+    "V3_consistent_1loop": null,
+    "thr_V1": 0.11816759660360228,
+    "thr_V2": 0.05908379830180114
+   }
+  },
+  {
+   "M_S": 993000000000000.0,
+   "lam_SM_2loopish": -0.013653766316704775,
+   "lam_SM_1loop": -0.032559208626846026,
+   "X=0.00": {
+    "V1_tool": null,
+    "V2_consistent": null,
+    "V3_consistent_1loop": null,
+    "thr_V1": 0.11847669311618865,
+    "thr_V2": 0.059238346558094325
+   },
+   "X=2.45": {
+    "V1_tool": null,
+    "V2_consistent": null,
+    "V3_consistent_1loop": null,
+    "thr_V1": 0.1226086813855484,
+    "thr_V2": 0.0613043406927742
+   },
+   "X=3.50": {
+    "V1_tool": null,
+    "V2_consistent": null,
+    "V3_consistent_1loop": null,
+    "thr_V1": 0.11812518716966325,
+    "thr_V2": 0.059062593584831624
+   }
+  }
+ ],
+ "U17": {
+  "V1_planck18": 12.811749502174179,
+  "V2_planck18_bao": 12.711804617630365,
+  "V3_record": 12.8,
+  "median": 12.8,
+  "spread": 0.006890264247627759,
+  "verdict": "TRIANGULATED"
+ },
+ "U20": {
+  "Lambda3_V1_UFE": 0.33422295170616967,
+  "Lambda3_V2_PDG": 0.3381747655923166,
+  "Lambda3_V3_FLAG": 0.343,
+  "median": 0.3381747655923166,
+  "spread": 0.014268463819977834,
+  "verdict": "TRIANGULATED",
+  "m_p_from_UFE": 914.099772916374,
+  "m_p_light": "IN",
+  "note": "m_p/Lambda3 = 2.735 is lattice input"
+ },
+ "U21": {
+  "n": 6,
+  "consistent": 6,
+  "top": [
+   {
+    "hash": "0e52f78c5ce6",
+    "chi": 18,
+    "hodge": [
+     36,
+     27
+    ],
+    "V2_chi_consistent": true,
+    "V3_jacobian": "not stored",
+    "weights": [
+     24,
+     9,
+     37,
+     7,
+     4
+    ],
+    "d": 81,
+    "dist_to_20": 2,
+    "source": "D2617 Reid counter (curves + points), validated 6/6, Jacobian-checked"
+   },
+   {
+    "hash": "63dba0b6e40c",
+    "chi": -18,
+    "hodge": [
+     27,
+     36
+    ],
+    "V2_chi_consistent": true,
+    "V3_jacobian": "not stored",
+    "weights": [
+     6,
+     27,
+     37,
+     7,
+     4
+    ],
+    "d": 81,
+    "dist_to_20": 2,
+    "source": "D2617 Reid counter (curves + points), validated 6/6, Jacobian-checked"
+   },
+   {
+    "hash": "e300b44ea36f",
+    "chi": 12,
+    "hodge": [
+     21,
+     15
+    ],
+    "V2_chi_consistent": true,
+    "V3_jacobian": "not stored",
+    "weights": [
+     8,
+     20,
+     17,
+     9,
+     6
+    ],
+    "d": 60,
+    "dist_to_20": 8,
+    "source": "D2617 Reid counter (curves + points), validated 6/6, Jacobian-checked"
+   },
+   {
+    "hash": "59cd5a95d4a1",
+    "chi": 12,
+    "hodge": [
+     25,
+     19
+    ],
+    "V2_chi_consistent": true,
+    "V3_jacobian": "not stored",
+    "weights": [
+     11,
+     5,
+     11,
+     27,
+     6
+    ],
+    "d": 60,
+    "dist_to_20": 8,
+    "source": "D2617 Reid counter (curves + points), validated 6/6, Jacobian-checked"
+   },
+   {
+    "hash": "32f5f6907df9",
+    "chi": -12,
+    "hodge": [
+     25,
+     31
+    ],
+    "V2_chi_consistent": true,
+    "V3_jacobian": "not stored",
+    "weights": [
+     4,
+     10,
+     3,
+     3,
+     10
+    ],
+    "d": 30,
+    "dist_to_20": 8,
+    "source": "D2617 Reid counter (curves + points), validated 6/6, Jacobian-checked"
+   },
+   {
+    "hash": "05c6de9d77f1",
+    "chi": -12,
+    "hodge": [
+     33,
+     39
+    ],
+    "V2_chi_consistent": true,
+    "V3_jacobian": "not stored",
+    "weights": [
+     6,
+     33,
+     5,
+     44,
+     11
+    ],
+    "d": 99,
+    "dist_to_20": 8,
+    "source": "D2617 Reid counter (curves + points), validated 6/6, Jacobian-checked"
+   }
+  ]
+ },
+ "empty_wheels": {
+  "U2": "species-scale derivation of V = V_inf |grad ln E|^2",
+  "U5": "beta from K(T_b, X)",
+  "U12": "magnetised-D7 Kahler metric for Z",
+  "U15": "del Pezzo hidden stack",
+  "U16": "family corrections to rank-1 Yukawa",
+  "U18": "dark-energy carrier field",
+  "U21-L3": "MSSM stack room on the candidates"
+ }
+}

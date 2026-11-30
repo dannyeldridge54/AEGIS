@@ -29316,3 +29316,29 @@ U11 Br_min: TRIANGULATED (closed form, D2616 table, numerical minimum agree with
 U14 alpha_s: TRIANGULATED on record values (0.1177 / 0.1185 / 0.1175 -> 0.1177), IN vs PDG 0.1180 +- 0.0009. Lookups, not recomputed.
 U13 m_h, U21 one fold: empty wheels (OPEN); each names what it needs.
 Board saved: field_tests/results/d2636_board.json (for CubeMind).
+
+## D2636a (correction) — U8: 0.23 is NOT stale
+The goalpost list (U8) has two couplings: the HOLD's g_s ~ 0.23 and the FIBRE's g_s = 1.155 at rho. D2636's "vote" treated them as one quantity, and it is withdrawn.
+Which coupling enters m3/2 = sqrt(g_s/8pi) W0 M_P/Vol is exactly the open U8 question. W0 is 0.10-36.5 (fibre g_s) or 0.23-82 (hold g_s): order one either way.
+
+## D2637 (CENTRE, Potter's Wheel) — the remaining goalposts in sequence (Danny 20:10)
+Lock PREREG_D2637_UFE_SEQUENCE.md.
+U13 m_h — FAIL for a degenerate high-scale spectrum (all three vectors agree).
+ SM lambda at M_S = m3/2: -0.0097 / -0.0109 / -0.0126 / -0.0137 at 2.72e12 / 1e13 / 1e14 / 9.93e14 (2-loop-type RGE, tools/seed/mh.py; 1-loop -0.027 to -0.033).
+ The SUSY boundary is >= 0 for every tan beta in [1, 60] and stop mixing X in {0, sqrt6, 3.5}, so NO tan beta gives m_h = 125.1 GeV anywhere in the U9 window.
+ This matches the literature (high-scale SUSY with a degenerate spectrum needs M_S <~ 1e10-1e11 at m_t ~ 173).
+ Closing it via m_t would need ~ +0.012 in lambda(M_S), i.e. m_t ~ 171, about 4 sigma below PDG 172.57 +- 0.29. Not viable.
+ The open route is the non-degenerate spectrum of 1706.00013 (light higgsinos/gauginos, split thresholds). Our wheel holds only the degenerate stop threshold, so the wheel must be extended with those thresholds. U13 status: FAIL (degenerate), CONDITIONAL (non-degenerate, unbuilt).
+ CONVENTION BUG FOUND: tools/seed/mh.py writes the MSSM boundary as (g^2+g'^2)/4 cos^2 2b + 3yt^4/(8pi^2)(...) but uses Buttazzo's lambda (m_h^2 = 2 lambda v^2), where the consistent boundary is /8 and /(16 pi^2).
+  V1 vs V2 thresholds differ by exactly a factor of 2 at every point. Here the verdict does not change (no solution either way).
+  But D2088 (tan beta ~ 1.9 at 1.3-2.6e5 GeV) used V1 and is now SUSPECT -> recheck owed (D2088a).
+U17 dark matter m_X = (Omega_c/Omega_b) m_N (28/11): Planck18 12.81, Planck18+BAO 12.71, record 12.8 -> TRIANGULATED (spread 0.7%).
+U20 proton (alpha_s -> 2-loop QCD -> Lambda^(3)_MSbar -> m_p = 2.735 Lambda^(3)):
+ - Lambda^(3) from the UFE alpha_s 0.1177 = 334 MeV, from PDG 0.1180 = 338 MeV, FLAG 343 MeV -> TRIANGULATED (1.4%).
+ - m_p from the UFE = 914 MeV vs 938.27: IN within the lattice-ratio error (+-33 MeV).
+ - The UFE supplies alpha_s only; the m_p/Lambda ratio is lattice input.
+U21 fold candidates (P^2, chi in {+-12, +-16, +-18, +-20}, Hodge known): 6. All are chi = 2(h11 - h21) consistent (V2); the Jacobian vector is not stored (V3 missing; recompute owed).
+ Ranked by |chi| near 20:
+  0e52f78c5ce6 chi 18 (36,27); 63dba0b6e40c chi -18 (27,36) — this is its MIRROR pair, both in the index;
+  e300b44ea36f chi 12 (21,15); 59cd5a95d4a1 chi 12 (25,19); 32f5f6907df9 chi -12 (25,31); 05c6de9d77f1 chi -12 (33,39).
+Empty wheels (OPEN, each with its need): U2 species-scale derivation; U5 beta from K(T_b,X); U12 magnetised-D7 Kahler metric; U15 del Pezzo hidden stack; U16 family corrections; U18 dark-energy carrier; U21 layer 3 (MSSM stack room).
