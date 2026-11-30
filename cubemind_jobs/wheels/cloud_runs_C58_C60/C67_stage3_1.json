@@ -1,0 +1,456 @@
+[
+ {
+  "hash": "6c15f5777cb8",
+  "O7": "x1",
+  "weights": [
+   33,
+   66,
+   10,
+   12,
+   11
+  ],
+  "clusters": {
+   "23": 2,
+   "24": 2,
+   "25": 2,
+   "26": 2,
+   "27": 2,
+   "28": 2,
+   "29": 2,
+   "30": 2,
+   "31": 2,
+   "32": 2
+  },
+  "pairing": {
+   "23": "swap",
+   "24": "swap",
+   "25": "swap",
+   "26": "swap",
+   "27": "swap",
+   "28": "swap",
+   "29": "swap",
+   "30": "swap",
+   "31": "swap",
+   "32": "swap"
+  },
+  "h11_minus": 10,
+  "h21_minus": 15,
+  "nontoric_check": true,
+  "guardrails": {
+   "ring_rank": 39,
+   "h11": 39,
+   "odd_rank": 10,
+   "h11_minus": 10,
+   "integral": true,
+   "riemann_roch": true,
+   "relations": true,
+   "light_guardrails": 0.0
+  },
+  "room": 108.0,
+  "bulk": 6.24,
+  "spin_refined": [
+   3,
+   9,
+   10,
+   11,
+   12,
+   16,
+   33
+  ],
+  "found": {
+   "U4": 17,
+   "SpL": 12,
+   "SpR": 16,
+   "components": 2,
+   "genus": 0,
+   "budget": 103.24,
+   "room": 108.0,
+   "degrees": [
+    -3.5,
+    0.5
+   ],
+   "F": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    -2.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    -2.0,
+    1.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    -2.0,
+    -2.0,
+    -2.0,
+    0.0,
+    -2.0,
+    0.0,
+    2.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "PASS3": true,
+  "gate_counts": {
+   "AC": 27,
+   "breaking_curve": 12,
+   "IS0_nR3": 17026,
+   "budget": 10732,
+   "mixed_degrees": 1533,
+   "nL": 59
+  }
+ },
+ {
+  "hash": "db7872918577",
+  "O7": "x2",
+  "weights": [
+   17,
+   7,
+   63,
+   21,
+   18
+  ],
+  "clusters": {
+   "19": 2,
+   "20": 2,
+   "23": 2,
+   "24": 2,
+   "26": 2,
+   "28": 2
+  },
+  "pairing": {
+   "19": "swap",
+   "20": "swap",
+   "23": "swap",
+   "24": "swap",
+   "26": "swap",
+   "28": "swap"
+  },
+  "h11_minus": 6,
+  "h21_minus": 11,
+  "nontoric_check": true,
+  "guardrails": {
+   "ring_rank": 32,
+   "h11": 32,
+   "odd_rank": 6,
+   "h11_minus": 6,
+   "integral": true,
+   "riemann_roch": true,
+   "relations": true,
+   "light_guardrails": 0.0
+  },
+  "room": 84.0,
+  "bulk": 4.68,
+  "spin_refined": [
+   2,
+   3,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "found": null,
+  "PASS3": false,
+  "gate_counts": {
+   "AC": 33,
+   "breaking_curve": 25,
+   "IS0_nR3": 13,
+   "budget": 13
+  }
+ },
+ {
+  "hash": "c74a794f2c84",
+  "O7": "x1",
+  "weights": [
+   12,
+   48,
+   17,
+   11,
+   8
+  ],
+  "clusters": {
+   "17": 2,
+   "19": 2,
+   "23": 2,
+   "24": 2,
+   "25": 2,
+   "26": 2
+  },
+  "pairing": {
+   "17": "swap",
+   "19": "swap",
+   "23": "swap",
+   "24": "swap",
+   "25": "swap",
+   "26": "swap"
+  },
+  "h11_minus": 6,
+  "h21_minus": 11,
+  "nontoric_check": true,
+  "guardrails": {
+   "ring_rank": 29,
+   "h11": 29,
+   "odd_rank": 6,
+   "h11_minus": 6,
+   "integral": true,
+   "riemann_roch": true,
+   "relations": true,
+   "light_guardrails": 0.0
+  },
+  "room": 71.0,
+  "bulk": 4.68,
+  "spin_refined": [
+   11,
+   12,
+   14,
+   15,
+   27
+  ],
+  "found": {
+   "U4": 6,
+   "SpL": 15,
+   "SpR": 12,
+   "components": 2,
+   "genus": 0,
+   "budget": 65.18,
+   "room": 71.0,
+   "degrees": [
+    3.5,
+    -0.5
+   ],
+   "F": [
+    -2.0,
+    -2.0,
+    0.0,
+    0.0,
+    -1.0,
+    1.0,
+    0.5,
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.0,
+    0.0,
+    2.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "PASS3": true,
+  "gate_counts": {
+   "AC": 6,
+   "breaking_curve": 1,
+   "IS0_nR3": 802,
+   "budget": 425,
+   "mixed_degrees": 35,
+   "nL": 21
+  }
+ },
+ {
+  "hash": "4fceffa78421",
+  "O7": "x0",
+  "weights": [
+   21,
+   6,
+   5,
+   8,
+   8
+  ],
+  "clusters": {
+   "18": 6,
+   "19": 6,
+   "21": 6
+  },
+  "pairing": {
+   "18": "fixed",
+   "19": "fixed",
+   "21": "fixed"
+  },
+  "h11_minus": 0,
+  "h21_minus": 19,
+  "nontoric_check": true,
+  "skip": "cluster structure not handled (k {6}, {'fixed'}, check True)",
+  "gate_counts": {}
+ },
+ {
+  "hash": "d730870e5a19",
+  "O7": "x1",
+  "weights": [
+   9,
+   54,
+   25,
+   8,
+   12
+  ],
+  "clusters": {
+   "23": 4,
+   "25": 2,
+   "26": 2,
+   "27": 2
+  },
+  "pairing": {
+   "23": "fixed",
+   "25": "swap",
+   "26": "swap",
+   "27": "swap"
+  },
+  "h11_minus": 3,
+  "h21_minus": 15,
+  "nontoric_check": true,
+  "skip": "cluster structure not handled (k {2, 4}, {'swap', 'fixed'}, check True)",
+  "gate_counts": {}
+ },
+ {
+  "hash": "9be7f79a6c20",
+  "O7": "x1",
+  "weights": [
+   24,
+   24,
+   7,
+   9,
+   8
+  ],
+  "clusters": {
+   "17": 3,
+   "18": 3,
+   "19": 3,
+   "20": 3,
+   "21": 3,
+   "22": 3,
+   "23": 3
+  },
+  "pairing": {
+   "17": "swap",
+   "18": "swap",
+   "19": "swap",
+   "20": "swap",
+   "21": "swap",
+   "22": "swap",
+   "23": "swap"
+  },
+  "h11_minus": 7,
+  "h21_minus": 18,
+  "nontoric_check": true,
+  "guardrails": {
+   "ring_rank": 34,
+   "h11": 34,
+   "odd_rank": 7,
+   "h11_minus": 7,
+   "integral": true,
+   "riemann_roch": true,
+   "relations": true,
+   "light_guardrails": 0.0
+  },
+  "room": 33.0,
+  "bulk": 7.41,
+  "spin_refined": [],
+  "found": null,
+  "PASS3": false,
+  "gate_counts": {}
+ },
+ {
+  "hash": "c6330e4f427f",
+  "O7": "x0",
+  "weights": [
+   20,
+   20,
+   9,
+   6,
+   5
+  ],
+  "clusters": {
+   "21": 3,
+   "14": 3,
+   "15": 3,
+   "16": 3,
+   "17": 3,
+   "18": 3,
+   "19": 3,
+   "20": 3
+  },
+  "pairing": {
+   "21": "fixed",
+   "14": "swap",
+   "15": "swap",
+   "16": "swap",
+   "17": "swap",
+   "18": "swap",
+   "19": "swap",
+   "20": "swap"
+  },
+  "h11_minus": 7,
+  "h21_minus": 14,
+  "nontoric_check": true,
+  "skip": "cluster structure not handled (k {3}, {'swap', 'fixed'}, check True)",
+  "gate_counts": {}
+ },
+ {
+  "hash": "a6119dcda2dc",
+  "O7": "x0",
+  "weights": [
+   19,
+   12,
+   18,
+   63,
+   14
+  ],
+  "clusters": {
+   "27": 3
+  },
+  "pairing": {
+   "27": "fixed"
+  },
+  "h11_minus": 0,
+  "h21_minus": 11,
+  "nontoric_check": true,
+  "skip": "cluster structure not handled (k {3}, {'fixed'}, check True)",
+  "gate_counts": {}
+ }
+]

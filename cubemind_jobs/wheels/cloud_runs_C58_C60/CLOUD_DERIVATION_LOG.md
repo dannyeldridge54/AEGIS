@@ -643,3 +643,16 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   - Leads by headroom: 6c564a0f9918 (room 108, budget 13), 6c15f5777cb8 (108 / 21), fbfa7d4cccaa (84 / 11.5), ba62db3455d4 and c74a794f2c84 (71 / 12), 89c977cfd5da (59 / 4, a 6-component curve), 4fceffa78421 (57 / 3, a 6-component curve).
 - **Caveat, the next gate:** a breaking curve made of n disjoint P1 copies receives equal degrees from toric (pulled-back) flux, so it gives no vector-like pair. Unequal degrees per component need the non-toric copy classes, which needs each lead's refined ring through fold_wheel (clusters, pairing, h11_-, h21_-).
   - Bulk flux is not yet subtracted (h21_- per fold unknown).
+
+## C67 — stage 3/4 on the C66 survivors (refined ring; exploratory; no prereg)
+- **Inputs automated** (c67_inputs.py): clusters (2-face rule), copy pairing (parity of the O7 exponent along the dual edge), h11_-, and h21_+- (Jacobian parity). Reproduces 467f and f3bb exactly.
+- **Stage 3, 17 folds:** 4 pass (6c564a0f9918, 6c15f5777cb8, ba62db3455d4, c74a794f2c84); 4 fail; 8 skipped (fixed copies or mixed copy counts not handled); 1 hung in compiled code, killed and re-run.
+- **Stage 4 on 6c15f5777cb8 and c74a794f2c84: both fail.**
+  - Whitney-sector chirality (-72, +12) cannot be cancelled within the budget, so there is an SU(4) anomaly.
+  - The Sp(1)_L and Sp(1)_R divisors do not meet: no Higgs bidoublet.
+  - The breaking-curve degrees are half-integers (+-3.5, -+0.5).
+- **Stage 3b with a per-component integrality gate:** **0 / ~325k candidates on all four folds** (every candidate has a non-integer d_k).
+  - FW forces d_k = 1/2 (A.gamma_k) mod 1, and the equal split of the toric part across components gives odd/2. Either the equal split is wrong for these curves, or the setups are inconsistent.
+  - **Undetermined at toric level:** it needs curve-level geometry (each component's normal bundle, h0/h1 of the line bundle), which CYTools does not provide.
+- **Status of the SM search:** no fold in the C52 library yet gives a verified Pati–Salam -> SM model. The one claimed route (reducible breaking curves) rests on a per-component assumption that the integrality check contradicts.
+  - The next tool needed: explicit component curves (algebraic, e.g. Macaulay2/Singular on the hypersurface restricted to A∩C), or a different breaking mechanism.
