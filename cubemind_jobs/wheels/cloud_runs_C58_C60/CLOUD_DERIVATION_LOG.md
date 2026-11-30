@@ -695,3 +695,10 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   - Sign: D7 matter has modular weight n = 1 against the volume (K ~ |phi|^2 / Vol^(2/3)), so the leading Hubble mass cancels by no-scale, the same structure that sequesters. The sign is set by subleading terms (alpha', loops, the inflaton F-term): **derive-next**.
   - U29 EDGE.
 - **Board:** 36 IN / 11 EDGE / 1 OUT (PS_vectorlike, pending the C68 curve wheel). Compass A/B below.
+
+## C68 result — curve wheel with B-field on the 4 leads: CLOSED (structural)
+- ba62db3455d4: 221,304 and c74a794f2c84: 377,128 B-field-shifted candidates, all with non-integer d_k. 6c564a0f9918 and 6c15f5777cb8 timed out (1152 / 1024 admissible B).
+- **Structural reason (E16 gate, rigorous):** a B-field shifts the component degree by B.gamma_k, and gamma_k lies in C. Sp(1)_R on C needs B|_C = 0, so B.gamma_k = 0. The B that would fix the degrees is exactly the one Sp(1) forbids.
+  - U(2)_R instead gives an even n_R (C65), so it cannot give 3.
+  - Hence **PS breaking on a reducible A–C curve is closed for every fold whose d_k come out half-integral**, which is all four leads (0 integer cases in about 1.2M candidates, C67b/C68).
+- Still open in the library: the 8 folds with fixed copies or mixed copy counts (C67 skip list), and genus >= 2 irreducible A–C curves (none among the leads).
