@@ -933,3 +933,12 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   mu = m32/sqrt(Vol) = 1.6e11 GeV; PS fixes m_D(nu_3) ~ m_t. m3 = m_t^2 mu / M_PS^2 = 0.081 eV (atmospheric scale 0.05 eV: within a factor 1.6, O(1) couplings not fixed).
   Normal-ordering sum 0.090 eV vs DESI DR2+CMB 0.064 (95%): EDGE (needs an O(1) coupling ~0.6). No new scale was put in: the neutrino mass scale comes out of
   M_PS (unification), m32 and Vol (the board).
+
+## C113 (30 Nov 2026) — the field mirror: everything at once (field.py, wheel.py field)
+- Architecture laid out like the field: SOURCES (geometry facts computed from the fold/quiver + host ring), MASTER (true choices only), STRINGS (one thread per derived
+  quantity: Vol/unification -> M_s; W0, g_s, Vol -> m32; branch -> H_inf, r; M_PS -> monopole relic; geometry -> chi_eff, room, budget), LENSES (every board unit),
+  COLLECTION (all lights at once + ledger: master choices vs registry anchors). Branch applicability: lenses that belong to another branch are marked n/a, not OUT.
+- quiver_field (host adf9c88ce30c x1, thread r 4e-4, W0 10, g_s 0.38, p 1): unification string gives M_s 9.4e15, M_PS 7.75e12, alpha^-1 41.3, Vol 6.65e4; chi_eff 72 from the host.
+  53 IN / 22 EDGE / 4 OUT with 5 master choices against 31 anchors. OUT: monopole flux (the one-thread relic exposed it: with r = 4e-4 PS breaks after inflation
+  and the Kibble relic overcloses - the hand-set Omega in quiverZ3_host had hidden this), flavour hierarchy + neutrino ordering (eps_ijk leading order), axion DM (isocurvature).
+- fold45_field (fibre, Vol 108): 62 IN / 18 EDGE / 6 OUT: Higgs/SUSY (bulk D7), neutrino (E3), theta12 (TM1).

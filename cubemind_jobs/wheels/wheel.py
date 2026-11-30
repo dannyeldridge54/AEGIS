@@ -13,6 +13,7 @@
     python wheel.py helix                  three strands (particles / geometry / cosmology) measuring the same rungs, centre flip of the lead strand
     python wheel.py seeds  [candidate]     wheels started at every corner, every axis end and the centre; local descent from each; distinct basins
     python wheel.py goalposts [candidate]  every goalpost with its live lights, kind of work and next action (open ones first)
+    python wheel.py field <candidate>      the field mirror: geometry sources -> master choices -> strings -> every lens at once -> collection + ledger
     python wheel.py twist  [candidate]     measure the twist: flux per stack (c_A = -F^2/2), D-term planes, B-field classes, chiral indices
 
 Parameters live in wheel_config.json (dials, candidates, dial sequences, layer sets). Data live in data_registry.json.
@@ -220,6 +221,7 @@ def run(cmd, *a):
     elif cmd == 'triangulate': subprocess.run([sys.executable, 'c99_balance.py'])
     elif cmd == 'twist': subprocess.run([sys.executable, 'c93_axes.py'])
     elif cmd == 'gps': subprocess.run([sys.executable, os.path.join(HERE, 'gps.py')], env=dict(os.environ, JOINT='1'))
+    elif cmd == 'field': subprocess.run([sys.executable, os.path.join(HERE, 'field.py')] + list(a))
     elif cmd == 'helix': subprocess.run([sys.executable, os.path.join(HERE, 'helix.py')])
     else: raise SystemExit(__doc__)
 

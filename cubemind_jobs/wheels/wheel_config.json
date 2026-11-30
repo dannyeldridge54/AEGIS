@@ -168,6 +168,75 @@
     "bulk_min": 11.31
    },
    "note": "quiver on its global host; chi_eff 72 (n_s needs ~69 at Vol 5.9e4: inside the 20% resonance radius); D7 cost of the quiver taken as 12 units (estimate)"
+  },
+  "quiver_field": {
+   "model": "D3 Pati-Salam at C^3/Z_3 on host adf9c88ce30c (field mirror)",
+   "field": {
+    "source": {
+     "type": "quiver",
+     "host": "adf9c88ce30c:x1"
+    },
+    "master": {
+     "inflation": "thread",
+     "r": 0.0004,
+     "W0": 10.0,
+     "g_s": 0.38,
+     "p": 1.0,
+     "visible_budget": 12.0
+    },
+    "fixed": {
+     "ps_coupling_match": 1.0,
+     "strings_scale": 2,
+     "lib_stage4_survivors": 1.0,
+     "lib_pairs_closed": 77.0,
+     "soft_corr_sign": 1.0
+    }
+   }
+  },
+  "fold45_field": {
+   "model": "D7 Pati-Salam on w1-3-6-13-22d45 x4, fibre branch (field mirror)",
+   "field": {
+    "source": {
+     "type": "fold",
+     "fold": "w1-3-6-13-22d45:x4",
+     "facts": {
+      "higgs_genus": 7.0,
+      "higgs_parity": -1.0,
+      "yukawa_points": 2.0,
+      "hidden_clean_n": 5.0,
+      "kin_mix_tree_zero": 1.0,
+      "fibre_present": 1.0,
+      "thread_on_visible": 1.0,
+      "vol_balance_max": 0.415,
+      "N_O3": 1.0,
+      "ps_vectorlike": 1.0,
+      "Y_massless_clean": 1.0,
+      "ps_baryon_protected": 1.0,
+      "fS_fold_over_v6": -1.0,
+      "chi_geom": 0.126
+     }
+    },
+    "master": {
+     "inflation": "fibre",
+     "N_e": 60,
+     "Vol": 108.0,
+     "W0": 0.032,
+     "g_s": 0.38,
+     "p": 0.0,
+     "M_PS": 6310000.0,
+     "visible_budget": 78.1
+    },
+    "fixed": {
+     "ps_coupling_match": 1.0,
+     "strings_scale": 2,
+     "lib_stage4_survivors": 1.0,
+     "lib_pairs_closed": 77.0,
+     "soft_corr_sign": 1.0,
+     "visible_local": 0.0,
+     "dark_slot_portal": 2.0,
+     "m_dark_glueball": 9600000000000.0
+    }
+   }
   }
  },
  "compass": [
@@ -349,5 +418,38 @@
    -0.5,
    -1.0
   ]
+ },
+ "applies": {
+  "quiver": {
+   "na": [
+    "U34:neutrino_mass",
+    "U40:nu_PSvev",
+    "U33:dark_slot",
+    "U33:dark_decoupled",
+    "U31:hidden_clean",
+    "U31:dark_mixing",
+    "U31:hidden_weak",
+    "U35:volume_balance",
+    "U37:fibre_ns",
+    "U37:fibre_r",
+    "U37:fibre_W0",
+    "U37:fibre_EFT",
+    "U37:fibre_visible",
+    "U4:theta12"
+   ],
+   "why": "alternatives superseded inside the quiver branch: E3 and PS-VEV neutrino routes (inverse seesaw U40 is the quiver's), fold-45 hidden/dark slots, the D7 volume slice, the fibre branch, and the TM1 ring (the quiver's own flavour lens U41 replaces it)"
+  },
+  "fold": {
+   "na": [
+    "U40:nu_PSvev",
+    "U40:nu_inverse",
+    "U40:mono_r",
+    "U41:flavour_hierarchy",
+    "U41:nu_ordering",
+    "U41:axion_DM",
+    "U41:leptogenesis"
+   ],
+   "why": "quiver-only lenses"
+  }
  }
 }
