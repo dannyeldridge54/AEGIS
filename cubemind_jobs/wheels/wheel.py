@@ -34,7 +34,7 @@ def _board():
     # C138: memory keyed to a fingerprint of every data file and lens module the board reads, so a data or code change can never replay a stale result
     import hashlib, glob as _g
     fp = hashlib.sha1()
-    for f in sorted([os.path.join(HERE, 'data_registry.json'), os.path.join(HERE, 'wheel_config.json')] + _g.glob(os.path.join(HERE, '*.py')) + _g.glob(os.path.join(HERE, 'cloud_runs', 'C1*.json'))):
+    for f in sorted([os.path.join(HERE, 'data_registry.json'), os.path.join(HERE, 'wheel_config.json')] + _g.glob(os.path.join(HERE, '*.py')) + [os.path.join(HERE, 'cloud_runs', f) for f in ('C114_fermion.json', 'C119_breath.json', 'C123_slits.json', 'C125_observer.json', 'C130_bounce.json', 'C131_de_pingpong.json', 'C128_sound_quiver_mirror.json', 'C129_interlace.json')]):   # C168: only result files a unit READS as input (results written each pass no longer reset the cache)
         if '_pre_' in f: continue
         try: fp.update(open(f, 'rb').read())
         except Exception: pass

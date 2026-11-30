@@ -5,7 +5,8 @@ Loop: fingerprint every input (code, config, registry, locks, data). When anythi
 Each turn's event list (gates that closed / opened, lights that flipped, dials off their best island) goes to cloud_runs/AUTO_LOG.md.
 python auto.py [--once] [--every SECONDS]"""
 import os, sys, json, time, hashlib, glob, subprocess, shutil
-os.environ['LB_TRACK'] = '_slow' if '--slow' in sys.argv else ('_fast' if '--fast' in sys.argv else '_auto')   # C162: each track its own cache (children inherit)
+os.environ['LB_TRACK'] = '_slow' if '--slow' in sys.argv else ('_fast' if '--fast' in sys.argv else '_auto')
+if '--fast' in sys.argv: os.environ['WHEEL_NORECORD'] = '1'   # C168: the fast track's spins are exploratory - kept in the fast layers, not the database   # C162: each track its own cache (children inherit)
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 REPO = '/home/claude/dannyeldridge54/aegis'; W = os.path.join(REPO, 'cubemind_jobs', 'wheels')
 WATCH = ['*.py', 'wheel_config.json', 'data_registry.json', 'goalposts.json']
@@ -31,9 +32,7 @@ def slow_stages(ev):
     st = json.load(open(STATE)) if os.path.exists(STATE) else {}
     stages = {
       'controls': (['controls.py', 'boltz.py', 'song.py', 'breath.py', 'field.py', 'darkmirror.py', 'adgen.py', 'data_registry.json'], [['python', 'controls.py']]),
-      'compass': (['field.py', 'wheel_config.json', 'live_board.py', 'breath.py', 'data_registry.json', 'compass_field.py', 'squeeze.py'], [[['python', 'compass_field.py', 'quiver_onehost', '2'], ['python', 'compass_field.py', 'quiver_mirror', '2']]]),   # C165: both candidates at once
       'song': (['song.py', 'thread.py', 'boltz.py', 'data_registry.json'], [['python', 'song.py', 'fits'], ['env', 'SONG_SN=desy5', 'python', 'song.py', 'fits']]),
-      'knobfit': (['field.py', 'live_board.py', 'breath.py', 'particles.py', 'knobs_session.py', 'lungs.py', 'squeeze.py', 'data_registry.json', 'wheel_config.json'], [['python', 'knots.py'], [['python', 'lungs.py', 'quiver_onehost'], ['python', 'lungs.py', 'quiver_mirror']], ['python', 'containers.py']]),   # C162: refit every knob's window when the field changes
     }
     for name, (files, cmds) in stages.items():
         fp = subfp(files)
@@ -60,21 +59,34 @@ def slow_stages(ev):
             except Exception as e: ev.append(f'C157 verdict not readable: {e}')
         if ok: st[name] = fp
     json.dump(st, open(STATE, 'w'), indent=1)
+POOL = None
+def _winit():
+    os.environ['LB_TRACK'] = os.environ.get('LB_TRACK', '') + '_pool'; os.environ['WHEEL_NORECORD'] = '1'
+def _lungs(c):
+    import importlib, lungs as LG; importlib.reload(LG); return LG.run(c)
 def turn():
     import breathe_all as BA
     cands = BA.live_cands(); ev = []
     if '--fast' not in sys.argv: slow_stages(ev)
     for c in cands: sh('python', 'knots.py', c)   # C161: every underived piece measured from data as a knot (feeds the knob breath)
     before = {c: snapshot(c) for c in cands}
+    global POOL
+    if POOL is None:   # C168: two workers that stay alive between turns (board loaded once each)
+        import multiprocessing as _mp; POOL = _mp.get_context('spawn').Pool(2, initializer=_winit)
+    for c in cands: sh('python', 'knots.py', c)
+    reps = POOL.map(_lungs, cands, chunksize=1)
+    off = {}
+    for c, r_ in zip(cands, reps):
+        off[c] = [k for L_ in r_['layers'].values() for k, v in L_['containers'].items() if not v.get('solid', True)]
+        sh('python', 'containers.py', c)
     for c in cands:
-        res, off = BA.run(c); sh('python', 'containers.py', c)   # C162: fit windows kept as containers
         for cmd in (['python', 'scanner.py', c], ['python', 'gates.py', c], ['python', 'gapmap.py', c]): sh(*cmd)
         after = snapshot(c)
         for k, (gate, light) in after.items():
             g0, l0 = before[c].get(k, (None, None))
             if g0 != gate: ev.append(f'{c} gate {k}: {g0} -> {gate}')
             if l0 and l0 != light: ev.append(f'{c} light {k}: {l0} -> {light}')
-        closed = sum(1 for v in after.values() if v[0] == 'CLOSED'); ev.append(f'{c}: {closed}/{len(after)} gates closed; dials off their best island: {off or "none"}')
+        closed = sum(1 for v in after.values() if v[0] == 'CLOSED'); ev.append(f'{c}: {closed}/{len(after)} gates closed; containers not solid both ways: {off.get(c) or "none"}')
     sh('python', 'equation.py', 'quiver_onehost', t=1800); sh('python', 'equation.py', 'quiver_mirror', t=1800)
     stamp = time.strftime('%Y-%m-%d %H:%M')
     open(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), 'a').write(f'\n## AUTO turn {stamp}\n' + '\n'.join('- ' + e for e in ev) + '\n')

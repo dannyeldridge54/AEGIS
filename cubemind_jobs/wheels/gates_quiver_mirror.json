@@ -249,7 +249,7 @@
    "4 derived"
   ],
   "cups": [
-   "derive ['kappa_decay', 'nu1_cubic_Ms']"
+   "derive ['kappa_decay', 'nu1_cubic_Ms', 'r']"
   ],
   "light": "IN"
  },

@@ -219,7 +219,7 @@ _SRC = {}
 def wire(cand, quiet=False, over=None):
     """build every dial the lenses read from its role; anything without a role is UNWIRED (a hole in the field)."""
     import copy
-    C = WH.CFG['candidates'][cand]; F = copy.deepcopy(C['field']); roles = WH.CFG.get('dial_roles', {})
+    C = WH.CFG['candidates'][cand]; F = {k: (dict(v) if isinstance(v, dict) else list(v) if isinstance(v, list) else v) for k, v in C['field'].items()}; roles = WH.CFG.get('dial_roles', {})   # C168: one-level copy (the nested values are never mutated)
     if over: F['master'].update(over)
     if cand not in _SRC: _SRC[cand] = source_quiver(F['source']) if F['source']['type'] == 'quiver' else source_fold(F['source'])
     src = _SRC[cand]

@@ -11,6 +11,31 @@ Every time a wheel fires, the run goes through five layers:
 Export: vocab.json, tokens.jsonl, stats.json, merges.json in CubeMind's format, checked by the same three pass rules
 (every record out, exact round trip, unique hashes)."""
 _L0 = {}   # C163: per-process result layer (unit, version, inputs) -> outputs
+import os as _os
+_NOREC = _os.environ.get('WHEEL_NORECORD') == '1'
+_L0_LOADED = []
+def _l0_file():   # C168: the fast layer on disk, keyed like the database (code + data fingerprint), so every process reuses every earlier spin
+    p = _os.environ.get('LB_MEM', ''); return (p.rsplit('.sqlite', 1)[0].split('_w')[0] + '.L0.pkl') if p else None
+def _l0_load():
+    if _L0_LOADED: return
+    _L0_LOADED.append(1); f = _l0_file()
+    if f and _os.path.exists(f):
+        try:
+            import pickle; _L0.update(pickle.load(open(f, 'rb')))
+        except Exception: pass
+def _l0_save():
+    f = _l0_file()
+    if not f or not _L0: return
+    try:
+        import pickle; old = {}
+        if _os.path.exists(f):
+            try: old = pickle.load(open(f, 'rb'))
+            except Exception: old = {}
+        old.update(_L0)
+        if len(old) > 400000: old = dict(list(old.items())[-400000:])
+        tmp = f + f'.{_os.getpid()}.tmp'; pickle.dump(old, open(tmp, 'wb')); _os.replace(tmp, f)
+    except Exception: pass
+import atexit as _ax; _ax.register(_l0_save)
 import collections, hashlib, json, math, os, sqlite3, time
 import numpy as np
 import sympy as sp
@@ -184,8 +209,12 @@ def instrument(board, mem, epochs, verified=(), locks=None):
         ctx = dict(epoch=epochs.get(n.split()[0], '?'), status=board.status[n], verified=n in verified, lock=locks.get(n, ''), category=n.split()[0])
         def run(_n=n, _v=version, _fn=fn, _ctx=ctx, **kw):
             inputs = {k: float(v) for k, v in kw.items()}
-            k0 = (_n, _v, tuple(sorted(inputs.items())))   # C163 speed: in-process layer in front of the database (same key, same answer)
+            _l0_load(); k0 = (_n, _v, tuple(sorted(inputs.items())))   # C163 speed: in-process layer in front of the database (same key, same answer)
             if k0 in _L0: return dict(_L0[k0])
+            if _NOREC:   # C168: exploratory spins (breath, squeeze) are computed, kept in the fast layers, not written to the database
+                res = {a: float(b) for a, b in _fn(**kw).items()}
+                if len(_L0) > 200000: _L0.clear()
+                _L0[k0] = res; return dict(res)
             k, hit = mem.recall(_n, _v, inputs)
             if hit is not None:
                 if len(_L0) > 200000: _L0.clear()

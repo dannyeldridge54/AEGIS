@@ -21,6 +21,10 @@ LAYERS = [
  ('L4 the sky', ['knob_w0', 'knob_wa', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_hid', 'W0', 'g_s', 'p', 'thread_amp'], []),
 ]
 TOL = 0.01
+_GB = {}
+def _G(cand):
+    if cand not in _GB: _GB[cand] = __import__('field').wire(cand)[0]
+    return _GB[cand]
 def boxes(cand):
     import compass_field as CF; B = dict(WH.CFG['knob_boxes']); B.update({k: v for k, v in CF.BOX.items()}); B['mp_scale'] = (0.1, 10.0); B['dark_proton'] = (1e-3, 1e9); return B
 def is_lin(k, box): return box[0] <= 0 or box[1]/box[0] < 20
@@ -51,6 +55,15 @@ def centre_of(cand, k, prev):
 def breathe_layer(cand, name, members, held, prev, max_beats=14):
     B = boxes(cand); log = []; walls = {}
     members = [k for k in members if centre_of(cand, k, prev) is not None and k in B]
+    import squeeze as Q
+    quiet = {}
+    for k in members:   # C168: a container that touched nothing last time (whole box, both walls at the box edge) stays quiet until its upstream changes
+        p = prev.get(k, {}); w = p.get('window'); wl = p.get('walls', {})
+        if w and wl.get('lo') == ['box edge'] and wl.get('hi') == ['box edge'] and abs(w[0] - B[k][0]) <= 1e-9*max(abs(B[k][0]), 1e-12) and abs(w[1] - B[k][1]) <= 1e-9*max(abs(B[k][1]), 1e-12):
+            ST = Q.load(); sg = Q.sig(_G(cand), [], 'quiet|' + k)
+            if ST.get(f'quiet|{cand}|{k}') == sg: quiet[k] = dict(p, quiet=True)
+            else: ST[f'quiet|{cand}|{k}'] = sg; Q.save(ST)
+    members = [k for k in members if k not in quiet]
     centre = {k: centre_of(cand, k, prev) for k in members}
     for k in members:   # each wall: inside = centre, outside = remembered wall just past it (or unknown -> expand)
         lin = is_lin(k, B[k]); w = prev.get(k, {}).get('window')
@@ -118,6 +131,7 @@ def breathe_layer(cand, name, members, held, prev, max_beats=14):
         i, e = inhale[k], exhale[k]; solid = all(abs(a - b) <= 0.05*max(abs(a), abs(b), 1e-12) for a, b in zip(i, e))
         out[k] = dict(window=i, exhale_reach=e, solid=solid, walls=dict(lo=_wall(walls[(k, 'lo')], L_ref), hi=_wall(walls[(k, 'hi')], L_ref)),
                       levels=dict(lo=walls[(k, 'lo')]['levels'], hi=walls[(k, 'hi')]['levels']), centre=centre[k])
+    out.update(quiet); centre.update({k: v.get('centre', centre_of(cand, k, prev)) for k, v in quiet.items()})
     return out, log, centre
 def _wall(wl, Lref):
     L = wl.get('wall_L'); return wl.get('wall') or ([x for x in (L or {}) if S.SC[L[x]] > S.SC[Lref.get(x, 'IN')]][:3] if L else ['box edge'])
@@ -167,6 +181,14 @@ def run(cand):
     # EXPLORER: the dark proton turned freely (it overrides the derived one while turned) - maps its homes; never held
     ex, _, _ = breathe_layer(cand, 'explore dark proton', ['dark_proton'], {k: v['centre'] for k, v in joint.items()}, prev, max_beats=8)
     rep['explore'] = ex
+    # C168: the lungs ARE the compass now - write the master dials' bands in the compass file the gates and knots read
+    import compass_field as CF
+    walls = {}
+    for k, v in {**{kk: vv for L_ in rep['layers'].values() for kk, vv in L_['containers'].items()}, **rep['joint']['containers']}.items():
+        if k in CF.BOX and WH.CFG['candidates'][cand]['field']['master'].get(k) is not None:
+            walls[k] = dict(band=tuple(v['window']), low=v['walls']['lo'] or ['box edge'], high=v['walls']['hi'] or ['box edge'])
+    M = WH.CFG['candidates'][cand]['field']['master']
+    json.dump(dict(state={k: M.get(k) for k in walls}, history=[dict(cycle=1, order=list(walls), moved=[], walls=walls, source='lungs C168')]), open(os.path.join(HERE, 'cloud_runs', f'C139_compass_{cand}.json'), 'w'), indent=1, default=float)
     rep['seconds'] = time.time() - t0; json.dump(rep, open(pf, 'w'), indent=1, default=float); return rep
 if __name__ == '__main__':
     for c in (sys.argv[1:] or ['quiver_onehost', 'quiver_mirror']):

@@ -101,7 +101,7 @@ def _u4_table(dN_eff):
             trust.append(bool(ok))
         tab['trust'] = trust
         # C166: refine where the check failed - split each untrusted interval, re-check both halves (up to 3 times); still failing -> stays on the solver
-        for _depth in range(3):
+        for _depth in range(6):   # C168: deeper refinement where the candidates sit
             if all(tab['trust']): break
             nodes = list(zip(tab['lc'], tab['ours'], tab['pv'], tab['Yp'], tab['DH'])); add = []
             for j, tr_ in enumerate(tab['trust']):

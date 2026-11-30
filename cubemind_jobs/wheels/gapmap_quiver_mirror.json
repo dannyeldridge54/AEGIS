@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-11-30 17:46",
+ "t": "2026-11-30 17:58",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1346,7 +1346,7 @@
   "[gate] U36:matter_asymmetry": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['kappa_decay', 'nu1_cubic_Ms']",
+   "closes": "derive ['kappa_decay', 'nu1_cubic_Ms', 'r']",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1553,7 +1553,7 @@
   "[container] knob_MN3": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN3_derived into [5551377185330.342, 6093644750625.576] (open)",
+   "closes": "derive MN3_derived into [5512800779718.719, 6093644750625.576] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1562,7 +1562,7 @@
   "[container] knob_cpAD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive cpAD_derived into [0.8997295149596333, 1.0] (open)",
+   "closes": "derive cpAD_derived into [0.8811029467657264, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1787,7 +1787,7 @@
   "[container] knob_hid": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive hid_derived into [0.001, 0.5204259171798178] (open)",
+   "closes": "derive hid_derived into [0.001, 0.5240676524926171] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1796,7 +1796,7 @@
   "[container] knob_w0": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive w0_derived into [-1.0546901753743492, -0.9245777180989583] (open)",
+   "closes": "derive w0_derived into [-1.0465581467946372, -0.9114527180989582] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1805,7 +1805,7 @@
   "[container] knob_wa": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive wa_derived into [-0.38483327229817715, -0.06412409742673247] (open)",
+   "closes": "derive wa_derived into [-0.4098332722981771, -0.08416842085619777] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",

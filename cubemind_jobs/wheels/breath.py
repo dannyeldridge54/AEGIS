@@ -10,7 +10,11 @@
 python breath.py   -> cloud_runs/C119_breath.json ; lens U48 puts the cell on the board"""
 import json, os, sys, math
 HERE = os.path.dirname(os.path.abspath(__file__))
-def REG(): return json.load(open(os.path.join(HERE, 'data_registry.json')))
+_RC = {}
+def REG():   # C168: read once per change of the file
+    p = os.path.join(HERE, 'data_registry.json'); t = os.path.getmtime(p)
+    if _RC.get('t') != t: _RC.update(t=t, R=json.load(open(p)))
+    return _RC['R']
 NAME = {0.0: 'IN', 1.0: 'EDGE', 2.0: 'OUT'}
 MIRROR = dict(d_p=1.0, d_e=1.0, d_a=1.0, xi=1.0, kappa=1.0, eps=0.0, lam_HD=0.0, theta2=0.0)
 SPECIES = ['up', 'down', 'strange', 'charm', 'bottom', 'top', 'electron', 'muon', 'tau', 'nu_e', 'nu_mu', 'nu_tau', 'photon', 'gluon', 'W', 'Z', 'Higgs', 'proton', 'neutron']
