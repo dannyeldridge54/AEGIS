@@ -39,3 +39,7 @@ Standing rules: lock first, run once, deviations before any rerun, honest labels
 
 ## Round 7 (25 Nov 2026, 15:40 CST) — research loop first
 - **U5. Research loop to find anchor points for the field, then a flip grid for Danny to choose from.** Do not run flips; Danny picks cells, each then gets a locked plan. Details: `REPORTS/C8_cloud_research_loop_anchor_points_2026-11-25.md`. This comes before the C7 test order.
+
+## Round C60 (29 Nov 2026, 20:25 CST) — cloud wheel: fold 467f visible sector
+- **F1. Referee C58–C60.** Report: `REPORTS/C60_cloud_fold_families_hypercharge_2026-11-29.md`; files in `cubemind_jobs/wheels/cloud_runs_C58_C60/`. Check the copy-ring assumption, the Whitney room 13, and the 1209.3740 index use.
+- **F2. Open:** massless hypercharge with no exotics; hidden sector on the k=2 copies; Whitney flux.

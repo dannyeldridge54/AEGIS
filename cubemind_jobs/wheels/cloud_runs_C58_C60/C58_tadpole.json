@@ -1,0 +1,25 @@
+{
+ "D0_cubed": 1.0,
+ "c2_D0": 22.0,
+ "chi_D0": 23.0,
+ "room_O7plusO3": 8,
+ "room_Ftheory_Whitney": 13.0,
+ "min_flux_cost_per_brane": 5.75,
+ "cost_U2": 11.5,
+ "cost_U3": 17.25,
+ "best": {
+  "a": 7,
+  "b": 2,
+  "chi_a": 26.0,
+  "chi_b": 23.0,
+  "flux": {
+   "1": -0.5,
+   "7": 2
+  },
+  "I": 3.0,
+  "F2": -11.5,
+  "D3_per_brane": -5.75
+ },
+ "fits_O7_room": false,
+ "fits_Whitney_room": true
+}

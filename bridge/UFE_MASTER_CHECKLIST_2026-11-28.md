@@ -638,3 +638,12 @@ the wino -> dark decay channel, psi's place in the geometry, a referee pass on D
 - [ ] tan beta ~ 1 + non-degenerate spectrum for m_h = 125 GeV at M_S ~ 1e13 GeV
 - [ ] baryogenesis J1 (inflaton era) derived
 - [ ] referee pass on D2549-D2584
+
+## FOLD FAMILIES (29 Nov 2026, cloud C58–C60) — details in REPORTS/C60_cloud_fold_families_hypercharge_2026-11-29.md
+- [x] 467f CY data confirmed by CYTools (29, 17, chi 24); refined 29-class ring with 10 odd classes (= h11-)
+- [x] three clean families: U(3)@E16 (dP1) x U(2)@E15, no exotics, budget 10.4 / Whitney room 13
+- [x] B-field lowers the visible cost to 2.0 (C60a)
+- [ ] massless hypercharge with no exotics (C59: OUT on the 4-stack local model; C60B running with extra U(1)s)
+- [ ] hidden sector on the k=2 copies (curly F = 0) — C60C
+- [ ] Whitney brane flux quantisation; Whitney room beyond the smooth formula
+- [ ] omega'_S, eps_centre (derive-next)
