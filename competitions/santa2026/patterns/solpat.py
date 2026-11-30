@@ -19,13 +19,14 @@ for pid, prog in SUB.items():
     g = grp.get(pid)
     if not g: continue
     p = P[pid]; T = set(p['targets']); Ts = sorted(T); R = list(p['start']) + [None]*(p['regs'] - len(p['start']))
-    seen = set(v for v in R if v in T); seg = 0; npre = 0; link = set()
+    seen = set(v for v in R if v in T); seg = 0; npre = 0; link = set(); started = False
     for i, a in enumerate(Ts):
         for b in Ts[i+1:]:
             if rels(a, b): link |= {a, b}
     for op, i, j, d in prog:
         a, b = R[i], R[j]; v = a + b if op == '+' else a - b if op == '-' else a*b if op == '*' else a // b; R[d] = v
-        if d < 46 and v not in T: npre += 1; continue
+        if not started and v not in T: npre += 1; continue
+        started = True
         seg += 1; ops[g][op] += 1
         if op == '*' and d >= 46: mults[R[j] if i == d else R[i]] += 1
         if v in T and v not in seen:

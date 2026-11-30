@@ -41,3 +41,10 @@ Pairs sharing a factor >= 2^20 after offsets |z| <= 16: independent 0.106% (= pr
 mixed 0.22%, multiplicative 0.26%, shared 0.89% (8.4x chance), scored sample 0.36%.
 Rule needed >= 5x the null AND >= 1% absolute: shared passes the ratio but not the 1% floor -> FAIL.
 FLAG: a real but thin pool structure in shared puzzles (< 1% of pairs); not a route to a 2x score.
+## Solution-pattern rescan on the 226,493 net (30 Nov, loop tick 5)
+Scanner fix: setup = instructions before the first target appears (v11 anchors write into registers 44-46, which the old d < 46 rule miscounted; first rescan showed a false 108 setup).
+Instructions per target, old net (248,224) -> new net (226,493):
+ split:  string 7.00 -> 5.39 (-23%), smooth 6.67 -> 6.30, rough 8.57 -> 8.05; setup 44 -> 44
+ shared: string 7.39 -> 5.36 (-27%), smooth 7.70 -> 7.17, rough 8.54 -> 8.04; setup 44 -> 46
+ independent: rough 11.41 -> 10.34 (-9%); setup 44 -> 50
+String targets now run at 6.6-7.1 bits/instruction (structure used); rough targets still ~5.0 bits/instruction (the ceiling problem).
