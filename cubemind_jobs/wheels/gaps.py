@@ -34,6 +34,7 @@ CAVEATS = [
  ('PREREG_D633_FORWARD_RUNNING.md hash mismatch (older branch: edited after locking)', 'test', 'report to the owning chat; do not edit'),
  ('44 older PREREG locks have no .sha256 (none in this branch)', 'test', 'hash them as of today with a note, or leave as legacy'),
  ('Superseded candidates still carry the inherited thread (U50 OUT there)', 'wiring', 'move them to thread_amp or freeze them as history'),
+ ('Reheating uses the SERAPIS inflaton (m = 0.866 H) but SERAPIS predicts r ~ 5e-4 while the field needs r <= 4.9e-6: the inflaton identity is unresolved', 'derivation', 'G42: which field inflates on the quiver branch'),
 ]
 def build(cand):
     gaps = []

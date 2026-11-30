@@ -88,11 +88,18 @@ def strings(master, src, branch):
     if 'fold_room_whitney' in src: d['room_left'] = src['fold_room_whitney'] - budget; d['fold_tadpole'] = d['room_left']
     # monopole relic from M_PS (one thread)
     # Kibble relic only if PS breaks after inflation; same rule as U28 (M_PS > 3 H_inf and T_rh < M_PS -> diluted away)
-    T_rh = master.get('T_rh', 8.94e8); inflated = d['M_PS'] > 3*H and T_rh < d['M_PS']
+    T_rh = master.get('T_rh') or 8.94e8
+    if master.get('T_rh') is None and master.get('kappa_decay') is not None:
+        T_rh = (90/(math.pi**2*228.75))**0.25*math.sqrt(master['kappa_decay']*(0.866*H)**3/(8*math.pi*MP**2)*MP)
+    inflated = d['M_PS'] > 3*H and T_rh < d['M_PS']
     d['Omega_mono_in'] = 0.0 if inflated else 2.74e8*(4*math.pi*d['M_PS']/math.sqrt(0.5))*104*(d['M_PS']/MP)**3
     # dark wall: gravity weighs both walls -> kappa_D fixed by Omega_m (C119)
     if 'dD_p' in master:
         R_ = json.load(open(os.path.join(HERE, 'data_registry.json'))); d['kappa_D'] = (R_['omega_m'][0]/R_['omega_b'][0] - 1)/master['dD_p']
+    # C140: reheating derived (D1637/D1641): inflaton mass m = 0.866 H_inf (plateau curvature V''/V = 1/4 at rho, 10D), Planck-suppressed decay
+    # Gamma = kappa m^3/(8 pi M_P^2), T_rh = (90/(pi^2 g*))^(1/4) sqrt(Gamma M_P), g* = 228.75. kappa (decay strength) is an assumption dial.
+    if master.get('T_rh') is None and master.get('kappa_decay') is not None:
+        m_inf = 0.866*H; G_ = master['kappa_decay']*m_inf**3/(8*math.pi*MP**2); d['T_rh'] = (90/(math.pi**2*228.75))**0.25*math.sqrt(G_*MP); d['m_inflaton'] = m_inf
     # C136: the dark-energy thread as a field: (w0, wa) come from its starting height through thread.py, not carried over
     if master.get('thread_amp') is not None:
         import thread as TH_

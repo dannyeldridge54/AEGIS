@@ -334,7 +334,7 @@
      "W0": 10.026646925176768,
      "g_s": 0.12006688592959408,
      "p": 0.75,
-     "T_rh": 894000000.0,
+     "T_rh": null,
      "tanb_in": null,
      "mu_sign": -1.0,
      "mu_ratio": 1.0898,
@@ -350,7 +350,8 @@
      "lamHD": 1e-06,
      "theta2_D": 1e-20,
      "dD_nu": 1.0,
-     "thread_amp": 0.0001
+     "thread_amp": 0.0001,
+     "kappa_decay": 1.0
     },
     "fixed": {
      "strings_scale": 2,
@@ -726,7 +727,8 @@
    "note": "gate threshold"
   },
   "T_rh": {
-   "role": "master"
+   "role": "string",
+   "note": "C140: from H_inf through the inflaton decay (kappa_decay) when the candidate sets kappa_decay"
   },
   "tanb_in": {
    "role": "master"
@@ -957,6 +959,10 @@
   },
   "thread_amp": {
    "role": "master"
+  },
+  "kappa_decay": {
+   "role": "assumption",
+   "note": "Planck-suppressed decay strength (D1637 band 7.7e8-3.9e9 GeV at m = 5e12 corresponds to kappa ~1.4-37)"
   }
  },
  "scan_lanes": {

@@ -1,0 +1,181 @@
+{
+ "candidate": "quiver_mirror",
+ "t": "2026-11-30 12:31",
+ "controls": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "c_ruler": true,
+   "c_cmb_priors": "True",
+   "c_growth": "True",
+   "c_chronometer": true,
+   "c_breath": true,
+   "c_embed": "True",
+   "c_lvs": "True",
+   "c_joint": true,
+   "c_field": true
+  }
+ },
+ "derive_dP": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "PASS": true,
+   "A": [
+    [
+     0,
+     3,
+     -3
+    ],
+    [
+     -3,
+     0,
+     3
+    ],
+    [
+     3,
+     -3,
+     0
+    ]
+   ]
+  }
+ },
+ "derive_dimer": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "tilings": 72,
+   "triangles": 27,
+   "covers": 36,
+   "mass_patterns": [
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "PASS": true
+  }
+ },
+ "derive_thread": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "w0": -1.0,
+   "wa_eff": 0.0,
+   "viable": true
+  }
+ },
+ "field": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "quiver_field": {
+    "IN": 72,
+    "EDGE": 18,
+    "OUT": 11
+   },
+   "fold45_field": {
+    "IN": 82,
+    "EDGE": 17,
+    "OUT": 10
+   },
+   "quiver_mirror": {
+    "IN": 88,
+    "EDGE": 14,
+    "OUT": 7
+   },
+   "quiver_dP1": {
+    "IN": 83,
+    "EDGE": 16,
+    "OUT": 10
+   }
+  }
+ },
+ "interlace": {
+  "ok": true,
+  "out": "",
+  "result": [
+   {
+    "band": "today",
+    "n": 1,
+    "mean": -0.9342105263157894,
+    "spread": 0.0,
+    "chi2": 0.8727493074792242,
+    "verdict": "consonant"
+   },
+   {
+    "band": "near (z 0.05-0.5)",
+    "n": 25,
+    "mean": 0.002743491630649344,
+    "spread": 0.47592314642629846,
+    "chi2": 5.662759201265884,
+    "verdict": "consonant"
+   },
+   {
+    "band": "middle (z 0.5-1)",
+    "n": 19,
+    "mean": 0.14103402256552672,
+    "spread": 0.8560512103033442,
+    "chi2": 14.301571133473844,
+    "verdict": "off-key one way"
+   },
+   {
+    "band": "far (z 1-2.5)",
+    "n": 14,
+    "mean": -0.37202217080511435,
+    "spread": 0.808493033002178,
+    "chi2": 11.088860719770551,
+    "verdict": "consonant"
+   },
+   {
+    "band": "recombination",
+    "n": 1,
+    "mean": 0.9515803338196407,
+    "spread": 0.0,
+    "chi2": 0.9055051317122988,
+    "verdict": "consonant"
+   },
+   {
+    "band": "first minutes",
+    "n": 2,
+    "mean": 0.9853396369109805,
+    "spread": 0.21391106548241157,
+    "chi2": 2.033304288007367,
+    "verdict": "consonant"
+   }
+  ]
+ },
+ "scanner": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "open_lenses": 21,
+   "uncaught_data": [
+    "alpha_s_lattice",
+    "NANOGrav_A_GWB",
+    "eta_B",
+    "m_tau_over_m_mu"
+   ],
+   "hardcoded_data": [
+    "m_bb_90",
+    "wino_lower"
+   ],
+   "unread_strings": [
+    "visible_budget",
+    "m_inflaton"
+   ],
+   "floating_lenses": [
+    "U46"
+   ],
+   "unplaced_units": []
+  }
+ },
+ "gaps": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "register": 138,
+   "deep": 11
+  }
+ }
+}

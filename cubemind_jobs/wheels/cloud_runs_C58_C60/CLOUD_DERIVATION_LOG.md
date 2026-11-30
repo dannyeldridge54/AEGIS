@@ -1215,3 +1215,12 @@ rotated each cycle; stop when a cycle moves nothing. quiver_mirror settled in 2 
    theta2_D <= 3.6e-20, thread_amp <= 0.13 (sound), dark e and alpha dilations >= 78 at d_p = 1, d_p >= 0.65 (self-interaction).
  Free inside the box (nothing catches them): T_rh 1e5-1e12, mu_ratio 0.3-3 -> derivations owed (reheating G43; mu from the quiver G44).
 Settled state written to quiver_mirror's master (notes in master_notes).
+
+## C140 — the wheel as a calculator, everything at once (2026-11-30)
+calc.py (wheel.py calc <cand> <quantity|all|search:text> [dial=value]): any geometry fact, string, dial or unit output, at any setting; master choices are routed
+through the strings so everything downstream moves. e.g. T_rh at r = 1e-5 = 3.19e7 GeV.
+run_all.py (wheel.py run [cand] [--quick]): controls -> dP quivers + dimer + thread derivations -> every candidate's field -> song -> interlace -> scanner ->
+compass -> gap register, one report (cloud_runs/RUN_<date>_<cand>.json). First quick run: all stages ok; quiver_mirror 88/14/7.
+New calculators feeding the strings: T_rh derived from the inflaton decay (D1637/D1641: m = 0.866 H_inf, Gamma = kappa m^3/(8 pi M_P^2), kappa assumption = 1):
+T_rh = 1.86e7 GeV at the settled r 4.9e-6 (H_inf 5.5e11) - T_rh leaves the free-choice list (kappa joins the assumption list). U40 gains an oscillation-scale light
+(m3 vs sqrt(dm31^2), 10%/30%): IN (m3 0.0486 vs 0.0503). New gap: reheating uses the SERAPIS inflaton, whose own r ~ 5e-4 conflicts with r <= 4.9e-6 (G42).
