@@ -29,3 +29,4 @@ rough targets at ~5.1. Redesign lets some instructions combine two free register
   may be a op b built in a scratch register (+1). Practice sample 11,454 -> 11,254 (-1.75%; pair starts -1.6%, pair remainders -0.17%).
 - v15: chains may also start from (a op b) op c (two instructions, ~550k start values per config): 11,254 -> 11,214 (-0.36%).
   v15 with pairs2 off reproduces v14 exactly. v13 -> v15: -2.1%, every puzzle type improves. Full scored run started.
+- v16 trees A/B: solver_v16 {'w': 32, 'trees': False}: 11214 | solver_v16 {'w': 32}: 11183 (965s)
