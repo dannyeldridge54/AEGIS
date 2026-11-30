@@ -1,0 +1,567 @@
+{
+ "U8_g_s": {
+  "V1_constants": 1.1547005383792517,
+  "V2_four_engine": 1.1547005383792517,
+  "V3_wheels_board": 0.23,
+  "median": 1.1547005383792517,
+  "spread": 0.8008141571295792,
+  "verdict": "SPLIT",
+  "outlier": "V3_wheels_board"
+ },
+ "grid": [
+  {
+   "m32": 2720000000000.0,
+   "delta": 0.01,
+   "W0": 0.10005905867984194,
+   "s": 0.07431379275639552,
+   "U10": {
+    "V1_closed_D2626": 0.12187483746515834,
+    "V2_engine": 0.12133771775356464,
+    "V3_linear_D2621": 0.1226177580480526,
+    "median": 0.12187483746515834,
+    "spread": 0.0060957667583076075,
+    "verdict": "TRIANGULATED"
+   },
+   "dNeff_total": 0.24964834822957657,
+   "dNeff_light": "IN",
+   "U19": {
+    "Yp": {
+     "primat": 0.2491675090125041,
+     "parthenope": 0.24867877863821572,
+     "spread": 0.001961453065150018,
+     "verdict": "TRIANGULATED"
+    },
+    "DH": {
+     "primat": 2.5316850401458433e-05,
+     "parthenope": 2.671762875387472e-05,
+     "spread": 0.05532988228012719,
+     "verdict": "SPLIT"
+    },
+    "lights": {
+     "Yp_primat": "EDGE",
+     "Yp_parth": "EDGE",
+     "Yp_four_engine": "EDGE",
+     "DH_primat": "IN",
+     "DH_parth": "OUT",
+     "DH_four_engine": "IN"
+    },
+    "four_engine_pulls": {
+     "Yp": 1.8335358257794976,
+     "DH": -0.3149434486969923
+    }
+   }
+  },
+  {
+   "m32": 2720000000000.0,
+   "delta": 0.02,
+   "W0": 0.10005905867984194,
+   "s": 0.32608875411547267,
+   "U10": {
+    "V1_closed_D2626": 0.49001976466664426,
+    "V2_engine": 0.4823276844752612,
+    "V3_linear_D2621": 0.5380464442905298,
+    "median": 0.49001976466664426,
+    "spread": 0.09800967856175691,
+    "verdict": "SPLIT",
+    "outlier": "V3_linear_D2621"
+   },
+   "dNeff_total": 0.5937119891081474,
+   "dNeff_light": "OUT",
+   "U19": {
+    "Yp": {
+     "primat": 0.2535427259704706,
+     "parthenope": 0.2530240465131369,
+     "spread": 0.002045728014275992,
+     "verdict": "TRIANGULATED"
+    },
+    "DH": {
+     "primat": 2.6463762526099487e-05,
+     "parthenope": 2.790248917626608e-05,
+     "spread": 0.054365914474469465,
+     "verdict": "SPLIT"
+    },
+    "lights": {
+     "Yp_primat": "OUT",
+     "Yp_parth": "OUT",
+     "Yp_four_engine": "OUT",
+     "DH_primat": "OUT",
+     "DH_parth": "OUT",
+     "DH_four_engine": "EDGE"
+    },
+    "four_engine_pulls": {
+     "Yp": 3.295371666936889,
+     "DH": 1.9965895470566968
+    }
+   }
+  },
+  {
+   "m32": 2720000000000.0,
+   "delta": 0.05,
+   "W0": 0.10005905867984194,
+   "s": 2.663646266462565,
+   "U10": {
+    "V1_closed_D2626": 2.002768201552623,
+    "V2_engine": 1.9467210038542044,
+    "V3_linear_D2621": 4.395016339663232,
+    "median": 2.002768201552623,
+    "spread": 1.1944708010922311,
+    "verdict": "SPLIT",
+    "outlier": "V3_linear_D2621"
+   },
+   "dNeff_total": 1.9894425181037938,
+   "dNeff_light": "OUT",
+   "U19": {
+    "Yp": {
+     "primat": 0.26943391958054896,
+     "parthenope": 0.26880491804292617,
+     "spread": 0.0023345298862222637,
+     "verdict": "TRIANGULATED"
+    },
+    "DH": {
+     "primat": 3.1089744544372044e-05,
+     "parthenope": 3.266034603295117e-05,
+     "spread": 0.050518314370114045,
+     "verdict": "SPLIT"
+    },
+    "lights": {
+     "Yp_primat": "OUT",
+     "Yp_parth": "OUT",
+     "Yp_four_engine": "OUT",
+     "DH_primat": "OUT",
+     "DH_parth": "OUT",
+     "DH_four_engine": "OUT"
+    },
+    "four_engine_pulls": {
+     "Yp": 8.604793359588063,
+     "DH": 10.307818595676103
+    }
+   }
+  },
+  {
+   "m32": 10000000000000.0,
+   "delta": 0.01,
+   "W0": 0.3678641863229483,
+   "s": 0.010541994444944407,
+   "U10": {
+    "V1_closed_D2626": 0.017669366534538468,
+    "V2_engine": 0.017657373083128397,
+    "V3_linear_D2621": 0.01739429083415827,
+    "median": 0.017657373083128397,
+    "spread": 0.014899285852520264,
+    "verdict": "TRIANGULATED"
+   },
+   "dNeff_total": 0.1508292761241363,
+   "dNeff_light": "IN",
+   "U19": {
+    "Yp": {
+     "primat": 0.24787233232656314,
+     "parthenope": 0.24739264670831537,
+     "spread": 0.001935212428694127,
+     "verdict": "SPLIT"
+    },
+    "DH": {
+     "primat": 2.4986849680198753e-05,
+     "parthenope": 2.6376655246622626e-05,
+     "spread": 0.05562148026708816,
+     "verdict": "SPLIT"
+    },
+    "lights": {
+     "Yp_primat": "IN",
+     "Yp_parth": "IN",
+     "Yp_four_engine": "EDGE",
+     "DH_primat": "EDGE",
+     "DH_parth": "OUT",
+     "DH_four_engine": "EDGE"
+    },
+    "four_engine_pulls": {
+     "Yp": 1.400708193433624,
+     "DH": -1.0002899380862298
+    }
+   }
+  },
+  {
+   "m32": 10000000000000.0,
+   "delta": 0.02,
+   "W0": 0.3678641863229483,
+   "s": 0.04625824772142733,
+   "U10": {
+    "V1_closed_D2626": 0.07659596417413016,
+    "V2_engine": 0.07638089459579955,
+    "V3_linear_D2621": 0.07632610874035509,
+    "median": 0.07638089459579955,
+    "spread": 0.0028157509737052927,
+    "verdict": "TRIANGULATED"
+   },
+   "dNeff_total": 0.2067987835005714,
+   "dNeff_light": "IN",
+   "U19": {
+    "Yp": {
+     "primat": 0.24860808782814092,
+     "parthenope": 0.24812323751007037,
+     "spread": 0.0019502596327667379,
+     "verdict": "TRIANGULATED"
+    },
+    "DH": {
+     "primat": 2.5173791363742322e-05,
+     "parthenope": 2.6569807795185024e-05,
+     "spread": 0.0554551521966364,
+     "verdict": "SPLIT"
+    },
+    "lights": {
+     "Yp_primat": "EDGE",
+     "Yp_parth": "EDGE",
+     "Yp_four_engine": "EDGE",
+     "DH_primat": "IN",
+     "DH_parth": "OUT",
+     "DH_four_engine": "IN"
+    },
+    "four_engine_pulls": {
+     "Yp": 1.6465936824902332,
+     "DH": -0.6109186640162105
+    }
+   }
+  },
+  {
+   "m32": 10000000000000.0,
+   "delta": 0.05,
+   "W0": 0.3678641863229483,
+   "s": 0.377859117437236,
+   "U10": {
+    "V1_closed_D2626": 0.557649971077313,
+    "V2_engine": 0.5479534300814928,
+    "V3_linear_D2621": 0.6234675437714393,
+    "median": 0.557649971077313,
+    "spread": 0.11802667642387696,
+    "verdict": "SPLIT",
+    "outlier": "V3_linear_D2621"
+   },
+   "dNeff_total": 0.6562558268071599,
+   "dNeff_light": "OUT",
+   "U19": {
+    "Yp": {
+     "primat": 0.2543164437619205,
+     "parthenope": 0.2537925777877817,
+     "spread": 0.002059898158332229,
+     "verdict": "TRIANGULATED"
+    },
+    "DH": {
+     "primat": 2.6671918154950875e-05,
+     "parthenope": 2.811740355998711e-05,
+     "spread": 0.0541950300176638,
+     "verdict": "SPLIT"
+    },
+    "lights": {
+     "Yp_primat": "OUT",
+     "Yp_parth": "OUT",
+     "Yp_four_engine": "OUT",
+     "DH_primat": "OUT",
+     "DH_parth": "OUT",
+     "DH_four_engine": "OUT"
+    },
+    "four_engine_pulls": {
+     "Yp": 3.5539243106471736,
+     "DH": 2.4047537823557685
+    }
+   }
+  },
+  {
+   "m32": 100000000000000.0,
+   "delta": 0.01,
+   "W0": 3.6786418632294833,
+   "s": 0.0003333671352686687,
+   "U10": {
+    "V1_closed_D2626": 0.0005606911694211622,
+    "V2_engine": 0.0005606463683893725,
+    "V3_linear_D2621": 0.0005500557731933034,
+    "median": 0.0005606463683893725,
+    "spread": 0.018889973775258532,
+    "verdict": "TRIANGULATED"
+   },
+   "dNeff_total": 0.13453416465228293,
+   "dNeff_light": "IN",
+   "U19": {
+    "Yp": {
+     "primat": 0.24765703162207944,
+     "parthenope": 0.24717887808294067,
+     "spread": 0.0019307085125223691,
+     "verdict": "SPLIT"
+    },
+    "DH": {
+     "primat": 2.493240520230621e-05,
+     "parthenope": 2.6320406069581435e-05,
+     "spread": 0.05567055629060763,
+     "verdict": "SPLIT"
+    },
+    "lights": {
+     "Yp_primat": "IN",
+     "Yp_parth": "IN",
+     "Yp_four_engine": "EDGE",
+     "DH_primat": "EDGE",
+     "DH_parth": "OUT",
+     "DH_four_engine": "EDGE"
+    },
+    "four_engine_pulls": {
+     "Yp": 1.3287540269941491,
+     "DH": -1.114247376738326
+    }
+   }
+  },
+  {
+   "m32": 100000000000000.0,
+   "delta": 0.02,
+   "W0": 3.6786418632294833,
+   "s": 0.0014628142336800454,
+   "U10": {
+    "V1_closed_D2626": 0.0024593708021590933,
+    "V2_engine": 0.002459019419006836,
+    "V3_linear_D2621": 0.0024136434855720748,
+    "median": 0.002459019419006836,
+    "spread": 0.018452856892479483,
+    "verdict": "TRIANGULATED"
+   },
+   "dNeff_total": 0.13634287377621868,
+   "dNeff_light": "IN",
+   "U19": {
+    "Yp": {
+     "primat": 0.24768095385763228,
+     "parthenope": 0.2472026295231931,
+     "spread": 0.001931211613122724,
+     "verdict": "SPLIT"
+    },
+    "DH": {
+     "primat": 2.493844878401551e-05,
+     "parthenope": 2.6326649866621706e-05,
+     "spread": 0.05566509347189118,
+     "verdict": "SPLIT"
+    },
+    "lights": {
+     "Yp_primat": "IN",
+     "Yp_parth": "IN",
+     "Yp_four_engine": "EDGE",
+     "DH_primat": "EDGE",
+     "DH_parth": "OUT",
+     "DH_four_engine": "EDGE"
+    },
+    "four_engine_pulls": {
+     "Yp": 1.336748927663487,
+     "DH": -1.101585136917616
+    }
+   }
+  },
+  {
+   "m32": 100000000000000.0,
+   "delta": 0.05,
+   "W0": 3.6786418632294833,
+   "s": 0.01194895445762712,
+   "U10": {
+    "V1_closed_D2626": 0.020018002721466636,
+    "V2_engine": 0.020003553946190494,
+    "V3_linear_D2621": 0.019715774855084748,
+    "median": 0.020003553946190494,
+    "spread": 0.014386398131045681,
+    "verdict": "TRIANGULATED"
+   },
+   "dNeff_total": 0.15305875511526812,
+   "dNeff_light": "IN",
+   "U19": {
+    "Yp": {
+     "primat": 0.2479017510021061,
+     "parthenope": 0.24742185689149024,
+     "spread": 0.0019358238038898776,
+     "verdict": "SPLIT"
+    },
+    "DH": {
+     "primat": 2.4994298077084166e-05,
+     "parthenope": 2.6384350711309332e-05,
+     "spread": 0.05561478981878774,
+     "verdict": "SPLIT"
+    },
+    "lights": {
+     "Yp_primat": "IN",
+     "Yp_parth": "IN",
+     "Yp_four_engine": "EDGE",
+     "DH_primat": "EDGE",
+     "DH_parth": "OUT",
+     "DH_four_engine": "IN"
+    },
+    "four_engine_pulls": {
+     "Yp": 1.4105399731823542,
+     "DH": -0.9847193495740462
+    }
+   }
+  },
+  {
+   "m32": 993000000000000.0,
+   "delta": 0.01,
+   "W0": 36.52891370186877,
+   "s": 1.2160016914362238e-05,
+   "U10": {
+    "V1_closed_D2626": 2.0454192647982488e-05,
+    "V2_engine": 1.9896066254770917e-05,
+    "V3_linear_D2621": 2.006402790869769e-05,
+    "median": 2.006402790869769e-05,
+    "spread": 0.019445982684048263,
+    "verdict": "TRIANGULATED"
+   },
+   "dNeff_total": 0.1340187516407763,
+   "dNeff_light": "IN",
+   "U19": {
+    "Yp": {
+     "primat": 0.24765021357645647,
+     "parthenope": 0.24717210874240747,
+     "spread": 0.001930564997883191,
+     "verdict": "SPLIT"
+    },
+    "DH": {
+     "primat": 2.4930682993703084e-05,
+     "parthenope": 2.6318626812110795e-05,
+     "spread": 0.05567211370656286,
+     "verdict": "SPLIT"
+    },
+    "lights": {
+     "Yp_primat": "IN",
+     "Yp_parth": "IN",
+     "Yp_four_engine": "EDGE",
+     "DH_primat": "EDGE",
+     "DH_parth": "OUT",
+     "DH_four_engine": "EDGE"
+    },
+    "four_engine_pulls": {
+     "Yp": 1.3264754102228904,
+     "DH": -1.1178562402767787
+    }
+   }
+  },
+  {
+   "m32": 993000000000000.0,
+   "delta": 0.02,
+   "W0": 36.52891370186877,
+   "s": 5.287417373324314e-05,
+   "U10": {
+    "V1_closed_D2626": 8.893767466700101e-05,
+    "V2_engine": 8.651146541632793e-05,
+    "V3_linear_D2621": 8.724238665985118e-05,
+    "median": 8.724238665985118e-05,
+    "spread": 0.019431930648110055,
+    "verdict": "TRIANGULATED"
+   },
+   "dNeff_total": 0.13408152791051667,
+   "dNeff_light": "IN",
+   "U19": {
+    "Yp": {
+     "primat": 0.2476510440273502,
+     "parthenope": 0.24717293326028625,
+     "spread": 0.0019305824812559326,
+     "verdict": "SPLIT"
+    },
+    "DH": {
+     "primat": 2.4930892755695552e-05,
+     "parthenope": 2.6318843522424857e-05,
+     "spread": 0.055671923999280885,
+     "verdict": "SPLIT"
+    },
+    "lights": {
+     "Yp_primat": "IN",
+     "Yp_parth": "IN",
+     "Yp_four_engine": "EDGE",
+     "DH_primat": "EDGE",
+     "DH_parth": "OUT",
+     "DH_four_engine": "EDGE"
+    },
+    "four_engine_pulls": {
+     "Yp": 1.3267529500778121,
+     "DH": -1.1174166735000877
+    }
+   }
+  },
+  {
+   "m32": 993000000000000.0,
+   "delta": 0.05,
+   "W0": 36.52891370186877,
+   "s": 0.0004217763797773943,
+   "U10": {
+    "V1_closed_D2626": 0.0007093657044824764,
+    "V2_engine": 0.0006900575391817765,
+    "V3_linear_D2621": 0.0006959310266327005,
+    "median": 0.0006959310266327005,
+    "spread": 0.01930461114053253,
+    "verdict": "TRIANGULATED"
+   },
+   "dNeff_total": 0.13465029537734347,
+   "dNeff_light": "IN",
+   "U19": {
+    "Yp": {
+     "primat": 0.2476585677671538,
+     "parthenope": 0.2471804032561333,
+     "spread": 0.0019307408394207968,
+     "verdict": "SPLIT"
+    },
+    "DH": {
+     "primat": 2.4932793242072117e-05,
+     "parthenope": 2.632080696366058e-05,
+     "spread": 0.05567020542432841,
+     "verdict": "SPLIT"
+    },
+    "lights": {
+     "Yp_primat": "IN",
+     "Yp_parth": "IN",
+     "Yp_four_engine": "EDGE",
+     "DH_primat": "EDGE",
+     "DH_parth": "OUT",
+     "DH_four_engine": "EDGE"
+    },
+    "four_engine_pulls": {
+     "Yp": 1.329267412495978,
+     "DH": -1.1134342798354262
+    }
+   }
+  }
+ ],
+ "U11_Br_min": {
+  "T_rh=3.7e+08": {
+   "V1_closed_M1=m_inf/2": 0.008974337910180643,
+   "V2_D2616_table": 0.008983321231412034,
+   "V3_min_over_M1": 0.008974391663677785,
+   "median": 0.008974391663677785,
+   "spread": 0.000995005351771148,
+   "verdict": "TRIANGULATED",
+   "feasible": true
+  },
+  "T_rh=5e+08": {
+   "V1_closed_M1=m_inf/2": 0.006641010053533677,
+   "V2_D2616_table": 0.006647657711244905,
+   "V3_min_over_M1": 0.006641049831121562,
+   "median": 0.006641049831121562,
+   "spread": 0.000995005351770965,
+   "verdict": "TRIANGULATED",
+   "feasible": true
+  },
+  "T_rh=8.9e+08": {
+   "V1_closed_M1=m_inf/2": 0.0037309045244571216,
+   "V2_D2616_table": 0.0037346391636207356,
+   "V3_min_over_M1": 0.0037309268714166076,
+   "median": 0.0037309268714166076,
+   "spread": 0.0009950053517715958,
+   "verdict": "TRIANGULATED",
+   "feasible": true
+  }
+ },
+ "U14_alpha_s": {
+  "V1_one_pair": 0.1177,
+  "V2_three_pairs": 0.1185,
+  "V3_D2339_fit": 0.1175,
+  "median": 0.1177,
+  "spread": 0.006796941376380588,
+  "verdict": "TRIANGULATED",
+  "light_vs_PDG": "IN",
+  "note": "record lookups, not recomputed"
+ },
+ "U13_m_h": {
+  "status": "OPEN",
+  "needs": "matching formula at the SUSY scale (1706.00013 / 1307.3536 fits) + tan beta + stop mixing"
+ },
+ "U21_one_fold": {
+  "status": "OPEN",
+  "needs": "an explicit CY/F-theory geometry with the v6 properties (U21a counter blocks chi 18 + P^2)"
+ }
+}

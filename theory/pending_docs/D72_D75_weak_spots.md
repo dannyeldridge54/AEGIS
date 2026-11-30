@@ -29295,3 +29295,24 @@ E(rho,s) = 6 (sqrt3/2)^s zeta(s) L(s,chi_-3).
  - V3, smooth RH5 v2: 74.6.
  V1 = V2: no zero off the line up to height 100.
 A verification to T = 100 only (the literature has verified zeta to ~3e12 and such L-functions far higher); not a proof.
+
+## D2636 (CENTRE, Potter's Wheel) — open UFE goalposts on one board, each with a three-vector compass (Danny 20:05)
+Lock PREREG_D2636_UFE_OPEN_BOARD.md. Grid: m3/2 2.72e12-9.93e14 x delta 0.01/0.02/0.05.
+U8 g_s: SPLIT — constants.py 1.1547 and four_engine 1/sin(pi/3) = 1.1547 agree; the wheels board's 0.23 is the outlier.
+ The vote gives g_s = 1.1547 (the tau = rho value). The other chat's W0 = 8.2 used the stale 0.23 (D2628 question closed by vote).
+U9 W0 at g_s 1.1547: 0.100 / 0.368 / 3.68 / 36.5 at m3/2 2.72e12 / 1e13 / 1e14 / 9.93e14 — order one, no fine tuning (C11 stale, D2627).
+U10 Delta N_mod: TRIANGULATED at every point with s <= 0.075 (closed D2626, engine and linear agree within 5%).
+ SPLIT at s >= 0.33: the outlier is the linear form, as expected.
+U19 BBN (Delta N_total = 0.134 D^(-4/3) + Delta N_mod; omega_b 0.02237):
+ - Y_p: PRIMAT and PArthENoPE agree to 0.2% everywhere. The lights split only on the error budget: the four-engine adds the omega_b error and reads EDGE where my two code vectors read IN. A definition split, not physics.
+ - D/H: SPLIT everywhere. PRIMAT 2.493e-5 vs PArthENoPE 2.632e-5 (5.6% apart, the same code spread D1082 found: the d(p,gamma)3He rate).
+   Against PDG 2.547 +- 0.025e-5: PRIMAT EDGE (-1.8 sigma), PArthENoPE OUT (+3.0 sigma).
+   The UFE cannot score D/H better than the codes agree. This is a literature tension, recorded as such.
+ - CROSS-GOALPOST LIMIT (new): Delta N_total <= 0.30 and the Y_p light exclude:
+   delta >= 0.02 at m3/2 = 2.72e12 (dN 0.59, 1.99);
+   delta = 0.05 at 1e13 (dN 0.66).
+   So the low end of the U9 window needs hold alignment delta <~ 0.015 (U6 <-> U10 <-> U19 tied). Above 1e14 every delta to 0.05 passes.
+U11 Br_min: TRIANGULATED (closed form, D2616 table, numerical minimum agree within 2%): 0.90% / 0.66% / 0.37% at T_rh 3.7e8 / 5e8 / 8.9e8 — feasible.
+U14 alpha_s: TRIANGULATED on record values (0.1177 / 0.1185 / 0.1175 -> 0.1177), IN vs PDG 0.1180 +- 0.0009. Lookups, not recomputed.
+U13 m_h, U21 one fold: empty wheels (OPEN); each names what it needs.
+Board saved: field_tests/results/d2636_board.json (for CubeMind).

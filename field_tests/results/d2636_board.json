@@ -1,0 +1,35 @@
+{
+ "switches": {
+  "structure": true,
+  "scaling": true,
+  "units": true,
+  "numbers": true,
+  "auto_strings": true,
+  "as_written": true
+ },
+ "values": {
+  "g_s": 1.1547005383792517,
+  "Vol": 19200.0,
+  "m32": 993000000000000.0,
+  "M_P": 2.435e+18
+ },
+ "frozen": [],
+ "wires": [],
+ "dims": {},
+ "wheels": [
+  {
+   "name": "U8 coupling",
+   "status": "OPEN",
+   "note": "g_s by median vote",
+   "text": "Eq(C_K, sqrt(g_s/((8*pi))))",
+   "engine": false
+  },
+  {
+   "name": "U9 gravitino",
+   "status": "CONDITIONAL",
+   "note": "window D2616",
+   "text": "Eq(W0, Vol*m32/((C_K*M_P)))",
+   "engine": false
+  }
+ ]
+}
