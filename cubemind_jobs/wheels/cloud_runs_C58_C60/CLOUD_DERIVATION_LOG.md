@@ -1167,3 +1167,6 @@ Closed: U34 divide-by-zero under a pulse (guarded; fresh scan clean); 9 legacy u
 stamped (still the best measurements), eta_B re-derived from Planck+ACT omega_b; quiver_field and fold45_field marked superseded; controls.py into the repo;
 unrelated math wheels (BSD, YM, L-functions) marked out of scope.
 Count on quiver_mirror: 136 (register) + 14 (deep: 12 conditional INs, 2 missing controls) = 150 open gaps; 59 robust lights listed separately.
+C135 song rerun (calibrated CMB block): LCDM chi2 1445.4 (AIC 1451.4); w0waCDM 1441.4 (AIC 1451.4, tie; BIC prefers LCDM by 10.8): w0 -0.944 +- 0.047,
+wa -0.32 +- 0.19, crossing z 0.21; thread 1491.0 (OUT). Without H0 notes: H0 67.92 +- 0.55, SH0ES tension 4.4 sigma. Leave-one-out unchanged in pattern
+(drop DESI -> -0.82, -1.02; drop SN -> -1.08, +0.01). Injection-recovery rms 0.92. Conclusions of C132 stand: evolution allowed at ~1.2 sigma in w0, not required.
