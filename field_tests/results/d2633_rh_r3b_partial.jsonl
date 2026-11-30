@@ -6,3 +6,5 @@
 {"tau": "arc5", "tx": -0.08715574274765824, "ty": 0.9961946980917455, "V1_signs_005": 13, "V2_signs_0025": 13, "V3_arg_total": 13.0, "on_line": 13, "off_line": 0, "spotcheck_rel": 8.500769609190364e-21}
 {"tau": "arc6", "tx": 6.123233995736766e-17, "ty": 1.0, "V1_signs_005": 13, "V2_signs_0025": 13, "V3_arg_total": 13.0, "on_line": 13, "off_line": 0, "spotcheck_rel": 8.98338542366689e-21}
 {"tau": "axis1.25", "tx": 0.0, "ty": 1.25, "V1_signs_005": 9, "V2_signs_0025": 9, "V3_arg_total": 15.0, "on_line": 9, "off_line": 6, "spotcheck_rel": 1.0434873523622567e-20}
+{"tau": "axis1.5", "tx": 0.0, "ty": 1.5, "V1_signs_005": 11, "V2_signs_0025": 11, "V3_arg_total": 17.0, "on_line": 11, "off_line": 6, "spotcheck_rel": 3.927094252802463e-20}
+{"tau": "axis2.0", "tx": 0.0, "ty": 2.0, "V1_signs_005": 20, "V2_signs_0025": 18, "V3_arg_total": 20.0, "on_line": 19, "off_line": 1, "spotcheck_rel": 5.3605890784092664e-20}
