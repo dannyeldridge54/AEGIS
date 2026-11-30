@@ -773,3 +773,15 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
 - U29 reframed (E22): breaking during inflation only needed if the Kibble relic is not harmless.
 - PREREG C94 (sha 592202f1…) locks H_STEP vs H_BUILD with fingerprints and scoring before any computation.
 - Board, fold 45: 44 IN / 10 EDGE / 0 OUT. Remaining EDGE: Higgs count (theta parity, theory), hidden EFT (fold-specific Lambda, theory), N_eff, and data waits (running, theta12, D/H x2, DESI x3).
+
+## C95 (30 Nov 2026) — the three theory EDGEs worked on the wheel (cached rings)
+- Higgs count: tried the restriction-parity shortcut h0(theta) = chi(S, M) mod 2 with M = (B + C)/2 on S. SELF-CHECK FAILED: parity from S = B and S = C disagree on
+  candidates where both are defined, and chi is half-integral on others. Shortcut REJECTED (not used). theta = (B/2)|_B + (C/2)|_C restricted to Sigma mixes two surfaces;
+  needs genuine line-bundle cohomology. Light stays EDGE.
+- Hidden scale on fold 45: over the D-term Kahler region the clean cycles (D12, 19, 20, 21, 23) have tau_H <= 0.50 vs tau_B = 40.8 -> alpha_h^-1 < 1 at M_s:
+  no weakly coupled hidden SU(N) (glueball > M_s). These are small LVS-type cycles (natural for non-perturbative stabilisation), not a glueball sector.
+  New light U31:hidden_weak OUT for fold 45. Dark matter on fold 45 must come from elsewhere (LSP / axions), not hidden glueballs on these cycles.
+- Thread: fold 45 has exactly one D^2 = 0 divisor, D5 = the U(4) divisor. If the thread is the fibre modulus (fibre inflation), the inflaton cycle carries the
+  visible SU(4): couplings move during inflation; safe only if the thread is static after inflation (record: tau_1 sits at its minimum, V = 0). Light EDGE.
+  Volume branch for glueball DM: b = -sqrt(3/8) = -0.612 (not applicable on fold 45 given the above). b for H_BUILD stays the record value -0.074 per PREREG C94.
+- Board, fold 45: 44 IN / 11 EDGE / 1 OUT (U31:hidden_weak).

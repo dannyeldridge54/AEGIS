@@ -1,0 +1,112 @@
+{
+ "w1-1-12-16-18d48:x4": {
+  "genus": 29.0,
+  "chiM_S": 18.0,
+  "chiM_SC": 21.0,
+  "parity": 0,
+  "parity_check": 1,
+  "consistent": false,
+  "higgs_pairs_generic": 0,
+  "valid_from_B": true,
+  "valid_from_C": true
+ },
+ "w1-1-4-12-18d36:x4": {
+  "genus": 17.0,
+  "chiM_S": 9.0,
+  "chiM_SC": 21.0,
+  "parity": 1,
+  "parity_check": 1,
+  "consistent": true,
+  "higgs_pairs_generic": 1,
+  "valid_from_B": true,
+  "valid_from_C": true
+ },
+ "w1-1-4-6-12d24:x4": {
+  "genus": 11.0,
+  "chiM_S": 7.5,
+  "chiM_SC": 10.0,
+  "parity": null,
+  "parity_check": 0,
+  "consistent": false,
+  "higgs_pairs_generic": null,
+  "valid_from_B": true,
+  "valid_from_C": true
+ },
+ "w1-1-4-8-10d24:x4": {
+  "genus": 13.0,
+  "chiM_S": 8.0,
+  "chiM_SC": 13.0,
+  "parity": 0,
+  "parity_check": 1,
+  "consistent": false,
+  "higgs_pairs_generic": 0,
+  "valid_from_B": true,
+  "valid_from_C": true
+ },
+ "w1-1-5-6-12d25:x4": {
+  "genus": 1.0,
+  "chiM_S": 2.0,
+  "chiM_SC": 7.0,
+  "parity": 0,
+  "parity_check": 1,
+  "consistent": false,
+  "higgs_pairs_generic": 0,
+  "valid_from_B": true,
+  "valid_from_C": true
+ },
+ "w1-1-8-10-20d40:x3": {
+  "genus": 57.0,
+  "chiM_S": 20.0,
+  "chiM_SC": 34.0,
+  "parity": 0,
+  "parity_check": 0,
+  "consistent": true,
+  "higgs_pairs_generic": 0,
+  "valid_from_B": true,
+  "valid_from_C": true
+ },
+ "w1-1-8-20-30d60:x4": {
+  "genus": 29.0,
+  "chiM_S": 15.0,
+  "chiM_SC": 30.0,
+  "parity": 1,
+  "parity_check": 0,
+  "consistent": false,
+  "higgs_pairs_generic": 1,
+  "valid_from_B": true,
+  "valid_from_C": true
+ },
+ "w1-2-10-12-25d50:x4": {
+  "genus": 1.0,
+  "chiM_S": 7.0,
+  "chiM_SC": 2.0,
+  "parity": 1,
+  "parity_check": 0,
+  "consistent": false,
+  "higgs_pairs_generic": 1,
+  "valid_from_B": true,
+  "valid_from_C": true
+ },
+ "w1-3-6-13-22d45:x4": {
+  "genus": 7.0,
+  "chiM_S": 5.0,
+  "chiM_SC": 8.5,
+  "parity": 1,
+  "parity_check": null,
+  "consistent": false,
+  "higgs_pairs_generic": 1,
+  "valid_from_B": false,
+  "valid_from_C": false
+ },
+ "w1-3-7-14-24d49:x4": {
+  "genus": 7.0,
+  "chiM_S": 5.0,
+  "chiM_SC": 8.5,
+  "parity": 1,
+  "parity_check": null,
+  "consistent": false,
+  "higgs_pairs_generic": 1,
+  "valid_from_B": true,
+  "valid_from_C": true
+ }
+}
