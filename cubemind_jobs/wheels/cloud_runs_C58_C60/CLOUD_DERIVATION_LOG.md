@@ -744,3 +744,17 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   Filtration wheel on all 187: 186 closed EXACTLY (124 linear system unsolvable, 54 no Higgs curve, 6 tadpole/meet, 2 breaking), 1 (047f x2) reaches the quadratic window
   but every solution fails per-component integral degrees (kbox 1..3). No fold with families + breaking + Higgs in the index (h11 <= 45).
 - C88 board fit (scalar axis): 90221 x2 allows g_L = g_R in its D-term Kahler region, hidden room 145/195 -> best partial; 43f5 room nearly full; 8b04, 76d8 cannot reach g_L = g_R.
+
+## C89–C92 (30 Nov 2026) — new folds made, ten candidates with families + breaking + Higgs curve, put on the board
+- C89: design wheel (polytope moves) mostly non-reflexive (121/124). Toric hit on 90221 x2 traced: Sp(1)_R divisor D9 is NOT spin in the refined ring
+  (D9.D9.E = -1 on each Z2 copy at rays 13, 16); no recombination D9 + copies is spin (16/16). Toric screen now copy-aware (C90 spin rule).
+- C90: made new folds: enumerated quasi-smooth, well-formed weighted CY hypersurfaces with d <= 60 not in cy_index_v2: 931 new (sample all reflexive).
+  Triangle + Higgs-curve screen: 1653 pairs, 176 PASS. Exact stage 3 (+H1): 16 PASS3; stage 4 ALL: 10 (6 fail Whitney/anomaly).
+- C92 scalar axis: no candidate allows vol(B) = vol(C); with two zero-flux Sp(1)s alpha_L^-1/alpha_R^-1 = vol(B)/vol(C) exactly, so M_PS is DERIVED per candidate
+  from the C69 running: windows 1e3..1.8e11 GeV for 6 candidates; 4 have no matching scale (ratio outside the running reach 0.45-1.37).
+- C92 board (C held fixed: Vol = 2.055e4 chi/24, chi -> 2(h21 - h11); fold_tadpole -> room - budget): best w1-3-6-13-22d45 x4 (h11 27, h21 111),
+  U4@D5 x Sp(1)L@D4 x Sp(1)R@D3, budget 78/683, Higgs curve genus 7, M_PS <= 6.3e6, Vol 1.4e5, hidden SU(N<=8) on 5 clean dP-type cycles: 37 IN / 11 EDGE / 2 OUT
+  (OUT: U28 monopoles - M_PS << H_inf; U23 proton - premise is GUT X bosons at M_s, which a PS visible sector does not have: premise to re-derive).
+- Open for every candidate: Higgs count h0(K_C^{1/2}) (spin structure on B∩C; genus 1 -> 0 or 1, higher genus may give too many doublets); U(1) masses; the dark axis
+  (b from the hidden cycle, kinetic mixing = 0 at tree level for clean hidden cycles); monopole dilution (late modulus decay) for low M_PS.
+- NOTE: board chi = 24 for 467f used the sign h11 > h21 (chi > 0, xi < 0); flagged, not changed.
