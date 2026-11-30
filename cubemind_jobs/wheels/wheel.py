@@ -239,7 +239,7 @@ def run(cmd, *a):
     elif cmd == 'gps': subprocess.run([sys.executable, os.path.join(HERE, 'gps.py')], env=dict(os.environ, JOINT='1'))
     elif cmd == 'field': subprocess.run([sys.executable, os.path.join(HERE, 'field.py')] + list(a))
     elif cmd == 'run': subprocess.run([sys.executable, os.path.join(HERE, 'run_all.py')] + list(a))
-    elif cmd in ('joint', 'live', 'fermion', 'scanner', 'particles', 'breath', 'chronometer', 'dpquiver', 'dpsuper', 'sound', 'interlace', 'breath', 'song', 'gaps', 'calc', 'controls', 'compass_field', 'thread', 'dimer'): subprocess.run([sys.executable, os.path.join(HERE, cmd + '.py')] + list(a))
+    elif cmd in ('joint', 'live', 'fermion', 'scanner', 'particles', 'breath', 'chronometer', 'dpquiver', 'dpsuper', 'sound', 'interlace', 'breath', 'song', 'gaps', 'calc', 'controls', 'compass_field', 'thread', 'dimer', 'equation'): subprocess.run([sys.executable, os.path.join(HERE, cmd + '.py')] + list(a))
     elif cmd == 'helix': subprocess.run([sys.executable, os.path.join(HERE, 'helix.py')])
     else: raise SystemExit(__doc__)
 

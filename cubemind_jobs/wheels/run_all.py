@@ -38,5 +38,7 @@ if __name__ == '__main__':
         rep['compass'] = stage('compass breath', lambda: CF.run(cand, 4)[0])
     import gaps as GP
     rep['gaps'] = stage('gap register', lambda: dict(register=len(GP.build(cand)), deep=sum(1 for x in GP.deep(cand) if x['kind'] != 'info')))
+    import equation as EQ
+    rep['equation'] = stage('equation write-up (G47)', lambda: EQ.build(cand)[0])
     fn = os.path.join(HERE, 'cloud_runs', f"RUN_{time.strftime('%Y%m%d_%H%M')}_{cand}.json"); json.dump(rep, open(fn, 'w'), indent=1, default=str)
     print('field:', rep['field']['result']); print('gaps:', rep['gaps']['result']); print('report:', fn)

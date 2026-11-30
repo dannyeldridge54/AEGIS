@@ -1231,3 +1231,11 @@ Broken and fixed: (1) wheel.py status crashed on field candidates (no hand-set '
 skipped; (2) a second board instance locked the memory database: one board per process, and the running wheel.py registers itself as module 'wheel' so
 field.py reuses it. status now: E21 PASS, seam all match, registry 94, quiver_mirror 88/14/7. Legacy hand-dialled candidates (fold45, fold45_fibre,
 quiverZ3_PS, quiverZ3_host) marked superseded (kept as history). Repo copy in sync except untracked scratch files.
+
+## C142 — full derivation pass + the equation write-up (G47) (2026-11-30)
+wheel.py run (all stages, no --quick): controls, dP quivers, dimer, thread, every candidate's field, song (78 s), interlace, scanner, compass (78 s), gap register
+- all ok. quiver_mirror 88 IN / 14 EDGE / 7 OUT; gaps 139 + 10 deep = 149.
+equation.py (wheel.py equation; now the last stage of wheel.py run) regenerates theory/UFE_DERIVATION_quiver_mirror.md from the live wheel: frame, geometry,
+scales (M_s 9.44e15, M_PS 7.75e12, alpha^-1 41.3, Vol 6.65e4, m32 2.54e13, H_inf 5.47e11, T_rh 1.86e7, r 4.9e-6, soft scale 6.1e9 GeV), particles, dark wall,
+cosmology (song), the ledger (21 master, 6 assumed, 6 carried, 20 geometry, 24 strings, 4 registry), compass bands, every non-IN lens, the gap count.
+No number in it is typed by hand. G47 closed as a tool (the document regenerates on every run).
