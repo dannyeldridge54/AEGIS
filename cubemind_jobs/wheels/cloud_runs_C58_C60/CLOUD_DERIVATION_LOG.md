@@ -785,3 +785,12 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   visible SU(4): couplings move during inflation; safe only if the thread is static after inflation (record: tau_1 sits at its minimum, V = 0). Light EDGE.
   Volume branch for glueball DM: b = -sqrt(3/8) = -0.612 (not applicable on fold 45 given the above). b for H_BUILD stays the record value -0.074 per PREREG C94.
 - Board, fold 45: 44 IN / 11 EDGE / 1 OUT (U31:hidden_weak).
+
+## C96 (30 Nov 2026) — astrophysics and lab data tied to the wheel
+- Registry (+5, 1 refreshed): theta12 JUNO 207 d (2609.37895) 0.3036 +- 0.0064; K_L -> mu e < 4.7e-12 (E871); alpha-dot/alpha (1.0 +- 1.1)e-18 /yr (Yb+ clocks, 2021);
+  MICROSCOPE eta (-1.5 +- 2.7)e-15; MACRO monopole flux < 1.4e-16; NANOGrav 15yr A = 2.4e-15. DESI DR3: not public yet (search 30 Nov 2026).
+- U4 theta12 now reads the registry (E18 refresh): ring1 TM1 sin^2 theta12 = 0.3182 vs JUNO 2026 -> pull +2.28 -> OUT, board-wide (was +1.03, EDGE).
+  TM1 (|U_e1|^2 = 2/3) is the neutrino-ring ASSUMPTION, not fold-derived; it is now disfavoured at 2.3 sigma. Neutrino mixing must come from the fold (derive-next).
+- New unit U32 (fold observables vs data): K_L -> mu e from M_PS (BR ~ 4.7e-12 (1.9e6/M_PS)^4), alpha drift and EP (static thread -> 0), monopole flux, GW peak of the PS transition.
+- Fold 45 (M_PS 6.3e6): BR(K_L -> mu e) = 3.9e-14 (IN; 120x below the bound; at M_PS = 2e6 it reaches the bound), alpha drift IN, EP IN, monopole flux IN, GW IN (SUSY PS: not first order).
+  Board: 49 IN / 10 EDGE / 2 OUT (theta12, hidden_weak). w1-1-4-6-12d24: 46 / 14 / 1 (theta12). Two candidates now OUT on K_L -> mu e (M_PS too low).
