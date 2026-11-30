@@ -131,7 +131,7 @@ def strings(master, src, branch):
     # dark wall: gravity weighs both walls -> kappa_D fixed by Omega_m (C119)
     if master.get('vD_ratio') is not None:   # C151 (PREREG_C151_DARK_MIRROR): exact quiver copy broken by one number -> the three dilations are strings
         import darkmirror as DM_; _D = DM_.dilations(master['vD_ratio']); master = dict(master, dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'])
-        d.update(dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'])
+        d.update(dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'], dD_h=master['vD_ratio'])
     if 'dD_p' in master:
         R_ = json.load(open(os.path.join(HERE, 'data_registry.json'))); d['kappa_D'] = (R_['omega_m'][0]/R_['omega_b'][0] - 1)/master['dD_p']
     # C140: reheating derived (D1637/D1641): inflaton mass m = 0.866 H_inf (plateau curvature V''/V = 1/4 at rho, 10D), Planck-suppressed decay

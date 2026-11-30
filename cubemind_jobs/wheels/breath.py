@@ -44,7 +44,7 @@ def lenses(P):
     L['lace_photon_eps'] = 0.0 if P['eps'] <= 1e-9 else (1.0 if P['eps'] <= 1e-7 else 2.0)
     # C124 (deviation 3, found by the slit screen): the Higgs lace is resonant when the walls are degenerate: mixing angle theta = lam v v_D / |m_h^2 - m_hD^2 + i m_h G_h|,
     # BR(h -> dark) ~ sin^2 theta (capped at 1/2) plus the non-resonant piece
-    mh = R['m_h'][0]; mhD = mh*P['d_p']; th = P['lam_HD']*246*246*P['d_p']/abs(complex(mh**2 - mhD**2, mh*4.1e-3))
+    mh = R['m_h'][0]; mhD = mh*P.get('d_h', P['d_p']); th = P['lam_HD']*246*246*P.get('d_h', P['d_p'])/abs(complex(mh**2 - mhD**2, mh*4.1e-3))
     br = min(0.5, math.sin(min(th, math.pi/4))**2) + P['lam_HD']**2*(246/mh)**2/(4*math.pi)*1e2
     L['lace_Higgs'] = 0.0 if br <= R['BR_h_inv_95'][0] else 2.0
     # C125 (deviation 4, found by the centre observer): neutrino lace is resonant when the dark neutrino is degenerate with ours (d_nu = 1).
@@ -110,8 +110,8 @@ def run():
     print('  partners and laces:', {s: lace_of(s) for s in SPECIES})
     json.dump(out, open(os.path.join(HERE, 'cloud_runs', 'C119_breath.json'), 'w'), indent=1, default=float)
     return out
-def board_u48(xi_D, dD_p, dD_e, dD_a, kappa_D, eps_D, lamHD, theta2_D, dD_nu=1.0):
-    L, v = lenses(dict(xi=xi_D, d_p=dD_p, d_e=dD_e, d_a=dD_a, kappa=kappa_D, eps=eps_D, lam_HD=lamHD, theta2=theta2_D, d_nu=dD_nu))
+def board_u48(xi_D, dD_p, dD_e, dD_a, kappa_D, eps_D, lamHD, theta2_D, dD_nu=1.0, dD_h=None):   # C151 D1: dark Higgs ratio
+    L, v = lenses(dict(xi=xi_D, d_p=dD_p, d_e=dD_e, d_a=dD_a, kappa=kappa_D, eps=eps_D, lam_HD=lamHD, theta2=theta2_D, d_nu=dD_nu, d_h=dD_h if dD_h else dD_p))
     return {'light_' + k: x for k, x in L.items()}
 if __name__ == '__main__' and len(sys.argv) == 1: run()
 
@@ -124,7 +124,7 @@ def screen(P, v):
     Bv, Tv, av = atom(a*v, me*v, mp*v)
     Bd, Td, ad = atom(a*P['d_a'], me*P['d_e'], mp*P['d_p'])
     # laces (C124, mirror scaling as a probe: dark Higgs mass and vev scale with the dark proton dilation, dark neutrino with the dark electron one)
-    mh, vev, Gh = R['m_h'][0], 246.0, 4.1e-3; mhD = mh*P['d_p']/v*v; mhv = mh*v; vD = vev*P['d_p']
+    mh, vev, Gh = R['m_h'][0], 246.0, 4.1e-3; mhD = mh*P.get('d_h', P['d_p'])/v*v; mhv = mh*v; vD = vev*P.get('d_h', P['d_p'])
     hmix = P['lam_HD']*vev*v*vD/abs(complex(mhv**2 - mhD**2, mhv*Gh))                       # Higgs-dark Higgs mixing angle (resonant at degeneracy)
     mnu, mnuD = 0.05*v, 0.05*P['d_e']/100
     nmix = math.sqrt(P['theta2'])*0.05/max(abs(mnu - mnuD), 1e-6)                            # neutrino-dark neutrino mixing (resonant at degeneracy)

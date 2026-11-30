@@ -1323,3 +1323,10 @@ Dark wall (PREREG_C151_DARK_MIRROR, locked and pushed before computing, commit 7
 - quiver_mirror: host adf9 has one invariant singular point, so its dark wall has no geometric home (gap logged on G27).
 Gates: quiver_mirror 83 -> 89 / 113; quiver_onehost 70 -> 76 / 102. Remaining derived-gate blockers: fermion_model (9 lenses, flavour wall G48/G49), xi_D, beta_calibrated,
 rotation_mechanism, eps_centre, c_H and whitney_flux_ok (mirror only).
+
+## C152 — dark Higgs follows r (deviation D1); how hard the inflaton must favour our side (2026-11-30)
+- PREREG_C151 DEVIATIONS D1 (logged before rerun): U48's Higgs lace took the dark Higgs mass and VEV as m_h d_p, v d_p (fold-era proxy). Now a dark Higgs ratio dD_h = r. Lights unchanged, as stated in advance.
+- Dark radiation of the one-number mirror if the inflaton feeds both copies equally (separate entropy conservation, the D1646 method; dark neutrinos freeze out at 1 MeV x r^(4/3)):
+  control r = 1 reproduces D1646 case A (dN_eff 7.40); r = 1e3 .. 1e5 gives dN_eff 9.6 (dark photons heated by dark e, u, d, gluons after the dark neutrinos leave).
+  With N_eff = 2.99 +- 0.07 (registry), Gamma_D / Gamma_V <= 0.9 %. So the inflaton must couple ~110x more strongly to our dP3 point than to the dark one.
+  BHK/SERAPIS was built as a torus complex-structure modulus; on a723 its location relative to the two points is not derived. xi_D stays chosen; requirement logged on G27.

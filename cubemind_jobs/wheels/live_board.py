@@ -437,7 +437,7 @@ rows = [
  ('U45 LVS closure', E('U45', ['chi', 'Vol', 'W0_m', 'gs_m'], ['xi', 'tau_s', 'Vol_LVS', 'gs_needed', 'tau_s_needed', 'light_LVS_closure', 'light_small_cycle_control'], u45), 'OPEN'),
  ('U46 atoms and light', E('U46', ['thread_static'], list(__import__('particles').board_u46(1.0)), __import__('particles').board_u46), 'OPEN'),
  ('U47 unfolding lattice', E('U47', ['thread_static'], list(__import__('particles').board_u47(1.0)), __import__('particles').board_u47), 'OPEN'),
- ('U48 dark wall (breathing cell)', E('U48', ['xi_D', 'dD_p', 'dD_e', 'dD_a', 'kappa_D', 'eps_D', 'lamHD', 'theta2_D', 'dD_nu'], list(__import__('breath').board_u48(0.2, 1, 10, 1, 5.36, 1e-12, 1e-3, 1e-6)), __import__('breath').board_u48), 'OPEN'),
+ ('U48 dark wall (breathing cell)', E('U48', ['xi_D', 'dD_p', 'dD_e', 'dD_a', 'kappa_D', 'eps_D', 'lamHD', 'theta2_D', 'dD_nu', 'dD_h'], list(__import__('breath').board_u48(0.2, 1, 10, 1, 5.36, 1e-12, 1e-3, 1e-6)), __import__('breath').board_u48), 'OPEN'),
  ('U49 cosmic chronometers', E('U49', ['w0_thread', 'wa_thread'], ['chi2_CC_thread', 'chi2_CC_LCDM', 'chi2_CC_thread_Planck_h', 'h_CC_thread', 'h_CC_LCDM', 'light_chronometers'], __import__('chronometer').u49), 'OPEN'),
  ('U50 sound: CMB acoustic scale + DESI DR2 BAO', E('U50', ['w0_thread', 'wa_thread'], ['chi2_sound_thread', 'chi2_sound_LCDM', 'h_sound_thread', 'h_sound_LCDM', 'light_sound'], __import__('sound').u50), 'OPEN'),
  ('U51 growth and G drift', E('U51', ['w0_thread', 'wa_thread'], ['chi2_growth', 'pull_G_drift', 'light_growth', 'light_G_drift'], __import__('interlace').u51), 'OPEN'),

@@ -33,3 +33,25 @@ if __name__ == '__main__':
     print('control', control())
     for r in (1, 10, 100, 1e3, 1e4, 1e5, 1e6):
         D = dilations(r); s = 5.3e7/((D['d_a']*D['d_e'])**2*D['d_p']); print(f"r {r:8.0e}  d_e {D['d_e']:.3g} d_a {D['d_a']:.3f} d_p {D['d_p']:.3g}  Lambda_D {D['Lambda_dark']:.3g}  sigma/m ~ {s:.3g} cm2/g")
+
+# C152: dark radiation of the one-number mirror if the inflaton feeds both copies (separate entropy conservation, D1646 method)
+DOF = [('gamma', 0, 2, 1), ('gluon', 'LQCD', 16, 1), ('e', 0.000511, 4, 7/8), ('mu', 0.1057, 4, 7/8), ('tau', 1.777, 4, 7/8),
+       ('u', MQ['u'], 12, 7/8), ('d', MQ['d'], 12, 7/8), ('s', MQ['s'], 12, 7/8), ('c', MQ['c'], 12, 7/8), ('b', MQ['b'], 12, 7/8)]
+def g_plasma(T, r):
+    """dark photon-plasma entropy dof at dark temperature T (dark neutrinos excluded); dark hadrons after confinement neglected (heavy)"""
+    D = dilations(r); g = 0.0
+    for _, m, n, f in DOF:
+        if m == 'LQCD': m = D['Lambda_dark']
+        if m == 0 or T > m*r if m not in (D['Lambda_dark'],) else T > m: g += n*f
+    return g
+def dark_radiation(r, branching=1.0):
+    """branching = Gamma_D / Gamma_V (energy split at reheating, same g on both sides by the copy symmetry)"""
+    Tdec = 1e-3*r**(4/3)                       # dark weak freeze-out: G_F,D = G_F / r^2 -> T_dec x r^(4/3) (visible 1 MeV)
+    gp = g_plasma(Tdec, r); y_over_x = (2/gp)**(1/3)
+    x_sym = (3.909/(2 + 5.25*y_over_x**3))**(1/3)   # dark entropy today = visible (symmetric start)
+    x = x_sym*branching**0.25; y = x*y_over_x
+    return dict(T_dec_GeV=Tdec, g_plasma=gp, xi_today=x, dNeff=(8/7)*(11/4)**(4/3)*(x**4 + 2.625*y**4))
+def branching_max(r, dN_max):
+    from scipy.optimize import brentq
+    f = lambda lb: dark_radiation(r, 10**lb)['dNeff'] - dN_max
+    return 10**brentq(f, -12, 0) if f(0) > 0 else 1.0
