@@ -1,0 +1,25 @@
+[
+ {
+  "hash": "084cfcc067e4",
+  "O7": "x2",
+  "model": "U4@D1 x Sp(1)L@D6 x Sp(1)R@D7",
+  "budget": 57.07,
+  "room": 59.0,
+  "d7_tadpole": false,
+  "W_O7_even": true,
+  "n_L": -3.0,
+  "n_R": 3.0,
+  "I_AW_F0": 0.0,
+  "whitney_flux": [
+   -0.0,
+   1.0
+  ],
+  "anomaly_free_with_FW": true,
+  "BC_meet": false,
+  "BC_2g2": null,
+  "I_S": -0.0,
+  "I_A_sixes": -0.0,
+  "degrees": null,
+  "ALL": false
+ }
+]

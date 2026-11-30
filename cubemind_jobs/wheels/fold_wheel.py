@@ -31,7 +31,9 @@ class FoldWheel:
         config.enable_experimental_features()
         self.cy = Polytope(coords).dual().triangulate().get_cy()
         self.K = np.array(self.cy.intersection_numbers(in_basis=False, format='dense')); self.c2 = np.array(self.cy.second_chern_class(in_basis=False))
-        self.n = self.K.shape[0]; self.o7 = o7_ray; self.CL = dict(clusters); self.pair = pair; self.h11m = h11_minus
+        self.n = self.K.shape[0]; self.o7 = o7_ray; self.CL = dict(clusters); self.h11m = h11_minus
+        # C72: pairing per cluster ray (dict ray -> tuple of copy pairs; () = sigma-fixed copies); a tuple keeps the old global behaviour
+        self.pair_of = {r: (pair[r] if isinstance(pair, dict) else pair) for r in self.CL}; self.pair = pair if not isinstance(pair, dict) else None
         self.bulk = 0.39*(h21_minus + 1) if h21_minus is not None else 0.0   # tadpole-conjecture style estimate (C56); 0 if h21_- unknown
         self._build_ring()
 
@@ -52,7 +54,7 @@ class FoldWheel:
         sig = list(range(m))
         for x, (r, k) in enumerate(lab):
             if k >= 0:
-                for a, b in self.pair:
+                for a, b in self.pair_of[r]:
                     if k == a: sig[x] = lab.index((r, b))
                     if k == b: sig[x] = lab.index((r, a))
         S = np.zeros((m, m)); S[sig, range(m)] = 1
@@ -61,13 +63,19 @@ class FoldWheel:
         self.basis = list(self.cy.divisor_basis())
         self.cop = {(r, k): lab.index((r, k)) for r, nc in self.CL.items() for k in range(nc)}
         self.prime = [x for x in range(m) if lab[x][0] != 0]
-        ev_blow = [self.I[self.cop[(r, a)]] + self.I[self.cop[(r, b)]] for r in self.CL for a, b in self.pair]
-        self.odd_half = [0.5*(self.I[self.cop[(r, a)]] - self.I[self.cop[(r, b)]]) for r in self.CL for a, b in self.pair]
+        ev_blow = [self.I[self.cop[(r, a)]] + self.I[self.cop[(r, b)]] for r in self.CL for a, b in self.pair_of[r]] + [self.I[self.cop[(r, q)]] for r in self.CL if not self.pair_of[r] for q in range(self.CL[r])]
+        self.odd_half = [0.5*(self.I[self.cop[(r, a)]] - self.I[self.cop[(r, b)]]) for r in self.CL for a, b in self.pair_of[r]]
         self.GJ = np.vstack([P[self.basis], np.array(ev_blow)]) if ev_blow else P[self.basis]
         self.curves = [(i, j) for i, j in itertools.combinations(self.prime, 2) if np.any(np.abs(Ke[i, j]) > 1e-9)]
         self.CURVE_ROWS = np.array([self.GJ @ Ke[i, j] for i, j in self.curves])
         self.O = lab.index((self.o7, -1))
-        rays = np.array(self.cy.toric_kahler_cone().rays()); self.Jgen = (P[self.basis].T @ rays.T).T   # toric cone generators (prefilter only)
+        # C76: toric cone generators (prefilter only) built lazily -- dualize() hangs at large h11 and stage 3 never needs them
+
+    @property
+    def Jgen(self):
+        if not hasattr(self, '_Jgen'):
+            rays = np.array(self.cy.toric_kahler_cone().rays()); self._Jgen = (self.P[self.basis].T @ rays.T).T
+        return self._Jgen
 
     # ---------- guardrails ----------
     def guardrails(self):

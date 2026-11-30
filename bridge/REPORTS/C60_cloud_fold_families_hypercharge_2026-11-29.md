@@ -88,3 +88,12 @@ Next hypercharge routes: Pati–Salam / flipped SU(5) on D4/D7 (2 + 1 split); U(
   - Families IN (8.35 / 85); Pati–Salam 216 on the copies, plus 14 on big divisors (U4@D7, Sp(1)@D22, Sp(1)@D13, 62.85 / 85).
   - **PS -> SM breaking OUT:** D7∩D13 is one irreducible elliptic curve (toric face rule = adjunction), so a degree -3 bundle carries no vector-like pair. The only reducible placement fails parity (n_L odd forces n_R even).
 - **Cross-fold finding:** on both folds the SM is blocked by the same thing, no vector-like (4,1,2) on the curve that carries the families. Next candidates: a fold whose U(4)–SU(2)_R curve is reducible with odd/odd parity, or genus >= 2.
+
+## C72–C76 (30 Nov 2026, overnight) — library closed at stage 3/4 for Pati–Salam U(4) x Sp(1)_L x Sp(1)_R
+- C72: per-cluster pairing in fold_wheel (seam 9/9). First stage-3 pass: 084cfcc067e4, U(4)@D1 x Sp(1)L@D6 x Sp(1)R@D7, genus-2 breaking curve, 3 families, budget 57.07 / 59.
+- Stage 4 on it: **FAIL**. D7 tadpole (8 D_O7 - 8 D1 not effective, already for U(4) alone) and no Higgs (D6, D7 do not meet). C73: no Sp(1)_L choice fixes it.
+- C74/C76: the tadpole and B-C meet gates moved ahead of the flux search; cone dualize hang fixed (lazy). All 9 remaining folds: PASS3 none.
+  Only a331 (6 breaking curves) and d730 (1) reach the flux search; both fail I_S = 0 with n_R = 3 within |c| <= 2.
+- **Verdict:** across the C52 stage-2 list, no fold carries PS -> SM breaking with D7 tadpole and a Higgs bidoublet. The wall is the D7 tadpole plus the D3 room.
+- Open levers: (1) flux range |c| > 2 on a331/d730 (unlikely: raises the budget); (2) folds that failed stage 2 under the older single-pairing rule, re-screened with per-cluster pairing; (3) U(2)_R or SU(2)_R from a U(1)-extended stack instead of Sp(1)_R; (4) non-perturbative (F-theory, E-type) visible sectors, outside the perturbative IIB battery.
+- Protocol E19: gates that depend only on stack placement (D7 tadpole, Higgs curve meet) run before any flux enumeration.

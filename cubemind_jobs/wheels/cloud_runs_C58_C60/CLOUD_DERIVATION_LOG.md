@@ -702,3 +702,33 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   - U(2)_R instead gives an even n_R (C65), so it cannot give 3.
   - Hence **PS breaking on a reducible A–C curve is closed for every fold whose d_k come out half-integral**, which is all four leads (0 integer cases in about 1.2M candidates, C67b/C68).
 - Still open in the library: the 8 folds with fixed copies or mixed copy counts (C67 skip list), and genus >= 2 irreducible A–C curves (none among the leads).
+
+## C72–C73 (30 Nov 2026, overnight) — per-cluster pairing stage 3 on 9 folds; first stage-3 pass; stage 4 fails on the D7 tadpole
+- C72: fold_wheel takes per-ray pairing (swap / sigma-fixed copies); seam 9/9. Stage 3 on 9 folds (timeout 1500 s each):
+  084c PASS3; 4fce, c633, d730 no pass; 41fe, 89c9 killed (memory); 9b83, a331, a611 timeout.
+- 084cfcc067e4 (O7 = x2, room 59, bulk 5.07): U(4)@D1 x Sp(1)_L@D6 x Sp(1)_R@D7, A-C one irreducible genus-2 curve (vector-like (4,1,2) allowed by RR),
+  n_L = -3, n_R = +3, I_S = 0, D-term in curve cone, budget 57.07 / 59. Whitney flux cancels I_AW (cost 0). Anomaly-free.
+- Stage 4 (c72_stage4.py): FAIL. D7 tadpole: 8 D_O7 - 8 D1 is NOT effective (U(4) on D1 alone overshoots); B-C (D6-D7) do not meet (no Higgs bidoublet).
+- C73 scan over every spin Sp(1)_L choice: tadpole fails for all (it fails for U(4)@D1 alone). Fold 084c closed for this A-C pair.
+- Lesson -> protocol: the D7 tadpole and the B-C Higgs meet depend only on (A,B,C), so they gate BEFORE the flux search (C74).
+- Bug fixed: C72 wrote every fold to the same JSON (only the last survived); now one file per fold.
+
+## C74–C76 (30 Nov 2026, overnight) — tadpole-gated stage 3 closes the 9 remaining folds
+- C74 (c74_stage3.py): D7 tadpole for U(4)@A alone, then (A,C), then (A,B,C) with B-C meeting (Higgs bidoublet), all before the flux search.
+- C76: fold_wheel builds the toric Kahler-cone generators lazily (cytools dualize() hung at large h11 on 9b83/a331/a611; stage 3 never uses them). Seam c64_validate: all match True.
+- Results (full Jacobian h21-, no optimistic inputs):
+  | fold | O7 | A with tadpole OK | (A,B,C) tadpole + B-C meet | breaking curve | PASS3 |
+  |---|---|---|---|---|---|
+  | 084c | x2 | 0 | - | - | no |
+  | 41fe | x1 | 1 | 0 | - | no |
+  | 4fce | x0 | 17 | 0 | - | no |
+  | 89c9 | x0 | 0 | - | - | no |
+  | 9b83 | x0 | 0 | - | - | no |
+  | a331 | x4 | 28 | 22 | 6 (B ok for Sp(1)_R: 48) | no: no I_S = 0, n_R = 3 flux in |c| <= 2 |
+  | a611 | x0 | 0 | - | - | no |
+  | c633 | x0 | 12 | 0 | - | no |
+  | d730 | x1 | 23 | 19 | 1 (B ok: 8) | no: no I_S = 0, n_R = 3 flux in |c| <= 2 |
+- Verdict: no fold in the C52 stage-2 list hosts PS U(4) x Sp(1)_L x Sp(1)_R with SM breaking, D7 tadpole and a Higgs bidoublet.
+  The wall is the D7 tadpole (8 D_O7 cannot absorb a U(4) on a divisor big enough to carry the breaking curve) together with the D3 room.
+- Search limit (not structural): flux coefficients |c| <= 2 on a331 and d730. Larger |c| raises -F^2 and the budget, so a pass there is unlikely but not excluded.
+- c_H wheel not run: it was conditional on a stage-4 survivor.

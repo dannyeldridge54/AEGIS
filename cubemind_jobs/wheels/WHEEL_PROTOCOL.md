@@ -53,3 +53,6 @@ A new fold is read only after its own orientifold battery (C53-style) supplies o
 ## Derive-next list (from C55 valleys, exactly flat at rest; C62 zoom-out confirms)
 omega'_S (dilaton shift), mu/M_S (Higgs mu-term), phi_dil (dilaton share of f_vis), T_rh (reheating), eps_centre (centring) — the data cannot fix these;
 the theory must. Near-flat: (m3/2, delta) valley. Tilt valley: chi/Vol fixed by n_s.
+
+E19 (C74). Placement gates before flux: any light that depends only on which divisors carry the stacks (D7 tadpole, Higgs-curve meet, spin) runs before the flux enumeration. C72 found a stage-3 "pass" that the tadpole killed at stage 4.
+E20 (C76). Expensive geometry is lazy: build cone generators etc. only when a light reads them (cytools dualize hung at large h11).
