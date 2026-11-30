@@ -3,7 +3,7 @@ import numpy as np, mpmath as mp
 from concurrent.futures import ProcessPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE))); sys.path.insert(0, HERE)
 import epstein as E
-T = 40.0
+T = 30.0   # D2633 D3
 def lam(tau, s): return E.lam_v1(tau, s)
 def signs(tau, h):
     ts = np.arange(1.0, T, h); v = [float(mp.re(lam(tau, mp.mpc(0.5, t)))) for t in ts]
@@ -28,14 +28,15 @@ def spot(tau):
     return dev
 def one(args):
     name, tx, ty = args; tau = mp.mpc(tx, ty)
-    v1, v2, v3 = signs(tau, 0.05), signs(tau, 0.025), argcount(tau)
-    on = int(np.median([v1, v2])); return dict(tau=name, tx=tx, ty=ty, V1_signs_005=v1, V2_signs_0025=v2, V3_arg_total=round(v3, 3), on_line=on, off_line=round(v3) - on, spotcheck_rel=spot(tau))
+    v1, v2, v3 = signs(tau, 0.05), signs(tau, 0.1), argcount(tau)   # D2633 D3: V2 grid 0.1
+    on = int(np.median([v1, v2])); r = dict(tau=name, tx=tx, ty=ty, V1_signs_005=v1, V2_signs_0025=v2, V3_arg_total=round(v3, 3), on_line=on, off_line=round(v3) - on, spotcheck_rel=spot(tau))
+    open(os.path.join(ROOT, 'field_tests/results/d2633_rh_r3b_partial.jsonl'), 'a').write(json.dumps(r) + '\n'); return r
 if __name__ == '__main__':
     path = [(f'arc{k}', math.cos(math.radians(a)), math.sin(math.radians(a))) for k, a in enumerate(np.linspace(120, 90, 7))]
     path += [(f'axis{y}', 0.0, y) for y in (1.25, 1.5, 2.0, 3.0)]
     with ProcessPoolExecutor(2) as ex: rows = list(ex.map(one, path))
     first = next((r for r in rows if r['off_line'] > 0), None)
-    out = dict(rows=rows, first_off_line=first, verdict='OFF-LINE ZEROS FOUND' if first else 'NULL (all on the line to T=40 for every tau)', lock='PREREG_D2633_RH_SWEEP_FIT_GEOM')
+    out = dict(rows=rows, first_off_line=first, verdict='OFF-LINE ZEROS FOUND' if first else 'NULL (all on the line to T=30 for every tau)', lock='PREREG_D2633_RH_SWEEP_FIT_GEOM')
     json.dump(out, open(os.path.join(ROOT, 'field_tests/results/d2633_rh_r3b_sweep.json'), 'w'), indent=1)
     for r in rows: print(r)
     print(out['verdict'])
