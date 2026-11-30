@@ -76,7 +76,7 @@ def strings(master, src, branch):
     else: r = master.get('r', 4.0e-4)
     H = math.sqrt(math.pi**2*2.1e-9*r/2)*MP; d.update(r_infl=r, H_INF=H)
     # W0 -> m32 (one thread); soft masses follow from m32 in the lenses
-    gs = master.get('g_s', 0.38); W0 = master.get('W0', 10.0); d['m32'] = math.sqrt(gs/(8*math.pi))*W0*MP/Vol; d['W0'] = W0
+    gs = master.get('g_s', 0.38); W0 = master.get('W0', 10.0); d['m32'] = math.sqrt(gs/(8*math.pi))*W0*MP/Vol; d['W0'] = W0; d['W0_m'] = W0; d['gs_m'] = gs
     d['seq_power'] = master.get('p', 1.0); d['visible_p'] = master.get('p', 1.0)
     # chi_eff: the global geometry's own value (no longer a free dial)
     d['chi'] = src.get('chi_geom', master.get('chi', 24.0))

@@ -501,9 +501,11 @@
     "U42:b_tau",
     "U42:CKM",
     "U42:nu_split",
-    "U42:PMNS"
+    "U42:PMNS",
+    "U45:LVS_closure",
+    "U45:small_cycle_control"
    ],
-   "why": "quiver-only lenses"
+   "why": "quiver-only lenses; U45 standard-LVS closure does not apply to the fibre branch (its volume is set by fibre inflation, U37)"
   }
  },
  "dial_roles": {
@@ -735,6 +737,85 @@
   "fermion_model": {
    "role": "master",
    "note": "Yukawa structure choice"
+  },
+  "W0_m": {
+   "role": "string"
+  },
+  "gs_m": {
+   "role": "string"
   }
+ },
+ "scan_lanes": {
+  "1 strings/geometry": [
+   "U25",
+   "U26",
+   "U27",
+   "U30",
+   "U31",
+   "U35",
+   "U36",
+   "U5",
+   "U5h",
+   "U6",
+   "U7",
+   "U8",
+   "U45"
+  ],
+  "2 inflation": [
+   "U1",
+   "U3",
+   "U4",
+   "U37",
+   "U39"
+  ],
+  "3 reheating/moduli": [
+   "U9",
+   "U9w",
+   "U10a",
+   "U10b",
+   "U10c",
+   "U10",
+   "U24",
+   "U29"
+  ],
+  "4 PS breaking": [
+   "U28",
+   "U32",
+   "U40"
+  ],
+  "5 particles/Higgs/SUSY": [
+   "U12",
+   "U12h",
+   "U12t",
+   "U13",
+   "U13w0",
+   "U13s",
+   "U13w",
+   "U14",
+   "U23",
+   "U38",
+   "U20",
+   "U43"
+  ],
+  "6 flavour": [
+   "U16",
+   "U34",
+   "U42",
+   "U41"
+  ],
+  "7 dark sector": [
+   "U15",
+   "U22",
+   "U17",
+   "U33"
+  ],
+  "8 baryogenesis": [
+   "U11"
+  ],
+  "9 BBN/CMB/late": [
+   "U19",
+   "U44",
+   "U18"
+  ]
  }
 }

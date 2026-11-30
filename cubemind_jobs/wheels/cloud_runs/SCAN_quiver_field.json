@@ -1,0 +1,1446 @@
+{
+ "candidate": "quiver_field",
+ "gaps": {
+  "open_lenses": {
+   "U32:monopole_flux": "OUT",
+   "U36:birefringence": "EDGE",
+   "U36:W0_explicit": "EDGE",
+   "U36:matter_asymmetry": "EDGE",
+   "U38:radiative_EWSB": "EDGE",
+   "U39:r_prediction": "EDGE",
+   "U40:nu_inverse": "EDGE",
+   "U40:mono_r": "EDGE",
+   "U43:neutron_lifetime_beam": "EDGE",
+   "U44:BBN_elements_Li7H": "OUT",
+   "U44:dark_energy_Omega_Lambda": "EDGE",
+   "U45:LVS_closure": "OUT",
+   "U45:small_cycle_control": "EDGE",
+   "U42:up_masses": "OUT",
+   "U42:down_masses": "OUT",
+   "U42:lepton_masses": "OUT",
+   "U42:CKM": "OUT",
+   "U42:nu_split": "EDGE",
+   "U42:PMNS": "OUT",
+   "U41:axion_DM": "OUT",
+   "U41:leptogenesis": "EDGE",
+   "U29:breaking_during_inflation": "EDGE",
+   "U28:monopoles": "EDGE",
+   "U4:running": "EDGE",
+   "U4:Yp": "EDGE",
+   "U24:Neff": "EDGE",
+   "U22:hidden_EFT": "EDGE",
+   "U18:PantheonP": "EDGE",
+   "U18:Union3": "EDGE",
+   "U18:DESY5": "EDGE",
+   "U19:Yp19": "EDGE"
+  },
+  "uncaught_data": [
+   "alpha_s_lattice",
+   "delta_CP",
+   "proton_e_pi0_90",
+   "DESI_w0wa_PantheonP",
+   "DESI_w0wa_Union3",
+   "DESI_w0wa_DESY5",
+   "NANOGrav_A_GWB",
+   "eta_B",
+   "m_tau_over_m_mu"
+  ],
+  "hardcoded_data": [
+   "N_eff",
+   "m_bb_90",
+   "gluino_lower",
+   "wino_lower"
+  ],
+  "unread_strings": [
+   "visible_budget"
+  ],
+  "floating_lenses": [
+   "U18"
+  ],
+  "unplaced_units": []
+ },
+ "sweep_in": [
+  {
+   "lane": "1 strings/geometry",
+   "counts": {
+    "IN": 16,
+    "EDGE": 4,
+    "OUT": 1
+   },
+   "new_OUT": [
+    "U45:LVS_closure"
+   ]
+  },
+  {
+   "lane": "2 inflation",
+   "counts": {
+    "IN": 26,
+    "EDGE": 7,
+    "OUT": 1
+   },
+   "new_OUT": []
+  },
+  {
+   "lane": "3 reheating/moduli",
+   "counts": {
+    "IN": 28,
+    "EDGE": 9,
+    "OUT": 1
+   },
+   "new_OUT": []
+  },
+  {
+   "lane": "4 PS breaking",
+   "counts": {
+    "IN": 33,
+    "EDGE": 12,
+    "OUT": 2
+   },
+   "new_OUT": [
+    "U32:monopole_flux"
+   ]
+  },
+  {
+   "lane": "5 particles/Higgs/SUSY",
+   "counts": {
+    "IN": 49,
+    "EDGE": 14,
+    "OUT": 2
+   },
+   "new_OUT": []
+  },
+  {
+   "lane": "6 flavour",
+   "counts": {
+    "IN": 54,
+    "EDGE": 16,
+    "OUT": 8
+   },
+   "new_OUT": [
+    "U42:up_masses",
+    "U42:down_masses",
+    "U42:lepton_masses",
+    "U42:CKM",
+    "U42:PMNS",
+    "U41:axion_DM"
+   ]
+  },
+  {
+   "lane": "7 dark sector",
+   "counts": {
+    "IN": 55,
+    "EDGE": 17,
+    "OUT": 8
+   },
+   "new_OUT": []
+  },
+  {
+   "lane": "8 baryogenesis",
+   "counts": {
+    "IN": 55,
+    "EDGE": 17,
+    "OUT": 8
+   },
+   "new_OUT": []
+  },
+  {
+   "lane": "9 BBN/CMB/late",
+   "counts": {
+    "IN": 63,
+    "EDGE": 22,
+    "OUT": 9
+   },
+   "new_OUT": [
+    "U44:BBN_elements_Li7H"
+   ]
+  }
+ ],
+ "cups": {
+  "rho_w": {
+   "role": "assumption",
+   "v0": -0.85,
+   "flips": [
+    "U18:DESY5",
+    "U18:PantheonP",
+    "U18:Union3"
+   ],
+   "wave": [
+    "U18"
+   ],
+   "best_score": 220,
+   "reservoir": [
+    -1.7,
+    -1.7
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "U18:DESY5",
+    "U18:PantheonP",
+    "U18:Union3"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "cS": {
+   "role": "assumption",
+   "v0": 0.0,
+   "flips": [],
+   "wave": [
+    "U13w"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [
+     "Vol",
+     "alpha_G_inv",
+     "m32",
+     "seq_power"
+    ],
+    "registry": [
+     "wino_target_lo"
+    ]
+   }
+  },
+  "c_tree": {
+   "role": "assumption",
+   "v0": 0.0,
+   "flips": [],
+   "wave": [
+    "U13w"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [
+     "Vol",
+     "alpha_G_inv",
+     "m32",
+     "seq_power"
+    ],
+    "registry": [
+     "wino_target_lo"
+    ]
+   }
+  },
+  "hidden_curlyF0": {
+   "role": "assumption",
+   "v0": 1.0,
+   "flips": [],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "c_H": {
+   "role": "assumption",
+   "v0": 0.0,
+   "flips": [
+    "U29:breaking_during_inflation"
+   ],
+   "wave": [],
+   "best_score": 228,
+   "reservoir": [
+    0.5,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "U29:breaking_during_inflation"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "beta_c_gamma": {
+   "role": "assumption",
+   "v0": 1.0,
+   "flips": [],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "beta_calibrated": {
+   "role": "assumption",
+   "v0": 0.0,
+   "flips": [
+    "U36:birefringence"
+   ],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    0.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "U36:birefringence"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "rotation_mechanism": {
+   "role": "assumption",
+   "v0": 0.0,
+   "flips": [
+    "U36:matter_asymmetry"
+   ],
+   "wave": [],
+   "best_score": 228,
+   "reservoir": [
+    0.5,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "U36:matter_asymmetry"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "MR_mechanism": {
+   "role": "assumption",
+   "v0": 0.0,
+   "flips": [],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "thread_static": {
+   "role": "assumption",
+   "v0": 1.0,
+   "flips": [
+    "U32:EP",
+    "U32:alpha_drift"
+   ],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.5,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "U32:EP",
+    "U32:alpha_drift"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "kin_mix_tree_zero": {
+   "role": "assumption",
+   "v0": 0.0,
+   "flips": [],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "w0_thread": {
+   "role": "inherited",
+   "v0": -0.789,
+   "flips": [
+    "U18:DESY5",
+    "U18:PantheonP",
+    "U18:Union3"
+   ],
+   "wave": [
+    "U18"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    -0.789,
+    -0.789
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "U18:DESY5",
+    "U18:PantheonP",
+    "U18:Union3"
+   ],
+   "wall_high": [
+    "U18:DESY5",
+    "U18:PantheonP",
+    "U18:Union3"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "wa_thread": {
+   "role": "inherited",
+   "v0": -0.355,
+   "flips": [
+    "U18:DESY5",
+    "U18:PantheonP",
+    "U18:Union3"
+   ],
+   "wave": [
+    "U18"
+   ],
+   "best_score": 220,
+   "reservoir": [
+    -0.71,
+    -0.71
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "U18:DESY5",
+    "U18:PantheonP",
+    "U18:Union3"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "psi_massive": {
+   "role": "inherited",
+   "v0": 1.0,
+   "flips": [
+    "U24:Neff"
+   ],
+   "wave": [
+    "U24"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    0.5,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "U24:Neff"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "fam_cost_bifund": {
+   "role": "inherited",
+   "v0": 3.5,
+   "flips": [],
+   "wave": [
+    "U27"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    0.0035,
+    3500.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [
+     "Y_massless_clean",
+     "d7_tadpole_eff",
+     "fS_fold_over_v6",
+     "fold_h21m",
+     "fold_room_whitney",
+     "ps_vectorlike"
+    ],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "fam_cost_clean": {
+   "role": "inherited",
+   "v0": 3.0,
+   "flips": [],
+   "wave": [
+    "U27"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    0.003,
+    3000.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [
+     "Y_massless_clean",
+     "d7_tadpole_eff",
+     "fS_fold_over_v6",
+     "fold_h21m",
+     "fold_room_whitney",
+     "ps_vectorlike"
+    ],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "fw_visible": {
+   "role": "inherited",
+   "v0": 1.0,
+   "flips": [],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "whitney_flux_ok": {
+   "role": "inherited",
+   "v0": 1.0,
+   "flips": [
+    "U26:FW"
+   ],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.5,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "U26:FW"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "hidden_clean_n": {
+   "role": "inherited",
+   "v0": 0.0,
+   "flips": [],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "soft_corr_sign": {
+   "role": "inherited",
+   "v0": 1.0,
+   "flips": [],
+   "wave": [
+    "U38"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [
+     "visible_local"
+    ],
+    "strings": [
+     "Vol",
+     "m32",
+     "seq_power"
+    ],
+    "registry": []
+   }
+  },
+  "strings_scale": {
+   "role": "inherited",
+   "v0": 2,
+   "flips": [],
+   "wave": [
+    "U36"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    0.002,
+    2000.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [
+     "N_O3",
+     "bulk_min"
+    ],
+    "strings": [
+     "M_PS",
+     "Vol",
+     "W0_explicit",
+     "room_left"
+    ],
+    "registry": []
+   }
+  },
+  "dark_abund_lo": {
+   "role": "inherited",
+   "v0": 0.0,
+   "flips": [],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "dark_abund_hi": {
+   "role": "inherited",
+   "v0": 0.0,
+   "flips": [
+    "CRASH:ZeroDivisionError"
+   ],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    0.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "CRASH:ZeroDivisionError"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "ps_first_order": {
+   "role": "inherited",
+   "v0": 0.0,
+   "flips": [
+    "U32:GW_PS"
+   ],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    0.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "U32:GW_PS"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "hidden_tau_max": {
+   "role": "inherited",
+   "v0": -1.0,
+   "flips": [],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    -2.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [],
+   "wall_high": [],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "yt_hi": {
+   "role": "inherited",
+   "v0": 0.55,
+   "flips": [
+    "U12h:higgs_tanb",
+    "U12t:ewsb",
+    "U13w:wino"
+   ],
+   "wave": [
+    "U12h",
+    "U12t",
+    "U13w"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    0.55,
+    0.9780536755214077
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "U12h:higgs_tanb"
+   ],
+   "wall_high": [
+    "U12t:ewsb",
+    "U13w:wino"
+   ],
+   "reach": {
+    "geometry": [
+     "NY_d",
+     "NY_u"
+    ],
+    "strings": [
+     "Vol",
+     "alpha_G_inv",
+     "m32",
+     "seq_power"
+    ],
+    "registry": [
+     "wino_target_lo"
+    ]
+   }
+  },
+  "T_rh": {
+   "role": "master",
+   "v0": 894000000.0,
+   "flips": [],
+   "wave": [
+    "U24"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    894000.0,
+    894000000000.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "eps_centre": {
+   "role": "master",
+   "v0": 0.0,
+   "flips": [
+    "U6:centring"
+   ],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    0.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "U6:centring"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "mu_ratio": {
+   "role": "master",
+   "v0": 1.0898,
+   "flips": [],
+   "wave": [
+    "U12t",
+    "U13w"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    0.0010898000000000001,
+    1089.8000000000002
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [
+     "NY_d",
+     "NY_u"
+    ],
+    "strings": [
+     "Vol",
+     "alpha_G_inv",
+     "m32",
+     "seq_power"
+    ],
+    "registry": [
+     "wino_target_lo"
+    ]
+   }
+  },
+  "mu_sign": {
+   "role": "master",
+   "v0": -1.0,
+   "flips": [],
+   "wave": [
+    "U13w"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    -2.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [],
+   "wall_high": [],
+   "reach": {
+    "geometry": [],
+    "strings": [
+     "Vol",
+     "alpha_G_inv",
+     "m32",
+     "seq_power"
+    ],
+    "registry": [
+     "wino_target_lo"
+    ]
+   }
+  },
+  "theta_a": {
+   "role": "master",
+   "v0": 0.0,
+   "flips": [
+    "U44:dark_matter_Omega_c_h2_from_the_field"
+   ],
+   "wave": [
+    "U41"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    0.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "U44:dark_matter_Omega_c_h2_from_the_field"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [
+     "H_INF",
+     "M_PS",
+     "M_s_in"
+    ],
+    "registry": []
+   }
+  },
+  "tanb_in": {
+   "role": "master",
+   "v0": 1.0,
+   "flips": [],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "beta_dtheta": {
+   "role": "master",
+   "v0": 0.0,
+   "flips": [],
+   "wave": [
+    "U36"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [
+     "N_O3",
+     "bulk_min"
+    ],
+    "strings": [
+     "M_PS",
+     "Vol",
+     "W0_explicit",
+     "room_left"
+    ],
+    "registry": []
+   }
+  },
+  "fermion_model": {
+   "role": "master",
+   "v0": 2.0,
+   "flips": [
+    "U42:CKM",
+    "U42:PMNS",
+    "U42:b_tau",
+    "U42:down_masses",
+    "U42:fcontrol",
+    "U42:lepton_masses",
+    "U42:nu_split",
+    "U42:up_masses"
+   ],
+   "wave": [
+    "U42"
+   ],
+   "best_score": 180,
+   "reservoir": [
+    0.002,
+    2000.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "r": {
+   "role": "master",
+   "v0": 0.0004,
+   "flips": [
+    "U24:Neff",
+    "U28:monopoles"
+   ],
+   "wave": [
+    "U10",
+    "U10a",
+    "U10b",
+    "U19",
+    "U24",
+    "U28",
+    "U29",
+    "U39"
+   ],
+   "best_score": 204,
+   "reservoir": [
+    4.0000000000000003e-07,
+    7.113117640155692e-05
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "U28:monopoles",
+    "U32:monopole_flux",
+    "U40:mono_r"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [
+     "H_INF",
+     "M_PS",
+     "Vol",
+     "dN_base",
+     "d_a4_aL",
+     "m32",
+     "r_infl",
+     "visible_p"
+    ],
+    "registry": []
+   }
+  },
+  "W0": {
+   "role": "master",
+   "v0": 10.0,
+   "flips": [
+    "U19:Yp19",
+    "U24:Neff"
+   ],
+   "wave": [
+    "U10",
+    "U10a",
+    "U10b",
+    "U12h",
+    "U12t",
+    "U13",
+    "U13s",
+    "U13w",
+    "U13w0",
+    "U19",
+    "U22",
+    "U23",
+    "U24",
+    "U38",
+    "U40",
+    "U45",
+    "U5",
+    "U6",
+    "U7",
+    "U9"
+   ],
+   "best_score": 228,
+   "reservoir": [
+    5.623413251903491,
+    100.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "U19:Yp19",
+    "U24:Neff",
+    "U40:nu_inverse"
+   ],
+   "wall_high": [
+    "U38:soft_scale",
+    "U40:nu_inverse"
+   ],
+   "reach": {
+    "geometry": [
+     "NY_d",
+     "NY_u",
+     "ps_baryon_protected",
+     "quiver_singlets",
+     "visible_local"
+    ],
+    "strings": [
+     "H_INF",
+     "M_PS",
+     "M_s_in",
+     "Vol",
+     "W0",
+     "W0_m",
+     "alpha_G_inv",
+     "chi",
+     "dN_base",
+     "gs_m",
+     "m32",
+     "seq_power"
+    ],
+    "registry": [
+     "alpha_s_in",
+     "m_h",
+     "m_t",
+     "wino_target_lo"
+    ]
+   }
+  },
+  "g_s": {
+   "role": "master",
+   "v0": 0.38,
+   "flips": [
+    "U24:Neff",
+    "U40:nu_inverse",
+    "U45:LVS_closure",
+    "U45:small_cycle_control"
+   ],
+   "wave": [
+    "U10",
+    "U10a",
+    "U10b",
+    "U12h",
+    "U12t",
+    "U13",
+    "U13s",
+    "U13w",
+    "U13w0",
+    "U19",
+    "U22",
+    "U23",
+    "U24",
+    "U38",
+    "U40",
+    "U45",
+    "U5",
+    "U6",
+    "U7",
+    "U9"
+   ],
+   "best_score": 208,
+   "reservoir": [
+    0.12016655108639841,
+    0.12016655108639841
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "U45:LVS_closure"
+   ],
+   "wall_high": [
+    "U40:nu_inverse",
+    "U45:LVS_closure",
+    "U45:small_cycle_control"
+   ],
+   "reach": {
+    "geometry": [
+     "NY_d",
+     "NY_u",
+     "ps_baryon_protected",
+     "quiver_singlets",
+     "visible_local"
+    ],
+    "strings": [
+     "H_INF",
+     "M_PS",
+     "M_s_in",
+     "Vol",
+     "W0",
+     "W0_m",
+     "alpha_G_inv",
+     "chi",
+     "dN_base",
+     "gs_m",
+     "m32",
+     "seq_power"
+    ],
+    "registry": [
+     "alpha_s_in",
+     "m_h",
+     "m_t",
+     "wino_target_lo"
+    ]
+   }
+  },
+  "p": {
+   "role": "master",
+   "v0": 1.0,
+   "flips": [
+    "U12h:higgs_tanb",
+    "U13:stability",
+    "U38:soft_scale",
+    "U39:r_prediction",
+    "U39:susy_inflation"
+   ],
+   "wave": [
+    "U12t",
+    "U13",
+    "U13w",
+    "U13w0",
+    "U23",
+    "U24",
+    "U25",
+    "U38",
+    "U39"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    1.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "U12h:higgs_tanb",
+    "U13:stability",
+    "U38:soft_scale",
+    "U39:susy_inflation"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [
+     "NY_d",
+     "NY_u",
+     "dPn_available",
+     "ps_baryon_protected",
+     "visible_local",
+     "visible_mode"
+    ],
+    "strings": [
+     "H_INF",
+     "Vol",
+     "alpha_G_inv",
+     "m32",
+     "r_infl",
+     "seq_power",
+     "visible_p"
+    ],
+    "registry": [
+     "alpha_s_in",
+     "m_h",
+     "m_t",
+     "wino_target_lo"
+    ]
+   }
+  },
+  "wino_target_hi": {
+   "role": "target",
+   "v0": 700.0,
+   "flips": [],
+   "wave": [],
+   "best_score": 232,
+   "reservoir": [
+    0.7000000000000001,
+    700000.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [],
+    "registry": []
+   }
+  },
+  "N_star": {
+   "role": "target",
+   "v0": 55.0,
+   "flips": [],
+   "wave": [
+    "U29"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    0.055,
+    55000.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [
+     "H_INF",
+     "M_PS"
+    ],
+    "registry": []
+   }
+  },
+  "KL_bound": {
+   "role": "target",
+   "v0": 1.0,
+   "flips": [],
+   "wave": [
+    "U39"
+   ],
+   "best_score": 232,
+   "reservoir": [
+    0.0,
+    1.0
+   ],
+   "at_locked": 232,
+   "wall_low": [
+    "scan edge"
+   ],
+   "wall_high": [
+    "scan edge"
+   ],
+   "reach": {
+    "geometry": [],
+    "strings": [
+     "H_INF",
+     "Vol",
+     "r_infl",
+     "visible_p"
+    ],
+    "registry": []
+   }
+  }
+ }
+}

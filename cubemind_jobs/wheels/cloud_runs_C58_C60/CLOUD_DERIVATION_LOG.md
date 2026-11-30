@@ -977,3 +977,21 @@ quiver (soft scale 6.8e8 GeV): every low-energy null test IN (g-2 pull +0.6: fie
 fold45: rail OUT T_rh > M_PS at the locked T_rh (PS restored at reheating); joint scan moves T_rh to 1e6 to save it.
 Joint (with U43/U44): quiver 212 -> 184 (67/18/7), k 12, n 92; fold45 208 -> 188 (76/19/7). joint.py now adopts locked values outside the scan box.
 Honest weight: the null containers are weak evidence (heavy SUSY predicts "no anomaly anywhere"); the neutron lifetime and the rails are the ones that can cut.
+
+## C116 — scanner loom with catcher cups (2026-11-30)
+scanner.py (wheel.py scanner <cand>): cups found automatically (every unmeasured dial, every non-IN lens, registry data no lens reads, data copied into
+code instead of read live, strings no lens reads, lenses fed only by assumptions, units in no lane). Sweep in left->right through 9 scan lanes (strings ->
+inflation -> reheating -> PS -> particles -> flavour -> dark -> baryogenesis -> BBN/CMB/late); sonar pulse per cup (x3, /3 or switch flip) records the wave on
+every wheel; sweep out breathes each cup over +-3 decades -> reservoir (band of best whole-field score) and the lenses that wall it in; reach-back lists the
+geometry/strings/registry on the wheels it touches.
+Found and fixed:
+- BBN lenses scored against PDG 2024 constants frozen inside hex.py (Y_p 0.245 +- 0.003, D/H 2.547e-5) instead of the registry (LBT 2026 0.2458 +- 0.0013,
+  Pettini-Cooke 2025 2.51e-5): now patched from the registry at board load. Y_p moves IN -> EDGE, D/H EDGE -> IN.
+- chi from the host was a string no lens read. New lens U45 LVS closure (CQS hep-th/0505076, leading order): xi = |chi| zeta(3)/(2 (2pi)^3) = 0.174,
+  tau_s^(3/2) = xi/(2 g_s^(3/2)). At g_s 0.38: Vol_LVS = 22 vs 6.65e4 from unification -> OUT. Closes at g_s = 0.116 (tau_s 1.7, small cycle in control).
+  Scanner's g_s reservoir from the rest of the field: >= 0.12 (BBN Y_p wall). With g_s 0.12-0.13 the quiver goes 69 IN / 18 EDGE / 7 OUT. Prediction: g_s ~ 0.12.
+Reservoirs (what the data says each unknown must be): r <= 7e-5 (monopoles); W0 5.6-100; g_s >= 0.12; p = 1 exactly (Higgs/stability walls both sides);
+yt_hi 0.55-0.98; c_H > 0 needed (U29); rotation_mechanism needed (matter asymmetry); thread_static, psi_massive, Whitney flux must hold.
+Cups nothing catches (FREE): MR_mechanism, beta_c_gamma, kin_mix_tree_zero, hidden_curlyF0, fw_visible, hidden_clean_n, hidden_tau_max, dark_abund_lo,
+tanb_in, wino_target_hi -> no lens on the quiver branch tests them (dead for this branch or missing lenses).
+Data no lens tests: delta_CP, eta_B, NANOGrav, m_tau/m_mu, alpha_s_lattice; copied in code: N_eff, m_bb, gluino/wino limits, DESI (U18). U18 floats (fed only by inherited thread).
