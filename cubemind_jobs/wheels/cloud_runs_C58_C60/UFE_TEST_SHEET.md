@@ -85,3 +85,12 @@ Status key: DECISIVE = a planned measurement settles it; PRESSURE = current data
 | Higgs / stability (PDG 2026) | IN | m_h 125.13, m_t 172.60 |
 | N_Y,u, N_Y,d | DERIVED | 0 in Pati–Salam |
 | PS -> SM breaking on 467f | OUT | no vector-like (4,1,2) within the room 13 |
+
+### C65 — fold f3bb
+| Goalpost | Light | Number |
+|---|---|---|
+| Guardrails | IN | 29 / 5 / integral / RR / relations |
+| D3 room | — | 85 (467f: 13) |
+| Families (copies) | IN | budget 8.35 / 85 |
+| PS on big divisors | IN (families) | 14 models, U4@D7 x Sp@D22 x Sp@D13, 62.85 / 85 |
+| PS -> SM breaking | OUT | elliptic D7–D13 (Riemann–Roch); D5–D10 parity |

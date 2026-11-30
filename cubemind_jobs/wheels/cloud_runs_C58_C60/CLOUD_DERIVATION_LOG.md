@@ -617,3 +617,22 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   - The seam first failed (PS 20 vs 66) and exposed a missing single-stack D-term prefilter. Fixed, and recorded as E17.
 - Protocol: E14–E18 added (real Kahler cone, sourced signs, structural gates, diagnose zeros, refresh before verdict), plus a fold-battery section.
 - Ready for f3bb510d7d6a once its orientifold battery supplies o7_ray, clusters, pairing, h11_- and h21_-.
+
+## C65 — fold f3bb510d7d6a through the fold wheel (exploratory; no prereg)
+- **Inputs, gathered on the wheel:**
+  - P(25,10,9,11,55)[110], CYTools: reflexive; (h11, h21, chi) = (29, 19, 20).
+  - O7 x4 = 0 -> ray 1.
+  - Clusters from the Batyrev 2-face rule (points interior to 2-faces of Delta*, copies = l*(dual edge) + 1). The rule reproduces 467f's {14..18: 4} exactly. f3bb: {21, 25, 26, 27, 28: 2 copies} = the 5 non-toric classes.
+  - Pairing: the Z11 edge equation x3^10 + c x4^2 = 0 has roots x4 = +-k x3^5, swapped by sigma, so h11_- = 5.
+  - Jacobian parity: 14 even / 5 odd, all 19 polynomial, so h21_- = 14 and the bulk flux minimum is 5.85.
+- **Guardrails: all IN** (ring 29, odd 5, integral, Riemann–Roch, relations).
+- **Room 85** (D_O7^3 = 10, c2.D_O7 = 40); 9 spin invariant divisors (Sp(1) possible); several genus-1 curves.
+  - D13–D16 have negative Y room, so they are probably not rigid (h10 > 0, ruled over the Z5 curve).
+- **Families on the copies:** budget 8.35 / 85, IN. **Pati–Salam on the copies:** 216 models; every copy curve is rational, so no breaking pair.
+- **Pati–Salam on big divisors** (Sp(1) on spin divisors; U(2) on an invariant divisor gives an even n_R = 2 int D_A D_C F_A, so it cannot give 3):
+  - 14 models U(4)@D7 x Sp(1)_L@D22/23 x Sp(1)_R@D13, budget 62.85 / 85.
+  - But D7∩D13 is one irreducible elliptic curve (toric face rule, agreeing with adjunction). A degree -3 bundle there has only h1, so **no vector-like breaking pair**.
+  - The only reducible placement (U4@D5, Sp_R@D10, two P1s) is closed by parity: where I_S = 0, n_L odd forces n_R even (checked over coefficient ranges +-1, +-3, +-5).
+- **Verdict:** f3bb opens the budget (85) and Sp stacks, but Pati–Salam -> SM breaking is still blocked: the elliptic curve carries no pair, and the reducible placement has the wrong parity.
+  - On both folds the obstruction to the SM is the same: no vector-like (4,1,2) where the families live.
+- Files: c65a–h.py, C65_f3bb_toric.json, C65_f3bb_wheel.json, C65_f3bb_PS_big.json, C65_f3bb_PS_mitm*.json.

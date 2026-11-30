@@ -80,3 +80,11 @@ Next hypercharge routes: Pati–Salam / flipped SU(5) on D4/D7 (2 + 1 split); U(
   - No invariant divisor is spin, so no Sp(1) stacks.
 - **Fold verdict:** 467f cannot host a visible sector that reaches the SM within the D3 room. Closed: abelian, U(5) and Pati–Salam.
 - Levers left: the Whitney room beyond the smooth formula (O3 points), and fold f3bb.
+
+## C64–C65 (29 Nov 2026, 21:50 CST) — fold wheel integrated; fold f3bb run
+- C64: `cubemind_jobs/wheels/fold_wheel.py`. Guardrails gate every physics light; validated 9/9 on 467f against C58–C63. Protocol E14–E18 added.
+- C65 f3bb510d7d6a = P(25,10,9,11,55)[110]:
+  - Guardrails all IN; room 85; 9 spin divisors.
+  - Families IN (8.35 / 85); Pati–Salam 216 on the copies, plus 14 on big divisors (U4@D7, Sp(1)@D22, Sp(1)@D13, 62.85 / 85).
+  - **PS -> SM breaking OUT:** D7∩D13 is one irreducible elliptic curve (toric face rule = adjunction), so a degree -3 bundle carries no vector-like pair. The only reducible placement fails parity (n_L odd forces n_R even).
+- **Cross-fold finding:** on both folds the SM is blocked by the same thing, no vector-like (4,1,2) on the curve that carries the families. Next candidates: a fold whose U(4)–SU(2)_R curve is reducible with odd/odd parity, or genus >= 2.
