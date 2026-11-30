@@ -1,0 +1,219 @@
+{
+ "candidate": "quiver_mirror",
+ "t": "2026-11-30 12:55",
+ "controls": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "c_ruler": true,
+   "c_cmb_priors": "True",
+   "c_growth": "True",
+   "c_chronometer": true,
+   "c_breath": true,
+   "c_embed": "True",
+   "c_lvs": "True",
+   "c_joint": true,
+   "c_field": true,
+   "c_mh": true,
+   "c_boltz": true
+  }
+ },
+ "derive_dP": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "PASS": true,
+   "A": [
+    [
+     0,
+     3,
+     -3
+    ],
+    [
+     -3,
+     0,
+     3
+    ],
+    [
+     3,
+     -3,
+     0
+    ]
+   ]
+  }
+ },
+ "derive_dimer": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "tilings": 72,
+   "triangles": 27,
+   "covers": 36,
+   "mass_patterns": [
+    [
+     0.0,
+     1.0
+    ]
+   ],
+   "PASS": true
+  }
+ },
+ "derive_thread": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "w0": -1.0,
+   "wa_eff": 0.0,
+   "viable": true
+  }
+ },
+ "field": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "quiver_field": {
+    "IN": 77,
+    "EDGE": 14,
+    "OUT": 11
+   },
+   "fold45_field": {
+    "IN": 86,
+    "EDGE": 15,
+    "OUT": 9
+   },
+   "quiver_mirror": {
+    "IN": 92,
+    "EDGE": 11,
+    "OUT": 7
+   },
+   "quiver_dP1": {
+    "IN": 88,
+    "EDGE": 12,
+    "OUT": 10
+   }
+  }
+ },
+ "song": {
+  "ok": true,
+  "out": "",
+  "result": "ruler and last scattering from CAMB\nSN: 1580 Hubble-flow supernovae, full STAT+SYS covariance\nLCDM     chi2   1444.5  k 3  AIC   1450.5  BIC   1466.7   omega_m 0.1407+-0.0005  omega_b 0.0226+-0.0001  h 0.6884+-0.0023\n           families: SN 1390.4  CMB 4.8  DESI 10.6  CC 14.9  GROWTH 4.6  LENSING 2.4  H0 16.8\nw0waCDM  chi2   1440.8  k 5  AIC   1450.8  BIC   1477.8   omega_m 0.1418+-0.0007  omega_b 0.0225+-0.0001  h 0.6920+-0.0049  w0 -0.9509+-0.0501  wa -0.2977+-0.1836\n           families: SN 1390.1  CMB 1.7  DESI 12.1  CC 15.1  GROWTH 5.1  LENSING 2.8  H0 13.9\nthread   chi2   1490.8  k 3  AIC   1496.8  BIC   1513.0   omega_m 0.1387+-0.0005  omega_b 0.0228+-0.0001  h 0.6629+-0.0021\n           families: SN 1392.7  CMB 15.0  DESI 12.4  CC 15.0  GROWTH 4.3  LENSING 3.7  H0 47.9\nthread_field chi2   1444.5  k 4  AIC   1452.5  BIC   1474.2   omega_m 0.1407+-0.0005  omega_b 0.0226+-0.0001  h 0.6885+-0.0023  amp 0.0025+-0.0698\n           families: SN 1390.4  CMB 4.9  DESI 10.6  CC 14.9  GROWTH 4.6  LENSING 2.4  H0 16.8\n  w0waCDM: w crosses -1 at z = 0.20\nwithout H0 notes: H0 = 67.99 +- 0.55;  SH0ES tension 4.3 sigma;  w0 -0.901  wa -0.308\n"
+ },
+ "interlace": {
+  "ok": true,
+  "out": "",
+  "result": [
+   {
+    "band": "today",
+    "n": 1,
+    "mean": -0.9342105263157894,
+    "spread": 0.0,
+    "chi2": 0.8727493074792242,
+    "verdict": "consonant"
+   },
+   {
+    "band": "near (z 0.05-0.5)",
+    "n": 25,
+    "mean": 0.002743491630649344,
+    "spread": 0.47592314642629846,
+    "chi2": 5.662759201265884,
+    "verdict": "consonant"
+   },
+   {
+    "band": "middle (z 0.5-1)",
+    "n": 19,
+    "mean": 0.14103402256552672,
+    "spread": 0.8560512103033442,
+    "chi2": 14.301571133473844,
+    "verdict": "off-key one way"
+   },
+   {
+    "band": "far (z 1-2.5)",
+    "n": 14,
+    "mean": -0.37202217080511435,
+    "spread": 0.808493033002178,
+    "chi2": 11.088860719770551,
+    "verdict": "consonant"
+   },
+   {
+    "band": "recombination",
+    "n": 1,
+    "mean": 0.9515803338196407,
+    "spread": 0.0,
+    "chi2": 0.9055051317122988,
+    "verdict": "consonant"
+   },
+   {
+    "band": "first minutes",
+    "n": 2,
+    "mean": 0.9853396369109805,
+    "spread": 0.21391106548241157,
+    "chi2": 2.033304288007367,
+    "verdict": "consonant"
+   }
+  ]
+ },
+ "scanner": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "open_lenses": 18,
+   "uncaught_data": [
+    "alpha_s_lattice",
+    "NANOGrav_A_GWB",
+    "eta_B",
+    "m_tau_over_m_mu"
+   ],
+   "hardcoded_data": [
+    "m_bb_90",
+    "wino_lower"
+   ],
+   "unread_strings": [
+    "visible_budget",
+    "m_inflaton"
+   ],
+   "floating_lenses": [
+    "U46"
+   ],
+   "unplaced_units": []
+  }
+ },
+ "compass": {
+  "ok": true,
+  "out": "start: score 156  {'IN': 92, 'EDGE': 11, 'OUT': 7}\ncycle 1 (compass starts at r): score 156 {'IN': 92, 'EDGE': 11, 'OUT': 7}  moved []\ncycle 2 (compass starts at W0): score 156 {'IN': 92, 'EDGE': 11, 'OUT': 7}  moved []\nSETTLED STATE: {'r': '4.87e-06', 'W0': '10', 'g_s': '0.12', 'p': '0.75', 'mu_ratio': '1.09', 'xi_D': '0.2', 'dD_p': '1', 'dD_e': '100', 'dD_a': '100', 'lamHD': '1e-06', 'thread_amp': '0.0001', 'theta2_D': '1e-20'}\nBANDS (what the data allows each dial; walls that hold it):\n  W0         9.42 .. 11.4   low wall ['U40:nu_osc_scale']   high wall ['U40:nu_inverse', 'U40:nu_osc_scale']\n  g_s        0.104 .. 0.146   low wall ['U40:nu_osc_scale']   high wall ['U45:LVS_closure']\n  p          0.632 .. 0.75   low wall ['U38:soft_scale', 'U13:stability']   high wall ['U39:r_prediction']\n  mu_ratio   0.3 .. 3   low wall ['box edge']   high wall ['box edge']\n  xi_D       0.001 .. 0.339   low wall ['box edge']   high wall ['U48:extra_radiation']\n  dD_p       0.649 .. 1e+10   low wall ['U48:self_interaction']   high wall ['box edge']\n  dD_e       77.7 .. 1e+04   low wall ['U48:self_interaction']   high wall ['box edge']\n  dD_a       78.2 .. 1e+03   low wall ['U48:self_interaction']   high wall ['box edge']\n  lamHD      1e-09 .. 2.79e-06   low wall ['box edge']   high wall ['U48:lace_Higgs']\n  thread_amp 1e-06 .. 0.13   low wall ['box edge']   high wall ['U50:sound']\n  theta2_D   1e-25 .. 3.61e-20   low wall ['box edge']   high wall ['U48:lace_neutrino']\n  r          1e-07 .. 0.000107   low wall ['box edge']   high wall ['U32:monopole_flux', 'U40:mono_r', 'U28:monopoles']\n",
+  "result": {
+   "r": 4.869675251658631e-06,
+   "W0": 10.026646925176768,
+   "g_s": 0.12006688592959408,
+   "p": 0.75,
+   "mu_ratio": 1.0898,
+   "xi_D": 0.2,
+   "dD_p": 1.0,
+   "dD_e": 100.0,
+   "dD_a": 100.0,
+   "lamHD": 1e-06,
+   "thread_amp": 0.0001,
+   "theta2_D": 1e-20
+  }
+ },
+ "gates": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "closed": 61,
+   "total": 110
+  }
+ },
+ "gaps": {
+  "ok": true,
+  "out": "",
+  "result": {
+   "register": 135,
+   "deep": 9
+  }
+ },
+ "equation": {
+  "ok": true,
+  "out": "",
+  "result": "/home/claude/wheels/UFE_DERIVATION_quiver_mirror.md"
+ }
+}

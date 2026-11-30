@@ -1,8 +1,8 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_mirror`
-Generated 2026-11-30 12:43 by equation.py from the live wheel. Lights: **{'IN': 88, 'EDGE': 14, 'OUT': 7}**.
+Generated 2026-11-30 12:59 by equation.py from the live wheel. Lights: **{'IN': 92, 'EDGE': 11, 'OUT': 7}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
-One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 21 master choices; everything else flows along strings and is scored by 109 lenses against 94 registry anchors plus 1645 cosmological notes.
+One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 21 master choices; everything else flows along strings and is scored by 110 lenses against 95 registry anchors plus 1645 cosmological notes.
 
 ## 1. Geometry (DERIVED from the host)
 - Host `adf9c88ce30c:x1`: chi_eff = 72, D3 room 264, O7 spin 0, isolated O3 1, shrinkable del Pezzo point 1.
@@ -31,8 +31,8 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - Laces: Higgs 1e-06 (<= 2.8e-6), neutrino theta^2 1e-20 (<= 3.6e-20), photon eps 1e-12. Lenses: dark_amount IN, gravity_omega_m IN, lensing_S8_DES OUT, lensing_S8_Planck IN, extra_radiation IN, dark_condensation IN, self_interaction IN, lace_photon_eps IN, lace_Higgs IN, lace_neutrino IN
 
 ## 5. Cosmology (the song, 1645 notes)
-- LCDM chi2 1445.4; w0waCDM 1441.4 (w0 -0.944 +- 0.047, wa -0.32 +- 0.19); AIC tie, BIC prefers LCDM.
-- H0 without H0 notes 67.92 +- 0.55: SH0ES tension 4.4 sigma.
+- LCDM chi2 1444.5; w0waCDM 1440.8 (w0 -0.951 +- 0.050, wa -0.30 +- 0.18); AIC tie, BIC prefers LCDM.
+- H0 without H0 notes 67.99 +- 0.55: SH0ES tension 4.3 sigma.
 - The reverse thread as a field: best starting height 1.2e-05 (cosmological-constant end), amp <= ~0.13 (sound wall); SN+DESI pull toward thawing, CMB+H0 push back.
 - Inflation: r = 4.9e-06 (monopoles need <= 1.1e-4, N_eff wall 4.9e-6); reheating 1.86e+07 GeV derived from the inflaton decay (kappa assumed 1).
 
@@ -43,7 +43,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - **geometry** (20): NY_d, NY_u, N_O3, Y_massless_clean, bulk_min, d7_tadpole_eff, dPn_available, fS_fold_over_v6, fold_O7_spin, fold_h21m, fold_room_whitney, higgs_genus, higgs_parity, ps_baryon_protected, ps_vectorlike, quiver_singlets, thread_on_visible, visible_local, visible_mode, yukawa_points
 - **string** (24): H_INF, M_PS, M_s_in, Omega_mono_in, T_rh, Vol, W0, W0_explicit, W0_m, alpha_G_inv, chi, dN_base, d_a4_aL, fold_tadpole, gs_m, kappa_D, m32, ps_coupling_match, r_infl, room_left, seq_power, visible_p, w0_thread, wa_thread
 - **registry** (4): alpha_s_in, m_h, m_t, wino_target_lo
-- Compass bands (C139): W0 10..11.4; g_s 0.12..0.146; p 0.632..0.75; mu_ratio 0.3..3; xi_D 0.001..0.339; dD_p 0.649..1e+10; dD_e 77.7..1e+04; dD_a 78.2..1e+03; lamHD 1e-09..2.79e-06; thread_amp 1e-06..0.13; theta2_D 1e-25..3.61e-20; r 1e-07..4.87e-06
+- Compass bands (C139): W0 9.42..11.4; g_s 0.104..0.146; p 0.632..0.75; mu_ratio 0.3..3; xi_D 0.001..0.339; dD_p 0.649..1e+10; dD_e 77.7..1e+04; dD_a 78.2..1e+03; lamHD 1e-09..2.79e-06; thread_amp 1e-06..0.13; theta2_D 1e-25..3.61e-20; r 1e-07..0.000107
 
 ## 7. What is still OUT / EDGE
 - U36:birefringence: EDGE
@@ -63,9 +63,8 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - U42:PMNS: OUT
 - U41:leptogenesis: EDGE
 - U29:breaking_during_inflation: EDGE
-- U4:running: EDGE
-- U4:Yp: EDGE
 - U22:hidden_EFT: EDGE
-- U19:Yp19: EDGE
 
-## 8. Open gaps: 149 (register 139 + deep 10); full list in gaps_quiver_mirror.json. Locked forward predictions: PREREG C133 (P1-P10).
+## 8. Referee gates: 61 closed of 110 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
+
+## 9. Open gaps: 144 (register 135 + deep 9); full list in gaps_quiver_mirror.json. Locked forward predictions: PREREG C133 (P1-P10).

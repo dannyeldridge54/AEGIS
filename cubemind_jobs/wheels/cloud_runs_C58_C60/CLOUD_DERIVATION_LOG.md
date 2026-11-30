@@ -1256,3 +1256,8 @@ New control c_mh (Higgs RG engine: back to its boundary exactly; quartic turns n
 Gates: 4 -> 16 -> 61 closed of 110. Open slits: 18 not lit (physics), 28 rest on an unproven input that flips them, 18 data not sourced live, 4 duplicates (by design).
 Shakedown: status, controls (11/11 PASS), boltz, gates, calc, field, equation, live, observer, dimer, thread, chronometer, particles, gaps - all exit 0;
 status / field / calc / equation agree: quiver_mirror 92 IN / 11 EDGE / 7 OUT. Gates and the gate count are now stages of wheel.py run and the write-up.
+
+## C145 — full derivation through the gates (2026-11-30)
+wheel.py run quiver_mirror: 12 stages all ok (controls 11/11, dP quivers, dimer, thread, fields, song with CAMB 130 s, interlace, scanner, compass 80 s, gates,
+gaps, write-up). quiver_mirror 92 IN / 11 EDGE / 7 OUT; gates 61 / 110 closed; gaps 135 + 9 = 144. Compass: stationary (no dial moved). Song unchanged from C143.
+theory/UFE_DERIVATION_quiver_mirror.md regenerated (now with the gate count).
