@@ -298,7 +298,7 @@
    }
   },
   "quiver_mirror": {
-   "model": "D3 Pati-Salam quiver + mirror dark wall (C119) as its dark sector",
+   "model": "D3 Pati-Salam quiver + mirror dark wall (C119) as its dark sector; visible flavour from a dP1 singularity (M5) - host still has only a P2 point (G21 host screen)",
    "field": {
     "source": {
      "type": "quiver",
@@ -325,7 +325,49 @@
      "theta_a": null,
      "beta_dtheta": 0.0,
      "eps_centre": 0.0,
-     "fermion_model": 2.0,
+     "fermion_model": 5.0,
+     "xi_D": 0.2,
+     "dD_p": 1.0,
+     "dD_e": 100.0,
+     "dD_a": 100.0,
+     "eps_D": 1e-12,
+     "lamHD": 0.001,
+     "theta2_D": 1e-06
+    },
+    "fixed": {
+     "strings_scale": 2,
+     "lib_stage4_survivors": 1.0,
+     "lib_pairs_closed": 77.0,
+     "soft_corr_sign": 1.0
+    },
+    "locked": {},
+    "na": [
+     "U41:axion_DM",
+     "U44:dark_matter_Omega_c_h2_from_the_field"
+    ]
+   }
+  },
+  "quiver_dP1": {
+   "model": "Pati-Salam quiver at a shrinkable dP1 point of 042dbd0e33ec:x3 (C121) + mirror dark wall; Yukawas M5 (dP1, 1002.1790)",
+   "field": {
+    "source": {
+     "type": "quiver",
+     "host": "042dbd0e33ec:x3"
+    },
+    "master": {
+     "inflation": "thread",
+     "r": 5e-05,
+     "W0": 10.0,
+     "g_s": 0.12,
+     "p": 1.0,
+     "T_rh": 894000000.0,
+     "tanb_in": null,
+     "mu_sign": -1.0,
+     "mu_ratio": 1.0898,
+     "theta_a": null,
+     "beta_dtheta": 0.0,
+     "eps_centre": 0.0,
+     "fermion_model": 5.0,
      "xi_D": 0.2,
      "dD_p": 1.0,
      "dD_e": 100.0,

@@ -37,7 +37,10 @@ def source_quiver(spec):
             for r in json.load(open(f)):
                 if r.get('hash') == h and r.get('hodge'): hod = r['hodge']
         if hod is None: hod = json.load(open(f'{CR}/c90_index.json')).get(h, {}).get('hodge')
-        emb = {r['key']: r for r in json.load(open(f'{CR}/C110_embed_shrink.json'))}.get(host, {})
+        emb = {}
+        for fn in ('C110_embed_shrink.json', 'C121_shrink_dP1.json', 'C121_shrink_dP2.json', 'C121_shrink_dP3.json'):
+            if os.path.exists(f'{CR}/{fn}'): emb.update({r['key']: r for r in json.load(open(f'{CR}/{fn}'))})
+        emb = emb.get(host, {})
         out.update(chi_geom=2.0*(hod[1] - hod[0]), fold_room_whitney=c['room'], fold_h21m=st['bulk']/0.39 - 1, bulk_min=st['bulk'],
                    dPn_available=1.0 if emb.get('P2') else 0.0, fold_O7_spin=o7_spin(c),
                    d7_tadpole_eff=1.0 if (ok and out['quiver_D7_min'] <= c['room']) else 0.0)

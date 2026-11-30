@@ -1029,3 +1029,15 @@ Lens U48 (dark wall) on the board; kappa_D is a string fixed by gravity (Omega_m
 d_e = d_a = 100, d_p = 1, xi 0.2): 81 IN / 18 EDGE / 7 OUT (quiver_field 67/22/9). OUT: 5 flavour, Li7, S8 vs DES.
 Scanner on quiver_mirror: no OUT until flavour; reservoirs g_s = 0.12 (LVS both sides), W0 10-100, p = 1, r <= 2.8e-6 (U24 N_eff wall), xi_D <= 0.2,
 d_e, d_a >= 100 at d_p = 1. Missing cells staged as goalposts G21-G30.
+
+## C121 — flavour moves to a del Pezzo-1 point; dP_n host screen (2026-11-30)
+r <-> N_eff: the volume-modulus Delta N_eff (U10) grows with H_inf; U24 lights IN only within 1 sigma (board gl ladder 1/2 sigma), the C114+ lenses use 2/3 sigma.
+Ladder mismatch logged, locked rules left as they are; the r <= 3e-6 reservoir is the 1-sigma one (r <= 5e-5 holds at 2 sigma).
+Fermion wheel (C114 deviation 2, locked before fitting): M4 dP1 Yukawas 1002.1790 eq. 47, realised as [[0,Z,-Y],[-rZ,0,rX],[Y,-X,0]] (self-check: the only r-placement
+reproducing the published eigenvalues). M4 chi2 9076 (k 9; lightest family massless). M5 + one shared first-family entry: chi2 181 (k 11, n 15) - from 34014 (Z3 M1).
+  M5 pulls: c/t +4.6, mu/tau -4.8 (PS Y_e = Y_d), d/b -3.0, s/b -1.5, CKM th12 +2.4 (rest IN), PMNS s2t12 -8.2, s2t23 -5.9, dm ratio +3.5 (flavour-blind inverse seesaw).
+  Not predictive (k 11 of 15). Remaining flavour walls: Georgi-Jarlskog factor 3 (needs a (15,2,2)-type Clebsch) and neutrino mixing (needs flavoured mu/M).
+embed_screen DPN=n: invariant, non-O7 divisors with D^3 = 9-n, c2.D = 2n-6: dP1 1132, dP2 552, dP3 550 fold/O7 pairs. SHRINK on dP1: 11 of 12 shrinkable (LVS-like).
+  Best: 042dbd0e33ec:x3 (h 13,49; chi_eff 72; room 260), 1fc04cbda39d:x1 (room 246), 02f107a598fb:x1 (208). Numerical match only (topology and point-collapse unchecked).
+quiver_dP1 (visible at the dP1 point of 042dbd0e33ec:x3 + dark wall + M5): 80 IN / 19 EDGE / 7 OUT. CAVEAT: the quiver spectrum/tadpole facts are still the
+C^3/Z3 ones (quiver.py has no dP1 quiver yet) - G21 next: dP1 Pati-Salam quiver (ranks, anomalies, D7 tadpole) on this host.

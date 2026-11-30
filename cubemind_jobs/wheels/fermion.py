@@ -74,13 +74,18 @@ def control(seed=7):
     ok2 = abs(s[0] - np.linalg.norm(v)) < 1e-10 and abs(s[1] - np.linalg.norm(v)) < 1e-10 and s[2] < 1e-10
     return dict(PASS=bool(ok and ok2), anchors_back=bool(ok), eps_svd=bool(ok2), max_pull=max(abs(x) for x in P.values()))
 
+def dp1(v, r, delta=0.0):
+    X, Y, Z = v; return np.array([[delta, Z, -Y], [-r*Z, 0, r*X], [Y, -X, 0]], complex)
 def build(model, x):
     u = x[0:3] + 1j*x[3:6]; d = x[6:9] + 1j*x[9:12]; T = EPS.astype(complex)
+    if model in ('M4', 'M5'):
+        r = abs(x[12]); de = (x[13] + 1j*x[14]) if model == 'M5' else 0.0
+        Yu = dp1(u, r, de); Yd = dp1(d, r, de); return Yu, Yd, Yd.copy(), Yu @ Yu.T
     if model == 'M2': T = T + (x[12] + 1j*x[13])*DEL
     if model == 'M3': T = T + (x[12] + 1j*x[13])*np.abs(EPS)
     Yu = np.einsum('ijk,k->ij', T, u); Yd = np.einsum('ijk,k->ij', T, d)
     return Yu, Yd, Yd.copy(), Yu @ Yu.T           # PS: Y_e = Y_d, m_nu ~ m_D m_D^T (inverse seesaw, M and mu ~ 1)
-NPAR = dict(M1=12, M2=14, M3=14); KEFF = dict(M1=8, M2=10, M3=10)   # norm + phase of u and d drop out of every ratio and angle
+NPAR = dict(M1=12, M2=14, M3=14, M4=13, M5=15); KEFF = dict(M1=8, M2=10, M3=10, M4=9, M5=11)   # norm + phase of u and d drop out of every ratio and angle
 def chi2(model, x):
     try: P = pulls(observables(*build(model, x)))
     except Exception: return 1e9
@@ -101,7 +106,7 @@ if __name__ == '__main__':
     c = control(); print('M0 control:', c)
     if not c['PASS']: sys.exit('control FAILED - no verdict (E21)')
     res = json.load(open(OUT)) if os.path.exists(OUT) else {}; res['control'] = c
-    models = ['M1', 'M2', 'M3'] if cmd == 'all' else [sys.argv[2]] if cmd == 'fit' else []
+    models = ['M1', 'M2', 'M3', 'M4', 'M5'] if cmd == 'all' else [sys.argv[2]] if cmd == 'fit' else []
     for m in models:
         f = fit(m); res[m] = f
         print(f"{m}: chi2 {f['chi2']:.1f}  n {f['n']}  k {f['k']}  AIC {f['AIC']:.1f}  BIC {f['BIC']:.1f}  predictive {f['predictive']}")
