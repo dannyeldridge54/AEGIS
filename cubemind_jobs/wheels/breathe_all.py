@@ -2,7 +2,7 @@
 For each dial: per-lens transitions walking out from the centre and in from both edges, the islands of best score, whether the centre sits on the best.
 Then: scanner + gates + gap map refreshed, a summary written (cloud_runs/C158_BREATH_<cand>.md), files mirrored to the repo, committed and pushed.
 python breathe_all.py [cand ...] [--push]"""
-import json, os, sys, time, math, shutil, subprocess, traceback
+import json, os, sys, time, math, shutil, subprocess, traceback, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import protonbreath as PB, wheel as WH
 REPO = '/home/claude/dannyeldridge54/aegis'; W = os.path.join(REPO, 'cubemind_jobs', 'wheels')
@@ -18,6 +18,9 @@ def run(cand):
     import multiprocessing as _mp
     with _mp.get_context('spawn').Pool(max(1, os.cpu_count() or 1), initializer=_init) as P:   # C162: fresh workers, each with its own cache (forked sqlite handles corrupt the file)                     # every dial pulsed at once (independent)
         out = P.starmap(_one, [(cand, name) for name in dials])
+    for f in glob.glob('/tmp/wheel_lb_*_w*.sqlite*'):   # worker caches are throw-away
+        try: os.remove(f)
+        except OSError: pass
     res = dict(out); json.dump(res, open(os.path.join(HERE, 'cloud_runs', f'C158_breath_{cand}.json'), 'w'), indent=1, default=float)
     md = [f'# Breath of every open dial — `{cand}` ({time.strftime("%Y-%m-%d %H:%M")}, {len(dials)} dials, {time.time() - t0:.0f} s)', '',
           '| dial | role | centre | centre on best? | best islands | walls walking out (down / up) |', '|---|---|---|---|---|---|']
