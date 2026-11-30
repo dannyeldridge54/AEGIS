@@ -1077,3 +1077,15 @@ C125 centre observer (breath.py observer): two-state flip-flop per lace with a p
   Neutrinos degenerate with theta2 1e-6: half flip -> solar neutrinos would vanish into the dark side. Resonant neutrino lace added (deviation 4, dial d_nu):
   exact mirror needs theta2 <~ 4e-20 (pseudo-Dirac delta m^2 <~ 1e-12 eV^2), or a dark-neutrino mass split (d_nu 1.5: theta2 up to 1e-3 allowed).
 quiver_mirror (lam_HD 1e-6, theta2 1e-20, exact mirror): 82 IN / 18 EDGE / 7 OUT.
+
+## C126 — dP3 18-field superpotential from the toric rule (partial) (2026-11-30)
+dpsuper.py: 12 cubic triangle terms 5 -> i -> j -> 5, each field once +, once - (V - E + F = 0). The rule is necessary, not sufficient: >= 2000 solutions (capped).
+Every solution leaves the lightest family massless (toric zero mode, as 1002.1790); m2/m3 for random vevs spreads 0.2-0.8 by solution and up/down split.
+Missing condition: the cyclic order of fields around each node (dimer consistency) that makes the toric superpotential unique. Next: impose it, then Yukawas -> fermion wheel.
+
+## C127 — chronometer meter (lock PREREG_C127_CHRONOMETER) (2026-11-30)
+U49: 33 cosmic-chronometer H(z) points (A&A 2024 compilation). Field (thread w0 -0.789, wa -0.355; Planck omega_m): chi2 14.9 (h 0.660) vs LCDM 14.7 (h 0.688);
+at Planck h 0.6736: 15.3. IN (chronometers cannot tell the thread from LCDM; errors are large, diagonal).
+Breaking-point meter (chronometer.py <cand>): string scale 1.8e-39 s -> inflation end 1.3e-37 -> PS 2.7e-33 -> reheating 2e-25 -> SUSY 1.1e-24 -> EW 9e-12 ->
+QCD 1.3e-5 -> nu decoupling 0.74 s ~ dark hydrogen condenses 0.86 s (quiver_mirror dark wall) -> BBN 269 s -> equality 5.1e4 yr -> recombination 3.7e5 yr ->
+first stars -> dark energy era -> today 13.8 Gyr. Log-time steps 0.1 to 12.9 decades, rms 3.8 -> not one lattice (same verdict as C118: each layer has its own step).
