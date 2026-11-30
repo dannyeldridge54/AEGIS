@@ -805,3 +805,14 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
 - U33 dark ladder unit. Fold 45 board: 51 IN / 12 EDGE / 2 OUT (theta12 TM1, hidden_weak on decoupled cycles).
 - Volume-rung ladder (M_P Vol^-k): string 0.5, inflation 1.1, PS 2.3, EW 3.1, proton 3.6, electron 4.2, neutrino 5.6, dark energy 5.8. NUMEROLOGY unless a mechanism
   fixes the power; only mechanism-backed rungs may be scored (rule to be locked before any use).
+
+## C98 (30 Nov 2026) — flavour and dark abundance on the wheel (fold 45)
+- Yukawa points: A.B.C = D5.D4.D3 = 2 -> (4,2,1)(4bar,1,2)(1,2,2) couplings at 2 triple points: Yukawa rank <= 2 at leading order -> one family massless at tree level
+  (natural light first generation; its mass from corrections). U34 light_yukawa IN, light_generation IN.
+- Neutrinos: PS fixes Y_nu = Y_u (m_D ~ m_t). The PS-VEV Majorana route M_R ~ M_PS^2/M_s = 6e-3 GeV FAILS (m_nu ~ 5e6 GeV). Needed M_R = 6.0e14 GeV for m_nu = 0.05 eV
+  -> stringy E3 instanton with 2 pi tau = 2.38 (tau = 0.378). Fold 45 has two sigma-invariant cycles meeting U(4) and SU(2)_R with tau in range: D7 (chi 9) and D17 (chi 4).
+  Mechanism available; instanton zero-mode structure (O(1) projection, charged modes) not yet checked -> EDGE. Neutrino mixing will come from that structure (derive-next).
+- Dark abundance (gravitational production, Y = c T_RH H_e/(4 M_P^2), c ~ 1e-4..1e-2 for m ~ H_e): Omega h^2 ~ 40 .. 2e4 for the SU(2) dark glueball (9.6e12 GeV):
+  OVERPRODUCED by 300x-2e5x unless the m > H_e exponential suppression is ~1e-3..1e-5 (not computed) or the dark sector is conformal at production (pure YM: little
+  gravitational production). Heavier SU(3)/SU(5) glueballs are more suppressed. EDGE: needs the actual Bogoliubov integral.
+- Board, fold 45: 53 IN / 14 EDGE / 2 OUT.
