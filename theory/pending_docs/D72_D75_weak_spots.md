@@ -29386,3 +29386,16 @@ Lock PREREG_D2641. 467f's values {4, 5, 11, 13, 17, 24, 29, 44}.
 The stitched ring (the other chat's C59): copy chi {3, 7, 4, 4, 4} contains the Mersenne primes 3 and 7 (the U(2) stack sits on the chi-7 copy).
  This is DESCRIPTIVE only. Small chi values like 3 and 7 are common, and no other shape has a stitched ring to compare against, so there is no null and no claim.
  To score it: stitch the ring for a matched set of shapes (same Z11-type points) and compare.
+
+## D2642 (CENTRE, big-number engine) — stitched fold 467f through the folded Mersenne engine (4620 wheel + ring-fold LL + string tags): every M_p TRIANGULATED; vs the library NULL
+Also run through the super-geometry wheel (D2583, core/primes.py): 467f's symmetry orders {5, 11, 13} and charge denominators {4, 11, 44} contain no Mersenne prime, so 467f is in none of the M = 3 / 7 / 31 shape sets (440 / 222 / 25 shapes).
+Prime invariants p and M_p (engine, sympy and the known list all agree):
+ - stitched-ring copy chi 3 and 7: M_3 = 7 and M_7 = 127 are PRIME;
+ - weight/Hodge primes 5, 13, 17: M_p PRIME;
+ - p = 11: M_11 = 23 x 89 (wheel finds 23; 89 splits at i);
+ - p = 29: M_29 = 233 x 1103 x 2089 (wheel finds 233; 233 splits at i; 2089 splits at both rho and i).
+Library null (773 shapes):
+ - share of prime invariants giving a Mersenne prime: 467f 0.60 vs median 0.67 (p 0.79);
+ - share of factors splitting at rho: 0.20 vs 0.14 (p 0.99).
+ -> NULL: through the big-number engine, 467f is typical.
+The stitched ring's copy chi values 3 and 7 are both Mersenne-prime EXPONENTS whose M_p are prime (7, 127) — descriptive only, no matched null (see D2641).
