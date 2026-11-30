@@ -59,3 +59,11 @@ Levels of single-register trees from the register set (k instructions): sizes ~[
 dedupe keep them far below the counting estimate (184x per level), so trees cannot reach 40+ bit targets in <= 7 instructions.
 Probe vs beam on the same registers (2 practice puzzles per type, 12 targets each): independent 0%, mixed -0.5%, shared -3.2%,
 multiplicative -6.6%. Wired into v16 as a per-target candidate (t = X op Y, X in ACC, Y in the scratch register). A/B running.
+## Public frontier (30 Nov 2026)
+Kaggle public notebooks sit at LB 125,293 (several tied). Downloaded the submission.csv output of goodpjw2008 "Santa 2026 | Triwalk Live
+Annealing | LB 125,293" (public notebook output; file kept locally, not committed). Our scorer: 125,293, 0 invalid. Net with our 223,453:
+public wins all 1,000 puzzles (our programs are 1.00-2.61x longer, median 1.82x). Our dead-code pass saves 0 on it.
+Shape of the public programs: value-DAG, not accumulator chains — ops / 3,184, + 42,816, - 38,768, * 40,525; ~38 registers written per
+puzzle; squares and products of intermediates (x*x, x*y), differences of built values; ~7.9 bits/instruction overall.
+Correction: my earlier claims that the current approach tops out ~194k and that 123,456 needs an unreachable 8+ bits/instruction were
+too pessimistic for value-DAG programs; public programs already run at 7.9. 123,456 = 1.5% below the public frontier.
