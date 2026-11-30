@@ -1261,3 +1261,16 @@ status / field / calc / equation agree: quiver_mirror 92 IN / 11 EDGE / 7 OUT. G
 wheel.py run quiver_mirror: 12 stages all ok (controls 11/11, dP quivers, dimer, thread, fields, song with CAMB 130 s, interlace, scanner, compass 80 s, gates,
 gaps, write-up). quiver_mirror 92 IN / 11 EDGE / 7 OUT; gates 61 / 110 closed; gaps 135 + 9 = 144. Compass: stationary (no dial moved). Song unchanged from C143.
 theory/UFE_DERIVATION_quiver_mirror.md regenerated (now with the gate count).
+
+## C146 — the gap map with prepared cups; gravity lens; two walls; ONE HOST (2026-11-30)
+gapmap.py: every gap a work item (open / working / closed / blocked) with its goalpost; PREPARED cups = the gaps each goalpost is expected to open when it closes
+(32 waiting). Items close themselves when the wheel stops seeing them.
+U52 gravity (PREREG C146): lightest modulus m_V = m32/sqrt(Vol) = 9.8e10 GeV -> fifth-force range 2e-27 m (Eot-Wash 52 um) IN; moduli decay before BBN IN;
+GW speed (GR) IN. Two walls: room_left = room - 2 x budget (adf9: 240). quiver_mirror 95 IN / 11 EDGE / 7 OUT.
+G56 quiver_onehost: SM-like quiver at the dP3 point of a723d5aa1c7b:x2 (C122/C137), dark wall at the swapped dP1 pair, volume from the LVS closure
+(chi 72, g_s 0.12, W0 10: Vol 4.52e4, M_s 1.15e16, tau_s 1.64), 24 D7 x 2 walls -> room left 88 of 136. 79 IN / 12 EDGE / 9 OUT; compass stationary.
+ PS lenses n/a (no Pati-Salam): monopoles, PS scale, leptoquarks, PS-VEV neutrinos, PS proton protection, cosmic strings from PS; U16 reads the unified
+ coupling, not computed at dP3 (G33) -> open, not OUT. r is FREE here (1e-7..1e-3): its pin came from the PS monopole chain.
+ New OUTs vs quiver_mirror: neutrino oscillation scale (inverse seesaw re-scaled by M_s) and wino (soft spectrum) - both are prepared cups of G56.
+Compass guarded: a pulse that crashes a wheel is a wall (the SERAPIS N* engine throws a math-domain error at some pulses - logged as a gap).
+Map: G50, G54, G55, G56 closed; G51 working.

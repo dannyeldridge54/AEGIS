@@ -1,0 +1,360 @@
+{
+ "state": {
+  "r": 4.869675251658631e-06,
+  "W0": 10.026646925176768,
+  "g_s": 0.12006688592959408,
+  "p": 0.75,
+  "mu_ratio": 1.0898,
+  "xi_D": 0.2,
+  "dD_p": 1.0,
+  "dD_e": 100.0,
+  "dD_a": 100.0,
+  "lamHD": 1e-06,
+  "thread_amp": 0.0001,
+  "theta2_D": 1e-20
+ },
+ "history": [
+  {
+   "cycle": 1,
+   "order": [
+    "r",
+    "W0",
+    "g_s",
+    "p",
+    "mu_ratio",
+    "xi_D",
+    "dD_p",
+    "dD_e",
+    "dD_a",
+    "lamHD",
+    "thread_amp",
+    "theta2_D"
+   ],
+   "moved": [],
+   "score": 192,
+   "counts": {
+    "IN": 79,
+    "EDGE": 12,
+    "OUT": 9
+   },
+   "walls": {
+    "r": {
+     "band": [
+      1e-07,
+      0.001
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "W0": {
+     "band": [
+      10.026646925176768,
+      14.59304027032915
+     ],
+     "low": [
+      "U4:n_s"
+     ],
+     "high": [
+      "U39:r_prediction"
+     ]
+    },
+    "g_s": {
+     "band": [
+      0.11716929162461283,
+      0.12006688592959408
+     ],
+     "low": [
+      "U39:r_prediction"
+     ],
+     "high": [
+      "U4:n_s"
+     ]
+    },
+    "p": {
+     "band": [
+      0.6912489546690612,
+      0.7767292943458786
+     ],
+     "low": [
+      "U38:soft_scale",
+      "U13:stability"
+     ],
+     "high": [
+      "U39:r_prediction"
+     ]
+    },
+    "mu_ratio": {
+     "band": [
+      0.3,
+      3.0000000000000004
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "xi_D": {
+     "band": [
+      0.001,
+      0.3390661063224878
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:extra_radiation"
+     ]
+    },
+    "dD_p": {
+     "band": [
+      0.6493816315762113,
+      10000000000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "dD_e": {
+     "band": [
+      77.73650302387762,
+      10000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "dD_a": {
+     "band": [
+      78.20403594647392,
+      1000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "lamHD": {
+     "band": [
+      1e-09,
+      2.7881266654131332e-06
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:lace_Higgs"
+     ]
+    },
+    "thread_amp": {
+     "band": [
+      1e-06,
+      0.12995486754381358
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U50:sound"
+     ]
+    },
+    "theta2_D": {
+     "band": [
+      1e-25,
+      3.608208843997362e-20
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:lace_neutrino"
+     ]
+    }
+   }
+  },
+  {
+   "cycle": 2,
+   "order": [
+    "W0",
+    "g_s",
+    "p",
+    "mu_ratio",
+    "xi_D",
+    "dD_p",
+    "dD_e",
+    "dD_a",
+    "lamHD",
+    "thread_amp",
+    "theta2_D",
+    "r"
+   ],
+   "moved": [],
+   "score": 192,
+   "counts": {
+    "IN": 79,
+    "EDGE": 12,
+    "OUT": 9
+   },
+   "walls": {
+    "W0": {
+     "band": [
+      10.026646925176768,
+      14.59304027032915
+     ],
+     "low": [
+      "U4:n_s"
+     ],
+     "high": [
+      "U39:r_prediction"
+     ]
+    },
+    "g_s": {
+     "band": [
+      0.11716929162461283,
+      0.12006688592959408
+     ],
+     "low": [
+      "U39:r_prediction"
+     ],
+     "high": [
+      "U4:n_s"
+     ]
+    },
+    "p": {
+     "band": [
+      0.6912489546690612,
+      0.7767292943458786
+     ],
+     "low": [
+      "U38:soft_scale",
+      "U13:stability"
+     ],
+     "high": [
+      "U39:r_prediction"
+     ]
+    },
+    "mu_ratio": {
+     "band": [
+      0.3,
+      3.0000000000000004
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "xi_D": {
+     "band": [
+      0.001,
+      0.3390661063224878
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:extra_radiation"
+     ]
+    },
+    "dD_p": {
+     "band": [
+      0.6493816315762113,
+      10000000000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "dD_e": {
+     "band": [
+      77.73650302387762,
+      10000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "dD_a": {
+     "band": [
+      78.20403594647392,
+      1000.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
+     ]
+    },
+    "lamHD": {
+     "band": [
+      1e-09,
+      2.7881266654131332e-06
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:lace_Higgs"
+     ]
+    },
+    "thread_amp": {
+     "band": [
+      1e-06,
+      0.12995486754381358
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U50:sound"
+     ]
+    },
+    "theta2_D": {
+     "band": [
+      1e-25,
+      3.608208843997362e-20
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:lace_neutrino"
+     ]
+    },
+    "r": {
+     "band": [
+      1e-07,
+      0.001
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "box edge"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -336,6 +336,12 @@ def u45(chi, Vol, W0_m, gs_m):
     return dict(xi=xi, tau_s=ts, Vol_LVS=V, gs_needed=gs_need, tau_s_needed=t,
                 light_LVS_closure=L['IN'] if dl <= 1 else (L['EDGE'] if dl <= 2 else L['OUT']),
                 light_small_cycle_control=L['IN'] if ts >= 1 else L['EDGE'])
+def u52(m32, Vol):
+    """C146 gravity sector: lightest modulus (LVS volume modulus m_V = m32/sqrt(Vol), leading order) -> fifth-force range vs Eot-Wash; moduli vs BBN; GW speed (GR, null)."""
+    mV = m32/math.sqrt(Vol); lam = 1.97327e-16/mV
+    return dict(m_modulus_GeV=mV, fifth_force_range_m=lam,
+                light_fifth_force=L['IN'] if lam < 1e-6*_REG['EotWash_lambda_um'][0]/52 else L['OUT'],
+                light_moduli_BBN=L['IN'] if mV > 3e4 else L['OUT'], light_GW_speed=L['IN'])
 def u42(fermion_model):
     """C114 fermion wheel (lock PREREG_C114_FERMION): 15 anchors (7 mass ratios, 4 CKM, 4 neutrino) from the Yukawa matrices, read from
     cloud_runs/C114_fermion.json (fermion.py: control M0 must PASS). model 1 = quiver LO eps_ijk, 2 = + Leigh-Strassler cubic, 3 = + q-deformation."""
@@ -429,6 +435,7 @@ rows = [
  ('U49 cosmic chronometers', E('U49', ['w0_thread', 'wa_thread'], ['chi2_CC_thread', 'chi2_CC_LCDM', 'chi2_CC_thread_Planck_h', 'h_CC_thread', 'h_CC_LCDM', 'light_chronometers'], __import__('chronometer').u49), 'OPEN'),
  ('U50 sound: CMB acoustic scale + DESI DR2 BAO', E('U50', ['w0_thread', 'wa_thread'], ['chi2_sound_thread', 'chi2_sound_LCDM', 'h_sound_thread', 'h_sound_LCDM', 'light_sound'], __import__('sound').u50), 'OPEN'),
  ('U51 growth and G drift', E('U51', ['w0_thread', 'wa_thread'], ['chi2_growth', 'pull_G_drift', 'light_growth', 'light_G_drift'], __import__('interlace').u51), 'OPEN'),
+ ('U52 gravity sector', E('U52', ['m32', 'Vol'], ['m_modulus_GeV', 'fifth_force_range_m', 'light_fifth_force', 'light_moduli_BBN', 'light_GW_speed'], u52), 'OPEN'),
  ('U42 fermion wheel', E('U42', ['fermion_model'], ['chi2_f', 'k_f', 'delta_CP_nu', 'light_nu_CP', 'light_fcontrol', 'light_up_masses', 'light_down_masses', 'light_lepton_masses', 'light_b_tau', 'light_CKM', 'light_nu_split', 'light_PMNS'], u42), 'OPEN'),
  ('U41 quiver flavour, axion DM, leptogenesis', E('U41', ['M_s_in', 'H_INF', 'theta_a', 'T_rh', 'M_PS', 'quiver_flavour_corr'], ['theta_needed', 'Omega_axion', 'beta_iso', 'light_flavour_hierarchy', 'light_nu_ordering', 'light_axion_DM', 'light_leptogenesis'], u41), 'CONDITIONAL'),
  ('U29 inflaton-breaking coupling', E('U29', ['c_H', 'M_PS', 'H_INF', 'T_rh', 'N_star'], ['c_H_min', 'N_roll', 'light_breaking_during_inflation'], u29), 'CONDITIONAL'),
@@ -474,7 +481,7 @@ for k, (v, _) in DIALS.items(): B.set(**{k: v})
 B.set(H_INF=KC.H_INF, Ginf=decays.GINF)
 mem = M.WheelMemory(os.environ.get('LB_MEM', os.path.join(HERE, 'live_board.sqlite')))
 epochs = {'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
-          'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U45': 1, 'U46': 4, 'U47': 4, 'U48': 4, 'U49': 4, 'U50': 4, 'U51': 4, 'U18': 7, 'U19': 4, 'U20': 4}
+          'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U45': 1, 'U46': 4, 'U47': 4, 'U48': 4, 'U49': 4, 'U50': 4, 'U51': 4, 'U52': 4, 'U18': 7, 'U19': 4, 'U20': 4}
 M.instrument(B, mem, epochs, verified={n for n, _, s in rows if s in ('DERIVED', 'CONDITIONAL')})
 
 t = time.time(); s = B.spin(); secs = time.time() - t; mem.flush(); o = s['outputs']

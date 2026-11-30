@@ -21,7 +21,26 @@ def o7_spin(c):
     import numpy as np; v = np.rint(Ke[o, o, :]).astype(int); return 1.0 if all(x % 2 == 0 for x in v) else 0.0
 def n_o3(weights, deg, k):
     import poles; return float(sum(1 for c in poles.fixed_components(weights, deg, k) if c['dim'] == 0))
+def source_quiver_dp3(spec):
+    """C146 one host: SM-like quiver at the dP3 point (C122 18-field phase, C137 unique superpotential) on spec['host']; dark wall at the swapped dP1 pair."""
+    import dpquiver as DQ
+    host = spec['host']; h, O7 = host.split(':'); c = _ring(host); st = c['state']
+    hod = json.load(open(f'{CR}/c90_index.json')).get(h, {}).get('hodge')
+    if hod is None:
+        for f in glob.glob(f'{CR}/C84_triangle_[01].json') + glob.glob(f'{CR}/C90tri_[01].json'):
+            for r in json.load(open(f)):
+                if r.get('hash') == h and r.get('hodge'): hod = r['hodge']
+    sm = json.load(open(f'{CR}/C122_dPn_SM.json'))['dP3']; s18 = [x for x in sm if x['fields'] == 18][0]['best']
+    triv = DQ.trivial_cycles(host, 3); shrink = {r['key']: r for r in json.load(open(f'{CR}/C121_shrink_dP3.json'))}.get(host, {})
+    pairs = [l for l in st['lab'] if st['sig'][st['lab'].index(l)] != st['lab'].index(l)]
+    return dict(kind='dP3', visible_local=1.0, quiver_singlets=1.0, higgs_genus=1.0, higgs_parity=1.0, yukawa_points=2.0, ps_vectorlike=1.0,
+                Y_massless_clean=1.0 if any(t['trivial'] >= 1 for t in triv) else 0.0, ps_baryon_protected=1.0, fS_fold_over_v6=-1.0, thread_on_visible=0.0,
+                visible_mode=2.0, NY_u=0.0, NY_d=0.0, quiver_D7_min=float(s18['D7_needed']), quiver_tadpole_solutions=1.0,
+                chi_geom=2.0*(hod[1] - hod[0]), fold_room_whitney=c['room'], fold_h21m=st['bulk']/0.39 - 1, bulk_min=st['bulk'],
+                dPn_available=1.0 if shrink.get('shrink_ratio', 0) > 1e3 else 0.0, fold_O7_spin=o7_spin(c), d7_tadpole_eff=1.0 if 2*s18['D7_needed'] <= c['room'] else 0.0,
+                dark_pair_present=1.0 if pairs else 0.0)
 def source_quiver(spec):
+    if spec.get('kind') == 'dP3': return source_quiver_dp3(spec)
     import quiver as Q
     assert Q.validate()['PASS'], 'quiver control failed'
     S = Q.pati_salam(); ok = [x for x in S if x['anomaly_ok']]
@@ -69,7 +88,12 @@ def running_unify():
     return dict(M_s=best[1], M_PS=best[2], alpha_inv=best[3], unif_resid=best[0])
 def strings(master, src, branch):
     d = {}
-    if branch == 'quiver':
+    if branch == 'quiver' and src.get('kind') == 'dP3':
+        # C146: no Pati-Salam -> the volume comes from the LVS closure itself (chi of the host, g_s, W0; a = 2 pi, A = 1), not from PS unification
+        chi_ = src['chi_geom']; gs_ = master.get('g_s', 0.12); W0_ = master.get('W0', 10.0); a_ = 2*math.pi
+        xi_ = abs(chi_)*1.2020569/(2*(2*math.pi)**3); ts_ = (xi_/(2*gs_**1.5))**(2/3); Vol_ = 3*W0_*math.sqrt(ts_)/(4*a_)*math.exp(a_*ts_)
+        d.update(Vol=Vol_, M_s_in=MP/math.sqrt(Vol_), M_PS=MP/math.sqrt(Vol_), alpha_G_inv=float('nan'), d_a4_aL=0.0, ps_coupling_match=1.0, tau_s_LVS=ts_)
+    elif branch == 'quiver':
         u = running_unify(); d['ps_coupling_match'] = 1.0 if u['unif_resid'] < 0.5 else 0.0; d.update(M_s_in=u['M_s'], M_PS=u['M_PS'], alpha_G_inv=u['alpha_inv'], d_a4_aL=u['unif_resid'], Vol=(MP/u['M_s'])**2)
     else: d.update(Vol=master['Vol'], M_s_in=MP/math.sqrt(master['Vol']), M_PS=master.get('M_PS', 6.55e12))
     Vol = d['Vol']
@@ -85,7 +109,9 @@ def strings(master, src, branch):
     d['chi'] = src.get('chi_geom', master.get('chi', 24.0))
     # D3 budget threads
     budget = src['quiver_D7_min'] if branch == 'quiver' and src.get('quiver_D7_min', -1) > 0 else master.get('visible_budget', 12.0); d['visible_budget'] = budget
-    if 'fold_room_whitney' in src: d['room_left'] = src['fold_room_whitney'] - budget; d['fold_tadpole'] = d['room_left']
+    walls = 2 if master.get('dD_p') is not None else 1      # C146: a mirror dark wall needs its own copy of the visible quiver's charge
+    d['walls'] = walls
+    if 'fold_room_whitney' in src: d['room_left'] = src['fold_room_whitney'] - walls*budget; d['fold_tadpole'] = d['room_left']
     # monopole relic from M_PS (one thread)
     # Kibble relic only if PS breaks after inflation; same rule as U28 (M_PS > 3 H_inf and T_rh < M_PS -> diluted away)
     T_rh = master.get('T_rh') or 8.94e8

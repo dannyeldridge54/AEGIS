@@ -595,5 +595,18 @@
   "NGC 6397 turn-off stars + atomic diffusion (Korn et al. 2006, Nature 442, 657); sigma in dex",
   "2006",
   "checked 2026-11-30: standard depletion-corrected reference"
+ ],
+ "EotWash_lambda_um": [
+  52.0,
+  null,
+  "Lee et al. PRL 124 (2020) 101101: inverse-square law holds to 52 um (95%, gravitational-strength Yukawa)",
+  "2020"
+ ],
+ "GW_speed_bound": [
+  3e-15,
+  null,
+  "GW170817/GRB170817A: -3e-15 < c_g/c - 1 < 7e-16 (Abbott et al. ApJL 848 L13)",
+  "2017",
+  "checked 2026-11-30: still the best bound"
  ]
 }

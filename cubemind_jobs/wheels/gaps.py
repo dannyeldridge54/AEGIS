@@ -31,6 +31,7 @@ CAVEATS = [
  ('One geometry: quiver_mirror has its visible sector at the P^2 point of adf9, Yukawas from a dP1 point, the dark wall on no host', 'derivation', 'put all three on one host (dP3 + swapped dP1 pair: a723d5aa1c7b:x2)'),
  ('Neutrino absolute scale: U40 m3 = 0.0486 eV is 3% below sqrt(dm31^2) = 0.0503 eV; the lens never checks m3 against oscillations', 'container', 'oscillation-consistency light on U40'),
  ('PREREG_D633_FORWARD_RUNNING.md hash mismatch (older branch: edited after locking)', 'test', 'report to the owning chat; do not edit'),
+ ('U4 engine (SERAPIS N*, tools/serapis_calc/nstar.py) throws a math-domain error for some pulses (rho_end <= 0 region)', 'wiring', 'guard nstar.py or bound its inputs; compass treats it as a wall'),
  ('44 older PREREG locks have no .sha256 (none in this branch)', 'test', 'hash them as of today with a note, or leave as legacy'),
  ('Superseded candidates still carry the inherited thread (U50 OUT there)', 'wiring', 'move them to thread_amp or freeze them as history'),
  ('Reheating uses the SERAPIS inflaton (m = 0.866 H) but SERAPIS predicts r ~ 5e-4 while the field needs r <= 4.9e-6: the inflaton identity is unresolved', 'derivation', 'G42: which field inflates on the quiver branch'),

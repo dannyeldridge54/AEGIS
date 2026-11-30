@@ -12,8 +12,9 @@ def grid(k, n=25):
 def score_at(cand, over):
     C = WH.CFG['candidates'][cand]['field']; keep = dict(C['master']); C['master'].update(over)
     try: L = FD.spin_field(cand, quiet=True)['L']
+    except Exception as e: L = {'CRASH:' + type(e).__name__: 'OUT'}      # C146: a pulse that breaks a wheel is a wall, not the end of the breath
     finally: C['master'].clear(); C['master'].update(keep)
-    return S.score(L), L
+    return (S.score(L) if not any(k.startswith('CRASH') for k in L) else 10**6), L
 def run(cand, cycles=6):
     M = WH.CFG['candidates'][cand]['field']['master']; keys = [k for k in BOX if M.get(k) is not None]
     state = {k: M[k] for k in keys}; hist = []; s0, L0 = score_at(cand, state)
