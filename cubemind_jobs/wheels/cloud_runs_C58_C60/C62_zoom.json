@@ -1,0 +1,290 @@
+{
+ "loss": 1.9614721119797967,
+ "counts": {
+  "IN": 36,
+  "EDGE": 9,
+  "OUT": 0
+ },
+ "valleys": {
+  "eig": [
+   -0.0023443095371002243,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.022549567689653476,
+   3.2035315455661886
+  ],
+  "flat": [
+   {
+    "Vol": 0.97,
+    "delta": -0.25
+   },
+   {
+    "omega_p": 1.0
+   },
+   {
+    "mu_ratio": 1.0
+   },
+   {
+    "phi_dil": 1.0
+   },
+   {
+    "T_rh": 1.0
+   },
+   {
+    "eps_centre": 1.0
+   },
+   {
+    "Vol": -0.26,
+    "delta": -0.96
+   }
+  ]
+ },
+ "stiff": [
+  {
+   "m32": -0.99
+  }
+ ],
+ "switches": {
+  "dN_base": {
+   "at": 0.0,
+   "flipped_loss": 76.218,
+   "moved": {
+    "U4:dNeff": [
+     "IN",
+     "OUT"
+    ],
+    "U4:Yp": [
+     "IN",
+     "OUT"
+    ],
+    "U4:DH": [
+     "EDGE",
+     "OUT"
+    ],
+    "U19:Yp19": [
+     "IN",
+     "OUT"
+    ],
+    "U19:DH19": [
+     "EDGE",
+     "OUT"
+    ]
+   }
+  },
+  "seq_power": {
+   "at": 1.0,
+   "flipped_loss": 21.692,
+   "moved": {
+    "U12h:higgs_tanb": [
+     "IN",
+     "OUT"
+    ],
+    "U13:stability": [
+     "IN",
+     "OUT"
+    ]
+   }
+  },
+  "NY_d": {
+   "at": 0.0,
+   "flipped_loss": 5.961,
+   "moved": {
+    "U12h:higgs_tanb": [
+     "IN",
+     "OUT"
+    ]
+   }
+  },
+  "psi_massive": {
+   "at": 1.0,
+   "flipped_loss": 41.166,
+   "moved": {
+    "U24:decoupling": [
+     "IN",
+     "OUT"
+    ],
+    "U24:Neff": [
+     "IN",
+     "OUT"
+    ],
+    "U26:decoupling_assumption": [
+     "IN",
+     "OUT"
+    ]
+   }
+  },
+  "visible_mode": {
+   "at": 1.0,
+   "flipped_loss": 9.961,
+   "moved": {
+    "U25:visible": [
+     "IN",
+     "OUT"
+    ],
+    "U26:sequestering": [
+     "IN",
+     "OUT"
+    ]
+   }
+  },
+  "dPn_available": {
+   "at": 1.0,
+   "flipped_loss": 5.961,
+   "moved": {
+    "U25:visible": [
+     "IN",
+     "OUT"
+    ]
+   }
+  },
+  "hidden_curlyF0": {
+   "at": 1.0,
+   "flipped_loss": 5.961,
+   "moved": {
+    "U27:hidden_sector": [
+     "IN",
+     "OUT"
+    ]
+   }
+  },
+  "d7_tadpole_eff": {
+   "at": 1.0,
+   "flipped_loss": 5.961,
+   "moved": {
+    "U27:D7_tadpole": [
+     "IN",
+     "OUT"
+    ]
+   }
+  },
+  "fw_visible": {
+   "at": 1.0,
+   "flipped_loss": 1.961,
+   "moved": {
+    "U27:FW_visible": [
+     "IN",
+     "EDGE"
+    ]
+   }
+  },
+  "Y_massless_clean": {
+   "at": 1.0,
+   "flipped_loss": 5.961,
+   "moved": {
+    "U27:hypercharge": [
+     "IN",
+     "OUT"
+    ]
+   }
+  },
+  "whitney_flux_ok": {
+   "at": 1.0,
+   "flipped_loss": 1.961,
+   "moved": {
+    "U26:FW": [
+     "IN",
+     "EDGE"
+    ]
+   }
+  },
+  "ps_vectorlike": {
+   "at": 0.0,
+   "flipped_loss": 1.961,
+   "moved": {
+    "U27:PS_vectorlike": [
+     "EDGE",
+     "IN"
+    ]
+   }
+  }
+ },
+ "assumptions": {
+  "eps_centre": "KL centring offset; unknown (C5) - 0 = perfectly centred",
+  "NY_u": "hypercharge flux on the H_u curve; unknown (C22)",
+  "NY_d": "hypercharge flux on the H_d curve; unknown (C22)",
+  "rho_w": "assumed w0-wa correlation (C21)",
+  "omega_p": "omega'_S = 3 - 2 omega_S (1409.1931 Eq 3.13); C60: = 1 DERIVED-CONDITIONAL (alpha' term gives omega_S = 1; A_s S-independent because hidden curly F = 0, f = T; W_dS shift assumed small)"
+ },
+ "stale": [
+  [
+   "running",
+   "Planck 2018",
+   "2018-07",
+   8.3
+  ],
+  [
+   "omega_b",
+   "Planck+ACT DR6, Louis 2025",
+   "2025-06",
+   1.4
+  ],
+  [
+   "sum_mnu_95",
+   "DESI DR2+CMB, 2503.14738",
+   "2025-03",
+   1.7
+  ],
+  [
+   "delta_CP",
+   "T2K+NOvA joint, Nature 2025",
+   "2025-10",
+   1.1
+  ],
+  [
+   "m_bb_90",
+   "KamLAND-Zen, 2406.11438",
+   "2024-06",
+   2.4
+  ],
+  [
+   "proton_e_pi0_90",
+   "Super-K I-IV, 2010.16098",
+   "2020-12",
+   5.9
+  ],
+  [
+   "DESI_w0wa_PantheonP",
+   "DESI DR2+CMB, 2503.14738 (rho -0.55, D1627)",
+   "2025-03",
+   1.7
+  ],
+  [
+   "DESI_w0wa_Union3",
+   "DESI DR2+CMB (rho -0.54, D1627)",
+   "2025-03",
+   1.7
+  ],
+  [
+   "DESI_w0wa_DESY5",
+   "DESI DR2+CMB (rho -0.59, D1627)",
+   "2025-03",
+   1.7
+  ],
+  [
+   "m_h",
+   "PDG",
+   "2025-06",
+   1.4
+  ],
+  [
+   "m_t",
+   "PDG 2025",
+   "2025-06",
+   1.4
+  ]
+ ],
+ "not_IN": {
+  "U27:PS_vectorlike": "EDGE",
+  "U27:v6_fS": "EDGE",
+  "U4:theta12": "EDGE",
+  "U4:DH": "EDGE",
+  "U22:hidden_EFT": "EDGE",
+  "U18:PantheonP": "EDGE",
+  "U18:Union3": "EDGE",
+  "U18:DESY5": "EDGE",
+  "U19:DH19": "EDGE"
+ }
+}
