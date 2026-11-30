@@ -162,8 +162,10 @@
    0.12006688592959408
   ],
   "ties": [
+   "U24:Neff",
    "U39:r_prediction",
-   "U4:n_s"
+   "U4:n_s",
+   "U53:a2_a3_meet"
   ],
   "role": "?",
   "what": "chosen/assumed dial g_s: the band the whole field allows",
@@ -190,7 +192,7 @@
   "target": null,
   "band": [
    0.3,
-   3.0000000000000004
+   3
   ],
   "ties": [],
   "role": "master",
@@ -202,7 +204,7 @@
   "target": null,
   "band": [
    0.001,
-   0.3390661063224878
+   0.3438280109668161
   ],
   "ties": [
    "U48:extra_radiation"
@@ -228,7 +230,7 @@
   "target": null,
   "band": [
    1e-06,
-   0.09174412332604175
+   0.09433916037765772
   ],
   "ties": [
    "U32:EP",
@@ -243,7 +245,7 @@
   "kind": "compass",
   "target": null,
   "band": [
-   1.6350900158505009e-09,
+   1.6237278090399739e-09,
    1.0
   ],
   "ties": [
@@ -258,7 +260,7 @@
   "target": null,
   "band": [
    1e-25,
-   3.608208843997362e-20
+   3.9782291687770196e-20
   ],
   "ties": [
    "U48:lace_neutrino"
@@ -272,10 +274,9 @@
   "target": null,
   "band": [
    4.354673428958488,
-   14.59304027032915
+   14.79798752085751
   ],
   "ties": [
-   "U13:stability",
    "U38:soft_scale",
    "U39:r_prediction",
    "U4:n_s"

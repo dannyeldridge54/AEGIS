@@ -64,8 +64,89 @@ def dh_light(pull_obs):
     """C56: D/H refreshed: obs 2.510 +- 0.028 e-5 (Pettini & Cooke 2025, 8 systems), omega_b 0.02250 (Planck+ACT DR6, Louis 2025; D/H ~ omega_b^-1.6),
     PRIMAT theory sigma 1.5 % (PREREG_W5_BBN_THEORY). The engine's pull is against Cooke 2018 (2.527 +- 0.030) at omega_b 0.02237."""
     pred = (2.527 + pull_obs*0.030)*(0.02250/0.02237)**(-1.6); return gl((pred - 2.510)/math.hypot(0.028, 0.015*pred))
+def _u4_raw(C, dN_eff):   # C165: the direct solver (1.3 s): per-term predictions, numeric pulls, pass flags
+    ev = EN['ns']['ev'](d3, dN_eff, dict(EN['Hx'].ADOPTED, C=C)); p = EN['ns']['pulls'](ev)
+    terms = [(t['id'], t['kind'], float(t['ours']), (float(p[t['id']]) if t['kind'] == 'gauss' else (1.0 if p.get(t['id']) == 'ok' else 0.0))) for t in ev['terms']]
+    return terms, float(p['pull_Yp']), float(p['pull_DH'])
+_U4G = {}
+def _u4_table(dN_eff):
+    """C165 speed: U4 depends on C alone (dN_eff fixed) and smoothly; tabulated once on 81 points in log C (file-cached), cubic in log C; flags from the nearest node.
+    Checked against the direct solver (u4_check): pulls agree to << 0.01 sigma."""
+    key = round(dN_eff, 9)
+    if key in _U4G: return _U4G[key]
+    fn = os.path.join(HERE, 'cloud_runs', f'u4_table_{key:+.9f}.json'); ver = getattr(EN['ns']['ev'], '__code__', None); ver = __import__('hashlib').sha256(ver.co_code + repr(ver.co_consts).encode()).hexdigest()[:16] if ver else '0'   # C166: stable across processes (hash() is salted per process)
+    tab = json.load(open(fn)) if os.path.exists(fn) else None
+    if not tab or tab.get('ver') != ver:
+        lc_all = [math.log(1e-9) + (math.log(1e-3) - math.log(1e-9))*i/160 for i in range(161)]; good = []
+        for x in lc_all:
+            try: good.append((x, _u4_raw(math.exp(x), dN_eff)))
+            except Exception: good.append((x, None))
+        # keep the longest unbroken run of nodes where the solver works; outside it u4 calls the solver directly (and a failure stays a wall)
+        best, cur = [], []
+        for x, r in good:
+            if r is None: best = max(best, cur, key=len); cur = []
+            else: cur.append((x, r))
+        best = max(best, cur, key=len); lc = [x for x, _ in best]; rows = [r for _, r in best]
+        tab = dict(ver=ver, lc=lc, ids=[t[0] for t in rows[0][0]], kinds=[t[1] for t in rows[0][0]], ours=[[t[2] for t in r[0]] for r in rows], pv=[[t[3] for t in r[0]] for r in rows], Yp=[r[1] for r in rows], DH=[r[2] for r in rows])
+        _U4G[key] = (tab, _u4_splines(tab)); trust = []
+        for a, b in zip(lc, lc[1:]):   # verify every interval at its midpoint against the solver itself; untrusted intervals always go to the solver
+            xm = (a + b)/2
+            try: tr, pY, pD = _u4_raw(math.exp(xm), dN_eff)
+            except Exception: trust.append(False); continue
+            _, sp_ = _U4G[key]; o_ = sp_['ours'](xm); pv_ = sp_['pv'](xm); ok = abs(float(sp_['Yp'](xm)) - pY) < 0.01 and abs(float(sp_['DH'](xm)) - pD) < 0.01
+            for k, (tid, kind, ov, pvv) in enumerate(tr):
+                if kind == 'gauss': ok = ok and abs(float(pv_[k]) - pvv) < 0.01
+                ok = ok and (kind == 'gauss' or tid == 'running' or abs(float(o_[k]) - ov) <= 1e-3*max(abs(ov), 1e-12) or abs(ov) < 1e-12)   # C166: scored values are judged by their pull (below)
+                if tid == 'running': ok = ok and abs(float(o_[k]) - ov)/0.0052 < 0.01   # the running is scored against ACT (sigma 0.0052)
+            trust.append(bool(ok))
+        tab['trust'] = trust
+        # C166: refine where the check failed - split each untrusted interval, re-check both halves (up to 3 times); still failing -> stays on the solver
+        for _depth in range(3):
+            if all(tab['trust']): break
+            nodes = list(zip(tab['lc'], tab['ours'], tab['pv'], tab['Yp'], tab['DH'])); add = []
+            for j, tr_ in enumerate(tab['trust']):
+                if tr_: continue
+                xm = (tab['lc'][j] + tab['lc'][j + 1])/2
+                try: r_ = _u4_raw(math.exp(xm), dN_eff); add.append((xm, [q[2] for q in r_[0]], [q[3] for q in r_[0]], r_[1], r_[2]))
+                except Exception: pass
+            if not add: break
+            nodes = sorted(nodes + add, key=lambda q: q[0])
+            tab.update(lc=[q[0] for q in nodes], ours=[q[1] for q in nodes], pv=[q[2] for q in nodes], Yp=[q[3] for q in nodes], DH=[q[4] for q in nodes])
+            _U4G[key] = (tab, _u4_splines(tab)); trust = []
+            for a, b in zip(tab['lc'], tab['lc'][1:]):
+                xm = (a + b)/2
+                try: tr, pY, pD = _u4_raw(math.exp(xm), dN_eff)
+                except Exception: trust.append(False); continue
+                _, sp_ = _U4G[key]; o_ = sp_['ours'](xm); pv_ = sp_['pv'](xm); ok = abs(float(sp_['Yp'](xm)) - pY) < 0.01 and abs(float(sp_['DH'](xm)) - pD) < 0.01
+                for k, (tid, kind, ov, pvv) in enumerate(tr):
+                    if kind == 'gauss': ok = ok and abs(float(pv_[k]) - pvv) < 0.01
+                    ok = ok and (kind == 'gauss' or tid == 'running' or abs(float(o_[k]) - ov) <= 1e-3*max(abs(ov), 1e-12) or abs(ov) < 1e-12)   # C166: scored values are judged by their pull (below)
+                    if tid == 'running': ok = ok and abs(float(o_[k]) - ov)/0.0052 < 0.01
+                trust.append(bool(ok))
+            tab['trust'] = trust
+        json.dump(tab, open(fn, 'w'))
+    _U4G[key] = (tab, _u4_splines(tab)); return _U4G[key]
+def _u4_splines(tab):
+    from scipy.interpolate import CubicSpline as _CS
+    import numpy as _np
+    lc = _np.array(tab['lc']); O = _np.array(tab['ours']); LOG = [bool((O[:, k] > 0).all() and O[:, k].max()/O[:, k].min() > 3) for k in range(O.shape[1])]   # quantities spanning decades: cubic in log
+    O2 = O.copy()
+    for k, lg in enumerate(LOG):
+        if lg: O2[:, k] = _np.log(O[:, k])
+    so = _CS(lc, O2); sp = dict(ours=(lambda x, so=so, LOG=LOG: _np.array([_np.exp(v) if LOG[k] else v for k, v in enumerate(so(x))])), pv=_CS(lc, _np.array(tab['pv'])), Yp=_CS(lc, tab['Yp']), DH=_CS(lc, tab['DH']))
+    return sp
 def u4(C, dN_eff):
-    ev = EN['ns']['ev'](d3, dN_eff, dict(EN['Hx'].ADOPTED, C=C)); p = EN['ns']['pulls'](ev); out = {}
+    tab, sp = (None, None) if os.environ.get('U4_DIRECT') else _u4_table(dN_eff)
+    _j = None if tab is None else next((j for j in range(len(tab['lc']) - 1) if tab['lc'][j] <= math.log(C) <= tab['lc'][j + 1]), None)
+    if tab is None or _j is None or not tab.get('trust', [False]*999)[_j]:   # outside the table or in an interval that failed its check: the solver itself
+        terms, pY, pD = _u4_raw(C, dN_eff)
+    else:
+        x = math.log(C); i = min(range(len(tab['lc'])), key=lambda j: abs(tab['lc'][j] - x))
+        ours, pv = sp['ours'](x), sp['pv'](x)
+        terms = [(tab['ids'][k], tab['kinds'][k], float(ours[k]), float(pv[k]) if tab['kinds'][k] == 'gauss' else tab['pv'][i][k]) for k in range(len(tab['ids']))]
+        pY, pD = float(sp['Yp'](x)), float(sp['DH'](x))
+    out = {}; p = {tid: (pvv if kind == 'gauss' else ('ok' if pvv >= 0.5 else 'no')) for tid, kind, _, pvv in terms}; p['pull_Yp'] = pY; p['pull_DH'] = pD
+    ev = dict(terms=[dict(id=tid, kind=kind, ours=o_) for tid, kind, o_, _ in terms])
     for t in ev['terms']:
         pv = p.get(t['id']); out[t['id']] = t['ours']
         if t['id'] in ('wino', 'gluino', 'proton'): out['legacy_' + t['id']] = t['ours']; out.pop(t['id'], None); continue   # C49: old low-scale items, superseded by U23

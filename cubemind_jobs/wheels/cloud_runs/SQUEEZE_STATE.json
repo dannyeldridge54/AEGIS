@@ -1,0 +1,270 @@
+{
+ "compass|quiver_onehost|W0": {
+  "sig": "1ba1ca7a1ac4dc96",
+  "stable": 2
+ },
+ "compass|quiver_onehost|g_s": {
+  "sig": "26e78b606c1bb8fb",
+  "stable": 2
+ },
+ "compass|quiver_onehost|p": {
+  "sig": "0f29de731d8d4e7f",
+  "stable": 2
+ },
+ "compass|quiver_onehost|mu_ratio": {
+  "sig": "4a9e52a2faaae837",
+  "stable": 2
+ },
+ "compass|quiver_onehost|xi_D": {
+  "sig": "4ecc7920799be287",
+  "stable": 2
+ },
+ "compass|quiver_onehost|lamHD": {
+  "sig": "ce8487ecf14c5836",
+  "stable": 2
+ },
+ "compass|quiver_onehost|thread_amp": {
+  "sig": "43f6d6cb79bb7967",
+  "stable": 2
+ },
+ "compass|quiver_onehost|dark_mismatch": {
+  "sig": "665c28d09d7c20c5",
+  "stable": 2
+ },
+ "compass|quiver_onehost|theta2_D": {
+  "sig": "3e03a373dd936506",
+  "stable": 2
+ },
+ "quiver_onehost|knob_tauY": {
+  "sig": "032c62d1f8397dbb",
+  "band": [
+   75.60005917095407,
+   90.96486889517553
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_branch": {
+  "sig": "9b57c1040db0cb59",
+  "band": [
+   1e-06,
+   0.0064516079551994975
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_MN3": {
+  "sig": "e3419803a181f839",
+  "band": [
+   8146053642446.7705,
+   9005411876223.37
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_cpAD": {
+  "sig": "09ae99e9333c8ac3",
+  "band": [
+   0.03870295639260585,
+   1.0
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_eps_up": {
+  "sig": "636b22bf17f3825d",
+  "band": [
+   0.0031687313214063834,
+   0.004277257185705259
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_eps_down": {
+  "sig": "5973c434795b9cae",
+  "band": [
+   0.016158160849471984,
+   0.02181081404229345
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_eps_lepton": {
+  "sig": "aa4a9681650b3624",
+  "band": [
+   0.050670957920210626,
+   0.06839731642965452
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_q_up": {
+  "sig": "70553a2f4013e9d6",
+  "band": [
+   1.0896770966473144,
+   1.1176579598609941
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_q_down": {
+  "sig": "31aec66cc2d8ac64",
+  "band": [
+   0.6357384003911319,
+   0.6637187391095948
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_q_lepton": {
+  "sig": "f0f22ef038ad0005",
+  "band": [
+   0.7493789486321254,
+   0.7773637740442236
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_MN2": {
+  "sig": "ce4a096d99f035d7",
+  "band": [
+   19115833061212.438,
+   22209381198597.633
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_btau": {
+  "sig": "b918f9ebc51d5a2d",
+  "band": [
+   1.215100113667656,
+   2.214041141147945
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_ckm12": {
+  "sig": "65baf7e7bcfd9037",
+  "band": [
+   0.18008010687044518,
+   0.2701199574521891
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_ckm23": {
+  "sig": "48d94abb4438727c",
+  "band": [
+   0.03354419302383059,
+   0.050315823851729696
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_ckm13": {
+  "sig": "c868316d3e9703b9",
+  "band": [
+   0.002960033798822571,
+   0.004439990687853252
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_ckmd": {
+  "sig": "d5bd578c3316678a",
+  "band": [
+   0.13901611328125002,
+   2.13896484375
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_pmns12": {
+  "sig": "ded0d00b141ec8f8",
+  "band": [
+   0.24288110351562503,
+   0.3643173828124999
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_pmns13": {
+  "sig": "d91ad4b76310ece9",
+  "band": [
+   0.017560217879728255,
+   0.026339809230566356
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_pmns23": {
+  "sig": "a95bcb55dd8043a3",
+  "band": [
+   0.4610045572916668,
+   0.661
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_nuCP": {
+  "sig": "a5f62adb5480f1be",
+  "band": [
+   1.0,
+   359.0
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_n_dark": {
+  "sig": "3b85e4af82316898",
+  "band": [
+   0.0019226982579441483,
+   0.014077020471613709
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_Li7": {
+  "sig": "dc5d094976da4cd4",
+  "band": [
+   2.405999722516165,
+   5.593985729935206
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_OmegaL": {
+  "sig": "b076900a617193df",
+  "band": [
+   0.6701005859375,
+   0.6992998046874999
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_S8": {
+  "sig": "6212fb24cb3346b6",
+  "band": [
+   0.022836674998630003,
+   0.03124958843613649
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_beta": {
+  "sig": "9317ad245759626b",
+  "band": [
+   0.16300362610305158,
+   0.3909920875675212
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_W0flux": {
+  "sig": "e0dd3a9eec07bced",
+  "band": [
+   0.5,
+   1.0
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_NO3": {
+  "sig": "eb6d734108d91746",
+  "band": [
+   0.5,
+   64.0
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_EWSB": {
+  "sig": "c1c3940dcb038fea",
+  "band": [
+   1e-12,
+   7.088378097931288e-06
+  ],
+  "stable": 2
+ },
+ "quiver_onehost|knob_hid": {
+  "sig": "e61662e9a656ccdf",
+  "band": [
+   0.002395437067439138,
+   0.47747451396451757
+  ],
+  "stable": 2
+ }
+}

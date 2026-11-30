@@ -16,6 +16,8 @@ GOAL = dict(knob_tauY='G33', knob_MN3='G49', knob_MN2='G49', knob_branch='G27', 
 def load(p):
     p = os.path.join(HERE, 'cloud_runs', p); return json.load(open(p)) if os.path.exists(p) else {}
 def build(cand):
+    lg = {}
+    for L_ in load(f'C166_lungs_{cand}.json').get('layers', {}).values(): lg.update(L_.get('containers', {}))
     br = load(f'C158_breath_{cand}.json'); hs = load(f'C161_knob_session_{cand}.json').get('windows', {}); kn = load(f'KNOTS_{cand}.json'); fit = load(f'C162_knob_fits_{cand}.json').get('windows', {})
     F = WH.CFG['candidates'][cand]['field']; d = FD.strings(F['master'], FD._SRC.get(cand) or FD.wire(cand)[3], F['source']['type'])
     knot_of = dict(knob_tauY='hypercharge_D7_cycle', knob_branch='inflaton_branching_dark', knob_MN3='heavy_partner_m3', knob_cpAD='AD_CP_phase',
@@ -23,7 +25,9 @@ def build(cand):
     out = {}
     for k in WH.CFG.get('knob_boxes', {}):
         b = br.get(k, {})
-        if k in fit: win, src = (None, 'EMPTY: no value of the knob lights its lens') if fit[k].get('empty') else (tuple(fit[k]['window']), 'knob fit C162 (rolled with its group held at data centres)')
+        if k in fit and fit[k].get('empty'): win, src = None, 'EMPTY: no value of the knob lights its lens'
+        elif k in lg: win, src = tuple(lg[k]['window']), 'lungs C166 (centre-out breath, both ways' + ('' if lg[k].get('solid') else '; NOT solid: in/out walls differ') + ')'
+        elif k in fit: win, src = tuple(fit[k]['window']), 'knob fit C162 (rolled with its group held at data centres)'
         elif b.get('islands') and not b.get('quiet'):
             isl = max(b['islands'], key=lambda w: w[1]/w[0] if w[0] > 0 else w[1]); win, src = tuple(isl), 'engine breath (best island)'
         elif k in hs: win, src = tuple(hs[k]['window']), 'hand knob session C161'

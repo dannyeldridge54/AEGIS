@@ -1,5 +1,5 @@
 {
- "t": "2026-11-30 15:35",
+ "t": "2026-11-30 16:43",
  "candidate": "quiver_onehost",
  "windows": {
   "knob_tauY": {
@@ -14,7 +14,9 @@
     "U53:sin2w"
    ],
    "held": [],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_branch": {
    "window": [
@@ -27,7 +29,9 @@
     "U48:extra_radiation"
    ],
    "held": [],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_MN3": {
    "window": [
@@ -59,7 +63,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_cpAD": {
    "window": [
@@ -72,7 +78,9 @@
     "U36:matter_asymmetry"
    ],
    "held": [],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_eps_up": {
    "window": [
@@ -108,7 +116,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_eps_down": {
    "window": [
@@ -139,7 +149,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_eps_lepton": {
    "window": [
@@ -170,7 +182,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_q_up": {
    "window": [
@@ -201,7 +215,9 @@
     "knob_q_down",
     "knob_q_lepton"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_q_down": {
    "window": [
@@ -232,7 +248,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_q_lepton": {
    "window": [
@@ -263,7 +281,9 @@
     "knob_q_down",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_MN2": {
    "window": [
@@ -293,7 +313,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_btau": {
    "window": [
@@ -323,7 +345,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_ckm12": {
    "window": [
@@ -353,7 +377,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_ckm23": {
    "window": [
@@ -383,7 +409,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_ckm13": {
    "window": [
@@ -413,7 +441,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_ckmd": {
    "window": [
@@ -443,7 +473,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_pmns12": {
    "window": [
@@ -473,7 +505,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 7,
+   "skipped": null
   },
   "knob_pmns13": {
    "window": [
@@ -503,7 +537,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_pmns23": {
    "window": [
@@ -533,7 +569,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 7,
+   "skipped": null
   },
   "knob_nuCP": {
    "window": [
@@ -563,7 +601,9 @@
     "knob_q_lepton",
     "knob_q_up"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_n_dark": {
    "window": [
@@ -576,7 +616,9 @@
     "U43:neutron_lifetime_beam"
    ],
    "held": [],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_Li7": {
    "window": [
@@ -589,7 +631,9 @@
     "U44:BBN_elements_Li7H"
    ],
    "held": [],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_OmegaL": {
    "window": [
@@ -602,7 +646,9 @@
     "U44:dark_energy_Omega_Lambda"
    ],
    "held": [],
-   "empty": false
+   "empty": false,
+   "squeezed": 7,
+   "skipped": null
   },
   "knob_S8": {
    "window": [
@@ -616,7 +662,9 @@
     "U48:lensing_S8_Planck"
    ],
    "held": [],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_beta": {
    "window": [
@@ -629,7 +677,9 @@
     "U36:birefringence"
    ],
    "held": [],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_W0flux": {
    "window": [
@@ -642,7 +692,9 @@
     "U36:W0_explicit"
    ],
    "held": [],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_NO3": {
    "window": [
@@ -655,7 +707,9 @@
     "U36:O3_poles"
    ],
    "held": [],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_EWSB": {
    "window": [
@@ -668,20 +722,9 @@
     "U38:radiative_EWSB"
    ],
    "held": [],
-   "empty": false
-  },
-  "knob_M1": {
-   "window": [
-    10000000.0,
-    100000000000000.0
-   ],
-   "centre": 1000000000.0,
-   "best_score": 228,
-   "lenses_moved": [
-    "U41:leptogenesis"
-   ],
-   "held": [],
-   "empty": true
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_hid": {
    "window": [
@@ -695,12 +738,14 @@
     "U22:hidden_cosmo"
    ],
    "held": [],
-   "empty": false
+   "empty": false,
+   "squeezed": 5,
+   "skipped": null
   },
   "knob_w0": {
    "window": [
-    -1.105474283854167,
-    -1.0310810546875002
+    -1.0868759765625002,
+    -1.0583973185221356
    ],
    "centre": -1.0,
    "best_score": 212,
@@ -709,12 +754,14 @@
     "U51:growth"
    ],
    "held": [],
-   "empty": false
+   "empty": false,
+   "squeezed": 22,
+   "pair": "knob_wa"
   },
   "knob_wa": {
    "window": [
-    -0.3777180989583333,
-    -0.05677083333333344
+    -0.25360177357991537,
+    -0.15706685384114588
    ],
    "centre": 0.0,
    "best_score": 212,
@@ -725,7 +772,22 @@
    "held": [
     "knob_w0"
    ],
-   "empty": false
+   "empty": false,
+   "squeezed": 0,
+   "pair": "knob_w0"
+  },
+  "knob_M1": {
+   "window": [
+    10000000.0,
+    100000000000000.0
+   ],
+   "centre": 1000000000.0,
+   "best_score": 228,
+   "lenses_moved": [
+    "U41:leptogenesis"
+   ],
+   "held": [],
+   "empty": true
   },
   "knob_dark_sign": {
    "window": [
@@ -742,6 +804,47 @@
    "held": [],
    "empty": false
   }
+ },
+ "squeeze": {
+  "squeezed": [
+   "knob_tauY",
+   "knob_branch",
+   "knob_MN3",
+   "knob_cpAD",
+   "knob_eps_up",
+   "knob_eps_down",
+   "knob_eps_lepton",
+   "knob_q_up",
+   "knob_q_down",
+   "knob_q_lepton",
+   "knob_MN2",
+   "knob_btau",
+   "knob_ckm12",
+   "knob_ckm23",
+   "knob_ckm13",
+   "knob_ckmd",
+   "knob_pmns12",
+   "knob_pmns13",
+   "knob_pmns23",
+   "knob_nuCP",
+   "knob_n_dark",
+   "knob_Li7",
+   "knob_OmegaL",
+   "knob_S8",
+   "knob_beta",
+   "knob_W0flux",
+   "knob_NO3",
+   "knob_EWSB",
+   "knob_hid",
+   "knob_w0",
+   "knob_wa"
+  ],
+  "skipped": [],
+  "full_scan": [
+   "knob_M1",
+   "knob_dark_sign"
+  ],
+  "spins_squeezing": 173
  },
  "all_knobs_at_window_centres": {
   "knobs": {
@@ -773,10 +876,10 @@
    "knob_W0flux": 0.75,
    "knob_NO3": 5.656854249492381,
    "knob_EWSB": 2.662400814665457e-09,
-   "knob_M1": 31622776601.683792,
    "knob_hid": 0.03381952320048424,
-   "knob_w0": -1.0682776692708336,
-   "knob_wa": -0.21724446614583337,
+   "knob_w0": -1.072636647542318,
+   "knob_wa": -0.20533431371053062,
+   "knob_M1": 31622776601.683792,
    "knob_dark_sign": 1.0
   },
   "counts": {

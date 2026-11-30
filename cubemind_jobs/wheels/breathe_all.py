@@ -15,14 +15,31 @@ def _one(cand, name, D=None):
     except Exception as e: return name, dict(error=f'{type(e).__name__}: {e}', trace=traceback.format_exc()[-400:])
 def run(cand):
     dials = PB.auto_dials(cand); t0 = time.time()
+    # C165 only turn what moved: a dial whose upstream units and data are unchanged since its last breath reuses that breath
+    import squeeze as Q, field as FD
+    pf = os.path.join(HERE, 'cloud_runs', f'C158_breath_{cand}.json'); prev = json.load(open(pf)) if os.path.exists(pf) else {}
+    ST = Q.load(); g = FD.wire(cand)[0]; reuse = {}; SIG = {}
+    for name, D in dials.items():
+        p = prev.get(name)
+        if not p or 'error' in p: continue
+        lz = sorted({t['lens'] for t in p.get('inside_out_up', []) + p.get('inside_out_down', [])}) or ['quiet']
+        SIG[name] = Q.sig(g, [l for l in lz if ':' in l], name + repr(D.get('box')) + repr(D.get('centre')))
+        if ST.get(f'breath|{cand}|{name}', {}).get('sig') == SIG[name]: reuse[name] = dict(p, reused=True)
+    todo = {k: v for k, v in dials.items() if k not in reuse}
     import multiprocessing as _mp
     with _mp.get_context('spawn').Pool(max(1, os.cpu_count() or 1), initializer=_init) as P:   # C162: fresh workers, each with its own cache (forked sqlite handles corrupt the file)                     # every dial pulsed at once (independent)
-        out = P.starmap(_one, [(cand, name, None if name in PB.DIALS else {k: v for k, v in D_.items() if k != 'force'}) for name, D_ in dials.items()])
+        out = P.starmap(_one, [(cand, name, None if name in PB.DIALS else {k: v for k, v in D_.items() if k != 'force'}) for name, D_ in todo.items()]) if todo else []
     for f in glob.glob('/tmp/wheel_lb_*_w*.sqlite*'):   # worker caches are throw-away
         try: os.remove(f)
         except OSError: pass
-    res = dict(out); json.dump(res, open(os.path.join(HERE, 'cloud_runs', f'C158_breath_{cand}.json'), 'w'), indent=1, default=float)
-    md = [f'# Breath of every open dial — `{cand}` ({time.strftime("%Y-%m-%d %H:%M")}, {len(dials)} dials, {time.time() - t0:.0f} s)', '',
+    res = {**reuse, **dict(out)}
+    for name in dict(out):   # remember what each fresh breath depended on
+        r_ = res[name]
+        if 'error' in r_: continue
+        lz = sorted({t['lens'] for t in r_.get('inside_out_up', []) + r_.get('inside_out_down', [])})
+        ST[f'breath|{cand}|{name}'] = dict(sig=Q.sig(g, [l for l in lz if ':' in l], name + repr(dials[name].get('box')) + repr(dials[name].get('centre'))))
+    Q.save(ST); json.dump(res, open(os.path.join(HERE, 'cloud_runs', f'C158_breath_{cand}.json'), 'w'), indent=1, default=float)
+    md = [f'# Breath of every open dial — `{cand}` ({time.strftime("%Y-%m-%d %H:%M")}, {len(dials)} dials, {len(reuse)} reused (nothing upstream moved), {time.time() - t0:.0f} s)', '',
           '| dial | role | centre | centre on best? | best islands | walls walking out (down / up) |', '|---|---|---|---|---|---|']
     for name, r in res.items():
         if 'error' in r: md.append(f'| {name} | | | | | ERROR {r["error"]} |'); continue

@@ -1,0 +1,135 @@
+"""C166 LUNGS (Danny, 30 Nov): the whole field breathes from the centre out, mirrored, with every container's walls moving on the same beat.
+LAYERS (centre -> out; each ring carries its dark twin, since the two sides are mirrored):
+  L1 first split (quantum side)   quark and lepton splits, mixing, neutrino partners | dark: the one number that breaks the copy (dark_mismatch)
+  L2 what they make               proton (mp_scale), neutron (dark n branch), electroweak (hypercharge cycle, EWSB) | dark: dark proton
+  L3 nuclei and atoms, the early fire   Li7, dark share at reheating, CP of the asymmetry, thermal leptogenesis | dark: xi_D, Higgs and neutrino laces
+  L4 the sky                      dark energy (w0, wa, Omega_L), lensing S8, birefringence, hidden scale | strings: W0, g_s, p, thread
+BEATS: on each beat every wall of every container in the layer takes ONE step at the same time (Jacobi: each holds its neighbours where they were on the last beat).
+  INHALE   each step halves the gap inside <-> outside (one FRACTURE level); the measurement at every level is kept (band +- half gap), so any beat is a usable answer.
+  EXHALE   from full lungs every wall steps outward, growing, until caught again: the walls seen from outside.
+  BOTH WAYS  in-walls vs out-walls: agree -> solid; disagree -> hysteresis (a second island, or a wall that leans on a neighbour).
+  INTERACTION  a wall that moves only because a neighbour moved on the same beat is logged as a lean (who pushes whom).
+Then the next layer breathes with the inner layers held at their centres.  python lungs.py [cand ...] -> cloud_runs/C166_lungs_<cand>.json"""
+import json, os, sys, math, time
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import wheel as WH, scanner as S, knobs_session as KS
+LAYERS = [
+ ('L1 first split', ['knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd',
+                     'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'knob_MN3', 'knob_MN2', 'knob_nuCP'], ['dark_mismatch']),
+ ('L2 what they make', ['mp_scale', 'knob_n_dark', 'knob_tauY', 'knob_EWSB'], ['dark_proton']),
+ ('L3 nuclei, atoms, the early fire', ['knob_Li7', 'knob_branch', 'knob_cpAD', 'knob_M1'], ['xi_D', 'lamHD', 'theta2_D']),
+ ('L4 the sky', ['knob_w0', 'knob_wa', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_hid', 'W0', 'g_s', 'p', 'thread_amp'], []),
+]
+TOL = 0.01
+def boxes(cand):
+    import compass_field as CF; B = dict(WH.CFG['knob_boxes']); B.update({k: v for k, v in CF.BOX.items()}); B['mp_scale'] = (0.1, 10.0); B['dark_proton'] = (1e-3, 1e9); return B
+def is_lin(k, box): return box[0] <= 0 or box[1]/box[0] < 20
+def mid(lin, a, b): return (a + b)/2 if lin else math.sqrt(a*b)
+def setting(state):
+    """turn a state of container values into one spin: knobs and master dials via over; the dark proton carries its own amount"""
+    over = {k: v for k, v in state.items() if k not in ('dark_proton', 'mp_scale')}; force = {}
+    if 'mp_scale' in state: force['mp_scale'] = state['mp_scale']
+    if 'dark_proton' in state:
+        R = json.load(open(os.path.join(HERE, 'data_registry.json'))); force.update(dD_p=state['dark_proton'], kappa_D=(R['omega_m'][0]/R['omega_b'][0] - 1)/state['dark_proton'])
+    return over, force
+def score(cand, state):
+    over, force = setting(state)
+    try:
+        g, d, der, src, where, F = __import__('field').wire(cand, over=over)
+        if force: d.update(force)
+        L, o = WH._lights(g, d); na = set(WH.CFG['applies'].get(F['source']['type'], {}).get('na', [])) | set(F.get('na', []))
+        L = S.dedupe({k: v for k, v in L.items() if k not in na}); return S.score(L), L
+    except Exception as e: return 10**6, {'CRASH:' + type(e).__name__: 'OUT'}
+def centre_of(cand, k, prev):
+    if prev.get(k): w = prev[k]['window']; B = boxes(cand)[k]; return mid(is_lin(k, B), w[0], w[1]) if not (not is_lin(k, B) and w[0] <= 0) else w[1]
+    C = KS.centres(cand)
+    if k in C: return C[k]
+    if k == 'mp_scale': return 1.0
+    if k == 'dark_proton':
+        import field as FD; return FD.wire(cand)[1].get('dD_p', 1e4)
+    return WH.CFG['candidates'][cand]['field']['master'].get(k)
+def breathe_layer(cand, name, members, held, prev, max_beats=14):
+    B = boxes(cand); log = []; walls = {}
+    members = [k for k in members if centre_of(cand, k, prev) is not None and k in B]
+    centre = {k: centre_of(cand, k, prev) for k in members}
+    for k in members:   # each wall: inside = centre, outside = remembered wall just past it (or unknown -> expand)
+        lin = is_lin(k, B[k]); w = prev.get(k, {}).get('window')
+        for side, sgn in (('lo', -1), ('hi', +1)):
+            walls[(k, side)] = dict(k=k, side=side, sgn=sgn, lin=lin, inside=centre[k], outside=None, step=((B[k][1] - B[k][0])*0.05 if lin else 1.25),
+                                    guess=(w[0] if side == 'lo' else w[1]) if w else None, done=False, levels=[])
+    s_ref, L_ref = score(cand, {**held, **centre}); beat = 0
+    def trial(wl):
+        k, lo, hi = wl['k'], *B[wl['k']]
+        if wl['outside'] is None:
+            if wl['guess'] is not None and wl['guess'] != wl['inside']: x = wl['guess']; wl['guess'] = None
+            else: x = wl['inside'] + wl['sgn']*wl['step'] if wl['lin'] else (wl['inside']*wl['step'] if wl['sgn'] > 0 else wl['inside']/wl['step'])
+            return min(max(x, lo), hi)
+        return mid(wl['lin'], wl['inside'], wl['outside'])
+    # ---- INHALE: all walls step on the same beat; neighbours held where they were on the last beat
+    while beat < max_beats and not all(w['done'] for w in walls.values()):
+        beat += 1; snap = dict(centre); moves = []
+        for key, wl in walls.items():
+            if wl['done']: continue
+            x = trial(wl); s, L = score(cand, {**held, **snap, wl['k']: x}); good = s <= s_ref
+            if wl['outside'] is None:
+                if good:
+                    wl['inside'] = x
+                    if x in B[wl['k']]: wl['done'] = True; wl['wall'] = ['box edge']
+                    wl['step'] = wl['step']*4 if wl['lin'] else wl['step']**4
+                else: wl['outside'] = x; wl['wall_L'] = L
+            else:
+                if good: wl['inside'] = x
+                else: wl['outside'] = x; wl['wall_L'] = L
+            if wl['outside'] is not None:
+                gap = abs(wl['outside'] - wl['inside']) if wl['lin'] else max(wl['outside'], wl['inside'])/min(wl['outside'], wl['inside']) - 1
+                wl['levels'].append(dict(beat=beat, inside=wl['inside'], outside=wl['outside'], half_gap=gap/2))   # the measurement at this fracture level
+                if (gap <= TOL*(B[wl['k']][1] - B[wl['k']][0])) if wl['lin'] else (gap <= TOL): wl['done'] = True
+        for k in members:   # recentre each container between its walls for the next beat (Jacobi: everyone moves together)
+            lo_, hi_ = walls[(k, 'lo')]['inside'], walls[(k, 'hi')]['inside']; centre[k] = mid(walls[(k, 'lo')]['lin'], lo_, hi_)
+        s_ref, L_ref = score(cand, {**held, **centre}); log.append(dict(beat=beat, phase='inhale', score=s_ref, open_walls=sum(not w['done'] for w in walls.values())))
+    inhale = {k: (walls[(k, 'lo')]['inside'], walls[(k, 'hi')]['inside']) for k in members}
+    # ---- EXHALE: from full lungs every wall steps out together until caught again (outside-in view)
+    exhale = {}
+    for k in members:
+        lo, hi = inhale[k]; lin = walls[(k, 'lo')]['lin']; res = []
+        for side, x0, sgn in (('lo', lo, -1), ('hi', hi, +1)):
+            x = x0; step = TOL*(B[k][1] - B[k][0]) if lin else 1 + TOL; last_good = x0
+            for _ in range(12):
+                x = (x + sgn*step) if lin else (x*step if sgn > 0 else x/step); x = min(max(x, B[k][0]), B[k][1])
+                s, _ = score(cand, {**held, **centre, k: x})
+                if s <= s_ref: last_good = x
+                if x in B[k] or s > s_ref + 16: break
+                step = step*2 if lin else step**2
+            res.append(last_good)
+        exhale[k] = tuple(res)
+    out = {}
+    for k in members:
+        i, e = inhale[k], exhale[k]; solid = all(abs(a - b) <= 0.05*max(abs(a), abs(b), 1e-12) for a, b in zip(i, e))
+        out[k] = dict(window=i, exhale_reach=e, solid=solid, walls=dict(lo=_wall(walls[(k, 'lo')], L_ref), hi=_wall(walls[(k, 'hi')], L_ref)),
+                      levels=dict(lo=walls[(k, 'lo')]['levels'], hi=walls[(k, 'hi')]['levels']), centre=centre[k])
+    return out, log, centre
+def _wall(wl, Lref):
+    L = wl.get('wall_L'); return wl.get('wall') or ([x for x in (L or {}) if S.SC[L[x]] > S.SC[Lref.get(x, 'IN')]][:3] if L else ['box edge'])
+def run(cand):
+    pf = os.path.join(HERE, 'cloud_runs', f'C166_lungs_{cand}.json'); prev = {}
+    if os.path.exists(pf):
+        for L_ in json.load(open(pf))['layers'].values(): prev.update(L_['containers'])
+    else:
+        kf = os.path.join(HERE, 'cloud_runs', f'C162_knob_fits_{cand}.json')
+        if os.path.exists(kf): prev = {k: dict(window=v['window']) for k, v in json.load(open(kf))['windows'].items() if v.get('window') and not v.get('empty')}
+    t0 = time.time(); held = {}; rep = dict(candidate=cand, t=time.strftime('%Y-%m-%d %H:%M'), layers={}, leans=[])
+    for name, vis, dark in LAYERS:
+        members = vis + dark; res, log, centre = breathe_layer(cand, name, members, held, prev)
+        rep['layers'][name] = dict(visible=vis, dark_twin=dark, containers=res, beats=log)
+        held.update(centre)   # the inner ring is held at its centres while the next ring breathes
+        # LEANS: a container's window moves when the inner layer is held at its new centres vs the old -> who pushes whom
+        for k, r_ in res.items():
+            p = prev.get(k, {}).get('window')
+            if p and any(abs(a - b) > 0.05*max(abs(a), abs(b), 1e-12) for a, b in zip(r_['window'], p)): rep['leans'].append(dict(container=k, layer=name, was=p, now=r_['window']))
+    rep['seconds'] = time.time() - t0; json.dump(rep, open(pf, 'w'), indent=1, default=float); return rep
+if __name__ == '__main__':
+    for c in (sys.argv[1:] or ['quiver_onehost', 'quiver_mirror']):
+        r = run(c); print(f"== {c}: breath centre -> out in {r['seconds']:.0f} s")
+        for name, L_ in r['layers'].items():
+            print(f"  {name}: {len(L_['containers'])} containers, {len(L_['beats'])} beats, not solid both ways: {[k for k, v in L_['containers'].items() if not v['solid']]}")
+        print('  leans (windows that moved when the inner rings were held at their new centres):', [(x['container'], [round(v, 4) for v in x['now']]) for x in r['leans']][:10])

@@ -1436,3 +1436,19 @@ recombination. Checked on CAMB itself: varying H0 62-76 and (w0, wa) changes the
 boltz_grid.py: a 25 x 25 CAMB grid (omega_b 0.0195-0.0255, omega_c 0.095-0.145; built in 21 s), bicubic splines: error <= 3e-6 against direct CAMB at random points.
 Outside the grid or for w0 + wa > -0.5 the song calls CAMB directly (exact). Total error <= 1e-5, 30x below Planck's error on l_A.
 Result: LCDM fit 8 s, w0waCDM 25 s; chi2 1443.49 (same as direct CAMB) and 1439.62 (direct 1439.61); w0 -0.949, wa -0.306 as before.
+
+## C165-C166 — the squeeze and the lungs: the field breathes from the centre out, every container on the same beat (2026-11-30)
+- SQUEEZE (squeeze.py; Danny: trap the light between mirrors and push them in): start from last pass's walls, confirm each (5 spins if it held), open outward until caught if
+  it moved, halve the gap to 1 %. Compass one-host ~6 min -> 29 s; knob fits ~10 min -> 7 s (1 s when nothing moved). Pairs (w0, wa) squeezed as a box (four mirrors).
+  'Holds still': a container whose upstream unit versions and data are unchanged and whose walls held twice is skipped; the breath reuses a dial's last result when nothing upstream moved.
+- U4 (n_s, r, running, BBN ring; 1.3 s per solve) tabulated in its one input C: 132 nodes, each interval checked at its midpoint against the solver, failing intervals split and
+  re-checked (3 levels), still-failing ones always go to the solver (109/131 trusted). Random check: 0 light flips, worst pull error 0.0012 sigma. Bug found: the table's version tag used
+  Python's hash(), salted per process, so every process rebuilt it (4-5 min) - now a stable hash.
+- LUNGS (lungs.py; Danny's design): rings from the centre out, each with its dark twin - L1 first split (quark/lepton splits, mixing, nu partners | dark_mismatch), L2 what they make
+  (proton, neutron dark branch, hypercharge cycle, EWSB | dark proton), L3 nuclei/atoms/early fire (Li7, dark share, CP, M1 | xi_D, laces), L4 the sky (w0, wa, Omega_L, S8, beta,
+  hidden scale, W0, g_s, p, thread). On each beat EVERY wall in the ring steps at once (Jacobi); inhale = one fracture level per beat (each level's measurement kept, +- half gap);
+  exhale from full lungs = walls seen from outside; in vs out compared (solid / not solid); leans logged. Inner rings held at their centres while the next breathes.
+  Both candidates breathed side by side in ~1 min. Not solid both ways: one-host dark_proton (its second, light island); mirror dark_mismatch and wa.
+  Lean found: with the inner rings at their centres the dark-energy window moves (one-host wa -0.54..-0.17; mirror w0 -1.07..-0.95, wa -0.25..-0.03) - the inner layers push on dark energy.
+- Engine: slow track = controls | compass (both candidates side by side) | song (both SN sets) | knots -> lungs (side by side) -> containers (lungs windows first). 14/14 controls,
+  teething 0 FAIL, lights unchanged (85/11/10, 99/10/7), gates 79/106 and 92/116.

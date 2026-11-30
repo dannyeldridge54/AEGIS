@@ -33,7 +33,41 @@ def centres(cand):
              knob_S8=0.025, knob_beta=R['beta_birefringence_deg'][0], knob_W0flux=1.0, knob_NO3=4.0, knob_EWSB=1e-8, knob_M1=1e9, knob_hid=0.01, knob_w0=-1.0, knob_wa=0.0, knob_dark_sign=1.0)
     return {k: v for k, v in c.items() if v is not None}
 def fit_all(cand, n=31):
-    C = centres(cand); B = WH.CFG['knob_boxes']; out = {}
+    """C165: knobs with a remembered window are SQUEEZED (squeeze.py); a knob whose dependencies did not change and whose walls held twice is skipped;
+    w0/wa are squeezed together as a box (four mirrors). Knobs with no memory get the full scan (below)."""
+    import squeeze as Q
+    prevf = os.path.join(HERE, 'cloud_runs', f'C162_knob_fits_{cand}.json'); prev = json.load(open(prevf))['windows'] if os.path.exists(prevf) else {}
+    ST = Q.load(); g = FD.wire(cand)[0]; C = centres(cand); B = WH.CFG['knob_boxes']; out = {}; spins = 0; skipped = []; squeezed = []
+    held_flav = {k: C[k] for k in FLAV if k in C}
+    for k, (lo, hi) in B.items():
+        p = prev.get(k)
+        if not p or p.get('empty') or not p.get('lenses_moved') or k in ('knob_dark_sign', 'knob_w0', 'knob_wa'): continue
+        key = f'{cand}|{k}'; sg = Q.sig(g, p['lenses_moved'], k); st = ST.get(key, {})
+        if st.get('sig') == sg and st.get('stable', 0) >= 2: out[k] = dict(p, skipped='holds still'); skipped.append(k); continue
+        held = dict(held_flav) if k in FLAV else {}; held.pop(k, None); lin = k in LIN or lo <= 0
+        sc = lambda x, held=held, k=k: S.score(S.dedupe(lights(cand, {**held, k: x})))
+        x0 = (p['window'][0] + p['window'][1])/2 if lin else math.sqrt(max(p['window'][0], 1e-300)*p['window'][1])
+        band, ns, _ = Q.squeeze1d(sc, x0, (lo, hi), tuple(p['window']), lin); spins += ns
+        same = abs(band[0] - p['window'][0]) <= 0.02*abs(p['window'][0] or 1) and abs(band[1] - p['window'][1]) <= 0.02*abs(p['window'][1] or 1)
+        ST[key] = dict(sig=sg, band=band, stable=(st.get('stable', 0) + 1) if same else 0)
+        out[k] = dict(p, window=band, squeezed=ns, skipped=None); squeezed.append(k)
+    # four mirrors: w0 and wa together
+    if 'knob_w0' in prev and 'knob_wa' in prev and not prev['knob_w0'].get('empty'):
+        sc2 = lambda a, b: S.score(S.dedupe(lights(cand, {'knob_w0': a, 'knob_wa': b})))
+        pw, pa = prev['knob_w0']['window'], prev['knob_wa']['window']
+        bx, by, ns = Q.box2d(sc2, ((pw[0] + pw[1])/2, (pa[0] + pa[1])/2), (B['knob_w0'], B['knob_wa']), (tuple(pw), tuple(pa)), (True, True)); spins += ns
+        out['knob_w0'] = dict(prev['knob_w0'], window=bx, squeezed=ns, pair='knob_wa'); out['knob_wa'] = dict(prev['knob_wa'], window=by, squeezed=0, pair='knob_w0'); squeezed += ['knob_w0', 'knob_wa']
+    Q.save(ST)
+    rest = {k: v for k, v in B.items() if k not in out}
+    full = _fit_full(cand, n, only=set(rest)) if rest else {}
+    out.update(full.get('windows', {}))
+    allk = {k: (v['window'][0] + v['window'][1])/2 if (k in LIN or v['window'][0] <= 0) else math.sqrt(max(v['window'][0], 1e-300)*v['window'][1]) for k, v in out.items() if v.get('window')}
+    Lall = lights(cand, allk); Lbase = lights(cand, {})
+    rep = dict(t=__import__('time').strftime('%Y-%m-%d %H:%M'), candidate=cand, windows=out, squeeze=dict(squeezed=squeezed, skipped=skipped, full_scan=sorted(rest), spins_squeezing=spins),
+               all_knobs_at_window_centres=dict(knobs=allk, counts=WH._count(Lall), base=WH._count(Lbase), still_OUT=[k for k, v in Lall.items() if v == 'OUT'], still_EDGE=[k for k, v in Lall.items() if v == 'EDGE']))
+    json.dump(rep, open(prevf, 'w'), indent=1, default=float); return rep
+def _fit_full(cand, n=31, only=None):
+    C = centres(cand); B = {k: v for k, v in WH.CFG['knob_boxes'].items() if only is None or k in only}; out = {}
     held_flav = {k: C[k] for k in FLAV if k in C}
     for k, (lo, hi) in B.items():
         held = dict(held_flav) if k in FLAV else {}
@@ -69,13 +103,9 @@ def fit_all(cand, n=31):
         base = lights(cand, held); moved = sorted({kk for _, _, L in sc for kk in L if L.get(kk) != base.get(kk)})
         empty = bool(moved) and not any(Lb.get(kk) == 'IN' for kk in moved if not kk.startswith('U55'))   # C162: its own lenses are never IN anywhere in the box
         out[k] = dict(window=(min(win), max(win)), centre=C.get(k), best_score=best, lenses_moved=moved, held=sorted(held), empty=bool(empty))
-    allk = {k: (v['window'][0] + v['window'][1])/2 if k in LIN else math.sqrt(max(v['window'][0], 1e-300)*v['window'][1]) for k, v in out.items()}
-    Lall = lights(cand, allk); Lbase = lights(cand, {})
-    rep = dict(t=__import__('time').strftime('%Y-%m-%d %H:%M'), candidate=cand, windows=out, all_knobs_at_window_centres=dict(knobs=allk, counts=WH._count(Lall), base=WH._count(Lbase),
-               still_OUT=[k for k, v in Lall.items() if v == 'OUT'], still_EDGE=[k for k, v in Lall.items() if v == 'EDGE']))
-    json.dump(rep, open(os.path.join(HERE, 'cloud_runs', f'C162_knob_fits_{cand}.json'), 'w'), indent=1, default=float); return rep
+    return dict(windows=out)
 if __name__ == '__main__':
     for c in (sys.argv[1:] or ['quiver_onehost', 'quiver_mirror']):
-        r = fit_all(c); print(f'== {c}')
+        r = fit_all(c); print(f'== {c}  squeeze: {r.get("squeeze")}')
         for k, v in r['windows'].items(): print(f"  {k:16s} window {float('%.4g' % v['window'][0])} .. {float('%.4g' % v['window'][1])}{'  EMPTY (its lens is never IN)' if v.get('empty') else ''}   moves {v['lenses_moved'][:4]}")
         a = r['all_knobs_at_window_centres']; print('  ALL KNOBS:', a['base'], '->', a['counts']); print('  still OUT:', a['still_OUT']); print('  still EDGE:', a['still_EDGE'])
