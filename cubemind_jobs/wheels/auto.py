@@ -101,7 +101,8 @@ if __name__ == '__main__':
         fp = fingerprint()
         if fp != last:
             try: turn()
-            except Exception as e: print('AUTO turn failed:', type(e).__name__, e, flush=True)
+            except Exception as e:
+                import traceback; print('AUTO turn failed:', type(e).__name__, e, '|', traceback.format_exc().strip().splitlines()[-3], flush=True)
             last = fingerprint()
         if '--once' in sys.argv: break
         time.sleep(every)

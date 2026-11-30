@@ -25,7 +25,7 @@ def auto_dials(cand):
         kt = {k: KK.get(v, {}).get('target') for k, v in m.items()}
     except Exception: pass
     for k, box in KB.items():   # C161: every knob breathes from its data-measured centre (or the box middle)
-        c0 = kt.get(k) or math.sqrt(box[0]*box[1]); c0 = min(max(c0, box[0]), box[1])
+        c0 = kt.get(k) or ((box[0] + box[1])/2 if (box[0] <= 0 or box[1]/box[0] < 20) else math.sqrt(box[0]*box[1])); c0 = min(max(c0, box[0]), box[1])
         out[k] = dict(key=k, box=tuple(box), over=True, force=None, label='knob', centre=c0)
     for k, role in cu.items():
         if k in KB: continue
@@ -44,14 +44,16 @@ def breathe(cand, name, n=17, D=None):
     D = D or DIALS[name]; g, d0, *_ = FD.wire(cand); c = float(D['centre']) if D.get('centre') is not None else float(d0.get(D['key'], WH.CFG['candidates'][cand]['field']['master'].get(D['key'], 1.0))); lo, hi = D['box']
     ov = D.get('over', False); F = (lambda v: {D['key']: v}) if ov else D['force']; lights_ = lambda x: lights(cand, F(x), ov)
     L0 = lights_(c); s0 = S.score(L0)
-    probe = [x for x in (lo, c/3, c*3, hi) if lo <= x <= hi]; pp = {x: lights_(x) for x in probe}
+    probe = [x for x in ((lo, c - (hi - lo)/4, c + (hi - lo)/4, hi) if (lo <= 0 or hi/lo < 20) else (lo, c/3, c*3, hi)) if lo <= x <= hi]; pp = {x: lights_(x) for x in probe}
     if all(L == L0 for L in pp.values()):   # C158 pulse first: nothing on any wheel answers -> quiet dial, no breath needed
         return dict(centre=c, centre_score=s0, quiet=True, islands=[[lo, hi]], centre_on_best=True, best_score=s0, inside_out_up=[], inside_out_down=[], outside_in_from_top=[], outside_in_from_bottom=[], n_points=len(pp) + 1)
-    xs = sorted(set([lo*(hi/lo)**(i/(n - 1)) for i in range(n)] + [c])); pts = {x: lights_(x) for x in xs}; pts.update(pp)
+    lin = lo <= 0 or hi/lo < 20   # C162: boxes that cross zero or are narrow are breathed on a linear grid (w0, wa, CP, signs)
+    mid = (lambda a, b: (a + b)/2) if lin else (lambda a, b: math.sqrt(a*b))
+    xs = sorted(set([(lo + (hi - lo)*i/(n - 1)) if lin else lo*(hi/lo)**(i/(n - 1)) for i in range(n)] + [c])); pts = {x: lights_(x) for x in xs}; pts.update(pp)
     for _ in range(8):                        # fracture: bisect every interval where any light changes
         new = []; ks = sorted(pts)
         for a, b in zip(ks, ks[1:]):
-            if pts[a] != pts[b] and b/a > 1.02: new.append(math.sqrt(a*b))
+            if pts[a] != pts[b] and ((b - a) > 0.01*(hi - lo) if lin else b/a > 1.02): new.append(mid(a, b))
         if not new: break
         for x in new: pts[x] = lights_(x)
     ks = sorted(pts)
@@ -59,7 +61,7 @@ def breathe(cand, name, n=17, D=None):
         out = []
         for a, b in zip(seq, seq[1:]):
             for k in sorted(set(pts[a]) | set(pts[b])):
-                if pts[a].get(k) != pts[b].get(k): out.append(dict(at=round(math.sqrt(a*b), 6), lens=k, frm=pts[a].get(k), to=pts[b].get(k)))
+                if pts[a].get(k) != pts[b].get(k): out.append(dict(at=round(mid(a, b), 6), lens=k, frm=pts[a].get(k), to=pts[b].get(k)))
         return out
     up = [x for x in ks if x >= c]; dn = [x for x in ks if x <= c][::-1]
     res = dict(centre=c, centre_score=s0, centre_counts={v: sum(1 for x in L0.values() if x == v) for v in ('IN', 'EDGE', 'OUT')},
