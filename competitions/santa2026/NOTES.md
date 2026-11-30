@@ -7,3 +7,9 @@ Next spoke (v8): build X once into a kept register; each cluster target = ACC fr
 Type classifier (kNN on 9 markers, trained on labelled practice): leave-one-out accuracy 0.80. Predicted scored mix and cost of the current net:
 independent 232 puzzles, 11.6 instr/target, 77.2k total (31% of score, no hidden structure: the hard floor)
 mixed 210, 10.2/target, 61.5k | multiplicative 336, 7.0/target, 57.2k | shared 206, 8.9/target, 52.3k (83% carry a hidden X >= 3) | tiny 16
+## v8 (29 Nov 2026) — hidden-X spoke: -0.2% vs v7 on practice sample (shared -0.6%)
+Why small: the recovered X is usually ~ one of the targets (k = 1, residual 2-16 bits), so v7's target-to-target relation
+edges already captured most of it. Hidden-X is real but not the lever. Kept in code, default on.
+Wall: chain programs (ACC = ACC op register) carry at most ~7.6 bits/instruction (log2 of 4 ops x 48 registers); we run at
+~4.1 bits/instruction on independent puzzles (47.5 bits at 11.6 instr/target). 123,456 total needs ~9.5 bits/instruction,
+above the chain ceiling, so it needs tree-shaped expressions (both operands free registers) plus dynamic registers.
