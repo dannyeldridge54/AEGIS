@@ -1130,3 +1130,17 @@ Each round slides every dial back toward the thread by bisection (2^-22) while c
 Walls (notes that stop the slide toward the thread): w0, wa: CMB theta*, DESI LRG2 D_H, LRG3+ELG1 D_M/D_H, LRG1 D_M; omega_m: theta*, BGS D_V, chronometer z 1.53;
 h: BGS, LRG1. The thread cannot move toward its inherited values by more than ~0.01 in w0 or ~0.03 in wa before the middle band objects.
 Target for G30: the derived thread must give (w0, wa) ~ (-0.55, -1.26). Caveat: theta* only from the CMB; DESI-compressed U18 left out (would double count DESI).
+
+## C132 — the cosmic song: all late-universe notes + standard tests (lock PREREG_C132_SONG) (2026-11-30)
+song.py (wheel.py song): Pantheon+ 1580 Hubble-flow SNe with full STAT+SYS covariance (M marginalised), Planck 2018 distance priors (R, l_A, omega_b, wCDM block),
+DESI DR2 (13), chronometers (33), growth (12), lensing S8 (DES Y3, KiDS-Legacy), H0 (SH0ES, CCHP JWST).
+ LCDM     chi2 1441.9 (k 3) AIC 1447.9 BIC 1464.2   omega_m 0.1421(5) omega_b 0.0226(1) h 0.6903(24)
+ w0waCDM  chi2 1439.0 (k 5) AIC 1449.0 BIC 1476.0   w0 -0.958 +- 0.047, wa -0.27 +- 0.19, h 0.694(5); crossing w = -1 at z 0.19
+ thread   chi2 1489.2 (k 3) AIC 1495.2              -> OUT (Delta chi2 +47 vs LCDM; H0 notes 45, CMB 13)
+ Without the H0 notes: H0 = 68.26 +- 0.55 -> SH0ES tension 4.1 sigma.
+ Leave-one-family-out (w0, wa): drop SN (-1.10, +0.08); drop CMB (-0.93, -0.09); drop DESI (-0.83, -0.94); drop CC/GROWTH/LENSING/H0 ~ (-0.91..-0.96, -0.27..-0.36).
+   DESI is what pulls toward evolving dark energy; SNe pull back to LCDM; with everything in, no significant evolution here.
+ Injection-recovery (5 mock skies from the w0waCDM fit): pulls rms 0.91, mean |pull| <= 0.63 -> the machine recovers what it is given (honest).
+Consequence: the C128/C131 breath point (-0.55, -1.26) was a DESI + theta* artefact of using partial notes; the full song resolves near LCDM.
+(DESI's own DESI+CMB+SN analysis finds 2.8-4.2 sigma for evolution with the full CMB likelihood and no H0/CC/growth notes; this song uses distance priors only.)
+U40: neutrino-sum limit now follows the field's dark energy (LCDM 0.064 eV, w0wa 0.16 eV; registry sum_mnu_95_w0wa). PREREG C133: predictions P1-P10 locked; see notes file.

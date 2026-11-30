@@ -574,5 +574,11 @@
   3e-10,
   "CODATA 2022",
   "2024"
+ ],
+ "sum_mnu_95_w0wa": [
+  0.16,
+  null,
+  "DESI DR2 + CMB, w0waCDM (2503.14738 abstract)",
+  "2025-03"
  ]
 }
