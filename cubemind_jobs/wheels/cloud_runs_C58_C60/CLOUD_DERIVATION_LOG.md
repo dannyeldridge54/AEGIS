@@ -1425,4 +1425,4 @@ Teething: (1) C161 deviation D1 - knobs are OFF in the counted field, so they no
 Profile of a spin: half in the dark-mirror QCD running (a 20 000-step walk), ~40 % in the dark-energy thread ODE, the rest in the Higgs RG and reading the registry from disk.
 - darkmirror: one-loop alpha_s^-1 is linear in ln mu between thresholds -> solved exactly segment by segment (agrees with the walk to 1e-4, the walk's own step error; control and
   D1646 7.40 reproduced), results cached. thread.E_of, the Higgs top coupling and the registry read are cached (registry keyed by file time, so a data change is picked up at once).
-- Counts unchanged (one-host 85/11/10, mirror 99/10/7); 17/17 controls PASS. Every stage built on spins (breath, knob fits, compass, scanner) speeds up the same way.
+- Counts unchanged (one-host 85/11/10, mirror 99/10/7); 14/14 controls PASS. Every stage built on spins (breath, knob fits, compass, scanner) speeds up the same way.
