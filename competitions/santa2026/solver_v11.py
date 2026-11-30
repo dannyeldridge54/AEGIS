@@ -207,6 +207,8 @@ def solve(p, configs=((16, 28), (20, 24), (24, 20), (28, 16), (32, 12)), **kw):
     best = None
     if p.get('family') == 'tiny' or max(p['targets']) <= 64:
         best = V2.solve(p)
+    if max(p['targets']).bit_length() < 42:          # tick 3: small-number (multiplicative-like) puzzles also try lighter setups
+        configs = tuple(configs) + ((12, 20), (16, 16), (20, 12), (12, 26), (16, 22), (20, 18), (24, 14))
     for D, H in configs:
         try: prog = solve_big(p, D, H, **kw)
         except Exception as e: prog = None
