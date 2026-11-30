@@ -75,3 +75,10 @@ too pessimistic for value-DAG programs; public programs already run at 7.9. 123,
   files is expected to give ~0.
 Reading: the public programs sit at a local optimum for cheap moves; going below 125,293 needs heavy search (large-window exact
 re-synthesis, CP-SAT recombination, long annealing in compiled code) — what the top teams are spending compute on.
+## Wheel engine (30 Nov 2026) — continuous pulsing search with compass, catalogue and token memory (wheel_engine.py)
+Turns over all puzzles; each visit pulses COOL (accept shorter/equal) / WARM (also +1 at T = 0.6); compass picks V1 plain rebuild,
+V2 relation lens (v = (a*p + e)/q), V3 factor lens (v = s*r) by UCB on per-type token memory; every attempt logged to SQLite;
+PATTERNS.md auto-written; best-per-puzzle only replaced by valid, strictly shorter programs.
+Lens-guided single pass (lens_lns.py) over the public 125,293: 5,524 relation rebuilds on 30 puzzles, 0 shorter (mean +0.18).
+4-minute wheel test: 0 new bests; found and fixed a flaw — V2 counted identical re-writes (p = q = 1) as sideways moves (330k), biasing
+the compass. Launched 2 shards x 110 min from the public 125,293 start.
