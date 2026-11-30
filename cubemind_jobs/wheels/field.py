@@ -113,6 +113,7 @@ def wire(cand, quiet=False, over=None):
     where = {}
     for k in list(d):
         ro = roles.get(k, {}).get('role')
+        if k in F.get('inert', []): where[k] = 'inert'; continue
         if k in F.get('fixed', {}): d[k] = F['fixed'][k]; where[k] = 'assumption' if ro == 'assumption' else 'inherited'
         elif k in der: d[k] = der[k]; where[k] = 'string'
         elif k in src: d[k] = src[k]; where[k] = 'geometry'

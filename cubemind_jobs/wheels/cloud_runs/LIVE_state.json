@@ -1,9 +1,9 @@
 {
  "fp": {
   "data_registry.json": "4383860a89d7",
-  "wheel_config.json": "ced948b22c05",
-  "live_board.py": "b85445024207",
-  "field.py": "04ea58289a20",
+  "wheel_config.json": "24ae77e9a774",
+  "live_board.py": "6437c05740df",
+  "field.py": "29b516816fd1",
   "cloud_runs/C114_fermion.json": "b6a4a6e0c57b"
  },
  "lights": {
@@ -53,6 +53,7 @@
    "U46:21_cm_line": "IN",
    "U46:alpha_drift": "IN",
    "U46:m_p_m_e_drift": "IN",
+   "U42:nu_CP": "IN",
    "U42:fcontrol": "IN",
    "U42:up_masses": "OUT",
    "U42:down_masses": "OUT",
@@ -166,6 +167,7 @@
    "U46:21_cm_line": "IN",
    "U46:alpha_drift": "IN",
    "U46:m_p_m_e_drift": "IN",
+   "U42:nu_CP": "IN",
    "U29:breaking_during_inflation": "IN",
    "U28:PS_scale": "IN",
    "U28:monopoles": "IN",
@@ -270,6 +272,7 @@
    "U48:lace_photon_eps": "IN",
    "U48:lace_Higgs": "IN",
    "U48:lace_neutrino": "IN",
+   "U42:nu_CP": "IN",
    "U42:fcontrol": "IN",
    "U42:up_masses": "OUT",
    "U42:down_masses": "OUT",
@@ -376,8 +379,9 @@
    "U48:dark_condensation": "IN",
    "U48:self_interaction": "IN",
    "U48:lace_photon_eps": "IN",
-   "U48:lace_Higgs": "IN",
-   "U48:lace_neutrino": "IN",
+   "U48:lace_Higgs": "OUT",
+   "U48:lace_neutrino": "OUT",
+   "U42:nu_CP": "IN",
    "U42:fcontrol": "IN",
    "U42:up_masses": "OUT",
    "U42:down_masses": "OUT",
@@ -432,15 +436,9 @@
    "U20:mp": "IN"
   }
  },
- "t": "2026-11-30 11:04",
+ "t": "2026-11-30 11:30",
  "alerts": [
-  "quiver_field U4:Yp: IN -> EDGE",
-  "quiver_field U4:DH: EDGE -> IN",
-  "quiver_field U19:Yp19: IN -> EDGE",
-  "quiver_field U19:DH19: EDGE -> IN",
-  "fold45_field U4:Yp: IN -> EDGE",
-  "fold45_field U4:DH: EDGE -> IN",
-  "fold45_field U19:Yp19: IN -> EDGE",
-  "fold45_field U19:DH19: EDGE -> IN"
+  "quiver_dP1 U48:lace_Higgs: IN -> OUT",
+  "quiver_dP1 U48:lace_neutrino: IN -> OUT"
  ]
 }

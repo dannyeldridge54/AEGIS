@@ -1063,3 +1063,17 @@ condensation gap, atom-size ratio) shows a DARK FRINGE: the symmetric pulse canc
 Interference term = 0 at every amplitude: the walls' readings are power laws, so the two paths add in log; nothing couples the walls nonlinearly yet.
 Reading: the two-sided screens measure only the DIFFERENCE between the walls (blind to a mirror-symmetric shift). Real interference needs a lace-mediated
 reading (eps, lambda_HD, theta2 acting on both sides at once) - none on the screen yet (same gap the containment readout found).
+
+## C124-C125 — lace screen, uncaught data, free cups, the dark wall in the geometry, the centre observer (2026-11-30)
+C124 lace screen (slits): Higgs and neutrino laces are resonant when the walls are degenerate -> interference +6.5 to +9.6 dex (both slits open keeps the
+  degeneracy; one slit breaks it). Higgs lace in U48 made resonant (deviation 3): exact mirror needs lam_HD <~ 1e-6; a 10% wall split frees it to 1e-3.
+  Gluino and proton limits now read from the registry (gluino 2250 GeV, was a 2300 copy). Neutrino CP phase lens on U42: dP1 fit gives -2 deg vs -85 +- 50 -> IN (weak).
+  Free cups marked inert on the quiver candidates (sonar showed they move no applicable lens).
+  Dark wall in the geometry: a723d5aa1c7b:x2 carries four invariant dP3 points and a dP1 PAIR (16,0) <-> (16,1) swapped by the orientifold: a wall and its
+  mirror across the flip axis on one host. 8a75f0913562:x1: dP3 + dP0 + dP1 + a swapped dP0 pair.
+C125 centre observer (breath.py observer): two-state flip-flop per lace with a physical clock (Higgs: lifetime; relic neutrinos: decades back from today;
+  photon: massless -> only the eps^2 millicharge leak). At exact degeneracy any lace mixes maximally; the lace sets only the flip time.
+  Higgs at the exact mirror, lam 1e-6: 0.7% flip before decay (limit 10.7%) IN; lam 1e-3: 50% OUT.
+  Neutrinos degenerate with theta2 1e-6: half flip -> solar neutrinos would vanish into the dark side. Resonant neutrino lace added (deviation 4, dial d_nu):
+  exact mirror needs theta2 <~ 4e-20 (pseudo-Dirac delta m^2 <~ 1e-12 eV^2), or a dark-neutrino mass split (d_nu 1.5: theta2 up to 1e-3 allowed).
+quiver_mirror (lam_HD 1e-6, theta2 1e-20, exact mirror): 82 IN / 18 EDGE / 7 OUT.

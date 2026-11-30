@@ -42,8 +42,17 @@ def lenses(P):
     sig_m = math.pi*dark['a_cm']**2/(R['m_p_GeV'][0]*P['d_p']*1.783e-24)
     L['self_interaction'] = 0.0 if sig_m <= 1 else (1.0 if sig_m <= 10 else 2.0)
     L['lace_photon_eps'] = 0.0 if P['eps'] <= 1e-9 else (1.0 if P['eps'] <= 1e-7 else 2.0)
-    br = P['lam_HD']**2*(246/R['m_h'][0])**2/(4*math.pi)*1e2; L['lace_Higgs'] = 0.0 if br <= R['BR_h_inv_95'][0] else 2.0
-    L['lace_neutrino'] = 0.0 if P['theta2'] <= 1e-3 else (1.0 if P['theta2'] <= 1e-2 else 2.0)
+    # C124 (deviation 3, found by the slit screen): the Higgs lace is resonant when the walls are degenerate: mixing angle theta = lam v v_D / |m_h^2 - m_hD^2 + i m_h G_h|,
+    # BR(h -> dark) ~ sin^2 theta (capped at 1/2) plus the non-resonant piece
+    mh = R['m_h'][0]; mhD = mh*P['d_p']; th = P['lam_HD']*246*246*P['d_p']/abs(complex(mh**2 - mhD**2, mh*4.1e-3))
+    br = min(0.5, math.sin(min(th, math.pi/4))**2) + P['lam_HD']**2*(246/mh)**2/(4*math.pi)*1e2
+    L['lace_Higgs'] = 0.0 if br <= R['BR_h_inv_95'][0] else 2.0
+    # C125 (deviation 4, found by the centre observer): neutrino lace is resonant when the dark neutrino is degenerate with ours (d_nu = 1).
+    # Mixing mass^2 = 2 sqrt(theta2) m^2 (m = 0.05 eV); if it beats the split, the pair is pseudo-Dirac with maximal mixing and solar neutrinos would flip:
+    # solar/SNO bound delta m^2 <~ 1e-12 eV^2 (approximate, labelled). Otherwise the plain theta2 rule.
+    mnu = 0.05; dnu = P.get('d_nu', 1.0); spl = mnu*mnu*abs(1 - dnu*dnu); mixm = 2*math.sqrt(P['theta2'])*mnu*mnu
+    if mixm >= spl: L['lace_neutrino'] = 0.0 if math.hypot(mixm, spl) <= 1e-12 else 2.0
+    else: L['lace_neutrino'] = 0.0 if P['theta2'] <= 1e-3 else (1.0 if P['theta2'] <= 1e-2 else 2.0)
     vals = dict(Omega_D_over_b=ratio, omega_m=wm, S8=S8, dN_eff=dN, T_dark_condense_seen_eV=Tseen, sigma_over_m_cm2_g=sig_m, BR_h_dark=br)
     return L, vals
 def score(L): return sum({0.0: 0, 1.0: 4, 2.0: 16}[v] for v in L.values())
@@ -101,8 +110,8 @@ def run():
     print('  partners and laces:', {s: lace_of(s) for s in SPECIES})
     json.dump(out, open(os.path.join(HERE, 'cloud_runs', 'C119_breath.json'), 'w'), indent=1, default=float)
     return out
-def board_u48(xi_D, dD_p, dD_e, dD_a, kappa_D, eps_D, lamHD, theta2_D):
-    L, v = lenses(dict(xi=xi_D, d_p=dD_p, d_e=dD_e, d_a=dD_a, kappa=kappa_D, eps=eps_D, lam_HD=lamHD, theta2=theta2_D))
+def board_u48(xi_D, dD_p, dD_e, dD_a, kappa_D, eps_D, lamHD, theta2_D, dD_nu=1.0):
+    L, v = lenses(dict(xi=xi_D, d_p=dD_p, d_e=dD_e, d_a=dD_a, kappa=kappa_D, eps=eps_D, lam_HD=lamHD, theta2=theta2_D, d_nu=dD_nu))
     return {'light_' + k: x for k, x in L.items()}
 if __name__ == '__main__' and len(sys.argv) == 1: run()
 
@@ -114,7 +123,12 @@ def screen(P, v):
         mu = m_e*m_p/(m_e + m_p); B = al*al*mu*1e9/2; return B, B/52, 1.97327e-14/(al*mu)
     Bv, Tv, av = atom(a*v, me*v, mp*v)
     Bd, Td, ad = atom(a*P['d_a'], me*P['d_e'], mp*P['d_p'])
-    return dict(visible_binding=Bv, dark_binding=Bd, ratio_dark_to_visible_mass=P['kappa']*P['d_p']/v,
+    # laces (C124, mirror scaling as a probe: dark Higgs mass and vev scale with the dark proton dilation, dark neutrino with the dark electron one)
+    mh, vev, Gh = R['m_h'][0], 246.0, 4.1e-3; mhD = mh*P['d_p']/v*v; mhv = mh*v; vD = vev*P['d_p']
+    hmix = P['lam_HD']*vev*v*vD/abs(complex(mhv**2 - mhD**2, mhv*Gh))                       # Higgs-dark Higgs mixing angle (resonant at degeneracy)
+    mnu, mnuD = 0.05*v, 0.05*P['d_e']/100
+    nmix = math.sqrt(P['theta2'])*0.05/max(abs(mnu - mnuD), 1e-6)                            # neutrino-dark neutrino mixing (resonant at degeneracy)
+    return dict(higgs_lace=hmix, neutrino_lace=nmix, visible_binding=Bv, dark_binding=Bd, ratio_dark_to_visible_mass=P['kappa']*P['d_p']/v,
                 condense_gap=math.log10((Td/P['xi'])/Tv), size_ratio=ad/av, self_int=math.pi*ad**2/(mp*P['d_p']*1.783e-24))
 def slits(amps=(-0.5, -0.3, -0.1, -0.03, 0.03, 0.1, 0.3, 0.5, 1.0)):
     """pulse amplitude a from the centre. both: visible and dark walls both dilate by (1 + a); left: visible only; right: dark only.
@@ -138,3 +152,30 @@ def slits(amps=(-0.5, -0.3, -0.1, -0.03, 0.03, 0.1, 0.3, 0.5, 1.0)):
     json.dump(rows, open(os.path.join(HERE, 'cloud_runs', 'C123_slits.json'), 'w'), indent=1)
     return rows
 if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] == 'slits': slits()
+
+# ---------------- C125 observer at the centre: flip-flop between the walls, layer by layer (Danny) ----------------
+def observer(P, layers=8):
+    """centre observer with a clock. Two-state system (visible state, dark partner), masses m and m d, mixing mass-squared 2 delta m (delta = lace x m):
+    sin^2 2theta = (2 delta m)^2/((2 delta m)^2 + (m^2 (1 - d^2))^2); oscillation rate w = sqrt(...)/(2 E) [GeV], hbar = 6.582e-25 GeV s.
+    Layers = decades of time out from the lens's own clock (Higgs: its lifetime; relic neutrinos: today's age, E ~ 1e-3 eV x 3 for the CnuB).
+    Higgs decays while it flips: time-averaged flip = sin^2 2theta x x^2/(2 (1 + x^2)), x = w/Gamma_h.  Neutrino: flip at time t = sin^2 2theta sin^2(w t/2).
+    Photon: both photons massless -> the mixing rotates away; the only leak is the millicharge eps (flip = eps^2)."""
+    R = REG(); hb = 6.582e-25; out = {}
+    m = R['m_h'][0]; dl = P['lam_HD']*246*246/m; d = P['d_p']; sp = m*m*(1 - d*d); mix = 2*dl*m
+    s22 = mix*mix/(mix*mix + sp*sp) if (mix or sp) else 0.0; w = math.sqrt(mix*mix + sp*sp)/(2*m); x = w/4.1e-3
+    out['Higgs'] = dict(sin2_2theta=s22, flips=[s22*x*x/(2*(1 + x*x))]*layers, clock='Higgs lifetime 1.6e-22 s')
+    m = 0.05e-9; dl = math.sqrt(P['theta2'])*m; d = P.get('d_nu', 1.0); sp = m*m*(1 - d*d); mix = 2*dl*m; E = 3e-13
+    s22 = mix*mix/(mix*mix + sp*sp) if (mix or sp) else 0.0; w = math.sqrt(mix*mix + sp*sp)/(2*E)
+    ts = [4.35e17*10**(k - layers + 1) for k in range(layers)]
+    out['neutrino'] = dict(sin2_2theta=s22, flips=[s22*math.sin(w*t/hb/2)**2 if w*t/hb < 50 else s22/2 for t in ts], clock='age of the universe, layers = decades back from today')
+    out['photon'] = dict(sin2_2theta=0.0, flips=[P['eps']**2]*layers, clock='massless: rotates away; millicharge leak eps^2')
+    for v in out.values(): v['containment'] = 1 - max(v['flips'])
+    return out
+if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] == 'observer':
+    base = dict(d_p=1.0, d_e=100.0, d_a=100.0, xi=0.2, kappa=5.36, eps=1e-12, lam_HD=1e-6, theta2=1e-6)
+    res = {}
+    for tag, P in (('exact mirror, lam 1e-6', base), ('exact mirror, lam 1e-3', dict(base, lam_HD=1e-3)), ('walls split 10%', dict(base, d_p=1.1, lam_HD=1e-3)),
+                   ('walls split 2x', dict(base, d_p=2.0, lam_HD=1e-3)), ('neutrino walls degenerate', dict(base, d_nu=1.0)), ('neutrino walls 2x apart', dict(base, d_nu=2.0))):
+        o = observer(P); res[tag] = o
+        print(f'{tag:28s} ' + '  '.join(f"{k}: max flip {max(v['flips']):.3g} contained {v['containment']:.3g}" for k, v in o.items()))
+    json.dump(res, open(os.path.join(HERE, 'cloud_runs', 'C125_observer.json'), 'w'), indent=1)
