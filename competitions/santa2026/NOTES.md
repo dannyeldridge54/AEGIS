@@ -67,3 +67,11 @@ Shape of the public programs: value-DAG, not accumulator chains — ops / 3,184,
 puzzle; squares and products of intermediates (x*x, x*y), differences of built values; ~7.9 bits/instruction overall.
 Correction: my earlier claims that the current approach tops out ~194k and that 123,456 needs an unreachable 8+ bits/instruction were
 too pessimistic for value-DAG programs; public programs already run at 7.9. 123,456 = 1.5% below the public frontier.
+## Local search on the public 125,293 programs (30 Nov 2026) — nothing found
+- rewire.py (full DAG rebuild): invalid — public programs recompute values on purpose to stay within 48 registers; merging them overflows.
+- swap.py in-place moves (registers untouched, dead code removed, scorer-verified): one-instruction rebuild of any value from the current
+  register snapshot (~14 alternatives per program) and two-instruction rebuilds: 0 savings on 50 and 15 puzzles respectively.
+- The public frontier notebooks ("Verified Frontier") already take the per-puzzle minimum across public outputs, so netting more public
+  files is expected to give ~0.
+Reading: the public programs sit at a local optimum for cheap moves; going below 125,293 needs heavy search (large-window exact
+re-synthesis, CP-SAT recombination, long annealing in compiled code) — what the top teams are spending compute on.
