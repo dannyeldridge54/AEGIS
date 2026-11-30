@@ -865,3 +865,13 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   when the n_s:Vol anchor is dropped: couplings (g_s in (0,1)), PS ratio and the D-term slice are mutually consistent at one Kahler point.
   CULPRIT = the n_s -> Vol anchor, i.e. the generic inflation map C = chi/(4(2pi)^3 Vol). Next: derive each candidate's own inflation (fibre inflation on its D^2 = 0
   divisor; fold 45 = D5) and replace that anchor.
+
+## C105 (30 Nov 2026) — the culprit anchor replaced: fold 45's own fibre inflation (PREREG C105, sha 1c205aa4…)
+- U37 (locked benchmark 0808.0691): n_s 0.970 (leading-order plateau check 0.963), r 0.0054, V0 = 24 pi^2 eps A_s -> M_inf 8.8e15 GeV; n_s no longer fixes the volume.
+- Candidate fold45_fibre: Vol = 108 (the particle side's D-term slice reach at tau_B 40.8) -> W0 needed 0.032 (natural), M_s/M_inf 27 (EFT ok): U35 volume_balance OUT -> IN;
+  U37 n_s IN, r IN, W0 IN, EFT IN, fibre on the visible U(4) cycle EDGE. Thread-branch unit U4 kept at its rest C (its lights belong to the thread branch).
+- NEW BINDING RUNG: the SUSY scale. With m32 derived on this branch (sqrt(g_s/8pi) W0 M_P/Vol = 8.8e13) and strong sequestering (p = 1): M_S = 8.1e11 GeV, above the
+  Higgs-stability bound 2.3e10 -> U13 stability OUT, U12h no tan beta for m_h (OUT). Along the whole fibre branch (Vol 1e2..1e6) M_S stays 4e10..8e11: the Higgs anchor
+  fails for every volume. The wall has moved from "volume" to "SUSY scale vs Higgs mass" (high H_inf -> high m32).
+- Next: soft masses derived on fold 45 (sequestering power from where the visible branes sit; the visible cycle is the fibre, NOT a shrinkable blow-up -> sequestering is
+  weaker, p < 1, which makes it worse) -> the remaining routes are a lower inflation scale (smaller A_s-compatible V0 needs a different plateau) or split SUSY with tan beta ~ 1.
