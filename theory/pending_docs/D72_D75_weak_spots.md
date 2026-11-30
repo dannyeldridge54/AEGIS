@@ -29280,3 +29280,10 @@ Geometry sweep (after the D2 loader fix): do the 11 zero heights of zeta x L(chi
  - |chi|: 0.147 vs 0.031, p 0.13.
  None survives Bonferroni -> NULL. The |chi| excess comes from small even chi values (12, 14, 18, 20, ...) colliding with the rounded heights; p 0.13 is not significant.
 R3b: the tau sweep (rho -> i arc, i -> 3i axis, T = 40; compass = sign changes at 0.05 and 0.025 plus an argument-principle total) is running with V1 at 20 + t digits (D2633 D1).
+
+## D2634 (RH board) — count wheels: PASS
+RH5 v2 (zeta + L(chi_-q) count) and RH8 (sign changes of Lambda at the knots), T = 30:
+ - rho: grids 0.05 / 0.025 / 0.0125 all give 11 (TRIANGULATED); RH5 v2 gives 11.50.
+ - i: 13 / 13 / 13; RH5 v2 gives 12.87.
+ The 13 at i is real: zeta 3 + L(chi_-4) 10 below t = 30. D2632's "expected ~12" was my error.
+RH5 on the board is replaced by v2 (DERIVED). This count is the reference line for the tau sweep (off-line zeros = total - on-line).
