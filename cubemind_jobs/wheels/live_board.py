@@ -267,7 +267,7 @@ def u37(Vol, fibre_present, N_e_fibre, C_loop, thread_on_visible):
     R = json.load(open(os.path.join(HERE, 'data_registry.json'))); ns_d, s_ns = R['n_s'][:2]; r95 = R['r_95'][0]
     # locked benchmark (0808.0691, N_e ~ 58): n_s ~ 0.970, r ~ 6(n_s - 1)^2 ~ 0.0054; leading-order plateau check (eta = -1/N, eps = 3/(2N^2)) kept as a diagnostic
     eta0 = -1.0/N_e_fibre; eps0 = 1.5/N_e_fibre**2; ns_lo = 1 + 2*eta0 - 6*eps0
-    ns = 0.970 if abs(N_e_fibre - 58) < 1e-9 else ns_lo; r = 6*(ns - 1)**2; eps = r/16
+    ns = 0.970 + (ns_lo - (1 - 2/58 - 9/58**2)); r = 6*(ns - 1)**2; eps = r/16   # C105 dev 1: benchmark 0.970 at N_e = 58, N-dependence from the leading-order plateau
     As = 2.1e-9; V0 = 24*math.pi**2*eps*As; W0 = math.sqrt(V0*Vol**(10/3)/C_loop); Minf = V0**0.25*2.435e18; Ms = 2.435e18/math.sqrt(Vol)
     on = fibre_present >= 0.5
     return dict(ns_fibre=ns, ns_leading_order=ns_lo, r_fibre=r, W0_needed=W0, M_inf=Minf, M_s_over_Minf=Ms/Minf,

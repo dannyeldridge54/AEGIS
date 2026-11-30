@@ -90,7 +90,8 @@
     "phases": "C101: all six leading folds have a single fine regular star triangulation (no flops) -> phase dial closed for them.",
     "cycle": "C101: nested cycle leveled in 1 turn; Vol ~ 1e2 flip breaks the inflation engine (C = chi/(4(2pi)^3 Vol) leaves its domain)."
    },
-   "note": "fold 45 with the C105 fibre-inflation anchor: volume from the particle side (D-term slice reach 108 at tau_B 40.8); chi dial set so the legacy thread unit (U4) keeps its rest C - U4 lights belong to the thread branch, U37 to the fibre branch"
+   "note": "fold 45 with the C105 fibre-inflation anchor: volume from the particle side (D-term slice reach 108 at tau_B 40.8); chi dial set so the legacy thread unit (U4) keeps its rest C - U4 lights belong to the thread branch, U37 to the fibre branch",
+   "derive": "fibre_m32"
   }
  },
  "compass": [
@@ -239,5 +240,27 @@
   "alpha_G_inv",
   "M_dil",
   "M_S"
- ]
+ ],
+ "seed_axes": {
+  "Vol": [
+   100.0,
+   1000000.0,
+   "log"
+  ],
+  "C_loop": [
+   0.1,
+   10.0,
+   "log"
+  ],
+  "seq_power": [
+   0.5,
+   2.0,
+   "lin"
+  ],
+  "N_e_fibre": [
+   50.0,
+   62.0,
+   "lin"
+  ]
+ }
 }

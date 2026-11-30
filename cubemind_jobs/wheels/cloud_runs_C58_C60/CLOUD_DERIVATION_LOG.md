@@ -875,3 +875,12 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   fails for every volume. The wall has moved from "volume" to "SUSY scale vs Higgs mass" (high H_inf -> high m32).
 - Next: soft masses derived on fold 45 (sequestering power from where the visible branes sit; the visible cycle is the fibre, NOT a shrinkable blow-up -> sequestering is
   weaker, p < 1, which makes it worse) -> the remaining routes are a lower inflation scale (smaller A_s-compatible V0 needs a different plateau) or split SUSY with tan beta ~ 1.
+
+## C106 (30 Nov 2026) — seeded wheels: start at every corner, every axis end and the centre (wheel.py seeds)
+- Axes (box): Vol 1e2..1e6 (log), C_loop 0.1..10 (log), sequestering power p 0.5..2, N_e 50..62. 25 seeds (16 corners, 8 axis ends, centre), local descent from each.
+- Exposed a discontinuity in U37 n_s(N_e) (benchmark only at N_e = 58): fixed continuous (PREREG C105 deviation 1).
+- Basins (fold45_fibre, m32 re-derived at every point): best 63 IN / 15 EDGE / 3 OUT at Vol ~ 1e2, N_e 59-62, any C_loop, p >= 1.6;
+  OUTs left = hidden_weak, neutrino mass (E3 charge), theta12 (TM1 ring) - none of them the volume or the Higgs.
+  Every basin with p <= 1.25 keeps the Higgs/stability OUT; every basin at Vol >= 1e5 brings back volume_balance and fibre W0 OUT.
+- Requirement read off the basins: soft masses M_S = m32 / Vol^p with p >~ 1.6 at Vol ~ 100. A D7 visible sector on the fibre is NOT sequestered (generic p ~ 0.5),
+  so the requirement points to a sequestering mechanism that fold 45 does not obviously have -> derive p on the fold (next); expected pessimistic.

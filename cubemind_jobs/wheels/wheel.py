@@ -11,6 +11,7 @@
     python wheel.py breathe [candidate]    whole field at once, breathing in and out: coherence radius + per-dial resonance radii
     python wheel.py gps                    multi-anchor triangulation: every rung from several strands at once, ONE Kahler point, leave-one-out names the culprit anchor
     python wheel.py helix                  three strands (particles / geometry / cosmology) measuring the same rungs, centre flip of the lead strand
+    python wheel.py seeds  [candidate]     wheels started at every corner, every axis end and the centre; local descent from each; distinct basins
     python wheel.py twist  [candidate]     measure the twist: flux per stack (c_A = -F^2/2), D-term planes, B-field classes, chiral indices
 
 Parameters live in wheel_config.json (dials, candidates, dial sequences, layer sets). Data live in data_registry.json.
@@ -131,6 +132,49 @@ def breathe(cand=None, dials=None):
     print('slack dials (no flip up to 100%):', [k for k, v in res.items() if not v][:30])
     return coh, res
 
+def seeds(cand=None):
+    """Start wheels at all the ends and the centre (Danny, 30 Nov): for every seed axis (config seed_axes: [lo, hi, 'log'|'lin']) seeds sit at each
+    corner of the box, at both ends of every axis (others centred), and at the centre; from each seed a local descent turns one axis at a time
+    (x/÷ step, halving) to lower the board score (4 OUT + EDGE); distinct end points = the basins. Derived couplings are re-derived at every point
+    (cfg derive: m32 from the fibre branch)."""
+    import itertools, math as _m
+    g = _board(); base = _dials(g, cand); ax = CFG['seed_axes']; names = list(ax); last = {}
+    def val(k, u):
+        lo, hi, sc = ax[k]; return lo*(hi/lo)**u if sc == 'log' else lo + u*(hi - lo)
+    def derived(d):
+        d = dict(d)
+        if CFG['candidates'].get(cand, {}).get('derive') == 'fibre_m32':
+            N = d.get('N_e_fibre', 58); ns = 0.970 + ((1 - 2/N - 9/N**2) - (1 - 2/58 - 9/58**2)); eps = 6*(ns - 1)**2/16
+            V0 = 24*_m.pi**2*eps*2.1e-9; W0 = _m.sqrt(V0*d['Vol']**(10/3)/d.get('C_loop', 1.0))
+            d['m32'] = _m.sqrt(0.38/(8*_m.pi))*W0*2.435e18/d['Vol']
+            d['chi'] = 24.0*d['Vol']/2.055e4
+        return d
+    def score(u):
+        nonlocal last
+        d = derived(dict(base, **{k: val(k, u[k]) for k in names}))
+        try: L, last, _ = _fast_lights(g, d, last)
+        except Exception: return 1e9, None
+        return _score(L), L
+    S = [dict(zip(names, c)) for c in itertools.product((0.0, 1.0), repeat=len(names))]
+    S += [dict({k: 0.5 for k in names}, **{a: e}) for a in names for e in (0.0, 1.0)] + [{k: 0.5 for k in names}]
+    ends = []
+    for s0 in S:
+        u = dict(s0); f, L = score(u); step = 0.25
+        while step > 0.02:
+            moved = False
+            for k in names:
+                for dlt in (step, -step):
+                    v = dict(u); v[k] = min(1.0, max(0.0, u[k] + dlt)); fv, Lv = score(v)
+                    if fv < f - 1e-9: u, f, L, moved = v, fv, Lv, True
+            if not moved: step /= 2
+        ends.append((f, tuple(round(u[k], 2) for k in names), _count(L) if L else None, [x for x, y in (L or {}).items() if y == 'OUT']))
+    ends.sort(key=lambda t: t[0]); seen = set()
+    print('seeds', len(S), 'axes', names)
+    for f, u, c, outs in ends:
+        if u in seen: continue
+        seen.add(u); print(f'  basin score {f:6.1f}  at ' + ', '.join(f'{k}={val(k, x):.3g}' for k, x in zip(names, u)) + f'  {c}  OUT {outs}')
+    return ends
+
 def compass(cand=None):
     g = _board(); base = _dials(g, cand); L0, _ = _lights(g, base); print('rest', _count(L0))
     for order in ('A', 'B'):
@@ -160,4 +204,4 @@ def run(cmd, *a):
 
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'status'; a = sys.argv[2:]
-    {'status': status, 'board': board, 'compass': compass, 'layers': layers, 'cycle': cycle, 'breathe': breathe}.get(cmd, lambda *x: run(cmd, *x))(*a)
+    {'status': status, 'board': board, 'compass': compass, 'layers': layers, 'cycle': cycle, 'breathe': breathe, 'seeds': seeds}.get(cmd, lambda *x: run(cmd, *x))(*a)
