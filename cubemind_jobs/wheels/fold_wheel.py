@@ -114,6 +114,9 @@ class FoldWheel:
         v = MF @ self.Jgen.T; dok = ((v.min(1) < -1e-9) & (v.max(1) > 1e-9)) | np.all(np.abs(v) < 1e-9, axis=1)   # single-stack D-term prefilter (C60); joint test is jointJ
         ok = (F2 <= 1e-9) & dok
         return sorted([(float(-0.5*f2), f) for f, f2 in zip(F[ok], F2[ok])], key=lambda t: t[0])
+    def index_SA(self, A, F, c=None):
+        assert self.sig[A] == A, 'sa_index: sigma-invariant divisor only'
+        Fp = -(F @ self.S.T); return sa_index(self.Ke, self.I[A], self.I[self.O], F, Fp, c)
     def chi(self, i, j, Fi, Fj): return float(Fi @ self.Ke[i] @ self.I[j] - Fj @ self.Ke[j] @ self.I[i])
     def genus_term(self, a, b): return float(np.einsum('ijk,i,j,k', self.Ke, self.I[a], self.I[b], self.I[a] + self.I[b]))
 
@@ -184,5 +187,26 @@ class FoldWheel:
         out['families'] = self.families(R)
         if full: out['pati_salam'] = self.pati_salam(R)
         return out
+
+
+# ---------- C81: one shared index (D2629) and the standing positive control (E21) ----------
+O7C = 1.0   # coefficient of int D_a D_O7 F in I_S/I_A: 0811.2936 Table 1, eq. (36): 1/2 (I_a'a -+ 2 I_O7,a). (1209.3740 eq. 4 as read: 1/2 -> fails the control.)
+def sa_index(Ke, eA, eO7, F, Fp, c=None):
+    """(I_S, I_A) for a stack on a sigma-invariant divisor eA with flux F (rows allowed) and image flux Fp; I_a'a = int D_a^2 (F - Fp)."""
+    c = O7C if c is None else c; KA = np.einsum('ijk,k->ij', Ke, eA)
+    Iaap = ((F - Fp) @ KA) @ eA; IaO = (F @ KA) @ eO7
+    return -0.5*Iaap - c*IaO, -0.5*Iaap + c*IaO
+def positive_control(c=None):
+    """0811.2936 Sec. 5: U(5) on a dP9 of M2 (dP9^2 phase), O7 = D3 + D7, F = c1(L_a) + B with L_a = O(-D6 - D_a), B = D_a/2.
+    Expected: two chiral 10s (I_A = -2) and no 15s (I_S = 0), for both dP9 placements D5, D8."""
+    import os
+    here = os.path.dirname(os.path.abspath(__file__))
+    K = np.load(os.path.join(here, 'controls', 'K_0811_2936_dP9sq.npy')); idx = eval(open(os.path.join(here, 'controls', 'idx_0811_2936.txt')).read())
+    I = np.eye(K.shape[0]); D = lambda i: I[idx[i - 1]]; O7 = D(3) + D(7); out = {}
+    for a in (5, 8):
+        Da = D(a); F = -D(6) - Da + 0.5*Da
+        IS, IA = sa_index(K, Da, O7, F, -F, c); out[f'D{a}'] = (float(IS), float(IA))
+    out['PASS'] = all(abs(v[0]) < 1e-9 and abs(v[1] + 2) < 1e-9 for k, v in out.items() if k != 'PASS')
+    return out
 
 FOLD_467f = dict(o7_ray=1, clusters={14: 4, 15: 4, 16: 4, 17: 4, 18: 4}, pair=((0, 1), (2, 3)), h11_minus=10, h21_minus=11)   # C53/C58/C59
