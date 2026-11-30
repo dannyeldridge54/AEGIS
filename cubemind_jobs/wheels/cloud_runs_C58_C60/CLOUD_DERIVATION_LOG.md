@@ -610,3 +610,10 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
 - **Verdict on fold 467f:**
   - The visible sector cannot reach the SM within the D3 room: abelian routes (Stuckelberg / Kahler cone), U(5) (I_A parity) and Pati–Salam (no breaking pair) are all closed.
   - Remaining levers: a sharper Whitney room (13 is the smooth-formula estimate, and the O3 points may raise it); fold f3bb510d7d6a.
+
+## C64 — fold battery integrated as a wheel (fold_wheel.py)
+- C58–C63 consolidated into FoldWheel: guardrails (ring rank, odd rank, integrality, Riemann–Roch, relations) gate every physics light; then room, Y room, spin, curve map, families, Pati–Salam (+ breaking curves), D7 tadpole.
+- Validation on 467f: 9/9 seams match (ring 29, odd 10, room 13, chi_O7 23, families budget 6.68, PS 66 models, best 9.68, breaking curves 0, spin none).
+  - The seam first failed (PS 20 vs 66) and exposed a missing single-stack D-term prefilter. Fixed, and recorded as E17.
+- Protocol: E14–E18 added (real Kahler cone, sourced signs, structural gates, diagnose zeros, refresh before verdict), plus a fold-battery section.
+- Ready for f3bb510d7d6a once its orientifold battery supplies o7_ray, clusters, pairing, h11_- and h21_-.
