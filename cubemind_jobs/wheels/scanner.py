@@ -14,11 +14,11 @@ import json, os, sys, math, re, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import field as FD, wheel as WH
 SC = {'IN': 0, 'EDGE': 4, 'OUT': 16}
-MASTER_STRINGS = ('r', 'W0', 'g_s', 'T_rh', 'p', 'theta_a', 'N_e')
+MASTER_STRINGS = ('r', 'W0', 'g_s', 'T_rh', 'p', 'theta_a', 'N_e', 'dD_p')
 def spin(cand, over=None, force=None):
     g, d, der, src, where, F = FD.wire(cand, over=over)
     if force: d.update(force)
-    L, o = WH._lights(g, d); na = set(WH.CFG['applies'].get(F['source']['type'], {}).get('na', []))
+    L, o = WH._lights(g, d); na = set(WH.CFG['applies'].get(F['source']['type'], {}).get('na', [])) | set(F.get('na', []))
     return {k: v for k, v in L.items() if k not in na}, o, d, where, F, g
 def score(L): return sum(SC[v] for v in L.values()) + (10**6 if any(k.startswith('CRASH') for k in L) else 0)
 def unit_io(g):
@@ -27,7 +27,7 @@ def unit_io(g):
     return io
 def cups(cand):
     L, o, d, where, F, g = spin(cand); io = unit_io(g); lanes = WH.CFG.get('scan_lanes', {})
-    na_units = {k.split(':')[0] for k in WH.CFG['applies'].get(F['source']['type'], {}).get('na', [])}
+    na_units = set()
     app = {k.split(':')[0] for k in L}
     reads = {}
     for u, (ins, outs) in io.items():

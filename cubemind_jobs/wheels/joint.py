@@ -10,7 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import field as FD, wheel as WH
 W = {'IN': 0, 'EDGE': 4, 'OUT': 16}
 BOX = dict(r=(1e-5, 1e-3, 'log'), T_rh=(1e6, 1e12, 'log'), W0=(1e-2, 1e2, 'log'), g_s=(0.1, 0.6, 'lin'), theta_a=(0.01, 3.1, 'lin'),
-           tanb_in=(2.0, 50.0, 'log'), mu_ratio=(0.5, 2.0, 'lin'), beta_dtheta=(0.0, 0.01, 'lin'), p=(0.5, 2.0, 'lin'))
+           tanb_in=(2.0, 50.0, 'log'), mu_ratio=(0.5, 2.0, 'lin'), beta_dtheta=(0.0, 0.01, 'lin'), p=(0.5, 2.0, 'lin'), xi_D=(1e-3, 1.0, 'log'), dD_p=(1e-2, 1e3, 'log'), dD_e=(1e-1, 1e3, 'log'), dD_a=(1e-2, 1e2, 'log'), lamHD=(1e-4, 1.0, 'log'))
 def score(cand, over):
     R = FD.spin_field(cand, quiet=True, over=over); L = R['L']
     return sum(W[v] for v in L.values()), L

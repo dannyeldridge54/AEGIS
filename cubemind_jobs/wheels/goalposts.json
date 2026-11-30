@@ -202,6 +202,101 @@
    ],
    "kind": "theory",
    "next": "quiver: PS broken during inflation needs H_inf <= M_PS/3 -> r <= 1.0e-4 (prediction); fold 45 done"
+  },
+  {
+   "id": "G21",
+   "name": "flavour hierarchy (masses, CKM, PMNS)",
+   "lights": [
+    "U42:up_masses",
+    "U42:down_masses",
+    "U42:lepton_masses",
+    "U42:CKM",
+    "U42:PMNS"
+   ],
+   "kind": "theory+geometry",
+   "next": "dP_n (n>=1) quiver module; host screen for shrinkable dP_n; rerun fermion wheel against PREREG C114"
+  },
+  {
+   "id": "G22",
+   "name": "lensing S8 (dark wall vs DES)",
+   "lights": [
+    "U48:lensing_S8_DES"
+   ],
+   "kind": "calculation",
+   "next": "replace the toy S8 formula with a dark-acoustic transfer function; scan d_p > 1e3 (DES needs ~3e4)"
+  },
+  {
+   "id": "G23",
+   "name": "lithium-7",
+   "lights": [
+    "U44:BBN_elements_Li7H"
+   ],
+   "kind": "data+calculation",
+   "next": "stellar-depletion container (Spite plateau systematics) or a late decay on the field"
+  },
+  {
+   "id": "G24",
+   "name": "matter asymmetry eta_B (both walls)",
+   "lights": [
+    "U36:matter_asymmetry",
+    "U41:leptogenesis"
+   ],
+   "kind": "theory",
+   "next": "one mechanism that makes visible and dark asymmetries together (kappa = 5.36 from gravity); wire eta_B registry"
+  },
+  {
+   "id": "G25",
+   "name": "Hubble mass of the PS field c_H > 0",
+   "lights": [
+    "U29:breaking_during_inflation"
+   ],
+   "kind": "calculation",
+   "next": "derive c_H from the Kahler coupling of the PS field to the inflaton sector"
+  },
+  {
+   "id": "G26",
+   "name": "explicit W0 in 10-100 at g_s = 0.12",
+   "lights": [
+    "U36:W0_explicit",
+    "U45:LVS_closure"
+   ],
+   "kind": "calculation",
+   "next": "flux solve on adf9c88ce30c:x1 with W0 window 10-100, g_s 0.12"
+  },
+  {
+   "id": "G27",
+   "name": "dark wall from geometry",
+   "lights": [
+    "U48:self_interaction",
+    "U48:extra_radiation"
+   ],
+   "kind": "geometry",
+   "next": "find the mirror quiver at the orientifold image; derive d_p, d_e, d_a, xi instead of choosing them (needs d_e^2 d_a^2 d_p >~ 5e7, xi <= 0.34)"
+  },
+  {
+   "id": "G28",
+   "name": "uncaught data",
+   "lights": [],
+   "kind": "wiring",
+   "next": "lenses for delta_CP, eta_B, NANOGrav, m_tau/m_mu, alpha_s lattice; read m_bb, gluino/wino limits from the registry"
+  },
+  {
+   "id": "G29",
+   "name": "free cups",
+   "lights": [],
+   "kind": "wiring",
+   "next": "MR mechanism, beta_c_gamma, tan beta, laces eps/theta2: add lenses that catch them or mark inert on this branch"
+  },
+  {
+   "id": "G30",
+   "name": "dark energy from the geometry",
+   "lights": [
+    "U18:PantheonP",
+    "U18:Union3",
+    "U18:DESY5"
+   ],
+   "kind": "theory",
+   "next": "derive w0, wa from the thread on this host (U18 floats on inherited values)"
   }
  ]
 }

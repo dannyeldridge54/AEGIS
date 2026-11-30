@@ -205,7 +205,19 @@
      "lib_pairs_closed": 77.0,
      "soft_corr_sign": 1.0
     },
-    "locked": {}
+    "locked": {},
+    "na": [
+     "U48:dark_amount",
+     "U48:gravity_omega_m",
+     "U48:lensing_S8_DES",
+     "U48:lensing_S8_Planck",
+     "U48:extra_radiation",
+     "U48:dark_condensation",
+     "U48:self_interaction",
+     "U48:lace_photon_eps",
+     "U48:lace_Higgs",
+     "U48:lace_neutrino"
+    ]
    }
   },
   "fold45_field": {
@@ -270,7 +282,69 @@
      "p": "bulk D7 visible stack: no sequestering, p = 0 (C95)",
      "W0": "set by fibre inflation W0_needed (U37, C105)",
      "N_e": "fibre n_s lock"
-    }
+    },
+    "na": [
+     "U48:dark_amount",
+     "U48:gravity_omega_m",
+     "U48:lensing_S8_DES",
+     "U48:lensing_S8_Planck",
+     "U48:extra_radiation",
+     "U48:dark_condensation",
+     "U48:self_interaction",
+     "U48:lace_photon_eps",
+     "U48:lace_Higgs",
+     "U48:lace_neutrino"
+    ]
+   }
+  },
+  "quiver_mirror": {
+   "model": "D3 Pati-Salam quiver + mirror dark wall (C119) as its dark sector",
+   "field": {
+    "source": {
+     "type": "quiver",
+     "host": "adf9c88ce30c:x1",
+     "weights": [
+      5,
+      20,
+      3,
+      4,
+      8
+     ],
+     "degree": 40
+    },
+    "master": {
+     "inflation": "thread",
+     "r": 5e-05,
+     "W0": 10.0,
+     "g_s": 0.12,
+     "p": 1.0,
+     "T_rh": 894000000.0,
+     "tanb_in": null,
+     "mu_sign": -1.0,
+     "mu_ratio": 1.0898,
+     "theta_a": null,
+     "beta_dtheta": 0.0,
+     "eps_centre": 0.0,
+     "fermion_model": 2.0,
+     "xi_D": 0.2,
+     "dD_p": 1.0,
+     "dD_e": 100.0,
+     "dD_a": 100.0,
+     "eps_D": 1e-12,
+     "lamHD": 0.001,
+     "theta2_D": 1e-06
+    },
+    "fixed": {
+     "strings_scale": 2,
+     "lib_stage4_survivors": 1.0,
+     "lib_pairs_closed": 77.0,
+     "soft_corr_sign": 1.0
+    },
+    "locked": {},
+    "na": [
+     "U41:axion_DM",
+     "U44:dark_matter_Omega_c_h2_from_the_field"
+    ]
    }
   }
  },
@@ -751,6 +825,30 @@
   },
   "gs_m": {
    "role": "string"
+  },
+  "xi_D": {
+   "role": "master"
+  },
+  "dD_p": {
+   "role": "master"
+  },
+  "dD_e": {
+   "role": "master"
+  },
+  "dD_a": {
+   "role": "master"
+  },
+  "eps_D": {
+   "role": "master"
+  },
+  "lamHD": {
+   "role": "master"
+  },
+  "theta2_D": {
+   "role": "master"
+  },
+  "kappa_D": {
+   "role": "string"
   }
  },
  "scan_lanes": {
@@ -815,7 +913,8 @@
    "U15",
    "U22",
    "U17",
-   "U33"
+   "U33",
+   "U48"
   ],
   "8 baryogenesis": [
    "U11"

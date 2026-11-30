@@ -87,6 +87,9 @@ def strings(master, src, branch):
     # Kibble relic only if PS breaks after inflation; same rule as U28 (M_PS > 3 H_inf and T_rh < M_PS -> diluted away)
     T_rh = master.get('T_rh', 8.94e8); inflated = d['M_PS'] > 3*H and T_rh < d['M_PS']
     d['Omega_mono_in'] = 0.0 if inflated else 2.74e8*(4*math.pi*d['M_PS']/math.sqrt(0.5))*104*(d['M_PS']/MP)**3
+    # dark wall: gravity weighs both walls -> kappa_D fixed by Omega_m (C119)
+    if 'dD_p' in master:
+        R_ = json.load(open(os.path.join(HERE, 'data_registry.json'))); d['kappa_D'] = (R_['omega_m'][0]/R_['omega_b'][0] - 1)/master['dD_p']
     # provenance threads
     d['W0_explicit'] = 1.0 if master.get('W0_from') == 'flux' else 0.0
     d['dN_base'] = 0.0 if src.get('psi_massive', 1.0) >= 0.5 else 0.134
@@ -128,7 +131,7 @@ def wire(cand, quiet=False, over=None):
 def spin_field(cand, quiet=False, over=None):
     g, d, der, src, where, F = wire(cand, over=over)
     L, o = WH._lights(g, d)
-    na = set(WH.CFG.get('applies', {}).get(F['source']['type'], {}).get('na', [])); L = {k: v for k, v in L.items() if k not in na}
+    na = set(WH.CFG.get('applies', {}).get(F['source']['type'], {}).get('na', [])) | set(F.get('na', [])); L = {k: v for k, v in L.items() if k not in na}
     # which dials does an applicable lens actually read
     B = g['B']; reads = {}
     for n in B.order:

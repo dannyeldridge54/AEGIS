@@ -1021,3 +1021,11 @@ After breathing, with gravity matching: 9 IN / 1 OUT, reached by a broad family 
   (self-interaction <= 1 cm2/g); d_a >= 0.004; laces eps <= 1e-9, lambda_HD <= 0.059, theta2 <= 1e-3.
 The one OUT: lensing S8 vs DES Y3 (cell gives 0.832, sides with Planck). Suppressing S8 to DES needs dark recombination near equality, which inside the
 scan box makes the atoms too big (self-interaction); it needs d_p >~ 3e4 m_p, outside the box. Reported, not scored on the candidates (hypothesis cell).
+
+## C120 — quiver_mirror: the dark wall as the quiver's dark sector; missing cells staged (2026-11-30)
+CORRECTION to C119: "d_e >= 7 at d_p = d_a = 1" misread a breath edge taken at d_a = 1e3. The self-interaction condition is d_e^2 d_a^2 d_p >~ 5e7
+(e.g. d_e = d_a = 100: sigma/m 0.59 cm2/g; d_e = 10, d_a = 1: 5e5, OUT).
+Lens U48 (dark wall) on the board; kappa_D is a string fixed by gravity (Omega_m). New candidate quiver_mirror (axion DM lenses n/a; r 5e-5, g_s 0.12,
+d_e = d_a = 100, d_p = 1, xi 0.2): 81 IN / 18 EDGE / 7 OUT (quiver_field 67/22/9). OUT: 5 flavour, Li7, S8 vs DES.
+Scanner on quiver_mirror: no OUT until flavour; reservoirs g_s = 0.12 (LVS both sides), W0 10-100, p = 1, r <= 2.8e-6 (U24 N_eff wall), xi_D <= 0.2,
+d_e, d_a >= 100 at d_p = 1. Missing cells staged as goalposts G21-G30.
