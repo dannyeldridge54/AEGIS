@@ -816,3 +816,14 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   OVERPRODUCED by 300x-2e5x unless the m > H_e exponential suppression is ~1e-3..1e-5 (not computed) or the dark sector is conformal at production (pure YM: little
   gravitational production). Heavier SU(3)/SU(5) glueballs are more suppressed. EDGE: needs the actual Bogoliubov integral.
 - Board, fold 45: 53 IN / 14 EDGE / 2 OUT.
+
+## C99 (30 Nov 2026) — balance: every fold-45 requirement at ONE Kahler point
+- Scale fixed by tau_B = alpha_L^-1(M_s) = 40.83. Jointly satisfiable at one J (D7 or D17 instanton): g_s 0.42-0.44 (IN), instanton tau 0.377-0.379 (IN), dark D15 tau 2.52 (IN);
+  PS ratio off by 21% (log residual 0.21-0.22) once the others are imposed.
+- VOLUME DOES NOT BALANCE: at tau_B = 40.83 the U(4) D-term slice reaches at most Vol ~ 108 (max Vol/tau_B^1.5 = 0.42; without the D-term 7.6 -> ~2e3), while the board's
+  n_s fit (C fixed, chi 168) needs Vol = 1.44e5. Other fold-45 fluxes (10 D-term planes): max 0.56 -> Vol <= 146.
+- All ten candidates: max Vol at tau_B 33-148 except w1-1-5-6-12d25 (1.48e5) and w1-2-10-12-25d50 (4.6e3); their joint balance (PS ratio + g_s + Vol) fails badly (residuals 1-7 in log).
+- Reading: the visible D7 stacks sit on cycles that the large-volume (Swiss-cheese) direction must grow with; LVS wants the visible sector on a SHRINKABLE local cycle
+  (sequestered, branes at a singularity) - the 467f route (PS on Z11 dP1 copies) had that but no SM breaking; the new folds have SM breaking but no LVS balance.
+  Next target spec: PS + breaking curve + Higgs curve on a LOCAL (shrinkable, blow-up/copy) cycle set, D-term compatible with a large volume.
+- New unit U35 volume_balance. Fold 45: OUT (reach 108 vs 1.44e5).

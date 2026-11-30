@@ -1,0 +1,516 @@
+[
+ {
+  "BR_KL": 3.3277221829882927e-38,
+  "hash": "w1-2-10-12-25d50",
+  "O7": "x4",
+  "hodge": [
+   9,
+   157
+  ],
+  "chi_board": 296,
+  "Vol": 253450.0,
+  "M_PS": null,
+  "counts": {
+   "IN": 42,
+   "EDGE": 22,
+   "OUT": 6
+  },
+  "not_IN": {
+   "U31:PS_coupling_match": "OUT",
+   "U31:higgs_count": "EDGE",
+   "U31:hidden_clean": "EDGE",
+   "U31:dark_mixing": "EDGE",
+   "U31:hidden_weak": "EDGE",
+   "U32:monopole_flux": "OUT",
+   "U33:dark_slot": "OUT",
+   "U33:dark_decoupled": "EDGE",
+   "U33:dark_abundance": "EDGE",
+   "U33:dark_Neff": "EDGE",
+   "U34:yukawa": "OUT",
+   "U34:light_generation": "EDGE",
+   "U34:neutrino_mass": "OUT",
+   "U34:dark_abundance_band": "EDGE",
+   "U35:volume_balance": "EDGE",
+   "U29:breaking_during_inflation": "EDGE",
+   "U28:monopoles": "EDGE",
+   "U27:v6_fS": "EDGE",
+   "U4:running": "EDGE",
+   "U4:theta12": "OUT",
+   "U4:DH": "EDGE",
+   "U24:Neff": "EDGE",
+   "U22:hidden_EFT": "EDGE",
+   "U18:PantheonP": "EDGE",
+   "U18:Union3": "EDGE",
+   "U18:DESY5": "EDGE",
+   "U19:Yp19": "EDGE",
+   "U19:DH19": "EDGE"
+  },
+  "hidden_clean": [],
+  "PS_coupling_match": false,
+  "D3_left": 696.72
+ },
+ {
+  "BR_KL": 6.125086999999999e-32,
+  "hash": "w1-1-12-16-18d48",
+  "O7": "x4",
+  "hodge": [
+   13,
+   229
+  ],
+  "chi_board": 432,
+  "Vol": 369900.0,
+  "M_PS": 177827941003.89227,
+  "counts": {
+   "IN": 43,
+   "EDGE": 19,
+   "OUT": 8
+  },
+  "not_IN": {
+   "U31:higgs_count": "EDGE",
+   "U31:hidden_clean": "EDGE",
+   "U31:dark_mixing": "EDGE",
+   "U31:hidden_weak": "EDGE",
+   "U32:monopole_flux": "OUT",
+   "U33:dark_slot": "OUT",
+   "U33:dark_decoupled": "EDGE",
+   "U33:dark_abundance": "EDGE",
+   "U33:dark_Neff": "EDGE",
+   "U34:yukawa": "OUT",
+   "U34:light_generation": "EDGE",
+   "U34:neutrino_mass": "OUT",
+   "U34:dark_abundance_band": "EDGE",
+   "U35:volume_balance": "EDGE",
+   "U28:monopoles": "OUT",
+   "U27:v6_fS": "EDGE",
+   "U4:running": "EDGE",
+   "U4:theta12": "OUT",
+   "U4:DH": "EDGE",
+   "U24:Neff": "OUT",
+   "U26:tadpole_room": "OUT",
+   "U22:hidden_EFT": "EDGE",
+   "U18:PantheonP": "EDGE",
+   "U18:Union3": "EDGE",
+   "U18:DESY5": "EDGE",
+   "U19:Yp19": "EDGE",
+   "U19:DH19": "EDGE"
+  },
+  "hidden_clean": [],
+  "PS_coupling_match": true,
+  "D3_left": 55.60000000000002
+ },
+ {
+  "BR_KL": 3.3277221829882927e-38,
+  "hash": "w1-1-8-20-30d60",
+  "O7": "x4",
+  "hodge": [
+   10,
+   376
+  ],
+  "chi_board": 732,
+  "Vol": 626775.0,
+  "M_PS": null,
+  "counts": {
+   "IN": 43,
+   "EDGE": 20,
+   "OUT": 7
+  },
+  "not_IN": {
+   "U31:PS_coupling_match": "OUT",
+   "U31:higgs_count": "EDGE",
+   "U31:hidden_clean": "EDGE",
+   "U31:dark_mixing": "EDGE",
+   "U31:hidden_weak": "EDGE",
+   "U32:monopole_flux": "OUT",
+   "U33:dark_slot": "OUT",
+   "U33:dark_decoupled": "EDGE",
+   "U33:dark_abundance": "EDGE",
+   "U33:dark_Neff": "EDGE",
+   "U34:yukawa": "OUT",
+   "U34:light_generation": "EDGE",
+   "U34:neutrino_mass": "OUT",
+   "U34:dark_abundance_band": "EDGE",
+   "U35:volume_balance": "EDGE",
+   "U29:breaking_during_inflation": "EDGE",
+   "U28:monopoles": "EDGE",
+   "U27:v6_fS": "EDGE",
+   "U4:running": "EDGE",
+   "U4:theta12": "OUT",
+   "U4:DH": "EDGE",
+   "U24:Neff": "OUT",
+   "U22:hidden_EFT": "EDGE",
+   "U18:PantheonP": "EDGE",
+   "U18:Union3": "EDGE",
+   "U18:DESY5": "EDGE",
+   "U19:Yp19": "EDGE"
+  },
+  "hidden_clean": [],
+  "PS_coupling_match": false,
+  "D3_left": 1177.25
+ },
+ {
+  "BR_KL": 3.8646686282301265e-22,
+  "hash": "w1-1-4-6-12d24",
+  "O7": "x4",
+  "hodge": [
+   8,
+   164
+  ],
+  "chi_board": 312,
+  "Vol": 267150.0,
+  "M_PS": 630957344.4801943,
+  "counts": {
+   "IN": 46,
+   "EDGE": 20,
+   "OUT": 4
+  },
+  "not_IN": {
+   "U31:higgs_count": "EDGE",
+   "U31:hidden_clean": "EDGE",
+   "U31:dark_mixing": "EDGE",
+   "U31:hidden_weak": "EDGE",
+   "U33:dark_slot": "OUT",
+   "U33:dark_decoupled": "EDGE",
+   "U33:dark_abundance": "EDGE",
+   "U33:dark_Neff": "EDGE",
+   "U34:yukawa": "OUT",
+   "U34:light_generation": "EDGE",
+   "U34:neutrino_mass": "OUT",
+   "U34:dark_abundance_band": "EDGE",
+   "U35:volume_balance": "EDGE",
+   "U27:v6_fS": "EDGE",
+   "U4:running": "EDGE",
+   "U4:theta12": "OUT",
+   "U4:DH": "EDGE",
+   "U24:Neff": "EDGE",
+   "U22:hidden_EFT": "EDGE",
+   "U18:PantheonP": "EDGE",
+   "U18:Union3": "EDGE",
+   "U18:DESY5": "EDGE",
+   "U19:Yp19": "EDGE",
+   "U19:DH19": "EDGE"
+  },
+  "hidden_clean": [],
+  "PS_coupling_match": true,
+  "D3_left": 975.8299999999999
+ },
+ {
+  "BR_KL": 3.3277221829882927e-38,
+  "hash": "w1-1-4-12-18d36",
+  "O7": "x4",
+  "hodge": [
+   7,
+   271
+  ],
+  "chi_board": 528,
+  "Vol": 452100.0,
+  "M_PS": null,
+  "counts": {
+   "IN": 43,
+   "EDGE": 20,
+   "OUT": 7
+  },
+  "not_IN": {
+   "U31:PS_coupling_match": "OUT",
+   "U31:higgs_count": "EDGE",
+   "U31:hidden_clean": "EDGE",
+   "U31:dark_mixing": "EDGE",
+   "U31:hidden_weak": "EDGE",
+   "U32:monopole_flux": "OUT",
+   "U33:dark_slot": "OUT",
+   "U33:dark_decoupled": "EDGE",
+   "U33:dark_abundance": "EDGE",
+   "U33:dark_Neff": "EDGE",
+   "U34:yukawa": "OUT",
+   "U34:light_generation": "EDGE",
+   "U34:neutrino_mass": "OUT",
+   "U34:dark_abundance_band": "EDGE",
+   "U35:volume_balance": "EDGE",
+   "U29:breaking_during_inflation": "EDGE",
+   "U28:monopoles": "EDGE",
+   "U27:v6_fS": "EDGE",
+   "U4:running": "EDGE",
+   "U4:theta12": "OUT",
+   "U4:DH": "EDGE",
+   "U24:Neff": "OUT",
+   "U22:hidden_EFT": "EDGE",
+   "U18:PantheonP": "EDGE",
+   "U18:Union3": "EDGE",
+   "U18:DESY5": "EDGE",
+   "U19:Yp19": "EDGE"
+  },
+  "hidden_clean": [],
+  "PS_coupling_match": false,
+  "D3_left": 1488.87
+ },
+ {
+  "BR_KL": 3.3277221829882927e-38,
+  "hash": "w1-1-5-6-12d25",
+  "O7": "x4",
+  "hodge": [
+   9,
+   157
+  ],
+  "chi_board": 296,
+  "Vol": 253450.0,
+  "M_PS": null,
+  "counts": {
+   "IN": 42,
+   "EDGE": 22,
+   "OUT": 6
+  },
+  "not_IN": {
+   "U31:PS_coupling_match": "OUT",
+   "U31:higgs_count": "EDGE",
+   "U31:hidden_clean": "EDGE",
+   "U31:dark_mixing": "EDGE",
+   "U31:hidden_weak": "EDGE",
+   "U32:monopole_flux": "OUT",
+   "U33:dark_slot": "OUT",
+   "U33:dark_decoupled": "EDGE",
+   "U33:dark_abundance": "EDGE",
+   "U33:dark_Neff": "EDGE",
+   "U34:yukawa": "OUT",
+   "U34:light_generation": "EDGE",
+   "U34:neutrino_mass": "OUT",
+   "U34:dark_abundance_band": "EDGE",
+   "U35:volume_balance": "EDGE",
+   "U29:breaking_during_inflation": "EDGE",
+   "U28:monopoles": "EDGE",
+   "U27:v6_fS": "EDGE",
+   "U4:running": "EDGE",
+   "U4:theta12": "OUT",
+   "U4:DH": "EDGE",
+   "U24:Neff": "EDGE",
+   "U22:hidden_EFT": "EDGE",
+   "U18:PantheonP": "EDGE",
+   "U18:Union3": "EDGE",
+   "U18:DESY5": "EDGE",
+   "U19:Yp19": "EDGE",
+   "U19:DH19": "EDGE"
+  },
+  "hidden_clean": [],
+  "PS_coupling_match": false,
+  "D3_left": 568.3199999999999
+ },
+ {
+  "BR_KL": 3.8646686282301595e-14,
+  "hash": "w1-3-6-13-22d45",
+  "O7": "x4",
+  "hodge": [
+   27,
+   111
+  ],
+  "chi_board": 168,
+  "Vol": 143850.0,
+  "M_PS": 6309573.44480193,
+  "counts": {
+   "IN": 53,
+   "EDGE": 14,
+   "OUT": 3
+  },
+  "not_IN": {
+   "U31:higgs_count": "EDGE",
+   "U31:hidden_weak": "OUT",
+   "U31:thread_visible": "EDGE",
+   "U33:dark_decoupled": "EDGE",
+   "U33:dark_abundance": "EDGE",
+   "U34:neutrino_mass": "EDGE",
+   "U34:dark_abundance_band": "EDGE",
+   "U35:volume_balance": "OUT",
+   "U4:running": "EDGE",
+   "U4:theta12": "OUT",
+   "U4:DH": "EDGE",
+   "U24:Neff": "EDGE",
+   "U22:hidden_EFT": "EDGE",
+   "U18:PantheonP": "EDGE",
+   "U18:Union3": "EDGE",
+   "U18:DESY5": "EDGE",
+   "U19:DH19": "EDGE"
+  },
+  "hidden_clean": [
+   [
+    12,
+    8
+   ],
+   [
+    19,
+    8
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    21,
+    8
+   ],
+   [
+    23,
+    8
+   ]
+  ],
+  "PS_coupling_match": true,
+  "D3_left": 604.87
+ },
+ {
+  "BR_KL": 2.4384410549640157e-06,
+  "hash": "w1-1-4-8-10d24",
+  "O7": "x4",
+  "hodge": [
+   9,
+   153
+  ],
+  "chi_board": 288,
+  "Vol": 246600.0,
+  "M_PS": 70794.57843841374,
+  "counts": {
+   "IN": 44,
+   "EDGE": 20,
+   "OUT": 6
+  },
+  "not_IN": {
+   "U31:higgs_count": "EDGE",
+   "U31:hidden_clean": "EDGE",
+   "U31:dark_mixing": "EDGE",
+   "U31:hidden_weak": "EDGE",
+   "U32:KL_mue": "OUT",
+   "U33:dark_slot": "OUT",
+   "U33:dark_decoupled": "EDGE",
+   "U33:dark_abundance": "EDGE",
+   "U33:dark_Neff": "EDGE",
+   "U34:yukawa": "OUT",
+   "U34:light_generation": "EDGE",
+   "U34:neutrino_mass": "OUT",
+   "U34:dark_abundance_band": "EDGE",
+   "U35:volume_balance": "EDGE",
+   "U28:PS_scale": "OUT",
+   "U27:v6_fS": "EDGE",
+   "U4:running": "EDGE",
+   "U4:theta12": "OUT",
+   "U4:DH": "EDGE",
+   "U24:Neff": "EDGE",
+   "U22:hidden_EFT": "EDGE",
+   "U18:PantheonP": "EDGE",
+   "U18:Union3": "EDGE",
+   "U18:DESY5": "EDGE",
+   "U19:Yp19": "EDGE",
+   "U19:DH19": "EDGE"
+  },
+  "hidden_clean": [],
+  "PS_coupling_match": true,
+  "D3_left": 74.14999999999998
+ },
+ {
+  "BR_KL": 3.3277221829882927e-38,
+  "hash": "w1-1-8-10-20d40",
+  "O7": "x3",
+  "hodge": [
+   11,
+   227
+  ],
+  "chi_board": 432,
+  "Vol": 369900.0,
+  "M_PS": null,
+  "counts": {
+   "IN": 41,
+   "EDGE": 21,
+   "OUT": 8
+  },
+  "not_IN": {
+   "U31:PS_coupling_match": "OUT",
+   "U31:higgs_count": "EDGE",
+   "U31:hidden_clean": "EDGE",
+   "U31:dark_mixing": "EDGE",
+   "U31:hidden_weak": "EDGE",
+   "U32:monopole_flux": "OUT",
+   "U33:dark_slot": "OUT",
+   "U33:dark_decoupled": "EDGE",
+   "U33:dark_abundance": "EDGE",
+   "U33:dark_Neff": "EDGE",
+   "U34:yukawa": "OUT",
+   "U34:light_generation": "EDGE",
+   "U34:neutrino_mass": "OUT",
+   "U34:dark_abundance_band": "EDGE",
+   "U35:volume_balance": "EDGE",
+   "U29:breaking_during_inflation": "EDGE",
+   "U28:monopoles": "EDGE",
+   "U27:v6_fS": "EDGE",
+   "U4:running": "EDGE",
+   "U4:theta12": "OUT",
+   "U4:DH": "EDGE",
+   "U24:Neff": "OUT",
+   "U26:tadpole_room": "OUT",
+   "U22:hidden_EFT": "EDGE",
+   "U18:PantheonP": "EDGE",
+   "U18:Union3": "EDGE",
+   "U18:DESY5": "EDGE",
+   "U19:Yp19": "EDGE",
+   "U19:DH19": "EDGE"
+  },
+  "hidden_clean": [],
+  "PS_coupling_match": false,
+  "D3_left": 55.48000000000002
+ },
+ {
+  "BR_KL": 0.000970760868953205,
+  "hash": "w1-3-7-14-24d49",
+  "O7": "x4",
+  "hodge": [
+   29,
+   115
+  ],
+  "chi_board": 172,
+  "Vol": 147275.0,
+  "M_PS": 15848.93192461114,
+  "counts": {
+   "IN": 47,
+   "EDGE": 17,
+   "OUT": 6
+  },
+  "not_IN": {
+   "U31:higgs_count": "EDGE",
+   "U31:hidden_weak": "EDGE",
+   "U32:KL_mue": "OUT",
+   "U33:dark_slot": "OUT",
+   "U33:dark_decoupled": "EDGE",
+   "U33:dark_abundance": "EDGE",
+   "U33:dark_Neff": "EDGE",
+   "U34:yukawa": "OUT",
+   "U34:light_generation": "EDGE",
+   "U34:neutrino_mass": "OUT",
+   "U34:dark_abundance_band": "EDGE",
+   "U35:volume_balance": "EDGE",
+   "U28:PS_scale": "OUT",
+   "U27:v6_fS": "EDGE",
+   "U4:running": "EDGE",
+   "U4:theta12": "OUT",
+   "U4:DH": "EDGE",
+   "U24:Neff": "EDGE",
+   "U22:hidden_EFT": "EDGE",
+   "U18:PantheonP": "EDGE",
+   "U18:Union3": "EDGE",
+   "U18:DESY5": "EDGE",
+   "U19:DH19": "EDGE"
+  },
+  "hidden_clean": [
+   [
+    8,
+    8
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    22,
+    8
+   ],
+   [
+    24,
+    8
+   ]
+  ],
+  "PS_coupling_match": true,
+  "D3_left": 41.09000000000003
+ }
+]
