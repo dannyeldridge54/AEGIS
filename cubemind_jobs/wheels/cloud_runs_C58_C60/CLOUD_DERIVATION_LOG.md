@@ -884,3 +884,14 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   Every basin with p <= 1.25 keeps the Higgs/stability OUT; every basin at Vol >= 1e5 brings back volume_balance and fibre W0 OUT.
 - Requirement read off the basins: soft masses M_S = m32 / Vol^p with p >~ 1.6 at Vol ~ 100. A D7 visible sector on the fibre is NOT sequestered (generic p ~ 0.5),
   so the requirement points to a sequestering mechanism that fold 45 does not obviously have -> derive p on the fold (next); expected pessimistic.
+
+## C107 (30 Nov 2026) — soft masses and the zero crossing on the wheel (U38)
+- No-scale: D7 matter with modular weight 1 -> m0 = 0 at leading order ("damn near 0"); residual m0^2 = s m32^2/Vol with sign s scanned through zero.
+  Gauginos M_1/2 ~ m32 on a bulk visible cycle (fold 45: the fibre), ~ m32/Vol if local/sequestered. Stops ~ sqrt(m0^2 + 4.5 M_1/2^2).
+- Scan (fold45_fibre, m32 derived from the fibre amplitude at each volume, N_e 60):
+  bulk visible (fold 45 as it is): m_stop 1.7e14 (Vol 1e2) .. 3.7e15 (1e4): soft OUT at every volume and sign;
+  local visible (sequestered gauginos): m_stop 1.7e12 (s = 0) .. 8e12 (s = +1) at Vol 1e2, 3.7e11-1.7e13 at 1e4: still OUT (bound 2.3e10, Higgs stability);
+  s < 0 with local visible: tachyonic squarks (OUT) - the flip has to happen only in the Higgs direction (radiative), not in the squarks.
+  Zero crossing of m_Hu^2 (leading log): Q_x ~ 2e9-4e10 GeV for local visible with s > 0 - far above the weak scale (EDGE).
+- Reading: the root is m32 ~ 1e14 GeV, tied to the high fibre-inflation scale (M_inf 8.8e15). Even sequestered (p = 1) and with the no-scale zero, the stops
+  sit 70x above the Higgs-stability bound. The Higgs rung needs soft masses ~ m32/Vol^2 (p ~ 2) or an inflation sector whose scale does not set m32.
