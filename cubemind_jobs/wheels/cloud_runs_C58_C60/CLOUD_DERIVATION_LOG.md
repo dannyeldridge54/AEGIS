@@ -1041,3 +1041,15 @@ embed_screen DPN=n: invariant, non-O7 divisors with D^3 = 9-n, c2.D = 2n-6: dP1 
   Best: 042dbd0e33ec:x3 (h 13,49; chi_eff 72; room 260), 1fc04cbda39d:x1 (room 246), 02f107a598fb:x1 (208). Numerical match only (topology and point-collapse unchecked).
 quiver_dP1 (visible at the dP1 point of 042dbd0e33ec:x3 + dark wall + M5): 80 IN / 19 EDGE / 7 OUT. CAVEAT: the quiver spectrum/tadpole facts are still the
 C^3/Z3 ones (quiver.py has no dP1 quiver yet) - G21 next: dP1 Pati-Salam quiver (ranks, anomalies, D7 tadpole) on this host.
+
+## C122 — del Pezzo quivers derived from the geometry (2026-11-30)
+dpquiver.py: fractional branes = dual of a strong exceptional collection of line bundles; arrows = antisymmetric part of X^-1 (Riemann-Roch on the surface).
+Control: P^2 (O, O(1), O(2)) -> C^3/Z3 triangle with 3 arrows per edge PASS. (First attempt used X itself: gave 3,6,3 = Beilinson quiver; control caught it.)
+Cross-check: derived field counts match the known toric phases: dP1 10; dP2 13, 11; dP3 12, 14, 14, 18. All anomaly-free at equal ranks.
+Pati-Salam (ranks 4,2,2 + rest): no dP1/dP2 placement has 3L + 3R families (best 3+2); dP3 18-field phase has 3L + 3R but NO (1,2,2) Higgs arrows.
+SM-like U(3) x U(2) x U(1)^k: dP1 gives 3 Q_L, 3 Higgs, only 3 right quarks (other 3 from D7s, 12 D7); dP3 18-field gives 3 Q_L, 9 right quarks, 3 Higgs from D3s alone (24 D7).
+dP3 shrink screen: 12/12 shrinkable; best 8a75f0913562:x1 (h 12,48, chi 72, room 225).
+Massless-U(1) room (rank of D_a.D_b.D_dP restricted lattice; control P^2 host: 0 trivial): all dP1 hosts 0 trivial (hypercharge would be massive);
+  dP3 hosts 8a75f0913562:x1 and a723d5aa1c7b:x2 have 1 trivial 2-cycle -> room for a massless hypercharge. Toric divisors only (non-toric cycles unchecked).
+Verdict: PS at a single dP point lacks either families or Higgs; the route that survives is SM-like at the dP3 18-field point of 8a75f0913562:x1.
+Staged G31-G34: hypercharge on the trivial cycle, 18-field superpotential -> Yukawas, unification without PS, D7 tadpole 24.

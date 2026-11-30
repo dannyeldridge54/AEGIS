@@ -214,7 +214,7 @@
     "U42:PMNS"
    ],
    "kind": "theory+geometry",
-   "next": "dP_n (n>=1) quiver module; host screen for shrinkable dP_n; rerun fermion wheel against PREREG C114"
+   "next": "STAGED C122: dP3 18-field quiver gives the full SM-like spectrum from D3s (3 Q_L, 9 right quarks, 3 Higgs, 24 D7) on host 8a75f0913562:x1 (one CY-trivial 2-cycle -> massless hypercharge room). Next: (a) fractional-brane c1 classes -> hypercharge combination must sit on the trivial cycle; (b) superpotential of the 18-field phase -> Yukawa matrices; (c) rerun fermion wheel"
   },
   {
    "id": "G22",
@@ -297,6 +297,42 @@
    ],
    "kind": "theory",
    "next": "derive w0, wa from the thread on this host (U18 floats on inherited values)"
+  },
+  {
+   "id": "G31",
+   "name": "hypercharge massless at the dP3 point",
+   "lights": [],
+   "kind": "geometry",
+   "next": "map dual-collection c1 classes onto the host lattice; anomaly-free combination on the trivial 2-cycle"
+  },
+  {
+   "id": "G32",
+   "name": "dP3 18-field superpotential -> Yukawas",
+   "lights": [
+    "U42:up_masses",
+    "U42:down_masses",
+    "U42:lepton_masses",
+    "U42:CKM"
+   ],
+   "kind": "theory",
+   "next": "closed loops of the quiver (cubic/quartic terms) with toric sign rule; mass matrices from Higgs vevs; fit vs PREREG C114"
+  },
+  {
+   "id": "G33",
+   "name": "unification without PS",
+   "lights": [
+    "U31:PS_coupling_match",
+    "U28:PS_scale"
+   ],
+   "kind": "calculation",
+   "next": "SM-like quiver: gauge couplings from fractional-brane volumes (blow-up modes); redo running_unify for U(3)xU(2)xU(1)s; monopole/PS lenses n/a if PS dropped"
+  },
+  {
+   "id": "G34",
+   "name": "D7 tadpole 24 on 8a75f0913562:x1",
+   "lights": [],
+   "kind": "geometry",
+   "next": "place 24 D7 intersections (anomaly vector) within room 225 + Whitney/FW checks"
   }
  ]
 }
