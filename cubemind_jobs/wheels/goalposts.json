@@ -334,6 +334,97 @@
    "lights": [],
    "kind": "geometry",
    "next": "place 24 D7 intersections (anomaly vector) within room 225 + Whitney/FW checks"
+  },
+  {
+   "id": "G35",
+   "name": "full CMB power spectra (TT/TE/EE) + CMB lensing",
+   "lights": [],
+   "kind": "data",
+   "next": "Planck/ACT likelihood (or a CAMB-based compressed set with amplitude, n_s, N_eff, Y_p) - replaces distance priors and the toy S8"
+  },
+  {
+   "id": "G36",
+   "name": "supernova systematics swap",
+   "lights": [],
+   "kind": "test",
+   "next": "rerun the song with Union3 and DES-Y5 in place of Pantheon+; the w0,wa answer must not hinge on one SN set"
+  },
+  {
+   "id": "G37",
+   "name": "real error bars",
+   "lights": [],
+   "kind": "test",
+   "next": "MCMC (or nested sampling with evidence) over the master state, replacing the Laplace approximation; Bayesian evidence vs LCDM"
+  },
+  {
+   "id": "G38",
+   "name": "dark-wall direct detection",
+   "lights": [],
+   "kind": "data",
+   "next": "heavy dark proton (~3e8 GeV) with millicharge eps: XENONnT/LZ/PandaX limits and their reach"
+  },
+  {
+   "id": "G39",
+   "name": "dark-wall small-scale structure",
+   "lights": [],
+   "kind": "data",
+   "next": "Lyman-alpha forest power, Milky Way satellites, dwarf-galaxy cores, Gaia dark-disk limits: dark atoms that cool and clump"
+  },
+  {
+   "id": "G40",
+   "name": "GW backgrounds as notes",
+   "lights": [],
+   "kind": "data",
+   "next": "NANOGrav/PTA spectrum, LIGO-Virgo O4 stochastic limit, LISA band forecast: one note per breaking point"
+  },
+  {
+   "id": "G41",
+   "name": "neutrino oscillation full fit",
+   "lights": [],
+   "kind": "data",
+   "next": "NuFIT/JUNO/T2K/NOvA likelihood for ordering, delta_CP and the dark-neutrino lace (pseudo-Dirac search)"
+  },
+  {
+   "id": "G42",
+   "name": "the inflaton of the quiver branch",
+   "lights": [],
+   "kind": "theory",
+   "next": "which field inflates (thread branch), its potential on the host, and the r <= 5e-5 prediction from it, not a dial"
+  },
+  {
+   "id": "G43",
+   "name": "reheating derived",
+   "lights": [],
+   "kind": "theory",
+   "next": "T_rh from the inflaton decay width on the host (now a free master choice)"
+  },
+  {
+   "id": "G44",
+   "name": "Higgs mass and EWSB from the quiver",
+   "lights": [],
+   "kind": "theory",
+   "next": "radiative EWSB is EDGE: soft terms at the dP point -> m_h 125 GeV"
+  },
+  {
+   "id": "G45",
+   "name": "the size of dark energy itself",
+   "lights": [],
+   "kind": "theory",
+   "next": "Omega_Lambda is open: the uplift / vacuum energy on the host (the cosmological constant problem); the song says it is near-constant"
+  },
+  {
+   "id": "G46",
+   "name": "scalar field on both sides",
+   "lights": [],
+   "kind": "theory",
+   "next": "the visible and dark scalar potentials mirrored across the flip with the bounce dilations; dark breaking points on the same clock"
+  },
+  {
+   "id": "G47",
+   "name": "the equation write-up",
+   "lights": [],
+   "kind": "assembly",
+   "next": "one document: every derived piece, its number, the notes that test it, the ledger of chosen vs derived; regenerate from the wheel"
   }
  ]
 }
