@@ -275,14 +275,15 @@ def u37(Vol, fibre_present, N_e_fibre, C_loop, thread_on_visible):
                 light_fibre_W0=(L['IN'] if 1e-3 <= W0 <= 1e2 else L['OUT']) if on else L['EDGE'], light_fibre_EFT=(L['IN'] if Ms > 3*Minf else L['EDGE']) if on else L['EDGE'],
                 light_fibre_visible=L['EDGE'] if (on and thread_on_visible >= 0.5) else L['IN'])
 
-def u38(m32, Vol, visible_local, soft_corr_sign, tanb_in):
+def u38(m32, Vol, visible_local, soft_corr_sign, tanb_in, seq_power=1.0):
     """C107 soft masses and the zero crossing (Danny: 'damn near 0, then it flips').
     Visible D7 matter has modular weight 1: the no-scale cancellation sets m0 = 0 at leading order ('damn near 0'); what is left is a correction
     m0^2 = s m32^2 Vol^-1 (alpha' / loop, sign s = soft_corr_sign). Gauginos: M_1/2 = F^T d ln Re f ~ m32 when the visible cycle is a bulk cycle (fold 45: the fibre),
     ~ m32/Vol when it sits on a shrinkable/local cycle (sequestered). Stops after running: m_stop^2 ~ m0^2 + 4.5 M_1/2^2 (gluino-driven, one-loop, log ~ 1).
     Zero crossing: m_Hu^2(Q) runs from m0^2 at M_s down; the top Yukawa pulls it negative; crossing scale Q_x = M_s exp(-8 pi^2 m0_Hu^2/(6 y_t^2 m_stop^2)) (leading log).
     Higgs anchor: high-scale SUSY needs M_S = m_stop <~ 1e10.4 GeV (vacuum stability bound used by U13)."""
-    M12 = m32/(Vol if visible_local >= 0.5 else 1.0); m0sq = soft_corr_sign*m32**2/Vol; mst = math.sqrt(max(m0sq, 0.0) + 4.5*M12**2)
+    # C109: one soft-scale thread with U12/U13 (local: m0 ~ m32/Vol^seq, 0906.3297)
+    M12 = m32/(Vol if visible_local >= 0.5 else 1.0); m0sq = soft_corr_sign*(m32*Vol**(-seq_power))**2 if visible_local >= 0.5 else soft_corr_sign*m32**2/Vol; mst = math.sqrt(max(m0sq, 0.0) + 4.5*M12**2)
     Ms = 2.435e18/math.sqrt(Vol); x = 8*math.pi**2*m0sq/(6*0.9**2*mst**2) if mst > 0 else 0.0
     Qx = Ms*math.exp(-x) if m0sq > 0 else Ms
     return dict(M_half=M12, m0_sq=m0sq, m_stop=mst, Q_cross=Qx, log10_MS_soft=math.log10(mst) if mst > 0 else -99.0,
@@ -348,7 +349,7 @@ rows = [
  ('U35 volume balance', E('U35', ['vol_balance_max', 'Vol'], ['Vol_reach', 'light_volume_balance'], u35), 'CONDITIONAL'),
  ('U36 refraction, poles, twist, spin', E('U36', ['Vol', 'M_PS', 'beta_c_gamma', 'beta_dtheta', 'beta_calibrated', 'strings_scale', 'room_left', 'bulk_min', 'W0_explicit', 'N_O3', 'rotation_mechanism'], ['beta_pred_deg', 'z_birefringence', 'Gmu', 'room_shift_O3', 'flux_margin', 'light_birefringence', 'light_cosmic_strings', 'light_G3_room', 'light_W0_explicit', 'light_O3_poles', 'light_matter_asymmetry'], u36), 'CONDITIONAL'),
  ('U37 fold fibre inflation', E('U37', ['Vol', 'fibre_present', 'N_e_fibre', 'C_loop', 'thread_on_visible'], ['ns_fibre', 'ns_leading_order', 'r_fibre', 'W0_needed', 'M_inf', 'M_s_over_Minf', 'light_fibre_ns', 'light_fibre_r', 'light_fibre_W0', 'light_fibre_EFT', 'light_fibre_visible'], u37), 'CONDITIONAL'),
- ('U38 soft masses and zero crossing', E('U38', ['m32', 'Vol', 'visible_local', 'soft_corr_sign', 'tanb_in'], ['M_half', 'm0_sq', 'm_stop', 'Q_cross', 'log10_MS_soft', 'light_soft_scale', 'light_no_tachyon', 'light_radiative_EWSB'], u38), 'CONDITIONAL'),
+ ('U38 soft masses and zero crossing', E('U38', ['m32', 'Vol', 'visible_local', 'soft_corr_sign', 'tanb_in', 'seq_power'], ['M_half', 'm0_sq', 'm_stop', 'Q_cross', 'log10_MS_soft', 'light_soft_scale', 'light_no_tachyon', 'light_radiative_EWSB'], u38), 'CONDITIONAL'),
  ('U39 SUSY vs inflation scale', E('U39', ['Vol', 'visible_p', 'r_infl', 'KL_bound'], ['H_inf', 'm32_min', 'm_stop_min', 'r_max_for_Higgs', 'light_susy_inflation', 'light_r_prediction'], u39), 'CONDITIONAL'),
  ('U29 inflaton-breaking coupling', E('U29', ['c_H', 'M_PS', 'H_INF', 'T_rh', 'N_star'], ['c_H_min', 'N_roll', 'light_breaking_during_inflation'], u29), 'CONDITIONAL'),
  ('U28 PS scalar/quantum axes', E('U28', ['M_PS', 'H_INF', 'T_rh', 'Vol', 'd_a4_aL'], ['M_PS_over_H', 'c_A_needed', 'Omega_monopole', 'light_PS_scale', 'light_monopoles'], u28), 'CONDITIONAL'),

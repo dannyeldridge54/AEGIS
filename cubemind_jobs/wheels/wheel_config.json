@@ -97,6 +97,36 @@
    },
    "note": "fold 45 with the C105 fibre-inflation anchor: volume from the particle side (D-term slice reach 108 at tau_B 40.8); chi dial set so the legacy thread unit (U4) keeps its rest C - U4 lights belong to the thread branch, U37 to the fibre branch",
    "derive": "fibre_m32"
+  },
+  "quiverZ3_PS": {
+   "fold": "local C^3/Z3, n=(4,2,2), u^2=(0,2,2), u^3=(0,4,4)",
+   "model": "D3 Pati-Salam at a singularity (PREREG C109)",
+   "dials": {
+    "Vol": 59300.0,
+    "chi": 69.25547445255475,
+    "M_PS": 7600000000000.0,
+    "alpha_G_inv": 41.3,
+    "d_a4_aL": 0.05,
+    "visible_p": 1.0,
+    "seq_power": 1.0,
+    "ps_vectorlike": 1.0,
+    "Y_massless_clean": 1.0,
+    "ps_baryon_protected": 1.0,
+    "ps_coupling_match": 1.0,
+    "higgs_genus": 1.0,
+    "higgs_parity": 1.0,
+    "yukawa_points": 2.0,
+    "fS_fold_over_v6": -1.0,
+    "visible_local": 1.0,
+    "soft_corr_sign": 1.0,
+    "lib_stage4_survivors": 1.0,
+    "lib_pairs_closed": 77.0,
+    "strings_scale": 2,
+    "thread_on_visible": 0.0,
+    "vol_balance_max": -1.0,
+    "N_O3": -1.0
+   },
+   "note": "chi dial = the chi_eff the global CY must supply so that n_s (thread branch, C fixed) holds at Vol 5.9e4; higgs_parity 1 = bidoublets exist in the 33 sector (3 pairs); soft exponents set to the cited strong-sequestering value p = 1 (0906.3297) for both gauginos and scalars (not 2)"
   }
  },
  "compass": [

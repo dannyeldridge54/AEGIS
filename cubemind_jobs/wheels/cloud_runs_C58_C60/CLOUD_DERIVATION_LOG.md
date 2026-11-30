@@ -903,3 +903,17 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   bulk D7 (p = 0, fold 45 as it is): Higgs needs r <= 2e-9 -> OUT;  local D7 (p = 1): r <= 2e-5 (Vol 1e2) .. 2e-3 (Vol 1e3);  D3 at a singularity (p = 2): any r.
 - Sharp statement: a tensor signal r ~ 5e-3 (fibre benchmark, SO/LiteBIRD reach) forces the visible sector onto D3-branes at a singularity (p = 2) or a local D7 sector
   at Vol >~ 3e3. Fold 45's D7-on-the-fibre visible sector cannot hold the Higgs with its own inflation. Next machinery: D3 quivers at dP singularities (PS + breaking + Higgs).
+
+## C109 (30 Nov 2026) — the loom, and the D3-at-singularity visible sector (PREREG C109, sha 3141b199…)
+- loom.py: the whole wheel set as one machine (warp = shared threads, weft = layers, heddles, shuttle = cycle, beater = gps, tension = breathe, hoop = seeds,
+  jacquard = goalposts + config, upholstery = full board). loom.py warp: Vol is read by 20 units, m32 by 12, H_INF 6, T_rh 6. Loose thread found: the board's H_INF is a
+  constant while U39 computes H_inf from r (two threads for one quantity) - to tie next.
+- quiver.py (AIQU hep-th/0005067 eqs 3.6-3.9): CONTROL PASS (the paper's SM 3,2,1 and LR 3,2,2 models satisfy the tadpole). Pati-Salam n = (4,2,2) on C^3/Z_3:
+  4404 tadpole/anomaly-free D7 completions (minimal 12 D7s). 33 sector = 3 x [(4,2b,1) + (1,2,2b) + (4b,1,2)]: 3 families AND 3 Higgs bidoublets automatically;
+  Yukawa eps_ijk <H_k> antisymmetric -> rank 2 (light first family).
+- All D3 couplings equal at the orbifold point: exact PS unification g4 = gL = gR at M_s = 1.0e16 GeV, M_PS = 7.6e12 GeV, alpha^-1 = 41.3 -> Vol = 5.9e4
+  (the board's alpha_G^-1 41.2 and the CMB-side volume range both recovered without input).
+- Soft-scale thread tied (U38 now shares seq_power with U12/U13). Candidate quiverZ3_PS (p = 1, cited strong sequestering 0906.3297): m_stop 1.5e9 GeV, M_S 6.4e8,
+  tan beta 1.3 from m_h, stability IN, EWSB IN: G07 (SUSY vs Higgs) IN. Board 54 IN / 28 EDGE / 4 OUT; OUT: neutrino mass (E3 rule carried over - to redo for the quiver),
+  theta12 (TM1 ring), monopole/PS-scale items per below. Most EDGE are global-embedding unknowns (the CY hosting the Z_3 point: chi_eff ~ 69 needed for n_s, room, flux).
+- Monopoles: M_PS/H_inf = 1.5, breaking after inflation -> Kibble relic overcloses; needs c_H >= 0.2 (breaking during inflation) - the old c_H item is back.
