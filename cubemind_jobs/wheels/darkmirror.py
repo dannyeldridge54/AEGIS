@@ -16,12 +16,33 @@ def _run(ainv, mu_from, mu_to, scale, n=4000):
         if new <= 0: return 0.0, math.exp(l0 + i*h - ainv/(b0/(2*math.pi)))
         ainv = new
     return ainv, None
+def _run_exact(ainv, mu_from, mu_to, scale):
+    """C163 speed: one-loop alpha^-1 is linear in ln mu between quark thresholds - solve it segment by segment exactly (same answer as the 20000-step walk, no loop)."""
+    th = sorted({m*scale for m in MQ.values() if min(mu_from, mu_to) < m*scale < max(mu_from, mu_to)}, reverse=mu_to < mu_from)
+    pts = [mu_from] + th + [mu_to]
+    for a, b in zip(pts, pts[1:]):
+        mid = math.sqrt(a*b); slope = (11 - 2*_nf(mid, scale)/3)/(2*math.pi); new = ainv + slope*math.log(b/a)
+        if new <= 0: return 0.0, a*math.exp(-ainv/slope)
+        ainv = new
+    return ainv, None
+import functools
+@functools.lru_cache(maxsize=4096)
 def lam_qcd(r):
+    mu0 = max(MZ, r*MQ['t'])*10
+    a_hi, _ = _run_exact(1/ALPHA_S, MZ, mu0, 1.0)
+    _, pole = _run_exact(a_hi, mu0, 1e-6, r)
+    return pole
+def lam_qcd_walk(r):   # the original stepping version, kept for the control
+
     mu0 = max(MZ, r*MQ['t'])*10
     a_hi, _ = _run(1/ALPHA_S, MZ, mu0, 1.0)                 # visible coupling up to where both sectors have 6 flavours
     _, pole = _run(a_hi, mu0, 1e-6, r, n=20000)             # dark coupling down with thresholds x r
     return pole
-def dilations(r):
+@functools.lru_cache(maxsize=4096)
+def _dil(r):
+    return _dilations(r)
+def dilations(r): return dict(_dil(float(r)))
+def _dilations(r):
     L0 = lam_qcd(1.0); LD = lam_qcd(r)
     d_p = max(LD/L0*0.938, 3*MQ['u']*r)/0.938 if r != 1 else 1.0
     da_inv = AINV0 - sum(2*nc*q2/(3*math.pi)*min(math.log(r), max(0.0, math.log(MZ/m))) for _, m, nc, q2 in FERM)

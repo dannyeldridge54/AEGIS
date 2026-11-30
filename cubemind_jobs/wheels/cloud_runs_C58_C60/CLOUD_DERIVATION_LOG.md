@@ -1420,3 +1420,9 @@ Containers (containers.py, CONTAINERS_<cand>.json): each window is the target it
 item that closes itself when tied; new goalposts G57 neutron dark decay, G58 Li7 destruction, G59 birefringence, G60 O3 count, G61 hidden scale, G62 dark energy.
 The engine: the slow track refits every knob (knots -> knobs_session -> containers) whenever the field's code or data change; the fast track breathes, gates, maps, teethes, pushes.
 Teething: (1) C161 deviation D1 - knobs are OFF in the counted field, so they no longer reopen gates (92/116 and 79/106 restored); (2) teeth skips knob units; all checks PASS except the repo copy, fixed by this push.
+
+## C163 — speed: one spin of the whole field 0.145 s -> 0.0054 s (27x), lights unchanged (2026-11-30)
+Profile of a spin: half in the dark-mirror QCD running (a 20 000-step walk), ~40 % in the dark-energy thread ODE, the rest in the Higgs RG and reading the registry from disk.
+- darkmirror: one-loop alpha_s^-1 is linear in ln mu between thresholds -> solved exactly segment by segment (agrees with the walk to 1e-4, the walk's own step error; control and
+  D1646 7.40 reproduced), results cached. thread.E_of, the Higgs top coupling and the registry read are cached (registry keyed by file time, so a data change is picked up at once).
+- Counts unchanged (one-host 85/11/10, mirror 99/10/7); 17/17 controls PASS. Every stage built on spins (breath, knob fits, compass, scanner) speeds up the same way.

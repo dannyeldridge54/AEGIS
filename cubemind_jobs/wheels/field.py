@@ -86,6 +86,15 @@ def running_unify():
                 lm = brentq(f, a, b); r = g['at_Ms'](10**lm); d = abs(r['a4'] - r['aL'])
                 if best is None or d < best[0]: best = (d, 10**lMs, 10**lm, (r['a4'] + r['aL'] + r['aR'])/3)
     return dict(M_s=best[1], M_PS=best[2], alpha_inv=best[3], unif_resid=best[0])
+
+import functools as _fts
+def _REGF():   # C163 speed: the registry is read once per change of the file, not on every spin
+    p = os.path.join(HERE, 'data_registry.json'); return _reg_at(p, os.path.getmtime(p))
+@_fts.lru_cache(maxsize=4)
+def _reg_at(p, mt): return json.load(open(p))
+@_fts.lru_cache(maxsize=4096)
+def _yt_hi_at(msoft):
+    import sys as _s; _s.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/seed'); import mh as _mh; return float(_mh.run(msoft)[3])
 def strings(master, src, branch):
     d = {}
     if branch == 'quiver' and src.get('kind') == 'dP3':
@@ -96,7 +105,7 @@ def strings(master, src, branch):
         # C148: sin^2 theta_W from the dP quiver at its singular point (equal couplings, k_Y = 1.123 from the dP3 hypercharge solution)
         Ms_ = MP/math.sqrt(Vol_); Msoft_ = (math.sqrt(gs_/(8*math.pi))*W0_*MP/Vol_)*Vol_**(-master.get('p', 1.0))
         t1_ = math.log(min(Msoft_, Ms_)/91.19)/(2*math.pi); t2_ = max(0.0, math.log(Ms_/Msoft_))/(2*math.pi)
-        _R = json.load(open(os.path.join(HERE, 'data_registry.json'))); _a2 = _R['alpha2_inv_MZ'][0]; _a3 = 1/_R['alpha_s'][0]   # C151: anchors from the registry
+        _R = _REGF(); _a2 = _R['alpha2_inv_MZ'][0]; _a3 = 1/_R['alpha_s'][0]   # C151: anchors from the registry
         a2_ = _a2 - (-19/6)*t1_ - 1*t2_; a3_ = _a3 - (-7)*t1_ - (-3)*t2_; aG_ = (a2_ + a3_)/2
         aY_MZ = 1.123*aG_ + (3/5)*(33/5)*t2_ + (3/5)*(41/10)*t1_
         if master.get('knob_tauY') is not None: aY_MZ += 2*0.25*master['knob_tauY']   # C161 knob: D7 U(1) on a spare cycle, c = 1/2: k_Y aG -> k_Y aG + 2 c^2 tau
@@ -146,7 +155,7 @@ def strings(master, src, branch):
         import darkmirror as DM_; _D = DM_.dilations(master['vD_ratio']); master = dict(master, dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'])
         d.update(dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'], dD_h=master['vD_ratio'])
     if 'dD_p' in master:
-        R_ = json.load(open(os.path.join(HERE, 'data_registry.json'))); d['kappa_D'] = (R_['omega_m'][0]/R_['omega_b'][0] - 1)/master['dD_p']
+        R_ = _REGF(); d['kappa_D'] = (R_['omega_m'][0]/R_['omega_b'][0] - 1)/master['dD_p']
     # C140: reheating derived (D1637/D1641): inflaton mass m = 0.866 H_inf (plateau curvature V''/V = 1/4 at rho, 10D), Planck-suppressed decay
     # Gamma = kappa m^3/(8 pi M_P^2), T_rh = (90/(pi^2 g*))^(1/4) sqrt(Gamma M_P), g* = 228.75. kappa (decay strength) is an assumption dial.
     if master.get('T_rh') is None and master.get('kappa_decay') is not None:
@@ -160,7 +169,7 @@ def strings(master, src, branch):
     # C150: top Yukawa above the superpartner scale from the Higgs RG engine (was a carried-over 0.55)
     try:
         import sys as _s; _s.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/seed'); import mh as _mh
-        Msoft_ = d['m32']*d['Vol']**(-d['seq_power']); d['yt_hi'] = float(_mh.run(min(Msoft_, 1e17))[3])
+        Msoft_ = d['m32']*d['Vol']**(-d['seq_power']); d['yt_hi'] = _yt_hi_at(float('%.12g' % min(Msoft_, 1e17)))   # C163 speed: cached
     except Exception: pass
     # C151: PS transition after inflation? Maximum temperature during reheating (Giudice-Kolb-Riotto): T_max = 0.8 g*^(-1/4) (T_rh^2 H_inf M_P)^(1/4).
     # If T_max < M_PS the PS symmetry is never restored after inflation -> no thermal PS transition at all -> no PS gravitational-wave signal (ps_first_order = 0, derived).
@@ -216,7 +225,7 @@ def wire(cand, quiet=False, over=None):
     src = _SRC[cand]
     der = strings(F['master'], src, F['source']['type'])
     if 'g' not in _SRC: _SRC['g'] = WH._board()
-    g = _SRC['g']; d = WH._dials(g, None); R = json.load(open(os.path.join(HERE, 'data_registry.json')))
+    g = _SRC['g']; d = WH._dials(g, None); R = _REGF()
     where = {}
     for k in list(d):
         ro = roles.get(k, {}).get('role')
@@ -252,7 +261,7 @@ def spin_field(cand, quiet=False, over=None):
     live = {k: r for k, r in where.items() if not k.startswith('master:') and reads.get(k, set()) & app}
     led = {r: sorted(k for k, v in live.items() if v == r) for r in ROLE_ORDER}
     lk = F.get('locked', {}); masters = sorted((set(k for k, v in F['master'].items() if v is not None and k != 'inflation') | set(led['master'])) - set(lk))
-    Rn = len(json.load(open(os.path.join(HERE, 'data_registry.json'))))
+    Rn = len(_REGF())
     if not quiet:
         print(f'FIELD {cand}: {WH._count(L)}   (lenses not applicable to this branch: {len(na)})')
         print('  derived threads:', {k: (f'{v:.3g}' if isinstance(v, float) else v) for k, v in der.items()})

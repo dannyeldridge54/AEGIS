@@ -27,7 +27,13 @@ def solve(amp, Om, Or, beta=BETA):
         if len(vals) > 1 and vals[-2] == vals[-2] and v == v and vals[-2]*v < 0:
             VL = brentq(f, grid[len(vals) - 2], g, xtol=1e-10); return run(amp, Om, Or, VL, beta)
     raise ValueError('no flat solution')
-def E_of(amp, Om, Or, beta=BETA):
+import functools as _ft
+@_ft.lru_cache(maxsize=4096)
+def _E_cached(amp, om, orad):
+    return _E_of_raw(amp, om, orad)
+def E_of(amp, om, orad):   # C163 speed: same inputs, same answer - cached
+    return _E_cached(float('%.12g' % amp), float('%.12g' % om), float('%.12g' % orad))
+def _E_of_raw(amp, Om, Or, beta=BETA):
     r = solve(amp, Om, Or, beta); z = 1/r['a'][::-1] - 1; E = np.sqrt(r['H2'][::-1])
     ODE0 = 1 - Om - Or
     def E_fn(zz):
