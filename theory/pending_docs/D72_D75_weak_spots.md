@@ -29287,3 +29287,11 @@ RH5 v2 (zeta + L(chi_-q) count) and RH8 (sign changes of Lambda at the knots), T
  - i: 13 / 13 / 13; RH5 v2 gives 12.87.
  The 13 at i is real: zeta 3 + L(chi_-4) 10 below t = 30. D2632's "expected ~12" was my error.
 RH5 on the board is replaced by v2 (DERIVED). This count is the reference line for the tau sweep (off-line zeros = total - on-line).
+
+## D2635 (RH R4) — every zero of the UFE's knot function up to T = 100 is on the line: PASS (compass TRIANGULATED)
+E(rho,s) = 6 (sqrt3/2)^s zeta(s) L(s,chi_-3).
+ - V1, sign changes on the line: 75.
+ - V2, everything in the strip: zeta 29 (mpmath nzeros) + L(chi_-3) 46.000 (argument principle) = 75.
+ - V3, smooth RH5 v2: 74.6.
+ V1 = V2: no zero off the line up to height 100.
+A verification to T = 100 only (the literature has verified zeta to ~3e12 and such L-functions far higher); not a proof.
