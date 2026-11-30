@@ -22,3 +22,10 @@ Split vs controls (mean per puzzle):            primes obs/exp   2-adic zeros  l
  triangulated shared                             0.021/0.040       1.69          5.0                     99%
 Divisible-by-a-seed is mostly chance (1.3-1.4x, from small seeds); no seed >= 50 divides targets above chance.
 Reading: split puzzles are built (fewer primes, extra factors of 2) and a third carry relation strings; independent = truly random.
+## Unravel probe: deeper (multi-step) links (29 Nov 2026) — NULL, plus an artifact caught
+Raising the ratio search from q <= 2^12 to 2^20 first showed multiplicative 7.8% -> 66% of pairs linked. ARTIFACT: multiplicative
+targets are small (11-36 bits), so q ~ a gives X = 1 trivially. With the hidden base forced >= 2^20:
+ q <= 2^12: indep 0.3% | mixed 2.1% | multi 0.5% | shared 6.6%;  q <= 2^20: 0.5% | 2.1% | 0.5% | 6.7%.
+So links are one-step only (no deeper hidden ratios), and the multiplicative share in the earlier pair scan (7.9%) was mostly
+this artifact; shared (~6.7%) and mixed (~2.1%) are robust. Solution-pattern scan: our programs spend ~4.7-5.3 bits per
+instruction on every kind of target (string, smooth, rough) and 44 setup instructions per puzzle (18% of the score).
