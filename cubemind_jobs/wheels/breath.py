@@ -179,3 +179,60 @@ if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] == 'observer':
         o = observer(P); res[tag] = o
         print(f'{tag:28s} ' + '  '.join(f"{k}: max flip {max(v['flips']):.3g} contained {v['containment']:.3g}" for k, v in o.items()))
     json.dump(res, open(os.path.join(HERE, 'cloud_runs', 'C125_observer.json'), 'w'), indent=1)
+
+# ---------------- C130 bounce between the mirror and the data (Danny: a wave bouncing back and forth, triangulating at the endpoints) ----------------
+BK = ['d_p', 'd_e', 'd_a', 'xi', 'd_nu']          # log10 of each = 0 at the exact mirror
+def cell(u, laces=(1e-12, 1e-6, 1e-20)):
+    P = dict(zip(BK, [10**x for x in u])); P.update(eps=laces[0], lam_HD=laces[1], theta2=laces[2], gravity_match=1, kappa=1.0); return P
+def sc(u):
+    L, v = lenses(cell(u)); return score(L), L
+REACH = dict(e=3, p=3)
+def bounce(rounds=12, seed=7):
+    import random
+    rnd = random.Random(seed); u = [0.0]*len(BK); path = []
+    s0, L0 = sc(u); path.append(dict(stroke='start: exact mirror', u=list(u), score=s0, out=[k for k, x in L0.items() if x == 2.0]))
+    # the data end: best reachable score (joint seeds in log space around the mirror)
+    best = (s0, list(u))
+    for _ in range(4000):
+        t = [rnd.uniform(-1, REACH['e']) if k in ('d_e', 'd_a') else rnd.uniform(-3, REACH['p']) if k == 'd_p' else rnd.uniform(-3, 0) if k == 'xi' else rnd.uniform(-1, 1) for k in BK]
+        s, _ = sc(t)
+        if s < best[0]: best = (s, t)
+    target = best[0]
+    for r in range(rounds):
+        # data stroke: walk to the data end from where we are (coordinate moves that lower the score)
+        s, _ = sc(u); step = 1.0
+        while s > target and step > 1e-3:
+            moved = False
+            for i in range(len(BK)):
+                for sg in (1, -1):
+                    t = list(u); t[i] += sg*step; st, _ = sc(t)
+                    if st < s: u, s, moved = t, st, True
+            if not moved: step /= 2
+        if s > target: u = list(best[1]); s = target
+        path.append(dict(stroke=f'{r + 1} out to the data', u=list(u), score=s))
+        # mirror stroke: slide every dial back toward the mirror as far as the score stays at the data end (bisection = triangulate the endpoint)
+        walls = {}
+        for i in sorted(range(len(BK)), key=lambda i: -abs(u[i])):
+            lo, hi = 0.0, 1.0                                     # fraction of the way back to 0
+            for _ in range(30):
+                mid = (lo + hi)/2; t = list(u); t[i] = u[i]*(1 - mid)
+                if sc(t)[0] <= target: lo = mid
+                else: hi = mid
+            t = list(u); t[i] = u[i]*(1 - lo); tb = list(u); tb[i] = u[i]*(1 - min(1.0, hi + 1e-6))
+            Lin, Lout = sc(t)[1], sc(tb)[1]; walls[BK[i]] = [k for k in Lout if Lout[k] > Lin[k]]
+            u = t
+        s, L = sc(u); path.append(dict(stroke=f'{r + 1} back toward the mirror', u=list(u), score=s, walls=walls))
+        if r > 0 and max(abs(a - b) for a, b in zip(path[-1]['u'], path[-3]['u'])) < 1e-4: break
+    return path, target
+if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] == 'bounce':
+    if len(sys.argv) > 2: REACH.update(e=float(sys.argv[2]), p=float(sys.argv[3]))
+    path, target = bounce()
+    print(f'data end score {target} (0 = every lens IN, 16 = one OUT)')
+    for p in path:
+        print(f"  {p['stroke']:30s} score {p['score']:3d}  distance from mirror (dex) " + '  '.join(f'{k} {x:+.3f}' for k, x in zip(BK, p['u'])))
+        if p.get('walls'): print('      walls hit sliding back: ' + '; '.join(f'{k}: {w}' for k, w in p['walls'].items() if w))
+    fin = path[-1]; P = cell(fin['u']); L, v = lenses(P)
+    print('SETTLED (smallest break from the mirror that the data allows):')
+    print('  dark/visible:', {k: f'{10**x:.4g}' for k, x in zip(BK, fin['u'])}, ' kappa (gravity) %.3g' % ((REG()['omega_m'][0]/REG()['omega_b'][0] - 1)/P['d_p']))
+    print('  lights:', {k: NAME[x] for k, x in L.items()}); print('  values:', {k: f'{x:.3g}' for k, x in v.items()})
+    json.dump(dict(path=path, target=target), open(os.path.join(HERE, 'cloud_runs', 'C130_bounce.json'), 'w'), indent=1, default=float)

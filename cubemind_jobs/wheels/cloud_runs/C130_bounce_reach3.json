@@ -1,0 +1,88 @@
+{
+ "path": [
+  {
+   "stroke": "start: exact mirror",
+   "u": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "score": 64,
+   "out": [
+    "lensing_S8_Planck",
+    "extra_radiation",
+    "dark_condensation",
+    "self_interaction"
+   ]
+  },
+  {
+   "stroke": "1 out to the data",
+   "u": [
+    0.0,
+    0.5,
+    0.0,
+    -0.5,
+    0.0
+   ],
+   "score": 16
+  },
+  {
+   "stroke": "1 back toward the mirror",
+   "u": [
+    0.0,
+    0.49125506496056914,
+    0.0,
+    -0.5,
+    0.0
+   ],
+   "score": 16,
+   "walls": {
+    "d_e": [
+     "lensing_S8_Planck"
+    ],
+    "xi": [
+     "lensing_S8_Planck"
+    ],
+    "d_p": [],
+    "d_a": [],
+    "d_nu": []
+   }
+  },
+  {
+   "stroke": "2 out to the data",
+   "u": [
+    0.0,
+    0.49125506496056914,
+    0.0,
+    -0.5,
+    0.0
+   ],
+   "score": 16
+  },
+  {
+   "stroke": "2 back toward the mirror",
+   "u": [
+    0.0,
+    0.49125506496056914,
+    0.0,
+    -0.5,
+    0.0
+   ],
+   "score": 16,
+   "walls": {
+    "xi": [
+     "lensing_S8_Planck"
+    ],
+    "d_e": [
+     "lensing_S8_Planck"
+    ],
+    "d_p": [],
+    "d_a": [],
+    "d_nu": []
+   }
+  }
+ ],
+ "target": 16
+}

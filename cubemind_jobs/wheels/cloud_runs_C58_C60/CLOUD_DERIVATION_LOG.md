@@ -1108,3 +1108,15 @@ Fair test (the 48 notes NOT used to find the breath point): thread 23.5, LCDM 23
 Reading: the notes interlace at z 0.5-1, where DESI, BOSS/WiggleZ growth and the chronometers overlap; that band is where the thread and LCDM go off-key
 and the breath point fixes it. The advantage comes from DESI + theta* alone; growth, chronometers, BBN, N_eff and G drift are consonant with all three
 (they cannot yet tell the models apart).
+
+## C130 — bouncing between the mirror and the data (Danny: a wave bouncing back and forth, triangulating at the endpoints) (2026-11-30)
+breath.py bounce [reach_e reach_p]: dials in log10 from the exact mirror (d_p, d_e, d_a, xi, d_nu; kappa from gravity; laces eps 1e-12, lam 1e-6, theta2 1e-20).
+Each round: out to the data end (coordinate descent to the best score found by 4000 seeds), then back toward the mirror dial by dial by bisection
+(the endpoint is triangulated to 2^-30) while the score stays at the data end; the lens that stops each dial is recorded (the wall).
+Exact mirror: score 64 (4 OUT). Reach +-3 dex: settles at d_e 3.1, xi 0.32 (everything else mirror) with self_interaction OUT (score 16); the other end of the
+same score has DES lensing OUT instead -> the two endpoints trade one OUT. Reach to d_p 1e6: score 4 (DES lensing EDGE). Reach to d_p 1e10: score 0, all ten IN:
+  d_p = 3.5e8 (dark proton ~3.3e8 GeV), d_e = 1 (mirror), d_a = 0.42, xi = 0.015, d_nu = 1 (mirror), kappa 1.5e-8 (gravity); S8 0.810 (between DES and Planck),
+  sigma/m 0.85 cm2/g, Delta N_eff 3e-7, dark hydrogen condenses at 3.0 eV as seen from our side.
+  Walls at the settled point: d_p held by self_interaction, xi by Planck lensing, d_a by DES lensing.
+Observation (post hoc, not a test): the dark proton mass 3.3e8 GeV sits within a factor 2 of the field's soft (superpartner) scale 6.8e8 GeV on quiver_mirror.
+Caveats: the S8 lens is the C119 toy formula; the self-interaction bound is the Bullet-cluster scale for a non-dissipative halo.
