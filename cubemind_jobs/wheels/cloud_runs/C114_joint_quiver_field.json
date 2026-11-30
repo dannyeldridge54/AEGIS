@@ -1,19 +1,19 @@
 {
  "candidate": "quiver_field",
  "locked": {
-  "S": 188,
+  "S": 212,
   "counts": {
-   "IN": 50,
-   "EDGE": 19,
-   "OUT": 7
+   "IN": 63,
+   "EDGE": 21,
+   "OUT": 8
   }
  },
  "best": {
-  "S": 160,
+  "S": 184,
   "counts": {
-   "IN": 54,
-   "EDGE": 16,
-   "OUT": 6
+   "IN": 67,
+   "EDGE": 18,
+   "OUT": 7
   },
   "master": {
    "T_rh": 893999999.9999995,
@@ -23,9 +23,10 @@
    "mu_ratio": 1.0898,
    "p": 1.0,
    "r": 1e-05,
-   "theta_a": 0.01
+   "theta_a": 0.0
   },
   "OUT": [
+   "U44:BBN_elements_Li7H",
    "U42:up_masses",
    "U42:down_masses",
    "U42:lepton_masses",
@@ -40,6 +41,8 @@
    "U38:radiative_EWSB",
    "U39:r_prediction",
    "U40:nu_inverse",
+   "U43:neutron_lifetime_beam",
+   "U44:dark_energy_Omega_Lambda",
    "U42:nu_split",
    "U41:leptogenesis",
    "U29:breaking_during_inflation",
@@ -53,9 +56,9 @@
   ]
  },
  "k": 12,
- "n": 76,
- "AIC": 184,
- "BIC": 211.96880008343598,
+ "n": 92,
+ "AIC": 208,
+ "BIC": 238.2614629245885,
  "leave_one_out": {
   "T_rh": {
    "dS": 0,

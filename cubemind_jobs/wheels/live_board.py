@@ -396,6 +396,8 @@ rows = [
  ('U38 soft masses and zero crossing', E('U38', ['m32', 'Vol', 'visible_local', 'soft_corr_sign', 'tanb_in', 'seq_power'], ['M_half', 'm0_sq', 'm_stop', 'Q_cross', 'log10_MS_soft', 'light_soft_scale', 'light_no_tachyon', 'light_radiative_EWSB'], u38), 'CONDITIONAL'),
  ('U39 SUSY vs inflation scale', E('U39', ['Vol', 'visible_p', 'r_infl', 'KL_bound', 'H_INF'], ['H_inf', 'r_used', 'm32_min', 'm_stop_min', 'r_max_for_Higgs', 'light_susy_inflation', 'light_r_prediction'], u39), 'CONDITIONAL'),
  ('U40 quiver extras', E('U40', ['M_PS', 'M_s_in', 'H_INF', 'quiver_singlets', 'm32', 'Vol'], ['M_R_PSvev', 'm_nu_PSvev_eV', 'r_max_monopole', 'mu_S', 'm3_inverse_eV', 'sum_mnu_eV', 'light_nu_PSvev', 'light_nu_inverse', 'light_mono_r'], u40), 'CONDITIONAL'),
+ ('U43 particle containers', E('U43', ['m32', 'Vol', 'seq_power', 'tanb_in', 'M_PS', 'M_s_in'], list(__import__('particles').board_u43(4.5e13, 6.6e4, 1, 10, 7.7e12, 9e15)), __import__('particles').board_u43), 'OPEN'),
+ ('U44 unfolding rails', E('U44', ['M_s_in', 'H_INF', 'M_PS', 'T_rh', 'm32', 'Vol', 'theta_a'], list(__import__('particles').board_u44(9e15, 5e12, 7.7e12, 9e8, 4.5e13, 6.6e4, 0.0)), __import__('particles').board_u44), 'OPEN'),
  ('U42 fermion wheel', E('U42', ['fermion_model'], ['chi2_f', 'k_f', 'light_fcontrol', 'light_up_masses', 'light_down_masses', 'light_lepton_masses', 'light_b_tau', 'light_CKM', 'light_nu_split', 'light_PMNS'], u42), 'OPEN'),
  ('U41 quiver flavour, axion DM, leptogenesis', E('U41', ['M_s_in', 'H_INF', 'theta_a', 'T_rh', 'M_PS', 'quiver_flavour_corr'], ['theta_needed', 'Omega_axion', 'beta_iso', 'light_flavour_hierarchy', 'light_nu_ordering', 'light_axion_DM', 'light_leptogenesis'], u41), 'CONDITIONAL'),
  ('U29 inflaton-breaking coupling', E('U29', ['c_H', 'M_PS', 'H_INF', 'T_rh', 'N_star'], ['c_H_min', 'N_roll', 'light_breaking_during_inflation'], u29), 'CONDITIONAL'),
@@ -441,7 +443,7 @@ for k, (v, _) in DIALS.items(): B.set(**{k: v})
 B.set(H_INF=KC.H_INF, Ginf=decays.GINF)
 mem = M.WheelMemory(os.environ.get('LB_MEM', os.path.join(HERE, 'live_board.sqlite')))
 epochs = {'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
-          'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U18': 7, 'U19': 4, 'U20': 4}
+          'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U18': 7, 'U19': 4, 'U20': 4}
 M.instrument(B, mem, epochs, verified={n for n, _, s in rows if s in ('DERIVED', 'CONDITIONAL')})
 
 t = time.time(); s = B.spin(); secs = time.time() - t; mem.flush(); o = s['outputs']

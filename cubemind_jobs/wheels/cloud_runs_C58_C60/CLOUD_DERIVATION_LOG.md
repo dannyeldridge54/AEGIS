@@ -965,3 +965,15 @@ Joint score joint.py (IN 0 / EDGE 4 / OUT 16; seeds = centre + axis ends + corne
 Live loop live.py: respins every field candidate when registry/config/board/fermion results change; alerts on any flipped lens (snapshot cloud_runs/LIVE_state.json).
 wheel.py modes: joint, live, fermion.
 Robustness: M2 fitted to the up sector ALONE (m_u/m_t, m_c/m_t only, 12 starts) still misses by sqrt(3.79) = 1.9 dex -> structural, not an optimiser failure.
+
+## C115 — particle containers and unfolding rails (lock PREREG_C115_CONTAINERS_RAILS) (2026-11-30)
+Registry +20 (68): muon g-2 final (FNAL 2025) and WP25 SM, MEG II mu->e gamma 1.5e-13, eEDM 4.1e-30, nEDM 1.8e-26, neutron lifetime bottle/beam, Vud, g_A,
+n-nbar, Li7/H observed and SBBN, omega_c, Omega_L, T_cmb, z*, m_n-m_p, r_p, alpha, M_W.
+particles.py: one container per species on the strings (null / disc / inherited / open), lens U43; the unfolding ladder (inflation -> reheating -> PS breaking ->
+moduli and gravitino decays -> EW -> BBN elements -> recombination -> dark matter -> dark energy), lens U44. Inherited values are listed, not lit.
+quiver (soft scale 6.8e8 GeV): every low-energy null test IN (g-2 pull +0.6: field adds 3e-23, data favour SM; mu->e gamma, EDMs, n-nbar many orders below).
+  Discriminating: neutron lifetime: SM with no dark decay gives 881 s -> bottle IN (+1.7), beam EDGE (-2.6). Field sides with the bottle.
+  Rails: all orderings IN; Li7 OUT (7.8 sigma, lithium problem inherited: nothing decays after BBN on this field); Omega_Lambda open (EDGE).
+fold45: rail OUT T_rh > M_PS at the locked T_rh (PS restored at reheating); joint scan moves T_rh to 1e6 to save it.
+Joint (with U43/U44): quiver 212 -> 184 (67/18/7), k 12, n 92; fold45 208 -> 188 (76/19/7). joint.py now adopts locked values outside the scan box.
+Honest weight: the null containers are weak evidence (heavy SUSY predicts "no anomaly anywhere"); the neutron lifetime and the rails are the ones that can cut.

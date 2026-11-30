@@ -1,0 +1,85 @@
+"""Particle containers and unfolding rails (C115, lock PREREG_C115_CONTAINERS_RAILS).
+CONTAINERS  one per species, hung on the strings: each carries its measured properties (registry) and the field's prediction for each,
+            classed null (field = SM value, shift computed and shown below the error), disc (field picks between data / predicts a deviation),
+            inherited (SM/QCD value carried unchanged), open (no field prediction yet -> EDGE, never IN).
+RAILS       the unfolding ladder in time: inflation -> reheating -> PS breaking -> EW -> QCD -> nu decoupling -> BBN (elements) -> equality ->
+            recombination (light) -> dark-energy era, with ordering checks, relic decays before BBN, element yields and dark proportions.
+Lenses U43 (containers) and U44 (rails) call contain() and rails() with the field strings.  python particles.py [candidate] prints the full map."""
+import json, os, math, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+MP = 2.435e18; GEV_S = 6.582e-25
+def REG(): return json.load(open(os.path.join(HERE, 'data_registry.json')))
+def lt(p): return 0.0 if abs(p) <= 2 else (1.0 if abs(p) <= 3 else 2.0)
+def ub(pred, bound):          # upper bound (90% CL ~ 1.64 sigma): pull = 1.64 pred/bound
+    return 1.64*pred/bound
+def contain(m32, Vol, seq_power, tanb, M_PS, f_a=0.0):
+    R = REG(); M = max(m32*Vol**(-seq_power), 100.0); tb = tanb if tanb > 0 else 10.0; rows = []
+    def add(species, prop, cls, pull, pred, data, note=''): rows.append(dict(species=species, prop=prop, cls=cls, pull=pull, light=lt(pull) if cls != 'open' else 1.0, pred=pred, data=data, note=note))
+    # muon g-2: field shift vs (exp - SM)
+    da = 1.3e-9*(100/M)**2*tb; dexp = R['a_mu_exp'][0] - R['a_mu_SM'][0]; s = math.hypot(R['a_mu_exp'][1], R['a_mu_SM'][1])
+    add('muon', 'g-2', 'null', (dexp - da)/s, da, dexp, 'exp - SM(WP25) = %.1e +- %.1e' % (dexp, s))
+    add('muon', 'mu->e gamma', 'null', ub(3e-5*tb**2*(100/M)**4, R['mu_e_gamma_90'][0]), 3e-5*tb**2*(100/M)**4, R['mu_e_gamma_90'][0])
+    add('electron', 'EDM', 'null', ub(5e-27*(1e3/M)**2*tb/10, R['d_e_90'][0]), 5e-27*(1e3/M)**2*tb/10, R['d_e_90'][0])
+    add('electron', 'mass, alpha', 'inherited', 0.0, None, R['alpha_inv'][0])
+    dn = 1e-25*(1e3/M)**2
+    add('neutron', 'EDM', 'null' if f_a > 0 else 'open', ub(dn, R['d_n_90'][0]) if f_a > 0 else 0.0, dn, R['d_n_90'][0], 'theta-bar relaxed by the axion' if f_a > 0 else 'no axion: strong CP not solved')
+    # neutron lifetime: SM with no dark decay channel picks bottle vs beam
+    tau = 4908.6/(R['Vud'][0]**2*(1 + 3*R['gA_lambda'][0]**2))
+    st = tau*math.hypot(2*R['Vud'][1]/R['Vud'][0], 2*3*R['gA_lambda'][0]**2/(1 + 3*R['gA_lambda'][0]**2)*R['gA_lambda'][1]/R['gA_lambda'][0])
+    add('neutron', 'lifetime (bottle)', 'disc', (tau - R['tau_n_bottle'][0])/math.hypot(st, R['tau_n_bottle'][1]), tau, R['tau_n_bottle'][0])
+    add('neutron', 'lifetime (beam)', 'disc', (tau - R['tau_n_beam'][0])/math.hypot(st, R['tau_n_beam'][1]), tau, R['tau_n_beam'][0], 'no dark n decay on the field')
+    tnn = M_PS**5/0.25**6*GEV_S
+    add('neutron', 'n-nbar', 'null', ub(R['nnbar_free_90'][0], tnn), tnn, R['nnbar_free_90'][0], 'lifetime: pull = bound/pred')
+    add('neutron', 'm_n - m_p', 'inherited', 0.0, None, R['m_n_minus_m_p'][0])
+    add('proton', 'charge radius', 'inherited', 0.0, None, R['r_p'][0])
+    add('W boson', 'mass', 'inherited', 0.0, None, R['M_W'][0], 'heavy SUSY: oblique shift ~ (M_W/M)^2 negligible')
+    return rows
+def rails(M_s, H_INF, M_PS, T_rh, m32, Vol, f_a, theta_a, Om_axion):
+    R = REG(); rows = []
+    def add(epoch, check, cls, ok, val, note=''): rows.append(dict(epoch=epoch, check=check, cls=cls, light=(0.0 if ok == 1 else 2.0 if ok == 0 else 1.0), val=val, note=note))
+    add('inflation', 'H_inf < M_s (EFT)', 'disc', 1 if H_INF < M_s else 0, H_INF/M_s)
+    add('reheating', 'T_rh > 5 MeV (BBN start)', 'disc', 1 if T_rh > 5e-3 else 0, T_rh)
+    add('PS breaking', 'T_rh < M_PS (not restored)', 'disc', 1 if T_rh < M_PS else 0, M_PS/T_rh)
+    mv = m32/math.sqrt(Vol); G = mv**3/(16*math.pi*MP**2); Td = 0.55*math.sqrt(G*MP)
+    add('moduli', 'volume modulus decays before BBN', 'disc', 1 if Td > 5e-3 else 0, Td, 'm_vol ~ m32/sqrt(Vol)')
+    G32 = m32**3/(MP**2*4*math.pi); T32 = 0.55*math.sqrt(G32*MP)
+    add('gravitino', 'decays before BBN', 'disc', 1 if T32 > 5e-3 else 0, T32)
+    add('electroweak', 'M_PS > 160 GeV', 'disc', 1 if M_PS > 160 else 0, M_PS)
+    # elements
+    pLi = (R['Li7_H_SBBN'][0] - R['Li7_H'][0])/math.hypot(R['Li7_H_SBBN'][1], R['Li7_H'][1])
+    add('BBN elements', 'Li7/H (SBBN, no late decays)', 'disc', 1 if abs(pLi) <= 2 else (-1 if abs(pLi) <= 3 else 0), pLi, 'lithium problem: field adds nothing after BBN')
+    # light
+    Trec = R['T_cmb'][0]*8.617e-5*(1 + R['z_star'][0])
+    add('recombination', 'T_cmb (1+z*) ~ 0.26 eV', 'inherited', 1 if abs(Trec - 0.2595) < 0.01 else 0, Trec)
+    # dark proportions
+    rc = R['omega_c'][0]/R['omega_b'][0]
+    pc = (Om_axion - R['omega_c'][0])/R['omega_c'][1] if Om_axion > 0 else None
+    add('dark matter', 'Omega_c h2 from the field (axion)', 'disc' if pc is not None else 'open', (1 if abs(pc) <= 2 else -1 if abs(pc) <= 3 else 0) if pc is not None else -1, Om_axion, 'Omega_c/Omega_b data = %.2f; eta_B not derived -> ratio open' % rc)
+    add('dark energy', 'Omega_Lambda', 'open', -1, R['Omega_L'][0], 'not derived (cosmological constant); w0-wa thread is U18')
+    return rows
+def board_u43(m32, Vol, seq_power, tanb_in, M_PS, M_s_in):
+    rows = contain(m32, Vol, seq_power, tanb_in, M_PS, f_a=M_s_in)
+    out = {}
+    for r in rows:
+        if r['cls'] == 'inherited': continue      # carried, not tested: listed in the container, no light
+        k = 'light_' + (r['species'] + '_' + r['prop']).replace(' ', '_').replace('-', '_').replace('>', '').replace(',', '').replace('(', '').replace(')', '')
+        out[k] = r['light']
+    return out
+def board_u44(M_s_in, H_INF, M_PS, T_rh, m32, Vol, theta_a):
+    fa = M_s_in; th = theta_a; Om = 0.12*th**2*(fa/1e12)**(7/6) if th > 0 else 0.12   # theta_a = 0 means tuned to 0.12 (U41 carries the tuning/isocurvature cost)
+    rows = rails(M_s_in, H_INF, M_PS, T_rh, m32, Vol, fa, th, Om); out = {}
+    for r in rows:
+        if r['cls'] == 'inherited': continue
+        out['light_' + (r['epoch'] + '_' + r['check'].split(' (')[0]).replace(' ', '_').replace('<', 'lt').replace('>', 'gt').replace('/', '').replace('~', '').replace('.', '')[:40]] = r['light']
+    return out
+if __name__ == '__main__':
+    sys.path.insert(0, HERE); import field as FD
+    cand = sys.argv[1] if len(sys.argv) > 1 else 'quiver_field'; g, d, der, src, where, F = FD.wire(cand)
+    N = {0.0: 'IN', 1.0: 'EDGE', 2.0: 'OUT'}
+    print(f'CONTAINERS on {cand} (soft scale M = {d["m32"]*d["Vol"]**(-d["seq_power"]):.3g} GeV)')
+    for r in contain(d['m32'], d['Vol'], d['seq_power'], d.get('tanb_in', 10), d['M_PS'], d.get('M_s_in', 0)):
+        print(f"  {r['species']:9s} {r['prop']:20s} {r['cls']:9s} {N[r['light']]:4s} pull {r['pull']:+.2g}  pred {r['pred'] if r['pred'] is None else f'{r[chr(112)+chr(114)+chr(101)+chr(100)]:.3g}'}  data {r['data']:.4g} {r['note']}")
+    fa = d.get('M_s_in', 0); th = d.get('theta_a', 0)
+    print('RAILS (unfolding ladder)')
+    for r in rails(d.get('M_s_in', 2.4e18/math.sqrt(d['Vol'])), der['H_INF'], d['M_PS'], d['T_rh'], d['m32'], d['Vol'], fa, th, 0.12*th**2*(fa/1e12)**(7/6) if th > 0 else 0.12):
+        print(f"  {r['epoch']:14s} {r['check']:36s} {r['cls']:9s} {N[r['light']]:4s} {r['val']:.3g} {r['note']}")

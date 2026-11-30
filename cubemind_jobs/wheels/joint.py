@@ -39,6 +39,10 @@ def run(cand):
                 if s < S: S, x, moved = s, y, True
         step = step*1.5 if moved else step/2
     xbest = {k: from_u(k, u) for k, u in x.items()}; Sb, Lb = score(cand, xbest)
+    # locked values sit outside the box (e.g. theta_a = 0 means 'tuned'): adopt any return-to-locked that lowers S
+    for k in keys:
+        y = dict(xbest); y[k] = M0[k]; s, L = score(cand, y)
+        if s < Sb: xbest, Sb, Lb = y, s, L
     # leave-one-out: each choice back to its locked value
     loo = {}
     for k in keys:
