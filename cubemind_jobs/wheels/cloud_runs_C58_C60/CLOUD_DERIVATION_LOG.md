@@ -683,3 +683,15 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
 - **Derived requirement:** n_s at C* with Vol* needs chi_eff = C* 4 (2pi)^3 Vol* ~ 2000, above the KS maximum |chi| = 960.
   - The alpha' coefficient xi ~ chi g_s^(-3/2) points to weaker coupling, g_s ~ 0.6 effective (a ~2x enhancement). Hypothesis-level: it conflicts with v6's knot value g_s = 1.155.
 - Files: c70_four_axes.py, C70_four_axes.json.
+
+## C71 — zoom-out pattern and the inflaton–breaking coupling (exploratory; no prereg)
+- **Volume ladder** X = M_P Vol^(-k):
+  - M_s 0.500, M_KK 0.667, Lambda_hid 0.626, m32 1.11, M_PS 1.29, H_inf 1.32, m_vol 1.72, M1/2 2.00, M_SUSY 2.11, T_rh 2.19.
+  - The sixths spacing is NOT significant: mean distance to the nearest n/6 is 0.035 against 0.042 for random, and M_s and M_KK sit there by construction.
+- **The real coincidence:** M_PS (quantum axis, from running) and H_inf (scalar axis, from the CMB) share one rung, within a factor 1.3.
+- **n_s:** the inflation engine depends on C alone (rings.pattern(C, T_R)). n_s pins C = chi_eff/(4 (2pi)^3 Vol), so Vol ~ 1e6 needs a new inflation sector or chi_eff ~ 2000. Derived constraint, not a knob.
+- **U29, inflaton–breaking coupling.** m^2 = -c_H H^2; lambda = -3/2 + sqrt(9/4 + c_H); monopoles diluted if the breaking completes >= 20 e-folds before the end.
+  - Requirement **c_H >= 0.185** (c_H 0.2 -> N_roll 32; 1.0 -> 7).
+  - Sign: D7 matter has modular weight n = 1 against the volume (K ~ |phi|^2 / Vol^(2/3)), so the leading Hubble mass cancels by no-scale, the same structure that sequesters. The sign is set by subleading terms (alpha', loops, the inflaton F-term): **derive-next**.
+  - U29 EDGE.
+- **Board:** 36 IN / 11 EDGE / 1 OUT (PS_vectorlike, pending the C68 curve wheel). Compass A/B below.
