@@ -671,3 +671,15 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
 - **Monopoles (scalar layer link):** SU(4) x SU(2)_R -> SM makes monopoles, and H_inf = 4.96e12, so M_PS / H_inf = 1.32: breaking right at the inflation scale. **U28:monopoles EDGE.** It depends on Hubble-induced masses; T_rh = 8.9e8 << M_PS, so no restoration at reheating.
 - **alpha_G_inv: 27.944 -> 41.2 (DERIVED).** The old value was a v4 TeV-SUSY legacy (E6). No light moves; the flavour eps goes 0.189 -> 0.156 and stays IN.
 - **Board:** 36 IN / 10 EDGE / 1 OUT.
+
+## C70 — four wheels, one per axis, swept along Vol (chi = 12..24): the scaling pattern (exploratory; no prereg)
+- **Scaling pattern** (d log X / d log Vol at chi = 24): M_s -0.500, M_KK -0.667 (textbook LVS: a check), H_inf -0.303 (via r(C)), r -0.607, M_PS +0.168.
+- Every axis against Vol:
+  - Scalar (n_s): needs C = chi/(4 (2pi)^3 Vol) ~ 1.2e-6, so Vol ~ 1e4 for chi 12–24.
+  - Quantum (monopoles, M_PS/H_inf > 3): 0.9–1.1 at 1e4, 1.7 at 1e5, 2.7 at 1e6, so Vol* ~ 1.7e6.
+  - Geometry (hidden EFT): Vol > 8.3e5.
+  - Negative space: Y_p IN throughout; D/H at its known EDGE.
+- **No window has all four IN.** Two independent axes (monopoles and hidden glueballs) agree on Vol ~ 1e6; n_s is the outlier.
+- **Derived requirement:** n_s at C* with Vol* needs chi_eff = C* 4 (2pi)^3 Vol* ~ 2000, above the KS maximum |chi| = 960.
+  - The alpha' coefficient xi ~ chi g_s^(-3/2) points to weaker coupling, g_s ~ 0.6 effective (a ~2x enhancement). Hypothesis-level: it conflicts with v6's knot value g_s = 1.155.
+- Files: c70_four_axes.py, C70_four_axes.json.
