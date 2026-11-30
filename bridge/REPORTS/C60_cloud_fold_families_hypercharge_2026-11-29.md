@@ -58,3 +58,15 @@ Geometry: P(11,11,13,5,4)[44] orientifold, O7 = D0, from C53.
 | C61b | clean U(N) on the big divisors (full even lattice, curve-cone D-terms) | D4 1.0/brane, D7 2.25, D5 4.5, D2 none | — |
 | C61c/d | U(5) GUT with Y-flux on D4/D7 | I_A even (+-2, 0, 4) wherever I_S = 0: three 10s impossible | OUT |
 Next hypercharge routes: Pati–Salam / flipped SU(5) on D4/D7 (2 + 1 split); U(3)@D4 with Y-flux; fold f3bb.
+
+## C61 part 2 (29 Nov 2026, 21:05 CST) — Pati–Salam closes hypercharge. Board 36 IN / 9 EDGE / 0 OUT; compass null, loss 1.96
+| Run | What | Result | Light |
+|---|---|---|---|
+| C61e | Pati–Salam U(4)xU(2)LxU(2)R on the k=0 copies | 66 models; best U(4)@E17 dP1, U(2)L@E16, U(2)R@E18, beta 00010; 3 families, anomaly-free, D-terms in the curve cone, budget 9.68/13 | IN |
+| C61e | hypercharge | Y = T3R + (B-L)/2 inside the non-abelian groups: massless | IN |
+| C61g | Whitney sector | half-integral sigma-odd F_W cancels all Whitney chirality (was 2 + 6 fractional doublets), int F_W^2 = 0 | IN (FW) |
+| C61h | U(1)s | mass rank 3: all massive | IN |
+| C61 | PS Higgs and breaking fields | vector-like: needs line-bundle cohomology on the copies | EDGE |
+| C61h | v6 gauge kinetic function | fold c_S = (0, 1.5, 1.0) vs v6's 9 (torus); no light changes; phi_dil 0.279 -> <= 0.046 | EDGE |
+
+**v6 amendment candidate:** on fold 467f the visible sector is Pati–Salam on rigid dP1 copies at a Z11 point, f_i = T_i + c_i S with c_i <= 1.5, not U(3)xU(2) with f = T + 9S. The referee should check whether v6's alpha_G^-1 = 27.94 is kept (Re T_vis ~ 27–28) and how the c_i splitting enters unification.

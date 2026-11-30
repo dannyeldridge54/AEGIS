@@ -68,3 +68,12 @@ Status key: DECISIVE = a planned measurement settles it; PRESSURE = current data
 | Hidden EFT | EDGE (structural) | Lambda/M_s = 0.29; IN needs Vol > 8e5 |
 | a_s choice (E3 vs hidden SU(N)) | robust | no light changes for N = 1..5 |
 | U(5) GUT with Y-flux on D4/D7 | OUT | I_A even (2 or 4), never 3 |
+
+### C61 part 2 — Pati–Salam
+| Goalpost | Light | Number |
+|---|---|---|
+| Massless hypercharge | IN | Pati–Salam: Y inside SU(4) x SU(2)_R; 66 models, best budget 9.68 / 13 |
+| Whitney flux / FW | IN | half-integral odd F_W cancels the Whitney chirality, int F_W^2 = 0 |
+| All U(1)s massive | IN | rank 3 |
+| PS Higgs / breaking fields | EDGE | vector-like; needs cohomology |
+| v6 f_vis = T + 9S | EDGE | fold: c_S = 0, 1.5, 1.0 |

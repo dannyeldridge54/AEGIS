@@ -643,8 +643,10 @@ the wino -> dark decay channel, psi's place in the geometry, a referee pass on D
 - [x] 467f CY data confirmed by CYTools (29, 17, chi 24); refined 29-class ring with 10 odd classes (= h11-)
 - [x] three clean families: U(3)@E16 (dP1) x U(2)@E15, no exotics, budget 10.4 / Whitney room 13
 - [x] B-field lowers the visible cost to 2.0 (C60a)
-- [ ] massless hypercharge with no exotics: OUT on the local copy model after C59d, C60i (Kahler cone) and C60k (singlet VEVs); next: U(3) on D5/D7 or fold f3bb
+- [x] massless hypercharge: Pati–Salam on the copies (C61e), Y inside SU(4)xSU(2)R; abelian routes OUT (C59d, C60i, C60k, C61c)
 - [x] hidden sector on the k=2 copies: curly F = 0, non-chiral, no D-term (C60j)
-- [ ] Whitney brane flux quantisation; Whitney room beyond the smooth formula
+- [x] Whitney flux: half-integral odd F_W cancels the Whitney chirality (C61g); [ ] Whitney room beyond the smooth formula
+- [ ] PS Higgs/breaking vector-like fields (cohomology)
+- [ ] v6 amendment: f_i = T_i + c_i S, c <= 1.5 on the fold (v6 has 9S)
 - [x] omega'_S = 1 derived-conditional (C60; 1409.1931 eqs 2.18–2.19)
 - [ ] eps_centre (derive-next)

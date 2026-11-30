@@ -572,3 +572,20 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   - (i) Pati–Salam or flipped SU(5) on D4/D7: the two-10 parity fits a 2 + 1 split.
   - (ii) U(3) on D4 (cost 3.0) x U(2) elsewhere, with Y-flux in D4's 3 room classes.
   - (iii) Fold f3bb510d7d6a.
+
+## C61 (part 2) — Pati–Salam on the fold: hypercharge IN, 0 OUT (exploratory; no prereg)
+- **c61e: Pati–Salam U(4) x U(2)_L x U(2)_R on the k = 0 copies, all 32 B-fields: 66 models.**
+  - Gates: 3 (4, 2bar) + 3 (4bar, 2); SU(4) anomaly-free; no sym/antisym; one J in the curve cone for all D-terms; tadpole OK.
+  - Best: U(4)@E17 (dP1), U(2)_L@E16, U(2)_R@E18, beta = (0,0,0,1,0); budget 9.68 / 13.
+  - Y = T3R + (B-L)/2 lies inside SU(4) x SU(2)_R, so it is massless with no Stuckelberg condition. This sidesteps the C59–C61 abelian walls.
+- **c61f/g: Whitney sector.**
+  - With F_W = 0: I_AW = 0, net SU(4) = 0, but I_BW = 2 and I_CW = -6 fractionally charged doublets.
+  - A half-integral sigma-odd Whitney flux (odd classes E^k - E^k+1) cancels all three Whitney-sector counts, with int_W F_W^2 = 0 (no extra D3 charge).
+  - **U26:FW now IN** (the Whitney half-integral quantisation assumed per CDE; to be checked by the referee).
+- **c61h:** U(1) mass matrix rank 3, so every U(1) is massive.
+  - Spectrum: 3(4,2,1) + 3(4bar,1,2); chiral (1,2,2) = 0; O7, hidden and Whitney sectors 0.
+- **v6 tension (new EDGE, U27:v6_fS):** the fold gives f_i = T_i + c_i S with c = (0, 1.5, 1.0) per stack, against v6's f_vis = T + 9S (torus-derived).
+  - On the fold, phi_dil = 0 – 0.046 instead of 0.279. No light changes; M_dil falls 1.6e9 -> 5.5e3 GeV, and the S3 piece (5.5e9) dominates the gaugino mass.
+  - Non-universal c_i split the couplings at M_s by Delta(1/alpha) <= 1.3: a threshold to carry into unification.
+- **New EDGE U27:PS_vectorlike:** the Higgs (1,2,2) and the PS-breaking (4,1,2) + (4bar,1,2bar) are vector-like; the index cannot count them (needs line-bundle cohomology on the copies).
+- **Board:** 36 IN / 9 EDGE / **0 OUT**. Compass A/B null, loss 1.9615 (was 5.9615).
