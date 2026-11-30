@@ -32,7 +32,12 @@
     "dark_abund_lo": 43.0,
     "dark_abund_hi": 22000.0,
     "vol_balance_max": 0.415,
-    "Omega_mono_in": 1e-20
+    "Omega_mono_in": 1e-20,
+    "strings_scale": 2,
+    "room_left": 604.9,
+    "bulk_min": 26.13,
+    "N_O3": 1,
+    "beta_dtheta": 0.0
    },
    "notes": {
     "MR_mechanism": "C101: E3 charges under U(1)_A are multiples of N_A = 4 (BCW); nu_R nu_R carries -2 -> forbidden. D7: I(E,A) = -2, D17: +3. Inverse seesaw with portal singlets = derive-next.",

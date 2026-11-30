@@ -130,7 +130,8 @@ if __name__ == '__main__':
         except Exception as ex: print('skip', p, repr(ex)[:60])
     note = open(f"C100_board_notify_{os.environ.get('PART', 0)}.jsonl", 'a'); base = dict(KBOX=1, KDIM=10, HIDDEN=0.0, HIGGS=True, BULK_SCALE=1.0, LOCAL=1, R_MIN=550.0)
     A_seq = [dict(base), dict(base, KBOX=2, KDIM=9), dict(base, R_MIN=100.0), dict(base, BULK_SCALE=0.5)]                 # centre-out: widen the search, then the softest estimate
-    B_seq = list(reversed(A_seq))                                                                                            # outside-in
+    B_seq = list(reversed(A_seq))
+    if os.environ.get('ONLY_BASE'): A_seq, B_seq = [dict(base)], []                                                                                            # outside-in
     hist = []; prev = None; rnd = 0
     while True:
         changed = False

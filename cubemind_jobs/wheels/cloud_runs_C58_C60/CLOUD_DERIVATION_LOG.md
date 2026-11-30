@@ -838,3 +838,13 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
   a single E3 cannot generate M_R (D7: I(E,A) = -2, D17: +3; both rigid, chi(O) = 1). C98's "mechanism available" is WITHDRAWN -> U34 neutrino_mass OUT for E3-direct.
   Alternatives (derive-next): inverse seesaw with portal singlets, or Dirac neutrinos with suppressed Yukawa (breaks Y_nu = Y_u at the PS scale).
 - build_rings.py (wheel infra): phases + caching the 773-index rings (orbifold-rich, 467f family) for the fold board - running.
+
+## C102 (30 Nov 2026) — refraction, poles, twist, spin, strings quantified on the wheel (U36)
+- Birefringence: beta = c_gamma alpha dtheta/(2 pi). Record lock BIREF-NULL (beta = 0, dtheta = 0: no light rolling axion since recombination; fold 45's thread axion
+  is eaten by the Stuckelberg U(1)_A). Data ACT + Planck 0.277 +- 0.057 deg (not absolutely calibrated) -> z = -4.9 at face value; EDGE until a calibrated beta.
+- Cosmic strings: G mu = (M_str/M_P)^2; fold 45 makes no string-scale strings in modulus inflation; PS-scale strings G mu = 6.7e-24 << 1e-10 (NANOGrav): IN.
+- Twist/torsion flux: G3 must fit the D3 room left (604.9) and cover the h21- stabilisation minimum (26.1): IN (margin 579). Explicit W0 = int G3 ^ Omega: EDGE.
+- Poles: poles.py (sigma-fixed strata of x_k -> -x_k with lambda in C*): fold 45 x4 -> one O7 + one isolated O3 candidate at the Z22 vertex [0:0:0:0:1] (pre-resolution);
+  room shift +N_O3/4 = +0.25 (negligible). 467f x0: one O7 + one O3 candidate on the (x0, x4) stratum (1 point). IN.
+- Spin: eta_B = 6.12e-10 registered; no mechanism on the wheel (leptogenesis blocked with the E3 route; axiogenesis/Affleck-Dine derive-next): EDGE.
+- Fold 45 board: 56 IN / 16 EDGE / 4 OUT.

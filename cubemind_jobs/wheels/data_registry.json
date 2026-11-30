@@ -172,5 +172,23 @@
   6.5e-16,
   "NANOGrav 15yr, ApJL 951 (2023) L8: A at f = 1/yr, gamma = 13/3",
   "2023"
+ ],
+ "beta_birefringence_deg": [
+  0.277,
+  0.057,
+  "ACT + Planck (pre-lock value logged in D229); not absolutely calibrated - record rule BIREF-NULL scores only calibrated measurements",
+  "2025"
+ ],
+ "Gmu_cosmic_strings_max": [
+  1e-10,
+  null,
+  "NANOGrav 15yr new-physics search, ApJL 951 (2023) L11: stable Nambu-Goto strings G mu < ~1e-10",
+  "2023"
+ ],
+ "eta_B": [
+  6.12e-10,
+  4e-12,
+  "Planck 2018 + BBN (omega_b) baryon-to-photon ratio",
+  "2018"
  ]
 }
