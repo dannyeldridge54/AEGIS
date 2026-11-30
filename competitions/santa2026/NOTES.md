@@ -36,3 +36,8 @@ independent control: none. Mod 32 residue 16 at 1.5-2.2x (exactly four factors o
 Coverage is small: targets divisible by one of our HC multipliers >= 240: shared 7.5%, multiplicative 7.3%, mixed 5.2%, control 1.6%.
 Reading: the generator multiplies by highly composite numbers (why the HC wheel gave -8%); several enriched ones are missing
 from our list (576, 672, 756, 792, 864, 880, 896, 924, 936, 952, 960, 968, 980, 1008 partly). Seeds carry nothing above chance.
+## S2 (30 Nov 2026, loop tick 4) — two hidden values t = h_a*h_b + z: FAIL as locked (PREREG_S2_two_hidden.md)
+Pairs sharing a factor >= 2^20 after offsets |z| <= 16: independent 0.106% (= predicted chance 0.1%, null calibrates),
+mixed 0.22%, multiplicative 0.26%, shared 0.89% (8.4x chance), scored sample 0.36%.
+Rule needed >= 5x the null AND >= 1% absolute: shared passes the ratio but not the 1% floor -> FAIL.
+FLAG: a real but thin pool structure in shared puzzles (< 1% of pairs); not a route to a 2x score.

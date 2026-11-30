@@ -1,0 +1,33 @@
+{
+ "independent": {
+  "pairs": 18902,
+  "offset_hits": 20,
+  "plain_hits": 0,
+  "offset_share": 0.00106
+ },
+ "mixed": {
+  "pairs": 19237,
+  "offset_hits": 43,
+  "plain_hits": 1,
+  "offset_share": 0.00224
+ },
+ "multiplicative": {
+  "pairs": 16636,
+  "offset_hits": 43,
+  "plain_hits": 4,
+  "offset_share": 0.00258
+ },
+ "shared": {
+  "pairs": 20230,
+  "offset_hits": 180,
+  "plain_hits": 31,
+  "offset_share": 0.0089
+ },
+ "scored_every5th": {
+  "pairs": 71254,
+  "offset_hits": 257,
+  "plain_hits": 19,
+  "offset_share": 0.00361
+ },
+ "verdict": "FAIL"
+}
