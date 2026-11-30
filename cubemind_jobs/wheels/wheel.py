@@ -9,6 +9,8 @@
     python wheel.py triangulate [candidate] balance: all derived requirements at ONE Kahler point (the C99 test)
     python wheel.py cycle  [candidate]     nested wheels: outer layer spins first -> centre turns and flips -> the flip drives the layers back out
     python wheel.py breathe [candidate]    whole field at once, breathing in and out: coherence radius + per-dial resonance radii
+    python wheel.py gps                    multi-anchor triangulation: every rung from several strands at once, ONE Kahler point, leave-one-out names the culprit anchor
+    python wheel.py helix                  three strands (particles / geometry / cosmology) measuring the same rungs, centre flip of the lead strand
     python wheel.py twist  [candidate]     measure the twist: flux per stack (c_A = -F^2/2), D-term planes, B-field classes, chiral indices
 
 Parameters live in wheel_config.json (dials, candidates, dial sequences, layer sets). Data live in data_registry.json.
@@ -152,6 +154,8 @@ def run(cmd, *a):
         env = dict(os.environ, MAXR=a[0] if a else '2'); subprocess.run([sys.executable, os.path.join(HERE, 'fold_board.py')], env=env)
     elif cmd == 'triangulate': subprocess.run([sys.executable, 'c99_balance.py'])
     elif cmd == 'twist': subprocess.run([sys.executable, 'c93_axes.py'])
+    elif cmd == 'gps': subprocess.run([sys.executable, os.path.join(HERE, 'gps.py')], env=dict(os.environ, JOINT='1'))
+    elif cmd == 'helix': subprocess.run([sys.executable, os.path.join(HERE, 'helix.py')])
     else: raise SystemExit(__doc__)
 
 if __name__ == '__main__':

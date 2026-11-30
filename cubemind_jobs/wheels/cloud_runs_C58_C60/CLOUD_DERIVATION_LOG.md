@@ -855,3 +855,13 @@ C46 v1: compass treated one-sided lights (U13 stability, U22 EFT) as two-sided -
 - Per-dial resonance radii (stiffest first): chi 20% (n_s), Vol 20% (n_s), m32 20% (Y_p), delta 20% (Y_p); everything else >= 100% or engine-limited; slack: N_star, bulk_min.
 - Reading: the tuned direction is chi/Vol (n_s fixes C = chi/(4(2pi)^3 Vol)); a cohesive breath keeps that ratio and the board does not notice. The volume wall (C99)
   is exactly a push along Vol alone - the one direction the field is stiff in.
+
+## C104 (30 Nov 2026) — helix + multi-anchor triangulation (GPS fix) on the wheel
+- helix.py: three strands (P particles, G geometry centre, C cosmology) measure the same rungs; centre flip switches the lead strand. gps.py: each rung measured by
+  several anchors at once (sigma from the breathing radius), ONE Kahler point for all anchors (internal triangulation, D-term + cone constraints), leave-one-out
+  names the culprit; candidates run in parallel (Pool 2). Modes: wheel.py gps / helix.
+- 1277-row fold board (old index + new folds, base dial): binding room ~551, local_volume ~213, U4 tadpole ~184, SpR spin ~140, triangle ~69, flux ~63, Higgs ~57; 0 all-IN.
+- GPS joint fix over the 20 stage-3 candidates: for fold 45, 90221 x2 and w1-1-4-6-12d24 the leave-one-out removes ALL tension (T 1408 -> 0.7, 461 -> 0.0, 1721 -> 0.0)
+  when the n_s:Vol anchor is dropped: couplings (g_s in (0,1)), PS ratio and the D-term slice are mutually consistent at one Kahler point.
+  CULPRIT = the n_s -> Vol anchor, i.e. the generic inflation map C = chi/(4(2pi)^3 Vol). Next: derive each candidate's own inflation (fibre inflation on its D^2 = 0
+  divisor; fold 45 = D5) and replace that anchor.

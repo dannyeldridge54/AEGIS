@@ -1,0 +1,185 @@
+[
+ {
+  "key": "90221f256e1c:x2",
+  "model": "U4@D7 x SpL@D11 x SpR@D12",
+  "chi": 24,
+  "fibre": [
+   7
+  ],
+  "T": 244.45771142955655,
+  "rungs": {
+   "volume": 15.554078636115493,
+   "couplings": 1.0,
+   "ps_ratio": -1.2362642157290455,
+   "room": 0.0
+  },
+  "P_led": {
+   "Vol": 116912877316.15416,
+   "tau_B": 40.83,
+   "g_s": null
+  },
+  "C_led": {
+   "Vol": 20550.0,
+   "tau_B": 0.0012811865322891118,
+   "alpha_L_inv": 0.0012811865322891118
+  }
+ },
+ {
+  "key": "76d81854c6a2:x3",
+  "model": "U4@D4 x SpL@D11 x SpR@D5",
+  "chi": 72,
+  "fibre": [
+   5
+  ],
+  "T": 522.8985172632233,
+  "rungs": {
+   "volume": 17.40855734118396,
+   "couplings": 1.0,
+   "ps_ratio": 14.793263621051759,
+   "room": 0.0
+  },
+  "P_led": {
+   "Vol": 2240647157744.4146,
+   "tau_B": 40.83,
+   "g_s": null
+  },
+  "C_led": {
+   "Vol": 61650.0,
+   "tau_B": 0.0003721223764674079,
+   "alpha_L_inv": 0.0003721223764674079
+  }
+ },
+ {
+  "key": "43f5eb249b87:x3",
+  "model": "U4@D1 x SpL@D15 x SpR@D7",
+  "chi": 24,
+  "fibre": [
+   1,
+   2,
+   5
+  ],
+  "T": 1397.9165309077507,
+  "rungs": {
+   "volume": 34.935239471534594,
+   "couplings": 1.0,
+   "ps_ratio": 13.283281747154279,
+   "room": 0.0
+  },
+  "P_led": {
+   "Vol": 3.054875761629092e+19,
+   "tau_B": 40.83,
+   "g_s": null
+  },
+  "C_led": {
+   "Vol": 20550.0,
+   "tau_B": 3.134668085349585e-09,
+   "alpha_L_inv": 3.134668085349585e-09
+  }
+ },
+ {
+  "key": "8b04259a2e7c:x3",
+  "model": "U4@D1 x SpL@D5 x SpR@D2",
+  "chi": 192,
+  "fibre": [
+   1,
+   3
+  ],
+  "T": 4049.249396878323,
+  "rungs": {
+   "volume": 50.48487726735889,
+   "couplings": 1.0,
+   "ps_ratio": 38.72372094954245,
+   "room": 0.0
+  },
+  "P_led": {
+   "Vol": 1.3842209883660304e+27,
+   "tau_B": 40.83,
+   "g_s": null
+  },
+  "C_led": {
+   "Vol": 164400.0,
+   "tau_B": 9.865300126154414e-14,
+   "alpha_L_inv": 9.865300126154414e-14
+  }
+ },
+ {
+  "key": "w1-2-10-12-25d50:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-1-12-16-18d48:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-1-8-20-30d60:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-1-3-3-8d16:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-1-4-6-12d24:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-1-4-11-16d33:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-2-8-20-29d60:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-3-6-14-18d42:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-1-4-12-18d36:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-1-5-6-12d25:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-3-6-13-22d45:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-1-4-8-10d24:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-1-8-10-20d40:x3",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-2-4-8-13d28:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-3-7-14-24d49:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ },
+ {
+  "key": "w1-3-4-8-16d32:x4",
+  "T": Infinity,
+  "why": "strand missing"
+ }
+]

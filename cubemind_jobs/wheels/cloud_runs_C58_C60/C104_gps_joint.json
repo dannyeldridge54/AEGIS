@@ -1,0 +1,322 @@
+[
+ {
+  "key": "90221f256e1c:x2",
+  "T": 461.3771838219917,
+  "terms": {
+   "n_s:Vol": 436.0551281587396,
+   "running:PS": 0.3220556632521307,
+   "couplings:g_s": 25
+  },
+  "loo": {
+   "n_s:Vol": 2.755050797571878e-07,
+   "running:PS": 458.4956351858042,
+   "couplings:g_s": 0.004896025995460296
+  },
+  "culprit": "n_s:Vol",
+  "restores": true
+ },
+ {
+  "key": "w1-3-4-8-16d32:x4",
+  "T": 1351.6477919570211,
+  "terms": {
+   "n_s:Vol": 1214.118060140405,
+   "running:PS": 112.52973181661602,
+   "couplings:g_s": 25
+  },
+  "loo": {
+   "n_s:Vol": 137.5297320549571,
+   "running:PS": 1217.1703443728443,
+   "couplings:g_s": 1326.6477928155211
+  },
+  "culprit": "n_s:Vol",
+  "restores": false
+ },
+ {
+  "key": "w1-3-6-13-22d45:x4",
+  "T": 1407.5491582905265,
+  "terms": {
+   "n_s:Vol": 1333.0735557063826,
+   "running:PS": 74.47560258414381,
+   "couplings:g_s": 0.0
+  },
+  "loo": {
+   "n_s:Vol": 0.6749899482062949,
+   "running:PS": 1292.1039999534714,
+   "couplings:g_s": 1407.5491582905265
+  },
+  "culprit": "n_s:Vol",
+  "restores": true
+ },
+ {
+  "key": "w1-3-7-14-24d49:x4",
+  "T": 1432.8283963086938,
+  "terms": {
+   "n_s:Vol": 1359.0914119194708,
+   "running:PS": 48.73698438922302,
+   "couplings:g_s": 25
+  },
+  "loo": {
+   "n_s:Vol": 53.758944131210804,
+   "running:PS": 1305.45481937762,
+   "couplings:g_s": 1407.8283963086938
+  },
+  "culprit": "n_s:Vol",
+  "restores": false
+ },
+ {
+  "key": "w1-3-6-14-18d42:x4",
+  "T": 1472.4795050245075,
+  "terms": {
+   "n_s:Vol": 1401.7026439796782,
+   "running:PS": 45.776861044829175,
+   "couplings:g_s": 25
+  },
+  "loo": {
+   "n_s:Vol": 47.789900232192565,
+   "running:PS": 1299.1708289201729,
+   "couplings:g_s": 1447.4795050245075
+  },
+  "culprit": "n_s:Vol",
+  "restores": false
+ },
+ {
+  "key": "w1-1-4-6-12d24:x4",
+  "T": 1721.068762670244,
+  "terms": {
+   "n_s:Vol": 1716.510393107681,
+   "running:PS": 4.558369562563064,
+   "couplings:g_s": 0.0
+  },
+  "loo": {
+   "n_s:Vol": 1.1272515365590445e-09,
+   "running:PS": 1712.4488852283844,
+   "couplings:g_s": 1721.068762670244
+  },
+  "culprit": "n_s:Vol",
+  "restores": true
+ },
+ {
+  "key": "w1-1-4-8-10d24:x4",
+  "T": 1764.9114012999214,
+  "terms": {
+   "n_s:Vol": 1700.0889629105,
+   "running:PS": 39.82243838942146,
+   "couplings:g_s": 25
+  },
+  "loo": {
+   "n_s:Vol": 47.789837693477466,
+   "running:PS": 1440.4907131165162,
+   "couplings:g_s": 1739.9114012999214
+  },
+  "culprit": "n_s:Vol",
+  "restores": false
+ },
+ {
+  "key": "w1-1-12-16-18d48:x4",
+  "T": 2098.378115620251,
+  "terms": {
+   "n_s:Vol": 2053.9870276989386,
+   "running:PS": 19.391087921312362,
+   "couplings:g_s": 25
+  },
+  "loo": {
+   "n_s:Vol": 25.000000004328538,
+   "running:PS": 1664.6596306082565,
+   "couplings:g_s": 2073.378115620251
+  },
+  "culprit": "n_s:Vol",
+  "restores": false
+ },
+ {
+  "key": "w1-1-8-10-20d40:x3",
+  "T": 2343.2964540256303,
+  "terms": {
+   "n_s:Vol": 2154.278610001204,
+   "running:PS": 189.01784402442624,
+   "couplings:g_s": 0.0
+  },
+  "loo": {
+   "n_s:Vol": 187.67937991350024,
+   "running:PS": 2034.9958347980307,
+   "couplings:g_s": 2343.2964540256303
+  },
+  "culprit": "n_s:Vol",
+  "restores": false
+ },
+ {
+  "key": "w1-1-4-12-18d36:x4",
+  "T": 2358.3042028740256,
+  "terms": {
+   "n_s:Vol": 1892.6026255063139,
+   "running:PS": 440.70157736771165,
+   "couplings:g_s": 25
+  },
+  "loo": {
+   "n_s:Vol": 465.6839911719729,
+   "running:PS": 1741.9535834097278,
+   "couplings:g_s": 2333.3042028740256
+  },
+  "culprit": "n_s:Vol",
+  "restores": false
+ },
+ {
+  "key": "w1-1-8-20-30d60:x4",
+  "T": 2428.120329103193,
+  "terms": {
+   "n_s:Vol": 2271.4816203028254,
+   "running:PS": 131.63870880036754,
+   "couplings:g_s": 25
+  },
+  "loo": {
+   "n_s:Vol": 48.86646397650096,
+   "running:PS": 2111.7975766607674,
+   "couplings:g_s": 2403.120329103193
+  },
+  "culprit": "n_s:Vol",
+  "restores": false
+ },
+ {
+  "key": "w1-2-10-12-25d50:x4",
+  "T": 9548.747687054969,
+  "terms": {
+   "n_s:Vol": 1897.201912762465,
+   "running:PS": 7626.545774292504,
+   "couplings:g_s": 25
+  },
+  "loo": {
+   "n_s:Vol": 7651.594537995856,
+   "running:PS": 1905.718684389287,
+   "couplings:g_s": 9523.747687054969
+  },
+  "culprit": "running:PS",
+  "restores": false
+ },
+ {
+  "key": "w1-2-4-8-13d28:x4",
+  "T": 30098.718642761723,
+  "terms": {
+   "n_s:Vol": 1079.3059822955709,
+   "running:PS": 1193.9384091617205,
+   "couplings:g_s": 27825.474251304433
+  },
+  "loo": {
+   "n_s:Vol": 29019.34076446438,
+   "running:PS": 5870.542882805854,
+   "couplings:g_s": 2199.497305824206
+  },
+  "culprit": "couplings:g_s",
+  "restores": false
+ },
+ {
+  "key": "w1-1-3-3-8d16:x4",
+  "T": 252734.95766614733,
+  "terms": {
+   "n_s:Vol": 1047.5716282351686,
+   "running:PS": 822.9641915302586,
+   "couplings:g_s": 250864.4218463819
+  },
+  "loo": {
+   "n_s:Vol": 251687.38603768384,
+   "running:PS": 251911.99347466632,
+   "couplings:g_s": 1870.5357759642666
+  },
+  "culprit": "couplings:g_s",
+  "restores": false
+ },
+ {
+  "key": "w1-2-8-20-29d60:x4",
+  "T": 336795.09461353096,
+  "terms": {
+   "n_s:Vol": 1002.0567583415788,
+   "running:PS": 5047.46240861483,
+   "couplings:g_s": 330745.57544657454
+  },
+  "loo": {
+   "n_s:Vol": 335793.0696195241,
+   "running:PS": 331747.4906770661,
+   "couplings:g_s": 6032.59437257233
+  },
+  "culprit": "couplings:g_s",
+  "restores": false
+ },
+ {
+  "key": "w1-1-4-11-16d33:x4",
+  "T": 337347.67673926015,
+  "terms": {
+   "n_s:Vol": 1049.6405070075523,
+   "running:PS": 5557.430684848627,
+   "couplings:g_s": 330740.605547404
+  },
+  "loo": {
+   "n_s:Vol": 336298.0358458677,
+   "running:PS": 331790.2454237577,
+   "couplings:g_s": 6604.934592047542
+  },
+  "culprit": "couplings:g_s",
+  "restores": false
+ },
+ {
+  "key": "w1-1-5-6-12d25:x4",
+  "T": 969784.7978032776,
+  "terms": {
+   "n_s:Vol": 991.3743881561272,
+   "running:PS": 1716.0731846854578,
+   "couplings:g_s": 967077.3502304361
+  },
+  "loo": {
+   "n_s:Vol": 968793.5390261597,
+   "running:PS": 968068.8649621457,
+   "couplings:g_s": 2707.4443965346013
+  },
+  "culprit": "couplings:g_s",
+  "restores": false
+ },
+ {
+  "key": "43f5eb249b87:x3",
+  "T": 47352011521657.42,
+  "terms": {
+   "n_s:Vol": 1536.6810158435617,
+   "running:PS": 98295.44453198632,
+   "couplings:g_s": 47352011421825.3
+  },
+  "loo": {
+   "n_s:Vol": 47352011520120.74,
+   "running:PS": 47352011423361.98,
+   "couplings:g_s": 99832.12554782987
+  },
+  "culprit": "couplings:g_s",
+  "restores": false
+ },
+ {
+  "key": "8b04259a2e7c:x3",
+  "T": 75109117221748.81,
+  "terms": {
+   "n_s:Vol": 2568.1229419538386,
+   "running:PS": 225185.0711884716,
+   "couplings:g_s": 75109116993995.62
+  },
+  "loo": {
+   "n_s:Vol": 75109117219180.7,
+   "running:PS": 75109116996563.75,
+   "couplings:g_s": 2591.767304550655
+  },
+  "culprit": "couplings:g_s",
+  "restores": false
+ },
+ {
+  "key": "76d81854c6a2:x3",
+  "T": 1.994139117253046e+20,
+  "terms": {
+   "n_s:Vol": 9708.21682646447,
+   "running:PS": 420054.75103453326,
+   "couplings:g_s": 1.994139117253042e+20
+  },
+  "loo": {
+   "n_s:Vol": 1.994139117253046e+20,
+   "running:PS": 1.994139117253042e+20,
+   "couplings:g_s": 886.517217291033
+  },
+  "culprit": "couplings:g_s",
+  "restores": false
+ }
+]
