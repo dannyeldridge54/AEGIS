@@ -445,6 +445,55 @@
    ],
    "kind": "theory",
    "next": "U2-U1 arrows are only the 3 Higgs candidates a_i3: lepton doublets and e_R must come from D7 (37) states - place them and their Yukawas"
+  },
+  {
+   "id": "G50",
+   "name": "dark wall uses tadpole room",
+   "lights": [],
+   "kind": "geometry",
+   "next": "the dark-wall branes at the swapped dP1 pair carry D3/D7 charge: subtract it from the host room (now only the visible quiver is counted)"
+  },
+  {
+   "id": "G51",
+   "name": "dark sector anomalies and tadpoles",
+   "lights": [],
+   "kind": "theory",
+   "next": "the mirror quiver at the image point must cancel its own anomalies with its own D7s; not computed"
+  },
+  {
+   "id": "G52",
+   "name": "K-theory / global charge consistency",
+   "lights": [],
+   "kind": "geometry",
+   "next": "discrete (K-theory) tadpoles of the whole O7/O3 configuration with both walls"
+  },
+  {
+   "id": "G53",
+   "name": "Freed-Witten and flux quantisation at the dP3 point",
+   "lights": [],
+   "kind": "geometry",
+   "next": "half-integral flux conditions on the D7s meeting the dP3 point (O7 is non-spin on adf9)"
+  },
+  {
+   "id": "G54",
+   "name": "moduli stabilisation of the blow-up and dilaton with both walls",
+   "lights": [],
+   "kind": "theory",
+   "next": "the dP3 and dP1 blow-up modes and the dilaton need masses; check no light modulus spoils BBN or fifth-force bounds"
+  },
+  {
+   "id": "G55",
+   "name": "gravity-sector tests",
+   "lights": [],
+   "kind": "data",
+   "next": "fifth force / inverse-square law (Eot-Wash), GW speed (GW170817), Lorentz violation - no lens yet"
+  },
+  {
+   "id": "G56",
+   "name": "one candidate, one host",
+   "lights": [],
+   "kind": "assembly",
+   "next": "build the dP3 + swapped-dP1 candidate on a723d5aa1c7b:x2 and rerun everything there"
   }
  ]
 }
