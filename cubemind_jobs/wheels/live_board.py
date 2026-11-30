@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import wheel_engine as W, wheel_memory as M
 
 # ---------------------------------------------------------------- dials, each with its source
-DIALS = {
+DIALS = {'mp_scale': (1.0, 'C158: proton dial, x the QCD-derived proton mass (1 = as derived)'), 
  'chi': (24, 'C56: fold 467f6f7cb2fc (29,17), O7 x0=0: Lefschetz PASS, tadpole 8, dP1+P2 at each of 4 Z11 points (2 swapped pairs) (C52/C53)'), 'Vol': (2.055e4, 'C56 rotation rest (A, centre-out); near the derived uplift 1.92e4 (D2616)'),
  'm32': (3.82e13, 'C56 rotation rest (A) inside the U9 window 2.72e12-9.93e14'),
  'dN_base': (0.0, 'C56: no psi radiation (psi massive, D1657/D1664); was 0.134 = DNEFF_NEG_SPACE'), 'delta': (0.02, 'release offset (D2621)'), 'T_rh': (8.94e8, 'C56: derived band 7.7e8-3.9e9 from the inflaton width (D1637), adopted end'),
@@ -311,13 +311,14 @@ def u39(Vol, visible_p, r_infl, KL_bound, H_INF):
                 light_susy_inflation=L['IN'] if mst <= 2.3e10 else (L['EDGE'] if rmax > 1e-6 else L['OUT']),
                 light_r_prediction=L['IN'] if rmax <= r95 else L['EDGE'])
 
-def u40(M_PS, M_s_in, H_INF, quiver_singlets, m32, Vol, w0_thread=-0.789):
+def u40(M_PS, M_s_in, H_INF, quiver_singlets, m32, Vol, w0_thread=-0.789, nu_m3_knob=0.0):
     """C110 quiver extras. Neutrinos: PS fixes m_D(nu_tau) ~ m_t; the PS-VEV Majorana mass M_R ~ M_PS^2/M_s gives m_nu = m_t^2/M_R; inverse seesaw needs
     77-sector singlets S coupling (4b,1,2) nu_R . H(4,1,2) . S (quiver_singlets = 1 when present). Monopoles: PS broken during inflation needs M_PS >= 3 H_inf
     with no positive Hubble mass; r_max_mono = 2 (M_PS/3)^2/(pi^2 A_s M_P^2)."""
     MR = M_PS**2/max(M_s_in, 1.0); mnu = 172.6**2/MR; rmax = 2*(M_PS/3)**2/(math.pi**2*2.1e-9*2.435e18**2)
     # C111 inverse seesaw: nu_R pairs with the 77 singlet S through <H(4,1,2)> ~ M_PS; S gets a Majorana mass mu at the unsequestered bulk-D7 soft scale m32/sqrt(Vol)
     mu = m32/math.sqrt(Vol); m3 = 172.6**2*mu/M_PS**2*1e9   # eV
+    if nu_m3_knob: m3 = nu_m3_knob   # C161 knob: heavy partner of nu_3 set on the field
     R = json.load(open(os.path.join(HERE, 'data_registry.json'))); smax = R['sum_mnu_95'][0] if abs(w0_thread + 1) < 0.02 else R['sum_mnu_95_w0wa'][0]; ssum = m3 + 0.0086   # C138: evolving only if |w0 + 1| > 0.02; normal ordering m3 + m2 (m1 ~ 0)
     return dict(M_R_PSvev=MR, m_nu_PSvev_eV=mnu*1e9, r_max_monopole=rmax, mu_S=mu, m3_inverse_eV=m3, sum_mnu_eV=ssum,
                 light_nu_PSvev=L['IN'] if mnu*1e9 < 0.12 else L['OUT'], light_nu_inverse=((L['IN'] if (0.03 <= m3 and ssum <= smax) else L['EDGE']) if quiver_singlets >= 0.5 else L['OUT']), light_nu_osc_scale=(L['IN'] if abs(m3 - math.sqrt(R['dm3l'][0]))/math.sqrt(R['dm3l'][0]) <= 0.10 else (L['EDGE'] if abs(m3 - math.sqrt(R['dm3l'][0]))/math.sqrt(R['dm3l'][0]) <= 0.30 else L['OUT'])),   # C140: m3 vs sqrt(dm31^2), 10%/30% (inverse-seesaw O(1) inputs)
@@ -342,12 +343,32 @@ def u52(m32, Vol):
     mV = m32/math.sqrt(Vol); lam = 1.97327e-16/mV
     return dict(m_modulus_GeV=mV, fifth_force_range_m=lam,
                 light_fifth_force=L['IN'] if lam < 1e-6*_REG['EotWash_lambda_um'][0]/52 else L['OUT'],
-                light_moduli_BBN=L['IN'] if mV > 3e4 else L['OUT'], light_GW_speed=L['IN'])
-def u53(sin2w_pred, a23_split):
+                light_moduli_BBN=L['IN'] if mV > 3e4 else L['OUT'], light_GW_speed=L['IN'] if 0.0 <= _REG['GW_speed_bound'][0] else L['OUT'])   # C160: GR at low energy, |c_g/c - 1| = 0 vs registry 'GW_speed_bound'
+def u54(mnu1_pred_eV, m32, Vol, seq_power, ps_restored):
+    """C160 (PREREG_C160_LOOSE_DATA) direct searches and bounds: 0vbb from the wheel's own m_nu1 (normal ordering, both Majorana phases),
+    LHC wino bound vs the soft scale, nHz gravitational waves (no source of ours after inflation -> astrophysical)."""
+    s12, s13 = _REG['theta12'][0], _REG['s2th13'][0]; m1 = mnu1_pred_eV or 0.0; m2 = math.sqrt(m1**2 + _REG['dm21'][0]); m3 = math.sqrt(m1**2 + _REG['dm3l'][0])
+    a, b, c = (1 - s12)*(1 - s13)*m1, s12*(1 - s13)*m2, s13*m3; mbb_hi = a + b + c; mbb_lo = max(0.0, max(a, b, c) - (a + b + c - max(a, b, c)))
+    msoft = m32*Vol**(-seq_power)
+    return dict(m_bb_lo_eV=mbb_lo, m_bb_hi_eV=mbb_hi, soft_scale_GeV=msoft,
+                light_0vbb=L['IN'] if mbb_hi <= _REG['m_bb_90'][0] else L['OUT'],
+                light_LHC_wino=L['IN'] if msoft >= _REG['wino_lower'][0] else L['OUT'],
+                light_nHz_GW=L['IN'] if ps_restored < 0.5 else L['EDGE'])   # registry 'NANOGrav_A_GWB': no source of ours -> astrophysical; a restored PS would need checking
+def u55(Vol, knob_eps_up=0.0, knob_q_up=0.0, knob_eps_down=0.0, knob_q_down=0.0, knob_eps_lepton=0.0, knob_q_lepton=0.0):
+    """C161 KNOB unit (not counted): dP-point flavour (M, m, 0) + radiative lightest: m2/m3 = eps, m1/m3 = Vol^-q, against the registry Yukawa anchors (log 15 %)."""
+    out = {}
+    for s, (a, b, c) in dict(up=('y_u', 'y_c', 'y_t'), down=('y_d', 'y_s', 'y_b'), lepton=('y_e', 'y_mu', 'y_tau')).items():
+        e, q = locals()[f'knob_eps_{s}'], locals()[f'knob_q_{s}']
+        if not e or not q: out[f'light_knob_{s}'] = L['EDGE']; continue
+        d2 = abs(math.log(e/(_REG[b][0]/_REG[c][0]))); d1 = abs(math.log(Vol**(-q)/(_REG[a][0]/_REG[c][0])))
+        out[f'light_knob_{s}'] = L['IN'] if max(d1, d2) <= 0.15 else (L['EDGE'] if max(d1, d2) <= 0.45 else L['OUT'])
+    return out
+def u53(sin2w_pred, a23_split, hyperD7_dev=9.9):
     """C148 (PREREG_C148): weak mixing angle and alpha2/alpha3 meeting at the string scale for a del Pezzo quiver (singular point, equal couplings)."""
     _s2 = _REG['sin2w_MZ'][0] if 'sin2w_MZ' in _REG else 0.2312; dev = abs(sin2w_pred - _s2)/_s2   # C151: registry 'sin2w_MZ'; the alpha_2 anchor 'alpha2_inv_MZ' feeds a23_split via field.py
     return dict(sin2w_dev=dev, light_sin2w=L['IN'] if dev <= 0.03 else (L['EDGE'] if dev <= 0.10 else L['OUT']),
-                light_a2_a3_meet=L['IN'] if a23_split <= 0.03 else (L['EDGE'] if a23_split <= 0.08 else L['OUT']))
+                light_a2_a3_meet=L['IN'] if a23_split <= 0.03 else (L['EDGE'] if a23_split <= 0.08 else L['OUT']),
+                light_hypercharge_D7=L['IN'] if hyperD7_dev <= 0.2 else (L['EDGE'] if hyperD7_dev <= 0.5 else L['OUT']))   # C159
 def u42(fermion_model):
     """C114 fermion wheel (lock PREREG_C114_FERMION): 15 anchors (7 mass ratios, 4 CKM, 4 neutrino) from the Yukawa matrices, read from
     cloud_runs/C114_fermion.json (fermion.py: control M0 must PASS). model 1 = quiver LO eps_ijk, 2 = + Leigh-Strassler cubic, 3 = + q-deformation."""
@@ -408,12 +429,12 @@ def u18(w0_thread, wa_thread, rho_w):
 def u19(dN_mod, dN_base):
     p = EN['ns']['pulls'](EN['ns']['ev'](d3, dN_base + dN_mod, dict(EN['Hx'].ADOPTED, C=12/(K*1.111e4))))
     return dict(dN_total=dN_base + dN_mod, light_Yp19=gl(p['pull_Yp']), light_DH19=dh_light(p['pull_DH']))   # C55: PRIMAT theory sigma
-def u20(alpha_s):
+def u20(alpha_s, mp_scale=1.0):   # C158: the proton as a dial (mp_scale x the QCD-derived mass; 1 = as derived)
     b0, b1, MZ = 23/3, 102 - 38*5/3, 91.1876
     from scipy.optimize import brentq
     al = lambda L_, a: 4*math.pi/(b0*math.log(MZ**2/L_**2))*(1 - b1/b0**2*math.log(math.log(MZ**2/L_**2))/math.log(MZ**2/L_**2)) - a
     r = brentq(lambda x: al(x, alpha_s), .01, 1)/brentq(lambda x: al(x, 0.1180), .01, 1)
-    return dict(m_p=938.272*(1 + (23/27)*(r - 1)), light_mp=L['IN'] if abs(r - 1) <= 0.035 else L['OUT'])
+    mp_ = 938.272*(1 + (23/27)*(r - 1))*mp_scale; return dict(m_p=mp_, light_mp=L['IN'] if abs(mp_/938.272 - 1) <= 0.035 else L['OUT'])
 
 # ---------------------------------------------------------------- the board
 dims = {k: {} for k in ('chi', 'Vol', 'W0', 'C_K', 'mu', 'r_mod', 'C')}; dims.update({k: {'GeV': 1} for k in ('M_P', 'm32', 'm_vol', 'H_INF', 'Gphi', 'Ginf')})
@@ -431,18 +452,20 @@ rows = [
  ('U37 fold fibre inflation', E('U37', ['Vol', 'fibre_present', 'N_e_fibre', 'C_loop', 'thread_on_visible'], ['ns_fibre', 'ns_leading_order', 'r_fibre', 'W0_needed', 'M_inf', 'M_s_over_Minf', 'light_fibre_ns', 'light_fibre_r', 'light_fibre_W0', 'light_fibre_EFT', 'light_fibre_visible'], u37), 'CONDITIONAL'),
  ('U38 soft masses and zero crossing', E('U38', ['m32', 'Vol', 'visible_local', 'soft_corr_sign', 'tanb_in', 'seq_power'], ['M_half', 'm0_sq', 'm_stop', 'Q_cross', 'log10_MS_soft', 'light_soft_scale', 'light_no_tachyon', 'light_radiative_EWSB'], u38), 'CONDITIONAL'),
  ('U39 SUSY vs inflation scale', E('U39', ['Vol', 'visible_p', 'r_infl', 'KL_bound', 'H_INF'], ['H_inf', 'r_used', 'm32_min', 'm_stop_min', 'r_max_for_Higgs', 'light_susy_inflation', 'light_r_prediction'], u39), 'CONDITIONAL'),
- ('U40 quiver extras', E('U40', ['M_PS', 'M_s_in', 'H_INF', 'quiver_singlets', 'm32', 'Vol', 'w0_thread'], ['M_R_PSvev', 'm_nu_PSvev_eV', 'r_max_monopole', 'mu_S', 'm3_inverse_eV', 'sum_mnu_eV', 'light_nu_PSvev', 'light_nu_inverse', 'light_nu_osc_scale', 'light_mono_r'], u40), 'CONDITIONAL'),
+ ('U40 quiver extras', E('U40', ['M_PS', 'M_s_in', 'H_INF', 'quiver_singlets', 'm32', 'Vol', 'w0_thread', 'nu_m3_knob'], ['M_R_PSvev', 'm_nu_PSvev_eV', 'r_max_monopole', 'mu_S', 'm3_inverse_eV', 'sum_mnu_eV', 'light_nu_PSvev', 'light_nu_inverse', 'light_nu_osc_scale', 'light_mono_r'], u40), 'CONDITIONAL'),
  ('U43 particle containers', E('U43', ['m32', 'Vol', 'seq_power', 'tanb_in', 'M_PS', 'M_s_in'], list(__import__('particles').board_u43(4.5e13, 6.6e4, 1, 10, 7.7e12, 9e15)), __import__('particles').board_u43), 'OPEN'),
  ('U44 unfolding rails', E('U44', ['M_s_in', 'H_INF', 'M_PS', 'T_rh', 'm32', 'Vol', 'theta_a'], list(__import__('particles').board_u44(9e15, 5e12, 7.7e12, 9e8, 4.5e13, 6.6e4, 0.0)), __import__('particles').board_u44), 'OPEN'),
  ('U45 LVS closure', E('U45', ['chi', 'Vol', 'W0_m', 'gs_m'], ['xi', 'tau_s', 'Vol_LVS', 'gs_needed', 'tau_s_needed', 'light_LVS_closure', 'light_small_cycle_control'], u45), 'OPEN'),
  ('U46 atoms and light', E('U46', ['thread_static'], list(__import__('particles').board_u46(1.0)), __import__('particles').board_u46), 'OPEN'),
  ('U47 unfolding lattice', E('U47', ['thread_static'], list(__import__('particles').board_u47(1.0)), __import__('particles').board_u47), 'OPEN'),
- ('U48 dark wall (breathing cell)', E('U48', ['xi_D', 'dD_p', 'dD_e', 'dD_a', 'kappa_D', 'eps_D', 'lamHD', 'theta2_D', 'dD_nu', 'dD_h'], list(__import__('breath').board_u48(0.2, 1, 10, 1, 5.36, 1e-12, 1e-3, 1e-6)), __import__('breath').board_u48), 'OPEN'),
+ ('U48 dark wall (breathing cell)', E('U48', ['xi_D', 'dD_p', 'dD_e', 'dD_a', 'kappa_D', 'eps_D', 'lamHD', 'theta2_D', 'dD_nu', 'dD_h', 'mp_scale'], list(__import__('breath').board_u48(0.2, 1, 10, 1, 5.36, 1e-12, 1e-3, 1e-6)), __import__('breath').board_u48), 'OPEN'),
  ('U49 cosmic chronometers', E('U49', ['w0_thread', 'wa_thread'], ['chi2_CC_thread', 'chi2_CC_LCDM', 'chi2_CC_thread_Planck_h', 'h_CC_thread', 'h_CC_LCDM', 'light_chronometers'], __import__('chronometer').u49), 'OPEN'),
  ('U50 sound: CMB acoustic scale + DESI DR2 BAO', E('U50', ['w0_thread', 'wa_thread'], ['chi2_sound_thread', 'chi2_sound_LCDM', 'h_sound_thread', 'h_sound_LCDM', 'light_sound'], __import__('sound').u50), 'OPEN'),
  ('U51 growth and G drift', E('U51', ['w0_thread', 'wa_thread'], ['chi2_growth', 'pull_G_drift', 'light_growth', 'light_G_drift'], __import__('interlace').u51), 'OPEN'),
  ('U52 gravity sector', E('U52', ['m32', 'Vol'], ['m_modulus_GeV', 'fifth_force_range_m', 'light_fifth_force', 'light_moduli_BBN', 'light_GW_speed'], u52), 'OPEN'),
- ('U53 weak mixing at the dP point', E('U53', ['sin2w_pred', 'a23_split'], ['sin2w_dev', 'light_sin2w', 'light_a2_a3_meet'], u53), 'OPEN'),
+ ('U54 direct searches and bounds', E('U54', ['mnu1_pred_eV', 'm32', 'Vol', 'seq_power', 'ps_restored'], ['m_bb_lo_eV', 'm_bb_hi_eV', 'soft_scale_GeV', 'light_0vbb', 'light_LHC_wino', 'light_nHz_GW'], u54), 'OPEN'),
+ ('U55 flavour knobs', E('U55', ['Vol', 'knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton'], ['light_knob_up', 'light_knob_down', 'light_knob_lepton'], u55), 'OPEN'),
+ ('U53 weak mixing at the dP point', E('U53', ['sin2w_pred', 'a23_split', 'hyperD7_dev'], ['sin2w_dev', 'light_sin2w', 'light_a2_a3_meet', 'light_hypercharge_D7'], u53), 'OPEN'),
  ('U42 fermion wheel', E('U42', ['fermion_model'], ['chi2_f', 'k_f', 'delta_CP_nu', 'light_nu_CP', 'light_fcontrol', 'light_up_masses', 'light_down_masses', 'light_lepton_masses', 'light_b_tau', 'light_CKM', 'light_nu_split', 'light_PMNS'], u42), 'OPEN'),
  ('U41 quiver flavour, axion DM, leptogenesis', E('U41', ['M_s_in', 'H_INF', 'theta_a', 'T_rh', 'M_PS', 'quiver_flavour_corr'], ['theta_needed', 'Omega_axion', 'beta_iso', 'light_flavour_hierarchy', 'light_nu_ordering', 'light_axion_DM', 'light_leptogenesis'], u41), 'CONDITIONAL'),
  ('U29 inflaton-breaking coupling', E('U29', ['c_H', 'M_PS', 'H_INF', 'T_rh', 'N_star'], ['c_H_min', 'N_roll', 'light_breaking_during_inflation'], u29), 'CONDITIONAL'),
@@ -479,7 +502,7 @@ rows = [
  ('U17 dark matter', 'nX_B = 11/28', 'CONDITIONAL'),
  ('U18 dark energy', E('U18', ['w0_thread', 'wa_thread', 'rho_w'], ['dchi2_PantheonP', 'rho_PantheonP', 'light_PantheonP', 'dchi2_Union3', 'rho_Union3', 'light_Union3', 'dchi2_DESY5', 'rho_DESY5', 'light_DESY5'], u18), 'OPEN'),
  ('U19 BBN', E('U19', ['dN_mod', 'dN_base'], ['dN_total', 'light_Yp19', 'light_DH19'], u19), 'CONDITIONAL'),
- ('U20 proton', E('U20', ['alpha_s'], ['m_p', 'light_mp'], u20), 'STUB'),
+ ('U20 proton', E('U20', ['alpha_s', 'mp_scale'], ['m_p', 'light_mp'], u20), 'STUB'),
 ]
 for name, spec, status in rows:
     if isinstance(spec, str): B.add(name, spec, status)
@@ -487,7 +510,7 @@ for name, spec, status in rows:
 for k, (v, _) in DIALS.items(): B.set(**{k: v})
 B.set(H_INF=KC.H_INF, Ginf=decays.GINF)
 mem = M.WheelMemory(os.environ.get('LB_MEM', os.path.join(HERE, 'live_board.sqlite')))
-epochs = {'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
+epochs = {'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
           'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U45': 1, 'U46': 4, 'U47': 4, 'U48': 4, 'U49': 4, 'U50': 4, 'U51': 4, 'U52': 4, 'U53': 4, 'U18': 7, 'U19': 4, 'U20': 4}
 M.instrument(B, mem, epochs, verified={n for n, _, s in rows if s in ('DERIVED', 'CONDITIONAL')})
 

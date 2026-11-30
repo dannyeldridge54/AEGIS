@@ -11,18 +11,18 @@ python gates.py [candidate]  -> gates_<cand>.json + summary"""
 import json, os, sys, re, inspect, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import field as FD, wheel as WH, scanner as SC
-LOCK = {'U53': 'C148 (rule fixed after the dP3 computation)', 'U52': 'C146', 'U42': 'C114', 'U43': 'C115', 'U44': 'C115/C143', 'U46': 'C117', 'U47': 'C118', 'U48': 'C119', 'U49': 'C127', 'U50': 'C128', 'U51': 'C129',
+LOCK = {'U54': 'C160', 'U53': 'C148 (rule fixed after the dP3 computation)', 'U52': 'C146', 'U42': 'C114', 'U43': 'C115', 'U44': 'C115/C143', 'U46': 'C117', 'U47': 'C118', 'U48': 'C119', 'U49': 'C127', 'U50': 'C128', 'U51': 'C129',
         'U40': 'C109', 'U41': 'C109', 'U39': 'C108', 'U37': 'C105', 'U45': None, 'U28': None, 'U32': None, 'U36': None, 'U38': None, 'U4': 'board v2 (pre-C58)',
         'U24': None, 'U19': None, 'U23': None, 'U25': None, 'U26': None, 'U27': None, 'U29': None, 'U22': None, 'U31': None, 'U12h': None, 'U12t': None, 'U13': None,
         'U13w': None, 'U13w0': None, 'U9w': None, 'U16': None, 'U20': None, 'U6': None, 'U33': None, 'U34': None, 'U35': None, 'U30': None}
-CONTROL = {'U53': 'AIQU k_Y control (11/3, 3/14)', 'U52': 'algebra (no engine; checked by inspection)', 'U42': 'fermion.control', 'U43': 'breath/hydrogen (U46)', 'U44': 'c_chronometer + c_breath', 'U46': 'hydrogen + 21 cm', 'U48': 'c_breath', 'U49': 'c_chronometer',
+CONTROL = {'U53': 'AIQU k_Y control (11/3, 3/14)', 'U54': 'c_adgen + algebra', 'U52': 'algebra (no engine; checked by inspection)', 'U42': 'fermion.control', 'U43': 'breath/hydrogen (U46)', 'U44': 'c_chronometer + c_breath', 'U46': 'hydrogen + 21 cm', 'U48': 'c_breath', 'U49': 'c_chronometer',
            'U50': 'c_ruler + boltz.control', 'U51': 'c_growth', 'U45': 'c_lvs', 'U25': 'c_embed', 'U26': 'c_embed', 'U27': 'quiver.validate', 'U40': 'c_field',
            'U41': 'c_field', 'U28': 'c_field + scanner monopole wall', 'U32': 'scanner monopole wall', 'U31': 'c_field', 'U4': 'board E21 (0811.2936) + seam',
            'U24': 'seam', 'U19': 'seam (bbn)', 'U39': 'c_field'}
 MODULE_DATA = {'U49': 'dataset in chronometer.py (A&A 2024 compilation, cited)', 'U50': 'DESI DR2 table in sound.py (2503.14738, cited) + Planck theta*',
                'U19': 'BBN data patched from the registry into hex.Nuclear (C116)', 'U4': 'BBN data patched from the registry (C116); CMB n_s/r/running from the repo engine (cited D-notes)',
                'U42': 'fermion.py reads the registry anchors (C114)', 'U20': 'proton mass ratio (CODATA, in mh/aegis_engine constants)'}
-ALGEBRA = {'U16', 'U20', 'U22', 'U29', 'U34', 'U36', 'U6', 'U9w', 'U23', 'U33', 'U35', 'U30'}   # pure algebra / threshold comparisons, no numerical engine
+ALGEBRA = {'U54', 'U16', 'U20', 'U22', 'U29', 'U34', 'U36', 'U6', 'U9w', 'U23', 'U33', 'U35', 'U30'}   # pure algebra / threshold comparisons, no numerical engine
 RETRO = {'U4','U19','U23','U24','U25','U26','U27','U28','U29','U31','U32','U36','U38','U45','U12h','U12t','U13','U13w','U13w0','U9w','U16','U20','U22','U6','U33','U34','U35','U30'}
 LADDER_23 = {'U4','U19','U24','U42', 'U43', 'U44', 'U46', 'U47', 'U48', 'U49', 'U50', 'U51'}
 INTERNAL = {'U34', 'U6', 'U9w', 'U25', 'U26', 'U27', 'U28', 'U29', 'U31', 'U35', 'U36', 'U37', 'U38', 'U39', 'U45', 'U13', 'U12t', 'U16', 'U22'}   # consistency of the construction itself
@@ -56,6 +56,7 @@ def cards(cand='quiver_mirror'):
     scf = os.path.join(HERE, 'cloud_runs', f'SCAN_{cand}.json'); FLIPS = None; ROLE = {}
     if os.path.exists(scf):
         cu = json.load(open(scf))['cups']; FLIPS = {i: set(v.get('flips', [])) for i, v in cu.items()}; ROLE = {i: v.get('role') for i, v in cu.items()}
+    L = {k: v for k, v in L.items() if k.split(':')[0] not in WH.CFG.get('knob_units', [])}   # C161: knob lenses are turned, not gated
     for k, light in L.items():
         u = k.split(':')[0]; ins = io.get(u, ([], []))[0]; fn = fns.get(u)
         rk = regkeys_of(fn, R) if fn else []
@@ -65,7 +66,7 @@ def cards(cand='quiver_mirror'):
         c['2 locked'] = LOCK.get(u) or ('C144 retro' if u in RETRO else None)
         c['3 controlled'] = CONTROL.get(u) or ('c_mh (Higgs RG engine)' if u in ('U12h', 'U12t', 'U13', 'U13w', 'U13w0', 'U38') else ('algebra (no engine; checked by inspection)' if u in ALGEBRA else None))
         if FLIPS is not None:
-            bad = [i for i, fl in FLIPS.items() if k in fl and ROLE.get(i) in ('assumption', 'inherited')]
+            bad = [i for i, fl in FLIPS.items() if k in fl and ROLE.get(i) in ('assumption', 'inherited', 'knob')]
             chosen = [i for i, fl in FLIPS.items() if k in fl and ROLE.get(i) == 'master' and not (comp and i in comp and comp[i]['low'] != ['box edge'] and comp[i]['high'] != ['box edge'])]
         else:
             bad = [i for i in ins if where.get(i) in ('assumption', 'inherited')]
@@ -87,10 +88,10 @@ def cards(cand='quiver_mirror'):
     return out
 if __name__ == '__main__':
     cand = sys.argv[1] if len(sys.argv) > 1 else 'quiver_mirror'; C = cards(cand)
+    json.dump(C, open(os.path.join(HERE, f'gates_{cand}.json'), 'w'), indent=1)   # C160 teething: write BEFORE printing (a closed pipe used to lose the file)
     from collections import Counter
     closed = [k for k, v in C.items() if v['gate'] == 'CLOSED']; slits = Counter(s for v in C.values() for s in v['open_slits'])
     print(f'GATES {cand}: {len(closed)} closed / {len(C)} lenses   open slits by check: {dict(sorted(slits.items()))}')
     print('closed:', closed)
     for k, v in sorted(C.items(), key=lambda kv: len(kv[1]['open_slits'])):
         if v['gate'] == 'OPEN' and len(v['open_slits']) <= 2: print(f'  nearly closed {k}: open {v["open_slits"]} -> {v["cups"]}')
-    json.dump(C, open(os.path.join(HERE, f'gates_{cand}.json'), 'w'), indent=1)

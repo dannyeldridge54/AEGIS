@@ -1390,3 +1390,17 @@ they are now cups with their own role; (2) continuous dials sitting at 1.0 were 
   (2) the shared memory database locked when the loop and an edit ran together - WAL + timeout; (3) teeth.py checks: controls, wiring, locks, votes, gate logic, finite numbers,
   field embedding, repo mirror - runs every turn; a FAIL is logged and holds verdicts.
 - Lights now: mirror 99/10/7 (113 -> 116 lenses), one-host 85/11/10 (102 -> 106). Gates: mirror 92/116, one-host 79/106.
+
+## C161 — knobs on the field, turned by hand on the live engine (2026-11-30)
+PREREG_C161_KNOBS (37e4ba5). Every underived piece is a knob (default off; knob lenses never counted or gated): knots.py measures each knob's target from data through the wheel's own strings.
+Hands-on session (one-host; knobs_session.py turn/roll; C161_knob_session_quiver_onehost.json):
+| knob | fit window (all lights at best) | moves |
+| D7 hypercharge cycle tau_Y (c = 1/2) | 79 .. 89 | U53 sin2w OUT -> IN, hypercharge_D7 OUT -> IN |
+| nu_3 heavy partner M_N3 | ~1e13 GeV (IN from 8.3e12 to 1.2e13) | U40 nu_osc_scale OUT -> IN, nu_inverse EDGE -> IN |
+| dark share at reheating | <= 0.0056 | U48 extra_radiation (EDGE from 0.0065, OUT from 0.0105) |
+| AD CP phase | >= 0.037 | U36 matter_asymmetry |
+| flavour eps / q (up, down, lepton) | 0.0037 / 1.104; 0.0188 / 0.650; 0.0589 / 0.763 | U55 knob lenses only (U42's own derivation still OUT) |
+All knobs at their windows: one-host 85/11/10 -> 88/11/7 (counted lights; not claimed - knob-lit). What stays OUT with every knob in: raw Li7, DES lensing, and U42's derived flavour (masses, nu split, PMNS).
+Hints the knobs give (not claims): M_N3 ~ 1e13 GeV sits at the mirror's PS scale (7.7e12); the up-type radiative power q ~ 1.10 is close to Vol^-1, down-type 0.65 close to Vol^-2/3 (= 1/tau_b) - the two natural LVS suppressions.
+Teething fixes found by turning knobs: board dials leaked between candidates/pulses (the mirror inherited one-host's hypercharge lens) - every spin now restarts from the board's own values; mirror na list gains U53:hypercharge_D7.
+Loop split into a FAST track (knots, knob+dial breath, gates, gap map, teething, push) and a SLOW track (controls, compass, both-SN song fits).

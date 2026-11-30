@@ -1,0 +1,105 @@
+"""C158 AUTO: the wheel runs itself. Gates open and close when their conditions are met - nobody presses anything.
+Loop: fingerprint every input (code, config, registry, locks, data). When anything changes:
+  breathe every open dial (pulse first, both ways)  ->  scanner (cups)  ->  gates (7 checks per lens)  ->  gap map
+  (closed gates close their items; closed goalposts open their prepared cups)  ->  equation write-up  ->  mirror to repo, commit, push.
+Each turn's event list (gates that closed / opened, lights that flipped, dials off their best island) goes to cloud_runs/AUTO_LOG.md.
+python auto.py [--once] [--every SECONDS]"""
+import os, sys, json, time, hashlib, glob, subprocess, shutil
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+REPO = '/home/claude/dannyeldridge54/aegis'; W = os.path.join(REPO, 'cubemind_jobs', 'wheels')
+WATCH = ['*.py', 'wheel_config.json', 'data_registry.json', 'goalposts.json']
+def fingerprint():
+    h = hashlib.sha256()
+    for pat in WATCH:
+        for f in sorted(glob.glob(os.path.join(HERE, pat))):
+            if os.path.basename(f) in ('auto.py',): continue
+            h.update(f.encode()); h.update(open(f, 'rb').read())
+    for f in sorted(glob.glob(os.path.join(REPO, 'field_tests', 'rules', 'PREREG_C1[5-9]*.md'))): h.update(open(f, 'rb').read())
+    return h.hexdigest()[:16]
+def sh(*cmd, t=7200): return subprocess.run(list(cmd), cwd=HERE, capture_output=True, text=True, timeout=t)
+def snapshot(c):
+    g = json.load(open(os.path.join(HERE, f'gates_{c}.json'))) if os.path.exists(os.path.join(HERE, f'gates_{c}.json')) else {}
+    return {k: (v['gate'], v['light']) for k, v in g.items()}
+def subfp(files):
+    h = hashlib.sha256()
+    for f in files: h.update(open(os.path.join(HERE, f), 'rb').read()) if os.path.exists(os.path.join(HERE, f)) else None
+    return h.hexdigest()[:16]
+STATE = os.path.join(HERE, 'cloud_runs', 'AUTO_STATE.json')
+def slow_stages(ev):
+    """C158: the slow wheels run only when their own inputs changed: controls (every module), compass (master dials), song (cosmology fits on BOTH SN sets)"""
+    st = json.load(open(STATE)) if os.path.exists(STATE) else {}
+    stages = {
+      'controls': (['controls.py', 'boltz.py', 'song.py', 'breath.py', 'field.py', 'darkmirror.py', 'adgen.py', 'data_registry.json'], [['python', 'controls.py']]),
+      'compass': (['field.py', 'wheel_config.json', 'live_board.py', 'breath.py', 'data_registry.json', 'compass_field.py'], [['python', 'compass_field.py', 'quiver_onehost', '2'], ['python', 'compass_field.py', 'quiver_mirror', '2']]),
+      'song': (['song.py', 'thread.py', 'boltz.py', 'data_registry.json'], [['python', 'song.py', 'fits'], ['env', 'SONG_SN=desy5', 'python', 'song.py', 'fits']]),
+    }
+    for name, (files, cmds) in stages.items():
+        fp = subfp(files)
+        if st.get(name) == fp: continue
+        ok = True
+        for cmd in cmds:
+            r = sh(*cmd)
+            if r.returncode: ok = False; ev.append(f'STAGE {name} FAILED: {" ".join(cmd)} :: {r.stderr[-300:]}')
+        if name == 'controls':
+            try:
+                C = json.load(open(os.path.join(HERE, 'cloud_runs', 'C135_controls.json'))); bad = [k for k, v in C.items() if not v.get('PASS')]
+                ev.append(f'controls: {len(C) - len(bad)}/{len(C)} PASS' + (f' - FAILING {bad}: no verdict from these modules until fixed' if bad else ''))
+            except Exception as e: ev.append(f'controls unreadable: {e}')
+        if name == 'song':
+            try:   # C157 verdict, by the locked rule
+                P = json.load(open(os.path.join(HERE, 'cloud_runs', 'C132_song.json'))); Dd = json.load(open(os.path.join(HERE, 'cloud_runs', 'C157_song_desy5.json')))
+                z = lambda R: abs(R['fits']['w0waCDM']['best']['w0'] + 1)/R['fits']['w0waCDM']['err']['w0']
+                dchi = lambda R: R['fits']['LCDM']['chi2'] - R['fits']['w0waCDM']['chi2']
+                v = 'SN-ROBUST' if abs(z(P) - z(Dd)) < 1 else 'SN-DEPENDENT'
+                ev.append(f"C157 SN swap: Pantheon+ w0 {P['fits']['w0waCDM']['best']['w0']:+.3f} ({z(P):.1f} sigma from -1, dchi2 {dchi(P):.1f}); DES-Dovekie w0 {Dd['fits']['w0waCDM']['best']['w0']:+.3f} ({z(Dd):.1f} sigma, dchi2 {dchi(Dd):.1f}) -> {v}")
+            except Exception as e: ev.append(f'C157 verdict not readable: {e}')
+        if ok: st[name] = fp
+    json.dump(st, open(STATE, 'w'), indent=1)
+def turn():
+    import breathe_all as BA
+    cands = BA.live_cands(); ev = []
+    if '--fast' not in sys.argv: slow_stages(ev)
+    for c in cands: sh('python', 'knots.py', c)   # C161: every underived piece measured from data as a knot (feeds the knob breath)
+    before = {c: snapshot(c) for c in cands}
+    for c in cands:
+        res, off = BA.run(c)
+        for cmd in (['python', 'scanner.py', c], ['python', 'gates.py', c], ['python', 'gapmap.py', c]): sh(*cmd)
+        after = snapshot(c)
+        for k, (gate, light) in after.items():
+            g0, l0 = before[c].get(k, (None, None))
+            if g0 != gate: ev.append(f'{c} gate {k}: {g0} -> {gate}')
+            if l0 and l0 != light: ev.append(f'{c} light {k}: {l0} -> {light}')
+        closed = sum(1 for v in after.values() if v[0] == 'CLOSED'); ev.append(f'{c}: {closed}/{len(after)} gates closed; dials off their best island: {off or "none"}')
+    sh('python', 'equation.py', 'quiver_onehost', t=1800); sh('python', 'equation.py', 'quiver_mirror', t=1800)
+    stamp = time.strftime('%Y-%m-%d %H:%M')
+    open(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), 'a').write(f'\n## AUTO turn {stamp}\n' + '\n'.join('- ' + e for e in ev) + '\n')
+    for f in glob.glob(os.path.join(HERE, '*.py')) + [os.path.join(HERE, x) for x in ('wheel_config.json', 'data_registry.json', 'goalposts.json')] + glob.glob(os.path.join(HERE, 'gates_quiver_*.json')) + glob.glob(os.path.join(HERE, 'gapmap_quiver_*.json')):
+        if '_pre_' not in f and os.path.basename(f) not in set(json.load(open(os.path.join(HERE, 'wheel_config.json'))).get('out_of_scope_files', [])): shutil.copy(f, W)
+    for f in glob.glob(os.path.join(HERE, 'cloud_runs', 'C158_*')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'KNOTS_*.json')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'SCAN_quiver_*.json')) + [os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md')]: shutil.copy(f, os.path.join(W, 'cloud_runs'))
+    for f in glob.glob(os.path.join(HERE, 'UFE_DERIVATION_*.md')): shutil.copy(f, os.path.join(REPO, 'theory'))
+    r = sh('python', 'teeth.py', t=3600)
+    fails = [l for l in r.stdout.splitlines() if ' FAIL ' in l]
+    ev.append('TEETH: all PASS' if not fails and r.returncode == 0 else 'TEETH FAIL (verdicts held until fixed): ' + ' | '.join(fails[:6]) + (r.stderr[-200:] if r.returncode else ''))
+    open(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), 'a').write('- ' + ev[-1] + '\n'); shutil.copy(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), os.path.join(W, 'cloud_runs')); shutil.copy(os.path.join(HERE, 'cloud_runs', 'TEETH.json'), os.path.join(W, 'cloud_runs'))
+    msg = f'AUTO turn {stamp}: ' + '; '.join(e for e in ev if 'gates closed' in e) + '\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_014Gbsth7Kn7cRs6vXUNydr4'
+    subprocess.run(['git', 'add', '-A', 'cubemind_jobs/wheels', 'theory', 'field_tests/rules'], cwd=REPO); subprocess.run(['git', 'commit', '-qm', msg], cwd=REPO)
+    subprocess.run(['git', 'push', '-q', 'origin', 'cloud-C58-C60'], cwd=REPO)
+    print(f'AUTO turn {stamp}', *ev, sep='\n  ', flush=True)
+if __name__ == '__main__' and '--slow' in sys.argv:   # C161: the slow wheels (controls, compass, song) turn on their own track so fast turns are never held up
+    every = int(sys.argv[sys.argv.index('--every') + 1]) if '--every' in sys.argv else 300
+    while True:
+        ev = []; slow_stages(ev)
+        if ev:
+            open(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), 'a').write(f"\n## SLOW track {time.strftime('%Y-%m-%d %H:%M')}\n" + '\n'.join('- ' + e for e in ev) + '\n'); print('SLOW', *ev, sep='\n  ', flush=True)
+        time.sleep(every)
+if __name__ == '__main__':
+    every = int(sys.argv[sys.argv.index('--every') + 1]) if '--every' in sys.argv else 120
+    last = None
+    while True:
+        fp = fingerprint()
+        if fp != last:
+            try: turn()
+            except Exception as e: print('AUTO turn failed:', type(e).__name__, e, flush=True)
+            last = fingerprint()
+        if '--once' in sys.argv: break
+        time.sleep(every)

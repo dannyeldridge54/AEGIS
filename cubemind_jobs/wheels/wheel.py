@@ -47,7 +47,8 @@ def _board():
 def _lights(g, dials):
     NAME = {0.0: 'IN', 1.0: 'EDGE', 2.0: 'OUT'}; B = g['B']; cwd = os.getcwd(); os.chdir(REPO)
     try:
-        B.set(**dials); o = B.spin()['outputs']
+        if not hasattr(B, '_values0'): B._values0 = dict(B.values)   # C161 teething: the board's own starting values
+        B.values = dict(B._values0); B.set(**dials); o = B.spin()['outputs']   # no dial leaks from one candidate (or pulse) into the next
     finally: os.chdir(cwd)
     return {f'{n.split()[0]}:{k[6:]}': NAME[x] for n, d in o.items() for k, x in d.items() if k.startswith('light_')}, o
 
@@ -56,7 +57,8 @@ def _dials(g, cand):
     if cand: D0.update(CFG['candidates'][cand]['dials'])
     return D0
 
-def _count(L): return {k: sum(v == k for v in L.values()) for k in ('IN', 'EDGE', 'OUT')}
+def _count(L):   # C161: knob units are turned, not counted
+    ku = tuple(u + ':' for u in CFG.get('knob_units', [])); return {k: sum(v == k for kk, v in L.items() if not kk.startswith(ku)) for k in ('IN', 'EDGE', 'OUT')}
 
 def status():
     import fold_wheel as fw

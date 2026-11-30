@@ -1,0 +1,290 @@
+{
+ "flavour_eps_up": {
+  "kind": "data",
+  "target": 0.0036814891416752844,
+  "band": [
+   0.003489822054397747,
+   0.003873156228952822
+  ],
+  "ties": [
+   "U42:up_masses",
+   "yt_hi"
+  ],
+  "what": "second/third family Yukawa ratio in the up sector = Phi/Lambda at the dP point",
+  "goalpost": "G48"
+ },
+ "flavour_rad_power_up": {
+  "kind": "data",
+  "target": 1.0652821934277064,
+  "band": [
+   1.0594189088525336,
+   1.071145478002879
+  ],
+  "ties": [
+   "U42:up_masses",
+   "Vol"
+  ],
+  "what": "lightest up mass from bulk loops, m1/m3 = Vol^-q (Vol = 6.65e+04)",
+  "goalpost": "G48"
+ },
+ "flavour_eps_down": {
+  "kind": "data",
+  "target": 0.01877300613496933,
+  "band": [
+   0.017973829326911408,
+   0.01957218294302725
+  ],
+  "ties": [
+   "U42:down_masses",
+   "yt_hi"
+  ],
+  "what": "second/third family Yukawa ratio in the down sector = Phi/Lambda at the dP point",
+  "goalpost": "G48"
+ },
+ "flavour_rad_power_down": {
+  "kind": "data",
+  "target": 0.6271341864077531,
+  "band": [
+   0.6233219683525961,
+   0.6309464044629101
+  ],
+  "ties": [
+   "U42:down_masses",
+   "Vol"
+  ],
+  "what": "lightest down mass from bulk loops, m1/m3 = Vol^-q (Vol = 6.65e+04)",
+  "goalpost": "G48"
+ },
+ "flavour_eps_lepton": {
+  "kind": "data",
+  "target": 0.058870373724566806,
+  "band": [
+   0.0588367339125931,
+   0.05890401353654051
+  ],
+  "ties": [
+   "U42:lepton_masses",
+   "yt_hi"
+  ],
+  "what": "second/third family Yukawa ratio in the lepton sector = Phi/Lambda at the dP point",
+  "goalpost": "G48"
+ },
+ "flavour_rad_power_lepton": {
+  "kind": "data",
+  "target": 0.7368226346062797,
+  "band": [
+   0.7367709184597291,
+   0.7368743507528304
+  ],
+  "ties": [
+   "U42:lepton_masses",
+   "Vol"
+  ],
+  "what": "lightest lepton mass from bulk loops, m1/m3 = Vol^-q (Vol = 6.65e+04)",
+  "goalpost": "G48"
+ },
+ "inflaton_branching_dark": {
+  "kind": "data",
+  "target": 0.008731347596279334,
+  "band": [
+   0.0,
+   0.008731347596279334
+  ],
+  "ties": [
+   "xi_D",
+   "U48:extra_radiation",
+   "U24:Neff",
+   "T_rh"
+  ],
+  "what": "Gamma_dark / Gamma_visible at reheating (where the inflaton sits between the two dP3 points)",
+  "goalpost": "G27"
+ },
+ "heavy_partner_m3": {
+  "kind": "data",
+  "target": 5999751920803.212,
+  "band": [
+   5970155670207.3,
+   6029348171399.123
+  ],
+  "ties": [
+   "U40:nu_osc_scale",
+   "U42:nu_split",
+   "mu_S"
+  ],
+  "what": "inverse-seesaw heavy partner of m3 (y = 0.78, mu = 9.83e+10 GeV): a D7 or 3-7 mass scale to derive",
+  "goalpost": "G49"
+ },
+ "heavy_partner_m2": {
+  "kind": "data",
+  "target": 14469865412067.305,
+  "band": [
+   14286335743956.97,
+   14653395080177.637
+  ],
+  "ties": [
+   "U40:nu_osc_scale",
+   "U42:nu_split",
+   "mu_S"
+  ],
+  "what": "inverse-seesaw heavy partner of m2 (y = 0.78, mu = 9.83e+10 GeV): a D7 or 3-7 mass scale to derive",
+  "goalpost": "G49"
+ },
+ "AD_CP_phase": {
+  "kind": "data",
+  "target": 0.9557156791892374,
+  "band": [
+   0.9557156791892374,
+   1.0
+  ],
+  "ties": [
+   "U36:matter_asymmetry",
+   "T_rh",
+   "mnu1_pred_eV"
+  ],
+  "what": "effective CP phase of the L Hu1 Affleck-Dine field (>= this value gives eta_B)",
+  "goalpost": "G24"
+ },
+ "dial_W0": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   7.333827203846673,
+   11.362809919299389
+  ],
+  "ties": [
+   "U40:nu_inverse",
+   "U40:nu_osc_scale"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial W0: the band the whole field allows",
+  "pinned": true
+ },
+ "dial_g_s": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   0.10385692941490171,
+   0.13114153881679128
+  ],
+  "ties": [
+   "U36:matter_asymmetry",
+   "U40:nu_osc_scale"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial g_s: the band the whole field allows",
+  "pinned": true
+ },
+ "dial_p": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   0.6324906400877498,
+   0.75
+  ],
+  "ties": [
+   "U13:stability",
+   "U38:soft_scale",
+   "U39:r_prediction"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial p: the band the whole field allows",
+  "pinned": true
+ },
+ "dial_mu_ratio": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   0.3,
+   3.0000000000000004
+  ],
+  "ties": [],
+  "role": "master",
+  "what": "chosen/assumed dial mu_ratio: the band the whole field allows",
+  "pinned": false
+ },
+ "dial_xi_D": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   0.001,
+   0.3390661063224878
+  ],
+  "ties": [
+   "U48:extra_radiation"
+  ],
+  "role": "master",
+  "what": "chosen/assumed dial xi_D: the band the whole field allows",
+  "pinned": false
+ },
+ "dial_lamHD": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1e-09,
+   0.01
+  ],
+  "ties": [],
+  "role": "master",
+  "what": "chosen/assumed dial lamHD: the band the whole field allows",
+  "pinned": false
+ },
+ "dial_thread_amp": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1e-06,
+   0.09174412332604175
+  ],
+  "ties": [
+   "U32:EP",
+   "U32:alpha_drift",
+   "U46:alpha_drift"
+  ],
+  "role": "master",
+  "what": "chosen/assumed dial thread_amp: the band the whole field allows",
+  "pinned": false
+ },
+ "dial_dark_mismatch": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1e-14,
+   1.0
+  ],
+  "ties": [],
+  "role": "assumption",
+  "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",
+  "pinned": false
+ },
+ "dial_theta2_D": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1e-25,
+   3.608208843997362e-20
+  ],
+  "ties": [
+   "U48:lace_neutrino"
+  ],
+  "role": "master",
+  "what": "chosen/assumed dial theta2_D: the band the whole field allows",
+  "pinned": false
+ },
+ "dial_r": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   4.641588833612779e-06,
+   0.00010746078283213174
+  ],
+  "ties": [
+   "U28:monopoles",
+   "U32:monopole_flux",
+   "U36:matter_asymmetry",
+   "U40:mono_r"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial r: the band the whole field allows",
+  "pinned": true
+ }
+}

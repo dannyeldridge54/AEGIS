@@ -43,7 +43,8 @@ def cups(cand):
     reads = {}
     for u, (ins, outs) in io.items():
         for i in ins: reads.setdefault(i, set()).add(u)
-    unknown = {k: r for k, r in where.items() if not k.startswith('master:') and r in ('master', 'assumption', 'inherited', 'target') and reads.get(k, set()) & app}
+    unknown = {k: r for k, r in where.items() if not k.startswith('master:') and r in ('master', 'assumption', 'inherited', 'target', 'knob') and reads.get(k, set()) & app}
+    for k in WH.CFG.get('knob_boxes', {}): unknown[k] = 'knob'   # C161: every knob is a cup
     for k in F['master']:
         if k in MASTER_STRINGS and F['master'].get(k) is not None and k not in F.get('locked', {}): unknown[k] = WH.CFG.get('dial_roles', {}).get(k, {}).get('role', 'master') if WH.CFG.get('dial_roles', {}).get(k, {}).get('role') in ('assumption', 'inherited') else 'master'   # C156: assumption masters feeding strings keep their role
     open_lenses = {k: v for k, v in L.items() if v != 'IN'}
@@ -60,7 +61,7 @@ def cups(cand):
     uncaught = [k for k in R if caught(k) is None and k not in retired]; hardcoded = [k for k in R if caught(k) == 'hard-coded copy']
     # strings no lens reads
     der = FD.strings(F['master'], FD._SRC[cand], F['source']['type'])
-    unread = [k for k in der if not reads.get(k, set()) & app]
+    unread = [k for k in der if not reads.get(k, set()) & app and k not in WH.CFG.get('reported_strings', [])]   # C160: reported strings are shown in the write-up
     floating = [u for u in app if io[u][0] and all(where.get(i) in ('assumption', 'inherited') for i in io[u][0])]
     placed = {u for us in lanes.values() for u in us}; unplaced = sorted(u for u in io if u not in placed)
     return dict(unknown=unknown, open_lenses=open_lenses, uncaught_data=uncaught, hardcoded_data=hardcoded, unread_strings=unread, floating_lenses=sorted(floating), unplaced_units=unplaced)
@@ -71,7 +72,7 @@ def sweep_in(cand):
         out.append(dict(lane=lane, counts=WH._count(sub), new_OUT=[k for k, v in sub.items() if v == 'OUT' and k.split(':')[0] in us]))
     return out
 def _set(cand, k, v):
-    try: return spin(cand, over={k: v}) if k in MASTER_STRINGS else spin(cand, force={k: v})
+    try: return spin(cand, over={k: v}) if (k in MASTER_STRINGS or k.startswith('knob_')) else spin(cand, force={k: v})
     except Exception as e:      # the pulse left a wheel's domain: record it as a wall, not a crash of the scan
         return {'CRASH:' + type(e).__name__: 'OUT'}, {}, {}, {}, None, None
 def sonar(cand, k):

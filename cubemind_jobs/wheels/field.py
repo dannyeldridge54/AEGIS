@@ -99,7 +99,17 @@ def strings(master, src, branch):
         _R = json.load(open(os.path.join(HERE, 'data_registry.json'))); _a2 = _R['alpha2_inv_MZ'][0]; _a3 = 1/_R['alpha_s'][0]   # C151: anchors from the registry
         a2_ = _a2 - (-19/6)*t1_ - 1*t2_; a3_ = _a3 - (-7)*t1_ - (-3)*t2_; aG_ = (a2_ + a3_)/2
         aY_MZ = 1.123*aG_ + (3/5)*(33/5)*t2_ + (3/5)*(41/10)*t1_
+        if master.get('knob_tauY') is not None: aY_MZ += 2*0.25*master['knob_tauY']   # C161 knob: D7 U(1) on a spare cycle, c = 1/2: k_Y aG -> k_Y aG + 2 c^2 tau
         d['sin2w_pred'] = (1/aY_MZ)/((1/aY_MZ) + 1/_a2); d['a23_split'] = abs(a2_ - a3_)/aG_; d['alpha_G_inv'] = aG_
+        # C159 (PREREG_C159_HYPERCHARGE_D7): weight still needed, and whether one D7 U(1) on an available cycle supplies it with an allowed coefficient c
+        from scipy.optimize import brentq as _bq
+        _sw = _R['sin2w_MZ'][0]; _run = (3/5)*(33/5)*t2_ + (3/5)*(41/10)*t1_
+        _kn = _bq(lambda k: (1/(k*aG_ + _run))/((1/(k*aG_ + _run)) + 1/_a2) - _sw, 0.01, 20); d['kY_needed'] = _kn
+        _need = (_kn - 1.123)*aG_/2; _cyc = dict(tau_s=ts_, tau_b=Vol_**(2/3), **({'knob_tauY': master['knob_tauY']} if master.get('knob_tauY') else {})); best_ = (9.9, None)   # C161: a knob cycle joins the available cycles while turned
+        for _c in (1/6, 1/3, 1/2, 2/3, 1.0, 1.5):
+            for _nm, _t in _cyc.items():
+                _dev = abs(_c**2*_t/_need - 1); best_ = min(best_, (_dev, f'c={_c:.3g} on {_nm}'))
+        d['hyperD7_dev'] = best_[0]; d['hyperD7_best'] = best_[1]; d['tauY_needed_c1'] = _need
     elif branch == 'quiver':
         u = running_unify(); d['ps_coupling_match'] = 1.0 if u['unif_resid'] < 0.5 else 0.0; d.update(M_s_in=u['M_s'], M_PS=u['M_PS'], alpha_G_inv=u['alpha_inv'], d_a4_aL=u['unif_resid'], Vol=(MP/u['M_s'])**2)
     else: d.update(Vol=master['Vol'], M_s_in=MP/math.sqrt(master['Vol']), M_PS=master.get('M_PS', 6.55e12))
@@ -169,6 +179,17 @@ def strings(master, src, branch):
         if not master.get('nu1_cubic_Ms', 1.0): _a['valid'] = False   # C156 assumptions A1+A2 as one assumption dial (1 = adopted)
         d['rotation_mechanism'] = 1.0 if _a['valid'] else 0.0; d['mnu1_AD_max_eV'] = _a['m_nu1_max_eV']
     except Exception: pass
+    # C161 knobs (default off): the dark share at reheating sets xi_D; the nu_3 partner sets m3; the AD CP phase
+    if master.get('knob_branch') is not None:
+        import darkmirror as DM2_; d['xi_D'] = DM2_.dark_radiation(master.get('vD_ratio') or d.get('vD_ratio') or 1e4, master['knob_branch'])['xi_today']
+    if master.get('knob_MN3') is not None:
+        _y = math.sqrt(8*math.pi/d['alpha_G_inv']) if d.get('alpha_G_inv') == d.get('alpha_G_inv') and d.get('alpha_G_inv') else 0.8
+        d['nu_m3_knob'] = (_y*174)**2*(d['m32']/math.sqrt(Vol))/master['knob_MN3']**2*1e9
+    if master.get('knob_cpAD') is not None and d.get('AD_delta_needed') is not None:
+        d['rotation_mechanism'] = 1.0 if d['AD_delta_needed'] <= master['knob_cpAD'] and master.get('nu1_cubic_Ms', 1.0) else 0.0
+    for s_ in ('up', 'down', 'lepton'):
+        d[f'knob_eps_{s_}'] = master.get(f'knob_eps_{s_}') or 0.0; d[f'knob_q_{s_}'] = master.get(f'knob_q_{s_}') or 0.0   # 0 = off (the memory layer stores floats)
+    d.setdefault('nu_m3_knob', 0.0)
     # provenance threads
     d['W0_explicit'] = 1.0 if master.get('W0_from') == 'flux' else 0.0
     d['dN_base'] = 0.0 if src.get('psi_massive', 1.0) >= 0.5 else 0.134
