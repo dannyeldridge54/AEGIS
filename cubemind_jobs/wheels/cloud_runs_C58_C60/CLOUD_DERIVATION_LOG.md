@@ -1274,3 +1274,5 @@ G56 quiver_onehost: SM-like quiver at the dP3 point of a723d5aa1c7b:x2 (C122/C13
  New OUTs vs quiver_mirror: neutrino oscillation scale (inverse seesaw re-scaled by M_s) and wino (soft spectrum) - both are prepared cups of G56.
 Compass guarded: a pulse that crashes a wheel is a wall (the SERAPIS N* engine throws a math-domain error at some pulses - logged as a gap).
 Map: G50, G54, G55, G56 closed; G51 working.
+C147 (wiring): live_board.py parsed ANY command-line argument containing '=' as a dial (it leaked in from calc/gapmap arguments). Now only its own command line
+sets dials. Earlier calc runs used overrides that are not board dials (unaffected). gapmap: prepared cups of closed goalposts become live items (G56 opened 5).

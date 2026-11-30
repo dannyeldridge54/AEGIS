@@ -31,7 +31,7 @@ DIALS = {
  'dD_nu': (1.0, 'C125 dark neutrino dilation (1 = exact mirror)'), 'xi_D': (0.2, 'C119 dark/visible temperature'), 'dD_p': (1.0, 'C119 dark proton dilation'), 'dD_e': (10.0, 'C119 dark electron dilation'), 'dD_a': (1.0, 'C119 dark alpha dilation'), 'kappa_D': (5.36, 'C119 dark asymmetry (gravity-matched)'), 'eps_D': (1e-12, 'C119 photon lace'), 'lamHD': (1e-3, 'C119 Higgs lace'), 'theta2_D': (1e-6, 'C119 neutrino lace'), 'W0_m': (10.0, 'C116: master W0 thread'), 'gs_m': (0.38, 'C116: master g_s thread'), 'fermion_model': (2.0, 'C114: Yukawa structure on the fermion wheel (1 quiver LO, 2 + LS cubic, 3 + q-deformation)'), 'yt_hi': (0.55, 'top Yukawa between M_S and M_X (leading log)'),
  'rigid_divisor': (1.0, 'C16/C20: rigid divisors off the O7 on d2b3'), 'dP_available': (1.0, 'C48/C50: P2 pairs at the 8 Z5 points of d7141 (sigma-swapped; D7 condensate)'),
 }
-for a in sys.argv[1:]:
+for a in (sys.argv[1:] if os.path.basename(sys.argv[0]) == 'live_board.py' else []):   # C147: only the board's own command line sets dials (another script's args leaked in)
     if a.startswith('--set'): continue
     if '=' in a: k, v = a.split('='); DIALS[k] = (float(v), 'set on the command line')
 

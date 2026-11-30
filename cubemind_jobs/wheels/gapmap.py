@@ -31,6 +31,13 @@ def build(cand='quiver_mirror'):
     for key, prev in old.get('items', {}).items():
         if key not in items and prev.get('status') != 'closed': items[key] = dict(prev, status='closed', note=(prev.get('note', '') + ' | closed by the wheel ' + time.strftime('%Y-%m-%d %H:%M')).strip(' |'))
         elif key not in items: items[key] = prev
+    # prepared cups of closed goalposts become live items (the gaps that closing them opened)
+    for key, v in list(items.items()):
+        gp = v.get('goalpost') or (old.get('items', {}).get(key, {}).get('goalpost'))
+        if v.get('status') == 'closed' and gp in PREPARED:
+            for cup in PREPARED[gp]:
+                ck = f'[{gp} opened] {cup}'
+                if ck not in items: items[ck] = dict(source='prepared cup', kind='derivation', closes=cup, goalpost=None, status=old.get('items', {}).get(ck, {}).get('status', 'open'), note=f'opened when {gp} closed', prepared=[])
     m = dict(candidate=cand, t=time.strftime('%Y-%m-%d %H:%M'), items=items); json.dump(m, open(fn, 'w'), indent=1); return m
 def set_status(cand, key_or_id, status, note=''):
     fn = os.path.join(HERE, f'gapmap_{cand}.json'); m = json.load(open(fn))
