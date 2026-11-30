@@ -29259,3 +29259,13 @@ Next ticks:
 - refine RH8 (grid halving as its compass);
 - sweep tau along rho -> i and up the axis to T = 60: where does count(on line) fall below the RH5 count (zeros leaving the line)?
 - geometry sweep vs the 773 shapes.
+
+## D2630 (RH R1 lens) — zeta zero spacings: PASS, compass TRIANGULATED on GUE
+- Data: the first 2000 zeros (t up to 2515.3), unfolded.
+- Log-likelihood per spacing: GUE -0.448, GOE -0.531, Poisson -1.000.
+- KS: GUE 0.041, GOE 0.109, Poisson 0.316.
+- Small gaps (s < 0.25): 0.80% vs Poisson controls >= 20.3% (1st percentile).
+- Compass: all three vectors pick GUE.
+- Fractal lens v2: no log-periodicity (p 0.995).
+- Hurst 0.13: strongly anti-persistent. The zeros repel and self-correct (spectral rigidity); a W4 "knee"-type restoring force.
+Known mathematics (Montgomery-Odlyzko), reproduced: this calibrates our lens on the zeros. Not evidence for RH.

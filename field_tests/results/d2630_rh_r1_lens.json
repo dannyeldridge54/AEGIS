@@ -1,0 +1,30 @@
+{
+ "n_zeros": 2000,
+ "t_max": 2515.286482924713,
+ "loglik_per_spacing": {
+  "GUE": -0.4476743171403551,
+  "GOE": -0.5311702753308462,
+  "Poisson": -1.0
+ },
+ "KS": {
+  "GUE": 0.04114856047049789,
+  "GOE": 0.10862536460887115,
+  "Poisson": 0.31609838966774934
+ },
+ "small_frac_lt_0p25": 0.0080040020010005,
+ "poisson_ctrl_p1": 0.20259629814907454,
+ "best": "GUE",
+ "verdict": "PASS",
+ "lens": {
+  "log_periodic": {
+   "period_in_ln_x": 0.3166834306041833,
+   "lambda_ratio": 1.3725679901220884,
+   "peak_power_share": 0.03012404216545023,
+   "p_value": 0.995,
+   "verdict": "none"
+  },
+  "hurst": 0.13201332004178876
+ },
+ "seconds": 302.38436007499695,
+ "lock": "PREREG_D2630_RH_R1_LENS"
+}
