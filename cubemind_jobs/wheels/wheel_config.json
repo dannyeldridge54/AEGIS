@@ -43,7 +43,8 @@
     "MR_mechanism": "C101: E3 charges under U(1)_A are multiples of N_A = 4 (BCW); nu_R nu_R carries -2 -> forbidden. D7: I(E,A) = -2, D17: +3. Inverse seesaw with portal singlets = derive-next.",
     "phases": "C101: all six leading folds have a single fine regular star triangulation (no flops) -> phase dial closed for them.",
     "cycle": "C101: nested cycle leveled in 1 turn; Vol ~ 1e2 flip breaks the inflation engine (C = chi/(4(2pi)^3 Vol) leaves its domain)."
-   }
+   },
+   "superseded_by": "quiver_mirror"
   },
   "fold45_fibre": {
    "fold": "w1-3-6-13-22d45:x4",
@@ -96,7 +97,8 @@
     "cycle": "C101: nested cycle leveled in 1 turn; Vol ~ 1e2 flip breaks the inflation engine (C = chi/(4(2pi)^3 Vol) leaves its domain)."
    },
    "note": "fold 45 with the C105 fibre-inflation anchor: volume from the particle side (D-term slice reach 108 at tau_B 40.8); chi dial set so the legacy thread unit (U4) keeps its rest C - U4 lights belong to the thread branch, U37 to the fibre branch",
-   "derive": "fibre_m32"
+   "derive": "fibre_m32",
+   "superseded_by": "quiver_mirror"
   },
   "quiverZ3_PS": {
    "fold": "local C^3/Z3, n=(4,2,2), u^2=(0,2,2), u^3=(0,4,4)",
@@ -129,7 +131,8 @@
     "M_s_in": 1e+16,
     "quiver_singlets": 1.0
    },
-   "note": "chi dial = the chi_eff the global CY must supply so that n_s (thread branch, C fixed) holds at Vol 5.9e4; higgs_parity 1 = bidoublets exist in the 33 sector (3 pairs); soft exponents set to the cited strong-sequestering value p = 1 (0906.3297) for both gauginos and scalars (not 2)"
+   "note": "chi dial = the chi_eff the global CY must supply so that n_s (thread branch, C fixed) holds at Vol 5.9e4; higgs_parity 1 = bidoublets exist in the 33 sector (3 pairs); soft exponents set to the cited strong-sequestering value p = 1 (0906.3297) for both gauginos and scalars (not 2)",
+   "superseded_by": "quiver_mirror"
   },
   "quiverZ3_host": {
    "fold": "adf9c88ce30c (P(5, 20, 3, 4, 8)[40]) O7 x1: Z3 point = invariant shrinkable P^2 D5 (Vol/tau^1.5 up to 4e17), LVS cycle D6 (dP8), room 264",
@@ -167,7 +170,8 @@
     "room_left": 252.0,
     "bulk_min": 11.31
    },
-   "note": "quiver on its global host; chi_eff 72 (n_s needs ~69 at Vol 5.9e4: inside the 20% resonance radius); D7 cost of the quiver taken as 12 units (estimate)"
+   "note": "quiver on its global host; chi_eff 72 (n_s needs ~69 at Vol 5.9e4: inside the 20% resonance radius); D7 cost of the quiver taken as 12 units (estimate)",
+   "superseded_by": "quiver_mirror"
   },
   "quiver_field": {
    "model": "D3 Pati-Salam at C^3/Z_3 on host adf9c88ce30c (field mirror)",

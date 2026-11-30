@@ -1224,3 +1224,10 @@ compass -> gap register, one report (cloud_runs/RUN_<date>_<cand>.json). First q
 New calculators feeding the strings: T_rh derived from the inflaton decay (D1637/D1641: m = 0.866 H_inf, Gamma = kappa m^3/(8 pi M_P^2), kappa assumption = 1):
 T_rh = 1.86e7 GeV at the settled r 4.9e-6 (H_inf 5.5e11) - T_rh leaves the free-choice list (kappa joins the assumption list). U40 gains an oscillation-scale light
 (m3 vs sqrt(dm31^2), 10%/30%): IN (m3 0.0486 vs 0.0503). New gap: reheating uses the SERAPIS inflaton, whose own r ~ 5e-4 conflicts with r <= 4.9e-6 (G42).
+
+## C141 — wiring smoke test (2026-11-30)
+Every wheel mode run once: field, calc, breath observer, chronometer, dpquiver, dimer, thread, controls, gaps, live, particles, fermion control - all exit 0.
+Broken and fixed: (1) wheel.py status crashed on field candidates (no hand-set 'dials'): field candidates now spin through the field mirror, superseded ones are
+skipped; (2) a second board instance locked the memory database: one board per process, and the running wheel.py registers itself as module 'wheel' so
+field.py reuses it. status now: E21 PASS, seam all match, registry 94, quiver_mirror 88/14/7. Legacy hand-dialled candidates (fold45, fold45_fibre,
+quiverZ3_PS, quiverZ3_host) marked superseded (kept as history). Repo copy in sync except untracked scratch files.

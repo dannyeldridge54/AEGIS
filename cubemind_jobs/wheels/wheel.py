@@ -27,7 +27,10 @@ REPO = os.environ.get('AEGIS_REPO') or (_up if os.path.isdir(os.path.join(_up, '
 CFG = json.load(open(os.path.join(HERE, 'wheel_config.json')))
 sys.path.insert(0, HERE)
 
+if __name__ == '__main__': sys.modules.setdefault('wheel', sys.modules[__name__])   # C141: field.py's 'import wheel' must reuse this instance
+_BOARD = {}
 def _board():
+    if 'g' in _BOARD: return _BOARD['g']      # C141: one board per process (a second instance locked the memory database)
     # C138: memory keyed to a fingerprint of every data file and lens module the board reads, so a data or code change can never replay a stale result
     import hashlib, glob as _g
     fp = hashlib.sha1()
@@ -39,7 +42,7 @@ def _board():
     cwd = os.getcwd(); os.chdir(REPO)
     g = {'__file__': os.path.join(HERE, 'live_board.py'), '__name__': 'lb'}
     with contextlib.redirect_stdout(io.StringIO()): exec(open(os.path.join(HERE, 'live_board.py')).read(), g)
-    os.chdir(cwd); return g
+    os.chdir(cwd); _BOARD['g'] = g; return g
 
 def _lights(g, dials):
     NAME = {0.0: 'IN', 1.0: 'EDGE', 2.0: 'OUT'}; B = g['B']; cwd = os.getcwd(); os.chdir(REPO)
@@ -63,6 +66,11 @@ def status():
     R = json.load(open(os.path.join(HERE, 'data_registry.json'))); print('registry:', len(R), 'entries; newest:', sorted(((v[3], k) for k, v in R.items() if isinstance(v, list) and len(v) > 3), reverse=True)[:4])
     g = _board()
     for cand in [None] + list(CFG['candidates']):
+        C_ = CFG['candidates'].get(cand, {}) if cand else {}
+        if C_.get('superseded_by'): continue
+        if C_.get('field'):      # C141: field candidates spin through the field mirror (sources -> strings), not hand-set dials
+            import field as FD_; L = FD_.spin_field(cand, quiet=True)['L']; print(f"field {cand}: {_count(L)}  OUT: {[k for k, v in L.items() if v == 'OUT']}"); continue
+        if cand and 'dials' not in C_: continue
         L, _ = _lights(g, _dials(g, cand)); print(f"board {cand or 'at rest'}: {_count(L)}  OUT: {[k for k, v in L.items() if v == 'OUT']}")
 
 def board(cand=None):
