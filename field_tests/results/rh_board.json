@@ -1,0 +1,83 @@
+{
+ "switches": {
+  "structure": true,
+  "scaling": true,
+  "units": true,
+  "numbers": true,
+  "auto_strings": true,
+  "as_written": true
+ },
+ "values": {
+  "s": 1.5,
+  "Z": 2.612375348685488,
+  "L": 0.7039682448687332,
+  "T": 30.0,
+  "sp": 1.0,
+  "u": 0.5,
+  "tx": 0.2,
+  "ty": 1.1,
+  "sig": 1.5,
+  "t": 0.0
+ },
+ "frozen": [],
+ "wires": [],
+ "dims": {},
+ "wheels": [
+  {
+   "name": "RH1 knot split",
+   "status": "DERIVED",
+   "note": "E(rho,s) = 6 (sqrt3/2)^s zeta L(chi_-3); D2629",
+   "text": "Eq(E_rho, 6*L*Z*(sqrt(3)/2)**s)",
+   "engine": false
+  },
+  {
+   "name": "RH2 zero count",
+   "status": "DERIVED",
+   "note": "Riemann-von Mangoldt smooth count",
+   "text": "Eq(Nz, T*log(T/((2*E*pi)))/((2*pi)) + 7/8)",
+   "engine": false
+  },
+  {
+   "name": "RH3 GUE spacing",
+   "status": "CONDITIONAL",
+   "note": "Wigner surmise; R1 tests it",
+   "text": "Eq(p, 32*sp**2*exp(-4*sp**2/pi)/(pi**2))",
+   "engine": false
+  },
+  {
+   "name": "RH4 Montgomery pair",
+   "status": "CONDITIONAL",
+   "note": "pair correlation; R2",
+   "text": "Eq(R2, 1 - (sin(pi*u)/((pi*u)))**2)",
+   "engine": false
+  },
+  {
+   "name": "RH5 Epstein N",
+   "status": "OPEN",
+   "note": "zero count of E(tau,s) (leading term, two L-type factors)",
+   "text": "Eq(NE, T*log(T/((2*E*pi)))/pi + 1)",
+   "engine": false
+  },
+  {
+   "name": "RH6 gamma amplification",
+   "status": "DERIVED",
+   "note": "why lattice sums lose digits at height T (D2631)",
+   "text": "Eq(amp, exp(pi*T/2))",
+   "engine": false
+  },
+  {
+   "name": "RH7 Epstein E(tau,s)",
+   "status": "DERIVED",
+   "note": "Chowla-Selberg V2; triangulated with the knot split to 1e-17 (D2631)",
+   "text": null,
+   "engine": true
+  },
+  {
+   "name": "RH8 zeros on the line",
+   "status": "OPEN",
+   "note": "sign changes of the completed Lambda on Re s = 1/2 (R3b)",
+   "text": null,
+   "engine": true
+  }
+ ]
+}

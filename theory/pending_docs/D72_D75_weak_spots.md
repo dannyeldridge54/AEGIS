@@ -29237,3 +29237,25 @@ Next on the board: replace U10's fixed 1.65 wheel by the derived D2626 form (R^4
    8.0397 11.2492 14.1347 15.7046 18.2620 20.4558 21.0220 24.0594 25.0109 26.5779 28.2182 (zeta's own: 14.13, 21.02, 25.01; the rest are L(chi_-3)'s).
  Result hash a72eb5f75ee5.
 Reading: this VERIFIES known mathematics (the identity is classical, the Epstein zeta of the hexagonal lattice; the zeros are known). It shows the v6 vacuum number E(rho,3/2) IS a Dedekind zeta value of Q(sqrt-3), so the UFE sits directly on the Riemann/GRH object. It proves nothing about RH: Clay pays for proofs, not for zeros checked on the line.
+
+## D2631 (RH R3a) — E(tau,s) three ways: FAIL as locked (run 1 and the one rerun)
+- V2 (Chowla-Selberg) and V3 (knot split) agree to 1e-17 everywhere.
+- V1 (lattice/theta) is off by 2e-7 to 8e-7 at t >= 14.
+- DEVIATIONS D2 (cutoff) was the wrong diagnosis: the rerun was unchanged, and raising the precision did not help.
+- Found after the rerun: V1 built Q from tau converted to float (1e-16), and that error is multiplied by 1/|Gamma(s)| ~ e^(pi t/2). Computing Q in mpmath gives 1.2e-10 (diagnostic only, not scored).
+- The FAIL stands; V1's code gets the mpmath fix for future locks. V2 is the working engine.
+
+## D2632 (RH, Potter's Wheel) — the Riemann board: every ladder equation is a wheel (Danny 19:43)
+Wheels on field_tests/results/rh_board.json: RH1 knot split, RH2 zeta zero count, RH3 GUE spacing, RH4 Montgomery pair, RH5 Epstein zero count, RH6 Gamma amplification, plus two engine wheels: RH7 E(tau,s) (V2) and RH8 zeros on the line (sign changes of Lambda).
+Spin:
+- Compass on E(rho,3/2): knot-split wheel 8.892745100397288, Epstein engine 8.89274510039729, v6 8.8927451004 -> TRIANGULATED.
+- RH8, zeros on Re s = 1/2 up to T = 30 (0.05 grid): rho 11 (= the 11 known zeros of zeta x L(chi_-3), D2629); i 13; off-knot 0.2+1.1i 12.
+- RH5 as written (T/pi ln(T/2pi e) + 1 = 6.4) is WRONG: off by a factor of about 2 against 11. The wheel exposed it.
+  The correct count is the sum of the zeta and L counts, about (T/2pi)[ln(T/2pi e) + ln(|D| T/2pi e)] (|D| = 3 gives 10.6 at T = 30). Fix next tick.
+- RH8 at i gives 13 against an expected ~12 (zeta 3 + L(chi_-4) 9): one extra sign change, or a near-double crossing. Check with a finer grid next tick.
+- Tilt: the stiff direction is T alone; Z and L pull together (their product sets E).
+Next ticks:
+- fix RH5;
+- refine RH8 (grid halving as its compass);
+- sweep tau along rho -> i and up the axis to T = 60: where does count(on line) fall below the RH5 count (zeros leaving the line)?
+- geometry sweep vs the 773 shapes.

@@ -1,0 +1,123 @@
+{
+ "spin": {
+  "RH1 knot split": {
+   "E_rho": 8.892745100397288
+  },
+  "RH2 zero count": {
+   "Nz": 3.5646563814970853
+  },
+  "RH3 GUE spacing": {
+   "p": 0.9075892109166814
+  },
+  "RH4 Montgomery pair": {
+   "R2": 0.5947152654306489
+  },
+  "RH5 Epstein N": {
+   "NE": 6.379312762994171
+  },
+  "RH6 gamma amplification": {
+   "amp": 2.921765170159381e+20
+  },
+  "RH7 Epstein E(tau,s)": {
+   "E_re": 8.89274510039729,
+   "E_im": 0.0
+  },
+  "RH8 zeros on the line": {
+   "on_line": 11
+  }
+ },
+ "unspun": {},
+ "links": [
+  [
+   "RH2",
+   "RH5",
+   "T",
+   "shared dial"
+  ],
+  [
+   "RH2",
+   "RH6",
+   "T",
+   "shared dial"
+  ],
+  [
+   "RH2",
+   "RH8",
+   "T",
+   "shared dial"
+  ],
+  [
+   "RH5",
+   "RH6",
+   "T",
+   "shared dial"
+  ],
+  [
+   "RH5",
+   "RH8",
+   "T",
+   "shared dial"
+  ],
+  [
+   "RH6",
+   "RH8",
+   "T",
+   "shared dial"
+  ],
+  [
+   "RH7",
+   "RH8",
+   "tx",
+   "shared dial"
+  ],
+  [
+   "RH7",
+   "RH8",
+   "ty",
+   "shared dial"
+  ]
+ ],
+ "compass_E_rho_3_2": {
+  "V1_knot_split": 8.892745100397288,
+  "V2_epstein_engine": 8.89274510039729,
+  "V3_v6": 8.8927451004
+ },
+ "RH8_rho_T30": {
+  "on_line": 11
+ },
+ "RH8_i_T30": {
+  "on_line": 13
+ },
+ "RH8_offknot_0.2+1.1i_T30": {
+  "on_line": 12
+ },
+ "RH5_count_T30": 6.3793127629941715,
+ "tilt": {
+  "dials": [
+   "L",
+   "T",
+   "Z",
+   "s"
+  ],
+  "singular": [
+   47.16882432887043,
+   1.4305767874403168,
+   0.0
+  ],
+  "directions": [
+   {
+    "T": 1.0
+   },
+   {
+    "L": 0.699,
+    "Z": 0.699,
+    "s": -0.151
+   },
+   {
+    "L": -0.699,
+    "Z": 0.712,
+    "s": 0.062
+   }
+  ]
+ }
+}
