@@ -3299,3 +3299,11 @@ Each bond was scanned with everything else held at the record. The window is whe
 - No dark-atom transfer function can move S8, so the CLASS install was stopped.
 - knob_S8 (2.7%) sets the compromise between DES Y6 (0.789 ± 0.012) and Planck (0.832 ± 0.013); KiDS-Legacy (0.815, arXiv:2503.19441) sits between them.
 - G22 is held by a data tension, not a missing derivation (like G57 for the neutron and G23/G58 for lithium-7).
+
+## C311: walls × forces × senses web (readout, Danny 13:13; 2026-12-01)
+- 56 links from the engine's dependency map: knob → light → force → sense.
+- The walls never touch each other directly. Every crossing runs through the centre dials (W0, g_s, p):
+  - the neutron–proton split, neutrinos, the weak/Higgs sector, electroweak unification, the dark photon and lensing all meet the centre;
+  - dark energy and the data tensions meet only at the nuclei/Λ unit (U44).
+- **Reading:** the centre is the hub. Deriving W0 (the flux solve, G13/G26) would act on every wall at once.
+- The colour-band column is an analogy lens only.
