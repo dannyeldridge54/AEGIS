@@ -76,3 +76,46 @@ def branching_max(r, dN_max):
     from scipy.optimize import brentq
     f = lambda lb: dark_radiation(r, 10**lb)['dNeff'] - dN_max
     return 10**brentq(f, -12, 0) if f(0) > 0 else 1.0
+
+# ---- C180: dark-atom transport cross section (Cline, Liu, Moore, Xue 1311.6468 Eq.10, Table 1) ----
+_CLMX = [(1,.011,.221,.063),(5,.011,.178,.060),(10,.012,.197,.053),(20,.006,.251,.045),(30,.007,.241,.044),(40,.008,.233,.044),
+ (50,.003,.331,.038),(60,.005,.277,.041),(70,.006,.259,.043),(80,.006,.251,.043),(90,.006,.258,.043),(100,.003,.325,.039),
+ (200,.005,.280,.045),(300,.005,.281,.047),(400,.005,.290,.049),(500,.005,.306,.051),(600,.004,.333,.051),(700,.005,.333,.053),
+ (800,.006,.320,.056),(900,.004,.364,.055),(1000,.007,.318,.060),(1500,.006,.398,.062),(2000,.008,.407,.069),(2500,.008,.472,.070),
+ (3000,.003,.697,.062),(3500,.005,.647,.070),(4000,.002,.970,.059),(4500,.002,1.045,.060)]
+def _clmx_coef(R):
+    import math
+    if R <= 1: return _CLMX[0][1:], R < 1
+    if R >= 4500: return _CLMX[-1][1:], R > 4500
+    for (r0,*c0),(r1,*c1) in zip(_CLMX,_CLMX[1:]):
+        if r0 <= R <= r1:
+            t = (math.log(R)-math.log(r0))/(math.log(r1)-math.log(r0)); return tuple(a+(b-a)*t for a,b in zip(c0,c1)), False
+def sidm(r=None, v_kms=30.0, D=None, units='au'):
+    """transport sigma/m in cm^2/g for the field's dark hydrogen at halo velocity v (paper's convention)."""
+    import math
+    D = D or dilations(r)
+    me, mp, alpha = 0.51099895e-3, 0.93827209, 1/137.035999   # GeV
+    meD, mpD, aD = D['d_e']*me, D['d_p']*mp, D['d_a']*alpha
+    R = mpD/meD; mu = meD*mpD/(meD+mpD); eps0 = aD**2*mu
+    mH = mpD + meD - 0.5*eps0
+    c, out = _clmx_coef(R)
+    v = v_kms/299792.458
+    E = (R + 2 + 1/R - aD**2/2)*(v/aD)**2
+    s_au = 1/(c[0] + c[1]*E + c[2]*E**2)            # in a0_D^2
+    hbarc_cm = 1.973269804e-14                       # GeV*cm
+    GeV_g = 1.78266192e-24
+    if units == 'au':
+        a0_cm = hbarc_cm/(aD*mu); return dict(sig_m=s_au*a0_cm**2/(mH*GeV_g), R=R, E=E, out_of_range=out, mH_GeV=mH)
+    # cgs route: sigma in GeV^-2 then convert
+    s_gev = s_au/(aD*mu)**2
+    return dict(sig_m=s_gev*hbarc_cm**2/(mH*GeV_g), R=R, E=E, out_of_range=out, mH_GeV=mH)
+def sidm_control():
+    import math
+    D1 = dict(d_e=1.0, d_a=1.0, d_p=1.0)
+    s = sidm(v_kms=1000, D=D1); me, mp, a = 0.51099895e-3, 0.93827209, 1/137.035999
+    mu = me*mp/(me+mp); eps0 = a**2*mu; mH = mp+me-0.5*eps0
+    Edirect = mH*(1000/299792.458)**2/eps0
+    ok_a = abs(s['E']/Edirect-1) < 0.01
+    ok_b = abs(sidm(v_kms=30, D=D1)['sig_m']/sidm(v_kms=30, D=D1, units='cgs')['sig_m']-1) < 1e-6
+    c,_ = _clmx_coef(1.0); ok_c = abs(1/c[0] - 1/0.011) < 1e-9
+    return dict(a=ok_a, b=ok_b, c=ok_c, E_ratio=s['E']/Edirect, all=ok_a and ok_b and ok_c)

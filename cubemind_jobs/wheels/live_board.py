@@ -461,6 +461,14 @@ def u56(Vol, alphaEM_inv_MZ=0.0, dD_e=1.0, dD_a=1.0, LamD_ratio=1.0, dD_p=1.0, k
                leak_allowed=1.0 if mpD < 939.565 else 0.0)
     if alphaEM_inv_MZ: out['light_alpha_MZ'] = L['IN'] if abs(alphaEM_inv_MZ/127.95 - 1) <= 0.01 else (L['EDGE'] if abs(alphaEM_inv_MZ/127.95 - 1) <= 0.03 else L['OUT'])
     return out
+def u57(dD_e=1.0, dD_a=1.0, dD_p=1.0):
+    """C180: dark-atom transport sigma/m (Cline-Liu-Moore-Xue fit) vs dwarf cores (30 km/s) and clusters (1000 km/s)."""
+    import darkmirror as DM_
+    D = dict(d_e=dD_e, d_a=dD_a, d_p=dD_p); a = DM_.sidm(D=D, v_kms=30); b = DM_.sidm(D=D, v_kms=1000)
+    core = L['IN'] if 0.5 <= a['sig_m'] <= 10 else (L['EDGE'] if 0.2 <= a['sig_m'] <= 30 else L['OUT'])
+    clus = L['IN'] if b['sig_m'] < 0.5 else (L['EDGE'] if b['sig_m'] < 1 else L['OUT'])
+    return dict(sidm_dwarf=a['sig_m'], sidm_cluster=b['sig_m'], dark_R=a['R'], dark_H_GeV=a['mH_GeV'], light_cores=core, light_cluster=clus)
+
 def u53(sin2w_pred, a23_split, hyperD7_dev=9.9):
     """C148 (PREREG_C148): weak mixing angle and alpha2/alpha3 meeting at the string scale for a del Pezzo quiver (singular point, equal couplings)."""
     _s2 = _REG['sin2w_MZ'][0] if 'sin2w_MZ' in _REG else 0.2312; dev = abs(sin2w_pred - _s2)/_s2   # C151: registry 'sin2w_MZ'; the alpha_2 anchor 'alpha2_inv_MZ' feeds a23_split via field.py
@@ -582,6 +590,7 @@ rows = [
  ('U54 direct searches and bounds', E('U54', ['mnu1_pred_eV', 'm32', 'Vol', 'seq_power', 'ps_restored'], ['m_bb_lo_eV', 'm_bb_hi_eV', 'soft_scale_GeV', 'light_0vbb', 'light_LHC_wino', 'light_nHz_GW'], u54), 'OPEN'),
  ('U55 flavour knobs', E('U55', ['Vol', 'knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton'], ['light_knob_up', 'light_knob_down', 'light_knob_lepton'], u55), 'OPEN'),
  ('U56 everyday nucleons and their dark twins', E('U56', ['Vol', 'alphaEM_inv_MZ', 'dD_e', 'dD_a', 'LamD_ratio', 'dD_p', 'knob_q_up', 'knob_q_down'], ['dnp_MeV', 'dnpD_MeV', 'dark_neutron_fraction', 'm_pD_MeV', 'alphaEM_inv_MZ', 'leak_allowed', 'dark_neutron_lifetime_s', 'dark_proton_stable', 'light_np', 'light_alpha_MZ'], u56), 'OPEN'),
+ ('U57 dark atoms vs galaxy cores and clusters', E('U57', ['dD_e', 'dD_a', 'dD_p'], ['sidm_dwarf', 'sidm_cluster', 'dark_R', 'dark_H_GeV', 'light_cores', 'light_cluster'], u57), 'OPEN'),
  ('U53 weak mixing at the dP point', E('U53', ['sin2w_pred', 'a23_split', 'hyperD7_dev'], ['sin2w_dev', 'light_sin2w', 'light_a2_a3_meet', 'light_hypercharge_D7'], u53), 'OPEN'),
  ('U42 fermion wheel', E('U42', ['fermion_model', 'Vol', 'knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd', 'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'nu_m2_knob', 'nu_m3_knob', 'knob_nuCP'], ['chi2_f', 'k_f', 'delta_CP_nu', 'light_nu_CP', 'light_fcontrol', 'light_up_masses', 'light_down_masses', 'light_lepton_masses', 'light_b_tau', 'light_CKM', 'light_nu_split', 'light_PMNS'], u42), 'OPEN'),
  ('U41 quiver flavour, axion DM, leptogenesis', E('U41', ['M_s_in', 'H_INF', 'theta_a', 'T_rh', 'M_PS', 'quiver_flavour_corr', 'knob_M1'], ['theta_needed', 'Omega_axion', 'beta_iso', 'light_flavour_hierarchy', 'light_nu_ordering', 'light_axion_DM', 'light_leptogenesis'], u41), 'CONDITIONAL'),
@@ -627,7 +636,7 @@ for name, spec, status in rows:
 for k, (v, _) in DIALS.items(): B.set(**{k: v})
 B.set(H_INF=KC.H_INF, Ginf=decays.GINF)
 mem = M.WheelMemory(os.environ.get('LB_MEM', os.path.join(HERE, 'live_board.sqlite')))
-epochs = {'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
+epochs = {'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
           'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U45': 1, 'U46': 4, 'U47': 4, 'U48': 4, 'U49': 4, 'U50': 4, 'U51': 4, 'U52': 4, 'U53': 4, 'U18': 7, 'U19': 4, 'U20': 4}
 M.instrument(B, mem, epochs, verified={n for n, _, s in rows if s in ('DERIVED', 'CONDITIONAL')})
 

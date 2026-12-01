@@ -1590,3 +1590,23 @@ Each open anomaly, what the wheel gives, and what it would need. Numbers from th
 | Neutron lifetime (beam vs bottle) | ~9 s | dark leak closed (m_pD > m_n) | NOT from the dark wall |
 
 **Pattern.** Only one anomaly lines up with the field: the dark-atom collision strength. The same r ~ 2000 that the one-asymmetry near miss (C177) asked for gives ~1 cm2/g, which is the size dwarf-galaxy cores want. At the derived r (4.9e7) it is gone. So the one place the telescopes and the field touch is the dark-Higgs ratio r: if r sits near 10^3 instead of 10^7.7, the field would explain cores AND come within a factor ~2.6 of one shared asymmetry. That is a hypothesis to lock (velocity-dependent sigma/m curve vs cluster bound < ~0.1-1 cm2/g), not a result. Everything else on the list is either unexplained by the field or handled only by a knob.
+
+## C180 — dark atoms vs small-galaxy cores and cluster limits (PREREG C180, lock 28902ca; 2026-11-30)
+On the wheel as **U57** (inputs dD_e, dD_a, dD_p; lights cores, cluster). The control is darkmirror.sidm_control and it passes: the energy map, two unit routes and the fit limit all check. The cross section comes from the Cline–Liu–Moore–Xue transport fit (arXiv:1311.6468), and its velocity dependence is real; it is not geometric.
+
+**Verdict: IN window exists.**
+- r = 2.9e3 to 7.3e3. Dark hydrogen weighs 20–50 GeV.
+- At 30 km/s σ/m runs 0.5 → 10 cm²/g. At 1000 km/s it is < 0.1, so the cluster limit is safe.
+- σ falls about 95× from dwarf to cluster speeds, which is the velocity trend SIDM fits prefer.
+
+**But the derived r (4.89e7, from Δ = 1) is NOT in the window.**
+- At the derived r, σ/m is 2e-12 cm²/g, so the dark atoms are collisionless and the light is U57:cores OUT on both candidates.
+- To land in the window, the mismatch dial needs Δ = (r/4.89e7)² ≈ 3.5e-9 to 2.2e-8. That is a tuning of about 10⁻⁸, not a derivation.
+
+**Reported, not scored:**
+- (1) The dark R = m_pD/m_eD locks at 12.9 for every r > ~1300. That is below 15.42, so no dark molecules can form and the halo is not over-cooled. The fit is near the R = 15.5 scattering-length zero, so it is good to about ×2 here.
+- (2) Dark radiation needs branching ≤ 3% at any r. That is the same as before, so no new wall.
+- (3) One shared asymmetry needs m_pD = 5.4 m_p, which means r ≈ 380. There σ/m(30) ≈ 10⁴ and the cluster limit is OUT. So the core window needs the dark asymmetry 4–10× smaller than ours. The C177 near miss widens from ×2.6 to ×4–10.
+- (4) α_D ≈ 0.0078 is below 0.03, so leftover dark ions could add low-velocity scattering. That is not modelled; it is a caveat.
+
+Engine: U57 is on the dark lane (epoch 6, T ~ 1e-13 GeV), with a gates LOCK and CONTROL. NEEDS will list U57:cores, and the knob is dark_mismatch.
