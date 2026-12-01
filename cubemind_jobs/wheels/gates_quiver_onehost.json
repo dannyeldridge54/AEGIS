@@ -711,18 +711,18 @@
    "1 sourced": "registry: N_eff, omega_b, m_h, omega_c",
    "2 locked": "C119",
    "3 controlled": "c_breath",
-   "4 derived": null,
-   "5 independent": "folded (its datum is counted once, by its group)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
    "6 ladder": "2/3 sigma",
-   "7 lit": "IN"
+   "7 lit": null
   },
   "open_slits": [
-   "4 derived"
+   "7 lit"
   ],
   "cups": [
-   "derive ['xi_D']"
+   "it is OUT: the physics gap behind it"
   ],
-  "light": "IN"
+  "light": "OUT"
  },
  "U48:dark_condensation": {
   "gate": "CLOSED",
@@ -866,6 +866,120 @@
   "open_slits": [],
   "cups": [],
   "light": "IN"
+ },
+ "U60:moduli_axionDR": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C186",
+   "3 controlled": "moduli_dr.control (C186)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "1 sourced",
+   "7 lit"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live",
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U60:moduli_split": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C186",
+   "3 controlled": "moduli_dr.control (C186)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "1 sourced",
+   "7 lit"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live",
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U60:moduli_last": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C186",
+   "3 controlled": "moduli_dr.control (C186)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [
+   "1 sourced"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live"
+  ],
+  "light": "IN"
+ },
+ "U61:FIRAS": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: COB_excess_nW, FIRAS_mu_95, FIRAS_y_95, IGMF_lower_G",
+   "2 locked": "C189 (report lenses; FIRAS/IGMF data in the registry)",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U61:IGMF": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: COB_excess_nW, FIRAS_mu_95, FIRAS_y_95, IGMF_lower_G",
+   "2 locked": "C189 (report lenses; FIRAS/IGMF data in the registry)",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U62:desi_dark_energy": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: DESI_w0wa_PantheonP, DESI_w0wa_Union3, DESI_w0wa_DESY5",
+   "2 locked": "C189 (fit-data lens, DESI DR2 2503.14738)",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
  },
  "U51:growth": {
   "gate": "CLOSED",
@@ -1455,7 +1569,7 @@
    "2 locked": "board v2 (pre-C58)",
    "3 controlled": "board E21 (0811.2936) + seam",
    "4 derived": "all inputs derived or data-pinned",
-   "5 independent": "yes",
+   "5 independent": "folded (its datum is counted once, by its group)",
    "6 ladder": "2/3 sigma",
    "7 lit": "IN"
   },

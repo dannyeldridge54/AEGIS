@@ -148,8 +148,8 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.09702950350122294,
-   0.14066223550204776
+   0.09309745520801282,
+   0.11348926350799698
   ],
   "ties": [
    "U40:nu_osc_scale",
@@ -163,11 +163,10 @@
   "kind": "compass",
   "target": null,
   "band": [
-   7.874398325302035,
-   9.524736512704337
+   5.129249817046558,
+   6.132613258491032
   ],
   "ties": [
-   "U36:matter_asymmetry",
    "U40:nu_osc_scale"
   ],
   "role": "?",
@@ -189,6 +188,34 @@
   "role": "master",
   "what": "chosen/assumed dial thread_amp: the band the whole field allows",
   "pinned": false
+ },
+ "dial_p": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1.2408242505719584,
+   1.2986971342296427
+  ],
+  "ties": [
+   "U57:cores"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial p: the band the whole field allows",
+  "pinned": true
+ },
+ "dial_dark_mismatch": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   0.007832971952948398,
+   0.03849340861739988
+  ],
+  "ties": [
+   "U57:cores"
+  ],
+  "role": "assumption",
+  "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",
+  "pinned": true
  },
  "dial_lamHD": {
   "kind": "compass",
@@ -215,33 +242,5 @@
   "role": "master",
   "what": "chosen/assumed dial theta2_D: the band the whole field allows",
   "pinned": false
- },
- "dial_p": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   1.2595742505719585,
-   1.3378200178873272
-  ],
-  "ties": [
-   "U57:cores"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial p: the band the whole field allows",
-  "pinned": true
- },
- "dial_dark_mismatch": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   0.003314661988154056,
-   0.02429458405980438
-  ],
-  "ties": [
-   "U57:cores"
-  ],
-  "role": "assumption",
-  "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",
-  "pinned": true
  }
 }

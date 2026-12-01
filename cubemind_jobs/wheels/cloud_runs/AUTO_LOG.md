@@ -166,3 +166,32 @@ ValueError: math domain error
                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ValueError: math domain error
 
+
+## AUTO turn 2026-11-30 20:59
+- POST quiver_mirror FAILED: e/wheels/gapmap.py", line 25, in build
+    for g in GP.build(cand) + [dict(id=f'D{i:03d}', source=x['source'], gap=x['gap'], kind=x['kind'], closes=x['closes']) for i, x in enumerate(GP.deep(cand)) if x['kind'] != 'info']:
+             ^^^^^^^^
+AttributeError: module 'gaps' has no attribute 'build'
+
+- POST quiver_onehost FAILED: e/wheels/gapmap.py", line 25, in build
+    for g in GP.build(cand) + [dict(id=f'D{i:03d}', source=x['source'], gap=x['gap'], kind=x['kind'], closes=x['closes']) for i, x in enumerate(GP.deep(cand)) if x['kind'] != 'info']:
+             ^^^^^^^^
+AttributeError: module 'gaps' has no attribute 'build'
+
+- quiver_mirror light U48:extra_radiation: IN -> OUT
+- quiver_mirror gate U60:moduli_axionDR: None -> OPEN
+- quiver_mirror gate U60:moduli_split: None -> OPEN
+- quiver_mirror gate U60:moduli_last: None -> OPEN
+- quiver_mirror gate U61:FIRAS: None -> CLOSED
+- quiver_mirror gate U61:IGMF: None -> OPEN
+- quiver_mirror gate U62:desi_dark_energy: None -> OPEN
+- quiver_mirror: 95/129 gates closed; containers not solid both ways: ['knob_cpAD', 'W0', 'g_s']
+- quiver_onehost light U48:extra_radiation: IN -> OUT
+- quiver_onehost gate U60:moduli_axionDR: None -> OPEN
+- quiver_onehost gate U60:moduli_split: None -> OPEN
+- quiver_onehost gate U60:moduli_last: None -> OPEN
+- quiver_onehost gate U61:FIRAS: None -> CLOSED
+- quiver_onehost gate U61:IGMF: None -> OPEN
+- quiver_onehost gate U62:desi_dark_energy: None -> OPEN
+- quiver_onehost: 82/120 gates closed; containers not solid both ways: ['W0']
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T2 wiring    FAIL  unwired dials []; loose data/strings ['tau_reio'] | quiver_onehost  T2 wiring    FAIL  unwired dials []; loose data/strings ['tau_reio']

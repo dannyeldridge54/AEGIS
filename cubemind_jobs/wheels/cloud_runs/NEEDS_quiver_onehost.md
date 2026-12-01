@@ -41,8 +41,8 @@
 - knob_M1: EMPTY - no value works; a different mechanism is needed (G24)
 
 ## Breath
-- not solid both ways (two homes or leaning): []
-- couplings between rings (joint breath): ['knob_cpAD', 'p', 'dark_mismatch']
+- not solid both ways (two homes or leaning): ['W0']
+- couplings between rings (joint breath): ['knob_cpAD', 'p']
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 214, 'working': 1, 'closed': 38}

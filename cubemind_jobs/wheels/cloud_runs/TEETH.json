@@ -2,11 +2,11 @@
  "quiver_mirror": {
   "T1 controls": {
    "PASS": true,
-   "detail": "19/19 PASS "
+   "detail": "21/21 PASS "
   },
   "T2 wiring": {
-   "PASS": true,
-   "detail": "unwired dials []; loose data/strings []"
+   "PASS": false,
+   "detail": "unwired dials []; loose data/strings ['tau_reio']"
   },
   "T3 rules": {
    "PASS": true,
@@ -17,8 +17,8 @@
    "detail": "dedupe names missing lenses []"
   },
   "T5 gates": {
-   "PASS": false,
-   "detail": "closed but should not be []; gate cards out of step with lenses ['U57:plasma', 'U58:drift', 'U59:coupled']"
+   "PASS": true,
+   "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
    "PASS": true,
@@ -34,17 +34,17 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed ['U58 (new)', 'U59 (new)']"
+   "detail": "drift []; expected changes re-blessed [\"U48: ['light_extra_radiation']\", \"U58: ['beta_drift']\", \"U59: ['dNeff_coupled', 'H0_coupled', 'beta_coupled', 'sigma_coupled']\", 'U60 (new)']"
   }
  },
  "quiver_onehost": {
   "T1 controls": {
    "PASS": true,
-   "detail": "19/19 PASS "
+   "detail": "21/21 PASS "
   },
   "T2 wiring": {
-   "PASS": true,
-   "detail": "unwired dials []; loose data/strings []"
+   "PASS": false,
+   "detail": "unwired dials []; loose data/strings ['tau_reio']"
   },
   "T3 rules": {
    "PASS": true,
@@ -72,7 +72,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed ['U58 (new)', 'U59 (new)']"
+   "detail": "drift []; expected changes re-blessed [\"U48: ['light_extra_radiation']\", \"U58: ['beta_drift']\", \"U59: ['dNeff_coupled', 'H0_coupled', 'beta_coupled', 'sigma_coupled']\", 'U60 (new)']"
   }
  }
 }
