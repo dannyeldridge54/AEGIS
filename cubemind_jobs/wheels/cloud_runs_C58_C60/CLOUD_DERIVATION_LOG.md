@@ -1503,3 +1503,13 @@ it stays weak (~1-1.6 sigma; AIC near-tie with two extra parameters).
 - Containers that are not solid both ways get their islands mapped (41-point grid; runs of the best score), not merged into one band; the compass file carries the islands.
 - needs.py: every turn the engine writes NEEDS_<cand>.md from its own outputs - gates (what is still to derive), containers (each window a derivation must land in), the breath
   (two homes, couplings, boxes too small), gap map, teething.
+
+## C171 — the two-ended compounding law (Danny's hot/cold poles): tested, every locked rule FAILS; the sign-of-charge rule comes closest (2026-11-30)
+PREREG_C171 (+ addendum R3, locked after R1/R2 failed). Data = the measured q containers (m1/m3 = Vol^-q): one-host up 1.071-1.092, down 0.627-0.650, lepton 0.739-0.758.
+- R1 one law for all (same energy): predicts 0.82 for all -> misses 7-24 window half-widths. FAIL.
+- R2 energy by hypercharge (2:1:3): misses 26-36. FAIL.
+- R3a poles by the SIGN of the charge (up at +, down and lepton at -): predicts down = lepton = 0.70; measured 0.64 and 0.75 -> misses ~5. FAIL, but by far the closest.
+- R3b poles by sign, energy by |Q| (lepton = 3 x down): misses 9-32. FAIL.
+- Which pole is colder (more suppression, larger q): the POSITIVE pole (up quarks) on both candidates - opposite to 'positive = hot'.
+Mirror candidate: same verdicts. No dark-side prediction made (only a passing rule earns one). Open: an energy rule that separates down from lepton while keeping them on one pole
+(e.g. colour: quarks carry 3 colours, leptons 1) - would be a new locked rule.
