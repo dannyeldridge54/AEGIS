@@ -202,10 +202,11 @@ def strings(master, src, branch):
         if not master.get('nu1_cubic_Ms', 1.0): _a['valid'] = False   # C156 assumptions A1+A2 as one assumption dial (1 = adopted)
         d['rotation_mechanism'] = 1.0 if _a['valid'] else 0.0; d['mnu1_AD_max_eV'] = _a['m_nu1_max_eV']
         _n = float(master.get('AD_flat_n', 4.0)); _ms = d['m32']*Vol**(-d['seq_power'])   # C217: AD lift order (assumption dial) and the two-sided tuning chance
-        if _n > 4: _ph = (_ms*MP**(_n - 3))**(1/(_n - 2)); _Y1 = (8/23)*T_AD*_ph*_ph/(4*_ms*MP*MP); _dn = 8.7e-11/_Y1
+        _Mcut = MP/math.sqrt(Vol)   # C215 D1 (referee 4): the lift is cut off at the string scale, as the n = 4 route already is (was M_P)
+        if _n > 4: _ph = min((_ms*_Mcut**(_n - 3))**(1/(_n - 2)), _Mcut); _Y1 = (8/23)*T_AD*_ph*_ph/(4*_ms*MP*MP); _dn = 8.7e-11/_Y1
         else: _dn = _a['delta_needed'] if _a['delta_needed'] is not None else 1e9
         _as = lambda x: math.asin(min(x, 1.0)); d['AD_tuning_P'] = (2/math.pi)*(_as(2*_dn) - _as(_dn/2)) if _dn/2 <= 1 else 0.0
-    except Exception: pass
+    except Exception: __import__('sys').stderr.write('field: AD block failed (asymmetry lights fall back to OUT): ' + __import__('traceback').format_exc()[-300:] + '\n'); d['AD_tuning_P'] = 0.0   # C244 (referee 4): no silent drop
     # C161 knobs (default off): the dark share at reheating sets xi_D; the nu_3 partner sets m3; the AD CP phase
     if master.get('knob_branch') is not None:
         import darkmirror as DM2_; d['xi_D'] = DM2_.dark_radiation(master.get('vD_ratio') or d.get('vD_ratio') or 1e4, master['knob_branch'])['xi_today']

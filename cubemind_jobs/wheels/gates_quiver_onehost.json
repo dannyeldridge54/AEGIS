@@ -170,7 +170,7 @@
    "2 locked": "C144 retro",
    "3 controlled": "algebra (no engine; checked by inspection)",
    "4 derived": "all inputs derived or data-pinned",
-   "5 independent": "yes",
+   "5 independent": "folded (its datum is counted once, by its group)",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
    "7 lit": null
   },
@@ -178,9 +178,9 @@
    "7 lit"
   ],
   "cups": [
-   "it is EDGE: the physics gap behind it"
+   "it is OUT: the physics gap behind it"
   ],
-  "light": "EDGE"
+  "light": "OUT"
  },
  "U36:asymmetry_tuning": {
   "gate": "OPEN",
@@ -197,9 +197,9 @@
    "7 lit"
   ],
   "cups": [
-   "it is EDGE: the physics gap behind it"
+   "it is OUT: the physics gap behind it"
   ],
-  "light": "EDGE"
+  "light": "OUT"
  },
  "U38:soft_scale": {
   "gate": "CLOSED",
@@ -1559,7 +1559,7 @@
    "2 locked": "C109",
    "3 controlled": "c_field",
    "4 derived": "all inputs derived or data-pinned",
-   "5 independent": "folded (its datum is counted once, by its group)",
+   "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
    "7 lit": null
   },

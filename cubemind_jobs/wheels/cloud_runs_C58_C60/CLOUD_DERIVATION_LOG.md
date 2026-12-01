@@ -2869,3 +2869,29 @@ On the mirror line the dark constants are all functions of r, so U57's X_e depen
 - **Accuracy.** Against direct solves at 12 random off-grid points: max relative error **0.23%**. This is now part of the c_dark_ions control (PASS if < 3%).
 - **Results.** No light flipped on any candidate. regress shows the expected U57 changes only. Controls 27/27, teeth PASS on all three.
 - **Speed.** Four dial breaths on the mirror: 4.2 → **1.8 s** (×2.3). Breathe, the Composer's slowest movement, drops by about the same factor.
+
+## C244 — referee 4 (C213–C242) and the composer at full speed
+
+**Composer, mirror, slow track paused (C244 tool):** breathe 29 / containers 2 / lungs 15 / fit-all 3 / metronome 4 / teeth 3 = **55 s**, 11 not IN. The full piece now runs in under a minute. The composer pauses `auto.py --slow` (SIGSTOP) while it plays and always resumes it.
+
+**CONFIRMED and fixed (C215 D1).** The n = 6/8 AD lift used M = M_P. That gave φ_osc 1.7–9.0e16 GeV, above the engine's own M_s (~1e16) and M_KK (~3e14), where the 4D lift does not hold. The n = 4 route already cut off at M_s.
+- With M = M_s, δ_needed = 4.9–259 on every candidate and state, so AD fails after the modulus dilution.
+- **C215's "mechanism found", C216's "survives" and C217's P_win (3.5% / 0.22%) are withdrawn. G24 is back to "no working mechanism" on all three candidates.**
+- U36 asymmetry_tuning is OUT everywhere; the fitted counts are unchanged, since U36 was already not IN.
+- Also fixed: the AD block's `except Exception: pass` now reports the failure on stderr and sets the tuning chance to 0, instead of dropping the light silently.
+
+**PLAUSIBLE, noted.**
+- The blow-up U4 n_s EDGE sits on a knife edge: 2.8–3.0σ depending on the slow-roll grid (20k / 40k / 200k) and W0.
+  - N* is fixed at 55, not derived from T_rh. At N* = 60, n_s = 0.967 (IN); at 50, OUT.
+  - So the blow-up variant's n_s light is grid- and N*-dependent.
+- C218's two COBE routes share V and ε, so their agreement is not an independent convention test. The referee's own remap of Vol at fixed m32 keeps the overshoot (×2866), so the verdict stands.
+- The engine carries two M_s conventions: M_P/√Vol in field.py's quiver branch, and g_s^{1/4} M_P/√(4π Vol) in C231. No verdict changes. Logged for a later unification.
+- T_R = T_d in AD assumes the condensate's era ends at T_d; the true dilution depends on the modulus amplitude.
+- κ = 1 drives the blow-up U60 IN (part of 14 → 11).
+- P ≈ 0.955 δ, not (2/π) δ, in the C216 shorthand; the code was right.
+
+**Stands.**
+- C214: formulas right; OUT is robust because the M1 = m/2 phase space is overestimated.
+- C218 numbers reproduce; C221 reproduces; C227 ×0.906; C234 T_rh.
+- The engine changes: result-preserving within their stated tolerances. Not bit-identical, as the log says.
+- Comment-swallow scan over field.py, live_board.py and 17 modules: none left. pyflakes is clean.
