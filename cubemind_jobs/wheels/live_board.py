@@ -623,7 +623,9 @@ def u18(w0_thread, wa_thread, rho_w):
     """DESI DR2+CMB with three SN sets; rho per set = D1627 calibration to DESI Table VI (-0.55, -0.54, -0.59; sourced, repo).
     Full-likelihood verdict lives in D1636 (beats LCDM on all three, not competitive with w0wa). rho_w dial overrides only if set away from -0.85."""
     res = {}
-    for nm, (c0, ca), s0, su, sd in (('PantheonP', (-0.838, -0.62), 0.055, 0.22, 0.19), ('Union3', (-0.667, -1.09), 0.088, 0.31, 0.27), ('DESY5', (-0.752, -0.86), 0.057, 0.23, 0.20)):
+    R_ = __import__('regcache').load(); ASY = {'PantheonP': (0.22, 0.19), 'Union3': (0.31, 0.27), 'DESY5': (0.23, 0.20)}   # C239: centres and sigma_w0 from the registry (as U62); the asymmetric w_a errors of 2503.14738 kept here (the registry holds their mean)
+    for nm in ('PantheonP', 'Union3', 'DESY5'):
+        (c0, ca), (s0, _sa) = R_['DESI_w0wa_' + nm][0], R_['DESI_w0wa_' + nm][1]; su, sd = ASY[nm]
         rho = rho_w if abs(rho_w + 0.85) > 1e-9 else {'PantheonP': -0.55, 'Union3': -0.54, 'DESY5': -0.59}[nm]
         z0 = (w0_thread - c0)/s0; da = wa_thread - ca; za = da/(su if da > 0 else sd)
         d = (z0*z0 - 2*rho*z0*za + za*za)/(1 - rho*rho); res['dchi2_' + nm] = d; res['rho_' + nm] = rho

@@ -2819,3 +2819,4 @@ The ruler table is now keyed on an output fingerprint: chi2_drift at 3 probes, f
 
 Controls 27/27. Teeth PASS on all three. Gate cards regenerated.
 - **C238 Composer guard.** If the fit-all result holds a CRASH entry, the score sheet is marked invalid. The 05:10 Composer run on the one-host had picked up the few-minute syntax error from C237's third slip, scoring 'all centres 1e6, 1 not IN'. That run was discarded and re-run on stable code. Movement times on that run: breathe 315 s, lungs 20 s, fit-all 1 s, metronome 26 s. Breathe is now the slowest movement.
+- **C239.** U18 reads the DESI DR2 centres and σ_w0 from the registry (the same keys as U62). The asymmetric w_a errors of 2503.14738 stay local, because the registry holds their mean. All numbers identical (regress OK, no flips).
