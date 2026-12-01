@@ -1,7 +1,7 @@
 {
  "T1": {
   "PASS": true,
-  "seconds": 3.1,
+  "seconds": 4.3,
   "info": {
    "quiver_onehost_lbu": [
     12,
@@ -31,17 +31,17 @@
  },
  "T3": {
   "PASS": true,
-  "seconds": 0.7,
+  "seconds": 0.6,
   "info": {
    "unplaced": [],
    "nodes": 730,
    "terms": 319,
-   "seconds": 0.66
+   "seconds": 0.64
   }
  },
  "T4": {
   "PASS": true,
-  "seconds": 0.4,
+  "seconds": 0.3,
   "info": {
    "rings": [
     "R1",
@@ -79,7 +79,7 @@
  },
  "T7": {
   "PASS": true,
-  "seconds": 1.5,
+  "seconds": 1.4,
   "info": {
    "examine": true,
    "fit": true,
@@ -95,11 +95,11 @@
  },
  "T8": {
   "PASS": true,
-  "seconds": 0.4,
+  "seconds": 0.6,
   "info": {
    "recovered": 1.0,
    "rerun_improved": 0,
-   "seconds": 0.24
+   "seconds": 0.34
   }
  },
  "T10": {

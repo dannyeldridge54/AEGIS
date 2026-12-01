@@ -10,8 +10,8 @@
    "discrete": 21,
    "pull": 39
   },
-  "seconds_first": 0.066,
-  "seconds_repeat": 0.0051,
+  "seconds_first": 0.067,
+  "seconds_repeat": 0.0052,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -133,7 +133,7 @@
    "pull": 39
   },
   "seconds_first": 0.011,
-  "seconds_repeat": 0.0051,
+  "seconds_repeat": 0.0048,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
