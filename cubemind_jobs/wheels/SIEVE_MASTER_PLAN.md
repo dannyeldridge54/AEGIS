@@ -1,6 +1,14 @@
 # THE SIEVE: master plan (one document, 2026-12-01)
 Everything needed to build, connect, speed up and test the engine is in this file. SIEVE_DESIGN.md (sections 0–7) is the history it grew from; this file supersedes it.
 
+## Working process (Danny 11:16, standing; see PROCESS.md)
+Three phases, each repeated until null:
+1. Research and review until null.
+2. Plan the build until null.
+3. Wire it up fast, efficiently and accurately (lock, cache, background job, controls and parity pass).
+
+Then loop back to phase 1. An hourly self-check keeps it on track, and the work never stops.
+
 ## 0. Danny's requests, in order (the requirements come from these words)
 | Time | Request |
 |---|---|
