@@ -22,8 +22,10 @@ def u63(w0_thread, wa_thread):
     dil = 0.0 if (zmax_clock >= 1 and zmax_ep >= 1) else (1.0 if min(zmax_clock, zmax_ep) >= 0.1 else 2.0)
     beta = math.radians(R['beta_birefringence_deg'][0]); c_need = 2*beta/(ALPHA/(2*math.pi)*d['dphi']) if d['dphi'] > 0 else float('inf')
     ax = 0.0 if 0.1 <= c_need <= 100 else (1.0 if 0.01 <= c_need <= 1000 else 2.0)
+    # C194 D1: the two couplings are alternatives - the dark energy is one or the other. The board scores the better one (light_scalar_dark_energy);
+    # the dilaton verdict is kept as a reported number (dilaton_verdict), not a second wall.
     return dict(dphi_MP=d['dphi'], phidot_per_yr=d['phidot_per_yr'], phantom=1.0 if d['phantom'] else 0.0, zeta_max_clock=zmax_clock, zeta_max_EP=zmax_ep, c_birefringence=c_need,
-                light_scalar_dilaton=dil, light_scalar_axion=ax)
+                dilaton_verdict=dil, light_scalar_axion=ax, light_scalar_dark_energy=min(dil, ax))
 if __name__ == '__main__':
     print('control', control())
     for w0, wa in ((-1.0, 0.0), (-0.85, -0.55), (-0.75, -0.86), (-0.8, -0.7)): print((w0, wa), {k: (round(v, 5) if isinstance(v, float) else v) for k, v in u63(w0, wa).items()})

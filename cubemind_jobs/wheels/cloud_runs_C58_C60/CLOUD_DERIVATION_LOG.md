@@ -2020,3 +2020,8 @@ Chain traced: M_P → M_s → m32 → M_soft → T_rh → v → Λ_QCD → m_e �
 - Fix: the flavour ratios start at their measured values, knob_start eps_{up,down,lepton} = y_2/y_3 from the registry. A centre is reset whenever its old window misses the locked point.
 - Re-breathed: eps_down 0.0162–0.0217 and q_down 0.636–0.664 (one-host) / 0.614–0.640 (mirror), walled by U55:knob_down on both sides. **The down sector is containable; it is not a wall.**
 - b/τ (knob_btau) touches no light here, so it stays whole-box.
+- C198 fit-all after the flavour fix:
+  - mirror 31 → **14** not IN; U42 up/down masses and U55 up/down now close jointly.
+  - one-host 35 → **7**.
+  - C194 D1: the dilaton/axion lights were double-counting alternatives; the board now scores the better identity.
+  - Remaining walls on the one-host: radiative EWSB (G44), r_tensor (EDGE), leptogenesis (G24), ν CP (EDGE), cores (U57).

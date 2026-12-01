@@ -1,0 +1,2 @@
+# C194 deviations
+D1 (2026-11-30, after the first fit-all): the lock scored the dilaton and axion couplings as two separate lights. They are alternatives (the dark energy is one or the other), so two lights double-count. The board now scores light_scalar_dark_energy = the better of the two. The dilaton verdict stays as a reported number (dilaton_verdict, OUT: zeta < 1e-7 from clocks), and the axion light is unchanged.

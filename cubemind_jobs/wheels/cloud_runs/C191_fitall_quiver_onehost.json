@@ -3,7 +3,7 @@
  "history": [
   {
    "step": "rest",
-   "score": 360,
+   "score": 392,
    "not_in": [
     "U22:hidden_EFT",
     "U36:O3_poles",
@@ -37,23 +37,24 @@
     "U60:moduli_axionDR",
     "U60:moduli_split",
     "U61:IGMF",
-    "U62:desi_dark_energy"
+    "U62:desi_dark_energy",
+    "U63:scalar_axion",
+    "U63:scalar_dilaton"
    ]
   },
   {
    "step": "all centres",
-   "score": 124,
+   "score": 108,
    "not_in": [
     "U38:radiative_EWSB",
     "U39:r_prediction",
     "U41:leptogenesis",
     "U42:down_masses",
     "U42:nu_CP",
-    "U48:extra_radiation",
     "U55:knob_down",
     "U57:cores",
     "U57:cores_ions",
-    "U60:moduli_axionDR"
+    "U63:scalar_dilaton"
    ]
   },
   {
@@ -62,29 +63,30 @@
     "dark_mismatch",
     "knob_EWSB",
     "knob_M1",
-    "knob_branch",
+    "knob_btau",
     "knob_ckm12",
     "knob_cpAD",
+    "knob_eps_down",
     "knob_eps_up",
     "knob_mgD",
     "knob_pmns12",
+    "knob_q_down",
     "knob_q_up",
-    "knob_zD",
-    "knob_zGM"
+    "knob_w0"
    ],
-   "score": 92,
+   "score": 76,
    "not_in": [
     "U38:radiative_EWSB",
     "U39:r_prediction",
     "U41:leptogenesis",
-    "U42:down_masses",
     "U42:nu_CP",
-    "U55:knob_down",
     "U57:cores",
-    "U57:cores_ions"
+    "U57:cores_ions",
+    "U63:scalar_dilaton"
    ],
    "closed": [
-    "U60:moduli_axionDR"
+    "U42:down_masses",
+    "U55:knob_down"
    ]
   },
   {
@@ -98,18 +100,18 @@
     "knob_eps_up",
     "knob_mgD",
     "knob_pmns12",
-    "knob_q_up"
+    "knob_q_up",
+    "knob_w0"
    ],
-   "score": 92,
+   "score": 76,
    "not_in": [
     "U38:radiative_EWSB",
     "U39:r_prediction",
     "U41:leptogenesis",
-    "U42:down_masses",
     "U42:nu_CP",
-    "U55:knob_down",
     "U57:cores",
-    "U57:cores_ions"
+    "U57:cores_ions",
+    "U63:scalar_dilaton"
    ],
    "closed": []
   }
@@ -118,21 +120,19 @@
   "U38:radiative_EWSB": "EDGE",
   "U39:r_prediction": "EDGE",
   "U41:leptogenesis": "OUT",
-  "U42:down_masses": "OUT",
   "U42:nu_CP": "EDGE",
-  "U55:knob_down": "OUT",
   "U57:cores": "OUT",
-  "U57:cores_ions": "OUT"
+  "U57:cores_ions": "OUT",
+  "U63:scalar_dilaton": "OUT"
  },
  "kinds": {
   "U38:radiative_EWSB": "derivation - the sign of the soft terms for radiative EWSB (G44)",
-  "U39:r_prediction": "unclassified",
+  "U39:r_prediction": "derivation - inflation tensor ratio from the string inflaton (CMB-S4 / LiteBIRD will test)",
   "U41:leptogenesis": "mechanism - leptogenesis; knob_M1 is EMPTY (G24)",
-  "U42:down_masses": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
   "U42:nu_CP": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
-  "U55:knob_down": "unclassified",
   "U57:cores": "dial - dark_mismatch window (+ G65)",
-  "U57:cores_ions": "dial - dark_mismatch window (+ G65)"
+  "U57:cores_ions": "dial - dark_mismatch window (+ G65)",
+  "U63:scalar_dilaton": "law - a modulus-like dark energy is excluded by MICROSCOPE (needs zeta ~ 1e-6)"
  },
  "state": {
   "dark_mismatch": 0.0010008897877687984,
@@ -147,7 +147,7 @@
   "knob_S8": 0.02667623299426194,
   "knob_W0flux": 0.75,
   "knob_beta": 0.2524542098106265,
-  "knob_branch": 6.641491558765202e-05,
+  "knob_branch": 6.298025040753486e-05,
   "knob_btau": 1.6402078046009094,
   "knob_ckm12": 0.22055210451462556,
   "knob_ckm13": 0.0036252617150356334,
@@ -155,7 +155,7 @@
   "knob_ckmd": 0.5452986145437757,
   "knob_cpAD": 0.21255575155471873,
   "knob_dark_sign": 1.0,
-  "knob_eps_down": 0.01,
+  "knob_eps_down": 0.018766110460499523,
   "knob_eps_lepton": 0.058870684917557696,
   "knob_eps_up": 0.003681504965914724,
   "knob_hid": 0.03442042258800562,
@@ -168,10 +168,10 @@
   "knob_q_down": 0.6403328326226101,
   "knob_q_lepton": 0.7516867952708335,
   "knob_q_up": 1.082919091738143,
-  "knob_tauY": 87.60625793330071,
-  "knob_w0": -0.7875000000000001,
+  "knob_tauY": 87.31991880803939,
+  "knob_w0": -0.8037500000000001,
   "knob_wa": -0.75,
   "knob_zD": 0.009035116933931577,
-  "knob_zGM": 6.66333000751483
+  "knob_zGM": 6.412611272863112
  }
 }

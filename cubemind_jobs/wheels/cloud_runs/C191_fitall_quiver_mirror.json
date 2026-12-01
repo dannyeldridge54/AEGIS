@@ -3,7 +3,7 @@
  "history": [
   {
    "step": "rest",
-   "score": 308,
+   "score": 340,
    "not_in": [
     "U22:hidden_EFT",
     "U29:breaking_during_inflation",
@@ -33,7 +33,9 @@
     "U60:moduli_axionDR",
     "U60:moduli_split",
     "U61:IGMF",
-    "U62:desi_dark_energy"
+    "U62:desi_dark_energy",
+    "U63:scalar_axion",
+    "U63:scalar_dilaton"
    ]
   },
   {
@@ -53,11 +55,11 @@
     "U42:nu_CP",
     "U42:nu_split",
     "U42:up_masses",
-    "U48:extra_radiation",
     "U55:knob_down",
     "U55:knob_up",
+    "U57:cores",
     "U57:cores_ions",
-    "U60:moduli_axionDR"
+    "U63:scalar_dilaton"
    ]
   },
   {
@@ -68,17 +70,18 @@
     "knob_M1",
     "knob_MN2",
     "knob_MN3",
-    "knob_branch",
+    "knob_btau",
     "knob_ckm12",
     "knob_cpAD",
+    "knob_eps_down",
     "knob_eps_up",
     "knob_mgD",
     "knob_pmns12",
+    "knob_q_down",
     "knob_q_up",
-    "knob_zD",
-    "knob_zGM"
+    "knob_w0"
    ],
-   "score": 184,
+   "score": 152,
    "not_in": [
     "U29:breaking_during_inflation",
     "U36:matter_asymmetry",
@@ -89,16 +92,17 @@
     "U41:leptogenesis",
     "U42:CKM",
     "U42:PMNS",
-    "U42:down_masses",
     "U42:nu_CP",
     "U42:nu_split",
-    "U42:up_masses",
-    "U55:knob_down",
-    "U55:knob_up",
-    "U57:cores_ions"
+    "U57:cores",
+    "U57:cores_ions",
+    "U63:scalar_dilaton"
    ],
    "closed": [
-    "U60:moduli_axionDR"
+    "U42:down_masses",
+    "U42:up_masses",
+    "U55:knob_down",
+    "U55:knob_up"
    ]
   },
   {
@@ -114,9 +118,10 @@
     "knob_eps_up",
     "knob_mgD",
     "knob_pmns12",
-    "knob_q_up"
+    "knob_q_up",
+    "knob_w0"
    ],
-   "score": 184,
+   "score": 152,
    "not_in": [
     "U29:breaking_during_inflation",
     "U36:matter_asymmetry",
@@ -127,13 +132,11 @@
     "U41:leptogenesis",
     "U42:CKM",
     "U42:PMNS",
-    "U42:down_masses",
     "U42:nu_CP",
     "U42:nu_split",
-    "U42:up_masses",
-    "U55:knob_down",
-    "U55:knob_up",
-    "U57:cores_ions"
+    "U57:cores",
+    "U57:cores_ions",
+    "U63:scalar_dilaton"
    ],
    "closed": []
   }
@@ -148,34 +151,30 @@
   "U41:leptogenesis": "OUT",
   "U42:CKM": "OUT",
   "U42:PMNS": "OUT",
-  "U42:down_masses": "OUT",
   "U42:nu_CP": "EDGE",
   "U42:nu_split": "OUT",
-  "U42:up_masses": "OUT",
-  "U55:knob_down": "OUT",
-  "U55:knob_up": "OUT",
-  "U57:cores_ions": "OUT"
+  "U57:cores": "OUT",
+  "U57:cores_ions": "OUT",
+  "U63:scalar_dilaton": "OUT"
  },
  "kinds": {
   "U29:breaking_during_inflation": "theory - PS breaking during inflation rests on the assumption dial c_H",
-  "U36:matter_asymmetry": "unclassified",
+  "U36:matter_asymmetry": "derivation - the AD CP phase (G24)",
   "U38:radiative_EWSB": "derivation - the sign of the soft terms for radiative EWSB (G44)",
-  "U39:r_prediction": "unclassified",
+  "U39:r_prediction": "derivation - inflation tensor ratio from the string inflaton (CMB-S4 / LiteBIRD will test)",
   "U40:nu_inverse": "derivation - the heavy neutrino partners (G49)",
   "U40:nu_osc_scale": "derivation - the heavy neutrino partners (G49)",
   "U41:leptogenesis": "mechanism - leptogenesis; knob_M1 is EMPTY (G24)",
   "U42:CKM": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
   "U42:PMNS": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
-  "U42:down_masses": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
   "U42:nu_CP": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
   "U42:nu_split": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
-  "U42:up_masses": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
-  "U55:knob_down": "unclassified",
-  "U55:knob_up": "unclassified",
-  "U57:cores_ions": "dial - dark_mismatch window (+ G65)"
+  "U57:cores": "dial - dark_mismatch window (+ G65)",
+  "U57:cores_ions": "dial - dark_mismatch window (+ G65)",
+  "U63:scalar_dilaton": "law - a modulus-like dark energy is excluded by MICROSCOPE (needs zeta ~ 1e-6)"
  },
  "state": {
-  "dark_mismatch": 0.00041333884308409485,
+  "dark_mismatch": 0.000719518364983009,
   "knob_B": 8.407983619561982e-13,
   "knob_EWSB": 1e-06,
   "knob_Li7": 3.9999927262256856,
@@ -183,22 +182,22 @@
   "knob_MN2": 10000000000000.0,
   "knob_MN3": 31622776601683.793,
   "knob_OmegaL": 0.6847001953124999,
-  "knob_S8": 0.026734565873333945,
+  "knob_S8": 0.026698474528987725,
   "knob_W0flux": 0.75,
   "knob_beta": 0.2524542098106265,
-  "knob_branch": 6.641491558765202e-05,
-  "knob_btau": 1.7320508075688772,
+  "knob_branch": 6.298025040753486e-05,
+  "knob_btau": 1.6397047205633013,
   "knob_ckm12": 0.10954451150103323,
   "knob_ckm13": 0.00223606797749979,
   "knob_ckm23": 0.03,
   "knob_ckmd": 0.5567764362830022,
   "knob_cpAD": 0.03162277660168379,
   "knob_dark_sign": 1.0,
-  "knob_eps_down": 0.01,
+  "knob_eps_down": 0.018766110460499523,
   "knob_eps_lepton": 0.058870684917557696,
-  "knob_eps_up": 0.01,
-  "knob_hid": 0.025173539276433805,
-  "knob_mgD": 2.0319765777211332e-07,
+  "knob_eps_up": 0.003681258917329358,
+  "knob_hid": 0.022591776068949743,
+  "knob_mgD": 4.853964692520137e-08,
   "knob_n_dark": 0.005202486207364301,
   "knob_nuCP": 18.947295321496416,
   "knob_pmns12": 0.47500000000000003,
@@ -208,9 +207,9 @@
   "knob_q_lepton": 0.736699947305961,
   "knob_q_up": 1.0584636234141995,
   "knob_tauY": 100.0,
-  "knob_w0": -0.7848339843750001,
-  "knob_wa": -1.0,
+  "knob_w0": -0.8037500000000001,
+  "knob_wa": -0.75,
   "knob_zD": 0.009035116933931577,
-  "knob_zGM": 6.66333000751483
+  "knob_zGM": 6.412611272863112
  }
 }
