@@ -47,7 +47,7 @@ def score(cand, state):
     except Exception as e: return 10**6, {'CRASH:' + type(e).__name__: 'OUT'}
 def centre_of(cand, k, prev):
     ks = WH.CFG.get('knob_start', {})
-    if k in ks and prev.get(k) and prev[k].get('window') and list(prev[k]['window']) == list(boxes(cand)[k]): return ks[k]   # C191: a whole-box history is no fit - restart at the locked fit point
+    if k in ks and prev.get(k) and prev[k].get('window') and (list(prev[k]['window']) == list(boxes(cand)[k]) or not (prev[k]['window'][0] <= ks[k] <= prev[k]['window'][1])): return ks[k]   # C198: also when the old window misses the locked point   # C191: a whole-box history is no fit - restart at the locked fit point
     if prev.get(k): w = prev[k]['window']; B = boxes(cand)[k]; return mid(is_lin(k, B), w[0], w[1]) if not (not is_lin(k, B) and w[0] <= 0) else w[1]
     C = KS.centres(cand)
     if k in C: return C[k]

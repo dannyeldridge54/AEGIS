@@ -2014,3 +2014,9 @@ Chain traced: M_P → M_s → m32 → M_soft → T_rh → v → Λ_QCD → m_e �
   - One sharp coincidence is worth watching: the quark CP phase sits at arccos(1/δ_S) = 65.53°, within 0.2σ. Among ~23 × 9 comparisons, one such hit is expected by chance.
   - **It is falsifiable:** LHCb and Belle II will shrink δ(CKM) to ~0.3–0.5°. If the phase stays at 65.5° as the error shrinks 3–4×, it becomes significant.
   - **Logged as a watch prediction: γ_CKM = 65.53°.**
+
+## C198 — gap drive: the "down-type flavour clash" was the plateau bug, not physics (2026-11-30)
+- C191 reported U55:knob_down OUT jointly, as if the down knobs clashed. In fact knob_eps_down had a whole-box window: its old centre sat where q_down kept the light OUT, so eps_down moved nothing.
+- Fix: the flavour ratios start at their measured values, knob_start eps_{up,down,lepton} = y_2/y_3 from the registry. A centre is reset whenever its old window misses the locked point.
+- Re-breathed: eps_down 0.0162–0.0217 and q_down 0.636–0.664 (one-host) / 0.614–0.640 (mirror), walled by U55:knob_down on both sides. **The down sector is containable; it is not a wall.**
+- b/τ (knob_btau) touches no light here, so it stays whole-box.

@@ -1656,6 +1656,9 @@
  },
  "knob_start": {
   "knob_zGM": 7.0,
-  "knob_zD": 0.05
+  "knob_zD": 0.05,
+  "knob_eps_up": 0.0036814891416752844,
+  "knob_eps_down": 0.01877300613496933,
+  "knob_eps_lepton": 0.058870373724566806
  }
 }
