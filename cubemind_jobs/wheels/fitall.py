@@ -25,7 +25,7 @@ def run(cand, rounds=3):
         if s2 >= s: state = prev_state; break   # C199 (referee R6): a round that does not improve is undone, not kept
         L, s = L2, s2
     final = sorted(k for k, x in L.items() if x != 'IN')
-    out = dict(candidate=cand, history=hist, final_not_in={k: L[k] for k in final}, kinds={k: GT.kind_of(k)[0] for k in final}, state={k: state[k] for k in sorted(state) if k.startswith('knob_') or k == 'dark_mismatch'})
+    out = dict(candidate=cand, history=hist, final_not_in={k: L[k] for k in final}, kinds={k: GT.kind_of(k)[0] for k in final}, state={k: state[k] for k in sorted(state)})   # C199: the full state (master dials too), so every light can be re-derived from the file
     json.dump(out, open(os.path.join(HERE, 'cloud_runs', f'C191_fitall_{cand}.json'), 'w'), indent=1, default=float); return out
 if __name__ == '__main__':
     for c in sys.argv[1:] or ['quiver_mirror', 'quiver_onehost']:
