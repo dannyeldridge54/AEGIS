@@ -2621,3 +2621,15 @@ Not-IN at rest: 66 → 70 (one-host rest at g_s 0.12 is 66; the fitted count is 
 
 ## C226 — balancing started (Danny 04:02: "Get them balanced")
 New candidate **quiver_onehost_bu**: the one-host with the blow-up inflaton (g_s 0.084, r 7e-13). At rest: Vol 4.5e6, m32 3.1e11, T_rh 137 GeV, 70 not IN. Running in the background (nice 19): breathe → containers → lungs → fit-all for all three candidates. Results go into a C226 addendum.
+
+## C227 — engine upgrades (Danny 04:08: "Now upgrade system" / "Loop upgrading"; lock PREREG_C227 + D1)
+
+1. **Blow-up inflation branch** (field.py, `inflation: 'blowup'`). r, n_s and A_s/A_obs are computed at the field's own Vol, W0, g_s and χ. H_INF follows, and so does T_rh (D1637). Control: at the C224 point it reproduces U65 exactly (r 7e-13, n_s 0.96411, A_s ×0.917).
+2. **U4 is branch-aware.** With infl_ns > 0, U4's n_s, r and running lights read the branch, and it gains a COBE light. With infl_ns = 0, U4 is bit-identical to before on both candidates (control PASS).
+   - D1: n_s is scored against the registry's 0.9728 ± 0.0029 (SPA+BK+DESI DR2), not Planck 0.9649. Blow-up's 0.964 is then −3.0σ: **EDGE**. This is new pressure on the blow-up route from the latest CMB+BAO data.
+3. **SERAPIS crash becomes a wall.** The SERAPIS N* math-domain error is caught: every U4 light goes OUT, with u4_wall = 1. Example: the one-host at W0 1 now scores 80 not IN instead of crashing the spin.
+4. **U36 matter_asymmetry can go OUT.** It is OUT when the AD route is invalid and the tuning chance is < 1%. The mirror is now OUT at rest; the one-host stays EDGE.
+
+**Candidate.** quiver_onehost_bu switches to the real blow-up branch. Its r now moves with g_s and W0 during the fit.
+
+Gate cards regenerated for all three candidates. Controls 26/26. Teeth all PASS on all three.

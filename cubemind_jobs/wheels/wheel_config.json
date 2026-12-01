@@ -553,7 +553,7 @@
      "dark_point": "(9,-1)"
     },
     "master": {
-     "inflation": "thread",
+     "inflation": "blowup",
      "W0": 10.026646925176768,
      "g_s": 0.084,
      "p": 0.75,
@@ -574,8 +574,7 @@
      "kappa_decay": 1.0,
      "dark_mismatch": 1.0,
      "nu1_cubic_Ms": 1.0,
-     "AD_flat_n": 6.0,
-     "r": 7e-13
+     "AD_flat_n": 6.0
     },
     "fixed": {
      "strings_scale": 2,
