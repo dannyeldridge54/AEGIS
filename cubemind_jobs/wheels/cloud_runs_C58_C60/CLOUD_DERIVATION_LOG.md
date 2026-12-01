@@ -1683,3 +1683,8 @@ On the wheel as **U59**. The control passes: CAMB r_drag at N_eff = 3.044 is 147
 - The fit uses compressed data (θ* only), so it can't see the CMB damping tail.
 - Planck alone gives N_eff = 2.99 ± 0.17. 3.20 sits about 1.2σ high, which is not excluded.
 - The same misfit is also absorbed by evolving dark energy (C183). These data cannot tell the two apart; the damping tail can.
+- C184 addendum (a gap the engine found):
+  - The registry's newest N_eff (2.99 ± 0.07, LBT Y_p + CMB, arXiv:2603.13226) is stricter than the C152 allowance the lock used. ΔN_eff 0.154 sits 3.0σ high there, so U48:extra_radiation goes OUT (knob_branch container caps at 0.0067).
+  - At the 2σ edge (ΔN = 0.09): the drift falls to 1.5σ, χ² goes 24.0 → 12.9, and H0 = 68.8.
+  - So dark radiation explains about 60% of the pitch drift within today's N_eff bound. The rest needs another piece, for example evolving dark energy (C183) or reionization τ (C179).
+  - The locked U59 light stays as scored (IN under its own rule). The conflict with U48 is recorded here.
