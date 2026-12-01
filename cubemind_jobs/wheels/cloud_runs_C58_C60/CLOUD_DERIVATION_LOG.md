@@ -2284,3 +2284,17 @@ Script: `c210_hypercharge_cycle.py`. Host a723d5aa1c7b:x2: 4400 Kähler-cone poi
 - **What would sharpen it.** A real AD yield computation for the mirror's flat direction: thermal effects, Q-balls, the exact oscillation onset. The ×5 band would shrink to a factor of order 1.
 - **What closes G24.** A higher T_rh, which ties back to the inflation wall G50. The two mirror walls are linked: a different inflaton would move both.
 - **Summary.** On the one-host the phase is generic, so G24 is closed there. On the mirror G24 stays EDGE and is now linked to G50.
+
+## C212 — the flavour powers are not simple LVS fractions (lock PREREG_C212; G48 pattern check)
+
+Script: `c212_flavour_powers.py`. Here q = −ln(y1/y3)/ln Vol, from the registry Yukawas at each candidate's own volume.
+
+| sector | one-host q (Vol 4.52e4) | mirror q (Vol 6.65e4) | nearest p/d (d ≤ 4) | light (one-host / mirror) |
+|---|---|---|---|---|
+| up (u/t) | 1.104 | 1.065 | 1 | OUT / OUT |
+| down (d/b) | 0.650 | 0.627 | 2/3 | EDGE / EDGE |
+| lepton (e/τ) | 0.763 | 0.737 | 3/4 | IN / IN (just) |
+
+**Chance baseline.** A random q in [0.5, 1.5] lands IN-close to one of the seven simple fractions 17% of the time. One IN of three happens by chance 42–43% of the time. **No pattern.**
+
+C161's hints ("q_up ≈ Vol⁻¹, q_down ≈ 1/τ_b") are retired as numerology. The lepton 3/4 is what chance gives. G48 stays a derivation wall: the lightest generation needs a real mechanism (instanton or radiative, with computed coefficients), not a power law guessed from the fit.
