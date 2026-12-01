@@ -1,6 +1,6 @@
 # Full gap table — `quiver_mirror`
 
-Counts: {'walls': 28, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 22, 'registry_unread': 0, 'registry_stale': 0}
+Counts: {'walls': 29, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 22, 'registry_unread': 0, 'registry_stale': 0}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -24,15 +24,16 @@ Counts: {'walls': 28, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | U48:lensing_S8_DES | OUT | knob_S8 | mechanism - extra small-scale suppression (G22) |
 | U50:sound | EDGE | knob_w0, knob_wa | dial - extra radiation z (C184/C186) or evolving dark energy |
 | U57:cores | OUT | dark_mismatch, knob_mgD | dial - dark_mismatch window (+ G65) |
-| U57:cores_ions | OUT | p | dial - dark_mismatch window (+ G65) |
+| U57:cores_ions | OUT | W0, knob_beta, knob_hid | dial - dark_mismatch window (+ G65) |
 | U57:plasma | OUT | knob_mgD | mechanism - a dark photon mass screens the dark plasma (G65) |
 | U58:drift | OUT | knob_w0, knob_wa | dial - extra radiation or evolving dark energy (C183/C184) |
+| U59:coupled | OUT | knob_wa | unclassified |
 | U60:moduli_axionDR | OUT | knob_zGM, knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U60:moduli_split | OUT | knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U61:IGMF | OUT | knob_B | mechanism - magnetogenesis at a flip (G64) |
 | U62:desi_dark_energy | OUT | knob_w0 | dial - evolving dark energy or the axion radiation z (C183/C186) |
 | U63:scalar_axion | OUT | knob_w0, knob_wa | mechanism - axion dark energy, c ~ 18 gives the CMB twist |
-| U63:scalar_dilaton | OUT | knob_w0 | law - a modulus-like dark energy is excluded by MICROSCOPE (needs zeta ~ 1e-6) |
+| U63:scalar_dark_energy | OUT | knob_w0, knob_wa | dial - rolling dark energy as an axion (C194) |
 
 ## Containers
 | knob | status | window | goalpost |
@@ -66,14 +67,14 @@ Counts: {'walls': 28, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob_NO3 | n/a | None | G60 |
 | knob_EWSB | open | [1e-12, 1.0] | G44 |
 | knob_M1 | empty | None | G24 |
-| knob_hid | open | [0.001, 0.5103883459495703] | G61 |
+| knob_hid | open | [0.001, 0.5609651104257222] | G61 |
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
 | knob_dark_sign | open | [1.0, 1.0] | G27 |
 | knob_zGM | open | [4.112158333685106, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [2.4377974798965637e-15, 0.1] | G65 |
+| knob_mgD | open | [3.1744305316997575e-15, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']

@@ -19,12 +19,14 @@ def run(cand):
         for x in pulses(k, cen[k], B[k]):
             x = min(max(x, B[k][0]), B[k][1]); s, L = LG.score(cand, {**base, k: x}); out |= {kk for kk in set(L) | set(L0) if L.get(kk) != L0.get(kk)}
         return out
+    BG = {'knob_zGM': cen.get('knob_zGM', 7.0)}   # C199: the volume-modulus axion radiation (z = 1 when off) saturates U48 and hides every N_eff move - hold z at its fit
     for D in others:
-        off = moves({}, D)
+        if D in BG: continue
+        off = moves(dict(BG), D)
         if not off: continue
         for K in knobs:
             if K == D: continue
-            on = moves({K: cen[K]}, D)
+            on = moves({**BG, K: cen[K]}, D)
             if not on: found.append(dict(superseded=D, by=K, moves_when_off=sorted(off)[:4]))
     control = any(f['superseded'] == 'xi_D' and f['by'] == 'knob_branch' for f in found)   # positive control: the known pair must be found
     json.dump(dict(found=found, control_PASS=control), open(os.path.join(HERE, 'cloud_runs', f'DUPES_{cand}.json'), 'w'), indent=1); return found, control

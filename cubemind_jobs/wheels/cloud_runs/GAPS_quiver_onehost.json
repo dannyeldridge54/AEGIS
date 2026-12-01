@@ -54,15 +54,13 @@
   {
    "lens": "U40:nu_inverse",
    "light": "EDGE",
-   "contained_by": [
-    "knob_MN3"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_MN3",
     "knob_MN2"
    ],
    "kind": "derivation - the heavy neutrino partners (G49)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U40:nu_osc_scale",
@@ -277,7 +275,8 @@
    "lens": "U56:alpha_MZ",
    "light": "OUT",
    "contained_by": [
-    "knob_tauY"
+    "knob_tauY",
+    "p"
    ],
    "via_knob": [
     "knob_tauY"
@@ -299,15 +298,13 @@
   {
    "lens": "U57:cores_ions",
    "light": "OUT",
-   "contained_by": [
-    "p"
-   ],
+   "contained_by": [],
    "via_knob": [
     "dark_mismatch",
     "knob_mgD"
    ],
    "kind": "dial - dark_mismatch window (+ G65)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U57:plasma",
@@ -333,6 +330,16 @@
     "knob_w0"
    ],
    "kind": "dial - extra radiation or evolving dark energy (C183/C184)",
+   "status": "contained"
+  },
+  {
+   "lens": "U59:coupled",
+   "light": "OUT",
+   "contained_by": [
+    "knob_wa"
+   ],
+   "via_knob": [],
+   "kind": "unclassified",
    "status": "contained"
   },
   {
@@ -396,13 +403,14 @@
    "status": "held by a knob"
   },
   {
-   "lens": "U63:scalar_dilaton",
+   "lens": "U63:scalar_dark_energy",
    "light": "OUT",
    "contained_by": [],
    "via_knob": [
-    "knob_w0"
+    "knob_w0",
+    "knob_wa"
    ],
-   "kind": "law - a modulus-like dark energy is excluded by MICROSCOPE (needs zeta ~ 1e-6)",
+   "kind": "dial - rolling dark energy as an axion (C194)",
    "status": "held by a knob"
   }
  ],
@@ -410,8 +418,8 @@
   "knob_tauY": {
    "status": "open",
    "window": [
-    85.341579335817,
-    89.34411900955473
+    85.9067703860056,
+    89.9693139171243
    ],
    "goalpost": "G33"
   },
@@ -426,15 +434,15 @@
   "knob_MN3": {
    "status": "open",
    "window": [
-    7773580989313.214,
-    9695745262989.744
+    8024740270242.222,
+    8863946056602.068
    ],
    "goalpost": "G49"
   },
   "knob_cpAD": {
    "status": "open",
    "window": [
-    0.0428516728544169,
+    0.04539691300235456,
     1.0
    ],
    "goalpost": "G24"
@@ -490,8 +498,8 @@
   "knob_MN2": {
    "status": "open",
    "window": [
-    19433133456778.297,
-    22411802588898.215
+    18898576003145.492,
+    21820473566963.89
    ],
    "goalpost": "G49"
   },
@@ -695,7 +703,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    1.8982681383147934e-15,
+    3.0629870463600595e-15,
     0.1
    ],
    "goalpost": "G65"
@@ -933,7 +941,7 @@
  "registry_unread": [],
  "registry_stale": [],
  "counts": {
-  "walls": 33,
+  "walls": 34,
   "uncontained": 1,
   "containers": {
    "open": 36,

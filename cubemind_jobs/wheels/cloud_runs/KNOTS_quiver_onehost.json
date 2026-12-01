@@ -159,10 +159,9 @@
   "target": null,
   "band": [
    10.756205399627842,
-   13.122023427254165
+   14.13770627439648
   ],
   "ties": [
-   "U40:nu_osc_scale",
    "U55:knob_up"
   ],
   "role": "?",
@@ -177,7 +176,6 @@
    0.12006688592959408
   ],
   "ties": [
-   "U40:nu_inverse",
    "U40:nu_osc_scale",
    "U55:knob_down",
    "U55:knob_up"
@@ -191,7 +189,7 @@
   "target": null,
   "band": [
    0.6858451759703974,
-   1.403290731688359
+   1.4131485181048222
   ],
   "ties": [
    "U13:stability",
@@ -218,7 +216,7 @@
   "kind": "compass",
   "target": null,
   "band": [
-   9.899176800266193e-07,
+   1.1955479510830577e-06,
    1.0
   ],
   "ties": [
@@ -247,13 +245,9 @@
   "target": null,
   "band": [
    1e-06,
-   0.09432062393220804
+   0.19
   ],
-  "ties": [
-   "U32:EP",
-   "U32:alpha_drift",
-   "U46:alpha_drift"
-  ],
+  "ties": [],
   "role": "master",
   "what": "chosen/assumed dial thread_amp: the band the whole field allows",
   "pinned": false

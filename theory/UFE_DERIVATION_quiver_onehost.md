@@ -1,5 +1,5 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_onehost`
-Generated 2026-11-30 22:23 by equation.py from the live wheel. Lights: **{'IN': 88, 'EDGE': 11, 'OUT': 23}**.
+Generated 2026-11-30 22:48 by equation.py from the live wheel. Lights: **{'IN': 88, 'EDGE': 11, 'OUT': 23}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
 One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 19 master choices; everything else flows along strings and is scored by 125 lenses against 105 registry anchors plus 1645 cosmological notes.
@@ -108,8 +108,8 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 ## 11. Containers (fit windows measured by turning the knobs; a derivation must land inside)
 - knob_tauY: window [85.9067703860056, 89.9693139171243] [open] from lungs C166 (centre-out breath, both ways); goalpost G33
 - knob_branch: window [1e-06, 0.003966511941395795] [open] from lungs C166 (centre-out breath, both ways); goalpost G27
-- knob_MN3: window [8024740270242.222, 8863946056602.068] [open] from lungs C166 (centre-out breath, both ways); goalpost G49
-- knob_cpAD: window [0.04539691300235456, 1.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G24
+- knob_MN3: window [8175799967376.468, 8925972455171.92] [open] from lungs C166 (centre-out breath, both ways); goalpost G49
+- knob_cpAD: window [0.04678873451612912, 1.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G24
 - knob_eps_up: window [0.0031743645876343156, 0.004269666712781552] [open] from lungs C166 (centre-out breath, both ways); goalpost G48
 - knob_eps_down: window [0.0001, 1.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G48
 - knob_eps_lepton: window [0.050670957920210626, 0.06839731642965452] [open] from lungs C166 (centre-out breath, both ways); goalpost G48

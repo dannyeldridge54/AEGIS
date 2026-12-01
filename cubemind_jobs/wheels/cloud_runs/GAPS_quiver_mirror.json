@@ -231,7 +231,9 @@
    "lens": "U57:cores_ions",
    "light": "OUT",
    "contained_by": [
-    "p"
+    "W0",
+    "knob_beta",
+    "knob_hid"
    ],
    "via_knob": [
     "dark_mismatch",
@@ -264,6 +266,16 @@
     "knob_w0"
    ],
    "kind": "dial - extra radiation or evolving dark energy (C183/C184)",
+   "status": "contained"
+  },
+  {
+   "lens": "U59:coupled",
+   "light": "OUT",
+   "contained_by": [
+    "knob_wa"
+   ],
+   "via_knob": [],
+   "kind": "unclassified",
    "status": "contained"
   },
   {
@@ -327,13 +339,14 @@
    "status": "held by a knob"
   },
   {
-   "lens": "U63:scalar_dilaton",
+   "lens": "U63:scalar_dark_energy",
    "light": "OUT",
    "contained_by": [],
    "via_knob": [
-    "knob_w0"
+    "knob_w0",
+    "knob_wa"
    ],
-   "kind": "law - a modulus-like dark energy is excluded by MICROSCOPE (needs zeta ~ 1e-6)",
+   "kind": "dial - rolling dark energy as an axion (C194)",
    "status": "held by a knob"
   }
  ],
@@ -565,7 +578,7 @@
    "status": "open",
    "window": [
     0.001,
-    0.5103883459495703
+    0.5609651104257222
    ],
    "goalpost": "G61"
   },
@@ -620,7 +633,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    2.4377974798965637e-15,
+    3.1744305316997575e-15,
     0.1
    ],
    "goalpost": "G65"
@@ -817,7 +830,7 @@
  "registry_unread": [],
  "registry_stale": [],
  "counts": {
-  "walls": 28,
+  "walls": 29,
   "uncontained": 1,
   "containers": {
    "n/a": 2,

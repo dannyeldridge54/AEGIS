@@ -276,3 +276,30 @@ AttributeError: module 'gaps' has no attribute 'build'
 - quiver_onehost gate U63:scalar_dark_energy: None -> OPEN
 - quiver_onehost: 81/122 gates closed; containers not solid both ways: ['W0']
 - TEETH: all PASS
+
+## SLOW track 2026-11-30 22:39
+- controls: 23/23 PASS
+- dupes quiver_onehost: control FAIL; new duplicates none
+- dupes quiver_mirror: control FAIL; new duplicates [('r', 'knob_cpAD')]
+- metronome quiver_mirror: swing 1 in moved 7 amp 5.457; swing 2 out moved 5 amp 0.460; swing 3 in moved 3 amp 2.627; swing 4 out moved 6 amp 0.763 -> still ticking
+- metronome quiver_onehost: swing 1 in moved 4 amp 5.087; swing 2 out moved 2 amp 0.704; swing 3 in moved 1 amp 0.172; swing 4 out moved 2 amp 0.112 -> still ticking
+- C157 SN swap: Pantheon+ w0 -0.949 (1.1 sigma from -1, dchi2 3.9); DES-Dovekie w0 -0.926 (1.6 sigma, dchi2 4.4) -> SN-ROBUST
+
+## AUTO turn 2026-11-30 22:48
+- quiver_mirror gate U38:soft_scale: OPEN -> CLOSED
+- quiver_mirror gate U39:susy_inflation: OPEN -> CLOSED
+- quiver_mirror gate U39:r_prediction: OPEN -> CLOSED
+- quiver_mirror gate U43:muon_mu_e_gamma: OPEN -> CLOSED
+- quiver_mirror gate U43:electron_EDM: OPEN -> CLOSED
+- quiver_mirror gate U43:neutron_EDM: OPEN -> CLOSED
+- quiver_mirror gate U48:lensing_S8_Planck: OPEN -> CLOSED
+- quiver_mirror gate U48:self_interaction: OPEN -> CLOSED
+- quiver_mirror gate U54:LHC_wino: OPEN -> CLOSED
+- quiver_mirror gate U12h:higgs_tanb: OPEN -> CLOSED
+- quiver_mirror gate U13:stability: OPEN -> CLOSED
+- quiver_mirror gate U13w0:wino0: OPEN -> CLOSED
+- quiver_mirror gate U12t:ewsb: OPEN -> CLOSED
+- quiver_mirror gate U13w:wino: OPEN -> CLOSED
+- quiver_mirror: 94/131 gates closed; containers not solid both ways: ['W0']
+- quiver_onehost: 81/122 gates closed; containers not solid both ways: ['W0']
+- TEETH: all PASS
