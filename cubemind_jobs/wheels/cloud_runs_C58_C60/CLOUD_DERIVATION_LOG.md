@@ -3525,3 +3525,10 @@ Each light's IN range was scanned separately, and the crossing is where all of a
 
 - Every multi-light knob triangulates: its lights agree on one common value, with no tension inside any knob.
 - The crossings are the targets a derivation must hit.
+
+## C340 — single-tie knobs: what each one is tied to (Danny 16:32)
+Each knob outside the triangulated set (C339) swept x1/4..x4 on the lead (quiver_onehost_lbu), one at a time; recorded which lights flip and the IN range.
+- Tied to one part: Li7 -> BBN Li7/H (2.52-5.04); beta -> birefringence (0.178-0.357); btau -> b/tau (1.30-2.07); ckm13, ckm23, ckmd -> CKM; pmns12, pmns13 -> PMNS.
+- Pinned hard (any move flips): MN2 -> nu_split; OmegaL -> Omega_Lambda; tauY -> hypercharge D7, sin2w, alpha(MZ) (three lights, one knob).
+- Tied to nothing (flat over x16): B, W0flux, zD. Honest label: unconstrained by the board — dead/placeholder knobs, not evidence.
+Measurement only; no adoption. Data: cloud_runs_C58_C60/C340_single_ties.json.
