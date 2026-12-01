@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 17:25",
- "code_sig": "14d1d0464e39d958",
+ "generated": "2026-12-01 17:28",
+ "code_sig": "0b45db36667f41fe",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -31,17 +31,17 @@
     }
    },
    "scales": {
-    "Vol": 41491.79372787639,
-    "M_s_in": 1988883067222602.2,
-    "M_S": 16428986939.004148,
-    "m32": 40720453020316.21,
-    "H_INF": 92011095863.2337,
-    "T_rh": 1531276157922.6204
+    "Vol": 41491.79376816593,
+    "M_s_in": 1988883066247027.0,
+    "M_S": 16428986925.203392,
+    "m32": 40720453011179.83,
+    "H_INF": 92011095804.21863,
+    "T_rh": 1531276157454.1213
    },
    "dials": {
     "W0": {
      "kind": "chord",
-     "value": 10.000072109727105,
+     "value": 10.000072117293763,
      "box": [
       0.1,
       300
@@ -95,7 +95,7 @@
     },
     "g_s": {
      "kind": "chord",
-     "value": 0.1209999769180099,
+     "value": 0.1209999769155888,
      "box": [
       0.05,
       0.6
@@ -136,7 +136,7 @@
     },
     "knob_Li7": {
      "kind": "phenomenological",
-     "value": 3.9997989124560513,
+     "value": 3.9997988913618223,
      "box": [
       1.0,
       10.0
@@ -158,7 +158,7 @@
     },
     "knob_MN2": {
      "kind": "geometry_standin",
-     "value": 20366080838021.63,
+     "value": 20366080838873.61,
      "box": [
       100000000000.0,
       1000000000000000.0
@@ -169,7 +169,7 @@
     },
     "knob_MN3": {
      "kind": "geometry_standin",
-     "value": 8705258448652.468,
+     "value": 8705258449867.199,
      "box": [
       10000000000.0,
       1e+17
@@ -202,7 +202,7 @@
     },
     "knob_S8": {
      "kind": "phenomenological",
-     "value": 0.026712152384967283,
+     "value": 0.02671215237667445,
      "box": [
       0.001,
       0.3
@@ -290,7 +290,7 @@
     },
     "knob_ckmd": {
      "kind": "geometry_standin",
-     "value": 0.5450892040447315,
+     "value": 0.5450892059960246,
      "box": [
       0.1,
       3.1
@@ -367,7 +367,7 @@
     },
     "knob_kappa": {
      "kind": "phenomenological",
-     "value": 0.08797062550338616,
+     "value": 0.08797062560815516,
      "box": [
       0.01,
       1.0
@@ -444,7 +444,7 @@
     },
     "knob_q_down": {
      "kind": "geometry_standin",
-     "value": 0.6549793864838497,
+     "value": 0.6549793864960968,
      "box": [
       0.1,
       3.0
@@ -466,7 +466,7 @@
     },
     "knob_q_up": {
      "kind": "geometry_standin",
-     "value": 1.1125810117215267,
+     "value": 1.1125810116938406,
      "box": [
       0.1,
       3.0
@@ -477,7 +477,7 @@
     },
     "knob_tauY": {
      "kind": "dead",
-     "value": 83.0665013263081,
+     "value": 83.06650132630759,
      "box": [
       1.0,
       10000.0
@@ -488,7 +488,7 @@
     },
     "knob_w0": {
      "kind": "phenomenological",
-     "value": -0.7942660679067861,
+     "value": -0.794266067406675,
      "box": [
       -1.6,
       -0.3
@@ -499,7 +499,7 @@
     },
     "knob_wa": {
      "kind": "phenomenological",
-     "value": -0.7916500076456954,
+     "value": -0.7916500058972606,
      "box": [
       -3.0,
       1.0
@@ -521,7 +521,7 @@
     },
     "knob_zGM": {
      "kind": "theory_nuisance",
-     "value": 6.419016131383336,
+     "value": 6.419016131519088,
      "box": [
       0.3,
       10.0
@@ -586,7 +586,7 @@
     },
     "p": {
      "kind": "chord",
-     "value": 0.7349999116723188,
+     "value": 0.7349999116630981,
      "box": [
       0.5,
       2.0
@@ -736,7 +736,7 @@
      "unit": "U32",
      "state": "IN",
      "residual": 0.0,
-     "margin": -83.07594063674176,
+     "margin": -83.07594063477971,
      "pull": null,
      "scored": false,
      "na": true,
@@ -930,8 +930,8 @@
      "kind": "condition",
      "unit": "U36",
      "state": "OUT",
-     "residual": 88.05593275729926,
-     "margin": 8.805593275729926,
+     "residual": 88.05593274748897,
+     "margin": 8.805593274748897,
      "pull": null,
      "scored": false,
      "na": true,
@@ -999,8 +999,8 @@
      "kind": "condition",
      "unit": "U36",
      "state": "IN",
-     "residual": 1.4866516931350304e-09,
-     "margin": -2.032673943077221,
+     "residual": 1.4866516984935208e-09,
+     "margin": -2.032673942716781,
      "pull": null,
      "scored": false,
      "na": false,
@@ -1077,8 +1077,8 @@
      "kind": "condition",
      "unit": "U38",
      "state": "IN",
-     "residual": 0.04221692351993089,
-     "margin": -0.3143751385203708,
+     "residual": 0.0422169231703581,
+     "margin": -0.3143751393660119,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1107,8 +1107,8 @@
      "kind": "condition",
      "unit": "U39",
      "state": "IN",
-     "residual": 2.3044249645805373e-25,
-     "margin": -5.672979615259313,
+     "residual": 2.3044249356128387e-25,
+     "margin": -5.6729796165163595,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1120,8 +1120,8 @@
      "kind": "condition",
      "unit": "U39",
      "state": "IN",
-     "residual": 1.9244215420982346e-05,
-     "margin": -1.0858290417877101,
+     "residual": 1.924421565793656e-05,
+     "margin": -1.0858290405563973,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1133,8 +1133,8 @@
      "kind": "condition",
      "unit": "U39",
      "state": "IN",
-     "residual": 0.002649307867001571,
-     "margin": -0.5932131908976768,
+     "residual": 0.002649307858936157,
+     "margin": -0.593213191202515,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1146,8 +1146,8 @@
      "kind": "bound",
      "unit": "U40",
      "state": "IN",
-     "residual": 5.1703923201767016e-11,
-     "margin": -2.368548745328734,
+     "residual": 5.170392345538215e-11,
+     "margin": -2.3685487448382196,
      "pull": null,
      "scored": false,
      "na": true,
@@ -1162,8 +1162,8 @@
      "kind": "bound",
      "unit": "U40",
      "state": "IN",
-     "residual": 0.002367372619887337,
-     "margin": -0.6044790618160568,
+     "residual": 0.002367372642885073,
+     "margin": -0.6044790608434609,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1178,8 +1178,8 @@
      "kind": "bound",
      "unit": "U40",
      "state": "IN",
-     "residual": 0.32236454170321205,
-     "margin": -0.09665637753112048,
+     "residual": 0.3223645095017813,
+     "margin": -0.09665638921668353,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1194,8 +1194,8 @@
      "kind": "bound",
      "unit": "U40",
      "state": "IN",
-     "residual": 2.6516858818442126e-39,
-     "margin": -8.882562300721952,
+     "residual": 2.6516858778434378e-39,
+     "margin": -8.882562300872829,
      "pull": null,
      "scored": false,
      "na": true,
@@ -1223,9 +1223,9 @@
      "kind": "pull",
      "unit": "U43",
      "state": "IN",
-     "residual": 4.502261398983954e-25,
-     "margin": -56.753194701754744,
-     "pull": 4.502261398983954e-25,
+     "residual": 4.502261414112001e-25,
+     "margin": -56.753194698394644,
+     "pull": 4.502261414112001e-25,
      "scored": true,
      "na": false,
      "sector": "S14",
@@ -1236,9 +1236,9 @@
      "kind": "pull",
      "unit": "U43",
      "state": "IN",
-     "residual": 7.409833116668516e-13,
-     "margin": -28.623945471795427,
-     "pull": 7.409833116668516e-13,
+     "residual": 7.409833129117405e-13,
+     "margin": -28.623945470115377,
+     "pull": 7.409833129117405e-13,
      "scored": true,
      "na": false,
      "sector": "S14",
@@ -1249,9 +1249,9 @@
      "kind": "pull",
      "unit": "U43",
      "state": "IN",
-     "residual": 3.3755906420378806e-14,
-     "margin": -31.71276816841543,
-     "pull": 3.3755906420378806e-14,
+     "residual": 3.375590647709041e-14,
+     "margin": -31.71276816673538,
+     "pull": 3.375590647709041e-14,
      "scored": true,
      "na": false,
      "sector": "S14",
@@ -1307,9 +1307,9 @@
      "kind": "pull",
      "unit": "U43",
      "state": "IN",
-     "residual": 1.6810406745424866e-48,
-     "margin": -110.69781859350596,
-     "pull": 1.6810406745424866e-48,
+     "residual": 1.6810406786653582e-48,
+     "margin": -110.69781859105339,
+     "pull": 1.6810406786653582e-48,
      "scored": true,
      "na": false,
      "sector": "S14",
@@ -1320,8 +1320,8 @@
      "kind": "bound",
      "unit": "U44",
      "state": "IN",
-     "residual": 4.490653324940705e-44,
-     "margin": -9.981174589390061,
+     "residual": 4.490653318165359e-44,
+     "margin": -9.981174589540938,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1333,8 +1333,8 @@
      "kind": "bound",
      "unit": "U44",
      "state": "IN",
-     "residual": 1.377732291465837e-145,
-     "margin": -33.35543996036655,
+     "residual": 1.3777322956810644e-145,
+     "margin": -33.3554399600606,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1346,8 +1346,8 @@
      "kind": "bound",
      "unit": "U44",
      "state": "IN",
-     "residual": 7.318847577223481e-32,
-     "margin": -7.169227009503594,
+     "residual": 7.318847590731192e-32,
+     "margin": -7.169227009319033,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1359,8 +1359,8 @@
      "kind": "bound",
      "unit": "U44",
      "state": "IN",
-     "residual": 3.2542043044261987e-90,
-     "margin": -20.605271057701245,
+     "residual": 3.254204339077596e-90,
+     "margin": -20.605271056636425,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1372,8 +1372,8 @@
      "kind": "bound",
      "unit": "U44",
      "state": "IN",
-     "residual": 7.369334708156553e-128,
-     "margin": -29.273356447137495,
+     "residual": 7.369334732957839e-128,
+     "margin": -29.273356446800943,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1385,8 +1385,8 @@
      "kind": "bound",
      "unit": "U44",
      "state": "IN",
-     "residual": 1.1352913355923885e-131,
-     "margin": -30.151175788088285,
+     "residual": 1.135291341161207e-131,
+     "margin": -30.15117578759777,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1398,9 +1398,9 @@
      "kind": "pull",
      "unit": "U44",
      "state": "IN",
-     "residual": -0.7112902977120777,
-     "margin": -1.0338218181148489,
-     "pull": -0.7112902977120777,
+     "residual": -0.7112902744046092,
+     "margin": -1.0338218508827202,
+     "pull": -0.7112902744046092,
      "scored": true,
      "na": false,
      "sector": "S6",
@@ -1469,8 +1469,8 @@
      "kind": "condition",
      "unit": "U45",
      "state": "IN",
-     "residual": 0.007734864013057165,
-     "margin": -0.48581474509974976,
+     "residual": 0.0077348640115154545,
+     "margin": -0.48581474511975886,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1612,9 +1612,9 @@
      "kind": "pull",
      "unit": "U48",
      "state": "IN",
-     "residual": 1.7312842199173801,
-     "margin": -0.1442837237845196,
-     "pull": 1.7312842199173801,
+     "residual": 1.7312842204923462,
+     "margin": -0.1442837234524158,
+     "pull": 1.7312842204923462,
      "scored": true,
      "na": false,
      "sector": "S13",
@@ -1627,9 +1627,9 @@
      "kind": "pull",
      "unit": "U48",
      "state": "IN",
-     "residual": -1.709583796999336,
-     "margin": -0.15689723323803814,
-     "pull": -1.709583796999336,
+     "residual": -1.709583796468598,
+     "margin": -0.15689723354848675,
+     "pull": -1.709583796468598,
      "scored": true,
      "na": false,
      "sector": "S13",
@@ -1642,9 +1642,9 @@
      "kind": "pull",
      "unit": "U48",
      "state": "IN",
-     "residual": -0.29025496449951943,
-     "margin": -1.930142734891513,
-     "pull": -0.29025496449951943,
+     "residual": -0.29025496411620877,
+     "margin": -1.9301427362121129,
+     "pull": -0.29025496411620877,
      "scored": true,
      "na": false,
      "sector": "S13",
@@ -1657,9 +1657,9 @@
      "kind": "pull",
      "unit": "U48",
      "state": "IN",
-     "residual": 1.0768829000176678,
-     "margin": -0.6190765162286028,
-     "pull": 1.0768829000176678,
+     "residual": 1.076882900010702,
+     "margin": -0.6190765162350713,
+     "pull": 1.076882900010702,
      "scored": false,
      "na": false,
      "sector": "S11",
@@ -1673,8 +1673,8 @@
      "kind": "bound",
      "unit": "U48",
      "state": "IN",
-     "residual": 7.401018799789965e-61,
-     "margin": -13.845607300625579,
+     "residual": 7.401018897893236e-61,
+     "margin": -13.845607299300042,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1686,8 +1686,8 @@
      "kind": "bound",
      "unit": "U48",
      "state": "IN",
-     "residual": 2.4643667824601042e-76,
-     "margin": -17.409453217643634,
+     "residual": 2.464366880458344e-76,
+     "margin": -17.409453213667025,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1738,8 +1738,8 @@
      "kind": "bound",
      "unit": "U49",
      "state": "IN",
-     "residual": 1.047971491865224e-05,
-     "margin": -1.1466063841998015,
+     "residual": 1.0479714891156063e-05,
+     "margin": -1.146606384462178,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1751,8 +1751,8 @@
      "kind": "bound",
      "unit": "U50",
      "state": "IN",
-     "residual": 0.00245439005319903,
-     "margin": -0.6008649553412242,
+     "residual": 0.0024543898778014886,
+     "margin": -0.6008649624962761,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1767,8 +1767,8 @@
      "kind": "bound",
      "unit": "U58",
      "state": "IN",
-     "residual": 5.8881147776779075e-12,
-     "margin": -2.5858085241197535,
+     "residual": 5.888125008961125e-12,
+     "margin": -2.5858083503582914,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1783,8 +1783,8 @@
      "kind": "bound",
      "unit": "U59",
      "state": "IN",
-     "residual": 1.1190658781580369e-09,
-     "margin": -2.061077153644144,
+     "residual": 1.1190664148795786e-09,
+     "margin": -2.0610771056825876,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1796,9 +1796,9 @@
      "kind": "pull",
      "unit": "U60",
      "state": "IN",
-     "residual": 0.93654004287481,
-     "margin": -0.7587101805636972,
-     "pull": 0.93654004287481,
+     "residual": 0.9365400428678441,
+     "margin": -0.7587101805711352,
+     "pull": 0.9365400428678441,
      "scored": true,
      "na": false,
      "sector": "S5",
@@ -1812,8 +1812,8 @@
      "kind": "bound",
      "unit": "U60",
      "state": "IN",
-     "residual": 7.046722733965026e-20,
-     "margin": -4.409913921156834,
+     "residual": 7.046722733972887e-20,
+     "margin": -4.409913921156722,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1828,8 +1828,8 @@
      "kind": "bound",
      "unit": "U60",
      "state": "IN",
-     "residual": 1.3843337258981417e-46,
-     "margin": -10.559369531816884,
+     "residual": 1.3843337156836934e-46,
+     "margin": -10.559369532554745,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1844,8 +1844,8 @@
      "kind": "bound",
      "unit": "U61",
      "state": "IN",
-     "residual": 1.679291182706138e-141,
-     "margin": -32.41461263228324,
+     "residual": 1.6792912002336023e-141,
+     "margin": -32.41461263123949,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1872,8 +1872,8 @@
      "kind": "bound",
      "unit": "U62",
      "state": "IN",
-     "residual": 0.0006563240207098901,
-     "margin": -0.7328527776997716,
+     "residual": 0.0006563239976991698,
+     "margin": -0.7328527812069224,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1888,8 +1888,8 @@
      "kind": "bound",
      "unit": "U65",
      "state": "OUT",
-     "residual": 20.955893418373638,
-     "margin": 2.095589341758119,
+     "residual": 20.955893415317792,
+     "margin": 2.0955893414525346,
      "pull": null,
      "scored": false,
      "na": false,
@@ -1901,8 +1901,8 @@
      "kind": "bound",
      "unit": "U65",
      "state": "OUT",
-     "residual": 4.198204406738011,
-     "margin": 0.4183067898650516,
+     "residual": 4.198204453243586,
+     "margin": 0.41830679458653786,
      "pull": null,
      "scored": false,
      "na": false,
@@ -1915,7 +1915,7 @@
      "unit": "U69",
      "state": "IN",
      "residual": 0.0,
-     "margin": -654.5879363315325,
+     "margin": -654.5879363301967,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1927,8 +1927,8 @@
      "kind": "bound",
      "unit": "U72",
      "state": "IN",
-     "residual": 5.74367600339151e-11,
-     "margin": -2.358033659884554,
+     "residual": 5.743676079526062e-11,
+     "margin": -2.358033658559017,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1940,8 +1940,8 @@
      "kind": "bound",
      "unit": "U68",
      "state": "IN",
-     "residual": 2.6059786131854023e-22,
-     "margin": -4.969906377395928,
+     "residual": 2.6059786477286044e-22,
+     "margin": -4.969906376070391,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1953,8 +1953,8 @@
      "kind": "bound",
      "unit": "U77",
      "state": "IN",
-     "residual": 2.012255450723479e-133,
-     "margin": -30.554456116044953,
+     "residual": 2.012255424910674e-133,
+     "margin": -30.554456117327735,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1966,8 +1966,8 @@
      "kind": "bound",
      "unit": "U77",
      "state": "IN",
-     "residual": 1.546583909913408e-144,
-     "margin": -33.113620482152555,
+     "residual": 1.546583934881173e-144,
+     "margin": -33.113620480538174,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1979,8 +1979,8 @@
      "kind": "bound",
      "unit": "U70",
      "state": "IN",
-     "residual": 1.0826981883930454e-67,
-     "margin": -15.419374498249853,
+     "residual": 1.0826981937037925e-67,
+     "margin": -15.41937449775934,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1992,8 +1992,8 @@
      "kind": "bound",
      "unit": "U73",
      "state": "IN",
-     "residual": 1.6401363578680493e-22,
-     "margin": -5.016209266244776,
+     "residual": 1.640136349822952e-22,
+     "margin": -5.016209266735291,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2005,8 +2005,8 @@
      "kind": "bound",
      "unit": "U74",
      "state": "IN",
-     "residual": 3.1647755492259084e-09,
-     "margin": -1.957118369879888,
+     "residual": 3.164775522638756e-09,
+     "margin": -1.957118370719984,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2018,8 +2018,8 @@
      "kind": "bound",
      "unit": "U64",
      "state": "IN",
-     "residual": 1.9100153683455107e-124,
-     "margin": -28.48734402429813,
+     "residual": 1.9100153953125757e-124,
+     "margin": -28.487344022886255,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2076,8 +2076,8 @@
      "kind": "bound",
      "unit": "U51",
      "state": "IN",
-     "residual": 0.0022388781559109674,
-     "margin": -0.6100660713887821,
+     "residual": 0.002238878047094535,
+     "margin": -0.6100660762545357,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2102,8 +2102,8 @@
      "kind": "bound",
      "unit": "U52",
      "state": "IN",
-     "residual": 8.781125300163812e-211,
-     "margin": -48.36728500560036,
+     "residual": 8.78112536249856e-211,
+     "margin": -48.36728500489048,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2115,8 +2115,8 @@
      "kind": "bound",
      "unit": "U52",
      "state": "IN",
-     "residual": 5.792920770473699e-69,
-     "margin": -15.71217348013378,
+     "residual": 5.792920811596679e-69,
+     "margin": -15.712173479423898,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2141,8 +2141,8 @@
      "kind": "bound",
      "unit": "U54",
      "state": "IN",
-     "residual": 1.5232276471209085e-09,
-     "margin": -2.0302434300611187,
+     "residual": 1.5232276471209032e-09,
+     "margin": -2.030243430061119,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2154,8 +2154,8 @@
      "kind": "bound",
      "unit": "U54",
      "state": "IN",
-     "residual": 1.272448410368445e-74,
-     "margin": -17.015035395488884,
+     "residual": 1.2724484210573472e-74,
+     "margin": -17.01503539464886,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2180,8 +2180,8 @@
      "kind": "bound",
      "unit": "U55",
      "state": "IN",
-     "residual": 9.638753953759155e-44,
-     "margin": -9.904795224937889,
+     "residual": 9.648872720595772e-44,
+     "margin": -9.904690299972927,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2196,8 +2196,8 @@
      "kind": "bound",
      "unit": "U55",
      "state": "IN",
-     "residual": 0.07819159800679479,
-     "margin": -0.2509242546629492,
+     "residual": 0.0781915946977256,
+     "margin": -0.2509242590625597,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2213,8 +2213,8 @@
      "kind": "bound",
      "unit": "U55",
      "state": "IN",
-     "residual": 6.39821700036095e-08,
-     "margin": -1.656466135410369,
+     "residual": 6.398217000359972e-08,
+     "margin": -1.656466135410384,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2226,8 +2226,8 @@
      "kind": "bound",
      "unit": "U56",
      "state": "IN",
-     "residual": 0.31394558466369604,
-     "margin": -0.09974594378871822,
+     "residual": 0.3139455570544953,
+     "margin": -0.09974595403555493,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2239,8 +2239,8 @@
      "kind": "bound",
      "unit": "U56",
      "state": "IN",
-     "residual": 1.0652793267244338e-09,
-     "margin": -2.0660028793026917,
+     "residual": 1.0652792821241956e-09,
+     "margin": -2.0660028834894093,
      "pull": null,
      "scored": false,
      "na": false,
@@ -2254,8 +2254,8 @@
      "kind": "bound",
      "unit": "U57",
      "state": "IN",
-     "residual": 4.578030669832366e-07,
-     "margin": -1.4596826501153395,
+     "residual": 4.5780304887419134e-07,
+     "margin": -1.4596826540709813,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2270,8 +2270,8 @@
      "kind": "bound",
      "unit": "U57",
      "state": "IN",
-     "residual": 1.1492106248104041e-54,
-     "margin": -12.420051972820106,
+     "residual": 1.1492106702924071e-54,
+     "margin": -12.420051968862433,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2298,8 +2298,8 @@
      "kind": "bound",
      "unit": "U53",
      "state": "IN",
-     "residual": 4.407873321309508e-14,
-     "margin": -3.0752798968838873,
+     "residual": 4.407873152980351e-14,
+     "margin": -3.0752799007027165,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2313,8 +2313,8 @@
      "kind": "bound",
      "unit": "U53",
      "state": "IN",
-     "residual": 0.19146433895297715,
-     "margin": -0.15557945627579883,
+     "residual": 0.1914643393285636,
+     "margin": -0.1555794560602554,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2328,8 +2328,8 @@
      "kind": "bound",
      "unit": "U53",
      "state": "IN",
-     "residual": 2.068623298644604e-17,
-     "margin": -3.8417063267999287,
+     "residual": 2.0686232192014978e-17,
+     "margin": -3.8417063306403136,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2379,8 +2379,8 @@
      "kind": "bound",
      "unit": "U42",
      "state": "IN",
-     "residual": 9.412845657967882e-47,
-     "margin": -10.597942405497834,
+     "residual": 9.4227272662069e-47,
+     "margin": -10.597837480532872,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2397,8 +2397,8 @@
      "kind": "bound",
      "unit": "U42",
      "state": "IN",
-     "residual": 7.942049792687449e-05,
-     "margin": -0.9440714352228945,
+     "residual": 7.94204944328208e-05,
+     "margin": -0.944071439622505,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2451,8 +2451,8 @@
      "kind": "bound",
      "unit": "U42",
      "state": "IN",
-     "residual": 0.005445392762775093,
-     "margin": -0.5210261460563911,
+     "residual": 0.005445392584353022,
+     "margin": -0.5210261493418897,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2469,8 +2469,8 @@
      "kind": "bound",
      "unit": "U42",
      "state": "IN",
-     "residual": 0.00010743188860712588,
-     "margin": -0.9138599789129396,
+     "residual": 0.0001074318920973864,
+     "margin": -0.9138599756639528,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2553,8 +2553,8 @@
      "kind": "bound",
      "unit": "U41",
      "state": "EDGE",
-     "residual": 71.69227009503594,
-     "margin": 7.169227009503594,
+     "residual": 71.69227009319033,
+     "margin": 7.169227009319033,
      "pull": null,
      "scored": false,
      "na": false,
@@ -2569,8 +2569,8 @@
      "kind": "condition",
      "unit": "U29",
      "state": "EDGE",
-     "residual": 477.5434580173143,
-     "margin": 47.75434580173143,
+     "residual": 477.54345799769374,
+     "margin": 47.754345799769375,
      "pull": null,
      "scored": false,
      "na": true,
@@ -2725,9 +2725,9 @@
      "kind": "pull",
      "unit": "U4",
      "state": "IN",
-     "residual": 1.0447218900097683,
-     "margin": -0.6493964645250424,
-     "pull": 1.0447218900097683,
+     "residual": 1.0447218899588513,
+     "margin": -0.6493964645737799,
+     "pull": 1.0447218899588513,
      "scored": true,
      "na": false,
      "sector": "S4",
@@ -2738,8 +2738,8 @@
      "kind": "bound",
      "unit": "U4",
      "state": "IN",
-     "residual": 1.021949725820528e-54,
-     "margin": -12.431788272306335,
+     "residual": 1.0219497127111495e-54,
+     "margin": -12.431788273589117,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2751,9 +2751,9 @@
      "kind": "pull",
      "unit": "U4",
      "state": "IN",
-     "residual": -1.2484811266558697,
-     "margin": -0.47121946675199744,
-     "pull": -1.2484811266558697,
+     "residual": -1.248481126656556,
+     "margin": -0.4712194667514477,
+     "pull": -1.248481126656556,
      "scored": true,
      "na": false,
      "sector": "S4",
@@ -2894,8 +2894,8 @@
      "kind": "condition",
      "unit": "U9w",
      "state": "IN",
-     "residual": 6.436313502004032e-10,
-     "margin": -2.1163894990984335,
+     "residual": 6.436313529550359e-10,
+     "margin": -2.1163894986704506,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2959,8 +2959,8 @@
      "kind": "bound",
      "unit": "U13w",
      "state": "IN",
-     "residual": 7.7023803534422e-62,
-     "margin": -14.071874634773348,
+     "residual": 7.7023804356900296e-62,
+     "margin": -14.071874633705523,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2972,8 +2972,8 @@
      "kind": "bound",
      "unit": "U23",
      "state": "IN",
-     "residual": 9.100677511203739e-57,
-     "margin": -12.903900143812859,
+     "residual": 9.100677607526501e-57,
+     "margin": -12.903900142754445,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2998,8 +2998,8 @@
      "kind": "bound",
      "unit": "U24",
      "state": "IN",
-     "residual": 2.02102943004299e-20,
-     "margin": -4.5348094859446215,
+     "residual": 2.021029419249245e-20,
+     "margin": -4.534809486478693,
      "pull": null,
      "scored": true,
      "na": false,
@@ -3011,9 +3011,9 @@
      "kind": "pull",
      "unit": "U24",
      "state": "IN",
-     "residual": 0.7715914776287967,
-     "margin": -0.9524472236352735,
-     "pull": 0.7715914776287967,
+     "residual": 0.7715914776289082,
+     "margin": -0.9524472236351289,
+     "pull": 0.7715914776289082,
      "scored": false,
      "na": false,
      "sector": "S5",
@@ -3115,8 +3115,8 @@
      "kind": "condition",
      "unit": "U22",
      "state": "IN",
-     "residual": 1.668893420683634e-18,
-     "margin": -4.09343708894405,
+     "residual": 1.6688934177114944e-18,
+     "margin": -4.0934370891221405,
      "pull": null,
      "scored": true,
      "na": false,
@@ -3130,8 +3130,8 @@
      "kind": "bound",
      "unit": "U18",
      "state": "IN",
-     "residual": 0.0001352562636350098,
-     "margin": -0.8908271700881683,
+     "residual": 0.00013525625715558707,
+     "margin": -0.8908271748789713,
      "pull": null,
      "scored": false,
      "na": true,
@@ -3143,8 +3143,8 @@
      "kind": "bound",
      "unit": "U18",
      "state": "IN",
-     "residual": 0.3932004462517228,
-     "margin": -0.0730401870784307,
+     "residual": 0.39320042804100314,
+     "margin": -0.07304019267989283,
      "pull": null,
      "scored": false,
      "na": true,
@@ -3156,8 +3156,8 @@
      "kind": "bound",
      "unit": "U18",
      "state": "IN",
-     "residual": 1.3530821640940773e-13,
-     "margin": -2.9631221134235446,
+     "residual": 1.3530813211484733e-13,
+     "margin": -2.963122175721747,
      "pull": null,
      "scored": false,
      "na": true,
@@ -3169,9 +3169,9 @@
      "kind": "pull",
      "unit": "U19",
      "state": "IN",
-     "residual": 1.0611300848997138,
-     "margin": -0.6338127225060681,
-     "pull": 1.0611300848997138,
+     "residual": 1.0611300848998007,
+     "margin": -0.6338127225059863,
+     "pull": 1.0611300848998007,
      "scored": false,
      "na": false,
      "sector": "S6",
@@ -3182,9 +3182,9 @@
      "kind": "pull",
      "unit": "U19",
      "state": "IN",
-     "residual": -0.9361533230012193,
-     "margin": -0.7591231898540963,
-     "pull": -0.9361533230012193,
+     "residual": -0.9361533230011807,
+     "margin": -0.7591231898541375,
+     "pull": -0.9361533230011807,
      "scored": false,
      "na": false,
      "sector": "S6",
@@ -3292,87 +3292,87 @@
     {
      "dial": "W0",
      "light": "U40:nu_inverse",
-     "weight": 0.091932720514198
+     "weight": 0.0919327214062056
     },
     {
      "dial": "g_s",
      "light": "U40:nu_inverse",
-     "weight": -1.909662945890514
+     "weight": -1.9096629644934933
     },
     {
      "dial": "knob_MN3",
      "light": "U40:nu_inverse",
-     "weight": 0.7754227542607178
+     "weight": 0.7754227617836243
     },
     {
      "dial": "p",
      "light": "U40:nu_inverse",
-     "weight": -0.0067047412008640886
+     "weight": -0.006704741266644152
     },
     {
      "dial": "W0",
      "light": "U40:nu_osc_scale",
-     "weight": -129.35074769921565
+     "weight": -129.35073832267162
     },
     {
      "dial": "g_s",
      "light": "U40:nu_osc_scale",
-     "weight": 2766.779521159106
+     "weight": 2766.7794885460767
     },
     {
      "dial": "knob_MN3",
      "light": "U40:nu_osc_scale",
-     "weight": -1220.1220534067868
+     "weight": -1220.1220141547312
     },
     {
      "dial": "p",
      "light": "U40:nu_osc_scale",
-     "weight": 9.388259591884266
+     "weight": 9.388258898791848
     },
     {
      "dial": "knob_ckmd",
      "light": "U42:CKM",
-     "weight": -0.17116811711828733
+     "weight": -0.1711681127004432
     },
     {
      "dial": "W0",
      "light": "U42:down_masses",
-     "weight": -0.004269052671359101
+     "weight": -0.004269052502179889
     },
     {
      "dial": "g_s",
      "light": "U42:down_masses",
-     "weight": 0.19213873151413138
+     "weight": 0.192138724417614
     },
     {
      "dial": "knob_kappa",
      "light": "U42:down_masses",
-     "weight": -0.010467047785034675
+     "weight": -0.010467047370802366
     },
     {
      "dial": "p",
      "light": "U42:down_masses",
-     "weight": -0.037081729112908426
+     "weight": -0.03708172765629089
     },
     {
      "dial": "knob_MN2",
      "light": "U42:nu_split",
-     "weight": -0.7750487245963565
+     "weight": -0.7750487438281276
     },
     {
      "dial": "knob_MN3",
      "light": "U42:nu_split",
-     "weight": 3.910559123549668
+     "weight": 3.9105592059447303
     },
     {
      "dial": "g_s",
      "light": "U42:up_masses",
-     "weight": -1.6902535405475686e-06
+     "weight": -1.690258899814272e-06
     },
     {
      "dial": "knob_Li7",
      "light": "U44:BBN_elements_Li7H",
-     "weight": -9.944333062426416
+     "weight": -9.94433315758574
     },
     {
      "dial": "knob_OmegaL",
@@ -3382,17 +3382,17 @@
     {
      "dial": "W0",
      "light": "U48:lensing_S8_DES",
-     "weight": -6.47473602510828e-05
+     "weight": -6.47473648029972e-05
     },
     {
      "dial": "g_s",
      "light": "U48:lensing_S8_DES",
-     "weight": 0.0007294248260958363
+     "weight": 0.0007294248214328996
     },
     {
      "dial": "knob_S8",
      "light": "U48:lensing_S8_DES",
-     "weight": -10.563704179742718
+     "weight": -10.56370417646756
     },
     {
      "dial": "p",
@@ -3402,17 +3402,17 @@
     {
      "dial": "W0",
      "light": "U48:lensing_S8_KiDS",
-     "weight": -4.316490684330705e-05
+     "weight": -4.316490989642037e-05
     },
     {
      "dial": "g_s",
      "light": "U48:lensing_S8_KiDS",
-     "weight": 0.0004862832174157279
+     "weight": 0.000486283214334859
     },
     {
      "dial": "knob_S8",
      "light": "U48:lensing_S8_KiDS",
-     "weight": -7.04246945316183
+     "weight": -7.042469450978383
     },
     {
      "dial": "p",
@@ -3422,42 +3422,42 @@
     {
      "dial": "W0",
      "light": "U48:lensing_S8_Planck",
-     "weight": -5.97667940693824e-05
+     "weight": -5.9766798288229896e-05
     },
     {
      "dial": "g_s",
      "light": "U48:lensing_S8_Planck",
-     "weight": 0.0006733152241311651
+     "weight": 0.0006733152198012953
     },
     {
      "dial": "knob_S8",
      "light": "U48:lensing_S8_Planck",
-     "weight": -9.751111550531869
+     "weight": -9.75111154750851
     },
     {
      "dial": "p",
      "light": "U48:lensing_S8_Planck",
-     "weight": -9.641090481515838e-05
+     "weight": -9.641090492618068e-05
     },
     {
      "dial": "knob_w0",
      "light": "U49:chronometers",
-     "weight": -2.5334833985246715e-05
+     "weight": -2.5334833757459227e-05
     },
     {
      "dial": "knob_wa",
      "light": "U49:chronometers",
-     "weight": -4.021821691797622e-05
+     "weight": -4.021821628966243e-05
     },
     {
      "dial": "W0",
      "light": "U4:n_s",
-     "weight": -0.18471403448949691
+     "weight": -0.1847140344893859
     },
     {
      "dial": "g_s",
      "light": "U4:n_s",
-     "weight": 7.595489538187887
+     "weight": 7.595489538608883
     },
     {
      "dial": "W0",
@@ -3467,122 +3467,122 @@
     {
      "dial": "g_s",
      "light": "U4:running",
-     "weight": 0.1023846227423685
+     "weight": 0.10238462274858574
     },
     {
      "dial": "knob_w0",
      "light": "U50:sound",
-     "weight": -0.22215594498036323
+     "weight": -0.22215592425527295
     },
     {
      "dial": "knob_wa",
      "light": "U50:sound",
-     "weight": -0.20673477964627324
+     "weight": -0.20673475869333613
     },
     {
      "dial": "knob_w0",
      "light": "U51:growth",
-     "weight": -0.15617627633334719
+     "weight": -0.15617626898060746
     },
     {
      "dial": "knob_wa",
      "light": "U51:growth",
-     "weight": -0.11163532353133845
+     "weight": -0.11163531832536565
     },
     {
      "dial": "W0",
      "light": "U53:a2_a3_meet",
-     "weight": 3.0667565478519454
+     "weight": 3.066756552759992
     },
     {
      "dial": "g_s",
      "light": "U53:a2_a3_meet",
-     "weight": -19.09462781543282
+     "weight": -19.094627846918353
     },
     {
      "dial": "p",
      "light": "U53:a2_a3_meet",
-     "weight": -0.291299803279049
+     "weight": -0.29129980366029956
     },
     {
      "dial": "knob_tauY",
      "light": "U53:sin2w",
-     "weight": 2.1600501235982004e-06
+     "weight": 2.160050097613699e-06
     },
     {
      "dial": "W0",
      "light": "U55:knob_down",
-     "weight": -4.04266490991682
+     "weight": -4.042664763083441
     },
     {
      "dial": "g_s",
      "light": "U55:knob_down",
-     "weight": 164.29304862050307
+     "weight": 164.29304353456666
     },
     {
      "dial": "knob_kappa",
      "light": "U55:knob_down",
-     "weight": -9.907419388793983
+     "weight": -9.907419029619875
     },
     {
      "dial": "p",
      "light": "U55:knob_down",
-     "weight": -34.88564034258941
+     "weight": -34.88563909429993
     },
     {
      "dial": "g_s",
      "light": "U55:knob_up",
-     "weight": -0.0017307542037787423
+     "weight": -0.0017307596914600764
     },
     {
      "dial": "knob_q_up",
      "light": "U55:knob_up",
-     "weight": 3.640177826859917e-05
+     "weight": 3.6402155179280173e-05
     },
     {
      "dial": "W0",
      "light": "U56:np",
-     "weight": -79.61002868749215
+     "weight": -79.61002354001518
     },
     {
      "dial": "g_s",
      "light": "U56:np",
-     "weight": 498.69793261797025
+     "weight": 498.6979069756885
     },
     {
      "dial": "knob_q_down",
      "light": "U56:np",
-     "weight": -1871.2298477972467
+     "weight": -1871.2298153883457
     },
     {
      "dial": "knob_q_up",
      "light": "U56:np",
-     "weight": 1406.0473069155494
+     "weight": 1406.0472728107159
     },
     {
      "dial": "W0",
      "light": "U57:cores",
-     "weight": -0.00013705475088417068
+     "weight": -0.00013705474548023164
     },
     {
      "dial": "g_s",
      "light": "U57:cores",
-     "weight": 0.0032079559799437374
+     "weight": 0.0032079556152546733
     },
     {
      "dial": "p",
      "light": "U57:cores",
-     "weight": -0.00019667507056131544
+     "weight": -0.0001966750491829996
     },
     {
      "dial": "knob_w0",
      "light": "U59:coupled",
-     "weight": 1.3027910842876904e-06
+     "weight": 1.3027916452343134e-06
     },
     {
      "dial": "W0",
      "light": "U60:moduli_axionDR",
-     "weight": 0.00024756690986116304
+     "weight": 0.0002475669129697875
     },
     {
      "dial": "g_s",
@@ -3592,22 +3592,22 @@
     {
      "dial": "knob_zGM",
      "light": "U60:moduli_axionDR",
-     "weight": -1.1577230403903005
+     "weight": -1.1577230403427274
     },
     {
      "dial": "p",
      "light": "U60:moduli_axionDR",
-     "weight": 0.0021000477071209094
+     "weight": 0.0021000477071764206
     },
     {
      "dial": "knob_w0",
      "light": "U62:desi_dark_energy",
-     "weight": -0.08508508847905066
+     "weight": -0.08508508509345948
     },
     {
      "dial": "knob_wa",
      "light": "U62:desi_dark_energy",
-     "weight": 0.02207020969464971
+     "weight": 0.02207020984864236
     },
     {
      "dial": "W0",
@@ -3627,7 +3627,7 @@
     {
      "dial": "g_s",
      "light": "U74:katrin",
-     "weight": 2.1541795556391716e-06
+     "weight": 2.154179537317928e-06
     },
     {
      "dial": "knob_zGM",
@@ -3839,40 +3839,40 @@
    "score": 8,
    "fisher": {
     "eig": [
-     -4.2513776157059806e-11,
-     -1.026517665480924e-13,
-     -2.5365792006929165e-14,
-     -1.606972338822539e-14,
-     -3.5898056824635564e-17,
-     -7.5222561385833e-18,
-     -2.304091732125062e-18,
+     -6.299700449278919e-10,
+     -2.7519570897723864e-13,
+     -1.992098940007926e-14,
+     -2.841595291387025e-17,
+     -2.177858087739535e-17,
+     -1.3000892428273657e-17,
+     -1.089922174261212e-201,
      0.0,
-     9.20550236926743e-50,
      6.22354273093773e-24,
-     9.997929250285838e-19,
-     7.262304295594646e-18,
+     4.66173190109784e-19,
+     1.6034354662436863e-17,
+     9.39447664567528e-15,
      2.9942623897553564e-12,
-     4.6658173634302855e-12,
-     8.423721260296731e-10,
-     4.7545422941001347e-05,
-     0.0055646511086827,
-     0.029298524317819735,
-     0.13110792534468177,
-     0.24006074422847304,
-     1.4016431570610153,
-     25.674365724102888,
-     98.88976005649394,
-     256.2723984703973,
+     4.665834220078708e-12,
+     7.533799700623889e-10,
+     4.7545424304785575e-05,
+     0.005564650682620804,
+     0.029298522805431614,
+     0.1311079038706215,
+     0.24006073864710112,
+     1.4016432460344586,
+     25.67436572396438,
+     98.88976194903917,
+     256.27239831148546,
      3002.4394820793555,
-     5761.847697281659,
-     1311236.3380473598,
-     5241638.201919937,
-     9675442.425073769
+     5761.847181444963,
+     1311236.3380473594,
+     5241638.010107058,
+     9675442.093358267
     ],
     "stiff": [
      {
-      "lam": 1.4016431570610153,
-      "sigma": 0.8446587190370035,
+      "lam": 1.4016432460344586,
+      "sigma": 0.8446586922284001,
       "dials": [
        [
         "W0",
@@ -3889,8 +3889,8 @@
       ]
      },
      {
-      "lam": 25.674365724102888,
-      "sigma": 0.19735591094444324,
+      "lam": 25.67436572396438,
+      "sigma": 0.19735591094497562,
       "dials": [
        [
         "p",
@@ -3907,8 +3907,8 @@
       ]
      },
      {
-      "lam": 98.88976005649394,
-      "sigma": 0.1005597855303395,
+      "lam": 98.88976194903917,
+      "sigma": 0.10055978456808647,
       "dials": [
        [
         "knob_Li7",
@@ -3925,8 +3925,8 @@
       ]
      },
      {
-      "lam": 256.2723984703973,
-      "sigma": 0.0624667747464051,
+      "lam": 256.27239831148546,
+      "sigma": 0.06246677476577261,
       "dials": [
        [
         "knob_S8",
@@ -3951,18 +3951,18 @@
         1.0
        ],
        [
-        "knob_Li7",
+        "knob_beta",
         0.0
        ],
        [
-        "knob_beta",
+        "knob_Li7",
         0.0
        ]
       ]
      },
      {
-      "lam": 5761.847697281659,
-      "sigma": 0.013174044096734913,
+      "lam": 5761.847181444963,
+      "sigma": 0.013174044686446422,
       "dials": [
        [
         "knob_MN3",
@@ -3979,8 +3979,8 @@
       ]
      },
      {
-      "lam": 1311236.3380473598,
-      "sigma": 0.0008732920606389354,
+      "lam": 1311236.3380473594,
+      "sigma": 0.0008732920606389356,
       "dials": [
        [
         "knob_zGM",
@@ -3997,8 +3997,8 @@
       ]
      },
      {
-      "lam": 5241638.201919937,
-      "sigma": 0.0004367837569495602,
+      "lam": 5241638.010107058,
+      "sigma": 0.0004367837649414082,
       "dials": [
        [
         "knob_q_down",
@@ -4015,8 +4015,8 @@
       ]
      },
      {
-      "lam": 9675442.425073769,
-      "sigma": 0.00032148786425489754,
+      "lam": 9675442.093358267,
+      "sigma": 0.0003214878697658864,
       "dials": [
        [
         "g_s",
@@ -4043,18 +4043,18 @@
         1.0
        ],
        [
-        "knob_Li7",
+        "knob_beta",
         0.0
        ],
        [
-        "knob_beta",
+        "knob_Li7",
         0.0
        ]
       ]
      },
      {
-      "lam": 5761.847697281659,
-      "sigma": 0.013174044096734913,
+      "lam": 5761.847181444963,
+      "sigma": 0.013174044686446422,
       "dials": [
        [
         "knob_MN3",
@@ -4071,8 +4071,8 @@
       ]
      },
      {
-      "lam": 1311236.3380473598,
-      "sigma": 0.0008732920606389354,
+      "lam": 1311236.3380473594,
+      "sigma": 0.0008732920606389356,
       "dials": [
        [
         "knob_zGM",
@@ -4089,8 +4089,8 @@
       ]
      },
      {
-      "lam": 5241638.201919937,
-      "sigma": 0.0004367837569495602,
+      "lam": 5241638.010107058,
+      "sigma": 0.0004367837649414082,
       "dials": [
        [
         "knob_q_down",
@@ -4107,8 +4107,8 @@
       ]
      },
      {
-      "lam": 9675442.425073769,
-      "sigma": 0.00032148786425489754,
+      "lam": 9675442.093358267,
+      "sigma": 0.0003214878697658864,
       "dials": [
        [
         "g_s",
@@ -4126,8 +4126,8 @@
      }
     ],
     "n_eff": 9,
-    "chi2_dof": 1.2451440994118155,
-    "p_value": 0.184795661334294,
+    "chi2_dof": 1.2451440980789832,
+    "p_value": 0.18479566241937556,
     "edge_expected": 1.4551999999999998,
     "dead": [
      "knob_B",
@@ -4160,30 +4160,30 @@
      "p"
     ],
     "centre_only_sigma": {
-     "W0": 4.530411110153964,
-     "g_s": 0.18742584834396475,
+     "W0": 4.530411121382304,
+     "g_s": 0.18742584865242903,
      "lamHD": Infinity,
      "mp_scale": Infinity,
-     "p": 39.58160129469985,
+     "p": 39.581601391601154,
      "theta2_D": Infinity,
      "thread_amp": Infinity
     },
-    "chi2_pulls": 31.12860248529539,
+    "chi2_pulls": 31.12860245197458,
     "n_pulls": 34,
     "dof": 25
    },
    "fit": {
     "start": {
-     "phi": 37.66797923607969,
+     "phi": 37.66797887710662,
      "score": 8
     },
     "end": {
-     "phi": 37.66797887710662,
+     "phi": 37.66797880531216,
      "score": 8
     },
     "kept": true,
     "seconds": 1.7,
-    "evals": 190
+    "evals": 191
    },
    "ledger": {
     "lights_total": 193,
@@ -16503,7 +16503,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 1.7,
+    "seconds": 1.6,
     "evals": 171
    },
    "ledger": {
@@ -22537,7 +22537,7 @@
      "score": 152
     },
     "kept": false,
-    "seconds": 1.2,
+    "seconds": 1.3,
     "evals": 173
    },
    "ledger": {

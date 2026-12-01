@@ -1246,3 +1246,27 @@
 - TEETH: all PASS
 - drift check: none
 - timing build 3.5s parity 1.8s fit 6.2s intake 0.0s report+map 9.1s dissect 1.9s lens 0.5s inventory 1.1s bookkeeping 22.2s controls 16.5s sieve tests 30.2s teeth 12.3s total 125.9s
+
+## SIEVE cycle 2026-12-01 17:30
+- PARITY PASS / SIGN PASS
+- quiver_onehost_lbu: score 8 (improved from 8, phi 37.67 -> 37.67); not IN ['U43:neutron_lifetime_beam', 'U63:scalar_axion']; chi2/dof 1.25 (p 0.18); n_eff 9; dead 14
+- quiver_onehost: score 60 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U57:cores', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.52 (p 0.055); n_eff 12; dead 23
+- quiver_onehost_bu: score 72 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U4:n_s', 'U53:a2_a3_meet', 'U57:cores', 'U63:scalar_axion', 'U72:lyman_alpha', 'U76:cmb_spectra']; chi2/dof 2.39 (p 0.0002); n_eff 11; dead 19
+- quiver_mirror: score 152 (island holds); not IN ['U29:breaking_during_inflation', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_CP', 'U42:nu_split', 'U42:up_masses', 'U55:knob_down', 'U55:knob_lepton', 'U55:knob_up', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.55 (p 0.051); n_eff 13; dead 17
+- lens: 14 cells, 0 Holm hits
+- inventory: 
+- bookkeeping for 4 of 4 candidates (the rest unchanged)
+- background axes result check: PASS
+- background cmb: cached or queued
+- background axes: started (inputs changed)
+- background knobmap: started (inputs changed)
+- background cube: started (inputs changed)
+- background census: started (inputs changed)
+- background explorer: started (inputs changed)
+- background mcmc: started (inputs changed)
+- background cmb_slow: cached or queued
+- controls 45 PASS
+- sieve tests 29/29 PASS
+- TEETH: all PASS
+- drift check: none
+- timing build 1.3s parity 1.7s fit 6.0s intake 0.0s report+map 7.5s dissect 2.0s lens 0.4s inventory 1.2s bookkeeping 31.7s controls 13.7s sieve tests 25.6s teeth 4.6s total 107.3s
