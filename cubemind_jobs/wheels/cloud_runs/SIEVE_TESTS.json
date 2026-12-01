@@ -1,7 +1,7 @@
 {
  "T1": {
   "PASS": true,
-  "seconds": 4.8,
+  "seconds": 4.0,
   "info": {
    "quiver_onehost_lbu": [
     12,
@@ -23,7 +23,7 @@
  },
  "T2": {
   "PASS": true,
-  "seconds": 0.7,
+  "seconds": 0.6,
   "info": {
    "u72": 0.00082445528985408,
    "mw": -0.5634287786987168
@@ -36,7 +36,7 @@
    "unplaced": [],
    "nodes": 733,
    "terms": 319,
-   "seconds": 1.01
+   "seconds": 1.02
   }
  },
  "T4": {
@@ -79,7 +79,7 @@
  },
  "T7": {
   "PASS": true,
-  "seconds": 2.2,
+  "seconds": 1.9,
   "info": {
    "examine": true,
    "fit": true,
@@ -95,16 +95,16 @@
  },
  "T8": {
   "PASS": true,
-  "seconds": 0.7,
+  "seconds": 0.8,
   "info": {
    "recovered": 1.0,
    "rerun_improved": 0,
-   "seconds": 0.44
+   "seconds": 0.42
   }
  },
  "T10": {
   "PASS": true,
-  "seconds": 9.1,
+  "seconds": 8.9,
   "info": {
    "seq_markov": true,
    "seq_odd_fib": true,
@@ -122,7 +122,7 @@
  },
  "T11": {
   "PASS": true,
-  "seconds": 0.1,
+  "seconds": 0.2,
   "info": {
    "PASS": true,
    "planted_p_holm": 0.0,
@@ -175,7 +175,7 @@
  },
  "T14": {
   "PASS": true,
-  "seconds": 0.1,
+  "seconds": 0.2,
   "info": {
    "single": [
     -0.9111,
@@ -217,12 +217,19 @@
  },
  "T18": {
   "PASS": true,
-  "seconds": 2.1,
+  "seconds": 1.7,
   "info": {
-   "monodromy_integer": true,
-   "symplectic": true,
-   "quintic_vacua": 11,
-   "worst_res": 3.1539714670296176e-14
+   "slow": {
+    "monodromy_integer": true,
+    "symplectic": true,
+    "quintic_vacua": 11,
+    "worst_res": 3.1539714670296176e-14
+   },
+   "fast": {
+    "rows": 1542,
+    "vacua": 51,
+    "slow_check_worst": 4.830122975180683e-13
+   }
   }
  },
  "summary": "17/17 PASS",
