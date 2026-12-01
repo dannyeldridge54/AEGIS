@@ -2917,3 +2917,43 @@ I breathed all 158 dials of the three candidates at 17 and at 9 grid points (322
 
 ## C248 — post stage: registry-key search done once (tuning session, Danny 05:35)
 The post stage (scanner + gates) ran one regex per registry key over the whole code base (630 calls, 2.6 s) and one per key per unit in gates.regkeys_of (28k calls, 1.1 s). Both now collect the quoted tokens once and test membership. On the full code the token scan finds the same 102 registry keys as the regex, and on live_board the same 51. Gate cards for all three candidates are byte-identical before and after. One post run on the mirror: 31 s → 10 s (part of that is warm caches).
+
+## C259 (2026-12-01 06:40 CT): refit of all three candidates after C250–C258
+Composer on current code, with the C258 never-backward fit-all. One-host and blow-up were re-run from the restored pre-refit states.
+
+### Not-IN lights by candidate
+| Candidate | Not IN | Score |
+|---|---|---|
+| quiver_onehost | 9 (as before C250) | 84 |
+| quiver_onehost_bu | 12 (as before) | 132 |
+| quiver_mirror | 28 (was 11) | 376 |
+
+The mirror stays collapsed after a full fit. Its volume comes from PS unification at M_s ~ 1e16 GeV, which under the locked convention (C250) gives Vol ~ 1.7e3. That means no large volume and m32 ~ 1e15 GeV. As a result:
+- the inflation thread fails (U4 wall);
+- the fermion and knob lights go OUT.
+
+**Verdict:** a unification-scale string scale cannot sit in LVS (large volume). This is a wall, not a fitting problem.
+
+### Walls by layer
+
+**One-host**
+- L1 (flavour): nu_CP EDGE.
+- L2 (electroweak): a2_a3_meet and alpha_MZ EDGE. These are new under C250: M_s is lower by g_s^{1/4}/sqrt(4 pi).
+- L3 (early fire): matter_asymmetry OUT (G24).
+- L4 (sky and strings): lvs_barrier OUT, r_prediction EDGE, scalar_axion EDGE (G33).
+- Dark: cores and cores_ions OUT (G65).
+
+**Blow-up**
+- U4 n_s OUT: N* 46.9, self-consistent.
+- BBN: DH19, Yp19 and Neff OUT.
+- Matter asymmetry OUT; cores_ions OUT; a2_a3_meet OUT.
+- EDGE: O3_poles, lvs_barrier, r_prediction, alpha_MZ, scalar_axion.
+
+### Timings (s)
+| Candidate | breathe | lungs | fit-all | metronome |
+|---|---|---|---|---|
+| One-host (fit-all onward only) | — | — | 20 | 183 |
+| Blow-up (fit-all onward only) | — | — | 9 | 96 |
+| Mirror | 110 | 124 | 10 | 31 |
+
+The metronome is now the largest movement. Its cost is the inflation background solved fresh for each new C (exact physics, kept as is).
