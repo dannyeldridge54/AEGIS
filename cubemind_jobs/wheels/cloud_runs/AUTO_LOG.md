@@ -346,3 +346,10 @@ AttributeError: module 'gaps' has no attribute 'build'
 - quiver_mirror: 94/130 gates closed; containers not solid both ways: ['knob_cpAD', 'W0']
 - quiver_onehost: 81/121 gates closed; containers not solid both ways: none
 - TEETH: all PASS
+
+## AUTO turn 2026-11-30 23:58
+- quiver_mirror gate U40:nu_inverse: CLOSED -> OPEN
+- quiver_mirror gate U40:nu_osc_scale: CLOSED -> OPEN
+- quiver_mirror: 92/130 gates closed; containers not solid both ways: none
+- quiver_onehost: 81/121 gates closed; containers not solid both ways: none
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T1 controls  FAIL  22/23 PASS ['c_dark_ions'] | quiver_onehost  T1 controls  FAIL  22/23 PASS ['c_dark_ions']

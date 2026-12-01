@@ -149,10 +149,9 @@
   "target": null,
   "band": [
    0.09179469356768405,
-   0.13018313242988766
+   0.18862063242988764
   ],
   "ties": [
-   "U40:nu_inverse",
    "U40:nu_osc_scale",
    "U45:LVS_closure"
   ],
@@ -164,8 +163,8 @@
   "kind": "compass",
   "target": null,
   "band": [
-   3.3361030414006803,
-   18.39142720249866
+   3.3911102436060783,
+   18.732706713882468
   ],
   "ties": [
    "U24:Neff",
@@ -181,14 +180,14 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.5657076107470163,
-   1.2093117372010693
+   0.6143111444100051,
+   1.2936867372010692
   ],
   "ties": [
+   "U13:stability",
    "U38:soft_scale",
-   "U40:nu_inverse",
-   "U40:nu_osc_scale",
-   "U48:self_interaction"
+   "U48:self_interaction",
+   "U57:cluster"
   ],
   "role": "?",
   "what": "chosen/assumed dial p: the band the whole field allows",
@@ -210,11 +209,10 @@
   "kind": "compass",
   "target": null,
   "band": [
-   4.5389031482123976e-07,
+   4.4485576362561124e-07,
    1.0
   ],
   "ties": [
-   "U40:nu_inverse",
    "U40:nu_osc_scale",
    "U48:self_interaction"
   ],
@@ -230,8 +228,6 @@
    3.977687911589291e-20
   ],
   "ties": [
-   "U40:nu_inverse",
-   "U40:nu_osc_scale",
    "U48:lace_neutrino"
   ],
   "role": "master",

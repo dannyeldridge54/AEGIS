@@ -1,8 +1,8 @@
 {
  "quiver_mirror": {
   "T1 controls": {
-   "PASS": true,
-   "detail": "23/23 PASS "
+   "PASS": false,
+   "detail": "22/23 PASS ['c_dark_ions']"
   },
   "T2 wiring": {
    "PASS": true,
@@ -14,7 +14,7 @@
   },
   "T4 votes": {
    "PASS": true,
-   "detail": "dedupe names missing lenses []"
+   "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
    "PASS": true,
@@ -39,8 +39,8 @@
  },
  "quiver_onehost": {
   "T1 controls": {
-   "PASS": true,
-   "detail": "23/23 PASS "
+   "PASS": false,
+   "detail": "22/23 PASS ['c_dark_ions']"
   },
   "T2 wiring": {
    "PASS": true,
@@ -52,7 +52,7 @@
   },
   "T4 votes": {
    "PASS": true,
-   "detail": "dedupe names missing lenses []"
+   "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
    "PASS": true,
@@ -72,7 +72,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed [\"U57: ['dark_ionized', 'sidm_dwarf_ions', 'sidm_cluster_ions']\"]"
   }
  }
 }
