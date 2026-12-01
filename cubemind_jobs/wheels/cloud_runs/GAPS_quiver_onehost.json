@@ -54,20 +54,19 @@
   {
    "lens": "U40:nu_inverse",
    "light": "EDGE",
-   "contained_by": [
-    "p"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_MN3",
     "knob_MN2"
    ],
    "kind": "derivation - the heavy neutrino partners (G49)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U40:nu_osc_scale",
    "light": "OUT",
    "contained_by": [
+    "g_s",
     "knob_MN3",
     "p"
    ],
@@ -278,7 +277,8 @@
    "lens": "U56:alpha_MZ",
    "light": "OUT",
    "contained_by": [
-    "knob_tauY"
+    "knob_tauY",
+    "p"
    ],
    "via_knob": [
     "knob_tauY"
@@ -300,15 +300,13 @@
   {
    "lens": "U57:cores_ions",
    "light": "OUT",
-   "contained_by": [
-    "p"
-   ],
+   "contained_by": [],
    "via_knob": [
     "dark_mismatch",
     "knob_mgD"
    ],
    "kind": "dial - dark_mismatch window (+ G65)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U57:plasma",
@@ -422,8 +420,8 @@
   "knob_tauY": {
    "status": "open",
    "window": [
-    85.9067703860056,
-    89.9693139171243
+    84.12829331005348,
+    88.93601268161758
    ],
    "goalpost": "G33"
   },
@@ -438,15 +436,15 @@
   "knob_MN3": {
    "status": "open",
    "window": [
-    8175799967376.468,
-    8925972455171.92
+    8006541214495.707,
+    8805503975048.441
    ],
    "goalpost": "G49"
   },
   "knob_cpAD": {
    "status": "open",
    "window": [
-    0.04678873451612912,
+    0.04706940184620248,
     1.0
    ],
    "goalpost": "G24"
@@ -462,8 +460,8 @@
   "knob_eps_down": {
    "status": "open",
    "window": [
-    0.0001,
-    1.0
+    0.016186264530921677,
+    0.0217571448398673
    ],
    "goalpost": "G48"
   },
@@ -478,8 +476,8 @@
   "knob_q_up": {
    "status": "open",
    "window": [
-    1.0711839975488822,
-    1.0947827468804667
+    1.0770355619523753,
+    1.0888347615237055
    ],
    "goalpost": "G48"
   },
@@ -494,7 +492,7 @@
   "knob_q_lepton": {
    "status": "open",
    "window": [
-    0.7409816993555768,
+    0.7358326328031066,
     0.7625465496326544
    ],
    "goalpost": "G48"
@@ -502,7 +500,7 @@
   "knob_MN2": {
    "status": "open",
    "window": [
-    18898576003145.492,
+    19069147353938.56,
     21820473566963.89
    ],
    "goalpost": "G49"
@@ -651,8 +649,8 @@
   "knob_hid": {
    "status": "open",
    "window": [
-    0.002562039204890517,
-    0.4624306641660138
+    0.002575071819718987,
+    0.4600902709059893
    ],
    "goalpost": "G61"
   },
@@ -707,7 +705,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    3.0629870463600595e-15,
+    1.211476558398714e-14,
     0.1
    ],
    "goalpost": "G65"
