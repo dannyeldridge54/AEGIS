@@ -2081,3 +2081,7 @@ What checked out:
   - C193: r = 6009, m_pD = 54.7 GeV, R = 17.8. The screening scale is now 2.9 MeV; bound atoms need < 27 MeV; radiative recombination needs < 89 keV.
   - With a 2 MeV dark photon the ions still give **32 cm²/g** at 30 km/s, ×X², so too much. **C193 stays OUT** (screening too weak, and A vs C kinematics).
   - C196: Vol 4.47e4–6.66e4 over W0 9.92–14.8 at g_s = 0.1201 (pinned). Unchanged.
+- **C199 addendum: duplicate-scanner control fixed.**
+  - The dupes control (xi_D ← knob_branch) failed on both candidates after C186 D1. With z = 1 the axion radiation keeps U48 OUT, so varying xi_D moved no light.
+  - dupes.py now holds knob_zGM at its fit in every test. The control PASSES on both.
+  - The flagged pair (r, knob_cpAD) is gone, so it was an artefact of the same saturation, not a real override.
