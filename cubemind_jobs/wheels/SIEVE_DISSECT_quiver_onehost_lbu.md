@@ -1,12 +1,12 @@
 # Dissection of the UFE field: quiver_onehost_lbu
 
-720 nodes; 315 equations taken apart into their terms; 27 unit-to-unit strings; built in 0.82 s.
+720 nodes; 315 equations taken apart into their terms; 27 unit-to-unit strings; built in 0.8 s.
 
 ## Through time: Big Bang to today
 | ring | era | units | lights IN | not IN | hands to later rings |
 |---|---|---|---|---|---|
 | R1 | R1 at the Big Bang (strings, inflation, unification) | 15 | 38 | U31:dark_mixing, U31:hidden_clean, U31:hidden_weak, U33:dark_Neff, U33:dark_abundance, U33:dark_decoupled, U33:dark_slot, U37:fibre_EFT, U37:fibre_W0, U37:fibre_ns, U37:fibre_r, U39:lvs_barrier, U4:theta12 | - |
-| R2 | R2 the first fracture (PS breaking, seesaw, asymmetry, reheating) | 21 | 22 | U28:PS_scale, U29:breaking_during_inflation, U34:dark_abundance_band, U34:neutrino_mass, U35:volume_balance, U36:O3_poles, U36:cosmic_strings, U36:matter_asymmetry, U41:axion_DM, U41:flavour_hierarchy, U41:leptogenesis, U41:nu_ordering, U65:blowup_cobe, U65:blowup_ns | R4: dN_mod; R6: sum_mnu_eV; R1: m_vol |
+| R2 | R2 the first fracture (PS breaking, seesaw, asymmetry, reheating) | 21 | 23 | U28:PS_scale, U29:breaking_during_inflation, U34:dark_abundance_band, U34:neutrino_mass, U35:volume_balance, U36:O3_poles, U36:cosmic_strings, U41:axion_DM, U41:flavour_hierarchy, U41:leptogenesis, U41:nu_ordering, U65:blowup_cobe, U65:blowup_ns | R4: dN_mod; R6: sum_mnu_eV; R1: m_vol |
 | R3 | R3 the particles (soft masses, Higgs, flavour) | 18 | 30 | - | R2: M_S; R1: M_S; R4: T_d_moduli, alpha_s; R5: dN_axion |
 | R4 | R4 nucleons and nuclei (proton, neutron, BBN) | 7 | 24 | - | - |
 | R5 | R5 atoms and the dark wall | 4 | 17 | U47:chain_energy_lattice, U47:chain_length_lattice | - |
@@ -29,16 +29,16 @@
 | proton mass [GeV] | 0.9383 | 5276 | 5623 |
 | electron mass [GeV] | 0.000511 | 296.2 | 5.796e+05 |
 | fine-structure constant | 0.007297 | 0.0079 | 1.083 |
-| temperature ratio T_dark/T | 1 | 0.1072 | 0.1072 |
+| temperature ratio T_dark/T | 1 | 0.2 | 0.2 |
 | matter density omega (h^2) | 0.0225 | 0.12 | 5.333 |
-| recombination temperature [GeV] | 2.6e-10 | 0.00157 | 6.039e+06 |
+| recombination temperature [GeV] | 2.6e-10 | 0.0008415 | 3.237e+06 |
 | radiation (extra N_eff) | 3.044 | 0.3703 | 0.1217 |
 | Higgs mass [GeV] | 125.2 | 7.257e+07 | 5.796e+05 |
 
 ## Patterns
 **P2: the same equation shape in different units** (9 groups):
 - U75:kappa_chi2, U42:light_up_masses, U42:light_down_masses, U42:light_lepton_masses, U42:light_b_tau, U42:light_CKM, U42:light_nu_split, U42:light_PMNS
-- U31:light_higgs_count, U32:light_alpha_drift, U32:light_EP, U36:light_matter_asymmetry, U40:light_nu_inverse, U73:light_superradiance, U41:light_leptogenesis
+- U31:light_higgs_count, U32:light_alpha_drift, U32:light_EP, U40:light_nu_inverse, U73:light_superradiance, U41:light_leptogenesis
 - U36:room_shift_O3, U28:c_A_needed
 - U40:mu_S, U52:m_modulus_GeV
 - U67:Bsmumu_pull, U66:MW_pull

@@ -1,6 +1,6 @@
 # Dissection of the UFE field: quiver_onehost_bu
 
-720 nodes; 315 equations taken apart into their terms; 27 unit-to-unit strings; built in 0.67 s.
+720 nodes; 315 equations taken apart into their terms; 27 unit-to-unit strings; built in 1.07 s.
 
 ## Through time: Big Bang to today
 | ring | era | units | lights IN | not IN | hands to later rings |
@@ -29,9 +29,9 @@
 | proton mass [GeV] | 0.9383 | 41.15 | 43.86 |
 | electron mass [GeV] | 0.000511 | 2.31 | 4521 |
 | fine-structure constant | 0.007297 | 0.007807 | 1.07 |
-| temperature ratio T_dark/T | 1 | 0.2137 | 0.2137 |
+| temperature ratio T_dark/T | 1 | 0.2 | 0.2 |
 | matter density omega (h^2) | 0.0225 | 0.12 | 5.333 |
-| recombination temperature [GeV] | 2.6e-10 | 5.998e-06 | 2.307e+04 |
+| recombination temperature [GeV] | 2.6e-10 | 6.409e-06 | 2.465e+04 |
 | radiation (extra N_eff) | 3.044 | 0.1341 | 0.04404 |
 | Higgs mass [GeV] | 125.2 | 5.66e+05 | 4521 |
 
