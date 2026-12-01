@@ -1283,7 +1283,8 @@
    "U24",
    "U29",
    "U60",
-   "U64"
+   "U64",
+   "U65"
   ],
   "4 PS breaking": [
    "U28",
@@ -1411,7 +1412,8 @@
  ],
  "reported_strings_why": "C160: derived numbers reported in the write-up (equation.py section 10) and the logs; no lens scores them directly by design (requirements, intermediate scales, predictions for future data)",
  "knob_units": [
-  "U55"
+  "U55",
+  "U65"
  ],
  "knob_boxes": {
   "knob_tauY": [
@@ -1631,7 +1633,8 @@
   "U61": 1e-13,
   "U62": 1e-13,
   "U63": 1e-13,
-  "U64": 1.0
+  "U64": 1.0,
+  "U65": 1000000000000.0
  },
  "epoch_rings": [
   [

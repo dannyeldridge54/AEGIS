@@ -11,9 +11,9 @@ def model(Vol, W0, gs=0.12, A=1.0, a=2*math.pi, chi=72, D3=9.0):
     def sr(t):
         Vp = Vt(t)/dphi(t); Vpp = (Vtt(t)/dphi(t) - Vt(t)*ddphi(t)/dphi(t)**2)/dphi(t); v = V(t); return 0.5*(Vp/v)**2, Vpp/v, v
     return V, sr, dphi
-def observables(Vol, W0, Nstar=55, **kw):
+def observables(Vol, W0, Nstar=55, npts=200000, **kw):
     V, sr, dphi = model(Vol, W0, **kw); a = kw.get('a', 2*math.pi)
-    t = np.linspace(1.0/a, 60.0/a*10, 200000)
+    t = np.linspace(1.0/a, 60.0/a*10, npts)
     eps, eta, v = sr(t); ok = v > 0
     if not ok.any(): return None
     end_mask = ok & (np.maximum(eps, np.abs(eta)) >= 1)
@@ -32,3 +32,12 @@ def control():
     return dict(n_s=o and o["n_s"], dev_rel=dev, ok=o is not None and dev < 0.03, a_tau=o and o["a_tau"])   # C208 D1: 3% (locked 1% failed at 1.5%)
 if __name__ == '__main__':
     print(control())
+
+def u65(m32=2.5e13, Vol=6.65e4, gs_m=0.12, chi=72.0):
+    """C224 reference lens (not counted): blow-up inflation at the field's own m32, Vol, g_s, chi."""
+    MP = 2.435e18; W0 = m32*Vol/(math.sqrt(gs_m/(8*math.pi))*MP)
+    try: o = observables(Vol, W0, Nstar=55, gs=gs_m, chi=abs(chi) or 72)
+    except Exception: o = None
+    if not o: return dict(blowup_As_ratio=0.0, blowup_ns=0.0, blowup_r=0.0, light_blowup_cobe=2.0, light_blowup_ns=2.0)
+    q = o['A_s']/2.1e-9; lq = abs(math.log(q)); z = abs(o['n_s'] - 0.9649)/0.0042
+    return dict(blowup_As_ratio=q, blowup_ns=o['n_s'], blowup_r=o['r'], light_blowup_cobe=0.0 if lq <= math.log(3) else (1.0 if lq <= math.log(10) else 2.0), light_blowup_ns=0.0 if z <= 2 else (1.0 if z <= 3 else 2.0))

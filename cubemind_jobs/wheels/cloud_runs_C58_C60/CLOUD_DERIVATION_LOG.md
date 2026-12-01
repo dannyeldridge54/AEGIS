@@ -2588,3 +2588,17 @@ Rest field, W0 overridden through field.wire(over=...), lights compared with W0 
 3. See whether BBN, N_eff and the a2/a3 meeting come back.
 
 This is the most promising open thread from tonight.
+
+## C224 — blow-up inflation as a reference lens on the board (U65, lock PREREG_C224; not counted)
+
+U65 evaluates the Conlon–Quevedo blow-up inflaton at the field's own m32, Vol, g_s and χ (blowup.py; control c_blowup PASS; controls 26/26). It is a knob/reference unit, so it is not counted. The candidates' inflaton is unchanged.
+
+| | g_s | A_s / observed | n_s | r | lights (COBE / n_s) |
+|---|---|---|---|---|---|
+| one-host, rest | 0.12 | 6570 | 0.964 | 8e-11 | OUT / IN |
+| **one-host, g_s 0.084** | 0.084 | **0.92** | 0.964 | 7e-13 | **IN / IN** |
+| mirror, rest | 0.12 | 3070 | 0.964 | 5e-11 | OUT / IN |
+
+The C223 lead is confirmed on the board: at g_s ≈ 0.084 the one-host's own volume and gravitino mass give a blow-up inflaton that fits COBE and n_s, with r ~ 1e-12 (barrier-safe). The gate cards are regenerated and all teeth pass on both candidates.
+
+**Next session.** Make 'blowup' a real inflation branch, so that U4, U39 and the T_rh/D1637 decay read it. Then fit-all the one-host at g_s 0.084 to see whether BBN, N_eff and the a2/a3 meeting come back.
