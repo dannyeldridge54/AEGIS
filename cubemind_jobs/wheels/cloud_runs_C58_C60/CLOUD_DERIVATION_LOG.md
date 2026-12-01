@@ -2730,3 +2730,14 @@ Control c_u9win: the old point gives 2.718e12 and 9.931e14. **PASS**.
 | one-host blow-up | 3.1e11 | 1.4e13 | 6.1 | **IN** (was OUT) |
 
 The blow-up variant's "U9w window OUT" in the C226 balance was the stale typed window, not physics. Its count drops to 13 at the C226 state. Controls 27/27; teeth PASS on all three.
+
+## C232 — the metronome tells plateau wander from a real tick (lock PREREG_C232)
+
+After each swing, metronome.py scores the candidate at the new centres. If windows moved but no light changed, the swing is "plateau wander" and counts as settled.
+
+**Test on quiver_onehost_bu.** It still ticks through 4 swings, but none is plateau wander. The swing is a real two-dial pull, W0 ↔ dark_mismatch, through U57 cores:
+- On this candidate W0 sets the volume (Vol ∝ W0 on the dP3 branch), hence the dark sector's scale.
+- dark_mismatch tunes the dark atoms. Cores flips IN/OUT near W0 ≈ 7.
+- So the variant has a genuine shallow tension between W0 and the dark sector, not a wiring echo.
+
+**Slow-track note (04:56).** The one-host's metronome now ticks too (amplitudes 0.16 → 0.36 → 0.09 → 0.15), after tonight's rule changes (U9w, U36, U4 branch). It is watched; a re-fit at the next composer run should settle it or show the pulling pair.

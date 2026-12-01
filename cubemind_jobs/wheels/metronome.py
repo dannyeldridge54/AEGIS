@@ -12,7 +12,7 @@ def amp(a, b, k):
     B = LG.boxes_cache.get(k)
     if B and not LG.is_lin(k, B) and min(list(a)+list(b)) > 0: return max(abs(math.log(x/y)) for x, y in zip(a, b))
     return max(abs(x-y)/max(abs(x), abs(y), 1e-12) for x, y in zip(a, b))
-swings = []; t0 = time.time()
+swings = []; t0 = time.time(); _, Lprev = LG.score(cand, cen)   # C232: lights before the first swing
 order_in = list(reversed(rings)); order_out = rings
 for sw in range(4):   # C185 metronome: up to two full in-out swings
     seq = order_in if sw % 2 == 0 else order_out; moved = {}; A = 0.0
@@ -25,7 +25,8 @@ for sw in range(4):   # C185 metronome: up to two full in-out swings
             if LG.moved(v['window'], allc[k]['window'], k): moved[k] = (name, [round(x, 5) for x in allc[k]['window']], [round(x, 5) for x in v['window']])
             A = max(A, a); allc[k] = v
             if v.get('centre') is not None: cen[k] = v['centre']
-    swings.append(dict(swing=sw+1, direction='in (outer->inner)' if sw % 2 == 0 else 'out (inner->outer)', moved=moved, amplitude=A))
-    print(f"swing {sw+1} {swings[-1]['direction']}: moved {len(moved)} amplitude {A:.4f}  ({time.time()-t0:.0f}s)", list(moved)[:8], flush=True)
-    if not moved: break
+    _, Lnow = LG.score(cand, cen); plateau = bool(moved) and Lnow == Lprev; Lprev = Lnow   # C232: windows moved but no light changed = plateau wander
+    swings.append(dict(swing=sw+1, direction='in (outer->inner)' if sw % 2 == 0 else 'out (inner->outer)', moved=moved, amplitude=A, plateau=plateau))
+    print(f"swing {sw+1} {swings[-1]['direction']}: moved {len(moved)} amplitude {A:.4f}  ({time.time()-t0:.0f}s)", list(moved)[:8], ('-> plateau wander (no light changed): settled' if plateau else ''), flush=True)
+    if not moved or plateau: break
 json.dump(dict(cand=cand, rings=[n for n, _ in rings], swings=swings), open(f'{HERE}/cloud_runs/C185_metronome_{cand}.json', 'w'), indent=1, default=str)
