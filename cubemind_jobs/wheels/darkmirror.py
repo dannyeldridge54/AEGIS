@@ -178,12 +178,45 @@ def _xtab():
 def ionization_at(r, d_e, d_a, d_p, xi=None):
     """X_e for the field: table lookup when the dark constants are the mirror line's, a direct solve otherwise."""
     import math, numpy as np
-    if xi is not None:   # C204: the field's own dark temperature (from the fitted split) - a direct solve
-        return residual_ionization(d_e, d_a, d_p, float('%.3g' % max(xi, 1e-6)))
     D = dilations(r)
+    if xi is not None:   # C204: the field's own dark temperature (from the fitted split)
+        xi = max(float(xi), 1e-6)
+        if 1 <= r <= 1e9 and 1e-4 <= xi <= 1.0 and all(abs(a/b - 1) < 1e-6 for a, b in ((d_e, D['d_e']), (d_a, D['d_a']), (d_p, D['d_p']))):
+            return _x2_at(r, xi)   # C243 speed: on the mirror line, a stored (r, xi) table (bilinear in logs; checked against direct solves)
+        return residual_ionization(d_e, d_a, d_p, float('%.3g' % xi))
     if 1 <= r <= 1e9 and all(abs(a/b - 1) < 1e-6 for a, b in ((d_e, D['d_e']), (d_a, D['d_a']), (d_p, D['d_p']))):
         lr, lX = _xtab(); return float(math.exp(np.interp(math.log10(r), lr, lX)))
     xi = dark_radiation(r, branching_max(r, _dN_allow()))['xi_today']; return residual_ionization(d_e, d_a, d_p, float('%.3g' % xi))   # C189: 3 significant figures (round(.,3) zeroed small xi)
+_X2 = None
+def _xtab2():   # C243: X_e on the mirror line over (log10 r, log10 xi), stored on disk; keyed on the solver source like _xtab
+    global _X2
+    if _X2 is not None: return _X2
+    import hashlib, inspect, os, pickle, numpy as np
+    src = inspect.getsource(residual_ionization) + inspect.getsource(_dilations) + inspect.getsource(_xtab2) + 'grid v1'
+    key = hashlib.sha256(src.encode()).hexdigest()[:16]; fn = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cloud_runs', f'.xe2_table_{key}.pkl')
+    try: _X2 = pickle.load(open(fn, 'rb')); return _X2
+    except Exception: pass
+    lr = np.linspace(0, 9, 181); lxi = np.linspace(-4, 0, 33); T = np.zeros((len(lr), len(lxi)))
+    for i, a in enumerate(lr):
+        D = dilations(10**a)
+        for j, b in enumerate(lxi): T[i, j] = np.log(residual_ionization.__wrapped__(D['d_e'], D['d_a'], D['d_p'], 10**b))
+    _X2 = (lr, lxi, T)
+    try: os.makedirs(os.path.dirname(fn), exist_ok=True); pickle.dump(_X2, open(fn + '.tmp', 'wb')); os.replace(fn + '.tmp', fn)
+    except Exception: pass
+    return _X2
+def _x2_at(r, xi):
+    import math, numpy as np
+    lr, lxi, T = _xtab2(); x, y = math.log10(r), math.log10(xi)
+    i = min(max(int((x - lr[0])/(lr[1] - lr[0])), 0), len(lr) - 2); j = min(max(int((y - lxi[0])/(lxi[1] - lxi[0])), 0), len(lxi) - 2)
+    tx = (x - lr[i])/(lr[i+1] - lr[i]); ty = (y - lxi[j])/(lxi[j+1] - lxi[j])
+    v = (1 - tx)*(1 - ty)*T[i, j] + tx*(1 - ty)*T[i+1, j] + (1 - tx)*ty*T[i, j+1] + tx*ty*T[i+1, j+1]
+    return min(1.0, float(math.exp(v)))
+def ionization_table2_control():   # C243: the (r, xi) table vs direct solves at off-grid points
+    import random; rnd = random.Random(243); errs = []
+    for _ in range(12):
+        r = 10**rnd.uniform(0.5, 8.5); xi = 10**rnd.uniform(-3.5, -0.05); D = dilations(r)
+        a = _x2_at(r, xi); b = residual_ionization.__wrapped__(D['d_e'], D['d_a'], D['d_p'], xi); errs.append(abs(a/b - 1))
+    return dict(max_rel_err=max(errs), ok=max(errs) < 0.03)
 def ionization_table_control():   # table vs direct solve at off-grid points
     import numpy as np
     errs = []

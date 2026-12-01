@@ -81,7 +81,7 @@ def c_dark_radiation():   # C152: r = 1 full mirror reproduces D1646 case A (dN_
 def c_sidm():   # C180: dark-atom transport fit wired right (energy map, unit routes, fit limit)
     import darkmirror as DM; r = DM.sidm_control(); return dict(PASS=r['all'], E_ratio=r['E_ratio'])
 def c_dark_ions():   # C180 D1: recombination solver on our hydrogen, C=1 -> below the real 2e-4
-    import darkmirror as DM; r = DM.ionization_control(); t = DM.ionization_table_control(); return dict(PASS=r['ok'] and t['ok'], X_ours=r['X_ours'], table_err=t['max_rel_err'])
+    import darkmirror as DM; r = DM.ionization_control(); t = DM.ionization_table_control(); t2 = DM.ionization_table2_control(); return dict(PASS=r['ok'] and t['ok'] and t2['ok'], X_ours=r['X_ours'], table_err=t['max_rel_err'], table2_err=t2['max_rel_err'])   # C243
 def c_plasma_wall():   # C182
     import darkmirror as DM; r = DM.plasma_wall_control(); return dict(PASS=r['ok'], ratio=r['ratio'])
 def c_drift():   # C183: injected ruler drift beta = 0.01 recovered

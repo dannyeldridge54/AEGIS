@@ -2861,3 +2861,11 @@ Still not IN on _bu:
 
 So the one-host still balances best: 7, against 11 for the blow-up variant and 12 for the mirror. Both one-host candidates now settle in the metronome.
 - **C242.** The dark recombination ODE is integrated in ln x: ×1.3, max relative error 4e-6. Ionization control 4.0315e-5; table error 2.8e-4. regress shows the expected U57 changes only. Controls and teeth PASS.
+
+## C243 — dark ion fraction from a stored (r, ξ) table (Danny 05:18: "What else can you do to make it go by faster?")
+
+On the mirror line the dark constants are all functions of r, so U57's X_e depends only on (r, ξ).
+- **The table.** X_e is stored on a 181 × 33 grid: log10 r 0–9, log10 ξ −4–0; 5973 solves, built once in 23 s, keyed on the solver source. It is read bilinearly in logs. Off the mirror line, or outside the grid, the direct solve is used as before.
+- **Accuracy.** Against direct solves at 12 random off-grid points: max relative error **0.23%**. This is now part of the c_dark_ions control (PASS if < 3%).
+- **Results.** No light flipped on any candidate. regress shows the expected U57 changes only. Controls 27/27, teeth PASS on all three.
+- **Speed.** Four dial breaths on the mirror: 4.2 → **1.8 s** (×2.3). Breathe, the Composer's slowest movement, drops by about the same factor.
