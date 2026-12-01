@@ -15,16 +15,16 @@
  },
  "flavour_rad_power_up": {
   "kind": "data",
-  "target": 1.5743386861293154,
+  "target": 1.0495591240862103,
   "band": [
-   1.5656735682934695,
-   1.5830038039651613
+   1.043782378862313,
+   1.0553358693101076
   ],
   "ties": [
    "U42:up_masses",
    "Vol"
   ],
-  "what": "lightest up mass from bulk loops, m1/m3 = Vol^-q (Vol = 1.83e+03)",
+  "what": "lightest up mass from bulk loops, m1/m3 = Vol^-q (Vol = 7.86e+04)",
   "goalpost": "G48"
  },
  "flavour_eps_down": {
@@ -43,16 +43,16 @@
  },
  "flavour_rad_power_down": {
   "kind": "data",
-  "target": 0.9268169665721182,
+  "target": 0.6178779777147455,
   "band": [
-   0.9211830393355399,
-   0.9324508938086965
+   0.6141220262236933,
+   0.6216339292057977
   ],
   "ties": [
    "U42:down_masses",
    "Vol"
   ],
-  "what": "lightest down mass from bulk loops, m1/m3 = Vol^-q (Vol = 1.83e+03)",
+  "what": "lightest down mass from bulk loops, m1/m3 = Vol^-q (Vol = 7.86e+04)",
   "goalpost": "G48"
  },
  "flavour_eps_lepton": {
@@ -71,24 +71,24 @@
  },
  "flavour_rad_power_lepton": {
   "kind": "data",
-  "target": 1.0889212132082007,
+  "target": 0.7259474754721338,
   "band": [
-   1.0888447839477526,
-   1.0889976424686487
+   0.725896522631835,
+   0.7259984283124326
   ],
   "ties": [
    "U42:lepton_masses",
    "Vol"
   ],
-  "what": "lightest lepton mass from bulk loops, m1/m3 = Vol^-q (Vol = 1.83e+03)",
+  "what": "lightest lepton mass from bulk loops, m1/m3 = Vol^-q (Vol = 7.86e+04)",
   "goalpost": "G48"
  },
  "inflaton_branching_dark": {
   "kind": "data",
-  "target": 0.00860042930025871,
+  "target": 0.008731347596279334,
   "band": [
    0.0,
-   0.00860042930025871
+   0.008731347596279334
   ],
   "ties": [
    "xi_D",
@@ -101,39 +101,39 @@
  },
  "heavy_partner_m3": {
   "kind": "data",
-  "target": 88665970878027.73,
+  "target": 5295958703664.698,
   "band": [
-   88228589411581.27,
-   89103352344474.2
+   5269834203350.6455,
+   5322083203978.75
   ],
   "ties": [
    "U40:nu_osc_scale",
    "U42:nu_split",
    "mu_S"
   ],
-  "what": "inverse-seesaw heavy partner of m3 (y = 0.78, mu = 2.15e+13 GeV): a D7 or 3-7 mass scale to derive",
+  "what": "inverse-seesaw heavy partner of m3 (y = 0.78, mu = 7.66e+10 GeV): a D7 or 3-7 mass scale to derive",
   "goalpost": "G49"
  },
  "heavy_partner_m2": {
   "kind": "data",
-  "target": 213768303525342.72,
+  "target": 12768236747557.26,
   "band": [
-   212058157097139.97,
-   215478449953545.47
+   12666090853576.8,
+   12870382641537.719
   ],
   "ties": [
    "U40:nu_osc_scale",
    "U42:nu_split",
    "mu_S"
   ],
-  "what": "inverse-seesaw heavy partner of m2 (y = 0.78, mu = 2.15e+13 GeV): a D7 or 3-7 mass scale to derive",
+  "what": "inverse-seesaw heavy partner of m2 (y = 0.78, mu = 7.66e+10 GeV): a D7 or 3-7 mass scale to derive",
   "goalpost": "G49"
  },
  "AD_CP_phase": {
   "kind": "data",
-  "target": 208.725769999076,
+  "target": 443.86655323601997,
   "band": [
-   208.725769999076,
+   443.86655323601997,
    1.0
   ],
   "ties": [
@@ -149,7 +149,7 @@
   "target": null,
   "band": [
    0.2114984605776203,
-   0.22875130993724155
+   0.24187506160202515
   ],
   "ties": [
    "U39:lvs_barrier",
@@ -158,6 +158,20 @@
   "role": "?",
   "what": "chosen/assumed dial W0: the band the whole field allows",
   "pinned": true
+ },
+ "dial_g_s": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   0.05,
+   0.18288049168013187
+  ],
+  "ties": [
+   "U45:LVS_closure"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial g_s: the band the whole field allows",
+  "pinned": false
  },
  "dial_thread_amp": {
   "kind": "compass",
@@ -193,8 +207,8 @@
   "kind": "compass",
   "target": null,
   "band": [
-   8.974199504162799e-07,
-   6.553675282340525e-06
+   8.606470660998858e-07,
+   6.255281971331721e-06
   ],
   "ties": [
    "U57:cores"
@@ -229,20 +243,6 @@
   ],
   "role": "master",
   "what": "chosen/assumed dial theta2_D: the band the whole field allows",
-  "pinned": false
- },
- "dial_g_s": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   0.05,
-   0.18288049168013187
-  ],
-  "ties": [
-   "U45:LVS_closure"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial g_s: the band the whole field allows",
   "pinned": false
  }
 }

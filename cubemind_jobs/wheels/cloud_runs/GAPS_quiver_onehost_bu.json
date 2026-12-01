@@ -72,12 +72,14 @@
   {
    "lens": "U36:matter_asymmetry",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_M1"
+   ],
    "via_knob": [
     "knob_cpAD"
    ],
    "kind": "derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U39:lvs_barrier",
@@ -254,13 +256,15 @@
   {
    "lens": "U48:extra_radiation",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_zGM"
+   ],
    "via_knob": [
     "knob_zGM",
     "knob_branch"
    ],
    "kind": "derivation - z (G63)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U48:lensing_S8_DES",
@@ -400,15 +404,13 @@
   {
    "lens": "U60:moduli_axionDR",
    "light": "OUT",
-   "contained_by": [
-    "knob_zGM"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_zGM",
     "knob_zD"
    ],
    "kind": "derivation - Giudice-Masiero z and the dark coupling (G63/G27)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U60:moduli_split",
@@ -693,8 +695,8 @@
   "knob_M1": {
    "status": "open",
    "window": [
-    10000000.0,
-    100000000000000.0
+    1006768659.2927225,
+    1383605219813.5325
    ],
    "goalpost": "G24"
   },
@@ -733,7 +735,7 @@
   "knob_zGM": {
    "status": "open",
    "window": [
-    4.098725745347756,
+    4.425240193294389,
     10.0
    ],
    "goalpost": "G63"
@@ -757,7 +759,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    2.472114915942083e-15,
+    2.7596844501059503e-13,
     0.1
    ],
    "goalpost": "G65"

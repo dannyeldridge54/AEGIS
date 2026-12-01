@@ -220,7 +220,7 @@
    "4 derived"
   ],
   "cups": [
-   "derive ['p']"
+   "derive ['W0', 'p']"
   ],
   "light": "IN"
  },
@@ -273,7 +273,7 @@
    "4 derived"
   ],
   "cups": [
-   "derive ['p']"
+   "derive ['W0', 'p']"
   ],
   "light": "IN"
  },
@@ -1408,7 +1408,7 @@
    "7 lit"
   ],
   "cups": [
-   "derive ['p']",
+   "derive ['W0', 'p']",
    "it is OUT: the physics gap behind it"
   ],
   "light": "OUT"
@@ -1661,18 +1661,22 @@
   "light": "IN"
  },
  "U4:n_s": {
-  "gate": "CLOSED",
+  "gate": "OPEN",
   "checks": {
    "1 sourced": "registry: running, theta12",
    "2 locked": "board v2 (pre-C58)",
    "3 controlled": "board E21 (0811.2936) + seam",
-   "4 derived": "all inputs derived or data-pinned",
+   "4 derived": null,
    "5 independent": "yes",
    "6 ladder": "2/3 sigma",
    "7 lit": "IN"
   },
-  "open_slits": [],
-  "cups": [],
+  "open_slits": [
+   "4 derived"
+  ],
+  "cups": [
+   "derive ['W0']"
+  ],
   "light": "IN"
  },
  "U4:r": {
@@ -1691,18 +1695,22 @@
   "light": "IN"
  },
  "U4:running": {
-  "gate": "CLOSED",
+  "gate": "OPEN",
   "checks": {
    "1 sourced": "registry: running, theta12",
    "2 locked": "board v2 (pre-C58)",
    "3 controlled": "board E21 (0811.2936) + seam",
-   "4 derived": "all inputs derived or data-pinned",
+   "4 derived": null,
    "5 independent": "yes",
    "6 ladder": "2/3 sigma",
    "7 lit": "IN"
   },
-  "open_slits": [],
-  "cups": [],
+  "open_slits": [
+   "4 derived"
+  ],
+  "cups": [
+   "derive ['W0']"
+  ],
   "light": "IN"
  },
  "U4:dNeff": {
@@ -1878,7 +1886,7 @@
    "4 derived"
   ],
   "cups": [
-   "derive ['p']"
+   "derive ['W0', 'p']"
   ],
   "light": "IN"
  },

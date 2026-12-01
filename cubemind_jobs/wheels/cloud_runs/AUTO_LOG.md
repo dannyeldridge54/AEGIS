@@ -870,3 +870,10 @@ NameError: name 'w0' is not defined. Did you mean: 'W0'?
 - quiver_onehost: 68/125 gates closed; containers not solid both ways: none
 - quiver_onehost_bu: 65/126 gates closed; containers not solid both ways: ['knob_nuCP', 'dark_mismatch']
 - TEETH: all PASS
+
+## AUTO turn 2026-12-01 07:07
+- quiver_mirror: 77/134 gates closed; containers not solid both ways: none
+- quiver_onehost gate U4:n_s: CLOSED -> OPEN
+- quiver_onehost gate U4:running: CLOSED -> OPEN
+- quiver_onehost: 66/125 gates closed; containers not solid both ways: ['dark_mismatch']
+- quiver_onehost_bu: 65/126 gates closed; containers not solid both ways: ['knob_nuCP', 'dark_mismatch']

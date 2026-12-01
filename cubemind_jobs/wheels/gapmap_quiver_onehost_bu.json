@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 06:59",
+ "t": "2026-12-01 07:07",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -645,6 +645,15 @@
    "source": "B target",
    "kind": "fit",
    "closes": "source the target value",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "thread M_X_run: no lens reads it": {
+   "source": "C string",
+   "kind": "wiring",
+   "closes": "add the lens that uses it",
    "goalpost": null,
    "status": "open",
    "note": "",

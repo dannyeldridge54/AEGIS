@@ -34,20 +34,20 @@
 - knob_W0flux: window None -> derive W0flux_derived (G26)
 - knob_NO3: window None -> derive NO3_derived (G60)
 - knob_EWSB: window (1e-12, 1.0) -> derive EWSB_derived (G44)
-- knob_M1: window (10000000.0, 100000000000000.0) -> derive M1_derived (G24)
+- knob_M1: window (1007000000.0, 1384000000000.0) -> derive M1_derived (G24)
 - knob_hid: window (0.001, 1000.0) -> derive hid_derived (G61)
 - knob_w0: window (-0.8417, -0.7333) -> derive w0_derived (G62)
 - knob_wa: window (-1.0, -0.5) -> derive wa_derived (G62)
 - knob_dark_sign: window (0.0, 1.0) -> derive dark_sign_derived (G27)
-- knob_zGM: window (4.099, 10.0) -> derive zGM_derived (G63)
+- knob_zGM: window (4.425, 10.0) -> derive zGM_derived (G63)
 - knob_zD: window (0.001, 0.08146) -> derive zD_derived (G27)
 - knob_B: window (7.116e-16, 9.935e-10) -> derive B_derived (G64)
-- knob_mgD: window (2.472e-15, 0.1) -> derive mgD_derived (G65)
+- knob_mgD: window (2.76e-13, 0.1) -> derive mgD_derived (G65)
 
 ## Breath
-- not solid both ways (two homes or leaning): ['knob_nuCP']
-- couplings between rings (joint breath): ['knob_zGM', 'dark_mismatch', 'knob_tauY', 'lamHD', 'knob_mgD', 'knob_M1']
+- not solid both ways (two homes or leaning): ['knob_nuCP', 'dark_mismatch']
+- couplings between rings (joint breath): ['knob_tauY', 'dark_mismatch', 'lamHD', 'knob_mgD']
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 267, 'closed': 11}
-## Teething: {'T2 wiring': "unwired dials []; loose data/strings ['infl_Nstar_converged']"}
+## Gap map: {'open': 266, 'closed': 12}
+## Teething: all PASS

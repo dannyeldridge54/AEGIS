@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 06:59",
+ "t": "2026-12-01 07:07",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -618,6 +618,15 @@
    "source": "B target",
    "kind": "fit",
    "closes": "source the target value",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "thread M_X_run: no lens reads it": {
+   "source": "C string",
+   "kind": "wiring",
+   "closes": "add the lens that uses it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1589,7 +1598,7 @@
   "[gate] U38:soft_scale": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['p']",
+   "closes": "derive ['W0', 'p']",
    "goalpost": null,
    "status": "open",
    "note": "closed by the wheel 2026-12-01 06:53",
@@ -1607,7 +1616,7 @@
   "[gate] U39:r_prediction": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['p']",
+   "closes": "derive ['W0', 'p']",
    "goalpost": null,
    "status": "open",
    "note": "closed by the wheel 2026-12-01 06:53",
@@ -1895,7 +1904,7 @@
   "[gate] U53:hypercharge_D7": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['p']; it is OUT: the physics gap behind it",
+   "closes": "derive ['W0', 'p']; it is OUT: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1991,6 +2000,24 @@
    "note": "",
    "prepared": []
   },
+  "[gate] U4:n_s": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['W0']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U4:running": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['W0']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "[gate] U6:centring": {
    "source": "referee gate",
    "kind": "gate",
@@ -2012,7 +2039,7 @@
   "[gate] U13:stability": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['p']",
+   "closes": "derive ['W0', 'p']",
    "goalpost": null,
    "status": "open",
    "note": "closed by the wheel 2026-12-01 06:53",
@@ -2057,7 +2084,7 @@
   "[container] knob_tauY": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive tauY_derived into [1.0, 10000.0] (open)",
+   "closes": "derive tauY_derived into [7.515410070436711, 908.3667982700242] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2354,7 +2381,7 @@
   "[container] knob_zGM": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive zGM_derived into [4.0835830302021, 10.0] (open)",
+   "closes": "derive zGM_derived into [4.441260630723956, 10.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2381,7 +2408,7 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [2.5181355245317445e-14, 0.1] (open)",
+   "closes": "derive mgD_derived into [1.6804658887605688e-14, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",

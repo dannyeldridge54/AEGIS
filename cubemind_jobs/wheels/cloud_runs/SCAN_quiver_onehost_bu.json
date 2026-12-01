@@ -50,7 +50,9 @@
   },
   "uncaught_data": [],
   "hardcoded_data": [],
-  "unread_strings": [],
+  "unread_strings": [
+   "M_X_run"
+  ],
   "floating_lenses": [],
   "unplaced_units": []
  },

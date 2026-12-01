@@ -14,7 +14,7 @@ Counts: {'walls': 48, 'uncontained': 15, 'containers': {'n/a': 2, 'open': 34, 'e
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
 | U36:matter_asymmetry | OUT | knob_cpAD | derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24) |
 | U38:soft_scale | OUT | knob_EWSB | derivation - the sign of the soft terms for radiative EWSB (G44) |
-| U40:nu_inverse | EDGE | W0 | derivation - the heavy neutrino partners (G49) |
+| U40:nu_inverse | EDGE | W0, knob_MN3 | derivation - the heavy neutrino partners (G49) |
 | U40:nu_osc_scale | OUT | knob_MN3, knob_MN2 | derivation - the heavy neutrino partners (G49) |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |
 | U42:CKM | EDGE | knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
@@ -50,7 +50,7 @@ Counts: {'walls': 48, 'uncontained': 15, 'containers': {'n/a': 2, 'open': 34, 'e
 | U60:moduli_last | OUT | knob_zGM, knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U60:moduli_split | OUT | knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U61:IGMF | OUT | knob_B | mechanism - magnetogenesis at a flip (G64) |
-| U62:desi_dark_energy | OUT | knob_w0, knob_zGM | dial - evolving dark energy or the axion radiation z (C183/C186) |
+| U62:desi_dark_energy | OUT | knob_w0 | dial - evolving dark energy or the axion radiation z (C183/C186) |
 | U63:scalar_axion | OUT | knob_w0, knob_wa | mechanism - axion dark energy, c ~ 18 gives the CMB twist |
 | U63:scalar_dark_energy | OUT | knob_w0, knob_wa | dial - rolling dark energy as an axion (C194) |
 
@@ -59,7 +59,7 @@ Counts: {'walls': 48, 'uncontained': 15, 'containers': {'n/a': 2, 'open': 34, 'e
 |---|---|---|---|
 | knob_tauY | n/a | None | G33 |
 | knob_branch | open | [1e-06, 1.0] | G27 |
-| knob_MN3 | open | [3708785499635.8315, 16310353693325.5] | G49 |
+| knob_MN3 | open | [3708785499635.8315, 17007246500085.523] | G49 |
 | knob_cpAD | open | [0.001, 1.0] | G24 |
 | knob_eps_up | open | [0.0001, 1.0] | G48 |
 | knob_eps_down | open | [0.0001, 1.0] | G48 |
@@ -86,14 +86,14 @@ Counts: {'walls': 48, 'uncontained': 15, 'containers': {'n/a': 2, 'open': 34, 'e
 | knob_NO3 | n/a | None | G60 |
 | knob_EWSB | open | [1e-12, 1.0] | G44 |
 | knob_M1 | empty | None | G24 |
-| knob_hid | open | [0.001, 0.15798477206917783] | G61 |
-| knob_w0 | open | [-0.8579166666666668, -0.7170833333333334] | G62 |
+| knob_hid | open | [0.001, 0.16473499056858942] | G61 |
+| knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
 | knob_dark_sign | open | [1.0, 1.0] | G27 |
 | knob_zGM | open | [4.093458902565191, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [2.863765185361739e-13, 0.1] | G65 |
+| knob_mgD | open | [2.765637246985728e-13, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']

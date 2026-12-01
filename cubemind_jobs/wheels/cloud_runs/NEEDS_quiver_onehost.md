@@ -1,8 +1,8 @@
 # What the engine says it needs — `quiver_onehost`
 
-## Gates: 80/125 closed
-- open slits by check: {'4 derived': 11, '7 lit': 37, '1 sourced': 9}
-- inputs still to DERIVE (lenses waiting on each): {'fermion_model': 9, 'beta_calibrated': 1, 'eps_centre': 1}
+## Gates: 68/125 closed
+- open slits by check: {'4 derived': 29, '7 lit': 37, '1 sourced': 9}
+- inputs still to DERIVE (lenses waiting on each): {'p': 18, 'fermion_model': 9, 'beta_calibrated': 1, 'eps_centre': 1}
 - lenses not IN (the physics walls): ['U22:hidden_EFT', 'U36:O3_poles', 'U36:W0_explicit', 'U36:asymmetry_tuning', 'U36:birefringence', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U40:nu_inverse', 'U40:nu_osc_scale', 'U41:leptogenesis', 'U42:CKM', 'U42:PMNS', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U42:up_masses', 'U43:neutron_lifetime_beam', 'U44:BBN_elements_Li7H', 'U44:dark_energy_Omega_Lambda', 'U48:extra_radiation', 'U48:lensing_S8_DES', 'U50:sound', 'U53:a2_a3_meet', 'U53:hypercharge_D7', 'U53:sin2w', 'U56:alpha_MZ', 'U57:cores', 'U57:cores_ions', 'U57:plasma', 'U58:drift', 'U59:coupled', 'U60:moduli_axionDR', 'U60:moduli_split', 'U61:IGMF', 'U62:desi_dark_energy', 'U63:scalar_axion', 'U63:scalar_dark_energy']
 
 ## Containers (fit windows a derivation must land in): {'open': 36, 'empty': 1}
@@ -41,13 +41,13 @@
 - knob_zGM: window (4.084, 10.0) -> derive zGM_derived (G63)
 - knob_zD: window (0.001, 0.08163) -> derive zD_derived (G27)
 - knob_B: window (7.116e-16, 9.935e-10) -> derive B_derived (G64)
-- knob_mgD: window (2.378e-17, 0.1) -> derive mgD_derived (G65)
+- knob_mgD: window (2.518e-14, 0.1) -> derive mgD_derived (G65)
 - knob_M1: EMPTY - no value works; a different mechanism is needed (G24)
 
 ## Breath
 - not solid both ways (two homes or leaning): []
-- couplings between rings (joint breath): ['W0', 'g_s', 'p', 'dark_mismatch', 'lamHD', 'knob_mgD', 'knob_branch', 'knob_zGM']
+- couplings between rings (joint breath): ['knob_zGM', 'dark_mismatch', 'lamHD', 'knob_mgD', 'knob_branch']
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 247, 'working': 1, 'closed': 62}
+## Gap map: {'open': 259, 'working': 1, 'closed': 50}
 ## Teething: {}
