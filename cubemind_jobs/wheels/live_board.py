@@ -135,6 +135,14 @@ def _u4_splines(tab):
         if lg: O2[:, k] = _np.log(O[:, k])
     so = _CS(lc, O2); sp = dict(ours=(lambda x, so=so, LOG=LOG: _np.array([_np.exp(v) if LOG[k] else v for k, v in enumerate(so(x))])), pv=_CS(lc, _np.array(tab['pv'])), Yp=_CS(lc, tab['Yp']), DH=_CS(lc, tab['DH']))
     return sp
+def _u4_branch(out, infl_ns, r_infl, infl_As):
+    """C227: when the inflation branch carries its own n_s (blow-up), U4's inflation lights read it; every other U4 term is untouched."""
+    if not infl_ns: return out
+    out = dict(out); R = json.load(open(os.path.join(HERE, 'data_registry.json'))); ns0, sns = R['n_s'][0], R['n_s'][1]
+    run = -(1 - infl_ns)**2/2; out.update(n_s=infl_ns, r=r_infl, running=run, light_n_s=gl((infl_ns - ns0)/sns), light_r=L['IN'] if r_infl <= R['r_95'][0] else L['OUT'],
+                                         pull_running_ACT=(run - 0.0062)/0.0052, light_running=gl((run - 0.0062)/0.0052), As_ratio=infl_As,
+                                         light_cobe=L['IN'] if abs(math.log(max(infl_As, 1e-30))) <= math.log(3) else (L['EDGE'] if abs(math.log(max(infl_As, 1e-30))) <= math.log(10) else L['OUT']))
+    return out
 def u4(C, dN_eff):
     tab, sp = (None, None) if os.environ.get('U4_DIRECT') else _u4_table(dN_eff)
     _j = None if tab is None else next((j for j in range(len(tab['lc']) - 1) if tab['lc'][j] <= math.log(C) <= tab['lc'][j + 1]), None)
@@ -642,7 +650,7 @@ rows = [
  ('U29 inflaton-breaking coupling', E('U29', ['c_H', 'M_PS', 'H_INF', 'T_rh', 'N_star'], ['c_H_min', 'N_roll', 'light_breaking_during_inflation'], u29), 'CONDITIONAL'),
  ('U28 PS scalar/quantum axes', E('U28', ['M_PS', 'H_INF', 'T_rh', 'Vol', 'd_a4_aL'], ['M_PS_over_H', 'c_A_needed', 'Omega_monopole', 'light_PS_scale', 'light_monopoles'], u28), 'CONDITIONAL'),
  ('U27 families on the fold', E('U27', ['fold_room_whitney', 'fold_h21m', 'fam_cost_bifund', 'fam_cost_clean', 'Y_massless_clean', 'hidden_curlyF0', 'fw_visible', 'd7_tadpole_eff', 'ps_vectorlike', 'fS_fold_over_v6'], ['budget_bifund', 'budget_clean', 'light_families_bifund', 'light_families_clean', 'light_hypercharge', 'light_hidden_sector', 'light_FW_visible', 'light_D7_tadpole', 'light_PS_vectorlike', 'light_v6_fS'], u27), 'CONDITIONAL'),
- ('U4 n_s, r, running', E('U4', ['C', 'dN_base'], [], lambda C, dN_base: u4(C, dN_base)), 'DERIVED'),
+ ('U4 n_s, r, running', E('U4', ['C', 'dN_base', 'infl_ns', 'r_infl', 'infl_As'], [], lambda C, dN_base, infl_ns=0.0, r_infl=0.0, infl_As=0.0: _u4_branch(u4(C, dN_base), infl_ns, r_infl, infl_As)), 'DERIVED'),
  ('U5 volume mode', 'm_vol = 0.348·m32/√(Vol)', 'CONDITIONAL'),
  ('U5h hold strength', E('U5h', ['n1', 'n2'], ['beta_eff', 'held', 'mT_over_H'], u5hold), 'CONDITIONAL'),
  ('U6 hold alignment', E('U6', ['m32', 'eps_centre'], ['eps_allowed', 'light_centring'], u6), 'REQUIREMENT'),

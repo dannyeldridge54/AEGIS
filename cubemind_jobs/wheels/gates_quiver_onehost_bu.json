@@ -1,0 +1,2105 @@
+{
+ "U31:higgs_count": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_field",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U31:thread_visible": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_field",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U32:alpha_drift": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: KL_mue_90, alpha_dot_over_alpha, EP_eta_microscope, monopole_flux_90",
+   "2 locked": "C144 retro",
+   "3 controlled": "scanner monopole wall",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U32:EP": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: KL_mue_90, alpha_dot_over_alpha, EP_eta_microscope, monopole_flux_90",
+   "2 locked": "C144 retro",
+   "3 controlled": "scanner monopole wall",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U34:yukawa": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U34:light_generation": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U36:birefringence": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": null,
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "4 derived",
+   "7 lit"
+  ],
+  "cups": [
+   "derive ['beta_calibrated']",
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
+ },
+ "U36:G3_room": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U36:W0_explicit": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
+ },
+ "U36:O3_poles": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
+ },
+ "U36:matter_asymmetry": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
+ },
+ "U36:asymmetry_tuning": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "folded (its datum is counted once, by its group)",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U38:soft_scale": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_mh (Higgs RG engine)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U38:no_tachyon": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_mh (Higgs RG engine)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U39:susy_inflation": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C108",
+   "3 controlled": "c_field + c_lvs_barrier (C206)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U39:r_prediction": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C108",
+   "3 controlled": "c_field + c_lvs_barrier (C206)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
+ },
+ "U39:lvs_barrier": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C108",
+   "3 controlled": "c_field + c_lvs_barrier (C206)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
+ },
+ "U40:nu_inverse": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: sum_mnu_95, dm3l, sum_mnu_95_w0wa",
+   "2 locked": "C109",
+   "3 controlled": "c_field",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
+ },
+ "U40:nu_osc_scale": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: sum_mnu_95, dm3l, sum_mnu_95_w0wa",
+   "2 locked": "C109",
+   "3 controlled": "c_field",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U43:muon_g_2": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115",
+   "3 controlled": "breath/hydrogen (U46)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U43:muon_mu_e_gamma": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115",
+   "3 controlled": "breath/hydrogen (U46)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U43:electron_EDM": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115",
+   "3 controlled": "breath/hydrogen (U46)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U43:neutron_EDM": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115",
+   "3 controlled": "breath/hydrogen (U46)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U43:neutron_lifetime_bottle": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115",
+   "3 controlled": "breath/hydrogen (U46)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U43:neutron_lifetime_beam": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115",
+   "3 controlled": "breath/hydrogen (U46)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
+ },
+ "U43:neutron_n_nbar": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115",
+   "3 controlled": "breath/hydrogen (U46)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U44:inflation_H_inf_lt_M_s": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115/C143",
+   "3 controlled": "c_chronometer + c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U44:reheating_T_rh_gt_5_MeV": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115/C143",
+   "3 controlled": "c_chronometer + c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U44:PS_breaking_T_rh_lt_M_PS": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115/C143",
+   "3 controlled": "c_chronometer + c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U44:moduli_volume_modulus_decays_before_BBN": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115/C143",
+   "3 controlled": "c_chronometer + c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U44:gravitino_decays_before_BBN": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115/C143",
+   "3 controlled": "c_chronometer + c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U44:electroweak_M_PS_gt_160_GeV": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115/C143",
+   "3 controlled": "c_chronometer + c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U44:BBN_elements_Li7H": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115/C143",
+   "3 controlled": "c_chronometer + c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U44:BBN_elements_Li7H_with_stellar_diffusion": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115/C143",
+   "3 controlled": "c_chronometer + c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U44:dark_energy_Omega_Lambda": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115/C143",
+   "3 controlled": "c_chronometer + c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
+ },
+ "U45:LVS_closure": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_lvs",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U45:small_cycle_control": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_lvs",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U46:hydrogen_ionization": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C117",
+   "3 controlled": "hydrogen + 21 cm",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U46:21_cm_line": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C117",
+   "3 controlled": "hydrogen + 21 cm",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U46:alpha_drift": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C117",
+   "3 controlled": "hydrogen + 21 cm",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U46:m_p_m_e_drift": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C117",
+   "3 controlled": "hydrogen + 21 cm",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U48:dark_amount": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: N_eff, omega_b, m_h, omega_c",
+   "2 locked": "C119",
+   "3 controlled": "c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U48:gravity_omega_m": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: N_eff, omega_b, m_h, omega_c",
+   "2 locked": "C119",
+   "3 controlled": "c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U48:lensing_S8_DES": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: N_eff, omega_b, m_h, omega_c",
+   "2 locked": "C119",
+   "3 controlled": "c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U48:lensing_S8_Planck": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: N_eff, omega_b, m_h, omega_c",
+   "2 locked": "C119",
+   "3 controlled": "c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U48:extra_radiation": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: N_eff, omega_b, m_h, omega_c",
+   "2 locked": "C119",
+   "3 controlled": "c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "folded (its datum is counted once, by its group)",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U48:dark_condensation": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: N_eff, omega_b, m_h, omega_c",
+   "2 locked": "C119",
+   "3 controlled": "c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U48:self_interaction": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: N_eff, omega_b, m_h, omega_c",
+   "2 locked": "C119",
+   "3 controlled": "c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U48:lace_photon_eps": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: N_eff, omega_b, m_h, omega_c",
+   "2 locked": "C119",
+   "3 controlled": "c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U48:lace_Higgs": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: N_eff, omega_b, m_h, omega_c",
+   "2 locked": "C119",
+   "3 controlled": "c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U48:lace_neutrino": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: N_eff, omega_b, m_h, omega_c",
+   "2 locked": "C119",
+   "3 controlled": "c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U49:chronometers": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "dataset in chronometer.py (A&A 2024 compilation, cited)",
+   "2 locked": "C127",
+   "3 controlled": "c_chronometer",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U50:sound": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: N_eff, omega_b, omega_m",
+   "2 locked": "C128",
+   "3 controlled": "c_ruler + boltz.control",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
+ },
+ "U58:drift": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "same DESI DR2 table + theta* as U50",
+   "2 locked": "C183",
+   "3 controlled": "sound.drift_control (C183)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U59:coupled": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "same DESI DR2 table + theta* as U50; CAMB r_drag(N_eff)",
+   "2 locked": "C184",
+   "3 controlled": "boltz.neff_control (C184)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U60:moduli_axionDR": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C186",
+   "3 controlled": "moduli_dr.control (C186)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "1 sourced",
+   "7 lit"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live",
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U60:moduli_split": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C186",
+   "3 controlled": "moduli_dr.control (C186)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "1 sourced",
+   "7 lit"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live",
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U60:moduli_last": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C186",
+   "3 controlled": "moduli_dr.control (C186)",
+   "4 derived": null,
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [
+   "1 sourced",
+   "4 derived"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live",
+   "derive ['kappa_decay', 'r']"
+  ],
+  "light": "IN"
+ },
+ "U61:FIRAS": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: COB_excess_nW, FIRAS_mu_95, FIRAS_y_95, IGMF_lower_G",
+   "2 locked": "C189 (report lenses; FIRAS/IGMF data in the registry)",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U61:IGMF": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: COB_excess_nW, FIRAS_mu_95, FIRAS_y_95, IGMF_lower_G",
+   "2 locked": "C189 (report lenses; FIRAS/IGMF data in the registry)",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U62:desi_dark_energy": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: DESI_w0wa_PantheonP, DESI_w0wa_Union3, DESI_w0wa_DESY5",
+   "2 locked": "C189 (fit-data lens, DESI DR2 2503.14738)",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U64:portal_kinetic": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C205 (+D1)",
+   "3 controlled": "portal.control (C205)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [
+   "1 sourced"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live"
+  ],
+  "light": "IN"
+ },
+ "U64:portal_higgs": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C205 (+D1)",
+   "3 controlled": "portal.control (C205)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [
+   "1 sourced"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live"
+  ],
+  "light": "IN"
+ },
+ "U63:scalar_axion": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "clocks, MICROSCOPE, birefringence in the registry",
+   "2 locked": "C194",
+   "3 controlled": "scalar_lens.control (C194)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U63:scalar_dark_energy": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "clocks, MICROSCOPE, birefringence in the registry",
+   "2 locked": "C194",
+   "3 controlled": "scalar_lens.control (C194)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "folded (its datum is counted once, by its group)",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U51:growth": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: N_eff, Y_p, omega_b, omega_m",
+   "2 locked": "C129",
+   "3 controlled": "c_growth",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U51:G_drift": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: N_eff, Y_p, omega_b, omega_m",
+   "2 locked": "C129",
+   "3 controlled": "c_growth",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U52:fifth_force": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: EotWash_lambda_um, GW_speed_bound",
+   "2 locked": "C146",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U52:moduli_BBN": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: EotWash_lambda_um, GW_speed_bound",
+   "2 locked": "C146",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U52:GW_speed": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: EotWash_lambda_um, GW_speed_bound",
+   "2 locked": "C146",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U54:0vbb": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: theta12, m_bb_90, wino_lower, NANOGrav_A_GWB",
+   "2 locked": "C160",
+   "3 controlled": "c_adgen + algebra",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U54:LHC_wino": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: theta12, m_bb_90, wino_lower, NANOGrav_A_GWB",
+   "2 locked": "C160",
+   "3 controlled": "c_adgen + algebra",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U54:nHz_GW": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: theta12, m_bb_90, wino_lower, NANOGrav_A_GWB",
+   "2 locked": "C160",
+   "3 controlled": "c_adgen + algebra",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U56:np": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: y_u, y_t, y_d, y_b",
+   "2 locked": "C176",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U56:alpha_MZ": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: y_u, y_t, y_d, y_b",
+   "2 locked": "C176",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "folded (its datum is counted once, by its group)",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U57:cores": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C180 (+D1), plasma light C182",
+   "3 controlled": "darkmirror.sidm_control + ionization_control (C180/D1) + plasma_wall_control (C182)",
+   "4 derived": null,
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "1 sourced",
+   "4 derived",
+   "7 lit"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live",
+   "derive ['dark_mismatch']",
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U57:cluster": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C180 (+D1), plasma light C182",
+   "3 controlled": "darkmirror.sidm_control + ionization_control (C180/D1) + plasma_wall_control (C182)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [
+   "1 sourced"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live"
+  ],
+  "light": "IN"
+ },
+ "U57:plasma": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C180 (+D1), plasma light C182",
+   "3 controlled": "darkmirror.sidm_control + ionization_control (C180/D1) + plasma_wall_control (C182)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "1 sourced",
+   "7 lit"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live",
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U57:cores_ions": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C180 (+D1), plasma light C182",
+   "3 controlled": "darkmirror.sidm_control + ionization_control (C180/D1) + plasma_wall_control (C182)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "1 sourced",
+   "7 lit"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live",
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U53:sin2w": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: sin2w_MZ, alpha2_inv_MZ",
+   "2 locked": "C148 (rule fixed after the dP3 computation)",
+   "3 controlled": "AIQU k_Y control (11/3, 3/14)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U53:a2_a3_meet": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: sin2w_MZ, alpha2_inv_MZ",
+   "2 locked": "C148 (rule fixed after the dP3 computation)",
+   "3 controlled": "AIQU k_Y control (11/3, 3/14)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
+ },
+ "U53:hypercharge_D7": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: sin2w_MZ, alpha2_inv_MZ",
+   "2 locked": "C148 (rule fixed after the dP3 computation)",
+   "3 controlled": "AIQU k_Y control (11/3, 3/14)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U42:nu_CP": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: delta_CP",
+   "2 locked": "C114",
+   "3 controlled": "fermion.control",
+   "4 derived": null,
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [
+   "4 derived"
+  ],
+  "cups": [
+   "derive ['fermion_model']"
+  ],
+  "light": "IN"
+ },
+ "U42:fcontrol": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: delta_CP",
+   "2 locked": "C114",
+   "3 controlled": "fermion.control",
+   "4 derived": null,
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [
+   "4 derived"
+  ],
+  "cups": [
+   "derive ['fermion_model']"
+  ],
+  "light": "IN"
+ },
+ "U42:up_masses": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: delta_CP",
+   "2 locked": "C114",
+   "3 controlled": "fermion.control",
+   "4 derived": null,
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "4 derived",
+   "7 lit"
+  ],
+  "cups": [
+   "derive ['fermion_model']",
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U42:down_masses": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: delta_CP",
+   "2 locked": "C114",
+   "3 controlled": "fermion.control",
+   "4 derived": null,
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "4 derived",
+   "7 lit"
+  ],
+  "cups": [
+   "derive ['fermion_model']",
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U42:lepton_masses": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: delta_CP",
+   "2 locked": "C114",
+   "3 controlled": "fermion.control",
+   "4 derived": null,
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "4 derived",
+   "7 lit"
+  ],
+  "cups": [
+   "derive ['fermion_model']",
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U42:b_tau": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: delta_CP",
+   "2 locked": "C114",
+   "3 controlled": "fermion.control",
+   "4 derived": null,
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [
+   "4 derived"
+  ],
+  "cups": [
+   "derive ['fermion_model']"
+  ],
+  "light": "IN"
+ },
+ "U42:CKM": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: delta_CP",
+   "2 locked": "C114",
+   "3 controlled": "fermion.control",
+   "4 derived": null,
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "4 derived",
+   "7 lit"
+  ],
+  "cups": [
+   "derive ['fermion_model']",
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
+ },
+ "U42:nu_split": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: delta_CP",
+   "2 locked": "C114",
+   "3 controlled": "fermion.control",
+   "4 derived": null,
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "4 derived",
+   "7 lit"
+  ],
+  "cups": [
+   "derive ['fermion_model']",
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U42:PMNS": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: delta_CP",
+   "2 locked": "C114",
+   "3 controlled": "fermion.control",
+   "4 derived": null,
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "4 derived",
+   "7 lit"
+  ],
+  "cups": [
+   "derive ['fermion_model']",
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U41:leptogenesis": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: beta_iso_axion",
+   "2 locked": "C109",
+   "3 controlled": "c_field",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "folded (its datum is counted once, by its group)",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
+ },
+ "U27:hypercharge": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "quiver.validate",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U27:D7_tadpole": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "quiver.validate",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U4:alpha_s": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: running, theta12",
+   "2 locked": "board v2 (pre-C58)",
+   "3 controlled": "board E21 (0811.2936) + seam",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U4:n_s": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: running, theta12",
+   "2 locked": "board v2 (pre-C58)",
+   "3 controlled": "board E21 (0811.2936) + seam",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U4:r": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: running, theta12",
+   "2 locked": "board v2 (pre-C58)",
+   "3 controlled": "board E21 (0811.2936) + seam",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U4:running": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: running, theta12",
+   "2 locked": "board v2 (pre-C58)",
+   "3 controlled": "board E21 (0811.2936) + seam",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U4:dNeff": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: running, theta12",
+   "2 locked": "board v2 (pre-C58)",
+   "3 controlled": "board E21 (0811.2936) + seam",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "folded (its datum is counted once, by its group)",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U4:alpha_drift": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: running, theta12",
+   "2 locked": "board v2 (pre-C58)",
+   "3 controlled": "board E21 (0811.2936) + seam",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U4:sum_mnu": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: running, theta12",
+   "2 locked": "board v2 (pre-C58)",
+   "3 controlled": "board E21 (0811.2936) + seam",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U4:delta_CP": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: running, theta12",
+   "2 locked": "board v2 (pre-C58)",
+   "3 controlled": "board E21 (0811.2936) + seam",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U4:m_bb": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: running, theta12",
+   "2 locked": "board v2 (pre-C58)",
+   "3 controlled": "board E21 (0811.2936) + seam",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U4:Yp": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: running, theta12",
+   "2 locked": "board v2 (pre-C58)",
+   "3 controlled": "board E21 (0811.2936) + seam",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "folded (its datum is counted once, by its group)",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U4:DH": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: running, theta12",
+   "2 locked": "board v2 (pre-C58)",
+   "3 controlled": "board E21 (0811.2936) + seam",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "folded (its datum is counted once, by its group)",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U6:centring": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": null,
+   "5 independent": "yes",
+   "6 ladder": "one-sided bound (documented)",
+   "7 lit": "IN"
+  },
+  "open_slits": [
+   "4 derived"
+  ],
+  "cups": [
+   "derive ['eps_centre']"
+  ],
+  "light": "IN"
+ },
+ "U9w:window": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U12h:higgs_tanb": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: alpha_s, m_h, m_t",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_mh (Higgs RG engine)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U13:stability": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_mh (Higgs RG engine)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "one-sided bound (documented)",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U13w0:wino0": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry via dial: wino_target_lo",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_mh (Higgs RG engine)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U12t:ewsb": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_mh (Higgs RG engine)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U13w:wino": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry via dial: wino_target_lo",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_mh (Higgs RG engine)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U23:gluino": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: proton_e_pi0_90, gluino_lower",
+   "2 locked": "C144 retro",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U24:decoupling": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: N_eff",
+   "2 locked": "C144 retro",
+   "3 controlled": "seam",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U24:Neff": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: N_eff",
+   "2 locked": "C144 retro",
+   "3 controlled": "seam",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U25:visible": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_embed",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U26:tadpole_room": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_embed",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U26:FW": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_embed",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U26:decoupling_assumption": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_embed",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U26:sequestering": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "c_embed",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U22:hidden_cosmo": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U22:hidden_EFT": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "internal check",
+   "2 locked": "C144 retro",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U19:Yp19": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "BBN data patched from the registry into hex.Nuclear (C116)",
+   "2 locked": "C144 retro",
+   "3 controlled": "seam (bbn)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U19:DH19": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "BBN data patched from the registry into hex.Nuclear (C116)",
+   "2 locked": "C144 retro",
+   "3 controlled": "seam (bbn)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U20:mp": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: alpha_s, m_h, m_t",
+   "2 locked": "C144 retro",
+   "3 controlled": "algebra (no engine; checked by inspection)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ }
+}

@@ -129,7 +129,13 @@ def strings(master, src, branch):
         N = master.get('N_e', 58); ns = 0.970 + ((1 - 2/N - 9/N**2) - (1 - 2/58 - 9/58**2)); r = 6*(ns - 1)**2
     elif master.get('inflation') == 'serapis':
         r = 5.37e-4      # C148 G42: the plateau inflaton's own prediction (D1637: r 5.33-5.42e-4 across the derived reheating band) - derived, not chosen
+    elif master.get('inflation') == 'blowup':   # C227: Conlon-Quevedo blow-up inflaton at the field's own point (blowup.py); r, n_s, A_s/A_obs threaded
+        import blowup as BU_; gs_b = master.get('g_s', 0.38); W0_b = master.get('W0', 10.0); chi_b = abs(src.get('chi_geom', master.get('chi', 72.0))) or 72.0
+        _o = BU_.observables(Vol, W0_b, Nstar=master.get('N_e', 55), gs=gs_b, chi=chi_b) if Vol > 0 else None
+        if _o: r = _o['r']; d['infl_ns'] = _o['n_s']; d['infl_As'] = _o['A_s']/2.1e-9
+        else: r = 1e-30; d['infl_ns'] = 0.5; d['infl_As'] = 1e9   # no slow-roll solution: a wall, not a crash
     else: r = master.get('r', 4.0e-4)
+    d.setdefault('infl_ns', 0.0); d.setdefault('infl_As', 0.0)
     H = math.sqrt(math.pi**2*2.1e-9*r/2)*MP; d.update(r_infl=r, H_INF=H)
     # W0 -> m32 (one thread); soft masses follow from m32 in the lenses
     gs = master.get('g_s', 0.38); W0 = master.get('W0', 10.0); d['m32'] = math.sqrt(gs/(8*math.pi))*W0*MP/Vol; d['W0'] = W0; d['W0_m'] = W0; d['gs_m'] = gs

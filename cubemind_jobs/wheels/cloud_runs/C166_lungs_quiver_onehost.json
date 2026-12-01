@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 03:45",
+ "t": "2026-12-01 04:03",
  "layers": {
   "R1 at the Big Bang (strings, inflation, unification)": {
    "visible": [
@@ -90,13 +90,13 @@
     {
      "beat": 1,
      "phase": "inhale",
-     "score": 72,
+     "score": 88,
      "open_walls": 1
     },
     {
      "beat": 2,
      "phase": "inhale",
-     "score": 72,
+     "score": 88,
      "open_walls": 0
     }
    ]
@@ -664,13 +664,13 @@
     {
      "beat": 1,
      "phase": "inhale",
-     "score": 72,
+     "score": 88,
      "open_walls": 8
     },
     {
      "beat": 2,
      "phase": "inhale",
-     "score": 72,
+     "score": 88,
      "open_walls": 0
     }
    ]
@@ -2479,13 +2479,13 @@
     {
      "beat": 1,
      "phase": "inhale",
-     "score": 84,
+     "score": 100,
      "open_walls": 29
     },
     {
      "beat": 2,
      "phase": "inhale",
-     "score": 84,
+     "score": 100,
      "open_walls": 0
     }
    ]
@@ -3557,13 +3557,13 @@
     {
      "beat": 1,
      "phase": "inhale",
-     "score": 72,
+     "score": 88,
      "open_walls": 16
     },
     {
      "beat": 2,
      "phase": "inhale",
-     "score": 72,
+     "score": 88,
      "open_walls": 0
     }
    ]
@@ -4008,13 +4008,13 @@
     {
      "beat": 1,
      "phase": "inhale",
-     "score": 72,
+     "score": 88,
      "open_walls": 6
     },
     {
      "beat": 2,
      "phase": "inhale",
-     "score": 72,
+     "score": 88,
      "open_walls": 0
     }
    ]
@@ -4042,7 +4042,7 @@
       "partner": "knob_wa",
       "n_cells": 8,
       "of": 625,
-      "best_score": 72,
+      "best_score": 88,
       "centroid": [
        -0.7942708333333335,
        -0.7916666666666667
@@ -4186,7 +4186,7 @@
       "partner": "knob_w0",
       "n_cells": 8,
       "of": 625,
-      "best_score": 72,
+      "best_score": 88,
       "centroid": [
        -0.7942708333333335,
        -0.7916666666666667
@@ -4432,13 +4432,13 @@
     {
      "beat": 1,
      "phase": "inhale",
-     "score": 72,
+     "score": 88,
      "open_walls": 5
     },
     {
      "beat": 2,
      "phase": "inhale",
-     "score": 72,
+     "score": 88,
      "open_walls": 0
     }
    ]
@@ -8352,7 +8352,7 @@
      "partner": "knob_wa",
      "n_cells": 8,
      "of": 625,
-     "best_score": 84,
+     "best_score": 100,
      "centroid": [
       -0.7942708333333335,
       -0.7916666666666667
@@ -8496,7 +8496,7 @@
      "partner": "knob_w0",
      "n_cells": 8,
      "of": 625,
-     "best_score": 84,
+     "best_score": 100,
      "centroid": [
       -0.7942708333333335,
       -0.7916666666666667
@@ -8823,13 +8823,13 @@
    {
     "beat": 1,
     "phase": "inhale",
-    "score": 84,
+    "score": 100,
     "open_walls": 65
    },
    {
     "beat": 2,
     "phase": "inhale",
-    "score": 84,
+    "score": 100,
     "open_walls": 0
    }
   ],
@@ -8936,5 +8936,5 @@
    "centre": 31444.2940263275
   }
  },
- "seconds": 58.99861216545105
+ "seconds": 126.15934753417969
 }

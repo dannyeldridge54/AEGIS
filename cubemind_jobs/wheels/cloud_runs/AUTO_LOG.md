@@ -484,3 +484,151 @@ ZeroDivisionError: float division by zero
 - quiver_mirror: 90/134 gates closed; containers not solid both ways: none
 - quiver_onehost: 81/125 gates closed; containers not solid both ways: none
 - TEETH: all PASS
+
+## SLOW track 2026-12-01 03:53
+- controls: 26/26 PASS
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+- metronome quiver_mirror: swing 1 in moved 0 amp 0.000 -> settled
+- metronome quiver_onehost: swing 1 in moved 0 amp 0.000 -> settled
+
+## SLOW track 2026-12-01 04:09
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+- metronome quiver_mirror: swing 1 in moved 0 amp 0.000 -> settled
+- metronome quiver_onehost: swing 1 in moved 0 amp 0.000 -> settled
+
+## AUTO turn 2026-12-01 04:09
+- quiver_mirror: 90/134 gates closed; containers not solid both ways: none
+- quiver_onehost: 81/125 gates closed; containers not solid both ways: none
+- quiver_onehost_bu gate U31:higgs_count: None -> CLOSED
+- quiver_onehost_bu gate U31:thread_visible: None -> CLOSED
+- quiver_onehost_bu gate U32:alpha_drift: None -> CLOSED
+- quiver_onehost_bu gate U32:EP: None -> CLOSED
+- quiver_onehost_bu gate U34:yukawa: None -> CLOSED
+- quiver_onehost_bu gate U34:light_generation: None -> CLOSED
+- quiver_onehost_bu gate U36:birefringence: None -> OPEN
+- quiver_onehost_bu gate U36:G3_room: None -> CLOSED
+- quiver_onehost_bu gate U36:W0_explicit: None -> OPEN
+- quiver_onehost_bu gate U36:O3_poles: None -> OPEN
+- quiver_onehost_bu gate U36:matter_asymmetry: None -> OPEN
+- quiver_onehost_bu gate U36:asymmetry_tuning: None -> OPEN
+- quiver_onehost_bu gate U38:soft_scale: None -> CLOSED
+- quiver_onehost_bu gate U38:no_tachyon: None -> CLOSED
+- quiver_onehost_bu gate U39:susy_inflation: None -> CLOSED
+- quiver_onehost_bu gate U39:r_prediction: None -> OPEN
+- quiver_onehost_bu gate U39:lvs_barrier: None -> OPEN
+- quiver_onehost_bu gate U40:nu_inverse: None -> OPEN
+- quiver_onehost_bu gate U40:nu_osc_scale: None -> OPEN
+- quiver_onehost_bu gate U43:muon_g_2: None -> CLOSED
+- quiver_onehost_bu gate U43:muon_mu_e_gamma: None -> CLOSED
+- quiver_onehost_bu gate U43:electron_EDM: None -> CLOSED
+- quiver_onehost_bu gate U43:neutron_EDM: None -> CLOSED
+- quiver_onehost_bu gate U43:neutron_lifetime_bottle: None -> CLOSED
+- quiver_onehost_bu gate U43:neutron_lifetime_beam: None -> OPEN
+- quiver_onehost_bu gate U43:neutron_n_nbar: None -> CLOSED
+- quiver_onehost_bu gate U44:inflation_H_inf_lt_M_s: None -> CLOSED
+- quiver_onehost_bu gate U44:reheating_T_rh_gt_5_MeV: None -> CLOSED
+- quiver_onehost_bu gate U44:PS_breaking_T_rh_lt_M_PS: None -> CLOSED
+- quiver_onehost_bu gate U44:moduli_volume_modulus_decays_before_BBN: None -> CLOSED
+- quiver_onehost_bu gate U44:gravitino_decays_before_BBN: None -> CLOSED
+- quiver_onehost_bu gate U44:electroweak_M_PS_gt_160_GeV: None -> CLOSED
+- quiver_onehost_bu gate U44:BBN_elements_Li7H: None -> OPEN
+- quiver_onehost_bu gate U44:BBN_elements_Li7H_with_stellar_diffusion: None -> CLOSED
+- quiver_onehost_bu gate U44:dark_energy_Omega_Lambda: None -> OPEN
+- quiver_onehost_bu gate U45:LVS_closure: None -> CLOSED
+- quiver_onehost_bu gate U45:small_cycle_control: None -> CLOSED
+- quiver_onehost_bu gate U46:hydrogen_ionization: None -> CLOSED
+- quiver_onehost_bu gate U46:21_cm_line: None -> CLOSED
+- quiver_onehost_bu gate U46:alpha_drift: None -> CLOSED
+- quiver_onehost_bu gate U46:m_p_m_e_drift: None -> CLOSED
+- quiver_onehost_bu gate U48:dark_amount: None -> CLOSED
+- quiver_onehost_bu gate U48:gravity_omega_m: None -> CLOSED
+- quiver_onehost_bu gate U48:lensing_S8_DES: None -> OPEN
+- quiver_onehost_bu gate U48:lensing_S8_Planck: None -> CLOSED
+- quiver_onehost_bu gate U48:extra_radiation: None -> OPEN
+- quiver_onehost_bu gate U48:dark_condensation: None -> CLOSED
+- quiver_onehost_bu gate U48:self_interaction: None -> CLOSED
+- quiver_onehost_bu gate U48:lace_photon_eps: None -> CLOSED
+- quiver_onehost_bu gate U48:lace_Higgs: None -> CLOSED
+- quiver_onehost_bu gate U48:lace_neutrino: None -> CLOSED
+- quiver_onehost_bu gate U49:chronometers: None -> CLOSED
+- quiver_onehost_bu gate U50:sound: None -> OPEN
+- quiver_onehost_bu gate U58:drift: None -> OPEN
+- quiver_onehost_bu gate U59:coupled: None -> OPEN
+- quiver_onehost_bu gate U60:moduli_axionDR: None -> OPEN
+- quiver_onehost_bu gate U60:moduli_split: None -> OPEN
+- quiver_onehost_bu gate U60:moduli_last: None -> OPEN
+- quiver_onehost_bu gate U61:FIRAS: None -> CLOSED
+- quiver_onehost_bu gate U61:IGMF: None -> OPEN
+- quiver_onehost_bu gate U62:desi_dark_energy: None -> OPEN
+- quiver_onehost_bu gate U64:portal_kinetic: None -> OPEN
+- quiver_onehost_bu gate U64:portal_higgs: None -> OPEN
+- quiver_onehost_bu gate U63:scalar_axion: None -> OPEN
+- quiver_onehost_bu gate U63:scalar_dark_energy: None -> OPEN
+- quiver_onehost_bu gate U51:growth: None -> CLOSED
+- quiver_onehost_bu gate U51:G_drift: None -> CLOSED
+- quiver_onehost_bu gate U52:fifth_force: None -> CLOSED
+- quiver_onehost_bu gate U52:moduli_BBN: None -> CLOSED
+- quiver_onehost_bu gate U52:GW_speed: None -> CLOSED
+- quiver_onehost_bu gate U54:0vbb: None -> CLOSED
+- quiver_onehost_bu gate U54:LHC_wino: None -> CLOSED
+- quiver_onehost_bu gate U54:nHz_GW: None -> CLOSED
+- quiver_onehost_bu gate U56:np: None -> CLOSED
+- quiver_onehost_bu gate U56:alpha_MZ: None -> OPEN
+- quiver_onehost_bu gate U57:cores: None -> OPEN
+- quiver_onehost_bu gate U57:cluster: None -> OPEN
+- quiver_onehost_bu gate U57:plasma: None -> OPEN
+- quiver_onehost_bu gate U57:cores_ions: None -> OPEN
+- quiver_onehost_bu gate U53:sin2w: None -> OPEN
+- quiver_onehost_bu gate U53:a2_a3_meet: None -> OPEN
+- quiver_onehost_bu gate U53:hypercharge_D7: None -> OPEN
+- quiver_onehost_bu gate U42:nu_CP: None -> OPEN
+- quiver_onehost_bu gate U42:fcontrol: None -> OPEN
+- quiver_onehost_bu gate U42:up_masses: None -> OPEN
+- quiver_onehost_bu gate U42:down_masses: None -> OPEN
+- quiver_onehost_bu gate U42:lepton_masses: None -> OPEN
+- quiver_onehost_bu gate U42:b_tau: None -> OPEN
+- quiver_onehost_bu gate U42:CKM: None -> OPEN
+- quiver_onehost_bu gate U42:nu_split: None -> OPEN
+- quiver_onehost_bu gate U42:PMNS: None -> OPEN
+- quiver_onehost_bu gate U41:leptogenesis: None -> OPEN
+- quiver_onehost_bu gate U27:hypercharge: None -> CLOSED
+- quiver_onehost_bu gate U27:D7_tadpole: None -> CLOSED
+- quiver_onehost_bu gate U4:alpha_s: None -> CLOSED
+- quiver_onehost_bu gate U4:n_s: None -> OPEN
+- quiver_onehost_bu gate U4:r: None -> CLOSED
+- quiver_onehost_bu gate U4:running: None -> CLOSED
+- quiver_onehost_bu gate U4:dNeff: None -> CLOSED
+- quiver_onehost_bu gate U4:alpha_drift: None -> CLOSED
+- quiver_onehost_bu gate U4:sum_mnu: None -> CLOSED
+- quiver_onehost_bu gate U4:delta_CP: None -> CLOSED
+- quiver_onehost_bu gate U4:m_bb: None -> CLOSED
+- quiver_onehost_bu gate U4:Yp: None -> CLOSED
+- quiver_onehost_bu gate U4:DH: None -> CLOSED
+- quiver_onehost_bu gate U6:centring: None -> OPEN
+- quiver_onehost_bu gate U9w:window: None -> OPEN
+- quiver_onehost_bu gate U12h:higgs_tanb: None -> CLOSED
+- quiver_onehost_bu gate U13:stability: None -> CLOSED
+- quiver_onehost_bu gate U13w0:wino0: None -> CLOSED
+- quiver_onehost_bu gate U12t:ewsb: None -> CLOSED
+- quiver_onehost_bu gate U13w:wino: None -> CLOSED
+- quiver_onehost_bu gate U23:gluino: None -> CLOSED
+- quiver_onehost_bu gate U24:decoupling: None -> CLOSED
+- quiver_onehost_bu gate U24:Neff: None -> OPEN
+- quiver_onehost_bu gate U25:visible: None -> CLOSED
+- quiver_onehost_bu gate U26:tadpole_room: None -> CLOSED
+- quiver_onehost_bu gate U26:FW: None -> CLOSED
+- quiver_onehost_bu gate U26:decoupling_assumption: None -> CLOSED
+- quiver_onehost_bu gate U26:sequestering: None -> CLOSED
+- quiver_onehost_bu gate U22:hidden_cosmo: None -> CLOSED
+- quiver_onehost_bu gate U22:hidden_EFT: None -> CLOSED
+- quiver_onehost_bu gate U19:Yp19: None -> OPEN
+- quiver_onehost_bu gate U19:DH19: None -> OPEN
+- quiver_onehost_bu gate U20:mp: None -> CLOSED
+- quiver_onehost_bu: 75/125 gates closed; containers not solid both ways: ['knob_nuCP', 'knob_zGM']
+- TEETH FAIL (verdicts held until fixed): .py')).read(), g)
+                                                    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 707, in <module>
+KeyError: 'U4 n_s, r, running'
+
