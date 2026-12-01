@@ -1,0 +1,138 @@
+"""THE SIEVE - warm evaluation core (SIEVE_DESIGN module 3).
+One process, the board built once, every unit re-compiled with recording comparisons (residuals.py), a per-unit memo keyed by its inputs,
+so a dial move re-runs only the units whose inputs changed (incremental by construction). Scoring follows lungs.score exactly
+(applies/na, the U65 reference lens, dedupe = worst of a group, alternatives = best of a group); parity() checks it light by light."""
+import os, sys, json, time, math, re
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, HERE)
+os.environ.setdefault('WHEEL_NORECORD', '1')
+import wheel as WH, field as FD, lungs as LG, scanner as SC, gates as GT
+from sieve import residuals as RS
+REPO = WH.REPO if hasattr(WH, 'REPO') else os.path.abspath(os.path.join(HERE, '..', 'dannyeldridge54', 'aegis'))
+SCORE = {'IN': 0, 'EDGE': 1, 'OUT': 2}
+NAME = {0.0: 'IN', 1.0: 'EDGE', 2.0: 'OUT'}
+
+def _board_sources():
+    t = open(os.path.join(HERE, 'live_board.py')).read(); out = {}
+    for m in re.finditer(r'\ndef (\w+)\(', t):
+        j = t.find('\ndef ', m.end()); seg = t[m.start() + 1:j if j > 0 else len(t)]
+        k = seg.find('\n# ----'); out[m.group(1)] = seg if k < 0 else seg[:k]
+    return out
+
+class Core:
+    def __init__(self):
+        self.g = WH._board(); self.B = self.g['B']
+        if not hasattr(self.B, '_values0'): self.B._values0 = dict(self.B.values)
+        self.tables = dict(ifx={}, abs_of={}); self.fns = {}; self.memo = {}; self.stats = dict(calls=0, hits=0, seconds=0.0)
+        self.unit_of = {}; self._instrument()
+    def _instrument(self):
+        """re-compile, with recording comparisons, every top-level function of live_board.py (into the board namespace) and of each helper module the units use"""
+        import ast, importlib, textwrap
+        G = dict(_SV_cmp=RS._cmp, _SV_abs=RS._abs, _SV_ifx=RS._ifx, _SV_with=RS._with, _SV_withk=RS._withk); self.skipped = []
+        def inst_defs(src, glb, mod):
+            glb.update(G); tree = ast.parse(src)
+            for node in tree.body:
+                if not isinstance(node, ast.FunctionDef): continue
+                t = dict(ifx={}, abs_of={}); T = RS._T(f'{mod}.{node.name}', t)
+                try:
+                    one = ast.Module(body=[T.visit(node)], type_ignores=[]); ast.fix_missing_locations(one)
+                    fname = f'<sieve:{mod}>'
+                    import linecache; linecache.cache[fname] = (len(src), None, [l + '\n' for l in src.splitlines()], fname)   # inspect.getsource on a recording copy returns the ORIGINAL text (code fingerprints and disk caches stay valid)
+                    exec(compile(one, fname, 'exec'), glb)
+                    self.tables['ifx'].update(t['ifx']); self.tables['abs_of'].update(t['abs_of']); self.tables.setdefault('links', {}).update(t.get('links', {}))
+                except Exception as e: self.skipped.append(f'{mod}.{node.name}: {type(e).__name__} {e}')
+        bs = _board_sources()
+        inst_defs('\n'.join(textwrap.dedent(s) for s in bs.values()), self.g, 'lb')
+        mods = set()
+        for n in self.B.order:
+            fn = getattr(self.B.wheels[n], 'fn', None)
+            if fn is None: continue
+            if getattr(fn, '__name__', '') == 'run' and fn.__defaults__ and len(fn.__defaults__) >= 3: fn = fn.__defaults__[2]
+            m = getattr(fn, '__module__', None)
+            if m and m not in ('lb', '__main__', 'wheel_memory') and fn.__code__.co_filename != '<string>': mods.add(m)
+        for m in sorted(mods | {'particles', 'breath', 'portal', 'sound', 'darkmirror', 'moduli_dr', 'scalar_lens', 'interlace', 'chronometer', 'blowup', 'thread', 'boltz', 'adgen'}):
+            try: M = importlib.import_module(m); inst_defs(open(M.__file__).read(), M.__dict__, m)
+            except Exception as e: self.skipped.append(f'{m}: {type(e).__name__} {e}')
+        for n in self.B.order:
+            w = self.B.wheels[n]; fn = getattr(w, 'fn', None)
+            if fn is None: continue
+            if getattr(fn, '__name__', '') == 'run' and fn.__defaults__ and len(fn.__defaults__) >= 3: fn = fn.__defaults__[2]
+            self.unit_of[n] = n.split()[0]
+            if fn.__code__.co_filename == '<string>': new = self.g.get(fn.__name__, fn)
+            else:
+                M = sys.modules.get(fn.__module__); new = getattr(M, fn.__name__, fn) if M else fn
+            self.fns[n] = new if callable(new) else fn
+    # ---------------- one evaluation
+    def dials(self, cand, state):
+        over, force = LG.setting(state or {})
+        g, d, der, src, where, F = FD.wire(cand, over=over)
+        if force: d.update(force)
+        return d, F
+    def spin(self, d):
+        vals = dict(self.B._values0); vals.update(d); done = {}; recs = {}
+        pending = [n for n in self.B.order if self.B.wheels[n] is not None]; cwd = os.getcwd(); os.chdir(REPO)
+        try:
+            for _ in range(len(pending) + 1):
+                for x in self.B.wires:
+                    if x['src'] in done and x['out'] in done[x['src']]: vals[x['inp']] = done[x['src']][x['out']]
+                prog = False
+                for n in list(pending):
+                    ins, outs = self.B._io(n)
+                    if all(i in vals for i in ins):
+                        if n in self.fns:
+                            key = (n, tuple(repr(vals[i]) for i in ins)); self.stats['calls'] += 1
+                            hit = self.memo.get(key)
+                            if hit is None:
+                                t0 = time.perf_counter(); RS.start()
+                                try: res = self.fns[n](**{i: vals[i] for i in ins})
+                                except Exception as e: res = {'CRASH': type(e).__name__}
+                                hit = (dict(res), RS.records()); self.memo[key] = hit; self.stats['seconds'] += time.perf_counter() - t0
+                            else: self.stats['hits'] += 1
+                            res, rc = hit; recs[n] = rc
+                        else:
+                            w = self.B.wheels[n]; import wheel_engine as W; res = {outs[0] if outs else n: float(W.spin(w, {i: vals[i] for i in ins}))}
+                        done[n] = res
+                        if self.B.switches['auto_strings']: vals.update({k: v for k, v in res.items() if k != 'CRASH'})
+                        pending.remove(n); prog = True
+                if not prog: break
+        finally: os.chdir(cwd)
+        return done, recs, vals
+    def evaluate(self, cand, state=None):
+        d, F = self.dials(cand, state); done, recs, vals = self.spin(d)
+        L = {f'{n.split()[0]}:{k[6:]}': NAME.get(x, 'OUT') for n, o in done.items() for k, x in o.items() if k.startswith('light_')}
+        crash = [n.split()[0] for n, o in done.items() if 'CRASH' in o]
+        na = set(WH.CFG['applies'].get(F['source']['type'], {}).get('na', [])) | set(F.get('na', []))
+        Ls = {k: v for k, v in L.items() if k not in na and not k.startswith('U65')}
+        if crash: Ls.update({f'CRASH:{u}': 'OUT' for u in crash})
+        Ld = SC.dedupe(Ls); score = SC.score(Ls)
+        R = {}
+        for n, o in done.items():
+            u = n.split()[0]; cond = u in GT.INTERNAL
+            for k, x in o.items():
+                if k.startswith('light_'): R[f'{u}:{k[6:]}'] = RS.checked(RS.light_residual(k, recs.get(n, {}), self.tables, x, condition=cond), x)
+        return dict(lights=L, scored=Ld, score=score, residuals=R, na=sorted(na), crash=crash, values=vals, dials=d)
+
+def parity(cands=('quiver_onehost_lbu', 'quiver_onehost', 'quiver_onehost_bu', 'quiver_mirror')):
+    """the gate before anything is replaced: the sieve's lights and score equal lungs.score at each candidate's fitted state of record"""
+    C = Core(); out = {}
+    for c in cands:
+        try: st = json.load(open(os.path.join(HERE, 'cloud_runs', f'C191_fitall_{c}.json'))).get('state') or {}
+        except Exception: st = {}
+        s_old, L_old = LG.score(c, st); t0 = time.perf_counter(); e = C.evaluate(c, st); t1 = time.perf_counter() - t0
+        diff = sorted(k for k in set(L_old) | set(e['scored']) if L_old.get(k) != e['scored'].get(k))
+        # sign control: residual band vs light (pulls exact; bounds/conditions: IN iff margin <= 0)
+        bad, kinds = [], {}
+        for k, r in e['residuals'].items():
+            kinds[r['kind']] = kinds.get(r['kind'], 0) + 1; lv = SCORE[e['lights'][k]]
+            b = RS.band_of(r)
+            if r['kind'] == 'pull' and b != lv: bad.append(f'{k} pull {r["pull"]:.3g} vs {e["lights"][k]}')
+            if r['kind'] in ('bound', 'condition') and ((r['margin'] <= 0) != (lv == 0)): bad.append(f'{k} {r["kind"]} m={r["margin"]:.3g} vs {e["lights"][k]}')
+        t0 = time.perf_counter(); C.evaluate(c, st); t2 = time.perf_counter() - t0
+        out[c] = dict(score_old=s_old, score_new=e['score'], light_diffs=diff, sign_mismatch=bad, kinds=kinds, seconds_first=round(t1, 3), seconds_repeat=round(t2, 4),
+                      discrete=sorted(k for k, r in e['residuals'].items() if r['kind'] == 'discrete'), attribution_fallback=sorted(k for k, r in e['residuals'].items() if r.get('note') == 'attribution'), crash=e['crash'])
+    out['PASS'] = all(v['score_old'] == v['score_new'] and not v['light_diffs'] for k, v in out.items() if isinstance(v, dict))
+    out['SIGN_PASS'] = all(not v['sign_mismatch'] for k, v in out.items() if isinstance(v, dict))
+    return out
+
+if __name__ == '__main__':
+    P = parity(); print(json.dumps({k: (dict(v, discrete=len(v['discrete'])) if isinstance(v, dict) else v) for k, v in P.items()}, indent=1, default=str)[:6000])
+    json.dump(P, open(os.path.join(HERE, 'cloud_runs', 'SIEVE_PARITY.json'), 'w'), indent=1, default=str)
