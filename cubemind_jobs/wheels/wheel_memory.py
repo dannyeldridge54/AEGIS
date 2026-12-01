@@ -244,7 +244,7 @@ def _ensure_v6(self):
       CREATE TABLE IF NOT EXISTS superseded (key TEXT PRIMARY KEY, by TEXT, reason TEXT, t REAL);''')
     if not self.c.execute('SELECT 1 FROM vocab LIMIT 1').fetchone():
         for i, k in enumerate(RESERVED_KINDS + [f'SPARE:{j:02d}' for j in range(N_SPARE)]):
-            self.c.execute('INSERT INTO vocab VALUES (?,?,1)', (f'KIND:{k}', i))
+            self.c.execute('INSERT OR IGNORE INTO vocab VALUES (?,?,1)', (f'KIND:{k}', i))
     self.c.execute("INSERT OR IGNORE INTO schema VALUES ('tokenizer', ?)", (str(TOKENIZER_VERSION),))
 WheelMemory._ensure_v6 = _ensure_v6
 
