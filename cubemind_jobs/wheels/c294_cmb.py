@@ -56,7 +56,7 @@ def inputs_from_record():
     import os as _o; _o.environ.setdefault('WHEEL_NORECORD', '1'); sys.path.insert(0, HERE)
     from sieve import ufe_system as US
     v = US.UFESystem('quiver_onehost_lbu').vals
-    return dict(ns=round(v['infl_ns'], 5), nrun=round(v.get('running', 0.0), 6), r=float(f"{v.get('r_infl', 0.0):.3g}"), mnu=round(v['sum_mnu_eV'], 5),
+    return dict(ns=round(v['infl_ns'], 5), r=float(f"{v.get('r_infl', 0.0):.3g}"), mnu=round(v['sum_mnu_eV'], 5),
                 nnu=round(3.044 + v.get('dN_axion', 0) + v.get('dNeff_coupled', 0) + v.get('dN_mod_all', 0), 4), w0=round(v['w0_thread'], 4), wa=round(v['wa_thread'], 4))
 def key_of(inp): return '|'.join(f'{k}={inp[k]}' for k in sorted(inp))
 

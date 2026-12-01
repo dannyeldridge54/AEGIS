@@ -29,12 +29,12 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 264.0, 'room_left': 240.0}"
   },
   "T8 mirror": {
-   "PASS": false,
-   "detail": "differ ['gates.py', 'live_board.py', 'controls.py', 'sectors.py', 'c294_cmb.py', 'wheel_config.json']; not in repo []"
+   "PASS": true,
+   "detail": "differ []; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed ['U76 (new)']"
+   "detail": "drift []; expected changes re-blessed []"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -71,12 +71,12 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": false,
-   "detail": "differ ['gates.py', 'live_board.py', 'controls.py', 'sectors.py', 'c294_cmb.py', 'wheel_config.json']; not in repo []"
+   "PASS": true,
+   "detail": "differ []; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed ['U76 (new)']"
+   "detail": "drift []; expected changes re-blessed []"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -113,12 +113,12 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": false,
-   "detail": "differ ['gates.py', 'live_board.py', 'controls.py', 'sectors.py', 'c294_cmb.py', 'wheel_config.json']; not in repo []"
+   "PASS": true,
+   "detail": "differ []; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed ['U76 (new)']"
+   "detail": "drift []; expected changes re-blessed []"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -155,12 +155,12 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": false,
-   "detail": "differ ['gates.py', 'live_board.py', 'controls.py', 'sectors.py', 'c294_cmb.py', 'wheel_config.json']; not in repo []"
+   "PASS": true,
+   "detail": "differ []; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed ['U76 (new)']"
+   "detail": "drift []; expected changes re-blessed []"
   },
   "T10 swallowed": {
    "PASS": true,

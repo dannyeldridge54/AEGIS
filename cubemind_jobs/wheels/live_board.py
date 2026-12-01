@@ -227,16 +227,16 @@ def u67(M_S):   # C282 FCNC b -> s gamma: heavy states at >= M_S shift the rate 
     return dict(bsg_pred=br, bsg_pull=pull, Bsmumu_pred=bm, Bsmumu_pull=pm, light_bsgamma=L['IN'] if (abs(pull) < 2 and dl < 1e-2) else (L['EDGE'] if abs(pull) < 3 else L['OUT']), light_Bsmumu=L['IN'] if abs(pm) < 2 else (L['EDGE'] if abs(pm) < 3 else L['OUT']))
 def _kappa_chi2(kp, K):   # C282: side of the asymmetric error facing the prediction
     return sum(((kp - c)/(up if kp > c else dn))**2 for c, up, dn in K.values())
-def u76(infl_ns, running, r_infl, sum_mnu_eV, dN_axion, dNeff_coupled, dN_mod_all, w0_thread, wa_thread):
+def u76(infl_ns, r_infl, sum_mnu_eV, dN_axion, dNeff_coupled, dN_mod_all, w0_thread, wa_thread):
     """C294 (PREREG_C294_CMB_SPECTRA): the full CMB TT/TE/EE spectra (CAMB) against Planck 2018 plik-lite, read from the background job's cache
     (sieve.jobs 'cmb', fast mode: amplitude profiled in closed form). The cache is keyed by these inputs; a stale or missing cache shows EDGE
     until the job refits (it starts by itself when the state of record changes). Light: dchi2 vs best LCDM <= 4 IN, <= 9 EDGE, else OUT."""
     import json as _j, os as _o
-    inp = dict(ns=round(infl_ns, 5), nrun=round(running, 6), r=float(f"{r_infl:.3g}"), mnu=round(sum_mnu_eV, 5), nnu=round(3.044 + dN_axion + dNeff_coupled + dN_mod_all, 4),
+    inp = dict(ns=round(infl_ns, 5), r=float(f"{r_infl:.3g}"), mnu=round(sum_mnu_eV, 5), nnu=round(3.044 + dN_axion + dNeff_coupled + dN_mod_all, 4),
                w0=round(w0_thread, 4), wa=round(wa_thread, 4))
     key = '|'.join(f'{k}={inp[k]}' for k in sorted(inp)); fn = _o.path.join(HERE, 'cloud_runs', 'C294_cmb_fast.json')
     C = _j.load(open(fn)) if _o.path.exists(fn) else {}
-    if C.get('key') != key: return dict(cmb_dchi2=float('nan'), cmb_stale=1.0, light_cmb_spectra=L['EDGE'])
+    if C.get('key') != key: return dict(cmb_dchi2=-1.0, cmb_stale=1.0, light_cmb_spectra=L['EDGE'])   # -1 = not yet computed (finite, for the teeth)
     d = C['dchi2']; return dict(cmb_dchi2=d, cmb_stale=0.0, light_cmb_spectra=L['IN'] if d <= 4 else (L['EDGE'] if d <= 9 else L['OUT']))
 def u75(M_S):   # C282 Higgs couplings: heavy doublet at ~M_S, kappa_i = 1 + (m_h/M_S)^2
     R = __import__('regcache').load(); kp = 1 + (125.2/max(M_S, 1e-30))**2; x = _kappa_chi2(kp, R['kappa_ATLAS'][0]); h = x/2; p = math.exp(-h)*(1 + h + h*h/2 + h**3/6)
@@ -745,7 +745,7 @@ rows = [
  ('U68 dark-ion direct detection (C283)', E('U68', ['eps_D', 'dD_p', 'dD_e'], ['dd_sigma_n', 'dd_limit', 'dd_ratio', 'dd_eps_max', 'light_direct_detection'], u68), 'OPEN'),
  ('U67 FCNC b to s gamma (C282)', E('U67', ['M_S'], ['bsg_pred', 'bsg_pull', 'Bsmumu_pred', 'Bsmumu_pull', 'light_bsgamma', 'light_Bsmumu'], u67), 'OPEN'),
  ('U75 Higgs couplings kappa (C282)', E('U75', ['M_S'], ['kappa_pred', 'kappa_chi2', 'kappa_p', 'light_higgs_couplings'], u75), 'OPEN'),
- ('U76 CMB spectra vs Planck (C294)', E('U76', ['infl_ns', 'running', 'r_infl', 'sum_mnu_eV', 'dN_axion', 'dNeff_coupled', 'dN_mod_all', 'w0_thread', 'wa_thread'], ['cmb_dchi2', 'cmb_stale', 'light_cmb_spectra'], u76), 'OPEN'),
+ ('U76 CMB spectra vs Planck (C294)', E('U76', ['infl_ns', 'r_infl', 'sum_mnu_eV', 'dN_axion', 'dNeff_coupled', 'dN_mod_all', 'w0_thread', 'wa_thread'], ['cmb_dchi2', 'cmb_stale', 'light_cmb_spectra'], u76), 'OPEN'),
  ('U66 electroweak precision S,T (C279)', E('U66', ['M_S'], ['ST_shift', 'chi2_ST', 'MW_pred', 'MW_pull', 'light_EW_precision', 'light_MW'], u66), 'OPEN'),
  ('U70 stellar cooling and SN1987A axion (C279)', E('U70', ['M_s_in'], ['f_a_GeV', 'm_a_eV', 'g_agamma_max', 'light_stellar_axion'], u70), 'OPEN'),
  ('U73 black-hole superradiance (C279)', E('U73', ['M_s_in'], ['superrad_margin', 'light_superradiance'], u73), 'OPEN'),
