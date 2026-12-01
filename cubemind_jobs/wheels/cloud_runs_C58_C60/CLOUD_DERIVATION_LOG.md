@@ -3184,3 +3184,9 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
 ## C300 — the dark-energy thread without knobs (R2; PREREG C300; 2026-12-01)
 **REJECT, as predicted.** The thread on its own sits at ΛCDM (w0 = −1), and the DESI, drift, sound and coupled lights flip. The w0/wa knobs stay. The thread needs a steeper late potential or the DE–DM coupling to reach the thawing data.
 - **M6 v2 (11:30):** after adding cheap solvers ahead of GP (transforms of y: y², √y, 1/y, log y; sums of two monomials), the law-finder recovers **42 of 119 exactly (35 %, up from 36)**, with 47 at R² > 0.9999 and 52 at R² > 0.99.
+
+## C294 — the full CMB spectra (PREREG C294 + D1/D2; slow run, 2026-12-01)
+**EDGE, as predicted.** Δχ² = 8.57 against ΛCDM on Planck 2018 plik-lite TT/TE/EE.
+- The pull is n_s = 0.976 against Planck-only 0.965. The thread's w0/wa actually help (with w = −1, Δχ² = 12.65).
+- The dN_dark robustness read (Δχ² 1803) is unphysical and is recorded as a likely CAMB setting failure.
+- **Next likelihood upgrade:** Planck+ACT DR6 spectra, where n_s ≈ 0.974.
