@@ -52,6 +52,17 @@ D16 = json.load(open('field_tests/results/d2616_batch.json'))['U9']['Vol_up_2'][
 pts16 = sorted((float(k), v['delta_max']) for k, v in D16.items())
 T11 = json.load(open('field_tests/results/d2616_batch.json'))['U11']; pts11 = sorted((float(k.split('=')[1]), v['Br_min_best']['Br_min']) for k, v in T11.items())
 L = {'IN': 0.0, 'EDGE': 1.0, 'OUT': 2.0}
+_MH_MEMO = {}
+def _mh_memo(mh):   # C228 speed: the Higgs RG (solve_ivp, rtol 1e-10) is the slowest piece of a spin; memoise it on (mu, l0, boundary) - exact for repeated points
+    if getattr(mh, '_c228', False): return mh
+    raw = mh.run
+    def run(mu, l0=None):
+        l0 = mh.Y0[4] if l0 is None else l0; k = (float(mu), float(l0), tuple(float(x) for x in mh.Y0[:4]))
+        if k not in _MH_MEMO:
+            if len(_MH_MEMO) > 20000: _MH_MEMO.clear()
+            _MH_MEMO[k] = raw(mu, l0)
+        return _MH_MEMO[k].copy()
+    mh.run = run; mh._c228 = True; return mh
 def gl(z): return L['IN'] if abs(z) <= 2 else (L['EDGE'] if abs(z) <= 3 else L['OUT'])   # C144 LADDER: uniform 2/3 sigma (was 1/2)
 
 # ---------------------------------------------------------------- engine wheels (closures)
@@ -216,7 +227,7 @@ def u22(W0, Vol, m_vol, T_rh, H_INF, knob_hid=0.0):
     return dict(Lambda_hid=Lam, m_glueball=mG, M_s=Ms, M_KK=Mkk, light_hidden_cosmo=L['IN'] if cosmo else L['OUT'],
                 V_clean=(6.46*W0**(1/3))**6, light_hidden_EFT=L['IN'] if mG < Ms else (L['EDGE'] if Lam < Ms else L['OUT']))   # local KK ~ M_s (C45). C61: hidden condensate = LVS small-cycle effect on the k=2 copy pair; Lambda/M_s = W0^(1/3) Vol^(-1/6) ~ 0.29 -> structural EDGE (IN needs Vol > V_clean ~ 8e5; n_s fixes Vol ~ 2e4)
 def u12h(m32, Vol, seq_power, NY_u, NY_d, yt_hi):
-    import sys as _s; _s.path.insert(0, 'tools/seed'); import mh
+    import sys as _s; _s.path.insert(0, 'tools/seed'); import mh; mh = _mh_memo(mh)
     from scipy.optimize import brentq
     MS = m32*Vol**(-seq_power)
     # C57: boundary refreshed to PDG 2025 (m_t 172.52, m_h 125.20, alpha_s 0.1180) with the Buttazzo et al. 1307.3536 fits (mh.py starts at m_t = 173.1)
@@ -253,7 +264,7 @@ def u24(M_S, T_rh, dN_mod, psi_massive=0.0):
 def u25(M_S, Vol, visible_mode, dPn_available):
     """C52 visible-sector placement. mode 0: D3 at C^3/Z3 predicts sin^2 th_W = 3/14 at the string scale (AIQU); compare SM (mh.py) to M_S + MSSM 1-loop to M_s.
     mode 1: D7 on a shrinking dP_n, n >= 1 (hypercharge flux on a class trivial in X) -> needs dPn_available."""
-    import sys as _s; _s.path.insert(0, 'tools/seed'); import mh
+    import sys as _s; _s.path.insert(0, 'tools/seed'); import mh; mh = _mh_memo(mh)
     gp, gw, g3, yt, lam = mh.run(M_S); Ms = 2.435e18/math.sqrt(Vol); t = math.log(Ms/M_S)
     a1 = 1/((5/3)*gp*gp/(4*math.pi)) - 33/5/(2*math.pi)*t; a2 = 1/(gw*gw/(4*math.pi)) - 1/(2*math.pi)*t
     s2 = (3/5)/a1/((3/5)/a1 + 1/a2) if a1 > 0 and a2 > 0 else float('nan')

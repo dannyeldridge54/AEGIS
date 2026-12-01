@@ -131,7 +131,7 @@ def strings(master, src, branch):
         r = 5.37e-4      # C148 G42: the plateau inflaton's own prediction (D1637: r 5.33-5.42e-4 across the derived reheating band) - derived, not chosen
     elif master.get('inflation') == 'blowup':   # C227: Conlon-Quevedo blow-up inflaton at the field's own point (blowup.py); r, n_s, A_s/A_obs threaded
         import blowup as BU_; gs_b = master.get('g_s', 0.38); W0_b = master.get('W0', 10.0); chi_b = abs(src.get('chi_geom', master.get('chi', 72.0))) or 72.0
-        _o = BU_.observables(Vol, W0_b, Nstar=master.get('N_e', 55), gs=gs_b, chi=chi_b) if Vol > 0 else None
+        _o = BU_.observables(Vol, W0_b, Nstar=master.get('N_e', 55), npts=40000, gs=gs_b, chi=chi_b) if Vol > 0 else None   # C228: 40k grid
         if _o: r = _o['r']; d['infl_ns'] = _o['n_s']; d['infl_As'] = _o['A_s']/2.1e-9
         else: r = 1e-30; d['infl_ns'] = 0.5; d['infl_As'] = 1e9   # no slow-roll solution: a wall, not a crash
     else: r = master.get('r', 4.0e-4)

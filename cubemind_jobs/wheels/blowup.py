@@ -11,7 +11,14 @@ def model(Vol, W0, gs=0.12, A=1.0, a=2*math.pi, chi=72, D3=9.0):
     def sr(t):
         Vp = Vt(t)/dphi(t); Vpp = (Vtt(t)/dphi(t) - Vt(t)*ddphi(t)/dphi(t)**2)/dphi(t); v = V(t); return 0.5*(Vp/v)**2, Vpp/v, v
     return V, sr, dphi
-def observables(Vol, W0, Nstar=55, npts=200000, **kw):
+_OBS = {}
+def observables(Vol, W0, Nstar=55, npts=200000, **kw):   # C228: memoised on the exact arguments
+    key = (float(Vol), float(W0), float(Nstar), int(npts), tuple(sorted((k, float(v)) for k, v in kw.items())))
+    if key in _OBS: return dict(_OBS[key]) if _OBS[key] else None
+    r = _observables(Vol, W0, Nstar, npts, **kw)
+    if len(_OBS) > 20000: _OBS.clear()
+    _OBS[key] = dict(r) if r else None; return r
+def _observables(Vol, W0, Nstar=55, npts=200000, **kw):
     V, sr, dphi = model(Vol, W0, **kw); a = kw.get('a', 2*math.pi)
     t = np.linspace(1.0/a, 60.0/a*10, npts)
     eps, eta, v = sr(t); ok = v > 0
@@ -36,7 +43,7 @@ if __name__ == '__main__':
 def u65(m32=2.5e13, Vol=6.65e4, gs_m=0.12, chi=72.0):
     """C224 reference lens (not counted): blow-up inflation at the field's own m32, Vol, g_s, chi."""
     MP = 2.435e18; W0 = m32*Vol/(math.sqrt(gs_m/(8*math.pi))*MP)
-    try: o = observables(Vol, W0, Nstar=55, gs=gs_m, chi=abs(chi) or 72)
+    try: o = observables(Vol, W0, Nstar=55, npts=40000, gs=gs_m, chi=abs(chi) or 72)   # C228: 40k grid (A_s 1.3%, n_s 2e-4 vs 200k)
     except Exception: o = None
     if not o: return dict(blowup_As_ratio=0.0, blowup_ns=0.0, blowup_r=0.0, light_blowup_cobe=2.0, light_blowup_ns=2.0)
     import json, os; _R = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data_registry.json')))['n_s']   # C227 D1: n_s from the registry (the engine's data of record)

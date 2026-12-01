@@ -2634,3 +2634,17 @@ New candidate **quiver_onehost_bu**: the one-host with the blow-up inflaton (g_s
 
 Gate cards regenerated for all three candidates. Controls 26/26. Teeth all PASS on all three.
 - **C227 housekeeping.** The gap table's KIND notes are refreshed for G24 (AD dilution, the n=6/8 routes, tuning), G49/G50 (one wall, blow-up exit), G33 (leftover moduli) and G65 (structural, DAO clear), so the morning gap table reads right.
+
+## C228 — speed upgrades (Danny 04:12: "Continue upgrading coding wiring etc make it faster")
+
+I profiled one lungs run on the mirror: 141 s and 3041 spins. Top costs were sound.py's comoving distance (a quad per call: 5.8M E(z) calls, ~30 s), the growth ODE in interlace.py, and the Higgs RG in mh.py.
+
+1. **sound.py.** DM(z) now comes from one vectorised cumulative table per model: 6001 points in ln(1+z), trapezoid, interpolated. It replaces the per-call quad.
+   - Check against the old code at 4 (h, ω, w0, wa) points: χ² differences ≤ 1.2e-2 on χ² of 22–3605, pulls ≤ 1e-4 σ.
+   - fit_drift gives identical β, σ, h and χ².
+   - 1.6× faster on the sound units.
+   - The stored ruler table rebuilt once (its key holds the model source); its control is unchanged (off-grid error 0.0897 σ).
+2. **Higgs RG.** mh.run is memoised on (μ, λ0, boundary) inside live_board. Exact for repeated points.
+3. **blowup.** observables() is memoised on its exact arguments. The branch and U65 use a 40k grid: A_s within 1.3%, n_s within 2e-4 of the 200k grid. The control keeps 200k.
+
+Controls 26/26. Teeth all PASS on all three candidates. Next speed target: the growth ODE in interlace.py (580k RHS calls per lungs run).

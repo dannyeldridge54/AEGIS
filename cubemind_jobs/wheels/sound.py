@@ -15,10 +15,10 @@ def model(h, om, ob, w0, wa, onu=0.00064, dN=0.0):
     def E(z):
         a = 1/(1 + z); x = Om*(1 + z)**3 + Or*(1 + z)**4 + Ol*a**(-3*(1 + w0 + wa))*math.exp(-3*wa*(1 - a))
         return math.sqrt(x) if x > 1e-12 else 1e-6   # C189: an unphysical corner (H^2 <= 0) gets a huge chi2 instead of a crash
-    def DM(z):
-        import warnings
-        with warnings.catch_warnings():   # C189: at unphysical corners (H^2 <= 0 guard) quad warns; chi2 is huge there anyway
-            warnings.simplefilter('ignore'); return quad(lambda x: C/(100*h)/E(x), 0, z, limit=200)[0]
+    _u = np.linspace(0.0, math.log(1101.0), 6001); _z = np.expm1(_u); _a = 1/(1 + _z)   # C228 speed: one vectorised comoving-distance table per model (was a quad per call)
+    _x = Om*(1 + _z)**3 + Or*(1 + _z)**4 + Ol*_a**(-3*(1 + w0 + wa))*np.exp(-3*wa*(1 - _a)); _E = np.where(_x > 1e-12, np.sqrt(np.maximum(_x, 1e-300)), 1e-6)
+    _f = (1 + _z)/_E; _cum = np.concatenate(([0.0], np.cumsum(0.5*(_f[1:] + _f[:-1])*np.diff(_u))))*C/(100*h)
+    def DM(z): return float(np.interp(math.log1p(z), _u, _cum))
     DH = lambda z: C/(100*h)/E(z)
     rd = 55.154*math.exp(-72.3*(onu + 0.0006)**2)/((om - onu)**0.25351*ob**0.12807)
     if dN:
