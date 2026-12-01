@@ -2684,3 +2684,24 @@ Fit-all (C191 rules: containers at centres, then the walls' knobs breathed). Cou
 - G65 cores (structural);
 - G49/G50 inflation (the one-host barrier OUT, the mirror's EDGE);
 - the U63 axion dark energy (EDGE).
+
+## C229 — THE COMPOSER, and the next speed step (Danny 04:31: "continue upgrading it. Make it faster. And name it the composer.")
+
+**The composer** (`composer.py`; also `python wheel.py compose [cand ...] [--fast] [--skip=...]`) is the wheel's fitting system as one instrument. Its movements run in order, each timed:
+1. breathe (every dial)
+2. containers (each dial's window)
+3. lungs (rings from the Big Bang outward, with beats and the outer rings live)
+4. fit-all (containers at their centres, then the walls' knobs)
+5. metronome (in/out swings until settled)
+6. controls
+7. teeth
+
+A score sheet goes to cloud_runs/COMPOSER_<cand>.json: the not-IN list without the reference lens, the metronome line, and seconds per movement. --fast skips the metronome and controls for loops.
+
+**Speed.**
+- The lungs run on the mirror went 141 s (C228 start) → 92 s after C228.
+- The next top cost was the dark-recombination ODE (Radau). It now uses LSODA: ×18 per solve, max relative error 7e-6 on 5 test points.
+- The X_e table rebuilds in 3.5 s (was ~39 s). Controls: ionization 4.0315e-5 (was 4.0314e-5), table error 2.8e-4.
+- T9 flagged the change as U57 drift, because unit versions do not hash helper modules. It was re-blessed as an intended solver change.
+
+Controls 26/26. Teeth PASS after the re-bless.

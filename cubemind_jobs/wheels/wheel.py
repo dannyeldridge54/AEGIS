@@ -236,6 +236,7 @@ def run(cmd, *a):
     os.chdir(os.path.join(HERE, 'cloud_runs'))
     if cmd == 'folds':
         env = dict(os.environ, MAXR=a[0] if a else '2'); subprocess.run([sys.executable, os.path.join(HERE, 'fold_board.py')], env=env)
+    elif cmd == 'compose': subprocess.run([sys.executable, os.path.join(HERE, 'composer.py')] + list(a))   # the composer (C229)
     elif cmd == 'triangulate': subprocess.run([sys.executable, 'c99_balance.py'])
     elif cmd == 'twist': subprocess.run([sys.executable, 'c93_axes.py'])
     elif cmd == 'gps': subprocess.run([sys.executable, os.path.join(HERE, 'gps.py')], env=dict(os.environ, JOINT='1'))
