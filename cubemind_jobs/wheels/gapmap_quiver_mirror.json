@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-12-01 06:02",
+ "t": "2026-12-01 06:53",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1613,6 +1613,33 @@
    "note": "",
    "prepared": []
   },
+  "A_s: dated 2018-07 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "fibre_ns_benchmark: dated 2008-08 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "fibre_Ne_benchmark: dated 2008-08 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "G08 points at U38:radiative_EWSB, which the board does not light": {
    "source": "I broken reference",
    "kind": "wiring",
@@ -2165,7 +2192,7 @@
   "[container] knob_MN3": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN3_derived into [10000000000.0, 1e+17] (open)",
+   "closes": "derive MN3_derived into [3708785499635.8315, 16310353693325.5] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2399,7 +2426,7 @@
   "[container] knob_hid": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive hid_derived into [0.001, 0.05550722832088407] (open)",
+   "closes": "derive hid_derived into [0.001, 0.15798477206917783] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2408,7 +2435,7 @@
   "[container] knob_w0": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive w0_derived into [-0.8416666666666668, -0.7333333333333334] (open)",
+   "closes": "derive w0_derived into [-0.8579166666666668, -0.7170833333333334] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2462,7 +2489,7 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [5.430522888375539e-17, 0.1] (open)",
+   "closes": "derive mgD_derived into [2.863765185361739e-13, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",

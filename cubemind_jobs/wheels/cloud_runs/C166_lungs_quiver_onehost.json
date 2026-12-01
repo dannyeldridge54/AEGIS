@@ -1,9 +1,426 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 06:16",
+ "t": "2026-12-01 06:44",
  "layers": {
   "R1 at the Big Bang (strings, inflation, unification)": {
    "visible": [
+    "W0",
+    "g_s",
+    "p",
+    "thread_amp"
+   ],
+   "dark_twin": [],
+   "containers": {
+    "W0": {
+     "window": [
+      5.015255300610355,
+      154.0082988491066
+     ],
+     "exhale_reach": [
+      5.015255300610355,
+      154.0082988491066
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "U36:matter_asymmetry",
+       "U39:susy_inflation",
+       "U57:cores_ions"
+      ],
+      "hi": [
+       "U57:cores_ions",
+       "U4:alpha_s",
+       "U4:dNeff"
+      ]
+     },
+     "levels": {
+      "lo": [
+       {
+        "beat": 1,
+        "inside": 9.00652910999928,
+        "outside": 1.2859107956168314,
+        "half_gap": 3.0020038484391867
+       },
+       {
+        "beat": 1,
+        "inside": 9.00652910999928,
+        "outside": 3.4031739616988914,
+        "half_gap": 0.823254293104539
+       },
+       {
+        "beat": 1,
+        "inside": 5.536315142080754,
+        "outside": 3.4031739616988914,
+        "half_gap": 0.31340466346847895
+       },
+       {
+        "beat": 1,
+        "inside": 5.536315142080754,
+        "outside": 4.340627090097526,
+        "half_gap": 0.13773217868807552
+       },
+       {
+        "beat": 1,
+        "inside": 5.536315142080754,
+        "outside": 4.902150495959183,
+        "half_gap": 0.0646822906237079
+       },
+       {
+        "beat": 1,
+        "inside": 5.2095921164269186,
+        "outside": 4.902150495959183,
+        "half_gap": 0.031357831702755634
+       },
+       {
+        "beat": 1,
+        "inside": 5.053533870202838,
+        "outside": 4.902150495959183,
+        "half_gap": 0.015440506607094062
+       },
+       {
+        "beat": 1,
+        "inside": 5.053533870202838,
+        "outside": 4.977266676416019,
+        "half_gap": 0.007661553895454087
+       },
+       {
+        "beat": 1,
+        "inside": 5.015255300610355,
+        "outside": 4.977266676416019,
+        "half_gap": 0.003816213462535467
+       }
+      ],
+      "hi": [
+       {
+        "beat": 3,
+        "inside": 154.0082988491066,
+        "outside": 300,
+        "half_gap": 0.47397348792850547
+       },
+       {
+        "beat": 3,
+        "inside": 154.0082988491066,
+        "outside": 214.94764398506902,
+        "half_gap": 0.19784435511384102
+       },
+       {
+        "beat": 3,
+        "inside": 154.0082988491066,
+        "outside": 181.94427990943788,
+        "half_gap": 0.09069634970678508
+       },
+       {
+        "beat": 3,
+        "inside": 154.0082988491066,
+        "outside": 167.39453107607252,
+        "half_gap": 0.04345945097439652
+       },
+       {
+        "beat": 3,
+        "inside": 154.0082988491066,
+        "outside": 160.56197235855643,
+        "half_gap": 0.021277014155811624
+       },
+       {
+        "beat": 3,
+        "inside": 154.0082988491066,
+        "outside": 157.2509975256073,
+        "half_gap": 0.010527675134175074
+       },
+       {
+        "beat": 3,
+        "inside": 154.0082988491066,
+        "outside": 155.62120235123442,
+        "half_gap": 0.005236417498865054
+       },
+       {
+        "beat": 3,
+        "inside": 154.0082988491066,
+        "outside": 154.81265012577688,
+        "half_gap": 0.0026113893948609412
+       }
+      ]
+     },
+     "centre": 27.79192215628429
+    },
+    "g_s": {
+     "window": [
+      0.2078826228382783,
+      0.3123437365116829
+     ],
+     "exhale_reach": [
+      0.2078826228382783,
+      0.3123437365116829
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "U57:cores_ions",
+       "U53:hypercharge_D7",
+       "U4:alpha_s"
+      ],
+      "hi": [
+       "U36:matter_asymmetry",
+       "U39:susy_inflation",
+       "U57:cores_ions"
+      ]
+     },
+     "levels": {
+      "lo": [
+       {
+        "beat": 1,
+        "inside": 0.3123437365116829,
+        "outside": 0.1929596065992205,
+        "half_gap": 0.059692064956231194
+       },
+       {
+        "beat": 1,
+        "inside": 0.2526516715554517,
+        "outside": 0.1929596065992205,
+        "half_gap": 0.029846032478115597
+       },
+       {
+        "beat": 1,
+        "inside": 0.2228056390773361,
+        "outside": 0.1929596065992205,
+        "half_gap": 0.014923016239057799
+       },
+       {
+        "beat": 1,
+        "inside": 0.2078826228382783,
+        "outside": 0.1929596065992205,
+        "half_gap": 0.007461508119528892
+       },
+       {
+        "beat": 1,
+        "inside": 0.2078826228382783,
+        "outside": 0.2004211147187494,
+        "half_gap": 0.003730754059764446
+       },
+       {
+        "beat": 1,
+        "inside": 0.2078826228382783,
+        "outside": 0.20415186877851385,
+        "half_gap": 0.001865377029882223
+       }
+      ],
+      "hi": [
+       {
+        "beat": 1,
+        "inside": 0.3123437365116829,
+        "outside": 0.4317278664241453,
+        "half_gap": 0.059692064956231194
+       },
+       {
+        "beat": 1,
+        "inside": 0.3123437365116829,
+        "outside": 0.3720358014679141,
+        "half_gap": 0.029846032478115597
+       },
+       {
+        "beat": 1,
+        "inside": 0.3123437365116829,
+        "outside": 0.34218976898979847,
+        "half_gap": 0.014923016239057785
+       },
+       {
+        "beat": 1,
+        "inside": 0.3123437365116829,
+        "outside": 0.3272667527507407,
+        "half_gap": 0.007461508119528892
+       },
+       {
+        "beat": 1,
+        "inside": 0.3123437365116829,
+        "outside": 0.3198052446312118,
+        "half_gap": 0.003730754059764446
+       },
+       {
+        "beat": 1,
+        "inside": 0.3123437365116829,
+        "outside": 0.3160744905714473,
+        "half_gap": 0.0018653770298822092
+       }
+      ]
+     },
+     "centre": 0.2601131796749806
+    },
+    "p": {
+     "window": [
+      1.6560621574521064,
+      2.0
+     ],
+     "exhale_reach": [
+      1.6560621574521064,
+      2.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "U36:matter_asymmetry",
+       "U39:susy_inflation",
+       "U57:cores_ions"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [
+       {
+        "beat": 1,
+        "inside": 1.6560621574521064,
+        "outside": 1.3121243149042128,
+        "half_gap": 0.1719689212739468
+       },
+       {
+        "beat": 1,
+        "inside": 1.6560621574521064,
+        "outside": 1.4840932361781596,
+        "half_gap": 0.0859844606369734
+       },
+       {
+        "beat": 1,
+        "inside": 1.6560621574521064,
+        "outside": 1.570077696815133,
+        "half_gap": 0.042992230318486646
+       },
+       {
+        "beat": 1,
+        "inside": 1.6560621574521064,
+        "outside": 1.6130699271336197,
+        "half_gap": 0.021496115159243323
+       },
+       {
+        "beat": 1,
+        "inside": 1.6560621574521064,
+        "outside": 1.634566042292863,
+        "half_gap": 0.010748057579621717
+       },
+       {
+        "beat": 1,
+        "inside": 1.6560621574521064,
+        "outside": 1.6453140998724847,
+        "half_gap": 0.0053740287898108585
+       }
+      ],
+      "hi": []
+     },
+     "centre": 1.8280310787260532
+    },
+    "thread_amp": {
+     "window": [
+      1e-06,
+      0.09432062393220804
+     ],
+     "exhale_reach": [
+      1e-06,
+      0.09432062393220804
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "U32:alpha_drift",
+       "U32:EP",
+       "U46:alpha_drift"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": [
+       {
+        "beat": 2,
+        "inside": 0.09432062393220804,
+        "outside": 0.19,
+        "half_gap": 0.5072028368713957
+       },
+       {
+        "beat": 2,
+        "inside": 0.09432062393220804,
+        "outside": 0.1338690350571017,
+        "half_gap": 0.20964879936183778
+       },
+       {
+        "beat": 2,
+        "inside": 0.09432062393220804,
+        "outside": 0.11236819350594039,
+        "half_gap": 0.09567138564893218
+       },
+       {
+        "beat": 2,
+        "inside": 0.09432062393220804,
+        "outside": 0.10294968733131435,
+        "half_gap": 0.045743248079594734
+       },
+       {
+        "beat": 2,
+        "inside": 0.09432062393220804,
+        "outside": 0.09854074661131457,
+        "half_gap": 0.022371155443902113
+       },
+       {
+        "beat": 2,
+        "inside": 0.09432062393220804,
+        "outside": 0.09640759670858312,
+        "half_gap": 0.011063183688622913
+       },
+       {
+        "beat": 2,
+        "inside": 0.09432062393220804,
+        "outside": 0.09535840116821509,
+        "half_gap": 0.005501327242878218
+       },
+       {
+        "beat": 2,
+        "inside": 0.09432062393220804,
+        "outside": 0.09483809306056212,
+        "half_gap": 0.0027431388109031563
+       }
+      ]
+     },
+     "centre": 0.0003071166292016895
+    }
+   },
+   "beats": [
+    {
+     "beat": 1,
+     "phase": "inhale",
+     "score": 396,
+     "open_walls": 6
+    },
+    {
+     "beat": 2,
+     "phase": "inhale",
+     "score": 524,
+     "open_walls": 1
+    },
+    {
+     "beat": 3,
+     "phase": "inhale",
+     "score": 524,
+     "open_walls": 0
+    }
+   ]
+  },
+  "R3 the particles (soft masses, Higgs, flavour)": {
+   "visible": [
+    "knob_eps_up",
+    "knob_q_up",
+    "knob_eps_down",
+    "knob_q_down",
+    "knob_eps_lepton",
+    "knob_q_lepton",
     "knob_btau",
     "knob_ckm12",
     "knob_ckm23",
@@ -12,12 +429,119 @@
     "knob_pmns12",
     "knob_pmns13",
     "knob_pmns23",
-    "knob_zD",
-    "W0",
-    "g_s"
+    "knob_MN3",
+    "knob_MN2",
+    "knob_nuCP",
+    "knob_zD"
    ],
-   "dark_twin": [],
+   "dark_twin": [
+    "dark_mismatch"
+   ],
    "containers": {
+    "knob_eps_up": {
+     "window": [
+      0.0001,
+      1.0
+     ],
+     "exhale_reach": [
+      0.0001,
+      1.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 0.01
+    },
+    "knob_q_up": {
+     "window": [
+      0.1,
+      3.0
+     ],
+     "exhale_reach": [
+      0.1,
+      3.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 0.5477225575051662
+    },
+    "knob_eps_down": {
+     "window": [
+      0.0001,
+      1.0
+     ],
+     "exhale_reach": [
+      0.0001,
+      1.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 0.01
+    },
+    "knob_q_down": {
+     "window": [
+      0.1,
+      3.0
+     ],
+     "exhale_reach": [
+      0.1,
+      3.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 0.5477225575051662
+    },
     "knob_btau": {
      "window": [
       1.215100113667656,
@@ -950,6 +1474,58 @@
      },
      "centre": 0.5610022786458334
     },
+    "knob_MN3": {
+     "window": [
+      10000000000.0,
+      1e+17
+     ],
+     "exhale_reach": [
+      10000000000.0,
+      1e+17
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 31622776601683.793
+    },
+    "knob_MN2": {
+     "window": [
+      100000000000.0,
+      1000000000000000.0
+     ],
+     "exhale_reach": [
+      100000000000.0,
+      1000000000000000.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 10000000000000.0
+    },
     "knob_zD": {
      "window": [
       0.001,
@@ -1025,488 +1601,6 @@
      },
      "centre": 0.009035116933931577
     },
-    "W0": {
-     "window": [
-      31.854839253604663,
-      51.03326232576768
-     ],
-     "exhale_reach": [
-      31.6209295465702,
-      52.21424650373069
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "U4:alpha_s",
-       "U4:dNeff",
-       "U4:alpha_drift"
-      ],
-      "hi": [
-       "U53:hypercharge_D7"
-      ]
-     },
-     "levels": {
-      "lo": [
-       {
-        "beat": 1,
-        "inside": 40.03130638806134,
-        "outside": 31.6209295465702,
-        "half_gap": 0.1329875016657026
-       },
-       {
-        "beat": 1,
-        "inside": 35.57846425794757,
-        "outside": 31.6209295465702,
-        "half_gap": 0.06257777314150192
-       },
-       {
-        "beat": 1,
-        "inside": 33.54137909621079,
-        "outside": 31.6209295465702,
-        "half_gap": 0.03036674723322441
-       },
-       {
-        "beat": 1,
-        "inside": 32.56700147843034,
-        "outside": 31.6209295465702,
-        "half_gap": 0.014959584449704466
-       },
-       {
-        "beat": 1,
-        "inside": 32.09047926243068,
-        "outside": 31.6209295465702,
-        "half_gap": 0.007424666551451908
-       },
-       {
-        "beat": 1,
-        "inside": 31.854839253604663,
-        "outside": 31.6209295465702,
-        "half_gap": 0.003698653239936678
-       }
-      ],
-      "hi": [
-       {
-        "beat": 2,
-        "inside": 50.67863323798646,
-        "outside": 123.72713192867788,
-        "half_gap": 0.720703125
-       },
-       {
-        "beat": 2,
-        "inside": 50.67863323798646,
-        "outside": 79.18536443435384,
-        "half_gap": 0.28125
-       },
-       {
-        "beat": 2,
-        "inside": 50.67863323798646,
-        "outside": 63.34829154748307,
-        "half_gap": 0.125
-       },
-       {
-        "beat": 2,
-        "inside": 50.67863323798646,
-        "outside": 56.660434463459,
-        "half_gap": 0.05901699437494734
-       },
-       {
-        "beat": 2,
-        "inside": 50.67863323798646,
-        "outside": 53.58613045629071,
-        "half_gap": 0.028685631720282045
-       },
-       {
-        "beat": 2,
-        "inside": 50.67863323798646,
-        "outside": 52.11210849732769,
-        "half_gap": 0.014142797148944841
-       },
-       {
-        "beat": 2,
-        "inside": 50.67863323798646,
-        "outside": 51.39037296803972,
-        "half_gap": 0.007022088842756791
-       },
-       {
-        "beat": 2,
-        "inside": 51.03326232576768,
-        "outside": 51.39037296803972,
-        "half_gap": 0.0034988028003427596
-       }
-      ]
-     },
-     "centre": 40.31942916230795
-    },
-    "g_s": {
-     "window": [
-      0.27873206742646295,
-      0.3024935966453096
-     ],
-     "exhale_reach": [
-      0.27873206742646295,
-      0.3024935966453096
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "U53:hypercharge_D7"
-      ],
-      "hi": [
-       "U4:alpha_s",
-       "U4:dNeff",
-       "U4:alpha_drift"
-      ]
-     },
-     "levels": {
-      "lo": [
-       {
-        "beat": 2,
-        "inside": 0.27873206742646295,
-        "outside": 0.16873206742646296,
-        "half_gap": 0.05499999999999999
-       },
-       {
-        "beat": 2,
-        "inside": 0.27873206742646295,
-        "outside": 0.22373206742646295,
-        "half_gap": 0.027499999999999997
-       },
-       {
-        "beat": 2,
-        "inside": 0.27873206742646295,
-        "outside": 0.251232067426463,
-        "half_gap": 0.013749999999999984
-       },
-       {
-        "beat": 2,
-        "inside": 0.27873206742646295,
-        "outside": 0.26498206742646296,
-        "half_gap": 0.006874999999999992
-       },
-       {
-        "beat": 2,
-        "inside": 0.27873206742646295,
-        "outside": 0.271857067426463,
-        "half_gap": 0.0034374999999999822
-       },
-       {
-        "beat": 2,
-        "inside": 0.27873206742646295,
-        "outside": 0.27529456742646297,
-        "half_gap": 0.0017187499999999911
-       }
-      ],
-      "hi": [
-       {
-        "beat": 2,
-        "inside": 0.3024935966453096,
-        "outside": 0.4124935966453096,
-        "half_gap": 0.05499999999999999
-       },
-       {
-        "beat": 2,
-        "inside": 0.3024935966453096,
-        "outside": 0.3574935966453096,
-        "half_gap": 0.027499999999999997
-       },
-       {
-        "beat": 2,
-        "inside": 0.3024935966453096,
-        "outside": 0.3299935966453096,
-        "half_gap": 0.013749999999999984
-       },
-       {
-        "beat": 2,
-        "inside": 0.3024935966453096,
-        "outside": 0.3162435966453096,
-        "half_gap": 0.006874999999999992
-       },
-       {
-        "beat": 2,
-        "inside": 0.3024935966453096,
-        "outside": 0.3093685966453096,
-        "half_gap": 0.0034374999999999822
-       },
-       {
-        "beat": 2,
-        "inside": 0.3024935966453096,
-        "outside": 0.3059310966453096,
-        "half_gap": 0.0017187499999999911
-       }
-      ]
-     },
-     "centre": 0.2906128320358863
-    }
-   },
-   "beats": [
-    {
-     "beat": 1,
-     "phase": "inhale",
-     "score": 392,
-     "open_walls": 20
-    },
-    {
-     "beat": 2,
-     "phase": "inhale",
-     "score": 392,
-     "open_walls": 0
-    }
-   ]
-  },
-  "R3 the particles (soft masses, Higgs, flavour)": {
-   "visible": [
-    "knob_eps_up",
-    "knob_q_up",
-    "knob_eps_down",
-    "knob_q_down",
-    "knob_eps_lepton",
-    "knob_q_lepton",
-    "knob_MN3",
-    "knob_MN2",
-    "knob_nuCP"
-   ],
-   "dark_twin": [
-    "dark_mismatch"
-   ],
-   "containers": {
-    "knob_eps_up": {
-     "window": [
-      0.0001,
-      1.0
-     ],
-     "exhale_reach": [
-      0.0001,
-      1.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 0.01
-    },
-    "knob_q_up": {
-     "window": [
-      0.1,
-      3.0
-     ],
-     "exhale_reach": [
-      0.1,
-      3.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 0.5477225575051662
-    },
-    "knob_eps_down": {
-     "window": [
-      0.0001,
-      1.0
-     ],
-     "exhale_reach": [
-      0.0001,
-      1.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 0.01
-    },
-    "knob_q_down": {
-     "window": [
-      0.1,
-      3.0
-     ],
-     "exhale_reach": [
-      0.1,
-      3.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 0.5477225575051662
-    },
-    "knob_eps_lepton": {
-     "window": [
-      0.0001,
-      1.0
-     ],
-     "exhale_reach": [
-      0.0001,
-      1.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 0.01
-    },
-    "knob_q_lepton": {
-     "window": [
-      0.1,
-      3.0
-     ],
-     "exhale_reach": [
-      0.1,
-      3.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 0.5477225575051662
-    },
-    "knob_MN3": {
-     "window": [
-      10000000000.0,
-      1e+17
-     ],
-     "exhale_reach": [
-      10000000000.0,
-      1e+17
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 31622776601683.793
-    },
-    "knob_MN2": {
-     "window": [
-      100000000000.0,
-      1000000000000000.0
-     ],
-     "exhale_reach": [
-      100000000000.0,
-      1000000000000000.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 10000000000000.0
-    },
-    "knob_nuCP": {
-     "window": [
-      1.0,
-      359.0
-     ],
-     "exhale_reach": [
-      1.0,
-      359.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 18.947295321496416
-    },
     "dark_mismatch": {
      "window": [
       1e-14,
@@ -1532,25 +1626,100 @@
       "hi": []
      },
      "centre": 1e-07
+    },
+    "knob_eps_lepton": {
+     "window": [
+      0.0001,
+      1.0
+     ],
+     "exhale_reach": [
+      0.0001,
+      1.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 0.01,
+     "quiet": true
+    },
+    "knob_q_lepton": {
+     "window": [
+      0.1,
+      3.0
+     ],
+     "exhale_reach": [
+      0.1,
+      3.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 0.5477225575051662,
+     "quiet": true
+    },
+    "knob_nuCP": {
+     "window": [
+      1.0,
+      359.0
+     ],
+     "exhale_reach": [
+      1.0,
+      359.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 18.947295321496416,
+     "quiet": true
     }
    },
    "beats": [
     {
      "beat": 1,
      "phase": "inhale",
-     "score": 392,
-     "open_walls": 2
+     "score": 524,
+     "open_walls": 17
     },
     {
      "beat": 2,
      "phase": "inhale",
-     "score": 392,
-     "open_walls": 2
-    },
-    {
-     "beat": 3,
-     "phase": "inhale",
-     "score": 392,
+     "score": 524,
      "open_walls": 0
     }
    ]
@@ -1564,7 +1733,6 @@
     "knob_Li7",
     "knob_cpAD",
     "knob_M1",
-    "knob_wa",
     "knob_OmegaL"
    ],
    "dark_twin": [
@@ -2018,138 +2186,6 @@
      },
      "centre": 31622776601.683792
     },
-    "knob_wa": {
-     "window": [
-      -1.0,
-      -0.5
-     ],
-     "exhale_reach": [
-      -1.0,
-      -0.5
-     ],
-     "solid": true,
-     "islands": null,
-     "region": {
-      "partner": "knob_w0",
-      "n_cells": 8,
-      "of": 625,
-      "best_score": 396,
-      "centroid": [
-       -0.7942708333333335,
-       -0.7916666666666667
-      ],
-      "cells": [
-       [
-        -0.8416666666666668,
-        -0.8333333333333335
-       ],
-       [
-        -0.8416666666666668,
-        -0.6666666666666665
-       ],
-       [
-        -0.8416666666666668,
-        -0.5
-       ],
-       [
-        -0.7875000000000001,
-        -1.0
-       ],
-       [
-        -0.7875000000000001,
-        -0.8333333333333335
-       ],
-       [
-        -0.7875000000000001,
-        -0.6666666666666665
-       ],
-       [
-        -0.7333333333333334,
-        -1.0
-       ],
-       [
-        -0.7333333333333334,
-        -0.8333333333333335
-       ]
-      ]
-     },
-     "walls": {
-      "lo": [
-       "U50:sound"
-      ],
-      "hi": [
-       "U58:drift",
-       "U59:coupled"
-      ]
-     },
-     "levels": {
-      "lo": [
-       {
-        "beat": 2,
-        "inside": -1.0,
-        "outside": -1.8,
-        "half_gap": 0.4
-       },
-       {
-        "beat": 2,
-        "inside": -1.0,
-        "outside": -1.4,
-        "half_gap": 0.19999999999999996
-       },
-       {
-        "beat": 2,
-        "inside": -1.0,
-        "outside": -1.2,
-        "half_gap": 0.09999999999999998
-       },
-       {
-        "beat": 2,
-        "inside": -1.0,
-        "outside": -1.1,
-        "half_gap": 0.050000000000000044
-       },
-       {
-        "beat": 2,
-        "inside": -1.0,
-        "outside": -1.05,
-        "half_gap": 0.025000000000000022
-       },
-       {
-        "beat": 2,
-        "inside": -1.0,
-        "outside": -1.025,
-        "half_gap": 0.012499999999999956
-       }
-      ],
-      "hi": [
-       {
-        "beat": 1,
-        "inside": -0.8125,
-        "outside": -0.625,
-        "half_gap": 0.09375
-       },
-       {
-        "beat": 1,
-        "inside": -0.71875,
-        "outside": -0.625,
-        "half_gap": 0.046875
-       },
-       {
-        "beat": 1,
-        "inside": -0.671875,
-        "outside": -0.625,
-        "half_gap": 0.0234375
-       },
-       {
-        "beat": 1,
-        "inside": -0.6484375,
-        "outside": -0.625,
-        "half_gap": 0.01171875
-       }
-      ]
-     },
-     "centre": -0.7916666666666667
-    },
     "knob_OmegaL": {
      "window": [
       0.6701005859375,
@@ -2253,11 +2289,11 @@
     "lamHD": {
      "window": [
       1e-09,
-      0.0005835973097797164
+      0.0006479475466950208
      ],
      "exhale_reach": [
       1e-09,
-      0.0005835973097797164
+      0.0006479475466950208
      ],
      "solid": true,
      "islands": null,
@@ -2274,78 +2310,60 @@
       "lo": [],
       "hi": [
        {
-        "beat": 1,
-        "inside": 3.1622776601683796e-06,
-        "outside": 0.01,
-        "half_gap": 1580.6388300841895
-       },
-       {
-        "beat": 1,
-        "inside": 0.0001778279410038923,
-        "outside": 0.01,
-        "half_gap": 27.61706625951745
-       },
-       {
-        "beat": 1,
-        "inside": 0.0001778279410038923,
-        "outside": 0.001333521432163324,
-        "half_gap": 3.2494710466622787
-       },
-       {
-        "beat": 1,
-        "inside": 0.00048696752516586315,
-        "outside": 0.001333521432163324,
-        "half_gap": 0.8692098171321805
-       },
-       {
-        "beat": 1,
-        "inside": 0.00048696752516586315,
-        "outside": 0.0008058421877614819,
-        "half_gap": 0.32740854997159075
-       },
-       {
-        "beat": 1,
-        "inside": 0.00048696752516586315,
-        "outside": 0.0006264335366568856,
-        "half_gap": 0.14319847246848727
-       },
-       {
-        "beat": 1,
-        "inside": 0.0005523158417307099,
-        "outside": 0.0006264335366568856,
-        "half_gap": 0.06709720175137845
-       },
-       {
-        "beat": 1,
-        "inside": 0.0005523158417307099,
-        "outside": 0.0005882084376196871,
-        "half_gap": 0.0324928176752145
-       },
-       {
-        "beat": 1,
-        "inside": 0.0005699796823896649,
-        "outside": 0.0005882084376196871,
-        "half_gap": 0.01599070615429421
-       },
-       {
-        "beat": 1,
-        "inside": 0.0005790223298400419,
-        "outside": 0.0005882084376196871,
-        "half_gap": 0.00793242963719809
-       },
-       {
-        "beat": 1,
+        "beat": 2,
         "inside": 0.0005835973097797164,
-        "outside": 0.0005882084376196871,
-        "half_gap": 0.00395060751883114
+        "outside": 0.0014247981195793856,
+        "half_gap": 0.720703125
+       },
+       {
+        "beat": 2,
+        "inside": 0.0005835973097797164,
+        "outside": 0.0009118707965308068,
+        "half_gap": 0.28125
+       },
+       {
+        "beat": 2,
+        "inside": 0.0005835973097797164,
+        "outside": 0.0007294966372246455,
+        "half_gap": 0.125
+       },
+       {
+        "beat": 2,
+        "inside": 0.0005835973097797164,
+        "outside": 0.0006524816280767243,
+        "half_gap": 0.05901699437494745
+       },
+       {
+        "beat": 2,
+        "inside": 0.000617079024782293,
+        "outside": 0.0006524816280767243,
+        "half_gap": 0.028685631720282045
+       },
+       {
+        "beat": 2,
+        "inside": 0.0006345334717270223,
+        "outside": 0.0006524816280767243,
+        "half_gap": 0.014142797148944841
+       },
+       {
+        "beat": 2,
+        "inside": 0.0006434449725513625,
+        "outside": 0.0006524816280767243,
+        "half_gap": 0.007022088842756791
+       },
+       {
+        "beat": 2,
+        "inside": 0.0006479475466950208,
+        "outside": 0.0006524816280767243,
+        "half_gap": 0.0034988028003427596
        }
       ]
      },
-     "centre": 7.639354094291718e-07
+     "centre": 8.049518909195883e-07
     },
     "knob_mgD": {
      "window": [
-      2.911352249889065e-17,
+      2.3783187263504157e-17,
       0.1
      ],
      "exhale_reach": [
@@ -2366,100 +2384,70 @@
      "levels": {
       "lo": [
        {
-        "beat": 1,
-        "inside": 9.469109713309833e-11,
-        "outside": 8.966403876269862e-20,
-        "half_gap": 528032745.06761897
-       },
-       {
-        "beat": 1,
-        "inside": 2.9138267285177734e-15,
-        "outside": 8.966403876269862e-20,
-        "half_gap": 16248.080639053047
-       },
-       {
-        "beat": 1,
-        "inside": 2.9138267285177734e-15,
-        "outside": 1.616370850806228e-17,
-        "half_gap": 89.63484520165618
-       },
-       {
-        "beat": 1,
-        "inside": 2.170213028316852e-16,
-        "outside": 1.616370850806228e-17,
-        "half_gap": 6.213227435505823
-       },
-       {
-        "beat": 1,
-        "inside": 5.922726634761451e-17,
-        "outside": 1.616370850806228e-17,
-        "half_gap": 1.3321063609280197
-       },
-       {
-        "beat": 1,
-        "inside": 3.094078649569541e-17,
-        "outside": 1.616370850806228e-17,
-        "half_gap": 0.45710667141338523
-       },
-       {
-        "beat": 1,
-        "inside": 3.094078649569541e-17,
-        "outside": 2.2363314913639492e-17,
-        "half_gap": 0.19177549516204506
-       },
-       {
-        "beat": 1,
-        "inside": 3.094078649569541e-17,
-        "outside": 2.6304724900270685e-17,
-        "half_gap": 0.0881222216351143
-       },
-       {
-        "beat": 1,
-        "inside": 3.094078649569541e-17,
-        "outside": 2.8528737738765767e-17,
-        "half_gap": 0.042274018202566266
-       },
-       {
-        "beat": 1,
-        "inside": 2.971029423224953e-17,
-        "outside": 2.8528737738765767e-17,
-        "half_gap": 0.020708180367164153
-       },
-       {
-        "beat": 1,
+        "beat": 2,
         "inside": 2.911352249889065e-17,
-        "outside": 2.8528737738765767e-17,
-        "half_gap": 0.01024904721477149
+        "outside": 1.1924898815545612e-17,
+        "half_gap": 0.720703125
        },
        {
-        "beat": 1,
+        "beat": 2,
         "inside": 2.911352249889065e-17,
-        "outside": 2.88196469100943e-17,
-        "half_gap": 0.005098528613364461
+        "outside": 1.8632654399290016e-17,
+        "half_gap": 0.28125
        },
        {
-        "beat": 1,
+        "beat": 2,
         "inside": 2.911352249889065e-17,
-        "outside": 2.896621201895607e-17,
-        "half_gap": 0.0025427984825593386
+        "outside": 2.3290817999112522e-17,
+        "half_gap": 0.125
+       },
+       {
+        "beat": 2,
+        "inside": 2.6039926148795618e-17,
+        "outside": 2.3290817999112522e-17,
+        "half_gap": 0.05901699437494745
+       },
+       {
+        "beat": 2,
+        "inside": 2.462704165428584e-17,
+        "outside": 2.3290817999112522e-17,
+        "half_gap": 0.028685631720282045
+       },
+       {
+        "beat": 2,
+        "inside": 2.3949612627901404e-17,
+        "outside": 2.3290817999112522e-17,
+        "half_gap": 0.014142797148944841
+       },
+       {
+        "beat": 2,
+        "inside": 2.3949612627901404e-17,
+        "outside": 2.361791838553302e-17,
+        "half_gap": 0.007022088842756791
+       },
+       {
+        "beat": 2,
+        "inside": 2.3783187263504157e-17,
+        "outside": 2.361791838553302e-17,
+        "half_gap": 0.0034988028003427596
        }
       ],
       "hi": []
      },
-     "centre": 1.7062685163505378e-09
+     "centre": 1.5421798618677446e-09
     }
    },
    "beats": [
     {
      "beat": 1,
      "phase": "inhale",
-     "score": 392,
-     "open_walls": 9
+     "score": 524,
+     "open_walls": 10
     },
     {
      "beat": 2,
      "phase": "inhale",
-     "score": 392,
+     "score": 524,
      "open_walls": 0
     }
    ]
@@ -2477,11 +2465,11 @@
     "knob_branch": {
      "window": [
       1e-06,
-      0.0038273271165877596
+      1.0
      ],
      "exhale_reach": [
       1e-06,
-      0.0038273271165877596
+      1.0
      ],
      "solid": true,
      "islands": null,
@@ -2491,67 +2479,18 @@
        "box edge"
       ],
       "hi": [
-       "U48:extra_radiation"
+       "box edge"
       ]
      },
      "levels": {
       "lo": [],
-      "hi": [
-       {
-        "beat": 2,
-        "inside": 0.0038273271165877596,
-        "outside": 0.009344060343231835,
-        "half_gap": 0.720703125
-       },
-       {
-        "beat": 2,
-        "inside": 0.0038273271165877596,
-        "outside": 0.005980198619668375,
-        "half_gap": 0.28125
-       },
-       {
-        "beat": 2,
-        "inside": 0.0038273271165877596,
-        "outside": 0.004784158895734699,
-        "half_gap": 0.125
-       },
-       {
-        "beat": 2,
-        "inside": 0.0038273271165877596,
-        "outside": 0.004279081802409246,
-        "half_gap": 0.05901699437494734
-       },
-       {
-        "beat": 2,
-        "inside": 0.0038273271165877596,
-        "outside": 0.004046905708866731,
-        "half_gap": 0.028685631720282045
-       },
-       {
-        "beat": 2,
-        "inside": 0.0038273271165877596,
-        "outside": 0.003935585338652872,
-        "half_gap": 0.01414279714894473
-       },
-       {
-        "beat": 2,
-        "inside": 0.0038273271165877596,
-        "outside": 0.003881078778673703,
-        "half_gap": 0.007022088842756791
-       },
-       {
-        "beat": 2,
-        "inside": 0.0038273271165877596,
-        "outside": 0.0038541092422544492,
-        "half_gap": 0.0034988028003427596
-       }
-      ]
+      "hi": []
      },
-     "centre": 6.186539514613771e-05
+     "centre": 0.001
     },
     "knob_zGM": {
      "window": [
-      4.112158333685106,
+      4.0835830302021,
       10.0
      ],
      "exhale_reach": [
@@ -2563,7 +2502,7 @@
      "region": null,
      "walls": {
       "lo": [
-       "U48:extra_radiation"
+       "U60:moduli_axionDR"
       ],
       "hi": [
        "box edge"
@@ -2615,14 +2554,14 @@
        },
        {
         "beat": 2,
-        "inside": 4.112158333685106,
-        "outside": 4.0835830302021,
-        "half_gap": 0.0034988028003426486
+        "inside": 4.0835830302021,
+        "outside": 4.055206295913878,
+        "half_gap": 0.0034988028003427596
        }
       ],
       "hi": []
      },
-     "centre": 6.412611272863112
+     "centre": 6.390291879250978
     },
     "knob_S8": {
      "window": [
@@ -2828,13 +2767,25 @@
     {
      "beat": 1,
      "phase": "inhale",
-     "score": 392,
+     "score": 524,
      "open_walls": 5
     },
     {
      "beat": 2,
      "phase": "inhale",
-     "score": 392,
+     "score": 524,
+     "open_walls": 1
+    },
+    {
+     "beat": 3,
+     "phase": "inhale",
+     "score": 524,
+     "open_walls": 1
+    },
+    {
+     "beat": 4,
+     "phase": "inhale",
+     "score": 524,
      "open_walls": 0
     }
    ]
@@ -2842,32 +2793,78 @@
   "R6 the sky today": {
    "visible": [
     "knob_w0",
+    "knob_wa",
     "knob_beta",
     "knob_hid",
-    "knob_B",
-    "p",
-    "thread_amp"
+    "knob_B"
    ],
    "dark_twin": [],
    "containers": {
     "knob_w0": {
      "window": [
-      -0.8579166666666668,
-      -0.7170833333333334
+      -0.8416666666666668,
+      -0.7333333333333334
      ],
      "exhale_reach": [
-      -0.8579166666666668,
-      -0.7170833333333334
+      -0.8416666666666668,
+      -0.7333333333333334
      ],
      "solid": true,
      "islands": null,
-     "region": null,
+     "region": {
+      "partner": "knob_wa",
+      "n_cells": 8,
+      "of": 625,
+      "best_score": 396,
+      "centroid": [
+       -0.7942708333333335,
+       -0.7916666666666667
+      ],
+      "cells": [
+       [
+        -0.8416666666666668,
+        -0.8333333333333335
+       ],
+       [
+        -0.8416666666666668,
+        -0.6666666666666665
+       ],
+       [
+        -0.8416666666666668,
+        -0.5
+       ],
+       [
+        -0.7875000000000001,
+        -1.0
+       ],
+       [
+        -0.7875000000000001,
+        -0.8333333333333335
+       ],
+       [
+        -0.7875000000000001,
+        -0.6666666666666665
+       ],
+       [
+        -0.7333333333333334,
+        -1.0
+       ],
+       [
+        -0.7333333333333334,
+        -0.8333333333333335
+       ]
+      ]
+     },
      "walls": {
       "lo": [
-       "U50:sound"
+       "U50:sound",
+       "U4:alpha_s",
+       "U4:dNeff"
       ],
       "hi": [
-       "U58:drift"
+       "U58:drift",
+       "U62:desi_dark_energy",
+       "U4:alpha_s"
       ]
      },
      "levels": {
@@ -2898,14 +2895,14 @@
        },
        {
         "beat": 2,
-        "inside": -0.8579166666666668,
-        "outside": -0.8741666666666668,
+        "inside": -0.8416666666666668,
+        "outside": -0.8579166666666668,
         "half_gap": 0.008124999999999993
        },
        {
         "beat": 2,
-        "inside": -0.8579166666666668,
-        "outside": -0.8660416666666668,
+        "inside": -0.8497916666666667,
+        "outside": -0.8579166666666668,
         "half_gap": 0.004062500000000024
        }
       ],
@@ -2942,39 +2939,148 @@
        },
        {
         "beat": 2,
-        "inside": -0.7170833333333334,
-        "outside": -0.7089583333333334,
-        "half_gap": 0.004062500000000024
+        "inside": -0.7089583333333334,
+        "outside": -0.7008333333333334,
+        "half_gap": 0.004062499999999969
        }
       ]
      },
-     "centre": -0.7875000000000001
+     "centre": -0.7942708333333335
     },
-    "knob_beta": {
+    "knob_wa": {
      "window": [
-      0.01,
-      1.0
+      -1.0,
+      -0.5
      ],
      "exhale_reach": [
-      0.01,
-      1.0
+      -1.0,
+      -0.5
      ],
      "solid": true,
      "islands": null,
-     "region": null,
+     "region": {
+      "partner": "knob_w0",
+      "n_cells": 8,
+      "of": 625,
+      "best_score": 396,
+      "centroid": [
+       -0.7942708333333335,
+       -0.7916666666666667
+      ],
+      "cells": [
+       [
+        -0.8416666666666668,
+        -0.8333333333333335
+       ],
+       [
+        -0.8416666666666668,
+        -0.6666666666666665
+       ],
+       [
+        -0.8416666666666668,
+        -0.5
+       ],
+       [
+        -0.7875000000000001,
+        -1.0
+       ],
+       [
+        -0.7875000000000001,
+        -0.8333333333333335
+       ],
+       [
+        -0.7875000000000001,
+        -0.6666666666666665
+       ],
+       [
+        -0.7333333333333334,
+        -1.0
+       ],
+       [
+        -0.7333333333333334,
+        -0.8333333333333335
+       ]
+      ]
+     },
      "walls": {
       "lo": [
-       "box edge"
+       "U50:sound",
+       "U4:alpha_s",
+       "U4:dNeff"
       ],
       "hi": [
-       "box edge"
+       "U58:drift",
+       "U59:coupled",
+       "U4:alpha_s"
       ]
      },
      "levels": {
-      "lo": [],
-      "hi": []
+      "lo": [
+       {
+        "beat": 2,
+        "inside": -1.0,
+        "outside": -1.8,
+        "half_gap": 0.4
+       },
+       {
+        "beat": 2,
+        "inside": -1.0,
+        "outside": -1.4,
+        "half_gap": 0.19999999999999996
+       },
+       {
+        "beat": 2,
+        "inside": -1.0,
+        "outside": -1.2,
+        "half_gap": 0.09999999999999998
+       },
+       {
+        "beat": 2,
+        "inside": -1.0,
+        "outside": -1.1,
+        "half_gap": 0.050000000000000044
+       },
+       {
+        "beat": 2,
+        "inside": -1.0,
+        "outside": -1.05,
+        "half_gap": 0.025000000000000022
+       },
+       {
+        "beat": 2,
+        "inside": -1.0,
+        "outside": -1.025,
+        "half_gap": 0.012499999999999956
+       }
+      ],
+      "hi": [
+       {
+        "beat": 1,
+        "inside": -0.75,
+        "outside": -0.5,
+        "half_gap": 0.125
+       },
+       {
+        "beat": 1,
+        "inside": -0.625,
+        "outside": -0.5,
+        "half_gap": 0.0625
+       },
+       {
+        "beat": 1,
+        "inside": -0.625,
+        "outside": -0.5625,
+        "half_gap": 0.03125
+       },
+       {
+        "beat": 1,
+        "inside": -0.625,
+        "outside": -0.59375,
+        "half_gap": 0.015625
+       }
+      ]
      },
-     "centre": 0.1
+     "centre": -0.7916666666666667
     },
     "knob_hid": {
      "window": [
@@ -3126,88 +3232,14 @@
      },
      "centre": 8.407983619561982e-13
     },
-    "p": {
+    "knob_beta": {
      "window": [
-      1.12109375,
-      2.0
+      0.01,
+      1.0
      ],
      "exhale_reach": [
-      0.65609375,
-      2.0
-     ],
-     "solid": false,
-     "islands": [
-      [
-       0.575,
-       2.0
-      ]
-     ],
-     "region": null,
-     "walls": {
-      "lo": [
-       "U39:susy_inflation"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [
-       {
-        "beat": 1,
-        "inside": 1.25,
-        "outside": 0.5,
-        "half_gap": 0.375
-       },
-       {
-        "beat": 1,
-        "inside": 1.25,
-        "outside": 0.875,
-        "half_gap": 0.1875
-       },
-       {
-        "beat": 1,
-        "inside": 1.25,
-        "outside": 1.0625,
-        "half_gap": 0.09375
-       },
-       {
-        "beat": 1,
-        "inside": 1.15625,
-        "outside": 1.0625,
-        "half_gap": 0.046875
-       },
-       {
-        "beat": 1,
-        "inside": 1.15625,
-        "outside": 1.109375,
-        "half_gap": 0.0234375
-       },
-       {
-        "beat": 1,
-        "inside": 1.1328125,
-        "outside": 1.109375,
-        "half_gap": 0.01171875
-       },
-       {
-        "beat": 1,
-        "inside": 1.12109375,
-        "outside": 1.109375,
-        "half_gap": 0.005859375
-       }
-      ],
-      "hi": []
-     },
-     "centre": 1.560546875
-    },
-    "thread_amp": {
-     "window": [
-      1e-06,
-      0.09432062393220804
-     ],
-     "exhale_reach": [
-      1e-06,
-      0.09432062393220804
+      0.01,
+      1.0
      ],
      "solid": true,
      "islands": null,
@@ -3217,96 +3249,28 @@
        "box edge"
       ],
       "hi": [
-       "U32:alpha_drift",
-       "U32:EP",
-       "U46:alpha_drift"
+       "box edge"
       ]
      },
      "levels": {
       "lo": [],
-      "hi": [
-       {
-        "beat": 1,
-        "inside": 0.0004358898943540673,
-        "outside": 0.19,
-        "half_gap": 217.4449471770337
-       },
-       {
-        "beat": 1,
-        "inside": 0.009100498883427918,
-        "outside": 0.19,
-        "half_gap": 9.938988149649221
-       },
-       {
-        "beat": 1,
-        "inside": 0.04158238554786515,
-        "outside": 0.19,
-        "half_gap": 1.7846212103595227
-       },
-       {
-        "beat": 1,
-        "inside": 0.08888561893857959,
-        "outside": 0.19,
-        "half_gap": 0.5687893174895422
-       },
-       {
-        "beat": 1,
-        "inside": 0.08888561893857959,
-        "outside": 0.12995486754381355,
-        "half_gap": 0.23102302203471758
-       },
-       {
-        "beat": 1,
-        "inside": 0.08888561893857959,
-        "outside": 0.10747613146979657,
-        "half_gap": 0.10457548000010619
-       },
-       {
-        "beat": 1,
-        "inside": 0.08888561893857959,
-        "outside": 0.09773987142828161,
-        "half_gap": 0.04980700250183523
-       },
-       {
-        "beat": 1,
-        "inside": 0.09320766581606903,
-        "outside": 0.09773987142828161,
-        "half_gap": 0.02431240806499857
-       },
-       {
-        "beat": 1,
-        "inside": 0.09320766581606903,
-        "outside": 0.09544687146781096,
-        "half_gap": 0.01201191786178113
-       },
-       {
-        "beat": 1,
-        "inside": 0.09432062393220804,
-        "outside": 0.09544687146781096,
-        "half_gap": 0.0059703142783088525
-       },
-       {
-        "beat": 1,
-        "inside": 0.09432062393220804,
-        "outside": 0.09488207664897093,
-        "half_gap": 0.0029762987846986277
-       }
-      ]
+      "hi": []
      },
-     "centre": 0.0003071166292016895
+     "centre": 0.1,
+     "quiet": true
     }
    },
    "beats": [
     {
      "beat": 1,
      "phase": "inhale",
-     "score": 396,
+     "score": 512,
      "open_walls": 4
     },
     {
      "beat": 2,
      "phase": "inhale",
-     "score": 396,
+     "score": 512,
      "open_walls": 0
     }
    ]
@@ -3314,27 +3278,39 @@
  },
  "leans": [
   {
-   "container": "knob_MN3",
-   "layer": "R3 the particles (soft masses, Higgs, flavour)",
+   "container": "W0",
+   "layer": "R1 at the Big Bang (strings, inflation, unification)",
    "was": [
-    92220184793.32741,
-    1717076235208518.2
+    31.854839253604663,
+    51.03326232576768
    ],
    "now": [
-    10000000000.0,
-    1e+17
+    15.000444345245999,
+    53.21376154050135
    ]
   },
   {
-   "container": "knob_wa",
-   "layer": "R4 nucleons and nuclei (proton, neutron, BBN)",
+   "container": "g_s",
+   "layer": "R1 at the Big Bang (strings, inflation, unification)",
    "was": [
-    -1.0,
-    -0.5
+    0.27873206742646295,
+    0.3024935966453096
    ],
    "now": [
-    -1.0,
-    -0.625
+    0.22029456742646297,
+    0.3918685966453096
+   ]
+  },
+  {
+   "container": "p",
+   "layer": "R1 at the Big Bang (strings, inflation, unification)",
+   "was": [
+    1.12109375,
+    2.0
+   ],
+   "now": [
+    0.82109375,
+    2.0
    ]
   },
   {
@@ -3342,47 +3318,35 @@
    "layer": "R4 nucleons and nuclei (proton, neutron, BBN)",
    "was": [
     1e-09,
-    0.01
+    0.0005835973097797164
    ],
    "now": [
     1e-09,
-    0.0005835973097797164
+    0.0006479475466950208
    ]
   },
   {
    "container": "knob_mgD",
    "layer": "R4 nucleons and nuclei (proton, neutron, BBN)",
    "was": [
-    8.966403876269862e-20,
-    0.1
-   ],
-   "now": [
     2.911352249889065e-17,
     0.1
+   ],
+   "now": [
+    2.3783187263504157e-17,
+    0.1
    ]
   },
   {
-   "container": "p",
-   "layer": "R6 the sky today",
-   "was": [
-    0.5,
-    2.0
-   ],
-   "now": [
-    1.12109375,
-    2.0
-   ]
-  },
-  {
-   "container": "thread_amp",
-   "layer": "R6 the sky today",
+   "container": "knob_branch",
+   "layer": "R5 atoms and the dark wall",
    "was": [
     1e-06,
-    0.19
+    0.0038273271165877596
    ],
    "now": [
     1e-06,
-    0.09432062393220804
+    1.0
    ]
   }
  ],
@@ -3391,32 +3355,185 @@
    {
     "circuit": 1,
     "breathed": [
-     "knob_branch",
+     "W0",
+     "g_s",
      "knob_w0",
      "knob_wa",
-     "knob_zGM"
+     "p",
+     "thread_amp"
     ],
     "moved": [
-     "knob_wa"
+     "W0",
+     "g_s",
+     "p"
     ],
     "carried_by": {
-     "knob_wa": [
-      "U50:sound",
-      "U58:drift"
+     "W0": [
+      "U39:r_prediction"
+     ],
+     "p": [
+      "U53:sin2w"
+     ],
+     "g_s": [
+      "U39:r_prediction",
+      "U53:sin2w"
      ]
     }
    },
    {
     "circuit": 2,
     "breathed": [
-     "knob_w0"
+     "W0",
+     "g_s",
+     "p",
+     "thread_amp"
     ],
-    "moved": [],
-    "carried_by": {}
+    "moved": [
+     "W0",
+     "g_s",
+     "p"
+    ],
+    "carried_by": {
+     "W0": [],
+     "p": [],
+     "g_s": []
+    }
+   },
+   {
+    "circuit": 3,
+    "breathed": [
+     "W0",
+     "g_s",
+     "p",
+     "thread_amp"
+    ],
+    "moved": [
+     "W0",
+     "g_s",
+     "p"
+    ],
+    "carried_by": {
+     "W0": [
+      "U39:r_prediction",
+      "U53:hypercharge_D7",
+      "U56:alpha_MZ"
+     ],
+     "p": [
+      "U39:r_prediction",
+      "U53:hypercharge_D7",
+      "U56:alpha_MZ"
+     ],
+     "g_s": [
+      "U39:r_prediction",
+      "U53:hypercharge_D7",
+      "U56:alpha_MZ"
+     ]
+    }
+   },
+   {
+    "circuit": 4,
+    "breathed": [
+     "W0",
+     "g_s",
+     "p",
+     "thread_amp"
+    ],
+    "moved": [
+     "W0",
+     "g_s",
+     "p"
+    ],
+    "carried_by": {
+     "W0": [
+      "U39:r_prediction",
+      "U39:susy_inflation"
+     ],
+     "p": [
+      "U39:r_prediction"
+     ],
+     "g_s": [
+      "U39:r_prediction"
+     ]
+    }
+   },
+   {
+    "circuit": 5,
+    "breathed": [
+     "W0",
+     "g_s",
+     "p",
+     "thread_amp"
+    ],
+    "moved": [
+     "W0",
+     "g_s",
+     "p"
+    ],
+    "carried_by": {
+     "W0": [
+      "U4:alpha_s",
+      "U4:dNeff"
+     ],
+     "p": [
+      "U53:sin2w"
+     ],
+     "g_s": [
+      "U4:alpha_s",
+      "U4:dNeff",
+      "U53:sin2w"
+     ]
+    }
+   },
+   {
+    "circuit": 6,
+    "breathed": [
+     "W0",
+     "g_s",
+     "p",
+     "thread_amp"
+    ],
+    "moved": [
+     "W0",
+     "g_s",
+     "p"
+    ],
+    "carried_by": {
+     "W0": [
+      "U39:r_prediction",
+      "U4:alpha_s",
+      "U56:alpha_MZ"
+     ],
+     "p": [
+      "U39:susy_inflation",
+      "U4:alpha_s",
+      "U56:alpha_MZ"
+     ],
+     "g_s": [
+      "U39:r_prediction",
+      "U39:susy_inflation",
+      "U4:alpha_s"
+     ]
+    }
    }
   ],
-  "settled": true,
+  "settled": false,
   "strings": {
+   "W0": [
+    "g_s",
+    "thread_amp"
+   ],
+   "g_s": [
+    "W0",
+    "p",
+    "thread_amp"
+   ],
+   "p": [
+    "g_s"
+   ],
+   "thread_amp": [
+    "W0",
+    "g_s"
+   ],
    "knob_ckm12": [
     "knob_ckm13",
     "knob_ckm23",
@@ -3449,28 +3566,590 @@
     "knob_pmns12",
     "knob_pmns13"
    ],
-   "W0": [
-    "g_s"
-   ],
-   "g_s": [
-    "W0"
+   "knob_w0": [
+    "knob_wa"
    ],
    "knob_wa": [
     "knob_w0"
-   ],
-   "knob_branch": [
-    "knob_zGM"
-   ],
-   "knob_zGM": [
-    "knob_branch"
-   ],
-   "knob_w0": [
-    "knob_wa"
    ]
   }
  },
  "joint": {
   "containers": {
+   "W0": {
+    "window": [
+     25.993856199451315,
+     31.982994042287896
+    ],
+    "exhale_reach": [
+     2.055513803064857,
+     31.982994042287896
+    ],
+    "solid": false,
+    "islands": [
+     [
+      0.12215972077541658,
+      0.12215972077541658
+     ],
+     [
+      0.2226958508013302,
+      0.2226958508013302
+     ],
+     [
+      0.49593441964128315,
+      27.16344686807638
+     ],
+     [
+      134.71288257976298,
+      300.0
+     ]
+    ],
+    "region": null,
+    "walls": {
+     "lo": [
+      "U45:small_cycle_control",
+      "U9w:window",
+      "U12h:higgs_tanb"
+     ],
+     "hi": [
+      "U45:small_cycle_control",
+      "U53:hypercharge_D7",
+      "U9w:window"
+     ]
+    },
+    "levels": {
+     "lo": [
+      {
+       "beat": 1,
+       "inside": 27.79192215628429,
+       "outside": 5.015255300610355,
+       "half_gap": 2.2707385258036634
+      },
+      {
+       "beat": 1,
+       "inside": 27.79192215628429,
+       "outside": 11.806082538609289,
+       "half_gap": 0.6770171039121868
+      },
+      {
+       "beat": 1,
+       "inside": 27.79192215628429,
+       "outside": 18.113909762491822,
+       "half_gap": 0.26714311047945516
+      },
+      {
+       "beat": 1,
+       "inside": 27.79192215628429,
+       "outside": 22.43703122218113,
+       "half_gap": 0.11933153903198535
+      },
+      {
+       "beat": 1,
+       "inside": 27.79192215628429,
+       "outside": 24.971348084254043,
+       "half_gap": 0.05647620750216509
+      },
+      {
+       "beat": 1,
+       "inside": 26.343913188724777,
+       "outside": 24.971348084254043,
+       "half_gap": 0.02748279948362542
+      },
+      {
+       "beat": 1,
+       "inside": 26.343913188724777,
+       "outside": 25.648450755104435,
+       "half_gap": 0.01355759145573221
+      },
+      {
+       "beat": 1,
+       "inside": 25.993856199451315,
+       "outside": 25.648450755104435,
+       "half_gap": 0.006733456294200191
+      },
+      {
+       "beat": 1,
+       "inside": 25.993856199451315,
+       "outside": 25.820575916638518,
+       "half_gap": 0.003355468975057563
+      }
+     ],
+     "hi": [
+      {
+       "beat": 1,
+       "inside": 27.79192215628429,
+       "outside": 154.0082988491066,
+       "half_gap": 2.2707385258036634
+      },
+      {
+       "beat": 1,
+       "inside": 27.79192215628429,
+       "outside": 65.42313545708535,
+       "half_gap": 0.6770171039121868
+      },
+      {
+       "beat": 1,
+       "inside": 27.79192215628429,
+       "outside": 42.640763218349626,
+       "half_gap": 0.26714311047945505
+      },
+      {
+       "beat": 1,
+       "inside": 27.79192215628429,
+       "outside": 34.42482784341736,
+       "half_gap": 0.11933153903198535
+      },
+      {
+       "beat": 1,
+       "inside": 30.931086881448948,
+       "outside": 34.42482784341736,
+       "half_gap": 0.05647620750216509
+      },
+      {
+       "beat": 1,
+       "inside": 30.931086881448948,
+       "outside": 32.63123259859586,
+       "half_gap": 0.02748279948362531
+      },
+      {
+       "beat": 1,
+       "inside": 31.769788959889826,
+       "outside": 32.63123259859586,
+       "half_gap": 0.013557591455732099
+      },
+      {
+       "beat": 1,
+       "inside": 31.769788959889826,
+       "outside": 32.197629930764585,
+       "half_gap": 0.00673345629420008
+      },
+      {
+       "beat": 1,
+       "inside": 31.982994042287896,
+       "outside": 32.197629930764585,
+       "half_gap": 0.003355468975057452
+      }
+     ]
+    },
+    "centre": 28.833337440593652
+   },
+   "g_s": {
+    "window": [
+     0.1150701228382783,
+     0.2601131796749806
+    ],
+    "exhale_reach": [
+     0.1150701228382783,
+     0.3426131796749806
+    ],
+    "solid": false,
+    "islands": [
+     [
+      0.11875,
+      0.14625
+     ],
+     [
+      0.1875,
+      0.21499999999999997
+     ],
+     [
+      0.25625,
+      0.32499999999999996
+     ],
+     [
+      0.3524999999999999,
+      0.3524999999999999
+     ],
+     [
+      0.37999999999999995,
+      0.37999999999999995
+     ],
+     [
+      0.4075,
+      0.42124999999999996
+     ],
+     [
+      0.4487499999999999,
+      0.4624999999999999
+     ],
+     [
+      0.48999999999999994,
+      0.50375
+     ],
+     [
+      0.5449999999999999,
+      0.55875
+     ]
+    ],
+    "region": null,
+    "walls": {
+     "lo": [
+      "U36:matter_asymmetry",
+      "U39:lvs_barrier",
+      "U43:muon_mu_e_gamma"
+     ],
+     "hi": [
+      "U45:small_cycle_control",
+      "U9w:window",
+      "U12h:higgs_tanb"
+     ]
+    },
+    "levels": {
+     "lo": [
+      {
+       "beat": 2,
+       "inside": 0.2078826228382783,
+       "outside": 0.09788262283827831,
+       "half_gap": 0.05499999999999999
+      },
+      {
+       "beat": 2,
+       "inside": 0.1528826228382783,
+       "outside": 0.09788262283827831,
+       "half_gap": 0.027499999999999997
+      },
+      {
+       "beat": 2,
+       "inside": 0.1253826228382783,
+       "outside": 0.09788262283827831,
+       "half_gap": 0.013749999999999998
+      },
+      {
+       "beat": 2,
+       "inside": 0.1253826228382783,
+       "outside": 0.11163262283827831,
+       "half_gap": 0.006874999999999999
+      },
+      {
+       "beat": 2,
+       "inside": 0.11850762283827831,
+       "outside": 0.11163262283827831,
+       "half_gap": 0.003437500000000003
+      },
+      {
+       "beat": 2,
+       "inside": 0.1150701228382783,
+       "outside": 0.11163262283827831,
+       "half_gap": 0.001718749999999998
+      }
+     ],
+     "hi": [
+      {
+       "beat": 1,
+       "inside": 0.2601131796749806,
+       "outside": 0.3123437365116829,
+       "half_gap": 0.02611527841835115
+      },
+      {
+       "beat": 1,
+       "inside": 0.2601131796749806,
+       "outside": 0.28622845809333175,
+       "half_gap": 0.013057639209175576
+      },
+      {
+       "beat": 1,
+       "inside": 0.2601131796749806,
+       "outside": 0.2731708188841562,
+       "half_gap": 0.006528819604587788
+      },
+      {
+       "beat": 1,
+       "inside": 0.2601131796749806,
+       "outside": 0.2666419992795684,
+       "half_gap": 0.003264409802293894
+      },
+      {
+       "beat": 1,
+       "inside": 0.2601131796749806,
+       "outside": 0.2633775894772745,
+       "half_gap": 0.0016322049011469608
+      }
+     ]
+    },
+    "centre": 0.18759165125662947
+   },
+   "p": {
+    "window": [
+     1.8172830211464315,
+     1.9462597121018916
+    ],
+    "exhale_reach": [
+     1.5922830211464314,
+     1.9462597121018916
+    ],
+    "solid": false,
+    "islands": [
+     [
+      1.0625,
+      1.0625
+     ],
+     [
+      1.4375,
+      1.8875
+     ]
+    ],
+    "region": null,
+    "walls": {
+     "lo": [
+      "U45:small_cycle_control",
+      "U9w:window",
+      "U12h:higgs_tanb"
+     ],
+     "hi": [
+      "U45:small_cycle_control",
+      "U9w:window",
+      "U12h:higgs_tanb"
+     ]
+    },
+    "levels": {
+     "lo": [
+      {
+       "beat": 1,
+       "inside": 1.8280310787260532,
+       "outside": 1.6560621574521064,
+       "half_gap": 0.0859844606369734
+      },
+      {
+       "beat": 1,
+       "inside": 1.8280310787260532,
+       "outside": 1.7420466180890797,
+       "half_gap": 0.04299223031848676
+      },
+      {
+       "beat": 1,
+       "inside": 1.8280310787260532,
+       "outside": 1.7850388484075665,
+       "half_gap": 0.021496115159243323
+      },
+      {
+       "beat": 1,
+       "inside": 1.8280310787260532,
+       "outside": 1.80653496356681,
+       "half_gap": 0.010748057579621606
+      },
+      {
+       "beat": 1,
+       "inside": 1.8172830211464315,
+       "outside": 1.80653496356681,
+       "half_gap": 0.0053740287898107475
+      }
+     ],
+     "hi": [
+      {
+       "beat": 1,
+       "inside": 1.8280310787260532,
+       "outside": 2.0,
+       "half_gap": 0.0859844606369734
+      },
+      {
+       "beat": 1,
+       "inside": 1.9140155393630267,
+       "outside": 2.0,
+       "half_gap": 0.042992230318486646
+      },
+      {
+       "beat": 1,
+       "inside": 1.9140155393630267,
+       "outside": 1.9570077696815134,
+       "half_gap": 0.021496115159243323
+      },
+      {
+       "beat": 1,
+       "inside": 1.9355116545222701,
+       "outside": 1.9570077696815134,
+       "half_gap": 0.010748057579621606
+      },
+      {
+       "beat": 1,
+       "inside": 1.9462597121018916,
+       "outside": 1.9570077696815134,
+       "half_gap": 0.0053740287898108585
+      }
+     ]
+    },
+    "centre": 1.8817713666241616
+   },
+   "thread_amp": {
+    "window": [
+     1e-06,
+     0.09432062393220804
+    ],
+    "exhale_reach": [
+     1e-06,
+     0.09432062393220804
+    ],
+    "solid": true,
+    "islands": null,
+    "region": null,
+    "walls": {
+     "lo": [
+      "box edge"
+     ],
+     "hi": [
+      "U32:alpha_drift",
+      "U32:EP",
+      "U45:small_cycle_control"
+     ]
+    },
+    "levels": {
+     "lo": [],
+     "hi": [
+      {
+       "beat": 2,
+       "inside": 0.09432062393220804,
+       "outside": 0.19,
+       "half_gap": 0.5072028368713957
+      },
+      {
+       "beat": 2,
+       "inside": 0.09432062393220804,
+       "outside": 0.1338690350571017,
+       "half_gap": 0.20964879936183778
+      },
+      {
+       "beat": 2,
+       "inside": 0.09432062393220804,
+       "outside": 0.11236819350594039,
+       "half_gap": 0.09567138564893218
+      },
+      {
+       "beat": 2,
+       "inside": 0.09432062393220804,
+       "outside": 0.10294968733131435,
+       "half_gap": 0.045743248079594734
+      },
+      {
+       "beat": 2,
+       "inside": 0.09432062393220804,
+       "outside": 0.09854074661131457,
+       "half_gap": 0.022371155443902113
+      },
+      {
+       "beat": 2,
+       "inside": 0.09432062393220804,
+       "outside": 0.09640759670858312,
+       "half_gap": 0.011063183688622913
+      },
+      {
+       "beat": 2,
+       "inside": 0.09432062393220804,
+       "outside": 0.09535840116821509,
+       "half_gap": 0.005501327242878218
+      },
+      {
+       "beat": 2,
+       "inside": 0.09432062393220804,
+       "outside": 0.09483809306056212,
+       "half_gap": 0.0027431388109031563
+      }
+     ]
+    },
+    "centre": 0.0003071166292016895
+   },
+   "knob_eps_up": {
+    "window": [
+     0.0001,
+     1.0
+    ],
+    "exhale_reach": [
+     0.0001,
+     1.0
+    ],
+    "solid": true,
+    "islands": null,
+    "region": null,
+    "walls": {
+     "lo": [
+      "box edge"
+     ],
+     "hi": [
+      "box edge"
+     ]
+    },
+    "levels": {
+     "lo": [],
+     "hi": []
+    },
+    "centre": 0.01
+   },
+   "knob_q_up": {
+    "window": [
+     0.1,
+     3.0
+    ],
+    "exhale_reach": [
+     0.1,
+     3.0
+    ],
+    "solid": true,
+    "islands": null,
+    "region": null,
+    "walls": {
+     "lo": [
+      "box edge"
+     ],
+     "hi": [
+      "box edge"
+     ]
+    },
+    "levels": {
+     "lo": [],
+     "hi": []
+    },
+    "centre": 0.5477225575051662
+   },
+   "knob_eps_down": {
+    "window": [
+     0.0001,
+     1.0
+    ],
+    "exhale_reach": [
+     0.0001,
+     1.0
+    ],
+    "solid": true,
+    "islands": null,
+    "region": null,
+    "walls": {
+     "lo": [
+      "box edge"
+     ],
+     "hi": [
+      "box edge"
+     ]
+    },
+    "levels": {
+     "lo": [],
+     "hi": []
+    },
+    "centre": 0.01
+   },
+   "knob_q_down": {
+    "window": [
+     0.1,
+     3.0
+    ],
+    "exhale_reach": [
+     0.1,
+     3.0
+    ],
+    "solid": true,
+    "islands": null,
+    "region": null,
+    "walls": {
+     "lo": [
+      "box edge"
+     ],
+     "hi": [
+      "box edge"
+     ]
+    },
+    "levels": {
+     "lo": [],
+     "hi": []
+    },
+    "centre": 0.5477225575051662
+   },
    "knob_btau": {
     "window": [
      1.215100113667656,
@@ -3485,12 +4164,14 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U42:b_tau"
+      "U45:small_cycle_control",
+      "U42:b_tau",
+      "U9w:window"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U42:b_tau"
+      "U45:small_cycle_control",
+      "U42:b_tau",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -3611,12 +4292,14 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U42:CKM"
+      "U45:small_cycle_control",
+      "U42:CKM",
+      "U9w:window"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U42:CKM"
+      "U45:small_cycle_control",
+      "U42:CKM",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -3737,12 +4420,14 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U42:CKM"
+      "U45:small_cycle_control",
+      "U42:CKM",
+      "U9w:window"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U42:CKM"
+      "U45:small_cycle_control",
+      "U42:CKM",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -3863,12 +4548,14 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U42:CKM"
+      "U45:small_cycle_control",
+      "U42:CKM",
+      "U9w:window"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U42:CKM"
+      "U45:small_cycle_control",
+      "U42:CKM",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -3989,12 +4676,14 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U42:CKM"
+      "U45:small_cycle_control",
+      "U42:CKM",
+      "U9w:window"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U42:CKM"
+      "U45:small_cycle_control",
+      "U42:CKM",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -4103,12 +4792,14 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U42:PMNS"
+      "U45:small_cycle_control",
+      "U42:PMNS",
+      "U9w:window"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U42:PMNS"
+      "U45:small_cycle_control",
+      "U42:PMNS",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -4205,12 +4896,14 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U42:PMNS"
+      "U45:small_cycle_control",
+      "U42:PMNS",
+      "U9w:window"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U42:PMNS"
+      "U45:small_cycle_control",
+      "U42:PMNS",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -4331,12 +5024,14 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U42:PMNS"
+      "U45:small_cycle_control",
+      "U42:PMNS",
+      "U9w:window"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U42:PMNS"
+      "U45:small_cycle_control",
+      "U42:PMNS",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -4419,6 +5114,58 @@
     },
     "centre": 0.5610022786458334
    },
+   "knob_MN3": {
+    "window": [
+     10000000000.0,
+     1e+17
+    ],
+    "exhale_reach": [
+     10000000000.0,
+     1e+17
+    ],
+    "solid": true,
+    "islands": null,
+    "region": null,
+    "walls": {
+     "lo": [
+      "box edge"
+     ],
+     "hi": [
+      "box edge"
+     ]
+    },
+    "levels": {
+     "lo": [],
+     "hi": []
+    },
+    "centre": 31622776601683.793
+   },
+   "knob_MN2": {
+    "window": [
+     100000000000.0,
+     1000000000000000.0
+    ],
+    "exhale_reach": [
+     100000000000.0,
+     1000000000000000.0
+    ],
+    "solid": true,
+    "islands": null,
+    "region": null,
+    "walls": {
+     "lo": [
+      "box edge"
+     ],
+     "hi": [
+      "box edge"
+     ]
+    },
+    "levels": {
+     "lo": [],
+     "hi": []
+    },
+    "centre": 10000000000000.0
+   },
    "knob_zD": {
     "window": [
      0.001,
@@ -4436,8 +5183,9 @@
       "box edge"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U60:moduli_split"
+      "U45:small_cycle_control",
+      "U60:moduli_split",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -4495,427 +5243,186 @@
     },
     "centre": 0.009035116933931577
    },
-   "W0": {
-    "window": [
-     15.000444345245999,
-     53.21376154050135
-    ],
-    "exhale_reach": [
-     4.239256098260509,
-     188.2948446348923
-    ],
-    "solid": false,
-    "islands": [
-     [
-      2.013355523602601,
-      5.477225575051662
-     ],
-     [
-      8.17366229057692,
-      201.03199937803151
-     ]
-    ],
-    "region": null,
-    "walls": {
-     "lo": [],
-     "hi": [
-      "U39:r_prediction"
-     ]
-    },
-    "levels": {
-     "lo": [
-      {
-       "beat": 2,
-       "inside": 31.854839253604663,
-       "outside": 13.04774215827647,
-       "half_gap": 0.720703125
-      },
-      {
-       "beat": 2,
-       "inside": 20.387097122306987,
-       "outside": 13.04774215827647,
-       "half_gap": 0.28125
-      },
-      {
-       "beat": 2,
-       "inside": 16.30967769784559,
-       "outside": 13.04774215827647,
-       "half_gap": 0.1250000000000001
-      },
-      {
-       "beat": 2,
-       "inside": 16.30967769784559,
-       "outside": 14.587819209398004,
-       "half_gap": 0.05901699437494745
-      },
-      {
-       "beat": 2,
-       "inside": 15.424740828283701,
-       "outside": 14.587819209398004,
-       "half_gap": 0.028685631720282156
-      },
-      {
-       "beat": 2,
-       "inside": 15.000444345245999,
-       "outside": 14.587819209398004,
-       "half_gap": 0.014142797148944841
-      },
-      {
-       "beat": 2,
-       "inside": 15.000444345245999,
-       "outside": 14.79269313441894,
-       "half_gap": 0.007022088842756902
-      },
-      {
-       "beat": 2,
-       "inside": 15.000444345245999,
-       "outside": 14.896206566745573,
-       "half_gap": 0.0034988028003427596
-      }
-     ],
-     "hi": [
-      {
-       "beat": 2,
-       "inside": 51.03326232576768,
-       "outside": 124.59292560001875,
-       "half_gap": 0.720703125
-      },
-      {
-       "beat": 2,
-       "inside": 51.03326232576768,
-       "outside": 79.73947238401199,
-       "half_gap": 0.2812499999999999
-      },
-      {
-       "beat": 2,
-       "inside": 51.03326232576768,
-       "outside": 63.7915779072096,
-       "half_gap": 0.125
-      },
-      {
-       "beat": 2,
-       "inside": 51.03326232576768,
-       "outside": 57.05692183699777,
-       "half_gap": 0.05901699437494745
-      },
-      {
-       "beat": 2,
-       "inside": 51.03326232576768,
-       "outside": 53.96110506289071,
-       "half_gap": 0.028685631720282045
-      },
-      {
-       "beat": 2,
-       "inside": 52.47676847961212,
-       "outside": 53.96110506289071,
-       "half_gap": 0.014142797148944841
-      },
-      {
-       "beat": 2,
-       "inside": 53.21376154050135,
-       "outside": 53.96110506289071,
-       "half_gap": 0.007022088842756902
-      },
-      {
-       "beat": 2,
-       "inside": 53.21376154050135,
-       "outside": 53.586130456290704,
-       "half_gap": 0.0034988028003427596
-      }
-     ]
-    },
-    "centre": 28.252965656537413
-   },
-   "g_s": {
-    "window": [
-     0.22029456742646297,
-     0.3918685966453096
-    ],
-    "exhale_reach": [
-     0.13779456742646295,
-     0.6
-    ],
-    "solid": false,
-    "islands": [
-     [
-      0.105,
-      0.43499999999999994
-     ],
-     [
-      0.48999999999999994,
-      0.6
-     ]
-    ],
-    "region": null,
-    "walls": {
-     "lo": [
-      "U39:r_prediction"
-     ],
-     "hi": [
-      "U53:sin2w"
-     ]
-    },
-    "levels": {
-     "lo": [
-      {
-       "beat": 2,
-       "inside": 0.27873206742646295,
-       "outside": 0.16873206742646296,
-       "half_gap": 0.05499999999999999
-      },
-      {
-       "beat": 2,
-       "inside": 0.22373206742646295,
-       "outside": 0.16873206742646296,
-       "half_gap": 0.027499999999999997
-      },
-      {
-       "beat": 2,
-       "inside": 0.22373206742646295,
-       "outside": 0.19623206742646296,
-       "half_gap": 0.013749999999999998
-      },
-      {
-       "beat": 2,
-       "inside": 0.22373206742646295,
-       "outside": 0.20998206742646297,
-       "half_gap": 0.006874999999999992
-      },
-      {
-       "beat": 2,
-       "inside": 0.22373206742646295,
-       "outside": 0.21685706742646296,
-       "half_gap": 0.003437499999999996
-      },
-      {
-       "beat": 2,
-       "inside": 0.22029456742646297,
-       "outside": 0.21685706742646296,
-       "half_gap": 0.001718750000000005
-      }
-     ],
-     "hi": [
-      {
-       "beat": 2,
-       "inside": 0.3024935966453096,
-       "outside": 0.4124935966453096,
-       "half_gap": 0.05499999999999999
-      },
-      {
-       "beat": 2,
-       "inside": 0.3574935966453096,
-       "outside": 0.4124935966453096,
-       "half_gap": 0.027499999999999997
-      },
-      {
-       "beat": 2,
-       "inside": 0.38499359664530963,
-       "outside": 0.4124935966453096,
-       "half_gap": 0.013749999999999984
-      },
-      {
-       "beat": 2,
-       "inside": 0.38499359664530963,
-       "outside": 0.3987435966453096,
-       "half_gap": 0.006874999999999992
-      },
-      {
-       "beat": 2,
-       "inside": 0.3918685966453096,
-       "outside": 0.3987435966453096,
-       "half_gap": 0.00343750000000001
-      },
-      {
-       "beat": 2,
-       "inside": 0.3918685966453096,
-       "outside": 0.3953060966453096,
-       "half_gap": 0.0017187499999999911
-      }
-     ]
-    },
-    "centre": 0.3060815820358863
-   },
-   "knob_eps_up": {
-    "window": [
-     0.0001,
-     1.0
-    ],
-    "exhale_reach": [
-     0.0001,
-     1.0
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "box edge"
-     ],
-     "hi": [
-      "box edge"
-     ]
-    },
-    "levels": {
-     "lo": [],
-     "hi": []
-    },
-    "centre": 0.01
-   },
-   "knob_q_up": {
-    "window": [
-     0.1,
-     3.0
-    ],
-    "exhale_reach": [
-     0.1,
-     3.0
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "box edge"
-     ],
-     "hi": [
-      "box edge"
-     ]
-    },
-    "levels": {
-     "lo": [],
-     "hi": []
-    },
-    "centre": 0.5477225575051662
-   },
-   "knob_eps_down": {
-    "window": [
-     0.0001,
-     1.0
-    ],
-    "exhale_reach": [
-     0.0001,
-     1.0
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "box edge"
-     ],
-     "hi": [
-      "box edge"
-     ]
-    },
-    "levels": {
-     "lo": [],
-     "hi": []
-    },
-    "centre": 0.01
-   },
-   "knob_q_down": {
-    "window": [
-     0.1,
-     3.0
-    ],
-    "exhale_reach": [
-     0.1,
-     3.0
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "box edge"
-     ],
-     "hi": [
-      "box edge"
-     ]
-    },
-    "levels": {
-     "lo": [],
-     "hi": []
-    },
-    "centre": 0.5477225575051662
-   },
-   "knob_MN3": {
-    "window": [
-     10000000000.0,
-     1e+17
-    ],
-    "exhale_reach": [
-     10000000000.0,
-     1e+17
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "box edge"
-     ],
-     "hi": [
-      "box edge"
-     ]
-    },
-    "levels": {
-     "lo": [],
-     "hi": []
-    },
-    "centre": 31622776601683.793
-   },
-   "knob_MN2": {
-    "window": [
-     100000000000.0,
-     1000000000000000.0
-    ],
-    "exhale_reach": [
-     100000000000.0,
-     1000000000000000.0
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "box edge"
-     ],
-     "hi": [
-      "box edge"
-     ]
-    },
-    "levels": {
-     "lo": [],
-     "hi": []
-    },
-    "centre": 10000000000000.0
-   },
    "dark_mismatch": {
     "window": [
-     1e-14,
-     1.0
+     2.3501400846134895e-08,
+     1.7623564405717432e-07
     ],
     "exhale_reach": [
-     1e-14,
+     2.3501400846134895e-08,
      1.0
     ],
-    "solid": true,
-    "islands": null,
+    "solid": false,
+    "islands": [
+     [
+      1e-07,
+      1.0
+     ]
+    ],
     "region": null,
     "walls": {
      "lo": [
-      "box edge"
+      "U45:small_cycle_control",
+      "U9w:window",
+      "U12h:higgs_tanb"
      ],
      "hi": [
-      "box edge"
+      "U45:small_cycle_control",
+      "U9w:window",
+      "U12h:higgs_tanb"
      ]
     },
     "levels": {
-     "lo": [],
-     "hi": []
+     "lo": [
+      {
+       "beat": 1,
+       "inside": 1e-07,
+       "outside": 1e-14,
+       "half_gap": 4999999.5
+      },
+      {
+       "beat": 1,
+       "inside": 1e-07,
+       "outside": 3.1622776601683794e-11,
+       "half_gap": 1580.6388300841895
+      },
+      {
+       "beat": 1,
+       "inside": 1e-07,
+       "outside": 1.7782794100389228e-09,
+       "half_gap": 27.617066259517454
+      },
+      {
+       "beat": 1,
+       "inside": 1e-07,
+       "outside": 1.333521432163324e-08,
+       "half_gap": 3.249471046662279
+      },
+      {
+       "beat": 1,
+       "inside": 3.651741272548377e-08,
+       "outside": 1.333521432163324e-08,
+       "half_gap": 0.8692098171321807
+      },
+      {
+       "beat": 1,
+       "inside": 3.651741272548377e-08,
+       "outside": 2.20673406908459e-08,
+       "half_gap": 0.32740854997159075
+      },
+      {
+       "beat": 1,
+       "inside": 2.838735964758755e-08,
+       "outside": 2.20673406908459e-08,
+       "half_gap": 0.14319847246848727
+      },
+      {
+       "beat": 1,
+       "inside": 2.502865431174608e-08,
+       "outside": 2.20673406908459e-08,
+       "half_gap": 0.06709720175137845
+      },
+      {
+       "beat": 1,
+       "inside": 2.3501400846134895e-08,
+       "outside": 2.20673406908459e-08,
+       "half_gap": 0.0324928176752145
+      },
+      {
+       "beat": 1,
+       "inside": 2.3501400846134895e-08,
+       "outside": 2.2773085412033935e-08,
+       "half_gap": 0.01599070615429432
+      },
+      {
+       "beat": 1,
+       "inside": 2.3501400846134895e-08,
+       "outside": 2.3134377207339655e-08,
+       "half_gap": 0.00793242963719809
+      },
+      {
+       "beat": 1,
+       "inside": 2.3501400846134895e-08,
+       "outside": 2.331716689641724e-08,
+       "half_gap": 0.00395060751883114
+      }
+     ],
+     "hi": [
+      {
+       "beat": 1,
+       "inside": 1e-07,
+       "outside": 1.0,
+       "half_gap": 4999999.5
+      },
+      {
+       "beat": 1,
+       "inside": 1e-07,
+       "outside": 0.00031622776601683794,
+       "half_gap": 1580.6388300841897
+      },
+      {
+       "beat": 1,
+       "inside": 1e-07,
+       "outside": 5.623413251903491e-06,
+       "half_gap": 27.617066259517458
+      },
+      {
+       "beat": 1,
+       "inside": 1e-07,
+       "outside": 7.498942093324558e-07,
+       "half_gap": 3.2494710466622796
+      },
+      {
+       "beat": 1,
+       "inside": 1e-07,
+       "outside": 2.7384196342643614e-07,
+       "half_gap": 0.8692098171321807
+      },
+      {
+       "beat": 1,
+       "inside": 1.6548170999431814e-07,
+       "outside": 2.7384196342643614e-07,
+       "half_gap": 0.32740854997159075
+      },
+      {
+       "beat": 1,
+       "inside": 1.6548170999431814e-07,
+       "outside": 2.1287516617963726e-07,
+       "half_gap": 0.14319847246848727
+      },
+      {
+       "beat": 1,
+       "inside": 1.6548170999431814e-07,
+       "outside": 1.8768842935762186e-07,
+       "half_gap": 0.06709720175137845
+      },
+      {
+       "beat": 1,
+       "inside": 1.7623564405717432e-07,
+       "outside": 1.8768842935762186e-07,
+       "half_gap": 0.0324928176752145
+      },
+      {
+       "beat": 1,
+       "inside": 1.7623564405717432e-07,
+       "outside": 1.8187190885323647e-07,
+       "half_gap": 0.01599070615429432
+      },
+      {
+       "beat": 1,
+       "inside": 1.7623564405717432e-07,
+       "outside": 1.7903159774927394e-07,
+       "half_gap": 0.00793242963719798
+      },
+      {
+       "beat": 1,
+       "inside": 1.7623564405717432e-07,
+       "outside": 1.7762811977817096e-07,
+       "half_gap": 0.00395060751883114
+      }
+     ]
     },
-    "centre": 1e-07
+    "centre": 6.435669750977287e-08
    },
    "mp_scale": {
     "window": [
@@ -4931,12 +5438,14 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U20:mp"
+      "U45:small_cycle_control",
+      "U9w:window",
+      "U12h:higgs_tanb"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U20:mp"
+      "U45:small_cycle_control",
+      "U9w:window",
+      "U12h:higgs_tanb"
      ]
     },
     "levels": {
@@ -5057,12 +5566,14 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U43:neutron_lifetime_beam"
+      "U43:neutron_lifetime_beam",
+      "U45:small_cycle_control",
+      "U9w:window"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U43:neutron_lifetime_beam"
+      "U43:neutron_lifetime_beam",
+      "U45:small_cycle_control",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -5195,32 +5706,6 @@
     },
     "centre": 100.0
    },
-   "knob_EWSB": {
-    "window": [
-     1e-12,
-     1.0
-    ],
-    "exhale_reach": [
-     1e-12,
-     1.0
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "box edge"
-     ],
-     "hi": [
-      "box edge"
-     ]
-    },
-    "levels": {
-     "lo": [],
-     "hi": []
-    },
-    "centre": 1e-06
-   },
    "knob_Li7": {
     "window": [
      2.405999722516165,
@@ -5235,12 +5720,14 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U44:BBN_elements_Li7H"
+      "U44:BBN_elements_Li7H",
+      "U45:small_cycle_control",
+      "U9w:window"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U44:BBN_elements_Li7H"
+      "U44:BBN_elements_Li7H",
+      "U45:small_cycle_control",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -5369,140 +5856,6 @@
     },
     "centre": 31622776601.683792
    },
-   "knob_wa": {
-    "window": [
-     -1.0,
-     -0.5
-    ],
-    "exhale_reach": [
-     -1.0,
-     -0.5
-    ],
-    "solid": true,
-    "islands": null,
-    "region": {
-     "partner": "knob_w0",
-     "n_cells": 8,
-     "of": 625,
-     "best_score": 512,
-     "centroid": [
-      -0.7942708333333335,
-      -0.7916666666666667
-     ],
-     "cells": [
-      [
-       -0.8416666666666668,
-       -0.8333333333333335
-      ],
-      [
-       -0.8416666666666668,
-       -0.6666666666666665
-      ],
-      [
-       -0.8416666666666668,
-       -0.5
-      ],
-      [
-       -0.7875000000000001,
-       -1.0
-      ],
-      [
-       -0.7875000000000001,
-       -0.8333333333333335
-      ],
-      [
-       -0.7875000000000001,
-       -0.6666666666666665
-      ],
-      [
-       -0.7333333333333334,
-       -1.0
-      ],
-      [
-       -0.7333333333333334,
-       -0.8333333333333335
-      ]
-     ]
-    },
-    "walls": {
-     "lo": [
-      "U39:r_prediction",
-      "U50:sound"
-     ],
-     "hi": [
-      "U39:r_prediction",
-      "U58:drift",
-      "U59:coupled"
-     ]
-    },
-    "levels": {
-     "lo": [
-      {
-       "beat": 2,
-       "inside": -1.0,
-       "outside": -1.8,
-       "half_gap": 0.4
-      },
-      {
-       "beat": 2,
-       "inside": -1.0,
-       "outside": -1.4,
-       "half_gap": 0.19999999999999996
-      },
-      {
-       "beat": 2,
-       "inside": -1.0,
-       "outside": -1.2,
-       "half_gap": 0.09999999999999998
-      },
-      {
-       "beat": 2,
-       "inside": -1.0,
-       "outside": -1.1,
-       "half_gap": 0.050000000000000044
-      },
-      {
-       "beat": 2,
-       "inside": -1.0,
-       "outside": -1.05,
-       "half_gap": 0.025000000000000022
-      },
-      {
-       "beat": 2,
-       "inside": -1.0,
-       "outside": -1.025,
-       "half_gap": 0.012499999999999956
-      }
-     ],
-     "hi": [
-      {
-       "beat": 1,
-       "inside": -0.75,
-       "outside": -0.5,
-       "half_gap": 0.125
-      },
-      {
-       "beat": 1,
-       "inside": -0.625,
-       "outside": -0.5,
-       "half_gap": 0.0625
-      },
-      {
-       "beat": 1,
-       "inside": -0.625,
-       "outside": -0.5625,
-       "half_gap": 0.03125
-      },
-      {
-       "beat": 1,
-       "inside": -0.625,
-       "outside": -0.59375,
-       "half_gap": 0.015625
-      }
-     ]
-    },
-    "centre": -0.7916666666666667
-   },
    "knob_OmegaL": {
     "window": [
      0.6701005859375,
@@ -5517,12 +5870,14 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U44:dark_energy_Omega_Lambda"
+      "U44:dark_energy_Omega_Lambda",
+      "U45:small_cycle_control",
+      "U9w:window"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U44:dark_energy_Omega_Lambda"
+      "U44:dark_energy_Omega_Lambda",
+      "U45:small_cycle_control",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -5608,27 +5963,23 @@
    "lamHD": {
     "window": [
      1e-09,
-     0.00024323317351008405
+     7.165498794744936e-05
     ],
     "exhale_reach": [
      1e-09,
-     0.00045527033654784
+     7.165498794744936e-05
     ],
-    "solid": false,
-    "islands": [
-     [
-      1e-09,
-      0.00059566214352901
-     ]
-    ],
+    "solid": true,
+    "islands": null,
     "region": null,
     "walls": {
      "lo": [
       "box edge"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U64:portal_higgs"
+      "U45:small_cycle_control",
+      "U64:portal_higgs",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -5636,77 +5987,77 @@
      "hi": [
       {
        "beat": 1,
-       "inside": 7.639354094291718e-07,
-       "outside": 0.0005835973097797164,
-       "half_gap": 381.4677047145859
+       "inside": 8.049518909195883e-07,
+       "outside": 0.0006479475466950208,
+       "half_gap": 401.97594545979416
       },
       {
        "beat": 1,
-       "inside": 2.111470221879368e-05,
-       "outside": 0.0005835973097797164,
-       "half_gap": 13.319690747527346
+       "inside": 2.283783271085208e-05,
+       "outside": 0.0006479475466950208,
+       "half_gap": 13.685837047206522
       },
       {
        "beat": 1,
-       "inside": 0.00011100668183351757,
-       "outside": 0.0005835973097797164,
-       "half_gap": 2.128658474158192
+       "inside": 2.283783271085208e-05,
+       "outside": 0.00012164586995384554,
+       "half_gap": 2.1632533720251366
       },
       {
        "beat": 1,
-       "inside": 0.00011100668183351757,
-       "outside": 0.00025452544251137994,
-       "half_gap": 0.6464419902808411
+       "inside": 5.270795032983157e-05,
+       "outside": 0.00012164586995384554,
+       "half_gap": 0.653961301782936
       },
       {
        "beat": 1,
-       "inside": 0.00016808933581698756,
-       "outside": 0.00025452544251137994,
-       "half_gap": 0.25711359460811467
+       "inside": 5.270795032983157e-05,
+       "outside": 8.007311953056682e-05,
+       "half_gap": 0.25959242419304585
       },
       {
        "beat": 1,
-       "inside": 0.00020684054868488119,
-       "outside": 0.00025452544251137994,
-       "half_gap": 0.11526969477137206
+       "inside": 6.49652984828961e-05,
+       "outside": 8.007311953056682e-05,
+       "half_gap": 0.11627608431329128
       },
       {
        "beat": 1,
-       "inside": 0.0002294475586780474,
-       "outside": 0.00025452544251137994,
-       "half_gap": 0.05464839978646474
+       "inside": 6.49652984828961e-05,
+       "outside": 7.212471220573355e-05,
+       "half_gap": 0.05510183043892547
       },
       {
        "beat": 1,
-       "inside": 0.00024166141894329312,
-       "outside": 0.00025452544251137994,
-       "half_gap": 0.026615799129908746
+       "inside": 6.845146789104278e-05,
+       "outside": 7.212471220573355e-05,
+       "half_gap": 0.026831012013779132
       },
       {
        "beat": 1,
-       "inside": 0.00024166141894329312,
-       "outside": 0.00024801003930177836,
-       "half_gap": 0.013135361834432868
+       "inside": 7.026409055628251e-05,
+       "outside": 7.212471220573355e-05,
+       "half_gap": 0.013240203030598141
       },
       {
        "beat": 1,
-       "inside": 0.00024166141894329312,
-       "outside": 0.0002448151506950696,
-       "half_gap": 0.006525103935842824
+       "inside": 7.118832284700543e-05,
+       "outside": 7.212471220573355e-05,
+       "half_gap": 0.006576846604046005
       },
       {
        "beat": 1,
-       "inside": 0.00024323317351008405,
-       "outside": 0.0002448151506950696,
-       "half_gap": 0.003251976616010288
+       "inside": 7.165498794744936e-05,
+       "outside": 7.212471220573355e-05,
+       "half_gap": 0.0032776801150862234
       }
      ]
     },
-    "centre": 4.931867531778242e-07
+    "centre": 2.6768449328911333e-07
    },
    "knob_mgD": {
     "window": [
-     1.6698746737727515e-16,
+     1.9376620762150194e-15,
      0.1
     ],
     "exhale_reach": [
@@ -5718,8 +6069,9 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U57:plasma"
+      "U45:small_cycle_control",
+      "U57:plasma",
+      "U9w:window"
      ],
      "hi": [
       "box edge"
@@ -5729,173 +6081,203 @@
      "lo": [
       {
        "beat": 1,
-       "inside": 1.7062685163505378e-09,
-       "outside": 2.911352249889065e-17,
-       "half_gap": 29303710.797998272
+       "inside": 1.5421798618677446e-09,
+       "outside": 2.3783187263504157e-17,
+       "half_gap": 32421639.307593297
       },
       {
        "beat": 1,
-       "inside": 2.2287998304002124e-13,
-       "outside": 2.911352249889065e-17,
-       "half_gap": 3827.274242167259
+       "inside": 1.915148883215233e-13,
+       "outside": 2.3783187263504157e-17,
+       "half_gap": 4025.7662484983093
       },
       {
        "beat": 1,
-       "inside": 2.547316509738832e-15,
-       "outside": 2.911352249889065e-17,
-       "half_gap": 43.24799562361263
+       "inside": 2.1342058131070383e-15,
+       "outside": 2.3783187263504157e-17,
+       "half_gap": 44.36795208441271
       },
       {
        "beat": 1,
-       "inside": 2.7232582785714084e-16,
-       "outside": 2.911352249889065e-17,
-       "half_gap": 4.176964593815771
+       "inside": 2.1342058131070383e-15,
+       "outside": 2.2529584219861637e-16,
+       "half_gap": 4.23645184100993
       },
       {
        "beat": 1,
-       "inside": 2.7232582785714084e-16,
-       "outside": 8.904136182891573e-17,
-       "half_gap": 1.029209696839477
+       "inside": 2.1342058131070383e-15,
+       "outside": 6.93417403941618e-16,
+       "half_gap": 1.0389041297315975
       },
       {
        "beat": 1,
-       "inside": 2.7232582785714084e-16,
-       "outside": 1.5571853638403714e-16,
-       "half_gap": 0.3744168619255569
+       "inside": 2.1342058131070383e-15,
+       "outside": 1.2165095373246329e-15,
+       "half_gap": 0.37718416815729106
       },
       {
        "beat": 1,
-       "inside": 2.0592760702121807e-16,
-       "outside": 1.5571853638403714e-16,
-       "half_gap": 0.16121738555695775
+       "inside": 2.1342058131070383e-15,
+       "outside": 1.6112981493995409e-15,
+       "half_gap": 0.1622628511993146
       },
       {
        "beat": 1,
-       "inside": 1.7907190054950344e-16,
-       "outside": 1.5571853638403714e-16,
-       "half_gap": 0.07498581963251827
+       "inside": 2.1342058131070383e-15,
+       "outside": 1.8544114638065397e-15,
+       "half_gap": 0.07544020158454112
       },
       {
        "beat": 1,
-       "inside": 1.6698746737727515e-16,
-       "outside": 1.5571853638403714e-16,
-       "half_gap": 0.03618365306698712
+       "inside": 1.989395819325116e-15,
+       "outside": 1.8544114638065397e-15,
+       "half_gap": 0.03639547051804104
       },
       {
        "beat": 1,
-       "inside": 1.6698746737727515e-16,
-       "outside": 1.6125459377787176e-16,
-       "half_gap": 0.017775845838229
+       "inside": 1.989395819325116e-15,
+       "outside": 1.9207182024975183e-15,
+       "half_gap": 0.017878108495638756
       },
       {
        "beat": 1,
-       "inside": 1.6698746737727515e-16,
-       "outside": 1.6409599695884758e-16,
-       "half_gap": 0.008810301506479434
+       "inside": 1.9547554225913314e-15,
+       "outside": 1.9207182024975183e-15,
+       "half_gap": 0.008860544990294317
       },
       {
        "beat": 1,
-       "inside": 1.6698746737727515e-16,
-       "outside": 1.6553541898611005e-16,
-       "half_gap": 0.0043859145071755146
+       "inside": 1.9376620762150194e-15,
+       "outside": 1.9207182024975183e-15,
+       "half_gap": 0.0044108171868910695
       }
      ],
      "hi": []
     },
-    "centre": 4.0864100060722636e-09
+    "centre": 1.3919993089851084e-08
    },
    "knob_branch": {
     "window": [
      1e-06,
-     0.0038273271165877596
+     0.003959644988918793
     ],
     "exhale_reach": [
      1e-06,
-     0.0038273271165877596
+     1.0
     ],
-    "solid": true,
-    "islands": null,
+    "solid": false,
+    "islands": [
+     [
+      1e-06,
+      1.0
+     ]
+    ],
     "region": null,
     "walls": {
      "lo": [
       "box edge"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U48:extra_radiation"
+      "U45:small_cycle_control",
+      "U48:extra_radiation",
+      "U9w:window"
      ]
     },
     "levels": {
      "lo": [],
      "hi": [
       {
-       "beat": 2,
-       "inside": 0.0038273271165877596,
-       "outside": 0.009344060343231835,
-       "half_gap": 0.720703125
+       "beat": 1,
+       "inside": 0.001,
+       "outside": 1.0,
+       "half_gap": 499.5
       },
       {
-       "beat": 2,
-       "inside": 0.0038273271165877596,
-       "outside": 0.005980198619668375,
-       "half_gap": 0.28125
+       "beat": 1,
+       "inside": 0.001,
+       "outside": 0.03162277660168379,
+       "half_gap": 15.311388300841895
       },
       {
-       "beat": 2,
-       "inside": 0.0038273271165877596,
-       "outside": 0.004784158895734699,
-       "half_gap": 0.125
+       "beat": 1,
+       "inside": 0.001,
+       "outside": 0.005623413251903491,
+       "half_gap": 2.3117066259517456
       },
       {
-       "beat": 2,
-       "inside": 0.0038273271165877596,
-       "outside": 0.004279081802409246,
-       "half_gap": 0.05901699437494734
+       "beat": 1,
+       "inside": 0.0023713737056616554,
+       "outside": 0.005623413251903491,
+       "half_gap": 0.6856868528308275
       },
       {
-       "beat": 2,
-       "inside": 0.0038273271165877596,
-       "outside": 0.004046905708866731,
-       "half_gap": 0.028685631720282045
+       "beat": 1,
+       "inside": 0.003651741272548377,
+       "outside": 0.005623413251903491,
+       "half_gap": 0.26996326302974605
       },
       {
-       "beat": 2,
-       "inside": 0.0038273271165877596,
-       "outside": 0.003935585338652872,
-       "half_gap": 0.01414279714894473
+       "beat": 1,
+       "inside": 0.003651741272548377,
+       "outside": 0.004531583637600818,
+       "half_gap": 0.12046888037585979
       },
       {
-       "beat": 2,
-       "inside": 0.0038273271165877596,
-       "outside": 0.003881078778673703,
-       "half_gap": 0.007022088842756791
+       "beat": 1,
+       "inside": 0.003651741272548377,
+       "outside": 0.004067944321083048,
+       "half_gap": 0.05698692999740129
       },
       {
-       "beat": 2,
-       "inside": 0.0038273271165877596,
-       "outside": 0.0038541092422544492,
-       "half_gap": 0.0034988028003427596
+       "beat": 1,
+       "inside": 0.0038542288686231065,
+       "outside": 0.004067944321083048,
+       "half_gap": 0.02772480043930159
+      },
+      {
+       "beat": 1,
+       "inside": 0.003959644988918793,
+       "outside": 0.004067944321083048,
+       "half_gap": 0.013675384089651188
+      },
+      {
+       "beat": 1,
+       "inside": 0.003959644988918793,
+       "outside": 0.004013429374758843,
+       "half_gap": 0.0067915666670328445
+      },
+      {
+       "beat": 1,
+       "inside": 0.003959644988918793,
+       "outside": 0.00398644647676892,
+       "half_gap": 0.0033843296463611505
       }
      ]
     },
-    "centre": 6.186539514613771e-05
+    "centre": 6.292571007878094e-05
    },
    "knob_zGM": {
     "window": [
-     4.112158333685106,
+     4.441260630723956,
      10.0
     ],
     "exhale_reach": [
-     4.112158333685106,
+     4.142443975936233,
      10.0
     ],
-    "solid": true,
-    "islands": null,
+    "solid": false,
+    "islands": [
+     [
+      4.161791450287817,
+      10.0
+     ]
+    ],
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U48:extra_radiation"
+      "U45:small_cycle_control",
+      "U48:extra_radiation",
+      "U9w:window"
      ],
      "hi": [
       "box edge"
@@ -5904,57 +6286,51 @@
     "levels": {
      "lo": [
       {
-       "beat": 2,
-       "inside": 4.112158333685106,
-       "outside": 1.6843400534774196,
-       "half_gap": 0.720703125
-      },
-      {
-       "beat": 2,
-       "inside": 4.112158333685106,
-       "outside": 2.631781333558468,
-       "half_gap": 0.28125
-      },
-      {
-       "beat": 2,
-       "inside": 4.112158333685106,
-       "outside": 3.289726666948085,
-       "half_gap": 0.125
-      },
-      {
-       "beat": 2,
-       "inside": 4.112158333685106,
-       "outside": 3.6780262273448643,
-       "half_gap": 0.05901699437494745
-      },
-      {
-       "beat": 2,
-       "inside": 4.112158333685106,
-       "outside": 3.8890392389751707,
-       "half_gap": 0.028685631720282045
-      },
-      {
-       "beat": 2,
-       "inside": 4.112158333685106,
-       "outside": 3.9990430250973956,
-       "half_gap": 0.014142797148944841
-      },
-      {
-       "beat": 2,
-       "inside": 4.112158333685106,
-       "outside": 4.055206295913878,
-       "half_gap": 0.007022088842756791
-      },
-      {
-       "beat": 2,
-       "inside": 4.112158333685106,
+       "beat": 1,
+       "inside": 6.390291879250978,
        "outside": 4.0835830302021,
-       "half_gap": 0.0034988028003426486
+       "half_gap": 0.28243687369504966
+      },
+      {
+       "beat": 1,
+       "inside": 5.10835467407536,
+       "outside": 4.0835830302021,
+       "half_gap": 0.1254745693051995
+      },
+      {
+       "beat": 1,
+       "inside": 4.567317643793534,
+       "outside": 4.0835830302021,
+       "half_gap": 0.05922918794766041
+      },
+      {
+       "beat": 1,
+       "inside": 4.567317643793534,
+       "outside": 4.318682764887682,
+       "half_gap": 0.028785962345664218
+      },
+      {
+       "beat": 1,
+       "inside": 4.441260630723956,
+       "outside": 4.318682764887682,
+       "half_gap": 0.014191580223589573
+      },
+      {
+       "beat": 1,
+       "inside": 4.441260630723956,
+       "outside": 4.379542868871333,
+       "half_gap": 0.00704614199478415
+      },
+      {
+       "beat": 1,
+       "inside": 4.441260630723956,
+       "outside": 4.410293791130711,
+       "half_gap": 0.0035107456622868183
       }
      ],
      "hi": []
     },
-    "centre": 6.412611272863112
+    "centre": 6.664278378582303
    },
    "knob_S8": {
     "window": [
@@ -5970,12 +6346,14 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U48:lensing_S8_DES"
+      "U45:small_cycle_control",
+      "U48:lensing_S8_DES",
+      "U9w:window"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U48:lensing_S8_Planck"
+      "U45:small_cycle_control",
+      "U48:lensing_S8_Planck",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -6099,8 +6477,9 @@
       "box edge"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U48:lace_neutrino"
+      "U45:small_cycle_control",
+      "U48:lace_neutrino",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -6173,7 +6552,7 @@
      "partner": "knob_wa",
      "n_cells": 8,
      "of": 625,
-     "best_score": 512,
+     "best_score": 464,
      "centroid": [
       -0.7942708333333335,
       -0.7916666666666667
@@ -6215,81 +6594,230 @@
     },
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U50:sound"
+      "U45:small_cycle_control",
+      "U50:sound",
+      "U9w:window"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U58:drift"
+      "U45:small_cycle_control",
+      "U58:drift",
+      "U62:desi_dark_energy"
      ]
     },
     "levels": {
      "lo": [
       {
        "beat": 2,
-       "inside": -0.8579166666666668,
-       "outside": -1.117916666666667,
-       "half_gap": 0.13000000000000006
+       "inside": -0.8416666666666668,
+       "outside": -1.1016666666666668,
+       "half_gap": 0.13
       },
       {
        "beat": 2,
-       "inside": -0.8579166666666668,
-       "outside": -0.9879166666666668,
+       "inside": -0.8416666666666668,
+       "outside": -0.9716666666666668,
        "half_gap": 0.065
       },
       {
        "beat": 2,
-       "inside": -0.8579166666666668,
-       "outside": -0.9229166666666668,
-       "half_gap": 0.03250000000000003
+       "inside": -0.8416666666666668,
+       "outside": -0.9066666666666667,
+       "half_gap": 0.03249999999999997
       },
       {
        "beat": 2,
-       "inside": -0.8579166666666668,
-       "outside": -0.8904166666666669,
-       "half_gap": 0.016250000000000042
-      },
-      {
-       "beat": 2,
-       "inside": -0.8579166666666668,
+       "inside": -0.8416666666666668,
        "outside": -0.8741666666666668,
+       "half_gap": 0.016249999999999987
+      },
+      {
+       "beat": 2,
+       "inside": -0.8416666666666668,
+       "outside": -0.8579166666666668,
        "half_gap": 0.008124999999999993
       },
       {
        "beat": 2,
-       "inside": -0.8579166666666668,
-       "outside": -0.8660416666666668,
+       "inside": -0.8497916666666667,
+       "outside": -0.8579166666666668,
        "half_gap": 0.004062500000000024
       }
      ],
      "hi": [
       {
-       "beat": 1,
-       "inside": -0.7875000000000001,
-       "outside": -0.7170833333333334,
-       "half_gap": 0.03520833333333334
+       "beat": 2,
+       "inside": -0.7333333333333334,
+       "outside": -0.4733333333333334,
+       "half_gap": 0.13
       },
       {
-       "beat": 1,
-       "inside": -0.7522916666666668,
-       "outside": -0.7170833333333334,
-       "half_gap": 0.0176041666666667
+       "beat": 2,
+       "inside": -0.7333333333333334,
+       "outside": -0.6033333333333334,
+       "half_gap": 0.065
       },
       {
-       "beat": 1,
-       "inside": -0.7346875000000002,
-       "outside": -0.7170833333333334,
-       "half_gap": 0.008802083333333377
+       "beat": 2,
+       "inside": -0.7333333333333334,
+       "outside": -0.6683333333333334,
+       "half_gap": 0.03249999999999997
       },
       {
-       "beat": 1,
-       "inside": -0.7346875000000002,
-       "outside": -0.7258854166666668,
-       "half_gap": 0.004401041666666661
+       "beat": 2,
+       "inside": -0.7333333333333334,
+       "outside": -0.7008333333333334,
+       "half_gap": 0.016249999999999987
+      },
+      {
+       "beat": 2,
+       "inside": -0.7170833333333334,
+       "outside": -0.7008333333333334,
+       "half_gap": 0.008124999999999993
+      },
+      {
+       "beat": 2,
+       "inside": -0.7089583333333334,
+       "outside": -0.7008333333333334,
+       "half_gap": 0.004062499999999969
       }
      ]
     },
     "centre": -0.7942708333333335
+   },
+   "knob_wa": {
+    "window": [
+     -1.0,
+     -0.5
+    ],
+    "exhale_reach": [
+     -1.0,
+     -0.5
+    ],
+    "solid": true,
+    "islands": null,
+    "region": {
+     "partner": "knob_w0",
+     "n_cells": 8,
+     "of": 625,
+     "best_score": 464,
+     "centroid": [
+      -0.7942708333333335,
+      -0.7916666666666667
+     ],
+     "cells": [
+      [
+       -0.8416666666666668,
+       -0.8333333333333335
+      ],
+      [
+       -0.8416666666666668,
+       -0.6666666666666665
+      ],
+      [
+       -0.8416666666666668,
+       -0.5
+      ],
+      [
+       -0.7875000000000001,
+       -1.0
+      ],
+      [
+       -0.7875000000000001,
+       -0.8333333333333335
+      ],
+      [
+       -0.7875000000000001,
+       -0.6666666666666665
+      ],
+      [
+       -0.7333333333333334,
+       -1.0
+      ],
+      [
+       -0.7333333333333334,
+       -0.8333333333333335
+      ]
+     ]
+    },
+    "walls": {
+     "lo": [
+      "U45:small_cycle_control",
+      "U50:sound",
+      "U9w:window"
+     ],
+     "hi": [
+      "U45:small_cycle_control",
+      "U58:drift",
+      "U59:coupled"
+     ]
+    },
+    "levels": {
+     "lo": [
+      {
+       "beat": 2,
+       "inside": -1.0,
+       "outside": -1.8,
+       "half_gap": 0.4
+      },
+      {
+       "beat": 2,
+       "inside": -1.0,
+       "outside": -1.4,
+       "half_gap": 0.19999999999999996
+      },
+      {
+       "beat": 2,
+       "inside": -1.0,
+       "outside": -1.2,
+       "half_gap": 0.09999999999999998
+      },
+      {
+       "beat": 2,
+       "inside": -1.0,
+       "outside": -1.1,
+       "half_gap": 0.050000000000000044
+      },
+      {
+       "beat": 2,
+       "inside": -1.0,
+       "outside": -1.05,
+       "half_gap": 0.025000000000000022
+      },
+      {
+       "beat": 2,
+       "inside": -1.0,
+       "outside": -1.025,
+       "half_gap": 0.012499999999999956
+      }
+     ],
+     "hi": [
+      {
+       "beat": 1,
+       "inside": -0.75,
+       "outside": -0.5,
+       "half_gap": 0.125
+      },
+      {
+       "beat": 1,
+       "inside": -0.625,
+       "outside": -0.5,
+       "half_gap": 0.0625
+      },
+      {
+       "beat": 1,
+       "inside": -0.625,
+       "outside": -0.5625,
+       "half_gap": 0.03125
+      },
+      {
+       "beat": 1,
+       "inside": -0.625,
+       "outside": -0.59375,
+       "half_gap": 0.015625
+      }
+     ]
+    },
+    "centre": -0.7916666666666667
    },
    "knob_hid": {
     "window": [
@@ -6331,12 +6859,14 @@
     "region": null,
     "walls": {
      "lo": [
-      "U39:r_prediction",
-      "U61:IGMF"
+      "U45:small_cycle_control",
+      "U61:IGMF",
+      "U9w:window"
      ],
      "hi": [
-      "U39:r_prediction",
-      "U61:IGMF"
+      "U45:small_cycle_control",
+      "U61:IGMF",
+      "U9w:window"
      ]
     },
     "levels": {
@@ -6443,147 +6973,6 @@
     },
     "centre": 8.407983619561982e-13
    },
-   "p": {
-    "window": [
-     0.82109375,
-     2.0
-    ],
-    "exhale_reach": [
-     0.82109375,
-     2.0
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "U39:susy_inflation",
-      "U53:sin2w"
-     ],
-     "hi": [
-      "box edge"
-     ]
-    },
-    "levels": {
-     "lo": [
-      {
-       "beat": 3,
-       "inside": 0.82109375,
-       "outside": 0.5,
-       "half_gap": 0.16054687499999998
-      },
-      {
-       "beat": 3,
-       "inside": 0.82109375,
-       "outside": 0.660546875,
-       "half_gap": 0.08027343749999999
-      },
-      {
-       "beat": 3,
-       "inside": 0.82109375,
-       "outside": 0.7408203124999999,
-       "half_gap": 0.04013671875000002
-      },
-      {
-       "beat": 3,
-       "inside": 0.82109375,
-       "outside": 0.7809570312499999,
-       "half_gap": 0.02006835937500001
-      },
-      {
-       "beat": 3,
-       "inside": 0.82109375,
-       "outside": 0.801025390625,
-       "half_gap": 0.010034179687499978
-      },
-      {
-       "beat": 3,
-       "inside": 0.82109375,
-       "outside": 0.8110595703125,
-       "half_gap": 0.005017089843749989
-      }
-     ],
-     "hi": []
-    },
-    "centre": 1.410546875
-   },
-   "thread_amp": {
-    "window": [
-     1e-06,
-     0.09432062393220804
-    ],
-    "exhale_reach": [
-     1e-06,
-     0.09432062393220804
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "box edge"
-     ],
-     "hi": [
-      "U32:alpha_drift",
-      "U32:EP",
-      "U39:r_prediction"
-     ]
-    },
-    "levels": {
-     "lo": [],
-     "hi": [
-      {
-       "beat": 2,
-       "inside": 0.09432062393220804,
-       "outside": 0.19,
-       "half_gap": 0.5072028368713957
-      },
-      {
-       "beat": 2,
-       "inside": 0.09432062393220804,
-       "outside": 0.1338690350571017,
-       "half_gap": 0.20964879936183778
-      },
-      {
-       "beat": 2,
-       "inside": 0.09432062393220804,
-       "outside": 0.11236819350594039,
-       "half_gap": 0.09567138564893218
-      },
-      {
-       "beat": 2,
-       "inside": 0.09432062393220804,
-       "outside": 0.10294968733131435,
-       "half_gap": 0.045743248079594734
-      },
-      {
-       "beat": 2,
-       "inside": 0.09432062393220804,
-       "outside": 0.09854074661131457,
-       "half_gap": 0.022371155443902113
-      },
-      {
-       "beat": 2,
-       "inside": 0.09432062393220804,
-       "outside": 0.09640759670858312,
-       "half_gap": 0.011063183688622913
-      },
-      {
-       "beat": 2,
-       "inside": 0.09432062393220804,
-       "outside": 0.09535840116821509,
-       "half_gap": 0.005501327242878218
-      },
-      {
-       "beat": 2,
-       "inside": 0.09432062393220804,
-       "outside": 0.09483809306056212,
-       "half_gap": 0.0027431388109031563
-      }
-     ]
-    },
-    "centre": 0.0003071166292016895
-   },
    "knob_eps_lepton": {
     "window": [
      0.0001,
@@ -6665,6 +7054,33 @@
     "centre": 18.947295321496416,
     "quiet": true
    },
+   "knob_EWSB": {
+    "window": [
+     1e-12,
+     1.0
+    ],
+    "exhale_reach": [
+     1e-12,
+     1.0
+    ],
+    "solid": true,
+    "islands": null,
+    "region": null,
+    "walls": {
+     "lo": [
+      "box edge"
+     ],
+     "hi": [
+      "box edge"
+     ]
+    },
+    "levels": {
+     "lo": [],
+     "hi": []
+    },
+    "centre": 1e-06,
+    "quiet": true
+   },
    "knob_beta": {
     "window": [
      0.01,
@@ -6697,19 +7113,13 @@
    {
     "beat": 1,
     "phase": "inhale",
-    "score": 384,
-    "open_walls": 40
+    "score": 484,
+    "open_walls": 35
    },
    {
     "beat": 2,
     "phase": "inhale",
-    "score": 512,
-    "open_walls": 1
-   },
-   {
-    "beat": 3,
-    "phase": "inhale",
-    "score": 512,
+    "score": 464,
     "open_walls": 0
    }
   ],
@@ -6717,56 +7127,89 @@
    {
     "container": "W0",
     "ring_window": [
-     31.854839253604663,
-     51.03326232576768
+     5.015255300610355,
+     154.0082988491066
     ],
     "joint_window": [
-     15.000444345245999,
-     53.21376154050135
+     25.993856199451315,
+     31.982994042287896
     ]
    },
    {
     "container": "g_s",
     "ring_window": [
-     0.27873206742646295,
-     0.3024935966453096
+     0.2078826228382783,
+     0.3123437365116829
     ],
     "joint_window": [
-     0.22029456742646297,
-     0.3918685966453096
+     0.1150701228382783,
+     0.2601131796749806
+    ]
+   },
+   {
+    "container": "p",
+    "ring_window": [
+     1.6560621574521064,
+     2.0
+    ],
+    "joint_window": [
+     1.8172830211464315,
+     1.9462597121018916
+    ]
+   },
+   {
+    "container": "dark_mismatch",
+    "ring_window": [
+     1e-14,
+     1.0
+    ],
+    "joint_window": [
+     2.3501400846134895e-08,
+     1.7623564405717432e-07
     ]
    },
    {
     "container": "lamHD",
     "ring_window": [
      1e-09,
-     0.0005835973097797164
+     0.0006479475466950208
     ],
     "joint_window": [
      1e-09,
-     0.00024323317351008405
+     7.165498794744936e-05
     ]
    },
    {
     "container": "knob_mgD",
     "ring_window": [
-     2.911352249889065e-17,
+     2.3783187263504157e-17,
      0.1
     ],
     "joint_window": [
-     1.6698746737727515e-16,
+     1.9376620762150194e-15,
      0.1
     ]
    },
    {
-    "container": "p",
+    "container": "knob_branch",
     "ring_window": [
-     1.12109375,
-     2.0
+     1e-06,
+     1.0
     ],
     "joint_window": [
-     0.82109375,
-     2.0
+     1e-06,
+     0.003959644988918793
+    ]
+   },
+   {
+    "container": "knob_zGM",
+    "ring_window": [
+     4.0835830302021,
+     10.0
+    ],
+    "joint_window": [
+     4.441260630723956,
+     10.0
     ]
    }
   ]
@@ -6774,11 +7217,11 @@
  "explore": {
   "dark_proton": {
    "window": [
-    2.363950810769122,
+    52.27148832893913,
     1000000000.0
    ],
    "exhale_reach": [
-    2.363950810769122,
+    52.27148832893913,
     1000000000.0
    ],
    "solid": true,
@@ -6802,75 +7245,75 @@
      },
      {
       "beat": 4,
-      "inside": 3.468985785918806,
-      "outside": 0.0027484136960644816,
+      "inside": 4378.475627645972,
+      "outside": 3.468985785918806,
       "half_gap": 630.5887241768095
      },
      {
       "beat": 4,
-      "inside": 3.468985785918806,
-      "outside": 0.09764326933010926,
+      "inside": 123.24313253198248,
+      "outside": 3.468985785918806,
       "half_gap": 17.263568394002505
      },
      {
       "beat": 4,
-      "inside": 3.468985785918806,
-      "outside": 0.5819992383128957,
+      "inside": 123.24313253198248,
+      "outside": 20.67676655005697,
       "half_gap": 2.4802322387695312
      },
      {
       "beat": 4,
-      "inside": 3.468985785918806,
-      "outside": 1.4208965779123428,
-      "half_gap": 0.7207031250000002
+      "inside": 123.24313253198248,
+      "outside": 50.48038708510003,
+      "half_gap": 0.720703125
      },
      {
       "beat": 4,
-      "inside": 3.468985785918806,
-      "outside": 2.2201509029880357,
+      "inside": 78.8756048204688,
+      "outside": 50.48038708510003,
       "half_gap": 0.28125
      },
      {
       "beat": 4,
-      "inside": 2.775188628735045,
-      "outside": 2.2201509029880357,
+      "inside": 63.100483856375035,
+      "outside": 50.48038708510003,
       "half_gap": 0.125
      },
      {
       "beat": 4,
-      "inside": 2.4822041696943944,
-      "outside": 2.2201509029880357,
+      "inside": 56.43878852639306,
+      "outside": 50.48038708510003,
       "half_gap": 0.05901699437494745
      },
      {
       "beat": 4,
-      "inside": 2.4822041696943944,
-      "outside": 2.3475237653211685,
+      "inside": 53.37651067114095,
+      "outside": 50.48038708510003,
       "half_gap": 0.028685631720282045
      },
      {
       "beat": 4,
-      "inside": 2.4139248701516975,
-      "outside": 2.3475237653211685,
-      "half_gap": 0.014142797148944841
+      "inside": 53.37651067114095,
+      "outside": 51.9082548341896,
+      "half_gap": 0.01414279714894473
      },
      {
       "beat": 4,
-      "inside": 2.380492806202305,
-      "outside": 2.3475237653211685,
-      "half_gap": 0.007022088842756902
+      "inside": 52.637263588425874,
+      "outside": 51.9082548341896,
+      "half_gap": 0.007022088842756791
      },
      {
       "beat": 4,
-      "inside": 2.363950810769122,
-      "outside": 2.3475237653211685,
-      "half_gap": 0.0034988028003427596
+      "inside": 52.27148832893913,
+      "outside": 51.9082548341896,
+      "half_gap": 0.0034988028003426486
      }
     ],
     "hi": []
    },
-   "centre": 48620.477278294195
+   "centre": 228629.58760610825
   }
  },
- "seconds": 65.24267387390137
+ "seconds": 487.94923090934753
 }

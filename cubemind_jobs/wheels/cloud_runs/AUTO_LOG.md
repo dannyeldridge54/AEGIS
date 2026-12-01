@@ -828,3 +828,27 @@ NameError: name 'w0' is not defined. Did you mean: 'W0'?
 NameError: name 'w0' is not defined. Did you mean: 'W0'?
 
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T1 controls  FAIL  27/28 PASS ['c_u6'] | quiver_mirror   T2 wiring    FAIL  unwired dials []; loose data/strings ['fibre_ns_benchmark', 'fibre_Ne_benchmark'] | quiver_mirror   T6 numbers   FAIL  crashed []; non-finite outputs ['U12h tan beta from the Higgs mass.tanb_Higgs', 'U12h tan beta from the Higgs mass.mu_needed'] | quiver_mirror   T8 mirror    FAIL  differ ['u6hold_build.py', 'data_registry.json']; not in repo [] | quiver_onehost  T1 controls  FAIL  27/28 PASS ['c_u6'] | quiver_onehost  T2 wiring    FAIL  unwired dials []; loose data/strings ['fibre_ns_benchmark', 'fibre_Ne_benchmark']
+
+## SLOW track 2026-12-01 06:47
+- controls: 27/27 PASS
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control FAIL; new duplicates none
+- C157 SN swap: Pantheon+ w0 -0.949 (1.1 sigma from -1, dchi2 3.9); DES-Dovekie w0 -0.926 (1.6 sigma, dchi2 4.4) -> SN-ROBUST
+
+## AUTO turn 2026-12-01 06:53
+- quiver_mirror: 77/134 gates closed; containers not solid both ways: ['knob_MN3']
+- quiver_onehost gate U38:soft_scale: OPEN -> CLOSED
+- quiver_onehost gate U39:susy_inflation: OPEN -> CLOSED
+- quiver_onehost gate U39:r_prediction: OPEN -> CLOSED
+- quiver_onehost gate U43:muon_mu_e_gamma: OPEN -> CLOSED
+- quiver_onehost gate U43:electron_EDM: OPEN -> CLOSED
+- quiver_onehost gate U43:neutron_EDM: OPEN -> CLOSED
+- quiver_onehost gate U48:self_interaction: OPEN -> CLOSED
+- quiver_onehost gate U12h:higgs_tanb: OPEN -> CLOSED
+- quiver_onehost gate U13:stability: OPEN -> CLOSED
+- quiver_onehost gate U13w0:wino0: OPEN -> CLOSED
+- quiver_onehost gate U12t:ewsb: OPEN -> CLOSED
+- quiver_onehost gate U13w:wino: OPEN -> CLOSED
+- quiver_onehost: 80/125 gates closed; containers not solid both ways: none
+- quiver_onehost_bu: 65/126 gates closed; containers not solid both ways: ['knob_nuCP']
+- TEETH FAIL (verdicts held until fixed): quiver_onehost_bu T2 wiring    FAIL  unwired dials []; loose data/strings ['infl_Nstar_converged']

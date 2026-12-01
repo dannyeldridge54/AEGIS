@@ -1,11 +1,11 @@
 {
  "dark_proton": {
-  "centre": 241492.38945322696,
-  "centre_score": 360,
+  "centre": 129427144.52696502,
+  "centre_score": 616,
   "centre_counts": {
-   "IN": 99,
+   "IN": 83,
    "EDGE": 14,
-   "OUT": 19
+   "OUT": 35
   },
   "inside_out_up": [],
   "inside_out_down": [
@@ -109,7 +109,7 @@
     "to": "OUT"
    }
   ],
-  "best_score": 344,
+  "best_score": 600,
   "islands": [
    [
     2903.2913822564487,
@@ -121,11 +121,11 @@
  },
  "proton": {
   "centre": 1.0,
-  "centre_score": 360,
+  "centre_score": 616,
   "centre_counts": {
-   "IN": 99,
+   "IN": 83,
    "EDGE": 14,
-   "OUT": 19
+   "OUT": 35
   },
   "inside_out_up": [
    {
@@ -159,7 +159,7 @@
     "to": "IN"
    }
   ],
-  "best_score": 360,
+  "best_score": 616,
   "islands": [
    [
     1.0,
@@ -171,7 +171,7 @@
  },
  "knob_tauY": {
   "centre": 100.0,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -180,7 +180,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -188,8 +188,8 @@
   "n_points": 5
  },
  "knob_branch": {
-  "centre": 0.008731347596279334,
-  "centre_score": 360,
+  "centre": 0.00860042930025871,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -198,7 +198,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -206,28 +206,28 @@
   "n_points": 5
  },
  "knob_MN3": {
-  "centre": 5999751920803.212,
-  "centre_score": 360,
+  "centre": 88665970878027.73,
+  "centre_score": 596,
   "centre_counts": {
-   "IN": 99,
-   "EDGE": 14,
-   "OUT": 19
+   "IN": 85,
+   "EDGE": 13,
+   "OUT": 34
   },
   "inside_out_up": [
    {
-    "at": 6347037398230.238,
+    "at": 93566810791172.77,
     "lens": "U40:nu_osc_scale",
     "frm": "IN",
     "to": "EDGE"
    },
    {
-    "at": 7176122021519.863,
+    "at": 105810119565372.84,
     "lens": "U40:nu_osc_scale",
     "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 7788174131104.14,
+    "at": 114262985314944.56,
     "lens": "U40:nu_inverse",
     "frm": "IN",
     "to": "EDGE"
@@ -235,19 +235,19 @@
   ],
   "inside_out_down": [
    {
-    "at": 5709511132028.626,
+    "at": 84575795967232.58,
     "lens": "U40:nu_inverse",
     "frm": "IN",
     "to": "EDGE"
    },
    {
-    "at": 5709511132028.626,
+    "at": 84575795967232.58,
     "lens": "U40:nu_osc_scale",
     "frm": "IN",
     "to": "EDGE"
    },
    {
-    "at": 5285681814808.784,
+    "at": 78174732933951.94,
     "lens": "U40:nu_osc_scale",
     "frm": "EDGE",
     "to": "OUT"
@@ -255,19 +255,19 @@
   ],
   "outside_in_from_top": [
    {
-    "at": 7788174131104.14,
+    "at": 114262985314944.56,
     "lens": "U40:nu_inverse",
     "frm": "EDGE",
     "to": "IN"
    },
    {
-    "at": 7176122021519.863,
+    "at": 105810119565372.84,
     "lens": "U40:nu_osc_scale",
     "frm": "OUT",
     "to": "EDGE"
    },
    {
-    "at": 6347037398230.238,
+    "at": 93566810791172.77,
     "lens": "U40:nu_osc_scale",
     "frm": "EDGE",
     "to": "IN"
@@ -275,29 +275,29 @@
   ],
   "outside_in_from_bottom": [
    {
-    "at": 5285681814808.784,
+    "at": 78174732933951.94,
     "lens": "U40:nu_osc_scale",
     "frm": "OUT",
     "to": "EDGE"
    },
    {
-    "at": 5709511132028.626,
+    "at": 84575795967232.58,
     "lens": "U40:nu_inverse",
     "frm": "EDGE",
     "to": "IN"
    },
    {
-    "at": 5709511132028.626,
+    "at": 84575795967232.58,
     "lens": "U40:nu_osc_scale",
     "frm": "EDGE",
     "to": "IN"
    }
   ],
-  "best_score": 360,
+  "best_score": 596,
   "islands": [
    [
-    5741053999038.255,
-    6314652302096.563
+    85244047518151.12,
+    92850445263036.61
    ]
   ],
   "centre_on_best": true,
@@ -305,7 +305,7 @@
  },
  "knob_cpAD": {
   "centre": 1.0,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -314,7 +314,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -323,7 +323,7 @@
  },
  "knob_eps_up": {
   "centre": 0.0036814891416752844,
-  "centre_score": 404,
+  "centre_score": 660,
   "quiet": true,
   "islands": [
    [
@@ -332,7 +332,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 404,
+  "best_score": 660,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -341,7 +341,7 @@
  },
  "knob_eps_down": {
   "centre": 0.01877300613496933,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -350,7 +350,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -359,7 +359,7 @@
  },
  "knob_eps_lepton": {
   "centre": 0.058870373724566806,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -368,7 +368,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -376,8 +376,8 @@
   "n_points": 5
  },
  "knob_q_up": {
-  "centre": 1.0652821934277064,
-  "centre_score": 360,
+  "centre": 1.5743386861293154,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -386,7 +386,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -394,8 +394,8 @@
   "n_points": 4
  },
  "knob_q_down": {
-  "centre": 0.6271341864077531,
-  "centre_score": 360,
+  "centre": 0.9268169665721182,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -404,7 +404,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -412,8 +412,8 @@
   "n_points": 5
  },
  "knob_q_lepton": {
-  "centre": 0.7368226346062797,
-  "centre_score": 360,
+  "centre": 1.0889212132082007,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -422,16 +422,16 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 4
  },
  "knob_MN2": {
   "centre": 10000000000000.0,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -440,7 +440,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -449,7 +449,7 @@
  },
  "knob_btau": {
   "centre": 1.7320508075688772,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -458,7 +458,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -467,7 +467,7 @@
  },
  "knob_ckm12": {
   "centre": 0.10954451150103323,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -476,7 +476,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -485,7 +485,7 @@
  },
  "knob_ckm23": {
   "centre": 0.03,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -494,7 +494,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -503,7 +503,7 @@
  },
  "knob_ckm13": {
   "centre": 0.00223606797749979,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -512,7 +512,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -521,7 +521,7 @@
  },
  "knob_ckmd": {
   "centre": 0.5567764362830022,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -530,7 +530,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -539,7 +539,7 @@
  },
  "knob_pmns12": {
   "centre": 0.47500000000000003,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -548,7 +548,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -557,7 +557,7 @@
  },
  "knob_pmns13": {
   "centre": 0.01414213562373095,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -566,7 +566,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -575,7 +575,7 @@
  },
  "knob_pmns23": {
   "centre": 0.5,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -584,7 +584,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -593,7 +593,7 @@
  },
  "knob_nuCP": {
   "centre": 18.947295321496416,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -602,7 +602,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -611,11 +611,11 @@
  },
  "knob_n_dark": {
   "centre": 0.0031622776601683794,
-  "centre_score": 356,
+  "centre_score": 612,
   "centre_counts": {
-   "IN": 100,
+   "IN": 84,
    "EDGE": 13,
-   "OUT": 19
+   "OUT": 35
   },
   "inside_out_up": [
    {
@@ -661,7 +661,7 @@
     "to": "IN"
    }
   ],
-  "best_score": 356,
+  "best_score": 612,
   "islands": [
    [
     0.0019456400615886354,
@@ -673,11 +673,11 @@
  },
  "knob_Li7": {
   "centre": 5.5,
-  "centre_score": 344,
+  "centre_score": 600,
   "centre_counts": {
-   "IN": 100,
+   "IN": 84,
    "EDGE": 14,
-   "OUT": 18
+   "OUT": 34
   },
   "inside_out_up": [
    {
@@ -735,7 +735,7 @@
     "to": "IN"
    }
   ],
-  "best_score": 344,
+  "best_score": 600,
   "islands": [
    [
     2.40625,
@@ -747,11 +747,11 @@
  },
  "knob_OmegaL": {
   "centre": 0.7,
-  "centre_score": 360,
+  "centre_score": 616,
   "centre_counts": {
-   "IN": 99,
+   "IN": 83,
    "EDGE": 14,
-   "OUT": 19
+   "OUT": 35
   },
   "inside_out_up": [
    {
@@ -809,7 +809,7 @@
     "to": "EDGE"
    }
   ],
-  "best_score": 356,
+  "best_score": 612,
   "islands": [
    [
     0.671875,
@@ -821,11 +821,11 @@
  },
  "knob_S8": {
   "centre": 0.017320508075688773,
-  "centre_score": 348,
+  "centre_score": 604,
   "centre_counts": {
-   "IN": 99,
+   "IN": 83,
    "EDGE": 15,
-   "OUT": 18
+   "OUT": 34
   },
   "inside_out_up": [
    {
@@ -907,7 +907,7 @@
     "to": "EDGE"
    }
   ],
-  "best_score": 344,
+  "best_score": 600,
   "islands": [
    [
     0.022883044946284375,
@@ -919,11 +919,11 @@
  },
  "knob_beta": {
   "centre": 0.1,
-  "centre_score": 372,
+  "centre_score": 628,
   "centre_counts": {
-   "IN": 99,
+   "IN": 83,
    "EDGE": 13,
-   "OUT": 20
+   "OUT": 36
   },
   "inside_out_up": [
    {
@@ -979,7 +979,7 @@
    }
   ],
   "outside_in_from_bottom": [],
-  "best_score": 356,
+  "best_score": 612,
   "islands": [
    [
     0.16548170999431816,
@@ -991,7 +991,7 @@
  },
  "knob_W0flux": {
   "centre": 0.75,
-  "centre_score": 356,
+  "centre_score": 612,
   "quiet": true,
   "islands": [
    [
@@ -1000,7 +1000,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 356,
+  "best_score": 612,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -1009,7 +1009,7 @@
  },
  "knob_NO3": {
   "centre": 5.656854249492381,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -1018,7 +1018,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -1027,7 +1027,7 @@
  },
  "knob_EWSB": {
   "centre": 1e-06,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -1036,7 +1036,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -1045,7 +1045,7 @@
  },
  "knob_M1": {
   "centre": 31622776601.683792,
-  "centre_score": 372,
+  "centre_score": 628,
   "quiet": true,
   "islands": [
    [
@@ -1054,7 +1054,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 372,
+  "best_score": 628,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -1063,49 +1063,47 @@
  },
  "knob_hid": {
   "centre": 1.0,
-  "centre_score": 360,
+  "centre_score": 616,
   "centre_counts": {
-   "IN": 99,
+   "IN": 83,
    "EDGE": 14,
-   "OUT": 19
+   "OUT": 35
   },
-  "inside_out_up": [
-   {
-    "at": 3.277139,
-    "lens": "U22:hidden_EFT",
-    "frm": "EDGE",
-    "to": "OUT"
-   }
-  ],
+  "inside_out_up": [],
   "inside_out_down": [
    {
-    "at": 0.505943,
+    "at": 0.299211,
+    "lens": "U22:hidden_EFT",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.046451,
     "lens": "U22:hidden_EFT",
     "frm": "EDGE",
     "to": "IN"
    }
   ],
-  "outside_in_from_top": [
-   {
-    "at": 3.277139,
-    "lens": "U22:hidden_EFT",
-    "frm": "OUT",
-    "to": "EDGE"
-   }
-  ],
+  "outside_in_from_top": [],
   "outside_in_from_bottom": [
    {
-    "at": 0.505943,
+    "at": 0.046451,
     "lens": "U22:hidden_EFT",
     "frm": "IN",
     "to": "EDGE"
+   },
+   {
+    "at": 0.299211,
+    "lens": "U22:hidden_EFT",
+    "frm": "EDGE",
+    "to": "OUT"
    }
   ],
-  "best_score": 356,
+  "best_score": 600,
   "islands": [
    [
     0.001,
-    0.5025414343690855
+    0.04613839682733214
    ]
   ],
   "centre_on_best": false,
@@ -1113,11 +1111,11 @@
  },
  "knob_w0": {
   "centre": -0.9500000000000001,
-  "centre_score": 356,
+  "centre_score": 612,
   "centre_counts": {
-   "IN": 100,
+   "IN": 84,
    "EDGE": 13,
-   "OUT": 19
+   "OUT": 35
   },
   "inside_out_up": [
    {
@@ -1319,7 +1317,7 @@
     "to": "OUT"
    }
   ],
-  "best_score": 312,
+  "best_score": 568,
   "islands": [
    [
     -1.1023437500000002,
@@ -1331,7 +1329,7 @@
  },
  "knob_wa": {
   "centre": -1.0,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -1340,7 +1338,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -1349,11 +1347,11 @@
  },
  "knob_dark_sign": {
   "centre": 0.0,
-  "centre_score": 360,
+  "centre_score": 616,
   "centre_counts": {
-   "IN": 99,
+   "IN": 83,
    "EDGE": 14,
-   "OUT": 19
+   "OUT": 35
   },
   "inside_out_up": [],
   "inside_out_down": [
@@ -1433,7 +1431,7 @@
     "to": "IN"
    }
   ],
-  "best_score": 360,
+  "best_score": 616,
   "islands": [
    [
     0.0,
@@ -1445,11 +1443,11 @@
  },
  "knob_zGM": {
   "centre": 1.7320508075688772,
-  "centre_score": 360,
+  "centre_score": 616,
   "centre_counts": {
-   "IN": 99,
+   "IN": 83,
    "EDGE": 14,
-   "OUT": 19
+   "OUT": 35
   },
   "inside_out_up": [
    {
@@ -1459,55 +1457,19 @@
     "to": "EDGE"
    },
    {
-    "at": 3.142903,
-    "lens": "U48:extra_radiation",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
     "at": 4.077155,
     "lens": "U60:moduli_axionDR",
     "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 4.306775,
-    "lens": "U48:extra_radiation",
-    "frm": "EDGE",
-    "to": null
-   },
-   {
-    "at": 4.306775,
-    "lens": "U4:dNeff",
-    "frm": null,
     "to": "IN"
    }
   ],
   "inside_out_down": [],
   "outside_in_from_top": [
    {
-    "at": 4.306775,
-    "lens": "U48:extra_radiation",
-    "frm": null,
-    "to": "EDGE"
-   },
-   {
-    "at": 4.306775,
-    "lens": "U4:dNeff",
-    "frm": "IN",
-    "to": null
-   },
-   {
     "at": 4.077155,
     "lens": "U60:moduli_axionDR",
     "frm": "IN",
     "to": "EDGE"
-   },
-   {
-    "at": 3.142903,
-    "lens": "U48:extra_radiation",
-    "frm": "EDGE",
-    "to": "OUT"
    },
    {
     "at": 3.016371,
@@ -1517,23 +1479,23 @@
    }
   ],
   "outside_in_from_bottom": [],
-  "best_score": 328,
+  "best_score": 600,
   "islands": [
    [
-    4.3363721743569785,
+    4.105173989897367,
     10.0
    ]
   ],
   "centre_on_best": false,
-  "n_points": 33
+  "n_points": 28
  },
  "knob_zD": {
   "centre": 0.03162277660168379,
-  "centre_score": 344,
+  "centre_score": 600,
   "centre_counts": {
-   "IN": 100,
+   "IN": 84,
    "EDGE": 14,
-   "OUT": 18
+   "OUT": 34
   },
   "inside_out_up": [
    {
@@ -1565,7 +1527,7 @@
    }
   ],
   "outside_in_from_bottom": [],
-  "best_score": 344,
+  "best_score": 600,
   "islands": [
    [
     0.001,
@@ -1577,11 +1539,11 @@
  },
  "knob_B": {
   "centre": 1e-14,
-  "centre_score": 344,
+  "centre_score": 600,
   "centre_counts": {
-   "IN": 100,
+   "IN": 84,
    "EDGE": 14,
-   "OUT": 18
+   "OUT": 34
   },
   "inside_out_up": [
    {
@@ -1627,7 +1589,7 @@
     "to": "IN"
    }
   ],
-  "best_score": 344,
+  "best_score": 600,
   "islands": [
    [
     7.104974114426787e-16,
@@ -1639,11 +1601,11 @@
  },
  "knob_mgD": {
   "centre": 3.1622776601683794e-11,
-  "centre_score": 344,
+  "centre_score": 600,
   "centre_counts": {
-   "IN": 100,
+   "IN": 84,
    "EDGE": 14,
-   "OUT": 18
+   "OUT": 34
   },
   "inside_out_up": [],
   "inside_out_down": [
@@ -1663,10 +1625,10 @@
     "to": "IN"
    }
   ],
-  "best_score": 344,
+  "best_score": 600,
   "islands": [
    [
-    5.031067640337623e-17,
+    9.42152258957509e-20,
     0.10000000000000002
    ]
   ],
@@ -1675,7 +1637,7 @@
  },
  "mu_ratio": {
   "centre": 1.0898,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -1684,7 +1646,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -1693,7 +1655,7 @@
  },
  "N_star": {
   "centre": 55.0,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -1702,7 +1664,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -1711,7 +1673,7 @@
  },
  "tanb_in": {
   "centre": 1.0,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -1720,7 +1682,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -1729,7 +1691,7 @@
  },
  "dD_nu": {
   "centre": 1.0,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -1738,7 +1700,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -1747,7 +1709,7 @@
  },
  "xi_D": {
   "centre": 0.2,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -1756,7 +1718,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -1765,7 +1727,7 @@
  },
  "eps_D": {
   "centre": 1e-12,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -1774,7 +1736,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -1783,7 +1745,7 @@
  },
  "lamHD": {
   "centre": 1e-06,
-  "centre_score": 360,
+  "centre_score": 616,
   "quiet": true,
   "islands": [
    [
@@ -1792,7 +1754,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 360,
+  "best_score": 616,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -1801,11 +1763,11 @@
  },
  "theta2_D": {
   "centre": 1e-20,
-  "centre_score": 360,
+  "centre_score": 616,
   "centre_counts": {
-   "IN": 99,
+   "IN": 83,
    "EDGE": 14,
-   "OUT": 19
+   "OUT": 35
   },
   "inside_out_up": [
    {
@@ -1825,7 +1787,7 @@
    }
   ],
   "outside_in_from_bottom": [],
-  "best_score": 360,
+  "best_score": 616,
   "islands": [
    [
     1e-25,
@@ -1837,19 +1799,13 @@
  },
  "r": {
   "centre": 4.869675251658631e-06,
-  "centre_score": 360,
+  "centre_score": 616,
   "centre_counts": {
-   "IN": 99,
+   "IN": 83,
    "EDGE": 14,
-   "OUT": 19
+   "OUT": 35
   },
   "inside_out_up": [
-   {
-    "at": 1.1e-05,
-    "lens": "U39:lvs_barrier",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
    {
     "at": 0.000108,
     "lens": "U28:monopoles",
@@ -1869,26 +1825,19 @@
     "to": "EDGE"
    },
    {
+    "at": 0.00015,
+    "lens": "U39:susy_inflation",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
     "at": 0.000973,
     "lens": "U28:monopoles",
     "frm": "EDGE",
     "to": "OUT"
    }
   ],
-  "inside_out_down": [
-   {
-    "at": 0.0,
-    "lens": "U60:moduli_last",
-    "frm": "IN",
-    "to": "OUT"
-   },
-   {
-    "at": 0.0,
-    "lens": "U39:lvs_barrier",
-    "frm": "EDGE",
-    "to": "IN"
-   }
-  ],
+  "inside_out_down": [],
   "outside_in_from_top": [
    {
     "at": 0.000973,
@@ -1897,6 +1846,12 @@
     "to": "EDGE"
    },
    {
+    "at": 0.00015,
+    "lens": "U39:susy_inflation",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
     "at": 0.000108,
     "lens": "U28:monopoles",
     "frm": "EDGE",
@@ -1913,181 +1868,84 @@
     "lens": "U40:mono_r",
     "frm": "EDGE",
     "to": "IN"
-   },
-   {
-    "at": 1.1e-05,
-    "lens": "U39:lvs_barrier",
-    "frm": "OUT",
-    "to": "EDGE"
    }
   ],
-  "outside_in_from_bottom": [
-   {
-    "at": 0.0,
-    "lens": "U39:lvs_barrier",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.0,
-    "lens": "U60:moduli_last",
-    "frm": "OUT",
-    "to": "IN"
-   }
-  ],
-  "best_score": 360,
+  "outside_in_from_bottom": [],
+  "best_score": 616,
   "islands": [
    [
-    2.414418221256639e-07,
-    1.0864528899363457e-05
+    1e-07,
+    0.00010746078283213174
    ]
   ],
   "centre_on_best": true,
-  "n_points": 45
+  "n_points": 34
  },
  "W0": {
   "centre": 10.026646925176768,
-  "centre_score": 360,
+  "centre_score": 616,
   "centre_counts": {
-   "IN": 99,
+   "IN": 83,
    "EDGE": 14,
-   "OUT": 19
+   "OUT": 35
   },
   "inside_out_up": [
    {
-    "at": 11.418472,
-    "lens": "U40:nu_inverse",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 11.418472,
-    "lens": "U40:nu_osc_scale",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 12.764261,
+    "at": 25.687244,
     "lens": "U65:blowup_ns",
     "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 13.247225,
+    "at": 27.361588,
     "lens": "U65:blowup_ns",
     "frm": "OUT",
     "to": "EDGE"
    },
    {
-    "at": 13.41224,
-    "lens": "U40:nu_osc_scale",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 35.245837,
-    "lens": "U39:lvs_barrier",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 36.585023,
-    "lens": "U38:soft_scale",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 36.585023,
+    "at": 29.515479,
     "lens": "U65:blowup_ns",
     "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 37.273577,
-    "lens": "U13:stability",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 37.273577,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 44.872894,
-    "lens": "U60:moduli_last",
-    "frm": "IN",
-    "to": "OUT"
-   },
-   {
-    "at": 67.383978,
-    "lens": "U12h:higgs_tanb",
-    "frm": "IN",
-    "to": "OUT"
-   },
-   {
-    "at": 68.445972,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 69.524704,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 93.577825,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 98.072378,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 98.072378,
+    "at": 29.515479,
     "lens": "U9w:window",
     "frm": "IN",
     "to": "OUT"
    },
    {
-    "at": 147.271689,
-    "lens": "U45:LVS_closure",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 147.271689,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 149.592741,
+    "at": 29.890598,
     "lens": "U65:blowup_ns",
     "frm": "OUT",
     "to": "EDGE"
    },
    {
-    "at": 161.758378,
-    "lens": "U38:soft_scale",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 174.913385,
+    "at": 40.159849,
     "lens": "U65:blowup_ns",
     "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 183.314493,
+    "at": 40.854187,
+    "lens": "U45:LVS_closure",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 40.854187,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 50.063689,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 118.315525,
     "lens": "U65:blowup_ns",
     "frm": "OUT",
     "to": "EDGE"
@@ -2095,238 +1953,154 @@
   ],
   "inside_out_down": [
    {
-    "at": 9.333169,
-    "lens": "U40:nu_osc_scale",
+    "at": 5.695591,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 5.435114,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 4.180629,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 4.116591,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 4.053533,
+    "lens": "U45:LVS_closure",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 4.053533,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 3.870098,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 1.790548,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 1.762767,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 1.735416,
+    "lens": "U13:stability",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 1.735416,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 1.70849,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.988368,
+    "lens": "U39:lvs_barrier",
     "frm": "IN",
     "to": "EDGE"
    },
    {
-    "at": 7.666066,
+    "at": 0.988368,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.943072,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.291878,
+    "lens": "U38:soft_scale",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.291878,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.278501,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.269926,
+    "lens": "U22:hidden_EFT",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.213489,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.210177,
     "lens": "U39:lvs_barrier",
     "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 7.201244,
-    "lens": "U40:nu_osc_scale",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 7.089511,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 6.979512,
+    "at": 0.210177,
     "lens": "U65:blowup_ns",
     "frm": "OUT",
     "to": "EDGE"
    },
    {
-    "at": 6.158785,
-    "lens": "U40:nu_inverse",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 3.473716,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 3.331482,
-    "lens": "U65:blowup_ns",
+    "at": 0.206916,
+    "lens": "U60:moduli_last",
     "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 3.143918,
-    "lens": "U19:Yp19",
-    "frm": null,
-    "to": "EDGE"
-   },
-   {
-    "at": 3.143918,
-    "lens": "U4:Yp",
-    "frm": "IN",
-    "to": null
-   },
-   {
-    "at": 2.60601,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 2.565576,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 2.194181,
-    "lens": "U24:Neff",
-    "frm": null,
-    "to": "OUT"
-   },
-   {
-    "at": 2.194181,
-    "lens": "U48:extra_radiation",
-    "frm": "OUT",
-    "to": null
-   },
-   {
-    "at": 2.194181,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 2.160136,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.936165,
-    "lens": "U19:Yp19",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 1.630191,
-    "lens": "U36:matter_asymmetry",
-    "frm": null,
-    "to": "EDGE"
-   },
-   {
-    "at": 1.630191,
-    "lens": "U41:leptogenesis",
-    "frm": "EDGE",
-    "to": null
-   },
-   {
-    "at": 1.484195,
-    "lens": "U45:LVS_closure",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.330308,
-    "lens": "U22:hidden_EFT",
-    "frm": "EDGE",
     "to": "IN"
    },
    {
-    "at": 1.309667,
+    "at": 0.206916,
     "lens": "U65:blowup_ns",
     "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 1.289347,
+    "at": 0.203705,
     "lens": "U65:blowup_ns",
     "frm": "OUT",
     "to": "EDGE"
-   },
-   {
-    "at": 0.794037,
-    "lens": "U19:DH19",
-    "frm": null,
-    "to": "EDGE"
-   },
-   {
-    "at": 0.794037,
-    "lens": "U4:DH",
-    "frm": "IN",
-    "to": null
-   },
-   {
-    "at": 0.658182,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.64797,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.637916,
-    "lens": "U19:DH19",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.554169,
-    "lens": "U65:blowup_cobe",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.554169,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.545571,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.44521,
-    "lens": "U57:cores_ions",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.330774,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.325641,
-    "lens": "U57:cores_ions",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.325641,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.320589,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.315615,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.296478,
-    "lens": "U65:blowup_cobe",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.146685,
-    "lens": "U45:LVS_closure",
-    "frm": "EDGE",
-    "to": "OUT"
    },
    {
     "at": 0.137791,
@@ -2335,10 +2109,10 @@
     "to": "OUT"
    },
    {
-    "at": 0.119701,
-    "lens": "U57:cores_ions",
-    "frm": "IN",
-    "to": "EDGE"
+    "at": 0.125451,
+    "lens": "U12h:higgs_tanb",
+    "frm": "OUT",
+    "to": "IN"
    },
    {
     "at": 0.114216,
@@ -2347,179 +2121,77 @@
     "to": "OUT"
    },
    {
-    "at": 0.112444,
+    "at": 0.108981,
     "lens": "U65:blowup_ns",
     "frm": "OUT",
     "to": "EDGE"
-   },
-   {
-    "at": 0.103987,
-    "lens": "U36:asymmetry_tuning",
-    "frm": null,
-    "to": "IN"
-   },
-   {
-    "at": 0.103987,
-    "lens": "U36:matter_asymmetry",
-    "frm": "EDGE",
-    "to": null
    }
   ],
   "outside_in_from_top": [
    {
-    "at": 183.314493,
+    "at": 118.315525,
     "lens": "U65:blowup_ns",
     "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 174.913385,
+    "at": 50.063689,
     "lens": "U65:blowup_ns",
     "frm": "OUT",
     "to": "EDGE"
    },
    {
-    "at": 161.758378,
-    "lens": "U38:soft_scale",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 149.592741,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 147.271689,
+    "at": 40.854187,
     "lens": "U45:LVS_closure",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 147.271689,
-    "lens": "U65:blowup_ns",
     "frm": "OUT",
     "to": "EDGE"
    },
    {
-    "at": 98.072378,
+    "at": 40.854187,
     "lens": "U65:blowup_ns",
     "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 98.072378,
+    "at": 40.159849,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 29.890598,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 29.515479,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 29.515479,
     "lens": "U9w:window",
     "frm": "OUT",
     "to": "IN"
    },
    {
-    "at": 93.577825,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 69.524704,
+    "at": 27.361588,
     "lens": "U65:blowup_ns",
     "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 68.445972,
+    "at": 25.687244,
     "lens": "U65:blowup_ns",
     "frm": "OUT",
     "to": "EDGE"
-   },
-   {
-    "at": 67.383978,
-    "lens": "U12h:higgs_tanb",
-    "frm": "OUT",
-    "to": "IN"
-   },
-   {
-    "at": 44.872894,
-    "lens": "U60:moduli_last",
-    "frm": "OUT",
-    "to": "IN"
-   },
-   {
-    "at": 37.273577,
-    "lens": "U13:stability",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 37.273577,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 36.585023,
-    "lens": "U38:soft_scale",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 36.585023,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 35.245837,
-    "lens": "U39:lvs_barrier",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 13.41224,
-    "lens": "U40:nu_osc_scale",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 13.247225,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 12.764261,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 11.418472,
-    "lens": "U40:nu_inverse",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 11.418472,
-    "lens": "U40:nu_osc_scale",
-    "frm": "EDGE",
-    "to": "IN"
    }
   ],
   "outside_in_from_bottom": [
    {
-    "at": 0.103987,
-    "lens": "U36:asymmetry_tuning",
-    "frm": "IN",
-    "to": null
-   },
-   {
-    "at": 0.103987,
-    "lens": "U36:matter_asymmetry",
-    "frm": null,
-    "to": "EDGE"
-   },
-   {
-    "at": 0.112444,
+    "at": 0.108981,
     "lens": "U65:blowup_ns",
     "frm": "EDGE",
     "to": "OUT"
@@ -2531,10 +2203,10 @@
     "to": "EDGE"
    },
    {
-    "at": 0.119701,
-    "lens": "U57:cores_ions",
-    "frm": "EDGE",
-    "to": "IN"
+    "at": 0.125451,
+    "lens": "U12h:higgs_tanb",
+    "frm": "IN",
+    "to": "OUT"
    },
    {
     "at": 0.137791,
@@ -2543,865 +2215,653 @@
     "to": "IN"
    },
    {
-    "at": 0.146685,
-    "lens": "U45:LVS_closure",
-    "frm": "OUT",
-    "to": "EDGE"
+    "at": 0.203705,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
    },
    {
-    "at": 0.296478,
-    "lens": "U65:blowup_cobe",
+    "at": 0.206916,
+    "lens": "U60:moduli_last",
     "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.315615,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 0.320589,
+    "at": 0.206916,
     "lens": "U65:blowup_ns",
     "frm": "OUT",
     "to": "EDGE"
    },
    {
-    "at": 0.325641,
-    "lens": "U57:cores_ions",
-    "frm": "IN",
+    "at": 0.210177,
+    "lens": "U39:lvs_barrier",
+    "frm": "OUT",
     "to": "EDGE"
    },
    {
-    "at": 0.325641,
+    "at": 0.210177,
     "lens": "U65:blowup_ns",
     "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 0.330774,
+    "at": 0.213489,
     "lens": "U65:blowup_ns",
     "frm": "OUT",
     "to": "EDGE"
    },
    {
-    "at": 0.44521,
-    "lens": "U57:cores_ions",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.545571,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.554169,
-    "lens": "U65:blowup_cobe",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.554169,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.637916,
-    "lens": "U19:DH19",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.64797,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.658182,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.794037,
-    "lens": "U19:DH19",
-    "frm": "EDGE",
-    "to": null
-   },
-   {
-    "at": 0.794037,
-    "lens": "U4:DH",
-    "frm": null,
-    "to": "IN"
-   },
-   {
-    "at": 1.289347,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 1.309667,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.330308,
+    "at": 0.269926,
     "lens": "U22:hidden_EFT",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.484195,
-    "lens": "U45:LVS_closure",
     "frm": "EDGE",
-    "to": "IN"
+    "to": "OUT"
    },
    {
-    "at": 1.630191,
-    "lens": "U36:matter_asymmetry",
-    "frm": "EDGE",
-    "to": null
-   },
-   {
-    "at": 1.630191,
-    "lens": "U41:leptogenesis",
-    "frm": null,
-    "to": "EDGE"
-   },
-   {
-    "at": 1.936165,
-    "lens": "U19:Yp19",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 2.160136,
+    "at": 0.278501,
     "lens": "U65:blowup_ns",
     "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 2.194181,
-    "lens": "U24:Neff",
-    "frm": "OUT",
-    "to": null
-   },
-   {
-    "at": 2.194181,
-    "lens": "U48:extra_radiation",
-    "frm": null,
-    "to": "OUT"
-   },
-   {
-    "at": 2.194181,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 2.565576,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 2.60601,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 3.143918,
-    "lens": "U19:Yp19",
-    "frm": "EDGE",
-    "to": null
-   },
-   {
-    "at": 3.143918,
-    "lens": "U4:Yp",
-    "frm": null,
-    "to": "IN"
-   },
-   {
-    "at": 3.331482,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 3.473716,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 6.158785,
-    "lens": "U40:nu_inverse",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 6.979512,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 7.089511,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 7.201244,
-    "lens": "U40:nu_osc_scale",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 7.666066,
-    "lens": "U39:lvs_barrier",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 9.333169,
-    "lens": "U40:nu_osc_scale",
-    "frm": "EDGE",
-    "to": "IN"
-   }
-  ],
-  "best_score": 360,
-  "islands": [
-   [
-    9.394179125028021,
-    11.348012461127967
-   ]
-  ],
-  "centre_on_best": true,
-  "n_points": 173
- },
- "g_s": {
-  "centre": 0.12006688592959408,
-  "centre_score": 360,
-  "centre_counts": {
-   "IN": 99,
-   "EDGE": 14,
-   "OUT": 19
-  },
-  "inside_out_up": [
-   {
-    "at": 0.146927,
-    "lens": "U45:LVS_closure",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.155273,
-    "lens": "U40:nu_inverse",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.155273,
-    "lens": "U40:nu_osc_scale",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.168164,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.189648,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.193945,
-    "lens": "U45:LVS_closure",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.198242,
-    "lens": "U45:small_cycle_control",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.21543,
-    "lens": "U40:nu_osc_scale",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.288559,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.309961,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.494727,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.499023,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   }
-  ],
-  "inside_out_down": [
-   {
-    "at": 0.119408,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.103711,
-    "lens": "U40:nu_osc_scale",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.103711,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.095117,
-    "lens": "U45:LVS_closure",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.086523,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.082227,
-    "lens": "U45:LVS_closure",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.082227,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.069336,
-    "lens": "U39:lvs_barrier",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.060742,
-    "lens": "U40:nu_osc_scale",
-    "frm": "EDGE",
-    "to": "OUT"
-   }
-  ],
-  "outside_in_from_top": [
-   {
-    "at": 0.499023,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.494727,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.309961,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.288559,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.21543,
-    "lens": "U40:nu_osc_scale",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.198242,
-    "lens": "U45:small_cycle_control",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.193945,
-    "lens": "U45:LVS_closure",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.189648,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.168164,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.155273,
-    "lens": "U40:nu_inverse",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.155273,
-    "lens": "U40:nu_osc_scale",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.146927,
-    "lens": "U45:LVS_closure",
-    "frm": "EDGE",
-    "to": "IN"
-   }
-  ],
-  "outside_in_from_bottom": [
-   {
-    "at": 0.060742,
-    "lens": "U40:nu_osc_scale",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.069336,
-    "lens": "U39:lvs_barrier",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.082227,
-    "lens": "U45:LVS_closure",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.082227,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.086523,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.095117,
-    "lens": "U45:LVS_closure",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.103711,
-    "lens": "U40:nu_osc_scale",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.103711,
-    "lens": "U65:blowup_ns",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.119408,
-    "lens": "U65:blowup_ns",
-    "frm": "OUT",
-    "to": "EDGE"
-   }
-  ],
-  "best_score": 360,
-  "islands": [
-   [
-    0.12006688592959408,
-    0.14486047148239853
-   ]
-  ],
-  "centre_on_best": true,
-  "n_points": 56
- },
- "p": {
-  "centre": 0.75,
-  "centre_score": 360,
-  "centre_counts": {
-   "IN": 99,
-   "EDGE": 14,
-   "OUT": 19
-  },
-  "inside_out_up": [
-   {
-    "at": 0.753906,
-    "lens": "U39:r_prediction",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.033203,
-    "lens": "U57:cores_ions",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.056641,
-    "lens": "U57:cores_ions",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 1.144531,
-    "lens": "U57:cores_ions",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.185547,
-    "lens": "U57:cores_ions",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 1.455078,
-    "lens": "U57:cores",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.478516,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 1.572266,
-    "lens": "U57:cores",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.607422,
-    "lens": "U48:self_interaction",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.607422,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 1.642578,
-    "lens": "U57:cluster",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.654297,
-    "lens": "U13w0:wino0",
-    "frm": "IN",
-    "to": "OUT"
-   },
-   {
-    "at": 1.654297,
-    "lens": "U57:cluster",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 1.666016,
-    "lens": "U57:plasma",
-    "frm": "OUT",
-    "to": null
-   },
-   {
-    "at": 1.677734,
-    "lens": "U48:self_interaction",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 1.853516,
-    "lens": "U64:portal_higgs",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.935547,
-    "lens": "U43:muon_mu_e_gamma",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.947266,
-    "lens": "U43:electron_EDM",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.947266,
-    "lens": "U43:muon_mu_e_gamma",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 1.970703,
-    "lens": "U43:electron_EDM",
-    "frm": "EDGE",
-    "to": "OUT"
-   }
-  ],
-  "inside_out_down": [
-   {
-    "at": 0.634766,
-    "lens": "U13:stability",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.634766,
-    "lens": "U38:soft_scale",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.576172,
-    "lens": "U12h:higgs_tanb",
-    "frm": "IN",
-    "to": "OUT"
-   },
-   {
-    "at": 0.541016,
-    "lens": "U36:matter_asymmetry",
-    "frm": null,
-    "to": "EDGE"
-   },
-   {
-    "at": 0.541016,
-    "lens": "U41:leptogenesis",
-    "frm": "EDGE",
-    "to": null
-   }
-  ],
-  "outside_in_from_top": [
-   {
-    "at": 1.970703,
-    "lens": "U43:electron_EDM",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.947266,
-    "lens": "U43:electron_EDM",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 1.947266,
-    "lens": "U43:muon_mu_e_gamma",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.935547,
-    "lens": "U43:muon_mu_e_gamma",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 1.853516,
-    "lens": "U64:portal_higgs",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 1.677734,
-    "lens": "U48:self_interaction",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.666016,
-    "lens": "U57:plasma",
-    "frm": null,
-    "to": "OUT"
-   },
-   {
-    "at": 1.654297,
-    "lens": "U13w0:wino0",
-    "frm": "OUT",
-    "to": "IN"
-   },
-   {
-    "at": 1.654297,
-    "lens": "U57:cluster",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.642578,
-    "lens": "U57:cluster",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 1.607422,
-    "lens": "U48:self_interaction",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 1.607422,
-    "lens": "U57:cores",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.572266,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 1.478516,
-    "lens": "U57:cores",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.455078,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 1.185547,
-    "lens": "U57:cores_ions",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.144531,
-    "lens": "U57:cores_ions",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 1.056641,
-    "lens": "U57:cores_ions",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.033203,
-    "lens": "U57:cores_ions",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.753906,
-    "lens": "U39:r_prediction",
-    "frm": "EDGE",
-    "to": "IN"
-   }
-  ],
-  "outside_in_from_bottom": [
-   {
-    "at": 0.541016,
-    "lens": "U36:matter_asymmetry",
-    "frm": "EDGE",
-    "to": null
-   },
-   {
-    "at": 0.541016,
-    "lens": "U41:leptogenesis",
-    "frm": null,
-    "to": "EDGE"
-   },
-   {
-    "at": 0.576172,
-    "lens": "U12h:higgs_tanb",
-    "frm": "OUT",
-    "to": "IN"
-   },
-   {
-    "at": 0.634766,
-    "lens": "U13:stability",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.634766,
+    "at": 0.291878,
     "lens": "U38:soft_scale",
     "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.291878,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.943072,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.988368,
+    "lens": "U39:lvs_barrier",
+    "frm": "EDGE",
     "to": "IN"
+   },
+   {
+    "at": 0.988368,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 1.70849,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 1.735416,
+    "lens": "U13:stability",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 1.735416,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 1.762767,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 1.790548,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 3.870098,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 4.053533,
+    "lens": "U45:LVS_closure",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 4.053533,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 4.116591,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 4.180629,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 5.435114,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 5.695591,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
    }
   ],
-  "best_score": 348,
+  "best_score": 576,
   "islands": [
    [
-    1.0625,
-    1.140625
+    0.1,
+    0.10813250456942165
    ],
    [
-    1.484375,
-    1.56640625
+    0.11511217824267568,
+    0.12447368139822208
+   ],
+   [
+    0.13887251524228766,
+    0.20211863671831393
    ]
   ],
   "centre_on_best": false,
-  "n_points": 61
+  "n_points": 115
+ },
+ "g_s": {
+  "centre": 0.12006688592959408,
+  "centre_score": 616,
+  "centre_counts": {
+   "IN": 83,
+   "EDGE": 14,
+   "OUT": 35
+  },
+  "inside_out_up": [
+   {
+    "at": 0.130398,
+    "lens": "U45:LVS_closure",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 0.13453,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.138662,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.176758,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.198242,
+    "lens": "U45:small_cycle_control",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.202539,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.219727,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.224023,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.22832,
+    "lens": "U45:LVS_closure",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.348633,
+    "lens": "U45:LVS_closure",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.425977,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.43457,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.529102,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.533398,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   }
+  ],
+  "inside_out_down": [
+   {
+    "at": 0.112305,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.108008,
+    "lens": "U45:LVS_closure",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.108008,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.069336,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U48:extra_radiation",
+    "frm": null,
+    "to": "OUT"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:DH",
+    "frm": "OUT",
+    "to": "IN"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:Yp",
+    "frm": "OUT",
+    "to": "IN"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:alpha_drift",
+    "frm": "OUT",
+    "to": "IN"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:alpha_s",
+    "frm": "OUT",
+    "to": "IN"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:dNeff",
+    "frm": "OUT",
+    "to": null
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:delta_CP",
+    "frm": "OUT",
+    "to": "IN"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:m_bb",
+    "frm": "OUT",
+    "to": "IN"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:sum_mnu",
+    "frm": "OUT",
+    "to": "IN"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   }
+  ],
+  "outside_in_from_top": [
+   {
+    "at": 0.533398,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.529102,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.43457,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.425977,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.348633,
+    "lens": "U45:LVS_closure",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.22832,
+    "lens": "U45:LVS_closure",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 0.224023,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.219727,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.202539,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.198242,
+    "lens": "U45:small_cycle_control",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 0.176758,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.138662,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.13453,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.130398,
+    "lens": "U45:LVS_closure",
+    "frm": "IN",
+    "to": "EDGE"
+   }
+  ],
+  "outside_in_from_bottom": [
+   {
+    "at": 0.060742,
+    "lens": "U48:extra_radiation",
+    "frm": "OUT",
+    "to": null
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:DH",
+    "frm": "IN",
+    "to": "OUT"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:Yp",
+    "frm": "IN",
+    "to": "OUT"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:alpha_drift",
+    "frm": "IN",
+    "to": "OUT"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:alpha_s",
+    "frm": "IN",
+    "to": "OUT"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:dNeff",
+    "frm": null,
+    "to": "OUT"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:delta_CP",
+    "frm": "IN",
+    "to": "OUT"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:m_bb",
+    "frm": "IN",
+    "to": "OUT"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U4:sum_mnu",
+    "frm": "IN",
+    "to": "OUT"
+   },
+   {
+    "at": 0.060742,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.069336,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.108008,
+    "lens": "U45:LVS_closure",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.108008,
+    "lens": "U65:blowup_ns",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.112305,
+    "lens": "U65:blowup_ns",
+    "frm": "OUT",
+    "to": "EDGE"
+   }
+  ],
+  "best_score": 516,
+  "islands": [
+   [
+    0.05,
+    0.05859375000000001
+   ]
+  ],
+  "centre_on_best": false,
+  "n_points": 59
+ },
+ "p": {
+  "centre": 0.75,
+  "centre_score": 616,
+  "centre_counts": {
+   "IN": 83,
+   "EDGE": 14,
+   "OUT": 35
+  },
+  "inside_out_up": [
+   {
+    "at": 0.986328,
+    "lens": "U13:stability",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 1.113281,
+    "lens": "U39:r_prediction",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 1.337891,
+    "lens": "U12h:higgs_tanb",
+    "frm": "OUT",
+    "to": "IN"
+   },
+   {
+    "at": 1.408203,
+    "lens": "U13:stability",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 1.630859,
+    "lens": "U36:asymmetry_tuning",
+    "frm": null,
+    "to": "IN"
+   },
+   {
+    "at": 1.630859,
+    "lens": "U41:leptogenesis",
+    "frm": "EDGE",
+    "to": null
+   }
+  ],
+  "inside_out_down": [
+   {
+    "at": 0.517578,
+    "lens": "U39:susy_inflation",
+    "frm": "IN",
+    "to": "EDGE"
+   }
+  ],
+  "outside_in_from_top": [
+   {
+    "at": 1.630859,
+    "lens": "U36:asymmetry_tuning",
+    "frm": "IN",
+    "to": null
+   },
+   {
+    "at": 1.630859,
+    "lens": "U41:leptogenesis",
+    "frm": null,
+    "to": "EDGE"
+   },
+   {
+    "at": 1.408203,
+    "lens": "U13:stability",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 1.337891,
+    "lens": "U12h:higgs_tanb",
+    "frm": "IN",
+    "to": "OUT"
+   },
+   {
+    "at": 1.113281,
+    "lens": "U39:r_prediction",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 0.986328,
+    "lens": "U13:stability",
+    "frm": "EDGE",
+    "to": "OUT"
+   }
+  ],
+  "outside_in_from_bottom": [
+   {
+    "at": 0.517578,
+    "lens": "U39:susy_inflation",
+    "frm": "EDGE",
+    "to": "IN"
+   }
+  ],
+  "best_score": 584,
+  "islands": [
+   [
+    1.63671875,
+    2.0
+   ]
+  ],
+  "centre_on_best": false,
+  "n_points": 37
  },
  "thread_amp": {
   "centre": 0.0001,
-  "centre_score": 360,
+  "centre_score": 616,
   "centre_counts": {
-   "IN": 99,
+   "IN": 83,
    "EDGE": 14,
-   "OUT": 19
+   "OUT": 35
   },
   "inside_out_up": [
    {
@@ -3493,7 +2953,7 @@
    }
   ],
   "outside_in_from_bottom": [],
-  "best_score": 348,
+  "best_score": 604,
   "islands": [
    [
     0.008886999077514267,
@@ -3505,70 +2965,52 @@
  },
  "kappa_decay": {
   "centre": 1.0,
-  "centre_score": 360,
-  "centre_counts": {
-   "IN": 99,
-   "EDGE": 14,
-   "OUT": 19
-  },
-  "inside_out_up": [],
-  "inside_out_down": [
-   {
-    "at": 0.010966,
-    "lens": "U60:moduli_last",
-    "frm": "IN",
-    "to": "OUT"
-   }
-  ],
-  "outside_in_from_top": [],
-  "outside_in_from_bottom": [
-   {
-    "at": 0.010966,
-    "lens": "U60:moduli_last",
-    "frm": "OUT",
-    "to": "IN"
-   }
-  ],
-  "best_score": 360,
+  "centre_score": 616,
+  "quiet": true,
   "islands": [
    [
-    0.011039991779173976,
+    0.001,
     1000.0
    ]
   ],
   "centre_on_best": true,
-  "n_points": 25
+  "best_score": 616,
+  "inside_out_up": [],
+  "inside_out_down": [],
+  "outside_in_from_top": [],
+  "outside_in_from_bottom": [],
+  "n_points": 5
  },
  "dark_mismatch": {
   "centre": 1.0,
-  "centre_score": 360,
+  "centre_score": 616,
   "centre_counts": {
-   "IN": 99,
+   "IN": 83,
    "EDGE": 14,
-   "OUT": 19
+   "OUT": 35
   },
   "inside_out_up": [],
   "inside_out_down": [
    {
-    "at": 0.001948,
+    "at": 0.0,
     "lens": "U57:cores_ions",
     "frm": "OUT",
     "to": "EDGE"
    },
    {
-    "at": 0.001054,
+    "at": 0.0,
     "lens": "U57:cores_ions",
     "frm": "EDGE",
     "to": "IN"
    },
    {
-    "at": 0.000143,
+    "at": 0.0,
     "lens": "U57:cores_ions",
     "frm": "IN",
     "to": "EDGE"
    },
    {
-    "at": 6.9e-05,
+    "at": 0.0,
     "lens": "U57:cores_ions",
     "frm": "EDGE",
     "to": "OUT"
@@ -3602,96 +3044,12 @@
     "lens": "U48:self_interaction",
     "frm": "IN",
     "to": "EDGE"
-   },
-   {
-    "at": 0.0,
-    "lens": "U57:cluster",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.0,
-    "lens": "U57:cluster",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.0,
-    "lens": "U57:plasma",
-    "frm": "OUT",
-    "to": null
-   },
-   {
-    "at": 0.0,
-    "lens": "U48:self_interaction",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.0,
-    "lens": "U64:portal_higgs",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.0,
-    "lens": "U48:lensing_S8_DES",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.0,
-    "lens": "U48:lensing_S8_DES",
-    "frm": "EDGE",
-    "to": "IN"
    }
   ],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [
    {
     "at": 0.0,
-    "lens": "U48:lensing_S8_DES",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.0,
-    "lens": "U48:lensing_S8_DES",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.0,
-    "lens": "U64:portal_higgs",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.0,
-    "lens": "U48:self_interaction",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.0,
-    "lens": "U57:plasma",
-    "frm": null,
-    "to": "OUT"
-   },
-   {
-    "at": 0.0,
-    "lens": "U57:cluster",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.0,
-    "lens": "U57:cluster",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.0,
     "lens": "U48:self_interaction",
     "frm": "EDGE",
     "to": "IN"
@@ -3721,42 +3079,42 @@
     "to": "OUT"
    },
    {
-    "at": 6.9e-05,
+    "at": 0.0,
     "lens": "U57:cores_ions",
     "frm": "OUT",
     "to": "EDGE"
    },
    {
-    "at": 0.000143,
+    "at": 0.0,
     "lens": "U57:cores_ions",
     "frm": "EDGE",
     "to": "IN"
    },
    {
-    "at": 0.001054,
+    "at": 0.0,
     "lens": "U57:cores_ions",
     "frm": "IN",
     "to": "EDGE"
    },
    {
-    "at": 0.001948,
+    "at": 0.0,
     "lens": "U57:cores_ions",
     "frm": "EDGE",
     "to": "OUT"
    }
   ],
-  "best_score": 344,
+  "best_score": 600,
   "islands": [
    [
-    1.2133451960771674e-08,
-    8.816830667755708e-08
+    4.255065502465411e-14,
+    3.043676123956401e-13
    ],
    [
-    0.00014394716798722443,
-    0.0010459989534302536
+    5.048065716667471e-10,
+    3.6682010006268066e-09
    ]
   ],
   "centre_on_best": false,
-  "n_points": 113
+  "n_points": 73
  }
 }

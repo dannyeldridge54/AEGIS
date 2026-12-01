@@ -18,6 +18,16 @@
    "status": "UNCONTAINED"
   },
   {
+   "lens": "U22:hidden_EFT",
+   "light": "EDGE",
+   "contained_by": [],
+   "via_knob": [
+    "knob_hid"
+   ],
+   "kind": "derivation - the hidden sector scale (G61)",
+   "status": "held by a knob"
+  },
+  {
    "lens": "U24:Neff",
    "light": "OUT",
    "contained_by": [],
@@ -54,12 +64,10 @@
   {
    "lens": "U36:birefringence",
    "light": "EDGE",
-   "contained_by": [
-    "knob_beta"
-   ],
+   "contained_by": [],
    "via_knob": [],
    "kind": "mechanism - a rolling axion for the CMB twist",
-   "status": "contained"
+   "status": "UNCONTAINED"
   },
   {
    "lens": "U36:matter_asymmetry",
@@ -82,37 +90,34 @@
   {
    "lens": "U39:r_prediction",
    "light": "EDGE",
-   "contained_by": [],
+   "contained_by": [
+    "p"
+   ],
    "via_knob": [],
    "kind": "derivation - inflation tensor ratio from the string inflaton; blow-up branch gives r ~1e-12 (LiteBIRD-invisible) (C206/C227)",
-   "status": "UNCONTAINED"
+   "status": "contained"
   },
   {
    "lens": "U40:nu_inverse",
    "light": "EDGE",
-   "contained_by": [
-    "g_s"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_MN3",
     "knob_MN2"
    ],
    "kind": "derivation - the heavy neutrino partners (G49)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U40:nu_osc_scale",
    "light": "OUT",
-   "contained_by": [
-    "g_s",
-    "knob_MN3"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_MN3",
     "knob_MN2"
    ],
    "kind": "derivation - the heavy neutrino partners (G49)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U41:leptogenesis",
@@ -189,9 +194,7 @@
   {
    "lens": "U42:nu_split",
    "light": "OUT",
-   "contained_by": [
-    "knob_MN2"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_eps_up",
     "knob_q_up",
@@ -199,7 +202,7 @@
     "knob_pmns12"
    ],
    "kind": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U42:up_masses",
@@ -253,13 +256,16 @@
   {
    "lens": "U48:extra_radiation",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_branch",
+    "knob_zGM"
+   ],
    "via_knob": [
     "knob_zGM",
     "knob_branch"
    ],
    "kind": "derivation - z (G63)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U48:lensing_S8_DES",
@@ -297,7 +303,7 @@
   },
   {
    "lens": "U53:a2_a3_meet",
-   "light": "EDGE",
+   "light": "OUT",
    "contained_by": [],
    "via_knob": [
     "knob_tauY"
@@ -318,6 +324,18 @@
   {
    "lens": "U53:sin2w",
    "light": "OUT",
+   "contained_by": [
+    "W0"
+   ],
+   "via_knob": [
+    "knob_tauY"
+   ],
+   "kind": "derivation - tau_Y on the host (G33)",
+   "status": "contained"
+  },
+  {
+   "lens": "U56:alpha_MZ",
+   "light": "OUT",
    "contained_by": [],
    "via_knob": [
     "knob_tauY"
@@ -326,30 +344,15 @@
    "status": "held by a knob"
   },
   {
-   "lens": "U56:alpha_MZ",
-   "light": "OUT",
-   "contained_by": [
-    "knob_tauY"
-   ],
-   "via_knob": [
-    "knob_tauY"
-   ],
-   "kind": "derivation - tau_Y on the host (G33)",
-   "status": "contained"
-  },
-  {
    "lens": "U57:cores",
    "light": "OUT",
-   "contained_by": [
-    "dark_mismatch",
-    "p"
-   ],
+   "contained_by": [],
    "via_knob": [
     "dark_mismatch",
     "knob_mgD"
    ],
    "kind": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U57:cores_ions",
@@ -476,8 +479,8 @@
   "knob_tauY": {
    "status": "open",
    "window": [
-    92.88654108835513,
-    97.53306141044021
+    1.0,
+    10000.0
    ],
    "goalpost": "G33"
   },
@@ -485,15 +488,15 @@
    "status": "open",
    "window": [
     1e-06,
-    1.0
+    0.0037013433611549126
    ],
    "goalpost": "G27"
   },
   "knob_MN3": {
    "status": "open",
    "window": [
-    255907945775.00018,
-    280901228235.2257
+    10000000000.0,
+    1e+17
    ],
    "goalpost": "G49"
   },
@@ -508,56 +511,56 @@
   "knob_eps_up": {
    "status": "open",
    "window": [
-    0.003179994199846663,
-    0.0042620713902329
+    0.0001,
+    1.0
    ],
    "goalpost": "G48"
   },
   "knob_eps_down": {
    "status": "open",
    "window": [
-    0.016215734537172177,
-    0.02173356739009953
+    0.0001,
+    1.0
    ],
    "goalpost": "G48"
   },
   "knob_eps_lepton": {
    "status": "open",
    "window": [
-    0.050851011583246966,
-    0.06815441413189033
+    0.0001,
+    1.0
    ],
    "goalpost": "G48"
   },
   "knob_q_up": {
    "status": "open",
    "window": [
-    0.766994400964416,
-    0.7723615252802989
+    0.1,
+    3.0
    ],
    "goalpost": "G48"
   },
   "knob_q_down": {
    "status": "open",
    "window": [
-    0.4546910853834551,
-    0.4578728342691161
+    0.1,
+    3.0
    ],
    "goalpost": "G48"
   },
   "knob_q_lepton": {
    "status": "open",
    "window": [
-    0.5231588888437055,
-    0.5417211580860906
+    0.1,
+    3.0
    ],
    "goalpost": "G48"
   },
   "knob_MN2": {
    "status": "open",
    "window": [
-    600007053462.7106,
-    693117980148.895
+    100000000000.0,
+    1000000000000000.0
    ],
    "goalpost": "G49"
   },
@@ -660,7 +663,7 @@
   "knob_S8": {
    "status": "open",
    "window": [
-    0.022833385862544162,
+    0.02305336986068553,
     0.031032844394261516
    ],
    "goalpost": "G22"
@@ -668,8 +671,8 @@
   "knob_beta": {
    "status": "open",
    "window": [
-    0.16304913087745967,
-    0.3898281765667724
+    0.01,
+    1.0
    ],
    "goalpost": "G59"
   },
@@ -703,7 +706,7 @@
    "status": "open",
    "window": [
     0.001,
-    1.0768278973809642
+    1000.0
    ],
    "goalpost": "G61"
   },
@@ -758,7 +761,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    2.7608157976024976e-13,
+    1.2341151826185707e-20,
     0.1
    ],
    "goalpost": "G65"
@@ -1014,7 +1017,7 @@
  "registry_unread": [],
  "registry_stale": [],
  "counts": {
-  "walls": 41,
+  "walls": 42,
   "uncontained": 8,
   "containers": {
    "open": 37

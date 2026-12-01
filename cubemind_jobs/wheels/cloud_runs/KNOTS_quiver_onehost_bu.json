@@ -85,10 +85,10 @@
  },
  "hypercharge_D7_cycle": {
   "kind": "data",
-  "target": 94.85016803822435,
+  "target": 97.8996301275674,
   "band": [
-   75.88013443057949,
-   113.82020164586922
+   78.31970410205393,
+   117.47955615308088
   ],
   "what": "tau_Y for c = 1/2 (tau_Y = 20.8/c^2 in general); one of the h11 - 2 spare Kahler moduli must sit here",
   "goalpost": "G33"
@@ -111,10 +111,10 @@
  },
  "heavy_partner_m3": {
   "kind": "data",
-  "target": 270589707948.5913,
+  "target": 271924072782.6617,
   "band": [
-   269254912625.24585,
-   271924503271.93674
+   270582695154.49152,
+   273265450410.83188
   ],
   "ties": [
    "U40:nu_osc_scale",
@@ -126,10 +126,10 @@
  },
  "heavy_partner_m2": {
   "kind": "data",
-  "target": 652375451898.6772,
+  "target": 655592524965.587,
   "band": [
-   647156448283.4878,
-   657594455513.8667
+   650347784765.8623,
+   660837265165.3118
   ],
   "ties": [
    "U40:nu_osc_scale",
@@ -141,9 +141,9 @@
  },
  "AD_CP_phase": {
   "kind": "data",
-  "target": 21415.397440239496,
+  "target": 937711.2460131828,
   "band": [
-   21415.397440239496,
+   937711.2460131828,
    1.0
   ],
   "ties": [
@@ -154,49 +154,18 @@
   "what": "effective CP phase of the L Hu1 Affleck-Dine field (>= this value gives eta_B)",
   "goalpost": "G24"
  },
- "dial_thread_amp": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   1e-06,
-   0.09443429482439007
-  ],
-  "ties": [
-   "U32:EP",
-   "U32:alpha_drift",
-   "U46:alpha_drift"
-  ],
-  "role": "master",
-  "what": "chosen/assumed dial thread_amp: the band the whole field allows",
-  "pinned": false
- },
- "dial_g_s": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   0.084,
-   0.084
-  ],
-  "ties": [
-   "U40:nu_inverse",
-   "U40:nu_osc_scale",
-   "U48:self_interaction",
-   "U55:knob_down",
-   "U55:knob_up"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial g_s: the band the whole field allows",
-  "pinned": true
- },
  "dial_W0": {
   "kind": "compass",
   "target": null,
   "band": [
-   8.721415231492372,
-   12.798263539713579
+   0.5281442052356062,
+   20.449743201487117
   ],
   "ties": [
-   "U55:knob_up"
+   "U4:alpha_s",
+   "U4:dNeff",
+   "U53:a2_a3_meet",
+   "U53:sin2w"
   ],
   "role": "?",
   "what": "chosen/assumed dial W0: the band the whole field allows",
@@ -206,38 +175,37 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.73125,
-   0.7828125
+   0.5,
+   2.0
   ],
-  "ties": [
-   "U57:cores"
-  ],
+  "ties": [],
   "role": "?",
   "what": "chosen/assumed dial p: the band the whole field allows",
-  "pinned": true
+  "pinned": false
  },
  "dial_dark_mismatch": {
   "kind": "compass",
   "target": null,
   "band": [
-   0.05875361995128458,
-   0.42910187022129004
+   1e-14,
+   1.0
   ],
-  "ties": [
-   "U57:cores"
-  ],
+  "ties": [],
   "role": "assumption",
   "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",
-  "pinned": true
+  "pinned": false
  },
  "dial_lamHD": {
   "kind": "compass",
   "target": null,
   "band": [
    1e-09,
-   0.01
+   0.0005685861367856183
   ],
-  "ties": [],
+  "ties": [
+   "U53:hypercharge_D7",
+   "U64:portal_higgs"
+  ],
   "role": "master",
   "what": "chosen/assumed dial lamHD: the band the whole field allows",
   "pinned": false
@@ -250,10 +218,45 @@
    3.977687911589291e-20
   ],
   "ties": [
-   "U48:lace_neutrino"
+   "U48:lace_neutrino",
+   "U4:alpha_s",
+   "U4:dNeff"
   ],
   "role": "master",
   "what": "chosen/assumed dial theta2_D: the band the whole field allows",
+  "pinned": false
+ },
+ "dial_g_s": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   0.1621711526438594,
+   0.20500614332035186
+  ],
+  "ties": [
+   "U45:small_cycle_control",
+   "U4:alpha_s",
+   "U4:dNeff",
+   "U53:hypercharge_D7"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial g_s: the band the whole field allows",
+  "pinned": true
+ },
+ "dial_thread_amp": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1e-06,
+   0.09432062393220804
+  ],
+  "ties": [
+   "U32:EP",
+   "U32:alpha_drift",
+   "U46:alpha_drift"
+  ],
+  "role": "master",
+  "what": "chosen/assumed dial thread_amp: the band the whole field allows",
   "pinned": false
  }
 }

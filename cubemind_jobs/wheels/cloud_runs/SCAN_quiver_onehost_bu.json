@@ -50,7 +50,9 @@
   },
   "uncaught_data": [],
   "hardcoded_data": [],
-  "unread_strings": [],
+  "unread_strings": [
+   "infl_Nstar_converged"
+  ],
   "floating_lenses": [],
   "unplaced_units": []
  },
@@ -1972,6 +1974,7 @@
     "U10a",
     "U10b",
     "U10c",
+    "U12h",
     "U12t",
     "U13",
     "U13s",

@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 06:02",
+ "t": "2026-12-01 06:53",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -645,6 +645,15 @@
    "source": "B target",
    "kind": "fit",
    "closes": "source the target value",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "thread infl_Nstar_converged: no lens reads it": {
+   "source": "C string",
+   "kind": "wiring",
+   "closes": "add the lens that uses it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1514,6 +1523,33 @@
    "note": "",
    "prepared": []
   },
+  "A_s: dated 2018-07 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "fibre_ns_benchmark: dated 2008-08 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "fibre_Ne_benchmark: dated 2008-08 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "G08 points at U38:radiative_EWSB, which the board does not light": {
    "source": "I broken reference",
    "kind": "wiring",
@@ -2102,7 +2138,7 @@
   "[container] knob_branch": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive branch_derived into [1e-06, 0.0037013433611549126] (open)",
+   "closes": "derive branch_derived into [1e-06, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2300,7 +2336,7 @@
   "[container] knob_S8": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive S8_derived into [0.02305336986068553, 0.031032844394261516] (open)",
+   "closes": "derive S8_derived into [0.022893172468800394, 0.031032844394261516] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2417,7 +2453,7 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [1.2341151826185707e-20, 0.1] (open)",
+   "closes": "derive mgD_derived into [2.472114915942083e-15, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
