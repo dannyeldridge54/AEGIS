@@ -11,14 +11,14 @@ python gates.py [candidate]  -> gates_<cand>.json + summary"""
 import json, os, sys, re, inspect, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import field as FD, wheel as WH, scanner as SC
-LOCK = {'U57': 'C180', 'U56': 'C176', 'U54': 'C160', 'U53': 'C148 (rule fixed after the dP3 computation)', 'U52': 'C146', 'U42': 'C114', 'U43': 'C115', 'U44': 'C115/C143', 'U46': 'C117', 'U47': 'C118', 'U48': 'C119', 'U49': 'C127', 'U50': 'C128', 'U51': 'C129',
+LOCK = {'U57': 'C180 (+D1), plasma light C182', 'U56': 'C176', 'U54': 'C160', 'U53': 'C148 (rule fixed after the dP3 computation)', 'U52': 'C146', 'U42': 'C114', 'U43': 'C115', 'U44': 'C115/C143', 'U46': 'C117', 'U47': 'C118', 'U48': 'C119', 'U49': 'C127', 'U50': 'C128', 'U51': 'C129',
         'U40': 'C109', 'U41': 'C109', 'U39': 'C108', 'U37': 'C105', 'U45': None, 'U28': None, 'U32': None, 'U36': None, 'U38': None, 'U4': 'board v2 (pre-C58)',
         'U24': None, 'U19': None, 'U23': None, 'U25': None, 'U26': None, 'U27': None, 'U29': None, 'U22': None, 'U31': None, 'U12h': None, 'U12t': None, 'U13': None,
         'U13w': None, 'U13w0': None, 'U9w': None, 'U16': None, 'U20': None, 'U6': None, 'U33': None, 'U34': None, 'U35': None, 'U30': None}
 CONTROL = {'U53': 'AIQU k_Y control (11/3, 3/14)', 'U54': 'c_adgen + algebra', 'U52': 'algebra (no engine; checked by inspection)', 'U42': 'fermion.control', 'U43': 'breath/hydrogen (U46)', 'U44': 'c_chronometer + c_breath', 'U46': 'hydrogen + 21 cm', 'U48': 'c_breath', 'U49': 'c_chronometer',
            'U50': 'c_ruler + boltz.control', 'U51': 'c_growth', 'U45': 'c_lvs', 'U25': 'c_embed', 'U26': 'c_embed', 'U27': 'quiver.validate', 'U40': 'c_field',
            'U41': 'c_field', 'U28': 'c_field + scanner monopole wall', 'U32': 'scanner monopole wall', 'U31': 'c_field', 'U4': 'board E21 (0811.2936) + seam',
-           'U57': 'darkmirror.sidm_control + ionization_control (C180/D1)', 'U24': 'seam', 'U19': 'seam (bbn)', 'U39': 'c_field'}
+           'U57': 'darkmirror.sidm_control + ionization_control (C180/D1) + plasma_wall_control (C182)', 'U24': 'seam', 'U19': 'seam (bbn)', 'U39': 'c_field'}
 MODULE_DATA = {'U49': 'dataset in chronometer.py (A&A 2024 compilation, cited)', 'U50': 'DESI DR2 table in sound.py (2503.14738, cited) + Planck theta*',
                'U19': 'BBN data patched from the registry into hex.Nuclear (C116)', 'U4': 'BBN data patched from the registry (C116); CMB n_s/r/running from the repo engine (cited D-notes)',
                'U42': 'fermion.py reads the registry anchors (C114)', 'U20': 'proton mass ratio (CODATA, in mh/aegis_engine constants)'}

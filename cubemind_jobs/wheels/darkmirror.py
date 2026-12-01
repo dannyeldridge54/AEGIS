@@ -180,3 +180,6 @@ def ionization_table_control():   # table vs direct solve at off-grid points
         D = dilations(r); xi = dark_radiation(r, branching_max(r, 0.3))['xi_today']
         a = ionization_at(r, D['d_e'], D['d_a'], D['d_p']); b = residual_ionization.__wrapped__(D['d_e'], D['d_a'], D['d_p'], round(xi, 3)); errs.append(abs(a/b - 1))
     return dict(max_rel_err=max(errs), ok=max(errs) < 0.02)
+
+def plasma_wall_control():   # C182: the rule reproduces 2411.11958 at 1 TeV
+    import math; a = 6.2e-29*1000**2; ref = (2.8e-14*1000)**2/(4*math.pi); return dict(ok=abs(a/ref-1) < 0.01, ratio=a/ref)

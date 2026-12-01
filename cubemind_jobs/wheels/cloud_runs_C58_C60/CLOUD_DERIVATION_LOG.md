@@ -1631,3 +1631,18 @@ Engine: U57 is on the dark lane (epoch 6, T ~ 1e-13 GeV), with a gates LOCK and 
   - U57 now takes dD_h and reports dark_ionized, sidm_*_ions and the light cores_ions.
   - New controls c_sidm and c_dark_ions are in controls.py (now 16).
   - The fast track lost a duplicate knots pass. knots and needs now run per candidate in parallel with their own caches, each turn prints a timing line, and the worker pool is closed before a reload (no more leaked semaphores).
+
+## C181/C182 — does everything else fit the core pattern? And a new wall: the dark plasma (PREREG C182, lock c0da8a6; 2026-11-30)
+**Fit check (C181, on the engine via lungs.score).**
+- With dark_mismatch moved into the ion core window, the window on the field's own mapping is Δ ≈ 3e-4 to 2e-3.
+- The only light that flips is U57:cores_ions (OUT → IN). Nothing else on the board breaks: BBN, dark radiation, leak, n−p, AD and the cosmology lights are all unchanged. So the core window is compatible with everything else the field already fits.
+- No dark sound waves to help S8: the dark plasma stops being dragged by dark light before z ~ 1e9, so it leaves no imprint on observable scales.
+
+**The new wall (C182).** The field's dark matter is a 99–100% ionized dark plasma with α_D ≈ 0.0078.
+- Two 2024 particle-in-cell studies (arXiv:2411.11958, 2411.15981) bound such plasmas through Weibel and filamentation instabilities in cluster mergers. The weaker form is α_D < 6.2e-29 (m/GeV)².
+- The field sits 15.0 orders over that at the derived r (m_H,D = 3.5e5 GeV) and 18.7 orders over inside the core window (4.8 TeV).
+- **U57:plasma is OUT on both candidates.** The control (the rule reproduces 2411.11958 at 1 TeV) passes.
+- Caveats from the papers themselves: 2D simulations, step-function slabs, no dark magnetic field. The papers call the bound conservative.
+- **Exit to check next:** a dark-photon mass ≳ 1e-15 eV (range < 1e5 km) is above the halo dark-plasma frequency (4e-18 to 4e-15 eV), which would screen the collective modes. Coulomb scattering survives while m_γD ≪ μv ~ 0.2 GeV.
+  - D-brane U(1)s often get Stückelberg masses. Whether the mirror's dark U(1)_EM is massless on the quiver is a derivable question, and it is the one that decides this wall.
+- Engine: U57 gains plasma_orders and light_plasma; c_plasma_wall is added to the controls (17 total).
