@@ -1567,3 +1567,9 @@ Omega_DM/Omega_b = m_pD/m_p exactly. Data: 5.356.
 - T3 dark sphalerons: ON at r = 382 on both (the dark lepton asymmetry does become dark baryons); at the derived r they are ON on one-host, OFF on the mirror.
 Reading: 'one asymmetry, one copy' predicts the famous m_DM ~ 5 m_p, and it misses the dark-atom collision bound by about 2.6x in mass (about 5x in r). The hard-sphere bound
 sigma/m <= 1 cm^2/g used by U48 is the strict end of the cluster/dwarf range; whether the window opens at a looser bound (a few cm^2/g) is a lens question, not a fit - logged, not changed.
+
+## C178 — coincidence sweep across every scale on the field (exploratory, same rules as C172) (2026-11-30)
+276 pairs of scales (strings, containers, particle masses) tested for landing within 25 % of each other on BOTH candidates (chance ~1 % per pair per candidate):
+- 3 hits, all explained: M_soft = v_D (built in: r = M_soft/v), H_inf ~ m_inflaton (built in: m = 0.866 H), m_mu ~ m_s (a known coincidence of the data, not the model).
+- Cross-candidate: one-host's nu_3 partner container lands on the mirror's Pati-Salam scale (ratio 1.11) and its nu_2 partner near the mirror's gravitino mass (0.82).
+  Expected ~0.5 such matches by chance out of 46; found 2 (p ~ 0.08) - a mild hint, consistent with the earlier one (M_N3 ~ M_P Vol^-7/6). Not a claim.
