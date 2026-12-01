@@ -2973,3 +2973,21 @@ Composer refit with winding-scale running (C264) on all three candidates. C265 (
 - the winding scale (C264);
 - the Higgs decay channel (C265);
 - next: loop blow-up inflation (2403.04831), which matches at V ~ 1e4.
+
+## C269 (2026-12-01 07:30 CT): refit of quiver_onehost_lbu with C264–C268
+Changes in this refit: one-host's host, loop blow-up inflaton, winding-scale running, the AD cutoff from 1207.2771, the U10 branching and the one-light core test.
+
+**Result: 3 not IN, all EDGE, none OUT (score 12; rest 388).**
+- U36 O3_poles: EDGE.
+- U39 lvs_barrier: EDGE (H about 7× over m32^{3/2}/M_P^{1/2}).
+- U63 scalar_axion: EDGE.
+
+The galaxy cores (G65) are IN, fitted with the dark-sector dials against the full neutral + ion mixture.
+
+**Honest accounting (inventory taken this session).** 44 dials are fitted. Of the 120 lights:
+- 61 are fed by a fitted knob, and those are fits;
+- 59 have no knob upstream and depend only on the four string dials and the host geometry; 56 of those are IN.
+
+Two fits carry closures:
+- Flavour has 17 knobs for 15 anchors. The best fermion model, M5, uses 15 parameters for the 15 anchors and gets χ² 181, so flavour is not derived (G48).
+- The Giudice–Masiero Z is fitted at about 6.4. The natural value Z ~ 1 would make ΔN_eff about 1.5 and OUT, so the C265 closure holds only at the fitted Z.
