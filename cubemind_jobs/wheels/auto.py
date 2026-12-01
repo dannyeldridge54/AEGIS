@@ -78,8 +78,13 @@ def _par(script, cands):   # C181: run one bookkeeping script for every candidat
     ps = [subprocess.Popen(['python', *script, c], cwd=HERE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True,
                            env=dict(os.environ, LB_TRACK=os.environ.get('LB_TRACK', '') + '_' + c)) for c in cands]   # own cache per candidate: no lock fights
     for p in ps: p.communicate()
+def _reap():   # C188: collect finished child processes so none are left as zombies
+    try:
+        while os.waitpid(-1, os.WNOHANG)[0] > 0: pass
+    except ChildProcessError: pass
 def _reload():   # C181: close the worker pool before restarting, so no semaphores leak
     global POOL
+    _reap()
     if POOL is not None:
         try: POOL.terminate(); POOL.join()
         except Exception: pass
@@ -92,7 +97,7 @@ def turn():
     import breathe_all as BA
     cands = BA.live_cands(); ev = []
     if '--fast' not in sys.argv: slow_stages(ev)
-    T0 = time.time(); tm = {}
+    _reap(); T0 = time.time(); tm = {}
     _par(['knots.py'], cands)   # C161 knots (C181: once per turn, both candidates side by side - the second sequential pass was a duplicate)
     tm['knots'] = time.time() - T0
     before = {c: snapshot(c) for c in cands}

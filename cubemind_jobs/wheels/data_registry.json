@@ -296,10 +296,10 @@
   "2024-10"
  ],
  "dm21": [
-  7.49e-05,
-  1.9e-06,
-  "NuFIT 6.0, 2410.05380, IC19 normal ordering",
-  "2024-10"
+  7.5e-05,
+  1.2e-06,
+  "JUNO first data (59 d), arXiv:2511.14593, normal ordering (was NuFIT 6.0 7.49+-0.19; 207-day dm21 not yet checked)",
+  "2025-11"
  ],
  "dm3l": [
   0.002534,
@@ -626,5 +626,35 @@
   0.012,
   "DES Y6 3x2pt LCDM, arXiv 2601.14559",
   "2026-01"
+ ],
+ "COB_excess_nW": [
+  2.99,
+  2.03,
+  "New Horizons COB 11.16+-1.65 minus galaxy light 8.17+-1.18 at 0.608 um, arXiv:2407.06273",
+  "2024-07"
+ ],
+ "tau_reio": [
+  0.0544,
+  0.0073,
+  "Planck 2018 TT,TE,EE+lowE+lensing, arXiv:1807.06209",
+  "2018-07"
+ ],
+ "FIRAS_mu_95": [
+  9e-05,
+  0.0,
+  "COBE/FIRAS |mu| < 9e-5 (95%), Fixsen et al. 1996",
+  "1996"
+ ],
+ "FIRAS_y_95": [
+  1.5e-05,
+  0.0,
+  "COBE/FIRAS |y| < 1.5e-5 (95%), Fixsen et al. 1996",
+  "1996"
+ ],
+ "IGMF_lower_G": [
+  7.1e-16,
+  0.0,
+  "Fermi-LAT + H.E.S.S. blazar cascades, B > 7.1e-16 G for coherence >= 1 Mpc, arXiv:2306.05132",
+  "2023-06"
  ]
 }

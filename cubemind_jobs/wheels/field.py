@@ -208,6 +208,8 @@ def strings(master, src, branch):
     for s_ in ('up', 'down', 'lepton'):
         d[f'knob_eps_{s_}'] = master.get(f'knob_eps_{s_}') or 0.0; d[f'knob_q_{s_}'] = master.get(f'knob_q_{s_}') or 0.0   # 0 = off (the memory layer stores floats)
     d.setdefault('nu_m3_knob', 0.0)
+    if all(k_ in d for k_ in ('m32', 'Vol', 'T_rh')):   # C186 D1: the volume-modulus axion radiation is part of N_eff - counted, not only reported
+        import moduli_dr as MD_; d['dN_axion'] = MD_.calc(d['m32'], d['Vol'], d['T_rh'], z=d.get('knob_zGM') or 1.0)['dN_axion']
     # provenance threads
     d['W0_explicit'] = 1.0 if master.get('W0_from') == 'flux' else 0.0
     d['dN_base'] = 0.0 if src.get('psi_massive', 1.0) >= 0.5 else 0.134

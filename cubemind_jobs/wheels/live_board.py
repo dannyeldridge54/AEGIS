@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import wheel_engine as W, wheel_memory as M
 
 # ---------------------------------------------------------------- dials, each with its source
-DIALS = {'mp_scale': (1.0, 'C158: proton dial, x the QCD-derived proton mass (1 = as derived)'), 
+DIALS = {'dN_axion': (0.0, 'C186 D1: volume-modulus axion dark radiation (field string)'), 'mp_scale': (1.0, 'C158: proton dial, x the QCD-derived proton mass (1 = as derived)'), 
  'chi': (24, 'C56: fold 467f6f7cb2fc (29,17), O7 x0=0: Lefschetz PASS, tadpole 8, dP1+P2 at each of 4 Z11 points (2 swapped pairs) (C52/C53)'), 'Vol': (2.055e4, 'C56 rotation rest (A, centre-out); near the derived uplift 1.92e4 (D2616)'),
  'm32': (3.82e13, 'C56 rotation rest (A) inside the U9 window 2.72e12-9.93e14'),
  'dN_base': (0.0, 'C56: no psi radiation (psi massive, D1657/D1664); was 0.134 = DNEFF_NEG_SPACE'), 'delta': (0.02, 'release offset (D2621)'), 'T_rh': (8.94e8, 'C56: derived band 7.7e8-3.9e9 from the inflaton width (D1637), adopted end'),
@@ -590,7 +590,7 @@ rows = [
  ('U45 LVS closure', E('U45', ['chi', 'Vol', 'W0_m', 'gs_m'], ['xi', 'tau_s', 'Vol_LVS', 'gs_needed', 'tau_s_needed', 'light_LVS_closure', 'light_small_cycle_control'], u45), 'OPEN'),
  ('U46 atoms and light', E('U46', ['thread_static'], list(__import__('particles').board_u46(1.0)), __import__('particles').board_u46), 'OPEN'),
  ('U47 unfolding lattice', E('U47', ['thread_static'], list(__import__('particles').board_u47(1.0)), __import__('particles').board_u47), 'OPEN'),
- ('U48 dark wall (breathing cell)', E('U48', ['xi_D', 'dD_p', 'dD_e', 'dD_a', 'kappa_D', 'eps_D', 'lamHD', 'theta2_D', 'dD_nu', 'dD_h', 'mp_scale', 'knob_S8'], list(__import__('breath').board_u48(0.2, 1, 10, 1, 5.36, 1e-12, 1e-3, 1e-6)), __import__('breath').board_u48), 'OPEN'),
+ ('U48 dark wall (breathing cell)', E('U48', ['xi_D', 'dD_p', 'dD_e', 'dD_a', 'kappa_D', 'eps_D', 'lamHD', 'theta2_D', 'dD_nu', 'dD_h', 'mp_scale', 'knob_S8', 'dN_axion'], list(__import__('breath').board_u48(0.2, 1, 10, 1, 5.36, 1e-12, 1e-3, 1e-6)), __import__('breath').board_u48), 'OPEN'),
  ('U49 cosmic chronometers', E('U49', ['w0_thread', 'wa_thread'], ['chi2_CC_thread', 'chi2_CC_LCDM', 'chi2_CC_thread_Planck_h', 'h_CC_thread', 'h_CC_LCDM', 'light_chronometers'], __import__('chronometer').u49), 'OPEN'),
  ('U50 sound: CMB acoustic scale + DESI DR2 BAO', E('U50', ['w0_thread', 'wa_thread'], ['chi2_sound_thread', 'chi2_sound_LCDM', 'h_sound_thread', 'h_sound_LCDM', 'light_sound'], __import__('sound').u50), 'OPEN'),
  ('U58 does the sound ruler drift with time (C183)', E('U58', ['w0_thread', 'wa_thread'], ['beta_drift', 'sigma_drift', 'beta_drift_LCDM', 'sigma_drift_LCDM', 'light_drift'], __import__('sound').u58), 'OPEN'),

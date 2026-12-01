@@ -1763,3 +1763,25 @@ Built in senses.py (report, no lights). Controls pass: the GW benchmark gives f 
 - Most forgiving (salt to taste): knob_branch (3.8 decades), M_N2, ε_up/ε_down (4 decades), EWSB (12 decades).
 - Knife edges: knob_M1 is EMPTY (no value works, G24) and dark_sign is pinned at 1.
 - Reading: the recipe is most delicate in the flavour charges, the "seasoning" of the quark and lepton masses. Those need the most precise derivation (G48).
+
+## C189 — gap sweep: the listed fixes plus the ones I hadn't listed (2026-11-30)
+Fixes:
+- (1) Metronome is now a slow-track stage (C185).
+- (2) The volume-modulus axion radiation is counted in N_eff (C186 D1). At z = 1, U48:extra_radiation is OUT on both candidates.
+- (3) The Higgs count is checked: n_H = 1 on both candidates (h0(K^1/2) = 1), so z ≥ 4.1 stands.
+- (4) The gate-card race is fixed.
+- (5) Zombie child processes are reaped every turn and before a reload.
+
+Gaps that were not on any list:
+- **Assumption dials still standing:** rho_w, cS, c_tree, c_H, beta_calibrated (5), plus targets N_star, KL_bound, vol_balance_max. Nothing is UNWIRED.
+- **Observables missing from the registry, now added:**
+  - New Horizons COB excess 2.99 ± 2.03 nW m⁻² sr⁻¹ (arXiv:2407.06273). This is where the axion glow would show.
+  - Reionization τ = 0.0544 ± 0.0073.
+  - FIRAS |μ| < 9e-5 and |y| < 1.5e-5.
+  - Intergalactic magnetic field B > 7.1e-16 G (arXiv:2306.05132).
+  - Not yet wired into units.
+- **Stale data:** 70 registry entries are dated before 2025-06, so an E18 refresh is due. First refresh: Δm²21 moved to JUNO first data, 7.50 ± 0.12 e-5 (was NuFIT 6.0 ± 0.19). θ12 was already JUNO 2026.
+- **Quick reads:**
+  - Axion glow vs COB: with all of ΔN_a ≈ 0.09 in axions, the total is about 20 nW m⁻² sr⁻¹. Only a tiny fraction converts to light, so the COB excess does not bound it yet.
+  - FIRAS: the field injects no energy after z ~ 2e6 (the modulus decays at 2e6 GeV and the dark mixing is ≤ 1e-9), so the predicted μ and y are standard (far below the limits).
+  - Magnetism: the field has no magnetogenesis mechanism yet. The IGMF lower bound is an open gap.
