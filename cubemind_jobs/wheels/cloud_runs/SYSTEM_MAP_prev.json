@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 11:22",
- "code_sig": "0226e0fe5aec48c9",
+ "generated": "2026-12-01 11:30",
+ "code_sig": "4a871574a6ed07d8",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -3896,7 +3896,7 @@
      "score": 16
     },
     "kept": false,
-    "seconds": 7.6,
+    "seconds": 2.4,
     "evals": 159
    },
    "ledger": {
@@ -4666,7 +4666,6 @@
      "U76": {
       "inputs": [
        "infl_ns",
-       "running",
        "r_infl",
        "sum_mnu_eV",
        "dN_axion",
@@ -4683,7 +4682,7 @@
       "lock": "C294 (PREREG_C294_CMB_SPECTRA)",
       "control": "controls.c_cmb_lite",
       "epoch": null,
-      "code_hash": "49da915b43"
+      "code_hash": "8216281a62"
      },
      "U66": {
       "inputs": [
@@ -5614,7 +5613,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "f130fd42d7"
+      "code_hash": "193faaab69"
      }
     },
     "unit_edges": [
@@ -9833,7 +9832,7 @@
      "score": 60
     },
     "kept": false,
-    "seconds": 7.6,
+    "seconds": 2.7,
     "evals": 183
    },
    "ledger": {
@@ -10603,7 +10602,6 @@
      "U76": {
       "inputs": [
        "infl_ns",
-       "running",
        "r_infl",
        "sum_mnu_eV",
        "dN_axion",
@@ -10620,7 +10618,7 @@
       "lock": "C294 (PREREG_C294_CMB_SPECTRA)",
       "control": "controls.c_cmb_lite",
       "epoch": null,
-      "code_hash": "49da915b43"
+      "code_hash": "8216281a62"
      },
      "U66": {
       "inputs": [
@@ -11551,7 +11549,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "f130fd42d7"
+      "code_hash": "193faaab69"
      }
     },
     "unit_edges": [
@@ -15740,7 +15738,7 @@
      "score": 76
     },
     "kept": false,
-    "seconds": 6.1,
+    "seconds": 2.8,
     "evals": 171
    },
    "ledger": {
@@ -16514,7 +16512,6 @@
      "U76": {
       "inputs": [
        "infl_ns",
-       "running",
        "r_infl",
        "sum_mnu_eV",
        "dN_axion",
@@ -16531,7 +16528,7 @@
       "lock": "C294 (PREREG_C294_CMB_SPECTRA)",
       "control": "controls.c_cmb_lite",
       "epoch": null,
-      "code_hash": "49da915b43"
+      "code_hash": "8216281a62"
      },
      "U66": {
       "inputs": [
@@ -17462,7 +17459,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "f130fd42d7"
+      "code_hash": "193faaab69"
      }
     },
     "unit_edges": [
@@ -21537,7 +21534,7 @@
      "score": 152
     },
     "kept": false,
-    "seconds": 4.9,
+    "seconds": 2.6,
     "evals": 173
    },
    "ledger": {
@@ -22315,7 +22312,6 @@
      "U76": {
       "inputs": [
        "infl_ns",
-       "running",
        "r_infl",
        "sum_mnu_eV",
        "dN_axion",
@@ -22332,7 +22328,7 @@
       "lock": "C294 (PREREG_C294_CMB_SPECTRA)",
       "control": "controls.c_cmb_lite",
       "epoch": null,
-      "code_hash": "49da915b43"
+      "code_hash": "8216281a62"
      },
      "U66": {
       "inputs": [
@@ -23263,7 +23259,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "f130fd42d7"
+      "code_hash": "193faaab69"
      }
     },
     "unit_edges": [

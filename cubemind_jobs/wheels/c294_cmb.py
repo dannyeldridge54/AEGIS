@@ -50,7 +50,7 @@ def best_fast(fixed, free_ns=False, maxev=70):
         x = np.array(x0) + u*sc; p = dict(fixed, ombh2=x[0], omch2=x[1], H0=x[2])
         if free_ns: p['ns'] = x[3]
         return chi2_profiled(p)[0]
-    r = minimize(f, np.zeros(len(x0)), method='Nelder-Mead', options=dict(maxfev=maxev, xatol=0.05, fatol=0.02))
+    n_ = len(x0); r = minimize(f, np.zeros(n_), method='Nelder-Mead', options=dict(maxfev=maxev, xatol=0.05, fatol=0.02, initial_simplex=np.vstack([np.zeros(n_), np.eye(n_)])))   # one-sigma first steps (the default step from zero is ~0)
     x = np.array(x0) + r.x*sc; return dict(chi2=float(r.fun), evals=int(r.nfev), **{k: float(v) for k, v in zip(['ombh2', 'omch2', 'H0'] + (['ns'] if free_ns else []), x)})
 def inputs_from_record():
     import os as _o; _o.environ.setdefault('WHEEL_NORECORD', '1'); sys.path.insert(0, HERE)
