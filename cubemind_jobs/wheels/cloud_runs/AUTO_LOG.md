@@ -116,3 +116,25 @@ sqlite3.IntegrityError: UNIQUE constraint failed: vocab.id
 - quiver_onehost gate U57:plasma: None -> OPEN
 - quiver_onehost: 80/112 gates closed; containers not solid both ways: none
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U57:plasma']
+
+## SLOW track 2026-11-30 19:10
+- controls: 17/17 PASS
+
+## SLOW track 2026-11-30 19:19
+- controls: 19/19 PASS
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+- C157 SN swap: Pantheon+ w0 -0.949 (1.1 sigma from -1, dchi2 3.9); DES-Dovekie w0 -0.926 (1.6 sigma, dchi2 4.4) -> SN-ROBUST
+
+## AUTO turn 2026-11-30 19:20
+- POST quiver_mirror FAILED:        ~~~~~~~~~~~~~~~^^
+  File "/home/claude/wheels/wheel_memory.py", line 247, in _ensure_v6
+    self.c.execute('INSERT INTO vocab VALUES (?,?,1)', (f'KIND:{k}', i))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: vocab.id
+
+- quiver_mirror: 93/120 gates closed; containers not solid both ways: ['p']
+- quiver_onehost gate U58:drift: None -> OPEN
+- quiver_onehost gate U59:coupled: None -> CLOSED
+- quiver_onehost: 81/114 gates closed; containers not solid both ways: none
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U57:plasma', 'U58:drift', 'U59:coupled']

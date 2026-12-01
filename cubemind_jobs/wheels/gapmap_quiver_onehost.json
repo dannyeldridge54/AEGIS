@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-11-30 19:09",
+ "t": "2026-11-30 19:20",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -95,6 +95,15 @@
   "U50:sound is EDGE": {
    "source": "A lens",
    "kind": "fit",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U58:drift is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
    "closes": "see goalposts",
    "goalpost": null,
    "status": "open",
@@ -1370,6 +1379,15 @@
    "note": "",
    "prepared": []
   },
+  "pulsing knob_w0 crashes a wheel (CRASH:ValueError)": {
+   "source": "J crash",
+   "kind": "wiring",
+   "closes": "guard the unit against that input",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "[gate] U36:birefringence": {
    "source": "referee gate",
    "kind": "gate",
@@ -1482,6 +1500,15 @@
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is EDGE: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U58:drift": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "it is OUT: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1661,7 +1688,7 @@
   "[container] knob_tauY": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive tauY_derived into [85.93876604934866, 90.51630027199552] (open)",
+   "closes": "derive tauY_derived into [85.341579335817, 89.93103348692019] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1679,7 +1706,7 @@
   "[container] knob_MN3": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN3_derived into [8061428964656.2295, 8884817513661.082] (open)",
+   "closes": "derive MN3_derived into [8207117977239.45, 9009597469526.3] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1751,7 +1778,7 @@
   "[container] knob_MN2": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN2_derived into [19082144616276.48, 21951351407363.137] (open)",
+   "closes": "derive MN2_derived into [19249937014172.9, 22259640086965.293] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1940,7 +1967,7 @@
   "[container] knob_wa": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive wa_derived into [-2.3333333333333335, 0.0] (open)",
+   "closes": "derive wa_derived into [-2.1666666666666665, -0.16666666666666652] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",

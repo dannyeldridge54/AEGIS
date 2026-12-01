@@ -2,7 +2,7 @@
  "quiver_mirror": {
   "T1 controls": {
    "PASS": true,
-   "detail": "16/16 PASS "
+   "detail": "19/19 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -18,7 +18,7 @@
   },
   "T5 gates": {
    "PASS": false,
-   "detail": "closed but should not be []; gate cards out of step with lenses ['U57:plasma']"
+   "detail": "closed but should not be []; gate cards out of step with lenses ['U57:plasma', 'U58:drift', 'U59:coupled']"
   },
   "T6 numbers": {
    "PASS": true,
@@ -34,13 +34,13 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed ['U58 (new)', 'U59 (new)']"
   }
  },
  "quiver_onehost": {
   "T1 controls": {
    "PASS": true,
-   "detail": "16/16 PASS "
+   "detail": "19/19 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -72,7 +72,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed ['U58 (new)', 'U59 (new)']"
   }
  }
 }
