@@ -30,6 +30,12 @@ def dedupe(L):
             worst = max(have, key=lambda k: SC[L[k]])
             for k in have:
                 if k != worst: L.pop(k)
+    for grp in WH.CFG.get('alternatives', {}).values():   # C203: alternative mechanisms for ONE observable - the best one stands for it (one vote)
+        have = [k for k in grp if k in L]
+        if len(have) > 1:
+            best = min(have, key=lambda k: SC[L[k]])
+            for k in have:
+                if k != best: L.pop(k)
     return L
 def score(L): L = dedupe(L); return sum(SC[v] for v in L.values()) + (10**6 if any(k.startswith('CRASH') for k in L) else 0)
 def unit_io(g):

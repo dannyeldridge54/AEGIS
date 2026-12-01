@@ -2126,3 +2126,10 @@ What checked out:
   - The hierarchy tuning v/M_soft ~ 1e-8 is the known price of high-scale SUSY (U13).
 - **G44 stays open as "derive Bμ".** U38 leaves the wall list as a mis-posed test, not as a closure.
 - Honesty note: the change rests on the soft scale, which was known before this light was read. The crossing numbers were looked at while making the decision, and the criterion was not tuned to them.
+
+## C203 — leptogenesis vs Affleck–Dine: one observable, one vote (C112/C162 D1; 2026-11-30, overnight loop)
+- U41 tests **thermal** leptogenesis. It needs 1e9 ≤ M1 < T_rh, but T_rh = 1.9e7 (mirror) / 6.3e8 (one-host) GeV. knob_M1's EMPTY window is a real, recorded fact: thermal leptogenesis cannot run on this field.
+- The field's own asymmetry mechanism is **Affleck–Dine along L·H_u** (C155/C156, U36:matter_asymmetry). It is **IN on the one-host** and EDGE on the mirror.
+- The board now lets alternative mechanisms for one observable share one vote, keeping the best (wheel_config 'alternatives', scanner.dedupe). The other stays reported. This also applies to the two U63 dark-energy lights.
+- **Result:** the baryon asymmetry is explained on the one-host (by AD) and EDGE on the mirror. G24 narrows to "the AD CP phase on the mirror".
+- One-host rescore at the saved fit state, not IN: ν CP, U55 up, U56 α(M_Z), U57 cores ×2, U63 axion. The U55/U56 entries suggest the saved state is older than tonight's code; a fresh fit-all is due.

@@ -1668,5 +1668,16 @@
   "knob_pmns13": 0.02195,
   "knob_pmns23": 0.561,
   "knob_cpAD": 0.9
- }
+ },
+ "alternatives": {
+  "baryon_asymmetry": [
+   "U36:matter_asymmetry",
+   "U41:leptogenesis"
+  ],
+  "dark_energy_identity": [
+   "U63:scalar_axion",
+   "U63:scalar_dark_energy"
+  ]
+ },
+ "alternatives_note": "C203: one observable, several candidate mechanisms - the best mechanism carries the vote; the others stay reported in gates/gaptable"
 }
