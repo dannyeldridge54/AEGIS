@@ -58,8 +58,9 @@ def cups(cand):
     R = json.load(open(os.path.join(HERE, 'data_registry.json')))
     code = ''.join(open(f).read() for f in glob.glob(os.path.join(HERE, '*.py')) + glob.glob(os.path.join(HERE, 'cloud_runs', '*.py')) if 'scanner.py' not in f and '_pre_' not in f and 'gaps.py' not in f)
     code = code.replace("'%s'" % 'x', '')
+    _toks = set(re.findall(r"['\"]([^'\"\n]+)['\"]", code))   # C248 speed: quoted tokens scanned once (was one regex over all code per registry key)
     def caught(k):
-        if re.search(r"['\"]%s['\"]" % re.escape(k), code): return 'registry'
+        if k in _toks: return 'registry'
         v = R[k][0]
         if isinstance(v, (int, float)) and any(t in code for t in {repr(v), ('%g' % v)}): return 'hard-coded copy'
         return None

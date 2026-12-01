@@ -2914,3 +2914,6 @@ I breathed all 158 dials of the three candidates at 17 and at 9 grid points (322
 - **Points saved: only 10–15%** (1286 → 1153 one-host, 1228 → 1050 mirror, 1248 → 1097 blow-up). The bisection that resolves each light change dominates the count, not the starting grid.
 - **Dials that differ: 22/52, 22/54, 23/52 (~42%)**, mostly in island edges and transition lists: dark_proton, proton, the knobs τ_Y, M_N3, n_dark, Li7, Ω_Λ, S8, β.
 - The lock's acceptance bar (≤ 5% of dials) **fails**, and the speed gain is small. **Kept n = 17.** The setting stays configurable (wheel_config 'breath_points').
+
+## C248 — post stage: registry-key search done once (tuning session, Danny 05:35)
+The post stage (scanner + gates) ran one regex per registry key over the whole code base (630 calls, 2.6 s) and one per key per unit in gates.regkeys_of (28k calls, 1.1 s). Both now collect the quoted tokens once and test membership. On the full code the token scan finds the same 102 registry keys as the regex, and on live_board the same 51. Gate cards for all three candidates are byte-identical before and after. One post run on the mirror: 31 s → 10 s (part of that is warm caches).

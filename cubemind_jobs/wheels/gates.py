@@ -38,7 +38,8 @@ def regkeys_of(unit_fn, R):
         except Exception: src = board_source(getattr(unit_fn, '__name__', ''))
     try: src = src
     except Exception: return []
-    return [k for k in R if re.search(r"['\"]%s['\"]" % re.escape(k), src)]
+    toks = set(re.findall(r"['\"]([^'\"\n]+)['\"]", src))   # C248 speed: one scan of the quoted tokens instead of one regex per registry key (same matches)
+    return [k for k in R if k in toks]
 def cards(cand='quiver_mirror'):
     g, d, der, src, where, F = FD.wire(cand); L, o = WH._lights(g, d)
     na = set(WH.CFG['applies'].get(F['source']['type'], {}).get('na', [])) | set(F.get('na', [])); L = {k: v for k, v in L.items() if k not in na}
