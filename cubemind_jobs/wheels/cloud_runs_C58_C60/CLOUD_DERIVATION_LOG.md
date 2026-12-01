@@ -3206,3 +3206,8 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
 - **Centre v:** 0 of 11 stages pair up as mirrors (p = 1). The closest pair is reheating × dark recombination, 0.35 in ln, right at the limit.
 - **Centre m_h:** 1 pair, dark decoupling × dark recombination (p = 0.35).
 - **Post hoc:** Planck × dark energy would mirror through about 2.4 TeV (the known TeV²/M_P coincidence). This is not a derived stage.
+
+## C304 — stages charted from the dark proton (5.28 TeV) outwards (PREREG C304; 2026-12-01): MISS
+- **Mirror pairs:** 1, dark decoupling × proton (p = 0.36).
+- **Golden/silver/whole-number unfolding ratios:** 1 of 10, reheating → string scale at 1.630 ≈ φ (p = 0.56).
+- **Overall:** chance level on both parts.
