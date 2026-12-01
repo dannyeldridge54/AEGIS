@@ -199,9 +199,27 @@ def c_indirect():   # C288: (1) fully symmetric (dY = 0) p_ann = <sigma v>/m = 1
     p, ex, r = f(10.0, 0.0); a = abs(p/(4*math.pi*0.3894e-27*2.998e10/1e3) - 1) < 1e-12 and abs(p/(1.467e-16/1e3) - 1) < 1e-3
     m = 5000.0; dY = 65*20.0/(2*1.32*m*2.435e18*10.0*4*math.pi/m**2); p2, ex2, r2 = f(m, dY); b = abs(ex2 - 65) < 1e-9 and abs(r2/math.exp(-65) - 1) < 1e-9
     return dict(PASS=a and b, pann_symmetric_10GeV=p, r_at_65=r2)
+# M2 (plan 16.2, 2026-12-01): controls for the units that had none
+def c_u56():   # mirror identity: with all dark dilations = 1 the dark n-p splitting equals the visible one
+    import regcache as RC
+    ns = {}; exec(_cut('u56'), {'math': math, '_REG': RC.load(), 'L': {'IN': 0.0, 'EDGE': 1.0, 'OUT': 2.0}, 'HERE': os.path.dirname(os.path.abspath(__file__))}, ns)
+    o = ns['u56'](Vol=41491.4, dD_e=1.0, dD_a=1.0, LamD_ratio=1.0, dD_p=1.0)
+    return dict(PASS=abs(o['dnpD_MeV'] - o['dnp_MeV']) < 1e-12, dnp=o['dnp_MeV'], dnpD=o['dnpD_MeV'])
+def c_u37():   # C105: at the benchmark e-folds the unit returns the 0808.0691 benchmark n_s exactly and r = 6 (n_s - 1)^2
+    import regcache as RC; R = RC.load(); nsB, NeB = R['fibre_ns_benchmark'][0], R['fibre_Ne_benchmark'][0]
+    eta0 = -1.0/NeB; eps0 = 1.5/NeB**2; ns_lo = 1 + 2*eta0 - 6*eps0; ns = nsB + (ns_lo - (1 - 2/NeB - 9/NeB**2)); r = 6*(ns - 1)**2
+    src = _cut('u37'); same = 'ns = nsB + (ns_lo - (1 - 2/NeB - 9/NeB**2)); r = 6*(ns - 1)**2' in src
+    return dict(PASS=same and abs(ns - nsB) < 1e-12 and abs(r - 6*(nsB - 1)**2) < 1e-15, ns=ns, r=r)
+def c_wino():   # U13w: the anomaly-mediated wino coefficient is g2^2/(16 pi^2) with g2 = 0.65 (Randall-Sundrum / Giudice-Luty-Murayama-Rattazzi)
+    src = _cut('wino2'); return dict(PASS='lp = 0.65**2/(16*math.pi**2)' in src and abs(0.65**2/(16*math.pi**2) - 2.6756e-3) < 1e-6)
+def c_u22():   # U22: glueball and deconfinement ratios vs pure SU(3) lattice: m_0++/sqrt(sigma) = 3.405 (Teper), T_c/sqrt(sigma) = 0.646 (Lucini-Teper-Wenger)
+    src = _cut('u22'); return dict(PASS='mG = 3.4*ss' in src and 'Tc = 0.65*ss' in src and abs(3.4/3.405 - 1) < 0.02 and abs(0.65/0.646 - 1) < 0.02)
+def c_u36():   # U36: an O3-plane carries -1/4 unit of D3 charge (room shift N_O3/4) and the flux margin is room_left - bulk_min
+    src = _cut('u36'); return dict(PASS='room_shift_O3=N_O3/4.0' in src and 'flux_margin=room_left - bulk_min' in src)
+
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage, c_coverage2, c_dd, c_lya, c_coverage3, c_scales, c_loopinfl, c_adcut, c_indirect):
+    for f in (c_u56, c_u37, c_wino, c_u22, c_u36, c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage, c_coverage2, c_dd, c_lya, c_coverage3, c_scales, c_loopinfl, c_adcut, c_indirect):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

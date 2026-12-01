@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 10:36",
- "code_sig": "806e67edadc2336c",
+ "generated": "2026-12-01 10:46",
+ "code_sig": "515ae8f232cc2892",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -18,7 +18,8 @@
      "fermion_model": 5.0,
      "AD_flat_n": 6.0,
      "nu1_cubic_Ms": 1.0,
-     "lepton_circulant": 0.0
+     "lepton_circulant": 0.0,
+     "ckm12_gst": 0.0
     }
    },
    "scales": {
@@ -37,6 +38,14 @@
       0.1,
       300
      ],
+     "frozen": false,
+     "solid": false,
+     "role": "master"
+    },
+    "ckm12_gst": {
+     "kind": "chord",
+     "value": 1.0,
+     "box": null,
      "frozen": false,
      "solid": false,
      "role": "master"
@@ -207,13 +216,13 @@
      "role": "knob"
     },
     "knob_ckm12": {
-     "kind": "dead",
-     "value": 0.22043988778767962,
+     "kind": "geometry_standin",
+     "value": null,
      "box": [
       0.02,
       0.6
      ],
-     "frozen": false,
+     "frozen": true,
      "solid": false,
      "role": "knob"
     },
@@ -3508,6 +3517,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "ckm12_gst": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "Cabibbo from the down-sector texture zero (GST)",
+     "src": "C299",
+     "kind": "master",
+     "active": 0.0
+    },
     "vote:baryon_asymmetry": {
      "kind": "vote",
      "options": [
@@ -3543,48 +3562,47 @@
    "score": 12,
    "fisher": {
     "eig": [
-     -8.603508274949221e-10,
-     -8.188800745092307e-10,
-     -5.138367973899532e-10,
-     -2.871638812177974e-10,
-     -4.470231697437125e-11,
-     -2.628206694644472e-12,
-     -1.6129752300120308e-12,
-     -5.684341886080802e-14,
+     -1.1004526679592474e-09,
+     -7.123128520409158e-10,
+     -6.972034020413938e-10,
+     -4.2237656931021033e-10,
+     -2.2630833838517743e-10,
+     -7.489898168700168e-13,
      0.0,
      6.22354273093773e-24,
-     3.5083185008351867e-13,
+     2.842170943040401e-14,
      2.9942623897553564e-12,
-     4.831384520072265e-12,
-     1.8281627136818578e-11,
-     3.406978771895989e-11,
-     5.593394023525841e-11,
-     1.726808409497497e-10,
-     3.7664827320901956e-10,
-     5.887041721210071e-10,
-     6.298983013307962e-10,
-     1.0894270957647787e-09,
-     2.125802499187168e-06,
-     0.00015588536730278582,
-     0.005568713017010618,
-     0.014209907507941197,
-     0.029312941641770385,
-     0.10753273025822438,
-     0.13131270870634656,
-     1.4360192109252221,
-     12.072762599405086,
-     78.2146487062122,
-     98.87172028226274,
-     138.4631461515369,
-     206.6772467058026,
-     3002.4394820793577,
-     5242409.681850595,
-     9656990.90424017
+     4.36375187153913e-12,
+     3.392304209631462e-11,
+     4.1386310213886845e-11,
+     7.416641785556579e-11,
+     1.0067536587899952e-10,
+     3.2728159723583084e-10,
+     4.2400205162540677e-10,
+     6.777834218484109e-10,
+     7.820170880924524e-10,
+     1.111790647934583e-09,
+     2.125877031929734e-06,
+     0.00015588528203799265,
+     0.005568713017803782,
+     0.014209907226502732,
+     0.029312940950237194,
+     0.10753273229172719,
+     0.1313127087068014,
+     1.4360192158012752,
+     12.07276259941598,
+     78.21464870666722,
+     98.87172028285664,
+     138.46314615125794,
+     206.67724670580282,
+     3002.4394820796024,
+     5242409.681850593,
+     9656990.904240167
     ],
     "stiff": [
      {
-      "lam": 1.4360192109252221,
-      "sigma": 0.8344875756986211,
+      "lam": 1.4360192158012752,
+      "sigma": 0.8344875742818554,
       "dials": [
        [
         "W0",
@@ -3601,8 +3619,8 @@
       ]
      },
      {
-      "lam": 12.072762599405086,
-      "sigma": 0.28780389664591494,
+      "lam": 12.07276259941598,
+      "sigma": 0.2878038966457851,
       "dials": [
        [
         "knob_zGM",
@@ -3619,8 +3637,8 @@
       ]
      },
      {
-      "lam": 78.2146487062122,
-      "sigma": 0.11307222820496954,
+      "lam": 78.21464870666722,
+      "sigma": 0.11307222820464063,
       "dials": [
        [
         "knob_MN3",
@@ -3637,26 +3655,26 @@
       ]
      },
      {
-      "lam": 98.87172028226274,
-      "sigma": 0.10056895899815543,
+      "lam": 98.87172028285664,
+      "sigma": 0.10056895899785338,
       "dials": [
        [
         "knob_Li7",
         1.0
        ],
        [
-        "knob_q_up",
+        "knob_W0flux",
         0.0
        ],
        [
-        "knob_q_down",
+        "knob_q_up",
         0.0
        ]
       ]
      },
      {
-      "lam": 138.4631461515369,
-      "sigma": 0.08498316518753378,
+      "lam": 138.46314615125794,
+      "sigma": 0.08498316518761939,
       "dials": [
        [
         "knob_n_dark",
@@ -3667,14 +3685,14 @@
         0.0
        ],
        [
-        "knob_nuCP",
+        "knob_eps_up",
         0.0
        ]
       ]
      },
      {
-      "lam": 206.6772467058026,
-      "sigma": 0.06955905389283047,
+      "lam": 206.67724670580282,
+      "sigma": 0.06955905389283044,
       "dials": [
        [
         "knob_S8",
@@ -3691,26 +3709,26 @@
       ]
      },
      {
-      "lam": 3002.4394820793577,
-      "sigma": 0.01824999999999949,
+      "lam": 3002.4394820796024,
+      "sigma": 0.018249999999998743,
       "dials": [
        [
         "knob_OmegaL",
         1.0
        ],
        [
-        "knob_q_up",
+        "knob_Li7",
         0.0
        ],
        [
-        "knob_q_down",
+        "knob_W0flux",
         0.0
        ]
       ]
      },
      {
-      "lam": 5242409.681850595,
-      "sigma": 0.0004367516169298821,
+      "lam": 5242409.681850593,
+      "sigma": 0.0004367516169298822,
       "dials": [
        [
         "knob_q_down",
@@ -3727,8 +3745,8 @@
       ]
      },
      {
-      "lam": 9656990.90424017,
-      "sigma": 0.000321794849591336,
+      "lam": 9656990.904240167,
+      "sigma": 0.0003217948495913361,
       "dials": [
        [
         "g_s",
@@ -3747,26 +3765,26 @@
     ],
     "solid": [
      {
-      "lam": 3002.4394820793577,
-      "sigma": 0.01824999999999949,
+      "lam": 3002.4394820796024,
+      "sigma": 0.018249999999998743,
       "dials": [
        [
         "knob_OmegaL",
         1.0
        ],
        [
-        "knob_q_up",
+        "knob_Li7",
         0.0
        ],
        [
-        "knob_q_down",
+        "knob_W0flux",
         0.0
        ]
       ]
      },
      {
-      "lam": 5242409.681850595,
-      "sigma": 0.0004367516169298821,
+      "lam": 5242409.681850593,
+      "sigma": 0.0004367516169298822,
       "dials": [
        [
         "knob_q_down",
@@ -3783,8 +3801,8 @@
       ]
      },
      {
-      "lam": 9656990.90424017,
-      "sigma": 0.000321794849591336,
+      "lam": 9656990.904240167,
+      "sigma": 0.0003217948495913361,
       "dials": [
        [
         "g_s",
@@ -3810,7 +3828,6 @@
      "knob_W0flux",
      "knob_beta",
      "knob_btau",
-     "knob_ckm12",
      "knob_ckm13",
      "knob_ckm23",
      "knob_eps_down",
@@ -3843,12 +3860,12 @@
      "mp_scale"
     ],
     "centre_only_sigma": {
-     "W0": 45.34336332678172,
-     "dark_mismatch": 498.5306405848478,
-     "g_s": 0.2774877525620001,
+     "W0": 45.343307463750286,
+     "dark_mismatch": 498.5300269112902,
+     "g_s": 0.2774877483630013,
      "lamHD": Infinity,
      "mp_scale": Infinity,
-     "p": 475.12659175118097,
+     "p": 475.1260058422096,
      "theta2_D": Infinity,
      "thread_amp": Infinity
     },
@@ -3866,8 +3883,8 @@
      "score": 12
     },
     "kept": false,
-    "seconds": 2.6,
-    "evals": 163
+    "seconds": 4.6,
+    "evals": 159
    },
    "ledger": {
     "lights_total": 188,
@@ -3883,6 +3900,7 @@
       "knob_MN2",
       "knob_MN3",
       "knob_branch",
+      "knob_ckm12",
       "knob_ckmd",
       "knob_eps_lepton",
       "knob_q_down",
@@ -3911,7 +3929,6 @@
       "knob_W0flux",
       "knob_beta",
       "knob_btau",
-      "knob_ckm12",
       "knob_ckm13",
       "knob_ckm23",
       "knob_eps_down",
@@ -3929,6 +3946,7 @@
      ],
      "chord": [
       "W0",
+      "ckm12_gst",
       "dark_mismatch",
       "g_s",
       "lepton_circulant",
@@ -3969,7 +3987,7 @@
       "lock": null,
       "control": null,
       "epoch": 0,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U30": {
       "inputs": [
@@ -4905,7 +4923,8 @@
        "nu_m2_knob",
        "nu_m3_knob",
        "knob_nuCP",
-       "lepton_circulant"
+       "lepton_circulant",
+       "ckm12_gst"
       ],
       "outputs": [
        "chi2_f",
@@ -4924,7 +4943,7 @@
       "lock": "C114",
       "control": "fermion.control",
       "epoch": 4,
-      "code_hash": "57044054dc"
+      "code_hash": "3813083b5f"
      },
      "U41": {
       "inputs": [
@@ -5045,7 +5064,7 @@
       "lock": null,
       "control": null,
       "epoch": 1,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U5h": {
       "inputs": [
@@ -5091,7 +5110,7 @@
       "lock": null,
       "control": null,
       "epoch": 1,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U8": {
       "inputs": [
@@ -5120,7 +5139,7 @@
       "lock": null,
       "control": null,
       "epoch": 1,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U9w": {
       "inputs": [
@@ -5151,7 +5170,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U10b": {
       "inputs": [
@@ -5165,7 +5184,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U10c": {
       "inputs": [
@@ -5508,7 +5527,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U18": {
       "inputs": [
@@ -5559,7 +5578,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "c9258a9975"
+      "code_hash": "a265986c09"
      }
     },
     "unit_edges": [
@@ -5716,7 +5735,8 @@
      "fermion_model": 5.0,
      "AD_flat_n": 6.0,
      "nu1_cubic_Ms": 1.0,
-     "lepton_circulant": 0.0
+     "lepton_circulant": 0.0,
+     "ckm12_gst": 0.0
     }
    },
    "scales": {
@@ -9260,6 +9280,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "ckm12_gst": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "Cabibbo from the down-sector texture zero (GST)",
+     "src": "C299",
+     "kind": "master",
+     "active": 0.0
+    },
     "vote:baryon_asymmetry": {
      "kind": "vote",
      "options": [
@@ -9734,7 +9764,7 @@
      "score": 56
     },
     "kept": false,
-    "seconds": 3.1,
+    "seconds": 5.3,
     "evals": 183
    },
    "ledger": {
@@ -9838,7 +9868,7 @@
       "lock": null,
       "control": null,
       "epoch": 0,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U30": {
       "inputs": [
@@ -10774,7 +10804,8 @@
        "nu_m2_knob",
        "nu_m3_knob",
        "knob_nuCP",
-       "lepton_circulant"
+       "lepton_circulant",
+       "ckm12_gst"
       ],
       "outputs": [
        "chi2_f",
@@ -10793,7 +10824,7 @@
       "lock": "C114",
       "control": "fermion.control",
       "epoch": 4,
-      "code_hash": "57044054dc"
+      "code_hash": "3813083b5f"
      },
      "U41": {
       "inputs": [
@@ -10914,7 +10945,7 @@
       "lock": null,
       "control": null,
       "epoch": 1,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U5h": {
       "inputs": [
@@ -10960,7 +10991,7 @@
       "lock": null,
       "control": null,
       "epoch": 1,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U8": {
       "inputs": [
@@ -10989,7 +11020,7 @@
       "lock": null,
       "control": null,
       "epoch": 1,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U9w": {
       "inputs": [
@@ -11020,7 +11051,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U10b": {
       "inputs": [
@@ -11034,7 +11065,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U10c": {
       "inputs": [
@@ -11377,7 +11408,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U18": {
       "inputs": [
@@ -11428,7 +11459,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "c9258a9975"
+      "code_hash": "a265986c09"
      }
     },
     "unit_edges": [
@@ -11585,7 +11616,8 @@
      "fermion_model": 5.0,
      "AD_flat_n": 6.0,
      "nu1_cubic_Ms": 1.0,
-     "lepton_circulant": 0.0
+     "lepton_circulant": 0.0,
+     "ckm12_gst": 0.0
     }
    },
    "scales": {
@@ -15197,6 +15229,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "ckm12_gst": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "Cabibbo from the down-sector texture zero (GST)",
+     "src": "C299",
+     "kind": "master",
+     "active": 0.0
+    },
     "vote:baryon_asymmetry": {
      "kind": "vote",
      "options": [
@@ -15573,7 +15615,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 2.9,
+    "seconds": 5.7,
     "evals": 171
    },
    "ledger": {
@@ -15681,7 +15723,7 @@
       "lock": null,
       "control": null,
       "epoch": 0,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U30": {
       "inputs": [
@@ -16617,7 +16659,8 @@
        "nu_m2_knob",
        "nu_m3_knob",
        "knob_nuCP",
-       "lepton_circulant"
+       "lepton_circulant",
+       "ckm12_gst"
       ],
       "outputs": [
        "chi2_f",
@@ -16636,7 +16679,7 @@
       "lock": "C114",
       "control": "fermion.control",
       "epoch": 4,
-      "code_hash": "57044054dc"
+      "code_hash": "3813083b5f"
      },
      "U41": {
       "inputs": [
@@ -16757,7 +16800,7 @@
       "lock": null,
       "control": null,
       "epoch": 1,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U5h": {
       "inputs": [
@@ -16803,7 +16846,7 @@
       "lock": null,
       "control": null,
       "epoch": 1,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U8": {
       "inputs": [
@@ -16832,7 +16875,7 @@
       "lock": null,
       "control": null,
       "epoch": 1,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U9w": {
       "inputs": [
@@ -16863,7 +16906,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U10b": {
       "inputs": [
@@ -16877,7 +16920,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U10c": {
       "inputs": [
@@ -17220,7 +17263,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U18": {
       "inputs": [
@@ -17271,7 +17314,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "c9258a9975"
+      "code_hash": "a265986c09"
      }
     },
     "unit_edges": [
@@ -17428,7 +17471,8 @@
      "fermion_model": 5.0,
      "AD_flat_n": 8.0,
      "nu1_cubic_Ms": 1.0,
-     "lepton_circulant": 0.0
+     "lepton_circulant": 0.0,
+     "ckm12_gst": 0.0
     }
    },
    "scales": {
@@ -20822,6 +20866,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "ckm12_gst": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "Cabibbo from the down-sector texture zero (GST)",
+     "src": "C299",
+     "kind": "master",
+     "active": 0.0
+    },
     "vote:baryon_asymmetry": {
      "kind": "vote",
      "options": [
@@ -21302,7 +21356,7 @@
      "score": 148
     },
     "kept": false,
-    "seconds": 3.3,
+    "seconds": 4.3,
     "evals": 173
    },
    "ledger": {
@@ -21414,7 +21468,7 @@
       "lock": null,
       "control": null,
       "epoch": 0,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U30": {
       "inputs": [
@@ -22350,7 +22404,8 @@
        "nu_m2_knob",
        "nu_m3_knob",
        "knob_nuCP",
-       "lepton_circulant"
+       "lepton_circulant",
+       "ckm12_gst"
       ],
       "outputs": [
        "chi2_f",
@@ -22369,7 +22424,7 @@
       "lock": "C114",
       "control": "fermion.control",
       "epoch": 4,
-      "code_hash": "57044054dc"
+      "code_hash": "3813083b5f"
      },
      "U41": {
       "inputs": [
@@ -22490,7 +22545,7 @@
       "lock": null,
       "control": null,
       "epoch": 1,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U5h": {
       "inputs": [
@@ -22536,7 +22591,7 @@
       "lock": null,
       "control": null,
       "epoch": 1,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U8": {
       "inputs": [
@@ -22565,7 +22620,7 @@
       "lock": null,
       "control": null,
       "epoch": 1,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U9w": {
       "inputs": [
@@ -22596,7 +22651,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U10b": {
       "inputs": [
@@ -22610,7 +22665,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U10c": {
       "inputs": [
@@ -22953,7 +23008,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "7c94defdd6"
+      "code_hash": "dbf3ef54d0"
      },
      "U18": {
       "inputs": [
@@ -23004,7 +23059,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "c9258a9975"
+      "code_hash": "a265986c09"
      }
     },
     "unit_edges": [
@@ -23298,7 +23353,6 @@
     "U42:PMNS": "IN"
    },
    "held_by": [
-    "knob_ckm12",
     "knob_eps_up",
     "knob_pmns12",
     "knob_q_up"
@@ -23483,7 +23537,6 @@
     "U42:PMNS": "IN"
    },
    "held_by": [
-    "knob_ckm12",
     "knob_eps_up",
     "knob_pmns12",
     "knob_q_up"
@@ -23540,7 +23593,7 @@
     "U29:breaking_during_inflation"
    ],
    "status": "open",
-   "action": "derive c_H from the Kahler coupling of the PS field to the inflaton sector",
+   "action": "open (derivation, unscored on the lead): c_H from the Kahler coupling of the PS field to the inflaton; in the sequestered LVS a D3-brane field at the singularity gets c_H ~ 0 at leading order, so U29 sits at EDGE on branches that score it",
    "closed_by": null,
    "light_states": {
     "U29:breaking_during_inflation": null
@@ -23603,7 +23656,6 @@
     "U54:LHC_wino": "IN"
    },
    "held_by": [
-    "knob_ckm12",
     "knob_eps_up",
     "knob_pmns12",
     "knob_q_up"
@@ -23675,7 +23727,6 @@
     "U42:CKM": "IN"
    },
    "held_by": [
-    "knob_ckm12",
     "knob_eps_up",
     "knob_pmns12",
     "knob_q_up"
@@ -23816,7 +23867,6 @@
     "U4:sum_mnu": "IN"
    },
    "held_by": [
-    "knob_ckm12",
     "knob_eps_up",
     "knob_pmns12",
     "knob_q_up"
@@ -23889,9 +23939,9 @@
   "G46": {
    "what": "scalar field on both sides",
    "lights": [],
-   "status": "open",
-   "action": "the visible and dark scalar potentials mirrored across the flip with the bounce dilations; dark breaking points on the same clock",
-   "closed_by": null,
+   "status": "done",
+   "action": "done: L_dark = L_vis with the four dilations (one action); the dark breaking points (dark recombination, dark QCD, dark weak decoupling) on the same clock in C192b and the dissection timeline",
+   "closed_by": "C192b + timeline",
    "light_states": {},
    "held_by": []
   },
@@ -23918,7 +23968,6 @@
     "U42:down_masses": "IN"
    },
    "held_by": [
-    "knob_ckm12",
     "knob_eps_up",
     "knob_pmns12",
     "knob_q_up"
@@ -23938,7 +23987,6 @@
     "U42:PMNS": "IN"
    },
    "held_by": [
-    "knob_ckm12",
     "knob_eps_up",
     "knob_pmns12",
     "knob_q_up"

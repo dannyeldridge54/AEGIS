@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 10:43",
+ "t": "2026-12-01 10:51",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -381,6 +381,15 @@
    "prepared": []
   },
   "beta_dtheta is chosen, not derived": {
+   "source": "B chosen",
+   "kind": "derivation",
+   "closes": "derive from the host / dynamics",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "ckm12_gst is chosen, not derived": {
    "source": "B chosen",
    "kind": "derivation",
    "closes": "derive from the host / dynamics",
@@ -1031,33 +1040,10 @@
     "PMNS from the D7 sector"
    ]
   },
-  "G50 dark wall uses tadpole room": {
-   "source": "D goalpost",
-   "kind": "geometry",
-   "closes": "the dark-wall branes at the swapped dP1 pair carry D3/D7 charge: subtract it from the host room (now only the visible quiver is counted)",
-   "goalpost": "G50",
-   "status": "open",
-   "note": "",
-   "prepared": [
-    "room left after both walls; does 24 + mirror still fit?"
-   ]
-  },
-  "G51 dark sector anomalies and tadpoles": {
-   "source": "D goalpost",
-   "kind": "theory",
-   "closes": "the mirror quiver at the image point must cancel its own anomalies with its own D7s; not computed",
-   "goalpost": "G51",
-   "status": "open",
-   "note": "",
-   "prepared": [
-    "dark D7 placement",
-    "dark Higgs and the dark electroweak scale"
-   ]
-  },
   "G52 K-theory / global charge consistency": {
    "source": "D goalpost",
    "kind": "geometry",
-   "closes": "discrete (K-theory) tadpoles of the whole O7/O3 configuration with both walls",
+   "closes": "open (tool): K-theory tadpole = probe-brane test (an even number of USp(2) probe zero modes) on the explicit O7/O3 configuration; needs the explicit brane charg",
    "goalpost": "G52",
    "status": "open",
    "note": "",
@@ -2237,6 +2223,29 @@
    "note": "",
    "prepared": []
   },
+  "G50 dark wall uses tadpole room": {
+   "source": "D goalpost",
+   "kind": "geometry",
+   "closes": "the dark-wall branes at the swapped dP1 pair carry D3/D7 charge: subtract it from the host room (now only the visible quiver is counted)",
+   "goalpost": "G50",
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 10:51",
+   "prepared": [
+    "room left after both walls; does 24 + mirror still fit?"
+   ]
+  },
+  "G51 dark sector anomalies and tadpoles": {
+   "source": "D goalpost",
+   "kind": "theory",
+   "closes": "the mirror quiver at the image point must cancel its own anomalies with its own D7s; not computed",
+   "goalpost": "G51",
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 10:51",
+   "prepared": [
+    "dark D7 placement",
+    "dark Higgs and the dark electroweak scale"
+   ]
+  },
   "c296_mcmc.py not in the repo copy": {
    "source": "M repo sync",
    "kind": "wiring",
@@ -2997,6 +3006,33 @@
    "goalpost": null,
    "status": "closed",
    "note": "opened when G56 closed | closed by the wheel 2026-12-01 10:34",
+   "prepared": []
+  },
+  "[G50 opened] room left after both walls; does 24 + mirror still fit?": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "room left after both walls; does 24 + mirror still fit?",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G50 closed",
+   "prepared": []
+  },
+  "[G51 opened] dark D7 placement": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "dark D7 placement",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G51 closed",
+   "prepared": []
+  },
+  "[G51 opened] dark Higgs and the dark electroweak scale": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "dark Higgs and the dark electroweak scale",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G51 closed",
    "prepared": []
   }
  }

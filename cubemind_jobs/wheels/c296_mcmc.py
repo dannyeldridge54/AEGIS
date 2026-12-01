@@ -1,4 +1,4 @@
-"""C296 (G37, real error bars): affine-invariant MCMC (emcee) over the lead's free dials with L = exp(-Phi/2) (Phi = the sieve objective:
+"""C296 (G37, real error bars): affine-invariant MCMC (emcee) over the lead's centre dials (W0, g_s, p, dark_mismatch, thread_amp, mp_scale; knobs held) with L = exp(-Phi/2) (Phi = the sieve objective:
 pulls^2 + bound softplus + discrete residuals), flat priors on each dial's box in its natural (lin/log) coordinate. Not predictive (no new data):
 it replaces the Laplace/Fisher approximation for the error bars. python c296_mcmc.py [steps] -> cloud_runs/C296_mcmc.json"""
 import os, sys, json, time
@@ -6,7 +6,8 @@ import numpy as np, emcee
 os.environ.setdefault('WHEEL_NORECORD', '1')
 from sieve import core as CO, fit as FT
 cand = 'quiver_onehost_lbu'; C = CO.Core(); st = json.load(open(f'cloud_runs/C191_fitall_{cand}.json'))['state']
-P = FT.Problem(C, cand, st); P.keys = [k for k in P.keys if st.get(k) is not None]; P.fixed = {k: v for k, v in st.items() if k not in P.keys}
+P = FT.Problem(C, cand, st); CENTRE = ('W0', 'g_s', 'p', 'dark_mismatch', 'thread_amp', 'mp_scale')   # the centre's continuous dials; knobs held at the record (each knob's own window is in CONTAINERS)
+P.keys = [k for k in P.keys if st.get(k) is not None and k in CENTRE]; P.fixed = {k: v for k, v in st.items() if k not in P.keys}
 P.box = {k: P.box[k] for k in P.keys}; P.lin = {k: P.lin[k] for k in P.keys}
 u0 = P.to_u(st); ev0 = P.eval(u0); phi0 = FT.phi(ev0); score0 = ev0['score']
 DER = ('Vol', 'm32', 'M_s', 'infl_ns', 'r_infl', 'T_rh', 'sum_mnu_eV', 'm_h')
@@ -16,7 +17,7 @@ def lnp(u):
     e = P.eval(u)
     if e['score'] > score0: return -np.inf   # stay on the record's island (no light may flip worse)
     return -0.5*FT.phi(e)
-steps = int(sys.argv[1]) if len(sys.argv) > 1 else 250; nw = max(2*len(P.keys) + 2, 32); t = time.time()
+steps = int(sys.argv[1]) if len(sys.argv) > 1 else 400; nw = max(2*len(P.keys) + 2, 16); t = time.time()
 rng = np.random.default_rng(296); p0 = np.clip(u0 + 1e-3*rng.standard_normal((nw, len(u0))), 0, 1)
 S = emcee.EnsembleSampler(nw, len(u0), lnp); S.run_mcmc(p0, steps, progress=False)
 ch = S.get_chain(discard=steps//3, flat=True); acc = float(np.mean(S.acceptance_fraction))

@@ -2,7 +2,7 @@
  "quiver_mirror": {
   "T1 controls": {
    "PASS": true,
-   "detail": "38/38 PASS "
+   "detail": "43/43 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -29,8 +29,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 264.0, 'room_left': 240.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['gates.py', 'c296_mcmc.py', 'controls.py']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
@@ -44,7 +44,7 @@
  "quiver_onehost": {
   "T1 controls": {
    "PASS": true,
-   "detail": "38/38 PASS "
+   "detail": "43/43 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -71,8 +71,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['gates.py', 'c296_mcmc.py', 'controls.py']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
@@ -86,7 +86,7 @@
  "quiver_onehost_bu": {
   "T1 controls": {
    "PASS": true,
-   "detail": "38/38 PASS "
+   "detail": "43/43 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -113,8 +113,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['gates.py', 'c296_mcmc.py', 'controls.py']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
@@ -128,7 +128,7 @@
  "quiver_onehost_lbu": {
   "T1 controls": {
    "PASS": true,
-   "detail": "38/38 PASS "
+   "detail": "43/43 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -155,8 +155,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['gates.py', 'c296_mcmc.py', 'controls.py']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,

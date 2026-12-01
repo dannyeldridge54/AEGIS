@@ -23,7 +23,7 @@
    "knob_unit": false,
    "code_hash": "89a85d447a",
    "equation": null,
-   "seconds": 0.12699
+   "seconds": 0.16642
   },
   "U3": {
    "title": "U3 tilt",
@@ -45,9 +45,9 @@
    "algebra": false,
    "internal": false,
    "knob_unit": false,
-   "code_hash": "7c94defdd6",
+   "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 0.00011
+   "seconds": 0.00015
   },
   "U30": {
    "title": "U30 fold library",
@@ -351,7 +351,7 @@
    "knob_unit": false,
    "code_hash": "9e05a6d251",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 0.0001
   },
   "U37": {
    "title": "U37 fold fibre inflation",
@@ -446,7 +446,7 @@
    "knob_unit": false,
    "code_hash": "bfda269eea",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 4e-05
   },
   "U39": {
    "title": "U39 SUSY vs inflation scale",
@@ -542,7 +542,7 @@
    "knob_unit": false,
    "code_hash": "cffb4be1ee",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 2e-05
   },
   "U43": {
    "title": "U43 particle containers",
@@ -671,7 +671,7 @@
    "knob_unit": false,
    "code_hash": "181acfd17c",
    "equation": null,
-   "seconds": 0.00012
+   "seconds": 0.0001
   },
   "U45": {
    "title": "U45 LVS closure",
@@ -749,7 +749,7 @@
    "knob_unit": false,
    "code_hash": "181acfd17c",
    "equation": null,
-   "seconds": 6e-05
+   "seconds": 7e-05
   },
   "U47": {
    "title": "U47 unfolding lattice",
@@ -789,7 +789,7 @@
    "knob_unit": false,
    "code_hash": "181acfd17c",
    "equation": null,
-   "seconds": 0.00023
+   "seconds": 0.0003
   },
   "U48": {
    "title": "U48 dark wall (breathing cell)",
@@ -855,7 +855,7 @@
    "knob_unit": false,
    "code_hash": "12400a0683",
    "equation": null,
-   "seconds": 0.00022
+   "seconds": 0.00026
   },
   "U49": {
    "title": "U49 cosmic chronometers",
@@ -920,7 +920,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 3e-05
   },
   "U58": {
    "title": "U58 does the sound ruler drift with time (C183)",
@@ -952,7 +952,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.00553
+   "seconds": 0.00602
   },
   "U59": {
    "title": "U59 dark radiation <-> ruler <-> drift <-> H0 (C184)",
@@ -984,7 +984,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.0009
+   "seconds": 0.00117
   },
   "U60": {
    "title": "U60 the last reheating: volume modulus split + axion dark radiation (C186)",
@@ -1067,7 +1067,7 @@
    "knob_unit": false,
    "code_hash": "004720e794",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 4e-05
   },
   "U62": {
    "title": "U62 DESI DR2 dark energy, three SN sets (C189)",
@@ -1098,7 +1098,7 @@
    "knob_unit": false,
    "code_hash": "6e7dcc5ea7",
    "equation": null,
-   "seconds": 0.001
+   "seconds": 0.00114
   },
   "U65": {
    "title": "U65 blow-up inflation reference lens (C224, not counted)",
@@ -1134,7 +1134,7 @@
    "knob_unit": true,
    "code_hash": "f609627199",
    "equation": null,
-   "seconds": 7e-05
+   "seconds": 8e-05
   },
   "U69": {
    "title": "U69 dark-baryon indirect detection (C288)",
@@ -1165,7 +1165,7 @@
    "knob_unit": false,
    "code_hash": "3c60a9cc1c",
    "equation": null,
-   "seconds": 6e-05
+   "seconds": 4e-05
   },
   "U72": {
    "title": "U72 Lyman-alpha reach of the dark acoustic scale (C284)",
@@ -1358,7 +1358,7 @@
    "knob_unit": false,
    "code_hash": "5c1742393e",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 2e-05
   },
   "U73": {
    "title": "U73 black-hole superradiance (C279)",
@@ -1455,7 +1455,7 @@
    "knob_unit": false,
    "code_hash": "bafc9ca02a",
    "equation": null,
-   "seconds": 0.00455
+   "seconds": 0.00032
   },
   "U63": {
    "title": "U63 rolling dark energy through clocks, EP and birefringence (C194)",
@@ -1495,7 +1495,7 @@
    "knob_unit": false,
    "code_hash": "fde9bb7988",
    "equation": null,
-   "seconds": 0.0007
+   "seconds": 0.00491
   },
   "U51": {
    "title": "U51 growth and G drift",
@@ -1528,7 +1528,7 @@
    "knob_unit": false,
    "code_hash": "c3147941c1",
    "equation": null,
-   "seconds": 0.00057
+   "seconds": 0.00056
   },
   "U52": {
    "title": "U52 gravity sector",
@@ -1604,7 +1604,7 @@
    "knob_unit": false,
    "code_hash": "b96c261733",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 2e-05
   },
   "U55": {
    "title": "U55 flavour knobs",
@@ -1644,7 +1644,7 @@
    "knob_unit": true,
    "code_hash": "d3c8fba724",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 9e-05
   },
   "U56": {
    "title": "U56 everyday nucleons and their dark twins",
@@ -1689,7 +1689,7 @@
    "knob_unit": false,
    "code_hash": "b89e84a14d",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 4e-05
   },
   "U57": {
    "title": "U57 dark atoms vs galaxy cores and clusters",
@@ -1797,7 +1797,8 @@
     "nu_m2_knob",
     "nu_m3_knob",
     "knob_nuCP",
-    "lepton_circulant"
+    "lepton_circulant",
+    "ckm12_gst"
    ],
    "outputs": [
     "chi2_f",
@@ -1843,7 +1844,7 @@
    "algebra": false,
    "internal": false,
    "knob_unit": false,
-   "code_hash": "57044054dc",
+   "code_hash": "3813083b5f",
    "equation": null,
    "seconds": 0.00026
   },
@@ -2060,7 +2061,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 0.00081
+   "seconds": 0.00092
   },
   "U5": {
    "title": "U5 volume mode",
@@ -2082,9 +2083,9 @@
    "algebra": false,
    "internal": false,
    "knob_unit": false,
-   "code_hash": "7c94defdd6",
+   "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 7e-05
+   "seconds": 8e-05
   },
   "U5h": {
    "title": "U5h hold strength",
@@ -2143,7 +2144,7 @@
    "knob_unit": false,
    "code_hash": "02aae8e885",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 5e-05
   },
   "U7": {
    "title": "U7 visible cycle",
@@ -2165,7 +2166,7 @@
    "algebra": false,
    "internal": false,
    "knob_unit": false,
-   "code_hash": "7c94defdd6",
+   "code_hash": "dbf3ef54d0",
    "equation": null,
    "seconds": 3e-05
   },
@@ -2216,7 +2217,7 @@
    "algebra": false,
    "internal": false,
    "knob_unit": false,
-   "code_hash": "7c94defdd6",
+   "code_hash": "dbf3ef54d0",
    "equation": null,
    "seconds": 4e-05
   },
@@ -2273,9 +2274,9 @@
    "algebra": false,
    "internal": false,
    "knob_unit": false,
-   "code_hash": "7c94defdd6",
+   "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 3e-05
   },
   "U10b": {
    "title": "U10b modulus decay rate",
@@ -2298,7 +2299,7 @@
    "algebra": false,
    "internal": false,
    "knob_unit": false,
-   "code_hash": "7c94defdd6",
+   "code_hash": "dbf3ef54d0",
    "equation": null,
    "seconds": 3e-05
   },
@@ -2324,7 +2325,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 7e-05
+   "seconds": 9e-05
   },
   "U10": {
    "title": "U10 \u0394N_eff (modulus)",
@@ -2436,7 +2437,7 @@
    "knob_unit": false,
    "code_hash": "2b67c46c79",
    "equation": null,
-   "seconds": 0.00041
+   "seconds": 0.00474
   },
   "U13": {
    "title": "U13 Higgs vs stability",
@@ -2470,7 +2471,7 @@
    "knob_unit": false,
    "code_hash": "5e7f74246e",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U13w0": {
    "title": "U13w0 wino (anomaly only)",
@@ -2502,7 +2503,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 3e-05
   },
   "U12t": {
    "title": "U12t tan beta (RG)",
@@ -2539,7 +2540,7 @@
    "knob_unit": false,
    "code_hash": "a1c3f417ff",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U13s": {
    "title": "U13s dilaton gaugino (1409.1931)",
@@ -2612,7 +2613,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 6e-05
+   "seconds": 9e-05
   },
   "U14": {
    "title": "U14 alpha_s threshold",
@@ -2716,7 +2717,7 @@
    "knob_unit": false,
    "code_hash": "b6b666ef0f",
    "equation": null,
-   "seconds": 0.00011
+   "seconds": 7e-05
   },
   "U25": {
    "title": "U25 visible sector placement",
@@ -2749,7 +2750,7 @@
    "knob_unit": false,
    "code_hash": "f3c2808ee6",
    "equation": null,
-   "seconds": 0.00015
+   "seconds": 0.00019
   },
   "U26": {
    "title": "U26 assumption lights",
@@ -2906,7 +2907,7 @@
    "algebra": false,
    "internal": false,
    "knob_unit": false,
-   "code_hash": "7c94defdd6",
+   "code_hash": "dbf3ef54d0",
    "equation": null,
    "seconds": 1e-05
   },
@@ -2949,7 +2950,7 @@
    "knob_unit": false,
    "code_hash": "4007b88792",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 5e-05
   },
   "U19": {
    "title": "U19 BBN",
@@ -2981,7 +2982,7 @@
    "knob_unit": false,
    "code_hash": "d6586317ab",
    "equation": null,
-   "seconds": 0.00095
+   "seconds": 0.00097
   },
   "U20": {
    "title": "U20 proton",
@@ -3008,7 +3009,7 @@
    "algebra": true,
    "internal": false,
    "knob_unit": false,
-   "code_hash": "c9258a9975",
+   "code_hash": "a265986c09",
    "equation": null,
    "seconds": 0.00014
   }
@@ -4061,6 +4062,15 @@
   "lepton_circulant": {
    "default": 0.0,
    "why": "C295: Z3 circulant lepton rail (Koide-Brannen a = sqrt2, delta = 2/9); 1 = on",
+   "value": 0.0,
+   "role": "master",
+   "box": null,
+   "in_master": true,
+   "knob": false
+  },
+  "ckm12_gst": {
+   "default": 0.0,
+   "why": "C299: Cabibbo from the down-sector texture zero, theta12 = sqrt(m_d/m_s); 1 = on",
    "value": 0.0,
    "role": "master",
    "box": null,
@@ -7675,7 +7685,16 @@
    ],
    "sha": true,
    "deviations": false,
-   "result": false,
+   "result": true,
+   "units": []
+  },
+  "C299": {
+   "files": [
+    "PREREG_C299_CABIBBO_GST.md"
+   ],
+   "sha": true,
+   "deviations": false,
+   "result": true,
    "units": []
   },
   "C2": {
@@ -8418,18 +8437,20 @@
   },
   "G50": {
    "name": "dark wall uses tadpole room",
-   "lights": [],
-   "closed_by": null,
+   "lights": [
+    "U26:tadpole_room"
+   ],
+   "closed_by": "C146",
    "kind": "geometry",
-   "next": "the dark-wall branes at the swapped dP1 pair carry D3/D7 charge: subtract it from the host room (now only the visible quiver is counted)",
+   "next": "done: C146 - field.wire counts walls = 2 when the mirror wall is on: room_left = 136 - 2 x 24 (quiver D7 budget) = 88 >= bulk_min (U26:tadpole_room IN)",
    "lit": {}
   },
   "G51": {
    "name": "dark sector anomalies and tadpoles",
    "lights": [],
-   "closed_by": null,
+   "closed_by": "C146 + construction",
    "kind": "theory",
-   "next": "the mirror quiver at the image point must cancel its own anomalies with its own D7s; not computed",
+   "next": "done by construction: the mirror quiver is an exact copy of the visible one with its own 24-unit D7 flavour stack (counted in the C146 room); a copy of an anomaly-free quiver+D7 set is anomaly-free. Assumption: the copy is exact (the dilations act on masses/couplings, not on charges)",
    "lit": {}
   },
   "G52": {
@@ -8437,7 +8458,7 @@
    "lights": [],
    "closed_by": null,
    "kind": "geometry",
-   "next": "discrete (K-theory) tadpoles of the whole O7/O3 configuration with both walls",
+   "next": "open (tool): K-theory tadpole = probe-brane test (an even number of USp(2) probe zero modes) on the explicit O7/O3 configuration; needs the explicit brane charges on a723 (not in the engine)",
    "lit": {}
   },
   "G53": {
@@ -8728,6 +8749,7 @@
     "dark_mismatch": 1.0,
     "nu1_cubic_Ms": 1.0,
     "lepton_circulant": 0.0,
+    "ckm12_gst": 0.0,
     "AD_flat_n": 8.0
    },
    "source": {
@@ -8819,6 +8841,7 @@
     "dark_mismatch": 1.0,
     "nu1_cubic_Ms": 1.0,
     "lepton_circulant": 0.0,
+    "ckm12_gst": 0.0,
     "AD_flat_n": 6.0
    },
    "source": {
@@ -8874,6 +8897,7 @@
     "dark_mismatch": 1.0,
     "nu1_cubic_Ms": 1.0,
     "lepton_circulant": 0.0,
+    "ckm12_gst": 0.0,
     "AD_flat_n": 6.0
    },
    "source": {
@@ -8931,6 +8955,7 @@
     "dark_mismatch": 1.0,
     "nu1_cubic_Ms": 1.0,
     "lepton_circulant": 0.0,
+    "ckm12_gst": 0.0,
     "AD_flat_n": 6.0,
     "AD_cut_winding": 2.0
    },
@@ -11696,7 +11721,7 @@
   }
  },
  "score_fitted": 12,
- "fitted_state_size": 45,
+ "fitted_state_size": 46,
  "sectors": {
   "S0": {
    "name": "host geometry and construction (CY host, quiver, branes, tadpoles, O-planes)",
@@ -12254,6 +12279,7 @@
  ],
  "documents": [
   "../../wheels/AGENT_API.md",
+  "../../wheels/GAP_PLAN.md",
   "../../wheels/HANDOFF_TO_AEGIS_CHAT.md",
   "../../wheels/KEEP_GOING.md",
   "../../wheels/LITERATURE_WALLS.md",
@@ -12415,8 +12441,6 @@
    "G47",
    "G48",
    "G49",
-   "G50",
-   "G51",
    "G52",
    "G53",
    "G54",

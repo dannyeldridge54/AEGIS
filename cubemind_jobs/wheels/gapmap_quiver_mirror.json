@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-12-01 10:44",
+ "t": "2026-12-01 10:51",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1049,33 +1049,10 @@
     "PMNS from the D7 sector"
    ]
   },
-  "G50 dark wall uses tadpole room": {
-   "source": "D goalpost",
-   "kind": "geometry",
-   "closes": "the dark-wall branes at the swapped dP1 pair carry D3/D7 charge: subtract it from the host room (now only the visible quiver is counted)",
-   "goalpost": "G50",
-   "status": "closed",
-   "note": "C146: two walls counted, room_left is room minus twice the budget (240 on adf9, 88 on a723)",
-   "prepared": [
-    "room left after both walls; does 24 + mirror still fit?"
-   ]
-  },
-  "G51 dark sector anomalies and tadpoles": {
-   "source": "D goalpost",
-   "kind": "theory",
-   "closes": "the mirror quiver at the image point must cancel its own anomalies with its own D7s; not computed",
-   "goalpost": "G51",
-   "status": "working",
-   "note": "mirror copy cancels anomalies by construction; dark D7 placement is a prepared cup",
-   "prepared": [
-    "dark D7 placement",
-    "dark Higgs and the dark electroweak scale"
-   ]
-  },
   "G52 K-theory / global charge consistency": {
    "source": "D goalpost",
    "kind": "geometry",
-   "closes": "discrete (K-theory) tadpoles of the whole O7/O3 configuration with both walls",
+   "closes": "open (tool): K-theory tadpole = probe-brane test (an even number of USp(2) probe zero modes) on the explicit O7/O3 configuration; needs the explicit brane charg",
    "goalpost": "G52",
    "status": "open",
    "note": "",
@@ -1521,15 +1498,6 @@
    "source": "J crash",
    "kind": "wiring",
    "closes": "guard the unit against that input",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "c299_cabibbo.py not in the repo copy": {
-   "source": "M repo sync",
-   "kind": "wiring",
-   "closes": "copy and commit",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2235,6 +2203,38 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "G50 dark wall uses tadpole room": {
+   "source": "D goalpost",
+   "kind": "geometry",
+   "closes": "the dark-wall branes at the swapped dP1 pair carry D3/D7 charge: subtract it from the host room (now only the visible quiver is counted)",
+   "goalpost": "G50",
+   "status": "closed",
+   "note": "C146: two walls counted, room_left is room minus twice the budget (240 on adf9, 88 on a723)",
+   "prepared": [
+    "room left after both walls; does 24 + mirror still fit?"
+   ]
+  },
+  "G51 dark sector anomalies and tadpoles": {
+   "source": "D goalpost",
+   "kind": "theory",
+   "closes": "the mirror quiver at the image point must cancel its own anomalies with its own D7s; not computed",
+   "goalpost": "G51",
+   "status": "closed",
+   "note": "mirror copy cancels anomalies by construction; dark D7 placement is a prepared cup | closed by the wheel 2026-12-01 10:51",
+   "prepared": [
+    "dark D7 placement",
+    "dark Higgs and the dark electroweak scale"
+   ]
+  },
+  "c299_cabibbo.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 10:51",
    "prepared": []
   },
   "c296_mcmc.py not in the repo copy": {
@@ -3357,6 +3357,24 @@
    "goalpost": null,
    "status": "closed",
    "note": "opened when G42 closed | closed by the wheel 2026-11-30 13:20",
+   "prepared": []
+  },
+  "[G51 opened] dark D7 placement": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "dark D7 placement",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G51 closed",
+   "prepared": []
+  },
+  "[G51 opened] dark Higgs and the dark electroweak scale": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "dark Higgs and the dark electroweak scale",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G51 closed",
    "prepared": []
   }
  }
