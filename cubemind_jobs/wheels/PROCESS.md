@@ -60,3 +60,29 @@ A phase is not done until its own work is shown to run right.
 - **Honest labels:** derived, postulated, knob or declared. Numerical evidence is not proof.
 - **Keep it cheap:** low cost, high integrity.
 - **Safety lines:** never press Zenodo Publish, never type passwords, and the O3 count waits for Danny's go.
+
+## Finish line: the UFE fully derived and ready to present (Danny 13:54, 2026-12-01)
+This is a standing step of the plan. The loop does not end until every number in the equation is derived (no knob) and the write-up is presentable.
+
+**Done means:**
+- every knob is replaced by a derivation from the geometry;
+- each derivation is locked first and lands inside the window the data measure (C316/C317);
+- the board stays all IN;
+- the Status Paper and the Equation doc are regenerated from the engine.
+
+**The eight roots, in order of how much each one frees** (gaps freed, then the build that closes it):
+
+1. **R1 flavour (8 gaps):** compute the quartic dP3 couplings. Build a dimer/brane-tiling module for the 18-field phase, then add the quartic F-term coefficients from the local geometry. Acceptance: q_up, eps_up and pmns12 land inside their windows (±1–20%).
+2. **R4 dark energy + volume-field decay (4 gaps):**
+   - Z: derive the Giudice–Masiero coupling from the Higgs Kähler metric at the dP3 point. It must give Z ≳ 3.
+   - w0/wa: a late-time mechanism, acting at z < 2.
+3. **R2 W0 (2 gaps):** a flux-vacuum search on a723 (periods over h21 = 49, then a flux scan). Acceptance: W0 = 10 ± 1 at g_s = 0.12. This is also the hub: re-derive every window afterwards.
+4. **R3 hypercharge cycle (2 gaps):** loop (α′ and g_s) stabilisation of the spare Kähler moduli on the toric data (sieve.toric). Acceptance: τ_Y between 80.8 and 85.4.
+5. **R5 dark photon / hidden condensate (2 gaps):** a Stückelberg mass for the dark U(1) from a closed-string axion on the host. Acceptance: 2.5e-6 eV < m < 0.1 GeV.
+6. **R6 the cosmological constant (1 gap):** no derivation exists in physics. Present it as a declared input, labelled.
+7. **R7 data tensions (4 gaps):** not derivable. Present them as data tensions with both measurements shown, and rescore when new data arrive.
+8. **R8 (2 gaps):**
+   - G19 waits on the next K_L → μe search;
+   - G52 needs the explicit D7 placement per divisor from the R2/R3 builds, then the probe-brane parity check.
+
+**Presentation step (after each root closes):** regenerate the Equation doc and the Status Paper from the engine, republish the Field Explorer, and run the full teething.

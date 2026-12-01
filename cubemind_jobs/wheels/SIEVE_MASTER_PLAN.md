@@ -512,3 +512,6 @@ Every slow piece is now either incremental or a background job keyed by its inpu
 | Controls, tests | every code change | unchanged (they gate verdicts) |
 
 **Rule from now on:** a new piece of work is wired in this way from the start. It gets an input key and a cache; if it takes more than about 5 s it becomes a background job; it takes the fastest exact method first (closed forms before searches, vectorised before loops); and both cores are used without starving the runner.
+
+## 17. Finish line: fully derived and presentable (Danny 13:54)
+See PROCESS.md, "Finish line". There are eight roots (R1–R8), and each has a build and an acceptance window. Order: R1 flavour → R4 dark energy / decay → R2 W0 (the hub) → R3 hypercharge → R5 dark photon. R6 and R7 are presented as a declared input and as data tensions. R8 follows the builds. The plan is not done until every knob is derived and the docs are regenerated from the engine.
