@@ -1047,3 +1047,4 @@ NameError: name 'w0' is not defined. Did you mean: 'W0'?
 - quiver_onehost_lbu gate U19:DH19: None -> CLOSED
 - quiver_onehost_lbu gate U20:mp: None -> CLOSED
 - quiver_onehost_lbu: 82/126 gates closed; containers not solid both ways: ['knob_nuCP']
+- TEETH FAIL (verdicts held until fixed): quiver_onehost  T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U57:cores_ions'] | quiver_onehost_bu T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U57:cores_ions'] | quiver_onehost_lbu T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U57:cores_ions']

@@ -59,8 +59,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": true,
-   "detail": "closed but should not be []; gate cards out of step with lenses []"
+   "PASS": false,
+   "detail": "closed but should not be []; gate cards out of step with lenses ['U57:cores_ions']"
   },
   "T6 numbers": {
    "PASS": true,
@@ -101,8 +101,50 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
+   "PASS": false,
+   "detail": "closed but should not be []; gate cards out of step with lenses ['U57:cores_ions']"
+  },
+  "T6 numbers": {
    "PASS": true,
-   "detail": "closed but should not be []; gate cards out of step with lenses []"
+   "detail": "crashed []; non-finite outputs []"
+  },
+  "T7 field": {
+   "PASS": true,
+   "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
+  },
+  "T8 mirror": {
+   "PASS": true,
+   "detail": "differ []; not in repo []"
+  },
+  "T9 numbers hold": {
+   "PASS": true,
+   "detail": "drift []; expected changes re-blessed []"
+  },
+  "T10 swallowed": {
+   "PASS": true,
+   "detail": "control True; hits {}"
+  }
+ },
+ "quiver_onehost_lbu": {
+  "T1 controls": {
+   "PASS": true,
+   "detail": "29/29 PASS "
+  },
+  "T2 wiring": {
+   "PASS": true,
+   "detail": "unwired dials []; loose data/strings []"
+  },
+  "T3 rules": {
+   "PASS": true,
+   "detail": "no lock []; no control []"
+  },
+  "T4 votes": {
+   "PASS": true,
+   "detail": "dedupe names missing lenses []; alternatives names missing []"
+  },
+  "T5 gates": {
+   "PASS": false,
+   "detail": "closed but should not be []; gate cards out of step with lenses ['U57:cores_ions']"
   },
   "T6 numbers": {
    "PASS": true,
