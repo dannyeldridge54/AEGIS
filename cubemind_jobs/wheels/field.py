@@ -1,3 +1,4 @@
+import functools
 """The field mirror (Danny, 30 Nov): the program is laid out the way the field is.
   SOURCES   the geometry itself (fold or quiver + host): cycles, stacks, intersections, fluxes -> structural facts, computed, never typed in.
   MASTER    the few true choices (moduli and initial conditions): Vol or unification, W0, g_s, N_e, C_loop, theta_a, soft sign ...
@@ -21,6 +22,16 @@ def o7_spin(c):
     import numpy as np; v = np.rint(Ke[o, o, :]).astype(int); return 1.0 if all(x % 2 == 0 for x in v) else 0.0
 def n_o3(weights, deg, k):
     import poles; return float(sum(1 for c in poles.fixed_components(weights, deg, k) if c['dim'] == 0))
+@functools.lru_cache(maxsize=None)
+def n_o3_toric(h, k):
+    """C309 D1: isolated O3 count on the RESOLVED host from the toric tool (sieve.toric, cached), engine index k (0-based; flips x_k -> -x_k).
+    Adopted only if clean: no O5 component, the same count in every phase; else -1 (not counted)."""
+    try:
+        e = [r for r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hodge_all.json'))) if r['hash'] == h][0]
+        from sieve import toric as TO; o = TO.analyse(e['w'], e['d'], flip=(k,), ntri=10, seed=309); ph = o['phases']
+        n = {p['N_O3'] for p in ph}
+        return float(n.pop()) if len(n) == 1 and not any(p['O5_present'] for p in ph) else -1.0
+    except Exception: return -1.0
 def source_quiver_dp3(spec):
     """C146 one host: SM-like quiver at the dP3 point (C122 18-field phase, C137 unique superpotential) on spec['host']; dark wall at the swapped dP1 pair."""
     import dpquiver as DQ
@@ -38,7 +49,7 @@ def source_quiver_dp3(spec):
                 visible_mode=2.0, NY_u=0.0, NY_d=0.0, quiver_D7_min=float(s18['D7_needed']), quiver_tadpole_solutions=1.0,
                 chi_geom=2.0*(hod[1] - hod[0]), fold_room_whitney=c['room'], fold_h21m=st['bulk']/0.39 - 1, bulk_min=st['bulk'],
                 dPn_available=1.0 if shrink.get('shrink_ratio', 0) > 1e3 else 0.0, fold_O7_spin=o7_spin(c), d7_tadpole_eff=1.0 if 2*s18['D7_needed'] <= c['room'] else 0.0,
-                dark_pair_present=1.0 if pairs else 0.0)
+                dark_pair_present=1.0 if pairs else 0.0, N_O3=n_o3_toric(h, int(O7[1:])))   # C309 D1
 def source_quiver(spec):
     if spec.get('kind') == 'dP3': return source_quiver_dp3(spec)
     import quiver as Q

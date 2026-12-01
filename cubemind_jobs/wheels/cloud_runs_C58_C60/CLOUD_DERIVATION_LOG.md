@@ -3272,3 +3272,13 @@ Each bond was scanned with everything else held at the record. The window is whe
   - x3 flip: 1 + 23 = 24;
   - x2x3x4x5 flip: 6 + 1 = 7.
 - **Next:** wire the flip as a board rail (host:x2 / x3 / x2345). The board must then rederive the D3 room, the O3 light and the D7 budget from the chosen flip.
+
+## C309 D1: G60 closed. The board's host flip is the clean one; N_O3 = 4, O3 light IN (2026-12-01)
+- **Index convention:** the engine counts coordinates from 0, so its "x2" is the weight-12 coordinate. On that flip:
+  - O7 χ = 92 (3 components), no O5, N_O3 = 4 in every phase;
+  - χ(Fix) = 96, inside the 80–100 window.
+  - The broken flip found in the C309 run was the weight-2 coordinate.
+- **Wiring:** field.n_o3_toric now feeds N_O3 into the dP3 host path. It takes the toric count only when the flip is clean (no O5, the same in every phase); otherwise N_O3 = −1.
+- **Lead:** score 16 → 12; lights 129 → 130 IN, 4 → 3 EDGE (U36:O3_poles goes EDGE → IN).
+- **Teething:** tests 12/12; the other candidates also read N_O3 = 4.
+- **Correction:** the old "χ(Fix) = 72" was |χ(X)| = 2(h21 − h11), not χ(Fix).
