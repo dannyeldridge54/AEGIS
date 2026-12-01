@@ -333,7 +333,7 @@ def u35(vol_balance_max, Vol):
     reach = vol_balance_max*40.83**1.5
     return dict(Vol_reach=reach, light_volume_balance=L['IN'] if reach >= Vol else (L['EDGE'] if reach >= Vol/10 else L['OUT']))
 
-def u36(Vol, M_PS, beta_c_gamma, beta_dtheta, beta_calibrated, strings_scale, room_left, bulk_min, W0_explicit, N_O3, rotation_mechanism, knob_beta=0.0, knob_W0flux=0.0, knob_NO3=0.0):
+def u36(Vol, M_PS, beta_c_gamma, beta_dtheta, beta_calibrated, strings_scale, room_left, bulk_min, W0_explicit, N_O3, rotation_mechanism, knob_beta=0.0, knob_W0flux=0.0, knob_NO3=0.0, AD_tuning_P=-1.0):
     if knob_W0flux: W0_explicit = 1.0   # C162 knobs
     if knob_NO3: N_O3 = knob_NO3
     """C102 refraction, poles, twist and spin, quantified.
@@ -349,7 +349,7 @@ def u36(Vol, M_PS, beta_c_gamma, beta_dtheta, beta_calibrated, strings_scale, ro
                 light_birefringence=(gl((knob_beta - _REG['beta_birefringence_deg'][0])/_REG['beta_birefringence_deg'][1]) if knob_beta and 'beta_birefringence_deg' in _REG else (gl(z) if beta_calibrated >= 0.5 else L['EDGE'])),
                 light_cosmic_strings=L['IN'] if Gmu < R['Gmu_cosmic_strings_max'][0] else L['OUT'],
                 light_G3_room=L['IN'] if room_left >= bulk_min else L['OUT'], light_W0_explicit=L['IN'] if W0_explicit >= 0.5 else L['EDGE'],
-                light_O3_poles=L['IN'] if N_O3 >= 0 else L['EDGE'], light_matter_asymmetry=L['IN'] if rotation_mechanism >= 0.5 else L['EDGE'])
+                light_O3_poles=L['IN'] if N_O3 >= 0 else L['EDGE'], light_matter_asymmetry=L['IN'] if rotation_mechanism >= 0.5 else L['EDGE'], **({'AD_tuning_P': AD_tuning_P, 'light_asymmetry_tuning': L['IN'] if AD_tuning_P >= 0.10 else (L['EDGE'] if AD_tuning_P >= 0.01 else L['OUT'])} if AD_tuning_P >= 0 else {}))
 
 def u37(Vol, fibre_present, N_e_fibre, C_loop, thread_on_visible):
     """C105 (locked) fibre inflation on the fold's own D^2 = 0 divisor (Cicoli-Burgess-Quevedo 0808.0691): V = V0(3 - 4 e^{-phi/sqrt3}).
@@ -609,7 +609,7 @@ rows = [
  ('U33 dark ladder', E('U33', ['dark_slot_decoupled', 'dark_slot_portal', 'm_dark_glueball', 'H_INF'], ['m_dark_over_Hinf', 'rung_dark', 'light_dark_slot', 'light_dark_decoupled', 'light_dark_abundance', 'light_dark_Neff'], u33), 'CONDITIONAL'),
  ('U34 flavour and dark abundance', E('U34', ['yukawa_points', 'MR_mechanism', 'dark_abund_lo', 'dark_abund_hi'], ['light_yukawa', 'light_light_generation', 'light_neutrino_mass', 'light_dark_abundance_band'], u34), 'CONDITIONAL'),
  ('U35 volume balance', E('U35', ['vol_balance_max', 'Vol'], ['Vol_reach', 'light_volume_balance'], u35), 'CONDITIONAL'),
- ('U36 refraction, poles, twist, spin', E('U36', ['Vol', 'M_PS', 'beta_c_gamma', 'beta_dtheta', 'beta_calibrated', 'strings_scale', 'room_left', 'bulk_min', 'W0_explicit', 'N_O3', 'rotation_mechanism', 'knob_beta', 'knob_W0flux', 'knob_NO3'], ['beta_pred_deg', 'z_birefringence', 'Gmu', 'room_shift_O3', 'flux_margin', 'light_birefringence', 'light_cosmic_strings', 'light_G3_room', 'light_W0_explicit', 'light_O3_poles', 'light_matter_asymmetry'], u36), 'CONDITIONAL'),
+ ('U36 refraction, poles, twist, spin', E('U36', ['Vol', 'M_PS', 'beta_c_gamma', 'beta_dtheta', 'beta_calibrated', 'strings_scale', 'room_left', 'bulk_min', 'W0_explicit', 'N_O3', 'rotation_mechanism', 'knob_beta', 'knob_W0flux', 'knob_NO3', 'AD_tuning_P'], ['beta_pred_deg', 'z_birefringence', 'Gmu', 'room_shift_O3', 'flux_margin', 'AD_tuning_P', 'light_birefringence', 'light_cosmic_strings', 'light_G3_room', 'light_W0_explicit', 'light_O3_poles', 'light_matter_asymmetry', 'light_asymmetry_tuning'], u36), 'CONDITIONAL'),
  ('U37 fold fibre inflation', E('U37', ['Vol', 'fibre_present', 'N_e_fibre', 'C_loop', 'thread_on_visible'], ['ns_fibre', 'ns_leading_order', 'r_fibre', 'W0_needed', 'M_inf', 'M_s_over_Minf', 'light_fibre_ns', 'light_fibre_r', 'light_fibre_W0', 'light_fibre_EFT', 'light_fibre_visible'], u37), 'CONDITIONAL'),
  ('U38 soft masses and zero crossing', E('U38', ['m32', 'Vol', 'visible_local', 'soft_corr_sign', 'tanb_in', 'seq_power', 'knob_EWSB'], ['M_half', 'm0_sq', 'm_stop', 'Q_cross', 'Q_cross_over_soft', 'log10_MS_soft', 'light_soft_scale', 'light_no_tachyon', 'light_radiative_EWSB'], u38), 'CONDITIONAL'),
  ('U39 SUSY vs inflation scale', E('U39', ['Vol', 'visible_p', 'r_infl', 'KL_bound', 'H_INF', 'm32'], ['H_inf', 'r_used', 'm32_min', 'm_stop_min', 'r_max_for_Higgs', 'H_barrier', 'q_barrier', 'r_max_LVS', 'litebird_sees', 'light_susy_inflation', 'light_r_prediction', 'light_lvs_barrier'], u39), 'CONDITIONAL'),

@@ -362,7 +362,8 @@
      "thread_amp": 0.0001,
      "kappa_decay": 1.0,
      "dark_mismatch": 1.0,
-     "nu1_cubic_Ms": 1.0
+     "nu1_cubic_Ms": 1.0,
+     "AD_flat_n": 8.0
     },
     "fixed": {
      "strings_scale": 2,
@@ -492,7 +493,8 @@
      "thread_amp": 0.0001,
      "kappa_decay": 1.0,
      "dark_mismatch": 1.0,
-     "nu1_cubic_Ms": 1.0
+     "nu1_cubic_Ms": 1.0,
+     "AD_flat_n": 6.0
     },
     "fixed": {
      "strings_scale": 2,
@@ -1241,6 +1243,10 @@
   },
   "knob_mgD": {
    "role": "knob"
+  },
+  "AD_flat_n": {
+   "role": "assumption",
+   "note": "C217: AD lift order (4 L.Hu, 6 udd, 8 PS udd nu_H^c with matter parity)"
   }
  },
  "scan_lanes": {
@@ -1673,7 +1679,8 @@
  "alternatives": {
   "baryon_asymmetry": [
    "U36:matter_asymmetry",
-   "U41:leptogenesis"
+   "U41:leptogenesis",
+   "U36:asymmetry_tuning"
   ],
   "dark_energy_identity": [
    "U63:scalar_axion",

@@ -2445,3 +2445,20 @@ The chance that a random phase lands within a factor 2 of the needed value is ab
 - One-host: u^c d^c d^c, n = 6, about 1–4% tuning.
 - Mirror: n = 8 needs about 0.1%; an n = 6 B−L-neutral PS direction would ease it but has not been found.
 - The C215 table's "IN" is amended to "enough, but overproduces unless δ is small".
+
+## C217 — the AD route on the board, with a two-sided tuning light (lock PREREG_C217)
+
+- **New assumption dial AD_flat_n** (one-host 6 = u^c d^c d^c; mirror 8 = PS u^c d^c d^c ν^c_H with matter parity). field.py computes δ_needed from the C215 formula at T_R = min(T_rh, T_d).
+- **New light U36:asymmetry_tuning.** P_win is the chance a random phase lands within ×2 of δ_needed. IN ≥ 10%, EDGE ≥ 1%, else OUT. It joins the 'alternatives' vote for baryon_asymmetry.
+
+| | P_win at rest (z = 1) | light | P_win at the fitted z (estimate) |
+|---|---|---|---|
+| one-host | 3.5% | **EDGE** | ~0.6% (OUT) |
+| mirror | 0.22% | **OUT** | ~0.03% (OUT) |
+
+**Reading.**
+- The asymmetry is now an honest two-sided test. The fit's preferred Giudice–Masiero z (5–6, set by the axion dark radiation) heats T_d and makes the overproduction worse. So the asymmetry pulls z down while N_eff pulls it up: a real tension, now visible on the board.
+- One-host: EDGE at z = 1, OUT at the fitted z.
+- Mirror: OUT.
+- G24 stays the deepest shared wall, now quantified.
+- Teeth all pass except T8 (repo copy), fixed by this commit. Gate cards regenerated.
