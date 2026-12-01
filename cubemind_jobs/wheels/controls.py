@@ -92,9 +92,11 @@ def c_breaks():   # C185: Gamma = H rule puts our neutrino decoupling at 1.0-1.6
     import breaks as BK; r = BK.control(); return dict(PASS=r['ok'], T_nu_dec_MeV=r['T_nu_dec_MeV'])
 def c_moduli():   # C186: LVS dark-radiation prefactor 3.43 (1403.6810) and rate ratio
     import moduli_dr as M; r = M.control(); return dict(PASS=r['ok'], prefactor=r['prefactor'])
+def c_ruler_table():   # C189: the stored (w0, wa) ruler table matches a direct fit off-grid within 0.1 sigma
+    import sound as S; r = S.ruler_table_control(); return dict(PASS=bool(r['ok']), off_grid_err_sigma=float(r['off_grid_err_sigma']))
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

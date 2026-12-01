@@ -135,7 +135,7 @@ def _table():
     if _TAB is not None: return _TAB
     import hashlib, inspect, pickle, boltz as B_
     R = REG(); key = hashlib.sha256((inspect.getsource(model) + inspect.getsource(chi2_drift) + inspect.getsource(fit_drift) + inspect.getsource(fit_coupled) + inspect.getsource(_u58.__wrapped__)
-                                     + inspect.getsource(_u59.__wrapped__) + inspect.getsource(B_) + repr((R['omega_m'], R['omega_b'], DESI, TH))).encode()).hexdigest()[:16]
+                                     + inspect.getsource(_u59.__wrapped__) + inspect.getsource(B_) + repr((R['omega_m'], R['omega_b'], DESI, TH, _W0G, _WAG))).encode()).hexdigest()[:16]
     fn = os.path.join(HERE, 'cloud_runs', f'.ruler_table_{key}.pkl')
     try: _TAB = pickle.load(open(fn, 'rb')); return _TAB
     except Exception: pass

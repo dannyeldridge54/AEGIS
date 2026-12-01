@@ -1836,3 +1836,7 @@ Gaps that were not on any list:
     - Control: the interpolation must sit within 0.1σ of a direct fit off-grid. The first 14 × 9 grid gave 0.14σ, so it is refined to 0.25 steps in wa. The threshold was not changed.
   - **Bug:** at unphysical corners of the box (H² ≤ 0) E(z) crashed with a math domain error. Both post.py runs and the teeth failed that turn, and the verdicts were held. These corners now get a huge χ² instead.
   - **METRONOME (C185), mirror:** swing amplitudes 5.05 (in) → 1.51 (out) → 1.51 (in) → 1.51 (out). The first back-swing moves the inner rings, as Danny predicted; it then settles into a **steady tick that does not die out**. Four containers keep trading every swing: knob_MN3, knob_btau, W0 and dark_mismatch. These are two-home containers coupled across rings, and the clearest derivation targets. The one-host run crashed on the old code and reruns on the next slow pass.
+- Loop tick 7 (20:50–21:05):
+  - Ruler table bug: the cache key lacked the grid, so the 14×17 code loaded the old 14×9 file (KeyError). The key now includes the grid, and the stale file was dropped.
+  - The fast track was paused while the table rebuilt (441 s): 14 × 17, off-grid error 0.09σ, which passes the 0.1σ control.
+  - c_ruler_table was added to the controls. The fast track was restarted on the table (task b0de1d481).
