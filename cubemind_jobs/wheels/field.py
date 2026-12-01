@@ -214,7 +214,7 @@ def strings(master, src, branch):
     return d
 
 KNOB_ARGS = ('knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd', 'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'knob_nuCP', 'knob_beta', 'knob_W0flux', 'knob_NO3',
-             'knob_EWSB', 'knob_M1', 'knob_hid', 'knob_n_dark', 'knob_Li7', 'knob_OmegaL', 'knob_S8')
+             'knob_EWSB', 'knob_M1', 'knob_hid', 'knob_n_dark', 'knob_Li7', 'knob_OmegaL', 'knob_S8', 'knob_zGM', 'knob_zD')
 ROLE_ORDER = ('master', 'registry', 'geometry', 'string', 'inherited', 'assumption', 'target', 'constant', 'inert', 'UNWIRED')
 _SRC = {}
 def wire(cand, quiet=False, over=None):

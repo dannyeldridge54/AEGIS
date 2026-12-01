@@ -1723,3 +1723,19 @@ Containers that change ring:
 - one-host: thread_amp R2 → R1, p R3 → R2, because its PS breaking sits at the string scale.
 
 The metronome test (do outer swings move inner windows?) is running.
+
+## C186 — the last reheating sets the dark split (PREREG C186, lock 859db0d; 2026-11-30)
+On the wheel as **U60** (moduli_dr.py). The control passes: the prefactor is 3.430, matching arXiv:1403.6810's 3.43.
+- In LVS the volume modulus τ_b is light: m = m32/√Vol ≈ 1.0e11 GeV on the mirror and 1.8e11 on the one-host.
+- It decays last, at T_d = 1.9e6 GeV on the mirror (4.6e6 on the one-host). That is below the inflaton reheating, so **moduli_last is IN on both**. On the mirror it is also below where the dark side breaks off (7.3e6, C185), so **this decay is what fixes the visible/dark split (G27).**
+
+**Scored at the field's natural values** (z = 1, one Higgs pair, the copy symmetry giving the dark Higgs the same coupling):
+- axion dark radiation ΔN_a = 1.43 → **OUT**. N_eff = 2.99 ± 0.07 allows ≤ 0.09.
+- dark split = 1.0 (half the energy to the dark side) → **OUT**. The container allows ≤ 0.0067.
+
+**Needed:** a Giudice–Masiero coupling z ≥ 4.1, and the dark Higgs coupling to τ_b weaker by z_D/z ≤ 0.08. These are now knobs knob_zGM (G63) and knob_zD (G27). With z = 3.5 and z_D/z = 0.05: axion DR is EDGE and the split is IN.
+
+**Pattern link (reported, not scored):**
+- ΔN_a = 1.43/z². For z = 3.0–4.0 this gives ΔN_a = 0.09–0.16, exactly the extra radiation the sound ruler wanted in C184 (0.09–0.154).
+- So the volume modulus axion, not the dark side, can supply the radiation that removes the pitch drift and lifts H0.
+- That leaves one condition for the dark sector: it must couple weakly to τ_b. The visible and dark quivers sit on different singularities, so z_D ≠ z is allowed. Copy symmetry alone does not force it.

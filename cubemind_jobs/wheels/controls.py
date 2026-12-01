@@ -90,9 +90,11 @@ def c_neff():   # C184: CAMB r_drag at N_eff 3.044 = Planck control, falls with 
     import boltz as B; r = B.neff_control(); return dict(PASS=bool(r['ok']), r0=r['r0'], ratio_at_1=r['ratio_at_1'])
 def c_breaks():   # C185: Gamma = H rule puts our neutrino decoupling at 1.0-1.6 MeV
     import breaks as BK; r = BK.control(); return dict(PASS=r['ok'], T_nu_dec_MeV=r['T_nu_dec_MeV'])
+def c_moduli():   # C186: LVS dark-radiation prefactor 3.43 (1403.6810) and rate ratio
+    import moduli_dr as M; r = M.control(); return dict(PASS=r['ok'], prefactor=r['prefactor'])
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

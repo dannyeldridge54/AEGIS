@@ -1,0 +1,26 @@
+"""C186 the last reheating (lock PREREG_C186): the LVS volume modulus decays last; its decay fixes the visible/dark split and adds axion dark radiation.
+Rates from arXiv:1208.3562 / 1403.6810 (Eq. 2.8)."""
+import math, json, os
+MP = 2.435e18; HERE = os.path.dirname(os.path.abspath(__file__))
+def pref(g): return (43/7)*(10.75/g)**(1/3)
+def calc(m32, Vol, T_rh, z=1.0, nH=1.0, zD_ratio=1.0, nHD=1.0, g=106.75):
+    m = m32/math.sqrt(Vol); u = m**3/(48*math.pi*MP**2)
+    Ga, Gv, Gd = u, 2*z*z*nH*u, 2*(zD_ratio*z)**2*nHD*u
+    Td = (90/(math.pi**2*g))**0.25*math.sqrt((Ga + Gv + Gd)*MP)
+    return dict(m_taub=m, T_d=Td, dN_axion=pref(g)*Ga/Gv, branching=Gd/Gv)
+def control():
+    p = pref(247/4); return dict(prefactor=p, ok=abs(p/3.43 - 1) < 0.01 and abs(calc(1e10, 1e4, 1e9, z=1.3)['dN_axion']*2*1.69/pref(106.75) - 1) < 1e-9)
+def u60(m32, Vol, T_rh, knob_zGM=0.0, knob_zD=0.0):
+    R = json.load(open(os.path.join(HERE, 'data_registry.json'))); N, sN = R['N_eff'][0], R['N_eff'][1]
+    z = knob_zGM or 1.0; zr = knob_zD or 1.0; c = calc(m32, Vol, T_rh, z=z, zD_ratio=zr)
+    pull = (3.044 + c['dN_axion'] - N)/sN; L = lambda p: 0.0 if abs(p) <= 2 else (1.0 if abs(p) <= 3 else 2.0)
+    br = c['branching']; split = 0.0 if br <= 0.0067 else (1.0 if br <= 0.02 else 2.0)
+    out = dict(m_taub=c['m_taub'], T_d_moduli=c['T_d'], dN_axion=c['dN_axion'], dark_split=br, light_moduli_axionDR=L(pull), light_moduli_split=split)
+    if c['T_d'] < T_rh: out['light_moduli_last'] = 0.0
+    z_need = math.sqrt(pref(106.75)/(2*max(N + 2*sN - 3.044, 1e-6))); out.update(z_needed=z_need, zD_ratio_needed=math.sqrt(0.0067))
+    return out
+if __name__ == '__main__':
+    import field as FD
+    print('control', control())
+    for cnd in ('quiver_mirror', 'quiver_onehost'):
+        g, d, der, *_ = FD.wire(cnd); print(cnd, {k: (round(v, 4) if abs(v) > 1e-3 else v) for k, v in u60(d['m32'], d['Vol'], d['T_rh']).items()})
