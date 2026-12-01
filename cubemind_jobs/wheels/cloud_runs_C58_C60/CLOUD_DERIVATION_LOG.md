@@ -3146,3 +3146,8 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
 - **Result: PASS.** With the rail on and the two lepton knobs off, the score stays 12, Φ stays 34.948 and the lepton masses stay IN.
 - **Adopted on the lead.** The lepton masses now come from √m_k = μ(1 + √2 cos(2/9 + 2πk/3)): two knobs become two postulated constants, labelled post-data.
 - **D1:** the U55 knob-window light now reads the rail's lepton pair when the rail is on.
+
+## C297 — b–τ unification at M_PS (PREREG C297; 2026-12-01)
+**OUT, as predicted.** y_b/y_τ at M_PS = 0.714 (it would be 1 for PS equality), and it barely moves with tan β.
+- knob_btau stays. A Clebsch factor or a large threshold correction would be needed.
+- **Lead for later:** a Georgi–Jarlskog-type factor from the Higgs' PS embedding. It would need its own lock.

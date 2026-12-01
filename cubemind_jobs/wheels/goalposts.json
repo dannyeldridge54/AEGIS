@@ -296,7 +296,7 @@
     "U29:breaking_during_inflation"
    ],
    "kind": "calculation",
-   "next": "derive c_H from the Kahler coupling of the PS field to the inflaton sector"
+   "next": "open (derivation, unscored on the lead): c_H from the Kahler coupling of the PS field to the inflaton; in the sequestered LVS a D3-brane field at the singularity gets c_H ~ 0 at leading order, so U29 sits at EDGE on branches that score it"
   },
   {
    "id": "G26",
@@ -537,7 +537,8 @@
    "name": "scalar field on both sides",
    "lights": [],
    "kind": "theory",
-   "next": "the visible and dark scalar potentials mirrored across the flip with the bounce dilations; dark breaking points on the same clock"
+   "next": "done: L_dark = L_vis with the four dilations (one action); the dark breaking points (dark recombination, dark QCD, dark weak decoupling) on the same clock in C192b and the dissection timeline",
+   "closed_by": "C192b + timeline"
   },
   {
    "id": "G47",

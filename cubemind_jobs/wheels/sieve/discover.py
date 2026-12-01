@@ -1,0 +1,76 @@
+"""THE SIEVE - law discovery from data (plan 16.2 M6). Symbolic regression (gplearn genetic programming) with a parsimony pressure,
+then sympy simplification and constant snapping, then sieve.datafit's simplest-wins check. Benchmark: the AI Feynman equations (PMLB metadata).
+  python -m sieve.discover --bench [N]  -> cloud_runs/DISCOVER_FEYNMAN.json"""
+import os, sys, re, json, time, math, glob
+import numpy as np
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, HERE)
+PMLB = '/home/claude/ext/pmlb/datasets'
+
+def discover(X, y, names, generations=25, population=1500, seed=0, time_limit=60):
+    """returns the best expression (sympy text), R^2 on held-out data, and its size"""
+    from gplearn.genetic import SymbolicRegressor
+    from gplearn.functions import make_function
+    pexp = make_function(function=lambda a: np.exp(np.clip(a, -50, 50)), name='exp', arity=1)
+    import sympy as sp
+    n = len(y); idx = np.random.default_rng(seed).permutation(n); tr, te = idx[:int(.75*n)], idx[int(.75*n):]
+    best = None; t0 = time.time()
+    for ylog in (False, True):   # many physics laws are products of powers: also try log(y) on log-features when all are positive
+        if ylog and (np.any(y <= 0) or np.any(X <= 0)): continue
+        Xu, yu = (np.log(X), np.log(y)) if ylog else (X, y)
+        fs = ('add', 'sub', 'mul', 'div') if ylog else ('add', 'sub', 'mul', 'div', 'sqrt', 'sin', 'cos', pexp, 'log', 'neg', 'inv')
+        m = SymbolicRegressor(population_size=population, generations=generations, function_set=fs, parsimony_coefficient=1e-3, random_state=seed,
+                              const_range=(-3, 3), p_crossover=0.7, p_subtree_mutation=0.1, p_hoist_mutation=0.05, p_point_mutation=0.1, max_samples=0.9, n_jobs=1, verbose=0)
+        m.fit(Xu[tr], yu[tr]); pred = m.predict(Xu[te]); pred = np.exp(pred) if ylog else pred
+        r2 = 1 - np.mean((pred - y[te])**2)/max(np.var(y[te]), 1e-300)
+        expr = _to_sympy(str(m._program), names, ylog)
+        if best is None or r2 > best['r2'] + 1e-9: best = dict(expr=expr, r2=float(r2), size=int(m._program.length_), log_mode=ylog)
+        if best['r2'] > 0.9999 or time.time() - t0 > time_limit: break
+    return best
+
+def _to_sympy(prog, names, ylog):
+    import sympy as sp
+    S = {f'X{i}': sp.Symbol(n) for i, n in enumerate(names)}
+    L = dict(add=lambda a, b: a + b, sub=lambda a, b: a - b, mul=lambda a, b: a*b, div=lambda a, b: a/b, sqrt=lambda a: sp.sqrt(sp.Abs(a)), sin=sp.sin, cos=sp.cos,
+             exp=sp.exp, log=lambda a: sp.log(sp.Abs(a)), neg=lambda a: -a, inv=lambda a: 1/a, **S)
+    try:
+        e = eval(prog, {'__builtins__': {}}, L)
+        if ylog: e = sp.exp(e.subs({s: sp.log(s) for s in S.values()}))
+        e = sp.nsimplify(sp.simplify(e), tolerance=1e-3, rational=False) if sp.count_ops(e) < 40 else e
+        return str(e)
+    except Exception as ex: return f'(unparsed {type(ex).__name__}) {prog}'
+
+def _meta(path):
+    t = open(path).read(); m = re.search(r'Formula and simulated variable ranges given below\.\s*\n\s*\n\s*(.+?)\n\s*\n(.*?)\n\s*\n', t, re.S)
+    if not m: return None
+    lhs, rhs = m.group(1).split('=', 1); rng = dict((a.strip(), (float(b), float(c))) for a, b, c in re.findall(r'(\w+) in \[([-\d.e]+),\s*([-\d.e]+)\]', m.group(2)))
+    return dict(name=os.path.basename(os.path.dirname(path)), target=lhs.strip(), formula=rhs.strip(), ranges=rng)
+
+def bench(limit=None, n=600, seed=1):
+    import sympy as sp
+    rows = []; files = sorted(glob.glob(os.path.join(PMLB, 'feynman_*', 'metadata.yaml')))[:limit]
+    for f in files:
+        M = _meta(f)
+        if not M or not M['ranges']: continue
+        names = list(M['ranges']); rng = np.random.default_rng(seed); X = np.column_stack([rng.uniform(*M['ranges'][v], n) for v in names])
+        syms = {v: sp.Symbol(v) for v in names}
+        try:
+            truth = sp.sympify(M['formula'].replace('^', '**'), locals=dict(syms, pi=sp.pi, E=sp.E)); fn = sp.lambdify([syms[v] for v in names], truth, 'numpy')
+            y = np.asarray(fn(*X.T), float) * np.ones(n)
+        except Exception as e: rows.append(dict(name=M['name'], error=f'truth {type(e).__name__}')); continue
+        if not np.all(np.isfinite(y)): rows.append(dict(name=M['name'], error='non-finite truth')); continue
+        t = time.time(); b = discover(X, y, names, seed=seed)
+        exact = False
+        try: exact = sp.simplify(sp.sympify(b['expr'], locals=syms) - truth) == 0
+        except Exception: pass
+        rows.append(dict(name=M['name'], truth=M['formula'], found=b['expr'], r2=b['r2'], exact=bool(exact), seconds=round(time.time() - t, 1), nvars=len(names)))
+        print(rows[-1]['name'], round(b['r2'], 6), 'EXACT' if exact else '', b['expr'][:80], flush=True)
+    ok = [r for r in rows if 'r2' in r]
+    out = dict(n=len(rows), solved_exact=sum(r['exact'] for r in ok), r2_gt_0_9999=sum(r['r2'] > 0.9999 for r in ok), r2_gt_0_99=sum(r['r2'] > 0.99 for r in ok),
+               rows=rows, method='gplearn GP (pop 1500, 25 gens, parsimony 1e-3), plain and log-log modes, 600 points, 75/25 split; exact = sympy-equivalent to the truth',
+               note='SRBench reports AI Feynman-dataset exact-solution rates of roughly 20-70 % across modern SR methods; plain GP is near the low end')
+    json.dump(out, open(os.path.join(HERE, 'cloud_runs', 'DISCOVER_FEYNMAN.json'), 'w'), indent=1, default=str); return out
+
+if __name__ == '__main__':
+    if '--bench' in sys.argv:
+        i = sys.argv.index('--bench'); lim = int(sys.argv[i + 1]) if len(sys.argv) > i + 1 else None
+        o = bench(lim); print({k: v for k, v in o.items() if k != 'rows'})
