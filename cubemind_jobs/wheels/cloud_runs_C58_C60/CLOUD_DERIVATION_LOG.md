@@ -3366,3 +3366,17 @@ Each bond was scanned with everything else held at the record. The window is whe
   - 1 is a placeholder (W0flux moves no light from 0.05 to 20).
 - The q_up record sits on the upper edge of its window (1.100–1.113); the stored window was stale.
 - One knob, the up-quark trio, holds 7 flavour gaps at once.
+
+## C317: every knob measured layer by layer (2026-12-01)
+Each knob's lights are placed on the stage of their unit's epoch.
+
+| Layer | Knobs acting there |
+|---|---|
+| L1 string scale | tauY |
+| L2 reheating and moduli decay | zGM, zD, MN3 |
+| L3 electroweak | q_up, MN2, MN3 |
+| L5 nuclei form | Li7, q_up (n–p split) |
+| L6–L7 recombination and the late universe | S8, w0, wa, mgD, OmegaL |
+
+- OmegaL and S8 take their unit's epoch label, not their own.
+- At the record, eps_up, pmns12, hid and W0flux move no light at first order: their lights are thresholds (conditions), or the knob is a placeholder.
