@@ -41,7 +41,7 @@
   },
   {
    "step": "all centres",
-   "score": 224,
+   "score": 208,
    "not_in": [
     "U29:breaking_during_inflation",
     "U36:matter_asymmetry",
@@ -60,7 +60,6 @@
     "U55:knob_up",
     "U57:cores",
     "U57:cores_ions",
-    "U60:moduli_last",
     "U63:scalar_axion",
     "U63:scalar_dark_energy"
    ]
@@ -83,11 +82,9 @@
     "knob_q_down",
     "knob_q_up",
     "knob_w0",
-    "knob_wa",
-    "knob_zD",
-    "knob_zGM"
+    "knob_wa"
    ],
-   "score": 160,
+   "score": 144,
    "not_in": [
     "U29:breaking_during_inflation",
     "U36:matter_asymmetry",
@@ -102,7 +99,6 @@
     "U42:nu_split",
     "U57:cores",
     "U57:cores_ions",
-    "U60:moduli_last",
     "U63:scalar_axion",
     "U63:scalar_dark_energy"
    ],
@@ -128,11 +124,9 @@
     "knob_pmns12",
     "knob_q_up",
     "knob_w0",
-    "knob_wa",
-    "knob_zD",
-    "knob_zGM"
+    "knob_wa"
    ],
-   "score": 160,
+   "score": 144,
    "not_in": [
     "U29:breaking_during_inflation",
     "U36:matter_asymmetry",
@@ -147,7 +141,6 @@
     "U42:nu_split",
     "U57:cores",
     "U57:cores_ions",
-    "U60:moduli_last",
     "U63:scalar_axion",
     "U63:scalar_dark_energy"
    ],
@@ -168,7 +161,6 @@
   "U42:nu_split": "OUT",
   "U57:cores": "OUT",
   "U57:cores_ions": "OUT",
-  "U60:moduli_last": "OUT",
   "U63:scalar_axion": "EDGE",
   "U63:scalar_dark_energy": "EDGE"
  },
@@ -186,12 +178,13 @@
   "U42:nu_split": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
   "U57:cores": "dial - dark_mismatch window (+ G65)",
   "U57:cores_ions": "dial - dark_mismatch window (+ G65)",
-  "U60:moduli_last": "derivation - Giudice-Masiero z and the dark coupling (G63/G27)",
   "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist",
   "U63:scalar_dark_energy": "dial - rolling dark energy as an axion (C194)"
  },
  "state": {
-  "dark_mismatch": 0.00035155046387594206,
+  "W0": 10.51578450181246,
+  "dark_mismatch": 0.003896691463792679,
+  "g_s": 0.1106362345174477,
   "knob_B": 8.407983619561982e-13,
   "knob_EWSB": 1e-06,
   "knob_Li7": 3.9999927262256856,
@@ -213,8 +206,8 @@
   "knob_eps_down": 0.018766110460499523,
   "knob_eps_lepton": 0.058870684917557696,
   "knob_eps_up": 0.003681258917329358,
-  "knob_hid": 0.022591776068949743,
-  "knob_mgD": 3.422144821994463e-08,
+  "knob_hid": 0.023684702033712018,
+  "knob_mgD": 4.534816947504626e-08,
   "knob_n_dark": 0.005202486207364301,
   "knob_nuCP": 18.947295321496416,
   "knob_pmns12": 0.47500000000000003,
@@ -227,6 +220,11 @@
   "knob_w0": -0.7942708333333335,
   "knob_wa": -0.7916666666666667,
   "knob_zD": 0.009035116933931577,
-  "knob_zGM": 6.412611272863112
+  "knob_zGM": 6.412611272863112,
+  "lamHD": 3.1622776601683796e-06,
+  "mp_scale": 1.0247065981685055,
+  "p": 1.1127914590381254,
+  "theta2_D": 6.306891398771103e-23,
+  "thread_amp": 0.0004358898943540673
  }
 }

@@ -2085,3 +2085,8 @@ What checked out:
   - The dupes control (xi_D ← knob_branch) failed on both candidates after C186 D1. With z = 1 the axion radiation keeps U48 OUT, so varying xi_D moved no light.
   - dupes.py now holds knob_zGM at its fit in every test. The control PASSES on both.
   - The flagged pair (r, knob_cpAD) is gone, so it was an artefact of the same saturation, not a real override.
+- **C199 addendum: U60 traced.** In the full-state mirror refit (fit-all now saves the master dials):
+  - z = 6.4, W0 10.03 → 10.52, sequestering p 0.75 → 1.11, T_rh unchanged.
+  - T_d = 1.13e7 < T_rh = 1.86e7, so **U60:moduli_last is IN**.
+  - The earlier OUT came from a different fitted state (fit-all had not saved its master dials). With the "keep the better round" fix (R6) the fit stays inside the window. **Mirror refit: 15 not IN** (was 16); U60 is closed.
+  - The z window 4.1–10.6 stays the real constraint.
