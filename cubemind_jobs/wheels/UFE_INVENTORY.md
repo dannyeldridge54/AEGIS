@@ -14,7 +14,7 @@ reference passes until null: [28, 9, 2, 7, 2, 5, 1, 0, 103, 0] | fitted score 16
 - **dials_no_role** (0): 
 - **knobs_no_box** (0): 
 - **preregs_no_sha** (0): 
-- **goalposts_open** (51): G03, G06, G07, G08, G09, G10, G11, G12, G13, G14, G15, G16, G17, G18, G19, G20, G21, G22, G23, G24, G26, G27, G28, G30, G31, G32, G33, G34, G35, G37, G38, G39, G40, G41, G42, G43, G44, G45, G47, G48, G49, G52, G53, G54, G55, G57, G58, G59, G60, G61, G62
+- **goalposts_open** (50): G03, G06, G07, G08, G09, G10, G11, G12, G13, G14, G15, G16, G17, G18, G19, G20, G21, G22, G23, G24, G26, G27, G28, G30, G31, G32, G33, G34, G35, G38, G39, G40, G41, G42, G43, G44, G45, G47, G48, G49, G52, G53, G54, G55, G57, G58, G59, G60, G61, G62
 - **lights_not_IN_fitted** (4): U36:O3_poles=EDGE, U39:lvs_barrier=EDGE, U43:neutron_lifetime_beam=EDGE, U63:scalar_axion=EDGE
 - **lights_held_by_knobs** (26): U22:hidden_EFT, U36:W0_explicit, U36:matter_asymmetry, U40:nu_inverse, U40:nu_osc_scale, U42:CKM, U42:PMNS, U42:down_masses, U42:lepton_masses, U42:nu_split, U42:up_masses, U44:BBN_elements_Li7H, U44:dark_energy_Omega_Lambda, U48:lensing_S8_DES, U50:sound, U53:hypercharge_D7, U53:sin2w, U55:knob_down, U55:knob_up, U57:cores, U57:plasma, U58:drift, U60:moduli_axionDR, U60:moduli_split, U61:IGMF, U62:desi_dark_energy
 - **lights_unclassified_kind** (5): U55:knob_lepton, U59:coupled, U65:blowup_cobe, U65:blowup_ns, U76:cmb_spectra
@@ -41,17 +41,17 @@ reference passes until null: [28, 9, 2, 7, 2, 5, 1, 0, 103, 0] | fitted score 16
 - **S14 rare processes and precision (EDMs, g-2, LFV, n lifetime, n-nbar, proton decay)**: 10 lights; not IN at the fit ['U43:neutron_lifetime_beam']; held only by knobs 0 ; n/a 2
 - **S15 everyday matter (nucleons, atoms, molecules) - not in the plan sheet before the inventory**: 9 lights; not IN at the fit -; held only by knobs 0 ; n/a 4
 
-## Cost: one uncached spin of every unit = 0.08 s; slowest: U1 0.067s, U58 0.001s, U59 0.001s, U62 0.001s, U19 0.001s, U4 0.001s, U63 0.001s, U51 0.000s, U12h 0.000s, U64 0.000s, U47 0.000s, U76 0.000s
+## Cost: one uncached spin of every unit = 0.08 s; slowest: U1 0.076s, U58 0.001s, U62 0.001s, U19 0.001s, U63 0.000s, U59 0.000s, U4 0.000s, U51 0.000s, U12h 0.000s, U42 0.000s, U64 0.000s, U47 0.000s
 dependency edges: 31; documents 65; ring cache {'ring_cache_files': 1277}
 
 ## Units by epoch
 - epoch 0: U1(-), U3(-), U4(EDGE/IN)
 - epoch 1: U45(IN), U65(OUT), U5(-), U5h(-), U6(IN), U7(-), U8(-), U9(-), U9w(IN)
-- epoch 2: U60(IN/OUT), U64(IN), U10a(-), U10b(-), U10c(-), U10(-), U11(-), U17(-)
-- epoch 3: U12(-), U12h(IN), U13(IN), U13w0(IN), U12t(IN), U13s(-), U14(-), U15(-), U16(IN), U22(IN/OUT)
-- epoch 4: U30(IN), U31(EDGE/IN), U32(IN), U33(EDGE/OUT), U34(EDGE/IN/OUT), U35(EDGE), U36(EDGE/IN/OUT), U37(EDGE/IN), U38(IN), U39(EDGE/IN), U40(EDGE/IN/OUT), U43(EDGE/IN), U44(EDGE/IN/OUT), U46(IN), U47(IN/OUT), U48(IN/OUT), U49(IN), U50(EDGE), U67(IN), U75(IN), U76(EDGE), U66(IN), U51(IN), U52(IN), U56(IN/OUT), U53(IN/OUT), U42(EDGE/IN/OUT), U41(EDGE/OUT), U29(EDGE), U28(IN/OUT), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
+- epoch 2: U60(OUT/IN), U64(IN), U10a(-), U10b(-), U10c(-), U10(-), U11(-), U17(-)
+- epoch 3: U12(-), U12h(IN), U13(IN), U13w0(IN), U12t(IN), U13s(-), U14(-), U15(-), U16(IN), U22(OUT/IN)
+- epoch 4: U30(IN), U31(EDGE/IN), U32(IN), U33(EDGE/OUT), U34(EDGE/OUT/IN), U35(EDGE), U36(EDGE/OUT/IN), U37(EDGE/IN), U38(IN), U39(EDGE/IN), U40(EDGE/OUT/IN), U43(EDGE/IN), U44(EDGE/OUT/IN), U46(IN), U47(OUT/IN), U48(OUT/IN), U49(IN), U50(EDGE), U67(IN), U75(IN), U76(EDGE), U66(IN), U51(IN), U52(IN), U56(OUT/IN), U53(OUT/IN), U42(EDGE/OUT/IN), U41(EDGE/OUT), U29(EDGE), U28(OUT/IN), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
 - epoch 5: U54(IN), U55(EDGE)
-- epoch 6: U58(OUT), U59(OUT), U61(IN/OUT), U62(OUT), U70(IN), U73(IN), U74(IN), U63(OUT), U57(IN/OUT)
+- epoch 6: U58(OUT), U59(OUT), U61(OUT/IN), U62(OUT), U70(IN), U73(IN), U74(IN), U63(OUT), U57(OUT/IN)
 - epoch 7: U18(OUT)
 - epoch 13: U69(IN), U72(IN), U68(IN)
 

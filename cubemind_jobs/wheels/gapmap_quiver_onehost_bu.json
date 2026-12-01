@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 12:41",
+ "t": "2026-12-01 12:45",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -2806,8 +2806,8 @@
    "kind": "derivation",
    "closes": "MCMC chains and convergence",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G37 closed",
+   "status": "closed",
+   "note": "opened when G37 closed | closed by the wheel 2026-12-01 12:45",
    "prepared": []
   },
   "[G37 opened] Bayesian evidence vs LCDM": {
@@ -2815,8 +2815,8 @@
    "kind": "derivation",
    "closes": "Bayesian evidence vs LCDM",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G37 closed",
+   "status": "closed",
+   "note": "opened when G37 closed | closed by the wheel 2026-12-01 12:45",
    "prepared": []
   }
  }

@@ -1,6 +1,6 @@
 {
  "version": "2",
- "generated": "2026-12-01 12:40",
+ "generated": "2026-12-01 12:45",
  "code_sig": "bbe552c66223f4ed",
  "candidates": {
   "quiver_onehost_lbu": {
@@ -3898,7 +3898,7 @@
      "score": 16
     },
     "kept": false,
-    "seconds": 2.2,
+    "seconds": 1.4,
     "evals": 151
    },
    "ledger": {
@@ -9872,7 +9872,7 @@
      "score": 60
     },
     "kept": false,
-    "seconds": 2.6,
+    "seconds": 1.4,
     "evals": 183
    },
    "ledger": {
@@ -15815,7 +15815,7 @@
      "score": 76
     },
     "kept": false,
-    "seconds": 2.5,
+    "seconds": 1.7,
     "evals": 171
    },
    "ledger": {
@@ -21648,7 +21648,7 @@
      "score": 152
     },
     "kept": false,
-    "seconds": 2.1,
+    "seconds": 1.4,
     "evals": 173
    },
    "ledger": {
@@ -24137,8 +24137,8 @@
   "G37": {
    "what": "real error bars",
    "lights": [],
-   "status": "open",
-   "action": "running: C296 MCMC (background job mcmc) over the centre dials; closes when its result passes its check",
+   "status": "done",
+   "action": "done: C296 MCMC passed its check (3200 samples, acceptance 0.28, tau ~ 20, indicative); intervals in PREREG_C296_MCMC_RESULT; the rerun on each new record is automatic (background job mcmc)",
    "closed_by": null,
    "light_states": {},
    "held_by": []

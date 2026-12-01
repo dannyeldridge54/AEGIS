@@ -488,3 +488,25 @@
 - TEETH: all PASS
 - drift check: none
 - timing build 1.6s parity 1.7s fit 9.6s intake 0.0s report+map 11.4s dissect 2.6s lens 0.6s inventory 1.5s bookkeeping 42.4s controls 14.5s sieve tests 48.0s teeth 11.5s total 155.5s
+
+## SIEVE cycle 2026-12-01 12:46
+- PARITY PASS / SIGN PASS
+- quiver_onehost_lbu: score 16 (island holds); not IN ['U36:O3_poles', 'U39:lvs_barrier', 'U43:neutron_lifetime_beam', 'U63:scalar_axion']; chi2/dof 1.40 (p 0.087); n_eff 8; dead 18
+- quiver_onehost: score 60 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U57:cores', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.59 (p 0.042); n_eff 12; dead 23
+- quiver_onehost_bu: score 76 (island holds); not IN ['U36:O3_poles', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U4:n_s', 'U53:a2_a3_meet', 'U57:cores', 'U63:scalar_axion', 'U72:lyman_alpha', 'U76:cmb_spectra']; chi2/dof 2.50 (p 0.00012); n_eff 11; dead 19
+- quiver_mirror: score 152 (island holds); not IN ['U29:breaking_during_inflation', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_CP', 'U42:nu_split', 'U42:up_masses', 'U55:knob_down', 'U55:knob_lepton', 'U55:knob_up', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.62 (p 0.038); n_eff 13; dead 17
+- lens: 14 cells, 0 Holm hits
+- inventory: 
+- bookkeeping for 4 of 4 candidates (the rest unchanged)
+- background cmb result check: died without output (old result kept; it reruns)
+- background cmb_slow result check: died without output (old result kept; it reruns)
+- background mcmc result check: died without output (old result kept; it reruns)
+- background explorer: cached or queued
+- background cmb: cached or queued
+- background cmb_slow: started (inputs changed)
+- background mcmc: cached or queued
+- controls 44 PASS
+- sieve tests 11/11 PASS
+- TEETH: all PASS
+- drift check: none
+- timing build 8.8s parity 2.0s fit 5.9s intake 0.0s report+map 8.0s dissect 1.8s lens 0.5s inventory 1.1s bookkeeping 10.1s controls 5.6s sieve tests 13.9s teeth 6.0s total 68.2s
