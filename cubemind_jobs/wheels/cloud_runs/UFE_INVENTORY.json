@@ -23,7 +23,7 @@
    "knob_unit": false,
    "code_hash": "89a85d447a",
    "equation": null,
-   "seconds": 0.04717
+   "seconds": 0.04803
   },
   "U3": {
    "title": "U3 tilt",
@@ -47,7 +47,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 8e-05
+   "seconds": 7e-05
   },
   "U30": {
    "title": "U30 fold library",
@@ -256,7 +256,7 @@
    "knob_unit": false,
    "code_hash": "339697be29",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 2e-05
   },
   "U35": {
    "title": "U35 volume balance",
@@ -753,7 +753,7 @@
    "knob_unit": false,
    "code_hash": "ec33819ecb",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 5e-05
   },
   "U47": {
    "title": "U47 unfolding lattice",
@@ -793,7 +793,7 @@
    "knob_unit": false,
    "code_hash": "ec33819ecb",
    "equation": null,
-   "seconds": 0.00019
+   "seconds": 0.00016
   },
   "U48": {
    "title": "U48 dark wall (breathing cell)",
@@ -956,7 +956,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.00066
+   "seconds": 0.00097
   },
   "U59": {
    "title": "U59 dark radiation <-> ruler <-> drift <-> H0 (C184)",
@@ -988,7 +988,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.00047
+   "seconds": 0.00051
   },
   "U60": {
    "title": "U60 the last reheating: volume modulus split + axion dark radiation (C186)",
@@ -1031,7 +1031,7 @@
    "knob_unit": false,
    "code_hash": "de8430c037",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 4e-05
   },
   "U61": {
    "title": "U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)",
@@ -1102,7 +1102,7 @@
    "knob_unit": false,
    "code_hash": "6e7dcc5ea7",
    "equation": null,
-   "seconds": 0.00062
+   "seconds": 0.00054
   },
   "U65": {
    "title": "U65 blow-up inflation reference lens (C224, not counted)",
@@ -1335,7 +1335,7 @@
    "knob_unit": false,
    "code_hash": "fc6207303d",
    "equation": null,
-   "seconds": 0.00013
+   "seconds": 0.00023
   },
   "U66": {
    "title": "U66 electroweak precision S,T (C279)",
@@ -1427,7 +1427,7 @@
    "knob_unit": false,
    "code_hash": "bad6988b43",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 1e-05
   },
   "U74": {
    "title": "U74 KATRIN m_beta (C279)",
@@ -1496,7 +1496,7 @@
    "knob_unit": false,
    "code_hash": "bafc9ca02a",
    "equation": null,
-   "seconds": 0.00016
+   "seconds": 0.00019
   },
   "U63": {
    "title": "U63 rolling dark energy through clocks, EP and birefringence (C194)",
@@ -1569,7 +1569,7 @@
    "knob_unit": false,
    "code_hash": "c3147941c1",
    "equation": null,
-   "seconds": 0.00034
+   "seconds": 0.00033
   },
   "U52": {
    "title": "U52 gravity sector",
@@ -1968,7 +1968,7 @@
    "knob_unit": false,
    "code_hash": "aae1a22ab6",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U28": {
    "title": "U28 PS scalar/quantum axes",
@@ -2105,7 +2105,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 0.00048
+   "seconds": 0.00055
   },
   "U5": {
    "title": "U5 volume mode",
@@ -2129,7 +2129,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 0.00019
   },
   "U5h": {
    "title": "U5h hold strength",
@@ -2155,7 +2155,7 @@
    "knob_unit": false,
    "code_hash": "8d07feb29f",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 1e-05
   },
   "U6": {
    "title": "U6 hold alignment",
@@ -2212,7 +2212,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 2e-05
   },
   "U8": {
    "title": "U8 two couplings",
@@ -2295,7 +2295,7 @@
    "knob_unit": false,
    "code_hash": "e639b50016",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 1e-05
   },
   "U10a": {
    "title": "U10a modulus mass ratio",
@@ -2320,7 +2320,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 2e-05
   },
   "U10b": {
    "title": "U10b modulus decay rate",
@@ -2369,7 +2369,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 4e-05
   },
   "U10": {
    "title": "U10 \u0394N_eff (modulus)",
@@ -2481,7 +2481,7 @@
    "knob_unit": false,
    "code_hash": "2b67c46c79",
    "equation": null,
-   "seconds": 0.00022
+   "seconds": 0.0005
   },
   "U13": {
    "title": "U13 Higgs vs stability",
@@ -2657,7 +2657,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 2e-05
   },
   "U14": {
    "title": "U14 alpha_s threshold",
@@ -2723,7 +2723,7 @@
    "knob_unit": false,
    "code_hash": "5c48823e39",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 1e-05
   },
   "U24": {
    "title": "U24 dark-radiation decoupling",
@@ -2761,7 +2761,7 @@
    "knob_unit": false,
    "code_hash": "b6b666ef0f",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 4e-05
   },
   "U25": {
    "title": "U25 visible sector placement",
@@ -2794,7 +2794,7 @@
    "knob_unit": false,
    "code_hash": "f3c2808ee6",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 7e-05
   },
   "U26": {
    "title": "U26 assumption lights",
@@ -2932,7 +2932,7 @@
    "knob_unit": false,
    "code_hash": "ec82beae7e",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 1e-05
   },
   "U17": {
    "title": "U17 dark matter",
@@ -2994,7 +2994,7 @@
    "knob_unit": false,
    "code_hash": "4007b88792",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 2e-05
   },
   "U19": {
    "title": "U19 BBN",
@@ -3026,7 +3026,7 @@
    "knob_unit": false,
    "code_hash": "d6586317ab",
    "equation": null,
-   "seconds": 0.00054
+   "seconds": 0.00044
   },
   "U20": {
    "title": "U20 proton",
@@ -3055,7 +3055,7 @@
    "knob_unit": false,
    "code_hash": "aba741c322",
    "equation": null,
-   "seconds": 6e-05
+   "seconds": 7e-05
   }
  },
  "dials": {
@@ -7916,8 +7916,17 @@
     "PREREG_C314_GW_BACKGROUND.md"
    ],
    "sha": true,
-   "deviations": false,
+   "deviations": true,
    "result": true,
+   "units": []
+  },
+  "C315": {
+   "files": [
+    "PREREG_C315_ONION_RESONANCE.md"
+   ],
+   "sha": true,
+   "deviations": false,
+   "result": false,
    "units": []
   },
   "C3": {
@@ -9711,7 +9720,7 @@
    "engine_tool": false
   },
   "../../wheels/gw.py": {
-   "lines": 55,
+   "lines": 77,
    "imports": [
     "../../wheels/sieve/__init__.py",
     "../../wheels/sieve/ufe_system.py"
