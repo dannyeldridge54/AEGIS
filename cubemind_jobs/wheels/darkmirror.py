@@ -141,7 +141,7 @@ def residual_ionization(d_e, d_a, d_p, xi, omega=0.120, C=1.0, gs=3.36):
     x0=next((x for x in np.arange(2,300,0.05) if saha(x)<0.99), 2.0)
     s=solve_ivp(rhs,(x0,5e4),[math.log(saha(x0))],method='Radau',rtol=1e-7,atol=1e-10)
     return min(1.0, math.exp(s.y[0][-1]))
-def coulomb_sigma_m(d_a, d_p, v_kms, lnL=30.0):
+def coulomb_sigma_m(d_a, d_p, v_kms, lnL=30.0):   # lnL may be a number (C182 D1 passes the screened log)
     import math; aD=d_a/137.035999; mpD=d_p*0.93827209; b=v_kms/299792.458
     return 4*math.pi*aD**2/((mpD/2)**2*b**4)*lnL*0.3894e-27/(mpD*1.78266192e-24)
 def ionization_control():

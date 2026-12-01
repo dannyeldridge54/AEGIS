@@ -126,9 +126,9 @@ def turn():
     open(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), 'a').write(f'\n## AUTO turn {stamp}\n' + '\n'.join('- ' + e for e in ev) + '\n')
     for f in glob.glob(os.path.join(HERE, '*.py')) + [os.path.join(HERE, x) for x in ('wheel_config.json', 'data_registry.json', 'goalposts.json')] + glob.glob(os.path.join(HERE, 'gates_quiver_*.json')) + glob.glob(os.path.join(HERE, 'gapmap_quiver_*.json')):
         if '_pre_' not in f and os.path.basename(f) not in set(json.load(open(os.path.join(HERE, 'wheel_config.json'))).get('out_of_scope_files', [])): shutil.copy(f, W)
-    for f in glob.glob(os.path.join(HERE, 'cloud_runs', 'C158_*')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'KNOTS_*.json')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'CONTAINERS_*.json')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'C166_lungs_*.json')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'NEEDS_*.md')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'SCAN_quiver_*.json')) + [os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md')]: shutil.copy(f, os.path.join(W, 'cloud_runs'))
+    for f in glob.glob(os.path.join(HERE, 'cloud_runs', 'C158_*')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'KNOTS_*.json')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'CONTAINERS_*.json')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'C166_lungs_*.json')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'NEEDS_*.md')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'GAPS_*')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'SCAN_quiver_*.json')) + [os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md')]: shutil.copy(f, os.path.join(W, 'cloud_runs'))
     for f in glob.glob(os.path.join(HERE, 'UFE_DERIVATION_*.md')): shutil.copy(f, os.path.join(REPO, 'theory'))
-    t1 = time.time(); _par(['needs.py'], cands)   # C170 needs, every turn (C181: side by side)
+    t1 = time.time(); _par(['needs.py'], cands); _par(['gaps.py'], cands)   # C189: the full gap table every turn   # C170 needs, every turn (C181: side by side)
     r = sh('python', 'teeth.py', t=3600); tm['needs+teeth'] = time.time() - t1
     fails = [l for l in r.stdout.splitlines() if ' FAIL ' in l]
     ev.append('TEETH: all PASS' if not fails and r.returncode == 0 else 'TEETH FAIL (verdicts held until fixed): ' + ' | '.join(fails[:6]) + (r.stderr[-200:] if r.returncode else ''))

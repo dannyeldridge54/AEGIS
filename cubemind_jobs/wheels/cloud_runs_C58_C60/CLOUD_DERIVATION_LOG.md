@@ -1785,3 +1785,26 @@ Gaps that were not on any list:
   - Axion glow vs COB: with all of ΔN_a ≈ 0.09 in axions, the total is about 20 nW m⁻² sr⁻¹. Only a tiny fraction converts to light, so the COB excess does not bound it yet.
   - FIRAS: the field injects no energy after z ~ 2e6 (the modulus decays at 2e6 GeV and the dark mixing is ≤ 1e-9), so the predicted μ and y are standard (far below the limits).
   - Magnetism: the field has no magnetogenesis mechanism yet. The IGMF lower bound is an open gap.
+
+## C189b/C190 — full gap table on the board, containment of the rest, and the pattern test (PREREG C190, lock 13f3aba; 2026-11-30)
+**Gap table (gaps.py, written every fast turn → GAPS_<cand>.md).**
+- Mirror: 21 walls, 30 open containers, 1 empty, 5 assumption dials, 3 targets, 21 goalposts open, 74 stale data.
+- One-host: 26 walls, 32 open, 1 empty.
+- Every wall is now labelled with what closes it: derivation, tool, mechanism or dial.
+
+**Containment added:**
+- knob_mgD (dark photon mass, G65) in U57. Above the halo dark-plasma frequency it screens the collective modes, so U57:plasma goes IN; the Coulomb log becomes the Yukawa log.
+- U61, the sky backgrounds:
+  - FIRAS: IN on both. The modulus decays long before z ~ 2e6.
+  - IGMF: OUT until knob_B ≥ 7.1e-16 G. knob_B is G64, magnetogenesis.
+  - The axion glow energy is reported.
+- **Still uncontained:** U29 (mirror: PS breaking during inflation, set by the assumption dial c_H) and U36:O3_poles (one-host: needs O3 geometry). These are theory/tool gaps; no data knob can hold them.
+
+**Patterns (C190).** The controls pass: planted ladder and k/3^n values score 1.0 and beat the random draws.
+- **S1 LVS ladder:** M_N3 sits at p = 1.169 (mirror) and 1.171 (one-host), which is 7/6 within 0.003 (the C172 hint returns). M_N2 sits at p = 1.117 / 1.089, not on the ladder. With only two mass containers the test cannot beat chance (random p95 = 1.0) → **no pattern claimed**.
+- **S2 Z3 rationals:** 9 of 25 dimensionless centres (mirror) and 6 of 25 (one-host) sit within 2% of some k/3^n. Random draws give 0.40 and 0.44 → **no pattern beyond chance**.
+- **S3 laws:**
+  - **Flatness (gravity):** the Ω_Λ window 0.670–0.699 plus Ω_m 0.315 contains 1. IN.
+  - **Energy conservation:** the modulus splits into axion, visible and dark shares 0.2/0.4/0.4 at z = 1 (sums to 1). The fit wants ~0.03/0.94/0.003.
+  - **Thermodynamic ordering:** monotone, nothing out of order. IN.
+- **Reading:** the windows obey the laws (flatness, energy, ordering). Beyond the built-in ladder they show no extra numerical pattern. M_N3 ≈ M_P Vol^(-7/6) is the one recurring hint.

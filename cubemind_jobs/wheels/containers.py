@@ -12,7 +12,7 @@ DERIVED = dict(knob_tauY='tauY_derived', knob_MN3='MN3_derived', knob_branch='br
                **{f'knob_eps_{s}': f'eps_{s}_derived' for s in ('up', 'down', 'lepton')}, **{f'knob_q_{s}': f'q_{s}_derived' for s in ('up', 'down', 'lepton')})
 GOAL = dict(knob_tauY='G33', knob_MN3='G49', knob_MN2='G49', knob_branch='G27', knob_dark_sign='G27', knob_cpAD='G24', knob_M1='G24', **{f'knob_{a}_{s}': 'G48' for a in ('eps', 'q') for s in ('up', 'down', 'lepton')},
             knob_btau='G48', knob_ckm12='G48', knob_ckm23='G48', knob_ckm13='G48', knob_ckmd='G48', knob_pmns12='G49', knob_pmns13='G49', knob_pmns23='G49', knob_nuCP='G49',
-            knob_n_dark='G57', knob_Li7='G58', knob_OmegaL='G45', knob_S8='G22', knob_zGM='G63', knob_zD='G27', knob_beta='G59', knob_W0flux='G26', knob_NO3='G60', knob_EWSB='G44', knob_hid='G61', knob_w0='G62', knob_wa='G62')
+            knob_n_dark='G57', knob_Li7='G58', knob_OmegaL='G45', knob_S8='G22', knob_zGM='G63', knob_zD='G27', knob_B='G64', knob_mgD='G65', knob_beta='G59', knob_W0flux='G26', knob_NO3='G60', knob_EWSB='G44', knob_hid='G61', knob_w0='G62', knob_wa='G62')
 def load(p):
     p = os.path.join(HERE, 'cloud_runs', p); return json.load(open(p)) if os.path.exists(p) else {}
 def build(cand):

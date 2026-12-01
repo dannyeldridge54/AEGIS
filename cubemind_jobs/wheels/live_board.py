@@ -461,7 +461,7 @@ def u56(Vol, alphaEM_inv_MZ=0.0, dD_e=1.0, dD_a=1.0, LamD_ratio=1.0, dD_p=1.0, k
                leak_allowed=1.0 if mpD < 939.565 else 0.0)
     if alphaEM_inv_MZ: out['light_alpha_MZ'] = L['IN'] if abs(alphaEM_inv_MZ/127.95 - 1) <= 0.01 else (L['EDGE'] if abs(alphaEM_inv_MZ/127.95 - 1) <= 0.03 else L['OUT'])
     return out
-def u57(dD_e=1.0, dD_a=1.0, dD_p=1.0, dD_h=0.0):
+def u57(dD_e=1.0, dD_a=1.0, dD_p=1.0, dD_h=0.0, knob_mgD=0.0):
     """C180: dark-atom transport sigma/m (Cline-Liu-Moore-Xue fit) vs dwarf cores (30 km/s) and clusters (1000 km/s)."""
     import darkmirror as DM_
     D = dict(d_e=dD_e, d_a=dD_a, d_p=dD_p); a = DM_.sidm(D=D, v_kms=30); b = DM_.sidm(D=D, v_kms=1000)
@@ -470,12 +470,24 @@ def u57(dD_e=1.0, dD_a=1.0, dD_p=1.0, dD_h=0.0):
     out = dict(sidm_dwarf=a['sig_m'], sidm_cluster=b['sig_m'], dark_R=a['R'], dark_H_GeV=a['mH_GeV'], light_cores=core, light_cluster=clus)
     if dD_h:   # C180 D1: leftover dark ions add Coulomb scattering (exploratory light, not the locked score)
         X = DM_.ionization_at(dD_h, dD_e, dD_a, dD_p)   # C181: table on the mirror line, direct solve off it
-        s30 = (1-X)**2*a['sig_m'] + X**2*DM_.coulomb_sigma_m(dD_a, dD_p, 30); s1k = (1-X)**2*b['sig_m'] + X**2*DM_.coulomb_sigma_m(dD_a, dD_p, 1000)
+        mpD = dD_p*0.93827209; lnL = lambda v: 30.0 if not knob_mgD else max(1.0, math.log((mpD/2)*(v/299792.458)/(knob_mgD*1e-9)))   # C182 D1: a dark photon mass screens long-range Coulomb (Yukawa log)
+        s30 = (1-X)**2*a['sig_m'] + X**2*DM_.coulomb_sigma_m(dD_a, dD_p, 30, lnL(30)); s1k = (1-X)**2*b['sig_m'] + X**2*DM_.coulomb_sigma_m(dD_a, dD_p, 1000, lnL(1000))
         amax = 6.2e-29*a['mH_GeV']**2; ratio = (dD_a/137.035999)/amax   # C182: collective plasma-instability wall (2411.11958, weaker form)
-        if X >= 0.01: out.update(plasma_orders=math.log10(ratio), light_plasma=L['OUT'] if ratio > 1e6 else (L['EDGE'] if ratio > 1 else L['IN']))
+        wp = math.sqrt(4*math.pi*(dD_a/137.035999)*(10.0/a['mH_GeV']*(1.973269804e-14)**3)/(dD_e*0.51099895e-3))*1e9   # eV, dark plasma frequency at 10 GeV/cm3
+        screened = knob_mgD > wp   # C182 D1: a dark photon heavier than the plasma frequency screens the collective (Weibel) modes
+        if X >= 0.01: out.update(plasma_orders=math.log10(ratio), plasma_freq_eV=wp, light_plasma=L['IN'] if (screened or ratio <= 1) else (L['OUT'] if ratio > 1e6 else L['EDGE']))
         out.update(dark_ionized=X, sidm_dwarf_ions=s30, sidm_cluster_ions=s1k,
                    light_cores_ions=L['IN'] if (0.5 <= s30 <= 10 and s1k < 0.5) else (L['EDGE'] if (0.2 <= s30 <= 30 and s1k < 1) else L['OUT']))
     return out
+
+def u61(m32, Vol, T_rh, knob_zGM=0.0, knob_B=0.0):
+    """C189: the sky backgrounds - FIRAS spectrum (late energy injection), intergalactic magnetic field (magnetogenesis), the optical glow (axion background)."""
+    import moduli_dr as MD_
+    c = MD_.calc(m32, Vol, T_rh, z=knob_zGM or 1.0); T_mu = 2.348e-13*2e6   # energy injected after z ~ 2e6 distorts the CMB spectrum
+    B_lo = json.load(open(os.path.join(HERE, 'data_registry.json')))['IGMF_lower_G'][0]
+    return dict(T_d_vs_mu_era=c['T_d']/T_mu, light_FIRAS=L['IN'] if c['T_d'] > T_mu else L['EDGE'],
+                B_today_G=knob_B, light_IGMF=L['IN'] if B_lo <= knob_B <= 1e-9 else (L['EDGE'] if B_lo/10 <= knob_B <= 1e-9 else L['OUT']),
+                axion_energy_nW=c['dN_axion']*0.227*0.2604*1.602e-19*2.998e10/(4*math.pi)*1e4*1e9)
 
 def u53(sin2w_pred, a23_split, hyperD7_dev=9.9):
     """C148 (PREREG_C148): weak mixing angle and alpha2/alpha3 meeting at the string scale for a del Pezzo quiver (singular point, equal couplings)."""
@@ -596,12 +608,13 @@ rows = [
  ('U58 does the sound ruler drift with time (C183)', E('U58', ['w0_thread', 'wa_thread'], ['beta_drift', 'sigma_drift', 'beta_drift_LCDM', 'sigma_drift_LCDM', 'light_drift'], __import__('sound').u58), 'OPEN'),
  ('U59 dark radiation <-> ruler <-> drift <-> H0 (C184)', E('U59', ['w0_thread', 'wa_thread'], ['dNeff_coupled', 'H0_coupled', 'beta_coupled', 'sigma_coupled', 'light_coupled'], __import__('sound').u59), 'OPEN'),
  ('U60 the last reheating: volume modulus split + axion dark radiation (C186)', E('U60', ['m32', 'Vol', 'T_rh', 'knob_zGM', 'knob_zD'], ['m_taub', 'T_d_moduli', 'dN_axion', 'dark_split', 'z_needed', 'zD_ratio_needed', 'light_moduli_axionDR', 'light_moduli_split', 'light_moduli_last'], __import__('moduli_dr').u60), 'OPEN'),
+ ('U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)', E('U61', ['m32', 'Vol', 'T_rh', 'knob_zGM', 'knob_B'], ['T_d_vs_mu_era', 'B_today_G', 'axion_energy_nW', 'light_FIRAS', 'light_IGMF'], u61), 'OPEN'),
  ('U51 growth and G drift', E('U51', ['w0_thread', 'wa_thread'], ['chi2_growth', 'pull_G_drift', 'light_growth', 'light_G_drift'], __import__('interlace').u51), 'OPEN'),
  ('U52 gravity sector', E('U52', ['m32', 'Vol'], ['m_modulus_GeV', 'fifth_force_range_m', 'light_fifth_force', 'light_moduli_BBN', 'light_GW_speed'], u52), 'OPEN'),
  ('U54 direct searches and bounds', E('U54', ['mnu1_pred_eV', 'm32', 'Vol', 'seq_power', 'ps_restored'], ['m_bb_lo_eV', 'm_bb_hi_eV', 'soft_scale_GeV', 'light_0vbb', 'light_LHC_wino', 'light_nHz_GW'], u54), 'OPEN'),
  ('U55 flavour knobs', E('U55', ['Vol', 'knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton'], ['light_knob_up', 'light_knob_down', 'light_knob_lepton'], u55), 'OPEN'),
  ('U56 everyday nucleons and their dark twins', E('U56', ['Vol', 'alphaEM_inv_MZ', 'dD_e', 'dD_a', 'LamD_ratio', 'dD_p', 'knob_q_up', 'knob_q_down'], ['dnp_MeV', 'dnpD_MeV', 'dark_neutron_fraction', 'm_pD_MeV', 'alphaEM_inv_MZ', 'leak_allowed', 'dark_neutron_lifetime_s', 'dark_proton_stable', 'light_np', 'light_alpha_MZ'], u56), 'OPEN'),
- ('U57 dark atoms vs galaxy cores and clusters', E('U57', ['dD_e', 'dD_a', 'dD_p', 'dD_h'], ['sidm_dwarf', 'sidm_cluster', 'dark_R', 'dark_H_GeV', 'dark_ionized', 'sidm_dwarf_ions', 'sidm_cluster_ions', 'plasma_orders', 'light_cores', 'light_cluster', 'light_cores_ions', 'light_plasma'], u57), 'OPEN'),
+ ('U57 dark atoms vs galaxy cores and clusters', E('U57', ['dD_e', 'dD_a', 'dD_p', 'dD_h', 'knob_mgD'], ['sidm_dwarf', 'sidm_cluster', 'dark_R', 'dark_H_GeV', 'dark_ionized', 'sidm_dwarf_ions', 'sidm_cluster_ions', 'plasma_orders', 'plasma_freq_eV', 'light_cores', 'light_cluster', 'light_cores_ions', 'light_plasma'], u57), 'OPEN'),
  ('U53 weak mixing at the dP point', E('U53', ['sin2w_pred', 'a23_split', 'hyperD7_dev'], ['sin2w_dev', 'light_sin2w', 'light_a2_a3_meet', 'light_hypercharge_D7'], u53), 'OPEN'),
  ('U42 fermion wheel', E('U42', ['fermion_model', 'Vol', 'knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd', 'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'nu_m2_knob', 'nu_m3_knob', 'knob_nuCP'], ['chi2_f', 'k_f', 'delta_CP_nu', 'light_nu_CP', 'light_fcontrol', 'light_up_masses', 'light_down_masses', 'light_lepton_masses', 'light_b_tau', 'light_CKM', 'light_nu_split', 'light_PMNS'], u42), 'OPEN'),
  ('U41 quiver flavour, axion DM, leptogenesis', E('U41', ['M_s_in', 'H_INF', 'theta_a', 'T_rh', 'M_PS', 'quiver_flavour_corr', 'knob_M1'], ['theta_needed', 'Omega_axion', 'beta_iso', 'light_flavour_hierarchy', 'light_nu_ordering', 'light_axion_DM', 'light_leptogenesis'], u41), 'CONDITIONAL'),
@@ -647,7 +660,7 @@ for name, spec, status in rows:
 for k, (v, _) in DIALS.items(): B.set(**{k: v})
 B.set(H_INF=KC.H_INF, Ginf=decays.GINF)
 mem = M.WheelMemory(os.environ.get('LB_MEM', os.path.join(HERE, 'live_board.sqlite')))
-epochs = {'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
+epochs = {'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
           'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U45': 1, 'U46': 4, 'U47': 4, 'U48': 4, 'U49': 4, 'U50': 4, 'U51': 4, 'U52': 4, 'U53': 4, 'U18': 7, 'U19': 4, 'U20': 4}
 M.instrument(B, mem, epochs, verified={n for n, _, s in rows if s in ('DERIVED', 'CONDITIONAL')})
 

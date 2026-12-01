@@ -1,0 +1,161 @@
+{
+ "quiver_mirror": {
+  "candidate": "quiver_mirror",
+  "S1": {
+   "p": [
+    1.1692996374688318,
+    1.1168362587957141
+   ],
+   "frac": 0.5,
+   "p95": 1.0,
+   "pattern": false,
+   "which": {
+    "knob_MN3": 1.1693,
+    "knob_MN2": 1.1168
+   }
+  },
+  "S2": {
+   "frac": 0.36,
+   "p95": 0.4,
+   "pattern": false,
+   "which": {
+    "knob_branch": 8e-05,
+    "knob_cpAD": 0.9125,
+    "knob_eps_up": 0.01,
+    "knob_eps_down": 0.01,
+    "knob_eps_lepton": 0.05953,
+    "knob_q_up": 1.05847,
+    "knob_q_down": 0.62868,
+    "knob_q_lepton": 0.73682,
+    "knob_btau": 1.73205,
+    "knob_ckm12": 0.10954,
+    "knob_ckm23": 0.03,
+    "knob_ckm13": 0.00224,
+    "knob_ckmd": 0.55678,
+    "knob_pmns12": 0.475,
+    "knob_pmns13": 0.01414,
+    "knob_pmns23": 0.5,
+    "knob_n_dark": 0.008,
+    "knob_Li7": 3.99999,
+    "knob_OmegaL": 0.6847,
+    "knob_S8": 0.027,
+    "knob_beta": 0.277,
+    "knob_W0flux": 0.75,
+    "knob_EWSB": 0.0,
+    "knob_hid": 0.02314,
+    "knob_dark_sign": 1.0
+   },
+   "hits": [
+    "knob_cpAD",
+    "knob_q_down",
+    "knob_q_lepton",
+    "knob_ckm12",
+    "knob_ckmd",
+    "knob_pmns12",
+    "knob_Li7",
+    "knob_W0flux",
+    "knob_dark_sign"
+   ]
+  },
+  "S3": {
+   "flatness": {
+    "Omega_L_window": [
+     0.6701005859375,
+     0.6992998046874999
+    ],
+    "Omega_m": 0.3147866054997402,
+    "contains_1": true
+   },
+   "energy_split": {
+    "fractions_axion_vis_dark": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "sums_to_1": true
+   },
+   "ordering": {
+    "monotone": true,
+    "out_of_order": []
+   }
+  }
+ },
+ "quiver_onehost": {
+  "candidate": "quiver_onehost",
+  "S1": {
+   "p": [
+    1.1710561568836158,
+    1.088956024533132
+   ],
+   "frac": 0.5,
+   "p95": 1.0,
+   "pattern": false,
+   "which": {
+    "knob_MN3": 1.1711,
+    "knob_MN2": 1.089
+   }
+  },
+  "S2": {
+   "frac": 0.24,
+   "p95": 0.44,
+   "pattern": false,
+   "which": {
+    "knob_branch": 8e-05,
+    "knob_cpAD": 0.19721,
+    "knob_eps_up": 0.00372,
+    "knob_eps_down": 0.01,
+    "knob_eps_lepton": 0.05953,
+    "knob_q_up": 1.08815,
+    "knob_q_down": 0.64426,
+    "knob_q_lepton": 0.75087,
+    "knob_btau": 1.71457,
+    "knob_ckm12": 0.2251,
+    "knob_ckm23": 0.04193,
+    "knob_ckm13": 0.0037,
+    "knob_ckmd": 1.13899,
+    "knob_pmns12": 0.3036,
+    "knob_pmns13": 0.02195,
+    "knob_pmns23": 0.561,
+    "knob_n_dark": 0.008,
+    "knob_Li7": 3.99999,
+    "knob_OmegaL": 0.6847,
+    "knob_S8": 0.027,
+    "knob_beta": 0.277,
+    "knob_W0flux": 0.75,
+    "knob_EWSB": 0.0,
+    "knob_hid": 0.03381,
+    "knob_dark_sign": 1.0
+   },
+   "hits": [
+    "knob_q_lepton",
+    "knob_ckm12",
+    "knob_pmns23",
+    "knob_Li7",
+    "knob_W0flux",
+    "knob_dark_sign"
+   ]
+  },
+  "S3": {
+   "flatness": {
+    "Omega_L_window": [
+     0.6701005859375,
+     0.6992998046874999
+    ],
+    "Omega_m": 0.3147866054997402,
+    "contains_1": true
+   },
+   "energy_split": {
+    "fractions_axion_vis_dark": [
+     0.2,
+     0.4,
+     0.4
+    ],
+    "sums_to_1": true
+   },
+   "ordering": {
+    "monotone": true,
+    "out_of_order": []
+   }
+  }
+ }
+}

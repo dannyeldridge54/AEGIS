@@ -17,8 +17,8 @@ LAYERS = [
  ('L1 first split', ['knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd',
                      'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'knob_MN3', 'knob_MN2', 'knob_nuCP'], ['dark_mismatch']),
  ('L2 what they make', ['mp_scale', 'knob_n_dark', 'knob_tauY', 'knob_EWSB'], ['dark_proton']),
- ('L3 nuclei, atoms, the early fire', ['knob_Li7', 'knob_branch', 'knob_cpAD', 'knob_M1', 'knob_zGM', 'knob_zD'], ['xi_D', 'lamHD', 'theta2_D']),
- ('L4 the sky', ['knob_w0', 'knob_wa', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_hid', 'W0', 'g_s', 'p', 'thread_amp'], []),
+ ('L3 nuclei, atoms, the early fire', ['knob_Li7', 'knob_branch', 'knob_cpAD', 'knob_M1', 'knob_zGM', 'knob_zD'], ['xi_D', 'lamHD', 'theta2_D', 'knob_mgD']),
+ ('L4 the sky', ['knob_w0', 'knob_wa', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_hid', 'knob_B', 'W0', 'g_s', 'p', 'thread_amp'], []),
 ]
 TOL = 0.01
 PAIRS = [('knob_w0', 'knob_wa')]   # C170: slide together along one line - squeezed as a box
