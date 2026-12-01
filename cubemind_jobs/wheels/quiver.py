@@ -29,7 +29,17 @@ def spectrum(n, u):
 def validate():
     sm = tadpole((3, 2, 1), {r: (0, 1, 2) for r in (1, 2, 3)}); lr = tadpole((3, 2, 2), {r: (0, 1, 1) for r in (1, 2, 3)})
     return dict(SM_321=sm, LR_322=lr, PASS=sm and lr)
-def pati_salam(umax=4):
+def pati_salam(umax=4):   # C181: pure function of the rules -> stored on disk, keyed by this file's code
+    import hashlib, inspect, os, pickle
+    key = hashlib.sha256((inspect.getsource(trg) + inspect.getsource(tadpole) + inspect.getsource(spectrum) + inspect.getsource(_pati_salam) + repr(S) + str(umax)).encode()).hexdigest()[:16]
+    fn = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cloud_runs', f'.ps_{key}.pkl')
+    try: return pickle.load(open(fn, 'rb'))
+    except Exception: pass
+    out = _pati_salam(umax)
+    try: pickle.dump(out, open(fn + '.tmp', 'wb')); os.replace(fn + '.tmp', fn)
+    except Exception: pass
+    return out
+def _pati_salam(umax=4):
     n = (4, 2, 2); sols = []
     for flat in itertools.product(range(umax + 1), repeat=9):
         u = {1: flat[0:3], 2: flat[3:6], 3: flat[6:9]}

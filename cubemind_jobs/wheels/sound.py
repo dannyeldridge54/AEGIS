@@ -33,6 +33,8 @@ def chi2(h, om, ob, w0, wa):
         else:
             v = np.array([DM(z)/rd - a, DH(z)/rd - b]); Cv = np.array([[sa*sa, r*sa*sb], [r*sa*sb, sb*sb]]); c += float(v @ np.linalg.solve(Cv, v))
     th = 100*0.9816*rd/DM(1089.9); return c + ((th - TH[0])/TH[1])**2
+from functools import lru_cache
+@lru_cache(maxsize=16384)   # C181: same inputs, same answer - keep it
 def fit_h(om, ob, w0, wa):
     from scipy.optimize import minimize_scalar
     r = minimize_scalar(lambda h: chi2(h, om, ob, w0, wa), bounds=(0.6, 0.78), method='bounded'); return r.fun, r.x

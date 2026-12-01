@@ -12,10 +12,20 @@ def E(z, h, w0, wa, om=0.1430, orad=4.18e-5):
     Om = om/h/h; Or = orad/h/h; Ol = 1 - Om - Or; a = 1/(1 + z)
     de = a**(-3*(1 + w0 + wa))*math.exp(-3*wa*(1 - a))
     return math.sqrt(Om*(1 + z)**3 + Or*(1 + z)**4 + Ol*de)
-def chi2(w0, wa, h=None):
+_Z, _H, _S = (np.array(c) for c in zip(*CC))
+def _chi2_vec(w0, wa, hs, om=0.1430, orad=4.18e-5):   # C181: same formula as E(), all h and all points in one numpy pass
+    hs = np.atleast_1d(np.asarray(hs, float))[:, None]; Om = om/hs/hs; Or = orad/hs/hs; Ol = 1 - Om - Or; a = 1/(1 + _Z)
+    de = a**(-3*(1 + w0 + wa))*np.exp(-3*wa*(1 - a)); Ez = np.sqrt(Om*(1 + _Z)**3 + Or*(1 + _Z)**4 + Ol*de)
+    return (((100*hs*Ez - _H)/_S)**2).sum(axis=1)
+from functools import lru_cache
+@lru_cache(maxsize=65536)
+def _chi2_c(w0, wa, h):
     if h is None:   # H = 100 h E(z; h) - E depends on h through Omega_m; 1-d scan
-        hs = np.linspace(0.6, 0.78, 361); c = [chi2(w0, wa, x)[0] for x in hs]; i = int(np.argmin(c)); return c[i], hs[i]
-    return sum(((100*h*E(z, h, w0, wa) - H)/s)**2 for z, H, s in CC), h
+        hs = np.linspace(0.6, 0.78, 361); c = _chi2_vec(w0, wa, hs); i = int(np.argmin(c)); return float(c[i]), float(hs[i])
+    return float(_chi2_vec(w0, wa, [h])[0]), h
+def chi2(w0, wa, h=None): return _chi2_c(float(w0), float(wa), None if h is None else float(h))
+def _chi2_loop(w0, wa, h):   # the original loop, kept for the control
+    return sum(((100*h*E(z, h, w0, wa) - H)/s)**2 for z, H, s in CC)
 def u49(w0_thread, wa_thread):
     cT, hT = chi2(w0_thread, wa_thread); cL, hL = chi2(-1.0, 0.0); cP, _ = chi2(w0_thread, wa_thread, 0.6736); dof = len(CC) - 1
     r = cT/dof

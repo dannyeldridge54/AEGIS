@@ -1646,3 +1646,7 @@ Engine: U57 is on the dark lane (epoch 6, T ~ 1e-13 GeV), with a gates LOCK and 
 - **Exit to check next:** a dark-photon mass ≳ 1e-15 eV (range < 1e5 km) is above the halo dark-plasma frequency (4e-18 to 4e-15 eV), which would screen the collective modes. Coulomb scattering survives while m_γD ≪ μv ~ 0.2 GeV.
   - D-brane U(1)s often get Stückelberg masses. Whether the mirror's dark U(1)_EM is massless on the quiver is a derivable question, and it is the one that decides this wall.
 - Engine: U57 gains plasma_orders and light_plasma; c_plasma_wall is added to the controls (17 total).
+- C181 speed (from a profile of one lungs pass, 150 s):
+  - The chronometer fit made 16M scalar calls (~50 s). It is now one numpy pass, cached by (w0, wa), and checked equal to the original loop to 1e-10.
+  - The DESI sound fit_h is now cached.
+  - The Pati-Salam quiver search (2M tadpole checks, ~10–18 s every fresh process) is stored on disk, keyed by its own code, and checked identical (4404 solutions).
