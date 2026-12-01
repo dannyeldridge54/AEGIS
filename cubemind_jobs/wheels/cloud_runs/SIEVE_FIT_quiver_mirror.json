@@ -1,21 +1,21 @@
 {
  "candidate": "quiver_mirror",
- "seconds": 4.1,
+ "seconds": 4.0,
  "evals": 173,
  "start": {
-  "phi": 1953.0682812074178,
-  "score": 148
+  "phi": 1959.3182812074178,
+  "score": 152
  },
  "end": {
-  "phi": 1953.0682812074178,
-  "score": 148
+  "phi": 1959.3182812074178,
+  "score": 152
  },
  "kept": false,
  "history": [
   {
    "it": 0,
-   "phi": 1953.0682812074178,
-   "score": 148,
+   "phi": 1959.3182812074178,
+   "score": 152,
    "evals": 1
   }
  ],
@@ -516,7 +516,8 @@
   "U42:down_masses": "OUT",
   "U42:lepton_masses": "OUT",
   "U42:nu_split": "OUT",
-  "U29:breaking_during_inflation": "EDGE"
+  "U29:breaking_during_inflation": "EDGE",
+  "U76:cmb_spectra": "EDGE"
  },
  "top_residuals": [
   [
@@ -549,6 +550,10 @@
   ],
   [
    2.5,
+   "U76:cmb_spectra"
+  ],
+  [
+   2.5,
    "U63:scalar_axion"
   ],
   [
@@ -562,10 +567,6 @@
   [
    1.7322327159737156,
    "U48:lensing_S8_DES"
-  ],
-  [
-   1.7087082621781031,
-   "U48:lensing_S8_Planck"
   ]
  ],
  "free": [

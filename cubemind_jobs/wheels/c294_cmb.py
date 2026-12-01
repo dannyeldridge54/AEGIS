@@ -35,6 +35,38 @@ def best(fixed, free_ns=False, maxev=180):
 UFE = dict(ns=0.97621, nrun=-2.83e-4, r=1.83e-5, mnu=0.06357, nnu=3.044 + 0.0347 + 0.0109 + 0.0077, w0=-0.794, wa=-0.792)
 LCDM = dict(mnu=0.06, nnu=3.044, w0=-1, wa=0)
 
+# ---- fast mode (Danny 11:06): the spectra scale exactly with the amplitude, so chi2 is a parabola in a = A_s/A_ref; it is minimised in closed form
+# from three likelihood calls on ONE CAMB run. tau sits at its prior centre (at high l only A_s e^{-2 tau} is seen; the low-l bins carry the rest).
+# Free: ombh2, omch2, H0 (+ n_s for LCDM). About 5x fewer CAMB calls. Verdicts stay with the locked slow run; fast mode is the board's cached check.
+def chi2_profiled(p):
+    try: tt, te, ee = spectra(dict(p, As=2.1e-9, tau=TAU[0]))
+    except Exception: return 1e9, None
+    f = lambda a: -2*LIKE.loglike(a*tt[2:2509], a*te[2:2509], a*ee[2:2509], 2)
+    c0, c1, c2 = f(0.95), f(1.0), f(1.05); A = (c0 - 2*c1 + c2)/(2*0.05**2); B = (c2 - c0)/(2*0.05)
+    a = 1.0 - B/(2*A) if A > 0 else 1.0; return f(a), 2.1e-9*a
+def best_fast(fixed, free_ns=False, maxev=70):
+    x0 = [0.02237, 0.1200, 67.36] + ([0.9649] if free_ns else []); sc = np.array([0.00015, 0.0012, 0.6] + ([0.004] if free_ns else []))
+    def f(u):
+        x = np.array(x0) + u*sc; p = dict(fixed, ombh2=x[0], omch2=x[1], H0=x[2])
+        if free_ns: p['ns'] = x[3]
+        return chi2_profiled(p)[0]
+    r = minimize(f, np.zeros(len(x0)), method='Nelder-Mead', options=dict(maxfev=maxev, xatol=0.05, fatol=0.02))
+    x = np.array(x0) + r.x*sc; return dict(chi2=float(r.fun), evals=int(r.nfev), **{k: float(v) for k, v in zip(['ombh2', 'omch2', 'H0'] + (['ns'] if free_ns else []), x)})
+def inputs_from_record():
+    import os as _o; _o.environ.setdefault('WHEEL_NORECORD', '1'); sys.path.insert(0, HERE)
+    from sieve import ufe_system as US
+    v = US.UFESystem('quiver_onehost_lbu').vals
+    return dict(ns=round(v['infl_ns'], 5), nrun=round(v.get('running', 0.0), 6), r=float(f"{v.get('r_infl', 0.0):.3g}"), mnu=round(v['sum_mnu_eV'], 5),
+                nnu=round(3.044 + v.get('dN_axion', 0) + v.get('dNeff_coupled', 0) + v.get('dN_mod_all', 0), 4), w0=round(v['w0_thread'], 4), wa=round(v['wa_thread'], 4))
+def key_of(inp): return '|'.join(f'{k}={inp[k]}' for k in sorted(inp))
+
+if __name__ == '__main__' and '--fast' in sys.argv:
+    t = time.time(); inp = inputs_from_record(); ref = best_fast(LCDM, free_ns=True); ufe = best_fast(inp)
+    d = ufe['chi2'] - ref['chi2']
+    out = dict(mode='fast (amplitude profiled analytically, tau at prior centre)', key=key_of(inp), inputs=inp, lcdm=ref, ufe=ufe, dchi2=d,
+               light='IN' if d <= 4 else ('EDGE' if d <= 9 else 'OUT'), seconds=round(time.time() - t), generated=time.strftime('%Y-%m-%d %H:%M'))
+    json.dump(out, open(os.path.join(HERE, 'cloud_runs', 'C294_cmb_fast.json'), 'w'), indent=1); print(json.dumps(out, indent=1)); sys.exit()
+
 if __name__ == '__main__':
     t = time.time(); mx = 60 if '--quick' in sys.argv else 120
     ref = best(LCDM, free_ns=True, maxev=mx); ufe = best(UFE, maxev=mx)

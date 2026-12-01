@@ -1,13 +1,13 @@
 {
  "candidate": "quiver_mirror",
- "seconds": 1.05,
+ "seconds": 1.02,
  "nodes": {
   "field": {
    "id": "field",
    "label": "UFE field (quiver_mirror)",
    "layer": "field",
    "parent": null,
-   "value": 148
+   "value": 152
   },
   "R1": {
    "id": "R1",
@@ -3096,6 +3096,37 @@
    "unit": "U75",
    "value": "IN"
   },
+  "R5/S13/U76": {
+   "id": "R5/S13/U76",
+   "label": "U76 CMB spectra vs Planck (C294)",
+   "layer": "unit",
+   "parent": "R5/S13",
+   "unit": "U76"
+  },
+  "R5/S13/U76/cmb_dchi2": {
+   "id": "R5/S13/U76/cmb_dchi2",
+   "label": "cmb_dchi2",
+   "layer": "quantity",
+   "parent": "R5/S13/U76",
+   "unit": "U76",
+   "value": NaN
+  },
+  "R5/S13/U76/cmb_stale": {
+   "id": "R5/S13/U76/cmb_stale",
+   "label": "cmb_stale",
+   "layer": "quantity",
+   "parent": "R5/S13/U76",
+   "unit": "U76",
+   "value": 1.0
+  },
+  "R5/S13/U76/light_cmb_spectra": {
+   "id": "R5/S13/U76/light_cmb_spectra",
+   "label": "light_cmb_spectra",
+   "layer": "quantity",
+   "parent": "R5/S13/U76",
+   "unit": "U76",
+   "value": "EDGE"
+  },
   "R3/S10/U66": {
    "id": "R3/S10/U66",
    "label": "U66 electroweak precision S,T (C279)",
@@ -5918,7 +5949,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7f62e5cc8a40>",
+           "value": "<function <lambda> at 0x7f0a7ef06660>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -14649,7 +14680,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7f62e8f05380>",
+       "value": "<generator object <genexpr> at 0x7f0a819d7840>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -14969,6 +15000,43 @@
     }
    ],
    "note": "test p > 0.05 -> True"
+  },
+  "U76:cmb_dchi2": {
+   "label": "float('nan')",
+   "src": "float('nan')",
+   "value": NaN,
+   "op": "call",
+   "share": null,
+   "children": [
+    {
+     "label": "'nan'",
+     "src": "'nan'",
+     "value": "nan",
+     "op": "atom",
+     "share": null,
+     "children": [],
+     "note": null
+    }
+   ],
+   "note": "float"
+  },
+  "U76:cmb_stale": {
+   "label": "1.0",
+   "src": "1.0",
+   "value": 1.0,
+   "op": "atom",
+   "share": null,
+   "children": [],
+   "note": null
+  },
+  "U76:light_cmb_spectra": {
+   "label": "L['EDGE']",
+   "src": "L['EDGE']",
+   "value": 1.0,
+   "op": "atom",
+   "share": null,
+   "children": [],
+   "note": null
   },
   "U66:ST_shift": {
    "label": "dec",
@@ -16365,7 +16433,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7f62e5d1cad0>",
+     "value": "<generator object <genexpr> at 0x7f0a7eeec110>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -20723,7 +20791,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f62e5d88860>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f0a7ef06160>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -23693,7 +23761,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f62e5cca0c0>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f0a7ef61300>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -25449,6 +25517,9 @@
   "U75:kappa_chi2": "call(call(x))",
   "U75:kappa_p": "mul(add(c,mul(inv(c),mul(x,x),mul(x,x)),mul(inv(c),pow(c,x)),mul(inv(c),x)),call(neg(mul(x,x))))",
   "U75:light_higgs_couplings": "branch(x)",
+  "U76:cmb_dchi2": "call(x)",
+  "U76:cmb_stale": "c",
+  "U76:light_cmb_spectra": "x",
   "U66:ST_shift": "mul(inv(x),pow(c,mul(c,inv(x))))",
   "U66:chi2_ST": "mul(add(mul(mul(x,x),mul(x,x)),mul(mul(x,x),mul(x,x)),neg(mul(c,x,x,x))),inv(add(c,neg(x))))",
   "U66:MW_pred": "mul(add(c,mul(inv(x),pow(c,x))),x)",
@@ -25630,6 +25701,11 @@
    "dN_mod"
   ],
   [
+   "U10",
+   "U76",
+   "dN_mod_all"
+  ],
+  [
    "U10a",
    "U10b",
    "mu"
@@ -25725,6 +25801,11 @@
    "sum_mnu_eV"
   ],
   [
+   "U40",
+   "U76",
+   "sum_mnu_eV"
+  ],
+  [
    "U5",
    "U22",
    "m_vol"
@@ -25735,6 +25816,11 @@
    "m_vol"
   ],
   [
+   "U59",
+   "U76",
+   "dNeff_coupled"
+  ],
+  [
    "U60",
    "U48",
    "dN_axion"
@@ -25743,6 +25829,11 @@
    "U60",
    "U64",
    "T_d_moduli"
+  ],
+  [
+   "U60",
+   "U76",
+   "dN_axion"
   ],
   [
    "U9",
@@ -26673,6 +26764,10 @@
     "R4": [
      "dN_mod"
     ],
+    "R5": [
+     "dN_mod_all",
+     "sum_mnu_eV"
+    ],
     "R6": [
      "sum_mnu_eV"
     ],
@@ -26693,6 +26788,11 @@
     ],
     "R5": [
      "dN_axion"
+    ]
+   },
+   "R6": {
+    "R5": [
+     "dNeff_coupled"
     ]
    }
   }
@@ -26870,6 +26970,10 @@
      "R4": [
       "dN_mod"
      ],
+     "R5": [
+      "dN_mod_all",
+      "sum_mnu_eV"
+     ],
      "R6": [
       "sum_mnu_eV"
      ],
@@ -27021,7 +27125,8 @@
      "U46",
      "U47",
      "U48",
-     "U72"
+     "U72",
+     "U76"
     ],
     "reads_from_centre": [
      "dD_a",
@@ -27030,18 +27135,24 @@
      "dD_nu",
      "dD_p",
      "eps_D",
+     "infl_ns",
      "kappa_D",
      "knob_S8",
      "lamHD",
      "mp_scale",
+     "r_infl",
+     "running",
      "theta2_D",
      "thread_static",
+     "w0_thread",
+     "wa_thread",
      "xi_D"
     ],
     "lights_IN": 17,
     "lights_not_IN": [
      "U47:chain_energy_lattice",
-     "U47:chain_length_lattice"
+     "U47:chain_length_lattice",
+     "U76:cmb_spectra"
     ],
     "hands_to_later": {}
    },
@@ -27094,7 +27205,11 @@
      "U63:scalar_axion",
      "U63:scalar_dark_energy"
     ],
-    "hands_to_later": {}
+    "hands_to_later": {
+     "R5": [
+      "dNeff_coupled"
+     ]
+    }
    }
   ],
   "densities": [
@@ -27339,6 +27454,7 @@
   "U67:bsgamma": "IN",
   "U67:Bsmumu": "IN",
   "U75:higgs_couplings": "IN",
+  "U76:cmb_spectra": "EDGE",
   "U66:EW_precision": "IN",
   "U66:MW": "IN"
  },
@@ -28427,6 +28543,12 @@
    "kind": "bound",
    "residual": 1.1477592705366104e-13,
    "margin": -2.979579462766868,
+   "pull": null
+  },
+  "U76:cmb_spectra": {
+   "kind": "discrete",
+   "residual": 2.5,
+   "margin": null,
    "pull": null
   },
   "U66:EW_precision": {

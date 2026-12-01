@@ -474,6 +474,14 @@
    "via_knob": [],
    "kind": "unclassified",
    "status": "UNCONTAINED"
+  },
+  {
+   "lens": "U76:cmb_spectra",
+   "light": "EDGE",
+   "contained_by": [],
+   "via_knob": [],
+   "kind": "unclassified",
+   "status": "UNCONTAINED"
   }
  ],
  "containers": {
@@ -1036,8 +1044,8 @@
   ]
  ],
  "counts": {
-  "walls": 42,
-  "uncontained": 10,
+  "walls": 43,
+  "uncontained": 11,
   "containers": {
    "open": 37
   },

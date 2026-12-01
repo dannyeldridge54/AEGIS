@@ -1,21 +1,21 @@
 {
  "candidate": "quiver_onehost_lbu",
- "seconds": 2.7,
+ "seconds": 3.9,
  "evals": 159,
  "start": {
-  "phi": 34.948033109709534,
-  "score": 12
+  "phi": 41.198033109709534,
+  "score": 16
  },
  "end": {
-  "phi": 34.948033109709534,
-  "score": 12
+  "phi": 41.198033109709534,
+  "score": 16
  },
  "kept": false,
  "history": [
   {
    "it": 0,
-   "phi": 34.948033109709534,
-   "score": 12,
+   "phi": 41.198033109709534,
+   "score": 16,
    "evals": 1
   }
  ],
@@ -384,9 +384,14 @@
  "not_in": {
   "U36:O3_poles": "EDGE",
   "U39:lvs_barrier": "EDGE",
-  "U63:scalar_axion": "EDGE"
+  "U63:scalar_axion": "EDGE",
+  "U76:cmb_spectra": "EDGE"
  },
  "top_residuals": [
+  [
+   2.5,
+   "U76:cmb_spectra"
+  ],
   [
    2.5,
    "U63:scalar_axion"
@@ -430,10 +435,6 @@
   [
    1.0153461651336182,
    "U67:Bsmumu"
-  ],
-  [
-   0.9362039046248583,
-   "U4:DH"
   ]
  ],
  "free": [

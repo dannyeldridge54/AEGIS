@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 11:05",
+ "t": "2026-12-01 11:13",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -401,6 +401,15 @@
   "U19:DH19 is OUT": {
    "source": "A lens",
    "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U76:cmb_spectra is EDGE": {
+   "source": "A lens",
+   "kind": "fit",
    "closes": "see goalposts",
    "goalpost": null,
    "status": "open",
@@ -1476,7 +1485,7 @@
    "note": "",
    "prepared": []
   },
-  "U10 computes ['dN_mod_all', 'B_axion'] with no light": {
+  "U10 computes ['B_axion'] with no light": {
    "source": "G untested output",
    "kind": "container",
    "closes": "give it a lens or retire it",
@@ -1998,6 +2007,15 @@
    "note": "",
    "prepared": []
   },
+  "[gate] U76:cmb_spectra": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live; write the lock for its rules (retro-lock, labelled as such); a positive control for its module; it is EDGE: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "[container] knob_tauY": {
    "source": "container",
    "kind": "derivation",
@@ -2329,6 +2347,15 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "U10 computes ['dN_mod_all', 'B_axion'] with no light": {
+   "source": "G untested output",
+   "kind": "container",
+   "closes": "give it a lens or retire it",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 11:13",
    "prepared": []
   },
   "G50 dark wall uses tadpole room": {

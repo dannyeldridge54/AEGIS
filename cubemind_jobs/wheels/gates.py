@@ -109,3 +109,5 @@ for _u, _c in LOCK_OLD.items():
     if not LOCK.get(_u): LOCK[_u] = _c
 
 CONTROL.update({'U6': 'controls.c_u6', 'U9w': 'controls.c_u9win', 'U56': 'controls.c_u56', 'U37': 'controls.c_u37', 'U13w': 'controls.c_wino', 'U22': 'controls.c_u22', 'U36': 'controls.c_u36'})   # M2
+
+LOCK['U76'] = 'C294 (PREREG_C294_CMB_SPECTRA)'; CONTROL['U76'] = 'controls.c_cmb_lite'

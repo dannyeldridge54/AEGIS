@@ -110,6 +110,22 @@ def timeline(S, R, N, ring_flow):
         tot = rb + rc + rr + rl; hist.append(dict(z=z, T_eV=2.348e-4*(1 + z), baryons=rb/tot, dark_matter=rc/tot, radiation=rr/tot, dark_energy=rl/tot))
     return dict(rings=rows, densities=hist, note='densities from the registry omega values and N_eff with the field dN; dark energy as the thread at its fitted (Lambda-like) point')
 
+def all_sensitivities(D):
+    """speed: d(margin or residual)/d(dial) for EVERY light in one pass (2 spins per dial, not 2 per dial per light); fills D['light_dials']"""
+    from sieve import fit as FT
+    S = D['_S']; P = FT.Problem(S.C, D['candidate'], S.state); P.keys = [k for k in P.keys if S.state.get(k) is not None]; u = P.to_u(S.state)
+    def vals(uu):
+        e = S.C.evaluate(D['candidate'], P.to_state(uu)); return {k: (r.get('margin') if r.get('margin') is not None else r.get('residual')) for k, r in e['residuals'].items()}
+    out = {}
+    for j, k in enumerate(P.keys):
+        up, dn = u.copy(), u.copy(); up[j] = min(1, u[j] + 1e-3); dn[j] = max(0, u[j] - 1e-3); w = up[j] - dn[j]
+        if w <= 0: continue
+        a, b = vals(up), vals(dn)
+        for l in a:
+            if a[l] is not None and b.get(l) is not None and abs(a[l] - b[l]) > 1e-12: out.setdefault(l, {})[k] = (a[l] - b[l])/w
+    for l, d in out.items():
+        if l not in D['light_dials']: D['light_dials'][l] = dict(sorted(d.items(), key=lambda kv: -abs(kv[1])))
+    return out
 def sensitivity(D, light, core=None):
     """d(margin or residual of a light)/d(dial) over every free dial at the fit, box units (any light, conditions included)"""
     from sieve import fit as FT

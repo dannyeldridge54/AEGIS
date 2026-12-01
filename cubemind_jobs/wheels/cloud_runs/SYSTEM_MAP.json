@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 11:04",
- "code_sig": "515ae8f232cc2892",
+ "generated": "2026-12-01 11:11",
+ "code_sig": "0226e0fe5aec48c9",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -3104,6 +3104,19 @@
      "wall_kind": "unclassified",
      "held_by": []
     },
+    "U76:cmb_spectra": {
+     "kind": "discrete",
+     "unit": "U76",
+     "state": "EDGE",
+     "residual": 2.5,
+     "margin": null,
+     "pull": null,
+     "scored": true,
+     "na": false,
+     "sector": "S13",
+     "wall_kind": "unclassified",
+     "held_by": []
+    },
     "U66:EW_precision": {
      "kind": "bound",
      "unit": "U66",
@@ -3559,7 +3572,7 @@
      "src": "C287"
     }
    },
-   "score": 12,
+   "score": 16,
    "fisher": {
     "eig": [
      -1.1004526679592474e-09,
@@ -3875,24 +3888,25 @@
    },
    "fit": {
     "start": {
-     "phi": 34.948033109709534,
-     "score": 12
+     "phi": 41.198033109709534,
+     "score": 16
     },
     "end": {
-     "phi": 34.948033109709534,
-     "score": 12
+     "phi": 41.198033109709534,
+     "score": 16
     },
     "kept": false,
-    "seconds": 2.7,
+    "seconds": 3.9,
     "evals": 159
    },
    "ledger": {
-    "lights_total": 188,
-    "lights_scored": 131,
+    "lights_total": 189,
+    "lights_scored": 132,
     "not_in": [
      "U36:O3_poles",
      "U39:lvs_barrier",
-     "U63:scalar_axion"
+     "U63:scalar_axion",
+     "U76:cmb_spectra"
     ],
     "knobs_by_kind": {
      "geometry_standin": [
@@ -3957,7 +3971,7 @@
      "pull": 38,
      "bound": 87,
      "condition": 42,
-     "discrete": 21
+     "discrete": 22
     }
    },
    "graph": {
@@ -4648,6 +4662,28 @@
       "control": "controls.c_coverage2",
       "epoch": 4,
       "code_hash": "271d0ceaf9"
+     },
+     "U76": {
+      "inputs": [
+       "infl_ns",
+       "running",
+       "r_infl",
+       "sum_mnu_eV",
+       "dN_axion",
+       "dNeff_coupled",
+       "dN_mod_all",
+       "w0_thread",
+       "wa_thread"
+      ],
+      "outputs": [
+       "cmb_dchi2",
+       "cmb_stale",
+       "light_cmb_spectra"
+      ],
+      "lock": "C294 (PREREG_C294_CMB_SPECTRA)",
+      "control": "controls.c_cmb_lite",
+      "epoch": null,
+      "code_hash": "49da915b43"
      },
      "U66": {
       "inputs": [
@@ -5578,7 +5614,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "a265986c09"
+      "code_hash": "f130fd42d7"
      }
     },
     "unit_edges": [
@@ -5591,6 +5627,11 @@
       "U10",
       "U24",
       "dN_mod"
+     ],
+     [
+      "U10",
+      "U76",
+      "dN_mod_all"
      ],
      [
       "U10a",
@@ -5688,6 +5729,11 @@
       "sum_mnu_eV"
      ],
      [
+      "U40",
+      "U76",
+      "sum_mnu_eV"
+     ],
+     [
       "U5",
       "U22",
       "m_vol"
@@ -5698,6 +5744,11 @@
       "m_vol"
      ],
      [
+      "U59",
+      "U76",
+      "dNeff_coupled"
+     ],
+     [
       "U60",
       "U48",
       "dN_axion"
@@ -5706,6 +5757,11 @@
       "U60",
       "U64",
       "T_d_moduli"
+     ],
+     [
+      "U60",
+      "U76",
+      "dN_axion"
      ],
      [
       "U9",
@@ -8792,6 +8848,19 @@
      "wall_kind": "unclassified",
      "held_by": []
     },
+    "U76:cmb_spectra": {
+     "kind": "discrete",
+     "unit": "U76",
+     "state": "EDGE",
+     "residual": 2.5,
+     "margin": null,
+     "pull": null,
+     "scored": true,
+     "na": false,
+     "sector": "S13",
+     "wall_kind": "unclassified",
+     "held_by": []
+    },
     "U66:EW_precision": {
      "kind": "bound",
      "unit": "U66",
@@ -9322,7 +9391,7 @@
      "src": "C287"
     }
    },
-   "score": 56,
+   "score": 60,
    "fisher": {
     "eig": [
      -1.895627131677444e-10,
@@ -9756,26 +9825,27 @@
    },
    "fit": {
     "start": {
-     "phi": 1153.9640855981347,
-     "score": 56
+     "phi": 1160.2140855981347,
+     "score": 60
     },
     "end": {
-     "phi": 1153.9640855981347,
-     "score": 56
+     "phi": 1160.2140855981347,
+     "score": 60
     },
     "kept": false,
-    "seconds": 4.7,
+    "seconds": 5.0,
     "evals": 183
    },
    "ledger": {
-    "lights_total": 187,
-    "lights_scored": 130,
+    "lights_total": 188,
+    "lights_scored": 131,
     "not_in": [
      "U36:matter_asymmetry",
      "U39:lvs_barrier",
      "U39:r_prediction",
      "U57:cores",
-     "U63:scalar_axion"
+     "U63:scalar_axion",
+     "U76:cmb_spectra"
     ],
     "knobs_by_kind": {
      "geometry_standin": [
@@ -9838,7 +9908,7 @@
      "pull": 38,
      "bound": 86,
      "condition": 42,
-     "discrete": 21
+     "discrete": 22
     }
    },
    "graph": {
@@ -10529,6 +10599,28 @@
       "control": "controls.c_coverage2",
       "epoch": 4,
       "code_hash": "271d0ceaf9"
+     },
+     "U76": {
+      "inputs": [
+       "infl_ns",
+       "running",
+       "r_infl",
+       "sum_mnu_eV",
+       "dN_axion",
+       "dNeff_coupled",
+       "dN_mod_all",
+       "w0_thread",
+       "wa_thread"
+      ],
+      "outputs": [
+       "cmb_dchi2",
+       "cmb_stale",
+       "light_cmb_spectra"
+      ],
+      "lock": "C294 (PREREG_C294_CMB_SPECTRA)",
+      "control": "controls.c_cmb_lite",
+      "epoch": null,
+      "code_hash": "49da915b43"
      },
      "U66": {
       "inputs": [
@@ -11459,7 +11551,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "a265986c09"
+      "code_hash": "f130fd42d7"
      }
     },
     "unit_edges": [
@@ -11472,6 +11564,11 @@
       "U10",
       "U24",
       "dN_mod"
+     ],
+     [
+      "U10",
+      "U76",
+      "dN_mod_all"
      ],
      [
       "U10a",
@@ -11569,6 +11666,11 @@
       "sum_mnu_eV"
      ],
      [
+      "U40",
+      "U76",
+      "sum_mnu_eV"
+     ],
+     [
       "U5",
       "U22",
       "m_vol"
@@ -11579,6 +11681,11 @@
       "m_vol"
      ],
      [
+      "U59",
+      "U76",
+      "dNeff_coupled"
+     ],
+     [
       "U60",
       "U48",
       "dN_axion"
@@ -11587,6 +11694,11 @@
       "U60",
       "U64",
       "T_d_moduli"
+     ],
+     [
+      "U60",
+      "U76",
+      "dN_axion"
      ],
      [
       "U9",
@@ -14686,6 +14798,19 @@
      "wall_kind": "unclassified",
      "held_by": []
     },
+    "U76:cmb_spectra": {
+     "kind": "discrete",
+     "unit": "U76",
+     "state": "EDGE",
+     "residual": 2.5,
+     "margin": null,
+     "pull": null,
+     "scored": true,
+     "na": false,
+     "sector": "S13",
+     "wall_kind": "unclassified",
+     "held_by": []
+    },
     "U66:EW_precision": {
      "kind": "bound",
      "unit": "U66",
@@ -15271,7 +15396,7 @@
      "src": "C287"
     }
    },
-   "score": 72,
+   "score": 76,
    "fisher": {
     "eig": [
      -3.840995985280833e-12,
@@ -15607,20 +15732,20 @@
    },
    "fit": {
     "start": {
-     "phi": 8625.420833062282,
-     "score": 72
+     "phi": 8631.670833062282,
+     "score": 76
     },
     "end": {
-     "phi": 8625.420833062282,
-     "score": 72
+     "phi": 8631.670833062282,
+     "score": 76
     },
     "kept": false,
-    "seconds": 5.0,
+    "seconds": 4.6,
     "evals": 171
    },
    "ledger": {
-    "lights_total": 188,
-    "lights_scored": 131,
+    "lights_total": 189,
+    "lights_scored": 132,
     "not_in": [
      "U36:O3_poles",
      "U36:matter_asymmetry",
@@ -15630,7 +15755,8 @@
      "U53:a2_a3_meet",
      "U57:cores",
      "U63:scalar_axion",
-     "U72:lyman_alpha"
+     "U72:lyman_alpha",
+     "U76:cmb_spectra"
     ],
     "knobs_by_kind": {
      "geometry_standin": [
@@ -15693,7 +15819,7 @@
      "pull": 38,
      "bound": 88,
      "condition": 42,
-     "discrete": 20
+     "discrete": 21
     }
    },
    "graph": {
@@ -16384,6 +16510,28 @@
       "control": "controls.c_coverage2",
       "epoch": 4,
       "code_hash": "271d0ceaf9"
+     },
+     "U76": {
+      "inputs": [
+       "infl_ns",
+       "running",
+       "r_infl",
+       "sum_mnu_eV",
+       "dN_axion",
+       "dNeff_coupled",
+       "dN_mod_all",
+       "w0_thread",
+       "wa_thread"
+      ],
+      "outputs": [
+       "cmb_dchi2",
+       "cmb_stale",
+       "light_cmb_spectra"
+      ],
+      "lock": "C294 (PREREG_C294_CMB_SPECTRA)",
+      "control": "controls.c_cmb_lite",
+      "epoch": null,
+      "code_hash": "49da915b43"
      },
      "U66": {
       "inputs": [
@@ -17314,7 +17462,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "a265986c09"
+      "code_hash": "f130fd42d7"
      }
     },
     "unit_edges": [
@@ -17327,6 +17475,11 @@
       "U10",
       "U24",
       "dN_mod"
+     ],
+     [
+      "U10",
+      "U76",
+      "dN_mod_all"
      ],
      [
       "U10a",
@@ -17424,6 +17577,11 @@
       "sum_mnu_eV"
      ],
      [
+      "U40",
+      "U76",
+      "sum_mnu_eV"
+     ],
+     [
       "U5",
       "U22",
       "m_vol"
@@ -17434,6 +17592,11 @@
       "m_vol"
      ],
      [
+      "U59",
+      "U76",
+      "dNeff_coupled"
+     ],
+     [
       "U60",
       "U48",
       "dN_axion"
@@ -17442,6 +17605,11 @@
       "U60",
       "U64",
       "T_d_moduli"
+     ],
+     [
+      "U60",
+      "U76",
+      "dN_axion"
      ],
      [
       "U9",
@@ -20468,6 +20636,19 @@
      "wall_kind": "unclassified",
      "held_by": []
     },
+    "U76:cmb_spectra": {
+     "kind": "discrete",
+     "unit": "U76",
+     "state": "EDGE",
+     "residual": 2.5,
+     "margin": null,
+     "pull": null,
+     "scored": true,
+     "na": false,
+     "sector": "S13",
+     "wall_kind": "unclassified",
+     "held_by": []
+    },
     "U66:EW_precision": {
      "kind": "bound",
      "unit": "U66",
@@ -20908,7 +21089,7 @@
      "src": "C287"
     }
    },
-   "score": 148,
+   "score": 152,
    "fisher": {
     "eig": [
      -8.059644319170236e-10,
@@ -21348,20 +21529,20 @@
    },
    "fit": {
     "start": {
-     "phi": 1953.0682812074178,
-     "score": 148
+     "phi": 1959.3182812074178,
+     "score": 152
     },
     "end": {
-     "phi": 1953.0682812074178,
-     "score": 148
+     "phi": 1959.3182812074178,
+     "score": 152
     },
     "kept": false,
-    "seconds": 4.1,
+    "seconds": 4.0,
     "evals": 173
    },
    "ledger": {
-    "lights_total": 183,
-    "lights_scored": 140,
+    "lights_total": 184,
+    "lights_scored": 141,
     "not_in": [
      "U29:breaking_during_inflation",
      "U36:matter_asymmetry",
@@ -21375,7 +21556,8 @@
      "U55:knob_down",
      "U55:knob_lepton",
      "U55:knob_up",
-     "U63:scalar_axion"
+     "U63:scalar_axion",
+     "U76:cmb_spectra"
     ],
     "knobs_by_kind": {
      "geometry_standin": [
@@ -21438,7 +21620,7 @@
      "pull": 38,
      "bound": 82,
      "condition": 42,
-     "discrete": 21
+     "discrete": 22
     }
    },
    "graph": {
@@ -22129,6 +22311,28 @@
       "control": "controls.c_coverage2",
       "epoch": 4,
       "code_hash": "271d0ceaf9"
+     },
+     "U76": {
+      "inputs": [
+       "infl_ns",
+       "running",
+       "r_infl",
+       "sum_mnu_eV",
+       "dN_axion",
+       "dNeff_coupled",
+       "dN_mod_all",
+       "w0_thread",
+       "wa_thread"
+      ],
+      "outputs": [
+       "cmb_dchi2",
+       "cmb_stale",
+       "light_cmb_spectra"
+      ],
+      "lock": "C294 (PREREG_C294_CMB_SPECTRA)",
+      "control": "controls.c_cmb_lite",
+      "epoch": null,
+      "code_hash": "49da915b43"
      },
      "U66": {
       "inputs": [
@@ -23059,7 +23263,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "a265986c09"
+      "code_hash": "f130fd42d7"
      }
     },
     "unit_edges": [
@@ -23072,6 +23276,11 @@
       "U10",
       "U24",
       "dN_mod"
+     ],
+     [
+      "U10",
+      "U76",
+      "dN_mod_all"
      ],
      [
       "U10a",
@@ -23169,6 +23378,11 @@
       "sum_mnu_eV"
      ],
      [
+      "U40",
+      "U76",
+      "sum_mnu_eV"
+     ],
+     [
       "U5",
       "U22",
       "m_vol"
@@ -23179,6 +23393,11 @@
       "m_vol"
      ],
      [
+      "U59",
+      "U76",
+      "dNeff_coupled"
+     ],
+     [
       "U60",
       "U48",
       "dN_axion"
@@ -23187,6 +23406,11 @@
       "U60",
       "U64",
       "T_d_moduli"
+     ],
+     [
+      "U60",
+      "U76",
+      "dN_axion"
      ],
      [
       "U9",
@@ -24187,11 +24411,13 @@
  "needs_physics": [
   "quiver_onehost_lbu:U39:lvs_barrier - derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
   "quiver_onehost_lbu:U63:scalar_axion - mechanism - axion dark energy, c ~ 18 gives the CMB twist",
+  "quiver_onehost_lbu:U76:cmb_spectra - unclassified",
   "quiver_onehost:U36:matter_asymmetry - derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24)",
   "quiver_onehost:U39:lvs_barrier - derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
   "quiver_onehost:U39:r_prediction - derivation - inflation tensor ratio from the string inflaton; blow-up branch gives r ~1e-12 (LiteBIRD-invisible) (C206/C227)",
   "quiver_onehost:U57:cores - structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
   "quiver_onehost:U63:scalar_axion - mechanism - axion dark energy, c ~ 18 gives the CMB twist",
+  "quiver_onehost:U76:cmb_spectra - unclassified",
   "quiver_onehost_bu:U36:matter_asymmetry - derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24)",
   "quiver_onehost_bu:U39:lvs_barrier - derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
   "quiver_onehost_bu:U39:r_prediction - derivation - inflation tensor ratio from the string inflaton; blow-up branch gives r ~1e-12 (LiteBIRD-invisible) (C206/C227)",
@@ -24200,6 +24426,7 @@
   "quiver_onehost_bu:U57:cores - structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
   "quiver_onehost_bu:U63:scalar_axion - mechanism - axion dark energy, c ~ 18 gives the CMB twist",
   "quiver_onehost_bu:U72:lyman_alpha - unclassified",
+  "quiver_onehost_bu:U76:cmb_spectra - unclassified",
   "quiver_mirror:U29:breaking_during_inflation - theory - PS breaking during inflation rests on the assumption dial c_H",
   "quiver_mirror:U36:matter_asymmetry - derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24)",
   "quiver_mirror:U39:lvs_barrier - derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
@@ -24212,7 +24439,8 @@
   "quiver_mirror:U55:knob_down - derivation - down-type flavour: the knob windows clash jointly (G48)",
   "quiver_mirror:U55:knob_lepton - unclassified",
   "quiver_mirror:U55:knob_up - derivation - up-type flavour (G48)",
-  "quiver_mirror:U63:scalar_axion - mechanism - axion dark energy, c ~ 18 gives the CMB twist"
+  "quiver_mirror:U63:scalar_axion - mechanism - axion dark energy, c ~ 18 gives the CMB twist",
+  "quiver_mirror:U76:cmb_spectra - unclassified"
  ],
  "needs_geometry": [
   "quiver_onehost_lbu:U36:O3_poles - tool - O3-plane geometry on the host",

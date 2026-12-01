@@ -1,8 +1,8 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_onehost_lbu`
-Generated 2026-12-01 11:04 by equation.py from the live wheel. Lights: **{'IN': 125, 'EDGE': 3, 'OUT': 0}**.
+Generated 2026-12-01 11:12 by equation.py from the live wheel. Lights: **{'IN': 125, 'EDGE': 4, 'OUT': 0}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
-One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 53 master choices; everything else flows along strings and is scored by 131 lenses against 127 registry anchors plus 1645 cosmological notes.
+One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 53 master choices; everything else flows along strings and is scored by 132 lenses against 127 registry anchors plus 1645 cosmological notes.
 
 ## 1. Geometry (DERIVED from the host)
 - Host `a723d5aa1c7b:x2`: chi_eff = 72, D3 room 136, O7 spin 1, isolated O3 -1, shrinkable del Pezzo point 1.
@@ -49,10 +49,11 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - U36:O3_poles: EDGE
 - U39:lvs_barrier: EDGE
 - U63:scalar_axion: EDGE
+- U76:cmb_spectra: EDGE
 
-## 8. Referee gates: 92 closed of 136 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
+## 8. Referee gates: 92 closed of 137 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
 
-## 9. Open gaps: 163 (register 152 + deep 11); full list in gaps_quiver_onehost_lbu.json. Locked forward predictions: PREREG C133 (P1-P10).
+## 9. Open gaps: 164 (register 153 + deep 11); full list in gaps_quiver_onehost_lbu.json. Locked forward predictions: PREREG C133 (P1-P10).
 
 ## 10. Derived numbers reported (no lens scores them directly)
 - d_a4_aL: 0

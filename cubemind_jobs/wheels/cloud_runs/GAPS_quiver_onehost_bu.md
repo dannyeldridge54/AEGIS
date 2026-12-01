@@ -1,6 +1,6 @@
 # Full gap table — `quiver_onehost_bu`
 
-Counts: {'walls': 42, 'uncontained': 10, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 29, 'registry_unread': 0, 'registry_stale': 5}
+Counts: {'walls': 43, 'uncontained': 11, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 29, 'registry_unread': 0, 'registry_stale': 5}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -47,6 +47,7 @@ Counts: {'walls': 42, 'uncontained': 10, 'containers': {'open': 37}, 'assumption
 | U63:scalar_axion | OUT | knob_w0, knob_wa | mechanism - axion dark energy, c ~ 18 gives the CMB twist |
 | U63:scalar_dark_energy | OUT | knob_w0, knob_wa | dial - rolling dark energy as an axion (C194) |
 | U72:lyman_alpha | EDGE | **UNCONTAINED** | unclassified |
+| U76:cmb_spectra | EDGE | **UNCONTAINED** | unclassified |
 
 ## Containers
 | knob | status | window | goalpost |

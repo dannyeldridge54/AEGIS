@@ -298,3 +298,21 @@
 - TEETH: all PASS
 - drift check: none
 - timing build 2.0s parity 2.1s fit 16.5s intake 0.0s report+map 25.6s dissect 4.9s lens 2.0s inventory 3.0s bookkeeping 82.2s controls 10.1s sieve tests 34.9s teeth 9.1s total 201.1s
+
+## SIEVE cycle 2026-12-01 11:15
+- PARITY PASS / SIGN PASS
+- quiver_onehost_lbu: score 16 (island holds); not IN ['U36:O3_poles', 'U39:lvs_barrier', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.24 (p 0.2); n_eff 9; dead 18
+- quiver_onehost: score 60 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U57:cores', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.50 (p 0.07); n_eff 12; dead 23
+- quiver_onehost_bu: score 76 (island holds); not IN ['U36:O3_poles', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U4:n_s', 'U53:a2_a3_meet', 'U57:cores', 'U63:scalar_axion', 'U72:lyman_alpha', 'U76:cmb_spectra']; chi2/dof 2.46 (p 0.00022); n_eff 11; dead 19
+- quiver_mirror: score 152 (island holds); not IN ['U29:breaking_during_inflation', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_CP', 'U42:nu_split', 'U42:up_masses', 'U55:knob_down', 'U55:knob_lepton', 'U55:knob_up', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.54 (p 0.063); n_eff 13; dead 17
+- lens: 14 cells, 0 Holm hits
+- inventory: unproduced_inputs 1, preregs_no_sha 2
+- bookkeeping for 4 of 4 candidates (the rest unchanged)
+- background explorer: started (inputs changed)
+- background cmb: started (inputs changed)
+- background mcmc: started (inputs changed)
+- controls 44 PASS
+- sieve tests 10/10 PASS
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T2 wiring    FAIL  unwired dials ['running']; loose data/strings [] | quiver_mirror   T6 numbers   FAIL  crashed []; non-finite outputs ['U76 CMB spectra vs Planck (C294).cmb_dchi2'] | quiver_mirror   T8 mirror    FAIL  differ ['gates.py', 'live_board.py', 'controls.py', 'sectors.py', 'c294_cmb.py', 'wheel_config.json']; not in repo [] | quiver_onehost  T2 wiring    FAIL  unwired dials ['running']; loose data/strings [] | quiver_onehost  T6 numbers   FAIL  crashed []; non-finite outputs ['U76 CMB spectra vs Planck (C294).cmb_dchi2'] | quiver_onehost  T8 mirror    FAIL  differ ['gates.py', 'live_board.py', 'controls.py', 'sectors.py', 'c294_cmb.py', 'wheel_config.json']; not in repo []
+- drift check: none
+- timing build 3.3s parity 2.9s fit 17.5s intake 0.0s report+map 25.8s dissect 5.7s lens 1.8s inventory 2.5s bookkeeping 105.1s controls 24.1s sieve tests 82.4s teeth 12.4s total 293.1s

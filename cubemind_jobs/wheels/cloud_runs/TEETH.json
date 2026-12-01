@@ -2,11 +2,11 @@
  "quiver_mirror": {
   "T1 controls": {
    "PASS": true,
-   "detail": "43/43 PASS "
+   "detail": "44/44 PASS "
   },
   "T2 wiring": {
-   "PASS": true,
-   "detail": "unwired dials []; loose data/strings []"
+   "PASS": false,
+   "detail": "unwired dials ['running']; loose data/strings []"
   },
   "T3 rules": {
    "PASS": true,
@@ -21,20 +21,20 @@
    "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
-   "PASS": true,
-   "detail": "crashed []; non-finite outputs []"
+   "PASS": false,
+   "detail": "crashed []; non-finite outputs ['U76 CMB spectra vs Planck (C294).cmb_dchi2']"
   },
   "T7 field": {
    "PASS": true,
    "detail": "{'chi': 72.0, 'fold_room_whitney': 264.0, 'room_left': 240.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['gates.py', 'live_board.py', 'controls.py', 'sectors.py', 'c294_cmb.py', 'wheel_config.json']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed ['U76 (new)']"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -44,11 +44,11 @@
  "quiver_onehost": {
   "T1 controls": {
    "PASS": true,
-   "detail": "43/43 PASS "
+   "detail": "44/44 PASS "
   },
   "T2 wiring": {
-   "PASS": true,
-   "detail": "unwired dials []; loose data/strings []"
+   "PASS": false,
+   "detail": "unwired dials ['running']; loose data/strings []"
   },
   "T3 rules": {
    "PASS": true,
@@ -63,20 +63,20 @@
    "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
-   "PASS": true,
-   "detail": "crashed []; non-finite outputs []"
+   "PASS": false,
+   "detail": "crashed []; non-finite outputs ['U76 CMB spectra vs Planck (C294).cmb_dchi2']"
   },
   "T7 field": {
    "PASS": true,
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['gates.py', 'live_board.py', 'controls.py', 'sectors.py', 'c294_cmb.py', 'wheel_config.json']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed ['U76 (new)']"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -86,11 +86,11 @@
  "quiver_onehost_bu": {
   "T1 controls": {
    "PASS": true,
-   "detail": "43/43 PASS "
+   "detail": "44/44 PASS "
   },
   "T2 wiring": {
-   "PASS": true,
-   "detail": "unwired dials []; loose data/strings []"
+   "PASS": false,
+   "detail": "unwired dials ['running']; loose data/strings []"
   },
   "T3 rules": {
    "PASS": true,
@@ -105,20 +105,20 @@
    "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
-   "PASS": true,
-   "detail": "crashed []; non-finite outputs []"
+   "PASS": false,
+   "detail": "crashed []; non-finite outputs ['U76 CMB spectra vs Planck (C294).cmb_dchi2']"
   },
   "T7 field": {
    "PASS": true,
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['gates.py', 'live_board.py', 'controls.py', 'sectors.py', 'c294_cmb.py', 'wheel_config.json']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed ['U76 (new)']"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -128,11 +128,11 @@
  "quiver_onehost_lbu": {
   "T1 controls": {
    "PASS": true,
-   "detail": "43/43 PASS "
+   "detail": "44/44 PASS "
   },
   "T2 wiring": {
-   "PASS": true,
-   "detail": "unwired dials []; loose data/strings []"
+   "PASS": false,
+   "detail": "unwired dials ['running']; loose data/strings []"
   },
   "T3 rules": {
    "PASS": true,
@@ -147,20 +147,20 @@
    "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
-   "PASS": true,
-   "detail": "crashed []; non-finite outputs []"
+   "PASS": false,
+   "detail": "crashed []; non-finite outputs ['U76 CMB spectra vs Planck (C294).cmb_dchi2']"
   },
   "T7 field": {
    "PASS": true,
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['gates.py', 'live_board.py', 'controls.py', 'sectors.py', 'c294_cmb.py', 'wheel_config.json']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed ['U76 (new)']"
   },
   "T10 swallowed": {
    "PASS": true,

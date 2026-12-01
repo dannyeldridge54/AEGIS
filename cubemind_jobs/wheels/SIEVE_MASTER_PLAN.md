@@ -486,3 +486,17 @@ Knobs on the lead: 31 → 28.
 **Write-up:** M5/G47, "The UFE: Status Paper" (Docs): sections filled except the abstract and the CMB/MCMC section.
 
 **Needs Danny or a tool:** G60 (O3 count, his go), G52 (K-theory, tool), G19 (future data), the OEIS file, the Santa files.
+
+### 16.7 Speed, standing rule (Danny 11:06: "do that to everything you've wired in … as fast and as best as possible … going forward")
+Every slow piece is now either incremental or a background job keyed by its inputs. The board reads cached results instantly.
+
+| Piece | Before | Now |
+|---|---|---|
+| Bookkeeping (post.py × 4) | 80 s every cycle | only candidates whose code, config or state changed, two at a time (both cores) |
+| Explorer export | 122–200 s inside the cycle | background job `explorer` (sieve.jobs), keyed by code + state; plain-words chains only for lights and units (quantities keep their term trees) |
+| CMB spectra (C294) | 45 min run by hand | background job `cmb`, fast mode (amplitude in closed form, about 5× fewer CAMB calls); U76 reads the cache instantly; a stale cache shows EDGE |
+| MCMC error bars (C296) | by hand | background job `mcmc`, keyed by the state of record |
+| Lens table | 3 s | stays in the cycle (vectorised nulls) |
+| Controls, tests | every code change | unchanged (they gate verdicts) |
+
+**Rule from now on:** a new piece of work is wired in this way from the start. It gets an input key and a cache; if it takes more than about 5 s it becomes a background job; it takes the fastest exact method first (closed forms before searches, vectorised before loops); and both cores are used without starving the runner.

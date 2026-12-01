@@ -411,6 +411,14 @@
    ],
    "kind": "dial - rolling dark energy as an axion (C194)",
    "status": "held by a knob"
+  },
+  {
+   "lens": "U76:cmb_spectra",
+   "light": "EDGE",
+   "contained_by": [],
+   "via_knob": [],
+   "kind": "unclassified",
+   "status": "UNCONTAINED"
   }
  ],
  "containers": {
@@ -971,8 +979,8 @@
   ]
  ],
  "counts": {
-  "walls": 35,
-  "uncontained": 4,
+  "walls": 36,
+  "uncontained": 5,
   "containers": {
    "open": 36,
    "empty": 1

@@ -2268,7 +2268,7 @@
  "U20:mp": {
   "gate": "CLOSED",
   "checks": {
-   "1 sourced": "registry: alpha_s, m_h, m_t, m_p_GeV",
+   "1 sourced": "registry: alpha_s, running, m_h, m_t",
    "2 locked": "C144 retro",
    "3 controlled": "algebra (no engine; checked by inspection)",
    "4 derived": "all inputs derived or data-pinned",
@@ -2324,6 +2324,31 @@
   "open_slits": [],
   "cups": [],
   "light": "IN"
+ },
+ "U76:cmb_spectra": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": null,
+   "3 controlled": null,
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "1 sourced",
+   "2 locked",
+   "3 controlled",
+   "7 lit"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live",
+   "write the lock for its rules (retro-lock, labelled as such)",
+   "a positive control for its module",
+   "it is EDGE: the physics gap behind it"
+  ],
+  "light": "EDGE"
  },
  "U66:EW_precision": {
   "gate": "CLOSED",

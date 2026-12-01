@@ -1,17 +1,17 @@
 {
  "quiver_onehost_lbu": {
-  "score_old": 12,
-  "score_new": 12,
+  "score_old": 16,
+  "score_new": 16,
   "light_diffs": [],
   "sign_mismatch": [],
   "kinds": {
    "bound": 87,
    "condition": 42,
-   "discrete": 21,
+   "discrete": 22,
    "pull": 38
   },
-  "seconds_first": 0.908,
-  "seconds_repeat": 0.0093,
+  "seconds_first": 0.123,
+  "seconds_repeat": 0.0084,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -33,24 +33,25 @@
    "U42:fcontrol",
    "U57:plasma",
    "U63:scalar_axion",
-   "U63:scalar_dark_energy"
+   "U63:scalar_dark_energy",
+   "U76:cmb_spectra"
   ],
   "attribution_fallback": [],
   "crash": []
  },
  "quiver_onehost": {
-  "score_old": 56,
-  "score_new": 56,
+  "score_old": 60,
+  "score_new": 60,
   "light_diffs": [],
   "sign_mismatch": [],
   "kinds": {
    "bound": 86,
    "condition": 42,
-   "discrete": 21,
+   "discrete": 22,
    "pull": 38
   },
-  "seconds_first": 0.021,
-  "seconds_repeat": 0.009,
+  "seconds_first": 0.04,
+  "seconds_repeat": 0.0212,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -72,24 +73,25 @@
    "U42:fcontrol",
    "U57:plasma",
    "U63:scalar_axion",
-   "U63:scalar_dark_energy"
+   "U63:scalar_dark_energy",
+   "U76:cmb_spectra"
   ],
   "attribution_fallback": [],
   "crash": []
  },
  "quiver_onehost_bu": {
-  "score_old": 72,
-  "score_new": 72,
+  "score_old": 76,
+  "score_new": 76,
   "light_diffs": [],
   "sign_mismatch": [],
   "kinds": {
    "bound": 88,
    "condition": 42,
-   "discrete": 20,
+   "discrete": 21,
    "pull": 38
   },
-  "seconds_first": 0.021,
-  "seconds_repeat": 0.009,
+  "seconds_first": 0.019,
+  "seconds_repeat": 0.0084,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -110,24 +112,25 @@
    "U42:fcontrol",
    "U57:plasma",
    "U63:scalar_axion",
-   "U63:scalar_dark_energy"
+   "U63:scalar_dark_energy",
+   "U76:cmb_spectra"
   ],
   "attribution_fallback": [],
   "crash": []
  },
  "quiver_mirror": {
-  "score_old": 148,
-  "score_new": 148,
+  "score_old": 152,
+  "score_new": 152,
   "light_diffs": [],
   "sign_mismatch": [],
   "kinds": {
    "bound": 82,
    "condition": 42,
-   "discrete": 21,
+   "discrete": 22,
    "pull": 38
   },
-  "seconds_first": 0.021,
-  "seconds_repeat": 0.0105,
+  "seconds_first": 0.053,
+  "seconds_repeat": 0.013,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -149,7 +152,8 @@
    "U42:fcontrol",
    "U57:plasma",
    "U63:scalar_axion",
-   "U63:scalar_dark_energy"
+   "U63:scalar_dark_energy",
+   "U76:cmb_spectra"
   ],
   "attribution_fallback": [],
   "crash": []

@@ -11,6 +11,7 @@ def _num(x):
 def export(cand='quiver_onehost_lbu', out=None):
     from sieve import dissect as DS, exprtree as XT, core as CO
     t = time.time(); C = CO.Core(); D = DS.dissect_ufe(cand, C)
+    DS.all_sensitivities(D)   # one pass for every light, so explain() never re-spins per light
     M = json.load(open(os.path.join(HERE, 'cloud_runs', 'SYSTEM_MAP.json')))['candidates'].get(cand, {})
     nodes = []
     for nid, v in D['nodes'].items():
@@ -18,12 +19,14 @@ def export(cand='quiver_onehost_lbu', out=None):
         if 'value' in v: r['v'] = _num(v['value'])
         if v['layer'] == 'quantity':
             key = f"{v['unit']}:{nid.split('/')[-1]}"; r['k'] = key
-            if key in D['lights']: r['s'] = D['lights'][key]
+            lk = f"{v['unit']}:{nid.split('/')[-1].removeprefix('light_')}"
+            if lk in D['lights']: r['s'] = D['lights'][lk]
             if key in D['terms']:
                 try: r['tree'] = XT.render(D['terms'][key], max_depth=5)[:4000]
                 except Exception: pass
-            try: r['ex'] = DS.explain(D, key)[:3000]
-            except Exception: pass
+            if 's' in r or key in D['light_dials']:   # speed: the plain-words chain for lights; every other quantity shows its term tree
+                try: r['ex'] = DS.explain(D, key)[:3000]
+                except Exception: pass
         elif v['layer'] in ('unit', 'ring'):
             try: r['ex'] = DS.explain(D, v.get('unit') or nid)[:3000]
             except Exception: pass

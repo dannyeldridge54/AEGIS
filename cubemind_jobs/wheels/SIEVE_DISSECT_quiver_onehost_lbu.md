@@ -1,16 +1,16 @@
 # Dissection of the UFE field: quiver_onehost_lbu
 
-720 nodes; 315 equations taken apart into their terms; 27 unit-to-unit strings; built in 1.2 s.
+724 nodes; 318 equations taken apart into their terms; 31 unit-to-unit strings; built in 1.68 s.
 
 ## Through time: Big Bang to today
 | ring | era | units | lights IN | not IN | hands to later rings |
 |---|---|---|---|---|---|
 | R1 | R1 at the Big Bang (strings, inflation, unification) | 15 | 38 | U31:dark_mixing, U31:hidden_clean, U31:hidden_weak, U33:dark_Neff, U33:dark_abundance, U33:dark_decoupled, U33:dark_slot, U37:fibre_EFT, U37:fibre_W0, U37:fibre_ns, U37:fibre_r, U39:lvs_barrier, U4:theta12 | - |
-| R2 | R2 the first fracture (PS breaking, seesaw, asymmetry, reheating) | 21 | 23 | U28:PS_scale, U29:breaking_during_inflation, U34:dark_abundance_band, U34:neutrino_mass, U35:volume_balance, U36:O3_poles, U36:cosmic_strings, U41:axion_DM, U41:flavour_hierarchy, U41:leptogenesis, U41:nu_ordering, U65:blowup_cobe, U65:blowup_ns | R4: dN_mod; R6: sum_mnu_eV; R1: m_vol |
+| R2 | R2 the first fracture (PS breaking, seesaw, asymmetry, reheating) | 21 | 23 | U28:PS_scale, U29:breaking_during_inflation, U34:dark_abundance_band, U34:neutrino_mass, U35:volume_balance, U36:O3_poles, U36:cosmic_strings, U41:axion_DM, U41:flavour_hierarchy, U41:leptogenesis, U41:nu_ordering, U65:blowup_cobe, U65:blowup_ns | R4: dN_mod; R5: dN_mod_all, sum_mnu_eV; R6: sum_mnu_eV; R1: m_vol |
 | R3 | R3 the particles (soft masses, Higgs, flavour) | 18 | 30 | - | R2: M_S; R1: M_S; R4: T_d_moduli, alpha_s; R5: dN_axion |
 | R4 | R4 nucleons and nuclei (proton, neutron, BBN) | 7 | 24 | - | - |
-| R5 | R5 atoms and the dark wall | 4 | 17 | U47:chain_energy_lattice, U47:chain_length_lattice | - |
-| R6 | R6 the sky today | 17 | 26 | U63:scalar_axion, U63:scalar_dark_energy | - |
+| R5 | R5 atoms and the dark wall | 5 | 17 | U47:chain_energy_lattice, U47:chain_length_lattice, U76:cmb_spectra | - |
+| R6 | R6 the sky today | 17 | 26 | U63:scalar_axion, U63:scalar_dark_energy | R5: dNeff_coupled |
 
 **How the universe is shared out at each time (fractions of the total energy density):**
 | z | T [eV] | baryons | dark matter | radiation | dark energy |

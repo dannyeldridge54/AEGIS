@@ -1,13 +1,14 @@
 {
- "generated": "2026-12-01 11:04",
+ "generated": "2026-12-01 11:10",
  "candidates": {
   "quiver_onehost_lbu": {
-   "score": 12,
-   "phi": 34.948033109709534,
+   "score": 16,
+   "phi": 41.198033109709534,
    "not_in": {
     "U36:O3_poles": "EDGE",
     "U39:lvs_barrier": "EDGE",
-    "U63:scalar_axion": "EDGE"
+    "U63:scalar_axion": "EDGE",
+    "U76:cmb_spectra": "EDGE"
    },
    "fisher": {
     "n_eff": 9,
@@ -31,9 +32,9 @@
     "dead": 18,
     "live_dials": 18,
     "stiff": 9,
-    "residuals": 104,
+    "residuals": 105,
     "pulls": 32,
-    "residuals_no_knob": 77,
+    "residuals_no_knob": 78,
     "residuals_knob_held": 27
    },
    "top_down": {
@@ -188,6 +189,12 @@
      ]
     },
     "U63:scalar_axion": {
+     "residual": 2.5,
+     "light": "EDGE",
+     "kind": "discrete",
+     "moved_by": "not traced (discrete residual): what moves it cannot be read off J"
+    },
+    "U76:cmb_spectra": {
      "residual": 2.5,
      "light": "EDGE",
      "kind": "discrete",
@@ -497,14 +504,15 @@
    ]
   },
   "quiver_onehost": {
-   "score": 56,
-   "phi": 1153.9640855981347,
+   "score": 60,
+   "phi": 1160.2140855981347,
    "not_in": {
     "U36:matter_asymmetry": "OUT",
     "U39:r_prediction": "EDGE",
     "U39:lvs_barrier": "OUT",
     "U63:scalar_axion": "EDGE",
-    "U57:cores": "OUT"
+    "U57:cores": "OUT",
+    "U76:cmb_spectra": "EDGE"
    },
    "fisher": {
     "n_eff": 12,
@@ -528,9 +536,9 @@
     "dead": 23,
     "live_dials": 19,
     "stiff": 12,
-    "residuals": 103,
+    "residuals": 104,
     "pulls": 32,
-    "residuals_no_knob": 74,
+    "residuals_no_knob": 75,
     "residuals_knob_held": 29
    },
    "top_down": {
@@ -708,6 +716,12 @@
      ]
     },
     "U63:scalar_axion": {
+     "residual": 2.5,
+     "light": "EDGE",
+     "kind": "discrete",
+     "moved_by": "not traced (discrete residual): what moves it cannot be read off J"
+    },
+    "U76:cmb_spectra": {
      "residual": 2.5,
      "light": "EDGE",
      "kind": "discrete",
@@ -1098,8 +1112,8 @@
    ]
   },
   "quiver_onehost_bu": {
-   "score": 72,
-   "phi": 8625.420833062282,
+   "score": 76,
+   "phi": 8631.670833062282,
    "not_in": {
     "U36:O3_poles": "EDGE",
     "U36:matter_asymmetry": "OUT",
@@ -1109,7 +1123,8 @@
     "U63:scalar_axion": "EDGE",
     "U57:cores": "OUT",
     "U53:a2_a3_meet": "EDGE",
-    "U4:n_s": "OUT"
+    "U4:n_s": "OUT",
+    "U76:cmb_spectra": "EDGE"
    },
    "fisher": {
     "n_eff": 11,
@@ -1132,9 +1147,9 @@
     "dead": 19,
     "live_dials": 20,
     "stiff": 11,
-    "residuals": 104,
+    "residuals": 105,
     "pulls": 32,
-    "residuals_no_knob": 74,
+    "residuals_no_knob": 75,
     "residuals_knob_held": 30
    },
    "top_down": {
@@ -1367,6 +1382,12 @@
        61.1425
       ]
      ]
+    },
+    "U76:cmb_spectra": {
+     "residual": 2.5,
+     "light": "EDGE",
+     "kind": "discrete",
+     "moved_by": "not traced (discrete residual): what moves it cannot be read off J"
     }
    },
    "side_to_side": [
@@ -1726,8 +1747,8 @@
    ]
   },
   "quiver_mirror": {
-   "score": 148,
-   "phi": 1953.0682812074178,
+   "score": 152,
+   "phi": 1959.3182812074178,
    "not_in": {
     "U36:matter_asymmetry": "OUT",
     "U39:r_prediction": "EDGE",
@@ -1741,7 +1762,8 @@
     "U42:down_masses": "OUT",
     "U42:lepton_masses": "OUT",
     "U42:nu_split": "OUT",
-    "U29:breaking_during_inflation": "EDGE"
+    "U29:breaking_during_inflation": "EDGE",
+    "U76:cmb_spectra": "EDGE"
    },
    "fisher": {
     "n_eff": 13,
@@ -1765,9 +1787,9 @@
     "dead": 17,
     "live_dials": 22,
     "stiff": 13,
-    "residuals": 107,
+    "residuals": 108,
     "pulls": 32,
-    "residuals_no_knob": 79,
+    "residuals_no_knob": 80,
     "residuals_knob_held": 28
    },
    "top_down": {
@@ -1994,6 +2016,12 @@
      ]
     },
     "U63:scalar_axion": {
+     "residual": 2.5,
+     "light": "EDGE",
+     "kind": "discrete",
+     "moved_by": "not traced (discrete residual): what moves it cannot be read off J"
+    },
+    "U76:cmb_spectra": {
      "residual": 2.5,
      "light": "EDGE",
      "kind": "discrete",
