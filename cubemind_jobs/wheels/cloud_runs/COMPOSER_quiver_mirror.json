@@ -1,14 +1,14 @@
 {
  "candidate": "quiver_mirror",
- "started": "2026-12-01 07:07",
+ "started": "2026-12-01 07:33",
  "seconds": {
-  "breathe": 40.7,
-  "containers": 1.9,
-  "lungs": 24.4,
-  "fitall": 4.4,
-  "metronome": 7.5,
-  "controls": 7.0,
-  "teeth": 4.6
+  "breathe": 64.4,
+  "containers": 9.1,
+  "lungs": 21.2,
+  "fitall": 18.1,
+  "metronome": 18.8,
+  "controls": 5.9,
+  "teeth": 11.6
  },
  "ok": {
   "breathe": true,
@@ -34,10 +34,9 @@
   "U55:knob_lepton": "OUT",
   "U55:knob_up": "OUT",
   "U56:np": "OUT",
-  "U57:cores": "OUT",
   "U63:scalar_axion": "EDGE"
  },
- "metronome": "swing 1 in (outer->inner): moved 6 amplitude 0.4393  (7s) ['dark_mismatch', 'lamHD', 'knob_zGM', 'knob_hid', 'W0', 'g_s'] -> plateau wander (no light changed): settled",
- "settled": true,
- "finished": "2026-12-01 07:08"
+ "metronome": "swing 1 in (outer->inner): moved 0 amplitude 0.0070  (13s) []",
+ "settled": false,
+ "finished": "2026-12-01 07:35"
 }

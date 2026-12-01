@@ -2991,3 +2991,40 @@ The galaxy cores (G65) are IN, fitted with the dark-sector dials against the ful
 Two fits carry closures:
 - Flavour has 17 knobs for 15 anchors. The best fermion model, M5, uses 15 parameters for the 15 anchors and gets χ² 181, so flavour is not derived (G48).
 - The Giudice–Masiero Z is fitted at about 6.4. The natural value Z ~ 1 would make ΔN_eff about 1.5 and OUT, so the C265 closure holds only at the fitted Z.
+
+## C270 (2026-12-01 07:40 CT): joint chord scan on quiver_onehost_lbu (chord_joint.py)
+**Method.** At every point of the string chord (W0, g_s, p), every dial re-fits jointly:
+- the flavour powers are set exactly at that point's volume;
+- one fit-all round runs over every knob the remaining walls point to;
+- then every light is scored.
+
+**Passes.**
+
+| Pass | Points | Zero-OUT points | Grid |
+|---|---|---|---|
+| 1 | 90 | 3 | coarse |
+| 2 | 125 | 25 | |
+| 3 | 63 | 40 | g_s at 0.001 resolution |
+
+**Island (best score 12; 3 EDGE, 0 OUT): 23 of 278 points.**
+
+| Dial | Range |
+|---|---|
+| W0 | 8 – 12 |
+| g_s | 0.119 – 0.121 |
+| p | 0.70 – 0.77 |
+| Vol | 3.6e4 – 5.4e4 |
+
+g_s is pinned to ±1%, because the LVS closure makes Vol exponential in 1/g_s. The island is a band in volume.
+
+**Walls across the island.**
+- O3_poles and scalar_axion are EDGE at every point of the chord; neither depends on it.
+- lvs_barrier is EDGE across the island.
+
+**Other candidates' refits with C264–C268 (not IN).**
+
+| Candidate | Not IN |
+|---|---|
+| one-host | 6 |
+| blow-up | 8 |
+| mirror | 15 |

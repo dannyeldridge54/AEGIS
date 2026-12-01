@@ -3,7 +3,7 @@
  "history": [
   {
    "step": "rest",
-   "score": 360,
+   "score": 344,
    "not_in": [
     "U22:hidden_EFT",
     "U29:breaking_during_inflation",
@@ -29,7 +29,6 @@
     "U55:knob_lepton",
     "U55:knob_up",
     "U57:cores",
-    "U57:cores_ions",
     "U57:plasma",
     "U58:drift",
     "U59:coupled",
@@ -48,32 +47,6 @@
     "U36:matter_asymmetry",
     "U39:lvs_barrier",
     "U39:r_prediction",
-    "U40:nu_osc_scale",
-    "U42:down_masses",
-    "U42:lepton_masses",
-    "U42:nu_CP",
-    "U42:nu_split",
-    "U42:up_masses",
-    "U55:knob_down",
-    "U55:knob_lepton",
-    "U55:knob_up",
-    "U56:np",
-    "U57:cores",
-    "U63:scalar_axion"
-   ]
-  },
-  {
-   "step": "last fitted state",
-   "score": 364,
-   "not_in": [
-    "U13w0:wino0",
-    "U19:DH19",
-    "U19:Yp19",
-    "U24:Neff",
-    "U29:breaking_during_inflation",
-    "U36:matter_asymmetry",
-    "U39:lvs_barrier",
-    "U39:r_prediction",
     "U40:nu_inverse",
     "U40:nu_osc_scale",
     "U42:down_masses",
@@ -81,29 +54,41 @@
     "U42:nu_CP",
     "U42:nu_split",
     "U42:up_masses",
-    "U45:LVS_closure",
-    "U48:lensing_S8_DES",
-    "U48:lensing_S8_Planck",
-    "U48:self_interaction",
     "U55:knob_down",
     "U55:knob_lepton",
     "U55:knob_up",
     "U56:np",
-    "U57:cluster",
-    "U57:cores",
-    "U57:cores_ions",
-    "U63:scalar_axion",
-    "U64:portal_higgs"
+    "U63:scalar_axion"
+   ]
+  },
+  {
+   "step": "last fitted state",
+   "score": 168,
+   "not_in": [
+    "U29:breaking_during_inflation",
+    "U36:matter_asymmetry",
+    "U39:lvs_barrier",
+    "U39:r_prediction",
+    "U40:nu_osc_scale",
+    "U42:down_masses",
+    "U42:lepton_masses",
+    "U42:nu_CP",
+    "U42:nu_split",
+    "U42:up_masses",
+    "U55:knob_down",
+    "U55:knob_lepton",
+    "U55:knob_up",
+    "U56:np",
+    "U63:scalar_axion"
    ]
   },
   {
    "step": "start (best of the three)",
-   "score": 184
+   "score": 168
   },
   {
    "step": "round 1",
    "breathed": [
-    "dark_mismatch",
     "knob_MN2",
     "knob_MN3",
     "knob_btau",
@@ -111,14 +96,13 @@
     "knob_cpAD",
     "knob_eps_down",
     "knob_eps_up",
-    "knob_mgD",
     "knob_pmns12",
     "knob_q_down",
     "knob_q_up",
     "knob_w0",
     "knob_wa"
    ],
-   "score": 200,
+   "score": 184,
    "not_in": [
     "U29:breaking_during_inflation",
     "U36:matter_asymmetry",
@@ -135,7 +119,6 @@
     "U55:knob_lepton",
     "U55:knob_up",
     "U56:np",
-    "U57:cores",
     "U63:scalar_axion"
    ],
    "closed": []
@@ -156,7 +139,6 @@
   "U55:knob_lepton": "OUT",
   "U55:knob_up": "OUT",
   "U56:np": "OUT",
-  "U57:cores": "OUT",
   "U63:scalar_axion": "EDGE"
  },
  "kinds": {
@@ -174,7 +156,6 @@
   "U55:knob_lepton": "unclassified",
   "U55:knob_up": "derivation - up-type flavour (G48)",
   "U56:np": "unclassified",
-  "U57:cores": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
   "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist"
  },
  "state": {
