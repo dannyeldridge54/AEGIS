@@ -148,12 +148,11 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.10950693376172185,
+   0.10579161363460103,
    0.1392294947786885
   ],
   "ties": [
-   "U40:nu_osc_scale",
-   "U45:LVS_closure"
+   "U40:nu_osc_scale"
   ],
   "role": "?",
   "what": "chosen/assumed dial g_s: the band the whole field allows",
@@ -163,14 +162,13 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.5806901445840251,
-   1.2224826733477017
+   0.5812040167164464,
+   1.2693576733477017
   ],
   "ties": [
    "U12h:higgs_tanb",
    "U13:stability",
    "U38:soft_scale",
-   "U40:nu_osc_scale",
    "U48:self_interaction"
   ],
   "role": "?",
@@ -181,8 +179,8 @@
   "kind": "compass",
   "target": null,
   "band": [
-   7.2967566275857285,
-   13.467769002648838
+   9.512190842542742,
+   11.520129647512793
   ],
   "ties": [
    "U40:nu_osc_scale"
@@ -207,11 +205,10 @@
   "kind": "compass",
   "target": null,
   "band": [
-   3.5058582490494026e-07,
+   2.015281686350669e-07,
    1.0
   ],
   "ties": [
-   "U40:nu_osc_scale",
    "U48:self_interaction"
   ],
   "role": "assumption",

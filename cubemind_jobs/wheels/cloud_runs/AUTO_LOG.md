@@ -321,3 +321,18 @@ AttributeError: module 'gaps' has no attribute 'build'
 - quiver_mirror: 94/131 gates closed; containers not solid both ways: none
 - quiver_onehost: 81/122 gates closed; containers not solid both ways: none
 - TEETH: all PASS
+
+## SLOW track 2026-11-30 23:24
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+- metronome quiver_mirror: swing 1 in moved 4 amp 0.546; swing 2 out moved 2 amp 0.233; swing 3 in moved 1 amp 0.063; swing 4 out moved 0 amp 0.000 -> settled
+- metronome quiver_onehost: swing 1 in moved 1 amp 0.187; swing 2 out moved 2 amp 0.119; swing 3 in moved 0 amp 0.029 -> settled
+
+## SLOW track 2026-11-30 23:30
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+
+## AUTO turn 2026-11-30 23:32
+- quiver_mirror: 94/130 gates closed; containers not solid both ways: none
+- quiver_onehost: 81/121 gates closed; containers not solid both ways: none
+- TEETH: all PASS

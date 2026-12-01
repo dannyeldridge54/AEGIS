@@ -11,7 +11,7 @@ Counts: {'walls': 34, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
 | U38:radiative_EWSB | EDGE | knob_EWSB | derivation - the sign of the soft terms for radiative EWSB (G44) |
 | U40:nu_inverse | EDGE | knob_MN3, knob_MN2 | derivation - the heavy neutrino partners (G49) |
-| U40:nu_osc_scale | OUT | g_s, knob_MN3, p | derivation - the heavy neutrino partners (G49) |
+| U40:nu_osc_scale | OUT | g_s, knob_MN3 | derivation - the heavy neutrino partners (G49) |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |
 | U42:CKM | EDGE | knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:PMNS | OUT | knob_pmns12, knob_pmns13, knob_pmns23 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
@@ -43,17 +43,17 @@ Counts: {'walls': 34, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 ## Containers
 | knob | status | window | goalpost |
 |---|---|---|---|
-| knob_tauY | open | [84.12829331005348, 88.93601268161758] | G33 |
+| knob_tauY | open | [84.12829331005348, 88.32033498130791] | G33 |
 | knob_branch | open | [1e-06, 0.003966511941395795] | G27 |
 | knob_MN3 | open | [8006541214495.707, 8805503975048.441] | G49 |
-| knob_cpAD | open | [0.04706940184620248, 1.0] | G24 |
+| knob_cpAD | open | [0.04545655195635496, 1.0] | G24 |
 | knob_eps_up | open | [0.0031743645876343156, 0.004269666712781552] | G48 |
 | knob_eps_down | open | [0.016186264530921677, 0.0217571448398673] | G48 |
 | knob_eps_lepton | open | [0.050670957920210626, 0.06839731642965452] | G48 |
 | knob_q_up | open | [1.0770355619523753, 1.0888347615237055] | G48 |
 | knob_q_down | open | [0.6382558461090243, 0.6424165779822041] | G48 |
 | knob_q_lepton | open | [0.7358326328031066, 0.7625465496326544] | G48 |
-| knob_MN2 | open | [19069147353938.56, 21820473566963.89] | G49 |
+| knob_MN2 | open | [18805045947270.836, 21637439458214.734] | G49 |
 | knob_btau | open | [1.215100113667656, 2.214041141147945] | G48 |
 | knob_ckm12 | open | [0.18008010687044518, 0.2701199574521891] | G48 |
 | knob_ckm23 | open | [0.03354419302383059, 0.050315823851729696] | G48 |
@@ -79,7 +79,7 @@ Counts: {'walls': 34, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 | knob_zGM | open | [4.112158333685106, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [1.211476558398714e-14, 0.1] | G65 |
+| knob_mgD | open | [1.643468906995128e-14, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']

@@ -6,17 +6,17 @@
 - lenses not IN (the physics walls): ['U22:hidden_EFT', 'U36:O3_poles', 'U36:W0_explicit', 'U36:birefringence', 'U38:radiative_EWSB', 'U40:nu_inverse', 'U40:nu_osc_scale', 'U41:leptogenesis', 'U42:CKM', 'U42:PMNS', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U42:up_masses', 'U43:neutron_lifetime_beam', 'U44:BBN_elements_Li7H', 'U44:dark_energy_Omega_Lambda', 'U48:extra_radiation', 'U48:lensing_S8_DES', 'U50:sound', 'U53:hypercharge_D7', 'U53:sin2w', 'U56:alpha_MZ', 'U57:cores', 'U57:cores_ions', 'U57:plasma', 'U58:drift', 'U59:coupled', 'U60:moduli_axionDR', 'U60:moduli_split', 'U61:IGMF', 'U62:desi_dark_energy', 'U63:scalar_axion', 'U63:scalar_dark_energy']
 
 ## Containers (fit windows a derivation must land in): {'open': 36, 'empty': 1}
-- knob_tauY: window (84.13, 88.94) -> derive tauY_derived (G33)
+- knob_tauY: window (84.13, 88.32) -> derive tauY_derived (G33)
 - knob_branch: window (1e-06, 0.003967) -> derive branch_derived (G27)
 - knob_MN3: window (8007000000000.0, 8806000000000.0) -> derive MN3_derived (G49)
-- knob_cpAD: window (0.04707, 1.0) -> derive cpAD_derived (G24)
+- knob_cpAD: window (0.04546, 1.0) -> derive cpAD_derived (G24)
 - knob_eps_up: window (0.003174, 0.00427) -> derive eps_up_derived (G48)
 - knob_eps_down: window (0.01619, 0.02176) -> derive eps_down_derived (G48)
 - knob_eps_lepton: window (0.05067, 0.0684) -> derive eps_lepton_derived (G48)
 - knob_q_up: window (1.077, 1.089) -> derive q_up_derived (G48)
 - knob_q_down: window (0.6383, 0.6424) -> derive q_down_derived (G48)
 - knob_q_lepton: window (0.7358, 0.7625) -> derive q_lepton_derived (G48)
-- knob_MN2: window (19070000000000.0, 21820000000000.0) -> derive MN2_derived (G49)
+- knob_MN2: window (18810000000000.0, 21640000000000.0) -> derive MN2_derived (G49)
 - knob_btau: window (1.215, 2.214) -> derive btau_derived (G48)
 - knob_ckm12: window (0.1801, 0.2701) -> derive ckm12_derived (G48)
 - knob_ckm23: window (0.03354, 0.05032) -> derive ckm23_derived (G48)
@@ -41,7 +41,7 @@
 - knob_zGM: window (4.112, 10.0) -> derive zGM_derived (G63)
 - knob_zD: window (0.001, 0.08163) -> derive zD_derived (G27)
 - knob_B: window (7.116e-16, 9.935e-10) -> derive B_derived (G64)
-- knob_mgD: window (1.211e-14, 0.1) -> derive mgD_derived (G65)
+- knob_mgD: window (1.643e-14, 0.1) -> derive mgD_derived (G65)
 - knob_M1: EMPTY - no value works; a different mechanism is needed (G24)
 
 ## Breath

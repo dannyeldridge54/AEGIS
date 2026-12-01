@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-11-30 23:14",
+ "t": "2026-11-30 23:32",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -21,15 +21,6 @@
    "prepared": []
   },
   "U36:O3_poles is EDGE": {
-   "source": "A lens",
-   "kind": "fit",
-   "closes": "see goalposts",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "U38:radiative_EWSB is EDGE": {
    "source": "A lens",
    "kind": "fit",
    "closes": "see goalposts",
@@ -1433,6 +1424,15 @@
    "note": "",
    "prepared": []
   },
+  "G08 points at U38:radiative_EWSB, which the board does not light": {
+   "source": "I broken reference",
+   "kind": "wiring",
+   "closes": "repoint or retire",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "pulsing knob_branch crashes a wheel (CRASH:ZeroDivisionError)": {
    "source": "J crash",
    "kind": "wiring",
@@ -1482,15 +1482,6 @@
    "source": "referee gate",
    "kind": "gate",
    "closes": "derive ['nu1_cubic_Ms']",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "[gate] U38:radiative_EWSB": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "it is EDGE: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1841,7 +1832,7 @@
   "[container] knob_MN3": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN3_derived into [8006541214495.707, 8805503975048.441] (open)",
+   "closes": "derive MN3_derived into [8006541214495.707, 8753311582040.5] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2147,10 +2138,28 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [1.643468906995128e-14, 0.1] (open)",
+   "closes": "derive mgD_derived into [1.87043330802528e-14, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "U38:radiative_EWSB is EDGE": {
+   "source": "A lens",
+   "kind": "fit",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 23:32",
+   "prepared": []
+  },
+  "[gate] U38:radiative_EWSB": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "it is EDGE: the physics gap behind it",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 23:32",
    "prepared": []
   },
   "U63:scalar_dilaton is OUT": {
