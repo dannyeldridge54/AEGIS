@@ -11,7 +11,7 @@ WORK = {   # what this pass (2026-12-01, plan 16) did per gap; every line cites 
  'G37': 'C296 done: 3200 samples, acceptance 0.28, tau ~ 20 (indicative); g_s 0.1200 +- 0.0007, W0 10.0 +0.7/-1.0, Sigma m_nu 0.055-0.062 eV; rerun on the C306 record running',
  'G47': 'the presentable write-up (Docs artifact), generated from the sieve outputs',
  'G50': 'C146 already counts the mirror wall\'s own charge (room 136 - 2 x 24 = 88)', 'G51': 'exact copy of an anomaly-free quiver + its own D7 stack (by construction)',
- 'G52': 'needs the explicit brane charges on the host (K-theory probe test): tool not in the engine', 'G60': 'wall: Lefschetz gives chi(Fix) = 72, so N_O3 = 72 - chi(O7 resolved); one O7 and one O3 candidate (Z12 vertex) pre-resolution; the resolved O7 Euler number needs a toric resolution tool',
+ 'G52': 'needs the explicit brane charges on the host (K-theory probe test): tool not in the engine', 'G60': 'C309: toric tool built (CYTools, teeth 4/4); the old chi(Fix) = 72 is retracted (deformation count gives 20-40); toric fixed set O7 chi 8 + O5-type curve + 9-10 O3 (phase-dependent, parity off): non-favorable splitting suspected; next: numerical fixed points on an explicit invariant hypersurface',
  'G19': 'waiting on data (next K_L -> mu e search)', 'G25': 'closed by scale argument: M_PS/H_inf = 1.9e3, so no natural c_H can restore PS during inflation',
  'G45': 'the cosmological constant: no derivation exists anywhere; declared input', 'G23': 'lithium-7: declared nuisance (no standard-physics solution)',
  'G58': 'lithium-7: declared nuisance', 'G30': 'the thread computed on its own lands at w0 ~ -0.55, wa ~ -1.26 (C131); data want -0.79/-0.79: calculated, not yet matched (knobs hold)',

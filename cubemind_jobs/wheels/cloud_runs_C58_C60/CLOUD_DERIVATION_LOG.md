@@ -3250,3 +3250,13 @@ Each bond was scanned with everything else held at the record. The window is whe
 - No observable sets a lower limit on any bond.
 - The joint λ_HD × ε grid is a box, not a diagonal: the data constrain each bond on its own and do not tie them together.
 - The ties between the sides come from the theory, as "mixing = bond / mass gap" (for example θ_h = λ_HD v v_D/(m_hD² − m_h²)). The data do not show them.
+
+## C309: O3 count by toric resolution (CYTools tool sieve/toric.py; 2026-12-01): NO VERDICT, the 72 retracted
+- **Tool:** teeth 4 of 4 (including the quintic orientifold, 55 + 1 = 56); the host's Hodge numbers are reproduced; T13 is added to the tests.
+- **Host x2 flip:**
+  - O7 χ = 8 (two components);
+  - O5-type fixed curves found (one non-empty, χ = 4);
+  - O3 = 9 or 10 depending on the phase.
+  - The total, about 21–22, fails the parity rule.
+- **Deformation count:** 44 of 49 deformations are polynomial and 22 of those are invariant, so χ(Fix) ∈ {20 … 40}. The old "χ(Fix) = 72" is retracted.
+- **Next:** find the fixed points numerically on an explicit invariant hypersurface.

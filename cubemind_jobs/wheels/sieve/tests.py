@@ -66,6 +66,14 @@ def T10():
 def T11():
     from sieve import lens as LN; r = LN.control(); return r['PASS'], r
 
+def T13():
+    """teething of the toric tool (C309): quintic Hodge/chi and hyperplane chi 55, the quintic orientifold x1 -> -x1 (O7 chi 55 + 1 O3 = Lefschetz 56),
+    P(1,1,1,6,9)[18] Hodge numbers, and the host a723 reproduces h11 13, h21 49, chi -72 (all cached after the first run)"""
+    from sieve import toric as TO
+    ok, d = TO.teeth(); h = TO.analyse([7, 2, 12, 6, 3], 30, flip=1, ntri=10, seed=309)
+    host = (h['h11'], h['h21'], h['phases'][0]['chi']); d['host'] = host
+    return ok and host == (13, 49, -72), d
+
 def T12():
     """teething of the background jobs: a good CMB result passes its check, a broken one (NaN, wrong scale) is withheld"""
     from sieve import jobs as JB
@@ -85,7 +93,7 @@ def T12():
     return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld, killed_reruns=rerun)
 
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12] + ([T9] if '--prize' in sys.argv else []); res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13] + ([T9] if '--prize' in sys.argv else []); res = {}
     for t in tests:
         t0 = time.time()
         try: ok, info = t()

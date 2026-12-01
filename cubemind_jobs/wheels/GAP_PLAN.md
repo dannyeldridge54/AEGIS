@@ -1,4 +1,4 @@
-# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 12:40 from SYSTEM_MAP)
+# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 12:59 from SYSTEM_MAP)
 
 Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - done: closed in writing;
@@ -6,16 +6,15 @@ Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - held by knobs: IN only through a fitted knob;
 - open: no scored light, or a light not IN.
 
-Counts: {'done': 12, 'done (board)': 22, 'held by knobs': 22, 'open': 6}
+Counts: {'done': 13, 'done (board)': 22, 'held by knobs': 22, 'open': 5}
 
 | Gap | What | Status | Lights (lead) | Held by | Work this pass / what is needed |
 |---|---|---|---|---|---|
 | G19 | PS leptoquarks K_L -> mu e | open | - | - | waiting on data (next K_L -> mu e search) |
-| G37 | real error bars | open | - | - | C296 done: 3200 samples, acceptance 0.28, tau ~ 20 (indicative); g_s 0.1200 +- 0.0007, W0 10.0 +0.7/-1.0, Sigma m_nu 0.055-0.062 eV; rerun on the C306 record running |
 | G47 | the equation write-up | open | - | - | the presentable write-up (Docs artifact), generated from the sieve outputs |
 | G52 | K-theory / global charge consistency | open | - | - | needs the explicit brane charges on the host (K-theory probe test): tool not in the engine |
 | G57 | neutron dark decay | open | neutron_lifetime_beam=EDGE, neutron_lifetime_bottle=IN | - | C301: knob retired - the model forbids a dark branch (C176); bottle and J-PARC beam IN, NIST proton-counting beam EDGE (-2.6 sigma) |
-| G60 | isolated O3 points | open | O3_poles=EDGE | - | wall: Lefschetz gives chi(Fix) = 72, so N_O3 = 72 - chi(O7 resolved); one O7 and one O3 candidate (Z12 vertex) pre-resolution; the resolved O7 Euler number needs a toric resolution tool |
+| G60 | isolated O3 points | open | O3_poles=EDGE | - | C309: toric tool built (CYTools, teeth 4/4); the old chi(Fix) = 72 is retracted (deformation count gives 20-40); toric fixed set O7 chi 8 + O5-type curve + 9-10 O3 (phase-dependent, parity off): non-favorable splitting suspected; next: numerical fixed points on an explicit invariant hypersurface |
 | G09 | neutrino masses | held by knobs | nu_inverse=IN, nu_osc_scale=IN | MN2, MN3 | D7 folds: E3 charge-forbidden. Quiver: PS-VEV Majorana gives m_nu ~ 5 keV (OUT); inverse seesaw with 77-sector singlets available (EDGE) - quantify |
 | G10 | neutrino mixing theta12 | held by knobs | PMNS=IN | eps_up, pmns12, q_up | derive mixing from the fold (replace the imposed TM1 ring) |
 | G13 | explicit flux W0 (twist / torsion) | held by knobs | W0_explicit=IN | W0flux | W0 explicit flux solve on the host: needs the flux vacuum search on a723 (tool) |
@@ -68,6 +67,7 @@ Counts: {'done': 12, 'done (board)': 22, 'held by knobs': 22, 'open': 6}
 | G29 | free cups | done | - | - | done: C281 Fisher + C289 census - free directions are Fisher-dead; 5 knobs retired; every remaining knob holds named lights |
 | G34 | D7 tadpole 24 on 8a75f0913562:x1 | done | D7_tadpole=IN, tadpole_room=IN | - | superseded: host 8a75f0913562 dropped; the lead host a723d5aa1c7b:x2 carries the D7 tadpole on U27:D7_tadpole / U26:tadpole_room |
 | G36 | supernova systematics swap | done | - | - | done: C287 data slots - the SN set is a rail (regcache.slot DES_SN); U18 carries Pantheon+, Union3 and DES-Y5 side by side |
+| G37 | real error bars | done | - | - | C296 done: 3200 samples, acceptance 0.28, tau ~ 20 (indicative); g_s 0.1200 +- 0.0007, W0 10.0 +0.7/-1.0, Sigma m_nu 0.055-0.062 eV; rerun on the C306 record running |
 | G46 | scalar field on both sides | done | - | - | done: L_dark = L_vis with the four dilations (one action); the dark breaking points (dark recombination, dark QCD, dark weak decoupling) on the same clock in C192b and the dissection timeline |
 | G50 | dark wall uses tadpole room | done | tadpole_room=IN | - | C146 already counts the mirror wall's own charge (room 136 - 2 x 24 = 88) |
 | G51 | dark sector anomalies and tadpoles | done | - | - | exact copy of an anomaly-free quiver + its own D7 stack (by construction) |
