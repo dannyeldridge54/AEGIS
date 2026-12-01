@@ -2077,3 +2077,7 @@ What checked out:
   - **Mirror:** p_D = 1 is now OUT. Its EDGE in C192 came from the old Coulomb log and the uuu proton. **p_D = 3/2 keeps cores IN** (atoms) with a **55 GeV** dark proton (was 40 GeV); cores_ions stay OUT.
   - **One-host:** **p_D = 5/4 gives cores_ions EDGE** (r = 2.3e5, m_pD = 2.1 TeV). It was OUT before.
   - The C192 verdict stays EDGE overall, but the EDGE moved from the mirror at p_D = 1 to the one-host at p_D = 5/4. r still moves only the dark-side lights.
+- **C199 addendum: C193/C196 reproduced from committed code** (repro_c193_c196.py; uud proton; TYZ scattering).
+  - C193: r = 6009, m_pD = 54.7 GeV, R = 17.8. The screening scale is now 2.9 MeV; bound atoms need < 27 MeV; radiative recombination needs < 89 keV.
+  - With a 2 MeV dark photon the ions still give **32 cm²/g** at 30 km/s, ×X², so too much. **C193 stays OUT** (screening too weak, and A vs C kinematics).
+  - C196: Vol 4.47e4–6.66e4 over W0 9.92–14.8 at g_s = 0.1201 (pinned). Unchanged.
