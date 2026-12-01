@@ -3088,3 +3088,34 @@ Danny 09:56: root the UFE in the senses, and through the seven colour bands (cha
 - The seven colour names are Newton's choice (he matched the seven notes of a scale).
 - The chakra column is the common modern rainbow mapping.
 - There is no standard pairing of the sins with the chakras, so that column is left for Danny.
+
+## C292 — Danny's "0, 1, 2 as the centre" through vortex math: the Z3 charges and the circulant family pattern (exploratory, post-data; 2026-12-01)
+Danny 10:00: a connecting pattern through vortex math along the number scale, with 0, 1, 2 as the centre point and everything built up from it.
+
+**Arithmetic (exact).**
+- Take vortex math mod 3:
+  - the doubling cycle 1, 2, 4, 8, 7, 5 becomes the charges 1, 2, 1, 2, 1, 2 (it swings between charge 1 and charge 2);
+  - the 3-6-9 axis becomes charge 0.
+- So vortex math mod 9 is the Z3 charges {0, 1, 2} seen one level finer. The axis is the neutral centre; the cycle is the swing between a charge and its anti-charge.
+- This is the same Z3 that sits at ρ, where inflation stops (stage 1 of U24). The lock there passes a coupling only when the charges add to 0 mod 3 (D1790). C173 already traced the 3-6-9 excess among our integers to this Z3.
+
+**Family pattern.**
+- Give the three families the Z3 charges 0, 1, 2 and couple them through the three Higgs arrows of the dP3 quiver (18-field phase). The Yukawa matrix is then a Z3-circulant: Y_ij = v_((i+j) mod 3).
+- The masses then come out as the discrete Fourier transform of the three Higgs values. In the √m form this is exactly the Koide–Brannen shape: √m_k = μ(1 + a cos(δ + 2πk/3)).
+
+**Fit to the measured masses** (post-data: Koide 1981, Brannen 2006):
+
+| Sector | Amplitude a | Phase δ | Koide Q |
+|---|---|---|---|
+| charged leptons (pole masses) | 1.414201, vs √2 = 1.414214 (9e-6) | 0.222230 (mod 2π/3), vs 2/9 (3e-5) | 0.666661 |
+| up quarks (at M_Z) | 1.82 | — | 0.888 |
+| down quarks (at M_Z) | 1.58 | — | 0.748 |
+
+- The charged leptons fit the circulant with round constants; the quarks do not.
+- D1823 had already found that a phase of 2/9 in radians cannot come from any finite symmetry and needs a continuous quantity.
+
+**Status.**
+- This is a known empirical relation, so it is no evidence for our model.
+- What is new is the structural link: 0, 1, 2 → the Z3 at ρ → three Higgs arrows → a circulant → the Koide shape.
+- **Caveat:** a circulant Y gives masses linear in the Fourier components. The √m form needs a squared structure (Y = M Mᵀ with M circulant, or a seesaw-type square).
+- **As a rail,** the lepton circulant (a = √2, δ = 2/9, scale from m_τ) would swap the two lepton flavour knobs for two postulated constants. That is a postulate, not a derivation. It would need its own lock, and ideally a source for √2 and 2/9 in the geometry.
