@@ -42,6 +42,16 @@
    "status": "contained"
   },
   {
+   "lens": "U36:matter_asymmetry",
+   "light": "EDGE",
+   "contained_by": [],
+   "via_knob": [
+    "knob_cpAD"
+   ],
+   "kind": "derivation - the AD CP phase (G24)",
+   "status": "held by a knob"
+  },
+  {
    "lens": "U39:lvs_barrier",
    "light": "OUT",
    "contained_by": [],
@@ -441,7 +451,7 @@
   "knob_cpAD": {
    "status": "open",
    "window": [
-    0.04545655195635496,
+    0.001,
     1.0
    ],
    "goalpost": "G24"
@@ -793,6 +803,13 @@
    ]
   },
   {
+   "id": "G12",
+   "name": "matter asymmetry eta_B",
+   "not_in": [
+    "U36:matter_asymmetry"
+   ]
+  },
+  {
    "id": "G13",
    "name": "explicit flux W0 (twist / torsion)",
    "not_in": [
@@ -868,6 +885,7 @@
    "id": "G24",
    "name": "matter asymmetry eta_B (both walls)",
    "not_in": [
+    "U36:matter_asymmetry",
     "U41:leptogenesis"
    ]
   },
@@ -940,7 +958,7 @@
  "registry_unread": [],
  "registry_stale": [],
  "counts": {
-  "walls": 34,
+  "walls": 35,
   "uncontained": 2,
   "containers": {
    "open": 36,
@@ -948,7 +966,7 @@
   },
   "assumptions": 5,
   "targets": 3,
-  "goalposts_open": 27,
+  "goalposts_open": 28,
   "registry_unread": 0,
   "registry_stale": 0
  }

@@ -1,6 +1,6 @@
 # Full gap table — `quiver_onehost`
 
-Counts: {'walls': 34, 'uncontained': 2, 'containers': {'open': 36, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 27, 'registry_unread': 0, 'registry_stale': 0}
+Counts: {'walls': 35, 'uncontained': 2, 'containers': {'open': 36, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 28, 'registry_unread': 0, 'registry_stale': 0}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -9,6 +9,7 @@ Counts: {'walls': 34, 'uncontained': 2, 'containers': {'open': 36, 'empty': 1}, 
 | U36:O3_poles | EDGE | **UNCONTAINED** | tool - O3-plane geometry on the host |
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
+| U36:matter_asymmetry | EDGE | knob_cpAD | derivation - the AD CP phase (G24) |
 | U39:lvs_barrier | OUT | **UNCONTAINED** | unclassified |
 | U40:nu_inverse | EDGE | knob_MN3, knob_MN2 | derivation - the heavy neutrino partners (G49) |
 | U40:nu_osc_scale | OUT | g_s, knob_MN3 | derivation - the heavy neutrino partners (G49) |
@@ -46,7 +47,7 @@ Counts: {'walls': 34, 'uncontained': 2, 'containers': {'open': 36, 'empty': 1}, 
 | knob_tauY | open | [84.12829331005348, 88.32033498130791] | G33 |
 | knob_branch | open | [1e-06, 0.003966511941395795] | G27 |
 | knob_MN3 | open | [7950903924661.98, 8753311582040.5] | G49 |
-| knob_cpAD | open | [0.04545655195635496, 1.0] | G24 |
+| knob_cpAD | open | [0.001, 1.0] | G24 |
 | knob_eps_up | open | [0.0031743645876343156, 0.004269666712781552] | G48 |
 | knob_eps_down | open | [0.016186264530921677, 0.0217571448398673] | G48 |
 | knob_eps_lepton | open | [0.050670957920210626, 0.06839731642965452] | G48 |
@@ -95,6 +96,7 @@ Counts: {'walls': 34, 'uncontained': 2, 'containers': {'open': 36, 'empty': 1}, 
 - G09 neutrino masses: ['U34:neutrino_mass', 'U40:nu_inverse']
 - G10 neutrino mixing theta12: ['U4:theta12']
 - G11 dark matter identity + abundance: ['U33:dark_abundance', 'U34:dark_abundance_band', 'U31:hidden_weak']
+- G12 matter asymmetry eta_B: ['U36:matter_asymmetry']
 - G13 explicit flux W0 (twist / torsion): ['U36:W0_explicit']
 - G14 thread static after inflation: ['U37:fibre_visible']
 - G15 birefringence: ['U36:birefringence']
@@ -104,7 +106,7 @@ Counts: {'walls': 34, 'uncontained': 2, 'containers': {'open': 36, 'empty': 1}, 
 - G21 flavour hierarchy (masses, CKM, PMNS): ['U42:up_masses', 'U42:down_masses', 'U42:lepton_masses', 'U42:CKM', 'U42:PMNS']
 - G22 lensing S8 (dark wall vs DES): ['U48:lensing_S8_DES']
 - G23 lithium-7: ['U44:BBN_elements_Li7H']
-- G24 matter asymmetry eta_B (both walls): ['U41:leptogenesis']
+- G24 matter asymmetry eta_B (both walls): ['U36:matter_asymmetry', 'U41:leptogenesis']
 - G25 Hubble mass of the PS field c_H > 0: ['U29:breaking_during_inflation']
 - G26 explicit W0 in 10-100 at g_s = 0.12: ['U36:W0_explicit']
 - G27 dark wall from geometry: ['U48:extra_radiation']

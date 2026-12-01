@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 01:26",
+ "t": "2026-12-01 01:30",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -573,15 +573,6 @@
    "source": "B target",
    "kind": "fit",
    "closes": "source the target value",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "thread T_AD_eff: no lens reads it": {
-   "source": "C string",
-   "kind": "wiring",
-   "closes": "add the lens that uses it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2196,6 +2187,15 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "thread T_AD_eff: no lens reads it": {
+   "source": "C string",
+   "kind": "wiring",
+   "closes": "add the lens that uses it",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 01:30",
    "prepared": []
   },
   "U38:radiative_EWSB is EDGE": {

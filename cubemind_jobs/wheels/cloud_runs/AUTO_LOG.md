@@ -427,3 +427,13 @@ ZeroDivisionError: float division by zero
 - quiver_onehost light U36:matter_asymmetry: IN -> EDGE
 - quiver_onehost: 81/124 gates closed; containers not solid both ways: none
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T2 wiring    FAIL  unwired dials []; loose data/strings ['T_AD_eff'] | quiver_onehost  T2 wiring    FAIL  unwired dials []; loose data/strings ['T_AD_eff']
+
+## SLOW track 2026-12-01 01:29
+- controls: 25/25 PASS
+- dupes quiver_onehost: control PASS; new duplicates [('knob_cpAD', 'knob_zD')]
+- dupes quiver_mirror: control PASS; new duplicates none
+
+## AUTO turn 2026-12-01 01:30
+- quiver_mirror: 90/133 gates closed; containers not solid both ways: none
+- quiver_onehost: 81/124 gates closed; containers not solid both ways: none
+- TEETH: all PASS

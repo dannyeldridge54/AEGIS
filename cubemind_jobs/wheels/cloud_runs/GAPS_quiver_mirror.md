@@ -1,6 +1,6 @@
 # Full gap table — `quiver_mirror`
 
-Counts: {'walls': 29, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 22, 'registry_unread': 0, 'registry_stale': 0}
+Counts: {'walls': 30, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 0, 'registry_stale': 0}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -9,10 +9,11 @@ Counts: {'walls': 29, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | U29:breaking_during_inflation | EDGE | **UNCONTAINED** | theory - PS breaking during inflation rests on the assumption dial c_H |
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
+| U36:matter_asymmetry | EDGE | knob_cpAD | derivation - the AD CP phase (G24) |
 | U39:lvs_barrier | EDGE | W0 | unclassified |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |
-| U42:CKM | EDGE | knob_eps_up, knob_q_up, knob_ckm12, knob_pmns12 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
-| U42:PMNS | OUT | knob_eps_up, knob_q_up, knob_ckm12, knob_pmns12 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
+| U42:CKM | EDGE | knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
+| U42:PMNS | OUT | knob_pmns12, knob_pmns13, knob_pmns23 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:down_masses | OUT | knob_eps_up, knob_q_up, knob_ckm12, knob_pmns12 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:lepton_masses | OUT | knob_eps_up, knob_q_up, knob_ckm12, knob_pmns12 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:nu_split | OUT | knob_eps_up, knob_q_up, knob_ckm12, knob_pmns12 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
@@ -50,13 +51,13 @@ Counts: {'walls': 29, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob_q_lepton | open | [0.7233179355831789, 0.7503295378995812] | G48 |
 | knob_MN2 | open | [100000000000.0, 1000000000000000.0] | G49 |
 | knob_btau | open | [1.221427313220187, 2.2012210972663047] | G48 |
-| knob_ckm12 | open | [0.02, 0.6] | G48 |
-| knob_ckm23 | open | [0.003, 0.3] | G48 |
-| knob_ckm13 | open | [0.0001, 0.05] | G48 |
-| knob_ckmd | open | [0.1, 3.1] | G48 |
-| knob_pmns12 | open | [0.05, 0.9] | G49 |
-| knob_pmns13 | open | [0.001, 0.2] | G49 |
-| knob_pmns23 | open | [0.1, 0.9] | G49 |
+| knob_ckm12 | open | [0.1811000927739598, 0.26846153932298883] | G48 |
+| knob_ckm23 | open | [0.03359919376187007, 0.05003858348917294] | G48 |
+| knob_ckm13 | open | [0.0029733909161607187, 0.004420794598919987] | G48 |
+| knob_ckmd | open | [0.13945901803348112, 2.129597141434769] | G48 |
+| knob_pmns12 | open | [0.24812499999999998, 0.36417187500000003] | G49 |
+| knob_pmns13 | open | [0.017665051567963885, 0.026311847330199582] | G49 |
+| knob_pmns23 | open | [0.462359375, 0.65634375] | G49 |
 | knob_nuCP | open | [1.0, 359.0] | G49 |
 | knob_n_dark | open | [0.0019226982579441483, 0.014077020471613709] | G57 |
 | knob_Li7 | open | [2.405999722516165, 5.593985729935206] | G58 |
@@ -74,7 +75,7 @@ Counts: {'walls': 29, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob_zGM | open | [3.0393957092466914, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [1.8520980908043834e-14, 0.1] | G65 |
+| knob_mgD | open | [1.9058903273015064e-14, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']
@@ -88,6 +89,7 @@ Counts: {'walls': 29, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 - G09 neutrino masses: ['U34:neutrino_mass']
 - G10 neutrino mixing theta12: ['U4:theta12']
 - G11 dark matter identity + abundance: ['U33:dark_abundance', 'U34:dark_abundance_band', 'U31:hidden_weak']
+- G12 matter asymmetry eta_B: ['U36:matter_asymmetry']
 - G13 explicit flux W0 (twist / torsion): ['U36:W0_explicit']
 - G14 thread static after inflation: ['U37:fibre_visible']
 - G15 birefringence: ['U36:birefringence']
@@ -95,7 +97,7 @@ Counts: {'walls': 29, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 - G21 flavour hierarchy (masses, CKM, PMNS): ['U42:up_masses', 'U42:down_masses', 'U42:lepton_masses', 'U42:CKM', 'U42:PMNS']
 - G22 lensing S8 (dark wall vs DES): ['U48:lensing_S8_DES']
 - G23 lithium-7: ['U44:BBN_elements_Li7H']
-- G24 matter asymmetry eta_B (both walls): ['U41:leptogenesis']
+- G24 matter asymmetry eta_B (both walls): ['U36:matter_asymmetry', 'U41:leptogenesis']
 - G25 Hubble mass of the PS field c_H > 0: ['U29:breaking_during_inflation']
 - G26 explicit W0 in 10-100 at g_s = 0.12: ['U36:W0_explicit']
 - G27 dark wall from geometry: ['U48:extra_radiation']

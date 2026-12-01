@@ -205,9 +205,11 @@
   "target": null,
   "band": [
    1e-09,
-   0.01
+   2.2978841259909773e-05
   ],
-  "ties": [],
+  "ties": [
+   "U64:portal_higgs"
+  ],
   "role": "master",
   "what": "chosen/assumed dial lamHD: the band the whole field allows",
   "pinned": false
@@ -245,9 +247,13 @@
   "target": null,
   "band": [
    1e-06,
-   0.19
+   0.09432062393220804
   ],
-  "ties": [],
+  "ties": [
+   "U32:EP",
+   "U32:alpha_drift",
+   "U46:alpha_drift"
+  ],
   "role": "master",
   "what": "chosen/assumed dial thread_amp: the band the whole field allows",
   "pinned": false

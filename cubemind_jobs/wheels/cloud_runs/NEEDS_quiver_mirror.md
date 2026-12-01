@@ -1,9 +1,9 @@
 # What the engine says it needs — `quiver_mirror`
 
 ## Gates: 90/133 closed
-- open slits by check: {'4 derived': 19, '7 lit': 29, '1 sourced': 9}
-- inputs still to DERIVE (lenses waiting on each): {'fermion_model': 9, 'g_s': 6, 'W0': 4, 'r': 2, 'beta_calibrated': 1, 'kappa_decay': 1, 'nu1_cubic_Ms': 1, 'c_H': 1, 'eps_centre': 1, 'whitney_flux_ok': 1}
-- lenses not IN (the physics walls): ['U22:hidden_EFT', 'U29:breaking_during_inflation', 'U36:W0_explicit', 'U36:birefringence', 'U39:lvs_barrier', 'U41:leptogenesis', 'U42:CKM', 'U42:PMNS', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U42:up_masses', 'U43:neutron_lifetime_beam', 'U44:BBN_elements_Li7H', 'U44:dark_energy_Omega_Lambda', 'U48:extra_radiation', 'U48:lensing_S8_DES', 'U50:sound', 'U57:cores', 'U57:cores_ions', 'U57:plasma', 'U58:drift', 'U59:coupled', 'U60:moduli_axionDR', 'U60:moduli_split', 'U61:IGMF', 'U62:desi_dark_energy', 'U63:scalar_axion', 'U63:scalar_dark_energy']
+- open slits by check: {'4 derived': 18, '7 lit': 30, '1 sourced': 9}
+- inputs still to DERIVE (lenses waiting on each): {'fermion_model': 9, 'g_s': 5, 'W0': 3, 'beta_calibrated': 1, 'r': 1, 'c_H': 1, 'eps_centre': 1, 'whitney_flux_ok': 1}
+- lenses not IN (the physics walls): ['U22:hidden_EFT', 'U29:breaking_during_inflation', 'U36:W0_explicit', 'U36:birefringence', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U41:leptogenesis', 'U42:CKM', 'U42:PMNS', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U42:up_masses', 'U43:neutron_lifetime_beam', 'U44:BBN_elements_Li7H', 'U44:dark_energy_Omega_Lambda', 'U48:extra_radiation', 'U48:lensing_S8_DES', 'U50:sound', 'U57:cores', 'U57:cores_ions', 'U57:plasma', 'U58:drift', 'U59:coupled', 'U60:moduli_axionDR', 'U60:moduli_split', 'U61:IGMF', 'U62:desi_dark_energy', 'U63:scalar_axion', 'U63:scalar_dark_energy']
 
 ## Containers (fit windows a derivation must land in): {'n/a': 2, 'open': 34, 'empty': 1}
 - knob_branch: window (1e-06, 0.003027) -> derive branch_derived (G27)
@@ -17,13 +17,13 @@
 - knob_q_lepton: window (0.7233, 0.7503) -> derive q_lepton_derived (G48)
 - knob_MN2: window (100000000000.0, 1000000000000000.0) -> derive MN2_derived (G49)
 - knob_btau: window (1.221, 2.201) -> derive btau_derived (G48)
-- knob_ckm12: window (0.02, 0.6) -> derive ckm12_derived (G48)
-- knob_ckm23: window (0.003, 0.3) -> derive ckm23_derived (G48)
-- knob_ckm13: window (0.0001, 0.05) -> derive ckm13_derived (G48)
-- knob_ckmd: window (0.1, 3.1) -> derive ckmd_derived (G48)
-- knob_pmns12: window (0.05, 0.9) -> derive pmns12_derived (G49)
-- knob_pmns13: window (0.001, 0.2) -> derive pmns13_derived (G49)
-- knob_pmns23: window (0.1, 0.9) -> derive pmns23_derived (G49)
+- knob_ckm12: window (0.1811, 0.2685) -> derive ckm12_derived (G48)
+- knob_ckm23: window (0.0336, 0.05004) -> derive ckm23_derived (G48)
+- knob_ckm13: window (0.002973, 0.004421) -> derive ckm13_derived (G48)
+- knob_ckmd: window (0.1395, 2.13) -> derive ckmd_derived (G48)
+- knob_pmns12: window (0.2481, 0.3642) -> derive pmns12_derived (G49)
+- knob_pmns13: window (0.01767, 0.02631) -> derive pmns13_derived (G49)
+- knob_pmns23: window (0.4624, 0.6563) -> derive pmns23_derived (G49)
 - knob_nuCP: window (1.0, 359.0) -> derive nuCP_derived (G49)
 - knob_n_dark: window (0.001923, 0.01408) -> derive n_dark_derived (G57)
 - knob_Li7: window (2.406, 5.594) -> derive Li7_derived (G58)
@@ -39,7 +39,7 @@
 - knob_zGM: window (3.039, 10.0) -> derive zGM_derived (G63)
 - knob_zD: window (0.001, 0.08163) -> derive zD_derived (G27)
 - knob_B: window (7.116e-16, 9.935e-10) -> derive B_derived (G64)
-- knob_mgD: window (1.852e-14, 0.1) -> derive mgD_derived (G65)
+- knob_mgD: window (1.906e-14, 0.1) -> derive mgD_derived (G65)
 - knob_M1: EMPTY - no value works; a different mechanism is needed (G24)
 
 ## Breath
@@ -47,5 +47,5 @@
 - couplings between rings (joint breath): []
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 223, 'working': 5, 'closed': 83}
+## Gap map: {'open': 224, 'closed': 83, 'working': 5}
 ## Teething: all PASS
