@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "t": "2026-12-01 10:34",
+ "t": "2026-12-01 10:39",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -821,7 +821,7 @@
   "G25 Hubble mass of the PS field c_H > 0": {
    "source": "D goalpost",
    "kind": "calculation",
-   "closes": "derive c_H from the Kahler coupling of the PS field to the inflaton sector",
+   "closes": "open (derivation, unscored on the lead): c_H from the Kahler coupling of the PS field to the inflaton; in the sequestered LVS a D3-brane field at the singularit",
    "goalpost": "G25",
    "status": "open",
    "note": "",
@@ -1004,15 +1004,6 @@
     "vacuum energy on the host (uplift)",
     "coincidence problem"
    ]
-  },
-  "G46 scalar field on both sides": {
-   "source": "D goalpost",
-   "kind": "theory",
-   "closes": "the visible and dark scalar potentials mirrored across the flip with the bounce dilations; dark breaking points on the same clock",
-   "goalpost": "G46",
-   "status": "open",
-   "note": "",
-   "prepared": []
   },
   "G47 the equation write-up": {
    "source": "D goalpost",
@@ -1521,6 +1512,15 @@
    "source": "J crash",
    "kind": "wiring",
    "closes": "guard the unit against that input",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "c296_mcmc.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2253,6 +2253,15 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "G46 scalar field on both sides": {
+   "source": "D goalpost",
+   "kind": "theory",
+   "closes": "the visible and dark scalar potentials mirrored across the flip with the bounce dilations; dark breaking points on the same clock",
+   "goalpost": "G46",
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 10:39",
    "prepared": []
   },
   "G29 free cups": {
