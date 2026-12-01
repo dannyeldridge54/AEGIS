@@ -1,0 +1,91 @@
+{
+ "main": {
+  "centre": 246.22,
+  "pairs": [],
+  "n": 0,
+  "above": 7,
+  "below": 4,
+  "closest": [
+   [
+    "T_rh",
+    "T_rec_dark",
+    -0.35
+   ],
+   [
+    "T_d",
+    "T_rec_dark",
+    -1.14
+   ],
+   [
+    "M_P",
+    "rho_L",
+    4.5
+   ],
+   [
+    "M_S",
+    "T_rec_dark",
+    5.43
+   ],
+   [
+    "m_vol",
+    "T_rec_dark",
+    6.87
+   ],
+   [
+    "H_inf",
+    "m_nu3",
+    -7.03
+   ]
+  ],
+  "chance_mean": 0.38305,
+  "p": 1.0
+ },
+ "robust_mh": {
+  "centre": 125.25,
+  "pairs": [
+   [
+    "T_d",
+    "T_rec_dark",
+    0.211
+   ]
+  ],
+  "n": 1,
+  "above": 7,
+  "below": 4,
+  "closest": [
+   [
+    "T_d",
+    "T_rec_dark",
+    0.21
+   ],
+   [
+    "T_rh",
+    "T_rec_dark",
+    1.0
+   ],
+   [
+    "H_inf",
+    "m_nu3",
+    -5.68
+   ],
+   [
+    "M_P",
+    "rho_L",
+    5.86
+   ],
+   [
+    "M_S",
+    "T_rec_dark",
+    6.78
+   ],
+   [
+    "M_P",
+    "m_a",
+    -7.72
+   ]
+  ],
+  "chance_mean": 0.3958,
+  "p": 0.346
+ },
+ "verdict": "MISS"
+}

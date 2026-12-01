@@ -3201,3 +3201,8 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
 ## C302 — threefold growth from the 0-1-2 centre (PREREG C302; 2026-12-01)
 - **Part A, fact:** the C³/Z₃ action term is the closed 0 → 1 → 2 → 0 loop. Its charges sum to 3 ≡ 0, and it is the one invariant ε_ijk X^i Y^j Z^k.
 - **Part B, MISS:** 0 of 8 derived energy stages sit on threefold Vol steps (chance gives 0.67). The threefold symmetry sets which couplings exist, not where the energies fall.
+
+## C303 — torus out/in mirror through the Higgs centre (PREREG C303; 2026-12-01): MISS
+- **Centre v:** 0 of 11 stages pair up as mirrors (p = 1). The closest pair is reheating × dark recombination, 0.35 in ln, right at the limit.
+- **Centre m_h:** 1 pair, dark decoupling × dark recombination (p = 0.35).
+- **Post hoc:** Planck × dark energy would mirror through about 2.4 TeV (the known TeV²/M_P coincidence). This is not a derived stage.
