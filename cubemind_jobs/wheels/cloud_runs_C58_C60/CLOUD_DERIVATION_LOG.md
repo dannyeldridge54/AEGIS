@@ -2133,3 +2133,13 @@ What checked out:
 - The board now lets alternative mechanisms for one observable share one vote, keeping the best (wheel_config 'alternatives', scanner.dedupe). The other stays reported. This also applies to the two U63 dark-energy lights.
 - **Result:** the baryon asymmetry is explained on the one-host (by AD) and EDGE on the mirror. G24 narrows to "the AD CP phase on the mirror".
 - One-host rescore at the saved fit state, not IN: ν CP, U55 up, U56 α(M_Z), U57 cores ×2, U63 axion. The U55/U56 entries suggest the saved state is older than tonight's code; a fresh fit-all is due.
+- **C203 addendum: fresh fit-all** with tonight's code (C199–C203: uud proton, TYZ, registry allowance, outer rings, flavour starts, high-scale EWSB, alternatives).
+
+| | rest | all centres | after breathing |
+|---|---|---|---|
+| mirror, not IN | 29 | **12** | 12 |
+| one-host, not IN | 33 | **5** | 5 |
+
+  - **One-host walls (5):** U39 r_tensor (EDGE), U42 ν CP (EDGE), U57 cores and cores_ions (OUT; C201 structural), U63 axion dark energy (EDGE; phantom roll).
+  - **No knob-fixable wall is left on the one-host.** What remains is the inflation tensor ratio, the ν CP phase, cores (needs a non-minimal dark sector), and the phantom crossing (needs a second field or a coupling).
+  - **Mirror adds:** U29 (theory), U36 asymmetry (AD phase), U40 ν scale, and the derived flavour set (U42 CKM/PMNS/ν split, G48).

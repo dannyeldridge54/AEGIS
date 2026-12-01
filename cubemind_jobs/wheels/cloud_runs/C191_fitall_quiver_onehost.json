@@ -3,16 +3,14 @@
  "history": [
   {
    "step": "rest",
-   "score": 408,
+   "score": 384,
    "not_in": [
     "U22:hidden_EFT",
     "U36:O3_poles",
     "U36:W0_explicit",
     "U36:birefringence",
-    "U38:radiative_EWSB",
     "U40:nu_inverse",
     "U40:nu_osc_scale",
-    "U41:leptogenesis",
     "U42:CKM",
     "U42:PMNS",
     "U42:down_masses",
@@ -39,68 +37,25 @@
     "U60:moduli_split",
     "U61:IGMF",
     "U62:desi_dark_energy",
-    "U63:scalar_axion",
-    "U63:scalar_dark_energy"
+    "U63:scalar_axion"
    ]
   },
   {
    "step": "all centres",
-   "score": 100,
+   "score": 44,
    "not_in": [
-    "U38:radiative_EWSB",
     "U39:r_prediction",
-    "U41:leptogenesis",
-    "U42:down_masses",
     "U42:nu_CP",
-    "U55:knob_down",
     "U57:cores",
     "U57:cores_ions",
-    "U63:scalar_axion",
-    "U63:scalar_dark_energy"
+    "U63:scalar_axion"
    ]
   },
   {
    "step": "round 1",
    "breathed": [
     "dark_mismatch",
-    "knob_EWSB",
-    "knob_M1",
-    "knob_btau",
     "knob_ckm12",
-    "knob_cpAD",
-    "knob_eps_down",
-    "knob_eps_up",
-    "knob_mgD",
-    "knob_pmns12",
-    "knob_q_down",
-    "knob_q_up",
-    "knob_w0",
-    "knob_wa"
-   ],
-   "score": 68,
-   "not_in": [
-    "U38:radiative_EWSB",
-    "U39:r_prediction",
-    "U41:leptogenesis",
-    "U42:nu_CP",
-    "U57:cores",
-    "U57:cores_ions",
-    "U63:scalar_axion",
-    "U63:scalar_dark_energy"
-   ],
-   "closed": [
-    "U42:down_masses",
-    "U55:knob_down"
-   ]
-  },
-  {
-   "step": "round 2",
-   "breathed": [
-    "dark_mismatch",
-    "knob_EWSB",
-    "knob_M1",
-    "knob_ckm12",
-    "knob_cpAD",
     "knob_eps_up",
     "knob_mgD",
     "knob_pmns12",
@@ -108,48 +63,41 @@
     "knob_w0",
     "knob_wa"
    ],
-   "score": 68,
+   "score": 44,
    "not_in": [
-    "U38:radiative_EWSB",
     "U39:r_prediction",
-    "U41:leptogenesis",
     "U42:nu_CP",
     "U57:cores",
     "U57:cores_ions",
-    "U63:scalar_axion",
-    "U63:scalar_dark_energy"
+    "U63:scalar_axion"
    ],
    "closed": []
   }
  ],
  "final_not_in": {
-  "U38:radiative_EWSB": "EDGE",
   "U39:r_prediction": "EDGE",
-  "U41:leptogenesis": "OUT",
   "U42:nu_CP": "EDGE",
   "U57:cores": "OUT",
   "U57:cores_ions": "OUT",
-  "U63:scalar_axion": "EDGE",
-  "U63:scalar_dark_energy": "EDGE"
+  "U63:scalar_axion": "EDGE"
  },
  "kinds": {
-  "U38:radiative_EWSB": "derivation - the sign of the soft terms for radiative EWSB (G44)",
   "U39:r_prediction": "derivation - inflation tensor ratio from the string inflaton (CMB-S4 / LiteBIRD will test)",
-  "U41:leptogenesis": "mechanism - leptogenesis; knob_M1 is EMPTY (G24)",
   "U42:nu_CP": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
   "U57:cores": "dial - dark_mismatch window (+ G65)",
   "U57:cores_ions": "dial - dark_mismatch window (+ G65)",
-  "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist",
-  "U63:scalar_dark_energy": "dial - rolling dark energy as an axion (C194)"
+  "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist"
  },
  "state": {
-  "dark_mismatch": 0.0009949460689035459,
+  "W0": 12.33158840405468,
+  "dark_mismatch": 0.0006752511910029075,
+  "g_s": 0.12006688592959408,
   "knob_B": 8.407983619561982e-13,
   "knob_EWSB": 1e-06,
   "knob_Li7": 3.9999927262256856,
   "knob_M1": 31622776601.683792,
-  "knob_MN2": 20869392677244.547,
-  "knob_MN3": 8681627788243.442,
+  "knob_MN2": 20101381838682.824,
+  "knob_MN3": 8342466026987.163,
   "knob_NO3": 5.656854249492381,
   "knob_OmegaL": 0.6847001953124999,
   "knob_S8": 0.02667623299426194,
@@ -161,25 +109,30 @@
   "knob_ckm13": 0.0036252617150356334,
   "knob_ckm23": 0.041082888255762645,
   "knob_ckmd": 0.5452986145437757,
-  "knob_cpAD": 0.21207691246523674,
+  "knob_cpAD": 0.2132054219675357,
   "knob_dark_sign": 1.0,
   "knob_eps_down": 0.018766110460499523,
   "knob_eps_lepton": 0.058870684917557696,
   "knob_eps_up": 0.003681504965914724,
   "knob_hid": 0.03442042258800562,
-  "knob_mgD": 4.76235820154639e-08,
+  "knob_mgD": 4.2649528863803415e-08,
   "knob_n_dark": 0.005202486207364301,
   "knob_nuCP": 18.947295321496416,
   "knob_pmns12": 0.3035992431640625,
   "knob_pmns13": 0.021506575482842977,
   "knob_pmns23": 0.5610022786458334,
   "knob_q_down": 0.6403328326226101,
-  "knob_q_lepton": 0.7516867952708335,
+  "knob_q_lepton": 0.7490705142048517,
   "knob_q_up": 1.082919091738143,
-  "knob_tauY": 87.31991880803939,
-  "knob_w0": -0.7942708333333335,
-  "knob_wa": -0.7916666666666667,
+  "knob_tauY": 86.19883436885704,
+  "knob_w0": -0.7875000000000001,
+  "knob_wa": -0.75,
   "knob_zD": 0.009035116933931577,
-  "knob_zGM": 6.412611272863112
+  "knob_zGM": 6.412611272863112,
+  "lamHD": 3.1622776601683796e-06,
+  "mp_scale": 1.0247065981685055,
+  "p": 1.005343561392668,
+  "theta2_D": 6.306891398771103e-23,
+  "thread_amp": 0.0004358898943540673
  }
 }
