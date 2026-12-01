@@ -244,3 +244,8 @@ AttributeError: module 'gaps' has no attribute 'build'
 - quiver_mirror: 93/131 gates closed; containers not solid both ways: none
 - quiver_onehost: 82/122 gates closed; containers not solid both ways: ['W0']
 - TEETH: all PASS
+
+## AUTO turn 2026-11-30 21:46
+- quiver_mirror: 93/131 gates closed; containers not solid both ways: none
+- quiver_onehost: 82/122 gates closed; containers not solid both ways: ['W0']
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T8 mirror    FAIL  differ ['lungs.py', 'wheel_config.json']; not in repo [] | quiver_onehost  T8 mirror    FAIL  differ ['lungs.py', 'wheel_config.json']; not in repo []

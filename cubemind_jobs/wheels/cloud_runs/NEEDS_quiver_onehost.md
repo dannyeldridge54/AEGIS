@@ -46,8 +46,8 @@
 
 ## Breath
 - not solid both ways (two homes or leaning): ['W0']
-- couplings between rings (joint breath): ['W0', 'thread_amp', 'knob_MN3', 'knob_cpAD', 'p', 'knob_mgD']
+- couplings between rings (joint breath): ['W0', 'knob_MN3', 'knob_cpAD', 'p', 'knob_mgD']
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 233, 'working': 1, 'closed': 39}
+## Gap map: {'open': 231, 'working': 1, 'closed': 41}
 ## Teething: all PASS

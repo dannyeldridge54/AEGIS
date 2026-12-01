@@ -230,13 +230,15 @@
   {
    "lens": "U57:cores_ions",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "p"
+   ],
    "via_knob": [
     "dark_mismatch",
     "knob_mgD"
    ],
    "kind": "dial - dark_mismatch window (+ G65)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U57:plasma",
@@ -618,7 +620,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    1.5100531584336165e-15,
+    8.583981354451228e-16,
     0.1
    ],
    "goalpost": "G65"

@@ -2,7 +2,7 @@
  "quiver_mirror": {
   "T1 controls": {
    "PASS": true,
-   "detail": "22/22 PASS "
+   "detail": "23/23 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -29,8 +29,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 264.0, 'room_left': 240.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['lungs.py', 'wheel_config.json']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
@@ -40,7 +40,7 @@
  "quiver_onehost": {
   "T1 controls": {
    "PASS": true,
-   "detail": "22/22 PASS "
+   "detail": "23/23 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -67,8 +67,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['lungs.py', 'wheel_config.json']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
