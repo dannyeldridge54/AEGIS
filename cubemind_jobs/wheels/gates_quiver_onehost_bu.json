@@ -1641,9 +1641,9 @@
    "7 lit"
   ],
   "cups": [
-   "it is EDGE: the physics gap behind it"
+   "it is OUT: the physics gap behind it"
   ],
-  "light": "EDGE"
+  "light": "OUT"
  },
  "U4:r": {
   "gate": "CLOSED",

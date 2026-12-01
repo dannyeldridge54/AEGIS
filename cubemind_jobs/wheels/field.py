@@ -135,7 +135,15 @@ def strings(master, src, branch):
         r = 5.37e-4      # C148 G42: the plateau inflaton's own prediction (D1637: r 5.33-5.42e-4 across the derived reheating band) - derived, not chosen
     elif master.get('inflation') == 'blowup':   # C227: Conlon-Quevedo blow-up inflaton at the field's own point (blowup.py); r, n_s, A_s/A_obs threaded
         import blowup as BU_; gs_b = master.get('g_s', 0.38); W0_b = master.get('W0', 10.0); chi_b = abs(src.get('chi_geom', master.get('chi', 72.0))) or 72.0
-        _o = BU_.observables(Vol, W0_b, Nstar=master.get('N_e', 55), npts=40000, gs=gs_b, chi=chi_b) if Vol > 0 else None   # C228: 40k grid
+        _Ns = master.get('N_e')
+        if _Ns is None and Vol > 0:   # C245: N* from the matching equation at this field's own reheating (was fixed at 55)
+            import sys as _s2; _s2.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/serapis_calc'); import nstar as _NS
+            _m32b = math.sqrt(gs_b/(8*math.pi))*W0_b*MP/Vol; _mib = 2*_m32b*math.log(MP/_m32b); _Gb = (master.get('kappa_decay') or 1.0)*_mib**3/(8*math.pi*MP**2)
+            _Trb = (90/(math.pi**2*228.75))**0.25*math.sqrt(_Gb*MP); _o0 = BU_.observables(Vol, W0_b, Nstar=55, npts=40000, gs=gs_b, chi=chi_b)
+            try: _Ns = float(_NS.Nstar(_o0['r'], 1.0, _Trb)) if _o0 and _o0['r'] > 0 else 55.0
+            except (ValueError, ZeroDivisionError): _Ns = 55.0
+        _Ns = _Ns or 55.0; d['infl_Nstar'] = _Ns
+        _o = BU_.observables(Vol, W0_b, Nstar=_Ns, npts=40000, gs=gs_b, chi=chi_b) if Vol > 0 else None   # C228: 40k grid
         if _o: r = _o['r']; d['infl_ns'] = _o['n_s']; d['infl_As'] = _o['A_s']/2.1e-9
         else: r = 1e-30; d['infl_ns'] = 0.5; d['infl_As'] = 1e9   # no slow-roll solution: a wall, not a crash
     else: r = master.get('r', 4.0e-4)

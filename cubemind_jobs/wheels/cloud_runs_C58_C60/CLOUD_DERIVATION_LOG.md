@@ -2895,3 +2895,15 @@ On the mirror line the dark constants are all functions of r, so U57's X_e depen
 - C218 numbers reproduce; C221 reproduces; C227 ×0.906; C234 T_rh.
 - The engine changes: result-preserving within their stated tolerances. Not bit-identical, as the log says.
 - Comment-swallow scan over field.py, live_board.py and 17 modules: none left. pyflakes is clean.
+
+## C245 — N* derived for the blow-up branch (lock PREREG_C245): the blow-up tilt goes OUT
+
+N* now comes from the repo's matching equation (tools/serapis_calc/nstar.py) at the field's own reheating: the C234 T_rh, with r iterated once from N* = 55. It is reported on U4 as N_star_branch.
+
+On quiver_onehost_bu: T_rh 1.8e9 GeV gives **N* = 46.8** (was fixed at 55). Then:
+- n_s = 0.958 against 0.9728 ± 0.0029 = −5.1σ, so **U4 n_s EDGE → OUT**;
+- COBE ×0.68 (IN); r IN.
+
+This settles referee 4's knife-edge point in the negative. With its own reheating, the blow-up inflaton inflates for ~47 e-folds, too few for the observed tilt. The other two candidates are unchanged (their inflaton has no branch n_s).
+
+The blow-up variant therefore has another OUT. The one-host (7) stays the best balance. Controls 27/27, teeth PASS on all three, gate cards regenerated.

@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import wheel_engine as W, wheel_memory as M
 
 # ---------------------------------------------------------------- dials, each with its source
-DIALS = {'infl_ns': (0.0, 'C227: n_s carried by the inflation branch (0 = the branch has none; U4 uses its own engine)'), 'infl_As': (0.0, 'C227: A_s/A_obs carried by the inflation branch'), 'dN_axion': (0.0, 'C186 D1: volume-modulus axion dark radiation (field string)'), 'mp_scale': (1.0, 'C158: proton dial, x the QCD-derived proton mass (1 = as derived)'), 
+DIALS = {'infl_Nstar': (0.0, 'C245: N* derived by the inflation branch (0 = not set)'), 'infl_ns': (0.0, 'C227: n_s carried by the inflation branch (0 = the branch has none; U4 uses its own engine)'), 'infl_As': (0.0, 'C227: A_s/A_obs carried by the inflation branch'), 'dN_axion': (0.0, 'C186 D1: volume-modulus axion dark radiation (field string)'), 'mp_scale': (1.0, 'C158: proton dial, x the QCD-derived proton mass (1 = as derived)'), 
  'chi': (24, 'C56: fold 467f6f7cb2fc (29,17), O7 x0=0: Lefschetz PASS, tadpole 8, dP1+P2 at each of 4 Z11 points (2 swapped pairs) (C52/C53)'), 'Vol': (2.055e4, 'C56 rotation rest (A, centre-out); near the derived uplift 1.92e4 (D2616)'),
  'm32': (3.82e13, 'C56 rotation rest (A) inside the U9 window 2.72e12-9.93e14'),
  'dN_base': (0.0, 'C56: no psi radiation (psi massive, D1657/D1664); was 0.134 = DNEFF_NEG_SPACE'), 'delta': (0.02, 'release offset (D2621)'), 'T_rh': (8.94e8, 'C56: derived band 7.7e8-3.9e9 from the inflaton width (D1637), adopted end'),
@@ -689,7 +689,7 @@ rows = [
  ('U29 inflaton-breaking coupling', E('U29', ['c_H', 'M_PS', 'H_INF', 'T_rh', 'N_star'], ['c_H_min', 'N_roll', 'light_breaking_during_inflation'], u29), 'CONDITIONAL'),
  ('U28 PS scalar/quantum axes', E('U28', ['M_PS', 'H_INF', 'T_rh', 'Vol', 'd_a4_aL'], ['M_PS_over_H', 'c_A_needed', 'Omega_monopole', 'light_PS_scale', 'light_monopoles'], u28), 'CONDITIONAL'),
  ('U27 families on the fold', E('U27', ['fold_room_whitney', 'fold_h21m', 'fam_cost_bifund', 'fam_cost_clean', 'Y_massless_clean', 'hidden_curlyF0', 'fw_visible', 'd7_tadpole_eff', 'ps_vectorlike', 'fS_fold_over_v6'], ['budget_bifund', 'budget_clean', 'light_families_bifund', 'light_families_clean', 'light_hypercharge', 'light_hidden_sector', 'light_FW_visible', 'light_D7_tadpole', 'light_PS_vectorlike', 'light_v6_fS'], u27), 'CONDITIONAL'),
- ('U4 n_s, r, running', E('U4', ['C', 'dN_base', 'infl_ns', 'r_infl', 'infl_As'], [], lambda C, dN_base, infl_ns=0.0, r_infl=0.0, infl_As=0.0: _u4_branch(_u4_safe(C, dN_base), infl_ns, r_infl, infl_As)), 'DERIVED'),
+ ('U4 n_s, r, running', E('U4', ['C', 'dN_base', 'infl_ns', 'r_infl', 'infl_As', 'infl_Nstar'], [], lambda C, dN_base, infl_ns=0.0, r_infl=0.0, infl_As=0.0, infl_Nstar=0.0: dict(_u4_branch(_u4_safe(C, dN_base), infl_ns, r_infl, infl_As), **({'N_star_branch': infl_Nstar} if infl_ns else {}))), 'DERIVED'),
  ('U5 volume mode', 'm_vol = 0.348·m32/√(Vol)', 'CONDITIONAL'),
  ('U5h hold strength', E('U5h', ['n1', 'n2'], ['beta_eff', 'held', 'mT_over_H'], u5hold), 'CONDITIONAL'),
  ('U6 hold alignment', E('U6', ['m32', 'eps_centre'], ['eps_allowed', 'light_centring'], u6), 'REQUIREMENT'),
