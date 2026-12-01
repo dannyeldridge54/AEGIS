@@ -21,7 +21,13 @@ def run(amp, Om, Or, VL, beta=BETA, n=400):
 def solve(amp, Om, Or, beta=BETA):
     """shoot V_L so that H(today) = H0 (= 1) -> flat universe with Omega_phi = 1 - Om - Or."""
     f = lambda VL: run(amp, Om, Or, VL, beta, n=120)['H20'] - 1.0
-    base = 3*(1 - Om - Or); grid = [base*x for x in np.geomspace(0.5, 20, 40)]; vals = []
+    base = 3*(1 - Om - Or)
+    lo, hi = base, base*1.15; flo, fhi = f(lo), f(hi)   # C249 speed: bracket the root next to its LCDM value first (same brentq tolerance); fall back to the full scan
+    for _ in range(12):
+        if flo == flo and fhi == fhi and flo*fhi < 0: return run(amp, Om, Or, brentq(f, lo, hi, xtol=1e-10), beta)
+        if not (flo == flo and fhi == fhi): break
+        lo, hi = (lo/1.3, hi) if abs(flo) < abs(fhi) and flo > 0 else (lo, hi*1.3); flo, fhi = f(lo), f(hi)
+    grid = [base*x for x in np.geomspace(0.5, 20, 40)]; vals = []
     for g in grid:
         v = f(g); vals.append(v)
         if len(vals) > 1 and vals[-2] == vals[-2] and v == v and vals[-2]*v < 0:
