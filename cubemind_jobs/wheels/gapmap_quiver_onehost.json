@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-11-30 18:54",
+ "t": "2026-11-30 18:59",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -138,6 +138,15 @@
    "prepared": []
   },
   "U57:cores is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U57:cores_ions is OUT": {
    "source": "A lens",
    "kind": "derivation",
    "closes": "see goalposts",
@@ -1496,6 +1505,15 @@
    "note": "",
    "prepared": []
   },
+  "[gate] U57:cores_ions": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live; it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "[gate] U53:sin2w": {
    "source": "referee gate",
    "kind": "gate",
@@ -1625,7 +1643,7 @@
   "[container] knob_tauY": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive tauY_derived into [80.70049032008997, 85.66387058618014] (open)",
+   "closes": "derive tauY_derived into [80.70049032008997, 95.10957959635947] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1643,7 +1661,7 @@
   "[container] knob_MN3": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN3_derived into [7704061878833.79, 9587896309828.389] (open)",
+   "closes": "derive MN3_derived into [8081682647086.814, 8893359589841.441] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1652,7 +1670,7 @@
   "[container] knob_cpAD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive cpAD_derived into [0.04339041068376457, 1.0] (open)",
+   "closes": "derive cpAD_derived into [0.04727728464566081, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1715,7 +1733,7 @@
   "[container] knob_MN2": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN2_derived into [19330951408808.62, 22326756315966.06] (open)",
+   "closes": "derive MN2_derived into [19063224102257.746, 21928255455959.625] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1868,7 +1886,7 @@
   "[container] knob_EWSB": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive EWSB_derived into [1e-12, 9.43436836269247e-06] (open)",
+   "closes": "derive EWSB_derived into [1e-12, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",

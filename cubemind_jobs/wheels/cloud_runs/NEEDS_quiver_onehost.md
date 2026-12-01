@@ -1,9 +1,9 @@
 # What the engine says it needs — `quiver_onehost`
 
-## Gates: 80/108 closed
-- open slits by check: {'4 derived': 13, '7 lit': 22}
+## Gates: 80/110 closed
+- open slits by check: {'4 derived': 13, '7 lit': 23, '1 sourced': 2}
 - inputs still to DERIVE (lenses waiting on each): {'fermion_model': 9, 'beta_calibrated': 1, 'nu1_cubic_Ms': 1, 'xi_D': 1, 'eps_centre': 1}
-- lenses not IN (the physics walls): ['U22:hidden_EFT', 'U36:O3_poles', 'U36:W0_explicit', 'U36:birefringence', 'U38:radiative_EWSB', 'U40:nu_inverse', 'U40:nu_osc_scale', 'U41:leptogenesis', 'U42:CKM', 'U42:PMNS', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U42:up_masses', 'U43:neutron_lifetime_beam', 'U44:BBN_elements_Li7H', 'U44:dark_energy_Omega_Lambda', 'U48:lensing_S8_DES', 'U50:sound', 'U53:hypercharge_D7', 'U53:sin2w', 'U56:alpha_MZ']
+- lenses not IN (the physics walls): ['U22:hidden_EFT', 'U36:O3_poles', 'U36:W0_explicit', 'U36:birefringence', 'U38:radiative_EWSB', 'U40:nu_inverse', 'U40:nu_osc_scale', 'U41:leptogenesis', 'U42:CKM', 'U42:PMNS', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U42:up_masses', 'U43:neutron_lifetime_beam', 'U44:BBN_elements_Li7H', 'U44:dark_energy_Omega_Lambda', 'U48:lensing_S8_DES', 'U50:sound', 'U53:hypercharge_D7', 'U53:sin2w', 'U56:alpha_MZ', 'U57:cores']
 
 ## Containers (fit windows a derivation must land in): {'open': 32, 'empty': 1}
 - knob_tauY: window (80.7, 85.66) -> derive tauY_derived (G33)
@@ -42,8 +42,8 @@
 
 ## Breath
 - not solid both ways (two homes or leaning): []
-- couplings between rings (joint breath): ['W0']
+- couplings between rings (joint breath): ['W0', 'p']
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 204, 'working': 1, 'closed': 38}
+## Gap map: {'open': 207, 'working': 1, 'closed': 38}
 ## Teething: all PASS

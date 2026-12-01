@@ -2,14 +2,14 @@
  "knob_tauY": {
   "window": [
    80.70049032008997,
-   85.66387058618014
+   95.10957959635947
   ],
   "source": "lungs C166 (centre-out breath, both ways)",
   "derived_string": "tauY_derived",
   "derived": null,
   "status": "open",
   "goalpost": "G33",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_branch": {
   "window": [
@@ -21,23 +21,23 @@
   "derived": null,
   "status": "open",
   "goalpost": "G27",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_MN3": {
   "window": [
-   7704061878833.79,
-   9587896309828.389
+   8081682647086.814,
+   8893359589841.441
   ],
   "source": "lungs C166 (centre-out breath, both ways)",
   "derived_string": "MN3_derived",
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_cpAD": {
   "window": [
-   0.04339041068376457,
+   0.04727728464566081,
    1.0
   ],
   "source": "lungs C166 (centre-out breath, both ways)",
@@ -45,7 +45,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G24",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_eps_up": {
   "window": [
@@ -57,7 +57,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_eps_down": {
   "window": [
@@ -69,7 +69,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_eps_lepton": {
   "window": [
@@ -81,7 +81,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_q_up": {
   "window": [
@@ -93,7 +93,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_q_down": {
   "window": [
@@ -105,7 +105,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_q_lepton": {
   "window": [
@@ -117,19 +117,19 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_MN2": {
   "window": [
-   19330951408808.62,
-   22326756315966.06
+   19063224102257.746,
+   21928255455959.625
   ],
   "source": "lungs C166 (centre-out breath, both ways)",
   "derived_string": "MN2_derived",
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_btau": {
   "window": [
@@ -141,7 +141,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_ckm12": {
   "window": [
@@ -153,7 +153,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_ckm23": {
   "window": [
@@ -165,7 +165,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_ckm13": {
   "window": [
@@ -177,7 +177,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_ckmd": {
   "window": [
@@ -189,7 +189,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_pmns12": {
   "window": [
@@ -201,7 +201,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_pmns13": {
   "window": [
@@ -213,7 +213,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_pmns23": {
   "window": [
@@ -225,7 +225,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_nuCP": {
   "window": [
@@ -237,7 +237,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_n_dark": {
   "window": [
@@ -249,7 +249,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G57",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_Li7": {
   "window": [
@@ -261,7 +261,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G58",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_OmegaL": {
   "window": [
@@ -273,7 +273,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G45",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_S8": {
   "window": [
@@ -285,7 +285,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G22",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_beta": {
   "window": [
@@ -297,7 +297,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G59",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_W0flux": {
   "window": [
@@ -309,7 +309,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G26",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_NO3": {
   "window": [
@@ -321,19 +321,19 @@
   "derived": null,
   "status": "open",
   "goalpost": "G60",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_EWSB": {
   "window": [
    1e-12,
-   9.43436836269247e-06
+   1.0
   ],
   "source": "lungs C166 (centre-out breath, both ways)",
   "derived_string": "EWSB_derived",
   "derived": null,
   "status": "open",
   "goalpost": "G44",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_M1": {
   "window": null,
@@ -342,7 +342,7 @@
   "derived": null,
   "status": "empty",
   "goalpost": "G24",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_hid": {
   "window": [
@@ -354,7 +354,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G61",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_w0": {
   "window": [
@@ -366,7 +366,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G62",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_wa": {
   "window": [
@@ -378,7 +378,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G62",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  },
  "knob_dark_sign": {
   "window": [
@@ -390,6 +390,6 @@
   "derived": null,
   "status": "open",
   "goalpost": "G27",
-  "t": "2026-11-30 18:54"
+  "t": "2026-11-30 18:59"
  }
 }

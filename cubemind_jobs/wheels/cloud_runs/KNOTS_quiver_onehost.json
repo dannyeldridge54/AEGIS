@@ -192,12 +192,13 @@
   "target": null,
   "band": [
    0.6816406250000001,
-   0.759375
+   1.1916503906250002
   ],
   "ties": [
    "U13:stability",
    "U38:soft_scale",
-   "U39:r_prediction"
+   "U48:self_interaction",
+   "U56:alpha_MZ"
   ],
   "role": "?",
   "what": "chosen/assumed dial p: the band the whole field allows",
@@ -235,7 +236,7 @@
   "kind": "compass",
   "target": null,
   "band": [
-   1.1270017794175883e-09,
+   1.1036701279046137e-09,
    1.0
   ],
   "ties": [

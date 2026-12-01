@@ -82,3 +82,10 @@
 - quiver_onehost gate U57:cluster: None -> OPEN
 - quiver_onehost: 80/110 gates closed; containers not solid both ways: none
 - TEETH: all PASS
+
+## AUTO turn 2026-11-30 18:59
+- quiver_mirror gate U57:cores_ions: None -> OPEN
+- quiver_mirror: 93/120 gates closed; containers not solid both ways: none
+- quiver_onehost gate U57:cores_ions: None -> OPEN
+- quiver_onehost: 80/111 gates closed; containers not solid both ways: none
+- TEETH: all PASS

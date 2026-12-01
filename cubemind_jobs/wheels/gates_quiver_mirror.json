@@ -1051,7 +1051,7 @@
   "checks": {
    "1 sourced": null,
    "2 locked": "C180",
-   "3 controlled": "darkmirror.sidm_control (C180)",
+   "3 controlled": "darkmirror.sidm_control + ionization_control (C180/D1)",
    "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
@@ -1072,7 +1072,7 @@
   "checks": {
    "1 sourced": null,
    "2 locked": "C180",
-   "3 controlled": "darkmirror.sidm_control (C180)",
+   "3 controlled": "darkmirror.sidm_control + ionization_control (C180/D1)",
    "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
@@ -1085,6 +1085,27 @@
    "put its data in the registry with source/date and read it live"
   ],
   "light": "IN"
+ },
+ "U57:cores_ions": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C180",
+   "3 controlled": "darkmirror.sidm_control + ionization_control (C180/D1)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "1 sourced",
+   "7 lit"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live",
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
  },
  "U42:nu_CP": {
   "gate": "OPEN",
