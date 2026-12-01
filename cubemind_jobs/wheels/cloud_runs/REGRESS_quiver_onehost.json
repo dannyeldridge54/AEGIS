@@ -1,9 +1,10 @@
 {
- "reg": "435a56359ca7",
- "field": "5fad11dcbff7",
+ "reg": "c93c4d9bd4ea",
+ "field": "548cacb802c8",
+ "helpers": "da66db8a849c",
  "units": {
   "U1": {
-   "version": "20861741578b",
+   "version": "72ae5efa70cf",
    "out": {
     "E_32": 8.89274510039729,
     "P": 7.298308147307765
@@ -35,14 +36,14 @@
    }
   },
   "U32": {
-   "version": "eecdffc61c86",
+   "version": "a50df77f84ed",
    "out": {
-    "BR_KL_mue": 3.561637191084185e-51,
-    "reach_factor": 1.3196178464683231e+39,
+    "BR_KL_mue": 4.684315722730845e-48,
+    "reach_factor": 1.003348253661265e+36,
     "z_alpha_dot": -0.9090909090909092,
     "z_EP": 0.5555555555555555,
     "monopole_flux": 0.0,
-    "GW_peak_Hz_beta100": 1889511720.8630958,
+    "GW_peak_Hz_beta100": 313762090.53027695,
     "light_KL_mue": 0.0,
     "light_alpha_drift": 0.0,
     "light_EP": 0.0,
@@ -78,11 +79,11 @@
    }
   },
   "U36": {
-   "version": "8bd2aa30872f",
+   "version": "bffa255f9a19",
    "out": {
     "beta_pred_deg": 0.0,
     "z_birefringence": -4.859649122807018,
-    "Gmu": 2.2117363770039582e-05,
+    "Gmu": 6.098669804966813e-07,
     "room_shift_O3": -0.25,
     "flux_margin": 73.96,
     "light_birefringence": 1.0,
@@ -90,18 +91,20 @@
     "light_G3_room": 0.0,
     "light_W0_explicit": 1.0,
     "light_O3_poles": 1.0,
-    "light_matter_asymmetry": 0.0
+    "light_matter_asymmetry": 2.0,
+    "AD_tuning_P": 0.0,
+    "light_asymmetry_tuning": 2.0
    }
   },
   "U37": {
-   "version": "ad70969fac32",
+   "version": "8192a8dc542c",
    "out": {
     "ns_fibre": 0.97,
     "ns_leading_order": 0.9628418549346017,
     "r_fibre": 0.00540000000000001,
     "W0_needed": 743.4979257560992,
     "M_inf": 8764960844097767.0,
-    "M_s_over_Minf": 1.3065188071844545,
+    "M_s_over_Minf": 0.21695344238037684,
     "light_fibre_ns": 1.0,
     "light_fibre_r": 1.0,
     "light_fibre_W0": 1.0,
@@ -110,39 +113,44 @@
    }
   },
   "U38": {
-   "version": "60b6069b562c",
+   "version": "f251e71783ef",
    "out": {
     "M_half": 825492445.488083,
     "m0_sq": 1.448970440645182e+20,
     "m_stop": 12164025405.412828,
-    "Q_cross": 1410680345.9933572,
+    "Q_cross": 234249943.80382574,
     "log10_MS_soft": 10.085077318527263,
     "light_soft_scale": 0.0,
     "light_no_tachyon": 0.0,
-    "light_radiative_EWSB": 1.0
+    "Q_cross_over_soft": 0.019257600670546746
    }
   },
   "U39": {
-   "version": "4da9f44d091a",
+   "version": "e25797ca87df",
    "out": {
     "H_inf": 5744214257988.154,
     "r_used": 0.000537,
     "m32_min": 5744214257988.154,
     "m_stop_min": 3890450966.906245,
-    "r_max_for_Higgs": 0.018932080974690246,
+    "r_max_for_Higgs": 0.01824640213097036,
     "light_susy_inflation": 0.0,
-    "light_r_prediction": 0.0
+    "light_r_prediction": 0.0,
+    "H_barrier": 146123521702.93417,
+    "q_barrier": 39.31067490739795,
+    "r_max_LVS": 3.474987810479778e-07,
+    "litebird_sees": 0.0,
+    "light_lvs_barrier": 2.0
    }
   },
   "U40": {
-   "version": "bc23dc13341a",
+   "version": "e4469aa0cfaa",
    "out": {
-    "M_R_PSvev": 1.1451586187049064e+16,
-    "m_nu_PSvev_eV": 0.0026014527169774303,
-    "r_max_monopole": 237.1383572728644,
+    "M_R_PSvev": 1901588427456224.0,
+    "m_nu_PSvev_eV": 0.015666250156902473,
+    "r_max_monopole": 6.538882997703943,
     "mu_S": 175528007380.91064,
-    "m3_inverse_eV": 3.987463432996891e-08,
-    "sum_mnu_eV": 0.00860003987463433,
+    "m3_inverse_eV": 1.4460887716121073e-06,
+    "sum_mnu_eV": 0.008661700126615999,
     "light_nu_PSvev": 0.0,
     "light_nu_inverse": 1.0,
     "light_nu_osc_scale": 2.0,
@@ -207,13 +215,13 @@
    }
   },
   "U48": {
-   "version": "ad1ce2e416e6",
+   "version": "99ee6e16233f",
    "out": {
     "light_dark_amount": 0.0,
     "light_gravity_omega_m": 0.0,
     "light_lensing_S8_DES": 2.0,
     "light_lensing_S8_Planck": 0.0,
-    "light_extra_radiation": 0.0,
+    "light_extra_radiation": 2.0,
     "light_dark_condensation": 0.0,
     "light_self_interaction": 0.0,
     "light_lace_photon_eps": 0.0,
@@ -222,10 +230,10 @@
    }
   },
   "U49": {
-   "version": "ddcc8b7a68e9",
+   "version": "ba51925b3891",
    "out": {
     "chi2_CC_thread": 14.745494286273347,
-    "chi2_CC_LCDM": 14.745494289274427,
+    "chi2_CC_LCDM": 14.74549428927443,
     "chi2_CC_thread_Planck_h": 15.08246001103391,
     "h_CC_thread": 0.688,
     "h_CC_LCDM": 0.688,
@@ -233,19 +241,115 @@
    }
   },
   "U50": {
-   "version": "7f30c964d2c4",
+   "version": "b649ea92a391",
    "out": {
-    "chi2_sound_thread": 24.040615017941974,
-    "chi2_sound_LCDM": 24.040614438590364,
-    "h_sound_thread": 0.6782755041636229,
-    "h_sound_LCDM": 0.6782755063188922,
+    "chi2_sound_thread": 24.04060446008553,
+    "chi2_sound_LCDM": 24.040603880735283,
+    "h_sound_thread": 0.6782754300014795,
+    "h_sound_LCDM": 0.678275432156745,
     "light_sound": 1.0
+   }
+  },
+  "U58": {
+   "version": "ab68e17e8bc4",
+   "out": {
+    "beta_drift": -0.0005106847095885508,
+    "sigma_drift": 0.00014008175190571831,
+    "beta_drift_LCDM": -0.0005106846853854785,
+    "sigma_drift_LCDM": 0.0001400817516989511,
+    "light_drift": 2.0
+   }
+  },
+  "U59": {
+   "version": "57fd710a30ec",
+   "out": {
+    "dNeff_coupled": 0.15433334193974646,
+    "H0_coupled": 69.51926982184524,
+    "beta_coupled": -3.5416183129491487e-06,
+    "sigma_coupled": 0.00014050481513714746,
+    "light_coupled": 2.0
+   }
+  },
+  "U60": {
+   "version": "3ed9c921d4bc",
+   "out": {
+    "m_taub": 175528007380.91064,
+    "T_d_moduli": 4639309.2020907635,
+    "dN_axion": 1.4289617813614768,
+    "dark_split": 1.0,
+    "light_moduli_axionDR": 2.0,
+    "light_moduli_split": 2.0,
+    "light_moduli_last": 0.0,
+    "z_needed": 4.076252527382701,
+    "zD_ratio_needed": 0.0818535277187245
+   }
+  },
+  "U61": {
+   "version": "de1852ce0587",
+   "out": {
+    "T_d_vs_mu_era": 9879278539375.56,
+    "light_FIRAS": 0.0,
+    "B_today_G": 0.0,
+    "light_IGMF": 2.0,
+    "axion_energy_nW": 322.82839485165454,
+    "FIRAS_mu_limit": 9e-05,
+    "FIRAS_y_limit": 1.5e-05,
+    "COB_excess_room_nW": 7.05
+   }
+  },
+  "U62": {
+   "version": "736c28153e42",
+   "out": {
+    "desi_sigma_DESY5": 4.31381203261046,
+    "desi_sigma_PantheonP": 2.95003370526611,
+    "desi_sigma_Union3": 3.896849021412221,
+    "light_desi_dark_energy": 2.0
+   }
+  },
+  "U65": {
+   "version": "e2407a1f5663",
+   "out": {
+    "blowup_As_ratio": 6738.0942285883475,
+    "blowup_ns": 0.9644785224904149,
+    "blowup_r": 7.801207853622482e-11,
+    "light_blowup_cobe": 2.0,
+    "light_blowup_ns": 1.0
+   }
+  },
+  "U64": {
+   "version": "95753218f673",
+   "out": {
+    "portal_kinetic_ratio": 4.498378505847664e-16,
+    "eps_max": 4.7148947482533806e-05,
+    "portal_contact_ratio": 0.0,
+    "lam_max_contact": 2.44950822958018e+157,
+    "portal_mixing_ratio": 0.0,
+    "lam_max_mixing": 1e+30,
+    "higgs_mixing_angle": 7.897625374671032e-14,
+    "light_portal_kinetic": 0.0,
+    "light_portal_higgs": 0.0
+   }
+  },
+  "U63": {
+   "version": "3611731e3691",
+   "out": {
+    "dphi_MP": 9.179693214383669e-05,
+    "phidot_per_yr": 1.096580405229801e-14,
+    "phantom": 1.0,
+    "zeta_max_clock": 0.0002918162667086326,
+    "zeta_max_EP": 2.3237900077244503e-06,
+    "c_birefringence": 90692.94477343961,
+    "dphi_nonphantom_MP": 7.624566450036466e-05,
+    "c_birefringence_nonphantom": 109190.91796035624,
+    "dilaton_verdict": 2.0,
+    "light_scalar_axion": 2.0,
+    "light_scalar_dark_energy": 2.0
    }
   },
   "U51": {
    "version": "c579ff383081",
    "out": {
-    "chi2_growth": 10.575756622948383,
+    "chi2_growth": 10.575755437897701,
     "pull_G_drift": -0.9342105263157894,
     "light_growth": 0.0,
     "light_G_drift": 0.0
@@ -264,8 +368,8 @@
   "U54": {
    "version": "b664119e0b4e",
    "out": {
-    "m_bb_lo_eV": 0.0014648692068311374,
-    "m_bb_hi_eV": 0.0036747829677189615,
+    "m_bb_lo_eV": 0.0014659056752520825,
+    "m_bb_hi_eV": 0.0036771764002640137,
     "soft_scale_GeV": 12037318807.131353,
     "light_0vbb": 0.0,
     "light_LHC_wino": 0.0,
@@ -280,17 +384,50 @@
     "light_knob_lepton": 1.0
    }
   },
+  "U56": {
+   "version": "12fa7039bcd9",
+   "out": {
+    "dnp_MeV": 1.4743636556052406,
+    "dnpD_MeV": 121075615.91974166,
+    "dark_neutron_fraction": 0.9903823513176457,
+    "m_pD_MeV": 445412096.49292624,
+    "alphaEM_inv_MZ": 84.95610601717459,
+    "light_np": 0.0,
+    "dark_neutron_lifetime_s": 7.01663414295064e-07,
+    "dark_proton_stable": 1.0,
+    "leak_allowed": 0.0,
+    "light_alpha_MZ": 2.0
+   }
+  },
+  "U57": {
+   "version": "531146408a63",
+   "out": {
+    "sidm_dwarf": 1.7073134045581677e-12,
+    "sidm_cluster": 9.181866522929457e-15,
+    "dark_R": 17.813421493536296,
+    "dark_H_GeV": 470415.6558026864,
+    "light_cores": 2.0,
+    "light_cluster": 0.0,
+    "plasma_orders": 14.760279479511077,
+    "plasma_freq_eV": 2.546559180797626e-17,
+    "light_plasma": 2.0,
+    "dark_ionized": 0.9897416515741488,
+    "sidm_dwarf_ions": 2.272704332535147e-06,
+    "sidm_cluster_ions": 1.84089147544984e-12,
+    "light_cores_ions": 2.0
+   }
+  },
   "U53": {
    "version": "6dcd4c8d32c4",
    "out": {
-    "sin2w_dev": 0.48057768493295133,
+    "sin2w_dev": 0.5058909067468877,
     "light_sin2w": 2.0,
-    "light_a2_a3_meet": 0.0,
+    "light_a2_a3_meet": 1.0,
     "light_hypercharge_D7": 2.0
    }
   },
   "U42": {
-   "version": "fd8f58ad2d87",
+   "version": "eee47a02b7eb",
    "out": {
     "chi2_f": 181.3494235750825,
     "k_f": 11.0,
@@ -307,11 +444,11 @@
    }
   },
   "U41": {
-   "version": "585472a1c632",
+   "version": "23b124c2eeee",
    "out": {
-    "theta_needed": 0.004288726715168905,
+    "theta_needed": 0.012223118626691256,
     "Omega_axion": 0.11999999999999998,
-    "beta_iso": 0.9999984848865302,
+    "beta_iso": 0.9999996606446219,
     "light_flavour_hierarchy": 2.0,
     "light_nu_ordering": 2.0,
     "light_axion_DM": 2.0,
@@ -321,17 +458,17 @@
   "U29": {
    "version": "3b8914fdfece",
    "out": {
-    "c_H_min": 0.8814404222322392,
+    "c_H_min": 0.7025184390307687,
     "N_roll": Infinity,
     "light_breaking_during_inflation": 1.0
    }
   },
   "U28": {
-   "version": "a6b5a899196d",
+   "version": "9b8bf941048b",
    "out": {
-    "M_PS_over_H": 1993.5861847639105,
+    "M_PS_over_H": 331.04413276572893,
     "c_A_needed": 0.0,
-    "Omega_monopole": 6.032182209081183e+20,
+    "Omega_monopole": 4.586463801960595e+17,
     "light_PS_scale": 2.0,
     "light_monopoles": 0.0
    }
@@ -352,7 +489,7 @@
    }
   },
   "U4": {
-   "version": "32426dd3777b",
+   "version": "a4b6c563ca34",
    "out": {
     "alpha_s": 0.11750000000000001,
     "light_alpha_s": 0.0,
@@ -380,7 +517,8 @@
     "light_Yp": 0.0,
     "light_DH": 0.0,
     "pull_running_ACT": -1.4024654000595314,
-    "pull_theta12_JUNO": 2.2764720722194887
+    "pull_theta12_JUNO": 2.2764720722194887,
+    "u4_wall": 0.0
    }
   },
   "U5": {
@@ -398,9 +536,11 @@
    }
   },
   "U6": {
-   "version": "195769c7223c",
+   "version": "46d4939ea1d6",
    "out": {
-    "eps_allowed": 0.05122796940137464,
+    "eps_allowed": 0.029936409415664667,
+    "mu_U6": 0.01063396033384569,
+    "mu_in_S1_range": 0.0,
     "light_centring": 0.0
    }
   },
@@ -424,8 +564,10 @@
    }
   },
   "U9w": {
-   "version": "f65c49b600f7",
+   "version": "56e50a4a03eb",
    "out": {
+    "W0_window": 7.244416774916292,
+    "M_KK": 318594850945263.5,
     "light_window": 0.0
    }
   },
@@ -467,10 +609,10 @@
    }
   },
   "U12h": {
-   "version": "e1df839928a0",
+   "version": "df7a8189804f",
    "out": {
-    "tanb_Higgs": 1.1456392677490805,
-    "mu_needed": 0.9316424254720759,
+    "tanb_Higgs": 1.1456392676393063,
+    "mu_needed": 0.7901401981746685,
     "light_higgs_tanb": 0.0
    }
   },
@@ -490,10 +632,10 @@
    }
   },
   "U12t": {
-   "version": "41c2c7e4cd77",
+   "version": "1bd396c96718",
    "out": {
-    "tanb": 1.120343282036135,
-    "mA": 23864839386.42517,
+    "tanb": 1.1021527584371675,
+    "mA": 24040291460.564526,
     "mu_h": 13118270036.01175,
     "light_ewsb": 0.0
    }
@@ -507,11 +649,11 @@
    }
   },
   "U13w": {
-   "version": "606689369e09",
+   "version": "85a4519c9c43",
    "out": {
-    "m_wino2": 742201302.50266,
+    "m_wino2": 741744489.7069746,
     "A": 32205997.001838136,
-    "T": -59806876.17514332,
+    "T": -60263688.97082867,
     "D": 769802181.6759652,
     "A_tree": 0.0,
     "light_wino": 0.0
@@ -524,13 +666,13 @@
    }
   },
   "U23": {
-   "version": "2fc9cf72eeb1",
+   "version": "3b298338ec03",
    "out": {
     "m_gluino": 769802181.6759652,
-    "tau_p_yr": 1.0907670499738353e+35,
-    "tau_p_lo": 1.0907670499738353e+34,
-    "tau_p_hi": 1.0907670499738352e+36,
-    "M_V": 1.1451586187049064e+16,
+    "tau_p_yr": 8.163578834415e+31,
+    "tau_p_lo": 8.163578834415001e+30,
+    "tau_p_hi": 8.163578834415e+32,
+    "M_V": 1901588427456224.0,
     "m_LSP": 769802181.6759652,
     "lambda_RPV_min": 6.555778895771226e-16,
     "lam_prime_lam_dprime_max": 1.4489704406451819e-11,
@@ -539,7 +681,7 @@
    }
   },
   "U24": {
-   "version": "ac995dbf0627",
+   "version": "895503662b33",
    "out": {
     "g_dec": 106.75,
     "dN_dark": 0.3703468376038558,
@@ -552,9 +694,9 @@
    }
   },
   "U25": {
-   "version": "1cd8c4268dbd",
+   "version": "a1620a3f929a",
    "out": {
-    "sin2w_Ms": 0.40477667444704357,
+    "sin2w_Ms": 0.39305310883727324,
     "sin2w_Z3": 0.21428571428571427,
     "light_visible": 0.0
    }
@@ -577,22 +719,22 @@
    }
   },
   "U16": {
-   "version": "c01c0b036cff",
+   "version": "6faa6278d293",
    "out": {
-    "eps": 0.1658604933338329,
+    "eps": 0.1665162750939148,
     "light_pattern": 0.0
    }
   },
   "U22": {
-   "version": "57948a2430ea",
+   "version": "ea0a1c0621af",
    "out": {
     "Lambda_hid": 3712407847457918.0,
     "m_glueball": 2.3982154694578148e+16,
-    "M_s": 1.1451586187049064e+16,
-    "M_KK": 1918615164917817.0,
+    "M_s": 1901588427456224.0,
+    "M_KK": 318594850945263.5,
     "light_hidden_cosmo": 0.0,
     "V_clean": 3814186.837088467,
-    "light_hidden_EFT": 1.0
+    "light_hidden_EFT": 2.0
    }
   },
   "U17": {
@@ -602,7 +744,7 @@
    }
   },
   "U18": {
-   "version": "4a9139d1c2b2",
+   "version": "44ded0d86eea",
    "out": {
     "dchi2_PantheonP": 10.73396605112987,
     "rho_PantheonP": -0.55,
@@ -624,10 +766,64 @@
    }
   },
   "U20": {
-   "version": "ff3714601739",
+   "version": "fb4ecd70d40d",
    "out": {
-    "m_p": 916.0569919556523,
+    "m_p": 916.0570792682616,
     "light_mp": 0.0
+   }
+  },
+  "POST_thread": {
+   "version": "9ccffeb2f92b",
+   "out": {
+    "cand_w0": -0.9999999876810697,
+    "cand_wa_eff": -1.8635462062377428e-08,
+    "cand_viable": 1.0,
+    "cand_E_z0.5": 1.3053481257456223,
+    "cand_E_z1.0": 1.753479207100694,
+    "cand_E_z2.0": 2.951028375188691,
+    "cand_E_z1100.0": 22912.27878602478,
+    "cand_VL": 2.1113749216027506,
+    "cand_H20": 1.0000000000000924,
+    "cand_Ophi0": 0.7037212487671946,
+    "amp02_w0": -0.47462931547652204,
+    "amp02_wa_eff": -0.9877126719473283,
+    "amp02_viable": 1.0,
+    "amp02_E_z0.5": 1.382826296273583,
+    "amp02_E_z1.0": 1.8233647142930707,
+    "amp02_E_z2.0": 2.9966081021444095,
+    "amp02_E_z1100.0": 22912.278792134563,
+    "amp02_VL": 3.6888723569815998,
+    "amp02_H20": 0.9999999999998894,
+    "amp02_Ophi0": 0.7037212487671344
+   }
+  },
+  "POST_sound": {
+   "version": "e38ae7946e81",
+   "out": {
+    "chi2_h068": 27.081833363490897,
+    "chi2_drift_h068_b1e3": 710.342557622158,
+    "fit_h_chi2": 24.04060446008553,
+    "fit_h_h": 0.6782754300014795,
+    "fit_drift_beta": -0.0005106847001902567,
+    "fit_drift_sigma": 0.00014008175181053022,
+    "fit_drift_h": 0.689650033752646,
+    "fit_drift_chi2": 10.700988898626052,
+    "fit_drift_chi2_nodrift": 24.04060446008553,
+    "u50_chi2_sound_thread": 24.04060446008553,
+    "u50_chi2_sound_LCDM": 24.040603880735283,
+    "u50_h_sound_thread": 0.6782754300014795,
+    "u50_h_sound_LCDM": 0.678275432156745,
+    "u50_light_sound": 1.0,
+    "u58_beta_drift": -0.0005106847095885508,
+    "u58_sigma_drift": 0.00014008175190571831,
+    "u58_beta_drift_LCDM": -0.0005106846853854785,
+    "u58_sigma_drift_LCDM": 0.0001400817516989511,
+    "u58_light_drift": 2.0,
+    "u59_dNeff_coupled": 0.15433334193974646,
+    "u59_H0_coupled": 69.51926982184524,
+    "u59_beta_coupled": -3.5416183129491487e-06,
+    "u59_sigma_coupled": 0.00014050481513714746,
+    "u59_light_coupled": 2.0
    }
   }
  }

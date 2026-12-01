@@ -17,6 +17,12 @@ def dmax(mu):   # verbatim D2616 inner loop
         if K.WINDOWS_DNEFF[0] <= o['dN'] <= K.WINDOWS_DNEFF[1] and o['D'] <= 1e3: dm = float(d)
         else: break
     return dm
+if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] == 'densify':   # C247 D1: log-midpoints between neighbouring rows with mu < 0.1, same dmax loop
+    T = json.load(open('/home/claude/wheels/cloud_runs/C247_u6_table.json')); rows = T['rows']; mids = []
+    for a_, b_ in zip(rows, rows[1:]):
+        if b_['mu'] < 0.1: mu = math.sqrt(a_['mu']*b_['mu']); mids.append(dict(mu=mu, delta_max=dmax(mu))); print(mids[-1], flush=True)
+    T['rows'] = sorted(rows + mids, key=lambda r: r['mu']); T['densified_D1'] = len(mids)
+    json.dump(T, open('/home/claude/wheels/cloud_runs/C247_u6_table.json', 'w'), indent=1); print('densified', len(mids)); sys.exit(0)
 if __name__ == '__main__':
     mus = [float(x) for x in np.logspace(-3, 0, 20)]; rows = []
     for mu in mus: rows.append(dict(mu=mu, delta_max=dmax(mu))); print(rows[-1], flush=True)

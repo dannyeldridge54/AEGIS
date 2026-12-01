@@ -401,11 +401,11 @@ def u36(Vol, M_PS, beta_c_gamma, beta_dtheta, beta_calibrated, strings_scale, ro
 def u37(Vol, fibre_present, N_e_fibre, C_loop, thread_on_visible, gs_m=0.38):
     """C105 (locked) fibre inflation on the fold's own D^2 = 0 divisor (Cicoli-Burgess-Quevedo 0808.0691): V = V0(3 - 4 e^{-phi/sqrt3}).
     eta ~ -4/(3 N), epsilon = (3/2) eta^2 -> n_s = 1 + 2 eta - 6 eps, r = 16 eps; V0 = 24 pi^2 eps A_s M_P^4 fixes W0 = sqrt(V0 Vol^(10/3)/C) at the given volume."""
-    R = __import__('regcache').load(); ns_d, s_ns = R['n_s'][:2]; r95 = R['r_95'][0]
+    R = __import__('regcache').load(); ns_d, s_ns = R['n_s'][:2]; r95 = R['r_95'][0]; nsB, NeB, As = R['fibre_ns_benchmark'][0], R['fibre_Ne_benchmark'][0], R['A_s'][0]   # C251: benchmark (0808.0691) and A_s (Planck 2018) from the registry
     # locked benchmark (0808.0691, N_e ~ 58): n_s ~ 0.970, r ~ 6(n_s - 1)^2 ~ 0.0054; leading-order plateau check (eta = -1/N, eps = 3/(2N^2)) kept as a diagnostic
     eta0 = -1.0/N_e_fibre; eps0 = 1.5/N_e_fibre**2; ns_lo = 1 + 2*eta0 - 6*eps0
-    ns = 0.970 + (ns_lo - (1 - 2/58 - 9/58**2)); r = 6*(ns - 1)**2; eps = r/16   # C105 dev 1: benchmark 0.970 at N_e = 58, N-dependence from the leading-order plateau
-    As = 2.1e-9; V0 = 24*math.pi**2*eps*As; W0 = math.sqrt(V0*Vol**(10/3)/C_loop); Minf = V0**0.25*2.435e18; Ms = __import__('scales').MS(Vol, gs_m)
+    ns = nsB + (ns_lo - (1 - 2/NeB - 9/NeB**2)); r = 6*(ns - 1)**2; eps = r/16   # C105 dev 1: benchmark 0.970 at N_e = 58, N-dependence from the leading-order plateau
+    V0 = 24*math.pi**2*eps*As; W0 = math.sqrt(V0*Vol**(10/3)/C_loop); Minf = V0**0.25*2.435e18; Ms = __import__('scales').MS(Vol, gs_m)
     on = fibre_present >= 0.5
     return dict(ns_fibre=ns, ns_leading_order=ns_lo, r_fibre=r, W0_needed=W0, M_inf=Minf, M_s_over_Minf=Ms/Minf,
                 light_fibre_ns=gl((ns - ns_d)/s_ns) if on else L['EDGE'], light_fibre_r=(L['IN'] if r < r95 else L['OUT']) if on else L['EDGE'],
