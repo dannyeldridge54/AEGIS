@@ -42,16 +42,6 @@
    "status": "contained"
   },
   {
-   "lens": "U38:radiative_EWSB",
-   "light": "EDGE",
-   "contained_by": [],
-   "via_knob": [
-    "knob_EWSB"
-   ],
-   "kind": "derivation - the sign of the soft terms for radiative EWSB (G44)",
-   "status": "held by a knob"
-  },
-  {
    "lens": "U40:nu_inverse",
    "light": "EDGE",
    "contained_by": [],
@@ -436,7 +426,7 @@
    "status": "open",
    "window": [
     8006541214495.707,
-    8805503975048.441
+    8753311582040.5
    ],
    "goalpost": "G49"
   },
@@ -704,7 +694,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    1.643468906995128e-14,
+    1.87043330802528e-14,
     0.1
    ],
    "goalpost": "G65"
@@ -942,7 +932,7 @@
  "registry_unread": [],
  "registry_stale": [],
  "counts": {
-  "walls": 34,
+  "walls": 33,
   "uncontained": 1,
   "containers": {
    "open": 36,

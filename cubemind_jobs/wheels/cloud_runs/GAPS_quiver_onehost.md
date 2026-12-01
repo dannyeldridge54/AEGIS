@@ -1,6 +1,6 @@
 # Full gap table — `quiver_onehost`
 
-Counts: {'walls': 34, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 27, 'registry_unread': 0, 'registry_stale': 0}
+Counts: {'walls': 33, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 27, 'registry_unread': 0, 'registry_stale': 0}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -9,7 +9,6 @@ Counts: {'walls': 34, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 | U36:O3_poles | EDGE | **UNCONTAINED** | tool - O3-plane geometry on the host |
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
-| U38:radiative_EWSB | EDGE | knob_EWSB | derivation - the sign of the soft terms for radiative EWSB (G44) |
 | U40:nu_inverse | EDGE | knob_MN3, knob_MN2 | derivation - the heavy neutrino partners (G49) |
 | U40:nu_osc_scale | OUT | g_s, knob_MN3 | derivation - the heavy neutrino partners (G49) |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |
@@ -45,7 +44,7 @@ Counts: {'walls': 34, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 |---|---|---|---|
 | knob_tauY | open | [84.12829331005348, 88.32033498130791] | G33 |
 | knob_branch | open | [1e-06, 0.003966511941395795] | G27 |
-| knob_MN3 | open | [8006541214495.707, 8805503975048.441] | G49 |
+| knob_MN3 | open | [8006541214495.707, 8753311582040.5] | G49 |
 | knob_cpAD | open | [0.04545655195635496, 1.0] | G24 |
 | knob_eps_up | open | [0.0031743645876343156, 0.004269666712781552] | G48 |
 | knob_eps_down | open | [0.016186264530921677, 0.0217571448398673] | G48 |
@@ -79,7 +78,7 @@ Counts: {'walls': 34, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 | knob_zGM | open | [4.112158333685106, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [1.643468906995128e-14, 0.1] | G65 |
+| knob_mgD | open | [1.87043330802528e-14, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']

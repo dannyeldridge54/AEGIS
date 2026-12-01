@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-11-30 23:32",
+ "t": "2026-11-30 23:43",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1778,7 +1778,7 @@
   "[container] knob_cpAD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive cpAD_derived into [0.46291821887756873, 1.0] (open)",
+   "closes": "derive cpAD_derived into [0.46852284220984225, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2003,7 +2003,7 @@
   "[container] knob_hid": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive hid_derived into [0.001, 0.6475199261345698] (open)",
+   "closes": "derive hid_derived into [0.001, 0.6434395813351541] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2066,7 +2066,7 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [2.9054463766213634e-14, 0.1] (open)",
+   "closes": "derive mgD_derived into [1.8594856810376726e-14, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
