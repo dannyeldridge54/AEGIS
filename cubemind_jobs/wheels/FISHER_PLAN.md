@@ -102,3 +102,33 @@ Remaining ideas were marginal: a full sampler, GPU, emulators.
 21. The 10:00 self-balancing task builds on this plan: the inventory tree uses J as its weighted wiring, and the balancing is the Fisher, profile and pinch loop. It does not build a second system.
 
 **Round 7**: nothing new. The design is converged for now and reopens when a build step teaches us something.
+
+**Rounds 8–15 (08:08 CT; Danny: "keep going over the plan until you cannot find anything else")**
+22. **Observable coverage audit.** Check the 177 lights against a reference list: PDG, plus CMB lensing, Lyman-α, isocurvature, spectral distortions, neutron-star cooling and gravity tests. Missing observables are untested ground.
+23. **Global goodness of fit.** χ²/dof with its p-value, plus the expected number of EDGEs under the null (look-elsewhere), reported beside the per-light counts.
+24. **Fisher thresholds preregistered** (stiff, flat, solid) before the first run.
+25. **Geometry-engine data risk.** Locate the host polytope in the repo first. Fallback: Kreuzer–Skarke data via pip or a GitHub mirror. Report before building if neither is available.
+26. **Parallel tracks under the machine lock.** The geometry engine (agent) runs with the margin rewriter (main); heavy compute takes the lock, light work runs niced.
+27. **One source of truth: SYSTEM_MAP.json.** Every component writes to it, and the 10:00 page, the pinch, the Fisher layer and the reports all read it:
+    - dials and lights with their kinds;
+    - J edges;
+    - windows and locks;
+    - the ledger.
+
+    The schema is defined before step 2.
+28. **Never auto-bless regress drift.** A re-bless needs a written reason.
+29. **Rotate scan outputs.** Commit summaries, not every turn's raw JSON.
+30. **Kill criteria.** Each forecast gets a preregistered value that would rule the candidate out.
+
+Rounds 14–15 found nothing new. Converged.
+
+## Build order (final)
+0. SYSTEM_MAP.json schema; Fisher-threshold prereg; kill-criteria template.
+1. Geometry engine, with the physics batch in parallel (agent + main, under the lock).
+2. Margin rewriter + light kinds + residuals by registry key + coverage audit.
+3. Jacobian + Fisher + toy control + the four missing controls.
+4. LM fit + profile likelihoods + Schur centre + global goodness of fit.
+5. Leave-one-sector-out validation.
+6. Priors, nuisances, evidence, forecasts with kill criteria.
+7. Knob taxonomy in the pinch, ledger and sort.
+8. Cache + wiring + stop rules + rotation; the 10:00 page reads SYSTEM_MAP.json.
