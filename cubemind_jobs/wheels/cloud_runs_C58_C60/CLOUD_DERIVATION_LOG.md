@@ -3487,3 +3487,9 @@ The dark-ion mean free path is λ = 1/(ρ σ/m), using U57's σ/m.
 ## C333: dark-energy drift tied to the dark atoms' clumping (Danny 16:09; 2026-12-01): MISS
 - The best case, ξ = −0.125 (dark atoms feeding the vacuum as they clump), gives (−0.66, −0.53) against the data's (−0.79, −0.79). That matches C312's constant-rate result.
 - The thread itself is too soft to begin with. The knobs stay.
+
+## C333 (recorded) and C334, the neutrino/neutron poll (Danny 16:09–16:10; 2026-12-01)
+- **C333, dark-atom drift: MISS.** Best case (−0.66, −0.53), the same as the constant exchange.
+- **C334 poll.** Each of MN2, MN3, nuCP, q_up, q_down and κ was nudged by ±5%.
+  - None of them moves any of the last three EDGE lights: the LVS barrier, the NIST beam neutron lifetime (−2.62σ) and the scalar axion are unchanged.
+  - The nudges flip only their own sector's lights: ν splitting and oscillation scale, the CMB through Σm_ν, the quark masses, n–p and the CKM.
