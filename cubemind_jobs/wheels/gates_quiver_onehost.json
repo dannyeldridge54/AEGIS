@@ -202,22 +202,18 @@
   "light": "OUT"
  },
  "U38:soft_scale": {
-  "gate": "OPEN",
+  "gate": "CLOSED",
   "checks": {
    "1 sourced": "internal check",
    "2 locked": "C144 retro",
    "3 controlled": "c_mh (Higgs RG engine)",
-   "4 derived": null,
+   "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
    "7 lit": "IN"
   },
-  "open_slits": [
-   "4 derived"
-  ],
-  "cups": [
-   "derive ['W0']"
-  ],
+  "open_slits": [],
+  "cups": [],
   "light": "IN"
  },
  "U38:no_tachyon": {
@@ -251,22 +247,18 @@
   "light": "IN"
  },
  "U39:r_prediction": {
-  "gate": "OPEN",
+  "gate": "CLOSED",
   "checks": {
    "1 sourced": "internal check",
    "2 locked": "C108",
    "3 controlled": "c_field + c_lvs_barrier (C206)",
-   "4 derived": null,
+   "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
    "7 lit": "IN"
   },
-  "open_slits": [
-   "4 derived"
-  ],
-  "cups": [
-   "derive ['W0']"
-  ],
+  "open_slits": [],
+  "cups": [],
   "light": "IN"
  },
  "U39:lvs_barrier": {
@@ -1344,22 +1336,18 @@
   "light": "OUT"
  },
  "U53:a2_a3_meet": {
-  "gate": "OPEN",
+  "gate": "CLOSED",
   "checks": {
    "1 sourced": "registry: sin2w_MZ, alpha2_inv_MZ",
    "2 locked": "C148 (rule fixed after the dP3 computation)",
    "3 controlled": "AIQU k_Y control (11/3, 3/14)",
-   "4 derived": null,
+   "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
    "7 lit": "IN"
   },
-  "open_slits": [
-   "4 derived"
-  ],
-  "cups": [
-   "derive ['W0']"
-  ],
+  "open_slits": [],
+  "cups": [],
   "light": "IN"
  },
  "U53:hypercharge_D7": {
@@ -1368,17 +1356,15 @@
    "1 sourced": "registry: sin2w_MZ, alpha2_inv_MZ",
    "2 locked": "C148 (rule fixed after the dP3 computation)",
    "3 controlled": "AIQU k_Y control (11/3, 3/14)",
-   "4 derived": null,
+   "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
    "7 lit": null
   },
   "open_slits": [
-   "4 derived",
    "7 lit"
   ],
   "cups": [
-   "derive ['W0']",
    "it is OUT: the physics gap behind it"
   ],
   "light": "OUT"
@@ -1631,22 +1617,18 @@
   "light": "IN"
  },
  "U4:n_s": {
-  "gate": "OPEN",
+  "gate": "CLOSED",
   "checks": {
    "1 sourced": "registry: running, theta12",
    "2 locked": "board v2 (pre-C58)",
    "3 controlled": "board E21 (0811.2936) + seam",
-   "4 derived": null,
+   "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "2/3 sigma",
    "7 lit": "IN"
   },
-  "open_slits": [
-   "4 derived"
-  ],
-  "cups": [
-   "derive ['W0']"
-  ],
+  "open_slits": [],
+  "cups": [],
   "light": "IN"
  },
  "U4:r": {
@@ -1665,22 +1647,18 @@
   "light": "IN"
  },
  "U4:running": {
-  "gate": "OPEN",
+  "gate": "CLOSED",
   "checks": {
    "1 sourced": "registry: running, theta12",
    "2 locked": "board v2 (pre-C58)",
    "3 controlled": "board E21 (0811.2936) + seam",
-   "4 derived": null,
+   "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "2/3 sigma",
    "7 lit": "IN"
   },
-  "open_slits": [
-   "4 derived"
-  ],
-  "cups": [
-   "derive ['W0']"
-  ],
+  "open_slits": [],
+  "cups": [],
   "light": "IN"
  },
  "U4:dNeff": {
@@ -1838,22 +1816,18 @@
   "light": "IN"
  },
  "U13:stability": {
-  "gate": "OPEN",
+  "gate": "CLOSED",
   "checks": {
    "1 sourced": "internal check",
    "2 locked": "C144 retro",
    "3 controlled": "c_mh (Higgs RG engine)",
-   "4 derived": null,
+   "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "one-sided bound (documented)",
    "7 lit": "IN"
   },
-  "open_slits": [
-   "4 derived"
-  ],
-  "cups": [
-   "derive ['W0']"
-  ],
+  "open_slits": [],
+  "cups": [],
   "light": "IN"
  },
  "U13w0:wino0": {

@@ -534,8 +534,9 @@ def u57(dD_e=1.0, dD_a=1.0, dD_p=1.0, dD_h=0.0, knob_mgD=0.0, xi_D=0.0):
         wp = math.sqrt(4*math.pi*(dD_a/137.035999)*(10.0/a['mH_GeV']*(1.973269804e-14)**3)/(dD_e*0.51099895e-3))*1e9   # eV, dark plasma frequency at 10 GeV/cm3
         screened = knob_mgD > wp   # C182 D1: a dark photon heavier than the plasma frequency screens the collective (Weibel) modes
         if X >= 0.01: out.update(plasma_orders=math.log10(ratio), plasma_freq_eV=wp, light_plasma=L['IN'] if (screened or ratio <= 1) else (L['OUT'] if ratio > 1e6 else L['EDGE']))
-        out.update(dark_ionized=X, sidm_dwarf_ions=s30, sidm_cluster_ions=s1k,
-                   light_cores_ions=L['IN'] if (0.5 <= s30 <= 10 and s1k < 0.5) else (L['EDGE'] if (0.2 <= s30 <= 30 and s1k < 1) else L['OUT']))
+        out.update(dark_ionized=X, sidm_dwarf_ions=s30, sidm_cluster_ions=s1k)   # C268: one observable, one light - with ions modelled, cores and clusters are scored on the full mixture
+        out['light_cores'] = L['IN'] if 0.5 <= s30 <= 10 else (L['EDGE'] if 0.2 <= s30 <= 30 else L['OUT'])
+        out['light_cluster'] = L['IN'] if s1k < 0.5 else (L['EDGE'] if s1k < 1 else L['OUT'])
     return out
 
 def u61(m32, Vol, T_rh, knob_zGM=0.0, knob_B=0.0):
@@ -688,7 +689,7 @@ rows = [
  ('U54 direct searches and bounds', E('U54', ['mnu1_pred_eV', 'm32', 'Vol', 'seq_power', 'ps_restored'], ['m_bb_lo_eV', 'm_bb_hi_eV', 'soft_scale_GeV', 'light_0vbb', 'light_LHC_wino', 'light_nHz_GW'], u54), 'OPEN'),
  ('U55 flavour knobs', E('U55', ['Vol', 'knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton'], ['light_knob_up', 'light_knob_down', 'light_knob_lepton'], u55), 'OPEN'),
  ('U56 everyday nucleons and their dark twins', E('U56', ['Vol', 'alphaEM_inv_MZ', 'dD_e', 'dD_a', 'LamD_ratio', 'dD_p', 'knob_q_up', 'knob_q_down'], ['dnp_MeV', 'dnpD_MeV', 'dark_neutron_fraction', 'm_pD_MeV', 'alphaEM_inv_MZ', 'leak_allowed', 'dark_neutron_lifetime_s', 'dark_proton_stable', 'light_np', 'light_alpha_MZ'], u56), 'OPEN'),
- ('U57 dark atoms vs galaxy cores and clusters', E('U57', ['dD_e', 'dD_a', 'dD_p', 'dD_h', 'knob_mgD', 'xi_D'], ['sidm_dwarf', 'sidm_cluster', 'dark_R', 'dark_H_GeV', 'dark_ionized', 'sidm_dwarf_ions', 'sidm_cluster_ions', 'plasma_orders', 'plasma_freq_eV', 'light_cores', 'light_cluster', 'light_cores_ions', 'light_plasma'], u57), 'OPEN'),
+ ('U57 dark atoms vs galaxy cores and clusters', E('U57', ['dD_e', 'dD_a', 'dD_p', 'dD_h', 'knob_mgD', 'xi_D'], ['sidm_dwarf', 'sidm_cluster', 'dark_R', 'dark_H_GeV', 'dark_ionized', 'sidm_dwarf_ions', 'sidm_cluster_ions', 'plasma_orders', 'plasma_freq_eV', 'light_cores', 'light_cluster', 'light_plasma'], u57), 'OPEN'),
  ('U53 weak mixing at the dP point', E('U53', ['sin2w_pred', 'a23_split', 'hyperD7_dev'], ['sin2w_dev', 'light_sin2w', 'light_a2_a3_meet', 'light_hypercharge_D7'], u53), 'OPEN'),
  ('U42 fermion wheel', E('U42', ['fermion_model', 'Vol', 'knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd', 'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'nu_m2_knob', 'nu_m3_knob', 'knob_nuCP'], ['chi2_f', 'k_f', 'delta_CP_nu', 'light_nu_CP', 'light_fcontrol', 'light_up_masses', 'light_down_masses', 'light_lepton_masses', 'light_b_tau', 'light_CKM', 'light_nu_split', 'light_PMNS'], u42), 'OPEN'),
  ('U41 quiver flavour, axion DM, leptogenesis', E('U41', ['M_s_in', 'H_INF', 'theta_a', 'T_rh', 'M_PS', 'quiver_flavour_corr', 'knob_M1'], ['theta_needed', 'Omega_axion', 'beta_iso', 'light_flavour_hierarchy', 'light_nu_ordering', 'light_axion_DM', 'light_leptogenesis'], u41), 'CONDITIONAL'),

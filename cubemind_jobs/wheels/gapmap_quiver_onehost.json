@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 07:14",
+ "t": "2026-12-01 07:21",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1595,24 +1595,6 @@
    "note": "",
    "prepared": []
   },
-  "[gate] U38:soft_scale": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['W0']",
-   "goalpost": null,
-   "status": "open",
-   "note": "closed by the wheel 2026-12-01 06:53",
-   "prepared": []
-  },
-  "[gate] U39:r_prediction": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['W0']",
-   "goalpost": null,
-   "status": "open",
-   "note": "closed by the wheel 2026-12-01 06:53",
-   "prepared": []
-  },
   "[gate] U39:lvs_barrier": {
    "source": "referee gate",
    "kind": "gate",
@@ -1847,19 +1829,10 @@
    "note": "",
    "prepared": []
   },
-  "[gate] U53:a2_a3_meet": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['W0']",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U53:hypercharge_D7": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['W0']; it is OUT: the physics gap behind it",
+   "closes": "it is OUT: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1955,24 +1928,6 @@
    "note": "",
    "prepared": []
   },
-  "[gate] U4:n_s": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['W0']",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "[gate] U4:running": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['W0']",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U6:centring": {
    "source": "referee gate",
    "kind": "gate",
@@ -1980,15 +1935,6 @@
    "goalpost": null,
    "status": "open",
    "note": "",
-   "prepared": []
-  },
-  "[gate] U13:stability": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['W0']",
-   "goalpost": null,
-   "status": "open",
-   "note": "closed by the wheel 2026-12-01 06:53",
    "prepared": []
   },
   "[gate] U22:hidden_EFT": {
@@ -2003,7 +1949,7 @@
   "[container] knob_tauY": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive tauY_derived into [78.28672396029614, 82.80532442307953] (open)",
+   "closes": "derive tauY_derived into [86.44267562730172, 90.47910484479212] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2327,10 +2273,64 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [2.48650571602656e-15, 0.1] (open)",
+   "closes": "derive mgD_derived into [2.5248305736605125e-15, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "[gate] U38:soft_scale": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['W0']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 06:53 | closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U39:r_prediction": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['W0']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 06:53 | closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U53:a2_a3_meet": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['W0']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U4:n_s": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['W0']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U4:running": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['W0']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U13:stability": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['W0']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 06:53 | closed by the wheel 2026-12-01 07:21",
    "prepared": []
   },
   "[gate] U39:susy_inflation": {

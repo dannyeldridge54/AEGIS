@@ -158,14 +158,15 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.1790579607552151,
-   0.18798170583380586
+   0.10406375011858363,
+   0.28138542138394096
   ],
   "ties": [
-   "U4:alpha_drift",
-   "U4:alpha_s",
-   "U4:dNeff",
-   "U57:cores_ions"
+   "U36:matter_asymmetry",
+   "U39:lvs_barrier",
+   "U43:muon_mu_e_gamma",
+   "U45:small_cycle_control",
+   "U56:alpha_MZ"
   ],
   "role": "?",
   "what": "chosen/assumed dial g_s: the band the whole field allows",
@@ -191,11 +192,11 @@
   "kind": "compass",
   "target": null,
   "band": [
-   1.6394542564105477,
-   1.8576672377233883
+   1.4988292564105477,
+   1.9890129838996986
   ],
   "ties": [
-   "U13:stability",
+   "U56:alpha_MZ",
    "U57:cores_ions"
   ],
   "role": "?",
@@ -206,8 +207,8 @@
   "kind": "compass",
   "target": null,
   "band": [
-   2.7411538103054935e-05,
-   0.000499840623015122
+   3.186355818487943e-06,
+   0.0005139789120913322
   ],
   "ties": [
    "U57:cores_ions"
@@ -221,7 +222,7 @@
   "target": null,
   "band": [
    1e-09,
-   3.6331940350203664e-05
+   3.733556676001788e-05
   ],
   "ties": [
    "U57:cores_ions",

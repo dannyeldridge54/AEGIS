@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 07:14",
+ "t": "2026-12-01 07:21",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1634,7 +1634,7 @@
   "[gate] U39:r_prediction": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['p']; it is EDGE: the physics gap behind it",
+   "closes": "it is EDGE: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1662,33 +1662,6 @@
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is OUT: the physics gap behind it",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "[gate] U43:muon_mu_e_gamma": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['p']",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "[gate] U43:electron_EDM": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['p']",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "[gate] U43:neutron_EDM": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['p']",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1730,37 +1703,10 @@
    "note": "",
    "prepared": []
   },
-  "[gate] U48:lensing_S8_Planck": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['p']",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U48:extra_radiation": {
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is OUT: the physics gap behind it",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "[gate] U48:dark_condensation": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['p']",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "[gate] U48:self_interaction": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['p']",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1850,7 +1796,7 @@
   "[gate] U64:portal_higgs": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "put its data in the registry with source/date and read it live; derive ['p']",
+   "closes": "put its data in the registry with source/date and read it live",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1874,15 +1820,6 @@
    "note": "",
    "prepared": []
   },
-  "[gate] U54:LHC_wino": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['p']",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U56:alpha_MZ": {
    "source": "referee gate",
    "kind": "gate",
@@ -1895,7 +1832,7 @@
   "[gate] U57:cores": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "put its data in the registry with source/date and read it live; derive ['W0', 'dark_mismatch']; it is OUT: the physics gap behind it",
+   "closes": "put its data in the registry with source/date and read it live; derive ['dark_mismatch']; it is OUT: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1904,7 +1841,7 @@
   "[gate] U57:cluster": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "put its data in the registry with source/date and read it live; derive ['p']",
+   "closes": "put its data in the registry with source/date and read it live",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2063,42 +2000,6 @@
    "note": "",
    "prepared": []
   },
-  "[gate] U12h:higgs_tanb": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['p']",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "[gate] U13w0:wino0": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['p']",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "[gate] U12t:ewsb": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['p']",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "[gate] U13w:wino": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['p']",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U24:Neff": {
    "source": "referee gate",
    "kind": "gate",
@@ -2111,7 +2012,7 @@
   "[gate] U22:hidden_EFT": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['W0']; it is EDGE: the physics gap behind it",
+   "closes": "it is EDGE: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2129,7 +2030,7 @@
   "[gate] U19:DH19": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['W0']; it is OUT: the physics gap behind it",
+   "closes": "it is OUT: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2147,7 +2048,7 @@
   "[container] knob_branch": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive branch_derived into [1e-06, 1.0] (open)",
+   "closes": "derive branch_derived into [1e-06, 0.003979938890562896] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2435,7 +2336,7 @@
   "[container] knob_zGM": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive zGM_derived into [4.425240193294389, 10.0] (open)",
+   "closes": "derive zGM_derived into [4.098491430381576, 10.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2466,6 +2367,105 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "[gate] U43:muon_mu_e_gamma": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U43:electron_EDM": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U43:neutron_EDM": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U48:lensing_S8_Planck": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U48:dark_condensation": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U48:self_interaction": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U54:LHC_wino": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U12h:higgs_tanb": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U13w0:wino0": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U12t:ewsb": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:21",
+   "prepared": []
+  },
+  "[gate] U13w:wino": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:21",
    "prepared": []
   },
   "U53:a2_a3_meet is OUT": {

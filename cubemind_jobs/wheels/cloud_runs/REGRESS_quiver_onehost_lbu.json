@@ -4,7 +4,7 @@
  "helpers": "beea94aca7fb",
  "units": {
   "U1": {
-   "version": "ffc93ac19013",
+   "version": "49a4d8d85a35",
    "out": {
     "E_32": 8.89274510039729,
     "P": 7.298308147307765
@@ -400,7 +400,7 @@
    }
   },
   "U57": {
-   "version": "531146408a63",
+   "version": "8e2dc13d152c",
    "out": {
     "sidm_dwarf": 1.7073134045581677e-12,
     "sidm_cluster": 9.181866522929457e-15,
@@ -413,8 +413,7 @@
     "light_plasma": 2.0,
     "dark_ionized": 0.9897416515741488,
     "sidm_dwarf_ions": 2.272704332535147e-06,
-    "sidm_cluster_ions": 1.84089147544984e-12,
-    "light_cores_ions": 2.0
+    "sidm_cluster_ions": 1.84089147544984e-12
    }
   },
   "U53": {
@@ -427,7 +426,7 @@
    }
   },
   "U42": {
-   "version": "a5d631a7f1ac",
+   "version": "7e39b9a80eca",
    "out": {
     "chi2_f": 181.3494235750825,
     "k_f": 11.0,
@@ -614,7 +613,7 @@
    }
   },
   "U12h": {
-   "version": "212d695adc40",
+   "version": "30cc299135bf",
    "out": {
     "tanb_Higgs": 1.1456392676393063,
     "mu_needed": 0.7901401981746685,
@@ -686,7 +685,7 @@
    }
   },
   "U24": {
-   "version": "6735d83dd797",
+   "version": "2d887e87955a",
    "out": {
     "g_dec": 106.75,
     "dN_dark": 0.3703468376038558,
@@ -724,7 +723,7 @@
    }
   },
   "U16": {
-   "version": "631fbb0eb0fc",
+   "version": "b6e6ec2fd76d",
    "out": {
     "eps": 0.16586373008646255,
     "light_pattern": 0.0
@@ -771,7 +770,7 @@
    }
   },
   "U20": {
-   "version": "8ca97fb31c83",
+   "version": "731b35041b3c",
    "out": {
     "m_p": 916.0570792682616,
     "light_mp": 0.0

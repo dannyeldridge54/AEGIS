@@ -32,7 +32,7 @@ Counts: {'walls': 42, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 | U48:lensing_S8_DES | OUT | knob_S8 | mechanism - extra small-scale suppression (G22) |
 | U4:n_s | OUT | **UNCONTAINED** | unclassified |
 | U50:sound | EDGE | knob_w0, knob_wa | dial - extra radiation z (C184/C186) or evolving dark energy |
-| U53:a2_a3_meet | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
+| U53:a2_a3_meet | EDGE | knob_tauY | derivation - tau_Y on the host (G33) |
 | U53:hypercharge_D7 | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
 | U53:sin2w | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
 | U56:alpha_MZ | OUT | knob_tauY | derivation - tau_Y on the host (G33) |

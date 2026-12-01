@@ -302,7 +302,7 @@
   },
   {
    "lens": "U53:a2_a3_meet",
-   "light": "OUT",
+   "light": "EDGE",
    "contained_by": [],
    "via_knob": [
     "knob_tauY"

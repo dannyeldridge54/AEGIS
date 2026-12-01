@@ -1,0 +1,157 @@
+{
+ "flavour_eps_up": {
+  "kind": "data",
+  "target": 0.0036814891416752844,
+  "band": [
+   0.003489822054397747,
+   0.003873156228952822
+  ],
+  "ties": [
+   "U42:up_masses",
+   "yt_hi"
+  ],
+  "what": "second/third family Yukawa ratio in the up sector = Phi/Lambda at the dP point",
+  "goalpost": "G48"
+ },
+ "flavour_rad_power_up": {
+  "kind": "data",
+  "target": 1.103664776544934,
+  "band": [
+   1.0975902352633833,
+   1.1097393178264845
+  ],
+  "ties": [
+   "U42:up_masses",
+   "Vol"
+  ],
+  "what": "lightest up mass from bulk loops, m1/m3 = Vol^-q (Vol = 4.52e+04)",
+  "goalpost": "G48"
+ },
+ "flavour_eps_down": {
+  "kind": "data",
+  "target": 0.01877300613496933,
+  "band": [
+   0.017973829326911408,
+   0.01957218294302725
+  ],
+  "ties": [
+   "U42:down_masses",
+   "yt_hi"
+  ],
+  "what": "second/third family Yukawa ratio in the down sector = Phi/Lambda at the dP point",
+  "goalpost": "G48"
+ },
+ "flavour_rad_power_down": {
+  "kind": "data",
+  "target": 0.6497301052956849,
+  "band": [
+   0.6457805313574898,
+   0.6536796792338799
+  ],
+  "ties": [
+   "U42:down_masses",
+   "Vol"
+  ],
+  "what": "lightest down mass from bulk loops, m1/m3 = Vol^-q (Vol = 4.52e+04)",
+  "goalpost": "G48"
+ },
+ "flavour_eps_lepton": {
+  "kind": "data",
+  "target": 0.058870373724566806,
+  "band": [
+   0.0588367339125931,
+   0.05890401353654051
+  ],
+  "ties": [
+   "U42:lepton_masses",
+   "yt_hi"
+  ],
+  "what": "second/third family Yukawa ratio in the lepton sector = Phi/Lambda at the dP point",
+  "goalpost": "G48"
+ },
+ "flavour_rad_power_lepton": {
+  "kind": "data",
+  "target": 0.7633706762331008,
+  "band": [
+   0.7633170967311823,
+   0.7634242557350194
+  ],
+  "ties": [
+   "U42:lepton_masses",
+   "Vol"
+  ],
+  "what": "lightest lepton mass from bulk loops, m1/m3 = Vol^-q (Vol = 4.52e+04)",
+  "goalpost": "G48"
+ },
+ "hypercharge_D7_cycle": {
+  "kind": "data",
+  "target": 83.06650133118377,
+  "band": [
+   66.45320106494702,
+   99.67980159742052
+  ],
+  "what": "tau_Y for c = 1/2 (tau_Y = 20.8/c^2 in general); one of the h11 - 2 spare Kahler moduli must sit here",
+  "goalpost": "G33"
+ },
+ "inflaton_branching_dark": {
+  "kind": "data",
+  "target": 0.008731347596279334,
+  "band": [
+   0.0,
+   0.008731347596279334
+  ],
+  "ties": [
+   "xi_D",
+   "U48:extra_radiation",
+   "U24:Neff",
+   "T_rh"
+  ],
+  "what": "Gamma_dark / Gamma_visible at reheating (where the inflaton sits between the two dP3 points)",
+  "goalpost": "G27"
+ },
+ "heavy_partner_m3": {
+  "kind": "data",
+  "target": 8543624742090.839,
+  "band": [
+   8501479789732.458,
+   8585769694449.219
+  ],
+  "ties": [
+   "U40:nu_osc_scale",
+   "U42:nu_split",
+   "mu_S"
+  ],
+  "what": "inverse-seesaw heavy partner of m3 (y = 0.83, mu = 1.76e+11 GeV): a D7 or 3-7 mass scale to derive",
+  "goalpost": "G49"
+ },
+ "heavy_partner_m2": {
+  "kind": "data",
+  "target": 20598163523030.8,
+  "band": [
+   20433378214846.555,
+   20762948831215.047
+  ],
+  "ties": [
+   "U40:nu_osc_scale",
+   "U42:nu_split",
+   "mu_S"
+  ],
+  "what": "inverse-seesaw heavy partner of m2 (y = 0.83, mu = 1.76e+11 GeV): a D7 or 3-7 mass scale to derive",
+  "goalpost": "G49"
+ },
+ "AD_CP_phase": {
+  "kind": "data",
+  "target": 5.38204853345209,
+  "band": [
+   5.38204853345209,
+   1.0
+  ],
+  "ties": [
+   "U36:matter_asymmetry",
+   "T_rh",
+   "mnu1_pred_eV"
+  ],
+  "what": "effective CP phase of the L Hu1 Affleck-Dine field (>= this value gives eta_B)",
+  "goalpost": "G24"
+ }
+}

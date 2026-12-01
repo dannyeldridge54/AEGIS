@@ -144,26 +144,11 @@
   "what": "effective CP phase of the L Hu1 Affleck-Dine field (>= this value gives eta_B)",
   "goalpost": "G24"
  },
- "dial_W0": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   10.831900554358844,
-   25.241460550339703
-  ],
-  "ties": [
-   "U57:cores_ions",
-   "U60:moduli_last"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial W0: the band the whole field allows",
-  "pinned": true
- },
  "dial_g_s": {
   "kind": "compass",
   "target": null,
   "band": [
-   0.10349257911029222,
+   0.10014929291589895,
    0.14557264964781064
   ],
   "ties": [
@@ -189,12 +174,27 @@
   "what": "chosen/assumed dial thread_amp: the band the whole field allows",
   "pinned": false
  },
+ "dial_W0": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   9.141180311369942,
+   23.180901215885946
+  ],
+  "ties": [
+   "U39:lvs_barrier",
+   "U60:moduli_last"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial W0: the band the whole field allows",
+  "pinned": true
+ },
  "dial_p": {
   "kind": "compass",
   "target": null,
   "band": [
    0.8179175443880825,
-   0.8979354132895363
+   0.8958589270131779
   ],
   "ties": [
    "U57:cores_ions"
@@ -207,8 +207,8 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.001130487058523021,
-   0.0081740240977933
+   0.0013022818913583578,
+   0.009730762244068263
   ],
   "ties": [
    "U57:cores_ions"
@@ -222,7 +222,7 @@
   "target": null,
   "band": [
    1e-09,
-   0.00027823864014127233
+   0.00046614587687793816
   ],
   "ties": [
    "U64:portal_higgs"
