@@ -2655,3 +2655,32 @@ Controls 26/26. Teeth all PASS on all three candidates. Next speed target: the g
   - It survives (1) with the visible D7 wrapping the inflaton cycle (loops then threaten flatness) or (2) at the quiver locus.
   - The same paper confirms COBE needs Vol ≈ 1e6–1e7, the window C223's g_s ≈ 0.084 (Vol 4.5e6) lands in.
   - For the one-host (a dP3 quiver), route (2) is the relevant one. Its T_rh is not derived yet (the formulas sit in the part of the paper not read). The D1637 T_rh = 137 GeV on the _bu candidate is a placeholder. Logged for the next session.
+
+## C226 addendum — balance fit of all three candidates (lock PREREG_C226; engine C227/C228)
+
+Fit-all (C191 rules: containers at centres, then the walls' knobs breathed). Counts exclude the U65 reference lens. Bug fixed: lungs.score counted U65; it now excludes it, while the U55 knob lenses stay, since they set the flavour knob windows.
+
+| | rest | all centres | final not IN |
+|---|---|---|---|
+| quiver_onehost | 37 | 9 → **7** | 7 |
+| quiver_mirror | 33 | 14 → **12** | 12 |
+| quiver_onehost_bu (blow-up, g_s 0.084) | 41 | 15 → **14** | 14 |
+
+**quiver_onehost_bu.**
+- **Gains over the one-host:** U39 lvs_barrier OUT → EDGE, U57 cores IN, U42 ν_CP IN.
+- **Loses:**
+  - U19 Yp and D/H OUT, U24 N_eff OUT, U60 moduli_last OUT.
+  - U9w window OUT: m32 3e11 is below the 2.7e12 window floor.
+  - U53 a2_a3_meet EDGE, U36 O3_poles / W0_explicit EDGE, U4 n_s EDGE (−3σ against SPA+BK+DESI).
+- Metronome: **still ticking** (W0 and dark_mismatch swing, amplitude 0.17–0.40).
+
+**Verdict (C226 rule).** The blow-up variant **balances worse** than the one-host: 14 vs 7, with BBN, N_eff and reheating walls OUT. The barrier gain costs the low-energy cosmology:
+- the volume modulus at Vol 4.5e6 decays late (BBN, N_eff);
+- the soft-mass window drops below U9w;
+- T_rh from the D1637 placeholder rule.
+
+**The balanced state tonight.** One-host 7 not IN, mirror 12. The shared walls:
+- G24 asymmetry (OUT on both);
+- G65 cores (structural);
+- G49/G50 inflation (the one-host barrier OUT, the mirror's EDGE);
+- the U63 axion dark energy (EDGE).

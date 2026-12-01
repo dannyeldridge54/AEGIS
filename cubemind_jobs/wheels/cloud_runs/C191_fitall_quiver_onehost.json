@@ -3,7 +3,7 @@
  "history": [
   {
    "step": "rest",
-   "score": 404,
+   "score": 424,
    "not_in": [
     "U22:hidden_EFT",
     "U36:O3_poles",
@@ -39,12 +39,14 @@
     "U60:moduli_split",
     "U61:IGMF",
     "U62:desi_dark_energy",
-    "U63:scalar_axion"
+    "U63:scalar_axion",
+    "U65:blowup_cobe",
+    "U65:blowup_ns"
    ]
   },
   {
    "step": "all centres",
-   "score": 64,
+   "score": 96,
    "not_in": [
     "U36:matter_asymmetry",
     "U39:lvs_barrier",
@@ -52,7 +54,9 @@
     "U42:nu_CP",
     "U57:cores",
     "U57:cores_ions",
-    "U63:scalar_axion"
+    "U63:scalar_axion",
+    "U65:blowup_cobe",
+    "U65:blowup_ns"
    ]
   },
   {
@@ -68,7 +72,7 @@
     "knob_w0",
     "knob_wa"
    ],
-   "score": 64,
+   "score": 96,
    "not_in": [
     "U36:matter_asymmetry",
     "U39:lvs_barrier",
@@ -76,32 +80,38 @@
     "U42:nu_CP",
     "U57:cores",
     "U57:cores_ions",
-    "U63:scalar_axion"
+    "U63:scalar_axion",
+    "U65:blowup_cobe",
+    "U65:blowup_ns"
    ],
    "closed": []
   }
  ],
  "final_not_in": {
-  "U36:matter_asymmetry": "EDGE",
+  "U36:matter_asymmetry": "OUT",
   "U39:lvs_barrier": "OUT",
   "U39:r_prediction": "EDGE",
   "U42:nu_CP": "EDGE",
   "U57:cores": "OUT",
   "U57:cores_ions": "OUT",
-  "U63:scalar_axion": "EDGE"
+  "U63:scalar_axion": "EDGE",
+  "U65:blowup_cobe": "OUT",
+  "U65:blowup_ns": "EDGE"
  },
  "kinds": {
-  "U36:matter_asymmetry": "derivation - the AD CP phase (G24)",
-  "U39:lvs_barrier": "unclassified",
-  "U39:r_prediction": "derivation - inflation tensor ratio from the string inflaton (CMB-S4 / LiteBIRD will test)",
+  "U36:matter_asymmetry": "derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24)",
+  "U39:lvs_barrier": "derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
+  "U39:r_prediction": "derivation - inflation tensor ratio from the string inflaton; blow-up branch gives r ~1e-12 (LiteBIRD-invisible) (C206/C227)",
   "U42:nu_CP": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
-  "U57:cores": "dial - dark_mismatch window (+ G65)",
-  "U57:cores_ions": "dial - dark_mismatch window (+ G65)",
-  "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist"
+  "U57:cores": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
+  "U57:cores_ions": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
+  "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist",
+  "U65:blowup_cobe": "unclassified",
+  "U65:blowup_ns": "unclassified"
  },
  "state": {
   "W0": 12.33158840405468,
-  "dark_mismatch": 0.0006752511910029075,
+  "dark_mismatch": 0.00046337191956415336,
   "g_s": 0.12006688592959408,
   "knob_B": 8.407983619561982e-13,
   "knob_EWSB": 1e-06,
@@ -126,7 +136,7 @@
   "knob_eps_lepton": 0.058870684917557696,
   "knob_eps_up": 0.003681504965914724,
   "knob_hid": 0.03442042258800562,
-  "knob_mgD": 4.3264832321531956e-08,
+  "knob_mgD": 3.6853687848560356e-08,
   "knob_n_dark": 0.005202486207364301,
   "knob_nuCP": 18.947295321496416,
   "knob_pmns12": 0.3035992431640625,
@@ -135,14 +145,14 @@
   "knob_q_down": 0.6403328326226101,
   "knob_q_lepton": 0.7490705142048517,
   "knob_q_up": 1.082919091738143,
-  "knob_tauY": 86.19883436885704,
+  "knob_tauY": 85.89881529217804,
   "knob_w0": -0.7875000000000001,
   "knob_wa": -0.75,
   "knob_zD": 0.009035116933931577,
   "knob_zGM": 6.412611272863112,
-  "lamHD": 1.515877345299077e-07,
+  "lamHD": 1.5822108449816116e-07,
   "mp_scale": 1.0247065981685055,
-  "p": 1.005343561392668,
+  "p": 0.9708593668009239,
   "theta2_D": 6.306891398771103e-23,
   "thread_amp": 0.0003071166292016895
  }

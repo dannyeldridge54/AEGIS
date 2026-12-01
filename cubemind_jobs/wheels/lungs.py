@@ -43,7 +43,7 @@ def score(cand, state):
         g, d, der, src, where, F = __import__('field').wire(cand, over=over)
         if force: d.update(force)
         L, o = WH._lights(g, d); na = set(WH.CFG['applies'].get(F['source']['type'], {}).get('na', [])) | set(F.get('na', []))
-        L = S.dedupe({k: v for k, v in L.items() if k not in na}); return S.score(L), L
+        REF = {'U65'}; L = S.dedupe({k: v for k, v in L.items() if k not in na and k.split(':')[0] not in REF}); return S.score(L), L   # C228: reference lenses (U65) are not fitted; U55 knob lenses stay (they set the flavour knob windows)
     except Exception as e: return 10**6, {'CRASH:' + type(e).__name__: 'OUT'}
 def centre_of(cand, k, prev):
     ks = WH.CFG.get('knob_start', {})
