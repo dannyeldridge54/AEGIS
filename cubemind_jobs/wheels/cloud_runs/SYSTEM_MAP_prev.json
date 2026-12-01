@@ -1,6 +1,6 @@
 {
  "version": "2",
- "generated": "2026-12-01 11:30",
+ "generated": "2026-12-01 12:07",
  "code_sig": "4a871574a6ed07d8",
  "candidates": {
   "quiver_onehost_lbu": {
@@ -3105,11 +3105,11 @@
      "held_by": []
     },
     "U76:cmb_spectra": {
-     "kind": "discrete",
+     "kind": "bound",
      "unit": "U76",
-     "state": "EDGE",
-     "residual": 2.5,
-     "margin": null,
+     "state": "IN",
+     "residual": 0.09878698652596807,
+     "margin": -0.22649893184980796,
      "pull": null,
      "scored": true,
      "na": false,
@@ -3572,7 +3572,7 @@
      "src": "C287"
     }
    },
-   "score": 16,
+   "score": 12,
    "fisher": {
     "eig": [
      -1.1004526679592474e-09,
@@ -3888,15 +3888,15 @@
    },
    "fit": {
     "start": {
-     "phi": 41.198033109709534,
-     "score": 16
+     "phi": 34.95779197841642,
+     "score": 12
     },
     "end": {
-     "phi": 41.198033109709534,
-     "score": 16
+     "phi": 34.95779197841642,
+     "score": 12
     },
     "kept": false,
-    "seconds": 2.4,
+    "seconds": 5.7,
     "evals": 159
    },
    "ledger": {
@@ -3905,8 +3905,7 @@
     "not_in": [
      "U36:O3_poles",
      "U39:lvs_barrier",
-     "U63:scalar_axion",
-     "U76:cmb_spectra"
+     "U63:scalar_axion"
     ],
     "knobs_by_kind": {
      "geometry_standin": [
@@ -3969,9 +3968,9 @@
     },
     "residual_kinds": {
      "pull": 38,
-     "bound": 87,
+     "bound": 88,
      "condition": 42,
-     "discrete": 22
+     "discrete": 21
     }
    },
    "graph": {
@@ -9832,7 +9831,7 @@
      "score": 60
     },
     "kept": false,
-    "seconds": 2.7,
+    "seconds": 6.6,
     "evals": 183
    },
    "ledger": {
@@ -15738,7 +15737,7 @@
      "score": 76
     },
     "kept": false,
-    "seconds": 2.8,
+    "seconds": 5.9,
     "evals": 171
    },
    "ledger": {
@@ -21534,7 +21533,7 @@
      "score": 152
     },
     "kept": false,
-    "seconds": 2.6,
+    "seconds": 5.0,
     "evals": 173
    },
    "ledger": {
@@ -24407,7 +24406,6 @@
  "needs_physics": [
   "quiver_onehost_lbu:U39:lvs_barrier - derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
   "quiver_onehost_lbu:U63:scalar_axion - mechanism - axion dark energy, c ~ 18 gives the CMB twist",
-  "quiver_onehost_lbu:U76:cmb_spectra - unclassified",
   "quiver_onehost:U36:matter_asymmetry - derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24)",
   "quiver_onehost:U39:lvs_barrier - derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
   "quiver_onehost:U39:r_prediction - derivation - inflation tensor ratio from the string inflaton; blow-up branch gives r ~1e-12 (LiteBIRD-invisible) (C206/C227)",

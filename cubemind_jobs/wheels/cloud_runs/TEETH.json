@@ -29,8 +29,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 264.0, 'room_left': 240.0}"
   },
   "T8 mirror": {
-   "PASS": false,
-   "detail": "differ ['c294_cmb.py']; not in repo []"
+   "PASS": true,
+   "detail": "differ []; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
@@ -72,7 +72,7 @@
   },
   "T8 mirror": {
    "PASS": false,
-   "detail": "differ ['c294_cmb.py']; not in repo []"
+   "detail": "differ ['goalposts.json']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
@@ -114,7 +114,7 @@
   },
   "T8 mirror": {
    "PASS": false,
-   "detail": "differ ['c294_cmb.py']; not in repo []"
+   "detail": "differ ['goalposts.json']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
@@ -156,7 +156,7 @@
   },
   "T8 mirror": {
    "PASS": false,
-   "detail": "differ ['c294_cmb.py']; not in repo []"
+   "detail": "differ ['goalposts.json']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,

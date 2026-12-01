@@ -1,13 +1,13 @@
 {
  "candidate": "quiver_onehost_lbu",
- "seconds": 0.78,
+ "seconds": 1.4,
  "nodes": {
   "field": {
    "id": "field",
    "label": "UFE field (quiver_onehost_lbu)",
    "layer": "field",
    "parent": null,
-   "value": 16
+   "value": 12
   },
   "R1": {
    "id": "R1",
@@ -3109,7 +3109,7 @@
    "layer": "quantity",
    "parent": "R5/S13/U76",
    "unit": "U76",
-   "value": -1.0
+   "value": 3.1892807758810022
   },
   "R5/S13/U76/cmb_stale": {
    "id": "R5/S13/U76/cmb_stale",
@@ -3117,7 +3117,7 @@
    "layer": "quantity",
    "parent": "R5/S13/U76",
    "unit": "U76",
-   "value": 1.0
+   "value": 0.0
   },
   "R5/S13/U76/light_cmb_spectra": {
    "id": "R5/S13/U76/light_cmb_spectra",
@@ -3125,7 +3125,7 @@
    "layer": "quantity",
    "parent": "R5/S13/U76",
    "unit": "U76",
-   "value": "EDGE"
+   "value": "IN"
   },
   "R3/S10/U66": {
    "id": "R3/S10/U66",
@@ -5949,7 +5949,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7fdae7473600>",
+           "value": "<function <lambda> at 0x7f9423017600>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -14670,7 +14670,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7fdaec373760>",
+       "value": "<generator object <genexpr> at 0x7f9427f6b840>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -16424,7 +16424,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7fdae464e9b0>",
+     "value": "<generator object <genexpr> at 0x7f9420155220>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -20772,7 +20772,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fdae45a00e0>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f94202b2ac0>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -23742,7 +23742,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fdae4781940>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f942028d760>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -27129,11 +27129,10 @@
      "wa_thread",
      "xi_D"
     ],
-    "lights_IN": 17,
+    "lights_IN": 18,
     "lights_not_IN": [
      "U47:chain_energy_lattice",
-     "U47:chain_length_lattice",
-     "U76:cmb_spectra"
+     "U47:chain_length_lattice"
     ],
     "hands_to_later": {}
    },
@@ -27440,7 +27439,7 @@
   "U67:bsgamma": "IN",
   "U67:Bsmumu": "IN",
   "U75:higgs_couplings": "IN",
-  "U76:cmb_spectra": "EDGE",
+  "U76:cmb_spectra": "IN",
   "U66:EW_precision": "IN",
   "U66:MW": "IN"
  },
@@ -28562,9 +28561,9 @@
    "pull": null
   },
   "U76:cmb_spectra": {
-   "kind": "discrete",
-   "residual": 2.5,
-   "margin": null,
+   "kind": "bound",
+   "residual": 0.09878698652596807,
+   "margin": -0.22649893184980796,
    "pull": null
   },
   "U66:EW_precision": {

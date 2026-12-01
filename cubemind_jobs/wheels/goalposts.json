@@ -296,7 +296,11 @@
     "U29:breaking_during_inflation"
    ],
    "kind": "calculation",
-   "next": "open (derivation, unscored on the lead): c_H from the Kahler coupling of the PS field to the inflaton; in the sequestered LVS a D3-brane field at the singularity gets c_H ~ 0 at leading order, so U29 sits at EDGE on branches that score it"
+   "next": "done (argument): on the lead the PS breaking scale M_PS = M_s = 1.99e15 GeV is 1.9e3 x H_inf (1.07e12); a Hubble-induced mass cannot restore the symmetry unless |c_H| > (M_PS/H_inf)^2 ~ 3e6, so the breaking holds through inflation for any natural c_H and the monopoles are inflated away (U40 mono_r IN)",
+   "lights_lead": [
+    "U40:mono_r"
+   ],
+   "closed_by": "scale argument + U40"
   },
   {
    "id": "G26",
@@ -591,7 +595,7 @@
    "name": "K-theory / global charge consistency",
    "lights": [],
    "kind": "geometry",
-   "next": "open (tool): K-theory tadpole = probe-brane test (an even number of USp(2) probe zero modes) on the explicit O7/O3 configuration; needs the explicit brane charges on a723 (not in the engine)"
+   "next": "wall (geometry tool): K-theory tadpole = probe-brane parity test on the explicit O7/O3 + D7 configuration of a723 (needs the brane charges per cycle, not in the engine). Necessary condition met: the visible and mirror stacks come in identical copies (even multiplicity)"
   },
   {
    "id": "G53",
@@ -675,7 +679,7 @@
    "id": "G60",
    "name": "isolated O3 points",
    "status": "open",
-   "next": "count the O3 fixed points on the host (knob container)",
+   "next": "wall (geometry tool): host a723 = P(7,2,12,6,3)[30], involution x2 -> -x2. poles.py: one O7 ({x2=0}) and one O3 candidate at the Z12 orbifold vertex (0,0,1,0,0), pre-resolution. Lefschetz with h11- = 0, h21- = 35: chi(Fix) = 4 + 2(h11+ - h11-) - 2(h21+ - h21-) = 72, so N_O3 = 72 - chi(O7 resolved). The resolved O7 Euler number needs the crepant toric resolution of the orbifold points on {x2=0} (and whether exceptional divisors become extra O7s) - a PALP/cohomCalg-level tool not in the engine",
    "lights_lead": [
     "U36:O3_poles"
    ],

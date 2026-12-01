@@ -236,8 +236,8 @@ def u76(infl_ns, r_infl, sum_mnu_eV, dN_axion, dNeff_coupled, dN_mod_all, w0_thr
                w0=round(w0_thread, 4), wa=round(wa_thread, 4))
     key = '|'.join(f'{k}={inp[k]}' for k in sorted(inp)); fn = _o.path.join(HERE, 'cloud_runs', 'C294_cmb_fast.json')
     C = _j.load(open(fn)) if _o.path.exists(fn) else {}
-    if C.get('key') != key: return dict(cmb_dchi2=-1.0, cmb_stale=1.0, light_cmb_spectra=L['EDGE'])   # -1 = not yet computed (finite, for the teeth)
-    d = C['dchi2']; return dict(cmb_dchi2=d, cmb_stale=0.0, light_cmb_spectra=L['IN'] if d <= 4 else (L['EDGE'] if d <= 9 else L['OUT']))
+    if C.get('key') != key: return dict(cmb_dchi2=-1.0, cmb_stale=1.0, margin_cmb_spectra=0.0, light_cmb_spectra=L['EDGE'])   # -1 = not yet computed (finite, for the teeth)
+    d = C['dchi2']; return dict(cmb_dchi2=d, cmb_stale=0.0, margin_cmb_spectra=(d - 4.0)/4.0, light_cmb_spectra=L['IN'] if d <= 4 else (L['EDGE'] if d <= 9 else L['OUT']))
 def u75(M_S):   # C282 Higgs couplings: heavy doublet at ~M_S, kappa_i = 1 + (m_h/M_S)^2
     R = __import__('regcache').load(); kp = 1 + (125.2/max(M_S, 1e-30))**2; x = _kappa_chi2(kp, R['kappa_ATLAS'][0]); h = x/2; p = math.exp(-h)*(1 + h + h*h/2 + h**3/6)
     return dict(kappa_pred=kp, kappa_chi2=x, kappa_p=p, light_higgs_couplings=L['IN'] if p > 0.05 else (L['EDGE'] if p > 0.003 else L['OUT']))
@@ -558,7 +558,7 @@ def u55(Vol, knob_eps_up=0.0, knob_q_up=0.0, knob_eps_down=0.0, knob_q_down=0.0,
         e, q = locals()[f'knob_eps_{s}'], locals()[f'knob_q_{s}']
         if not e or not q: out[f'light_knob_{s}'] = L['EDGE']; continue
         d2 = abs(math.log(e/(_REG[b][0]/_REG[c][0]))); d1 = abs(math.log(Vol**(-q)/(_REG[a][0]/_REG[c][0])))
-        out[f'light_knob_{s}'] = L['IN'] if max(d1, d2) <= 0.15 else (L['EDGE'] if max(d1, d2) <= 0.45 else L['OUT'])
+        out[f'margin_knob_{s}'] = (max(d1, d2) - 0.15)/0.15; out[f'light_knob_{s}'] = L['IN'] if max(d1, d2) <= 0.15 else (L['EDGE'] if max(d1, d2) <= 0.45 else L['OUT'])
     return out
 def u56(Vol, alphaEM_inv_MZ=0.0, dD_e=1.0, dD_a=1.0, LamD_ratio=1.0, dD_p=1.0, knob_q_up=0.0, knob_q_down=0.0):
     """C176 (PREREG_C176): the everyday nucleons and their dark twins. n-p from the quark masses (lattice split: QCD 1.00 x (m_d - m_u), QED -1.00 MeV), its dark copy,
@@ -745,7 +745,7 @@ rows = [
  ('U68 dark-ion direct detection (C283)', E('U68', ['eps_D', 'dD_p', 'dD_e'], ['dd_sigma_n', 'dd_limit', 'dd_ratio', 'dd_eps_max', 'light_direct_detection'], u68), 'OPEN'),
  ('U67 FCNC b to s gamma (C282)', E('U67', ['M_S'], ['bsg_pred', 'bsg_pull', 'Bsmumu_pred', 'Bsmumu_pull', 'light_bsgamma', 'light_Bsmumu'], u67), 'OPEN'),
  ('U75 Higgs couplings kappa (C282)', E('U75', ['M_S'], ['kappa_pred', 'kappa_chi2', 'kappa_p', 'light_higgs_couplings'], u75), 'OPEN'),
- ('U76 CMB spectra vs Planck (C294)', E('U76', ['infl_ns', 'r_infl', 'sum_mnu_eV', 'dN_axion', 'dNeff_coupled', 'dN_mod_all', 'w0_thread', 'wa_thread'], ['cmb_dchi2', 'cmb_stale', 'light_cmb_spectra'], u76), 'OPEN'),
+ ('U76 CMB spectra vs Planck (C294)', E('U76', ['infl_ns', 'r_infl', 'sum_mnu_eV', 'dN_axion', 'dNeff_coupled', 'dN_mod_all', 'w0_thread', 'wa_thread'], ['cmb_dchi2', 'cmb_stale', 'margin_cmb_spectra', 'light_cmb_spectra'], u76), 'OPEN'),
  ('U66 electroweak precision S,T (C279)', E('U66', ['M_S'], ['ST_shift', 'chi2_ST', 'MW_pred', 'MW_pull', 'light_EW_precision', 'light_MW'], u66), 'OPEN'),
  ('U70 stellar cooling and SN1987A axion (C279)', E('U70', ['M_s_in'], ['f_a_GeV', 'm_a_eV', 'g_agamma_max', 'light_stellar_axion'], u70), 'OPEN'),
  ('U73 black-hole superradiance (C279)', E('U73', ['M_s_in'], ['superrad_margin', 'light_superradiance'], u73), 'OPEN'),
@@ -755,7 +755,7 @@ rows = [
  ('U51 growth and G drift', E('U51', ['w0_thread', 'wa_thread'], ['chi2_growth', 'pull_G_drift', 'light_growth', 'light_G_drift'], __import__('interlace').u51), 'OPEN'),
  ('U52 gravity sector', E('U52', ['m32', 'Vol'], ['m_modulus_GeV', 'fifth_force_range_m', 'light_fifth_force', 'light_moduli_BBN', 'light_GW_speed'], u52), 'OPEN'),
  ('U54 direct searches and bounds', E('U54', ['mnu1_pred_eV', 'm32', 'Vol', 'seq_power', 'ps_restored'], ['m_bb_lo_eV', 'm_bb_hi_eV', 'soft_scale_GeV', 'light_0vbb', 'light_LHC_wino', 'light_nHz_GW'], u54), 'OPEN'),
- ('U55 flavour knobs', E('U55', ['Vol', 'knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'lepton_circulant'], ['light_knob_up', 'light_knob_down', 'light_knob_lepton'], u55), 'OPEN'),
+ ('U55 flavour knobs', E('U55', ['Vol', 'knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'lepton_circulant'], ['margin_knob_up', 'margin_knob_down', 'margin_knob_lepton', 'light_knob_up', 'light_knob_down', 'light_knob_lepton'], u55), 'OPEN'),
  ('U56 everyday nucleons and their dark twins', E('U56', ['Vol', 'alphaEM_inv_MZ', 'dD_e', 'dD_a', 'LamD_ratio', 'dD_p', 'knob_q_up', 'knob_q_down'], ['dnp_MeV', 'dnpD_MeV', 'dark_neutron_fraction', 'm_pD_MeV', 'alphaEM_inv_MZ', 'leak_allowed', 'dark_neutron_lifetime_s', 'dark_proton_stable', 'light_np', 'light_alpha_MZ'], u56), 'OPEN'),
  ('U57 dark atoms vs galaxy cores and clusters', E('U57', ['dD_e', 'dD_a', 'dD_p', 'dD_h', 'knob_mgD', 'xi_D'], ['sidm_dwarf', 'sidm_cluster', 'dark_R', 'dark_H_GeV', 'dark_ionized', 'sidm_dwarf_ions', 'sidm_cluster_ions', 'plasma_orders', 'plasma_freq_eV', 'light_cores', 'light_cluster', 'light_plasma'], u57), 'OPEN'),
  ('U53 weak mixing at the dP point', E('U53', ['sin2w_pred', 'a23_split', 'hyperD7_dev'], ['sin2w_dev', 'light_sin2w', 'light_a2_a3_meet', 'light_hypercharge_D7'], u53), 'OPEN'),
@@ -803,7 +803,7 @@ for name, spec, status in rows:
 for k, (v, _) in DIALS.items(): B.set(**{k: v})
 B.set(H_INF=KC.H_INF, Ginf=decays.GINF)
 mem = M.WheelMemory(os.environ.get('LB_MEM', os.path.join(HERE, 'live_board.sqlite')))
-epochs = {'U69': 13, 'U72': 13, 'U68': 13, 'U67': 4, 'U75': 4, 'U66': 4, 'U70': 6, 'U73': 6, 'U74': 6, 'U65': 1, 'U64': 2, 'U63': 6, 'U62': 6, 'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
+epochs = {'U76': 4, 'U69': 13, 'U72': 13, 'U68': 13, 'U67': 4, 'U75': 4, 'U66': 4, 'U70': 6, 'U73': 6, 'U74': 6, 'U65': 1, 'U64': 2, 'U63': 6, 'U62': 6, 'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
           'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U45': 1, 'U46': 4, 'U47': 4, 'U48': 4, 'U49': 4, 'U50': 4, 'U51': 4, 'U52': 4, 'U53': 4, 'U18': 7, 'U19': 4, 'U20': 4}
 M.instrument(B, mem, epochs, verified={n for n, _, s in rows if s in ('DERIVED', 'CONDITIONAL')})
 

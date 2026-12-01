@@ -1,10 +1,10 @@
-# Sieve report (2026-12-01 11:33)
+# Sieve report (2026-12-01 12:07)
 
-## quiver_onehost_lbu: score 16, not IN ['U36:O3_poles', 'U39:lvs_barrier', 'U63:scalar_axion', 'U76:cmb_spectra']
+## quiver_onehost_lbu: score 12, not IN ['U36:O3_poles', 'U39:lvs_barrier', 'U63:scalar_axion']
 - Fit: χ²/dof 1.24 over 32 data pulls (p 0.2); 1.4 EDGE expected by chance.
 - Ledger: 36 free dials, 18 do nothing at the fit, 9 directions the data actually fixes. 78 of 105 residuals are untouched by any knob (they test the theory); 27 are held by knobs.
 - What pins the centre: W0 by S9 (72%); dark_mismatch by S11 (100%); g_s by S9 (97%); lamHD by S11 (100%); mp_scale by S3 (100%); p by S9 (100%); theta2_D by S11 (100%); thread_amp by - (0%)
-- Walls and what moves them: U63:scalar_axion (EDGE, r 2.5) <- not traced (discrete residual): what moves it cannot be read off J; U76:cmb_spectra (EDGE, r 2.5) <- not traced (discrete residual): what moves it cannot be read off J
+- Walls and what moves them: U63:scalar_axion (EDGE, r 2.5) <- not traced (discrete residual): what moves it cannot be read off J
 - Directions shared across sectors: λ 9.66e+06: S9, S15; λ 5.24e+06: S15, S9; λ 3e+03: S12; λ 207: S13; λ 138: S14
 - Forecast r: 1.826e-05 (2σ band 1.578e-05 to 2.073e-05); LiteBIRD (~2032); kill if a detection above 0.00302 [design goal delta r < 1e-3 (to verify)]
 - Forecast n_s: 0.9762 (2σ band 0.9738 to 0.9786); CMB-S4 / Simons Observatory; kill if a measurement outside [0.968, 0.985] [design goal sigma(n_s) ~ 2e-3 (to verify)]
