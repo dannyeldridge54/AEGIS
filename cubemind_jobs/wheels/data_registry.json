@@ -57,7 +57,8 @@
   0.0642,
   null,
   "DESI DR2+CMB, 2503.14738",
-  "2025-03"
+  "2025-03",
+  "checked 2026-11-30: DESI DR2+CMB still the standard bound"
  ],
  "theta12": [
   0.3036,
@@ -287,13 +288,15 @@
   0.02195,
   0.00058,
   "NuFIT 6.0, 2410.05380, IC19 normal ordering",
-  "2024-10"
+  "2024-10",
+  "checked 2026-11-30: NuFIT 6.0 still the latest global fit found"
  ],
  "s2th23": [
   0.561,
   0.05,
   "NuFIT 6.0, 2410.05380, IC19 normal ordering; width 0.05 covers IC24 0.470 (octant)",
-  "2024-10"
+  "2024-10",
+  "checked 2026-11-30: NuFIT 6.0 still the latest global fit found"
  ],
  "dm21": [
   7.5e-05,
@@ -305,7 +308,8 @@
   0.002534,
   2.5e-05,
   "NuFIT 6.0, 2410.05380, IC19 normal ordering",
-  "2024-10"
+  "2024-10",
+  "checked 2026-11-30: NuFIT 6.0 still the latest global fit found"
  ],
  "a_mu_exp": [
   0.001165920705,
@@ -591,7 +595,8 @@
   0.16,
   null,
   "DESI DR2 + CMB, w0waCDM (2503.14738 abstract)",
-  "2025-03"
+  "2025-03",
+  "checked 2026-11-30: DESI DR2 still the standard"
  ],
  "Li7_H_diffusion": [
   3.47e-10,

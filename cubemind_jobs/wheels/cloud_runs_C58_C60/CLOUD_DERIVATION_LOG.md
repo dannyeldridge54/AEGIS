@@ -1959,3 +1959,4 @@ Mirror at p_D = 3/2: r = 6009, m_eD = 3.07 GeV, m_pD = 39.7 GeV, α_D = 0.0078. 
   - more efficient dark recombination, for example a larger dark-photon bath (the C=1 bound already assumed the best case);
   - or a dark sector with fewer free charges, for example dark neutrons and dark nuclei binding them.
 - Otherwise cores stay a dark-side wall.
+- Loop tick (21:32): NuFIT 6.0 (dm3l, s2th13, s2th23) and DESI DR2 Σmν are still the latest found; marked checked.
