@@ -162,3 +162,102 @@ Re-read against the inventory loose ends, the FISHER_PLAN sections (0–14 + S15
   - a query command (what holds X; what Y moves);
   - leave-one-sector-out validation;
   - emulators for the heavy engines (not needed at the current speed: one fit takes seconds).
+
+## 6. Extension (Danny 09:09): any equation, any agent, any big problem set; and the UFE told through time
+**Requests:**
+- (G1) Show how matter and dark matter connect and spread through time, explaining each effect.
+- (G2) Take any equation, pasted as text, and let an AI agent drive the engine with instructions.
+- (G3) Take a huge puzzle set (Santa 2026, about 140k files): categorize anything, solve it, keep the simplest best solution.
+
+### Pass 1
+- **G1 `sieve/explain.py`: the timeline.**
+  - Rings R1–R6 (wheel_config epoch_rings, the units' epoch_T_GeV), from the Big Bang to today.
+  - For each ring:
+    - its units and key quantities;
+    - visible and dark side by side;
+    - the master dials that set them (d value/d dial);
+    - the data that test them (lights and pulls);
+    - which later rings each result feeds (unit edges).
+  - Output: SIEVE_TIMELINE.md and a timeline block in SYSTEM_MAP.json.
+- **G2 `sieve/agent.py`: one JSON verb interface** (stdin/stdout or file), for an agent or a person. Verbs:
+  - `examine`: a pasted equation, read, checked and matched to UFE names;
+  - `fit`: an equation against data, parameters with errors;
+  - `compare`: several equations on the same data, the simplest best by BIC plus description length;
+  - `ufe`: attach as a UFE rail (intake);
+  - `query`;
+  - `timeline`;
+  - `solve` (a pack);
+  - `status`.
+  - The paste reader accepts ^, ×, −, ², √, π and implicit multiplication.
+- **G3 `sieve/pack.py`: problem packs.** A pack declares its items, features, solvers (rails with a cost), a score (lower is better), a complexity measure, a validity check and a writer. The engine:
+  - fingerprints every item;
+  - sorts items into exact-signature buckets, then splits each bucket by numeric features;
+  - races the solvers on a sample per category, cheapest first;
+  - runs the winners on the whole category;
+  - keeps the best result per item (score first, then simplicity) in sqlite, resumable and never backward;
+  - writes the submission only when the total improves.
+
+### Pass 2: what pass 1 missed
+1. **G1:**
+   - The pairs table is explicit: m_p ↔ m_pD, m_e ↔ m_eD, α ↔ α_D, T ↔ ξT, η_B ↔ dark asymmetry, recombination ↔ dark recombination, Ω_b ↔ Ω_DM, photons ↔ dark radiation.
+   - A density history ρ_b, ρ_DM, ρ_r, ρ_DE against redshift is added, from the registry plus the field's thread.
+   - Any quantity the field does not compute is listed as "not computed", never filled in.
+2. **G2:**
+   - Parsing uses sympy parse_expr with a restricted namespace; any '__', 'import' or 'lambda' is rejected.
+   - Several equations and systems are accepted.
+   - Variables are told from parameters by the data columns.
+   - Errors come back as plain messages, never stack traces.
+3. **G3:**
+   - A category report: sizes, the best solver per category, what rule it found, gains.
+   - Only categories whose solvers changed are re-run.
+   - Fixed seeds.
+   - The pack's own metric is the judge.
+
+### Pass 3: scale and use
+1. **140k items:** streaming, features cached by content hash, chunked sqlite writes, a fork pool over items (2 cores here; any core count on Danny's PC); a time box per item and per solver.
+2. **Agent use:** AGENT_API.md lists every verb with an example request and response. Outputs are deterministic JSON, the same contract an agent or CubeMind would call.
+
+### Pass 4: proof before trust
+- **A demo pack with known answers** (`sieve/packs/sequences.py`): integer sequences made by hidden rules (arithmetic, geometric, polynomial, linear recurrences, periodic). Solver rails run from the simplest family up. "Simplest" means the shortest description that reproduces every term.
+- **Exit check:** at least 95% of the hidden rules recovered, at the right complexity.
+- **Equation exit checks:**
+  - a pasted Kepler-law equation fits synthetic data and recovers its constant;
+  - `compare` prefers the true model over a more complex one;
+  - `examine` of "n_s = 1 - 5/(4(N+0.625))" maps N to infl_Nstar.
+
+### Pass 5: tie-ins
+- A pasted equation can be a pack solver rail.
+- A pack can be driven from the agent verb `solve`.
+- The UFE remains pack zero: its items are the lights and its solvers are the rails.
+
+### Pass 6: nothing new
+
+## 7. Dissection (Danny 09:12): the whole field taken apart layer by layer, with every connection, every pattern, and every piece explained
+### Pass 1
+`sieve/dissect.py` builds one tree on the same numbers as the fit:
+
+> field → time ring (R1–R6) → sector (S0–S15) → unit (wheel) → quantity (dial, string, output, light) → the equation inside → its terms → sub-terms (as deep as the expression goes)
+
+- **Connections at every layer:**
+  - unit → unit through shared names;
+  - dial → light weights from the fit's J;
+  - dial → quantity on request.
+- **Patterns:** visible ↔ dark pairs, and pieces that move together across sectors.
+- **explain(path):** a plain-words chain for any node.
+
+### Pass 2: missing
+1. **The bits inside a unit** are its real equations. Each output's expression is read from the unit's source, following local assignments, and its terms are evaluated with the unit's own local values captured at the fit. That gives each term's share of the output: additive terms as fractions, multiplicative factors as log shares.
+2. **More patterns:**
+   - repeated equation shapes (the AST with names and constants abstracted);
+   - knots: one quantity read by units in several sectors (the "one quantity, two jobs" signature);
+   - co-movement clusters: lights whose J rows point the same way.
+
+### Pass 3: generic
+The dissect engine runs on any system that supplies nodes with layer tags, an evaluate(state) function and edges. The UFE adapter is the sieve core; packs and equations supply their own adapters.
+
+### Pass 4: outputs
+- DISSECT_<cand>.json (the tree for the click-through page);
+- SIEVE_DISSECT.md;
+- the agent verbs `dissect` and `explain`.
+
+### Pass 5: nothing new
