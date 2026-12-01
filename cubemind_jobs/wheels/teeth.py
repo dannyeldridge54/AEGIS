@@ -7,6 +7,7 @@
  T6 numbers       no crashed lens, no NaN/inf in any lens output
  T7 field         geometry facts present (chi, room); room left after both walls >= 0; walls = 2 when a dark wall is on
  T8 mirror        every engine file in the work copy is byte-identical to the repo copy (what is pushed is what ran)
+ T10 swallowed    no statement hidden inside a comment after ';' (C254; the bug that hit C234, C235, C237, C250)
 python teeth.py [cand ...]  -> cloud_runs/TEETH.json, prints PASS/FAIL per tooth"""
 import json, os, sys, math, glob, filecmp
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -47,6 +48,8 @@ def check(cand):
     out['T8 mirror'] = (not diff and not missing, f'differ {diff}; not in repo {missing}')
     import regress as RG   # C169 T9: numbers that moved with code and data unchanged = drift
     r9 = RG.check(cand); out['T9 numbers hold'] = (not r9['drift'], f"drift {r9['drift'][:4]}; expected changes re-blessed {r9.get('changed', [])[:4]}")
+    import swallow_guard as SG   # C254 T10
+    _sw = SG.scan(HERE); _sc = SG.control()['PASS']; out['T10 swallowed'] = (_sc and not _sw, f'control {_sc}; hits {dict(list(_sw.items())[:3])}')
     return out
 if __name__ == '__main__':
     import breathe_all as BA
