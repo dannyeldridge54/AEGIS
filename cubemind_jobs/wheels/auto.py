@@ -48,7 +48,7 @@ def slow_stages(ev):
         if name == 'dupes':
             try:
                 for c_ in ('quiver_onehost', 'quiver_mirror'):
-                    D_ = json.load(open(os.path.join(HERE, 'cloud_runs', f'DUPES_{c_}.json'))); new = [(x['superseded'], x['by']) for x in D_['found'] if (x['superseded'], x['by']) != ('xi_D', 'knob_branch')]
+                    D_ = json.load(open(os.path.join(HERE, 'cloud_runs', f'DUPES_{c_}.json'))); new = [(x['superseded'], x['by']) for x in D_['found'] if (x['superseded'], x['by']) not in {('xi_D', 'knob_branch'), ('dark_mismatch', 'dark_proton')}]   # C181: dark_proton is the explorer for the same wall (already kept out of the rings)
                     ev.append(f"dupes {c_}: control {'PASS' if D_['control_PASS'] else 'FAIL'}; new duplicates {new or 'none'}")
             except Exception as e: ev.append(f'dupes unreadable: {e}')
         if name == 'controls':

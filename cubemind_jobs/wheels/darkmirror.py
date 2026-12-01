@@ -147,3 +147,36 @@ def coulomb_sigma_m(d_a, d_p, v_kms, lnL=30.0):
 def ionization_control():
     X=residual_ionization(1.0,1.0,1.0,1.0,omega=0.0224)   # our hydrogen with C=1 must sit below the real 2e-4 (C<1 raises it)
     return dict(X_ours=X, ok=1e-6 < X < 2.5e-4)
+
+# ---- C181 speed: X_e(r) table on the mirror line (all dark constants are functions of r), stored on disk ----
+_XTAB = None
+def _xtab():
+    global _XTAB
+    if _XTAB is not None: return _XTAB
+    import hashlib, inspect, os, pickle, numpy as np
+    src = inspect.getsource(residual_ionization) + inspect.getsource(_dilations) + inspect.getsource(dark_radiation) + inspect.getsource(branching_max)
+    key = hashlib.sha256(src.encode()).hexdigest()[:16]; fn = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cloud_runs', f'.xe_table_{key}.pkl')
+    try: _XTAB = pickle.load(open(fn, 'rb')); return _XTAB
+    except Exception: pass
+    lr = np.linspace(0, 9, 361); X = []
+    for l in lr:
+        r = 10**l; D = dilations(r); xi = dark_radiation(r, branching_max(r, 0.3))['xi_today']
+        X.append(residual_ionization(D['d_e'], D['d_a'], D['d_p'], round(xi, 3)))
+    _XTAB = (lr, np.log(np.array(X)))
+    try: os.makedirs(os.path.dirname(fn), exist_ok=True); pickle.dump(_XTAB, open(fn + '.tmp', 'wb')); os.replace(fn + '.tmp', fn)
+    except Exception: pass
+    return _XTAB
+def ionization_at(r, d_e, d_a, d_p):
+    """X_e for the field: table lookup when the dark constants are the mirror line's, a direct solve otherwise."""
+    import math, numpy as np
+    D = dilations(r)
+    if 1 <= r <= 1e9 and all(abs(a/b - 1) < 1e-6 for a, b in ((d_e, D['d_e']), (d_a, D['d_a']), (d_p, D['d_p']))):
+        lr, lX = _xtab(); return float(math.exp(np.interp(math.log10(r), lr, lX)))
+    xi = dark_radiation(r, branching_max(r, 0.3))['xi_today']; return residual_ionization(d_e, d_a, d_p, round(xi, 3))
+def ionization_table_control():   # table vs direct solve at off-grid points
+    import numpy as np
+    errs = []
+    for r in (3.7e2, 4.6e4, 6.68e5, 4.89e7):
+        D = dilations(r); xi = dark_radiation(r, branching_max(r, 0.3))['xi_today']
+        a = ionization_at(r, D['d_e'], D['d_a'], D['d_p']); b = residual_ionization.__wrapped__(D['d_e'], D['d_a'], D['d_p'], round(xi, 3)); errs.append(abs(a/b - 1))
+    return dict(max_rel_err=max(errs), ok=max(errs) < 0.02)

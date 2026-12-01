@@ -469,7 +469,7 @@ def u57(dD_e=1.0, dD_a=1.0, dD_p=1.0, dD_h=0.0):
     clus = L['IN'] if b['sig_m'] < 0.5 else (L['EDGE'] if b['sig_m'] < 1 else L['OUT'])
     out = dict(sidm_dwarf=a['sig_m'], sidm_cluster=b['sig_m'], dark_R=a['R'], dark_H_GeV=a['mH_GeV'], light_cores=core, light_cluster=clus)
     if dD_h:   # C180 D1: leftover dark ions add Coulomb scattering (exploratory light, not the locked score)
-        xi = DM_.dark_radiation(dD_h, DM_.branching_max(dD_h, 0.3))['xi_today']; X = DM_.residual_ionization(dD_e, dD_a, dD_p, round(xi, 3))
+        X = DM_.ionization_at(dD_h, dD_e, dD_a, dD_p)   # C181: table on the mirror line, direct solve off it
         s30 = (1-X)**2*a['sig_m'] + X**2*DM_.coulomb_sigma_m(dD_a, dD_p, 30); s1k = (1-X)**2*b['sig_m'] + X**2*DM_.coulomb_sigma_m(dD_a, dD_p, 1000)
         out.update(dark_ionized=X, sidm_dwarf_ions=s30, sidm_cluster_ions=s1k,
                    light_cores_ions=L['IN'] if (0.5 <= s30 <= 10 and s1k < 0.5) else (L['EDGE'] if (0.2 <= s30 <= 30 and s1k < 1) else L['OUT']))
