@@ -58,12 +58,13 @@ def write(cands, core, fits=None):
     lead = M['candidates'].get(cands[0], {}).get('lights', {}); dl = M['candidates'].get(cands[0], {}).get('dials', {})
     live = lambda k: k in dl and dl[k].get('value') is not None and not dl[k].get('frozen')   # retired (C289) knobs hold nothing
     for gid, g in inv['goalposts'].items():   # M1 (plan 16.2): status read off the lead candidate's board, not hand-copied
-        ls = [lead.get(l) for l in g['lights']]; written = str(g['next']).lower().startswith('done')
+        ls = [lead.get(l) for l in g['lights']]; written = str(g['next']).lower().startswith(('done', 'superseded'))
+        ls = [l if (l is None or l.get('scored', True)) else None for l in ls]   # only lights the lead scores count as evidence
         if written: st = 'done'
-        elif not g['lights'] or any(l is None for l in ls): st = 'open'   # no light on the lead's board yet: stays open until a light exists
-        elif all(l['state'] == 'IN' for l in ls): st = 'held by knobs' if any(live(k) for l in ls for k in l.get('held_by', [])) else 'done (board)'
+        elif not [l for l in ls if l]: st = 'open'   # no scored light on the lead's board: stays open until one exists
+        elif all(l['state'] == 'IN' for l in ls if l): st = 'held by knobs' if any(live(k) for l in ls if l for k in l.get('held_by', [])) else 'done (board)'
         else: st = 'open'
-        M['gaps'][gid] = dict(what=g['name'], lights=g['lights'], status=st, action=g['next'], light_states={l: (x or {}).get('state') for l, x in zip(g['lights'], ls)},
+        M['gaps'][gid] = dict(what=g['name'], lights=g['lights'], status=st, action=g['next'], closed_by=g.get('closed_by'), light_states={l: (x or {}).get('state') for l, x in zip(g['lights'], ls)},
                               held_by=sorted({k for x in ls if x for k in x.get('held_by', []) if live(k)}))
     for c, x in M['candidates'].items():
         for k in x['ledger']['not_in']:

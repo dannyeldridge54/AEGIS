@@ -73,7 +73,7 @@ def build(cand):
             if cid in inv['preregs']: inv['preregs'][cid]['units'].append(u)
     # ---- goalposts
     for gp in json.load(open(os.path.join(HERE, 'goalposts.json')))['goalposts']:
-        inv['goalposts'][gp['id']] = dict(name=gp['name'], lights=gp.get('lights', []), kind=gp.get('kind'), next=gp.get('next'),
+        inv['goalposts'][gp['id']] = dict(name=gp['name'], lights=gp.get('lights_lead') or gp.get('lights', []), closed_by=gp.get('closed_by'), kind=gp.get('kind'), next=gp.get('next'),
                                           lit={l: L.get(l) for l in gp.get('lights', [])})
     # ---- candidates
     for c, v in CFG['candidates'].items():

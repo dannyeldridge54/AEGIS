@@ -23,7 +23,7 @@
    "knob_unit": false,
    "code_hash": "89a85d447a",
    "equation": null,
-   "seconds": 0.07235
+   "seconds": 0.077
   },
   "U3": {
    "title": "U3 tilt",
@@ -47,7 +47,7 @@
    "knob_unit": false,
    "code_hash": "7c94defdd6",
    "equation": null,
-   "seconds": 0.00019
+   "seconds": 0.0001
   },
   "U30": {
    "title": "U30 fold library",
@@ -128,7 +128,7 @@
    "knob_unit": false,
    "code_hash": "7c96151f72",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U32": {
    "title": "U32 fold observables vs data",
@@ -176,7 +176,7 @@
    "knob_unit": false,
    "code_hash": "0822fa6cdf",
    "equation": null,
-   "seconds": 0.00012
+   "seconds": 5e-05
   },
   "U33": {
    "title": "U33 dark ladder",
@@ -217,7 +217,7 @@
    "knob_unit": false,
    "code_hash": "5d397890e9",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U34": {
    "title": "U34 flavour and dark abundance",
@@ -256,7 +256,7 @@
    "knob_unit": false,
    "code_hash": "339697be29",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 0.0
   },
   "U35": {
    "title": "U35 volume balance",
@@ -351,7 +351,7 @@
    "knob_unit": false,
    "code_hash": "9e05a6d251",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 4e-05
   },
   "U37": {
    "title": "U37 fold fibre inflation",
@@ -446,7 +446,7 @@
    "knob_unit": false,
    "code_hash": "bfda269eea",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 6e-05
   },
   "U39": {
    "title": "U39 SUSY vs inflation scale",
@@ -542,7 +542,7 @@
    "knob_unit": false,
    "code_hash": "cffb4be1ee",
    "equation": null,
-   "seconds": 0.00011
+   "seconds": 3e-05
   },
   "U43": {
    "title": "U43 particle containers",
@@ -600,7 +600,7 @@
    "knob_unit": false,
    "code_hash": "181acfd17c",
    "equation": null,
-   "seconds": 0.00017
+   "seconds": 0.00015
   },
   "U44": {
    "title": "U44 unfolding rails",
@@ -671,7 +671,7 @@
    "knob_unit": false,
    "code_hash": "181acfd17c",
    "equation": null,
-   "seconds": 0.00011
+   "seconds": 0.00016
   },
   "U45": {
    "title": "U45 LVS closure",
@@ -709,7 +709,7 @@
    "knob_unit": false,
    "code_hash": "903c3f1a47",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 3e-05
   },
   "U46": {
    "title": "U46 atoms and light",
@@ -749,7 +749,7 @@
    "knob_unit": false,
    "code_hash": "181acfd17c",
    "equation": null,
-   "seconds": 9e-05
+   "seconds": 7e-05
   },
   "U47": {
    "title": "U47 unfolding lattice",
@@ -789,7 +789,7 @@
    "knob_unit": false,
    "code_hash": "181acfd17c",
    "equation": null,
-   "seconds": 0.0003
+   "seconds": 0.00023
   },
   "U48": {
    "title": "U48 dark wall (breathing cell)",
@@ -855,7 +855,7 @@
    "knob_unit": false,
    "code_hash": "12400a0683",
    "equation": null,
-   "seconds": 0.00024
+   "seconds": 0.00022
   },
   "U49": {
    "title": "U49 cosmic chronometers",
@@ -888,7 +888,7 @@
    "knob_unit": false,
    "code_hash": "cf24526a56",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U50": {
    "title": "U50 sound: CMB acoustic scale + DESI DR2 BAO",
@@ -920,7 +920,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 3e-05
   },
   "U58": {
    "title": "U58 does the sound ruler drift with time (C183)",
@@ -952,7 +952,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.00565
+   "seconds": 0.00209
   },
   "U59": {
    "title": "U59 dark radiation <-> ruler <-> drift <-> H0 (C184)",
@@ -984,7 +984,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.00173
+   "seconds": 0.00097
   },
   "U60": {
    "title": "U60 the last reheating: volume modulus split + axion dark radiation (C186)",
@@ -1027,7 +1027,7 @@
    "knob_unit": false,
    "code_hash": "de8430c037",
    "equation": null,
-   "seconds": 6e-05
+   "seconds": 4e-05
   },
   "U61": {
    "title": "U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)",
@@ -1067,7 +1067,7 @@
    "knob_unit": false,
    "code_hash": "004720e794",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 2e-05
   },
   "U62": {
    "title": "U62 DESI DR2 dark energy, three SN sets (C189)",
@@ -1098,7 +1098,7 @@
    "knob_unit": false,
    "code_hash": "6e7dcc5ea7",
    "equation": null,
-   "seconds": 0.00122
+   "seconds": 0.00095
   },
   "U65": {
    "title": "U65 blow-up inflation reference lens (C224, not counted)",
@@ -1165,7 +1165,7 @@
    "knob_unit": false,
    "code_hash": "3c60a9cc1c",
    "equation": null,
-   "seconds": 0.00011
+   "seconds": 6e-05
   },
   "U72": {
    "title": "U72 Lyman-alpha reach of the dark acoustic scale (C284)",
@@ -1230,7 +1230,7 @@
    "knob_unit": false,
    "code_hash": "a8695521a8",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U67": {
    "title": "U67 FCNC b to s gamma (C282)",
@@ -1264,7 +1264,7 @@
    "knob_unit": false,
    "code_hash": "54e878bc24",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U75": {
    "title": "U75 Higgs couplings kappa (C282)",
@@ -1294,7 +1294,7 @@
    "knob_unit": false,
    "code_hash": "271d0ceaf9",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 2e-05
   },
   "U66": {
    "title": "U66 electroweak precision S,T (C279)",
@@ -1328,7 +1328,7 @@
    "knob_unit": false,
    "code_hash": "e2a50cc956",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U70": {
    "title": "U70 stellar cooling and SN1987A axion (C279)",
@@ -1455,7 +1455,7 @@
    "knob_unit": false,
    "code_hash": "bafc9ca02a",
    "equation": null,
-   "seconds": 0.00038
+   "seconds": 0.00028
   },
   "U63": {
    "title": "U63 rolling dark energy through clocks, EP and birefringence (C194)",
@@ -1495,7 +1495,7 @@
    "knob_unit": false,
    "code_hash": "fde9bb7988",
    "equation": null,
-   "seconds": 0.00073
+   "seconds": 0.00058
   },
   "U51": {
    "title": "U51 growth and G drift",
@@ -1528,7 +1528,7 @@
    "knob_unit": false,
    "code_hash": "c3147941c1",
    "equation": null,
-   "seconds": 0.00066
+   "seconds": 0.0006
   },
   "U52": {
    "title": "U52 gravity sector",
@@ -1604,7 +1604,7 @@
    "knob_unit": false,
    "code_hash": "b96c261733",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U55": {
    "title": "U55 flavour knobs",
@@ -1643,7 +1643,7 @@
    "knob_unit": true,
    "code_hash": "d7c06c407f",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 3e-05
   },
   "U56": {
    "title": "U56 everyday nucleons and their dark twins",
@@ -1688,7 +1688,7 @@
    "knob_unit": false,
    "code_hash": "b89e84a14d",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 3e-05
   },
   "U57": {
    "title": "U57 dark atoms vs galaxy cores and clusters",
@@ -1735,7 +1735,7 @@
    "knob_unit": false,
    "code_hash": "c246e8899c",
    "equation": null,
-   "seconds": 0.00021
+   "seconds": 0.00012
   },
   "U53": {
    "title": "U53 weak mixing at the dP point",
@@ -1843,7 +1843,7 @@
    "knob_unit": false,
    "code_hash": "bc4ca6a905",
    "equation": null,
-   "seconds": 0.00037
+   "seconds": 0.00017
   },
   "U41": {
    "title": "U41 quiver flavour, axion DM, leptogenesis",
@@ -1888,7 +1888,7 @@
    "knob_unit": false,
    "code_hash": "f8e6cedf41",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 2e-05
   },
   "U29": {
    "title": "U29 inflaton-breaking coupling",
@@ -1959,7 +1959,7 @@
    "knob_unit": false,
    "code_hash": "3382d6b34b",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U27": {
    "title": "U27 families on the fold",
@@ -2058,7 +2058,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 0.00091
+   "seconds": 0.00078
   },
   "U5": {
    "title": "U5 volume mode",
@@ -2082,7 +2082,7 @@
    "knob_unit": false,
    "code_hash": "7c94defdd6",
    "equation": null,
-   "seconds": 8e-05
+   "seconds": 6e-05
   },
   "U5h": {
    "title": "U5h hold strength",
@@ -2141,7 +2141,7 @@
    "knob_unit": false,
    "code_hash": "02aae8e885",
    "equation": null,
-   "seconds": 0.00012
+   "seconds": 3e-05
   },
   "U7": {
    "title": "U7 visible cycle",
@@ -2165,7 +2165,7 @@
    "knob_unit": false,
    "code_hash": "7c94defdd6",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 2e-05
   },
   "U8": {
    "title": "U8 two couplings",
@@ -2248,7 +2248,7 @@
    "knob_unit": false,
    "code_hash": "e639b50016",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U10a": {
    "title": "U10a modulus mass ratio",
@@ -2298,7 +2298,7 @@
    "knob_unit": false,
    "code_hash": "7c94defdd6",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 4e-05
   },
   "U10c": {
    "title": "U10c release residual",
@@ -2322,7 +2322,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 8e-05
+   "seconds": 6e-05
   },
   "U10": {
    "title": "U10 \u0394N_eff (modulus)",
@@ -2351,7 +2351,7 @@
    "knob_unit": false,
    "code_hash": "1f1b5cae69",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U11": {
    "title": "U11 baryogenesis",
@@ -2399,7 +2399,7 @@
    "knob_unit": false,
    "code_hash": "712ff11706",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U12h": {
    "title": "U12h tan beta from the Higgs mass",
@@ -2434,7 +2434,7 @@
    "knob_unit": false,
    "code_hash": "2b67c46c79",
    "equation": null,
-   "seconds": 0.00052
+   "seconds": 0.00043
   },
   "U13": {
    "title": "U13 Higgs vs stability",
@@ -2500,7 +2500,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 2e-05
   },
   "U12t": {
    "title": "U12t tan beta (RG)",
@@ -2714,7 +2714,7 @@
    "knob_unit": false,
    "code_hash": "b6b666ef0f",
    "equation": null,
-   "seconds": 6e-05
+   "seconds": 0.0001
   },
   "U25": {
    "title": "U25 visible sector placement",
@@ -2747,7 +2747,7 @@
    "knob_unit": false,
    "code_hash": "f3c2808ee6",
    "equation": null,
-   "seconds": 0.00019
+   "seconds": 0.00012
   },
   "U26": {
    "title": "U26 assumption lights",
@@ -2791,7 +2791,7 @@
    "knob_unit": false,
    "code_hash": "12c5fa3903",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U15": {
    "title": "U15 hidden condensate",
@@ -2947,7 +2947,7 @@
    "knob_unit": false,
    "code_hash": "4007b88792",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 3e-05
   },
   "U19": {
    "title": "U19 BBN",
@@ -2979,7 +2979,7 @@
    "knob_unit": false,
    "code_hash": "d6586317ab",
    "equation": null,
-   "seconds": 0.00101
+   "seconds": 0.00126
   },
   "U20": {
    "title": "U20 proton",
@@ -3008,7 +3008,7 @@
    "knob_unit": false,
    "code_hash": "8672d5698d",
    "equation": null,
-   "seconds": 0.00014
+   "seconds": 0.00023
   }
  },
  "dials": {
@@ -7719,6 +7719,7 @@
     "U27:hypercharge",
     "U30:PS_to_SM_library"
    ],
+   "closed_by": null,
    "kind": "theory",
    "next": "done on fold 45 (stage 4)",
    "lit": {
@@ -7731,6 +7732,7 @@
    "lights": [
     "U27:PS_vectorlike"
    ],
+   "closed_by": null,
    "kind": "theory",
    "next": "done on fold 45",
    "lit": {
@@ -7742,6 +7744,7 @@
    "lights": [
     "U31:higgs_count"
    ],
+   "closed_by": null,
    "kind": "tool",
    "next": "theta parity on B\u2229C needs line-bundle cohomology (install a cohomology tool)",
    "lit": {
@@ -7754,6 +7757,7 @@
     "U27:v6_fS",
     "U31:PS_coupling_match"
    ],
+   "closed_by": null,
    "kind": "theory",
    "next": "done: g_s 0.29-0.44",
    "lit": {
@@ -7766,6 +7770,7 @@
    "lights": [
     "U35:volume_balance"
    ],
+   "closed_by": null,
    "kind": "theory",
    "next": "done on the fibre branch (Vol ~ 100)",
    "lit": {
@@ -7775,10 +7780,11 @@
   "G06": {
    "name": "inflation n_s, r",
    "lights": [
-    "U37:fibre_ns",
-    "U37:fibre_r",
-    "U4:n_s"
+    "U4:n_s",
+    "U4:r",
+    "U4:running"
    ],
+   "closed_by": "C286",
    "kind": "data",
    "next": "r ~ 0.005: Simons Observatory / LiteBIRD",
    "lit": {
@@ -7795,6 +7801,7 @@
     "U12h:higgs_tanb",
     "U39:susy_inflation"
    ],
+   "closed_by": null,
    "kind": "theory",
    "next": "IN for the quiver (sequestered p = 1, m_stop 1.5e9, tan beta 1.3). Fold 45 (bulk D7) OUT.",
    "lit": {
@@ -7807,8 +7814,10 @@
   "G08": {
    "name": "radiative EWSB at the weak scale",
    "lights": [
-    "U38:radiative_EWSB"
+    "U12t:ewsb",
+    "U38:no_tachyon"
    ],
+   "closed_by": "C202",
    "kind": "theory",
    "next": "after G07: m_Hu^2 zero crossing near 1e2-1e3 GeV",
    "lit": {
@@ -7818,9 +7827,10 @@
   "G09": {
    "name": "neutrino masses",
    "lights": [
-    "U34:neutrino_mass",
-    "U40:nu_inverse"
+    "U40:nu_inverse",
+    "U40:nu_osc_scale"
    ],
+   "closed_by": "C156",
    "kind": "theory",
    "next": "D7 folds: E3 charge-forbidden. Quiver: PS-VEV Majorana gives m_nu ~ 5 keV (OUT); inverse seesaw with 77-sector singlets available (EDGE) - quantify",
    "lit": {
@@ -7831,8 +7841,9 @@
   "G10": {
    "name": "neutrino mixing theta12",
    "lights": [
-    "U4:theta12"
+    "U42:PMNS"
    ],
+   "closed_by": "C197",
    "kind": "theory",
    "next": "derive mixing from the fold (replace the imposed TM1 ring)",
    "lit": {
@@ -7842,10 +7853,10 @@
   "G11": {
    "name": "dark matter identity + abundance",
    "lights": [
-    "U33:dark_abundance",
-    "U34:dark_abundance_band",
-    "U31:hidden_weak"
+    "U48:dark_amount",
+    "U44:dark_matter_Omega_c_h2_from_the_field"
    ],
+   "closed_by": "C151/C192",
    "kind": "theory",
    "next": "Bogoliubov integral for the portal dark glueballs; or LSP/axion DM",
    "lit": {
@@ -7859,6 +7870,7 @@
    "lights": [
     "U36:matter_asymmetry"
    ],
+   "closed_by": null,
    "kind": "theory",
    "next": "axiogenesis / Affleck-Dine unit (rotating field)",
    "lit": {
@@ -7870,6 +7882,7 @@
    "lights": [
     "U36:W0_explicit"
    ],
+   "closed_by": null,
    "kind": "theory",
    "next": "solve G3 = F3 - tau H3 for W0 ~ 0.03 inside the D3 room",
    "lit": {
@@ -7883,6 +7896,7 @@
     "U37:fibre_visible",
     "U32:alpha_drift"
    ],
+   "closed_by": null,
    "kind": "theory",
    "next": "fibre modulus minimum + mass after inflation",
    "lit": {
@@ -7896,6 +7910,7 @@
    "lights": [
     "U36:birefringence"
    ],
+   "closed_by": null,
    "kind": "data",
    "next": "calibrated beta (SO / CLASS); record lock BIREF-NULL",
    "lit": {
@@ -7905,10 +7920,11 @@
   "G16": {
    "name": "dark energy evolution",
    "lights": [
-    "U18:PantheonP",
-    "U18:Union3",
-    "U18:DESY5"
+    "U62:desi_dark_energy",
+    "U58:drift",
+    "U51:growth"
    ],
+   "closed_by": "C287 (DESI DR2 + DES-Dovekie)",
    "kind": "data",
    "next": "DESI DR3",
    "lit": {
@@ -7925,6 +7941,7 @@
     "U19:Yp19",
     "U24:Neff"
    ],
+   "closed_by": null,
    "kind": "data",
    "next": "D/H, Y_p, N_eff refreshes",
    "lit": {
@@ -7939,6 +7956,7 @@
    "lights": [
     "U4:running"
    ],
+   "closed_by": null,
    "kind": "data",
    "next": "ACT/SO running",
    "lit": {
@@ -7950,8 +7968,9 @@
    "lights": [
     "U32:KL_mue"
    ],
+   "closed_by": null,
    "kind": "data",
-   "next": "fold 45 predicts BR 4e-14 .. 4e-12: next K_L -> mu e search",
+   "next": "waiting on data: fold-45 prediction BR(K_L -> mu e) 4e-14..4e-12; the quiver lead has no leptoquark light scored - next K_L -> mu e search",
    "lit": {
     "U32:KL_mue": "IN"
    }
@@ -7960,12 +7979,12 @@
    "name": "monopoles, strings, proton, EP, clocks",
    "lights": [
     "U28:monopoles",
-    "U36:cosmic_strings",
     "U23:proton",
     "U32:EP",
     "U32:alpha_drift",
     "U40:mono_r"
    ],
+   "closed_by": "quiver lead",
    "kind": "theory",
    "next": "quiver: PS broken during inflation needs H_inf <= M_PS/3 -> r <= 1.0e-4 (prediction); fold 45 done",
    "lit": {
@@ -7986,6 +8005,7 @@
     "U42:CKM",
     "U42:PMNS"
    ],
+   "closed_by": null,
    "kind": "theory+geometry",
    "next": "C137: at every dP point checked (Z3, dP1 eq. 47, dP3 unique tiling) the cubic superpotential leaves (0, M, M); one higher-order ratio Phi/Lambda splits M -> (m, M); lightest family from D7/non-perturbative states. Next: G32 quartic terms.",
    "lit": {
@@ -8001,6 +8021,7 @@
    "lights": [
     "U48:lensing_S8_DES"
    ],
+   "closed_by": null,
    "kind": "calculation",
    "next": "replace the toy S8 formula with a dark-acoustic transfer function; scan d_p > 1e3 (DES needs ~3e4)",
    "lit": {
@@ -8012,6 +8033,7 @@
    "lights": [
     "U44:BBN_elements_Li7H"
    ],
+   "closed_by": null,
    "kind": "data+calculation",
    "next": "stellar-depletion container (Spite plateau systematics) or a late decay on the field",
    "lit": {
@@ -8022,8 +8044,9 @@
    "name": "matter asymmetry eta_B (both walls)",
    "lights": [
     "U36:matter_asymmetry",
-    "U41:leptogenesis"
+    "U36:asymmetry_tuning"
    ],
+   "closed_by": "C213-C217",
    "kind": "theory",
    "next": "one mechanism that makes visible and dark asymmetries together (kappa = 5.36 from gravity); wire eta_B registry",
    "lit": {
@@ -8036,6 +8059,7 @@
    "lights": [
     "U29:breaking_during_inflation"
    ],
+   "closed_by": null,
    "kind": "calculation",
    "next": "derive c_H from the Kahler coupling of the PS field to the inflaton sector",
    "lit": {
@@ -8048,6 +8072,7 @@
     "U36:W0_explicit",
     "U45:LVS_closure"
    ],
+   "closed_by": null,
    "kind": "calculation",
    "next": "flux solve on adf9c88ce30c:x1 with W0 window 10-100, g_s 0.12",
    "lit": {
@@ -8061,6 +8086,7 @@
     "U48:self_interaction",
     "U48:extra_radiation"
    ],
+   "closed_by": null,
    "kind": "geometry",
    "next": "C151: exact copy at a second invariant dP3 point (a723) broken by ONE number r = v_D/v gives d_e = r, d_a = 1.07, d_p = 70 at r = 1e4 (QED/QCD running with thresholds x r); self-interaction IN for r >= 1969 (EDGE from 858). Three masters -> one. Open: derive r (dark Higgs mass parameter at the dark point) and xi_D (asymmetric reheating between the two points). quiver_mirror: its host adf9 has only ONE invariant singular point (P2) -> its dark wall has no geometric home (a gap; the wall is carried as a hypothesis there). C152: equal inflaton feeding of both copies gives dN_eff = 9.6 (control: r = 1 reproduces D1646 case A, 7.40); N_eff 2.99 +- 0.07 allows Gamma_D/Gamma_V <= 0.9% -> the inflaton must couple >= ~110x more strongly to the visible dP3 point than to the dark one (a geometric requirement on where SERAPIS lives on a723).",
    "lit": {
@@ -8070,7 +8096,16 @@
   },
   "G28": {
    "name": "uncaught data",
-   "lights": [],
+   "lights": [
+    "U4:delta_CP",
+    "U36:matter_asymmetry",
+    "U54:nHz_GW",
+    "U42:lepton_masses",
+    "U4:alpha_s",
+    "U4:m_bb",
+    "U54:LHC_wino"
+   ],
+   "closed_by": "registry lenses",
    "kind": "wiring",
    "next": "lenses for delta_CP, eta_B, NANOGrav, m_tau/m_mu, alpha_s lattice; read m_bb, gluino/wino limits from the registry",
    "lit": {}
@@ -8078,8 +8113,9 @@
   "G29": {
    "name": "free cups",
    "lights": [],
+   "closed_by": null,
    "kind": "wiring",
-   "next": "MR mechanism, beta_c_gamma, tan beta, laces eps/theta2: add lenses that catch them or mark inert on this branch",
+   "next": "done: C281 Fisher + C289 census - free directions are Fisher-dead; 5 knobs retired; every remaining knob holds named lights",
    "lit": {}
   },
   "G30": {
@@ -8090,6 +8126,7 @@
     "U18:DESY5",
     "U50:sound"
    ],
+   "closed_by": null,
    "kind": "theory",
    "next": "C131 ping-pong over all 62 notes (4 compass orders agree): the thread must land at w0 -0.550, wa -1.256 (omega_m 0.1420, h 0.646), crossing w = -1 at z 0.56; walls: CMB theta* and DESI LRG1-LRG3+ELG1 (middle band). Derive the torsion thread F(a) on this host and test whether it gives that point.",
    "lit": {
@@ -8101,7 +8138,11 @@
   },
   "G31": {
    "name": "hypercharge massless at the dP3 point",
-   "lights": [],
+   "lights": [
+    "U53:hypercharge_D7",
+    "U27:hypercharge"
+   ],
+   "closed_by": "C159",
    "kind": "geometry",
    "next": "map dual-collection c1 classes onto the host lattice; anomaly-free combination on the trivial 2-cycle C159: hypercharge at dP3 needs k_Y 2.265 (D3 nodes give 1.123). One D7 U(1) works only on a 4-cycle of size tau_Y = 20.8/c^2 (c = 1/2 -> 83, c = 1 -> 21); the two LVS cycles (1.64, 1270) miss it. a723d5aa1c7b:x2 has h11 = 13, so 11 further Kahler moduli exist: stabilise one at tau_Y (D-term or loop) and check the hypercharge combination stays massless (Stueckelberg).",
    "lit": {}
@@ -8114,6 +8155,7 @@
     "U42:lepton_masses",
     "U42:CKM"
    ],
+   "closed_by": null,
    "kind": "theory",
    "next": "C137: superpotential DERIVED and unique (dimer face rule; Z3 control PASS). Cubic order: each sector rank 2 with a DEGENERATE pair (one Higgs per U(1) node) - hierarchy needs quartic terms with a blow-up VEV (Phi/Lambda, the r of M5). Next: enumerate gauge-invariant quartic loops at the dP3 point, then rerun the fermion wheel with them.",
    "lit": {
@@ -8126,9 +8168,10 @@
   "G33": {
    "name": "unification without PS",
    "lights": [
-    "U31:PS_coupling_match",
-    "U28:PS_scale"
+    "U53:a2_a3_meet",
+    "U53:sin2w"
    ],
+   "closed_by": "C148",
    "kind": "calculation",
    "next": "SM-like quiver: gauge couplings from fractional-brane volumes (blow-up modes); redo running_unify for U(3)xU(2)xU(1)s; monopole/PS lenses n/a if PS dropped C159: hypercharge at dP3 needs k_Y 2.265 (D3 nodes give 1.123). One D7 U(1) works only on a 4-cycle of size tau_Y = 20.8/c^2 (c = 1/2 -> 83, c = 1 -> 21); the two LVS cycles (1.64, 1270) miss it. a723d5aa1c7b:x2 has h11 = 13, so 11 further Kahler moduli exist: stabilise one at tau_Y (D-term or loop) and check the hypercharge combination stays massless (Stueckelberg).",
    "lit": {
@@ -8138,84 +8181,131 @@
   },
   "G34": {
    "name": "D7 tadpole 24 on 8a75f0913562:x1",
-   "lights": [],
+   "lights": [
+    "U27:D7_tadpole",
+    "U26:tadpole_room"
+   ],
+   "closed_by": "host change",
    "kind": "geometry",
-   "next": "place 24 D7 intersections (anomaly vector) within room 225 + Whitney/FW checks",
+   "next": "superseded: host 8a75f0913562 dropped; the lead host a723d5aa1c7b:x2 carries the D7 tadpole on U27:D7_tadpole / U26:tadpole_room",
    "lit": {}
   },
   "G35": {
    "name": "full CMB power spectra (TT/TE/EE) + CMB lensing",
    "lights": [],
+   "closed_by": null,
    "kind": "data",
    "next": "Planck/ACT likelihood (or a CAMB-based compressed set with amplitude, n_s, N_eff, Y_p) - replaces distance priors and the toy S8",
    "lit": {}
   },
   "G36": {
    "name": "supernova systematics swap",
-   "lights": [],
+   "lights": [
+    "U18:PantheonP",
+    "U18:Union3",
+    "U18:DESY5"
+   ],
+   "closed_by": "C287",
    "kind": "test",
-   "next": "rerun the song with Union3 and DES-Y5 in place of Pantheon+; the w0,wa answer must not hinge on one SN set",
+   "next": "done: C287 data slots - the SN set is a rail (regcache.slot DES_SN); U18 carries Pantheon+, Union3 and DES-Y5 side by side",
    "lit": {}
   },
   "G37": {
    "name": "real error bars",
    "lights": [],
+   "closed_by": null,
    "kind": "test",
    "next": "MCMC (or nested sampling with evidence) over the master state, replacing the Laplace approximation; Bayesian evidence vs LCDM",
    "lit": {}
   },
   "G38": {
    "name": "dark-wall direct detection",
-   "lights": [],
+   "lights": [
+    "U68:direct_detection"
+   ],
+   "closed_by": "C283",
    "kind": "data",
    "next": "heavy dark proton (~3e8 GeV) with millicharge eps: XENONnT/LZ/PandaX limits and their reach",
    "lit": {}
   },
   "G39": {
    "name": "dark-wall small-scale structure",
-   "lights": [],
+   "lights": [
+    "U72:lyman_alpha",
+    "U57:cores",
+    "U57:cluster"
+   ],
+   "closed_by": "C284/C180",
    "kind": "data",
    "next": "Lyman-alpha forest power, Milky Way satellites, dwarf-galaxy cores, Gaia dark-disk limits: dark atoms that cool and clump",
    "lit": {}
   },
   "G40": {
    "name": "GW backgrounds as notes",
-   "lights": [],
+   "lights": [
+    "U54:nHz_GW",
+    "U32:GW_PS"
+   ],
+   "closed_by": "C188",
    "kind": "data",
    "next": "NANOGrav/PTA spectrum, LIGO-Virgo O4 stochastic limit, LISA band forecast: one note per breaking point",
    "lit": {}
   },
   "G41": {
    "name": "neutrino oscillation full fit",
-   "lights": [],
+   "lights": [
+    "U42:PMNS",
+    "U42:nu_split",
+    "U42:nu_CP",
+    "U74:katrin",
+    "U4:sum_mnu"
+   ],
+   "closed_by": "C285",
    "kind": "data",
    "next": "NuFIT/JUNO/T2K/NOvA likelihood for ordering, delta_CP and the dark-neutrino lace (pseudo-Dirac search)",
    "lit": {}
   },
   "G42": {
    "name": "the inflaton of the quiver branch",
-   "lights": [],
+   "lights": [
+    "U4:n_s",
+    "U4:r",
+    "U4:cobe"
+   ],
+   "closed_by": "C286",
    "kind": "theory",
    "next": "which field inflates (thread branch), its potential on the host, and the r <= 5e-5 prediction from it, not a dial",
    "lit": {}
   },
   "G43": {
    "name": "reheating derived",
-   "lights": [],
+   "lights": [
+    "U44:reheating_T_rh_gt_5_MeV",
+    "U44:moduli_volume_modulus_decays_before_BBN"
+   ],
+   "closed_by": "blow-up modulus decay",
    "kind": "theory",
    "next": "T_rh from the inflaton decay width on the host (now a free master choice)",
    "lit": {}
   },
   "G44": {
    "name": "Higgs mass and EWSB from the quiver",
-   "lights": [],
+   "lights": [
+    "U75:higgs_couplings",
+    "U12h:higgs_tanb",
+    "U12t:ewsb"
+   ],
+   "closed_by": "C202/C288",
    "kind": "theory",
    "next": "radiative EWSB is EDGE: soft terms at the dP point -> m_h 125 GeV",
    "lit": {}
   },
   "G45": {
    "name": "the size of dark energy itself",
-   "lights": [],
+   "lights": [
+    "U44:dark_energy_Omega_Lambda"
+   ],
+   "closed_by": "declared input",
    "kind": "theory",
    "next": "Omega_Lambda is open: the uplift / vacuum energy on the host (the cosmological constant problem); the song says it is near-constant",
    "lit": {}
@@ -8223,6 +8313,7 @@
   "G46": {
    "name": "scalar field on both sides",
    "lights": [],
+   "closed_by": null,
    "kind": "theory",
    "next": "the visible and dark scalar potentials mirrored across the flip with the bounce dilations; dark breaking points on the same clock",
    "lit": {}
@@ -8230,6 +8321,7 @@
   "G47": {
    "name": "the equation write-up",
    "lights": [],
+   "closed_by": null,
    "kind": "assembly",
    "next": "one document: every derived piece, its number, the notes that test it, the ledger of chosen vs derived; regenerate from the wheel",
    "lit": {}
@@ -8240,6 +8332,7 @@
     "U42:up_masses",
     "U42:down_masses"
    ],
+   "closed_by": null,
    "kind": "theory",
    "next": "gauge-invariant 4- and 5-loops of the 18-field quiver times blow-up modes; their coefficient Phi/Lambda sets m2/m3 = 3.6e-3 (up), 1.9e-2 (down)",
    "lit": {
@@ -8253,6 +8346,7 @@
     "U42:lepton_masses",
     "U42:PMNS"
    ],
+   "closed_by": null,
    "kind": "theory",
    "next": "U2-U1 arrows are only the 3 Higgs candidates a_i3: lepton doublets and e_R must come from D7 (37) states - place them and their Yukawas C155 D1: the matter asymmetry (Affleck-Dine along L Hu1) needs the lightest-flavour neutrino Dirac Yukawa y_nu1 > sqrt(m_soft/mu) = 0.26 (one-host) / 0.25 (mirror), with m_nu1 <= 7.3e-7 / 2.1e-8 eV. Build the D7 lepton sector and read y_nu1.",
    "lit": {
@@ -8263,6 +8357,7 @@
   "G50": {
    "name": "dark wall uses tadpole room",
    "lights": [],
+   "closed_by": null,
    "kind": "geometry",
    "next": "the dark-wall branes at the swapped dP1 pair carry D3/D7 charge: subtract it from the host room (now only the visible quiver is counted)",
    "lit": {}
@@ -8270,6 +8365,7 @@
   "G51": {
    "name": "dark sector anomalies and tadpoles",
    "lights": [],
+   "closed_by": null,
    "kind": "theory",
    "next": "the mirror quiver at the image point must cancel its own anomalies with its own D7s; not computed",
    "lit": {}
@@ -8277,27 +8373,44 @@
   "G52": {
    "name": "K-theory / global charge consistency",
    "lights": [],
+   "closed_by": null,
    "kind": "geometry",
    "next": "discrete (K-theory) tadpoles of the whole O7/O3 configuration with both walls",
    "lit": {}
   },
   "G53": {
    "name": "Freed-Witten and flux quantisation at the dP3 point",
-   "lights": [],
+   "lights": [
+    "U26:FW",
+    "U27:FW_visible"
+   ],
+   "closed_by": "partial: FW on the visible D7s only",
    "kind": "geometry",
    "next": "half-integral flux conditions on the D7s meeting the dP3 point (O7 is non-spin on adf9)",
    "lit": {}
   },
   "G54": {
    "name": "moduli stabilisation of the blow-up and dilaton with both walls",
-   "lights": [],
+   "lights": [
+    "U52:moduli_BBN",
+    "U60:moduli_last",
+    "U45:small_cycle_control",
+    "U44:moduli_volume_modulus_decays_before_BBN"
+   ],
+   "closed_by": "partial: volume and blow-up; dP1 dark blow-up not separate",
    "kind": "theory",
    "next": "the dP3 and dP1 blow-up modes and the dilaton need masses; check no light modulus spoils BBN or fifth-force bounds",
    "lit": {}
   },
   "G55": {
    "name": "gravity-sector tests",
-   "lights": [],
+   "lights": [
+    "U52:fifth_force",
+    "U52:GW_speed",
+    "U32:EP",
+    "U73:superradiance"
+   ],
+   "closed_by": "C285",
    "kind": "data",
    "next": "fifth force / inverse-square law (Eot-Wash), GW speed (GW170817), Lorentz violation - no lens yet",
    "lit": {}
@@ -8305,48 +8418,71 @@
   "G56": {
    "name": "one candidate, one host",
    "lights": [],
+   "closed_by": null,
    "kind": "assembly",
-   "next": "build the dP3 + swapped-dP1 candidate on a723d5aa1c7b:x2 and rerun everything there",
+   "next": "done: the one-host candidates (quiver_onehost, quiver_onehost_lbu) live on a723d5aa1c7b:x2 with both walls",
    "lit": {}
   },
   "G57": {
    "name": "neutron dark decay",
-   "lights": [],
+   "lights": [
+    "U43:neutron_lifetime_beam",
+    "U43:neutron_lifetime_bottle"
+   ],
+   "closed_by": "knob container",
    "kind": null,
    "next": "beam vs bottle lifetime: a dark n branch of ~0.2-1.4 % (knob container)",
    "lit": {}
   },
   "G58": {
    "name": "lithium-7 destruction",
-   "lights": [],
+   "lights": [
+    "U44:BBN_elements_Li7H"
+   ],
+   "closed_by": "knob container",
    "kind": null,
    "next": "late Li7 destruction factor 2.4-5.6 (knob container)",
    "lit": {}
   },
   "G59": {
    "name": "birefringence angle",
-   "lights": [],
+   "lights": [
+    "U36:birefringence"
+   ],
+   "closed_by": "knob container",
    "kind": null,
    "next": "a light-axion rotation of 0.16-0.39 deg if the angle is calibrated (knob container)",
    "lit": {}
   },
   "G60": {
    "name": "isolated O3 points",
-   "lights": [],
+   "lights": [
+    "U36:O3_poles"
+   ],
+   "closed_by": "knob container",
    "kind": null,
    "next": "count the O3 fixed points on the host (knob container)",
    "lit": {}
   },
   "G61": {
    "name": "hidden condensate scale",
-   "lights": [],
+   "lights": [
+    "U22:hidden_cosmo",
+    "U22:hidden_EFT"
+   ],
+   "closed_by": "knob container",
    "kind": null,
    "next": "hidden sector scale x0.002-0.5 of the LVS estimate (knob container)",
    "lit": {}
   },
   "G62": {
    "name": "dark energy (w0, wa)",
-   "lights": [],
+   "lights": [
+    "U62:desi_dark_energy",
+    "U58:drift",
+    "U18:DESY5"
+   ],
+   "closed_by": "C287",
    "kind": null,
    "next": "sound + growth prefer w0 ~ -1.03..-1.1, wa ~ -0.06..-0.38 (joint band C162_w0wa_joint)",
    "lit": {}
@@ -12219,14 +12355,12 @@
    "G26",
    "G27",
    "G28",
-   "G29",
    "G30",
    "G31",
    "G32",
    "G33",
    "G34",
    "G35",
-   "G36",
    "G37",
    "G38",
    "G39",
@@ -12246,7 +12380,6 @@
    "G53",
    "G54",
    "G55",
-   "G56",
    "G57",
    "G58",
    "G59",

@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 10:26",
+ "t": "2026-12-01 10:29",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -788,7 +788,7 @@
   "G19 PS leptoquarks K_L -> mu e": {
    "source": "D goalpost",
    "kind": "data",
-   "closes": "fold 45 predicts BR 4e-14 .. 4e-12: next K_L -> mu e search",
+   "closes": "waiting on data: fold-45 prediction BR(K_L -> mu e) 4e-14..4e-12; the quiver lead has no leptoquark light scored - next K_L -> mu e search",
    "goalpost": "G19",
    "status": "open",
    "note": "",
@@ -881,15 +881,6 @@
    "note": "",
    "prepared": []
   },
-  "G29 free cups": {
-   "source": "D goalpost",
-   "kind": "wiring",
-   "closes": "MR mechanism, beta_c_gamma, tan beta, laces eps/theta2: add lenses that catch them or mark inert on this branch",
-   "goalpost": "G29",
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "G30 dark energy from the geometry": {
    "source": "D goalpost",
    "kind": "theory",
@@ -929,7 +920,7 @@
   "G34 D7 tadpole 24 on 8a75f0913562:x1": {
    "source": "D goalpost",
    "kind": "geometry",
-   "closes": "place 24 D7 intersections (anomaly vector) within room 225 + Whitney/FW checks",
+   "closes": "superseded: host 8a75f0913562 dropped; the lead host a723d5aa1c7b:x2 carries the D7 tadpole on U27:D7_tadpole / U26:tadpole_room",
    "goalpost": "G34",
    "status": "open",
    "note": "",
@@ -946,15 +937,6 @@
     "CMB TT/TE/EE likelihood",
     "CMB lensing amplitude vs S8 lenses"
    ]
-  },
-  "G36 supernova systematics swap": {
-   "source": "D goalpost",
-   "kind": "test",
-   "closes": "rerun the song with Union3 and DES-Y5 in place of Pantheon+; the w0,wa answer must not hinge on one SN set",
-   "goalpost": "G36",
-   "status": "open",
-   "note": "",
-   "prepared": []
   },
   "G37 real error bars": {
    "source": "D goalpost",
@@ -1156,21 +1138,6 @@
    "status": "open",
    "note": "",
    "prepared": []
-  },
-  "G56 one candidate, one host": {
-   "source": "D goalpost",
-   "kind": "assembly",
-   "closes": "build the dP3 + swapped-dP1 candidate on a723d5aa1c7b:x2 and rerun everything there",
-   "goalpost": "G56",
-   "status": "open",
-   "note": "",
-   "prepared": [
-    "dP3 quiver spectrum and anomalies on a723d5aa1c7b:x2",
-    "LVS closure with a723 chi (72) and its room (136)",
-    "D7 placement for 24 + mirror D7s within room 136",
-    "unification for the SM-like quiver at dP3 (G33)",
-    "U(1) mass matrix on a723 (which combination is hypercharge)"
-   ]
   },
   "G57 neutron dark decay": {
    "source": "D goalpost",
@@ -2378,6 +2345,39 @@
    "note": "",
    "prepared": []
   },
+  "G29 free cups": {
+   "source": "D goalpost",
+   "kind": "wiring",
+   "closes": "MR mechanism, beta_c_gamma, tan beta, laces eps/theta2: add lenses that catch them or mark inert on this branch",
+   "goalpost": "G29",
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 10:29",
+   "prepared": []
+  },
+  "G36 supernova systematics swap": {
+   "source": "D goalpost",
+   "kind": "test",
+   "closes": "rerun the song with Union3 and DES-Y5 in place of Pantheon+; the w0,wa answer must not hinge on one SN set",
+   "goalpost": "G36",
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 10:29",
+   "prepared": []
+  },
+  "G56 one candidate, one host": {
+   "source": "D goalpost",
+   "kind": "assembly",
+   "closes": "build the dP3 + swapped-dP1 candidate on a723d5aa1c7b:x2 and rerun everything there",
+   "goalpost": "G56",
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 10:29",
+   "prepared": [
+    "dP3 quiver spectrum and anomalies on a723d5aa1c7b:x2",
+    "LVS closure with a723 chi (72) and its room (136)",
+    "D7 placement for 24 + mirror D7s within room 136",
+    "unification for the SM-like quiver at dP3 (G33)",
+    "U(1) mass matrix on a723 (which combination is hypercharge)"
+   ]
+  },
   "c293_markov_tree.py not in the repo copy": {
    "source": "M repo sync",
    "kind": "wiring",
@@ -2646,6 +2646,51 @@
    "goalpost": null,
    "status": "closed",
    "note": "closed by the wheel 2026-12-01 04:15",
+   "prepared": []
+  },
+  "[G56 opened] dP3 quiver spectrum and anomalies on a723d5aa1c7b:x2": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "dP3 quiver spectrum and anomalies on a723d5aa1c7b:x2",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G56 closed",
+   "prepared": []
+  },
+  "[G56 opened] LVS closure with a723 chi (72) and its room (136)": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "LVS closure with a723 chi (72) and its room (136)",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G56 closed",
+   "prepared": []
+  },
+  "[G56 opened] D7 placement for 24 + mirror D7s within room 136": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "D7 placement for 24 + mirror D7s within room 136",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G56 closed",
+   "prepared": []
+  },
+  "[G56 opened] unification for the SM-like quiver at dP3 (G33)": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "unification for the SM-like quiver at dP3 (G33)",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G56 closed",
+   "prepared": []
+  },
+  "[G56 opened] U(1) mass matrix on a723 (which combination is hypercharge)": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "U(1) mass matrix on a723 (which combination is hypercharge)",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G56 closed",
    "prepared": []
   }
  }

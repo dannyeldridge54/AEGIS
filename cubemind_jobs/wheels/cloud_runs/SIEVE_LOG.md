@@ -216,3 +216,16 @@
 - TEETH: all PASS
 - drift check: none
 - timing build 2.0s parity 2.2s fit 12.5s intake 0.0s report+map 13.8s dissect 2.9s lens 136.5s inventory 1.9s bookkeeping 35.9s controls 4.5s teeth 11.5s total 235.4s
+
+## SIEVE cycle 2026-12-01 10:29
+- PARITY PASS / SIGN PASS
+- quiver_onehost_lbu: score 12 (island holds); not IN ['U36:O3_poles', 'U39:lvs_barrier', 'U63:scalar_axion']; chi2/dof 1.24 (p 0.2); n_eff 9; dead 21
+- quiver_onehost: score 56 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U57:cores', 'U63:scalar_axion']; chi2/dof 1.50 (p 0.07); n_eff 12; dead 23
+- quiver_onehost_bu: score 72 (island holds); not IN ['U36:O3_poles', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U4:n_s', 'U53:a2_a3_meet', 'U57:cores', 'U63:scalar_axion', 'U72:lyman_alpha']; chi2/dof 2.46 (p 0.00022); n_eff 11; dead 19
+- quiver_mirror: score 148 (island holds); not IN ['U29:breaking_during_inflation', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_CP', 'U42:nu_split', 'U42:up_masses', 'U55:knob_down', 'U55:knob_lepton', 'U55:knob_up', 'U63:scalar_axion']; chi2/dof 1.54 (p 0.063); n_eff 13; dead 17
+- lens: 14 cells, 0 Holm hits
+- inventory: preregs_no_sha 2
+- controls 38 PASS
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T8 mirror    FAIL  differ ['inventory.py', 'goalposts.json']; not in repo [] | quiver_onehost  T8 mirror    FAIL  differ ['inventory.py', 'goalposts.json']; not in repo [] | quiver_onehost_bu T8 mirror    FAIL  differ ['inventory.py', 'goalposts.json']; not in repo [] | quiver_onehost_lbu T8 mirror    FAIL  differ ['inventory.py', 'goalposts.json']; not in repo []
+- drift check: none
+- timing build 1.9s parity 2.0s fit 12.0s intake 0.0s report+map 14.0s dissect 3.3s lens 0.8s inventory 1.4s bookkeeping 48.5s controls 5.3s teeth 5.2s total 99.8s

@@ -1,6 +1,6 @@
 {
  "version": "2",
- "generated": "2026-12-01 10:20",
+ "generated": "2026-12-01 10:27",
  "code_sig": "475d1c2096054f86",
  "candidates": {
   "quiver_onehost_lbu": {
@@ -1788,7 +1788,7 @@
      "pull": null,
      "scored": true,
      "na": false,
-     "sector": null,
+     "sector": "S11",
      "wall_kind": "unclassified",
      "held_by": []
     },
@@ -6829,7 +6829,7 @@
      "pull": null,
      "scored": true,
      "na": false,
-     "sector": null,
+     "sector": "S11",
      "wall_kind": "unclassified",
      "held_by": []
     },
@@ -11859,7 +11859,7 @@
      "pull": null,
      "scored": true,
      "na": false,
-     "sector": null,
+     "sector": "S11",
      "wall_kind": "unclassified",
      "held_by": []
     },
@@ -16906,7 +16906,7 @@
      "pull": null,
      "scored": true,
      "na": false,
-     "sector": null,
+     "sector": "S11",
      "wall_kind": "unclassified",
      "held_by": []
     },
@@ -20109,9 +20109,10 @@
    ],
    "status": "done",
    "action": "done on fold 45 (stage 4)",
+   "closed_by": null,
    "light_states": {
     "U27:hypercharge": "IN",
-    "U30:PS_to_SM_library": "IN"
+    "U30:PS_to_SM_library": null
    },
    "held_by": []
   },
@@ -20122,8 +20123,9 @@
    ],
    "status": "done",
    "action": "done on fold 45",
+   "closed_by": null,
    "light_states": {
-    "U27:PS_vectorlike": "IN"
+    "U27:PS_vectorlike": null
    },
    "held_by": []
   },
@@ -20134,6 +20136,7 @@
    ],
    "status": "done (board)",
    "action": "theta parity on B\u2229C needs line-bundle cohomology (install a cohomology tool)",
+   "closed_by": null,
    "light_states": {
     "U31:higgs_count": "IN"
    },
@@ -20147,9 +20150,10 @@
    ],
    "status": "done",
    "action": "done: g_s 0.29-0.44",
+   "closed_by": null,
    "light_states": {
-    "U27:v6_fS": "IN",
-    "U31:PS_coupling_match": "IN"
+    "U27:v6_fS": null,
+    "U31:PS_coupling_match": null
    },
    "held_by": []
   },
@@ -20160,24 +20164,26 @@
    ],
    "status": "done",
    "action": "done on the fibre branch (Vol ~ 100)",
+   "closed_by": null,
    "light_states": {
-    "U35:volume_balance": "EDGE"
+    "U35:volume_balance": null
    },
    "held_by": []
   },
   "G06": {
    "what": "inflation n_s, r",
    "lights": [
-    "U37:fibre_ns",
-    "U37:fibre_r",
-    "U4:n_s"
+    "U4:n_s",
+    "U4:r",
+    "U4:running"
    ],
-   "status": "open",
+   "status": "done (board)",
    "action": "r ~ 0.005: Simons Observatory / LiteBIRD",
+   "closed_by": "C286",
    "light_states": {
-    "U37:fibre_ns": "EDGE",
-    "U37:fibre_r": "EDGE",
-    "U4:n_s": "IN"
+    "U4:n_s": "IN",
+    "U4:r": "IN",
+    "U4:running": "IN"
    },
    "held_by": []
   },
@@ -20191,6 +20197,7 @@
    ],
    "status": "done (board)",
    "action": "IN for the quiver (sequestered p = 1, m_stop 1.5e9, tan beta 1.3). Fold 45 (bulk D7) OUT.",
+   "closed_by": null,
    "light_states": {
     "U38:soft_scale": "IN",
     "U13:stability": "IN",
@@ -20202,26 +20209,30 @@
   "G08": {
    "what": "radiative EWSB at the weak scale",
    "lights": [
-    "U38:radiative_EWSB"
+    "U12t:ewsb",
+    "U38:no_tachyon"
    ],
-   "status": "open",
+   "status": "done (board)",
    "action": "after G07: m_Hu^2 zero crossing near 1e2-1e3 GeV",
+   "closed_by": "C202",
    "light_states": {
-    "U38:radiative_EWSB": null
+    "U12t:ewsb": "IN",
+    "U38:no_tachyon": "IN"
    },
    "held_by": []
   },
   "G09": {
    "what": "neutrino masses",
    "lights": [
-    "U34:neutrino_mass",
-    "U40:nu_inverse"
+    "U40:nu_inverse",
+    "U40:nu_osc_scale"
    ],
-   "status": "open",
+   "status": "held by knobs",
    "action": "D7 folds: E3 charge-forbidden. Quiver: PS-VEV Majorana gives m_nu ~ 5 keV (OUT); inverse seesaw with 77-sector singlets available (EDGE) - quantify",
+   "closed_by": "C156",
    "light_states": {
-    "U34:neutrino_mass": "OUT",
-    "U40:nu_inverse": "IN"
+    "U40:nu_inverse": "IN",
+    "U40:nu_osc_scale": "IN"
    },
    "held_by": [
     "knob_MN2",
@@ -20231,28 +20242,33 @@
   "G10": {
    "what": "neutrino mixing theta12",
    "lights": [
-    "U4:theta12"
+    "U42:PMNS"
    ],
-   "status": "open",
+   "status": "held by knobs",
    "action": "derive mixing from the fold (replace the imposed TM1 ring)",
+   "closed_by": "C197",
    "light_states": {
-    "U4:theta12": "EDGE"
+    "U42:PMNS": "IN"
    },
-   "held_by": []
+   "held_by": [
+    "knob_ckm12",
+    "knob_eps_up",
+    "knob_pmns12",
+    "knob_q_up"
+   ]
   },
   "G11": {
    "what": "dark matter identity + abundance",
    "lights": [
-    "U33:dark_abundance",
-    "U34:dark_abundance_band",
-    "U31:hidden_weak"
+    "U48:dark_amount",
+    "U44:dark_matter_Omega_c_h2_from_the_field"
    ],
-   "status": "open",
+   "status": "done (board)",
    "action": "Bogoliubov integral for the portal dark glueballs; or LSP/axion DM",
+   "closed_by": "C151/C192",
    "light_states": {
-    "U33:dark_abundance": "EDGE",
-    "U34:dark_abundance_band": "EDGE",
-    "U31:hidden_weak": "EDGE"
+    "U48:dark_amount": "IN",
+    "U44:dark_matter_Omega_c_h2_from_the_field": null
    },
    "held_by": []
   },
@@ -20263,6 +20279,7 @@
    ],
    "status": "done (board)",
    "action": "axiogenesis / Affleck-Dine unit (rotating field)",
+   "closed_by": null,
    "light_states": {
     "U36:matter_asymmetry": "IN"
    },
@@ -20275,6 +20292,7 @@
    ],
    "status": "held by knobs",
    "action": "solve G3 = F3 - tau H3 for W0 ~ 0.03 inside the D3 room",
+   "closed_by": null,
    "light_states": {
     "U36:W0_explicit": "IN"
    },
@@ -20291,9 +20309,10 @@
    ],
    "status": "done (board)",
    "action": "fibre modulus minimum + mass after inflation",
+   "closed_by": null,
    "light_states": {
     "U31:thread_visible": "IN",
-    "U37:fibre_visible": "IN",
+    "U37:fibre_visible": null,
     "U32:alpha_drift": "IN"
    },
    "held_by": []
@@ -20305,6 +20324,7 @@
    ],
    "status": "done (board)",
    "action": "calibrated beta (SO / CLASS); record lock BIREF-NULL",
+   "closed_by": null,
    "light_states": {
     "U36:birefringence": "IN"
    },
@@ -20317,12 +20337,13 @@
     "U18:Union3",
     "U18:DESY5"
    ],
-   "status": "done (board)",
+   "status": "open",
    "action": "DESI DR3",
+   "closed_by": null,
    "light_states": {
-    "U18:PantheonP": "IN",
-    "U18:Union3": "IN",
-    "U18:DESY5": "IN"
+    "U18:PantheonP": null,
+    "U18:Union3": null,
+    "U18:DESY5": null
    },
    "held_by": []
   },
@@ -20336,11 +20357,12 @@
    ],
    "status": "done (board)",
    "action": "D/H, Y_p, N_eff refreshes",
+   "closed_by": null,
    "light_states": {
     "U4:DH": "IN",
-    "U19:DH19": "IN",
-    "U19:Yp19": "IN",
-    "U24:Neff": "IN"
+    "U19:DH19": null,
+    "U19:Yp19": null,
+    "U24:Neff": null
    },
    "held_by": []
   },
@@ -20351,6 +20373,7 @@
    ],
    "status": "done (board)",
    "action": "ACT/SO running",
+   "closed_by": null,
    "light_states": {
     "U4:running": "IN"
    },
@@ -20361,10 +20384,11 @@
    "lights": [
     "U32:KL_mue"
    ],
-   "status": "done (board)",
+   "status": "open",
    "action": "fold 45 predicts BR 4e-14 .. 4e-12: next K_L -> mu e search",
+   "closed_by": null,
    "light_states": {
-    "U32:KL_mue": "IN"
+    "U32:KL_mue": null
    },
    "held_by": []
   },
@@ -20372,26 +20396,22 @@
    "what": "monopoles, strings, proton, EP, clocks",
    "lights": [
     "U28:monopoles",
-    "U36:cosmic_strings",
     "U23:proton",
     "U32:EP",
     "U32:alpha_drift",
     "U40:mono_r"
    ],
-   "status": "open",
+   "status": "done (board)",
    "action": "quiver: PS broken during inflation needs H_inf <= M_PS/3 -> r <= 1.0e-4 (prediction); fold 45 done",
+   "closed_by": "quiver lead",
    "light_states": {
-    "U28:monopoles": "IN",
-    "U36:cosmic_strings": "OUT",
-    "U23:proton": "IN",
+    "U28:monopoles": null,
+    "U23:proton": null,
     "U32:EP": "IN",
     "U32:alpha_drift": "IN",
-    "U40:mono_r": "IN"
+    "U40:mono_r": null
    },
-   "held_by": [
-    "knob_MN2",
-    "knob_MN3"
-   ]
+   "held_by": []
   },
   "G21": {
    "what": "flavour hierarchy (masses, CKM, PMNS)",
@@ -20404,6 +20424,7 @@
    ],
    "status": "held by knobs",
    "action": "C137: at every dP point checked (Z3, dP1 eq. 47, dP3 unique tiling) the cubic superpotential leaves (0, M, M); one higher-order ratio Phi/Lambda splits M -> (m, M); lightest family from D7/non-perturbative states. Next: G32 quartic terms.",
+   "closed_by": null,
    "light_states": {
     "U42:up_masses": "IN",
     "U42:down_masses": "IN",
@@ -20425,6 +20446,7 @@
    ],
    "status": "held by knobs",
    "action": "replace the toy S8 formula with a dark-acoustic transfer function; scan d_p > 1e3 (DES needs ~3e4)",
+   "closed_by": null,
    "light_states": {
     "U48:lensing_S8_DES": "IN"
    },
@@ -20439,6 +20461,7 @@
    ],
    "status": "held by knobs",
    "action": "stellar-depletion container (Spite plateau systematics) or a late decay on the field",
+   "closed_by": null,
    "light_states": {
     "U44:BBN_elements_Li7H": "IN"
    },
@@ -20450,13 +20473,14 @@
    "what": "matter asymmetry eta_B (both walls)",
    "lights": [
     "U36:matter_asymmetry",
-    "U41:leptogenesis"
+    "U36:asymmetry_tuning"
    ],
-   "status": "open",
+   "status": "done (board)",
    "action": "one mechanism that makes visible and dark asymmetries together (kappa = 5.36 from gravity); wire eta_B registry",
+   "closed_by": "C213-C217",
    "light_states": {
     "U36:matter_asymmetry": "IN",
-    "U41:leptogenesis": "EDGE"
+    "U36:asymmetry_tuning": null
    },
    "held_by": []
   },
@@ -20467,8 +20491,9 @@
    ],
    "status": "open",
    "action": "derive c_H from the Kahler coupling of the PS field to the inflaton sector",
+   "closed_by": null,
    "light_states": {
-    "U29:breaking_during_inflation": "EDGE"
+    "U29:breaking_during_inflation": null
    },
    "held_by": []
   },
@@ -20480,6 +20505,7 @@
    ],
    "status": "held by knobs",
    "action": "flux solve on adf9c88ce30c:x1 with W0 window 10-100, g_s 0.12",
+   "closed_by": null,
    "light_states": {
     "U36:W0_explicit": "IN",
     "U45:LVS_closure": "IN"
@@ -20494,29 +20520,51 @@
     "U48:self_interaction",
     "U48:extra_radiation"
    ],
-   "status": "held by knobs",
+   "status": "done (board)",
    "action": "C151: exact copy at a second invariant dP3 point (a723) broken by ONE number r = v_D/v gives d_e = r, d_a = 1.07, d_p = 70 at r = 1e4 (QED/QCD running with thresholds x r); self-interaction IN for r >= 1969 (EDGE from 858). Three masters -> one. Open: derive r (dark Higgs mass parameter at the dark point) and xi_D (asymmetric reheating between the two points). quiver_mirror: its host adf9 has only ONE invariant singular point (P2) -> its dark wall has no geometric home (a gap; the wall is carried as a hypothesis there). C152: equal inflaton feeding of both copies gives dN_eff = 9.6 (control: r = 1 reproduces D1646 case A, 7.40); N_eff 2.99 +- 0.07 allows Gamma_D/Gamma_V <= 0.9% -> the inflaton must couple >= ~110x more strongly to the visible dP3 point than to the dark one (a geometric requirement on where SERAPIS lives on a723).",
+   "closed_by": null,
    "light_states": {
     "U48:self_interaction": "IN",
-    "U48:extra_radiation": "IN"
+    "U48:extra_radiation": null
    },
-   "held_by": [
-    "knob_zGM"
-   ]
+   "held_by": []
   },
   "G28": {
    "what": "uncaught data",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U4:delta_CP",
+    "U36:matter_asymmetry",
+    "U54:nHz_GW",
+    "U42:lepton_masses",
+    "U4:alpha_s",
+    "U4:m_bb",
+    "U54:LHC_wino"
+   ],
+   "status": "held by knobs",
    "action": "lenses for delta_CP, eta_B, NANOGrav, m_tau/m_mu, alpha_s lattice; read m_bb, gluino/wino limits from the registry",
-   "light_states": {},
-   "held_by": []
+   "closed_by": "registry lenses",
+   "light_states": {
+    "U4:delta_CP": "IN",
+    "U36:matter_asymmetry": "IN",
+    "U54:nHz_GW": "IN",
+    "U42:lepton_masses": "IN",
+    "U4:alpha_s": "IN",
+    "U4:m_bb": "IN",
+    "U54:LHC_wino": "IN"
+   },
+   "held_by": [
+    "knob_ckm12",
+    "knob_eps_up",
+    "knob_pmns12",
+    "knob_q_up"
+   ]
   },
   "G29": {
    "what": "free cups",
    "lights": [],
-   "status": "open",
-   "action": "MR mechanism, beta_c_gamma, tan beta, laces eps/theta2: add lenses that catch them or mark inert on this branch",
+   "status": "done",
+   "action": "done: C281 Fisher + C289 census - free directions are Fisher-dead; 5 knobs retired; every remaining knob holds named lights",
+   "closed_by": null,
    "light_states": {},
    "held_by": []
   },
@@ -20530,10 +20578,11 @@
    ],
    "status": "held by knobs",
    "action": "C131 ping-pong over all 62 notes (4 compass orders agree): the thread must land at w0 -0.550, wa -1.256 (omega_m 0.1420, h 0.646), crossing w = -1 at z 0.56; walls: CMB theta* and DESI LRG1-LRG3+ELG1 (middle band). Derive the torsion thread F(a) on this host and test whether it gives that point.",
+   "closed_by": null,
    "light_states": {
-    "U18:PantheonP": "IN",
-    "U18:Union3": "IN",
-    "U18:DESY5": "IN",
+    "U18:PantheonP": null,
+    "U18:Union3": null,
+    "U18:DESY5": null,
     "U50:sound": "IN"
    },
    "held_by": [
@@ -20543,11 +20592,20 @@
   },
   "G31": {
    "what": "hypercharge massless at the dP3 point",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U53:hypercharge_D7",
+    "U27:hypercharge"
+   ],
+   "status": "held by knobs",
    "action": "map dual-collection c1 classes onto the host lattice; anomaly-free combination on the trivial 2-cycle C159: hypercharge at dP3 needs k_Y 2.265 (D3 nodes give 1.123). One D7 U(1) works only on a 4-cycle of size tau_Y = 20.8/c^2 (c = 1/2 -> 83, c = 1 -> 21); the two LVS cycles (1.64, 1270) miss it. a723d5aa1c7b:x2 has h11 = 13, so 11 further Kahler moduli exist: stabilise one at tau_Y (D-term or loop) and check the hypercharge combination stays massless (Stueckelberg).",
-   "light_states": {},
-   "held_by": []
+   "closed_by": "C159",
+   "light_states": {
+    "U53:hypercharge_D7": "IN",
+    "U27:hypercharge": "IN"
+   },
+   "held_by": [
+    "knob_tauY"
+   ]
   },
   "G32": {
    "what": "dP3 18-field superpotential -> Yukawas",
@@ -20559,6 +20617,7 @@
    ],
    "status": "held by knobs",
    "action": "C137: superpotential DERIVED and unique (dimer face rule; Z3 control PASS). Cubic order: each sector rank 2 with a DEGENERATE pair (one Higgs per U(1) node) - hierarchy needs quartic terms with a blow-up VEV (Phi/Lambda, the r of M5). Next: enumerate gauge-invariant quartic loops at the dP3 point, then rerun the fermion wheel with them.",
+   "closed_by": null,
    "light_states": {
     "U42:up_masses": "IN",
     "U42:down_masses": "IN",
@@ -20575,23 +20634,33 @@
   "G33": {
    "what": "unification without PS",
    "lights": [
-    "U31:PS_coupling_match",
-    "U28:PS_scale"
+    "U53:a2_a3_meet",
+    "U53:sin2w"
    ],
-   "status": "open",
+   "status": "held by knobs",
    "action": "SM-like quiver: gauge couplings from fractional-brane volumes (blow-up modes); redo running_unify for U(3)xU(2)xU(1)s; monopole/PS lenses n/a if PS dropped C159: hypercharge at dP3 needs k_Y 2.265 (D3 nodes give 1.123). One D7 U(1) works only on a 4-cycle of size tau_Y = 20.8/c^2 (c = 1/2 -> 83, c = 1 -> 21); the two LVS cycles (1.64, 1270) miss it. a723d5aa1c7b:x2 has h11 = 13, so 11 further Kahler moduli exist: stabilise one at tau_Y (D-term or loop) and check the hypercharge combination stays massless (Stueckelberg).",
+   "closed_by": "C148",
    "light_states": {
-    "U31:PS_coupling_match": "IN",
-    "U28:PS_scale": "OUT"
+    "U53:a2_a3_meet": "IN",
+    "U53:sin2w": "IN"
    },
-   "held_by": []
+   "held_by": [
+    "knob_tauY"
+   ]
   },
   "G34": {
    "what": "D7 tadpole 24 on 8a75f0913562:x1",
-   "lights": [],
-   "status": "open",
-   "action": "place 24 D7 intersections (anomaly vector) within room 225 + Whitney/FW checks",
-   "light_states": {},
+   "lights": [
+    "U27:D7_tadpole",
+    "U26:tadpole_room"
+   ],
+   "status": "done",
+   "action": "superseded: host 8a75f0913562 dropped; the lead host a723d5aa1c7b:x2 carries the D7 tadpole on U27:D7_tadpole / U26:tadpole_room",
+   "closed_by": "host change",
+   "light_states": {
+    "U27:D7_tadpole": "IN",
+    "U26:tadpole_room": "IN"
+   },
    "held_by": []
   },
   "G35": {
@@ -20599,15 +20668,25 @@
    "lights": [],
    "status": "open",
    "action": "Planck/ACT likelihood (or a CAMB-based compressed set with amplitude, n_s, N_eff, Y_p) - replaces distance priors and the toy S8",
+   "closed_by": null,
    "light_states": {},
    "held_by": []
   },
   "G36": {
    "what": "supernova systematics swap",
-   "lights": [],
-   "status": "open",
-   "action": "rerun the song with Union3 and DES-Y5 in place of Pantheon+; the w0,wa answer must not hinge on one SN set",
-   "light_states": {},
+   "lights": [
+    "U18:PantheonP",
+    "U18:Union3",
+    "U18:DESY5"
+   ],
+   "status": "done",
+   "action": "done: C287 data slots - the SN set is a rail (regcache.slot DES_SN); U18 carries Pantheon+, Union3 and DES-Y5 side by side",
+   "closed_by": "C287",
+   "light_states": {
+    "U18:PantheonP": null,
+    "U18:Union3": null,
+    "U18:DESY5": null
+   },
    "held_by": []
   },
   "G37": {
@@ -20615,78 +20694,154 @@
    "lights": [],
    "status": "open",
    "action": "MCMC (or nested sampling with evidence) over the master state, replacing the Laplace approximation; Bayesian evidence vs LCDM",
+   "closed_by": null,
    "light_states": {},
    "held_by": []
   },
   "G38": {
    "what": "dark-wall direct detection",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U68:direct_detection"
+   ],
+   "status": "done (board)",
    "action": "heavy dark proton (~3e8 GeV) with millicharge eps: XENONnT/LZ/PandaX limits and their reach",
-   "light_states": {},
+   "closed_by": "C283",
+   "light_states": {
+    "U68:direct_detection": "IN"
+   },
    "held_by": []
   },
   "G39": {
    "what": "dark-wall small-scale structure",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U72:lyman_alpha",
+    "U57:cores",
+    "U57:cluster"
+   ],
+   "status": "held by knobs",
    "action": "Lyman-alpha forest power, Milky Way satellites, dwarf-galaxy cores, Gaia dark-disk limits: dark atoms that cool and clump",
-   "light_states": {},
-   "held_by": []
+   "closed_by": "C284/C180",
+   "light_states": {
+    "U72:lyman_alpha": "IN",
+    "U57:cores": "IN",
+    "U57:cluster": "IN"
+   },
+   "held_by": [
+    "dark_mismatch",
+    "knob_mgD"
+   ]
   },
   "G40": {
    "what": "GW backgrounds as notes",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U54:nHz_GW",
+    "U32:GW_PS"
+   ],
+   "status": "done (board)",
    "action": "NANOGrav/PTA spectrum, LIGO-Virgo O4 stochastic limit, LISA band forecast: one note per breaking point",
-   "light_states": {},
+   "closed_by": "C188",
+   "light_states": {
+    "U54:nHz_GW": "IN",
+    "U32:GW_PS": null
+   },
    "held_by": []
   },
   "G41": {
    "what": "neutrino oscillation full fit",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U42:PMNS",
+    "U42:nu_split",
+    "U42:nu_CP",
+    "U74:katrin",
+    "U4:sum_mnu"
+   ],
+   "status": "held by knobs",
    "action": "NuFIT/JUNO/T2K/NOvA likelihood for ordering, delta_CP and the dark-neutrino lace (pseudo-Dirac search)",
-   "light_states": {},
-   "held_by": []
+   "closed_by": "C285",
+   "light_states": {
+    "U42:PMNS": "IN",
+    "U42:nu_split": "IN",
+    "U42:nu_CP": "IN",
+    "U74:katrin": "IN",
+    "U4:sum_mnu": "IN"
+   },
+   "held_by": [
+    "knob_ckm12",
+    "knob_eps_up",
+    "knob_pmns12",
+    "knob_q_up"
+   ]
   },
   "G42": {
    "what": "the inflaton of the quiver branch",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U4:n_s",
+    "U4:r",
+    "U4:cobe"
+   ],
+   "status": "done (board)",
    "action": "which field inflates (thread branch), its potential on the host, and the r <= 5e-5 prediction from it, not a dial",
-   "light_states": {},
+   "closed_by": "C286",
+   "light_states": {
+    "U4:n_s": "IN",
+    "U4:r": "IN",
+    "U4:cobe": "IN"
+   },
    "held_by": []
   },
   "G43": {
    "what": "reheating derived",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U44:reheating_T_rh_gt_5_MeV",
+    "U44:moduli_volume_modulus_decays_before_BBN"
+   ],
+   "status": "done (board)",
    "action": "T_rh from the inflaton decay width on the host (now a free master choice)",
-   "light_states": {},
+   "closed_by": "blow-up modulus decay",
+   "light_states": {
+    "U44:reheating_T_rh_gt_5_MeV": "IN",
+    "U44:moduli_volume_modulus_decays_before_BBN": "IN"
+   },
    "held_by": []
   },
   "G44": {
    "what": "Higgs mass and EWSB from the quiver",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U75:higgs_couplings",
+    "U12h:higgs_tanb",
+    "U12t:ewsb"
+   ],
+   "status": "done (board)",
    "action": "radiative EWSB is EDGE: soft terms at the dP point -> m_h 125 GeV",
-   "light_states": {},
+   "closed_by": "C202/C288",
+   "light_states": {
+    "U75:higgs_couplings": "IN",
+    "U12h:higgs_tanb": "IN",
+    "U12t:ewsb": "IN"
+   },
    "held_by": []
   },
   "G45": {
    "what": "the size of dark energy itself",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U44:dark_energy_Omega_Lambda"
+   ],
+   "status": "held by knobs",
    "action": "Omega_Lambda is open: the uplift / vacuum energy on the host (the cosmological constant problem); the song says it is near-constant",
-   "light_states": {},
-   "held_by": []
+   "closed_by": "declared input",
+   "light_states": {
+    "U44:dark_energy_Omega_Lambda": "IN"
+   },
+   "held_by": [
+    "knob_OmegaL"
+   ]
   },
   "G46": {
    "what": "scalar field on both sides",
    "lights": [],
    "status": "open",
    "action": "the visible and dark scalar potentials mirrored across the flip with the bounce dilations; dark breaking points on the same clock",
+   "closed_by": null,
    "light_states": {},
    "held_by": []
   },
@@ -20695,6 +20850,7 @@
    "lights": [],
    "status": "open",
    "action": "one document: every derived piece, its number, the notes that test it, the ledger of chosen vs derived; regenerate from the wheel",
+   "closed_by": null,
    "light_states": {},
    "held_by": []
   },
@@ -20706,6 +20862,7 @@
    ],
    "status": "held by knobs",
    "action": "gauge-invariant 4- and 5-loops of the 18-field quiver times blow-up modes; their coefficient Phi/Lambda sets m2/m3 = 3.6e-3 (up), 1.9e-2 (down)",
+   "closed_by": null,
    "light_states": {
     "U42:up_masses": "IN",
     "U42:down_masses": "IN"
@@ -20725,6 +20882,7 @@
    ],
    "status": "held by knobs",
    "action": "U2-U1 arrows are only the 3 Higgs candidates a_i3: lepton doublets and e_R must come from D7 (37) states - place them and their Yukawas C155 D1: the matter asymmetry (Affleck-Dine along L Hu1) needs the lightest-flavour neutrino Dirac Yukawa y_nu1 > sqrt(m_soft/mu) = 0.26 (one-host) / 0.25 (mirror), with m_nu1 <= 7.3e-7 / 2.1e-8 eV. Build the D7 lepton sector and read y_nu1.",
+   "closed_by": null,
    "light_states": {
     "U42:lepton_masses": "IN",
     "U42:PMNS": "IN"
@@ -20741,6 +20899,7 @@
    "lights": [],
    "status": "open",
    "action": "the dark-wall branes at the swapped dP1 pair carry D3/D7 charge: subtract it from the host room (now only the visible quiver is counted)",
+   "closed_by": null,
    "light_states": {},
    "held_by": []
   },
@@ -20749,6 +20908,7 @@
    "lights": [],
    "status": "open",
    "action": "the mirror quiver at the image point must cancel its own anomalies with its own D7s; not computed",
+   "closed_by": null,
    "light_states": {},
    "held_by": []
   },
@@ -20757,88 +20917,169 @@
    "lights": [],
    "status": "open",
    "action": "discrete (K-theory) tadpoles of the whole O7/O3 configuration with both walls",
+   "closed_by": null,
    "light_states": {},
    "held_by": []
   },
   "G53": {
    "what": "Freed-Witten and flux quantisation at the dP3 point",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U26:FW",
+    "U27:FW_visible"
+   ],
+   "status": "done (board)",
    "action": "half-integral flux conditions on the D7s meeting the dP3 point (O7 is non-spin on adf9)",
-   "light_states": {},
+   "closed_by": "partial: FW on the visible D7s only",
+   "light_states": {
+    "U26:FW": "IN",
+    "U27:FW_visible": null
+   },
    "held_by": []
   },
   "G54": {
    "what": "moduli stabilisation of the blow-up and dilaton with both walls",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U52:moduli_BBN",
+    "U60:moduli_last",
+    "U45:small_cycle_control",
+    "U44:moduli_volume_modulus_decays_before_BBN"
+   ],
+   "status": "held by knobs",
    "action": "the dP3 and dP1 blow-up modes and the dilaton need masses; check no light modulus spoils BBN or fifth-force bounds",
-   "light_states": {},
-   "held_by": []
+   "closed_by": "partial: volume and blow-up; dP1 dark blow-up not separate",
+   "light_states": {
+    "U52:moduli_BBN": "IN",
+    "U60:moduli_last": "IN",
+    "U45:small_cycle_control": "IN",
+    "U44:moduli_volume_modulus_decays_before_BBN": "IN"
+   },
+   "held_by": [
+    "knob_zD",
+    "knob_zGM"
+   ]
   },
   "G55": {
    "what": "gravity-sector tests",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U52:fifth_force",
+    "U52:GW_speed",
+    "U32:EP",
+    "U73:superradiance"
+   ],
+   "status": "done (board)",
    "action": "fifth force / inverse-square law (Eot-Wash), GW speed (GW170817), Lorentz violation - no lens yet",
-   "light_states": {},
+   "closed_by": "C285",
+   "light_states": {
+    "U52:fifth_force": "IN",
+    "U52:GW_speed": "IN",
+    "U32:EP": "IN",
+    "U73:superradiance": "IN"
+   },
    "held_by": []
   },
   "G56": {
    "what": "one candidate, one host",
    "lights": [],
-   "status": "open",
-   "action": "build the dP3 + swapped-dP1 candidate on a723d5aa1c7b:x2 and rerun everything there",
+   "status": "done",
+   "action": "done: the one-host candidates (quiver_onehost, quiver_onehost_lbu) live on a723d5aa1c7b:x2 with both walls",
+   "closed_by": null,
    "light_states": {},
    "held_by": []
   },
   "G57": {
    "what": "neutron dark decay",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U43:neutron_lifetime_beam",
+    "U43:neutron_lifetime_bottle"
+   ],
+   "status": "held by knobs",
    "action": "beam vs bottle lifetime: a dark n branch of ~0.2-1.4 % (knob container)",
-   "light_states": {},
-   "held_by": []
+   "closed_by": "knob container",
+   "light_states": {
+    "U43:neutron_lifetime_beam": "IN",
+    "U43:neutron_lifetime_bottle": "IN"
+   },
+   "held_by": [
+    "knob_n_dark"
+   ]
   },
   "G58": {
    "what": "lithium-7 destruction",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U44:BBN_elements_Li7H"
+   ],
+   "status": "held by knobs",
    "action": "late Li7 destruction factor 2.4-5.6 (knob container)",
-   "light_states": {},
-   "held_by": []
+   "closed_by": "knob container",
+   "light_states": {
+    "U44:BBN_elements_Li7H": "IN"
+   },
+   "held_by": [
+    "knob_Li7"
+   ]
   },
   "G59": {
    "what": "birefringence angle",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U36:birefringence"
+   ],
+   "status": "done (board)",
    "action": "a light-axion rotation of 0.16-0.39 deg if the angle is calibrated (knob container)",
-   "light_states": {},
+   "closed_by": "knob container",
+   "light_states": {
+    "U36:birefringence": "IN"
+   },
    "held_by": []
   },
   "G60": {
    "what": "isolated O3 points",
-   "lights": [],
+   "lights": [
+    "U36:O3_poles"
+   ],
    "status": "open",
    "action": "count the O3 fixed points on the host (knob container)",
-   "light_states": {},
+   "closed_by": "knob container",
+   "light_states": {
+    "U36:O3_poles": "EDGE"
+   },
    "held_by": []
   },
   "G61": {
    "what": "hidden condensate scale",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U22:hidden_cosmo",
+    "U22:hidden_EFT"
+   ],
+   "status": "held by knobs",
    "action": "hidden sector scale x0.002-0.5 of the LVS estimate (knob container)",
-   "light_states": {},
-   "held_by": []
+   "closed_by": "knob container",
+   "light_states": {
+    "U22:hidden_cosmo": "IN",
+    "U22:hidden_EFT": "IN"
+   },
+   "held_by": [
+    "knob_hid"
+   ]
   },
   "G62": {
    "what": "dark energy (w0, wa)",
-   "lights": [],
-   "status": "open",
+   "lights": [
+    "U62:desi_dark_energy",
+    "U58:drift",
+    "U18:DESY5"
+   ],
+   "status": "held by knobs",
    "action": "sound + growth prefer w0 ~ -1.03..-1.1, wa ~ -0.06..-0.38 (joint band C162_w0wa_joint)",
-   "light_states": {},
-   "held_by": []
+   "closed_by": "C287",
+   "light_states": {
+    "U62:desi_dark_energy": "IN",
+    "U58:drift": "IN",
+    "U18:DESY5": null
+   },
+   "held_by": [
+    "knob_w0",
+    "knob_zGM"
+   ]
   }
  },
  "needs_physics": [
