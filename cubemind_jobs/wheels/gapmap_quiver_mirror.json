@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-12-01 03:30",
+ "t": "2026-12-01 03:46",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -147,6 +147,15 @@
    "prepared": []
   },
   "U62:desi_dark_energy is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U65:blowup_cobe is OUT": {
    "source": "A lens",
    "kind": "derivation",
    "closes": "see goalposts",

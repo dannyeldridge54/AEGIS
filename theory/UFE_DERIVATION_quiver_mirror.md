@@ -1,8 +1,8 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_mirror`
-Generated 2026-12-01 03:30 by equation.py from the live wheel. Lights: **{'IN': 103, 'EDGE': 11, 'OUT': 20}**.
+Generated 2026-12-01 03:46 by equation.py from the live wheel. Lights: **{'IN': 103, 'EDGE': 11, 'OUT': 20}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
-One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 21 master choices; everything else flows along strings and is scored by 137 lenses against 105 registry anchors plus 1645 cosmological notes.
+One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 21 master choices; everything else flows along strings and is scored by 139 lenses against 105 registry anchors plus 1645 cosmological notes.
 
 ## 1. Geometry (DERIVED from the host)
 - Host `adf9c88ce30c:x1`: chi_eff = 72, D3 room 264, O7 spin 0, isolated O3 1, shrinkable del Pezzo point 1.
@@ -63,6 +63,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - U60:moduli_split: OUT
 - U61:IGMF: OUT
 - U62:desi_dark_energy: OUT
+- U65:blowup_cobe: OUT
 - U63:scalar_axion: OUT
 - U63:scalar_dark_energy: OUT
 - U55:knob_up: EDGE
@@ -83,7 +84,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 
 ## 8. Referee gates: 90 closed of 134 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
 
-## 9. Open gaps: 158 (register 151 + deep 7); full list in gaps_quiver_mirror.json. Locked forward predictions: PREREG C133 (P1-P10).
+## 9. Open gaps: 159 (register 152 + deep 7); full list in gaps_quiver_mirror.json. Locked forward predictions: PREREG C133 (P1-P10).
 
 ## 10. Derived numbers reported (no lens scores them directly)
 - d_a4_aL: 0.007999
