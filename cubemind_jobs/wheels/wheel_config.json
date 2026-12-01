@@ -661,7 +661,7 @@
         "dark_mismatch": 1.0,
         "nu1_cubic_Ms": 1.0,
         "AD_flat_n": 6.0,
-        "AD_cut_winding": 1.0
+        "AD_cut_winding": 2.0
       },
       "fixed": {
         "strings_scale": 2,

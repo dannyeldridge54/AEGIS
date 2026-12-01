@@ -228,7 +228,7 @@ def strings(master, src, branch):
         if not master.get('nu1_cubic_Ms', 1.0): _a['valid'] = False   # C156 assumptions A1+A2 as one assumption dial (1 = adopted)
         d['rotation_mechanism'] = 1.0 if _a['valid'] else 0.0; d['mnu1_AD_max_eV'] = _a['m_nu1_max_eV']
         _n = float(master.get('AD_flat_n', 4.0)); _ms = d['m32']*Vol**(-d['seq_power'])   # C217: AD lift order (assumption dial) and the two-sided tuning chance
-        _Mcut = (__import__('scales').MX if (master.get('AD_cut_winding') and master.get('winding_running')) else __import__('scales').MS)(Vol, d.get('gs_m', _GS))   # C266 H1 (pattern hypothesis) winding scale when on; C250 convention; C215 D1 (referee 4): the lift is cut off at the string scale, as the n = 4 route already is (was M_P)
+        _Mcut = (MP/Vol**(1/3)) if (master.get('AD_cut_winding') == 2 and master.get('winding_running')) else (__import__('scales').MX if (master.get('AD_cut_winding') and master.get('winding_running')) else __import__('scales').MS)(Vol, d.get('gs_m', _GS))   # C267: 2 = M_P/V^(1/3) as written in 1207.2771   # C266 H1 (pattern hypothesis) winding scale when on; C250 convention; C215 D1 (referee 4): the lift is cut off at the string scale, as the n = 4 route already is (was M_P)
         if _n > 4: _ph = min((_ms*_Mcut**(_n - 3))**(1/(_n - 2)), _Mcut); _Y1 = (8/23)*T_AD*_ph*_ph/(4*_ms*MP*MP); _dn = 8.7e-11/_Y1
         else: _dn = _a['delta_needed'] if _a['delta_needed'] is not None else 1e9
         _as = lambda x: math.asin(min(x, 1.0)); d['AD_tuning_P'] = (2/math.pi)*(_as(2*_dn) - _as(_dn/2)) if _dn/2 <= 1 else 0.0
