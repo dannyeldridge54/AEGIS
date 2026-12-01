@@ -40,7 +40,7 @@ R = 'tools/rings'; src = open(os.path.join(R, 'four_engine_d2576.py')).read().sp
 EN = {'__name__': 'm', '__file__': os.path.join(R, 'four_engine_d2576.py')}; exec(src, EN)
 d3 = 1/EN['AS0'] - 1/EN['DIALS']['alpha_s']; K = EN['K']
 # C116: data reach the lenses from the registry, not from constants frozen inside older engines (scanner found BBN on PDG 2024 values)
-_REG = json.load(open(os.path.join(HERE, 'data_registry.json')))
+_REG = __import__('regcache').load()
 for _m in list(sys.modules.values()):
     _N = getattr(_m, 'Nuclear', None)
     if isinstance(_N, type) and hasattr(_N, 'YP') and hasattr(_N, 'DH'):
@@ -159,7 +159,7 @@ def _u4_safe(C, dN_eff):
 def _u4_branch(out, infl_ns, r_infl, infl_As):
     """C227: when the inflation branch carries its own n_s (blow-up), U4's inflation lights read it; every other U4 term is untouched."""
     if not infl_ns: return out
-    out = dict(out); R = json.load(open(os.path.join(HERE, 'data_registry.json'))); ns0, sns = R['n_s'][0], R['n_s'][1]
+    out = dict(out); R = __import__('regcache').load(); ns0, sns = R['n_s'][0], R['n_s'][1]
     run = -(1 - infl_ns)**2/2; out.update(n_s=infl_ns, r=r_infl, running=run, light_n_s=gl((infl_ns - ns0)/sns), light_r=L['IN'] if r_infl <= R['r_95'][0] else L['OUT'],
                                          pull_running_ACT=(run - 0.0062)/0.0052, light_running=gl((run - 0.0062)/0.0052), As_ratio=infl_As,
                                          light_cobe=L['IN'] if abs(math.log(max(infl_As, 1e-30))) <= math.log(3) else (L['EDGE'] if abs(math.log(max(infl_As, 1e-30))) <= math.log(10) else L['OUT']))
@@ -183,7 +183,7 @@ def u4(C, dN_eff):
     out['light_Yp'] = gl(p['pull_Yp']); out['light_DH'] = dh_light(p['pull_DH'])
     if 'running' in out: out['pull_running_ACT'] = (out['running'] - 0.0062)/0.0052; out['light_running'] = gl(out['pull_running_ACT'])   # C63: ACT DR6 2503.14454 dn_s/dlnk = 0.0062 +- 0.0052 (was Planck 2018)
     if 'theta12' in out:   # C96 (E18 refresh): JUNO 2609.37895 sin^2 theta12 = 0.3036 +- 0.0064 from the registry (was JUNO first data 0.3092 +- 0.0087)
-        R = json.load(open(os.path.join(HERE, 'data_registry.json')))['theta12']; out['pull_theta12_JUNO'] = (out['theta12'] - R[0])/R[1]; out['light_theta12'] = gl(out['pull_theta12_JUNO'])
+        R = __import__('regcache').load()['theta12']; out['pull_theta12_JUNO'] = (out['theta12'] - R[0])/R[1]; out['light_theta12'] = gl(out['pull_theta12_JUNO'])
     return out   # C55: D/H with the PRIMAT theory sigma (PREREG_W5_BBN_THEORY)
 def u5hold(n1, n2):
     if not (n2 < n1 < 3): return dict(beta_eff=0.0, held=0.0, mT_over_H=0.0)
@@ -321,7 +321,7 @@ def u32(M_PS, thread_static, Omega_mono_in, ps_first_order):
     """C96 fold observables vs astrophysics / lab data (registry): PS leptoquarks in K_L -> mu e (E871 bound <-> M_LQ ~ 1.9e6 GeV, BR ~ M^-4),
     alpha drift (Yb+ clocks) and equivalence principle (MICROSCOPE): a static thread predicts 0; monopole flux (MACRO) from the Kibble relic;
     GW from the PS transition: peak f ~ 1.65e-5 Hz (T/100 GeV)(beta/H)/100, PTA band only if T ~ MeV-GeV."""
-    R = json.load(open(os.path.join(HERE, 'data_registry.json')))
+    R = __import__('regcache').load()
     br = R['KL_mue_90'][0]*(1.9e6/M_PS)**4
     z_alpha = (0.0 - R['alpha_dot_over_alpha'][0])/R['alpha_dot_over_alpha'][1] if thread_static >= 0.5 else float('nan')
     z_ep = (0.0 - R['EP_eta_microscope'][0])/R['EP_eta_microscope'][1] if thread_static >= 0.5 else float('nan')
@@ -371,7 +371,7 @@ def u36(Vol, M_PS, beta_c_gamma, beta_dtheta, beta_calibrated, strings_scale, ro
     Twist / torsion flux: the bulk G3 = F3 - tau H3 must fit the D3 room left: N_flux = int F3 ^ H3 <= room_left, and stabilise the h21- moduli (>= bulk_min); W0 = int G3 ^ Omega.
     Poles: isolated O3 fixed points add N_O3/4 to the D3 room (0811.2936 eqs 17, 22); counted by poles.py before resolution.
     Spin: matter asymmetry eta_B needs a mechanism (leptogenesis, axiogenesis, Affleck-Dine)."""
-    R = json.load(open(os.path.join(HERE, 'data_registry.json'))); b, sb = R['beta_birefringence_deg'][:2]
+    R = __import__('regcache').load(); b, sb = R['beta_birefringence_deg'][:2]
     beta = math.degrees(beta_c_gamma*(1/137.036)*beta_dtheta/(2*math.pi)); z = (beta - b)/sb
     Ms = 2.435e18/math.sqrt(Vol); Mstr = {0: 0.0, 1: Ms, 2: M_PS}.get(int(strings_scale), 0.0); Gmu = (Mstr/2.435e18)**2
     return dict(beta_pred_deg=beta, z_birefringence=z, Gmu=Gmu, room_shift_O3=N_O3/4.0, flux_margin=room_left - bulk_min,
@@ -383,7 +383,7 @@ def u36(Vol, M_PS, beta_c_gamma, beta_dtheta, beta_calibrated, strings_scale, ro
 def u37(Vol, fibre_present, N_e_fibre, C_loop, thread_on_visible):
     """C105 (locked) fibre inflation on the fold's own D^2 = 0 divisor (Cicoli-Burgess-Quevedo 0808.0691): V = V0(3 - 4 e^{-phi/sqrt3}).
     eta ~ -4/(3 N), epsilon = (3/2) eta^2 -> n_s = 1 + 2 eta - 6 eps, r = 16 eps; V0 = 24 pi^2 eps A_s M_P^4 fixes W0 = sqrt(V0 Vol^(10/3)/C) at the given volume."""
-    R = json.load(open(os.path.join(HERE, 'data_registry.json'))); ns_d, s_ns = R['n_s'][:2]; r95 = R['r_95'][0]
+    R = __import__('regcache').load(); ns_d, s_ns = R['n_s'][:2]; r95 = R['r_95'][0]
     # locked benchmark (0808.0691, N_e ~ 58): n_s ~ 0.970, r ~ 6(n_s - 1)^2 ~ 0.0054; leading-order plateau check (eta = -1/N, eps = 3/(2N^2)) kept as a diagnostic
     eta0 = -1.0/N_e_fibre; eps0 = 1.5/N_e_fibre**2; ns_lo = 1 + 2*eta0 - 6*eps0
     ns = 0.970 + (ns_lo - (1 - 2/58 - 9/58**2)); r = 6*(ns - 1)**2; eps = r/16   # C105 dev 1: benchmark 0.970 at N_e = 58, N-dependence from the leading-order plateau
@@ -422,7 +422,7 @@ def u39(Vol, visible_p, r_infl, KL_bound, H_INF, m32=0.0):
     else: eps = r_infl/16; V0 = 24*math.pi**2*eps*As; H = math.sqrt(V0/3)*2.435e18
     m32_kl = H if KL_bound >= 0.5 else 0.0; Mh = m32_kl/Vol**visible_p; mst = 2.1*Mh   # C206: renamed (it shadowed the m32 input)
     Hmax = 1.1e10*Vol**visible_p; rmax = r_infl*(Hmax/H)**2 if H > 0 else 0.0
-    R = json.load(open(os.path.join(HERE, 'data_registry.json'))); r95 = R['r_95'][0]
+    R = __import__('regcache').load(); r95 = R['r_95'][0]
     return dict(H_inf=H, r_used=r_infl, m32_min=m32_kl, m_stop_min=mst, r_max_for_Higgs=rmax,
                 light_susy_inflation=L['IN'] if mst <= 2.3e10 else (L['EDGE'] if rmax > 1e-6 else L['OUT']),
                 light_r_prediction=L['IN'] if rmax <= r95 else L['EDGE'], **_lvs_barrier(H, r_infl, m32))
@@ -439,7 +439,7 @@ def u40(M_PS, M_s_in, H_INF, quiver_singlets, m32, Vol, w0_thread=-0.789, nu_m3_
     # C111 inverse seesaw: nu_R pairs with the 77 singlet S through <H(4,1,2)> ~ M_PS; S gets a Majorana mass mu at the unsequestered bulk-D7 soft scale m32/sqrt(Vol)
     mu = m32/math.sqrt(Vol); m3 = 172.6**2*mu/M_PS**2*1e9   # eV
     if nu_m3_knob: m3 = nu_m3_knob   # C161 knob: heavy partner of nu_3 set on the field
-    R = json.load(open(os.path.join(HERE, 'data_registry.json'))); smax = R['sum_mnu_95'][0] if abs(w0_thread + 1) < 0.02 else R['sum_mnu_95_w0wa'][0]; ssum = m3 + 0.0086   # C138: evolving only if |w0 + 1| > 0.02; normal ordering m3 + m2 (m1 ~ 0)
+    R = __import__('regcache').load(); smax = R['sum_mnu_95'][0] if abs(w0_thread + 1) < 0.02 else R['sum_mnu_95_w0wa'][0]; ssum = m3 + 0.0086   # C138: evolving only if |w0 + 1| > 0.02; normal ordering m3 + m2 (m1 ~ 0)
     return dict(M_R_PSvev=MR, m_nu_PSvev_eV=mnu*1e9, r_max_monopole=rmax, mu_S=mu, m3_inverse_eV=m3, sum_mnu_eV=ssum,
                 light_nu_PSvev=L['IN'] if mnu*1e9 < 0.12 else L['OUT'], light_nu_inverse=((L['IN'] if (0.03 <= m3 and ssum <= smax) else L['EDGE']) if quiver_singlets >= 0.5 else L['OUT']), light_nu_osc_scale=(L['IN'] if abs(m3 - math.sqrt(R['dm3l'][0]))/math.sqrt(R['dm3l'][0]) <= 0.10 else (L['EDGE'] if abs(m3 - math.sqrt(R['dm3l'][0]))/math.sqrt(R['dm3l'][0]) <= 0.30 else L['OUT'])),   # C140: m3 vs sqrt(dm31^2), 10%/30% (inverse-seesaw O(1) inputs)
                 light_mono_r=L['IN'] if H_INF <= M_PS/3 else L['EDGE'])
@@ -520,7 +520,7 @@ def u61(m32, Vol, T_rh, knob_zGM=0.0, knob_B=0.0):
     """C189: the sky backgrounds - FIRAS spectrum (late energy injection), intergalactic magnetic field (magnetogenesis), the optical glow (axion background)."""
     import moduli_dr as MD_
     c = MD_.calc(m32, Vol, T_rh, z=knob_zGM or 1.0); T_mu = 2.348e-13*2e6   # energy injected after z ~ 2e6 distorts the CMB spectrum
-    R_ = json.load(open(os.path.join(HERE, 'data_registry.json'))); B_lo = R_['IGMF_lower_G'][0]; mu95, y95, cob = R_['FIRAS_mu_95'][0], R_['FIRAS_y_95'][0], R_['COB_excess_nW']   # C189: registry, not constants
+    R_ = __import__('regcache').load(); B_lo = R_['IGMF_lower_G'][0]; mu95, y95, cob = R_['FIRAS_mu_95'][0], R_['FIRAS_y_95'][0], R_['COB_excess_nW']   # C189: registry, not constants
     return dict(T_d_vs_mu_era=c['T_d']/T_mu, light_FIRAS=L['IN'] if c['T_d'] > T_mu else L['EDGE'],
                 B_today_G=knob_B, light_IGMF=L['IN'] if B_lo <= knob_B <= 1e-9 else (L['EDGE'] if B_lo/10 <= knob_B <= 1e-9 else L['OUT']),
                 axion_energy_nW=c['dN_axion']*0.227*0.2604*1.602e-19*2.998e10/(4*math.pi)*1e4*1e9, FIRAS_mu_limit=mu95, FIRAS_y_limit=y95, COB_excess_room_nW=cob[0] + 2*cob[1])
@@ -528,7 +528,7 @@ def u61(m32, Vol, T_rh, knob_zGM=0.0, knob_B=0.0):
 def u62(w0_thread, wa_thread):
     """C189: the three DESI DR2 + CMB + SN dark-energy fits (2503.14738) as one lens - how far the field's dark energy sits from each (2-dof sigma)."""
     from scipy.stats import chi2 as _c2, norm as _n
-    R_ = json.load(open(os.path.join(HERE, 'data_registry.json'))); out = {}; worst = 0.0
+    R_ = __import__('regcache').load(); out = {}; worst = 0.0
     for tag, k in (('DESY5', 'DESI_w0wa_DESY5'), ('PantheonP', 'DESI_w0wa_PantheonP'), ('Union3', 'DESI_w0wa_Union3')):
         (w0, wa), (s0, sa), src = R_[k][0], R_[k][1], R_[k][2]; rho = float(src.split('rho ')[1].split(',')[0].rstrip(')'))
         v = np.array([w0_thread - w0, wa_thread - wa]); C = np.array([[s0*s0, rho*s0*sa], [rho*s0*sa, sa*sa]]); d2 = float(v @ np.linalg.solve(C, v))
@@ -583,7 +583,7 @@ def u41(M_s_in, H_INF, theta_a, T_rh, M_PS, quiver_flavour_corr, knob_M1=0.0):
     Data need m_tau/m_mu = 16.8 and normal ordering (JUNO 2026, 2.3 sigma): leading order OUT; corrections (quiver_flavour_corr = 1) -> EDGE.
     Axion DM: local closed-string QCD axion with f_a ~ M_s; misalignment Omega h^2 = 0.12 theta^2 (f_a/1e12)^(7/6) -> theta needed; isocurvature beta = (H/(pi theta f_a))^2/A_s.
     Leptogenesis: thermal needs T_rh > M_heavy (~M_PS); else non-thermal (inflaton decay) -> EDGE."""
-    R = json.load(open(os.path.join(HERE, 'data_registry.json'))); fa = M_s_in
+    R = __import__('regcache').load(); fa = M_s_in
     th_need = math.sqrt(0.12/(0.12*(fa/1e12)**(7/6)))
     th = theta_a if theta_a > 0 else th_need
     Om = 0.12*th**2*(fa/1e12)**(7/6); P_iso = (H_INF/(math.pi*th*fa))**2; beta = P_iso/(2.1e-9 + P_iso)

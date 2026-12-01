@@ -2705,3 +2705,12 @@ A score sheet goes to cloud_runs/COMPOSER_<cand>.json: the not-IN list without t
 - T9 flagged the change as U57 drift, because unit versions do not hash helper modules. It was re-blessed as an intended solver change.
 
 Controls 26/26. Teeth PASS after the re-bless.
+
+## C230 — more composer upgrades (Danny 04:35: "Can you do any more upgrades? If so, do them.")
+
+1. **Drift check sees helper modules.** regress.py snapshots now hash the helper modules the units call (darkmirror, sound, interlace, blowup, portal, moduli_dr, adgen, breath, particles, scalar_lens, chronometer, song, boltz, thread). An intended solver change is reported as "changed" and re-blessed, not as "drift". All three candidates were re-blessed.
+2. **Lungs timing.** After C228/C229, one lungs run on the mirror takes **54 s** (141 s at the start of tonight; ×2.6).
+3. **Shared registry cache (regcache.py).** data_registry.json was parsed on every lens call: 11 sites in live_board, plus darkmirror, moduli_dr, scalar_lens, blowup, particles and sound. All now read one mtime-checked copy. regress: every number identical on all three candidates.
+4. **sound.py grid built once.** The distance grid (6001 points) is built at import instead of per model. Simpson was tested: no faster at equal accuracy, so the trapezoid is kept. Pulls are identical to C228. The ruler table was rebuilt; its control passes.
+
+Controls 26/26. Teeth all PASS on all three candidates.

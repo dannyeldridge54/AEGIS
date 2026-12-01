@@ -9,15 +9,20 @@ DESI = [('BGS', 0.295, 'V', 7.942, 0.075, None, None, None),
         ('LRG3+ELG1', 0.934, 'MH', 21.576, 0.152, 17.641, 0.193, -0.416), ('ELG2', 1.321, 'MH', 27.601, 0.318, 14.176, 0.221, -0.434),
         ('QSO', 1.484, 'MH', 30.512, 0.760, 12.817, 0.516, -0.500), ('Lya', 2.330, 'MH', 38.988, 0.531, 8.632, 0.101, -0.431)]
 TH = (1.04110, 0.00031)
-def REG(): return json.load(open(os.path.join(HERE, 'data_registry.json')))
+_REGC = [None, None]
+def REG():   # C230 speed: re-read the registry only when the file changes (it was parsed on every call)
+    fn = os.path.join(HERE, 'data_registry.json'); m = os.path.getmtime(fn)
+    if _REGC[0] != m: _REGC[1] = json.load(open(fn)); _REGC[0] = m
+    return _REGC[1]   # read-only by convention (no caller writes into it)
+_UGRID = np.linspace(0.0, math.log(1101.0), 6001); _ZGRID = np.expm1(_UGRID); _AGRID = 1/(1 + _ZGRID); _DU = np.diff(_UGRID)   # C230: grid built once (trapezoid; Simpson tested, no faster)
 def model(h, om, ob, w0, wa, onu=0.00064, dN=0.0):
     Om = om/h/h; Or = 4.18e-5/h/h*(1 + 0.2271*(3.044 + dN))/(1 + 0.2271*3.044); Ol = 1 - Om - Or   # C184: extra radiation dN
     def E(z):
         a = 1/(1 + z); x = Om*(1 + z)**3 + Or*(1 + z)**4 + Ol*a**(-3*(1 + w0 + wa))*math.exp(-3*wa*(1 - a))
         return math.sqrt(x) if x > 1e-12 else 1e-6   # C189: an unphysical corner (H^2 <= 0) gets a huge chi2 instead of a crash
-    _u = np.linspace(0.0, math.log(1101.0), 6001); _z = np.expm1(_u); _a = 1/(1 + _z)   # C228 speed: one vectorised comoving-distance table per model (was a quad per call)
+    _u = _UGRID; _z = _ZGRID; _a = _AGRID   # C228/C230: one vectorised comoving-distance table per model (grid precomputed once)
     _x = Om*(1 + _z)**3 + Or*(1 + _z)**4 + Ol*_a**(-3*(1 + w0 + wa))*np.exp(-3*wa*(1 - _a)); _E = np.where(_x > 1e-12, np.sqrt(np.maximum(_x, 1e-300)), 1e-6)
-    _f = (1 + _z)/_E; _cum = np.concatenate(([0.0], np.cumsum(0.5*(_f[1:] + _f[:-1])*np.diff(_u))))*C/(100*h)
+    _f = (1 + _z)/_E; _cum = np.concatenate(([0.0], np.cumsum(0.5*(_f[1:] + _f[:-1])*_DU)))*C/(100*h)
     def DM(z): return float(np.interp(math.log1p(z), _u, _cum))
     DH = lambda z: C/(100*h)/E(z)
     rd = 55.154*math.exp(-72.3*(onu + 0.0006)**2)/((om - onu)**0.25351*ob**0.12807)

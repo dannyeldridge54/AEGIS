@@ -11,7 +11,7 @@ def calc(m32, Vol, T_rh, z=1.0, nH=1.0, zD_ratio=1.0, nHD=1.0, g=106.75):
 def control():
     p = pref(247/4); return dict(prefactor=p, ok=abs(p/3.43 - 1) < 0.01 and abs(calc(1e10, 1e4, 1e9, z=1.3)['dN_axion']*2*1.69/pref(106.75) - 1) < 1e-9)
 def u60(m32, Vol, T_rh, knob_zGM=0.0, knob_zD=0.0):
-    R = json.load(open(os.path.join(HERE, 'data_registry.json'))); N, sN = R['N_eff'][0], R['N_eff'][1]
+    R = __import__('regcache').load(); N, sN = R['N_eff'][0], R['N_eff'][1]
     z = knob_zGM or 1.0; zr = knob_zD or 1.0; c = calc(m32, Vol, T_rh, z=z, zD_ratio=zr)
     pull = (3.044 + c['dN_axion'] - N)/sN; L = lambda p: 0.0 if abs(p) <= 2 else (1.0 if abs(p) <= 3 else 2.0)
     br = c['branching']; split = 0.0 if br <= 0.0067 else (1.0 if br <= 0.02 else 2.0)

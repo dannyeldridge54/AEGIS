@@ -8,7 +8,7 @@ Lenses U43 (containers) and U44 (rails) call contain() and rails() with the fiel
 import json, os, math, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 MP = 2.435e18; GEV_S = 6.582e-25
-def REG(): return json.load(open(os.path.join(HERE, 'data_registry.json')))
+def REG(): return __import__('regcache').load()
 def lt(p): return 0.0 if abs(p) <= 2 else (1.0 if abs(p) <= 3 else 2.0)
 def ub(pred, bound):          # upper bound (90% CL ~ 1.64 sigma): pull = 1.64 pred/bound
     return 1.64*pred/bound

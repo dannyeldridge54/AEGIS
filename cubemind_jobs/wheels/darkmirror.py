@@ -155,7 +155,7 @@ def ionization_control():
 _XTAB = None
 def _dN_allow():   # C204 (referee R1): the extra-radiation allowance comes from the registry N_eff at 2 sigma, not a hard-coded 0.3
     import json, os
-    R = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data_registry.json'))); return R['N_eff'][0] + 2*R['N_eff'][1] - 3.044
+    R = __import__('regcache').load(); return R['N_eff'][0] + 2*R['N_eff'][1] - 3.044   # C230 cached registry
 def _xtab():
     global _XTAB
     if _XTAB is not None: return _XTAB

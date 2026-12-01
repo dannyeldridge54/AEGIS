@@ -16,7 +16,7 @@ def control():
     x = math.sqrt(3*0.1*0.7)*math.log(1091); N = 4000; la = np.linspace(math.log(1/1091), 0, N); y = float(np.trapezoid(np.full(N, math.sqrt(3*0.1*0.7)), la))
     return dict(ok=a['dphi'] == 0 and a['phidot_per_yr'] == 0 and abs(y/x - 1) < 0.01)
 def u63(w0_thread, wa_thread):
-    R = json.load(open(os.path.join(HERE, 'data_registry.json'))); d = displacement(float(w0_thread), float(wa_thread), R['Omega_L'][0])
+    R = __import__('regcache').load(); d = displacement(float(w0_thread), float(wa_thread), R['Omega_L'][0])
     ad, sad = R['alpha_dot_over_alpha'][0], R['alpha_dot_over_alpha'][1]; eta = R['EP_eta_microscope']
     zmax_clock = (abs(ad) + 2*sad)/d['phidot_per_yr'] if d['phidot_per_yr'] > 0 else float('inf')
     zmax_ep = math.sqrt(2*eta[1]/1e-3)
