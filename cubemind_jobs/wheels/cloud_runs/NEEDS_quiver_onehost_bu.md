@@ -1,9 +1,9 @@
 # What the engine says it needs — `quiver_onehost_bu`
 
-## Gates: 76/126 closed
-- open slits by check: {'4 derived': 13, '7 lit': 42, '1 sourced': 9}
+## Gates: 77/126 closed
+- open slits by check: {'4 derived': 13, '7 lit': 41, '1 sourced': 9}
 - inputs still to DERIVE (lenses waiting on each): {'fermion_model': 9, 'beta_calibrated': 1, 'kappa_decay': 1, 'dark_mismatch': 1, 'eps_centre': 1}
-- lenses not IN (the physics walls): ['U19:DH19', 'U19:Yp19', 'U24:Neff', 'U36:O3_poles', 'U36:W0_explicit', 'U36:asymmetry_tuning', 'U36:birefringence', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U40:nu_inverse', 'U40:nu_osc_scale', 'U41:leptogenesis', 'U42:CKM', 'U42:PMNS', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U42:up_masses', 'U43:neutron_lifetime_beam', 'U44:BBN_elements_Li7H', 'U44:dark_energy_Omega_Lambda', 'U48:extra_radiation', 'U48:lensing_S8_DES', 'U4:n_s', 'U50:sound', 'U53:a2_a3_meet', 'U53:hypercharge_D7', 'U53:sin2w', 'U56:alpha_MZ', 'U57:cores', 'U57:cores_ions', 'U57:plasma', 'U58:drift', 'U59:coupled', 'U60:moduli_axionDR', 'U60:moduli_split', 'U61:IGMF', 'U62:desi_dark_energy', 'U63:scalar_axion', 'U63:scalar_dark_energy', 'U9w:window']
+- lenses not IN (the physics walls): ['U19:DH19', 'U19:Yp19', 'U24:Neff', 'U36:O3_poles', 'U36:W0_explicit', 'U36:asymmetry_tuning', 'U36:birefringence', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U40:nu_inverse', 'U40:nu_osc_scale', 'U41:leptogenesis', 'U42:CKM', 'U42:PMNS', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U42:up_masses', 'U43:neutron_lifetime_beam', 'U44:BBN_elements_Li7H', 'U44:dark_energy_Omega_Lambda', 'U48:extra_radiation', 'U48:lensing_S8_DES', 'U4:n_s', 'U50:sound', 'U53:a2_a3_meet', 'U53:hypercharge_D7', 'U53:sin2w', 'U56:alpha_MZ', 'U57:cores', 'U57:cores_ions', 'U57:plasma', 'U58:drift', 'U59:coupled', 'U60:moduli_axionDR', 'U60:moduli_split', 'U61:IGMF', 'U62:desi_dark_energy', 'U63:scalar_axion', 'U63:scalar_dark_energy']
 
 ## Containers (fit windows a derivation must land in): {'open': 37}
 - knob_tauY: window (92.89, 97.53) -> derive tauY_derived (G33)
@@ -42,12 +42,12 @@
 - knob_zGM: window (0.3, 10.0) -> derive zGM_derived (G63)
 - knob_zD: window (0.001, 0.08146) -> derive zD_derived (G27)
 - knob_B: window (7.116e-16, 9.935e-10) -> derive B_derived (G64)
-- knob_mgD: window (2.725e-13, 0.1) -> derive mgD_derived (G65)
+- knob_mgD: window (2.761e-13, 0.1) -> derive mgD_derived (G65)
 
 ## Breath
 - not solid both ways (two homes or leaning): ['knob_nuCP']
 - couplings between rings (joint breath): ['W0']
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 254, 'closed': 5}
+## Gap map: {'open': 252, 'closed': 7}
 ## Teething: all PASS

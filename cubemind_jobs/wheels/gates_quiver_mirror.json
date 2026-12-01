@@ -348,7 +348,7 @@
    "7 lit"
   ],
   "cups": [
-   "derive ['g_s', 'r']",
+   "derive ['W0', 'g_s', 'r']",
    "it is EDGE: the physics gap behind it"
   ],
   "light": "EDGE"
@@ -356,7 +356,7 @@
  "U40:nu_inverse": {
   "gate": "OPEN",
   "checks": {
-   "1 sourced": "registry: sum_mnu_95, dm3l, sum_mnu_95_w0wa",
+   "1 sourced": "registry: sum_mnu_95, m_t, dm21, dm3l",
    "2 locked": "C109",
    "3 controlled": "c_field",
    "4 derived": null,
@@ -368,14 +368,14 @@
    "4 derived"
   ],
   "cups": [
-   "derive ['g_s']"
+   "derive ['W0', 'g_s']"
   ],
   "light": "IN"
  },
  "U40:nu_osc_scale": {
   "gate": "OPEN",
   "checks": {
-   "1 sourced": "registry: sum_mnu_95, dm3l, sum_mnu_95_w0wa",
+   "1 sourced": "registry: sum_mnu_95, m_t, dm21, dm3l",
    "2 locked": "C109",
    "3 controlled": "c_field",
    "4 derived": null,
@@ -387,14 +387,14 @@
    "4 derived"
   ],
   "cups": [
-   "derive ['g_s']"
+   "derive ['W0', 'g_s']"
   ],
   "light": "IN"
  },
  "U40:mono_r": {
   "gate": "CLOSED",
   "checks": {
-   "1 sourced": "registry: sum_mnu_95, dm3l, sum_mnu_95_w0wa",
+   "1 sourced": "registry: sum_mnu_95, m_t, dm21, dm3l",
    "2 locked": "C109",
    "3 controlled": "c_field",
    "4 derived": "all inputs derived or data-pinned",
@@ -2201,7 +2201,7 @@
  "U20:mp": {
   "gate": "CLOSED",
   "checks": {
-   "1 sourced": "registry: alpha_s, m_h, m_t",
+   "1 sourced": "registry: alpha_s, m_h, m_t, m_p_GeV",
    "2 locked": "C144 retro",
    "3 controlled": "algebra (no engine; checked by inspection)",
    "4 derived": "all inputs derived or data-pinned",

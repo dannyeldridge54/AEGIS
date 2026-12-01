@@ -287,7 +287,7 @@
  "U40:nu_inverse": {
   "gate": "OPEN",
   "checks": {
-   "1 sourced": "registry: sum_mnu_95, dm3l, sum_mnu_95_w0wa",
+   "1 sourced": "registry: sum_mnu_95, m_t, dm21, dm3l",
    "2 locked": "C109",
    "3 controlled": "c_field",
    "4 derived": "all inputs derived or data-pinned",
@@ -306,7 +306,7 @@
  "U40:nu_osc_scale": {
   "gate": "OPEN",
   "checks": {
-   "1 sourced": "registry: sum_mnu_95, dm3l, sum_mnu_95_w0wa",
+   "1 sourced": "registry: sum_mnu_95, m_t, dm21, dm3l",
    "2 locked": "C109",
    "3 controlled": "c_field",
    "4 derived": "all inputs derived or data-pinned",
@@ -942,18 +942,16 @@
    "1 sourced": null,
    "2 locked": "C186",
    "3 controlled": "moduli_dr.control (C186)",
-   "4 derived": null,
+   "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
    "7 lit": "IN"
   },
   "open_slits": [
-   "1 sourced",
-   "4 derived"
+   "1 sourced"
   ],
   "cups": [
-   "put its data in the registry with source/date and read it live",
-   "derive ['kappa_decay']"
+   "put its data in the registry with source/date and read it live"
   ],
   "light": "IN"
  },
@@ -2101,7 +2099,7 @@
  "U20:mp": {
   "gate": "CLOSED",
   "checks": {
-   "1 sourced": "registry: alpha_s, m_h, m_t",
+   "1 sourced": "registry: alpha_s, m_h, m_t, m_p_GeV",
    "2 locked": "C144 retro",
    "3 controlled": "algebra (no engine; checked by inspection)",
    "4 derived": "all inputs derived or data-pinned",

@@ -104,7 +104,6 @@
    "lens": "U40:nu_osc_scale",
    "light": "OUT",
    "contained_by": [
-    "W0",
     "g_s",
     "knob_MN3"
    ],
@@ -469,14 +468,6 @@
    ],
    "kind": "dial - rolling dark energy as an axion (C194)",
    "status": "held by a knob"
-  },
-  {
-   "lens": "U9w:window",
-   "light": "OUT",
-   "contained_by": [],
-   "via_knob": [],
-   "kind": "unclassified",
-   "status": "UNCONTAINED"
   }
  ],
  "containers": {
@@ -765,7 +756,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    2.7251514895015534e-13,
+    2.7608157976024976e-13,
     0.1
    ],
    "goalpost": "G65"
@@ -1021,8 +1012,8 @@
  "registry_unread": [],
  "registry_stale": [],
  "counts": {
-  "walls": 42,
-  "uncontained": 9,
+  "walls": 41,
+  "uncontained": 8,
   "containers": {
    "open": 37
   },

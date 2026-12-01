@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 04:53",
+ "t": "2026-12-01 05:04",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -185,15 +185,6 @@
   "U62:desi_dark_energy is OUT": {
    "source": "A lens",
    "kind": "derivation",
-   "closes": "see goalposts",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "U65:blowup_ns is EDGE": {
-   "source": "A lens",
-   "kind": "fit",
    "closes": "see goalposts",
    "goalpost": null,
    "status": "open",
@@ -1715,7 +1706,7 @@
   "[gate] U60:moduli_last": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "put its data in the registry with source/date and read it live; derive ['kappa_decay']",
+   "closes": "put its data in the registry with source/date and read it live",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2313,6 +2304,15 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "U65:blowup_ns is EDGE": {
+   "source": "A lens",
+   "kind": "fit",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 05:04",
    "prepared": []
   },
   "U9w:window is OUT": {

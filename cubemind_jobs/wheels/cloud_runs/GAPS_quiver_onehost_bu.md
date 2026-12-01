@@ -1,6 +1,6 @@
 # Full gap table — `quiver_onehost_bu`
 
-Counts: {'walls': 42, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 29, 'registry_unread': 0, 'registry_stale': 0}
+Counts: {'walls': 41, 'uncontained': 8, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 29, 'registry_unread': 0, 'registry_stale': 0}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -16,7 +16,7 @@ Counts: {'walls': 42, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 | U39:lvs_barrier | EDGE | **UNCONTAINED** | derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227) |
 | U39:r_prediction | EDGE | **UNCONTAINED** | derivation - inflation tensor ratio from the string inflaton; blow-up branch gives r ~1e-12 (LiteBIRD-invisible) (C206/C227) |
 | U40:nu_inverse | EDGE | g_s | derivation - the heavy neutrino partners (G49) |
-| U40:nu_osc_scale | OUT | W0, g_s, knob_MN3 | derivation - the heavy neutrino partners (G49) |
+| U40:nu_osc_scale | OUT | g_s, knob_MN3 | derivation - the heavy neutrino partners (G49) |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |
 | U42:CKM | EDGE | knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:PMNS | OUT | knob_pmns12, knob_pmns13, knob_pmns23 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
@@ -46,7 +46,6 @@ Counts: {'walls': 42, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 | U62:desi_dark_energy | OUT | knob_w0 | dial - evolving dark energy or the axion radiation z (C183/C186) |
 | U63:scalar_axion | OUT | knob_w0, knob_wa | mechanism - axion dark energy, c ~ 18 gives the CMB twist |
 | U63:scalar_dark_energy | OUT | knob_w0, knob_wa | dial - rolling dark energy as an axion (C194) |
-| U9w:window | OUT | **UNCONTAINED** | unclassified |
 
 ## Containers
 | knob | status | window | goalpost |
@@ -87,7 +86,7 @@ Counts: {'walls': 42, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 | knob_zGM | open | [0.3, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08146304842934869] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [2.7251514895015534e-13, 0.1] | G65 |
+| knob_mgD | open | [2.7608157976024976e-13, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']

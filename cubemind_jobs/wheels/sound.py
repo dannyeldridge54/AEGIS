@@ -15,6 +15,18 @@ def REG():   # C230 speed: re-read the registry only when the file changes (it w
     if _REGC[0] != m: _REGC[1] = json.load(open(fn)); _REGC[0] = m
     return _REGC[1]   # read-only by convention (no caller writes into it)
 _UGRID = np.linspace(0.0, math.log(1101.0), 6001); _ZGRID = np.expm1(_UGRID); _AGRID = 1/(1 + _ZGRID); _DU = np.diff(_UGRID)   # C230: grid built once (trapezoid; Simpson tested, no faster)
+def _rd(om, ob, dN, onu=0.00064):
+    rd = 55.154*math.exp(-72.3*(onu + 0.0006)**2)/((om - onu)**0.25351*ob**0.12807)
+    if dN:
+        rd *= _rd_ratio(dN, ob, om - ob - onu)   # C184: CAMB-calibrated ruler shrink
+    return rd
+_RDT = {}
+def _rd_ratio(dN, ombh2, omch2):   # boltz.rd_ratio with its (expensive, deterministic) table memoised per rounded (omega_b, omega_c)
+    import boltz as B_; k = (round(ombh2, 6), round(omch2, 6)); t = _RDT.get(k)
+    if t is None:
+        if len(_RDT) > 256: _RDT.clear()
+        t = _RDT[k] = B_.rd_ratio_table(*k)
+    return float(np.interp(dN, t[0], t[1]))
 def model(h, om, ob, w0, wa, onu=0.00064, dN=0.0):
     Om = om/h/h; Or = 4.18e-5/h/h*(1 + 0.2271*(3.044 + dN))/(1 + 0.2271*3.044); Ol = 1 - Om - Or   # C184: extra radiation dN
     def E(z):
@@ -29,6 +41,48 @@ def model(h, om, ob, w0, wa, onu=0.00064, dN=0.0):
     if dN:
         import boltz as B_; rd *= B_.rd_ratio(dN, ob, om - ob - onu)   # C184: CAMB-calibrated ruler shrink
     return DH, DM, rd
+# ---- C231 speed: DM only at the needed redshifts. The 6001-node trapezoid + linear-interp of model() is reproduced EXACTLY as a fixed linear map
+# (rows of _plan['M'] applied to f = (1+z)/E on the grid), so the numbers equal model()'s to rounding; E(z) at the data points is evaluated directly. ----
+_TRW = (0.5*np.concatenate(([0.0], _DU)), 0.5*np.concatenate((_DU, [0.0])))   # trapezoid weight of node k on the left / right interval
+_PLANS = {}; _DEC = {}; _VALS = [None, None]
+def _plan(data):
+    zs = tuple(r[1] for r in data); kd = tuple(r[2] for r in data); key = (zs, kd)
+    p = _PLANS.get(key)
+    if p is None:
+        allz = np.array(list(zs) + [1089.9]); xs = np.array([math.log1p(z) for z in allz]); M = np.zeros((len(allz), len(_UGRID)))
+        for j, x in enumerate(xs):   # same bracketing and linear weights as np.interp on the grid
+            i = int(min(max(np.searchsorted(_UGRID, x, side='right') - 1, 0), len(_UGRID) - 2)); t = (x - _UGRID[i])/(_UGRID[i + 1] - _UGRID[i])
+            def cum_row(n):
+                r = np.zeros(len(_UGRID))
+                if n > 0: r[:n + 1] += _TRW[0][:n + 1]; r[:n] += _TRW[1][:n]
+                return r
+            M[j] = (1 - t)*cum_row(i) + t*cum_row(i + 1)
+        K = int(np.nonzero(M[:-1].any(axis=0))[0].max()) + 1; zz = np.array(zs); isV = np.array([k == 'V' for k in kd])
+        p = dict(Ms=np.ascontiguousarray(M[:-1, :K]), Mc=M[-1].copy(), K=K, z=zz, P3=(1 + zz)**3, P4=(1 + zz)**4, az=1/(1 + zz), lz=np.array([math.log(1 + z) for z in allz]), iv=np.where(isV)[0], im=np.where(~isV)[0], zc=allz)
+        if len(_PLANS) > 32: _PLANS.clear()
+        _PLANS[key] = p
+    return p
+def _vals(data):
+    if _VALS[0] is data: return _VALS[1]
+    p = _plan(data); rows = []
+    for k, (name, z, kind, a, sa, b, sb, r) in enumerate(data):
+        if kind == 'V': rows.append((True, z, a, sa, 0.0, 1.0, 0.0, 1.0, math.log(1 + z)))
+        else: rows.append((False, z, a, sa, b, sb, r, 1.0/(1.0 - r*r), math.log(1 + z)))
+    _VALS[0] = data; _VALS[1] = rows; return rows
+def _de(plan, w0, wa):   # stacked basis [(1+z)^3, (1+z)^4, DE shape] on the grid followed by the data redshifts: x = (Om, Or, Ol) @ G
+    k = (id(plan), w0, wa); d = _DEC.get(k)
+    if d is None:
+        if len(_DEC) > 64: _DEC.clear()
+        e = -3*(1 + w0 + wa); az = plan['az']
+        d = np.hstack((np.vstack((_P3G, _P4G, _AGRID**e*np.exp(-3*wa*(1 - _AGRID)))), np.vstack((plan['P3'], plan['P4'], az**e*np.exp(-3*wa*(1 - az)))))); _DEC[k] = d
+    return d
+def _bao_cmb(h, om, w0, wa, dN, data):
+    """DM at every data z and at z* (the last entry), DH at every data z, for the model(h, om, ...) geometry (lists of floats)."""
+    p = _plan(data); Om = om/h/h; Or = 4.18e-5/h/h*(1 + 0.2271*(3.044 + dN))/(1 + 0.2271*3.044); x = np.array((Om, Or, 1 - Om - Or))@_de(p, w0, wa)
+    if x.min() > 1e-12: s = np.sqrt(x)
+    else: s = np.where(x > 1e-12, np.sqrt(np.maximum(x, 1e-300)), 1e-6)   # C189 guard
+    k = C/(100*h); N = len(_ZP1); f = _ZP1/s[:N]; return ((p['Ms']@f[:p['K']])*k).tolist() + [float(p['Mc']@f)*k], (k/s[N:]).tolist()
+_P3G = (1 + _ZGRID)**3; _P4G = (1 + _ZGRID)**4; _ZP1 = 1 + _ZGRID
 def notes(h, om, ob, w0, wa):
     DH, DM, rd = model(h, om, ob, w0, wa); out = []
     for name, z, kind, a, sa, b, sb, r in DESI:
@@ -38,13 +92,7 @@ def notes(h, om, ob, w0, wa):
             m, hh = DM(z)/rd, DH(z)/rd; out.append((name + ' D_M', (m - a)/sa, m, a)); out.append((name + ' D_H', (hh - b)/sb, hh, b))
     th = 100*0.9816*rd/DM(1089.9); out.append(('CMB theta*', (th - TH[0])/TH[1], th, TH[0]))
     return out
-def chi2(h, om, ob, w0, wa):
-    DH, DM, rd = model(h, om, ob, w0, wa); c = 0.0
-    for name, z, kind, a, sa, b, sb, r in DESI:
-        if kind == 'V': c += (((z*DM(z)**2*DH(z))**(1/3)/rd - a)/sa)**2
-        else:
-            v = np.array([DM(z)/rd - a, DH(z)/rd - b]); Cv = np.array([[sa*sa, r*sa*sb], [r*sa*sb, sb*sb]]); c += float(v @ np.linalg.solve(Cv, v))
-    th = 100*0.9816*rd/DM(1089.9); return c + ((th - TH[0])/TH[1])**2
+def chi2(h, om, ob, w0, wa): return chi2_drift(h, om, ob, w0, wa, 0.0)   # C231: R = rd*(1 + 0*ln(1+z)) = rd exactly, so the no-drift chi2 is the drift chi2 at beta = 0
 from functools import lru_cache
 @lru_cache(maxsize=16384)   # C181: same inputs, same answer - keep it
 def fit_h(om, ob, w0, wa):
@@ -79,14 +127,13 @@ if __name__ == '__main__':
 
 # ---- C183: does the ruler drift with time? r_d(z) = r_d (1 + beta ln(1+z)) ----
 def chi2_drift(h, om, ob, w0, wa, beta, data=None, dN=0.0):
-    DH, DM, rd = model(h, om, ob, w0, wa, dN=dN); c = 0.0; f = lambda z: rd*(1 + beta*math.log(1 + z))
-    for name, z, kind, a, sa, b, sb, r in (data or DESI):
-        R_ = f(z)
-        if kind == 'V': c += (((z*DM(z)**2*DH(z))**(1/3)/R_ - a)/sa)**2
-        else:
-            v = np.array([DM(z)/R_ - a, DH(z)/R_ - b]); Cv = np.array([[sa*sa, r*sa*sb], [r*sa*sb, sb*sb]]); c += float(v @ np.linalg.solve(Cv, v))
-    T_ = TH if data is None else _THmock   # theta* datum (the mock's own in the control)
-    th = 100*0.9816*f(1089.9)/DM(1089.9); return c + ((th - T_[0])/T_[1])**2
+    T_ = TH if data is None else _THmock; data = data or DESI; rd = _rd(om, ob, dN, 0.00064)   # theta* datum (the mock's own in the control)
+    DM, DH = _bao_cmb(h, om, w0, wa, dN, data); c = 0.0; third = 1/3
+    for j, (isV, z, a, sa, b, sb, r, ir, lz) in enumerate(_vals(data)):
+        R = rd*(1 + beta*lz)
+        if isV: q = ((z*DM[j]**2*DH[j])**third/R - a)/sa; c += q*q
+        else: p0 = (DM[j]/R - a)/sa; p1 = (DH[j]/R - b)/sb; c += (p0*p0 - 2*r*p0*p1 + p1*p1)*ir
+    th = 100*0.9816*(rd*(1 + beta*math.log(1 + 1089.9)))/DM[-1]; return c + ((th - T_[0])/T_[1])**2
 _THmock = TH
 def fit_drift(om, ob, w0, wa, data=None):
     from scipy.optimize import minimize
@@ -139,12 +186,35 @@ def u59(w0_thread, wa_thread): return dict(_u59(round(float(w0_thread), 4), roun
 
 # ---- C189 speed: U58/U59 depend only on (w0, wa) - a table on the knob box, built once and stored on disk, read by interpolation ----
 _W0G = [round(-1.6 + 0.1*k, 2) for k in range(14)]; _WAG = [round(-3.0 + 0.25*k, 2) for k in range(17)]; _TAB = None   # C189: 0.5 steps missed the 0.1-sigma control (0.14 sigma off-grid); 0.25 steps
+_FP = None
+def _fingerprint():
+    """16-hex key of the numbers the ruler table depends on: chi2_drift / fit_drift / fit_coupled evaluated at fixed probe points (rounded to 1e-8, so rounding-level
+    changes from a speed refactor do not move it; any change to the physics does), plus the registry values, DESI, TH and the grids."""
+    global _FP
+    if _FP is not None: return _FP
+    import hashlib, inspect, boltz as B_, scipy
+    R = REG()   # sidecar cache (a speed shortcut only): the probe key last computed for this exact source + registry; a source edit re-runs the probes and the NUMBERS decide the key
+    sh = hashlib.sha256((''.join(inspect.getsource(f) for f in (_rd, _rd_ratio, _plan, _vals, _de, _bao_cmb, model, chi2_drift, fit_drift, fit_coupled, fit_h, _u58.__wrapped__, _u59.__wrapped__, _fingerprint))
+                         + inspect.getsource(B_) + repr((R['omega_m'], R['omega_b'], R['N_eff'], DESI, TH, np.__version__, scipy.__version__))).encode()).hexdigest()[:16]
+    side = os.path.join(HERE, 'cloud_runs', f'.ruler_fp_{sh}.txt')
+    try:
+        k = open(side).read().strip(); assert len(k) == 16; _FP = k; return _FP
+    except Exception: pass
+    q = lambda v: round(float(v), 8) + 0.0; out = []
+    for h, om, ob, w0, wa, beta, dN in ((0.6736, 0.143, 0.02237, -1.0, 0.0, 0.0, 0.0), (0.68, 0.14, 0.0224, -0.75, -0.9, 0.003, 0.0), (0.64, 0.15, 0.022, -0.4, -2.0, -0.002, 0.3)):
+        out.append(q(chi2_drift(h, om, ob, w0, wa, beta, dN=dN)))
+    for om, ob, w0, wa in ((0.143, 0.02237, -1.0, 0.0), (0.14, 0.0224, -0.75, -0.9)):
+        r = fit_drift(om, ob, w0, wa); out += [q(r[k]) for k in ('beta', 'sigma', 'h', 'chi2', 'chi2_nodrift')]
+    r = fit_coupled(0.143, 0.02237, -0.78, -0.4); out += [q(r[k]) for k in ('dNeff', 'h', 'chi2', 'beta', 'sigma')]
+    _FP = hashlib.sha256(repr((out, R['omega_m'], R['omega_b'], DESI, TH, _W0G, _WAG, len(_UGRID), q(_UGRID[-1]))).encode()).hexdigest()[:16]
+    try: open(side, 'w').write(_FP)
+    except Exception: pass
+    return _FP
 def _table():
     global _TAB
     if _TAB is not None: return _TAB
-    import hashlib, inspect, pickle, boltz as B_
-    R = REG(); key = hashlib.sha256((inspect.getsource(model) + inspect.getsource(chi2_drift) + inspect.getsource(fit_drift) + inspect.getsource(fit_coupled) + inspect.getsource(_u58.__wrapped__)
-                                     + inspect.getsource(_u59.__wrapped__) + inspect.getsource(B_) + repr((R['omega_m'], R['omega_b'], DESI, TH, _W0G, _WAG))).encode()).hexdigest()[:16]
+    import hashlib, pickle
+    key = _fingerprint()   # C231: keyed by what the code COMPUTES (fixed probe outputs + inputs), not by its source text - a pure speed refactor keeps the stored table
     fn = os.path.join(HERE, 'cloud_runs', f'.ruler_table_{key}.pkl')
     try: _TAB = pickle.load(open(fn, 'rb')); return _TAB
     except Exception: pass

@@ -2764,3 +2764,24 @@ The re-profile (39 s at the start of this step) showed three costs:
   - The other candidates are unchanged: one-host 6.3e8, mirror 1.9e7.
 - **U65 hidden on _bu** (na list): it duplicates U4's branch lights there.
 - **Bug (mine, fixed within minutes).** The first C234 edit put its "# C234" tag in front of the T_rh assignment, which commented it out. For ~10 minutes all three candidates fell back to the default T_rh 8.94e8. The fast track ran one turn on that code; the next turn re-derives everything. The one-host composer run started in that window was killed and restarted on the fixed code.
+
+## C235 — typed-in data literals now read from the registry (lock PREREG_C235; audit by a helper agent)
+
+Changed so they read data_registry.json:
+- U13w wino bound (700 → wino_lower 670);
+- U40 (m_t; √Δm²21; Σm_ν bound 0.12 → sum_mnu_95 / _w0wa);
+- U56 (m_n − m_p, m_p);
+- U20 (α_s reference, m_p);
+- U36 (α).
+
+**No light flipped on any of the three candidates.** Controls 27/27, teeth PASS on all three, gate cards regenerated.
+
+**Second bug of mine tonight, same kind.** The U36 edit's "# C235" tag swallowed the `z = ...` statement after it. U36 raised NameError on the first test spin and was fixed before the commit. I scanned every C227–C235 edit for a comment tag in front of a statement: none left.
+
+**Audit items for the next session** (from the helper's ranked list):
+1. **U6 hold alignment (STALE).** It uses a δ_max table computed at the old point (Vol 1.92e4), with no volume input. It needs a per-volume recomputation; until then its light is valid only at that point.
+2. **U11 Br_min table** (unclear, no light).
+3. **The Higgs-stability 2.3e10 bound** in U39/U38: derive it from the registry m_t, m_h, α_s via U13's formula.
+4. **U28 (2e6) vs U32 (1.9e6)** leptoquark reach: one derived value.
+5. **U18 DESI ellipses:** read the U62 registry keys.
+6. **U37 W0 window (1e-3–100) vs U9w (0.1–100):** decide one.

@@ -228,7 +228,7 @@ def wino2(m32, Vol, seq_power, tanb, mA, mu_h, mu_sign, cS, c_tree, alpha_G_inv,
     s2b = 2*tanb/(1 + tanb*tanb); r = mA/mu_h; f = 1.0 if abs(r - 1) < 1e-9 else r*r/(r*r - 1)*math.log(r*r)
     T = mu_sign*lp*mu_h*s2b*f; D = 9*cS*(m32/Vol)/(2*Ref) + M_dil; At = c_tree*m32**2/2.435e18; M2 = abs(A + T + D + At)
     # C47: 0.687 TeV target RETIRED on the high-scale branch (Danny, 29 Nov). Light = collider bound only; the value is the branch prediction.
-    return dict(m_wino2=M2, A=A, T=T, D=D, A_tree=At, light_wino=L['IN'] if M2 >= 700.0 else L['OUT'])
+    return dict(m_wino2=M2, A=A, T=T, D=D, A_tree=At, light_wino=L['IN'] if M2 >= __import__('regcache').load()['wino_lower'][0] else L['OUT'])   # C235: registry
 def u22(W0, Vol, m_vol, T_rh, H_INF, knob_hid=0.0):
     MP = 2.435e18; Lam = MP*(W0/Vol**2)**(1/3)*(knob_hid or 1.0); ss = 1.9*Lam; mG = 3.4*ss; Tc = 0.65*ss; Ms = MP/math.sqrt(Vol); Mkk = MP/Vol**(2/3)
     cosmo = (T_rh < Tc) and (m_vol < 2*mG) and (H_INF < 0.1*mG)
@@ -380,7 +380,7 @@ def u36(Vol, M_PS, beta_c_gamma, beta_dtheta, beta_calibrated, strings_scale, ro
     Poles: isolated O3 fixed points add N_O3/4 to the D3 room (0811.2936 eqs 17, 22); counted by poles.py before resolution.
     Spin: matter asymmetry eta_B needs a mechanism (leptogenesis, axiogenesis, Affleck-Dine)."""
     R = __import__('regcache').load(); b, sb = R['beta_birefringence_deg'][:2]
-    beta = math.degrees(beta_c_gamma*(1/137.036)*beta_dtheta/(2*math.pi)); z = (beta - b)/sb
+    beta = math.degrees(beta_c_gamma*(1/__import__('regcache').load()['alpha_inv'][0])*beta_dtheta/(2*math.pi)); z = (beta - b)/sb   # C235
     Ms = 2.435e18/math.sqrt(Vol); Mstr = {0: 0.0, 1: Ms, 2: M_PS}.get(int(strings_scale), 0.0); Gmu = (Mstr/2.435e18)**2
     return dict(beta_pred_deg=beta, z_birefringence=z, Gmu=Gmu, room_shift_O3=N_O3/4.0, flux_margin=room_left - bulk_min,
                 light_birefringence=(gl((knob_beta - _REG['beta_birefringence_deg'][0])/_REG['beta_birefringence_deg'][1]) if knob_beta and 'beta_birefringence_deg' in _REG else (gl(z) if beta_calibrated >= 0.5 else L['EDGE'])),
@@ -443,13 +443,14 @@ def u40(M_PS, M_s_in, H_INF, quiver_singlets, m32, Vol, w0_thread=-0.789, nu_m3_
     """C110 quiver extras. Neutrinos: PS fixes m_D(nu_tau) ~ m_t; the PS-VEV Majorana mass M_R ~ M_PS^2/M_s gives m_nu = m_t^2/M_R; inverse seesaw needs
     77-sector singlets S coupling (4b,1,2) nu_R . H(4,1,2) . S (quiver_singlets = 1 when present). Monopoles: PS broken during inflation needs M_PS >= 3 H_inf
     with no positive Hubble mass; r_max_mono = 2 (M_PS/3)^2/(pi^2 A_s M_P^2)."""
-    MR = M_PS**2/max(M_s_in, 1.0); mnu = 172.6**2/MR; rmax = 2*(M_PS/3)**2/(math.pi**2*2.1e-9*2.435e18**2)
+    _mt = __import__('regcache').load()['m_t'][0]; MR = M_PS**2/max(M_s_in, 1.0); mnu = _mt**2/MR;   # C235: m_t from the registry
+    rmax = 2*(M_PS/3)**2/(math.pi**2*2.1e-9*2.435e18**2)
     # C111 inverse seesaw: nu_R pairs with the 77 singlet S through <H(4,1,2)> ~ M_PS; S gets a Majorana mass mu at the unsequestered bulk-D7 soft scale m32/sqrt(Vol)
-    mu = m32/math.sqrt(Vol); m3 = 172.6**2*mu/M_PS**2*1e9   # eV
+    mu = m32/math.sqrt(Vol); m3 = _mt**2*mu/M_PS**2*1e9   # eV
     if nu_m3_knob: m3 = nu_m3_knob   # C161 knob: heavy partner of nu_3 set on the field
-    R = __import__('regcache').load(); smax = R['sum_mnu_95'][0] if abs(w0_thread + 1) < 0.02 else R['sum_mnu_95_w0wa'][0]; ssum = m3 + 0.0086   # C138: evolving only if |w0 + 1| > 0.02; normal ordering m3 + m2 (m1 ~ 0)
+    R = __import__('regcache').load(); smax = R['sum_mnu_95'][0] if abs(w0_thread + 1) < 0.02 else R['sum_mnu_95_w0wa'][0]; ssum = m3 + math.sqrt(R['dm21'][0])   # C235: sqrt(dm21) from the registry; C138: evolving only if |w0 + 1| > 0.02; normal ordering m3 + m2 (m1 ~ 0)
     return dict(M_R_PSvev=MR, m_nu_PSvev_eV=mnu*1e9, r_max_monopole=rmax, mu_S=mu, m3_inverse_eV=m3, sum_mnu_eV=ssum,
-                light_nu_PSvev=L['IN'] if mnu*1e9 < 0.12 else L['OUT'], light_nu_inverse=((L['IN'] if (0.03 <= m3 and ssum <= smax) else L['EDGE']) if quiver_singlets >= 0.5 else L['OUT']), light_nu_osc_scale=(L['IN'] if abs(m3 - math.sqrt(R['dm3l'][0]))/math.sqrt(R['dm3l'][0]) <= 0.10 else (L['EDGE'] if abs(m3 - math.sqrt(R['dm3l'][0]))/math.sqrt(R['dm3l'][0]) <= 0.30 else L['OUT'])),   # C140: m3 vs sqrt(dm31^2), 10%/30% (inverse-seesaw O(1) inputs)
+                light_nu_PSvev=L['IN'] if mnu*1e9 < smax else L['OUT'], light_nu_inverse=((L['IN'] if (0.03 <= m3 and ssum <= smax) else L['EDGE']) if quiver_singlets >= 0.5 else L['OUT']), light_nu_osc_scale=(L['IN'] if abs(m3 - math.sqrt(R['dm3l'][0]))/math.sqrt(R['dm3l'][0]) <= 0.10 else (L['EDGE'] if abs(m3 - math.sqrt(R['dm3l'][0]))/math.sqrt(R['dm3l'][0]) <= 0.30 else L['OUT'])),   # C140: m3 vs sqrt(dm31^2), 10%/30% (inverse-seesaw O(1) inputs)
                 light_mono_r=L['IN'] if H_INF <= M_PS/3 else L['EDGE'])
 
 def u45(chi, Vol, W0_m, gs_m):
@@ -497,10 +498,10 @@ def u56(Vol, alphaEM_inv_MZ=0.0, dD_e=1.0, dD_a=1.0, LamD_ratio=1.0, dD_p=1.0, k
     v = 246.22/math.sqrt(2); mu_, md_ = 1.70*_REG['y_u'][0]*v*1e3, 1.70*_REG['y_d'][0]*v*1e3   # MeV at 2 GeV (C176 D1: x1.70 from M_Z)
     if knob_q_up and knob_q_down: mu_, md_ = 1.70*_REG['y_t'][0]*v*1e3*Vol**(-knob_q_up), 1.70*_REG['y_b'][0]*v*1e3*Vol**(-knob_q_down)   # same scale as the registry route
     dnp = 1.00*(md_ - mu_) - 1.00; dnpD = dD_e*(md_ - mu_) - 1.00*dD_a*LamD_ratio
-    TfD = 0.7*dD_e**(4/3); fracD = math.exp(-dnpD/TfD) if dnpD > 0 else 1.0; tauD = 880.0*dD_e**4*(1.2933/dnpD)**5 if dnpD > 0 else float('inf')   # C176 D2
-    mpD = 938.272*dD_p
+    TfD = 0.7*dD_e**(4/3); fracD = math.exp(-dnpD/TfD) if dnpD > 0 else 1.0; tauD = 880.0*dD_e**4*(__import__('regcache').load()['m_n_minus_m_p'][0]/dnpD)**5 if dnpD > 0 else float('inf')   # C176 D2
+    mpD = 1e3*__import__('regcache').load()['m_p_GeV'][0]*dD_p   # C235
     out = dict(dnp_MeV=dnp, dnpD_MeV=dnpD, dark_neutron_fraction=fracD, m_pD_MeV=mpD, alphaEM_inv_MZ=alphaEM_inv_MZ,
-               light_np=L['IN'] if abs(dnp - 1.2933) <= 0.2 else (L['EDGE'] if abs(dnp - 1.2933) <= 0.5 else L['OUT']),
+               light_np=L['IN'] if abs(dnp - __import__('regcache').load()['m_n_minus_m_p'][0]) <= 0.2 else (L['EDGE'] if abs(dnp - __import__('regcache').load()['m_n_minus_m_p'][0]) <= 0.5 else L['OUT']),
                dark_neutron_lifetime_s=tauD, dark_proton_stable=1.0 if dnpD > 0 else 0.0,   # C176 D2: reported, not a light
                leak_allowed=1.0 if mpD < 939.565 else 0.0)
     if alphaEM_inv_MZ: out['light_alpha_MZ'] = L['IN'] if abs(alphaEM_inv_MZ/127.95 - 1) <= 0.01 else (L['EDGE'] if abs(alphaEM_inv_MZ/127.95 - 1) <= 0.03 else L['OUT'])
@@ -631,8 +632,8 @@ def u20(alpha_s, mp_scale=1.0):   # C158: the proton as a dial (mp_scale x the Q
     b0, b1, MZ = 23/3, 102 - 38*5/3, 91.1876
     from scipy.optimize import brentq
     al = lambda L_, a: 4*math.pi/(b0*math.log(MZ**2/L_**2))*(1 - b1/b0**2*math.log(math.log(MZ**2/L_**2))/math.log(MZ**2/L_**2)) - a
-    r = brentq(lambda x: al(x, alpha_s), .01, 1)/brentq(lambda x: al(x, 0.1180), .01, 1)
-    mp_ = 938.272*(1 + (23/27)*(r - 1))*mp_scale; return dict(m_p=mp_, light_mp=L['IN'] if abs(mp_/938.272 - 1) <= 0.035 else L['OUT'])
+    r = brentq(lambda x: al(x, alpha_s), .01, 1)/brentq(lambda x: al(x, __import__('regcache').load()['alpha_s'][0]), .01, 1)
+    _mp0 = 1e3*__import__('regcache').load()['m_p_GeV'][0]; mp_ = _mp0*(1 + (23/27)*(r - 1))*mp_scale; return dict(m_p=mp_, light_mp=L['IN'] if abs(mp_/_mp0 - 1) <= 0.035 else L['OUT'])   # C235
 
 # ---------------------------------------------------------------- the board
 dims = {k: {} for k in ('chi', 'Vol', 'W0', 'C_K', 'mu', 'r_mod', 'C')}; dims.update({k: {'GeV': 1} for k in ('M_P', 'm32', 'm_vol', 'H_INF', 'Gphi', 'Ginf')})
