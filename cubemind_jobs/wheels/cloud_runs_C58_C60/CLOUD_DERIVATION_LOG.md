@@ -3282,3 +3282,14 @@ Each bond was scanned with everything else held at the record. The window is whe
 - **Lead:** score 16 → 12; lights 129 → 130 IN, 4 → 3 EDGE (U36:O3_poles goes EDGE → IN).
 - **Teething:** tests 12/12; the other candidates also read N_O3 = 4.
 - **Correction:** the old "χ(Fix) = 72" was |χ(X)| = 2(h21 − h11), not χ(Fix).
+
+## Full reset and upgrade pass (Danny 13:05, 2026-12-01)
+- **Reset:** stopped the runner and its jobs, ran one full cycle, restarted the runner.
+  - Controls 44 PASS, tests 12/12 PASS, all teeth PASS, no drift.
+  - Lead: score 12, 130 IN / 3 EDGE.
+- **Speed:** the slow CMB fit (C294 D3) now runs its two independent fits (ΛCDM and UFE) in parallel, one per core, so the wall time is about halved. The method and the results are unchanged.
+- **G52:** every necessary condition is now met on the resolved host:
+  - integral D3 charge: 1 + 23 = 24 for local SO(8), Whitney room 136;
+  - a spin O7, so no Freed–Witten half-flux;
+  - even multiplicities.
+  - The full probe-brane parity test needs the D7 placement per divisor. sieve.toric now supplies every intersection number it needs.

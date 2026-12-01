@@ -1,4 +1,4 @@
-# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 12:59 from SYSTEM_MAP)
+# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 13:08 from SYSTEM_MAP)
 
 Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - done: closed in writing;
@@ -6,15 +6,14 @@ Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - held by knobs: IN only through a fitted knob;
 - open: no scored light, or a light not IN.
 
-Counts: {'done': 13, 'done (board)': 22, 'held by knobs': 22, 'open': 5}
+Counts: {'done': 14, 'done (board)': 22, 'held by knobs': 22, 'open': 4}
 
 | Gap | What | Status | Lights (lead) | Held by | Work this pass / what is needed |
 |---|---|---|---|---|---|
 | G19 | PS leptoquarks K_L -> mu e | open | - | - | waiting on data (next K_L -> mu e search) |
 | G47 | the equation write-up | open | - | - | the presentable write-up (Docs artifact), generated from the sieve outputs |
-| G52 | K-theory / global charge consistency | open | - | - | needs the explicit brane charges on the host (K-theory probe test): tool not in the engine |
+| G52 | K-theory / global charge consistency | open | - | - | necessary conditions now all met on the resolved host (C309 D1): D3 charge integral (N_O3/4 + chi(O7)/4 = 1 + 23 = 24 local SO(8); Whitney room 136), O7 spin (no Freed-Witten half-flux), even multiplicities (identical copies); the full probe-brane parity test needs the explicit D7 placement per divi |
 | G57 | neutron dark decay | open | neutron_lifetime_beam=EDGE, neutron_lifetime_bottle=IN | - | C301: knob retired - the model forbids a dark branch (C176); bottle and J-PARC beam IN, NIST proton-counting beam EDGE (-2.6 sigma) |
-| G60 | isolated O3 points | open | O3_poles=EDGE | - | C309: toric tool built (CYTools, teeth 4/4); the old chi(Fix) = 72 is retracted (deformation count gives 20-40); toric fixed set O7 chi 8 + O5-type curve + 9-10 O3 (phase-dependent, parity off): non-favorable splitting suspected; next: numerical fixed points on an explicit invariant hypersurface |
 | G09 | neutrino masses | held by knobs | nu_inverse=IN, nu_osc_scale=IN | MN2, MN3 | D7 folds: E3 charge-forbidden. Quiver: PS-VEV Majorana gives m_nu ~ 5 keV (OUT); inverse seesaw with 77-sector singlets available (EDGE) - quantify |
 | G10 | neutrino mixing theta12 | held by knobs | PMNS=IN | eps_up, pmns12, q_up | derive mixing from the fold (replace the imposed TM1 ring) |
 | G13 | explicit flux W0 (twist / torsion) | held by knobs | W0_explicit=IN | W0flux | W0 explicit flux solve on the host: needs the flux vacuum search on a723 (tool) |
@@ -72,3 +71,4 @@ Counts: {'done': 13, 'done (board)': 22, 'held by knobs': 22, 'open': 5}
 | G50 | dark wall uses tadpole room | done | tadpole_room=IN | - | C146 already counts the mirror wall's own charge (room 136 - 2 x 24 = 88) |
 | G51 | dark sector anomalies and tadpoles | done | - | - | exact copy of an anomaly-free quiver + its own D7 stack (by construction) |
 | G56 | one candidate, one host | done | - | - | done: the one-host candidates (quiver_onehost, quiver_onehost_lbu) live on a723d5aa1c7b:x2 with both walls |
+| G60 | isolated O3 points | done | O3_poles=IN | - | C309 D1/C310: N_O3 = 4 from the toric resolution (clean flip, phase-stable, Lefschetz window); O3 light IN; old 72 was |chi(X)|, not chi(Fix) (96) |

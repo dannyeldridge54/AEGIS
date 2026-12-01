@@ -60,18 +60,21 @@ def inputs_from_record():
                 nnu=round(3.044 + v.get('dN_axion', 0) + v.get('dNeff_coupled', 0) + v.get('dN_mod_all', 0), 4), w0=round(v['w0_thread'], 4), wa=round(v['wa_thread'], 4))
 def key_of(inp): return '|'.join(f'{k}={inp[k]}' for k in sorted(inp))
 
-if __name__ == '__main__' and '--slow2' in sys.argv:   # D3: the locked slow method with one-sigma first steps (the default NM step from zero is ~0) and 250 evaluations
-    t = time.time(); import types
-    def best2(fixed, free_ns=False, maxev=250):
-        x0 = [0.02237, 0.1200, 67.36, math.log(1e10*2.1e-9), 0.0544] + ([0.9649] if free_ns else []); sc = np.array([0.00015, 0.0012, 0.6, 0.015, 0.007] + ([0.004] if free_ns else []))
-        def f(u):
-            x = np.array(x0) + u*sc; p = dict(fixed, ombh2=x[0], omch2=x[1], H0=x[2], As=math.exp(x[3])/1e10, tau=x[4])
-            if free_ns: p['ns'] = x[5]
-            return chi2(p)
-        n_ = len(x0); r = minimize(f, np.zeros(n_), method='Nelder-Mead', options=dict(maxfev=maxev, xatol=0.05, fatol=0.02, initial_simplex=np.vstack([np.zeros(n_), np.eye(n_)])))
-        x = np.array(x0) + r.x*sc; return dict(chi2=float(r.fun), evals=int(r.nfev), **{k: float(v) for k, v in zip(NUIS + (['ns'] if free_ns else []), x)})
-    ref = best2(LCDM, free_ns=True); ufe = best2(UFE); d = ufe['chi2'] - ref['chi2']
-    out = dict(mode='slow2 (locked method, D3 first steps)', lcdm=ref, ufe=ufe, dchi2=d, light='IN' if d <= 4 else ('EDGE' if d <= 9 else 'OUT'), seconds=round(time.time() - t), generated=time.strftime('%Y-%m-%d %H:%M'))
+def best2(fixed, free_ns=False, maxev=250):   # D3: the locked slow method with one-sigma first steps (the default NM step from zero is ~0) and 250 evaluations
+    x0 = [0.02237, 0.1200, 67.36, math.log(1e10*2.1e-9), 0.0544] + ([0.9649] if free_ns else []); sc = np.array([0.00015, 0.0012, 0.6, 0.015, 0.007] + ([0.004] if free_ns else []))
+    def f(u):
+        x = np.array(x0) + u*sc; p = dict(fixed, ombh2=x[0], omch2=x[1], H0=x[2], As=math.exp(x[3])/1e10, tau=x[4])
+        if free_ns: p['ns'] = x[5]
+        return chi2(p)
+    n_ = len(x0); r = minimize(f, np.zeros(n_), method='Nelder-Mead', options=dict(maxfev=maxev, xatol=0.05, fatol=0.02, initial_simplex=np.vstack([np.zeros(n_), np.eye(n_)])))
+    x = np.array(x0) + r.x*sc; return dict(chi2=float(r.fun), evals=int(r.nfev), **{k: float(v) for k, v in zip(NUIS + (['ns'] if free_ns else []), x)})
+
+if __name__ == '__main__' and '--slow2' in sys.argv:
+    t = time.time()
+    from concurrent.futures import ProcessPoolExecutor   # speed (Danny 13:05): the two fits are independent - one per core
+    with ProcessPoolExecutor(2) as ex: fr, fu = ex.submit(best2, LCDM, True), ex.submit(best2, UFE)
+    ref, ufe = fr.result(), fu.result(); d = ufe['chi2'] - ref['chi2']
+    out = dict(mode='slow2 (locked method, D3 first steps; the two fits run in parallel)', lcdm=ref, ufe=ufe, dchi2=d, light='IN' if d <= 4 else ('EDGE' if d <= 9 else 'OUT'), seconds=round(time.time() - t), generated=time.strftime('%Y-%m-%d %H:%M'))
     json.dump(out, open(os.path.join(HERE, 'cloud_runs', 'C294_cmb_slow2.json'), 'w'), indent=1); print(json.dumps(out, indent=1)); sys.exit()
 
 if __name__ == '__main__' and '--fast' in sys.argv:
