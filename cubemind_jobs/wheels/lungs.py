@@ -157,7 +157,10 @@ def _wall(wl, Lref):
     L = wl.get('wall_L'); return wl.get('wall') or ([x for x in (L or {}) if S.SC[L[x]] > S.SC[Lref.get(x, 'IN')]][:3] if L else ['box edge'])
 def epoch_rings(cand, prev):
     """C167: rings ordered from the Big Bang outward - each container sits in the ring of the hottest (earliest) lens its walls touch; the dark twin goes with it."""
-    T = WH.CFG.get('epoch_T_GeV', {}); R = WH.CFG.get('epoch_rings', []); allc = [k for _, v, d in LAYERS for k in v + d]
+    T = dict(WH.CFG.get('epoch_T_GeV', {})); R = WH.CFG.get('epoch_rings', []); allc = [k for _, v, d in LAYERS for k in v + d]
+    try:   # C185 breaking rule: units that hang on a physical break sit at the temperature the field gives that break
+        import breaks as BK; T.update(BK.unit_T(cand))
+    except Exception: pass
     def hottest(k):
         w = prev.get(k, {}).get('walls', {}); lz = [x for s in ('lo', 'hi') for x in w.get(s, []) if ':' in x]
         ts = [T.get(l.split(':')[0]) for l in lz if T.get(l.split(':')[0]) is not None]

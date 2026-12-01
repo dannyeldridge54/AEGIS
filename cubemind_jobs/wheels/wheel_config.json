@@ -1603,7 +1603,7 @@
    "R3 the particles (soft masses, Higgs, flavour)"
   ],
   [
-   0.0001,
+   1e-05,
    "R4 nucleons and nuclei (proton, neutron, BBN)"
   ],
   [

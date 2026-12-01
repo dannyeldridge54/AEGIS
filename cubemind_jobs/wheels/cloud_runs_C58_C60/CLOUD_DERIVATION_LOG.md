@@ -1688,3 +1688,38 @@ On the wheel as **U59**. The control passes: CAMB r_drag at N_eff = 3.044 is 147
   - At the 2σ edge (ΔN = 0.09): the drift falls to 1.5σ, χ² goes 24.0 → 12.9, and H0 = 68.8.
   - So dark radiation explains about 60% of the pitch drift within today's N_eff bound. The rest needs another piece, for example evolving dark energy (C183) or reionization τ (C179).
   - The locked U59 light stays as scored (IN under its own rule). The conflict with U48 is recorded here.
+
+## C185 — the breaking rule: each layer breaks off where the field's heat and density say (Danny: "it flips axis underneath, that portion breaks off and matter evolves"; 2026-11-30)
+breaks.py puts every break at the temperature the field gives it. A symmetry picks its direction near its own scale, and a species breaks off when its rate falls below the expansion (Γ = H). The control passes: our neutrino decoupling from G_F lands at 1.49 MeV.
+
+The mirror's ladder (GeV), using the field's dark Higgs ratio dD_h = 2.49e7:
+
+| Break | T (GeV) |
+|---|---|
+| strings | 9.4e15 |
+| PS breaking | 7.8e12 |
+| soft scale | 6.1e9 |
+| reheating | 1.9e7 |
+| **dark side decouples** | **7.3e6** |
+| electroweak | 160 |
+| **dark QCD** | **43** |
+| our QCD | 0.155 |
+| **dark recombination** | **0.018** |
+| ν decoupling | 1.5e-3 |
+| n/p freeze | 1.2e-3 |
+| BBN | 7e-5 |
+| recombination | 2.6e-10 |
+
+Read in order:
+- The dark side breaks away almost straight after reheating.
+- Its quarks confine at 43 GeV, before ours do at 0.155.
+- Its atoms try to form at 18 MeV, before our nuclei.
+- Most of it stays ionized (C180 D1).
+
+The lungs now place units that hang on a physical break (dark radiation, dark atoms, n−p, proton, BBN, PS, reheating, soft, flavour) at that break's field temperature, not at a hand-set one. The R4 lower edge moves to 10 keV so BBN stays with the nuclei.
+
+Containers that change ring:
+- mirror: dark_mismatch and p go R6 → R4, because the dark wall now breaks off with the nucleons.
+- one-host: thread_amp R2 → R1, p R3 → R2, because its PS breaking sits at the string scale.
+
+The metronome test (do outer swings move inner windows?) is running.
