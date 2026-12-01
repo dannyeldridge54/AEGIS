@@ -1,0 +1,3 @@
+# C279 deviations
+- 2026-12-01: The lock header says "08:50 CT". The actual lock is git commit 96c84a5 at 08:18 CT (the clock label was mistyped). Scoring ran after the commit, at about 08:21 CT. Nothing else changed.
+- Result (scored after the lock): U66, U70, U73 and U74 are IN on all four candidates, as predicted. lbu values: χ²_ST 0.516 (the prereg text said ≈ 0.17; that arithmetic was wrong, but the light is unaffected: 0.516 < 6.18); f_a 1.99e15 GeV; m_a 2.86e-9 eV; g_aγ ≤ 5.8e-18 GeV⁻¹; f_a/3e17 = 0.0066 (150× below the band); Σm_ν < 0.45 eV. Controls 30/30 PASS; regress OK; teeth no FAIL after the gate cards were rebuilt.

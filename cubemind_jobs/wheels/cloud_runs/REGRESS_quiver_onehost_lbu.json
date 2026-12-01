@@ -1,10 +1,10 @@
 {
- "reg": "d5fb6099d926",
+ "reg": "37746425339b",
  "field": "68fe2c46e823",
  "helpers": "bdab5c58f72d",
  "units": {
   "U1": {
-   "version": "8f50e8b445d9",
+   "version": "885acee14be2",
    "out": {
     "E_32": 8.89274510039729,
     "P": 7.298308147307765
@@ -316,6 +316,28 @@
     "light_blowup_ns": 2.0
    }
   },
+  "U70": {
+   "version": "770ae8df27ab",
+   "out": {
+    "f_a_GeV": 1988892365273286.0,
+    "m_a_eV": 2.860888854193052e-09,
+    "g_agamma_max": 5.839480031203079e-18,
+    "light_stellar_axion": 0.0
+   }
+  },
+  "U73": {
+   "version": "2208aab44666",
+   "out": {
+    "superrad_margin": 0.0001988892365273286,
+    "light_superradiance": 0.0
+   }
+  },
+  "U74": {
+   "version": "bf5de3132a8b",
+   "out": {
+    "light_katrin": 0.0
+   }
+  },
   "U64": {
    "version": "95753218f673",
    "out": {
@@ -426,7 +448,7 @@
    }
   },
   "U42": {
-   "version": "853c69b47670",
+   "version": "4402e2a6b72d",
    "out": {
     "chi2_f": 181.3494235750825,
     "k_f": 11.0,
@@ -613,7 +635,7 @@
    }
   },
   "U12h": {
-   "version": "d0de5a2b558a",
+   "version": "2f60ebf87998",
    "out": {
     "tanb_Higgs": 1.1233288680592184,
     "mu_needed": 0.894210195747863,
@@ -685,7 +707,7 @@
    }
   },
   "U24": {
-   "version": "17ee3bdee5b2",
+   "version": "e47bf3e296d8",
    "out": {
     "g_dec": 106.75,
     "dN_dark": 0.3703468376038558,
@@ -723,7 +745,7 @@
    }
   },
   "U16": {
-   "version": "071e3b92b08e",
+   "version": "c52836804682",
    "out": {
     "eps": 0.16539344652514312,
     "light_pattern": 0.0
@@ -770,10 +792,18 @@
    }
   },
   "U20": {
-   "version": "d7c2973e156d",
+   "version": "e51c250a267a",
    "out": {
     "m_p": 916.0570792682616,
     "light_mp": 0.0
+   }
+  },
+  "U66": {
+   "version": "84bb16ed3309",
+   "out": {
+    "ST_shift": 9.806029133035384e-18,
+    "chi2_ST": 0.5164125418127825,
+    "light_EW_precision": 0.0
    }
   },
   "POST_thread": {
