@@ -572,21 +572,26 @@
    "name": "dark wall uses tadpole room",
    "lights": [],
    "kind": "geometry",
-   "next": "the dark-wall branes at the swapped dP1 pair carry D3/D7 charge: subtract it from the host room (now only the visible quiver is counted)"
+   "next": "done: C146 - field.wire counts walls = 2 when the mirror wall is on: room_left = 136 - 2 x 24 (quiver D7 budget) = 88 >= bulk_min (U26:tadpole_room IN)",
+   "lights_lead": [
+    "U26:tadpole_room"
+   ],
+   "closed_by": "C146"
   },
   {
    "id": "G51",
    "name": "dark sector anomalies and tadpoles",
    "lights": [],
    "kind": "theory",
-   "next": "the mirror quiver at the image point must cancel its own anomalies with its own D7s; not computed"
+   "next": "done by construction: the mirror quiver is an exact copy of the visible one with its own 24-unit D7 flavour stack (counted in the C146 room); a copy of an anomaly-free quiver+D7 set is anomaly-free. Assumption: the copy is exact (the dilations act on masses/couplings, not on charges)",
+   "closed_by": "C146 + construction"
   },
   {
    "id": "G52",
    "name": "K-theory / global charge consistency",
    "lights": [],
    "kind": "geometry",
-   "next": "discrete (K-theory) tadpoles of the whole O7/O3 configuration with both walls"
+   "next": "open (tool): K-theory tadpole = probe-brane test (an even number of USp(2) probe zero modes) on the explicit O7/O3 configuration; needs the explicit brane charges on a723 (not in the engine)"
   },
   {
    "id": "G53",

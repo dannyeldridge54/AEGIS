@@ -1,0 +1,39 @@
+"""GAP_PLAN.md: every gap of the UFE with its live status (read off the lead's board through SYSTEM_MAP) and what was done or is needed.
+python gap_plan.py -> GAP_PLAN.md (regenerate any time; nothing here is hand-copied except the WORK notes, each citing its C-test)"""
+import os, json, time, collections
+HERE = os.path.dirname(os.path.abspath(__file__))
+WORK = {   # what this pass (2026-12-01, plan 16) did per gap; every line cites the locked test or the evidence
+ 'G21': 'C295 lepton circulant (2 knobs -> postulate), C299 Cabibbo texture zero (1 knob retired), C290 ladder MISS, C297 b-tau OUT, C298 TM2 REJECT. Left: eps/q up and down, ckm13/23/d, pmns, btau, nuCP',
+ 'G32': 'see G21; the cubic dP3 superpotential leaves (0, M, M): the hierarchy needs the quartic loops (G48) - not computable without the dP3 operator coefficients',
+ 'G48': 'C290: the quark hierarchy is not a Vol power (MISS); the quartic coefficients Phi/Lambda remain the missing geometry input',
+ 'G49': 'C295: charged-lepton masses on the Z3 circulant (postulate); C298: the same Z3 cannot fix theta12 (TM2 3.1 sigma)',
+ 'G35': 'C294: Planck 2018 plik-lite TT/TE/EE + low-l with CAMB (see result)',
+ 'G37': 'C296: emcee over the lead\'s free dials (see result)',
+ 'G47': 'the presentable write-up (Docs artifact), generated from the sieve outputs',
+ 'G50': 'C146 already counts the mirror wall\'s own charge (room 136 - 2 x 24 = 88)', 'G51': 'exact copy of an anomaly-free quiver + its own D7 stack (by construction)',
+ 'G52': 'needs the explicit brane charges on the host (K-theory probe test): tool not in the engine', 'G60': 'O3 count on the host: paused until Danny says go',
+ 'G19': 'waiting on data (next K_L -> mu e search)', 'G25': 'unscored on the lead; leading-order sequestering gives c_H ~ 0',
+ 'G45': 'the cosmological constant: no derivation exists anywhere; declared input', 'G23': 'lithium-7: declared nuisance (no standard-physics solution)',
+ 'G58': 'lithium-7: declared nuisance', 'G30': 'the thread computed on its own lands at w0 ~ -0.55, wa ~ -1.26 (C131); data want -0.79/-0.79: calculated, not yet matched (knobs hold)',
+ 'G62': 'see G30', 'G22': 'S8 knob: needs a dark-acoustic transfer function (CLASS/CAMB with dark atoms) - not in CAMB', 'G41': 'PMNS knobs: see G21/C298',
+ 'G13': 'W0 explicit flux solve on the host: needs the flux vacuum search on a723 (tool)', 'G26': 'see G13', 'G31': 'tau_Y knob: loop stabilisation of the spare Kahler moduli (open)',
+ 'G33': 'see G31', 'G27': 'dark wall from one number r (C151); the remaining dilations are fit-held (dark_mismatch, mgD)', 'G39': 'dark-wall small scales IN; held by dark_mismatch and mgD',
+ 'G54': 'moduli lights IN; held by zD and zGM', 'G57': 'neutron beam/bottle: n_dark knob (container)', 'G61': 'hidden condensate: hid knob (container)', 'G28': 'all registry lenses on the board',
+}
+def build():
+    M = json.load(open(os.path.join(HERE, 'cloud_runs', 'SYSTEM_MAP.json'))); G = M['gaps']
+    c = collections.Counter(g['status'] for g in G.values())
+    L = [f'# GAP PLAN: every gap of the UFE, live status (generated {time.strftime("%Y-%m-%d %H:%M")} from SYSTEM_MAP)', '',
+         'Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:',
+         '- done: closed in writing;',
+         '- done (board): every scored light IN, with no live knob holding it;',
+         '- held by knobs: IN only through a fitted knob;',
+         '- open: no scored light, or a light not IN.',
+         '', f'Counts: {dict(c)}', '',
+         '| Gap | What | Status | Lights (lead) | Held by | Work this pass / what is needed |', '|---|---|---|---|---|---|']
+    order = {'open': 0, 'held by knobs': 1, 'done (board)': 2, 'done': 3}
+    for k, g in sorted(G.items(), key=lambda kv: (order.get(kv[1]['status'], 9), kv[0])):
+        ls = ', '.join(f'{a.split(":")[1]}={b}' for a, b in g.get('light_states', {}).items() if b) or '-'
+        L.append(f"| {k} | {g['what']} | {g['status']} | {ls} | {', '.join(x.replace('knob_', '') for x in g.get('held_by', [])) or '-'} | {WORK.get(k, g.get('action', ''))[:300]} |")
+    open(os.path.join(HERE, 'GAP_PLAN.md'), 'w').write('\n'.join(L) + '\n'); return c
+if __name__ == '__main__': print(build())

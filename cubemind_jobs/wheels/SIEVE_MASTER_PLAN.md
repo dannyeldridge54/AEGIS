@@ -457,3 +457,32 @@ The cosmological constant and ⁷Li stay declared inputs.
   - It is in the agent (`lens`), test T11 (planted golden chain hit, no noise hits; PASS), the cycle, and the explorer page (version 2).
 - **First lens result: no cell beats chance after correction.** The closest is the mirror ratios on the quarter-power volume ladder: 3 of 8 against 0.84 expected, raw p = 0.043, corrected 0.60.
 - **Next:** the M2 locks and controls, M4, M5 (write-up), M6 (AI Feynman), then R1a (the lepton circulant rail lock).
+
+### 16.6 Full pass (Danny 10:25: "do the entire set … don't stop") — status at 10:55 CT
+
+**Gaps:** every one of the 62 is in GAP_PLAN.md, generated from the board. Status now: 11 closed in writing, 21 closed on the board, 23 held by knobs, 7 open.
+- M1b: lead evidence lights attached to the gaps, and only scored lights count.
+- Closed this pass: G16, G36, G38–G44, G46, G50, G51, G55, G56; G34 superseded.
+
+**Physics locks this pass:**
+
+| Test | What | Result |
+|---|---|---|
+| C294 | CMB spectra vs Planck plik-lite | running |
+| C295 | lepton circulant | PASS, adopted; 2 knobs become 2 postulated constants |
+| C296 | MCMC over the centre dials | queued after C294 |
+| C297 | b–τ unification | OUT |
+| C298 | TM2 from the circulant | REJECT |
+| C299 | Cabibbo texture zero | ADOPT; knob_ckm12 retired |
+
+Knobs on the lead: 31 → 28.
+
+**Bookkeeping:**
+- M2: old-unit locks are cited from the log's prereg ids; 20 legacy exploratory units are listed apart; 7 units still lack a control (U6, U9w, U13w, U22, U36, U37, U56).
+- M4: equation.py writes from the state of record; wheel_memory treats None as off.
+
+**Benchmarks:** M6 (sieve/discover.py, AI Feynman, 119 equations) is running.
+
+**Write-up:** M5/G47, "The UFE: Status Paper" (Docs): sections filled except the abstract and the CMB/MCMC section.
+
+**Needs Danny or a tool:** G60 (O3 count, his go), G52 (K-theory, tool), G19 (future data), the OEIS file, the Santa files.
