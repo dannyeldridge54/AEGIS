@@ -10,8 +10,8 @@
    "discrete": 56,
    "pull": 23
   },
-  "seconds_first": 0.107,
-  "seconds_repeat": 0.0083,
+  "seconds_first": 0.095,
+  "seconds_repeat": 0.0087,
   "discrete": [
    "U12h:higgs_tanb",
    "U12t:ewsb",
@@ -87,8 +87,8 @@
    "discrete": 57,
    "pull": 23
   },
-  "seconds_first": 0.018,
-  "seconds_repeat": 0.008,
+  "seconds_first": 0.035,
+  "seconds_repeat": 0.0168,
   "discrete": [
    "U12h:higgs_tanb",
    "U12t:ewsb",
@@ -165,8 +165,8 @@
    "discrete": 55,
    "pull": 23
   },
-  "seconds_first": 0.022,
-  "seconds_repeat": 0.0079,
+  "seconds_first": 0.027,
+  "seconds_repeat": 0.0096,
   "discrete": [
    "U12h:higgs_tanb",
    "U12t:ewsb",
@@ -241,8 +241,8 @@
    "discrete": 57,
    "pull": 23
   },
-  "seconds_first": 0.015,
-  "seconds_repeat": 0.0081,
+  "seconds_first": 0.017,
+  "seconds_repeat": 0.0087,
   "discrete": [
    "U12h:higgs_tanb",
    "U12t:ewsb",
