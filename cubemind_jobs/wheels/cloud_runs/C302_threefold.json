@@ -1,0 +1,23 @@
+{
+ "A": {
+  "index_choices": 27,
+  "charges_sum_0_mod_3": true,
+  "nonzero_eps_terms": 6,
+  "invariants": 1
+ },
+ "exponents": {
+  "H_inf": 1.3768,
+  "M_S": 1.7694,
+  "m_vol": 1.6336,
+  "T_rh": 2.3129,
+  "T_d": 2.3872,
+  "m_pD": 3.1755,
+  "T_rec_dark": 4.6474,
+  "m_a": 7.7805
+ },
+ "hits": [],
+ "n_hits": 0,
+ "chance_mean": 0.6665,
+ "p_value": 1.0,
+ "verdict": "MISS"
+}

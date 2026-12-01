@@ -3197,3 +3197,7 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
 - J-PARC's electron-counting beam value (877.2 ± 4.1 s) is added and is IN.
 - NIST's proton-counting value goes EDGE (pull −2.6). The lead score goes from 12 to 16, honestly.
 - Knobs: 27.
+
+## C302 — threefold growth from the 0-1-2 centre (PREREG C302; 2026-12-01)
+- **Part A, fact:** the C³/Z₃ action term is the closed 0 → 1 → 2 → 0 loop. Its charges sum to 3 ≡ 0, and it is the one invariant ε_ijk X^i Y^j Z^k.
+- **Part B, MISS:** 0 of 8 derived energy stages sit on threefold Vol steps (chance gives 0.67). The threefold symmetry sets which couplings exist, not where the energies fall.
