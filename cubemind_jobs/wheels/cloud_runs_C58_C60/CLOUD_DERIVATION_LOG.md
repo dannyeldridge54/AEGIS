@@ -3260,3 +3260,15 @@ Each bond was scanned with everything else held at the record. The window is whe
   - The total, about 21–22, fails the parity rule.
 - **Deformation count:** 44 of 49 deformations are polynomial and 22 of those are invariant, so χ(Fix) ∈ {20 … 40}. The old "χ(Fix) = 72" is retracted.
 - **Next:** find the fixed points numerically on an explicit invariant hypersurface.
+
+## C310: every orientifold flip of the host, toggleable (Danny 13:00; sieve.toric scan; measurement, 2026-12-01)
+- **Scan:** all 15 inequivalent sign flips of a723 (s ~ s·(−1)^w), 3 phases each, 31 s cold and cached afterwards.
+- **Clean O3/O7 flips (no O5, the same in every phase, inside the deformation-count Lefschetz window):**
+  - **x3 → −x3:** O7 χ = 92 (3 components), 4 O3. χ(Fix) = 96, inside the allowed 80–100.
+  - **x2 x3 x4 x5 flip:** O7 χ = 4 (1 component), 24 O3. χ(Fix) = 28, inside the window.
+  - **x3 x4 x5 flip:** no O7, 24 O3. Rejected for our model, which needs O7s for the D7 stacks.
+- **The board's flip, x2 → −x2, is the inconsistent one:** it has an O5-type curve (χ = 4), its O3 count changes with the phase (9 or 10), and χ(Fix) = 21–22 is outside its allowed set {20, 24, …}.
+- **Local D3 charge** (O7s carrying 4 D7s each), N_O3/4 + χ(O7)/4:
+  - x3 flip: 1 + 23 = 24;
+  - x2x3x4x5 flip: 6 + 1 = 7.
+- **Next:** wire the flip as a board rail (host:x2 / x3 / x2345). The board must then rederive the D3 room, the O3 light and the D7 budget from the chosen flip.
