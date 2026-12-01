@@ -23,7 +23,7 @@
    "knob_unit": false,
    "code_hash": "89a85d447a",
    "equation": null,
-   "seconds": 0.04221
+   "seconds": 0.04966
   },
   "U3": {
    "title": "U3 tilt",
@@ -47,7 +47,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 7e-05
+   "seconds": 9e-05
   },
   "U30": {
    "title": "U30 fold library",
@@ -176,7 +176,7 @@
    "knob_unit": false,
    "code_hash": "0822fa6cdf",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 5e-05
   },
   "U33": {
    "title": "U33 dark ladder",
@@ -351,7 +351,7 @@
    "knob_unit": false,
    "code_hash": "9e05a6d251",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 4e-05
   },
   "U37": {
    "title": "U37 fold fibre inflation",
@@ -401,7 +401,7 @@
    "knob_unit": false,
    "code_hash": "dff64a0efd",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 4e-05
   },
   "U38": {
    "title": "U38 soft masses and zero crossing",
@@ -446,7 +446,7 @@
    "knob_unit": false,
    "code_hash": "bfda269eea",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 3e-05
   },
   "U39": {
    "title": "U39 SUSY vs inflation scale",
@@ -675,7 +675,7 @@
    "knob_unit": false,
    "code_hash": "ec33819ecb",
    "equation": null,
-   "seconds": 0.0001
+   "seconds": 9e-05
   },
   "U45": {
    "title": "U45 LVS closure",
@@ -753,7 +753,7 @@
    "knob_unit": false,
    "code_hash": "ec33819ecb",
    "equation": null,
-   "seconds": 0.0004
+   "seconds": 5e-05
   },
   "U47": {
    "title": "U47 unfolding lattice",
@@ -793,7 +793,7 @@
    "knob_unit": false,
    "code_hash": "ec33819ecb",
    "equation": null,
-   "seconds": 0.00021
+   "seconds": 0.00017
   },
   "U48": {
    "title": "U48 dark wall (breathing cell)",
@@ -818,6 +818,7 @@
     "light_gravity_omega_m",
     "light_lensing_S8_DES",
     "light_lensing_S8_Planck",
+    "light_lensing_S8_KiDS",
     "light_extra_radiation",
     "light_dark_condensation",
     "light_self_interaction",
@@ -830,6 +831,7 @@
     "light_gravity_omega_m",
     "light_lensing_S8_DES",
     "light_lensing_S8_Planck",
+    "light_lensing_S8_KiDS",
     "light_extra_radiation",
     "light_dark_condensation",
     "light_self_interaction",
@@ -842,6 +844,7 @@
     "U48:gravity_omega_m": "IN",
     "U48:lensing_S8_DES": "OUT",
     "U48:lensing_S8_Planck": "IN",
+    "U48:lensing_S8_KiDS": "IN",
     "U48:extra_radiation": "OUT",
     "U48:dark_condensation": "IN",
     "U48:self_interaction": "IN",
@@ -859,7 +862,7 @@
    "knob_unit": false,
    "code_hash": "ac75eca22b",
    "equation": null,
-   "seconds": 0.00022
+   "seconds": 0.00014
   },
   "U49": {
    "title": "U49 cosmic chronometers",
@@ -956,7 +959,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.00067
+   "seconds": 0.00081
   },
   "U59": {
    "title": "U59 dark radiation <-> ruler <-> drift <-> H0 (C184)",
@@ -988,7 +991,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.00052
+   "seconds": 0.00049
   },
   "U60": {
    "title": "U60 the last reheating: volume modulus split + axion dark radiation (C186)",
@@ -1038,7 +1041,7 @@
    "knob_unit": false,
    "code_hash": "3c1bc27892",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 5e-05
   },
   "U61": {
    "title": "U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)",
@@ -1113,7 +1116,7 @@
    "knob_unit": false,
    "code_hash": "6e7dcc5ea7",
    "equation": null,
-   "seconds": 0.00055
+   "seconds": 0.00059
   },
   "U65": {
    "title": "U65 blow-up inflation reference lens (C224, not counted)",
@@ -1309,7 +1312,43 @@
    "knob_unit": false,
    "code_hash": "271d0ceaf9",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 2e-05
+  },
+  "U77": {
+   "title": "U77 gravitational-wave background vs NANOGrav and LVK (C314)",
+   "status": "OPEN",
+   "inputs": [
+    "r_infl",
+    "T_d_moduli",
+    "H_INF",
+    "LamD_ratio",
+    "xi_D"
+   ],
+   "outputs": [
+    "gw_omega_nHz",
+    "gw_omega_25Hz",
+    "light_gw_pta",
+    "light_gw_lvk"
+   ],
+   "lights": [
+    "light_gw_pta",
+    "light_gw_lvk"
+   ],
+   "lit": {
+    "U77:gw_pta": "IN",
+    "U77:gw_lvk": "IN"
+   },
+   "fn": "u77",
+   "module": "live_board",
+   "epoch": 1,
+   "lock": "C314 (PREREG_C314_GW_BACKGROUND)",
+   "control": "controls.c_gw",
+   "algebra": false,
+   "internal": false,
+   "knob_unit": false,
+   "code_hash": "53bdc554da",
+   "equation": null,
+   "seconds": 0.00023
   },
   "U76": {
    "title": "U76 CMB spectra vs Planck (C294)",
@@ -1346,7 +1385,7 @@
    "knob_unit": false,
    "code_hash": "fc6207303d",
    "equation": null,
-   "seconds": 0.00015
+   "seconds": 0.00017
   },
   "U66": {
    "title": "U66 electroweak precision S,T (C279)",
@@ -1380,7 +1419,7 @@
    "knob_unit": false,
    "code_hash": "e2a50cc956",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U70": {
    "title": "U70 stellar cooling and SN1987A axion (C279)",
@@ -1507,7 +1546,7 @@
    "knob_unit": false,
    "code_hash": "bafc9ca02a",
    "equation": null,
-   "seconds": 0.00017
+   "seconds": 0.00019
   },
   "U63": {
    "title": "U63 rolling dark energy through clocks, EP and birefringence (C194)",
@@ -1547,7 +1586,7 @@
    "knob_unit": false,
    "code_hash": "fde9bb7988",
    "equation": null,
-   "seconds": 0.00037
+   "seconds": 0.00036
   },
   "U51": {
    "title": "U51 growth and G drift",
@@ -1580,7 +1619,7 @@
    "knob_unit": false,
    "code_hash": "c3147941c1",
    "equation": null,
-   "seconds": 0.00031
+   "seconds": 0.00034
   },
   "U52": {
    "title": "U52 gravity sector",
@@ -1616,7 +1655,7 @@
    "knob_unit": false,
    "code_hash": "b946831def",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 2e-05
   },
   "U54": {
    "title": "U54 direct searches and bounds",
@@ -1901,7 +1940,7 @@
    "knob_unit": false,
    "code_hash": "3813083b5f",
    "equation": null,
-   "seconds": 0.00014
+   "seconds": 0.00013
   },
   "U41": {
    "title": "U41 quiver flavour, axion DM, leptogenesis",
@@ -2116,7 +2155,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 0.00039
+   "seconds": 0.00048
   },
   "U5": {
    "title": "U5 volume mode",
@@ -2140,7 +2179,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 7e-05
+   "seconds": 4e-05
   },
   "U5h": {
    "title": "U5h hold strength",
@@ -2223,7 +2262,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 2e-05
   },
   "U8": {
    "title": "U8 two couplings",
@@ -2274,7 +2313,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 2e-05
   },
   "U9w": {
    "title": "U9w window",
@@ -2380,7 +2419,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 5e-05
   },
   "U10": {
    "title": "U10 \u0394N_eff (modulus)",
@@ -2415,7 +2454,7 @@
    "knob_unit": false,
    "code_hash": "aec64a9db7",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 5e-05
   },
   "U11": {
    "title": "U11 baryogenesis",
@@ -2498,7 +2537,7 @@
    "knob_unit": false,
    "code_hash": "2b67c46c79",
    "equation": null,
-   "seconds": 0.00022
+   "seconds": 0.00025
   },
   "U13": {
    "title": "U13 Higgs vs stability",
@@ -2811,7 +2850,7 @@
    "knob_unit": false,
    "code_hash": "f3c2808ee6",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 5e-05
   },
   "U26": {
    "title": "U26 assumption lights",
@@ -3043,7 +3082,7 @@
    "knob_unit": false,
    "code_hash": "d6586317ab",
    "equation": null,
-   "seconds": 0.00055
+   "seconds": 0.00051
   },
   "U20": {
    "title": "U20 proton",
@@ -3070,7 +3109,7 @@
    "algebra": true,
    "internal": false,
    "knob_unit": false,
-   "code_hash": "8b119da123",
+   "code_hash": "44862e59c8",
    "equation": null,
    "seconds": 7e-05
   }
@@ -4115,6 +4154,15 @@
    "default": 2.0,
    "why": "C114: Yukawa structure on the fermion wheel (1 quiver LO, 2 + LS cubic, 3 + q-deformation)",
    "value": 5.0,
+   "role": "master",
+   "box": null,
+   "in_master": true,
+   "knob": false
+  },
+  "dark_photon_plasma": {
+   "default": 0.0,
+   "why": "C328: dark photon mass from the dark plasma at binding (1 = on)",
+   "value": 0.0,
    "role": "master",
    "box": null,
    "in_master": true,
@@ -6795,6 +6843,11 @@
     "U51"
    ]
   },
+  "c_gw": {
+   "units": [
+    "U77"
+   ]
+  },
   "c_indirect": {
    "units": [
     "U69"
@@ -7995,7 +8048,10 @@
    "sha": true,
    "deviations": true,
    "result": true,
-   "units": []
+   "units": [
+    "U77",
+    "U77"
+   ]
   },
   "C315": {
    "files": [
@@ -8058,6 +8114,15 @@
    "sha": true,
    "deviations": false,
    "result": true,
+   "units": []
+  },
+  "C328": {
+   "files": [
+    "PREREG_C328_PLASMA_BINDING.md"
+   ],
+   "sha": true,
+   "deviations": false,
+   "result": false,
    "units": []
   },
   "C3": {
@@ -9107,6 +9172,7 @@
     "ckm12_gst": 0.0,
     "dark_seed_3vol": 0.0,
     "flavour_vev": 0.0,
+    "dark_photon_plasma": 0.0,
     "nH_quiver": 0.0,
     "sfermion_channel": 0.0,
     "AD_flat_n": 8.0
@@ -9203,6 +9269,7 @@
     "ckm12_gst": 0.0,
     "dark_seed_3vol": 0.0,
     "flavour_vev": 0.0,
+    "dark_photon_plasma": 0.0,
     "nH_quiver": 0.0,
     "sfermion_channel": 0.0,
     "AD_flat_n": 6.0
@@ -9263,6 +9330,7 @@
     "ckm12_gst": 0.0,
     "dark_seed_3vol": 0.0,
     "flavour_vev": 0.0,
+    "dark_photon_plasma": 0.0,
     "nH_quiver": 0.0,
     "sfermion_channel": 0.0,
     "AD_flat_n": 6.0
@@ -9325,6 +9393,7 @@
     "ckm12_gst": 0.0,
     "dark_seed_3vol": 0.0,
     "flavour_vev": 0.0,
+    "dark_photon_plasma": 0.0,
     "nH_quiver": 0.0,
     "sfermion_channel": 0.0,
     "AD_flat_n": 6.0,
@@ -9368,7 +9437,7 @@
    "doc": "Wheel Engine v1 \u2014 equations as tokens on spinning wheels (AEGIS / Potter's Wheel side tool)."
   },
   "field": {
-   "lines": 340,
+   "lines": 347,
    "doc": ""
   },
   "lungs": {
@@ -9416,11 +9485,11 @@
    "doc": "C169 regression suite: every unit's outputs at each live candidate's own settings, saved ('blessed') with the unit's code version and the registry hash."
   },
   "gates": {
-   "lines": 113,
+   "lines": 114,
    "doc": "C144 referee gates: one card per lens, the checks a sceptical physicist would make. A gate CLOSES only when every check passes;"
   },
   "controls": {
-   "lines": 232,
+   "lines": 235,
    "doc": "C135 positive controls (E21) for the modules that had none. Each must PASS before its verdicts count. python controls.py"
   },
   "scanner": {
@@ -9475,38 +9544,34 @@
  "passes": [
   {
    "n": "code-graph 1",
-   "new": 31
+   "new": 32
   },
   {
    "n": "code-graph 2",
-   "new": 9
+   "new": 11
   },
   {
    "n": "code-graph 3",
-   "new": 2
+   "new": 4
   },
   {
    "n": "code-graph 4",
-   "new": 7
+   "new": 9
   },
   {
    "n": "code-graph 5",
-   "new": 3
-  },
-  {
-   "n": "code-graph 6",
-   "new": 6
-  },
-  {
-   "n": "code-graph 7",
-   "new": 3
-  },
-  {
-   "n": "code-graph 8",
    "new": 2
   },
   {
-   "n": "code-graph 9",
+   "n": "code-graph 6",
+   "new": 5
+  },
+  {
+   "n": "code-graph 7",
+   "new": 1
+  },
+  {
+   "n": "code-graph 8",
    "new": 0
   },
   {
@@ -9520,7 +9585,7 @@
  ],
  "code_graph": {
   "../../wheels/live_board.py": {
-   "lines": 834,
+   "lines": 840,
    "imports": [
     "aegis_engine/__init__.py",
     "aegis_engine/constants.py",
@@ -9534,6 +9599,7 @@
     "../../wheels/chronometer.py",
     "../../wheels/darkmirror.py",
     "../../wheels/fermion.py",
+    "../../wheels/gw.py",
     "../../wheels/interlace.py",
     "../../wheels/moduli_dr.py",
     "../../wheels/particles.py",
@@ -9547,7 +9613,7 @@
    "engine_tool": false
   },
   "../../wheels/field.py": {
-   "lines": 340,
+   "lines": 347,
    "imports": [
     "tools/seed/mh.py",
     "tools/serapis_calc/nstar.py",
@@ -9668,6 +9734,14 @@
   "../../wheels/flatdir.py": {
    "lines": 33,
    "imports": [],
+   "engine_tool": false
+  },
+  "../../wheels/gw.py": {
+   "lines": 77,
+   "imports": [
+    "../../wheels/sieve/__init__.py",
+    "../../wheels/sieve/ufe_system.py"
+   ],
    "engine_tool": false
   },
   "../../wheels/interlace.py": {
@@ -9794,6 +9868,16 @@
    "imports": [],
    "engine_tool": false
   },
+  "../../wheels/sieve/ufe_system.py": {
+   "lines": 99,
+   "imports": [
+    "../../wheels/sieve/__init__.py",
+    "../../wheels/sieve/core.py",
+    "../../wheels/sieve/exprtree.py",
+    "../../wheels/wheel.py"
+   ],
+   "engine_tool": false
+  },
   "tools/rings/hex.py": {
    "lines": 183,
    "imports": [
@@ -9805,6 +9889,24 @@
     "tools/lhc/xsec.py",
     "tools/rings/rings.py"
    ],
+   "engine_tool": false
+  },
+  "../../wheels/sieve/core.py": {
+   "lines": 170,
+   "imports": [
+    "../../wheels/live_board.py",
+    "../../wheels/regcache.py",
+    "../../wheels/sieve/__init__.py",
+    "../../wheels/sieve/rails.py",
+    "../../wheels/sieve/residuals.py",
+    "../../wheels/wheel.py",
+    "../../wheels/wheel_engine.py"
+   ],
+   "engine_tool": false
+  },
+  "../../wheels/sieve/exprtree.py": {
+   "lines": 164,
+   "imports": [],
    "engine_tool": false
   },
   "tools/janus_astro/__init__.py": {
@@ -9849,6 +9951,18 @@
    ],
    "engine_tool": false
   },
+  "../../wheels/sieve/rails.py": {
+   "lines": 40,
+   "imports": [
+    "../../wheels/wheel.py"
+   ],
+   "engine_tool": false
+  },
+  "../../wheels/sieve/residuals.py": {
+   "lines": 244,
+   "imports": [],
+   "engine_tool": false
+  },
   "tools/janus_calc/core.py": {
    "lines": 80,
    "imports": [],
@@ -9865,14 +9979,6 @@
     "tools/serapis_calc/ms_jit.py",
     "tools/serapis_calc/nstar.py",
     "tools/serapis_calc/relation.py"
-   ],
-   "engine_tool": false
-  },
-  "../../wheels/gw.py": {
-   "lines": 77,
-   "imports": [
-    "../../wheels/sieve/__init__.py",
-    "../../wheels/sieve/ufe_system.py"
    ],
    "engine_tool": false
   },
@@ -9904,48 +10010,8 @@
    "imports": [],
    "engine_tool": false
   },
-  "../../wheels/sieve/ufe_system.py": {
-   "lines": 99,
-   "imports": [
-    "../../wheels/sieve/__init__.py",
-    "../../wheels/sieve/core.py",
-    "../../wheels/sieve/exprtree.py",
-    "../../wheels/wheel.py"
-   ],
-   "engine_tool": false
-  },
   "tools/janus_calc/mf_jit.py": {
    "lines": 127,
-   "imports": [],
-   "engine_tool": false
-  },
-  "../../wheels/sieve/core.py": {
-   "lines": 170,
-   "imports": [
-    "../../wheels/live_board.py",
-    "../../wheels/regcache.py",
-    "../../wheels/sieve/__init__.py",
-    "../../wheels/sieve/rails.py",
-    "../../wheels/sieve/residuals.py",
-    "../../wheels/wheel.py",
-    "../../wheels/wheel_engine.py"
-   ],
-   "engine_tool": false
-  },
-  "../../wheels/sieve/exprtree.py": {
-   "lines": 164,
-   "imports": [],
-   "engine_tool": false
-  },
-  "../../wheels/sieve/rails.py": {
-   "lines": 39,
-   "imports": [
-    "../../wheels/wheel.py"
-   ],
-   "engine_tool": false
-  },
-  "../../wheels/sieve/residuals.py": {
-   "lines": 244,
    "imports": [],
    "engine_tool": false
   }
@@ -10812,6 +10878,19 @@
    "reference": false,
    "sector": "S13"
   },
+  "U48:lensing_S8_KiDS": {
+   "rest": "IN",
+   "fitted": "IN",
+   "na": false,
+   "dedupe": null,
+   "kind": "mechanism - extra small-scale suppression (G22)",
+   "held_by": [
+    "knob_S8"
+   ],
+   "retired": false,
+   "reference": false,
+   "sector": "S13"
+  },
   "U48:extra_radiation": {
    "rest": "OUT",
    "fitted": "dedupe",
@@ -11065,6 +11144,28 @@
    "retired": false,
    "reference": false,
    "sector": "S11"
+  },
+  "U77:gw_pta": {
+   "rest": "IN",
+   "fitted": "IN",
+   "na": false,
+   "dedupe": null,
+   "kind": "unclassified",
+   "held_by": [],
+   "retired": false,
+   "reference": false,
+   "sector": "S13"
+  },
+  "U77:gw_lvk": {
+   "rest": "IN",
+   "fitted": "IN",
+   "na": false,
+   "dedupe": null,
+   "kind": "unclassified",
+   "held_by": [],
+   "retired": false,
+   "reference": false,
+   "sector": "S13"
   },
   "U70:stellar_axion": {
    "rest": "IN",
@@ -12187,7 +12288,7 @@
   }
  },
  "score_fitted": 12,
- "fitted_state_size": 51,
+ "fitted_state_size": 52,
  "sectors": {
   "S0": {
    "name": "host geometry and construction (CY host, quiver, branes, tadpoles, O-planes)",
@@ -12541,6 +12642,7 @@
     "U32:alpha_drift",
     "U48:gravity_omega_m",
     "U48:lensing_S8_DES",
+    "U48:lensing_S8_KiDS",
     "U48:lensing_S8_Planck",
     "U49:chronometers",
     "U4:alpha_drift",
@@ -12551,7 +12653,9 @@
     "U54:nHz_GW",
     "U61:FIRAS",
     "U61:IGMF",
-    "U76:cmb_spectra"
+    "U76:cmb_spectra",
+    "U77:gw_lvk",
+    "U77:gw_pta"
    ],
    "not_in": [],
    "knob_held": [
@@ -12751,6 +12855,11 @@
    "U60",
    "U76",
    "dN_axion"
+  ],
+  [
+   "U60",
+   "U77",
+   "T_d_moduli"
   ],
   [
    "U9",

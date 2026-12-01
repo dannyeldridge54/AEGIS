@@ -1,15 +1,15 @@
 # Dissection of the UFE field: quiver_onehost_bu
 
-733 nodes; 319 equations taken apart into their terms; 31 unit-to-unit strings; built in 0.62 s.
+739 nodes; 323 equations taken apart into their terms; 32 unit-to-unit strings; built in 0.47 s.
 
 ## Through time: Big Bang to today
 | ring | era | units | lights IN | not IN | hands to later rings |
 |---|---|---|---|---|---|
 | R1 | R1 at the Big Bang (strings, inflation, unification) | 15 | 35 | U31:dark_mixing, U31:hidden_clean, U31:hidden_weak, U33:dark_Neff, U33:dark_abundance, U33:dark_decoupled, U33:dark_slot, U37:fibre_EFT, U37:fibre_W0, U37:fibre_ns, U37:fibre_r, U39:lvs_barrier, U39:r_prediction, U4:n_s, U4:theta12, U53:a2_a3_meet | - |
-| R2 | R2 the first fracture (PS breaking, seesaw, asymmetry, reheating) | 21 | 23 | U28:PS_scale, U29:breaking_during_inflation, U34:dark_abundance_band, U34:neutrino_mass, U35:volume_balance, U36:asymmetry_tuning, U36:cosmic_strings, U36:matter_asymmetry, U40:nu_PSvev, U41:flavour_hierarchy, U41:leptogenesis, U41:nu_ordering, U65:blowup_ns | R4: dN_mod; R5: dN_mod_all, sum_mnu_eV; R6: sum_mnu_eV; R1: m_vol |
-| R3 | R3 the particles (soft masses, Higgs, flavour) | 18 | 30 | - | R2: M_S; R1: M_S; R4: T_d_moduli, alpha_s; R5: dN_axion |
+| R2 | R2 the first fracture (PS breaking, seesaw, asymmetry, reheating) | 22 | 25 | U28:PS_scale, U29:breaking_during_inflation, U34:dark_abundance_band, U34:neutrino_mass, U35:volume_balance, U36:asymmetry_tuning, U36:cosmic_strings, U36:matter_asymmetry, U40:nu_PSvev, U41:flavour_hierarchy, U41:leptogenesis, U41:nu_ordering, U65:blowup_ns | R4: dN_mod; R5: dN_mod_all, sum_mnu_eV; R6: sum_mnu_eV; R1: m_vol |
+| R3 | R3 the particles (soft masses, Higgs, flavour) | 18 | 30 | - | R2: M_S, T_d_moduli; R1: M_S; R4: T_d_moduli, alpha_s; R5: dN_axion |
 | R4 | R4 nucleons and nuclei (proton, neutron, BBN) | 7 | 25 | - | - |
-| R5 | R5 atoms and the dark wall | 5 | 16 | U47:chain_energy_lattice, U47:chain_length_lattice, U72:lyman_alpha, U76:cmb_spectra | - |
+| R5 | R5 atoms and the dark wall | 5 | 17 | U47:chain_energy_lattice, U47:chain_length_lattice, U72:lyman_alpha, U76:cmb_spectra | - |
 | R6 | R6 the sky today | 17 | 25 | U57:cores, U63:scalar_axion, U63:scalar_dark_energy | R5: dNeff_coupled |
 
 **How the universe is shared out at each time (fractions of the total energy density):**
@@ -51,12 +51,12 @@
 - U40:nu_inverse, U40:nu_osc_scale, U42:down_masses, U42:lepton_masses, U42:up_masses, U43:electron_EDM, U43:neutron_EDM, U4:cobe, U4:n_s, U4:running, U53:a2_a3_meet, U55:knob_down, U55:knob_lepton, U55:knob_up, U57:cluster, U57:cores, U66:MW, U67:Bsmumu, U68:direct_detection, U72:lyman_alpha, U74:katrin
 - U49:chronometers, U50:sound, U51:growth
 
-**P4: knots, one quantity read in 3 or more sectors** (55):
+**P4: knots, one quantity read in 3 or more sectors** (56):
 - Vol: S0, S1, S10, S11, S12, S13, S14, S15, S3, S4, S5, S6, S7, S8, S9
 - M_PS: S0, S1, S11, S12, S13, S14, S3, S4, S5, S6, S7, S8, S9
 - m32: S0, S1, S10, S11, S12, S13, S14, S3, S4, S5, S6, S9
+- H_INF: S0, S11, S12, S13, S3, S4, S5, S6, S7, S8, S9
 - T_rh: S0, S11, S12, S13, S3, S4, S5, S6, S7, S8, S9
-- H_INF: S0, S11, S12, S3, S4, S5, S6, S7, S8, S9
 - M_s_in: S11, S12, S14, S3, S4, S5, S6, S7, S8, S9
 - gs_m: S0, S1, S10, S11, S12, S14, S3, S4, S7
 - theta_a: S11, S12, S3, S4, S5, S6, S7, S8, S9

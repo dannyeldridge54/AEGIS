@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 15:06",
+ "t": "2026-12-01 15:12",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -453,6 +453,15 @@
    "prepared": []
   },
   "dark_mismatch is chosen, not derived": {
+   "source": "B chosen",
+   "kind": "derivation",
+   "closes": "derive from the host / dynamics",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "dark_photon_plasma is chosen, not derived": {
    "source": "B chosen",
    "kind": "derivation",
    "closes": "derive from the host / dynamics",
@@ -1726,6 +1735,24 @@
    "source": "referee gate",
    "kind": "gate",
    "closes": "derive ['eps_D']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U77:gw_pta": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live; write the lock for its rules (retro-lock, labelled as such); a positive control for its module",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U77:gw_lvk": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live; write the lock for its rules (retro-lock, labelled as such); a positive control for its module",
    "goalpost": null,
    "status": "open",
    "note": "",

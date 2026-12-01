@@ -1089,6 +1089,52 @@
   ],
   "light": "IN"
  },
+ "U77:gw_pta": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": null,
+   "3 controlled": null,
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [
+   "1 sourced",
+   "2 locked",
+   "3 controlled"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live",
+   "write the lock for its rules (retro-lock, labelled as such)",
+   "a positive control for its module"
+  ],
+  "light": "IN"
+ },
+ "U77:gw_lvk": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": null,
+   "3 controlled": null,
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [
+   "1 sourced",
+   "2 locked",
+   "3 controlled"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live",
+   "write the lock for its rules (retro-lock, labelled as such)",
+   "a positive control for its module"
+  ],
+  "light": "IN"
+ },
  "U70:stellar_axion": {
   "gate": "CLOSED",
   "checks": {

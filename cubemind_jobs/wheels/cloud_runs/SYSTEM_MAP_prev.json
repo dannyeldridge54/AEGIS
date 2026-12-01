@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 14:41",
- "code_sig": "495c5f0da5de52b9",
+ "generated": "2026-12-01 15:06",
+ "code_sig": "d9b63d1b035834b6",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -4052,7 +4052,7 @@
      "score": 12
     },
     "kept": false,
-    "seconds": 1.8,
+    "seconds": 1.3,
     "evals": 147
    },
    "ledger": {
@@ -4589,7 +4589,7 @@
       "lock": "C119",
       "control": "c_breath",
       "epoch": 4,
-      "code_hash": "12400a0683"
+      "code_hash": "ac75eca22b"
      },
      "U49": {
       "inputs": [
@@ -10090,7 +10090,7 @@
      "score": 60
     },
     "kept": false,
-    "seconds": 2.1,
+    "seconds": 1.4,
     "evals": 183
    },
    "ledger": {
@@ -10624,7 +10624,7 @@
       "lock": "C119",
       "control": "c_breath",
       "epoch": 4,
-      "code_hash": "12400a0683"
+      "code_hash": "ac75eca22b"
      },
      "U49": {
       "inputs": [
@@ -16095,7 +16095,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 2.7,
+    "seconds": 1.7,
     "evals": 171
    },
    "ledger": {
@@ -16632,7 +16632,7 @@
       "lock": "C119",
       "control": "c_breath",
       "epoch": 4,
-      "code_hash": "12400a0683"
+      "code_hash": "ac75eca22b"
      },
      "U49": {
       "inputs": [
@@ -21989,7 +21989,7 @@
      "score": 152
     },
     "kept": false,
-    "seconds": 2.2,
+    "seconds": 1.2,
     "evals": 173
    },
    "ledger": {
@@ -22531,7 +22531,7 @@
       "lock": "C119",
       "control": "c_breath",
       "epoch": 4,
-      "code_hash": "12400a0683"
+      "code_hash": "ac75eca22b"
      },
      "U49": {
       "inputs": [

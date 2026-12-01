@@ -953,3 +953,22 @@
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U77:gw_lvk', 'U77:gw_pta'] | quiver_onehost  T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U77:gw_lvk', 'U77:gw_pta'] | quiver_onehost_bu T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U77:gw_lvk', 'U77:gw_pta'] | quiver_onehost_lbu T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U77:gw_lvk', 'U77:gw_pta']
 - drift check: none
 - timing build 1.4s parity 2.6s fit 5.6s intake 0.0s report+map 8.5s dissect 2.1s lens 0.5s inventory 1.0s bookkeeping 22.7s controls 4.1s sieve tests 21.4s teeth 7.0s total 83.6s
+
+## SIEVE cycle 2026-12-01 15:13
+- PARITY PASS / SIGN PASS
+- quiver_onehost_lbu: score 12 (island holds); not IN ['U39:lvs_barrier', 'U43:neutron_lifetime_beam', 'U63:scalar_axion']; chi2/dof 1.38 (p 0.099); n_eff 9; dead 15
+- quiver_onehost: score 60 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U57:cores', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.52 (p 0.055); n_eff 12; dead 23
+- quiver_onehost_bu: score 72 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U4:n_s', 'U53:a2_a3_meet', 'U57:cores', 'U63:scalar_axion', 'U72:lyman_alpha', 'U76:cmb_spectra']; chi2/dof 2.39 (p 0.0002); n_eff 11; dead 19
+- quiver_mirror: score 152 (island holds); not IN ['U29:breaking_during_inflation', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_CP', 'U42:nu_split', 'U42:up_masses', 'U55:knob_down', 'U55:knob_lepton', 'U55:knob_up', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.55 (p 0.051); n_eff 13; dead 17
+- lens: 14 cells, 0 Holm hits
+- inventory: 
+- bookkeeping for 4 of 4 candidates (the rest unchanged)
+- background explorer: started (inputs changed)
+- background cmb: cached or queued
+- background cmb_slow: cached or queued
+- background mcmc: started (inputs changed)
+- controls 45 PASS
+- sieve tests 18/18 PASS
+- TEETH: all PASS
+- drift check: none
+- timing build 1.1s parity 2.3s fit 5.7s intake 0.0s report+map 7.6s dissect 1.8s lens 0.4s inventory 1.2s bookkeeping 21.3s controls 6.9s sieve tests 25.0s teeth 6.8s total 89.4s

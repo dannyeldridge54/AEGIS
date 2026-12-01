@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "seconds": 0.54,
+ "seconds": 0.41,
  "nodes": {
   "field": {
    "id": "field",
@@ -2425,6 +2425,14 @@
    "unit": "U48",
    "value": "IN"
   },
+  "R5/S13/U48/light_lensing_S8_KiDS": {
+   "id": "R5/S13/U48/light_lensing_S8_KiDS",
+   "label": "light_lensing_S8_KiDS",
+   "layer": "quantity",
+   "parent": "R5/S13/U48",
+   "unit": "U48",
+   "value": "IN"
+  },
   "R6/S13": {
    "id": "R6/S13",
    "label": "S13 late universe and gravity (structure, lensing, clocks, drifts, GW backgrounds, sky backgrounds)",
@@ -3134,6 +3142,45 @@
    "layer": "quantity",
    "parent": "R3/S10/U75",
    "unit": "U75",
+   "value": "IN"
+  },
+  "R2/S13/U77": {
+   "id": "R2/S13/U77",
+   "label": "U77 gravitational-wave background vs NANOGrav and LVK (C314)",
+   "layer": "unit",
+   "parent": "R2/S13",
+   "unit": "U77"
+  },
+  "R2/S13/U77/gw_omega_nHz": {
+   "id": "R2/S13/U77/gw_omega_nHz",
+   "label": "gw_omega_nHz",
+   "layer": "quantity",
+   "parent": "R2/S13/U77",
+   "unit": "U77",
+   "value": 2.6040887018524426e-20
+  },
+  "R2/S13/U77/gw_omega_25Hz": {
+   "id": "R2/S13/U77/gw_omega_25Hz",
+   "label": "gw_omega_25Hz",
+   "layer": "quantity",
+   "parent": "R2/S13/U77",
+   "unit": "U77",
+   "value": 4.7524346405092885e-23
+  },
+  "R2/S13/U77/light_gw_pta": {
+   "id": "R2/S13/U77/light_gw_pta",
+   "label": "light_gw_pta",
+   "layer": "quantity",
+   "parent": "R2/S13/U77",
+   "unit": "U77",
+   "value": "IN"
+  },
+  "R2/S13/U77/light_gw_lvk": {
+   "id": "R2/S13/U77/light_gw_lvk",
+   "label": "light_gw_lvk",
+   "layer": "quantity",
+   "parent": "R2/S13/U77",
+   "unit": "U77",
    "value": "IN"
   },
   "R5/S13/U76": {
@@ -3997,7 +4044,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U57",
    "unit": "U57",
-   "value": 1.5885531698594693
+   "value": 2.152215510230205
   },
   "R6/S11/U57/sidm_cluster_ions": {
    "id": "R6/S11/U57/sidm_cluster_ions",
@@ -4005,7 +4052,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U57",
    "unit": "U57",
-   "value": 1.5617700846820251e-06
+   "value": 2.018336580382322e-06
   },
   "R6/S11/U57/plasma_orders": {
    "id": "R6/S11/U57/plasma_orders",
@@ -6021,7 +6068,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7f3125ed1800>",
+           "value": "<function <lambda> at 0x7fed2e496f20>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -14742,7 +14789,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7f314bc3f140>",
+       "value": "<generator object <genexpr> at 0x7fed5157a7a0>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -15062,6 +15109,198 @@
     }
    ],
    "note": "test p > 0.05 -> True"
+  },
+  "U77:gw_omega_nHz": {
+   "label": "ng",
+   "src": "at(3.17e-08)",
+   "value": 2.6040887018524426e-20,
+   "op": "call",
+   "share": null,
+   "children": [
+    {
+     "label": "float(_np.interp(_np.log10(fr), _np.log10(f), tot))",
+     "src": "float(_np.interp(_np.log10(fr), _np.log10(f), tot))",
+     "value": "<NameError>",
+     "op": "call",
+     "share": null,
+     "children": [
+      {
+       "label": "_np.interp(_np.log10(fr), _np.log10(f), tot)",
+       "src": "_np.interp(_np.log10(fr), _np.log10(f), tot)",
+       "value": "<NameError>",
+       "op": "call",
+       "share": null,
+       "children": [
+        {
+         "label": "_np.log10(fr)",
+         "src": "_np.log10(fr)",
+         "value": "<NameError>",
+         "op": "call",
+         "share": null,
+         "children": [
+          {
+           "label": "fr",
+           "src": "fr",
+           "value": 3.17e-08,
+           "op": "atom",
+           "share": null,
+           "children": [],
+           "note": null
+          }
+         ],
+         "note": "_np.log10"
+        },
+        {
+         "label": "_np.log10(f)",
+         "src": "_np.log10(f)",
+         "value": "<NameError>",
+         "op": "call",
+         "share": null,
+         "children": [
+          {
+           "label": "f",
+           "src": "f",
+           "value": "<NameError>",
+           "op": "atom",
+           "share": null,
+           "children": [],
+           "note": null
+          }
+         ],
+         "note": "_np.log10"
+        },
+        {
+         "label": "tot",
+         "src": "tot",
+         "value": "<NameError>",
+         "op": "atom",
+         "share": null,
+         "children": [],
+         "note": null
+        }
+       ],
+       "note": "_np.interp"
+      }
+     ],
+     "note": "float"
+    }
+   ],
+   "note": "at(...) expanded; ng = at(3.17e-08)"
+  },
+  "U77:gw_omega_25Hz": {
+   "label": "lvk",
+   "src": "at(25.0)",
+   "value": 4.7524346405092885e-23,
+   "op": "call",
+   "share": null,
+   "children": [
+    {
+     "label": "float(_np.interp(_np.log10(fr), _np.log10(f), tot))",
+     "src": "float(_np.interp(_np.log10(fr), _np.log10(f), tot))",
+     "value": "<NameError>",
+     "op": "call",
+     "share": null,
+     "children": [
+      {
+       "label": "_np.interp(_np.log10(fr), _np.log10(f), tot)",
+       "src": "_np.interp(_np.log10(fr), _np.log10(f), tot)",
+       "value": "<NameError>",
+       "op": "call",
+       "share": null,
+       "children": [
+        {
+         "label": "_np.log10(fr)",
+         "src": "_np.log10(fr)",
+         "value": "<NameError>",
+         "op": "call",
+         "share": null,
+         "children": [
+          {
+           "label": "fr",
+           "src": "fr",
+           "value": 25.0,
+           "op": "atom",
+           "share": null,
+           "children": [],
+           "note": null
+          }
+         ],
+         "note": "_np.log10"
+        },
+        {
+         "label": "_np.log10(f)",
+         "src": "_np.log10(f)",
+         "value": "<NameError>",
+         "op": "call",
+         "share": null,
+         "children": [
+          {
+           "label": "f",
+           "src": "f",
+           "value": "<NameError>",
+           "op": "atom",
+           "share": null,
+           "children": [],
+           "note": null
+          }
+         ],
+         "note": "_np.log10"
+        },
+        {
+         "label": "tot",
+         "src": "tot",
+         "value": "<NameError>",
+         "op": "atom",
+         "share": null,
+         "children": [],
+         "note": null
+        }
+       ],
+       "note": "_np.interp"
+      }
+     ],
+     "note": "float"
+    }
+   ],
+   "note": "at(...) expanded; lvk = at(25.0)"
+  },
+  "U77:light_gw_pta": {
+   "label": "L['IN'] if ng < 3.6e-09 else L['OUT']",
+   "src": "L['IN'] if ng < 3.6e-09 else L['OUT']",
+   "value": 0.0,
+   "op": "branch",
+   "share": null,
+   "children": [
+    {
+     "label": "L['IN']",
+     "src": "L['IN']",
+     "value": 0.0,
+     "op": "atom",
+     "share": null,
+     "children": [],
+     "note": null
+    }
+   ],
+   "note": "test ng < 3.6e-09 -> True"
+  },
+  "U77:light_gw_lvk": {
+   "label": "L['IN'] if lvk < 5.8e-09 else L['OUT']",
+   "src": "L['IN'] if lvk < 5.8e-09 else L['OUT']",
+   "value": 0.0,
+   "op": "branch",
+   "share": null,
+   "children": [
+    {
+     "label": "L['IN']",
+     "src": "L['IN']",
+     "value": 0.0,
+     "op": "atom",
+     "share": null,
+     "children": [],
+     "note": null
+    }
+   ],
+   "note": "test lvk < 5.8e-09 -> True"
   },
   "U76:cmb_dchi2": {
    "label": "-1.0",
@@ -16505,7 +16744,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7f3125e05b10>",
+     "value": "<generator object <genexpr> at 0x7fed2b4705f0>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -21003,7 +21242,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f3125eb5e40>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fed2b577240>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -23973,7 +24212,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f3125ed3f60>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fed2e494fe0>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -25729,6 +25968,10 @@
   "U75:kappa_chi2": "call(call(x))",
   "U75:kappa_p": "mul(add(c,mul(inv(c),mul(x,x),mul(x,x)),mul(inv(c),pow(c,x)),mul(inv(c),x)),call(neg(mul(x,x))))",
   "U75:light_higgs_couplings": "branch(x)",
+  "U77:gw_omega_nHz": "call(call(call(call(x),call(x),x)))",
+  "U77:gw_omega_25Hz": "call(call(call(call(x),call(x),x)))",
+  "U77:light_gw_pta": "branch(x)",
+  "U77:light_gw_lvk": "branch(x)",
   "U76:cmb_dchi2": "neg(c)",
   "U76:cmb_stale": "c",
   "U76:margin_cmb_spectra": "c",
@@ -26049,6 +26292,11 @@
    "dN_axion"
   ],
   [
+   "U60",
+   "U77",
+   "T_d_moduli"
+  ],
+  [
    "U9",
    "U22",
    "W0"
@@ -26072,8 +26320,8 @@
    "U40:nu_inverse": 0.09192421833855327,
    "U69:indirect_detection": 0.022699449608432305,
    "U42:down_masses": -0.004270664859777056,
-   "U57:cores": -0.0028379523661048837,
    "U60:moduli_axionDR": 0.00024756841338069414,
+   "U57:cores": -0.0001371062476747638,
    "U48:lensing_S8_DES": -6.474654146160214e-05,
    "U48:lensing_S8_Planck": -5.976603834056954e-05
   },
@@ -26086,9 +26334,9 @@
    "U4:n_s": 3.6029030358770666,
    "U40:nu_inverse": -1.9094856314495952,
    "U42:down_masses": 0.19220635659392,
-   "U57:cores": 0.1266191532836896,
    "U4:running": 0.04781045280188852,
    "U69:indirect_detection": -0.022699449608432305,
+   "U57:cores": 0.0032114308423689523,
    "U55:knob_up": -0.0016784572402770012
   },
   "knob_MN3": {
@@ -26104,10 +26352,11 @@
    "U69:indirect_detection": 0.022699449608432305,
    "U40:nu_inverse": -0.0067041142383305495,
    "U60:moduli_last": -0.005034594836215984,
-   "U57:cores": -0.004684464505072707,
    "U60:moduli_axionDR": 0.002100057832410405,
+   "U57:cores": -0.00019687877033419882,
    "U48:lensing_S8_DES": -0.00010444372222639932,
-   "U48:lensing_S8_Planck": -9.640958975598571e-05
+   "U48:lensing_S8_Planck": -9.640958975598571e-05,
+   "U48:lensing_S8_KiDS": -6.962914811392544e-05
   },
   "knob_ckmd": {
    "U42:CKM": -0.1712102260576453
@@ -26130,7 +26379,8 @@
   },
   "knob_S8": {
    "U48:lensing_S8_DES": -10.563735440986312,
-   "U48:lensing_S8_Planck": -9.751140407064254
+   "U48:lensing_S8_Planck": -9.751140407064254,
+   "U48:lensing_S8_KiDS": -7.042490293990893
   },
   "knob_w0": {
    "U50:sound": -0.22235351365652273,
@@ -26154,9 +26404,6 @@
   },
   "knob_q_down": {
    "U56:np": -1871.538763725033
-  },
-  "knob_mgD": {
-   "U57:cores": 0.00012725205720213973
   },
   "knob_zGM": {
    "U60:moduli_last": 2.7761151497367234,
@@ -26213,6 +26460,12 @@
    "p": -0.00010444372222639932,
    "W0": -6.474654146160214e-05
   },
+  "U48:lensing_S8_KiDS": {
+   "knob_S8": -7.042490293990893,
+   "g_s": 0.0004862768737123875,
+   "p": -6.962914811392544e-05,
+   "W0": -4.316436097440142e-05
+  },
   "U48:lensing_S8_Planck": {
    "knob_S8": -9.751140407064254,
    "g_s": 0.0006733064404906835,
@@ -26262,10 +26515,9 @@
    "W0": -79.65910030385565
   },
   "U57:cores": {
-   "g_s": 0.1266191532836896,
-   "p": -0.004684464505072707,
-   "W0": -0.0028379523661048837,
-   "knob_mgD": 0.00012725205720213973
+   "g_s": 0.0032114308423689523,
+   "p": -0.00019687877033419882,
+   "W0": -0.0001371062476747638
   },
   "U59:coupled": {
    "knob_w0": 1.2974561921606436e-06
@@ -26500,7 +26752,7 @@
     ]
    ],
    [
-    "T_rh",
+    "H_INF",
     [
      "S0",
      "S11",
@@ -26516,11 +26768,12 @@
     ]
    ],
    [
-    "H_INF",
+    "T_rh",
     [
      "S0",
      "S11",
      "S12",
+     "S13",
      "S3",
      "S4",
      "S5",
@@ -26974,6 +27227,14 @@
     ]
    ],
    [
+    "LamD_ratio",
+    [
+     "S13",
+     "S15",
+     "S3"
+    ]
+   ],
+   [
     "mnu1_pred_eV",
     [
      "S10",
@@ -27016,7 +27277,8 @@
    },
    "R3": {
     "R2": [
-     "M_S"
+     "M_S",
+     "T_d_moduli"
     ],
     "R1": [
      "M_S"
@@ -27143,6 +27405,7 @@
      "U5h",
      "U6",
      "U65",
+     "U77",
      "U9",
      "U9w"
     ],
@@ -27150,6 +27413,7 @@
      "C_K",
      "Ginf",
      "H_INF",
+     "LamD_ratio",
      "MR_mechanism",
      "M_P",
      "M_PS",
@@ -27185,10 +27449,9 @@
      "nH_quiver",
      "nu_m3_knob",
      "ps_first_order",
-     "psi_massive",
-     "quiver_flavour_corr"
+     "psi_massive"
     ],
-    "lights_IN": 24,
+    "lights_IN": 26,
     "lights_not_IN": [
      "U28:PS_scale",
      "U29:breaking_during_inflation",
@@ -27289,7 +27552,8 @@
     "lights_not_IN": [],
     "hands_to_later": {
      "R2": [
-      "M_S"
+      "M_S",
+      "T_d_moduli"
      ],
      "R1": [
       "M_S"
@@ -27377,7 +27641,7 @@
      "wa_thread",
      "xi_D"
     ],
-    "lights_IN": 18,
+    "lights_IN": 19,
     "lights_not_IN": [
      "U47:chain_energy_lattice",
      "U47:chain_length_lattice"
@@ -27579,6 +27843,7 @@
   "U48:gravity_omega_m": "IN",
   "U48:lensing_S8_DES": "IN",
   "U48:lensing_S8_Planck": "IN",
+  "U48:lensing_S8_KiDS": "IN",
   "U48:extra_radiation": "IN",
   "U48:dark_condensation": "IN",
   "U48:self_interaction": "IN",
@@ -27600,6 +27865,8 @@
   "U69:indirect_detection": "IN",
   "U72:lyman_alpha": "IN",
   "U68:direct_detection": "IN",
+  "U77:gw_pta": "IN",
+  "U77:gw_lvk": "IN",
   "U70:stellar_axion": "IN",
   "U73:superradiance": "IN",
   "U74:katrin": "IN",
@@ -28146,6 +28413,12 @@
    "margin": -0.1568942739921321,
    "pull": -1.7095888560856738
   },
+  "U48:lensing_S8_KiDS": {
+   "kind": "pull",
+   "residual": -0.2902586182840968,
+   "margin": -1.9301301467809648,
+   "pull": -0.2902586182840968
+  },
   "U48:extra_radiation": {
    "kind": "pull",
    "residual": 1.0768829663999644,
@@ -28272,6 +28545,18 @@
    "margin": -4.969919006695722,
    "pull": null
   },
+  "U77:gw_pta": {
+   "kind": "bound",
+   "residual": 3.9222270047486414e-112,
+   "margin": -25.652287080938983,
+   "pull": null
+  },
+  "U77:gw_lvk": {
+   "kind": "bound",
+   "residual": 1.3642111422107152e-141,
+   "margin": -32.435392176837674,
+   "pull": null
+  },
   "U70:stellar_axion": {
    "kind": "bound",
    "residual": 1.0826475734325532e-67,
@@ -28394,14 +28679,14 @@
   },
   "U57:cores": {
    "kind": "bound",
-   "residual": 9.542900947988822e-06,
-   "margin": -1.1559708264675146,
+   "residual": 4.57975636788563e-07,
+   "margin": -1.459644962004409,
    "pull": null
   },
   "U57:cluster": {
    "kind": "bound",
-   "residual": 8.840380426596859e-56,
-   "margin": -12.676543529726008,
+   "residual": 1.1487773682351863e-54,
+   "margin": -12.420089680291309,
    "pull": null
   },
   "U57:plasma": {
