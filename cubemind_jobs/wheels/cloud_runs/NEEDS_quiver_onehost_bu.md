@@ -50,4 +50,4 @@
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 251, 'closed': 8}
-## Teething: {}
+## Teething: all PASS

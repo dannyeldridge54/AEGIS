@@ -3,7 +3,8 @@ The wheel's fitting system as one instrument: every dial is breathed, its window
 from the Big Bang outward (beats, outer rings live), the fit-all sets every container at its centre and breathes the knobs of the walls that remain,
 and the metronome swings in and out until the candidate settles. Then the controls and the teeth check the result.
 
-    python composer.py [candidate ...] [--skip breathe,containers,...] [--fast]      (also: python wheel.py compose ...)
+    python composer.py [candidate ...] [--skip=breathe,containers,...] [--fast] [--keep-slow]      (also: python wheel.py compose ...)
+    The slow track (auto.py --slow) is paused while the composer plays and resumed after (C244); --keep-slow leaves it running.
 
 Movements, in order: breathe -> containers -> lungs -> fitall -> metronome -> controls -> teeth. Each one is timed; the score sheet is written to
 cloud_runs/COMPOSER_<cand>.json (not-IN list, metronome amplitude, seconds per movement). --fast skips the metronome and controls (for loops)."""
@@ -38,5 +39,14 @@ if __name__ == '__main__':
     for x in sys.argv[1:]:
         if x.startswith('--skip='): skip |= set(x.split('=', 1)[1].split(','))
         if x == '--fast': skip |= {'metronome', 'controls'}
-    import breathe_all as BA
-    for c in (a or BA.live_cands()): compose(c, skip)
+    import breathe_all as BA, signal
+    slow = [int(p) for p in subprocess.run(['pgrep', '-f', 'auto.py --slow'], capture_output=True, text=True).stdout.split()] if '--keep-slow' not in sys.argv else []
+    for p in slow:   # C244: the slow track pauses while the composer plays, so the composer gets both cores; it resumes afterwards, whatever happens
+        try: os.kill(p, signal.SIGSTOP)
+        except OSError: pass
+    try:
+        for c in (a or BA.live_cands()): compose(c, skip)
+    finally:
+        for p in slow:
+            try: os.kill(p, signal.SIGCONT)
+            except OSError: pass
