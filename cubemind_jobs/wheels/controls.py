@@ -102,9 +102,12 @@ def c_lvs_barrier():   # C206
     MP = 2.435e18; Hb = lambda m: m**1.5/MP**0.5; return dict(PASS=all(Hb(m) < m for m in (1e3, 1e10, 1e15, 1e18)) and abs(Hb(1e13)/(1e13**1.5/MP**0.5) - 1) < 1e-12)   # same algebra as live_board._lvs_barrier
 def c_blowup():   # C208/C224: n_s = 1 - 2/N within 3%
     import blowup as BU; r = BU.control(); return dict(PASS=r['ok'], n_s=r['n_s'])
+def c_u9win():   # C231: the field-own gravitino window reproduces the old fold point's edges
+    MP = 2.435e18; lo = (1.1547/(8*math.pi))**0.5*0.1*MP/1.92e4; Ms = 1.1547**0.25*MP/math.sqrt(4*math.pi*1.92e4); Mkk = Ms/1.92e4**(1/6)
+    return dict(PASS=abs(lo/2.72e12 - 1) < 0.02 and abs(Mkk/9.93e14 - 1) < 0.02, lo=lo, M_KK=Mkk)
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

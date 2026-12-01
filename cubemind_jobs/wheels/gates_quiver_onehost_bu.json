@@ -1817,7 +1817,7 @@
   "light": "IN"
  },
  "U9w:window": {
-  "gate": "OPEN",
+  "gate": "CLOSED",
   "checks": {
    "1 sourced": "internal check",
    "2 locked": "C144 retro",
@@ -1825,15 +1825,11 @@
    "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
-   "7 lit": null
+   "7 lit": "IN"
   },
-  "open_slits": [
-   "7 lit"
-  ],
-  "cups": [
-   "it is OUT: the physics gap behind it"
-  ],
-  "light": "OUT"
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
  },
  "U12h:higgs_tanb": {
   "gate": "CLOSED",

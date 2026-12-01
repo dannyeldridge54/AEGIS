@@ -2714,3 +2714,19 @@ Controls 26/26. Teeth PASS after the re-bless.
 4. **sound.py grid built once.** The distance grid (6001 points) is built at import instead of per model. Simpson was tested: no faster at equal accuracy, so the trapezoid is kept. Pulls are identical to C228. The ruler table was rebuilt; its control passes.
 
 Controls 26/26. Teeth all PASS on all three candidates.
+
+## C231 — U9w gravitino window read from the field (lock PREREG_C231 + D1; wiring fix)
+
+U9w had the old fold point's window (2.72e12–9.93e14 GeV, Vol 1.92e4, g_s 1.15) typed in, and applied it to every candidate. It now reads each candidate's own W0, Vol and g_s:
+- IN if 0.1 ≤ W0 ≤ 100 and m32 ≤ M_KK;
+- M_KK = M_s/Vol^{1/6}, with M_s = g_s^{1/4} M_P/√(4π Vol) (D1).
+
+Control c_u9win: the old point gives 2.718e12 and 9.931e14. **PASS**.
+
+| | m32 | M_KK | W0 | light |
+|---|---|---|---|---|
+| mirror | 2.5e13 | 2.5e14 | 7.2 | IN |
+| one-host | 3.7e13 | 3.2e14 | 7.2 | IN |
+| one-host blow-up | 3.1e11 | 1.4e13 | 6.1 | **IN** (was OUT) |
+
+The blow-up variant's "U9w window OUT" in the C226 balance was the stale typed window, not physics. Its count drops to 13 at the C226 state. Controls 27/27; teeth PASS on all three.

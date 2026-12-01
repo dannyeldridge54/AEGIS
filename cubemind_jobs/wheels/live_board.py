@@ -191,7 +191,12 @@ def u5hold(n1, n2):
 def dmax(m32): return float(np.interp(math.log(m32), [math.log(a) for a, _ in pts16], [b for _, b in pts16]))
 def u6(m32, eps_centre):
     allowed = math.exp((2/3)*dmax(m32)) - 1; return dict(eps_allowed=allowed, light_centring=L['IN'] if abs(eps_centre) <= allowed else L['OUT'])
-def u9win(m32): return dict(light_window=L['IN'] if 2.72e12 <= m32 <= 9.93e14 else L['OUT'])
+def u9win(m32, Vol=1.92e4, W0=0.0, gs_m=1.1547):   # C231 (+D1): the window from the field's own W0 and volume (was the old fold point's fixed 2.72e12-9.93e14)
+    Ms = gs_m**0.25*2.435e18/math.sqrt(4*math.pi*Vol); Mkk = Ms/Vol**(1/6); w0 = W0 if W0 else m32*Vol/(math.sqrt(gs_m/(8*math.pi))*2.435e18)
+    return dict(W0_window=w0, M_KK=Mkk, light_window=L['IN'] if (0.1 <= w0 <= 100 and m32 <= Mkk) else L['OUT'])
+def u9win_control():   # the old fold point (Vol 1.92e4, g_s 1.1547) must give the old edges within 2%
+    MP = 2.435e18; lo = math.sqrt(1.1547/(8*math.pi))*0.1*MP/1.92e4; Mkk = u9win(1e13, 1.92e4, 1.0, 1.1547)['M_KK']
+    return dict(lo=lo, M_KK=Mkk, ok=abs(lo/2.72e12 - 1) < 0.02 and abs(Mkk/9.93e14 - 1) < 0.02)
 def u11(T_rh):
     x = [math.log(a) for a, _ in pts11]; y = [math.log(b) for _, b in pts11]
     return dict(Br_min=math.exp(float(np.interp(math.log(T_rh), x, y))) if x[0] <= math.log(T_rh) <= x[-1] else float('nan'))
@@ -678,7 +683,7 @@ rows = [
  ('U7 visible cycle', 'rt_ratio = 1.33e16·√(sigma_rt)/m_vol', 'DECOUPLED'),
  ('U8 two couplings', E('U8', ['tau_y', 'Vol'], ['gs_fibre', 'gs_hold'], lambda tau_y, Vol: dict(gs_fibre=1/tau_y, gs_hold=math.sqrt(0.365381/(math.log(Vol) - 7/3)))), 'OPEN'),
  ('U9 gravitino', 'W0 = m32·Vol/(C_K·M_P)', 'CONDITIONAL'),
- ('U9w window', E('U9w', ['m32'], ['light_window'], u9win), 'CONDITIONAL'),
+ ('U9w window', E('U9w', ['m32', 'Vol', 'W0', 'gs_m'], ['W0_window', 'M_KK', 'light_window'], u9win), 'CONDITIONAL'),
  ('U10a modulus mass ratio', 'mu = 0.348·m32/√(Vol)/H_INF', 'CONDITIONAL'),
  ('U10b modulus decay rate', 'Gphi = 2·mu³·(H_INF/M_P)²/(48π)', 'CONDITIONAL'),
  ('U10c release residual', E('U10c', ['delta', 'mu'], ['r_mod'], lambda delta, mu: dict(r_mod=rz['r_of'](delta, mu))), 'CONDITIONAL'),
