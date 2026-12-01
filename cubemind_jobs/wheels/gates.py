@@ -105,4 +105,5 @@ LOCK_OLD = {'U22': 'C45 (PREREG 62f3421a, log)', 'U13w': 'C47 (PREREG d83f3477, 
 LEGACY = {u: 'exploratory origin (' + c + ', no prereg); scored since the C162/C281 rules' for u, c in (('U12h', 'C57/C63'), ('U12t', 'E-rule era'), ('U13', 'E-rule era'), ('U13w0', 'C47 era'),
           ('U16', 'E-rule era'), ('U18', 'D1627/D1636'), ('U19', 'C55'), ('U20', 'C158'), ('U23', 'C49'), ('U26', 'C56'), ('U27', 'C58'), ('U29', 'C71'), ('U30', 'C79'), ('U31', 'C93/C95'),
           ('U32', 'C96'), ('U33', 'C97'), ('U34', 'C98'), ('U35', 'C99'), ('U38', 'C107'), ('U45', 'C116'), ('U47', 'C118'), ('U61', 'C189'), ('U62', 'C189'))}
-for _u, _c in LOCK_OLD.items(): LOCK.setdefault(_u, _c)
+for _u, _c in LOCK_OLD.items():
+    if not LOCK.get(_u): LOCK[_u] = _c
