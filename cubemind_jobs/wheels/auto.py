@@ -126,6 +126,7 @@ def turn():
             if l0 and l0 != light: ev.append(f'{c} light {k}: {l0} -> {light}')
         closed = sum(1 for v in after.values() if v[0] == 'CLOSED'); ev.append(f'{c}: {closed}/{len(after)} gates closed; containers not solid both ways: {off.get(c) or "none"}')
     stamp = time.strftime('%Y-%m-%d %H:%M')
+    if _PAR_ERR: ev.extend(_PAR_ERR); _PAR_ERR.clear()   # C204 (referee R5): failures reach the turn log and the commit message
     open(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), 'a').write(f'\n## AUTO turn {stamp}\n' + '\n'.join('- ' + e for e in ev) + '\n')
     for f in glob.glob(os.path.join(HERE, '*.py')) + [os.path.join(HERE, x) for x in ('wheel_config.json', 'data_registry.json', 'goalposts.json')] + glob.glob(os.path.join(HERE, 'gates_quiver_*.json')) + glob.glob(os.path.join(HERE, 'gapmap_quiver_*.json')):
         if '_pre_' not in f and os.path.basename(f) not in set(json.load(open(os.path.join(HERE, 'wheel_config.json'))).get('out_of_scope_files', [])): shutil.copy(f, W)
@@ -136,9 +137,8 @@ def turn():
     fails = [l for l in r.stdout.splitlines() if ' FAIL ' in l]
     ev.append('TEETH: all PASS' if not fails and r.returncode == 0 else 'TEETH FAIL (verdicts held until fixed): ' + ' | '.join(fails[:6]) + (r.stderr[-200:] if r.returncode else ''))
     open(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), 'a').write('- ' + ev[-1] + '\n'); shutil.copy(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), os.path.join(W, 'cloud_runs')); shutil.copy(os.path.join(HERE, 'cloud_runs', 'TEETH.json'), os.path.join(W, 'cloud_runs'))
-    if _PAR_ERR: ev.extend(_PAR_ERR); _PAR_ERR.clear()
     ev.append('timing ' + ' '.join(f'{k} {v:.0f}s' for k, v in tm.items()) + f' | total {time.time() - T0:.0f}s')
-    msg = f'AUTO turn {stamp}: ' + '; '.join(e for e in ev if 'gates closed' in e) + '\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_014Gbsth7Kn7cRs6vXUNydr4'
+    msg = f'AUTO turn {stamp}: ' + '; '.join(e for e in ev if 'gates closed' in e or 'FAILED' in e) + '\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_014Gbsth7Kn7cRs6vXUNydr4'
     subprocess.run(['git', 'add', '-A', 'cubemind_jobs/wheels', 'theory', 'field_tests/rules'], cwd=REPO); subprocess.run(['git', 'commit', '-qm', msg], cwd=REPO)
     subprocess.run(['git', 'push', '-q', 'origin', 'cloud-C58-C60'], cwd=REPO)
     print(f'AUTO turn {stamp}', *ev, sep='\n  ', flush=True)

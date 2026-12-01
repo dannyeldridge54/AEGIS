@@ -462,7 +462,7 @@ def u56(Vol, alphaEM_inv_MZ=0.0, dD_e=1.0, dD_a=1.0, LamD_ratio=1.0, dD_p=1.0, k
                leak_allowed=1.0 if mpD < 939.565 else 0.0)
     if alphaEM_inv_MZ: out['light_alpha_MZ'] = L['IN'] if abs(alphaEM_inv_MZ/127.95 - 1) <= 0.01 else (L['EDGE'] if abs(alphaEM_inv_MZ/127.95 - 1) <= 0.03 else L['OUT'])
     return out
-def u57(dD_e=1.0, dD_a=1.0, dD_p=1.0, dD_h=0.0, knob_mgD=0.0):
+def u57(dD_e=1.0, dD_a=1.0, dD_p=1.0, dD_h=0.0, knob_mgD=0.0, xi_D=0.0):
     """C180: dark-atom transport sigma/m (Cline-Liu-Moore-Xue fit) vs dwarf cores (30 km/s) and clusters (1000 km/s)."""
     import darkmirror as DM_
     D = dict(d_e=dD_e, d_a=dD_a, d_p=dD_p); a = DM_.sidm(D=D, v_kms=30); b = DM_.sidm(D=D, v_kms=1000)
@@ -470,7 +470,7 @@ def u57(dD_e=1.0, dD_a=1.0, dD_p=1.0, dD_h=0.0, knob_mgD=0.0):
     clus = L['IN'] if b['sig_m'] < 0.5 else (L['EDGE'] if b['sig_m'] < 1 else L['OUT'])
     out = dict(sidm_dwarf=a['sig_m'], sidm_cluster=b['sig_m'], dark_R=a['R'], dark_H_GeV=a['mH_GeV'], light_cores=core, light_cluster=clus)
     if dD_h:   # C180 D1: leftover dark ions add Coulomb scattering (exploratory light, not the locked score)
-        X = DM_.ionization_at(dD_h, dD_e, dD_a, dD_p)   # C181: table on the mirror line, direct solve off it
+        X = DM_.ionization_at(dD_h, dD_e, dD_a, dD_p, xi=xi_D if xi_D else None)   # C181 table / C204: the field's own xi_D when it is set
         # C199 (referee R3): a massive dark photon is handled with the Tulin-Yu-Zurek classical/Born transport forms (yukawa_sigma_m), not a Coulomb log
         s30 = (1-X)**2*a['sig_m'] + X**2*DM_.yukawa_sigma_m(dD_a, dD_p, 30, knob_mgD); s1k = (1-X)**2*b['sig_m'] + X**2*DM_.yukawa_sigma_m(dD_a, dD_p, 1000, knob_mgD)
         amax = 6.2e-29*a['mH_GeV']**2; ratio = (dD_a/137.035999)/amax   # C182: collective plasma-instability wall (2411.11958, weaker form)
@@ -627,7 +627,7 @@ rows = [
  ('U54 direct searches and bounds', E('U54', ['mnu1_pred_eV', 'm32', 'Vol', 'seq_power', 'ps_restored'], ['m_bb_lo_eV', 'm_bb_hi_eV', 'soft_scale_GeV', 'light_0vbb', 'light_LHC_wino', 'light_nHz_GW'], u54), 'OPEN'),
  ('U55 flavour knobs', E('U55', ['Vol', 'knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton'], ['light_knob_up', 'light_knob_down', 'light_knob_lepton'], u55), 'OPEN'),
  ('U56 everyday nucleons and their dark twins', E('U56', ['Vol', 'alphaEM_inv_MZ', 'dD_e', 'dD_a', 'LamD_ratio', 'dD_p', 'knob_q_up', 'knob_q_down'], ['dnp_MeV', 'dnpD_MeV', 'dark_neutron_fraction', 'm_pD_MeV', 'alphaEM_inv_MZ', 'leak_allowed', 'dark_neutron_lifetime_s', 'dark_proton_stable', 'light_np', 'light_alpha_MZ'], u56), 'OPEN'),
- ('U57 dark atoms vs galaxy cores and clusters', E('U57', ['dD_e', 'dD_a', 'dD_p', 'dD_h', 'knob_mgD'], ['sidm_dwarf', 'sidm_cluster', 'dark_R', 'dark_H_GeV', 'dark_ionized', 'sidm_dwarf_ions', 'sidm_cluster_ions', 'plasma_orders', 'plasma_freq_eV', 'light_cores', 'light_cluster', 'light_cores_ions', 'light_plasma'], u57), 'OPEN'),
+ ('U57 dark atoms vs galaxy cores and clusters', E('U57', ['dD_e', 'dD_a', 'dD_p', 'dD_h', 'knob_mgD', 'xi_D'], ['sidm_dwarf', 'sidm_cluster', 'dark_R', 'dark_H_GeV', 'dark_ionized', 'sidm_dwarf_ions', 'sidm_cluster_ions', 'plasma_orders', 'plasma_freq_eV', 'light_cores', 'light_cluster', 'light_cores_ions', 'light_plasma'], u57), 'OPEN'),
  ('U53 weak mixing at the dP point', E('U53', ['sin2w_pred', 'a23_split', 'hyperD7_dev'], ['sin2w_dev', 'light_sin2w', 'light_a2_a3_meet', 'light_hypercharge_D7'], u53), 'OPEN'),
  ('U42 fermion wheel', E('U42', ['fermion_model', 'Vol', 'knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd', 'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'nu_m2_knob', 'nu_m3_knob', 'knob_nuCP'], ['chi2_f', 'k_f', 'delta_CP_nu', 'light_nu_CP', 'light_fcontrol', 'light_up_masses', 'light_down_masses', 'light_lepton_masses', 'light_b_tau', 'light_CKM', 'light_nu_split', 'light_PMNS'], u42), 'OPEN'),
  ('U41 quiver flavour, axion DM, leptogenesis', E('U41', ['M_s_in', 'H_INF', 'theta_a', 'T_rh', 'M_PS', 'quiver_flavour_corr', 'knob_M1'], ['theta_needed', 'Omega_axion', 'beta_iso', 'light_flavour_hierarchy', 'light_nu_ordering', 'light_axion_DM', 'light_leptogenesis'], u41), 'CONDITIONAL'),

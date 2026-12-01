@@ -12,7 +12,7 @@ def control():
 @functools.lru_cache(maxsize=64)
 def _dark(r):
     import darkmirror as DM
-    D = DM.dilations(r); xi = DM.dark_radiation(r, DM.branching_max(r, 0.3))['xi_today']
+    D = DM.dilations(r); xi = DM.dark_radiation(r, DM.branching_max(r, DM._dN_allow()))['xi_today']
     aD = D['d_a']/137.035999; meD = D['d_e']*0.51099895e-3; mpD = D['d_p']*0.93827209; mu = meD*mpD/(meD + mpD); B = 0.5*aD*aD*mu
     return dict(dark_weak_dec=DM.dark_radiation(r)['T_dec_GeV'], dark_QCD=D['Lambda_dark'], dark_recomb=B/40.0/xi)
 def breaks(d, der=None):

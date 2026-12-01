@@ -1666,8 +1666,7 @@
   "knob_ckmd": 1.139,
   "knob_pmns12": 0.3036,
   "knob_pmns13": 0.02195,
-  "knob_pmns23": 0.561,
-  "knob_cpAD": 0.9
+  "knob_pmns23": 0.561
  },
  "alternatives": {
   "baryon_asymmetry": [

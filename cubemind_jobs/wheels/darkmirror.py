@@ -153,6 +153,9 @@ def ionization_control():
 
 # ---- C181 speed: X_e(r) table on the mirror line (all dark constants are functions of r), stored on disk ----
 _XTAB = None
+def _dN_allow():   # C204 (referee R1): the extra-radiation allowance comes from the registry N_eff at 2 sigma, not a hard-coded 0.3
+    import json, os
+    R = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data_registry.json'))); return R['N_eff'][0] + 2*R['N_eff'][1] - 3.044
 def _xtab():
     global _XTAB
     if _XTAB is not None: return _XTAB
@@ -163,24 +166,26 @@ def _xtab():
     except Exception: pass
     lr = np.linspace(0, 9, 361); X = []
     for l in lr:
-        r = 10**l; D = dilations(r); xi = dark_radiation(r, branching_max(r, 0.3))['xi_today']
+        r = 10**l; D = dilations(r); xi = dark_radiation(r, branching_max(r, _dN_allow()))['xi_today']
         X.append(residual_ionization(D['d_e'], D['d_a'], D['d_p'], float('%.3g' % xi)))
     _XTAB = (lr, np.log(np.array(X)))
     try: os.makedirs(os.path.dirname(fn), exist_ok=True); pickle.dump(_XTAB, open(fn + '.tmp', 'wb')); os.replace(fn + '.tmp', fn)
     except Exception: pass
     return _XTAB
-def ionization_at(r, d_e, d_a, d_p):
+def ionization_at(r, d_e, d_a, d_p, xi=None):
     """X_e for the field: table lookup when the dark constants are the mirror line's, a direct solve otherwise."""
     import math, numpy as np
+    if xi is not None:   # C204: the field's own dark temperature (from the fitted split) - a direct solve
+        return residual_ionization(d_e, d_a, d_p, float('%.3g' % max(xi, 1e-6)))
     D = dilations(r)
     if 1 <= r <= 1e9 and all(abs(a/b - 1) < 1e-6 for a, b in ((d_e, D['d_e']), (d_a, D['d_a']), (d_p, D['d_p']))):
         lr, lX = _xtab(); return float(math.exp(np.interp(math.log10(r), lr, lX)))
-    xi = dark_radiation(r, branching_max(r, 0.3))['xi_today']; return residual_ionization(d_e, d_a, d_p, float('%.3g' % xi))   # C189: 3 significant figures (round(.,3) zeroed small xi)
+    xi = dark_radiation(r, branching_max(r, _dN_allow()))['xi_today']; return residual_ionization(d_e, d_a, d_p, float('%.3g' % xi))   # C189: 3 significant figures (round(.,3) zeroed small xi)
 def ionization_table_control():   # table vs direct solve at off-grid points
     import numpy as np
     errs = []
     for r in (3.7e2, 4.6e4, 6.68e5, 4.89e7):
-        D = dilations(r); xi = dark_radiation(r, branching_max(r, 0.3))['xi_today']
+        D = dilations(r); xi = dark_radiation(r, branching_max(r, _dN_allow()))['xi_today']
         a = ionization_at(r, D['d_e'], D['d_a'], D['d_p']); b = residual_ionization.__wrapped__(D['d_e'], D['d_a'], D['d_p'], float('%.3g' % xi)); errs.append(abs(a/b - 1))
     return dict(max_rel_err=max(errs), ok=max(errs) < 0.02)
 

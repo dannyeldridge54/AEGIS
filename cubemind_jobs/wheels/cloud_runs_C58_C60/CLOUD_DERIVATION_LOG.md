@@ -2143,3 +2143,24 @@ What checked out:
   - **One-host walls (5):** U39 r_tensor (EDGE), U42 ν CP (EDGE), U57 cores and cores_ions (OUT; C201 structural), U63 axion dark energy (EDGE; phantom roll).
   - **No knob-fixable wall is left on the one-host.** What remains is the inflation tensor ratio, the ν CP phase, cores (needs a non-minimal dark sector), and the phantom crossing (needs a second field or a coupling).
   - **Mirror adds:** U29 (theory), U36 asymmetry (AD phase), U40 ν scale, and the derived flavour set (U42 CKM/PMNS/ν split, G48).
+
+## C204 — referee 2 (C197–C203) fixes
+
+Second independent referee read C197–C203. CONFIRMED items fixed:
+- **R1 hard-coded allowance.** darkmirror/breaks used ΔN_eff ≤ 0.3. They now read the registry (N_eff + 2σ − 3.044 = 0.086), the same allowance sound.py uses.
+- **R2/R3 C201 numbers.** The ion-budget script is now committed (`c201_ion_budget.py`). Corrected numbers on the mirror (r = 6009):
+  - At the registry allowance: X = 0.47, F = X/X_max = 519 (C201 as logged).
+  - At the fitted split (knob_branch 6.3e-5 → ξ = 0.107): X = 0.15, F = **169**. U57 now uses the fitted ξ (xi_D input).
+  - α_D scan with the solver: ×2 → F 86, ×5 → F 6, ×10 → F 0.77. The threshold is **≈ ×9**, not ×23 as C201 said.
+  - The cores wall stands: it is structural at the theory's α_D.
+- **R4 C202 stale numbers.** The m_stop that crosses the U38 test depends on the state (1.2e9–1.6e9 GeV across fits); the mirror Q/M is 5.7e-5. U38 is still a TeV test.
+- **R5** (the half-done R7 from referee 1): the _par errors now reach the AUTO log and the commit message ('FAILED' lines).
+- **R6 cpAD.** 0.9 was a prior, not data. It is removed from knob_start. The C200 addendum's "cpAD fitted" and C203's "AD explains the asymmetry" should read: **AD is feasible with a free O(1) CP phase**; the phase is not predicted.
+- **R7 U63 double count.** U63 has two lights and was counted as two independent walls in C198–C200. Each not-IN count in those entries is one too high (the 'alternatives' rule from C203 already fixes this going forward).
+
+PLAUSIBLE items, noted rather than changed:
+- The Davidson–Ibarra bound is marginal on the one-host (M1 6.3e8 vs 4e8–2e9). Resonant or non-thermal leptogenesis evades it; AD is the carrier anyway.
+- C194 D1 is a prediction (axion c 17–19; non-phantom needs 56–78), not a fit.
+- The U42 knob IN at the data starts is a fit, not a prediction.
+- C196 numbers drift with the state (W0 10.76–14.14 across fits). Treat them as ranges.
+- There is no check yet that the alternatives names exist. To do: a teeth check.
