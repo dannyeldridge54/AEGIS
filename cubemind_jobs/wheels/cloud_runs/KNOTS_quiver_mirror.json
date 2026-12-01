@@ -165,7 +165,7 @@
   "target": null,
   "band": [
    8.077447556685184,
-   9.718688847441697
+   9.606978799993307
   ],
   "ties": [
    "U36:matter_asymmetry",
@@ -180,11 +180,11 @@
   "target": null,
   "band": [
    0.1042797570689076,
-   0.1389621931453583
+   0.14239969314535827
   ],
   "ties": [
-   "U36:matter_asymmetry",
-   "U40:nu_osc_scale"
+   "U40:nu_osc_scale",
+   "U45:LVS_closure"
   ],
   "role": "?",
   "what": "chosen/assumed dial g_s: the band the whole field allows",
@@ -222,7 +222,7 @@
   "kind": "compass",
   "target": null,
   "band": [
-   2.202590146097223e-09,
+   2.233523713477374e-09,
    1.0
   ],
   "ties": [
