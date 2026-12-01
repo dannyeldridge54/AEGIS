@@ -91,7 +91,7 @@ def build(cand):
             if os.path.isfile(p + '.py'): return p + '.py'
             if os.path.isfile(os.path.join(p, '__init__.py')): return os.path.join(p, '__init__.py')
         return None
-    IMP = re.compile(r"(?:^|;)\s*(?:from\s+([\w.]+)\s+import\s+([\w, ]+)|import\s+([\w.]+))|__import__\('([\w.]+)'\)|open\(os\.path\.join\(R, '([\w.]+)'\)", re.M)
+    IMP = re.compile(r"(?:^|;)\s*(?:from\s+([\w.]+)\s+import\s+([\w, ]+)|import\s+([\w.]+))|__import__\('([\w.]+)'\)|open\((?:os\.path\.join\(\w+, *)?'([\w./]+\.py)'", re.M)
     graph = {}; frontier = [os.path.join(HERE, 'live_board.py'), os.path.join(HERE, 'field.py')] + [resolve(m) for m in list(inv['modules'])]; gp = 0
     while frontier:
         gp += 1; nxt = []
@@ -105,7 +105,10 @@ def build(cand):
                 if frm: cands = [frm] + [frm + '.' + x.split()[0] for x in names.split(',') if x.strip()]
                 elif imp: cands = [imp]
                 elif dyn: cands = [dyn]
-                elif rfile: p_ = os.path.join(REPO, 'tools', 'rings', rfile); cands = []; deps.add(p_) if os.path.exists(p_) else None
+                elif rfile:
+                    for b_ in (os.path.dirname(f), REPO, HERE, os.path.join(REPO, 'tools', 'rings')):
+                        p_ = os.path.normpath(os.path.join(b_, rfile))
+                        if os.path.isfile(p_): deps.add(p_); break
                 for c_ in cands:
                     r_ = resolve(c_)
                     if r_ and r_ != f: deps.add(r_)
@@ -146,6 +149,37 @@ def build(cand):
     inv['lights'] = {k: dict(rest=v, fitted=Lf.get(k, 'n/a' if k in na else ('dedupe' if k in dd else None)), na=k in na, dedupe=dd.get(k), kind=GTB.kind_of(k)[0], held_by=GTB.kind_of(k)[1],
                              retired=k.split(':')[0] in CFG.get('retired_units', {}), reference=k.startswith('U65')) for k, v in L.items()}
     inv['score_fitted'] = sc; inv['fitted_state_size'] = len(st)
+    import sectors as SEC
+    for k, x in inv['lights'].items(): x['sector'] = SEC.sector_of(k)
+    inv['sectors'] = {s: dict(name=nm, lights=sorted(k for k, x in inv['lights'].items() if x['sector'] == s),
+                              not_in=sorted(k for k, x in inv['lights'].items() if x['sector'] == s and x['fitted'] not in ('IN', 'n/a', 'dedupe', None)),
+                              knob_held=sorted(k for k, x in inv['lights'].items() if x['sector'] == s and x['held_by'] and x['rest'] != 'IN' and x['fitted'] == 'IN'),
+                              na=sorted(k for k, x in inv['lights'].items() if x['sector'] == s and x['na'])) for s, nm in SEC.SECTORS.items()}
+    # ---- unit dependency graph (producer -> consumer via a shared name) and per-unit cost (one uncached call at the fitted dials)
+    import time as _t
+    over, force = LG.setting(st); g2, d2, *_ = FD.wire(cand, over=over); d2.update(force or {})
+    B2 = g2['B']; B2.values = dict(getattr(B2, '_values0', B2.values)); B2.set(**d2); cwd = os.getcwd(); os.chdir(REPO)
+    try: sp = B2.spin(); vals = sp['values']
+    finally: os.chdir(cwd)
+    prod = {}
+    for u, x in inv['units'].items():
+        for o_ in x['outputs']: prod.setdefault(o_, u)
+    inv['edges'] = sorted({(prod[i], u, i) for u, x in inv['units'].items() for i in x['inputs'] if i in prod and prod[i] != u})
+    os.chdir(REPO)
+    try:
+        for n_ in B2.order:
+            w = B2.wheels[n_]; u = n_.split()[0]; fn = getattr(w, 'fn', None)
+            if fn is None: continue
+            if getattr(fn, '__name__', '') == 'run' and fn.__defaults__ and len(fn.__defaults__) >= 3: fn = fn.__defaults__[2]
+            ins = inv['units'][u]['inputs']
+            if not all(i in vals for i in ins): inv['units'][u]['seconds'] = None; continue
+            t0 = _t.perf_counter()
+            try: fn(**{i: vals[i] for i in ins}); inv['units'][u]['seconds'] = round(_t.perf_counter() - t0, 5)
+            except Exception as e: inv['units'][u]['seconds'] = 'ERR ' + type(e).__name__
+    finally: os.chdir(cwd)
+    # ---- documents and the geometry library (UFE content kept outside the board)
+    inv['documents'] = sorted(os.path.relpath(p, REPO) for p in glob.glob(os.path.join(HERE, '*.md')) + glob.glob(os.path.join(REPO, 'papers', '*.md'))[:400] + glob.glob(os.path.join(REPO, 'theory', 'pending_docs', '*.md')))
+    rc = os.path.join(HERE, 'cloud_runs', 'ring_cache'); inv['geometry_library'] = dict(ring_cache_files=len(os.listdir(rc)) if os.path.isdir(rc) else 0)
     # ---- loose ends (what the null check must drive to zero or explain)
     lo = inv['loose'] = {}
     lo['unproduced_inputs'] = sorted({f'{u}:{i}' for u, x in inv['units'].items() for i in x['inputs'] if i not in produced})
@@ -162,6 +196,8 @@ def build(cand):
     lo['lights_held_by_knobs'] = sorted(k for k, x in inv['lights'].items() if x['held_by'] and x['rest'] != 'IN' and x['fitted'] == 'IN')
     lo['lights_unclassified_kind'] = sorted(k for k, x in inv['lights'].items() if x['kind'] == 'unclassified' and x['rest'] != 'IN' and not x['na'])
     lo['lights_not_scored_fitted'] = sorted(k for k, x in inv['lights'].items() if x['fitted'] is None)
+    lo['lights_no_sector'] = sorted(k for k, x in inv['lights'].items() if not x['sector'])
+    lo['unit_errors_at_fit'] = sorted(f"{u}:{x.get('seconds')}" for u, x in inv['units'].items() if str(x.get('seconds', '')).startswith('ERR'))
     lo['units_unspun'] = sorted(n.split()[0] for n in B.order if B.wheels[n] is not None and n.split()[0] not in {k.split(':')[0] for k in L} and inv['units'][n.split()[0]]['lights'])
     return inv
 
@@ -171,6 +207,10 @@ def summary(inv, cand):
              f"units {S('units')} | lights {sum(len(x['lights']) for x in inv['units'].values())} | dials {S('dials')} (knobs {sum(x['knob'] for x in inv['dials'].values())}) | field strings {S('strings')} | data {S('data')} | helper modules {S('modules')} | controls {S('controls')} | preregs {S('preregs')} | goalposts {S('goalposts')} | candidates {S('candidates')} | engine tools {S('engine')}",
              f"reference passes until null: {[p['new'] for p in inv['passes']]} | fitted score {inv.get('score_fitted')} (state of {inv.get('fitted_state_size')} dials)", '', '## Loose ends']
     for k, v in lo.items(): lines.append(f'- **{k}** ({len(v)}): ' + ', '.join(map(str, v[:80])) + (' ...' if len(v) > 80 else ''))
+    lines += ['', '## Sectors (centre outward)']
+    for s, x in inv['sectors'].items(): lines.append(f"- **{s} {x['name']}**: {len(x['lights'])} lights; not IN at the fit {x['not_in'] or '-'}; held only by knobs {len(x['knob_held'])} {x['knob_held'] or ''}; n/a {len(x['na'])}")
+    tm = sorted(((x.get('seconds') or 0, u) for u, x in inv['units'].items() if isinstance(x.get('seconds'), float)), reverse=True)
+    lines += ['', f"## Cost: one uncached spin of every unit = {sum(s for s, _ in tm):.2f} s; slowest: " + ', '.join(f'{u} {s:.3f}s' for s, u in tm[:12]), f"dependency edges: {len(inv['edges'])}; documents {len(inv['documents'])}; ring cache {inv['geometry_library']}"]
     lines += ['', '## Units by epoch']
     for e in sorted({x['epoch'] for x in inv['units'].values()}, key=lambda z: (z is None, z)):
         us = [u for u, x in inv['units'].items() if x['epoch'] == e]; lines.append(f'- epoch {e}: ' + ', '.join(f"{u}({'/'.join(set(x['lit'].values())) or '-'})" for u, x in inv['units'].items() if x['epoch'] == e))
