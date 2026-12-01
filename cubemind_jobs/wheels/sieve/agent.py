@@ -40,7 +40,9 @@ def _cross_match(e):
     """P6: compare the pasted equation's shape with every UFE expression shape (lead candidate)"""
     from sieve import equation_system as EQ, exprtree as XT
     D = _dissect('quiver_onehost_lbu'); side = e['rhs'] if e['rhs'] is not None else e['lhs']
-    sig = XT.signature(XT.from_sympy(side, {}, 6)); hits = [k for k, s in D['signatures'].items() if s == sig]
+    sig = XT.signature(XT.from_sympy(side, {}, 6))
+    if sig.count('(') < 2: return []   # a bare call or a single operation matches everything: not a pattern
+    hits = [k for k, s in D['signatures'].items() if s == sig]
     return hits[:12]
 
 def fit(req):
