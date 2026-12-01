@@ -14,3 +14,9 @@ If both fail: reported as such; the hypothesis needs a different energy rule (Da
  R3a poles by the SIGN of the electric charge, same energy: up (+2/3) at the + pole (T+), down (-1/3) and lepton (-1) at the - pole (T-). Two free scales -> the test is q_down = q_lepton.
  R3b poles by sign, energy proportional to |Q|: up at T+; down (1/3) and lepton (1) at T- -> the test is q_lepton = 3 q_down.
  Same scoring (inside every window PASS, within 2 half-widths EDGE, else FAIL). Also reported: which pole comes out COLDER (larger q = more suppression = colder).
+
+## Addendum 2 (2026-11-30; Danny: the family dependence is the scaling, part of the stepping) — R4 locked before computing
+ R4 each family is one STEP further out, equal steps: ln(m_f / m_3) = -n_f E_s / T with n = 1 (middle), 2 (lightest); one step energy per sector (3 free).
+    Test: in every sector ln(m1/m3) = 2 ln(m2/m3).
+ R4+poles: R4 with the R3a poles - down and lepton share one step energy (2 free). Test: the above AND equal steps for down and lepton.
+ Data: the measured containers (lightest: q windows; middle: eps windows), one-host and mirror. Same PASS/EDGE/FAIL scoring in window half-widths (in log space).
