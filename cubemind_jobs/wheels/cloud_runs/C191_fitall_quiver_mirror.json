@@ -3,7 +3,7 @@
  "history": [
   {
    "step": "rest",
-   "score": 340,
+   "score": 356,
    "not_in": [
     "U22:hidden_EFT",
     "U29:breaking_during_inflation",
@@ -30,17 +30,18 @@
     "U57:cores_ions",
     "U57:plasma",
     "U58:drift",
+    "U59:coupled",
     "U60:moduli_axionDR",
     "U60:moduli_split",
     "U61:IGMF",
     "U62:desi_dark_energy",
     "U63:scalar_axion",
-    "U63:scalar_dilaton"
+    "U63:scalar_dark_energy"
    ]
   },
   {
    "step": "all centres",
-   "score": 216,
+   "score": 224,
    "not_in": [
     "U29:breaking_during_inflation",
     "U36:matter_asymmetry",
@@ -59,7 +60,9 @@
     "U55:knob_up",
     "U57:cores",
     "U57:cores_ions",
-    "U63:scalar_dilaton"
+    "U60:moduli_last",
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy"
    ]
   },
   {
@@ -79,9 +82,12 @@
     "knob_pmns12",
     "knob_q_down",
     "knob_q_up",
-    "knob_w0"
+    "knob_w0",
+    "knob_wa",
+    "knob_zD",
+    "knob_zGM"
    ],
-   "score": 152,
+   "score": 160,
    "not_in": [
     "U29:breaking_during_inflation",
     "U36:matter_asymmetry",
@@ -96,7 +102,9 @@
     "U42:nu_split",
     "U57:cores",
     "U57:cores_ions",
-    "U63:scalar_dilaton"
+    "U60:moduli_last",
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy"
    ],
    "closed": [
     "U42:down_masses",
@@ -119,9 +127,12 @@
     "knob_mgD",
     "knob_pmns12",
     "knob_q_up",
-    "knob_w0"
+    "knob_w0",
+    "knob_wa",
+    "knob_zD",
+    "knob_zGM"
    ],
-   "score": 152,
+   "score": 160,
    "not_in": [
     "U29:breaking_during_inflation",
     "U36:matter_asymmetry",
@@ -136,7 +147,9 @@
     "U42:nu_split",
     "U57:cores",
     "U57:cores_ions",
-    "U63:scalar_dilaton"
+    "U60:moduli_last",
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy"
    ],
    "closed": []
   }
@@ -155,7 +168,9 @@
   "U42:nu_split": "OUT",
   "U57:cores": "OUT",
   "U57:cores_ions": "OUT",
-  "U63:scalar_dilaton": "OUT"
+  "U60:moduli_last": "OUT",
+  "U63:scalar_axion": "EDGE",
+  "U63:scalar_dark_energy": "EDGE"
  },
  "kinds": {
   "U29:breaking_during_inflation": "theory - PS breaking during inflation rests on the assumption dial c_H",
@@ -171,10 +186,12 @@
   "U42:nu_split": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
   "U57:cores": "dial - dark_mismatch window (+ G65)",
   "U57:cores_ions": "dial - dark_mismatch window (+ G65)",
-  "U63:scalar_dilaton": "law - a modulus-like dark energy is excluded by MICROSCOPE (needs zeta ~ 1e-6)"
+  "U60:moduli_last": "derivation - Giudice-Masiero z and the dark coupling (G63/G27)",
+  "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist",
+  "U63:scalar_dark_energy": "dial - rolling dark energy as an axion (C194)"
  },
  "state": {
-  "dark_mismatch": 0.000719518364983009,
+  "dark_mismatch": 0.00035155046387594206,
   "knob_B": 8.407983619561982e-13,
   "knob_EWSB": 1e-06,
   "knob_Li7": 3.9999927262256856,
@@ -197,7 +214,7 @@
   "knob_eps_lepton": 0.058870684917557696,
   "knob_eps_up": 0.003681258917329358,
   "knob_hid": 0.022591776068949743,
-  "knob_mgD": 4.853964692520137e-08,
+  "knob_mgD": 3.422144821994463e-08,
   "knob_n_dark": 0.005202486207364301,
   "knob_nuCP": 18.947295321496416,
   "knob_pmns12": 0.47500000000000003,
@@ -207,8 +224,8 @@
   "knob_q_lepton": 0.736699947305961,
   "knob_q_up": 1.0584636234141995,
   "knob_tauY": 100.0,
-  "knob_w0": -0.8037500000000001,
-  "knob_wa": -0.75,
+  "knob_w0": -0.7942708333333335,
+  "knob_wa": -0.7916666666666667,
   "knob_zD": 0.009035116933931577,
   "knob_zGM": 6.412611272863112
  }

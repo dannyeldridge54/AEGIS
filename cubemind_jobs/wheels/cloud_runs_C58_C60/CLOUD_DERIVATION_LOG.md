@@ -2059,3 +2059,16 @@ What checked out:
 - gaptable's "unread" test is loose (any quoted key counts).
 - C179 quoted 5e-14 cm²/g at the derived r; the code gives 1.8e-12 at the field's actual r (2.49e7).
 - C193/C195/C196 were locked only 14–20 s before their results.
+- **C199 addendum: refit all** (after the referee fixes; Danny 21:58 "refit all"). Ruler table rebuilt, control 0.09σ.
+  - C180 atoms window with the uud dark proton: **2.78e3–7.32e3** (was 2.9e3–7.3e3); dark R = **17.8**.
+  - fit-all, not IN:
+
+| | rest | all centres | after breathing |
+|---|---|---|---|
+| mirror | 32 | 20 | **16** |
+| one-host | 36 | 10 | **8** |
+
+  - **One-host walls (8):** U38 radiative EWSB (EDGE), U39 r_tensor (EDGE), U41 leptogenesis (OUT, M1 empty), U42 ν CP (EDGE), U57 cores and cores_ions (OUT), U63 axion dark energy (EDGE: phantom roll, C199 R2).
+  - **Mirror adds:** U29 (theory), U36 matter asymmetry, U40 ν scale, U42 CKM/PMNS/ν split (flavour derivation), and **U60 moduli_last OUT** (new after R9).
+  - On the mirror, the modulus decays before the inflaton reheating once z > 10.6 (one-host z > 19.9). So the C186 split argument holds only for **4.1 ≤ z ≤ 10.6** on the mirror. The fitted point fell outside that range; the knob_zGM box needs an upper wall from U60 (next tick).
+  - Changes from the last count: +2 on the mirror and +1 on the one-host. They come from the honest fixes (U63 phantom EDGE, U60 can fail, U59 tighter allowance), not new physics failures.
