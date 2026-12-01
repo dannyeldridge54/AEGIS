@@ -2103,3 +2103,7 @@ What checked out:
 - The mirror's ckm/pmns/cpAD/MN stay whole-box. These are knobs breathed in the SAME ring, whose shared lens (U42 CKM/PMNS) only lights when all of them are near data, so each sees a flat box while the others sit at box-middles (a joint plateau).
 - Fix: knob_start for every flavour angle comes from the registry (ckm θ12/θ23/θ13/δ, pmns sin²θ12/θ13/θ23), plus cpAD 0.9. A whole-box history restarts at the data.
 - M_N2/M_N3 are left for now: they are candidate-specific.
+- **C185 metronome re-run after the C200 fix.**
+  - **Mirror now SETTLES:** swing amplitude 5.46 → 1.49 → 0.026, with nothing moving on swing 3.
+  - **One-host** is small and dying out: 0.68 → 0.75 → 0.19 → 0.12.
+  - **Correction to C185/tick 6:** the mirror's "steady tick that does not die out" (MN3, btau, W0, dark_mismatch trading) was largely caused by the inner-ring/outer-off bug. With outer rings held at their centres, the back-swing still moves the inner rings (swing 1: 8 containers), and then the stack settles into one consistent set.
