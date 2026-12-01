@@ -25,7 +25,9 @@ def compose(cand, skip=(), log=sys.stdout):
         s, r = _py(args, log); sheet['seconds'][mv] = round(s, 1); sheet['ok'][mv] = (r.returncode == 0)
         if mv == 'fitall':
             fn = os.path.join(HERE, 'cloud_runs', f'C191_fitall_{cand}.json')
-            if os.path.exists(fn): F = json.load(open(fn)); sheet['not_in'] = {k: v for k, v in F['final_not_in'].items() if not k.startswith('U65')}
+            if os.path.exists(fn):
+                F = json.load(open(fn)); sheet['not_in'] = {k: v for k, v in F['final_not_in'].items() if not k.startswith('U65')}
+                if any(k.startswith('CRASH') for k in sheet['not_in']): sheet['ok']['fitall'] = False; log.write('== composer: fit-all CRASHED - the score sheet is not valid; fix the crash and re-run\n')   # C238
         if mv == 'metronome':
             last = [l for l in r.stdout.splitlines() if 'amplitude' in l][-1:] ; sheet['metronome'] = last[0].strip() if last else ''
             sheet['settled'] = 'settled' in r.stdout or (bool(last) and 'amplitude 0.0000' in last[0])
