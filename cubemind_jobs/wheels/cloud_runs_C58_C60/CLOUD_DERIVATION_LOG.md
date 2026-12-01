@@ -2107,3 +2107,13 @@ What checked out:
   - **Mirror now SETTLES:** swing amplitude 5.46 → 1.49 → 0.026, with nothing moving on swing 3.
   - **One-host** is small and dying out: 0.68 → 0.75 → 0.19 → 0.12.
   - **Correction to C185/tick 6:** the mirror's "steady tick that does not die out" (MN3, btau, W0, dark_mismatch trading) was largely caused by the inner-ring/outer-off bug. With outer rings held at their centres, the back-swing still moves the inner rings (swing 1: 8 containers), and then the stack settles into one consistent set.
+
+## C201 — the dark-ion budget for cores (PREREG C201; 2026-11-30, overnight loop)
+- Mirror, p_D = 3/2 (uud): r = 6009, m_pD = 54.7 GeV. Control passes (our hydrogen X = 4.0e-5).
+- **Leftover ions X = 0.47.** The ion Coulomb σ/m at 30 km/s is 1.2e6 cm²/g, so cores need X ≤ 9.0e-4. **The ions must fall 519×.**
+- X_freeze is proportional to H/(n⟨σv⟩). The rate would have to rise 519×:
+  - α_D would have to be ~23× larger. It is fixed by the copy at 1.08 α.
+  - m_H,D is fixed by r.
+  - C = 1 is already the most efficient recombination.
+- **Verdict: WALL.** No field input moves that far. The p_D = 3/2 dark atoms give exactly the right core collisions (1 cm²/g), but the minimal mirror cannot neutralize itself enough.
+- What would: a non-minimal dark sector, for example an extra light dark charged species that soaks up the charge, or a dark force with a larger coupling. That is outside the copy, so **U57 cores is recorded as a structural wall of the exact mirror**.
