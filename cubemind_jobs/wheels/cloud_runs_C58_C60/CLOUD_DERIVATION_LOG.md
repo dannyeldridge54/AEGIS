@@ -2230,3 +2230,25 @@ Joint shrinkability, max Vol/τ^{3/2} with all listed cycles small at once (fold
 - The inflaton's n_s and the COBE normalisation at Vol 6.65e4. That is the next derivation (G50).
 
 Until those are derived, the mirror's r stays a fitted thread.
+
+## C208 — blow-up inflation on the mirror (lock PREREG_C208 + D1): the spectrum is right, the amplitude is 2000× too big
+
+`blowup.py` implements the Conlon–Quevedo potential (hep-th/0509012) with the host's χ_eff 72, g_s 0.12, the P² pair from C207 (λ 0.157), a = 2π.
+- **Control (D1).** n_s = 1 − 2/N reproduced to 1.5% (the locked 1% was too tight for a leading-order formula).
+- **Engine note.** The fast track's quiet spell since 00:13 is idle by design: it turns on code or data changes. It is not hung.
+
+At the mirror's own volume (Vol 6.65e4, set by unification) and W0 7.8–10:
+
+| quantity | result | needed | light |
+|---|---|---|---|
+| A_s (A 0.01–100, N* 45–60) | 2.4e-6 – 8.2e-6 | 2.1e-9 | **OUT** (×1100–3900) |
+| n_s (N* 55) | 0.964 | 0.9649 ± 0.0042 | IN |
+| r | 4–9e-11 | < 1.1e-7 (C206) | IN |
+
+- **Why it fails.** The inflaton's dependence on A is only logarithmic, so the prefactor can't fix it. A_s scales as W0²: COBE would need W0 ≈ 0.2 (the fit holds 7.8–10), or Vol ≈ 3.9e6 at A = 1, W0 10 (unification fixes 6.65e4).
+- **Verdict (G50).** Blow-up inflation gives the mirror the right tilt and a tiny r, but too much power by three orders of magnitude at the volume unification fixes.
+- **The mirror's inflation is now a three-way squeeze:**
+  - a high-scale inflaton breaks the LVS barrier (C206);
+  - the geometrically available low-scale one overshoots COBE;
+  - unless W0 ≲ 0.2, which conflicts with the N_eff and neutrino walls that pin W0.
+- **Wall.** G50, mirror inflation, is a structural wall. Its exits: a different inflaton sector, e.g. fibre inflation, which needs a K3 fibration on the host (not checked); or the inflaton energy shared by several cycles (a lower effective W0).
