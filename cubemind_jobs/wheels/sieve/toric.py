@@ -47,7 +47,8 @@ def analyse(w, d, flip=None, ntri=1, seed=0):
     for T in tris:
         X = T.get_cy(); ph = dict(chi=int(X.chi()))
         if flip is not None:
-            u = tuple(int(x) for x in rays[flip]); ui = idx.get(u); ph['flip_ray'] = u; ph['flip_index'] = ui
+            fl = (flip,) if isinstance(flip, int) else tuple(flip)   # toggleable (Danny 13:00): any set of flipped coordinates x_i -> -x_i
+            u = tuple(int(x) for x in np.sum([rays[i] for i in fl], axis=0)); ui = idx.get(u); ph['flip_ray'] = u; ph['flip_index'] = ui; ph['flip'] = list(fl)
             K = {tuple(sorted(k)): int(v) for k, v in X.intersection_numbers(in_basis=False).items()}
             c2 = X.second_chern_class(in_basis=False); pr = [i for i in range(1, len(pts)) if i in set(int(j) for j in X.prime_toric_divisors())] if hasattr(X, 'prime_toric_divisors') else list(range(1, len(pts)))
             cones = set()
@@ -72,12 +73,41 @@ def analyse(w, d, flip=None, ntri=1, seed=0):
             for c in fixed[4]:
                 A = np.array([pts[i] for i in c], float); m = np.linalg.solve(A, -np.ones(4))
                 if np.allclose(m, np.round(m)) and int(round(float(np.dot(np.round(m), u)))) % 2 == 0: corners.append(c)
+            o5chi = sum(-(kap(a, b, a) + kap(a, b, b)) for a, b in fixed[2])   # adjunction on X: chi(D_a D_b) = -D_a D_b (D_a + D_b)
             n3 += len(corners)
             ph.update(O7=[dict(ray=pts[i], index=i, chi=chi_D[i]) for i in chi_D], chi_O7=sum(chi_D.values()), O5=[dict(rays=[pts[i] for i in c], **o5[c]) for c in fixed[2]],
                       O3_cones=[[pts[i] for i in c] for c in fixed[3]], O3_corners=[[pts[i] for i in c] for c in corners], N_O3=n3,
-                      chi_fix=sum(chi_D.values()) + n3, O5_present=bool(fixed[2]))
+                      chi_fix=sum(chi_D.values()) + n3 + o5chi, chi_O5=o5chi, O5_present=any(kap(a, b, a) + kap(a, b, b) != 0 or any(kap(a, b, k) for k in range(1, len(pts))) for a, b in fixed[2]))
         out['phases'].append(ph)
     out['seconds'] = round(time.time() - t0, 1); C[key] = out; json.dump(C, open(CACHE, 'w'), indent=1, default=str); return out
+
+def deformation_split(w, d, flip):
+    """polynomial deformations under the flip: (odd = from invariant P, even = from anti-invariant P), and the allowed chi(Fix) range when h11- = 0
+    (non-polynomial deformations, h21 - poly, may sit on either side)"""
+    fl = (flip,) if isinstance(flip, int) else tuple(flip); par = lambda a: sum(a[i] for i in fl) % 2
+    mons = [a for a in itertools.product(*[range(d//x + 1) for x in w]) if sum(p*q for p, q in zip(a, w)) == d]
+    def aut(par0):
+        s = 0
+        for i, wi in enumerate(w):
+            for a in itertools.product(*[range(wi//x + 1) for x in w]):
+                if sum(p*q for p, q in zip(a, w)) == wi and par(a) == (1 if i in fl else 0) ^ par0: s += 1
+        return s - 1
+    P = [a for a in mons if par(a) == 0]; Q = [a for a in mons if par(a) == 1]
+    if len(P) < len(Q): P, Q = Q, P   # the invariant polynomial is the larger class (a smooth P needs enough monomials)
+    return dict(invariant_P=len(P), odd=len(P) - aut(0), even=len(mons) - len(P) - (len(mons) - len(P) and 0))
+
+def scan(w, d, ntri=10, seed=309):
+    """every inequivalent sign flip of P(w)[d] (s ~ s * (-1)^w), its fixed set in each phase: the toggles of the orientifold"""
+    seen, out = set(), []
+    lam = tuple(1 if x % 2 else 0 for x in w)
+    for s in itertools.product((0, 1), repeat=len(w)):
+        if not any(s): continue
+        e = tuple(sorted([s, tuple(a ^ b for a, b in zip(s, lam))]))
+        if e in seen or not any(e[0]) or not any(e[1]): continue
+        seen.add(e); fl = tuple(i for i, v in enumerate(s) if v)
+        o = analyse(w, d, flip=fl, ntri=ntri, seed=seed)
+        out.append(dict(flip=[f'x{i+1}' for i in fl], phases=[dict(chi_O7=p['chi_O7'], O7=len(p['O7']), chi_O5=p['chi_O5'], O5=p['O5_present'], N_O3=p['N_O3'], chi_fix=p['chi_fix']) for p in o['phases']]))
+    return out
 
 def teeth():
     from cytools import Polytope
@@ -92,5 +122,7 @@ def teeth():
 
 if __name__ == '__main__':
     if '--teeth' in sys.argv: print(teeth())
+    if '--scan' in sys.argv:
+        for r in scan([7, 2, 12, 6, 3], 30): print(r)
     if '--host' in sys.argv:
         o = analyse([7, 2, 12, 6, 3], 30, flip=1, ntri=10, seed=309); print(json.dumps(o, indent=1, default=str)[:6000])
