@@ -3457,3 +3457,24 @@ The dark-ion mean free path is λ = 1/(ρ σ/m), using U57's σ/m.
 ## C329: every knob on one 0-to-infinity ladder, p = ln x / ln 𝒱 (Danny 15:17; 2026-12-01): MISS
 - 5 of 23 knobs on sixth-power rungs, against 5.1 by chance (p = 0.65).
 - No shared ladder: the remaining knobs are independent numbers.
+
+## C330: which knobs hang from the centre (Danny 15:19; measurement, 2026-12-01)
+**Method.** Shift W0, g_s and p each by ±5% and refit every knob with the centre held. The elasticity is d ln(knob)/d ln(centre).
+
+**Attached: 9 knobs, which move with the centre, mostly through the volume (g_s) and the soft scale (p):**
+
+| Knob | W0 | g_s | p | Reading |
+|---|---|---|---|---|
+| κ | −0.34 | +8.2 | −7.55 | the data fix ε, so κ tracks m_soft (expected −7.8 from Vol^(−p)) |
+| zGM | | −10.0 | | follows the volume |
+| MN3 | | +4.6 | | |
+| MN2 | | +4.5 | | |
+| ckmd | | +5.7 | | |
+| Li7 | | −1.5 | | |
+| q_up | | +0.40 | | |
+| q_down | | +0.43 | | |
+| S8 | | −0.09 | | |
+
+**Not attached: 14 knobs, which do not move with the centre:** B, OmegaL, W0flux, beta, btau, ckm13, ckm23, hid, nuCP, pmns12, pmns13, pmns23, tauY, zD.
+
+**Reading.** The attached knobs are a fixed pure number times a centre-derived scale. Deriving each one means deriving that pure number. The unattached knobs are threads not yet tied to the centre at all.
