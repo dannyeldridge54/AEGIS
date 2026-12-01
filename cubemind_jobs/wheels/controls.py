@@ -175,9 +175,28 @@ def c_coverage3():   # C285: M_W and Bs->mumu pulls - unit code vs closed form, 
     a, b = ns['u66'](1e8), ns['u67'](1e8)
     ok = abs(a['MW_pull'] - pw) < 1e-12 and abs(b['Bsmumu_pull'] - pm) < 1e-12 and abs(pw + 0.5635) < 1e-3 and abs(pm - 1.0152) < 1e-3
     return dict(PASS=ok, MW_pull=pw, Bsmumu_pull=pm)
+def c_scales():   # C250 / C264: string and winding scales (scales.control, scales.control_mx) - wired into the suite (plan step 3)
+    import scales as _S; a, b = _S.control(), _S.control_mx(); return dict(PASS=bool(a['ok'] and b['ok']), ms_dev=a['dev'], mx_ratio=b['ratio'])
+def c_loopinfl():   # C266: loop blow-up n_s = 1 - 5/(4N), r = (9/8) phi^2/N^2 vs a direct slow-roll calculation on V = 1 - C phi^(-2/3) (numeric N integral, finite-difference V', V'')
+    from scipy.integrate import quad
+    from scipy.optimize import brentq
+    N0 = 52.0; ph0 = 0.06*N0**(7/22); C = (9/16)*ph0**(8/3)/N0
+    V = lambda p: 1 - C*p**(-2/3); dV = lambda p: (2/3)*C*p**(-5/3); d2V = lambda p: -(10/9)*C*p**(-8/3)
+    pe = brentq(lambda p: 0.5*(dV(p)/V(p))**2 - 1 if False else abs(d2V(p)/V(p)) - 1, 1e-6, ph0)   # end of inflation at |eta| = 1
+    Nof = lambda p: quad(lambda x: V(x)/dV(x), 0.0, p, epsabs=0, epsrel=1e-12)[0]   # the formula's own N (integral from 0); the end-of-inflation offset (|eta| = 1) is reported separately: about 0.6 e-folds, i.e. dn_s about 3e-4 - below the 1-sigma n_s error
+    dN_end = quad(lambda x: V(x)/dV(x), 0.0, pe, epsabs=0, epsrel=1e-12)[0]
+    ps = brentq(lambda p: Nof(p) - N0, 1e-3*ph0, 10*ph0, xtol=1e-14)
+    h = ps*1e-4; v1 = (V(ps + h) - V(ps - h))/(2*h); v2 = (V(ps + h) - 2*V(ps) + V(ps - h))/h**2
+    eps = 0.5*(v1/V(ps))**2; eta = v2/V(ps); ns_num, r_num = 1 - 6*eps + 2*eta, 16*eps
+    ns_f, r_f = 1 - 5/(4*N0), (9/8)*ps**2/N0**2
+    return dict(PASS=abs(ns_num - ns_f) < 2e-4 and abs(r_num/r_f - 1) < 0.05 and abs(ns_f - 0.97596) < 1e-5, ns_num=ns_num, ns_formula=ns_f, dN_end=dN_end, r_num=r_num, r_formula=r_f, phi_star=ps, phi_formula=ph0)
+def c_adcut():   # C267: the AD lift cutoff M_P/V^(1/3) (1207.2771) equals M_X sqrt(4 pi) g_s^(-1/4) (two ways), and field.py's C267 branch uses exactly MP/Vol**(1/3)
+    import scales as _S; MP = _S.MP; ok = all(abs((MP/V**(1/3))/(_S.MX(V, g)*math.sqrt(4*math.pi)*g**-0.25) - 1) < 1e-12 for V in (1e3, 4.2e4, 1e6) for g in (0.05, 0.121, 0.3))
+    src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'field.py')).read(); wired = "_Mcut = (MP/Vol**(1/3)) if (master.get('AD_cut_winding') == 2" in src
+    return dict(PASS=ok and wired, identity=ok, branch_in_field=wired)
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage, c_coverage2, c_dd, c_lya, c_coverage3):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage, c_coverage2, c_dd, c_lya, c_coverage3, c_scales, c_loopinfl, c_adcut):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

@@ -79,7 +79,7 @@ Get the real physics: a theory where the host geometry plus a few chord numbers 
 | Validation | Leave-one-sector-out | A sector predicted IN without its own data counts as a prediction |
 | Statistics | Global χ²/dof p-value; expected EDGE count; preregistered thresholds | Thresholds locked before the first run |
 | Candidates | Evidence (Laplace) + AIC/BIC + ledger count | Reported together |
-| Controls | Add C250 scales.control, C264 control_mx, C266 loop-inflaton formulas, C267 AD cutoff | controls.py all PASS |
+| Controls | [DONE 09:10] Added c_scales (C250 + C264), c_loopinfl (C266: direct slow-roll on the potential matches n_s to 3e-6 and r to 3e-4) and c_adcut (C267: two-way identity + branch wired). 37/37 PASS. **New small field gap:** the loop-inflaton n_s formula counts e-folds from φ = 0, but inflation ends at \|η\| = 1, about 0.62 e-folds earlier. The correction is Δn_s ≈ +3e-4, a tenth of σ(n_s); it needs a prereg before the model changes | controls.py all PASS |
 | Data | Registry freshness check before each refit; covariances where available | Data-freshness tooth |
 | Speed | Machine lock (done); J columns cached by unit version. Compiled inflaton ODE: not bit-identical (about 1e-12), so it needs its own prereg. JAX and emulators later | Timing knots in the report; the compiled ODE matches the old one to 1e-10 before adoption |
 | Automation | Time boxes and no-progress exits on every loop; never auto-bless regress drift; rotate scan outputs | A re-bless needs a written reason |
