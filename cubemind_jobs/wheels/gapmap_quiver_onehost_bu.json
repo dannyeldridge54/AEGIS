@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 12:10",
+ "t": "2026-12-01 12:17",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -872,15 +872,6 @@
     "sphaleron conversion at T_rh"
    ]
   },
-  "G25 Hubble mass of the PS field c_H > 0": {
-   "source": "D goalpost",
-   "kind": "calculation",
-   "closes": "open (derivation, unscored on the lead): c_H from the Kahler coupling of the PS field to the inflaton; in the sequestered LVS a D3-brane field at the singularit",
-   "goalpost": "G25",
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "G26 explicit W0 in 10-100 at g_s = 0.12": {
    "source": "D goalpost",
    "kind": "calculation",
@@ -968,7 +959,7 @@
   "G37 real error bars": {
    "source": "D goalpost",
    "kind": "test",
-   "closes": "MCMC (or nested sampling with evidence) over the master state, replacing the Laplace approximation; Bayesian evidence vs LCDM",
+   "closes": "running: C296 MCMC (background job mcmc) over the centre dials; closes when its result passes its check",
    "goalpost": "G37",
    "status": "open",
    "note": "",
@@ -1097,7 +1088,7 @@
   "G52 K-theory / global charge consistency": {
    "source": "D goalpost",
    "kind": "geometry",
-   "closes": "open (tool): K-theory tadpole = probe-brane test (an even number of USp(2) probe zero modes) on the explicit O7/O3 configuration; needs the explicit brane charg",
+   "closes": "wall (geometry tool): K-theory tadpole = probe-brane parity test on the explicit O7/O3 + D7 configuration of a723 (needs the brane charges per cycle, not in the",
    "goalpost": "G52",
    "status": "open",
    "note": "",
@@ -1164,7 +1155,7 @@
   "G60 isolated O3 points": {
    "source": "D goalpost",
    "kind": "theory",
-   "closes": "count the O3 fixed points on the host (knob container)",
+   "closes": "wall (geometry tool): host a723 = P(7,2,12,6,3)[30], involution x2 -> -x2. poles.py: one O7 ({x2=0}) and one O3 candidate at the Z12 orbifold vertex (0,0,1,0,0)",
    "goalpost": "G60",
    "status": "open",
    "note": "",
@@ -2347,6 +2338,15 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "G25 Hubble mass of the PS field c_H > 0": {
+   "source": "D goalpost",
+   "kind": "calculation",
+   "closes": "open (derivation, unscored on the lead): c_H from the Kahler coupling of the PS field to the inflaton; in the sequestered LVS a D3-brane field at the singularit",
+   "goalpost": "G25",
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 12:17",
    "prepared": []
   },
   "U10 computes ['dN_mod_all', 'B_axion'] with no light": {

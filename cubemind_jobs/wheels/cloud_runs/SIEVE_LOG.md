@@ -390,3 +390,23 @@
 - TEETH FAIL (verdicts held until fixed): quiver_onehost  T8 mirror    FAIL  differ ['goalposts.json']; not in repo [] | quiver_onehost_bu T8 mirror    FAIL  differ ['goalposts.json']; not in repo [] | quiver_onehost_lbu T8 mirror    FAIL  differ ['goalposts.json']; not in repo []
 - drift check: none
 - timing build 5.3s parity 3.3s fit 23.3s intake 0.0s report+map 30.0s dissect 6.6s lens 1.8s inventory 3.6s bookkeeping 147.1s controls 20.0s sieve tests 66.9s teeth 16.1s total 340.3s
+
+## SIEVE cycle 2026-12-01 12:18
+- PARITY PASS / SIGN PASS
+- quiver_onehost_lbu: score 12 (island holds); not IN ['U36:O3_poles', 'U39:lvs_barrier', 'U63:scalar_axion']; chi2/dof 1.24 (p 0.2); n_eff 9; dead 18
+- quiver_onehost: score 60 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U57:cores', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.50 (p 0.07); n_eff 12; dead 23
+- quiver_onehost_bu: score 76 (island holds); not IN ['U36:O3_poles', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U4:n_s', 'U53:a2_a3_meet', 'U57:cores', 'U63:scalar_axion', 'U72:lyman_alpha', 'U76:cmb_spectra']; chi2/dof 2.46 (p 0.00022); n_eff 11; dead 19
+- quiver_mirror: score 152 (island holds); not IN ['U29:breaking_during_inflation', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_CP', 'U42:nu_split', 'U42:up_masses', 'U55:knob_down', 'U55:knob_lepton', 'U55:knob_up', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.54 (p 0.063); n_eff 13; dead 17
+- lens: 14 cells, 0 Holm hits
+- inventory: 
+- bookkeeping for 4 of 4 candidates (the rest unchanged)
+- background explorer result check: PASS
+- background explorer: cached or queued
+- background cmb: cached or queued
+- background cmb_slow: cached or queued
+- background mcmc: cached or queued
+- controls 44 PASS
+- sieve tests 11/11 PASS
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC'] | quiver_onehost  T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC'] | quiver_onehost_bu T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC'] | quiver_onehost_lbu T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC']
+- drift check: none
+- timing build 5.3s parity 5.7s fit 29.0s intake 0.0s report+map 36.7s dissect 8.9s lens 1.9s inventory 4.1s bookkeeping 119.8s controls 13.5s sieve tests 55.5s teeth 15.5s total 309.5s

@@ -17,8 +17,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": true,
-   "detail": "closed but should not be []; gate cards out of step with lenses []"
+   "PASS": false,
+   "detail": "closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC']"
   },
   "T6 numbers": {
    "PASS": true,
@@ -59,8 +59,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": true,
-   "detail": "closed but should not be []; gate cards out of step with lenses []"
+   "PASS": false,
+   "detail": "closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC']"
   },
   "T6 numbers": {
    "PASS": true,
@@ -71,8 +71,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": false,
-   "detail": "differ ['goalposts.json']; not in repo []"
+   "PASS": true,
+   "detail": "differ []; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
@@ -101,8 +101,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": true,
-   "detail": "closed but should not be []; gate cards out of step with lenses []"
+   "PASS": false,
+   "detail": "closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC']"
   },
   "T6 numbers": {
    "PASS": true,
@@ -113,8 +113,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": false,
-   "detail": "differ ['goalposts.json']; not in repo []"
+   "PASS": true,
+   "detail": "differ []; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
@@ -143,8 +143,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": true,
-   "detail": "closed but should not be []; gate cards out of step with lenses []"
+   "PASS": false,
+   "detail": "closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC']"
   },
   "T6 numbers": {
    "PASS": true,
@@ -155,8 +155,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": false,
-   "detail": "differ ['goalposts.json']; not in repo []"
+   "PASS": true,
+   "detail": "differ []; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,

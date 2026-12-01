@@ -15,10 +15,9 @@ keep = []
 def lnp(u):
     if np.any(u < 0) or np.any(u > 1): return -np.inf
     e = P.eval(u)
-    if e['score'] > score0: return -np.inf   # stay on the record's island (no light may flip worse)
-    return -0.5*FT.phi(e)
+    return -0.5*FT.phi(e) - 25.0*max(0, e['score'] - score0)   # a light flipping worse costs heavily but stays finite (walkers can always move back)
 steps = int(sys.argv[1]) if len(sys.argv) > 1 else 400; nw = max(2*len(P.keys) + 2, 16); t = time.time()
-rng = np.random.default_rng(296); p0 = np.clip(u0 + 1e-3*rng.standard_normal((nw, len(u0))), 0, 1)
+rng = np.random.default_rng(296); p0 = np.clip(u0 + 1e-3*rng.standard_normal((nw, len(u0))), 1e-6, 1 - 1e-6)
 S = emcee.EnsembleSampler(nw, len(u0), lnp); S.run_mcmc(p0, steps, progress=False)
 ch = S.get_chain(discard=steps//3, flat=True); acc = float(np.mean(S.acceptance_fraction))
 try: tau = S.get_autocorr_time(discard=steps//3, quiet=True).tolist()

@@ -73,7 +73,15 @@ def T12():
     far = dict(key='k', dchi2=1.0, lcdm=dict(chi2=5.0), ufe=dict(chi2=6.0))
     ok = JB._check_cmb(good) and not JB._check_cmb(bad) and not JB._check_cmb(far) and JB._check_mcmc(dict(samples=500, acceptance=0.3, marginals={'W0': {'p50': 10.0}})) \
          and not JB._check_mcmc(dict(samples=500, acceptance=0.0, marginals={}))
-    return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far))
+    import tempfile, json as _j, time as _t   # a job that dies without new output must keep the last good result; a fresh bad output is withheld
+    d = tempfile.mkdtemp(); out = os.path.join(d, 'r.json'); _j.dump(good, open(out, 'w')); saved = dict(JB.JOBS); HERE0 = JB.HERE
+    try:
+        JB.HERE = d; JB.JOBS = {'t': dict(key=lambda: 'k', cmd=[], out='r.json', check=JB._check_cmb)}
+        r1 = JB.validate({'t': dict(key='k', pid=999999999, t0=_t.time() + 100)}); kept = os.path.exists(out)
+        _j.dump(bad, open(out, 'w')); r2 = JB.validate({'t': dict(key='k', pid=999999999, t0=0)}); withheld = os.path.exists(out + '.failed') and not os.path.exists(out)
+    finally: JB.JOBS = saved; JB.HERE = HERE0
+    ok = ok and kept and withheld
+    return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld)
 
 if __name__ == '__main__':
     tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12] + ([T9] if '--prize' in sys.argv else []); res = {}

@@ -912,6 +912,10 @@
   [
    "pann_planck",
    "2018-07"
+  ],
+  [
+   "tau_n_beam_jparc",
+   "2024-12"
   ]
  ],
  "counts": {
@@ -926,6 +930,6 @@
   "targets": 3,
   "goalposts_open": 23,
   "registry_unread": 0,
-  "registry_stale": 5
+  "registry_stale": 6
  }
 }

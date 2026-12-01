@@ -1,6 +1,6 @@
 # Dissection of the UFE field: quiver_onehost_lbu
 
-724 nodes; 318 equations taken apart into their terms; 31 unit-to-unit strings; built in 1.4 s.
+728 nodes; 319 equations taken apart into their terms; 31 unit-to-unit strings; built in 2.07 s.
 
 ## Through time: Big Bang to today
 | ring | era | units | lights IN | not IN | hands to later rings |

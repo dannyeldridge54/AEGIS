@@ -44,9 +44,11 @@ def validate(S):
     for n, j in JOBS.items():
         s = S.get(n, {}); out = os.path.join(HERE, j['out'])
         if not s.get('pid') or _alive(s['pid']) or s.get('checked') == s.get('key'): continue
-        try: ok = os.path.exists(out) and os.path.getmtime(out) >= s.get('t0', 0) and bool(j['check'](json.load(open(out))))
+        fresh = os.path.exists(out) and os.path.getmtime(out) >= s.get('t0', 0)
+        if not fresh: s.update(pid=None); rep[n] = 'died without output (old result kept; it reruns)'; continue   # a killed or crashed run never touches the last good result
+        try: ok = bool(j['check'](json.load(open(out))))
         except Exception: ok = False
-        if not ok and os.path.exists(out): os.replace(out, out + '.failed')
+        if not ok: os.replace(out, out + '.failed')
         s.update(checked=s.get('key'), ok=ok, pid=None); rep[n] = 'PASS' if ok else 'FAIL (output withheld)'
     return rep
 
@@ -55,7 +57,10 @@ def kick(names=None):
     for n, j in JOBS.items():
         if names and n not in names: continue
         k = j['key'](); s = S.get(n, {})
-        if s.get('pid') and _alive(s['pid']): started[n] = False; continue   # already running: never two copies
+        if s.get('pid') and _alive(s['pid']):
+            if s.get('key') == k: started[n] = False; continue   # already running on the current inputs: never two copies
+            try: os.killpg(s['pid'], 15)   # its inputs changed while it ran: stop it and restart on the new inputs
+            except Exception: pass
         if s.get('key') == k and os.path.exists(os.path.join(HERE, j['out'])): started[n] = False; continue
         env = dict(os.environ, OMP_NUM_THREADS='1', WHEEL_NORECORD='1')
         logf = open(os.path.join(HERE, 'cloud_runs', f'job_{n}.log'), 'w')

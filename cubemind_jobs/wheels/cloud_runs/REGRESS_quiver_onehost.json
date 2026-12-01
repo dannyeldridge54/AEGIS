@@ -1,10 +1,10 @@
 {
- "reg": "87795e4459b2",
+ "reg": "56d011a27d4b",
  "field": "fccab2aed76f",
- "helpers": "ac7ec5519744",
+ "helpers": "2fae165b7240",
  "units": {
   "U1": {
-   "version": "31d83444721c",
+   "version": "ffbcb4eee46a",
    "out": {
     "E_32": 8.89274510039729,
     "P": 7.298308147307765
@@ -158,7 +158,7 @@
    }
   },
   "U43": {
-   "version": "0f9b2dbac18a",
+   "version": "5ac9e45da45a",
    "out": {
     "light_muon_g_2": 0.0,
     "pull_muon_g_2": 0.588735467745871,
@@ -172,6 +172,8 @@
     "pull_neutron_lifetime_bottle": 1.6856388240786306,
     "light_neutron_lifetime_beam": 1.0,
     "pull_neutron_lifetime_beam": -2.6237838498455774,
+    "light_neutron_lifetime_beam_JPARC": 0.0,
+    "pull_neutron_lifetime_beam_JPARC": 0.7647222488674685,
     "light_neutron_n_nbar": 0.0,
     "pull_neutron_n_nbar": 2.1039811506888954e-48
    }
@@ -452,7 +454,7 @@
    }
   },
   "U55": {
-   "version": "bc630e8bcc35",
+   "version": "3211e81e755d",
    "out": {
     "light_knob_up": 1.0,
     "light_knob_down": 1.0,
@@ -501,7 +503,7 @@
    }
   },
   "U42": {
-   "version": "6d35a86fb85c",
+   "version": "4f76a3247cbf",
    "out": {
     "chi2_f": 181.3494235750825,
     "k_f": 11.0,
@@ -692,7 +694,7 @@
    }
   },
   "U12h": {
-   "version": "44cb2d33abbc",
+   "version": "762cf801a17c",
    "out": {
     "tanb_Higgs": 1.1456392676393063,
     "mu_needed": 0.7901401981746685,
@@ -764,7 +766,7 @@
    }
   },
   "U24": {
-   "version": "f40c5125150a",
+   "version": "1889393dc5ec",
    "out": {
     "g_dec": 106.75,
     "dN_dark": 0.3703468376038558,
@@ -802,7 +804,7 @@
    }
   },
   "U16": {
-   "version": "c178b69c2003",
+   "version": "3e96f721bea9",
    "out": {
     "eps": 0.16586373008646255,
     "light_pattern": 0.0
@@ -849,7 +851,7 @@
    }
   },
   "U20": {
-   "version": "4a723ebde49c",
+   "version": "2df8a1fe1c4e",
    "out": {
     "m_p": 916.0570792682616,
     "light_mp": 0.0
@@ -876,7 +878,7 @@
    }
   },
   "U76": {
-   "version": "9cc0e0ab7e9d",
+   "version": "796953a72c9d",
    "out": {
     "cmb_dchi2": -1.0,
     "cmb_stale": 1.0,

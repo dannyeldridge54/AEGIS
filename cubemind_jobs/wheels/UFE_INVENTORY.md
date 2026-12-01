@@ -9,12 +9,12 @@ reference passes until null: [28, 9, 2, 7, 2, 5, 1, 0, 102, 0] | fitted score 12
 - **legacy_exploratory_units** (20): U12h, U12t, U13, U13w0, U16, U18, U19, U20, U23, U26, U27, U29, U30, U31, U32, U33, U34, U35, U38, U45
 - **lights_without_control** (0): 
 - **data_unread** (0): 
-- **data_read_only_outside_units** (8): D/H<-['live_board'], ckm_delta<-['angles_c197', 'fermion', 'knobs_session'], ckm_th12<-['angles_c197', 'c290_flavour_ladder', 'fermion', 'knobs_session'], ckm_th13<-['angles_c197', 'c290_flavour_ladder', 'fermion', 'knobs_session'], ckm_th23<-['angles_c197', 'c290_flavour_ladder', 'fermion', 'knobs_session'], eta_B<-['adgen'], running<-['board_run', 'live_board', 'upgrade_run'], s2th23<-['angles_c197', 'fermion', 'knobs_session']
+- **data_read_only_outside_units** (0): 
 - **data_undated** (0): 
 - **dials_no_role** (0): 
 - **knobs_no_box** (0): 
-- **preregs_no_sha** (2): C107, C112
-- **goalposts_open** (52): G03, G06, G07, G08, G09, G10, G11, G12, G13, G14, G15, G16, G17, G18, G19, G20, G21, G22, G23, G24, G25, G26, G27, G28, G30, G31, G32, G33, G34, G35, G37, G38, G39, G40, G41, G42, G43, G44, G45, G47, G48, G49, G52, G53, G54, G55, G57, G58, G59, G60, G61, G62
+- **preregs_no_sha** (0): 
+- **goalposts_open** (51): G03, G06, G07, G08, G09, G10, G11, G12, G13, G14, G15, G16, G17, G18, G19, G20, G21, G22, G23, G24, G26, G27, G28, G30, G31, G32, G33, G34, G35, G37, G38, G39, G40, G41, G42, G43, G44, G45, G47, G48, G49, G52, G53, G54, G55, G57, G58, G59, G60, G61, G62
 - **lights_not_IN_fitted** (3): U36:O3_poles=EDGE, U39:lvs_barrier=EDGE, U63:scalar_axion=EDGE
 - **lights_held_by_knobs** (27): U22:hidden_EFT, U36:W0_explicit, U36:matter_asymmetry, U40:nu_inverse, U40:nu_osc_scale, U42:CKM, U42:PMNS, U42:down_masses, U42:lepton_masses, U42:nu_split, U42:up_masses, U43:neutron_lifetime_beam, U44:BBN_elements_Li7H, U44:dark_energy_Omega_Lambda, U48:lensing_S8_DES, U50:sound, U53:hypercharge_D7, U53:sin2w, U55:knob_down, U55:knob_up, U57:cores, U57:plasma, U58:drift, U60:moduli_axionDR, U60:moduli_split, U61:IGMF, U62:desi_dark_energy
 - **lights_unclassified_kind** (5): U55:knob_lepton, U59:coupled, U65:blowup_cobe, U65:blowup_ns, U76:cmb_spectra
@@ -41,20 +41,19 @@ reference passes until null: [28, 9, 2, 7, 2, 5, 1, 0, 102, 0] | fitted score 12
 - **S14 rare processes and precision (EDMs, g-2, LFV, n lifetime, n-nbar, proton decay)**: 9 lights; not IN at the fit -; held only by knobs 1 ['U43:neutron_lifetime_beam']; n/a 2
 - **S15 everyday matter (nucleons, atoms, molecules) - not in the plan sheet before the inventory**: 9 lights; not IN at the fit -; held only by knobs 0 ; n/a 4
 
-## Cost: one uncached spin of every unit = 0.19 s; slowest: U1 0.168s, U58 0.005s, U63 0.005s, U26 0.004s, U19 0.001s, U62 0.001s, U59 0.001s, U4 0.001s, U51 0.001s, U12h 0.000s, U64 0.000s, U42 0.000s
+## Cost: one uncached spin of every unit = 0.21 s; slowest: U1 0.190s, U4 0.005s, U61 0.004s, U58 0.001s, U62 0.001s, U59 0.001s, U19 0.001s, U63 0.001s, U51 0.000s, U12h 0.000s, U64 0.000s, U47 0.000s
 dependency edges: 31; documents 65; ring cache {'ring_cache_files': 1277}
 
 ## Units by epoch
 - epoch 0: U1(-), U3(-), U4(IN/EDGE)
 - epoch 1: U45(IN), U65(OUT), U5(-), U5h(-), U6(IN), U7(-), U8(-), U9(-), U9w(IN)
 - epoch 2: U60(OUT/IN), U64(IN), U10a(-), U10b(-), U10c(-), U10(-), U11(-), U17(-)
-- epoch 3: U12(-), U12h(IN), U13(IN), U13w0(IN), U12t(IN), U13s(-), U14(-), U15(-), U16(IN), U22(OUT/IN)
-- epoch 4: U30(IN), U31(IN/EDGE), U32(IN), U33(OUT/EDGE), U34(OUT/IN/EDGE), U35(EDGE), U36(IN/OUT/EDGE), U37(IN/EDGE), U38(IN), U39(IN/EDGE), U40(OUT/IN/EDGE), U43(IN/EDGE), U44(OUT/IN/EDGE), U46(IN), U47(OUT/IN), U48(OUT/IN), U49(IN), U50(EDGE), U67(IN), U75(IN), U66(IN), U51(IN), U52(IN), U56(OUT/IN), U53(OUT/IN), U42(OUT/IN/EDGE), U41(OUT/EDGE), U29(EDGE), U28(OUT/IN), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
+- epoch 3: U12(-), U12h(IN), U13(IN), U13w0(IN), U12t(IN), U13s(-), U14(-), U15(-), U16(IN), U22(IN/OUT)
+- epoch 4: U30(IN), U31(IN/EDGE), U32(IN), U33(OUT/EDGE), U34(IN/EDGE/OUT), U35(EDGE), U36(OUT/EDGE/IN), U37(IN/EDGE), U38(IN), U39(IN/EDGE), U40(IN/EDGE/OUT), U43(IN/EDGE), U44(IN/EDGE/OUT), U46(IN), U47(OUT/IN), U48(IN/OUT), U49(IN), U50(EDGE), U67(IN), U75(IN), U76(EDGE), U66(IN), U51(IN), U52(IN), U56(IN/OUT), U53(OUT/IN), U42(IN/EDGE/OUT), U41(OUT/EDGE), U29(EDGE), U28(OUT/IN), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
 - epoch 5: U54(IN), U55(EDGE)
-- epoch 6: U58(OUT), U59(OUT), U61(OUT/IN), U62(OUT), U70(IN), U73(IN), U74(IN), U63(OUT), U57(OUT/IN)
+- epoch 6: U58(OUT), U59(OUT), U61(IN/OUT), U62(OUT), U70(IN), U73(IN), U74(IN), U63(OUT), U57(OUT/IN)
 - epoch 7: U18(OUT)
 - epoch 13: U69(IN), U72(IN), U68(IN)
-- epoch None: U76(EDGE)
 
 ## Helper modules (physics code outside the board)
 - blowup: 51 lines, used by ['U65', 'U20']

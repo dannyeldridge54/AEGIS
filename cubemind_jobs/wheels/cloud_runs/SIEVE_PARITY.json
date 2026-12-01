@@ -10,8 +10,8 @@
    "discrete": 21,
    "pull": 38
   },
-  "seconds_first": 0.192,
-  "seconds_repeat": 0.018,
+  "seconds_first": 2.74,
+  "seconds_repeat": 0.026,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -49,8 +49,8 @@
    "discrete": 22,
    "pull": 38
   },
-  "seconds_first": 0.063,
-  "seconds_repeat": 0.0246,
+  "seconds_first": 0.084,
+  "seconds_repeat": 0.0277,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -75,7 +75,9 @@
    "U63:scalar_dark_energy",
    "U76:cmb_spectra"
   ],
-  "attribution_fallback": [],
+  "attribution_fallback": [
+   "U76:cmb_spectra"
+  ],
   "crash": []
  },
  "quiver_onehost_bu": {
@@ -89,8 +91,8 @@
    "discrete": 21,
    "pull": 38
   },
-  "seconds_first": 0.056,
-  "seconds_repeat": 0.0179,
+  "seconds_first": 0.094,
+  "seconds_repeat": 0.0178,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -114,7 +116,9 @@
    "U63:scalar_dark_energy",
    "U76:cmb_spectra"
   ],
-  "attribution_fallback": [],
+  "attribution_fallback": [
+   "U76:cmb_spectra"
+  ],
   "crash": []
  },
  "quiver_mirror": {
@@ -128,8 +132,8 @@
    "discrete": 22,
    "pull": 38
   },
-  "seconds_first": 0.069,
-  "seconds_repeat": 0.0246,
+  "seconds_first": 0.065,
+  "seconds_repeat": 0.0255,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -154,7 +158,9 @@
    "U63:scalar_dark_energy",
    "U76:cmb_spectra"
   ],
-  "attribution_fallback": [],
+  "attribution_fallback": [
+   "U76:cmb_spectra"
+  ],
   "crash": []
  },
  "PASS": true,
