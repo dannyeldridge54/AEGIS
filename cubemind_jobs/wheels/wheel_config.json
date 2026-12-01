@@ -223,7 +223,8 @@
      "U48:lace_neutrino",
      "U53:sin2w",
      "U53:a2_a3_meet",
-     "U53:hypercharge_D7"
+     "U53:hypercharge_D7",
+     "U56:alpha_MZ"
     ],
     "inert": [
      "MR_mechanism",
@@ -318,7 +319,8 @@
      "U48:lace_neutrino",
      "U53:sin2w",
      "U53:a2_a3_meet",
-     "U53:hypercharge_D7"
+     "U53:hypercharge_D7",
+     "U56:alpha_MZ"
     ]
    },
    "superseded_by": "quiver_mirror"
@@ -374,7 +376,8 @@
      "U44:dark_matter_Omega_c_h2_from_the_field",
      "U53:sin2w",
      "U53:a2_a3_meet",
-     "U53:hypercharge_D7"
+     "U53:hypercharge_D7",
+     "U56:alpha_MZ"
     ],
     "inert": [
      "MR_mechanism",
@@ -439,7 +442,8 @@
      "U44:dark_matter_Omega_c_h2_from_the_field",
      "U53:sin2w",
      "U53:a2_a3_meet",
-     "U53:hypercharge_D7"
+     "U53:hypercharge_D7",
+     "U56:alpha_MZ"
     ],
     "inert": [
      "MR_mechanism",
