@@ -1,7 +1,7 @@
 {
  "T1": {
   "PASS": true,
-  "seconds": 2.7,
+  "seconds": 2.8,
   "info": {
    "quiver_onehost_lbu": [
     12,
@@ -23,7 +23,7 @@
  },
  "T2": {
   "PASS": true,
-  "seconds": 0.5,
+  "seconds": 0.4,
   "info": {
    "u72": 0.00082445528985408,
    "mw": -0.5634287786987168
@@ -31,12 +31,12 @@
  },
  "T3": {
   "PASS": true,
-  "seconds": 0.7,
+  "seconds": 0.6,
   "info": {
    "unplaced": [],
    "nodes": 730,
    "terms": 319,
-   "seconds": 0.73
+   "seconds": 0.62
   }
  },
  "T4": {
@@ -79,7 +79,7 @@
  },
  "T7": {
   "PASS": true,
-  "seconds": 1.5,
+  "seconds": 1.4,
   "info": {
    "examine": true,
    "fit": true,
@@ -99,12 +99,12 @@
   "info": {
    "recovered": 1.0,
    "rerun_improved": 0,
-   "seconds": 0.21
+   "seconds": 0.2
   }
  },
  "T10": {
   "PASS": true,
-  "seconds": 5.4,
+  "seconds": 5.7,
   "info": {
    "seq_markov": true,
    "seq_odd_fib": true,
@@ -189,7 +189,16 @@
    "lcdm": -1.0
   }
  },
- "summary": "13/13 PASS",
+ "T15": {
+  "PASS": true,
+  "seconds": 0.0,
+  "info": {
+   "nanograv_Omega_h2": 3.6234191496860796e-09,
+   "plateau_r01": 1.426425e-16,
+   "strings_Gmu1e10": 4.752775803338507e-10
+  }
+ },
+ "summary": "14/14 PASS",
  "T9": {
   "PASS": true,
   "seconds": 139.2,

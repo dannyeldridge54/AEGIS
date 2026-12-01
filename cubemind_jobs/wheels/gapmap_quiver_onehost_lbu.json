@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "t": "2026-12-01 13:27",
+ "t": "2026-12-01 13:35",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -2779,8 +2779,8 @@
    "kind": "derivation",
    "closes": "CMB TT/TE/EE likelihood",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G35 closed",
+   "status": "closed",
+   "note": "opened when G35 closed | closed by the wheel 2026-12-01 13:35",
    "prepared": []
   },
   "[G35 opened] CMB lensing amplitude vs S8 lenses": {
@@ -2788,8 +2788,8 @@
    "kind": "derivation",
    "closes": "CMB lensing amplitude vs S8 lenses",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G35 closed",
+   "status": "closed",
+   "note": "opened when G35 closed | closed by the wheel 2026-12-01 13:35",
    "prepared": []
   }
  }

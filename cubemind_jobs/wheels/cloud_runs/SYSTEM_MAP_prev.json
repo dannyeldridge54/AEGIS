@@ -1,6 +1,6 @@
 {
  "version": "2",
- "generated": "2026-12-01 13:25",
+ "generated": "2026-12-01 13:27",
  "code_sig": "b35ebf8a8adb5c88",
  "candidates": {
   "quiver_onehost_lbu": {
@@ -3898,7 +3898,7 @@
      "score": 12
     },
     "kept": false,
-    "seconds": 1.3,
+    "seconds": 2.7,
     "evals": 151
    },
    "ledger": {
@@ -9871,7 +9871,7 @@
      "score": 60
     },
     "kept": false,
-    "seconds": 1.3,
+    "seconds": 1.2,
     "evals": 183
    },
    "ledger": {
@@ -15814,7 +15814,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 1.6,
+    "seconds": 1.2,
     "evals": 171
    },
    "ledger": {
@@ -24107,8 +24107,8 @@
    "lights": [
     "U76:cmb_spectra"
    ],
-   "status": "done (board)",
-   "action": "Planck/ACT likelihood (or a CAMB-based compressed set with amplitude, n_s, N_eff, Y_p) - replaces distance priors and the toy S8",
+   "status": "done",
+   "action": "done: C294 slow2 rerun under D3, dchi2 = 3.25 (IN), converged; matches the fast board check (3.19)",
    "closed_by": "C294 (U76 reads the fast cached fit; locked verdict EDGE pending the corrected slow rerun, D3)",
    "light_states": {
     "U76:cmb_spectra": "IN"
@@ -24289,8 +24289,8 @@
   "G47": {
    "what": "the equation write-up",
    "lights": [],
-   "status": "open",
-   "action": "one document: every derived piece, its number, the notes that test it, the ledger of chosen vs derived; regenerate from the wheel",
+   "status": "done",
+   "action": "done: the Status Paper (Docs artifact \"The UFE: Status Paper\") is complete - every section filled, including error bars (C296) and the full CMB spectra (C294, dchi2 3.25 IN); the Equation doc and the Field Explorer are refreshed",
    "closed_by": null,
    "light_states": {},
    "held_by": []

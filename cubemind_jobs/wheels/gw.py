@@ -20,6 +20,26 @@ def dark_snap(f, LamD_ratio, xi, beta_H=1e4, g=106.75):
     sw = 2.65e-6/beta_H*(k*a/(1 + a))**2*(100/g)**(1/3)*v*x**3*(7/(4 + 3*x*x))**3.5
     return sw, fsw, Tvis
 
+# C314 D1 (Danny 13:35: the same echo at every stage as it unfolds): each change in the plasma's make-up (degrees of freedom) leaves a step in the
+# returning-wave spectrum at the frequency of the modes re-entering then. g*(T) steps of the Standard Model (visible) plus the dark plasma (xi^4-weighted).
+SM = [(1e20, 106.75, 'all of the Standard Model'), (170, 96.25, 'top quark leaves'), (80, 86.25, 'W, Z, Higgs leave (electroweak)'), (4.2, 75.75, 'bottom, charm, tau leave'),
+      (0.15, 17.25, 'quarks and gluons bind into hadrons (QCD)'), (0.10, 14.25, 'pions and muons leave'), (5e-4, 10.75, 'electrons and positrons annihilate'), (0.0, 3.36, 'today: photons + neutrinos')]
+def gstar(T):
+    for Tc, g, _ in SM:
+        if T >= Tc: return g
+    return 3.36
+def stages(B, r, As=2.1e-9):
+    rows = []; base = OMR_H2/24*r*As
+    for i, (Tc, g, what) in enumerate(SM[1:-1], 1):
+        ga, gb = SM[i - 1][1], g; T = max(Tc, 1e-4)
+        fa = f_of_T(T, ga)
+        amp = lambda gg: base*(gg/3.36)*(3.91/gg)**(4/3)   # (g*/g*0)(g*s0/g*s)^(4/3), g* = g*s above the electron era
+        rows.append(dict(stage=what, T_GeV=Tc, f_Hz=fa, step=amp(gb)/amp(ga)))
+    fd = f_of_T(B['T_d_moduli']); rows.append(dict(stage='volume field decays: early matter era ends (the burst geometry above this is diluted as f^-2)', T_GeV=B['T_d_moduli'], f_Hz=fd, step=None))
+    xi = B['xi_D']; rows.append(dict(stage='dark side: dark confinement snap', T_GeV=B.get('T_dark_snap_vis'), f_Hz=B.get('f_dark_peak'), step=None))
+    rows.append(dict(stage='dark side: dark atoms form (dark recombination)', T_GeV=B.get('dark_rec_T_GeV'), f_Hz=f_of_T(B['dark_rec_T_GeV']/max(xi, 1e-9)) if B.get('dark_rec_T_GeV') else None, step=1 - xi**4*0.3))
+    return sorted(rows, key=lambda r: -(r['f_Hz'] or 0))
+
 def nanograv_omega(A=2.4e-15, f=1/(365.25*86400)): return 2*math.pi**2/3*f*f*A*A/H0_H**2
 def teeth():
     ng = nanograv_omega(); pl = inflation(np.array([1e-3]), 0.1)[0]; st = strings(np.array([1.0]), 1e-10)[0]
@@ -39,7 +59,7 @@ DET = dict(NANOGrav=(3.17e-8, 3.6e-9, 'signal'), LVK_O3=(25.0, 5.8e-9, 'bound'),
 if __name__ == '__main__':
     import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); os.environ.setdefault('WHEEL_NORECORD', '1')
     from sieve import ufe_system as US
-    v = US.UFESystem('quiver_onehost_lbu').vals; B = {k: v[k] for k in ('r_infl', 'T_d_moduli', 'Gmu', 'H_inf', 'LamD_ratio', 'xi_D', 'M_PS_over_H')}
+    v = US.UFESystem('quiver_onehost_lbu').vals; B = {k: v[k] for k in ('r_infl', 'T_d_moduli', 'Gmu', 'H_inf', 'LamD_ratio', 'xi_D', 'M_PS_over_H', 'dark_rec_T_GeV')}
     ok, tt = teeth(); print('teeth', ok, tt)
     f, tot, parts = spectrum(dict(B))
     at = {d: dict(freq=fr, model=float(np.interp(np.log10(fr), np.log10(f), tot)), level=lv, kind=k) for d, (fr, lv, k) in DET.items()}
@@ -48,8 +68,10 @@ if __name__ == '__main__':
     fs, ts, _ = spectrum(dict(B), on=dict(inflation=True, strings=True, reheat=True, dark=True))
     strings_at = {d: float(np.interp(np.log10(fr), np.log10(fs), ts)) for d, (fr, lv, k) in DET.items()}
     pk = {n: (float(f[np.argmax(p)]), float(p.max())) for n, p in parts.items()}
+    st = stages(dict(B, f_dark_peak=pk.get('dark', (None,))[0], T_dark_snap_vis=dark_snap(np.array([1.0]), B['LamD_ratio'], B['xi_D'])[2]), B['r_infl'])
+    for s_ in st: print('  stage %-70s f = %-10s step %s' % (s_['stage'][:70], '%.3g Hz' % s_['f_Hz'] if s_['f_Hz'] else '-', '%.3f' % s_['step'] if s_['step'] else '-'))
     out = dict(teeth=dict(ok=ok, **tt), inputs=B, at_detectors=at, verdict='PASS' if passed else 'MISS', detectable_by=seen or ['none planned'],
-               peaks=pk, strings_switch_on=strings_at, spectrum=dict(f=f[::8].tolist(), omega_h2=tot[::8].tolist()))
+               peaks=pk, stages=st, strings_switch_on=strings_at, spectrum=dict(f=f[::8].tolist(), omega_h2=tot[::8].tolist()))
     json.dump(out, open('cloud_runs/C314_gw.json', 'w'), indent=1, default=float)
     print(json.dumps({k: out[k] for k in ('verdict', 'detectable_by', 'peaks', 'strings_switch_on')}, indent=1, default=float))
     print({d: '%.2e (vs %.1e %s)' % (x['model'], x['level'], x['kind']) for d, x in at.items()})
