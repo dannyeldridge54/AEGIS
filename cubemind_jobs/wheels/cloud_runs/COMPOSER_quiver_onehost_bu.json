@@ -1,33 +1,35 @@
 {
  "candidate": "quiver_onehost_bu",
- "started": "2026-12-01 06:32",
+ "started": "2026-12-01 07:11",
  "seconds": {
-  "fitall": 8.6,
-  "metronome": 95.5,
-  "controls": 6.7,
-  "teeth": 7.5
+  "breathe": 92.9,
+  "containers": 2.6,
+  "lungs": 42.9,
+  "fitall": 7.3,
+  "metronome": 9.6,
+  "controls": 11.1,
+  "teeth": 4.6
  },
  "ok": {
+  "breathe": true,
+  "containers": true,
+  "lungs": true,
   "fitall": false,
   "metronome": true,
   "controls": true,
   "teeth": true
  },
  "not_in": {
-  "U19:DH19": "OUT",
-  "U19:Yp19": "OUT",
-  "U24:Neff": "OUT",
   "U36:O3_poles": "EDGE",
   "U36:matter_asymmetry": "OUT",
   "U39:lvs_barrier": "EDGE",
   "U39:r_prediction": "EDGE",
   "U4:n_s": "OUT",
-  "U53:a2_a3_meet": "OUT",
-  "U56:alpha_MZ": "EDGE",
+  "U53:a2_a3_meet": "EDGE",
   "U57:cores_ions": "OUT",
   "U63:scalar_axion": "EDGE"
  },
- "metronome": "swing 3 in (outer->inner): moved 1 amplitude 1.7705  (94s) ['W0'] -> plateau wander (no light changed): settled",
+ "metronome": "swing 1 in (outer->inner): moved 0 amplitude 0.0000  (8s) []",
  "settled": true,
- "finished": "2026-12-01 06:34"
+ "finished": "2026-12-01 07:13"
 }

@@ -2957,3 +2957,19 @@ The mirror stays collapsed after a full fit. Its volume comes from PS unificatio
 | Mirror | 110 | 124 | 10 | 31 |
 
 The metronome is now the largest movement. Its cost is the inflation background solved fresh for each new C (exact physics, kept as is).
+
+## C264 + C265 refit (2026-12-01 07:20 CT)
+Composer refit with winding-scale running (C264) on all three candidates. C265 (U10 axion branching) was scored at the fitted dials.
+
+| Candidate | Not IN (before → after) | Score | Notes |
+|---|---|---|---|
+| mirror | 28 → 16 | 184 | The inflation-thread wall (U4) clears at the new volume 7.7e4 |
+| one-host | 9 → 7 | 76 | |
+| blow-up | 12 → 8 | 68 | After C265 |
+
+**Mirror's remaining walls:** the fermion masses and flavour knobs (U42, U55), U56 np, matter asymmetry, the LVS barrier, cores and scalar_axion. Its fermion fit still needs re-centring at the new volume.
+
+**Pattern.** Each closure supplied a missing intermediate scale or channel, and each lands on the same volume rung, 1e4 to 1e5:
+- the winding scale (C264);
+- the Higgs decay channel (C265);
+- next: loop blow-up inflation (2403.04831), which matches at V ~ 1e4.

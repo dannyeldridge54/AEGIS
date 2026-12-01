@@ -3,7 +3,7 @@
  "history": [
   {
    "step": "rest",
-   "score": 420,
+   "score": 416,
    "not_in": [
     "U22:hidden_EFT",
     "U36:O3_poles",
@@ -25,7 +25,6 @@
     "U48:extra_radiation",
     "U48:lensing_S8_DES",
     "U50:sound",
-    "U53:a2_a3_meet",
     "U53:hypercharge_D7",
     "U53:sin2w",
     "U55:knob_down",
@@ -45,14 +44,13 @@
   },
   {
    "step": "all centres",
-   "score": 516,
+   "score": 440,
    "not_in": [
-    "U12h:higgs_tanb",
     "U13:stability",
     "U22:hidden_EFT",
     "U36:birefringence",
-    "U36:matter_asymmetry",
     "U38:soft_scale",
+    "U39:r_prediction",
     "U40:nu_inverse",
     "U40:nu_osc_scale",
     "U42:down_masses",
@@ -60,7 +58,6 @@
     "U42:nu_CP",
     "U42:nu_split",
     "U42:up_masses",
-    "U45:small_cycle_control",
     "U4:DH",
     "U4:Yp",
     "U4:alpha_drift",
@@ -72,7 +69,6 @@
     "U4:r",
     "U4:running",
     "U4:sum_mnu",
-    "U53:hypercharge_D7",
     "U55:knob_down",
     "U55:knob_lepton",
     "U55:knob_up",
@@ -81,20 +77,17 @@
     "U57:cores",
     "U57:cores_ions",
     "U60:moduli_last",
-    "U63:scalar_axion",
-    "U9w:window"
+    "U63:scalar_axion"
    ]
   },
   {
    "step": "last fitted state",
-   "score": 84,
+   "score": 76,
    "not_in": [
     "U36:matter_asymmetry",
     "U39:lvs_barrier",
     "U39:r_prediction",
     "U42:nu_CP",
-    "U53:a2_a3_meet",
-    "U56:alpha_MZ",
     "U57:cores",
     "U57:cores_ions",
     "U63:scalar_axion"
@@ -102,7 +95,7 @@
   },
   {
    "step": "start (best of the three)",
-   "score": 84
+   "score": 76
   },
   {
    "step": "round 1",
@@ -114,19 +107,16 @@
     "knob_mgD",
     "knob_pmns12",
     "knob_q_up",
-    "knob_tauY",
     "knob_w0",
     "knob_wa"
    ],
-   "score": 144,
+   "score": 124,
    "not_in": [
     "U36:matter_asymmetry",
     "U39:lvs_barrier",
     "U39:r_prediction",
     "U42:nu_CP",
     "U42:up_masses",
-    "U53:a2_a3_meet",
-    "U53:sin2w",
     "U55:knob_up",
     "U56:np",
     "U57:cores",
@@ -141,8 +131,6 @@
   "U39:lvs_barrier": "OUT",
   "U39:r_prediction": "EDGE",
   "U42:nu_CP": "EDGE",
-  "U53:a2_a3_meet": "EDGE",
-  "U56:alpha_MZ": "EDGE",
   "U57:cores": "OUT",
   "U57:cores_ions": "OUT",
   "U63:scalar_axion": "EDGE"
@@ -152,8 +140,6 @@
   "U39:lvs_barrier": "derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
   "U39:r_prediction": "derivation - inflation tensor ratio from the string inflaton; blow-up branch gives r ~1e-12 (LiteBIRD-invisible) (C206/C227)",
   "U42:nu_CP": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
-  "U53:a2_a3_meet": "derivation - tau_Y on the host (G33)",
-  "U56:alpha_MZ": "derivation - tau_Y on the host (G33)",
   "U57:cores": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
   "U57:cores_ions": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
   "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist"
