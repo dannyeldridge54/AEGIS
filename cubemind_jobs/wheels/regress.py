@@ -11,7 +11,25 @@ def snapshot(cand):
     reg = hashlib.sha256(open(os.path.join(HERE, 'data_registry.json'), 'rb').read()).hexdigest()[:12]
     fld = hashlib.sha256(open(os.path.join(HERE, 'field.py'), 'rb').read()).hexdigest()[:12]
     hp = hashlib.sha256(b''.join(open(os.path.join(HERE, m + '.py'), 'rb').read() for m in HELPERS if os.path.exists(os.path.join(HERE, m + '.py')))).hexdigest()[:12]   # C230: helper modules the units call
-    return dict(reg=reg, field=fld, helpers=hp, units={n.split()[0]: dict(version=uv.get(n.split()[0]), out={k: v for k, v in o[n].items() if isinstance(v, (int, float))}) for n in o})
+    units = {n.split()[0]: dict(version=uv.get(n.split()[0]), out={k: v for k, v in o[n].items() if isinstance(v, (int, float))}) for n in o}
+    units.update(post_outputs(cand, d))   # C251: the post-stage helpers (thread.py, sound.py) at this candidate's dials, so a change there shows up as drift
+    return dict(reg=reg, field=fld, helpers=hp, units=units)
+def post_outputs(cand, d):
+    """thread.solve / E_of at the candidate's thread_amp (and a fixed amp 0.2 probe), sound chi2 / chi2_drift / fit_drift / fit_h / u50 / u58 / u59 at its (w0, wa).
+    Direct (uncached) calls; version = hash of the module file, so a code change is 'expected', a move without one is drift."""
+    import thread as TR, sound as SD
+    ver = lambda m: hashlib.sha256(open(os.path.join(HERE, m + '.py'), 'rb').read()).hexdigest()[:12]
+    m = WH.CFG['candidates'][cand]['field']['master']; h_ = m.get('h_thread', 0.688); Om, Or = 0.1402/h_**2, 2.469e-5*(1 + 0.2271*3.046)/h_**2; th = {}
+    for tag, amp in (('cand', max(m.get('thread_amp') or 1e-4, 1e-6)), ('amp02', 0.2)):
+        E, info = TR._E_of_raw(amp, Om, Or); r = TR.solve(amp, Om, Or)
+        th.update({f'{tag}_{k}': float(v) for k, v in info.items()}); th.update({f'{tag}_E_z{z}': float(E(z)) for z in (0.5, 1.0, 2.0, 1100.0)})
+        th.update({f'{tag}_VL': float(r['VL']), f'{tag}_H20': float(r['H20']), f'{tag}_Ophi0': float(r['Ophi0'])})
+    R = SD.REG(); om, ob = R['omega_m'][0], R['omega_b'][0]; w0, wa = float(d['w0_thread']), float(d['wa_thread']); so = {}
+    so['chi2_h068'] = SD.chi2(0.68, om, ob, w0, wa); so['chi2_drift_h068_b1e3'] = SD.chi2_drift(0.68, om, ob, w0, wa, 1e-3)
+    so.update({'fit_h_' + k: float(v) for k, v in zip(('chi2', 'h'), SD.fit_h.__wrapped__(om, ob, w0, wa))})
+    so.update({'fit_drift_' + k: float(v) for k, v in SD.fit_drift(om, ob, w0, wa).items()})
+    for f in ('u50', 'u58', 'u59'): so.update({f + '_' + k: float(v) for k, v in getattr(SD, f)(w0, wa).items()})
+    return {'POST_thread': dict(version=ver('thread'), out=th), 'POST_sound': dict(version=ver('sound'), out=so)}
 def check(cand, bless=False):
     fn = os.path.join(HERE, 'cloud_runs', f'REGRESS_{cand}.json'); now = snapshot(cand)
     if bless or not os.path.exists(fn): json.dump(now, open(fn, 'w'), indent=1, default=float); return dict(blessed=True, drift=[], changed=[])

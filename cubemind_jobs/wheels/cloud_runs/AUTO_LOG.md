@@ -740,3 +740,91 @@ sqlite3.OperationalError: database is locked
 - quiver_onehost: 81/125 gates closed; containers not solid both ways: none
 - quiver_onehost_bu: 77/126 gates closed; containers not solid both ways: ['knob_nuCP']
 - TEETH: all PASS
+
+## AUTO turn 2026-12-01 06:02
+- quiver_mirror gate U38:soft_scale: CLOSED -> OPEN
+- quiver_mirror light U38:soft_scale: IN -> OUT
+- quiver_mirror gate U39:lvs_barrier: OPEN -> CLOSED
+- quiver_mirror light U39:lvs_barrier: EDGE -> IN
+- quiver_mirror light U40:nu_inverse: IN -> EDGE
+- quiver_mirror light U40:nu_osc_scale: IN -> OUT
+- quiver_mirror light U45:LVS_closure: IN -> EDGE
+- quiver_mirror light U60:moduli_last: IN -> OUT
+- quiver_mirror gate U4:alpha_s: CLOSED -> OPEN
+- quiver_mirror light U4:alpha_s: IN -> OUT
+- quiver_mirror gate U4:n_s: CLOSED -> OPEN
+- quiver_mirror light U4:n_s: IN -> OUT
+- quiver_mirror gate U4:r: CLOSED -> OPEN
+- quiver_mirror light U4:r: IN -> OUT
+- quiver_mirror gate U4:running: CLOSED -> OPEN
+- quiver_mirror light U4:running: IN -> OUT
+- quiver_mirror gate U4:dNeff: CLOSED -> OPEN
+- quiver_mirror light U4:dNeff: IN -> OUT
+- quiver_mirror gate U4:alpha_drift: CLOSED -> OPEN
+- quiver_mirror light U4:alpha_drift: IN -> OUT
+- quiver_mirror gate U4:sum_mnu: CLOSED -> OPEN
+- quiver_mirror light U4:sum_mnu: IN -> OUT
+- quiver_mirror gate U4:delta_CP: CLOSED -> OPEN
+- quiver_mirror light U4:delta_CP: IN -> OUT
+- quiver_mirror gate U4:m_bb: CLOSED -> OPEN
+- quiver_mirror light U4:m_bb: IN -> OUT
+- quiver_mirror gate U4:Yp: CLOSED -> OPEN
+- quiver_mirror light U4:Yp: IN -> OUT
+- quiver_mirror gate U4:DH: CLOSED -> OPEN
+- quiver_mirror light U4:DH: IN -> OUT
+- quiver_mirror gate U12h:higgs_tanb: CLOSED -> OPEN
+- quiver_mirror light U12h:higgs_tanb: IN -> OUT
+- quiver_mirror gate U13:stability: CLOSED -> OPEN
+- quiver_mirror light U13:stability: IN -> OUT
+- quiver_mirror light U22:hidden_EFT: EDGE -> OUT
+- quiver_mirror: 77/134 gates closed; containers not solid both ways: none
+- quiver_onehost gate U38:soft_scale: CLOSED -> OPEN
+- quiver_onehost gate U39:susy_inflation: CLOSED -> OPEN
+- quiver_onehost gate U39:r_prediction: CLOSED -> OPEN
+- quiver_onehost gate U43:muon_mu_e_gamma: CLOSED -> OPEN
+- quiver_onehost gate U43:electron_EDM: CLOSED -> OPEN
+- quiver_onehost gate U43:neutron_EDM: CLOSED -> OPEN
+- quiver_onehost gate U48:self_interaction: CLOSED -> OPEN
+- quiver_onehost gate U53:a2_a3_meet: CLOSED -> OPEN
+- quiver_onehost light U53:a2_a3_meet: IN -> EDGE
+- quiver_onehost gate U12h:higgs_tanb: CLOSED -> OPEN
+- quiver_onehost gate U13:stability: CLOSED -> OPEN
+- quiver_onehost gate U13w0:wino0: CLOSED -> OPEN
+- quiver_onehost gate U12t:ewsb: CLOSED -> OPEN
+- quiver_onehost gate U13w:wino: CLOSED -> OPEN
+- quiver_onehost light U22:hidden_EFT: EDGE -> OUT
+- quiver_onehost: 68/125 gates closed; containers not solid both ways: ['knob_MN3']
+- quiver_onehost_bu gate U43:muon_mu_e_gamma: CLOSED -> OPEN
+- quiver_onehost_bu gate U43:electron_EDM: CLOSED -> OPEN
+- quiver_onehost_bu gate U43:neutron_EDM: CLOSED -> OPEN
+- quiver_onehost_bu gate U48:lensing_S8_Planck: CLOSED -> OPEN
+- quiver_onehost_bu gate U48:dark_condensation: CLOSED -> OPEN
+- quiver_onehost_bu gate U48:self_interaction: CLOSED -> OPEN
+- quiver_onehost_bu gate U54:LHC_wino: CLOSED -> OPEN
+- quiver_onehost_bu light U53:a2_a3_meet: EDGE -> OUT
+- quiver_onehost_bu gate U12h:higgs_tanb: CLOSED -> OPEN
+- quiver_onehost_bu gate U13w0:wino0: CLOSED -> OPEN
+- quiver_onehost_bu gate U12t:ewsb: CLOSED -> OPEN
+- quiver_onehost_bu gate U13w:wino: CLOSED -> OPEN
+- quiver_onehost_bu gate U22:hidden_EFT: CLOSED -> OPEN
+- quiver_onehost_bu light U22:hidden_EFT: IN -> EDGE
+- quiver_onehost_bu: 65/126 gates closed; containers not solid both ways: ['knob_nuCP']
+- knots.py quiver_mirror FAILED: n run
+    res = {a: float(b) for a, b in _fn(**kw).items()}
+                                   ~~~^^^^^^
+  File "<string>", line 199, in u9win
+NameError: name 'w0' is not defined. Did you mean: 'W0'?
+
+- knots.py quiver_onehost FAILED: n run
+    res = {a: float(b) for a, b in _fn(**kw).items()}
+                                   ~~~^^^^^^
+  File "<string>", line 199, in u9win
+NameError: name 'w0' is not defined. Did you mean: 'W0'?
+
+- knots.py quiver_onehost_bu FAILED: n run
+    res = {a: float(b) for a, b in _fn(**kw).items()}
+                                   ~~~^^^^^^
+  File "<string>", line 199, in u9win
+NameError: name 'w0' is not defined. Did you mean: 'W0'?
+
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T1 controls  FAIL  27/28 PASS ['c_u6'] | quiver_mirror   T2 wiring    FAIL  unwired dials []; loose data/strings ['fibre_ns_benchmark', 'fibre_Ne_benchmark'] | quiver_mirror   T6 numbers   FAIL  crashed []; non-finite outputs ['U12h tan beta from the Higgs mass.tanb_Higgs', 'U12h tan beta from the Higgs mass.mu_needed'] | quiver_mirror   T8 mirror    FAIL  differ ['u6hold_build.py', 'data_registry.json']; not in repo [] | quiver_onehost  T1 controls  FAIL  27/28 PASS ['c_u6'] | quiver_onehost  T2 wiring    FAIL  unwired dials []; loose data/strings ['fibre_ns_benchmark', 'fibre_Ne_benchmark']

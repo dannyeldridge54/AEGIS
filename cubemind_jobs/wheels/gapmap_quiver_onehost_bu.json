@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 05:40",
+ "t": "2026-12-01 06:02",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -281,9 +281,9 @@
    "note": "",
    "prepared": []
   },
-  "U53:a2_a3_meet is EDGE": {
+  "U53:a2_a3_meet is OUT": {
    "source": "A lens",
-   "kind": "fit",
+   "kind": "derivation",
    "closes": "see goalposts",
    "goalpost": null,
    "status": "open",
@@ -374,6 +374,15 @@
   "U24:Neff is OUT": {
    "source": "A lens",
    "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U22:hidden_EFT is EDGE": {
+   "source": "A lens",
+   "kind": "fit",
    "closes": "see goalposts",
    "goalpost": null,
    "status": "open",
@@ -1580,7 +1589,7 @@
   "[gate] U39:r_prediction": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "it is EDGE: the physics gap behind it",
+   "closes": "derive ['p']; it is EDGE: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1608,6 +1617,33 @@
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U43:muon_mu_e_gamma": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U43:electron_EDM": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U43:neutron_EDM": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1649,10 +1685,37 @@
    "note": "",
    "prepared": []
   },
+  "[gate] U48:lensing_S8_Planck": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "[gate] U48:extra_radiation": {
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U48:dark_condensation": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U48:self_interaction": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1742,7 +1805,7 @@
   "[gate] U64:portal_higgs": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "put its data in the registry with source/date and read it live",
+   "closes": "put its data in the registry with source/date and read it live; derive ['p']",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1766,6 +1829,15 @@
    "note": "",
    "prepared": []
   },
+  "[gate] U54:LHC_wino": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "[gate] U56:alpha_MZ": {
    "source": "referee gate",
    "kind": "gate",
@@ -1778,7 +1850,7 @@
   "[gate] U57:cores": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "put its data in the registry with source/date and read it live; derive ['dark_mismatch']; it is OUT: the physics gap behind it",
+   "closes": "put its data in the registry with source/date and read it live; derive ['W0', 'dark_mismatch']; it is OUT: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1787,7 +1859,7 @@
   "[gate] U57:cluster": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "put its data in the registry with source/date and read it live",
+   "closes": "put its data in the registry with source/date and read it live; derive ['p']",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1823,7 +1895,7 @@
   "[gate] U53:a2_a3_meet": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "it is EDGE: the physics gap behind it",
+   "closes": "it is OUT: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1946,10 +2018,55 @@
    "note": "",
    "prepared": []
   },
+  "[gate] U12h:higgs_tanb": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U13w0:wino0": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U12t:ewsb": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U13w:wino": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['p']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "[gate] U24:Neff": {
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U22:hidden_EFT": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['W0']; it is EDGE: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1976,7 +2093,7 @@
   "[container] knob_tauY": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive tauY_derived into [92.88654108835513, 97.53306141044021] (open)",
+   "closes": "derive tauY_derived into [1.0, 10000.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1985,7 +2102,7 @@
   "[container] knob_branch": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive branch_derived into [1e-06, 1.0] (open)",
+   "closes": "derive branch_derived into [1e-06, 0.0037013433611549126] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1994,7 +2111,7 @@
   "[container] knob_MN3": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN3_derived into [255907945775.00018, 280901228235.2257] (open)",
+   "closes": "derive MN3_derived into [10000000000.0, 1e+17] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2012,7 +2129,7 @@
   "[container] knob_eps_up": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive eps_up_derived into [0.003179994199846663, 0.0042620713902329] (open)",
+   "closes": "derive eps_up_derived into [0.0001, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2021,7 +2138,7 @@
   "[container] knob_eps_down": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive eps_down_derived into [0.016215734537172177, 0.02173356739009953] (open)",
+   "closes": "derive eps_down_derived into [0.0001, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2030,7 +2147,7 @@
   "[container] knob_eps_lepton": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive eps_lepton_derived into [0.050851011583246966, 0.06815441413189033] (open)",
+   "closes": "derive eps_lepton_derived into [0.0001, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2039,7 +2156,7 @@
   "[container] knob_q_up": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive q_up_derived into [0.766994400964416, 0.7723615252802989] (open)",
+   "closes": "derive q_up_derived into [0.1, 3.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2048,7 +2165,7 @@
   "[container] knob_q_down": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive q_down_derived into [0.4546910853834551, 0.4578728342691161] (open)",
+   "closes": "derive q_down_derived into [0.1, 3.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2057,7 +2174,7 @@
   "[container] knob_q_lepton": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive q_lepton_derived into [0.5231588888437055, 0.5417211580860906] (open)",
+   "closes": "derive q_lepton_derived into [0.1, 3.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2066,7 +2183,7 @@
   "[container] knob_MN2": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN2_derived into [600007053462.7106, 693117980148.895] (open)",
+   "closes": "derive MN2_derived into [100000000000.0, 1000000000000000.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2183,7 +2300,7 @@
   "[container] knob_S8": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive S8_derived into [0.022833385862544162, 0.031032844394261516] (open)",
+   "closes": "derive S8_derived into [0.02305336986068553, 0.031032844394261516] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2192,7 +2309,7 @@
   "[container] knob_beta": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive beta_derived into [0.16304913087745967, 0.3898281765667724] (open)",
+   "closes": "derive beta_derived into [0.01, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2237,7 +2354,7 @@
   "[container] knob_hid": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive hid_derived into [0.001, 1.0768278973809642] (open)",
+   "closes": "derive hid_derived into [0.001, 1000.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2300,10 +2417,19 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [2.7608157976024976e-13, 0.1] (open)",
+   "closes": "derive mgD_derived into [1.2341151826185707e-20, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "U53:a2_a3_meet is EDGE": {
+   "source": "A lens",
+   "kind": "fit",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 06:02",
    "prepared": []
   },
   "u6hold_build.py not in the repo copy": {

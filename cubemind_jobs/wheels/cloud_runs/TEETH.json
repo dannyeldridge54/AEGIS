@@ -1,12 +1,12 @@
 {
  "quiver_mirror": {
   "T1 controls": {
-   "PASS": true,
-   "detail": "27/27 PASS "
+   "PASS": false,
+   "detail": "27/28 PASS ['c_u6']"
   },
   "T2 wiring": {
-   "PASS": true,
-   "detail": "unwired dials []; loose data/strings []"
+   "PASS": false,
+   "detail": "unwired dials []; loose data/strings ['fibre_ns_benchmark', 'fibre_Ne_benchmark']"
   },
   "T3 rules": {
    "PASS": true,
@@ -21,30 +21,30 @@
    "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
-   "PASS": true,
-   "detail": "crashed []; non-finite outputs []"
+   "PASS": false,
+   "detail": "crashed []; non-finite outputs ['U12h tan beta from the Higgs mass.tanb_Higgs', 'U12h tan beta from the Higgs mass.mu_needed']"
   },
   "T7 field": {
    "PASS": true,
    "detail": "{'chi': 72.0, 'fold_room_whitney': 264.0, 'room_left': 240.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['u6hold_build.py', 'data_registry.json']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed [\"U6: ['eps_allowed']\"]"
   }
  },
  "quiver_onehost": {
   "T1 controls": {
-   "PASS": true,
-   "detail": "27/27 PASS "
+   "PASS": false,
+   "detail": "27/28 PASS ['c_u6']"
   },
   "T2 wiring": {
-   "PASS": true,
-   "detail": "unwired dials []; loose data/strings []"
+   "PASS": false,
+   "detail": "unwired dials []; loose data/strings ['fibre_ns_benchmark', 'fibre_Ne_benchmark']"
   },
   "T3 rules": {
    "PASS": true,
@@ -67,22 +67,22 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['u6hold_build.py', 'data_registry.json']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed [\"U6: ['eps_allowed']\"]"
   }
  },
  "quiver_onehost_bu": {
   "T1 controls": {
-   "PASS": true,
-   "detail": "27/27 PASS "
+   "PASS": false,
+   "detail": "27/28 PASS ['c_u6']"
   },
   "T2 wiring": {
-   "PASS": true,
-   "detail": "unwired dials []; loose data/strings []"
+   "PASS": false,
+   "detail": "unwired dials []; loose data/strings ['fibre_ns_benchmark', 'fibre_Ne_benchmark']"
   },
   "T3 rules": {
    "PASS": true,
@@ -105,12 +105,12 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['u6hold_build.py', 'data_registry.json']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed [\"U6: ['eps_allowed']\"]"
   }
  }
 }

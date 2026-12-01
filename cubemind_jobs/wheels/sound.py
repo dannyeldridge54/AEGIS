@@ -135,7 +135,76 @@ def chi2_drift(h, om, ob, w0, wa, beta, data=None, dN=0.0):
         else: p0 = (DM[j]/R - a)/sa; p1 = (DH[j]/R - b)/sb; c += (p0*p0 - 2*r*p0*p1 + p1*p1)*ir
     th = 100*0.9816*(rd*(1 + beta*math.log(1 + 1089.9)))/DM[-1]; return c + ((th - T_[0])/T_[1])**2
 _THmock = TH
+# ---- C251 speed: fit_drift on the closed-form linear map. Distances at a 5-point h stencil come from ONE batched matrix product (the same _plan/_de map as
+# chi2_drift), so dq/dh, d2q/dh2 are 4th-order finite differences and the beta dependence is analytic; full Newton in (h, beta) converges in a few steps.
+# Nelder-Mead (the old path, _fit_drift_nm) stays as the check: SOUND_FIT=nm forces it; every SOUND_NM_CHECK-th call (default 50; 0 = off) both run and
+# the closed form must reach a chi2 no worse than NM's (else the NM result is returned and a warning printed). Any non-convergence falls back to NM.
+_NMC = [0]
+def _qstencil(h, om, w0, wa, data, rd, dN=0.0, d=1e-4):
+    """observables / their beta factors at h + d*(-2..2): q[m, i] with pred_i = q_i * g_i(beta)."""
+    p = _plan(data); hs = h + d*np.arange(-2, 3); Om = om/hs/hs; Or = 4.18e-5/hs/hs*(1 + 0.2271*(3.044 + dN))/(1 + 0.2271*3.044)
+    X = np.stack((Om, Or, 1 - Om - Or), 1)@_de(p, w0, wa); S = np.where(X > 1e-12, np.sqrt(np.maximum(X, 1e-300)), 1e-6)
+    k = C/(100*hs); N = len(_ZP1); F = _ZP1/S[:, :N]; DM = (F[:, :p['K']]@p['Ms'].T)*k[:, None]; DMs = (F@p['Mc'])*k; DH = k[:, None]/S[:, N:]; cols = []
+    for j, (isV, z, *_r) in enumerate(_vals(data)):
+        if isV: cols.append((z*DM[:, j]**2*DH[:, j])**(1/3))
+        else: cols += [DM[:, j], DH[:, j]]
+    cols.append(1/DMs); return np.array(cols).T
+def _wmat(data, T_):
+    rows = _vals(data); n = sum(1 if r[0] else 2 for r in rows) + 1; W = np.zeros((n, n)); o = np.zeros(n); l = np.zeros(n); i = 0
+    for isV, z, a, sa, b, sb, r, ir, lz in rows:
+        if isV: W[i, i] = 1/sa**2; o[i] = a; l[i] = lz; i += 1
+        else:
+            W[i:i + 2, i:i + 2] = ir*np.array([[1/sa**2, -r/(sa*sb)], [-r/(sa*sb), 1/sb**2]]); o[i:i + 2] = a, b; l[i:i + 2] = lz; i += 2
+    W[i, i] = 1/T_[1]**2; o[i] = T_[0]; l[i] = math.log(1 + 1089.9); return W, o, l
+def _newton_drift(om, w0, wa, data, rd, T_, h, b, fix_b=False, it=300):
+    W, o, l = _wmat(data, T_); th = np.zeros(len(o), bool); th[-1] = True; c0 = 100*0.9816*rd; G_ = [None]
+    def parts(h, b):
+        Q = _qstencil(h, om, w0, wa, data, rd); d = 1e-4; q = Q[2]; q1 = (Q[0] - 8*Q[1] + 8*Q[3] - Q[4])/(12*d); q2 = (-Q[0] + 16*Q[1] - 30*Q[2] + 16*Q[3] - Q[4])/(12*d*d)
+        u = 1 + b*l; g = np.where(th, c0*u, 1/(rd*u)); g1 = np.where(th, c0*l, -l/(rd*u*u)); g2 = np.where(th, 0.0, 2*l*l/(rd*u**3))
+        e = q*g - o; We = W@e; J = np.stack((q1*g, q*g1), 1); Hs = 2*J.T@W@J; G_[0] = Hs.copy()
+        Hs[0, 0] += 2*We@(q2*g); Hs[0, 1] += 2*We@(q1*g1); Hs[1, 0] = Hs[0, 1]; Hs[1, 1] += 2*We@(q*g2)
+        return float(e@We), 2*J.T@We, Hs
+    c, gr, H = parts(h, b)
+    for _ in range(it):
+        if not (H[0, 0] > 0 and (fix_b or np.linalg.det(H) > 0)): H = G_[0]   # far from the minimum: Gauss-Newton (positive) curvature, line-searched
+        if fix_b: st = np.array([-gr[0]/H[0, 0], 0.0])
+        else: st = -np.linalg.solve(H, gr)
+        if H is not G_[0] and abs(st[0]) < 1e-10*abs(h) and abs(st[1]) < 1e-10*max(abs(b), 1e-6): return h + st[0], b + st[1], H   # full Newton step this small: quadratic, error ~ step^2
+        lam = 1.0
+        for _ls in range(40):
+            cn, gn, Hn = parts(h + lam*st[0], b + lam*st[1]); Gn = G_[0]
+            if cn <= c*(1 + 1e-14) + 1e-300: break
+            lam *= 0.5
+        else: return None
+        h, b = h + lam*st[0], b + lam*st[1]; c, gr, H = cn, gn, Hn; G_[0] = Gn
+    return None
+def _fit_drift_cf(om, ob, w0, wa, data=None):
+    T_ = TH if data is None else _THmock; dat = data or DESI; rd = _rd(om, ob, 0.0, 0.00064); best = None
+    for h0 in (0.66, 0.70):
+        r = _newton_drift(om, w0, wa, dat, rd, T_, h0, 0.0)
+        if r is None: return None
+        f = chi2_drift(r[0], om, ob, w0, wa, r[1], data)
+        if best is None or f < best[2]: best = (r[0], r[1], f, r[2])
+    h, b, fun, Hb = best; e = 2e-3; dhdb = -Hb[0, 1]/Hb[0, 0] if Hb[0, 0] > 0 else 0.0   # profile path h(beta) to first order: Newton starts on it
+    from scipy.optimize import minimize_scalar
+    def prof(bb):   # same profile as the NM path (h on [0.55, 0.85]), solved exactly; the bounded search only if the optimum leaves the box
+        r = _newton_drift(om, w0, wa, dat, rd, T_, min(max(h + dhdb*(bb - b), 0.56), 0.84), bb, fix_b=True)
+        if r is not None and 0.55 <= r[0] <= 0.85: return chi2_drift(r[0], om, ob, w0, wa, bb, data)
+        return minimize_scalar(lambda hh: chi2_drift(hh, om, ob, w0, wa, bb, data), bounds=(0.55, 0.85), method='bounded').fun
+    p0 = fun if 0.55 <= h <= 0.85 else prof(b); c2 = (prof(b + e) - 2*p0 + prof(b - e))/e**2   # inside the box the profile at b IS the joint minimum
+    return dict(beta=b, sigma=math.sqrt(2/c2) if c2 > 0 else float('inf'), h=h, chi2=fun, chi2_nodrift=fit_h(om, ob, w0, wa)[0])
 def fit_drift(om, ob, w0, wa, data=None):
+    mode = os.environ.get('SOUND_FIT', 'cf')
+    if mode == 'nm': return _fit_drift_nm(om, ob, w0, wa, data)
+    r = _fit_drift_cf(om, ob, w0, wa, data)
+    if r is None: return _fit_drift_nm(om, ob, w0, wa, data)
+    _NMC[0] += 1; N = int(os.environ.get('SOUND_NM_CHECK', '50') or 0)
+    if N > 0 and _NMC[0] % N == 0:
+        s = _fit_drift_nm(om, ob, w0, wa, data)
+        if r['chi2'] > s['chi2']*(1 + 1e-9):
+            print(f'sound.fit_drift: closed form chi2 {r["chi2"]:.10g} > NM {s["chi2"]:.10g} at {(om, ob, w0, wa)}; NM result used', file=sys.stderr); return s
+    return r
+def _fit_drift_nm(om, ob, w0, wa, data=None):
     from scipy.optimize import minimize
     F = lambda x: chi2_drift(x[0], om, ob, w0, wa, x[1], data)
     best = min((minimize(F, [h0, 0.0], method='Nelder-Mead', options=dict(xatol=1e-7, fatol=1e-9, maxiter=2000)) for h0 in (0.66, 0.70)), key=lambda r: r.fun)
@@ -194,7 +263,7 @@ def _fingerprint():
     if _FP is not None: return _FP
     import hashlib, inspect, boltz as B_, scipy
     R = REG()   # sidecar cache (a speed shortcut only): the probe key last computed for this exact source + registry; a source edit re-runs the probes and the NUMBERS decide the key
-    sh = hashlib.sha256((''.join(inspect.getsource(f) for f in (_rd, _rd_ratio, _plan, _vals, _de, _bao_cmb, model, chi2_drift, fit_drift, fit_coupled, fit_h, _u58.__wrapped__, _u59.__wrapped__, _fingerprint))
+    sh = hashlib.sha256((''.join(inspect.getsource(f) for f in (_rd, _rd_ratio, _plan, _vals, _de, _bao_cmb, model, chi2_drift, fit_drift, _fit_drift_nm, _fit_drift_cf, _newton_drift, _qstencil, _wmat, fit_coupled, fit_h, _u58.__wrapped__, _u59.__wrapped__, _fingerprint))
                          + inspect.getsource(B_) + repr((R['omega_m'], R['omega_b'], R['N_eff'], DESI, TH, np.__version__, scipy.__version__))).encode()).hexdigest()[:16]
     side = os.path.join(HERE, 'cloud_runs', f'.ruler_fp_{sh}.txt')
     try:
