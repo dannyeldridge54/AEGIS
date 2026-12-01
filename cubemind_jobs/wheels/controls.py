@@ -169,9 +169,15 @@ def c_lya():   # C284: horizon at equality in band [60, 200] Mpc; k_D at 19 keV 
     ns = {}; exec(_cut('_lya_kD'), {'math': math}, ns); f = ns['_lya_kD']
     eta_eq = (1/3400)*2997.9/math.sqrt(4.15e-5); k19 = f(19e-6); hand = math.sqrt(4.15e-5)/(2997.9*2.348e-13/19e-6)   # C284 deviation: prereg hand value 2.4e2 used g_s 10.75 at 19 keV; the locked model (g_s 3.91 below m_e/3) gives 174
     return dict(PASS=60 <= eta_eq <= 200 and abs(k19/hand - 1) < 1e-9 and abs(k19/174 - 1) < 0.01, eta_eq_Mpc=eta_eq, kD_19keV=k19)
+def c_coverage3():   # C285: M_W and Bs->mumu pulls - unit code vs closed form, and vs the hand values
+    mz2 = (91.1876/1e8)**2/math.pi; pw = (80.357*(1 + mz2) - 80.3625)/math.hypot(0.006, 0.0077); pm = (3.64e-9*(1 + (80.37/1e8)**2) - 3.34e-9)/math.hypot(0.12e-9, 0.27e-9)
+    ns = {'math': math, 'L': {'IN': 0.0, 'EDGE': 1.0, 'OUT': 2.0}, '__import__': __import__}; exec(_cut('u66') + _cut('u67'), ns)
+    a, b = ns['u66'](1e8), ns['u67'](1e8)
+    ok = abs(a['MW_pull'] - pw) < 1e-12 and abs(b['Bsmumu_pull'] - pm) < 1e-12 and abs(pw + 0.5635) < 1e-3 and abs(pm - 1.0152) < 1e-3
+    return dict(PASS=ok, MW_pull=pw, Bsmumu_pull=pm)
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage, c_coverage2, c_dd, c_lya):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage, c_coverage2, c_dd, c_lya, c_coverage3):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

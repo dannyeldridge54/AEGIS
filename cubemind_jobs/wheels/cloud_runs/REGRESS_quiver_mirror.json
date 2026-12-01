@@ -1,10 +1,10 @@
 {
- "reg": "a77ecd6a226d",
+ "reg": "0f7e43bf589b",
  "field": "68fe2c46e823",
  "helpers": "bdab5c58f72d",
  "units": {
   "U1": {
-   "version": "fd5408a8babf",
+   "version": "445e5f476e6c",
    "out": {
     "E_32": 8.89274510039729,
     "P": 7.298308147307765
@@ -456,7 +456,7 @@
    }
   },
   "U42": {
-   "version": "bbcebef477e9",
+   "version": "603279b69be7",
    "out": {
     "chi2_f": 181.3494235750825,
     "k_f": 11.0,
@@ -640,7 +640,7 @@
    }
   },
   "U12h": {
-   "version": "29d1c2224e1e",
+   "version": "2bcad6b64ba0",
    "out": {
     "tanb_Higgs": 1.2355412373784234,
     "mu_needed": 0.5557948262714317,
@@ -712,7 +712,7 @@
    }
   },
   "U24": {
-   "version": "44aec391d390",
+   "version": "40324256851c",
    "out": {
     "g_dec": 106.75,
     "dN_dark": 0.3703468376038558,
@@ -750,7 +750,7 @@
    }
   },
   "U16": {
-   "version": "2fc514b408a1",
+   "version": "710e0ef432ef",
    "out": {
     "eps": 0.15561126229217323,
     "light_pattern": 0.0
@@ -797,18 +797,21 @@
    }
   },
   "U20": {
-   "version": "1300cc3e1f95",
+   "version": "3e1b5b5e60b6",
    "out": {
     "m_p": 916.0570792682616,
     "light_mp": 0.0
    }
   },
   "U67": {
-   "version": "e1bfd9c5fb42",
+   "version": "016f78ead6d8",
    "out": {
     "bsg_pred": 0.0003540000000000003,
     "bsg_pull": 0.21185679930352994,
-    "light_bsgamma": 0.0
+    "Bsmumu_pred": 3.640000000000003e-09,
+    "Bsmumu_pull": 1.0153461651336295,
+    "light_bsgamma": 0.0,
+    "light_Bsmumu": 0.0
    }
   },
   "U75": {
@@ -821,11 +824,14 @@
    }
   },
   "U66": {
-   "version": "84bb16ed3309",
+   "version": "78f5af8395ee",
    "out": {
     "ST_shift": 3.426186731832096e-16,
     "chi2_ST": 0.5164125418127752,
-    "light_EW_precision": 0.0
+    "MW_pred": 80.35700000000004,
+    "MW_pull": -0.5634287786943495,
+    "light_EW_precision": 0.0,
+    "light_MW": 0.0
    }
   },
   "POST_thread": {

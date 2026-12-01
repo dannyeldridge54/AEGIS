@@ -209,7 +209,8 @@ def u10(r_mod, Ginf, Gphi, knob_zGM=0.0, knob_zD=0.0):   # C265 (PREREG_C265_U10
 def u66(M_S):   # C279 electroweak precision: heavy states decouple, (S, T) = (0, 0) up to (M_Z/M_S)^2/pi; 2D chi2 with the PDG correlation
     R = __import__('regcache').load(); S, sS = R['EW_S'][:2]; T, sT = R['EW_T'][:2]; rho = R['EW_ST_corr'][0]
     dec = (91.1876/max(M_S, 1e-30))**2/math.pi; ps, pt = (dec - S)/sS, (dec - T)/sT; chi2 = (ps*ps - 2*rho*ps*pt + pt*pt)/(1 - rho*rho)
-    return dict(ST_shift=dec, chi2_ST=chi2, light_EW_precision=L['IN'] if (chi2 < 6.18 and dec < 1e-2) else (L['EDGE'] if chi2 < 11.8 else L['OUT']))
+    mw = R['MW_SM'][0]*(1 + dec); pw = (mw - R['MW_meas'][0])/math.hypot(R['MW_SM'][1], R['MW_meas'][1])   # C285
+    return dict(ST_shift=dec, chi2_ST=chi2, MW_pred=mw, MW_pull=pw, light_EW_precision=L['IN'] if (chi2 < 6.18 and dec < 1e-2) else (L['EDGE'] if chi2 < 11.8 else L['OUT']), light_MW=L['IN'] if abs(pw) < 2 else (L['EDGE'] if abs(pw) < 3 else L['OUT']))
 def u70(M_s_in):   # C279 stellar cooling / SN1987A for the closed-string QCD axion (f_a = M_s as U41); conservative |E/N - 1.92| <= 10
     R = __import__('regcache').load(); fa = M_s_in; ma = 5.69e-6*(1e12/max(fa, 1e-30)); gag = (1/137.036)/(2*math.pi*max(fa, 1e-30))*10.0
     return dict(f_a_GeV=fa, m_a_eV=ma, g_agamma_max=gag, light_stellar_axion=L['IN'] if (fa > R['axion_fa_SN1987A'][0] and gag < R['axion_gag_R2'][0]) else L['OUT'])
@@ -221,7 +222,8 @@ def u74(sum_mnu_eV):   # C279 KATRIN: m_beta <= sum m_nu; sufficient test
     R = __import__('regcache').load(); return dict(light_katrin=L['IN'] if sum_mnu_eV < R['katrin_mnu'][0] else L['EDGE'])
 def u67(M_S):   # C282 FCNC b -> s gamma: heavy states at >= M_S shift the rate by (M_W/M_S)^2
     R = __import__('regcache').load(); e, se = R['bsg_exp'][:2]; s, ss = R['bsg_SM'][:2]; dl = (80.37/max(M_S, 1e-30))**2; br = s*(1 + dl); pull = (br - e)/math.sqrt(se*se + ss*ss)
-    return dict(bsg_pred=br, bsg_pull=pull, light_bsgamma=L['IN'] if (abs(pull) < 2 and dl < 1e-2) else (L['EDGE'] if abs(pull) < 3 else L['OUT']))
+    bm = R['Bsmumu_SM'][0]*(1 + dl); pm = (bm - R['Bsmumu_meas'][0])/math.hypot(R['Bsmumu_SM'][1], R['Bsmumu_meas'][1])   # C285
+    return dict(bsg_pred=br, bsg_pull=pull, Bsmumu_pred=bm, Bsmumu_pull=pm, light_bsgamma=L['IN'] if (abs(pull) < 2 and dl < 1e-2) else (L['EDGE'] if abs(pull) < 3 else L['OUT']), light_Bsmumu=L['IN'] if abs(pm) < 2 else (L['EDGE'] if abs(pm) < 3 else L['OUT']))
 def _kappa_chi2(kp, K):   # C282: side of the asymmetric error facing the prediction
     return sum(((kp - c)/(up if kp > c else dn))**2 for c, up, dn in K.values())
 def u75(M_S):   # C282 Higgs couplings: heavy doublet at ~M_S, kappa_i = 1 + (m_h/M_S)^2
@@ -717,9 +719,9 @@ rows = [
  ('U65 blow-up inflation reference lens (C224, not counted)', E('U65', ['m32', 'Vol', 'gs_m', 'chi'], ['blowup_As_ratio', 'blowup_ns', 'blowup_r', 'light_blowup_cobe', 'light_blowup_ns'], __import__('blowup').u65), 'OPEN'),
  ('U72 Lyman-alpha reach of the dark acoustic scale (C284)', E('U72', ['dD_a', 'dD_e', 'dD_p', 'xi_D'], ['dark_rec_T_GeV', 'dao_kD_Mpc', 'light_lyman_alpha'], u72), 'OPEN'),
  ('U68 dark-ion direct detection (C283)', E('U68', ['eps_D', 'dD_p', 'dD_e'], ['dd_sigma_n', 'dd_limit', 'dd_ratio', 'dd_eps_max', 'light_direct_detection'], u68), 'OPEN'),
- ('U67 FCNC b to s gamma (C282)', E('U67', ['M_S'], ['bsg_pred', 'bsg_pull', 'light_bsgamma'], u67), 'OPEN'),
+ ('U67 FCNC b to s gamma (C282)', E('U67', ['M_S'], ['bsg_pred', 'bsg_pull', 'Bsmumu_pred', 'Bsmumu_pull', 'light_bsgamma', 'light_Bsmumu'], u67), 'OPEN'),
  ('U75 Higgs couplings kappa (C282)', E('U75', ['M_S'], ['kappa_pred', 'kappa_chi2', 'kappa_p', 'light_higgs_couplings'], u75), 'OPEN'),
- ('U66 electroweak precision S,T (C279)', E('U66', ['M_S'], ['ST_shift', 'chi2_ST', 'light_EW_precision'], u66), 'OPEN'),
+ ('U66 electroweak precision S,T (C279)', E('U66', ['M_S'], ['ST_shift', 'chi2_ST', 'MW_pred', 'MW_pull', 'light_EW_precision', 'light_MW'], u66), 'OPEN'),
  ('U70 stellar cooling and SN1987A axion (C279)', E('U70', ['M_s_in'], ['f_a_GeV', 'm_a_eV', 'g_agamma_max', 'light_stellar_axion'], u70), 'OPEN'),
  ('U73 black-hole superradiance (C279)', E('U73', ['M_s_in'], ['superrad_margin', 'light_superradiance'], u73), 'OPEN'),
  ('U74 KATRIN m_beta (C279)', E('U74', ['sum_mnu_eV'], ['light_katrin'], u74), 'OPEN'),

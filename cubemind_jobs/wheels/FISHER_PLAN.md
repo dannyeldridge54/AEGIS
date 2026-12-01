@@ -152,7 +152,22 @@ beta_calibrated, cS, c_H, c_tree, rho_w.
 | O9 | Direct neutrino mass (KATRIN m_β) | the inverse-seesaw spectrum (U40) | U74 m_β | KATRIN latest bound (2024/2025) |
 | O10 | Higgs couplings (LHC κ fits) | high-scale SUSY + quiver Higgs: should be SM-like; test, not assume | U75 Higgs couplings | ATLAS/CMS combined κ values |
 
-**Check for every new unit:**
+**Status (09:00 CT): 9 of 10 scored, all with a prereg, a control, sourced data, and teeth PASS. Controls 34/34.**
+
+| # | Unit | Prereg | Result (lbu / one-host / blow-up / mirror) |
+|---|---|---|---|
+| O1 | U66 S,T + M_W | C279, C285 | IN on all four (χ²_ST 0.52; M_W pull −0.56) |
+| O2 | U67 b→sγ + B_s→μμ | C282, C285 | IN on all four (pulls 0.21, +1.02); ε_K has no single SM number (not scored) |
+| O3 | U68 dark-ion direct detection | C283 | IN on all four. New tightest ceiling on the photon lace eps_D: lbu 1.3e-10; **blow-up 1.8e-12, headroom 1.8×** |
+| O4 | indirect detection | context only | Planck p_ann registered. Pending: the residual symmetric fraction of the asymmetric dark baryons and f_eff via the photon lace |
+| O5 | U70 stellar / SN1987A | C279 | IN on all four (f_a about 2e15 GeV) |
+| O6 | τ_reion | already context (C189) | The audit had missed it. τ_reio was re-checked against PDG 2026 |
+| O7 | U72 Lyman-α reach | C284 | IN on lbu, one-host and mirror (k_D 2e5–1e6 Mpc⁻¹). **EDGE on the blow-up** (dark recombination at 19 keV, k_D 172 Mpc⁻¹): needs the full DAO → Lyman-α mapping |
+| O8 | U73 superradiance | C279 | IN on all four (f_a 150× below the band) |
+| O9 | U74 KATRIN | C279 | IN on all four |
+| O10 | U75 Higgs κ | C282 | IN on all four (χ² 1.90/8, p 0.98; ATLAS 2608.07332) |
+
+**Every new unit was checked for:**
 - a prereg (C279) locked before scoring;
 - a control (published benchmark reproduced);
 - registry entries with source and date;
@@ -194,7 +209,7 @@ beta_calibrated, cS, c_H, c_tree, rho_w.
 1. **Geometry engine, plus the physics batch in parallel** (barrier depth, A_s, DE–DM coupling; one prereg; agent + main under the lock).
    - Geometry jobs from the register: h21± and the O3 count (G-none); the chiral index / 3 families (G01); a flux-vacuum W0 (G13/G26); Yukawa textures from the 18-field superpotential (G21/G32/G48/G49); τ_Y from the D7 cycle (G33); dark-wall geometry at the second dP point (G27); the hidden-condensate scale (G61).
    - Exit: exact h21±; O3 count agreeing two ways; each geometry number compared to its pinched window; batch results scored against its prereg.
-1b. **Coverage units O1–O10** (EW precision, FCNC, direct detection, indirect detection, stellar cooling, τ_reion, Lyman-α, BH superradiance, KATRIN m_β, Higgs couplings): prereg C279 first; data sourced with dates; a published-benchmark control each.
+1b. **[DONE 09:00 except O4] Coverage units O1–O10** (EW precision, FCNC, direct detection, indirect detection, stellar cooling, τ_reion, Lyman-α, BH superradiance, KATRIN m_β, Higgs couplings): prereg C279 first; data sourced with dates; a published-benchmark control each.
    - Exit: 10 units on the board; controls PASS; T2/T3 PASS; results scored against C279.
    - Risk: the host polytope may be missing. Fallback: Kreuzer–Skarke via pip or GitHub; report if unavailable.
 2. **Margin rewriter + light kinds + residuals by registry key + coverage audit.**

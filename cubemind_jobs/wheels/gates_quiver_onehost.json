@@ -2135,9 +2135,24 @@
  "U67:bsgamma": {
   "gate": "CLOSED",
   "checks": {
-   "1 sourced": "registry: bsg_exp, bsg_SM",
-   "2 locked": "C282",
-   "3 controlled": "controls.c_coverage2",
+   "1 sourced": "registry: bsg_exp, bsg_SM, Bsmumu_meas, Bsmumu_SM",
+   "2 locked": "C285",
+   "3 controlled": "controls.c_coverage3",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U67:Bsmumu": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: bsg_exp, bsg_SM, Bsmumu_meas, Bsmumu_SM",
+   "2 locked": "C285",
+   "3 controlled": "controls.c_coverage3",
    "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
@@ -2165,9 +2180,24 @@
  "U66:EW_precision": {
   "gate": "CLOSED",
   "checks": {
-   "1 sourced": "registry: EW_S, EW_T, EW_ST_corr",
-   "2 locked": "C279",
-   "3 controlled": "controls.c_coverage",
+   "1 sourced": "registry: EW_S, EW_T, EW_ST_corr, MW_meas",
+   "2 locked": "C285",
+   "3 controlled": "controls.c_coverage3",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U66:MW": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: EW_S, EW_T, EW_ST_corr, MW_meas",
+   "2 locked": "C285",
+   "3 controlled": "controls.c_coverage3",
    "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
