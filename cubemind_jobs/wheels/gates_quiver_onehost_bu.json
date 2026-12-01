@@ -416,6 +416,21 @@
   ],
   "light": "EDGE"
  },
+ "U43:neutron_lifetime_beam_JPARC": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, a_mu_exp, a_mu_SM, mu_e_gamma_90",
+   "2 locked": "C115",
+   "3 controlled": "breath/hydrogen (U46)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
  "U43:neutron_n_nbar": {
   "gate": "CLOSED",
   "checks": {

@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "seconds": 2.13,
+ "seconds": 1.63,
  "nodes": {
   "field": {
    "id": "field",
@@ -1479,6 +1479,22 @@
    "parent": "R4/S14/U43",
    "unit": "U43",
    "value": -0.9302951689374809
+  },
+  "R4/S14/U43/light_neutron_lifetime_beam_JPARC": {
+   "id": "R4/S14/U43/light_neutron_lifetime_beam_JPARC",
+   "label": "light_neutron_lifetime_beam_JPARC",
+   "layer": "quantity",
+   "parent": "R4/S14/U43",
+   "unit": "U43",
+   "value": "IN"
+  },
+  "R4/S14/U43/pull_neutron_lifetime_beam_JPARC": {
+   "id": "R4/S14/U43/pull_neutron_lifetime_beam_JPARC",
+   "label": "pull_neutron_lifetime_beam_JPARC",
+   "layer": "quantity",
+   "parent": "R4/S14/U43",
+   "unit": "U43",
+   "value": 1.8112101397110185
   },
   "R4/S14/U43/light_neutron_n_nbar": {
    "id": "R4/S14/U43/light_neutron_n_nbar",
@@ -5981,7 +5997,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7f270cf86f20>",
+           "value": "<function <lambda> at 0x7f3a9ce02160>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -14712,7 +14728,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7f270f913840>",
+       "value": "<generator object <genexpr> at 0x7f3a9f867ae0>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -16475,7 +16491,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7f270cdf5ff0>",
+     "value": "<generator object <genexpr> at 0x7f3a9cde29b0>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -20833,7 +20849,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f270ce52c00>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f3a9ce02480>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -23803,7 +23819,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f270cdb4180>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f3a9cded440>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -25935,7 +25951,8 @@
    "U42:up_masses": 92.17295547908569
   },
   "knob_n_dark": {
-   "U43:neutron_lifetime_beam": 11.759479876102086
+   "U43:neutron_lifetime_beam": 11.759479876102086,
+   "U43:neutron_lifetime_beam_JPARC": 7.266746705599674
   },
   "knob_Li7": {
    "U44:BBN_elements_Li7H": -9.943458792139417
@@ -26026,6 +26043,9 @@
   },
   "U43:neutron_lifetime_beam": {
    "knob_n_dark": 11.759479876102086
+  },
+  "U43:neutron_lifetime_beam_JPARC": {
+   "knob_n_dark": 7.266746705599674
   },
   "U44:BBN_elements_Li7H": {
    "knob_Li7": -9.943458792139417
@@ -27156,7 +27176,7 @@
      "tanb_in",
      "theta_a"
     ],
-    "lights_IN": 23,
+    "lights_IN": 24,
     "lights_not_IN": [],
     "hands_to_later": {}
    },
@@ -27364,6 +27384,7 @@
   "U43:neutron_EDM": "IN",
   "U43:neutron_lifetime_bottle": "IN",
   "U43:neutron_lifetime_beam": "IN",
+  "U43:neutron_lifetime_beam_JPARC": "IN",
   "U43:neutron_n_nbar": "IN",
   "U44:inflation_H_inf_lt_M_s": "IN",
   "U44:reheating_T_rh_gt_5_MeV": "IN",
@@ -27794,6 +27815,12 @@
    "residual": -0.9302951689374809,
    "margin": -0.7654005377967675,
    "pull": -0.9302951689374809
+  },
+  "U43:neutron_lifetime_beam_JPARC": {
+   "kind": "pull",
+   "residual": 1.8112101397110185,
+   "margin": -0.09915197321020848,
+   "pull": 1.8112101397110185
   },
   "U43:neutron_n_nbar": {
    "kind": "pull",

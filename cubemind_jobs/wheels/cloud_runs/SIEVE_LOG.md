@@ -410,3 +410,23 @@
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC'] | quiver_onehost  T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC'] | quiver_onehost_bu T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC'] | quiver_onehost_lbu T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC']
 - drift check: none
 - timing build 5.3s parity 5.7s fit 29.0s intake 0.0s report+map 36.7s dissect 8.9s lens 1.9s inventory 4.1s bookkeeping 119.8s controls 13.5s sieve tests 55.5s teeth 15.5s total 309.5s
+
+## SIEVE cycle 2026-12-01 12:25
+- PARITY PASS / SIGN PASS
+- quiver_onehost_lbu: score 16 (island holds); not IN ['U36:O3_poles', 'U39:lvs_barrier', 'U43:neutron_lifetime_beam', 'U63:scalar_axion']; chi2/dof 1.40 (p 0.087); n_eff 8; dead 18
+- quiver_onehost: score 60 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U57:cores', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.59 (p 0.042); n_eff 12; dead 23
+- quiver_onehost_bu: score 76 (island holds); not IN ['U36:O3_poles', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U4:n_s', 'U53:a2_a3_meet', 'U57:cores', 'U63:scalar_axion', 'U72:lyman_alpha', 'U76:cmb_spectra']; chi2/dof 2.50 (p 0.00012); n_eff 11; dead 19
+- quiver_mirror: score 152 (island holds); not IN ['U29:breaking_during_inflation', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_CP', 'U42:nu_split', 'U42:up_masses', 'U55:knob_down', 'U55:knob_lepton', 'U55:knob_up', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.62 (p 0.038); n_eff 13; dead 17
+- lens: 14 cells, 0 Holm hits
+- inventory: 
+- bookkeeping for 4 of 4 candidates (the rest unchanged)
+- background explorer result check: PASS
+- background explorer: cached or queued
+- background cmb: cached or queued
+- background cmb_slow: cached or queued
+- background mcmc: cached or queued
+- controls 44 PASS
+- sieve tests 11/11 PASS
+- TEETH: all PASS
+- drift check: none
+- timing build 7.8s parity 3.7s fit 22.5s intake 0.0s report+map 31.2s dissect 7.1s lens 1.7s inventory 3.6s bookkeeping 111.9s controls 13.3s sieve tests 47.3s teeth 12.4s total 272.5s

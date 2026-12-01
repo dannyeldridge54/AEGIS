@@ -1,17 +1,17 @@
 {
  "quiver_onehost_lbu": {
-  "score_old": 12,
-  "score_new": 12,
+  "score_old": 16,
+  "score_new": 16,
   "light_diffs": [],
   "sign_mismatch": [],
   "kinds": {
    "bound": 88,
    "condition": 42,
    "discrete": 21,
-   "pull": 38
+   "pull": 39
   },
-  "seconds_first": 2.74,
-  "seconds_repeat": 0.026,
+  "seconds_first": 0.199,
+  "seconds_repeat": 0.0219,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -47,10 +47,10 @@
    "bound": 86,
    "condition": 42,
    "discrete": 22,
-   "pull": 38
+   "pull": 39
   },
-  "seconds_first": 0.084,
-  "seconds_repeat": 0.0277,
+  "seconds_first": 0.061,
+  "seconds_repeat": 0.0221,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -89,10 +89,10 @@
    "bound": 88,
    "condition": 42,
    "discrete": 21,
-   "pull": 38
+   "pull": 39
   },
-  "seconds_first": 0.094,
-  "seconds_repeat": 0.0178,
+  "seconds_first": 0.042,
+  "seconds_repeat": 0.0221,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -130,10 +130,10 @@
    "bound": 82,
    "condition": 42,
    "discrete": 22,
-   "pull": 38
+   "pull": 39
   },
-  "seconds_first": 0.065,
-  "seconds_repeat": 0.0255,
+  "seconds_first": 0.041,
+  "seconds_repeat": 0.0225,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",

@@ -17,8 +17,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": false,
-   "detail": "closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC']"
+   "PASS": true,
+   "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
    "PASS": true,
@@ -59,8 +59,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": false,
-   "detail": "closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC']"
+   "PASS": true,
+   "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
    "PASS": true,
@@ -101,8 +101,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": false,
-   "detail": "closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC']"
+   "PASS": true,
+   "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
    "PASS": true,
@@ -143,8 +143,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": false,
-   "detail": "closed but should not be []; gate cards out of step with lenses ['U43:neutron_lifetime_beam_JPARC']"
+   "PASS": true,
+   "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
    "PASS": true,
