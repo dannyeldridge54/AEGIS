@@ -27,7 +27,8 @@
   0.0062,
   0.0052,
   "ACT DR6 extended, 2503.14454",
-  "2025-03"
+  "2025-03",
+  "checked 2026-11-30: ACT DR6 2025 still the latest"
  ],
  "N_eff": [
   2.99,
@@ -76,13 +77,15 @@
   0.028,
   null,
   "KamLAND-Zen, 2406.11438",
-  "2024-06"
+  "2024-06",
+  "checked 2026-11-30: KamLAND-Zen 2024 still the best"
  ],
  "proton_e_pi0_90": [
   2.4e+34,
   null,
   "Super-K I-IV, 2010.16098",
-  "2020-12"
+  "2020-12",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "gluino_lower": [
   2250.0,
@@ -106,7 +109,8 @@
    0.205
   ],
   "DESI DR2+CMB, 2503.14738 (rho -0.55, D1627)",
-  "2025-03"
+  "2025-03",
+  "checked 2026-11-30: DESI DR2 still the latest"
  ],
  "DESI_w0wa_Union3": [
   [
@@ -118,7 +122,8 @@
    0.29
   ],
   "DESI DR2+CMB (rho -0.54, D1627)",
-  "2025-03"
+  "2025-03",
+  "checked 2026-11-30: DESI DR2 still the latest"
  ],
  "DESI_w0wa_DESY5": [
   [
@@ -130,7 +135,8 @@
    0.215
   ],
   "DESI DR2+CMB (rho -0.59, D1627)",
-  "2025-03"
+  "2025-03",
+  "checked 2026-11-30: DESI DR2 still the latest"
  ],
  "m_h": [
   125.13,
@@ -148,19 +154,22 @@
   4.7e-12,
   null,
   "BNL E871, PRL 81 (1998) 5734: BR(K_L -> mu e) < 4.7e-12 (90% CL); PS leptoquark bound ~1.9e3 TeV",
-  "1998"
+  "1998",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "alpha_dot_over_alpha": [
   1e-18,
   1.1e-18,
   "Yb+ E3/E2 clocks, Lange et al. PRL 126 (2021) 011102, per year",
-  "2021"
+  "2021",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "EP_eta_microscope": [
   -1.5e-15,
   2.7e-15,
   "MICROSCOPE final, Touboul et al. PRL 129 (2022) 121102 (stat+syst in quadrature)",
-  "2022"
+  "2022",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "monopole_flux_90": [
   1.4e-16,
@@ -173,19 +182,22 @@
   2.4e-15,
   6.5e-16,
   "NANOGrav 15yr, ApJL 951 (2023) L8: A at f = 1/yr, gamma = 13/3",
-  "2023"
+  "2023",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "beta_birefringence_deg": [
   0.277,
   0.057,
   "ACT + Planck (pre-lock value logged in D229); not absolutely calibrated - record rule BIREF-NULL scores only calibrated measurements",
-  "2025"
+  "2025",
+  "checked 2026-11-30: ACT+Planck 2025 still the latest"
  ],
  "Gmu_cosmic_strings_max": [
   1e-10,
   null,
   "NANOGrav 15yr new-physics search, ApJL 951 (2023) L11: stable Nambu-Goto strings G mu < ~1e-10",
-  "2023"
+  "2023",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "eta_B": [
   6.162749999999999e-10,
@@ -204,7 +216,8 @@
   16.82,
   0.01,
   "PDG: m_tau/m_mu",
-  "2024"
+  "2024",
+  "checked 2026-11-30: retired (kept)"
  ],
  "y_u": [
   7.04e-06,
@@ -321,25 +334,29 @@
   0.00116592033,
   6.2e-10,
   "Muon g-2 Theory Initiative WP 2025, 2505.21476 (lattice HVP)",
-  "2025-05"
+  "2025-05",
+  "checked 2026-11-30: WP 2025 still the standard"
  ],
  "mu_e_gamma_90": [
   1.5e-13,
   null,
   "MEG II 2504.15711, 90% CL",
-  "2025-04"
+  "2025-04",
+  "checked 2026-11-30: MEG II 2025 still the best"
  ],
  "d_e_90": [
   4.1e-30,
   null,
   "JILA HfF+ (Roussy et al. Science 2023), e cm 90% CL",
-  "2023-07"
+  "2023-07",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "d_n_90": [
   1.8e-26,
   null,
   "PSI nEDM (Abel et al. PRL 2020), e cm 90% CL",
-  "2020-02"
+  "2020-02",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "tau_n_bottle": [
   877.83,
@@ -358,19 +375,22 @@
   0.97367,
   0.00032,
   "superallowed 0+->0+ (Hardy-Towner 2020)",
-  "2020-10"
+  "2020-10",
+  "checked 2026-11-30: PDG 2024 average consistent (0.97367(32)); kept"
  ],
  "gA_lambda": [
   1.2754,
   0.0013,
   "PDG |g_A/g_V|",
-  "2024-06"
+  "2024-06",
+  "checked 2026-11-30: PDG 2024 still current"
  ],
  "nnbar_free_90": [
   86000000.0,
   null,
   "ILL free n-nbar (Baldo-Ceolin 1994), s",
-  "1994"
+  "1994",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "Li7_H": [
   1.6e-10,
@@ -383,7 +403,8 @@
   5.5e-10,
   4e-11,
   "standard BBN at Planck eta (PDG BBN review range ~4.7-5.6e-10)",
-  "2024-06"
+  "2024-06",
+  "checked 2026-11-30: SBBN prediction unchanged"
  ],
  "omega_c": [
   0.12,
@@ -396,37 +417,43 @@
   0.6847,
   0.0073,
   "Planck 2018",
-  "2018"
+  "2018",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "T_cmb": [
   2.72548,
   0.00057,
   "Fixsen 2009 (FIRAS)",
-  "2009"
+  "2009",
+  "checked 2026-11-30: a measured constant - does not go stale"
  ],
  "z_star": [
   1089.92,
   0.25,
   "Planck 2018 recombination redshift",
-  "2018"
+  "2018",
+  "checked 2026-11-30: a measured constant - does not go stale"
  ],
  "m_n_minus_m_p": [
   1.29333251,
   4e-08,
   "CODATA 2022, MeV",
-  "2024-05"
+  "2024-05",
+  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
  ],
  "r_p": [
   0.84075,
   0.00064,
   "CODATA 2022 proton charge radius, fm",
-  "2024-05"
+  "2024-05",
+  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
  ],
  "alpha_inv": [
   137.035999177,
   2.1e-08,
   "CODATA 2022",
-  "2024-05"
+  "2024-05",
+  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
  ],
  "M_W": [
   80.3625,
@@ -438,49 +465,57 @@
   13.598434005,
   1.2e-11,
   "NIST hydrogen ionization energy, eV",
-  "2024"
+  "2024",
+  "checked 2026-11-30: a measured constant - does not go stale"
  ],
  "nu_21cm": [
   1420.405751768,
   1e-09,
   "hydrogen hyperfine, MHz (maser)",
-  "1971"
+  "1971",
+  "checked 2026-11-30: a measured constant - does not go stale"
  ],
  "me_over_mp": [
   0.0005446170214876324,
   2.9660856381489016e-17,
   "CODATA 2022",
-  "2024-05"
+  "2024-05",
+  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
  ],
  "g_p": [
   5.5856946893,
   1.6e-09,
   "CODATA 2022 proton g-factor",
-  "2024-05"
+  "2024-05",
+  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
  ],
  "cRinf_Hz": [
   3289841960250000.0,
   3600.0,
   "CODATA 2022 Rydberg frequency",
-  "2024-05"
+  "2024-05",
+  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
  ],
  "a_e": [
   0.00115965218059,
   1.3e-13,
   "Fan et al. PRL 2023",
-  "2023-02"
+  "2023-02",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "m_e_MeV": [
   0.51099895069,
   1.6e-10,
   "CODATA 2022",
-  "2024-05"
+  "2024-05",
+  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
  ],
  "dalpha_quasar": [
   1.3e-06,
   1.4e-06,
   "ESPRESSO HE0515-4414 (Murphy et al. A&A 2022), stat+sys in quadrature",
-  "2022"
+  "2022",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "dmu_methanol": [
   0.0,
@@ -493,7 +528,8 @@
   7.0739,
   0.0001,
   "AME2020",
-  "2021"
+  "2021",
+  "checked 2026-11-30: a measured constant - does not go stale"
  ],
  "H2_D0_eV": [
   4.4781,
@@ -513,13 +549,15 @@
   1.6755,
   0.0028,
   "muonic He (CREMA 2021)",
-  "2021"
+  "2021",
+  "checked 2026-11-30: a measured constant - does not go stale"
  ],
  "a0_A": [
   0.529177210544,
   1e-12,
   "CODATA 2022",
-  "2024"
+  "2024",
+  "checked 2026-11-30: a measured constant - does not go stale"
  ],
  "H2_bond_A": [
   0.7414,
@@ -532,7 +570,8 @@
   0.9572,
   0.0003,
   "water gas phase",
-  "1956"
+  "1956",
+  "checked 2026-11-30: a measured constant - does not go stale"
  ],
  "ice_a_A": [
   4.518,
@@ -545,19 +584,22 @@
   11.37,
   0.01,
   "H2 B state T_e (Huber-Herzberg)",
-  "1979"
+  "1979",
+  "checked 2026-11-30: a measured constant - does not go stale"
  ],
  "H2_omega_e_eV": [
   0.5456804920795799,
   1.23984198e-06,
   "Huber-Herzberg",
-  "1979"
+  "1979",
+  "checked 2026-11-30: a measured constant - does not go stale"
  ],
  "H2_2Be_eV": [
   0.015089620801787999,
   3.71952594e-07,
   "Huber-Herzberg",
-  "1979"
+  "1979",
+  "checked 2026-11-30: a measured constant - does not go stale"
  ],
  "omega_m": [
   0.143,
@@ -570,7 +612,8 @@
   0.776,
   0.017,
   "DES Y3 3x2pt",
-  "2022"
+  "2022",
+  "checked 2026-11-30: superseded by S8_DESY6 for scoring; kept as history"
  ],
  "S8_Planck": [
   0.832,
@@ -583,13 +626,15 @@
   0.107,
   null,
   "ATLAS+CMS combined H->invisible 95% CL",
-  "2023"
+  "2023",
+  "checked 2026-11-30: ATLAS/CMS combinations still ~0.1"
  ],
  "m_p_GeV": [
   0.93827208943,
   3e-10,
   "CODATA 2022",
-  "2024"
+  "2024",
+  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
  ],
  "sum_mnu_95_w0wa": [
   0.16,
@@ -609,7 +654,8 @@
   52.0,
   null,
   "Lee et al. PRL 124 (2020) 101101: inverse-square law holds to 52 um (95%, gravitational-strength Yukawa)",
-  "2020"
+  "2020",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "GW_speed_bound": [
   3e-15,
@@ -622,13 +668,15 @@
   0.23129,
   4e-05,
   "PDG 2024 Electroweak review, MSbar sin^2 theta_W(M_Z)",
-  "2024"
+  "2024",
+  "checked 2026-11-30: PDG value unchanged at this precision"
  ],
  "alpha2_inv_MZ": [
   29.59,
   0.02,
   "PDG 2024: alpha^-1(M_Z)=127.951 (MSbar) x sin^2 theta_W(M_Z)=0.23129 -> alpha_2^-1 = 29.59",
-  "2024"
+  "2024",
+  "checked 2026-11-30: PDG 2024/26 electroweak inputs unchanged at this precision"
  ],
  "S8_DESY6": [
   0.789,
@@ -640,7 +688,8 @@
   2.99,
   2.03,
   "New Horizons COB 11.16+-1.65 minus galaxy light 8.17+-1.18 at 0.608 um, arXiv:2407.06273",
-  "2024-07"
+  "2024-07",
+  "checked 2026-11-30: New Horizons 2024 still the latest"
  ],
  "tau_reio": [
   0.0544,
@@ -653,18 +702,21 @@
   9e-05,
   0.0,
   "COBE/FIRAS |mu| < 9e-5 (95%), Fixsen et al. 1996",
-  "1996"
+  "1996",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "FIRAS_y_95": [
   1.5e-05,
   0.0,
   "COBE/FIRAS |y| < 1.5e-5 (95%), Fixsen et al. 1996",
-  "1996"
+  "1996",
+  "checked 2026-11-30: still the best/standard measurement known"
  ],
  "IGMF_lower_G": [
   7.1e-16,
   0.0,
   "Fermi-LAT + H.E.S.S. blazar cascades, B > 7.1e-16 G for coherence >= 1 Mpc, arXiv:2306.05132",
-  "2023-06"
+  "2023-06",
+  "checked 2026-11-30: still the best/standard measurement known"
  ]
 }

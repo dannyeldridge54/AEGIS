@@ -1985,3 +1985,15 @@ Chain traced: M_P → M_s → m32 → M_soft → T_rh → v → Λ_QCD → m_e �
 - Reading: the spiral is real, but its pitch is set by the compactification volume (from W0, g_s and the host's χ), not by φ or δ_S.
 - A golden pitch would need Vol = φ^(2n): φ^22 = 3.96e4 or φ^24 = 1.04e5. The one-host sits at 4.5e4, 14% above φ^22.
 - Whether the field's own W0/g_s window allows Vol = φ^22 exactly is the next, honest question: allowed, but not required.
+
+## C196 — golden or silver volume inside the field's window? (PREREG C196; 2026-11-30) + data refresh complete
+- Control: Vol(W0) reproduces the wired Vol.
+- **One-host:** over its lungs W0 window [9.92, 14.8] at g_s = 0.1201 (pinned), Vol runs 4.47e4 → 6.66e4.
+  - The golden volumes φ^22 = 3.96e4 and φ^24 = 1.04e5 lie outside; no silver volume (δ_S^12 = 3.92e4, δ_S^14 = 2.28e5) lies inside either.
+  - Reaching φ^22 would need W0 = 8.8, below the window, which is walled by the board's own lenses.
+- **Mirror:** Vol = 66527 is fixed by gauge unification and is not within 2% of any golden or silver power.
+- **Verdict: NOT ALLOWED.** The field's spiral pitch cannot be golden or silver inside its fitted windows.
+- **E18 data refresh complete:** stale = 0.
+  - Constants (molecular, atomic, CODATA 2022) are marked as constants.
+  - Limits still the best are marked checked.
+  - Updated: M_W (PDG 2026), Δm²21 (JUNO), τ_n (UCNτ 2025).
