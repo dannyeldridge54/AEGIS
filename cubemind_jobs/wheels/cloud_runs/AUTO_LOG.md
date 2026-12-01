@@ -59,3 +59,12 @@
 - quiver_onehost gate U56:alpha_MZ: None -> OPEN
 - quiver_onehost: 80/108 gates closed; containers not solid both ways: none
 - TEETH: all PASS
+
+## SLOW track 2026-11-30 18:38
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+
+## AUTO turn 2026-11-30 18:46
+- quiver_mirror: 93/117 gates closed; containers not solid both ways: none
+- quiver_onehost: 80/108 gates closed; containers not solid both ways: none
+- TEETH: all PASS

@@ -1,19 +1,19 @@
 # What the engine says it needs — `quiver_mirror`
 
-## Gates: 92/116 closed
+## Gates: 93/117 closed
 - open slits by check: {'4 derived': 15, '7 lit': 17}
 - inputs still to DERIVE (lenses waiting on each): {'fermion_model': 9, 'beta_calibrated': 1, 'kappa_decay': 1, 'nu1_cubic_Ms': 1, 'r': 1, 'xi_D': 1, 'c_H': 1, 'eps_centre': 1, 'whitney_flux_ok': 1}
 - lenses not IN (the physics walls): ['U22:hidden_EFT', 'U29:breaking_during_inflation', 'U36:W0_explicit', 'U36:birefringence', 'U38:radiative_EWSB', 'U41:leptogenesis', 'U42:CKM', 'U42:PMNS', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U42:up_masses', 'U43:neutron_lifetime_beam', 'U44:BBN_elements_Li7H', 'U44:dark_energy_Omega_Lambda', 'U48:lensing_S8_DES', 'U50:sound']
 
 ## Containers (fit windows a derivation must land in): {'n/a': 2, 'open': 30, 'empty': 1}
 - knob_branch: window (1e-06, 0.006681) -> derive branch_derived (G27)
-- knob_MN3: window (5392000000000.0, 5916000000000.0) -> derive MN3_derived (G49)
-- knob_cpAD: window (0.8428, 1.0) -> derive cpAD_derived (G24)
+- knob_MN3: window (5386000000000.0, 5882000000000.0) -> derive MN3_derived (G49)
+- knob_cpAD: window (0.8464, 1.0) -> derive cpAD_derived (G24)
 - knob_eps_up: window (0.003169, 0.004277) -> derive eps_up_derived (G48)
 - knob_eps_down: window (0.01616, 0.02181) -> derive eps_down_derived (G48)
 - knob_eps_lepton: window (0.05067, 0.0684) -> derive eps_lepton_derived (G48)
-- knob_q_up: window (1.052, 1.079) -> derive q_up_derived (G48)
-- knob_q_down: window (0.6136, 0.6406) -> derive q_down_derived (G48)
+- knob_q_up: window (1.052, 1.065) -> derive q_up_derived (G48)
+- knob_q_down: window (0.627, 0.6338) -> derive q_down_derived (G48)
 - knob_q_lepton: window (0.7233, 0.7503) -> derive q_lepton_derived (G48)
 - knob_MN2: window (12570000000000.0, 14510000000000.0) -> derive MN2_derived (G49)
 - knob_btau: window (1.215, 2.214) -> derive btau_derived (G48)
@@ -40,8 +40,8 @@
 
 ## Breath
 - not solid both ways (two homes or leaning): []
-- couplings between rings (joint breath): ['g_s']
+- couplings between rings (joint breath): []
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 187, 'working': 5, 'closed': 63}
-## Teething: all PASS
+## Teething: {'T8 mirror': "differ ['wheel_config.json']; not in repo []"}
