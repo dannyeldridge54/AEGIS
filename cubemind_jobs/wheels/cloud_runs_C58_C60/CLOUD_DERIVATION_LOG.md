@@ -1494,3 +1494,12 @@ Result: LCDM fit 8 s, w0waCDM 25 s; chi2 1443.49 (same as direct CAMB) and 1439.
 Pantheon+: w0 = -0.949 (1.1 sigma from -1), Delta chi2 (LCDM - w0waCDM) 3.9. DES-SN5YR Dovekie: w0 = -0.926 (1.6 sigma), Delta chi2 4.4. Lensing note DES Y6 in both.
 Rule (PREREG_C157): |w0+1|/sigma changes by < 1 between the sets -> SN-ROBUST. The mild pull away from a cosmological constant does not rest on one supernova calibration;
 it stays weak (~1-1.6 sigma; AIC near-tie with two extra parameters).
+
+## C170 — pairs mapped as regions, islands mapped, the engine writes what it needs (2026-11-30)
+- w0/wa never settled because their allowed region is a DIAGONAL band: a box squeezed axis by axis slides along it (tried: it moved every breath). Now the pair is mapped as a
+  region (25 x 25 grid, everything else at its centre): identical on consecutive breaths (stable by construction). One-host: 49/625 cells, w0 -1.06..-0.30, wa -2.33..0.00, centroid
+  (-0.64, -1.15) - the familiar DESI-like line; the plain cosmological constant (-1, 0) is not among the best cells with every other knob at its centre. Box widened (w0 -1.6..-0.3,
+  wa -3..1); the band still meets the w0 = -0.3 edge (open along the line).
+- Containers that are not solid both ways get their islands mapped (41-point grid; runs of the best score), not merged into one band; the compass file carries the islands.
+- needs.py: every turn the engine writes NEEDS_<cand>.md from its own outputs - gates (what is still to derive), containers (each window a derivation must land in), the breath
+  (two homes, couplings, boxes too small), gap map, teething.
