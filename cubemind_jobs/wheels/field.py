@@ -105,9 +105,9 @@ def strings(master, src, branch):
         # C146: no Pati-Salam -> the volume comes from the LVS closure itself (chi of the host, g_s, W0; a = 2 pi, A = 1), not from PS unification
         chi_ = src['chi_geom']; gs_ = master.get('g_s', 0.12); W0_ = master.get('W0', 10.0); a_ = 2*math.pi
         xi_ = abs(chi_)*1.2020569/(2*(2*math.pi)**3); ts_ = (xi_/(2*gs_**1.5))**(2/3); Vol_ = 3*W0_*math.sqrt(ts_)/(4*a_)*math.exp(a_*ts_)
-        d.update(Vol=Vol_, M_s_in=MP/math.sqrt(Vol_), M_PS=MP/math.sqrt(Vol_), alpha_G_inv=float('nan'), d_a4_aL=0.0, ps_coupling_match=1.0, tau_s_LVS=ts_)
+        _Ms0 = __import__('scales').MS(Vol_, gs_); d.update(Vol=Vol_, M_s_in=_Ms0, M_PS=_Ms0, alpha_G_inv=float('nan'), d_a4_aL=0.0, ps_coupling_match=1.0, tau_s_LVS=ts_)
         # C148: sin^2 theta_W from the dP quiver at its singular point (equal couplings, k_Y = 1.123 from the dP3 hypercharge solution)
-        Ms_ = MP/math.sqrt(Vol_); Msoft_ = (math.sqrt(gs_/(8*math.pi))*W0_*MP/Vol_)*Vol_**(-master.get('p', 1.0))
+        Ms_ = _Ms0; Msoft_ = (math.sqrt(gs_/(8*math.pi))*W0_*MP/Vol_)*Vol_**(-master.get('p', 1.0))
         t1_ = math.log(min(Msoft_, Ms_)/91.19)/(2*math.pi); t2_ = max(0.0, math.log(Ms_/Msoft_))/(2*math.pi)
         _R = _REGF(); _a2 = _R['alpha2_inv_MZ'][0]; _a3 = 1/_R['alpha_s'][0]   # C151: anchors from the registry
         a2_ = _a2 - (-19/6)*t1_ - 1*t2_; a3_ = _a3 - (-7)*t1_ - (-3)*t2_; aG_ = (a2_ + a3_)/2
@@ -125,8 +125,8 @@ def strings(master, src, branch):
                 _dev = abs(_c**2*_t/_need - 1); best_ = min(best_, (_dev, f'c={_c:.3g} on {_nm}'))
         d['hyperD7_dev'] = best_[0]; d['hyperD7_best'] = best_[1]; d['tauY_needed_c1'] = _need
     elif branch == 'quiver':
-        u = running_unify(); d['ps_coupling_match'] = 1.0 if u['unif_resid'] < 0.5 else 0.0; d.update(M_s_in=u['M_s'], M_PS=u['M_PS'], alpha_G_inv=u['alpha_inv'], d_a4_aL=u['unif_resid'], Vol=(MP/u['M_s'])**2)
-    else: d.update(Vol=master['Vol'], M_s_in=MP/math.sqrt(master['Vol']), M_PS=master.get('M_PS', 6.55e12))
+        u = running_unify(); d['ps_coupling_match'] = 1.0 if u['unif_resid'] < 0.5 else 0.0; d.update(M_s_in=u['M_s'], M_PS=u['M_PS'], alpha_G_inv=u['alpha_inv'], d_a4_aL=u['unif_resid'], Vol=__import__('scales').VOL_from_MS(u['M_s'], master.get('g_s', 0.38)))   # C250: Vol from M_s in the locked convention (was (M_P/M_s)^2)
+    else: d.update(Vol=master['Vol'], M_s_in=__import__('scales').MS(master['Vol'], master.get('g_s', 0.38)), M_PS=master.get('M_PS', 6.55e12))
     Vol = d['Vol']
     # inflation branch -> H_inf, r (one thread)
     if master.get('inflation') == 'fibre':
@@ -205,12 +205,12 @@ def strings(master, src, branch):
     try:
         import adgen as AD_; _y1 = master.get('y_nu1') or math.sqrt(2)*math.sqrt(4*math.pi/d['alpha_G_inv']); d['y_nu1'] = _y1   # C156 A1: quiver coupling at the singular point
         import moduli_dr as _MDad; _Td = _MDad.calc(d['m32'], Vol, T_rh, z=master.get('knob_zGM') or 1.0)['T_d']; T_AD = min(T_rh, _Td)   # C213 (T_AD not stored: T2 counts unread strings) (referee C211 #2): the volume modulus decays last - its entropy sets the AD yield (T_R -> min(T_rh, T_d))
-        _a = AD_.ad(T_AD, d['m32']*Vol**(-d['seq_power']), M_N=MP/math.sqrt(Vol), mu=d['m32']/math.sqrt(Vol), y_nu1=_y1)   # C156 A2: heavy partner at M_s
+        _a = AD_.ad(T_AD, d['m32']*Vol**(-d['seq_power']), M_N=__import__('scales').MS(Vol, d.get('gs_m', master.get('g_s', 0.38))), mu=d['m32']/math.sqrt(Vol), y_nu1=_y1)   # C156 A2: heavy partner at M_s
         d['mnu1_pred_eV'] = _a['m_nu1_pred_eV']; d['AD_delta_needed'] = _a['delta_needed']
         if not master.get('nu1_cubic_Ms', 1.0): _a['valid'] = False   # C156 assumptions A1+A2 as one assumption dial (1 = adopted)
         d['rotation_mechanism'] = 1.0 if _a['valid'] else 0.0; d['mnu1_AD_max_eV'] = _a['m_nu1_max_eV']
         _n = float(master.get('AD_flat_n', 4.0)); _ms = d['m32']*Vol**(-d['seq_power'])   # C217: AD lift order (assumption dial) and the two-sided tuning chance
-        _Mcut = MP/math.sqrt(Vol)   # C215 D1 (referee 4): the lift is cut off at the string scale, as the n = 4 route already is (was M_P)
+        _Mcut = __import__('scales').MS(Vol, d.get('gs_m', master.get('g_s', 0.38)))   # C250 convention; C215 D1 (referee 4): the lift is cut off at the string scale, as the n = 4 route already is (was M_P)
         if _n > 4: _ph = min((_ms*_Mcut**(_n - 3))**(1/(_n - 2)), _Mcut); _Y1 = (8/23)*T_AD*_ph*_ph/(4*_ms*MP*MP); _dn = 8.7e-11/_Y1
         else: _dn = _a['delta_needed'] if _a['delta_needed'] is not None else 1e9
         _as = lambda x: math.asin(min(x, 1.0)); d['AD_tuning_P'] = (2/math.pi)*(_as(2*_dn) - _as(_dn/2)) if _dn/2 <= 1 else 0.0

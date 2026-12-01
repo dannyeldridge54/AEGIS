@@ -195,7 +195,7 @@ def dmax(m32): return float(np.interp(math.log(m32), [math.log(a) for a, _ in pt
 def u6(m32, eps_centre):
     allowed = math.exp((2/3)*dmax(m32)) - 1; return dict(eps_allowed=allowed, light_centring=L['IN'] if abs(eps_centre) <= allowed else L['OUT'])
 def u9win(m32, Vol=1.92e4, W0=0.0, gs_m=1.1547):   # C231 (+D1): the window from the field's own W0 and volume (was the old fold point's fixed 2.72e12-9.93e14)
-    Ms = gs_m**0.25*2.435e18/math.sqrt(4*math.pi*Vol); Mkk = Ms/Vol**(1/6); w0 = W0 if W0 else m32*Vol/(math.sqrt(gs_m/(8*math.pi))*2.435e18)
+    Ms = __import__('scales').MS(Vol, gs_m); Mkk = __import__('scales').MKK(Vol, gs_m); w0 = W0 if W0 else m32*Vol/(math.sqrt(gs_m/(8*math.pi))*2.435e18)   # C250 helper (same formula)
     return dict(W0_window=w0, M_KK=Mkk, light_window=L['IN'] if (0.1 <= w0 <= 100 and m32 <= Mkk) else L['OUT'])
 def u9win_control():   # the old fold point (Vol 1.92e4, g_s 1.1547) must give the old edges within 2%
     MP = 2.435e18; lo = math.sqrt(1.1547/(8*math.pi))*0.1*MP/1.92e4; Mkk = u9win(1e13, 1.92e4, 1.0, 1.1547)['M_KK']
@@ -217,8 +217,8 @@ def u13(m32, Vol, seq_power, m_t, m_h, alpha_s_in):
 def wino(m32, Vol, seq_power, wino_target_lo, wino_target_hi):
     mw = 0.65**2/(16*math.pi**2)*m32*Vol**(-seq_power)
     return dict(m_wino=mw, light_wino=L['IN'] if wino_target_lo <= mw <= wino_target_hi else L['OUT'])
-def u12t(m32, Vol, seq_power, NY_u, NY_d, mu_ratio, yt_hi):
-    MS = m32*Vol**(-seq_power); MX = 2.435e18/math.sqrt(Vol); Lg = math.log(MX/MS); c = 5/(12*math.sqrt(2))
+def u12t(m32, Vol, seq_power, NY_u, NY_d, mu_ratio, yt_hi, gs_m=0.38):
+    MS = m32*Vol**(-seq_power); MX = __import__('scales').MS(Vol, gs_m); Lg = math.log(MX/MS); c = 5/(12*math.sqrt(2))
     hu, hd = MS**2*(1 - c*abs(NY_u)), MS**2*(1 - c*abs(NY_d)); hu -= 3*yt_hi**2/(8*math.pi**2)*(hu + 2*MS**2)*Lg
     mu = mu_ratio*MS; a, b = hd + mu*mu, hu + mu*mu
     if a <= 0 or b <= 0: return dict(tanb=float('nan'), mA=float('nan'), mu_h=mu, light_ewsb=L['OUT'])
@@ -233,12 +233,12 @@ def wino2(m32, Vol, seq_power, tanb, mA, mu_h, mu_sign, cS, c_tree, alpha_G_inv,
     T = mu_sign*lp*mu_h*s2b*f; D = 9*cS*(m32/Vol)/(2*Ref) + M_dil; At = c_tree*m32**2/2.435e18; M2 = abs(A + T + D + At)
     # C47: 0.687 TeV target RETIRED on the high-scale branch (Danny, 29 Nov). Light = collider bound only; the value is the branch prediction.
     return dict(m_wino2=M2, A=A, T=T, D=D, A_tree=At, light_wino=L['IN'] if M2 >= __import__('regcache').load()['wino_lower'][0] else L['OUT'])   # C235: registry
-def u22(W0, Vol, m_vol, T_rh, H_INF, knob_hid=0.0):
-    MP = 2.435e18; Lam = MP*(W0/Vol**2)**(1/3)*(knob_hid or 1.0); ss = 1.9*Lam; mG = 3.4*ss; Tc = 0.65*ss; Ms = MP/math.sqrt(Vol); Mkk = MP/Vol**(2/3)
+def u22(W0, Vol, m_vol, T_rh, H_INF, knob_hid=0.0, gs_m=0.38):
+    MP = 2.435e18; Lam = MP*(W0/Vol**2)**(1/3)*(knob_hid or 1.0); ss = 1.9*Lam; mG = 3.4*ss; Tc = 0.65*ss; Ms = __import__('scales').MS(Vol, gs_m); Mkk = __import__('scales').MKK(Vol, gs_m)
     cosmo = (T_rh < Tc) and (m_vol < 2*mG) and (H_INF < 0.1*mG)
     return dict(Lambda_hid=Lam, m_glueball=mG, M_s=Ms, M_KK=Mkk, light_hidden_cosmo=L['IN'] if cosmo else L['OUT'],
                 V_clean=(6.46*W0**(1/3))**6, light_hidden_EFT=L['IN'] if mG < Ms else (L['EDGE'] if Lam < Ms else L['OUT']))   # local KK ~ M_s (C45). C61: hidden condensate = LVS small-cycle effect on the k=2 copy pair; Lambda/M_s = W0^(1/3) Vol^(-1/6) ~ 0.29 -> structural EDGE (IN needs Vol > V_clean ~ 8e5; n_s fixes Vol ~ 2e4)
-def u12h(m32, Vol, seq_power, NY_u, NY_d, yt_hi):
+def u12h(m32, Vol, seq_power, NY_u, NY_d, yt_hi, gs_m=0.38):
     import sys as _s; _s.path.insert(0, 'tools/seed'); import mh; mh = _mh_memo(mh)
     from scipy.optimize import brentq
     MS = m32*Vol**(-seq_power)
@@ -251,19 +251,19 @@ def u12h(m32, Vol, seq_power, NY_u, NY_d, yt_hi):
     c2 = 4*lam/(gw*gw + gp*gp)
     if not (0 <= c2 < 1): return dict(tanb_Higgs=float('nan'), mu_needed=float('nan'), light_higgs_tanb=L['OUT'])
     c = math.sqrt(c2); tbH = math.sqrt((1 + c)/(1 - c))
-    f = lambda lr: u12t(m32, Vol, seq_power, NY_u, NY_d, 10**lr, yt_hi)['tanb'] - tbH
+    f = lambda lr: u12t(m32, Vol, seq_power, NY_u, NY_d, 10**lr, yt_hi, gs_m)['tanb'] - tbH
     xs = [i/100 for i in range(-100, 101)]   # C241 speed: the 201-point scan of u12t's tan(beta), vectorised (same formula)
-    _MX = 2.435e18/math.sqrt(Vol); _Lg = math.log(_MX/MS); _c = 5/(12*math.sqrt(2)); _hu, _hd = MS**2*(1 - _c*abs(NY_u)), MS**2*(1 - _c*abs(NY_d)); _hu -= 3*yt_hi**2/(8*math.pi**2)*(_hu + 2*MS**2)*_Lg
+    _MX = __import__('scales').MS(Vol, gs_m); _Lg = math.log(_MX/MS); _c = 5/(12*math.sqrt(2)); _hu, _hd = MS**2*(1 - _c*abs(NY_u)), MS**2*(1 - _c*abs(NY_d)); _hu -= 3*yt_hi**2/(8*math.pi**2)*(_hu + 2*MS**2)*_Lg
     _mu = (10.0**np.array(xs))*MS; _a, _b = _hd + _mu*_mu, _hu + _mu*_mu; _ok = (_a > 0) & (_b > 0)
     vs = list(np.where(_ok, np.sqrt(np.where(_ok, _a/np.where(_b == 0, 1, _b), 1.0)), np.nan) - tbH)
     for i in range(200):
         if vs[i] == vs[i] and vs[i+1] == vs[i+1] and vs[i]*vs[i+1] < 0:
             return dict(tanb_Higgs=tbH, mu_needed=10**brentq(f, xs[i], xs[i+1]), light_higgs_tanb=L['IN'])
     return dict(tanb_Higgs=tbH, mu_needed=float('nan'), light_higgs_tanb=L['OUT'])
-def u23(M_dil, M_S, Vol, alpha_G_inv, ps_baryon_protected=0.0):
+def u23(M_dil, M_S, Vol, alpha_G_inv, ps_baryon_protected=0.0, gs_m=0.38):
     """C49 high-scale branch: gluino = universal dilaton gaugino; proton p->e+pi0 from dim-6 gauge exchange at M_V = M_s (ESTIMATE, x10 band):
     tau ~ 3e34 yr (M_V/1e16)^4 (0.04 alpha_G_inv)^2 ... ; RPV must be single-type (B or L); minimal RPV coupling for the LSP to decay before BBN."""
-    MV = 2.435e18/math.sqrt(Vol); aG = 1/alpha_G_inv; tau = 3e34*(MV/1e16)**4*(0.04/aG)**2
+    MV = __import__('scales').MS(Vol, gs_m); aG = 1/alpha_G_inv; tau = 3e34*(MV/1e16)**4*(0.04/aG)**2
     mLSP = min(M_dil, M_S); lam_min = math.sqrt(16*math.pi/(mLSP*0.1/6.582e-25)); prod_max = 1e-27*(M_S/100.0)**2
     return dict(m_gluino=M_dil, tau_p_yr=tau, tau_p_lo=tau/10, tau_p_hi=tau*10, M_V=MV, m_LSP=mLSP, lambda_RPV_min=lam_min, lam_prime_lam_dprime_max=prod_max,
                 light_gluino=L['IN'] if M_dil >= _REG['gluino_lower'][0] else L['OUT'], light_proton=L['IN'] if (ps_baryon_protected >= 0.5 or tau/10 >= _REG['proton_e_pi0_90'][0]) else (L['EDGE'] if tau >= _REG['proton_e_pi0_90'][0] else L['OUT']))   # C124: limits read live from the registry   # C93 E23: PS + massive U(1)_B: no X bosons, B perturbatively exact
@@ -276,11 +276,11 @@ def u24(M_S, T_rh, dN_mod, psi_massive=0.0):
     tgt = _Ne - 3.044 + 2*_sNe; g2 = brentq(lambda gg: dn(gg) + dN_mod - tgt, 50, 1e7) if dN_mod < tgt else float('inf')   # inf: the modulus alone exceeds 2 sd
     return dict(g_dec=g, dN_dark=dn(g), dN_total24=d, z_Neff=z, g_dec_for_2sd=g2, m32_max_for_MSSM_plasma=T_rh*0 + float('nan'),
                 light_decoupling=L['IN'] if (M_S < T_rh or psi_massive >= 0.5) else L['OUT'], light_Neff=L['IN'] if abs(z) <= 2 else (L['EDGE'] if abs(z) <= 3 else L['OUT']))   # C144 LADDER
-def u25(M_S, Vol, visible_mode, dPn_available):
+def u25(M_S, Vol, visible_mode, dPn_available, gs_m=0.38):
     """C52 visible-sector placement. mode 0: D3 at C^3/Z3 predicts sin^2 th_W = 3/14 at the string scale (AIQU); compare SM (mh.py) to M_S + MSSM 1-loop to M_s.
     mode 1: D7 on a shrinking dP_n, n >= 1 (hypercharge flux on a class trivial in X) -> needs dPn_available."""
     import sys as _s; _s.path.insert(0, 'tools/seed'); import mh; mh = _mh_memo(mh)
-    gp, gw, g3, yt, lam = mh.run(M_S); Ms = 2.435e18/math.sqrt(Vol); t = math.log(Ms/M_S)
+    gp, gw, g3, yt, lam = mh.run(M_S); Ms = __import__('scales').MS(Vol, gs_m); t = math.log(Ms/M_S)
     a1 = 1/((5/3)*gp*gp/(4*math.pi)) - 33/5/(2*math.pi)*t; a2 = 1/(gw*gw/(4*math.pi)) - 1/(2*math.pi)*t
     s2 = (3/5)/a1/((3/5)/a1 + 1/a2) if a1 > 0 and a2 > 0 else float('nan')
     if visible_mode < 0.5:
@@ -303,10 +303,10 @@ def u27(fold_room_whitney, fold_h21m, fam_cost_bifund, fam_cost_clean, Y_massles
                 light_hypercharge=L['IN'] if Y_massless_clean >= 0.5 else L['OUT'],
                 light_hidden_sector=L['IN'] if hidden_curlyF0 >= 0.5 else L['OUT'], light_FW_visible=L['IN'] if fw_visible >= 0.5 else L['EDGE'], light_D7_tadpole=L['IN'] if d7_tadpole_eff >= 0.5 else L['OUT'],
                 light_PS_vectorlike=L['IN'] if ps_vectorlike >= 0.5 else (L['OUT'] if ps_vectorlike < -0.5 else L['EDGE']), light_v6_fS=L['IN'] if (abs(fS_fold_over_v6 - 1) < 0.2 or fS_fold_over_v6 < 0) else L['EDGE'])   # C94 E24: -1 = candidate fold's own f_i reproduce the couplings
-def u28(M_PS, H_INF, T_rh, Vol, d_a4_aL):
+def u28(M_PS, H_INF, T_rh, Vol, d_a4_aL, gs_m=0.38):
     """C69 scalar + quantum axes for the Pati-Salam sector: breaking scale window, monopoles (SU(4)xSU(2)R -> SM makes them; safe if broken
     during inflation, M_PS >~ few H_inf, and not restored at reheating), and the SU(4) threshold implied at M_s."""
-    Ms = 2.435e18/math.sqrt(Vol); r = M_PS/H_INF
+    Ms = __import__('scales').MS(Vol, gs_m); r = M_PS/H_INF
     # C93 (E22): if breaking happens after inflation, monopoles form by the Kibble mechanism (Preskill 1979): one per horizon at T_c ~ M_PS,
     # Y = n/s ~ 104 (T_c/M_P)^3 (g* ~ 100), m_M ~ 4 pi M_PS/g with g^2 ~ 0.5 -> Omega_M h^2 = 2.74e8 m_M Y. Low-scale PS makes a harmless relic.
     Y = 104*(M_PS/2.435e18)**3; mM = 4*math.pi*M_PS/math.sqrt(0.5); Om = 2.74e8*mM*Y
@@ -377,7 +377,7 @@ def u35(vol_balance_max, Vol):
     reach = vol_balance_max*40.83**1.5
     return dict(Vol_reach=reach, light_volume_balance=L['IN'] if reach >= Vol else (L['EDGE'] if reach >= Vol/10 else L['OUT']))
 
-def u36(Vol, M_PS, beta_c_gamma, beta_dtheta, beta_calibrated, strings_scale, room_left, bulk_min, W0_explicit, N_O3, rotation_mechanism, knob_beta=0.0, knob_W0flux=0.0, knob_NO3=0.0, AD_tuning_P=-1.0):
+def u36(Vol, M_PS, beta_c_gamma, beta_dtheta, beta_calibrated, strings_scale, room_left, bulk_min, W0_explicit, N_O3, rotation_mechanism, knob_beta=0.0, knob_W0flux=0.0, knob_NO3=0.0, AD_tuning_P=-1.0, gs_m=0.38):
     if knob_W0flux: W0_explicit = 1.0   # C162 knobs
     if knob_NO3: N_O3 = knob_NO3
     """C102 refraction, poles, twist and spin, quantified.
@@ -388,28 +388,28 @@ def u36(Vol, M_PS, beta_c_gamma, beta_dtheta, beta_calibrated, strings_scale, ro
     Spin: matter asymmetry eta_B needs a mechanism (leptogenesis, axiogenesis, Affleck-Dine)."""
     R = __import__('regcache').load(); b, sb = R['beta_birefringence_deg'][:2]
     beta = math.degrees(beta_c_gamma*(1/__import__('regcache').load()['alpha_inv'][0])*beta_dtheta/(2*math.pi)); z = (beta - b)/sb   # C235
-    Ms = 2.435e18/math.sqrt(Vol); Mstr = {0: 0.0, 1: Ms, 2: M_PS}.get(int(strings_scale), 0.0); Gmu = (Mstr/2.435e18)**2
+    Ms = __import__('scales').MS(Vol, gs_m); Mstr = {0: 0.0, 1: Ms, 2: M_PS}.get(int(strings_scale), 0.0); Gmu = (Mstr/2.435e18)**2
     return dict(beta_pred_deg=beta, z_birefringence=z, Gmu=Gmu, room_shift_O3=N_O3/4.0, flux_margin=room_left - bulk_min,
                 light_birefringence=(gl((knob_beta - _REG['beta_birefringence_deg'][0])/_REG['beta_birefringence_deg'][1]) if knob_beta and 'beta_birefringence_deg' in _REG else (gl(z) if beta_calibrated >= 0.5 else L['EDGE'])),
                 light_cosmic_strings=L['IN'] if Gmu < R['Gmu_cosmic_strings_max'][0] else L['OUT'],
                 light_G3_room=L['IN'] if room_left >= bulk_min else L['OUT'], light_W0_explicit=L['IN'] if W0_explicit >= 0.5 else L['EDGE'],
                 light_O3_poles=L['IN'] if N_O3 >= 0 else L['EDGE'], light_matter_asymmetry=L['IN'] if rotation_mechanism >= 0.5 else (L['OUT'] if 0 <= AD_tuning_P < 0.01 else L['EDGE']), **({'AD_tuning_P': AD_tuning_P, 'light_asymmetry_tuning': L['IN'] if AD_tuning_P >= 0.10 else (L['EDGE'] if AD_tuning_P >= 0.01 else L['OUT'])} if AD_tuning_P >= 0 else {}))
 
-def u37(Vol, fibre_present, N_e_fibre, C_loop, thread_on_visible):
+def u37(Vol, fibre_present, N_e_fibre, C_loop, thread_on_visible, gs_m=0.38):
     """C105 (locked) fibre inflation on the fold's own D^2 = 0 divisor (Cicoli-Burgess-Quevedo 0808.0691): V = V0(3 - 4 e^{-phi/sqrt3}).
     eta ~ -4/(3 N), epsilon = (3/2) eta^2 -> n_s = 1 + 2 eta - 6 eps, r = 16 eps; V0 = 24 pi^2 eps A_s M_P^4 fixes W0 = sqrt(V0 Vol^(10/3)/C) at the given volume."""
     R = __import__('regcache').load(); ns_d, s_ns = R['n_s'][:2]; r95 = R['r_95'][0]
     # locked benchmark (0808.0691, N_e ~ 58): n_s ~ 0.970, r ~ 6(n_s - 1)^2 ~ 0.0054; leading-order plateau check (eta = -1/N, eps = 3/(2N^2)) kept as a diagnostic
     eta0 = -1.0/N_e_fibre; eps0 = 1.5/N_e_fibre**2; ns_lo = 1 + 2*eta0 - 6*eps0
     ns = 0.970 + (ns_lo - (1 - 2/58 - 9/58**2)); r = 6*(ns - 1)**2; eps = r/16   # C105 dev 1: benchmark 0.970 at N_e = 58, N-dependence from the leading-order plateau
-    As = 2.1e-9; V0 = 24*math.pi**2*eps*As; W0 = math.sqrt(V0*Vol**(10/3)/C_loop); Minf = V0**0.25*2.435e18; Ms = 2.435e18/math.sqrt(Vol)
+    As = 2.1e-9; V0 = 24*math.pi**2*eps*As; W0 = math.sqrt(V0*Vol**(10/3)/C_loop); Minf = V0**0.25*2.435e18; Ms = __import__('scales').MS(Vol, gs_m)
     on = fibre_present >= 0.5
     return dict(ns_fibre=ns, ns_leading_order=ns_lo, r_fibre=r, W0_needed=W0, M_inf=Minf, M_s_over_Minf=Ms/Minf,
                 light_fibre_ns=gl((ns - ns_d)/s_ns) if on else L['EDGE'], light_fibre_r=(L['IN'] if r < r95 else L['OUT']) if on else L['EDGE'],
                 light_fibre_W0=(L['IN'] if 1e-3 <= W0 <= 1e2 else L['OUT']) if on else L['EDGE'], light_fibre_EFT=(L['IN'] if Ms > 3*Minf else L['EDGE']) if on else L['EDGE'],
                 light_fibre_visible=L['EDGE'] if (on and thread_on_visible >= 0.5) else L['IN'])
 
-def u38(m32, Vol, visible_local, soft_corr_sign, tanb_in, seq_power=1.0, knob_EWSB=0.0):
+def u38(m32, Vol, visible_local, soft_corr_sign, tanb_in, seq_power=1.0, knob_EWSB=0.0, gs_m=0.38):
     """C107 soft masses and the zero crossing (Danny: 'damn near 0, then it flips').
     Visible D7 matter has modular weight 1: the no-scale cancellation sets m0 = 0 at leading order ('damn near 0'); what is left is a correction
     m0^2 = s m32^2 Vol^-1 (alpha' / loop, sign s = soft_corr_sign). Gauginos: M_1/2 = F^T d ln Re f ~ m32 when the visible cycle is a bulk cycle (fold 45: the fibre),
@@ -418,7 +418,7 @@ def u38(m32, Vol, visible_local, soft_corr_sign, tanb_in, seq_power=1.0, knob_EW
     Higgs anchor: high-scale SUSY needs M_S = m_stop <~ 1e10.4 GeV (vacuum stability bound used by U13)."""
     # C109: one soft-scale thread with U12/U13 (local: m0 ~ m32/Vol^seq, 0906.3297)
     M12 = m32/(Vol if visible_local >= 0.5 else 1.0); m0sq = soft_corr_sign*(m32*Vol**(-seq_power))**2 if visible_local >= 0.5 else soft_corr_sign*m32**2/Vol; mst = math.sqrt(max(m0sq, 0.0) + 4.5*M12**2)
-    Ms = 2.435e18/math.sqrt(Vol); x = 8*math.pi**2*m0sq/(6*0.9**2*mst**2) if mst > 0 else 0.0
+    Ms = __import__('scales').MS(Vol, gs_m); x = 8*math.pi**2*m0sq/(6*0.9**2*mst**2) if mst > 0 else 0.0
     Qx = Ms*math.exp(-x) if m0sq > 0 else Ms
     if knob_EWSB: Qx *= knob_EWSB   # C162 knob: RG input not on the wheel
     return dict(M_half=M12, m0_sq=m0sq, m_stop=mst, Q_cross=Qx, log10_MS_soft=math.log10(mst) if mst > 0 else -99.0,
@@ -656,9 +656,9 @@ rows = [
  ('U33 dark ladder', E('U33', ['dark_slot_decoupled', 'dark_slot_portal', 'm_dark_glueball', 'H_INF'], ['m_dark_over_Hinf', 'rung_dark', 'light_dark_slot', 'light_dark_decoupled', 'light_dark_abundance', 'light_dark_Neff'], u33), 'CONDITIONAL'),
  ('U34 flavour and dark abundance', E('U34', ['yukawa_points', 'MR_mechanism', 'dark_abund_lo', 'dark_abund_hi'], ['light_yukawa', 'light_light_generation', 'light_neutrino_mass', 'light_dark_abundance_band'], u34), 'CONDITIONAL'),
  ('U35 volume balance', E('U35', ['vol_balance_max', 'Vol'], ['Vol_reach', 'light_volume_balance'], u35), 'CONDITIONAL'),
- ('U36 refraction, poles, twist, spin', E('U36', ['Vol', 'M_PS', 'beta_c_gamma', 'beta_dtheta', 'beta_calibrated', 'strings_scale', 'room_left', 'bulk_min', 'W0_explicit', 'N_O3', 'rotation_mechanism', 'knob_beta', 'knob_W0flux', 'knob_NO3', 'AD_tuning_P'], ['beta_pred_deg', 'z_birefringence', 'Gmu', 'room_shift_O3', 'flux_margin', 'AD_tuning_P', 'light_birefringence', 'light_cosmic_strings', 'light_G3_room', 'light_W0_explicit', 'light_O3_poles', 'light_matter_asymmetry', 'light_asymmetry_tuning'], u36), 'CONDITIONAL'),
- ('U37 fold fibre inflation', E('U37', ['Vol', 'fibre_present', 'N_e_fibre', 'C_loop', 'thread_on_visible'], ['ns_fibre', 'ns_leading_order', 'r_fibre', 'W0_needed', 'M_inf', 'M_s_over_Minf', 'light_fibre_ns', 'light_fibre_r', 'light_fibre_W0', 'light_fibre_EFT', 'light_fibre_visible'], u37), 'CONDITIONAL'),
- ('U38 soft masses and zero crossing', E('U38', ['m32', 'Vol', 'visible_local', 'soft_corr_sign', 'tanb_in', 'seq_power', 'knob_EWSB'], ['M_half', 'm0_sq', 'm_stop', 'Q_cross', 'Q_cross_over_soft', 'log10_MS_soft', 'light_soft_scale', 'light_no_tachyon', 'light_radiative_EWSB'], u38), 'CONDITIONAL'),
+ ('U36 refraction, poles, twist, spin', E('U36', ['gs_m', 'Vol', 'M_PS', 'beta_c_gamma', 'beta_dtheta', 'beta_calibrated', 'strings_scale', 'room_left', 'bulk_min', 'W0_explicit', 'N_O3', 'rotation_mechanism', 'knob_beta', 'knob_W0flux', 'knob_NO3', 'AD_tuning_P'], ['beta_pred_deg', 'z_birefringence', 'Gmu', 'room_shift_O3', 'flux_margin', 'AD_tuning_P', 'light_birefringence', 'light_cosmic_strings', 'light_G3_room', 'light_W0_explicit', 'light_O3_poles', 'light_matter_asymmetry', 'light_asymmetry_tuning'], u36), 'CONDITIONAL'),
+ ('U37 fold fibre inflation', E('U37', ['gs_m', 'Vol', 'fibre_present', 'N_e_fibre', 'C_loop', 'thread_on_visible'], ['ns_fibre', 'ns_leading_order', 'r_fibre', 'W0_needed', 'M_inf', 'M_s_over_Minf', 'light_fibre_ns', 'light_fibre_r', 'light_fibre_W0', 'light_fibre_EFT', 'light_fibre_visible'], u37), 'CONDITIONAL'),
+ ('U38 soft masses and zero crossing', E('U38', ['gs_m', 'm32', 'Vol', 'visible_local', 'soft_corr_sign', 'tanb_in', 'seq_power', 'knob_EWSB'], ['M_half', 'm0_sq', 'm_stop', 'Q_cross', 'Q_cross_over_soft', 'log10_MS_soft', 'light_soft_scale', 'light_no_tachyon', 'light_radiative_EWSB'], u38), 'CONDITIONAL'),
  ('U39 SUSY vs inflation scale', E('U39', ['Vol', 'visible_p', 'r_infl', 'KL_bound', 'H_INF', 'm32'], ['H_inf', 'r_used', 'm32_min', 'm_stop_min', 'r_max_for_Higgs', 'H_barrier', 'q_barrier', 'r_max_LVS', 'litebird_sees', 'light_susy_inflation', 'light_r_prediction', 'light_lvs_barrier'], u39), 'CONDITIONAL'),
  ('U40 quiver extras', E('U40', ['M_PS', 'M_s_in', 'H_INF', 'quiver_singlets', 'm32', 'Vol', 'w0_thread', 'nu_m3_knob'], ['M_R_PSvev', 'm_nu_PSvev_eV', 'r_max_monopole', 'mu_S', 'm3_inverse_eV', 'sum_mnu_eV', 'light_nu_PSvev', 'light_nu_inverse', 'light_nu_osc_scale', 'light_mono_r'], u40), 'CONDITIONAL'),
  ('U43 particle containers', E('U43', ['m32', 'Vol', 'seq_power', 'tanb_in', 'M_PS', 'M_s_in', 'knob_n_dark'], list(__import__('particles').board_u43(4.5e13, 6.6e4, 1, 10, 7.7e12, 9e15)), __import__('particles').board_u43), 'OPEN'),
@@ -687,7 +687,7 @@ rows = [
  ('U42 fermion wheel', E('U42', ['fermion_model', 'Vol', 'knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd', 'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'nu_m2_knob', 'nu_m3_knob', 'knob_nuCP'], ['chi2_f', 'k_f', 'delta_CP_nu', 'light_nu_CP', 'light_fcontrol', 'light_up_masses', 'light_down_masses', 'light_lepton_masses', 'light_b_tau', 'light_CKM', 'light_nu_split', 'light_PMNS'], u42), 'OPEN'),
  ('U41 quiver flavour, axion DM, leptogenesis', E('U41', ['M_s_in', 'H_INF', 'theta_a', 'T_rh', 'M_PS', 'quiver_flavour_corr', 'knob_M1'], ['theta_needed', 'Omega_axion', 'beta_iso', 'light_flavour_hierarchy', 'light_nu_ordering', 'light_axion_DM', 'light_leptogenesis'], u41), 'CONDITIONAL'),
  ('U29 inflaton-breaking coupling', E('U29', ['c_H', 'M_PS', 'H_INF', 'T_rh', 'N_star'], ['c_H_min', 'N_roll', 'light_breaking_during_inflation'], u29), 'CONDITIONAL'),
- ('U28 PS scalar/quantum axes', E('U28', ['M_PS', 'H_INF', 'T_rh', 'Vol', 'd_a4_aL'], ['M_PS_over_H', 'c_A_needed', 'Omega_monopole', 'light_PS_scale', 'light_monopoles'], u28), 'CONDITIONAL'),
+ ('U28 PS scalar/quantum axes', E('U28', ['gs_m', 'M_PS', 'H_INF', 'T_rh', 'Vol', 'd_a4_aL'], ['M_PS_over_H', 'c_A_needed', 'Omega_monopole', 'light_PS_scale', 'light_monopoles'], u28), 'CONDITIONAL'),
  ('U27 families on the fold', E('U27', ['fold_room_whitney', 'fold_h21m', 'fam_cost_bifund', 'fam_cost_clean', 'Y_massless_clean', 'hidden_curlyF0', 'fw_visible', 'd7_tadpole_eff', 'ps_vectorlike', 'fS_fold_over_v6'], ['budget_bifund', 'budget_clean', 'light_families_bifund', 'light_families_clean', 'light_hypercharge', 'light_hidden_sector', 'light_FW_visible', 'light_D7_tadpole', 'light_PS_vectorlike', 'light_v6_fS'], u27), 'CONDITIONAL'),
  ('U4 n_s, r, running', E('U4', ['C', 'dN_base', 'infl_ns', 'r_infl', 'infl_As', 'infl_Nstar'], [], lambda C, dN_base, infl_ns=0.0, r_infl=0.0, infl_As=0.0, infl_Nstar=0.0: dict(_u4_branch(_u4_safe(C, dN_base), infl_ns, r_infl, infl_As), **({'N_star_branch': infl_Nstar} if infl_ns else {}))), 'DERIVED'),
  ('U5 volume mode', 'm_vol = 0.348·m32/√(Vol)', 'CONDITIONAL'),
@@ -703,20 +703,20 @@ rows = [
  ('U10 ΔN_eff (modulus)', 'dN_mod = 1.65·r_mod·√(Ginf/Gphi)', 'CONDITIONAL'),
  ('U11 baryogenesis', E('U11', ['T_rh'], ['Br_min'], u11), 'REQUIREMENT'),
  ('U12 Higgs split', E('U12', ['NY_u', 'NY_d'], ['cos2b', 'lambda_tree_over_g'], u12), 'OPEN'),
- ('U12h tan beta from the Higgs mass', E('U12h', ['m32', 'Vol', 'seq_power', 'NY_u', 'NY_d', 'yt_hi'], ['tanb_Higgs', 'mu_needed', 'light_higgs_tanb'], u12h), 'CONDITIONAL'),
+ ('U12h tan beta from the Higgs mass', E('U12h', ['gs_m', 'm32', 'Vol', 'seq_power', 'NY_u', 'NY_d', 'yt_hi'], ['tanb_Higgs', 'mu_needed', 'light_higgs_tanb'], u12h), 'CONDITIONAL'),
  ('U13 Higgs vs stability', E('U13', ['m32', 'Vol', 'seq_power', 'm_t', 'm_h', 'alpha_s_in'], ['M_S', 'log10_bound', 'light_stability'], u13), 'CONDITIONAL'),
  ('U13w0 wino (anomaly only)', E('U13w0', ['m32', 'Vol', 'seq_power', 'wino_target_lo', 'wino_target_hi'], ['m_wino', 'light_wino0'], lambda **k: {'m_wino': wino(**k)['m_wino'], 'light_wino0': L['IN'] if wino(**k)['m_wino'] >= 700.0 else L['OUT']}), 'OPEN'),
- ('U12t tan beta (RG)', E('U12t', ['m32', 'Vol', 'seq_power', 'NY_u', 'NY_d', 'mu_ratio', 'yt_hi'], ['tanb', 'mA', 'mu_h', 'light_ewsb'], u12t), 'CONDITIONAL'),
+ ('U12t tan beta (RG)', E('U12t', ['gs_m', 'm32', 'Vol', 'seq_power', 'NY_u', 'NY_d', 'mu_ratio', 'yt_hi'], ['tanb', 'mA', 'mu_h', 'light_ewsb'], u12t), 'CONDITIONAL'),
  ('U13s dilaton gaugino (1409.1931)', E('U13s', ['m32', 'Vol', 'omega_p', 'a_s', 'phi_dil'], ['M_dil', 'M12_S3', 'omega_needed'], u13s), 'CONDITIONAL'),
  ('U13w wino', E('U13w', ['m32', 'Vol', 'seq_power', 'tanb', 'mA', 'mu_h', 'mu_sign', 'cS', 'c_tree', 'alpha_G_inv', 'wino_target_lo', 'wino_target_hi', 'M_dil'], ['m_wino2', 'A', 'T', 'D', 'A_tree', 'light_wino'], wino2), 'OPEN'),
  ('U14 alpha_s threshold', E('U14', ['tau_x'], ['alpha_s'], lambda tau_x: dict(alpha_s=1/(1/EN['AS0'] - d3))), 'CONDITIONAL'),
- ('U23 R-parity, gluino, proton (high-scale)', E('U23', ['M_dil', 'M_S', 'Vol', 'alpha_G_inv', 'ps_baryon_protected'], ['m_gluino', 'tau_p_yr', 'tau_p_lo', 'tau_p_hi', 'M_V', 'm_LSP', 'lambda_RPV_min', 'lam_prime_lam_dprime_max', 'light_gluino', 'light_proton'], u23), 'CONDITIONAL'),
+ ('U23 R-parity, gluino, proton (high-scale)', E('U23', ['gs_m', 'M_dil', 'M_S', 'Vol', 'alpha_G_inv', 'ps_baryon_protected'], ['m_gluino', 'tau_p_yr', 'tau_p_lo', 'tau_p_hi', 'M_V', 'm_LSP', 'lambda_RPV_min', 'lam_prime_lam_dprime_max', 'light_gluino', 'light_proton'], u23), 'CONDITIONAL'),
  ('U24 dark-radiation decoupling', E('U24', ['M_S', 'T_rh', 'dN_mod', 'psi_massive'], ['g_dec', 'dN_dark', 'dN_total24', 'z_Neff', 'g_dec_for_2sd', 'light_decoupling', 'light_Neff'], u24), 'CONDITIONAL'),
- ('U25 visible sector placement', E('U25', ['M_S', 'Vol', 'visible_mode', 'dPn_available'], ['sin2w_Ms', 'sin2w_Z3', 'light_visible'], u25), 'OPEN'),
+ ('U25 visible sector placement', E('U25', ['gs_m', 'M_S', 'Vol', 'visible_mode', 'dPn_available'], ['sin2w_Ms', 'sin2w_Z3', 'light_visible'], u25), 'OPEN'),
  ('U26 assumption lights', E('U26', ['fold_tadpole', 'fold_h21m', 'fold_O7_spin', 'psi_massive', 'M_S', 'T_rh', 'visible_mode', 'whitney_flux_ok'], ['N_flux_min', 'light_tadpole_room', 'light_FW', 'light_decoupling_assumption', 'light_sequestering'], u26), 'CONDITIONAL'),
  ('U15 hidden condensate', E('U15', ['rigid_divisor', 'dP_available'], ['rigid_ok', 'dP_ok'], u15), 'OPEN'),
  ('U16 families', E('U16', ['alpha_G_inv'], ['eps', 'light_pattern'], u16), 'INPUT'),
- ('U22 hidden glueballs', E('U22', ['W0', 'Vol', 'm_vol', 'T_rh', 'H_INF', 'knob_hid'], ['Lambda_hid', 'm_glueball', 'M_s', 'M_KK', 'V_clean', 'light_hidden_cosmo', 'light_hidden_EFT'], u22), 'CONDITIONAL'),
+ ('U22 hidden glueballs', E('U22', ['gs_m', 'W0', 'Vol', 'm_vol', 'T_rh', 'H_INF', 'knob_hid'], ['Lambda_hid', 'm_glueball', 'M_s', 'M_KK', 'V_clean', 'light_hidden_cosmo', 'light_hidden_EFT'], u22), 'CONDITIONAL'),
  ('U17 dark matter', 'nX_B = 11/28', 'CONDITIONAL'),
  ('U18 dark energy', E('U18', ['w0_thread', 'wa_thread', 'rho_w'], ['dchi2_PantheonP', 'rho_PantheonP', 'light_PantheonP', 'dchi2_Union3', 'rho_Union3', 'light_Union3', 'dchi2_DESY5', 'rho_DESY5', 'light_DESY5'], u18), 'OPEN'),
  ('U19 BBN', E('U19', ['dN_mod', 'dN_base'], ['dN_total', 'light_Yp19', 'light_DH19'], u19), 'CONDITIONAL'),
