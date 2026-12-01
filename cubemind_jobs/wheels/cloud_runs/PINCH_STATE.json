@@ -29,7 +29,9 @@
    "xi_D": 0.0,
    "knob_branch": null,
    "knob_cpAD": null,
-   "knob_dark_sign": null
+   "knob_dark_sign": null,
+   "knob_eps_lepton": null,
+   "knob_q_lepton": null
   }
  },
  "passes": [

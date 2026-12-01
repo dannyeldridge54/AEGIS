@@ -13,6 +13,7 @@ MASTER = {
     'fermion_model': dict(options=[1.0, 2.0, 3.0, 4.0, 5.0], what='Yukawa structure on the fermion wheel', src='C114'),
     'AD_flat_n': dict(options=[4.0, 6.0, 8.0], what='AD flat-direction lift order', src='C217'),
     'nu1_cubic_Ms': dict(options=[0.0, 1.0], what='assumptions A1+A2 of the AD route (1 = adopted)', src='C156'),
+    'lepton_circulant': dict(options=[0.0, 1.0], what='Z3 circulant lepton rail (Koide-Brannen, postulated)', src='C295'),
 }
 EQUATIONS = {}   # filled by sieve.intake: name -> dict(node=..., fn=..., on=False, spec=..., lock=...)
 

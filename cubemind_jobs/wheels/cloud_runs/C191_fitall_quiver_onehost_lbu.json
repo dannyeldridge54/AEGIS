@@ -82,6 +82,11 @@
    "step": "C289 knob census: retired knob_EWSB,knob_M1,knob_branch,knob_cpAD,knob_dark_sign",
    "score": 12,
    "phi": 34.94803310970954
+  },
+  {
+   "step": "C295 lepton circulant rail on; eps/q_lepton retired (postulated)",
+   "score": 12,
+   "phi": 34.948
   }
  ],
  "final_not_in": {
@@ -117,7 +122,7 @@
   "knob_ckm23": 0.04106194800061043,
   "knob_ckmd": 0.5450706070624003,
   "knob_eps_down": 0.018773006134969333,
-  "knob_eps_lepton": 0.05887037372456677,
+  "knob_eps_lepton": null,
   "knob_eps_up": 0.0036814891416752865,
   "knob_hid": 0.008875826620171837,
   "knob_mgD": 1.846601445735982e-08,
@@ -127,7 +132,7 @@
   "knob_pmns13": 0.02157065981856816,
   "knob_pmns23": 0.5635,
   "knob_q_down": 0.6549792697335358,
-  "knob_q_lepton": 0.7695379419545461,
+  "knob_q_lepton": null,
   "knob_q_up": 1.1125812756406805,
   "knob_tauY": 83.06650133118379,
   "knob_w0": -0.7942708333333335,
@@ -138,6 +143,7 @@
   "mp_scale": 1.0247065981685053,
   "p": 0.735,
   "theta2_D": 6.30689139877112e-23,
-  "thread_amp": 0.0003073016349198129
+  "thread_amp": 0.0003073016349198129,
+  "lepton_circulant": 1.0
  }
 }

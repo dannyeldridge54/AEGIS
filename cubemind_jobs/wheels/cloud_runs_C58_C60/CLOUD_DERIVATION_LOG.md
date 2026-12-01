@@ -3141,3 +3141,8 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
 **Open.**
 - The scales in our UFE do not sit on golden or silver powers (C195/C196: the spiral pitch is √Vol).
 - If the tree enters the physics, it is through a duality cascade at the point (unequal ranks from fractional branes). The engine does not have that yet; it would be a new unit under its own lock.
+
+## C295 — the lepton circulant rail (R1a; PREREG C295, deviation D1; 2026-12-01)
+- **Result: PASS.** With the rail on and the two lepton knobs off, the score stays 12, Φ stays 34.948 and the lepton masses stay IN.
+- **Adopted on the lead.** The lepton masses now come from √m_k = μ(1 + √2 cos(2/9 + 2πk/3)): two knobs become two postulated constants, labelled post-data.
+- **D1:** the U55 knob-window light now reads the rail's lepton pair when the rail is on.
