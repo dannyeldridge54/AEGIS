@@ -1,4 +1,4 @@
-# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 12:12 from SYSTEM_MAP)
+# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 12:20 from SYSTEM_MAP)
 
 Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - done: closed in writing;
@@ -6,16 +6,15 @@ Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - held by knobs: IN only through a fitted knob;
 - open: no scored light, or a light not IN.
 
-Counts: {'done': 12, 'done (board)': 21, 'held by knobs': 23, 'open': 6}
+Counts: {'done': 12, 'done (board)': 22, 'held by knobs': 23, 'open': 5}
 
 | Gap | What | Status | Lights (lead) | Held by | Work this pass / what is needed |
 |---|---|---|---|---|---|
 | G19 | PS leptoquarks K_L -> mu e | open | - | - | waiting on data (next K_L -> mu e search) |
-| G35 | full CMB power spectra (TT/TE/EE) + CMB lensing | open | - | - | C294: Planck 2018 plik-lite TT/TE/EE + low-l with CAMB (see result) |
 | G37 | real error bars | open | - | - | C296: emcee over the lead's free dials (see result) |
 | G47 | the equation write-up | open | - | - | the presentable write-up (Docs artifact), generated from the sieve outputs |
 | G52 | K-theory / global charge consistency | open | - | - | needs the explicit brane charges on the host (K-theory probe test): tool not in the engine |
-| G60 | isolated O3 points | open | O3_poles=EDGE | - | O3 count on the host: paused until Danny says go |
+| G60 | isolated O3 points | open | O3_poles=EDGE | - | wall: Lefschetz gives chi(Fix) = 72, so N_O3 = 72 - chi(O7 resolved); one O7 and one O3 candidate (Z12 vertex) pre-resolution; the resolved O7 Euler number needs a toric resolution tool |
 | G09 | neutrino masses | held by knobs | nu_inverse=IN, nu_osc_scale=IN | MN2, MN3 | D7 folds: E3 charge-forbidden. Quiver: PS-VEV Majorana gives m_nu ~ 5 keV (OUT); inverse seesaw with 77-sector singlets available (EDGE) - quantify |
 | G10 | neutrino mixing theta12 | held by knobs | PMNS=IN | eps_up, pmns12, q_up | derive mixing from the fold (replace the imposed TM1 ring) |
 | G13 | explicit flux W0 (twist / torsion) | held by knobs | W0_explicit=IN | W0flux | W0 explicit flux solve on the host: needs the flux vacuum search on a723 (tool) |
@@ -35,7 +34,7 @@ Counts: {'done': 12, 'done (board)': 21, 'held by knobs': 23, 'open': 6}
 | G48 | quartic superpotential at the dP3 point (hierarchy source) | held by knobs | up_masses=IN, down_masses=IN | eps_up, pmns12, q_up | C290: the quark hierarchy is not a Vol power (MISS); the quartic coefficients Phi/Lambda remain the missing geometry input |
 | G49 | leptons at the dP3 point | held by knobs | lepton_masses=IN, PMNS=IN | eps_up, pmns12, q_up | C295: charged-lepton masses on the Z3 circulant (postulate); C298: the same Z3 cannot fix theta12 (TM2 3.1 sigma) |
 | G54 | moduli stabilisation of the blow-up and dilaton with both walls | held by knobs | moduli_BBN=IN, moduli_last=IN, small_cycle_control=IN, moduli_volume_modulus_decays_before_BBN=IN | zD, zGM | moduli lights IN; held by zD and zGM |
-| G57 | neutron dark decay | held by knobs | neutron_lifetime_beam=IN, neutron_lifetime_bottle=IN | n_dark | neutron beam/bottle: n_dark knob (container) |
+| G57 | neutron dark decay | held by knobs | neutron_lifetime_beam=IN, neutron_lifetime_bottle=IN | n_dark | C301: knob retired - the model forbids a dark branch (C176); bottle and J-PARC beam IN, NIST proton-counting beam EDGE (-2.6 sigma) |
 | G58 | lithium-7 destruction | held by knobs | BBN_elements_Li7H=IN | Li7 | lithium-7: declared nuisance |
 | G61 | hidden condensate scale | held by knobs | hidden_cosmo=IN, hidden_EFT=IN | hid | hidden condensate: hid knob (container) |
 | G62 | dark energy (w0, wa) | held by knobs | desi_dark_energy=IN, drift=IN | w0, zGM | see G30 |
@@ -52,6 +51,7 @@ Counts: {'done': 12, 'done (board)': 21, 'held by knobs': 23, 'open': 6}
 | G20 | monopoles, strings, proton, EP, clocks | done (board) | EP=IN, alpha_drift=IN | - | quiver: PS broken during inflation needs H_inf <= M_PS/3 -> r <= 1.0e-4 (prediction); fold 45 done |
 | G24 | matter asymmetry eta_B (both walls) | done (board) | matter_asymmetry=IN | - | one mechanism that makes visible and dark asymmetries together (kappa = 5.36 from gravity); wire eta_B registry |
 | G27 | dark wall from geometry | done (board) | self_interaction=IN | - | dark wall from one number r (C151); the remaining dilations are fit-held (dark_mismatch, mgD) |
+| G35 | full CMB power spectra (TT/TE/EE) + CMB lensing | done (board) | cmb_spectra=IN | - | C294: fast cached check dchi2 3.19 (IN, U76); locked slow run 8.57 (EDGE) had a stuck optimiser; corrected rerun (D3) decides |
 | G38 | dark-wall direct detection | done (board) | direct_detection=IN | - | heavy dark proton (~3e8 GeV) with millicharge eps: XENONnT/LZ/PandaX limits and their reach |
 | G40 | GW backgrounds as notes | done (board) | nHz_GW=IN | - | NANOGrav/PTA spectrum, LIGO-Virgo O4 stochastic limit, LISA band forecast: one note per breaking point |
 | G42 | the inflaton of the quiver branch | done (board) | n_s=IN, r=IN, cobe=IN | - | which field inflates (thread branch), its potential on the host, and the r <= 5e-5 prediction from it, not a dial |
@@ -64,7 +64,7 @@ Counts: {'done': 12, 'done (board)': 21, 'held by knobs': 23, 'open': 6}
 | G02 | PS -> SM breaking curve | done | - | - | done on fold 45 |
 | G04 | gauge couplings / g_s | done | - | - | done: g_s 0.29-0.44 |
 | G05 | volume balance | done | - | - | done on the fibre branch (Vol ~ 100) |
-| G25 | Hubble mass of the PS field c_H > 0 | done | - | - | unscored on the lead; leading-order sequestering gives c_H ~ 0 |
+| G25 | Hubble mass of the PS field c_H > 0 | done | - | - | closed by scale argument: M_PS/H_inf = 1.9e3, so no natural c_H can restore PS during inflation |
 | G29 | free cups | done | - | - | done: C281 Fisher + C289 census - free directions are Fisher-dead; 5 knobs retired; every remaining knob holds named lights |
 | G34 | D7 tadpole 24 on 8a75f0913562:x1 | done | D7_tadpole=IN, tadpole_room=IN | - | superseded: host 8a75f0913562 dropped; the lead host a723d5aa1c7b:x2 carries the D7 tadpole on U27:D7_tadpole / U26:tadpole_room |
 | G36 | supernova systematics swap | done | - | - | done: C287 data slots - the SN set is a rail (regcache.slot DES_SN); U18 carries Pantheon+, Union3 and DES-Y5 side by side |

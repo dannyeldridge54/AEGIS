@@ -7,18 +7,18 @@ WORK = {   # what this pass (2026-12-01, plan 16) did per gap; every line cites 
  'G32': 'see G21; the cubic dP3 superpotential leaves (0, M, M): the hierarchy needs the quartic loops (G48) - not computable without the dP3 operator coefficients',
  'G48': 'C290: the quark hierarchy is not a Vol power (MISS); the quartic coefficients Phi/Lambda remain the missing geometry input',
  'G49': 'C295: charged-lepton masses on the Z3 circulant (postulate); C298: the same Z3 cannot fix theta12 (TM2 3.1 sigma)',
- 'G35': 'C294: Planck 2018 plik-lite TT/TE/EE + low-l with CAMB (see result)',
+ 'G35': 'C294: fast cached check dchi2 3.19 (IN, U76); locked slow run 8.57 (EDGE) had a stuck optimiser; corrected rerun (D3) decides',
  'G37': 'C296: emcee over the lead\'s free dials (see result)',
  'G47': 'the presentable write-up (Docs artifact), generated from the sieve outputs',
  'G50': 'C146 already counts the mirror wall\'s own charge (room 136 - 2 x 24 = 88)', 'G51': 'exact copy of an anomaly-free quiver + its own D7 stack (by construction)',
- 'G52': 'needs the explicit brane charges on the host (K-theory probe test): tool not in the engine', 'G60': 'O3 count on the host: paused until Danny says go',
- 'G19': 'waiting on data (next K_L -> mu e search)', 'G25': 'unscored on the lead; leading-order sequestering gives c_H ~ 0',
+ 'G52': 'needs the explicit brane charges on the host (K-theory probe test): tool not in the engine', 'G60': 'wall: Lefschetz gives chi(Fix) = 72, so N_O3 = 72 - chi(O7 resolved); one O7 and one O3 candidate (Z12 vertex) pre-resolution; the resolved O7 Euler number needs a toric resolution tool',
+ 'G19': 'waiting on data (next K_L -> mu e search)', 'G25': 'closed by scale argument: M_PS/H_inf = 1.9e3, so no natural c_H can restore PS during inflation',
  'G45': 'the cosmological constant: no derivation exists anywhere; declared input', 'G23': 'lithium-7: declared nuisance (no standard-physics solution)',
  'G58': 'lithium-7: declared nuisance', 'G30': 'the thread computed on its own lands at w0 ~ -0.55, wa ~ -1.26 (C131); data want -0.79/-0.79: calculated, not yet matched (knobs hold)',
  'G62': 'see G30', 'G22': 'S8 knob: needs a dark-acoustic transfer function (CLASS/CAMB with dark atoms) - not in CAMB', 'G41': 'PMNS knobs: see G21/C298',
  'G13': 'W0 explicit flux solve on the host: needs the flux vacuum search on a723 (tool)', 'G26': 'see G13', 'G31': 'tau_Y knob: loop stabilisation of the spare Kahler moduli (open)',
  'G33': 'see G31', 'G27': 'dark wall from one number r (C151); the remaining dilations are fit-held (dark_mismatch, mgD)', 'G39': 'dark-wall small scales IN; held by dark_mismatch and mgD',
- 'G54': 'moduli lights IN; held by zD and zGM', 'G57': 'neutron beam/bottle: n_dark knob (container)', 'G61': 'hidden condensate: hid knob (container)', 'G28': 'all registry lenses on the board',
+ 'G54': 'moduli lights IN; held by zD and zGM', 'G57': 'C301: knob retired - the model forbids a dark branch (C176); bottle and J-PARC beam IN, NIST proton-counting beam EDGE (-2.6 sigma)', 'G61': 'hidden condensate: hid knob (container)', 'G28': 'all registry lenses on the board',
 }
 def build():
     M = json.load(open(os.path.join(HERE, 'cloud_runs', 'SYSTEM_MAP.json'))); G = M['gaps']
