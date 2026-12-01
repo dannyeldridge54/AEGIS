@@ -380,7 +380,8 @@ def u38(m32, Vol, visible_local, soft_corr_sign, tanb_in, seq_power=1.0, knob_EW
     return dict(M_half=M12, m0_sq=m0sq, m_stop=mst, Q_cross=Qx, log10_MS_soft=math.log10(mst) if mst > 0 else -99.0,
                 light_soft_scale=L['IN'] if mst <= 10**10.36 else (L['EDGE'] if mst <= 1e11 else L['OUT']),
                 light_no_tachyon=L['IN'] if soft_corr_sign >= 0 or 4.5*M12**2 + m0sq > 0 else L['OUT'],
-                light_radiative_EWSB=L['IN'] if Qx < 1e4 else L['EDGE'])
+                Q_cross_over_soft=Qx/mst if mst > 0 else 0.0,
+                **({'light_radiative_EWSB': L['IN'] if Qx < 1e4 else L['EDGE']} if mst <= 1e5 else {}))   # C202 (C107 D1): with high-scale soft masses EWSB is a tuning of the Higgs mass matrix at M_soft, not a TeV crossing - no light
 
 def u39(Vol, visible_p, r_infl, KL_bound, H_INF):
     """C108 (locked) SUSY scale vs inflation scale. H_inf from r (fibre-type plateau: eps = r/16, V0 = 24 pi^2 eps A_s); m32 >= H_inf (Kallosh-Linde) if KL_bound;
@@ -604,7 +605,7 @@ rows = [
  ('U35 volume balance', E('U35', ['vol_balance_max', 'Vol'], ['Vol_reach', 'light_volume_balance'], u35), 'CONDITIONAL'),
  ('U36 refraction, poles, twist, spin', E('U36', ['Vol', 'M_PS', 'beta_c_gamma', 'beta_dtheta', 'beta_calibrated', 'strings_scale', 'room_left', 'bulk_min', 'W0_explicit', 'N_O3', 'rotation_mechanism', 'knob_beta', 'knob_W0flux', 'knob_NO3'], ['beta_pred_deg', 'z_birefringence', 'Gmu', 'room_shift_O3', 'flux_margin', 'light_birefringence', 'light_cosmic_strings', 'light_G3_room', 'light_W0_explicit', 'light_O3_poles', 'light_matter_asymmetry'], u36), 'CONDITIONAL'),
  ('U37 fold fibre inflation', E('U37', ['Vol', 'fibre_present', 'N_e_fibre', 'C_loop', 'thread_on_visible'], ['ns_fibre', 'ns_leading_order', 'r_fibre', 'W0_needed', 'M_inf', 'M_s_over_Minf', 'light_fibre_ns', 'light_fibre_r', 'light_fibre_W0', 'light_fibre_EFT', 'light_fibre_visible'], u37), 'CONDITIONAL'),
- ('U38 soft masses and zero crossing', E('U38', ['m32', 'Vol', 'visible_local', 'soft_corr_sign', 'tanb_in', 'seq_power', 'knob_EWSB'], ['M_half', 'm0_sq', 'm_stop', 'Q_cross', 'log10_MS_soft', 'light_soft_scale', 'light_no_tachyon', 'light_radiative_EWSB'], u38), 'CONDITIONAL'),
+ ('U38 soft masses and zero crossing', E('U38', ['m32', 'Vol', 'visible_local', 'soft_corr_sign', 'tanb_in', 'seq_power', 'knob_EWSB'], ['M_half', 'm0_sq', 'm_stop', 'Q_cross', 'Q_cross_over_soft', 'log10_MS_soft', 'light_soft_scale', 'light_no_tachyon', 'light_radiative_EWSB'], u38), 'CONDITIONAL'),
  ('U39 SUSY vs inflation scale', E('U39', ['Vol', 'visible_p', 'r_infl', 'KL_bound', 'H_INF'], ['H_inf', 'r_used', 'm32_min', 'm_stop_min', 'r_max_for_Higgs', 'light_susy_inflation', 'light_r_prediction'], u39), 'CONDITIONAL'),
  ('U40 quiver extras', E('U40', ['M_PS', 'M_s_in', 'H_INF', 'quiver_singlets', 'm32', 'Vol', 'w0_thread', 'nu_m3_knob'], ['M_R_PSvev', 'm_nu_PSvev_eV', 'r_max_monopole', 'mu_S', 'm3_inverse_eV', 'sum_mnu_eV', 'light_nu_PSvev', 'light_nu_inverse', 'light_nu_osc_scale', 'light_mono_r'], u40), 'CONDITIONAL'),
  ('U43 particle containers', E('U43', ['m32', 'Vol', 'seq_power', 'tanb_in', 'M_PS', 'M_s_in', 'knob_n_dark'], list(__import__('particles').board_u43(4.5e13, 6.6e4, 1, 10, 7.7e12, 9e15)), __import__('particles').board_u43), 'OPEN'),

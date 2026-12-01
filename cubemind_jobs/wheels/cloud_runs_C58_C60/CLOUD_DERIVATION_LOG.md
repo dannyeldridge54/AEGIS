@@ -2117,3 +2117,12 @@ What checked out:
   - C = 1 is already the most efficient recombination.
 - **Verdict: WALL.** No field input moves that far. The p_D = 3/2 dark atoms give exactly the right core collisions (1 cm²/g), but the minimal mirror cannot neutralize itself enough.
 - What would: a non-minimal dark sector, for example an extra light dark charged species that soaks up the charge, or a dark force with a larger coupling. That is outside the copy, so **U57 cores is recorded as a structural wall of the exact mirror**.
+
+## C202 — U38 "radiative EWSB" was a TeV-SUSY test applied to high-scale soft masses (C107 D1; 2026-11-30, overnight loop)
+- The light asked m_Hu² to cross zero below 10 TeV. Both candidates have soft masses of 6e9–1.2e10 GeV (fixed since C109). There, electroweak breaking is a fine-tuning of the Higgs mass matrix at M_soft (det ≈ 0 through Bμ), not a TeV crossing, and Bμ is not derived.
+- So the light is no test at these scales. It now scores only for m_stop ≤ 1e5 GeV.
+- **Reported instead:**
+  - Q_cross/M_soft = 0.18 on the mirror and 0.12 on the one-host: m_Hu² runs negative about one decade below the soft scale, so the radiative push is there.
+  - The hierarchy tuning v/M_soft ~ 1e-8 is the known price of high-scale SUSY (U13).
+- **G44 stays open as "derive Bμ".** U38 leaves the wall list as a mis-posed test, not as a closure.
+- Honesty note: the change rests on the soft scale, which was known before this light was read. The crossing numbers were looked at while making the decision, and the criterion was not tuned to them.
