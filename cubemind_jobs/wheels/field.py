@@ -20,6 +20,10 @@ def o7_spin(c):
     """necessary spin test on the refined ring incl. copy classes: w2(O7) = D|_D mod 2 (CY) -> every D.D.D_j even."""
     st = c['state']; Ke = st['Ke']; o = st['O']
     import numpy as np; v = np.rint(Ke[o, o, :]).astype(int); return 1.0 if all(x % 2 == 0 for x in v) else 0.0
+def dark_plasma_mass(dD_a, dD_e, dD_p, xi):
+    """C328: omega_p of the dark plasma at dark recombination (GeV). T_vis = alpha_D^2 mu / 104 / xi (as U72); n_e = rho_DM(z) / m_H,D"""
+    al = dD_a/137.035999; me = dD_e*0.51099895e-3; mp = dD_p*0.93827; mu = me*mp/(me + mp); T = al*al*mu/2/52/max(xi, 1e-30)
+    z = T/2.348e-13; n = 0.12*1.0537e-5*(1 + z)**3/(mp + me)*(1.97327e-14)**3; return math.sqrt(4*math.pi*al*n/me)
 def n_o3(weights, deg, k):
     import poles; return float(sum(1 for c in poles.fixed_components(weights, deg, k) if c['dim'] == 0))
 @functools.lru_cache(maxsize=None)
@@ -207,6 +211,8 @@ def strings(master, src, branch):
     if master.get('vD_ratio') is not None:   # C151 (PREREG_C151_DARK_MIRROR): exact quiver copy broken by one number -> the three dilations are strings
         import darkmirror as DM_; _D = DM_.dilations(master['vD_ratio']); master = dict(master, dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'])
         d.update(dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'], dD_h=master['vD_ratio'], LamD_ratio=_D['Lambda_dark']/_D['Lambda_vis'])
+    if master.get('dark_photon_plasma') and all(k in d for k in ('dD_a', 'dD_e', 'dD_p')):   # C328: dark photon mass = dark plasma frequency at dark recombination (the binding epoch)
+        d['knob_mgD'] = dark_plasma_mass(d['dD_a'], d['dD_e'], d['dD_p'], master.get('xi_D') or 0.2)
     if 'dD_p' in master:
         R_ = _REGF(); d['kappa_D'] = (R_['omega_m'][0]/R_['omega_b'][0] - 1)/master['dD_p']
     # C140: reheating derived (D1637/D1641): inflaton mass m = 0.866 H_inf (plateau curvature V''/V = 1/4 at rho, 10D), Planck-suppressed decay
@@ -262,7 +268,8 @@ def strings(master, src, branch):
     d.setdefault('nu_m2_knob', 0.0); d.setdefault('alphaEM_inv_MZ', 0.0); d.setdefault('LamD_ratio', 1.0)
     if master.get('knob_w0'): d['w0_thread'] = master['knob_w0']   # C162: dark energy not from the thread
     if master.get('knob_wa') is not None and master.get('knob_w0'): d['wa_thread'] = master['knob_wa']
-    for k_ in KNOB_ARGS: d[k_] = master.get(k_) or 0.0   # C162: every knob reaches its unit (0 = off)
+    for k_ in KNOB_ARGS:   # C162: every knob reaches its unit (0 = off); C328: a value a rail derived above is kept
+        if not (k_ == 'knob_mgD' and master.get('dark_photon_plasma') and d.get('knob_mgD')): d[k_] = master.get(k_) or 0.0
     for s_ in ('up', 'down', 'lepton'):
         d[f'knob_eps_{s_}'] = master.get(f'knob_eps_{s_}') or 0.0; d[f'knob_q_{s_}'] = master.get(f'knob_q_{s_}') or 0.0   # 0 = off (the memory layer stores floats)
     d.setdefault('nu_m3_knob', 0.0)

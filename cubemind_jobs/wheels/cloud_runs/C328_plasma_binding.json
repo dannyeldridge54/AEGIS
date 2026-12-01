@@ -1,0 +1,12 @@
+{
+ "alpha_D": 0.00790013846051106,
+ "m_eD": 290.1888304122847,
+ "m_HD": 5459.433264750963,
+ "T_vis": 0.00082445528985408,
+ "z": 3511308730.2132874,
+ "n_e_cm3": 1.0026692905847618e+19,
+ "omega_p_GeV": 1.6234561556125903e-13,
+ "changes": {},
+ "verdict": "PASS",
+ "D1": "T used as the visible temperature (first pass divided by xi twice)"
+}

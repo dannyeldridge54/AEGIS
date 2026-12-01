@@ -3449,3 +3449,7 @@ The dark-ion mean free path is λ = 1/(ρ σ/m), using U57's σ/m.
   - Locked under C314; control c_gw added.
   - Registered in gates, sectors and epochs.
 - **Lead:** 133 of 136 IN, 3 EDGE, score 12.
+
+## C328: the dark photon mass from the dark plasma at its binding epoch (Danny 15:09; 2026-12-01): PASS, adopted (25 knobs)
+- m_γD = ω_p of the dark plasma at dark recombination = 1.6e-4 eV. The board is unchanged.
+- The window is wide, so this counts as a postulate retiring the knob. G39 (dark-wall small scales) now rests on no knob.

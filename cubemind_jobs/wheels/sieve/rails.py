@@ -15,6 +15,7 @@ MASTER = {
     'nu1_cubic_Ms': dict(options=[0.0, 1.0], what='assumptions A1+A2 of the AD route (1 = adopted)', src='C156'),
     'nH_quiver': dict(options=[0.0, 1.0], what='Higgs pairs in the modulus decay from the quiver', src='C318'),
     'sfermion_channel': dict(options=[0.0, 1.0], what='modulus decay into squarks and sleptons', src='C318'),
+    'dark_photon_plasma': dict(options=[0.0, 1.0], what='dark photon mass = dark plasma frequency at dark recombination', src='C328'),
     'flavour_vev': dict(options=[0.0, 1.0], what='flavour epsilons from one flat-direction coupling knob_kappa (orders 4 up, 5 down)', src='C323'),
     'dark_seed_3vol': dict(options=[0.0, 1.0], what='dark seed dark_mismatch = 3/Vol (post-hoc postulate)', src='C306'),
     'lepton_circulant': dict(options=[0.0, 1.0], what='Z3 circulant lepton rail (Koide-Brannen, postulated)', src='C295'),
