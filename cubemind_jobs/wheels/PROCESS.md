@@ -34,7 +34,7 @@
 ## 5. Wire it all up: fast, efficient, accurate
 - Lock first.
 - Wire it into the engine with an input key and a cache.
-- Anything slower than about 5 s runs as a background job, one at a time (sieve.jobs).
+- Anything slower than about 5 s runs as a background job; all stale jobs start together, every runner tick (sieve.jobs; Danny 12:06 "all at once").
 - Use the fastest exact method.
 - The control, parity, tests and teeth must pass, and a result never goes backward.
 - Commit and push with the log; the docs refresh from the engine.
@@ -51,7 +51,7 @@ A phase is not done until its own work is shown to run right.
 
 ## Rules so it gets done, and done quickly
 - **One batch per phase over the whole field:** one fit, one lens run, one lock commit for all new tests.
-- **Both cores, never idle:** the runner keeps one core and one job takes the other. Research and planning for the next item go on while a job runs.
+- **All at once, never idle:** every stale job starts together on each runner tick and the work on the next items goes on alongside. Research and planning for the next item go on while a job runs.
 - **Time every step,** and fix any step that got slower before the next loop.
 - **Cheapest exact answer first:** a closed form, then a cache or table, then vectorised code, then a search.
 - **Never wait on a slow job:** work the next item and read the result when it lands.

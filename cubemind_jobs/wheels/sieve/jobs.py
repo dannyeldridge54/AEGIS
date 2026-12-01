@@ -25,14 +25,16 @@ JOBS = {
     'explorer': dict(key=lambda: _h(_code('sieve/explorer.py', 'sieve/dissect.py', 'live_board.py'), _state_key()),
                      cmd=[sys.executable, '-m', 'sieve.explorer'], out='cloud_runs/explorer/data.json', check=_check_explorer),
     'cmb': dict(key=lambda: _h(_code('c294_cmb.py'), _state_key()), cmd=[sys.executable, 'c294_cmb.py', '--fast'], out='cloud_runs/C294_cmb_fast.json', check=_check_cmb),
+    'cmb_slow': dict(key=lambda: _h(_code('c294_cmb.py'), _state_key()), cmd=[sys.executable, 'c294_cmb.py', '--slow2'], out='cloud_runs/C294_cmb_slow2.json', check=lambda o: _check_cmb(dict(o, key='k'))),
     'mcmc': dict(key=lambda: _h(_code('c296_mcmc.py'), _state_key()), cmd=[sys.executable, 'c296_mcmc.py', '300'], out='cloud_runs/C296_mcmc.json', check=_check_mcmc),
 }
 
 def _load():
     try: return json.load(open(ST))
     except Exception: return {}
-def _alive(pid):
-    try: os.kill(pid, 0); return True
+def _alive(pid):   # a finished child the runner has not reaped is a zombie: it counts as done
+    try:
+        with open(f'/proc/{pid}/stat') as f: return f.read().split(')')[-1].split()[0] != 'Z'
     except Exception: return False
 
 def validate(S):
@@ -50,20 +52,18 @@ def validate(S):
 
 def kick(names=None):
     S = _load(); started = {}; S['_validated'] = validate(S)
-    busy = any(isinstance(s, dict) and s.get('pid') and _alive(s['pid']) for s in S.values())   # one background job at a time: the runner keeps one core, the job takes the other
     for n, j in JOBS.items():
         if names and n not in names: continue
         k = j['key'](); s = S.get(n, {})
         if s.get('pid') and _alive(s['pid']): started[n] = False; continue   # already running: never two copies
         if s.get('key') == k and os.path.exists(os.path.join(HERE, j['out'])): started[n] = False; continue
-        if busy: started[n] = False; continue   # queued: starts on a later cycle when the core is free
         env = dict(os.environ, OMP_NUM_THREADS='1', WHEEL_NORECORD='1')
         logf = open(os.path.join(HERE, 'cloud_runs', f'job_{n}.log'), 'w')
         p = subprocess.Popen(['nice', '-n', '10'] + j['cmd'], cwd=HERE, stdout=logf, stderr=subprocess.STDOUT, env=env, start_new_session=True)
-        S[n] = dict(key=k, pid=p.pid, t0=time.time(), started=time.strftime('%Y-%m-%d %H:%M')); started[n] = True; busy = True
+        S[n] = dict(key=k, pid=p.pid, t0=time.time(), started=time.strftime('%Y-%m-%d %H:%M')); started[n] = True   # all at once (Danny 12:06): every stale job starts together
     json.dump(S, open(ST, 'w'), indent=1); return started
 
 if __name__ == '__main__':
     if '--status' in sys.argv:
-        S = _load(); print({n: dict(s, running=bool(s.get('pid') and _alive(s['pid'])), key_now=JOBS[n]['key']()) for n, s in S.items()})
+        S = _load(); print({n: dict(s, running=bool(s.get('pid') and _alive(s['pid'])), key_now=JOBS[n]['key']()) for n, s in S.items() if n in JOBS})
     else: print(kick())

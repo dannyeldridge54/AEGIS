@@ -46,6 +46,7 @@ def cycle(code_changed=True, log=print):
     if code_changed:
         t1 = time.time(); r = sh(sys.executable, '-m', 'sieve.tests', t=1800); summ = [l for l in r.stdout.splitlines() if 'PASS' in l and '/' in l]
         ev.append('sieve tests ' + (summ[-1] if summ else 'FAILED to run: ' + (r.stderr or r.stdout)[-300:])); tm['sieve tests'] = round(time.time() - t1, 1)
+    sync()   # mirror first, so the teeth's repo check sees this cycle's files
     t1 = time.time(); r = sh(sys.executable, 'teeth.py'); fails = [l for l in r.stdout.splitlines() if ' FAIL ' in l]
     ev.append('TEETH: all PASS' if not fails and r.returncode == 0 else 'TEETH FAIL (verdicts held until fixed): ' + ' | '.join(fails[:6])); tm['teeth'] = round(time.time() - t1, 1)
     r = sh(sys.executable, 'regress.py', 'check'); drift = [l for l in r.stdout.splitlines() if 'DRIFT' in l or 'FAIL' in l]
@@ -97,6 +98,9 @@ def watch(every=60, max_hours=None, log=print):
                 code_now = hashlib.sha1(''.join(open(f, 'rb').read().hex()[:0] + f'{os.path.getmtime(f)}' for f in sorted(glob.glob(os.path.join(HERE, '*.py')) + glob.glob(os.path.join(HERE, 'sieve', '*.py'))) if '_pre_' not in f).encode()).hexdigest()
                 cycle(code_changed=(code_now != code_last), log=log); code_last = code_now
             last = signature()   # the cycle's own writes are not a change
+        try:   # all at once (Danny 12:06): stale background jobs start on every tick, not only when a cycle runs
+            import importlib, sieve.jobs as JB; importlib.reload(JB); JB.kick()
+        except Exception as e: log(f'jobs kick failed: {e}')
         time.sleep(every)
 
 if __name__ == '__main__':
