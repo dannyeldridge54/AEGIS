@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 01:21",
+ "t": "2026-12-01 01:26",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -27,6 +27,15 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "U36:matter_asymmetry is EDGE": {
+   "source": "A lens",
+   "kind": "fit",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 15:45",
    "prepared": []
   },
   "U39:lvs_barrier is OUT": {
@@ -564,6 +573,15 @@
    "source": "B target",
    "kind": "fit",
    "closes": "source the target value",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "thread T_AD_eff: no lens reads it": {
+   "source": "C string",
+   "kind": "wiring",
+   "closes": "add the lens that uses it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1490,7 +1508,7 @@
   "[gate] U36:matter_asymmetry": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['nu1_cubic_Ms']",
+   "closes": "it is EDGE: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1877,7 +1895,7 @@
   "[container] knob_cpAD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive cpAD_derived into [0.04545655195635496, 1.0] (open)",
+   "closes": "derive cpAD_derived into [0.001, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2340,15 +2358,6 @@
    "goalpost": null,
    "status": "closed",
    "note": "closed by the wheel 2026-11-30 15:48",
-   "prepared": []
-  },
-  "U36:matter_asymmetry is EDGE": {
-   "source": "A lens",
-   "kind": "fit",
-   "closes": "see goalposts",
-   "goalpost": null,
-   "status": "closed",
-   "note": "closed by the wheel 2026-11-30 15:45",
    "prepared": []
   },
   "vD_ratio is chosen, not derived": {

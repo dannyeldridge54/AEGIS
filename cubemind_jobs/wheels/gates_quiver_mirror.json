@@ -240,18 +240,18 @@
    "1 sourced": "internal check",
    "2 locked": "C144 retro",
    "3 controlled": "algebra (no engine; checked by inspection)",
-   "4 derived": null,
+   "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
-   "7 lit": "IN"
+   "7 lit": null
   },
   "open_slits": [
-   "4 derived"
+   "7 lit"
   ],
   "cups": [
-   "derive ['W0', 'g_s', 'kappa_decay', 'nu1_cubic_Ms', 'r']"
+   "it is EDGE: the physics gap behind it"
   ],
-  "light": "IN"
+  "light": "EDGE"
  },
  "U38:soft_scale": {
   "gate": "CLOSED",

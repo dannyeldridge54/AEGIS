@@ -32,20 +32,20 @@
 - knob_beta: window (0.163, 0.391) -> derive beta_derived (G59)
 - knob_W0flux: window (0.5, 1.0) -> derive W0flux_derived (G26)
 - knob_EWSB: window (1e-12, 1.0) -> derive EWSB_derived (G44)
-- knob_hid: window (0.001, 0.4377) -> derive hid_derived (G61)
+- knob_hid: window (0.001, 0.3841) -> derive hid_derived (G61)
 - knob_w0: window (-0.8417, -0.7333) -> derive w0_derived (G62)
 - knob_wa: window (-1.0, -0.5) -> derive wa_derived (G62)
 - knob_dark_sign: window (1.0, 1.0) -> derive dark_sign_derived (G27)
 - knob_zGM: window (3.039, 10.0) -> derive zGM_derived (G63)
 - knob_zD: window (0.001, 0.08163) -> derive zD_derived (G27)
 - knob_B: window (7.116e-16, 9.935e-10) -> derive B_derived (G64)
-- knob_mgD: window (6.267e-15, 0.1) -> derive mgD_derived (G65)
+- knob_mgD: window (1.852e-14, 0.1) -> derive mgD_derived (G65)
 - knob_M1: EMPTY - no value works; a different mechanism is needed (G24)
 
 ## Breath
 - not solid both ways (two homes or leaning): []
-- couplings between rings (joint breath): ['knob_hid', 'knob_mgD', 'dark_mismatch']
+- couplings between rings (joint breath): []
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 223, 'working': 5, 'closed': 83}
-## Teething: {'T5 gates': "closed but should not be []; gate cards out of step with lenses ['U39:lvs_barrier']"}
+## Teething: all PASS

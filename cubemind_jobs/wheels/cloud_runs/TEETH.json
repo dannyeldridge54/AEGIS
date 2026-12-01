@@ -5,8 +5,8 @@
    "detail": "25/25 PASS "
   },
   "T2 wiring": {
-   "PASS": true,
-   "detail": "unwired dials []; loose data/strings []"
+   "PASS": false,
+   "detail": "unwired dials []; loose data/strings ['T_AD_eff']"
   },
   "T3 rules": {
    "PASS": true,
@@ -34,7 +34,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed [\"U36: ['light_matter_asymmetry']\"]"
   }
  },
  "quiver_onehost": {
@@ -43,8 +43,8 @@
    "detail": "25/25 PASS "
   },
   "T2 wiring": {
-   "PASS": true,
-   "detail": "unwired dials []; loose data/strings []"
+   "PASS": false,
+   "detail": "unwired dials []; loose data/strings ['T_AD_eff']"
   },
   "T3 rules": {
    "PASS": true,
@@ -72,7 +72,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed [\"U36: ['light_matter_asymmetry']\"]"
   }
  }
 }

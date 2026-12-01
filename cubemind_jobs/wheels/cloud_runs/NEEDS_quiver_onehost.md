@@ -50,4 +50,4 @@
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 236, 'working': 1, 'closed': 45}
-## Teething: {'T5 gates': "closed but should not be []; gate cards out of step with lenses ['U39:lvs_barrier']"}
+## Teething: all PASS
