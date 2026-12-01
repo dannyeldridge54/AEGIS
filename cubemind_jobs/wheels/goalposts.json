@@ -27,7 +27,7 @@
     "U31:higgs_count"
    ],
    "kind": "tool",
-   "next": "theta parity on B\u2229C needs line-bundle cohomology (install a cohomology tool)"
+   "next": "theta parity on B∩C needs line-bundle cohomology (install a cohomology tool)"
   },
   {
    "id": "G04",
@@ -414,7 +414,7 @@
    "name": "full CMB power spectra (TT/TE/EE) + CMB lensing",
    "lights": [],
    "kind": "data",
-   "next": "Planck/ACT likelihood (or a CAMB-based compressed set with amplitude, n_s, N_eff, Y_p) - replaces distance priors and the toy S8",
+   "next": "done: C294 slow2 rerun under D3, dchi2 = 3.25 (IN), converged; matches the fast board check (3.19)",
    "lights_lead": [
     "U76:cmb_spectra"
    ],
@@ -554,7 +554,7 @@
    "name": "the equation write-up",
    "lights": [],
    "kind": "assembly",
-   "next": "one document: every derived piece, its number, the notes that test it, the ledger of chosen vs derived; regenerate from the wheel"
+   "next": "done: the Status Paper (Docs artifact \"The UFE: Status Paper\") is complete - every section filled, including error bars (C296) and the full CMB spectra (C294, dchi2 3.25 IN); the Equation doc and the Field Explorer are refreshed"
   },
   {
    "id": "G48",

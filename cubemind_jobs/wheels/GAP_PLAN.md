@@ -1,4 +1,4 @@
-# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 13:11 from SYSTEM_MAP)
+# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 13:27 from SYSTEM_MAP)
 
 Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - done: closed in writing;
@@ -6,12 +6,11 @@ Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - held by knobs: IN only through a fitted knob;
 - open: no scored light, or a light not IN.
 
-Counts: {'done': 14, 'done (board)': 22, 'held by knobs': 22, 'open': 4}
+Counts: {'done': 16, 'done (board)': 21, 'held by knobs': 22, 'open': 3}
 
 | Gap | What | Status | Lights (lead) | Held by | Work this pass / what is needed |
 |---|---|---|---|---|---|
 | G19 | PS leptoquarks K_L -> mu e | open | - | - | waiting on data (next K_L -> mu e search) |
-| G47 | the equation write-up | open | - | - | the presentable write-up (Docs artifact), generated from the sieve outputs |
 | G52 | K-theory / global charge consistency | open | - | - | necessary conditions now all met on the resolved host (C309 D1): D3 charge integral (N_O3/4 + chi(O7)/4 = 1 + 23 = 24 local SO(8); Whitney room 136), O7 spin (no Freed-Witten half-flux), even multiplicities (identical copies); the full probe-brane parity test needs the explicit D7 placement per divi |
 | G57 | neutron dark decay | open | neutron_lifetime_beam=EDGE, neutron_lifetime_bottle=IN | - | C301: knob retired - the model forbids a dark branch (C176); bottle and J-PARC beam IN, NIST proton-counting beam EDGE (-2.6 sigma) |
 | G09 | neutrino masses | held by knobs | nu_inverse=IN, nu_osc_scale=IN | MN2, MN3 | D7 folds: E3 charge-forbidden. Quiver: PS-VEV Majorana gives m_nu ~ 5 keV (OUT); inverse seesaw with 77-sector singlets available (EDGE) - quantify |
@@ -49,7 +48,6 @@ Counts: {'done': 14, 'done (board)': 22, 'held by knobs': 22, 'open': 4}
 | G20 | monopoles, strings, proton, EP, clocks | done (board) | EP=IN, alpha_drift=IN | - | quiver: PS broken during inflation needs H_inf <= M_PS/3 -> r <= 1.0e-4 (prediction); fold 45 done |
 | G24 | matter asymmetry eta_B (both walls) | done (board) | matter_asymmetry=IN | - | one mechanism that makes visible and dark asymmetries together (kappa = 5.36 from gravity); wire eta_B registry |
 | G27 | dark wall from geometry | done (board) | self_interaction=IN | - | dark wall from one number r (C151); C305: a closed symmetric loop (action + regularised all-mode sum + Z3) returns r = 1, so the seed is external; C306: seed = 3/Vol keeps every light (post-hoc rail dark_seed_3vol; record switch waits on the C296 posterior); mgD still fit-held |
-| G35 | full CMB power spectra (TT/TE/EE) + CMB lensing | done (board) | cmb_spectra=IN | - | C294: fast cached check dchi2 3.19 (IN, U76); locked slow run 8.57 (EDGE) had a stuck optimiser; corrected rerun (D3) decides |
 | G38 | dark-wall direct detection | done (board) | direct_detection=IN | - | heavy dark proton (~3e8 GeV) with millicharge eps: XENONnT/LZ/PandaX limits and their reach |
 | G40 | GW backgrounds as notes | done (board) | nHz_GW=IN | - | NANOGrav/PTA spectrum, LIGO-Virgo O4 stochastic limit, LISA band forecast: one note per breaking point |
 | G42 | the inflaton of the quiver branch | done (board) | n_s=IN, r=IN, cobe=IN | - | which field inflates (thread branch), its potential on the host, and the r <= 5e-5 prediction from it, not a dial |
@@ -65,9 +63,11 @@ Counts: {'done': 14, 'done (board)': 22, 'held by knobs': 22, 'open': 4}
 | G25 | Hubble mass of the PS field c_H > 0 | done | - | - | closed by scale argument: M_PS/H_inf = 1.9e3, so no natural c_H can restore PS during inflation |
 | G29 | free cups | done | - | - | done: C281 Fisher + C289 census - free directions are Fisher-dead; 5 knobs retired; every remaining knob holds named lights |
 | G34 | D7 tadpole 24 on 8a75f0913562:x1 | done | D7_tadpole=IN, tadpole_room=IN | - | superseded: host 8a75f0913562 dropped; the lead host a723d5aa1c7b:x2 carries the D7 tadpole on U27:D7_tadpole / U26:tadpole_room |
+| G35 | full CMB power spectra (TT/TE/EE) + CMB lensing | done | cmb_spectra=IN | - | C294: fast cached check dchi2 3.19 (IN, U76); locked slow run 8.57 (EDGE) had a stuck optimiser; corrected rerun (D3) decides |
 | G36 | supernova systematics swap | done | - | - | done: C287 data slots - the SN set is a rail (regcache.slot DES_SN); U18 carries Pantheon+, Union3 and DES-Y5 side by side |
 | G37 | real error bars | done | - | - | C296 done: 3200 samples, acceptance 0.28, tau ~ 20 (indicative); g_s 0.1200 +- 0.0007, W0 10.0 +0.7/-1.0, Sigma m_nu 0.055-0.062 eV; rerun on the C306 record running |
 | G46 | scalar field on both sides | done | - | - | done: L_dark = L_vis with the four dilations (one action); the dark breaking points (dark recombination, dark QCD, dark weak decoupling) on the same clock in C192b and the dissection timeline |
+| G47 | the equation write-up | done | - | - | the presentable write-up (Docs artifact), generated from the sieve outputs |
 | G50 | dark wall uses tadpole room | done | tadpole_room=IN | - | C146 already counts the mirror wall's own charge (room 136 - 2 x 24 = 88) |
 | G51 | dark sector anomalies and tadpoles | done | - | - | exact copy of an anomaly-free quiver + its own D7 stack (by construction) |
 | G56 | one candidate, one host | done | - | - | done: the one-host candidates (quiver_onehost, quiver_onehost_lbu) live on a723d5aa1c7b:x2 with both walls |

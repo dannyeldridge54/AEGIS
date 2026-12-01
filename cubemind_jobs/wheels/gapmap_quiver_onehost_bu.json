@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 13:23",
+ "t": "2026-12-01 13:27",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -944,18 +944,6 @@
    "note": "",
    "prepared": []
   },
-  "G35 full CMB power spectra (TT/TE/EE) + CMB lensing": {
-   "source": "D goalpost",
-   "kind": "data",
-   "closes": "Planck/ACT likelihood (or a CAMB-based compressed set with amplitude, n_s, N_eff, Y_p) - replaces distance priors and the toy S8",
-   "goalpost": "G35",
-   "status": "open",
-   "note": "",
-   "prepared": [
-    "CMB TT/TE/EE likelihood",
-    "CMB lensing amplitude vs S8 lenses"
-   ]
-  },
   "G38 dark-wall direct detection": {
    "source": "D goalpost",
    "kind": "data",
@@ -1037,15 +1025,6 @@
     "vacuum energy on the host (uplift)",
     "coincidence problem"
    ]
-  },
-  "G47 the equation write-up": {
-   "source": "D goalpost",
-   "kind": "assembly",
-   "closes": "one document: every derived piece, its number, the notes that test it, the ledger of chosen vs derived; regenerate from the wheel",
-   "goalpost": "G47",
-   "status": "open",
-   "note": "",
-   "prepared": []
   },
   "G48 quartic superpotential at the dP3 point (hierarchy source)": {
    "source": "D goalpost",
@@ -1513,15 +1492,6 @@
    "source": "J crash",
    "kind": "wiring",
    "closes": "guard the unit against that input",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "braid.py not in the repo copy": {
-   "source": "M repo sync",
-   "kind": "wiring",
-   "closes": "copy and commit",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2319,6 +2289,36 @@
    "note": "",
    "prepared": []
   },
+  "G35 full CMB power spectra (TT/TE/EE) + CMB lensing": {
+   "source": "D goalpost",
+   "kind": "data",
+   "closes": "Planck/ACT likelihood (or a CAMB-based compressed set with amplitude, n_s, N_eff, Y_p) - replaces distance priors and the toy S8",
+   "goalpost": "G35",
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 13:27",
+   "prepared": [
+    "CMB TT/TE/EE likelihood",
+    "CMB lensing amplitude vs S8 lenses"
+   ]
+  },
+  "G47 the equation write-up": {
+   "source": "D goalpost",
+   "kind": "assembly",
+   "closes": "one document: every derived piece, its number, the notes that test it, the ledger of chosen vs derived; regenerate from the wheel",
+   "goalpost": "G47",
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 13:27",
+   "prepared": []
+  },
+  "braid.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 13:27",
+   "prepared": []
+  },
   "U36:O3_poles is EDGE": {
    "source": "A lens",
    "kind": "fit",
@@ -2826,6 +2826,24 @@
    "goalpost": null,
    "status": "closed",
    "note": "opened when G37 closed | closed by the wheel 2026-12-01 12:45",
+   "prepared": []
+  },
+  "[G35 opened] CMB TT/TE/EE likelihood": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "CMB TT/TE/EE likelihood",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G35 closed",
+   "prepared": []
+  },
+  "[G35 opened] CMB lensing amplitude vs S8 lenses": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "CMB lensing amplitude vs S8 lenses",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G35 closed",
    "prepared": []
   }
  }
