@@ -20189,7 +20189,7 @@
     "U12h:higgs_tanb",
     "U39:susy_inflation"
    ],
-   "status": "held by knobs",
+   "status": "done (board)",
    "action": "IN for the quiver (sequestered p = 1, m_stop 1.5e9, tan beta 1.3). Fold 45 (bulk D7) OUT.",
    "light_states": {
     "U38:soft_scale": "IN",
@@ -20197,9 +20197,7 @@
     "U12h:higgs_tanb": "IN",
     "U39:susy_inflation": "IN"
    },
-   "held_by": [
-    "knob_EWSB"
-   ]
+   "held_by": []
   },
   "G08": {
    "what": "radiative EWSB at the weak scale",
@@ -20263,14 +20261,12 @@
    "lights": [
     "U36:matter_asymmetry"
    ],
-   "status": "held by knobs",
+   "status": "done (board)",
    "action": "axiogenesis / Affleck-Dine unit (rotating field)",
    "light_states": {
     "U36:matter_asymmetry": "IN"
    },
-   "held_by": [
-    "knob_cpAD"
-   ]
+   "held_by": []
   },
   "G13": {
    "what": "explicit flux W0 (twist / torsion)",
@@ -20462,10 +20458,7 @@
     "U36:matter_asymmetry": "IN",
     "U41:leptogenesis": "EDGE"
    },
-   "held_by": [
-    "knob_M1",
-    "knob_cpAD"
-   ]
+   "held_by": []
   },
   "G25": {
    "what": "Hubble mass of the PS field c_H > 0",
@@ -20508,7 +20501,6 @@
     "U48:extra_radiation": "IN"
    },
    "held_by": [
-    "knob_branch",
     "knob_zGM"
    ]
   },

@@ -18,7 +18,7 @@ reference passes until null: [28, 9, 2, 7, 2, 5, 1, 0, 102, 0] | fitted score 12
 - **lights_held_by_knobs** (27): U22:hidden_EFT, U36:W0_explicit, U36:matter_asymmetry, U40:nu_inverse, U40:nu_osc_scale, U42:CKM, U42:PMNS, U42:down_masses, U42:lepton_masses, U42:nu_split, U42:up_masses, U43:neutron_lifetime_beam, U44:BBN_elements_Li7H, U44:dark_energy_Omega_Lambda, U48:lensing_S8_DES, U50:sound, U53:hypercharge_D7, U53:sin2w, U55:knob_down, U55:knob_up, U57:cores, U57:plasma, U58:drift, U60:moduli_axionDR, U60:moduli_split, U61:IGMF, U62:desi_dark_energy
 - **lights_unclassified_kind** (4): U55:knob_lepton, U59:coupled, U65:blowup_cobe, U65:blowup_ns
 - **lights_not_scored_fitted** (5): U36:asymmetry_tuning, U41:leptogenesis, U63:scalar_dark_energy, U65:blowup_cobe, U65:blowup_ns
-- **lights_no_sector** (1): U69:indirect_detection
+- **lights_no_sector** (0): 
 - **unit_errors_at_fit** (0): 
 - **units_unspun** (0): 
 
@@ -34,21 +34,21 @@ reference passes until null: [28, 9, 2, 7, 2, 5, 1, 0, 102, 0] | fitted score 12
 - **S8 flavour (quark and charged-lepton masses, mixing, FCNC)**: 14 lights; not IN at the fit -; held only by knobs 6 ['U42:CKM', 'U42:down_masses', 'U42:lepton_masses', 'U42:up_masses', 'U55:knob_down', 'U55:knob_up']; n/a 1
 - **S9 neutrinos**: 13 lights; not IN at the fit -; held only by knobs 4 ['U40:nu_inverse', 'U40:nu_osc_scale', 'U42:PMNS', 'U42:nu_split']; n/a 3
 - **S10 Higgs, EWSB and SUSY spectrum**: 12 lights; not IN at the fit -; held only by knobs 0 ; n/a 0
-- **S11 dark matter and the dark sector**: 24 lights; not IN at the fit -; held only by knobs 3 ['U22:hidden_EFT', 'U57:cores', 'U57:plasma']; n/a 8
+- **S11 dark matter and the dark sector**: 25 lights; not IN at the fit -; held only by knobs 3 ['U22:hidden_EFT', 'U57:cores', 'U57:plasma']; n/a 8
 - **S12 dark energy**: 12 lights; not IN at the fit ['U63:scalar_axion']; held only by knobs 4 ['U44:dark_energy_Omega_Lambda', 'U50:sound', 'U58:drift', 'U62:desi_dark_energy']; n/a 3
 - **S13 late universe and gravity (structure, lensing, clocks, drifts, GW backgrounds, sky backgrounds)**: 14 lights; not IN at the fit -; held only by knobs 2 ['U48:lensing_S8_DES', 'U61:IGMF']; n/a 0
 - **S14 rare processes and precision (EDMs, g-2, LFV, n lifetime, n-nbar, proton decay)**: 9 lights; not IN at the fit -; held only by knobs 1 ['U43:neutron_lifetime_beam']; n/a 2
 - **S15 everyday matter (nucleons, atoms, molecules) - not in the plan sheet before the inventory**: 9 lights; not IN at the fit -; held only by knobs 0 ; n/a 4
 
-## Cost: one uncached spin of every unit = 0.08 s; slowest: U1 0.073s, U58 0.001s, U62 0.001s, U59 0.001s, U4 0.001s, U19 0.001s, U63 0.001s, U51 0.001s, U12h 0.000s, U47 0.000s, U64 0.000s, U42 0.000s
+## Cost: one uncached spin of every unit = 0.09 s; slowest: U1 0.072s, U58 0.006s, U59 0.002s, U62 0.001s, U19 0.001s, U4 0.001s, U63 0.001s, U51 0.001s, U12h 0.001s, U64 0.000s, U42 0.000s, U47 0.000s
 dependency edges: 27; documents 63; ring cache {'ring_cache_files': 1277}
 
 ## Units by epoch
-- epoch 0: U1(-), U3(-), U4(EDGE/IN)
+- epoch 0: U1(-), U3(-), U4(IN/EDGE)
 - epoch 1: U45(IN), U65(OUT), U5(-), U5h(-), U6(IN), U7(-), U8(-), U9(-), U9w(IN)
 - epoch 2: U60(OUT/IN), U64(IN), U10a(-), U10b(-), U10c(-), U10(-), U11(-), U17(-)
 - epoch 3: U12(-), U12h(IN), U13(IN), U13w0(IN), U12t(IN), U13s(-), U14(-), U15(-), U16(IN), U22(OUT/IN)
-- epoch 4: U30(IN), U31(EDGE/IN), U32(IN), U33(OUT/EDGE), U34(OUT/EDGE/IN), U35(EDGE), U36(OUT/EDGE/IN), U37(EDGE/IN), U38(IN), U39(EDGE/IN), U40(OUT/EDGE/IN), U43(EDGE/IN), U44(OUT/EDGE/IN), U46(IN), U47(OUT/IN), U48(OUT/IN), U49(IN), U50(EDGE), U67(IN), U75(IN), U66(IN), U51(IN), U52(IN), U56(OUT/IN), U53(OUT/IN), U42(OUT/EDGE/IN), U41(OUT/EDGE), U29(EDGE), U28(OUT/IN), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
+- epoch 4: U30(IN), U31(IN/EDGE), U32(IN), U33(OUT/EDGE), U34(OUT/IN/EDGE), U35(EDGE), U36(OUT/IN/EDGE), U37(IN/EDGE), U38(IN), U39(IN/EDGE), U40(OUT/IN/EDGE), U43(IN/EDGE), U44(OUT/IN/EDGE), U46(IN), U47(OUT/IN), U48(OUT/IN), U49(IN), U50(EDGE), U67(IN), U75(IN), U66(IN), U51(IN), U52(IN), U56(OUT/IN), U53(OUT/IN), U42(OUT/IN/EDGE), U41(OUT/EDGE), U29(EDGE), U28(OUT/IN), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
 - epoch 5: U54(IN), U55(EDGE)
 - epoch 6: U58(OUT), U59(OUT), U61(OUT/IN), U62(OUT), U70(IN), U73(IN), U74(IN), U63(OUT), U57(OUT/IN)
 - epoch 7: U18(OUT)
