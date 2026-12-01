@@ -1,21 +1,21 @@
 {
  "candidate": "quiver_mirror",
- "started": "2026-12-01 07:33",
+ "started": "2026-12-01 08:01",
  "seconds": {
-  "breathe": 64.4,
-  "containers": 9.1,
-  "lungs": 21.2,
-  "fitall": 18.1,
-  "metronome": 18.8,
-  "controls": 5.9,
-  "teeth": 11.6
+  "breathe": 19.9,
+  "containers": 2.4,
+  "lungs": 2.1,
+  "fitall": 13.1,
+  "metronome": 3.3,
+  "controls": 4.0,
+  "teeth": 3.3
  },
  "ok": {
   "breathe": true,
   "containers": true,
-  "lungs": true,
+  "lungs": false,
   "fitall": false,
-  "metronome": true,
+  "metronome": false,
   "controls": true,
   "teeth": true
  },
@@ -24,7 +24,6 @@
   "U36:matter_asymmetry": "OUT",
   "U39:lvs_barrier": "EDGE",
   "U39:r_prediction": "EDGE",
-  "U40:nu_osc_scale": "EDGE",
   "U42:down_masses": "OUT",
   "U42:lepton_masses": "OUT",
   "U42:nu_CP": "EDGE",
@@ -33,10 +32,9 @@
   "U55:knob_down": "OUT",
   "U55:knob_lepton": "OUT",
   "U55:knob_up": "OUT",
-  "U56:np": "OUT",
   "U63:scalar_axion": "EDGE"
  },
- "metronome": "swing 1 in (outer->inner): moved 0 amplitude 0.0070  (13s) []",
+ "metronome": "",
  "settled": false,
- "finished": "2026-12-01 07:35"
+ "finished": "2026-12-01 08:01"
 }

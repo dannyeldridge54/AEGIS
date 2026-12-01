@@ -1,14 +1,14 @@
 {
  "candidate": "quiver_onehost_lbu",
- "started": "2026-12-01 07:45",
+ "started": "2026-12-01 07:57",
  "seconds": {
-  "breathe": 72.2,
-  "containers": 1.9,
-  "lungs": 15.8,
-  "fitall": 4.5,
-  "metronome": 4.7,
-  "controls": 5.8,
-  "teeth": 4.2
+  "breathe": 50.5,
+  "containers": 1.4,
+  "lungs": 14.5,
+  "fitall": 3.9,
+  "metronome": 4.8,
+  "controls": 5.0,
+  "teeth": 2.6
  },
  "ok": {
   "breathe": true,
@@ -24,7 +24,7 @@
   "U39:lvs_barrier": "EDGE",
   "U63:scalar_axion": "EDGE"
  },
- "metronome": "swing 1 in (outer->inner): moved 2 amplitude 0.0767  (4s) ['lamHD', 'knob_mgD'] -> plateau wander (no light changed): settled",
- "settled": true,
- "finished": "2026-12-01 07:46"
+ "metronome": "swing 1 in (outer->inner): moved 0 amplitude 0.0070  (4s) []",
+ "settled": false,
+ "finished": "2026-12-01 07:58"
 }

@@ -15,7 +15,7 @@ Speed rules (Danny's standing rule): run alone on the machine (the caller stops 
 one spawn pool with a worker per core, every independent spin in that pool, the composer only where a candidate actually moved.
 python pinch.py [cand ...] [--passes=N]"""
 import json, os, sys, time, math, re, subprocess, itertools
-os.environ['WHEEL_NORECORD'] = '1'
+os.environ['WHEEL_NORECORD'] = '1'; os.environ.setdefault('CENTRE_OUT', '1')   # C273: the pinch breathes centre-out (string chord held, rings by dependency)
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 CR = os.path.join(HERE, 'cloud_runs'); PS = os.path.join(CR, 'PINCH_STATE.json')
 
@@ -71,6 +71,8 @@ def one_pass(cands, n):
         rows = [r for r in chord if r.get('state') and abs(r['W0']) > 0 and r.get('score', 1e9) < 1e6 and r_c(r, c)]
         cur_s, cur_L = LG.score(c, _state(c)); best = min(rows, key=lambda r: r['score']) if rows else None
         off_chord = sorted(set.intersection(*[set(r['not_in']) for r in rows])) if rows else []
+        knob_reach = {x for mv in live.values() for v_ in mv.values() for x in v_}   # C275: lights some knob can move
+        needs_physics = [w for w in off_chord if w not in knob_reach]; knob_fixable = [w for w in off_chord if w in knob_reach]
         moved = False
         if best and best['score'] < cur_s:
             set_master(c, best['W0'], best['g_s'], best['p'])
@@ -79,16 +81,38 @@ def one_pass(cands, n):
         rep['candidates'][c] = dict(score_before=cur_s, not_in_before={k: v for k, v in cur_L.items() if v != 'IN'}, chord_best=None if not best else
                                    {x: best[x] for x in ('W0', 'g_s', 'p', 'score', 'n_not_in', 'n_out')}, moved=moved, dead_knobs=dead,
                                    knobs_that_move_lights={k: sorted({x for v in mv.values() for x in v})[:6] for k, mv in live.items()},
-                                   needs_physics_off_chord=off_chord)
+                                   needs_physics_off_chord=needs_physics, off_chord_but_knob_fixable=knob_fixable)
     # 3 SQUEEZE where a candidate moved (each composer uses the whole machine)
     for c in cands:
         if rep['candidates'][c]['moved'] or newly_frozen.get(c):
             subprocess.run([sys.executable, os.path.join(HERE, 'composer.py'), c, '--keep-slow'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         s, L = LG.score(c, _state(c)); rep['candidates'][c].update(score_after=s, not_in_after={k: v for k, v in L.items() if v != 'IN'})
+    # 4b SOLID LOCK (C274, Danny 07:57: "as each point gets solid, simplify it so you don't have to go back in"): a dial whose window (both walls) is
+    # <= 2% of its box and moved <= 10% of its own width since the last pass is locked at its centre; reopened when its physics/data signature changes
+    sig = LG._solid_sig()
+    if P.get('solid_sig') != sig: P['solid'] = {}; P['solid_sig'] = sig   # code or data changed -> every lock reopens
+    newly_solid = {}
+    for c in cands:
+        try: Ct = json.load(open(os.path.join(CR, f'CONTAINERS_{c}.json')))
+        except Exception: continue
+        B = LG.boxes(c); prevw = P.setdefault('windows', {}).setdefault(c, {}); sol = P['solid'].setdefault(c, {})
+        for k, v in Ct.items():
+            w = v.get('window'); bx = B.get(k)
+            if not w or not bx or k in sol or w[0] is None or w[1] is None: continue
+            lin = LG.is_lin(k, bx)
+            if not lin and (w[0] <= 0 or bx[0] <= 0): continue
+            width = (w[1] - w[0]) if lin else math.log(w[1]/w[0]); boxw = (bx[1] - bx[0]) if lin else math.log(bx[1]/bx[0])
+            pw = prevw.get(k)
+            if pw and boxw > 0 and width/boxw <= 0.02:
+                shift = (abs(w[0] - pw[0]) + abs(w[1] - pw[1])) if lin else (abs(math.log(w[0]/pw[0])) + abs(math.log(w[1]/pw[1])))
+                if shift <= 0.10*max(width, 1e-300):
+                    sol[k] = dict(value=LG.mid(lin, w[0], w[1]), window=w, locked=rep['t']); newly_solid.setdefault(c, []).append(k)
+            prevw[k] = w
+    rep['newly_solid'] = newly_solid
     rep['seconds'] = dict(census_chord=round(t1 - t0), total=round(time.time() - t0)); rep['newly_frozen'] = newly_frozen
     P['passes'].append(dict(n=n, t=rep['t'], newly_frozen=newly_frozen, scores={c: (rep['candidates'][c]['score_before'], rep['candidates'][c]['score_after']) for c in cands}))
     json.dump(P, open(PS, 'w'), indent=1); json.dump(rep, open(os.path.join(CR, f'PINCH_{n}.json'), 'w'), indent=1, default=float)
-    changed = bool(newly_frozen) or any(rep['candidates'][c]['score_after'] < rep['candidates'][c]['score_before'] for c in cands)
+    changed = bool(newly_frozen) or bool(newly_solid) or any(rep['candidates'][c]['score_after'] < rep['candidates'][c]['score_before'] for c in cands)
     return rep, changed
 
 def r_c(r, c): return r.get('_c', c) == c   # chord rows carry no candidate key; filled below
@@ -100,7 +124,9 @@ def report(reps):
         for c, v in rep['candidates'].items():
             L.append(f"- **{c}**: score {v['score_before']} -> {v['score_after']}; not IN {len(v['not_in_before'])} -> {len(v['not_in_after'])} {sorted(v['not_in_after'])}")
             if v['dead_knobs']: L.append(f"  - dead knobs (frozen, out of the fit): {v['dead_knobs']}")
-            if v['needs_physics_off_chord']: L.append(f"  - off the chord (no dial reaches them - needs physics): {v['needs_physics_off_chord']}")
+            if v['needs_physics_off_chord']: L.append(f"  - NEEDS PHYSICS (no chord point and no knob moves them): {v['needs_physics_off_chord']}")
+            if v.get('off_chord_but_knob_fixable'): L.append(f"  - off the chord but a knob moves them (fit, next pass): {v['off_chord_but_knob_fixable']}")
+        if rep.get('newly_solid'): L.append(f"- newly SOLID (locked at their centre; reopen if physics/data change): {rep['newly_solid']}")
     open(os.path.join(CR, 'PINCH_REPORT.md'), 'w').write('\n'.join(L) + '\n')
 
 if __name__ == '__main__':

@@ -48,7 +48,7 @@
   },
   {
    "step": "all centres",
-   "score": 244,
+   "score": 248,
    "not_in": [
     "U22:hidden_EFT",
     "U36:O3_poles",
@@ -63,10 +63,11 @@
     "U42:up_masses",
     "U4:cobe",
     "U4:n_s",
+    "U53:a2_a3_meet",
+    "U53:sin2w",
     "U55:knob_down",
     "U55:knob_lepton",
     "U55:knob_up",
-    "U56:alpha_MZ",
     "U56:np",
     "U63:scalar_axion"
    ]

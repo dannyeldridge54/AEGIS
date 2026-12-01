@@ -29,7 +29,16 @@ def _G(cand):
 def frozen(cand):   # C272 pinch: knobs the pinch engine found dead (move no light anywhere in their box) leave the fit for this candidate
     try: P = json.load(open(os.path.join(HERE, 'cloud_runs', 'PINCH_STATE.json')))
     except Exception: return {}
-    return dict(P.get('frozen', {}).get(cand, {}))
+    out = dict(P.get('frozen', {}).get(cand, {}))
+    if P.get('solid_sig') == _solid_sig(): out.update({k: v['value'] for k, v in P.get('solid', {}).get(cand, {}).items()})   # C274: solid dials stay locked while their physics and data are unchanged
+    return out
+def _solid_sig():   # C274: what a solid dial's lock depends on - the physics code, the field and the data
+    import hashlib; h = hashlib.sha256()
+    h.update(json.dumps({c: {k: m.get(k) for k in ('W0', 'g_s', 'p')} for c, v in WH.CFG['candidates'].items() for m in [v.get('field', {}).get('master', {})]}, sort_keys=True, default=str).encode())   # C276: the string centre too - moving the chord reopens every lock
+    for f in ('live_board.py', 'field.py', 'data_registry.json', 'scales.py'):
+        try: h.update(open(os.path.join(HERE, f), 'rb').read())
+        except Exception: pass
+    return h.hexdigest()[:16]
 def boxes(cand):
     import compass_field as CF; B = dict(WH.CFG['knob_boxes']); B.update({k: v for k, v in CF.BOX.items()}); B['mp_scale'] = (0.1, 10.0); B['dark_proton'] = (1e-3, 1e9)
     for k in frozen(cand): B.pop(k, None)   # C272: a frozen knob has no box -> nothing fits it
@@ -171,6 +180,25 @@ def breathe_layer(cand, name, members, held, prev, max_beats=14):
     return out, log, centre
 def _wall(wl, Lref):
     L = wl.get('wall_L'); return wl.get('wall') or ([x for x in (L or {}) if S.SC[L[x]] > S.SC[Lref.get(x, 'IN')]][:3] if L else ['box edge'])
+CENTRE = ('W0', 'g_s', 'p')   # C273: the string chord - pinched by chord_joint and HELD while the rings around it breathe
+_CR = {}
+def centre_rings(cand, prev):
+    """C273 centre-out filtration (Danny 07:56): rings by dependency on the string centre, read off the board's own wiring.
+    A knob's centrality = the share of the units it feeds that also read a scale the centre sets (Vol, m32, M_s, H, T_rh, ...).
+    inner (>= 0.5) -> middle (> 0) -> outer (0: its lights read only knobs). The centre dials do not breathe here (held at the chord point).
+    Same output form as epoch_rings: [(name, visible, dark_twin)]."""
+    if cand in _CR: return _CR[cand]
+    import field as F_
+    g, d, der, *_ = F_.wire(cand); B = g['B']; io = {n.split()[0]: B._io(n) for n in B.order}
+    centre_scales = set(der) | {'Vol', 'm32', 'M_s_in', 'M_PS', 'H_INF', 'T_rh', 'r_infl', 'gs_m', 'W0_m', 'seq_power', 'visible_p', 'm_vol', 'M_S', 'M_X_run'}
+    dark = {k for _, _, dd in LAYERS for k in dd}; allc = [k for _, v, dd in LAYERS for k in v + dd if k not in CENTRE and k not in ('xi_D', 'dark_proton')]
+    rings = {'inner (reads the centre)': ([], []), 'middle': ([], []), 'outer (knob-fed only)': ([], [])}
+    for k in allc:
+        us = [u for u, (ins, _) in io.items() if k in ins]
+        c = (sum(1 for u in us if set(io[u][0]) & centre_scales)/len(us)) if us else 0.0
+        name = 'inner (reads the centre)' if c >= 0.5 else ('middle' if c > 0 else 'outer (knob-fed only)')
+        rings[name][1 if k in dark else 0].append(k)
+    _CR[cand] = [(n, v, dd) for n, (v, dd) in rings.items() if v or dd]; return _CR[cand]
 def epoch_rings(cand, prev):
     """C167: rings ordered from the Big Bang outward - each container sits in the ring of the hottest (earliest) lens its walls touch; the dark twin goes with it."""
     T = dict(WH.CFG.get('epoch_T_GeV', {})); R = WH.CFG.get('epoch_rings', []); allc = [k for _, v, d in LAYERS for k in v + d]
@@ -201,13 +229,14 @@ def run(cand):
         kf = os.path.join(HERE, 'cloud_runs', f'C162_knob_fits_{cand}.json')
         if os.path.exists(kf): prev = {k: dict(window=v['window']) for k, v in json.load(open(kf))['windows'].items() if v.get('window') and not v.get('empty')}
     boxes_cache.update(boxes(cand)); t0 = time.time(); held = {}; rep = dict(candidate=cand, t=time.strftime('%Y-%m-%d %H:%M'), layers={}, leans=[])
-    for name, vis, dark in epoch_rings(cand, prev):   # C167: from the Big Bang outward
+    _RINGS = centre_rings if os.environ.get('CENTRE_OUT') == '1' else epoch_rings   # C273: centre-out filtration when the pinch engine asks for it
+    for name, vis, dark in _RINGS(cand, prev):   # C167: from the Big Bang outward (or C273 centre out)
         vis = [k for k in vis if k not in ('xi_D', 'dark_proton')]; dark = [k for k in dark if k not in ('xi_D', 'dark_proton')]   # xi_D is set by knob_branch; the dark proton is derived from dark_mismatch - both breathe elsewhere
         if not vis and not dark: continue
         _fz = frozen(cand); members = [k for k in vis + dark if k not in _fz]   # C272: frozen knobs do not breathe
         if not members: continue
         # C199: outer rings are not 'off' while an inner ring breathes - they sit at their last centres (else a paired knob in a later ring, e.g. q_up for eps_up, reads as off and the inner knob sees a flat box)
-        outer = {k: c_ for k in (kk for _, v_, d_ in epoch_rings(cand, prev) for kk in v_ + d_) if k not in members and k not in held and k not in ('xi_D', 'dark_proton') for c_ in [centre_of(cand, k, prev)] if c_ is not None}
+        outer = {k: c_ for k in (kk for _, v_, d_ in _RINGS(cand, prev) for kk in v_ + d_) if k not in members and k not in held and k not in ('xi_D', 'dark_proton') for c_ in [centre_of(cand, k, prev)] if c_ is not None}
         res, log, centre = breathe_layer(cand, name, members, {**outer, **held}, prev)
         rep['layers'][name] = dict(visible=vis, dark_twin=dark, containers=res, beats=log)
         held.update(centre)   # the inner ring is held at its centres while the next ring breathes

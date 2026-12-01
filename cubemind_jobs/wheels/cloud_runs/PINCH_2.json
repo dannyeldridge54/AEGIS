@@ -1,0 +1,870 @@
+{
+ "pass_": 2,
+ "t": "2026-12-01 08:01",
+ "candidates": {
+  "quiver_mirror": {
+   "score_before": 148,
+   "not_in_before": {
+    "U36:matter_asymmetry": "OUT",
+    "U39:r_prediction": "EDGE",
+    "U39:lvs_barrier": "EDGE",
+    "U63:scalar_axion": "EDGE",
+    "U55:knob_up": "OUT",
+    "U55:knob_down": "OUT",
+    "U55:knob_lepton": "OUT",
+    "U42:nu_CP": "EDGE",
+    "U42:up_masses": "OUT",
+    "U42:down_masses": "OUT",
+    "U42:lepton_masses": "OUT",
+    "U42:nu_split": "OUT",
+    "U29:breaking_during_inflation": "EDGE"
+   },
+   "chord_best": {
+    "W0": 20.66900572596758,
+    "g_s": 0.11901228594912644,
+    "p": 0.8579264788388095,
+    "score": 148,
+    "n_not_in": 13,
+    "n_out": 8
+   },
+   "moved": false,
+   "dead_knobs": [],
+   "knobs_that_move_lights": {
+    "knob_branch": [
+     "CRASH:ZeroDivisionError",
+     "U12h:higgs_tanb",
+     "U12t:ewsb",
+     "U13:stability",
+     "U13w0:wino0",
+     "U13w:wino"
+    ],
+    "knob_MN3": [
+     "CRASH:ZeroDivisionError",
+     "U12h:higgs_tanb",
+     "U12t:ewsb",
+     "U13:stability",
+     "U13w0:wino0",
+     "U13w:wino"
+    ],
+    "knob_eps_up": [
+     "U42:CKM",
+     "U42:PMNS",
+     "U42:nu_CP",
+     "U55:knob_up"
+    ],
+    "knob_eps_down": [
+     "U55:knob_down"
+    ],
+    "knob_eps_lepton": [
+     "U55:knob_lepton"
+    ],
+    "knob_q_up": [
+     "U55:knob_up",
+     "U56:np"
+    ],
+    "knob_q_down": [
+     "U55:knob_down",
+     "U56:np"
+    ],
+    "knob_q_lepton": [
+     "U55:knob_lepton"
+    ],
+    "knob_btau": [
+     "U42:b_tau"
+    ],
+    "knob_ckm12": [
+     "U42:CKM"
+    ],
+    "knob_ckm23": [
+     "U42:CKM"
+    ],
+    "knob_ckm13": [
+     "U42:CKM"
+    ],
+    "knob_ckmd": [
+     "U42:CKM"
+    ],
+    "knob_pmns12": [
+     "U42:PMNS"
+    ],
+    "knob_pmns13": [
+     "U42:PMNS"
+    ],
+    "knob_pmns23": [
+     "U42:PMNS"
+    ],
+    "knob_nuCP": [
+     "U42:nu_CP"
+    ],
+    "knob_n_dark": [
+     "U43:neutron_lifetime_beam"
+    ],
+    "knob_Li7": [
+     "U44:BBN_elements_Li7H"
+    ],
+    "knob_OmegaL": [
+     "U44:dark_energy_Omega_Lambda"
+    ],
+    "knob_S8": [
+     "U48:lensing_S8_DES",
+     "U48:lensing_S8_Planck"
+    ],
+    "knob_beta": [
+     "U36:birefringence"
+    ],
+    "knob_W0flux": [
+     "U36:W0_explicit"
+    ],
+    "knob_M1": [
+     "U36:matter_asymmetry",
+     "U41:leptogenesis"
+    ],
+    "knob_hid": [
+     "U22:hidden_EFT"
+    ],
+    "knob_w0": [
+     "U50:sound",
+     "U51:growth",
+     "U58:drift",
+     "U59:coupled",
+     "U62:desi_dark_energy",
+     "U63:scalar_axion"
+    ],
+    "knob_wa": [
+     "U50:sound",
+     "U51:growth",
+     "U58:drift",
+     "U59:coupled",
+     "U62:desi_dark_energy",
+     "U63:scalar_axion"
+    ],
+    "knob_dark_sign": [
+     "U48:dark_condensation",
+     "U48:lensing_S8_DES",
+     "U48:lensing_S8_Planck",
+     "U48:self_interaction",
+     "U57:cluster",
+     "U57:cores"
+    ],
+    "knob_zGM": [
+     "U48:extra_radiation",
+     "U4:dNeff",
+     "U60:moduli_axionDR",
+     "U60:moduli_last"
+    ],
+    "knob_zD": [
+     "U60:moduli_last",
+     "U60:moduli_split"
+    ],
+    "knob_B": [
+     "U61:IGMF"
+    ],
+    "knob_mgD": [
+     "U57:plasma"
+    ],
+    "lamHD": [
+     "U64:portal_higgs"
+    ],
+    "thread_amp": [
+     "U32:EP",
+     "U32:alpha_drift",
+     "U46:alpha_drift",
+     "U46:m_p_m_e_drift"
+    ],
+    "dark_mismatch": [
+     "CRASH:ValueError",
+     "U12h:higgs_tanb",
+     "U12t:ewsb",
+     "U13:stability",
+     "U13w0:wino0",
+     "U13w:wino"
+    ],
+    "theta2_D": [
+     "U48:lace_neutrino"
+    ]
+   },
+   "needs_physics_off_chord": [],
+   "off_chord_but_knob_fixable": [
+    "U29:breaking_during_inflation",
+    "U36:matter_asymmetry",
+    "U39:lvs_barrier",
+    "U39:r_prediction",
+    "U42:down_masses",
+    "U42:lepton_masses",
+    "U42:nu_CP",
+    "U42:nu_split",
+    "U42:up_masses",
+    "U55:knob_down",
+    "U55:knob_lepton",
+    "U55:knob_up",
+    "U63:scalar_axion"
+   ],
+   "score_after": 148,
+   "not_in_after": {
+    "U36:matter_asymmetry": "OUT",
+    "U39:r_prediction": "EDGE",
+    "U39:lvs_barrier": "EDGE",
+    "U63:scalar_axion": "EDGE",
+    "U55:knob_up": "OUT",
+    "U55:knob_down": "OUT",
+    "U55:knob_lepton": "OUT",
+    "U42:nu_CP": "EDGE",
+    "U42:up_masses": "OUT",
+    "U42:down_masses": "OUT",
+    "U42:lepton_masses": "OUT",
+    "U42:nu_split": "OUT",
+    "U29:breaking_during_inflation": "EDGE"
+   }
+  },
+  "quiver_onehost": {
+   "score_before": 60,
+   "not_in_before": {
+    "U36:matter_asymmetry": "OUT",
+    "U39:r_prediction": "EDGE",
+    "U39:lvs_barrier": "OUT",
+    "U63:scalar_axion": "EDGE",
+    "U57:cores": "OUT",
+    "U42:nu_CP": "EDGE"
+   },
+   "chord_best": {
+    "W0": 12.33158840405468,
+    "g_s": 0.12006688592959408,
+    "p": 0.9576633362010235,
+    "score": 60,
+    "n_not_in": 6,
+    "n_out": 3
+   },
+   "moved": false,
+   "dead_knobs": [],
+   "knobs_that_move_lights": {
+    "knob_tauY": [
+     "U53:hypercharge_D7",
+     "U53:sin2w"
+    ],
+    "knob_branch": [
+     "CRASH:ZeroDivisionError",
+     "U12h:higgs_tanb",
+     "U12t:ewsb",
+     "U13:stability",
+     "U13w0:wino0",
+     "U13w:wino"
+    ],
+    "knob_MN3": [
+     "CRASH:ZeroDivisionError",
+     "U12h:higgs_tanb",
+     "U12t:ewsb",
+     "U13:stability",
+     "U13w0:wino0",
+     "U13w:wino"
+    ],
+    "knob_eps_up": [
+     "U42:CKM",
+     "U42:PMNS",
+     "U42:down_masses",
+     "U42:lepton_masses",
+     "U42:nu_CP",
+     "U42:nu_split"
+    ],
+    "knob_eps_down": [
+     "U42:down_masses",
+     "U55:knob_down"
+    ],
+    "knob_eps_lepton": [
+     "U42:lepton_masses",
+     "U55:knob_lepton"
+    ],
+    "knob_q_up": [
+     "U42:up_masses",
+     "U55:knob_up",
+     "U56:np"
+    ],
+    "knob_q_down": [
+     "U42:down_masses",
+     "U55:knob_down",
+     "U56:np"
+    ],
+    "knob_q_lepton": [
+     "U42:lepton_masses",
+     "U55:knob_lepton"
+    ],
+    "knob_MN2": [
+     "U42:nu_split"
+    ],
+    "knob_btau": [
+     "U42:b_tau"
+    ],
+    "knob_ckm12": [
+     "U42:CKM"
+    ],
+    "knob_ckm23": [
+     "U42:CKM"
+    ],
+    "knob_ckm13": [
+     "U42:CKM"
+    ],
+    "knob_ckmd": [
+     "U42:CKM"
+    ],
+    "knob_pmns12": [
+     "U42:PMNS"
+    ],
+    "knob_pmns13": [
+     "U42:PMNS"
+    ],
+    "knob_pmns23": [
+     "U42:PMNS"
+    ],
+    "knob_nuCP": [
+     "U42:nu_CP"
+    ],
+    "knob_n_dark": [
+     "U43:neutron_lifetime_beam"
+    ],
+    "knob_Li7": [
+     "U44:BBN_elements_Li7H"
+    ],
+    "knob_OmegaL": [
+     "U44:dark_energy_Omega_Lambda"
+    ],
+    "knob_S8": [
+     "U48:lensing_S8_DES",
+     "U48:lensing_S8_Planck"
+    ],
+    "knob_beta": [
+     "U36:birefringence"
+    ],
+    "knob_W0flux": [
+     "U36:W0_explicit"
+    ],
+    "knob_NO3": [
+     "U36:O3_poles"
+    ],
+    "knob_M1": [
+     "U36:matter_asymmetry",
+     "U41:leptogenesis"
+    ],
+    "knob_hid": [
+     "U22:hidden_EFT",
+     "U22:hidden_cosmo"
+    ],
+    "knob_w0": [
+     "U50:sound",
+     "U51:growth",
+     "U58:drift",
+     "U59:coupled",
+     "U62:desi_dark_energy",
+     "U63:scalar_axion"
+    ],
+    "knob_wa": [
+     "U50:sound",
+     "U51:growth",
+     "U58:drift",
+     "U59:coupled",
+     "U62:desi_dark_energy",
+     "U63:scalar_axion"
+    ],
+    "knob_dark_sign": [
+     "U48:dark_condensation",
+     "U48:lensing_S8_DES",
+     "U48:lensing_S8_Planck",
+     "U48:self_interaction",
+     "U57:cluster",
+     "U57:plasma"
+    ],
+    "knob_zGM": [
+     "U48:extra_radiation",
+     "U4:dNeff",
+     "U60:moduli_axionDR"
+    ],
+    "knob_zD": [
+     "U60:moduli_split"
+    ],
+    "knob_B": [
+     "U61:IGMF"
+    ],
+    "knob_mgD": [
+     "U57:plasma"
+    ],
+    "lamHD": [
+     "U64:portal_higgs"
+    ],
+    "thread_amp": [
+     "U32:EP",
+     "U32:alpha_drift",
+     "U46:alpha_drift",
+     "U46:m_p_m_e_drift"
+    ],
+    "dark_mismatch": [
+     "CRASH:ValueError",
+     "U12h:higgs_tanb",
+     "U12t:ewsb",
+     "U13:stability",
+     "U13w0:wino0",
+     "U13w:wino"
+    ],
+    "theta2_D": [
+     "U48:lace_neutrino"
+    ]
+   },
+   "needs_physics_off_chord": [],
+   "off_chord_but_knob_fixable": [
+    "U36:matter_asymmetry",
+    "U39:lvs_barrier",
+    "U39:r_prediction",
+    "U42:nu_CP",
+    "U57:cores",
+    "U63:scalar_axion"
+   ],
+   "score_after": 60,
+   "not_in_after": {
+    "U36:matter_asymmetry": "OUT",
+    "U39:r_prediction": "EDGE",
+    "U39:lvs_barrier": "OUT",
+    "U63:scalar_axion": "EDGE",
+    "U57:cores": "OUT",
+    "U42:nu_CP": "EDGE"
+   }
+  },
+  "quiver_onehost_bu": {
+   "score_before": 68,
+   "not_in_before": {
+    "U36:O3_poles": "EDGE",
+    "U36:matter_asymmetry": "OUT",
+    "U39:r_prediction": "EDGE",
+    "U39:lvs_barrier": "EDGE",
+    "U63:scalar_axion": "EDGE",
+    "U57:cores": "OUT",
+    "U53:a2_a3_meet": "EDGE",
+    "U4:n_s": "OUT"
+   },
+   "chord_best": {
+    "W0": 8.451990367127932,
+    "g_s": 0.084,
+    "p": 0.71703125,
+    "score": 68,
+    "n_not_in": 8,
+    "n_out": 3
+   },
+   "moved": false,
+   "dead_knobs": [],
+   "knobs_that_move_lights": {
+    "knob_tauY": [
+     "U53:hypercharge_D7",
+     "U53:sin2w"
+    ],
+    "knob_branch": [
+     "CRASH:ZeroDivisionError",
+     "U12h:higgs_tanb",
+     "U12t:ewsb",
+     "U13:stability",
+     "U13w0:wino0",
+     "U13w:wino"
+    ],
+    "knob_MN3": [
+     "CRASH:ZeroDivisionError",
+     "U12h:higgs_tanb",
+     "U12t:ewsb",
+     "U13:stability",
+     "U13w0:wino0",
+     "U13w:wino"
+    ],
+    "knob_eps_up": [
+     "U42:CKM",
+     "U42:PMNS",
+     "U42:down_masses",
+     "U42:lepton_masses",
+     "U42:nu_split",
+     "U42:up_masses"
+    ],
+    "knob_eps_down": [
+     "U42:down_masses",
+     "U55:knob_down"
+    ],
+    "knob_eps_lepton": [
+     "U42:lepton_masses",
+     "U55:knob_lepton"
+    ],
+    "knob_q_up": [
+     "U42:up_masses",
+     "U55:knob_up",
+     "U56:np"
+    ],
+    "knob_q_down": [
+     "U42:down_masses",
+     "U55:knob_down",
+     "U56:np"
+    ],
+    "knob_q_lepton": [
+     "U42:lepton_masses",
+     "U55:knob_lepton"
+    ],
+    "knob_MN2": [
+     "U42:nu_split"
+    ],
+    "knob_btau": [
+     "U42:b_tau"
+    ],
+    "knob_ckm12": [
+     "U42:CKM"
+    ],
+    "knob_ckm23": [
+     "U42:CKM"
+    ],
+    "knob_ckm13": [
+     "U42:CKM"
+    ],
+    "knob_ckmd": [
+     "U42:CKM"
+    ],
+    "knob_pmns12": [
+     "U42:PMNS"
+    ],
+    "knob_pmns13": [
+     "U42:PMNS"
+    ],
+    "knob_pmns23": [
+     "U42:PMNS"
+    ],
+    "knob_nuCP": [
+     "U42:nu_CP"
+    ],
+    "knob_n_dark": [
+     "U43:neutron_lifetime_beam"
+    ],
+    "knob_Li7": [
+     "U44:BBN_elements_Li7H"
+    ],
+    "knob_OmegaL": [
+     "U44:dark_energy_Omega_Lambda"
+    ],
+    "knob_S8": [
+     "U48:lensing_S8_DES",
+     "U48:lensing_S8_Planck"
+    ],
+    "knob_beta": [
+     "U36:birefringence"
+    ],
+    "knob_W0flux": [
+     "U36:W0_explicit"
+    ],
+    "knob_NO3": [
+     "U36:O3_poles"
+    ],
+    "knob_M1": [
+     "U36:matter_asymmetry",
+     "U41:leptogenesis"
+    ],
+    "knob_hid": [
+     "U22:hidden_EFT"
+    ],
+    "knob_w0": [
+     "U50:sound",
+     "U51:growth",
+     "U58:drift",
+     "U59:coupled",
+     "U62:desi_dark_energy",
+     "U63:scalar_axion"
+    ],
+    "knob_wa": [
+     "U50:sound",
+     "U51:growth",
+     "U58:drift",
+     "U59:coupled",
+     "U62:desi_dark_energy",
+     "U63:scalar_axion"
+    ],
+    "knob_dark_sign": [
+     "U48:dark_condensation",
+     "U48:lensing_S8_DES",
+     "U48:lensing_S8_Planck",
+     "U48:self_interaction",
+     "U57:cluster",
+     "U57:plasma"
+    ],
+    "knob_zGM": [
+     "U19:DH19",
+     "U19:Yp19",
+     "U24:Neff",
+     "U4:DH",
+     "U4:Yp",
+     "U4:dNeff"
+    ],
+    "knob_zD": [
+     "U60:moduli_split"
+    ],
+    "knob_B": [
+     "U61:IGMF"
+    ],
+    "knob_mgD": [
+     "U57:plasma"
+    ],
+    "thread_amp": [
+     "U32:EP",
+     "U32:alpha_drift",
+     "U46:alpha_drift",
+     "U46:m_p_m_e_drift"
+    ],
+    "dark_mismatch": [
+     "CRASH:ValueError",
+     "U12h:higgs_tanb",
+     "U12t:ewsb",
+     "U13:stability",
+     "U13w0:wino0",
+     "U13w:wino"
+    ],
+    "theta2_D": [
+     "U48:lace_neutrino"
+    ]
+   },
+   "needs_physics_off_chord": [],
+   "off_chord_but_knob_fixable": [
+    "U36:O3_poles",
+    "U36:matter_asymmetry",
+    "U39:lvs_barrier",
+    "U39:r_prediction",
+    "U4:n_s",
+    "U53:a2_a3_meet",
+    "U57:cores",
+    "U63:scalar_axion"
+   ],
+   "score_after": 68,
+   "not_in_after": {
+    "U36:O3_poles": "EDGE",
+    "U36:matter_asymmetry": "OUT",
+    "U39:r_prediction": "EDGE",
+    "U39:lvs_barrier": "EDGE",
+    "U63:scalar_axion": "EDGE",
+    "U57:cores": "OUT",
+    "U53:a2_a3_meet": "EDGE",
+    "U4:n_s": "OUT"
+   }
+  },
+  "quiver_onehost_lbu": {
+   "score_before": 12,
+   "not_in_before": {
+    "U36:O3_poles": "EDGE",
+    "U39:lvs_barrier": "EDGE",
+    "U63:scalar_axion": "EDGE"
+   },
+   "chord_best": {
+    "W0": 8.0,
+    "g_s": 0.119185,
+    "p": 0.695,
+    "score": 12,
+    "n_not_in": 3,
+    "n_out": 0
+   },
+   "moved": false,
+   "dead_knobs": [],
+   "knobs_that_move_lights": {
+    "knob_tauY": [
+     "U53:hypercharge_D7",
+     "U53:sin2w"
+    ],
+    "knob_branch": [
+     "CRASH:ZeroDivisionError",
+     "U12h:higgs_tanb",
+     "U12t:ewsb",
+     "U13:stability",
+     "U13w0:wino0",
+     "U13w:wino"
+    ],
+    "knob_MN3": [
+     "CRASH:ZeroDivisionError",
+     "U12h:higgs_tanb",
+     "U12t:ewsb",
+     "U13:stability",
+     "U13w0:wino0",
+     "U13w:wino"
+    ],
+    "knob_cpAD": [
+     "U36:asymmetry_tuning",
+     "U36:matter_asymmetry"
+    ],
+    "knob_eps_up": [
+     "U42:CKM",
+     "U42:PMNS",
+     "U42:down_masses",
+     "U42:lepton_masses",
+     "U42:nu_split",
+     "U42:up_masses"
+    ],
+    "knob_eps_down": [
+     "U42:down_masses",
+     "U55:knob_down"
+    ],
+    "knob_eps_lepton": [
+     "U42:lepton_masses",
+     "U55:knob_lepton"
+    ],
+    "knob_q_up": [
+     "U42:up_masses",
+     "U55:knob_up",
+     "U56:np"
+    ],
+    "knob_q_down": [
+     "U42:down_masses",
+     "U55:knob_down",
+     "U56:np"
+    ],
+    "knob_q_lepton": [
+     "U42:lepton_masses",
+     "U55:knob_lepton"
+    ],
+    "knob_MN2": [
+     "U42:nu_split"
+    ],
+    "knob_btau": [
+     "U42:b_tau"
+    ],
+    "knob_ckm12": [
+     "U42:CKM"
+    ],
+    "knob_ckm23": [
+     "U42:CKM"
+    ],
+    "knob_ckm13": [
+     "U42:CKM"
+    ],
+    "knob_ckmd": [
+     "U42:CKM"
+    ],
+    "knob_pmns12": [
+     "U42:PMNS"
+    ],
+    "knob_pmns13": [
+     "U42:PMNS"
+    ],
+    "knob_pmns23": [
+     "U42:PMNS"
+    ],
+    "knob_nuCP": [
+     "U42:nu_CP"
+    ],
+    "knob_n_dark": [
+     "U43:neutron_lifetime_beam"
+    ],
+    "knob_Li7": [
+     "U44:BBN_elements_Li7H"
+    ],
+    "knob_OmegaL": [
+     "U44:dark_energy_Omega_Lambda"
+    ],
+    "knob_S8": [
+     "U48:lensing_S8_DES",
+     "U48:lensing_S8_Planck"
+    ],
+    "knob_beta": [
+     "U36:birefringence"
+    ],
+    "knob_W0flux": [
+     "U36:W0_explicit"
+    ],
+    "knob_NO3": [
+     "U36:O3_poles"
+    ],
+    "knob_hid": [
+     "U22:hidden_EFT"
+    ],
+    "knob_w0": [
+     "U50:sound",
+     "U51:growth",
+     "U58:drift",
+     "U59:coupled",
+     "U62:desi_dark_energy",
+     "U63:scalar_axion"
+    ],
+    "knob_wa": [
+     "U50:sound",
+     "U51:growth",
+     "U58:drift",
+     "U59:coupled",
+     "U62:desi_dark_energy",
+     "U63:scalar_axion"
+    ],
+    "knob_dark_sign": [
+     "U48:dark_condensation",
+     "U48:lensing_S8_DES",
+     "U48:lensing_S8_Planck",
+     "U48:self_interaction",
+     "U57:cluster",
+     "U57:cores"
+    ],
+    "knob_zGM": [
+     "U36:asymmetry_tuning",
+     "U36:matter_asymmetry",
+     "U48:extra_radiation",
+     "U4:dNeff",
+     "U60:moduli_axionDR"
+    ],
+    "knob_zD": [
+     "U60:moduli_split"
+    ],
+    "knob_B": [
+     "U61:IGMF"
+    ],
+    "knob_mgD": [
+     "U57:plasma"
+    ],
+    "lamHD": [
+     "U64:portal_higgs"
+    ],
+    "thread_amp": [
+     "U32:EP",
+     "U32:alpha_drift",
+     "U46:alpha_drift",
+     "U46:m_p_m_e_drift"
+    ],
+    "dark_mismatch": [
+     "CRASH:ValueError",
+     "U12h:higgs_tanb",
+     "U12t:ewsb",
+     "U13:stability",
+     "U13w0:wino0",
+     "U13w:wino"
+    ],
+    "theta2_D": [
+     "U48:lace_neutrino"
+    ]
+   },
+   "needs_physics_off_chord": [],
+   "off_chord_but_knob_fixable": [
+    "U36:O3_poles",
+    "U39:lvs_barrier",
+    "U63:scalar_axion"
+   ],
+   "score_after": 12,
+   "not_in_after": {
+    "U36:O3_poles": "EDGE",
+    "U39:lvs_barrier": "EDGE",
+    "U63:scalar_axion": "EDGE"
+   }
+  }
+ },
+ "newly_solid": {
+  "quiver_mirror": [
+   "knob_dark_sign"
+  ],
+  "quiver_onehost": [
+   "knob_tauY",
+   "knob_dark_sign"
+  ],
+  "quiver_onehost_bu": [
+   "knob_nuCP"
+  ],
+  "quiver_onehost_lbu": [
+   "knob_tauY",
+   "knob_MN3",
+   "knob_q_up",
+   "knob_q_down",
+   "knob_q_lepton",
+   "knob_MN2",
+   "knob_nuCP"
+  ]
+ },
+ "seconds": {
+  "census_chord": 71,
+  "total": 71
+ },
+ "newly_frozen": {}
+}
