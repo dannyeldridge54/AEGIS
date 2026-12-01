@@ -33,6 +33,7 @@ def slow_stages(ev):
     stages = {
       'controls': (['controls.py', 'boltz.py', 'song.py', 'breath.py', 'field.py', 'darkmirror.py', 'adgen.py', 'data_registry.json'], [['python', 'controls.py']]),
       'dupes': (['field.py', 'live_board.py', 'breath.py', 'particles.py', 'wheel_config.json', 'dupes.py'], [['python', 'dupes.py']]),   # C169: same physics twice?
+      'metronome': (['metronome.py', 'lungs.py', 'breaks.py', 'wheel_config.json'], [['python', 'metronome.py', 'quiver_mirror'], ['python', 'metronome.py', 'quiver_onehost']]),   # C185: back-swings, one candidate after the other
       'song': (['song.py', 'thread.py', 'boltz.py', 'data_registry.json'], [['python', 'song.py', 'fits'], ['env', 'SONG_SN=desy5', 'python', 'song.py', 'fits']]),
     }
     for name, (files, cmds) in stages.items():
@@ -45,6 +46,12 @@ def slow_stages(ev):
             for c, p in zip(group, ps):
                 _, err = p.communicate()
                 if p.returncode: ok = False; ev.append(f'STAGE {name} FAILED: {" ".join(c)} :: {err[-300:]}')
+        if name == 'metronome':
+            for c_ in ('quiver_mirror', 'quiver_onehost'):
+                try:
+                    M_ = json.load(open(os.path.join(HERE, 'cloud_runs', f'C185_metronome_{c_}.json'))); sw = M_['swings']
+                    ev.append(f"metronome {c_}: " + '; '.join(f"swing {x['swing']} {x['direction'].split()[0]} moved {len(x['moved'])} amp {x['amplitude']:.3f}" for x in sw) + (' -> settled' if sw and not sw[-1]['moved'] else ' -> still ticking'))
+                except Exception as e: ev.append(f'metronome {c_}: not readable {e}')
         if name == 'dupes':
             try:
                 for c_ in ('quiver_onehost', 'quiver_mirror'):
