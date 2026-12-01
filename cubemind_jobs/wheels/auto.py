@@ -147,6 +147,7 @@ if __name__ == '__main__' and '--slow' in sys.argv:   # C161: the slow wheels (c
     CODE0 = {f: open(f).read() for f in glob.glob(os.path.join(HERE, '*.py')) + [g for t in ('rings', 'serapis_calc', 'janus_calc') for g in glob.glob(os.path.join('/home/claude/dannyeldridge54/aegis/tools', t, '*.py'))]}   # C262: the tool code the board runs is watched too
     while True:
         if any(open(f).read() != CODE0.get(f) for f in CODE0): print('SLOW code changed - reloading', flush=True); os.execv(sys.executable, [sys.executable] + sys.argv)
+        __import__('machine_lock').wait()   # C277: a heavy run has the machine - wait, do not compete
         ev = []; slow_stages(ev)
         if ev:
             open(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), 'a').write(f"\n## SLOW track {time.strftime('%Y-%m-%d %H:%M')}\n" + '\n'.join('- ' + e for e in ev) + '\n'); print('SLOW', *ev, sep='\n  ', flush=True)
@@ -158,6 +159,7 @@ if __name__ == '__main__':
         fp = fingerprint()
         if last is not None and fp != last and any(open(f).read() != CODE0.get(f) for f in CODE0):
             print('AUTO code changed - reloading the engine', flush=True); _reload()   # C162: new code is picked up on its own
+        __import__('machine_lock').wait()   # C277
         if fp != last:
             try: turn()
             except Exception as e:

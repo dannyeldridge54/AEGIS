@@ -133,7 +133,9 @@ if __name__ == '__main__':
     import breathe_all as BA
     cands = [a for a in sys.argv[1:] if not a.startswith('--')] or BA.live_cands()
     npass = int(next((a.split('=')[1] for a in sys.argv if a.startswith('--passes=')), 3)); reps = []
+    import machine_lock as ML
     for n in range(1, npass + 1):
-        rep, changed = one_pass(cands, n); reps.append(rep); report(reps)
+        with ML.hold('pinch'): rep, changed = one_pass(cands, n)   # C277: the pass has the machine; the tracks wait
+        reps.append(rep); report(reps)
         print(f"pass {n}: " + '; '.join(f"{c} {v['score_before']}->{v['score_after']} ({len(v['not_in_after'])} not IN, dead {len(v['dead_knobs'])}, off-chord {v['needs_physics_off_chord']})" for c, v in rep['candidates'].items()) + f" [{rep['seconds']['total']} s]", flush=True)
         if not changed: print('fixed point: a pass changed nothing', flush=True); break

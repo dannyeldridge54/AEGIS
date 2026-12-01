@@ -17,6 +17,11 @@ def _py(args, log):
     if r.returncode not in (0, None): log.write(r.stderr[-3000:])
     return s, r
 def compose(cand, skip=(), log=sys.stdout):
+    import machine_lock as ML
+    if ML.holder() is None:   # C277: a direct composer run takes the machine (inside a pinch pass the pinch already holds it)
+        with ML.hold('composer ' + cand): return _compose(cand, skip, log)
+    return _compose(cand, skip, log)
+def _compose(cand, skip=(), log=sys.stdout):
     sheet = dict(candidate=cand, started=time.strftime('%Y-%m-%d %H:%M'), seconds={}, ok={})
     for mv in MOVEMENTS:
         if mv in skip: continue
