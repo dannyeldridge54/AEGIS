@@ -3386,3 +3386,10 @@ Each knob's lights are placed on the stage of their unit's epoch.
 - The natural Z = 1 and Z = 2 break the matter asymmetry and the dark radiation, so Z ≳ 3 is needed. knob_zGM stays.
 - Teeth pass (44 controls, T16). Rails nH_quiver and sfermion_channel are on for the lead.
 - GAP_PLAN now groups the 25 open and held gaps into 8 root problems (R1–R8).
+
+## C319: R5, the dark photon and hidden condensate at their natural values (measurement, 2026-12-01)
+- **Massless dark photon** (the exact mirror of our photon): U57 plasma goes OUT. The collective dark-plasma instability exceeds the bound by 18.6 orders of magnitude (2411.11958, weaker form), so the dark photon needs a mass above the dark plasma frequency (window about 2.5e-6 eV to 0.1 GeV).
+  - The mirror split (3/Vol) breaks only the Higgs sector, so nothing in the model gives the dark photon a mass.
+  - **This is a real tension:** the model needs one extra ingredient here, for example a Stückelberg coupling of the dark U(1) to a closed-string axion.
+- **Hidden condensate off:** U22 hidden_EFT goes OUT. The knob is needed.
+- **Speed:** full board 3.7 s, re-evaluation 0.02 s (cached); C318 added no measurable cost.
