@@ -99,7 +99,8 @@ def drift_control():
     try: r = fit_drift(om, ob, -1.0, 0.0, mock)
     finally: _THmock = TH
     return dict(beta_rec=r['beta'], ok=abs(r['beta'] - 0.01) < 1e-3)
-def u58(w0_thread, wa_thread):
+@lru_cache(maxsize=4096)   # C189: heavy fit - same dark energy, same answer
+def _u58(w0_thread, wa_thread):
     R = REG(); om, ob = R['omega_m'][0], R['omega_b'][0]; t = fit_drift(om, ob, w0_thread, wa_thread); l = fit_drift(om, ob, -1.0, 0.0)
     z = abs(t['beta'])/t['sigma']
     return dict(beta_drift=t['beta'], sigma_drift=t['sigma'], beta_drift_LCDM=l['beta'], sigma_drift_LCDM=l['sigma'], light_drift=0.0 if z < 2 else (1.0 if z < 3 else 2.0))
@@ -116,8 +117,12 @@ def fit_coupled(om, ob, w0=-1.0, wa=0.0):
     from scipy.optimize import minimize_scalar as ms
     bref = ms(lambda b: G(b).fun, bounds=(bb - 3e-4, bb + 3e-4), method='bounded').x
     return dict(dNeff=dN, h=h, chi2=best.fun, beta=bref, sigma=math.sqrt(2/c2) if c2 > 0 else float('inf'))
-def u59(w0_thread, wa_thread):
+@lru_cache(maxsize=4096)
+def _u59(w0_thread, wa_thread):
     R = REG(); om, ob = R['omega_m'][0], R['omega_b'][0]; r = fit_coupled(om, ob, w0_thread, wa_thread); z = abs(r['beta'])/r['sigma']
     ok = r['dNeff'] <= 0.3
     return dict(dNeff_coupled=r['dNeff'], H0_coupled=100*r['h'], beta_coupled=r['beta'], sigma_coupled=r['sigma'],
                 light_coupled=0.0 if (ok and z < 2) else (1.0 if (ok and z < 3) else 2.0))
+
+def u58(w0_thread, wa_thread): return dict(_u58(round(float(w0_thread), 4), round(float(wa_thread), 4)))
+def u59(w0_thread, wa_thread): return dict(_u59(round(float(w0_thread), 4), round(float(wa_thread), 4)))

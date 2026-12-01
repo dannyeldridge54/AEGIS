@@ -1825,3 +1825,8 @@ Gaps that were not on any list:
   - τ_reio is classified as context: reionization is astrophysical and the field does not predict it. It is noted for U59/U62.
   - Every registry datum is now read by a unit (unread = 0). Stale entries: 59 left for E18 refresh ticks.
   - The engine is slow but alive: the first fast turn after the restart is still breathing, competing with the metronome for CPU.
+- Loop tick 4 (20:22): **engine bug, slow first turn.**
+  - On a 2-core machine the fast turn was competing with the metronome, and U58/U59 refit the whole ruler (0.6 s and 2 s) at every breathed point.
+  - Fix: U58/U59 are cached by (w0, wa), so only dark-energy moves refit.
+  - The metronome now runs at nice 19 and the running one was reniced, so fast turns come first.
+  - Li7 marked checked.

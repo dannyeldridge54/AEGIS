@@ -33,7 +33,7 @@ def slow_stages(ev):
     stages = {
       'controls': (['controls.py', 'boltz.py', 'song.py', 'breath.py', 'field.py', 'darkmirror.py', 'adgen.py', 'data_registry.json'], [['python', 'controls.py']]),
       'dupes': (['field.py', 'live_board.py', 'breath.py', 'particles.py', 'wheel_config.json', 'dupes.py'], [['python', 'dupes.py']]),   # C169: same physics twice?
-      'metronome': (['metronome.py', 'lungs.py', 'breaks.py', 'wheel_config.json'], [['python', 'metronome.py', 'quiver_mirror'], ['python', 'metronome.py', 'quiver_onehost']]),   # C185: back-swings, one candidate after the other
+      'metronome': (['metronome.py', 'lungs.py', 'breaks.py', 'wheel_config.json'], [['nice', '-n', '19', 'python', 'metronome.py', 'quiver_mirror'], ['nice', '-n', '19', 'python', 'metronome.py', 'quiver_onehost']]),   # C185: back-swings, one candidate after the other
       'song': (['song.py', 'thread.py', 'boltz.py', 'data_registry.json'], [['python', 'song.py', 'fits'], ['env', 'SONG_SN=desy5', 'python', 'song.py', 'fits']]),
     }
     for name, (files, cmds) in stages.items():
