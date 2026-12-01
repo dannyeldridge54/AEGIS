@@ -3584,3 +3584,8 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 - **Front door (sieve/intake):** new stage F5 — with the equation's rail on, every light still not IN on the lead is stepped (place → twist → connect → contain). An equation goes in and comes out examined, refit, decided and stepped: 9 s end-to-end on the dry spec C286_reentry.
 - **Repo sync:** the runner's sync now mirrors the derivation log and every C-numbered result (< 2 MB) to the repo; no hand copies.
 - **Tests:** T24 (every engine file compiles), T25 (CMB memo exact), T26 (the whole front door end-to-end).
+
+## C346 — multi-axial probe: every direction, in and out, all knobs at once (Danny 17:13)
+- **Built:** sieve/axes.py. Jacobian of all 136 scored margins against ln(every knob) → SVD → principal axes (each a combined direction through all knobs, ranked by how hard the board pushes back); each axis walked outward and inward by bisection to the first light that breaks. 21 knobs, 7 s per full run. Teeth T27: a one-knob axis lands on that knob's own C341 edges (btau ×0.738 / ×1.354, exact).
+- **Read-out (record of C344):** rank 16 of 21. Stiffest axes are pairs — w0+wa (expansion lights), MN2/MN3 (ν split vs oscillation scale), q_up/q_down (n–p split) — each a few % either way. B and zD free to ×4 both ways along their axes; zGM free inward. btau, ckm13, ckm23, pmns12, pmns13 show zero stiffness because their lights are pass/fail (no margin), but they still break at their own edges (~×1.2–1.35).
+- **On its own:** knobmap and axes are now background jobs keyed on engine code + record state, so every change to the engine or the record re-maps every pole automatically (priority after the record's CMB light).
