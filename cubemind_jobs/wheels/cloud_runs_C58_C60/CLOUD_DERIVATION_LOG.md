@@ -3505,3 +3505,7 @@ The dark-ion mean free path is λ = 1/(ρ σ/m), using U57's σ/m.
 - τ_Y = 71.7 against the window 80.8–85.4.
 - The window needs C_KK1 = 1.10–1.14 (natural). That puts the mechanism one O(1) loop coefficient from deriving τ_Y.
 - Step 2 is the KK loop coefficient on the host's cycle.
+
+## C338: scan of 14,226 candidate rules over every knob (2026-12-01): MISS
+- 19 of 20 knobs hit, against 19.2 by chance (p = 0.82).
+- Brute force fits anything and so proves nothing. Only rules locked in advance count.
