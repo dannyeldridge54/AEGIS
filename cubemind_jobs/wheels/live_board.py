@@ -192,8 +192,11 @@ def u5hold(n1, n2):
     if not (n2 < n1 < 3): return dict(beta_eff=0.0, held=0.0, mT_over_H=0.0)
     b = (3 - n1)*(3 - n2)/3; return dict(beta_eff=b, held=float(b >= 1.5), mT_over_H=math.sqrt(6*b))
 def dmax(m32): return float(np.interp(math.log(m32), [math.log(a) for a, _ in pts16], [b for _, b in pts16]))
-def u6(m32, eps_centre):   # C247 D1 outcome: back on the old m32 table (D2616 pts16). The mu table (cloud_runs/C247_u6_table.json) is kept, but the 2% control cannot pass: D2616's delta_max scan has 4.1% steps
-    allowed = math.exp((2/3)*dmax(m32)) - 1; return dict(eps_allowed=allowed, light_centring=L['IN'] if abs(eps_centre) <= allowed else L['OUT'])
+_U6T = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cloud_runs', 'C255_u6_refined.json')))   # C255: refined delta_max(mu) (bisection past D2616's 4.1% steps)
+_U6X = [math.log(r['mu']) for r in _U6T['rows']]; _U6Y = [r['delta_max'] for r in _U6T['rows']]
+def u6(m32, eps_centre, Vol=1.92e4, H_INF=4.9576e12):   # C255 (PREREG_C255_U6_REFINED): each field's own mu = 0.348 m32/(sqrt(Vol) H_inf); defaults = the old point
+    mu = 0.348*m32/(math.sqrt(Vol)*H_INF); dm = float(np.interp(math.log(mu), _U6X, _U6Y)); allowed = math.exp((2/3)*dm) - 1
+    return dict(eps_allowed=allowed, mu_U6=mu, mu_in_S1_range=float(_U6T['S1_mu_range'][0] <= mu <= _U6T['S1_mu_range'][1]), light_centring=L['IN'] if abs(eps_centre) <= allowed else L['OUT'])
 def u9win(m32, Vol=1.92e4, W0=0.0, gs_m=1.1547):   # C231 (+D1): the window from the field's own W0 and volume (was the old fold point's fixed 2.72e12-9.93e14)
     Ms = __import__('scales').MS(Vol, gs_m); Mkk = __import__('scales').MKK(Vol, gs_m); w0 = W0 if W0 else m32*Vol/(math.sqrt(gs_m/(8*math.pi))*2.435e18)   # C250 helper (same formula)
     return dict(W0_window=w0, M_KK=Mkk, light_window=L['IN'] if (0.1 <= w0 <= 100 and m32 <= Mkk) else L['OUT'])
@@ -692,7 +695,7 @@ rows = [
  ('U4 n_s, r, running', E('U4', ['C', 'dN_base', 'infl_ns', 'r_infl', 'infl_As', 'infl_Nstar'], [], lambda C, dN_base, infl_ns=0.0, r_infl=0.0, infl_As=0.0, infl_Nstar=0.0: dict(_u4_branch(_u4_safe(C, dN_base), infl_ns, r_infl, infl_As), **({'N_star_branch': infl_Nstar} if infl_ns else {}))), 'DERIVED'),
  ('U5 volume mode', 'm_vol = 0.348·m32/√(Vol)', 'CONDITIONAL'),
  ('U5h hold strength', E('U5h', ['n1', 'n2'], ['beta_eff', 'held', 'mT_over_H'], u5hold), 'CONDITIONAL'),
- ('U6 hold alignment', E('U6', ['m32', 'eps_centre'], ['eps_allowed', 'light_centring'], u6), 'REQUIREMENT'),
+ ('U6 hold alignment', E('U6', ['m32', 'eps_centre', 'Vol', 'H_INF'], ['eps_allowed', 'mu_U6', 'mu_in_S1_range', 'light_centring'], u6), 'REQUIREMENT'),
  ('U7 visible cycle', 'rt_ratio = 1.33e16·√(sigma_rt)/m_vol', 'DECOUPLED'),
  ('U8 two couplings', E('U8', ['tau_y', 'Vol'], ['gs_fibre', 'gs_hold'], lambda tau_y, Vol: dict(gs_fibre=1/tau_y, gs_hold=math.sqrt(0.365381/(math.log(Vol) - 7/3)))), 'OPEN'),
  ('U9 gravitino', 'W0 = m32·Vol/(C_K·M_P)', 'CONDITIONAL'),

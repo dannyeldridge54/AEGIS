@@ -124,18 +124,20 @@ def c_blowup():   # C208/C224: n_s = 1 - 2/N within 3%
 def c_u9win():   # C231: the field-own gravitino window reproduces the old fold point's edges
     MP = 2.435e18; lo = (1.1547/(8*math.pi))**0.5*0.1*MP/1.92e4; Ms = 1.1547**0.25*MP/math.sqrt(4*math.pi*1.92e4); Mkk = Ms/1.92e4**(1/6)
     return dict(PASS=abs(lo/2.72e12 - 1) < 0.02 and abs(Mkk/9.93e14 - 1) < 0.02, lo=lo, M_KK=Mkk)
-def c_u6():   # C247: U6 from mu at the old point reproduces the D2616 delta_max rows (read straight from the batch file) within 2%
+def c_u6():   # C255: at the old point the refined U6 lands inside D2616's own step bracket [old, old*q], and the table agrees with its direct value within 2%
     import json as _j, wheel as _WH; REPO = _WH.REPO; _cwd = os.getcwd(); os.chdir(REPO)
     try: import live_board as LB
     finally: os.chdir(_cwd)
-    D = _j.load(open(os.path.join(REPO, 'field_tests/results/d2616_batch.json')))['U9']['Vol_up_2']['rows']; out = {}
+    D = _j.load(open(os.path.join(REPO, 'field_tests/results/d2616_batch.json')))['U9']['Vol_up_2']['rows']; T = _j.load(open(os.path.join(HERE, 'cloud_runs', 'C255_u6_refined.json')))
+    q = (0.6/0.005)**(1/119); out = {}; ok = True
     for k, v in D.items():
         if float(k) in (1e13, 1e14):
-            new = LB.u6(float(k), 0.0)['eps_allowed']; old = math.exp((2/3)*v['delta_max']) - 1; out[k] = new/old - 1
-    return dict(PASS=len(out) == 2 and all(abs(x) < 0.02 for x in out.values()), **{f'dev_{k}': x for k, x in out.items()})
+            dm = 1.5*math.log(1 + LB.u6(float(k), 0.0)['eps_allowed']); old = v['delta_max']; direct = T['control'][f'{float(k):.3g}']['refined']
+            inside = old*(1 - 1e-3) <= dm <= old*q*(1 + 1e-3); selfc = abs(dm/direct - 1) < 0.02; ok = ok and inside and selfc; out[f'dm_{k}'] = dm; out[f'self_{k}'] = dm/direct - 1
+    return dict(PASS=ok and len(out) == 4, **out)
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win):   # c_u6 kept as code: C247 not closed (D1)
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")
