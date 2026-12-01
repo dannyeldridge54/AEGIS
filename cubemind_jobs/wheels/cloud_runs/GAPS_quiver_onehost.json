@@ -54,19 +54,22 @@
   {
    "lens": "U40:nu_inverse",
    "light": "EDGE",
-   "contained_by": [],
+   "contained_by": [
+    "p"
+   ],
    "via_knob": [
     "knob_MN3",
     "knob_MN2"
    ],
    "kind": "derivation - the heavy neutrino partners (G49)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U40:nu_osc_scale",
    "light": "OUT",
    "contained_by": [
-    "knob_MN3"
+    "knob_MN3",
+    "p"
    ],
    "via_knob": [
     "knob_MN3",
@@ -275,8 +278,7 @@
    "lens": "U56:alpha_MZ",
    "light": "OUT",
    "contained_by": [
-    "knob_tauY",
-    "p"
+    "knob_tauY"
    ],
    "via_knob": [
     "knob_tauY"
@@ -298,13 +300,15 @@
   {
    "lens": "U57:cores_ions",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "p"
+   ],
    "via_knob": [
     "dark_mismatch",
     "knob_mgD"
    ],
    "kind": "dial - dark_mismatch window (+ G65)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U57:plasma",
@@ -434,15 +438,15 @@
   "knob_MN3": {
    "status": "open",
    "window": [
-    8024740270242.222,
-    8863946056602.068
+    8175799967376.468,
+    8925972455171.92
    ],
    "goalpost": "G49"
   },
   "knob_cpAD": {
    "status": "open",
    "window": [
-    0.04539691300235456,
+    0.04678873451612912,
     1.0
    ],
    "goalpost": "G24"

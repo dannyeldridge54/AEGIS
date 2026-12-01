@@ -10,8 +10,8 @@ Counts: {'walls': 34, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
 | U38:radiative_EWSB | EDGE | knob_EWSB | derivation - the sign of the soft terms for radiative EWSB (G44) |
-| U40:nu_inverse | EDGE | knob_MN3, knob_MN2 | derivation - the heavy neutrino partners (G49) |
-| U40:nu_osc_scale | OUT | knob_MN3 | derivation - the heavy neutrino partners (G49) |
+| U40:nu_inverse | EDGE | p | derivation - the heavy neutrino partners (G49) |
+| U40:nu_osc_scale | OUT | knob_MN3, p | derivation - the heavy neutrino partners (G49) |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |
 | U42:CKM | EDGE | knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:PMNS | OUT | knob_pmns12, knob_pmns13, knob_pmns23 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
@@ -27,9 +27,9 @@ Counts: {'walls': 34, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 | U50:sound | EDGE | knob_w0, knob_wa | dial - extra radiation z (C184/C186) or evolving dark energy |
 | U53:hypercharge_D7 | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
 | U53:sin2w | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
-| U56:alpha_MZ | OUT | knob_tauY, p | derivation - tau_Y on the host (G33) |
+| U56:alpha_MZ | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
 | U57:cores | OUT | dark_mismatch, knob_mgD | dial - dark_mismatch window (+ G65) |
-| U57:cores_ions | OUT | dark_mismatch, knob_mgD | dial - dark_mismatch window (+ G65) |
+| U57:cores_ions | OUT | p | dial - dark_mismatch window (+ G65) |
 | U57:plasma | OUT | knob_mgD | mechanism - a dark photon mass screens the dark plasma (G65) |
 | U58:drift | OUT | knob_w0, knob_wa | dial - extra radiation or evolving dark energy (C183/C184) |
 | U59:coupled | OUT | knob_wa | unclassified |
@@ -45,8 +45,8 @@ Counts: {'walls': 34, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 |---|---|---|---|
 | knob_tauY | open | [85.9067703860056, 89.9693139171243] | G33 |
 | knob_branch | open | [1e-06, 0.003966511941395795] | G27 |
-| knob_MN3 | open | [8024740270242.222, 8863946056602.068] | G49 |
-| knob_cpAD | open | [0.04539691300235456, 1.0] | G24 |
+| knob_MN3 | open | [8175799967376.468, 8925972455171.92] | G49 |
+| knob_cpAD | open | [0.04678873451612912, 1.0] | G24 |
 | knob_eps_up | open | [0.0031743645876343156, 0.004269666712781552] | G48 |
 | knob_eps_down | open | [0.0001, 1.0] | G48 |
 | knob_eps_lepton | open | [0.050670957920210626, 0.06839731642965452] | G48 |

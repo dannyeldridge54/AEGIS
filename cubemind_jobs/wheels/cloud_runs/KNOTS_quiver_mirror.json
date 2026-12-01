@@ -144,26 +144,12 @@
   "what": "effective CP phase of the L Hu1 Affleck-Dine field (>= this value gives eta_B)",
   "goalpost": "G24"
  },
- "dial_W0": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   9.568883541620007,
-   11.556387242835825
-  ],
-  "ties": [
-   "U40:nu_osc_scale"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial W0: the band the whole field allows",
-  "pinned": true
- },
  "dial_g_s": {
   "kind": "compass",
   "target": null,
   "band": [
-   0.1002791744769855,
-   0.1209932945579099
+   0.09783462848561272,
+   0.1387642508803852
   ],
   "ties": [
    "U40:nu_osc_scale",
@@ -177,14 +163,47 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.7964760777391515,
-   1.429106840337099
+   0.5790285327463538,
+   1.2341959872138761
   ],
   "ties": [
+   "U12h:higgs_tanb",
+   "U13:stability",
+   "U38:soft_scale",
+   "U40:nu_osc_scale",
    "U48:self_interaction"
   ],
   "role": "?",
   "what": "chosen/assumed dial p: the band the whole field allows",
+  "pinned": true
+ },
+ "dial_W0": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   7.778013237170573,
+   14.360206433260366
+  ],
+  "ties": [
+   "U40:nu_osc_scale"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial W0: the band the whole field allows",
+  "pinned": true
+ },
+ "dial_dark_mismatch": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1.8790543122688845e-06,
+   1.0
+  ],
+  "ties": [
+   "U40:nu_osc_scale",
+   "U48:self_interaction"
+  ],
+  "role": "assumption",
+  "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",
   "pinned": false
  },
  "dial_lamHD": {
@@ -197,18 +216,6 @@
   "ties": [],
   "role": "master",
   "what": "chosen/assumed dial lamHD: the band the whole field allows",
-  "pinned": false
- },
- "dial_dark_mismatch": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   0.0034475988846935698,
-   0.10064588702219027
-  ],
-  "ties": [],
-  "role": "assumption",
-  "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",
   "pinned": false
  },
  "dial_theta2_D": {

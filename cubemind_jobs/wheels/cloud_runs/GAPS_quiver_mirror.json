@@ -230,17 +230,13 @@
   {
    "lens": "U57:cores_ions",
    "light": "OUT",
-   "contained_by": [
-    "W0",
-    "knob_beta",
-    "knob_hid"
-   ],
+   "contained_by": [],
    "via_knob": [
     "dark_mismatch",
     "knob_mgD"
    ],
    "kind": "dial - dark_mismatch window (+ G65)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U57:plasma",
@@ -578,7 +574,7 @@
    "status": "open",
    "window": [
     0.001,
-    0.5609651104257222
+    0.39332937560666664
    ],
    "goalpost": "G61"
   },
@@ -633,7 +629,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    3.1744305316997575e-15,
+    4.9503264318774025e-14,
     0.1
    ],
    "goalpost": "G65"

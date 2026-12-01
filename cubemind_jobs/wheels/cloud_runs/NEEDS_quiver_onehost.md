@@ -8,8 +8,8 @@
 ## Containers (fit windows a derivation must land in): {'open': 36, 'empty': 1}
 - knob_tauY: window (85.91, 89.97) -> derive tauY_derived (G33)
 - knob_branch: window (1e-06, 0.003967) -> derive branch_derived (G27)
-- knob_MN3: window (8025000000000.0, 8864000000000.0) -> derive MN3_derived (G49)
-- knob_cpAD: window (0.0454, 1.0) -> derive cpAD_derived (G24)
+- knob_MN3: window (8176000000000.0, 8926000000000.0) -> derive MN3_derived (G49)
+- knob_cpAD: window (0.04679, 1.0) -> derive cpAD_derived (G24)
 - knob_eps_up: window (0.003174, 0.00427) -> derive eps_up_derived (G48)
 - knob_eps_down: window (0.0001, 1.0) -> derive eps_down_derived (G48)
 - knob_eps_lepton: window (0.05067, 0.0684) -> derive eps_lepton_derived (G48)
@@ -46,8 +46,8 @@
 
 ## Breath
 - not solid both ways (two homes or leaning): ['W0']
-- couplings between rings (joint breath): ['W0', 'knob_eps_down', 'knob_mgD', 'dark_mismatch']
+- couplings between rings (joint breath): ['W0', 'p', 'knob_eps_down', 'knob_mgD', 'dark_mismatch']
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 233, 'working': 1, 'closed': 43}
-## Teething: {'T8 mirror': "differ ['lungs.py', 'wheel_config.json']; not in repo []"}
+## Teething: all PASS
