@@ -1,5 +1,5 @@
 # UFE working process (Danny 11:16–11:18, 2026-12-01). The Docs version is "UFE Working Process": https://claude.ai/artifact/C3qCxvpPHWghVJwoChXmUo
-**Every loop covers the ENTIRE field, never one piece at a time.** It reviews it all, researches it all, lenses it all and fits it all, then plans how to program it all efficiently and fast, then wires it all up. Each phase repeats until a full pass finds nothing new (null). This file is re-read at the start of every loop and at every hourly check.
+**Every loop covers the ENTIRE field, never one piece at a time.** It reviews it all, researches it all, lenses it all and fits it all, then plans how to program it all efficiently and fast, then wires it all up. Every phase ends with its teething step (it is tested and shown to work). Each phase repeats until a full pass finds nothing new (null). This file is re-read at the start of every loop and at every hourly check.
 
 ## 1. Review and research it all, until null
 - Take stock: the board, GAP_PLAN.md, the inventory's loose ends, the plan sheet and Danny's words.
@@ -39,6 +39,15 @@
 - The control, parity, tests and teeth must pass, and a result never goes backward.
 - Commit and push with the log; the docs refresh from the engine.
 - Then loop back to 1.
+
+## Teething and full testing: the last step of EVERY phase (Danny 11:29)
+A phase is not done until its own work is shown to run right.
+- **1. Review and research:** every source opened and quoted; every number traced to its file and entry; the gap list regenerates from the board without errors.
+- **2. Lens it all:** the planted control is caught, pure noise gives no hit (T11), and the Holm correction covers every cell.
+- **3. Fit it all:** the toy fit control (error 1e-9) and parity between the old and new engines pass; the fit never goes backward; the census reproduces the record when nothing is off.
+- **4. Plan the programming:** every item names its test, its control and its expected runtime before any code is written.
+- **5. Wire it all up:** the new piece's control reproduces a known answer, and controls, sieve tests (T1–T12), teeth (wiring, finite numbers, repo mirror) and the drift check all pass. Each background result passes its own check before the board reads it; a failed result is withheld (renamed .failed) and reported.
+- **After every change to the engine:** a reset (stop the runner and jobs, sync to the repo, teeth green, restart) before the next loop. Any FAIL holds the verdicts until it is fixed.
 
 ## Rules so it gets done, and done quickly
 - **One batch per phase over the whole field:** one fit, one lens run, one lock commit for all new tests.

@@ -1,8 +1,8 @@
 {
  "n": 119,
- "solved_exact": 36,
- "r2_gt_0_9999": 40,
- "r2_gt_0_99": 47,
+ "solved_exact": 42,
+ "r2_gt_0_9999": 47,
+ "r2_gt_0_99": 52,
  "rows": [
   {
    "name": "feynman_III_10_19",
@@ -10,7 +10,7 @@
    "found": "Bx*mom - Bx + By + Bz + mom - log(Abs(Bx)) + sin(Bx) + sqrt(Abs(Bx*mom)) - 1/Bz",
    "r2": 0.9371294729411208,
    "exact": false,
-   "seconds": 17.2,
+   "seconds": 21.2,
    "nvars": 4
   },
   {
@@ -37,7 +37,7 @@
    "found": "209*I_0*Volt**2*q**2/(125*T**2*kb**2)",
    "r2": 0.9917461891593753,
    "exact": false,
-   "seconds": 15.3,
+   "seconds": 17.6,
    "nvars": 5
   },
   {
@@ -46,7 +46,7 @@
    "found": "exp(sqrt(Abs(U))) + sqrt(Abs(cos(d + k) - 126/187))",
    "r2": 0.2795252767546009,
    "exact": false,
-   "seconds": 16.9,
+   "seconds": 19.8,
    "nvars": 3
   },
   {
@@ -55,7 +55,7 @@
    "found": "h**2*sqrt(-160/439 + 51*pi/439)/(sqrt(pi)*E_n*d**2)",
    "r2": 0.9999999999999915,
    "exact": false,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "nvars": 3
   },
   {
@@ -73,7 +73,7 @@
    "found": "alpha*cos(theta) + beta*cos(theta) + beta + cos(theta)*Abs(sqrt(beta)/sqrt(alpha))/sin(1/alpha)",
    "r2": 0.868296380593667,
    "exact": false,
-   "seconds": 8.7,
+   "seconds": 13.6,
    "nvars": 3
   },
   {
@@ -100,7 +100,7 @@
    "found": "sqrt(Abs(((T + 1.385*kb)*(T - h + kb - omega + 2.809 + 1.41547*sqrt(Abs((kb/log(Abs(h)) - (T/log(Abs(h)) + exp(kb))*(T - h + 1.41547*kb/omega))*(T - h + 1.41547*kb/omega)))/omega - h/T)/(T + log(Abs(h))) + exp(1.41547*kb/omega))*(T - h + sqrt(Abs(T + h)))))",
    "r2": 0.8598683930826336,
    "exact": false,
-   "seconds": 24.9,
+   "seconds": 25.8,
    "nvars": 4
   },
   {
@@ -109,7 +109,7 @@
    "found": "T*kb",
    "r2": 0.9739730709290356,
    "exact": false,
-   "seconds": 20.5,
+   "seconds": 17.0,
    "nvars": 4
   },
   {
@@ -127,7 +127,7 @@
    "found": "sin(1/h)",
    "r2": -0.25810725122026046,
    "exact": false,
-   "seconds": 18.8,
+   "seconds": 19.6,
    "nvars": 3
   },
   {
@@ -136,16 +136,16 @@
    "found": "p_d*(h + p_d + t + exp(Ef))/h",
    "r2": 0.392452405735662,
    "exact": false,
-   "seconds": 17.9,
+   "seconds": 15.5,
    "nvars": 6
   },
   {
    "name": "feynman_II_10_9",
    "truth": "sigma_den/epsilon*1/(1+chi)",
-   "found": "518*sigma_den/(961*chi**(319/500)*epsilon)",
-   "r2": 0.98271990596536,
-   "exact": false,
-   "seconds": 15.5,
+   "found": "1/(chi*epsilon/sigma_den + epsilon/sigma_den)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 3.8,
    "nvars": 3
   },
   {
@@ -163,7 +163,7 @@
    "found": "Ef*alpha*epsilon*n*(alpha*n + 373/500)",
    "r2": 0.978643728400651,
    "exact": false,
-   "seconds": 12.3,
+   "seconds": 15.5,
    "nvars": 4
   },
   {
@@ -172,7 +172,7 @@
    "found": "exp(alpha*n)",
    "r2": 0.976144428698024,
    "exact": false,
-   "seconds": 13.2,
+   "seconds": 17.9,
    "nvars": 2
   },
   {
@@ -181,7 +181,7 @@
    "found": "493*exp(log(Ef)*log(q))/(651*m*omega_0)",
    "r2": 0.7953283027823382,
    "exact": false,
-   "seconds": 12.7,
+   "seconds": 12.0,
    "nvars": 5
   },
   {
@@ -199,7 +199,7 @@
    "found": "Abs(rho_c_0 + 1000/(811*log(811*Abs(c*Abs(rho_c_0 + 1000/(811*log(811*Abs(c*rho_c_0)/1000)) - 1/rho_c_0))/1000)) - 1/rho_c_0)",
    "r2": 0.9863582540097493,
    "exact": false,
-   "seconds": 17.3,
+   "seconds": 21.1,
    "nvars": 3
   },
   {
@@ -208,7 +208,7 @@
    "found": "rho_c_0*v + 85/651",
    "r2": 0.9797007698756269,
    "exact": false,
-   "seconds": 16.3,
+   "seconds": 19.6,
    "nvars": 3
   },
   {
@@ -217,7 +217,7 @@
    "found": "(-B*mom + 1)*log(Abs(theta))*cos(theta)",
    "r2": 0.8993064247056896,
    "exact": false,
-   "seconds": 11.9,
+   "seconds": 13.7,
    "nvars": 3
   },
   {
@@ -226,7 +226,7 @@
    "found": "(-Ef*p_d + 1)*log(Abs(theta))*cos(theta)",
    "r2": 0.8993064247056896,
    "exact": false,
-   "seconds": 9.5,
+   "seconds": 16.2,
    "nvars": 3
   },
   {
@@ -235,16 +235,16 @@
    "found": "497*q/(885*c*epsilon*r)",
    "r2": 0.8454341060040393,
    "exact": false,
-   "seconds": 17.2,
+   "seconds": 25.6,
    "nvars": 5
   },
   {
    "name": "feynman_II_24_17",
    "truth": "sqrt(omega**2/c**2-pi**2/d**2)",
-   "found": "-371*c/(962*d) + omega/c",
-   "r2": 0.9938414070372342,
+   "found": "sqrt((-82*pi/49 - 226/49)/d**2 + omega**2/c**2)",
+   "r2": 0.9999999999999999,
    "exact": false,
-   "seconds": 16.7,
+   "seconds": 3.2,
    "nvars": 3
   },
   {
@@ -271,7 +271,7 @@
    "found": "-2*T1 + 2*T2 + sin(T1) - sin(T2)",
    "r2": 0.5647597682676693,
    "exact": false,
-   "seconds": 8.2,
+   "seconds": 11.9,
    "nvars": 5
   },
   {
@@ -325,7 +325,7 @@
    "found": "exp(-B/(kb*n_0))",
    "r2": 0.530122578046442,
    "exact": false,
-   "seconds": 17.5,
+   "seconds": 23.2,
    "nvars": 5
   },
   {
@@ -334,7 +334,7 @@
    "found": "sqrt(Abs((-B*mom*n_rho + T + kb)*(-B**2*mom*n_rho + T + n_rho)/B**3))",
    "r2": 0.9437472217687484,
    "exact": false,
-   "seconds": 20.1,
+   "seconds": 24.8,
    "nvars": 5
   },
   {
@@ -343,25 +343,25 @@
    "found": "mom + cos(T)",
    "r2": 0.4797505526423259,
    "exact": false,
-   "seconds": 13.7,
+   "seconds": 25.4,
    "nvars": 8
   },
   {
    "name": "feynman_II_37_1",
    "truth": "mom*(1+chi)*B",
-   "found": "B*mom*(chi + 18/25) + log(Abs(B*mom))",
-   "r2": 0.9980894686784839,
-   "exact": false,
-   "seconds": 16.4,
+   "found": "B*chi*mom + B*mom",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 1.4,
    "nvars": 3
   },
   {
    "name": "feynman_II_38_14",
    "truth": "Y/(2*(1+sigma))",
-   "found": "exp((log(Y) - 1043/500)*log(sigma))",
-   "r2": 0.7023640488732573,
-   "exact": false,
-   "seconds": 16.1,
+   "found": "1/(2*sigma/Y + 2/Y)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.3,
    "nvars": 2
   },
   {
@@ -397,7 +397,7 @@
    "found": "0",
    "r2": -0.3024959030379708,
    "exact": false,
-   "seconds": 6.4,
+   "seconds": 8.1,
    "nvars": 4
   },
   {
@@ -406,7 +406,7 @@
    "found": "exp(-(-(log(p_d) + log(y))*log(z) + log(epsilon) + 5037/1000)*log(r))",
    "r2": 0.7373996348207761,
    "exact": false,
-   "seconds": 15.7,
+   "seconds": 17.4,
    "nvars": 6
   },
   {
@@ -415,7 +415,7 @@
    "found": "0",
    "r2": -0.11934883605845825,
    "exact": false,
-   "seconds": 7.0,
+   "seconds": 6.8,
    "nvars": 4
   },
   {
@@ -442,7 +442,7 @@
    "found": "Abs(m_0 + 1000/(811*log(811*Abs(c*Abs(m_0 + 1000/(811*log(811*Abs(c*m_0)/1000)) - 1/m_0))/1000)) - 1/m_0)",
    "r2": 0.9863582540097493,
    "exact": false,
-   "seconds": 22.3,
+   "seconds": 28.8,
    "nvars": 3
   },
   {
@@ -451,7 +451,7 @@
    "found": "Abs(x1**(1/4)*sqrt((2*x2*y3 + y1*(x1 + y3))*(x3*y2 + y1)))",
    "r2": 0.9156729574969897,
    "exact": false,
-   "seconds": 21.9,
+   "seconds": 17.4,
    "nvars": 6
   },
   {
@@ -469,7 +469,7 @@
    "found": "B*v*(Ef - theta) + 1403*q/500 - theta + sqrt(Abs(B*v*(B - theta) + 1403*q/500 + Abs(Ef)**(1/4) + 1124*sqrt(Abs(q))/671))",
    "r2": 0.6840741348568253,
    "exact": false,
-   "seconds": 9.6,
+   "seconds": 13.1,
    "nvars": 5
   },
   {
@@ -505,7 +505,7 @@
    "found": "G*cos(sqrt(Abs(r2)))*Abs(G)**(1/4)/((cos(r2) + sqrt(Abs(r1)))*log(Abs(r2 + 1.444))) - 2*r2 + log(exp(re(r1))*Abs(r2)) + log(exp(re(r1))*Abs(sin((cos(r2) + sqrt(Abs(r1)))*log(Abs(r2 + 1.444))/G))) - sin(r1) - 1.412 + 1/log(Abs(r2))",
    "r2": 0.21782659451711417,
    "exact": false,
-   "seconds": 13.4,
+   "seconds": 23.3,
    "nvars": 5
   },
   {
@@ -514,7 +514,7 @@
    "found": "m*u*v + m*v*w - 337*m/137 + u*v*sin(v) + sin(cos(v)) - 1/(w*sin(exp(cos(v)))) + 1/m",
    "r2": 0.9314982569567845,
    "exact": false,
-   "seconds": 20.0,
+   "seconds": 27.5,
    "nvars": 4
   },
   {
@@ -541,7 +541,7 @@
    "found": "m_0*v + 85/651",
    "r2": 0.9797007698756269,
    "exact": false,
-   "seconds": 16.7,
+   "seconds": 32.6,
    "nvars": 3
   },
   {
@@ -550,7 +550,7 @@
    "found": "t",
    "r2": 0.9964216525792197,
    "exact": false,
-   "seconds": 13.9,
+   "seconds": 34.4,
    "nvars": 4
   },
   {
@@ -559,7 +559,7 @@
    "found": "-t + x - 13/25",
    "r2": 0.8880760146352815,
    "exact": false,
-   "seconds": 17.7,
+   "seconds": 42.2,
    "nvars": 4
   },
   {
@@ -568,7 +568,7 @@
    "found": "c",
    "r2": 0.9222373508089773,
    "exact": false,
-   "seconds": 18.5,
+   "seconds": 43.5,
    "nvars": 3
   },
   {
@@ -577,7 +577,7 @@
    "found": "2721*F*sin(theta)/986",
    "r2": 0.8708490804062166,
    "exact": false,
-   "seconds": 13.1,
+   "seconds": 15.1,
    "nvars": 3
   },
   {
@@ -586,7 +586,7 @@
    "found": "m*r*v*sin(theta)",
    "r2": 1.0,
    "exact": true,
-   "seconds": 12.8,
+   "seconds": 7.8,
    "nvars": 4
   },
   {
@@ -595,7 +595,7 @@
    "found": "Abs(sqrt(r1)*sqrt(r2))",
    "r2": 0.9280207996344971,
    "exact": false,
-   "seconds": 14.2,
+   "seconds": 15.1,
    "nvars": 4
   },
   {
@@ -604,7 +604,7 @@
    "found": "433*m*omega*omega_0*x**2/831",
    "r2": 0.9886896508214169,
    "exact": false,
-   "seconds": 12.2,
+   "seconds": 16.7,
    "nvars": 4
   },
   {
@@ -622,16 +622,16 @@
    "found": "990*n*sin(theta2)/949",
    "r2": 0.9903529736051244,
    "exact": false,
-   "seconds": 5.7,
+   "seconds": 7.8,
    "nvars": 2
   },
   {
    "name": "feynman_I_27_6",
    "truth": "1/(1/d1+n/d2)",
-   "found": "sin(sin(1/n))*cos(n/Abs(sqrt(d2))) + sin(cos(sin(1/d2)))",
-   "r2": 0.7286258801433759,
-   "exact": false,
-   "seconds": 12.9,
+   "found": "1/(n/d2 + 1/d1)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 3.1,
    "nvars": 3
   },
   {
@@ -640,7 +640,7 @@
    "found": "(x2*sqrt(Abs(log(Abs(theta2/theta1)))) + log(Abs(x1)))*sqrt(Abs(sin(log(Abs(theta2/theta1))))) + log(Abs(x1))",
    "r2": 0.7341278227214802,
    "exact": false,
-   "seconds": 11.6,
+   "seconds": 16.5,
    "nvars": 4
   },
   {
@@ -658,7 +658,7 @@
    "found": "exp(log(Int_0)/(269*log(Int_0)/761 + log(theta)))",
    "r2": 0.2513236056681176,
    "exact": false,
-   "seconds": 12.1,
+   "seconds": 21.6,
    "nvars": 3
   },
   {
@@ -667,7 +667,7 @@
    "found": "lambd/(d*n)",
    "r2": 0.9946522869580448,
    "exact": false,
-   "seconds": 10.7,
+   "seconds": 22.1,
    "nvars": 3
   },
   {
@@ -676,7 +676,7 @@
    "found": "omega/(log(Abs(Ef/omega_0))*log(Abs(omega/omega_0))**2*log(Abs(r/omega_0)))",
    "r2": 0.8877924849768989,
    "exact": false,
-   "seconds": 13.3,
+   "seconds": 17.5,
    "nvars": 6
   },
   {
@@ -691,10 +691,10 @@
   {
    "name": "feynman_I_34_1",
    "truth": "omega_0/(1-v/c)",
-   "found": "log(Abs((exp(omega_0) + re(omega_0))*Abs(v)/log(Abs(omega_0/c)) - sqrt(Abs(omega_0))))",
-   "r2": 0.8854395768027769,
-   "exact": false,
-   "seconds": 14.4,
+   "found": "1/(1/omega_0 - v/(c*omega_0))",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 4.0,
    "nvars": 3
   },
   {
@@ -703,7 +703,7 @@
    "found": "sqrt(Abs((omega_0*log(Abs(1.9241486572738*(omega_0*log(Abs(1.9241486572738*(exp(omega_0) + sqrt(Abs(v)))*cos(sin(log(Abs(omega_0))))/log(Abs(c - omega_0)) + 1.13929802949009)) + exp(omega_0) + 0.471678971613706)*cos(sin(log(Abs(omega_0))))/log(Abs(c - sqrt(Abs(omega_0 + 1.298)))) + 1.13929802949009*sqrt(Abs(omega_0)))) + 0.471678971613706)*(sqrt(Abs(omega_0 + 1.298)) - 1/v)))",
    "r2": 0.9727442644669252,
    "exact": false,
-   "seconds": 21.2,
+   "seconds": 38.0,
    "nvars": 3
   },
   {
@@ -730,7 +730,7 @@
    "found": "I1 + (I1 + log(Abs(I2)))*cos(delta) + exp(cos(delta))*Abs(I2)",
    "r2": 0.9843814368059616,
    "exact": false,
-   "seconds": 11.5,
+   "seconds": 22.0,
    "nvars": 3
   },
   {
@@ -754,10 +754,10 @@
   {
    "name": "feynman_I_39_11",
    "truth": "1/(gamma-1)*pr*V",
-   "found": "Abs(((V*gamma**3 + pr**2*Abs(sqrt(pr)*sqrt((V*gamma + pr*sqrt(Abs(pr)))/gamma)))/gamma**3)**(1/4)*sqrt(pr**2*(V**2 - sin(gamma + pr) + 458/971)/gamma**2))",
-   "r2": 0.9616404146616614,
-   "exact": false,
-   "seconds": 12.9,
+   "found": "1/(gamma/(V*pr) - 1/(V*pr))",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 3.5,
    "nvars": 3
   },
   {
@@ -775,7 +775,7 @@
    "found": "kb/(x*Abs(sqrt(exp(m) - sqrt(Abs(T)))))",
    "r2": 0.23839614762601824,
    "exact": false,
-   "seconds": 12.2,
+   "seconds": 17.4,
    "nvars": 6
   },
   {
@@ -784,7 +784,7 @@
    "found": "59*T*kb*omega**2*exp(-log(c)/(log(c) + 2849*log(h)/1000 + 2849*log(kb)/1000 - 53/500))/(579*c**2)",
    "r2": 0.9852246150260925,
    "exact": false,
-   "seconds": 10.3,
+   "seconds": 16.4,
    "nvars": 5
   },
   {
@@ -811,7 +811,7 @@
    "found": "223*kb*v/(160*A*gamma)",
    "r2": 0.9370608494240468,
    "exact": false,
-   "seconds": 11.4,
+   "seconds": 16.3,
    "nvars": 4
   },
   {
@@ -820,7 +820,7 @@
    "found": "T*n*(-V1 + V2)",
    "r2": 0.8323862186982123,
    "exact": false,
-   "seconds": 5.1,
+   "seconds": 9.2,
    "nvars": 5
   },
   {
@@ -838,7 +838,7 @@
    "found": "(c**2*m*log(Abs(c/v)) + m + 1)/log(Abs(c/v))",
    "r2": 0.9996380368533595,
    "exact": false,
-   "seconds": 10.7,
+   "seconds": 20.0,
    "nvars": 3
   },
   {
@@ -847,7 +847,7 @@
    "found": "log(sqrt(Abs(alpha + sin(log(Abs(omega*t)) - sin(1.674*omega*t))))*Abs(log(Abs(omega*t)) - sin(1.674*omega*t)))*log(Abs(omega*t))*sqrt(Abs(log(Abs(omega*t)) - sin(1.674*omega*t)))*Abs(log(Abs(alpha)))**(1/4)*sqrt(Abs(log(Abs(alpha*t))))",
    "r2": 0.6658817500239296,
    "exact": false,
-   "seconds": 8.6,
+   "seconds": 11.0,
    "nvars": 4
   },
   {
@@ -856,7 +856,7 @@
    "found": "exp((-((-log(sigma) + 2*log(theta)**2 - 242/125)*log(sigma) - 367/500)*(log(sigma) - log(theta)**2 + 242/125)*log(sigma) - 2192*log(sigma)/763 + 16229/712)/((91*log(sigma)/125 - 722/125)*(log(sigma) - log(theta)**2 + 242/125)))",
    "r2": 0.8771405160712678,
    "exact": false,
-   "seconds": 21.6,
+   "seconds": 32.5,
    "nvars": 2
   },
   {
@@ -865,7 +865,7 @@
    "found": "355*theta*exp(-exp(re(theta))*cos(im(theta))/2)/419",
    "r2": 0.9783847650964755,
    "exact": false,
-   "seconds": 13.0,
+   "seconds": 19.6,
    "nvars": 1
   },
   {
@@ -874,7 +874,7 @@
    "found": "1/(2*sigma + sqrt(Abs(sigma)))",
    "r2": 0.7654372418906015,
    "exact": false,
-   "seconds": 11.1,
+   "seconds": 26.9,
    "nvars": 3
   },
   {
@@ -883,7 +883,7 @@
    "found": "exp(sqrt(Abs(log(Abs((x2 - cos(x1))/x1)))))",
    "r2": 0.1810318372028863,
    "exact": false,
-   "seconds": 11.4,
+   "seconds": 29.1,
    "nvars": 4
   },
   {
@@ -892,7 +892,7 @@
    "found": "106*m2*exp((log(G) + log(z2))*log(m1))/835",
    "r2": 0.6378685478090387,
    "exact": false,
-   "seconds": 10.8,
+   "seconds": 21.9,
    "nvars": 9
   },
   {
@@ -901,7 +901,7 @@
    "found": "Z_1**2*Z_2*alpha*c*hbar**2*exp((log(E_n)*log(Z_2)*log(c)*log(hbar) + log(Z_1)*log(c) + log(hbar) - log(theta) + 677/500)*log(Z_2))/(E_n**2*theta**2)",
    "r2": 0.8410932920467429,
    "exact": false,
-   "seconds": 17.1,
+   "seconds": 36.3,
    "nvars": 7
   },
   {
@@ -910,7 +910,7 @@
    "found": "log(Abs(v + exp(theta2) + log(Abs(theta2)) - cos(theta2*sin(theta2))))",
    "r2": 0.983575313774088,
    "exact": false,
-   "seconds": 12.3,
+   "seconds": 32.8,
    "nvars": 3
   },
   {
@@ -919,7 +919,7 @@
    "found": "E*I_0/(alpha**(353/500)*delta)",
    "r2": 0.558032206071222,
    "exact": false,
-   "seconds": 12.0,
+   "seconds": 27.5,
    "nvars": 4
   },
   {
@@ -928,7 +928,7 @@
    "found": "Volt*d*q/y**2",
    "r2": 0.9999869432471856,
    "exact": false,
-   "seconds": 12.8,
+   "seconds": 25.5,
    "nvars": 5
   },
   {
@@ -937,7 +937,7 @@
    "found": "32/(637*epsilon)",
    "r2": 0.21454717284579072,
    "exact": false,
-   "seconds": 10.1,
+   "seconds": 26.8,
    "nvars": 5
   },
   {
@@ -946,7 +946,7 @@
    "found": "sin(sin(cos(557*theta/(500*r))) - cos(theta)) - 2*cos(theta)",
    "r2": -0.009599080886841138,
    "exact": false,
-   "seconds": 6.5,
+   "seconds": 19.0,
    "nvars": 5
   },
   {
@@ -955,7 +955,7 @@
    "found": "omega",
    "r2": 0.8004025969646457,
    "exact": false,
-   "seconds": 9.6,
+   "seconds": 28.2,
    "nvars": 4
   },
   {
@@ -964,7 +964,7 @@
    "found": "(q + exp(sqrt(Abs(m))))*exp(re(c)/2)",
    "r2": 0.9057657813297538,
    "exact": false,
-   "seconds": 10.9,
+   "seconds": 32.5,
    "nvars": 6
   },
   {
@@ -973,7 +973,7 @@
    "found": "4615*m*x*exp((log(alpha) + log(x))*log(omega))/943",
    "r2": 0.8099052816536982,
    "exact": false,
-   "seconds": 10.7,
+   "seconds": 22.4,
    "nvars": 6
   },
   {
@@ -982,7 +982,7 @@
    "found": "(r*log(Abs(H_G))**2 + 1)/(G*r)",
    "r2": 0.4686686449029227,
    "exact": false,
-   "seconds": 11.4,
+   "seconds": 16.2,
    "nvars": 5
   },
   {
@@ -991,7 +991,7 @@
    "found": "-H_G*alpha*cos(sqrt(Abs(H_G))) + alpha + c*exp(-G - 1/(H_G*alpha))*re(c*exp(-G + H_G)) - sin(sqrt(Abs(c))/alpha)",
    "r2": 0.4607602414634867,
    "exact": false,
-   "seconds": 7.7,
+   "seconds": 11.7,
    "nvars": 6
   },
   {
@@ -1000,7 +1000,7 @@
    "found": "sqrt(Abs(sin(theta1) + 1/(L*log(Abs(theta1/theta2)))))",
    "r2": 0.015648435710550523,
    "exact": false,
-   "seconds": 7.0,
+   "seconds": 9.6,
    "nvars": 6
   },
   {
@@ -1009,7 +1009,7 @@
    "found": "exp(log(alpha)*log(h)*log(omega_0)**2 - log(c)*log(omega) - log(m)*log(omega))/c",
    "r2": 0.4067057131146985,
    "exact": false,
-   "seconds": 15.0,
+   "seconds": 20.5,
    "nvars": 7
   },
   {
@@ -1018,7 +1018,7 @@
    "found": "alpha*sin(log(Abs(1/sqrt(d)))) - alpha*sqrt(Abs(d)) + Abs((theta1/alpha)**(1/4)/d**(1/4))",
    "r2": 0.9197812612966503,
    "exact": false,
-   "seconds": 7.0,
+   "seconds": 10.5,
    "nvars": 4
   },
   {
@@ -1027,7 +1027,7 @@
    "found": "1451*E_n**(200/533)/(946*m**(200/533))",
    "r2": 0.8275103348204281,
    "exact": false,
-   "seconds": 10.0,
+   "seconds": 15.5,
    "nvars": 5
   },
   {
@@ -1036,7 +1036,7 @@
    "found": "-G + 1913*d/500 + 511*d**2/(500*G*m1)",
    "r2": 0.9429700264444162,
    "exact": false,
-   "seconds": 11.0,
+   "seconds": 15.7,
    "nvars": 4
   },
   {
@@ -1045,7 +1045,7 @@
    "found": "exp(q)/(exp(q)*Abs(epsilon)**(1/16) - log(Abs(epsilon))*sqrt(Abs(epsilon)))",
    "r2": 0.19824340599869772,
    "exact": false,
-   "seconds": 10.8,
+   "seconds": 15.2,
    "nvars": 7
   },
   {
@@ -1054,7 +1054,7 @@
    "found": "G + rho + sqrt(Abs(G))",
    "r2": 0.906013269050707,
    "exact": false,
-   "seconds": 9.8,
+   "seconds": 14.4,
    "nvars": 5
   },
   {
@@ -1063,7 +1063,7 @@
    "found": "log(Abs(E_n*c + 1/theta))",
    "r2": 0.7825050910645297,
    "exact": false,
-   "seconds": 11.1,
+   "seconds": 16.1,
    "nvars": 4
   },
   {
@@ -1072,10 +1072,10 @@
    "found": "m2*sin(sqrt(Abs(m1)))",
    "r2": -0.08170547794940353,
    "exact": false,
-   "seconds": 5.5,
+   "seconds": 8.3,
    "nvars": 5
   }
  ],
- "method": "cheapest first: monomial log-linear fit with snapped exponents/constants; else gplearn GP (pop 600, 12 gens, parsimony 1e-3, plain and log modes, 30 s cap); 600 points, 75/25 split; exact = sympy-equivalent to the truth",
+ "method": "cheapest first: monomial log-linear fit with snapped exponents/constants; then transforms of y (y^2, sqrt, 1/y, log) and sums of two monomials; else gplearn GP (pop 600, 12 gens, parsimony 1e-3, plain and log modes, 30 s cap); 600 points, 75/25 split; exact = sympy-equivalent to the truth",
  "note": "SRBench reports AI Feynman-dataset exact-solution rates of roughly 20-70 % across modern SR methods; plain GP is near the low end"
 }

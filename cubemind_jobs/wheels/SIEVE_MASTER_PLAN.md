@@ -9,6 +9,8 @@ Every loop covers the ENTIRE field. Its phases run in order, each repeated until
 4. Plan how to program it all efficiently and fast.
 5. Wire it all up (lock, cache, background job, controls and parity pass).
 
+Every phase ends with teething and full testing: controls, tests T1–T12, teeth, parity and drift green, and each background result checked before use. After any engine change, reset and get teeth green before the next loop.
+
 Then loop back to 1. The work never stops, and an hourly self-check keeps it on track.
 
 ## 0. Danny's requests, in order (the requirements come from these words)
