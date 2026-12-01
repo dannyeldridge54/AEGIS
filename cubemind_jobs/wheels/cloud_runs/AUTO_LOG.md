@@ -1166,3 +1166,10 @@ KeyError: 'knob_EWSB'
 - quiver_onehost_bu: 84/135 gates closed; containers not solid both ways: ['knob_nuCP']
 - quiver_onehost_lbu: 91/135 gates closed; containers not solid both ways: ['knob_nuCP']
 - TEETH: all PASS
+
+## AUTO turn 2026-12-01 08:58
+- quiver_mirror: 100/143 gates closed; containers not solid both ways: ['p', 'dark_mismatch']
+- quiver_onehost: 90/134 gates closed; containers not solid both ways: none
+- quiver_onehost_bu: 84/135 gates closed; containers not solid both ways: ['knob_nuCP']
+- quiver_onehost_lbu: 91/135 gates closed; containers not solid both ways: ['knob_nuCP']
+- TEETH: all PASS

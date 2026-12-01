@@ -49,5 +49,5 @@
 - couplings between rings (joint breath): []
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 247, 'working': 1, 'closed': 72}
-## Teething: all PASS
+## Gap map: {'open': 246, 'working': 1, 'closed': 73}
+## Teething: {'T8 mirror': "differ ['inventory.py']; not in repo []"}
