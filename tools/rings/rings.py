@@ -12,14 +12,19 @@ import bloom as B
 S13SQ = 0.02224          # NuFIT 6.0 (IC19 w/o SK-atm) best fit sin^2 theta13, NO
 ADOPTED = dict(C=1.25e-6, T_R=8.94e8, s_m32=1.0)
 
+@functools.lru_cache(maxsize=64)
+def _background(C):   # C256 speed: the inflaton background depends on C only - built once per C, not once per (C, T_R)
+    from tools.serapis_calc.pipeline import build
+    from tools.janus_calc.core import Model
+    m, V, dV, p0 = build('serapis_e', C); M = Model(V, dV, p0, Nmax=4000)
+    return V, M, V(M.sol.sol(M.Nend)[0])
+
 @functools.lru_cache(maxsize=256)
 def pattern(C, T_R):
     """Pattern ring: exact SERAPIS spectra at the self-consistent N* (same code path as the registry's serapis_point)."""
-    from tools.serapis_calc.pipeline import build
-    from tools.janus_calc.core import Model, spectra3
+    from tools.janus_calc.core import spectra3
     from tools.serapis_calc.nstar import Nstar
-    m, V, dV, p0 = build('serapis_e', C); M = Model(V, dV, p0, Nmax=4000)
-    Ve = V(M.sol.sol(M.Nend)[0]); N = 50.0
+    V, M, Ve = _background(C); N = 50.0
     for _ in range(40):
         s = spectra3(M, N); ra = V(M.sol.sol(M.Nend - N)[0]) / Ve; N2 = Nstar(s['r'], ra, T_R)
         if abs(N2 - N) < 1e-3: break

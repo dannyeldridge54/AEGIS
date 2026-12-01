@@ -249,7 +249,7 @@ def u12h(m32, Vol, seq_power, NY_u, NY_d, yt_hi, gs_m=0.38):
     try: gp, gw, g3, yt, lam = mh.run(MS, l0)
     finally: mh.Y0 = keep
     c2 = 4*lam/(gw*gw + gp*gp)
-    if not (0 <= c2 < 1): return dict(tanb_Higgs=float('nan'), mu_needed=float('nan'), light_higgs_tanb=L['OUT'])
+    if not (0 <= c2 < 1): return dict(tanb_Higgs=0.0, mu_needed=0.0, light_higgs_tanb=L['OUT'])   # C256: no solution -> the light says OUT; outputs stay finite (T6)
     c = math.sqrt(c2); tbH = math.sqrt((1 + c)/(1 - c))
     f = lambda lr: u12t(m32, Vol, seq_power, NY_u, NY_d, 10**lr, yt_hi, gs_m)['tanb'] - tbH
     xs = [i/100 for i in range(-100, 101)]   # C241 speed: the 201-point scan of u12t's tan(beta), vectorised (same formula)
@@ -259,7 +259,7 @@ def u12h(m32, Vol, seq_power, NY_u, NY_d, yt_hi, gs_m=0.38):
     for i in range(200):
         if vs[i] == vs[i] and vs[i+1] == vs[i+1] and vs[i]*vs[i+1] < 0:
             return dict(tanb_Higgs=tbH, mu_needed=10**brentq(f, xs[i], xs[i+1]), light_higgs_tanb=L['IN'])
-    return dict(tanb_Higgs=tbH, mu_needed=float('nan'), light_higgs_tanb=L['OUT'])
+    return dict(tanb_Higgs=tbH, mu_needed=0.0, light_higgs_tanb=L['OUT'])   # C256: finite on OUT (T6)
 def u23(M_dil, M_S, Vol, alpha_G_inv, ps_baryon_protected=0.0, gs_m=0.38):
     """C49 high-scale branch: gluino = universal dilaton gaugino; proton p->e+pi0 from dim-6 gauge exchange at M_V = M_s (ESTIMATE, x10 band):
     tau ~ 3e34 yr (M_V/1e16)^4 (0.04 alpha_G_inv)^2 ... ; RPV must be single-type (B or L); minimal RPV coupling for the LSP to decay before BBN."""
