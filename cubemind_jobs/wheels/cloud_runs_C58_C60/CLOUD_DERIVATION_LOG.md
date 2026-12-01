@@ -3051,3 +3051,19 @@ Every candidate's best point lies on the same volume band, 5e4 to 2e5. Only quiv
 - **O3 poles:** the O3 count was never computed for the quiver host. Lefschetz needs the exact h21−.
 - **lvs_barrier:** on the LVS line m32 = sqrt(g_s/8π) W0 M_P/V is fixed by g_s (W0 cancels), and H is fixed by the loop inflaton. The ratio is 6.4 or more.
 - **scalar_axion:** the fitted dark-energy thread is phantom, so DESI's crossing cannot come from a single scalar. The tension is in the data.
+
+## C290 — flavour on the matter-generation ladder (PREREG C290, lock 9efe166; 2026-12-01)
+
+Danny 09:50: connect the open gaps through the matter-generation scaling, seen as the scalar field unfolding from a single point.
+
+**Test.** The nine flavour ratios (6 mass ratios plus 3 CKM angles) were written as Vol^(-p) and checked against the ladder lattice: step 1/4 (the soft scale and dark wall) or 1/6 (KK thirds).
+
+**Verdict: MISS, as predicted.**
+- **Vol fixed at the derived 41491:** 0 of 9 hits on the 1/4 lattice, 1 of 9 on the 1/6 lattice.
+- **Vol free:** the best case is 7 of 9 on the 1/6 lattice at Vol = 3.6e3, with corrected p = 0.085. That misses the p < 0.01 bar, and the volume is 12× too small.
+- **Generation steps per sector differ** (k = 1.11 / 0.75 / 1.89), so there is no single spiral pitch.
+- **M_N2 and M_N3 are not ladder rungs.**
+
+**Reading.** The unfolding from the point generates the scales but not the family hierarchy. That needs the lock at the point, the explicit dP3 quiver Yukawas (intersection and flux numbers). That is the next G48 step, under its own lock.
+
+Result file: field_tests/rules/PREREG_C290_FLAVOUR_LADDER_RESULT.md.
