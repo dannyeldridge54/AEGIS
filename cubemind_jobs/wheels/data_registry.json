@@ -794,14 +794,117 @@
   "KATRIN 2406.13516 (Science 2025), m_nu < 0.45 eV at 90% CL",
   "2024-06"
  ],
- "bsg_exp": [0.000349, 1.9e-05, "HFLAV 2023 / PDG, E_gamma > 1.6 GeV, as quoted in arXiv:2609.01005 Eq. 1", "2023"],
- "bsg_SM": [0.000354, 1.4e-05, "arXiv:2609.01005 Eq. 16 (updated SM prediction)", "2026-09"],
- "kappa_ATLAS": [{"kW": [1.02, 0.09, 0.07], "kZ": [0.98, 0.09, 0.07], "kt": [0.87, 0.11, 0.09], "kb": [0.95, 0.13, 0.12], "ktau": [0.96, 0.1, 0.08], "kmu": [1.08, 0.28, 0.32], "kg": [1.0, 0.11, 0.09], "kgamma": [1.0, 0.1, 0.08]}, null, "ATLAS Run-2 combination arXiv:2608.07332 Sec. 6.2 / Table 5 (SM decays only; [central, +err, -err])", "2026-08"],
- "pann_planck": [3.2e-28, null, "Planck 2018 (1807.06209) as quoted in arXiv:2109.02696; cm^3 s^-1 GeV^-1, upper limit (O4, not scored yet)", "2018-07"],
- "LZ_SI_40GeV": [2.2e-48, null, "LZ arXiv:2410.17036 (4.2 t-yr, PRL 2025), 90% SI WIMP-nucleon at 40 GeV; also PDG 2026 DM review Table 27.1; cm^2", "2024-10"],
- "MW_meas": [80.3625, 0.0077, "LHC-TeV MW WG May 2026 (excl. CDF 2022), PDG RPP 2026 W-mass review; GeV", "2026-05"],
- "MW_SM": [80.357, 0.006, "PDG RPP 2026 EW review (de Blas, Dittmaier, Kogler): fit excluding m_W and Gamma_W; GeV", "2026-05"],
- "Bsmumu_meas": [3.34e-09, 2.7e-10, "PDG RPP 2026 CKM review world average", "2026-05"],
- "Bsmumu_SM": [3.64e-09, 1.2e-10, "arXiv:2407.03810 abstract (SM prediction)", "2024-07"],
- "DESI_w0wa_DESDovekie": [[-0.803, -0.72], [0.054, 0.21], "DES-Dovekie recalibration + DESI DR2 BAO + CMB, arXiv:2511.07517 abstract (rho -0.59, assumed = DES-SN5YR D1627 calibration; C287)", "2025-11"]
+ "bsg_exp": [
+  0.000349,
+  1.9e-05,
+  "HFLAV 2023 / PDG, E_gamma > 1.6 GeV, as quoted in arXiv:2609.01005 Eq. 1",
+  "2023"
+ ],
+ "bsg_SM": [
+  0.000354,
+  1.4e-05,
+  "arXiv:2609.01005 Eq. 16 (updated SM prediction)",
+  "2026-09"
+ ],
+ "kappa_ATLAS": [
+  {
+   "kW": [
+    1.02,
+    0.09,
+    0.07
+   ],
+   "kZ": [
+    0.98,
+    0.09,
+    0.07
+   ],
+   "kt": [
+    0.87,
+    0.11,
+    0.09
+   ],
+   "kb": [
+    0.95,
+    0.13,
+    0.12
+   ],
+   "ktau": [
+    0.96,
+    0.1,
+    0.08
+   ],
+   "kmu": [
+    1.08,
+    0.28,
+    0.32
+   ],
+   "kg": [
+    1.0,
+    0.11,
+    0.09
+   ],
+   "kgamma": [
+    1.0,
+    0.1,
+    0.08
+   ]
+  },
+  null,
+  "ATLAS Run-2 combination arXiv:2608.07332 Sec. 6.2 / Table 5 (SM decays only; [central, +err, -err])",
+  "2026-08"
+ ],
+ "pann_planck": [
+  3.2e-28,
+  null,
+  "Planck 2018 (1807.06209) as quoted in arXiv:2109.02696; cm^3 s^-1 GeV^-1, upper limit (O4, not scored yet)",
+  "2018-07"
+ ],
+ "LZ_SI_40GeV": [
+  2.2e-48,
+  null,
+  "LZ arXiv:2410.17036 (4.2 t-yr, PRL 2025), 90% SI WIMP-nucleon at 40 GeV; also PDG 2026 DM review Table 27.1; cm^2",
+  "2024-10"
+ ],
+ "MW_meas": [
+  80.3625,
+  0.0077,
+  "LHC-TeV MW WG May 2026 (excl. CDF 2022), PDG RPP 2026 W-mass review; GeV",
+  "2026-05"
+ ],
+ "MW_SM": [
+  80.357,
+  0.006,
+  "PDG RPP 2026 EW review (de Blas, Dittmaier, Kogler): fit excluding m_W and Gamma_W; GeV",
+  "2026-05"
+ ],
+ "Bsmumu_meas": [
+  3.34e-09,
+  2.7e-10,
+  "PDG RPP 2026 CKM review world average",
+  "2026-05"
+ ],
+ "Bsmumu_SM": [
+  3.64e-09,
+  1.2e-10,
+  "arXiv:2407.03810 abstract (SM prediction)",
+  "2024-07"
+ ],
+ "DESI_w0wa_DESDovekie": [
+  [
+   -0.803,
+   -0.72
+  ],
+  [
+   0.054,
+   0.21
+  ],
+  "DES-Dovekie recalibration + DESI DR2 BAO + CMB, arXiv:2511.07517 abstract (rho -0.59, assumed = DES-SN5YR D1627 calibration; C287)",
+  "2025-11"
+ ],
+ "tau_n_beam_jparc": [
+  877.2,
+  4.1,
+  "J-PARC electron-counting beam, arXiv:2412.19519: 877.2 +- 1.7 stat +4.0/-3.6 sys s (sys symmetrised 3.8, total 4.1)",
+  "2024-12"
+ ]
 }

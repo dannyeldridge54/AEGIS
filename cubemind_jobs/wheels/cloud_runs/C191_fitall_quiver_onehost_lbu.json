@@ -92,6 +92,10 @@
    "step": "C299 Cabibbo texture-zero rail on; knob_ckm12 retired",
    "score": 12,
    "phi": 34.948
+  },
+  {
+   "step": "C301 knob_n_dark retired (model forbids a dark branch, C176); J-PARC beam light added; NIST beam EDGE",
+   "score": 16
   }
  ],
  "final_not_in": {
@@ -131,7 +135,7 @@
   "knob_eps_up": 0.0036814891416752865,
   "knob_hid": 0.008875826620171837,
   "knob_mgD": 1.846601445735982e-08,
-  "knob_n_dark": 0.005205794655145197,
+  "knob_n_dark": null,
   "knob_nuCP": 1.0,
   "knob_pmns12": 0.3036,
   "knob_pmns13": 0.02157065981856816,

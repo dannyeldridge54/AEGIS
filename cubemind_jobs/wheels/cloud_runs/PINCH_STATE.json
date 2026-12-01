@@ -32,7 +32,8 @@
    "knob_dark_sign": null,
    "knob_eps_lepton": null,
    "knob_q_lepton": null,
-   "knob_ckm12": null
+   "knob_ckm12": null,
+   "knob_n_dark": null
   }
  },
  "passes": [

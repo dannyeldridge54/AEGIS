@@ -27,7 +27,8 @@ def contain(m32, Vol, seq_power, tanb, M_PS, f_a=0.0):
     tau = 4908.6/(R['Vud'][0]**2*(1 + 3*R['gA_lambda'][0]**2))
     st = tau*math.hypot(2*R['Vud'][1]/R['Vud'][0], 2*3*R['gA_lambda'][0]**2/(1 + 3*R['gA_lambda'][0]**2)*R['gA_lambda'][1]/R['gA_lambda'][0])
     add('neutron', 'lifetime (bottle)', 'disc', (tau - R['tau_n_bottle'][0])/math.hypot(st, R['tau_n_bottle'][1]), tau, R['tau_n_bottle'][0])
-    _tb = tau/(1 - globals().get('KNOB_N_DARK', 0.0)); add('neutron', 'lifetime (beam)', 'disc', (_tb - R['tau_n_beam'][0])/math.hypot(st, R['tau_n_beam'][1]), _tb, R['tau_n_beam'][0], 'beam sees only n -> p (C162 knob: dark branch)')
+    _tb = tau/(1 - (globals().get('KNOB_N_DARK') or 0.0)); add('neutron', 'lifetime (beam)', 'disc', (_tb - R['tau_n_beam'][0])/math.hypot(st, R['tau_n_beam'][1]), _tb, R['tau_n_beam'][0], 'beam sees only n -> p (C162 knob: dark branch)')
+    if 'tau_n_beam_jparc' in R: add('neutron', 'lifetime (beam JPARC)', 'disc', (_tb - R['tau_n_beam_jparc'][0])/math.hypot(st, R['tau_n_beam_jparc'][1]), _tb, R['tau_n_beam_jparc'][0], 'C301: electron-counting beam (J-PARC 2412.19519)')
     tnn = M_PS**5/0.25**6*GEV_S
     add('neutron', 'n-nbar', 'null', ub(R['nnbar_free_90'][0], tnn), tnn, R['nnbar_free_90'][0], 'lifetime: pull = bound/pred')
     add('neutron', 'm_n - m_p', 'inherited', 0.0, None, R['m_n_minus_m_p'][0])

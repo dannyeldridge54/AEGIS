@@ -3190,3 +3190,10 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
 - The pull is n_s = 0.976 against Planck-only 0.965. The thread's w0/wa actually help (with w = −1, Δχ² = 12.65).
 - The dN_dark robustness read (Δχ² 1803) is unphysical and is recorded as a likely CAMB setting failure.
 - **Next likelihood upgrade:** Planck+ACT DR6 spectra, where n_s ≈ 0.974.
+
+## C301 — the neutron dark branch, by the model's own physics (PREREG C301; 2026-12-01)
+**Adopted.**
+- knob_n_dark is retired: C176's closed leak forbids n → dark.
+- J-PARC's electron-counting beam value (877.2 ± 4.1 s) is added and is IN.
+- NIST's proton-counting value goes EDGE (pull −2.6). The lead score goes from 12 to 16, honestly.
+- Knobs: 27.
