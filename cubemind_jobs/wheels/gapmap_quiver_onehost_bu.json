@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 07:07",
+ "t": "2026-12-01 07:14",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -281,13 +281,13 @@
    "note": "",
    "prepared": []
   },
-  "U53:a2_a3_meet is OUT": {
+  "U53:a2_a3_meet is EDGE": {
    "source": "A lens",
-   "kind": "derivation",
+   "kind": "fit",
    "closes": "see goalposts",
    "goalpost": null,
-   "status": "open",
-   "note": "",
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 06:02",
    "prepared": []
   },
   "U53:hypercharge_D7 is OUT": {
@@ -578,6 +578,15 @@
    "note": "",
    "prepared": []
   },
+  "winding_running is chosen, not derived": {
+   "source": "B chosen",
+   "kind": "derivation",
+   "closes": "derive from the host / dynamics",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "xi_D is chosen, not derived": {
    "source": "B chosen",
    "kind": "derivation",
@@ -645,15 +654,6 @@
    "source": "B target",
    "kind": "fit",
    "closes": "source the target value",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "thread M_X_run: no lens reads it": {
-   "source": "C string",
-   "kind": "wiring",
-   "closes": "add the lens that uses it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1523,6 +1523,15 @@
    "note": "",
    "prepared": []
   },
+  "U10 computes ['dN_mod_all', 'B_axion'] with no light": {
+   "source": "G untested output",
+   "kind": "container",
+   "closes": "give it a lens or retire it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "A_s: dated 2018-07 - check for a newer measurement (E18)": {
    "source": "H registry",
    "kind": "data",
@@ -1931,7 +1940,7 @@
   "[gate] U53:a2_a3_meet": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "it is OUT: the physics gap behind it",
+   "closes": "it is EDGE: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2120,7 +2129,7 @@
   "[gate] U19:DH19": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "it is OUT: the physics gap behind it",
+   "closes": "derive ['W0']; it is OUT: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2459,6 +2468,24 @@
    "note": "",
    "prepared": []
   },
+  "U53:a2_a3_meet is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:12",
+   "prepared": []
+  },
+  "thread M_X_run: no lens reads it": {
+   "source": "C string",
+   "kind": "wiring",
+   "closes": "add the lens that uses it",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:12",
+   "prepared": []
+  },
   "thread infl_Nstar_converged: no lens reads it": {
    "source": "C string",
    "kind": "wiring",
@@ -2466,15 +2493,6 @@
    "goalpost": null,
    "status": "closed",
    "note": "closed by the wheel 2026-12-01 06:59",
-   "prepared": []
-  },
-  "U53:a2_a3_meet is EDGE": {
-   "source": "A lens",
-   "kind": "fit",
-   "closes": "see goalposts",
-   "goalpost": null,
-   "status": "closed",
-   "note": "closed by the wheel 2026-12-01 06:02",
    "prepared": []
   },
   "u6hold_build.py not in the repo copy": {

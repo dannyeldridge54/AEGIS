@@ -85,10 +85,10 @@
  },
  "hypercharge_D7_cycle": {
   "kind": "data",
-  "target": 97.8996301275674,
+  "target": 93.76919517528468,
   "band": [
-   78.31970410205393,
-   117.47955615308088
+   75.01535614022775,
+   112.5230342103416
   ],
   "what": "tau_Y for c = 1/2 (tau_Y = 20.8/c^2 in general); one of the h11 - 2 spare Kahler moduli must sit here",
   "goalpost": "G33"
@@ -111,39 +111,39 @@
  },
  "heavy_partner_m3": {
   "kind": "data",
-  "target": 271924072782.6617,
+  "target": 270121397025.20743,
   "band": [
-   270582695154.49152,
-   273265450410.83188
+   268788911838.619,
+   271453882211.79584
   ],
   "ties": [
    "U40:nu_osc_scale",
    "U42:nu_split",
    "mu_S"
   ],
-  "what": "inverse-seesaw heavy partner of m3 (y = 0.91, mu = 1.48e+08 GeV): a D7 or 3-7 mass scale to derive",
+  "what": "inverse-seesaw heavy partner of m3 (y = 0.90, mu = 1.48e+08 GeV): a D7 or 3-7 mass scale to derive",
   "goalpost": "G49"
  },
  "heavy_partner_m2": {
   "kind": "data",
-  "target": 655592524965.587,
+  "target": 651246382531.672,
   "band": [
-   650347784765.8623,
-   660837265165.3118
+   646036411471.4186,
+   656456353591.9254
   ],
   "ties": [
    "U40:nu_osc_scale",
    "U42:nu_split",
    "mu_S"
   ],
-  "what": "inverse-seesaw heavy partner of m2 (y = 0.91, mu = 1.48e+08 GeV): a D7 or 3-7 mass scale to derive",
+  "what": "inverse-seesaw heavy partner of m2 (y = 0.90, mu = 1.48e+08 GeV): a D7 or 3-7 mass scale to derive",
   "goalpost": "G49"
  },
  "AD_CP_phase": {
   "kind": "data",
-  "target": 937711.2460131828,
+  "target": 925319.6527650298,
   "band": [
-   937711.2460131828,
+   925319.6527650298,
    1.0
   ],
   "ties": [

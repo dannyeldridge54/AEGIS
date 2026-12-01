@@ -878,3 +878,23 @@ NameError: name 'w0' is not defined. Did you mean: 'W0'?
 - quiver_onehost: 66/125 gates closed; containers not solid both ways: ['dark_mismatch']
 - quiver_onehost_bu: 65/126 gates closed; containers not solid both ways: ['knob_nuCP', 'dark_mismatch']
 - TEETH: all PASS
+
+## AUTO turn 2026-12-01 07:14
+- quiver_mirror gate U40:nu_inverse: OPEN -> CLOSED
+- quiver_mirror gate U45:LVS_closure: OPEN -> CLOSED
+- quiver_mirror gate U45:small_cycle_control: OPEN -> CLOSED
+- quiver_mirror gate U4:n_s: OPEN -> CLOSED
+- quiver_mirror: 92/134 gates closed; containers not solid both ways: ['p', 'dark_mismatch']
+- quiver_onehost gate U39:susy_inflation: OPEN -> CLOSED
+- quiver_onehost gate U43:muon_mu_e_gamma: OPEN -> CLOSED
+- quiver_onehost gate U43:electron_EDM: OPEN -> CLOSED
+- quiver_onehost gate U43:neutron_EDM: OPEN -> CLOSED
+- quiver_onehost gate U48:self_interaction: OPEN -> CLOSED
+- quiver_onehost gate U12h:higgs_tanb: OPEN -> CLOSED
+- quiver_onehost gate U13w0:wino0: OPEN -> CLOSED
+- quiver_onehost gate U12t:ewsb: OPEN -> CLOSED
+- quiver_onehost gate U13w:wino: OPEN -> CLOSED
+- quiver_onehost: 75/125 gates closed; containers not solid both ways: none
+- quiver_onehost_bu light U53:a2_a3_meet: OUT -> EDGE
+- quiver_onehost_bu: 65/126 gates closed; containers not solid both ways: ['knob_nuCP', 'dark_mismatch']
+- TEETH: all PASS

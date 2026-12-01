@@ -1,8 +1,8 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_onehost_bu`
-Generated 2026-12-01 07:07 by equation.py from the live wheel. Lights: **{'IN': 84, 'EDGE': 12, 'OUT': 30}**.
+Generated 2026-12-01 07:14 by equation.py from the live wheel. Lights: **{'IN': 84, 'EDGE': 13, 'OUT': 29}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
-One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 20 master choices; everything else flows along strings and is scored by 129 lenses against 108 registry anchors plus 1645 cosmological notes.
+One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 21 master choices; everything else flows along strings and is scored by 129 lenses against 108 registry anchors plus 1645 cosmological notes.
 
 ## 1. Geometry (DERIVED from the host)
 - Host `a723d5aa1c7b:x2`: chi_eff = 72, D3 room 136, O7 spin 1, isolated O3 -1, shrinkable del Pezzo point 1.
@@ -12,7 +12,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 ## 2. Scales (strings)
 - string scale M_s [GeV]: **1.745e+14** [string]
 - visible breaking scale M_PS [GeV]: **1.745e+14** [string]
-- unified alpha^-1: **30.34** [string]
+- unified alpha^-1: **30.75** [string]
 - volume (string units): **4.489e+06** [string]
 - gravitino m_3/2 [GeV]: **3.144e+11** [string]
 - inflation scale H_inf [GeV]: **2.417e+08** [string]
@@ -37,7 +37,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - Inflation: r = 9.5e-13 (monopoles need <= 1.1e-4, N_eff wall 4.9e-6); reheating 1.8e+09 GeV derived from the inflaton decay (kappa assumed 1).
 
 ## 6. The ledger (what is chosen vs derived)
-- **master** (20): AD_flat_n, W0, beta_dtheta, dD_nu, dark_mismatch, eps_D, eps_centre, fermion_model, g_s, kappa_decay, lamHD, mu_ratio, mu_sign, nu1_cubic_Ms, p, tanb_in, theta2_D, theta_a, thread_amp, xi_D
+- **master** (21): AD_flat_n, W0, beta_dtheta, dD_nu, dark_mismatch, eps_D, eps_centre, fermion_model, g_s, kappa_decay, lamHD, mu_ratio, mu_sign, nu1_cubic_Ms, p, tanb_in, theta2_D, theta_a, thread_amp, winding_running, xi_D
 - **assumption** (3): beta_calibrated, cS, c_tree
 - **inherited** (3): soft_corr_sign, strings_scale, whitney_flux_ok
 - **geometry** (20): NY_d, NY_u, N_O3, Y_massless_clean, bulk_min, d7_tadpole_eff, dPn_available, fS_fold_over_v6, fold_O7_spin, fold_h21m, fold_room_whitney, higgs_genus, higgs_parity, ps_baryon_protected, ps_vectorlike, quiver_singlets, thread_on_visible, visible_local, visible_mode, yukawa_points
@@ -77,7 +77,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - U57:plasma: OUT
 - U57:cores_ions: OUT
 - U53:sin2w: OUT
-- U53:a2_a3_meet: OUT
+- U53:a2_a3_meet: EDGE
 - U53:hypercharge_D7: OUT
 - U42:up_masses: OUT
 - U42:down_masses: OUT
@@ -94,25 +94,26 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 
 ## 8. Referee gates: 65 closed of 126 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
 
-## 9. Open gaps: 170 (register 160 + deep 10); full list in gaps_quiver_onehost_bu.json. Locked forward predictions: PREREG C133 (P1-P10).
+## 9. Open gaps: 171 (register 160 + deep 11); full list in gaps_quiver_onehost_bu.json. Locked forward predictions: PREREG C133 (P1-P10).
 
 ## 10. Derived numbers reported (no lens scores them directly)
 - d_a4_aL: 0
 - tau_s_LVS: 2.341
-- kY_needed: 2.736
+- kY_needed: 2.648
 - hyperD7_best: c=1.5 on tau_s
-- tauY_needed_c1: 24.47
+- tauY_needed_c1: 23.44
 - visible_budget: 24
 - walls: 2
 - vD_ratio: 1.311e+04
 - m_inflaton: 9.976e+12
 - T_max: 1.397e+11
 - ps_restored: 0
-- y_nu1: 0.9102
-- mnu1_pred_eV: 1.222e-07
-- AD_delta_needed: 9.377e+05
+- y_nu1: 0.9041
+- mnu1_pred_eV: 1.206e-07
+- AD_delta_needed: 9.253e+05
 - mnu1_AD_max_eV: 1.303e-13
 - infl_Nstar_converged: 1
+- M_X_run: 2.242e+15
 
 ## 11. Containers (fit windows measured by turning the knobs; a derivation must land inside)
 - knob_tauY: window [1.0, 10000.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G33

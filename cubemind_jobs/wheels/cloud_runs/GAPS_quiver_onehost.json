@@ -48,20 +48,24 @@
   {
    "lens": "U36:matter_asymmetry",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "g_s"
+   ],
    "via_knob": [
     "knob_cpAD"
    ],
    "kind": "derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U39:lvs_barrier",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "g_s"
+   ],
    "via_knob": [],
    "kind": "derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
-   "status": "UNCONTAINED"
+   "status": "contained"
   },
   {
    "lens": "U40:nu_inverse",
@@ -222,13 +226,15 @@
   {
    "lens": "U48:extra_radiation",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_zGM"
+   ],
    "via_knob": [
     "knob_zGM",
     "knob_branch"
    ],
    "kind": "derivation - z (G63)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U48:lensing_S8_DES",
@@ -270,7 +276,7 @@
    "lens": "U53:hypercharge_D7",
    "light": "OUT",
    "contained_by": [
-    "p"
+    "knob_tauY"
    ],
    "via_knob": [
     "knob_tauY"
@@ -281,22 +287,27 @@
   {
    "lens": "U53:sin2w",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_tauY"
+   ],
    "via_knob": [
     "knob_tauY"
    ],
    "kind": "derivation - tau_Y on the host (G33)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U56:alpha_MZ",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "dark_mismatch",
+    "g_s"
+   ],
    "via_knob": [
     "knob_tauY"
    ],
    "kind": "derivation - tau_Y on the host (G33)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U57:cores",
@@ -313,9 +324,7 @@
    "lens": "U57:cores_ions",
    "light": "OUT",
    "contained_by": [
-    "W0",
-    "g_s",
-    "p"
+    "knob_tauY"
    ],
    "via_knob": [
     "dark_mismatch",
@@ -363,15 +372,13 @@
   {
    "lens": "U60:moduli_axionDR",
    "light": "OUT",
-   "contained_by": [
-    "knob_zGM"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_zGM",
     "knob_zD"
    ],
    "kind": "derivation - Giudice-Masiero z and the dark coupling (G63/G27)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U60:moduli_split",
@@ -438,8 +445,8 @@
   "knob_tauY": {
    "status": "open",
    "window": [
-    1.0,
-    10000.0
+    7.515410070436711,
+    908.3667982700242
    ],
    "goalpost": "G33"
   },
@@ -699,7 +706,7 @@
   "knob_zGM": {
    "status": "open",
    "window": [
-    4.0835830302021,
+    4.441260630723956,
     10.0
    ],
    "goalpost": "G63"
@@ -723,7 +730,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    2.5181355245317445e-14,
+    1.6804658887605688e-14,
     0.1
    ],
    "goalpost": "G65"
@@ -985,7 +992,7 @@
  ],
  "counts": {
   "walls": 37,
-  "uncontained": 4,
+  "uncontained": 3,
   "containers": {
    "open": 36,
    "empty": 1

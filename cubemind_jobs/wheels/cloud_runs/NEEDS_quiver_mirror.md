@@ -7,7 +7,7 @@
 
 ## Containers (fit windows a derivation must land in): {'n/a': 2, 'open': 34, 'empty': 1}
 - knob_branch: window (1e-06, 1.0) -> derive branch_derived (G27)
-- knob_MN3: window (3709000000000.0, 17010000000000.0) -> derive MN3_derived (G49)
+- knob_MN3: window (3709000000000.0, 17250000000000.0) -> derive MN3_derived (G49)
 - knob_cpAD: window (0.001, 1.0) -> derive cpAD_derived (G24)
 - knob_eps_up: window (0.0001, 1.0) -> derive eps_up_derived (G48)
 - knob_eps_down: window (0.0001, 1.0) -> derive eps_down_derived (G48)
@@ -32,14 +32,14 @@
 - knob_beta: window (0.163, 0.391) -> derive beta_derived (G59)
 - knob_W0flux: window (0.5, 1.0) -> derive W0flux_derived (G26)
 - knob_EWSB: window (1e-12, 1.0) -> derive EWSB_derived (G44)
-- knob_hid: window (0.001, 0.1647) -> derive hid_derived (G61)
+- knob_hid: window (0.001, 0.1639) -> derive hid_derived (G61)
 - knob_w0: window (-0.8417, -0.7333) -> derive w0_derived (G62)
 - knob_wa: window (-1.0, -0.5) -> derive wa_derived (G62)
 - knob_dark_sign: window (1.0, 1.0) -> derive dark_sign_derived (G27)
 - knob_zGM: window (4.093, 10.0) -> derive zGM_derived (G63)
 - knob_zD: window (0.001, 0.08163) -> derive zD_derived (G27)
 - knob_B: window (7.116e-16, 9.935e-10) -> derive B_derived (G64)
-- knob_mgD: window (2.766e-13, 0.1) -> derive mgD_derived (G65)
+- knob_mgD: window (2.727e-13, 0.1) -> derive mgD_derived (G65)
 - knob_M1: EMPTY - no value works; a different mechanism is needed (G24)
 
 ## Breath

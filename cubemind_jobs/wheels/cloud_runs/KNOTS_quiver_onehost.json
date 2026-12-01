@@ -85,10 +85,10 @@
  },
  "hypercharge_D7_cycle": {
   "kind": "data",
-  "target": 85.95704301342633,
+  "target": 83.06650133118377,
   "band": [
-   68.76563441074107,
-   103.14845161611159
+   66.45320106494702,
+   99.67980159742052
   ],
   "what": "tau_Y for c = 1/2 (tau_Y = 20.8/c^2 in general); one of the h11 - 2 spare Kahler moduli must sit here",
   "goalpost": "G33"
@@ -111,10 +111,10 @@
  },
  "heavy_partner_m3": {
   "kind": "data",
-  "target": 8577237272498.125,
+  "target": 8543624742090.839,
   "band": [
-   8534926512471.989,
-   8619548032524.26
+   8501479789732.458,
+   8585769694449.219
   ],
   "ties": [
    "U40:nu_osc_scale",
@@ -126,10 +126,10 @@
  },
  "heavy_partner_m2": {
   "kind": "data",
-  "target": 20679201304845.016,
+  "target": 20598163523030.8,
   "band": [
-   20513767694406.254,
-   20844634915283.777
+   20433378214846.555,
+   20762948831215.047
   ],
   "ties": [
    "U40:nu_osc_scale",
@@ -141,9 +141,9 @@
  },
  "AD_CP_phase": {
   "kind": "data",
-  "target": 193.2474068268588,
+  "target": 191.735776272149,
   "band": [
-   193.2474068268588,
+   191.735776272149,
    1.0
   ],
   "ties": [
@@ -154,52 +154,22 @@
   "what": "effective CP phase of the L Hu1 Affleck-Dine field (>= this value gives eta_B)",
   "goalpost": "G24"
  },
- "dial_W0": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   13.339011142971767,
-   20.072022903668326
-  ],
-  "ties": [
-   "U4:alpha_drift",
-   "U4:alpha_s",
-   "U4:dNeff"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial W0: the band the whole field allows",
-  "pinned": true
- },
  "dial_g_s": {
   "kind": "compass",
   "target": null,
   "band": [
-   0.19249813590352238,
-   0.1993731359035224
+   0.1790579607552151,
+   0.18798170583380586
   ],
   "ties": [
-   "U45:small_cycle_control",
    "U4:alpha_drift",
    "U4:alpha_s",
-   "U4:dNeff"
+   "U4:dNeff",
+   "U57:cores_ions"
   ],
   "role": "?",
   "what": "chosen/assumed dial g_s: the band the whole field allows",
   "pinned": true
- },
- "dial_p": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   1.8027743858068843,
-   2.0
-  ],
-  "ties": [
-   "U53:hypercharge_D7"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial p: the band the whole field allows",
-  "pinned": false
  },
  "dial_thread_amp": {
   "kind": "compass",
@@ -217,16 +187,30 @@
   "what": "chosen/assumed dial thread_amp: the band the whole field allows",
   "pinned": false
  },
+ "dial_p": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1.6394542564105477,
+   1.8576672377233883
+  ],
+  "ties": [
+   "U13:stability",
+   "U57:cores_ions"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial p: the band the whole field allows",
+  "pinned": true
+ },
  "dial_dark_mismatch": {
   "kind": "compass",
   "target": null,
   "band": [
-   5.6959245657338555e-09,
-   0.00098747020857763
+   2.7411538103054935e-05,
+   0.000499840623015122
   ],
   "ties": [
-   "U48:self_interaction",
-   "U53:hypercharge_D7"
+   "U57:cores_ions"
   ],
   "role": "assumption",
   "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",
@@ -237,9 +221,10 @@
   "target": null,
   "band": [
    1e-09,
-   2.403431373946035e-05
+   3.6331940350203664e-05
   ],
   "ties": [
+   "U57:cores_ions",
    "U64:portal_higgs"
   ],
   "role": "master",
@@ -254,10 +239,23 @@
    3.977687911589291e-20
   ],
   "ties": [
-   "U48:lace_neutrino"
+   "U48:lace_neutrino",
+   "U57:cores_ions"
   ],
   "role": "master",
   "what": "chosen/assumed dial theta2_D: the band the whole field allows",
+  "pinned": false
+ },
+ "dial_W0": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   0.1,
+   300
+  ],
+  "ties": [],
+  "role": "?",
+  "what": "chosen/assumed dial W0: the band the whole field allows",
   "pinned": false
  }
 }
