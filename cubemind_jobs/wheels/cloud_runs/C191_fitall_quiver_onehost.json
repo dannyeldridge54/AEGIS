@@ -3,12 +3,14 @@
  "history": [
   {
    "step": "rest",
-   "score": 384,
+   "score": 404,
    "not_in": [
     "U22:hidden_EFT",
     "U36:O3_poles",
     "U36:W0_explicit",
     "U36:birefringence",
+    "U36:matter_asymmetry",
+    "U39:lvs_barrier",
     "U40:nu_inverse",
     "U40:nu_osc_scale",
     "U42:CKM",
@@ -42,8 +44,10 @@
   },
   {
    "step": "all centres",
-   "score": 44,
+   "score": 64,
    "not_in": [
+    "U36:matter_asymmetry",
+    "U39:lvs_barrier",
     "U39:r_prediction",
     "U42:nu_CP",
     "U57:cores",
@@ -56,6 +60,7 @@
    "breathed": [
     "dark_mismatch",
     "knob_ckm12",
+    "knob_cpAD",
     "knob_eps_up",
     "knob_mgD",
     "knob_pmns12",
@@ -63,8 +68,10 @@
     "knob_w0",
     "knob_wa"
    ],
-   "score": 44,
+   "score": 64,
    "not_in": [
+    "U36:matter_asymmetry",
+    "U39:lvs_barrier",
     "U39:r_prediction",
     "U42:nu_CP",
     "U57:cores",
@@ -75,6 +82,8 @@
   }
  ],
  "final_not_in": {
+  "U36:matter_asymmetry": "EDGE",
+  "U39:lvs_barrier": "OUT",
   "U39:r_prediction": "EDGE",
   "U42:nu_CP": "EDGE",
   "U57:cores": "OUT",
@@ -82,6 +91,8 @@
   "U63:scalar_axion": "EDGE"
  },
  "kinds": {
+  "U36:matter_asymmetry": "derivation - the AD CP phase (G24)",
+  "U39:lvs_barrier": "unclassified",
   "U39:r_prediction": "derivation - inflation tensor ratio from the string inflaton (CMB-S4 / LiteBIRD will test)",
   "U42:nu_CP": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
   "U57:cores": "dial - dark_mismatch window (+ G65)",
@@ -109,13 +120,13 @@
   "knob_ckm13": 0.0036252617150356334,
   "knob_ckm23": 0.041082888255762645,
   "knob_ckmd": 0.5452986145437757,
-  "knob_cpAD": 0.2132054219675357,
+  "knob_cpAD": 0.03162277660168379,
   "knob_dark_sign": 1.0,
   "knob_eps_down": 0.018766110460499523,
   "knob_eps_lepton": 0.058870684917557696,
   "knob_eps_up": 0.003681504965914724,
   "knob_hid": 0.03442042258800562,
-  "knob_mgD": 4.2649528863803415e-08,
+  "knob_mgD": 4.3264832321531956e-08,
   "knob_n_dark": 0.005202486207364301,
   "knob_nuCP": 18.947295321496416,
   "knob_pmns12": 0.3035992431640625,
@@ -129,10 +140,10 @@
   "knob_wa": -0.75,
   "knob_zD": 0.009035116933931577,
   "knob_zGM": 6.412611272863112,
-  "lamHD": 3.1622776601683796e-06,
+  "lamHD": 1.515877345299077e-07,
   "mp_scale": 1.0247065981685055,
   "p": 1.005343561392668,
   "theta2_D": 6.306891398771103e-23,
-  "thread_amp": 0.0004358898943540673
+  "thread_amp": 0.0003071166292016895
  }
 }

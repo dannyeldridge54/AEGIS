@@ -22,6 +22,9 @@ KIND = [   # C189: what kind of work closes a wall that no knob container holds 
     ('U22:hidden_EFT', 'derivation - the hidden sector scale (G61)', ['knob_hid']),
     ('U62:', 'dial - evolving dark energy or the axion radiation z (C183/C186)', ['knob_w0', 'knob_zGM']), ('U36:matter_asymmetry', 'derivation - the AD CP phase (G24)', ['knob_cpAD']),
     ('U39:r_prediction', 'derivation - inflation tensor ratio from the string inflaton (CMB-S4 / LiteBIRD will test)', []),
+    ('U39:lvs_barrier', 'derivation - inflation scale vs the LVS volume barrier (G49 one-host / G50 mirror inflaton)', []),
+    ('U64:portal_kinetic', 'derivation - photon-lace thermalization after the last reheating (C205)', []),
+    ('U64:portal_higgs', 'derivation - Higgs-lace thermalization after the last reheating (C205)', []),
     ('U55:knob_down', 'derivation - down-type flavour: the knob windows clash jointly (G48)', ['knob_eps_down', 'knob_q_down', 'knob_btau']), ('U55:knob_up', 'derivation - up-type flavour (G48)', ['knob_eps_up', 'knob_q_up'])]
 def kind_of(lens):
     for p, k, knobs in KIND:

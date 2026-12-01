@@ -2324,3 +2324,37 @@ An independent referee (agent, sonnet) checked C204–C212. Lock order and hashe
 - Changed: C211 (both OUT).
 - Downgraded: C208 (convention pending).
 - **C213 fix 2.** The duplicate check flagged knob_cpAD and knob_zD as one knob on the one-host: both moved U36 through the AD T_d. The dark channel's share of the modulus width is a 0.67% effect, so the AD T_d now uses z alone, the same as the dN_axion thread.
+
+## C213 addendum — fresh fit-all with tonight's code (U39 barrier, U64 portals, AD at T_d)
+
+| | rest | all centres | after breathing |
+|---|---|---|---|
+| mirror, not IN | 31 | **12** | 12 |
+| one-host, not IN | 35 | **7** | 7 |
+
+**One-host walls (7).**
+- U39 lvs_barrier OUT (G49)
+- U39 r_prediction EDGE
+- U36 matter_asymmetry (by C211 D1 rule: OUT; G24)
+- U42 ν_CP EDGE
+- U57 cores and cores_ions OUT (C201 structural)
+- U63 axion dark energy EDGE (phantom roll)
+
+**Mirror walls (12).**
+- U29 breaking_during_inflation EDGE
+- U36 matter_asymmetry (G24)
+- U39 lvs_barrier EDGE and r_prediction EDGE (G50)
+- U40 ν_inverse EDGE and ν_osc_scale OUT
+- U42 ν_CP EDGE and ν_split OUT
+- U57 cores and cores_ions OUT
+- U60 moduli_last OUT (new at the fitted state: T_d ≥ T_rh; the volume modulus would not decay last. Linked to the cold mirror reheating, G50)
+- U63 axion EDGE
+
+**Changes from C203.**
+- One-host: +U39 barrier, and U36 is now counted.
+- Mirror: +U39 barrier and +U60. Its U42 CKM/PMNS dropped out of the not-IN list at this state.
+- Both U64 portals are IN on both candidates.
+- The gap table gains classifications for U39 lvs_barrier and U64.
+
+**Shared walls.** The baryon asymmetry (G24, both candidates) and the dark cores (G65 / C201).
+**Inflation walls.** One-host: the barrier (G49). Mirror: the inflaton (G50), which also drives its U60, U36 and U39 lights.
