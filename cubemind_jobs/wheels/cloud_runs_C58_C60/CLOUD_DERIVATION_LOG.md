@@ -2187,3 +2187,4 @@ New unit **U64** (`portal.py`, lane 3 reheating/moduli). If either portal (photo
 - Gap closed: the C186 split survives the portals.
 
 Rates are order of magnitude (declared ×10 in Γ). Source: Berezhiani & Lepidi, arXiv:0810.1317.
+- **C205 fix.** Tooth T6 caught non-finite λ_max outputs when a coupling breathes to 0. The limits are now computed at unit coupling, so they are finite and do not depend on the current value; a 1e30 sentinel means no open channel. The verdicts are unchanged.

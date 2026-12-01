@@ -9,11 +9,11 @@ def grid(lo, hi, n=400): lo, hi = math.log(lo), math.log(max(hi, lo*1.0001)); re
 def kinetic(eps, d_e, T_d):
     m = max(d_e*ME, ME); Tp = m/3
     def G(T): return 0.1*ALPHA**2*eps*eps*T*(1.0 if T >= Tp else math.exp(-(m/T - 3)))
-    Ts = grid(min(Tp/10, T_d), T_d); x = max(G(T)/H(T) for T in Ts); return x, (eps/math.sqrt(x) if x > 0 else float('inf'))
+    Ts = grid(min(Tp/10, T_d), T_d); x = max(G(T)/H(T) for T in Ts); x1 = x/eps**2 if eps > 0 else max(0.1*ALPHA**2*T*(1.0 if T >= Tp else math.exp(-(m/T - 3)))/H(T) for T in Ts); return x, 1/math.sqrt(x1)   # T6: limit from unit coupling, finite at eps = 0
 def contact(lam, r, T_d, m_hD=None):
     m = r*MH if m_hD is None else m_hD
     def G(T): return 2.2e-3*lam*lam*T*(1.0 if T >= m else math.exp(-(m/T - 1)))
-    Ts = grid(max(min(m/30, T_d), 1e-3), T_d); x = max(G(T)/H(T) for T in Ts); return x, (lam/math.sqrt(x) if x > 0 else float('inf'))
+    Ts = grid(max(min(m/30, T_d), 1e-3), T_d); x = max(G(T)/H(T) for T in Ts); x1 = max(2.2e-3*T*(1.0 if T >= m else math.exp(-(m/T - 1)))/H(T) for T in Ts); return x, 1/math.sqrt(x1)
 def _K2(z):
     from scipy.special import kn; return kn(2, z)
 def mixing(lam, r, d_e, T_d):
@@ -25,10 +25,10 @@ def mixing(lam, r, d_e, T_d):
     for f, m in ML.items():
         mD = m*d_e
         if 2*mD < MH: y = math.sqrt(2)*m/V; G0 += MH*y*y*th*th/(16*math.pi)*(1 - 4*mD*mD/MH**2)**1.5
-    if G0 == 0: return 0.0, float('inf'), th
+    if G0 == 0: return 0.0, 1e30, th   # no open channel: sentinel (no limit)
     def G(T):
         z = MH/T; nh = T**3/(2*math.pi**2)*z*z*_K2(z); nr = gstar(T)*1.2020569*T**3/math.pi**2; return G0*nh/nr
-    Ts = grid(1.0, min(T_d, 160.0)); x = max(G(T)/H(T) for T in Ts); return x, lam/math.sqrt(x), th
+    Ts = grid(1.0, min(T_d, 160.0)); x = max(G(T)/H(T) for T in Ts); x1 = x/(lam*lam) if lam > 0 else 0.0; return x, (1/math.sqrt(x1) if x1 > 0 else 1e30), th
 def light(x): return 0.0 if x < 0.1 else (1.0 if x <= 10 else 2.0)
 def u64(eps_D=1e-12, lamHD=1e-6, dD_h=1.0, dD_e=1.0, T_d_moduli=1e7):
     k, eps_max = kinetic(eps_D, dD_e, T_d_moduli); c, lam_max_c = contact(lamHD, dD_h, T_d_moduli); m, lam_max_m, th = mixing(lamHD, dD_h, dD_e, T_d_moduli)
