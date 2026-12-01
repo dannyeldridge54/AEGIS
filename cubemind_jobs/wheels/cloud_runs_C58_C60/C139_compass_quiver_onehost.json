@@ -1,0 +1,125 @@
+{
+ "state": {
+  "W0": 10.026646925176768,
+  "g_s": 0.12006688592959408,
+  "thread_amp": 0.0001,
+  "p": 0.75,
+  "lamHD": 1e-06,
+  "dark_mismatch": 1.0,
+  "theta2_D": 1e-20
+ },
+ "history": [
+  {
+   "cycle": 1,
+   "order": [
+    "W0",
+    "g_s",
+    "thread_amp",
+    "p",
+    "lamHD",
+    "dark_mismatch",
+    "theta2_D"
+   ],
+   "moved": [],
+   "walls": {
+    "W0": {
+     "band": [
+      52.53635320835718,
+      101.36271375847771
+     ],
+     "low": [
+      "U4:n_s"
+     ],
+     "high": [
+      "U9w:window"
+     ],
+     "islands": null
+    },
+    "g_s": {
+     "band": [
+      0.13673159453390932,
+      0.1471537793426646
+     ],
+     "low": [
+      "U36:matter_asymmetry",
+      "U48:self_interaction",
+      "U57:cluster"
+     ],
+     "high": [
+      "U60:moduli_last",
+      "U4:n_s"
+     ],
+     "islands": null
+    },
+    "thread_amp": {
+     "band": [
+      1e-06,
+      0.09432062393220804
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U32:alpha_drift",
+      "U32:EP",
+      "U46:alpha_drift"
+     ],
+     "islands": null
+    },
+    "p": {
+     "band": [
+      1.3974758423807945,
+      1.672324944154569
+     ],
+     "low": [
+      "U36:matter_asymmetry"
+     ],
+     "high": [
+      "U48:self_interaction"
+     ],
+     "islands": null
+    },
+    "lamHD": {
+     "band": [
+      1e-09,
+      8.09398420467046e-06
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U64:portal_higgs"
+     ],
+     "islands": null
+    },
+    "dark_mismatch": {
+     "band": [
+      0.002009672527577473,
+      1.0
+     ],
+     "low": [
+      "U48:self_interaction"
+     ],
+     "high": [
+      "box edge"
+     ],
+     "islands": null
+    },
+    "theta2_D": {
+     "band": [
+      1e-25,
+      3.977687911589291e-20
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:lace_neutrino"
+     ],
+     "islands": null
+    }
+   },
+   "source": "lungs C168"
+  }
+ ]
+}

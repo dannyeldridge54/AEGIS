@@ -1,0 +1,216 @@
+{
+ "quiver_mirror": {
+  "candidate": "quiver_mirror",
+  "control_r0": true,
+  "r_at_seq": 24892292.45133262,
+  "rows": [
+   {
+    "p_D": 0.5,
+    "r": 399773845.261316,
+    "dark_proton_GeV": 3637941.991877976,
+    "score": 136,
+    "not_in": 13,
+    "U57": {
+     "U57:cores": "OUT",
+     "U57:cores_ions": "OUT",
+     "U57:plasma": "IN",
+     "U57:cluster": "IN"
+    },
+    "broke": [],
+    "one_asym_needs_dp": 5.4,
+    "d_p": 3878402.976415753
+   },
+   {
+    "p_D": 0.75,
+    "r": 24892292.45133262,
+    "dark_proton_GeV": 226519.86130712688,
+    "score": 136,
+    "not_in": 13,
+    "U57": {
+     "U57:cores": "OUT",
+     "U57:cores_ions": "OUT",
+     "U57:plasma": "IN",
+     "U57:cluster": "IN"
+    },
+    "broke": [],
+    "one_asym_needs_dp": 5.4,
+    "d_p": 241492.38945322696
+   },
+   {
+    "p_D": 1.0,
+    "r": 1549941.8754562251,
+    "dark_proton_GeV": 14104.47106665165,
+    "score": 136,
+    "not_in": 13,
+    "U57": {
+     "U57:cores": "OUT",
+     "U57:cores_ions": "OUT",
+     "U57:plasma": "IN",
+     "U57:cluster": "IN"
+    },
+    "broke": [],
+    "one_asym_needs_dp": 5.4,
+    "d_p": 15036.749538008156
+   },
+   {
+    "p_D": 1.25,
+    "r": 96508.58079823626,
+    "dark_proton_GeV": 878.22808526395,
+    "score": 136,
+    "not_in": 13,
+    "U57": {
+     "U57:cores": "OUT",
+     "U57:cores_ions": "OUT",
+     "U57:plasma": "IN",
+     "U57:cluster": "IN"
+    },
+    "broke": [],
+    "one_asym_needs_dp": 5.4,
+    "d_p": 936.2772764007996
+   },
+   {
+    "p_D": 1.5,
+    "r": 6009.197064211294,
+    "dark_proton_GeV": 54.68369328432278,
+    "score": 120,
+    "not_in": 12,
+    "U57": {
+     "U57:cores": "IN",
+     "U57:cores_ions": "OUT",
+     "U57:plasma": "IN",
+     "U57:cluster": "IN"
+    },
+    "broke": [],
+    "one_asym_needs_dp": 5.4,
+    "d_p": 58.298180473691666
+   },
+   {
+    "p_D": 2.0,
+    "r": 23.297937766793055,
+    "dark_proton_GeV": 2.1739451790346562,
+    "score": 168,
+    "not_in": 15,
+    "U57": {
+     "U57:cores": "OUT",
+     "U57:cores_ions": "OUT",
+     "U57:plasma": null,
+     "U57:cluster": "OUT"
+    },
+    "broke": [
+     "U48:self_interaction",
+     "U57:cluster",
+     "U57:plasma"
+    ],
+    "one_asym_needs_dp": 5.4,
+    "d_p": 2.3176387836190364
+   }
+  ]
+ },
+ "quiver_onehost": {
+  "candidate": "quiver_onehost",
+  "control_r0": true,
+  "r_at_seq": 48932190.27289168,
+  "rows": [
+   {
+    "p_D": 0.5,
+    "r": 713528485.2882546,
+    "dark_proton_GeV": 6493109.216123117,
+    "score": 68,
+    "not_in": 8,
+    "U57": {
+     "U57:cores": "OUT",
+     "U57:cores_ions": "OUT",
+     "U57:plasma": "IN",
+     "U57:cluster": "IN"
+    },
+    "broke": [],
+    "one_asym_needs_dp": 5.4,
+    "d_p": 6922291.275184561
+   },
+   {
+    "p_D": 0.75,
+    "r": 48932190.27289168,
+    "dark_proton_GeV": 445282.9314833143,
+    "score": 68,
+    "not_in": 8,
+    "U57": {
+     "U57:cores": "OUT",
+     "U57:cores_ions": "OUT",
+     "U57:plasma": "IN",
+     "U57:cluster": "IN"
+    },
+    "broke": [],
+    "one_asym_needs_dp": 5.4,
+    "d_p": 474715.2787668596
+   },
+   {
+    "p_D": 1.0,
+    "r": 3355660.347512533,
+    "dark_proton_GeV": 30536.50916236405,
+    "score": 68,
+    "not_in": 8,
+    "U57": {
+     "U57:cores": "OUT",
+     "U57:cores_ions": "OUT",
+     "U57:plasma": "IN",
+     "U57:cluster": "IN"
+    },
+    "broke": [],
+    "one_asym_needs_dp": 5.4,
+    "d_p": 32554.913819151443
+   },
+   {
+    "p_D": 1.25,
+    "r": 230123.69372940573,
+    "dark_proton_GeV": 2094.1256129375925,
+    "score": 56,
+    "not_in": 8,
+    "U57": {
+     "U57:cores": "OUT",
+     "U57:cores_ions": "EDGE",
+     "U57:plasma": "IN",
+     "U57:cluster": "IN"
+    },
+    "broke": [],
+    "one_asym_needs_dp": 5.4,
+    "d_p": 2232.543297374832
+   },
+   {
+    "p_D": 1.5,
+    "r": 15781.369069405659,
+    "dark_proton_GeV": 143.6104585315915,
+    "score": 68,
+    "not_in": 8,
+    "U57": {
+     "U57:cores": "OUT",
+     "U57:cores_ions": "OUT",
+     "U57:plasma": "IN",
+     "U57:cluster": "IN"
+    },
+    "broke": [],
+    "one_asym_needs_dp": 5.4,
+    "d_p": 153.10283425542804
+   },
+   {
+    "p_D": 2.0,
+    "r": 74.2183605946321,
+    "dark_proton_GeV": 2.992682829863225,
+    "score": 100,
+    "not_in": 10,
+    "U57": {
+     "U57:cores": "OUT",
+     "U57:cores_ions": "OUT",
+     "U57:plasma": null,
+     "U57:cluster": "OUT"
+    },
+    "broke": [
+     "U48:self_interaction",
+     "U57:cluster",
+     "U57:plasma"
+    ],
+    "one_asym_needs_dp": 5.4,
+    "d_p": 3.1904934220290246
+   }
+  ]
+ }
+}

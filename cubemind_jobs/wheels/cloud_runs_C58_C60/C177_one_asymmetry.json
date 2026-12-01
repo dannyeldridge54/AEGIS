@@ -1,0 +1,20 @@
+{
+ "quiver_onehost": {
+  "r_now": 48932190.27289168,
+  "dp_now": 344298.9933913487,
+  "r_star": 382.31397662753966,
+  "T_AD": 67757330409.353546,
+  "sph_star": true,
+  "sph_now": true,
+  "needed_dark_asym": 1.5554955600663473e-05
+ },
+ "quiver_mirror": {
+  "r_now": 24892292.45133262,
+  "dp_now": 175148.32641662614,
+  "r_star": 382.31397662753966,
+  "T_AD": 9809480074.345299,
+  "sph_star": true,
+  "sph_now": false,
+  "needed_dark_asym": 3.0577257945452875e-05
+ }
+}

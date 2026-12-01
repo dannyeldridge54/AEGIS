@@ -1,0 +1,224 @@
+{
+ "N": 500,
+ "t_max": 811.1843588465063,
+ "seconds": 91.87121105194092,
+ "catalog": {
+  "3": {
+   "solid_shapes": 12,
+   "windows": 497,
+   "poisson_range": [
+    11,
+    30
+   ],
+   "gue_range": [
+    9,
+    38
+   ],
+   "light": "OUT",
+   "most_regular": [
+    {
+     "start_zero": 342,
+     "height": 601.602,
+     "R": 0.9941
+    },
+    {
+     "start_zero": 328,
+     "height": 581.947,
+     "R": 0.9883
+    },
+    {
+     "start_zero": 207,
+     "height": 407.581,
+     "R": 0.9792
+    }
+   ]
+  },
+  "4": {
+   "solid_shapes": 0,
+   "windows": 496,
+   "poisson_range": [
+    0,
+    9
+   ],
+   "gue_range": [
+    0,
+    12
+   ],
+   "light": "OUT",
+   "most_regular": [
+    {
+     "start_zero": 207,
+     "height": 407.581,
+     "R": 0.949
+    },
+    {
+     "start_zero": 381,
+     "height": 654.302,
+     "R": 0.9349
+    },
+    {
+     "start_zero": 372,
+     "height": 641.945,
+     "R": 0.9226
+    }
+   ]
+  },
+  "5": {
+   "solid_shapes": 0,
+   "windows": 495,
+   "poisson_range": [
+    0,
+    4
+   ],
+   "gue_range": [
+    0,
+    7
+   ],
+   "light": "OUT",
+   "most_regular": [
+    {
+     "start_zero": 207,
+     "height": 407.581,
+     "R": 0.925
+    },
+    {
+     "start_zero": 381,
+     "height": 654.302,
+     "R": 0.923
+    },
+    {
+     "start_zero": 382,
+     "height": 655.709,
+     "R": 0.8832
+    }
+   ]
+  },
+  "6": {
+   "solid_shapes": 0,
+   "windows": 494,
+   "poisson_range": [
+    0,
+    1
+   ],
+   "gue_range": [
+    0,
+    3
+   ],
+   "light": "OUT",
+   "most_regular": [
+    {
+     "start_zero": 370,
+     "height": 638.928,
+     "R": 0.8806
+    },
+    {
+     "start_zero": 381,
+     "height": 654.302,
+     "R": 0.8743
+    },
+    {
+     "start_zero": 175,
+     "height": 357.953,
+     "R": 0.862
+    }
+   ]
+  },
+  "7": {
+   "solid_shapes": 0,
+   "windows": 493,
+   "poisson_range": [
+    0,
+    1
+   ],
+   "gue_range": [
+    0,
+    2
+   ],
+   "light": "OUT",
+   "most_regular": [
+    {
+     "start_zero": 370,
+     "height": 638.928,
+     "R": 0.7944
+    },
+    {
+     "start_zero": 369,
+     "height": 637.926,
+     "R": 0.7806
+    },
+    {
+     "start_zero": 291,
+     "height": 529.806,
+     "R": 0.7565
+    }
+   ]
+  },
+  "8": {
+   "solid_shapes": 0,
+   "windows": 492,
+   "poisson_range": [
+    0,
+    1
+   ],
+   "gue_range": [
+    0,
+    1
+   ],
+   "light": "OUT",
+   "most_regular": [
+    {
+     "start_zero": 370,
+     "height": 638.928,
+     "R": 0.7484
+    },
+    {
+     "start_zero": 290,
+     "height": 528.406,
+     "R": 0.7282
+    },
+    {
+     "start_zero": 207,
+     "height": 407.581,
+     "R": 0.7277
+    }
+   ]
+  }
+ },
+ "L1": {
+  "KS_GUE": 0.049579147148589256,
+  "KS_Poisson": 0.3310843286833112
+ },
+ "L3": {
+  "real_score": 1.0,
+  "peaks": [
+   1.099,
+   1.609,
+   1.946,
+   2.398,
+   2.565,
+   2.833,
+   2.945,
+   3.136,
+   3.367,
+   3.434,
+   3.611,
+   3.714
+  ],
+  "primes_at": [
+   3,
+   5,
+   7,
+   11,
+   13,
+   17,
+   19,
+   23,
+   29,
+   31,
+   37,
+   41
+  ],
+  "control_max": 0.8333333333333334,
+  "p_value": 0.024390243902439025
+ }
+}

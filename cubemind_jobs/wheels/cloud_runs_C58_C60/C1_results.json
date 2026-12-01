@@ -1,0 +1,725 @@
+{
+ "phase_A": {
+  "A1": {
+   "E_rho": 8.89274510039729,
+   "brute": 8.892745400084143,
+   "target": 8.8927451004,
+   "rel": 3.04867242562068e-13,
+   "verdict": "PASS"
+  },
+  "A2": {
+   "plateau": 7.298308147307765,
+   "target": 7.2983,
+   "verdict": "PASS"
+  },
+  "A3": {
+   "a_kappa": 3.141592653589793,
+   "target": 3.141592653589793,
+   "verdict": "PASS"
+  },
+  "A4": {
+   "g_s": 1.1547005383792515,
+   "target": 1.1547005383792517,
+   "verdict": "PASS"
+  },
+  "A5": {
+   "nX_B": 0.39285714285714285,
+   "target": 0.392857,
+   "verdict": "PASS"
+  }
+ },
+ "phase_B": {
+  "AdS 1.111e4, chi 12, dNeff 0.134": {
+   "lights": {
+    "alpha_s": "IN",
+    "n_s": "IN",
+    "r": "IN",
+    "running": "IN",
+    "dNeff": "EDGE",
+    "wino": "IN",
+    "gluino": "IN",
+    "proton": "IN",
+    "alpha_drift": "IN",
+    "sum_mnu": "IN",
+    "theta12": "EDGE",
+    "delta_CP": "IN",
+    "m_bb": "IN",
+    "Yp": "EDGE",
+    "DH": "EDGE"
+   },
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ],
+   "PASS": true
+  },
+  "AdS 1.111e4, chi 12, dNeff 0.166": {
+   "lights": {
+    "alpha_s": "IN",
+    "n_s": "IN",
+    "r": "IN",
+    "running": "IN",
+    "dNeff": "EDGE",
+    "wino": "IN",
+    "gluino": "IN",
+    "proton": "IN",
+    "alpha_drift": "IN",
+    "sum_mnu": "IN",
+    "theta12": "EDGE",
+    "delta_CP": "IN",
+    "m_bb": "IN",
+    "Yp": "EDGE",
+    "DH": "IN"
+   },
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp"
+   ],
+   "PASS": true
+  },
+  "uplifted 1.92e4, chi 12, dNeff 0.134": {
+   "lights": {
+    "alpha_s": "IN",
+    "n_s": "EDGE",
+    "r": "IN",
+    "running": "IN",
+    "dNeff": "EDGE",
+    "wino": "IN",
+    "gluino": "IN",
+    "proton": "IN",
+    "alpha_drift": "IN",
+    "sum_mnu": "IN",
+    "theta12": "EDGE",
+    "delta_CP": "IN",
+    "m_bb": "IN",
+    "Yp": "EDGE",
+    "DH": "EDGE"
+   },
+   "OUT": [],
+   "EDGE": [
+    "n_s",
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ],
+   "PASS": true
+  },
+  "uplifted 1.92e4, chi 12, dNeff 0.166": {
+   "lights": {
+    "alpha_s": "IN",
+    "n_s": "EDGE",
+    "r": "IN",
+    "running": "IN",
+    "dNeff": "EDGE",
+    "wino": "IN",
+    "gluino": "IN",
+    "proton": "IN",
+    "alpha_drift": "IN",
+    "sum_mnu": "IN",
+    "theta12": "EDGE",
+    "delta_CP": "IN",
+    "m_bb": "IN",
+    "Yp": "EDGE",
+    "DH": "IN"
+   },
+   "OUT": [],
+   "EDGE": [
+    "n_s",
+    "dNeff",
+    "theta12",
+    "Yp"
+   ],
+   "PASS": true
+  }
+ },
+ "phase_C": {
+  "AdS 1.111e4 | dNeff 0.134 | chi 8": {
+   "n_s": 0.96901,
+   "OUT": [],
+   "EDGE": [
+    "n_s",
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.134 | chi 10": {
+   "n_s": 0.97086,
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.134 | chi 12": {
+   "n_s": 0.97274,
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.134 | chi 14": {
+   "n_s": 0.97467,
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.134 | chi 16": {
+   "n_s": 0.97664,
+   "OUT": [],
+   "EDGE": [
+    "n_s",
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.134 | chi 18": {
+   "n_s": 0.97865,
+   "OUT": [
+    "n_s"
+   ],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.134 | chi 20": {
+   "n_s": 0.98071,
+   "OUT": [
+    "n_s"
+   ],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.134 | chi 22": {
+   "n_s": 0.98281,
+   "OUT": [
+    "n_s"
+   ],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.166 | chi 8": {
+   "n_s": 0.96901,
+   "OUT": [],
+   "EDGE": [
+    "n_s",
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.166 | chi 10": {
+   "n_s": 0.97086,
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.166 | chi 12": {
+   "n_s": 0.97274,
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.166 | chi 14": {
+   "n_s": 0.97467,
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.166 | chi 16": {
+   "n_s": 0.97664,
+   "OUT": [],
+   "EDGE": [
+    "n_s",
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.166 | chi 18": {
+   "n_s": 0.97865,
+   "OUT": [
+    "n_s"
+   ],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.166 | chi 20": {
+   "n_s": 0.98071,
+   "OUT": [
+    "n_s"
+   ],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "AdS 1.111e4 | dNeff 0.166 | chi 22": {
+   "n_s": 0.98281,
+   "OUT": [
+    "n_s"
+   ],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.134 | chi 8": {
+   "n_s": 0.96597,
+   "OUT": [
+    "n_s"
+   ],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.134 | chi 10": {
+   "n_s": 0.967,
+   "OUT": [
+    "n_s"
+   ],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.134 | chi 12": {
+   "n_s": 0.96804,
+   "OUT": [],
+   "EDGE": [
+    "n_s",
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.134 | chi 14": {
+   "n_s": 0.9691,
+   "OUT": [],
+   "EDGE": [
+    "n_s",
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.134 | chi 16": {
+   "n_s": 0.97017,
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.134 | chi 18": {
+   "n_s": 0.97125,
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.134 | chi 20": {
+   "n_s": 0.97234,
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.134 | chi 22": {
+   "n_s": 0.97344,
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp",
+    "DH"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.166 | chi 8": {
+   "n_s": 0.96597,
+   "OUT": [
+    "n_s"
+   ],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.166 | chi 10": {
+   "n_s": 0.967,
+   "OUT": [
+    "n_s"
+   ],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.166 | chi 12": {
+   "n_s": 0.96804,
+   "OUT": [],
+   "EDGE": [
+    "n_s",
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.166 | chi 14": {
+   "n_s": 0.9691,
+   "OUT": [],
+   "EDGE": [
+    "n_s",
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.166 | chi 16": {
+   "n_s": 0.97017,
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.166 | chi 18": {
+   "n_s": 0.97125,
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.166 | chi 20": {
+   "n_s": 0.97234,
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  },
+  "uplifted 1.92e4 | dNeff 0.166 | chi 22": {
+   "n_s": 0.97344,
+   "OUT": [],
+   "EDGE": [
+    "dNeff",
+    "theta12",
+    "Yp"
+   ]
+  }
+ },
+ "phase_C_zero_OUT": [
+  "AdS 1.111e4 | dNeff 0.134 | chi 8",
+  "AdS 1.111e4 | dNeff 0.134 | chi 10",
+  "AdS 1.111e4 | dNeff 0.134 | chi 12",
+  "AdS 1.111e4 | dNeff 0.134 | chi 14",
+  "AdS 1.111e4 | dNeff 0.134 | chi 16",
+  "AdS 1.111e4 | dNeff 0.166 | chi 8",
+  "AdS 1.111e4 | dNeff 0.166 | chi 10",
+  "AdS 1.111e4 | dNeff 0.166 | chi 12",
+  "AdS 1.111e4 | dNeff 0.166 | chi 14",
+  "AdS 1.111e4 | dNeff 0.166 | chi 16",
+  "uplifted 1.92e4 | dNeff 0.134 | chi 12",
+  "uplifted 1.92e4 | dNeff 0.134 | chi 14",
+  "uplifted 1.92e4 | dNeff 0.134 | chi 16",
+  "uplifted 1.92e4 | dNeff 0.134 | chi 18",
+  "uplifted 1.92e4 | dNeff 0.134 | chi 20",
+  "uplifted 1.92e4 | dNeff 0.134 | chi 22",
+  "uplifted 1.92e4 | dNeff 0.166 | chi 12",
+  "uplifted 1.92e4 | dNeff 0.166 | chi 14",
+  "uplifted 1.92e4 | dNeff 0.166 | chi 16",
+  "uplifted 1.92e4 | dNeff 0.166 | chi 18",
+  "uplifted 1.92e4 | dNeff 0.166 | chi 20",
+  "uplifted 1.92e4 | dNeff 0.166 | chi 22"
+ ],
+ "phase_C_blockers": [
+  "n_s"
+ ],
+ "phase_C_always_EDGE": [
+  "Yp",
+  "dNeff",
+  "theta12"
+ ],
+ "phase_D": {
+  "K dilaton": {
+   "written": "Eq(K_tau, -log(2*tau2))",
+   "scaling": {
+    "tau2": "1/log(2*tau2)"
+   },
+   "units": {
+    "ok": true,
+    "result": {}
+   },
+   "tokens": 8
+  },
+  "K volume": {
+   "written": "Eq(K_V, -2*log(Vol))",
+   "scaling": {
+    "Vol": "1/log(Vol)"
+   },
+   "units": {
+    "ok": true,
+    "result": {}
+   },
+   "tokens": 6
+  },
+  "f_vis": {
+   "written": "Eq(f_vis, T_vis + 9*tau2)",
+   "scaling": {
+    "T_vis": "T_vis/(T_vis + 9*tau2)",
+    "tau2": "9*tau2/(T_vis + 9*tau2)"
+   },
+   "units": {
+    "ok": true,
+    "result": {}
+   },
+   "tokens": 7
+  },
+  "f_hid": {
+   "written": "Eq(f_hid, T_hid + tau2)",
+   "scaling": {
+    "T_hid": "T_hid/(T_hid + tau2)",
+    "tau2": "tau2/(T_hid + tau2)"
+   },
+   "units": {
+    "ok": true,
+    "result": {}
+   },
+   "tokens": 5
+  },
+  "W exponent": {
+   "written": "Eq(X_W, 2*pi*T_hid/4)",
+   "scaling": {
+    "T_hid": 1.0
+   },
+   "units": {
+    "ok": true,
+    "result": {}
+   },
+   "tokens": 9
+  },
+  "tilt": {
+   "written": "Eq(C, chi/((4*Vol*(2*pi)**3)))",
+   "scaling": {
+    "Vol": -1.0,
+    "chi": 1.0
+   },
+   "units": {
+    "ok": true,
+    "result": {}
+   },
+   "tokens": 14
+  },
+  "plateau": {
+   "written": "Eq(P, 1 - 7.2983/(y**2))",
+   "scaling": {
+    "y": "14.5966/(y**2 - 7.2983)"
+   },
+   "units": {
+    "ok": true,
+    "result": {}
+   },
+   "tokens": 13
+  },
+  "V_hold exponent": {
+   "written": "Eq(X_h, pi*y)",
+   "scaling": {
+    "y": 1.0
+   },
+   "units": {
+    "ok": true,
+    "result": {}
+   },
+   "tokens": 5
+  },
+  "gravitino": {
+   "written": "Eq(m32, C_K*M_P*W0/Vol)",
+   "scaling": {
+    "C_K": 1.0,
+    "M_P": 1.0,
+    "Vol": -1.0,
+    "W0": 1.0
+   },
+   "units": {
+    "ok": true,
+    "result": {
+     "GeV": 1
+    }
+   },
+   "tokens": 9
+  },
+  "volume mode": {
+   "written": "Eq(m_vol, 0.348*m32/(sqrt(Vol)))",
+   "scaling": {
+    "Vol": -0.5,
+    "m32": 1.0
+   },
+   "units": {
+    "ok": true,
+    "result": {
+     "GeV": 1
+    }
+   },
+   "tokens": 10
+  },
+  "modulus ratio": {
+   "written": "Eq(mu, 0.348*m32/(H_INF*(sqrt(Vol))))",
+   "scaling": {
+    "H_INF": -1.0,
+    "Vol": -0.5,
+    "m32": 1.0
+   },
+   "units": {
+    "ok": true,
+    "result": {}
+   },
+   "tokens": 13
+  },
+  "modulus decay": {
+   "written": "Eq(Gphi, 2*mu**3*(H_INF/M_P)**2/((48*pi)))",
+   "scaling": {
+    "H_INF": 2.0,
+    "M_P": -2.0,
+    "mu": 3.0
+   },
+   "units": {
+    "ok": true,
+    "result": {}
+   },
+   "tokens": 19
+  },
+  "dNeff modulus": {
+   "written": "Eq(dN_mod, 1.65*r_mod*sqrt(Ginf/Gphi))",
+   "scaling": {
+    "Ginf": 0.5,
+    "Gphi": -0.5,
+    "r_mod": 1.0
+   },
+   "units": {
+    "ok": true,
+    "result": {}
+   },
+   "tokens": 12
+  }
+ },
+ "phase_D_hubs": [
+  [
+   "Vol",
+   [
+    "K volume",
+    "tilt",
+    "gravitino",
+    "volume mode",
+    "modulus ratio"
+   ]
+  ],
+  [
+   "tau2",
+   [
+    "K dilaton",
+    "f_vis",
+    "f_hid"
+   ]
+  ],
+  [
+   "T_hid",
+   [
+    "f_hid",
+    "W exponent"
+   ]
+  ],
+  [
+   "y",
+   [
+    "plateau",
+    "V_hold exponent"
+   ]
+  ],
+  [
+   "M_P",
+   [
+    "gravitino",
+    "modulus decay"
+   ]
+  ],
+  [
+   "m32",
+   [
+    "volume mode",
+    "modulus ratio"
+   ]
+  ],
+  [
+   "H_INF",
+   [
+    "modulus ratio",
+    "modulus decay"
+   ]
+  ]
+ ],
+ "phase_D_unit_clashes": []
+}

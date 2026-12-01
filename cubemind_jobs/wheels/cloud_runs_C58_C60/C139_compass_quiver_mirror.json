@@ -1,0 +1,132 @@
+{
+ "state": {
+  "W0": 20.66900572596758,
+  "g_s": 0.12082465578591517,
+  "thread_amp": 0.0001,
+  "p": 0.8579264788388095,
+  "dark_mismatch": 1.0,
+  "lamHD": 1e-06,
+  "theta2_D": 1e-20
+ },
+ "history": [
+  {
+   "cycle": 1,
+   "order": [
+    "W0",
+    "g_s",
+    "thread_amp",
+    "p",
+    "dark_mismatch",
+    "lamHD",
+    "theta2_D"
+   ],
+   "moved": [],
+   "walls": {
+    "W0": {
+     "band": [
+      9.207385749577949,
+      23.184128818004563
+     ],
+     "low": [
+      "U39:lvs_barrier"
+     ],
+     "high": [
+      "U60:moduli_last"
+     ],
+     "islands": null
+    },
+    "g_s": {
+     "band": [
+      0.10014929291589895,
+      0.14557264964781064
+     ],
+     "low": [
+      "U45:LVS_closure"
+     ],
+     "high": [
+      "U45:LVS_closure"
+     ],
+     "islands": null
+    },
+    "thread_amp": {
+     "band": [
+      1e-06,
+      0.09432062393220804
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U32:alpha_drift",
+      "U32:EP",
+      "U46:alpha_drift"
+     ],
+     "islands": null
+    },
+    "p": {
+     "band": [
+      0.8085425443880825,
+      0.8958589270131779
+     ],
+     "low": [
+      "U57:cores"
+     ],
+     "high": [
+      "U57:cores"
+     ],
+     "islands": [
+      [
+       0.8375,
+       0.875
+      ]
+     ]
+    },
+    "dark_mismatch": {
+     "band": [
+      0.0013298122072494993,
+      0.00998780522859631
+     ],
+     "low": [
+      "U57:cores"
+     ],
+     "high": [
+      "U57:cores"
+     ],
+     "islands": [
+      [
+       0.0015848931924611158,
+       0.007943282347242809
+      ]
+     ]
+    },
+    "lamHD": {
+     "band": [
+      1e-09,
+      0.000433335702790497
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U64:portal_higgs"
+     ],
+     "islands": null
+    },
+    "theta2_D": {
+     "band": [
+      1e-25,
+      3.9936724924536365e-20
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:lace_neutrino"
+     ],
+     "islands": null
+    }
+   },
+   "source": "lungs C168"
+  }
+ ]
+}

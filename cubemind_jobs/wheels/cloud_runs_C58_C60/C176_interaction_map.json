@@ -1,0 +1,44 @@
+{
+ "quiver_onehost": {
+  "knob_tauY": [
+   "alphaEM_inv_MZ"
+  ],
+  "W0": [
+   "alphaEM_inv_MZ",
+   "dnpD_MeV",
+   "m_pD_MeV"
+  ],
+  "g_s": [
+   "alphaEM_inv_MZ",
+   "dnpD_MeV",
+   "m_pD_MeV"
+  ],
+  "p": [
+   "alphaEM_inv_MZ",
+   "dnpD_MeV",
+   "m_pD_MeV"
+  ],
+  "dark_mismatch": [
+   "dnpD_MeV",
+   "m_pD_MeV"
+  ]
+ },
+ "quiver_mirror": {
+  "g_s": [
+   "dnpD_MeV",
+   "m_pD_MeV"
+  ],
+  "p": [
+   "dnpD_MeV",
+   "m_pD_MeV"
+  ],
+  "W0": [
+   "dnpD_MeV",
+   "m_pD_MeV"
+  ],
+  "dark_mismatch": [
+   "dnpD_MeV",
+   "m_pD_MeV"
+  ]
+ }
+}

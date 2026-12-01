@@ -1,0 +1,619 @@
+{
+ "validation": {
+  "quintic": {
+   "h11": 1,
+   "expected": 1,
+   "ok": true
+  },
+  "P11169[18]": {
+   "h11": 2,
+   "expected": 2,
+   "ok": true
+  },
+  "P11222[8]": {
+   "h11": 2,
+   "expected": 2,
+   "ok": true
+  },
+  "P11226[12]": {
+   "h11": 2,
+   "expected": 2,
+   "ok": true
+  },
+  "P1,1,2,8,12[24]": {
+   "h11": 3,
+   "expected": 3,
+   "ok": true
+  },
+  "P11114[8]": {
+   "h11": 1,
+   "expected": 1,
+   "ok": true
+  },
+  "59cd5a95d4a1": {
+   "h11": 25,
+   "expected": 25,
+   "ok": true
+  },
+  "e300b44ea36f": {
+   "h11": 21,
+   "expected": 21,
+   "ok": true
+  }
+ },
+ "59cd5a95d4a1": {
+  "polynomial": "x0^5\u00b7x1 + x1^12 + x2^3\u00b7x3 + x3^2\u00b7x4 + x4^10",
+  "weights": [
+   11,
+   5,
+   11,
+   27,
+   6
+  ],
+  "d": 60,
+  "divisors": [
+   {
+    "t": "1/27",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "11/27",
+     "5/27",
+     "11/27"
+    ]
+   },
+   {
+    "t": "1/11",
+    "fixed": [
+     0,
+     2
+    ],
+    "components": 1,
+    "over": "curve",
+    "transverse": [
+     "5/11",
+     "6/11"
+    ]
+   },
+   {
+    "t": "1/9",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "2/9",
+     "5/9",
+     "2/9"
+    ]
+   },
+   {
+    "t": "2/11",
+    "fixed": [
+     0,
+     2
+    ],
+    "components": 1,
+    "over": "curve",
+    "transverse": [
+     "10/11",
+     "1/11"
+    ]
+   },
+   {
+    "t": "5/27",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "1/27",
+     "25/27",
+     "1/27"
+    ]
+   },
+   {
+    "t": "2/9",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "4/9",
+     "1/9",
+     "4/9"
+    ]
+   },
+   {
+    "t": "3/11",
+    "fixed": [
+     0,
+     2
+    ],
+    "components": 1,
+    "over": "curve",
+    "transverse": [
+     "4/11",
+     "7/11"
+    ]
+   },
+   {
+    "t": "8/27",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "7/27",
+     "13/27",
+     "7/27"
+    ]
+   },
+   {
+    "t": "4/11",
+    "fixed": [
+     0,
+     2
+    ],
+    "components": 1,
+    "over": "curve",
+    "transverse": [
+     "9/11",
+     "2/11"
+    ]
+   },
+   {
+    "t": "10/27",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "2/27",
+     "23/27",
+     "2/27"
+    ]
+   },
+   {
+    "t": "11/27",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "13/27",
+     "1/27",
+     "13/27"
+    ]
+   },
+   {
+    "t": "5/11",
+    "fixed": [
+     0,
+     2
+    ],
+    "components": 1,
+    "over": "curve",
+    "transverse": [
+     "3/11",
+     "8/11"
+    ]
+   },
+   {
+    "t": "13/27",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "8/27",
+     "11/27",
+     "8/27"
+    ]
+   },
+   {
+    "t": "6/11",
+    "fixed": [
+     0,
+     2
+    ],
+    "components": 1,
+    "over": "curve",
+    "transverse": [
+     "8/11",
+     "3/11"
+    ]
+   },
+   {
+    "t": "5/9",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "1/9",
+     "7/9",
+     "1/9"
+    ]
+   },
+   {
+    "t": "7/11",
+    "fixed": [
+     0,
+     2
+    ],
+    "components": 1,
+    "over": "curve",
+    "transverse": [
+     "2/11",
+     "9/11"
+    ]
+   },
+   {
+    "t": "2/3",
+    "fixed": [
+     3,
+     4
+    ],
+    "components": 2,
+    "over": "points",
+    "transverse": [
+     "1/3",
+     "1/3",
+     "1/3"
+    ]
+   },
+   {
+    "t": "8/11",
+    "fixed": [
+     0,
+     2
+    ],
+    "components": 1,
+    "over": "curve",
+    "transverse": [
+     "7/11",
+     "4/11"
+    ]
+   },
+   {
+    "t": "20/27",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "4/27",
+     "19/27",
+     "4/27"
+    ]
+   },
+   {
+    "t": "9/11",
+    "fixed": [
+     0,
+     2
+    ],
+    "components": 1,
+    "over": "curve",
+    "transverse": [
+     "1/11",
+     "10/11"
+    ]
+   },
+   {
+    "t": "23/27",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "10/27",
+     "7/27",
+     "10/27"
+    ]
+   },
+   {
+    "t": "10/11",
+    "fixed": [
+     0,
+     2
+    ],
+    "components": 1,
+    "over": "curve",
+    "transverse": [
+     "6/11",
+     "5/11"
+    ]
+   },
+   {
+    "t": "25/27",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "5/27",
+     "17/27",
+     "5/27"
+    ]
+   }
+  ],
+  "sign_flips": [
+   {
+    "flips": [
+     2,
+     3
+    ],
+    "O7_candidates": [
+     "x2=0",
+     "x3=0"
+    ]
+   }
+  ],
+  "mirror": {
+   "dual_charges": [
+    "1/5",
+    "1/15",
+    "1/3",
+    "1/3",
+    "1/15"
+   ],
+   "sum_is_1": true,
+   "detA": 3600,
+   "GT_order": 60
+  }
+ },
+ "e300b44ea36f": {
+  "polynomial": "x0^5\u00b7x1 + x1^3 + x2^3\u00b7x3 + x3^6\u00b7x4 + x4^10",
+  "weights": [
+   8,
+   20,
+   17,
+   9,
+   6
+  ],
+  "d": 60,
+  "divisors": [
+   {
+    "t": "1/17",
+    "fixed": [
+     2
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "8/17",
+     "3/17",
+     "6/17"
+    ]
+   },
+   {
+    "t": "1/8",
+    "fixed": [
+     0
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "1/8",
+     "1/8",
+     "3/4"
+    ]
+   },
+   {
+    "t": "3/17",
+    "fixed": [
+     2
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "7/17",
+     "9/17",
+     "1/17"
+    ]
+   },
+   {
+    "t": "1/4",
+    "fixed": [
+     0,
+     1
+    ],
+    "components": 2,
+    "over": "points",
+    "transverse": [
+     "1/4",
+     "1/4",
+     "1/2"
+    ]
+   },
+   {
+    "t": "6/17",
+    "fixed": [
+     2
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "14/17",
+     "1/17",
+     "2/17"
+    ]
+   },
+   {
+    "t": "3/8",
+    "fixed": [
+     0
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "3/8",
+     "3/8",
+     "1/4"
+    ]
+   },
+   {
+    "t": "7/17",
+    "fixed": [
+     2
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "5/17",
+     "4/17",
+     "8/17"
+    ]
+   },
+   {
+    "t": "1/2",
+    "fixed": [
+     0,
+     1,
+     4
+    ],
+    "components": 1,
+    "over": "curve",
+    "transverse": [
+     "1/2",
+     "1/2"
+    ]
+   },
+   {
+    "t": "9/17",
+    "fixed": [
+     2
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "4/17",
+     "10/17",
+     "3/17"
+    ]
+   },
+   {
+    "t": "5/9",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "4/9",
+     "1/9",
+     "4/9"
+    ]
+   },
+   {
+    "t": "2/3",
+    "fixed": [
+     3,
+     4
+    ],
+    "components": 4,
+    "over": "points",
+    "transverse": [
+     "1/3",
+     "1/3",
+     "1/3"
+    ]
+   },
+   {
+    "t": "12/17",
+    "fixed": [
+     2
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "11/17",
+     "2/17",
+     "4/17"
+    ]
+   },
+   {
+    "t": "13/17",
+    "fixed": [
+     2
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "2/17",
+     "5/17",
+     "10/17"
+    ]
+   },
+   {
+    "t": "7/9",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "2/9",
+     "5/9",
+     "2/9"
+    ]
+   },
+   {
+    "t": "15/17",
+    "fixed": [
+     2
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "1/17",
+     "11/17",
+     "5/17"
+    ]
+   },
+   {
+    "t": "8/9",
+    "fixed": [
+     3
+    ],
+    "components": 1,
+    "over": "point",
+    "transverse": [
+     "1/9",
+     "7/9",
+     "1/9"
+    ]
+   }
+  ],
+  "sign_flips": [],
+  "mirror": {
+   "dual_charges": [
+    "1/5",
+    "4/15",
+    "1/3",
+    "1/9",
+    "4/45"
+   ],
+   "sum_is_1": true,
+   "detA": 2700,
+   "GT_order": 45
+  }
+ },
+ "V_pass": true
+}

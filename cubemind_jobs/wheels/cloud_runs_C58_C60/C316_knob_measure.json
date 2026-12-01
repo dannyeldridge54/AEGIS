@@ -1,0 +1,283 @@
+{
+ "knobs": 15,
+ "held_gaps": 22,
+ "rows": [
+  {
+   "knob": "eps_up",
+   "value": 0.0036814891416752865,
+   "window": [
+    0.003179994199846663,
+    0.0042620713902329
+   ],
+   "span": "x1.34",
+   "decades": 0.12719439207307398,
+   "gaps": [
+    "G10",
+    "G21",
+    "G28",
+    "G32",
+    "G41",
+    "G48",
+    "G49"
+   ],
+   "lights": [],
+   "sharp": "sharp target"
+  },
+  {
+   "knob": "pmns12",
+   "value": 0.3036,
+   "window": [
+    0.2451625,
+    0.36203749999999996
+   ],
+   "span": "x1.48",
+   "decades": 0.1692995159307135,
+   "gaps": [
+    "G10",
+    "G21",
+    "G28",
+    "G32",
+    "G41",
+    "G48",
+    "G49"
+   ],
+   "lights": [],
+   "sharp": "sharp target"
+  },
+  {
+   "knob": "q_up",
+   "value": 1.1125812756406805,
+   "window": [
+    1.0959954327662829,
+    1.103664776544934
+   ],
+   "span": "x1.01",
+   "decades": 0.0030284379065017835,
+   "gaps": [
+    "G10",
+    "G21",
+    "G28",
+    "G32",
+    "G41",
+    "G48",
+    "G49"
+   ],
+   "lights": [
+    "U56:np",
+    "U55:knob_up"
+   ],
+   "sharp": "sharp target"
+  },
+  {
+   "knob": "zGM",
+   "value": 6.419014837596078,
+   "window": [
+    5.071373094165804,
+    10.0
+   ],
+   "span": "x1.97",
+   "decades": 0.29487443781003914,
+   "gaps": [
+    "G16",
+    "G30",
+    "G54",
+    "G62"
+   ],
+   "lights": [
+    "U60:moduli_axionDR",
+    "U60:moduli_last"
+   ],
+   "sharp": "sharp target"
+  },
+  {
+   "knob": "w0",
+   "value": -0.7942708333333335,
+   "window": [
+    -0.8416666666666668,
+    -0.7333333333333334
+   ],
+   "span": "-0.842 .. -0.733",
+   "decades": null,
+   "gaps": [
+    "G16",
+    "G30",
+    "G62"
+   ],
+   "lights": [
+    "U50:sound",
+    "U51:growth",
+    "U62:desi_dark_energy"
+   ],
+   "sharp": "-"
+  },
+  {
+   "knob": "W0flux",
+   "value": 0.75,
+   "window": null,
+   "span": "no window measured",
+   "decades": null,
+   "gaps": [
+    "G13",
+    "G26"
+   ],
+   "lights": [],
+   "sharp": "-"
+  },
+  {
+   "knob": "Li7",
+   "value": 4.0,
+   "window": [
+    2.40771484375,
+    5.546875
+   ],
+   "span": "x2.3",
+   "decades": 0.3624433288438623,
+   "gaps": [
+    "G23",
+    "G58"
+   ],
+   "lights": [
+    "U44:BBN_elements_Li7H"
+   ],
+   "sharp": "loose"
+  },
+  {
+   "knob": "tauY",
+   "value": 83.06650133118379,
+   "window": [
+    80.78154725866925,
+    85.41608668758275
+   ],
+   "span": "x1.06",
+   "decades": 0.02422750325201409,
+   "gaps": [
+    "G31",
+    "G33"
+   ],
+   "lights": [
+    "U53:sin2w"
+   ],
+   "sharp": "sharp target"
+  },
+  {
+   "knob": "MN2",
+   "value": 20366072711625.59,
+   "window": [
+    18944678813752.06,
+    21894111891415.758
+   ],
+   "span": "x1.16",
+   "decades": 0.06284008655991156,
+   "gaps": [
+    "G09"
+   ],
+   "lights": [
+    "U42:nu_split"
+   ],
+   "sharp": "sharp target"
+  },
+  {
+   "knob": "MN3",
+   "value": 8705246869379.95,
+   "window": [
+    8080061410304.332,
+    8869926447437.068
+   ],
+   "span": "x1.1",
+   "decades": 0.04050535699946107,
+   "gaps": [
+    "G09"
+   ],
+   "lights": [
+    "U40:nu_osc_scale",
+    "U42:nu_split",
+    "U40:nu_inverse"
+   ],
+   "sharp": "sharp target"
+  },
+  {
+   "knob": "S8",
+   "value": 0.02671223143439172,
+   "window": [
+    0.022993164891338513,
+    0.031032844394261516
+   ],
+   "span": "x1.35",
+   "decades": 0.13022282997957582,
+   "gaps": [
+    "G22"
+   ],
+   "lights": [
+    "U48:lensing_S8_DES",
+    "U48:lensing_S8_Planck"
+   ],
+   "sharp": "sharp target"
+  },
+  {
+   "knob": "mgD",
+   "value": 1.846601445735982e-08,
+   "window": [
+    2.468676012002916e-15,
+    0.1
+   ],
+   "span": "x4.05e+13",
+   "decades": 13.607535902952653,
+   "gaps": [
+    "G39"
+   ],
+   "lights": [
+    "U57:cores"
+   ],
+   "sharp": "loose"
+  },
+  {
+   "knob": "OmegaL",
+   "value": 0.6847,
+   "window": [
+    0.6721999999999999,
+    0.6972
+   ],
+   "span": "x1.04",
+   "decades": 0.015858870304496973,
+   "gaps": [
+    "G45"
+   ],
+   "lights": [
+    "U44:dark_energy_Omega_Lambda"
+   ],
+   "sharp": "sharp target"
+  },
+  {
+   "knob": "zD",
+   "value": 0.009025688252390987,
+   "window": [
+    0.001,
+    0.08146304842934869
+   ],
+   "span": "x81.5",
+   "decades": 1.9109606577911422,
+   "gaps": [
+    "G54"
+   ],
+   "lights": [
+    "U60:moduli_last"
+   ],
+   "sharp": "loose"
+  },
+  {
+   "knob": "hid",
+   "value": 0.008875826620171837,
+   "window": [
+    0.001,
+    0.078780298191351
+   ],
+   "span": "x78.8",
+   "decades": 1.8964176203245218,
+   "gaps": [
+    "G61"
+   ],
+   "lights": [],
+   "sharp": "loose"
+  }
+ ]
+}

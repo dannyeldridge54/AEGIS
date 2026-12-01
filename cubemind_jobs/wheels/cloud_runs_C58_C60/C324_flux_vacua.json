@@ -1,0 +1,13 @@
+{
+ "model": {
+  "kappa_eff": 51264854.0,
+  "c2v": 7304.0,
+  "chi": -72
+ },
+ "monodromy_integer": true,
+ "tried": 29876,
+ "vacua": [],
+ "n_vacua": 0,
+ "n_weak": 0,
+ "band": []
+}

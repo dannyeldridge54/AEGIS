@@ -1,0 +1,128 @@
+{
+ "state": {
+  "g_s": 0.121,
+  "p": 0.735,
+  "thread_amp": 0.0001,
+  "W0": 10.0,
+  "dark_mismatch": 1.0,
+  "lamHD": 1e-06,
+  "theta2_D": 1e-20
+ },
+ "history": [
+  {
+   "cycle": 1,
+   "order": [
+    "g_s",
+    "p",
+    "thread_amp",
+    "W0",
+    "dark_mismatch",
+    "lamHD",
+    "theta2_D"
+   ],
+   "moved": [],
+   "walls": {
+    "g_s": {
+     "band": [
+      0.12006688592959408,
+      0.12006688592959408
+     ],
+     "low": [
+      "U39:lvs_barrier",
+      "U40:nu_osc_scale",
+      "U55:knob_up"
+     ],
+     "high": [
+      "U38:soft_scale",
+      "U40:nu_osc_scale",
+      "U55:knob_up"
+     ],
+     "islands": null
+    },
+    "p": {
+     "band": [
+      0.6937500000000001,
+      0.76875
+     ],
+     "low": [
+      "U38:soft_scale",
+      "U57:cores",
+      "U13:stability"
+     ],
+     "high": [
+      "U39:r_prediction"
+     ],
+     "islands": null
+    },
+    "thread_amp": {
+     "band": [
+      1e-06,
+      0.09443429482439007
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U32:alpha_drift",
+      "U32:EP",
+      "U46:alpha_drift"
+     ],
+     "islands": null
+    },
+    "W0": {
+     "band": [
+      9.094055313606686,
+      11.853271494904279
+     ],
+     "low": [
+      "U55:knob_up"
+     ],
+     "high": [
+      "U55:knob_up"
+     ],
+     "islands": null
+    },
+    "dark_mismatch": {
+     "band": [
+      2.7573120186203033e-05,
+      0.00020722529450609506
+     ],
+     "low": [
+      "U57:cores"
+     ],
+     "high": [
+      "U57:cores"
+     ],
+     "islands": null
+    },
+    "lamHD": {
+     "band": [
+      1e-09,
+      0.00010343422865212456
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U64:portal_higgs"
+     ],
+     "islands": null
+    },
+    "theta2_D": {
+     "band": [
+      1e-25,
+      3.977687911589291e-20
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:lace_neutrino"
+     ],
+     "islands": null
+    }
+   },
+   "source": "lungs C168"
+  }
+ ]
+}

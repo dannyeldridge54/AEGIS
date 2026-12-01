@@ -1,0 +1,240 @@
+{
+ "t": "2026-11-30 15:20",
+ "candidate": "quiver_onehost",
+ "windows": {
+  "knob_branch": {
+   "window": [
+    1e-05,
+    0.005623413251903493
+   ],
+   "flips": [
+    [
+     0.006494,
+     "U48:extra_radiation",
+     "IN",
+     "EDGE"
+    ],
+    [
+     0.011548,
+     "U48:extra_radiation",
+     "EDGE",
+     "OUT"
+    ]
+   ]
+  },
+  "knob_tauY": {
+   "window": [
+    79.43282347242815,
+    89.12509381337455
+   ],
+   "flips": [
+    [
+     10.592537,
+     "U53:hypercharge_D7",
+     "IN",
+     "EDGE"
+    ],
+    [
+     16.78804,
+     "U53:hypercharge_D7",
+     "EDGE",
+     "IN"
+    ],
+    [
+     23.713737,
+     "U53:hypercharge_D7",
+     "IN",
+     "EDGE"
+    ],
+    [
+     37.58374,
+     "U53:hypercharge_D7",
+     "EDGE",
+     "IN"
+    ],
+    [
+     53.088444,
+     "U53:hypercharge_D7",
+     "IN",
+     "EDGE"
+    ],
+    [
+     59.566214,
+     "U53:sin2w",
+     "OUT",
+     "EDGE"
+    ],
+    [
+     66.834392,
+     "U53:hypercharge_D7",
+     "EDGE",
+     "IN"
+    ],
+    [
+     74.989421,
+     "U53:sin2w",
+     "EDGE",
+     "IN"
+    ],
+    [
+     94.406088,
+     "U53:hypercharge_D7",
+     "IN",
+     "EDGE"
+    ],
+    [
+     94.406088,
+     "U53:sin2w",
+     "IN",
+     "EDGE"
+    ],
+    [
+     105.925373,
+     "U53:sin2w",
+     "EDGE",
+     "OUT"
+    ],
+    [
+     149.623566,
+     "U53:hypercharge_D7",
+     "EDGE",
+     "IN"
+    ],
+    [
+     237.137371,
+     "U53:hypercharge_D7",
+     "IN",
+     "EDGE"
+    ],
+    [
+     266.072506,
+     "U53:hypercharge_D7",
+     "EDGE",
+     "OUT"
+    ],
+    [
+     375.837404,
+     "U53:hypercharge_D7",
+     "OUT",
+     "EDGE"
+    ],
+    [
+     595.662144,
+     "U53:hypercharge_D7",
+     "EDGE",
+     "IN"
+    ],
+    [
+     944.060876,
+     "U53:hypercharge_D7",
+     "IN",
+     "EDGE"
+    ]
+   ]
+  },
+  "knob_MN3": {
+   "window": [
+    10000000000000.0,
+    10000000000000.0
+   ],
+   "flips": [
+    [
+     7079457843841.379,
+     "U40:nu_osc_scale",
+     "OUT",
+     "EDGE"
+    ],
+    [
+     8912509381337.455,
+     "U40:nu_inverse",
+     "EDGE",
+     "IN"
+    ],
+    [
+     11220184543019.637,
+     "U40:nu_inverse",
+     "IN",
+     "EDGE"
+    ],
+    [
+     11220184543019.637,
+     "U40:nu_osc_scale",
+     "EDGE",
+     "OUT"
+    ]
+   ]
+  },
+  "knob_cpAD": {
+   "window": [
+    0.04466835921509633,
+    1.0
+   ],
+   "flips": [
+    [
+     0.040973,
+     "U36:matter_asymmetry",
+     "EDGE",
+     "IN"
+    ]
+   ]
+  }
+ },
+ "all_knobs": {
+  "knobs": {
+   "knob_tauY": 82.5,
+   "knob_branch": 0.003,
+   "knob_MN3": 10000000000000.0,
+   "knob_cpAD": 0.5,
+   "knob_eps_up": 0.003681,
+   "knob_q_up": 1.1037,
+   "knob_eps_down": 0.01877,
+   "knob_q_down": 0.6497,
+   "knob_eps_lepton": 0.05887,
+   "knob_q_lepton": 0.7634
+  },
+  "counts": {
+   "IN": 88,
+   "EDGE": 11,
+   "OUT": 7
+  },
+  "moved": {
+   "U40:nu_inverse": [
+    "EDGE",
+    "IN"
+   ],
+   "U40:nu_osc_scale": [
+    "OUT",
+    "EDGE"
+   ],
+   "U53:hypercharge_D7": [
+    "OUT",
+    "IN"
+   ],
+   "U53:sin2w": [
+    "OUT",
+    "IN"
+   ],
+   "U55:knob_down": [
+    "EDGE",
+    "IN"
+   ],
+   "U55:knob_lepton": [
+    "EDGE",
+    "IN"
+   ],
+   "U55:knob_up": [
+    "EDGE",
+    "IN"
+   ]
+  },
+  "OUT": [
+   "U44:BBN_elements_Li7H",
+   "U48:lensing_S8_DES",
+   "U42:up_masses",
+   "U42:down_masses",
+   "U42:lepton_masses",
+   "U42:nu_split",
+   "U42:PMNS"
+  ]
+ }
+}

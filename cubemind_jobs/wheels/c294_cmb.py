@@ -38,14 +38,35 @@ LCDM = dict(mnu=0.06, nnu=3.044, w0=-1, wa=0)
 # ---- fast mode (Danny 11:06): the spectra scale exactly with the amplitude, so chi2 is a parabola in a = A_s/A_ref; it is minimised in closed form
 # from three likelihood calls on ONE CAMB run. tau sits at its prior centre (at high l only A_s e^{-2 tau} is seen; the low-l bins carry the rest).
 # Free: ombh2, omch2, H0 (+ n_s for LCDM). About 5x fewer CAMB calls. Verdicts stay with the locked slow run; fast mode is the board's cached check.
+_MEMO_F = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cloud_runs', 'cmb_memo.jsonl'); _MEMO = None
+def _memo():
+    """C344 speed: every (parameters -> profiled chi2) ever computed, shared by all fits and processes (append-only jsonl)"""
+    global _MEMO
+    if _MEMO is None:
+        _MEMO = {}
+        if os.path.exists(_MEMO_F):
+            for ln in open(_MEMO_F):
+                try: k, v, a = json.loads(ln); _MEMO[k] = (v, a)
+                except Exception: pass
+    return _MEMO
+def _mkey(p): return json.dumps({k: (float('%.10g' % v) if isinstance(v, float) else v) for k, v in sorted(p.items())})
 def chi2_profiled(p):
+    k = _mkey(p); m = _memo()
+    if k in m: return m[k]
+    v = _chi2_profiled(p)
+    if v[1] is not None:
+        m[k] = v
+        try: open(_MEMO_F, 'a').write(json.dumps([k, v[0], v[1]]) + '\n')
+        except OSError: pass
+    return v
+def _chi2_profiled(p):
     try: tt, te, ee = spectra(dict(p, As=2.1e-9, tau=TAU[0]))
     except Exception: return 1e9, None
     f = lambda a: -2*LIKE.loglike(a*tt[2:2509], a*te[2:2509], a*ee[2:2509], 2)
     c0, c1, c2 = f(0.95), f(1.0), f(1.05); A = (c0 - 2*c1 + c2)/(2*0.05**2); B = (c2 - c0)/(2*0.05)
     a = 1.0 - B/(2*A) if A > 0 else 1.0; return f(a), 2.1e-9*a
-def best_fast(fixed, free_ns=False, maxev=70):
-    x0 = [0.02237, 0.1200, 67.36] + ([0.9649] if free_ns else []); sc = np.array([0.00015, 0.0012, 0.6] + ([0.004] if free_ns else []))
+def best_fast(fixed, free_ns=False, maxev=70, start=None):   # C344 speed: start = a nearby fit's best (ombh2, omch2, H0)
+    x0 = (list(start) if start else [0.02237, 0.1200, 67.36]) + ([0.9649] if free_ns else []); sc = np.array([0.00015, 0.0012, 0.6] + ([0.004] if free_ns else []))
     def f(u):
         x = np.array(x0) + u*sc; p = dict(fixed, ombh2=x[0], omch2=x[1], H0=x[2])
         if free_ns: p['ns'] = x[3]
@@ -78,9 +99,12 @@ if __name__ == '__main__' and '--slow2' in sys.argv:
     json.dump(out, open(os.path.join(HERE, 'cloud_runs', 'C294_cmb_slow2.json'), 'w'), indent=1); print(json.dumps(out, indent=1)); sys.exit()
 
 if __name__ == '__main__' and '--fast' in sys.argv:
-    t = time.time(); inp = inputs_from_record(); ref = best_fast(LCDM, free_ns=True); ufe = best_fast(inp)
+    t = time.time(); inp = inputs_from_record(); fn_ = os.path.join(HERE, 'cloud_runs', 'C294_cmb_fast.json')
+    prev = json.load(open(fn_)) if os.path.exists(fn_) else {}
+    ref = prev['lcdm'] if prev.get('lcdm') and prev.get('lcdm_code') == 'v1' else best_fast(LCDM, free_ns=True)   # C344 speed: the LCDM reference does not depend on the UFE inputs - reuse it
+    ufe = best_fast(inp, start=[prev['ufe'][k] for k in ('ombh2', 'omch2', 'H0')] if prev.get('ufe') else None)   # C344 speed: warm start
     d = ufe['chi2'] - ref['chi2']
-    out = dict(mode='fast (amplitude profiled analytically, tau at prior centre)', key=key_of(inp), inputs=inp, lcdm=ref, ufe=ufe, dchi2=d,
+    out = dict(mode='fast (amplitude profiled analytically, tau at prior centre)', lcdm_code='v1', key=key_of(inp), inputs=inp, lcdm=ref, ufe=ufe, dchi2=d,
                light='IN' if d <= 4 else ('EDGE' if d <= 9 else 'OUT'), seconds=round(time.time() - t), generated=time.strftime('%Y-%m-%d %H:%M'))
     json.dump(out, open(os.path.join(HERE, 'cloud_runs', 'C294_cmb_fast.json'), 'w'), indent=1); print(json.dumps(out, indent=1)); sys.exit()
 

@@ -1,0 +1,115 @@
+{
+ "E1": {
+  "model": "P(9,2,5,4)[20]",
+  "chi_J": 11,
+  "jac_dims": [
+   1,
+   6,
+   1
+  ],
+  "chi_O": "11",
+  "singular_points": [
+   {
+    "stratum": [
+     0
+    ],
+    "order": 9,
+    "count": 1
+   },
+   {
+    "stratum": [
+     1,
+     3
+    ],
+    "order": 2,
+    "count": 5
+   }
+  ]
+ },
+ "E2": {
+  "Z18 x0 vertex": {
+   "mult": 1,
+   "phases": [
+    {
+     "O3": 0,
+     "fixed_curves": 0,
+     "fixed_rays": [
+      "x2",
+      "x3"
+     ],
+     "exc_curves_on": {
+      "x2": 8,
+      "x3": 8,
+      "x4": 1
+     },
+     "divisors": [
+      [
+       "rigid, not dP",
+       false
+      ],
+      [
+       "rigid, not dP",
+       false
+      ],
+      [
+       "rigid, not dP",
+       false
+      ],
+      [
+       "rigid, not dP",
+       false
+      ],
+      [
+       "rigid, not dP",
+       false
+      ],
+      [
+       "rigid, not dP",
+       false
+      ],
+      [
+       "rigid, not dP",
+       false
+      ],
+      [
+       "rigid, not dP",
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  "Z4 x1x4 line": {
+   "mult": 5,
+   "phases": [
+    {
+     "O3": 0,
+     "fixed_curves": 0,
+     "fixed_rays": [
+      "x2",
+      "x3"
+     ],
+     "exc_curves_on": {
+      "x0": 1,
+      "x2": 1,
+      "x3": 1
+     },
+     "divisors": [
+      [
+       "rigid, not dP",
+       false
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "E3": {
+  "even": 15,
+  "odd": 8,
+  "total": 23,
+  "h21": 23,
+  "h21_minus": 15,
+  "h21_plus": 8
+ }
+}

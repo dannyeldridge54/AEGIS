@@ -11,7 +11,6 @@ import json, math, os
 def pending(e):
     """C344 bug fix: lights whose background job has no result for this state yet (CMB cache keyed by inputs) are PENDING, not broken"""
     return {'U76:cmb_spectra'} if e['values'].get('cmb_stale') == 1.0 else set()
-_DIALS = {}
 STEPS = dict(place=True, twist=True, connect=True, contain=True)
 CAND, STATE = 'quiver_onehost_lbu', 'cloud_runs/C191_fitall_quiver_onehost_lbu.json'
 
@@ -20,23 +19,16 @@ def unit_of(C, light):
     for n in C.B.order:
         if n.startswith(p): return n
 
+RAILS = {}   # C344: rails the probes run under (an intake spec's rail, a master switch); empty = the board as it stands
 def evaluate(C, st, wires=None, glob=None, cand=CAND):
-    """wires: {(unit, input): factor} local; glob: {dial: factor} applied to the dial before the spin (every reader sees it)"""
-    wires, glob = dict(wires or {}), dict(glob or {})
-    dk = (cand, repr(sorted(st.items())))
-    if _DIALS.get('k') != dk: _DIALS.update(k=dk, v=C.dials(cand, st))   # C344: dials computed once per state, not per probe
-    d, F = dict(_DIALS['v'][0]), _DIALS['v'][1]
-    for k, f in glob.items():
-        if isinstance(d.get(k), (int, float)): d[k] = d[k]*f
-    by = {}
+    """wires: {(unit, input): factor} local; glob: {dial: factor} applied to the dial before the spin (every reader sees it). Runs through core.evaluate, so rails apply."""
+    wires, glob = dict(wires or {}), dict(glob or {}); by = {}
     for (u, i), f in wires.items(): by.setdefault(u, {})[i] = f
     def wrap(n, sc):
         fn = C.fns[n]; return lambda **kw: fn(**{k: (v*sc[k] if k in sc and isinstance(v, (int, float)) and not isinstance(v, bool) else v) for k, v in kw.items()})
-    C.override = {u.split()[0]: wrap(u, sc) for u, sc in by.items()}
-    C._uctx = {u.split()[0]: 'step:' + repr(sorted(sc.items())) for u, sc in by.items()}   # only wrapped units miss the memo; glob dials change inputs, so memo stays exact
-    try: done, recs, vals = C.spin(d)
-    finally: C.override = {}; C._uctx = {}
-    return C._finish(done, recs, vals, d, F)
+    C.wire = {u.split()[0]: wrap(u, sc) for u, sc in by.items()}; C._uctx = {u.split()[0]: 'step:' + repr(sorted(sc.items())) for u, sc in by.items()}; C.glob = glob
+    try: return C.evaluate(cand, st, rails=RAILS)
+    finally: C.wire = {}; C._uctx = {}; C.glob = {}
 
 def _m(e, l):
     r = e['residuals'].get(l, {}); m = r.get('margin')
@@ -58,7 +50,7 @@ def place(C, st, base, light, kmap=None):
     m0 = _m(base, light)
     for c in cands:
         ms = [_m(evaluate(C, *_apply(st, {c: s}, {})[:2]), light) for s in (math.log(4), -math.log(4))] if c[0] == 'wire' else \
-             [_m(C.evaluate(CAND, _apply(st, {c: s}, {})[0]), light) for s in (math.log(4), -math.log(4))]
+             [_m(evaluate(C, _apply(st, {c: s}, {})[0]), light) for s in (math.log(4), -math.log(4))]
         if any(abs(m - m0) > 1e-9 for m in ms): out.append(dict(knob=c, up=ms[0] - m0, down=ms[1] - m0))
     return out
 
@@ -113,7 +105,7 @@ def contain(C, st, base, light, x, steps=6):
 
 def run(lights=None, out='cloud_runs/C343_stepper.json', st=None, max_passes=3):
     from sieve import core as CO
-    C = CO.Core(); st = st or json.load(open(STATE))['state']; base = C.evaluate(CAND, st)
+    C = CO.Core(); st = st or json.load(open(STATE))['state']; base = evaluate(C, st)
     kmap = json.load(open('cloud_runs/C341_knobmap.json')) if os.path.exists('cloud_runs/C341_knobmap.json') else None
     lights = lights or [l for l in base['scored'] if base['lights'][l] != 'IN']; res = {}
     for p in range(max_passes):

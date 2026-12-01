@@ -1,0 +1,58 @@
+{
+ "L1": {
+  "real": 0.6274509803921569,
+  "ctrl_lo": 0.33959119496855344,
+  "ctrl_hi": 0.6944605943152451,
+  "ctrl_mean": 0.511347141925148,
+  "light": "IN"
+ },
+ "L2": {
+  "real": 0.09021333658417652,
+  "ctrl_lo": 0.05132318729637415,
+  "ctrl_hi": 0.24398533057011657,
+  "ctrl_mean": 0.11839852875160227,
+  "light": "IN",
+  "note": "KS distance from the model spacing; IN = spacing looks like the random model"
+ },
+ "L3": {
+  "real": 9.0,
+  "ctrl_lo": 3.0,
+  "ctrl_hi": 9.0,
+  "ctrl_mean": 6.0025,
+  "light": "IN",
+  "which": [
+   3,
+   5,
+   7,
+   13,
+   17,
+   19,
+   31,
+   61,
+   127
+  ]
+ },
+ "L4": {
+  "frac_4race_3_leads": 0.999839998399984,
+  "frac_3race_2_leads": 1.0,
+  "lead_at_1e9_mod4": 551,
+  "lead_at_1e9_mod3": 2106,
+  "note": "Chebyshev bias: a real, known pattern (explained by the zeros of L-functions, Rubinstein-Sarnak 1994)."
+ },
+ "L5": {
+  "spacing": {
+   "real": 0.1467907227615965,
+   "ctrl_lo": 0.09532454011241696,
+   "ctrl_hi": 0.4554654126213591,
+   "ctrl_mean": 0.19954609910801138,
+   "light": "IN"
+  },
+  "even_share": {
+   "real": 0.631578947368421,
+   "ctrl_lo": 0.21428571428571427,
+   "ctrl_hi": 0.7500595238095225,
+   "ctrl_mean": 0.4863128664344415,
+   "light": "IN"
+  }
+ }
+}

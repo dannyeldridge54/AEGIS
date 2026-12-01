@@ -1,0 +1,101 @@
+{
+ "U12": {
+  "unspun": {
+   "U12 Higgs Z": [
+    "Bmu",
+    "mHd2",
+    "mHu2"
+   ]
+  },
+  "ok": true
+ },
+ "U13": {
+  "bound_GeV": 72404603877005.1,
+  "band_1sigma": [
+   5115459724099.017,
+   1024820240082994.4
+  ],
+  "window": [
+   2720000000000.0,
+   993000000000000.0
+  ],
+  "window_below_bound": "2.7e+12..7.2e+13",
+  "label": "ESTIMATE",
+  "ok": true
+ },
+ "U15": {
+  "unspun": [
+   "rigid_divisor",
+   "O1_instanton",
+   "odd_flux",
+   "no_vectorlike_zero_modes"
+  ],
+  "ok": true
+ },
+ "U16": {
+  "eps": 0.18917150268775687,
+  "c1": 1.1893969059990024,
+  "c2": 1.1484984,
+  "c3": 0.5642820323534311,
+  "ok": true
+ },
+ "U18": {
+  "goalpost": "w0 > -1 and wa < 0 (thawing / decaying dark energy)",
+  "Lambda_light": "EDGE..OUT (3.1 sigma BAO+CMB; 2.8-4.2 sigma with SNe)",
+  "non_phantom_ok": "within 2 sigma (2506.21542)",
+  "ok": true
+ },
+ "U20": {
+  "Lambda5_0p1175_MeV": 219.94574615898551,
+  "Lambda5_0p1180_MeV": 226.23372382983135,
+  "ratio": 0.9722058340180285,
+  "m_p_model_MeV": 912.1935122957638,
+  "shift_pct": -2.7794165981971486,
+  "ok": true
+ },
+ "U21": {
+  "59cd5a95d4a1": {
+   "hodge": [
+    25,
+    19
+   ],
+   "chi": 12,
+   "P2": true,
+   "mirror": []
+  },
+  "e300b44ea36f": {
+   "hodge": [
+    21,
+    15
+   ],
+   "chi": 12,
+   "P2": true,
+   "mirror": [
+    [
+     "88a3129f98f3",
+     -12
+    ]
+   ]
+  },
+  "0e52f78c5ce6": {
+   "hodge": [
+    36,
+    27
+   ],
+   "chi": 18,
+   "P2": true,
+   "mirror": [
+    [
+     "63dba0b6e40c",
+     -18
+    ]
+   ]
+  },
+  "library": {
+   "distinct_hodge": 377,
+   "mirror_pairs": 147
+  },
+  "ok": true
+ },
+ "all_pass": true
+}

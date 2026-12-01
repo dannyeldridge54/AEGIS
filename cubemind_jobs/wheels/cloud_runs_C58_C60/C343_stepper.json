@@ -6,65 +6,6 @@
   "contain": true
  },
  "results": {
-  "U39:lvs_barrier": {
-   "placed": [
-    {
-     "knob": "('wire', 'U39 SUSY vs inflation scale', 'r_infl')",
-     "up": 0.6931471805599454,
-     "down": -0.6931471805599452
-    },
-    {
-     "knob": "('wire', 'U39 SUSY vs inflation scale', 'm32')",
-     "up": -2.0794415416798357,
-     "down": 2.079441541679836
-    }
-   ],
-   "twist": {
-    "x": {
-     "('wire', 'U39 SUSY vs inflation scale', 'r_infl')": -1.3862943611198906,
-     "('wire', 'U39 SUSY vs inflation scale', 'm32')": 2.772588722239781
-    },
-    "factors": {
-     "('wire', 'U39 SUSY vs inflation scale', 'r_infl')": 0.25,
-     "('wire', 'U39 SUSY vs inflation scale', 'm32')": 15.999999999999998
-    },
-    "margin": -2.9941621458451624,
-    "status": "IN",
-    "broke": [],
-    "closed": true
-   },
-   "connect": {
-    "('wire', 'U39 SUSY vs inflation scale', 'r_infl')": {
-     "global_source": "r_infl",
-     "target": "EDGE",
-     "broke": [
-      "U76:cmb_spectra"
-     ]
-    },
-    "('wire', 'U39 SUSY vs inflation scale', 'm32')": {
-     "global_source": "m32",
-     "target": "IN",
-     "broke": [
-      "U38:soft_scale",
-      "U60:moduli_last",
-      "U9w:window",
-      "U12h:higgs_tanb",
-      "U13:stability",
-      "U76:cmb_spectra"
-     ]
-    }
-   },
-   "contain": {
-    "('wire', 'U39 SUSY vs inflation scale', 'r_infl')": [
-     0.0625,
-     1.0
-    ],
-    "('wire', 'U39 SUSY vs inflation scale', 'm32')": [
-     4.0,
-     63.99999999999998
-    ]
-   }
-  },
   "U43:neutron_lifetime_beam": {
    "placed": [],
    "verdict": "nothing on the board moves this light (no wire, no knob)"
@@ -119,7 +60,9 @@
       "U58:drift",
       "U59:coupled",
       "U62:desi_dark_energy",
-      "U51:growth",
+      "U51:growth"
+     ],
+     "pending": [
       "U76:cmb_spectra"
      ]
     }
@@ -134,11 +77,11 @@
      1.0
     ],
     "('knob', 'knob_w0')": [
-     1.0,
-     1.0
+     0.8973545375015536,
+     1.0442737824274138
     ],
     "('knob', 'knob_wa')": [
-     1.0,
+     0.7711054127039705,
      1.0
     ]
    }

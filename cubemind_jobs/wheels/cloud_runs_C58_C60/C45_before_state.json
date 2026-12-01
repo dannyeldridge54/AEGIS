@@ -1,0 +1,350 @@
+{
+ "spin_seconds": 0.02032756805419922,
+ "memory": {
+  "hit": 26,
+  "miss": 2
+ },
+ "spun": 28,
+ "unspun": {},
+ "lights": {
+  "U1 knots/plateau": {},
+  "U3 tilt": {},
+  "U4 n_s, r, running": {
+   "alpha_s": "IN",
+   "n_s": "EDGE",
+   "r": "IN",
+   "running": "IN",
+   "dNeff": "EDGE",
+   "wino": "IN",
+   "gluino": "IN",
+   "proton": "IN",
+   "alpha_drift": "IN",
+   "sum_mnu": "IN",
+   "theta12": "EDGE",
+   "delta_CP": "IN",
+   "m_bb": "IN",
+   "Yp": "EDGE",
+   "DH": "EDGE"
+  },
+  "U5 volume mode": {},
+  "U5h hold strength": {},
+  "U6 hold alignment": {
+   "centring": "IN"
+  },
+  "U7 visible cycle": {},
+  "U8 two couplings": {},
+  "U9 gravitino": {},
+  "U9w window": {
+   "window": "IN"
+  },
+  "U10a modulus mass ratio": {},
+  "U10b modulus decay rate": {},
+  "U10c release residual": {},
+  "U10 \u0394N_eff (modulus)": {},
+  "U11 baryogenesis": {},
+  "U12 Higgs split": {},
+  "U13 Higgs vs stability": {
+   "stability": "IN"
+  },
+  "U13w0 wino (anomaly only)": {
+   "wino0": "OUT"
+  },
+  "U12t tan beta (RG)": {
+   "ewsb": "IN"
+  },
+  "U13s dilaton gaugino (1409.1931)": {},
+  "U13w wino": {
+   "wino": "OUT"
+  },
+  "U14 alpha_s threshold": {},
+  "U15 hidden condensate": {},
+  "U16 families": {
+   "pattern": "IN"
+  },
+  "U17 dark matter": {},
+  "U18 dark energy": {
+   "PantheonP": "OUT",
+   "Union3": "OUT"
+  },
+  "U19 BBN": {
+   "Yp19": "EDGE",
+   "DH19": "EDGE"
+  },
+  "U20 proton": {
+   "mp": "IN"
+  }
+ },
+ "edges": [
+  "U4 n_s, r, running:n_s",
+  "U4 n_s, r, running:dNeff",
+  "U4 n_s, r, running:theta12",
+  "U4 n_s, r, running:Yp",
+  "U4 n_s, r, running:DH",
+  "U19 BBN:Yp19",
+  "U19 BBN:DH19"
+ ],
+ "conflicts": [
+  "wino: 1.54e+10 GeV vs the 0.687 TeV target \u2014 string-consistent branch (S3 ultra-local dS2, natural omega') puts the wino with the scalars; a TeV wino needs |omega'_S| < 4.5e-08",
+  "U18: thread OUT for DESI+PantheonP (assumed rho)",
+  "U18: thread OUT for DESI+Union3 (assumed rho)",
+  "U12: equal hypercharge flux on the two curves; tree-level tan beta = 1, RG running gives tan beta = 1.16"
+ ],
+ "dials": {
+  "chi": {
+   "value": 12,
+   "source": "fold d2b32128761b, chi = +12 (C13-C16)"
+  },
+  "Vol": {
+   "value": 19200.0,
+   "source": "uplifted volume (D2616)"
+  },
+  "m32": {
+   "value": 100000000000000.0,
+   "source": "gravitino mass, inside the U9 window 2.72e12-9.93e14 (D2616)"
+  },
+  "dN_base": {
+   "value": 0.134,
+   "source": "heavy-modulus Delta N_eff (D2614)"
+  },
+  "delta": {
+   "value": 0.02,
+   "source": "release offset (D2621)"
+  },
+  "T_rh": {
+   "value": 500000000.0,
+   "source": "reheating (D2616 table)"
+  },
+  "tau_x": {
+   "value": 0.5,
+   "source": "knot rho"
+  },
+  "tau_y": {
+   "value": 0.8660254037844386,
+   "source": "knot rho"
+  },
+  "sigma_rt": {
+   "value": 0.001,
+   "source": "visible racetrack (D2602)"
+  },
+  "C_K": {
+   "value": 0.09566299821657265,
+   "source": "aegis_engine.constants"
+  },
+  "M_P": {
+   "value": 2.435e+18,
+   "source": "reduced Planck mass"
+  },
+  "n1": {
+   "value": 0.0,
+   "source": "X metric exponent (KL, 1112.4488)"
+  },
+  "n2": {
+   "value": -1.0,
+   "source": "X metric exponent (KL)"
+  },
+  "eps_centre": {
+   "value": 0.0,
+   "source": "KL centring offset; unknown (C5) - 0 = perfectly centred"
+  },
+  "seq_power": {
+   "value": 1.0,
+   "source": "soft mass = m3/2 x Vol^-p; p = 1 strong sequestering (0906.3297, C17)"
+  },
+  "m_t": {
+   "value": 172.52,
+   "source": "PDG 2025"
+  },
+  "m_h": {
+   "value": 125.2,
+   "source": "PDG"
+  },
+  "alpha_s_in": {
+   "value": 0.118,
+   "source": "PDG"
+  },
+  "NY_u": {
+   "value": 0.0,
+   "source": "hypercharge flux on the H_u curve; unknown (C22)"
+  },
+  "NY_d": {
+   "value": 0.0,
+   "source": "hypercharge flux on the H_d curve; unknown (C22)"
+  },
+  "w0_thread": {
+   "value": -0.789,
+   "source": "reverse thread (D1638)"
+  },
+  "wa_thread": {
+   "value": -0.355,
+   "source": "reverse thread (D1638)"
+  },
+  "rho_w": {
+   "value": -0.85,
+   "source": "assumed w0-wa correlation (C21)"
+  },
+  "alpha_G_inv": {
+   "value": 27.944,
+   "source": "v4/v6"
+  },
+  "wino_target_lo": {
+   "value": 670.0,
+   "source": "ATLAS 2603.08315 / v6 band"
+  },
+  "wino_target_hi": {
+   "value": 700.0,
+   "source": "v6 band"
+  },
+  "mu_ratio": {
+   "value": 1.0,
+   "source": "mu / M_S (C42 layer 2)"
+  },
+  "mu_sign": {
+   "value": -1.0,
+   "source": "sign of mu relative to the anomaly piece (C42)"
+  },
+  "cS": {
+   "value": 0.0,
+   "source": "dilaton F-term F^S in units of m3/2/Vol (C41; 0 = none)"
+  },
+  "c_tree": {
+   "value": 0.0,
+   "source": "tree dS-sequestered gaugino piece, units m3/2^2/M_P (1409.1931; 0 = off)"
+  },
+  "omega_p": {
+   "value": 1.0,
+   "source": "omega'_S = 3 - 2 omega_S, dilaton shift (1409.1931 Eq 3.13); natural O(1), unknown (C43)"
+  },
+  "a_s": {
+   "value": 6.283185307179586,
+   "source": "small-cycle exponent (E3 instanton; 2pi/N for SU(N))"
+  },
+  "phi_dil": {
+   "value": 1.0,
+   "source": "share of the visible gauge coupling from 9S in f_vis = T_vis + 9S (C43; 1 = dilaton-dominated)"
+  },
+  "yt_hi": {
+   "value": 0.55,
+   "source": "top Yukawa between M_S and M_X (leading log)"
+  },
+  "rigid_divisor": {
+   "value": 1.0,
+   "source": "C16/C20: rigid divisors off the O7 on d2b3"
+  },
+  "dP_available": {
+   "value": 1.0,
+   "source": "C20: one dP1 at the Z11 point (O7 x0=0)"
+  }
+ },
+ "key_outputs": {
+  "U1 knots/plateau": {
+   "E_32": 8.89274510039729,
+   "P": 7.298308147307765
+  },
+  "U3 tilt": {
+   "C": 6.299127818984276e-07
+  },
+  "U4 n_s, r, running": {
+   "alpha_s": 0.11750000000000001,
+   "n_s": 0.9680437218131616,
+   "r": 0.000409924286360296,
+   "running": -0.000853830531155404,
+   "dNeff": 0.134,
+   "wino": 0.687,
+   "gluino": 4.93,
+   "proton": 16.0,
+   "alpha_drift": 3.8e-10,
+   "sum_mnu": 0.05878431004734465,
+   "theta12": 0.3181694212622047,
+   "delta_CP": -86.0,
+   "m_bb": 3.7934989401444064
+  },
+  "U5 volume mode": {
+   "m_vol": 251147367097.48715
+  },
+  "U5h hold strength": {
+   "beta_eff": 4.0,
+   "held": 1.0,
+   "mT_over_H": 4.898979485566356
+  },
+  "U6 hold alignment": {
+   "eps_allowed": 0.07662347981149265
+  },
+  "U7 visible cycle": {
+   "rt_ratio": 1674.6459804180945
+  },
+  "U8 two couplings": {
+   "gs_fibre": 1.1547005383792517,
+   "gs_hold": 0.22028998321412094
+  },
+  "U9 gravitino": {
+   "W0": 8.242487078535296
+  },
+  "U9w window": {},
+  "U10a modulus mass ratio": {
+   "mu": 0.05065882893921945
+  },
+  "U10b modulus decay rate": {
+   "Gphi": 7.147486764767618e-18
+  },
+  "U10c release residual": {
+   "r_mod": 1.4691826726346087e-05
+  },
+  "U10 \u0394N_eff (modulus)": {
+   "dN_mod": 0.0024136434855720748
+  },
+  "U11 baryogenesis": {
+   "Br_min": 0.006647657711244905
+  },
+  "U12 Higgs split": {
+   "cos2b": 0.0,
+   "lambda_tree_over_g": 0.0
+  },
+  "U13 Higgs vs stability": {
+   "M_S": 5208333333.333334,
+   "log10_bound": 10.484601424235397
+  },
+  "U13w0 wino (anomaly only)": {
+   "m_wino": 13934960.966434805
+  },
+  "U12t tan beta (RG)": {
+   "tanb": 1.1618106022257402,
+   "mA": 9718388171.246017,
+   "mu_h": 5208333333.333334
+  },
+  "U13s dilaton gaugino (1409.1931)": {
+   "M_dil": 15364261404.36504,
+   "M12_S3": 15364261404.36504,
+   "omega_needed": 4.4714157219742495e-08
+  },
+  "U13w wino": {
+   "m_wino2": 15354079040.6504,
+   "A": 13934960.966434805,
+   "T": -24117324.681075003,
+   "D": 15364261404.36504,
+   "A_tree": 0.0
+  },
+  "U14 alpha_s threshold": {
+   "alpha_s": 0.11750000000000001
+  },
+  "U15 hidden condensate": {
+   "rigid_ok": 1.0,
+   "dP_ok": 1.0
+  },
+  "U16 families": {
+   "eps": 0.18917150268775687
+  },
+  "U17 dark matter": {
+   "nX_B": 0.39285714285714285
+  },
+  "U18 dark energy": {
+   "dchi2_PantheonP": 14.663018390291096,
+   "dchi2_Union3": 7.047035253449025
+  },
+  "U19 BBN": {
+   "dN_total": 0.13641364348557208
+  },
+  "U20 proton": {
+   "m_p": 916.0569919556523
+  }
+ }
+}

@@ -1,0 +1,323 @@
+{
+ "path": [
+  {
+   "stroke": "data end",
+   "x": [
+    -0.5586353432656262,
+    -1.2304516704411956,
+    0.1419389753844009,
+    0.646672727244855
+   ],
+   "chi2": 30.387423330647728
+  },
+  {
+   "stroke": "1 toward the thread (order ['w0', 'wa', 'om', 'h'])",
+   "x": [
+    -0.5622688983430779,
+    -1.2012937704525555,
+    0.14193897715517675,
+    0.6460000001603907
+   ],
+   "chi2": 30.50105590390959,
+   "walls": {
+    "w0": [
+     "CMB theta*",
+     "DESI LRG2 D_H",
+     "DESI LRG3+ELG1 D_M"
+    ],
+    "wa": [
+     "CMB theta*",
+     "DESI LRG3+ELG1 D_H",
+     "DESI LRG1 D_M"
+    ],
+    "om": [
+     "CMB theta*",
+     "DESI BGS D_V",
+     "chronometer z1.53"
+    ],
+    "h": [
+     "DESI LRG3+ELG1 D_M",
+     "DESI BGS D_V",
+     "DESI LRG2 D_M"
+    ]
+   }
+  },
+  {
+   "stroke": "1 back out to the data",
+   "x": [
+    -0.5502849280911349,
+    -1.2557286949612032,
+    0.1419842597418382,
+    0.6460000001603907
+   ],
+   "chi2": 30.388277866672347
+  },
+  {
+   "stroke": "2 toward the thread (order ['wa', 'w0', 'h', 'om'])",
+   "x": [
+    -0.557518597422083,
+    -1.2410913039069174,
+    0.14255447301000002,
+    0.646
+   ],
+   "chi2": 31.387422527729473,
+   "walls": {
+    "wa": [
+     "CMB theta*",
+     "DESI LRG3+ELG1 D_H",
+     "DESI LRG1 D_M"
+    ],
+    "w0": [
+     "CMB theta*",
+     "DESI LRG3+ELG1 D_M",
+     "DESI LRG2 D_H"
+    ],
+    "h": [
+     "DESI BGS D_V",
+     "DESI LRG1 D_M",
+     "DESI LRG1 D_H"
+    ],
+    "om": [
+     "CMB theta*",
+     "DESI BGS D_V",
+     "DESI LRG3+ELG1 D_M"
+    ]
+   }
+  },
+  {
+   "stroke": "2 back out to the data",
+   "x": [
+    -0.5502921588259697,
+    -1.2557011373878413,
+    0.14198430181613914,
+    0.646
+   ],
+   "chi2": 30.38827798549528
+  },
+  {
+   "stroke": "3 toward the thread (order ['om', 'h', 'w0', 'wa'])",
+   "x": [
+    -0.5573347249104117,
+    -1.2276794225296426,
+    0.14228541803323172,
+    0.646
+   ],
+   "chi2": 31.387396502448187,
+   "walls": {
+    "om": [
+     "CMB theta*",
+     "DESI BGS D_V",
+     "chronometer z1.53"
+    ],
+    "h": [
+     "DESI BGS D_V",
+     "DESI LRG1 D_M",
+     "DESI LRG1 D_H"
+    ],
+    "w0": [
+     "CMB theta*",
+     "DESI LRG3+ELG1 D_M",
+     "DESI LRG2 D_H"
+    ],
+    "wa": [
+     "CMB theta*",
+     "DESI LRG3+ELG1 D_H",
+     "DESI LRG1 D_M"
+    ]
+   }
+  },
+  {
+   "stroke": "3 back out to the data",
+   "x": [
+    -0.5503024294562693,
+    -1.2556404054871124,
+    0.14198397208803343,
+    0.646
+   ],
+   "chi2": 30.38827791846781
+  },
+  {
+   "stroke": "4 toward the thread (order ['h', 'om', 'wa', 'w0'])",
+   "x": [
+    -0.5573451478071394,
+    -1.2556404054871124,
+    0.1422850266632031,
+    0.646
+   ],
+   "chi2": 31.387407987909608,
+   "walls": {
+    "h": [
+     "DESI BGS D_V",
+     "DESI LRG1 D_M",
+     "DESI LRG1 D_H"
+    ],
+    "om": [
+     "CMB theta*",
+     "DESI BGS D_V",
+     "chronometer z1.53"
+    ],
+    "wa": [
+     "CMB theta*",
+     "DESI LRG3+ELG1 D_H",
+     "DESI LRG1 D_M"
+    ],
+    "w0": [
+     "CMB theta*",
+     "DESI LRG3+ELG1 D_M",
+     "DESI LRG2 D_H"
+    ]
+   }
+  },
+  {
+   "stroke": "4 back out to the data",
+   "x": [
+    -0.5502817890793954,
+    -1.2557457454579133,
+    0.14198436825849348,
+    0.646
+   ],
+   "chi2": 30.38827796356036
+  },
+  {
+   "stroke": "5 toward the thread (order ['w0', 'wa', 'om', 'h'])",
+   "x": [
+    -0.5539217787366609,
+    -1.226482005931506,
+    0.14198436971136633,
+    0.646
+   ],
+   "chi2": 31.387423236552994,
+   "walls": {
+    "w0": [
+     "CMB theta*",
+     "DESI LRG3+ELG1 D_M",
+     "DESI LRG2 D_H"
+    ],
+    "wa": [
+     "CMB theta*",
+     "DESI LRG3+ELG1 D_H",
+     "DESI LRG1 D_M"
+    ],
+    "om": [
+     "CMB theta*",
+     "DESI BGS D_V",
+     "chronometer z1.53"
+    ],
+    "h": [
+     "DESI BGS D_V",
+     "DESI LRG1 D_M",
+     "DESI LRG1 D_H"
+    ]
+   }
+  },
+  {
+   "stroke": "5 back out to the data",
+   "x": [
+    -0.5512484214815414,
+    -1.2508258991975802,
+    0.1419636425025889,
+    0.646
+   ],
+   "chi2": 30.38844684846731
+  },
+  {
+   "stroke": "6 toward the thread (order ['wa', 'w0', 'h', 'om'])",
+   "x": [
+    -0.5584706934299252,
+    -1.236240202385403,
+    0.14253376756192623,
+    0.646
+   ],
+   "chi2": 31.387422818926378,
+   "walls": {
+    "wa": [
+     "CMB theta*",
+     "DESI LRG3+ELG1 D_H",
+     "DESI LRG1 D_M"
+    ],
+    "w0": [
+     "CMB theta*",
+     "DESI LRG3+ELG1 D_M",
+     "DESI LRG2 D_H"
+    ],
+    "h": [
+     "DESI BGS D_V",
+     "DESI LRG1 D_M",
+     "DESI LRG1 D_H"
+    ],
+    "om": [
+     "CMB theta*",
+     "DESI BGS D_V",
+     "DESI LRG3+ELG1 D_M"
+    ]
+   }
+  },
+  {
+   "stroke": "6 back out to the data",
+   "x": [
+    -0.5502658082599805,
+    -1.2558123183204475,
+    0.14198441950353238,
+    0.646
+   ],
+   "chi2": 30.38827789239566
+  }
+ ],
+ "settled": {
+  "w0": -0.5502658082599805,
+  "wa": -1.2558123183204475,
+  "om": 0.14198441950353238,
+  "h": 0.646
+ },
+ "chi2": 30.38827789239566,
+ "bands": [
+  {
+   "band": "today",
+   "n": 1,
+   "mean": -0.9342105263157894,
+   "spread": 0.0,
+   "chi2": 0.8727493074792242,
+   "verdict": "consonant"
+  },
+  {
+   "band": "near (z 0.05-0.5)",
+   "n": 25,
+   "mean": 0.09368983266957315,
+   "spread": 0.4932126548941069,
+   "chi2": 6.300912692333652,
+   "verdict": "consonant"
+  },
+  {
+   "band": "middle (z 0.5-1)",
+   "n": 19,
+   "mean": 0.07042504696802157,
+   "spread": 0.7189145687344451,
+   "chi2": 9.914159043202545,
+   "verdict": "consonant"
+  },
+  {
+   "band": "far (z 1-2.5)",
+   "n": 14,
+   "mean": -0.2964156673716746,
+   "spread": 0.8467196771507635,
+   "chi2": 11.267150433527634,
+   "verdict": "consonant"
+  },
+  {
+   "band": "recombination",
+   "n": 1,
+   "mean": -0.0014587135563975413,
+   "spread": 0.0,
+   "chi2": 2.1278452396179627e-06,
+   "verdict": "consonant"
+  },
+  {
+   "band": "first minutes",
+   "n": 2,
+   "mean": 0.9853396369109805,
+   "spread": 0.21391106548241157,
+   "chi2": 2.033304288007367,
+   "verdict": "consonant"
+  }
+ ]
+}

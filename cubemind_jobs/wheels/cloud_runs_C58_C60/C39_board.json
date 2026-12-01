@@ -1,0 +1,30 @@
+{
+ "YM1 gauge invariance": [
+  "IN",
+  "diff 0.0e+00"
+ ],
+ "YM2 strong coupling": [
+  "IN",
+  "0.1232 vs 0.1237"
+ ],
+ "YM3 known plaquettes": [
+  "IN",
+  "2.3: 0.6024, 2.4: 0.6302, 2.5: 0.6526"
+ ],
+ "YM4 confinement (area law)": [
+  "IN",
+  "chi(2,2),chi(3,3): 2.3: 0.318\u00b10.001, 0.217\u00b10.002; 2.4: 0.251\u00b10.001, 0.145\u00b10.002"
+ ],
+ "YM5 deconfinement": [
+  "IN",
+  "|L| 2.1: 0.0317, 2.6: 0.3604 (x11.4)"
+ ],
+ "YM6 MASS GAP (0++ glueball)": [
+  "IN",
+  "a m(t=0->1) = 1.481\u00b10.027, a m(t=1->2) = 1.176\u00b10.110; m/sqrt(sigma) = 2.52 (lit ~3.7)"
+ ],
+ "YM7 asymptotic freedom": [
+  "IN",
+  "sigma ratio measured 1.50 vs 2-loop 1.65"
+ ]
+}

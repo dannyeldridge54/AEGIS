@@ -1,0 +1,139 @@
+{
+ "cand": "quiver_onehost_bu",
+ "rings": [
+  "R1 at the Big Bang (strings, inflation, unification)",
+  "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+  "R3 the particles (soft masses, Higgs, flavour)",
+  "R4 nucleons and nuclei (proton, neutron, BBN)",
+  "R5 atoms and the dark wall",
+  "R6 the sky today"
+ ],
+ "swings": [
+  {
+   "swing": 1,
+   "direction": "in (outer->inner)",
+   "moved": {
+    "lamHD": [
+     "R4 nucleons and nuclei (proton, neutron, BBN)",
+     [
+      0.0,
+      2e-05
+     ],
+     [
+      0.0,
+      0.01
+     ]
+    ],
+    "knob_mgD": [
+     "R4 nucleons and nuclei (proton, neutron, BBN)",
+     [
+      0.0,
+      0.1
+     ],
+     [
+      0.0,
+      1e-05
+     ]
+    ],
+    "W0": [
+     "R1 at the Big Bang (strings, inflation, unification)",
+     [
+      25.38593,
+      54.38143
+     ],
+     [
+      32.01852,
+      54.38143
+     ]
+    ],
+    "p": [
+     "R1 at the Big Bang (strings, inflation, unification)",
+     [
+      0.70282,
+      0.83263
+     ],
+     [
+      0.75962,
+      0.83263
+     ]
+    ],
+    "dark_mismatch": [
+     "R1 at the Big Bang (strings, inflation, unification)",
+     [
+      0.00067,
+      0.01948
+     ],
+     [
+      0.00067,
+      0.00451
+     ]
+    ]
+   },
+   "amplitude": 9.598053223849254,
+   "plateau": false
+  },
+  {
+   "swing": 2,
+   "direction": "out (inner->outer)",
+   "moved": {
+    "W0": [
+     "R1 at the Big Bang (strings, inflation, unification)",
+     [
+      32.01852,
+      54.38143
+     ],
+     [
+      27.27389,
+      45.32848
+     ]
+    ],
+    "dark_mismatch": [
+     "R1 at the Big Bang (strings, inflation, unification)",
+     [
+      0.00067,
+      0.00451
+     ],
+     [
+      0.00103,
+      0.00533
+     ]
+    ],
+    "knob_M1": [
+     "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+     [
+      1006768659.29272,
+      1566735643363.887
+     ],
+     [
+      1006768659.29272,
+      1406814849894.8816
+     ]
+    ],
+    "lamHD": [
+     "R4 nucleons and nuclei (proton, neutron, BBN)",
+     [
+      0.0,
+      0.01
+     ],
+     [
+      0.0,
+      0.0025
+     ]
+    ],
+    "knob_mgD": [
+     "R4 nucleons and nuclei (proton, neutron, BBN)",
+     [
+      0.0,
+      1e-05
+     ],
+     [
+      0.0,
+      0.1
+     ]
+    ]
+   },
+   "amplitude": 9.598053223849254,
+   "plateau": true
+  }
+ ]
+}

@@ -128,6 +128,32 @@ def T23():
     src = inspect.getsource(F); ok3 = src.count("in ('blowup', 'loopblowup') else 0.866*H") >= 2
     return ok1 and ok2 and ok3, dict(benchmark_r=r, pending=ok2, reheating_rule=ok3)
 
+def T24():
+    """teething of the code itself (C344 balance): every engine file compiles (catches an edit that cut a line in half)"""
+    import glob, os
+    H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); bad = []
+    for f in glob.glob(os.path.join(H, '*.py')) + glob.glob(os.path.join(H, 'sieve', '*.py')):
+        try: compile(open(f, encoding='utf-8', errors='replace').read(), f, 'exec')
+        except SyntaxError: bad.append(os.path.basename(f))
+    return not bad, dict(files_bad=bad)
+
+def T25():
+    """teething of the CMB memo (C344 speed): a memo hit returns exactly what a fresh likelihood call returns"""
+    import importlib, sys, os
+    H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, H); M = importlib.import_module('c294_cmb')
+    p = dict(H0=67.4, ombh2=0.02237, omch2=0.12, mnu=0.06, nnu=3.044, ns=0.965, r=0.0)
+    fresh = M._chi2_profiled(p); first = M.chi2_profiled(p); again = M.chi2_profiled(p)
+    return abs(fresh[0] - first[0]) < 1e-9 and first == again, dict(chi2=fresh[0], hit=first == again)
+
+def T26():
+    """teething of the whole front door (C344): an equation goes in (dry spec C286_reentry) and passes parse, control, one point, refit and the stepping stage"""
+    import json, os
+    from sieve import intake as I
+    H = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    rep = I.examine(json.load(open(os.path.join(H, 'sieve', 'specs', 'C286_reentry.json'))), cands=['quiver_onehost_lbu'], log=lambda *a: None)
+    st = {k: (v.get('PASS') if isinstance(v, dict) else v) for k, v in rep['stages'].items()}
+    return all(st.get(k) for k in ('F0', 'F1', 'F2', 'F3_F4', 'F5_step')), st
+
 def T12():
     """teething of the background jobs: a good CMB result passes its check, a broken one (NaN, wrong scale) is withheld"""
     from sieve import jobs as JB
@@ -147,7 +173,7 @@ def T12():
     return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld, killed_reruns=rerun)
 
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23] + ([T9] if '--prize' in sys.argv else []); res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26] + ([T9] if '--prize' in sys.argv else []); res = {}
     for t in tests:
         t0 = time.time()
         try: ok, info = t()

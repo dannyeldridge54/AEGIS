@@ -1,0 +1,48 @@
+{
+ "M1": {
+  "json_bytes": 13400,
+  "stored_bytes": 4391,
+  "ratio": 3.05,
+  "zero_bank_roundtrip": true
+ },
+ "M2": {
+  "terms": 78734,
+  "peak_naive_MB": 600.7,
+  "peak_stream_MB": 153.4,
+  "agree": true
+ },
+ "M3": {
+  "asked": 100000,
+  "held": 4096,
+  "maxsize": 4096
+ },
+ "E": {
+  "100": {
+   "prime_axes": 25,
+   "located": 0.8987341772151899,
+   "minima": 104,
+   "control_max": 0.7721518987341772,
+   "beats_all": true
+  },
+  "1000": {
+   "prime_axes": 168,
+   "located": 1.0,
+   "minima": 151,
+   "control_max": 0.7721518987341772,
+   "beats_all": true
+  },
+  "10000": {
+   "prime_axes": 1229,
+   "located": 1.0,
+   "minima": 219,
+   "control_max": 0.8354430379746836,
+   "beats_all": true
+  }
+ },
+ "store": {
+  "symbols": 6,
+  "raw_bytes": 4004772,
+  "stored_bytes": 291804,
+  "ratio": 13.72
+ }
+}

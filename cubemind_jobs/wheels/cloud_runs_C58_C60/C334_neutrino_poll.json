@@ -1,0 +1,298 @@
+{
+ "base": {
+  "U39:lvs_barrier": [
+   18.578681189283035,
+   1.8578681180744545,
+   null
+  ],
+  "U43:neutron_lifetime_beam": [
+   -2.6237838498455774,
+   0.27147031283229367,
+   -2.6237838498455774
+  ],
+  "U63:scalar_axion": [
+   2.5,
+   null,
+   null
+  ]
+ },
+ "poll": {
+  "knob_MN2": {
+   "0.95": {
+    "edge": {
+     "lvs_barrier": [
+      18.578681189283035,
+      1.8578681180744545,
+      null
+     ],
+     "neutron_lifetime_beam": [
+      -2.6237838498455774,
+      0.27147031283229367,
+      -2.6237838498455774
+     ],
+     "scalar_axion": [
+      2.5,
+      null,
+      null
+     ]
+    },
+    "others_changed": [
+     "U42:nu_split"
+    ]
+   },
+   "1.05": {
+    "edge": {
+     "lvs_barrier": [
+      18.578681189283035,
+      1.8578681180744545,
+      null
+     ],
+     "neutron_lifetime_beam": [
+      -2.6237838498455774,
+      0.27147031283229367,
+      -2.6237838498455774
+     ],
+     "scalar_axion": [
+      2.5,
+      null,
+      null
+     ]
+    },
+    "others_changed": []
+   }
+  },
+  "knob_MN3": {
+   "0.95": {
+    "edge": {
+     "lvs_barrier": [
+      18.578681189283035,
+      1.8578681180744545,
+      null
+     ],
+     "neutron_lifetime_beam": [
+      -2.6237838498455774,
+      0.27147031283229367,
+      -2.6237838498455774
+     ],
+     "scalar_axion": [
+      2.5,
+      null,
+      null
+     ]
+    },
+    "others_changed": [
+     "U40:nu_osc_scale",
+     "U76:cmb_spectra"
+    ]
+   },
+   "1.05": {
+    "edge": {
+     "lvs_barrier": [
+      18.578681189283035,
+      1.8578681180744545,
+      null
+     ],
+     "neutron_lifetime_beam": [
+      -2.6237838498455774,
+      0.27147031283229367,
+      -2.6237838498455774
+     ],
+     "scalar_axion": [
+      2.5,
+      null,
+      null
+     ]
+    },
+    "others_changed": [
+     "U42:nu_split",
+     "U76:cmb_spectra"
+    ]
+   }
+  },
+  "knob_nuCP": {
+   "0.95": {
+    "edge": {
+     "lvs_barrier": [
+      18.578681189283035,
+      1.8578681180744545,
+      null
+     ],
+     "neutron_lifetime_beam": [
+      -2.6237838498455774,
+      0.27147031283229367,
+      -2.6237838498455774
+     ],
+     "scalar_axion": [
+      2.5,
+      null,
+      null
+     ]
+    },
+    "others_changed": []
+   },
+   "1.05": {
+    "edge": {
+     "lvs_barrier": [
+      18.578681189283035,
+      1.8578681180744545,
+      null
+     ],
+     "neutron_lifetime_beam": [
+      -2.6237838498455774,
+      0.27147031283229367,
+      -2.6237838498455774
+     ],
+     "scalar_axion": [
+      2.5,
+      null,
+      null
+     ]
+    },
+    "others_changed": []
+   }
+  },
+  "knob_q_up": {
+   "0.95": {
+    "edge": {
+     "lvs_barrier": [
+      18.578681189283035,
+      1.8578681180744545,
+      null
+     ],
+     "neutron_lifetime_beam": [
+      -2.6237838498455774,
+      0.27147031283229367,
+      -2.6237838498455774
+     ],
+     "scalar_axion": [
+      2.5,
+      null,
+      null
+     ]
+    },
+    "others_changed": [
+     "U42:up_masses",
+     "U55:knob_up",
+     "U56:np"
+    ]
+   },
+   "1.05": {
+    "edge": {
+     "lvs_barrier": [
+      18.578681189283035,
+      1.8578681180744545,
+      null
+     ],
+     "neutron_lifetime_beam": [
+      -2.6237838498455774,
+      0.27147031283229367,
+      -2.6237838498455774
+     ],
+     "scalar_axion": [
+      2.5,
+      null,
+      null
+     ]
+    },
+    "others_changed": [
+     "U42:up_masses",
+     "U55:knob_up",
+     "U56:np"
+    ]
+   }
+  },
+  "knob_q_down": {
+   "0.95": {
+    "edge": {
+     "lvs_barrier": [
+      18.578681189283035,
+      1.8578681180744545,
+      null
+     ],
+     "neutron_lifetime_beam": [
+      -2.6237838498455774,
+      0.27147031283229367,
+      -2.6237838498455774
+     ],
+     "scalar_axion": [
+      2.5,
+      null,
+      null
+     ]
+    },
+    "others_changed": [
+     "U42:down_masses",
+     "U55:knob_down",
+     "U56:np"
+    ]
+   },
+   "1.05": {
+    "edge": {
+     "lvs_barrier": [
+      18.578681189283035,
+      1.8578681180744545,
+      null
+     ],
+     "neutron_lifetime_beam": [
+      -2.6237838498455774,
+      0.27147031283229367,
+      -2.6237838498455774
+     ],
+     "scalar_axion": [
+      2.5,
+      null,
+      null
+     ]
+    },
+    "others_changed": [
+     "U42:CKM",
+     "U42:down_masses",
+     "U55:knob_down",
+     "U56:np"
+    ]
+   }
+  },
+  "knob_kappa": {
+   "0.95": {
+    "edge": {
+     "lvs_barrier": [
+      18.578681189283035,
+      1.8578681180744545,
+      null
+     ],
+     "neutron_lifetime_beam": [
+      -2.6237838498455774,
+      0.27147031283229367,
+      -2.6237838498455774
+     ],
+     "scalar_axion": [
+      2.5,
+      null,
+      null
+     ]
+    },
+    "others_changed": []
+   },
+   "1.05": {
+    "edge": {
+     "lvs_barrier": [
+      18.578681189283035,
+      1.8578681180744545,
+      null
+     ],
+     "neutron_lifetime_beam": [
+      -2.6237838498455774,
+      0.27147031283229367,
+      -2.6237838498455774
+     ],
+     "scalar_axion": [
+      2.5,
+      null,
+      null
+     ]
+    },
+    "others_changed": []
+   }
+  }
+ }
+}

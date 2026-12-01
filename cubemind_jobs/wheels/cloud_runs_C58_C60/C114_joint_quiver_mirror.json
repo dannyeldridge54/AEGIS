@@ -1,0 +1,117 @@
+{
+ "candidate": "quiver_mirror",
+ "locked": {
+  "S": 184,
+  "counts": {
+   "IN": 81,
+   "EDGE": 18,
+   "OUT": 7
+  }
+ },
+ "best": {
+  "S": 184,
+  "counts": {
+   "IN": 81,
+   "EDGE": 18,
+   "OUT": 7
+  },
+  "master": {
+   "T_rh": 1000000.0,
+   "W0": 9.99999999999999,
+   "beta_dtheta": 0.0,
+   "dD_a": 100.0,
+   "dD_e": 99.9999999999999,
+   "dD_p": 1.0000000000000002,
+   "g_s": 0.12,
+   "lamHD": 0.001,
+   "mu_ratio": 1.0898,
+   "p": 1.0,
+   "r": 4.9999999999999996e-05,
+   "xi_D": 0.19999999999999993
+  },
+  "OUT": [
+   "U44:BBN_elements_Li7H",
+   "U48:lensing_S8_DES",
+   "U42:up_masses",
+   "U42:down_masses",
+   "U42:lepton_masses",
+   "U42:CKM",
+   "U42:PMNS"
+  ],
+  "EDGE": [
+   "U36:birefringence",
+   "U36:W0_explicit",
+   "U36:matter_asymmetry",
+   "U38:radiative_EWSB",
+   "U39:r_prediction",
+   "U43:neutron_lifetime_beam",
+   "U44:dark_energy_Omega_Lambda",
+   "U42:nu_split",
+   "U41:leptogenesis",
+   "U29:breaking_during_inflation",
+   "U4:running",
+   "U4:Yp",
+   "U24:Neff",
+   "U22:hidden_EFT",
+   "U18:PantheonP",
+   "U18:Union3",
+   "U18:DESY5",
+   "U19:Yp19"
+  ]
+ },
+ "k": 19,
+ "n": 106,
+ "AIC": 222,
+ "BIC": 272.6053427881293,
+ "leave_one_out": {
+  "T_rh": {
+   "dS": 0,
+   "flips": []
+  },
+  "W0": {
+   "dS": 0,
+   "flips": []
+  },
+  "beta_dtheta": {
+   "dS": 0,
+   "flips": []
+  },
+  "dD_a": {
+   "dS": 0,
+   "flips": []
+  },
+  "dD_e": {
+   "dS": 0,
+   "flips": []
+  },
+  "dD_p": {
+   "dS": 0,
+   "flips": []
+  },
+  "g_s": {
+   "dS": 0,
+   "flips": []
+  },
+  "lamHD": {
+   "dS": 0,
+   "flips": []
+  },
+  "mu_ratio": {
+   "dS": 0,
+   "flips": []
+  },
+  "p": {
+   "dS": 0,
+   "flips": []
+  },
+  "r": {
+   "dS": 0,
+   "flips": []
+  },
+  "xi_D": {
+   "dS": 0,
+   "flips": []
+  }
+ },
+ "nseeds": 90
+}

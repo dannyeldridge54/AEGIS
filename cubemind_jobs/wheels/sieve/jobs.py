@@ -40,7 +40,8 @@ JOBS = {   # cmb_slow tests the locked UFE constants, not the record: it keys on
     'explorer': dict(key=lambda: _h(_engine_code(), _state_key()),   # every engine file: a change anywhere (e.g. field.py) can move a light
                      cmd=[sys.executable, '-m', 'sieve.explorer'], out='cloud_runs/explorer/data.json', check=_check_explorer),
     'cmb': dict(key=lambda: _h(_code('c294_cmb.py'), _cmb_inputs_key()), cmd=[sys.executable, 'c294_cmb.py', '--fast'], out='cloud_runs/C294_cmb_fast.json', check=_check_cmb),
-    'cmb_slow': dict(key=lambda: _h(_code('c294_cmb.py')), cmd=[sys.executable, 'c294_cmb.py', '--slow2'], out='cloud_runs/C294_cmb_slow2.json', check=lambda o: _check_cmb(dict(o, key='k'))),
+    # C344 balance: cmb_slow is keyed on the slow path's own code, so a fast-path edit does not restart a long run
+    'cmb_slow': dict(key=lambda: _h(_src('c294_cmb.py', ('def spectra', 'def chi2(', 'def best(', 'def best2', "'--slow2'"))), cmd=[sys.executable, 'c294_cmb.py', '--slow2'], out='cloud_runs/C294_cmb_slow2.json', check=lambda o: _check_cmb(dict(o, key='k'))),
     'mcmc': dict(key=lambda: _h(_code('c296_mcmc.py'), _state_key()), cmd=[sys.executable, 'c296_mcmc.py', '300'], out='cloud_runs/C296_mcmc.json', check=_check_mcmc),
 }
 
@@ -67,9 +68,23 @@ def validate(S):
         s.update(checked=s.get('key'), ok=ok, pid=None); rep[n] = 'PASS' if ok else 'FAIL (output withheld)'
     return rep
 
+def _src(fn, starts):
+    """hash of only the named top-level blocks of a script (a block runs to the next top-level line)"""
+    try: L = open(os.path.join(HERE, fn)).read().split('\n')
+    except OSError: return 'missing'
+    keep, on = [], False
+    for x in L:
+        if x and not x[0].isspace(): on = any(x.startswith(s_) or s_ in x for s_ in starts)
+        if on: keep.append(x)
+    return hashlib.sha1('\n'.join(keep).encode()).hexdigest()[:12]
+
+PRIORITY = ('cmb', 'explorer', 'mcmc', 'cmb_slow')   # C344 balance: the record's own light first, the long robustness run last
+def _busy(S): return sum(1 for n in JOBS if S.get(n, {}).get('pid') and _alive(S[n]['pid']))
 def kick(names=None):
     S = _load(); started = {}; S['_validated'] = validate(S)
-    for n, j in JOBS.items():
+    cap = max(1, (os.cpu_count() or 2) - 0)   # C344 balance: never more heavy jobs than cores (2 here); the rest wait for the next tick
+    for n in PRIORITY:
+        j = JOBS[n]
         if names and n not in names: continue
         k = j['key'](); s = S.get(n, {})
         if s.get('pid') and _alive(s['pid']):
@@ -78,6 +93,7 @@ def kick(names=None):
             except Exception: pass
         o_ = os.path.join(HERE, j['out'])
         if s.get('key') == k and os.path.exists(o_) and os.path.getmtime(o_) >= s.get('t0', 0) - 1: started[n] = False; continue   # current only if this key's run wrote the output (a killed run's old file is not current)
+        if _busy(S) >= cap: started[n] = 'queued'; continue
         env = dict(os.environ, OMP_NUM_THREADS='1', WHEEL_NORECORD='1')
         logf = open(os.path.join(HERE, 'cloud_runs', f'job_{n}.log'), 'w')
         p = subprocess.Popen(['nice', '-n', '10'] + j['cmd'], cwd=HERE, stdout=logf, stderr=subprocess.STDOUT, env=env, start_new_session=True)

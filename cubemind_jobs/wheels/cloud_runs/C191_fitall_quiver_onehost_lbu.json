@@ -102,7 +102,11 @@
   "C323 (2026-12-01): eps_up, eps_down -> one quiver flat-direction coupling knob_kappa (orders 4 up, 5 down; post-hoc postulate)",
   "C328 (2026-12-01): knob_mgD -> dark plasma frequency at dark recombination (postulate; 26 -> 25 knobs)",
   "C331 (2026-12-01): knob_hid -> hidden condensate at sqrt(m_soft M_s) (locked balance point; 25 -> 24 knobs)",
-  "C335 (2026-12-01): knob_pmns23, knob_nuCP -> mu-tau mirror (sin^2 th23 = 1/2, delta = 270; locked; 24 -> 22 knobs)"
+  "C335 (2026-12-01): knob_pmns23, knob_nuCP -> mu-tau mirror (sin^2 th23 = 1/2, delta = 270; locked; 24 -> 22 knobs)",
+  {
+   "when": "2026-12-01 17:07",
+   "what": "C344: loop_selfconsistent = 1 (r from host V0; dP3 cycle, a = 2pi postulated)"
+  }
  ],
  "final_not_in": {
   "U36:O3_poles": "EDGE",
@@ -168,6 +172,7 @@
   "knob_kappa": 0.08796962701756435,
   "dark_photon_plasma": 1.0,
   "hid_balance": 1.0,
-  "mu_tau_mirror": 1.0
+  "mu_tau_mirror": 1.0,
+  "loop_selfconsistent": 1.0
  }
 }

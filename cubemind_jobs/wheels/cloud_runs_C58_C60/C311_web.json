@@ -1,0 +1,488 @@
+{
+ "rows": [
+  {
+   "wall": "flavour",
+   "knob": "knob_q_up",
+   "light": "U56:np",
+   "sensitivity": 1406.3723896322674,
+   "force": "strong + electric (neutron-proton split)",
+   "sense": "touch: matter is stable only because of this split"
+  },
+  {
+   "wall": "flavour",
+   "knob": "knob_q_up",
+   "light": "U55:knob_up",
+   "sensitivity": 3.2809840502009867e-05,
+   "force": "weak + Higgs",
+   "sense": "chemistry"
+  },
+  {
+   "wall": "flavour",
+   "knob": "knob_q_down",
+   "light": "U56:np",
+   "sensitivity": -1871.538763725033,
+   "force": "strong + electric (neutron-proton split)",
+   "sense": "touch: matter is stable only because of this split"
+  },
+  {
+   "wall": "flavour",
+   "knob": "knob_ckmd",
+   "light": "U42:CKM",
+   "sensitivity": -0.1712102260576453,
+   "force": "weak + Higgs (masses, mixing)",
+   "sense": "taste/smell/touch via m_e: the electron mass sets every chemical bond"
+  },
+  {
+   "wall": "flavour",
+   "knob": "knob_nuCP",
+   "light": "U42:nu_CP",
+   "sensitivity": 0.11920531555609237,
+   "force": "weak + Higgs (masses, mixing)",
+   "sense": "taste/smell/touch via m_e: the electron mass sets every chemical bond"
+  },
+  {
+   "wall": "flavour",
+   "knob": "knob_MN2",
+   "light": "U42:nu_split",
+   "sensitivity": -0.7748654676864493,
+   "force": "weak + Higgs (masses, mixing)",
+   "sense": "taste/smell/touch via m_e: the electron mass sets every chemical bond"
+  },
+  {
+   "wall": "flavour",
+   "knob": "knob_MN3",
+   "light": "U40:nu_osc_scale",
+   "sensitivity": -1220.496198134501,
+   "force": "weak (neutrinos)",
+   "sense": "none directly - detectors turn neutrinos into light"
+  },
+  {
+   "wall": "flavour",
+   "knob": "knob_MN3",
+   "light": "U42:nu_split",
+   "sensitivity": 3.9097739804757703,
+   "force": "weak + Higgs (masses, mixing)",
+   "sense": "taste/smell/touch via m_e: the electron mass sets every chemical bond"
+  },
+  {
+   "wall": "flavour",
+   "knob": "knob_MN3",
+   "light": "U40:nu_inverse",
+   "sensitivity": 0.7753510487815998,
+   "force": "weak (neutrinos)",
+   "sense": "none directly - detectors turn neutrinos into light"
+  },
+  {
+   "wall": "moduli / couplings",
+   "knob": "knob_tauY",
+   "light": "U53:sin2w",
+   "sensitivity": 2.160297719963436e-06,
+   "force": "electroweak unification (electric + magnetic + weak)",
+   "sense": "sight: alpha sets every colour (Ry = alpha^2 m_e c^2 / 2)"
+  },
+  {
+   "wall": "moduli / couplings",
+   "knob": "knob_zGM",
+   "light": "U60:moduli_axionDR",
+   "sensitivity": -3.4745645470124455,
+   "force": "gravity + dark radiation",
+   "sense": "heat: the extra radiation shifts the expansion"
+  },
+  {
+   "wall": "moduli / couplings",
+   "knob": "knob_zGM",
+   "light": "U60:moduli_last",
+   "sensitivity": 0.012801327680527613,
+   "force": "gravity + dark radiation",
+   "sense": "heat: the extra radiation shifts the expansion"
+  },
+  {
+   "wall": "moduli / couplings",
+   "knob": "knob_zD",
+   "light": "U60:moduli_last",
+   "sensitivity": 2.0538214355126147e-06,
+   "force": "gravity + dark radiation",
+   "sense": "heat: the extra radiation shifts the expansion"
+  },
+  {
+   "wall": "moduli / couplings",
+   "knob": "knob_mgD",
+   "light": "U57:cores",
+   "sensitivity": 0.00012725205720213973,
+   "force": "dark electric + dark magnetic (dark photon)",
+   "sense": "dark touch: dark atoms pushing on each other"
+  },
+  {
+   "wall": "dark energy",
+   "knob": "knob_w0",
+   "light": "U50:sound",
+   "sensitivity": -0.22235351365652273,
+   "force": "sound in the early plasma (photon pressure vs gravity)",
+   "sense": "hearing: the universe's sound ruler"
+  },
+  {
+   "wall": "dark energy",
+   "knob": "knob_w0",
+   "light": "U51:growth",
+   "sensitivity": -0.15624634712291194,
+   "force": "gravity (growth)",
+   "sense": "sight: clustering"
+  },
+  {
+   "wall": "dark energy",
+   "knob": "knob_w0",
+   "light": "U62:desi_dark_energy",
+   "sensitivity": -0.0851173579515505,
+   "force": "gravity + light (supernova standard candles)",
+   "sense": "sight: brightness"
+  },
+  {
+   "wall": "dark energy",
+   "knob": "knob_w0",
+   "light": "U49:chronometers",
+   "sensitivity": -2.5337004880469098e-05,
+   "force": "gravity + light (stellar ages)",
+   "sense": "time read from starlight"
+  },
+  {
+   "wall": "dark energy",
+   "knob": "knob_w0",
+   "light": "U59:coupled",
+   "sensitivity": 1.2974561921606436e-06,
+   "force": "dark radiation",
+   "sense": "heat"
+  },
+  {
+   "wall": "dark energy",
+   "knob": "knob_wa",
+   "light": "U50:sound",
+   "sensitivity": -0.20693452138547952,
+   "force": "sound in the early plasma (photon pressure vs gravity)",
+   "sense": "hearing: the universe's sound ruler"
+  },
+  {
+   "wall": "dark energy",
+   "knob": "knob_wa",
+   "light": "U51:growth",
+   "sensitivity": -0.11168492862647522,
+   "force": "gravity (growth)",
+   "sense": "sight: clustering"
+  },
+  {
+   "wall": "dark energy",
+   "knob": "knob_wa",
+   "light": "U62:desi_dark_energy",
+   "sensitivity": 0.022068742380720444,
+   "force": "gravity + light (supernova standard candles)",
+   "sense": "sight: brightness"
+  },
+  {
+   "wall": "dark energy",
+   "knob": "knob_wa",
+   "light": "U49:chronometers",
+   "sensitivity": -4.0224204508447774e-05,
+   "force": "gravity + light (stellar ages)",
+   "sense": "time read from starlight"
+  },
+  {
+   "wall": "dark energy",
+   "knob": "knob_OmegaL",
+   "light": "U44:dark_energy_Omega_Lambda",
+   "sensitivity": 54.794520547946725,
+   "force": "strong + electric (nuclei) / gravity (Lambda)",
+   "sense": "sight: element lines in old stars"
+  },
+  {
+   "wall": "data tensions",
+   "knob": "knob_S8",
+   "light": "U48:lensing_S8_DES",
+   "sensitivity": -10.563735440986312,
+   "force": "gravity bending light (lensing)",
+   "sense": "sight: distorted galaxy shapes"
+  },
+  {
+   "wall": "data tensions",
+   "knob": "knob_S8",
+   "light": "U48:lensing_S8_Planck",
+   "sensitivity": -9.751140407064254,
+   "force": "gravity bending light (lensing)",
+   "sense": "sight: distorted galaxy shapes"
+  },
+  {
+   "wall": "data tensions",
+   "knob": "knob_Li7",
+   "light": "U44:BBN_elements_Li7H",
+   "sensitivity": -9.943425983152556,
+   "force": "strong + electric (nuclei) / gravity (Lambda)",
+   "sense": "sight: element lines in old stars"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "W0",
+   "light": "U40:nu_osc_scale",
+   "sensitivity": -129.44013551696142,
+   "force": "weak (neutrinos)",
+   "sense": "none directly - detectors turn neutrinos into light"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "W0",
+   "light": "U56:np",
+   "sensitivity": -79.65910030385565,
+   "force": "strong + electric (neutron-proton split)",
+   "sense": "touch: matter is stable only because of this split"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "W0",
+   "light": "U53:a2_a3_meet",
+   "sensitivity": 3.0667099197149965,
+   "force": "electroweak unification (electric + magnetic + weak)",
+   "sense": "sight: alpha sets every colour (Ry = alpha^2 m_e c^2 / 2)"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "W0",
+   "light": "U40:nu_inverse",
+   "sensitivity": 0.09192421833855327,
+   "force": "weak (neutrinos)",
+   "sense": "none directly - detectors turn neutrinos into light"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "W0",
+   "light": "U69:indirect_detection",
+   "sensitivity": 0.022699449608432305,
+   "force": "radiation (gamma rays from dark baryons)",
+   "sense": "sight (gamma)"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "W0",
+   "light": "U60:moduli_last",
+   "sensitivity": -0.02219637376733232,
+   "force": "gravity + dark radiation",
+   "sense": "heat: the extra radiation shifts the expansion"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "W0",
+   "light": "U57:cores",
+   "sensitivity": -0.0028379523661048837,
+   "force": "dark electric + dark magnetic (dark photon)",
+   "sense": "dark touch: dark atoms pushing on each other"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "W0",
+   "light": "U48:lensing_S8_DES",
+   "sensitivity": -6.474654146160214e-05,
+   "force": "gravity bending light (lensing)",
+   "sense": "sight: distorted galaxy shapes"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "W0",
+   "light": "U48:lensing_S8_Planck",
+   "sensitivity": -5.976603834056954e-05,
+   "force": "gravity bending light (lensing)",
+   "sense": "sight: distorted galaxy shapes"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "g_s",
+   "light": "U40:nu_osc_scale",
+   "sensitivity": 2767.0903800924093,
+   "force": "weak (neutrinos)",
+   "sense": "none directly - detectors turn neutrinos into light"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "g_s",
+   "light": "U56:np",
+   "sensitivity": 498.94237284692935,
+   "force": "strong + electric (neutron-proton split)",
+   "sense": "touch: matter is stable only because of this split"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "g_s",
+   "light": "U53:a2_a3_meet",
+   "sensitivity": -19.094327703260426,
+   "force": "electroweak unification (electric + magnetic + weak)",
+   "sense": "sight: alpha sets every colour (Ry = alpha^2 m_e c^2 / 2)"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "g_s",
+   "light": "U4:n_s",
+   "sensitivity": 3.6029030358770666,
+   "force": "gravity (inflation)",
+   "sense": "sight: the CMB sky"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "g_s",
+   "light": "U40:nu_inverse",
+   "sensitivity": -1.9094856314495952,
+   "force": "weak (neutrinos)",
+   "sense": "none directly - detectors turn neutrinos into light"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "g_s",
+   "light": "U60:moduli_last",
+   "sensitivity": 0.5121629617474163,
+   "force": "gravity + dark radiation",
+   "sense": "heat: the extra radiation shifts the expansion"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "g_s",
+   "light": "U57:cores",
+   "sensitivity": 0.1266191532836896,
+   "force": "dark electric + dark magnetic (dark photon)",
+   "sense": "dark touch: dark atoms pushing on each other"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "g_s",
+   "light": "U4:running",
+   "sensitivity": 0.04781045280188852,
+   "force": "gravity (inflation)",
+   "sense": "sight: the CMB sky"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "g_s",
+   "light": "U69:indirect_detection",
+   "sensitivity": -0.022699449608432305,
+   "force": "radiation (gamma rays from dark baryons)",
+   "sense": "sight (gamma)"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "g_s",
+   "light": "U55:knob_up",
+   "sensitivity": -0.0016784572402770012,
+   "force": "weak + Higgs",
+   "sense": "chemistry"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "g_s",
+   "light": "U48:lensing_S8_DES",
+   "sensitivity": 0.0007294153104853145,
+   "force": "gravity bending light (lensing)",
+   "sense": "sight: distorted galaxy shapes"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "g_s",
+   "light": "U48:lensing_S8_Planck",
+   "sensitivity": 0.0006733064404906835,
+   "force": "gravity bending light (lensing)",
+   "sense": "sight: distorted galaxy shapes"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "p",
+   "light": "U40:nu_osc_scale",
+   "sensitivity": 9.394866971897834,
+   "force": "weak (neutrinos)",
+   "sense": "none directly - detectors turn neutrinos into light"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "p",
+   "light": "U53:a2_a3_meet",
+   "sensitivity": -0.29129617634067434,
+   "force": "electroweak unification (electric + magnetic + weak)",
+   "sense": "sight: alpha sets every colour (Ry = alpha^2 m_e c^2 / 2)"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "p",
+   "light": "U69:indirect_detection",
+   "sensitivity": 0.022699449608432305,
+   "force": "radiation (gamma rays from dark baryons)",
+   "sense": "sight (gamma)"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "p",
+   "light": "U40:nu_inverse",
+   "sensitivity": -0.0067041142383305495,
+   "force": "weak (neutrinos)",
+   "sense": "none directly - detectors turn neutrinos into light"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "p",
+   "light": "U57:cores",
+   "sensitivity": -0.004684464505072707,
+   "force": "dark electric + dark magnetic (dark photon)",
+   "sense": "dark touch: dark atoms pushing on each other"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "p",
+   "light": "U48:lensing_S8_DES",
+   "sensitivity": -0.00010444372222639932,
+   "force": "gravity bending light (lensing)",
+   "sense": "sight: distorted galaxy shapes"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "p",
+   "light": "U48:lensing_S8_Planck",
+   "sensitivity": -9.640958975598571e-05,
+   "force": "gravity bending light (lensing)",
+   "sense": "sight: distorted galaxy shapes"
+  },
+  {
+   "wall": "centre dials (fitted, not knobs)",
+   "knob": "mp_scale",
+   "light": "U20:mp",
+   "sensitivity": 1.7303937094648016e-06,
+   "force": "strong (proton)",
+   "sense": "touch: the mass of everything you hold"
+  }
+ ],
+ "walls_meeting_per_force": {
+  "strong + electric (neutron-proton split)": [
+   "centre dials (fitted, not knobs)",
+   "flavour"
+  ],
+  "weak + Higgs": [
+   "centre dials (fitted, not knobs)",
+   "flavour"
+  ],
+  "weak (neutrinos)": [
+   "centre dials (fitted, not knobs)",
+   "flavour"
+  ],
+  "electroweak unification (electric + magnetic + weak)": [
+   "centre dials (fitted, not knobs)",
+   "moduli / couplings"
+  ],
+  "gravity + dark radiation": [
+   "centre dials (fitted, not knobs)",
+   "moduli / couplings"
+  ],
+  "dark electric + dark magnetic (dark photon)": [
+   "centre dials (fitted, not knobs)",
+   "moduli / couplings"
+  ],
+  "strong + electric (nuclei) / gravity (Lambda)": [
+   "dark energy",
+   "data tensions"
+  ],
+  "gravity bending light (lensing)": [
+   "centre dials (fitted, not knobs)",
+   "data tensions"
+  ]
+ },
+ "band_lens": "red/orange: heat and touch (infrared edge, bonds stretching) | yellow/green: sight's peak (the Sun, chlorophyll) | blue/indigo/violet: bond-breaking edge (ultraviolet)",
+ "label": "FACT: rows from the engine dependency map; ANALOGY: band_lens"
+}

@@ -1,11 +1,11 @@
 {
  "T1": {
   "PASS": true,
-  "seconds": 5.3,
+  "seconds": 2.9,
   "info": {
    "quiver_onehost_lbu": [
-    12,
-    12
+    8,
+    8
    ],
    "quiver_onehost": [
     60,
@@ -23,7 +23,7 @@
  },
  "T2": {
   "PASS": true,
-  "seconds": 0.8,
+  "seconds": 0.5,
   "info": {
    "u72": 0.00082445528985408,
    "mw": -0.5634287786987168
@@ -31,17 +31,17 @@
  },
  "T3": {
   "PASS": true,
-  "seconds": 2.9,
+  "seconds": 1.3,
   "info": {
    "unplaced": [],
    "nodes": 739,
    "terms": 323,
-   "seconds": 1.44
+   "seconds": 0.67
   }
  },
  "T4": {
   "PASS": true,
-  "seconds": 0.7,
+  "seconds": 0.3,
   "info": {
    "rings": [
     "R1",
@@ -51,9 +51,9 @@
     "R5",
     "R6"
    ],
-   "z1e6_rad": 0.9965991041483175,
-   "z1_matter": 0.7855543741615788,
-   "z0_de": 0.6853925035466011
+   "z1e6_rad": 0.9965990952682461,
+   "z1_matter": 0.7855543751091475,
+   "z0_de": 0.6853925037121054
   }
  },
  "T5": {
@@ -68,7 +68,7 @@
  },
  "T6": {
   "PASS": true,
-  "seconds": 0.1,
+  "seconds": 0.0,
   "info": {
    "PASS": true,
    "kepler_k": 1.0000397,
@@ -79,7 +79,7 @@
  },
  "T7": {
   "PASS": true,
-  "seconds": 2.8,
+  "seconds": 1.3,
   "info": {
    "examine": true,
    "fit": true,
@@ -95,16 +95,16 @@
  },
  "T8": {
   "PASS": true,
-  "seconds": 0.9,
+  "seconds": 0.4,
   "info": {
    "recovered": 1.0,
    "rerun_improved": 0,
-   "seconds": 0.5
+   "seconds": 0.24
   }
  },
  "T10": {
   "PASS": true,
-  "seconds": 11.6,
+  "seconds": 5.8,
   "info": {
    "seq_markov": true,
    "seq_odd_fib": true,
@@ -122,7 +122,7 @@
  },
  "T11": {
   "PASS": true,
-  "seconds": 0.2,
+  "seconds": 0.1,
   "info": {
    "PASS": true,
    "planted_p_holm": 0.0,
@@ -175,7 +175,7 @@
  },
  "T14": {
   "PASS": true,
-  "seconds": 0.2,
+  "seconds": 0.1,
   "info": {
    "single": [
     -0.9111,
@@ -217,7 +217,7 @@
  },
  "T18": {
   "PASS": true,
-  "seconds": 2.6,
+  "seconds": 1.4,
   "info": {
    "slow": {
     "monodromy_integer": true,
@@ -249,7 +249,7 @@
  },
  "T21": {
   "PASS": true,
-  "seconds": 0.8,
+  "seconds": 0.4,
   "info": {
    "edge_up": 2.2212527335095644,
    "edge_down": 1.2111466410480105,
@@ -261,7 +261,7 @@
  },
  "T22": {
   "PASS": true,
-  "seconds": 1.3,
+  "seconds": 0.5,
   "info": {
    "identity": true,
    "broken": "OUT",
@@ -280,7 +280,31 @@
    "reheating_rule": true
   }
  },
- "summary": "22/22 PASS",
+ "T24": {
+  "PASS": false,
+  "seconds": 0.0,
+  "info": "FileExistsError: /dev/null is a non-regular file and will be changed into a regular one if import writes a byte-compiled file to it"
+ },
+ "T25": {
+  "PASS": true,
+  "seconds": 2.0,
+  "info": {
+   "chi2": 588.4506692965629,
+   "hit": true
+  }
+ },
+ "T26": {
+  "PASS": true,
+  "seconds": 6.8,
+  "info": {
+   "F0": true,
+   "F1": true,
+   "F2": true,
+   "F3_F4": true,
+   "F5_step": true
+  }
+ },
+ "summary": "24/25 PASS",
  "T9": {
   "PASS": true,
   "seconds": 139.2,

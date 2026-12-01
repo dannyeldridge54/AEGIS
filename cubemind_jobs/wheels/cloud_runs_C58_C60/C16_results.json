@@ -1,0 +1,269 @@
+{
+ "d7141c5b52c9": {
+  "chi": 16,
+  "hodge": [
+   31,
+   23
+  ],
+  "h11_check": true,
+  "weights": [
+   18,
+   4,
+   5,
+   5,
+   8
+  ],
+  "rigid_point_divisors": 29,
+  "point_strata": {
+   "[0]": 8,
+   "[1, 4]": 5,
+   "[2, 3]": 16
+  },
+  "curve_divisors": 1,
+  "orientifolds": [
+   {
+    "O7": "x0=0",
+    "rigid_divisors_off_O7": 8,
+    "strata_off_O7": {
+     "[0]": 8
+    }
+   },
+   {
+    "O7": "x2=0",
+    "rigid_divisors_off_O7": 16,
+    "strata_off_O7": {
+     "[2, 3]": 16
+    }
+   }
+  ]
+ },
+ "d41d93e6ced7": {
+  "chi": 12,
+  "hodge": [
+   29,
+   23
+  ],
+  "h11_check": true,
+  "weights": [
+   7,
+   63,
+   11,
+   27,
+   18
+  ],
+  "rigid_point_divisors": 20,
+  "point_strata": {
+   "[3]": 9,
+   "[2]": 5,
+   "[0, 1]": 6
+  },
+  "curve_divisors": 8,
+  "orientifolds": [
+   {
+    "O7": "x0=0",
+    "rigid_divisors_off_O7": 6,
+    "strata_off_O7": {
+     "[0, 1]": 6
+    }
+   },
+   {
+    "O7": "x1=0",
+    "rigid_divisors_off_O7": 6,
+    "strata_off_O7": {
+     "[0, 1]": 6
+    }
+   }
+  ]
+ },
+ "05e9f3341f91": {
+  "chi": 12,
+  "hodge": [
+   31,
+   25
+  ],
+  "h11_check": true,
+  "weights": [
+   11,
+   27,
+   6,
+   10,
+   6
+  ],
+  "rigid_point_divisors": 27,
+  "point_strata": {
+   "[1]": 12,
+   "[0]": 5,
+   "[2, 4]": 10
+  },
+  "curve_divisors": 3,
+  "orientifolds": [
+   {
+    "O7": "x2=0",
+    "rigid_divisors_off_O7": 10,
+    "strata_off_O7": {
+     "[2, 4]": 10
+    }
+   },
+   {
+    "O7": "x3=0",
+    "rigid_divisors_off_O7": 0,
+    "strata_off_O7": {}
+   },
+   {
+    "O7": "x4=0",
+    "rigid_divisors_off_O7": 10,
+    "strata_off_O7": {
+     "[2, 4]": 10
+    }
+   }
+  ]
+ },
+ "d2b32128761b": {
+  "chi": 12,
+  "hodge": [
+   22,
+   16
+  ],
+  "h11_check": true,
+  "weights": [
+   11,
+   16,
+   12,
+   15,
+   6
+  ],
+  "rigid_point_divisors": 18,
+  "point_strata": {
+   "[0]": 5,
+   "[1]": 6,
+   "[1, 2]": 2,
+   "[2, 4]": 5
+  },
+  "curve_divisors": 3,
+  "orientifolds": [
+   {
+    "O7": "x0=0",
+    "rigid_divisors_off_O7": 5,
+    "strata_off_O7": {
+     "[0]": 5
+    }
+   },
+   {
+    "O7": "x4=0",
+    "rigid_divisors_off_O7": 5,
+    "strata_off_O7": {
+     "[2, 4]": 5
+    }
+   }
+  ]
+ },
+ "db7872918577": {
+  "chi": 12,
+  "hodge": [
+   32,
+   26
+  ],
+  "h11_check": true,
+  "weights": [
+   17,
+   7,
+   63,
+   21,
+   18
+  ],
+  "rigid_point_divisors": 23,
+  "point_strata": {
+   "[0]": 8,
+   "[2, 3]": 12,
+   "[2, 4]": 3
+  },
+  "curve_divisors": 8,
+  "orientifolds": [
+   {
+    "O7": "x2=0",
+    "rigid_divisors_off_O7": 15,
+    "strata_off_O7": {
+     "[2, 3]": 12,
+     "[2, 4]": 3
+    }
+   },
+   {
+    "O7": "x3=0",
+    "rigid_divisors_off_O7": 12,
+    "strata_off_O7": {
+     "[2, 3]": 12
+    }
+   }
+  ]
+ },
+ "c9d8b18b345d": {
+  "chi": 16,
+  "hodge": [
+   32,
+   24
+  ],
+  "h11_check": true,
+  "weights": [
+   5,
+   29,
+   6,
+   16,
+   8
+  ],
+  "rigid_point_divisors": 30,
+  "point_strata": {
+   "[1]": 14,
+   "[0]": 2,
+   "[3, 4]": 12,
+   "[2]": 2
+  },
+  "curve_divisors": 1,
+  "orientifolds": [
+   {
+    "O7": "x4=0",
+    "rigid_divisors_off_O7": 12,
+    "strata_off_O7": {
+     "[3, 4]": 12
+    }
+   }
+  ]
+ },
+ "fbfa7d4cccaa": {
+  "chi": 12,
+  "hodge": [
+   32,
+   26
+  ],
+  "h11_check": true,
+  "weights": [
+   13,
+   17,
+   6,
+   54,
+   18
+  ],
+  "rigid_point_divisors": 26,
+  "point_strata": {
+   "[1]": 8,
+   "[0]": 6,
+   "[3, 4]": 12
+  },
+  "curve_divisors": 5,
+  "orientifolds": [
+   {
+    "O7": "x3=0",
+    "rigid_divisors_off_O7": 12,
+    "strata_off_O7": {
+     "[3, 4]": 12
+    }
+   },
+   {
+    "O7": "x4=0",
+    "rigid_divisors_off_O7": 12,
+    "strata_off_O7": {
+     "[3, 4]": 12
+    }
+   }
+  ]
+ }
+}

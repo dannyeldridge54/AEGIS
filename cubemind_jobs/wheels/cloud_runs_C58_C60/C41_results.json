@@ -1,0 +1,136 @@
+{
+ "W1_defaults": {
+  "A": 13852505.576100867,
+  "Aprime_c1": 4106776180.6981516,
+  "D_cS1": 10539805012.669735,
+  "T_scale": 13852505.576100867,
+  "M_S": 5208333333.333333
+ },
+ "loop_factor": 0.0026596810706113667,
+ "W2": {
+  "A+T": [
+   {
+    "m32": 2720000000000.0024,
+    "frac_in_band": 7.5e-06,
+    "hits": 15,
+    "cancellation_depth": 0.0018578078872638776,
+    "tanb_median": 27.971597100262315,
+    "rA_median": 3.56729058572274,
+    "rmu_median": 3.9313694603520193
+   },
+   {
+    "m32": 8852072718297.46,
+    "frac_in_band": 2.5e-06,
+    "hits": 5,
+    "cancellation_depth": 0.0005705333731432248,
+    "tanb_median": 23.840950065404655,
+    "rA_median": 5.04176597271469,
+    "rmu_median": 2.8013484403521525
+   },
+   {
+    "m32": 28808526253685.96,
+    "frac_in_band": 1e-06,
+    "hits": 2,
+    "cancellation_depth": 0.0001753928133648404,
+    "tanb_median": 25.203891046926717,
+    "rA_median": 4.994620101569991,
+    "rmu_median": 3.813777535020902
+   },
+   {
+    "m32": 93755576950224.06,
+    "frac_in_band": 0.0,
+    "hits": 0,
+    "cancellation_depth": null,
+    "tanb_median": null,
+    "rA_median": null,
+    "rmu_median": null
+   },
+   {
+    "m32": 305121759157836.75,
+    "frac_in_band": 0.0,
+    "hits": 0,
+    "cancellation_depth": null,
+    "tanb_median": null,
+    "rA_median": null,
+    "rmu_median": null
+   },
+   {
+    "m32": 993000000000000.6,
+    "frac_in_band": 0.0,
+    "hits": 0,
+    "cancellation_depth": null,
+    "tanb_median": null,
+    "rA_median": null,
+    "rmu_median": null
+   }
+  ],
+  "A+T+D": [
+   {
+    "m32": 2720000000000.0024,
+    "frac_in_band": 0.0,
+    "hits": 0,
+    "cancellation_depth": null,
+    "tanb_median": null,
+    "rA_median": null,
+    "rmu_median": null
+   },
+   {
+    "m32": 8852072718297.46,
+    "frac_in_band": 0.0,
+    "hits": 0,
+    "cancellation_depth": null,
+    "tanb_median": null,
+    "rA_median": null,
+    "rmu_median": null
+   },
+   {
+    "m32": 28808526253685.96,
+    "frac_in_band": 0.0,
+    "hits": 0,
+    "cancellation_depth": null,
+    "tanb_median": null,
+    "rA_median": null,
+    "rmu_median": null
+   },
+   {
+    "m32": 93755576950224.06,
+    "frac_in_band": 0.0,
+    "hits": 0,
+    "cancellation_depth": null,
+    "tanb_median": null,
+    "rA_median": null,
+    "rmu_median": null
+   },
+   {
+    "m32": 305121759157836.75,
+    "frac_in_band": 0.0,
+    "hits": 0,
+    "cancellation_depth": null,
+    "tanb_median": null,
+    "rA_median": null,
+    "rmu_median": null
+   },
+   {
+    "m32": 993000000000000.6,
+    "frac_in_band": 0.0,
+    "hits": 0,
+    "cancellation_depth": null,
+    "tanb_median": null,
+    "rA_median": null,
+    "rmu_median": null
+   }
+  ]
+ },
+ "W_flux": {
+  "2.72e+12": 0.10723613963039025,
+  "8.85e+12": 0.3489934213373948,
+  "2.88e+13": 1.1357776264286867,
+  "9.38e+13": 3.6963184341772117,
+  "3.05e+14": 12.029441018132372,
+  "9.93e+14": 39.14907597535937
+ },
+ "m32_for_TeV_wino_p1": {
+  "loop_piece": 4959391614.938251,
+  "note": "m3/2 needed if A alone = 687 GeV at Vol 1.92e4"
+ }
+}

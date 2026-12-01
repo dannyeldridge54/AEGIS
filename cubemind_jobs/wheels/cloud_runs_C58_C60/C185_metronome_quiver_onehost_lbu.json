@@ -1,0 +1,20 @@
+{
+ "cand": "quiver_onehost_lbu",
+ "rings": [
+  "R1 at the Big Bang (strings, inflation, unification)",
+  "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+  "R3 the particles (soft masses, Higgs, flavour)",
+  "R4 nucleons and nuclei (proton, neutron, BBN)",
+  "R5 atoms and the dark wall",
+  "R6 the sky today"
+ ],
+ "swings": [
+  {
+   "swing": 1,
+   "direction": "in (outer->inner)",
+   "moved": {},
+   "amplitude": 0.006973235978569102,
+   "plateau": false
+  }
+ ]
+}

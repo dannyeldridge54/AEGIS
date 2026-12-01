@@ -1,0 +1,35 @@
+{
+ "hits": [
+  [
+   "M_soft",
+   "v_D (dark EW)",
+   1.0,
+   1.0
+  ],
+  [
+   "H_inf",
+   "m_inflaton",
+   1.155,
+   1.155
+  ],
+  [
+   "m_mu",
+   "m_s",
+   1.113,
+   1.113
+  ]
+ ],
+ "chance": 0.01032,
+ "cross": [
+  [
+   "MN3 (container)",
+   "M_PS (unif)",
+   1.109
+  ],
+  [
+   "MN2 (container)",
+   "m_3/2",
+   0.819
+  ]
+ ]
+}

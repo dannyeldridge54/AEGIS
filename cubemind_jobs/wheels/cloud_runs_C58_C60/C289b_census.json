@@ -1,0 +1,194 @@
+{
+ "record": [
+  16,
+  41.198033109709534
+ ],
+ "single": {
+  "knob_B": [
+   16,
+   [
+    "U61:IGMF"
+   ]
+  ],
+  "knob_Li7": [
+   16,
+   [
+    "U44:BBN_elements_Li7H"
+   ]
+  ],
+  "knob_MN2": [
+   16,
+   [
+    "U42:nu_split"
+   ]
+  ],
+  "knob_MN3": [
+   36,
+   [
+    "U40:nu_inverse",
+    "U40:nu_osc_scale",
+    "U42:nu_split"
+   ]
+  ],
+  "knob_OmegaL": [
+   4,
+   [
+    "U44:dark_energy_Omega_Lambda"
+   ]
+  ],
+  "knob_S8": [
+   16,
+   [
+    "U48:lensing_S8_DES"
+   ]
+  ],
+  "knob_W0flux": [
+   4,
+   [
+    "U36:W0_explicit"
+   ]
+  ],
+  "knob_beta": [
+   4,
+   [
+    "U36:birefringence"
+   ]
+  ],
+  "knob_btau": [
+   16,
+   [
+    "U42:b_tau"
+   ]
+  ],
+  "knob_ckm13": [
+   16,
+   [
+    "U42:CKM"
+   ]
+  ],
+  "knob_ckm23": [
+   16,
+   [
+    "U42:CKM"
+   ]
+  ],
+  "knob_ckmd": [
+   16,
+   [
+    "U42:CKM"
+   ]
+  ],
+  "knob_eps_down": [
+   36,
+   [
+    "U42:CKM",
+    "U42:down_masses",
+    "U55:knob_down"
+   ]
+  ],
+  "knob_eps_up": [
+   88,
+   [
+    "U42:CKM",
+    "U42:PMNS",
+    "U42:down_masses",
+    "U42:lepton_masses"
+   ]
+  ],
+  "knob_hid": [
+   16,
+   [
+    "U22:hidden_EFT"
+   ]
+  ],
+  "knob_mgD": [
+   16,
+   [
+    "U57:plasma"
+   ]
+  ],
+  "knob_n_dark": [
+   4,
+   [
+    "U43:neutron_lifetime_beam"
+   ]
+  ],
+  "knob_nuCP": [
+   16,
+   [
+    "U42:nu_CP"
+   ]
+  ],
+  "knob_pmns12": [
+   16,
+   [
+    "U42:PMNS"
+   ]
+  ],
+  "knob_pmns13": [
+   16,
+   [
+    "U42:PMNS"
+   ]
+  ],
+  "knob_pmns23": [
+   16,
+   [
+    "U42:PMNS"
+   ]
+  ],
+  "knob_q_down": [
+   36,
+   [
+    "U42:CKM",
+    "U42:down_masses",
+    "U55:knob_down"
+   ]
+  ],
+  "knob_q_up": [
+   20,
+   [
+    "U42:up_masses",
+    "U55:knob_up"
+   ]
+  ],
+  "knob_tauY": [
+   32,
+   [
+    "U53:hypercharge_D7",
+    "U53:sin2w"
+   ]
+  ],
+  "knob_w0": [
+   64,
+   [
+    "U50:sound",
+    "U58:drift",
+    "U59:coupled",
+    "U62:desi_dark_energy"
+   ]
+  ],
+  "knob_wa": [
+   60,
+   [
+    "U50:sound",
+    "U58:drift",
+    "U59:coupled",
+    "U62:desi_dark_energy"
+   ]
+  ],
+  "knob_zD": [
+   16,
+   [
+    "U60:moduli_split"
+   ]
+  ],
+  "knob_zGM": [
+   36,
+   [
+    "U36:matter_asymmetry",
+    "U60:moduli_axionDR"
+   ]
+  ]
+ }
+}

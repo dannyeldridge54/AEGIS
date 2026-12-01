@@ -1,0 +1,375 @@
+{
+ "d7141c5b52c9": {
+  "chi": 16,
+  "hodge": [
+   31,
+   23
+  ],
+  "P2": false,
+  "weights": [
+   18,
+   4,
+   5,
+   5,
+   8
+  ],
+  "d": 40,
+  "monomials": 37,
+  "involutions_tested": 8,
+  "quasi_smooth_O7": [
+   {
+    "flip": [
+     "x0"
+    ],
+    "O7": [
+     "x0=0"
+    ],
+    "invariant_monomials": 31
+   },
+   {
+    "flip": [
+     "x2"
+    ],
+    "O7": [
+     "x2=0"
+    ],
+    "invariant_monomials": 25
+   }
+  ],
+  "verdict": "HAS-O7"
+ },
+ "118e6749aa96": {
+  "chi": 12,
+  "hodge": [
+   25,
+   19
+  ],
+  "P2": false,
+  "weights": [
+   16,
+   6,
+   5,
+   9,
+   18
+  ],
+  "d": 54,
+  "monomials": 25,
+  "involutions_tested": 8,
+  "quasi_smooth_O7": [],
+  "verdict": "NONE"
+ },
+ "6af57b6e3af8": {
+  "chi": 12,
+  "hodge": [
+   28,
+   22
+  ],
+  "P2": false,
+  "weights": [
+   16,
+   12,
+   17,
+   9,
+   6
+  ],
+  "d": 60,
+  "monomials": 20,
+  "involutions_tested": 8,
+  "quasi_smooth_O7": [],
+  "verdict": "NONE"
+ },
+ "e300b44ea36f": {
+  "chi": 12,
+  "hodge": [
+   21,
+   15
+  ],
+  "P2": true,
+  "weights": [
+   8,
+   20,
+   17,
+   9,
+   6
+  ],
+  "d": 60,
+  "monomials": 20,
+  "involutions_tested": 8,
+  "quasi_smooth_O7": [],
+  "verdict": "NONE"
+ },
+ "59cd5a95d4a1": {
+  "chi": 12,
+  "hodge": [
+   25,
+   19
+  ],
+  "P2": true,
+  "weights": [
+   11,
+   5,
+   11,
+   27,
+   6
+  ],
+  "d": 60,
+  "monomials": 34,
+  "involutions_tested": 8,
+  "quasi_smooth_O7": [],
+  "verdict": "NONE"
+ },
+ "d41d93e6ced7": {
+  "chi": 12,
+  "hodge": [
+   29,
+   23
+  ],
+  "P2": false,
+  "weights": [
+   7,
+   63,
+   11,
+   27,
+   18
+  ],
+  "d": 126,
+  "monomials": 25,
+  "involutions_tested": 8,
+  "quasi_smooth_O7": [
+   {
+    "flip": [
+     "x0"
+    ],
+    "O7": [
+     "x0=0"
+    ],
+    "invariant_monomials": 14
+   },
+   {
+    "flip": [
+     "x1"
+    ],
+    "O7": [
+     "x1=0"
+    ],
+    "invariant_monomials": 21
+   }
+  ],
+  "verdict": "HAS-O7"
+ },
+ "05e9f3341f91": {
+  "chi": 12,
+  "hodge": [
+   31,
+   25
+  ],
+  "P2": false,
+  "weights": [
+   11,
+   27,
+   6,
+   10,
+   6
+  ],
+  "d": 60,
+  "monomials": 30,
+  "involutions_tested": 8,
+  "quasi_smooth_O7": [
+   {
+    "flip": [
+     "x2"
+    ],
+    "O7": [
+     "x2=0"
+    ],
+    "invariant_monomials": 17
+   },
+   {
+    "flip": [
+     "x3"
+    ],
+    "O7": [
+     "x3=0"
+    ],
+    "invariant_monomials": 19
+   },
+   {
+    "flip": [
+     "x4"
+    ],
+    "O7": [
+     "x4=0"
+    ],
+    "invariant_monomials": 17
+   }
+  ],
+  "verdict": "HAS-O7"
+ },
+ "d2b32128761b": {
+  "chi": 12,
+  "hodge": [
+   22,
+   16
+  ],
+  "P2": false,
+  "weights": [
+   11,
+   16,
+   12,
+   15,
+   6
+  ],
+  "d": 60,
+  "monomials": 18,
+  "involutions_tested": 8,
+  "quasi_smooth_O7": [
+   {
+    "flip": [
+     "x0"
+    ],
+    "O7": [
+     "x0=0"
+    ],
+    "invariant_monomials": 14
+   },
+   {
+    "flip": [
+     "x4"
+    ],
+    "O7": [
+     "x4=0"
+    ],
+    "invariant_monomials": 12
+   }
+  ],
+  "verdict": "HAS-O7"
+ },
+ "db7872918577": {
+  "chi": 12,
+  "hodge": [
+   32,
+   26
+  ],
+  "P2": false,
+  "weights": [
+   17,
+   7,
+   63,
+   21,
+   18
+  ],
+  "d": 126,
+  "monomials": 26,
+  "involutions_tested": 8,
+  "quasi_smooth_O7": [
+   {
+    "flip": [
+     "x2"
+    ],
+    "O7": [
+     "x2=0"
+    ],
+    "invariant_monomials": 20
+   },
+   {
+    "flip": [
+     "x3"
+    ],
+    "O7": [
+     "x3=0"
+    ],
+    "invariant_monomials": 16
+   }
+  ],
+  "verdict": "HAS-O7"
+ },
+ "c9d8b18b345d": {
+  "chi": 16,
+  "hodge": [
+   32,
+   24
+  ],
+  "P2": false,
+  "weights": [
+   5,
+   29,
+   6,
+   16,
+   8
+  ],
+  "d": 64,
+  "monomials": 33,
+  "involutions_tested": 8,
+  "quasi_smooth_O7": [
+   {
+    "flip": [
+     "x4"
+    ],
+    "O7": [
+     "x4=0"
+    ],
+    "invariant_monomials": 21
+   }
+  ],
+  "verdict": "HAS-O7"
+ },
+ "fbfa7d4cccaa": {
+  "chi": 12,
+  "hodge": [
+   32,
+   26
+  ],
+  "P2": false,
+  "weights": [
+   13,
+   17,
+   6,
+   54,
+   18
+  ],
+  "d": 108,
+  "monomials": 28,
+  "involutions_tested": 8,
+  "quasi_smooth_O7": [
+   {
+    "flip": [
+     "x3"
+    ],
+    "O7": [
+     "x3=0"
+    ],
+    "invariant_monomials": 22
+   },
+   {
+    "flip": [
+     "x4"
+    ],
+    "O7": [
+     "x4=0"
+    ],
+    "invariant_monomials": 17
+   }
+  ],
+  "verdict": "HAS-O7"
+ },
+ "d0f026f98428": {
+  "chi": 16,
+  "P2": false,
+  "verdict": "SKIPPED (odd number of odd weights)"
+ },
+ "8569b789782b": {
+  "chi": 14,
+  "P2": false,
+  "verdict": "SKIPPED (odd number of odd weights)"
+ },
+ "2201558dbfee": {
+  "chi": 16,
+  "P2": false,
+  "verdict": "SKIPPED (odd number of odd weights)"
+ },
+ "0e52f78c5ce6": {
+  "chi": 18,
+  "P2": true,
+  "verdict": "SKIPPED (odd number of odd weights)"
+ }
+}

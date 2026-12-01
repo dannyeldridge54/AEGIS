@@ -1,0 +1,96 @@
+{
+ "D1": {
+  "numpy_s": 3.337369441986084,
+  "numba_s": 0.886584997177124,
+  "speedup": 3.7642972220511606,
+  "same": true,
+  "survivors": 8441,
+  "PASS": false
+ },
+ "D2": {
+  "seconds": 26.49447989463806,
+  "survivors": 5789,
+  "expected": 5826.097234542289,
+  "twins_survive": true,
+  "break_even_B": 167772162,
+  "last_rate": 25.012653655486275,
+  "PASS": true
+ },
+ "segments": [
+  {
+   "B": 16777218,
+   "survivors": 9042,
+   "removed_per_s": 5872879.349180371
+  },
+  {
+   "B": 83886082,
+   "survivors": 7517,
+   "removed_per_s": 450.46299978196436
+  },
+  {
+   "B": 150994946,
+   "survivors": 7023,
+   "removed_per_s": 255.02384637254434
+  },
+  {
+   "B": 218103810,
+   "survivors": 6761,
+   "removed_per_s": 159.77163034351176
+  },
+  {
+   "B": 285212674,
+   "survivors": 6567,
+   "removed_per_s": 99.6223881565995
+  },
+  {
+   "B": 352321538,
+   "survivors": 6432,
+   "removed_per_s": 108.7084297328319
+  },
+  {
+   "B": 419430402,
+   "survivors": 6318,
+   "removed_per_s": 47.46462208992157
+  },
+  {
+   "B": 486539266,
+   "survivors": 6209,
+   "removed_per_s": 46.93385169223293
+  },
+  {
+   "B": 553648130,
+   "survivors": 6136,
+   "removed_per_s": 37.46430000976958
+  },
+  {
+   "B": 620756994,
+   "survivors": 6074,
+   "removed_per_s": 27.095016252170815
+  },
+  {
+   "B": 687865858,
+   "survivors": 6007,
+   "removed_per_s": 48.780619424770016
+  },
+  {
+   "B": 754974722,
+   "survivors": 5952,
+   "removed_per_s": 35.8365960264547
+  },
+  {
+   "B": 822083586,
+   "survivors": 5909,
+   "removed_per_s": 24.49358638812943
+  },
+  {
+   "B": 889192450,
+   "survivors": 5856,
+   "removed_per_s": 20.096517622707324
+  },
+  {
+   "B": 956301314,
+   "survivors": 5820,
+   "removed_per_s": 24.7308311624267
+  }
+ ]
+}

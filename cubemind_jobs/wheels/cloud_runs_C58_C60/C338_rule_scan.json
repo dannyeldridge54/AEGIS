@@ -1,0 +1,29 @@
+{
+ "knobs": 20,
+ "hits": 19,
+ "hit_names": [
+  "B",
+  "Li7",
+  "MN2",
+  "MN3",
+  "OmegaL",
+  "S8",
+  "W0flux",
+  "beta",
+  "btau",
+  "ckm13",
+  "ckm23",
+  "ckmd",
+  "pmns12",
+  "pmns13",
+  "q_up",
+  "tauY",
+  "zD",
+  "zGM",
+  "kappa"
+ ],
+ "chance_mean": 19.1775,
+ "p": 0.818,
+ "verdict": "MISS",
+ "candidates": 14226
+}

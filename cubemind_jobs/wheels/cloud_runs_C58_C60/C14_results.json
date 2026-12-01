@@ -1,0 +1,136 @@
+{
+ "validation": {
+  "quintic": true,
+  "P11169[18]": true,
+  "P11222[8]": true,
+  "P11226[12]": true,
+  "P1,1,2,8,12[24]": true,
+  "P11114[8]": true,
+  "59cd5a95d4a1": true,
+  "e300b44ea36f": true,
+  "reject_quintic_minus_x4^5": true
+ },
+ "V_pass": true,
+ "59cd5a95d4a1": {
+  "all_monomials": 34,
+  "flips": [
+   {
+    "flip": "x0",
+    "invariant_monomials": 21,
+    "quasi_smooth": false,
+    "fails_on": [
+     0
+    ],
+    "O7": "x0=0",
+    "P2_points_mapped_to_selves": true,
+    "P2_points_inside_O7": true
+   },
+   {
+    "flip": "x1",
+    "invariant_monomials": 18,
+    "quasi_smooth": false,
+    "fails_on": [
+     0,
+     2
+    ],
+    "O7": "x1=0",
+    "P2_points_mapped_to_selves": true,
+    "P2_points_inside_O7": true
+   },
+   {
+    "flip": "x2",
+    "invariant_monomials": 21,
+    "quasi_smooth": false,
+    "fails_on": [
+     2
+    ],
+    "O7": "x2=0",
+    "P2_points_mapped_to_selves": true,
+    "P2_points_inside_O7": true
+   },
+   {
+    "flip": "x3",
+    "invariant_monomials": 24,
+    "quasi_smooth": false,
+    "fails_on": [
+     0,
+     2
+    ],
+    "O7": "x3=0",
+    "P2_points_mapped_to_selves": true,
+    "P2_points_inside_O7": false
+   },
+   {
+    "flip": "x4",
+    "invariant_monomials": 20,
+    "quasi_smooth": false,
+    "fails_on": [
+     3
+    ],
+    "O7": "x4=0",
+    "P2_points_mapped_to_selves": true,
+    "P2_points_inside_O7": false
+   }
+  ]
+ },
+ "e300b44ea36f": {
+  "all_monomials": 20,
+  "flips": [
+   {
+    "flip": "x0",
+    "invariant_monomials": 12,
+    "quasi_smooth": false,
+    "fails_on": [
+     0
+    ],
+    "O7": "x0=0",
+    "P2_points_mapped_to_selves": true,
+    "P2_points_inside_O7": true
+   },
+   {
+    "flip": "x1",
+    "invariant_monomials": 14,
+    "quasi_smooth": false,
+    "fails_on": [
+     0
+    ],
+    "O7": "x1=0",
+    "P2_points_mapped_to_selves": true,
+    "P2_points_inside_O7": true
+   },
+   {
+    "flip": "x2",
+    "invariant_monomials": 16,
+    "quasi_smooth": false,
+    "fails_on": [
+     2
+    ],
+    "O7": "x2=0",
+    "P2_points_mapped_to_selves": true,
+    "P2_points_inside_O7": true
+   },
+   {
+    "flip": "x3",
+    "invariant_monomials": 16,
+    "quasi_smooth": false,
+    "fails_on": [
+     2
+    ],
+    "O7": "x3=0",
+    "P2_points_mapped_to_selves": true,
+    "P2_points_inside_O7": false
+   },
+   {
+    "flip": "x4",
+    "invariant_monomials": 12,
+    "quasi_smooth": false,
+    "fails_on": [
+     3
+    ],
+    "O7": "x4=0",
+    "P2_points_mapped_to_selves": true,
+    "P2_points_inside_O7": false
+   }
+  ]
+ }
+}

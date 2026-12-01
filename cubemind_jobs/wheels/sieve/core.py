@@ -23,7 +23,7 @@ class Core:
         self.g = WH._board(); self.B = self.g['B']
         if not hasattr(self.B, '_values0'): self.B._values0 = dict(self.B.values)
         self.tables = dict(ifx={}, abs_of={}); self.fns = {}; self.memo = {}; self.stats = dict(calls=0, hits=0, seconds=0.0)
-        self.unit_of = {}; self.override = {}; self._ctx = ''; self._uctx = {}; self._instrument()   # _uctx: per-unit memo context (C344 speed-up: only overridden units miss the memo)
+        self.unit_of = {}; self.override = {}; self._ctx = ''; self._uctx = {}; self.wire = {}; self.glob = {}; self._dcache = {}; self._instrument()   # C344: wire/glob hooks (stepper probes through the full evaluate, rails included); dials cached per state   # _uctx: per-unit memo context (C344 speed-up: only overridden units miss the memo)
     def _instrument(self):
         """re-compile, with recording comparisons, every top-level function of live_board.py (into the board namespace) and of each helper module the units use"""
         import ast, importlib, textwrap
@@ -108,7 +108,14 @@ class Core:
         self.override = {RL.EQUATIONS[k[9:]]['node']: RL.EQUATIONS[k[9:]]['fn'] for k, v in rails.items() if k.startswith('equation:') and v and k[9:] in RL.EQUATIONS and RL.EQUATIONS[k[9:]]['kind'] == 'unit'}
         self._ctx = RL.signature({k: v for k, v in rails.items() if not k in RL.MASTER} | {'slots': {k: v.get('active') for k, v in slots.items()}})
         try:
-            d, F = self.dials(cand, st)
+            dk = (cand, repr(sorted(st.items())))
+            if dk not in self._dcache:
+                if len(self._dcache) > 64: self._dcache.clear()
+                self._dcache[dk] = self.dials(cand, st)
+            d, F = dict(self._dcache[dk][0]), self._dcache[dk][1]
+            for k_, f_ in self.glob.items():
+                if isinstance(d.get(k_), (int, float)): d[k_] = d[k_]*f_
+            self.override.update(self.wire)
             for k, v in rails.items():   # 'string' equation rails re-root a field string before the board spins
                 q = RL.EQUATIONS.get(k[9:]) if k.startswith('equation:') and v else None
                 if q and q['kind'] == 'string': d[q['target']] = float(q['fn'](**{i: d[i] for i in q['inputs']}))

@@ -1,0 +1,92 @@
+{
+ "dP1": [
+  {
+   "fields": 10,
+   "sm3": 0,
+   "best": {
+    "U3": 0,
+    "U2": 3,
+    "QL": 3,
+    "QR": 3,
+    "higgs": 3,
+    "D7_needed": 12
+   }
+  }
+ ],
+ "dP2": [
+  {
+   "fields": 13,
+   "sm3": 0,
+   "best": {
+    "U3": 4,
+    "U2": 3,
+    "QL": 3,
+    "QR": 5,
+    "higgs": 3,
+    "D7_needed": 18
+   }
+  },
+  {
+   "fields": 11,
+   "sm3": 0,
+   "best": {
+    "U3": 4,
+    "U2": 1,
+    "QL": 1,
+    "QR": 5,
+    "higgs": 3,
+    "D7_needed": 10
+   }
+  }
+ ],
+ "dP3": [
+  {
+   "fields": 18,
+   "sm3": 2,
+   "best": {
+    "U3": 5,
+    "U2": 3,
+    "QL": 3,
+    "QR": 9,
+    "higgs": 3,
+    "D7_needed": 24
+   }
+  },
+  {
+   "fields": 14,
+   "sm3": 0,
+   "best": {
+    "U3": 5,
+    "U2": 2,
+    "QL": 1,
+    "QR": 7,
+    "higgs": 3,
+    "D7_needed": 14
+   }
+  },
+  {
+   "fields": 14,
+   "sm3": 0,
+   "best": {
+    "U3": 3,
+    "U2": 0,
+    "QL": 1,
+    "QR": 5,
+    "higgs": 3,
+    "D7_needed": 10
+   }
+  },
+  {
+   "fields": 12,
+   "sm3": 0,
+   "best": {
+    "U3": 0,
+    "U2": 3,
+    "QL": 0,
+    "QR": 4,
+    "higgs": 4,
+    "D7_needed": 4
+   }
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "d7141 x0 vertex (1/18)(5,5,8) [O7 x0=0]": {
+  "junior_per_point": 9,
+  "points": 1,
+  "junior_total": 9,
+  "C16_count": 8,
+  "count_ok": false,
+  "triangulations": 1,
+  "types_over_phases": {
+   "rigid, not dP": 8
+  },
+  "dP_types": []
+ },
+ "d7141 x2x3 line (1/5)(3,4,3) x8 [O7 x2=0]": {
+  "junior_per_point": 2,
+  "points": 8,
+  "junior_total": 16,
+  "C16_count": 16,
+  "count_ok": true,
+  "triangulations": 1,
+  "types_over_phases": {
+   "rigid, not dP": 1,
+   "P2": 1
+  },
+  "dP_types": [
+   "P2"
+  ]
+ },
+ "c9d8 x3x4 line (1/8)(5,5,6) x4 [O7 x4=0]": {
+  "junior_per_point": 4,
+  "points": 4,
+  "junior_total": 16,
+  "C16_count": 12,
+  "count_ok": false,
+  "triangulations": 1,
+  "types_over_phases": {
+   "rigid, not dP": 3
+  },
+  "dP_types": []
+ },
+ "PASS": false
+}

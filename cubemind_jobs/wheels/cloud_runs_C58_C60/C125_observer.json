@@ -1,0 +1,284 @@
+{
+ "exact mirror, lam 1e-6": {
+  "Higgs": {
+   "sin2_2theta": 1.0,
+   "flips": [
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501
+   ],
+   "clock": "Higgs lifetime 1.6e-22 s",
+   "containment": 0.9931385051735315
+  },
+  "neutrino": {
+   "sin2_2theta": 1.0,
+   "flips": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "clock": "age of the universe, layers = decades back from today",
+   "containment": 0.5
+  },
+  "photon": {
+   "sin2_2theta": 0.0,
+   "flips": [
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24
+   ],
+   "clock": "massless: rotates away; millicharge leak eps^2",
+   "containment": 1.0
+  }
+ },
+ "exact mirror, lam 1e-3": {
+  "Higgs": {
+   "sin2_2theta": 1.0,
+   "flips": [
+    0.4999640673732094,
+    0.4999640673732094,
+    0.4999640673732094,
+    0.4999640673732094,
+    0.4999640673732094,
+    0.4999640673732094,
+    0.4999640673732094,
+    0.4999640673732094
+   ],
+   "clock": "Higgs lifetime 1.6e-22 s",
+   "containment": 0.5000359326267906
+  },
+  "neutrino": {
+   "sin2_2theta": 1.0,
+   "flips": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "clock": "age of the universe, layers = decades back from today",
+   "containment": 0.5
+  },
+  "photon": {
+   "sin2_2theta": 0.0,
+   "flips": [
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24
+   ],
+   "clock": "massless: rotates away; millicharge leak eps^2",
+   "containment": 1.0
+  }
+ },
+ "walls split 10%": {
+  "Higgs": {
+   "sin2_2theta": 0.0013530941386596285,
+   "flips": [
+    0.0006765470035373486,
+    0.0006765470035373486,
+    0.0006765470035373486,
+    0.0006765470035373486,
+    0.0006765470035373486,
+    0.0006765470035373486,
+    0.0006765470035373486,
+    0.0006765470035373486
+   ],
+   "clock": "Higgs lifetime 1.6e-22 s",
+   "containment": 0.9993234529964626
+  },
+  "neutrino": {
+   "sin2_2theta": 1.0,
+   "flips": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "clock": "age of the universe, layers = decades back from today",
+   "containment": 0.5
+  },
+  "photon": {
+   "sin2_2theta": 0.0,
+   "flips": [
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24
+   ],
+   "clock": "massless: rotates away; millicharge leak eps^2",
+   "containment": 1.0
+  }
+ },
+ "walls split 2x": {
+  "Higgs": {
+   "sin2_2theta": 6.639100589217777e-06,
+   "flips": [
+    3.3195502930249493e-06,
+    3.3195502930249493e-06,
+    3.3195502930249493e-06,
+    3.3195502930249493e-06,
+    3.3195502930249493e-06,
+    3.3195502930249493e-06,
+    3.3195502930249493e-06,
+    3.3195502930249493e-06
+   ],
+   "clock": "Higgs lifetime 1.6e-22 s",
+   "containment": 0.999996680449707
+  },
+  "neutrino": {
+   "sin2_2theta": 1.0,
+   "flips": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "clock": "age of the universe, layers = decades back from today",
+   "containment": 0.5
+  },
+  "photon": {
+   "sin2_2theta": 0.0,
+   "flips": [
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24
+   ],
+   "clock": "massless: rotates away; millicharge leak eps^2",
+   "containment": 1.0
+  }
+ },
+ "neutrino walls degenerate": {
+  "Higgs": {
+   "sin2_2theta": 1.0,
+   "flips": [
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501
+   ],
+   "clock": "Higgs lifetime 1.6e-22 s",
+   "containment": 0.9931385051735315
+  },
+  "neutrino": {
+   "sin2_2theta": 1.0,
+   "flips": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "clock": "age of the universe, layers = decades back from today",
+   "containment": 0.5
+  },
+  "photon": {
+   "sin2_2theta": 0.0,
+   "flips": [
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24
+   ],
+   "clock": "massless: rotates away; millicharge leak eps^2",
+   "containment": 1.0
+  }
+ },
+ "neutrino walls 2x apart": {
+  "Higgs": {
+   "sin2_2theta": 1.0,
+   "flips": [
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501,
+    0.006861494826468501
+   ],
+   "clock": "Higgs lifetime 1.6e-22 s",
+   "containment": 0.9931385051735315
+  },
+  "neutrino": {
+   "sin2_2theta": 4.444442469136681e-07,
+   "flips": [
+    2.2222212345683405e-07,
+    2.2222212345683405e-07,
+    2.2222212345683405e-07,
+    2.2222212345683405e-07,
+    2.2222212345683405e-07,
+    2.2222212345683405e-07,
+    2.2222212345683405e-07,
+    2.2222212345683405e-07
+   ],
+   "clock": "age of the universe, layers = decades back from today",
+   "containment": 0.9999997777778765
+  },
+  "photon": {
+   "sin2_2theta": 0.0,
+   "flips": [
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24,
+    1e-24
+   ],
+   "clock": "massless: rotates away; millicharge leak eps^2",
+   "containment": 1.0
+  }
+ }
+}

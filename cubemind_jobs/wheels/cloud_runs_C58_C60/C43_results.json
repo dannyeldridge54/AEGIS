@@ -1,0 +1,334 @@
+{
+ "eps_s": 0.025348116949663036,
+ "log10_stability_bound": 10.484601424235397,
+ "S1 local": [
+  {
+   "m32": 2720000000000.0024,
+   "stable": 0.082485,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 806415258.891514,
+   "median_m0": 91768748904.71368,
+   "omega_needed": 6.392700421881475e-07
+  },
+  {
+   "m32": 4650638383782.781,
+   "stable": 0.02883,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 1383980646.9412687,
+   "median_m0": 156414590938.53687,
+   "omega_needed": 3.725325261866633e-07
+  },
+  {
+   "m32": 7951631388497.651,
+   "stable": 0.009805,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 2366293917.376401,
+   "median_m0": 267495350895.42194,
+   "omega_needed": 2.1829085436711994e-07
+  },
+  {
+   "m32": 13595647848911.441,
+   "stable": 0.003015,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 4025656363.465286,
+   "median_m0": 457864955738.18616,
+   "omega_needed": 1.2716039920740954e-07
+  },
+  {
+   "m32": 23245750639169.496,
+   "stable": 0.001095,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 6883040802.519952,
+   "median_m0": 780966602141.4435,
+   "omega_needed": 7.484855778975669e-08
+  },
+  {
+   "m32": 39745433890575.26,
+   "stable": 0.00036,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 11768334878.146484,
+   "median_m0": 1334173554087.221,
+   "omega_needed": 4.374217058979696e-08
+  },
+  {
+   "m32": 67956485452797.56,
+   "stable": 0.0001,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 20179332582.75841,
+   "median_m0": 2279656001605.5674,
+   "omega_needed": 2.557780000109903e-08
+  },
+  {
+   "m32": 116191558703586.86,
+   "stable": 2e-05,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 34547769951.02718,
+   "median_m0": 3910464759617.3867,
+   "omega_needed": 1.489468626558394e-08
+  },
+  {
+   "m32": 198663574550900.22,
+   "stable": 1e-05,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 58585828661.98389,
+   "median_m0": 6669181115638.781,
+   "omega_needed": 8.768425431580301e-09
+  },
+  {
+   "m32": 339673693112466.1,
+   "stable": 5e-06,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 100429736871.25833,
+   "median_m0": 11442744787865.766,
+   "omega_needed": 5.1221048243227684e-09
+  },
+  {
+   "m32": 580771880569882.4,
+   "stable": 5e-06,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 170894106201.01077,
+   "median_m0": 19528900062010.098,
+   "omega_needed": 2.9885015235919287e-09
+  },
+  {
+   "m32": 993000000000000.6,
+   "stable": 0.0,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 292443241534.5497,
+   "median_m0": 33439122862608.715,
+   "omega_needed": 1.7512030571130628e-09
+  }
+ ],
+ "S2 ultra-local dS1": [
+  {
+   "m32": 2720000000000.0024,
+   "stable": 0.59932,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 506863266.551682,
+   "median_m0": 29971892423.025726,
+   "omega_needed": 6.367278973129912e-07
+  },
+  {
+   "m32": 4650638383782.781,
+   "stable": 0.20112,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 862726572.9749606,
+   "median_m0": 51245747550.41604,
+   "omega_needed": 3.744438806777373e-07
+  },
+  {
+   "m32": 7951631388497.651,
+   "stable": 0.0,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 1484486597.7538233,
+   "median_m0": 87619647266.03165,
+   "omega_needed": 2.177669726917352e-07
+  },
+  {
+   "m32": 13595647848911.441,
+   "stable": 0.0,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 2545406200.80054,
+   "median_m0": 149811505422.39502,
+   "omega_needed": 1.2792843503267884e-07
+  },
+  {
+   "m32": 23245750639169.496,
+   "stable": 0.0,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 4324921037.396006,
+   "median_m0": 256146741709.43713,
+   "omega_needed": 7.472486324597253e-08
+  },
+  {
+   "m32": 39745433890575.26,
+   "stable": 0.0,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 7367783095.297231,
+   "median_m0": 437958040027.5005,
+   "omega_needed": 4.3658417822614294e-08
+  },
+  {
+   "m32": 67956485452797.56,
+   "stable": 0.0,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 12565111923.986958,
+   "median_m0": 748817820381.6761,
+   "omega_needed": 2.5615942886904718e-08
+  },
+  {
+   "m32": 116191558703586.86,
+   "stable": 0.0,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 21578100396.71948,
+   "median_m0": 1280323859532.1987,
+   "omega_needed": 1.4934962418010633e-08
+  },
+  {
+   "m32": 198663574550900.22,
+   "stable": 0.0,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 36487789687.16806,
+   "median_m0": 2189089442946.0762,
+   "omega_needed": 8.781515342405952e-09
+  },
+  {
+   "m32": 339673693112466.1,
+   "stable": 0.0,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 63435041432.57862,
+   "median_m0": 3742890951800.985,
+   "omega_needed": 5.098151396672086e-09
+  },
+  {
+   "m32": 580771880569882.4,
+   "stable": 0.0,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 107859129093.17105,
+   "median_m0": 6399570708367.222,
+   "omega_needed": 2.9921722364498095e-09
+  },
+  {
+   "m32": 993000000000000.6,
+   "stable": 0.0,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 185133404975.8544,
+   "median_m0": 10941944550023.727,
+   "omega_needed": 1.736755908410661e-09
+  }
+ ],
+ "S3 ultra-local dS2": [
+  {
+   "m32": 2720000000000.0024,
+   "stable": 1.0,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 446220544.76663506,
+   "median_m0": 921539441.939129,
+   "omega_needed": 6.365894446172495e-07
+  },
+  {
+   "m32": 4650638383782.781,
+   "stable": 1.0,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 760186715.296554,
+   "median_m0": 1582266380.373424,
+   "omega_needed": 3.7281725016978633e-07
+  },
+  {
+   "m32": 7951631388497.651,
+   "stable": 1.0,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 1297466408.5735998,
+   "median_m0": 2686741786.2107096,
+   "omega_needed": 2.180813075208348e-07
+  },
+  {
+   "m32": 13595647848911.441,
+   "stable": 0.929415,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 2191538164.2645187,
+   "median_m0": 4594967107.911362,
+   "omega_needed": 1.2815652691902948e-07
+  },
+  {
+   "m32": 23245750639169.496,
+   "stable": 0.82973,
+   "wino_band": 5e-06,
+   "wino_band_and_stable": 5e-06,
+   "median_wino": 3703557649.3094597,
+   "median_m0": 7819197509.358728,
+   "omega_needed": 7.486674868651875e-08
+  },
+  {
+   "m32": 39745433890575.26,
+   "stable": 0.72587,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 6312306005.638138,
+   "median_m0": 13445540065.281038,
+   "omega_needed": 4.352171312839637e-08
+  },
+  {
+   "m32": 67956485452797.56,
+   "stable": 0.591605,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 10686585197.11316,
+   "median_m0": 22966507013.25218,
+   "omega_needed": 2.5650991985053852e-08
+  },
+  {
+   "m32": 116191558703586.86,
+   "stable": 0.43261,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 18364777491.341908,
+   "median_m0": 39345609485.183075,
+   "omega_needed": 1.4962009092083938e-08
+  },
+  {
+   "m32": 198663574550900.22,
+   "stable": 0.335875,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 31429824691.965805,
+   "median_m0": 67420279322.64476,
+   "omega_needed": 8.734517481157178e-09
+  },
+  {
+   "m32": 339673693112466.1,
+   "stable": 0.195985,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 53678149914.3109,
+   "median_m0": 115745302486.25404,
+   "omega_needed": 5.102754447109991e-09
+  },
+  {
+   "m32": 580771880569882.4,
+   "stable": 0.11444,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 90534582117.40277,
+   "median_m0": 195147472085.92322,
+   "omega_needed": 2.9996097180648446e-09
+  },
+  {
+   "m32": 993000000000000.6,
+   "stable": 0.066925,
+   "wino_band": 0.0,
+   "wino_band_and_stable": 0.0,
+   "median_wino": 154001670644.46796,
+   "median_m0": 333845347926.79675,
+   "omega_needed": 1.7579211262768387e-09
+  }
+ ]
+}

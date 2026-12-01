@@ -1,0 +1,109 @@
+{
+ "state": {
+  "thread_amp": 0.0001,
+  "W0": 10.026646925176768,
+  "g_s": 0.084,
+  "p": 0.75,
+  "dark_mismatch": 1.0,
+  "theta2_D": 1e-20
+ },
+ "history": [
+  {
+   "cycle": 1,
+   "order": [
+    "thread_amp",
+    "W0",
+    "g_s",
+    "p",
+    "dark_mismatch",
+    "theta2_D"
+   ],
+   "moved": [],
+   "walls": {
+    "thread_amp": {
+     "band": [
+      1e-06,
+      0.09432062393220804
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U32:alpha_drift",
+      "U32:EP",
+      "U46:alpha_drift"
+     ],
+     "islands": null
+    },
+    "W0": {
+     "band": [
+      32.27766372611021,
+      54.07227306683814
+     ],
+     "low": [
+      "U55:knob_down"
+     ],
+     "high": [
+      "U55:knob_down"
+     ],
+     "islands": null
+    },
+    "g_s": {
+     "band": [
+      0.1203530874126593,
+      0.12121246241265929
+     ],
+     "low": [
+      "U55:knob_down",
+      "U57:cores"
+     ],
+     "high": [
+      "U55:knob_down",
+      "U57:cores"
+     ],
+     "islands": null
+    },
+    "p": {
+     "band": [
+      0.7598956141638462,
+      0.8285765301280926
+     ],
+     "low": [
+      "U57:cores"
+     ],
+     "high": [
+      "U57:cores"
+     ],
+     "islands": null
+    },
+    "dark_mismatch": {
+     "band": [
+      0.0007734919481240921,
+      0.005787408832843513
+     ],
+     "low": [
+      "U57:cores"
+     ],
+     "high": [
+      "U57:cores"
+     ],
+     "islands": null
+    },
+    "theta2_D": {
+     "band": [
+      1e-25,
+      3.977687911589291e-20
+     ],
+     "low": [
+      "box edge"
+     ],
+     "high": [
+      "U48:lace_neutrino"
+     ],
+     "islands": null
+    }
+   },
+   "source": "lungs C168"
+  }
+ ]
+}

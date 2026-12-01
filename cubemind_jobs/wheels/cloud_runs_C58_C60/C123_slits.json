@@ -1,0 +1,461 @@
+[
+ {
+  "a": -0.5,
+  "higgs_lace": {
+   "both": -0.3010299956639812,
+   "left": -4.660668847005053,
+   "right": -4.660668847315893,
+   "interference": 9.020307698656964
+  },
+  "neutrino_lace": {
+   "both": 0.0,
+   "left": -4.3979400086720375,
+   "right": -4.3979400086720375,
+   "interference": 8.795880017344075
+  },
+  "visible_binding": {
+   "both": -0.9030899869919435,
+   "left": -0.9030899869919435,
+   "right": 0.0,
+   "interference": 0.0
+  },
+  "dark_binding": {
+   "both": -0.9030899869919435,
+   "left": 0.0,
+   "right": -0.9030899869919435,
+   "interference": 0.0
+  },
+  "ratio_dark_to_visible_mass": {
+   "both": 0.0,
+   "left": 0.3010299956639812,
+   "right": -0.3010299956639812,
+   "interference": 0.0
+  },
+  "condense_gap": {
+   "both": 0.0,
+   "left": 0.9030899869919429,
+   "right": -0.9030899869919438,
+   "interference": 8.881784197001252e-16
+  },
+  "size_ratio": {
+   "both": 0.0,
+   "left": -0.6020599913279624,
+   "right": 0.6020599913279624,
+   "interference": 0.0
+  },
+  "self_int": {
+   "both": 1.505149978319906,
+   "left": 0.0,
+   "right": 1.505149978319906,
+   "interference": 0.0
+  }
+ },
+ {
+  "a": -0.3,
+  "higgs_lace": {
+   "both": -0.15490195998574313,
+   "left": -4.34704972436863,
+   "right": -4.347049724825749,
+   "interference": 8.539197489208636
+  },
+  "neutrino_lace": {
+   "both": 0.0,
+   "left": -4.176091259055681,
+   "right": -4.176091259055681,
+   "interference": 8.352182518111363
+  },
+  "visible_binding": {
+   "both": -0.4647058799572297,
+   "left": -0.4647058799572297,
+   "right": 0.0,
+   "interference": 0.0
+  },
+  "dark_binding": {
+   "both": -0.46470587995722945,
+   "left": 0.0,
+   "right": -0.46470587995722945,
+   "interference": 0.0
+  },
+  "ratio_dark_to_visible_mass": {
+   "both": 0.0,
+   "left": 0.15490195998574316,
+   "right": -0.1549019599857432,
+   "interference": 2.7755575615628914e-17
+  },
+  "condense_gap": {
+   "both": 0.0,
+   "left": 0.46470587995722923,
+   "right": -0.4647058799572301,
+   "interference": 8.881784197001252e-16
+  },
+  "size_ratio": {
+   "both": -1.4464911998299308e-16,
+   "left": -0.3098039199714864,
+   "right": 0.30980391997148626,
+   "interference": -5.551115123125783e-17
+  },
+  "self_int": {
+   "both": 0.7745097999287157,
+   "left": 0.0,
+   "right": 0.7745097999287157,
+   "interference": 0.0
+  }
+ },
+ {
+  "a": -0.1,
+  "higgs_lace": {
+   "both": -0.045757490560675115,
+   "left": -3.8090886845901686,
+   "right": -3.809088685817171,
+   "interference": 7.572419879846665
+  },
+  "neutrino_lace": {
+   "both": 0.0,
+   "left": -3.6989700043360187,
+   "right": -3.698970004336019,
+   "interference": 7.3979400086720375
+  },
+  "visible_binding": {
+   "both": -0.13727247168202544,
+   "left": -0.13727247168202544,
+   "right": 0.0,
+   "interference": 0.0
+  },
+  "dark_binding": {
+   "both": -0.13727247168202525,
+   "left": 0.0,
+   "right": -0.13727247168202525,
+   "interference": 0.0
+  },
+  "ratio_dark_to_visible_mass": {
+   "both": 0.0,
+   "left": 0.04575749056067514,
+   "right": -0.04575749056067506,
+   "interference": -8.326672684688674e-17
+  },
+  "condense_gap": {
+   "both": 0.0,
+   "left": 0.13727247168202528,
+   "right": -0.13727247168202528,
+   "interference": 0.0
+  },
+  "size_ratio": {
+   "both": -1.4464911998299308e-16,
+   "left": -0.09151498112135034,
+   "right": 0.09151498112135022,
+   "interference": -1.3877787807814457e-17
+  },
+  "self_int": {
+   "both": 0.22878745280337545,
+   "left": 0.0,
+   "right": 0.22878745280337545,
+   "interference": 0.0
+  }
+ },
+ {
+  "a": -0.03,
+  "higgs_lace": {
+   "both": -0.013228265733755061,
+   "left": -3.269393397261917,
+   "right": -3.269393401206595,
+   "interference": 6.525558532734757
+  },
+  "neutrino_lace": {
+   "both": 0.0,
+   "left": -3.176091259055682,
+   "right": -3.1760912590556796,
+   "interference": 6.352182518111361
+  },
+  "visible_binding": {
+   "both": -0.03968479720126552,
+   "left": -0.03968479720126552,
+   "right": 0.0,
+   "interference": 0.0
+  },
+  "dark_binding": {
+   "both": -0.03968479720126531,
+   "left": 0.0,
+   "right": -0.03968479720126531,
+   "interference": 0.0
+  },
+  "ratio_dark_to_visible_mass": {
+   "both": 0.0,
+   "left": 0.013228265733755195,
+   "right": -0.01322826573375516,
+   "interference": -3.469446951953614e-17
+  },
+  "condense_gap": {
+   "both": 0.0,
+   "left": 0.039684797201265276,
+   "right": -0.039684797201266164,
+   "interference": 8.881784197001252e-16
+  },
+  "size_ratio": {
+   "both": -2.4108186663832183e-16,
+   "left": -0.026456531467510418,
+   "right": 0.026456531467510175,
+   "interference": 3.469446951953614e-18
+  },
+  "self_int": {
+   "both": 0.06614132866877549,
+   "left": 0.0,
+   "right": 0.06614132866877549,
+   "interference": 0.0
+  }
+ },
+ {
+  "a": 0.03,
+  "higgs_lace": {
+   "both": 0.012837224705172217,
+   "left": -3.2563577224601192,
+   "right": -3.256357718632033,
+   "interference": 6.525552665797324
+  },
+  "neutrino_lace": {
+   "both": 0.0,
+   "left": -3.176091259055682,
+   "right": -3.176091259055682,
+   "interference": 6.352182518111364
+  },
+  "visible_binding": {
+   "both": 0.0385116741155167,
+   "left": 0.0385116741155167,
+   "right": 0.0,
+   "interference": 0.0
+  },
+  "dark_binding": {
+   "both": 0.03851167411551679,
+   "left": 0.0,
+   "right": 0.03851167411551679,
+   "interference": 0.0
+  },
+  "ratio_dark_to_visible_mass": {
+   "both": 0.0,
+   "left": -0.0128372247051722,
+   "right": 0.012837224705172217,
+   "interference": -1.734723475976807e-17
+  },
+  "condense_gap": {
+   "both": 0.0,
+   "left": -0.038511674115516925,
+   "right": 0.03851167411551604,
+   "interference": 8.881784197001252e-16
+  },
+  "size_ratio": {
+   "both": -4.8216373327664354e-17,
+   "left": 0.02567444941034439,
+   "right": -0.025674449410344517,
+   "interference": 7.979727989493313e-17
+  },
+  "self_int": {
+   "both": -0.06418612352586119,
+   "left": 0.0,
+   "right": -0.06418612352586119,
+   "interference": 0.0
+  }
+ },
+ {
+  "a": 0.1,
+  "higgs_lace": {
+   "both": 0.04139268515822516,
+   "left": -3.7654042038180044,
+   "right": -3.765404202707859,
+   "interference": 7.572201091684089
+  },
+  "neutrino_lace": {
+   "both": 0.0,
+   "left": -3.698970004336019,
+   "right": -3.698970004336019,
+   "interference": 7.397940008672038
+  },
+  "visible_binding": {
+   "both": 0.12417805547467524,
+   "left": 0.12417805547467524,
+   "right": 0.0,
+   "interference": 0.0
+  },
+  "dark_binding": {
+   "both": 0.12417805547467531,
+   "left": 0.0,
+   "right": 0.12417805547467531,
+   "interference": 0.0
+  },
+  "ratio_dark_to_visible_mass": {
+   "both": 0.0,
+   "left": -0.04139268515822506,
+   "right": 0.04139268515822507,
+   "interference": -1.3877787807814457e-17
+  },
+  "condense_gap": {
+   "both": 0.0,
+   "left": -0.1241780554746752,
+   "right": 0.1241780554746752,
+   "interference": 0.0
+  },
+  "size_ratio": {
+   "both": -1.4464911998299308e-16,
+   "left": 0.08278537031645007,
+   "right": -0.08278537031645018,
+   "interference": -2.7755575615628914e-17
+  },
+  "self_int": {
+   "both": -0.20696342579112567,
+   "left": 0.0,
+   "right": -0.20696342579112567,
+   "interference": 0.0
+  }
+ },
+ {
+  "a": 0.3,
+  "higgs_lace": {
+   "both": 0.11394335230683686,
+   "left": -4.209483327103714,
+   "right": -4.209483326765844,
+   "interference": 8.532910006176396
+  },
+  "neutrino_lace": {
+   "both": 0.0,
+   "left": -4.176091259055681,
+   "right": -4.176091259055681,
+   "interference": 8.352182518111363
+  },
+  "visible_binding": {
+   "both": 0.3418300569205105,
+   "left": 0.3418300569205105,
+   "right": 0.0,
+   "interference": 0.0
+  },
+  "dark_binding": {
+   "both": 0.34183005692051033,
+   "left": 0.0,
+   "right": 0.34183005692051033,
+   "interference": 0.0
+  },
+  "ratio_dark_to_visible_mass": {
+   "both": 0.0,
+   "left": -0.11394335230683675,
+   "right": 0.11394335230683678,
+   "interference": -2.7755575615628914e-17
+  },
+  "condense_gap": {
+   "both": -8.881784197001252e-16,
+   "left": -0.3418300569205108,
+   "right": 0.34183005692050994,
+   "interference": 0.0
+  },
+  "size_ratio": {
+   "both": 1.9286549331065737e-16,
+   "left": 0.2278867046136737,
+   "right": -0.2278867046136735,
+   "interference": 0.0
+  },
+  "self_int": {
+   "both": -0.5697167615341836,
+   "left": 0.0,
+   "right": -0.5697167615341836,
+   "interference": 0.0
+  }
+ },
+ {
+  "a": 0.5,
+  "higgs_lace": {
+   "both": 0.17609125905568132,
+   "left": -4.405396342133841,
+   "right": -4.405396341947337,
+   "interference": 8.98688394313686
+  },
+  "neutrino_lace": {
+   "both": 0.0,
+   "left": -4.3979400086720375,
+   "right": -4.3979400086720375,
+   "interference": 8.795880017344075
+  },
+  "visible_binding": {
+   "both": 0.5282737771670436,
+   "left": 0.5282737771670436,
+   "right": 0.0,
+   "interference": 0.0
+  },
+  "dark_binding": {
+   "both": 0.5282737771670439,
+   "left": 0.0,
+   "right": 0.5282737771670439,
+   "interference": 0.0
+  },
+  "ratio_dark_to_visible_mass": {
+   "both": 0.0,
+   "left": -0.17609125905568118,
+   "right": 0.17609125905568124,
+   "interference": -5.551115123125783e-17
+  },
+  "condense_gap": {
+   "both": 0.0,
+   "left": -0.528273777167044,
+   "right": 0.5282737771670432,
+   "interference": 8.881784197001252e-16
+  },
+  "size_ratio": {
+   "both": -9.643274665532873e-17,
+   "left": 0.3521825181113625,
+   "right": -0.3521825181113626,
+   "interference": 0.0
+  },
+  "self_int": {
+   "both": -0.8804562952784065,
+   "left": 0.0,
+   "right": -0.8804562952784065,
+   "interference": 0.0
+  }
+ },
+ {
+  "a": 1.0,
+  "higgs_lace": {
+   "both": 0.3010299956639812,
+   "left": -4.660668847005053,
+   "right": -4.660668846927343,
+   "interference": 9.622367689596377
+  },
+  "neutrino_lace": {
+   "both": 0.0,
+   "left": -4.698970004336019,
+   "right": -4.698970004336019,
+   "interference": 9.397940008672037
+  },
+  "visible_binding": {
+   "both": 0.9030899869919435,
+   "left": 0.9030899869919435,
+   "right": 0.0,
+   "interference": 0.0
+  },
+  "dark_binding": {
+   "both": 0.9030899869919435,
+   "left": 0.0,
+   "right": 0.9030899869919435,
+   "interference": 0.0
+  },
+  "ratio_dark_to_visible_mass": {
+   "both": 0.0,
+   "left": -0.3010299956639812,
+   "right": 0.3010299956639812,
+   "interference": 0.0
+  },
+  "condense_gap": {
+   "both": 0.0,
+   "left": -0.9030899869919438,
+   "right": 0.9030899869919429,
+   "interference": 8.881784197001252e-16
+  },
+  "size_ratio": {
+   "both": 0.0,
+   "left": 0.6020599913279624,
+   "right": -0.6020599913279624,
+   "interference": 0.0
+  },
+  "self_int": {
+   "both": -1.505149978319906,
+   "left": 0.0,
+   "right": -1.505149978319906,
+   "interference": 0.0
+  }
+ }
+]

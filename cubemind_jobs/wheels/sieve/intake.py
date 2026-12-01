@@ -148,6 +148,23 @@ def examine(spec, core=None, cands=LIVE, log=print):
                      on=dict(score=ev['score'], phi=FT.phi(ev), n_eff=FI['n_eff'], chi2_dof=FI['chi2_dof'], p=FI['p_value']),
                      dlogZ=logZ(FI, FT.phi(ev)) - logZ(off['fisher'], off['end']['phi']), not_in_on=sorted(k for k, v in ev['lights'].items() if v != 'IN'))
     rep['stages']['F3_F4'] = dict(PASS=True, refit=f3)
+    # ---- F5 (C344, Danny 17:10 - one engine for any equation): with the rail on, every light still not IN is stepped: place -> twist -> connect -> contain
+    try:
+        from sieve import stepper as SP
+        f5 = {}; SP.RAILS = dict(rail); _cand0 = SP.CAND
+        for c in cands[:1]:
+            SP.CAND = c
+            base = SP.evaluate(core, st0[c], cand=c)
+            for l in [k for k in base['scored'] if base['lights'].get(k) != 'IN'][:6]:
+                pl = SP.place(core, st0[c], base, l)
+                if not pl: f5[l] = 'nothing on the board moves it'; continue
+                tw, x = SP.twist(core, st0[c], base, l, pl, rounds=3)
+                f5[l] = dict(placed=len(pl), closed=tw['closed'], factors=tw['factors'], connect=SP.connect(core, st0[c], base, l, x) if tw['closed'] else None)
+        rep['stages']['F5_step'] = dict(PASS=True, lead=cands[0], lights=f5)
+    except Exception as ex: rep['stages']['F5_step'] = dict(PASS=False, error=f'{type(ex).__name__}: {ex}')
+    finally:
+        try: SP.RAILS = {}; SP.CAND = _cand0
+        except Exception: pass
     # ---- examination summary and the decision under the locked rule
     better = [c for c in cands if f3[c]['on']['score'] < f3[c]['off']['score'] or (f3[c]['on']['score'] == f3[c]['off']['score'] and f3[c]['on']['phi'] < f3[c]['off']['phi'] - 1e-9)]
     worse = [c for c in cands if f3[c]['on']['score'] > f3[c]['off']['score']]

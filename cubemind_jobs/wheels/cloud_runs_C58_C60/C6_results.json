@@ -1,0 +1,149 @@
+{
+ "tests": {
+  "U1": {
+   "E": 8.89274510039729,
+   "P": 7.298308147307765,
+   "ok": true
+  },
+  "U2": {
+   "c40": 7.2775511065706215,
+   "c80": 7.293109570162373,
+   "richardson": 7.298295724692957,
+   "ok": true
+  },
+  "U6": {
+   "eps_lo": 0.0074806672500944416,
+   "eps_hi": 0.22366748473102693,
+   "bKL": 0.0005229944922516951,
+   "ok": true
+  },
+  "U7": {
+   "min_ratio": 168.64511383868017,
+   "ok": true
+  },
+  "U8": {
+   "gs_fibre": 1.1547005383792517,
+   "gs_hold_AdS": 0.2287571814488401,
+   "gs_hold_uplifted": 0.22028998321412094,
+   "ratio_uplifted": 5.241729658024839,
+   "ok": true
+  },
+  "U14": {
+   "alpha_s": 0.11750000000000001,
+   "ok": true
+  },
+  "U19": {
+   "at_0134": {
+    "dN_total": 0.134,
+    "pull_Yp": 1.3263925069575375,
+    "pull_DH": -1.1179875422340089,
+    "pull_Neff": 1.1058823529411763
+   },
+   "at_0257": {
+    "dN_total": 0.257,
+    "pull_Yp": 1.865496594695484,
+    "pull_DH": -0.2643470912090754,
+    "pull_Neff": 1.8294117647058823
+   },
+   "ok": true,
+   "wired_now": {
+    "dN_total": 0.13641364348557208,
+    "pull_Yp": 1.3370617039949861,
+    "pull_DH": -1.101089766622285,
+    "pull_Neff": 1.1200802557974827
+   }
+  },
+  "U21a": {
+   "chi_mismatches": 0,
+   "n_with_hodge": 773,
+   "h11_0e52": 36,
+   "h21_0e52": 27,
+   "ok": true
+  }
+ },
+ "all_pass": true,
+ "spun": [
+  "U1 knots/plateau",
+  "U10 \u0394N_eff (modulus)",
+  "U10a modulus mass ratio",
+  "U10b modulus decay rate",
+  "U10c release residual",
+  "U11 baryogenesis",
+  "U14 alpha_s threshold",
+  "U17 dark matter",
+  "U19 BBN",
+  "U2 founding step B1",
+  "U21a Hodge counter",
+  "U3 tilt",
+  "U4 n_s, r, running",
+  "U5 volume mode",
+  "U6 hold alignment",
+  "U7 visible cycle",
+  "U8 two couplings",
+  "U9 gravitino"
+ ],
+ "n_spun": 18,
+ "unspun": {},
+ "links": [
+  [
+   "U3",
+   "U4",
+   "C"
+  ],
+  [
+   "U5",
+   "U7",
+   "m_vol"
+  ],
+  [
+   "U10a",
+   "U10b",
+   "mu"
+  ],
+  [
+   "U10a",
+   "U10c",
+   "mu"
+  ],
+  [
+   "U10b",
+   "U10",
+   "Gphi"
+  ],
+  [
+   "U10c",
+   "U10",
+   "r_mod"
+  ],
+  [
+   "U10",
+   "U19",
+   "dN_mod"
+  ]
+ ],
+ "load_bearing": {
+  "U3 tilt": [
+   "U4 n_s, r, running"
+  ],
+  "U5 volume mode": [
+   "U7 visible cycle"
+  ],
+  "U10a modulus mass ratio": [
+   "U10 \u0394N_eff (modulus)",
+   "U10b modulus decay rate",
+   "U10c release residual",
+   "U19 BBN"
+  ],
+  "U10b modulus decay rate": [
+   "U10 \u0394N_eff (modulus)",
+   "U19 BBN"
+  ],
+  "U10c release residual": [
+   "U10 \u0394N_eff (modulus)",
+   "U19 BBN"
+  ],
+  "U10 \u0394N_eff (modulus)": [
+   "U19 BBN"
+  ]
+ }
+}

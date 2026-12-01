@@ -1,0 +1,222 @@
+{
+ "c_cmb_lite": {
+  "PASS": 1.0,
+  "loglike": -293.9558650179514
+ },
+ "c_u56": {
+  "PASS": true,
+  "dnp": 1.4743636556052406,
+  "dnpD": 1.4743636556052406
+ },
+ "c_u37": {
+  "PASS": true,
+  "ns": 0.97,
+  "r": 0.00540000000000001
+ },
+ "c_wino": {
+  "PASS": true
+ },
+ "c_u22": {
+  "PASS": true
+ },
+ "c_u36": {
+  "PASS": true
+ },
+ "c_ruler": {
+  "r_d": 147.06577831540585,
+  "PASS": true
+ },
+ "c_cmb_priors": {
+  "z_star": 1091.9068900826396,
+  "R": 1.7495531862606766,
+  "l_A": 301.471,
+  "PASS": 1.0
+ },
+ "c_growth": {
+  "max_rel_dev": 0.0050271529900540735,
+  "PASS": 1.0
+ },
+ "c_chronometer": {
+  "E0": 1.0,
+  "E1": 1.7909511060301353,
+  "PASS": true
+ },
+ "c_breath": {
+  "B_visible": 13.598287264206927,
+  "B_dark": 13.598287264206927,
+  "PASS": true
+ },
+ "c_embed": {
+  "D3": 9.0,
+  "c2D": -6.0,
+  "PASS": 1.0
+ },
+ "c_lvs": {
+  "tau_numeric": 1.6960761460980773,
+  "tau_closed": 1.6393148676715867,
+  "a_tau": 10.656760721021216,
+  "PASS": true
+ },
+ "c_joint": {
+  "PASS": true
+ },
+ "c_field": {
+  "M_s": 9440608762859226.0,
+  "M_PS": 7749259403273.303,
+  "a": 41.29694722541299,
+  "PASS": true
+ },
+ "c_mh": {
+  "back_to_boundary": 0.0,
+  "instability_scale": 5522863913.921798,
+  "PASS": true
+ },
+ "c_boltz": {
+  "PASS": true,
+  "zstar": 1089.90673,
+  "rstar": 144.44312,
+  "thetastar": 1.0412,
+  "rdrag": 147.10275,
+  "DAstar": 13.87278,
+  "sigma8": 0.81098,
+  "S8": 0.83126
+ },
+ "c_darkmirror": {
+  "PASS": true,
+  "Lambda_vis": 0.14250501781192476
+ },
+ "c_adgen": {
+  "PASS": true,
+  "hand_over_target": 4.440201969353352
+ },
+ "c_dark_radiation": {
+  "PASS": true,
+  "dNeff": 7.402975106614504
+ },
+ "c_sidm": {
+  "PASS": true,
+  "E_ratio": 0.9999999999999999
+ },
+ "c_dark_ions": {
+  "PASS": true,
+  "X_ours": 4.031455906388614e-05,
+  "table_err": 0.00027603590190750094,
+  "table2_err": 0.0022953060235609835
+ },
+ "c_plasma_wall": {
+  "PASS": true,
+  "ratio": 0.9937691047069754
+ },
+ "c_drift": {
+  "PASS": true,
+  "beta_rec": 0.010000000000000646
+ },
+ "c_neff": {
+  "PASS": true,
+  "r0": 147.1026996805658,
+  "ratio_at_1": 0.9677064348593035
+ },
+ "c_breaks": {
+  "PASS": true,
+  "T_nu_dec_MeV": 1.4853119964329808
+ },
+ "c_moduli": {
+  "PASS": true,
+  "prefactor": 3.430001023794313
+ },
+ "c_ruler_table": {
+  "PASS": true,
+  "off_grid_err_sigma": 0.08969197826222525
+ },
+ "c_scalar_lens": {
+  "PASS": true
+ },
+ "c_portal": {
+  "PASS": true,
+  "eps_max": 5.867339097498295e-09,
+  "lam_max": 2.7226683569870953e-07
+ },
+ "c_lvs_barrier": {
+  "PASS": true
+ },
+ "c_blowup": {
+  "PASS": true,
+  "n_s": 0.960591855088697
+ },
+ "c_u9win": {
+  "PASS": true,
+  "lo": 2718393918338.703,
+  "M_KK": 993063849422835.0
+ },
+ "c_u6": {
+  "PASS": true,
+  "dm_1e+13": 0.02815240209296046,
+  "self_1e+13": 0.000490499730831262,
+  "dm_1e+14": 0.11120335698263933,
+  "self_1e+14": 0.0011093133612687378
+ },
+ "c_u10_branching": {
+  "PASS": true,
+  "dev_1.0_0.0": 4.440892098500626e-16,
+  "dev_6.4_0.009": 2.220446049250313e-16,
+  "dev_2.0_1.0": 2.220446049250313e-16
+ },
+ "c_coverage": {
+  "PASS": true,
+  "m_a_at_4e8": 0.014225,
+  "chi2_00": 0.5164125418127828,
+  "chi2_11": 2.067433836616875
+ },
+ "c_coverage2": {
+  "PASS": true,
+  "pull": 0.21185679930351614,
+  "chi2": 1.8981385780694817,
+  "p": 0.9839769462745405
+ },
+ "c_dd": {
+  "PASS": true,
+  "sigma_xe": 3.0393728205689424e-41,
+  "mirror_R_recorded": 3790.872771182375
+ },
+ "c_lya": {
+  "PASS": true,
+  "eta_eq_Mpc": 136.87186241264797,
+  "kD_19keV": 173.88511808335213
+ },
+ "c_coverage3": {
+  "PASS": true,
+  "MW_pull": -0.5634287765194101,
+  "Bsmumu_pull": 1.015346165141576
+ },
+ "c_scales": {
+  "PASS": true,
+  "ms_dev": 0.0,
+  "mx_ratio": 4.641588833612778
+ },
+ "c_loopinfl": {
+  "PASS": true,
+  "ns_num": 0.9759587791652291,
+  "ns_formula": 0.9759615384615384,
+  "dN_end": 0.6246968294294432,
+  "r_num": 1.851484688082637e-05,
+  "r_formula": 1.8520790833393115e-05,
+  "phi_star": 0.21098755816607867,
+  "phi_formula": 0.2109367810445879
+ },
+ "c_adcut": {
+  "PASS": true,
+  "identity": true,
+  "branch_in_field": true
+ },
+ "c_indirect": {
+  "PASS": true,
+  "pann_symmetric_10GeV": 1.4670247462259923e-19,
+  "r_at_65": 5.900090541597061e-29
+ },
+ "c_gw": {
+  "PASS": true,
+  "nanograv_Omega_h2": 3.6234191496860796e-09,
+  "plateau_r01": 1.426425e-16,
+  "strings_Gmu1e10": 4.752775803338507e-10
+ }
+}

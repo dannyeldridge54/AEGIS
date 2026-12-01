@@ -1,0 +1,26 @@
+{
+ "U4-U2L": {
+  "meet": true,
+  "two_g_minus_2": -2.0,
+  "genus_if_connected": 0.0,
+  "C2_in_A": -2.0,
+  "C2_in_B": 0.0,
+  "vol_C": 0.05999999999999997
+ },
+ "U4-U2R": {
+  "meet": true,
+  "two_g_minus_2": -2.0,
+  "genus_if_connected": 0.0,
+  "C2_in_A": 2.0,
+  "C2_in_B": -4.0,
+  "vol_C": 0.08999999999999996
+ },
+ "U2L-U2R": {
+  "meet": false,
+  "two_g_minus_2": 0.0,
+  "genus_if_connected": null,
+  "C2_in_A": 0.0,
+  "C2_in_B": 0.0,
+  "vol_C": 0.0
+ }
+}

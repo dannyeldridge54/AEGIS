@@ -1,0 +1,132 @@
+{
+ "quiver_mirror": {
+  "gold": {
+   "frac": 0.1111111111111111,
+   "p95": 0.4444444444444444,
+   "pattern": false,
+   "n": [
+    11.539,
+    12.301,
+    17.308,
+    12.044,
+    23.345,
+    13.734,
+    13.459,
+    30.114,
+    14.567
+   ],
+   "steps": [
+    "M_P->M_s",
+    "M_s->m32",
+    "m32->M_soft",
+    "M_soft->T_rh",
+    "T_rh->v",
+    "v->Lambda_QCD",
+    "Lambda_QCD->m_e",
+    "m_e->T_rec",
+    "T_rec->T0"
+   ],
+   "vortex_cycle": 0,
+   "axis_369": 1
+  },
+  "silver": {
+   "frac": 0.1111111111111111,
+   "p95": 0.4444444444444444,
+   "pattern": false,
+   "n": [
+    6.3,
+    6.716,
+    9.45,
+    6.576,
+    12.746,
+    7.498,
+    7.348,
+    16.442,
+    7.953
+   ],
+   "steps": [
+    "M_P->M_s",
+    "M_s->m32",
+    "m32->M_soft",
+    "M_soft->T_rh",
+    "T_rh->v",
+    "v->Lambda_QCD",
+    "Lambda_QCD->m_e",
+    "m_e->T_rec",
+    "T_rec->T0"
+   ],
+   "vortex_cycle": 1,
+   "axis_369": 0
+  },
+  "pitch": {
+   "sqrt_Vol": 257.92828208067004,
+   "log_phi": 11.538954948082862,
+   "log_silver": 6.300031736399624
+  }
+ },
+ "quiver_onehost": {
+  "gold": {
+   "frac": 0.0,
+   "p95": 0.4444444444444444,
+   "pattern": false,
+   "n": [
+    11.138,
+    11.9,
+    16.706,
+    6.118,
+    30.674,
+    13.734,
+    13.459,
+    30.114,
+    14.567
+   ],
+   "steps": [
+    "M_P->M_s",
+    "M_s->m32",
+    "m32->M_soft",
+    "M_soft->T_rh",
+    "T_rh->v",
+    "v->Lambda_QCD",
+    "Lambda_QCD->m_e",
+    "m_e->T_rec",
+    "T_rec->T0"
+   ],
+   "vortex_cycle": 0,
+   "axis_369": 0
+  },
+  "silver": {
+   "frac": 0.2222222222222222,
+   "p95": 0.4444444444444444,
+   "pattern": false,
+   "n": [
+    6.081,
+    6.497,
+    9.121,
+    3.34,
+    16.748,
+    7.498,
+    7.348,
+    16.442,
+    7.953
+   ],
+   "steps": [
+    "M_P->M_s",
+    "M_s->m32",
+    "m32->M_soft",
+    "M_soft->T_rh",
+    "T_rh->v",
+    "v->Lambda_QCD",
+    "Lambda_QCD->m_e",
+    "m_e->T_rec",
+    "T_rec->T0"
+   ],
+   "vortex_cycle": 1,
+   "axis_369": 1
+  },
+  "pitch": {
+   "sqrt_Vol": 212.63429888462204,
+   "log_phi": 11.137660182866894,
+   "log_silver": 6.080933059969512
+  }
+ }
+}

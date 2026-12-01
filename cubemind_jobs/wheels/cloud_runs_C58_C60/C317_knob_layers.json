@@ -1,0 +1,82 @@
+{
+ "knob_q_up": {
+  "L3 electroweak": [
+   "U55:knob_up (3.3e-05)"
+  ],
+  "L5 nuclei form (BBN)": [
+   "U56:np (1.4e+03)"
+  ]
+ },
+ "knob_eps_up": {},
+ "knob_pmns12": {},
+ "knob_tauY": {
+  "L1 inflation / string scale": [
+   "U53:sin2w (2.2e-06)"
+  ]
+ },
+ "knob_MN2": {
+  "L3 electroweak": [
+   "U42:nu_split (0.77)"
+  ]
+ },
+ "knob_MN3": {
+  "L2 reheating and moduli decay": [
+   "U40:nu_osc_scale (1.2e+03)",
+   "U40:nu_inverse (0.78)"
+  ],
+  "L3 electroweak": [
+   "U42:nu_split (3.9)"
+  ]
+ },
+ "knob_zGM": {
+  "L2 reheating and moduli decay": [
+   "U60:moduli_axionDR (3.5)",
+   "U60:moduli_last (0.013)"
+  ]
+ },
+ "knob_w0": {
+  "L7 late universe (stars, galaxies, dark energy)": [
+   "U50:sound (0.22)",
+   "U51:growth (0.16)",
+   "U62:desi_dark_energy (0.085)",
+   "U49:chronometers (2.5e-05)",
+   "U59:coupled (1.3e-06)"
+  ]
+ },
+ "knob_wa": {
+  "L7 late universe (stars, galaxies, dark energy)": [
+   "U50:sound (0.21)",
+   "U51:growth (0.11)",
+   "U62:desi_dark_energy (0.022)",
+   "U49:chronometers (4e-05)"
+  ]
+ },
+ "knob_OmegaL": {
+  "L5 nuclei form (BBN)": [
+   "U44:dark_energy_Omega_Lambda (55)"
+  ]
+ },
+ "knob_S8": {
+  "L6 atoms form (recombination)": [
+   "U48:lensing_S8_DES (11)",
+   "U48:lensing_S8_Planck (9.8)"
+  ]
+ },
+ "knob_Li7": {
+  "L5 nuclei form (BBN)": [
+   "U44:BBN_elements_Li7H (9.9)"
+  ]
+ },
+ "knob_zD": {
+  "L2 reheating and moduli decay": [
+   "U60:moduli_last (2.1e-06)"
+  ]
+ },
+ "knob_hid": {},
+ "knob_mgD": {
+  "L7 late universe (stars, galaxies, dark energy)": [
+   "U57:cores (0.00013)"
+  ]
+ },
+ "knob_W0flux": {}
+}

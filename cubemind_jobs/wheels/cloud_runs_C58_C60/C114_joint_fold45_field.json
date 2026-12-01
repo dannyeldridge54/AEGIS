@@ -1,0 +1,82 @@
+{
+ "candidate": "fold45_field",
+ "locked": {
+  "S": 208,
+  "counts": {
+   "IN": 74,
+   "EDGE": 20,
+   "OUT": 8
+  }
+ },
+ "best": {
+  "S": 188,
+  "counts": {
+   "IN": 76,
+   "EDGE": 19,
+   "OUT": 7
+  },
+  "master": {
+   "T_rh": 1000000.0,
+   "beta_dtheta": 0.0,
+   "g_s": 0.1,
+   "mu_ratio": 0.5
+  },
+  "OUT": [
+   "U34:neutrino_mass",
+   "U38:soft_scale",
+   "U39:susy_inflation",
+   "U44:BBN_elements_Li7H",
+   "U4:theta12",
+   "U12h:higgs_tanb",
+   "U13:stability"
+  ],
+  "EDGE": [
+   "U31:higgs_count",
+   "U31:hidden_weak",
+   "U31:thread_visible",
+   "U33:dark_decoupled",
+   "U33:dark_abundance",
+   "U34:dark_abundance_band",
+   "U36:birefringence",
+   "U36:W0_explicit",
+   "U36:matter_asymmetry",
+   "U37:fibre_visible",
+   "U38:radiative_EWSB",
+   "U43:neutron_lifetime_beam",
+   "U44:dark_energy_Omega_Lambda",
+   "U4:running",
+   "U4:DH",
+   "U18:PantheonP",
+   "U18:Union3",
+   "U18:DESY5",
+   "U19:DH19"
+  ]
+ },
+ "k": 13,
+ "n": 102,
+ "AIC": 214,
+ "BIC": 248.12464657269553,
+ "leave_one_out": {
+  "T_rh": {
+   "dS": 16,
+   "flips": [
+    "U44:PS_breaking_T_rh_lt_M_PS"
+   ]
+  },
+  "beta_dtheta": {
+   "dS": 0,
+   "flips": []
+  },
+  "g_s": {
+   "dS": 4,
+   "flips": [
+    "U22:hidden_EFT"
+   ]
+  },
+  "mu_ratio": {
+   "dS": 0,
+   "flips": []
+  }
+ },
+ "nseeds": 26
+}

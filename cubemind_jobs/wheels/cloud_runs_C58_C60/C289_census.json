@@ -1,0 +1,994 @@
+{
+ "quiver_onehost_lbu": {
+  "score": 12,
+  "phi_record": 34.94803402191591,
+  "single": {
+   "knob_B": {
+    "score": 28,
+    "dphi": 100.00090798004541
+   },
+   "knob_EWSB": {
+    "score": 12,
+    "dphi": 0.0
+   },
+   "knob_Li7": {
+    "score": 28,
+    "dphi": 60.33375
+   },
+   "knob_M1": {
+    "score": 12,
+    "dphi": 0.0
+   },
+   "knob_MN2": {
+    "score": 28,
+    "dphi": 226.22489037215266
+   },
+   "knob_MN3": {
+    "score": 48,
+    "dphi": 10556.89755829876
+   },
+   "knob_OmegaL": {
+    "score": 16,
+    "dphi": 6.25
+   },
+   "knob_S8": {
+    "score": 28,
+    "dphi": 6.9202313793231625
+   },
+   "knob_W0flux": {
+    "score": 16,
+    "dphi": 0.0
+   },
+   "knob_beta": {
+    "score": 16,
+    "dphi": 6.25
+   },
+   "knob_branch": {
+    "score": 12,
+    "dphi": -9.122063033828454e-07
+   },
+   "knob_btau": {
+    "score": 28,
+    "dphi": 226.22489038162607
+   },
+   "knob_ckm12": {
+    "score": 28,
+    "dphi": 226.22486071285985
+   },
+   "knob_ckm13": {
+    "score": 28,
+    "dphi": 226.22486071285985
+   },
+   "knob_ckm23": {
+    "score": 28,
+    "dphi": 226.22486071285985
+   },
+   "knob_ckmd": {
+    "score": 28,
+    "dphi": 226.22486071285985
+   },
+   "knob_cpAD": {
+    "score": 12,
+    "dphi": 0.0
+   },
+   "knob_dark_sign": {
+    "score": 12,
+    "dphi": 0.0
+   },
+   "knob_eps_down": {
+    "score": 32,
+    "dphi": 232.47489038368715
+   },
+   "knob_eps_lepton": {
+    "score": 32,
+    "dphi": 232.47489038368715
+   },
+   "knob_eps_up": {
+    "score": 100,
+    "dphi": 402.0343901831707
+   },
+   "knob_hid": {
+    "score": 28,
+    "dphi": 0.0
+   },
+   "knob_mgD": {
+    "score": 28,
+    "dphi": 183684.12154742633
+   },
+   "knob_n_dark": {
+    "score": 16,
+    "dphi": 6.020805666382579
+   },
+   "knob_nuCP": {
+    "score": 28,
+    "dphi": 77.981532496684
+   },
+   "knob_pmns12": {
+    "score": 28,
+    "dphi": 226.2248903836871
+   },
+   "knob_pmns13": {
+    "score": 28,
+    "dphi": 226.2248903836871
+   },
+   "knob_pmns23": {
+    "score": 28,
+    "dphi": 226.2248903836871
+   },
+   "knob_q_down": {
+    "score": 32,
+    "dphi": 232.47489038368715
+   },
+   "knob_q_lepton": {
+    "score": 32,
+    "dphi": 232.47489038368715
+   },
+   "knob_q_up": {
+    "score": 32,
+    "dphi": 232.47489038368715
+   },
+   "knob_tauY": {
+    "score": 44,
+    "dphi": 890.3844202561012
+   },
+   "knob_w0": {
+    "score": 76,
+    "dphi": 126.11103268623262
+   },
+   "knob_wa": {
+    "score": 72,
+    "dphi": 1028.7291113803421
+   },
+   "knob_zD": {
+    "score": 28,
+    "dphi": 2505.651072251287
+   },
+   "knob_zGM": {
+    "score": 60,
+    "dphi": 896.4075314378969
+   }
+  },
+  "candidates": [
+   "knob_EWSB",
+   "knob_M1",
+   "knob_branch",
+   "knob_cpAD",
+   "knob_dark_sign"
+  ],
+  "retired": [
+   "knob_EWSB",
+   "knob_M1",
+   "knob_branch",
+   "knob_cpAD",
+   "knob_dark_sign"
+  ],
+  "joint": {
+   "score": 12,
+   "phi": 34.94803310970954
+  },
+  "kept_knobs": [
+   "knob_B",
+   "knob_Li7",
+   "knob_MN2",
+   "knob_MN3",
+   "knob_OmegaL",
+   "knob_S8",
+   "knob_W0flux",
+   "knob_beta",
+   "knob_btau",
+   "knob_ckm12",
+   "knob_ckm13",
+   "knob_ckm23",
+   "knob_ckmd",
+   "knob_eps_down",
+   "knob_eps_lepton",
+   "knob_eps_up",
+   "knob_hid",
+   "knob_mgD",
+   "knob_n_dark",
+   "knob_nuCP",
+   "knob_pmns12",
+   "knob_pmns13",
+   "knob_pmns23",
+   "knob_q_down",
+   "knob_q_lepton",
+   "knob_q_up",
+   "knob_tauY",
+   "knob_w0",
+   "knob_wa",
+   "knob_zD",
+   "knob_zGM"
+  ],
+  "state_after": {
+   "knob_EWSB": null,
+   "knob_M1": null,
+   "knob_branch": null,
+   "knob_cpAD": null,
+   "knob_dark_sign": null,
+   "W0": 10.000000000000007,
+   "dark_mismatch": 7.53269044858802e-05,
+   "g_s": 0.121,
+   "knob_B": 8.407983619561978e-13,
+   "knob_Li7": 4.0,
+   "knob_MN2": 20366072711625.59,
+   "knob_MN3": 8705246869379.95,
+   "knob_OmegaL": 0.6847,
+   "knob_S8": 0.02671223143439172,
+   "knob_W0flux": 0.75,
+   "knob_beta": 0.25211335819578684,
+   "knob_btau": 1.6402020567932538,
+   "knob_ckm12": 0.22043988778767962,
+   "knob_ckm13": 0.003636056552560459,
+   "knob_ckm23": 0.04106194800061043,
+   "knob_ckmd": 0.5450706070624003,
+   "knob_eps_down": 0.018773006134969333,
+   "knob_eps_lepton": 0.05887037372456677,
+   "knob_eps_up": 0.0036814891416752865,
+   "knob_hid": 0.008875826620171837,
+   "knob_mgD": 1.846601445735982e-08,
+   "knob_n_dark": 0.005205794655145197,
+   "knob_nuCP": 1.0,
+   "knob_pmns12": 0.3036,
+   "knob_pmns13": 0.02157065981856816,
+   "knob_pmns23": 0.5635,
+   "knob_q_down": 0.6549792697335358,
+   "knob_q_lepton": 0.7695379419545461,
+   "knob_q_up": 1.1125812756406805,
+   "knob_tauY": 83.06650133118379,
+   "knob_w0": -0.7942708333333335,
+   "knob_wa": -0.791666666666667,
+   "knob_zD": 0.009025688252390987,
+   "knob_zGM": 6.419014837596078,
+   "lamHD": 3.0668296553677923e-07,
+   "mp_scale": 1.0247065981685053,
+   "p": 0.735,
+   "theta2_D": 6.30689139877112e-23,
+   "thread_amp": 0.0003073016349198129
+  }
+ },
+ "quiver_onehost": {
+  "score": 56,
+  "phi_record": 1153.964085598134,
+  "single": {
+   "knob_B": {
+    "score": 72,
+    "dphi": 100.00090798004544
+   },
+   "knob_EWSB": {
+    "score": 56,
+    "dphi": 0.0
+   },
+   "knob_Li7": {
+    "score": 72,
+    "dphi": 60.40112553540371
+   },
+   "knob_M1": {
+    "score": 44,
+    "dphi": 22086.264975202117
+   },
+   "knob_MN2": {
+    "score": 72,
+    "dphi": 226.22489038368712
+   },
+   "knob_MN3": {
+    "score": 92,
+    "dphi": 10473.725399376095
+   },
+   "knob_NO3": {
+    "score": 60,
+    "dphi": 0.0
+   },
+   "knob_OmegaL": {
+    "score": 60,
+    "dphi": 6.249999999378815
+   },
+   "knob_S8": {
+    "score": 72,
+    "dphi": 6.921199620998095
+   },
+   "knob_W0flux": {
+    "score": 60,
+    "dphi": 0.0
+   },
+   "knob_beta": {
+    "score": 60,
+    "dphi": 6.250000000000455
+   },
+   "knob_branch": {
+    "score": 56,
+    "dphi": 87.77595462759723
+   },
+   "knob_btau": {
+    "score": 72,
+    "dphi": 226.22489038368712
+   },
+   "knob_ckm12": {
+    "score": 72,
+    "dphi": 226.22486474979223
+   },
+   "knob_ckm13": {
+    "score": 72,
+    "dphi": 226.22486474979223
+   },
+   "knob_ckm23": {
+    "score": 72,
+    "dphi": 226.22486474979223
+   },
+   "knob_ckmd": {
+    "score": 72,
+    "dphi": 226.22486474979223
+   },
+   "knob_cpAD": {
+    "score": 56,
+    "dphi": 0.0
+   },
+   "knob_dark_sign": {
+    "score": 56,
+    "dphi": 0.0
+   },
+   "knob_eps_down": {
+    "score": 76,
+    "dphi": 232.47489038361164
+   },
+   "knob_eps_lepton": {
+    "score": 76,
+    "dphi": 232.47488987164616
+   },
+   "knob_eps_up": {
+    "score": 144,
+    "dphi": 401.0979300255435
+   },
+   "knob_hid": {
+    "score": 72,
+    "dphi": 0.0
+   },
+   "knob_mgD": {
+    "score": 72,
+    "dphi": 218242.94946279319
+   },
+   "knob_n_dark": {
+    "score": 60,
+    "dphi": 6.134728162139709
+   },
+   "knob_nuCP": {
+    "score": 72,
+    "dphi": 77.09800560107101
+   },
+   "knob_pmns12": {
+    "score": 72,
+    "dphi": 226.22489038368712
+   },
+   "knob_pmns13": {
+    "score": 72,
+    "dphi": 226.22489038368712
+   },
+   "knob_pmns23": {
+    "score": 72,
+    "dphi": 226.22489038368712
+   },
+   "knob_q_down": {
+    "score": 76,
+    "dphi": 232.5736134860765
+   },
+   "knob_q_lepton": {
+    "score": 76,
+    "dphi": 232.47488987164616
+   },
+   "knob_q_up": {
+    "score": 76,
+    "dphi": 232.52067617361035
+   },
+   "knob_tauY": {
+    "score": 88,
+    "dphi": 966.8759769626515
+   },
+   "knob_w0": {
+    "score": 120,
+    "dphi": 126.15765792779507
+   },
+   "knob_wa": {
+    "score": 116,
+    "dphi": 1081.3712635924592
+   },
+   "knob_zD": {
+    "score": 72,
+    "dphi": 2505.6509422961435
+   },
+   "knob_zGM": {
+    "score": 88,
+    "dphi": 896.1211285519437
+   }
+  },
+  "candidates": [
+   "knob_EWSB",
+   "knob_cpAD",
+   "knob_dark_sign"
+  ],
+  "retired": [
+   "knob_EWSB",
+   "knob_cpAD",
+   "knob_dark_sign"
+  ],
+  "joint": {
+   "score": 56,
+   "phi": 1153.964085598134
+  },
+  "kept_knobs": [
+   "knob_B",
+   "knob_Li7",
+   "knob_M1",
+   "knob_MN2",
+   "knob_MN3",
+   "knob_NO3",
+   "knob_OmegaL",
+   "knob_S8",
+   "knob_W0flux",
+   "knob_beta",
+   "knob_branch",
+   "knob_btau",
+   "knob_ckm12",
+   "knob_ckm13",
+   "knob_ckm23",
+   "knob_ckmd",
+   "knob_eps_down",
+   "knob_eps_lepton",
+   "knob_eps_up",
+   "knob_hid",
+   "knob_mgD",
+   "knob_n_dark",
+   "knob_nuCP",
+   "knob_pmns12",
+   "knob_pmns13",
+   "knob_pmns23",
+   "knob_q_down",
+   "knob_q_lepton",
+   "knob_q_up",
+   "knob_tauY",
+   "knob_w0",
+   "knob_wa",
+   "knob_zD",
+   "knob_zGM"
+  ],
+  "state_after": {
+   "knob_EWSB": null,
+   "knob_cpAD": null,
+   "knob_dark_sign": null,
+   "W0": 11.354061847972034,
+   "dark_mismatch": 0.0005551633144819375,
+   "g_s": 0.12051422374069629,
+   "knob_B": 8.407983619561978e-13,
+   "knob_Li7": 3.9560580227789397,
+   "knob_M1": 31622776601.683765,
+   "knob_MN2": 20099656032060.188,
+   "knob_MN3": 8342460696721.767,
+   "knob_NO3": 5.656854249492379,
+   "knob_OmegaL": 0.684700181958471,
+   "knob_S8": 0.026760412418688973,
+   "knob_W0flux": 0.75,
+   "knob_beta": 0.25245420981062644,
+   "knob_branch": 1.0000000000000004e-06,
+   "knob_btau": 1.6402078046009094,
+   "knob_ckm12": 0.22055210451462556,
+   "knob_ckm13": 0.0036252617150356343,
+   "knob_ckm23": 0.041082888255762624,
+   "knob_ckmd": 0.5494091731985165,
+   "knob_eps_down": 0.01876611046049952,
+   "knob_eps_lepton": 0.058870732965188605,
+   "knob_eps_up": 0.003681577973352108,
+   "knob_hid": 0.03442042258800563,
+   "knob_mgD": 5.142067464054644e-05,
+   "knob_n_dark": 0.005399718492244603,
+   "knob_nuCP": 12.779659316117456,
+   "knob_pmns12": 0.3035992431640625,
+   "knob_pmns13": 0.021507060363410765,
+   "knob_pmns23": 0.5610022786458334,
+   "knob_q_down": 0.6403329756891144,
+   "knob_q_lepton": 0.750686602815479,
+   "knob_q_up": 1.0829278278032892,
+   "knob_tauY": 85.89881528783566,
+   "knob_w0": -0.7862887907990894,
+   "knob_wa": -0.7471109049072662,
+   "knob_zD": 0.009035116933931577,
+   "knob_zGM": 7.01052580384853,
+   "lamHD": 1.5901823846390117e-07,
+   "mp_scale": 1.0247065981684844,
+   "p": 0.9893821706766424,
+   "theta2_D": 6.306891398770538e-23,
+   "thread_amp": 0.0003071166292016894
+  }
+ },
+ "quiver_onehost_bu": {
+  "score": 72,
+  "phi_record": 8862.72543398513,
+  "single": {
+   "knob_B": {
+    "score": 88,
+    "dphi": 100.00090798004567
+   },
+   "knob_EWSB": {
+    "score": 72,
+    "dphi": 0.0
+   },
+   "knob_Li7": {
+    "score": 88,
+    "dphi": 60.36899557943434
+   },
+   "knob_M1": {
+    "score": 60,
+    "dphi": 13124.617576103
+   },
+   "knob_MN2": {
+    "score": 88,
+    "dphi": 226.22489038368622
+   },
+   "knob_MN3": {
+    "score": 108,
+    "dphi": 15672.618564121703
+   },
+   "knob_OmegaL": {
+    "score": 76,
+    "dphi": 6.25
+   },
+   "knob_S8": {
+    "score": 88,
+    "dphi": 6.911880855692289
+   },
+   "knob_W0flux": {
+    "score": 76,
+    "dphi": 0.0
+   },
+   "knob_beta": {
+    "score": 76,
+    "dphi": 6.249999999998181
+   },
+   "knob_branch": {
+    "score": 72,
+    "dphi": -237.30358231205173
+   },
+   "knob_btau": {
+    "score": 88,
+    "dphi": 226.2248903816253
+   },
+   "knob_ckm12": {
+    "score": 88,
+    "dphi": 226.22486072820539
+   },
+   "knob_ckm13": {
+    "score": 88,
+    "dphi": 226.22486072820539
+   },
+   "knob_ckm23": {
+    "score": 88,
+    "dphi": 226.22486072820539
+   },
+   "knob_ckmd": {
+    "score": 88,
+    "dphi": 226.22486072820539
+   },
+   "knob_cpAD": {
+    "score": 72,
+    "dphi": 0.0
+   },
+   "knob_dark_sign": {
+    "score": 72,
+    "dphi": 0.0
+   },
+   "knob_eps_down": {
+    "score": 92,
+    "dphi": 232.4748903835807
+   },
+   "knob_eps_lepton": {
+    "score": 92,
+    "dphi": 232.47489038368622
+   },
+   "knob_eps_up": {
+    "score": 160,
+    "dphi": 402.03439021005215
+   },
+   "knob_hid": {
+    "score": 76,
+    "dphi": 0.0
+   },
+   "knob_mgD": {
+    "score": 88,
+    "dphi": 276464.2806126633
+   },
+   "knob_n_dark": {
+    "score": 76,
+    "dphi": 6.0208056663814205
+   },
+   "knob_nuCP": {
+    "score": 88,
+    "dphi": 77.98153249668394
+   },
+   "knob_pmns12": {
+    "score": 88,
+    "dphi": 226.22489038368622
+   },
+   "knob_pmns13": {
+    "score": 88,
+    "dphi": 226.22489038368622
+   },
+   "knob_pmns23": {
+    "score": 88,
+    "dphi": 226.22489038368622
+   },
+   "knob_q_down": {
+    "score": 92,
+    "dphi": 232.57361757793478
+   },
+   "knob_q_lepton": {
+    "score": 92,
+    "dphi": 232.47489038368622
+   },
+   "knob_q_up": {
+    "score": 92,
+    "dphi": 232.57361757804028
+   },
+   "knob_tauY": {
+    "score": 104,
+    "dphi": 1061.0841230194728
+   },
+   "knob_w0": {
+    "score": 136,
+    "dphi": 125.8105484965563
+   },
+   "knob_wa": {
+    "score": 132,
+    "dphi": 1028.755126336384
+   },
+   "knob_zD": {
+    "score": 88,
+    "dphi": 2505.6509422961426
+   },
+   "knob_zGM": {
+    "score": 136,
+    "dphi": 1642.9702898851683
+   }
+  },
+  "candidates": [
+   "knob_EWSB",
+   "knob_branch",
+   "knob_cpAD",
+   "knob_dark_sign"
+  ],
+  "retired": [
+   "knob_EWSB",
+   "knob_branch",
+   "knob_cpAD",
+   "knob_dark_sign"
+  ],
+  "joint": {
+   "score": 72,
+   "phi": 8625.421342367668
+  },
+  "kept_knobs": [
+   "knob_B",
+   "knob_Li7",
+   "knob_M1",
+   "knob_MN2",
+   "knob_MN3",
+   "knob_OmegaL",
+   "knob_S8",
+   "knob_W0flux",
+   "knob_beta",
+   "knob_btau",
+   "knob_ckm12",
+   "knob_ckm13",
+   "knob_ckm23",
+   "knob_ckmd",
+   "knob_eps_down",
+   "knob_eps_lepton",
+   "knob_eps_up",
+   "knob_hid",
+   "knob_mgD",
+   "knob_n_dark",
+   "knob_nuCP",
+   "knob_pmns12",
+   "knob_pmns13",
+   "knob_pmns23",
+   "knob_q_down",
+   "knob_q_lepton",
+   "knob_q_up",
+   "knob_tauY",
+   "knob_w0",
+   "knob_wa",
+   "knob_zD",
+   "knob_zGM"
+  ],
+  "state_after": {
+   "lamHD": 3.1622776601683796e-06,
+   "knob_EWSB": null,
+   "knob_branch": null,
+   "knob_cpAD": null,
+   "knob_dark_sign": null,
+   "W0": 10.554911642597032,
+   "dark_mismatch": 0.15900812495935557,
+   "g_s": 0.08400228099270518,
+   "knob_B": 8.407983619561978e-13,
+   "knob_Li7": 3.9772949017291226,
+   "knob_M1": 31622776601.683765,
+   "knob_MN2": 644884204748.1274,
+   "knob_MN3": 268110103843.0904,
+   "knob_OmegaL": 0.6847,
+   "knob_S8": 0.02661958762733381,
+   "knob_W0flux": 0.75,
+   "knob_beta": 0.25211335819578684,
+   "knob_btau": 1.6402020567932538,
+   "knob_ckm12": 0.22043988778767962,
+   "knob_ckm13": 0.003636056552560459,
+   "knob_ckm23": 0.04106194800061043,
+   "knob_ckmd": 0.5450860147969269,
+   "knob_eps_down": 0.018773006134969333,
+   "knob_eps_lepton": 0.05887037372456677,
+   "knob_eps_up": 0.0036814891416752865,
+   "knob_hid": 0.03281505595577987,
+   "knob_mgD": 1.6616462270867587e-07,
+   "knob_n_dark": 0.005205794748196379,
+   "knob_nuCP": 1.0,
+   "knob_pmns12": 0.3036,
+   "knob_pmns13": 0.021570659928552404,
+   "knob_pmns23": 0.5635,
+   "knob_q_down": 0.45627918643765225,
+   "knob_q_lepton": 0.5323592152947114,
+   "knob_q_up": 0.7696732848492643,
+   "knob_tauY": 95.18144932381789,
+   "knob_w0": -0.7942668850806134,
+   "knob_wa": -0.7916528643588392,
+   "knob_zD": 0.009025688252390987,
+   "knob_zGM": 6.404240849136648,
+   "mp_scale": 1.0247065981685066,
+   "p": 0.7569846156226064,
+   "theta2_D": 6.30689139877112e-23,
+   "thread_amp": 0.0003073016349198129
+  }
+ },
+ "quiver_mirror": {
+  "score": 148,
+  "phi_record": 2197.538718125636,
+  "single": {
+   "knob_B": {
+    "score": 164,
+    "dphi": 100.00090798004567
+   },
+   "knob_EWSB": {
+    "score": 148,
+    "dphi": 0.0
+   },
+   "knob_Li7": {
+    "score": 164,
+    "dphi": 60.333761435691486
+   },
+   "knob_M1": {
+    "score": 136,
+    "dphi": 16710.814388919538
+   },
+   "knob_MN2": {
+    "score": 148,
+    "dphi": -244.47043691821773
+   },
+   "knob_MN3": {
+    "score": 164,
+    "dphi": 46.03246597514544
+   },
+   "knob_OmegaL": {
+    "score": 152,
+    "dphi": 6.249999999284228
+   },
+   "knob_S8": {
+    "score": 164,
+    "dphi": 6.919916668103724
+   },
+   "knob_W0flux": {
+    "score": 152,
+    "dphi": 0.0
+   },
+   "knob_beta": {
+    "score": 152,
+    "dphi": 6.25
+   },
+   "knob_branch": {
+    "score": 148,
+    "dphi": 1.2835425877710804e-07
+   },
+   "knob_btau": {
+    "score": 164,
+    "dphi": 226.22489038368712
+   },
+   "knob_ckm12": {
+    "score": 164,
+    "dphi": 226.22486061174186
+   },
+   "knob_ckm13": {
+    "score": 164,
+    "dphi": 226.22486061174186
+   },
+   "knob_ckm23": {
+    "score": 164,
+    "dphi": 226.22486061174186
+   },
+   "knob_ckmd": {
+    "score": 164,
+    "dphi": 226.22486061174186
+   },
+   "knob_cpAD": {
+    "score": 148,
+    "dphi": 0.0
+   },
+   "knob_dark_sign": {
+    "score": 148,
+    "dphi": 0.0
+   },
+   "knob_eps_down": {
+    "score": 136,
+    "dphi": -28.413798343935014
+   },
+   "knob_eps_lepton": {
+    "score": 136,
+    "dphi": -693.0415249928919
+   },
+   "knob_eps_up": {
+    "score": 152,
+    "dphi": -945.0742993888255
+   },
+   "knob_hid": {
+    "score": 164,
+    "dphi": 0.0
+   },
+   "knob_mgD": {
+    "score": 164,
+    "dphi": 182451.00068700372
+   },
+   "knob_n_dark": {
+    "score": 152,
+    "dphi": 6.01879258936242
+   },
+   "knob_nuCP": {
+    "score": 160,
+    "dphi": 76.59022948488746
+   },
+   "knob_pmns12": {
+    "score": 164,
+    "dphi": 226.22489038368712
+   },
+   "knob_pmns13": {
+    "score": 164,
+    "dphi": 226.22489038368712
+   },
+   "knob_pmns23": {
+    "score": 164,
+    "dphi": 226.22489038368712
+   },
+   "knob_q_down": {
+    "score": 136,
+    "dphi": -28.413798343935014
+   },
+   "knob_q_lepton": {
+    "score": 136,
+    "dphi": -603.6689011373776
+   },
+   "knob_q_up": {
+    "score": 136,
+    "dphi": -271.9325230194222
+   },
+   "knob_tauY": {
+    "score": 148,
+    "dphi": 0.0
+   },
+   "knob_w0": {
+    "score": 212,
+    "dphi": 125.7212062122062
+   },
+   "knob_wa": {
+    "score": 208,
+    "dphi": 1073.3783008004698
+   },
+   "knob_zD": {
+    "score": 180,
+    "dphi": 2509.493847462664
+   },
+   "knob_zGM": {
+    "score": 180,
+    "dphi": 903.6850877349925
+   }
+  },
+  "candidates": [
+   "knob_EWSB",
+   "knob_MN2",
+   "knob_branch",
+   "knob_cpAD",
+   "knob_dark_sign",
+   "knob_tauY"
+  ],
+  "retired": [
+   "knob_EWSB",
+   "knob_MN2",
+   "knob_cpAD",
+   "knob_dark_sign",
+   "knob_tauY"
+  ],
+  "joint": {
+   "score": 148,
+   "phi": 1953.0682812074178
+  },
+  "kept_knobs": [
+   "knob_B",
+   "knob_Li7",
+   "knob_M1",
+   "knob_MN3",
+   "knob_OmegaL",
+   "knob_S8",
+   "knob_W0flux",
+   "knob_beta",
+   "knob_branch",
+   "knob_btau",
+   "knob_ckm12",
+   "knob_ckm13",
+   "knob_ckm23",
+   "knob_ckmd",
+   "knob_eps_down",
+   "knob_eps_lepton",
+   "knob_eps_up",
+   "knob_hid",
+   "knob_mgD",
+   "knob_n_dark",
+   "knob_nuCP",
+   "knob_pmns12",
+   "knob_pmns13",
+   "knob_pmns23",
+   "knob_q_down",
+   "knob_q_lepton",
+   "knob_q_up",
+   "knob_w0",
+   "knob_wa",
+   "knob_zD",
+   "knob_zGM"
+  ],
+  "state_after": {
+   "knob_EWSB": null,
+   "knob_MN2": null,
+   "knob_cpAD": null,
+   "knob_dark_sign": null,
+   "knob_tauY": null,
+   "W0": 20.66900572596759,
+   "dark_mismatch": 0.003039840202808468,
+   "g_s": 0.12082465578591517,
+   "knob_B": 8.407983619561978e-13,
+   "knob_Li7": 3.9999927262256856,
+   "knob_M1": 31622776601.683765,
+   "knob_MN3": 7997629835081.273,
+   "knob_OmegaL": 0.6847001953124999,
+   "knob_S8": 0.026698474528987725,
+   "knob_W0flux": 0.75,
+   "knob_beta": 0.25245420981062644,
+   "knob_branch": 0.0010000000000000002,
+   "knob_btau": 1.639704720563301,
+   "knob_ckm12": 0.22049582689391958,
+   "knob_ckm13": 0.0036255689901918916,
+   "knob_ckm23": 0.04100312259111779,
+   "knob_ckmd": 0.5449692891818779,
+   "knob_eps_down": 0.010000000000000004,
+   "knob_eps_lepton": 0.010000000000000004,
+   "knob_eps_up": 0.010000000000000004,
+   "knob_hid": 0.012802963657935668,
+   "knob_mgD": 1.6514642238096012e-07,
+   "knob_n_dark": 0.005202486207364303,
+   "knob_nuCP": 18.947295321496416,
+   "knob_pmns12": 0.3061484375,
+   "knob_pmns13": 0.0215592240105336,
+   "knob_pmns23": 0.5593515625000001,
+   "knob_q_down": 0.6176194310777708,
+   "knob_q_lepton": 0.725643707923891,
+   "knob_q_up": 1.0491199435495575,
+   "knob_w0": -0.7875000000000001,
+   "knob_wa": -0.75,
+   "knob_zD": 0.009035116933931577,
+   "knob_zGM": 6.398014459631353,
+   "lamHD": 5.274833079266795e-07,
+   "mp_scale": 1.0247065981685053,
+   "p": 0.8579264788388095,
+   "theta2_D": 6.319551006561823e-23,
+   "thread_amp": 0.0003071166292016894
+  }
+ }
+}

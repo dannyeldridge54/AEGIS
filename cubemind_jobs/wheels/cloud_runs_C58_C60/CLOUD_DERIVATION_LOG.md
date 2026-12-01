@@ -3572,3 +3572,15 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
   - Assumptions: inflaton cycle is a dP3; a = 2π. Not adopted until the CMB fit at the new point lands.
 - **Neutron beam and scalar axion:** unchanged (nothing reaches U43; U63 needs the phantom crossing, C342 coupling MISS).
 - Tests: T23 added (benchmark r, pending rule, reheating rule). 22/22 PASS.
+
+## C344 (adoption) — loop_selfconsistent adopted: LVS barrier IN (2026-12-01 ~17:08)
+- PREREG_C344 outcome rule met: q = 0.553 ≤ 1 with every other light IN; CMB recomputed at the record's exact inputs (ns 0.97583, r 1.36e-7, Neff 3.0693): Δχ² = 3.458 (record before 3.773) → IN.
+- Record now: 134 of 136 IN, 2 EDGE (U43 NIST beam lifetime, U63 scalar axion), 0 OUT. Labels: dP3 inflaton cycle and a_φ = 2π are POSTULATED. Pre-adoption state kept as C191_fitall_quiver_onehost_lbu_pre_C344.json.
+
+## C345 — system balance and the one-engine front door (Danny 17:06–17:10: "an engine that can solve any equation")
+- **Jobs:** at most as many heavy jobs as cores, in priority order (record CMB → explorer → MCMC → slow CMB); the slow CMB job keys on its own code blocks only.
+- **CMB speed:** the ΛCDM reference is reused (it does not depend on UFE inputs); fits warm-start from the last best point; every likelihood point ever computed is kept in cloud_runs/cmb_memo.jsonl and shared by all fits. Record refit 542 s → 114 s (44 evaluations), before the memo.
+- **Probes through the full engine:** stepper evaluations now run through core.evaluate with wire/glob hooks, so rails (and intake equations) apply; dials cached per state. 0.0044 s per probe; identity and board-after checks pass.
+- **Front door (sieve/intake):** new stage F5 — with the equation's rail on, every light still not IN on the lead is stepped (place → twist → connect → contain). An equation goes in and comes out examined, refit, decided and stepped: 9 s end-to-end on the dry spec C286_reentry.
+- **Repo sync:** the runner's sync now mirrors the derivation log and every C-numbered result (< 2 MB) to the repo; no hand copies.
+- **Tests:** T24 (every engine file compiles), T25 (CMB memo exact), T26 (the whole front door end-to-end).

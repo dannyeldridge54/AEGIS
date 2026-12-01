@@ -1,0 +1,34 @@
+{
+ "100": {
+  "prime_powers": 35,
+  "hit_fraction": 0.9240506329113924,
+  "mean_rel_error": 0.033497315485040896,
+  "peaks": 109,
+  "control_max": 0.5443037974683544,
+  "p_value": 0.047619047619047616
+ },
+ "1000": {
+  "prime_powers": 193,
+  "hit_fraction": 1.0,
+  "mean_rel_error": 0.020711806166900746,
+  "peaks": 168,
+  "control_max": 0.759493670886076,
+  "p_value": 0.047619047619047616
+ },
+ "10000": {
+  "prime_powers": 1280,
+  "hit_fraction": 1.0,
+  "mean_rel_error": 0.014790573850013743,
+  "peaks": 248,
+  "control_max": 0.9746835443037974,
+  "p_value": 0.047619047619047616
+ },
+ "100000": {
+  "prime_powers": 9700,
+  "hit_fraction": 1.0,
+  "mean_rel_error": 0.021566405415375692,
+  "peaks": 321,
+  "control_max": 1.0,
+  "p_value": 0.3333333333333333
+ }
+}

@@ -83,6 +83,10 @@ def sync():
     for d in ('specs', 'specs/done'):
         os.makedirs(os.path.join(W, 'sieve', d), exist_ok=True)
         for f in glob.glob(os.path.join(HERE, 'sieve', d, '*.json')): shutil.copy(f, os.path.join(W, 'sieve', d))
+    # C344 balance: the derivation log and every C-numbered result (small JSON) mirror to the repo's run folder, so nothing is copied by hand
+    os.makedirs(os.path.join(W, 'cloud_runs_C58_C60'), exist_ok=True)
+    for f in glob.glob(os.path.join(HERE, 'cloud_runs', 'C[0-9]*.json')) + [os.path.join(HERE, 'cloud_runs', 'CLOUD_DERIVATION_LOG.md')]:
+        if os.path.exists(f) and os.path.getsize(f) < 2_000_000 and '_pre_' not in f: shutil.copy(f, os.path.join(W, 'cloud_runs_C58_C60'))
     for pat in ('SIEVE_*.json', 'DISSECT_*.json', 'SYSTEM_MAP*.json', 'UFE_INVENTORY*.json', 'C191_fitall_*.json', 'CONTAINERS_*.json', 'GAPS_*.json', 'GAPS_*.md', 'TEETH.json', 'REGRESS_*.json'):
         for f in glob.glob(os.path.join(HERE, 'cloud_runs', pat)): shutil.copy(f, os.path.join(W, 'cloud_runs'))
     for f in glob.glob(os.path.join(HERE, 'UFE_DERIVATION_*.md')): shutil.copy(f, os.path.join(REPO, 'theory'))

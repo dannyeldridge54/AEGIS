@@ -1,0 +1,92 @@
+{
+ "rails_off_score": 12,
+ "rails_on": {
+  "score": 16,
+  "nH": 3.0,
+  "c_sf": 0.08218259021044894,
+  "c0": 0.04960789138974744,
+  "z_needed": 2.351668253339813
+ },
+ "Z": {
+  "1.0": {
+   "score": 52,
+   "dN": 0.4724146777827639,
+   "changed": {
+    "U36:matter_asymmetry": [
+     "IN",
+     "OUT"
+    ],
+    "U36:asymmetry_tuning": [
+     "IN",
+     "OUT"
+    ],
+    "U48:extra_radiation": [
+     "IN",
+     "OUT"
+    ],
+    "U60:moduli_axionDR": [
+     "IN",
+     "OUT"
+    ],
+    "U76:cmb_spectra": [
+     "IN",
+     "EDGE"
+    ]
+   }
+  },
+  "2.0": {
+   "score": 28,
+   "dN": 0.11883451803578672,
+   "changed": {
+    "U36:matter_asymmetry": [
+     "IN",
+     "OUT"
+    ],
+    "U36:asymmetry_tuning": [
+     "IN",
+     "OUT"
+    ],
+    "U48:extra_radiation": [
+     "IN",
+     "EDGE"
+    ],
+    "U60:moduli_axionDR": [
+     "IN",
+     "EDGE"
+    ],
+    "U76:cmb_spectra": [
+     "IN",
+     "EDGE"
+    ]
+   }
+  },
+  "2.5": {
+   "score": 16,
+   "dN": 0.07611061002259586,
+   "changed": {
+    "U36:matter_asymmetry": [
+     "IN",
+     "EDGE"
+    ],
+    "U76:cmb_spectra": [
+     "IN",
+     "EDGE"
+    ]
+   }
+  },
+  "3.0": {
+   "score": 16,
+   "dN": 0.05287593516803715,
+   "changed": {
+    "U36:matter_asymmetry": [
+     "IN",
+     "EDGE"
+    ],
+    "U76:cmb_spectra": [
+     "IN",
+     "EDGE"
+    ]
+   }
+  }
+ }
+}

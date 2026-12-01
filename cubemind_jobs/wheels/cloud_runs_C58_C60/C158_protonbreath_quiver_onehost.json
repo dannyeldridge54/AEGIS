@@ -1,0 +1,128 @@
+{
+ "dark_proton": {
+  "centre": 344298.9933913487,
+  "centre_score": 188,
+  "centre_counts": {
+   "IN": 78,
+   "EDGE": 11,
+   "OUT": 9
+  },
+  "inside_out_up": [],
+  "inside_out_down": [
+   {
+    "at": 2.358611,
+    "lens": "U48:self_interaction",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 1.096084,
+    "lens": "U48:self_interaction",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.003368,
+    "lens": "U48:lensing_S8_DES",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.001248,
+    "lens": "U48:lensing_S8_DES",
+    "frm": "EDGE",
+    "to": "IN"
+   }
+  ],
+  "outside_in_from_top": [],
+  "outside_in_from_bottom": [
+   {
+    "at": 0.001248,
+    "lens": "U48:lensing_S8_DES",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.003368,
+    "lens": "U48:lensing_S8_DES",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 1.096084,
+    "lens": "U48:self_interaction",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 2.358611,
+    "lens": "U48:self_interaction",
+    "frm": "EDGE",
+    "to": "IN"
+   }
+  ],
+  "best_score": 188,
+  "islands": [
+   [
+    0.001,
+    0.0012409377607517195
+   ],
+   [
+    2.371373705661656,
+    1000000000.0
+   ]
+  ],
+  "centre_on_best": true,
+  "n_points": 66
+ },
+ "proton": {
+  "centre": 1.0,
+  "centre_score": 188,
+  "centre_counts": {
+   "IN": 78,
+   "EDGE": 11,
+   "OUT": 9
+  },
+  "inside_out_up": [
+   {
+    "at": 1.066903,
+    "lens": "U20:mp",
+    "frm": "IN",
+    "to": "OUT"
+   }
+  ],
+  "inside_out_down": [
+   {
+    "at": 0.99283,
+    "lens": "U20:mp",
+    "frm": "IN",
+    "to": "OUT"
+   }
+  ],
+  "outside_in_from_top": [
+   {
+    "at": 1.066903,
+    "lens": "U20:mp",
+    "frm": "OUT",
+    "to": "IN"
+   }
+  ],
+  "outside_in_from_bottom": [
+   {
+    "at": 0.99283,
+    "lens": "U20:mp",
+    "frm": "OUT",
+    "to": "IN"
+   }
+  ],
+  "best_score": 188,
+  "islands": [
+   [
+    1.0,
+    1.0592537251772889
+   ]
+  ],
+  "centre_on_best": true,
+  "n_points": 47
+ }
+}
