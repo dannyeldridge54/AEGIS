@@ -35,6 +35,8 @@ if __name__ == '__main__':
                 tot['tried'] += r['tried']; tot['conv'] += r['conv']; vac += r['vac']
                 for k, v in r['rej'].items(): rej[k] = rej.get(k, 0) + v
             seed += 2; print(round(time.time() - t), tot, rej, 'accepted', len(vac), flush=True)
+            json.dump(dict(seconds=round(time.time() - t), budget=BUDGET, **tot, rejected=rej, accepted=len(vac), best=sorted(vac, key=lambda v: abs(np.log(v['W0']/WIN['W0']['record'])))[:3]),
+                      open('cloud_runs/C351_progress.json', 'w'), indent=1, default=float)   # live progress on disk (Danny 17:55), readable any time
     W, G = WIN['W0']['window'], WIN['g_s']['window']
     band = [v for v in vac if W[0] <= v['W0'] <= W[1] and G[0] <= v['gs'] <= G[1]]
     near = sorted(vac, key=lambda v: abs(np.log(v['W0']/WIN['W0']['record'])) + abs(np.log(v['gs']/WIN['g_s']['record'])))[:10]

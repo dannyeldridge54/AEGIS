@@ -34,7 +34,9 @@
 ## 5. Wire it all up: fast, efficient, accurate
 - Lock first.
 - Wire it into the engine with an input key and a cache.
-- Anything slower than about 5 s runs as a background job; all stale jobs start together, every runner tick (sieve.jobs; Danny 12:06 "all at once").
+- Anything slower than about 5 s runs as a background job; stale jobs start every runner tick, at most one per core, in priority order (sieve.jobs; Danny 12:06 "all at once", balanced C345).
+- Every long run writes its progress to a file as it goes (cloud_runs/<C>_progress.json), and its output is never piped through `tail` - so it can be checked at any moment (Danny 17:55).
+- Never edit a line by appending a comment into the middle of it; comments go at the end of the finished line or on their own line (T24 compiles every file).
 - Use the fastest exact method.
 - The control, parity, tests and teeth must pass, and a result never goes backward.
 - Commit and push with the log; the docs refresh from the engine.
