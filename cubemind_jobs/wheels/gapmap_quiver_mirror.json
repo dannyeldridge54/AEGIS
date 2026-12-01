@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-11-30 18:06",
+ "t": "2026-11-30 18:10",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1325,24 +1325,6 @@
    "note": "",
    "prepared": []
   },
-  "dupes.py not in the repo copy": {
-   "source": "M repo sync",
-   "kind": "wiring",
-   "closes": "copy and commit",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "regress.py not in the repo copy": {
-   "source": "M repo sync",
-   "kind": "wiring",
-   "closes": "copy and commit",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U36:birefringence": {
    "source": "referee gate",
    "kind": "gate",
@@ -1571,7 +1553,7 @@
   "[container] knob_MN3": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN3_derived into [5474492440754.385, 6017817705726.537] (open)",
+   "closes": "derive MN3_derived into [5436450305647.736, 5982332943780.838] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1580,7 +1562,7 @@
   "[container] knob_cpAD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive cpAD_derived into [0.8688999613180398, 1.0] (open)",
+   "closes": "derive cpAD_derived into [0.8628619934004025, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1643,7 +1625,7 @@
   "[container] knob_MN2": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN2_derived into [12930007530396.592, 14897098405062.273] (open)",
+   "closes": "derive MN2_derived into [12840157174637.666, 14765826284636.355] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1805,7 +1787,7 @@
   "[container] knob_hid": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive hid_derived into [0.001, 0.5240676524926171] (open)",
+   "closes": "derive hid_derived into [0.001, 0.5277348712328376] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1814,7 +1796,7 @@
   "[container] knob_w0": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive w0_derived into [-1.0296508487885199, -0.8895777180989581] (open)",
+   "closes": "derive w0_derived into [-0.9369637251875129, -0.7618277180989579] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1823,7 +1805,7 @@
   "[container] knob_wa": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive wa_derived into [-0.4723332722981771, -0.11523531151591072] (open)",
+   "closes": "derive wa_derived into [-0.8173332722981772, -0.37302289283251466] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1836,6 +1818,24 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "dupes.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 18:10",
+   "prepared": []
+  },
+  "regress.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 18:10",
    "prepared": []
   },
   "post.py not in the repo copy": {

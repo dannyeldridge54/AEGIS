@@ -21,6 +21,7 @@ LAYERS = [
  ('L4 the sky', ['knob_w0', 'knob_wa', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_hid', 'W0', 'g_s', 'p', 'thread_amp'], []),
 ]
 TOL = 0.01
+PAIRS = [('knob_w0', 'knob_wa')]   # C170: slide together along one line - squeezed as a box
 _GB = {}
 def _G(cand):
     if cand not in _GB: _GB[cand] = __import__('field').wire(cand)[0]
@@ -126,10 +127,29 @@ def breathe_layer(cand, name, members, held, prev, max_beats=14):
                 step = step*2 if lin else step**2
             res.append(last_good)
         exhale[k] = tuple(res)
+    # C170 PAIRS: containers that slide together along one line (w0, wa) - their allowed region is a diagonal band, not a box, so it is MAPPED as a region
+    # (25 x 25 grid over the pair, everything else held at its centre): the allowed cells, their outline (projections) and centroid. A grid cannot drift between breaths.
+    REG2 = {}
+    for a_, b_ in PAIRS:
+        if a_ in inhale and b_ in inhale:
+            xa = [B[a_][0] + (B[a_][1] - B[a_][0])*j/24 for j in range(25)]; xb = [B[b_][0] + (B[b_][1] - B[b_][0])*j/24 for j in range(25)]
+            S2 = {(x, y): score(cand, {**held, **centre, a_: x, b_: y})[0] for x in xa for y in xb}; best = min(S2.values()); cells = [c for c, s in S2.items() if s == best]
+            inhale[a_] = exhale[a_] = (min(c[0] for c in cells), max(c[0] for c in cells)); inhale[b_] = exhale[b_] = (min(c[1] for c in cells), max(c[1] for c in cells))
+            centre[a_] = sum(c[0] for c in cells)/len(cells); centre[b_] = sum(c[1] for c in cells)/len(cells)
+            REG2[(a_, b_)] = dict(cells=cells, n_cells=len(cells), of=len(S2), best_score=best, centroid=(centre[a_], centre[b_]))
     out = {}
     for k in members:
         i, e = inhale[k], exhale[k]; solid = all(abs(a - b) <= 0.05*max(abs(a), abs(b), 1e-12) for a, b in zip(i, e))
-        out[k] = dict(window=i, exhale_reach=e, solid=solid, walls=dict(lo=_wall(walls[(k, 'lo')], L_ref), hi=_wall(walls[(k, 'hi')], L_ref)),
+        isl = None
+        if not solid:   # C170: map the homes - a grid across the box, runs of the best score are the islands (not merged into one band)
+            lin = is_lin(k, B[k]); lo_b, hi_b = B[k]; xs = [lo_b + (hi_b - lo_b)*j/40 if lin else lo_b*(hi_b/lo_b)**(j/40) for j in range(41)]
+            sc_ = [score(cand, {**held, **centre, k: x})[0] for x in xs]; isl = []; run_ = None
+            for x, s in zip(xs, sc_):
+                if s <= s_ref: run_ = [x, x] if run_ is None else [run_[0], x]
+                elif run_: isl.append(run_); run_ = None
+            if run_: isl.append(run_)
+        pr = next((dict(partner=(b_ if k == a_ else a_), **{kk: vv for kk, vv in r2.items() if kk != 'cells'}, cells=r2['cells']) for (a_, b_), r2 in REG2.items() if k in (a_, b_)), None)
+        out[k] = dict(window=i, exhale_reach=e, solid=solid, islands=isl, region=pr, walls=dict(lo=_wall(walls[(k, 'lo')], L_ref), hi=_wall(walls[(k, 'hi')], L_ref)),
                       levels=dict(lo=walls[(k, 'lo')]['levels'], hi=walls[(k, 'hi')]['levels']), centre=centre[k])
     out.update(quiet); centre.update({k: v.get('centre', centre_of(cand, k, prev)) for k, v in quiet.items()})
     return out, log, centre
@@ -186,7 +206,7 @@ def run(cand):
     walls = {}
     for k, v in {**{kk: vv for L_ in rep['layers'].values() for kk, vv in L_['containers'].items()}, **rep['joint']['containers']}.items():
         if k in CF.BOX and WH.CFG['candidates'][cand]['field']['master'].get(k) is not None:
-            walls[k] = dict(band=tuple(v['window']), low=v['walls']['lo'] or ['box edge'], high=v['walls']['hi'] or ['box edge'])
+            walls[k] = dict(band=tuple(v['window']), low=v['walls']['lo'] or ['box edge'], high=v['walls']['hi'] or ['box edge'], islands=v.get('islands'))
     M = WH.CFG['candidates'][cand]['field']['master']
     json.dump(dict(state={k: M.get(k) for k in walls}, history=[dict(cycle=1, order=list(walls), moved=[], walls=walls, source='lungs C168')]), open(os.path.join(HERE, 'cloud_runs', f'C139_compass_{cand}.json'), 'w'), indent=1, default=float)
     rep['seconds'] = time.time() - t0; json.dump(rep, open(pf, 'w'), indent=1, default=float); return rep

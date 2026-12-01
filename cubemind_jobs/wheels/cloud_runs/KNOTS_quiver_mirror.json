@@ -144,6 +144,21 @@
   "what": "effective CP phase of the L Hu1 Affleck-Dine field (>= this value gives eta_B)",
   "goalpost": "G24"
  },
+ "dial_g_s": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   0.09932512334370037,
+   0.1389621931453583
+  ],
+  "ties": [
+   "U36:matter_asymmetry",
+   "U40:nu_osc_scale"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial g_s: the band the whole field allows",
+  "pinned": true
+ },
  "dial_p": {
   "kind": "compass",
   "target": null,
@@ -164,8 +179,8 @@
   "kind": "compass",
   "target": null,
   "band": [
-   8.422572819145849,
-   9.9786252663956
+   8.305922961236062,
+   9.878964372378583
   ],
   "ties": [
    "U36:matter_asymmetry",
@@ -173,22 +188,6 @@
   ],
   "role": "?",
   "what": "chosen/assumed dial W0: the band the whole field allows",
-  "pinned": true
- },
- "dial_g_s": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   0.09746032009177727,
-   0.13310531786729846
-  ],
-  "ties": [
-   "U36:matter_asymmetry",
-   "U40:nu_osc_scale",
-   "U45:LVS_closure"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial g_s: the band the whole field allows",
   "pinned": true
  },
  "dial_thread_amp": {
@@ -223,7 +222,7 @@
   "kind": "compass",
   "target": null,
   "band": [
-   2.1632022634692396e-09,
+   2.1843792293140414e-09,
    1.0
   ],
   "ties": [
