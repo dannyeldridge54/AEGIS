@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 05:04",
+ "t": "2026-12-01 05:09",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -2273,7 +2273,7 @@
   "[container] knob_zGM": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive zGM_derived into [0.3, 10.0] (open)",
+   "closes": "derive zGM_derived into [4.098725745347756, 10.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",

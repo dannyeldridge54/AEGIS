@@ -170,23 +170,6 @@
   "what": "chosen/assumed dial thread_amp: the band the whole field allows",
   "pinned": false
  },
- "dial_W0": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   6.880501203723415,
-   13.627211299206834
-  ],
-  "ties": [
-   "U40:nu_osc_scale",
-   "U55:knob_down",
-   "U55:knob_up",
-   "U60:moduli_last"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial W0: the band the whole field allows",
-  "pinned": true
- },
  "dial_g_s": {
   "kind": "compass",
   "target": null,
@@ -203,6 +186,23 @@
   ],
   "role": "?",
   "what": "chosen/assumed dial g_s: the band the whole field allows",
+  "pinned": true
+ },
+ "dial_W0": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   6.880501203723415,
+   13.627211299206834
+  ],
+  "ties": [
+   "U40:nu_osc_scale",
+   "U55:knob_down",
+   "U55:knob_up",
+   "U60:moduli_last"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial W0: the band the whole field allows",
   "pinned": true
  },
  "dial_p": {

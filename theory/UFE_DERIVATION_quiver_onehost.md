@@ -1,5 +1,5 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_onehost`
-Generated 2026-12-01 05:01 by equation.py from the live wheel. Lights: **{'IN': 89, 'EDGE': 12, 'OUT': 24}**.
+Generated 2026-12-01 05:09 by equation.py from the live wheel. Lights: **{'IN': 89, 'EDGE': 12, 'OUT': 24}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
 One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 20 master choices; everything else flows along strings and is scored by 130 lenses against 105 registry anchors plus 1645 cosmological notes.
@@ -24,7 +24,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 ## 3. Particles
 - 3 families from the quiver; Higgs from the quiver; proton protected (U23 None); superpartners heavy -> SM values for g-2, EDMs, mu->e gamma (U43 IN).
 - Flavour (fermion wheel, PREREG C114): dP1 structure + one first-family term: chi2 181 over 15 anchors with k = 11 -> up/down/lepton masses OUT, CKM EDGE. The cubic superpotential at every del Pezzo point leaves (0, M, M); the hierarchy needs quartic terms (G48), leptons from D7 states (G49).
-- Neutrinos (inverse seesaw): m3 = 0.0000 eV, sum 0.0086 eV (U40 EDGE, oscillation scale OUT).
+- Neutrinos (inverse seesaw): m3 = 0.0000 eV, sum 0.0087 eV (U40 EDGE, oscillation scale OUT).
 
 ## 4. The dark wall (mirror across the flip)
 - Dilations (chosen, compass-pinned): d_p = None, d_e = None, d_alpha = None, xi = 0.2; kappa from gravity = 1.13e-05.
@@ -43,7 +43,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - **geometry** (20): NY_d, NY_u, N_O3, Y_massless_clean, bulk_min, d7_tadpole_eff, dPn_available, fS_fold_over_v6, fold_O7_spin, fold_h21m, fold_room_whitney, higgs_genus, higgs_parity, ps_baryon_protected, ps_vectorlike, quiver_singlets, thread_on_visible, visible_local, visible_mode, yukawa_points
 - **string** (74): AD_tuning_P, H_INF, LamD_ratio, M_PS, M_s_in, Omega_mono_in, T_rh, Vol, W0, W0_explicit, W0_m, a23_split, alphaEM_inv_MZ, alpha_G_inv, chi, dD_a, dD_e, dD_h, dD_p, dN_axion, dN_base, fold_tadpole, gs_m, hyperD7_dev, infl_As, infl_ns, kappa_D, knob_B, knob_EWSB, knob_Li7, knob_M1, knob_NO3, knob_OmegaL, knob_S8, knob_W0flux, knob_beta, knob_btau, knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd, knob_eps_down, knob_eps_lepton, knob_eps_up, knob_hid, knob_mgD, knob_n_dark, knob_nuCP, knob_pmns12, knob_pmns13, knob_pmns23, knob_q_down, knob_q_lepton, knob_q_up, knob_zD, knob_zGM, m32, mnu1_pred_eV, nu_m2_knob, nu_m3_knob, ps_coupling_match, ps_first_order, ps_restored, psi_massive, r_infl, room_left, rotation_mechanism, seq_power, sin2w_pred, thread_static, visible_p, w0_thread, wa_thread, yt_hi
 - **registry** (4): alpha_s_in, m_h, m_t, wino_target_lo
-- Compass bands (C139): thread_amp 1e-06..0.0943; g_s 0.12..0.12; p 0.628..1.31; W0 10.8..14.1; lamHD 1e-09..2.53e-05; dark_mismatch 2.15e-07..1; theta2_D 1e-25..3.98e-20
+- Compass bands (C139): thread_amp 1e-06..0.0943; g_s 0.12..0.12; p 0.681..1.31; W0 10.8..14.1; lamHD 1e-09..2.53e-05; dark_mismatch 2.15e-07..1; theta2_D 1e-25..3.98e-20
 
 ## 7. What is still OUT / EDGE
 - U36:birefringence: EDGE

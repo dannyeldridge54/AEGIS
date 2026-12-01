@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-12-01 04:55",
+ "t": "2026-12-01 05:07",
  "layers": {
   "R1 at the Big Bang (strings, inflation, unification)": {
    "visible": [
@@ -2189,32 +2189,6 @@
      },
      "centre": 10000000000000.0
     },
-    "knob_nuCP": {
-     "window": [
-      1.0,
-      359.0
-     ],
-     "exhale_reach": [
-      1.0,
-      359.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 18.947295321496416
-    },
     "knob_zGM": {
      "window": [
       3.0393957092466914,
@@ -2365,19 +2339,46 @@
       ]
      },
      "centre": 0.009035116933931577
+    },
+    "knob_nuCP": {
+     "window": [
+      1.0,
+      359.0
+     ],
+     "exhale_reach": [
+      1.0,
+      359.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 18.947295321496416,
+     "quiet": true
     }
    },
    "beats": [
     {
      "beat": 1,
      "phase": "inhale",
-     "score": 124,
+     "score": 136,
      "open_walls": 28
     },
     {
      "beat": 2,
      "phase": "inhale",
-     "score": 124,
+     "score": 136,
      "open_walls": 0
     }
    ]
@@ -2770,58 +2771,6 @@
       ]
      },
      "centre": 0.005202486207364301
-    },
-    "knob_tauY": {
-     "window": [
-      1.0,
-      10000.0
-     ],
-     "exhale_reach": [
-      1.0,
-      10000.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 100.0
-    },
-    "knob_EWSB": {
-     "window": [
-      1e-12,
-      1.0
-     ],
-     "exhale_reach": [
-      1e-12,
-      1.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 1e-06
     },
     "knob_Li7": {
      "window": [
@@ -3218,6 +3167,60 @@
       "hi": []
      },
      "centre": 4.36565038373609e-08
+    },
+    "knob_tauY": {
+     "window": [
+      1.0,
+      10000.0
+     ],
+     "exhale_reach": [
+      1.0,
+      10000.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 100.0,
+     "quiet": true
+    },
+    "knob_EWSB": {
+     "window": [
+      1e-12,
+      1.0
+     ],
+     "exhale_reach": [
+      1e-12,
+      1.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 1e-06,
+     "quiet": true
     }
    },
    "beats": [
@@ -4124,12 +4127,12 @@
   "containers": {
    "W0": {
     "window": [
-     2.060002775091927,
-     300
+     2.3605829551327475,
+     99.92737022497704
     ],
     "exhale_reach": [
-     2.0343457815014907,
-     300
+     2.3605829551327475,
+     99.92737022497704
     ],
     "solid": true,
     "islands": null,
@@ -4137,67 +4140,130 @@
     "walls": {
      "lo": [
       "U39:lvs_barrier",
-      "U24:Neff",
-      "U19:Yp19"
+      "U40:nu_inverse",
+      "U24:Neff"
      ],
      "hi": [
-      "box edge"
+      "U40:nu_inverse",
+      "U45:LVS_closure",
+      "U60:moduli_last"
      ]
     },
     "levels": {
      "lo": [
       {
-       "beat": 2,
-       "inside": 2.060002775091927,
-       "outside": 0.8437771366776533,
-       "half_gap": 0.720703125
+       "beat": 1,
+       "inside": 24.85962253389174,
+       "outside": 2.060002775091927,
+       "half_gap": 5.533880836102852
       },
       {
-       "beat": 2,
-       "inside": 2.060002775091927,
-       "outside": 1.3184017760588331,
-       "half_gap": 0.2812500000000001
+       "beat": 1,
+       "inside": 7.156178547769388,
+       "outside": 2.060002775091927,
+       "half_gap": 1.2369342008410755
       },
       {
-       "beat": 2,
-       "inside": 2.060002775091927,
-       "outside": 1.6480022200735416,
-       "half_gap": 0.125
+       "beat": 1,
+       "inside": 3.8394983614345057,
+       "outside": 2.060002775091927,
+       "half_gap": 0.4319158226044548
       },
       {
-       "beat": 2,
-       "inside": 2.060002775091927,
-       "outside": 1.8425224955775037,
-       "half_gap": 0.05901699437494745
+       "beat": 1,
+       "inside": 2.8123615129488577,
+       "outside": 2.060002775091927,
+       "half_gap": 0.1826110981387773
       },
       {
-       "beat": 2,
-       "inside": 2.060002775091927,
-       "outside": 1.9482303390664464,
-       "half_gap": 0.028685631720282045
+       "beat": 1,
+       "inside": 2.406963340235239,
+       "outside": 2.060002775091927,
+       "half_gap": 0.08421361595685928
       },
       {
-       "beat": 2,
-       "inside": 2.060002775091927,
-       "outside": 2.00333719203612,
-       "half_gap": 0.01414279714894473
+       "beat": 1,
+       "inside": 2.406963340235239,
+       "outside": 2.2267355389513876,
+       "half_gap": 0.04046906292444674
       },
       {
-       "beat": 2,
-       "inside": 2.060002775091927,
-       "outside": 2.0314724155250734,
-       "half_gap": 0.007022088842756791
+       "beat": 1,
+       "inside": 2.406963340235239,
+       "outside": 2.315096285396127,
+       "half_gap": 0.01984087128872758
       },
       {
-       "beat": 2,
-       "inside": 2.060002775091927,
-       "outside": 2.0456878582775895,
-       "half_gap": 0.0034988028003427596
+       "beat": 1,
+       "inside": 2.3605829551327475,
+       "outside": 2.315096285396127,
+       "half_gap": 0.009823926119953419
+      },
+      {
+       "beat": 1,
+       "inside": 2.3605829551327475,
+       "outside": 2.3377289900237015,
+       "half_gap": 0.004888069833281716
       }
      ],
-     "hi": []
+     "hi": [
+      {
+       "beat": 1,
+       "inside": 24.85962253389174,
+       "outside": 300,
+       "half_gap": 5.533880836102852
+      },
+      {
+       "beat": 1,
+       "inside": 86.3590571982321,
+       "outside": 300,
+       "half_gap": 1.2369342008410755
+      },
+      {
+       "beat": 1,
+       "inside": 86.3590571982321,
+       "outside": 160.95874365647126,
+       "half_gap": 0.4319158226044548
+      },
+      {
+       "beat": 1,
+       "inside": 86.3590571982321,
+       "outside": 117.89930173662937,
+       "half_gap": 0.18261109813877718
+      },
+      {
+       "beat": 1,
+       "inside": 86.3590571982321,
+       "outside": 100.90427415280881,
+       "half_gap": 0.08421361595685928
+      },
+      {
+       "beat": 1,
+       "inside": 93.3487974379344,
+       "outside": 100.90427415280881,
+       "half_gap": 0.04046906292444685
+      },
+      {
+       "beat": 1,
+       "inside": 97.05304038778151,
+       "outside": 100.90427415280881,
+       "half_gap": 0.01984087128872758
+      },
+      {
+       "beat": 1,
+       "inside": 98.95992418475436,
+       "outside": 100.90427415280881,
+       "half_gap": 0.00982392611995353
+      },
+      {
+       "beat": 1,
+       "inside": 99.92737022497704,
+       "outside": 100.90427415280881,
+       "half_gap": 0.004888069833281716
+      }
+     ]
     },
-    "centre": 24.85962253389174
+    "centre": 15.358608234612941
    },
    "g_s": {
     "window": [
@@ -4389,11 +4455,11 @@
    "knob_hid": {
     "window": [
      0.001,
-     0.38411930186224724
+     0.45094149749204104
     ],
     "exhale_reach": [
      0.001,
-     0.38411930186224724
+     0.45094149749204104
     ],
     "solid": true,
     "islands": null,
@@ -4429,46 +4495,46 @@
       },
       {
        "beat": 2,
-       "inside": 0.38411930186224724,
-       "outside": 0.42945843521687316,
-       "half_gap": 0.05901699437494734
+       "inside": 0.42945843521687316,
+       "outside": 0.480149127327809,
+       "half_gap": 0.05901699437494745
       },
       {
        "beat": 2,
-       "inside": 0.38411930186224724,
-       "outside": 0.4061567115219918,
+       "inside": 0.42945843521687316,
+       "outside": 0.45409700824047283,
        "half_gap": 0.028685631720282045
       },
       {
        "beat": 2,
-       "inside": 0.38411930186224724,
-       "outside": 0.3949843445967114,
+       "inside": 0.44160592228322415,
+       "outside": 0.45409700824047283,
        "half_gap": 0.014142797148944841
       },
       {
        "beat": 2,
-       "inside": 0.38411930186224724,
-       "outside": 0.3895139415900361,
+       "inside": 0.4478079143227449,
+       "outside": 0.45409700824047283,
        "half_gap": 0.007022088842756791
       },
       {
        "beat": 2,
-       "inside": 0.38411930186224724,
-       "outside": 0.3868072172402899,
+       "inside": 0.45094149749204104,
+       "outside": 0.45409700824047283,
        "half_gap": 0.0034988028003427596
       }
      ]
     },
-    "centre": 0.019598961754701376
+    "centre": 0.021235383149169715
    },
    "p": {
     "window": [
-     0.7082146037572526,
+     0.6691743655527678,
      1.3581290656711444
     ],
     "exhale_reach": [
-     0.7082146037572526,
-     1.3684451682412062
+     0.6691743655527678,
+     1.3581290656711444
     ],
     "solid": true,
     "islands": null,
@@ -4479,7 +4545,8 @@
       "U13:stability"
      ],
      "hi": [
-      "U48:self_interaction"
+      "U48:self_interaction",
+      "U57:cluster"
      ]
     },
     "levels": {
@@ -4504,15 +4571,15 @@
       },
       {
        "beat": 2,
-       "inside": 0.7082146037572526,
-       "outside": 0.682187778287596,
-       "half_gap": 0.013013412734828311
+       "inside": 0.682187778287596,
+       "outside": 0.6561609528179395,
+       "half_gap": 0.013013412734828256
       },
       {
        "beat": 2,
-       "inside": 0.7082146037572526,
-       "outside": 0.6952011910224243,
-       "half_gap": 0.006506706367414183
+       "inside": 0.6691743655527678,
+       "outside": 0.6561609528179395,
+       "half_gap": 0.006506706367414128
       }
      ],
      "hi": [
@@ -4554,7 +4621,7 @@
       }
      ]
     },
-    "centre": 1.0331718347141985
+    "centre": 1.0136517156119562
    },
    "thread_amp": {
     "window": [
@@ -6186,84 +6253,6 @@
     },
     "centre": 0.5593515625000001
    },
-   "knob_MN3": {
-    "window": [
-     10000000000.0,
-     1e+17
-    ],
-    "exhale_reach": [
-     10000000000.0,
-     1e+17
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "box edge"
-     ],
-     "hi": [
-      "box edge"
-     ]
-    },
-    "levels": {
-     "lo": [],
-     "hi": []
-    },
-    "centre": 31622776601683.793
-   },
-   "knob_MN2": {
-    "window": [
-     100000000000.0,
-     1000000000000000.0
-    ],
-    "exhale_reach": [
-     100000000000.0,
-     1000000000000000.0
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "box edge"
-     ],
-     "hi": [
-      "box edge"
-     ]
-    },
-    "levels": {
-     "lo": [],
-     "hi": []
-    },
-    "centre": 10000000000000.0
-   },
-   "knob_nuCP": {
-    "window": [
-     1.0,
-     359.0
-    ],
-    "exhale_reach": [
-     1.0,
-     359.0
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "box edge"
-     ],
-     "hi": [
-      "box edge"
-     ]
-    },
-    "levels": {
-     "lo": [],
-     "hi": []
-    },
-    "centre": 18.947295321496416
-   },
    "knob_zGM": {
     "window": [
      3.0393957092466914,
@@ -6786,58 +6775,6 @@
      ]
     },
     "centre": 0.005202486207364301
-   },
-   "knob_tauY": {
-    "window": [
-     1.0,
-     10000.0
-    ],
-    "exhale_reach": [
-     1.0,
-     10000.0
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "box edge"
-     ],
-     "hi": [
-      "box edge"
-     ]
-    },
-    "levels": {
-     "lo": [],
-     "hi": []
-    },
-    "centre": 100.0
-   },
-   "knob_EWSB": {
-    "window": [
-     1e-12,
-     1.0
-    ],
-    "exhale_reach": [
-     1e-12,
-     1.0
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "box edge"
-     ],
-     "hi": [
-      "box edge"
-     ]
-    },
-    "levels": {
-     "lo": [],
-     "hi": []
-    },
-    "centre": 1e-06
    },
    "knob_Li7": {
     "window": [
@@ -7448,7 +7385,8 @@
     "region": null,
     "walls": {
      "lo": [
-      "U48:self_interaction"
+      "U48:self_interaction",
+      "U57:cluster"
      ],
      "hi": [
       "box edge"
@@ -7599,7 +7537,7 @@
      "partner": "knob_wa",
      "n_cells": 8,
      "of": 625,
-     "best_score": 124,
+     "best_score": 116,
      "centroid": [
       -0.7942708333333335,
       -0.7916666666666667
@@ -7743,7 +7681,7 @@
      "partner": "knob_w0",
      "n_cells": 8,
      "of": 625,
-     "best_score": 124,
+     "best_score": 116,
      "centroid": [
       -0.7942708333333335,
       -0.7916666666666667
@@ -7789,7 +7727,8 @@
      ],
      "hi": [
       "U58:drift",
-      "U59:coupled"
+      "U59:coupled",
+      "U60:moduli_last"
      ]
     },
     "levels": {
@@ -7983,32 +7922,201 @@
      ]
     },
     "centre": 8.407983619561982e-13
+   },
+   "knob_MN3": {
+    "window": [
+     10000000000.0,
+     1e+17
+    ],
+    "exhale_reach": [
+     10000000000.0,
+     1e+17
+    ],
+    "solid": true,
+    "islands": null,
+    "region": null,
+    "walls": {
+     "lo": [
+      "box edge"
+     ],
+     "hi": [
+      "box edge"
+     ]
+    },
+    "levels": {
+     "lo": [],
+     "hi": []
+    },
+    "centre": 31622776601683.793,
+    "quiet": true
+   },
+   "knob_MN2": {
+    "window": [
+     100000000000.0,
+     1000000000000000.0
+    ],
+    "exhale_reach": [
+     100000000000.0,
+     1000000000000000.0
+    ],
+    "solid": true,
+    "islands": null,
+    "region": null,
+    "walls": {
+     "lo": [
+      "box edge"
+     ],
+     "hi": [
+      "box edge"
+     ]
+    },
+    "levels": {
+     "lo": [],
+     "hi": []
+    },
+    "centre": 10000000000000.0,
+    "quiet": true
+   },
+   "knob_nuCP": {
+    "window": [
+     1.0,
+     359.0
+    ],
+    "exhale_reach": [
+     1.0,
+     359.0
+    ],
+    "solid": true,
+    "islands": null,
+    "region": null,
+    "walls": {
+     "lo": [
+      "box edge"
+     ],
+     "hi": [
+      "box edge"
+     ]
+    },
+    "levels": {
+     "lo": [],
+     "hi": []
+    },
+    "centre": 18.947295321496416,
+    "quiet": true
+   },
+   "knob_tauY": {
+    "window": [
+     1.0,
+     10000.0
+    ],
+    "exhale_reach": [
+     1.0,
+     10000.0
+    ],
+    "solid": true,
+    "islands": null,
+    "region": null,
+    "walls": {
+     "lo": [
+      "box edge"
+     ],
+     "hi": [
+      "box edge"
+     ]
+    },
+    "levels": {
+     "lo": [],
+     "hi": []
+    },
+    "centre": 100.0,
+    "quiet": true
+   },
+   "knob_EWSB": {
+    "window": [
+     1e-12,
+     1.0
+    ],
+    "exhale_reach": [
+     1e-12,
+     1.0
+    ],
+    "solid": true,
+    "islands": null,
+    "region": null,
+    "walls": {
+     "lo": [
+      "box edge"
+     ],
+     "hi": [
+      "box edge"
+     ]
+    },
+    "levels": {
+     "lo": [],
+     "hi": []
+    },
+    "centre": 1e-06,
+    "quiet": true
    }
   },
   "beats": [
    {
     "beat": 1,
     "phase": "inhale",
-    "score": 124,
-    "open_walls": 58
+    "score": 116,
+    "open_walls": 57
    },
    {
     "beat": 2,
     "phase": "inhale",
-    "score": 124,
+    "score": 116,
     "open_walls": 0
    }
   ],
-  "cross_ring": []
+  "cross_ring": [
+   {
+    "container": "W0",
+    "ring_window": [
+     2.060002775091927,
+     300
+    ],
+    "joint_window": [
+     2.3605829551327475,
+     99.92737022497704
+    ]
+   },
+   {
+    "container": "knob_hid",
+    "ring_window": [
+     0.001,
+     0.38411930186224724
+    ],
+    "joint_window": [
+     0.001,
+     0.45094149749204104
+    ]
+   },
+   {
+    "container": "p",
+    "ring_window": [
+     0.7082146037572526,
+     1.3581290656711444
+    ],
+    "joint_window": [
+     0.6691743655527678,
+     1.3581290656711444
+    ]
+   }
+  ]
  },
  "explore": {
   "dark_proton": {
    "window": [
-    0.9961869562153131,
+    1.1294128722842984,
     1000000000.0
    ],
    "exhale_reach": [
-    0.9961869562153131,
+    1.1294128722842984,
     1000000000.0
    ],
    "solid": true,
@@ -8068,39 +8176,39 @@
      },
      {
       "beat": 4,
-      "inside": 1.010177582836392,
-      "outside": 0.9035302978274388,
-      "half_gap": 0.05901699437494745
+      "inside": 1.1294128722842984,
+      "outside": 1.010177582836392,
+      "half_gap": 0.05901699437494734
      },
      {
       "beat": 4,
-      "inside": 1.010177582836392,
-      "outside": 0.9553669725706282,
+      "inside": 1.1294128722842984,
+      "outside": 1.0681327470630508,
       "half_gap": 0.028685631720282045
      },
      {
       "beat": 4,
-      "inside": 1.010177582836392,
-      "outside": 0.9823900951623641,
-      "half_gap": 0.014142797148944841
+      "inside": 1.1294128722842984,
+      "outside": 1.0983455166027667,
+      "half_gap": 0.01414279714894473
      },
      {
       "beat": 4,
-      "inside": 0.9961869562153131,
-      "outside": 0.9823900951623641,
-      "half_gap": 0.007022088842756902
+      "inside": 1.1294128722842984,
+      "outside": 1.1137708761980232,
+      "half_gap": 0.007022088842756791
      },
      {
       "beat": 4,
-      "inside": 0.9961869562153131,
-      "outside": 0.9892644735943301,
+      "inside": 1.1294128722842984,
+      "outside": 1.1215646055191868,
       "half_gap": 0.0034988028003427596
      }
     ],
     "hi": []
    },
-   "centre": 31562.429504322274
+   "centre": 33606.73849519317
   }
  },
- "seconds": 94.60261249542236
+ "seconds": 42.085277795791626
 }

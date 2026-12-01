@@ -190,11 +190,11 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.6277685584796482,
+   0.6813764972798475,
    1.3139501751221996
   ],
   "ties": [
-   "U12h:higgs_tanb",
+   "U36:matter_asymmetry",
    "U38:soft_scale",
    "U48:self_interaction",
    "U56:alpha_MZ"
