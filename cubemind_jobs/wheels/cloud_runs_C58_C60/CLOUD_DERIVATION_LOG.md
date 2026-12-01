@@ -2618,3 +2618,6 @@ Not-IN at rest: 66 → 70 (one-host rest at g_s 0.12 is 66; the fitted count is 
 - The blow-up branch removes the barrier wall. It moves the pressure onto reheating, where T_rh drops to 137 GeV, and onto the modulus (BBN, N_eff).
 - Whether a z / knob re-fit restores BBN and N_eff is the real test. It needs the fit-all machinery for a new candidate (lungs and containers files). Too heavy and too risky to set up unattended tonight, so it is left for the next session.
 - G49 status: exit found (COBE IN); viability open (reheating and BBN).
+
+## C226 — balancing started (Danny 04:02: "Get them balanced")
+New candidate **quiver_onehost_bu**: the one-host with the blow-up inflaton (g_s 0.084, r 7e-13). At rest: Vol 4.5e6, m32 3.1e11, T_rh 137 GeV, 70 not IN. Running in the background (nice 19): breathe → containers → lungs → fit-all for all three candidates. Results go into a C226 addendum.
