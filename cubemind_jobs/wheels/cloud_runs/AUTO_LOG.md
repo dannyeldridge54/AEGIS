@@ -442,3 +442,13 @@ ZeroDivisionError: float division by zero
 - quiver_mirror: 90/133 gates closed; containers not solid both ways: none
 - quiver_onehost: 81/124 gates closed; containers not solid both ways: none
 - TEETH: all PASS
+
+## SLOW track 2026-12-01 01:35
+- controls: 25/25 PASS
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+
+## AUTO turn 2026-12-01 01:39
+- quiver_mirror: 90/133 gates closed; containers not solid both ways: none
+- quiver_onehost: 81/124 gates closed; containers not solid both ways: none
+- TEETH: all PASS

@@ -10,7 +10,7 @@ Counts: {'walls': 30, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
 | U36:matter_asymmetry | EDGE | knob_cpAD | derivation - the AD CP phase (G24) |
-| U39:lvs_barrier | EDGE | W0 | unclassified |
+| U39:lvs_barrier | EDGE | W0 | derivation - inflation scale vs the LVS volume barrier (G49 one-host / G50 mirror inflaton) |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |
 | U42:CKM | EDGE | knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:PMNS | OUT | knob_pmns12, knob_pmns13, knob_pmns23 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |

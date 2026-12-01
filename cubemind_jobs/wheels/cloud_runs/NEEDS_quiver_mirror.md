@@ -44,8 +44,8 @@
 
 ## Breath
 - not solid both ways (two homes or leaning): []
-- couplings between rings (joint breath): []
+- couplings between rings (joint breath): ['W0', 'knob_mgD', 'dark_mismatch']
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 223, 'closed': 84, 'working': 5}
-## Teething: {'T2 wiring': "unwired dials []; loose data/strings ['T_AD_eff']"}
+## Teething: all PASS
