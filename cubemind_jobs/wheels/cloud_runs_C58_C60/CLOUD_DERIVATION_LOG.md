@@ -2207,3 +2207,26 @@ At the fitted W0 7.8, the mirror's q rises to ~9.7, just inside EDGE.
 - **Correction.** C148's prediction "r separates the candidates (5.4e-4 vs ≤ 4.9e-6)" is superseded. The one-host's 5.4e-4 fails its own volume stability.
 
 Controls: 25/25 PASS.
+
+## C207 — the mirror host has room for a blow-up inflaton (lock PREREG_C207)
+
+Housekeeping first: the 00:13 turn's T5 failure (gate cards out of step for the new U39 light) was cleared by regenerating gates_<cand>.json for both candidates.
+
+The host adf9c88ce30c:x1 has 14 toric divisors. Topological del Pezzos, besides D5 (P², the quiver) and D6 (dP8, LVS): a P² image pair (10, 0/1) and a dP1 image pair (11, 0/1). Neither pair's images intersect each other.
+
+Joint shrinkability, max Vol/τ^{3/2} with all listed cycles small at once (fold_board.maxratio, threshold 1e3 as in C110):
+
+| cycles small together | ratio | |
+|---|---|---|
+| D5 + D6 (control) | 6.3e13 | shrinkable (PASS) |
+| + P² pair | 5.7e13 | shrinkable |
+| + dP1 pair | 8.5e9 | shrinkable |
+| + both pairs | 1.7e8 | shrinkable |
+
+**Reading.** The geometry has room for Kähler-moduli (blow-up) inflation on the mirror. The P² image pair can shrink with the quiver and LVS cycles at essentially no cost in volume. So C206's mirror EDGE has a geometric way out: a blow-up inflaton with r ~ 1e-10, far below the barrier ceiling of 1e-7.
+
+**Not derived.**
+- Whether the instanton on an orientifold image pair gives the blow-up inflation potential (the caveat locked in the prereg).
+- The inflaton's n_s and the COBE normalisation at Vol 6.65e4. That is the next derivation (G50).
+
+Until those are derived, the mirror's r stays a fitted thread.
