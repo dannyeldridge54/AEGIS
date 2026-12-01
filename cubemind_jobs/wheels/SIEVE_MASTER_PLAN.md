@@ -257,3 +257,20 @@ Request: `{"verb": ..., ...}` → response `{"ok": true|false, "result": ..., "e
 - the click-through page (the 10:00 task);
 - discrete UFE lights → emitted pulls;
 - C287 data rail; O4; the geometry engine.
+
+## 14. Gap pass (10:00–10:20 CT, Danny 09:42: "keep going until filled, give me an equation")
+1. **Steerable lights:** 56 → 21. The 21 left are yes/no flags or do not apply.
+2. **Knob census C289:** 5 knobs retired on lbu (3–5 per candidate). The P1 prediction failed and is recorded: Fisher-dead does not mean switchable. Every remaining knob is mapped to the lights it holds.
+3. **C287 DES-Dovekie and C288 indirect detection:** scored, predictions met.
+4. **Honest scoreboard, lbu:** 131 scored lights, 128 IN, 96 IN with no knob, 3 EDGE (the LVS barrier, the O3 count, rolling dark energy).
+5. **The UFE equation:** written as a doc, "The UFE Equation" (https://claude.ai/artifact/4WKZQKZTdB6DdNnwCGZSVW). It holds the action, the chain from the centre to the numbers, the mirror pairs through time, the ledger, the scoreboard and the levers.
+
+**Remaining gaps are research problems**, ranked by how many lights each frees:
+1. flavour from the dP3 superpotential (14 knobs, 11 lights);
+2. the dark-energy thread without knobs (2 knobs, 5 lights);
+3. Z from the Kähler potential (5 lights; the quiver's 3 Higgs arrows lower the needed Z to 3.7, not to 1);
+4. M_N at the gravitino scale (pattern only);
+5. τ_Y on the host;
+6. the three walls.
+
+The cosmological constant and ⁷Li stay declared inputs.
