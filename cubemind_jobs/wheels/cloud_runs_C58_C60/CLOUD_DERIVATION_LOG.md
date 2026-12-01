@@ -3159,3 +3159,12 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
 **ADOPT.** θ12 = √(m_d/m_s) = 0.2243 against 0.2251 (−0.36σ), with the score and Φ unchanged.
 - knob_ckm12 is retired; the texture zero is a postulate of the lock-and-key kind.
 - Flavour knobs on the lead: 14 → 11 (C295 took 2, C299 took 1).
+
+## M6 — law discovery benchmark: the AI Feynman equations (sieve/discover.py; 2026-12-01)
+- **Setup:** 119 equations, with formulas and variable ranges from the PMLB metadata. 600 sampled points each (no noise), split 75/25. The cheapest solver runs first: a monomial log-linear fit with snapped exponents and constants. If that misses, gplearn genetic programming runs (population 600, 12 generations, 30 s cap).
+- **Result:**
+  - **36 of 119 recovered exactly** (sympy-equivalent to the truth), 30 %;
+  - 40 reach R² > 0.9999;
+  - 47 reach R² > 0.99.
+- **Reading:** the monomial path finds the product-of-powers laws. Sums, square roots of sums, exponentials and trigonometric forms are mostly missed by the short GP. Published modern methods reach roughly 20–70 % exact on this set, so this sits in the low-middle.
+- **Next upgrades** (not run): the AI Feynman tricks (separability, symmetry and dimensional reduction) before GP, and a longer GP budget.

@@ -1,0 +1,1081 @@
+{
+ "n": 119,
+ "solved_exact": 36,
+ "r2_gt_0_9999": 40,
+ "r2_gt_0_99": 47,
+ "rows": [
+  {
+   "name": "feynman_III_10_19",
+   "truth": "mom*sqrt(Bx**2+By**2+Bz**2)",
+   "found": "Bx*mom - Bx + By + Bz + mom - log(Abs(Bx)) + sin(Bx) + sqrt(Abs(Bx*mom)) - 1/Bz",
+   "r2": 0.9371294729411208,
+   "exact": false,
+   "seconds": 17.2,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_III_12_43",
+   "truth": "n*(h/(2*pi))",
+   "found": "h*n/(2*pi)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_III_13_18",
+   "truth": "2*E_n*d**2*k/(h/(2*pi))",
+   "found": "4*pi*E_n*d**2*k/h",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_III_14_14",
+   "truth": "I_0*(exp(q*Volt/(kb*T))-1)",
+   "found": "209*I_0*Volt**2*q**2/(125*T**2*kb**2)",
+   "r2": 0.9917461891593753,
+   "exact": false,
+   "seconds": 15.3,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_III_15_12",
+   "truth": "2*U*(1-cos(k*d))",
+   "found": "exp(sqrt(Abs(U))) + sqrt(Abs(cos(d + k) - 126/187))",
+   "r2": 0.2795252767546009,
+   "exact": false,
+   "seconds": 16.9,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_III_15_14",
+   "truth": "(h/(2*pi))**2/(2*E_n*d**2)",
+   "found": "h**2*sqrt(-160/439 + 51*pi/439)/(sqrt(pi)*E_n*d**2)",
+   "r2": 0.9999999999999915,
+   "exact": false,
+   "seconds": 0.1,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_III_15_27",
+   "truth": "2*pi*alpha/(n*d)",
+   "found": "2*pi*alpha/(d*n)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_III_17_37",
+   "truth": "beta*(1+alpha*cos(theta))",
+   "found": "alpha*cos(theta) + beta*cos(theta) + beta + cos(theta)*Abs(sqrt(beta)/sqrt(alpha))/sin(1/alpha)",
+   "r2": 0.868296380593667,
+   "exact": false,
+   "seconds": 8.7,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_III_19_51",
+   "truth": "-m*q**4/(2*(4*pi*epsilon)**2*(h/(2*pi))**2)*(1/n**2)",
+   "found": "-m*q**4/(8*epsilon**2*h**2*n**2)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_III_21_20",
+   "truth": "-rho_c_0*q*A_vec/m",
+   "found": "-A_vec*q*rho_c_0/m",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_III_4_32",
+   "truth": "1/(exp((h/(2*pi))*omega/(kb*T))-1)",
+   "found": "sqrt(Abs(((T + 1.385*kb)*(T - h + kb - omega + 2.809 + 1.41547*sqrt(Abs((kb/log(Abs(h)) - (T/log(Abs(h)) + exp(kb))*(T - h + 1.41547*kb/omega))*(T - h + 1.41547*kb/omega)))/omega - h/T)/(T + log(Abs(h))) + exp(1.41547*kb/omega))*(T - h + sqrt(Abs(T + h)))))",
+   "r2": 0.8598683930826336,
+   "exact": false,
+   "seconds": 24.9,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_III_4_33",
+   "truth": "(h/(2*pi))*omega/(exp((h/(2*pi))*omega/(kb*T))-1)",
+   "found": "T*kb",
+   "r2": 0.9739730709290356,
+   "exact": false,
+   "seconds": 20.5,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_III_7_38",
+   "truth": "2*mom*B/(h/(2*pi))",
+   "found": "4*pi*B*mom/h",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_III_8_54",
+   "truth": "sin(E_n*t/(h/(2*pi)))**2",
+   "found": "sin(1/h)",
+   "r2": -0.25810725122026046,
+   "exact": false,
+   "seconds": 18.8,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_III_9_52",
+   "truth": "(p_d*Ef*t/(h/(2*pi)))*sin((omega-omega_0)*t/2)**2/((omega-omega_0)*t/2)**2",
+   "found": "p_d*(h + p_d + t + exp(Ef))/h",
+   "r2": 0.392452405735662,
+   "exact": false,
+   "seconds": 17.9,
+   "nvars": 6
+  },
+  {
+   "name": "feynman_II_10_9",
+   "truth": "sigma_den/epsilon*1/(1+chi)",
+   "found": "518*sigma_den/(961*chi**(319/500)*epsilon)",
+   "r2": 0.98271990596536,
+   "exact": false,
+   "seconds": 15.5,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_II_11_20",
+   "truth": "n_rho*p_d**2*Ef/(3*kb*T)",
+   "found": "Ef*n_rho*p_d**2/(3*T*kb)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_II_11_27",
+   "truth": "n*alpha/(1-(n*alpha/3))*epsilon*Ef",
+   "found": "Ef*alpha*epsilon*n*(alpha*n + 373/500)",
+   "r2": 0.978643728400651,
+   "exact": false,
+   "seconds": 12.3,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_II_11_28",
+   "truth": "1+n*alpha/(1-(n*alpha/3))",
+   "found": "exp(alpha*n)",
+   "r2": 0.976144428698024,
+   "exact": false,
+   "seconds": 13.2,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_II_11_3",
+   "truth": "q*Ef/(m*(omega_0**2-omega**2))",
+   "found": "493*exp(log(Ef)*log(q))/(651*m*omega_0)",
+   "r2": 0.7953283027823382,
+   "exact": false,
+   "seconds": 12.7,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_II_13_17",
+   "truth": "1/(4*pi*epsilon*c**2)*2*I/r",
+   "found": "I/(2*pi*c**2*epsilon*r)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_II_13_23",
+   "truth": "rho_c_0/sqrt(1-v**2/c**2)",
+   "found": "Abs(rho_c_0 + 1000/(811*log(811*Abs(c*Abs(rho_c_0 + 1000/(811*log(811*Abs(c*rho_c_0)/1000)) - 1/rho_c_0))/1000)) - 1/rho_c_0)",
+   "r2": 0.9863582540097493,
+   "exact": false,
+   "seconds": 17.3,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_II_13_34",
+   "truth": "rho_c_0*v/sqrt(1-v**2/c**2)",
+   "found": "rho_c_0*v + 85/651",
+   "r2": 0.9797007698756269,
+   "exact": false,
+   "seconds": 16.3,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_II_15_4",
+   "truth": "-mom*B*cos(theta)",
+   "found": "(-B*mom + 1)*log(Abs(theta))*cos(theta)",
+   "r2": 0.8993064247056896,
+   "exact": false,
+   "seconds": 11.9,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_II_15_5",
+   "truth": "-p_d*Ef*cos(theta)",
+   "found": "(-Ef*p_d + 1)*log(Abs(theta))*cos(theta)",
+   "r2": 0.8993064247056896,
+   "exact": false,
+   "seconds": 9.5,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_II_21_32",
+   "truth": "q/(4*pi*epsilon*r*(1-v/c))",
+   "found": "497*q/(885*c*epsilon*r)",
+   "r2": 0.8454341060040393,
+   "exact": false,
+   "seconds": 17.2,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_II_24_17",
+   "truth": "sqrt(omega**2/c**2-pi**2/d**2)",
+   "found": "-371*c/(962*d) + omega/c",
+   "r2": 0.9938414070372342,
+   "exact": false,
+   "seconds": 16.7,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_II_27_16",
+   "truth": "epsilon*c*Ef**2",
+   "found": "Ef**2*c*epsilon",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_II_27_18",
+   "truth": "epsilon*Ef**2",
+   "found": "Ef**2*epsilon",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_II_2_42",
+   "truth": "kappa*(T2-T1)*A/d",
+   "found": "-2*T1 + 2*T2 + sin(T1) - sin(T2)",
+   "r2": 0.5647597682676693,
+   "exact": false,
+   "seconds": 8.2,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_II_34_11",
+   "truth": "g_*q*B/(2*m)",
+   "found": "B*g_*q/(2*m)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_II_34_2",
+   "truth": "q*v*r/2",
+   "found": "q*r*v/2",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_II_34_29a",
+   "truth": "q*h/(4*pi*m)",
+   "found": "h*q/(4*pi*m)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_II_34_29b",
+   "truth": "g_*mom*B*Jz/(h/(2*pi))",
+   "found": "2*pi*B*Jz*g_*mom/h",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_II_34_2a",
+   "truth": "q*v/(2*pi*r)",
+   "found": "q*v/(2*pi*r)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_II_35_18",
+   "truth": "n_0/(exp(mom*B/(kb*T))+exp(-mom*B/(kb*T)))",
+   "found": "exp(-B/(kb*n_0))",
+   "r2": 0.530122578046442,
+   "exact": false,
+   "seconds": 17.5,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_II_35_21",
+   "truth": "n_rho*mom*tanh(mom*B/(kb*T))",
+   "found": "sqrt(Abs((-B*mom*n_rho + T + kb)*(-B**2*mom*n_rho + T + n_rho)/B**3))",
+   "r2": 0.9437472217687484,
+   "exact": false,
+   "seconds": 20.1,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_II_36_38",
+   "truth": "mom*H/(kb*T)+(mom*alpha)/(epsilon*c**2*kb*T)*M",
+   "found": "mom + cos(T)",
+   "r2": 0.4797505526423259,
+   "exact": false,
+   "seconds": 13.7,
+   "nvars": 8
+  },
+  {
+   "name": "feynman_II_37_1",
+   "truth": "mom*(1+chi)*B",
+   "found": "B*mom*(chi + 18/25) + log(Abs(B*mom))",
+   "r2": 0.9980894686784839,
+   "exact": false,
+   "seconds": 16.4,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_II_38_14",
+   "truth": "Y/(2*(1+sigma))",
+   "found": "exp((log(Y) - 1043/500)*log(sigma))",
+   "r2": 0.7023640488732573,
+   "exact": false,
+   "seconds": 16.1,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_II_38_3",
+   "truth": "Y*A*x/d",
+   "found": "A*Y*x/d",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_II_3_24",
+   "truth": "Pwr/(4*pi*r**2)",
+   "found": "Pwr/(4*pi*r**2)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_II_4_23",
+   "truth": "q/(4*pi*epsilon*r)",
+   "found": "q/(4*pi*epsilon*r)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_II_6_11",
+   "truth": "1/(4*pi*epsilon)*p_d*cos(theta)/r**2",
+   "found": "0",
+   "r2": -0.3024959030379708,
+   "exact": false,
+   "seconds": 6.4,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_II_6_15a",
+   "truth": "p_d/(4*pi*epsilon)*3*z/r**5*sqrt(x**2+y**2)",
+   "found": "exp(-(-(log(p_d) + log(y))*log(z) + log(epsilon) + 5037/1000)*log(r))",
+   "r2": 0.7373996348207761,
+   "exact": false,
+   "seconds": 15.7,
+   "nvars": 6
+  },
+  {
+   "name": "feynman_II_6_15b",
+   "truth": "p_d/(4*pi*epsilon)*3*cos(theta)*sin(theta)/r**3",
+   "found": "0",
+   "r2": -0.11934883605845825,
+   "exact": false,
+   "seconds": 7.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_II_8_31",
+   "truth": "epsilon*Ef**2/2",
+   "found": "Ef**2*epsilon/2",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_II_8_7",
+   "truth": "3/5*q**2/(4*pi*epsilon*d)",
+   "found": "3*q**2/(20*pi*d*epsilon)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_10_7",
+   "truth": "m_0/sqrt(1-v**2/c**2)",
+   "found": "Abs(m_0 + 1000/(811*log(811*Abs(c*Abs(m_0 + 1000/(811*log(811*Abs(c*m_0)/1000)) - 1/m_0))/1000)) - 1/m_0)",
+   "r2": 0.9863582540097493,
+   "exact": false,
+   "seconds": 22.3,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_11_19",
+   "truth": "x1*y1+x2*y2+x3*y3",
+   "found": "Abs(x1**(1/4)*sqrt((2*x2*y3 + y1*(x1 + y3))*(x3*y2 + y1)))",
+   "r2": 0.9156729574969897,
+   "exact": false,
+   "seconds": 21.9,
+   "nvars": 6
+  },
+  {
+   "name": "feynman_I_12_1",
+   "truth": "mu*Nn",
+   "found": "Nn*mu",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_I_12_11",
+   "truth": "q*(Ef+B*v*sin(theta))",
+   "found": "B*v*(Ef - theta) + 1403*q/500 - theta + sqrt(Abs(B*v*(B - theta) + 1403*q/500 + Abs(Ef)**(1/4) + 1124*sqrt(Abs(q))/671))",
+   "r2": 0.6840741348568253,
+   "exact": false,
+   "seconds": 9.6,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_I_12_2",
+   "truth": "q1*q2*r/(4*pi*epsilon*r**3)",
+   "found": "q1*q2/(4*pi*epsilon*r**2)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_12_4",
+   "truth": "q1*r/(4*pi*epsilon*r**3)",
+   "found": "q1/(4*pi*epsilon*r**2)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_12_5",
+   "truth": "q2*Ef",
+   "found": "Ef*q2",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_I_13_12",
+   "truth": "G*m1*m2*(1/r2-1/r1)",
+   "found": "G*cos(sqrt(Abs(r2)))*Abs(G)**(1/4)/((cos(r2) + sqrt(Abs(r1)))*log(Abs(r2 + 1.444))) - 2*r2 + log(exp(re(r1))*Abs(r2)) + log(exp(re(r1))*Abs(sin((cos(r2) + sqrt(Abs(r1)))*log(Abs(r2 + 1.444))/G))) - sin(r1) - 1.412 + 1/log(Abs(r2))",
+   "r2": 0.21782659451711417,
+   "exact": false,
+   "seconds": 13.4,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_I_13_4",
+   "truth": "1/2*m*(v**2+u**2+w**2)",
+   "found": "m*u*v + m*v*w - 337*m/137 + u*v*sin(v) + sin(cos(v)) - 1/(w*sin(exp(cos(v)))) + 1/m",
+   "r2": 0.9314982569567845,
+   "exact": false,
+   "seconds": 20.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_14_3",
+   "truth": "m*g*z",
+   "found": "g*m*z",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_14_4",
+   "truth": "1/2*k_spring*x**2",
+   "found": "k_spring*x**2/2",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_I_15_10",
+   "truth": "m_0*v/sqrt(1-v**2/c**2)",
+   "found": "m_0*v + 85/651",
+   "r2": 0.9797007698756269,
+   "exact": false,
+   "seconds": 16.7,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_15_3t",
+   "truth": "(t-u*x/c**2)/sqrt(1-u**2/c**2)",
+   "found": "t",
+   "r2": 0.9964216525792197,
+   "exact": false,
+   "seconds": 13.9,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_15_3x",
+   "truth": "(x-u*t)/sqrt(1-u**2/c**2)",
+   "found": "-t + x - 13/25",
+   "r2": 0.8880760146352815,
+   "exact": false,
+   "seconds": 17.7,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_16_6",
+   "truth": "(u+v)/(1+u*v/c**2)",
+   "found": "c",
+   "r2": 0.9222373508089773,
+   "exact": false,
+   "seconds": 18.5,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_18_12",
+   "truth": "r*F*sin(theta)",
+   "found": "2721*F*sin(theta)/986",
+   "r2": 0.8708490804062166,
+   "exact": false,
+   "seconds": 13.1,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_18_14",
+   "truth": "m*r*v*sin(theta)",
+   "found": "m*r*v*sin(theta)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 12.8,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_18_4",
+   "truth": "(m1*r1+m2*r2)/(m1+m2)",
+   "found": "Abs(sqrt(r1)*sqrt(r2))",
+   "r2": 0.9280207996344971,
+   "exact": false,
+   "seconds": 14.2,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_24_6",
+   "truth": "1/2*m*(omega**2+omega_0**2)*1/2*x**2",
+   "found": "433*m*omega*omega_0*x**2/831",
+   "r2": 0.9886896508214169,
+   "exact": false,
+   "seconds": 12.2,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_25_13",
+   "truth": "q/C",
+   "found": "q/C",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_I_26_2",
+   "truth": "arcsin(n*sin(theta2))",
+   "found": "990*n*sin(theta2)/949",
+   "r2": 0.9903529736051244,
+   "exact": false,
+   "seconds": 5.7,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_I_27_6",
+   "truth": "1/(1/d1+n/d2)",
+   "found": "sin(sin(1/n))*cos(n/Abs(sqrt(d2))) + sin(cos(sin(1/d2)))",
+   "r2": 0.7286258801433759,
+   "exact": false,
+   "seconds": 12.9,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_29_16",
+   "truth": "sqrt(x1**2+x2**2-2*x1*x2*cos(theta1-theta2))",
+   "found": "(x2*sqrt(Abs(log(Abs(theta2/theta1)))) + log(Abs(x1)))*sqrt(Abs(sin(log(Abs(theta2/theta1))))) + log(Abs(x1))",
+   "r2": 0.7341278227214802,
+   "exact": false,
+   "seconds": 11.6,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_29_4",
+   "truth": "omega/c",
+   "found": "omega/c",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_I_30_3",
+   "truth": "Int_0*sin(n*theta/2)**2/sin(theta/2)**2",
+   "found": "exp(log(Int_0)/(269*log(Int_0)/761 + log(theta)))",
+   "r2": 0.2513236056681176,
+   "exact": false,
+   "seconds": 12.1,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_30_5",
+   "truth": "arcsin(lambd/(n*d))",
+   "found": "lambd/(d*n)",
+   "r2": 0.9946522869580448,
+   "exact": false,
+   "seconds": 10.7,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_32_17",
+   "truth": "(1/2*epsilon*c*Ef**2)*(8*pi*r**2/3)*(omega**4/(omega**2-omega_0**2)**2)",
+   "found": "omega/(log(Abs(Ef/omega_0))*log(Abs(omega/omega_0))**2*log(Abs(r/omega_0)))",
+   "r2": 0.8877924849768989,
+   "exact": false,
+   "seconds": 13.3,
+   "nvars": 6
+  },
+  {
+   "name": "feynman_I_32_5",
+   "truth": "q**2*a**2/(6*pi*epsilon*c**3)",
+   "found": "a**2*q**2/(6*pi*c**3*epsilon)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_34_1",
+   "truth": "omega_0/(1-v/c)",
+   "found": "log(Abs((exp(omega_0) + re(omega_0))*Abs(v)/log(Abs(omega_0/c)) - sqrt(Abs(omega_0))))",
+   "r2": 0.8854395768027769,
+   "exact": false,
+   "seconds": 14.4,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_34_14",
+   "truth": "(1+v/c)/sqrt(1-v**2/c**2)*omega_0",
+   "found": "sqrt(Abs((omega_0*log(Abs(1.9241486572738*(omega_0*log(Abs(1.9241486572738*(exp(omega_0) + sqrt(Abs(v)))*cos(sin(log(Abs(omega_0))))/log(Abs(c - omega_0)) + 1.13929802949009)) + exp(omega_0) + 0.471678971613706)*cos(sin(log(Abs(omega_0))))/log(Abs(c - sqrt(Abs(omega_0 + 1.298)))) + 1.13929802949009*sqrt(Abs(omega_0)))) + 0.471678971613706)*(sqrt(Abs(omega_0 + 1.298)) - 1/v)))",
+   "r2": 0.9727442644669252,
+   "exact": false,
+   "seconds": 21.2,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_34_27",
+   "truth": "(h/(2*pi))*omega",
+   "found": "h*omega/(2*pi)",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_I_34_8",
+   "truth": "q*v*B/p",
+   "found": "B*q*v/p",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_37_4",
+   "truth": "I1+I2+2*sqrt(I1*I2)*cos(delta)",
+   "found": "I1 + (I1 + log(Abs(I2)))*cos(delta) + exp(cos(delta))*Abs(I2)",
+   "r2": 0.9843814368059616,
+   "exact": false,
+   "seconds": 11.5,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_38_12",
+   "truth": "4*pi*epsilon*(h/(2*pi))**2/(m*q**2)",
+   "found": "epsilon*h**2*(745/258 - 211*pi/258)/(m*q**2)",
+   "r2": 0.9999999999999999,
+   "exact": false,
+   "seconds": 0.1,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_39_1",
+   "truth": "3/2*pr*V",
+   "found": "3*V*pr/2",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_I_39_11",
+   "truth": "1/(gamma-1)*pr*V",
+   "found": "Abs(((V*gamma**3 + pr**2*Abs(sqrt(pr)*sqrt((V*gamma + pr*sqrt(Abs(pr)))/gamma)))/gamma**3)**(1/4)*sqrt(pr**2*(V**2 - sin(gamma + pr) + 458/971)/gamma**2))",
+   "r2": 0.9616404146616614,
+   "exact": false,
+   "seconds": 12.9,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_39_22",
+   "truth": "n*kb*T/V",
+   "found": "T*kb*n/V",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_40_1",
+   "truth": "n_0*exp(-m*g*x/(kb*T))",
+   "found": "kb/(x*Abs(sqrt(exp(m) - sqrt(Abs(T)))))",
+   "r2": 0.23839614762601824,
+   "exact": false,
+   "seconds": 12.2,
+   "nvars": 6
+  },
+  {
+   "name": "feynman_I_41_16",
+   "truth": "h/(2*pi)*omega**3/(pi**2*c**2*(exp((h/(2*pi))*omega/(kb*T))-1))",
+   "found": "59*T*kb*omega**2*exp(-log(c)/(log(c) + 2849*log(h)/1000 + 2849*log(kb)/1000 - 53/500))/(579*c**2)",
+   "r2": 0.9852246150260925,
+   "exact": false,
+   "seconds": 10.3,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_I_43_16",
+   "truth": "mu_drift*q*Volt/d",
+   "found": "Volt*mu_drift*q/d",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_43_31",
+   "truth": "mob*kb*T",
+   "found": "T*kb*mob",
+   "r2": 1.0,
+   "exact": true,
+   "seconds": 0.0,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_43_43",
+   "truth": "1/(gamma-1)*kb*v/A",
+   "found": "223*kb*v/(160*A*gamma)",
+   "r2": 0.9370608494240468,
+   "exact": false,
+   "seconds": 11.4,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_44_4",
+   "truth": "n*kb*T*ln(V2/V1)",
+   "found": "T*n*(-V1 + V2)",
+   "r2": 0.8323862186982123,
+   "exact": false,
+   "seconds": 5.1,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_I_47_23",
+   "truth": "sqrt(gamma*pr/rho)",
+   "found": "sqrt(gamma)*sqrt(pr)/sqrt(rho)",
+   "r2": 1.0,
+   "exact": false,
+   "seconds": 0.0,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_48_2",
+   "truth": "m*c**2/sqrt(1-v**2/c**2)",
+   "found": "(c**2*m*log(Abs(c/v)) + m + 1)/log(Abs(c/v))",
+   "r2": 0.9996380368533595,
+   "exact": false,
+   "seconds": 10.7,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_50_26",
+   "truth": "x1*(cos(omega*t)+alpha*cos(omega*t)**2)",
+   "found": "log(sqrt(Abs(alpha + sin(log(Abs(omega*t)) - sin(1.674*omega*t))))*Abs(log(Abs(omega*t)) - sin(1.674*omega*t)))*log(Abs(omega*t))*sqrt(Abs(log(Abs(omega*t)) - sin(1.674*omega*t)))*Abs(log(Abs(alpha)))**(1/4)*sqrt(Abs(log(Abs(alpha*t))))",
+   "r2": 0.6658817500239296,
+   "exact": false,
+   "seconds": 8.6,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_6_2",
+   "truth": "exp(-(theta/sigma)**2/2)/(sqrt(2*pi)*sigma)",
+   "found": "exp((-((-log(sigma) + 2*log(theta)**2 - 242/125)*log(sigma) - 367/500)*(log(sigma) - log(theta)**2 + 242/125)*log(sigma) - 2192*log(sigma)/763 + 16229/712)/((91*log(sigma)/125 - 722/125)*(log(sigma) - log(theta)**2 + 242/125)))",
+   "r2": 0.8771405160712678,
+   "exact": false,
+   "seconds": 21.6,
+   "nvars": 2
+  },
+  {
+   "name": "feynman_I_6_2a",
+   "truth": "exp(-theta**2/2)/sqrt(2*pi)",
+   "found": "355*theta*exp(-exp(re(theta))*cos(im(theta))/2)/419",
+   "r2": 0.9783847650964755,
+   "exact": false,
+   "seconds": 13.0,
+   "nvars": 1
+  },
+  {
+   "name": "feynman_I_6_2b",
+   "truth": "exp(-((theta-theta1)/sigma)**2/2)/(sqrt(2*pi)*sigma)",
+   "found": "1/(2*sigma + sqrt(Abs(sigma)))",
+   "r2": 0.7654372418906015,
+   "exact": false,
+   "seconds": 11.1,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_I_8_14",
+   "truth": "sqrt((x2-x1)**2+(y2-y1)**2)",
+   "found": "exp(sqrt(Abs(log(Abs((x2 - cos(x1))/x1)))))",
+   "r2": 0.1810318372028863,
+   "exact": false,
+   "seconds": 11.4,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_I_9_18",
+   "truth": "G*m1*m2/((x2-x1)**2+(y2-y1)**2+(z2-z1)**2)",
+   "found": "106*m2*exp((log(G) + log(z2))*log(m1))/835",
+   "r2": 0.6378685478090387,
+   "exact": false,
+   "seconds": 10.8,
+   "nvars": 9
+  },
+  {
+   "name": "feynman_test_1",
+   "truth": "(Z_1*Z_2*alpha*hbar*c/(4*E_n*sin(theta/2)**2))**2",
+   "found": "Z_1**2*Z_2*alpha*c*hbar**2*exp((log(E_n)*log(Z_2)*log(c)*log(hbar) + log(Z_1)*log(c) + log(hbar) - log(theta) + 677/500)*log(Z_2))/(E_n**2*theta**2)",
+   "r2": 0.8410932920467429,
+   "exact": false,
+   "seconds": 17.1,
+   "nvars": 7
+  },
+  {
+   "name": "feynman_test_10",
+   "truth": "arccos((cos(theta2)-v/c)/(1-v/c*cos(theta2)))",
+   "found": "log(Abs(v + exp(theta2) + log(Abs(theta2)) - cos(theta2*sin(theta2))))",
+   "r2": 0.983575313774088,
+   "exact": false,
+   "seconds": 12.3,
+   "nvars": 3
+  },
+  {
+   "name": "feynman_test_11",
+   "truth": "I_0*(sin(alpha/2)*sin(n*delta/2)/(alpha/2*sin(delta/2)))**2",
+   "found": "E*I_0/(alpha**(353/500)*delta)",
+   "r2": 0.558032206071222,
+   "exact": false,
+   "seconds": 12.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_test_12",
+   "truth": "q/(4*pi*epsilon*y**2)*(4*pi*epsilon*Volt*d-q*d*y**3/(y**2-d**2)**2)",
+   "found": "Volt*d*q/y**2",
+   "r2": 0.9999869432471856,
+   "exact": false,
+   "seconds": 12.8,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_test_13",
+   "truth": "1/(4*pi*epsilon)*q/sqrt(r**2+d**2-2*r*d*cos(alpha))",
+   "found": "32/(637*epsilon)",
+   "r2": 0.21454717284579072,
+   "exact": false,
+   "seconds": 10.1,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_test_14",
+   "truth": "Ef*cos(theta)*(-r+d**3/r**2*(alpha-1)/(alpha+2))",
+   "found": "sin(sin(cos(557*theta/(500*r))) - cos(theta)) - 2*cos(theta)",
+   "r2": -0.009599080886841138,
+   "exact": false,
+   "seconds": 6.5,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_test_15",
+   "truth": "sqrt(1-v**2/c**2)*omega/(1+v/c*cos(theta))",
+   "found": "omega",
+   "r2": 0.8004025969646457,
+   "exact": false,
+   "seconds": 9.6,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_test_16",
+   "truth": "sqrt((p-q*A_vec)**2*c**2+m**2*c**4)+q*Volt",
+   "found": "(q + exp(sqrt(Abs(m))))*exp(re(c)/2)",
+   "r2": 0.9057657813297538,
+   "exact": false,
+   "seconds": 10.9,
+   "nvars": 6
+  },
+  {
+   "name": "feynman_test_17",
+   "truth": "1/(2*m)*(p**2+m**2*omega**2*x**2*(1+alpha*x/y))",
+   "found": "4615*m*x*exp((log(alpha) + log(x))*log(omega))/943",
+   "r2": 0.8099052816536982,
+   "exact": false,
+   "seconds": 10.7,
+   "nvars": 6
+  },
+  {
+   "name": "feynman_test_18",
+   "truth": "3/(8*pi*G)*(c**2*k_f/r**2+H_G**2)",
+   "found": "(r*log(Abs(H_G))**2 + 1)/(G*r)",
+   "r2": 0.4686686449029227,
+   "exact": false,
+   "seconds": 11.4,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_test_19",
+   "truth": "-1/(8*pi*G)*(c**4*k_f/r**2+H_G**2*c**2*(1-2*alpha))",
+   "found": "-H_G*alpha*cos(sqrt(Abs(H_G))) + alpha + c*exp(-G - 1/(H_G*alpha))*re(c*exp(-G + H_G)) - sin(sqrt(Abs(c))/alpha)",
+   "r2": 0.4607602414634867,
+   "exact": false,
+   "seconds": 7.7,
+   "nvars": 6
+  },
+  {
+   "name": "feynman_test_2",
+   "truth": "m*k_G/L**2*(1+sqrt(1+2*E_n*L**2/(m*k_G**2))*cos(theta1-theta2))",
+   "found": "sqrt(Abs(sin(theta1) + 1/(L*log(Abs(theta1/theta2)))))",
+   "r2": 0.015648435710550523,
+   "exact": false,
+   "seconds": 7.0,
+   "nvars": 6
+  },
+  {
+   "name": "feynman_test_20",
+   "truth": "1/(4*pi)*alpha**2*h**2/(m**2*c**2)*(omega_0/omega)**2*(omega_0/omega+omega/omega_0-sin(beta)**2)",
+   "found": "exp(log(alpha)*log(h)*log(omega_0)**2 - log(c)*log(omega) - log(m)*log(omega))/c",
+   "r2": 0.4067057131146985,
+   "exact": false,
+   "seconds": 15.0,
+   "nvars": 7
+  },
+  {
+   "name": "feynman_test_3",
+   "truth": "d*(1-alpha**2)/(1+alpha*cos(theta1-theta2))",
+   "found": "alpha*sin(log(Abs(1/sqrt(d)))) - alpha*sqrt(Abs(d)) + Abs((theta1/alpha)**(1/4)/d**(1/4))",
+   "r2": 0.9197812612966503,
+   "exact": false,
+   "seconds": 7.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_test_4",
+   "truth": "sqrt(2/m*(E_n-U-L**2/(2*m*r**2)))",
+   "found": "1451*E_n**(200/533)/(946*m**(200/533))",
+   "r2": 0.8275103348204281,
+   "exact": false,
+   "seconds": 10.0,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_test_5",
+   "truth": "2*pi*d**(3/2)/sqrt(G*(m1+m2))",
+   "found": "-G + 1913*d/500 + 511*d**2/(500*G*m1)",
+   "r2": 0.9429700264444162,
+   "exact": false,
+   "seconds": 11.0,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_test_6",
+   "truth": "sqrt(1+2*epsilon**2*E_n*L**2/(m*(Z_1*Z_2*q**2)**2))",
+   "found": "exp(q)/(exp(q)*Abs(epsilon)**(1/16) - log(Abs(epsilon))*sqrt(Abs(epsilon)))",
+   "r2": 0.19824340599869772,
+   "exact": false,
+   "seconds": 10.8,
+   "nvars": 7
+  },
+  {
+   "name": "feynman_test_7",
+   "truth": "sqrt(8*pi*G*rho/3-alpha*c**2/d**2)",
+   "found": "G + rho + sqrt(Abs(G))",
+   "r2": 0.906013269050707,
+   "exact": false,
+   "seconds": 9.8,
+   "nvars": 5
+  },
+  {
+   "name": "feynman_test_8",
+   "truth": "E_n/(1+E_n/(m*c**2)*(1-cos(theta)))",
+   "found": "log(Abs(E_n*c + 1/theta))",
+   "r2": 0.7825050910645297,
+   "exact": false,
+   "seconds": 11.1,
+   "nvars": 4
+  },
+  {
+   "name": "feynman_test_9",
+   "truth": "-32/5*G**4/c**5*(m1*m2)**2*(m1+m2)/r**5",
+   "found": "m2*sin(sqrt(Abs(m1)))",
+   "r2": -0.08170547794940353,
+   "exact": false,
+   "seconds": 5.5,
+   "nvars": 5
+  }
+ ],
+ "method": "cheapest first: monomial log-linear fit with snapped exponents/constants; else gplearn GP (pop 600, 12 gens, parsimony 1e-3, plain and log modes, 30 s cap); 600 points, 75/25 split; exact = sympy-equivalent to the truth",
+ "note": "SRBench reports AI Feynman-dataset exact-solution rates of roughly 20-70 % across modern SR methods; plain GP is near the low end"
+}
