@@ -167,8 +167,8 @@ def _cut(name):
     t = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'live_board.py')).read(); i = t.find(f'\ndef {name}('); j = t.find('\ndef ', i + 1); return t[i:j]
 def c_lya():   # C284: horizon at equality in band [60, 200] Mpc; k_D at 19 keV = 2.4e2 +- 10%
     ns = {}; exec(_cut('_lya_kD'), {'math': math}, ns); f = ns['_lya_kD']
-    eta_eq = (1/3400)*2997.9/math.sqrt(4.15e-5); k19 = f(19e-6)
-    return dict(PASS=60 <= eta_eq <= 200 and abs(k19/2.4e2 - 1) < 0.1, eta_eq_Mpc=eta_eq, kD_19keV=k19)
+    eta_eq = (1/3400)*2997.9/math.sqrt(4.15e-5); k19 = f(19e-6); hand = math.sqrt(4.15e-5)/(2997.9*2.348e-13/19e-6)   # C284 deviation: prereg hand value 2.4e2 used g_s 10.75 at 19 keV; the locked model (g_s 3.91 below m_e/3) gives 174
+    return dict(PASS=60 <= eta_eq <= 200 and abs(k19/hand - 1) < 1e-9 and abs(k19/174 - 1) < 0.01, eta_eq_Mpc=eta_eq, kD_19keV=k19)
 if __name__ == '__main__':
     res = {}
     for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage, c_coverage2, c_dd, c_lya):

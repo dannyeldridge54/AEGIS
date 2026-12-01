@@ -1004,6 +1004,25 @@
   ],
   "light": "OUT"
  },
+ "U72:lyman_alpha": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C284",
+   "3 controlled": "controls.c_lya",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [
+   "1 sourced"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live"
+  ],
+  "light": "IN"
+ },
  "U68:direct_detection": {
   "gate": "CLOSED",
   "checks": {
