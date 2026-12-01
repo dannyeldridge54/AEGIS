@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-12-01 10:06",
+ "t": "2026-12-01 10:08",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1550,15 +1550,6 @@
    "note": "",
    "prepared": []
   },
-  "c293_markov_tree.py not in the repo copy": {
-   "source": "M repo sync",
-   "kind": "wiring",
-   "closes": "copy and commit",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U36:birefringence": {
    "source": "referee gate",
    "kind": "gate",
@@ -2259,6 +2250,15 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "c293_markov_tree.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 10:08",
    "prepared": []
   },
   "inventory.py not in the repo copy": {
