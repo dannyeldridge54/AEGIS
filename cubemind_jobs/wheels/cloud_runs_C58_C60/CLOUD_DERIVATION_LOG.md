@@ -3028,3 +3028,26 @@ g_s is pinned to ±1%, because the LVS closure makes Vol exponential in 1/g_s. T
 | one-host | 6 |
 | blow-up | 8 |
 | mirror | 15 |
+
+## C271 (2026-12-01 07:47 CT): zoom-out and joint squeeze
+**Zoom-out.** The joint chord scan (every dial refits at each point; 108 points per candidate) ran on the other three candidates. None has a zero-OUT point anywhere on its chord.
+
+| Candidate | Best not IN | Best OUT | Vol at best |
+|---|---|---|---|
+| one-host | 6 | 2 | 4.5e4 – 7.3e4 |
+| blow-up | 9 | 3 | 1.9e5 |
+| mirror | 13 | 8 | 9.3e4 |
+
+Every candidate's best point lies on the same volume band, 5e4 to 2e5. Only quiver_onehost_lbu has a clean island.
+
+**Parameters set.** quiver_onehost_lbu master is now W0 10, g_s 0.121, p 0.735 (the island point with the lowest barrier ratio, q 6.4). The fitter was seeded with that point's refitted state.
+
+**Joint squeeze.** Composer run with the machine to itself (tracks off), WHEEL_NORECORD for every stage, and fit-all never-backward.
+- Result: **3 EDGE, 0 OUT, score 12**. The island holds.
+- Walls: O3_poles, lvs_barrier, scalar_axion.
+- Time: 109 s (breathe 72, lungs 16, fit-all 4.5, metronome 4.7).
+
+**The three remaining EDGEs are all off the chord.**
+- **O3 poles:** the O3 count was never computed for the quiver host. Lefschetz needs the exact h21−.
+- **lvs_barrier:** on the LVS line m32 = sqrt(g_s/8π) W0 M_P/V is fixed by g_s (W0 cancels), and H is fixed by the loop inflaton. The ratio is 6.4 or more.
+- **scalar_axion:** the fitted dark-energy thread is phantom, so DESI's crossing cannot come from a single scalar. The tension is in the data.

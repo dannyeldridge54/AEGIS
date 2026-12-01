@@ -53,38 +53,19 @@
   },
   {
    "step": "last fitted state",
-   "score": 32,
-   "not_in": [
-    "U39:lvs_barrier",
-    "U39:r_prediction",
-    "U42:nu_CP",
-    "U57:cores",
-    "U63:scalar_axion"
-   ]
-  },
-  {
-   "step": "start (best of the three)",
-   "score": 16
-  },
-  {
-   "step": "round 1",
-   "breathed": [
-    "knob_W0flux",
-    "knob_w0",
-    "knob_wa"
-   ],
    "score": 12,
    "not_in": [
     "U36:O3_poles",
     "U39:lvs_barrier",
     "U63:scalar_axion"
-   ],
-   "closed": [
-    "U36:W0_explicit"
    ]
   },
   {
-   "step": "round 2",
+   "step": "start (best of the three)",
+   "score": 12
+  },
+  {
+   "step": "round 1",
    "breathed": [
     "knob_w0",
     "knob_wa"
@@ -109,15 +90,15 @@
   "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist"
  },
  "state": {
-  "W0": 10.382403701545078,
+  "W0": 10.0,
   "dark_mismatch": 7.532690448588014e-05,
-  "g_s": 0.12006688592959408,
+  "g_s": 0.121,
   "knob_B": 8.407983619561982e-13,
   "knob_EWSB": 1e-06,
   "knob_Li7": 4.0,
   "knob_M1": 31622776601.683792,
-  "knob_MN2": 20598163523030.8,
-  "knob_MN3": 8465787051430.839,
+  "knob_MN2": 20366072711625.605,
+  "knob_MN3": 8705246869379.939,
   "knob_OmegaL": 0.6847,
   "knob_S8": 0.02671223143439172,
   "knob_W0flux": 0.75,
@@ -140,9 +121,9 @@
   "knob_pmns12": 0.3036,
   "knob_pmns13": 0.02157065981856815,
   "knob_pmns23": 0.5635,
-  "knob_q_down": 0.6519994197864413,
-  "knob_q_lepton": 0.7633706762331008,
-  "knob_q_up": 1.0998234196443843,
+  "knob_q_down": 0.6549792697335358,
+  "knob_q_lepton": 0.7695379419545461,
+  "knob_q_up": 1.1125812756406805,
   "knob_tauY": 83.06650133118377,
   "knob_w0": -0.7942708333333335,
   "knob_wa": -0.7916666666666667,
@@ -150,7 +131,7 @@
   "knob_zGM": 6.419014837596079,
   "lamHD": 3.0668296553677934e-07,
   "mp_scale": 1.0247065981685055,
-  "p": 0.7312500000000001,
+  "p": 0.735,
   "theta2_D": 6.306891398771103e-23,
   "thread_amp": 0.00030730163491981307
  }

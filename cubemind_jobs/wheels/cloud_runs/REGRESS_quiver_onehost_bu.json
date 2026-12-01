@@ -4,7 +4,7 @@
  "helpers": "beea94aca7fb",
  "units": {
   "U1": {
-   "version": "49a4d8d85a35",
+   "version": "b14e4089a412",
    "out": {
     "E_32": 8.89274510039729,
     "P": 7.298308147307765
@@ -426,7 +426,7 @@
    }
   },
   "U42": {
-   "version": "7e39b9a80eca",
+   "version": "5d6d83d64ae4",
    "out": {
     "chi2_f": 181.3494235750825,
     "k_f": 11.0,
@@ -613,7 +613,7 @@
    }
   },
   "U12h": {
-   "version": "30cc299135bf",
+   "version": "b2103e4d0a8d",
    "out": {
     "tanb_Higgs": 1.67163928891085,
     "mu_needed": 0.5578117869208019,
@@ -685,7 +685,7 @@
    }
   },
   "U24": {
-   "version": "2d887e87955a",
+   "version": "1cb8d92fdda1",
    "out": {
     "g_dec": 228.75,
     "dN_dark": 0.13405541100248422,
@@ -723,7 +723,7 @@
    }
   },
   "U16": {
-   "version": "b6e6ec2fd76d",
+   "version": "e168b8624167",
    "out": {
     "eps": 0.18034585766280203,
     "light_pattern": 0.0
@@ -770,7 +770,7 @@
    }
   },
   "U20": {
-   "version": "731b35041b3c",
+   "version": "fe0e0d1d690d",
    "out": {
     "m_p": 916.0570792682616,
     "light_mp": 0.0

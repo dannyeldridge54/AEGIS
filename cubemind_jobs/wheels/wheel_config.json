@@ -640,9 +640,9 @@
       "master": {
         "winding_running": 1.0,
         "inflation": "loopblowup",
-        "W0": 10.026646925176768,
-        "g_s": 0.12006688592959408,
-        "p": 0.75,
+        "W0": 10.0,
+        "g_s": 0.121,
+        "p": 0.735,
         "T_rh": null,
         "tanb_in": null,
         "mu_sign": -1.0,
