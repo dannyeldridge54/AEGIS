@@ -2510,3 +2510,23 @@ No board change.
 - DAO is a non-issue for the mirror at its fitted dark constants.
 
 Sources: arXiv:1310.3278 (abstract read; the drag estimate is mine, order of magnitude).
+
+## C221 — blow-up inflation on the one-host overshoots COBE too (lock PREREG_C221)
+
+One-host: Vol 4.52e4, m32 3.73e13 GeV (W0 10), χ_eff 72.
+
+| N* | A_s / observed | CQ eq. 41 check | n_s | r | m32 that COBE needs |
+|---|---|---|---|---|---|
+| 50 | ×5450 | ×5020 | 0.961 | 1e-10 | 5.1e11 |
+| 55 | ×6550 | ×6040 | 0.964 | 8e-11 | 4.6e11 |
+| 60 | ×7780 | ×7170 | 0.967 | 7e-11 | 4.2e11 |
+
+**Reading.**
+- Blow-up inflation would get the one-host under its C206 barrier (r ~ 1e-10). But it overshoots COBE by ×5000–8000, twice as badly as the mirror, because of the larger m32 and smaller Vol.
+- Availability of a spare cycle on a723 was not checked: moot, since COBE fails.
+
+**A shared, convention-free number.** On both candidates, blow-up inflation needs m32 ≈ 4–5e11 GeV, almost independent of Vol. Both fields sit at m32 ≈ 2.5–3.7e13 because W0 ≈ 10 (pinned by N_eff and the neutrino walls). So the inflation walls G49 and G50 are one wall: the gravitino mass is ~60× too high for a modulus inflaton.
+
+**Exits.**
+- An inflaton outside the Kähler moduli (D3/open-string).
+- A lower W0 with the N_eff and neutrino walls re-fitted. That would be a global re-fit, so it is a candidate for the next session.
