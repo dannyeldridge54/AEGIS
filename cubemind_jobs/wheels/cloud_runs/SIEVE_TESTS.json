@@ -1,7 +1,7 @@
 {
  "T1": {
   "PASS": true,
-  "seconds": 3.2,
+  "seconds": 4.3,
   "info": {
    "quiver_onehost_lbu": [
     12,
@@ -23,7 +23,7 @@
  },
  "T2": {
   "PASS": true,
-  "seconds": 0.6,
+  "seconds": 0.7,
   "info": {
    "u72": 0.00082445528985408,
    "mw": -0.5634287786987168
@@ -31,17 +31,17 @@
  },
  "T3": {
   "PASS": true,
-  "seconds": 1.4,
+  "seconds": 2.1,
   "info": {
    "unplaced": [],
    "nodes": 739,
    "terms": 323,
-   "seconds": 0.6
+   "seconds": 1.09
   }
  },
  "T4": {
   "PASS": true,
-  "seconds": 0.3,
+  "seconds": 0.5,
   "info": {
    "rings": [
     "R1",
@@ -68,7 +68,7 @@
  },
  "T6": {
   "PASS": true,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "info": {
    "PASS": true,
    "kepler_k": 1.0000397,
@@ -79,7 +79,7 @@
  },
  "T7": {
   "PASS": true,
-  "seconds": 1.2,
+  "seconds": 2.0,
   "info": {
    "examine": true,
    "fit": true,
@@ -95,16 +95,16 @@
  },
  "T8": {
   "PASS": true,
-  "seconds": 0.4,
+  "seconds": 0.7,
   "info": {
    "recovered": 1.0,
    "rerun_improved": 0,
-   "seconds": 0.19
+   "seconds": 0.46
   }
  },
  "T10": {
   "PASS": true,
-  "seconds": 5.6,
+  "seconds": 9.6,
   "info": {
    "seq_markov": true,
    "seq_odd_fib": true,
@@ -122,7 +122,7 @@
  },
  "T11": {
   "PASS": true,
-  "seconds": 0.1,
+  "seconds": 0.2,
   "info": {
    "PASS": true,
    "planted_p_holm": 0.0,
@@ -175,7 +175,7 @@
  },
  "T14": {
   "PASS": true,
-  "seconds": 0.1,
+  "seconds": 0.3,
   "info": {
    "single": [
     -0.9111,
@@ -217,7 +217,7 @@
  },
  "T18": {
   "PASS": true,
-  "seconds": 1.4,
+  "seconds": 2.5,
   "info": {
    "slow": {
     "monodromy_integer": true,

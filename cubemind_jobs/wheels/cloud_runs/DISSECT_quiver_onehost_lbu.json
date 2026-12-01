@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "seconds": 0.33,
+ "seconds": 0.46,
  "nodes": {
   "field": {
    "id": "field",
@@ -4152,7 +4152,7 @@
    "layer": "quantity",
    "parent": "R3/S8/U42",
    "unit": "U42",
-   "value": 3.16412732485311
+   "value": 4.650027324853113
   },
   "R3/S8/U42/k_f": {
    "id": "R3/S8/U42/k_f",
@@ -4168,7 +4168,7 @@
    "layer": "quantity",
    "parent": "R3/S8/U42",
    "unit": "U42",
-   "value": 1.0
+   "value": 270.0
   },
   "R3/S8/U42/light_fcontrol": {
    "id": "R3/S8/U42/light_fcontrol",
@@ -4237,7 +4237,7 @@
    "layer": "quantity",
    "parent": "R3/S9/U42",
    "unit": "U42",
-   "value": 3.16412732485311
+   "value": 4.650027324853113
   },
   "R3/S9/U42/k_f": {
    "id": "R3/S9/U42/k_f",
@@ -4253,7 +4253,7 @@
    "layer": "quantity",
    "parent": "R3/S9/U42",
    "unit": "U42",
-   "value": 1.0
+   "value": 270.0
   },
   "R3/S9/U42/light_nu_CP": {
    "id": "R3/S9/U42/light_nu_CP",
@@ -6068,7 +6068,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7f71eaf682c0>",
+           "value": "<function <lambda> at 0x7f395a42aa20>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -14789,7 +14789,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7f720d049fc0>",
+       "value": "<generator object <genexpr> at 0x7f39803f0120>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -16744,7 +16744,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7f71eaecf1d0>",
+     "value": "<generator object <genexpr> at 0x7f395a381970>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -21242,7 +21242,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f71eae2a480>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f395a428a40>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -24212,7 +24212,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f71eaf6ad40>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f395a344fe0>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -26365,9 +26365,6 @@
    "U55:knob_down": -9.91084197947526,
    "U42:down_masses": -0.010470995162412022
   },
-  "knob_nuCP": {
-   "U42:nu_CP": 0.11920531555609237
-  },
   "knob_MN2": {
    "U42:nu_split": -0.7748654676864493
   },
@@ -26437,9 +26434,6 @@
    "p": -0.037095609817226496,
    "knob_kappa": -0.010470995162412022,
    "W0": -0.004270664859777056
-  },
-  "U42:nu_CP": {
-   "knob_nuCP": 0.11920531555609237
   },
   "U42:nu_split": {
    "knob_MN3": 3.9097739804757703,
@@ -28715,9 +28709,9 @@
   },
   "U42:nu_CP": {
    "kind": "pull",
-   "residual": 1.7373737373737375,
-   "margin": -0.14077255388108215,
-   "pull": 1.7373737373737375
+   "residual": -0.10101010101010101,
+   "margin": -2.9856819377004897,
+   "pull": -0.10101010101010101
   },
   "U42:fcontrol": {
    "kind": "discrete",
@@ -28763,8 +28757,8 @@
   },
   "U42:PMNS": {
    "kind": "bound",
-   "residual": 2.320829698992858e-11,
-   "margin": -2.4486511272302414,
+   "residual": 0.007108106564254032,
+   "margin": -0.4942963218147792,
    "pull": null
   },
   "U41:flavour_hierarchy": {

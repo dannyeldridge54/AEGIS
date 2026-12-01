@@ -1,8 +1,8 @@
-# Sieve report (2026-12-01 16:03)
+# Sieve report (2026-12-01 16:17)
 
 ## quiver_onehost_lbu: score 12, not IN ['U39:lvs_barrier', 'U43:neutron_lifetime_beam', 'U63:scalar_axion']
-- Fit: χ²/dof 1.38 over 34 data pulls (p 0.099); 1.5 EDGE expected by chance.
-- Ledger: 31 free dials, 14 do nothing at the fit, 9 directions the data actually fixes. 82 of 109 residuals are untouched by any knob (they test the theory); 27 are held by knobs.
+- Fit: χ²/dof 1.26 over 34 data pulls (p 0.18); 1.5 EDGE expected by chance.
+- Ledger: 29 free dials, 13 do nothing at the fit, 9 directions the data actually fixes. 84 of 109 residuals are untouched by any knob (they test the theory); 25 are held by knobs.
 - What pins the centre: W0 by S9 (72%); g_s by S9 (96%); lamHD by S11 (100%); mp_scale by S3 (100%); p by S8 (93%); theta2_D by S11 (100%); thread_amp by - (0%)
 - Walls and what moves them: U43:neutron_lifetime_beam (EDGE, r -2.624) <- nothing (no free dial moves it: a physics wall); U63:scalar_axion (EDGE, r 2.5) <- not traced (discrete residual): what moves it cannot be read off J
 - Directions shared across sectors: λ 9.69e+06: S9, S15; λ 5.24e+06: S15, S9; λ 7.21e+03: S8, S5; λ 3e+03: S12; λ 348: S5, S8
