@@ -92,3 +92,13 @@ Remaining ideas were marginal: a full sampler, GPU, emulators.
 6. Priors, nuisances, evidence, forecasts.
 7. Knob taxonomy in the pinch, ledger and sort.
 8. Cache + wiring + stop rules.
+
+**Round 6 (pre-message check)**
+19. Controls for C250 (scales.control), C264 (scales.control_mx), C266 (the loop-inflaton formulas) and C267 (the AD cutoff) go into controls.py with build step 3.
+20. Physics batch, one prereg, run beside build step 1:
+    - the exact barrier depth, H_b = m32·sqrt(c/3V) with c from the engine's own LVS potential;
+    - the DE–DM coupling test (2611.12792, β_min ≈ 0.05), with β from the thread's effect on the dark-sector masses;
+    - A_s from the full LVS prefactor (2403.04831).
+21. The 10:00 self-balancing task builds on this plan: the inventory tree uses J as its weighted wiring, and the balancing is the Fisher, profile and pinch loop. It does not build a second system.
+
+**Round 7**: nothing new. The design is converged for now and reopens when a build step teaches us something.
