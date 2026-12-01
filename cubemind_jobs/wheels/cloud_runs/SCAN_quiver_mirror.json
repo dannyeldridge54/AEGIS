@@ -10,10 +10,12 @@
    "U44:dark_energy_Omega_Lambda": "EDGE",
    "U48:lensing_S8_DES": "OUT",
    "U50:sound": "EDGE",
+   "U58:drift": "OUT",
    "U55:knob_up": "EDGE",
    "U55:knob_down": "EDGE",
    "U55:knob_lepton": "EDGE",
    "U57:cores": "OUT",
+   "U57:plasma": "OUT",
    "U57:cores_ions": "OUT",
    "U42:up_masses": "OUT",
    "U42:down_masses": "OUT",
@@ -97,11 +99,12 @@
    "counts": {
     "IN": 82,
     "EDGE": 8,
-    "OUT": 8
+    "OUT": 9
    },
    "new_OUT": [
     "U48:lensing_S8_DES",
     "U57:cores",
+    "U57:plasma",
     "U57:cores_ions"
    ]
   },
@@ -110,27 +113,28 @@
    "counts": {
     "IN": 82,
     "EDGE": 8,
-    "OUT": 8
+    "OUT": 9
    },
    "new_OUT": []
   },
   {
    "lane": "9 BBN/CMB/late",
    "counts": {
-    "IN": 94,
+    "IN": 95,
     "EDGE": 10,
-    "OUT": 9
+    "OUT": 11
    },
    "new_OUT": [
-    "U44:BBN_elements_Li7H"
+    "U44:BBN_elements_Li7H",
+    "U58:drift"
    ]
   },
   {
    "lane": "10 atoms/light",
    "counts": {
-    "IN": 101,
+    "IN": 102,
     "EDGE": 10,
-    "OUT": 9
+    "OUT": 11
    },
    "new_OUT": []
   }
@@ -143,12 +147,12 @@
    "wave": [
     "U13w"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -175,12 +179,12 @@
    "wave": [
     "U13w"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -207,12 +211,12 @@
     "U29:breaking_during_inflation"
    ],
    "wave": [],
-   "best_score": 192,
+   "best_score": 224,
    "reservoir": [
     0.5,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "U29:breaking_during_inflation"
    ],
@@ -232,12 +236,12 @@
     "U36:birefringence"
    ],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     0.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -257,12 +261,12 @@
     "U36:matter_asymmetry"
    ],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     1.0,
     1000.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "U36:matter_asymmetry"
    ],
@@ -283,12 +287,12 @@
     "U56",
     "U57"
    ],
-   "best_score": 180,
+   "best_score": 212,
    "reservoir": [
     0.001,
     0.0017782794100389228
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -318,12 +322,12 @@
     "U36:matter_asymmetry"
    ],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.5,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "U36:matter_asymmetry"
    ],
@@ -343,12 +347,12 @@
     "U26:FW"
    ],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.5,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "U26:FW"
    ],
@@ -368,12 +372,12 @@
    "wave": [
     "U38"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -400,12 +404,12 @@
    "wave": [
     "U36"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.002,
     2000.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -435,12 +439,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -460,7 +464,7 @@
     "U48:extra_radiation"
    ],
    "wave": [],
-   "best_score": 212,
+   "best_score": 244,
    "reservoir": [
     0.5,
     1.0
@@ -488,7 +492,7 @@
    "wave": [
     "U40"
    ],
-   "best_score": 216,
+   "best_score": 248,
    "reservoir": [
     0.5,
     1.0
@@ -521,12 +525,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     1.0,
     1.0
    ],
-   "at_locked": 200,
+   "at_locked": 232,
    "wall_low": [
     "U36:matter_asymmetry"
    ],
@@ -550,12 +554,12 @@
    "wave": [
     "U42"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     0.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -594,12 +598,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -617,12 +621,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -640,12 +644,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -663,12 +667,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -686,12 +690,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -709,12 +713,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -732,12 +736,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -755,12 +759,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -778,12 +782,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -801,12 +805,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -824,12 +828,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -847,12 +851,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -870,12 +874,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -893,12 +897,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -916,12 +920,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -941,12 +945,12 @@
     "CRASH:ZeroDivisionError"
    ],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     0.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -964,12 +968,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -989,12 +993,12 @@
     "U44:dark_energy_Omega_Lambda"
    ],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     0.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1014,12 +1018,12 @@
     "U48:lensing_S8_Planck"
    ],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     0.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1039,12 +1043,12 @@
     "U36:birefringence"
    ],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     0.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1064,12 +1068,12 @@
     "U36:W0_explicit"
    ],
    "wave": [],
-   "best_score": 192,
+   "best_score": 224,
    "reservoir": [
     0.5,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "U36:W0_explicit"
    ],
@@ -1087,12 +1091,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1110,12 +1114,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1135,12 +1139,12 @@
     "U41:leptogenesis"
    ],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     0.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1158,12 +1162,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 192,
+   "best_score": 224,
    "reservoir": [
     0.5,
     0.5
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "U22:hidden_EFT"
    ],
@@ -1180,36 +1184,24 @@
    "role": "knob",
    "v0": 0.0,
    "flips": [
-    "U49:chronometers",
-    "U50:sound",
-    "U51:growth"
+    "CRASH:ValueError"
    ],
-   "wave": [
-    "U18",
-    "U49",
-    "U50",
-    "U51"
-   ],
-   "best_score": 196,
+   "wave": [],
+   "best_score": 228,
    "reservoir": [
     0.0,
     0.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
    "wall_high": [
-    "U49:chronometers",
-    "U50:sound",
-    "U51:growth"
+    "CRASH:ValueError"
    ],
    "reach": {
     "geometry": [],
-    "strings": [
-     "w0_thread",
-     "wa_thread"
-    ],
+    "strings": [],
     "registry": []
    }
   },
@@ -1218,12 +1210,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1241,12 +1233,12 @@
    "v0": 0.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1266,12 +1258,12 @@
     "U6:centring"
    ],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     0.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1292,12 +1284,12 @@
     "U12t",
     "U13w"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0010898000000000001,
     1089.8000000000002
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1328,12 +1320,12 @@
    "wave": [
     "U13w"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     -2.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [],
    "wall_high": [],
    "reach": {
@@ -1356,12 +1348,12 @@
    "wave": [
     "U41"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1385,12 +1377,12 @@
    "v0": 1.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1410,12 +1402,12 @@
    "wave": [
     "U36"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1445,12 +1437,12 @@
    "v0": 1.0,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.001,
     1000.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1470,12 +1462,12 @@
     "U48:extra_radiation"
    ],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0002,
     0.2
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1493,12 +1485,12 @@
    "v0": 1e-12,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     1e-15,
     1e-09
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1516,12 +1508,12 @@
    "v0": 1e-06,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     1e-09,
     0.001
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1539,12 +1531,12 @@
    "v0": 1e-20,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     1e-23,
     3.162277660168379e-20
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1574,12 +1566,12 @@
    "wave": [
     "U42"
    ],
-   "best_score": 148,
+   "best_score": 180,
    "reservoir": [
     0.005,
     5000.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1627,12 +1619,12 @@
     "U29",
     "U39"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     4.869675251658631e-06,
     8.659643233600654e-05
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "U36:matter_asymmetry"
    ],
@@ -1692,12 +1684,12 @@
     "U7",
     "U9"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     10.026646925176768,
     10.026646925176768
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "U40:nu_inverse",
     "U40:nu_osc_scale"
@@ -1790,12 +1782,12 @@
     "U7",
     "U9"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.12006688592959408,
     0.12006688592959408
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "U40:nu_osc_scale",
     "U45:LVS_closure"
@@ -1891,12 +1883,12 @@
     "U56",
     "U57"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.75,
     0.75
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "U12h:higgs_tanb",
     "U13:stability",
@@ -1951,12 +1943,12 @@
    "v0": 0.0001,
    "flips": [],
    "wave": [],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     1.0000000000000001e-07,
     0.056234132519034905
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -1979,12 +1971,12 @@
    "wave": [
     "U29"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.055,
     55000.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],
@@ -2008,12 +2000,12 @@
    "wave": [
     "U39"
    ],
-   "best_score": 196,
+   "best_score": 228,
    "reservoir": [
     0.0,
     1.0
    ],
-   "at_locked": 196,
+   "at_locked": 228,
    "wall_low": [
     "scan edge"
    ],

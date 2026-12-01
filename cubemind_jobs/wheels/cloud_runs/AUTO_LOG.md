@@ -138,3 +138,31 @@ sqlite3.IntegrityError: UNIQUE constraint failed: vocab.id
 - quiver_onehost gate U59:coupled: None -> CLOSED
 - quiver_onehost: 81/114 gates closed; containers not solid both ways: none
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U57:plasma', 'U58:drift', 'U59:coupled']
+
+## SLOW track 2026-11-30 19:25
+- controls: 20/20 PASS
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+
+## SLOW track 2026-11-30 19:36
+- controls: 21/21 PASS
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+
+## AUTO turn 2026-11-30 20:35
+- POST quiver_mirror FAILED: e/wheels/sound.py", line 16, in E
+    a = 1/(1 + z); return math.sqrt(Om*(1 + z)**3 + Or*(1 + z)**4 + Ol*a**(-3*(1 + w0 + wa))*math.exp(-3*wa*(1 - a)))
+                          ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: math domain error
+
+- POST quiver_onehost FAILED: e/wheels/sound.py", line 16, in E
+    a = 1/(1 + z); return math.sqrt(Om*(1 + z)**3 + Or*(1 + z)**4 + Ol*a**(-3*(1 + w0 + wa))*math.exp(-3*wa*(1 - a)))
+                          ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: math domain error
+
+- quiver_mirror: 94/123 gates closed; containers not solid both ways: ['g_s', 'p']
+- quiver_onehost: 81/114 gates closed; containers not solid both ways: ['W0']
+- TEETH FAIL (verdicts held until fixed):  Or*(1 + z)**4 + Ol*a**(-3*(1 + w0 + wa))*math.exp(-3*wa*(1 - a))
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ValueError: math domain error
+

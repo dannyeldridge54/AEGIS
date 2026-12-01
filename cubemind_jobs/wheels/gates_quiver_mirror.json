@@ -911,6 +911,40 @@
   ],
   "light": "EDGE"
  },
+ "U58:drift": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "same DESI DR2 table + theta* as U50",
+   "2 locked": "C183",
+   "3 controlled": "sound.drift_control (C183)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
+ "U59:coupled": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "same DESI DR2 table + theta* as U50; CAMB r_drag(N_eff)",
+   "2 locked": "C184",
+   "3 controlled": "boltz.neff_control (C184)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
  "U51:growth": {
   "gate": "CLOSED",
   "checks": {
@@ -1050,8 +1084,8 @@
   "gate": "OPEN",
   "checks": {
    "1 sourced": null,
-   "2 locked": "C180",
-   "3 controlled": "darkmirror.sidm_control + ionization_control (C180/D1)",
+   "2 locked": "C180 (+D1), plasma light C182",
+   "3 controlled": "darkmirror.sidm_control + ionization_control (C180/D1) + plasma_wall_control (C182)",
    "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
@@ -1071,8 +1105,8 @@
   "gate": "OPEN",
   "checks": {
    "1 sourced": null,
-   "2 locked": "C180",
-   "3 controlled": "darkmirror.sidm_control + ionization_control (C180/D1)",
+   "2 locked": "C180 (+D1), plasma light C182",
+   "3 controlled": "darkmirror.sidm_control + ionization_control (C180/D1) + plasma_wall_control (C182)",
    "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
@@ -1086,12 +1120,33 @@
   ],
   "light": "IN"
  },
+ "U57:plasma": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C180 (+D1), plasma light C182",
+   "3 controlled": "darkmirror.sidm_control + ionization_control (C180/D1) + plasma_wall_control (C182)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "1 sourced",
+   "7 lit"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live",
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
+ },
  "U57:cores_ions": {
   "gate": "OPEN",
   "checks": {
    "1 sourced": null,
-   "2 locked": "C180",
-   "3 controlled": "darkmirror.sidm_control + ionization_control (C180/D1)",
+   "2 locked": "C180 (+D1), plasma light C182",
+   "3 controlled": "darkmirror.sidm_control + ionization_control (C180/D1) + plasma_wall_control (C182)",
    "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",

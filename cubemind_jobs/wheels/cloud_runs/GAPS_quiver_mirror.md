@@ -1,11 +1,11 @@
 # Full gap table — `quiver_mirror`
 
-Counts: {'walls': 21, 'uncontained': 2, 'containers': {'n/a': 2, 'open': 30, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 21, 'registry_unread': 9, 'registry_stale': 74}
+Counts: {'walls': 21, 'uncontained': 2, 'containers': {'n/a': 2, 'open': 30, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 21, 'registry_unread': 0, 'registry_stale': 59}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
 |---|---|---|---|
-| U22:hidden_EFT | EDGE | knob_hid | unclassified |
+| U22:hidden_EFT | EDGE | knob_hid | derivation - the hidden sector scale (G61) |
 | U29:breaking_during_inflation | EDGE | **UNCONTAINED** | theory - PS breaking during inflation rests on the assumption dial c_H |
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
@@ -17,11 +17,11 @@ Counts: {'walls': 21, 'uncontained': 2, 'containers': {'n/a': 2, 'open': 30, 'em
 | U42:lepton_masses | OUT | knob_eps_up, knob_q_up, knob_ckm12, knob_pmns12 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:nu_split | OUT | knob_eps_up, knob_q_up, knob_ckm12, knob_pmns12 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:up_masses | OUT | knob_eps_up, knob_q_up, knob_ckm12, knob_pmns12 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
-| U43:neutron_lifetime_beam | EDGE | knob_n_dark | unclassified |
-| U44:BBN_elements_Li7H | OUT | knob_Li7 | unclassified |
-| U44:dark_energy_Omega_Lambda | EDGE | knob_OmegaL | unclassified |
-| U48:lensing_S8_DES | OUT | knob_S8 | unclassified |
-| U50:sound | EDGE | knob_w0, knob_wa | unclassified |
+| U43:neutron_lifetime_beam | EDGE | knob_n_dark | experiment/mechanism - beam-bottle gap; dark leak closed (C176), knob G57 |
+| U44:BBN_elements_Li7H | OUT | knob_Li7 | mechanism - lithium-7 destruction (G58) |
+| U44:dark_energy_Omega_Lambda | EDGE | knob_OmegaL | derivation - the vacuum energy Omega_L (G45) |
+| U48:lensing_S8_DES | OUT | knob_S8 | mechanism - extra small-scale suppression (G22) |
+| U50:sound | EDGE | knob_w0, knob_wa | dial - extra radiation z (C184/C186) or evolving dark energy |
 | U57:cores | OUT | dark_mismatch, p | dial - dark_mismatch window (+ G65) |
 | U57:cores_ions | OUT | dark_mismatch | dial - dark_mismatch window (+ G65) |
 | U57:plasma | OUT | **UNCONTAINED** | mechanism - a dark photon mass screens the dark plasma (G65) |
@@ -91,5 +91,5 @@ Counts: {'walls': 21, 'uncontained': 2, 'containers': {'n/a': 2, 'open': 30, 'em
 - G48 quartic superpotential at the dP3 point (hierarchy source): ['U42:up_masses', 'U42:down_masses']
 - G49 leptons at the dP3 point: ['U42:lepton_masses', 'U42:PMNS']
 
-## Registry data no unit reads (9): ['COB_excess_nW', 'DESI_w0wa_DESY5', 'DESI_w0wa_PantheonP', 'DESI_w0wa_Union3', 'FIRAS_mu_95', 'FIRAS_y_95', 'alpha_s_lattice', 'm_tau_over_m_mu', 'tau_reio']
-## Registry data older than 2025-06 (74): [('BR_h_inv_95', '2023'), ('COB_excess_nW', '2024-07'), ('DESI_w0wa_DESY5', '2025-03'), ('DESI_w0wa_PantheonP', '2025-03'), ('DESI_w0wa_Union3', '2025-03'), ('EP_eta_microscope', '2022'), ('E_H_ion', '2024'), ('EotWash_lambda_um', '2020'), ('FIRAS_mu_95', '1996'), ('FIRAS_y_95', '1996'), ('GW_speed_bound', '2017'), ('Gmu_cosmic_strings_max', '2023'), ('H2_2Be_eV', '1979'), ('H2_D0_eV', '2010'), ('H2_Te_B_eV', '1979'), ('H2_bond_A', '2010'), ('H2_omega_e_eV', '1979'), ('He4_BperA_MeV', '2021'), ('He4_radius_fm', '2021'), ('IGMF_lower_G', '2023-06'), ('KL_mue_90', '1998'), ('Li7_H', '2024-06'), ('Li7_H_SBBN', '2024-06'), ('Li7_H_diffusion', '2006'), ('M_W', '2024-06'), ('NANOGrav_A_GWB', '2023'), ('OH_bond_A', '1956'), ('Omega_L', '2018'), ('S8_DESY3', '2022'), ('S8_Planck', '2018'), ('T_cmb', '2009'), ('Vud', '2020-10'), ('a0_A', '2024'), ('a_e', '2023-02'), ('a_mu_SM', '2025-05'), ('alpha2_inv_MZ', '2024'), ('alpha_dot_over_alpha', '2021'), ('alpha_inv', '2024-05'), ('beta_birefringence_deg', '2025'), ('beta_iso_axion', '2018'), ('cRinf_Hz', '2024-05'), ('d_e_90', '2023-07'), ('d_n_90', '2020-02'), ('dalpha_quasar', '2022'), ('dm3l', '2024-10'), ('dmu_methanol', '2013'), ('gA_lambda', '2024-06'), ('g_p', '2024-05'), ('ice_a_A', '2000'), ('ice_sub_eV', '2005'), ('m_bb_90', '2024-06'), ('m_e_MeV', '2024-05'), ('m_n_minus_m_p', '2024-05'), ('m_p_GeV', '2024'), ('m_tau_over_m_mu', '2024'), ('me_over_mp', '2024-05'), ('monopole_flux_90', '2002'), ('mu_e_gamma_90', '2025-04'), ('nnbar_free_90', '1994'), ('nu_21cm', '1971'), ('omega_c', '2018'), ('omega_m', '2018'), ('proton_e_pi0_90', '2020-12'), ('r_p', '2024-05'), ('running', '2025-03'), ('s2th13', '2024-10'), ('s2th23', '2024-10'), ('sin2w_MZ', '2024'), ('sum_mnu_95', '2025-03'), ('sum_mnu_95_w0wa', '2025-03'), ('tau_n_beam', '2013-11'), ('tau_n_bottle', '2021-10'), ('tau_reio', '2018-07'), ('z_star', '2018')]
+## Registry data no unit reads (0): []
+## Registry data older than 2025-06 (59): [('BR_h_inv_95', '2023'), ('COB_excess_nW', '2024-07'), ('DESI_w0wa_DESY5', '2025-03'), ('DESI_w0wa_PantheonP', '2025-03'), ('DESI_w0wa_Union3', '2025-03'), ('EP_eta_microscope', '2022'), ('E_H_ion', '2024'), ('EotWash_lambda_um', '2020'), ('FIRAS_mu_95', '1996'), ('FIRAS_y_95', '1996'), ('Gmu_cosmic_strings_max', '2023'), ('H2_2Be_eV', '1979'), ('H2_Te_B_eV', '1979'), ('H2_omega_e_eV', '1979'), ('He4_BperA_MeV', '2021'), ('He4_radius_fm', '2021'), ('IGMF_lower_G', '2023-06'), ('KL_mue_90', '1998'), ('Li7_H', '2024-06'), ('Li7_H_SBBN', '2024-06'), ('M_W', '2024-06'), ('NANOGrav_A_GWB', '2023'), ('OH_bond_A', '1956'), ('Omega_L', '2018'), ('S8_DESY3', '2022'), ('T_cmb', '2009'), ('Vud', '2020-10'), ('a0_A', '2024'), ('a_e', '2023-02'), ('a_mu_SM', '2025-05'), ('alpha2_inv_MZ', '2024'), ('alpha_dot_over_alpha', '2021'), ('alpha_inv', '2024-05'), ('beta_birefringence_deg', '2025'), ('cRinf_Hz', '2024-05'), ('d_e_90', '2023-07'), ('d_n_90', '2020-02'), ('dalpha_quasar', '2022'), ('dm3l', '2024-10'), ('gA_lambda', '2024-06'), ('g_p', '2024-05'), ('m_bb_90', '2024-06'), ('m_e_MeV', '2024-05'), ('m_n_minus_m_p', '2024-05'), ('m_p_GeV', '2024'), ('m_tau_over_m_mu', '2024'), ('me_over_mp', '2024-05'), ('mu_e_gamma_90', '2025-04'), ('nnbar_free_90', '1994'), ('nu_21cm', '1971'), ('proton_e_pi0_90', '2020-12'), ('r_p', '2024-05'), ('running', '2025-03'), ('s2th13', '2024-10'), ('s2th23', '2024-10'), ('sin2w_MZ', '2024'), ('sum_mnu_95', '2025-03'), ('sum_mnu_95_w0wa', '2025-03'), ('z_star', '2018')]

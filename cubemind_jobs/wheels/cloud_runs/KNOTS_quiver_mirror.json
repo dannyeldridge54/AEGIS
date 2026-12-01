@@ -116,10 +116,10 @@
  },
  "heavy_partner_m2": {
   "kind": "data",
-  "target": 14469865412067.305,
+  "target": 14465039710074.938,
   "band": [
-   14286335743956.97,
-   14653395080177.637
+   14349319392394.338,
+   14580760027755.537
   ],
   "ties": [
    "U40:nu_osc_scale",
@@ -144,26 +144,11 @@
   "what": "effective CP phase of the L Hu1 Affleck-Dine field (>= this value gives eta_B)",
   "goalpost": "G24"
  },
- "dial_W0": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   7.929500259125198,
-   9.514643163602033
-  ],
-  "ties": [
-   "U36:matter_asymmetry",
-   "U40:nu_osc_scale"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial W0: the band the whole field allows",
-  "pinned": true
- },
  "dial_g_s": {
   "kind": "compass",
   "target": null,
   "band": [
-   0.10248359500132605,
+   0.09702950350122294,
    0.14066223550204776
   ],
   "ties": [
@@ -172,6 +157,21 @@
   ],
   "role": "?",
   "what": "chosen/assumed dial g_s: the band the whole field allows",
+  "pinned": true
+ },
+ "dial_W0": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   7.874398325302035,
+   9.524736512704337
+  ],
+  "ties": [
+   "U36:matter_asymmetry",
+   "U40:nu_osc_scale"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial W0: the band the whole field allows",
   "pinned": true
  },
  "dial_thread_amp": {
@@ -190,20 +190,6 @@
   "what": "chosen/assumed dial thread_amp: the band the whole field allows",
   "pinned": false
  },
- "dial_p": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   1.2595742505719585,
-   1.3378200178873272
-  ],
-  "ties": [
-   "U57:cores"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial p: the band the whole field allows",
-  "pinned": true
- },
  "dial_lamHD": {
   "kind": "compass",
   "target": null,
@@ -215,20 +201,6 @@
   "role": "master",
   "what": "chosen/assumed dial lamHD: the band the whole field allows",
   "pinned": false
- },
- "dial_dark_mismatch": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   0.003268755011955736,
-   0.02450175668581873
-  ],
-  "ties": [
-   "U57:cores"
-  ],
-  "role": "assumption",
-  "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",
-  "pinned": true
  },
  "dial_theta2_D": {
   "kind": "compass",
@@ -243,5 +215,33 @@
   "role": "master",
   "what": "chosen/assumed dial theta2_D: the band the whole field allows",
   "pinned": false
+ },
+ "dial_p": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1.2595742505719585,
+   1.3378200178873272
+  ],
+  "ties": [
+   "U57:cores"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial p: the band the whole field allows",
+  "pinned": true
+ },
+ "dial_dark_mismatch": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   0.003314661988154056,
+   0.02429458405980438
+  ],
+  "ties": [
+   "U57:cores"
+  ],
+  "role": "assumption",
+  "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",
+  "pinned": true
  }
 }

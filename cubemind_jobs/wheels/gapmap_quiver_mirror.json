@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-11-30 19:04",
+ "t": "2026-11-30 19:22",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -74,6 +74,15 @@
    "note": "",
    "prepared": []
   },
+  "U58:drift is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "U55:knob_up is EDGE": {
    "source": "A lens",
    "kind": "fit",
@@ -102,6 +111,15 @@
    "prepared": []
   },
   "U57:cores is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U57:plasma is OUT": {
    "source": "A lens",
    "kind": "derivation",
    "closes": "see goalposts",
@@ -1343,6 +1361,15 @@
    "note": "",
    "prepared": []
   },
+  "pulsing knob_w0 crashes a wheel (CRASH:ValueError)": {
+   "source": "J crash",
+   "kind": "wiring",
+   "closes": "guard the unit against that input",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "[gate] U36:birefringence": {
    "source": "referee gate",
    "kind": "gate",
@@ -1433,6 +1460,15 @@
    "note": "",
    "prepared": []
   },
+  "[gate] U58:drift": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "[gate] U57:cores": {
    "source": "referee gate",
    "kind": "gate",
@@ -1446,6 +1482,15 @@
    "source": "referee gate",
    "kind": "gate",
    "closes": "put its data in the registry with source/date and read it live",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U57:plasma": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live; it is OUT: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1589,7 +1634,7 @@
   "[container] knob_branch": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive branch_derived into [1e-06, 0.006680518304358266] (open)",
+   "closes": "derive branch_derived into [1e-06, 0.006399327362894828] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1598,7 +1643,7 @@
   "[container] knob_MN3": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN3_derived into [5311409762152.786, 5855472315771.715] (open)",
+   "closes": "derive MN3_derived into [5341846168019.004, 5826766478734.917] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1607,7 +1652,7 @@
   "[container] knob_cpAD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive cpAD_derived into [0.8258250213384316, 1.0] (open)",
+   "closes": "derive cpAD_derived into [0.8250055082511721, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1616,7 +1661,7 @@
   "[container] knob_eps_up": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive eps_up_derived into [0.0031687313214063834, 0.004277257185705259] (open)",
+   "closes": "derive eps_up_derived into [0.0001, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1643,7 +1688,7 @@
   "[container] knob_q_up": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive q_up_derived into [1.0621605228174669, 1.0621605228174669] (open)",
+   "closes": "derive q_up_derived into [1.054779591242301, 1.0621605228174669] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1670,7 +1715,7 @@
   "[container] knob_MN2": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN2_derived into [12486956197616.371, 14376845053851.031] (open)",
+   "closes": "derive MN2_derived into [100000000000.0, 1000000000000000.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1679,7 +1724,7 @@
   "[container] knob_btau": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive btau_derived into [1.215100113667656, 2.214041141147945] (open)",
+   "closes": "derive btau_derived into [0.3, 10.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1688,7 +1733,7 @@
   "[container] knob_ckm12": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive ckm12_derived into [0.18008010687044518, 0.2701199574521891] (open)",
+   "closes": "derive ckm12_derived into [0.02, 0.6] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1697,7 +1742,7 @@
   "[container] knob_ckm23": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive ckm23_derived into [0.03354419302383059, 0.050315823851729696] (open)",
+   "closes": "derive ckm23_derived into [0.003, 0.3] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1706,7 +1751,7 @@
   "[container] knob_ckm13": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive ckm13_derived into [0.002960033798822571, 0.004439990687853252] (open)",
+   "closes": "derive ckm13_derived into [0.0001, 0.05] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1715,7 +1760,7 @@
   "[container] knob_ckmd": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive ckmd_derived into [0.13901611328125002, 2.13896484375] (open)",
+   "closes": "derive ckmd_derived into [0.1, 3.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1724,7 +1769,7 @@
   "[container] knob_pmns12": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive pmns12_derived into [0.24288110351562503, 0.3643173828124999] (open)",
+   "closes": "derive pmns12_derived into [0.05, 0.9] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1733,7 +1778,7 @@
   "[container] knob_pmns13": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive pmns13_derived into [0.017560217879728255, 0.026339809230566356] (open)",
+   "closes": "derive pmns13_derived into [0.001, 0.2] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1742,7 +1787,7 @@
   "[container] knob_pmns23": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive pmns23_derived into [0.4610045572916668, 0.661] (open)",
+   "closes": "derive pmns23_derived into [0.1, 0.9] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1850,7 +1895,7 @@
   "[container] knob_wa": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive wa_derived into [-2.3333333333333335, 0.0] (open)",
+   "closes": "derive wa_derived into [-2.1666666666666665, -0.16666666666666652] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",

@@ -126,3 +126,40 @@ def _u59(w0_thread, wa_thread):
 
 def u58(w0_thread, wa_thread): return dict(_u58(round(float(w0_thread), 4), round(float(wa_thread), 4)))
 def u59(w0_thread, wa_thread): return dict(_u59(round(float(w0_thread), 4), round(float(wa_thread), 4)))
+
+# ---- C189 speed: U58/U59 depend only on (w0, wa) - a table on the knob box, built once and stored on disk, read by interpolation ----
+_W0G = [round(-1.6 + 0.1*k, 2) for k in range(14)]; _WAG = [round(-3.0 + 0.5*k, 2) for k in range(9)]; _TAB = None
+def _table():
+    global _TAB
+    if _TAB is not None: return _TAB
+    import hashlib, inspect, pickle, boltz as B_
+    R = REG(); key = hashlib.sha256((inspect.getsource(model) + inspect.getsource(chi2_drift) + inspect.getsource(fit_drift) + inspect.getsource(fit_coupled) + inspect.getsource(_u58.__wrapped__)
+                                     + inspect.getsource(_u59.__wrapped__) + inspect.getsource(B_) + repr((R['omega_m'], R['omega_b'], DESI, TH))).encode()).hexdigest()[:16]
+    fn = os.path.join(HERE, 'cloud_runs', f'.ruler_table_{key}.pkl')
+    try: _TAB = pickle.load(open(fn, 'rb')); return _TAB
+    except Exception: pass
+    t58 = {(a, b): _u58.__wrapped__(a, b) for a in _W0G for b in _WAG}; t59 = {(a, b): _u59.__wrapped__(a, b) for a in _W0G for b in _WAG}
+    _TAB = (t58, t59)
+    try: pickle.dump(_TAB, open(fn + '.tmp', 'wb')); os.replace(fn + '.tmp', fn)
+    except Exception: pass
+    return _TAB
+def _interp(tab, w0, wa, keys):
+    from scipy.interpolate import RegularGridInterpolator as RGI
+    out = {}
+    for k in keys:
+        Z = np.array([[float(tab[(a, b)][k]) for b in _WAG] for a in _W0G]); out[k] = float(RGI((_W0G, _WAG), Z)((w0, wa)))
+    return out
+def _inbox(w0, wa): return _W0G[0] <= w0 <= _W0G[-1] and _WAG[0] <= wa <= _WAG[-1]
+def u58(w0_thread, wa_thread):
+    w0, wa = float(w0_thread), float(wa_thread)
+    if not _inbox(w0, wa): return dict(_u58(round(w0, 4), round(wa, 4)))
+    o = _interp(_table()[0], w0, wa, ['beta_drift', 'sigma_drift', 'beta_drift_LCDM', 'sigma_drift_LCDM']); z = abs(o['beta_drift'])/o['sigma_drift']
+    o['light_drift'] = 0.0 if z < 2 else (1.0 if z < 3 else 2.0); return o
+def u59(w0_thread, wa_thread):
+    w0, wa = float(w0_thread), float(wa_thread)
+    if not _inbox(w0, wa): return dict(_u59(round(w0, 4), round(wa, 4)))
+    o = _interp(_table()[1], w0, wa, ['dNeff_coupled', 'H0_coupled', 'beta_coupled', 'sigma_coupled']); z = abs(o['beta_coupled'])/o['sigma_coupled']
+    o['light_coupled'] = 0.0 if (o['dNeff_coupled'] <= 0.3 and z < 2) else (1.0 if (o['dNeff_coupled'] <= 0.3 and z < 3) else 2.0); return o
+def ruler_table_control():   # grid points reproduce the direct fit exactly; an off-grid point within 10% of sigma
+    a = u58(-1.0, 0.0); b = _u58.__wrapped__(-1.0, 0.0); c = u58(-0.85, -0.55); e = _u58.__wrapped__(-0.85, -0.55)
+    return dict(ok=abs(a['beta_drift'] - b['beta_drift']) < 1e-12 and abs(c['beta_drift'] - e['beta_drift']) < 0.1*e['sigma_drift'], off_grid_err_sigma=abs(c['beta_drift'] - e['beta_drift'])/e['sigma_drift'])

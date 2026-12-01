@@ -1,0 +1,1056 @@
+{
+ "candidate": "quiver_onehost",
+ "walls": [
+  {
+   "lens": "U22:hidden_EFT",
+   "light": "EDGE",
+   "contained_by": [
+    "knob_hid"
+   ],
+   "via_knob": [
+    "knob_hid"
+   ],
+   "kind": "derivation - the hidden sector scale (G61)",
+   "status": "contained"
+  },
+  {
+   "lens": "U36:O3_poles",
+   "light": "EDGE",
+   "contained_by": [],
+   "via_knob": [],
+   "kind": "tool - O3-plane geometry on the host",
+   "status": "UNCONTAINED"
+  },
+  {
+   "lens": "U36:W0_explicit",
+   "light": "EDGE",
+   "contained_by": [],
+   "via_knob": [
+    "knob_W0flux"
+   ],
+   "kind": "tool - an explicit flux vacuum for W0 (G26)",
+   "status": "held by a knob"
+  },
+  {
+   "lens": "U36:birefringence",
+   "light": "EDGE",
+   "contained_by": [
+    "knob_beta"
+   ],
+   "via_knob": [],
+   "kind": "mechanism - a rolling axion for the CMB twist",
+   "status": "contained"
+  },
+  {
+   "lens": "U38:radiative_EWSB",
+   "light": "EDGE",
+   "contained_by": [],
+   "via_knob": [
+    "knob_EWSB"
+   ],
+   "kind": "derivation - the sign of the soft terms for radiative EWSB (G44)",
+   "status": "held by a knob"
+  },
+  {
+   "lens": "U40:nu_inverse",
+   "light": "EDGE",
+   "contained_by": [
+    "p"
+   ],
+   "via_knob": [
+    "knob_MN3",
+    "knob_MN2"
+   ],
+   "kind": "derivation - the heavy neutrino partners (G49)",
+   "status": "contained"
+  },
+  {
+   "lens": "U40:nu_osc_scale",
+   "light": "OUT",
+   "contained_by": [
+    "g_s",
+    "knob_MN3",
+    "p"
+   ],
+   "via_knob": [
+    "knob_MN3",
+    "knob_MN2"
+   ],
+   "kind": "derivation - the heavy neutrino partners (G49)",
+   "status": "contained"
+  },
+  {
+   "lens": "U41:leptogenesis",
+   "light": "EDGE",
+   "contained_by": [],
+   "via_knob": [
+    "knob_M1",
+    "knob_cpAD"
+   ],
+   "kind": "mechanism - leptogenesis; knob_M1 is EMPTY (G24)",
+   "status": "held by a knob"
+  },
+  {
+   "lens": "U42:CKM",
+   "light": "EDGE",
+   "contained_by": [
+    "knob_ckm12",
+    "knob_ckm13",
+    "knob_ckm23",
+    "knob_ckmd"
+   ],
+   "via_knob": [
+    "knob_eps_up",
+    "knob_q_up",
+    "knob_ckm12",
+    "knob_pmns12"
+   ],
+   "kind": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
+   "status": "contained"
+  },
+  {
+   "lens": "U42:PMNS",
+   "light": "OUT",
+   "contained_by": [
+    "knob_pmns12",
+    "knob_pmns13",
+    "knob_pmns23"
+   ],
+   "via_knob": [
+    "knob_eps_up",
+    "knob_q_up",
+    "knob_ckm12",
+    "knob_pmns12"
+   ],
+   "kind": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
+   "status": "contained"
+  },
+  {
+   "lens": "U42:down_masses",
+   "light": "OUT",
+   "contained_by": [],
+   "via_knob": [
+    "knob_eps_up",
+    "knob_q_up",
+    "knob_ckm12",
+    "knob_pmns12"
+   ],
+   "kind": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
+   "status": "held by a knob"
+  },
+  {
+   "lens": "U42:lepton_masses",
+   "light": "OUT",
+   "contained_by": [],
+   "via_knob": [
+    "knob_eps_up",
+    "knob_q_up",
+    "knob_ckm12",
+    "knob_pmns12"
+   ],
+   "kind": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
+   "status": "held by a knob"
+  },
+  {
+   "lens": "U42:nu_split",
+   "light": "OUT",
+   "contained_by": [
+    "knob_MN2"
+   ],
+   "via_knob": [
+    "knob_eps_up",
+    "knob_q_up",
+    "knob_ckm12",
+    "knob_pmns12"
+   ],
+   "kind": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
+   "status": "contained"
+  },
+  {
+   "lens": "U42:up_masses",
+   "light": "OUT",
+   "contained_by": [],
+   "via_knob": [
+    "knob_eps_up",
+    "knob_q_up",
+    "knob_ckm12",
+    "knob_pmns12"
+   ],
+   "kind": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
+   "status": "held by a knob"
+  },
+  {
+   "lens": "U43:neutron_lifetime_beam",
+   "light": "EDGE",
+   "contained_by": [
+    "knob_n_dark"
+   ],
+   "via_knob": [
+    "knob_n_dark"
+   ],
+   "kind": "experiment/mechanism - beam-bottle gap; dark leak closed (C176), knob G57",
+   "status": "contained"
+  },
+  {
+   "lens": "U44:BBN_elements_Li7H",
+   "light": "OUT",
+   "contained_by": [
+    "knob_Li7"
+   ],
+   "via_knob": [
+    "knob_Li7"
+   ],
+   "kind": "mechanism - lithium-7 destruction (G58)",
+   "status": "contained"
+  },
+  {
+   "lens": "U44:dark_energy_Omega_Lambda",
+   "light": "EDGE",
+   "contained_by": [
+    "knob_OmegaL"
+   ],
+   "via_knob": [
+    "knob_OmegaL"
+   ],
+   "kind": "derivation - the vacuum energy Omega_L (G45)",
+   "status": "contained"
+  },
+  {
+   "lens": "U48:lensing_S8_DES",
+   "light": "OUT",
+   "contained_by": [
+    "knob_S8"
+   ],
+   "via_knob": [
+    "knob_S8"
+   ],
+   "kind": "mechanism - extra small-scale suppression (G22)",
+   "status": "contained"
+  },
+  {
+   "lens": "U50:sound",
+   "light": "EDGE",
+   "contained_by": [
+    "knob_w0",
+    "knob_wa"
+   ],
+   "via_knob": [
+    "knob_w0"
+   ],
+   "kind": "dial - extra radiation z (C184/C186) or evolving dark energy",
+   "status": "contained"
+  },
+  {
+   "lens": "U53:hypercharge_D7",
+   "light": "OUT",
+   "contained_by": [],
+   "via_knob": [
+    "knob_tauY"
+   ],
+   "kind": "derivation - tau_Y on the host (G33)",
+   "status": "held by a knob"
+  },
+  {
+   "lens": "U53:sin2w",
+   "light": "OUT",
+   "contained_by": [],
+   "via_knob": [
+    "knob_tauY"
+   ],
+   "kind": "derivation - tau_Y on the host (G33)",
+   "status": "held by a knob"
+  },
+  {
+   "lens": "U56:alpha_MZ",
+   "light": "OUT",
+   "contained_by": [
+    "knob_tauY"
+   ],
+   "via_knob": [
+    "knob_tauY"
+   ],
+   "kind": "derivation - tau_Y on the host (G33)",
+   "status": "contained"
+  },
+  {
+   "lens": "U57:cores",
+   "light": "OUT",
+   "contained_by": [],
+   "via_knob": [
+    "dark_mismatch"
+   ],
+   "kind": "dial - dark_mismatch window (+ G65)",
+   "status": "held by a knob"
+  },
+  {
+   "lens": "U57:cores_ions",
+   "light": "OUT",
+   "contained_by": [
+    "p"
+   ],
+   "via_knob": [
+    "dark_mismatch"
+   ],
+   "kind": "dial - dark_mismatch window (+ G65)",
+   "status": "contained"
+  },
+  {
+   "lens": "U57:plasma",
+   "light": "OUT",
+   "contained_by": [],
+   "via_knob": [],
+   "kind": "mechanism - a dark photon mass screens the dark plasma (G65)",
+   "status": "UNCONTAINED"
+  },
+  {
+   "lens": "U58:drift",
+   "light": "OUT",
+   "contained_by": [
+    "knob_w0",
+    "knob_wa"
+   ],
+   "via_knob": [
+    "knob_w0"
+   ],
+   "kind": "dial - extra radiation or evolving dark energy (C183/C184)",
+   "status": "contained"
+  }
+ ],
+ "containers": {
+  "knob_tauY": {
+   "status": "open",
+   "window": [
+    85.341579335817,
+    89.93103348692019
+   ],
+   "goalpost": "G33"
+  },
+  "knob_branch": {
+   "status": "open",
+   "window": [
+    1e-06,
+    0.006680518304358266
+   ],
+   "goalpost": "G27"
+  },
+  "knob_MN3": {
+   "status": "open",
+   "window": [
+    8207117977239.45,
+    9009597469526.3
+   ],
+   "goalpost": "G49"
+  },
+  "knob_cpAD": {
+   "status": "open",
+   "window": [
+    0.03889164059092306,
+    1.0
+   ],
+   "goalpost": "G24"
+  },
+  "knob_eps_up": {
+   "status": "open",
+   "window": [
+    0.0031743645876343156,
+    0.004269666712781552
+   ],
+   "goalpost": "G48"
+  },
+  "knob_eps_down": {
+   "status": "open",
+   "window": [
+    0.0001,
+    1.0
+   ],
+   "goalpost": "G48"
+  },
+  "knob_eps_lepton": {
+   "status": "open",
+   "window": [
+    0.050670957920210626,
+    0.06839731642965452
+   ],
+   "goalpost": "G48"
+  },
+  "knob_q_up": {
+   "status": "open",
+   "window": [
+    1.0805618328237527,
+    1.0957374352041138
+   ],
+   "goalpost": "G48"
+  },
+  "knob_q_down": {
+   "status": "open",
+   "window": [
+    0.6422133022554978,
+    0.6462970569376223
+   ],
+   "goalpost": "G48"
+  },
+  "knob_q_lepton": {
+   "status": "open",
+   "window": [
+    0.739000297149313,
+    0.7627485708105166
+   ],
+   "goalpost": "G48"
+  },
+  "knob_MN2": {
+   "status": "open",
+   "window": [
+    19249937014172.9,
+    22259640086965.293
+   ],
+   "goalpost": "G49"
+  },
+  "knob_btau": {
+   "status": "open",
+   "window": [
+    1.215100113667656,
+    2.214041141147945
+   ],
+   "goalpost": "G48"
+  },
+  "knob_ckm12": {
+   "status": "open",
+   "window": [
+    0.18008010687044518,
+    0.2701199574521891
+   ],
+   "goalpost": "G48"
+  },
+  "knob_ckm23": {
+   "status": "open",
+   "window": [
+    0.03354419302383059,
+    0.050315823851729696
+   ],
+   "goalpost": "G48"
+  },
+  "knob_ckm13": {
+   "status": "open",
+   "window": [
+    0.002960033798822571,
+    0.004439990687853252
+   ],
+   "goalpost": "G48"
+  },
+  "knob_ckmd": {
+   "status": "open",
+   "window": [
+    0.13901611328125002,
+    2.13896484375
+   ],
+   "goalpost": "G48"
+  },
+  "knob_pmns12": {
+   "status": "open",
+   "window": [
+    0.24288110351562503,
+    0.3643173828124999
+   ],
+   "goalpost": "G49"
+  },
+  "knob_pmns13": {
+   "status": "open",
+   "window": [
+    0.017560217879728255,
+    0.026339809230566356
+   ],
+   "goalpost": "G49"
+  },
+  "knob_pmns23": {
+   "status": "open",
+   "window": [
+    0.4610045572916668,
+    0.661
+   ],
+   "goalpost": "G49"
+  },
+  "knob_nuCP": {
+   "status": "open",
+   "window": [
+    1.0,
+    359.0
+   ],
+   "goalpost": "G49"
+  },
+  "knob_n_dark": {
+   "status": "open",
+   "window": [
+    0.0019226982579441483,
+    0.014077020471613709
+   ],
+   "goalpost": "G57"
+  },
+  "knob_Li7": {
+   "status": "open",
+   "window": [
+    2.405999722516165,
+    5.593985729935206
+   ],
+   "goalpost": "G58"
+  },
+  "knob_OmegaL": {
+   "status": "open",
+   "window": [
+    0.6701005859375,
+    0.6992998046874999
+   ],
+   "goalpost": "G45"
+  },
+  "knob_S8": {
+   "status": "open",
+   "window": [
+    0.022836674998630003,
+    0.031161340554473903
+   ],
+   "goalpost": "G22"
+  },
+  "knob_beta": {
+   "status": "open",
+   "window": [
+    0.16300362610305158,
+    0.3909920875675212
+   ],
+   "goalpost": "G59"
+  },
+  "knob_W0flux": {
+   "status": "open",
+   "window": [
+    0.5,
+    1.0
+   ],
+   "goalpost": "G26"
+  },
+  "knob_NO3": {
+   "status": "open",
+   "window": [
+    0.5,
+    64.0
+   ],
+   "goalpost": "G60"
+  },
+  "knob_EWSB": {
+   "status": "open",
+   "window": [
+    1e-12,
+    1.0
+   ],
+   "goalpost": "G44"
+  },
+  "knob_M1": {
+   "status": "empty",
+   "window": null,
+   "goalpost": "G24"
+  },
+  "knob_hid": {
+   "status": "open",
+   "window": [
+    0.002408838571477888,
+    0.47446696433795205
+   ],
+   "goalpost": "G61"
+  },
+  "knob_w0": {
+   "status": "open",
+   "window": [
+    -1.0583333333333336,
+    -0.30000000000000004
+   ],
+   "goalpost": "G62"
+  },
+  "knob_wa": {
+   "status": "open",
+   "window": [
+    -2.1666666666666665,
+    -0.16666666666666652
+   ],
+   "goalpost": "G62"
+  },
+  "knob_dark_sign": {
+   "status": "open",
+   "window": [
+    1.0,
+    1.0
+   ],
+   "goalpost": "G27"
+  }
+ },
+ "dials": {
+  "assumption": [
+   "beta_calibrated",
+   "cS",
+   "c_H",
+   "c_tree",
+   "rho_w"
+  ],
+  "target": [
+   "KL_bound",
+   "N_star",
+   "vol_balance_max"
+  ],
+  "unwired": []
+ },
+ "goalposts_open": [
+  {
+   "id": "G01",
+   "name": "3 families, no exotics",
+   "not_in": [
+    "U30:PS_to_SM_library"
+   ]
+  },
+  {
+   "id": "G02",
+   "name": "PS -> SM breaking curve",
+   "not_in": [
+    "U27:PS_vectorlike"
+   ]
+  },
+  {
+   "id": "G04",
+   "name": "gauge couplings / g_s",
+   "not_in": [
+    "U27:v6_fS",
+    "U31:PS_coupling_match"
+   ]
+  },
+  {
+   "id": "G05",
+   "name": "volume balance",
+   "not_in": [
+    "U35:volume_balance"
+   ]
+  },
+  {
+   "id": "G06",
+   "name": "inflation n_s, r",
+   "not_in": [
+    "U37:fibre_ns",
+    "U37:fibre_r"
+   ]
+  },
+  {
+   "id": "G08",
+   "name": "radiative EWSB at the weak scale",
+   "not_in": [
+    "U38:radiative_EWSB"
+   ]
+  },
+  {
+   "id": "G09",
+   "name": "neutrino masses",
+   "not_in": [
+    "U34:neutrino_mass",
+    "U40:nu_inverse"
+   ]
+  },
+  {
+   "id": "G10",
+   "name": "neutrino mixing theta12",
+   "not_in": [
+    "U4:theta12"
+   ]
+  },
+  {
+   "id": "G11",
+   "name": "dark matter identity + abundance",
+   "not_in": [
+    "U33:dark_abundance",
+    "U34:dark_abundance_band",
+    "U31:hidden_weak"
+   ]
+  },
+  {
+   "id": "G13",
+   "name": "explicit flux W0 (twist / torsion)",
+   "not_in": [
+    "U36:W0_explicit"
+   ]
+  },
+  {
+   "id": "G14",
+   "name": "thread static after inflation",
+   "not_in": [
+    "U37:fibre_visible"
+   ]
+  },
+  {
+   "id": "G15",
+   "name": "birefringence",
+   "not_in": [
+    "U36:birefringence"
+   ]
+  },
+  {
+   "id": "G16",
+   "name": "dark energy evolution",
+   "not_in": [
+    "U18:PantheonP",
+    "U18:Union3",
+    "U18:DESY5"
+   ]
+  },
+  {
+   "id": "G19",
+   "name": "PS leptoquarks K_L -> mu e",
+   "not_in": [
+    "U32:KL_mue"
+   ]
+  },
+  {
+   "id": "G20",
+   "name": "monopoles, strings, proton, EP, clocks",
+   "not_in": [
+    "U28:monopoles",
+    "U36:cosmic_strings",
+    "U23:proton",
+    "U40:mono_r"
+   ]
+  },
+  {
+   "id": "G21",
+   "name": "flavour hierarchy (masses, CKM, PMNS)",
+   "not_in": [
+    "U42:up_masses",
+    "U42:down_masses",
+    "U42:lepton_masses",
+    "U42:CKM",
+    "U42:PMNS"
+   ]
+  },
+  {
+   "id": "G22",
+   "name": "lensing S8 (dark wall vs DES)",
+   "not_in": [
+    "U48:lensing_S8_DES"
+   ]
+  },
+  {
+   "id": "G23",
+   "name": "lithium-7",
+   "not_in": [
+    "U44:BBN_elements_Li7H"
+   ]
+  },
+  {
+   "id": "G24",
+   "name": "matter asymmetry eta_B (both walls)",
+   "not_in": [
+    "U41:leptogenesis"
+   ]
+  },
+  {
+   "id": "G25",
+   "name": "Hubble mass of the PS field c_H > 0",
+   "not_in": [
+    "U29:breaking_during_inflation"
+   ]
+  },
+  {
+   "id": "G26",
+   "name": "explicit W0 in 10-100 at g_s = 0.12",
+   "not_in": [
+    "U36:W0_explicit"
+   ]
+  },
+  {
+   "id": "G30",
+   "name": "dark energy from the geometry",
+   "not_in": [
+    "U18:PantheonP",
+    "U18:Union3",
+    "U18:DESY5",
+    "U50:sound"
+   ]
+  },
+  {
+   "id": "G32",
+   "name": "dP3 18-field superpotential -> Yukawas",
+   "not_in": [
+    "U42:up_masses",
+    "U42:down_masses",
+    "U42:lepton_masses",
+    "U42:CKM"
+   ]
+  },
+  {
+   "id": "G33",
+   "name": "unification without PS",
+   "not_in": [
+    "U31:PS_coupling_match",
+    "U28:PS_scale"
+   ]
+  },
+  {
+   "id": "G48",
+   "name": "quartic superpotential at the dP3 point (hierarchy source)",
+   "not_in": [
+    "U42:up_masses",
+    "U42:down_masses"
+   ]
+  },
+  {
+   "id": "G49",
+   "name": "leptons at the dP3 point",
+   "not_in": [
+    "U42:lepton_masses",
+    "U42:PMNS"
+   ]
+  }
+ ],
+ "registry_unread": [],
+ "registry_stale": [
+  [
+   "BR_h_inv_95",
+   "2023"
+  ],
+  [
+   "COB_excess_nW",
+   "2024-07"
+  ],
+  [
+   "DESI_w0wa_DESY5",
+   "2025-03"
+  ],
+  [
+   "DESI_w0wa_PantheonP",
+   "2025-03"
+  ],
+  [
+   "DESI_w0wa_Union3",
+   "2025-03"
+  ],
+  [
+   "EP_eta_microscope",
+   "2022"
+  ],
+  [
+   "E_H_ion",
+   "2024"
+  ],
+  [
+   "EotWash_lambda_um",
+   "2020"
+  ],
+  [
+   "FIRAS_mu_95",
+   "1996"
+  ],
+  [
+   "FIRAS_y_95",
+   "1996"
+  ],
+  [
+   "Gmu_cosmic_strings_max",
+   "2023"
+  ],
+  [
+   "H2_2Be_eV",
+   "1979"
+  ],
+  [
+   "H2_Te_B_eV",
+   "1979"
+  ],
+  [
+   "H2_omega_e_eV",
+   "1979"
+  ],
+  [
+   "He4_BperA_MeV",
+   "2021"
+  ],
+  [
+   "He4_radius_fm",
+   "2021"
+  ],
+  [
+   "IGMF_lower_G",
+   "2023-06"
+  ],
+  [
+   "KL_mue_90",
+   "1998"
+  ],
+  [
+   "Li7_H",
+   "2024-06"
+  ],
+  [
+   "Li7_H_SBBN",
+   "2024-06"
+  ],
+  [
+   "M_W",
+   "2024-06"
+  ],
+  [
+   "NANOGrav_A_GWB",
+   "2023"
+  ],
+  [
+   "OH_bond_A",
+   "1956"
+  ],
+  [
+   "Omega_L",
+   "2018"
+  ],
+  [
+   "S8_DESY3",
+   "2022"
+  ],
+  [
+   "T_cmb",
+   "2009"
+  ],
+  [
+   "Vud",
+   "2020-10"
+  ],
+  [
+   "a0_A",
+   "2024"
+  ],
+  [
+   "a_e",
+   "2023-02"
+  ],
+  [
+   "a_mu_SM",
+   "2025-05"
+  ],
+  [
+   "alpha2_inv_MZ",
+   "2024"
+  ],
+  [
+   "alpha_dot_over_alpha",
+   "2021"
+  ],
+  [
+   "alpha_inv",
+   "2024-05"
+  ],
+  [
+   "beta_birefringence_deg",
+   "2025"
+  ],
+  [
+   "cRinf_Hz",
+   "2024-05"
+  ],
+  [
+   "d_e_90",
+   "2023-07"
+  ],
+  [
+   "d_n_90",
+   "2020-02"
+  ],
+  [
+   "dalpha_quasar",
+   "2022"
+  ],
+  [
+   "dm3l",
+   "2024-10"
+  ],
+  [
+   "gA_lambda",
+   "2024-06"
+  ],
+  [
+   "g_p",
+   "2024-05"
+  ],
+  [
+   "m_bb_90",
+   "2024-06"
+  ],
+  [
+   "m_e_MeV",
+   "2024-05"
+  ],
+  [
+   "m_n_minus_m_p",
+   "2024-05"
+  ],
+  [
+   "m_p_GeV",
+   "2024"
+  ],
+  [
+   "m_tau_over_m_mu",
+   "2024"
+  ],
+  [
+   "me_over_mp",
+   "2024-05"
+  ],
+  [
+   "mu_e_gamma_90",
+   "2025-04"
+  ],
+  [
+   "nnbar_free_90",
+   "1994"
+  ],
+  [
+   "nu_21cm",
+   "1971"
+  ],
+  [
+   "proton_e_pi0_90",
+   "2020-12"
+  ],
+  [
+   "r_p",
+   "2024-05"
+  ],
+  [
+   "running",
+   "2025-03"
+  ],
+  [
+   "s2th13",
+   "2024-10"
+  ],
+  [
+   "s2th23",
+   "2024-10"
+  ],
+  [
+   "sin2w_MZ",
+   "2024"
+  ],
+  [
+   "sum_mnu_95",
+   "2025-03"
+  ],
+  [
+   "sum_mnu_95_w0wa",
+   "2025-03"
+  ],
+  [
+   "z_star",
+   "2018"
+  ]
+ ],
+ "counts": {
+  "walls": 26,
+  "uncontained": 2,
+  "containers": {
+   "open": 32,
+   "empty": 1
+  },
+  "assumptions": 5,
+  "targets": 3,
+  "goalposts_open": 26,
+  "registry_unread": 0,
+  "registry_stale": 59
+ }
+}
