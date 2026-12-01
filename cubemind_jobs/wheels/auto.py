@@ -78,16 +78,17 @@ def turn():
     off = {}
     for c, r_ in zip(cands, reps):
         off[c] = [k for L_ in r_['layers'].values() for k, v in L_['containers'].items() if not v.get('solid', True)]
-        sh('python', 'containers.py', c)
+    ps = [subprocess.Popen(['python', 'post.py', c], cwd=HERE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True) for c in cands]   # C168: both candidates' bookkeeping side by side, one process each
+    for c, p in zip(cands, ps):
+        _, err = p.communicate()
+        if p.returncode: ev.append(f'POST {c} FAILED: {err[-300:]}')
     for c in cands:
-        for cmd in (['python', 'scanner.py', c], ['python', 'gates.py', c], ['python', 'gapmap.py', c]): sh(*cmd)
         after = snapshot(c)
         for k, (gate, light) in after.items():
             g0, l0 = before[c].get(k, (None, None))
             if g0 != gate: ev.append(f'{c} gate {k}: {g0} -> {gate}')
             if l0 and l0 != light: ev.append(f'{c} light {k}: {l0} -> {light}')
         closed = sum(1 for v in after.values() if v[0] == 'CLOSED'); ev.append(f'{c}: {closed}/{len(after)} gates closed; containers not solid both ways: {off.get(c) or "none"}')
-    sh('python', 'equation.py', 'quiver_onehost', t=1800); sh('python', 'equation.py', 'quiver_mirror', t=1800)
     stamp = time.strftime('%Y-%m-%d %H:%M')
     open(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), 'a').write(f'\n## AUTO turn {stamp}\n' + '\n'.join('- ' + e for e in ev) + '\n')
     for f in glob.glob(os.path.join(HERE, '*.py')) + [os.path.join(HERE, x) for x in ('wheel_config.json', 'data_registry.json', 'goalposts.json')] + glob.glob(os.path.join(HERE, 'gates_quiver_*.json')) + glob.glob(os.path.join(HERE, 'gapmap_quiver_*.json')):

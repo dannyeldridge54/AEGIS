@@ -154,18 +154,34 @@
   "what": "effective CP phase of the L Hu1 Affleck-Dine field (>= this value gives eta_B)",
   "goalpost": "G24"
  },
+ "dial_W0": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   10.180765402846978,
+   14.347923052658727
+  ],
+  "ties": [
+   "U40:nu_osc_scale",
+   "U55:knob_lepton",
+   "U55:knob_up"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial W0: the band the whole field allows",
+  "pinned": true
+ },
  "dial_g_s": {
   "kind": "compass",
   "target": null,
   "band": [
-   0.11716929162461283,
+   0.12006688592959408,
    0.12006688592959408
   ],
   "ties": [
-   "U24:Neff",
-   "U39:r_prediction",
-   "U4:n_s",
-   "U53:a2_a3_meet"
+   "U38:soft_scale",
+   "U40:nu_inverse",
+   "U40:nu_osc_scale",
+   "U55:knob_up"
   ],
   "role": "?",
   "what": "chosen/assumed dial g_s: the band the whole field allows",
@@ -175,8 +191,8 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.6912489546690612,
-   0.7767292943458786
+   0.6816406250000001,
+   0.759375
   ],
   "ties": [
    "U13:stability",
@@ -187,30 +203,20 @@
   "what": "chosen/assumed dial p: the band the whole field allows",
   "pinned": true
  },
- "dial_mu_ratio": {
+ "dial_thread_amp": {
   "kind": "compass",
   "target": null,
   "band": [
-   0.3,
-   3
-  ],
-  "ties": [],
-  "role": "master",
-  "what": "chosen/assumed dial mu_ratio: the band the whole field allows",
-  "pinned": false
- },
- "dial_xi_D": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   0.001,
-   0.3438280109668161
+   1e-06,
+   0.09443429482439007
   ],
   "ties": [
-   "U48:extra_radiation"
+   "U32:EP",
+   "U32:alpha_drift",
+   "U46:alpha_drift"
   ],
   "role": "master",
-  "what": "chosen/assumed dial xi_D: the band the whole field allows",
+  "what": "chosen/assumed dial thread_amp: the band the whole field allows",
   "pinned": false
  },
  "dial_lamHD": {
@@ -225,27 +231,11 @@
   "what": "chosen/assumed dial lamHD: the band the whole field allows",
   "pinned": false
  },
- "dial_thread_amp": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   1e-06,
-   0.09433916037765772
-  ],
-  "ties": [
-   "U32:EP",
-   "U32:alpha_drift",
-   "U46:alpha_drift"
-  ],
-  "role": "master",
-  "what": "chosen/assumed dial thread_amp: the band the whole field allows",
-  "pinned": false
- },
  "dial_dark_mismatch": {
   "kind": "compass",
   "target": null,
   "band": [
-   1.6237278090399739e-09,
+   1.1113931761729481e-09,
    1.0
   ],
   "ties": [
@@ -260,7 +250,7 @@
   "target": null,
   "band": [
    1e-25,
-   3.9782291687770196e-20
+   3.977687911589291e-20
   ],
   "ties": [
    "U48:lace_neutrino"
@@ -268,21 +258,5 @@
   "role": "master",
   "what": "chosen/assumed dial theta2_D: the band the whole field allows",
   "pinned": false
- },
- "dial_W0": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   4.354673428958488,
-   14.79798752085751
-  ],
-  "ties": [
-   "U38:soft_scale",
-   "U39:r_prediction",
-   "U4:n_s"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial W0: the band the whole field allows",
-  "pinned": true
  }
 }
