@@ -159,13 +159,12 @@
   "target": null,
   "band": [
    10.180765402846978,
-   13.633151703615306
+   14.55894249880565
   ],
   "ties": [
    "U40:nu_osc_scale",
    "U55:knob_lepton",
-   "U55:knob_up",
-   "U56:np"
+   "U55:knob_up"
   ],
   "role": "?",
   "what": "chosen/assumed dial W0: the band the whole field allows",
@@ -236,7 +235,7 @@
   "kind": "compass",
   "target": null,
   "band": [
-   1.0733108914729048e-09,
+   1.1270017794175883e-09,
    1.0
   ],
   "ties": [

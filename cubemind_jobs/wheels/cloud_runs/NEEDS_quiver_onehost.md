@@ -11,10 +11,10 @@
 - knob_MN3: window (7704000000000.0, 9588000000000.0) -> derive MN3_derived (G49)
 - knob_cpAD: window (0.04339, 1.0) -> derive cpAD_derived (G24)
 - knob_eps_up: window (0.003174, 0.00427) -> derive eps_up_derived (G48)
-- knob_eps_down: window (0.01616, 0.02181) -> derive eps_down_derived (G48)
+- knob_eps_down: window (0.0001, 1.0) -> derive eps_down_derived (G48)
 - knob_eps_lepton: window (0.05067, 0.0684) -> derive eps_lepton_derived (G48)
-- knob_q_up: window (1.071, 1.081) -> derive q_up_derived (G48)
-- knob_q_down: window (0.6382, 0.6438) -> derive q_down_derived (G48)
+- knob_q_up: window (1.071, 1.089) -> derive q_up_derived (G48)
+- knob_q_down: window (0.6382, 0.641) -> derive q_down_derived (G48)
 - knob_q_lepton: window (0.739, 0.7584) -> derive q_lepton_derived (G48)
 - knob_MN2: window (19330000000000.0, 22330000000000.0) -> derive MN2_derived (G49)
 - knob_btau: window (1.215, 2.214) -> derive btau_derived (G48)
@@ -42,8 +42,8 @@
 
 ## Breath
 - not solid both ways (two homes or leaning): []
-- couplings between rings (joint breath): ['W0', 'dark_mismatch']
+- couplings between rings (joint breath): ['W0']
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 204, 'working': 1, 'closed': 38}
-## Teething: {'T8 mirror': "differ ['wheel_config.json']; not in repo []"}
+## Teething: all PASS

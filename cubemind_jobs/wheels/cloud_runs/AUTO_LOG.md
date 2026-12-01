@@ -68,3 +68,17 @@
 - quiver_mirror: 93/117 gates closed; containers not solid both ways: none
 - quiver_onehost: 80/108 gates closed; containers not solid both ways: none
 - TEETH: all PASS
+
+## SLOW track 2026-11-30 18:54
+- controls: 14/14 PASS
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+
+## AUTO turn 2026-11-30 18:54
+- quiver_mirror gate U57:cores: None -> OPEN
+- quiver_mirror gate U57:cluster: None -> OPEN
+- quiver_mirror: 93/119 gates closed; containers not solid both ways: none
+- quiver_onehost gate U57:cores: None -> OPEN
+- quiver_onehost gate U57:cluster: None -> OPEN
+- quiver_onehost: 80/110 gates closed; containers not solid both ways: none
+- TEETH: all PASS

@@ -67,6 +67,16 @@ def slow_stages(ev):
         if ok: st[name] = fp
     json.dump(st, open(STATE, 'w'), indent=1)
 POOL = None
+def _par(script, cands):   # C181: run one bookkeeping script for every candidate at once
+    ps = [subprocess.Popen(['python', *script, c], cwd=HERE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True,
+                           env=dict(os.environ, LB_TRACK=os.environ.get('LB_TRACK', '') + '_' + c)) for c in cands]   # own cache per candidate: no lock fights
+    for p in ps: p.communicate()
+def _reload():   # C181: close the worker pool before restarting, so no semaphores leak
+    global POOL
+    if POOL is not None:
+        try: POOL.terminate(); POOL.join()
+        except Exception: pass
+    os.execv(sys.executable, [sys.executable] + sys.argv)
 def _winit():
     os.environ['LB_TRACK'] = os.environ.get('LB_TRACK', '') + '_pool'; os.environ['WHEEL_NORECORD'] = '1'
 def _lungs(c):
@@ -75,13 +85,16 @@ def turn():
     import breathe_all as BA
     cands = BA.live_cands(); ev = []
     if '--fast' not in sys.argv: slow_stages(ev)
-    for c in cands: sh('python', 'knots.py', c)   # C161: every underived piece measured from data as a knot (feeds the knob breath)
+    T0 = time.time(); tm = {}
+    _par(['knots.py'], cands)   # C161 knots (C181: once per turn, both candidates side by side - the second sequential pass was a duplicate)
+    tm['knots'] = time.time() - T0
     before = {c: snapshot(c) for c in cands}
     global POOL
     if POOL is None:   # C168: two workers that stay alive between turns (board loaded once each)
         import multiprocessing as _mp; POOL = _mp.get_context('spawn').Pool(2, initializer=_winit)
-    for c in cands: sh('python', 'knots.py', c)
+    t1 = time.time()
     reps = POOL.map(_lungs, cands, chunksize=1)
+    tm['lungs'] = time.time() - t1; t1 = time.time()
     off = {}
     for c, r_ in zip(cands, reps):
         off[c] = [k for L_ in r_['layers'].values() for k, v in L_['containers'].items() if not v.get('solid', True)]
@@ -89,6 +102,7 @@ def turn():
     for c, p in zip(cands, ps):
         _, err = p.communicate()
         if p.returncode: ev.append(f'POST {c} FAILED: {err[-300:]}')
+    tm['post'] = time.time() - t1
     for c in cands:
         after = snapshot(c)
         for k, (gate, light) in after.items():
@@ -102,11 +116,12 @@ def turn():
         if '_pre_' not in f and os.path.basename(f) not in set(json.load(open(os.path.join(HERE, 'wheel_config.json'))).get('out_of_scope_files', [])): shutil.copy(f, W)
     for f in glob.glob(os.path.join(HERE, 'cloud_runs', 'C158_*')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'KNOTS_*.json')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'CONTAINERS_*.json')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'C166_lungs_*.json')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'NEEDS_*.md')) + glob.glob(os.path.join(HERE, 'cloud_runs', 'SCAN_quiver_*.json')) + [os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md')]: shutil.copy(f, os.path.join(W, 'cloud_runs'))
     for f in glob.glob(os.path.join(HERE, 'UFE_DERIVATION_*.md')): shutil.copy(f, os.path.join(REPO, 'theory'))
-    for c in cands: sh('python', 'needs.py', c)   # C170: the engine writes what it still needs, every turn
-    r = sh('python', 'teeth.py', t=3600)
+    t1 = time.time(); _par(['needs.py'], cands)   # C170 needs, every turn (C181: side by side)
+    r = sh('python', 'teeth.py', t=3600); tm['needs+teeth'] = time.time() - t1
     fails = [l for l in r.stdout.splitlines() if ' FAIL ' in l]
     ev.append('TEETH: all PASS' if not fails and r.returncode == 0 else 'TEETH FAIL (verdicts held until fixed): ' + ' | '.join(fails[:6]) + (r.stderr[-200:] if r.returncode else ''))
     open(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), 'a').write('- ' + ev[-1] + '\n'); shutil.copy(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), os.path.join(W, 'cloud_runs')); shutil.copy(os.path.join(HERE, 'cloud_runs', 'TEETH.json'), os.path.join(W, 'cloud_runs'))
+    ev.append('timing ' + ' '.join(f'{k} {v:.0f}s' for k, v in tm.items()) + f' | total {time.time() - T0:.0f}s')
     msg = f'AUTO turn {stamp}: ' + '; '.join(e for e in ev if 'gates closed' in e) + '\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_014Gbsth7Kn7cRs6vXUNydr4'
     subprocess.run(['git', 'add', '-A', 'cubemind_jobs/wheels', 'theory', 'field_tests/rules'], cwd=REPO); subprocess.run(['git', 'commit', '-qm', msg], cwd=REPO)
     subprocess.run(['git', 'push', '-q', 'origin', 'cloud-C58-C60'], cwd=REPO)
@@ -126,7 +141,7 @@ if __name__ == '__main__':
     while True:
         fp = fingerprint()
         if last is not None and fp != last and any(open(f).read() != CODE0.get(f) for f in CODE0):
-            print('AUTO code changed - reloading the engine', flush=True); os.execv(sys.executable, [sys.executable] + sys.argv)   # C162: new code is picked up on its own
+            print('AUTO code changed - reloading the engine', flush=True); _reload()   # C162: new code is picked up on its own
         if fp != last:
             try: turn()
             except Exception as e:
