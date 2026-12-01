@@ -1650,3 +1650,17 @@ Engine: U57 is on the dark lane (epoch 6, T ~ 1e-13 GeV), with a gates LOCK and 
   - The chronometer fit made 16M scalar calls (~50 s). It is now one numpy pass, cached by (w0, wa), and checked equal to the original loop to 1e-10.
   - The DESI sound fit_h is now cached.
   - The Pati-Salam quiver search (2M tadpole checks, ~10–18 s every fresh process) is stored on disk, keyed by its own code, and checked identical (4404 solutions).
+
+## C183 — does the sound ruler change pitch over time? (PREREG C183, lock 2c29690; 2026-11-30)
+On the wheel as **U58** (sound.py fit_drift). The control passes: an injected β = 0.01 is recovered as 0.0100000.
+- The ruler is allowed to drift: r_d(z) = r_d (1 + β ln(1+z)), with h free.
+- The field's thread rests at (w0, wa) = (−1, 0) with the knobs off.
+
+**Scored result:** β = −0.00051 ± 0.00014 (3.6σ) → **U58:drift OUT on both candidates.**
+- Read plainly: the DESI rulers plus the CMB θ* prefer a ruler about 0.35% shorter at the CMB than today.
+- That is the known DESI-vs-CMB ΛCDM tension, seen as a pitch drift.
+- One parameter takes Δχ² from 24.0 to 10.7. That is better than the two-parameter evolving dark energy (w0, wa) = (−0.85, −0.55), which gives χ² 11.0.
+
+**Reported, not scored:** on the w0/wa background the drift drops to β = −0.00016 ± 0.00014 (1.1σ). So "the ruler changes pitch" and "dark energy evolves" explain the same misfit. These data cannot tell them apart.
+
+**Return wave (the CMB's even, rarefaction peaks):** NOT TESTABLE here. The wheel reads θ* only (G35). It needs full spectra.

@@ -64,3 +64,40 @@ if __name__ == '__main__':
     b = breathe(ob); print('  BREATH (omega_m, w0, wa free, h fitted):', {k: round(float(v), 4) for k, v in b.items()})
     print('  notes at the breath point:  ' + '  '.join(f'{n} {p:+.1f}' for n, p, _, _ in notes(b['h'], b['omega_m'], ob, b['w0'], b['wa'])))
     json.dump(dict(u50={k: float(v) for k, v in u.items()}, breath={k: float(v) for k, v in b.items()}), open(os.path.join(HERE, 'cloud_runs', f'C128_sound_{cand}.json'), 'w'), indent=1)
+
+# ---- C183: does the ruler drift with time? r_d(z) = r_d (1 + beta ln(1+z)) ----
+def chi2_drift(h, om, ob, w0, wa, beta, data=None):
+    DH, DM, rd = model(h, om, ob, w0, wa); c = 0.0; f = lambda z: rd*(1 + beta*math.log(1 + z))
+    for name, z, kind, a, sa, b, sb, r in (data or DESI):
+        R_ = f(z)
+        if kind == 'V': c += (((z*DM(z)**2*DH(z))**(1/3)/R_ - a)/sa)**2
+        else:
+            v = np.array([DM(z)/R_ - a, DH(z)/R_ - b]); Cv = np.array([[sa*sa, r*sa*sb], [r*sa*sb, sb*sb]]); c += float(v @ np.linalg.solve(Cv, v))
+    T_ = TH if data is None else _THmock   # theta* datum (the mock's own in the control)
+    th = 100*0.9816*f(1089.9)/DM(1089.9); return c + ((th - T_[0])/T_[1])**2
+_THmock = TH
+def fit_drift(om, ob, w0, wa, data=None):
+    from scipy.optimize import minimize
+    F = lambda x: chi2_drift(x[0], om, ob, w0, wa, x[1], data)
+    best = min((minimize(F, [h0, 0.0], method='Nelder-Mead', options=dict(xatol=1e-7, fatol=1e-9, maxiter=2000)) for h0 in (0.66, 0.70)), key=lambda r: r.fun)
+    h, b = best.x; e = 2e-3
+    c2 = (chi2_drift(h, om, ob, w0, wa, b + e, data) - 2*best.fun + chi2_drift(h, om, ob, w0, wa, b - e, data))/e**2   # profile approx: h refit below
+    from scipy.optimize import minimize_scalar
+    prof = lambda bb: minimize_scalar(lambda hh: chi2_drift(hh, om, ob, w0, wa, bb, data), bounds=(0.55, 0.85), method='bounded').fun
+    p0 = prof(b); c2 = (prof(b + e) - 2*p0 + prof(b - e))/e**2
+    return dict(beta=b, sigma=math.sqrt(2/c2) if c2 > 0 else float('inf'), h=h, chi2=best.fun, chi2_nodrift=fit_h(om, ob, w0, wa)[0])
+def drift_control():
+    global _THmock
+    R = REG(); om, ob = R['omega_m'][0], R['omega_b'][0]; _, h = fit_h(om, ob, -1.0, 0.0)
+    DH, DM, rd = model(h, om, ob, -1.0, 0.0); f = lambda z: rd*(1 + 0.01*math.log(1 + z)); mock = []
+    for name, z, kind, a, sa, b, sb, r in DESI:
+        if kind == 'V': mock.append((name, z, kind, (z*DM(z)**2*DH(z))**(1/3)/f(z), sa, b, sb, r))
+        else: mock.append((name, z, kind, DM(z)/f(z), sa, DH(z)/f(z), sb, r))
+    _THmock = (100*0.9816*f(1089.9)/DM(1089.9), TH[1])
+    try: r = fit_drift(om, ob, -1.0, 0.0, mock)
+    finally: _THmock = TH
+    return dict(beta_rec=r['beta'], ok=abs(r['beta'] - 0.01) < 1e-3)
+def u58(w0_thread, wa_thread):
+    R = REG(); om, ob = R['omega_m'][0], R['omega_b'][0]; t = fit_drift(om, ob, w0_thread, wa_thread); l = fit_drift(om, ob, -1.0, 0.0)
+    z = abs(t['beta'])/t['sigma']
+    return dict(beta_drift=t['beta'], sigma_drift=t['sigma'], beta_drift_LCDM=l['beta'], sigma_drift_LCDM=l['sigma'], light_drift=0.0 if z < 2 else (1.0 if z < 3 else 2.0))
