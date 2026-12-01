@@ -1,4 +1,4 @@
-# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 14:10 from SYSTEM_MAP)
+# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 15:16 from SYSTEM_MAP)
 
 Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - done: closed in writing;
@@ -6,7 +6,7 @@ Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - held by knobs: IN only through a fitted knob;
 - open: no scored light, or a light not IN.
 
-Counts: {'done': 16, 'done (board)': 21, 'held by knobs': 22, 'open': 3}
+Counts: {'done': 16, 'done (board)': 22, 'held by knobs': 21, 'open': 3}
 
 | Gap | What | Status | Lights (lead) | Held by | Work this pass / what is needed |
 |---|---|---|---|---|---|
@@ -26,7 +26,6 @@ Counts: {'done': 16, 'done (board)': 21, 'held by knobs': 22, 'open': 3}
 | G31 | hypercharge massless at the dP3 point | held by knobs | hypercharge_D7=IN, hypercharge=IN | tauY | tau_Y knob: loop stabilisation of the spare Kahler moduli (open) |
 | G32 | dP3 18-field superpotential -> Yukawas | held by knobs | up_masses=IN, down_masses=IN, lepton_masses=IN, CKM=IN | pmns12, q_up | see G21; the cubic dP3 superpotential leaves (0, M, M): the hierarchy needs the quartic loops (G48) - not computable without the dP3 operator coefficients |
 | G33 | unification without PS | held by knobs | a2_a3_meet=IN, sin2w=IN | tauY | see G31 |
-| G39 | dark-wall small-scale structure | held by knobs | lyman_alpha=IN, cores=IN, cluster=IN | mgD | dark-wall small scales IN; held by dark_mismatch (C306 rail pending) and mgD |
 | G41 | neutrino oscillation full fit | held by knobs | PMNS=IN, nu_split=IN, nu_CP=IN, katrin=IN, sum_mnu=IN | pmns12, q_up | PMNS knobs: see G21/C298 |
 | G45 | the size of dark energy itself | held by knobs | dark_energy_Omega_Lambda=IN | OmegaL | the cosmological constant: no derivation exists anywhere; declared input |
 | G48 | quartic superpotential at the dP3 point (hierarchy source) | held by knobs | up_masses=IN, down_masses=IN | pmns12, q_up | C290: the quark hierarchy is not a Vol power (MISS); the quartic coefficients Phi/Lambda remain the missing geometry input |
@@ -49,6 +48,7 @@ Counts: {'done': 16, 'done (board)': 21, 'held by knobs': 22, 'open': 3}
 | G24 | matter asymmetry eta_B (both walls) | done (board) | matter_asymmetry=IN | - | one mechanism that makes visible and dark asymmetries together (kappa = 5.36 from gravity); wire eta_B registry |
 | G27 | dark wall from geometry | done (board) | self_interaction=IN | - | dark wall from one number r (C151); C305: a closed symmetric loop (action + regularised all-mode sum + Z3) returns r = 1, so the seed is external; C306: seed = 3/Vol keeps every light (post-hoc rail dark_seed_3vol; record switch waits on the C296 posterior); mgD still fit-held |
 | G38 | dark-wall direct detection | done (board) | direct_detection=IN | - | heavy dark proton (~3e8 GeV) with millicharge eps: XENONnT/LZ/PandaX limits and their reach |
+| G39 | dark-wall small-scale structure | done (board) | lyman_alpha=IN, cores=IN, cluster=IN | - | dark-wall small scales IN; held by dark_mismatch (C306 rail pending) and mgD |
 | G40 | GW backgrounds as notes | done (board) | nHz_GW=IN | - | NANOGrav/PTA spectrum, LIGO-Virgo O4 stochastic limit, LISA band forecast: one note per breaking point |
 | G42 | the inflaton of the quiver branch | done (board) | n_s=IN, r=IN, cobe=IN | - | which field inflates (thread branch), its potential on the host, and the r <= 5e-5 prediction from it, not a dial |
 | G43 | reheating derived | done (board) | reheating_T_rh_gt_5_MeV=IN, moduli_volume_modulus_decays_before_BBN=IN | - | T_rh from the inflaton decay width on the host (now a free master choice) |
@@ -81,7 +81,7 @@ Counts: {'done': 16, 'done (board)': 21, 'held by knobs': 22, 'open': 3}
 | R2 the flux number W0 (flux-vacuum search) | G13, G26 | held by knobs |
 | R3 hypercharge cycle size (loop stabilisation) | G31, G33 | held by knobs |
 | R4 dark energy evolution + volume-field decay (layer L2/L7) | G16, G30, G54, G62 | held by knobs |
-| R5 dark photon and hidden condensate | G39, G61 | held by knobs |
+| R5 dark photon and hidden condensate | G39, G61 | done (board), held by knobs |
 | R6 the cosmological constant (no derivation exists) | G45 | held by knobs |
 | R7 data tensions (surveys disagree) | G22, G23, G58, G57 | held by knobs, open |
 | R8 waiting on data / exact brane placement | G19, G52 | open |
