@@ -145,7 +145,7 @@ def residual_ionization(d_e, d_a, d_p, xi, omega=0.120, C=1.0, gs=3.36):
     _lK=1.5*np.log(mu*_Td/(2*math.pi))-_xs-np.log(_n); _K=np.exp(np.clip(_lK,-700,700))
     _s=np.where(_lK>18, 1-np.exp(-np.clip(_lK,0,700)), np.where(_lK<-60, np.exp(np.clip(_lK,-1400,0)/2), (-_K+np.sqrt(_K*_K+4*_K))/2))
     _i=np.nonzero(_s<0.99)[0]; x0=float(_xs[_i[0]]) if len(_i) else 2.0
-    s=solve_ivp(rhs,(x0,5e4),[math.log(saha(x0))],method='LSODA',rtol=1e-7,atol=1e-10)   # C229 speed: LSODA x18 vs Radau, max rel err 7e-6 on 5 test points
+    s=solve_ivp(lambda u,L: [math.exp(u)*rhs(math.exp(u),L)[0]],(math.log(x0),math.log(5e4)),[math.log(saha(x0))],method='LSODA',rtol=1e-7,atol=1e-10)   # C242: integrate in ln x (x1.3, max rel err 4e-6)   # C229 speed: LSODA x18 vs Radau, max rel err 7e-6 on 5 test points
     return min(1.0, math.exp(s.y[0][-1]))
 def coulomb_sigma_m(d_a, d_p, v_kms, lnL=30.0):   # lnL may be a number (C182 D1 passes the screened log)
     import math; aD=d_a/137.035999; mpD=d_p*0.93827209; b=v_kms/299792.458

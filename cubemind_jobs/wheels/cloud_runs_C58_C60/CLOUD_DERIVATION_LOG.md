@@ -2860,3 +2860,4 @@ Still not IN on _bu:
 - U39 barrier and r (EDGE), U4 n_s (EDGE, −3σ), a2_a3_meet (EDGE), O3_poles (EDGE), axion dark energy (EDGE).
 
 So the one-host still balances best: 7, against 11 for the blow-up variant and 12 for the mirror. Both one-host candidates now settle in the metronome.
+- **C242.** The dark recombination ODE is integrated in ln x: ×1.3, max relative error 4e-6. Ionization control 4.0315e-5; table error 2.8e-4. regress shows the expected U57 changes only. Controls and teeth PASS.
