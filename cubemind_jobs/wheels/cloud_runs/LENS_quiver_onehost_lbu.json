@@ -1,0 +1,278 @@
+{
+ "candidate": "quiver_onehost_lbu",
+ "generated": "2026-12-01 10:22",
+ "cells": [
+  {
+   "lens": "L1_primes",
+   "set": "field_integers",
+   "n": 8,
+   "hits": 1,
+   "chance_mean": 2.467,
+   "p": 0.946,
+   "words": "a prime",
+   "which": [
+    "fam_cost_clean"
+   ],
+   "p_holm": 1.0,
+   "hit": false
+  },
+  {
+   "lens": "L1_fibonacci",
+   "set": "field_integers",
+   "n": 8,
+   "hits": 1,
+   "chance_mean": 1.394,
+   "p": 0.7831,
+   "words": "a Fibonacci number",
+   "which": [
+    "fam_cost_clean"
+   ],
+   "p_holm": 1.0,
+   "hit": false
+  },
+  {
+   "lens": "L1_pell",
+   "set": "field_integers",
+   "n": 8,
+   "hits": 0,
+   "chance_mean": 0.702,
+   "p": 1.0,
+   "words": "a Pell number",
+   "which": [],
+   "p_holm": 1.0,
+   "hit": false
+  },
+  {
+   "lens": "L3_markov",
+   "set": "field_integers",
+   "n": 8,
+   "hits": 0,
+   "chance_mean": 0.743,
+   "p": 1.0,
+   "words": "a Markov number (on the duality tree from the 0-1-2 centre)",
+   "which": [],
+   "p_holm": 1.0,
+   "hit": false
+  },
+  {
+   "lens": "L2_axis369",
+   "set": "field_integers",
+   "n": 8,
+   "hits": 2,
+   "chance_mean": 2.706,
+   "p": 0.8116,
+   "words": "on the vortex 3-6-9 axis (digital root 3, 6 or 9 = charge 0 of Z3)",
+   "which": [
+    "chi",
+    "fam_cost_clean"
+   ],
+   "p_holm": 1.0,
+   "hit": false
+  },
+  {
+   "lens": "L1_golden",
+   "set": "scale_ladder",
+   "n": 4,
+   "hits": 1,
+   "chance_mean": 0.33,
+   "p": 0.2924,
+   "words": "a whole-number power of the golden ratio (within 2 %)",
+   "which": [
+    "M_S/T_rh"
+   ],
+   "p_holm": 1.0,
+   "hit": false
+  },
+  {
+   "lens": "L1_silver",
+   "set": "scale_ladder",
+   "n": 4,
+   "hits": 0,
+   "chance_mean": 0.165,
+   "p": 1.0,
+   "words": "a whole-number power of the silver ratio (within 2 %)",
+   "which": [],
+   "p_holm": 1.0,
+   "hit": false
+  },
+  {
+   "lens": "L4_vol_quarter",
+   "set": "scale_ladder",
+   "n": 4,
+   "hits": 0,
+   "chance_mean": 0.304,
+   "p": 1.0,
+   "words": "a quarter-step power of the volume (the matter-generation ladder)",
+   "which": [],
+   "p_holm": 1.0,
+   "hit": false
+  },
+  {
+   "lens": "L1_golden",
+   "set": "mirror_ratios",
+   "n": 8,
+   "hits": 0,
+   "chance_mean": 0.661,
+   "p": 1.0,
+   "words": "a whole-number power of the golden ratio (within 2 %)",
+   "which": [],
+   "p_holm": 1.0,
+   "hit": false
+  },
+  {
+   "lens": "L1_silver",
+   "set": "mirror_ratios",
+   "n": 8,
+   "hits": 1,
+   "chance_mean": 0.364,
+   "p": 0.3079,
+   "words": "a whole-number power of the silver ratio (within 2 %)",
+   "which": [
+    "recombination temperature [GeV]"
+   ],
+   "p_holm": 1.0,
+   "hit": false
+  },
+  {
+   "lens": "L4_vol_quarter",
+   "set": "mirror_ratios",
+   "n": 8,
+   "hits": 3,
+   "chance_mean": 0.841,
+   "p": 0.043,
+   "words": "a quarter-step power of the volume (the matter-generation ladder)",
+   "which": [
+    "electron mass [GeV]",
+    "fine-structure constant",
+    "Higgs mass [GeV]"
+   ],
+   "p_holm": 0.602,
+   "hit": false
+  },
+  {
+   "lens": "L1_golden",
+   "set": "flavour_ratios",
+   "n": 9,
+   "hits": 1,
+   "chance_mean": 0.745,
+   "p": 0.5382,
+   "words": "a whole-number power of the golden ratio (within 2 %)",
+   "which": [
+    "e_tau"
+   ],
+   "p_holm": 1.0,
+   "hit": false
+  },
+  {
+   "lens": "L1_silver",
+   "set": "flavour_ratios",
+   "n": 9,
+   "hits": 0,
+   "chance_mean": 0.418,
+   "p": 1.0,
+   "words": "a whole-number power of the silver ratio (within 2 %)",
+   "which": [],
+   "p_holm": 1.0,
+   "hit": false
+  },
+  {
+   "lens": "L4_vol_quarter",
+   "set": "flavour_ratios",
+   "n": 9,
+   "hits": 0,
+   "chance_mean": 1.054,
+   "p": 1.0,
+   "words": "a quarter-step power of the volume (the matter-generation ladder)",
+   "which": [],
+   "p_holm": 1.0,
+   "hit": false
+  }
+ ],
+ "hits": [],
+ "readouts": {
+  "L2_vortex_mod3": {
+   "label": "FACT",
+   "source": "Danny 10:00",
+   "reads": "C292",
+   "words": "vortex math mod 3 = the Z3 charges {0,1,2}; the 3-6-9 axis is charge 0, the doubling cycle swings 1-2"
+  },
+  "L3_tree": {
+   "label": "FACT",
+   "source": "Danny 10:02",
+   "reads": "C293",
+   "words": "the Seiberg-duality tree of the C3/Z3 quiver is the Markov tree; golden and silver are its outer branches"
+  },
+  "L4_unfolding": {
+   "label": "TEST",
+   "source": "Danny 09:50",
+   "reads": "C290",
+   "words": "scales ride Vol powers; family ratios do not (MISS)"
+  },
+  "L5_senses": {
+   "label": "FACT",
+   "source": "Danny 09:56",
+   "reads": "SENSES_RUNG.json (C291), senses.py (C187/C188)",
+   "words": "five senses on one atomic rung; dark copy 6.8e5 higher"
+  },
+  "L6_seven_bands": {
+   "label": "ANALOGY",
+   "source": "Danny 09:56",
+   "reads": "SENSES_RUNG.md",
+   "words": "colour bands with chakra column; sins column is Danny's to fill"
+  },
+  "L7_octave": {
+   "label": "FACT",
+   "source": "C291",
+   "reads": "SENSES_RUNG.json",
+   "words": "the visible band is one octave (factor 1.97)"
+  },
+  "L8_mirror": {
+   "label": "FACT",
+   "source": "dissection P1",
+   "reads": "DISSECT P1_pairs",
+   "words": "visible and dark side by side; scored through mirror_ratios here"
+  },
+  "L9_vitruvian": {
+   "label": "ANALOGY",
+   "source": "Danny 09:58",
+   "reads": "-",
+   "words": "circle (navel) and square (groin): one figure, two centres, like the visible/dark pair; body fractions 1/7, 1/10"
+  },
+  "L10_lore": {
+   "label": "ANALOGY",
+   "source": "AEGIS lenses page",
+   "reads": "-",
+   "words": "sky-lore and number traditions; organising only"
+  },
+  "L11_prize": {
+   "label": "FACT",
+   "source": "PRIZE_SUITE.md",
+   "reads": "sieve.lenses.PRIZE",
+   "words": "the seven Millennium lenses (numerical evidence, not proofs)"
+  }
+ },
+ "sets": {
+  "field_integers": {
+   "n": 8,
+   "kind": "int",
+   "note": "geometry counts the field computes (Euler number, fold Hodge numbers, tadpoles, rooms, library pairs)"
+  },
+  "scale_ladder": {
+   "n": 4,
+   "kind": "ratio",
+   "note": "each step down the matter-generation ladder"
+  },
+  "mirror_ratios": {
+   "n": 8,
+   "kind": "ratio",
+   "note": "dark / visible (folded above 1)"
+  },
+  "flavour_ratios": {
+   "n": 9,
+   "kind": "ratio",
+   "note": "inverse flavour ratios (heavy/light) and 1/CKM angles"
+  }
+ },
+ "seconds": 3.11,
+ "rule": "Monte Carlo null (10000 random sets, log-uniform over each set's own range), Holm over 14 cells, hit = Holm p < 0.01"
+}

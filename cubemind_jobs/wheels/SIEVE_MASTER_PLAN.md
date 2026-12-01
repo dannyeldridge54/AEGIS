@@ -444,3 +444,16 @@ The cosmological constant and ⁷Li stay declared inputs.
 - the explorer shows the lens column;
 - the gap table is automatic;
 - a review pass finds nothing new.
+
+### 16.5 Build status (10:35 CT)
+- **M1 done.** The gap status is now read off the lead's board, and retired (C289) knobs no longer count. Result: 4 done by text, 9 done on the board, 10 held by knobs (flavour, W0flux, S8, Li7, zGM, w0), 39 open.
+- **M2:**
+  - U69 now has sector S11.
+  - The C107/C112 originals are not in field_tests/rules (only their deviation files are), so no sha256 is made after the fact; recorded as an exception.
+  - Locks and controls for the 24/28 unlocked or uncontrolled lights: still to do.
+- **M3 partly done.** The runner cycle now writes the lens table and re-exports the explorer data when the code signature changes. Republishing the page is a Claude step, done on the hourly check-in.
+- **Lens registry built (L-a to L-f).**
+  - `sieve/lens.py` has 8 test lenses on 4 dimensionless sets (geometry counts, the scale ladder, the mirror ratios, the flavour ratios), with 10,000-set Monte Carlo nulls and Holm correction over 14 cells, plus 10 reading lenses.
+  - It is in the agent (`lens`), test T11 (planted golden chain hit, no noise hits; PASS), the cycle, and the explorer page (version 2).
+- **First lens result: no cell beats chance after correction.** The closest is the mirror ratios on the quarter-power volume ladder: 3 of 8 against 0.84 expected, raw p = 0.043, corrected 0.60.
+- **Next:** the M2 locks and controls, M4, M5 (write-up), M6 (AI Feynman), then R1a (the lepton circulant rail lock).

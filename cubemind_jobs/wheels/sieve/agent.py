@@ -98,6 +98,11 @@ def pattern(req):
     raise ValueError("pattern needs 'terms' (a list of integers) or 'value' (a number as text)")
 def cipher(req):
     from sieve import patterns as PT; return PT.cipher(req['text'])
+def lens(req):
+    from sieve import lens as LN
+    o = LN.run(req.get('cand', 'quiver_onehost_lbu'), write=False)
+    if req.get('name'): o['cells'] = [c for c in o['cells'] if req['name'] in c['lens']]
+    return o
 def run(req):
     res = []
     for step in req['steps']:
@@ -105,7 +110,7 @@ def run(req):
         if not a['ok'] and not req.get('continue'): break
     return res
 
-VERBS = dict(pattern=pattern, cipher=cipher, examine=examine, fit=fit, compare=compare, dissect=dissect, explain=explain, explore=explore, ufe=ufe, query=query, timeline=timeline, solve=solve, status=status, run=run)
+VERBS = dict(lens=lens, pattern=pattern, cipher=cipher, examine=examine, fit=fit, compare=compare, dissect=dissect, explain=explain, explore=explore, ufe=ufe, query=query, timeline=timeline, solve=solve, status=status, run=run)
 def handle(req):
     try:
         if isinstance(req, str): req = json.loads(req)

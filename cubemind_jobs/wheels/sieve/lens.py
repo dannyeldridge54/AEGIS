@@ -9,11 +9,13 @@ PHI, SIL = (1 + 5**.5)/2, 1 + 2**.5
 NMC, ALPHA = 10000, 0.01
 
 # ---------------------------------------------------------------- the sets of numbers a lens looks at (all dimensionless)
-def sets(D, M):
+def sets(D, M, V=None):
     out = {}
-    ints = sorted({int(round(v['value'])) for v in D['nodes'].values() if v['layer'] == 'quantity' and isinstance(v.get('value'), (int, float))
-                   and v['value'] == v['value'] and abs(v['value']) < 1e7 and abs(v['value'] - round(v['value'])) < 1e-12 and 2 <= abs(round(v['value']))})
-    out['field_integers'] = dict(kind='int', values=[abs(i) for i in ints], note='distinct whole numbers the field computes (counts, ranks, flux numbers); 0 and 1 left out')
+    vals = V or {}   # geometry counts from the field values (rule: count-type names only; settings, targets, light codes and e-fold numbers left out)
+    GEO = ('chi', 'fold_', 'lib_', 'fam_', 'room', 'h11', 'h21', 'tadpole', 'N_D3', 'N_O3', 'n_fam', 'quiver_')
+    ints = {k: abs(int(round(x))) for k, x in vals.items() if k.startswith(GEO) and isinstance(x, (int, float)) and not isinstance(x, bool) and x == x
+            and abs(x) < 1e7 and abs(x - round(x)) < 1e-12 and abs(round(x)) >= 2}
+    out['field_integers'] = dict(kind='int', values=list(ints.values()), labels=list(ints), note='geometry counts the field computes (Euler number, fold Hodge numbers, tadpoles, rooms, library pairs)')
     sc = M.get('scales', {}); chain = [('M_P', 2.435e18), ('M_s', sc.get('M_s_in')), ('m32', sc.get('m32')), ('M_S', sc.get('M_S')), ('T_rh', sc.get('T_rh'))]
     chain = [(a, b) for a, b in chain if isinstance(b, (int, float)) and b > 0]
     out['scale_ladder'] = dict(kind='ratio', values=[chain[i][1]/chain[i + 1][1] for i in range(len(chain) - 1)], labels=[f'{chain[i][0]}/{chain[i + 1][0]}' for i in range(len(chain) - 1)],
@@ -92,11 +94,17 @@ def holm(ps):
     for r, i in enumerate(order): run = max(run, min(1.0, (len(ps) - r)*ps[i])); adj[i] = run
     return adj
 
-def run(cand='quiver_onehost_lbu', D=None, M=None, S=None, seed=16, write=True):
+def run(cand='quiver_onehost_lbu', D=None, M=None, S=None, V=None, seed=16, write=True):
     t = time.time(); rng = np.random.default_rng(seed)
     if D is None: D = json.load(open(os.path.join(HERE, 'cloud_runs', f'DISSECT_{cand}.json')))
     if M is None: M = json.load(open(os.path.join(HERE, 'cloud_runs', 'SYSTEM_MAP.json')))['candidates'].get(cand, {})
-    S = S or sets(D, M); cells = []
+    if S is None:
+        if V is None:
+            try:
+                os.environ.setdefault('WHEEL_NORECORD', '1'); from sieve import ufe_system as US; V = US.UFESystem(cand).vals
+            except Exception: V = {}
+        S = sets(D, M, V)
+    cells = []
     for sname, s in S.items():
         x = np.asarray(s['values'], float)
         if len(x) < 3: continue

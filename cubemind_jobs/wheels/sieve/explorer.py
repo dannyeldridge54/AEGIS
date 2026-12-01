@@ -35,6 +35,8 @@ def export(cand='quiver_onehost_lbu', out=None):
     data = dict(candidate=cand, generated=time.strftime('%Y-%m-%d %H:%M'), nodes=nodes, lights=lights, holds=holds, moves=moves, dials=dials,
                 edges=D['unit_edges'], patterns=json.loads(json.dumps(D['patterns'], default=str)), timeline=json.loads(json.dumps(D['timeline'], default=str)),
                 scales={k: _num(v) for k, v in (M.get('scales') or {}).items()}, seconds=round(time.time() - t, 1))
+    lf = os.path.join(HERE, 'cloud_runs', f'LENS_{cand}.json')
+    if os.path.exists(lf): L = json.load(open(lf)); data['lens'] = dict(rule=L['rule'], cells=[{k: c[k] for k in ('lens', 'set', 'n', 'hits', 'chance_mean', 'p', 'p_holm', 'hit', 'words', 'which')} for c in L['cells']], readouts=L['readouts'])
     out = out or os.path.join(HERE, 'cloud_runs', 'explorer', 'data.json'); os.makedirs(os.path.dirname(out), exist_ok=True)
     json.dump(data, open(out, 'w'), separators=(',', ':')); return out, data
 

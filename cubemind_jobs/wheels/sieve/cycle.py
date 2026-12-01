@@ -42,6 +42,14 @@ def main(code_changed):
         try: DS.write(DS.dissect_ufe(c, C))
         except Exception as e: ev.append(f'dissect {c} FAILED {type(e).__name__}: {e}')
     tm['dissect'] = round(time.time() - t, 1)
+    t = time.time()   # plan 16.3 / M3: lens table on the lead (cached by code signature + dissection) and the explorer data
+    try:
+        from sieve import lens as LN, explorer as EX
+        o = LN.run(CANDS[0]); ev.append(f"lens: {len(o['cells'])} cells, {len(o['hits'])} Holm hits")
+        sig = __import__('lungs')._solid_sig(); sf = os.path.join(HERE, 'cloud_runs', 'explorer', 'sig.txt')
+        if not os.path.exists(sf) or open(sf).read() != sig: EX.export(CANDS[0]); open(sf, 'w').write(sig); ev.append('explorer data re-exported (code changed)')
+    except Exception as e: ev.append(f'lens/explorer FAILED {type(e).__name__}: {e}')
+    tm['lens'] = round(time.time() - t, 1)
     t = time.time()
     import inventory as INV
     inv = INV.build(CANDS[0]); json.dump(inv, open(os.path.join(HERE, 'cloud_runs', 'UFE_INVENTORY.json'), 'w'), indent=1, default=str)

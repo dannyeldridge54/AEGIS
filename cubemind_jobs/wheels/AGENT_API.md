@@ -23,6 +23,7 @@ Run every command from `/home/claude/wheels` (the repo copy is `cubemind_jobs/wh
 ## Verbs
 | Verb | Request | Answer |
 |---|---|---|
+| lens | `{"verb": "lens", "name": "golden"}` (name optional) | every test lens on every dimensionless set of the field, with hits, what chance gives, and the Holm-corrected p; plus the fact and analogy readings (SIEVE_MASTER_PLAN 16.3) |
 | pattern | `{"verb": "pattern", "terms": [1, 2, 5, 13, 29]}` or `{"verb": "pattern", "value": "2.41421356"}` | the matching sequence families, the recurrence with its next terms and growth rate (golden or silver flags), the polynomial degree, OEIS ids when the file is installed; or a named constant with its continued fraction |
 | cipher | `{"verb": "cipher", "text": "Wkh vlhyh..."}` | IC, χ², English-likeness and base decodings, then the Caesar, Atbash, rail fence, Vigenère and substitution breaks; the simplest that reads best wins (classical ciphers only; see PATTERNS_AND_PUZZLES.md) |
 | examine | `{"verb": "examine", "text": "n_s = 1 - 5/(4(N+0.625))"}`; options: `values`, `solve_for`, `depth`, `generic`, `cross` | symbols, functions, class, simplest solution, symbols matching UFE names (N → infl_Nstar), structure tree with values and shares, symmetries / limits / zeros, prize lenses that apply, UFE units with the same equation shape |

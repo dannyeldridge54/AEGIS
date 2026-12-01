@@ -63,8 +63,11 @@ def T9():
 def T10():
     from sieve import patterns as PT; r = PT.selftest(); return r['PASS'], r
 
+def T11():
+    from sieve import lens as LN; r = LN.control(); return r['PASS'], r
+
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10] + ([T9] if '--prize' in sys.argv else []); res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11] + ([T9] if '--prize' in sys.argv else []); res = {}
     for t in tests:
         t0 = time.time()
         try: ok, info = t()
