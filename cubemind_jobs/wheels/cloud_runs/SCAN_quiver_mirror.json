@@ -1864,8 +1864,7 @@
    ],
    "wall_high": [
     "U40:nu_inverse",
-    "U40:nu_osc_scale",
-    "U65:blowup_ns"
+    "U40:nu_osc_scale"
    ],
    "reach": {
     "geometry": [

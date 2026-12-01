@@ -39,15 +39,15 @@
 - knob_w0: window (-0.8417, -0.7333) -> derive w0_derived (G62)
 - knob_wa: window (-1.0, -0.5) -> derive wa_derived (G62)
 - knob_dark_sign: window (0.0, 1.0) -> derive dark_sign_derived (G27)
-- knob_zGM: window (0.3, 10.0) -> derive zGM_derived (G63)
+- knob_zGM: window (4.099, 10.0) -> derive zGM_derived (G63)
 - knob_zD: window (0.001, 0.08146) -> derive zD_derived (G27)
 - knob_B: window (7.116e-16, 9.935e-10) -> derive B_derived (G64)
 - knob_mgD: window (2.761e-13, 0.1) -> derive mgD_derived (G65)
 
 ## Breath
 - not solid both ways (two homes or leaning): ['knob_nuCP']
-- couplings between rings (joint breath): ['W0']
+- couplings between rings (joint breath): []
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 251, 'closed': 8}
-## Teething: all PASS
+## Teething: {}

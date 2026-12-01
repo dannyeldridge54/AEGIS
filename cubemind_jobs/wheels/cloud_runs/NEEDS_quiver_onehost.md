@@ -46,8 +46,8 @@
 
 ## Breath
 - not solid both ways (two homes or leaning): []
-- couplings between rings (joint breath): []
+- couplings between rings (joint breath): ['p']
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 241, 'closed': 46, 'working': 1}
-## Teething: all PASS
+## Teething: {'T8 mirror': "differ ['live_board.py']; not in repo []"}

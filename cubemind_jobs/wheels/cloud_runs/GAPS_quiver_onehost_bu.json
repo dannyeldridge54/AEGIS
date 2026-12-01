@@ -401,13 +401,15 @@
   {
    "lens": "U60:moduli_axionDR",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_zGM"
+   ],
    "via_knob": [
     "knob_zGM",
     "knob_zD"
    ],
    "kind": "derivation - Giudice-Masiero z and the dark coupling (G63/G27)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U60:moduli_split",
@@ -732,7 +734,7 @@
   "knob_zGM": {
    "status": "open",
    "window": [
-    0.3,
+    4.098725745347756,
     10.0
    ],
    "goalpost": "G63"

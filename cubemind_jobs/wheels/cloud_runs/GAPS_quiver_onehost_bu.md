@@ -40,7 +40,7 @@ Counts: {'walls': 41, 'uncontained': 8, 'containers': {'open': 37}, 'assumptions
 | U57:plasma | OUT | knob_mgD | mechanism - a dark photon mass screens the dark plasma (G65) |
 | U58:drift | OUT | knob_w0, knob_wa | dial - extra radiation or evolving dark energy (C183/C184) |
 | U59:coupled | OUT | knob_wa | unclassified |
-| U60:moduli_axionDR | OUT | knob_zGM, knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
+| U60:moduli_axionDR | OUT | knob_zGM | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U60:moduli_split | OUT | knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U61:IGMF | OUT | knob_B | mechanism - magnetogenesis at a flip (G64) |
 | U62:desi_dark_energy | OUT | knob_w0 | dial - evolving dark energy or the axion radiation z (C183/C186) |
@@ -83,7 +83,7 @@ Counts: {'walls': 41, 'uncontained': 8, 'containers': {'open': 37}, 'assumptions
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
 | knob_dark_sign | open | [0.0, 1.0] | G27 |
-| knob_zGM | open | [0.3, 10.0] | G63 |
+| knob_zGM | open | [4.098725745347756, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08146304842934869] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
 | knob_mgD | open | [2.7608157976024976e-13, 0.1] | G65 |

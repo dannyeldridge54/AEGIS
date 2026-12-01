@@ -1,4 +1,4 @@
-# Breath of every open dial — `quiver_onehost_bu` (2026-12-01 04:13, 52 dials, 0 reused (nothing upstream moved), 141 s)
+# Breath of every open dial — `quiver_onehost_bu` (2026-12-01 05:12, 52 dials, 0 reused (nothing upstream moved), 76 s)
 
 | dial | role | centre | centre on best? | best islands | walls walking out (down / up) |
 |---|---|---|---|---|---|
@@ -37,7 +37,7 @@
 | knob_w0 | knob | -0.95 | **no** | -1.1..-1.07 | -0.986 sound OUT->EDGE, -0.996 scalar_axion IN->EDGE, -1.03 sound EDGE->IN / -0.61 growth IN->EDGE, -0.579 growth EDGE->OUT |
 | knob_wa | knob (quiet) | -1 | yes | -3..1 | — / — |
 | knob_dark_sign | knob | 0 | yes | 0..1 | -0.00781 dark_condensation IN->OUT, -0.00781 lensing_S8_Planck IN->OUT, -0.00781 self_interaction IN->OUT / — |
-| knob_zGM | knob | 1.732 | **no** | 0.3..1.25; 4.11..10 | 1.26 moduli_last OUT->IN / 3.02 moduli_axionDR OUT->EDGE, 4.08 moduli_axionDR EDGE->IN |
+| knob_zGM | knob | 1.732 | **no** | 4.11..10 | — / 3.02 moduli_axionDR OUT->EDGE, 4.08 moduli_axionDR EDGE->IN |
 | knob_zD | knob | 0.03162 | yes | 0.001..0.0807 | — / 0.0813 moduli_split IN->EDGE, 0.142 moduli_split EDGE->OUT |
 | knob_B | knob | 1e-14 | yes | 7.1e-16..9.96e-10 | 0 IGMF IN->EDGE, 0 IGMF EDGE->OUT / 0 IGMF IN->OUT |
 | knob_mgD | knob | 3.162e-11 | yes | 9.47e-14..0.1 | 0 plasma IN->OUT / — |
@@ -48,12 +48,12 @@
 | eps_D | master (quiet) | 1e-12 | yes | 1e-15..1e-09 | — / — |
 | lamHD | master (quiet) | 1e-06 | yes | 1e-09..0.01 | — / — |
 | theta2_D | master | 1e-20 | yes | 1e-25..4e-20 | — / 0 lace_neutrino IN->OUT |
-| W0 | master | 10.03 | **no** | 0.187..0.187; 14.5..14.7; 15.9..16.4 | 8.69 n_s EDGE->OUT, 8.69 blowup_ns EDGE->OUT, 3.81 n_s OUT->EDGE / 10.1 n_s EDGE->OUT, 10.1 blowup_ns EDGE->OUT, 12.8 n_s OUT->EDGE |
-| g_s | master | 0.084 | yes | 0.084..0.084 | 0.0819 cobe IN->EDGE, 0.0819 a2_a3_meet EDGE->OUT, 0.0819 cores OUT->IN / 0.0842 n_s EDGE->OUT, 0.0842 blowup_ns EDGE->OUT, 0.0865 hidden_EFT IN->EDGE |
+| W0 | master | 10.03 | **no** | 0.168..0.178 | 0.399 n_s EDGE->OUT, 0.387 n_s OUT->EDGE, 0.352 DH19 OUT->EDGE / 13.4 n_s EDGE->OUT, 13.6 n_s OUT->EDGE, 14.3 cores OUT->EDGE |
+| g_s | master | 0.084 | **no** | 0.0973..0.0973; 0.127..0.127 | 0.0819 cobe IN->EDGE, 0.0819 a2_a3_meet EDGE->OUT, 0.0819 cores OUT->IN / 0.0865 hidden_EFT IN->EDGE, 0.0865 lvs_barrier EDGE->IN, 0.0865 cobe IN->EDGE |
 | p | master | 0.75 | **no** | 0.5..0.535 | 0.564 cores_ions OUT->EDGE, 0.541 r_prediction EDGE->IN, 0.541 cores_ions EDGE->IN / 0.77 cores OUT->EDGE, 0.881 self_interaction IN->EDGE, 0.881 cores EDGE->OUT |
 | thread_amp | master | 0.0001 | **no** | 0.00889..0.0943 | — / 0.00883 scalar_axion OUT->EDGE, 0.0949 EP IN->EDGE, 0.0949 alpha_drift IN->EDGE |
-| kappa_decay | assumption | 1 | yes | 0.695..1e+03 | 0.69 moduli_last IN->OUT / — |
+| kappa_decay | assumption (quiet) | 1 | yes | 0.001..1e+03 | — / — |
 | dark_mismatch | assumption | 1 | **no** | 0.0443..0.319 | 0.592 cores OUT->EDGE, 0.322 cores EDGE->IN, 0.044 cores IN->EDGE / — |
 
-Dials whose current value is NOT on the best island (the engine says move them): ['dark_proton', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_w0', 'knob_zGM', 'xi_D', 'W0', 'p', 'thread_amp', 'dark_mismatch']
-Dials with more than one best island (a second home): ['dark_proton', 'knob_zGM', 'W0']
+Dials whose current value is NOT on the best island (the engine says move them): ['dark_proton', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_w0', 'knob_zGM', 'xi_D', 'W0', 'g_s', 'p', 'thread_amp', 'dark_mismatch']
+Dials with more than one best island (a second home): ['dark_proton', 'g_s']
