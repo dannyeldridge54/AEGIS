@@ -2323,3 +2323,4 @@ An independent referee (agent, sonnet) checked C204–C212. Lock order and hashe
 - Fixed here: C204 (numbers), C209 (wording), C210 (caveat).
 - Changed: C211 (both OUT).
 - Downgraded: C208 (convention pending).
+- **C213 fix 2.** The duplicate check flagged knob_cpAD and knob_zD as one knob on the one-host: both moved U36 through the AD T_d. The dark channel's share of the modulus width is a 0.67% effect, so the AD T_d now uses z alone, the same as the dN_axion thread.
