@@ -172,7 +172,7 @@ def strings(master, src, branch):
     elif master.get('inflation') == 'loopblowup':   # C266 H2: loop blow-up inflation (2403.04831; 2502.14953): n_s = 1 - 5/(4 N*), r = (9/8) phi*^2/N*^2, phi* = 0.06 N*^(7/22)
         import sys as _s3; _s3.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/serapis_calc'); import nstar as _NS3
         _m32L = math.sqrt(_GS/(8*math.pi))*master.get('W0', 10.0)*MP/Vol; _miL = 2*_m32L*math.log(MP/_m32L); _GL = (master.get('kappa_decay') or 1.0)*_miL**3/(8*math.pi*MP**2)
-        _TrL = (90/(math.pi**2*228.75))**0.25*math.sqrt(_GL*MP); _rL = lambda N: (9/8)*(0.06*(N + 0.625)**(7/22))**2/(N + 0.625)**2; _NL = 52.0; d['infl_Nstar_converged'] = 0.0   # C286: e-folds counted from phi = 0 (N* + 0.625, the |eta| = 1 end)
+        _TrL = (90/(math.pi**2*228.75))**0.25*math.sqrt(_GL*MP); _cL = master.get('loop_phi_coeff') or 0.06; _rL = lambda N: (9/8)*(_cL*(N + 0.625)**(7/22))**2/(N + 0.625)**2; _NL = 52.0; d['infl_Nstar_converged'] = 0.0   # C286: e-folds counted from phi = 0 (N* + 0.625, the |eta| = 1 end); C344: phi* coefficient loop_phi_coeff toggleable (default 0.06, 2403.04831)
         for _k in range(30):
             try: _Nn = float(_NS3.Nstar(_rL(_NL), 1.0, _TrL))
             except (ValueError, ZeroDivisionError): break
@@ -222,7 +222,7 @@ def strings(master, src, branch):
     # C140: reheating derived (D1637/D1641): inflaton mass m = 0.866 H_inf (plateau curvature V''/V = 1/4 at rho, 10D), Planck-suppressed decay
     # Gamma = kappa m^3/(8 pi M_P^2), T_rh = (90/(pi^2 g*))^(1/4) sqrt(Gamma M_P), g* = 228.75. kappa (decay strength) is an assumption dial.
     if master.get('T_rh') is None and master.get('kappa_decay') is not None:
-        m_inf = 2*d['m32']*math.log(MP/d['m32']) if master.get('inflation') == 'blowup' else 0.866*H; G_ = master['kappa_decay']*m_inf**3/(8*math.pi*MP**2); d['T_rh'] = (90/(math.pi**2*228.75))**0.25*math.sqrt(G_*MP); d['m_inflaton'] = m_inf   # C234
+        m_inf = 2*d['m32']*math.log(MP/d['m32']) if master.get('inflation') in ('blowup', 'loopblowup') else 0.866*H; G_ = master['kappa_decay']*m_inf**3/(8*math.pi*MP**2); d['T_rh'] = (90/(math.pi**2*228.75))**0.25*math.sqrt(G_*MP); d['m_inflaton'] = m_inf   # C234
     # C136: the dark-energy thread as a field: (w0, wa) come from its starting height through thread.py, not carried over
     if master.get('thread_amp') is not None:
         import thread as TH_

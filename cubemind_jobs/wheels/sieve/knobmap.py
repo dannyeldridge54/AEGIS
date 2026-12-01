@@ -3,7 +3,10 @@ then put a probe there (the local slope of that light's margin against the knob)
 every other knob that also reaches it, until nothing new joins (closure). Output: the knob <-> light web, its clusters, and per-link slopes.
 Toggles: factors (local step), reach (wide step), skip (discrete knobs). Cached by engine code + state.
 Teeth: the slope's predicted flip point must agree with a direct sweep (checked on a single-tie knob)."""
-import json, math, os, hashlib
+import json, math, os
+def pending(e):
+    """C344 bug fix: lights whose background job has no result for this state yet (CMB cache keyed by inputs) are PENDING, not broken"""
+    return {'U76:cmb_spectra'} if e['values'].get('cmb_stale') == 1.0 else set(), hashlib
 STEP, REACH = 1.1, 4.0
 SKIP = ('knob_branch', 'knob_dark_sign', 'knob_n_dark')   # discrete switches, not dials
 
@@ -16,7 +19,7 @@ def probe(C, cand, st, k, base):
     for tag, f in (('lo', 1/STEP), ('hi', STEP), ('wlo', 1/REACH), ('whi', REACH)):
         out[tag] = C.evaluate(cand, dict(st, **{k: v*f}))
     L0, R0, V0 = base['lights'], base['residuals'], base['values']
-    flips = sorted({l for e in out.values() for l in L0 if e['lights'].get(l) != L0[l]})
+    flips = sorted({l for e in out.values() for l in L0 if e['lights'].get(l) != L0[l] and l not in pending(e)})
     moved = {}
     for l, r in R0.items():
         m0 = r.get('margin'); ms = {t: out[t]['residuals'].get(l, {}).get('margin') for t in ('lo', 'hi', 'wlo', 'whi')}
@@ -30,7 +33,7 @@ def probe(C, cand, st, k, base):
 def edge(C, cand, st, k, L0, side, steps=7):
     """the probe at the part: bisect ln(factor) in (0, ln REACH] for the first light change on one side; returns factor and the lights that flip there"""
     v = st[k]; lo, hi = 0.0, math.log(REACH)
-    chg = lambda x: [l for l, s in C.evaluate(cand, dict(st, **{k: v*math.exp(side*x)}))['lights'].items() if L0.get(l) != s]
+    chg = lambda x: (lambda e: [l for l, s in e['lights'].items() if L0.get(l) != s and l not in pending(e)])(C.evaluate(cand, dict(st, **{k: v*math.exp(side*x)})))
     first = chg(hi)
     if not first: return dict(factor=None, flips=[])
     for _ in range(steps):

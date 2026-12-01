@@ -8,6 +8,9 @@
 Every step is a toggle (STEPS). Wire knobs are DIAGNOSTICS (what physics would have to supply), never adoptions: nothing is written to the board.
 Teeth: (1) wire factor 1 reproduces the board exactly; (2) a light broken on purpose (b_tau, knob x1.6) is stepped back IN."""
 import json, math, os
+def pending(e):
+    """C344 bug fix: lights whose background job has no result for this state yet (CMB cache keyed by inputs) are PENDING, not broken"""
+    return {'U76:cmb_spectra'} if e['values'].get('cmb_stale') == 1.0 else set()
 _DIALS = {}
 STEPS = dict(place=True, twist=True, connect=True, contain=True)
 CAND, STATE = 'quiver_onehost_lbu', 'cloud_runs/C191_fitall_quiver_onehost_lbu.json'
@@ -61,7 +64,7 @@ def place(C, st, base, light, kmap=None):
 
 def _score(C, st, base, light, x, keep):
     s, w, g = _apply(st, x, {}); e = evaluate(C, s, w, g)
-    broke = [l for l in keep if e['lights'].get(l) != 'IN']
+    broke = [l for l in keep if e['lights'].get(l) != 'IN' and l not in pending(e)]
     return _m(e, light) + 10.0*len(broke), e, broke
 
 def twist(C, st, base, light, placed, rounds=6, step=math.log(4)):
@@ -90,7 +93,7 @@ def connect(C, st, base, light, x):
     for k, lx in x.items():
         if k[0] != 'wire' or abs(lx) < 1e-9: continue
         if k[2] not in d0: out[repr(k)] = dict(global_source=None, note='computed by another unit (not a dial): the fix must come from that unit'); continue
-        e = evaluate(C, st, glob={k[2]: math.exp(lx)}); out[repr(k)] = dict(global_source=k[2], target=e['lights'].get(light), broke=[l for l in keep if e['lights'].get(l) != 'IN'])
+        e = evaluate(C, st, glob={k[2]: math.exp(lx)}); out[repr(k)] = dict(global_source=k[2], target=e['lights'].get(light), broke=[l for l in keep if e['lights'].get(l) != 'IN' and l not in pending(e)], pending=sorted(pending(e)))
     return out
 
 def contain(C, st, base, light, x, steps=6):
@@ -99,7 +102,7 @@ def contain(C, st, base, light, x, steps=6):
         lim = {}
         for sgn in (1, -1):
             lo, hi = 0.0, math.log(4)
-            ok = lambda t: (lambda e: all(e['lights'].get(l) == 'IN' for l in keep))(evaluate(C, *_apply(st, {**x, k: x[k] + sgn*t}, {})))
+            ok = lambda t: (lambda e: all(e['lights'].get(l) == 'IN' or l in pending(e) for l in keep))(evaluate(C, *_apply(st, {**x, k: x[k] + sgn*t}, {})))
             if ok(hi): lim[sgn] = math.exp(x[k] + sgn*hi); continue
             if not ok(0.0): lim[sgn] = None; continue
             for _ in range(steps):
@@ -155,7 +158,7 @@ def attach(C, st, base, light, span=1e3, control=200, seed=344):
     def test(i, new):
         x0 = V[i]; f = new/x0 if x0 else None
         if f is None or not (f == f) or f <= 0: return None
-        e = evaluate(C, st, {(u, i): f}); return e['lights'].get(light) == 'IN', [l for l in keep if e['lights'].get(l) != 'IN']
+        e = evaluate(C, st, {(u, i): f}); return e['lights'].get(light) == 'IN', [l for l in keep if e['lights'].get(l) != 'IN' and l not in pending(e)]
     for i in ins:
         x0 = num.get(i)
         if x0 is None: continue
@@ -172,6 +175,6 @@ def attach(C, st, base, light, span=1e3, control=200, seed=344):
     for h in hits:   # connect: hang the same string globally where the input is a dial
         d0, _ = C.dials(CAND, st)
         if h['input'] in d0:
-            e = evaluate(C, st, glob={h['input']: h['factor']}); h['global'] = dict(target=e['lights'].get(light), broke=[l for l in keep if e['lights'].get(l) != 'IN'])
+            e = evaluate(C, st, glob={h['input']: h['factor']}); h['global'] = dict(target=e['lights'].get(light), broke=[l for l in keep if e['lights'].get(l) != 'IN' and l not in pending(e)], pending=sorted(pending(e)))
         else: h['global'] = 'input is computed by another unit, not a dial'
     return dict(unit=u, inputs=ins, tried=tried, hits=len(hits), hit_rate=len(hits)/max(tried, 1), control_rate=ctrl_hits/max(ctrl_tried, 1), clean_local=[h for h in hits if not h['broke_local']], all_hits=hits)
