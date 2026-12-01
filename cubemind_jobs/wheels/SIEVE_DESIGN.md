@@ -155,3 +155,10 @@ Re-read against the inventory loose ends, the FISHER_PLAN sections (0–14 + S15
   - O4 symmetric fraction;
   - verified experiment σ for kill values;
   - the geometry engine (h21±, O3 count; the O3 worker is not to be restarted unless Danny asks).
+- **Designed but not built yet:**
+  - intake kind 'candidate' (new hosts);
+  - the dimension check at F0;
+  - a forced deviation note when a locked spec's hash changes;
+  - a query command (what holds X; what Y moves);
+  - leave-one-sector-out validation;
+  - emulators for the heavy engines (not needed at the current speed: one fit takes seconds).
