@@ -29,8 +29,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 264.0, 'room_left': 240.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['field.py', 'live_board.py']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
@@ -67,8 +67,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['field.py', 'live_board.py']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
@@ -105,12 +105,12 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['field.py', 'live_board.py']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed [\"U39: ['H_inf', 'r_used', 'm32_min', 'm_stop_min']\", \"U41: ['beta_iso']\", \"U29: ['c_H_min']\", \"U28: ['M_PS_over_H']\"]"
   }
  }
 }

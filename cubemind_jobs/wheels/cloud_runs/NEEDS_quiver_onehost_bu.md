@@ -50,4 +50,4 @@
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 251, 'closed': 8}
-## Teething: all PASS
+## Teething: {'T8 mirror': "differ ['darkmirror.py']; not in repo []"}

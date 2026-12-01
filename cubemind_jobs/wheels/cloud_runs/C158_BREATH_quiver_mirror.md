@@ -1,12 +1,13 @@
-# Breath of every open dial — `quiver_mirror` (2026-11-30 17:47, 50 dials, 47 reused (nothing upstream moved), 55 s)
+# Breath of every open dial — `quiver_mirror` (2026-12-01 05:23, 54 dials, 0 reused (nothing upstream moved), 8 s)
 
 | dial | role | centre | centre on best? | best islands | walls walking out (down / up) |
 |---|---|---|---|---|---|
-| dark_proton | m_pD / m_p | 1.751e+05 | yes | 0.001..0.00124; 2.37..1e+09 | 2.36 self_interaction IN->EDGE, 1.11 self_interaction EDGE->OUT, 0.00339 lensing_S8_DES OUT->EDGE / — |
+| dark_proton | m_pD / m_p | 2.415e+05 | **no** | 2.9e+03..7.77e+03 | 1.07e+04 cores_ions OUT->EDGE, 7.83e+03 cores_ions EDGE->IN, 2.88e+03 cores_ions IN->EDGE / — |
+| proton | m_p / (QCD-derived m_p) | 1 | yes | 1..1.06 | 0.991 mp IN->OUT / 1.06 mp IN->OUT |
 | knob_tauY | knob (quiet) | 100 | yes | 1..1e+04 | — / — |
-| knob_branch | knob | 0.008731 | **no** | 1e-06..0.00645 | 0.0065 extra_radiation EDGE->None, 0.0065 dNeff None->IN / 0.0118 extra_radiation EDGE->OUT |
+| knob_branch | knob (quiet) | 0.008731 | yes | 1e-06..1 | — / — |
 | knob_MN3 | knob | 6e+12 | yes | 5.74e+12..6.31e+12 | 5.71e+12 nu_inverse IN->EDGE, 5.71e+12 nu_osc_scale IN->EDGE, 5.29e+12 nu_osc_scale EDGE->OUT / 6.35e+12 nu_osc_scale IN->EDGE, 7.18e+12 nu_osc_scale EDGE->OUT, 7.79e+12 nu_inverse IN->EDGE |
-| knob_cpAD | knob | 0.9557 | yes | 0.956..1 | 0.95 matter_asymmetry IN->EDGE / — |
+| knob_cpAD | knob (quiet) | 1 | yes | 0.001..1 | — / — |
 | knob_eps_up | knob (quiet) | 0.003681 | yes | 0.0001..1 | — / — |
 | knob_eps_down | knob (quiet) | 0.01877 | yes | 0.0001..1 | — / — |
 | knob_eps_lepton | knob (quiet) | 0.05887 | yes | 0.0001..1 | — / — |
@@ -30,28 +31,31 @@
 | knob_beta | knob | 0.1 | **no** | 0.165..0.385 | — / 0.106 birefringence OUT->EDGE, 0.164 birefringence EDGE->IN, 0.389 birefringence IN->EDGE |
 | knob_W0flux | knob (quiet) | 0.75 | yes | 0.5..1 | — / — |
 | knob_NO3 | knob (quiet) | 5.657 | yes | 0.5..64 | — / — |
-| knob_EWSB | knob | 1e-06 | yes | 1e-12..9.02e-06 | — / 9e-06 radiative_EWSB IN->EDGE |
+| knob_EWSB | knob (quiet) | 1e-06 | yes | 1e-12..1 | — / — |
 | knob_M1 | knob (quiet) | 3.162e+10 | yes | 1e+07..1e+14 | — / — |
 | knob_hid | knob | 1 | **no** | 0.001..0.503 | 0.506 hidden_EFT EDGE->IN / 3.28 hidden_EFT EDGE->OUT |
-| knob_w0 | knob | -0.95 | **no** | -1.1..-1.03 | -0.991 sound OUT->EDGE, -1.03 sound EDGE->IN, -1.11 growth IN->EDGE / -0.614 growth IN->EDGE |
-| knob_wa | knob (quiet) | -0.5 | yes | -1.5..0.5 | — / — |
+| knob_w0 | knob | -0.95 | **no** | -1.1..-1.07 | -0.986 sound OUT->EDGE, -0.996 scalar_axion IN->EDGE, -1.03 sound EDGE->IN / -0.61 growth IN->EDGE, -0.579 growth EDGE->OUT |
+| knob_wa | knob (quiet) | -1 | yes | -3..1 | — / — |
 | knob_dark_sign | knob | 0 | yes | 0..1 | -0.00781 dark_condensation IN->OUT, -0.00781 lensing_S8_Planck IN->OUT, -0.00781 self_interaction IN->OUT / — |
+| knob_zGM | knob | 1.732 | **no** | 4.34..10 | — / 3.02 moduli_axionDR OUT->EDGE, 3.14 extra_radiation OUT->EDGE, 4.08 moduli_axionDR EDGE->IN |
+| knob_zD | knob | 0.03162 | yes | 0.001..0.0807 | — / 0.0813 moduli_split IN->EDGE, 0.142 moduli_split EDGE->OUT |
+| knob_B | knob | 1e-14 | yes | 7.1e-16..9.96e-10 | 0 IGMF IN->EDGE, 0 IGMF EDGE->OUT / 0 IGMF IN->OUT |
+| knob_mgD | knob | 3.162e-11 | yes | 5.03e-17..0.1 | 0 plasma IN->OUT / — |
 | mu_ratio | master (quiet) | 1.09 | yes | 0.3..3 | — / — |
 | N_star | target (quiet) | 55 | yes | 0.055..5.5e+04 | — / — |
 | tanb_in | master (quiet) | 1 | yes | 1.5..50 | — / — |
 | dD_nu | master (quiet) | 1 | yes | 0.001..1e+03 | — / — |
-| xi_D | master | 0.2 | yes | 0.001..0.343 | — / 0.345 extra_radiation None->EDGE, 0.345 dNeff IN->None, 0.399 extra_radiation EDGE->OUT |
+| xi_D | master (quiet) | 0.2 | yes | 0.001..0.5 | — / — |
 | eps_D | master (quiet) | 1e-12 | yes | 1e-15..1e-09 | — / — |
 | lamHD | master (quiet) | 1e-06 | yes | 1e-09..0.01 | — / — |
 | theta2_D | master | 1e-20 | yes | 1e-25..4e-20 | — / 0 lace_neutrino IN->OUT |
-| r | master | 4.87e-06 | yes | 4.61e-06..0.000107 | 5e-06 matter_asymmetry IN->EDGE / 0.000108 monopoles IN->EDGE, 0.000108 monopole_flux IN->OUT, 0.000108 mono_r IN->EDGE |
-| g_s | master | 0.1201 | yes | 0.106..0.128 | 0.104 nu_osc_scale IN->EDGE, 0.0951 LVS_closure IN->EDGE, 0.0822 LVS_closure EDGE->OUT / 0.13 matter_asymmetry IN->EDGE, 0.147 LVS_closure IN->EDGE, 0.155 nu_inverse IN->EDGE |
-| thread_amp | master | 0.0001 | yes | 1e-06..0.0943 | — / 0.0949 EP IN->EDGE, 0.0949 alpha_drift IN->EDGE, 0.0949 alpha_drift IN->EDGE |
-| kappa_decay | assumption | 1 | yes | 0.922..1e+03 | 0.916 matter_asymmetry IN->EDGE / — |
-| dark_mismatch | assumption | 1 | yes | 1e-14..1.1e-14; 6.26e-09..1 | 0 self_interaction IN->EDGE, 0 self_interaction EDGE->OUT, 0 lensing_S8_DES OUT->EDGE / — |
-| proton | m_p / (QCD-derived m_p) | 1 | yes | 1..1.06 | 0.991 mp IN->OUT / 1.06 mp IN->OUT |
-| W0 | master | 10.03 | yes | 9.39..10.4 | 9.33 nu_osc_scale IN->EDGE, 7.2 nu_osc_scale EDGE->OUT, 6.16 nu_inverse IN->EDGE / 10.5 matter_asymmetry IN->EDGE, 11.4 nu_inverse IN->EDGE, 11.4 nu_osc_scale IN->EDGE |
-| p | master | 0.75 | yes | 0.641..0.75 | 0.635 stability IN->EDGE, 0.635 soft_scale IN->EDGE, 0.576 higgs_tanb IN->OUT / 0.754 r_prediction IN->EDGE, 1.6 self_interaction IN->EDGE, 1.65 wino0 IN->OUT |
+| r | master | 4.87e-06 | yes | 2.41e-07..1.09e-05 | 0 moduli_last IN->OUT, 0 lvs_barrier EDGE->IN / 1.1e-05 lvs_barrier EDGE->OUT, 0.000108 monopoles IN->EDGE, 0.000108 monopole_flux IN->OUT |
+| W0 | master | 10.03 | yes | 9.39..11.3 | 9.33 nu_osc_scale IN->EDGE, 7.67 lvs_barrier EDGE->OUT, 7.2 nu_osc_scale EDGE->OUT / 11.4 nu_inverse IN->EDGE, 11.4 nu_osc_scale IN->EDGE, 12.8 blowup_ns EDGE->OUT |
+| g_s | master | 0.1201 | yes | 0.12..0.145 | 0.119 blowup_ns EDGE->OUT, 0.104 nu_osc_scale IN->EDGE, 0.104 blowup_ns OUT->EDGE / 0.147 LVS_closure IN->EDGE, 0.155 nu_inverse IN->EDGE, 0.155 nu_osc_scale IN->EDGE |
+| p | master | 0.75 | **no** | 1.06..1.14; 1.48..1.57 | 0.635 stability IN->EDGE, 0.635 soft_scale IN->EDGE, 0.576 higgs_tanb IN->OUT / 0.754 r_prediction IN->EDGE, 1.03 cores_ions OUT->EDGE, 1.06 cores_ions EDGE->IN |
+| thread_amp | master | 0.0001 | **no** | 0.00889..0.0943 | — / 0.00883 scalar_axion OUT->EDGE, 0.0949 EP IN->EDGE, 0.0949 alpha_drift IN->EDGE |
+| kappa_decay | assumption | 1 | yes | 0.011..1e+03 | 0.011 moduli_last IN->OUT / — |
+| dark_mismatch | assumption | 1 | **no** | 1.21e-08..8.82e-08; 0.000144..0.00105 | 0.00195 cores_ions OUT->EDGE, 0.00105 cores_ions EDGE->IN, 0.000143 cores_ions IN->EDGE / — |
 
-Dials whose current value is NOT on the best island (the engine says move them): ['knob_branch', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_hid', 'knob_w0']
-Dials with more than one best island (a second home): ['dark_proton', 'dark_mismatch']
+Dials whose current value is NOT on the best island (the engine says move them): ['dark_proton', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_hid', 'knob_w0', 'knob_zGM', 'p', 'thread_amp', 'dark_mismatch']
+Dials with more than one best island (a second home): ['p', 'dark_mismatch']

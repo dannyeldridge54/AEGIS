@@ -5,8 +5,8 @@
    "U36:birefringence": "EDGE",
    "U36:W0_explicit": "EDGE",
    "U36:O3_poles": "EDGE",
-   "U36:matter_asymmetry": "EDGE",
-   "U36:asymmetry_tuning": "EDGE",
+   "U36:matter_asymmetry": "OUT",
+   "U36:asymmetry_tuning": "OUT",
    "U39:lvs_barrier": "OUT",
    "U40:nu_inverse": "EDGE",
    "U40:nu_osc_scale": "OUT",
@@ -55,17 +55,20 @@
    "lane": "1 strings/geometry",
    "counts": {
     "IN": 16,
-    "EDGE": 5,
-    "OUT": 0
+    "EDGE": 3,
+    "OUT": 2
    },
-   "new_OUT": []
+   "new_OUT": [
+    "U36:matter_asymmetry",
+    "U36:asymmetry_tuning"
+   ]
   },
   {
    "lane": "2 inflation",
    "counts": {
     "IN": 29,
-    "EDGE": 5,
-    "OUT": 1
+    "EDGE": 3,
+    "OUT": 3
    },
    "new_OUT": [
     "U39:lvs_barrier"
@@ -75,8 +78,8 @@
    "lane": "3 reheating/moduli",
    "counts": {
     "IN": 35,
-    "EDGE": 5,
-    "OUT": 3
+    "EDGE": 3,
+    "OUT": 5
    },
    "new_OUT": [
     "U60:moduli_axionDR",
@@ -88,8 +91,8 @@
    "lane": "4 PS breaking",
    "counts": {
     "IN": 37,
-    "EDGE": 6,
-    "OUT": 4
+    "EDGE": 4,
+    "OUT": 6
    },
    "new_OUT": [
     "U40:nu_osc_scale"
@@ -99,8 +102,8 @@
    "lane": "5 particles/Higgs/SUSY",
    "counts": {
     "IN": 54,
-    "EDGE": 7,
-    "OUT": 7
+    "EDGE": 5,
+    "OUT": 9
    },
    "new_OUT": [
     "U56:alpha_MZ",
@@ -112,8 +115,8 @@
    "lane": "6 flavour",
    "counts": {
     "IN": 59,
-    "EDGE": 9,
-    "OUT": 12
+    "EDGE": 7,
+    "OUT": 14
    },
    "new_OUT": [
     "U42:up_masses",
@@ -127,8 +130,8 @@
    "lane": "7 dark sector",
    "counts": {
     "IN": 69,
-    "EDGE": 10,
-    "OUT": 17
+    "EDGE": 8,
+    "OUT": 19
    },
    "new_OUT": [
     "U48:lensing_S8_DES",
@@ -142,8 +145,8 @@
    "lane": "8 baryogenesis",
    "counts": {
     "IN": 69,
-    "EDGE": 10,
-    "OUT": 17
+    "EDGE": 8,
+    "OUT": 19
    },
    "new_OUT": []
   },
@@ -151,8 +154,8 @@
    "lane": "9 BBN/CMB/late",
    "counts": {
     "IN": 82,
-    "EDGE": 12,
-    "OUT": 24
+    "EDGE": 10,
+    "OUT": 26
    },
    "new_OUT": [
     "U44:BBN_elements_Li7H",
@@ -168,8 +171,8 @@
    "lane": "10 atoms/light",
    "counts": {
     "IN": 89,
-    "EDGE": 12,
-    "OUT": 24
+    "EDGE": 10,
+    "OUT": 26
    },
    "new_OUT": []
   }
@@ -1167,14 +1170,14 @@
    "best_score": 424,
    "reservoir": [
     0.0,
-    1.0
+    0.0
    ],
    "at_locked": 424,
    "wall_low": [
     "scan edge"
    ],
    "wall_high": [
-    "scan edge"
+    "U41:leptogenesis"
    ],
    "reach": {
     "geometry": [],
@@ -1928,8 +1931,6 @@
     "U22:hidden_cosmo",
     "U23:gluino",
     "U24:Neff",
-    "U36:asymmetry_tuning",
-    "U36:matter_asymmetry",
     "U38:radiative_EWSB",
     "U38:soft_scale",
     "U39:lvs_barrier",
@@ -2017,8 +2018,6 @@
     "U19:Yp19",
     "U23:gluino",
     "U24:Neff",
-    "U36:asymmetry_tuning",
-    "U36:matter_asymmetry",
     "U38:radiative_EWSB",
     "U39:r_prediction",
     "U43:electron_EDM",
@@ -2169,8 +2168,6 @@
     "U39:susy_inflation"
    ],
    "wall_high": [
-    "U36:asymmetry_tuning",
-    "U36:matter_asymmetry",
     "U39:r_prediction"
    ],
    "reach": {

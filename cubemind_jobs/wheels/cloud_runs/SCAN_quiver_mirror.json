@@ -1832,7 +1832,6 @@
     "U22",
     "U23",
     "U24",
-    "U36",
     "U38",
     "U39",
     "U40",
@@ -1870,14 +1869,11 @@
     "geometry": [
      "NY_d",
      "NY_u",
-     "N_O3",
-     "bulk_min",
      "ps_baryon_protected",
      "quiver_singlets",
      "visible_local"
     ],
     "strings": [
-     "AD_tuning_P",
      "H_INF",
      "LamD_ratio",
      "M_PS",
@@ -1885,7 +1881,6 @@
      "T_rh",
      "Vol",
      "W0",
-     "W0_explicit",
      "W0_m",
      "alphaEM_inv_MZ",
      "alpha_G_inv",
@@ -1898,9 +1893,6 @@
      "gs_m",
      "knob_B",
      "knob_EWSB",
-     "knob_NO3",
-     "knob_W0flux",
-     "knob_beta",
      "knob_hid",
      "knob_mgD",
      "knob_q_down",
@@ -1913,8 +1905,6 @@
      "ps_restored",
      "psi_massive",
      "r_infl",
-     "room_left",
-     "rotation_mechanism",
      "seq_power",
      "visible_p",
      "w0_thread",
@@ -1952,7 +1942,6 @@
     "U22",
     "U23",
     "U24",
-    "U36",
     "U38",
     "U39",
     "U40",
@@ -1992,14 +1981,11 @@
     "geometry": [
      "NY_d",
      "NY_u",
-     "N_O3",
-     "bulk_min",
      "ps_baryon_protected",
      "quiver_singlets",
      "visible_local"
     ],
     "strings": [
-     "AD_tuning_P",
      "H_INF",
      "LamD_ratio",
      "M_PS",
@@ -2007,7 +1993,6 @@
      "T_rh",
      "Vol",
      "W0",
-     "W0_explicit",
      "W0_m",
      "alphaEM_inv_MZ",
      "alpha_G_inv",
@@ -2020,9 +2005,6 @@
      "gs_m",
      "knob_B",
      "knob_EWSB",
-     "knob_NO3",
-     "knob_W0flux",
-     "knob_beta",
      "knob_hid",
      "knob_mgD",
      "knob_q_down",
@@ -2035,8 +2017,6 @@
      "ps_restored",
      "psi_massive",
      "r_infl",
-     "room_left",
-     "rotation_mechanism",
      "seq_power",
      "visible_p",
      "w0_thread",
@@ -2059,8 +2039,6 @@
     "U13:stability",
     "U13w0:wino0",
     "U13w:wino",
-    "U36:asymmetry_tuning",
-    "U36:matter_asymmetry",
     "U38:soft_scale",
     "U39:r_prediction",
     "U39:susy_inflation",
@@ -2094,7 +2072,7 @@
    "best_score": 360,
    "reservoir": [
     0.75,
-    0.75
+    1.333709557529192
    ],
    "at_locked": 360,
    "wall_low": [
@@ -2103,7 +2081,20 @@
     "U38:soft_scale"
    ],
    "wall_high": [
-    "U39:r_prediction"
+    "U12h:higgs_tanb",
+    "U12t:ewsb",
+    "U13w0:wino0",
+    "U13w:wino",
+    "U39:r_prediction",
+    "U43:electron_EDM",
+    "U43:muon_mu_e_gamma",
+    "U43:neutron_EDM",
+    "U48:dark_condensation",
+    "U48:lensing_S8_Planck",
+    "U48:self_interaction",
+    "U54:LHC_wino",
+    "U57:cluster",
+    "U64:portal_higgs"
    ],
    "reach": {
     "geometry": [
