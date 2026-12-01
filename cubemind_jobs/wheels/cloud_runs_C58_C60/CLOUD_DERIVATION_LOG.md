@@ -1973,3 +1973,15 @@ On the wheel as **U63** (scalar_lens.py). The control passes.
   - The measured 0.277° needs c = 17–19, a natural string anomaly coefficient.
   - **This ties two walls: the DESI dark energy (U62) and the CMB birefringence (U36) are one axion rolling ~0.45 M_P with c ~ 18.**
 - **Caveat:** both DESI fits cross w = −1 (phantom). A single canonical axion cannot, so this needs a second field or a dark-matter coupling. This is noted on the light (phantom = 1).
+
+## C195 — the strings traced as a spiral: gold, silver, vortex (PREREG C195; 2026-11-30)
+The control passes: a planted φ^7/φ^11 chain scores 1.0 and beats random chains.
+
+Chain traced: M_P → M_s → m32 → M_soft → T_rh → v → Λ_QCD → m_e → T_rec → T0.
+- **The field is a logarithmic spiral.** Every LVS step multiplies by the same pitch √Vol: 258 on the mirror, 213 on the one-host.
+- **That pitch is not golden or silver.** On the mirror √Vol = φ^11.54 = δ_S^6.30; on the one-host φ^11.14 = δ_S^6.08.
+- Steps on an integer power: gold 1/9 (mirror) and 0/9 (one-host); silver 1/9 and 2/9. Random chains reach 4/9 at p95, so there is **no pattern beyond chance**.
+- Vortex: 0–1 hits on the doubling cycle, 0–1 on the 3-6-9 axis.
+- Reading: the spiral is real, but its pitch is set by the compactification volume (from W0, g_s and the host's χ), not by φ or δ_S.
+- A golden pitch would need Vol = φ^(2n): φ^22 = 3.96e4 or φ^24 = 1.04e5. The one-host sits at 4.5e4, 14% above φ^22.
+- Whether the field's own W0/g_s window allows Vol = φ^22 exactly is the next, honest question: allowed, but not required.
