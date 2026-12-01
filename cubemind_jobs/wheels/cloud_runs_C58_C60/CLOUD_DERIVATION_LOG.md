@@ -2386,3 +2386,27 @@ Script: `c214_modulus_lepto.py`. Non-thermal leptogenesis from τ_b → N N, wit
 - An asymmetry made in the modulus decay through a direct CP-violating channel (e.g. moduli to squarks/gauginos with R-parity violation). Not on the board.
 
 G24 is now the deepest shared wall.
+
+## C215 — Affleck–Dine along u^c d^c d^c (n = 6) survives the modulus dilution (lock PREREG_C215)
+
+Script: `c215_ad_n6.py`. The general-n formula reduces exactly to adgen's n = 4 hand form (check PASS).
+
+| | z | m_soft | T_R (= T_d) | φ_osc | Y (δ = 1) | δ needed | P | P (yield ÷5) | light |
+|---|---|---|---|---|---|---|---|---|---|
+| one-host | 1 | 1.2e10 | 4.6e6 | 2.0e16 | 2.4e-9 | 0.037 | 0.98 | 0.88 | IN |
+| one-host | 6.4 (fit) | 1.2e10 | 2.7e7 | 2.0e16 | 1.4e-8 | 0.0064 | 1.00 | 0.98 | IN |
+| mirror | 1 | 6.1e9 | 2.0e6 | 1.7e16 | 1.4e-9 | 0.063 | 0.96 | 0.80 | IN |
+| mirror | 5.5 (fit) | 6.1e9 | 9.6e6 | 1.7e16 | 6.9e-9 | 0.013 | 0.99 | 0.96 | IN |
+
+**Reading.** The n = 6 lift lets the condensate start at φ ~ 2e16 GeV, against √(m M) ~ 1e14 for L·H_u. The yield goes as φ², which beats the T_d dilution by ×30–1000. A generic CP phase then suffices on both candidates.
+
+**G24 is not closed: it is conditional.** Two caveats were locked in the prereg and not computed:
+- **D-flatness in each spectrum.** On the mirror (Pati–Salam), u^c d^c d^c carries B − L, which is gauged inside SU(4) and unbroken above M_PS = 7.7e12 ≪ φ_osc. A lone u^c d^c d^c is then D-term-lifted. A B − L-neutral combination is needed (e.g. u^c d^c d^c · L L e^c, or a Q Q Q L family), and that changes n and the yield.
+- **Q-balls.** With gravity mediation, Q-balls form; their decay temperature must exceed nothing critical here, but it is not checked.
+
+**Not wired on the board yet.** U36 still reads the n = 4 route, which is OUT. The n = 6 route goes on as an assumption dial once the flat direction is chosen per candidate.
+
+**Status.**
+- One-host (SM-like quiver, no gauged B − L at that scale): the u^c d^c d^c route is plausible. Check the extra quiver U(1)s.
+- Mirror: needs a B − L-neutral direction.
+- G24 moves from "no mechanism" to "mechanism found, conditional on the flat direction".
