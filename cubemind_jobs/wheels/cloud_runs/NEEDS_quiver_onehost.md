@@ -41,13 +41,13 @@
 - knob_zGM: window (4.112, 10.0) -> derive zGM_derived (G63)
 - knob_zD: window (0.001, 0.08163) -> derive zD_derived (G27)
 - knob_B: window (7.116e-16, 9.935e-10) -> derive B_derived (G64)
-- knob_mgD: window (2.429e-14, 0.1) -> derive mgD_derived (G65)
+- knob_mgD: window (2.25e-14, 0.1) -> derive mgD_derived (G65)
 - knob_M1: EMPTY - no value works; a different mechanism is needed (G24)
 
 ## Breath
 - not solid both ways (two homes or leaning): []
-- couplings between rings (joint breath): ['knob_mgD']
+- couplings between rings (joint breath): []
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 242, 'working': 1, 'closed': 47}
-## Teething: {'T8 mirror': "differ ['field.py', 'live_board.py']; not in repo []"}
+## Gap map: {'open': 243, 'working': 1, 'closed': 47}
+## Teething: all PASS

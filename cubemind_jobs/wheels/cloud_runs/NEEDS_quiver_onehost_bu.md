@@ -49,5 +49,5 @@
 - couplings between rings (joint breath): []
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 250, 'closed': 9}
-## Teething: {'T8 mirror': "differ ['field.py', 'live_board.py']; not in repo []"}
+## Gap map: {'open': 251, 'closed': 9}
+## Teething: all PASS

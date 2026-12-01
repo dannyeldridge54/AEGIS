@@ -734,3 +734,9 @@ sqlite3.OperationalError: database is locked
 - quiver_onehost: 81/125 gates closed; containers not solid both ways: none
 - quiver_onehost_bu: 77/126 gates closed; containers not solid both ways: ['knob_nuCP']
 - TEETH: all PASS
+
+## AUTO turn 2026-12-01 05:40
+- quiver_mirror: 90/134 gates closed; containers not solid both ways: none
+- quiver_onehost: 81/125 gates closed; containers not solid both ways: none
+- quiver_onehost_bu: 77/126 gates closed; containers not solid both ways: ['knob_nuCP']
+- TEETH: all PASS
