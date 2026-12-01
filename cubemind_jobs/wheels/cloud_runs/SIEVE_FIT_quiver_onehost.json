@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "seconds": 3.5,
+ "seconds": 3.4,
  "evals": 187,
  "start": {
   "phi": 38.93970670935569,
@@ -247,15 +247,23 @@
    "knob_OmegaL",
    "knob_W0flux",
    "knob_beta",
+   "knob_btau",
    "knob_ckm12",
    "knob_ckm13",
    "knob_ckm23",
    "knob_dark_sign",
    "knob_eps_down",
+   "knob_eps_lepton",
+   "knob_eps_up",
    "knob_hid",
+   "knob_mgD",
    "knob_n_dark",
    "knob_pmns12",
    "knob_pmns23",
+   "knob_tauY",
+   "knob_zD",
+   "lamHD",
+   "theta2_D",
    "thread_amp"
   ],
   "nonsmooth": [
@@ -435,5 +443,317 @@
   "p",
   "theta2_D",
   "thread_amp"
+ ],
+ "J": [
+  {
+   "dial": "mp_scale",
+   "light": "U20:mp",
+   "weight": 1.7303937094648016e-06
+  },
+  {
+   "dial": "g_s",
+   "light": "U24:decoupling",
+   "weight": -276.2354199180213
+  },
+  {
+   "dial": "W0",
+   "light": "U40:nu_inverse",
+   "weight": 0.22236406998945205
+  },
+  {
+   "dial": "g_s",
+   "light": "U40:nu_inverse",
+   "weight": -4.727595091515998
+  },
+  {
+   "dial": "knob_MN3",
+   "light": "U40:nu_inverse",
+   "weight": 1.8980258211185732
+  },
+  {
+   "dial": "p",
+   "light": "U40:nu_inverse",
+   "weight": -0.01788256192463429
+  },
+  {
+   "dial": "g_s",
+   "light": "U40:nu_osc_scale",
+   "weight": -3.5073260505395085
+  },
+  {
+   "dial": "knob_MN3",
+   "light": "U40:nu_osc_scale",
+   "weight": 0.009640631553373103
+  },
+  {
+   "dial": "knob_ckmd",
+   "light": "U42:CKM",
+   "weight": -0.17069454227541528
+  },
+  {
+   "dial": "g_s",
+   "light": "U42:down_masses",
+   "weight": -9.119126408335729e-05
+  },
+  {
+   "dial": "knob_q_down",
+   "light": "U42:down_masses",
+   "weight": 2.3914258338351862e-05
+  },
+  {
+   "dial": "knob_nuCP",
+   "light": "U42:nu_CP",
+   "weight": 2.251993734257549
+  },
+  {
+   "dial": "knob_MN3",
+   "light": "U42:nu_split",
+   "weight": 7.773542892929548e-05
+  },
+  {
+   "dial": "g_s",
+   "light": "U42:up_masses",
+   "weight": -1.2055759993523926e-05
+  },
+  {
+   "dial": "W0",
+   "light": "U48:lensing_S8_DES",
+   "weight": -0.00026594561275405915
+  },
+  {
+   "dial": "dark_mismatch",
+   "light": "U48:lensing_S8_DES",
+   "weight": 0.0005366625754898986
+  },
+  {
+   "dial": "g_s",
+   "light": "U48:lensing_S8_DES",
+   "weight": 0.0033718162151252754
+  },
+  {
+   "dial": "knob_S8",
+   "light": "U48:lensing_S8_DES",
+   "weight": -10.54949517724967
+  },
+  {
+   "dial": "knob_branch",
+   "light": "U48:lensing_S8_DES",
+   "weight": -0.00011461075144492117
+  },
+  {
+   "dial": "p",
+   "light": "U48:lensing_S8_DES",
+   "weight": -0.0005456865885822277
+  },
+  {
+   "dial": "W0",
+   "light": "U48:lensing_S8_Planck",
+   "weight": -0.00024548825783288187
+  },
+  {
+   "dial": "dark_mismatch",
+   "light": "U48:lensing_S8_Planck",
+   "weight": 0.0004953808389052123
+  },
+  {
+   "dial": "g_s",
+   "light": "U48:lensing_S8_Planck",
+   "weight": 0.0031124457370301757
+  },
+  {
+   "dial": "knob_S8",
+   "light": "U48:lensing_S8_Planck",
+   "weight": -9.737995548230508
+  },
+  {
+   "dial": "knob_branch",
+   "light": "U48:lensing_S8_Planck",
+   "weight": -0.00010579453979531185
+  },
+  {
+   "dial": "p",
+   "light": "U48:lensing_S8_Planck",
+   "weight": -0.0005037106971528256
+  },
+  {
+   "dial": "knob_w0",
+   "light": "U49:chronometers",
+   "weight": -1.9075450836389162e-05
+  },
+  {
+   "dial": "knob_wa",
+   "light": "U49:chronometers",
+   "weight": -3.3713697057373134e-05
+  },
+  {
+   "dial": "W0",
+   "light": "U4:n_s",
+   "weight": -38.84180008384993
+  },
+  {
+   "dial": "g_s",
+   "light": "U4:n_s",
+   "weight": 239.94294787733236
+  },
+  {
+   "dial": "W0",
+   "light": "U4:running",
+   "weight": 0.5173911188746101
+  },
+  {
+   "dial": "g_s",
+   "light": "U4:running",
+   "weight": -3.1699897288137686
+  },
+  {
+   "dial": "knob_w0",
+   "light": "U50:sound",
+   "weight": -0.04006164419854184
+  },
+  {
+   "dial": "knob_wa",
+   "light": "U50:sound",
+   "weight": -0.021895990755945005
+  },
+  {
+   "dial": "knob_w0",
+   "light": "U51:growth",
+   "weight": -0.06538501539980544
+  },
+  {
+   "dial": "knob_wa",
+   "light": "U51:growth",
+   "weight": -0.047169438831096214
+  },
+  {
+   "dial": "W0",
+   "light": "U53:a2_a3_meet",
+   "weight": 4.144570058597027
+  },
+  {
+   "dial": "g_s",
+   "light": "U53:a2_a3_meet",
+   "weight": -26.26700922038181
+  },
+  {
+   "dial": "p",
+   "light": "U53:a2_a3_meet",
+   "weight": -0.382847082228854
+  },
+  {
+   "dial": "W0",
+   "light": "U55:knob_down",
+   "weight": 0.00038936004438676347
+  },
+  {
+   "dial": "g_s",
+   "light": "U55:knob_down",
+   "weight": -0.09337114422350261
+  },
+  {
+   "dial": "knob_q_down",
+   "light": "U55:knob_down",
+   "weight": 0.024487601471669763
+  },
+  {
+   "dial": "g_s",
+   "light": "U55:knob_lepton",
+   "weight": -0.0004395701245487076
+  },
+  {
+   "dial": "knob_q_lepton",
+   "light": "U55:knob_lepton",
+   "weight": 3.207136667248062e-05
+  },
+  {
+   "dial": "g_s",
+   "light": "U55:knob_up",
+   "weight": -0.012344659775074722
+  },
+  {
+   "dial": "knob_q_up",
+   "light": "U55:knob_up",
+   "weight": 0.0008683845304150343
+  },
+  {
+   "dial": "W0",
+   "light": "U56:np",
+   "weight": -0.00021130773281491358
+  },
+  {
+   "dial": "g_s",
+   "light": "U56:np",
+   "weight": 0.012938800584437018
+  },
+  {
+   "dial": "knob_q_down",
+   "light": "U56:np",
+   "weight": -24.354669137922162
+  },
+  {
+   "dial": "knob_q_up",
+   "light": "U56:np",
+   "weight": 4.260720531748191
+  },
+  {
+   "dial": "knob_w0",
+   "light": "U58:drift",
+   "weight": 0.00711187164560158
+  },
+  {
+   "dial": "knob_wa",
+   "light": "U58:drift",
+   "weight": 0.009844720514503238
+  },
+  {
+   "dial": "knob_w0",
+   "light": "U59:coupled",
+   "weight": 0.0003520306194690737
+  },
+  {
+   "dial": "knob_wa",
+   "light": "U59:coupled",
+   "weight": 0.00040521421980844286
+  },
+  {
+   "dial": "knob_zGM",
+   "light": "U60:moduli_axionDR",
+   "weight": -3.4815073374471175
+  },
+  {
+   "dial": "knob_w0",
+   "light": "U62:desi_dark_energy",
+   "weight": -0.06266013459396973
+  },
+  {
+   "dial": "knob_wa",
+   "light": "U62:desi_dark_energy",
+   "weight": 0.03437575476430751
+  },
+  {
+   "dial": "W0",
+   "light": "U72:lyman_alpha",
+   "weight": 1.470488380535514
+  },
+  {
+   "dial": "dark_mismatch",
+   "light": "U72:lyman_alpha",
+   "weight": -2.9764912633939113
+  },
+  {
+   "dial": "g_s",
+   "light": "U72:lyman_alpha",
+   "weight": -25.086398300873423
+  },
+  {
+   "dial": "knob_branch",
+   "light": "U72:lyman_alpha",
+   "weight": 0.6331987186990891
+  },
+  {
+   "dial": "p",
+   "light": "U72:lyman_alpha",
+   "weight": 3.026958865119029
+  }
  ]
 }

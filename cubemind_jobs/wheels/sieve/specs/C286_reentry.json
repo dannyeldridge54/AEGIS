@@ -1,0 +1,4 @@
+{"name": "C286_reentry", "kind": "string", "dry": true, "what": "exit check of the intake: re-enter the C286 loop blow-up n_s at N* + 0.625 as a spec; on lbu it must reproduce field.py exactly",
+ "equation": "infl_ns = 1 - 5/(4*(infl_Nstar + 0.625))", "target": "infl_ns",
+ "controls": [{"inputs": {"infl_Nstar": 52}, "expect": 0.9762470308788599, "tol": 1e-12}],
+ "limits": [{"inputs": {"infl_Nstar": 1e9}, "expect": 1.0, "tol": 1e-8}]}

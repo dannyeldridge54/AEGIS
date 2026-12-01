@@ -1,0 +1,2 @@
+{"name": "test_bad_control", "kind": "string", "dry": true, "equation": "infl_ns = 1 - 5/(4*(infl_Nstar + 0.625))", "target": "infl_ns",
+ "controls": [{"inputs": {"infl_Nstar": 52}, "expect": 0.9700, "tol": 1e-9}]}

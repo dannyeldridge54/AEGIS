@@ -113,7 +113,8 @@ def run(cand, core=None, log=print):
     FI = fisher(P, u, ev, J)
     out = dict(candidate=cand, seconds=round(time.time() - t0, 1), evals=P.nevals, start=dict(phi=phi(ev0), score=ev0['score']), end=dict(phi=phi(ev), score=ev['score']),
                kept=bool(better), history=hist, fisher=FI, state=P.to_state(u), not_in={k: v for k, v in ev['lights'].items() if v != 'IN'},
-               top_residuals=sorted(((float(abs(x)), n) for n, x in zip(ev['names'], ev['r'])), reverse=True)[:12], free=P.keys)
+               top_residuals=sorted(((float(abs(x)), n) for n, x in zip(ev['names'], ev['r'])), reverse=True)[:12], free=P.keys,
+               J=[dict(dial=P.keys[j], light=ev['names'][i], weight=float(J[i, j])) for i in range(J.shape[0]) for j in range(J.shape[1]) if abs(J[i, j]) > 1e-6])   # dial -> light edges (box units)
     json.dump(out, open(os.path.join(HERE, 'cloud_runs', f'SIEVE_FIT_{cand}.json'), 'w'), indent=1, default=float)
     return out
 

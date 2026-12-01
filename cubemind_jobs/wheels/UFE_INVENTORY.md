@@ -40,17 +40,17 @@ reference passes until null: [28, 9, 2, 7, 2, 5, 1, 0, 67, 0] | fitted score 12 
 - **S14 rare processes and precision (EDMs, g-2, LFV, n lifetime, n-nbar, proton decay)**: 9 lights; not IN at the fit -; held only by knobs 1 ['U43:neutron_lifetime_beam']; n/a 2
 - **S15 everyday matter (nucleons, atoms, molecules) - not in the plan sheet before the inventory**: 9 lights; not IN at the fit -; held only by knobs 0 ; n/a 4
 
-## Cost: one uncached spin of every unit = 1.03 s; slowest: U62 0.493s, U19 0.323s, U58 0.104s, U1 0.072s, U25 0.012s, U51 0.006s, U4 0.005s, U65 0.003s, U50 0.003s, U57 0.002s, U49 0.001s, U59 0.001s
-dependency edges: 27; documents 53; ring cache {'ring_cache_files': 1277}
+## Cost: one uncached spin of every unit = 0.08 s; slowest: U1 0.069s, U58 0.001s, U59 0.001s, U19 0.001s, U62 0.001s, U4 0.001s, U51 0.001s, U63 0.001s, U12h 0.000s, U64 0.000s, U47 0.000s, U20 0.000s
+dependency edges: 27; documents 54; ring cache {'ring_cache_files': 1277}
 
 ## Units by epoch
-- epoch 0: U1(-), U3(-), U4(IN/EDGE)
+- epoch 0: U1(-), U3(-), U4(EDGE/IN)
 - epoch 1: U45(IN), U65(OUT), U5(-), U5h(-), U6(IN), U7(-), U8(-), U9(-), U9w(IN)
-- epoch 2: U60(IN/OUT), U64(IN), U10a(-), U10b(-), U10c(-), U10(-), U11(-), U17(-)
-- epoch 3: U12(-), U12h(IN), U13(IN), U13w0(IN), U12t(IN), U13s(-), U14(-), U15(-), U16(IN), U22(IN/OUT)
-- epoch 4: U30(IN), U31(IN/EDGE), U32(IN), U33(OUT/EDGE), U34(IN/OUT/EDGE), U35(EDGE), U36(IN/OUT/EDGE), U37(IN/EDGE), U38(IN), U39(IN/EDGE), U40(IN/OUT/EDGE), U43(IN/EDGE), U44(IN/OUT/EDGE), U46(IN), U47(IN/OUT), U48(IN/OUT), U49(IN), U50(EDGE), U67(IN), U75(IN), U66(IN), U51(IN), U52(IN), U56(IN/OUT), U53(IN/OUT), U42(IN/OUT/EDGE), U41(OUT/EDGE), U29(EDGE), U28(IN/OUT), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
+- epoch 2: U60(OUT/IN), U64(IN), U10a(-), U10b(-), U10c(-), U10(-), U11(-), U17(-)
+- epoch 3: U12(-), U12h(IN), U13(IN), U13w0(IN), U12t(IN), U13s(-), U14(-), U15(-), U16(IN), U22(OUT/IN)
+- epoch 4: U30(IN), U31(EDGE/IN), U32(IN), U33(EDGE/OUT), U34(EDGE/OUT/IN), U35(EDGE), U36(EDGE/OUT/IN), U37(EDGE/IN), U38(IN), U39(EDGE/IN), U40(EDGE/OUT/IN), U43(EDGE/IN), U44(EDGE/OUT/IN), U46(IN), U47(OUT/IN), U48(OUT/IN), U49(IN), U50(EDGE), U67(IN), U75(IN), U66(IN), U51(IN), U52(IN), U56(OUT/IN), U53(OUT/IN), U42(EDGE/OUT/IN), U41(EDGE/OUT), U29(EDGE), U28(OUT/IN), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
 - epoch 5: U54(IN), U55(EDGE)
-- epoch 6: U58(OUT), U59(OUT), U61(IN/OUT), U62(OUT), U70(IN), U73(IN), U74(IN), U63(OUT), U57(IN/OUT)
+- epoch 6: U58(OUT), U59(OUT), U61(OUT/IN), U62(OUT), U70(IN), U73(IN), U74(IN), U63(OUT), U57(OUT/IN)
 - epoch 7: U18(OUT)
 - epoch 13: U72(IN), U68(IN)
 
@@ -63,13 +63,13 @@ dependency edges: 27; documents 53; ring cache {'ring_cache_files': 1277}
 - moduli_dr: 41 lines, used by ['U60', 'U20']
 - particles: 127 lines, used by ['U43', 'U44', 'U46', 'U47', 'U20']
 - portal: 45 lines, used by ['U64', 'U20']
-- regcache: 7 lines, used by ['U32', 'U36', 'U37', 'U39', 'U40', 'U61', 'U62', 'U68', 'U67', 'U75', 'U66', 'U70', 'U73', 'U74', 'U56', 'U41', 'U18', 'U20']
+- regcache: 11 lines, used by ['U32', 'U36', 'U37', 'U39', 'U40', 'U61', 'U62', 'U68', 'U67', 'U75', 'U66', 'U70', 'U73', 'U74', 'U56', 'U41', 'U18', 'U20']
 - scalar_lens: 38 lines, used by ['U63', 'U20']
 - scales: 19 lines, used by ['U36', 'U37', 'U38', 'U28', 'U9w', 'U12h', 'U12t', 'U23', 'U25', 'U22']
 - sound: 316 lines, used by ['U50', 'U58', 'U59', 'U20']
 - wheel_memory: 346 lines, used by ['U3', 'U5', 'U7', 'U9', 'U10a', 'U10b', 'U17']
 
-## Physics code graph (51 files, 5292 lines, reached from live_board.py + field.py)
+## Physics code graph (51 files, 5296 lines, reached from live_board.py + field.py)
 - ../../wheels/adgen.py (25)
 - ../../wheels/blowup.py (51)
 - ../../wheels/boltz.py (33)
@@ -87,7 +87,7 @@ dependency edges: 27; documents 53; ring cache {'ring_cache_files': 1277}
 - ../../wheels/poles.py (31)
 - ../../wheels/portal.py (45)
 - ../../wheels/quiver.py (58)
-- ../../wheels/regcache.py (7)
+- ../../wheels/regcache.py (11)
 - ../../wheels/scalar_lens.py (38)
 - ../../wheels/scales.py (19)
 - ../../wheels/sound.py (316)
@@ -146,7 +146,7 @@ dependency edges: 27; documents 53; ring cache {'ring_cache_files': 1277}
 - auto (169 lines): C158 AUTO: the wheel runs itself. Gates open and close when their conditions are met - nobody presses anything.
 - machine_lock (18 lines): C277 machine lock (Danny's rule: a heavy run gets the whole machine). A heavy job holds cloud_runs/MACHINE_LOCK (its pid); the auto tracks wait while
 - swallow_guard (30 lines): C254 T10 guard: code swallowed by a comment. Tonight's bug (four times): an edit inserted '# note' in front of '; next_statement', and the
-- regcache (7 lines): C230 speed: one shared, mtime-checked copy of data_registry.json (modules parsed it on every lens call). Read-only by convention.
+- regcache (11 lines): C230 speed: one shared, mtime-checked copy of data_registry.json (modules parsed it on every lens call). Read-only by convention.
 - senses (48 lines): C188 the field through each sense (lock PREREG_C188): SIGHT (colour of the axion glow), HEARING (pitch, bend, and the ringing of the dark flip),
 - needs (30 lines): C170 NEEDS: what the engine says it still needs, read from its own outputs (gates, containers, gap map, lungs, teething) - written every turn.
 - gaptable (71 lines): C189 the full gap table (Danny: make sure you have a full list of everything, put it on the table). Written every turn from the engine's own outputs.

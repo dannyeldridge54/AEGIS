@@ -23,7 +23,7 @@ class Core:
         self.g = WH._board(); self.B = self.g['B']
         if not hasattr(self.B, '_values0'): self.B._values0 = dict(self.B.values)
         self.tables = dict(ifx={}, abs_of={}); self.fns = {}; self.memo = {}; self.stats = dict(calls=0, hits=0, seconds=0.0)
-        self.unit_of = {}; self._instrument()
+        self.unit_of = {}; self.override = {}; self._ctx = ''; self._instrument()
     def _instrument(self):
         """re-compile, with recording comparisons, every top-level function of live_board.py (into the board namespace) and of each helper module the units use"""
         import ast, importlib, textwrap
@@ -79,11 +79,11 @@ class Core:
                     ins, outs = self.B._io(n)
                     if all(i in vals for i in ins):
                         if n in self.fns:
-                            key = (n, tuple(repr(vals[i]) for i in ins)); self.stats['calls'] += 1
+                            key = (n, self._ctx, tuple(repr(vals[i]) for i in ins)); self.stats['calls'] += 1
                             hit = self.memo.get(key)
                             if hit is None:
                                 t0 = time.perf_counter(); RS.start()
-                                try: res = self.fns[n](**{i: vals[i] for i in ins})
+                                try: res = self.override.get(n.split()[0], self.fns[n])(**{i: vals[i] for i in ins})
                                 except Exception as e: res = {'CRASH': type(e).__name__}
                                 hit = (dict(res), RS.records()); self.memo[key] = hit; self.stats['seconds'] += time.perf_counter() - t0
                             else: self.stats['hits'] += 1
@@ -96,9 +96,35 @@ class Core:
                 if not prog: break
         finally: os.chdir(cwd)
         return done, recs, vals
-    def evaluate(self, cand, state=None):
-        d, F = self.dials(cand, state); done, recs, vals = self.spin(d)
+    def evaluate(self, cand, state=None, rails=None):
+        """rails: {'inflation': 'blowup', 'data:DES_SN': '<registry key>', 'equation:<name>': True, ...} (sieve.rails)"""
+        from sieve import rails as RL
+        rails = dict(rails or {}); st = dict(state or {})
+        for k, v in rails.items():
+            if k in RL.MASTER: st[k] = v
+        import regcache as RC; slots = getattr(RC, 'SLOTS', {}); saved = {k: v.get('active') for k, v in slots.items()}
+        for k, v in rails.items():
+            if k.startswith('data:') and k[5:] in slots: slots[k[5:]]['active'] = v
+        self.override = {RL.EQUATIONS[k[9:]]['node']: RL.EQUATIONS[k[9:]]['fn'] for k, v in rails.items() if k.startswith('equation:') and v and k[9:] in RL.EQUATIONS and RL.EQUATIONS[k[9:]]['kind'] == 'unit'}
+        self._ctx = RL.signature({k: v for k, v in rails.items() if not k in RL.MASTER} | {'slots': {k: v.get('active') for k, v in slots.items()}})
+        try:
+            d, F = self.dials(cand, st)
+            for k, v in rails.items():   # 'string' equation rails re-root a field string before the board spins
+                q = RL.EQUATIONS.get(k[9:]) if k.startswith('equation:') and v else None
+                if q and q['kind'] == 'string': d[q['target']] = float(q['fn'](**{i: d[i] for i in q['inputs']}))
+            done, recs, vals = self.spin(d)
+            for k, v in rails.items():   # 'observable' equation rails: a new light read off the spun values
+                q = RL.EQUATIONS.get(k[9:]) if k.startswith('equation:') and v else None
+                if q and q['kind'] == 'observable':
+                    try: done['SV:' + q['name']] = q['score'](float(q['fn'](**{i: vals[i] for i in q['inputs']})))
+                    except Exception as ex: done['SV:' + q['name']] = {'CRASH': type(ex).__name__}
+        finally:
+            for k, v in saved.items(): slots[k]['active'] = v
+            self.override = {}; self._ctx = ''
+        return self._finish(done, recs, vals, d, F)
+    def _finish(self, done, recs, vals, d, F):
         L = {f'{n.split()[0]}:{k[6:]}': NAME.get(x, 'OUT') for n, o in done.items() for k, x in o.items() if k.startswith('light_')}
+        done = {n: ({k: v for k, v in o.items() if not k.startswith('light_')} | {'light_' + o['_light']: o['light_' + o['_light']]} if n.startswith('SV:') and '_light' in o else o) for n, o in done.items()}
         crash = [n.split()[0] for n, o in done.items() if 'CRASH' in o]
         na = set(WH.CFG['applies'].get(F['source']['type'], {}).get('na', [])) | set(F.get('na', []))
         Ls = {k: v for k, v in L.items() if k not in na and not k.startswith('U65')}
@@ -106,6 +132,7 @@ class Core:
         Ld = SC.dedupe(Ls); score = SC.score(Ls)
         R = {}
         for n, o in done.items():
+            if n.startswith('SV:') and '_res' in o: R[f"{n}:{o['_light']}"] = o['_res']; continue
             u = n.split()[0]; cond = u in GT.INTERNAL
             for k, x in o.items():
                 if k.startswith('light_'): R[f'{u}:{k[6:]}'] = RS.checked(RS.light_residual(k, recs.get(n, {}), self.tables, x, condition=cond), x)
