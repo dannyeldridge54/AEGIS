@@ -3483,3 +3483,7 @@ The dark-ion mean free path is λ = 1/(ρ σ/m), using U57's σ/m.
 - **Condensate:** PASS, adopted (24 knobs).
 - **τ_Y:** MISS (44 against 83).
 - **Dark energy:** MISS (it predicts m_ν3 below the oscillation bound).
+
+## C333: dark-energy drift tied to the dark atoms' clumping (Danny 16:09; 2026-12-01): MISS
+- The best case, ξ = −0.125 (dark atoms feeding the vacuum as they clump), gives (−0.66, −0.53) against the data's (−0.79, −0.79). That matches C312's constant-rate result.
+- The thread itself is too soft to begin with. The knobs stay.
