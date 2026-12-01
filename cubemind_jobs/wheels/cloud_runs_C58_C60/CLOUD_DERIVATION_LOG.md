@@ -2785,3 +2785,36 @@ Changed so they read data_registry.json:
 4. **U28 (2e6) vs U32 (1.9e6)** leptoquark reach: one derived value.
 5. **U18 DESI ellipses:** read the U62 registry keys.
 6. **U37 W0 window (1e-3–100) vs U9w (0.1–100):** decide one.
+
+## C236 — sound.py fits rewritten for speed (helper agent; verified here)
+
+chi2 and chi2_drift no longer build a 6001-point table per call. The same trapezoid-plus-interpolation is applied as a fixed linear map to the 8 needed redshifts, so the numbers equal model()'s to rounding.
+
+Helper's CPU timings:
+
+| function | old | new | factor |
+|---|---|---|---|
+| chi2_drift | 467 µs | 52 µs | 9.0× |
+| chi2 | — | — | 8.5× |
+| fit_h | — | — | 7.0× |
+| fit_drift | — | — | 5.2× |
+| u58 | — | — | 4.9× |
+| fit_coupled | — | — | 1.9× |
+
+Helper's max differences vs the original, over 8 points: pulls 0; χ² ~1e-12 relative; h and β ≤ 4e-13.
+
+The ruler table is now keyed on an output fingerprint: chi2_drift at 3 probes, fit_drift at 2, fit_coupled at 1, plus the registry, DESI, TH and the grids. A pure speed change no longer forces the 9-minute rebuild. The one rebuild it caused took ~42 s CPU. Its worst corner difference is 2e-7 in h (Nelder-Mead path), and the light flags are identical.
+
+**Checked here:**
+- c_ruler, c_drift and c_ruler_table PASS (off-grid error 0.0897 σ, unchanged).
+- regress: no sound-unit number moved on any of the three candidates.
+
+## C237 — Higgs-stability bound from the registry, one leptoquark reach (lock PREREG_C237)
+
+- U38 soft_scale and U39 susy_inflation, plus U39's Hmax, now use 10^λ from U13's own expression at the registry m_t, m_h and α_s: 2.27e10 instead of the typed 2.29e10 / 2.3e10.
+- U28 and U32 share one leptoquark reach, 1.9e6 GeV (U28 had 2e6).
+- **No light flipped.** U39 r_max_for_Higgs moved by ~1% (expected).
+
+**Third slip of the same kind.** An inline comment inside U28's dict() swallowed ", light_monopoles=lm)". The syntax check caught it before any spin or commit.
+
+Controls 27/27. Teeth PASS on all three. Gate cards regenerated.

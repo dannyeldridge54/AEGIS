@@ -206,6 +206,10 @@ def u11(T_rh):
 def u12(NY_u, NY_d):
     mu2, md2 = 1 - (5/(12*math.sqrt(2)))*abs(NY_u), 1 - (5/(12*math.sqrt(2)))*abs(NY_d)        # 1404.0817 shape, units of M^2/2
     c = 0.5*abs(mu2 - md2)/max(mu2, md2); return dict(cos2b=c, lambda_tree_over_g=c**2/8)
+_M_LQ_KL = 1.9e6   # C237: E871 K_L -> mu e bound <-> PS leptoquark mass (C96), one value for U28 and U32
+def _stab_bound():   # C237: the Higgs-stability scale from U13's own expression at the registry m_t, m_h, alpha_s
+    R = __import__('regcache').load(); mh_, mt_, as_ = R['m_h'][0], R['m_t'][0], R['alpha_s'][0]
+    return 10**(9.5 + 0.7*(mh_ - 125.15) - 1.0*(mt_ - 173.34) + 0.3*(as_ - 0.1184)/0.0007 + math.log10(2))
 def u13(m32, Vol, seq_power, m_t, m_h, alpha_s_in):
     lam = 9.5 + 0.7*(m_h - 125.15) - 1.0*(m_t - 173.34) + 0.3*(alpha_s_in - 0.1184)/0.0007 + math.log10(2)
     MS = m32*Vol**(-seq_power); z = (math.log10(MS) - lam)/0.7
@@ -306,7 +310,7 @@ def u28(M_PS, H_INF, T_rh, Vol, d_a4_aL):
     inflated = (r > 3 and T_rh < M_PS)
     lm = L['IN'] if (inflated or Om < 1e-3) else (L['EDGE'] if (r > 1 and T_rh < M_PS) or Om < 0.12 else L['OUT'])
     return dict(M_PS_over_H=r, c_A_needed=d_a4_aL/0.866, Omega_monopole=Om,
-                light_PS_scale=L['IN'] if 2e6 < M_PS < Ms else L['OUT'], light_monopoles=lm)
+                light_PS_scale=L['IN'] if _M_LQ_KL < M_PS < Ms else L['OUT'], light_monopoles=lm)   # C237: the same leptoquark reach as U32 (was 2e6 here, 1.9e6 there)
 def u30(lib_pairs_screened, lib_pairs_closed, lib_stage4_survivors):
     """C79 fold library (geometry axis): does any screened (fold, O7) carry PS U(4) x Sp(1)_L x Sp(1)_R -> SM with D7 tadpole, Higgs, 3 families?
     OUT only when every screened pair has a verdict and none survives; EDGE while pairs are open."""
@@ -330,7 +334,7 @@ def u32(M_PS, thread_static, Omega_mono_in, ps_first_order):
     alpha drift (Yb+ clocks) and equivalence principle (MICROSCOPE): a static thread predicts 0; monopole flux (MACRO) from the Kibble relic;
     GW from the PS transition: peak f ~ 1.65e-5 Hz (T/100 GeV)(beta/H)/100, PTA band only if T ~ MeV-GeV."""
     R = __import__('regcache').load()
-    br = R['KL_mue_90'][0]*(1.9e6/M_PS)**4
+    br = R['KL_mue_90'][0]*(_M_LQ_KL/M_PS)**4
     z_alpha = (0.0 - R['alpha_dot_over_alpha'][0])/R['alpha_dot_over_alpha'][1] if thread_static >= 0.5 else float('nan')
     z_ep = (0.0 - R['EP_eta_microscope'][0])/R['EP_eta_microscope'][1] if thread_static >= 0.5 else float('nan')
     v = 1e-3; flux = Omega_mono_in*1.05e-5/(4*math.pi*M_PS*20/1.0)*3e10*v/(4*math.pi) if Omega_mono_in > 0 else 0.0   # n = rho/m, flux = n v c/4pi (rough)
@@ -415,7 +419,7 @@ def u38(m32, Vol, visible_local, soft_corr_sign, tanb_in, seq_power=1.0, knob_EW
     Qx = Ms*math.exp(-x) if m0sq > 0 else Ms
     if knob_EWSB: Qx *= knob_EWSB   # C162 knob: RG input not on the wheel
     return dict(M_half=M12, m0_sq=m0sq, m_stop=mst, Q_cross=Qx, log10_MS_soft=math.log10(mst) if mst > 0 else -99.0,
-                light_soft_scale=L['IN'] if mst <= 10**10.36 else (L['EDGE'] if mst <= 1e11 else L['OUT']),
+                light_soft_scale=L['IN'] if mst <= _stab_bound() else (L['EDGE'] if mst <= 1e11 else L['OUT']),
                 light_no_tachyon=L['IN'] if soft_corr_sign >= 0 or 4.5*M12**2 + m0sq > 0 else L['OUT'],
                 Q_cross_over_soft=Qx/mst if mst > 0 else 0.0,
                 **({'light_radiative_EWSB': L['IN'] if Qx < 1e4 else L['EDGE']} if mst <= 1e5 else {}))   # C202 (C107 D1): with high-scale soft masses EWSB is a tuning of the Higgs mass matrix at M_soft, not a TeV crossing - no light
@@ -429,10 +433,10 @@ def u39(Vol, visible_p, r_infl, KL_bound, H_INF, m32=0.0):
     if r_infl <= 0: H = H_INF; r_infl = 2*H**2/(math.pi**2*As*2.435e18**2)   # C110: one inflation-scale thread (board H_INF) unless a branch sets r
     else: eps = r_infl/16; V0 = 24*math.pi**2*eps*As; H = math.sqrt(V0/3)*2.435e18
     m32_kl = H if KL_bound >= 0.5 else 0.0; Mh = m32_kl/Vol**visible_p; mst = 2.1*Mh   # C206: renamed (it shadowed the m32 input)
-    Hmax = 1.1e10*Vol**visible_p; rmax = r_infl*(Hmax/H)**2 if H > 0 else 0.0
+    Hmax = _stab_bound()/2.1*Vol**visible_p; rmax = r_infl*(Hmax/H)**2 if H > 0 else 0.0
     R = __import__('regcache').load(); r95 = R['r_95'][0]
     return dict(H_inf=H, r_used=r_infl, m32_min=m32_kl, m_stop_min=mst, r_max_for_Higgs=rmax,
-                light_susy_inflation=L['IN'] if mst <= 2.3e10 else (L['EDGE'] if rmax > 1e-6 else L['OUT']),
+                light_susy_inflation=L['IN'] if mst <= _stab_bound() else (L['EDGE'] if rmax > 1e-6 else L['OUT']),
                 light_r_prediction=L['IN'] if rmax <= r95 else L['EDGE'], **_lvs_barrier(H, r_infl, m32))
 def _lvs_barrier(H, r, m32):   # C206 (0806.0809): the LVS barrier V ~ m32^3 M_P caps H_inf at m32^(3/2)/M_P^(1/2)
     if m32 <= 0: return dict(H_barrier=0.0, q_barrier=0.0, r_max_LVS=0.0, litebird_sees=0.0, light_lvs_barrier=L['IN'])
