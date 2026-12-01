@@ -1,0 +1,99 @@
+{
+ "label": "ANALOGY lens (organising only, never scored)",
+ "slits": {
+  "past": {
+   "why": "fixed in the first second and carried ever since (sustain pedal)",
+   "knobs": [
+    "kappa",
+    "q_up",
+    "q_down",
+    "ckm13",
+    "ckm23",
+    "ckmd",
+    "pmns12",
+    "pmns13",
+    "pmns23",
+    "nuCP",
+    "MN2",
+    "MN3",
+    "tauY",
+    "zGM",
+    "zD",
+    "Li7",
+    "btau",
+    "beta",
+    "B",
+    "W0flux"
+   ]
+  },
+  "present": {
+   "why": "what acts today (sostenuto)",
+   "knobs": [
+    "S8",
+    "OmegaL"
+   ]
+  },
+  "future": {
+   "why": "what steers the fate (soft pedal)",
+   "knobs": [
+    "w0",
+    "wa"
+   ]
+  }
+ },
+ "weave": {
+  "threads_through_centre": {
+   "kappa": {
+    "W0": -0.341,
+    "g_s": 8.2,
+    "p": -7.55
+   },
+   "q_up": {
+    "W0": 0.011,
+    "g_s": 0.399,
+    "p": 0.0
+   },
+   "q_down": {
+    "W0": -0.01,
+    "g_s": 0.431,
+    "p": 0.0
+   },
+   "ckmd": {
+    "W0": -0.646,
+    "g_s": 5.72,
+    "p": 0.069
+   },
+   "MN2": {
+    "W0": -0.642,
+    "g_s": 4.46,
+    "p": 0.387
+   },
+   "MN3": {
+    "W0": -0.203,
+    "g_s": 4.583,
+    "p": 0.061
+   },
+   "zGM": {
+    "W0": 0.65,
+    "g_s": -10.023,
+    "p": 0.004
+   },
+   "Li7": {
+    "W0": 0.001,
+    "g_s": -1.459,
+    "p": 0.0
+   },
+   "S8": {
+    "W0": 0.0,
+    "g_s": -0.092,
+    "p": -0.0
+   }
+  },
+  "shared_dials": [
+   "W0",
+   "g_s",
+   "p"
+  ],
+  "reading": "the past threads that move with the centre dials (mostly g_s, i.e. the volume) are tied to the same knot as the present and future: one centre, three times. The future threads (w0, wa) do not yet pass through the centre - the open end of the weave."
+ }
+}

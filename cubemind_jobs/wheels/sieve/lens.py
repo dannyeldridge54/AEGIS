@@ -81,6 +81,7 @@ READOUTS = {   # FACT / ANALOGY lenses that read existing outputs (no score)
     'L8_mirror': dict(label='FACT', source='dissection P1', reads='DISSECT P1_pairs', words='visible and dark side by side; scored through mirror_ratios here'),
     'L9_vitruvian': dict(label='ANALOGY', source='Danny 09:58', reads='-', words='circle (navel) and square (groin): one figure, two centres, like the visible/dark pair; body fractions 1/7, 1/10'),
     'L10_lore': dict(label='ANALOGY', source='AEGIS lenses page', reads='-', words='sky-lore and number traditions; organising only'),
+    'L12_three_slits': dict(label='ANALOGY', source='Danny 15:57-16:02', reads='C332_three_slits.json', words='every knob through past, present, future; past threads woven to the centre (g_s/volume); the future threads (w0, wa) are the open end'),
     'L11_prize': dict(label='FACT', source='PRIZE_SUITE.md', reads='sieve.lenses.PRIZE', words='the seven Millennium lenses (numerical evidence, not proofs)'),
 }
 
