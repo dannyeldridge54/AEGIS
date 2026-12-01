@@ -3312,3 +3312,4 @@ Each bond was scanned with everything else held at the record. The window is whe
 - The locked direction (vacuum → dark matter) only makes the fit worse.
 - The reverse (dark matter → vacuum, ξ = −0.11) moves the result from (−0.55, −1.26) to (−0.66, −0.51). That is closer to the data (−0.79, −0.79) but still outside the box.
 - A constant-rate exchange cannot replace w0 and wa. The knobs stay.
+- C312 follow-up (checked without a run): an exchange whose rate follows how ionised the dark side is still cannot vary at late times. The board keeps the dark ions at X_D = 0.989 (residual ionisation of the dark wall) through the whole dark-energy era, so the rate is flat there and the case reduces to C312's constant rate: a MISS. No new knob was added.
