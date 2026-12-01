@@ -90,12 +90,10 @@
   {
    "lens": "U39:r_prediction",
    "light": "EDGE",
-   "contained_by": [
-    "p"
-   ],
+   "contained_by": [],
    "via_knob": [],
    "kind": "derivation - inflation tensor ratio from the string inflaton; blow-up branch gives r ~1e-12 (LiteBIRD-invisible) (C206/C227)",
-   "status": "contained"
+   "status": "UNCONTAINED"
   },
   {
    "lens": "U40:nu_inverse",
@@ -256,16 +254,13 @@
   {
    "lens": "U48:extra_radiation",
    "light": "OUT",
-   "contained_by": [
-    "knob_branch",
-    "knob_zGM"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_zGM",
     "knob_branch"
    ],
    "kind": "derivation - z (G63)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U48:lensing_S8_DES",
@@ -324,14 +319,12 @@
   {
    "lens": "U53:sin2w",
    "light": "OUT",
-   "contained_by": [
-    "W0"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_tauY"
    ],
    "kind": "derivation - tau_Y on the host (G33)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U56:alpha_MZ",
@@ -346,13 +339,16 @@
   {
    "lens": "U57:cores",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "dark_mismatch",
+    "g_s"
+   ],
    "via_knob": [
     "dark_mismatch",
     "knob_mgD"
    ],
    "kind": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U57:cores_ions",
@@ -488,7 +484,7 @@
    "status": "open",
    "window": [
     1e-06,
-    0.0037013433611549126
+    1.0
    ],
    "goalpost": "G27"
   },
@@ -663,7 +659,7 @@
   "knob_S8": {
    "status": "open",
    "window": [
-    0.02305336986068553,
+    0.022893172468800394,
     0.031032844394261516
    ],
    "goalpost": "G22"
@@ -761,7 +757,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    1.2341151826185707e-20,
+    2.472114915942083e-15,
     0.1
    ],
    "goalpost": "G65"
@@ -1015,10 +1011,23 @@
   }
  ],
  "registry_unread": [],
- "registry_stale": [],
+ "registry_stale": [
+  [
+   "A_s",
+   "2018-07"
+  ],
+  [
+   "fibre_Ne_benchmark",
+   "2008-08"
+  ],
+  [
+   "fibre_ns_benchmark",
+   "2008-08"
+  ]
+ ],
  "counts": {
   "walls": 42,
-  "uncontained": 8,
+  "uncontained": 9,
   "containers": {
    "open": 37
   },
@@ -1026,6 +1035,6 @@
   "targets": 3,
   "goalposts_open": 29,
   "registry_unread": 0,
-  "registry_stale": 0
+  "registry_stale": 3
  }
 }

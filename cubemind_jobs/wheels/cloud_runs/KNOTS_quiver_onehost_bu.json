@@ -158,86 +158,26 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.5281442052356062,
-   20.449743201487117
+   0.1,
+   300
   ],
-  "ties": [
-   "U4:alpha_s",
-   "U4:dNeff",
-   "U53:a2_a3_meet",
-   "U53:sin2w"
-  ],
+  "ties": [],
   "role": "?",
   "what": "chosen/assumed dial W0: the band the whole field allows",
-  "pinned": true
- },
- "dial_p": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   0.5,
-   2.0
-  ],
-  "ties": [],
-  "role": "?",
-  "what": "chosen/assumed dial p: the band the whole field allows",
-  "pinned": false
- },
- "dial_dark_mismatch": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   1e-14,
-   1.0
-  ],
-  "ties": [],
-  "role": "assumption",
-  "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",
-  "pinned": false
- },
- "dial_lamHD": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   1e-09,
-   0.0005685861367856183
-  ],
-  "ties": [
-   "U53:hypercharge_D7",
-   "U64:portal_higgs"
-  ],
-  "role": "master",
-  "what": "chosen/assumed dial lamHD: the band the whole field allows",
-  "pinned": false
- },
- "dial_theta2_D": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   1e-25,
-   3.977687911589291e-20
-  ],
-  "ties": [
-   "U48:lace_neutrino",
-   "U4:alpha_s",
-   "U4:dNeff"
-  ],
-  "role": "master",
-  "what": "chosen/assumed dial theta2_D: the band the whole field allows",
   "pinned": false
  },
  "dial_g_s": {
   "kind": "compass",
   "target": null,
   "band": [
-   0.1621711526438594,
-   0.20500614332035186
+   0.11956823190675551,
+   0.12218651404697256
   ],
   "ties": [
-   "U45:small_cycle_control",
-   "U4:alpha_s",
-   "U4:dNeff",
-   "U53:hypercharge_D7"
+   "U13:stability",
+   "U38:soft_scale",
+   "U39:r_prediction",
+   "U57:cores_ions"
   ],
   "role": "?",
   "what": "chosen/assumed dial g_s: the band the whole field allows",
@@ -257,6 +197,61 @@
   ],
   "role": "master",
   "what": "chosen/assumed dial thread_amp: the band the whole field allows",
+  "pinned": false
+ },
+ "dial_dark_mismatch": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   3.030209525765562e-05,
+   0.00042071645359187545
+  ],
+  "ties": [
+   "U56:alpha_MZ",
+   "U57:cores_ions"
+  ],
+  "role": "assumption",
+  "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",
+  "pinned": true
+ },
+ "dial_lamHD": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1e-09,
+   0.00015480834031248318
+  ],
+  "ties": [
+   "U64:portal_higgs"
+  ],
+  "role": "master",
+  "what": "chosen/assumed dial lamHD: the band the whole field allows",
+  "pinned": false
+ },
+ "dial_theta2_D": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1e-25,
+   3.977687911589291e-20
+  ],
+  "ties": [
+   "U48:lace_neutrino"
+  ],
+  "role": "master",
+  "what": "chosen/assumed dial theta2_D: the band the whole field allows",
+  "pinned": false
+ },
+ "dial_p": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   0.5,
+   2.0
+  ],
+  "ties": [],
+  "role": "?",
+  "what": "chosen/assumed dial p: the band the whole field allows",
   "pinned": false
  }
 }

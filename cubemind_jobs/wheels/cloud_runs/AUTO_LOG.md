@@ -852,3 +852,21 @@ NameError: name 'w0' is not defined. Did you mean: 'W0'?
 - quiver_onehost: 80/125 gates closed; containers not solid both ways: none
 - quiver_onehost_bu: 65/126 gates closed; containers not solid both ways: ['knob_nuCP']
 - TEETH FAIL (verdicts held until fixed): quiver_onehost_bu T2 wiring    FAIL  unwired dials []; loose data/strings ['infl_Nstar_converged']
+
+## AUTO turn 2026-12-01 06:59
+- quiver_mirror: 77/134 gates closed; containers not solid both ways: none
+- quiver_onehost gate U38:soft_scale: CLOSED -> OPEN
+- quiver_onehost gate U39:susy_inflation: CLOSED -> OPEN
+- quiver_onehost gate U39:r_prediction: CLOSED -> OPEN
+- quiver_onehost gate U43:muon_mu_e_gamma: CLOSED -> OPEN
+- quiver_onehost gate U43:electron_EDM: CLOSED -> OPEN
+- quiver_onehost gate U43:neutron_EDM: CLOSED -> OPEN
+- quiver_onehost gate U48:self_interaction: CLOSED -> OPEN
+- quiver_onehost gate U12h:higgs_tanb: CLOSED -> OPEN
+- quiver_onehost gate U13:stability: CLOSED -> OPEN
+- quiver_onehost gate U13w0:wino0: CLOSED -> OPEN
+- quiver_onehost gate U12t:ewsb: CLOSED -> OPEN
+- quiver_onehost gate U13w:wino: CLOSED -> OPEN
+- quiver_onehost: 68/125 gates closed; containers not solid both ways: none
+- quiver_onehost_bu: 65/126 gates closed; containers not solid both ways: ['knob_nuCP', 'dark_mismatch']
+- TEETH: all PASS

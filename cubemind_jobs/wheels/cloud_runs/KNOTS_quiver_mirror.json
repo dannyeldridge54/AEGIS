@@ -144,30 +144,16 @@
   "what": "effective CP phase of the L Hu1 Affleck-Dine field (>= this value gives eta_B)",
   "goalpost": "G24"
  },
- "dial_g_s": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   0.05,
-   0.18288049168013187
-  ],
-  "ties": [
-   "U45:LVS_closure"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial g_s: the band the whole field allows",
-  "pinned": false
- },
  "dial_W0": {
   "kind": "compass",
   "target": null,
   "band": [
    0.2114984605776203,
-   0.23977142102304055
+   0.22875130993724155
   ],
   "ties": [
    "U39:lvs_barrier",
-   "U45:LVS_closure"
+   "U40:nu_inverse"
   ],
   "role": "?",
   "what": "chosen/assumed dial W0: the band the whole field allows",
@@ -193,8 +179,8 @@
   "kind": "compass",
   "target": null,
   "band": [
-   1.3248066345019676,
-   1.450730995723511
+   1.3060566345019675,
+   1.4281039620665148
   ],
   "ties": [
    "U57:cores"
@@ -207,8 +193,8 @@
   "kind": "compass",
   "target": null,
   "band": [
-   8.311751520666746e-07,
-   6.032361434409338e-06
+   8.974199504162799e-07,
+   6.553675282340525e-06
   ],
   "ties": [
    "U57:cores"
@@ -222,7 +208,7 @@
   "target": null,
   "band": [
    1e-09,
-   5.974780359616117e-06
+   5.97035100784593e-06
   ],
   "ties": [
    "U64:portal_higgs"
@@ -243,6 +229,20 @@
   ],
   "role": "master",
   "what": "chosen/assumed dial theta2_D: the band the whole field allows",
+  "pinned": false
+ },
+ "dial_g_s": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   0.05,
+   0.18288049168013187
+  ],
+  "ties": [
+   "U45:LVS_closure"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial g_s: the band the whole field allows",
   "pinned": false
  }
 }

@@ -48,12 +48,16 @@
   {
    "lens": "U36:matter_asymmetry",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "W0",
+    "g_s",
+    "p"
+   ],
    "via_knob": [
     "knob_cpAD"
    ],
    "kind": "derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U39:lvs_barrier",
@@ -222,16 +226,13 @@
   {
    "lens": "U48:extra_radiation",
    "light": "OUT",
-   "contained_by": [
-    "knob_branch",
-    "knob_zGM"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_zGM",
     "knob_branch"
    ],
    "kind": "derivation - z (G63)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U48:lensing_S8_DES",
@@ -273,7 +274,6 @@
    "lens": "U53:hypercharge_D7",
    "light": "OUT",
    "contained_by": [
-    "W0",
     "g_s"
    ],
    "via_knob": [
@@ -295,14 +295,12 @@
   {
    "lens": "U56:alpha_MZ",
    "light": "OUT",
-   "contained_by": [
-    "knob_wa"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_tauY"
    ],
    "kind": "derivation - tau_Y on the host (G33)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U57:cores",
@@ -318,13 +316,17 @@
   {
    "lens": "U57:cores_ions",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "W0",
+    "g_s",
+    "p"
+   ],
    "via_knob": [
     "dark_mismatch",
     "knob_mgD"
    ],
    "kind": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U57:plasma",
@@ -365,13 +367,15 @@
   {
    "lens": "U60:moduli_axionDR",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_zGM"
+   ],
    "via_knob": [
     "knob_zGM",
     "knob_zD"
    ],
    "kind": "derivation - Giudice-Masiero z and the dark coupling (G63/G27)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U60:moduli_split",
@@ -447,15 +451,15 @@
    "status": "open",
    "window": [
     1e-06,
-    0.0038273271165877596
+    1.0
    ],
    "goalpost": "G27"
   },
   "knob_MN3": {
    "status": "open",
    "window": [
-    92220184793.32741,
-    1717076235208518.2
+    10000000000.0,
+    1e+17
    ],
    "goalpost": "G49"
   },
@@ -699,7 +703,7 @@
   "knob_zGM": {
    "status": "open",
    "window": [
-    4.112158333685106,
+    4.0835830302021,
     10.0
    ],
    "goalpost": "G63"
@@ -723,7 +727,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    8.966403876269862e-20,
+    2.3783187263504157e-17,
     0.1
    ],
    "goalpost": "G65"
@@ -969,7 +973,20 @@
   }
  ],
  "registry_unread": [],
- "registry_stale": [],
+ "registry_stale": [
+  [
+   "A_s",
+   "2018-07"
+  ],
+  [
+   "fibre_Ne_benchmark",
+   "2008-08"
+  ],
+  [
+   "fibre_ns_benchmark",
+   "2008-08"
+  ]
+ ],
  "counts": {
   "walls": 37,
   "uncontained": 4,
@@ -981,6 +998,6 @@
   "targets": 3,
   "goalposts_open": 28,
   "registry_unread": 0,
-  "registry_stale": 0
+  "registry_stale": 3
  }
 }

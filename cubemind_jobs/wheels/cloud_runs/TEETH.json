@@ -89,8 +89,8 @@
    "detail": "27/27 PASS "
   },
   "T2 wiring": {
-   "PASS": false,
-   "detail": "unwired dials []; loose data/strings ['infl_Nstar_converged']"
+   "PASS": true,
+   "detail": "unwired dials []; loose data/strings []"
   },
   "T3 rules": {
    "PASS": true,

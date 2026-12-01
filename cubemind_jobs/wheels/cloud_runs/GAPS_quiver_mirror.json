@@ -89,8 +89,7 @@
    "lens": "U40:nu_inverse",
    "light": "EDGE",
    "contained_by": [
-    "W0",
-    "knob_wa"
+    "W0"
    ],
    "via_knob": [
     "knob_MN3",
@@ -248,7 +247,7 @@
    "lens": "U45:LVS_closure",
    "light": "EDGE",
    "contained_by": [
-    "knob_wa"
+    "g_s"
    ],
    "via_knob": [],
    "kind": "unclassified",
@@ -382,17 +381,6 @@
   {
    "lens": "U57:cores",
    "light": "OUT",
-   "contained_by": [],
-   "via_knob": [
-    "dark_mismatch",
-    "knob_mgD"
-   ],
-   "kind": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
-   "status": "held by a knob"
-  },
-  {
-   "lens": "U57:cores_ions",
-   "light": "OUT",
    "contained_by": [
     "dark_mismatch",
     "p"
@@ -403,6 +391,17 @@
    ],
    "kind": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
    "status": "contained"
+  },
+  {
+   "lens": "U57:cores_ions",
+   "light": "OUT",
+   "contained_by": [],
+   "via_knob": [
+    "dark_mismatch",
+    "knob_mgD"
+   ],
+   "kind": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
+   "status": "held by a knob"
   },
   {
    "lens": "U57:plasma",
@@ -433,10 +432,12 @@
   {
    "lens": "U59:coupled",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_wa"
+   ],
    "via_knob": [],
    "kind": "unclassified",
-   "status": "UNCONTAINED"
+   "status": "contained"
   },
   {
    "lens": "U60:moduli_axionDR",
@@ -490,15 +491,13 @@
   {
    "lens": "U62:desi_dark_energy",
    "light": "OUT",
-   "contained_by": [
-    "knob_w0"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_w0",
     "knob_zGM"
    ],
    "kind": "dial - evolving dark energy or the axion radiation z (C183/C186)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U63:scalar_axion",
@@ -540,8 +539,8 @@
   "knob_MN3": {
    "status": "open",
    "window": [
-    10000000000.0,
-    1e+17
+    3708785499635.8315,
+    16310353693325.5
    ],
    "goalpost": "G49"
   },
@@ -751,15 +750,15 @@
    "status": "open",
    "window": [
     0.001,
-    0.05550722832088407
+    0.15798477206917783
    ],
    "goalpost": "G61"
   },
   "knob_w0": {
    "status": "open",
    "window": [
-    -0.8416666666666668,
-    -0.7333333333333334
+    -0.8579166666666668,
+    -0.7170833333333334
    ],
    "goalpost": "G62"
   },
@@ -806,7 +805,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    5.430522888375539e-17,
+    2.863765185361739e-13,
     0.1
    ],
    "goalpost": "G65"
@@ -1037,10 +1036,23 @@
   }
  ],
  "registry_unread": [],
- "registry_stale": [],
+ "registry_stale": [
+  [
+   "A_s",
+   "2018-07"
+  ],
+  [
+   "fibre_Ne_benchmark",
+   "2008-08"
+  ],
+  [
+   "fibre_ns_benchmark",
+   "2008-08"
+  ]
+ ],
  "counts": {
   "walls": 48,
-  "uncontained": 16,
+  "uncontained": 15,
   "containers": {
    "n/a": 2,
    "open": 34,
@@ -1050,6 +1062,6 @@
   "targets": 3,
   "goalposts_open": 26,
   "registry_unread": 0,
-  "registry_stale": 0
+  "registry_stale": 3
  }
 }

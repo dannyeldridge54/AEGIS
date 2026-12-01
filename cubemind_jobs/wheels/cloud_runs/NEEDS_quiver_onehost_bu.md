@@ -7,7 +7,7 @@
 
 ## Containers (fit windows a derivation must land in): {'open': 37}
 - knob_tauY: window (1.0, 10000.0) -> derive tauY_derived (G33)
-- knob_branch: window (1e-06, 0.003701) -> derive branch_derived (G27)
+- knob_branch: window (1e-06, 1.0) -> derive branch_derived (G27)
 - knob_MN3: window (10000000000.0, 1e+17) -> derive MN3_derived (G49)
 - knob_cpAD: window (0.001, 1.0) -> derive cpAD_derived (G24)
 - knob_eps_up: window (0.0001, 1.0) -> derive eps_up_derived (G48)
@@ -29,7 +29,7 @@
 - knob_n_dark: window (0.001926, 0.01407) -> derive n_dark_derived (G57)
 - knob_Li7: window (2.408, 5.547) -> derive Li7_derived (G58)
 - knob_OmegaL: window (0.6722, 0.6972) -> derive OmegaL_derived (G45)
-- knob_S8: window (0.02305, 0.03103) -> derive S8_derived (G22)
+- knob_S8: window (0.02289, 0.03103) -> derive S8_derived (G22)
 - knob_beta: window (0.01, 1.0) -> derive beta_derived (G59)
 - knob_W0flux: window None -> derive W0flux_derived (G26)
 - knob_NO3: window None -> derive NO3_derived (G60)
@@ -42,12 +42,12 @@
 - knob_zGM: window (4.099, 10.0) -> derive zGM_derived (G63)
 - knob_zD: window (0.001, 0.08146) -> derive zD_derived (G27)
 - knob_B: window (7.116e-16, 9.935e-10) -> derive B_derived (G64)
-- knob_mgD: window (1.234e-20, 0.1) -> derive mgD_derived (G65)
+- knob_mgD: window (2.472e-15, 0.1) -> derive mgD_derived (G65)
 
 ## Breath
 - not solid both ways (two homes or leaning): ['knob_nuCP']
-- couplings between rings (joint breath): ['g_s', 'thread_amp', 'W0', 'knob_branch', 'p', 'knob_mgD']
+- couplings between rings (joint breath): ['knob_zGM', 'dark_mismatch', 'knob_tauY', 'lamHD', 'knob_mgD', 'knob_M1']
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 263, 'closed': 11}
-## Teething: all PASS
+## Gap map: {'open': 267, 'closed': 11}
+## Teething: {'T2 wiring': "unwired dials []; loose data/strings ['infl_Nstar_converged']"}

@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 06:53",
+ "t": "2026-12-01 06:59",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -645,15 +645,6 @@
    "source": "B target",
    "kind": "fit",
    "closes": "source the target value",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "thread infl_Nstar_converged: no lens reads it": {
-   "source": "C string",
-   "kind": "wiring",
-   "closes": "add the lens that uses it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2381,7 +2372,7 @@
   "[container] knob_M1": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive M1_derived into [10000000.0, 100000000000000.0] (open)",
+   "closes": "derive M1_derived into [1006768659.2927225, 1383605219813.5325] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2426,7 +2417,7 @@
   "[container] knob_zGM": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive zGM_derived into [4.098725745347756, 10.0] (open)",
+   "closes": "derive zGM_derived into [4.425240193294389, 10.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2453,10 +2444,19 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [2.472114915942083e-15, 0.1] (open)",
+   "closes": "derive mgD_derived into [2.7596844501059503e-13, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "thread infl_Nstar_converged: no lens reads it": {
+   "source": "C string",
+   "kind": "wiring",
+   "closes": "add the lens that uses it",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 06:59",
    "prepared": []
   },
   "U53:a2_a3_meet is EDGE": {
