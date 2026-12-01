@@ -15,7 +15,11 @@ def model(h, om, ob, w0, wa, onu=0.00064, dN=0.0):
     def E(z):
         a = 1/(1 + z); x = Om*(1 + z)**3 + Or*(1 + z)**4 + Ol*a**(-3*(1 + w0 + wa))*math.exp(-3*wa*(1 - a))
         return math.sqrt(x) if x > 1e-12 else 1e-6   # C189: an unphysical corner (H^2 <= 0) gets a huge chi2 instead of a crash
-    DH = lambda z: C/(100*h)/E(z); DM = lambda z: quad(lambda x: C/(100*h)/E(x), 0, z, limit=200)[0]
+    def DM(z):
+        import warnings
+        with warnings.catch_warnings():   # C189: at unphysical corners (H^2 <= 0 guard) quad warns; chi2 is huge there anyway
+            warnings.simplefilter('ignore'); return quad(lambda x: C/(100*h)/E(x), 0, z, limit=200)[0]
+    DH = lambda z: C/(100*h)/E(z)
     rd = 55.154*math.exp(-72.3*(onu + 0.0006)**2)/((om - onu)**0.25351*ob**0.12807)
     if dN:
         import boltz as B_; rd *= B_.rd_ratio(dN, ob, om - ob - onu)   # C184: CAMB-calibrated ruler shrink

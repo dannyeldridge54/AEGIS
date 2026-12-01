@@ -1856,3 +1856,10 @@ Gaps that were not on any list:
     - **knob_zGM 4.1–10** (walled by U48 extra radiation and U60 axion DR)
     - **knob_zD ≤ 0.082** (U60 split)
   - The one-host metronome has not rerun yet (the slow stage reruns when its files change).
+- Bug-fix pass (Danny 21:08 "run bug fixes"), found by running every bookkeeping step directly and reading its warnings:
+  - (1) **darkmirror Saha start divided 0/0 and x/0 at large x.** It is now computed in logs, with both limits.
+  - (2) **ξ was rounded to 3 decimals before the recombination solve**, so a small reheating split (knob_branch ≲ 1e-3) became ξ = 0 → division by zero. It is now 3 significant figures, with ξ ≥ 1e-6 guarded. The ionization table was rebuilt (control error 3e-4).
+  - (3) **sound.py quad warnings at the unphysical (H² ≤ 0) corners** are silenced inside DM; χ² is huge there by the guard.
+  - (4) **Semaphore leak on reload:** the pool is now closed, terminated, joined, dropped and garbage-collected before execv.
+  - Earlier tonight (logged above): vocab races (×2), the gaps.py shadowing, U58/U59 refitting at 625 points, the ruler-table key, the H² ≤ 0 crash, zombie children, new knobs never breathing.
+  - Controls all pass.

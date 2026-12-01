@@ -126,6 +126,7 @@ from functools import lru_cache as _lru
 @_lru(maxsize=4096)
 def residual_ionization(d_e, d_a, d_p, xi, omega=0.120, C=1.0, gs=3.36):
     import math; from scipy.integrate import solve_ivp; import numpy as np
+    xi = max(float(xi), 1e-6)   # C189: a (near-)cold dark sector - guard xi = 0
     aD=d_a/137.035999; meD=d_e*0.51099895e-3; mpD=d_p*0.93827209
     mu=meD*mpD/(meD+mpD); B=0.5*aD**2*mu; mH=mpD+meD-B; T0=2.348e-13; rho=8.096e-47; Mpl=1.2209e19
     def parts(x):
@@ -135,9 +136,11 @@ def residual_ionization(d_e, d_a, d_p, xi, omega=0.120, C=1.0, gs=3.36):
         sv=0.448*64*math.pi/math.sqrt(27*math.pi)*aD**2/mu**2*math.sqrt(x)*math.log(x)
         lb=math.log(sv)+1.5*math.log(B*meD/(2*math.pi*x))-x; beta=math.exp(lb) if lb>-700 else 0.0
         return [C/(H*x)*((1-X)**2*beta - X**2*n*sv)/X]
-    def saha(x):
-        Td,H,n=parts(x); K=(mu*Td/(2*math.pi))**1.5*math.exp(-x)/n
-        return (-K+math.sqrt(K*K+4*K))/2 if K<1e8 else 1-1/K
+    def saha(x):   # C189: in logs (the plain form hit 0/0 and x/0 at large x)
+        Td,H,n=parts(x); lK=1.5*math.log(mu*Td/(2*math.pi))-x-math.log(n)
+        if lK > 18: return 1-math.exp(-lK)
+        if lK < -60: return math.exp(lK/2)
+        K=math.exp(lK); return (-K+math.sqrt(K*K+4*K))/2
     x0=next((x for x in np.arange(2,300,0.05) if saha(x)<0.99), 2.0)
     s=solve_ivp(rhs,(x0,5e4),[math.log(saha(x0))],method='Radau',rtol=1e-7,atol=1e-10)
     return min(1.0, math.exp(s.y[0][-1]))
@@ -161,7 +164,7 @@ def _xtab():
     lr = np.linspace(0, 9, 361); X = []
     for l in lr:
         r = 10**l; D = dilations(r); xi = dark_radiation(r, branching_max(r, 0.3))['xi_today']
-        X.append(residual_ionization(D['d_e'], D['d_a'], D['d_p'], round(xi, 3)))
+        X.append(residual_ionization(D['d_e'], D['d_a'], D['d_p'], float('%.3g' % xi)))
     _XTAB = (lr, np.log(np.array(X)))
     try: os.makedirs(os.path.dirname(fn), exist_ok=True); pickle.dump(_XTAB, open(fn + '.tmp', 'wb')); os.replace(fn + '.tmp', fn)
     except Exception: pass
@@ -172,13 +175,13 @@ def ionization_at(r, d_e, d_a, d_p):
     D = dilations(r)
     if 1 <= r <= 1e9 and all(abs(a/b - 1) < 1e-6 for a, b in ((d_e, D['d_e']), (d_a, D['d_a']), (d_p, D['d_p']))):
         lr, lX = _xtab(); return float(math.exp(np.interp(math.log10(r), lr, lX)))
-    xi = dark_radiation(r, branching_max(r, 0.3))['xi_today']; return residual_ionization(d_e, d_a, d_p, round(xi, 3))
+    xi = dark_radiation(r, branching_max(r, 0.3))['xi_today']; return residual_ionization(d_e, d_a, d_p, float('%.3g' % xi))   # C189: 3 significant figures (round(.,3) zeroed small xi)
 def ionization_table_control():   # table vs direct solve at off-grid points
     import numpy as np
     errs = []
     for r in (3.7e2, 4.6e4, 6.68e5, 4.89e7):
         D = dilations(r); xi = dark_radiation(r, branching_max(r, 0.3))['xi_today']
-        a = ionization_at(r, D['d_e'], D['d_a'], D['d_p']); b = residual_ionization.__wrapped__(D['d_e'], D['d_a'], D['d_p'], round(xi, 3)); errs.append(abs(a/b - 1))
+        a = ionization_at(r, D['d_e'], D['d_a'], D['d_p']); b = residual_ionization.__wrapped__(D['d_e'], D['d_a'], D['d_p'], float('%.3g' % xi)); errs.append(abs(a/b - 1))
     return dict(max_rel_err=max(errs), ok=max(errs) < 0.02)
 
 def plasma_wall_control():   # C182: the rule reproduces 2411.11958 at 1 TeV

@@ -86,7 +86,7 @@ def _reload():   # C181: close the worker pool before restarting, so no semaphor
     global POOL
     _reap()
     if POOL is not None:
-        try: POOL.terminate(); POOL.join()
+        try: POOL.close(); POOL.terminate(); POOL.join(); POOL = None; import gc; gc.collect()   # C189: drop the pool fully so its semaphores unregister
         except Exception: pass
     os.execv(sys.executable, [sys.executable] + sys.argv)
 def _winit():
