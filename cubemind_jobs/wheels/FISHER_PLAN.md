@@ -42,3 +42,53 @@ Get the real physics: a theory where the host geometry plus a few chord numbers 
 
 ## The honest limit
 No framework derives physics. This shows exactly which numbers the theory still has to supply (flat directions and the knob layer), and it tests each new formula in seconds.
+
+## Review rounds (08:04–08:10 CT; Danny: "keep going over it until you can't improve the design")
+
+**Round 1 (flaws in v5)**
+1. Classify every light into one of three kinds:
+   - data pull → χ²;
+   - one-sided bound → smooth penalty;
+   - theory-consistency condition → a hard constraint, never χ².
+2. The residual's identity is the registry key, not the light, so nothing is double counted (the dedupe groups).
+3. Use data covariances where we have them (CMB, BAO, SN). At minimum, group correlated data.
+4. Non-smooth units: the two-step check flags their Jacobian columns, which fall back to the scans.
+5. Discrete choices (host, χ, inflation branch, fermion model) are model choices, compared by evidence.
+6. Near a wall the fit is non-Gaussian: use profile likelihoods along the stiff directions, not F⁻¹.
+7. Knob priors are preregistered with sources.
+8. Report evidence alongside AIC/BIC and the ledger count.
+9. Automatic structural changes write deviation entries.
+
+**Round 2**
+10. **Leave-one-sector-out validation**: fit everything except sector S, then predict S. This is the real-physics score, reported beside the Schur centre.
+11. Every unit carries its source paper and equation, and the adversarial referee rotates through the units on a schedule. Today's worst errors were wrong formulas: the M_s convention, the U10 branching, cores scored twice.
+12. Theory O(1) factors become nuisance parameters, and an "unsettled" verdict is made explicit.
+
+**Round 3**
+13. **Geometry engine, moved to the top of the build order.** The host CY's Hodge numbers split by the involution, its divisor and cycle volumes at the island Kähler point, the O-plane loci, and the Kähler-metric pieces. Each number turns a geometry stand-in knob into a prediction, checked against the window the pinch already measured.
+
+**Round 4**
+Remaining ideas were marginal: a full sampler, GPU, emulators.
+
+**Round 5 (after the pinch run reached its fixed point with no improvement)**
+14. **Knob taxonomy**:
+    - geometry stand-in (knob_NO3, τ_Y, q): to be computed, never fitted;
+    - theory nuisance;
+    - phenomenological fit;
+    - dead.
+
+    The pinch sort now calls O3 poles "knob-fixable" only because a stand-in moves it. That is wrong: it belongs on the needs-geometry list.
+15. The solid-lock signature now includes the string centre (done, C276).
+16. Dead detection needs the box-end census AND the local Jacobian slope to agree, so a knob that matters only mid-range is not missed.
+17. Every automatic loop gets a time box and a no-progress exit.
+18. Machine lock (done, C277).
+
+## Build order (revised)
+1. Geometry engine: exact h21±, the O3 count (Lefschetz + direct), cycle volumes at the island.
+2. Margin rewriter + light kinds + residuals by registry key.
+3. Jacobian + Fisher + toy control.
+4. LM fit + profile likelihoods + Schur centre.
+5. Leave-one-sector-out validation.
+6. Priors, nuisances, evidence, forecasts.
+7. Knob taxonomy in the pinch, ledger and sort.
+8. Cache + wiring + stop rules.
