@@ -1,6 +1,6 @@
 {
  "version": "2",
- "generated": "2026-12-01 09:24",
+ "generated": "2026-12-01 09:28",
  "code_sig": "4b265010a74a30fa",
  "candidates": {
   "quiver_onehost_lbu": {
@@ -3735,7 +3735,7 @@
      "score": 12
     },
     "kept": false,
-    "seconds": 2.7,
+    "seconds": 3.3,
     "evals": 183
    },
    "ledger": {
@@ -9299,7 +9299,7 @@
      "score": 60
     },
     "kept": false,
-    "seconds": 2.8,
+    "seconds": 3.0,
     "evals": 187
    },
    "ledger": {
@@ -14942,7 +14942,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 3.3,
+    "seconds": 2.6,
     "evals": 179
    },
    "ledger": {
@@ -20504,7 +20504,7 @@
      "score": 148
     },
     "kept": false,
-    "seconds": 2.3,
+    "seconds": 2.0,
     "evals": 175
    },
    "ledger": {
