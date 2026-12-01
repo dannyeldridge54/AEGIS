@@ -3237,3 +3237,16 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
 - A job killed mid-run kept its old output and its key, so it was treated as current and never rerun.
 - validate() now clears the key, and kick() treats an output as current only if this key's run wrote it.
 - T12 now checks killed_reruns.
+
+## C308: the three bonds reverse-engineered from the observables (measurement, 2026-12-01)
+Each bond was scanned with everything else held at the record. The window is where every light keeps its record state, on a grid of one step per decade.
+
+| Bond | Allowed | Record | Lights that set the ceiling |
+|---|---|---|---|
+| Higgs bond λ_HD | ≤ 1e-4 | 3.1e-7 | U48 Higgs lace, U64 Higgs portal |
+| Light bond ε | ≤ 1e-11 | 1e-12 | U68 direct detection, U48 photon lace |
+| Neutrino bond θ² | ≤ 1e-20 | 6.3e-23 | U48 neutrino lace |
+
+- No observable sets a lower limit on any bond.
+- The joint λ_HD × ε grid is a box, not a diagonal: the data constrain each bond on its own and do not tie them together.
+- The ties between the sides come from the theory, as "mixing = bond / mass gap" (for example θ_h = λ_HD v v_D/(m_hD² − m_h²)). The data do not show them.
