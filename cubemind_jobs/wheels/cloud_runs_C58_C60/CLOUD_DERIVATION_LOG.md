@@ -3067,3 +3067,24 @@ Danny 09:50: connect the open gaps through the matter-generation scaling, seen a
 **Reading.** The unfolding from the point generates the scales but not the family hierarchy. That needs the lock at the point, the explicit dP3 quiver Yukawas (intersection and flux numbers). That is the next G48 step, under its own lock.
 
 Result file: field_tests/rules/PREREG_C290_FLAVOUR_LADDER_RESULT.md.
+
+## C291 — the senses layer: one rung under all five senses (exploratory read-out, no lights; 2026-12-01)
+Danny 09:56: root the UFE in the senses, and through the seven colour bands (chakras, sins), and look for the clues that balance. Builds on the C187/C188 sense lenses in senses.py; the code is senses_rung.py, the output SENSES_RUNG.md.
+
+**Factual layer.**
+- **One rung.** All five senses read one energy rung, the atom's Ry = α²m_e/2 = 13.6 eV:
+  - sight: 0.12–0.24 Ry;
+  - touch: body heat = Ry/509, contact length = the Bohr radius;
+  - smell and taste: bond and docking energies, Ry/3 down to about Ry/100;
+  - hearing: air sound at 342 m/s, from kT and 29 m_p; the eardrum threshold is about a fifth of a Bohr radius.
+- **Dark copy of the rung.** At the state of record (d_e, d_α) the dark rung is 9.24 MeV, 6.8e5× ours. The dark "visible" band would be 1.1–2.2 MeV gamma rays.
+- **Clues** (facts, not claims):
+  - the eye sees almost exactly one octave (factor 1.97);
+  - the visible window sits between bond-breaking (UV, above about 3.3 eV) and heat or water noise (below about 1.6 eV);
+  - nuclear order: β^(1/4) = 0.15 for us vs 0.49 for the dark side [literature criterion, estimate]. So the dark side has atoms but probably no rigid chemistry: the visible side carries the chemistry and the senses, the dark side the mass.
+- **Root.** α is derived through unification; m_e is still a flavour knob. The senses rest on the open flavour lock (G48), which agrees with C188 TASTE, where the flavour charges came out as the most delicate ingredient.
+
+**Lens layer** (organising only, never scored):
+- The seven colour names are Newton's choice (he matched the seven notes of a scale).
+- The chakra column is the common modern rainbow mapping.
+- There is no standard pairing of the sins with the chakras, so that column is left for Danny.

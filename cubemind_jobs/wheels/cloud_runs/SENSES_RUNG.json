@@ -1,0 +1,209 @@
+{
+ "candidate": "quiver_onehost_lbu",
+ "Ry_eV": 13.60569313968945,
+ "dark_Ry_MeV": 9.243014425002572,
+ "dark_over_visible": 679349.0291236676,
+ "dilations": {
+  "d_e": 579634.4812326188,
+  "d_alpha": 1.0826033661744552,
+  "d_p": 5623.319594047795
+ },
+ "senses": [
+  {
+   "sense": "sight",
+   "reads": "photons that flip one electron state in retinal (cis-trans, about 2 eV)",
+   "rung": "1.65-3.26 eV = 0.12-0.24 Ry",
+   "dark": "1.12-2.22 MeV (gamma rays)"
+  },
+  {
+   "sense": "hearing",
+   "reads": "pressure waves in air",
+   "rung": "sound speed sqrt(gamma kT/m), m = 29 m_p: 342 m/s; the faintest sound moves the eardrum about 1e-11 m, a fifth of a Bohr radius",
+   "dark": "no dark gas of molecules to carry it (see order check)"
+  },
+  {
+   "sense": "touch",
+   "reads": "electron shells pushing back (Pauli + Coulomb) and heat",
+   "rung": "body heat kT = 0.0267 eV = Ry/509; contact length = Bohr radius 0.053 nm",
+   "dark": "dark Bohr radius 0.0843 fm"
+  },
+  {
+   "sense": "smell",
+   "reads": "molecules docking in receptors (shape + hydrogen bonds, 0.1-0.5 eV)",
+   "rung": "bond C-H 4.3 eV = Ry/3.2; docking 0.1-0.5 eV",
+   "dark": "needs rigid molecules (see order check)"
+  },
+  {
+   "sense": "taste",
+   "reads": "ions and molecules on receptor channels",
+   "rung": "same chemistry rung as smell (ion binding about 0.1-1 eV)",
+   "dark": "needs rigid molecules (see order check)"
+  }
+ ],
+ "bands": [
+  {
+   "colour": "red",
+   "nm": [
+    620,
+    750
+   ],
+   "eV": [
+    1.653,
+    2.0
+   ],
+   "in_Ry": [
+    0.122,
+    0.147
+   ],
+   "dark_MeV": [
+    1.123,
+    1.359
+   ],
+   "chakra_lens": "root"
+  },
+  {
+   "colour": "orange",
+   "nm": [
+    590,
+    620
+   ],
+   "eV": [
+    2.0,
+    2.101
+   ],
+   "in_Ry": [
+    0.147,
+    0.154
+   ],
+   "dark_MeV": [
+    1.359,
+    1.428
+   ],
+   "chakra_lens": "sacral"
+  },
+  {
+   "colour": "yellow",
+   "nm": [
+    570,
+    590
+   ],
+   "eV": [
+    2.101,
+    2.175
+   ],
+   "in_Ry": [
+    0.154,
+    0.16
+   ],
+   "dark_MeV": [
+    1.428,
+    1.478
+   ],
+   "chakra_lens": "solar plexus"
+  },
+  {
+   "colour": "green",
+   "nm": [
+    495,
+    570
+   ],
+   "eV": [
+    2.175,
+    2.505
+   ],
+   "in_Ry": [
+    0.16,
+    0.184
+   ],
+   "dark_MeV": [
+    1.478,
+    1.702
+   ],
+   "chakra_lens": "heart"
+  },
+  {
+   "colour": "blue",
+   "nm": [
+    450,
+    495
+   ],
+   "eV": [
+    2.505,
+    2.755
+   ],
+   "in_Ry": [
+    0.184,
+    0.203
+   ],
+   "dark_MeV": [
+    1.702,
+    1.872
+   ],
+   "chakra_lens": "throat"
+  },
+  {
+   "colour": "indigo",
+   "nm": [
+    425,
+    450
+   ],
+   "eV": [
+    2.755,
+    2.917
+   ],
+   "in_Ry": [
+    0.203,
+    0.214
+   ],
+   "dark_MeV": [
+    1.872,
+    1.982
+   ],
+   "chakra_lens": "third eye"
+  },
+  {
+   "colour": "violet",
+   "nm": [
+    380,
+    425
+   ],
+   "eV": [
+    2.917,
+    3.263
+   ],
+   "in_Ry": [
+    0.214,
+    0.24
+   ],
+   "dark_MeV": [
+    1.982,
+    2.217
+   ],
+   "chakra_lens": "crown"
+  }
+ ],
+ "octave": {
+  "span": 1.974,
+  "note": "the eye sees almost exactly one octave of frequency (380-750 nm, factor 1.97)"
+ },
+ "window": {
+  "top": "above about 3.3 eV ultraviolet starts breaking organic bonds (C-N 3.2, C-C 3.6 eV)",
+  "bottom": "below about 1.6 eV water absorbs and body heat noise rises",
+  "reading": "the visible window sits between bond-breaking and heat noise, both set by Ry"
+ },
+ "order": {
+  "beta": 0.0005446170726612326,
+  "beta_q": 0.15276463012172464,
+  "betaD": 0.056137452105080886,
+  "betaD_q": 0.48675808561488726,
+  "note": "[literature, estimate] nuclei stay localised (Born-Oppenheimer, Lindemann order) when beta^(1/4) is well below 1 (Barrow & Tipler 1986). Ours 0.15; the dark side is read off the engine dilations."
+ },
+ "root": {
+  "alpha": "UFE: unification + running (derived)",
+  "m_e": "UFE: electron Yukawa y_e, held by the flavour knobs (G48) - the senses rest on the open flavour lock"
+ },
+ "labels": {
+  "factual": "senses, rung, dark copy, octave, window, order",
+  "lens": "chakra column only: an organising correspondence, not evidence; the 7 colour names are Newton's choice (he matched the 7 notes of a scale); there is no standard sin pairing, so that column is left for Danny"
+ }
+}
