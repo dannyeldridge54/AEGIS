@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-11-30 23:43",
+ "t": "2026-11-30 23:47",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1760,7 +1760,7 @@
   "[container] knob_branch": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive branch_derived into [1e-06, 0.003966511941395795] (open)",
+   "closes": "derive branch_derived into [1e-06, 0.0037785427464104514] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1778,7 +1778,7 @@
   "[container] knob_cpAD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive cpAD_derived into [0.46852284220984225, 1.0] (open)",
+   "closes": "derive cpAD_derived into [0.45882329081609224, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2003,7 +2003,7 @@
   "[container] knob_hid": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive hid_derived into [0.001, 0.6434395813351541] (open)",
+   "closes": "derive hid_derived into [0.001, 0.6479421177532078] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2039,7 +2039,7 @@
   "[container] knob_zGM": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive zGM_derived into [4.112158333685106, 10.0] (open)",
+   "closes": "derive zGM_derived into [4.112158333685106, 9.329303147781891] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2066,7 +2066,7 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [1.8594856810376726e-14, 0.1] (open)",
+   "closes": "derive mgD_derived into [6.353505362664063e-15, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
