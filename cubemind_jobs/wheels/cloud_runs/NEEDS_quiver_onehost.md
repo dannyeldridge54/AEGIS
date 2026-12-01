@@ -35,15 +35,15 @@
 - knob_NO3: window (0.5, 64.0) -> derive NO3_derived (G60)
 - knob_EWSB: window (1e-12, 9.434e-06) -> derive EWSB_derived (G44)
 - knob_hid: window (0.002588, 0.4582) -> derive hid_derived (G61)
-- knob_w0: window (-0.8575, -0.6647) -> derive w0_derived (G62)
-- knob_wa: window (-1.069, -0.571) -> derive wa_derived (G62)
+- knob_w0: window (-1.058, -0.3) -> derive w0_derived (G62)
+- knob_wa: window (-2.333, 0.0) -> derive wa_derived (G62)
 - knob_dark_sign: window (1.0, 1.0) -> derive dark_sign_derived (G27)
 - knob_M1: EMPTY - no value works; a different mechanism is needed (G24)
 
 ## Breath
 - not solid both ways (two homes or leaning): []
 - couplings between rings (joint breath): ['W0']
-- containers pressed against their box edge (box may be too small): ['knob_w0', 'knob_wa']
+- containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 202, 'working': 1, 'closed': 38}
 ## Teething: all PASS

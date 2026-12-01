@@ -1,5 +1,5 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_mirror`
-Generated 2026-11-30 18:15 by equation.py from the live wheel. Lights: **{'IN': 99, 'EDGE': 10, 'OUT': 7}**.
+Generated 2026-11-30 18:18 by equation.py from the live wheel. Lights: **{'IN': 99, 'EDGE': 10, 'OUT': 7}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
 One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 20 master choices; everything else flows along strings and is scored by 119 lenses against 100 registry anchors plus 1645 cosmological notes.
@@ -43,7 +43,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - **geometry** (20): NY_d, NY_u, N_O3, Y_massless_clean, bulk_min, d7_tadpole_eff, dPn_available, fS_fold_over_v6, fold_O7_spin, fold_h21m, fold_room_whitney, higgs_genus, higgs_parity, ps_baryon_protected, ps_vectorlike, quiver_singlets, thread_on_visible, visible_local, visible_mode, yukawa_points
 - **string** (62): H_INF, M_PS, M_s_in, Omega_mono_in, T_rh, Vol, W0, W0_explicit, W0_m, alpha_G_inv, chi, dD_a, dD_e, dD_h, dD_p, dN_base, d_a4_aL, fold_tadpole, gs_m, kappa_D, knob_EWSB, knob_Li7, knob_M1, knob_NO3, knob_OmegaL, knob_S8, knob_W0flux, knob_beta, knob_btau, knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd, knob_eps_down, knob_eps_lepton, knob_eps_up, knob_hid, knob_n_dark, knob_nuCP, knob_pmns12, knob_pmns13, knob_pmns23, knob_q_down, knob_q_lepton, knob_q_up, m32, mnu1_pred_eV, nu_m2_knob, nu_m3_knob, ps_coupling_match, ps_first_order, ps_restored, psi_massive, r_infl, room_left, rotation_mechanism, seq_power, thread_static, visible_p, w0_thread, wa_thread, yt_hi
 - **registry** (4): alpha_s_in, m_h, m_t, wino_target_lo
-- Compass bands (C139): p 0.628..0.75; W0 8.08..9.72; g_s 0.104..0.139; thread_amp 1e-06..0.0944; lamHD 1e-09..0.01; dark_mismatch 2.2e-09..1; theta2_D 1e-25..3.98e-20
+- Compass bands (C139): p 0.628..0.75; W0 8.08..9.61; g_s 0.104..0.142; thread_amp 1e-06..0.0944; lamHD 1e-09..0.01; dark_mismatch 2.23e-09..1; theta2_D 1e-25..3.98e-20
 
 ## 7. What is still OUT / EDGE
 - U36:birefringence: EDGE
@@ -87,7 +87,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 ## 11. Containers (fit windows measured by turning the knobs; a derivation must land inside)
 - knob_tauY: window None [n/a] from not a gap on this candidate (the knob moves no lens); goalpost G33
 - knob_branch: window [1e-06, 0.006680518304358266] [open] from lungs C166 (centre-out breath, both ways); goalpost G27
-- knob_MN3: window [5436450305647.736, 5982332943780.838] [open] from lungs C166 (centre-out breath, both ways); goalpost G49
+- knob_MN3: window [5436450305647.736, 5946663752328.585] [open] from lungs C166 (centre-out breath, both ways); goalpost G49
 - knob_cpAD: window [0.8568659831973439, 1.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G24
 - knob_eps_up: window [0.0031687313214063834, 0.004277257185705259] [open] from lungs C166 (centre-out breath, both ways); goalpost G48
 - knob_eps_down: window [0.016158160849471984, 0.02181081404229345] [open] from lungs C166 (centre-out breath, both ways); goalpost G48
@@ -95,7 +95,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - knob_q_up: window [1.0517757754260493, 1.0787834038273492] [open] from lungs C166 (centre-out breath, both ways); goalpost G48
 - knob_q_down: window [0.6136294436629613, 0.6406384885404315] [open] from lungs C166 (centre-out breath, both ways); goalpost G48
 - knob_q_lepton: window [0.7233179355831789, 0.7503295378995812] [open] from lungs C166 (centre-out breath, both ways); goalpost G48
-- knob_MN2: window [12840157174637.666, 14765826284636.355] [open] from lungs C166 (centre-out breath, both ways); goalpost G49
+- knob_MN2: window [12750931187148.52, 14765826284636.355] [open] from lungs C166 (centre-out breath, both ways); goalpost G49
 - knob_btau: window [1.215100113667656, 2.214041141147945] [open] from lungs C166 (centre-out breath, both ways); goalpost G48
 - knob_ckm12: window [0.18008010687044518, 0.2701199574521891] [open] from lungs C166 (centre-out breath, both ways); goalpost G48
 - knob_ckm23: window [0.03354419302383059, 0.050315823851729696] [open] from lungs C166 (centre-out breath, both ways); goalpost G48
@@ -114,7 +114,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - knob_NO3: window None [n/a] from not a gap on this candidate (the knob moves no lens); goalpost G60
 - knob_EWSB: window [1e-12, 1.107458628981332e-05] [open] from lungs C166 (centre-out breath, both ways); goalpost G44
 - knob_M1: window None [empty] from EMPTY: no value of the knob lights its lens; goalpost G24
-- knob_hid: window [0.001, 0.5245141187295209] [open] from lungs C166 (centre-out breath, both ways); goalpost G61
+- knob_hid: window [0.001, 0.5281844616643813] [open] from lungs C166 (centre-out breath, both ways); goalpost G61
 - knob_w0: window [-1.0583333333333336, -0.30000000000000004] [open] from lungs C166 (centre-out breath, both ways); goalpost G62
 - knob_wa: window [-2.3333333333333335, 0.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G62
 - knob_dark_sign: window [1.0, 1.0] [open] from knob fit C162 (rolled with its group held at data centres); goalpost G27

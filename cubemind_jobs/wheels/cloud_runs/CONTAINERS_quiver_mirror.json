@@ -6,7 +6,7 @@
   "derived": null,
   "status": "n/a",
   "goalpost": "G33",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_branch": {
   "window": [
@@ -18,19 +18,19 @@
   "derived": null,
   "status": "open",
   "goalpost": "G27",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_MN3": {
   "window": [
    5436450305647.736,
-   5982332943780.838
+   5946663752328.585
   ],
   "source": "lungs C166 (centre-out breath, both ways)",
   "derived_string": "MN3_derived",
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_cpAD": {
   "window": [
@@ -42,7 +42,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G24",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_eps_up": {
   "window": [
@@ -54,7 +54,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_eps_down": {
   "window": [
@@ -66,7 +66,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_eps_lepton": {
   "window": [
@@ -78,7 +78,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_q_up": {
   "window": [
@@ -90,7 +90,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_q_down": {
   "window": [
@@ -102,7 +102,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_q_lepton": {
   "window": [
@@ -114,11 +114,11 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_MN2": {
   "window": [
-   12840157174637.666,
+   12750931187148.52,
    14765826284636.355
   ],
   "source": "lungs C166 (centre-out breath, both ways)",
@@ -126,7 +126,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_btau": {
   "window": [
@@ -138,7 +138,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_ckm12": {
   "window": [
@@ -150,7 +150,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_ckm23": {
   "window": [
@@ -162,7 +162,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_ckm13": {
   "window": [
@@ -174,7 +174,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_ckmd": {
   "window": [
@@ -186,7 +186,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_pmns12": {
   "window": [
@@ -198,7 +198,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_pmns13": {
   "window": [
@@ -210,7 +210,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_pmns23": {
   "window": [
@@ -222,7 +222,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_nuCP": {
   "window": [
@@ -234,7 +234,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_n_dark": {
   "window": [
@@ -246,7 +246,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G57",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_Li7": {
   "window": [
@@ -258,7 +258,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G58",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_OmegaL": {
   "window": [
@@ -270,7 +270,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G45",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_S8": {
   "window": [
@@ -282,7 +282,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G22",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_beta": {
   "window": [
@@ -294,7 +294,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G59",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_W0flux": {
   "window": [
@@ -306,7 +306,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G26",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_NO3": {
   "window": null,
@@ -315,7 +315,7 @@
   "derived": null,
   "status": "n/a",
   "goalpost": "G60",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_EWSB": {
   "window": [
@@ -327,7 +327,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G44",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_M1": {
   "window": null,
@@ -336,19 +336,19 @@
   "derived": null,
   "status": "empty",
   "goalpost": "G24",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_hid": {
   "window": [
    0.001,
-   0.5245141187295209
+   0.5281844616643813
   ],
   "source": "lungs C166 (centre-out breath, both ways)",
   "derived_string": "hid_derived",
   "derived": null,
   "status": "open",
   "goalpost": "G61",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_w0": {
   "window": [
@@ -360,7 +360,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G62",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_wa": {
   "window": [
@@ -372,7 +372,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G62",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  },
  "knob_dark_sign": {
   "window": [
@@ -384,6 +384,6 @@
   "derived": null,
   "status": "open",
   "goalpost": "G27",
-  "t": "2026-11-30 18:15"
+  "t": "2026-11-30 18:18"
  }
 }
