@@ -2298,3 +2298,28 @@ Script: `c212_flavour_powers.py`. Here q = −ln(y1/y3)/ln Vol, from the registr
 **Chance baseline.** A random q in [0.5, 1.5] lands IN-close to one of the seven simple fractions 17% of the time. One IN of three happens by chance 42–43% of the time. **No pattern.**
 
 C161's hints ("q_up ≈ Vol⁻¹, q_down ≈ 1/τ_b") are retired as numerology. The lepton 3/4 is what chance gives. G48 stays a derivation wall: the lightest generation needs a real mechanism (instanton or radiative, with computed coefficients), not a power law guessed from the fit.
+
+## C213 — referee 3 on C204–C212: fixes and corrections
+
+An independent referee (agent, sonnet) checked C204–C212. Lock order and hashes verified for every prereg.
+
+**Correction that changes verdicts (C211 D1).**
+- The AD yield used T_rh, but the volume modulus decays last and its entropy sets the yield. The input is now T_R = min(T_rh, T_d). field.py computes T_d with moduli_dr at the field's z and passes it to adgen.
+- New δ_needed: one-host 5.3 (rest) / 1.3 (fitted z); mirror 9.2 / 2.3. All are > 1: **Affleck–Dine cannot make the baryon asymmetry on either candidate.** The board's U36 light shows EDGE because its C102 rule never goes OUT; by C211's rule it is OUT.
+- Thermal leptogenesis was already dead (C203). So **the baryon asymmetry has no working mechanism on either candidate (G24 reopened, now on both)**.
+- Exits: a higher T_d (larger z, but z is capped by the axion dark radiation in C186), or an asymmetry made after T_d, e.g. from the modulus decay itself.
+- This retracts C203's "explained on the one-host" and C211's "one-host IN".
+
+**Number and wording fixes.**
+- **C204.** At the registry allowance (0.086) the ion budget is X = 0.39, F = **433**, not 0.47 / 519. Those were read from the stale 0.3-allowance table before the key fix. The other C204 figures reproduce (F 169 at the fitted ξ; α_D threshold ≈ ×9.4).
+- **C208.** Downgraded from "structural wall" to **EDGE–OUT, convention cross-check pending**. Conlon–Quevedo write the potential in string-frame volume with prefactor g_s⁴/8π, and quote COBE at 1e5 ≲ Vol ≲ 1e7 l_s⁶, with l_s = 2π√α'. The engine uses Einstein-frame Vol with g_s/8π, the same convention as its m32. The ×1100–3900 is within the engine's convention; a convention-consistent mapping is needed before calling G50 structural. Also, H_inf at the blow-up point is 7.8e10–1.0e11 GeV against H_b 8.2e10, so q ≈ 1: marginal on the C206 barrier, not clearly IN.
+- **C209.** The heading should read "no fibre found within |j| ≤ 3". Not a proof.
+- **C210.** The sampler includes points outside the true Kähler cone: several toric divisors show negative τ. The prereg's exclusions (the dP3 points, (9,−1)) were not applied in the script. Counting only divisors whose sampled range is all-positive (6, 8, 10–12, 14, 16), the verdict AVAILABLE stands. It is still non-discriminating.
+- **C205.** The 7×/11× margin is in λ; in Γ/H the margin to the IN threshold is 5×. The D1 window change was committed together with the results, so it was disclosed but not separately time-stamped. Below 10 GeV g* is floored at 61.75 (true ~3.4 at MeV), which would make ε_max ~2× lower; still inside the window, and irrelevant at ε = 1e-12.
+- **C212.** The q values use Yukawas at M_Z; a volume-scale power law should use high-scale Yukawas. RG running shifts the deviations by up to ~0.6 in ln units, so the lepton IN (0.143/0.146 vs 0.15) is fragile. "No pattern" stands.
+
+**Referee verdicts after the fixes.**
+- Stand: C205, C206, C207, C212.
+- Fixed here: C204 (numbers), C209 (wording), C210 (caveat).
+- Changed: C211 (both OUT).
+- Downgraded: C208 (convention pending).
