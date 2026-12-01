@@ -9,11 +9,11 @@ def grid(lo, hi, n=400): lo, hi = math.log(lo), math.log(max(hi, lo*1.0001)); re
 def kinetic(eps, d_e, T_d):
     m = max(d_e*ME, ME); Tp = m/3
     def G(T): return 0.1*ALPHA**2*eps*eps*T*(1.0 if T >= Tp else math.exp(-(m/T - 3)))
-    Ts = grid(min(Tp/10, T_d), T_d); x = max(G(T)/H(T) for T in Ts); x1 = x/eps**2 if eps > 0 else max(0.1*ALPHA**2*T*(1.0 if T >= Tp else math.exp(-(m/T - 3)))/H(T) for T in Ts); return x, 1/math.sqrt(x1)   # T6: limit from unit coupling, finite at eps = 0
+    Ts = grid(min(Tp/10, T_d), T_d); x = max(G(T)/H(T) for T in Ts); x1 = x/eps**2 if eps > 0 else max(0.1*ALPHA**2*T*(1.0 if T >= Tp else math.exp(-(m/T - 3)))/H(T) for T in Ts); return x, (1/math.sqrt(x1) if x1 > 0 else 1e30)   # T6: limit from unit coupling, finite at eps = 0
 def contact(lam, r, T_d, m_hD=None):
     m = r*MH if m_hD is None else m_hD
     def G(T): return 2.2e-3*lam*lam*T*(1.0 if T >= m else math.exp(-(m/T - 1)))
-    Ts = grid(max(min(m/30, T_d), 1e-3), T_d); x = max(G(T)/H(T) for T in Ts); x1 = max(2.2e-3*T*(1.0 if T >= m else math.exp(-(m/T - 1)))/H(T) for T in Ts); return x, 1/math.sqrt(x1)
+    Ts = grid(max(min(m/30, T_d), 1e-3), T_d); x = max(G(T)/H(T) for T in Ts); x1 = max(2.2e-3*T*(1.0 if T >= m else math.exp(-(m/T - 1)))/H(T) for T in Ts); return x, (1/math.sqrt(x1) if x1 > 0 else 1e30)
 def _K2(z):
     from scipy.special import kn; return kn(2, z)
 def mixing(lam, r, d_e, T_d):
