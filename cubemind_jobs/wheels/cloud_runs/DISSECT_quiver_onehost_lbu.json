@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "seconds": 1.0,
+ "seconds": 0.67,
  "nodes": {
   "field": {
    "id": "field",
@@ -2900,7 +2900,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U69",
    "unit": "U69",
-   "value": 4.682693658753018e-302
+   "value": 1.6920341284e-313
   },
   "R6/S11/U69/pann_exponent": {
    "id": "R6/S11/U69/pann_exponent",
@@ -2908,7 +2908,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U69",
    "unit": "U69",
-   "value": 631.6658196953709
+   "value": 658.0735480237483
   },
   "R6/S11/U69/r_sym": {
    "id": "R6/S11/U69/r_sym",
@@ -2916,7 +2916,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U69",
    "unit": "U69",
-   "value": 4.6883507960849926e-275
+   "value": 1.5932701026981276e-286
   },
   "R6/S11/U69/margin_indirect_detection": {
    "id": "R6/S11/U69/margin_indirect_detection",
@@ -2947,7 +2947,7 @@
    "layer": "quantity",
    "parent": "R5/S11/U72",
    "unit": "U72",
-   "value": 0.0008415126276563124
+   "value": 0.00082445528985408
   },
   "R5/S11/U72/dao_kD_Mpc": {
    "id": "R5/S11/U72/dao_kD_Mpc",
@@ -2955,7 +2955,7 @@
    "layer": "quantity",
    "parent": "R5/S11/U72",
    "unit": "U72",
-   "value": 10788.970855850966
+   "value": 10570.279995632704
   },
   "R5/S11/U72/light_lyman_alpha": {
    "id": "R5/S11/U72/light_lyman_alpha",
@@ -2986,7 +2986,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U68",
    "unit": "U68",
-   "value": 3.0648119124794014e-46
+   "value": 3.0026886235668335e-46
   },
   "R6/S11/U68/dd_ratio": {
    "id": "R6/S11/U68/dd_ratio",
@@ -2994,7 +2994,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U68",
    "unit": "U68",
-   "value": 0.0006802962412344508
+   "value": 0.0006943710406021386
   },
   "R6/S11/U68/dd_eps_max": {
    "id": "R6/S11/U68/dd_eps_max",
@@ -3002,7 +3002,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U68",
    "unit": "U68",
-   "value": 1.2124140605281385e-11
+   "value": 1.2000634259479616e-11
   },
   "R6/S11/U68/light_direct_detection": {
    "id": "R6/S11/U68/light_direct_detection",
@@ -3302,7 +3302,7 @@
    "layer": "quantity",
    "parent": "R4/S5/U64",
    "unit": "U64",
-   "value": 4.214988350460947e-14
+   "value": 4.288304993889186e-14
   },
   "R4/S5/U64/eps_max": {
    "id": "R4/S5/U64/eps_max",
@@ -3310,7 +3310,7 @@
    "layer": "quantity",
    "parent": "R4/S5/U64",
    "unit": "U64",
-   "value": 4.870816972491977e-06
+   "value": 4.828999574226994e-06
   },
   "R4/S5/U64/portal_contact_ratio": {
    "id": "R4/S5/U64/portal_contact_ratio",
@@ -3318,7 +3318,7 @@
    "layer": "quantity",
    "parent": "R4/S5/U64",
    "unit": "U64",
-   "value": 7.427928791647026e-07
+   "value": 7.918021529631766e-07
   },
   "R4/S5/U64/lam_max_contact": {
    "id": "R4/S5/U64/lam_max_contact",
@@ -3326,7 +3326,7 @@
    "layer": "quantity",
    "parent": "R4/S5/U64",
    "unit": "U64",
-   "value": 0.00035584083794845174
+   "value": 0.0003446524062651398
   },
   "R4/S5/U64/portal_mixing_ratio": {
    "id": "R4/S5/U64/portal_mixing_ratio",
@@ -3350,7 +3350,7 @@
    "layer": "quantity",
    "parent": "R4/S5/U64",
    "unit": "U64",
-   "value": 2.044686013053832e-12
+   "value": 2.086988974116215e-12
   },
   "R4/S5/U64/light_portal_kinetic": {
    "id": "R4/S5/U64/light_portal_kinetic",
@@ -3783,7 +3783,7 @@
    "layer": "quantity",
    "parent": "R4/S15/U56",
    "unit": "U56",
-   "value": 1434143.3358161529
+   "value": 1405072.3916361264
   },
   "R4/S15/U56/dark_neutron_fraction": {
    "id": "R4/S15/U56/dark_neutron_fraction",
@@ -3791,7 +3791,7 @@
    "layer": "quantity",
    "parent": "R4/S15/U56",
    "unit": "U56",
-   "value": 0.9584935098963497
+   "value": 0.958215270828535
   },
   "R4/S15/U56/m_pD_MeV": {
    "id": "R4/S15/U56/m_pD_MeV",
@@ -3799,7 +3799,7 @@
    "layer": "quantity",
    "parent": "R4/S15/U56",
    "unit": "U56",
-   "value": 5276203.825039884
+   "value": 5169255.9457100285
   },
   "R4/S15/U56/alphaEM_inv_MZ": {
    "id": "R4/S15/U56/alphaEM_inv_MZ",
@@ -3823,7 +3823,7 @@
    "layer": "quantity",
    "parent": "R4/S15/U56",
    "unit": "U56",
-   "value": 5.924991063219489e-05
+   "value": 6.0475975116175244e-05
   },
   "R4/S15/U56/dark_proton_stable": {
    "id": "R4/S15/U56/dark_proton_stable",
@@ -3862,7 +3862,7 @@
    "layer": "quantity",
    "parent": "R4/S3/U56",
    "unit": "U56",
-   "value": 1434143.3358161529
+   "value": 1405072.3916361264
   },
   "R4/S3/U56/dark_neutron_fraction": {
    "id": "R4/S3/U56/dark_neutron_fraction",
@@ -3870,7 +3870,7 @@
    "layer": "quantity",
    "parent": "R4/S3/U56",
    "unit": "U56",
-   "value": 0.9584935098963497
+   "value": 0.958215270828535
   },
   "R4/S3/U56/m_pD_MeV": {
    "id": "R4/S3/U56/m_pD_MeV",
@@ -3878,7 +3878,7 @@
    "layer": "quantity",
    "parent": "R4/S3/U56",
    "unit": "U56",
-   "value": 5276203.825039884
+   "value": 5169255.9457100285
   },
   "R4/S3/U56/alphaEM_inv_MZ": {
    "id": "R4/S3/U56/alphaEM_inv_MZ",
@@ -3902,7 +3902,7 @@
    "layer": "quantity",
    "parent": "R4/S3/U56",
    "unit": "U56",
-   "value": 5.924991063219489e-05
+   "value": 6.0475975116175244e-05
   },
   "R4/S3/U56/dark_proton_stable": {
    "id": "R4/S3/U56/dark_proton_stable",
@@ -3933,7 +3933,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U57",
    "unit": "U57",
-   "value": 1.0271516758693288e-06
+   "value": 1.0922326746172747e-06
   },
   "R6/S11/U57/sidm_cluster": {
    "id": "R6/S11/U57/sidm_cluster",
@@ -3941,7 +3941,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U57",
    "unit": "U57",
-   "value": 5.5239826275927085e-09
+   "value": 5.873985762393389e-09
   },
   "R6/S11/U57/dark_R": {
    "id": "R6/S11/U57/dark_R",
@@ -3949,7 +3949,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U57",
    "unit": "U57",
-   "value": 17.813421493536296
+   "value": 17.813421493536293
   },
   "R6/S11/U57/dark_H_GeV": {
    "id": "R6/S11/U57/dark_H_GeV",
@@ -3957,7 +3957,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U57",
    "unit": "U57",
-   "value": 5572.387687823375
+   "value": 5459.436204943162
   },
   "R6/S11/U57/dark_ionized": {
    "id": "R6/S11/U57/dark_ionized",
@@ -3965,7 +3965,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U57",
    "unit": "U57",
-   "value": 0.9893076047477409
+   "value": 0.9892613019587903
   },
   "R6/S11/U57/sidm_dwarf_ions": {
    "id": "R6/S11/U57/sidm_dwarf_ions",
@@ -3973,7 +3973,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U57",
    "unit": "U57",
-   "value": 1.4949711260876708
+   "value": 1.5885531698594693
   },
   "R6/S11/U57/sidm_cluster_ions": {
    "id": "R6/S11/U57/sidm_cluster_ions",
@@ -3981,7 +3981,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U57",
    "unit": "U57",
-   "value": 1.4696043791609684e-06
+   "value": 1.5617700846820251e-06
   },
   "R6/S11/U57/plasma_orders": {
    "id": "R6/S11/U57/plasma_orders",
@@ -3989,7 +3989,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U57",
    "unit": "U57",
-   "value": 18.61316036549069
+   "value": 18.630947422446706
   },
   "R6/S11/U57/plasma_freq_eV": {
    "id": "R6/S11/U57/plasma_freq_eV",
@@ -3997,7 +3997,7 @@
    "layer": "quantity",
    "parent": "R6/S11/U57",
    "unit": "U57",
-   "value": 2.1497809811276674e-15
+   "value": 2.1942582752237484e-15
   },
   "R6/S11/U57/light_cores": {
    "id": "R6/S11/U57/light_cores",
@@ -5997,7 +5997,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7ff7ec603920>",
+           "value": "<function <lambda> at 0x7f6b33ec1080>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -12561,7 +12561,7 @@
   "U69:pann": {
    "label": "p",
    "src": "p",
-   "value": 4.682693658753018e-302,
+   "value": 1.6920341284e-313,
    "op": "atom",
    "share": null,
    "children": [],
@@ -12570,7 +12570,7 @@
   "U69:pann_exponent": {
    "label": "ex",
    "src": "ex",
-   "value": 631.6658196953709,
+   "value": 658.0735480237483,
    "op": "atom",
    "share": null,
    "children": [],
@@ -12579,7 +12579,7 @@
   "U69:r_sym": {
    "label": "r",
    "src": "r",
-   "value": 4.6883507960849926e-275,
+   "value": 1.5932701026981276e-286,
    "op": "atom",
    "share": null,
    "children": [],
@@ -12609,7 +12609,7 @@
         {
          "label": "p",
          "src": "p",
-         "value": 4.682693658753018e-302,
+         "value": 1.6920341284e-313,
          "op": "atom",
          "share": null,
          "children": [],
@@ -12674,7 +12674,7 @@
   "U72:dark_rec_T_GeV": {
    "label": "Trec",
    "src": "al * al * mu / 2 / 52 / max(xi_D, 1e-30)",
-   "value": 0.0008415126276563124,
+   "value": 0.00082445528985408,
    "op": "mul",
    "share": null,
    "children": [
@@ -12683,7 +12683,7 @@
      "src": "dD_a / 137.036",
      "value": 0.007900138402860964,
      "op": "mul",
-     "share": 0.2244057678961653,
+     "share": 0.22461899696932425,
      "children": [
       {
        "label": "dD_a",
@@ -12721,7 +12721,7 @@
      "src": "dD_a / 137.036",
      "value": 0.007900138402860964,
      "op": "mul",
-     "share": 0.2244057678961653,
+     "share": 0.22461899696932425,
      "children": [
       {
        "label": "dD_a",
@@ -12757,23 +12757,23 @@
     {
      "label": "mu",
      "src": "me * mp / (me + mp)",
-     "value": 280.4494371544424,
+     "value": 274.7647681087593,
      "op": "mul",
-     "share": 0.26128317711350196,
+     "share": 0.26058125262667725,
      "children": [
       {
        "label": "me",
        "src": "dD_e * 0.000511",
-       "value": 296.19321990986816,
+       "value": 290.18942669192853,
        "op": "mul",
-       "share": 0.24865098750747067,
+       "share": 0.24842307303590194,
        "children": [
         {
          "label": "dD_e",
          "src": "dD_e",
-         "value": 579634.4812326188,
+         "value": 567885.3751309756,
          "op": "atom",
-         "share": 0.6364797298612644,
+         "share": 0.6361223304431969,
          "children": [],
          "note": null
         },
@@ -12782,7 +12782,7 @@
          "src": "0.000511",
          "value": 0.000511,
          "op": "atom",
-         "share": 0.36352027013873545,
+         "share": 0.36387766955680306,
          "children": [],
          "note": null
         }
@@ -12792,16 +12792,16 @@
       {
        "label": "mp",
        "src": "dD_p * 0.93827",
-       "value": 5276.192075507225,
+       "value": 5169.244434338678,
        "op": "mul",
-       "share": 0.3744813125376269,
+       "share": 0.37459205840614307,
        "children": [
         {
          "label": "dD_p",
          "src": "dD_p",
-         "value": 5623.319594047795,
+         "value": 5509.3357288826,
          "op": "atom",
-         "share": 0.9926747951611199,
+         "share": 0.9926575091782908,
          "children": [],
          "note": null
         },
@@ -12810,7 +12810,7 @@
          "src": "0.93827",
          "value": 0.93827,
          "op": "atom",
-         "share": 0.007325204838879988,
+         "share": 0.007342490821709195,
          "children": [],
          "note": null
         }
@@ -12820,21 +12820,21 @@
       {
        "label": "1/(me + mp)",
        "src": "1/(me + mp)",
-       "value": 0.00017945636329606135,
+       "value": 0.00018316917567918383,
        "op": "inv",
-       "share": 0.3768676999549024,
+       "share": 0.3769848685579551,
        "children": [
         {
          "label": "me + mp",
          "src": "me + mp",
-         "value": 5572.385295417093,
+         "value": 5459.433861030607,
          "op": "add",
          "share": null,
          "children": [
           {
            "label": "me",
            "src": "dD_e * 0.000511",
-           "value": 296.19321990986816,
+           "value": 290.18942669192853,
            "op": "atom",
            "share": 0.05315375807797549,
            "children": [],
@@ -12843,7 +12843,7 @@
           {
            "label": "mp",
            "src": "dD_p * 0.93827",
-           "value": 5276.192075507225,
+           "value": 5169.244434338678,
            "op": "atom",
            "share": 0.9468462419220245,
            "children": [],
@@ -12864,7 +12864,7 @@
      "src": "1/(2)",
      "value": 0.5,
      "op": "inv",
-     "share": 0.03213184089829935,
+     "share": 0.03216237238916908,
      "children": [
       {
        "label": "2",
@@ -12883,7 +12883,7 @@
      "src": "1/(52)",
      "value": 0.019230769230769232,
      "op": "inv",
-     "share": 0.18316562207365597,
+     "share": 0.18333966499686383,
      "children": [
       {
        "label": "52",
@@ -12902,7 +12902,7 @@
      "src": "1/(max(xi_D, 1e-30))",
      "value": 5.0,
      "op": "inv",
-     "share": 0.07460782412221205,
+     "share": 0.07467871604864126,
      "children": [
       {
        "label": "max(xi_D, 1e-30)",
@@ -12941,14 +12941,14 @@
   "U72:dao_kD_Mpc": {
    "label": "k",
    "src": "_lya_kD(Trec)",
-   "value": 10788.970855850966,
+   "value": 10570.279995632704,
    "op": "call",
    "share": null,
    "children": [
     {
      "label": "1 / (a * 2997.9 / math.sqrt(4.15e-05))",
      "src": "1 / (a * 2997.9 / math.sqrt(4.15e-05))",
-     "value": 10788.970855850966,
+     "value": 10570.279995632704,
      "op": "mul",
      "share": null,
      "children": [
@@ -12964,14 +12964,14 @@
       {
        "label": "1/(a)",
        "src": "1/(2.348e-13 / T_GeV * (3.91 / gs) ** (1 / 3))",
-       "value": 5020802217.490747,
+       "value": 4919031291.366375,
        "op": "inv",
-       "share": 0.631208727134778,
+       "share": 0.6309951903129845,
        "children": [
         {
          "label": "a",
          "src": "2.348e-13 / T_GeV * (3.91 / gs) ** (1 / 3)",
-         "value": 1.991713588151997e-10,
+         "value": 2.0329205910016215e-10,
          "op": "mul",
          "share": null,
          "children": [
@@ -12980,21 +12980,21 @@
            "src": "2.348e-13",
            "value": 2.348e-13,
            "op": "atom",
-           "share": 0.796768614671262,
+           "share": 0.7963218121809789,
            "children": [],
            "note": null
           },
           {
            "label": "1/(T_GeV)",
            "src": "1/(T_GeV)",
-           "value": 1188.3362972045816,
+           "value": 1212.9220496322969,
            "op": "inv",
-           "share": 0.19399450532918128,
+           "share": 0.19444648756790106,
            "children": [
             {
              "label": "T_GeV",
              "src": "T_GeV",
-             "value": 0.0008415126276563124,
+             "value": 0.00082445528985408,
              "op": "atom",
              "share": null,
              "children": [],
@@ -13008,7 +13008,7 @@
            "src": "(3.91 / gs) ** (1 / 3)",
            "value": 0.713821181901435,
            "op": "pow",
-           "share": 0.009236879999556693,
+           "share": 0.00923170025112,
            "children": [
             {
              "label": "3.91 / gs",
@@ -13043,7 +13043,7 @@
        "src": "1/(2997.9)",
        "value": 0.0003335668301144134,
        "op": "inv",
-       "share": 0.22622911566308412,
+       "share": 0.22636010641560542,
        "children": [
         {
          "label": "2997.9",
@@ -13062,7 +13062,7 @@
        "src": "math.sqrt(4.15e-05)",
        "value": 0.006442049363362562,
        "op": "call",
-       "share": 0.14256215720213772,
+       "share": 0.14264470327141016,
        "children": [
         {
          "label": "4.15e-05",
@@ -13464,7 +13464,7 @@
   "U68:dd_limit": {
    "label": "lim",
    "src": "R_['LZ_SI_40GeV'][0] * max(mH, 40.0) / 40.0",
-   "value": 3.0648119124794014e-46,
+   "value": 3.0026886235668335e-46,
    "op": "mul",
    "share": null,
    "children": [
@@ -13473,37 +13473,37 @@
      "src": "R_['LZ_SI_40GeV'][0]",
      "value": 2.2e-48,
      "op": "atom",
-     "share": 0.8991032416631486,
+     "share": 0.8992541225193464,
      "children": [],
      "note": "data (registry)"
     },
     {
      "label": "max(mH, 40.0)",
      "src": "max(mH, 40.0)",
-     "value": 5572.385295417093,
+     "value": 5459.433861030607,
      "op": "call",
-     "share": 0.07067244957908812,
+     "share": 0.07051649670293511,
      "children": [
       {
        "label": "mH",
        "src": "dD_p * 0.93827 + dD_e * 0.000511",
-       "value": 5572.385295417093,
+       "value": 5459.433861030607,
        "op": "add",
        "share": null,
        "children": [
         {
          "label": "dD_p * 0.93827",
          "src": "dD_p * 0.93827",
-         "value": 5276.192075507225,
+         "value": 5169.244434338678,
          "op": "mul",
          "share": 0.9468462419220245,
          "children": [
           {
            "label": "dD_p",
            "src": "dD_p",
-           "value": 5623.319594047795,
+           "value": 5509.3357288826,
            "op": "atom",
-           "share": 0.9926747951611199,
+           "share": 0.9926575091782908,
            "children": [],
            "note": null
           },
@@ -13512,7 +13512,7 @@
            "src": "0.93827",
            "value": 0.93827,
            "op": "atom",
-           "share": 0.007325204838879988,
+           "share": 0.007342490821709195,
            "children": [],
            "note": null
           }
@@ -13522,16 +13522,16 @@
         {
          "label": "dD_e * 0.000511",
          "src": "dD_e * 0.000511",
-         "value": 296.19321990986816,
+         "value": 290.18942669192853,
          "op": "mul",
          "share": 0.05315375807797549,
          "children": [
           {
            "label": "dD_e",
            "src": "dD_e",
-           "value": 579634.4812326188,
+           "value": 567885.3751309756,
            "op": "atom",
-           "share": 0.6364797298612644,
+           "share": 0.6361223304431969,
            "children": [],
            "note": null
           },
@@ -13540,7 +13540,7 @@
            "src": "0.000511",
            "value": 0.000511,
            "op": "atom",
-           "share": 0.36352027013873545,
+           "share": 0.36387766955680306,
            "children": [],
            "note": null
           }
@@ -13568,7 +13568,7 @@
      "src": "1/(40.0)",
      "value": 0.025,
      "op": "inv",
-     "share": 0.03022430875776329,
+     "share": 0.030229380777718338,
      "children": [
       {
        "label": "40.0",
@@ -13588,7 +13588,7 @@
   "U68:dd_ratio": {
    "label": "R",
    "src": "2 * sn / lim",
-   "value": 0.0006802962412344508,
+   "value": 0.0006943710406021386,
    "op": "mul",
    "share": null,
    "children": [
@@ -13597,7 +13597,7 @@
      "src": "2",
      "value": 2,
      "op": "atom",
-     "share": 0.003175537317734739,
+     "share": 0.0031752394262925775,
      "children": [],
      "note": null
     },
@@ -13606,7 +13606,7 @@
      "src": "_dd_sigma_xe(eps_D) * (0.9383 / 122.3) ** 2 / 131 ** 2",
      "value": 1.0424900120751527e-49,
      "op": "mul",
-     "share": 0.5167057861602672,
+     "share": 0.5166573149201552,
      "children": [
       {
        "label": "_dd_sigma_xe(eps_D)",
@@ -13859,14 +13859,14 @@
     {
      "label": "1/(lim)",
      "src": "1/(R_['LZ_SI_40GeV'][0] * max(mH, 40.0) / 40.0)",
-     "value": 3.262842969019297e+45,
+     "value": 3.330348648712433e+45,
      "op": "inv",
-     "share": 0.480118676521998,
+     "share": 0.48016744565355224,
      "children": [
       {
        "label": "lim",
        "src": "R_['LZ_SI_40GeV'][0] * max(mH, 40.0) / 40.0",
-       "value": 3.0648119124794014e-46,
+       "value": 3.0026886235668335e-46,
        "op": "mul",
        "share": null,
        "children": [
@@ -13875,21 +13875,21 @@
          "src": "R_['LZ_SI_40GeV'][0]",
          "value": 2.2e-48,
          "op": "atom",
-         "share": 0.8991032416631486,
+         "share": 0.8992541225193464,
          "children": [],
          "note": "data (registry)"
         },
         {
          "label": "max(mH, 40.0)",
          "src": "max(mH, 40.0)",
-         "value": 5572.385295417093,
+         "value": 5459.433861030607,
          "op": "call",
-         "share": 0.07067244957908812,
+         "share": 0.07051649670293511,
          "children": [
           {
            "label": "mH",
            "src": "dD_p * 0.93827 + dD_e * 0.000511",
-           "value": 5572.385295417093,
+           "value": 5459.433861030607,
            "op": "atom",
            "share": null,
            "children": [],
@@ -13912,7 +13912,7 @@
          "src": "1/(40.0)",
          "value": 0.025,
          "op": "inv",
-         "share": 0.03022430875776329,
+         "share": 0.030229380777718338,
          "children": [
           {
            "label": "40.0",
@@ -13938,14 +13938,14 @@
   "U68:dd_eps_max": {
    "label": "eps_D * math.sqrt(0.1 / R) if R > 0 else 1e+30",
    "src": "eps_D * math.sqrt(0.1 / R) if R > 0 else 1e+30",
-   "value": 1.2124140605281385e-11,
+   "value": 1.2000634259479616e-11,
    "op": "branch",
    "share": null,
    "children": [
     {
      "label": "eps_D * math.sqrt(0.1 / R)",
      "src": "eps_D * math.sqrt(0.1 / R)",
-     "value": 1.2124140605281385e-11,
+     "value": 1.2000634259479616e-11,
      "op": "mul",
      "share": null,
      "children": [
@@ -13954,21 +13954,21 @@
        "src": "eps_D",
        "value": 1e-12,
        "op": "atom",
-       "share": 0.9171751854850606,
+       "share": 0.9174870134642966,
        "children": [],
        "note": null
       },
       {
        "label": "math.sqrt(0.1 / R)",
        "src": "math.sqrt(0.1 / R)",
-       "value": 12.124140605281385,
+       "value": 12.000634259479616,
        "op": "call",
-       "share": 0.08282481451493934,
+       "share": 0.08251298653570348,
        "children": [
         {
          "label": "0.1 / R",
          "src": "0.1 / R",
-         "value": 146.99478541663288,
+         "value": 144.01522262979586,
          "op": "mul",
          "share": null,
          "children": [
@@ -13977,21 +13977,21 @@
            "src": "0.1",
            "value": 0.1,
            "op": "atom",
-           "share": 0.23996341449102926,
+           "share": 0.2404766208082341,
            "children": [],
            "note": null
           },
           {
            "label": "1/(R)",
            "src": "1/(2 * sn / lim)",
-           "value": 1469.9478541663286,
+           "value": 1440.1522262979586,
            "op": "inv",
-           "share": 0.7600365855089708,
+           "share": 0.7595233791917659,
            "children": [
             {
              "label": "R",
              "src": "2 * sn / lim",
-             "value": 0.0006802962412344508,
+             "value": 0.0006943710406021386,
              "op": "mul",
              "share": null,
              "children": [
@@ -14000,7 +14000,7 @@
                "src": "2",
                "value": 2,
                "op": "atom",
-               "share": 0.003175537317734739,
+               "share": 0.0031752394262925775,
                "children": [],
                "note": null
               },
@@ -14009,21 +14009,21 @@
                "src": "sn",
                "value": 1.0424900120751527e-49,
                "op": "atom",
-               "share": 0.5167057861602672,
+               "share": 0.5166573149201552,
                "children": [],
                "note": null
               },
               {
                "label": "1/(lim)",
                "src": "1/(lim)",
-               "value": 3.262842969019297e+45,
+               "value": 3.330348648712433e+45,
                "op": "inv",
-               "share": 0.480118676521998,
+               "share": 0.48016744565355224,
                "children": [
                 {
                  "label": "lim",
                  "src": "lim",
-                 "value": 3.0648119124794014e-46,
+                 "value": 3.0026886235668335e-46,
                  "op": "atom",
                  "share": null,
                  "children": [],
@@ -14718,7 +14718,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7ff7f125bae0>",
+       "value": "<generator object <genexpr> at 0x7f6b38588ac0>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -16137,7 +16137,7 @@
   "U64:portal_kinetic_ratio": {
    "label": "k",
    "src": "k",
-   "value": 4.214988350460947e-14,
+   "value": 4.288304993889186e-14,
    "op": "atom",
    "share": null,
    "children": [],
@@ -16146,7 +16146,7 @@
   "U64:eps_max": {
    "label": "eps_max",
    "src": "eps_max",
-   "value": 4.870816972491977e-06,
+   "value": 4.828999574226994e-06,
    "op": "atom",
    "share": null,
    "children": [],
@@ -16155,7 +16155,7 @@
   "U64:portal_contact_ratio": {
    "label": "c",
    "src": "c",
-   "value": 7.427928791647026e-07,
+   "value": 7.918021529631766e-07,
    "op": "atom",
    "share": null,
    "children": [],
@@ -16164,7 +16164,7 @@
   "U64:lam_max_contact": {
    "label": "lam_max_c",
    "src": "lam_max_c",
-   "value": 0.00035584083794845174,
+   "value": 0.0003446524062651398,
    "op": "atom",
    "share": null,
    "children": [],
@@ -16191,7 +16191,7 @@
   "U64:higgs_mixing_angle": {
    "label": "th",
    "src": "th",
-   "value": 2.044686013053832e-12,
+   "value": 2.086988974116215e-12,
    "op": "atom",
    "share": null,
    "children": [],
@@ -16481,7 +16481,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7ff7e9b76400>",
+     "value": "<generator object <genexpr> at 0x7f6b30be7850>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -20829,7 +20829,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7ff7e9cbbb00>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f6b30b48220>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -23799,7 +23799,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7ff7f1072160>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f6b30cf5620>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -25894,10 +25894,11 @@
    "U56:np": -79.65910030385565,
    "U53:a2_a3_meet": 3.0667099197149965,
    "U40:nu_inverse": 0.09192421833855327,
+   "U69:indirect_detection": 0.022699449608432305,
    "U60:moduli_last": -0.02219637376733232,
-   "U57:cores": -0.0030712038726109425,
-   "U48:lensing_S8_DES": -3.775190349220022e-05,
-   "U48:lensing_S8_Planck": -3.4847910890256594e-05
+   "U57:cores": -0.0028379523661048837,
+   "U48:lensing_S8_DES": -6.474654146160214e-05,
+   "U48:lensing_S8_Planck": -5.976603834056954e-05
   },
   "g_s": {
    "U40:nu_osc_scale": 2767.0903800924093,
@@ -25906,12 +25907,12 @@
    "U4:n_s": 3.6029030358770666,
    "U40:nu_inverse": -1.9094856314495952,
    "U60:moduli_last": 0.5121629617474163,
-   "U57:cores": 0.11274916935299467,
+   "U57:cores": 0.1266191532836896,
    "U4:running": 0.04781045280188852,
    "U69:indirect_detection": -0.022699449608432305,
    "U55:knob_up": -0.0016784572402770012,
-   "U48:lensing_S8_DES": 0.0005575198543938947,
-   "U48:lensing_S8_Planck": 0.0005146337116457285
+   "U48:lensing_S8_DES": 0.0007294153104853145,
+   "U48:lensing_S8_Planck": 0.0006733064404906835
   },
   "knob_MN3": {
    "U40:nu_osc_scale": -1220.496198134501,
@@ -25921,10 +25922,11 @@
   "p": {
    "U40:nu_osc_scale": 9.394866971897834,
    "U53:a2_a3_meet": -0.29129617634067434,
-   "U57:cores": -0.008594288100279741,
+   "U69:indirect_detection": 0.022699449608432305,
    "U40:nu_inverse": -0.0067041142383305495,
-   "U48:lensing_S8_DES": -0.00010232667035925393,
-   "U48:lensing_S8_Planck": -9.445538795560529e-05
+   "U57:cores": -0.004684464505072707,
+   "U48:lensing_S8_DES": -0.00010444372222639932,
+   "U48:lensing_S8_Planck": -9.640958975598571e-05
   },
   "knob_ckmd": {
    "U42:CKM": -0.1712102260576453
@@ -25941,14 +25943,9 @@
   "knob_OmegaL": {
    "U44:dark_energy_Omega_Lambda": 54.794520547946725
   },
-  "dark_mismatch": {
-   "U57:cores": 0.0086917035834016,
-   "U48:lensing_S8_DES": 0.00010340606604319892,
-   "U48:lensing_S8_Planck": 9.545175327918534e-05
-  },
   "knob_S8": {
-   "U48:lensing_S8_DES": -10.563735461766024,
-   "U48:lensing_S8_Planck": -9.751140426245577
+   "U48:lensing_S8_DES": -10.563735440986312,
+   "U48:lensing_S8_Planck": -9.751140407064254
   },
   "knob_w0": {
    "U50:sound": -0.22235351365652273,
@@ -25974,7 +25971,7 @@
    "U56:np": -1871.538763725033
   },
   "knob_mgD": {
-   "U57:cores": 0.0002333887164114091
+   "U57:cores": 0.00012725205720213973
   },
   "knob_zGM": {
    "U60:moduli_axionDR": -3.4745645470124455,
@@ -26020,18 +26017,16 @@
    "knob_OmegaL": 54.794520547946725
   },
   "U48:lensing_S8_DES": {
-   "knob_S8": -10.563735461766024,
-   "g_s": 0.0005575198543938947,
-   "dark_mismatch": 0.00010340606604319892,
-   "p": -0.00010232667035925393,
-   "W0": -3.775190349220022e-05
+   "knob_S8": -10.563735440986312,
+   "g_s": 0.0007294153104853145,
+   "p": -0.00010444372222639932,
+   "W0": -6.474654146160214e-05
   },
   "U48:lensing_S8_Planck": {
-   "knob_S8": -9.751140426245577,
-   "g_s": 0.0005146337116457285,
-   "dark_mismatch": 9.545175327918534e-05,
-   "p": -9.445538795560529e-05,
-   "W0": -3.4847910890256594e-05
+   "knob_S8": -9.751140407064254,
+   "g_s": 0.0006733064404906835,
+   "p": -9.640958975598571e-05,
+   "W0": -5.976603834056954e-05
   },
   "U49:chronometers": {
    "knob_wa": -4.0224204508447774e-05,
@@ -26073,11 +26068,10 @@
    "W0": -79.65910030385565
   },
   "U57:cores": {
-   "g_s": 0.11274916935299467,
-   "dark_mismatch": 0.0086917035834016,
-   "p": -0.008594288100279741,
-   "W0": -0.0030712038726109425,
-   "knob_mgD": 0.0002333887164114091
+   "g_s": 0.1266191532836896,
+   "p": -0.004684464505072707,
+   "W0": -0.0028379523661048837,
+   "knob_mgD": 0.00012725205720213973
   },
   "U59:coupled": {
    "knob_w0": 1.2974561921606436e-06
@@ -26096,7 +26090,9 @@
    "knob_wa": 0.022068742380720444
   },
   "U69:indirect_detection": {
-   "g_s": -0.022699449608432305
+   "W0": 0.022699449608432305,
+   "g_s": -0.022699449608432305,
+   "p": 0.022699449608432305
   },
   "U74:katrin": {
    "g_s": 2.1543542007384733e-06
@@ -26107,14 +26103,14 @@
    {
     "pair": "proton mass [GeV]",
     "visible": 0.93827208943,
-    "dark": 5276.203825039884,
-    "ratio": 5623.319594047794
+    "dark": 5169.255945710029,
+    "ratio": 5509.3357288826
    },
    {
     "pair": "electron mass [GeV]",
     "visible": 0.0005109989506900001,
-    "dark": 296.19261169361073,
-    "ratio": 579634.4812326188
+    "dark": 290.1888308041256,
+    "ratio": 567885.3751309756
    },
    {
     "pair": "fine-structure constant",
@@ -26137,8 +26133,8 @@
    {
     "pair": "recombination temperature [GeV]",
     "visible": 2.6e-10,
-    "dark": 0.0008415126276563124,
-    "ratio": 3236587.029447356
+    "dark": 0.00082445528985408,
+    "ratio": 3170981.8840541537
    },
    {
     "pair": "radiation (extra N_eff)",
@@ -26149,8 +26145,8 @@
    {
     "pair": "Higgs mass [GeV]",
     "visible": 125.2,
-    "dark": 72570237.05032387,
-    "ratio": 579634.4812326188
+    "dark": 71099248.96639815,
+    "ratio": 567885.3751309756
    }
   ],
   "P2_shapes": [
@@ -26240,7 +26236,6 @@
     "U55:knob_up",
     "U57:cores",
     "U60:moduli_last",
-    "U69:indirect_detection",
     "U74:katrin"
    ],
    [
@@ -27939,15 +27934,15 @@
   },
   "U48:lensing_S8_DES": {
    "kind": "pull",
-   "residual": 1.7312788719670107,
-   "margin": -0.14428681279703867,
-   "pull": 1.7312788719670107
+   "residual": 1.7312787392405142,
+   "margin": -0.14428688946088739,
+   "pull": 1.7312787392405142
   },
   "U48:lensing_S8_Planck": {
    "kind": "pull",
-   "residual": -1.7095887335689077,
-   "margin": -0.15689434565659693,
-   "pull": -1.7095887335689077
+   "residual": -1.7095888560856738,
+   "margin": -0.1568942739921321,
+   "pull": -1.7095888560856738
   },
   "U48:extra_radiation": {
    "kind": "pull",
@@ -27957,14 +27952,14 @@
   },
   "U48:dark_condensation": {
    "kind": "bound",
-   "residual": 6.029778713119475e-61,
-   "margin": -13.866098036022953,
+   "residual": 7.400084161958433e-61,
+   "margin": -13.845619929925371,
    "pull": null
   },
   "U48:self_interaction": {
    "kind": "bound",
-   "residual": 1.3327078224206917e-76,
-   "margin": -17.47092542383576,
+   "residual": 2.4634332625098936e-76,
+   "margin": -17.409491105543015,
    "pull": null
   },
   "U48:lace_photon_eps": {
@@ -27975,8 +27970,8 @@
   },
   "U48:lace_Higgs": {
    "kind": "bound",
-   "residual": 2.0860749876610984e-106,
-   "margin": -24.33387355533726,
+   "residual": 2.0860749876623434e-106,
+   "margin": -24.3338735553372,
    "pull": null
   },
   "U48:lace_neutrino": {
@@ -28060,19 +28055,19 @@
   "U69:indirect_detection": {
    "kind": "bound",
    "residual": 0.0,
-   "margin": -628.2250076847167,
+   "margin": -654.5713857886878,
    "pull": null
   },
   "U72:lyman_alpha": {
    "kind": "bound",
-   "residual": 4.6795037598704364e-11,
-   "margin": -2.3785243952819295,
+   "residual": 5.742950663133505e-11,
+   "margin": -2.3580462891843483,
    "pull": null
   },
   "U68:direct_detection": {
    "kind": "bound",
-   "residual": 2.1231501761724416e-22,
-   "margin": -4.990397112793303,
+   "residual": 2.605649517115458e-22,
+   "margin": -4.969919006695722,
    "pull": null
   },
   "U70:stellar_axion": {
@@ -28095,8 +28090,8 @@
   },
   "U64:portal_kinetic": {
    "kind": "bound",
-   "residual": 1.76996136426064e-124,
-   "margin": -28.494959381301552,
+   "residual": 2.1030841863908877e-124,
+   "margin": -28.477714660377274,
    "pull": null
   },
   "U64:portal_higgs": {
@@ -28197,14 +28192,14 @@
   },
   "U57:cores": {
    "kind": "bound",
-   "residual": 1.7513308290765227e-05,
-   "margin": -1.0952540735623522,
+   "residual": 9.542900947988822e-06,
+   "margin": -1.1559708264675146,
    "pull": null
   },
   "U57:cluster": {
    "kind": "bound",
-   "residual": 4.811764135848193e-56,
-   "margin": -12.737370142658085,
+   "residual": 8.840380426596859e-56,
+   "margin": -12.676543529726008,
    "pull": null
   },
   "U57:plasma": {

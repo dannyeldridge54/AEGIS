@@ -1,7 +1,7 @@
 {
  "T1": {
   "PASS": true,
-  "seconds": 2.9,
+  "seconds": 7.7,
   "info": {
    "quiver_onehost_lbu": [
     16,
@@ -23,25 +23,25 @@
  },
  "T2": {
   "PASS": true,
-  "seconds": 0.5,
+  "seconds": 1.4,
   "info": {
-   "u72": 0.0008415126276563124,
+   "u72": 0.00082445528985408,
    "mw": -0.5634287786987168
   }
  },
  "T3": {
   "PASS": true,
-  "seconds": 1.0,
+  "seconds": 2.7,
   "info": {
    "unplaced": [],
    "nodes": 730,
    "terms": 319,
-   "seconds": 1.01
+   "seconds": 2.72
   }
  },
  "T4": {
   "PASS": true,
-  "seconds": 0.5,
+  "seconds": 1.4,
   "info": {
    "rings": [
     "R1",
@@ -79,7 +79,7 @@
  },
  "T7": {
   "PASS": true,
-  "seconds": 2.4,
+  "seconds": 6.2,
   "info": {
    "examine": true,
    "fit": true,
@@ -95,16 +95,16 @@
  },
  "T8": {
   "PASS": true,
-  "seconds": 0.7,
+  "seconds": 2.0,
   "info": {
    "recovered": 1.0,
    "rerun_improved": 0,
-   "seconds": 0.38
+   "seconds": 1.05
   }
  },
  "T10": {
   "PASS": true,
-  "seconds": 12.1,
+  "seconds": 24.4,
   "info": {
    "seq_markov": true,
    "seq_odd_fib": true,
@@ -122,7 +122,7 @@
  },
  "T11": {
   "PASS": true,
-  "seconds": 0.1,
+  "seconds": 0.3,
   "info": {
    "PASS": true,
    "planted_p_holm": 0.0,

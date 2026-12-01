@@ -1,6 +1,6 @@
 # Dissection of the UFE field: quiver_onehost_lbu
 
-730 nodes; 319 equations taken apart into their terms; 31 unit-to-unit strings; built in 1.0 s.
+730 nodes; 319 equations taken apart into their terms; 31 unit-to-unit strings; built in 0.67 s.
 
 ## Through time: Big Bang to today
 | ring | era | units | lights IN | not IN | hands to later rings |
@@ -26,14 +26,14 @@
 ## Visible and dark side by side (P1)
 | pair | visible | dark | dark/visible |
 |---|---|---|---|
-| proton mass [GeV] | 0.9383 | 5276 | 5623 |
-| electron mass [GeV] | 0.000511 | 296.2 | 5.796e+05 |
+| proton mass [GeV] | 0.9383 | 5169 | 5509 |
+| electron mass [GeV] | 0.000511 | 290.2 | 5.679e+05 |
 | fine-structure constant | 0.007297 | 0.0079 | 1.083 |
 | temperature ratio T_dark/T | 1 | 0.2 | 0.2 |
 | matter density omega (h^2) | 0.0225 | 0.12 | 5.333 |
-| recombination temperature [GeV] | 2.6e-10 | 0.0008415 | 3.237e+06 |
+| recombination temperature [GeV] | 2.6e-10 | 0.0008245 | 3.171e+06 |
 | radiation (extra N_eff) | 3.044 | 0.3703 | 0.1217 |
-| Higgs mass [GeV] | 125.2 | 7.257e+07 | 5.796e+05 |
+| Higgs mass [GeV] | 125.2 | 7.11e+07 | 5.679e+05 |
 
 ## Patterns
 **P2: the same equation shape in different units** (9 groups):
@@ -48,7 +48,7 @@
 - U23:M_V, U22:M_s
 
 **P3: lights that move together across sectors** (2 groups):
-- U40:nu_inverse, U40:nu_osc_scale, U42:up_masses, U4:n_s, U4:running, U53:a2_a3_meet, U55:knob_down, U55:knob_up, U57:cores, U60:moduli_last, U69:indirect_detection, U74:katrin
+- U40:nu_inverse, U40:nu_osc_scale, U42:up_masses, U4:n_s, U4:running, U53:a2_a3_meet, U55:knob_down, U55:knob_up, U57:cores, U60:moduli_last, U74:katrin
 - U49:chronometers, U50:sound, U51:growth
 
 **P4: knots, one quantity read in 3 or more sectors** (55):

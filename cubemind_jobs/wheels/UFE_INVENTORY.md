@@ -41,7 +41,7 @@ reference passes until null: [28, 9, 2, 7, 2, 5, 1, 0, 103, 0] | fitted score 16
 - **S14 rare processes and precision (EDMs, g-2, LFV, n lifetime, n-nbar, proton decay)**: 10 lights; not IN at the fit ['U43:neutron_lifetime_beam']; held only by knobs 0 ; n/a 2
 - **S15 everyday matter (nucleons, atoms, molecules) - not in the plan sheet before the inventory**: 9 lights; not IN at the fit -; held only by knobs 0 ; n/a 4
 
-## Cost: one uncached spin of every unit = 1.00 s; slowest: U62 0.469s, U19 0.326s, U58 0.099s, U1 0.068s, U25 0.013s, U51 0.006s, U4 0.005s, U65 0.003s, U50 0.003s, U10c 0.002s, U59 0.001s, U49 0.001s
+## Cost: one uncached spin of every unit = 0.08 s; slowest: U1 0.067s, U58 0.001s, U59 0.001s, U62 0.001s, U19 0.001s, U4 0.001s, U63 0.001s, U51 0.000s, U12h 0.000s, U64 0.000s, U47 0.000s, U76 0.000s
 dependency edges: 31; documents 65; ring cache {'ring_cache_files': 1277}
 
 ## Units by epoch

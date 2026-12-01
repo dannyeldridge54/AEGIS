@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-12-01 12:38",
+ "t": "2026-12-01 12:41",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -927,18 +927,6 @@
    "prepared": [
     "CMB TT/TE/EE likelihood",
     "CMB lensing amplitude vs S8 lenses"
-   ]
-  },
-  "G37 real error bars": {
-   "source": "D goalpost",
-   "kind": "test",
-   "closes": "running: C296 MCMC (background job mcmc) over the centre dials; closes when its result passes its check",
-   "goalpost": "G37",
-   "status": "open",
-   "note": "",
-   "prepared": [
-    "MCMC chains and convergence",
-    "Bayesian evidence vs LCDM"
    ]
   },
   "G38 dark-wall direct detection": {
@@ -2223,6 +2211,18 @@
    "note": "",
    "prepared": []
   },
+  "G37 real error bars": {
+   "source": "D goalpost",
+   "kind": "test",
+   "closes": "running: C296 MCMC (background job mcmc) over the centre dials; closes when its result passes its check",
+   "goalpost": "G37",
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 12:41",
+   "prepared": [
+    "MCMC chains and convergence",
+    "Bayesian evidence vs LCDM"
+   ]
+  },
   "G25 Hubble mass of the PS field c_H > 0": {
    "source": "D goalpost",
    "kind": "calculation",
@@ -3411,6 +3411,24 @@
    "goalpost": null,
    "status": "closed",
    "note": "opened when G51 closed | closed by the wheel 2026-12-01 11:05",
+   "prepared": []
+  },
+  "[G37 opened] MCMC chains and convergence": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "MCMC chains and convergence",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G37 closed",
+   "prepared": []
+  },
+  "[G37 opened] Bayesian evidence vs LCDM": {
+   "source": "prepared cup",
+   "kind": "derivation",
+   "closes": "Bayesian evidence vs LCDM",
+   "goalpost": null,
+   "status": "open",
+   "note": "opened when G37 closed",
    "prepared": []
   }
  }
