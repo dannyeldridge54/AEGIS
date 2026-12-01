@@ -2557,3 +2557,34 @@ Rest field, W0 overridden through field.wire(over=...), lights compared with W0 
 **Bug list for the next session.**
 - The SERAPIS N* math-domain crash at low W0 (one-host).
 - The one-host's W0 does not thread into m32.
+
+## C223 — not a bug, a lead: the one-host's m32 is set by g_s, and at g_s ≈ 0.084 blow-up inflation fits COBE (scan, no claim)
+
+**The "bug" from C222 is physics.**
+- On the dP3 branch the volume comes from the LVS closure, Vol ∝ W0 e^{a τ_s}.
+- So m32 = √(g_s/8π) W0 M_P/Vol ∝ e^{−a τ_s}: W0 cancels.
+- The one-host's gravitino mass is set by g_s and χ through τ_s = (ξ/2)^{2/3}/g_s, not by W0. No wiring fix needed.
+
+**Scan of g_s on the one-host** (rest field; blow-up A_s from blowup.py at N* = 55, χ 72):
+
+| g_s | Vol | m32 | blow-up A_s / observed | n_s | not IN (rest) |
+|---|---|---|---|---|---|
+| 0.12 | 4.5e4 | 3.7e13 | ×6550 | 0.964 | 65 |
+| 0.10 | 3.9e5 | 3.9e12 | ×103 | 0.964 | 70 |
+| 0.09 | 1.6e6 | 9.0e11 | ×6.6 | 0.964 | 72 |
+| 0.086 | 3.2e6 | 4.5e11 | ×1.8 | 0.964 | 71 |
+| 0.08 | 9.6e6 | 1.4e11 | ×0.21 | 0.964 | 70 |
+
+**Lead.** Near g_s ≈ 0.084 (Vol ~ 4e6, m32 ~ 3e11), blow-up inflation on the one-host hits COBE with n_s = 0.964 and r ~ 1e-10, and passes the C206 barrier. G49 has a concrete exit inside the model.
+
+**Its cost on the current board** (rest, inflaton still SERAPIS):
+- Breaks: U19 BBN (Yp, D/H), U24 N_eff, U53 a2_a3_meet, U9w window, U36 asymmetry_tuning. The U4/U39 inflation lights get worse too, but they still score the SERAPIS thread and would be re-scored with the blow-up inflaton.
+- Improves: U22.
+- BBN and N_eff probably move through the modulus (T_d, axion DR), which a z re-fit may absorb.
+
+**Next session.**
+1. Wire the blow-up inflaton as an inflation branch (U4, U39 read it).
+2. Fit-all the one-host at g_s ≈ 0.084, with z and the knobs free.
+3. See whether BBN, N_eff and the a2/a3 meeting come back.
+
+This is the most promising open thread from tonight.
