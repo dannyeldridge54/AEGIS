@@ -20,6 +20,15 @@ def normalise(text):
     t = re.sub(r'(\w)\s*\^\s*', r'\1^', t)
     return t
 
+KEEP = {'pi', 'oo'}
+def _locals(part):
+    """every identifier is a plain symbol unless it is a known function or constant (so N, E, S, Q, O are symbols, not sympy objects)"""
+    d = {}
+    for name in set(re.findall(r'[A-Za-z_][A-Za-z_0-9]*', part)):
+        if name in FUNCS and name not in ('E', 'I') and (name in KEEP or callable(FUNCS[name])): d[name] = FUNCS[name]
+        else: d[name] = sp.Symbol(name)
+    return d
+
 def parse(text):
     """-> list of dict(text, lhs, rhs, residual, kind) ; raises ValueError with a plain message"""
     t = normalise(text)
@@ -32,10 +41,10 @@ def parse(text):
                 rel = op; break
         try:
             if rel:
-                l, r = part.split(rel, 1); L = parse_expr(l, local_dict=dict(FUNCS), transformations=TRANS); R_ = parse_expr(r, local_dict=dict(FUNCS), transformations=TRANS)
+                l, r = part.split(rel, 1); L = parse_expr(l, local_dict=_locals(part), transformations=TRANS); R_ = parse_expr(r, local_dict=_locals(part), transformations=TRANS)
                 out.append(dict(text=part, lhs=L, rhs=R_, rel='=' if rel in ('=', '==') else rel, residual=(L - R_) if rel in ('=', '==') else None))
             else:
-                E = parse_expr(part, local_dict=dict(FUNCS), transformations=TRANS); out.append(dict(text=part, lhs=E, rhs=None, rel=None, residual=None))
+                E = parse_expr(part, local_dict=_locals(part), transformations=TRANS); out.append(dict(text=part, lhs=E, rhs=None, rel=None, residual=None))
         except Exception as e: raise ValueError(f'could not read "{part}": {type(e).__name__}: {e}')
     return out
 
