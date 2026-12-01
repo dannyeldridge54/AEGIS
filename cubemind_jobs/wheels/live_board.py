@@ -157,7 +157,7 @@ def _u4_safe(C, dN_eff):
         if not _U4_KEYS: _U4_KEYS.extend(out.keys())
         return dict(out, u4_wall=0.0)
     except (ValueError, ZeroDivisionError):
-        if not _U4_KEYS: raise
+        if not _U4_KEYS: _U4_KEYS.extend(u4(1.25e-6, 0.0).keys())   # C256: learn the output names at the adopted point (rings.ADOPTED C) when the first call of a process is already a wall (was: re-raise -> crash)
         return dict({k: (L['OUT'] if k.startswith('light_') else 0.0) for k in _U4_KEYS}, u4_wall=1.0)
 def _u4_branch(out, infl_ns, r_infl, infl_As):
     """C227: when the inflation branch carries its own n_s (blow-up), U4's inflation lights read it; every other U4 term is untouched."""
