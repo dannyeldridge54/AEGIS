@@ -484,10 +484,10 @@ def u61(m32, Vol, T_rh, knob_zGM=0.0, knob_B=0.0):
     """C189: the sky backgrounds - FIRAS spectrum (late energy injection), intergalactic magnetic field (magnetogenesis), the optical glow (axion background)."""
     import moduli_dr as MD_
     c = MD_.calc(m32, Vol, T_rh, z=knob_zGM or 1.0); T_mu = 2.348e-13*2e6   # energy injected after z ~ 2e6 distorts the CMB spectrum
-    B_lo = json.load(open(os.path.join(HERE, 'data_registry.json')))['IGMF_lower_G'][0]
+    R_ = json.load(open(os.path.join(HERE, 'data_registry.json'))); B_lo = R_['IGMF_lower_G'][0]; mu95, y95, cob = R_['FIRAS_mu_95'][0], R_['FIRAS_y_95'][0], R_['COB_excess_nW']   # C189: registry, not constants
     return dict(T_d_vs_mu_era=c['T_d']/T_mu, light_FIRAS=L['IN'] if c['T_d'] > T_mu else L['EDGE'],
                 B_today_G=knob_B, light_IGMF=L['IN'] if B_lo <= knob_B <= 1e-9 else (L['EDGE'] if B_lo/10 <= knob_B <= 1e-9 else L['OUT']),
-                axion_energy_nW=c['dN_axion']*0.227*0.2604*1.602e-19*2.998e10/(4*math.pi)*1e4*1e9)
+                axion_energy_nW=c['dN_axion']*0.227*0.2604*1.602e-19*2.998e10/(4*math.pi)*1e4*1e9, FIRAS_mu_limit=mu95, FIRAS_y_limit=y95, COB_excess_room_nW=cob[0] + 2*cob[1])
 
 def u53(sin2w_pred, a23_split, hyperD7_dev=9.9):
     """C148 (PREREG_C148): weak mixing angle and alpha2/alpha3 meeting at the string scale for a del Pezzo quiver (singular point, equal couplings)."""
@@ -608,7 +608,7 @@ rows = [
  ('U58 does the sound ruler drift with time (C183)', E('U58', ['w0_thread', 'wa_thread'], ['beta_drift', 'sigma_drift', 'beta_drift_LCDM', 'sigma_drift_LCDM', 'light_drift'], __import__('sound').u58), 'OPEN'),
  ('U59 dark radiation <-> ruler <-> drift <-> H0 (C184)', E('U59', ['w0_thread', 'wa_thread'], ['dNeff_coupled', 'H0_coupled', 'beta_coupled', 'sigma_coupled', 'light_coupled'], __import__('sound').u59), 'OPEN'),
  ('U60 the last reheating: volume modulus split + axion dark radiation (C186)', E('U60', ['m32', 'Vol', 'T_rh', 'knob_zGM', 'knob_zD'], ['m_taub', 'T_d_moduli', 'dN_axion', 'dark_split', 'z_needed', 'zD_ratio_needed', 'light_moduli_axionDR', 'light_moduli_split', 'light_moduli_last'], __import__('moduli_dr').u60), 'OPEN'),
- ('U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)', E('U61', ['m32', 'Vol', 'T_rh', 'knob_zGM', 'knob_B'], ['T_d_vs_mu_era', 'B_today_G', 'axion_energy_nW', 'light_FIRAS', 'light_IGMF'], u61), 'OPEN'),
+ ('U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)', E('U61', ['m32', 'Vol', 'T_rh', 'knob_zGM', 'knob_B'], ['T_d_vs_mu_era', 'B_today_G', 'axion_energy_nW', 'FIRAS_mu_limit', 'FIRAS_y_limit', 'COB_excess_room_nW', 'light_FIRAS', 'light_IGMF'], u61), 'OPEN'),
  ('U51 growth and G drift', E('U51', ['w0_thread', 'wa_thread'], ['chi2_growth', 'pull_G_drift', 'light_growth', 'light_G_drift'], __import__('interlace').u51), 'OPEN'),
  ('U52 gravity sector', E('U52', ['m32', 'Vol'], ['m_modulus_GeV', 'fifth_force_range_m', 'light_fifth_force', 'light_moduli_BBN', 'light_GW_speed'], u52), 'OPEN'),
  ('U54 direct searches and bounds', E('U54', ['mnu1_pred_eV', 'm32', 'Vol', 'seq_power', 'ps_restored'], ['m_bb_lo_eV', 'm_bb_hi_eV', 'soft_scale_GeV', 'light_0vbb', 'light_LHC_wino', 'light_nHz_GW'], u54), 'OPEN'),

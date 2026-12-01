@@ -1808,3 +1808,8 @@ Gaps that were not on any list:
   - **Energy conservation:** the modulus splits into axion, visible and dark shares 0.2/0.4/0.4 at z = 1 (sums to 1). The fit wants ~0.03/0.94/0.003.
   - **Thermodynamic ordering:** monotone, nothing out of order. IN.
 - **Reading:** the windows obey the laws (flatness, energy, ordering). Beyond the built-in ladder they show no extra numerical pattern. M_N3 ≈ M_P Vol^(-7/6) is the one recurring hint.
+- Loop tick 1 (20:00):
+  - No failures.
+  - Every wall is now classified: U22 → G61, U40 → G49, U43 → G57, U44 → G45/G58, U48 S8 → G22, U50 → z/w0.
+  - U61 reads FIRAS μ/y and the COB room from the registry (not constants).
+  - Still uncovered: U29 (theory), O3 poles (tool), U57:plasma (knob_mgD enters the containers next turn), and the unread data (DESI w0wa ×3, τ_reio, 2 retired entries).
