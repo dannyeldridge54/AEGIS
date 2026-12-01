@@ -2462,3 +2462,22 @@ The chance that a random phase lands within a factor 2 of the needed value is ab
 - Mirror: OUT.
 - G24 stays the deepest shared wall, now quantified.
 - Teeth all pass except T8 (repo copy), fixed by this commit. Gate cards regenerated.
+
+## C218 — the blow-up COBE overshoot is convention-free (lock PREREG_C218): C208 stands, G50 is OUT
+
+The blow-up inflation energy can be written through the physical gravitino mass: V0 = β m32² M_P²/Vol, with Vol = (M_P/M_s)². Both m32 and M_s are physical scales the engine uses elsewhere, so V0 does not depend on the frame or g_s convention, apart from the physical β = 3ξ/(4 g_s^{3/2}).
+- At the mirror (m32 2.54e13 GeV, Vol 6.65e4): V0^{1/4} = 6.5e14 GeV.
+- ε* = 2.8–4.1e-12 for N* = 60–50.
+- So (V/ε)^{1/4} = 4.6–5.0e17 GeV. Conlon–Quevedo's convention-free COBE condition (their eq. 41) is 6.6e16 GeV.
+
+| N* | overshoot via CQ eq. 41 | overshoot via blowup.py A_s | m32 that COBE needs |
+|---|---|---|---|
+| 50 | ×2340 | ×2540 | 5.0e11 GeV |
+| 55 | ×2840 | ×3080 | 4.6e11 GeV |
+| 60 | ×3370 | ×3660 | 4.2e11 GeV |
+
+The two routes agree within 10%. The referee's convention concern (C213) is answered: the engine's normalisation is pinned by its own physical m32, and CQ's string-frame g_s⁴/8π is the same physics written in other variables.
+
+**C208 stands.** Blow-up inflation on the mirror overshoots COBE by ×2300–3700 at the physical m32. It would need m32 ≈ 4–5e11 GeV, 50× lower. That conflicts with the KL bound (m32 ≥ H_inf, C206) only weakly, but strongly with the W0 the N_eff and neutrino walls pin.
+
+**G50 is restored to OUT** (C213 had downgraded it to EDGE–OUT). The mirror's inflation sector stays the wall that also drives its U60, U36 and U39 lights.
