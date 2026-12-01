@@ -2188,3 +2188,22 @@ New unit **U64** (`portal.py`, lane 3 reheating/moduli). If either portal (photo
 
 Rates are order of magnitude (declared ×10 in Γ). Source: Berezhiani & Lepidi, arXiv:0810.1317.
 - **C205 fix.** Tooth T6 caught non-finite λ_max outputs when a coupling breathes to 0. The limits are now computed at unit coupling, so they are finite and do not depend on the current value; a 1e30 sentinel means no open channel. The verdicts are unchanged.
+
+## C206 — U39 tensor ratio vs the LVS barrier (lock PREREG_C206): one-host OUT, mirror EDGE
+
+New light: U39 `light_lvs_barrier`. In LVS the volume modulus is held by a barrier V ~ m32^3 M_P, so inflation must keep H_inf ≲ m32^{3/2}/M_P^{1/2}. That bound is stronger than the KKLT H ≲ m32 that U39 already tested (Conlon, Kallosh, Linde & Quevedo, arXiv:0806.0809). Bug found on the way: inside u39 a local `m32 = H` shadowed the new m32 input, which made the first barrier read 2.6e8 instead of 8.2e10. Fixed by renaming the local.
+
+| | H_inf | H_barrier | q = H/H_b | light | r now | r_max (barrier) |
+|---|---|---|---|---|---|---|
+| mirror (rest, W0 10) | 5.47e11 | 8.19e10 | 6.7 | EDGE | 4.9e-6 (fitted thread) | 1.1e-7 (IN), 1.1e-5 (EDGE ceiling) |
+| one-host (rest, W0 10) | 5.74e12 | 1.46e11 | 39 | **OUT** | 5.37e-4 (SERAPIS, derived) | 3.5e-7 |
+
+At the fitted W0 7.8, the mirror's q rises to ~9.7, just inside EDGE.
+
+**Reading.**
+- **One-host.** Its own derived inflaton (SERAPIS plateau, r 5.4e-4) puts 39× more Hubble rate on the volume than the LVS barrier can hold. The volume would run away during inflation. This is a new structural wall (G49): keeping SERAPIS needs a different stabilisation during inflation (KL-type racetrack, not on the board), or a lower-scale inflaton.
+- **Mirror.** Its r is a fitted thread, not derived. The barrier wants r ≲ 1e-7, which points to a low-scale modulus inflaton. Kähler-moduli (blow-up) inflation gives r ~ 1e-10 (literature, from knowledge). That needs one more blow-up cycle on the host; to check: does adf9c88ce30c:x1 have a spare del Pezzo?
+- **LiteBIRD (σ(r) ~ 1e-3).** It sees neither candidate if the barrier holds. A detection of r ≳ 3e-3 would rule out both as built. That is the observational test.
+- **Correction.** C148's prediction "r separates the candidates (5.4e-4 vs ≤ 4.9e-6)" is superseded. The one-host's 5.4e-4 fails its own volume stability.
+
+Controls: 25/25 PASS.
