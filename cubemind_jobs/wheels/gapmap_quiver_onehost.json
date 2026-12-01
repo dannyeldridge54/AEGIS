@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-11-30 21:34",
+ "t": "2026-11-30 21:38",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -147,6 +147,24 @@
    "prepared": []
   },
   "U62:desi_dark_energy is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U63:scalar_dilaton is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U63:scalar_axion is OUT": {
    "source": "A lens",
    "kind": "derivation",
    "closes": "see goalposts",
@@ -1605,6 +1623,24 @@
    "prepared": []
   },
   "[gate] U62:desi_dark_energy": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U63:scalar_dilaton": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U63:scalar_axion": {
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is OUT: the physics gap behind it",

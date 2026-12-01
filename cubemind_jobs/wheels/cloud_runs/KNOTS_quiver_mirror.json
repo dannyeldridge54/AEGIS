@@ -149,7 +149,7 @@
   "target": null,
   "band": [
    0.10361713869955366,
-   0.16053981799665518
+   0.17085231799665518
   ],
   "ties": [
    "U45:LVS_closure"
@@ -162,8 +162,8 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.6693875807575194,
-   1.3447730407622691
+   0.6577369554616381,
+   1.4255179823233592
   ],
   "ties": [
    "U12h:higgs_tanb",
@@ -191,6 +191,18 @@
   "what": "chosen/assumed dial thread_amp: the band the whole field allows",
   "pinned": false
  },
+ "dial_W0": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   6.306943314150367,
+   300
+  ],
+  "ties": [],
+  "role": "?",
+  "what": "chosen/assumed dial W0: the band the whole field allows",
+  "pinned": false
+ },
  "dial_lamHD": {
   "kind": "compass",
   "target": null,
@@ -207,7 +219,7 @@
   "kind": "compass",
   "target": null,
   "band": [
-   2.838096653785296e-07,
+   1.8355563679939042e-07,
    1.0
   ],
   "ties": [
@@ -229,22 +241,6 @@
   ],
   "role": "master",
   "what": "chosen/assumed dial theta2_D: the band the whole field allows",
-  "pinned": false
- },
- "dial_W0": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   2.236010354769805,
-   300
-  ],
-  "ties": [
-   "U19:Yp19",
-   "U24:Neff",
-   "U40:nu_inverse"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial W0: the band the whole field allows",
   "pinned": false
  }
 }
