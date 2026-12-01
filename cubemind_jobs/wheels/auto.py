@@ -32,6 +32,7 @@ def slow_stages(ev):
     st = json.load(open(STATE)) if os.path.exists(STATE) else {}
     stages = {
       'controls': (['controls.py', 'boltz.py', 'song.py', 'breath.py', 'field.py', 'darkmirror.py', 'adgen.py', 'data_registry.json'], [['python', 'controls.py']]),
+      'dupes': (['field.py', 'live_board.py', 'breath.py', 'particles.py', 'wheel_config.json', 'dupes.py'], [['python', 'dupes.py']]),   # C169: same physics twice?
       'song': (['song.py', 'thread.py', 'boltz.py', 'data_registry.json'], [['python', 'song.py', 'fits'], ['env', 'SONG_SN=desy5', 'python', 'song.py', 'fits']]),
     }
     for name, (files, cmds) in stages.items():
@@ -44,6 +45,12 @@ def slow_stages(ev):
             for c, p in zip(group, ps):
                 _, err = p.communicate()
                 if p.returncode: ok = False; ev.append(f'STAGE {name} FAILED: {" ".join(c)} :: {err[-300:]}')
+        if name == 'dupes':
+            try:
+                for c_ in ('quiver_onehost', 'quiver_mirror'):
+                    D_ = json.load(open(os.path.join(HERE, 'cloud_runs', f'DUPES_{c_}.json'))); new = [(x['superseded'], x['by']) for x in D_['found'] if (x['superseded'], x['by']) != ('xi_D', 'knob_branch')]
+                    ev.append(f"dupes {c_}: control {'PASS' if D_['control_PASS'] else 'FAIL'}; new duplicates {new or 'none'}")
+            except Exception as e: ev.append(f'dupes unreadable: {e}')
         if name == 'controls':
             try:
                 C = json.load(open(os.path.join(HERE, 'cloud_runs', 'C135_controls.json'))); bad = [k for k, v in C.items() if not v.get('PASS')]

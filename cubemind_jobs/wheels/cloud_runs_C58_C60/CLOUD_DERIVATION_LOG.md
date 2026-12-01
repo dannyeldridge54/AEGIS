@@ -1481,3 +1481,11 @@ Result: LCDM fit 8 s, w0waCDM 25 s; chi2 1443.49 (same as direct CAMB) and 1439.
   these would add risk for small gains now.
 - Full fast pass (breath of both candidates, containers, gates, gap map, write-up, teething, push): 80 s warm, 155 s cold. Teething all PASS, lights and gates unchanged.
 - Note: GitHub reports the repository moved to dannyeldridge54/AEGIS; pushes to the old address still land.
+
+## C169 — solidity: regression suite, duplicate-physics check, supervisor (2026-11-30)
+- regress.py: every unit's outputs at each candidate's settings, blessed with the unit's code version and the registry/field hash. Teething T9: numbers that move with code and data
+  unchanged = DRIFT (FAIL); numbers that move with a code or data change are reported and re-blessed. First check: both candidates OK.
+- dupes.py: for every knob K and every dial D, does D still move anything while K is on? If not, D is the same physics as K. Positive control: must find xi_D <- knob_branch
+  (the pair found by hand in C167) - PASS on both; no other duplicates. Runs on the slow track whenever the field's code changes.
+- Supervisor: a scheduled reminder restarts both tracks before their 2-hour cap (next 19:57 CT) and re-schedules itself.
+- First automatic pass on the C168 engine landed 18:06: teething all PASS.

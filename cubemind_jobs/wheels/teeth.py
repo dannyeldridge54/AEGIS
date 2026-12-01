@@ -44,6 +44,8 @@ def check(cand):
             if '_pre_' not in f and os.path.basename(f) not in OOS and os.path.exists(os.path.join(W, os.path.basename(f))) and not filecmp.cmp(f, os.path.join(W, os.path.basename(f)), shallow=False)]
     missing = [os.path.basename(f) for f in glob.glob(os.path.join(HERE, '*.py')) if '_pre_' not in f and os.path.basename(f) not in OOS and not os.path.exists(os.path.join(W, os.path.basename(f)))]
     out['T8 mirror'] = (not diff and not missing, f'differ {diff}; not in repo {missing}')
+    import regress as RG   # C169 T9: numbers that moved with code and data unchanged = drift
+    r9 = RG.check(cand); out['T9 numbers hold'] = (not r9['drift'], f"drift {r9['drift'][:4]}; expected changes re-blessed {r9.get('changed', [])[:4]}")
     return out
 if __name__ == '__main__':
     import breathe_all as BA

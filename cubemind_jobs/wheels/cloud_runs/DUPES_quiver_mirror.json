@@ -1,0 +1,13 @@
+{
+ "found": [
+  {
+   "superseded": "xi_D",
+   "by": "knob_branch",
+   "moves_when_off": [
+    "U48:extra_radiation",
+    "U4:dNeff"
+   ]
+  }
+ ],
+ "control_PASS": true
+}
