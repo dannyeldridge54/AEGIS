@@ -338,10 +338,10 @@
   "2020-02"
  ],
  "tau_n_bottle": [
-  877.75,
-  0.34,
-  "UCNtau (PRL 2021), s",
-  "2021-10"
+  877.83,
+  0.28,
+  "UCNtau full data, Phys. Rev. C 111, 045501 (2025); 877.83 +- 0.22 stat +0.20/-0.17 sys (combined ~0.28)",
+  "2025-07"
  ],
  "tau_n_beam": [
   887.7,
@@ -384,7 +384,8 @@
   0.12,
   0.0012,
   "Planck 2018 TT,TE,EE+lowE+lensing",
-  "2018"
+  "2018",
+  "checked 2026-11-30: kept CMB-only (P-ACT 0.118+-0.001 includes DESI DR1 BAO; U50 fits DESI itself)"
  ],
  "Omega_L": [
   0.6847,
@@ -557,7 +558,8 @@
   0.143,
   0.0011,
   "Planck 2018 TT,TE,EE+lowE+lensing Omega_m h^2",
-  "2018"
+  "2018",
+  "checked 2026-11-30: kept CMB-only Planck 2018 (P-ACT 2503.14452 folds in DESI BAO, which U50 already fits - no double count)"
  ],
  "S8_DESY3": [
   0.776,
@@ -569,7 +571,8 @@
   0.832,
   0.013,
   "Planck 2018",
-  "2018"
+  "2018",
+  "checked 2026-11-30: still the CMB S8 reference"
  ],
  "BR_h_inv_95": [
   0.107,
@@ -637,7 +640,8 @@
   0.0544,
   0.0073,
   "Planck 2018 TT,TE,EE+lowE+lensing, arXiv:1807.06209",
-  "2018-07"
+  "2018-07",
+  "checked 2026-11-30: Planck 2018 lowE still the standard CMB tau"
  ],
  "FIRAS_mu_95": [
   9e-05,

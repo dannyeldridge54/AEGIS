@@ -3,7 +3,7 @@ Rows: every wall (lens not IN) with the knob containers that hold it (contained)
 dial and target, every goalpost still open, every registry datum no unit reads, every datum older than the refresh line.
 python gaps.py [cand ...] -> cloud_runs/GAPS_<cand>.json + .md"""
 import json, os, sys, glob, re, collections
-HERE = os.path.dirname(os.path.abspath(__file__)); STALE = '2025-06'
+HERE = os.path.dirname(os.path.abspath(__file__)); STALE = '2025-06'   # entries with a 5th field 'checked <date>' count as refreshed
 def J(p):
     p = os.path.join(HERE, p); return json.load(open(p)) if os.path.exists(p) else {}
 KIND = [   # C189: what kind of work closes a wall that no knob container holds directly (first match wins)
@@ -40,9 +40,9 @@ def run(cand):
     _, d, der, src, where, F = FD.wire(cand, quiet=True)
     dials = dict(assumption=sorted(k for k, w in where.items() if w == 'assumption'), target=sorted(k for k, w in where.items() if w == 'target'), unwired=sorted(k for k, w in where.items() if w == 'UNWIRED'))
     code = ''.join(open(f).read() for f in glob.glob(os.path.join(HERE, '*.py')) if '_pre_' not in f)
-    import wheel as WH_; retired = set(WH_.CFG.get('retired_registry', []))
+    import wheel as WH_; retired = set(WH_.CFG.get('retired_registry', [])) | set(WH_.CFG.get('context_registry', {}))
     unread = sorted(k for k in R if k not in retired and not re.search(r"['\"]" + re.escape(k) + r"['\"]", code))
-    stale = sorted((k, v[3]) for k, v in R.items() if isinstance(v, list) and len(v) > 3 and isinstance(v[3], str) and v[3][:4].isdigit() and v[3] < STALE)
+    stale = sorted((k, v[3]) for k, v in R.items() if isinstance(v, list) and len(v) > 3 and isinstance(v[3], str) and v[3][:4].isdigit() and v[3] < STALE and not (len(v) > 4 and 'checked' in str(v[4])))
     lights = {k: v['light'] for k, v in G.items()}
     gopen = [dict(id=g['id'], name=g['name'], not_in=[l for l in g.get('lights', []) if lights.get(l, 'missing') != 'IN']) for g in GP]
     gopen = [g for g in gopen if g['not_in']]

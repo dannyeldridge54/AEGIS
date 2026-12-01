@@ -1819,3 +1819,9 @@ Gaps that were not on any list:
   - At (−0.8, −0.7) it is IN. All three fits sit inside the knob_w0/wa container.
   - Read with C183/C184/C186: in the compressed fit, extra radiation from the volume-modulus axion absorbs the same mismatch. These published ellipses assume no extra radiation, so U62 and U59 measure the same tension from two sides.
   - alpha_s_lattice and m_tau_over_m_mu are marked retired in the gap table.
+- Loop tick 3 (20:15):
+  - Neutron lifetime (bottle) refreshed to UCNτ full data, 877.83 ± 0.28 s (Phys. Rev. C 111, 045501, 2025); was 877.75 ± 0.34. The beam-bottle gap stays ~10 s (U43).
+  - Ω_m and Ω_c are deliberately kept CMB-only (Planck 2018). The P-ACT values (2503.14452) fold in DESI BAO, which U50 already fits, so using them would double-count.
+  - τ_reio is classified as context: reionization is astrophysical and the field does not predict it. It is noted for U59/U62.
+  - Every registry datum is now read by a unit (unread = 0). Stale entries: 59 left for E18 refresh ticks.
+  - The engine is slow but alive: the first fast turn after the restart is still breathing, competing with the metronome for CPU.
