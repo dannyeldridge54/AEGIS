@@ -3168,3 +3168,15 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
   - 47 reach R² > 0.99.
 - **Reading:** the monomial path finds the product-of-powers laws. Sums, square roots of sums, exponentials and trigonometric forms are mostly missed by the short GP. Published modern methods reach roughly 20–70 % exact on this set, so this sits in the low-middle.
 - **Next upgrades** (not run): the AI Feynman tricks (separability, symmetry and dimensional reduction) before GP, and a longer GP budget.
+
+## R3 research note — the μ-term and Z in the sequestered LVS (literature, 2026-12-01; no computation)
+- **Source:** Aparicio, Cicoli, Krippendorf, Maharana, Muia, Quevedo, arXiv:1409.1931, §3.3.4.
+- **Kähler (Giudice–Masiero) route** (their Eq. 3.25): μ̂ = (m_3/2 Z − F̄ ∂Z)(K̃_Hu K̃_Hd)^(−1/2).
+  - For D3-branes at a singularity, μ̂ is of order the gaugino mass M_1/2 ≈ c m_3/2 (m_3/2/M_P) [ln(M_P/m_3/2)]^(3/2), with an O(1) coefficient z.
+  - Bμ̂ scales like the soft scalar masses squared.
+  - The flux-induced μ vanishes for D3-branes at singularities.
+- **What this means for knob_zGM = 6.4:**
+  - Our Z is the coefficient of the H_u H_d Kähler term that sets the volume modulus's decay to Higgs pairs. That decay dilutes the axion dark radiation; see also Cicoli–Conlon–Quevedo 1208.3562 and Higaki–Takahashi.
+  - The literature takes z = O(1) as natural and gives no mechanism for z ≈ 4–6.
+  - With the quiver's three Higgs arrows the requirement drops to about 3.7 (computed earlier today). That is still above natural.
+- **Status:** calculated but not explained. The knob stays. A large z would need either several light Higgs pairs (the dP3 phases with more arrows) or a desequestered Kähler term. Each would be its own lock.
