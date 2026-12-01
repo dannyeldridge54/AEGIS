@@ -44,7 +44,7 @@ def _dil(r):
 def dilations(r): return dict(_dil(float(r)))
 def _dilations(r):
     L0 = lam_qcd(1.0); LD = lam_qcd(r)
-    d_p = max(LD/L0*0.938, 3*MQ['u']*r)/0.938 if r != 1 else 1.0
+    d_p = max(LD/L0*0.938, (2*MQ['u'] + MQ['d'])*r)/0.938 if r != 1 else 1.0   # C199 (referee R1): a proton is uud, not uuu
     da_inv = AINV0 - sum(2*nc*q2/(3*math.pi)*min(math.log(r), max(0.0, math.log(MZ/m))) for _, m, nc, q2 in FERM)
     return dict(d_e=r, d_a=AINV0/da_inv, d_p=d_p, Lambda_vis=L0, Lambda_dark=LD)
 def control():
@@ -186,3 +186,17 @@ def ionization_table_control():   # table vs direct solve at off-grid points
 
 def plasma_wall_control():   # C182: the rule reproduces 2411.11958 at 1 TeV
     import math; a = 6.2e-29*1000**2; ref = (2.8e-14*1000)**2/(4*math.pi); return dict(ok=abs(a/ref-1) < 0.01, ratio=a/ref)
+
+# ---- C199 (referee R3): ion-ion scattering through a massive dark photon - Tulin-Yu-Zurek classical (repulsive) / Born forms, not a Coulomb log ----
+def yukawa_sigma_m(d_a, d_p, v_kms, m_g_eV):
+    import math
+    aD = d_a/137.035999; mX = d_p*0.93827209; v = v_kms/299792.458; mg = m_g_eV*1e-9
+    if mg <= 0: return coulomb_sigma_m(d_a, d_p, v_kms)
+    if mX*v >= mg:   # classical regime (TYZ 1302.3898, repulsive)
+        b = 2*aD*mg/(mX*v*v)
+        s = (2*math.pi/mg**2)*b*b*math.log(1 + b**-2) if b < 1 else (math.pi/mg**2)*(math.log(2*b) - math.log(max(math.log(2*b), 1e-9)))**2
+    else:            # Born
+        R = mX*v/mg; s = 8*math.pi*aD**2/(mX**2*v**4)*(math.log(1 + R*R) - R*R/(1 + R*R))
+    return s*0.3894e-27/(mX*1.78266192e-24)
+def yukawa_control():   # tiny m_g reproduces the Coulomb form with ln(Lambda) of the same order
+    a = yukawa_sigma_m(1.07, 58.3, 30, 1e-15); b = coulomb_sigma_m(1.07, 58.3, 30); return dict(ratio=a/b, ok=0.3 < a/b < 3)

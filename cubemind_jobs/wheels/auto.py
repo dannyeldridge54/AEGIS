@@ -74,10 +74,13 @@ def slow_stages(ev):
         if ok: st[name] = fp
     json.dump(st, open(STATE, 'w'), indent=1)
 POOL = None
-def _par(script, cands):   # C181: run one bookkeeping script for every candidate at once
+_PAR_ERR = []
+def _par(script, cands):   # C181: run one bookkeeping script for every candidate at once (C199: failures are reported, not swallowed)
     ps = [subprocess.Popen(['python', *script, c], cwd=HERE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True,
                            env=dict(os.environ, LB_TRACK=os.environ.get('LB_TRACK', '') + '_' + c)) for c in cands]   # own cache per candidate: no lock fights
-    for p in ps: p.communicate()
+    for c, p in zip(cands, ps):
+        _, err = p.communicate()
+        if p.returncode: _PAR_ERR.append(f"{' '.join(script)} {c} FAILED: {(err or '')[-200:]}")
 def _reap():   # C188: collect finished child processes so none are left as zombies
     try:
         while os.waitpid(-1, os.WNOHANG)[0] > 0: pass
@@ -133,6 +136,7 @@ def turn():
     fails = [l for l in r.stdout.splitlines() if ' FAIL ' in l]
     ev.append('TEETH: all PASS' if not fails and r.returncode == 0 else 'TEETH FAIL (verdicts held until fixed): ' + ' | '.join(fails[:6]) + (r.stderr[-200:] if r.returncode else ''))
     open(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), 'a').write('- ' + ev[-1] + '\n'); shutil.copy(os.path.join(HERE, 'cloud_runs', 'AUTO_LOG.md'), os.path.join(W, 'cloud_runs')); shutil.copy(os.path.join(HERE, 'cloud_runs', 'TEETH.json'), os.path.join(W, 'cloud_runs'))
+    if _PAR_ERR: ev.extend(_PAR_ERR); _PAR_ERR.clear()
     ev.append('timing ' + ' '.join(f'{k} {v:.0f}s' for k, v in tm.items()) + f' | total {time.time() - T0:.0f}s')
     msg = f'AUTO turn {stamp}: ' + '; '.join(e for e in ev if 'gates closed' in e) + '\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_014Gbsth7Kn7cRs6vXUNydr4'
     subprocess.run(['git', 'add', '-A', 'cubemind_jobs/wheels', 'theory', 'field_tests/rules'], cwd=REPO); subprocess.run(['git', 'commit', '-qm', msg], cwd=REPO)

@@ -470,8 +470,8 @@ def u57(dD_e=1.0, dD_a=1.0, dD_p=1.0, dD_h=0.0, knob_mgD=0.0):
     out = dict(sidm_dwarf=a['sig_m'], sidm_cluster=b['sig_m'], dark_R=a['R'], dark_H_GeV=a['mH_GeV'], light_cores=core, light_cluster=clus)
     if dD_h:   # C180 D1: leftover dark ions add Coulomb scattering (exploratory light, not the locked score)
         X = DM_.ionization_at(dD_h, dD_e, dD_a, dD_p)   # C181: table on the mirror line, direct solve off it
-        mpD = dD_p*0.93827209; lnL = lambda v: 30.0 if not knob_mgD else max(1.0, math.log((mpD/2)*(v/299792.458)/(knob_mgD*1e-9)))   # C182 D1: a dark photon mass screens long-range Coulomb (Yukawa log)
-        s30 = (1-X)**2*a['sig_m'] + X**2*DM_.coulomb_sigma_m(dD_a, dD_p, 30, lnL(30)); s1k = (1-X)**2*b['sig_m'] + X**2*DM_.coulomb_sigma_m(dD_a, dD_p, 1000, lnL(1000))
+        # C199 (referee R3): a massive dark photon is handled with the Tulin-Yu-Zurek classical/Born transport forms (yukawa_sigma_m), not a Coulomb log
+        s30 = (1-X)**2*a['sig_m'] + X**2*DM_.yukawa_sigma_m(dD_a, dD_p, 30, knob_mgD); s1k = (1-X)**2*b['sig_m'] + X**2*DM_.yukawa_sigma_m(dD_a, dD_p, 1000, knob_mgD)
         amax = 6.2e-29*a['mH_GeV']**2; ratio = (dD_a/137.035999)/amax   # C182: collective plasma-instability wall (2411.11958, weaker form)
         wp = math.sqrt(4*math.pi*(dD_a/137.035999)*(10.0/a['mH_GeV']*(1.973269804e-14)**3)/(dD_e*0.51099895e-3))*1e9   # eV, dark plasma frequency at 10 GeV/cm3
         screened = knob_mgD > wp   # C182 D1: a dark photon heavier than the plasma frequency screens the collective (Weibel) modes
@@ -620,7 +620,7 @@ rows = [
  ('U60 the last reheating: volume modulus split + axion dark radiation (C186)', E('U60', ['m32', 'Vol', 'T_rh', 'knob_zGM', 'knob_zD'], ['m_taub', 'T_d_moduli', 'dN_axion', 'dark_split', 'z_needed', 'zD_ratio_needed', 'light_moduli_axionDR', 'light_moduli_split', 'light_moduli_last'], __import__('moduli_dr').u60), 'OPEN'),
  ('U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)', E('U61', ['m32', 'Vol', 'T_rh', 'knob_zGM', 'knob_B'], ['T_d_vs_mu_era', 'B_today_G', 'axion_energy_nW', 'FIRAS_mu_limit', 'FIRAS_y_limit', 'COB_excess_room_nW', 'light_FIRAS', 'light_IGMF'], u61), 'OPEN'),
  ('U62 DESI DR2 dark energy, three SN sets (C189)', E('U62', ['w0_thread', 'wa_thread'], ['desi_sigma_DESY5', 'desi_sigma_PantheonP', 'desi_sigma_Union3', 'light_desi_dark_energy'], u62), 'OPEN'),
- ('U63 rolling dark energy through clocks, EP and birefringence (C194)', E('U63', ['w0_thread', 'wa_thread'], ['dphi_MP', 'phidot_per_yr', 'phantom', 'zeta_max_clock', 'zeta_max_EP', 'c_birefringence', 'dilaton_verdict', 'light_scalar_axion', 'light_scalar_dark_energy'], __import__('scalar_lens').u63), 'OPEN'),
+ ('U63 rolling dark energy through clocks, EP and birefringence (C194)', E('U63', ['w0_thread', 'wa_thread'], ['dphi_MP', 'phidot_per_yr', 'phantom', 'zeta_max_clock', 'zeta_max_EP', 'c_birefringence', 'dphi_nonphantom_MP', 'c_birefringence_nonphantom', 'dilaton_verdict', 'light_scalar_axion', 'light_scalar_dark_energy'], __import__('scalar_lens').u63), 'OPEN'),
  ('U51 growth and G drift', E('U51', ['w0_thread', 'wa_thread'], ['chi2_growth', 'pull_G_drift', 'light_growth', 'light_G_drift'], __import__('interlace').u51), 'OPEN'),
  ('U52 gravity sector', E('U52', ['m32', 'Vol'], ['m_modulus_GeV', 'fifth_force_range_m', 'light_fifth_force', 'light_moduli_BBN', 'light_GW_speed'], u52), 'OPEN'),
  ('U54 direct searches and bounds', E('U54', ['mnu1_pred_eV', 'm32', 'Vol', 'seq_power', 'ps_restored'], ['m_bb_lo_eV', 'm_bb_hi_eV', 'soft_scale_GeV', 'light_0vbb', 'light_LHC_wino', 'light_nHz_GW'], u54), 'OPEN'),

@@ -66,7 +66,7 @@ def breathe_layer(cand, name, members, held, prev, max_beats=14):
     quiet = {}
     try:   # C191: a knob that holds a wall which is still not IN may not stay quiet (a whole-box window on an OUT plateau is not a fit)
         import gaptable as GT_; _s, _L = score(cand, held); needed = {kn for w, x in _L.items() if x != 'IN' for kn in GT_.kind_of(w)[1]}
-    except Exception: needed = set()
+    except Exception: needed = set(members)   # C199 (referee R8): if the check fails, nothing goes quiet (never silently bring the plateau bug back)
     for k in members:   # C168: a container that touched nothing last time (whole box, both walls at the box edge) stays quiet until its upstream changes
         if k in needed: continue
         p = prev.get(k, {}); w = p.get('window'); wl = p.get('walls', {})

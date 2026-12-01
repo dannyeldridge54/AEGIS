@@ -28,7 +28,7 @@
   0.0052,
   "ACT DR6 extended, 2503.14454",
   "2025-03",
-  "checked 2026-11-30: ACT DR6 2025 still the latest"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): ACT DR6 2025 still the latest"
  ],
  "N_eff": [
   2.99,
@@ -59,7 +59,7 @@
   null,
   "DESI DR2+CMB, 2503.14738",
   "2025-03",
-  "checked 2026-11-30: DESI DR2+CMB still the standard bound"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): DESI DR2+CMB still the standard bound"
  ],
  "theta12": [
   0.3036,
@@ -78,14 +78,14 @@
   null,
   "KamLAND-Zen, 2406.11438",
   "2024-06",
-  "checked 2026-11-30: KamLAND-Zen 2024 still the best"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): KamLAND-Zen 2024 still the best"
  ],
  "proton_e_pi0_90": [
   2.4e+34,
   null,
   "Super-K I-IV, 2010.16098",
   "2020-12",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "gluino_lower": [
   2250.0,
@@ -110,7 +110,7 @@
   ],
   "DESI DR2+CMB, 2503.14738 (rho -0.55, D1627)",
   "2025-03",
-  "checked 2026-11-30: DESI DR2 still the latest"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): DESI DR2 still the latest"
  ],
  "DESI_w0wa_Union3": [
   [
@@ -123,7 +123,7 @@
   ],
   "DESI DR2+CMB (rho -0.54, D1627)",
   "2025-03",
-  "checked 2026-11-30: DESI DR2 still the latest"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): DESI DR2 still the latest"
  ],
  "DESI_w0wa_DESY5": [
   [
@@ -136,7 +136,7 @@
   ],
   "DESI DR2+CMB (rho -0.59, D1627)",
   "2025-03",
-  "checked 2026-11-30: DESI DR2 still the latest"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): DESI DR2 still the latest"
  ],
  "m_h": [
   125.13,
@@ -155,49 +155,49 @@
   null,
   "BNL E871, PRL 81 (1998) 5734: BR(K_L -> mu e) < 4.7e-12 (90% CL); PS leptoquark bound ~1.9e3 TeV",
   "1998",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "alpha_dot_over_alpha": [
   1e-18,
   1.1e-18,
   "Yb+ E3/E2 clocks, Lange et al. PRL 126 (2021) 011102, per year",
   "2021",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "EP_eta_microscope": [
   -1.5e-15,
   2.7e-15,
   "MICROSCOPE final, Touboul et al. PRL 129 (2022) 121102 (stat+syst in quadrature)",
   "2022",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "monopole_flux_90": [
   1.4e-16,
   null,
   "MACRO, Eur.Phys.J. C25 (2002) 511: Phi < 1.4e-16 cm^-2 s^-1 sr^-1 (beta > 4e-5)",
   "2002",
-  "checked 2026-11-30: still the best/standard measurement"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement"
  ],
  "NANOGrav_A_GWB": [
   2.4e-15,
   6.5e-16,
   "NANOGrav 15yr, ApJL 951 (2023) L8: A at f = 1/yr, gamma = 13/3",
   "2023",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "beta_birefringence_deg": [
   0.277,
   0.057,
   "ACT + Planck (pre-lock value logged in D229); not absolutely calibrated - record rule BIREF-NULL scores only calibrated measurements",
   "2025",
-  "checked 2026-11-30: ACT+Planck 2025 still the latest"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): ACT+Planck 2025 still the latest"
  ],
  "Gmu_cosmic_strings_max": [
   1e-10,
   null,
   "NANOGrav 15yr new-physics search, ApJL 951 (2023) L11: stable Nambu-Goto strings G mu < ~1e-10",
   "2023",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "eta_B": [
   6.162749999999999e-10,
@@ -210,14 +210,14 @@
   null,
   "Planck 2018 X: CDM isocurvature fraction beta_iso < 0.038 (95%, uncorrelated, k = 0.05/Mpc)",
   "2018",
-  "checked 2026-11-30: still the best/standard measurement"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement"
  ],
  "m_tau_over_m_mu": [
   16.82,
   0.01,
   "PDG: m_tau/m_mu",
   "2024",
-  "checked 2026-11-30: retired (kept)"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): retired (kept)"
  ],
  "y_u": [
   7.04e-06,
@@ -335,28 +335,28 @@
   6.2e-10,
   "Muon g-2 Theory Initiative WP 2025, 2505.21476 (lattice HVP)",
   "2025-05",
-  "checked 2026-11-30: WP 2025 still the standard"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): WP 2025 still the standard"
  ],
  "mu_e_gamma_90": [
   1.5e-13,
   null,
   "MEG II 2504.15711, 90% CL",
   "2025-04",
-  "checked 2026-11-30: MEG II 2025 still the best"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): MEG II 2025 still the best"
  ],
  "d_e_90": [
   4.1e-30,
   null,
   "JILA HfF+ (Roussy et al. Science 2023), e cm 90% CL",
   "2023-07",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "d_n_90": [
   1.8e-26,
   null,
   "PSI nEDM (Abel et al. PRL 2020), e cm 90% CL",
   "2020-02",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "tau_n_bottle": [
   877.83,
@@ -369,91 +369,91 @@
   2.2,
   "NIST beam (Yue et al. PRL 2013), s",
   "2013-11",
-  "checked 2026-11-30: still the best/standard measurement"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement"
  ],
  "Vud": [
   0.97367,
   0.00032,
   "superallowed 0+->0+ (Hardy-Towner 2020)",
   "2020-10",
-  "checked 2026-11-30: PDG 2024 average consistent (0.97367(32)); kept"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): PDG 2024 average consistent (0.97367(32)); kept"
  ],
  "gA_lambda": [
   1.2754,
   0.0013,
   "PDG |g_A/g_V|",
   "2024-06",
-  "checked 2026-11-30: PDG 2024 still current"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): PDG 2024 still current"
  ],
  "nnbar_free_90": [
   86000000.0,
   null,
   "ILL free n-nbar (Baldo-Ceolin 1994), s",
   "1994",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "Li7_H": [
   1.6e-10,
   3e-11,
   "Spite plateau, metal-poor halo stars (PDG BBN review)",
   "2024-06",
-  "checked 2026-11-30: Spite plateau value unchanged"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): Spite plateau value unchanged"
  ],
  "Li7_H_SBBN": [
   5.5e-10,
   4e-11,
   "standard BBN at Planck eta (PDG BBN review range ~4.7-5.6e-10)",
   "2024-06",
-  "checked 2026-11-30: SBBN prediction unchanged"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): SBBN prediction unchanged"
  ],
  "omega_c": [
   0.12,
   0.0012,
   "Planck 2018 TT,TE,EE+lowE+lensing",
   "2018",
-  "checked 2026-11-30: kept CMB-only (P-ACT 0.118+-0.001 includes DESI DR1 BAO; U50 fits DESI itself)"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): kept CMB-only (P-ACT 0.118+-0.001 includes DESI DR1 BAO; U50 fits DESI itself)"
  ],
  "Omega_L": [
   0.6847,
   0.0073,
   "Planck 2018",
   "2018",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "T_cmb": [
   2.72548,
   0.00057,
   "Fixsen 2009 (FIRAS)",
   "2009",
-  "checked 2026-11-30: a measured constant - does not go stale"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): a measured constant - does not go stale"
  ],
  "z_star": [
   1089.92,
   0.25,
   "Planck 2018 recombination redshift",
   "2018",
-  "checked 2026-11-30: a measured constant - does not go stale"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): a measured constant - does not go stale"
  ],
  "m_n_minus_m_p": [
   1.29333251,
   4e-08,
   "CODATA 2022, MeV",
   "2024-05",
-  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): CODATA 2022 (published 2024) is the current adjustment"
  ],
  "r_p": [
   0.84075,
   0.00064,
   "CODATA 2022 proton charge radius, fm",
   "2024-05",
-  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): CODATA 2022 (published 2024) is the current adjustment"
  ],
  "alpha_inv": [
   137.035999177,
   2.1e-08,
   "CODATA 2022",
   "2024-05",
-  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): CODATA 2022 (published 2024) is the current adjustment"
  ],
  "M_W": [
   80.3625,
@@ -466,217 +466,217 @@
   1.2e-11,
   "NIST hydrogen ionization energy, eV",
   "2024",
-  "checked 2026-11-30: a measured constant - does not go stale"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): a measured constant - does not go stale"
  ],
  "nu_21cm": [
   1420.405751768,
   1e-09,
   "hydrogen hyperfine, MHz (maser)",
   "1971",
-  "checked 2026-11-30: a measured constant - does not go stale"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): a measured constant - does not go stale"
  ],
  "me_over_mp": [
   0.0005446170214876324,
   2.9660856381489016e-17,
   "CODATA 2022",
   "2024-05",
-  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): CODATA 2022 (published 2024) is the current adjustment"
  ],
  "g_p": [
   5.5856946893,
   1.6e-09,
   "CODATA 2022 proton g-factor",
   "2024-05",
-  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): CODATA 2022 (published 2024) is the current adjustment"
  ],
  "cRinf_Hz": [
   3289841960250000.0,
   3600.0,
   "CODATA 2022 Rydberg frequency",
   "2024-05",
-  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): CODATA 2022 (published 2024) is the current adjustment"
  ],
  "a_e": [
   0.00115965218059,
   1.3e-13,
   "Fan et al. PRL 2023",
   "2023-02",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "m_e_MeV": [
   0.51099895069,
   1.6e-10,
   "CODATA 2022",
   "2024-05",
-  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): CODATA 2022 (published 2024) is the current adjustment"
  ],
  "dalpha_quasar": [
   1.3e-06,
   1.4e-06,
   "ESPRESSO HE0515-4414 (Murphy et al. A&A 2022), stat+sys in quadrature",
   "2022",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "dmu_methanol": [
   0.0,
   1e-07,
   "PKS1830-211 methanol z=0.89 (Bagdonaite et al. Science 2013)",
   "2013",
-  "checked 2026-11-30: still the best/standard measurement"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement"
  ],
  "He4_BperA_MeV": [
   7.0739,
   0.0001,
   "AME2020",
   "2021",
-  "checked 2026-11-30: a measured constant - does not go stale"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): a measured constant - does not go stale"
  ],
  "H2_D0_eV": [
   4.4781,
   0.0001,
   "NIST/Herzberg",
   "2010",
-  "checked 2026-11-30: still the best/standard measurement"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement"
  ],
  "ice_sub_eV": [
   0.53,
   0.005,
   "ice Ih sublimation enthalpy 51.1 kJ/mol",
   "2005",
-  "checked 2026-11-30: still the best/standard measurement"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement"
  ],
  "He4_radius_fm": [
   1.6755,
   0.0028,
   "muonic He (CREMA 2021)",
   "2021",
-  "checked 2026-11-30: a measured constant - does not go stale"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): a measured constant - does not go stale"
  ],
  "a0_A": [
   0.529177210544,
   1e-12,
   "CODATA 2022",
   "2024",
-  "checked 2026-11-30: a measured constant - does not go stale"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): a measured constant - does not go stale"
  ],
  "H2_bond_A": [
   0.7414,
   0.0001,
   "NIST",
   "2010",
-  "checked 2026-11-30: still the best/standard measurement"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement"
  ],
  "OH_bond_A": [
   0.9572,
   0.0003,
   "water gas phase",
   "1956",
-  "checked 2026-11-30: a measured constant - does not go stale"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): a measured constant - does not go stale"
  ],
  "ice_a_A": [
   4.518,
   0.002,
   "ice Ih (~250 K)",
   "2000",
-  "checked 2026-11-30: still the best/standard measurement"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement"
  ],
  "H2_Te_B_eV": [
   11.37,
   0.01,
   "H2 B state T_e (Huber-Herzberg)",
   "1979",
-  "checked 2026-11-30: a measured constant - does not go stale"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): a measured constant - does not go stale"
  ],
  "H2_omega_e_eV": [
   0.5456804920795799,
   1.23984198e-06,
   "Huber-Herzberg",
   "1979",
-  "checked 2026-11-30: a measured constant - does not go stale"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): a measured constant - does not go stale"
  ],
  "H2_2Be_eV": [
   0.015089620801787999,
   3.71952594e-07,
   "Huber-Herzberg",
   "1979",
-  "checked 2026-11-30: a measured constant - does not go stale"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): a measured constant - does not go stale"
  ],
  "omega_m": [
   0.143,
   0.0011,
   "Planck 2018 TT,TE,EE+lowE+lensing Omega_m h^2",
   "2018",
-  "checked 2026-11-30: kept CMB-only Planck 2018 (P-ACT 2503.14452 folds in DESI BAO, which U50 already fits - no double count)"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): kept CMB-only Planck 2018 (P-ACT 2503.14452 folds in DESI BAO, which U50 already fits - no double count)"
  ],
  "S8_DESY3": [
   0.776,
   0.017,
   "DES Y3 3x2pt",
   "2022",
-  "checked 2026-11-30: superseded by S8_DESY6 for scoring; kept as history"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): superseded by S8_DESY6 for scoring; kept as history"
  ],
  "S8_Planck": [
   0.832,
   0.013,
   "Planck 2018",
   "2018",
-  "checked 2026-11-30: still the CMB S8 reference"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the CMB S8 reference"
  ],
  "BR_h_inv_95": [
   0.107,
   null,
   "ATLAS+CMS combined H->invisible 95% CL",
   "2023",
-  "checked 2026-11-30: ATLAS/CMS combinations still ~0.1"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): ATLAS/CMS combinations still ~0.1"
  ],
  "m_p_GeV": [
   0.93827208943,
   3e-10,
   "CODATA 2022",
   "2024",
-  "checked 2026-11-30: CODATA 2022 (published 2024) is the current adjustment"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): CODATA 2022 (published 2024) is the current adjustment"
  ],
  "sum_mnu_95_w0wa": [
   0.16,
   null,
   "DESI DR2 + CMB, w0waCDM (2503.14738 abstract)",
   "2025-03",
-  "checked 2026-11-30: DESI DR2 still the standard"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): DESI DR2 still the standard"
  ],
  "Li7_H_diffusion": [
   3.47e-10,
   0.1,
   "NGC 6397 turn-off stars + atomic diffusion (Korn et al. 2006, Nature 442, 657); sigma in dex",
   "2006",
-  "checked 2026-11-30: standard depletion-corrected reference"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): standard depletion-corrected reference"
  ],
  "EotWash_lambda_um": [
   52.0,
   null,
   "Lee et al. PRL 124 (2020) 101101: inverse-square law holds to 52 um (95%, gravitational-strength Yukawa)",
   "2020",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "GW_speed_bound": [
   3e-15,
   null,
   "GW170817/GRB170817A: -3e-15 < c_g/c - 1 < 7e-16 (Abbott et al. ApJL 848 L13)",
   "2017",
-  "checked 2026-11-30: still the best bound"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best bound"
  ],
  "sin2w_MZ": [
   0.23129,
   4e-05,
   "PDG 2024 Electroweak review, MSbar sin^2 theta_W(M_Z)",
   "2024",
-  "checked 2026-11-30: PDG value unchanged at this precision"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): PDG value unchanged at this precision"
  ],
  "alpha2_inv_MZ": [
   29.59,
   0.02,
   "PDG 2024: alpha^-1(M_Z)=127.951 (MSbar) x sin^2 theta_W(M_Z)=0.23129 -> alpha_2^-1 = 29.59",
   "2024",
-  "checked 2026-11-30: PDG 2024/26 electroweak inputs unchanged at this precision"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): PDG 2024/26 electroweak inputs unchanged at this precision"
  ],
  "S8_DESY6": [
   0.789,
@@ -689,34 +689,34 @@
   2.03,
   "New Horizons COB 11.16+-1.65 minus galaxy light 8.17+-1.18 at 0.608 um, arXiv:2407.06273",
   "2024-07",
-  "checked 2026-11-30: New Horizons 2024 still the latest"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): New Horizons 2024 still the latest"
  ],
  "tau_reio": [
   0.0544,
   0.0073,
   "Planck 2018 TT,TE,EE+lowE+lensing, arXiv:1807.06209",
   "2018-07",
-  "checked 2026-11-30: Planck 2018 lowE still the standard CMB tau"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): Planck 2018 lowE still the standard CMB tau"
  ],
  "FIRAS_mu_95": [
   9e-05,
   0.0,
   "COBE/FIRAS |mu| < 9e-5 (95%), Fixsen et al. 1996",
   "1996",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "FIRAS_y_95": [
   1.5e-05,
   0.0,
   "COBE/FIRAS |y| < 1.5e-5 (95%), Fixsen et al. 1996",
   "1996",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "IGMF_lower_G": [
   7.1e-16,
   0.0,
   "Fermi-LAT + H.E.S.S. blazar cascades, B > 7.1e-16 G for coherence >= 1 Mpc, arXiv:2306.05132",
   "2023-06",
-  "checked 2026-11-30: still the best/standard measurement known"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ]
 }

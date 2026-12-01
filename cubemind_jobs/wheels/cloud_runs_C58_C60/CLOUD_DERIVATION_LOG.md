@@ -2025,3 +2025,37 @@ Chain traced: M_P → M_s → m32 → M_soft → T_rh → v → Λ_QCD → m_e �
   - one-host 35 → **7**.
   - C194 D1: the dilaton/axion lights were double-counting alternatives; the board now scores the better identity.
   - Remaining walls on the one-host: radiative EWSB (G44), r_tensor (EDGE), leptogenesis (G24), ν CP (EDGE), cores (U57).
+
+## C199 — referee report on C179–C196, and fixes (independent agent, 2026-11-30)
+What checked out:
+- All 13 lock hashes match, and every lock precedes its result.
+- All controls PASS.
+- C180/D1, C183, C184, C186, C194, C195 and C196 reproduce. The Cline, Kaplan, Coulomb, LVS-DR, Caprini and Γ = H formulas are correct.
+
+**CONFIRMED problems, all fixed (corrections, not silent edits):**
+- **R1 — the dark proton was uuu, not uud** (darkmirror._dilations). Fixed: (2m_u + m_d)·r.
+  - Every dark-proton mass in C180–C193 was ~1.38× too low (p_D = 3/2: 40 → 55 GeV).
+  - The dark R goes 12.9 → 17.8. C180 caveat (1) **reverses**: R ≥ 15.42, so dark molecules can form (dissipative) and the Cline fit sits past the R = 15.5 zero.
+  - The C180 window barely moves (re-run queued).
+- **R2 — C194 overstated.**
+  - 70–76% of Δφ comes from the phantom era. The non-phantom roll is 0.15/0.11 M_P, which needs c ≈ 56/78 (still in range, but the claim rests on a two-field model). The axion light is now EDGE while the roll is phantom.
+  - **Bug:** at rest (w = −1) both U63 lights were OUT. A cosmological constant has nothing to test, so they are now IN.
+- **R3 — C193 condition A used the Born rule in the classical regime** (α_D/v ≈ 78). U57 now uses the Tulin–Yu–Zurek classical/Born forms (yukawa_sigma_m; its control ratio to Coulomb is 1.5).
+  - At 2 MeV the ions still give ~30 cm²/g (×X²). **C193 stays OUT, now for the right reason:** the screening is too weak. The Born piece is approximate in the resonant regime (flagged).
+- **R4 — U59 used a hard-coded ΔN_eff ≤ 0.3.** It now uses the registry allowance (0.086). C184 D1 is filed. U59's "closed jointly" in C191 is withdrawn pending the re-fit.
+- **R5 — C193/C196 code was not committed.** repro_c193_c196.py is now committed. The bulk E18 "checked" tags made without a fresh search are re-labelled "(from knowledge, not re-searched)" (69 entries).
+- **R6 — fit-all kept a worse round.** A non-improving round is now undone.
+- **R7 — auto._par swallowed failures.** They are now reported in the turn log.
+- **R8 — lungs' quiet check failed silently.** On error nothing goes quiet.
+- **R9 — moduli_last could never be OUT.** Now OUT if the modulus decays before the inflaton reheating.
+
+**PLAUSIBLE concerns, recorded:**
+- C186: the 7.3e6 GeV figure is dark-neutrino freeze-out inside the dark sector, not visible–dark decoupling. The split stays fixed by the τ_b decay only because the portals (ε ≤ 1e-9, λ_HD) never thermalize the two sectors. That needs its own check.
+- C196: the result rests on the pinned g_s (0.12007), walled by U39, itself a not-IN wall. Raising g_s by 1.1% at W0 = 9.92 reaches Vol = φ²². So the verdict is "**not allowed at the pinned g_s**", not a general no.
+- C184: ΔN_eff is fitted with ω_m and ω_b fixed and θ* only, so H0 = 69.5 is optimistic.
+- C195: only the M_P → M_s step equals √Vol by construction; the other steps are φ^12.3, φ^17.3, φ^12.0.
+- senses.gw rests on assumed β/H and α.
+- The Saha start is not the exact ODE fixed point. The ionization control band is wide. c_sidm (a) is partly circular.
+- gaptable's "unread" test is loose (any quoted key counts).
+- C179 quoted 5e-14 cm²/g at the derived r; the code gives 1.8e-12 at the field's actual r (2.49e7).
+- C193/C195/C196 were locked only 14–20 s before their results.

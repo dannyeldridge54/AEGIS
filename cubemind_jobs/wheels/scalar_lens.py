@@ -8,7 +8,8 @@ def displacement(w0, wa, OL=0.6847, N=4000):
     Om = 1 - OL; rho_m = Om*a**-3 + 9e-5*a**-4; Ophi = rho_de/(rho_de + rho_m)
     opw = 1 + w; phantom = bool(np.any(opw < 0)); rate = np.sqrt(3*np.abs(opw)*Ophi)
     dphi = float(np.trapezoid(rate, np.log(a))); phidot = math.sqrt(3*abs(1 + w0)*OL)*H0_YR
-    return dict(dphi=dphi, phidot_per_yr=phidot, phantom=phantom)
+    dnp = float(np.trapezoid(np.where(opw >= 0, rate, 0.0), np.log(a)))   # C199: the part a single canonical scalar can actually do
+    return dict(dphi=dphi, phidot_per_yr=phidot, phantom=phantom, dphi_nonphantom=dnp)
 def control():
     a = displacement(-1.0, 0.0)
     # constant w with Omega_phi held fixed: compare the integrand form directly
@@ -19,12 +20,18 @@ def u63(w0_thread, wa_thread):
     ad, sad = R['alpha_dot_over_alpha'][0], R['alpha_dot_over_alpha'][1]; eta = R['EP_eta_microscope']
     zmax_clock = (abs(ad) + 2*sad)/d['phidot_per_yr'] if d['phidot_per_yr'] > 0 else float('inf')
     zmax_ep = math.sqrt(2*eta[1]/1e-3)
+    rolling = d['dphi'] > 0 or d['phidot_per_yr'] > 0
+    if not rolling:   # C199 (referee R2): a cosmological constant has no scalar to test - nothing to bound, nothing to twist
+        return dict(dphi_MP=0.0, phidot_per_yr=0.0, phantom=0.0, zeta_max_clock=float('inf'), zeta_max_EP=zmax_ep, c_birefringence=float('inf'), dphi_nonphantom_MP=0.0,
+                    c_birefringence_nonphantom=float('inf'), dilaton_verdict=0.0, light_scalar_axion=0.0, light_scalar_dark_energy=0.0)
     dil = 0.0 if (zmax_clock >= 1 and zmax_ep >= 1) else (1.0 if min(zmax_clock, zmax_ep) >= 0.1 else 2.0)
     beta = math.radians(R['beta_birefringence_deg'][0]); c_need = 2*beta/(ALPHA/(2*math.pi)*d['dphi']) if d['dphi'] > 0 else float('inf')
+    c_np = 2*beta/(ALPHA/(2*math.pi)*d['dphi_nonphantom']) if d['dphi_nonphantom'] > 0 else float('inf')
     ax = 0.0 if 0.1 <= c_need <= 100 else (1.0 if 0.01 <= c_need <= 1000 else 2.0)
+    if d['phantom'] and ax == 0.0: ax = 1.0   # C199 (referee R2): most of the roll is phantom - EDGE until a two-field / coupled model is on the board
     # C194 D1: the two couplings are alternatives - the dark energy is one or the other. The board scores the better one (light_scalar_dark_energy);
     # the dilaton verdict is kept as a reported number (dilaton_verdict), not a second wall.
-    return dict(dphi_MP=d['dphi'], phidot_per_yr=d['phidot_per_yr'], phantom=1.0 if d['phantom'] else 0.0, zeta_max_clock=zmax_clock, zeta_max_EP=zmax_ep, c_birefringence=c_need,
+    return dict(dphi_MP=d['dphi'], phidot_per_yr=d['phidot_per_yr'], phantom=1.0 if d['phantom'] else 0.0, zeta_max_clock=zmax_clock, zeta_max_EP=zmax_ep, c_birefringence=c_need, dphi_nonphantom_MP=d['dphi_nonphantom'], c_birefringence_nonphantom=c_np,
                 dilaton_verdict=dil, light_scalar_axion=ax, light_scalar_dark_energy=min(dil, ax))
 if __name__ == '__main__':
     print('control', control())

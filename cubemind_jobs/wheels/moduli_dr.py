@@ -16,7 +16,7 @@ def u60(m32, Vol, T_rh, knob_zGM=0.0, knob_zD=0.0):
     pull = (3.044 + c['dN_axion'] - N)/sN; L = lambda p: 0.0 if abs(p) <= 2 else (1.0 if abs(p) <= 3 else 2.0)
     br = c['branching']; split = 0.0 if br <= 0.0067 else (1.0 if br <= 0.02 else 2.0)
     out = dict(m_taub=c['m_taub'], T_d_moduli=c['T_d'], dN_axion=c['dN_axion'], dark_split=br, light_moduli_axionDR=L(pull), light_moduli_split=split)
-    if c['T_d'] < T_rh: out['light_moduli_last'] = 0.0
+    out['light_moduli_last'] = 0.0 if c['T_d'] < T_rh else 2.0   # C199 (referee R9): OUT when the modulus decays before the inflaton reheating
     z_need = math.sqrt(pref(106.75)/(2*max(N + 2*sN - 3.044, 1e-6))); out.update(z_needed=z_need, zD_ratio_needed=math.sqrt(0.0067))
     return out
 if __name__ == '__main__':

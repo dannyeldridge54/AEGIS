@@ -125,7 +125,7 @@ def fit_coupled(om, ob, w0=-1.0, wa=0.0):
 @lru_cache(maxsize=4096)
 def _u59(w0_thread, wa_thread):
     R = REG(); om, ob = R['omega_m'][0], R['omega_b'][0]; r = fit_coupled(om, ob, w0_thread, wa_thread); z = abs(r['beta'])/r['sigma']
-    ok = r['dNeff'] <= 0.3
+    ok = r['dNeff'] <= _dN_allow()   # C199 (referee R4): the registry N_eff, not a hard-coded 0.3
     return dict(dNeff_coupled=r['dNeff'], H0_coupled=100*r['h'], beta_coupled=r['beta'], sigma_coupled=r['sigma'],
                 light_coupled=0.0 if (ok and z < 2) else (1.0 if (ok and z < 3) else 2.0))
 
@@ -160,11 +160,13 @@ def u58(w0_thread, wa_thread):
     if not _inbox(w0, wa): return dict(_u58(round(w0, 4), round(wa, 4)))
     o = _interp(_table()[0], w0, wa, ['beta_drift', 'sigma_drift', 'beta_drift_LCDM', 'sigma_drift_LCDM']); z = abs(o['beta_drift'])/o['sigma_drift']
     o['light_drift'] = 0.0 if z < 2 else (1.0 if z < 3 else 2.0); return o
+def _dN_allow():   # C184 D1: the extra-radiation allowance comes from the registry N_eff at 2 sigma
+    R = REG(); return R['N_eff'][0] + 2*R['N_eff'][1] - 3.044
 def u59(w0_thread, wa_thread):
     w0, wa = float(w0_thread), float(wa_thread)
     if not _inbox(w0, wa): return dict(_u59(round(w0, 4), round(wa, 4)))
     o = _interp(_table()[1], w0, wa, ['dNeff_coupled', 'H0_coupled', 'beta_coupled', 'sigma_coupled']); z = abs(o['beta_coupled'])/o['sigma_coupled']
-    o['light_coupled'] = 0.0 if (o['dNeff_coupled'] <= 0.3 and z < 2) else (1.0 if (o['dNeff_coupled'] <= 0.3 and z < 3) else 2.0); return o
+    A = _dN_allow(); o['light_coupled'] = 0.0 if (o['dNeff_coupled'] <= A and z < 2) else (1.0 if (o['dNeff_coupled'] <= A and z < 3) else 2.0); return o
 def ruler_table_control():   # grid points reproduce the direct fit exactly; an off-grid point within 10% of sigma
     a = u58(-1.0, 0.0); b = _u58.__wrapped__(-1.0, 0.0); c = u58(-0.85, -0.55); e = _u58.__wrapped__(-0.85, -0.55)
     return dict(ok=abs(a['beta_drift'] - b['beta_drift']) < 1e-12 and abs(c['beta_drift'] - e['beta_drift']) < 0.1*e['sigma_drift'], off_grid_err_sigma=abs(c['beta_drift'] - e['beta_drift'])/e['sigma_drift'])

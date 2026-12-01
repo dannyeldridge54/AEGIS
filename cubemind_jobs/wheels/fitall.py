@@ -19,10 +19,10 @@ def run(cand, rounds=3):
         walls = [k for k, x in L.items() if x != 'IN']; knobs = sorted({kn for w in walls for kn in GT.kind_of(w)[1] if kn in B} | ({'dark_mismatch'} if any(w.startswith('U57') for w in walls) else set()))
         if not knobs: break
         res, _, cen = LG.breathe_layer(cand, f'fit-all round {r + 1}', knobs, {k: v for k, v in state.items() if k not in knobs}, {k: cont[k] for k in knobs if k in cont}, max_beats=8)
-        moved = {k: c for k, c in cen.items() if state.get(k) != c}; state.update(cen)
+        prev_state = dict(state); state.update(cen)
         s2, L2 = LG.score(cand, state); hist.append(dict(step=f'round {r + 1}', breathed=knobs, score=s2, not_in=sorted(k for k, x in L2.items() if x != 'IN'),
                                                          closed=sorted(k for k in walls if L2.get(k) == 'IN')))
-        if s2 >= s: L = L2; s = s2; break
+        if s2 >= s: state = prev_state; break   # C199 (referee R6): a round that does not improve is undone, not kept
         L, s = L2, s2
     final = sorted(k for k, x in L.items() if x != 'IN')
     out = dict(candidate=cand, history=hist, final_not_in={k: L[k] for k in final}, kinds={k: GT.kind_of(k)[0] for k in final}, state={k: state[k] for k in sorted(state) if k.startswith('knob_') or k == 'dark_mismatch'})
