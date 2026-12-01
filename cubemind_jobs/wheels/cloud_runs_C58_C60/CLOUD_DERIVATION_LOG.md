@@ -1941,3 +1941,21 @@ Every number that moves when r comes from the ladder, from the Big Bang outward 
 - At p_D = 3/2 the dark sector becomes a near-copy of ours, shifted down: dark protons of 40 GeV, mostly atoms by today, and collisions of 1 cm²/g in dwarfs — **exactly what cores need**.
 - What spoils it is the leftover 39% ionized fraction, whose long-range Coulomb force over-scatters (5e5 cm²/g).
 - Only one thing has to change: something that screens the dark Coulomb force at dwarf speeds while keeping dark atoms bound, i.e. a ~2–20 MeV dark photon (the C192 lead). That is the next lock.
+
+## C193 — the MeV dark-photon rescue, checked (PREREG C193; 2026-11-30)
+Mirror at p_D = 3/2: r = 6009, m_eD = 3.07 GeV, m_pD = 39.7 GeV, α_D = 0.0078. The control passes: our hydrogen gives 13.6 eV and 1/a_0 = 3.73 keV.
+
+| condition | needs |
+|---|---|
+| (A) screen the ions' Coulomb force at 30 km/s | m_γD ≥ 2.1 MeV |
+| (B) dark atoms still bound (Yukawa) | m_γD < 26 MeV |
+| (C) dark atoms can form by emitting a dark photon | m_γD < 87 keV |
+| (D) lifetime at ε = 1e-9, m = 2 MeV | 0.14 s (decays before our BBN) |
+
+**Verdict: OUT.**
+- A and B overlap (2–26 MeV), but **A and C exclude each other**. A dark photon heavy enough to screen the ions is too heavy to be emitted when a dark atom forms, so the atoms that make the cores could not form by radiative recombination. The ionized fraction would then be larger, not smaller.
+- The C192 lead fails on kinematics.
+- To keep the p_D = 3/2 dark world, the leftover ions must be removed some other way:
+  - more efficient dark recombination, for example a larger dark-photon bath (the C=1 bound already assumed the best case);
+  - or a dark sector with fewer free charges, for example dark neutrons and dark nuclei binding them.
+- Otherwise cores stay a dark-side wall.
