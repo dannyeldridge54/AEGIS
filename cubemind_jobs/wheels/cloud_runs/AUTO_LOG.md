@@ -632,3 +632,20 @@ ZeroDivisionError: float division by zero
   File "<string>", line 707, in <module>
 KeyError: 'U4 n_s, r, running'
 
+
+## AUTO turn 2026-12-01 04:28
+- POST quiver_mirror FAILED:  ~~~~~~~~~~~~~~~^^
+  File "/home/claude/wheels/wheel_memory.py", line 247, in _ensure_v6
+    self.c.execute('INSERT OR IGNORE INTO vocab VALUES (?,?,1)', (f'KIND:{k}', i))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+
+- POST quiver_onehost_bu FAILED: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      CREATE TABLE IF NOT EXISTS superseded (key TEXT PRIMARY KEY, by TEXT, reason TEXT, t REAL);''')
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
+
+- quiver_mirror: 90/134 gates closed; containers not solid both ways: none
+- quiver_onehost: 81/125 gates closed; containers not solid both ways: none
+- quiver_onehost_bu: 76/126 gates closed; containers not solid both ways: ['W0', 'knob_nuCP']
+- TEETH: all PASS

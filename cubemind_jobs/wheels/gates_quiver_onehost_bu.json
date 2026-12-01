@@ -953,7 +953,7 @@
   ],
   "cups": [
    "put its data in the registry with source/date and read it live",
-   "derive ['kappa_decay', 'r']"
+   "derive ['kappa_decay']"
   ],
   "light": "IN"
  },

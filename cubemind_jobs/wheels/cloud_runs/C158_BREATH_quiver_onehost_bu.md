@@ -1,4 +1,4 @@
-# Breath of every open dial — `quiver_onehost_bu` (2026-12-01 04:05, 53 dials, 0 reused (nothing upstream moved), 153 s)
+# Breath of every open dial — `quiver_onehost_bu` (2026-12-01 04:13, 52 dials, 0 reused (nothing upstream moved), 141 s)
 
 | dial | role | centre | centre on best? | best islands | walls walking out (down / up) |
 |---|---|---|---|---|---|
@@ -48,13 +48,12 @@
 | eps_D | master (quiet) | 1e-12 | yes | 1e-15..1e-09 | — / — |
 | lamHD | master (quiet) | 1e-06 | yes | 1e-09..0.01 | — / — |
 | theta2_D | master | 1e-20 | yes | 1e-25..4e-20 | — / 0 lace_neutrino IN->OUT |
-| W0 | master | 10.03 | **no** | 0.1..0.148 | 7.79 moduli_last IN->OUT, 0.746 DH19 OUT->EDGE, 0.712 n_s OUT->EDGE / 14.3 cores OUT->EDGE, 16.8 hidden_EFT IN->EDGE, 21.5 a2_a3_meet EDGE->OUT |
-| g_s | master | 0.084 | **no** | 0.119..0.119 | 0.0819 a2_a3_meet EDGE->OUT, 0.0819 cores OUT->IN, 0.0819 blowup_cobe IN->EDGE / 0.0865 hidden_EFT IN->EDGE, 0.0865 lvs_barrier EDGE->IN, 0.0865 moduli_last IN->OUT |
+| W0 | master | 10.03 | **no** | 0.187..0.187; 14.5..14.7; 15.9..16.4 | 8.69 n_s EDGE->OUT, 8.69 blowup_ns EDGE->OUT, 3.81 n_s OUT->EDGE / 10.1 n_s EDGE->OUT, 10.1 blowup_ns EDGE->OUT, 12.8 n_s OUT->EDGE |
+| g_s | master | 0.084 | yes | 0.084..0.084 | 0.0819 cobe IN->EDGE, 0.0819 a2_a3_meet EDGE->OUT, 0.0819 cores OUT->IN / 0.0842 n_s EDGE->OUT, 0.0842 blowup_ns EDGE->OUT, 0.0865 hidden_EFT IN->EDGE |
 | p | master | 0.75 | **no** | 0.5..0.535 | 0.564 cores_ions OUT->EDGE, 0.541 r_prediction EDGE->IN, 0.541 cores_ions EDGE->IN / 0.77 cores OUT->EDGE, 0.881 self_interaction IN->EDGE, 0.881 cores EDGE->OUT |
 | thread_amp | master | 0.0001 | **no** | 0.00889..0.0943 | — / 0.00883 scalar_axion OUT->EDGE, 0.0949 EP IN->EDGE, 0.0949 alpha_drift IN->EDGE |
 | kappa_decay | assumption | 1 | yes | 0.695..1e+03 | 0.69 moduli_last IN->OUT / — |
 | dark_mismatch | assumption | 1 | **no** | 0.0443..0.319 | 0.592 cores OUT->EDGE, 0.322 cores EDGE->IN, 0.044 cores IN->EDGE / — |
-| r | master | 7e-13 | yes | 7e-13..2.07e-11 | — / 0 lvs_barrier EDGE->OUT |
 
-Dials whose current value is NOT on the best island (the engine says move them): ['dark_proton', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_w0', 'knob_zGM', 'xi_D', 'W0', 'g_s', 'p', 'thread_amp', 'dark_mismatch']
-Dials with more than one best island (a second home): ['dark_proton', 'knob_zGM']
+Dials whose current value is NOT on the best island (the engine says move them): ['dark_proton', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_w0', 'knob_zGM', 'xi_D', 'W0', 'p', 'thread_amp', 'dark_mismatch']
+Dials with more than one best island (a second home): ['dark_proton', 'knob_zGM', 'W0']

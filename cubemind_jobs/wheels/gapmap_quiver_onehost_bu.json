@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 04:09",
+ "t": "2026-12-01 04:15",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -29,9 +29,9 @@
    "note": "",
    "prepared": []
   },
-  "U36:matter_asymmetry is EDGE": {
+  "U36:matter_asymmetry is OUT": {
    "source": "A lens",
-   "kind": "fit",
+   "kind": "derivation",
    "closes": "see goalposts",
    "goalpost": null,
    "status": "open",
@@ -185,6 +185,15 @@
   "U62:desi_dark_energy is OUT": {
    "source": "A lens",
    "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U65:blowup_ns is EDGE": {
+   "source": "A lens",
+   "kind": "fit",
    "closes": "see goalposts",
    "goalpost": null,
    "status": "open",
@@ -362,9 +371,9 @@
    "note": "",
    "prepared": []
   },
-  "U4:n_s is OUT": {
+  "U4:n_s is EDGE": {
    "source": "A lens",
-   "kind": "derivation",
+   "kind": "fit",
    "closes": "see goalposts",
    "goalpost": null,
    "status": "open",
@@ -534,15 +543,6 @@
    "prepared": []
   },
   "p is chosen, not derived": {
-   "source": "B chosen",
-   "kind": "derivation",
-   "closes": "derive from the host / dynamics",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "r is chosen, not derived": {
    "source": "B chosen",
    "kind": "derivation",
    "closes": "derive from the host / dynamics",
@@ -1550,24 +1550,6 @@
    "note": "",
    "prepared": []
   },
-  "pulsing W0 crashes a wheel (CRASH:ValueError)": {
-   "source": "J crash",
-   "kind": "wiring",
-   "closes": "guard the unit against that input",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "pulsing g_s crashes a wheel (CRASH:ValueError)": {
-   "source": "J crash",
-   "kind": "wiring",
-   "closes": "guard the unit against that input",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U36:birefringence": {
    "source": "referee gate",
    "kind": "gate",
@@ -1598,7 +1580,7 @@
   "[gate] U36:matter_asymmetry": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "it is EDGE: the physics gap behind it",
+   "closes": "it is OUT: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1742,7 +1724,7 @@
   "[gate] U60:moduli_last": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "put its data in the registry with source/date and read it live; derive ['kappa_decay', 'r']",
+   "closes": "put its data in the registry with source/date and read it live; derive ['kappa_decay']",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1967,7 +1949,7 @@
   "[gate] U4:n_s": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "it is OUT: the physics gap behind it",
+   "closes": "it is EDGE: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2349,6 +2331,51 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "U36:matter_asymmetry is EDGE": {
+   "source": "A lens",
+   "kind": "fit",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 04:15",
+   "prepared": []
+  },
+  "U4:n_s is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 04:15",
+   "prepared": []
+  },
+  "r is chosen, not derived": {
+   "source": "B chosen",
+   "kind": "derivation",
+   "closes": "derive from the host / dynamics",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 04:15",
+   "prepared": []
+  },
+  "pulsing W0 crashes a wheel (CRASH:ValueError)": {
+   "source": "J crash",
+   "kind": "wiring",
+   "closes": "guard the unit against that input",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 04:15",
+   "prepared": []
+  },
+  "pulsing g_s crashes a wheel (CRASH:ValueError)": {
+   "source": "J crash",
+   "kind": "wiring",
+   "closes": "guard the unit against that input",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 04:15",
    "prepared": []
   }
  }
