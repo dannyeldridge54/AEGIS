@@ -30,7 +30,8 @@ def mixing(lam, r, d_e, T_d):
         z = MH/T; nh = T**3/(2*math.pi**2)*z*z*_K2(z); nr = gstar(T)*1.2020569*T**3/math.pi**2; return G0*nh/nr
     Ts = grid(1.0, min(T_d, 160.0)); x = max(G(T)/H(T) for T in Ts); x1 = x/(lam*lam) if lam > 0 else 0.0; return x, (1/math.sqrt(x1) if x1 > 0 else 1e30), th
 def light(x): return 0.0 if x < 0.1 else (1.0 if x <= 10 else 2.0)
-def u64(eps_D=1e-12, lamHD=1e-6, dD_h=1.0, dD_e=1.0, T_d_moduli=1e7):
+def u64(eps_D=1e-12, lamHD=1e-6, dD_h=1.0, dD_e=1.0, T_d_moduli=1e7, dD_p=1.0):
+    dD_h = dD_h if dD_h and dD_h > 0 else dD_p   # same convention as U57/U48: dD_h = 0 means unset -> follow the dark proton
     k, eps_max = kinetic(eps_D, dD_e, T_d_moduli); c, lam_max_c = contact(lamHD, dD_h, T_d_moduli); m, lam_max_m, th = mixing(lamHD, dD_h, dD_e, T_d_moduli)
     return dict(portal_kinetic_ratio=k, eps_max=eps_max, portal_contact_ratio=c, lam_max_contact=lam_max_c, portal_mixing_ratio=m, lam_max_mixing=lam_max_m, higgs_mixing_angle=th,
                 light_portal_kinetic=light(k), light_portal_higgs=max(light(c), light(m)))
