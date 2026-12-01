@@ -5,16 +5,18 @@ python regress.py check|bless [cand ...] -> cloud_runs/REGRESS_<cand>.json"""
 import json, os, sys, hashlib, math
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import field as FD, wheel as WH, squeeze as Q
+HELPERS = ['darkmirror', 'sound', 'interlace', 'blowup', 'portal', 'moduli_dr', 'adgen', 'breath', 'particles', 'scalar_lens', 'chronometer', 'song', 'boltz', 'thread']   # C230
 def snapshot(cand):
     g, d, *_ = FD.wire(cand); L, o = WH._lights(g, d); uv = Q.unit_versions(g)
     reg = hashlib.sha256(open(os.path.join(HERE, 'data_registry.json'), 'rb').read()).hexdigest()[:12]
     fld = hashlib.sha256(open(os.path.join(HERE, 'field.py'), 'rb').read()).hexdigest()[:12]
-    return dict(reg=reg, field=fld, units={n.split()[0]: dict(version=uv.get(n.split()[0]), out={k: v for k, v in o[n].items() if isinstance(v, (int, float))}) for n in o})
+    hp = hashlib.sha256(b''.join(open(os.path.join(HERE, m + '.py'), 'rb').read() for m in HELPERS if os.path.exists(os.path.join(HERE, m + '.py')))).hexdigest()[:12]   # C230: helper modules the units call
+    return dict(reg=reg, field=fld, helpers=hp, units={n.split()[0]: dict(version=uv.get(n.split()[0]), out={k: v for k, v in o[n].items() if isinstance(v, (int, float))}) for n in o})
 def check(cand, bless=False):
     fn = os.path.join(HERE, 'cloud_runs', f'REGRESS_{cand}.json'); now = snapshot(cand)
     if bless or not os.path.exists(fn): json.dump(now, open(fn, 'w'), indent=1, default=float); return dict(blessed=True, drift=[], changed=[])
     old = json.load(open(fn)); drift, changed = [], []
-    same_inputs = old['reg'] == now['reg'] and old['field'] == now['field']
+    same_inputs = old['reg'] == now['reg'] and old['field'] == now['field'] and old.get('helpers') == now.get('helpers')   # C230: a helper-module change is an expected change, not drift
     for u, v in now['units'].items():
         o = old['units'].get(u)
         if not o: changed.append(f'{u} (new)'); continue

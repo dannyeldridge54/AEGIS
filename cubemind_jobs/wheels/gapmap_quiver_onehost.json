@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 04:28",
+ "t": "2026-12-01 04:35",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -2228,7 +2228,7 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [1.3581943080391254e-14, 0.1] (open)",
+   "closes": "derive mgD_derived into [1.5029379134203748e-14, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",

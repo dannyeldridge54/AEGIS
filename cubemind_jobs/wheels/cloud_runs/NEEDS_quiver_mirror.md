@@ -44,7 +44,7 @@
 
 ## Breath
 - not solid both ways (two homes or leaning): []
-- couplings between rings (joint breath): ['W0', 'knob_mgD', 'dark_mismatch']
+- couplings between rings (joint breath): []
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 227, 'closed': 84, 'working': 5}

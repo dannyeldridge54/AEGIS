@@ -148,13 +148,13 @@
   "kind": "compass",
   "target": null,
   "band": [
-   2.3605829551327475,
+   2.060002775091927,
    300
   ],
   "ties": [
+   "U19:Yp19",
    "U24:Neff",
-   "U39:lvs_barrier",
-   "U40:nu_inverse"
+   "U39:lvs_barrier"
   ],
   "role": "?",
   "what": "chosen/assumed dial W0: the band the whole field allows",
@@ -165,11 +165,11 @@
   "target": null,
   "band": [
    0.05,
-   0.163278129922111
+   0.159840629922111
   ],
   "ties": [
-   "U40:nu_inverse",
-   "U45:LVS_closure"
+   "U45:LVS_closure",
+   "U65:blowup_ns"
   ],
   "role": "?",
   "what": "chosen/assumed dial g_s: the band the whole field allows",
@@ -212,7 +212,7 @@
   "target": null,
   "band": [
    1e-09,
-   2.3607627602287115e-05
+   2.2798703798616934e-05
   ],
   "ties": [
    "U64:portal_higgs"
@@ -225,7 +225,7 @@
   "kind": "compass",
   "target": null,
   "band": [
-   4.2687311212544026e-07,
+   4.873479241752628e-07,
    1.0
   ],
   "ties": [

@@ -8,10 +8,10 @@ Counts: {'walls': 31, 'uncontained': 2, 'containers': {'n/a': 2, 'open': 34, 'em
 | U22:hidden_EFT | EDGE | knob_hid | derivation - the hidden sector scale (G61) |
 | U29:breaking_during_inflation | EDGE | **UNCONTAINED** | theory - PS breaking during inflation rests on the assumption dial c_H |
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
-| U36:asymmetry_tuning | OUT | **UNCONTAINED** | unclassified |
+| U36:asymmetry_tuning | OUT | **UNCONTAINED** | derivation - AD phase must land within x2 of delta_needed (C217, G24) |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
-| U36:matter_asymmetry | EDGE | knob_cpAD | derivation - the AD CP phase (G24) |
-| U39:lvs_barrier | EDGE | W0 | derivation - inflation scale vs the LVS volume barrier (G49 one-host / G50 mirror inflaton) |
+| U36:matter_asymmetry | OUT | knob_cpAD | derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24) |
+| U39:lvs_barrier | EDGE | W0 | derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227) |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |
 | U42:CKM | EDGE | knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:PMNS | OUT | knob_pmns12, knob_pmns13, knob_pmns23 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
@@ -25,8 +25,8 @@ Counts: {'walls': 31, 'uncontained': 2, 'containers': {'n/a': 2, 'open': 34, 'em
 | U48:extra_radiation | OUT | knob_branch, knob_zGM | derivation - z (G63) |
 | U48:lensing_S8_DES | OUT | knob_S8 | mechanism - extra small-scale suppression (G22) |
 | U50:sound | EDGE | knob_w0, knob_wa | dial - extra radiation z (C184/C186) or evolving dark energy |
-| U57:cores | OUT | dark_mismatch, knob_mgD | dial - dark_mismatch window (+ G65) |
-| U57:cores_ions | OUT | dark_mismatch, knob_mgD | dial - dark_mismatch window (+ G65) |
+| U57:cores | OUT | dark_mismatch, knob_mgD | structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65) |
+| U57:cores_ions | OUT | dark_mismatch, knob_mgD | structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65) |
 | U57:plasma | OUT | knob_mgD | mechanism - a dark photon mass screens the dark plasma (G65) |
 | U58:drift | OUT | knob_w0, knob_wa | dial - extra radiation or evolving dark energy (C183/C184) |
 | U59:coupled | OUT | knob_wa | unclassified |

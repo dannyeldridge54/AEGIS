@@ -36,7 +36,7 @@
    "light": "EDGE",
    "contained_by": [],
    "via_knob": [],
-   "kind": "unclassified",
+   "kind": "derivation - AD phase must land within x2 of delta_needed (C217, G24)",
    "status": "UNCONTAINED"
   },
   {
@@ -56,7 +56,7 @@
    "via_knob": [
     "knob_cpAD"
    ],
-   "kind": "derivation - the AD CP phase (G24)",
+   "kind": "derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24)",
    "status": "held by a knob"
   },
   {
@@ -64,7 +64,7 @@
    "light": "OUT",
    "contained_by": [],
    "via_knob": [],
-   "kind": "derivation - inflation scale vs the LVS volume barrier (G49 one-host / G50 mirror inflaton)",
+   "kind": "derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
    "status": "UNCONTAINED"
   },
   {
@@ -309,7 +309,7 @@
     "dark_mismatch",
     "knob_mgD"
    ],
-   "kind": "dial - dark_mismatch window (+ G65)",
+   "kind": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
    "status": "held by a knob"
   },
   {
@@ -320,7 +320,7 @@
     "dark_mismatch",
     "knob_mgD"
    ],
-   "kind": "dial - dark_mismatch window (+ G65)",
+   "kind": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
    "status": "held by a knob"
   },
   {
@@ -435,7 +435,7 @@
   "knob_tauY": {
    "status": "open",
    "window": [
-    84.12829331005348,
+    83.5436875342618,
     88.32033498130791
    ],
    "goalpost": "G33"
@@ -720,7 +720,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    1.8718457158102762e-14,
+    1.3581943080391254e-14,
     0.1
    ],
    "goalpost": "G65"
