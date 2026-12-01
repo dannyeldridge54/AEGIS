@@ -1513,3 +1513,12 @@ PREREG_C171 (+ addendum R3, locked after R1/R2 failed). Data = the measured q co
 - Which pole is colder (more suppression, larger q): the POSITIVE pole (up quarks) on both candidates - opposite to 'positive = hot'.
 Mirror candidate: same verdicts. No dark-side prediction made (only a passing rule earns one). Open: an energy rule that separates down from lepton while keeping them on one pole
 (e.g. colour: quarks carry 3 colours, leptons 1) - would be a new locked rule.
+
+## C171 R4 + C172 — steps across the whole field: the built-in LVS ladder, one hint, the rest at chance level (2026-11-30)
+R4 (equal family steps: lightest = 2 x middle in log, locked): up 2.11, down 1.75, lepton 2.89 -> FAIL (up within 6 %, the others far).
+C172 step search (exploratory, PREREG_C172), every scale as M_P Vol^-k:
+- Real, but BUILT IN (the LVS ladder the model is made of): M_s at k = 1/2 (M_P/sqrt(Vol)), gravitino ~1, soft scale and dark EW scale 7/4 (= 1 + the chosen p = 0.75).
+- One HINT not built in: the nu_3 heavy partner container sits at k = 7/6 on BOTH candidates (one-host 1.171, mirror 1.168; different volumes). If real, M_N3 = M_P Vol^-7/6 -
+  a derivation target for the D7 lepton sector (G49). Chance of a 2 % near-fraction (q <= 6) per number is 79 %, so it is only a hint until derived.
+- Flavour log-ratios: 7 of 15 pairs near simple fractions (e.g. up/down lightest 5/3, up middle/lepton middle 2) - chance per pair 55 %: consistent with luck.
+- Ordinary particles sit at k 3.4-4.7: no step structure beyond the electroweak scale itself (k 3.44).
