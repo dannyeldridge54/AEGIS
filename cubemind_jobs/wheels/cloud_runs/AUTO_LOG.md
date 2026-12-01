@@ -385,3 +385,12 @@ ZeroDivisionError: float division by zero
 - TEETH FAIL (verdicts held until fixed):                                                                                                                                               ~^~~~~~~~~~~~~~
 ZeroDivisionError: float division by zero
 
+
+## AUTO turn 2026-12-01 00:13
+- quiver_mirror gate U40:nu_inverse: OPEN -> CLOSED
+- quiver_mirror gate U40:nu_osc_scale: OPEN -> CLOSED
+- quiver_mirror gate U45:LVS_closure: OPEN -> CLOSED
+- quiver_mirror gate U45:small_cycle_control: OPEN -> CLOSED
+- quiver_mirror: 94/132 gates closed; containers not solid both ways: none
+- quiver_onehost: 81/123 gates closed; containers not solid both ways: none
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U39:lvs_barrier'] | quiver_onehost  T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U39:lvs_barrier']

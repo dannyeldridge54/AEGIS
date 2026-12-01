@@ -17,12 +17,12 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": true,
-   "detail": "closed but should not be []; gate cards out of step with lenses []"
+   "PASS": false,
+   "detail": "closed but should not be []; gate cards out of step with lenses ['U39:lvs_barrier']"
   },
   "T6 numbers": {
-   "PASS": false,
-   "detail": "crashed []; non-finite outputs ['U64 portals stay cold after the last reheating (C205).lam_max_contact', 'U64 portals stay cold after the last reheating (C205).lam_max_mixing']"
+   "PASS": true,
+   "detail": "crashed []; non-finite outputs []"
   },
   "T7 field": {
    "PASS": true,
@@ -34,7 +34,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed ['U64 (new)']"
+   "detail": "drift []; expected changes re-blessed []"
   }
  },
  "quiver_onehost": {
@@ -55,12 +55,12 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": true,
-   "detail": "closed but should not be []; gate cards out of step with lenses []"
+   "PASS": false,
+   "detail": "closed but should not be []; gate cards out of step with lenses ['U39:lvs_barrier']"
   },
   "T6 numbers": {
-   "PASS": false,
-   "detail": "crashed []; non-finite outputs ['U64 portals stay cold after the last reheating (C205).lam_max_contact', 'U64 portals stay cold after the last reheating (C205).lam_max_mixing']"
+   "PASS": true,
+   "detail": "crashed []; non-finite outputs []"
   },
   "T7 field": {
    "PASS": true,
@@ -72,7 +72,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed ['U64 (new)']"
+   "detail": "drift []; expected changes re-blessed []"
   }
  }
 }

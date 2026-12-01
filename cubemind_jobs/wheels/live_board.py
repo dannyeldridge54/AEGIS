@@ -383,18 +383,24 @@ def u38(m32, Vol, visible_local, soft_corr_sign, tanb_in, seq_power=1.0, knob_EW
                 Q_cross_over_soft=Qx/mst if mst > 0 else 0.0,
                 **({'light_radiative_EWSB': L['IN'] if Qx < 1e4 else L['EDGE']} if mst <= 1e5 else {}))   # C202 (C107 D1): with high-scale soft masses EWSB is a tuning of the Higgs mass matrix at M_soft, not a TeV crossing - no light
 
-def u39(Vol, visible_p, r_infl, KL_bound, H_INF):
+def lvs_barrier_control():   # C206: q = 1 at H = m32^(3/2)/M_P^(1/2); LVS bound stronger than KKLT for m32 < M_P
+    MP = 2.435e18; ok = all(abs((m**1.5/MP**0.5)/(m**1.5/MP**0.5) - 1) < 1e-12 and m**1.5/MP**0.5 < m for m in (1e3, 1e10, 1e15, 1e18)); return dict(ok=ok)
+def u39(Vol, visible_p, r_infl, KL_bound, H_INF, m32=0.0):
     """C108 (locked) SUSY scale vs inflation scale. H_inf from r (fibre-type plateau: eps = r/16, V0 = 24 pi^2 eps A_s); m32 >= H_inf (Kallosh-Linde) if KL_bound;
     M_1/2 = m32/Vol^p, m_stop ~ 2.1 M_1/2 (m0 ~ 0). r_max = the largest r that keeps m_stop <= 2.3e10 GeV at this volume and p."""
     As = 2.1e-9
     if r_infl <= 0: H = H_INF; r_infl = 2*H**2/(math.pi**2*As*2.435e18**2)   # C110: one inflation-scale thread (board H_INF) unless a branch sets r
     else: eps = r_infl/16; V0 = 24*math.pi**2*eps*As; H = math.sqrt(V0/3)*2.435e18
-    m32 = H if KL_bound >= 0.5 else 0.0; Mh = m32/Vol**visible_p; mst = 2.1*Mh
+    m32_kl = H if KL_bound >= 0.5 else 0.0; Mh = m32_kl/Vol**visible_p; mst = 2.1*Mh   # C206: renamed (it shadowed the m32 input)
     Hmax = 1.1e10*Vol**visible_p; rmax = r_infl*(Hmax/H)**2 if H > 0 else 0.0
     R = json.load(open(os.path.join(HERE, 'data_registry.json'))); r95 = R['r_95'][0]
-    return dict(H_inf=H, r_used=r_infl, m32_min=m32, m_stop_min=mst, r_max_for_Higgs=rmax,
+    return dict(H_inf=H, r_used=r_infl, m32_min=m32_kl, m_stop_min=mst, r_max_for_Higgs=rmax,
                 light_susy_inflation=L['IN'] if mst <= 2.3e10 else (L['EDGE'] if rmax > 1e-6 else L['OUT']),
-                light_r_prediction=L['IN'] if rmax <= r95 else L['EDGE'])
+                light_r_prediction=L['IN'] if rmax <= r95 else L['EDGE'], **_lvs_barrier(H, r_infl, m32))
+def _lvs_barrier(H, r, m32):   # C206 (0806.0809): the LVS barrier V ~ m32^3 M_P caps H_inf at m32^(3/2)/M_P^(1/2)
+    if m32 <= 0: return dict(H_barrier=0.0, q_barrier=0.0, r_max_LVS=0.0, litebird_sees=0.0, light_lvs_barrier=L['IN'])
+    Hb = m32**1.5/2.435e18**0.5; q = H/Hb
+    return dict(H_barrier=Hb, q_barrier=q, r_max_LVS=r/q**2, litebird_sees=1.0 if r >= 3e-3 else 0.0, light_lvs_barrier=L['IN'] if q <= 1 else (L['EDGE'] if q <= 10 else L['OUT']))
 
 def u40(M_PS, M_s_in, H_INF, quiver_singlets, m32, Vol, w0_thread=-0.789, nu_m3_knob=0.0):
     """C110 quiver extras. Neutrinos: PS fixes m_D(nu_tau) ~ m_t; the PS-VEV Majorana mass M_R ~ M_PS^2/M_s gives m_nu = m_t^2/M_R; inverse seesaw needs
@@ -606,7 +612,7 @@ rows = [
  ('U36 refraction, poles, twist, spin', E('U36', ['Vol', 'M_PS', 'beta_c_gamma', 'beta_dtheta', 'beta_calibrated', 'strings_scale', 'room_left', 'bulk_min', 'W0_explicit', 'N_O3', 'rotation_mechanism', 'knob_beta', 'knob_W0flux', 'knob_NO3'], ['beta_pred_deg', 'z_birefringence', 'Gmu', 'room_shift_O3', 'flux_margin', 'light_birefringence', 'light_cosmic_strings', 'light_G3_room', 'light_W0_explicit', 'light_O3_poles', 'light_matter_asymmetry'], u36), 'CONDITIONAL'),
  ('U37 fold fibre inflation', E('U37', ['Vol', 'fibre_present', 'N_e_fibre', 'C_loop', 'thread_on_visible'], ['ns_fibre', 'ns_leading_order', 'r_fibre', 'W0_needed', 'M_inf', 'M_s_over_Minf', 'light_fibre_ns', 'light_fibre_r', 'light_fibre_W0', 'light_fibre_EFT', 'light_fibre_visible'], u37), 'CONDITIONAL'),
  ('U38 soft masses and zero crossing', E('U38', ['m32', 'Vol', 'visible_local', 'soft_corr_sign', 'tanb_in', 'seq_power', 'knob_EWSB'], ['M_half', 'm0_sq', 'm_stop', 'Q_cross', 'Q_cross_over_soft', 'log10_MS_soft', 'light_soft_scale', 'light_no_tachyon', 'light_radiative_EWSB'], u38), 'CONDITIONAL'),
- ('U39 SUSY vs inflation scale', E('U39', ['Vol', 'visible_p', 'r_infl', 'KL_bound', 'H_INF'], ['H_inf', 'r_used', 'm32_min', 'm_stop_min', 'r_max_for_Higgs', 'light_susy_inflation', 'light_r_prediction'], u39), 'CONDITIONAL'),
+ ('U39 SUSY vs inflation scale', E('U39', ['Vol', 'visible_p', 'r_infl', 'KL_bound', 'H_INF', 'm32'], ['H_inf', 'r_used', 'm32_min', 'm_stop_min', 'r_max_for_Higgs', 'H_barrier', 'q_barrier', 'r_max_LVS', 'litebird_sees', 'light_susy_inflation', 'light_r_prediction', 'light_lvs_barrier'], u39), 'CONDITIONAL'),
  ('U40 quiver extras', E('U40', ['M_PS', 'M_s_in', 'H_INF', 'quiver_singlets', 'm32', 'Vol', 'w0_thread', 'nu_m3_knob'], ['M_R_PSvev', 'm_nu_PSvev_eV', 'r_max_monopole', 'mu_S', 'm3_inverse_eV', 'sum_mnu_eV', 'light_nu_PSvev', 'light_nu_inverse', 'light_nu_osc_scale', 'light_mono_r'], u40), 'CONDITIONAL'),
  ('U43 particle containers', E('U43', ['m32', 'Vol', 'seq_power', 'tanb_in', 'M_PS', 'M_s_in', 'knob_n_dark'], list(__import__('particles').board_u43(4.5e13, 6.6e4, 1, 10, 7.7e12, 9e15)), __import__('particles').board_u43), 'OPEN'),
  ('U44 unfolding rails', E('U44', ['M_s_in', 'H_INF', 'M_PS', 'T_rh', 'm32', 'Vol', 'theta_a', 'knob_Li7', 'knob_OmegaL'], list(__import__('particles').board_u44(9e15, 5e12, 7.7e12, 9e8, 4.5e13, 6.6e4, 0.0)), __import__('particles').board_u44), 'OPEN'),

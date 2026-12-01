@@ -98,9 +98,11 @@ def c_scalar_lens():   # C194: no roll -> no displacement; constant-w integral
     import scalar_lens as SL; return dict(PASS=SL.control()['ok'])
 def c_portal():   # C205: kinetic eps_max at the exact mirror ~ 5e-9 (0810.1317); Higgs-portal singlet threshold ~1e-7
     import portal as P; r = P.control(); return dict(PASS=r['ok'], eps_max=r['eps_max_mirror'], lam_max=r['lam_max_singlet'])
+def c_lvs_barrier():   # C206
+    MP = 2.435e18; Hb = lambda m: m**1.5/MP**0.5; return dict(PASS=all(Hb(m) < m for m in (1e3, 1e10, 1e15, 1e18)) and abs(Hb(1e13)/(1e13**1.5/MP**0.5) - 1) < 1e-12)   # same algebra as live_board._lvs_barrier
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

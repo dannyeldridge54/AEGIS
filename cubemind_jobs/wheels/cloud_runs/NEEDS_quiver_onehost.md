@@ -50,4 +50,4 @@
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 234, 'working': 1, 'closed': 45}
-## Teething: {'T1 controls': "22/23 PASS ['c_dark_ions']"}
+## Teething: {'T6 numbers': "crashed []; non-finite outputs ['U64 portals stay cold after the last reheating (C205).lam_max_contact', 'U64 portals stay cold after the last reheating (C205).lam_max_mixing']"}

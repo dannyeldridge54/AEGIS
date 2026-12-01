@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 00:06",
+ "t": "2026-12-01 00:09",
  "layers": {
   "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)": {
    "visible": [
@@ -8817,5 +8817,5 @@
    "centre": 31444.2940263275
   }
  },
- "seconds": 54.716169595718384
+ "seconds": 44.43819332122803
 }

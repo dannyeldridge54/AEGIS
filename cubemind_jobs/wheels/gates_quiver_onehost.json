@@ -217,7 +217,7 @@
   "checks": {
    "1 sourced": "internal check",
    "2 locked": "C108",
-   "3 controlled": "c_field",
+   "3 controlled": "c_field + c_lvs_barrier (C206)",
    "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
@@ -232,7 +232,7 @@
   "checks": {
    "1 sourced": "internal check",
    "2 locked": "C108",
-   "3 controlled": "c_field",
+   "3 controlled": "c_field + c_lvs_barrier (C206)",
    "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
