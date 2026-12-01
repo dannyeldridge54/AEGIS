@@ -3341,3 +3341,16 @@ Each bond was scanned with everything else held at the record. The window is whe
 - **Detectors:** the model is far below NANOGrav and LVK, and no planned detector reaches it. The NANOGrav signal is astrophysical.
 - **Strings switch:** at Gμ = 6.7e-7 strings would be excluded by 7–10×, which is consistent with Pati–Salam breaking before inflation (network inflated away).
 - **Falsifier:** a primordial background ≳ 1e-17 anywhere from nHz to kHz.
+- **C314 D1 stage map** (each stage of the unfolding leaves its own step in the returning waves, listed from high frequency to low):
+
+| Stage | Frequency | Feature |
+|---|---|---|
+| Volume field decays | 0.61 Hz | the matter-era cutoff |
+| Dark confinement snap | 0.24 Hz | |
+| Top quark leaves | 4.5 µHz | step ×1.035 |
+| Electroweak | 2.1 µHz | step ×1.037 |
+| Bottom, charm and tau leave | 0.11 µHz | step ×1.044 |
+| QCD (quarks bind into hadrons) | 3.7 nHz | step ×1.64, the largest, inside the pulsar-timing band |
+| Pions and muons leave | 1.9 nHz | step ×1.07 |
+| Dark atoms form | 0.11 nHz | step ×1.0005 |
+| Electrons and positrons annihilate | 9 pHz | step ×1.10 |

@@ -12,7 +12,8 @@
   "H_inf": 1067413482028.9736,
   "LamD_ratio": 76.24319329382752,
   "xi_D": 0.2,
-  "M_PS_over_H": 1863.282035273468
+  "M_PS_over_H": 1863.282035273468,
+  "dark_rec_T_GeV": 0.00082445528985408
  },
  "at_detectors": {
   "NANOGrav": {
@@ -64,6 +65,62 @@
    2.562707563889254e-23
   ]
  },
+ "stages": [
+  {
+   "stage": "volume field decays: early matter era ends (the burst geometry above this is diluted as f^-2)",
+   "T_GeV": 23031401.717843514,
+   "f_Hz": 0.6053711206667443,
+   "step": null
+  },
+  {
+   "stage": "dark side: dark confinement snap",
+   "T_GeV": 125.80126893481541,
+   "f_Hz": 0.23713737056616552,
+   "step": null
+  },
+  {
+   "stage": "top quark leaves",
+   "T_GeV": 170,
+   "f_Hz": 4.4683815502907445e-06,
+   "step": 1.0351160640893324
+  },
+  {
+   "stage": "W, Z, Higgs leave (electroweak)",
+   "T_GeV": 80,
+   "f_Hz": 2.0667920927393233e-06,
+   "step": 1.0372430769200736
+  },
+  {
+   "stage": "bottom, charm, tau leave",
+   "T_GeV": 4.2,
+   "f_Hz": 1.0654076781621693e-07,
+   "step": 1.0442203570650557
+  },
+  {
+   "stage": "quarks and gluons bind into hadrons (QCD)",
+   "T_GeV": 0.15,
+   "f_Hz": 3.7235887818364505e-09,
+   "step": 1.6375623546382982
+  },
+  {
+   "stage": "pions and muons leave",
+   "T_GeV": 0.1,
+   "f_Hz": 1.939865106532106e-09,
+   "step": 1.0657567166523307
+  },
+  {
+   "stage": "dark side: dark atoms form (dark recombination)",
+   "T_GeV": 0.00082445528985408,
+   "f_Hz": 1.0835237665363468e-10,
+   "step": 0.99952
+  },
+  {
+   "stage": "electrons and positrons annihilate",
+   "T_GeV": 0.0005,
+   "f_Hz": 9.395339898933192e-12,
+   "step": 1.098505241180611
+  }
+ ],
  "strings_switch_on": {
   "NANOGrav": 3.882036759392978e-08,
   "LVK_O3": 3.882036759390376e-08,
