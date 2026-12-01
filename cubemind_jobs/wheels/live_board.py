@@ -56,12 +56,15 @@ _MH_MEMO = {}
 def _mh_memo(mh):   # C228 speed: the Higgs RG (solve_ivp, rtol 1e-10) is the slowest piece of a spin; memoise it on (mu, l0, boundary) - exact for repeated points
     if getattr(mh, '_c228', False): return mh
     raw = mh.run
-    def run(mu, l0=None):
-        l0 = mh.Y0[4] if l0 is None else l0; k = (float(mu), float(l0), tuple(float(x) for x in mh.Y0[:4]))
+    def run(mu, l0=None):   # C233: one dense solution per boundary (l0, Y0), read at any scale above M_t (rel diff vs a direct solve ~1e-10)
+        import numpy as _np, math as _m
+        from scipy.integrate import solve_ivp as _ivp
+        l0 = mh.Y0[4] if l0 is None else l0; k = (float(l0), tuple(float(x) for x in mh.Y0[:4]))
+        if mu <= mh.MT*1.0000001: return raw(mu, l0)
         if k not in _MH_MEMO:
-            if len(_MH_MEMO) > 20000: _MH_MEMO.clear()
-            _MH_MEMO[k] = raw(mu, l0)
-        return _MH_MEMO[k].copy()
+            if len(_MH_MEMO) > 2000: _MH_MEMO.clear()
+            _MH_MEMO[k] = _ivp(mh.beta, (_m.log(mh.MT), _m.log(1e19)), list(mh.Y0[:4]) + [l0], rtol=1e-10, atol=1e-12, dense_output=True).sol
+        return _np.array(_MH_MEMO[k](_m.log(mu)))
     mh.run = run; mh._c228 = True; return mh
 def gl(z): return L['IN'] if abs(z) <= 2 else (L['EDGE'] if abs(z) <= 3 else L['OUT'])   # C144 LADDER: uniform 2/3 sigma (was 1/2)
 

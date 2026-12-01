@@ -2741,3 +2741,17 @@ After each swing, metronome.py scores the candidate at the new centres. If windo
 - So the variant has a genuine shallow tension between W0 and the dark sector, not a wiring echo.
 
 **Slow-track note (04:56).** The one-host's metronome now ticks too (amplitudes 0.16 → 0.36 → 0.09 → 0.15), after tonight's rule changes (U9w, U36, U4 branch). It is watched; a re-fit at the next composer run should settle it or show the pulling pair.
+
+## C233 — faster again (Danny 04:49: "can you make anything else faster?"): one lungs run 54 s → 18 s
+
+The re-profile (39 s at the start of this step) showed three costs:
+- Higgs RG solves inside field.wire (≈3 ms per spin, one solve per new scale);
+- the growth ODE (U51);
+- the h-fit in U50.
+
+1. **One dense RG solution per boundary.**
+   - field._yt_hi_at and the board's mh wrapper now solve the same ODE once from M_t to 1e19 (same rtol 1e-10, dense output). They read any scale from it, instead of solving once per scale.
+   - Max relative difference vs a direct solve: 6e-11. About 300× per call.
+2. **Growth ODE with LSODA.** ×2.7, max relative error 1e-7; c_growth PASS. regress reports U51 chi2_growth as an expected change. Every other unit is identical on all three candidates.
+
+**Tonight's lungs time on the mirror: 141 s → 92 → 54 → 39 → 18 s (×7.8 overall).** Controls 27/27. Teeth PASS on all three.

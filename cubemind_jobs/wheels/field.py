@@ -92,9 +92,13 @@ def _REGF():   # C163 speed: the registry is read once per change of the file, n
     p = os.path.join(HERE, 'data_registry.json'); return _reg_at(p, os.path.getmtime(p))
 @_fts.lru_cache(maxsize=4)
 def _reg_at(p, mt): return json.load(open(p))
-@_fts.lru_cache(maxsize=4096)
-def _yt_hi_at(msoft):
-    import sys as _s; _s.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/seed'); import mh as _mh; return float(_mh.run(msoft)[3])
+_YT_DENSE = {}
+def _yt_hi_at(msoft):   # C233 speed: one dense RG solution M_t -> 1e19 per boundary (same ODE, same tolerances), read at any scale (was one solve per scale)
+    import sys as _s, math as _m; _s.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/seed'); import mh as _mh
+    from scipy.integrate import solve_ivp as _ivp
+    key = tuple(_mh.Y0)
+    if key not in _YT_DENSE: _YT_DENSE[key] = _ivp(_mh.beta, (_m.log(_mh.MT), _m.log(1e19)), list(_mh.Y0), rtol=1e-10, atol=1e-12, dense_output=True).sol
+    return float(_YT_DENSE[key](_m.log(msoft))[3]) if msoft > _mh.MT else float(_mh.Y0[3])
 def strings(master, src, branch):
     d = {}
     if branch == 'quiver' and src.get('kind') == 'dP3':
