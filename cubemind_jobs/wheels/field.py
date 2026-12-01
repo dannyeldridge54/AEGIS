@@ -155,7 +155,8 @@ def strings(master, src, branch):
     # Kibble relic only if PS breaks after inflation; same rule as U28 (M_PS > 3 H_inf and T_rh < M_PS -> diluted away)
     T_rh = master.get('T_rh') or 8.94e8
     if master.get('T_rh') is None and master.get('kappa_decay') is not None:
-        T_rh = (90/(math.pi**2*228.75))**0.25*math.sqrt(master['kappa_decay']*(0.866*H)**3/(8*math.pi*MP**2)*MP)
+        _mi = 2*d['m32']*math.log(MP/d['m32']) if master.get('inflation') == 'blowup' else 0.866*H   # C234: the blow-up modulus mass, not 0.866 H_inf
+        T_rh = (90/(math.pi**2*228.75))**0.25*math.sqrt(master['kappa_decay']*_mi**3/(8*math.pi*MP**2)*MP)
     inflated = d['M_PS'] > 3*H and T_rh < d['M_PS']
     d['Omega_mono_in'] = 0.0 if inflated else 2.74e8*(4*math.pi*d['M_PS']/math.sqrt(0.5))*104*(d['M_PS']/MP)**3
     # dark wall: gravity weighs both walls -> kappa_D fixed by Omega_m (C119)
@@ -170,7 +171,7 @@ def strings(master, src, branch):
     # C140: reheating derived (D1637/D1641): inflaton mass m = 0.866 H_inf (plateau curvature V''/V = 1/4 at rho, 10D), Planck-suppressed decay
     # Gamma = kappa m^3/(8 pi M_P^2), T_rh = (90/(pi^2 g*))^(1/4) sqrt(Gamma M_P), g* = 228.75. kappa (decay strength) is an assumption dial.
     if master.get('T_rh') is None and master.get('kappa_decay') is not None:
-        m_inf = 0.866*H; G_ = master['kappa_decay']*m_inf**3/(8*math.pi*MP**2); d['T_rh'] = (90/(math.pi**2*228.75))**0.25*math.sqrt(G_*MP); d['m_inflaton'] = m_inf
+        m_inf = 2*d['m32']*math.log(MP/d['m32']) if master.get('inflation') == 'blowup' else 0.866*H; G_ = master['kappa_decay']*m_inf**3/(8*math.pi*MP**2); d['T_rh'] = (90/(math.pi**2*228.75))**0.25*math.sqrt(G_*MP); d['m_inflaton'] = m_inf   # C234
     # C136: the dark-energy thread as a field: (w0, wa) come from its starting height through thread.py, not carried over
     if master.get('thread_amp') is not None:
         import thread as TH_

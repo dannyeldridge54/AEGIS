@@ -2755,3 +2755,12 @@ The re-profile (39 s at the start of this step) showed three costs:
 2. **Growth ODE with LSODA.** ×2.7, max relative error 1e-7; c_growth PASS. regress reports U51 chi2_growth as an expected change. Every other unit is identical on all three candidates.
 
 **Tonight's lungs time on the mirror: 141 s → 92 → 54 → 39 → 18 s (×7.8 overall).** Controls 27/27. Teeth PASS on all three.
+
+## C234 — reheating for the blow-up inflaton (lock PREREG_C234), U65 hidden on the blow-up candidate, and a bug I introduced and fixed
+
+- **Blow-up branch reheating.** The inflaton mass is now the small-modulus mass m_inf = 2 m32 ln(M_P/m32) (≈ 1e13 GeV on quiver_onehost_bu), not 0.866 H_inf. The decay uses the same κ dial.
+  - T_rh on _bu: 137 GeV (placeholder) → **1.8e9 GeV**.
+  - Per 1005.5076, κ is the visible branching when the visible sector does not wrap the inflaton cycle. It stays an assumption dial.
+  - The other candidates are unchanged: one-host 6.3e8, mirror 1.9e7.
+- **U65 hidden on _bu** (na list): it duplicates U4's branch lights there.
+- **Bug (mine, fixed within minutes).** The first C234 edit put its "# C234" tag in front of the T_rh assignment, which commented it out. For ~10 minutes all three candidates fell back to the default T_rh 8.94e8. The fast track ran one turn on that code; the next turn re-derives everything. The one-host composer run started in that window was killed and restarted on the fixed code.
