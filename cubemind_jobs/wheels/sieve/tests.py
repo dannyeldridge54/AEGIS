@@ -95,7 +95,7 @@ def T17():
 
 def T18():
     """teething of the flux-vacuum solver (C324): integer symplectic monodromy and exact quintic vacua (|DW| < 1e-9)"""
-    import fluxvac as FV; return FV.teeth()
+    import fluxvac as FV; a, da = FV.teeth(); b, db = FV.teeth_fast(); return a and b, dict(slow=da, fast=db)
 
 def T12():
     """teething of the background jobs: a good CMB result passes its check, a broken one (NaN, wrong scale) is withheld"""

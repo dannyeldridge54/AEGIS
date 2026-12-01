@@ -58,3 +58,37 @@ def teeth():
 if __name__ == '__main__':
     import json, time, sys
     t = time.time(); ok, d = teeth(); print('teeth', ok, d, round(time.time() - t, 1), 's', flush=True)
+
+# ---- fast design (Danny 14:40): tau eliminated exactly, vectorised Newton over every (flux, start) pair at once ----
+# D_tau W = 0  <=>  taubar = (F.S.Pi)/(H.S.Pi)  (the G3 flux is imaginary self-dual along tau); what is left is one complex equation in z.
+def _batch(m, z, f, h):
+    """z: (N,) complex; f, h: (N, 4). Returns tau, DzW, W for every row (numpy, no python loop)."""
+    P = np.stack([np.ones_like(z), z, 2*m.F(z) - z*m.Fz(z), m.Fz(z)], 1); dP = np.stack([np.zeros_like(z), np.ones_like(z), m.Fz(z) - z*(-m.k*z + m.a), -m.k*z + m.a], 1)
+    SP, SdP = P @ S.T, dP @ S.T
+    fP, hP = np.einsum('ij,ij->i', f, SP), np.einsum('ij,ij->i', h, SP)
+    tau = np.conj(fP/hP); w = fP - tau*hP
+    em = 1j*np.einsum('ij,ij->i', np.conj(P), SP); Kz = -(1j*np.einsum('ij,ij->i', np.conj(P), SdP))/em
+    Dz = (np.einsum('ij,ij->i', f, SdP) - tau*np.einsum('ij,ij->i', h, SdP)) + w*Kz
+    return tau, Dz, w, em.real
+
+def solve_batch(m, f, h, z0, iters=40, eps=1e-7):
+    """Newton in (Re z, Im z) with a 2x2 finite-difference Jacobian, all rows together."""
+    z = z0.astype(complex).copy()
+    for _ in range(iters):
+        _, g, _, _ = _batch(m, z, f, h); gx = _batch(m, z + eps, f, h)[1]; gy = _batch(m, z + 1j*eps, f, h)[1]
+        a, b, c, d = (gx - g).real/eps, (gy - g).real/eps, (gx - g).imag/eps, (gy - g).imag/eps; det = a*d - b*c
+        det = np.where(np.abs(det) < 1e-300, 1e-300, det); dx = (d*g.real - b*g.imag)/det; dy = (-c*g.real + a*g.imag)/det
+        step = dx + 1j*dy; step = np.where(np.abs(step) > 0.5, 0.5*step/np.abs(step), step); z = z - step
+    tau, g, w, em = _batch(m, z, f, h); Dt = -np.einsum('ij,ij->i', h, P_(m, z) @ S.T) - w/(tau - np.conj(tau))
+    res = np.maximum(np.abs(g), np.abs(Dt)); ok = (res < 1e-8) & (tau.imag > 0) & (em > 0)
+    return z, tau, np.abs(w)/np.sqrt(np.where(em > 0, em, np.inf)), res, ok
+
+def P_(m, z): return np.stack([np.ones_like(z), z, 2*m.F(z) - z*m.Fz(z), m.Fz(z)], 1)
+
+def teeth_fast():
+    """the fast solver must find vacua that the slow one confirms (same model, |DW| < 1e-8 checked by the slow DW)"""
+    m = Model(5, 50, -200); rng = np.random.default_rng(7); f = rng.integers(-8, 9, (4000, 4)).astype(float); h = rng.integers(-8, 9, (4000, 4)).astype(float)
+    tp = np.einsum('ij,ij->i', h, f @ S.T); keep = (tp > 0) & (tp <= 60); f, h = f[keep], h[keep]
+    z0 = rng.uniform(-0.5, 0.5, len(f)) + 1j*rng.uniform(0.8, 2.5, len(f)); z, tau, W0, res, ok = solve_batch(m, f, h, z0)
+    chk = [max(abs(x) for x in m.DW(z[i], tau[i], f[i], h[i])) for i in np.nonzero(ok)[0][:20]]
+    return bool(ok.sum() > 0 and max(chk or [1]) < 1e-8), dict(rows=len(f), vacua=int(ok.sum()), slow_check_worst=max(chk or [None]))

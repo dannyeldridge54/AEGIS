@@ -3422,3 +3422,8 @@ Each knob was re-scanned on the board, holding every light except the stale CMB 
 - **Equation doc:** the flavour flat-direction term added; the knob counts set to 26.
 - **Field Explorer:** republished (version 5).
 - **UFE_DERIVATION:** regenerated.
+
+## C324: explicit flux vacua on the host (R2 build, 2026-12-01): MISS under the aligned-ray approximation
+- **Built:** fluxvac.py (LCS periods from the mirror, slow and fast solvers, teeth, T18) and the mirror data (h11 = 49 with 43 toric, χ = +72). Speed: 157k flux choices in 14 s.
+- **Result:** along the Kähler-cone ray, κ_eff = 5.1e7 pushes every vacuum beyond the D3 room of 88, leaving 1 unphysical vacuum.
+- **Wall:** a real answer needs the full 43-moduli solve plus the 6 non-toric moduli, and special flux lattices rather than random search.
