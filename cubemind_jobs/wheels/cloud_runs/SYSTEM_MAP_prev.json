@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 16:03",
- "code_sig": "6ad0da2c86c296ec",
+ "generated": "2026-12-01 16:17",
+ "code_sig": "69d2c81a72b235db",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -20,6 +20,7 @@
      "nu1_cubic_Ms": 1.0,
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
+     "mu_tau_mirror": 0.0,
      "hid_balance": 0.0,
      "dark_photon_plasma": 0.0,
      "flavour_vev": 0.0,
@@ -398,12 +399,12 @@
     },
     "knob_nuCP": {
      "kind": "theory_nuisance",
-     "value": 1.0,
+     "value": null,
      "box": [
       1.0,
       359.0
      ],
-     "frozen": false,
+     "frozen": true,
      "solid": false,
      "role": "knob"
     },
@@ -430,13 +431,13 @@
      "role": "knob"
     },
     "knob_pmns23": {
-     "kind": "dead",
-     "value": 0.5635,
+     "kind": "geometry_standin",
+     "value": null,
      "box": [
       0.1,
       0.9
      ],
-     "frozen": false,
+     "frozen": true,
      "solid": false,
      "role": "knob"
     },
@@ -557,6 +558,14 @@
      "frozen": false,
      "solid": false,
      "role": "constant"
+    },
+    "mu_tau_mirror": {
+     "kind": "chord",
+     "value": 1.0,
+     "box": null,
+     "frozen": true,
+     "solid": false,
+     "role": "master"
     },
     "nH_quiver": {
      "kind": "chord",
@@ -2325,9 +2334,9 @@
      "kind": "pull",
      "unit": "U42",
      "state": "IN",
-     "residual": 1.7373737373737375,
-     "margin": -0.14077255388108215,
-     "pull": 1.7373737373737375,
+     "residual": -0.10101010101010101,
+     "margin": -2.9856819377004897,
+     "pull": -0.10101010101010101,
      "scored": true,
      "na": false,
      "sector": "S9",
@@ -2469,8 +2478,8 @@
      "kind": "bound",
      "unit": "U42",
      "state": "IN",
-     "residual": 2.320829698992858e-11,
-     "margin": -2.4486511272302414,
+     "residual": 0.007108106564254032,
+     "margin": -0.4942963218147792,
      "pull": null,
      "scored": true,
      "na": false,
@@ -3337,11 +3346,6 @@
      "weight": -0.037095609817226496
     },
     {
-     "dial": "knob_nuCP",
-     "light": "U42:nu_CP",
-     "weight": 0.11920531555609237
-    },
-    {
      "dial": "knob_MN2",
      "light": "U42:nu_split",
      "weight": -0.7748654676864493
@@ -3721,6 +3725,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "mu_tau_mirror": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "mu-tau reflection symmetry for the neutrino twist",
+     "src": "C335",
+     "kind": "master",
+     "active": 0.0
+    },
     "hid_balance": {
      "options": [
       0.0,
@@ -3816,42 +3830,40 @@
    "score": 12,
    "fisher": {
     "eig": [
-     -8.430941313252418e-11,
-     -2.984339966195854e-14,
-     -4.875622480486048e-18,
+     -8.234769466316958e-13,
+     -2.5335273168096186e-17,
+     -8.245933611935846e-18,
+     -7.545518606399248e-237,
      0.0,
-     3.1194121207465526e-49,
      6.22354273093773e-24,
-     1.8818240257371557e-18,
-     9.989815288185813e-18,
-     1.673563359405325e-14,
-     2.5695580907123894e-14,
-     3.872757930069121e-14,
+     1.0110776190136977e-18,
+     1.553407969394724e-15,
+     3.58501047157959e-15,
+     1.440579567358175e-13,
      2.9942623897553564e-12,
-     4.6668829827615776e-12,
-     2.4796865037802387e-10,
-     3.045924555066927e-10,
-     6.992517713873567e-10,
-     8.527062969326398e-05,
-     0.005568713017781659,
-     0.014209907256827558,
-     0.029312941506710006,
-     0.13131270870681064,
-     0.5549198332602508,
-     1.3156679040601709,
-     4.914336478770086,
-     98.87172028243288,
-     256.273915241018,
-     348.1518391757523,
+     4.666912242581401e-12,
+     2.479639027147537e-10,
+     4.293077180399277e-10,
+     7.186082311871484e-10,
+     8.527063251962969e-05,
+     0.005568713017781662,
+     0.029312941506710016,
+     0.13131270870681058,
+     0.5549198332692814,
+     1.3156679042673147,
+     4.914336480632237,
+     98.87172028243424,
+     256.27391524101773,
+     348.1518391757805,
      3002.439482079357,
-     7205.109826768963,
+     7205.109826768967,
      5243891.1462140605,
      9687375.778688196
     ],
     "stiff": [
      {
-      "lam": 1.3156679040601709,
-      "sigma": 0.8718200646367043,
+      "lam": 1.3156679042673147,
+      "sigma": 0.8718200645680729,
       "dials": [
        [
         "knob_zGM",
@@ -3868,8 +3880,8 @@
       ]
      },
      {
-      "lam": 4.914336478770086,
-      "sigma": 0.45109452455495186,
+      "lam": 4.914336480632237,
+      "sigma": 0.451094524469487,
       "dials": [
        [
         "W0",
@@ -3886,26 +3898,26 @@
       ]
      },
      {
-      "lam": 98.87172028243288,
-      "sigma": 0.10056895899806892,
+      "lam": 98.87172028243424,
+      "sigma": 0.10056895899806823,
       "dials": [
        [
         "knob_Li7",
         1.0
        ],
        [
-        "knob_B",
+        "knob_kappa",
         0.0
        ],
        [
-        "knob_zD",
+        "p",
         0.0
        ]
       ]
      },
      {
-      "lam": 256.273915241018,
-      "sigma": 0.06246658988968879,
+      "lam": 256.27391524101773,
+      "sigma": 0.06246658988968881,
       "dials": [
        [
         "knob_S8",
@@ -3922,8 +3934,8 @@
       ]
      },
      {
-      "lam": 348.1518391757523,
-      "sigma": 0.05359393597809224,
+      "lam": 348.1518391757805,
+      "sigma": 0.05359393597809007,
       "dials": [
        [
         "p",
@@ -3948,18 +3960,18 @@
         1.0
        ],
        [
-        "W0",
+        "knob_btau",
         0.0
        ],
        [
-        "knob_MN2",
+        "knob_Li7",
         0.0
        ]
       ]
      },
      {
-      "lam": 7205.109826768963,
-      "sigma": 0.011780933307868011,
+      "lam": 7205.109826768967,
+      "sigma": 0.01178093330786801,
       "dials": [
        [
         "knob_MN3",
@@ -4022,18 +4034,18 @@
         1.0
        ],
        [
-        "W0",
+        "knob_btau",
         0.0
        ],
        [
-        "knob_MN2",
+        "knob_Li7",
         0.0
        ]
       ]
      },
      {
-      "lam": 7205.109826768963,
-      "sigma": 0.011780933307868011,
+      "lam": 7205.109826768967,
+      "sigma": 0.01178093330786801,
       "dials": [
        [
         "knob_MN3",
@@ -4087,8 +4099,8 @@
      }
     ],
     "n_eff": 9,
-    "chi2_dof": 1.376820136002221,
-    "p_value": 0.09922103841457322,
+    "chi2_dof": 1.2564895574898243,
+    "p_value": 0.17572948972011054,
     "edge_expected": 1.4551999999999998,
     "dead": [
      "knob_B",
@@ -4099,7 +4111,6 @@
      "knob_ckm23",
      "knob_pmns12",
      "knob_pmns13",
-     "knob_pmns23",
      "knob_tauY",
      "lamHD",
      "mp_scale",
@@ -4112,7 +4123,6 @@
      "knob_MN2",
      "knob_MN3",
      "knob_btau",
-     "knob_pmns13",
      "knob_q_down",
      "knob_q_up",
      "knob_tauY",
@@ -4121,30 +4131,30 @@
      "p"
     ],
     "centre_only_sigma": {
-     "W0": 3.95632330398667,
-     "g_s": 0.181319807562985,
+     "W0": 3.956323304056627,
+     "g_s": 0.18131980756606816,
      "lamHD": Infinity,
      "mp_scale": Infinity,
-     "p": 29.91339603912304,
+     "p": 29.91339603969655,
      "theta2_D": Infinity,
      "thread_amp": Infinity
     },
-    "chi2_pulls": 34.42050340005552,
+    "chi2_pulls": 31.412238937245604,
     "n_pulls": 34,
     "dof": 25
    },
    "fit": {
     "start": {
-     "phi": 41.11914638038283,
+     "phi": 38.11093244275184,
      "score": 12
     },
     "end": {
-     "phi": 41.11914638038283,
+     "phi": 38.11093244275184,
      "score": 12
     },
     "kept": false,
-    "seconds": 1.4,
-    "evals": 139
+    "seconds": 1.1,
+    "evals": 133
    },
    "ledger": {
     "lights_total": 193,
@@ -4166,6 +4176,7 @@
       "knob_eps_lepton",
       "knob_eps_up",
       "knob_hid",
+      "knob_pmns23",
       "knob_q_down",
       "knob_q_lepton",
       "knob_q_up"
@@ -4198,7 +4209,6 @@
       "knob_ckm23",
       "knob_pmns12",
       "knob_pmns13",
-      "knob_pmns23",
       "knob_tauY",
       "lamHD",
       "mp_scale",
@@ -4215,6 +4225,7 @@
       "g_s",
       "hid_balance",
       "lepton_circulant",
+      "mu_tau_mirror",
       "nH_quiver",
       "p",
       "sfermion_channel"
@@ -6093,6 +6104,7 @@
      "nu1_cubic_Ms": 1.0,
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
+     "mu_tau_mirror": 0.0,
      "hid_balance": 0.0,
      "dark_photon_plasma": 0.0,
      "flavour_vev": 0.0,
@@ -9767,6 +9779,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "mu_tau_mirror": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "mu-tau reflection symmetry for the neutrino twist",
+     "src": "C335",
+     "kind": "master",
+     "active": 0.0
+    },
     "hid_balance": {
      "options": [
       0.0,
@@ -12246,6 +12268,7 @@
      "nu1_cubic_Ms": 1.0,
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
+     "mu_tau_mirror": 0.0,
      "hid_balance": 0.0,
      "dark_photon_plasma": 0.0,
      "flavour_vev": 0.0,
@@ -15983,6 +16006,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "mu_tau_mirror": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "mu-tau reflection symmetry for the neutrino twist",
+     "src": "C335",
+     "kind": "master",
+     "active": 0.0
+    },
     "hid_balance": {
      "options": [
       0.0,
@@ -16419,7 +16452,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 1.6,
+    "seconds": 1.5,
     "evals": 171
    },
    "ledger": {
@@ -18367,6 +18400,7 @@
      "nu1_cubic_Ms": 1.0,
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
+     "mu_tau_mirror": 0.0,
      "hid_balance": 0.0,
      "dark_photon_plasma": 0.0,
      "flavour_vev": 0.0,
@@ -21891,6 +21925,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "mu_tau_mirror": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "mu-tau reflection symmetry for the neutrino twist",
+     "src": "C335",
+     "kind": "master",
+     "active": 0.0
+    },
     "hid_balance": {
      "options": [
       0.0,
@@ -22431,7 +22475,7 @@
      "score": 152
     },
     "kept": false,
-    "seconds": 1.1,
+    "seconds": 1.3,
     "evals": 173
    },
    "ledger": {
