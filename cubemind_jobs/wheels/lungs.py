@@ -46,6 +46,8 @@ def score(cand, state):
         L = S.dedupe({k: v for k, v in L.items() if k not in na}); return S.score(L), L
     except Exception as e: return 10**6, {'CRASH:' + type(e).__name__: 'OUT'}
 def centre_of(cand, k, prev):
+    ks = WH.CFG.get('knob_start', {})
+    if k in ks and prev.get(k) and prev[k].get('window') and list(prev[k]['window']) == list(boxes(cand)[k]): return ks[k]   # C191: a whole-box history is no fit - restart at the locked fit point
     if prev.get(k): w = prev[k]['window']; B = boxes(cand)[k]; return mid(is_lin(k, B), w[0], w[1]) if not (not is_lin(k, B) and w[0] <= 0) else w[1]
     C = KS.centres(cand)
     if k in C: return C[k]
@@ -62,7 +64,11 @@ def breathe_layer(cand, name, members, held, prev, max_beats=14):
     members = [k for k in members if centre_of(cand, k, prev) is not None and k in B]
     import squeeze as Q
     quiet = {}
+    try:   # C191: a knob that holds a wall which is still not IN may not stay quiet (a whole-box window on an OUT plateau is not a fit)
+        import gaptable as GT_; _s, _L = score(cand, held); needed = {kn for w, x in _L.items() if x != 'IN' for kn in GT_.kind_of(w)[1]}
+    except Exception: needed = set()
     for k in members:   # C168: a container that touched nothing last time (whole box, both walls at the box edge) stays quiet until its upstream changes
+        if k in needed: continue
         p = prev.get(k, {}); w = p.get('window'); wl = p.get('walls', {})
         if w and wl.get('lo') == ['box edge'] and wl.get('hi') == ['box edge'] and abs(w[0] - B[k][0]) <= 1e-9*max(abs(B[k][0]), 1e-12) and abs(w[1] - B[k][1]) <= 1e-9*max(abs(B[k][1]), 1e-12):
             ST = Q.load(); sg = Q.sig(_G(cand), [], 'quiet|' + k)

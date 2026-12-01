@@ -1653,7 +1653,7 @@
   "tau_reio": "astrophysical (reionization by the first stars); the field makes no prediction - read as context for U59/U62 (a higher tau halves the DESI dark-energy hint, arXiv 2504.16932)"
  },
  "knob_start": {
-  "knob_zGM": 4.1,
+  "knob_zGM": 7.0,
   "knob_zD": 0.05
  }
 }

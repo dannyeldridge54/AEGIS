@@ -1863,3 +1863,36 @@ Gaps that were not on any list:
   - (4) **Semaphore leak on reload:** the pool is now closed, terminated, joined, dropped and garbage-collected before execv.
   - Earlier tonight (logged above): vocab races (×2), the gaps.py shadowing, U58/U59 refitting at 625 points, the ruler-table key, the H² ≤ 0 crash, zombie children, new knobs never breathing.
   - Controls all pass.
+
+## C191 — fit them all (Danny 21:23: "go through the lenses and fit them all"; 2026-11-30)
+fitall.py:
+- Every open container is set at the centre of its window of record, all at once. Then the knobs holding each remaining wall breathe, with everything else held, until nothing moves.
+
+| | rest | all centres | after breathing |
+|---|---|---|---|
+| mirror, not IN | 29 | 18 | **16** |
+| one-host, not IN | 33 | 10 | **8** |
+
+Closed jointly include: sound (U50), drift (U58), coupled ruler (U59), DESI dark energy (U62), growth, W0 explicit, dark plasma (U57:plasma via knob_mgD), and the axion DR and split (U60 at z ~ 7, z_D/z ~ 0.01).
+
+**Two engine bugs found by fit-all, fixed:**
+- (1) A knob whose start sat on an all-OUT plateau reported its whole box as its window and then went "quiet" forever. knob_zGM was stuck at 1.7, where U48/U60 are OUT. Now:
+  - a knob that holds a wall still not IN cannot go quiet;
+  - a whole-box history restarts at the locked fit point (knob_start z = 7).
+- (2) fit-all first took stale lungs centres. The container windows are now the fits of record.
+
+**The real walls left** (no knob closes them jointly):
+- **both:**
+  - radiative EWSB (U38, G44)
+  - the tensor-ratio prediction (U39, EDGE)
+  - leptogenesis (U41; knob_M1 EMPTY, G24)
+  - down-type flavour (U42 down, U55 knob_down — the down knobs clash jointly)
+  - neutrino CP (EDGE)
+  - galaxy cores (U57; the dark_mismatch core window conflicts with the rest)
+- **mirror only:**
+  - the whole derived flavour set (U42 up/down/lepton masses, CKM, PMNS, ν split)
+  - ν scale (U40)
+  - matter asymmetry (U36, EDGE)
+  - PS breaking during inflation (U29, theory)
+  - the up-type knob (U55)
+- **Reading:** the one-host fits the observed world much better once its knobs are set: 8 walls, almost all flavour and early-universe mechanisms. **Flavour (G48) and leptogenesis (G24) are where the field must be derived next**; nothing else stands between the knob-fitted field and the data.
