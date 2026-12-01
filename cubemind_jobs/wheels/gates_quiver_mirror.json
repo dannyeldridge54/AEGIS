@@ -2231,6 +2231,36 @@
   "cups": [],
   "light": "IN"
  },
+ "U67:bsgamma": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: bsg_exp, bsg_SM",
+   "2 locked": "C282",
+   "3 controlled": "controls.c_coverage2",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
+ "U75:higgs_couplings": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: kappa_ATLAS",
+   "2 locked": "C282",
+   "3 controlled": "controls.c_coverage2",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
  "U66:EW_precision": {
   "gate": "CLOSED",
   "checks": {

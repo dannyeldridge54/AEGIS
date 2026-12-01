@@ -43,11 +43,22 @@
    "U41:leptogenesis": "EDGE",
    "U22:hidden_EFT": "OUT"
   },
-  "uncaught_data": [],
-  "hardcoded_data": [],
+  "uncaught_data": [
+   "pann_planck"
+  ],
+  "hardcoded_data": [
+   "tau_reion"
+  ],
   "unread_strings": [],
   "floating_lenses": [],
-  "unplaced_units": []
+  "unplaced_units": [
+   "U66",
+   "U67",
+   "U70",
+   "U73",
+   "U74",
+   "U75"
+  ]
  },
  "sweep_in": [
   {
@@ -504,11 +515,13 @@
   "knob_MN3": {
    "role": "knob",
    "v0": 0.0,
-   "flips": [],
+   "flips": [
+    "U74:katrin"
+   ],
    "wave": [
     "U40"
    ],
-   "best_score": 420,
+   "best_score": 424,
    "reservoir": [
     0.5,
     1.0
@@ -1829,7 +1842,10 @@
     "U61",
     "U64",
     "U65",
+    "U66",
     "U7",
+    "U70",
+    "U73",
     "U8",
     "U9",
     "U9w"
@@ -1967,6 +1983,9 @@
     "U60:moduli_last",
     "U61:FIRAS",
     "U64:portal_higgs",
+    "U66:EW_precision",
+    "U67:bsgamma",
+    "U75:higgs_couplings",
     "U9w:window"
    ],
    "wave": [
@@ -2009,7 +2028,12 @@
     "U61",
     "U64",
     "U65",
+    "U66",
+    "U67",
     "U7",
+    "U70",
+    "U73",
+    "U75",
     "U8",
     "U9",
     "U9w"
@@ -2162,7 +2186,10 @@
     "U54",
     "U56",
     "U57",
-    "U64"
+    "U64",
+    "U66",
+    "U67",
+    "U75"
    ],
    "best_score": 420,
    "reservoir": [

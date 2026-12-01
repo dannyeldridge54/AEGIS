@@ -32,7 +32,7 @@
 - knob_beta: window (0.163, 0.391) -> derive beta_derived (G59)
 - knob_W0flux: window (0.5, 1.0) -> derive W0flux_derived (G26)
 - knob_EWSB: window (1e-12, 9.11e-06) -> derive EWSB_derived (G44)
-- knob_hid: window (0.001, 0.07713) -> derive hid_derived (G61)
+- knob_hid: window (0.001, 0.07648) -> derive hid_derived (G61)
 - knob_w0: window (-0.8417, -0.7333) -> derive w0_derived (G62)
 - knob_wa: window (-1.0, -0.5) -> derive wa_derived (G62)
 - knob_dark_sign: window (1.0, 1.0) -> derive dark_sign_derived (G27)
@@ -47,5 +47,5 @@
 - couplings between rings (joint breath): []
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 230, 'closed': 123, 'working': 5}
+## Gap map: {'open': 229, 'closed': 124, 'working': 5}
 ## Teething: all PASS

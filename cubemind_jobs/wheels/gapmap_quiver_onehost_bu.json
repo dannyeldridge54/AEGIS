@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 08:19",
+ "t": "2026-12-01 08:25",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -645,6 +645,24 @@
    "source": "B target",
    "kind": "fit",
    "closes": "source the target value",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "registry pann_planck: no lens tests it": {
+   "source": "C data",
+   "kind": "container",
+   "closes": "add a lens",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "registry tau_reion: copied into code, not read live": {
+   "source": "C data",
+   "kind": "wiring",
+   "closes": "read from the registry",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1541,6 +1559,15 @@
    "note": "",
    "prepared": []
   },
+  "pann_planck: dated 2018-07 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "G08 points at U38:radiative_EWSB, which the board does not light": {
    "source": "I broken reference",
    "kind": "wiring",
@@ -2030,7 +2057,7 @@
   "[container] knob_MN3": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN3_derived into [10000000000.0, 1e+17] (open)",
+   "closes": "derive MN3_derived into [2160094028141.0198, 1e+17] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2264,7 +2291,7 @@
   "[container] knob_M1": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive M1_derived into [1006768659.2927225, 1479304941110.2576] (open)",
+   "closes": "derive M1_derived into [1006768659.2927225, 1489656533651.2925] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2336,7 +2363,7 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [2.6578084328116975e-15, 0.1] (open)",
+   "closes": "derive mgD_derived into [2.4787874916915985e-15, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",

@@ -49,5 +49,5 @@
 - couplings between rings (joint breath): []
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 245, 'working': 1, 'closed': 69}
+## Gap map: {'open': 244, 'working': 1, 'closed': 70}
 ## Teething: all PASS

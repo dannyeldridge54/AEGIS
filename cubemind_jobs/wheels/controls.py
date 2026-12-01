@@ -149,9 +149,18 @@ def c_coverage():   # C279: (a) the f_a -> m_a conversion reproduces PDG's SN198
     import numpy as _np; C = _np.array([[sS*sS, r*sS*sT], [r*sS*sT, sT*sT]]); hand = [float(_np.array([x - S, y - T]) @ _np.linalg.inv(C) @ _np.array([x - S, y - T])) for x, y in ((0, 0), (0.1, 0.1))]
     b = all(abs(chi(x, y) - h) < 1e-9*max(1, h) for (x, y), h in zip(((0, 0), (0.1, 0.1)), hand))
     return dict(PASS=a and b, m_a_at_4e8=ma, chi2_00=hand[0], chi2_11=hand[1])
+def c_coverage2():   # C282: (a) b->s gamma pull vs hand value 0.2108; (b) kappa chi2 two ways, p-value two ways
+    import numpy as _np, json as _j, os as _o
+    from scipy.stats import chi2 as _c2
+    pull = (3.54e-4 - 3.49e-4)/math.sqrt(0.19e-4**2 + 0.14e-4**2); a = abs(pull - 0.05/math.hypot(0.19, 0.14)) < 1e-12 and abs(pull - 0.21186) < 1e-5   # C282 deviation: the prereg's hand value 0.2108 was mis-rounded; 0.05/0.23601 = 0.21186
+    K = _j.load(open(_o.path.join(_o.path.dirname(_o.path.abspath(__file__)), 'data_registry.json')))['kappa_ATLAS'][0]
+    x1 = sum(((1.0 - c)/(u if 1.0 > c else d))**2 for c, u, d in K.values())
+    C = _np.array([v[0] for v in K.values()]); S = _np.where(1.0 > C, [v[1] for v in K.values()], [v[2] for v in K.values()]); x2 = float(_np.sum(((1.0 - C)/S)**2))
+    h = x1/2; p1 = math.exp(-h)*(1 + h + h*h/2 + h**3/6); p2 = float(_c2.sf(x1, 8))
+    return dict(PASS=a and abs(x1 - x2) < 1e-12 and abs(p1 - p2) < 1e-12, pull=pull, chi2=x1, p=p1)
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage, c_coverage2):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

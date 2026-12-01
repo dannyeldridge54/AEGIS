@@ -473,7 +473,7 @@
    "status": "open",
    "window": [
     82.92978460356214,
-    87.1924010767281
+    87.80253911083983
    ],
    "goalpost": "G33"
   },
@@ -688,7 +688,7 @@
    "status": "open",
    "window": [
     1006768659.2927225,
-    1566735643363.887
+    1479304941110.2576
    ],
    "goalpost": "G24"
   },
@@ -751,7 +751,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    2.4620638306388694e-15,
+    2.6578084328116975e-15,
     0.1
    ],
    "goalpost": "G65"
@@ -1007,16 +1007,8 @@
  "registry_unread": [],
  "registry_stale": [
   [
-   "A_s",
-   "2018-07"
-  ],
-  [
-   "fibre_Ne_benchmark",
-   "2008-08"
-  ],
-  [
-   "fibre_ns_benchmark",
-   "2008-08"
+   "katrin_mnu",
+   "2024-06"
   ]
  ],
  "counts": {
@@ -1029,6 +1021,6 @@
   "targets": 3,
   "goalposts_open": 29,
   "registry_unread": 0,
-  "registry_stale": 3
+  "registry_stale": 1
  }
 }

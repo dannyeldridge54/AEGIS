@@ -1102,3 +1102,25 @@ KeyError: 'knob_EWSB'
 - quiver_onehost_bu: 76/125 gates closed; containers not solid both ways: ['knob_nuCP', 'dark_mismatch']
 - quiver_onehost_lbu: 82/125 gates closed; containers not solid both ways: ['knob_nuCP']
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U66:EW_precision', 'U70:stellar_axion', 'U73:superradiance', 'U74:katrin'] | quiver_onehost  T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U66:EW_precision', 'U70:stellar_axion', 'U73:superradiance', 'U74:katrin'] | quiver_onehost_bu T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U66:EW_precision', 'U70:stellar_axion', 'U73:superradiance', 'U74:katrin'] | quiver_onehost_lbu T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U66:EW_precision', 'U70:stellar_axion', 'U73:superradiance', 'U74:katrin']
+
+## SLOW track 2026-12-01 08:21
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+- metronome quiver_mirror: swing 1 in moved 0 amp 0.000 -> settled
+- metronome quiver_onehost: swing 1 in moved 0 amp 0.000 -> settled
+- C157 SN swap: Pantheon+ w0 -0.949 (1.1 sigma from -1, dchi2 3.9); DES-Dovekie w0 -0.926 (1.6 sigma, dchi2 4.4) -> SN-ROBUST
+
+## AUTO turn 2026-12-01 08:25
+- quiver_mirror gate U67:bsgamma: None -> CLOSED
+- quiver_mirror gate U75:higgs_couplings: None -> CLOSED
+- quiver_mirror: 97/139 gates closed; containers not solid both ways: ['p', 'dark_mismatch']
+- quiver_onehost gate U67:bsgamma: None -> CLOSED
+- quiver_onehost gate U75:higgs_couplings: None -> CLOSED
+- quiver_onehost: 87/130 gates closed; containers not solid both ways: none
+- quiver_onehost_bu gate U67:bsgamma: None -> CLOSED
+- quiver_onehost_bu gate U75:higgs_couplings: None -> CLOSED
+- quiver_onehost_bu: 82/131 gates closed; containers not solid both ways: ['knob_nuCP']
+- quiver_onehost_lbu gate U67:bsgamma: None -> CLOSED
+- quiver_onehost_lbu gate U75:higgs_couplings: None -> CLOSED
+- quiver_onehost_lbu: 88/131 gates closed; containers not solid both ways: ['knob_nuCP']
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T8 mirror    FAIL  differ ['wheel_config.json', 'data_registry.json']; not in repo [] | quiver_onehost  T8 mirror    FAIL  differ ['wheel_config.json', 'data_registry.json']; not in repo [] | quiver_onehost_bu T8 mirror    FAIL  differ ['wheel_config.json', 'data_registry.json']; not in repo []

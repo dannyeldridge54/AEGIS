@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "t": "2026-12-01 08:18",
+ "t": "2026-12-01 08:24",
  "layers": {
   "R1 at the Big Bang (strings, inflation, unification)": {
    "visible": [
@@ -8838,5 +8838,5 @@
    "centre": 274655.5839235264
   }
  },
- "seconds": 13.308680772781372
+ "seconds": 9.020926237106323
 }

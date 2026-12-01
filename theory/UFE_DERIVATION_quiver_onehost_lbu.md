@@ -1,8 +1,8 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_onehost_lbu`
-Generated 2026-12-01 08:19 by equation.py from the live wheel. Lights: **{'IN': 90, 'EDGE': 10, 'OUT': 25}**.
+Generated 2026-12-01 08:25 by equation.py from the live wheel. Lights: **{'IN': 96, 'EDGE': 10, 'OUT': 25}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
-One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 22 master choices; everything else flows along strings and is scored by 130 lenses against 117 registry anchors plus 1645 cosmological notes.
+One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 22 master choices; everything else flows along strings and is scored by 136 lenses against 122 registry anchors plus 1645 cosmological notes.
 
 ## 1. Geometry (DERIVED from the host)
 - Host `a723d5aa1c7b:x2`: chi_eff = 72, D3 room 136, O7 spin 1, isolated O3 -1, shrinkable del Pezzo point 1.
@@ -31,7 +31,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - Laces: Higgs 1e-06 (<= 2.8e-6), neutrino theta^2 1e-20 (<= 3.6e-20), photon eps 1e-12. Lenses: dark_amount IN, gravity_omega_m IN, lensing_S8_DES OUT, lensing_S8_Planck IN, extra_radiation OUT, dark_condensation IN, self_interaction IN, lace_photon_eps IN, lace_Higgs IN, lace_neutrino IN
 
 ## 5. Cosmology (the song, 1645 notes)
-- LCDM chi2 1443.5; w0waCDM 1439.6 (w0 -0.949 +- 0.046, wa -0.31 +- 0.19); AIC tie, BIC prefers LCDM.
+- LCDM chi2 1443.5; w0waCDM 1439.6 (w0 -0.949 +- 0.046, wa -0.31 +- 0.18); AIC tie, BIC prefers LCDM.
 - H0 without H0 notes 68.05 +- 0.54: SH0ES tension 4.3 sigma.
 - The reverse thread as a field: best starting height 1.2e-05 (cosmological-constant end), amp <= ~0.13 (sound wall); SN+DESI pull toward thawing, CMB+H0 push back.
 - Inflation: r = 1.9e-05 (monopoles need <= 1.1e-4, N_eff wall 4.9e-6); reheating 5.14e+07 GeV derived from the inflaton decay (kappa assumed 1).
@@ -87,9 +87,9 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - U41:leptogenesis: EDGE
 - U22:hidden_EFT: OUT
 
-## 8. Referee gates: 82 closed of 125 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
+## 8. Referee gates: 88 closed of 131 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
 
-## 9. Open gaps: 166 (register 156 + deep 10); full list in gaps_quiver_onehost_lbu.json. Locked forward predictions: PREREG C133 (P1-P10).
+## 9. Open gaps: 169 (register 158 + deep 11); full list in gaps_quiver_onehost_lbu.json. Locked forward predictions: PREREG C133 (P1-P10).
 
 ## 10. Derived numbers reported (no lens scores them directly)
 - d_a4_aL: 0

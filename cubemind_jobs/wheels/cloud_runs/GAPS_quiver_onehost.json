@@ -950,16 +950,8 @@
  "registry_unread": [],
  "registry_stale": [
   [
-   "A_s",
-   "2018-07"
-  ],
-  [
-   "fibre_Ne_benchmark",
-   "2008-08"
-  ],
-  [
-   "fibre_ns_benchmark",
-   "2008-08"
+   "katrin_mnu",
+   "2024-06"
   ]
  ],
  "counts": {
@@ -973,6 +965,6 @@
   "targets": 3,
   "goalposts_open": 28,
   "registry_unread": 0,
-  "registry_stale": 3
+  "registry_stale": 1
  }
 }

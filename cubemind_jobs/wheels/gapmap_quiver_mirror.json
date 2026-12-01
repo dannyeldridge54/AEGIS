@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-12-01 08:19",
+ "t": "2026-12-01 08:25",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -618,6 +618,24 @@
    "source": "B target",
    "kind": "fit",
    "closes": "source the target value",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "registry pann_planck: no lens tests it": {
+   "source": "C data",
+   "kind": "container",
+   "closes": "add a lens",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "registry tau_reion: copied into code, not read live": {
+   "source": "C data",
+   "kind": "wiring",
+   "closes": "read from the registry",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1514,6 +1532,15 @@
    "note": "",
    "prepared": []
   },
+  "pann_planck: dated 2018-07 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "G08 points at U38:radiative_EWSB, which the board does not light": {
    "source": "I broken reference",
    "kind": "wiring",
@@ -1931,7 +1958,7 @@
   "[container] knob_MN3": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN3_derived into [10000000000.0, 1e+17] (open)",
+   "closes": "derive MN3_derived into [2160094028141.0198, 1e+17] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2165,7 +2192,7 @@
   "[container] knob_hid": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive hid_derived into [0.001, 0.07647846536761355] (open)",
+   "closes": "derive hid_derived into [0.001, 0.07701363150520178] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",

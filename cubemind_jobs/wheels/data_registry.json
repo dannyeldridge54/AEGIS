@@ -696,7 +696,7 @@
   0.0073,
   "Planck 2018 TT,TE,EE+lowE+lensing, arXiv:1807.06209",
   "2018-07",
-  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): Planck 2018 lowE still the standard CMB tau"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): Planck 2018 lowE still the standard CMB tau; re-checked 2026-12-01 against PDG RPP 2026 (0.054 +- 0.007; P-ACT-LB2 gives 0.064 +0.006/-0.007) (C282)"
  ],
  "FIRAS_mu_95": [
   9e-05,
@@ -793,5 +793,9 @@
   null,
   "KATRIN 2406.13516 (Science 2025), m_nu < 0.45 eV at 90% CL",
   "2024-06"
- ]
+ ],
+ "bsg_exp": [0.000349, 1.9e-05, "HFLAV 2023 / PDG, E_gamma > 1.6 GeV, as quoted in arXiv:2609.01005 Eq. 1", "2023"],
+ "bsg_SM": [0.000354, 1.4e-05, "arXiv:2609.01005 Eq. 16 (updated SM prediction)", "2026-09"],
+ "kappa_ATLAS": [{"kW": [1.02, 0.09, 0.07], "kZ": [0.98, 0.09, 0.07], "kt": [0.87, 0.11, 0.09], "kb": [0.95, 0.13, 0.12], "ktau": [0.96, 0.1, 0.08], "kmu": [1.08, 0.28, 0.32], "kg": [1.0, 0.11, 0.09], "kgamma": [1.0, 0.1, 0.08]}, null, "ATLAS Run-2 combination arXiv:2608.07332 Sec. 6.2 / Table 5 (SM decays only; [central, +err, -err])", "2026-08"],
+ "pann_planck": [3.2e-28, null, "Planck 2018 (1807.06209) as quoted in arXiv:2109.02696; cm^3 s^-1 GeV^-1, upper limit (O4, not scored yet)", "2018-07"]
 }

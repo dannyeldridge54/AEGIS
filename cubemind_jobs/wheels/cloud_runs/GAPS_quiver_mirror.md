@@ -1,6 +1,6 @@
 # Full gap table — `quiver_mirror`
 
-Counts: {'walls': 33, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 0, 'registry_stale': 3}
+Counts: {'walls': 33, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 0, 'registry_stale': 1}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -71,7 +71,7 @@ Counts: {'walls': 33, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob_NO3 | n/a | None | G60 |
 | knob_EWSB | open | [1e-12, 9.110270035699162e-06] | G44 |
 | knob_M1 | empty | None | G24 |
-| knob_hid | open | [0.001, 0.07713032322540446] | G61 |
+| knob_hid | open | [0.001, 0.07647846536761355] | G61 |
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
 | knob_dark_sign | open | [1.0, 1.0] | G27 |
@@ -110,4 +110,4 @@ Counts: {'walls': 33, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'em
 - G49 leptons at the dP3 point: ['U42:lepton_masses', 'U42:PMNS']
 
 ## Registry data no unit reads (0): []
-## Registry data older than 2025-06 (3): [('A_s', '2018-07'), ('fibre_Ne_benchmark', '2008-08'), ('fibre_ns_benchmark', '2008-08')]
+## Registry data older than 2025-06 (1): [('katrin_mnu', '2024-06')]

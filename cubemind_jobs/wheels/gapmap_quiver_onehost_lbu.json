@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "t": "2026-12-01 08:19",
+ "t": "2026-12-01 08:25",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -618,6 +618,24 @@
    "source": "B target",
    "kind": "fit",
    "closes": "source the target value",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "registry pann_planck: no lens tests it": {
+   "source": "C data",
+   "kind": "container",
+   "closes": "add a lens",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "registry tau_reion: copied into code, not read live": {
+   "source": "C data",
+   "kind": "wiring",
+   "closes": "read from the registry",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1506,6 +1524,15 @@
    "prepared": []
   },
   "fibre_Ne_benchmark: dated 2008-08 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "pann_planck: dated 2018-07 - check for a newer measurement (E18)": {
    "source": "H registry",
    "kind": "data",
    "closes": "refresh",
