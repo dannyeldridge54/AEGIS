@@ -274,3 +274,10 @@ Request: `{"verb": ..., ...}` → response `{"ok": true|false, "result": ..., "e
 6. the three walls.
 
 The cosmological constant and ⁷Li stay declared inputs.
+
+## 15. Added 2026-12-01 (10:00–10:10)
+- **Explorer page.** `sieve/explorer.py` exports `cloud_runs/explorer/data.json`, which the published page reads (https://claude.ai/artifact/TWPN7PYCzMMunGBuepVtzA).
+  - Contents: the field → rings → sectors → units → quantities, each with a plain-words explanation, its term tree, the dials that hold it, what each dial moves, and the unit links. The timeline, the visible/dark pairs and the knots are shown below.
+  - **To do:** have the runner re-export after each cycle and republish only when the code signature changes.
+- **Senses layer (C291), the Z3/Koide lead (C292) and the duality tree (C293):** these are leads.
+  - The next locks are the lepton circulant rail and a duality-cascade unit at the point.
