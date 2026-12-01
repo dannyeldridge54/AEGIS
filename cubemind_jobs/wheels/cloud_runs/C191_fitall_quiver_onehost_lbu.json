@@ -96,7 +96,8 @@
   {
    "step": "C301 knob_n_dark retired (model forbids a dark branch, C176); J-PARC beam light added; NIST beam EDGE",
    "score": 16
-  }
+  },
+  "C306 (2026-12-01): dark_mismatch -> rail dark_seed_3vol (3/Vol), post-hoc postulate; board flat over x0.5-x2 of the seed"
  ],
  "final_not_in": {
   "U36:O3_poles": "EDGE",
@@ -115,7 +116,7 @@
   "knob_cpAD": null,
   "knob_dark_sign": null,
   "W0": 10.000000000000007,
-  "dark_mismatch": 7.53269044858802e-05,
+  "dark_mismatch": null,
   "g_s": 0.121,
   "knob_B": 8.407983619561978e-13,
   "knob_Li7": 4.0,
@@ -154,6 +155,7 @@
   "theta2_D": 6.30689139877112e-23,
   "thread_amp": 0.0003073016349198129,
   "lepton_circulant": 1.0,
-  "ckm12_gst": 1.0
+  "ckm12_gst": 1.0,
+  "dark_seed_3vol": 1.0
  }
 }
