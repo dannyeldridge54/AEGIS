@@ -1,6 +1,6 @@
 # Full gap table — `quiver_onehost_bu`
 
-Counts: {'walls': 41, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 29, 'registry_unread': 0, 'registry_stale': 4}
+Counts: {'walls': 42, 'uncontained': 10, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 29, 'registry_unread': 0, 'registry_stale': 5}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -46,6 +46,7 @@ Counts: {'walls': 41, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 | U62:desi_dark_energy | OUT | knob_w0 | dial - evolving dark energy or the axion radiation z (C183/C186) |
 | U63:scalar_axion | OUT | knob_w0, knob_wa | mechanism - axion dark energy, c ~ 18 gives the CMB twist |
 | U63:scalar_dark_energy | OUT | knob_w0, knob_wa | dial - rolling dark energy as an axion (C194) |
+| U72:lyman_alpha | EDGE | **UNCONTAINED** | unclassified |
 
 ## Containers
 | knob | status | window | goalpost |
@@ -124,4 +125,4 @@ Counts: {'walls': 41, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 - G49 leptons at the dP3 point: ['U42:lepton_masses', 'U42:PMNS']
 
 ## Registry data no unit reads (0): []
-## Registry data older than 2025-06 (4): [('LZ_SI_40GeV', '2024-10'), ('bsg_exp', '2023'), ('katrin_mnu', '2024-06'), ('pann_planck', '2018-07')]
+## Registry data older than 2025-06 (5): [('Bsmumu_SM', '2024-07'), ('LZ_SI_40GeV', '2024-10'), ('bsg_exp', '2023'), ('katrin_mnu', '2024-06'), ('pann_planck', '2018-07')]

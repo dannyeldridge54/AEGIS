@@ -1,6 +1,6 @@
 # Full gap table — `quiver_mirror`
 
-Counts: {'walls': 33, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 0, 'registry_stale': 4}
+Counts: {'walls': 33, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 0, 'registry_stale': 5}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -110,4 +110,4 @@ Counts: {'walls': 33, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'em
 - G49 leptons at the dP3 point: ['U42:lepton_masses', 'U42:PMNS']
 
 ## Registry data no unit reads (0): []
-## Registry data older than 2025-06 (4): [('LZ_SI_40GeV', '2024-10'), ('bsg_exp', '2023'), ('katrin_mnu', '2024-06'), ('pann_planck', '2018-07')]
+## Registry data older than 2025-06 (5): [('Bsmumu_SM', '2024-07'), ('LZ_SI_40GeV', '2024-10'), ('bsg_exp', '2023'), ('katrin_mnu', '2024-06'), ('pann_planck', '2018-07')]

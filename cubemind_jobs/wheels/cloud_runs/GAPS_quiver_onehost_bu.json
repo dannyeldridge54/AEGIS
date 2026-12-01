@@ -466,6 +466,14 @@
    ],
    "kind": "dial - rolling dark energy as an axion (C194)",
    "status": "held by a knob"
+  },
+  {
+   "lens": "U72:lyman_alpha",
+   "light": "EDGE",
+   "contained_by": [],
+   "via_knob": [],
+   "kind": "unclassified",
+   "status": "UNCONTAINED"
   }
  ],
  "containers": {
@@ -1007,6 +1015,10 @@
  "registry_unread": [],
  "registry_stale": [
   [
+   "Bsmumu_SM",
+   "2024-07"
+  ],
+  [
    "LZ_SI_40GeV",
    "2024-10"
   ],
@@ -1024,8 +1036,8 @@
   ]
  ],
  "counts": {
-  "walls": 41,
-  "uncontained": 9,
+  "walls": 42,
+  "uncontained": 10,
   "containers": {
    "open": 37
   },
@@ -1033,6 +1045,6 @@
   "targets": 3,
   "goalposts_open": 29,
   "registry_unread": 0,
-  "registry_stale": 4
+  "registry_stale": 5
  }
 }

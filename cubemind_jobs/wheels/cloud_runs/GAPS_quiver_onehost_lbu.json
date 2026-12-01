@@ -952,6 +952,10 @@
  "registry_unread": [],
  "registry_stale": [
   [
+   "Bsmumu_SM",
+   "2024-07"
+  ],
+  [
    "LZ_SI_40GeV",
    "2024-10"
   ],
@@ -978,6 +982,6 @@
   "targets": 3,
   "goalposts_open": 28,
   "registry_unread": 0,
-  "registry_stale": 4
+  "registry_stale": 5
  }
 }

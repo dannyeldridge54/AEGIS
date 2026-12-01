@@ -1139,3 +1139,18 @@ KeyError: 'knob_EWSB'
 - quiver_onehost_bu: 84/135 gates closed; containers not solid both ways: ['knob_nuCP']
 - quiver_onehost_lbu: 91/135 gates closed; containers not solid both ways: ['knob_nuCP']
 - TEETH: all PASS
+
+## SLOW track 2026-12-01 08:36
+- controls: 31/31 PASS
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+- metronome quiver_mirror: swing 1 in moved 0 amp 0.007 -> settled
+- metronome quiver_onehost: swing 1 in moved 0 amp 0.000 -> settled
+- C157 SN swap: Pantheon+ w0 -0.949 (1.1 sigma from -1, dchi2 3.9); DES-Dovekie w0 -0.926 (1.6 sigma, dchi2 4.4) -> SN-ROBUST
+
+## AUTO turn 2026-12-01 08:40
+- quiver_mirror: 100/143 gates closed; containers not solid both ways: ['p', 'dark_mismatch']
+- quiver_onehost: 90/134 gates closed; containers not solid both ways: none
+- quiver_onehost_bu: 84/135 gates closed; containers not solid both ways: ['knob_nuCP']
+- quiver_onehost_lbu: 91/135 gates closed; containers not solid both ways: ['knob_nuCP']
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T8 mirror    FAIL  differ ['inventory.py']; not in repo [] | quiver_onehost  T8 mirror    FAIL  differ ['inventory.py']; not in repo [] | quiver_onehost_bu T8 mirror    FAIL  differ ['inventory.py']; not in repo [] | quiver_onehost_lbu T8 mirror    FAIL  differ ['inventory.py']; not in repo []
