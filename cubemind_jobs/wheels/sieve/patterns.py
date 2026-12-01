@@ -244,7 +244,7 @@ def decodings(t):
 def cipher(t):
     """analyse first, then try the cheap breaks in order; the best English-likeness wins (plainest explanation first)"""
     A = dict(length=len(t), letters=len(re.sub('[^A-Za-z]', '', t)), ic=round(ic(t), 4), chi2_english=round(chi2(t), 1), fitness=round(fitness(t), 3), decodings=decodings(t))
-    A['reading'] = ('looks like English already' if A['fitness'] > -3.2 else 'monoalphabetic (IC near English 0.066): Caesar, Atbash, substitution or transposition' if A['ic'] > 0.058
+    A['reading'] = ('looks like English already' if A['fitness'] > -4.4 else 'monoalphabetic (IC near English 0.066): Caesar, Atbash, substitution or transposition' if A['ic'] > 0.058
                     else 'polyalphabetic or random (IC low): try Vigenere; near 0.038 = random or modern')
     tries = []
     k, p = caesar(t); tries.append(('caesar', f'shift {k}', p))
@@ -252,7 +252,7 @@ def cipher(t):
     r, p = railfence(t); tries.append(('rail fence', f'{r} rails', p))
     v = vigenere(t)
     if v: tries.append(('vigenere', f"key {v['key']}", v['plaintext']))
-    if A['ic'] > 0.055 and A['letters'] >= 60 and max(fitness(p) for _, _, p in tries) < -3.9: s = substitution(t); tries.append(('substitution', f"key {s['key']}", s['plaintext']))
+    if A['ic'] > 0.055 and A['letters'] >= 60 and max(fitness(p) for _, _, p in tries) < -4.4: s = substitution(t); tries.append(('substitution', f"key {s['key']}", s['plaintext']))
     simple = ['caesar', 'atbash', 'rail fence', 'vigenere', 'substitution']
     tries = sorted(((n, k, p, fitness(p)) for n, k, p in tries), key=lambda x: -x[3]); top = tries[0][3]
     A['tries'] = [dict(method=n, key=k, fitness=round(f, 3), plaintext=p[:400]) for n, k, p, f in tries]

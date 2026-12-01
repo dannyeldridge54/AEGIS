@@ -2,7 +2,7 @@
   python -m sieve.agent '{"verb": "examine", "text": "n_s = 1 - 5/(4(N+0.625))"}'
   python -m sieve.agent --text "zeta(s) = 0"            (quick paste = examine)
   python -m sieve.agent --serve                          (JSON lines on stdin; keeps everything warm: answers in ms)
-Answer: {"ok": true, "result": ...} or {"ok": false, "error": "plain words"}. Verbs: examine fit compare dissect explain explore ufe query timeline solve status run."""
+Answer: {"ok": true, "result": ...} or {"ok": false, "error": "plain words"}. Verbs: pattern cipher examine fit compare dissect explain explore ufe query timeline solve status run."""
 import os, sys, json, time, traceback
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, HERE)
 os.environ.setdefault('WHEEL_NORECORD', '1')
@@ -91,6 +91,13 @@ def status(req):
     t = os.path.join(HERE, 'cloud_runs', 'SIEVE_TESTS.json')
     if os.path.exists(t): st['tests'] = json.load(open(t)).get('summary')
     return st
+def pattern(req):
+    from sieve import patterns as PT
+    if 'terms' in req: return PT.sequence(req['terms'], req.get('next', 5))
+    if 'value' in req: return PT.constant(req['value'], req.get('digits', 15))
+    raise ValueError("pattern needs 'terms' (a list of integers) or 'value' (a number as text)")
+def cipher(req):
+    from sieve import patterns as PT; return PT.cipher(req['text'])
 def run(req):
     res = []
     for step in req['steps']:
@@ -98,7 +105,7 @@ def run(req):
         if not a['ok'] and not req.get('continue'): break
     return res
 
-VERBS = dict(examine=examine, fit=fit, compare=compare, dissect=dissect, explain=explain, explore=explore, ufe=ufe, query=query, timeline=timeline, solve=solve, status=status, run=run)
+VERBS = dict(pattern=pattern, cipher=cipher, examine=examine, fit=fit, compare=compare, dissect=dissect, explain=explain, explore=explore, ufe=ufe, query=query, timeline=timeline, solve=solve, status=status, run=run)
 def handle(req):
     try:
         if isinstance(req, str): req = json.loads(req)

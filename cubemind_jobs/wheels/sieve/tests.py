@@ -60,8 +60,11 @@ def T9():
         r = f(); out[k] = [dict(name=p['name'], PASS=p['PASS'], label=p['label'], value=str(p['value'])[:240]) for p in r]; ok = ok and all(p['PASS'] for p in r) and all(p.get('label') for p in r)
     return ok, out
 
+def T10():
+    from sieve import patterns as PT; r = PT.selftest(); return r['PASS'], r
+
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8] + ([T9] if '--prize' in sys.argv else []); res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10] + ([T9] if '--prize' in sys.argv else []); res = {}
     for t in tests:
         t0 = time.time()
         try: ok, info = t()

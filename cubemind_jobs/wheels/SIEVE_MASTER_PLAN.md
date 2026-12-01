@@ -281,3 +281,6 @@ The cosmological constant and ⁷Li stay declared inputs.
   - **To do:** have the runner re-export after each cycle and republish only when the code signature changes.
 - **Senses layer (C291), the Z3/Koide lead (C292) and the duality tree (C293):** these are leads.
   - The next locks are the lepton circulant rail and a duality-cascade unit at the point.
+- **Patterns and ciphers (10:10).** `sieve/patterns.py` adds the agent verbs `pattern` and `cipher` and test T10 (PASS). PATTERNS_AND_PUZZLES.md lists the strategies and data sets.
+  - **Waiting on Danny:** the OEIS file (attach `stripped.gz`, or OK a clone of GitHub oeis/oeisdata) and any Kaggle files.
+  - **Next:** columnar, Playfair and homophonic solvers; a puzzle pack; the LMFDB curves.
