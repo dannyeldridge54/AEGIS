@@ -1,6 +1,6 @@
 # Full gap table — `quiver_onehost`
 
-Counts: {'walls': 35, 'uncontained': 2, 'containers': {'open': 36, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 28, 'registry_unread': 0, 'registry_stale': 0}
+Counts: {'walls': 36, 'uncontained': 3, 'containers': {'open': 36, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 28, 'registry_unread': 0, 'registry_stale': 0}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -8,6 +8,7 @@ Counts: {'walls': 35, 'uncontained': 2, 'containers': {'open': 36, 'empty': 1}, 
 | U22:hidden_EFT | EDGE | knob_hid | derivation - the hidden sector scale (G61) |
 | U36:O3_poles | EDGE | **UNCONTAINED** | tool - O3-plane geometry on the host |
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
+| U36:asymmetry_tuning | EDGE | **UNCONTAINED** | unclassified |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
 | U36:matter_asymmetry | EDGE | knob_cpAD | derivation - the AD CP phase (G24) |
 | U39:lvs_barrier | OUT | **UNCONTAINED** | derivation - inflation scale vs the LVS volume barrier (G49 one-host / G50 mirror inflaton) |

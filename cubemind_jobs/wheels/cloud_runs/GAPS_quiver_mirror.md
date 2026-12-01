@@ -1,6 +1,6 @@
 # Full gap table — `quiver_mirror`
 
-Counts: {'walls': 30, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 0, 'registry_stale': 0}
+Counts: {'walls': 31, 'uncontained': 2, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 0, 'registry_stale': 0}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -8,6 +8,7 @@ Counts: {'walls': 30, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | U22:hidden_EFT | EDGE | knob_hid | derivation - the hidden sector scale (G61) |
 | U29:breaking_during_inflation | EDGE | **UNCONTAINED** | theory - PS breaking during inflation rests on the assumption dial c_H |
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
+| U36:asymmetry_tuning | OUT | **UNCONTAINED** | unclassified |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
 | U36:matter_asymmetry | EDGE | knob_cpAD | derivation - the AD CP phase (G24) |
 | U39:lvs_barrier | EDGE | W0 | derivation - inflation scale vs the LVS volume barrier (G49 one-host / G50 mirror inflaton) |

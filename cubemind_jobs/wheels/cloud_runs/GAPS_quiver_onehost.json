@@ -32,6 +32,14 @@
    "status": "held by a knob"
   },
   {
+   "lens": "U36:asymmetry_tuning",
+   "light": "EDGE",
+   "contained_by": [],
+   "via_knob": [],
+   "kind": "unclassified",
+   "status": "UNCONTAINED"
+  },
+  {
    "lens": "U36:birefringence",
    "light": "EDGE",
    "contained_by": [
@@ -958,8 +966,8 @@
  "registry_unread": [],
  "registry_stale": [],
  "counts": {
-  "walls": 35,
-  "uncontained": 2,
+  "walls": 36,
+  "uncontained": 3,
   "containers": {
    "open": 36,
    "empty": 1
