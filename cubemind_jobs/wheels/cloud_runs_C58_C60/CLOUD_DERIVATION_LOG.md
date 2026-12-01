@@ -1960,3 +1960,16 @@ Mirror at p_D = 3/2: r = 6009, m_eD = 3.07 GeV, m_pD = 39.7 GeV, α_D = 0.0078. 
   - or a dark sector with fewer free charges, for example dark neutrons and dark nuclei binding them.
 - Otherwise cores stay a dark-side wall.
 - Loop tick (21:32): NuFIT 6.0 (dm3l, s2th13, s2th23) and DESI DR2 Σmν are still the latest found; marked checked.
+
+## C194 — rolling dark energy through quantum-precision observables (PREREG C194, lock 41e6752; 2026-11-30)
+On the wheel as **U63** (scalar_lens.py). The control passes.
+- At the DESI-preferred dark energy (w0, wa) = (−0.75, −0.86) [DESY5] or (−0.84, −0.62) [Pantheon+], the field has rolled Δφ = 0.50 / 0.44 M_P since recombination, and is rolling now at φ̇ = 4–5e-11 M_P per year.
+- **Dilaton/modulus-like coupling: OUT.**
+  - Atomic clocks (α̇/α) need ζ < 6–8e-8.
+  - MICROSCOPE needs ζ < 2.3e-6.
+  - A string modulus couples at ζ ~ 1. So rolling dark energy cannot be a modulus that touches α or matter.
+- **Axion-like coupling: IN.**
+  - It produces no fifth force and no varying α. Its CMB twist is β = (cα/2π)Δφ/2.
+  - The measured 0.277° needs c = 17–19, a natural string anomaly coefficient.
+  - **This ties two walls: the DESI dark energy (U62) and the CMB birefringence (U36) are one axion rolling ~0.45 M_P with c ~ 18.**
+- **Caveat:** both DESI fits cross w = −1 (phantom). A single canonical axion cannot, so this needs a second field or a dark-matter coupling. This is noted on the light (phantom = 1).

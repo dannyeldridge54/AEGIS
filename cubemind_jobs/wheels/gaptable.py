@@ -18,6 +18,7 @@ KIND = [   # C189: what kind of work closes a wall that no knob container holds 
     ('U48:lensing_S8', 'mechanism - extra small-scale suppression (G22)', ['knob_S8']), ('U44:dark_energy', 'derivation - the vacuum energy Omega_L (G45)', ['knob_OmegaL']),
     ('U44:BBN_elements_Li7', 'mechanism - lithium-7 destruction (G58)', ['knob_Li7']), ('U43:neutron_lifetime', 'experiment/mechanism - beam-bottle gap; dark leak closed (C176), knob G57', ['knob_n_dark']),
     ('U50:sound', 'dial - extra radiation z (C184/C186) or evolving dark energy', ['knob_zGM', 'knob_w0']), ('U40:', 'derivation - the heavy neutrino partners (G49)', ['knob_MN3', 'knob_MN2']),
+    ('U63:scalar_dilaton', 'law - a modulus-like dark energy is excluded by MICROSCOPE (needs zeta ~ 1e-6)', ['knob_w0']), ('U63:scalar_axion', 'mechanism - axion dark energy, c ~ 18 gives the CMB twist', ['knob_w0', 'knob_wa']),
     ('U22:hidden_EFT', 'derivation - the hidden sector scale (G61)', ['knob_hid']),
     ('U62:', 'dial - evolving dark energy or the axion radiation z (C183/C186)', ['knob_w0', 'knob_zGM']), ('U36:matter_asymmetry', 'derivation - the AD CP phase (G24)', ['knob_cpAD']),
     ('U39:r_prediction', 'derivation - inflation tensor ratio from the string inflaton (CMB-S4 / LiteBIRD will test)', []),
