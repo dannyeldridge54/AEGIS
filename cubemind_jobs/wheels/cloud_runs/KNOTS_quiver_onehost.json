@@ -159,7 +159,7 @@
   "target": null,
   "band": [
    10.756205399627842,
-   13.620400615997637
+   13.122023427254165
   ],
   "ties": [
    "U40:nu_osc_scale",
@@ -179,7 +179,7 @@
   "ties": [
    "U40:nu_inverse",
    "U40:nu_osc_scale",
-   "U55:knob_lepton",
+   "U55:knob_down",
    "U55:knob_up"
   ],
   "role": "?",
@@ -190,13 +190,12 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.6815370216666262,
-   1.3845407316883587
+   0.6858451759703974,
+   1.403290731688359
   ],
   "ties": [
    "U13:stability",
    "U38:soft_scale",
-   "U48:self_interaction",
    "U56:alpha_MZ"
   ],
   "role": "?",
@@ -219,7 +218,7 @@
   "kind": "compass",
   "target": null,
   "band": [
-   6.402314429379943e-06,
+   9.899176800266193e-07,
    1.0
   ],
   "ties": [

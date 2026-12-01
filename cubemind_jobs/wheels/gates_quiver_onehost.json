@@ -817,7 +817,7 @@
  "U50:sound": {
   "gate": "OPEN",
   "checks": {
-   "1 sourced": "registry: omega_b, omega_m",
+   "1 sourced": "registry: N_eff, omega_b, omega_m",
    "2 locked": "C128",
    "3 controlled": "c_ruler + boltz.control",
    "4 derived": "all inputs derived or data-pinned",
@@ -853,7 +853,7 @@
   "light": "OUT"
  },
  "U59:coupled": {
-  "gate": "CLOSED",
+  "gate": "OPEN",
   "checks": {
    "1 sourced": "same DESI DR2 table + theta* as U50; CAMB r_drag(N_eff)",
    "2 locked": "C184",
@@ -861,11 +861,15 @@
    "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
-   "7 lit": "IN"
+   "7 lit": null
   },
-  "open_slits": [],
-  "cups": [],
-  "light": "IN"
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
  },
  "U60:moduli_axionDR": {
   "gate": "OPEN",
@@ -981,7 +985,7 @@
   ],
   "light": "OUT"
  },
- "U63:scalar_dilaton": {
+ "U63:scalar_axion": {
   "gate": "OPEN",
   "checks": {
    "1 sourced": "clocks, MICROSCOPE, birefringence in the registry",
@@ -1000,7 +1004,7 @@
   ],
   "light": "OUT"
  },
- "U63:scalar_axion": {
+ "U63:scalar_dark_energy": {
   "gate": "OPEN",
   "checks": {
    "1 sourced": "clocks, MICROSCOPE, birefringence in the registry",

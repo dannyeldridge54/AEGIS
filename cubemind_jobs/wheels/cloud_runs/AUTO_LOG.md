@@ -249,3 +249,30 @@ AttributeError: module 'gaps' has no attribute 'build'
 - quiver_mirror: 93/131 gates closed; containers not solid both ways: none
 - quiver_onehost: 82/122 gates closed; containers not solid both ways: ['W0']
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T8 mirror    FAIL  differ ['lungs.py', 'wheel_config.json']; not in repo [] | quiver_onehost  T8 mirror    FAIL  differ ['lungs.py', 'wheel_config.json']; not in repo []
+
+## AUTO turn 2026-11-30 22:23
+- quiver_mirror gate U38:soft_scale: CLOSED -> OPEN
+- quiver_mirror gate U39:susy_inflation: CLOSED -> OPEN
+- quiver_mirror gate U39:r_prediction: CLOSED -> OPEN
+- quiver_mirror gate U40:nu_inverse: OPEN -> CLOSED
+- quiver_mirror gate U40:nu_osc_scale: OPEN -> CLOSED
+- quiver_mirror gate U43:muon_mu_e_gamma: CLOSED -> OPEN
+- quiver_mirror gate U43:electron_EDM: CLOSED -> OPEN
+- quiver_mirror gate U43:neutron_EDM: CLOSED -> OPEN
+- quiver_mirror gate U48:lensing_S8_Planck: CLOSED -> OPEN
+- quiver_mirror gate U48:self_interaction: CLOSED -> OPEN
+- quiver_mirror gate U59:coupled: CLOSED -> OPEN
+- quiver_mirror light U59:coupled: IN -> OUT
+- quiver_mirror gate U63:scalar_dark_energy: None -> OPEN
+- quiver_mirror gate U54:LHC_wino: CLOSED -> OPEN
+- quiver_mirror gate U12h:higgs_tanb: CLOSED -> OPEN
+- quiver_mirror gate U13:stability: CLOSED -> OPEN
+- quiver_mirror gate U13w0:wino0: CLOSED -> OPEN
+- quiver_mirror gate U12t:ewsb: CLOSED -> OPEN
+- quiver_mirror gate U13w:wino: CLOSED -> OPEN
+- quiver_mirror: 80/131 gates closed; containers not solid both ways: ['dark_mismatch']
+- quiver_onehost gate U59:coupled: CLOSED -> OPEN
+- quiver_onehost light U59:coupled: IN -> OUT
+- quiver_onehost gate U63:scalar_dark_energy: None -> OPEN
+- quiver_onehost: 81/122 gates closed; containers not solid both ways: ['W0']
+- TEETH: all PASS

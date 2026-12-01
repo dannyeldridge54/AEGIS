@@ -29,12 +29,12 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 264.0, 'room_left': 240.0}"
   },
   "T8 mirror": {
-   "PASS": false,
-   "detail": "differ ['lungs.py', 'wheel_config.json']; not in repo []"
+   "PASS": true,
+   "detail": "differ []; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed [\"U59: ['light_coupled']\", \"U56: ['m_pD_MeV']\", \"U57: ['sidm_dwarf', 'sidm_cluster', 'dark_R', 'dark_H_GeV']\"]"
   }
  },
  "quiver_onehost": {
@@ -67,12 +67,12 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": false,
-   "detail": "differ ['lungs.py', 'wheel_config.json']; not in repo []"
+   "PASS": true,
+   "detail": "differ []; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed [\"U59: ['light_coupled']\", \"U56: ['m_pD_MeV']\", \"U57: ['sidm_dwarf', 'sidm_cluster', 'dark_R', 'dark_H_GeV']\"]"
   }
  }
 }
