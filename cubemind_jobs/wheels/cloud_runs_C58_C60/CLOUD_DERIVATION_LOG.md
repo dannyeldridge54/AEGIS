@@ -2633,3 +2633,4 @@ New candidate **quiver_onehost_bu**: the one-host with the blow-up inflaton (g_s
 **Candidate.** quiver_onehost_bu switches to the real blow-up branch. Its r now moves with g_s and W0 during the fit.
 
 Gate cards regenerated for all three candidates. Controls 26/26. Teeth all PASS on all three.
+- **C227 housekeeping.** The gap table's KIND notes are refreshed for G24 (AD dilution, the n=6/8 routes, tuning), G49/G50 (one wall, blow-up exit), G33 (leftover moduli) and G65 (structural, DAO clear), so the morning gap table reads right.
