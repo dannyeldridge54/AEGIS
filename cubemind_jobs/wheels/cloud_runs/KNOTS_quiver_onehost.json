@@ -158,13 +158,11 @@
   "kind": "compass",
   "target": null,
   "band": [
-   10.583422060946283,
-   14.315228682797253
+   10.18737438259308,
+   13.368818233559587
   ],
   "ties": [
-   "U40:nu_osc_scale",
-   "U55:knob_up",
-   "U56:np"
+   "U55:knob_up"
   ],
   "role": "?",
   "what": "chosen/assumed dial W0: the band the whole field allows",
@@ -178,7 +176,6 @@
    0.12006688592959408
   ],
   "ties": [
-   "U40:nu_inverse",
    "U40:nu_osc_scale",
    "U55:knob_lepton",
    "U55:knob_up"
@@ -192,7 +189,7 @@
   "target": null,
   "band": [
    0.6816406250000001,
-   1.3377910614013673
+   1.4065155684947968
   ],
   "ties": [
    "U13:stability",
@@ -236,7 +233,7 @@
   "kind": "compass",
   "target": null,
   "band": [
-   5.925248399415312e-07,
+   1.18569883172393e-06,
    1.0
   ],
   "ties": [

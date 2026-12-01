@@ -99,3 +99,20 @@
 - quiver_mirror: 93/120 gates closed; containers not solid both ways: none
 - quiver_onehost: 80/111 gates closed; containers not solid both ways: none
 - TEETH: all PASS
+
+## SLOW track 2026-11-30 19:05
+- controls: 16/16 PASS
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+
+## AUTO turn 2026-11-30 19:09
+- POST quiver_mirror FAILED:        ~~~~~~~~~~~~~~~^^
+  File "/home/claude/wheels/wheel_memory.py", line 247, in _ensure_v6
+    self.c.execute('INSERT INTO vocab VALUES (?,?,1)', (f'KIND:{k}', i))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: vocab.id
+
+- quiver_mirror: 93/120 gates closed; containers not solid both ways: ['p']
+- quiver_onehost gate U57:plasma: None -> OPEN
+- quiver_onehost: 80/112 gates closed; containers not solid both ways: none
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U57:plasma']

@@ -7,15 +7,15 @@
 
 ## Containers (fit windows a derivation must land in): {'n/a': 2, 'open': 30, 'empty': 1}
 - knob_branch: window (1e-06, 0.006681) -> derive branch_derived (G27)
-- knob_MN3: window (5349000000000.0, 5847000000000.0) -> derive MN3_derived (G49)
-- knob_cpAD: window (0.8316, 1.0) -> derive cpAD_derived (G24)
+- knob_MN3: window (5311000000000.0, 5855000000000.0) -> derive MN3_derived (G49)
+- knob_cpAD: window (0.8258, 1.0) -> derive cpAD_derived (G24)
 - knob_eps_up: window (0.003169, 0.004277) -> derive eps_up_derived (G48)
 - knob_eps_down: window (0.0001, 1.0) -> derive eps_down_derived (G48)
 - knob_eps_lepton: window (0.05067, 0.0684) -> derive eps_lepton_derived (G48)
-- knob_q_up: window (1.052, 1.073) -> derive q_up_derived (G48)
+- knob_q_up: window (1.062, 1.062) -> derive q_up_derived (G48)
 - knob_q_down: window (0.627, 0.6304) -> derive q_down_derived (G48)
 - knob_q_lepton: window (0.7233, 0.7503) -> derive q_lepton_derived (G48)
-- knob_MN2: window (12570000000000.0, 14510000000000.0) -> derive MN2_derived (G49)
+- knob_MN2: window (12490000000000.0, 14380000000000.0) -> derive MN2_derived (G49)
 - knob_btau: window (1.215, 2.214) -> derive btau_derived (G48)
 - knob_ckm12: window (0.1801, 0.2701) -> derive ckm12_derived (G48)
 - knob_ckm23: window (0.03354, 0.05032) -> derive ckm23_derived (G48)
@@ -32,7 +32,7 @@
 - knob_beta: window (0.163, 0.391) -> derive beta_derived (G59)
 - knob_W0flux: window (0.5, 1.0) -> derive W0flux_derived (G26)
 - knob_EWSB: window (1e-12, 1.0) -> derive EWSB_derived (G44)
-- knob_hid: window (0.001, 0.5319) -> derive hid_derived (G61)
+- knob_hid: window (0.001, 0.5356) -> derive hid_derived (G61)
 - knob_w0: window (-1.058, -0.3) -> derive w0_derived (G62)
 - knob_wa: window (-2.333, 0.0) -> derive wa_derived (G62)
 - knob_dark_sign: window (1.0, 1.0) -> derive dark_sign_derived (G27)
@@ -40,7 +40,7 @@
 
 ## Breath
 - not solid both ways (two homes or leaning): []
-- couplings between rings (joint breath): []
+- couplings between rings (joint breath): ['g_s', 'p']
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 192, 'working': 5, 'closed': 63}
