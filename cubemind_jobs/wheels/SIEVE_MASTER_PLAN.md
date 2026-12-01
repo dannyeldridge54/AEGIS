@@ -266,7 +266,7 @@ Request: `{"verb": ..., ...}` → response `{"ok": true|false, "result": ..., "e
 5. **The UFE equation:** written as a doc, "The UFE Equation" (https://claude.ai/artifact/4WKZQKZTdB6DdNnwCGZSVW). It holds the action, the chain from the centre to the numbers, the mirror pairs through time, the ledger, the scoreboard and the levers.
 
 **Remaining gaps are research problems**, ranked by how many lights each frees:
-1. flavour from the dP3 superpotential (14 knobs, 11 lights);
+1. flavour from the dP3 superpotential (14 knobs, 11 lights). C290 (locked, MISS): the matter-generation ladder (Vol powers from the single point) does not carry the family hierarchy. The next step is the quiver's intersection and flux numbers, under their own lock;
 2. the dark-energy thread without knobs (2 knobs, 5 lights);
 3. Z from the Kähler potential (5 lights; the quiver's 3 Higgs arrows lower the needed Z to 3.7, not to 1);
 4. M_N at the gravitino scale (pattern only);
