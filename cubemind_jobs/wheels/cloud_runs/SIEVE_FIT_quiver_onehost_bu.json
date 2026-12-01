@@ -1,21 +1,21 @@
 {
  "candidate": "quiver_onehost_bu",
- "seconds": 1.6,
+ "seconds": 2.0,
  "evals": 171,
  "start": {
   "phi": 8634.95373914964,
-  "score": 76
+  "score": 72
  },
  "end": {
   "phi": 8634.95373914964,
-  "score": 76
+  "score": 72
  },
  "kept": false,
  "history": [
   {
    "it": 0,
    "phi": 8634.95373914964,
-   "score": 76,
+   "score": 72,
    "evals": 1
   }
  ],
@@ -400,7 +400,6 @@
   "thread_amp": 0.0003073016349198129
  },
  "not_in": {
-  "U36:O3_poles": "EDGE",
   "U36:matter_asymmetry": "OUT",
   "U39:r_prediction": "EDGE",
   "U39:lvs_barrier": "EDGE",

@@ -1,13 +1,13 @@
 {
  "candidate": "quiver_onehost_lbu",
- "seconds": 0.48,
+ "seconds": 0.4,
  "nodes": {
   "field": {
    "id": "field",
    "label": "UFE field (quiver_onehost_lbu)",
    "layer": "field",
    "parent": null,
-   "value": 16
+   "value": 12
   },
   "R1": {
    "id": "R1",
@@ -634,7 +634,7 @@
    "layer": "quantity",
    "parent": "R2/S0/U36",
    "unit": "U36",
-   "value": -0.25
+   "value": 1.0
   },
   "R2/S0/U36/flux_margin": {
    "id": "R2/S0/U36/flux_margin",
@@ -666,7 +666,7 @@
    "layer": "quantity",
    "parent": "R2/S0/U36",
    "unit": "U36",
-   "value": "EDGE"
+   "value": "IN"
   },
   "R2/S1/U36": {
    "id": "R2/S1/U36",
@@ -705,7 +705,7 @@
    "layer": "quantity",
    "parent": "R2/S1/U36",
    "unit": "U36",
-   "value": -0.25
+   "value": 1.0
   },
   "R2/S1/U36/flux_margin": {
    "id": "R2/S1/U36/flux_margin",
@@ -774,7 +774,7 @@
    "layer": "quantity",
    "parent": "R2/S12/U36",
    "unit": "U36",
-   "value": -0.25
+   "value": 1.0
   },
   "R2/S12/U36/flux_margin": {
    "id": "R2/S12/U36/flux_margin",
@@ -837,7 +837,7 @@
    "layer": "quantity",
    "parent": "R2/S3/U36",
    "unit": "U36",
-   "value": -0.25
+   "value": 1.0
   },
   "R2/S3/U36/flux_margin": {
    "id": "R2/S3/U36/flux_margin",
@@ -906,7 +906,7 @@
    "layer": "quantity",
    "parent": "R2/S7/U36",
    "unit": "U36",
-   "value": -0.25
+   "value": 1.0
   },
   "R2/S7/U36/flux_margin": {
    "id": "R2/S7/U36/flux_margin",
@@ -5997,7 +5997,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7f4bb7a73920>",
+           "value": "<function <lambda> at 0x7f06f4ced800>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -7456,16 +7456,16 @@
   "U36:room_shift_O3": {
    "label": "N_O3 / 4.0",
    "src": "N_O3 / 4.0",
-   "value": -0.25,
+   "value": 1.0,
    "op": "mul",
    "share": null,
    "children": [
     {
      "label": "N_O3",
      "src": "knob_NO3",
-     "value": -1.0,
+     "value": 4.0,
      "op": "atom",
-     "share": 0.0,
+     "share": 0.5,
      "children": [],
      "note": "N_O3 = knob_NO3"
     },
@@ -7474,7 +7474,7 @@
      "src": "1/(4.0)",
      "value": 0.25,
      "op": "inv",
-     "share": 1.0,
+     "share": 0.5,
      "children": [
       {
        "label": "4.0",
@@ -7630,21 +7630,21 @@
   "U36:light_O3_poles": {
    "label": "L['IN'] if N_O3 >= 0 else L['EDGE']",
    "src": "L['IN'] if N_O3 >= 0 else L['EDGE']",
-   "value": 1.0,
+   "value": 0.0,
    "op": "branch",
    "share": null,
    "children": [
     {
-     "label": "L['EDGE']",
-     "src": "L['EDGE']",
-     "value": 1.0,
+     "label": "L['IN']",
+     "src": "L['IN']",
+     "value": 0.0,
      "op": "atom",
      "share": null,
      "children": [],
      "note": null
     }
    ],
-   "note": "test N_O3 >= 0 -> False"
+   "note": "test N_O3 >= 0 -> True"
   },
   "U36:light_matter_asymmetry": {
    "label": "L['IN'] if rotation_mechanism >= 0.5 else L['OUT'] if 0 <= AD_tuning_P < 0.01 else L['EDGE']",
@@ -14718,7 +14718,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7f4bbcd8fca0>",
+       "value": "<generator object <genexpr> at 0x7f071a6db680>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -16481,7 +16481,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7f4bb4f3b100>",
+     "value": "<generator object <genexpr> at 0x7f06f4bfedc0>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -20829,7 +20829,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f4bb504c360>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f071a8e16c0>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -23799,7 +23799,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f4bb4f81940>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f06f4cec540>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -26988,14 +26988,13 @@
      "quiver_flavour_corr",
      "quiver_singlets"
     ],
-    "lights_IN": 23,
+    "lights_IN": 24,
     "lights_not_IN": [
      "U28:PS_scale",
      "U29:breaking_during_inflation",
      "U34:dark_abundance_band",
      "U34:neutrino_mass",
      "U35:volume_balance",
-     "U36:O3_poles",
      "U36:cosmic_strings",
      "U41:axion_DM",
      "U41:flavour_hierarchy",
@@ -27328,7 +27327,7 @@
   "U36:cosmic_strings": "OUT",
   "U36:G3_room": "IN",
   "U36:W0_explicit": "IN",
-  "U36:O3_poles": "EDGE",
+  "U36:O3_poles": "IN",
   "U36:matter_asymmetry": "IN",
   "U36:asymmetry_tuning": "IN",
   "U37:fibre_ns": "EDGE",
@@ -27652,8 +27651,8 @@
   },
   "U36:O3_poles": {
    "kind": "condition",
-   "residual": 10.000045398899218,
-   "margin": 1.0,
+   "residual": 4.539889921686465e-05,
+   "margin": -1.0,
    "pull": null
   },
   "U36:matter_asymmetry": {

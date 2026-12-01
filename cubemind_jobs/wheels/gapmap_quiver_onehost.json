@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 12:59",
+ "t": "2026-12-01 13:04",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -12,15 +12,6 @@
    "prepared": []
   },
   "U36:W0_explicit is EDGE": {
-   "source": "A lens",
-   "kind": "fit",
-   "closes": "see goalposts",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "U36:O3_poles is EDGE": {
    "source": "A lens",
    "kind": "fit",
    "closes": "see goalposts",
@@ -1104,15 +1095,6 @@
    "note": "",
    "prepared": []
   },
-  "G60 isolated O3 points": {
-   "source": "D goalpost",
-   "kind": "theory",
-   "closes": "wall (geometry tool): host a723 = P(7,2,12,6,3)[30], involution x2 -> -x2. poles.py: one O7 ({x2=0}) and one O3 candidate at the Z12 orbifold vertex (0,0,1,0,0)",
-   "goalpost": "G60",
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "G61 hidden condensate scale": {
    "source": "D goalpost",
    "kind": "theory",
@@ -1501,15 +1483,6 @@
    "prepared": []
   },
   "[gate] U36:W0_explicit": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "it is EDGE: the physics gap behind it",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "[gate] U36:O3_poles": {
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is EDGE: the physics gap behind it",
@@ -2227,6 +2200,33 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "U36:O3_poles is EDGE": {
+   "source": "A lens",
+   "kind": "fit",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 13:04",
+   "prepared": []
+  },
+  "G60 isolated O3 points": {
+   "source": "D goalpost",
+   "kind": "theory",
+   "closes": "wall (geometry tool): host a723 = P(7,2,12,6,3)[30], involution x2 -> -x2. poles.py: one O7 ({x2=0}) and one O3 candidate at the Z12 orbifold vertex (0,0,1,0,0)",
+   "goalpost": "G60",
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 13:04",
+   "prepared": []
+  },
+  "[gate] U36:O3_poles": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "it is EDGE: the physics gap behind it",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 13:04",
    "prepared": []
   },
   "G37 real error bars": {

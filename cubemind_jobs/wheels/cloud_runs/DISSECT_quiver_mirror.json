@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "seconds": 0.41,
+ "seconds": 0.44,
  "nodes": {
   "field": {
    "id": "field",
@@ -5997,7 +5997,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7f4bb4fbf560>",
+           "value": "<function <lambda> at 0x7f06f4be9440>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -14728,7 +14728,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7f4bb7a7ba00>",
+       "value": "<generator object <genexpr> at 0x7f06f7b23d80>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -16491,7 +16491,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7f4bb4eee330>",
+     "value": "<generator object <genexpr> at 0x7f06f4b5f1d0>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -20849,7 +20849,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f4bb5015620>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f06f4be9440>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -23819,7 +23819,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f4bb4fc5620>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f06f4bc5b20>",
            "op": "atom",
            "share": null,
            "children": [],

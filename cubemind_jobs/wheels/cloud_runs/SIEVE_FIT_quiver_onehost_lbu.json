@@ -1,21 +1,21 @@
 {
  "candidate": "quiver_onehost_lbu",
- "seconds": 1.5,
+ "seconds": 1.4,
  "evals": 151,
  "start": {
   "phi": 41.56339772182971,
-  "score": 16
+  "score": 12
  },
  "end": {
   "phi": 41.56339772182971,
-  "score": 16
+  "score": 12
  },
  "kept": false,
  "history": [
   {
    "it": 0,
    "phi": 41.56339772182971,
-   "score": 16,
+   "score": 12,
    "evals": 1
   }
  ],
@@ -361,7 +361,6 @@
   "thread_amp": 0.0003073016349198129
  },
  "not_in": {
-  "U36:O3_poles": "EDGE",
   "U39:lvs_barrier": "EDGE",
   "U43:neutron_lifetime_beam": "EDGE",
   "U63:scalar_axion": "EDGE"

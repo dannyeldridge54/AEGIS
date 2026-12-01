@@ -36,14 +36,6 @@
    "status": "UNCONTAINED"
   },
   {
-   "lens": "U36:O3_poles",
-   "light": "EDGE",
-   "contained_by": [],
-   "via_knob": [],
-   "kind": "tool - O3-plane geometry on the host",
-   "status": "UNCONTAINED"
-  },
-  {
    "lens": "U36:W0_explicit",
    "light": "EDGE",
    "contained_by": [],
@@ -1048,8 +1040,8 @@
   ]
  ],
  "counts": {
-  "walls": 43,
-  "uncontained": 11,
+  "walls": 42,
+  "uncontained": 10,
   "containers": {
    "open": 37
   },

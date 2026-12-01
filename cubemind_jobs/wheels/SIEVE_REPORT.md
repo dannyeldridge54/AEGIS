@@ -1,6 +1,6 @@
-# Sieve report (2026-12-01 12:59)
+# Sieve report (2026-12-01 13:03)
 
-## quiver_onehost_lbu: score 16, not IN ['U36:O3_poles', 'U39:lvs_barrier', 'U43:neutron_lifetime_beam', 'U63:scalar_axion']
+## quiver_onehost_lbu: score 12, not IN ['U39:lvs_barrier', 'U43:neutron_lifetime_beam', 'U63:scalar_axion']
 - Fit: χ²/dof 1.40 over 33 data pulls (p 0.087); 1.4 EDGE expected by chance.
 - Ledger: 34 free dials, 18 do nothing at the fit, 8 directions the data actually fixes. 80 of 106 residuals are untouched by any knob (they test the theory); 26 are held by knobs.
 - What pins the centre: W0 by S9 (72%); g_s by S9 (97%); lamHD by S11 (100%); mp_scale by S3 (100%); p by S9 (100%); theta2_D by S11 (100%); thread_amp by - (0%)
@@ -24,7 +24,7 @@
 - Forecast dN_total: 0.000219 (2σ band -0.004462 to 0.0049); CMB-S4; kill if a measurement outside [-0.0945, 0.0949] [design goal sigma(N_eff) ~ 0.03 (to verify)]
 - Forecast m_a_eV: 3.118e-09 (2σ band 2.007e-09 to 4.229e-09); haloscopes / ABRACADABRA-class [mass reach only (no sigma)]
 
-## quiver_onehost_bu: score 76, not IN ['U36:O3_poles', 'U36:matter_asymmetry', 'U39:r_prediction', 'U39:lvs_barrier', 'U72:lyman_alpha', 'U63:scalar_axion', 'U57:cores', 'U53:a2_a3_meet', 'U4:n_s', 'U76:cmb_spectra']
+## quiver_onehost_bu: score 72, not IN ['U36:matter_asymmetry', 'U39:r_prediction', 'U39:lvs_barrier', 'U72:lyman_alpha', 'U63:scalar_axion', 'U57:cores', 'U53:a2_a3_meet', 'U4:n_s', 'U76:cmb_spectra']
 - Fit: χ²/dof 2.50 over 33 data pulls (p 0.00012); 1.4 EDGE expected by chance.
 - Ledger: 39 free dials, 19 do nothing at the fit, 11 directions the data actually fixes. 75 of 106 residuals are untouched by any knob (they test the theory); 31 are held by knobs.
 - What pins the centre: W0 by S11 (95%); dark_mismatch by S11 (100%); g_s by S11 (98%); mp_scale by S3 (100%); p by S11 (100%); theta2_D by S11 (100%); thread_amp by - (0%)

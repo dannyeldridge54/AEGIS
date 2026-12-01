@@ -1,11 +1,10 @@
 {
- "generated": "2026-12-01 12:59",
+ "generated": "2026-12-01 13:03",
  "candidates": {
   "quiver_onehost_lbu": {
-   "score": 16,
+   "score": 12,
    "phi": 41.56339772182971,
    "not_in": {
-    "U36:O3_poles": "EDGE",
     "U39:lvs_barrier": "EDGE",
     "U43:neutron_lifetime_beam": "EDGE",
     "U63:scalar_axion": "EDGE"
@@ -1085,10 +1084,9 @@
    ]
   },
   "quiver_onehost_bu": {
-   "score": 76,
+   "score": 72,
    "phi": 8634.95373914964,
    "not_in": {
-    "U36:O3_poles": "EDGE",
     "U36:matter_asymmetry": "OUT",
     "U39:r_prediction": "EDGE",
     "U39:lvs_barrier": "EDGE",

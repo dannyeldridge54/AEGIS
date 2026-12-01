@@ -1,12 +1,11 @@
 # Full gap table — `quiver_onehost`
 
-Counts: {'walls': 36, 'uncontained': 5, 'containers': {'open': 36, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 28, 'registry_unread': 0, 'registry_stale': 6}
+Counts: {'walls': 35, 'uncontained': 4, 'containers': {'open': 36, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 28, 'registry_unread': 0, 'registry_stale': 6}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
 |---|---|---|---|
 | U22:hidden_EFT | OUT | knob_hid | derivation - the hidden sector scale (G61) |
-| U36:O3_poles | EDGE | **UNCONTAINED** | tool - O3-plane geometry on the host |
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
 | U36:asymmetry_tuning | OUT | **UNCONTAINED** | derivation - AD phase must land within x2 of delta_needed (C217, G24) |
 | U36:birefringence | EDGE | **UNCONTAINED** | mechanism - a rolling axion for the CMB twist |

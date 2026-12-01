@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 12:59",
- "code_sig": "bbe552c66223f4ed",
+ "generated": "2026-12-01 13:04",
+ "code_sig": "b35ebf8a8adb5c88",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -896,9 +896,9 @@
     "U36:O3_poles": {
      "kind": "condition",
      "unit": "U36",
-     "state": "EDGE",
-     "residual": 10.000045398899218,
-     "margin": 1.0,
+     "state": "IN",
+     "residual": 4.539889921686465e-05,
+     "margin": -1.0,
      "pull": null,
      "scored": true,
      "na": false,
@@ -3596,7 +3596,7 @@
      "src": "C287"
     }
    },
-   "score": 16,
+   "score": 12,
    "fisher": {
     "eig": [
      -5.791184711613247e-10,
@@ -3891,21 +3891,20 @@
    "fit": {
     "start": {
      "phi": 41.56339772182971,
-     "score": 16
+     "score": 12
     },
     "end": {
      "phi": 41.56339772182971,
-     "score": 16
+     "score": 12
     },
     "kept": false,
-    "seconds": 1.5,
+    "seconds": 1.4,
     "evals": 151
    },
    "ledger": {
     "lights_total": 190,
     "lights_scored": 133,
     "not_in": [
-     "U36:O3_poles",
      "U39:lvs_barrier",
      "U43:neutron_lifetime_beam",
      "U63:scalar_axion"
@@ -9872,7 +9871,7 @@
      "score": 60
     },
     "kept": false,
-    "seconds": 1.8,
+    "seconds": 1.6,
     "evals": 183
    },
    "ledger": {
@@ -12626,9 +12625,9 @@
     "U36:O3_poles": {
      "kind": "condition",
      "unit": "U36",
-     "state": "EDGE",
-     "residual": 10.000045398899218,
-     "margin": 1.0,
+     "state": "IN",
+     "residual": 4.539889921686465e-05,
+     "margin": -1.0,
      "pull": null,
      "scored": true,
      "na": false,
@@ -15471,7 +15470,7 @@
      "src": "C287"
     }
    },
-   "score": 76,
+   "score": 72,
    "fisher": {
     "eig": [
      -1.5176855608352095e-09,
@@ -15808,21 +15807,20 @@
    "fit": {
     "start": {
      "phi": 8634.95373914964,
-     "score": 76
+     "score": 72
     },
     "end": {
      "phi": 8634.95373914964,
-     "score": 76
+     "score": 72
     },
     "kept": false,
-    "seconds": 1.6,
+    "seconds": 2.0,
     "evals": 171
    },
    "ledger": {
     "lights_total": 190,
     "lights_scored": 133,
     "not_in": [
-     "U36:O3_poles",
      "U36:matter_asymmetry",
      "U39:lvs_barrier",
      "U39:r_prediction",
@@ -24479,11 +24477,11 @@
    "lights": [
     "U36:O3_poles"
    ],
-   "status": "open",
-   "action": "wall (geometry tool): host a723 = P(7,2,12,6,3)[30], involution x2 -> -x2. poles.py: one O7 ({x2=0}) and one O3 candidate at the Z12 orbifold vertex (0,0,1,0,0), pre-resolution. Lefschetz with h11- = 0, h21- = 35: chi(Fix) = 4 + 2(h11+ - h11-) - 2(h21+ - h21-) = 72, so N_O3 = 72 - chi(O7 resolved). The resolved O7 Euler number needs the crepant toric resolution of the orbifold points on {x2=0} (and whether exceptional divisors become extra O7s) - a PALP/cohomCalg-level tool not in the engine",
+   "status": "done",
+   "action": "done: C309 D1 / C310 - toric resolution (sieve.toric, CYTools, teeth 4/4): the host flip (weight-12 coordinate) is a clean O3/O7 orientifold, O7 chi 92 (3 components), no O5, N_O3 = 4 in every phase, chi(Fix) = 96 inside the deformation-count Lefschetz window 80-100; provisional only because exceptional divisors are fixed",
    "closed_by": "knob container",
    "light_states": {
-    "U36:O3_poles": "EDGE"
+    "U36:O3_poles": "IN"
    },
    "held_by": []
   },
@@ -24559,10 +24557,7 @@
   "quiver_mirror:U63:scalar_axion - mechanism - axion dark energy, c ~ 18 gives the CMB twist",
   "quiver_mirror:U76:cmb_spectra - unclassified"
  ],
- "needs_geometry": [
-  "quiver_onehost_lbu:U36:O3_poles - tool - O3-plane geometry on the host",
-  "quiver_onehost_bu:U36:O3_poles - tool - O3-plane geometry on the host"
- ],
+ "needs_geometry": [],
  "sectors": {
   "S0": "host geometry and construction (CY host, quiver, branes, tadpoles, O-planes)",
   "S1": "string centre (W0, g_s, volume, LVS closure)",
