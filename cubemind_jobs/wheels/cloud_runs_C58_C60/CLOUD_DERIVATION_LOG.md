@@ -2481,3 +2481,18 @@ The two routes agree within 10%. The referee's convention concern (C213) is answ
 **C208 stands.** Blow-up inflation on the mirror overshoots COBE by ×2300–3700 at the physical m32. It would need m32 ≈ 4–5e11 GeV, 50× lower. That conflicts with the KL bound (m32 ≥ H_inf, C206) only weakly, but strongly with the W0 the N_eff and neutrino walls pin.
 
 **G50 is restored to OUT** (C213 had downgraded it to EDGE–OUT). The mirror's inflation sector stays the wall that also drives its U60, U36 and U39 lights.
+
+## C219 — counting why the hypercharge cycle is not fixed by its own D-term (G33; a count, no prediction)
+
+The one-host host a723d5aa1c7b:x2 has 12 orientifold-even Kähler moduli (rank of its j-basis). Conditions available:
+- LVS fixes Vol and τ_s: 2.
+- The four invariant dP3 points sit at their collapse or fixed size: ≤ 4.
+- The hypercharge D7's own FI term: 1. With no charged matter vevs, D-flatness needs k_{Y F j} t^j = 0. That is one linear condition on the 2-cycle volumes, and it fixes a ratio, not τ_Y = 84 by itself.
+
+Total ≤ 7 of 12. **At least 5 Kähler directions are unfixed**, and τ_Y can slide along them.
+
+**Reading.** G33 is not a missing number in one formula. It is the generic large-h11 LVS problem: the leftover Kähler moduli need further stabilisation (string loop corrections à la Berg–Haack–Pajer / Cicoli et al., or more D7 stacks with their own FI terms). Until those are on the board, τ_Y ≈ 84 is a dial, as C161 has it.
+
+**Exit.** Add the g_s-loop potential for the non-dP divisors; it fixes them at τ ~ O(10–100), in the right range for 84. That is a larger derivation (the loop coefficients depend on the D7 configuration), logged as the G33 next step.
+
+No board change.
