@@ -43,17 +43,14 @@
    "U41:leptogenesis": "EDGE",
    "U22:hidden_EFT": "OUT"
   },
-  "uncaught_data": [
-   "pann_planck"
-  ],
-  "hardcoded_data": [
-   "tau_reion"
-  ],
+  "uncaught_data": [],
+  "hardcoded_data": [],
   "unread_strings": [],
   "floating_lenses": [],
   "unplaced_units": [
    "U66",
    "U67",
+   "U68",
    "U70",
    "U73",
    "U74",
@@ -306,7 +303,8 @@
    "wave": [
     "U56",
     "U57",
-    "U64"
+    "U64",
+    "U68"
    ],
    "best_score": 420,
    "reservoir": [
@@ -1656,19 +1654,20 @@
    "v0": 1e-12,
    "flips": [],
    "wave": [
-    "U64"
+    "U64",
+    "U68"
    ],
    "best_score": 420,
    "reservoir": [
     1e-15,
-    1e-09
+    1e-10
    ],
    "at_locked": 420,
    "wall_low": [
     "scan edge"
    ],
    "wall_high": [
-    "scan edge"
+    "U68:direct_detection"
    ],
    "reach": {
     "geometry": [],
@@ -1844,6 +1843,7 @@
     "U64",
     "U65",
     "U66",
+    "U68",
     "U7",
     "U70",
     "U73",
@@ -2007,6 +2007,7 @@
     "U64",
     "U65",
     "U66",
+    "U68",
     "U7",
     "U70",
     "U73",
@@ -2157,6 +2158,7 @@
     "U64",
     "U66",
     "U67",
+    "U68",
     "U75"
    ],
    "best_score": 420,

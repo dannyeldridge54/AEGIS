@@ -1,6 +1,6 @@
 # Full gap table — `quiver_onehost_bu`
 
-Counts: {'walls': 41, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 29, 'registry_unread': 0, 'registry_stale': 1}
+Counts: {'walls': 41, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 29, 'registry_unread': 2, 'registry_stale': 3}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -52,7 +52,7 @@ Counts: {'walls': 41, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 |---|---|---|---|
 | knob_tauY | open | [82.92978460356214, 87.80253911083983] | G33 |
 | knob_branch | open | [1e-06, 0.003979938890562896] | G27 |
-| knob_MN3 | open | [10000000000.0, 1e+17] | G49 |
+| knob_MN3 | open | [2160094028141.0198, 1e+17] | G49 |
 | knob_cpAD | open | [925319.6527650298, 1.0] | G24 |
 | knob_eps_up | open | [0.0001, 1.0] | G48 |
 | knob_eps_down | open | [0.01619801709686587, 0.021741358816309054] | G48 |
@@ -78,7 +78,7 @@ Counts: {'walls': 41, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 | knob_W0flux | open | None | G26 |
 | knob_NO3 | open | None | G60 |
 | knob_EWSB | open | None | G44 |
-| knob_M1 | open | [1006768659.2927225, 1479304941110.2576] | G24 |
+| knob_M1 | open | [1006768659.2927225, 1489656533651.2925] | G24 |
 | knob_hid | open | [0.001, 1000.0] | G61 |
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
@@ -86,7 +86,7 @@ Counts: {'walls': 41, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 | knob_zGM | open | [4.098491430381576, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08146304842934869] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [2.6578084328116975e-15, 0.1] | G65 |
+| knob_mgD | open | [2.4787874916915985e-15, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']
@@ -123,5 +123,5 @@ Counts: {'walls': 41, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 - G48 quartic superpotential at the dP3 point (hierarchy source): ['U42:up_masses', 'U42:down_masses']
 - G49 leptons at the dP3 point: ['U42:lepton_masses', 'U42:PMNS']
 
-## Registry data no unit reads (0): []
-## Registry data older than 2025-06 (1): [('katrin_mnu', '2024-06')]
+## Registry data no unit reads (2): ['pann_planck', 'tau_reion']
+## Registry data older than 2025-06 (3): [('bsg_exp', '2023'), ('katrin_mnu', '2024-06'), ('pann_planck', '2018-07')]

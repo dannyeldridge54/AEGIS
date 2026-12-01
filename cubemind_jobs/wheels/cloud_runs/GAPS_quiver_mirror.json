@@ -412,7 +412,7 @@
   "knob_MN3": {
    "status": "open",
    "window": [
-    10000000000.0,
+    2160094028141.0198,
     1e+17
    ],
    "goalpost": "G49"
@@ -623,7 +623,7 @@
    "status": "open",
    "window": [
     0.001,
-    0.07647846536761355
+    0.07701363150520178
    ],
    "goalpost": "G61"
   },
@@ -883,11 +883,22 @@
    ]
   }
  ],
- "registry_unread": [],
+ "registry_unread": [
+  "pann_planck",
+  "tau_reion"
+ ],
  "registry_stale": [
+  [
+   "bsg_exp",
+   "2023"
+  ],
   [
    "katrin_mnu",
    "2024-06"
+  ],
+  [
+   "pann_planck",
+   "2018-07"
   ]
  ],
  "counts": {
@@ -901,7 +912,7 @@
   "assumptions": 5,
   "targets": 3,
   "goalposts_open": 23,
-  "registry_unread": 0,
-  "registry_stale": 1
+  "registry_unread": 2,
+  "registry_stale": 3
  }
 }

@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 08:25",
+ "t": "2026-12-01 08:30",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -609,24 +609,6 @@
    "source": "B target",
    "kind": "fit",
    "closes": "source the target value",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "registry pann_planck: no lens tests it": {
-   "source": "C data",
-   "kind": "container",
-   "closes": "add a lens",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "registry tau_reion: copied into code, not read live": {
-   "source": "C data",
-   "kind": "wiring",
-   "closes": "read from the registry",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2277,6 +2259,24 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "registry pann_planck: no lens tests it": {
+   "source": "C data",
+   "kind": "container",
+   "closes": "add a lens",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 08:30",
+   "prepared": []
+  },
+  "registry tau_reion: copied into code, not read live": {
+   "source": "C data",
+   "kind": "wiring",
+   "closes": "read from the registry",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 08:30",
    "prepared": []
   },
   "A_s: dated 2018-07 - check for a newer measurement (E18)": {

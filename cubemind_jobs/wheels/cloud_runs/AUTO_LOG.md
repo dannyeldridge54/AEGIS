@@ -1124,3 +1124,11 @@ KeyError: 'knob_EWSB'
 - quiver_onehost_lbu gate U75:higgs_couplings: None -> CLOSED
 - quiver_onehost_lbu: 88/131 gates closed; containers not solid both ways: ['knob_nuCP']
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T8 mirror    FAIL  differ ['wheel_config.json', 'data_registry.json']; not in repo [] | quiver_onehost  T8 mirror    FAIL  differ ['wheel_config.json', 'data_registry.json']; not in repo [] | quiver_onehost_bu T8 mirror    FAIL  differ ['wheel_config.json', 'data_registry.json']; not in repo []
+
+## AUTO turn 2026-12-01 08:30
+- quiver_mirror: 98/140 gates closed; containers not solid both ways: ['p', 'dark_mismatch']
+- quiver_onehost: 88/131 gates closed; containers not solid both ways: none
+- quiver_onehost_bu gate U68:direct_detection: CLOSED -> OPEN
+- quiver_onehost_bu: 82/132 gates closed; containers not solid both ways: ['knob_nuCP']
+- quiver_onehost_lbu: 89/132 gates closed; containers not solid both ways: ['knob_nuCP']
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T8 mirror    FAIL  differ ['controls.py']; not in repo [] | quiver_onehost  T8 mirror    FAIL  differ ['controls.py']; not in repo [] | quiver_onehost_bu T8 mirror    FAIL  differ ['controls.py']; not in repo [] | quiver_onehost_lbu T8 mirror    FAIL  differ ['controls.py']; not in repo []

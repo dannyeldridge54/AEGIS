@@ -1,6 +1,6 @@
 # Full gap table — `quiver_mirror`
 
-Counts: {'walls': 33, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 0, 'registry_stale': 1}
+Counts: {'walls': 33, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 2, 'registry_stale': 3}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -44,7 +44,7 @@ Counts: {'walls': 33, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'em
 |---|---|---|---|
 | knob_tauY | n/a | None | G33 |
 | knob_branch | open | [1e-06, 0.003978684474038423] | G27 |
-| knob_MN3 | open | [10000000000.0, 1e+17] | G49 |
+| knob_MN3 | open | [2160094028141.0198, 1e+17] | G49 |
 | knob_cpAD | open | [0.9557176132461008, 1.0] | G24 |
 | knob_eps_up | open | [0.0001, 1.0] | G48 |
 | knob_eps_down | open | [0.0001, 1.0] | G48 |
@@ -71,7 +71,7 @@ Counts: {'walls': 33, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob_NO3 | n/a | None | G60 |
 | knob_EWSB | open | [1e-12, 9.110270035699162e-06] | G44 |
 | knob_M1 | empty | None | G24 |
-| knob_hid | open | [0.001, 0.07647846536761355] | G61 |
+| knob_hid | open | [0.001, 0.07701363150520178] | G61 |
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
 | knob_dark_sign | open | [1.0, 1.0] | G27 |
@@ -109,5 +109,5 @@ Counts: {'walls': 33, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'em
 - G48 quartic superpotential at the dP3 point (hierarchy source): ['U42:up_masses', 'U42:down_masses']
 - G49 leptons at the dP3 point: ['U42:lepton_masses', 'U42:PMNS']
 
-## Registry data no unit reads (0): []
-## Registry data older than 2025-06 (1): [('katrin_mnu', '2024-06')]
+## Registry data no unit reads (2): ['pann_planck', 'tau_reion']
+## Registry data older than 2025-06 (3): [('bsg_exp', '2023'), ('katrin_mnu', '2024-06'), ('pann_planck', '2018-07')]

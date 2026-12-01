@@ -2,7 +2,7 @@
  "quiver_mirror": {
   "T1 controls": {
    "PASS": true,
-   "detail": "31/31 PASS "
+   "detail": "32/32 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -30,11 +30,11 @@
   },
   "T8 mirror": {
    "PASS": false,
-   "detail": "differ ['wheel_config.json', 'data_registry.json']; not in repo []"
+   "detail": "differ ['controls.py']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed ['U72 (new)']"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -44,7 +44,7 @@
  "quiver_onehost": {
   "T1 controls": {
    "PASS": true,
-   "detail": "31/31 PASS "
+   "detail": "32/32 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -72,11 +72,11 @@
   },
   "T8 mirror": {
    "PASS": false,
-   "detail": "differ ['wheel_config.json', 'data_registry.json']; not in repo []"
+   "detail": "differ ['controls.py']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed ['U72 (new)']"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -86,7 +86,7 @@
  "quiver_onehost_bu": {
   "T1 controls": {
    "PASS": true,
-   "detail": "31/31 PASS "
+   "detail": "32/32 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -114,11 +114,11 @@
   },
   "T8 mirror": {
    "PASS": false,
-   "detail": "differ ['wheel_config.json', 'data_registry.json']; not in repo []"
+   "detail": "differ ['controls.py']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed ['U72 (new)']"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -128,7 +128,7 @@
  "quiver_onehost_lbu": {
   "T1 controls": {
    "PASS": true,
-   "detail": "31/31 PASS "
+   "detail": "32/32 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -155,12 +155,12 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ ['controls.py']; not in repo []"
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed ['U72 (new)']"
   },
   "T10 swallowed": {
    "PASS": true,

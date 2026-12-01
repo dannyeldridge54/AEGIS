@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 08:25",
+ "t": "2026-12-01 08:30",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -645,24 +645,6 @@
    "source": "B target",
    "kind": "fit",
    "closes": "source the target value",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "registry pann_planck: no lens tests it": {
-   "source": "C data",
-   "kind": "container",
-   "closes": "add a lens",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "registry tau_reion: copied into code, not read live": {
-   "source": "C data",
-   "kind": "wiring",
-   "closes": "read from the registry",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1793,6 +1775,15 @@
    "note": "",
    "prepared": []
   },
+  "[gate] U68:direct_detection": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['eps_D']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "[gate] U64:portal_kinetic": {
    "source": "referee gate",
    "kind": "gate",
@@ -2363,10 +2354,28 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [2.4787874916915985e-15, 0.1] (open)",
+   "closes": "derive mgD_derived into [2.4615624485154297e-15, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "registry pann_planck: no lens tests it": {
+   "source": "C data",
+   "kind": "container",
+   "closes": "add a lens",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 08:30",
+   "prepared": []
+  },
+  "registry tau_reion: copied into code, not read live": {
+   "source": "C data",
+   "kind": "wiring",
+   "closes": "read from the registry",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 08:30",
    "prepared": []
   },
   "A_s: dated 2018-07 - check for a newer measurement (E18)": {
