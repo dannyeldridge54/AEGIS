@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 10:31",
- "code_sig": "04efb500343fb23b",
+ "generated": "2026-12-01 10:36",
+ "code_sig": "806e67edadc2336c",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -17,7 +17,8 @@
      "AD_cut_winding": 2.0,
      "fermion_model": 5.0,
      "AD_flat_n": 6.0,
-     "nu1_cubic_Ms": 1.0
+     "nu1_cubic_Ms": 1.0,
+     "lepton_circulant": 0.0
     }
    },
    "scales": {
@@ -283,13 +284,13 @@
      "role": "knob"
     },
     "knob_eps_lepton": {
-     "kind": "dead",
-     "value": 0.05887037372456677,
+     "kind": "geometry_standin",
+     "value": null,
      "box": [
       0.0001,
       1.0
      ],
-     "frozen": false,
+     "frozen": true,
      "solid": false,
      "role": "knob"
     },
@@ -393,13 +394,13 @@
      "role": "knob"
     },
     "knob_q_lepton": {
-     "kind": "dead",
-     "value": 0.7695379419545461,
+     "kind": "geometry_standin",
+     "value": null,
      "box": [
       0.1,
       3.0
      ],
-     "frozen": false,
+     "frozen": true,
      "solid": false,
      "role": "knob"
     },
@@ -476,6 +477,14 @@
       1e-09,
       0.01
      ],
+     "frozen": false,
+     "solid": false,
+     "role": "master"
+    },
+    "lepton_circulant": {
+     "kind": "chord",
+     "value": 1.0,
+     "box": null,
      "frozen": false,
      "solid": false,
      "role": "master"
@@ -2056,8 +2065,8 @@
      "kind": "bound",
      "unit": "U55",
      "state": "IN",
-     "residual": 4.81825466873418e-145,
-     "margin": -33.23024267235712,
+     "residual": 6.398217000360473e-08,
+     "margin": -1.6564661354103765,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2258,8 +2267,8 @@
      "kind": "bound",
      "unit": "U42",
      "state": "IN",
-     "residual": 4.70532682493617e-148,
-     "margin": -33.92338985291706,
+     "residual": 6.248258989109318e-11,
+     "margin": -2.349613315970299,
      "pull": null,
      "scored": true,
      "na": false,
@@ -3316,11 +3325,6 @@
     },
     {
      "dial": "g_s",
-     "light": "U55:knob_lepton",
-     "weight": -4.2063868374704995e-05
-    },
-    {
-     "dial": "g_s",
      "light": "U55:knob_up",
      "weight": -0.0016784572402770012
     },
@@ -3494,6 +3498,16 @@
      "kind": "master",
      "active": 1.0
     },
+    "lepton_circulant": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "Z3 circulant lepton rail (Koide-Brannen, postulated)",
+     "src": "C295",
+     "kind": "master",
+     "active": 0.0
+    },
     "vote:baryon_asymmetry": {
      "kind": "vote",
      "options": [
@@ -3529,50 +3543,48 @@
    "score": 12,
    "fisher": {
     "eig": [
-     -1.0431463198426066e-09,
-     -8.472031980371992e-10,
-     -8.403303192458597e-10,
-     -5.678221132338017e-10,
-     -4.385304308773846e-10,
-     -1.6465640331768226e-10,
-     -7.394792525470296e-11,
-     -5.477731867017177e-11,
-     -4.949272865968313e-282,
+     -8.603508274949221e-10,
+     -8.188800745092307e-10,
+     -5.138367973899532e-10,
+     -2.871638812177974e-10,
+     -4.470231697437125e-11,
+     -2.628206694644472e-12,
+     -1.6129752300120308e-12,
+     -5.684341886080802e-14,
      0.0,
      6.22354273093773e-24,
-     2.0229597064043769e-13,
-     3.758575091003732e-13,
+     3.5083185008351867e-13,
      2.9942623897553564e-12,
-     4.676210006272787e-12,
-     7.488079228811217e-12,
-     3.480361823291694e-11,
-     4.8246249786899974e-11,
-     1.6094069987256198e-10,
-     2.7095002707382915e-10,
-     6.179462620507093e-10,
-     7.734995772795412e-10,
-     9.660767558504843e-10,
-     2.1266348507844212e-06,
-     0.00015588577799843076,
-     0.005568713017535661,
-     0.014209907240232723,
-     0.02931294135071329,
-     0.10753273230181733,
-     0.13131270870662062,
-     1.4360192158071203,
-     12.072762599441972,
-     78.21464870694268,
-     98.8717202823131,
-     138.46314615219066,
-     206.67724670580336,
+     4.831384520072265e-12,
+     1.8281627136818578e-11,
+     3.406978771895989e-11,
+     5.593394023525841e-11,
+     1.726808409497497e-10,
+     3.7664827320901956e-10,
+     5.887041721210071e-10,
+     6.298983013307962e-10,
+     1.0894270957647787e-09,
+     2.125802499187168e-06,
+     0.00015588536730278582,
+     0.005568713017010618,
+     0.014209907507941197,
+     0.029312941641770385,
+     0.10753273025822438,
+     0.13131270870634656,
+     1.4360192109252221,
+     12.072762599405086,
+     78.2146487062122,
+     98.87172028226274,
+     138.4631461515369,
+     206.6772467058026,
      3002.4394820793577,
-     5242409.681850592,
-     9656990.904240167
+     5242409.681850595,
+     9656990.90424017
     ],
     "stiff": [
      {
-      "lam": 1.4360192158071203,
-      "sigma": 0.834487574280157,
+      "lam": 1.4360192109252221,
+      "sigma": 0.8344875756986211,
       "dials": [
        [
         "W0",
@@ -3589,8 +3601,8 @@
       ]
      },
      {
-      "lam": 12.072762599441972,
-      "sigma": 0.2878038966454753,
+      "lam": 12.072762599405086,
+      "sigma": 0.28780389664591494,
       "dials": [
        [
         "knob_zGM",
@@ -3607,8 +3619,8 @@
       ]
      },
      {
-      "lam": 78.21464870694268,
-      "sigma": 0.11307222820444153,
+      "lam": 78.2146487062122,
+      "sigma": 0.11307222820496954,
       "dials": [
        [
         "knob_MN3",
@@ -3625,44 +3637,44 @@
       ]
      },
      {
-      "lam": 98.8717202823131,
-      "sigma": 0.10056895899812984,
+      "lam": 98.87172028226274,
+      "sigma": 0.10056895899815543,
       "dials": [
        [
         "knob_Li7",
         1.0
        ],
        [
-        "knob_B",
+        "knob_q_up",
         0.0
        ],
        [
-        "knob_q_up",
+        "knob_q_down",
         0.0
        ]
       ]
      },
      {
-      "lam": 138.46314615219066,
-      "sigma": 0.08498316518733315,
+      "lam": 138.4631461515369,
+      "sigma": 0.08498316518753378,
       "dials": [
        [
         "knob_n_dark",
         1.0
        ],
        [
-        "knob_nuCP",
+        "knob_mgD",
         0.0
        ],
        [
-        "knob_btau",
+        "knob_nuCP",
         0.0
        ]
       ]
      },
      {
-      "lam": 206.67724670580336,
-      "sigma": 0.06955905389283035,
+      "lam": 206.6772467058026,
+      "sigma": 0.06955905389283047,
       "dials": [
        [
         "knob_S8",
@@ -3697,8 +3709,8 @@
       ]
      },
      {
-      "lam": 5242409.681850592,
-      "sigma": 0.0004367516169298822,
+      "lam": 5242409.681850595,
+      "sigma": 0.0004367516169298821,
       "dials": [
        [
         "knob_q_down",
@@ -3715,8 +3727,8 @@
       ]
      },
      {
-      "lam": 9656990.904240167,
-      "sigma": 0.0003217948495913361,
+      "lam": 9656990.90424017,
+      "sigma": 0.000321794849591336,
       "dials": [
        [
         "g_s",
@@ -3753,8 +3765,8 @@
       ]
      },
      {
-      "lam": 5242409.681850592,
-      "sigma": 0.0004367516169298822,
+      "lam": 5242409.681850595,
+      "sigma": 0.0004367516169298821,
       "dials": [
        [
         "knob_q_down",
@@ -3771,8 +3783,8 @@
       ]
      },
      {
-      "lam": 9656990.904240167,
-      "sigma": 0.0003217948495913361,
+      "lam": 9656990.90424017,
+      "sigma": 0.000321794849591336,
       "dials": [
        [
         "g_s",
@@ -3802,13 +3814,11 @@
      "knob_ckm13",
      "knob_ckm23",
      "knob_eps_down",
-     "knob_eps_lepton",
      "knob_eps_up",
      "knob_hid",
      "knob_pmns12",
      "knob_pmns13",
      "knob_pmns23",
-     "knob_q_lepton",
      "knob_tauY",
      "knob_zD",
      "lamHD",
@@ -3824,23 +3834,21 @@
      "knob_MN3",
      "knob_btau",
      "knob_eps_down",
-     "knob_eps_lepton",
      "knob_eps_up",
      "knob_pmns13",
      "knob_q_down",
-     "knob_q_lepton",
      "knob_q_up",
      "knob_tauY",
      "lamHD",
      "mp_scale"
     ],
     "centre_only_sigma": {
-     "W0": 45.34410368975242,
-     "dark_mismatch": 498.5392356376658,
-     "g_s": 0.27748779745266955,
+     "W0": 45.34336332678172,
+     "dark_mismatch": 498.5306405848478,
+     "g_s": 0.2774877525620001,
      "lamHD": Infinity,
      "mp_scale": Infinity,
-     "p": 475.1343644192775,
+     "p": 475.12659175118097,
      "theta2_D": Infinity,
      "thread_amp": Infinity
     },
@@ -3858,8 +3866,8 @@
      "score": 12
     },
     "kept": false,
-    "seconds": 3.6,
-    "evals": 171
+    "seconds": 2.6,
+    "evals": 163
    },
    "ledger": {
     "lights_total": 188,
@@ -3876,7 +3884,9 @@
       "knob_MN3",
       "knob_branch",
       "knob_ckmd",
+      "knob_eps_lepton",
       "knob_q_down",
+      "knob_q_lepton",
       "knob_q_up"
      ],
      "theory_nuisance": [
@@ -3905,13 +3915,11 @@
       "knob_ckm13",
       "knob_ckm23",
       "knob_eps_down",
-      "knob_eps_lepton",
       "knob_eps_up",
       "knob_hid",
       "knob_pmns12",
       "knob_pmns13",
       "knob_pmns23",
-      "knob_q_lepton",
       "knob_tauY",
       "knob_zD",
       "lamHD",
@@ -3923,6 +3931,7 @@
       "W0",
       "dark_mismatch",
       "g_s",
+      "lepton_circulant",
       "p"
      ]
     },
@@ -4112,7 +4121,7 @@
        "light_matter_asymmetry",
        "light_asymmetry_tuning"
       ],
-      "lock": null,
+      "lock": "C162 (PREREG_C162_KNOBS_EVERY_GAP, the knob containers)",
       "control": null,
       "epoch": 4,
       "code_hash": "9e05a6d251"
@@ -4789,7 +4798,8 @@
        "knob_eps_down",
        "knob_q_down",
        "knob_eps_lepton",
-       "knob_q_lepton"
+       "knob_q_lepton",
+       "lepton_circulant"
       ],
       "outputs": [
        "light_knob_up",
@@ -4799,7 +4809,7 @@
       "lock": null,
       "control": null,
       "epoch": 5,
-      "code_hash": "d7c06c407f"
+      "code_hash": "d3c8fba724"
      },
      "U56": {
       "inputs": [
@@ -4894,7 +4904,8 @@
        "knob_pmns23",
        "nu_m2_knob",
        "nu_m3_knob",
-       "knob_nuCP"
+       "knob_nuCP",
+       "lepton_circulant"
       ],
       "outputs": [
        "chi2_f",
@@ -4973,7 +4984,7 @@
        "light_PS_scale",
        "light_monopoles"
       ],
-      "lock": null,
+      "lock": "C237 (PREREG_C237_STABILITY_BOUND, the stability bound part)",
       "control": "c_field + scanner monopole wall",
       "epoch": 4,
       "code_hash": "3382d6b34b"
@@ -5064,7 +5075,7 @@
        "mu_in_S1_range",
        "light_centring"
       ],
-      "lock": null,
+      "lock": "C255 (PREREG_C255_U6_REFINED)",
       "control": null,
       "epoch": 1,
       "code_hash": "02aae8e885"
@@ -5123,7 +5134,7 @@
        "M_KK",
        "light_window"
       ],
-      "lock": null,
+      "lock": "C231 (PREREG_C231_U9W_WINDOW)",
       "control": null,
       "epoch": 1,
       "code_hash": "e639b50016"
@@ -5333,7 +5344,7 @@
        "A_tree",
        "light_wino"
       ],
-      "lock": null,
+      "lock": "C47 (PREREG d83f3477, log)",
       "control": null,
       "epoch": 4,
       "code_hash": "da39a3ee5e"
@@ -5392,7 +5403,7 @@
        "light_decoupling",
        "light_Neff"
       ],
-      "lock": null,
+      "lock": "C51/C144 (PREREG ca1f50ca; PREREG_C144)",
       "control": "seam",
       "epoch": 4,
       "code_hash": "b6b666ef0f"
@@ -5410,7 +5421,7 @@
        "sin2w_Z3",
        "light_visible"
       ],
-      "lock": null,
+      "lock": "C52 (PREREG afb609d1, log)",
       "control": "c_embed",
       "epoch": 4,
       "code_hash": "f3c2808ee6"
@@ -5484,7 +5495,7 @@
        "light_hidden_cosmo",
        "light_hidden_EFT"
       ],
-      "lock": null,
+      "lock": "C45 (PREREG 62f3421a, log)",
       "control": null,
       "epoch": 3,
       "code_hash": "ec82beae7e"
@@ -5548,7 +5559,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "a85ee1515d"
+      "code_hash": "c9258a9975"
      }
     },
     "unit_edges": [
@@ -5704,7 +5715,8 @@
      "AD_cut_winding": null,
      "fermion_model": 5.0,
      "AD_flat_n": 6.0,
-     "nu1_cubic_Ms": 1.0
+     "nu1_cubic_Ms": 1.0,
+     "lepton_circulant": 0.0
     }
    },
    "scales": {
@@ -9238,6 +9250,16 @@
      "kind": "master",
      "active": 1.0
     },
+    "lepton_circulant": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "Z3 circulant lepton rail (Koide-Brannen, postulated)",
+     "src": "C295",
+     "kind": "master",
+     "active": 0.0
+    },
     "vote:baryon_asymmetry": {
      "kind": "vote",
      "options": [
@@ -9712,7 +9734,7 @@
      "score": 56
     },
     "kept": false,
-    "seconds": 3.6,
+    "seconds": 3.1,
     "evals": 183
    },
    "ledger": {
@@ -9968,7 +9990,7 @@
        "light_matter_asymmetry",
        "light_asymmetry_tuning"
       ],
-      "lock": null,
+      "lock": "C162 (PREREG_C162_KNOBS_EVERY_GAP, the knob containers)",
       "control": null,
       "epoch": 4,
       "code_hash": "9e05a6d251"
@@ -10645,7 +10667,8 @@
        "knob_eps_down",
        "knob_q_down",
        "knob_eps_lepton",
-       "knob_q_lepton"
+       "knob_q_lepton",
+       "lepton_circulant"
       ],
       "outputs": [
        "light_knob_up",
@@ -10655,7 +10678,7 @@
       "lock": null,
       "control": null,
       "epoch": 5,
-      "code_hash": "d7c06c407f"
+      "code_hash": "d3c8fba724"
      },
      "U56": {
       "inputs": [
@@ -10750,7 +10773,8 @@
        "knob_pmns23",
        "nu_m2_knob",
        "nu_m3_knob",
-       "knob_nuCP"
+       "knob_nuCP",
+       "lepton_circulant"
       ],
       "outputs": [
        "chi2_f",
@@ -10829,7 +10853,7 @@
        "light_PS_scale",
        "light_monopoles"
       ],
-      "lock": null,
+      "lock": "C237 (PREREG_C237_STABILITY_BOUND, the stability bound part)",
       "control": "c_field + scanner monopole wall",
       "epoch": 4,
       "code_hash": "3382d6b34b"
@@ -10920,7 +10944,7 @@
        "mu_in_S1_range",
        "light_centring"
       ],
-      "lock": null,
+      "lock": "C255 (PREREG_C255_U6_REFINED)",
       "control": null,
       "epoch": 1,
       "code_hash": "02aae8e885"
@@ -10979,7 +11003,7 @@
        "M_KK",
        "light_window"
       ],
-      "lock": null,
+      "lock": "C231 (PREREG_C231_U9W_WINDOW)",
       "control": null,
       "epoch": 1,
       "code_hash": "e639b50016"
@@ -11189,7 +11213,7 @@
        "A_tree",
        "light_wino"
       ],
-      "lock": null,
+      "lock": "C47 (PREREG d83f3477, log)",
       "control": null,
       "epoch": 4,
       "code_hash": "da39a3ee5e"
@@ -11248,7 +11272,7 @@
        "light_decoupling",
        "light_Neff"
       ],
-      "lock": null,
+      "lock": "C51/C144 (PREREG ca1f50ca; PREREG_C144)",
       "control": "seam",
       "epoch": 4,
       "code_hash": "b6b666ef0f"
@@ -11266,7 +11290,7 @@
        "sin2w_Z3",
        "light_visible"
       ],
-      "lock": null,
+      "lock": "C52 (PREREG afb609d1, log)",
       "control": "c_embed",
       "epoch": 4,
       "code_hash": "f3c2808ee6"
@@ -11340,7 +11364,7 @@
        "light_hidden_cosmo",
        "light_hidden_EFT"
       ],
-      "lock": null,
+      "lock": "C45 (PREREG 62f3421a, log)",
       "control": null,
       "epoch": 3,
       "code_hash": "ec82beae7e"
@@ -11404,7 +11428,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "a85ee1515d"
+      "code_hash": "c9258a9975"
      }
     },
     "unit_edges": [
@@ -11560,7 +11584,8 @@
      "AD_cut_winding": null,
      "fermion_model": 5.0,
      "AD_flat_n": 6.0,
-     "nu1_cubic_Ms": 1.0
+     "nu1_cubic_Ms": 1.0,
+     "lepton_circulant": 0.0
     }
    },
    "scales": {
@@ -15162,6 +15187,16 @@
      "kind": "master",
      "active": 1.0
     },
+    "lepton_circulant": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "Z3 circulant lepton rail (Koide-Brannen, postulated)",
+     "src": "C295",
+     "kind": "master",
+     "active": 0.0
+    },
     "vote:baryon_asymmetry": {
      "kind": "vote",
      "options": [
@@ -15538,7 +15573,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 3.3,
+    "seconds": 2.9,
     "evals": 171
    },
    "ledger": {
@@ -15798,7 +15833,7 @@
        "light_matter_asymmetry",
        "light_asymmetry_tuning"
       ],
-      "lock": null,
+      "lock": "C162 (PREREG_C162_KNOBS_EVERY_GAP, the knob containers)",
       "control": null,
       "epoch": 4,
       "code_hash": "9e05a6d251"
@@ -16475,7 +16510,8 @@
        "knob_eps_down",
        "knob_q_down",
        "knob_eps_lepton",
-       "knob_q_lepton"
+       "knob_q_lepton",
+       "lepton_circulant"
       ],
       "outputs": [
        "light_knob_up",
@@ -16485,7 +16521,7 @@
       "lock": null,
       "control": null,
       "epoch": 5,
-      "code_hash": "d7c06c407f"
+      "code_hash": "d3c8fba724"
      },
      "U56": {
       "inputs": [
@@ -16580,7 +16616,8 @@
        "knob_pmns23",
        "nu_m2_knob",
        "nu_m3_knob",
-       "knob_nuCP"
+       "knob_nuCP",
+       "lepton_circulant"
       ],
       "outputs": [
        "chi2_f",
@@ -16659,7 +16696,7 @@
        "light_PS_scale",
        "light_monopoles"
       ],
-      "lock": null,
+      "lock": "C237 (PREREG_C237_STABILITY_BOUND, the stability bound part)",
       "control": "c_field + scanner monopole wall",
       "epoch": 4,
       "code_hash": "3382d6b34b"
@@ -16750,7 +16787,7 @@
        "mu_in_S1_range",
        "light_centring"
       ],
-      "lock": null,
+      "lock": "C255 (PREREG_C255_U6_REFINED)",
       "control": null,
       "epoch": 1,
       "code_hash": "02aae8e885"
@@ -16809,7 +16846,7 @@
        "M_KK",
        "light_window"
       ],
-      "lock": null,
+      "lock": "C231 (PREREG_C231_U9W_WINDOW)",
       "control": null,
       "epoch": 1,
       "code_hash": "e639b50016"
@@ -17019,7 +17056,7 @@
        "A_tree",
        "light_wino"
       ],
-      "lock": null,
+      "lock": "C47 (PREREG d83f3477, log)",
       "control": null,
       "epoch": 4,
       "code_hash": "da39a3ee5e"
@@ -17078,7 +17115,7 @@
        "light_decoupling",
        "light_Neff"
       ],
-      "lock": null,
+      "lock": "C51/C144 (PREREG ca1f50ca; PREREG_C144)",
       "control": "seam",
       "epoch": 4,
       "code_hash": "b6b666ef0f"
@@ -17096,7 +17133,7 @@
        "sin2w_Z3",
        "light_visible"
       ],
-      "lock": null,
+      "lock": "C52 (PREREG afb609d1, log)",
       "control": "c_embed",
       "epoch": 4,
       "code_hash": "f3c2808ee6"
@@ -17170,7 +17207,7 @@
        "light_hidden_cosmo",
        "light_hidden_EFT"
       ],
-      "lock": null,
+      "lock": "C45 (PREREG 62f3421a, log)",
       "control": null,
       "epoch": 3,
       "code_hash": "ec82beae7e"
@@ -17234,7 +17271,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "a85ee1515d"
+      "code_hash": "c9258a9975"
      }
     },
     "unit_edges": [
@@ -17390,7 +17427,8 @@
      "AD_cut_winding": null,
      "fermion_model": 5.0,
      "AD_flat_n": 8.0,
-     "nu1_cubic_Ms": 1.0
+     "nu1_cubic_Ms": 1.0,
+     "lepton_circulant": 0.0
     }
    },
    "scales": {
@@ -20774,6 +20812,16 @@
      "kind": "master",
      "active": 1.0
     },
+    "lepton_circulant": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "Z3 circulant lepton rail (Koide-Brannen, postulated)",
+     "src": "C295",
+     "kind": "master",
+     "active": 0.0
+    },
     "vote:baryon_asymmetry": {
      "kind": "vote",
      "options": [
@@ -21254,7 +21302,7 @@
      "score": 148
     },
     "kept": false,
-    "seconds": 2.7,
+    "seconds": 3.3,
     "evals": 173
    },
    "ledger": {
@@ -21518,7 +21566,7 @@
        "light_matter_asymmetry",
        "light_asymmetry_tuning"
       ],
-      "lock": null,
+      "lock": "C162 (PREREG_C162_KNOBS_EVERY_GAP, the knob containers)",
       "control": null,
       "epoch": 4,
       "code_hash": "9e05a6d251"
@@ -22195,7 +22243,8 @@
        "knob_eps_down",
        "knob_q_down",
        "knob_eps_lepton",
-       "knob_q_lepton"
+       "knob_q_lepton",
+       "lepton_circulant"
       ],
       "outputs": [
        "light_knob_up",
@@ -22205,7 +22254,7 @@
       "lock": null,
       "control": null,
       "epoch": 5,
-      "code_hash": "d7c06c407f"
+      "code_hash": "d3c8fba724"
      },
      "U56": {
       "inputs": [
@@ -22300,7 +22349,8 @@
        "knob_pmns23",
        "nu_m2_knob",
        "nu_m3_knob",
-       "knob_nuCP"
+       "knob_nuCP",
+       "lepton_circulant"
       ],
       "outputs": [
        "chi2_f",
@@ -22379,7 +22429,7 @@
        "light_PS_scale",
        "light_monopoles"
       ],
-      "lock": null,
+      "lock": "C237 (PREREG_C237_STABILITY_BOUND, the stability bound part)",
       "control": "c_field + scanner monopole wall",
       "epoch": 4,
       "code_hash": "3382d6b34b"
@@ -22470,7 +22520,7 @@
        "mu_in_S1_range",
        "light_centring"
       ],
-      "lock": null,
+      "lock": "C255 (PREREG_C255_U6_REFINED)",
       "control": null,
       "epoch": 1,
       "code_hash": "02aae8e885"
@@ -22529,7 +22579,7 @@
        "M_KK",
        "light_window"
       ],
-      "lock": null,
+      "lock": "C231 (PREREG_C231_U9W_WINDOW)",
       "control": null,
       "epoch": 1,
       "code_hash": "e639b50016"
@@ -22739,7 +22789,7 @@
        "A_tree",
        "light_wino"
       ],
-      "lock": null,
+      "lock": "C47 (PREREG d83f3477, log)",
       "control": null,
       "epoch": 4,
       "code_hash": "da39a3ee5e"
@@ -22798,7 +22848,7 @@
        "light_decoupling",
        "light_Neff"
       ],
-      "lock": null,
+      "lock": "C51/C144 (PREREG ca1f50ca; PREREG_C144)",
       "control": "seam",
       "epoch": 4,
       "code_hash": "b6b666ef0f"
@@ -22816,7 +22866,7 @@
        "sin2w_Z3",
        "light_visible"
       ],
-      "lock": null,
+      "lock": "C52 (PREREG afb609d1, log)",
       "control": "c_embed",
       "epoch": 4,
       "code_hash": "f3c2808ee6"
@@ -22890,7 +22940,7 @@
        "light_hidden_cosmo",
        "light_hidden_EFT"
       ],
-      "lock": null,
+      "lock": "C45 (PREREG 62f3421a, log)",
       "control": null,
       "epoch": 3,
       "code_hash": "ec82beae7e"
@@ -22954,7 +23004,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "a85ee1515d"
+      "code_hash": "c9258a9975"
      }
     },
     "unit_edges": [

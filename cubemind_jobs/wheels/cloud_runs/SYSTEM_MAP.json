@@ -1,6 +1,6 @@
 {
  "version": "2",
- "generated": "2026-12-01 10:36",
+ "generated": "2026-12-01 10:43",
  "code_sig": "806e67edadc2336c",
  "candidates": {
   "quiver_onehost_lbu": {
@@ -3866,7 +3866,7 @@
      "score": 12
     },
     "kept": false,
-    "seconds": 2.6,
+    "seconds": 3.1,
     "evals": 163
    },
    "ledger": {
@@ -9734,7 +9734,7 @@
      "score": 56
     },
     "kept": false,
-    "seconds": 3.1,
+    "seconds": 3.9,
     "evals": 183
    },
    "ledger": {
@@ -15573,7 +15573,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 2.9,
+    "seconds": 4.9,
     "evals": 171
    },
    "ledger": {
@@ -21302,7 +21302,7 @@
      "score": 148
     },
     "kept": false,
-    "seconds": 3.3,
+    "seconds": 4.5,
     "evals": 173
    },
    "ledger": {
@@ -23540,7 +23540,7 @@
     "U29:breaking_during_inflation"
    ],
    "status": "open",
-   "action": "derive c_H from the Kahler coupling of the PS field to the inflaton sector",
+   "action": "open (derivation, unscored on the lead): c_H from the Kahler coupling of the PS field to the inflaton; in the sequestered LVS a D3-brane field at the singularity gets c_H ~ 0 at leading order, so U29 sits at EDGE on branches that score it",
    "closed_by": null,
    "light_states": {
     "U29:breaking_during_inflation": null
@@ -23889,9 +23889,9 @@
   "G46": {
    "what": "scalar field on both sides",
    "lights": [],
-   "status": "open",
-   "action": "the visible and dark scalar potentials mirrored across the flip with the bounce dilations; dark breaking points on the same clock",
-   "closed_by": null,
+   "status": "done",
+   "action": "done: L_dark = L_vis with the four dilations (one action); the dark breaking points (dark recombination, dark QCD, dark weak decoupling) on the same clock in C192b and the dissection timeline",
+   "closed_by": "C192b + timeline",
    "light_states": {},
    "held_by": []
   },

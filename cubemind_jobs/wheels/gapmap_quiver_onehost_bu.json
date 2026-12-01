@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 10:40",
+ "t": "2026-12-01 10:44",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1553,7 +1553,7 @@
    "note": "",
    "prepared": []
   },
-  "c296_mcmc.py not in the repo copy": {
+  "c299_cabibbo.py not in the repo copy": {
    "source": "M repo sync",
    "kind": "wiring",
    "closes": "copy and commit",
@@ -2352,6 +2352,15 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "c296_mcmc.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 10:44",
    "prepared": []
   },
   "G46 scalar field on both sides": {

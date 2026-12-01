@@ -6,13 +6,30 @@ import numpy as np
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, HERE)
 PMLB = '/home/claude/ext/pmlb/datasets'
 
-def discover(X, y, names, generations=25, population=1500, seed=0, time_limit=60):
+def monomial(X, y, names):
+    """cheapest solver first: y = c * prod x_i^a_i (log-linear least squares), exponents snapped to halves/thirds, constant snapped to simple pi/2 forms"""
+    import sympy as sp
+    if np.any(X <= 0) or np.any(y == 0): return None
+    sgn = np.sign(y[0])
+    if np.any(np.sign(y) != sgn): return None
+    A = np.column_stack([np.log(X), np.ones(len(y))]); coef, *_ = np.linalg.lstsq(A, np.log(np.abs(y)), rcond=None)
+    if np.max(np.abs(A @ coef - np.log(np.abs(y)))) > 1e-6: return None
+    ex = [sp.nsimplify(round(a*6)/6) for a in coef[:-1]]
+    c = sgn*math.exp(coef[-1]); cs = sp.nsimplify(c, [sp.pi], tolerance=1e-6*abs(c))
+    e = cs*sp.Mul(*[sp.Symbol(n)**a for n, a in zip(names, ex)])
+    f = sp.lambdify([sp.Symbol(n) for n in names], e, 'numpy'); pred = f(*X.T)
+    r2 = 1 - np.mean((pred - y)**2)/max(np.var(y), 1e-300)
+    return dict(expr=str(e), r2=float(r2), size=len(names) + 1, log_mode='monomial')
+
+def discover(X, y, names, generations=12, population=600, seed=0, time_limit=30):
     """returns the best expression (sympy text), R^2 on held-out data, and its size"""
     from gplearn.genetic import SymbolicRegressor
     from gplearn.functions import make_function
     pexp = make_function(function=lambda a: np.exp(np.clip(a, -50, 50)), name='exp', arity=1)
     import sympy as sp
     n = len(y); idx = np.random.default_rng(seed).permutation(n); tr, te = idx[:int(.75*n)], idx[int(.75*n):]
+    m0 = monomial(X, y, names)
+    if m0 and m0['r2'] > 1 - 1e-9: return m0
     best = None; t0 = time.time()
     for ylog in (False, True):   # many physics laws are products of powers: also try log(y) on log-features when all are positive
         if ylog and (np.any(y <= 0) or np.any(X <= 0)): continue
@@ -66,7 +83,7 @@ def bench(limit=None, n=600, seed=1):
         print(rows[-1]['name'], round(b['r2'], 6), 'EXACT' if exact else '', b['expr'][:80], flush=True)
     ok = [r for r in rows if 'r2' in r]
     out = dict(n=len(rows), solved_exact=sum(r['exact'] for r in ok), r2_gt_0_9999=sum(r['r2'] > 0.9999 for r in ok), r2_gt_0_99=sum(r['r2'] > 0.99 for r in ok),
-               rows=rows, method='gplearn GP (pop 1500, 25 gens, parsimony 1e-3), plain and log-log modes, 600 points, 75/25 split; exact = sympy-equivalent to the truth',
+               rows=rows, method='cheapest first: monomial log-linear fit with snapped exponents/constants; else gplearn GP (pop 600, 12 gens, parsimony 1e-3, plain and log modes, 30 s cap); 600 points, 75/25 split; exact = sympy-equivalent to the truth',
                note='SRBench reports AI Feynman-dataset exact-solution rates of roughly 20-70 % across modern SR methods; plain GP is near the low end')
     json.dump(out, open(os.path.join(HERE, 'cloud_runs', 'DISCOVER_FEYNMAN.json'), 'w'), indent=1, default=str); return out
 
