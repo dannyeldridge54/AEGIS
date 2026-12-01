@@ -2410,3 +2410,38 @@ Script: `c215_ad_n6.py`. The general-n formula reduces exactly to adgen's n = 4 
 - One-host (SM-like quiver, no gauged B − L at that scale): the u^c d^c d^c route is plausible. Check the extra quiver U(1)s.
 - Mirror: needs a B − L-neutral direction.
 - G24 moves from "no mechanism" to "mechanism found, conditional on the flat direction".
+
+## C216 — the mirror's Pati–Salam AD direction (lock PREREG_C216), and an overproduction flag on C215/C216
+
+**Direction.** u^c d^c d^c ν^c_H, the lowest PS invariant F^c³ H̄^c. It is B−L-neutral overall, so D-flat. The matter part carries B−L ≠ 0, so the asymmetry survives sphalerons.
+- With matter parity (already assumed on the mirror), the n = 4 lift is forbidden, so **n = 8**.
+- Without matter parity: n = 4.
+
+| n | z | T_R | φ_osc | Y (δ = 1) | δ needed | light (C211 rule) |
+|---|---|---|---|---|---|---|
+| 8 | 1 | 2.0e6 | 9.0e16 | 3.8e-8 | 2.3e-3 | IN |
+| 8 | 5.5 (fit) | 9.6e6 | 9.0e16 | 1.9e-7 | 4.7e-4 | IN |
+| 4 | 1 / 5.5 | — | 1.2e14 | 7e-14 / 3e-13 | 1250 / 253 | OUT |
+
+So with matter parity the mirror has a D-flat AD direction that survives the dilution. Without matter parity it is OUT. The mirror's G24 now rests on matter parity, an assumption it already makes elsewhere.
+
+**New flag: overproduction.** C211's rule asks only whether a random phase gives *enough*. With δ_needed ≪ 1, a generic O(1) phase gives *too much*:
+
+| route | overproduction at δ = 1 |
+|---|---|
+| C215 one-host | ×27–156 |
+| C215 mirror | ×16–79 |
+| C216 n = 8 | ×430–2100 |
+
+The chance that a random phase lands within a factor 2 of the needed value is about (2/π) δ_needed: 0.6–4% (C215) and 0.03–0.15% (C216). So the AD routes trade "too little" for "too much".
+
+**Ways out of the overproduction.**
+- A small CP phase from structure: the A-term and the Hubble A-term sharing a source.
+- Extra late entropy: a second modulus, or a lower T_d.
+- Q-ball trapping.
+- A flat direction with a lower n.
+
+**Verdict.** G24 is no longer "no mechanism". It is now a tuning question, and the needed amount is quantified.
+- One-host: u^c d^c d^c, n = 6, about 1–4% tuning.
+- Mirror: n = 8 needs about 0.1%; an n = 6 B−L-neutral PS direction would ease it but has not been found.
+- The C215 table's "IN" is amended to "enough, but overproduces unless δ is small".
