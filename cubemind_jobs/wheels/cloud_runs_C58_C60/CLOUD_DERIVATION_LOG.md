@@ -3604,3 +3604,7 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 - Locked PREREG_C349 + deviation D1 (Riemann-Roch χ(O_D) = (2D³ + c2·D)/12; test case P11169's P² — the teeth caught the wrong lock statement).
 - Host, all 3 phases: dP3 ×4, dP1 ×3, dP7 ×1 toric divisors. The C344 dP3 postulate now has a geometric source; any host dP keeps the LVS barrier IN (q 0.52–0.73).
 - Still postulated: which dP3, a_φ = 2π, the diagonal basis. T30 added. Record unchanged (134/136).
+
+## C350 — the instanton exponent, rotated through every orientifold (Danny 17:37)
+- Locked PREREG_C350. Board flip: O7 on divisors 3, 6, 12; the host's dP3s 4 and 9 sit off the O7 → O(1) E3, a = 2π (supported by topology); dP3s 6 and 12 are O7 components (χ = 6) → D7/gaugino sites (a = 2π/N). Every one of the 15 flips leaves ≥ 2 dP3 off its O7. Not checked: flux lifting of zero modes, E3–O7 intersections. T31 added.
+- With C349, both inflation assumptions of C344 now have a geometric source; what stays postulated is which dP3 (4 or 9) carries the inflaton.

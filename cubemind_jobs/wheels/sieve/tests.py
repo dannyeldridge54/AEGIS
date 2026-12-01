@@ -174,6 +174,12 @@ def T30():
     from sieve import dpscan as DP
     return DP.teeth()
 
+def T31():
+    """teething of C350: the board's flip (weight-12 coordinate) reproduces C309 - its own divisor is an O7, 4 O3-planes, no O5 - and leaves dP3 cycles off the O7 for an E3 (a = 2 pi)"""
+    import json, os
+    H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); r = json.load(open(os.path.join(H, 'cloud_runs', 'C350_instanton.json')))['board'][0]
+    return r['N_O3'] == [4] and not r['O5'] and len(r['dP3_E3_a2pi']) >= 1 and r['same_all_phases'], r
+
 def T12():
     """teething of the background jobs: a good CMB result passes its check, a broken one (NaN, wrong scale) is withheld"""
     from sieve import jobs as JB
@@ -193,7 +199,7 @@ def T12():
     return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld, killed_reruns=rerun)
 
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, T28, T29, T30] + ([T9] if '--prize' in sys.argv else []); res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, T28, T29, T30, T31] + ([T9] if '--prize' in sys.argv else []); res = {}
     for t in tests:
         t0 = time.time()
         try: ok, info = t()

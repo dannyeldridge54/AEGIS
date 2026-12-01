@@ -20,7 +20,7 @@ def o7_spin(c):
     """necessary spin test on the refined ring incl. copy classes: w2(O7) = D|_D mod 2 (CY) -> every D.D.D_j even."""
     st = c['state']; Ke = st['Ke']; o = st['O']
     import numpy as np; v = np.rint(Ke[o, o, :]).astype(int); return 1.0 if all(x % 2 == 0 for x in v) else 0.0
-LOOP_LAMBDA_DP3 = math.sqrt(2)/(3*math.sqrt(6))   # dP3 cycle: vol term (sqrt2/3) kappa^(-1/2) tau^(3/2), kappa = 6 (C349: four toric dP3 divisors on the host in every phase - which one is the inflaton, and a = 2 pi, stay postulated)
+LOOP_LAMBDA_DP3 = math.sqrt(2)/(3*math.sqrt(6))   # dP3 cycle: vol term (sqrt2/3) kappa^(-1/2) tau^(3/2), kappa = 6 (C349: four toric dP3 divisors on the host in every phase; C350: two of them sit off the O7 of the board's flip -> an O(1) E3 with a = 2 pi; which one is the inflaton stays postulated)
 def loop_beta(Vol, lam, a): return 1.5*a**-1.5*lam*math.log(Vol)**1.5   # 2604.07288 eq. (19)
 def loop_r(Vol, W0, gs, lam, a, As, eK=1.0):
     """C344: r = 2 V0/(3 pi^2 A_s), V0 = beta Vhat/Vol^3, Vhat = g_s e^Kcs W0^2/(8 pi) (M_P = 1)"""
