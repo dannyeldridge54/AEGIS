@@ -34,6 +34,24 @@ def c_embed():
     """embed_screen.py: its del Pezzo numerics on the known P^2 host must find the P^2 (D^3 = 9, c2.D = -6) at (5, -1)."""
     import pickle; c = pickle.load(open(os.path.join(HERE, 'cloud_runs', 'ring_cache', 'adf9c88ce30c_x1.pkl'), 'rb')); st = c['state']
     x = [i for i, l in enumerate(st['lab']) if tuple(l) == (5, -1)][0]; return dict(D3=float(st['Ke'][x, x, x]), c2D=float(st['c2e'][x]), PASS=abs(st['Ke'][x, x, x] - 9) < 1e-9 and abs(st['c2e'][x] + 6) < 1e-9)
+def _pure(fn=None, deps=(), ver=None):   # C257: a control is cached on the hash of its own source + the files it depends on (+ a library version); any edit reruns it
+    import functools, hashlib, inspect
+    if fn is None: return lambda f: _pure(f, deps, ver)
+    @functools.wraps(fn)
+    def w():
+        h = hashlib.sha256(inspect.getsource(fn).encode())
+        for d in deps: h.update(open(os.path.join(HERE, d), 'rb').read())
+        if ver: h.update(str(ver()).encode())
+        key = fn.__name__ + ':' + h.hexdigest()[:16]; p = os.path.join(HERE, 'cloud_runs', 'pure_controls.json')
+        try: C = json.load(open(p))
+        except Exception: C = {}
+        if key in C: return C[key]
+        r = {k: (v.item() if hasattr(v, 'item') else v) for k, v in fn().items()}; C[key] = r   # numpy scalars -> plain Python (JSON)
+        try: json.dump(C, open(p, 'w'), indent=1)
+        except Exception: pass
+        return r
+    return w
+@_pure
 def c_lvs():
     """U45 LVS closure, two ways (skill rule): the closed form tau_s^(3/2) = xi/(2 g_s^(3/2)) must match a numeric minimisation of the leading LVS potential
     V = 8 a^2 A^2 sqrt(tau) e^(-2 a tau)/(3 Vol) - 4 a A W0 tau e^(-a tau)/Vol^2 + 3 xi W0^2/(4 g_s^(3/2) Vol^3) at large a tau (tolerance 15%)."""
@@ -69,6 +87,7 @@ def c_mh():
         if mh.run(mid)[4] > 0: lo = mid
         else: hi = mid
     return dict(back_to_boundary=back, instability_scale=lo, PASS=back < 1e-6 and 1e9 < lo < 1e12)
+@_pure(deps=('boltz.py',), ver=lambda: __import__('camb').__version__)
 def c_boltz():
     """CAMB (boltz.py): Planck 2018 best fit -> theta*, r_drag, sigma8."""
     import boltz as B; return B.control()
