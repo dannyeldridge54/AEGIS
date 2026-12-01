@@ -58,7 +58,7 @@ def cups(cand):
     R = json.load(open(os.path.join(HERE, 'data_registry.json')))
     code = ''.join(open(f).read() for f in glob.glob(os.path.join(HERE, '*.py')) + glob.glob(os.path.join(HERE, 'cloud_runs', '*.py')) if 'scanner.py' not in f and '_pre_' not in f and 'gaps.py' not in f)
     code = code.replace("'%s'" % 'x', '')
-    _toks = set(re.findall(r"['\"]([^'\"\n]+)['\"]", code))   # C248 speed: quoted tokens scanned once (was one regex over all code per registry key)
+    _toks = set(re.split(r"['\"]", code))   # C252 (referee on C248): every segment between two consecutive quote characters - exactly the set the old per-key regex ['"]key['"] could match (findall paired quotes and missed keys after a stray apostrophe)
     def caught(k):
         if k in _toks: return 'registry'
         v = R[k][0]

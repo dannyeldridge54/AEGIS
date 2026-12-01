@@ -3,6 +3,7 @@ For each dial: per-lens transitions walking out from the centre and in from both
 Then: scanner + gates + gap map refreshed, a summary written (cloud_runs/C158_BREATH_<cand>.md), files mirrored to the repo, committed and pushed.
 python breathe_all.py [cand ...] [--push]"""
 import json, os, sys, time, math, shutil, subprocess, traceback, glob
+os.environ.setdefault('WHEEL_NORECORD', '1')   # C252: breath spins are exploratory (C168) - the pool workers must not write each spin to the memory database (set before wheel_memory is imported, so spawned workers inherit it)
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import protonbreath as PB, wheel as WH
 REPO = '/home/claude/dannyeldridge54/aegis'; W = os.path.join(REPO, 'cubemind_jobs', 'wheels')

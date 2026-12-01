@@ -123,5 +123,5 @@ if __name__ == '__main__':
     for r in atoms(d.get('thread_static', 1.0)): print(f"  {r['name']:26s} {r['cls']:8s} {N[r['light']]:4s} pull {r['pull']:+.2g}  pred {r['pred']:.10g}  data {r['data']:.10g}")
     print('ELEMENT / LIGHT UNFOLDING (inherited astrophysics, order only)'); [print(f'  {z:12s} {t}') for z, t in UNFOLD]
     print('RAILS (unfolding ladder)')
-    for r in rails(d.get('M_s_in', 2.4e18/math.sqrt(d['Vol'])), der['H_INF'], d['M_PS'], d['T_rh'], d['m32'], d['Vol'], fa, th, 0.12*th**2*(fa/1e12)**(7/6) if th > 0 else 0.12):
+    for r in rails(d.get('M_s_in', __import__('scales').MS(d['Vol'], d.get('gs_m', 0.38))), der['H_INF'], d['M_PS'], d['T_rh'], d['m32'], d['Vol'], fa, th, 0.12*th**2*(fa/1e12)**(7/6) if th > 0 else 0.12):
         print(f"  {r['epoch']:14s} {r['check']:36s} {r['cls']:9s} {N[r['light']]:4s} {r['val']:.3g} {r['note']}")

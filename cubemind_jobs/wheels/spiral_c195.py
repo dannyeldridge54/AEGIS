@@ -3,7 +3,7 @@ import math, json, os, sys, random
 import field as FD
 HERE = os.path.dirname(os.path.abspath(__file__)); MP = 2.435e18; PHI = (1 + 5**0.5)/2; DS = 1 + 2**0.5
 def chain(cand):
-    g, d, der, *_ = FD.wire(cand, quiet=True); Ms = der.get('M_s_in', d.get('M_s_in', MP/math.sqrt(d['Vol']))); soft = d['m32']*d['Vol']**(-d['seq_power'])
+    g, d, der, *_ = FD.wire(cand, quiet=True); Ms = der.get('M_s_in', d.get('M_s_in', __import__('scales').MS(d['Vol'], d.get('gs_m', 0.38)))); soft = d['m32']*d['Vol']**(-d['seq_power'])
     return [('M_P', MP), ('M_s', Ms), ('m32', d['m32']), ('M_soft', soft), ('T_rh', d['T_rh']), ('v', 246.22), ('Lambda_QCD', 0.332), ('m_e', 0.511e-3), ('T_rec', 2.6e-10), ('T0', 2.348e-13)], d['Vol']
 def score(Ls, base, tol=0.1):
     ns = [L/math.log(base) for L in Ls]; hit = [abs(n - round(n)) <= tol for n in ns]; return sum(hit)/len(Ls), ns, hit

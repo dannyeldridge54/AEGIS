@@ -38,7 +38,7 @@ def regkeys_of(unit_fn, R):
         except Exception: src = board_source(getattr(unit_fn, '__name__', ''))
     try: src = src
     except Exception: return []
-    toks = set(re.findall(r"['\"]([^'\"\n]+)['\"]", src))   # C248 speed: one scan of the quoted tokens instead of one regex per registry key (same matches)
+    toks = set(re.split(r"['\"]", src))   # C252 (referee on C248): segments between consecutive quotes = exactly the old per-key regex's matches
     return [k for k in R if k in toks]
 def cards(cand='quiver_mirror'):
     g, d, der, src, where, F = FD.wire(cand); L, o = WH._lights(g, d)
