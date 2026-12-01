@@ -3,7 +3,7 @@ python gap_plan.py -> GAP_PLAN.md (regenerate any time; nothing here is hand-cop
 import os, json, time, collections
 HERE = os.path.dirname(os.path.abspath(__file__))
 WORK = {   # what this pass (2026-12-01, plan 16) did per gap; every line cites the locked test or the evidence
- 'G21': 'C295 lepton circulant (2 knobs -> postulate), C299 Cabibbo texture zero (1 knob retired), C290 ladder MISS, C297 b-tau OUT, C298 TM2 REJECT. Left: eps/q up and down, ckm13/23/d, pmns, btau, nuCP',
+ 'G21': 'C323: eps_up + eps_down from ONE quiver flat-direction coupling kappa = 0.088 (quartic up, quintic down; post-hoc, board unchanged; 27 -> 26 knobs). Earlier: C295 lepton circulant (2 knobs -> postulate), C299 Cabibbo texture zero (1 knob retired), C290 ladder MISS, C297 b-tau OUT, C298 TM2 REJECT. Left: eps/q up and down, ckm13/23/d, pmns, btau, nuCP',
  'G32': 'see G21; the cubic dP3 superpotential leaves (0, M, M): the hierarchy needs the quartic loops (G48) - not computable without the dP3 operator coefficients',
  'G48': 'C290: the quark hierarchy is not a Vol power (MISS); the quartic coefficients Phi/Lambda remain the missing geometry input',
  'G49': 'C295: charged-lepton masses on the Z3 circulant (postulate); C298: the same Z3 cannot fix theta12 (TM2 3.1 sigma)',

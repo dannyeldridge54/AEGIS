@@ -367,6 +367,7 @@
      "lepton_circulant": 0.0,
      "ckm12_gst": 0.0,
      "dark_seed_3vol": 0.0,
+     "flavour_vev": 0.0,
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
      "AD_flat_n": 8.0
@@ -504,6 +505,7 @@
      "lepton_circulant": 0.0,
      "ckm12_gst": 0.0,
      "dark_seed_3vol": 0.0,
+     "flavour_vev": 0.0,
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
      "AD_flat_n": 6.0
@@ -590,6 +592,7 @@
      "lepton_circulant": 0.0,
      "ckm12_gst": 0.0,
      "dark_seed_3vol": 0.0,
+     "flavour_vev": 0.0,
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
      "AD_flat_n": 6.0
@@ -678,6 +681,7 @@
      "lepton_circulant": 0.0,
      "ckm12_gst": 0.0,
      "dark_seed_3vol": 0.0,
+     "flavour_vev": 0.0,
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
      "AD_flat_n": 6.0,
@@ -1454,6 +1458,13 @@
   "AD_flat_n": {
    "role": "assumption",
    "note": "C217: AD lift order (4 L.Hu, 6 udd, 8 PS udd nu_H^c with matter parity)"
+  },
+  "knob_kappa": {
+   "role": "knob"
+  },
+  "flavour_vev": {
+   "role": "master",
+   "note": "C323 flavour small parameters from one quiver flat-direction coupling (up quartic, down quintic; post-hoc postulate)"
   }
  },
  "scan_lanes": {
@@ -1773,6 +1784,10 @@
   "knob_mgD": [
    1e-20,
    0.1
+  ],
+  "knob_kappa": [
+   0.01,
+   1.0
   ]
  },
  "epoch_T_GeV": {
@@ -1911,7 +1926,8 @@
   "knob_ckmd": 1.139,
   "knob_pmns12": 0.3036,
   "knob_pmns13": 0.02195,
-  "knob_pmns23": 0.561
+  "knob_pmns23": 0.561,
+  "knob_kappa": 0.08796962701756435
  },
  "alternatives": {
   "baryon_asymmetry": [

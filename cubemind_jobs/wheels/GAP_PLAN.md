@@ -1,4 +1,4 @@
-# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 13:50 from SYSTEM_MAP)
+# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 14:10 from SYSTEM_MAP)
 
 Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - done: closed in writing;
@@ -14,23 +14,23 @@ Counts: {'done': 16, 'done (board)': 21, 'held by knobs': 22, 'open': 3}
 | G52 | K-theory / global charge consistency | open | - | - | necessary conditions now all met on the resolved host (C309 D1): D3 charge integral (N_O3/4 + chi(O7)/4 = 1 + 23 = 24 local SO(8); Whitney room 136), O7 spin (no Freed-Witten half-flux), even multiplicities (identical copies); the full probe-brane parity test needs the explicit D7 placement per divi |
 | G57 | neutron dark decay | open | neutron_lifetime_beam=EDGE, neutron_lifetime_bottle=IN | - | C301: knob retired - the model forbids a dark branch (C176); bottle and J-PARC beam IN, NIST proton-counting beam EDGE (-2.6 sigma) |
 | G09 | neutrino masses | held by knobs | nu_inverse=IN, nu_osc_scale=IN | MN2, MN3 | D7 folds: E3 charge-forbidden. Quiver: PS-VEV Majorana gives m_nu ~ 5 keV (OUT); inverse seesaw with 77-sector singlets available (EDGE) - quantify |
-| G10 | neutrino mixing theta12 | held by knobs | PMNS=IN | eps_up, pmns12, q_up | derive mixing from the fold (replace the imposed TM1 ring) |
+| G10 | neutrino mixing theta12 | held by knobs | PMNS=IN | pmns12, q_up | derive mixing from the fold (replace the imposed TM1 ring) |
 | G13 | explicit flux W0 (twist / torsion) | held by knobs | W0_explicit=IN | W0flux | W0 explicit flux solve on the host: needs the flux vacuum search on a723 (tool) |
 | G16 | dark energy evolution | held by knobs | desi_dark_energy=IN, drift=IN, growth=IN | w0, zGM | DESI DR3 |
-| G21 | flavour hierarchy (masses, CKM, PMNS) | held by knobs | up_masses=IN, down_masses=IN, lepton_masses=IN, CKM=IN, PMNS=IN | eps_up, pmns12, q_up | C295 lepton circulant (2 knobs -> postulate), C299 Cabibbo texture zero (1 knob retired), C290 ladder MISS, C297 b-tau OUT, C298 TM2 REJECT. Left: eps/q up and down, ckm13/23/d, pmns, btau, nuCP |
+| G21 | flavour hierarchy (masses, CKM, PMNS) | held by knobs | up_masses=IN, down_masses=IN, lepton_masses=IN, CKM=IN, PMNS=IN | pmns12, q_up | C323: eps_up + eps_down from ONE quiver flat-direction coupling kappa = 0.088 (quartic up, quintic down; post-hoc, board unchanged; 27 -> 26 knobs). Earlier: C295 lepton circulant (2 knobs -> postulate), C299 Cabibbo texture zero (1 knob retired), C290 ladder MISS, C297 b-tau OUT, C298 TM2 REJECT. L |
 | G22 | lensing S8 (dark wall vs DES) | held by knobs | lensing_S8_DES=IN | S8 | S8 knob is a data-tension knob, not a missing derivation: the dark wall recombines at T ~ 0.84 MeV, so its acoustic cut sits at k ~ 170/Mpc, far below S8 scales (no dark-atom code can move S8); the knob (2.7 %) splits DES Y6 (0.789) and Planck (0.832); KiDS-Legacy (0.815, 2503.19441) sits between. C |
 | G23 | lithium-7 | held by knobs | BBN_elements_Li7H=IN | Li7 | lithium-7: declared nuisance (no standard-physics solution) |
 | G26 | explicit W0 in 10-100 at g_s = 0.12 | held by knobs | W0_explicit=IN, LVS_closure=IN | W0flux | see G13 |
-| G28 | uncaught data | held by knobs | delta_CP=IN, matter_asymmetry=IN, nHz_GW=IN, lepton_masses=IN, alpha_s=IN, m_bb=IN, LHC_wino=IN | eps_up, pmns12, q_up | all registry lenses on the board |
+| G28 | uncaught data | held by knobs | delta_CP=IN, matter_asymmetry=IN, nHz_GW=IN, lepton_masses=IN, alpha_s=IN, m_bb=IN, LHC_wino=IN | pmns12, q_up | all registry lenses on the board |
 | G30 | dark energy from the geometry | held by knobs | sound=IN | w0, zGM | the thread computed on its own lands at w0 ~ -0.55, wa ~ -1.26 (C131); data want -0.79/-0.79: calculated, not yet matched (knobs hold) |
 | G31 | hypercharge massless at the dP3 point | held by knobs | hypercharge_D7=IN, hypercharge=IN | tauY | tau_Y knob: loop stabilisation of the spare Kahler moduli (open) |
-| G32 | dP3 18-field superpotential -> Yukawas | held by knobs | up_masses=IN, down_masses=IN, lepton_masses=IN, CKM=IN | eps_up, pmns12, q_up | see G21; the cubic dP3 superpotential leaves (0, M, M): the hierarchy needs the quartic loops (G48) - not computable without the dP3 operator coefficients |
+| G32 | dP3 18-field superpotential -> Yukawas | held by knobs | up_masses=IN, down_masses=IN, lepton_masses=IN, CKM=IN | pmns12, q_up | see G21; the cubic dP3 superpotential leaves (0, M, M): the hierarchy needs the quartic loops (G48) - not computable without the dP3 operator coefficients |
 | G33 | unification without PS | held by knobs | a2_a3_meet=IN, sin2w=IN | tauY | see G31 |
 | G39 | dark-wall small-scale structure | held by knobs | lyman_alpha=IN, cores=IN, cluster=IN | mgD | dark-wall small scales IN; held by dark_mismatch (C306 rail pending) and mgD |
-| G41 | neutrino oscillation full fit | held by knobs | PMNS=IN, nu_split=IN, nu_CP=IN, katrin=IN, sum_mnu=IN | eps_up, pmns12, q_up | PMNS knobs: see G21/C298 |
+| G41 | neutrino oscillation full fit | held by knobs | PMNS=IN, nu_split=IN, nu_CP=IN, katrin=IN, sum_mnu=IN | pmns12, q_up | PMNS knobs: see G21/C298 |
 | G45 | the size of dark energy itself | held by knobs | dark_energy_Omega_Lambda=IN | OmegaL | the cosmological constant: no derivation exists anywhere; declared input |
-| G48 | quartic superpotential at the dP3 point (hierarchy source) | held by knobs | up_masses=IN, down_masses=IN | eps_up, pmns12, q_up | C290: the quark hierarchy is not a Vol power (MISS); the quartic coefficients Phi/Lambda remain the missing geometry input |
-| G49 | leptons at the dP3 point | held by knobs | lepton_masses=IN, PMNS=IN | eps_up, pmns12, q_up | C295: charged-lepton masses on the Z3 circulant (postulate); C298: the same Z3 cannot fix theta12 (TM2 3.1 sigma) |
+| G48 | quartic superpotential at the dP3 point (hierarchy source) | held by knobs | up_masses=IN, down_masses=IN | pmns12, q_up | C290: the quark hierarchy is not a Vol power (MISS); the quartic coefficients Phi/Lambda remain the missing geometry input |
+| G49 | leptons at the dP3 point | held by knobs | lepton_masses=IN, PMNS=IN | pmns12, q_up | C295: charged-lepton masses on the Z3 circulant (postulate); C298: the same Z3 cannot fix theta12 (TM2 3.1 sigma) |
 | G54 | moduli stabilisation of the blow-up and dilaton with both walls | held by knobs | moduli_BBN=IN, moduli_last=IN, small_cycle_control=IN, moduli_volume_modulus_decays_before_BBN=IN | zD, zGM | moduli lights IN; held by zD and zGM |
 | G58 | lithium-7 destruction | held by knobs | BBN_elements_Li7H=IN | Li7 | lithium-7: declared nuisance |
 | G61 | hidden condensate scale | held by knobs | hidden_cosmo=IN, hidden_EFT=IN | hid | hidden condensate: hid knob (container) |

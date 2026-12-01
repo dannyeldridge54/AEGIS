@@ -198,6 +198,9 @@ def strings(master, src, branch):
     d['Omega_mono_in'] = 0.0 if inflated else 2.74e8*(4*math.pi*d['M_PS']/math.sqrt(0.5))*104*(d['M_PS']/MP)**3
     # dark wall: gravity weighs both walls -> kappa_D fixed by Omega_m (C119)
     if (master.get('knob_dark_sign') or 1.0) < 0: master = dict(master, vD_ratio=1e-3)   # C162: dark EW unbroken until dark QCD
+    if master.get('flavour_vev') and master.get('knob_kappa'):   # C323: eps_up, eps_down from one quiver flat direction (W = kappa Phi^n / M_s^(n-3); n = 4 up, 5 down; post-hoc postulate)
+        import flatdir as FDV, scales as SCV; _ms = d['m32']*Vol**(-d['seq_power']); _Ms = SCV.MS(Vol, d.get('gs_m', _GS))
+        master = dict(master, knob_eps_up=FDV.eps(_ms, _Ms, master['knob_kappa'], 4), knob_eps_down=FDV.eps(_ms, _Ms, master['knob_kappa'], 5)); d['knob_eps_up'] = master['knob_eps_up']; d['knob_eps_down'] = master['knob_eps_down']   # strings outrank the knob role in wire()
     if master.get('dark_seed_3vol'): master = dict(master, dark_mismatch=3.0/Vol); d['dark_mismatch_rail'] = 3.0/Vol   # C306: the seed as the threefold over the volume (post-hoc postulate)
     if master.get('vD_ratio') is None and master.get('dark_mismatch') is not None:   # C153: r from the soft scale, r = sqrt(Delta) M_soft / v
         master = dict(master, vD_ratio=math.sqrt(master['dark_mismatch'])*d['m32']*Vol**(-d['seq_power'])/246.0); d['vD_ratio'] = master['vD_ratio']

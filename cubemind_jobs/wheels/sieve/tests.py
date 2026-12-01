@@ -89,6 +89,10 @@ def T16():
     ok3 = M.chan(1e13, 4e4, 0.735, 3.0, 0.0, 0.0) == (1.0, 0.0) and M.chan(1e13, 4e4, 0.735, 3.0, 1.0, 1.0)[0] == 3.0
     return ok1 and ok2 and ok3, dict(control=ok1, sfermion_width=ok2, rails_default=ok3)
 
+def T17():
+    """teething of the flavour flat direction (C322/C323): closed form = numerical minimum (n = 4, 5), the inverse kappa map"""
+    import flatdir as FD; return FD.teeth()
+
 def T12():
     """teething of the background jobs: a good CMB result passes its check, a broken one (NaN, wrong scale) is withheld"""
     from sieve import jobs as JB
@@ -108,7 +112,7 @@ def T12():
     return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld, killed_reruns=rerun)
 
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16] + ([T9] if '--prize' in sys.argv else []); res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17] + ([T9] if '--prize' in sys.argv else []); res = {}
     for t in tests:
         t0 = time.time()
         try: ok, info = t()

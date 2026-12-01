@@ -3411,3 +3411,8 @@ Each knob was re-scanned on the board, holding every light except the stale CMB 
 - The rule gives 2.87e-3 against the window 3.18–4.26e-3. Only U55:knob_up goes EDGE.
 - Closing it needs an O(1) coefficient λ = 0.46–0.82. The mechanism, from 1002.1790's vev-over-cutoff suppression, sets the order of magnitude of the flavour hierarchy from the soft and string scales.
 - The knob stays until the coefficient is derived.
+
+## C322/C323: R1 build, flavour from one quiver flat-direction coupling (2026-12-01)
+- **C322 (locked forward test): MISS.** The same quartic operator cannot serve both sectors; their κ windows differ by a factor of about 25.
+- **C323 (post-hoc): PASS.** With one κ = 0.088, quartic up and quintic down, both epsilons land in their windows and the board is unchanged. Changing κ breaks both sectors together.
+- **Adopted** as the rail flavour_vev with knob_kappa: 27 knobs become 26. flatdir.py; T17.
