@@ -1,36 +1,53 @@
-# UFE working process (Danny 11:16–11:17, 2026-12-01). The Docs version is "UFE Working Process": https://claude.ai/artifact/C3qCxvpPHWghVJwoChXmUo
-Every piece of UFE work runs three phases in order. Each phase repeats until a full pass finds nothing new (null).
+# UFE working process (Danny 11:16–11:18, 2026-12-01). The Docs version is "UFE Working Process": https://claude.ai/artifact/C3qCxvpPHWghVJwoChXmUo
+**Every loop covers the ENTIRE field, never one piece at a time.** It reviews it all, researches it all, lenses it all and fits it all, then plans how to program it all efficiently and fast, then wires it all up. Each phase repeats until a full pass finds nothing new (null). This file is re-read at the start of every loop and at every hourly check.
 
-## 1. Research and review until null
+## 1. Review and research it all, until null
 - Take stock: the board, GAP_PLAN.md, the inventory's loose ends, the plan sheet and Danny's words.
 - Check our own record first: the D-notes, the derivation log and the locks.
 - Research the literature and the newest data, opening the actual sources.
-- Run a review pass, and repeat it until it finds nothing new.
-- **Output:** the complete gap list.
+- Repeat the review pass until it finds nothing new. **Output:** the complete gap list.
 
-## 2. Plan the build until null
+## 2. Lens it all
+- Run `sieve.lens`: every lens over every layer of the field, each with its chance check corrected for how many places were looked at.
+- New lenses go into the registry the same session.
+- A test lens that beats chance becomes a hypothesis, locked before it is scored.
+- Repeat until no lens finds anything new.
+
+## 3. Fit it all
+- Run `sieve.fit` over all dials of every candidate at once; a result never goes backward.
+- Read off the whole field: stiff, solid and flat dials; what each knob holds; where the pulls sit.
+- Run the knob census to retire knobs the derived physics no longer needs.
+- Refit every adopted rail together with everything else.
+- Repeat until nothing changes.
+
+## 4. Plan how to program it all, until null
 - For each item write down:
   - the method (exact and fastest first);
   - its inputs and outputs;
-  - the test (a lock first if it predicts anything);
-  - its control (a known answer it must reproduce);
-  - where it lives in the engine (a unit, a rail, a lens or a background job);
+  - the test (a lock if it predicts anything);
+  - its control;
+  - where it lives in the engine (a unit, a rail, a lens or a job);
   - its cost in time.
 - Order the items by lights freed per unit of effort, and cast the biggest net.
-- Review the plan against the gap list and Danny's words until null, then save it in SIEVE_MASTER_PLAN.md before building.
+- Review the plan against the gap list and Danny's words until null, then save it in SIEVE_MASTER_PLAN.md.
 
-## 3. Wire it up fast, efficient and accurate
+## 5. Wire it all up: fast, efficient, accurate
 - Lock first.
-- Wire it into the engine, with an input key and a cache.
+- Wire it into the engine with an input key and a cache.
 - Anything slower than about 5 s runs as a background job, one at a time (sieve.jobs).
 - Use the fastest exact method.
 - The control, parity, tests and teeth must pass, and a result never goes backward.
-- Commit and push with the log entry; the docs refresh from the engine.
-- Then loop back to Phase 1.
+- Commit and push with the log; the docs refresh from the engine.
+- Then loop back to 1.
 
-## Standing
-- **Never stop.** Report at the end of a loop or at a real wall; "calculated but can't explain" is an acceptable report.
-- **Hourly self-check.** Re-read this file and the plan sheet, confirm the work is on track, and re-arm the next check.
-- **Honest labels.** derived, postulated, knob or declared.
-- **Keep it cheap.** Low cost, high integrity.
-- **Safety lines.** Never press Zenodo Publish, never type passwords, and the O3 count waits for Danny's go.
+## Rules so it gets done, and done quickly
+- **One batch per phase over the whole field:** one fit, one lens run, one lock commit for all new tests.
+- **Both cores, never idle:** the runner keeps one core and one job takes the other. Research and planning for the next item go on while a job runs.
+- **Time every step,** and fix any step that got slower before the next loop.
+- **Cheapest exact answer first:** a closed form, then a cache or table, then vectorised code, then a search.
+- **Never wait on a slow job:** work the next item and read the result when it lands.
+- **Never stop:** report at the end of a full loop or at a real wall ("calculated but can't explain" is fine).
+- **Hourly self-check:** re-read this file and the plan, fix any drift, and re-arm.
+- **Honest labels:** derived, postulated, knob or declared. Numerical evidence is not proof.
+- **Keep it cheap:** low cost, high integrity.
+- **Safety lines:** never press Zenodo Publish, never type passwords, and the O3 count waits for Danny's go.
