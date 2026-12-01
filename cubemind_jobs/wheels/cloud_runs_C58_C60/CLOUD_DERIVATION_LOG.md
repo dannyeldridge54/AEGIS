@@ -2090,3 +2090,12 @@ What checked out:
   - T_d = 1.13e7 < T_rh = 1.86e7, so **U60:moduli_last is IN**.
   - The earlier OUT came from a different fitted state (fit-all had not saved its master dials). With the "keep the better round" fix (R6) the fit stays inside the window. **Mirror refit: 15 not IN** (was 16); U60 is closed.
   - The z window 4.1–10.6 stays the real constraint.
+
+## C200 — whole-box audit finds an engine bug: inner rings breathed with the outer knobs switched off (2026-11-30, overnight loop)
+- **Audit.** Containers whose window was the whole knob box while holding a not-IN wall:
+  - mirror: cpAD, eps_up, ckm12, pmns12, W0flux, EWSB (15 whole-box in all);
+  - one-host: W0flux, EWSB.
+- **Cause.** lungs breathes ring by ring outward and holds only the rings already breathed. A paired knob in a LATER ring (eps_up in R3, its partner q_up in R4) therefore read as "off" (0). With q off, U55 sits at EDGE whatever eps does, so eps_up saw a flat box. Scoring directly shows a sharp wall (eps_up = 0.0037 → IN, 0.01 → OUT).
+- **Fix.** While a ring breathes, every outer container sits at its last centre (outer + held). Test: eps_up now finds 0.00318–0.00427, walled by U55:knob_up on both sides.
+- The whole-box windows were artefacts of this, not physics. The next fast turns re-breathe them.
+- fit-all was not affected: it holds every container at once. The C191/C198/C199 counts stand.

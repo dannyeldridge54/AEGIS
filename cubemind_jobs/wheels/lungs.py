@@ -198,7 +198,10 @@ def run(cand):
     for name, vis, dark in epoch_rings(cand, prev):   # C167: from the Big Bang outward
         vis = [k for k in vis if k not in ('xi_D', 'dark_proton')]; dark = [k for k in dark if k not in ('xi_D', 'dark_proton')]   # xi_D is set by knob_branch; the dark proton is derived from dark_mismatch - both breathe elsewhere
         if not vis and not dark: continue
-        members = vis + dark; res, log, centre = breathe_layer(cand, name, members, held, prev)
+        members = vis + dark
+        # C199: outer rings are not 'off' while an inner ring breathes - they sit at their last centres (else a paired knob in a later ring, e.g. q_up for eps_up, reads as off and the inner knob sees a flat box)
+        outer = {k: c_ for k in (kk for _, v_, d_ in epoch_rings(cand, prev) for kk in v_ + d_) if k not in members and k not in held and k not in ('xi_D', 'dark_proton') for c_ in [centre_of(cand, k, prev)] if c_ is not None}
+        res, log, centre = breathe_layer(cand, name, members, {**outer, **held}, prev)
         rep['layers'][name] = dict(visible=vis, dark_twin=dark, containers=res, beats=log)
         held.update(centre)   # the inner ring is held at its centres while the next ring breathes
         # LEANS: a container's window moves when the inner layer is held at its new centres vs the old -> who pushes whom
