@@ -3406,3 +3406,8 @@ Each knob was re-scanned on the board, holding every light except the stale CMB 
 
 **Reading:** fixing the particle content (counting the quiver's real Higgs pairs) moves the decay windows toward natural values. The flavour and hypercharge windows do not move, because they do not feed through the decay.
 - **C318 follow-up:** the fast CMB check was rerun on the corrected N_eff (3.074; it was 3.097). Δχ² = 3.77, IN. The lead is back to score 12, with 130 IN and 3 EDGE.
+
+## C321: R1 flavour ε as a flat-direction vev, ε = √(m_soft/M_s) (post-hoc; 2026-12-01): MISS, but the scale is right
+- The rule gives 2.87e-3 against the window 3.18–4.26e-3. Only U55:knob_up goes EDGE.
+- Closing it needs an O(1) coefficient λ = 0.46–0.82. The mechanism, from 1002.1790's vev-over-cutoff suppression, sets the order of magnitude of the flavour hierarchy from the soft and string scales.
+- The knob stays until the coefficient is derived.
