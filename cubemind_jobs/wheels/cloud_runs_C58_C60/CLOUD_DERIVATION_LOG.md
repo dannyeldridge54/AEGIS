@@ -1813,3 +1813,9 @@ Gaps that were not on any list:
   - Every wall is now classified: U22 → G61, U40 → G49, U43 → G57, U44 → G45/G58, U48 S8 → G22, U50 → z/w0.
   - U61 reads FIRAS μ/y and the COB room from the registry (not constants).
   - Still uncovered: U29 (theory), O3 poles (tool), U57:plasma (knob_mgD enters the containers next turn), and the unread data (DESI w0wa ×3, τ_reio, 2 retired entries).
+- Loop tick 2 (20:07):
+  - **U62 DESI dark energy** (DESI DR2+CMB+SN, three SN sets, 2-dof).
+  - With the field at rest (w0, wa) = (−1, 0), the distance from each published fit is DESY5 4.3σ, Pantheon+ 3.0σ and Union3 3.9σ → OUT.
+  - At (−0.8, −0.7) it is IN. All three fits sit inside the knob_w0/wa container.
+  - Read with C183/C184/C186: in the compressed fit, extra radiation from the volume-modulus axion absorbs the same mismatch. These published ellipses assume no extra radiation, so U62 and U59 measure the same tension from two sides.
+  - alpha_s_lattice and m_tau_over_m_mu are marked retired in the gap table.

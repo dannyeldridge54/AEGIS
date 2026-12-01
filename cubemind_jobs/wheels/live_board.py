@@ -489,6 +489,16 @@ def u61(m32, Vol, T_rh, knob_zGM=0.0, knob_B=0.0):
                 B_today_G=knob_B, light_IGMF=L['IN'] if B_lo <= knob_B <= 1e-9 else (L['EDGE'] if B_lo/10 <= knob_B <= 1e-9 else L['OUT']),
                 axion_energy_nW=c['dN_axion']*0.227*0.2604*1.602e-19*2.998e10/(4*math.pi)*1e4*1e9, FIRAS_mu_limit=mu95, FIRAS_y_limit=y95, COB_excess_room_nW=cob[0] + 2*cob[1])
 
+def u62(w0_thread, wa_thread):
+    """C189: the three DESI DR2 + CMB + SN dark-energy fits (2503.14738) as one lens - how far the field's dark energy sits from each (2-dof sigma)."""
+    from scipy.stats import chi2 as _c2, norm as _n
+    R_ = json.load(open(os.path.join(HERE, 'data_registry.json'))); out = {}; worst = 0.0
+    for tag, k in (('DESY5', 'DESI_w0wa_DESY5'), ('PantheonP', 'DESI_w0wa_PantheonP'), ('Union3', 'DESI_w0wa_Union3')):
+        (w0, wa), (s0, sa), src = R_[k][0], R_[k][1], R_[k][2]; rho = float(src.split('rho ')[1].split(',')[0].rstrip(')'))
+        v = np.array([w0_thread - w0, wa_thread - wa]); C = np.array([[s0*s0, rho*s0*sa], [rho*s0*sa, sa*sa]]); d2 = float(v @ np.linalg.solve(C, v))
+        sig = float(_n.isf(_c2.sf(d2, 2)/2)); out['desi_sigma_' + tag] = sig; worst = max(worst, sig)
+    out['light_desi_dark_energy'] = L['IN'] if worst <= 2 else (L['EDGE'] if worst <= 3 else L['OUT']); return out
+
 def u53(sin2w_pred, a23_split, hyperD7_dev=9.9):
     """C148 (PREREG_C148): weak mixing angle and alpha2/alpha3 meeting at the string scale for a del Pezzo quiver (singular point, equal couplings)."""
     _s2 = _REG['sin2w_MZ'][0] if 'sin2w_MZ' in _REG else 0.2312; dev = abs(sin2w_pred - _s2)/_s2   # C151: registry 'sin2w_MZ'; the alpha_2 anchor 'alpha2_inv_MZ' feeds a23_split via field.py
@@ -609,6 +619,7 @@ rows = [
  ('U59 dark radiation <-> ruler <-> drift <-> H0 (C184)', E('U59', ['w0_thread', 'wa_thread'], ['dNeff_coupled', 'H0_coupled', 'beta_coupled', 'sigma_coupled', 'light_coupled'], __import__('sound').u59), 'OPEN'),
  ('U60 the last reheating: volume modulus split + axion dark radiation (C186)', E('U60', ['m32', 'Vol', 'T_rh', 'knob_zGM', 'knob_zD'], ['m_taub', 'T_d_moduli', 'dN_axion', 'dark_split', 'z_needed', 'zD_ratio_needed', 'light_moduli_axionDR', 'light_moduli_split', 'light_moduli_last'], __import__('moduli_dr').u60), 'OPEN'),
  ('U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)', E('U61', ['m32', 'Vol', 'T_rh', 'knob_zGM', 'knob_B'], ['T_d_vs_mu_era', 'B_today_G', 'axion_energy_nW', 'FIRAS_mu_limit', 'FIRAS_y_limit', 'COB_excess_room_nW', 'light_FIRAS', 'light_IGMF'], u61), 'OPEN'),
+ ('U62 DESI DR2 dark energy, three SN sets (C189)', E('U62', ['w0_thread', 'wa_thread'], ['desi_sigma_DESY5', 'desi_sigma_PantheonP', 'desi_sigma_Union3', 'light_desi_dark_energy'], u62), 'OPEN'),
  ('U51 growth and G drift', E('U51', ['w0_thread', 'wa_thread'], ['chi2_growth', 'pull_G_drift', 'light_growth', 'light_G_drift'], __import__('interlace').u51), 'OPEN'),
  ('U52 gravity sector', E('U52', ['m32', 'Vol'], ['m_modulus_GeV', 'fifth_force_range_m', 'light_fifth_force', 'light_moduli_BBN', 'light_GW_speed'], u52), 'OPEN'),
  ('U54 direct searches and bounds', E('U54', ['mnu1_pred_eV', 'm32', 'Vol', 'seq_power', 'ps_restored'], ['m_bb_lo_eV', 'm_bb_hi_eV', 'soft_scale_GeV', 'light_0vbb', 'light_LHC_wino', 'light_nHz_GW'], u54), 'OPEN'),
@@ -660,7 +671,7 @@ for name, spec, status in rows:
 for k, (v, _) in DIALS.items(): B.set(**{k: v})
 B.set(H_INF=KC.H_INF, Ginf=decays.GINF)
 mem = M.WheelMemory(os.environ.get('LB_MEM', os.path.join(HERE, 'live_board.sqlite')))
-epochs = {'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
+epochs = {'U62': 6, 'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
           'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U45': 1, 'U46': 4, 'U47': 4, 'U48': 4, 'U49': 4, 'U50': 4, 'U51': 4, 'U52': 4, 'U53': 4, 'U18': 7, 'U19': 4, 'U20': 4}
 M.instrument(B, mem, epochs, verified={n for n, _, s in rows if s in ('DERIVED', 'CONDITIONAL')})
 

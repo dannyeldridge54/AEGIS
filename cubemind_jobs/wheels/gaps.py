@@ -40,7 +40,8 @@ def run(cand):
     _, d, der, src, where, F = FD.wire(cand, quiet=True)
     dials = dict(assumption=sorted(k for k, w in where.items() if w == 'assumption'), target=sorted(k for k, w in where.items() if w == 'target'), unwired=sorted(k for k, w in where.items() if w == 'UNWIRED'))
     code = ''.join(open(f).read() for f in glob.glob(os.path.join(HERE, '*.py')) if '_pre_' not in f)
-    unread = sorted(k for k in R if not re.search(r"['\"]" + re.escape(k) + r"['\"]", code))
+    import wheel as WH_; retired = set(WH_.CFG.get('retired_registry', []))
+    unread = sorted(k for k in R if k not in retired and not re.search(r"['\"]" + re.escape(k) + r"['\"]", code))
     stale = sorted((k, v[3]) for k, v in R.items() if isinstance(v, list) and len(v) > 3 and isinstance(v[3], str) and v[3][:4].isdigit() and v[3] < STALE)
     lights = {k: v['light'] for k, v in G.items()}
     gopen = [dict(id=g['id'], name=g['name'], not_in=[l for l in g.get('lights', []) if lights.get(l, 'missing') != 'IN']) for g in GP]

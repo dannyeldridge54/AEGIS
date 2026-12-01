@@ -1326,7 +1326,8 @@
    "U51",
    "U58",
    "U59",
-   "U61"
+   "U61",
+   "U62"
   ],
   "10 atoms/light": [
    "U46",
@@ -1619,7 +1620,8 @@
   "U58": 1e-13,
   "U59": 1e-13,
   "U60": 2000000.0,
-  "U61": 1e-13
+  "U61": 1e-13,
+  "U62": 1e-13
  },
  "epoch_rings": [
   [
@@ -1646,5 +1648,9 @@
    0.0,
    "R6 the sky today"
   ]
+ ],
+ "retired_registry": [
+  "alpha_s_lattice",
+  "m_tau_over_m_mu"
  ]
 }
