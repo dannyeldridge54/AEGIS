@@ -988,7 +988,7 @@
  "U62:desi_dark_energy": {
   "gate": "OPEN",
   "checks": {
-   "1 sourced": "registry: DESI_w0wa_PantheonP, DESI_w0wa_Union3, DESI_w0wa_DESY5",
+   "1 sourced": "registry: DESI_w0wa_PantheonP, DESI_w0wa_Union3, DESI_w0wa_DESDovekie",
    "2 locked": "C189 (fit-data lens, DESI DR2 2503.14738)",
    "3 controlled": "algebra (no engine; checked by inspection)",
    "4 derived": "all inputs derived or data-pinned",
@@ -1003,6 +1003,21 @@
    "it is OUT: the physics gap behind it"
   ],
   "light": "OUT"
+ },
+ "U69:indirect_detection": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, omega_c, pann_planck",
+   "2 locked": "C288",
+   "3 controlled": "controls.c_indirect",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
  },
  "U72:lyman_alpha": {
   "gate": "OPEN",

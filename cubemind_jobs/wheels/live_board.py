@@ -242,6 +242,12 @@ def _lya_kD(T_GeV):   # C284: 1/comoving horizon (radiation era) at visible temp
 def u72(dD_a, dD_e, dD_p, xi_D):   # C284 Lyman-alpha reach of the dark acoustic scale (decoupling at dark recombination, the latest possible)
     al = dD_a/137.036; me, mp = dD_e*0.000511, dD_p*0.93827; mu = me*mp/(me + mp); Trec = al*al*mu/2/52/max(xi_D, 1e-30); k = _lya_kD(Trec)
     return dict(dark_rec_T_GeV=Trec, dao_kD_Mpc=k, light_lyman_alpha=L['IN'] if k > 1e3 else (L['EDGE'] if k >= 10 else L['OUT']))
+def _u69_pann(m, dY):   # C288: p_ann [cm^3 s^-1 GeV^-1] for the dark baryon of mass m [GeV] and dark asymmetry dY (f_eff = 1, unitarity-scale s-wave)
+    sv = 4*math.pi/m**2; lam = 1.32*m*2.435e18*math.sqrt(100.0); ex = 2*lam*sv*dY/20.0; r = min(1.0, math.exp(-ex)) if ex < 745 else 0.0
+    return r*sv*0.3894e-27*2.998e10/m, ex, r
+def u69(dD_p):   # C288 indirect detection of the asymmetric dark baryons (CMB energy injection, Planck p_ann)
+    R = __import__('regcache').load(); m = dD_p*0.93827; dY = (R['omega_c'][0]/R['omega_b'][0])*(0.93827/m)*8.7e-11; p, ex, r = _u69_pann(m, dY); lim = R['pann_planck'][0]
+    return dict(pann=p, pann_exponent=ex, r_sym=r, margin_indirect_detection=math.log(max(p, 1e-300)/lim), light_indirect_detection=L['IN'] if p < 0.1*lim else (L['EDGE'] if p < 10*lim else L['OUT']))
 def u11(T_rh):
     x = [math.log(a) for a, _ in pts11]; y = [math.log(b) for _, b in pts11]
     return dict(Br_min=math.exp(float(np.interp(math.log(T_rh), x, y))) if x[0] <= math.log(T_rh) <= x[-1] else float('nan'))
@@ -718,6 +724,7 @@ rows = [
  ('U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)', E('U61', ['m32', 'Vol', 'T_rh', 'knob_zGM', 'knob_B'], ['T_d_vs_mu_era', 'B_today_G', 'axion_energy_nW', 'FIRAS_mu_limit', 'FIRAS_y_limit', 'COB_excess_room_nW', 'light_FIRAS', 'light_IGMF'], u61), 'OPEN'),
  ('U62 DESI DR2 dark energy, three SN sets (C189)', E('U62', ['w0_thread', 'wa_thread'], ['desi_sigma_DESY5', 'desi_sigma_PantheonP', 'desi_sigma_Union3', 'light_desi_dark_energy'], u62), 'OPEN'),
  ('U65 blow-up inflation reference lens (C224, not counted)', E('U65', ['m32', 'Vol', 'gs_m', 'chi'], ['blowup_As_ratio', 'blowup_ns', 'blowup_r', 'light_blowup_cobe', 'light_blowup_ns'], __import__('blowup').u65), 'OPEN'),
+ ('U69 dark-baryon indirect detection (C288)', E('U69', ['dD_p'], ['pann', 'pann_exponent', 'r_sym', 'margin_indirect_detection', 'light_indirect_detection'], u69), 'OPEN'),
  ('U72 Lyman-alpha reach of the dark acoustic scale (C284)', E('U72', ['dD_a', 'dD_e', 'dD_p', 'xi_D'], ['dark_rec_T_GeV', 'dao_kD_Mpc', 'light_lyman_alpha'], u72), 'OPEN'),
  ('U68 dark-ion direct detection (C283)', E('U68', ['eps_D', 'dD_p', 'dD_e'], ['dd_sigma_n', 'dd_limit', 'dd_ratio', 'dd_eps_max', 'light_direct_detection'], u68), 'OPEN'),
  ('U67 FCNC b to s gamma (C282)', E('U67', ['M_S'], ['bsg_pred', 'bsg_pull', 'Bsmumu_pred', 'Bsmumu_pull', 'light_bsgamma', 'light_Bsmumu'], u67), 'OPEN'),
@@ -779,7 +786,7 @@ for name, spec, status in rows:
 for k, (v, _) in DIALS.items(): B.set(**{k: v})
 B.set(H_INF=KC.H_INF, Ginf=decays.GINF)
 mem = M.WheelMemory(os.environ.get('LB_MEM', os.path.join(HERE, 'live_board.sqlite')))
-epochs = {'U72': 13, 'U68': 13, 'U67': 4, 'U75': 4, 'U66': 4, 'U70': 6, 'U73': 6, 'U74': 6, 'U65': 1, 'U64': 2, 'U63': 6, 'U62': 6, 'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
+epochs = {'U69': 13, 'U72': 13, 'U68': 13, 'U67': 4, 'U75': 4, 'U66': 4, 'U70': 6, 'U73': 6, 'U74': 6, 'U65': 1, 'U64': 2, 'U63': 6, 'U62': 6, 'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
           'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U45': 1, 'U46': 4, 'U47': 4, 'U48': 4, 'U49': 4, 'U50': 4, 'U51': 4, 'U52': 4, 'U53': 4, 'U18': 7, 'U19': 4, 'U20': 4}
 M.instrument(B, mem, epochs, verified={n for n, _, s in rows if s in ('DERIVED', 'CONDITIONAL')})
 

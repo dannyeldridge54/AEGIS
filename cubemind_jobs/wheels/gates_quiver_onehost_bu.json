@@ -1008,6 +1008,21 @@
   ],
   "light": "OUT"
  },
+ "U69:indirect_detection": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: omega_b, omega_c, pann_planck",
+   "2 locked": "C288",
+   "3 controlled": "controls.c_indirect",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
  "U72:lyman_alpha": {
   "gate": "OPEN",
   "checks": {

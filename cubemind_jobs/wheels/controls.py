@@ -194,9 +194,14 @@ def c_adcut():   # C267: the AD lift cutoff M_P/V^(1/3) (1207.2771) equals M_X s
     import scales as _S; MP = _S.MP; ok = all(abs((MP/V**(1/3))/(_S.MX(V, g)*math.sqrt(4*math.pi)*g**-0.25) - 1) < 1e-12 for V in (1e3, 4.2e4, 1e6) for g in (0.05, 0.121, 0.3))
     src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'field.py')).read(); wired = "_Mcut = (MP/Vol**(1/3)) if (master.get('AD_cut_winding') == 2" in src
     return dict(PASS=ok and wired, identity=ok, branch_in_field=wired)
+def c_indirect():   # C288: (1) fully symmetric (dY = 0) p_ann = <sigma v>/m = 1.467e-16/m^3 at m = 10 GeV; (2) the residual fraction at exponent 65 is exp(-65)
+    ns = {}; exec(_cut('_u69_pann'), {'math': math}, ns); f = ns['_u69_pann']
+    p, ex, r = f(10.0, 0.0); a = abs(p/(4*math.pi*0.3894e-27*2.998e10/1e3) - 1) < 1e-12 and abs(p/(1.467e-16/1e3) - 1) < 1e-3
+    m = 5000.0; dY = 65*20.0/(2*1.32*m*2.435e18*10.0*4*math.pi/m**2); p2, ex2, r2 = f(m, dY); b = abs(ex2 - 65) < 1e-9 and abs(r2/math.exp(-65) - 1) < 1e-9
+    return dict(PASS=a and b, pann_symmetric_10GeV=p, r_at_65=r2)
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage, c_coverage2, c_dd, c_lya, c_coverage3, c_scales, c_loopinfl, c_adcut):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage, c_coverage2, c_dd, c_lya, c_coverage3, c_scales, c_loopinfl, c_adcut, c_indirect):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

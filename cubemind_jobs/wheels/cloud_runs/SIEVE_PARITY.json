@@ -5,13 +5,13 @@
   "light_diffs": [],
   "sign_mismatch": [],
   "kinds": {
-   "bound": 86,
+   "bound": 87,
    "condition": 42,
    "discrete": 21,
    "pull": 38
   },
-  "seconds_first": 0.146,
-  "seconds_repeat": 0.0135,
+  "seconds_first": 1.021,
+  "seconds_repeat": 0.0158,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -39,18 +39,18 @@
   "crash": []
  },
  "quiver_onehost": {
-  "score_old": 60,
-  "score_new": 60,
+  "score_old": 56,
+  "score_new": 56,
   "light_diffs": [],
   "sign_mismatch": [],
   "kinds": {
-   "bound": 85,
+   "bound": 86,
    "condition": 42,
    "discrete": 21,
    "pull": 38
   },
-  "seconds_first": 0.026,
-  "seconds_repeat": 0.0102,
+  "seconds_first": 0.033,
+  "seconds_repeat": 0.0113,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -83,13 +83,13 @@
   "light_diffs": [],
   "sign_mismatch": [],
   "kinds": {
-   "bound": 87,
+   "bound": 88,
    "condition": 42,
    "discrete": 20,
    "pull": 38
   },
-  "seconds_first": 0.024,
-  "seconds_repeat": 0.0081,
+  "seconds_first": 0.03,
+  "seconds_repeat": 0.0108,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -121,13 +121,13 @@
   "light_diffs": [],
   "sign_mismatch": [],
   "kinds": {
-   "bound": 81,
+   "bound": 82,
    "condition": 42,
    "discrete": 21,
    "pull": 38
   },
-  "seconds_first": 0.015,
-  "seconds_repeat": 0.0097,
+  "seconds_first": 0.027,
+  "seconds_repeat": 0.009,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
