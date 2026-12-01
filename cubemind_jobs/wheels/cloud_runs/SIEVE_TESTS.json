@@ -23,7 +23,7 @@
  },
  "T2": {
   "PASS": true,
-  "seconds": 0.7,
+  "seconds": 0.5,
   "info": {
    "u72": 0.00082445528985408,
    "mw": -0.5634287786987168
@@ -31,7 +31,7 @@
  },
  "T3": {
   "PASS": true,
-  "seconds": 2.2,
+  "seconds": 2.4,
   "info": {
    "unplaced": [],
    "nodes": 739,
@@ -41,7 +41,7 @@
  },
  "T4": {
   "PASS": true,
-  "seconds": 0.5,
+  "seconds": 0.6,
   "info": {
    "rings": [
     "R1",
@@ -68,7 +68,7 @@
  },
  "T6": {
   "PASS": true,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "info": {
    "PASS": true,
    "kepler_k": 1.0000397,
@@ -79,7 +79,7 @@
  },
  "T7": {
   "PASS": true,
-  "seconds": 2.7,
+  "seconds": 2.3,
   "info": {
    "examine": true,
    "fit": true,
@@ -95,16 +95,16 @@
  },
  "T8": {
   "PASS": true,
-  "seconds": 0.7,
+  "seconds": 0.8,
   "info": {
    "recovered": 1.0,
    "rerun_improved": 0,
-   "seconds": 0.33
+   "seconds": 0.51
   }
  },
  "T10": {
   "PASS": true,
-  "seconds": 9.7,
+  "seconds": 8.6,
   "info": {
    "seq_markov": true,
    "seq_odd_fib": true,
@@ -175,7 +175,7 @@
  },
  "T14": {
   "PASS": true,
-  "seconds": 0.3,
+  "seconds": 0.2,
   "info": {
    "single": [
     -0.9111,
@@ -217,7 +217,7 @@
  },
  "T18": {
   "PASS": true,
-  "seconds": 2.4,
+  "seconds": 2.1,
   "info": {
    "slow": {
     "monodromy_integer": true,
@@ -240,7 +240,14 @@
    "run": 1.6234561556125903e-13
   }
  },
- "summary": "18/18 PASS",
+ "T20": {
+  "PASS": true,
+  "seconds": 0.0,
+  "info": {
+   "hid": 0.0013059194340888066
+  }
+ },
+ "summary": "19/19 PASS",
  "T9": {
   "PASS": true,
   "seconds": 139.2,

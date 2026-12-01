@@ -23,7 +23,7 @@
    "knob_unit": false,
    "code_hash": "89a85d447a",
    "equation": null,
-   "seconds": 0.04966
+   "seconds": 0.05069
   },
   "U3": {
    "title": "U3 tilt",
@@ -47,7 +47,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 9e-05
+   "seconds": 8e-05
   },
   "U30": {
    "title": "U30 fold library",
@@ -80,7 +80,7 @@
    "knob_unit": false,
    "code_hash": "56f1907256",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 1e-05
   },
   "U31": {
    "title": "U31 candidate fold",
@@ -176,7 +176,7 @@
    "knob_unit": false,
    "code_hash": "0822fa6cdf",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 4e-05
   },
   "U33": {
    "title": "U33 dark ladder",
@@ -351,7 +351,7 @@
    "knob_unit": false,
    "code_hash": "9e05a6d251",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 3e-05
   },
   "U37": {
    "title": "U37 fold fibre inflation",
@@ -401,7 +401,7 @@
    "knob_unit": false,
    "code_hash": "dff64a0efd",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 1e-05
   },
   "U38": {
    "title": "U38 soft masses and zero crossing",
@@ -446,7 +446,7 @@
    "knob_unit": false,
    "code_hash": "bfda269eea",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 2e-05
   },
   "U39": {
    "title": "U39 SUSY vs inflation scale",
@@ -493,7 +493,7 @@
    "knob_unit": false,
    "code_hash": "9ffbb03d07",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 3e-05
   },
   "U40": {
    "title": "U40 quiver extras",
@@ -542,7 +542,7 @@
    "knob_unit": false,
    "code_hash": "cffb4be1ee",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U43": {
    "title": "U43 particle containers",
@@ -604,7 +604,7 @@
    "knob_unit": false,
    "code_hash": "ec33819ecb",
    "equation": null,
-   "seconds": 0.00011
+   "seconds": 9e-05
   },
   "U44": {
    "title": "U44 unfolding rails",
@@ -675,7 +675,7 @@
    "knob_unit": false,
    "code_hash": "ec33819ecb",
    "equation": null,
-   "seconds": 9e-05
+   "seconds": 8e-05
   },
   "U45": {
    "title": "U45 LVS closure",
@@ -959,7 +959,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.00081
+   "seconds": 0.00071
   },
   "U59": {
    "title": "U59 dark radiation <-> ruler <-> drift <-> H0 (C184)",
@@ -991,7 +991,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.00049
+   "seconds": 0.00047
   },
   "U60": {
    "title": "U60 the last reheating: volume modulus split + axion dark radiation (C186)",
@@ -1041,7 +1041,7 @@
    "knob_unit": false,
    "code_hash": "3c1bc27892",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 4e-05
   },
   "U61": {
    "title": "U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)",
@@ -1116,7 +1116,7 @@
    "knob_unit": false,
    "code_hash": "6e7dcc5ea7",
    "equation": null,
-   "seconds": 0.00059
+   "seconds": 0.00065
   },
   "U65": {
    "title": "U65 blow-up inflation reference lens (C224, not counted)",
@@ -1312,7 +1312,7 @@
    "knob_unit": false,
    "code_hash": "271d0ceaf9",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U77": {
    "title": "U77 gravitational-wave background vs NANOGrav and LVK (C314)",
@@ -1348,7 +1348,7 @@
    "knob_unit": false,
    "code_hash": "53bdc554da",
    "equation": null,
-   "seconds": 0.00023
+   "seconds": 0.00017
   },
   "U76": {
    "title": "U76 CMB spectra vs Planck (C294)",
@@ -1385,7 +1385,7 @@
    "knob_unit": false,
    "code_hash": "fc6207303d",
    "equation": null,
-   "seconds": 0.00017
+   "seconds": 0.00015
   },
   "U66": {
    "title": "U66 electroweak precision S,T (C279)",
@@ -1546,7 +1546,7 @@
    "knob_unit": false,
    "code_hash": "bafc9ca02a",
    "equation": null,
-   "seconds": 0.00019
+   "seconds": 0.00018
   },
   "U63": {
    "title": "U63 rolling dark energy through clocks, EP and birefringence (C194)",
@@ -1619,7 +1619,7 @@
    "knob_unit": false,
    "code_hash": "c3147941c1",
    "equation": null,
-   "seconds": 0.00034
+   "seconds": 0.00035
   },
   "U52": {
    "title": "U52 gravity sector",
@@ -1655,7 +1655,7 @@
    "knob_unit": false,
    "code_hash": "b946831def",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 0.0
   },
   "U54": {
    "title": "U54 direct searches and bounds",
@@ -1940,7 +1940,7 @@
    "knob_unit": false,
    "code_hash": "3813083b5f",
    "equation": null,
-   "seconds": 0.00013
+   "seconds": 0.00015
   },
   "U41": {
    "title": "U41 quiver flavour, axion DM, leptogenesis",
@@ -2018,7 +2018,7 @@
    "knob_unit": false,
    "code_hash": "aae1a22ab6",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 1e-05
   },
   "U28": {
    "title": "U28 PS scalar/quantum axes",
@@ -2155,7 +2155,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 0.00048
+   "seconds": 0.00047
   },
   "U5": {
    "title": "U5 volume mode",
@@ -2419,7 +2419,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 3e-05
   },
   "U10": {
    "title": "U10 \u0394N_eff (modulus)",
@@ -2454,7 +2454,7 @@
    "knob_unit": false,
    "code_hash": "aec64a9db7",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 1e-05
   },
   "U11": {
    "title": "U11 baryogenesis",
@@ -2537,7 +2537,7 @@
    "knob_unit": false,
    "code_hash": "2b67c46c79",
    "equation": null,
-   "seconds": 0.00025
+   "seconds": 0.00023
   },
   "U13": {
    "title": "U13 Higgs vs stability",
@@ -2988,7 +2988,7 @@
    "knob_unit": false,
    "code_hash": "ec82beae7e",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U17": {
    "title": "U17 dark matter",
@@ -3111,7 +3111,7 @@
    "knob_unit": false,
    "code_hash": "44862e59c8",
    "equation": null,
-   "seconds": 7e-05
+   "seconds": 0.00012
   }
  },
  "dials": {
@@ -4154,6 +4154,15 @@
    "default": 2.0,
    "why": "C114: Yukawa structure on the fermion wheel (1 quiver LO, 2 + LS cubic, 3 + q-deformation)",
    "value": 5.0,
+   "role": "master",
+   "box": null,
+   "in_master": true,
+   "knob": false
+  },
+  "hid_balance": {
+   "default": 0.0,
+   "why": "C331: hidden condensate at the soft/string balance point (1 = on)",
+   "value": 0.0,
    "role": "master",
    "box": null,
    "in_master": true,
@@ -8122,7 +8131,25 @@
    ],
    "sha": true,
    "deviations": false,
-   "result": false,
+   "result": true,
+   "units": []
+  },
+  "C329": {
+   "files": [
+    "PREREG_C329_ONE_LADDER.md"
+   ],
+   "sha": true,
+   "deviations": false,
+   "result": true,
+   "units": []
+  },
+  "C331": {
+   "files": [
+    "PREREG_C331_BALANCE_POINTS.md"
+   ],
+   "sha": true,
+   "deviations": false,
+   "result": true,
    "units": []
   },
   "C3": {
@@ -9173,6 +9200,7 @@
     "dark_seed_3vol": 0.0,
     "flavour_vev": 0.0,
     "dark_photon_plasma": 0.0,
+    "hid_balance": 0.0,
     "nH_quiver": 0.0,
     "sfermion_channel": 0.0,
     "AD_flat_n": 8.0
@@ -9270,6 +9298,7 @@
     "dark_seed_3vol": 0.0,
     "flavour_vev": 0.0,
     "dark_photon_plasma": 0.0,
+    "hid_balance": 0.0,
     "nH_quiver": 0.0,
     "sfermion_channel": 0.0,
     "AD_flat_n": 6.0
@@ -9331,6 +9360,7 @@
     "dark_seed_3vol": 0.0,
     "flavour_vev": 0.0,
     "dark_photon_plasma": 0.0,
+    "hid_balance": 0.0,
     "nH_quiver": 0.0,
     "sfermion_channel": 0.0,
     "AD_flat_n": 6.0
@@ -9394,6 +9424,7 @@
     "dark_seed_3vol": 0.0,
     "flavour_vev": 0.0,
     "dark_photon_plasma": 0.0,
+    "hid_balance": 0.0,
     "nH_quiver": 0.0,
     "sfermion_channel": 0.0,
     "AD_flat_n": 6.0,
@@ -9437,7 +9468,7 @@
    "doc": "Wheel Engine v1 \u2014 equations as tokens on spinning wheels (AEGIS / Potter's Wheel side tool)."
   },
   "field": {
-   "lines": 347,
+   "lines": 349,
    "doc": ""
   },
   "lungs": {
@@ -9613,7 +9644,7 @@
    "engine_tool": false
   },
   "../../wheels/field.py": {
-   "lines": 347,
+   "lines": 349,
    "imports": [
     "tools/seed/mh.py",
     "tools/serapis_calc/nstar.py",
@@ -9952,7 +9983,7 @@
    "engine_tool": false
   },
   "../../wheels/sieve/rails.py": {
-   "lines": 40,
+   "lines": 41,
    "imports": [
     "../../wheels/wheel.py"
    ],
@@ -12288,7 +12319,7 @@
   }
  },
  "score_fitted": 12,
- "fitted_state_size": 52,
+ "fitted_state_size": 53,
  "sectors": {
   "S0": {
    "name": "host geometry and construction (CY host, quiver, branes, tadpoles, O-planes)",
