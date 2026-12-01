@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 13:42",
+ "t": "2026-12-01 13:50",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -506,6 +506,15 @@
    "note": "",
    "prepared": []
   },
+  "nH_quiver is chosen, not derived": {
+   "source": "B chosen",
+   "kind": "derivation",
+   "closes": "derive from the host / dynamics",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "nu1_cubic_Ms is chosen, not derived": {
    "source": "B chosen",
    "kind": "derivation",
@@ -516,6 +525,15 @@
    "prepared": []
   },
   "p is chosen, not derived": {
+   "source": "B chosen",
+   "kind": "derivation",
+   "closes": "derive from the host / dynamics",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "sfermion_channel is chosen, not derived": {
    "source": "B chosen",
    "kind": "derivation",
    "closes": "derive from the host / dynamics",

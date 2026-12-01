@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 13:42",
- "code_sig": "b35ebf8a8adb5c88",
+ "generated": "2026-12-01 13:50",
+ "code_sig": "94fafc529dc41a0a",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -18,6 +18,8 @@
      "fermion_model": 5.0,
      "AD_flat_n": 6.0,
      "nu1_cubic_Ms": 1.0,
+     "nH_quiver": 0.0,
+     "sfermion_channel": 0.0,
      "dark_seed_3vol": 0.0,
      "lepton_circulant": 0.0,
      "ckm12_gst": 0.0
@@ -467,7 +469,7 @@
      "role": "knob"
     },
     "knob_zD": {
-     "kind": "dead",
+     "kind": "theory_nuisance",
      "value": 0.009025688252390987,
      "box": [
       0.001,
@@ -518,6 +520,14 @@
      "solid": false,
      "role": "constant"
     },
+    "nH_quiver": {
+     "kind": "chord",
+     "value": 1.0,
+     "box": null,
+     "frozen": true,
+     "solid": false,
+     "role": "master"
+    },
     "p": {
      "kind": "chord",
      "value": 0.735,
@@ -526,6 +536,14 @@
       2.0
      ],
      "frozen": false,
+     "solid": false,
+     "role": "master"
+    },
+    "sfermion_channel": {
+     "kind": "chord",
+     "value": 1.0,
+     "box": null,
+     "frozen": true,
      "solid": false,
      "role": "master"
     },
@@ -925,8 +943,8 @@
      "kind": "condition",
      "unit": "U36",
      "state": "IN",
-     "residual": 2.858873773510871e-08,
-     "margin": -1.737025296786581,
+     "residual": 1.4866006092161978e-09,
+     "margin": -2.0326773793089083,
      "pull": null,
      "scored": false,
      "na": false,
@@ -1568,9 +1586,9 @@
      "kind": "pull",
      "unit": "U48",
      "state": "IN",
-     "residual": 1.4072054363468793,
-     "margin": -0.3515414028893576,
-     "pull": 1.4072054363468793,
+     "residual": 1.0768829663999644,
+     "margin": -0.6190764545856011,
+     "pull": 1.0768829663999644,
      "scored": false,
      "na": false,
      "sector": "S11",
@@ -1707,9 +1725,9 @@
      "kind": "pull",
      "unit": "U60",
      "state": "IN",
-     "residual": 1.2668625792040216,
-     "margin": -0.45660374666289616,
-     "pull": 1.2668625792040216,
+     "residual": 0.9365401092571064,
+     "margin": -0.7587101096833386,
+     "pull": 0.9365401092571064,
      "scored": true,
      "na": false,
      "sector": "S5",
@@ -1723,8 +1741,8 @@
      "kind": "bound",
      "unit": "U60",
      "state": "IN",
-     "residual": 7.06087545096099e-20,
-     "margin": -4.4097132814510775,
+     "residual": 7.046722658878338e-20,
+     "margin": -4.409913922222389,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1739,8 +1757,8 @@
      "kind": "bound",
      "unit": "U60",
      "state": "IN",
-     "residual": 0.0003694917978191875,
-     "margin": -0.7903197264288601,
+     "residual": 0.08283044632210079,
+     "margin": -0.24492584990385366,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1755,8 +1773,8 @@
      "kind": "bound",
      "unit": "U61",
      "state": "IN",
-     "residual": 4.000906377815003e-139,
-     "margin": -31.867280699626736,
+     "residual": 1.679124123988032e-141,
+     "margin": -32.4146225809467,
      "pull": null,
      "scored": true,
      "na": false,
@@ -1903,8 +1921,8 @@
      "kind": "bound",
      "unit": "U64",
      "state": "IN",
-     "residual": 2.1030841863908877e-124,
-     "margin": -28.477714660377274,
+     "residual": 1.9097584765281606e-124,
+     "margin": -28.487357474927837,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2896,9 +2914,9 @@
      "kind": "pull",
      "unit": "U24",
      "state": "IN",
-     "residual": 0.7727431946722094,
-     "margin": -0.9509556852044044,
-     "pull": 0.7727431946722094,
+     "residual": 0.7718702213979106,
+     "margin": -0.9520860306463964,
+     "pull": 0.7718702213979106,
      "scored": false,
      "na": false,
      "sector": "S5",
@@ -3054,9 +3072,9 @@
      "kind": "pull",
      "unit": "U19",
      "state": "IN",
-     "residual": 1.0619646640133975,
-     "margin": -0.6330265313508232,
-     "pull": 1.0619646640133975,
+     "residual": 1.0613320744003836,
+     "margin": -0.633622387427165,
+     "pull": 1.0613320744003836,
      "scored": false,
      "na": false,
      "sector": "S6",
@@ -3067,9 +3085,9 @@
      "kind": "pull",
      "unit": "U19",
      "state": "IN",
-     "residual": -0.9357957241713202,
-     "margin": -0.7595052502897573,
-     "pull": -0.9357957241713202,
+     "residual": -0.9360667746719982,
+     "margin": -0.7592156451475636,
+     "pull": -0.9360667746719982,
      "scored": false,
      "na": false,
      "sector": "S6",
@@ -3129,11 +3147,11 @@
      "held_by": []
     },
     "U76:cmb_spectra": {
-     "kind": "bound",
+     "kind": "discrete",
      "unit": "U76",
-     "state": "IN",
-     "residual": 0.09878698652596807,
-     "margin": -0.22649893184980796,
+     "state": "EDGE",
+     "residual": 2.5,
+     "margin": null,
      "pull": null,
      "scored": true,
      "na": false,
@@ -3410,29 +3428,49 @@
      "weight": 1.2974561921606436e-06
     },
     {
+     "dial": "W0",
+     "light": "U60:moduli_axionDR",
+     "weight": 0.00024756841338069414
+    },
+    {
+     "dial": "g_s",
+     "light": "U60:moduli_axionDR",
+     "weight": -0.0015060019389889754
+    },
+    {
      "dial": "knob_zGM",
      "light": "U60:moduli_axionDR",
-     "weight": -3.4745645470124455
+     "weight": -1.1577235046126277
+    },
+    {
+     "dial": "p",
+     "light": "U60:moduli_axionDR",
+     "weight": 0.002100057832410405
     },
     {
      "dial": "W0",
      "light": "U60:moduli_last",
-     "weight": -0.02219637376733232
+     "weight": -4.776179003193697
     },
     {
      "dial": "g_s",
      "light": "U60:moduli_last",
-     "weight": 0.5121629617474163
+     "weight": 104.7590312608329
     },
     {
      "dial": "knob_zD",
      "light": "U60:moduli_last",
-     "weight": 2.0538214355126147e-06
+     "weight": 0.00044541414687126985
     },
     {
      "dial": "knob_zGM",
      "light": "U60:moduli_last",
-     "weight": 0.012801327680527613
+     "weight": 2.7761151497367234
+    },
+    {
+     "dial": "p",
+     "light": "U60:moduli_last",
+     "weight": -0.005034594836215984
     },
     {
      "dial": "knob_w0",
@@ -3534,6 +3572,26 @@
      "kind": "master",
      "active": 1.0
     },
+    "nH_quiver": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "Higgs pairs in the modulus decay from the quiver",
+     "src": "C318",
+     "kind": "master",
+     "active": 0.0
+    },
+    "sfermion_channel": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "modulus decay into squarks and sleptons",
+     "src": "C318",
+     "kind": "master",
+     "active": 0.0
+    },
     "dark_seed_3vol": {
      "options": [
       0.0,
@@ -3596,102 +3654,84 @@
      "src": "C287"
     }
    },
-   "score": 12,
+   "score": 16,
    "fisher": {
     "eig": [
-     -5.791184711613247e-10,
-     -3.80285255059655e-10,
-     -3.7222113512030693e-10,
-     -3.5701986338583463e-10,
-     -2.0917639106026855e-11,
-     -3.64907901670975e-12,
-     -3.5497358631931033e-12,
-     -5.115907697472721e-13,
-     -9.29459246516742e-14,
+     -9.598209187115149e-10,
+     -6.241693483036671e-10,
+     -2.412500797773562e-10,
+     -1.0556461554276128e-10,
+     -1.2799937900080598e-11,
+     -1.8469708191364007e-13,
      0.0,
      6.22354273093773e-24,
+     1.4210854715202004e-14,
+     1.847736829329485e-13,
      2.9942623897553564e-12,
-     5.039832181489906e-12,
-     3.363889858133812e-11,
-     3.2018920362415114e-10,
-     6.647807019749908e-10,
-     8.177319808400299e-10,
-     8.374065719245682e-10,
-     9.181587879579237e-10,
-     1.5561183231828145e-08,
-     0.0006407782349794497,
-     0.005568713018181685,
-     0.014209907339995682,
-     0.02931294061521755,
-     0.10763145881087947,
-     0.13131270870631842,
-     1.436242119607241,
-     12.072762599414872,
-     78.21524535605835,
-     98.87172028207847,
-     206.67724598344535,
-     3002.4394820793573,
-     5242409.68197878,
-     9656990.906932905
+     4.689482063267303e-12,
+     1.2449884996722081e-11,
+     6.320058274065135e-11,
+     1.7106513924606468e-10,
+     2.478496767396187e-10,
+     3.8620062965456895e-10,
+     9.097621228402458e-10,
+     1.251835747355509e-09,
+     1.593452099161926e-08,
+     0.0011152564340156132,
+     0.005568713018003184,
+     0.014209907481869646,
+     0.029312941470332757,
+     0.13131270870684697,
+     0.5580786222991256,
+     1.3529140150116248,
+     5.098656114274304,
+     98.87172028242577,
+     206.67724570789872,
+     1854.5045483897245,
+     3002.439482079355,
+     5242839.372613734,
+     9665785.5116298
     ],
     "stiff": [
      {
-      "lam": 1.436242119607241,
-      "sigma": 0.8344228158154612,
-      "dials": [
-       [
-        "W0",
-        0.812
-       ],
-       [
-        "knob_MN2",
-        0.548
-       ],
-       [
-        "knob_MN3",
-        0.151
-       ]
-      ]
-     },
-     {
-      "lam": 12.072762599414872,
-      "sigma": 0.2878038966457983,
+      "lam": 1.3529140150116248,
+      "sigma": 0.8597355836304343,
       "dials": [
        [
         "knob_zGM",
-        1.0
+        0.929
        ],
        [
         "W0",
-        0.0
+        0.287
        ],
        [
-        "knob_MN3",
-        0.0
+        "knob_MN2",
+        0.22
        ]
       ]
      },
      {
-      "lam": 78.21524535605835,
-      "sigma": 0.1130717969293537,
+      "lam": 5.098656114274304,
+      "sigma": 0.44286579573413853,
       "dials": [
        [
-        "knob_MN3",
-        0.889
-       ],
-       [
-        "g_s",
-        0.381
-       ],
-       [
         "W0",
-        0.235
+        0.946
+       ],
+       [
+        "knob_zGM",
+        0.295
+       ],
+       [
+        "p",
+        0.126
        ]
       ]
      },
      {
-      "lam": 98.87172028207847,
-      "sigma": 0.10056895899824916,
+      "lam": 98.87172028242577,
+      "sigma": 0.10056895899807253,
       "dials": [
        [
         "knob_Li7",
@@ -3708,26 +3748,44 @@
       ]
      },
      {
-      "lam": 206.67724598344535,
-      "sigma": 0.06955905401438833,
+      "lam": 206.67724570789872,
+      "sigma": 0.06955905406075716,
       "dials": [
        [
         "knob_S8",
         1.0
        ],
        [
-        "knob_MN3",
+        "p",
         0.0
        ],
        [
-        "g_s",
+        "knob_MN3",
         0.0
        ]
       ]
      },
      {
-      "lam": 3002.4394820793573,
-      "sigma": 0.01824999999999949,
+      "lam": 1854.5045483897245,
+      "sigma": 0.023221274300673292,
+      "dials": [
+       [
+        "knob_MN3",
+        0.91
+       ],
+       [
+        "g_s",
+        0.4
+       ],
+       [
+        "knob_q_down",
+        0.069
+       ]
+      ]
+     },
+     {
+      "lam": 3002.439482079355,
+      "sigma": 0.018249999999999496,
       "dials": [
        [
         "knob_OmegaL",
@@ -3738,14 +3796,14 @@
         0.0
        ],
        [
-        "knob_q_down",
+        "knob_B",
         0.0
        ]
       ]
      },
      {
-      "lam": 5242409.68197878,
-      "sigma": 0.0004367516169245425,
+      "lam": 5242839.372613734,
+      "sigma": 0.0004367337189963761,
       "dials": [
        [
         "knob_q_down",
@@ -3757,13 +3815,13 @@
        ],
        [
         "g_s",
-        0.199
+        0.198
        ]
       ]
      },
      {
-      "lam": 9656990.906932905,
-      "sigma": 0.0003217948495464718,
+      "lam": 9665785.5116298,
+      "sigma": 0.00032164842055055874,
       "dials": [
        [
         "g_s",
@@ -3782,8 +3840,8 @@
     ],
     "solid": [
      {
-      "lam": 3002.4394820793573,
-      "sigma": 0.01824999999999949,
+      "lam": 3002.439482079355,
+      "sigma": 0.018249999999999496,
       "dials": [
        [
         "knob_OmegaL",
@@ -3794,14 +3852,14 @@
         0.0
        ],
        [
-        "knob_q_down",
+        "knob_B",
         0.0
        ]
       ]
      },
      {
-      "lam": 5242409.68197878,
-      "sigma": 0.0004367516169245425,
+      "lam": 5242839.372613734,
+      "sigma": 0.0004367337189963761,
       "dials": [
        [
         "knob_q_down",
@@ -3813,13 +3871,13 @@
        ],
        [
         "g_s",
-        0.199
+        0.198
        ]
       ]
      },
      {
-      "lam": 9656990.906932905,
-      "sigma": 0.0003217948495464718,
+      "lam": 9665785.5116298,
+      "sigma": 0.00032164842055055874,
       "dials": [
        [
         "g_s",
@@ -3837,8 +3895,8 @@
      }
     ],
     "n_eff": 8,
-    "chi2_dof": 1.4025634701162994,
-    "p_value": 0.08704999059829577,
+    "chi2_dof": 1.3734501333826932,
+    "p_value": 0.10091376090086035,
     "edge_expected": 1.4123999999999999,
     "dead": [
      "knob_B",
@@ -3854,7 +3912,6 @@
      "knob_pmns13",
      "knob_pmns23",
      "knob_tauY",
-     "knob_zD",
      "lamHD",
      "mp_scale",
      "theta2_D",
@@ -3876,29 +3933,29 @@
      "mp_scale"
     ],
     "centre_only_sigma": {
-     "W0": 4.151616012191189,
-     "g_s": 0.27588905936275476,
+     "W0": 3.9558742769565307,
+     "g_s": 0.18141092582020754,
      "lamHD": Infinity,
      "mp_scale": Infinity,
-     "p": 40.09990224158847,
+     "p": 29.902721801458107,
      "theta2_D": Infinity,
      "thread_amp": Infinity
     },
-    "chi2_pulls": 35.064086752907485,
+    "chi2_pulls": 34.33625333456733,
     "n_pulls": 33,
     "dof": 25
    },
    "fit": {
     "start": {
-     "phi": 41.56339772182971,
-     "score": 12
+     "phi": 47.0826661810964,
+     "score": 16
     },
     "end": {
-     "phi": 41.56339772182971,
-     "score": 12
+     "phi": 47.0826661810964,
+     "score": 16
     },
     "kept": false,
-    "seconds": 1.3,
+    "seconds": 1.2,
     "evals": 151
    },
    "ledger": {
@@ -3907,7 +3964,8 @@
     "not_in": [
      "U39:lvs_barrier",
      "U43:neutron_lifetime_beam",
-     "U63:scalar_axion"
+     "U63:scalar_axion",
+     "U76:cmb_spectra"
     ],
     "knobs_by_kind": {
      "geometry_standin": [
@@ -3925,6 +3983,7 @@
      "theory_nuisance": [
       "knob_cpAD",
       "knob_nuCP",
+      "knob_zD",
       "knob_zGM"
      ],
      "phenomenological": [
@@ -3953,7 +4012,6 @@
       "knob_pmns13",
       "knob_pmns23",
       "knob_tauY",
-      "knob_zD",
       "lamHD",
       "mp_scale",
       "theta2_D",
@@ -3966,14 +4024,16 @@
       "dark_seed_3vol",
       "g_s",
       "lepton_circulant",
-      "p"
+      "nH_quiver",
+      "p",
+      "sfermion_channel"
      ]
     },
     "residual_kinds": {
      "pull": 39,
-     "bound": 88,
+     "bound": 87,
      "condition": 42,
-     "discrete": 21
+     "discrete": 22
     }
    },
    "graph": {
@@ -4508,7 +4568,11 @@
        "Vol",
        "T_rh",
        "knob_zGM",
-       "knob_zD"
+       "knob_zD",
+       "seq_power",
+       "quiver_higgs",
+       "nH_quiver",
+       "sfermion_channel"
       ],
       "outputs": [
        "m_taub",
@@ -4517,6 +4581,9 @@
        "dark_split",
        "z_needed",
        "zD_ratio_needed",
+       "nH_used",
+       "c_sf",
+       "c0_sf",
        "light_moduli_axionDR",
        "light_moduli_split",
        "light_moduli_last"
@@ -4524,7 +4591,7 @@
       "lock": "C186",
       "control": "moduli_dr.control (C186)",
       "epoch": 2,
-      "code_hash": "de8430c037"
+      "code_hash": "3c1bc27892"
      },
      "U61": {
       "inputs": [
@@ -4532,7 +4599,11 @@
        "Vol",
        "T_rh",
        "knob_zGM",
-       "knob_B"
+       "knob_B",
+       "seq_power",
+       "quiver_higgs",
+       "nH_quiver",
+       "sfermion_channel"
       ],
       "outputs": [
        "T_d_vs_mu_era",
@@ -4547,7 +4618,7 @@
       "lock": "C189 (report lenses; FIRAS/IGMF data in the registry)",
       "control": null,
       "epoch": 6,
-      "code_hash": "004720e794"
+      "code_hash": "99577cb592"
      },
      "U62": {
       "inputs": [
@@ -5248,7 +5319,13 @@
        "Ginf",
        "Gphi",
        "knob_zGM",
-       "knob_zD"
+       "knob_zD",
+       "m32",
+       "Vol",
+       "seq_power",
+       "quiver_higgs",
+       "nH_quiver",
+       "sfermion_channel"
       ],
       "outputs": [
        "dN_mod",
@@ -5258,7 +5335,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "1f1b5cae69"
+      "code_hash": "aec64a9db7"
      },
      "U11": {
       "inputs": [
@@ -5621,7 +5698,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "aba741c322"
+      "code_hash": "8b119da123"
      }
     },
     "unit_edges": [
@@ -5798,6 +5875,8 @@
      "fermion_model": 5.0,
      "AD_flat_n": 6.0,
      "nu1_cubic_Ms": 1.0,
+     "nH_quiver": 0.0,
+     "sfermion_channel": 0.0,
      "dark_seed_3vol": 0.0,
      "lepton_circulant": 0.0,
      "ckm12_gst": 0.0
@@ -9367,6 +9446,26 @@
      "kind": "master",
      "active": 1.0
     },
+    "nH_quiver": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "Higgs pairs in the modulus decay from the quiver",
+     "src": "C318",
+     "kind": "master",
+     "active": 0.0
+    },
+    "sfermion_channel": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "modulus decay into squarks and sleptons",
+     "src": "C318",
+     "kind": "master",
+     "active": 0.0
+    },
     "dark_seed_3vol": {
      "options": [
       0.0,
@@ -9871,7 +9970,7 @@
      "score": 60
     },
     "kept": false,
-    "seconds": 1.6,
+    "seconds": 1.8,
     "evals": 183
    },
    "ledger": {
@@ -10481,7 +10580,11 @@
        "Vol",
        "T_rh",
        "knob_zGM",
-       "knob_zD"
+       "knob_zD",
+       "seq_power",
+       "quiver_higgs",
+       "nH_quiver",
+       "sfermion_channel"
       ],
       "outputs": [
        "m_taub",
@@ -10490,6 +10593,9 @@
        "dark_split",
        "z_needed",
        "zD_ratio_needed",
+       "nH_used",
+       "c_sf",
+       "c0_sf",
        "light_moduli_axionDR",
        "light_moduli_split",
        "light_moduli_last"
@@ -10497,7 +10603,7 @@
       "lock": "C186",
       "control": "moduli_dr.control (C186)",
       "epoch": 2,
-      "code_hash": "de8430c037"
+      "code_hash": "3c1bc27892"
      },
      "U61": {
       "inputs": [
@@ -10505,7 +10611,11 @@
        "Vol",
        "T_rh",
        "knob_zGM",
-       "knob_B"
+       "knob_B",
+       "seq_power",
+       "quiver_higgs",
+       "nH_quiver",
+       "sfermion_channel"
       ],
       "outputs": [
        "T_d_vs_mu_era",
@@ -10520,7 +10630,7 @@
       "lock": "C189 (report lenses; FIRAS/IGMF data in the registry)",
       "control": null,
       "epoch": 6,
-      "code_hash": "004720e794"
+      "code_hash": "99577cb592"
      },
      "U62": {
       "inputs": [
@@ -11221,7 +11331,13 @@
        "Ginf",
        "Gphi",
        "knob_zGM",
-       "knob_zD"
+       "knob_zD",
+       "m32",
+       "Vol",
+       "seq_power",
+       "quiver_higgs",
+       "nH_quiver",
+       "sfermion_channel"
       ],
       "outputs": [
        "dN_mod",
@@ -11231,7 +11347,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "1f1b5cae69"
+      "code_hash": "aec64a9db7"
      },
      "U11": {
       "inputs": [
@@ -11594,7 +11710,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "aba741c322"
+      "code_hash": "8b119da123"
      }
     },
     "unit_edges": [
@@ -11771,6 +11887,8 @@
      "fermion_model": 5.0,
      "AD_flat_n": 6.0,
      "nu1_cubic_Ms": 1.0,
+     "nH_quiver": 0.0,
+     "sfermion_channel": 0.0,
      "dark_seed_3vol": 0.0,
      "lepton_circulant": 0.0,
      "ckm12_gst": 0.0
@@ -15408,6 +15526,26 @@
      "kind": "master",
      "active": 1.0
     },
+    "nH_quiver": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "Higgs pairs in the modulus decay from the quiver",
+     "src": "C318",
+     "kind": "master",
+     "active": 0.0
+    },
+    "sfermion_channel": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "modulus decay into squarks and sleptons",
+     "src": "C318",
+     "kind": "master",
+     "active": 0.0
+    },
     "dark_seed_3vol": {
      "options": [
       0.0,
@@ -15814,7 +15952,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 1.6,
+    "seconds": 1.7,
     "evals": 171
    },
    "ledger": {
@@ -16427,7 +16565,11 @@
        "Vol",
        "T_rh",
        "knob_zGM",
-       "knob_zD"
+       "knob_zD",
+       "seq_power",
+       "quiver_higgs",
+       "nH_quiver",
+       "sfermion_channel"
       ],
       "outputs": [
        "m_taub",
@@ -16436,6 +16578,9 @@
        "dark_split",
        "z_needed",
        "zD_ratio_needed",
+       "nH_used",
+       "c_sf",
+       "c0_sf",
        "light_moduli_axionDR",
        "light_moduli_split",
        "light_moduli_last"
@@ -16443,7 +16588,7 @@
       "lock": "C186",
       "control": "moduli_dr.control (C186)",
       "epoch": 2,
-      "code_hash": "de8430c037"
+      "code_hash": "3c1bc27892"
      },
      "U61": {
       "inputs": [
@@ -16451,7 +16596,11 @@
        "Vol",
        "T_rh",
        "knob_zGM",
-       "knob_B"
+       "knob_B",
+       "seq_power",
+       "quiver_higgs",
+       "nH_quiver",
+       "sfermion_channel"
       ],
       "outputs": [
        "T_d_vs_mu_era",
@@ -16466,7 +16615,7 @@
       "lock": "C189 (report lenses; FIRAS/IGMF data in the registry)",
       "control": null,
       "epoch": 6,
-      "code_hash": "004720e794"
+      "code_hash": "99577cb592"
      },
      "U62": {
       "inputs": [
@@ -17167,7 +17316,13 @@
        "Ginf",
        "Gphi",
        "knob_zGM",
-       "knob_zD"
+       "knob_zD",
+       "m32",
+       "Vol",
+       "seq_power",
+       "quiver_higgs",
+       "nH_quiver",
+       "sfermion_channel"
       ],
       "outputs": [
        "dN_mod",
@@ -17177,7 +17332,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "1f1b5cae69"
+      "code_hash": "aec64a9db7"
      },
      "U11": {
       "inputs": [
@@ -17540,7 +17695,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "aba741c322"
+      "code_hash": "8b119da123"
      }
     },
     "unit_edges": [
@@ -17717,6 +17872,8 @@
      "fermion_model": 5.0,
      "AD_flat_n": 8.0,
      "nu1_cubic_Ms": 1.0,
+     "nH_quiver": 0.0,
+     "sfermion_channel": 0.0,
      "dark_seed_3vol": 0.0,
      "lepton_circulant": 0.0,
      "ckm12_gst": 0.0
@@ -21136,6 +21293,26 @@
      "kind": "master",
      "active": 1.0
     },
+    "nH_quiver": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "Higgs pairs in the modulus decay from the quiver",
+     "src": "C318",
+     "kind": "master",
+     "active": 0.0
+    },
+    "sfermion_channel": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "modulus decay into squarks and sleptons",
+     "src": "C318",
+     "kind": "master",
+     "active": 0.0
+    },
     "dark_seed_3vol": {
      "options": [
       0.0,
@@ -22264,7 +22441,11 @@
        "Vol",
        "T_rh",
        "knob_zGM",
-       "knob_zD"
+       "knob_zD",
+       "seq_power",
+       "quiver_higgs",
+       "nH_quiver",
+       "sfermion_channel"
       ],
       "outputs": [
        "m_taub",
@@ -22273,6 +22454,9 @@
        "dark_split",
        "z_needed",
        "zD_ratio_needed",
+       "nH_used",
+       "c_sf",
+       "c0_sf",
        "light_moduli_axionDR",
        "light_moduli_split",
        "light_moduli_last"
@@ -22280,7 +22464,7 @@
       "lock": "C186",
       "control": "moduli_dr.control (C186)",
       "epoch": 2,
-      "code_hash": "de8430c037"
+      "code_hash": "3c1bc27892"
      },
      "U61": {
       "inputs": [
@@ -22288,7 +22472,11 @@
        "Vol",
        "T_rh",
        "knob_zGM",
-       "knob_B"
+       "knob_B",
+       "seq_power",
+       "quiver_higgs",
+       "nH_quiver",
+       "sfermion_channel"
       ],
       "outputs": [
        "T_d_vs_mu_era",
@@ -22303,7 +22491,7 @@
       "lock": "C189 (report lenses; FIRAS/IGMF data in the registry)",
       "control": null,
       "epoch": 6,
-      "code_hash": "004720e794"
+      "code_hash": "99577cb592"
      },
      "U62": {
       "inputs": [
@@ -23004,7 +23192,13 @@
        "Ginf",
        "Gphi",
        "knob_zGM",
-       "knob_zD"
+       "knob_zD",
+       "m32",
+       "Vol",
+       "seq_power",
+       "quiver_higgs",
+       "nH_quiver",
+       "sfermion_channel"
       ],
       "outputs": [
        "dN_mod",
@@ -23014,7 +23208,7 @@
       "lock": null,
       "control": null,
       "epoch": 2,
-      "code_hash": "1f1b5cae69"
+      "code_hash": "aec64a9db7"
      },
      "U11": {
       "inputs": [
@@ -23377,7 +23571,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "aba741c322"
+      "code_hash": "8b119da123"
      }
     },
     "unit_edges": [
@@ -24111,7 +24305,7 @@
    "action": "done: C294 slow2 rerun under D3, dchi2 = 3.25 (IN), converged; matches the fast board check (3.19)",
    "closed_by": "C294 (U76 reads the fast cached fit; locked verdict EDGE pending the corrected slow rerun, D3)",
    "light_states": {
-    "U76:cmb_spectra": "IN"
+    "U76:cmb_spectra": "EDGE"
    },
    "held_by": []
   },
@@ -24527,6 +24721,7 @@
   "quiver_onehost_lbu:U39:lvs_barrier - derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
   "quiver_onehost_lbu:U43:neutron_lifetime_beam - experiment/mechanism - beam-bottle gap; dark leak closed (C176), knob G57",
   "quiver_onehost_lbu:U63:scalar_axion - mechanism - axion dark energy, c ~ 18 gives the CMB twist",
+  "quiver_onehost_lbu:U76:cmb_spectra - unclassified",
   "quiver_onehost:U36:matter_asymmetry - derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24)",
   "quiver_onehost:U39:lvs_barrier - derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
   "quiver_onehost:U39:r_prediction - derivation - inflation tensor ratio from the string inflaton; blow-up branch gives r ~1e-12 (LiteBIRD-invisible) (C206/C227)",

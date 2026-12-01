@@ -2175,15 +2175,17 @@
    "1 sourced": "BBN data patched from the registry into hex.Nuclear (C116)",
    "2 locked": "C144 retro",
    "3 controlled": "seam (bbn)",
-   "4 derived": "all inputs derived or data-pinned",
+   "4 derived": null,
    "5 independent": "yes",
    "6 ladder": "2/3 sigma",
    "7 lit": null
   },
   "open_slits": [
+   "4 derived",
    "7 lit"
   ],
   "cups": [
+   "derive ['nH_quiver']",
    "it is OUT: the physics gap behind it"
   ],
   "light": "OUT"

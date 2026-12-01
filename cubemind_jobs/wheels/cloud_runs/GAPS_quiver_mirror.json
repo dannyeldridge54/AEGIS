@@ -706,7 +706,8 @@
    "vol_balance_max"
   ],
   "unwired": [
-   "infl_Nstar"
+   "infl_Nstar",
+   "quiver_higgs"
   ]
  },
  "goalposts_open": [

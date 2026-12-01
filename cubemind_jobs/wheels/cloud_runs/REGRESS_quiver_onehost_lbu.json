@@ -1,10 +1,10 @@
 {
  "reg": "56d011a27d4b",
- "field": "47d25b18595c",
- "helpers": "2fae165b7240",
+ "field": "0cdd91e62823",
+ "helpers": "522440cc543a",
  "units": {
   "U1": {
-   "version": "869178ac7264",
+   "version": "3d27525cdea1",
    "out": {
     "E_32": 8.89274510039729,
     "P": 7.298308147307765
@@ -297,7 +297,7 @@
    }
   },
   "U60": {
-   "version": "3ed9c921d4bc",
+   "version": "19ecd30d61e0",
    "out": {
     "m_taub": 199909961003.19043,
     "T_d_moduli": 5638782.407477876,
@@ -307,11 +307,14 @@
     "light_moduli_split": 2.0,
     "light_moduli_last": 0.0,
     "z_needed": 4.076252527382701,
-    "zD_ratio_needed": 0.0818535277187245
+    "zD_ratio_needed": 0.0818535277187245,
+    "nH_used": 1.0,
+    "c_sf": 0.0,
+    "c0_sf": 0.0
    }
   },
   "U61": {
-   "version": "de1852ce0587",
+   "version": "9aeb43580660",
    "out": {
     "T_d_vs_mu_era": 12007628636026.14,
     "light_FIRAS": 0.0,
@@ -454,7 +457,7 @@
    }
   },
   "U55": {
-   "version": "a106f35df29c",
+   "version": "b7e430751571",
    "out": {
     "light_knob_up": 1.0,
     "light_knob_down": 1.0,
@@ -503,7 +506,7 @@
    }
   },
   "U42": {
-   "version": "f6dd23d022fa",
+   "version": "12e232e47e5c",
    "out": {
     "chi2_f": 181.3494235750825,
     "k_f": 11.0,
@@ -676,7 +679,7 @@
    }
   },
   "U10": {
-   "version": "bce655af4c5d",
+   "version": "42271b98e076",
    "out": {
     "dN_mod": 0.0015352157433718566,
     "dN_mod_all": 0.007676078716859282,
@@ -697,7 +700,7 @@
    }
   },
   "U12h": {
-   "version": "ff42578e14c5",
+   "version": "cef9964fd4e2",
    "out": {
     "tanb_Higgs": 1.1233288680592184,
     "mu_needed": 0.894210195747863,
@@ -769,7 +772,7 @@
    }
   },
   "U24": {
-   "version": "459ce762e7c1",
+   "version": "9dce77bc698c",
    "out": {
     "g_dec": 106.75,
     "dN_dark": 0.3703468376038558,
@@ -807,7 +810,7 @@
    }
   },
   "U16": {
-   "version": "9bd8ee1f48f0",
+   "version": "3e962b7aea17",
    "out": {
     "eps": 0.16539344652514312,
     "light_pattern": 0.0
@@ -854,7 +857,7 @@
    }
   },
   "U20": {
-   "version": "26813170389a",
+   "version": "87ce3bf3d295",
    "out": {
     "m_p": 916.0570792682616,
     "light_mp": 0.0
@@ -881,7 +884,7 @@
    }
   },
   "U76": {
-   "version": "d048d0f46ed2",
+   "version": "52e50234dfec",
    "out": {
     "cmb_dchi2": -1.0,
     "cmb_stale": 1.0,

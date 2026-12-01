@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "seconds": 0.43,
+ "seconds": 0.37,
  "nodes": {
   "field": {
    "id": "field",
@@ -2693,6 +2693,30 @@
    "parent": "R3/S5/U60",
    "unit": "U60",
    "value": 0.0818535277187245
+  },
+  "R3/S5/U60/nH_used": {
+   "id": "R3/S5/U60/nH_used",
+   "label": "nH_used",
+   "layer": "quantity",
+   "parent": "R3/S5/U60",
+   "unit": "U60",
+   "value": 1.0
+  },
+  "R3/S5/U60/c_sf": {
+   "id": "R3/S5/U60/c_sf",
+   "label": "c_sf",
+   "layer": "quantity",
+   "parent": "R3/S5/U60",
+   "unit": "U60",
+   "value": 0.0
+  },
+  "R3/S5/U60/c0_sf": {
+   "id": "R3/S5/U60/c0_sf",
+   "label": "c0_sf",
+   "layer": "quantity",
+   "parent": "R3/S5/U60",
+   "unit": "U60",
+   "value": 0.0
   },
   "R3/S5/U60/light_moduli_axionDR": {
    "id": "R3/S5/U60/light_moduli_axionDR",
@@ -5997,7 +6021,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7f6b41d81620>",
+           "value": "<function <lambda> at 0x7f63cf7c3060>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -14728,7 +14752,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7f6b449bfbc0>",
+       "value": "<generator object <genexpr> at 0x7f63d282ba00>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -16491,7 +16515,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7f6b41d27370>",
+     "value": "<generator object <genexpr> at 0x7f63cf78c380>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -19964,7 +19988,7 @@
     },
     {
      "label": "Ba",
-     "src": "1.0 / (1.0 + 2 * z * z + 2 * (zr * z) ** 2)",
+     "src": "1.0 / (1.0 + 2 * z * z * nH + MD_.c0_sf(csf) + 2 * (zr * z) ** 2 * nH)",
      "value": 0.010070192439876193,
      "op": "mul",
      "share": 0.5456959582684591,
@@ -19979,15 +20003,15 @@
        "note": null
       },
       {
-       "label": "1/(1.0 + 2 * z * z + 2 * (zr * z) ** 2)",
-       "src": "1/(1.0 + 2 * z * z + 2 * (zr * z) ** 2)",
+       "label": "1/(1.0 + 2 * z * z * nH + MD_.c0_sf(csf) + 2 * (zr * z) ** 2 * nH)",
+       "src": "1/(1.0 + 2 * z * z * nH + MD_.c0_sf(csf) + 2 * (zr * z) ** 2 * nH)",
        "value": 0.010070192439876193,
        "op": "inv",
        "share": 1.0,
        "children": [
         {
-         "label": "1.0 + 2 * z * z + 2 * (zr * z) ** 2",
-         "src": "1.0 + 2 * z * z + 2 * (zr * z) ** 2",
+         "label": "1.0 + 2 * z * z * nH + MD_.c0_sf(csf) + 2 * (zr * z) ** 2 * nH",
+         "src": "1.0 + 2 * z * z * nH + MD_.c0_sf(csf) + 2 * (zr * z) ** 2 * nH",
          "value": 99.30296823724795,
          "op": "add",
          "share": null,
@@ -20002,8 +20026,8 @@
            "note": null
           },
           {
-           "label": "2 * z * z",
-           "src": "2 * z * z",
+           "label": "2 * z * z * nH",
+           "src": "2 * z * z * nH",
            "value": 98.29494409285216,
            "op": "mul",
            "share": 0.9898490028818928,
@@ -20034,13 +20058,51 @@
              "share": 0.424460405265978,
              "children": [],
              "note": "z = knob_zGM or 1.0"
+            },
+            {
+             "label": "nH",
+             "src": "nH",
+             "value": 1.0,
+             "op": "atom",
+             "share": 0.0,
+             "children": [],
+             "note": null
             }
            ],
            "note": null
           },
           {
-           "label": "2 * (zr * z) ** 2",
-           "src": "2 * (zr * z) ** 2",
+           "label": "MD_.c0_sf(csf)",
+           "src": "MD_.c0_sf(csf)",
+           "value": 0.0,
+           "op": "call",
+           "share": 0.0,
+           "children": [
+            {
+             "label": "90 * (49 / 4) * c ** 4 * math.sqrt(1 - 4 * c * c) if 0 < c < 0.5 else 0.0",
+             "src": "90 * (49 / 4) * c ** 4 * math.sqrt(1 - 4 * c * c) if 0 < c < 0.5 else 0.0",
+             "value": 0.0,
+             "op": "branch",
+             "share": null,
+             "children": [
+              {
+               "label": "0.0",
+               "src": "0.0",
+               "value": 0.0,
+               "op": "atom",
+               "share": null,
+               "children": [],
+               "note": null
+              }
+             ],
+             "note": "test 0 < c < 0.5 -> False"
+            }
+           ],
+           "note": "MD_.c0_sf(...) expanded"
+          },
+          {
+           "label": "2 * (zr * z) ** 2 * nH",
+           "src": "2 * (zr * z) ** 2 * nH",
            "value": 0.008024144395787879,
            "op": "mul",
            "share": 8.080467823093801e-05,
@@ -20082,6 +20144,15 @@
              ],
              "note": null,
              "signed": false
+            },
+            {
+             "label": "nH",
+             "src": "nH",
+             "value": 1.0,
+             "op": "atom",
+             "share": 0.0,
+             "children": [],
+             "note": null
             }
            ],
            "note": null
@@ -20094,7 +20165,7 @@
        "note": null
       }
      ],
-     "note": "Ba = 1.0 / (1.0 + 2 * z * z + 2 * (zr * z) ** 2)"
+     "note": "Ba = 1.0 / (1.0 + 2 * z * z * nH + MD_.c0_sf(csf) + 2 * (zr * z) ** 2 * nH)"
     }
    ],
    "note": null
@@ -20177,7 +20248,7 @@
   },
   "U10:B_axion": {
    "label": "Ba",
-   "src": "1.0 / (1.0 + 2 * z * z + 2 * (zr * z) ** 2)",
+   "src": "1.0 / (1.0 + 2 * z * z * nH + MD_.c0_sf(csf) + 2 * (zr * z) ** 2 * nH)",
    "value": 0.010070192439876193,
    "op": "mul",
    "share": null,
@@ -20192,15 +20263,15 @@
      "note": null
     },
     {
-     "label": "1/(1.0 + 2 * z * z + 2 * (zr * z) ** 2)",
-     "src": "1/(1.0 + 2 * z * z + 2 * (zr * z) ** 2)",
+     "label": "1/(1.0 + 2 * z * z * nH + MD_.c0_sf(csf) + 2 * (zr * z) ** 2 * nH)",
+     "src": "1/(1.0 + 2 * z * z * nH + MD_.c0_sf(csf) + 2 * (zr * z) ** 2 * nH)",
      "value": 0.010070192439876193,
      "op": "inv",
      "share": 1.0,
      "children": [
       {
-       "label": "1.0 + 2 * z * z + 2 * (zr * z) ** 2",
-       "src": "1.0 + 2 * z * z + 2 * (zr * z) ** 2",
+       "label": "1.0 + 2 * z * z * nH + MD_.c0_sf(csf) + 2 * (zr * z) ** 2 * nH",
+       "src": "1.0 + 2 * z * z * nH + MD_.c0_sf(csf) + 2 * (zr * z) ** 2 * nH",
        "value": 99.30296823724795,
        "op": "add",
        "share": null,
@@ -20215,8 +20286,8 @@
          "note": null
         },
         {
-         "label": "2 * z * z",
-         "src": "2 * z * z",
+         "label": "2 * z * z * nH",
+         "src": "2 * z * z * nH",
          "value": 98.29494409285216,
          "op": "mul",
          "share": 0.9898490028818928,
@@ -20247,13 +20318,51 @@
            "share": 0.424460405265978,
            "children": [],
            "note": "z = knob_zGM or 1.0"
+          },
+          {
+           "label": "nH",
+           "src": "nH",
+           "value": 1.0,
+           "op": "atom",
+           "share": 0.0,
+           "children": [],
+           "note": null
           }
          ],
          "note": null
         },
         {
-         "label": "2 * (zr * z) ** 2",
-         "src": "2 * (zr * z) ** 2",
+         "label": "MD_.c0_sf(csf)",
+         "src": "MD_.c0_sf(csf)",
+         "value": 0.0,
+         "op": "call",
+         "share": 0.0,
+         "children": [
+          {
+           "label": "90 * (49 / 4) * c ** 4 * math.sqrt(1 - 4 * c * c) if 0 < c < 0.5 else 0.0",
+           "src": "90 * (49 / 4) * c ** 4 * math.sqrt(1 - 4 * c * c) if 0 < c < 0.5 else 0.0",
+           "value": 0.0,
+           "op": "branch",
+           "share": null,
+           "children": [
+            {
+             "label": "0.0",
+             "src": "0.0",
+             "value": 0.0,
+             "op": "atom",
+             "share": null,
+             "children": [],
+             "note": null
+            }
+           ],
+           "note": "test 0 < c < 0.5 -> False"
+          }
+         ],
+         "note": "MD_.c0_sf(...) expanded"
+        },
+        {
+         "label": "2 * (zr * z) ** 2 * nH",
+         "src": "2 * (zr * z) ** 2 * nH",
          "value": 0.008024144395787879,
          "op": "mul",
          "share": 8.080467823093801e-05,
@@ -20314,6 +20423,15 @@
            ],
            "note": null,
            "signed": false
+          },
+          {
+           "label": "nH",
+           "src": "nH",
+           "value": 1.0,
+           "op": "atom",
+           "share": 0.0,
+           "children": [],
+           "note": null
           }
          ],
          "note": null
@@ -20326,7 +20444,7 @@
      "note": null
     }
    ],
-   "note": "Ba = 1.0 / (1.0 + 2 * z * z + 2 * (zr * z) ** 2)"
+   "note": "Ba = 1.0 / (1.0 + 2 * z * z * nH + MD_.c0_sf(csf) + 2 * (zr * z) ** 2 * nH)"
   },
   "U11:Br_min": {
    "label": "math.exp(float(np.interp(math.log(T_rh), x, y))) if x[0] <= math.log(T_rh) <= x[-1] else float('nan')",
@@ -20897,7 +21015,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f6b41dceac0>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f63cf7fade0>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -23867,7 +23985,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f6b68150a40>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f63cf7c2200>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -25729,9 +25847,9 @@
   "U9w:W0_window": "branch(x)",
   "U9w:M_KK": "call(mul(call(mul(x,x,x)),inv(pow(x,x))))",
   "U9w:light_window": "branch(x)",
-  "U10:dN_mod": "mul(mul(c,call(mul(x,x)),x),mul(c,inv(add(c,x,x))))",
+  "U10:dN_mod": "mul(mul(c,call(mul(x,x)),x),mul(c,inv(add(c,x,x,x))))",
   "U10:dN_mod_all": "mul(c,call(mul(inv(x),x)),x)",
-  "U10:B_axion": "mul(c,inv(add(c,mul(c,x),mul(c,x,x))))",
+  "U10:B_axion": "mul(c,inv(add(c,call(x),mul(c,x,x),mul(c,x,x,x))))",
   "U11:Br_min": "branch(call(call(call(x,x,x))))",
   "U12:cos2b": "mul(c,call(add(add(c,x),neg(x))),inv(call(add(c,x),add(c,x))))",
   "U12:lambda_tree_over_g": "mul(inv(c),pow(c,mul(c,call(x),inv(x))))",
@@ -26634,6 +26752,16 @@
     ]
    ],
    [
+    "seq_power",
+    [
+     "S10",
+     "S13",
+     "S14",
+     "S5",
+     "S9"
+    ]
+   ],
+   [
     "dD_p",
     [
      "S11",
@@ -26679,15 +26807,6 @@
      "S14",
      "S15",
      "S3"
-    ]
-   ],
-   [
-    "seq_power",
-    [
-     "S10",
-     "S13",
-     "S14",
-     "S9"
     ]
    ],
    [
@@ -27090,11 +27209,11 @@
      "m32",
      "n1",
      "n2",
+     "nH_quiver",
      "nu_m3_knob",
      "ps_first_order",
      "psi_massive",
-     "quiver_flavour_corr",
-     "quiver_singlets"
+     "quiver_flavour_corr"
     ],
     "lights_IN": 22,
     "lights_not_IN": [
@@ -27191,9 +27310,9 @@
      "m_t",
      "mu_ratio",
      "mu_sign",
+     "nH_quiver",
      "nu_m2_knob",
-     "nu_m3_knob",
-     "omega_p"
+     "nu_m3_knob"
     ],
     "lights_IN": 30,
     "lights_not_IN": [],
@@ -27330,9 +27449,12 @@
      "knob_zGM",
      "m32",
      "mnu1_pred_eV",
+     "nH_quiver",
      "ps_restored",
+     "quiver_higgs",
      "rho_w",
      "seq_power",
+     "sfermion_channel",
      "w0_thread",
      "wa_thread",
      "xi_D"

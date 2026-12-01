@@ -1,11 +1,11 @@
 {
  "T1": {
   "PASS": true,
-  "seconds": 2.9,
+  "seconds": 5.9,
   "info": {
    "quiver_onehost_lbu": [
-    12,
-    12
+    16,
+    16
    ],
    "quiver_onehost": [
     60,
@@ -23,7 +23,7 @@
  },
  "T2": {
   "PASS": true,
-  "seconds": 0.5,
+  "seconds": 1.0,
   "info": {
    "u72": 0.00082445528985408,
    "mw": -0.5634287786987168
@@ -31,17 +31,17 @@
  },
  "T3": {
   "PASS": true,
-  "seconds": 0.7,
+  "seconds": 1.4,
   "info": {
    "unplaced": [],
-   "nodes": 730,
+   "nodes": 733,
    "terms": 319,
-   "seconds": 0.65
+   "seconds": 1.41
   }
  },
  "T4": {
   "PASS": true,
-  "seconds": 0.4,
+  "seconds": 0.8,
   "info": {
    "rings": [
     "R1",
@@ -51,9 +51,9 @@
     "R5",
     "R6"
    ],
-   "z1e6_rad": 0.9965991319586317,
-   "z1_matter": 0.7855543711939823,
-   "z0_de": 0.6853925030282745
+   "z1e6_rad": 0.9965991041483175,
+   "z1_matter": 0.7855543741615788,
+   "z0_de": 0.6853925035466011
   }
  },
  "T5": {
@@ -68,7 +68,7 @@
  },
  "T6": {
   "PASS": true,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "info": {
    "PASS": true,
    "kepler_k": 1.0000397,
@@ -79,7 +79,7 @@
  },
  "T7": {
   "PASS": true,
-  "seconds": 1.4,
+  "seconds": 2.4,
   "info": {
    "examine": true,
    "fit": true,
@@ -95,16 +95,16 @@
  },
  "T8": {
   "PASS": true,
-  "seconds": 0.4,
+  "seconds": 1.0,
   "info": {
    "recovered": 1.0,
    "rerun_improved": 0,
-   "seconds": 0.21
+   "seconds": 0.49
   }
  },
  "T10": {
   "PASS": true,
-  "seconds": 4.7,
+  "seconds": 13.5,
   "info": {
    "seq_markov": true,
    "seq_odd_fib": true,
@@ -122,7 +122,7 @@
  },
  "T11": {
   "PASS": true,
-  "seconds": 0.1,
+  "seconds": 0.3,
   "info": {
    "PASS": true,
    "planted_p_holm": 0.0,
@@ -143,7 +143,7 @@
  },
  "T13": {
   "PASS": true,
-  "seconds": 0.0,
+  "seconds": 0.1,
   "info": {
    "quintic_orientifold": {
     "chi_O7": 55,
@@ -175,7 +175,7 @@
  },
  "T14": {
   "PASS": true,
-  "seconds": 0.1,
+  "seconds": 0.3,
   "info": {
    "single": [
     -0.9111,
@@ -198,7 +198,16 @@
    "strings_Gmu1e10": 4.752775803338507e-10
   }
  },
- "summary": "14/14 PASS",
+ "T16": {
+  "PASS": true,
+  "seconds": 0.0,
+  "info": {
+   "control": true,
+   "sfermion_width": true,
+   "rails_default": true
+  }
+ },
+ "summary": "15/15 PASS",
  "T9": {
   "PASS": true,
   "seconds": 139.2,
