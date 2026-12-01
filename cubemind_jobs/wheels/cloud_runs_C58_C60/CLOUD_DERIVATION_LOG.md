@@ -1530,3 +1530,9 @@ C172 step search (exploratory, PREREG_C172), every scale as M_P Vol^-k:
   symmetry (C^3/Z_3 point, three families, del Pezzo nodes), so this is the geometry's Z_3 showing through - explained, not new.
 - Structure noted (Danny's torus/vortex picture): the inflaton is the shape modulus tau of a torus; inflation ends at rho (the order-3 point of SL(2,Z)) and the dark-energy thread
   settles at the image of i (order 2) - the only two stopping points of the torus's shape space: a threefold entry and a twofold (up/down) exit. Recorded as existing structure, not a claim.
+
+## C175 — circulation through the strings (Danny: the field is a fluid; the strings carry the flow back through the centre) (2026-11-30)
+Containers whose walls are held by the same lens are tied by a string. After the one-way breath the flow starts at the outside (sky and dark wall), travels along the strings,
+and only the containers it reaches breathe again; repeated until nothing moves (secure). Both candidates: the flow returns, breathes the containers it reaches, nothing moves ->
+SETTLED in one circuit. The string network is a set of small clusters (e.g. W0 - g_s - p; each flavour sector's eps - q), so the field is mostly secure ring by ring; the one
+coupling the strings do not carry is W0's narrowing in the joint breath (it acts through lenses W0's walls do not touch).

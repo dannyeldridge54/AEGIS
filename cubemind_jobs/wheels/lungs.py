@@ -192,6 +192,27 @@ def run(cand):
         for k, r_ in res.items():
             p = prev.get(k, {}).get('window')
             if p and moved(r_['window'], p, k): rep['leans'].append(dict(container=k, layer=name, was=p, now=r_['window']))
+    # C175 CIRCULATION (Danny: the field is a fluid; the strings carry the flow back through the centre). Containers whose walls are held by the same lens are tied by a string.
+    # A container whose window moved pushes along its strings: only the containers it is tied to breathe again (everything else held where it settled). Repeat until nothing
+    # moves - the field is secure. Reported: circuits, how far the flow travelled, which strings carried it.
+    allc = {k: v for L_ in rep['layers'].values() for k, v in L_['containers'].items()}
+    def lens_of(v): return {x for s in ('lo', 'hi') for x in v.get('walls', {}).get(s, []) if ':' in x}
+    strings = {k: {kk for kk, vv in allc.items() if kk != k and lens_of(v) & lens_of(vv)} for k, v in allc.items()}
+    outer = [k for L_ in list(rep['layers'].values())[-2:] for k in L_['containers']]   # the flow starts at the outside (the sky and the dark wall) and returns through the strings
+    moved_now = set(outer) | {x['container'] for x in rep['leans']}; circuits = []; centres = {k: v['centre'] for k, v in allc.items() if v.get('centre') is not None}
+    for circuit in range(6):
+        wave = sorted({kk for k in moved_now for kk in strings.get(k, set())} - {'xi_D', 'dark_proton'})
+        if not wave: break
+        held_c = {k: v for k, v in centres.items() if k not in wave}
+        res_c, _, cen_c = breathe_layer(cand, f'circulation {circuit + 1}', wave, held_c, allc, max_beats=8)
+        moved_now = {k for k, v in res_c.items() if moved(v['window'], allc[k]['window'], k)}
+        circuits.append(dict(circuit=circuit + 1, breathed=wave, moved=sorted(moved_now), carried_by={k: sorted(lens_of(allc[k]) & set().union(*[lens_of(allc[j]) for j in strings.get(k, set())]))[:3] for k in moved_now}))
+        for k, v in res_c.items(): allc[k] = v; centres[k] = v['centre']
+        if not moved_now: break
+    rep['circulation'] = dict(circuits=circuits, settled=not moved_now if circuits else True, strings={k: sorted(v) for k, v in strings.items() if v})
+    for L_ in rep['layers'].values():   # the settled windows replace the one-way ones
+        for k in L_['containers']:
+            if k in allc: L_['containers'][k] = allc[k]
     # C167 CLOSING BREATH: every container of every ring squeezed at once (all walls on the same beat) - walls that move now are couplings between rings
     SUPERSEDED = {'xi_D': 'knob_branch'}   # same physics twice: the knob sets xi_D; dark_mismatch derives the dark proton - only one breathes jointly
     allprev = {k: v for L_ in rep['layers'].values() for k, v in L_['containers'].items() if not (k in SUPERSEDED and SUPERSEDED[k] in [kk for L2 in rep['layers'].values() for kk in L2['containers']])}
@@ -216,5 +237,6 @@ if __name__ == '__main__':
         for name, L_ in r['layers'].items():
             print(f"  {name}: {len(L_['containers'])} containers, {len(L_['beats'])} beats, not solid both ways: {[k for k, v in L_['containers'].items() if not v['solid']]}")
         print('  leans (windows that moved when the inner rings were held at their new centres):', [(x['container'], [round(v, 4) for v in x['now']]) for x in r['leans']][:10])
+        cc = r.get('circulation', {}); print(f"  circulation through the strings: {len(cc.get('circuits', []))} circuit(s), settled: {cc.get('settled')}", [(c['circuit'], len(c['breathed']), c['moved']) for c in cc.get('circuits', [])])
         print('  explorer dark proton:', {k: ([round(x, 4) for x in v['window']], 'solid' if v['solid'] else 'NOT solid (second home)') for k, v in r.get('explore', {}).items()})
         print('  closing joint breath: cross-ring couplings', [(x['container'], [round(v, 4) for v in x['joint_window']]) for x in r['joint']['cross_ring']][:10])
