@@ -8,15 +8,15 @@
 ## Containers (fit windows a derivation must land in): {'open': 36, 'empty': 1}
 - knob_tauY: window (85.34, 89.93) -> derive tauY_derived (G33)
 - knob_branch: window (1e-06, 1.0) -> derive branch_derived (G27)
-- knob_MN3: window (8335000000000.0, 8980000000000.0) -> derive MN3_derived (G49)
-- knob_cpAD: window (0.0405, 1.0) -> derive cpAD_derived (G24)
+- knob_MN3: window (7774000000000.0, 9696000000000.0) -> derive MN3_derived (G49)
+- knob_cpAD: window (0.04285, 1.0) -> derive cpAD_derived (G24)
 - knob_eps_up: window (0.003174, 0.00427) -> derive eps_up_derived (G48)
 - knob_eps_down: window (0.0001, 1.0) -> derive eps_down_derived (G48)
 - knob_eps_lepton: window (0.05067, 0.0684) -> derive eps_lepton_derived (G48)
-- knob_q_up: window (1.086, 1.103) -> derive q_up_derived (G48)
-- knob_q_down: window (0.6475, 0.6508) -> derive q_down_derived (G48)
-- knob_q_lepton: window (0.7462, 0.7681) -> derive q_lepton_derived (G48)
-- knob_MN2: window (18750000000000.0, 21640000000000.0) -> derive MN2_derived (G49)
+- knob_q_up: window (1.071, 1.095) -> derive q_up_derived (G48)
+- knob_q_down: window (0.6341, 0.6508) -> derive q_down_derived (G48)
+- knob_q_lepton: window (0.741, 0.7625) -> derive q_lepton_derived (G48)
+- knob_MN2: window (19430000000000.0, 22410000000000.0) -> derive MN2_derived (G49)
 - knob_btau: window (1.215, 2.214) -> derive btau_derived (G48)
 - knob_ckm12: window (0.1801, 0.2701) -> derive ckm12_derived (G48)
 - knob_ckm23: window (0.03354, 0.05032) -> derive ckm23_derived (G48)
@@ -34,7 +34,7 @@
 - knob_W0flux: window (0.5, 1.0) -> derive W0flux_derived (G26)
 - knob_NO3: window (0.5, 64.0) -> derive NO3_derived (G60)
 - knob_EWSB: window (1e-12, 1.0) -> derive EWSB_derived (G44)
-- knob_hid: window (0.002497, 0.4672) -> derive hid_derived (G61)
+- knob_hid: window (0.002562, 0.4624) -> derive hid_derived (G61)
 - knob_w0: window (-0.8417, -0.7333) -> derive w0_derived (G62)
 - knob_wa: window (-1.0, -0.5) -> derive wa_derived (G62)
 - knob_dark_sign: window (1.0, 1.0) -> derive dark_sign_derived (G27)
@@ -46,8 +46,8 @@
 
 ## Breath
 - not solid both ways (two homes or leaning): ['W0']
-- couplings between rings (joint breath): ['knob_cpAD', 'p']
+- couplings between rings (joint breath): ['W0', 'knob_MN3', 'knob_cpAD', 'p']
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 214, 'working': 1, 'closed': 38}
+## Gap map: {'open': 229, 'working': 1, 'closed': 39}
 ## Teething: all PASS

@@ -118,9 +118,7 @@
    "lens": "U42:nu_split",
    "light": "OUT",
    "contained_by": [
-    "knob_MN3",
-    "knob_wa",
-    "p"
+    "knob_MN3"
    ],
    "via_knob": [
     "knob_eps_up",
@@ -207,8 +205,7 @@
    "lens": "U50:sound",
    "light": "EDGE",
    "contained_by": [
-    "knob_w0",
-    "knob_wa"
+    "knob_w0"
    ],
    "via_knob": [
     "knob_zGM",
@@ -221,8 +218,7 @@
    "lens": "U57:cores",
    "light": "OUT",
    "contained_by": [
-    "dark_mismatch",
-    "p"
+    "dark_mismatch"
    ],
    "via_knob": [
     "dark_mismatch",
@@ -234,37 +230,43 @@
   {
    "lens": "U57:cores_ions",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "p"
+   ],
    "via_knob": [
     "dark_mismatch",
     "knob_mgD"
    ],
    "kind": "dial - dark_mismatch window (+ G65)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U57:plasma",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_Li7",
+    "knob_OmegaL",
+    "knob_n_dark",
+    "knob_q_down",
+    "knob_q_up",
+    "mp_scale"
+   ],
    "via_knob": [
     "knob_mgD"
    ],
    "kind": "mechanism - a dark photon mass screens the dark plasma (G65)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U58:drift",
    "light": "OUT",
-   "contained_by": [
-    "knob_w0",
-    "knob_wa"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_zGM",
     "knob_w0"
    ],
    "kind": "dial - extra radiation or evolving dark energy (C183/C184)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U60:moduli_axionDR",
@@ -326,15 +328,15 @@
   "knob_MN3": {
    "status": "open",
    "window": [
-    4265668005585.0356,
-    4455228597861.864
+    4148330025470.8135,
+    4456371927145.174
    ],
    "goalpost": "G49"
   },
   "knob_cpAD": {
    "status": "open",
    "window": [
-    0.5399500766948292,
+    0.5000815019082997,
     1.0
    ],
    "goalpost": "G24"
@@ -495,7 +497,7 @@
    "status": "open",
    "window": [
     0.022836674998630003,
-    0.031161340554473903
+    0.031076088075424477
    ],
    "goalpost": "G22"
   },
@@ -537,23 +539,23 @@
    "status": "open",
    "window": [
     0.001,
-    0.6205878167028046
+    0.6249304454846814
    ],
    "goalpost": "G61"
   },
   "knob_w0": {
    "status": "open",
    "window": [
-    -0.8416666666666668,
-    -0.7333333333333334
+    -0.7875000000000001,
+    -0.7089583333333334
    ],
    "goalpost": "G62"
   },
   "knob_wa": {
    "status": "open",
    "window": [
-    -1.0,
-    -0.5
+    -3.0,
+    1.0
    ],
    "goalpost": "G62"
   },

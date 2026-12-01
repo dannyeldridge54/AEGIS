@@ -200,3 +200,8 @@ AttributeError: module 'gaps' has no attribute 'build'
 - quiver_mirror: 95/129 gates closed; containers not solid both ways: ['W0']
 - quiver_onehost: 82/120 gates closed; containers not solid both ways: ['W0']
 - TEETH: all PASS
+
+## AUTO turn 2026-11-30 21:07
+- quiver_mirror: 95/129 gates closed; containers not solid both ways: ['p']
+- quiver_onehost: 82/120 gates closed; containers not solid both ways: ['W0']
+- TEETH: all PASS

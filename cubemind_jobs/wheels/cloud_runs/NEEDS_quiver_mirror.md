@@ -7,8 +7,8 @@
 
 ## Containers (fit windows a derivation must land in): {'n/a': 2, 'open': 34, 'empty': 1}
 - knob_branch: window (1e-06, 1.0) -> derive branch_derived (G27)
-- knob_MN3: window (4266000000000.0, 4455000000000.0) -> derive MN3_derived (G49)
-- knob_cpAD: window (0.54, 1.0) -> derive cpAD_derived (G24)
+- knob_MN3: window (4148000000000.0, 4456000000000.0) -> derive MN3_derived (G49)
+- knob_cpAD: window (0.5001, 1.0) -> derive cpAD_derived (G24)
 - knob_eps_up: window (0.0001, 1.0) -> derive eps_up_derived (G48)
 - knob_eps_down: window (0.0001, 1.0) -> derive eps_down_derived (G48)
 - knob_eps_lepton: window (0.05067, 0.0684) -> derive eps_lepton_derived (G48)
@@ -28,13 +28,13 @@
 - knob_n_dark: window (0.001923, 0.01408) -> derive n_dark_derived (G57)
 - knob_Li7: window (2.406, 5.594) -> derive Li7_derived (G58)
 - knob_OmegaL: window (0.6701, 0.6993) -> derive OmegaL_derived (G45)
-- knob_S8: window (0.02284, 0.03116) -> derive S8_derived (G22)
+- knob_S8: window (0.02284, 0.03108) -> derive S8_derived (G22)
 - knob_beta: window (0.163, 0.391) -> derive beta_derived (G59)
 - knob_W0flux: window (0.5, 1.0) -> derive W0flux_derived (G26)
 - knob_EWSB: window (1e-12, 1.0) -> derive EWSB_derived (G44)
-- knob_hid: window (0.001, 0.6206) -> derive hid_derived (G61)
-- knob_w0: window (-0.8417, -0.7333) -> derive w0_derived (G62)
-- knob_wa: window (-1.0, -0.5) -> derive wa_derived (G62)
+- knob_hid: window (0.001, 0.6249) -> derive hid_derived (G61)
+- knob_w0: window (-0.7875, -0.709) -> derive w0_derived (G62)
+- knob_wa: window (-3.0, 1.0) -> derive wa_derived (G62)
 - knob_dark_sign: window (1.0, 1.0) -> derive dark_sign_derived (G27)
 - knob_zGM: window None -> derive zGM_derived (G63)
 - knob_zD: window None -> derive zD_derived (G27)
@@ -43,9 +43,9 @@
 - knob_M1: EMPTY - no value works; a different mechanism is needed (G24)
 
 ## Breath
-- not solid both ways (two homes or leaning): ['knob_cpAD', 'W0', 'g_s']
-- couplings between rings (joint breath): ['knob_cpAD', 'W0', 'g_s', 'dark_mismatch']
+- not solid both ways (two homes or leaning): ['W0']
+- couplings between rings (joint breath): ['knob_wa', 'p', 'dark_mismatch', 'knob_w0']
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 197, 'working': 5, 'closed': 63}
-## Teething: {'T5 gates': "closed but should not be []; gate cards out of step with lenses ['U57:plasma', 'U58:drift', 'U59:coupled']"}
+## Gap map: {'open': 212, 'working': 5, 'closed': 66}
+## Teething: all PASS

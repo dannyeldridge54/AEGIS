@@ -10,14 +10,14 @@ Counts: {'walls': 31, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
 | U38:radiative_EWSB | EDGE | knob_EWSB | derivation - the sign of the soft terms for radiative EWSB (G44) |
-| U40:nu_inverse | EDGE | knob_MN3, knob_MN2 | derivation - the heavy neutrino partners (G49) |
-| U40:nu_osc_scale | OUT | W0, g_s, knob_MN3 | derivation - the heavy neutrino partners (G49) |
+| U40:nu_inverse | EDGE | g_s, knob_MN3 | derivation - the heavy neutrino partners (G49) |
+| U40:nu_osc_scale | OUT | g_s, knob_MN3 | derivation - the heavy neutrino partners (G49) |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |
 | U42:CKM | EDGE | knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:PMNS | OUT | knob_pmns12, knob_pmns13, knob_pmns23 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:down_masses | OUT | knob_eps_up, knob_q_up, knob_ckm12, knob_pmns12 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:lepton_masses | OUT | knob_eps_up, knob_q_up, knob_ckm12, knob_pmns12 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
-| U42:nu_split | OUT | knob_MN2, knob_MN3 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
+| U42:nu_split | OUT | knob_MN2 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:up_masses | OUT | knob_eps_up, knob_q_up, knob_ckm12, knob_pmns12 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U43:neutron_lifetime_beam | EDGE | knob_n_dark | experiment/mechanism - beam-bottle gap; dark leak closed (C176), knob G57 |
 | U44:BBN_elements_Li7H | OUT | knob_Li7 | mechanism - lithium-7 destruction (G58) |
@@ -42,15 +42,15 @@ Counts: {'walls': 31, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 |---|---|---|---|
 | knob_tauY | open | [85.341579335817, 89.93103348692019] | G33 |
 | knob_branch | open | [1e-06, 1.0] | G27 |
-| knob_MN3 | open | [8334998129445.091, 8979835474635.143] | G49 |
-| knob_cpAD | open | [0.04050326813147028, 1.0] | G24 |
+| knob_MN3 | open | [7773580989313.214, 9695745262989.744] | G49 |
+| knob_cpAD | open | [0.0428516728544169, 1.0] | G24 |
 | knob_eps_up | open | [0.0031743645876343156, 0.004269666712781552] | G48 |
 | knob_eps_down | open | [0.0001, 1.0] | G48 |
 | knob_eps_lepton | open | [0.050670957920210626, 0.06839731642965452] | G48 |
-| knob_q_up | open | [1.0862278959443377, 1.1034049736175788] | G48 |
-| knob_q_down | open | [0.6475274397410036, 0.6508195888429555] | G48 |
-| knob_q_lepton | open | [0.7461667970449928, 0.7680859844815352] | G48 |
-| knob_MN2 | open | [18747595646834.223, 21643854157029.51] | G49 |
+| knob_q_up | open | [1.0711839975488822, 1.0947827468804667] | G48 |
+| knob_q_down | open | [0.6341220619988909, 0.6508195888429555] | G48 |
+| knob_q_lepton | open | [0.7409816993555768, 0.7625465496326544] | G48 |
+| knob_MN2 | open | [19433133456778.297, 22411802588898.215] | G49 |
 | knob_btau | open | [1.215100113667656, 2.214041141147945] | G48 |
 | knob_ckm12 | open | [0.18008010687044518, 0.2701199574521891] | G48 |
 | knob_ckm23 | open | [0.03354419302383059, 0.050315823851729696] | G48 |
@@ -69,7 +69,7 @@ Counts: {'walls': 31, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 | knob_NO3 | open | [0.5, 64.0] | G60 |
 | knob_EWSB | open | [1e-12, 1.0] | G44 |
 | knob_M1 | empty | None | G24 |
-| knob_hid | open | [0.0024974227292622305, 0.46717985686207664] | G61 |
+| knob_hid | open | [0.002562039204890517, 0.4624306641660138] | G61 |
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
 | knob_dark_sign | open | [1.0, 1.0] | G27 |
