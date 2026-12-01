@@ -44,7 +44,10 @@
    "dark_photon_plasma": 1.0,
    "knob_mgD": null,
    "hid_balance": 1.0,
-   "knob_hid": null
+   "knob_hid": null,
+   "mu_tau_mirror": 1.0,
+   "knob_pmns23": null,
+   "knob_nuCP": null
   }
  },
  "passes": [

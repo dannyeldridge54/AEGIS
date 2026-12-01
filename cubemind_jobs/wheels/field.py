@@ -211,6 +211,8 @@ def strings(master, src, branch):
     if master.get('vD_ratio') is not None:   # C151 (PREREG_C151_DARK_MIRROR): exact quiver copy broken by one number -> the three dilations are strings
         import darkmirror as DM_; _D = DM_.dilations(master['vD_ratio']); master = dict(master, dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'])
         d.update(dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'], dD_h=master['vD_ratio'], LamD_ratio=_D['Lambda_dark']/_D['Lambda_vis'])
+    if master.get('mu_tau_mirror'):   # C335: mu-tau reflection symmetry fixes the neutrino twist: sin^2 theta23 = 1/2, delta_CP = 270 deg
+        d['knob_pmns23'] = 0.5; d['knob_nuCP'] = 270.0
     if master.get('hid_balance'):   # C331: hidden condensate at the balance point of the soft and string scales, Lambda = sqrt(m_soft M_s)
         import scales as SCH; _ms = d['m32']*Vol**(-d['seq_power']); _Ms = SCH.MS(Vol, d.get('gs_m', _GS)); d['knob_hid'] = math.sqrt(_ms*_Ms)/(MP*(master.get('W0', 10.0)/Vol**2)**(1/3))
     if master.get('dark_photon_plasma') and all(k in d for k in ('dD_a', 'dD_e', 'dD_p')):   # C328: dark photon mass = dark plasma frequency at dark recombination (the binding epoch)
@@ -271,7 +273,7 @@ def strings(master, src, branch):
     if master.get('knob_w0'): d['w0_thread'] = master['knob_w0']   # C162: dark energy not from the thread
     if master.get('knob_wa') is not None and master.get('knob_w0'): d['wa_thread'] = master['knob_wa']
     for k_ in KNOB_ARGS:   # C162: every knob reaches its unit (0 = off); C328: a value a rail derived above is kept
-        if not ((k_ == 'knob_mgD' and master.get('dark_photon_plasma') and d.get('knob_mgD')) or (k_ == 'knob_hid' and master.get('hid_balance') and d.get('knob_hid'))): d[k_] = master.get(k_) or 0.0
+        if not ((k_ == 'knob_mgD' and master.get('dark_photon_plasma') and d.get('knob_mgD')) or (k_ == 'knob_hid' and master.get('hid_balance') and d.get('knob_hid')) or (k_ in ('knob_pmns23', 'knob_nuCP') and master.get('mu_tau_mirror') and d.get(k_))): d[k_] = master.get(k_) or 0.0
     for s_ in ('up', 'down', 'lepton'):
         d[f'knob_eps_{s_}'] = master.get(f'knob_eps_{s_}') or 0.0; d[f'knob_q_{s_}'] = master.get(f'knob_q_{s_}') or 0.0   # 0 = off (the memory layer stores floats)
     d.setdefault('nu_m3_knob', 0.0)

@@ -3493,3 +3493,7 @@ The dark-ion mean free path is λ = 1/(ρ σ/m), using U57's σ/m.
 - **C334 poll.** Each of MN2, MN3, nuCP, q_up, q_down and κ was nudged by ±5%.
   - None of them moves any of the last three EDGE lights: the LVS barrier, the NIST beam neutron lifetime (−2.62σ) and the scalar axion are unchanged.
   - The nudges flip only their own sector's lights: ν splitting and oscillation scale, the CMB through Σm_ν, the quark masses, n–p and the CKM.
+
+## C335: the neutrino twist as a mirror, μ–τ reflection (Danny 16:15; 2026-12-01): PASS, adopted (22 knobs)
+- sin²θ23 = 1/2 and δ = 270°, with the board unchanged. Against the data: δ is 0.1σ away and θ23 is 1.2σ away.
+- DUNE and Hyper-K will test it.
