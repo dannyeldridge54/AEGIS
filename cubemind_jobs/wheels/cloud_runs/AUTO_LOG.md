@@ -364,3 +364,24 @@ AttributeError: module 'gaps' has no attribute 'build'
 - quiver_onehost gate U64:portal_higgs: None -> OPEN
 - quiver_onehost: 81/123 gates closed; containers not solid both ways: none
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T6 numbers   FAIL  crashed []; non-finite outputs ['U64 portals stay cold after the last reheating (C205).lam_max_contact', 'U64 portals stay cold after the last reheating (C205).lam_max_mixing'] | quiver_onehost  T6 numbers   FAIL  crashed []; non-finite outputs ['U64 portals stay cold after the last reheating (C205).lam_max_contact', 'U64 portals stay cold after the last reheating (C205).lam_max_mixing']
+
+## SLOW track 2026-12-01 00:06
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+- metronome quiver_mirror: swing 1 in moved 3 amp 2.123; swing 2 out moved 8 amp 6.136; swing 3 in moved 5 amp 0.593; swing 4 out moved 5 amp 0.893 -> still ticking
+- metronome quiver_onehost: swing 1 in moved 0 amp 0.000 -> settled
+
+## AUTO turn 2026-12-01 00:07
+- POST quiver_mirror FAILED: m else math.exp(-(m/T - 1)))/H(T) for T in Ts); return x, 1/math.sqrt(x1)
+                                                                                                                                                                        ~^~~~~~~~~~~~~~
+ZeroDivisionError: float division by zero
+
+- POST quiver_onehost FAILED: m else math.exp(-(m/T - 1)))/H(T) for T in Ts); return x, 1/math.sqrt(x1)
+                                                                                                                                                                        ~^~~~~~~~~~~~~~
+ZeroDivisionError: float division by zero
+
+- quiver_mirror: 90/132 gates closed; containers not solid both ways: none
+- quiver_onehost: 81/123 gates closed; containers not solid both ways: none
+- TEETH FAIL (verdicts held until fixed):                                                                                                                                               ~^~~~~~~~~~~~~~
+ZeroDivisionError: float division by zero
+
