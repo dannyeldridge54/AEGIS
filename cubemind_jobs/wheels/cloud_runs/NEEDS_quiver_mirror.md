@@ -47,5 +47,5 @@
 - couplings between rings (joint breath): []
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 224, 'closed': 83, 'working': 5}
-## Teething: all PASS
+## Gap map: {'open': 223, 'closed': 84, 'working': 5}
+## Teething: {'T2 wiring': "unwired dials []; loose data/strings ['T_AD_eff']"}
