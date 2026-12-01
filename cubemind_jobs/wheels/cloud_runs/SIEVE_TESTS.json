@@ -23,7 +23,7 @@
  },
  "T2": {
   "PASS": true,
-  "seconds": 0.4,
+  "seconds": 0.5,
   "info": {
    "u72": 0.00082445528985408,
    "mw": -0.5634287786987168
@@ -36,12 +36,12 @@
    "unplaced": [],
    "nodes": 730,
    "terms": 319,
-   "seconds": 0.69
+   "seconds": 0.65
   }
  },
  "T4": {
   "PASS": true,
-  "seconds": 0.3,
+  "seconds": 0.4,
   "info": {
    "rings": [
     "R1",
@@ -79,7 +79,7 @@
  },
  "T7": {
   "PASS": true,
-  "seconds": 1.5,
+  "seconds": 1.4,
   "info": {
    "examine": true,
    "fit": true,
@@ -99,12 +99,12 @@
   "info": {
    "recovered": 1.0,
    "rerun_improved": 0,
-   "seconds": 0.2
+   "seconds": 0.21
   }
  },
  "T10": {
   "PASS": true,
-  "seconds": 5.3,
+  "seconds": 4.7,
   "info": {
    "seq_markov": true,
    "seq_odd_fib": true,
