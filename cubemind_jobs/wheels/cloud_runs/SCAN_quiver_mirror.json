@@ -69,7 +69,7 @@
   {
    "lane": "5 particles/Higgs/SUSY",
    "counts": {
-    "IN": 64,
+    "IN": 65,
     "EDGE": 5,
     "OUT": 0
    },
@@ -78,7 +78,7 @@
   {
    "lane": "6 flavour",
    "counts": {
-    "IN": 70,
+    "IN": 71,
     "EDGE": 7,
     "OUT": 5
    },
@@ -93,7 +93,7 @@
   {
    "lane": "7 dark sector",
    "counts": {
-    "IN": 80,
+    "IN": 81,
     "EDGE": 8,
     "OUT": 6
    },
@@ -104,7 +104,7 @@
   {
    "lane": "8 baryogenesis",
    "counts": {
-    "IN": 80,
+    "IN": 81,
     "EDGE": 8,
     "OUT": 6
    },
@@ -113,7 +113,7 @@
   {
    "lane": "9 BBN/CMB/late",
    "counts": {
-    "IN": 92,
+    "IN": 93,
     "EDGE": 10,
     "OUT": 7
    },
@@ -124,7 +124,7 @@
   {
    "lane": "10 atoms/light",
    "counts": {
-    "IN": 99,
+    "IN": 100,
     "EDGE": 10,
     "OUT": 7
    },
@@ -275,7 +275,9 @@
    "role": "assumption",
    "v0": 1.0,
    "flips": [],
-   "wave": [],
+   "wave": [
+    "U56"
+   ],
    "best_score": 164,
    "reservoir": [
     0.001,
@@ -290,7 +292,16 @@
    ],
    "reach": {
     "geometry": [],
-    "strings": [],
+    "strings": [
+     "LamD_ratio",
+     "Vol",
+     "alphaEM_inv_MZ",
+     "dD_a",
+     "dD_e",
+     "dD_p",
+     "knob_q_down",
+     "knob_q_up"
+    ],
     "registry": []
    }
   },
@@ -1669,6 +1680,7 @@
     "U5",
     "U52",
     "U54",
+    "U56",
     "U6",
     "U7",
     "U9"
@@ -1698,18 +1710,25 @@
     ],
     "strings": [
      "H_INF",
+     "LamD_ratio",
      "M_PS",
      "M_s_in",
      "T_rh",
      "Vol",
      "W0",
      "W0_m",
+     "alphaEM_inv_MZ",
      "alpha_G_inv",
      "chi",
+     "dD_a",
+     "dD_e",
+     "dD_p",
      "dN_base",
      "gs_m",
      "knob_EWSB",
      "knob_hid",
+     "knob_q_down",
+     "knob_q_up",
      "m32",
      "mnu1_pred_eV",
      "nu_m3_knob",
@@ -1757,6 +1776,7 @@
     "U5",
     "U52",
     "U54",
+    "U56",
     "U6",
     "U7",
     "U9"
@@ -1788,18 +1808,25 @@
     ],
     "strings": [
      "H_INF",
+     "LamD_ratio",
      "M_PS",
      "M_s_in",
      "T_rh",
      "Vol",
      "W0",
      "W0_m",
+     "alphaEM_inv_MZ",
      "alpha_G_inv",
      "chi",
+     "dD_a",
+     "dD_e",
+     "dD_p",
      "dN_base",
      "gs_m",
      "knob_EWSB",
      "knob_hid",
+     "knob_q_down",
+     "knob_q_up",
      "m32",
      "mnu1_pred_eV",
      "nu_m3_knob",
@@ -1849,7 +1876,8 @@
     "U25",
     "U38",
     "U39",
-    "U54"
+    "U54",
+    "U56"
    ],
    "best_score": 164,
    "reservoir": [
@@ -1877,10 +1905,17 @@
     ],
     "strings": [
      "H_INF",
+     "LamD_ratio",
      "T_rh",
      "Vol",
+     "alphaEM_inv_MZ",
      "alpha_G_inv",
+     "dD_a",
+     "dD_e",
+     "dD_p",
      "knob_EWSB",
+     "knob_q_down",
+     "knob_q_up",
      "m32",
      "mnu1_pred_eV",
      "ps_restored",
