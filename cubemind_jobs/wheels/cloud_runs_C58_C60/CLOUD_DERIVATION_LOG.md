@@ -3497,3 +3497,6 @@ The dark-ion mean free path is λ = 1/(ρ σ/m), using U57's σ/m.
 ## C335: the neutrino twist as a mirror, μ–τ reflection (Danny 16:15; 2026-12-01): PASS, adopted (22 knobs)
 - sin²θ23 = 1/2 and δ = 270°, with the board unchanged. Against the data: δ is 0.1σ away and θ23 is 1.2σ away.
 - DUNE and Hyper-K will test it.
+
+## C336: mass-varying neutrinos for the dark-energy drift (2026-12-01): MISS
+- With Ω_ν = 0.0015 the coupled fluid gives w ≈ −1 (wa about +0.04). Neutrinos are too light to drive the drift.
