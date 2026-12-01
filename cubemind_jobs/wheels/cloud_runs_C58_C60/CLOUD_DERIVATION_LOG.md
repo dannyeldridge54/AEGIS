@@ -1573,3 +1573,20 @@ sigma/m <= 1 cm^2/g used by U48 is the strict end of the cluster/dwarf range; wh
 - 3 hits, all explained: M_soft = v_D (built in: r = M_soft/v), H_inf ~ m_inflaton (built in: m = 0.866 H), m_mu ~ m_s (a known coincidence of the data, not the model).
 - Cross-candidate: one-host's nu_3 partner container lands on the mirror's Pati-Salam scale (ratio 1.11) and its nu_2 partner near the mirror's gravitino mass (0.82).
   Expected ~0.5 such matches by chance out of 46; found 2 (p ~ 0.08) - a mild hint, consistent with the earlier one (M_N3 ~ M_P Vol^-7/6). Not a claim.
+
+## C179 — the unexplained telescope numbers against the field (exploratory map, no new fit; 2026-11-30)
+Each open anomaly, what the wheel gives, and what it would need. Numbers from the wheel units already locked (C132 song, C152 darkmirror, C176/C177); no knob was turned to match.
+
+| Anomaly (telescope) | Size seen | Wheel gives | Verdict |
+|---|---|---|---|
+| H0 (SH0ES vs CMB) | 73 vs 67-68 | 68.05 +- 0.54 with no H0 notes -> 4.3 sigma | NOT explained (sides with CMB) |
+| S8 clumping (DES Y6, KiDS) | ~2-3% low | 3.6 sigma vs DES Y6 unless knob_S8 suppresses 2.3-3.1% | knob only, no derivation |
+| CMB birefringence (Planck) | ~0.34 deg | no rolling axion on the field | NOT explained |
+| Lithium-7 (BBN) | x3 too much | needs x2.4-5.6 destruction; no channel | NOT explained (knob) |
+| Dwarf-galaxy cores (cusp/core) | sigma/m ~1-10 cm2/g at low v | dark atoms: r=382 -> 61, r=1969 -> 0.87, derived r=4.9e7 -> 5e-14 cm2/g | EDGE: works only near the dark-Higgs ratio r~1000-2000, not at the derived r |
+| EDGES 21 cm dip | 2x deeper | kinetic mixing eps <= 1e-9 -> no extra cooling | predicts NO excess (consistent with SARAS-3 null) |
+| JWST early bright galaxies | too many, too early | nothing extra | NOT explained |
+| DESI evolving dark energy | 1.1-1.6 sigma on the wheel | SN-robust weak hint; reionization tau=0.09 halves it | weak, not a field signal |
+| Neutron lifetime (beam vs bottle) | ~9 s | dark leak closed (m_pD > m_n) | NOT from the dark wall |
+
+**Pattern.** Only one anomaly lines up with the field: the dark-atom collision strength. The same r ~ 2000 that the one-asymmetry near miss (C177) asked for gives ~1 cm2/g, which is the size dwarf-galaxy cores want. At the derived r (4.9e7) it is gone. So the one place the telescopes and the field touch is the dark-Higgs ratio r: if r sits near 10^3 instead of 10^7.7, the field would explain cores AND come within a factor ~2.6 of one shared asymmetry. That is a hypothesis to lock (velocity-dependent sigma/m curve vs cluster bound < ~0.1-1 cm2/g), not a result. Everything else on the list is either unexplained by the field or handled only by a knob.
