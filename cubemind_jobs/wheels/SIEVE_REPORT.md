@@ -1,4 +1,4 @@
-# Sieve report (2026-12-01 10:46)
+# Sieve report (2026-12-01 11:04)
 
 ## quiver_onehost_lbu: score 12, not IN ['U36:O3_poles', 'U39:lvs_barrier', 'U63:scalar_axion']
 - Fit: χ²/dof 1.24 over 32 data pulls (p 0.2); 1.4 EDGE expected by chance.

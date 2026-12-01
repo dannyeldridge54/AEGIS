@@ -29,9 +29,17 @@ def cycle(code_changed=True, log=print):
     try: out = json.loads(r.stdout.strip().splitlines()[-1])
     except Exception: out = dict(events=[f'sieve.cycle FAILED rc {r.returncode}: {(r.stderr or r.stdout)[-400:]}'], timing={})
     ev += out['events']; tm.update(out.get('timing', {}))
-    t1 = time.time()
-    for c in CANDS: sh(sys.executable, 'post.py', c, t=1800)
-    sh(sys.executable, 'needs.py', *CANDS); sh(sys.executable, 'gaptable.py', *CANDS); tm['bookkeeping'] = round(time.time() - t1, 1)
+    t1 = time.time()   # speed (Danny 11:06): bookkeeping only for candidates whose inputs changed, two at a time (both cores)
+    todo = [c for c in CANDS if _post_key(c) != _POSTK.get(c)]
+    for i in range(0, len(todo), 2):
+        ps = [subprocess.Popen([sys.executable, 'post.py', c], cwd=HERE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL) for c in todo[i:i + 2]]
+        for p_ in ps:
+            try: p_.wait(timeout=1800)
+            except subprocess.TimeoutExpired: p_.kill()
+    for c in todo: _POSTK[c] = _post_key(c)
+    if todo: sh(sys.executable, 'needs.py', *CANDS); sh(sys.executable, 'gaptable.py', *CANDS)
+    tm['bookkeeping'] = round(time.time() - t1, 1); ev.append(f'bookkeeping for {len(todo)} of {len(CANDS)} candidates (the rest unchanged)')
+    _background(ev)
     if code_changed:
         t1 = time.time(); r = sh(sys.executable, 'controls.py'); n_pass = r.stdout.count(' PASS'); fails = [l for l in r.stdout.splitlines() if 'FAIL' in l]
         ev.append(f'controls {n_pass} PASS' + (f'; FAIL {fails[:4]}' if fails else '')); tm['controls'] = round(time.time() - t1, 1)
@@ -50,6 +58,16 @@ def cycle(code_changed=True, log=print):
     subprocess.run(['git', 'add', '-A', 'cubemind_jobs/wheels', 'theory', 'field_tests/rules'], cwd=REPO, capture_output=True)
     subprocess.run(['git', 'commit', '-qm', msg], cwd=REPO, capture_output=True); subprocess.run(['git', 'push', '-q', 'origin', 'cloud-C58-C60'], cwd=REPO, capture_output=True)
     log(f'SIEVE cycle {stamp}', *ev, sep='\n  ', flush=True); return ev
+
+_POSTK = {}
+def _post_key(c):   # what post.py's outputs depend on: the code, the config/registry/goalposts and this candidate's state of record
+    fs = sorted(glob.glob(os.path.join(HERE, '*.py'))) + [os.path.join(HERE, x) for x in ('data_registry.json', 'wheel_config.json', 'goalposts.json')] + [os.path.join(HERE, 'cloud_runs', f'C191_fitall_{c}.json')]
+    return hashlib.sha1(''.join(f'{f}:{os.path.getmtime(f)}' for f in fs if '_pre_' not in f and os.path.exists(f)).encode()).hexdigest()[:12]
+
+def _background(ev):
+    """slow, cacheable jobs leave the cycle: each runs detached only when its own input key changed (explorer export, CMB refit, MCMC error bars)"""
+    import sieve.jobs as JB
+    for name, started in JB.kick().items(): ev.append(f'background {name}: ' + ('started (inputs changed)' if started else 'cache current'))
 
 def sync():
     os.makedirs(os.path.join(W, 'sieve', 'specs'), exist_ok=True)

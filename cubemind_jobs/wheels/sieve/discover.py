@@ -21,6 +21,39 @@ def monomial(X, y, names):
     r2 = 1 - np.mean((pred - y)**2)/max(np.var(y), 1e-300)
     return dict(expr=str(e), r2=float(r2), size=len(names) + 1, log_mode='monomial')
 
+
+def _two_mon(X, y, names):
+    import sympy as sp, itertools
+    if len(names) > 3 or not np.all(X > 0): return None
+    ex = [-2, -1, 0, 1, 2]; mons = [p for p in itertools.product(ex, repeat=len(names)) if any(p)]
+    L = np.log(X); B = {p: np.exp(L @ np.array(p, float)) for p in mons}; best = None
+    for a, b in itertools.combinations(mons, 2):
+        A = np.column_stack([B[a], B[b]]); c, *_ = np.linalg.lstsq(A, y, rcond=None); res = np.max(np.abs(A @ c - y))/max(np.max(np.abs(y)), 1e-300)
+        if res < 1e-9 and (best is None or res < best[0]): best = (res, a, b, c)
+    if not best: return None
+    _, a, b, c = best; S = [sp.Symbol(n) for n in names]; mk = lambda p: sp.Mul(*[s_**k for s_, k in zip(S, p)])
+    return sp.nsimplify(c[0], [sp.pi], tolerance=1e-6*abs(c[0]))*mk(a) + sp.nsimplify(c[1], [sp.pi], tolerance=1e-6*abs(c[1]))*mk(b)
+
+def transformed(X, y, names):
+    """AI-Feynman-style cheap tricks before GP: a transform of y (none, y^2, sqrt y, 1/y, log y) that is a monomial or a sum of two monomials
+    (exponents in {-2..2}, up to 3 variables); exact least squares, then inverted and checked on the original y"""
+    import sympy as sp
+    T = [('y', lambda v: v, lambda e: e), ('y**2', lambda v: v**2, lambda e: sp.sqrt(e)), ('sqrt(y)', lambda v: np.sqrt(v) if np.all(v > 0) else None, lambda e: e**2),
+         ('1/y', lambda v: 1/v, lambda e: 1/e), ('log(y)', lambda v: np.log(v) if np.all(v > 0) else None, lambda e: sp.exp(e))]
+    for nm, f, inv in T:
+        z = f(y)
+        if z is None or not np.all(np.isfinite(z)): continue
+        m = monomial(X, z, names) if nm != 'y' else None
+        cand = [sp.sympify(m['expr'])] if m and m['r2'] > 1 - 1e-9 else []
+        if not cand:
+            t2 = _two_mon(X, z, names)
+            if t2 is not None: cand = [t2]
+        for e0 in cand:
+            e = inv(e0); g = sp.lambdify([sp.Symbol(n) for n in names], e, 'numpy'); pr = np.asarray(g(*X.T), float)*np.ones(len(y))
+            r2 = 1 - np.mean((pr - y)**2)/max(np.var(y), 1e-300)
+            if r2 > 1 - 1e-9: return dict(expr=str(e), r2=float(r2), size=len(names) + 2, log_mode='transform ' + nm)
+    return None
+
 def discover(X, y, names, generations=12, population=600, seed=0, time_limit=30):
     """returns the best expression (sympy text), R^2 on held-out data, and its size"""
     from gplearn.genetic import SymbolicRegressor
@@ -30,6 +63,8 @@ def discover(X, y, names, generations=12, population=600, seed=0, time_limit=30)
     n = len(y); idx = np.random.default_rng(seed).permutation(n); tr, te = idx[:int(.75*n)], idx[int(.75*n):]
     m0 = monomial(X, y, names)
     if m0 and m0['r2'] > 1 - 1e-9: return m0
+    m1 = transformed(X, y, names)
+    if m1: return m1
     best = None; t0 = time.time()
     for ylog in (False, True):   # many physics laws are products of powers: also try log(y) on log-features when all are positive
         if ylog and (np.any(y <= 0) or np.any(X <= 0)): continue
@@ -83,7 +118,7 @@ def bench(limit=None, n=600, seed=1):
         print(rows[-1]['name'], round(b['r2'], 6), 'EXACT' if exact else '', b['expr'][:80], flush=True)
     ok = [r for r in rows if 'r2' in r]
     out = dict(n=len(rows), solved_exact=sum(r['exact'] for r in ok), r2_gt_0_9999=sum(r['r2'] > 0.9999 for r in ok), r2_gt_0_99=sum(r['r2'] > 0.99 for r in ok),
-               rows=rows, method='cheapest first: monomial log-linear fit with snapped exponents/constants; else gplearn GP (pop 600, 12 gens, parsimony 1e-3, plain and log modes, 30 s cap); 600 points, 75/25 split; exact = sympy-equivalent to the truth',
+               rows=rows, method='cheapest first: monomial log-linear fit with snapped exponents/constants; then transforms of y (y^2, sqrt, 1/y, log) and sums of two monomials; else gplearn GP (pop 600, 12 gens, parsimony 1e-3, plain and log modes, 30 s cap); 600 points, 75/25 split; exact = sympy-equivalent to the truth',
                note='SRBench reports AI Feynman-dataset exact-solution rates of roughly 20-70 % across modern SR methods; plain GP is near the low end')
     json.dump(out, open(os.path.join(HERE, 'cloud_runs', 'DISCOVER_FEYNMAN.json'), 'w'), indent=1, default=str); return out
 

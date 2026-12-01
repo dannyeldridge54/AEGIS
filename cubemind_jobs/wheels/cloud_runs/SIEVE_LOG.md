@@ -284,3 +284,17 @@
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T8 mirror    FAIL  differ ['gates.py', 'c296_mcmc.py', 'controls.py']; not in repo [] | quiver_onehost  T8 mirror    FAIL  differ ['gates.py', 'c296_mcmc.py', 'controls.py']; not in repo [] | quiver_onehost_bu T8 mirror    FAIL  differ ['gates.py', 'c296_mcmc.py', 'controls.py']; not in repo [] | quiver_onehost_lbu T8 mirror    FAIL  differ ['gates.py', 'c296_mcmc.py', 'controls.py']; not in repo []
 - drift check: none
 - timing build 3.1s parity 3.3s fit 20.0s intake 0.0s report+map 24.8s dissect 5.0s lens 201.4s inventory 2.8s bookkeeping 80.3s controls 13.2s teeth 12.8s total 376.7s
+
+## SIEVE cycle 2026-12-01 11:07
+- PARITY PASS / SIGN PASS
+- quiver_onehost_lbu: score 12 (island holds); not IN ['U36:O3_poles', 'U39:lvs_barrier', 'U63:scalar_axion']; chi2/dof 1.24 (p 0.2); n_eff 9; dead 18
+- quiver_onehost: score 56 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U57:cores', 'U63:scalar_axion']; chi2/dof 1.50 (p 0.07); n_eff 12; dead 23
+- quiver_onehost_bu: score 72 (island holds); not IN ['U36:O3_poles', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U4:n_s', 'U53:a2_a3_meet', 'U57:cores', 'U63:scalar_axion', 'U72:lyman_alpha']; chi2/dof 2.46 (p 0.00022); n_eff 11; dead 19
+- quiver_mirror: score 148 (island holds); not IN ['U29:breaking_during_inflation', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_CP', 'U42:nu_split', 'U42:up_masses', 'U55:knob_down', 'U55:knob_lepton', 'U55:knob_up', 'U63:scalar_axion']; chi2/dof 1.54 (p 0.063); n_eff 13; dead 17
+- lens: 14 cells, 0 Holm hits
+- inventory: preregs_no_sha 2
+- controls 43 PASS
+- sieve tests 10/10 PASS
+- TEETH: all PASS
+- drift check: none
+- timing build 2.0s parity 2.1s fit 16.5s intake 0.0s report+map 25.6s dissect 4.9s lens 2.0s inventory 3.0s bookkeeping 82.2s controls 10.1s sieve tests 34.9s teeth 9.1s total 201.1s

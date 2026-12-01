@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "t": "2026-12-01 10:50",
+ "t": "2026-12-01 11:04",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1503,15 +1503,6 @@
    "note": "",
    "prepared": []
   },
-  "gap_plan.py not in the repo copy": {
-   "source": "M repo sync",
-   "kind": "wiring",
-   "closes": "copy and commit",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U36:birefringence": {
    "source": "referee gate",
    "kind": "gate",
@@ -2241,6 +2232,15 @@
    "note": "",
    "prepared": []
   },
+  "gap_plan.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 11:04",
+   "prepared": []
+  },
   "G50 dark wall uses tadpole room": {
    "source": "D goalpost",
    "kind": "geometry",
@@ -2689,8 +2689,8 @@
    "kind": "derivation",
    "closes": "room left after both walls; does 24 + mirror still fit?",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G50 closed",
+   "status": "closed",
+   "note": "opened when G50 closed | closed by the wheel 2026-12-01 11:04",
    "prepared": []
   },
   "[G51 opened] dark D7 placement": {
@@ -2698,8 +2698,8 @@
    "kind": "derivation",
    "closes": "dark D7 placement",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G51 closed",
+   "status": "closed",
+   "note": "opened when G51 closed | closed by the wheel 2026-12-01 11:04",
    "prepared": []
   },
   "[G51 opened] dark Higgs and the dark electroweak scale": {
@@ -2707,8 +2707,8 @@
    "kind": "derivation",
    "closes": "dark Higgs and the dark electroweak scale",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G51 closed",
+   "status": "closed",
+   "note": "opened when G51 closed | closed by the wheel 2026-12-01 11:04",
    "prepared": []
   }
  }
