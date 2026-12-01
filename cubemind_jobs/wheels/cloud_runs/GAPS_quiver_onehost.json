@@ -727,7 +727,9 @@
    "vol_balance_max"
   ],
   "unwired": [
-   "infl_Nstar"
+   "infl_Nstar",
+   "loop_a",
+   "loop_lambda"
   ]
  },
  "goalposts_open": [

@@ -1,8 +1,8 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_mirror`
-Generated 2026-12-01 17:02 by equation.py from the live wheel. Lights: **{'IN': 131, 'EDGE': 6, 'OUT': 5}**.
+Generated 2026-12-01 17:13 by equation.py from the live wheel. Lights: **{'IN': 131, 'EDGE': 6, 'OUT': 5}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
-One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 63 master choices; everything else flows along strings and is scored by 145 lenses against 129 registry anchors plus 1645 cosmological notes.
+One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 66 master choices; everything else flows along strings and is scored by 145 lenses against 129 registry anchors plus 1645 cosmological notes.
 
 ## 1. Geometry (DERIVED from the host)
 - Host `adf9c88ce30c:x1`: chi_eff = 72, D3 room 264, O7 spin 0, isolated O3 1, shrinkable del Pezzo point 1.
@@ -37,7 +37,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - Inflation: r = 4.9e-06 (monopoles need <= 1.1e-4, N_eff wall 4.9e-6); reheating 1.88e+07 GeV derived from the inflaton decay (kappa assumed 1).
 
 ## 6. The ledger (what is chosen vs derived)
-- **master** (63): AD_flat_n, W0, beta_dtheta, ckm12_gst, dD_nu, dark_mismatch, dark_photon_plasma, dark_seed_3vol, eps_D, eps_centre, fermion_model, flavour_vev, g_s, hid_balance, kappa_decay, knob_B, knob_Li7, knob_M1, knob_MN3, knob_OmegaL, knob_S8, knob_W0flux, knob_beta, knob_branch, knob_btau, knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd, knob_eps_down, knob_eps_lepton, knob_eps_up, knob_hid, knob_mgD, knob_n_dark, knob_nuCP, knob_pmns12, knob_pmns13, knob_pmns23, knob_q_down, knob_q_lepton, knob_q_up, knob_w0, knob_wa, knob_zD, knob_zGM, lamHD, lepton_circulant, mp_scale, mu_ratio, mu_sign, mu_tau_mirror, nH_quiver, nu1_cubic_Ms, p, r, sfermion_channel, tanb_in, theta2_D, theta_a, thread_amp, winding_running, xi_D
+- **master** (66): AD_flat_n, W0, beta_dtheta, ckm12_gst, dD_nu, dark_mismatch, dark_photon_plasma, dark_seed_3vol, eps_D, eps_centre, fermion_model, flavour_vev, g_s, hid_balance, kappa_decay, knob_B, knob_Li7, knob_M1, knob_MN3, knob_OmegaL, knob_S8, knob_W0flux, knob_beta, knob_branch, knob_btau, knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd, knob_eps_down, knob_eps_lepton, knob_eps_up, knob_hid, knob_mgD, knob_n_dark, knob_nuCP, knob_pmns12, knob_pmns13, knob_pmns23, knob_q_down, knob_q_lepton, knob_q_up, knob_w0, knob_wa, knob_zD, knob_zGM, lamHD, lepton_circulant, loop_a, loop_lambda, loop_selfconsistent, mp_scale, mu_ratio, mu_sign, mu_tau_mirror, nH_quiver, nu1_cubic_Ms, p, r, sfermion_channel, tanb_in, theta2_D, theta_a, thread_amp, winding_running, xi_D
 - **assumption** (4): beta_calibrated, cS, c_H, c_tree
 - **inherited** (3): soft_corr_sign, strings_scale, whitney_flux_ok
 - **geometry** (20): NY_d, NY_u, N_O3, Y_massless_clean, bulk_min, d7_tadpole_eff, dPn_available, fS_fold_over_v6, fold_O7_spin, fold_h21m, fold_room_whitney, higgs_genus, higgs_parity, ps_baryon_protected, ps_vectorlike, quiver_singlets, thread_on_visible, visible_local, visible_mode, yukawa_points
@@ -63,7 +63,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 
 ## 8. Referee gates: 103 closed of 149 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
 
-## 9. Open gaps: 166 (register 155 + deep 11); full list in gaps_quiver_mirror.json. Locked forward predictions: PREREG C133 (P1-P10).
+## 9. Open gaps: 169 (register 158 + deep 11); full list in gaps_quiver_mirror.json. Locked forward predictions: PREREG C133 (P1-P10).
 
 ## 10. Derived numbers reported (no lens scores them directly)
 - d_a4_aL: 0.007999

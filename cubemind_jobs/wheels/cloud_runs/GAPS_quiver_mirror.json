@@ -712,6 +712,8 @@
   ],
   "unwired": [
    "infl_Nstar",
+   "loop_a",
+   "loop_lambda",
    "quiver_higgs"
   ]
  },

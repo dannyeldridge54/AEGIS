@@ -1,0 +1,489 @@
+{
+ "knobs": [
+  "B",
+  "Li7",
+  "MN2",
+  "MN3",
+  "OmegaL",
+  "S8",
+  "beta",
+  "btau",
+  "ckm13",
+  "ckm23",
+  "ckmd",
+  "kappa",
+  "pmns12",
+  "pmns13",
+  "q_down",
+  "q_up",
+  "tauY",
+  "zD",
+  "zGM"
+ ],
+ "n_lights": 136,
+ "rank": 14,
+ "stiffness": [
+  59.90593819209707,
+  22.25811368752883,
+  17.422442889021124,
+  15.857857354560322,
+  10.294763177072575,
+  6.252071796775812,
+  4.5055071432210125,
+  4.0643551120768215,
+  2.0000002401287995,
+  1.7400875252821164,
+  1.15016942378101,
+  0.4999999999999474,
+  0.4565484086468143,
+  0.10791265723129051,
+  1.1102230246251565e-13,
+  1.0861777744711311e-16,
+  2.806766829752397e-32,
+  0.0,
+  0.0
+ ],
+ "flat_knobs": [
+  "btau",
+  "ckm13",
+  "ckm23",
+  "pmns12",
+  "pmns13"
+ ],
+ "axes": [
+  {
+   "axis": 0,
+   "stiffness": 59.90593819209707,
+   "knobs": {
+    "MN2": -0.8111,
+    "MN3": 1.0
+   },
+   "lights": [
+    "U42:nu_split",
+    "U40:nu_osc_scale",
+    "U40:nu_inverse",
+    "U74:katrin"
+   ],
+   "outward": {
+    "t": 0.02707606174062286,
+    "breaks": [
+     "U42:nu_split"
+    ]
+   },
+   "inward": {
+    "t": 0.0054152123481245725,
+    "breaks": [
+     "U40:nu_osc_scale"
+    ]
+   }
+  },
+  {
+   "axis": 1,
+   "stiffness": 22.25811368752883,
+   "knobs": {
+    "q_down": -1.0,
+    "q_up": 0.7304
+   },
+   "lights": [
+    "U56:np",
+    "U42:CKM",
+    "U42:down_masses",
+    "U55:knob_down",
+    "U42:up_masses",
+    "U55:knob_up"
+   ],
+   "outward": {
+    "t": 0.0054152123481245725,
+    "breaks": [
+     "U56:np"
+    ]
+   },
+   "inward": {
+    "t": 0.010830424696249145,
+    "breaks": [
+     "U56:np"
+    ]
+   }
+  },
+  {
+   "axis": 2,
+   "stiffness": 17.422442889021124,
+   "knobs": {
+    "MN2": -1.0,
+    "MN3": -0.8111
+   },
+   "lights": [
+    "U40:nu_osc_scale",
+    "U42:nu_split",
+    "U40:nu_inverse",
+    "U74:katrin"
+   ],
+   "outward": {
+    "t": 0.0054152123481245725,
+    "breaks": [
+     "U40:nu_osc_scale"
+    ]
+   },
+   "inward": {
+    "t": 0.11913467165874059,
+    "breaks": [
+     "U40:nu_osc_scale"
+    ]
+   }
+  },
+  {
+   "axis": 3,
+   "stiffness": 15.857857354560322,
+   "knobs": {
+    "tauY": -1.0
+   },
+   "lights": [
+    "U53:hypercharge_D7",
+    "U53:sin2w"
+   ],
+   "outward": {
+    "t": 0.03790648643687201,
+    "breaks": [
+     "U56:alpha_MZ"
+    ]
+   },
+   "inward": {
+    "t": 0.02707606174062286,
+    "breaks": [
+     "U56:alpha_MZ"
+    ]
+   }
+  },
+  {
+   "axis": 4,
+   "stiffness": 10.294763177072575,
+   "knobs": {
+    "beta": -1.0
+   },
+   "lights": [
+    "U36:birefringence"
+   ],
+   "outward": {
+    "t": 0.43863220019809035,
+    "breaks": [
+     "U36:birefringence"
+    ]
+   },
+   "inward": {
+    "t": 0.44404741254621494,
+    "breaks": [
+     "U36:birefringence"
+    ]
+   }
+  },
+  {
+   "axis": 5,
+   "stiffness": 6.252071796775812,
+   "knobs": {
+    "Li7": -1.0
+   },
+   "lights": [
+    "U44:BBN_elements_Li7H"
+   ],
+   "outward": {
+    "t": 0.5090299607237098,
+    "breaks": [
+     "U44:BBN_elements_Li7H"
+    ]
+   },
+   "inward": {
+    "t": 0.3357431655837235,
+    "breaks": [
+     "U44:BBN_elements_Li7H"
+    ]
+   }
+  },
+  {
+   "axis": 6,
+   "stiffness": 4.5055071432210125,
+   "knobs": {
+    "S8": -1.0
+   },
+   "lights": [
+    "U48:lensing_S8_KiDS",
+    "U48:lensing_S8_DES",
+    "U48:lensing_S8_Planck"
+   ],
+   "outward": {
+    "t": 0.1570411580956126,
+    "breaks": [
+     "U48:lensing_S8_DES"
+    ]
+   },
+   "inward": {
+    "t": 0.1570411580956126,
+    "breaks": [
+     "U48:lensing_S8_Planck"
+    ]
+   }
+  },
+  {
+   "axis": 7,
+   "stiffness": 4.0643551120768215,
+   "knobs": {
+    "kappa": 1.0,
+    "q_down": -0.0594,
+    "q_up": -0.0895
+   },
+   "lights": [
+    "U42:down_masses",
+    "U55:knob_down",
+    "U56:np",
+    "U42:CKM"
+   ],
+   "outward": {
+    "t": 0.14621073339936347,
+    "breaks": [
+     "U55:knob_up"
+    ]
+   },
+   "inward": {
+    "t": 0.07039776052561944,
+    "breaks": [
+     "U56:np"
+    ]
+   }
+  },
+  {
+   "axis": 8,
+   "stiffness": 2.0000002401287995,
+   "knobs": {
+    "zD": -1.0
+   },
+   "lights": [
+    "U60:moduli_split"
+   ],
+   "outward": {
+    "t": null,
+    "breaks": []
+   },
+   "inward": {
+    "t": null,
+    "breaks": []
+   }
+  },
+  {
+   "axis": 9,
+   "stiffness": 1.7400875252821164,
+   "knobs": {
+    "zGM": -1.0
+   },
+   "lights": [
+    "U61:FIRAS",
+    "U60:moduli_last",
+    "U77:gw_lvk",
+    "U60:moduli_axionDR",
+    "U64:portal_kinetic"
+   ],
+   "outward": {
+    "t": 0.7527145163893156,
+    "breaks": [
+     "U36:matter_asymmetry"
+    ]
+   },
+   "inward": {
+    "t": null,
+    "breaks": []
+   }
+  },
+  {
+   "axis": 10,
+   "stiffness": 1.15016942378101,
+   "knobs": {
+    "ckmd": 1.0,
+    "kappa": -0.0966,
+    "q_down": -0.5102,
+    "q_up": -0.7004
+   },
+   "lights": [
+    "U42:CKM",
+    "U42:up_masses",
+    "U55:knob_up"
+   ],
+   "outward": {
+    "t": 0.02166084939249829,
+    "breaks": [
+     "U55:knob_up"
+    ]
+   },
+   "inward": {
+    "t": 0.02166084939249829,
+    "breaks": [
+     "U55:knob_up"
+    ]
+   }
+  },
+  {
+   "axis": 11,
+   "stiffness": 0.4999999999999474,
+   "knobs": {
+    "OmegaL": -1.0
+   },
+   "lights": [
+    "U44:dark_energy_Omega_Lambda"
+   ],
+   "outward": {
+    "t": 0.02166084939249829,
+    "breaks": [
+     "U44:dark_energy_Omega_Lambda"
+    ]
+   },
+   "inward": {
+    "t": 0.02166084939249829,
+    "breaks": [
+     "U44:dark_energy_Omega_Lambda"
+    ]
+   }
+  },
+  {
+   "axis": 12,
+   "stiffness": 0.4565484086468143,
+   "knobs": {
+    "ckmd": 1.0,
+    "kappa": 0.1189,
+    "q_down": 0.6746,
+    "q_up": 0.92
+   },
+   "lights": [
+    "U42:up_masses",
+    "U55:knob_up",
+    "U42:CKM"
+   ],
+   "outward": {
+    "t": 0.016245637044373717,
+    "breaks": [
+     "U55:knob_up"
+    ]
+   },
+   "inward": {
+    "t": 0.016245637044373717,
+    "breaks": [
+     "U55:knob_up"
+    ]
+   }
+  },
+  {
+   "axis": 13,
+   "stiffness": 0.10791265723129051,
+   "knobs": {
+    "B": -1.0
+   },
+   "lights": [
+    "U61:IGMF"
+   ],
+   "outward": {
+    "t": null,
+    "breaks": []
+   },
+   "inward": {
+    "t": null,
+    "breaks": []
+   }
+  },
+  {
+   "axis": 14,
+   "stiffness": 1.1102230246251565e-13,
+   "knobs": {
+    "btau": -1.0
+   },
+   "lights": [],
+   "outward": {
+    "t": 0.30325189149497606,
+    "breaks": [
+     "U42:b_tau"
+    ]
+   },
+   "inward": {
+    "t": 0.30325189149497606,
+    "breaks": [
+     "U42:b_tau"
+    ]
+   }
+  },
+  {
+   "axis": 15,
+   "stiffness": 1.0861777744711311e-16,
+   "knobs": {
+    "pmns13": 1.0
+   },
+   "lights": [],
+   "outward": {
+    "t": 0.20036285688060917,
+    "breaks": [
+     "U42:PMNS"
+    ]
+   },
+   "inward": {
+    "t": 0.20577806922873373,
+    "breaks": [
+     "U42:PMNS"
+    ]
+   }
+  },
+  {
+   "axis": 16,
+   "stiffness": 2.806766829752397e-32,
+   "knobs": {
+    "pmns12": -1.0
+   },
+   "lights": [],
+   "outward": {
+    "t": 0.22743891862123203,
+    "breaks": [
+     "U42:PMNS"
+    ]
+   },
+   "inward": {
+    "t": 0.18411721983623547,
+    "breaks": [
+     "U42:PMNS"
+    ]
+   }
+  },
+  {
+   "axis": 17,
+   "stiffness": 0.0,
+   "knobs": {
+    "ckm23": 1.0
+   },
+   "lights": [],
+   "outward": {
+    "t": 0.20577806922873373,
+    "breaks": [
+     "U42:CKM"
+    ]
+   },
+   "inward": {
+    "t": 0.20577806922873373,
+    "breaks": [
+     "U42:CKM"
+    ]
+   }
+  },
+  {
+   "axis": 18,
+   "stiffness": 0.0,
+   "knobs": {
+    "ckm13": 1.0
+   },
+   "lights": [],
+   "outward": {
+    "t": 0.20036285688060917,
+    "breaks": [
+     "U42:CKM"
+    ]
+   },
+   "inward": {
+    "t": 0.20577806922873373,
+    "breaks": [
+     "U42:CKM"
+    ]
+   }
+  }
+ ]
+}

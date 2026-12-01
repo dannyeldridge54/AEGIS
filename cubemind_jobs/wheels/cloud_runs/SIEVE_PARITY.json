@@ -1,7 +1,7 @@
 {
  "quiver_onehost_lbu": {
-  "score_old": 12,
-  "score_new": 12,
+  "score_old": 8,
+  "score_new": 8,
   "light_diffs": [],
   "sign_mismatch": [],
   "kinds": {
@@ -10,8 +10,8 @@
    "discrete": 21,
    "pull": 40
   },
-  "seconds_first": 0.084,
-  "seconds_repeat": 0.0054,
+  "seconds_first": 0.494,
+  "seconds_repeat": 0.0051,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -49,8 +49,8 @@
    "discrete": 22,
    "pull": 40
   },
-  "seconds_first": 0.012,
-  "seconds_repeat": 0.0052,
+  "seconds_first": 0.017,
+  "seconds_repeat": 0.0051,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -91,8 +91,8 @@
    "discrete": 21,
    "pull": 40
   },
-  "seconds_first": 0.011,
-  "seconds_repeat": 0.0051,
+  "seconds_first": 0.022,
+  "seconds_repeat": 0.0061,
   "discrete": [
    "U13w0:wino0",
    "U16:pattern",
@@ -132,7 +132,7 @@
    "discrete": 22,
    "pull": 40
   },
-  "seconds_first": 0.011,
+  "seconds_first": 0.017,
   "seconds_repeat": 0.0052,
   "discrete": [
    "U13w0:wino0",
