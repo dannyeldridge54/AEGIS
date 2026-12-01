@@ -2268,7 +2268,7 @@
  "U20:mp": {
   "gate": "CLOSED",
   "checks": {
-   "1 sourced": "registry: alpha_s, running, m_h, m_t",
+   "1 sourced": "registry: alpha_s, m_h, m_t, m_p_GeV",
    "2 locked": "C144 retro",
    "3 controlled": "algebra (no engine; checked by inspection)",
    "4 derived": "all inputs derived or data-pinned",

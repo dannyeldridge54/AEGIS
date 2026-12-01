@@ -334,3 +334,21 @@
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T2 wiring    FAIL  unwired dials ['running']; loose data/strings [] | quiver_mirror   T6 numbers   FAIL  crashed []; non-finite outputs ['U76 CMB spectra vs Planck (C294).cmb_dchi2'] | quiver_onehost  T2 wiring    FAIL  unwired dials ['running']; loose data/strings [] | quiver_onehost  T6 numbers   FAIL  crashed []; non-finite outputs ['U76 CMB spectra vs Planck (C294).cmb_dchi2'] | quiver_onehost_bu T2 wiring    FAIL  unwired dials ['running']; loose data/strings [] | quiver_onehost_bu T6 numbers   FAIL  crashed []; non-finite outputs ['U76 CMB spectra vs Planck (C294).cmb_dchi2']
 - drift check: none
 - timing build 4.6s parity 5.5s fit 26.2s intake 0.0s report+map 29.4s dissect 6.8s lens 1.7s inventory 3.8s bookkeeping 107.8s controls 17.1s sieve tests 59.6s teeth 16.7s total 293.5s
+
+## SIEVE cycle 2026-12-01 11:32
+- PARITY PASS / SIGN PASS
+- quiver_onehost_lbu: score 16 (island holds); not IN ['U36:O3_poles', 'U39:lvs_barrier', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.24 (p 0.2); n_eff 9; dead 18
+- quiver_onehost: score 60 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U57:cores', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.50 (p 0.07); n_eff 12; dead 23
+- quiver_onehost_bu: score 76 (island holds); not IN ['U36:O3_poles', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U4:n_s', 'U53:a2_a3_meet', 'U57:cores', 'U63:scalar_axion', 'U72:lyman_alpha', 'U76:cmb_spectra']; chi2/dof 2.46 (p 0.00022); n_eff 11; dead 19
+- quiver_mirror: score 152 (island holds); not IN ['U29:breaking_during_inflation', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_CP', 'U42:nu_split', 'U42:up_masses', 'U55:knob_down', 'U55:knob_lepton', 'U55:knob_up', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.54 (p 0.063); n_eff 13; dead 17
+- lens: 14 cells, 0 Holm hits
+- inventory: preregs_no_sha 2
+- bookkeeping for 4 of 4 candidates (the rest unchanged)
+- background explorer: started (inputs changed)
+- background cmb: cached or queued
+- background mcmc: cached or queued
+- controls 44 PASS
+- sieve tests 11/11 PASS
+- TEETH: all PASS
+- drift check: none
+- timing build 1.7s parity 2.0s fit 10.5s intake 0.0s report+map 14.1s dissect 3.0s lens 0.7s inventory 1.6s bookkeeping 52.2s controls 6.6s sieve tests 21.4s teeth 4.6s total 123.9s

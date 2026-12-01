@@ -12,11 +12,20 @@ def _state_key():   # the lead's state of record, by content (a rewrite with the
     except Exception: return 'none'
 def _code(*names): return _mt(*[os.path.join(HERE, n) for n in names])
 
+def _finite(x):
+    import math
+    if isinstance(x, dict): return all(_finite(v) for v in x.values())
+    if isinstance(x, (list, tuple)): return all(_finite(v) for v in x)
+    return not isinstance(x, float) or math.isfinite(x)
+def _check_cmb(o): return all(k in o for k in ('key', 'dchi2', 'lcdm', 'ufe')) and _finite([o['dchi2'], o['lcdm']['chi2'], o['ufe']['chi2']]) and 500 < o['lcdm']['chi2'] < 800
+def _check_mcmc(o): return o.get('samples', 0) > 100 and 0.05 < o.get('acceptance', 0) < 0.9 and _finite(o.get('marginals', {}))
+def _check_explorer(o): return len(o.get('nodes', [])) > 500 and len(o.get('lights', {})) > 100
+
 JOBS = {
     'explorer': dict(key=lambda: _h(_code('sieve/explorer.py', 'sieve/dissect.py', 'live_board.py'), _state_key()),
-                     cmd=[sys.executable, '-m', 'sieve.explorer'], out='cloud_runs/explorer/data.json'),
-    'cmb': dict(key=lambda: _h(_code('c294_cmb.py'), _state_key()), cmd=[sys.executable, 'c294_cmb.py', '--fast'], out='cloud_runs/C294_cmb_fast.json'),
-    'mcmc': dict(key=lambda: _h(_code('c296_mcmc.py'), _state_key()), cmd=[sys.executable, 'c296_mcmc.py', '300'], out='cloud_runs/C296_mcmc.json'),
+                     cmd=[sys.executable, '-m', 'sieve.explorer'], out='cloud_runs/explorer/data.json', check=_check_explorer),
+    'cmb': dict(key=lambda: _h(_code('c294_cmb.py'), _state_key()), cmd=[sys.executable, 'c294_cmb.py', '--fast'], out='cloud_runs/C294_cmb_fast.json', check=_check_cmb),
+    'mcmc': dict(key=lambda: _h(_code('c296_mcmc.py'), _state_key()), cmd=[sys.executable, 'c296_mcmc.py', '300'], out='cloud_runs/C296_mcmc.json', check=_check_mcmc),
 }
 
 def _load():
@@ -26,9 +35,22 @@ def _alive(pid):
     try: os.kill(pid, 0); return True
     except Exception: return False
 
+def validate(S):
+    """teething for background results (Danny 11:29): a finished job's output must pass its own check before anything reads it; a failed check
+    renames the output to *.failed (so the board shows the light as not yet computed) and is reported in the cycle"""
+    rep = {}
+    for n, j in JOBS.items():
+        s = S.get(n, {}); out = os.path.join(HERE, j['out'])
+        if not s.get('pid') or _alive(s['pid']) or s.get('checked') == s.get('key'): continue
+        try: ok = os.path.exists(out) and os.path.getmtime(out) >= s.get('t0', 0) and bool(j['check'](json.load(open(out))))
+        except Exception: ok = False
+        if not ok and os.path.exists(out): os.replace(out, out + '.failed')
+        s.update(checked=s.get('key'), ok=ok, pid=None); rep[n] = 'PASS' if ok else 'FAIL (output withheld)'
+    return rep
+
 def kick(names=None):
-    S = _load(); started = {}
-    busy = any(s.get('pid') and _alive(s['pid']) for s in S.values())   # one background job at a time: the runner keeps one core, the job takes the other
+    S = _load(); started = {}; S['_validated'] = validate(S)
+    busy = any(isinstance(s, dict) and s.get('pid') and _alive(s['pid']) for s in S.values())   # one background job at a time: the runner keeps one core, the job takes the other
     for n, j in JOBS.items():
         if names and n not in names: continue
         k = j['key'](); s = S.get(n, {})
@@ -38,7 +60,7 @@ def kick(names=None):
         env = dict(os.environ, OMP_NUM_THREADS='1', WHEEL_NORECORD='1')
         logf = open(os.path.join(HERE, 'cloud_runs', f'job_{n}.log'), 'w')
         p = subprocess.Popen(['nice', '-n', '10'] + j['cmd'], cwd=HERE, stdout=logf, stderr=subprocess.STDOUT, env=env, start_new_session=True)
-        S[n] = dict(key=k, pid=p.pid, started=time.strftime('%Y-%m-%d %H:%M')); started[n] = True; busy = True
+        S[n] = dict(key=k, pid=p.pid, t0=time.time(), started=time.strftime('%Y-%m-%d %H:%M')); started[n] = True; busy = True
     json.dump(S, open(ST, 'w'), indent=1); return started
 
 if __name__ == '__main__':

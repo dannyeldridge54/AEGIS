@@ -67,7 +67,9 @@ def _post_key(c):   # what post.py's outputs depend on: the code, the config/reg
 def _background(ev):
     """slow, cacheable jobs leave the cycle: each runs detached only when its own input key changed (explorer export, CMB refit, MCMC error bars)"""
     import sieve.jobs as JB
-    for name, started in JB.kick().items(): ev.append(f'background {name}: ' + ('started (inputs changed)' if started else 'cache current'))
+    st = JB.kick(); S = JB._load()
+    for n, r in (S.get('_validated') or {}).items(): ev.append(f'background {n} result check: {r}')
+    for name, started in st.items(): ev.append(f'background {name}: ' + ('started (inputs changed)' if started else 'cached or queued'))
 
 def sync():
     os.makedirs(os.path.join(W, 'sieve', 'specs'), exist_ok=True)

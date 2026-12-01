@@ -4,12 +4,12 @@ units 83 | lights 177 | dials 169 (knobs 37) | field strings 10 | data 127 | hel
 reference passes until null: [28, 9, 2, 7, 2, 5, 1, 0, 102, 0] | fitted score 16 (state of 46 dials)
 
 ## Loose ends
-- **unproduced_inputs** (1): U76:running
+- **unproduced_inputs** (0): 
 - **lights_without_lock** (0): 
 - **legacy_exploratory_units** (20): U12h, U12t, U13, U13w0, U16, U18, U19, U20, U23, U26, U27, U29, U30, U31, U32, U33, U34, U35, U38, U45
 - **lights_without_control** (0): 
 - **data_unread** (0): 
-- **data_read_only_outside_units** (7): D/H<-['live_board'], ckm_delta<-['angles_c197', 'fermion', 'knobs_session'], ckm_th12<-['angles_c197', 'c290_flavour_ladder', 'fermion', 'knobs_session'], ckm_th13<-['angles_c197', 'c290_flavour_ladder', 'fermion', 'knobs_session'], ckm_th23<-['angles_c197', 'c290_flavour_ladder', 'fermion', 'knobs_session'], eta_B<-['adgen'], s2th23<-['angles_c197', 'fermion', 'knobs_session']
+- **data_read_only_outside_units** (8): D/H<-['live_board'], ckm_delta<-['angles_c197', 'fermion', 'knobs_session'], ckm_th12<-['angles_c197', 'c290_flavour_ladder', 'fermion', 'knobs_session'], ckm_th13<-['angles_c197', 'c290_flavour_ladder', 'fermion', 'knobs_session'], ckm_th23<-['angles_c197', 'c290_flavour_ladder', 'fermion', 'knobs_session'], eta_B<-['adgen'], running<-['board_run', 'live_board', 'upgrade_run'], s2th23<-['angles_c197', 'fermion', 'knobs_session']
 - **data_undated** (0): 
 - **dials_no_role** (0): 
 - **knobs_no_box** (0): 
@@ -41,15 +41,15 @@ reference passes until null: [28, 9, 2, 7, 2, 5, 1, 0, 102, 0] | fitted score 16
 - **S14 rare processes and precision (EDMs, g-2, LFV, n lifetime, n-nbar, proton decay)**: 9 lights; not IN at the fit -; held only by knobs 1 ['U43:neutron_lifetime_beam']; n/a 2
 - **S15 everyday matter (nucleons, atoms, molecules) - not in the plan sheet before the inventory**: 9 lights; not IN at the fit -; held only by knobs 0 ; n/a 4
 
-## Cost: one uncached spin of every unit = 0.20 s; slowest: U1 0.186s, U12h 0.005s, U47 0.004s, U58 0.001s, U19 0.001s, U62 0.001s, U59 0.001s, U4 0.001s, U63 0.001s, U51 0.001s, U64 0.000s, U48 0.000s
+## Cost: one uncached spin of every unit = 0.09 s; slowest: U1 0.079s, U58 0.001s, U62 0.001s, U59 0.001s, U4 0.001s, U19 0.001s, U63 0.001s, U51 0.001s, U12h 0.000s, U47 0.000s, U64 0.000s, U42 0.000s
 dependency edges: 31; documents 65; ring cache {'ring_cache_files': 1277}
 
 ## Units by epoch
-- epoch 0: U1(-), U3(-), U4(IN/EDGE)
+- epoch 0: U1(-), U3(-), U4(EDGE/IN)
 - epoch 1: U45(IN), U65(OUT), U5(-), U5h(-), U6(IN), U7(-), U8(-), U9(-), U9w(IN)
 - epoch 2: U60(OUT/IN), U64(IN), U10a(-), U10b(-), U10c(-), U10(-), U11(-), U17(-)
 - epoch 3: U12(-), U12h(IN), U13(IN), U13w0(IN), U12t(IN), U13s(-), U14(-), U15(-), U16(IN), U22(OUT/IN)
-- epoch 4: U30(IN), U31(IN/EDGE), U32(IN), U33(OUT/EDGE), U34(OUT/IN/EDGE), U35(EDGE), U36(OUT/EDGE/IN), U37(IN/EDGE), U38(IN), U39(IN/EDGE), U40(OUT/IN/EDGE), U43(IN/EDGE), U44(OUT/IN/EDGE), U46(IN), U47(OUT/IN), U48(OUT/IN), U49(IN), U50(EDGE), U67(IN), U75(IN), U66(IN), U51(IN), U52(IN), U56(OUT/IN), U53(OUT/IN), U42(OUT/IN/EDGE), U41(OUT/EDGE), U29(EDGE), U28(OUT/IN), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
+- epoch 4: U30(IN), U31(EDGE/IN), U32(IN), U33(EDGE/OUT), U34(EDGE/OUT/IN), U35(EDGE), U36(EDGE/OUT/IN), U37(EDGE/IN), U38(IN), U39(EDGE/IN), U40(EDGE/OUT/IN), U43(EDGE/IN), U44(EDGE/OUT/IN), U46(IN), U47(OUT/IN), U48(OUT/IN), U49(IN), U50(EDGE), U67(IN), U75(IN), U66(IN), U51(IN), U52(IN), U56(OUT/IN), U53(OUT/IN), U42(EDGE/OUT/IN), U41(EDGE/OUT), U29(EDGE), U28(OUT/IN), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
 - epoch 5: U54(IN), U55(EDGE)
 - epoch 6: U58(OUT), U59(OUT), U61(OUT/IN), U62(OUT), U70(IN), U73(IN), U74(IN), U63(OUT), U57(OUT/IN)
 - epoch 7: U18(OUT)

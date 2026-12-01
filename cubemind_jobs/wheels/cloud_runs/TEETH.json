@@ -5,8 +5,8 @@
    "detail": "44/44 PASS "
   },
   "T2 wiring": {
-   "PASS": false,
-   "detail": "unwired dials ['running']; loose data/strings []"
+   "PASS": true,
+   "detail": "unwired dials []; loose data/strings []"
   },
   "T3 rules": {
    "PASS": true,
@@ -21,8 +21,8 @@
    "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
-   "PASS": false,
-   "detail": "crashed []; non-finite outputs ['U76 CMB spectra vs Planck (C294).cmb_dchi2']"
+   "PASS": true,
+   "detail": "crashed []; non-finite outputs []"
   },
   "T7 field": {
    "PASS": true,
@@ -47,8 +47,8 @@
    "detail": "44/44 PASS "
   },
   "T2 wiring": {
-   "PASS": false,
-   "detail": "unwired dials ['running']; loose data/strings []"
+   "PASS": true,
+   "detail": "unwired dials []; loose data/strings []"
   },
   "T3 rules": {
    "PASS": true,
@@ -63,8 +63,8 @@
    "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
-   "PASS": false,
-   "detail": "crashed []; non-finite outputs ['U76 CMB spectra vs Planck (C294).cmb_dchi2']"
+   "PASS": true,
+   "detail": "crashed []; non-finite outputs []"
   },
   "T7 field": {
    "PASS": true,
@@ -89,8 +89,8 @@
    "detail": "44/44 PASS "
   },
   "T2 wiring": {
-   "PASS": false,
-   "detail": "unwired dials ['running']; loose data/strings []"
+   "PASS": true,
+   "detail": "unwired dials []; loose data/strings []"
   },
   "T3 rules": {
    "PASS": true,
@@ -105,8 +105,8 @@
    "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
-   "PASS": false,
-   "detail": "crashed []; non-finite outputs ['U76 CMB spectra vs Planck (C294).cmb_dchi2']"
+   "PASS": true,
+   "detail": "crashed []; non-finite outputs []"
   },
   "T7 field": {
    "PASS": true,
@@ -131,8 +131,8 @@
    "detail": "44/44 PASS "
   },
   "T2 wiring": {
-   "PASS": false,
-   "detail": "unwired dials ['running']; loose data/strings []"
+   "PASS": true,
+   "detail": "unwired dials []; loose data/strings []"
   },
   "T3 rules": {
    "PASS": true,
@@ -147,8 +147,8 @@
    "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
-   "PASS": false,
-   "detail": "crashed []; non-finite outputs ['U76 CMB spectra vs Planck (C294).cmb_dchi2']"
+   "PASS": true,
+   "detail": "crashed []; non-finite outputs []"
   },
   "T7 field": {
    "PASS": true,
