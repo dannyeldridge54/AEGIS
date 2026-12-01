@@ -3509,3 +3509,19 @@ The dark-ion mean free path is λ = 1/(ρ σ/m), using U57's σ/m.
 ## C338: scan of 14,226 candidate rules over every knob (2026-12-01): MISS
 - 19 of 20 knobs hit, against 19.2 by chance (p = 0.82).
 - Brute force fits anything and so proves nothing. Only rules locked in advance count.
+
+## C339: each multi-light knob triangulated light by light (Danny 16:31; measurement, 2026-12-01)
+Each light's IN range was scanned separately, and the crossing is where all of a knob's lights agree.
+
+| Knob | Crossing | Record | Reading |
+|---|---|---|---|
+| w0 | −0.86 to −0.71 | −0.79 | 5 lights agree |
+| wa | −0.95 to −0.63 | −0.79 | 4 lights agree |
+| MN3 | 8.71 to 9.00e12 | | 3 lights agree; the record sits on the lower edge |
+| zGM | 4.3 to 8.1 | | 2 lights agree |
+| κ | 0.082 to 0.132 | | 2 lights agree |
+| S8 | 0.0233 to 0.0306 | | DES, Planck and KiDS all overlap |
+| q_up | about 1.113 | | the n–p split and the up window pin it tightly |
+
+- Every multi-light knob triangulates: its lights agree on one common value, with no tension inside any knob.
+- The crossings are the targets a derivation must hit.
