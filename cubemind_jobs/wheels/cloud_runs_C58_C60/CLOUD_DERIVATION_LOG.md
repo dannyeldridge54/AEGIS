@@ -2252,3 +2252,11 @@ At the mirror's own volume (Vol 6.65e4, set by unification) and W0 7.8–10:
   - the geometrically available low-scale one overshoots COBE;
   - unless W0 ≲ 0.2, which conflicts with the N_eff and neutrino walls that pin W0.
 - **Wall.** G50, mirror inflation, is a structural wall. Its exits: a different inflaton sector, e.g. fibre inflation, which needs a K3 fibration on the host (not checked); or the inflaton energy shared by several cycles (a lower effective W0).
+
+## C209 — no fibre for fibre inflation on the mirror host (geometric read, no prediction)
+
+Test: Oguiso's criterion. A K3 or T4 fibration needs a nef divisor D with D·D = 0 as a class, with c2·D = 24 for K3 or 0 for T4. I searched the ring cache of adf9c88ce30c:x1 over integer Kähler classes D = j·G, |j_i| ≤ 3 (7^9 ≈ 4e7 classes), keeping those that are nef (CURVE_ROWS·j ≥ 0) and nonzero.
+- **Result: no nef class with D² = 0.** The only toric combination with D² = 0, D0 + 2 D1 (c2·D = 0), is not in the orientifold-even Kähler lattice: it is not reachable as j·G.
+- **Reading.** No fibre was found in the search window. This is not a proof: larger coefficients were not searched. On present evidence fibre inflation is not available, so G50's first exit is closed.
+- **What remains for G50:** an inflaton outside the Kähler moduli (an open-string or D3 inflaton, not on the board), or a different volume, which would mean a different unification scale.
+- **Housekeeping.** The 00:37 turn had all teeth passing. The monitor was re-armed.
