@@ -1659,6 +1659,14 @@
   "knob_zD": 0.05,
   "knob_eps_up": 0.0036814891416752844,
   "knob_eps_down": 0.01877300613496933,
-  "knob_eps_lepton": 0.058870373724566806
+  "knob_eps_lepton": 0.058870373724566806,
+  "knob_ckm12": 0.2251,
+  "knob_ckm23": 0.04193,
+  "knob_ckm13": 0.0037,
+  "knob_ckmd": 1.139,
+  "knob_pmns12": 0.3036,
+  "knob_pmns13": 0.02195,
+  "knob_pmns23": 0.561,
+  "knob_cpAD": 0.9
  }
 }

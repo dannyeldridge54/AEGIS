@@ -2099,3 +2099,7 @@ What checked out:
 - **Fix.** While a ring breathes, every outer container sits at its last centre (outer + held). Test: eps_up now finds 0.00318–0.00427, walled by U55:knob_up on both sides.
 - The whole-box windows were artefacts of this, not physics. The next fast turns re-breathe them.
 - fit-all was not affected: it holds every container at once. The C191/C198/C199 counts stand.
+- **C200 addendum.** After the outer-ring fix, eps_up got its real window on both candidates (0.00318–0.00427). The one-host's ckm/pmns/cpAD windows are real, and its whole-box list shrank to nuCP, W0flux, NO3, EWSB.
+- The mirror's ckm/pmns/cpAD/MN stay whole-box. These are knobs breathed in the SAME ring, whose shared lens (U42 CKM/PMNS) only lights when all of them are near data, so each sees a flat box while the others sit at box-middles (a joint plateau).
+- Fix: knob_start for every flavour angle comes from the registry (ckm θ12/θ23/θ13/δ, pmns sin²θ12/θ13/θ23), plus cpAD 0.9. A whole-box history restarts at the data.
+- M_N2/M_N3 are left for now: they are candidate-specific.
