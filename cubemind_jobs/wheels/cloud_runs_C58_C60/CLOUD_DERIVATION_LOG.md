@@ -1896,3 +1896,24 @@ Closed jointly include: sound (U50), drift (U58), coupled ruler (U59), DESI dark
   - PS breaking during inflation (U29, theory)
   - the up-type knob (U55)
 - **Reading:** the one-host fits the observed world much better once its knobs are set: 8 walls, almost all flavour and early-universe mechanisms. **Flavour (G48) and leptogenesis (G24) are where the field must be derived next**; nothing else stands between the knob-fitted field and the data.
+
+## C192 — derive r from the LVS ladder (PREREG C192, lock ec10080; 2026-11-30)
+- Hypothesis: the dark wall is untuned (Δ = 1) and sequestered at its own power p_D on the ladder, so r = m32 Vol^(−p_D)/v.
+- Controls: p_D = 3/4 reproduces the field's r on both candidates.
+- Each ladder value was spun at the C191 fit-all state.
+
+| p_D | mirror r | m_pD | mirror U57 cores / cores_ions | one-host r | one-host cores / ions |
+|---|---|---|---|---|---|
+| 1/2 | 4.0e8 | 2.6e6 GeV | OUT / OUT | 7.1e8 | OUT / OUT |
+| 3/4 (now) | 2.5e7 | 1.6e5 GeV | OUT / OUT | 4.9e7 | OUT / OUT |
+| **1** | **1.55e6** | **10 TeV** | OUT / **EDGE** | 3.4e6 | OUT / OUT |
+| 5/4 | 9.7e4 | 640 GeV | OUT / OUT | 2.3e5 | OUT / OUT |
+| **3/2** | **6.0e3** | **40 GeV** | **IN** / OUT | 1.6e4 | OUT / OUT |
+| 2 | 23 | 2.2 GeV | breaks clusters | 74 | breaks clusters |
+
+**Verdict:**
+- **Mirror EDGE.** p_D = 1 puts the ion-inclusive cores at EDGE (10 TeV dark proton). p_D = 3/2 puts the atoms-only cores IN, but there the leftover ions over-scatter (cores_ions OUT).
+- **One-host OUT.** No ladder power works there.
+- No other light changes with r on either candidate. **r settles only the dark-side walls (cores); it does not touch flavour, EWSB, leptogenesis or r_tensor.**
+- One shared asymmetry (m_pD = 5.4 m_p) is not reached by any ladder value. Only p_D = 2 comes close (2.2 GeV), and that breaks the cluster bound.
+- **Lead (reported, not scored):** at p_D = 3/2, a dark photon between ~2 MeV (above μv at dwarf speeds, screening the ion Coulomb) and ~20 MeV (below 1/a_0,D, keeping atoms) could make both core lights IN. This needs its own lock (its ΔN_eff and BBN costs come with it).
