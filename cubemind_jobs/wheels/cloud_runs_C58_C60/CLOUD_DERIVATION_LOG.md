@@ -1997,3 +1997,20 @@ Chain traced: M_P → M_s → m32 → M_soft → T_rh → v → Λ_QCD → m_e �
   - Constants (molecular, atomic, CODATA 2022) are marked as constants.
   - Limits still the best are marked checked.
   - Updated: M_W (PDG 2026), Δm²21 (JUNO), τ_n (UCNτ 2025).
+
+## C197 — gold and silver in the measured angles of nature (PREREG C197; 2026-11-30)
+- The control passes: planted angles score 9/9 and beat random families.
+- Measured, in degrees: PMNS 33.44 ± 0.40, 48.5 ± 2.9, 8.52 ± 0.11; CKM 13.009 ± 0.047, 2.403 ± 0.024, 0.212 ± 0.005; θ_W 28.746 ± 0.003; δ_CP(PMNS) 95 ± 50 (mod 180); δ(CKM) 65.3 ± 1.3.
+- **GOLD (pentagon family, 13 angles): 3/9 hits. Random families score 2.8 on average, with p95 4 → no pattern.**
+  - Hits: PMNS θ23 vs 54° (−1.9σ), PMNS θ13 vs arctan φ⁻⁴ = 8.30° (+1.9σ), δ_CP vs 98.3° (0.07σ). The last one is meaningless because of its ±50° error.
+- **SILVER (octagon family, 10 angles): 3/9 hits. Random families score 2.5 on average, with p95 4 → no pattern.**
+  - Hits: PMNS θ23 vs 45° (1.2σ), δ_CP (meaningless), and **δ(CKM) = 65.26 ± 1.32° vs arccos(1/δ_S) = 65.53° (−0.2σ)**.
+- **Named golden-mixing predictions against JUNO θ12:**
+  - GR1 (tan θ12 = 1/φ): +4.3σ
+  - GR2 (cos θ12 = φ/2): −6.4σ
+  - silver tan θ12 = 1/δ_S: +27σ
+  - **The classic golden-ratio neutrino mixing is now excluded.**
+- **Reading:** across the angles nature has measured, gold and silver hit no more often than chance.
+  - One sharp coincidence is worth watching: the quark CP phase sits at arccos(1/δ_S) = 65.53°, within 0.2σ. Among ~23 × 9 comparisons, one such hit is expected by chance.
+  - **It is falsifiable:** LHCb and Belle II will shrink δ(CKM) to ~0.3–0.5°. If the phase stays at 65.5° as the error shrinks 3–4×, it becomes significant.
+  - **Logged as a watch prediction: γ_CKM = 65.53°.**
