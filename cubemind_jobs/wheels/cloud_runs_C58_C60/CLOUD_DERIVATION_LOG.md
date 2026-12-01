@@ -3405,3 +3405,4 @@ Each knob was re-scanned on the board, holding every light except the stale CMB 
 | tauY | 80.8–85.4 | 80.5–85.0 | unchanged within the grid |
 
 **Reading:** fixing the particle content (counting the quiver's real Higgs pairs) moves the decay windows toward natural values. The flavour and hypercharge windows do not move, because they do not feed through the decay.
+- **C318 follow-up:** the fast CMB check was rerun on the corrected N_eff (3.074; it was 3.097). Δχ² = 3.77, IN. The lead is back to score 12, with 130 IN and 3 EDGE.
