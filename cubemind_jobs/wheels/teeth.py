@@ -26,7 +26,8 @@ def check(cand):
     nolock = sorted(u for u in units if not (GT.LOCK.get(u) or u in GT.RETRO)); noctl = sorted(u for u in units if not (GT.CONTROL.get(u) or u in GT.ALGEBRA or u in ('U12h', 'U12t', 'U13', 'U13w', 'U13w0', 'U38')))
     out['T3 rules'] = (not nolock and not noctl, f'no lock {nolock}; no control {noctl}')
     ghost = [k for grp in WH.CFG.get('dedupe', {}).values() for k in grp if k.split(':')[0] in units and k not in live and k not in na]
-    out['T4 votes'] = (not ghost, f'dedupe names missing lenses {ghost}')
+    ghost_alt = [k for grp in WH.CFG.get('alternatives', {}).values() for k in grp if k not in L and k not in na]   # C204 (referee 2): a typo in 'alternatives' would silently drop a vote
+    out['T4 votes'] = (not ghost and not ghost_alt, f'dedupe names missing lenses {ghost}; alternatives names missing {ghost_alt}')
     gf = os.path.join(HERE, f'gates_{cand}.json'); G = json.load(open(gf)) if os.path.exists(gf) else {}
     sc = os.path.join(HERE, 'cloud_runs', f'SCAN_{cand}.json'); cups = json.load(open(sc))['cups'] if os.path.exists(sc) else {}
     taint = {f for i, v in cups.items() if v.get('role') in ('assumption', 'inherited') for f in v.get('flips', [])}

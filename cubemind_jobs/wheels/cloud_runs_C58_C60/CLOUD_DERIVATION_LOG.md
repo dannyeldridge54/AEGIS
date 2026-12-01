@@ -2164,3 +2164,6 @@ PLAUSIBLE items, noted rather than changed:
 - The U42 knob IN at the data starts is a fit, not a prediction.
 - C196 numbers drift with the state (W0 10.76–14.14 across fits). Treat them as ranges.
 - There is no check yet that the alternatives names exist. To do: a teeth check.
+- **C204 follow-up.**
+  - The control c_dark_ions FAILED after the allowance change (table error 0.37): the stored X_e table key held the source code but not the allowance, so a table built at 0.3 was reused. The key now includes the allowance value and _xtab's own source. The rebuilt table passes (error 3e-4).
+  - Tooth T4 now also checks that every 'alternatives' name is a real lens (it passes on the mirror).

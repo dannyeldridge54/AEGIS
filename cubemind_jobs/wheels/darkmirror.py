@@ -160,7 +160,7 @@ def _xtab():
     global _XTAB
     if _XTAB is not None: return _XTAB
     import hashlib, inspect, os, pickle, numpy as np
-    src = inspect.getsource(residual_ionization) + inspect.getsource(_dilations) + inspect.getsource(dark_radiation) + inspect.getsource(branching_max)
+    src = inspect.getsource(residual_ionization) + inspect.getsource(_dilations) + inspect.getsource(dark_radiation) + inspect.getsource(branching_max) + inspect.getsource(_xtab) + repr(round(_dN_allow(), 6))   # C204: the allowance is in the key
     key = hashlib.sha256(src.encode()).hexdigest()[:16]; fn = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cloud_runs', f'.xe_table_{key}.pkl')
     try: _XTAB = pickle.load(open(fn, 'rb')); return _XTAB
     except Exception: pass
