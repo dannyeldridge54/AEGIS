@@ -110,6 +110,7 @@ def strings(master, src, branch):
         aY_MZ = 1.123*aG_ + (3/5)*(33/5)*t2_ + (3/5)*(41/10)*t1_
         if master.get('knob_tauY') is not None: aY_MZ += 2*0.25*master['knob_tauY']   # C161 knob: D7 U(1) on a spare cycle, c = 1/2: k_Y aG -> k_Y aG + 2 c^2 tau
         d['sin2w_pred'] = (1/aY_MZ)/((1/aY_MZ) + 1/_a2); d['a23_split'] = abs(a2_ - a3_)/aG_; d['alpha_G_inv'] = aG_
+        d['alphaEM_inv_MZ'] = _a2 + aY_MZ   # C176: alpha_EM^-1(M_Z) = alpha_2^-1 + alpha_Y^-1 from the field's own running
         # C159 (PREREG_C159_HYPERCHARGE_D7): weight still needed, and whether one D7 U(1) on an available cycle supplies it with an allowed coefficient c
         from scipy.optimize import brentq as _bq
         _sw = _R['sin2w_MZ'][0]; _run = (3/5)*(33/5)*t2_ + (3/5)*(41/10)*t1_
@@ -153,7 +154,7 @@ def strings(master, src, branch):
         master = dict(master, vD_ratio=math.sqrt(master['dark_mismatch'])*d['m32']*Vol**(-d['seq_power'])/246.0); d['vD_ratio'] = master['vD_ratio']
     if master.get('vD_ratio') is not None:   # C151 (PREREG_C151_DARK_MIRROR): exact quiver copy broken by one number -> the three dilations are strings
         import darkmirror as DM_; _D = DM_.dilations(master['vD_ratio']); master = dict(master, dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'])
-        d.update(dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'], dD_h=master['vD_ratio'])
+        d.update(dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'], dD_h=master['vD_ratio'], LamD_ratio=_D['Lambda_dark']/_D['Lambda_vis'])
     if 'dD_p' in master:
         R_ = _REGF(); d['kappa_D'] = (R_['omega_m'][0]/R_['omega_b'][0] - 1)/master['dD_p']
     # C140: reheating derived (D1637/D1641): inflaton mass m = 0.866 H_inf (plateau curvature V''/V = 1/4 at rho, 10D), Planck-suppressed decay
@@ -200,7 +201,7 @@ def strings(master, src, branch):
     if master.get('knob_MN2'):   # C162: heavy partner of nu_2
         _y2 = math.sqrt(8*math.pi/d['alpha_G_inv']) if d.get('alpha_G_inv') == d.get('alpha_G_inv') and d.get('alpha_G_inv') else 0.8
         d['nu_m2_knob'] = (_y2*174)**2*(d['m32']/math.sqrt(Vol))/master['knob_MN2']**2*1e9
-    d.setdefault('nu_m2_knob', 0.0)
+    d.setdefault('nu_m2_knob', 0.0); d.setdefault('alphaEM_inv_MZ', 0.0); d.setdefault('LamD_ratio', 1.0)
     if master.get('knob_w0'): d['w0_thread'] = master['knob_w0']   # C162: dark energy not from the thread
     if master.get('knob_wa') is not None and master.get('knob_w0'): d['wa_thread'] = master['knob_wa']
     for k_ in KNOB_ARGS: d[k_] = master.get(k_) or 0.0   # C162: every knob reaches its unit (0 = off)

@@ -1536,3 +1536,16 @@ Containers whose walls are held by the same lens are tied by a string. After the
 and only the containers it reaches breathe again; repeated until nothing moves (secure). Both candidates: the flow returns, breathes the containers it reaches, nothing moves ->
 SETTLED in one circuit. The string network is a set of small clusters (e.g. W0 - g_s - p; each flavour sector's eps - q), so the field is mostly secure ring by ring; the one
 coupling the strings do not carry is W0's narrowing in the joint breath (it acts through lenses W0's walls do not touch).
+
+## C176 — the everyday numbers and their dark twins on the field, and how they interact (2026-11-30)
+PREREG_C176 + DEVIATIONS D1-D3 (scale bug in the rule, dark rule incomplete, double vote) - all found by the first spin and logged before the recount.
+- Our neutron-proton difference: 1.47 MeV vs 1.29 measured (lattice split, quark masses run to 2 GeV) -> IN on both candidates.
+- Dark copy: dark n-p = 1.2e8 MeV (one-host), 6.2e7 MeV (mirror): the dark proton is stable; dark neutrons freeze out about as common as dark protons but decay in ~1e-6 s
+  (unless dark nucleosynthesis captures them - not computable today; reported, not counted).
+- The leak (our neutron decaying into the dark side) is CLOSED: the dark proton is ~1e8 MeV, far above the neutron. So the beam-vs-bottle lifetime puzzle (knob container
+  0.2-1.4 %) cannot be a decay into the dark wall - it needs something else.
+- alpha_EM^-1(M_Z) from the field's own running: 86.4 (one-host) vs 127.95 - the same hypercharge wall as sin^2 theta_W (one vote, deduped). It turns IN with the hypercharge
+  cycle knob (tau_Y ~ 80) like sin^2 theta_W.
+Interaction map (every knob and dial pulsed; C176_interaction_map.json): dark n-p and the dark proton mass <- W0, g_s, p, dark_mismatch (through the soft scale -> the dark Higgs);
+alpha(M_Z) <- W0, g_s, p, hypercharge cycle; our n-p <- only the quark masses (data until the flavour derivation lands; the flavour knobs move it in pairs).
+Lights: one-host 85/11/10 -> 86/11/11 (n-p IN, alpha OUT with sin2w), mirror 99/10/7 -> 100/10/7.

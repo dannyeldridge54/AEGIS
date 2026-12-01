@@ -1219,6 +1219,12 @@
   },
   "nu_m2_knob": {
    "role": "string"
+  },
+  "alphaEM_inv_MZ": {
+   "role": "string"
+  },
+  "LamD_ratio": {
+   "role": "string"
   }
  },
  "scan_lanes": {
@@ -1273,7 +1279,8 @@
    "U38",
    "U20",
    "U43",
-   "U53"
+   "U53",
+   "U56"
   ],
   "6 flavour": [
    "U16",
@@ -1349,6 +1356,10 @@
   "D/H": [
    "U4:DH",
    "U19:DH19"
+  ],
+  "sin2w_alpha": [
+   "U53:sin2w",
+   "U56:alpha_MZ"
   ]
  },
  "reported_strings": [
@@ -1565,7 +1576,8 @@
   "U15": 1000.0,
   "U17": 1000000000.0,
   "U18": 1e-13,
-  "U20b": 1.0
+  "U20b": 1.0,
+  "U56": 0.001
  },
  "epoch_rings": [
   [

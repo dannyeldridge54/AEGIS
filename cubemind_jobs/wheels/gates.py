@@ -11,7 +11,7 @@ python gates.py [candidate]  -> gates_<cand>.json + summary"""
 import json, os, sys, re, inspect, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import field as FD, wheel as WH, scanner as SC
-LOCK = {'U54': 'C160', 'U53': 'C148 (rule fixed after the dP3 computation)', 'U52': 'C146', 'U42': 'C114', 'U43': 'C115', 'U44': 'C115/C143', 'U46': 'C117', 'U47': 'C118', 'U48': 'C119', 'U49': 'C127', 'U50': 'C128', 'U51': 'C129',
+LOCK = {'U56': 'C176', 'U54': 'C160', 'U53': 'C148 (rule fixed after the dP3 computation)', 'U52': 'C146', 'U42': 'C114', 'U43': 'C115', 'U44': 'C115/C143', 'U46': 'C117', 'U47': 'C118', 'U48': 'C119', 'U49': 'C127', 'U50': 'C128', 'U51': 'C129',
         'U40': 'C109', 'U41': 'C109', 'U39': 'C108', 'U37': 'C105', 'U45': None, 'U28': None, 'U32': None, 'U36': None, 'U38': None, 'U4': 'board v2 (pre-C58)',
         'U24': None, 'U19': None, 'U23': None, 'U25': None, 'U26': None, 'U27': None, 'U29': None, 'U22': None, 'U31': None, 'U12h': None, 'U12t': None, 'U13': None,
         'U13w': None, 'U13w0': None, 'U9w': None, 'U16': None, 'U20': None, 'U6': None, 'U33': None, 'U34': None, 'U35': None, 'U30': None}
@@ -22,7 +22,7 @@ CONTROL = {'U53': 'AIQU k_Y control (11/3, 3/14)', 'U54': 'c_adgen + algebra', '
 MODULE_DATA = {'U49': 'dataset in chronometer.py (A&A 2024 compilation, cited)', 'U50': 'DESI DR2 table in sound.py (2503.14738, cited) + Planck theta*',
                'U19': 'BBN data patched from the registry into hex.Nuclear (C116)', 'U4': 'BBN data patched from the registry (C116); CMB n_s/r/running from the repo engine (cited D-notes)',
                'U42': 'fermion.py reads the registry anchors (C114)', 'U20': 'proton mass ratio (CODATA, in mh/aegis_engine constants)'}
-ALGEBRA = {'U54', 'U16', 'U20', 'U22', 'U29', 'U34', 'U36', 'U6', 'U9w', 'U23', 'U33', 'U35', 'U30'}   # pure algebra / threshold comparisons, no numerical engine
+ALGEBRA = {'U56', 'U54', 'U16', 'U20', 'U22', 'U29', 'U34', 'U36', 'U6', 'U9w', 'U23', 'U33', 'U35', 'U30'}   # pure algebra / threshold comparisons, no numerical engine
 RETRO = {'U4','U19','U23','U24','U25','U26','U27','U28','U29','U31','U32','U36','U38','U45','U12h','U12t','U13','U13w','U13w0','U9w','U16','U20','U22','U6','U33','U34','U35','U30'}
 LADDER_23 = {'U4','U19','U24','U42', 'U43', 'U44', 'U46', 'U47', 'U48', 'U49', 'U50', 'U51'}
 INTERNAL = {'U34', 'U6', 'U9w', 'U25', 'U26', 'U27', 'U28', 'U29', 'U31', 'U35', 'U36', 'U37', 'U38', 'U39', 'U45', 'U13', 'U12t', 'U16', 'U22'}   # consistency of the construction itself
