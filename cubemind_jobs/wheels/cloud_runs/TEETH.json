@@ -29,8 +29,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 264.0, 'room_left': 240.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ []; not in repo ['c293_markov_tree.py']"
   },
   "T9 numbers hold": {
    "PASS": true,
@@ -71,8 +71,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ []; not in repo ['c293_markov_tree.py']"
   },
   "T9 numbers hold": {
    "PASS": true,
@@ -113,8 +113,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ []; not in repo ['c293_markov_tree.py']"
   },
   "T9 numbers hold": {
    "PASS": true,
@@ -155,8 +155,8 @@
    "detail": "{'chi': 72.0, 'fold_room_whitney': 136.0, 'room_left': 88.0}"
   },
   "T8 mirror": {
-   "PASS": true,
-   "detail": "differ []; not in repo []"
+   "PASS": false,
+   "detail": "differ []; not in repo ['c293_markov_tree.py']"
   },
   "T9 numbers hold": {
    "PASS": true,

@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-12-01 10:03",
+ "t": "2026-12-01 10:06",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1545,6 +1545,15 @@
    "source": "J crash",
    "kind": "wiring",
    "closes": "guard the unit against that input",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "c293_markov_tree.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
    "goalpost": null,
    "status": "open",
    "note": "",
