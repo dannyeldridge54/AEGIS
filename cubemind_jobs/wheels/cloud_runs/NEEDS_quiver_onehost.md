@@ -1,6 +1,6 @@
 # What the engine says it needs — `quiver_onehost`
 
-## Gates: 87/130 closed
+## Gates: 88/131 closed
 - open slits by check: {'4 derived': 11, '7 lit': 35, '1 sourced': 8}
 - inputs still to DERIVE (lenses waiting on each): {'fermion_model': 9, 'beta_calibrated': 1, 'eps_centre': 1}
 - lenses not IN (the physics walls): ['U22:hidden_EFT', 'U36:O3_poles', 'U36:W0_explicit', 'U36:asymmetry_tuning', 'U36:birefringence', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U40:nu_inverse', 'U40:nu_osc_scale', 'U41:leptogenesis', 'U42:CKM', 'U42:PMNS', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U42:up_masses', 'U43:neutron_lifetime_beam', 'U44:BBN_elements_Li7H', 'U44:dark_energy_Omega_Lambda', 'U48:extra_radiation', 'U48:lensing_S8_DES', 'U50:sound', 'U53:hypercharge_D7', 'U53:sin2w', 'U56:alpha_MZ', 'U57:cores', 'U57:plasma', 'U58:drift', 'U59:coupled', 'U60:moduli_axionDR', 'U60:moduli_split', 'U61:IGMF', 'U62:desi_dark_energy', 'U63:scalar_axion', 'U63:scalar_dark_energy']
@@ -49,5 +49,5 @@
 - couplings between rings (joint breath): []
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 247, 'working': 1, 'closed': 70}
-## Teething: {'T2 wiring': "unwired dials []; loose data/strings ['pann_planck', 'tau_reion']", 'T8 mirror': "differ ['gates.py', 'live_board.py', 'controls.py', 'data_registry.json']; not in repo []"}
+## Gap map: {'open': 245, 'working': 1, 'closed': 72}
+## Teething: {'T8 mirror': "differ ['gates.py', 'live_board.py', 'controls.py', 'data_registry.json']; not in repo []"}

@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 08:30",
+ "t": "2026-12-01 08:34",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -185,6 +185,15 @@
   "U62:desi_dark_energy is OUT": {
    "source": "A lens",
    "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U72:lyman_alpha is EDGE": {
+   "source": "A lens",
+   "kind": "fit",
    "closes": "see goalposts",
    "goalpost": null,
    "status": "open",
@@ -1770,6 +1779,15 @@
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U72:lyman_alpha": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live; it is EDGE: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",

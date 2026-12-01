@@ -52,6 +52,7 @@
    "U67",
    "U68",
    "U70",
+   "U72",
    "U73",
    "U74",
    "U75"
@@ -304,7 +305,8 @@
     "U56",
     "U57",
     "U64",
-    "U68"
+    "U68",
+    "U72"
    ],
    "best_score": 420,
    "reservoir": [
@@ -486,7 +488,9 @@
    "role": "knob",
    "v0": 0.0,
    "flips": [],
-   "wave": [],
+   "wave": [
+    "U72"
+   ],
    "best_score": 420,
    "reservoir": [
     0.5,
@@ -501,7 +505,11 @@
    ],
    "reach": {
     "geometry": [],
-    "strings": [],
+    "strings": [
+     "dD_a",
+     "dD_e",
+     "dD_p"
+    ],
     "registry": []
    }
   },
@@ -1630,22 +1638,28 @@
    "role": "master",
    "v0": 0.2,
    "flips": [],
-   "wave": [],
+   "wave": [
+    "U72"
+   ],
    "best_score": 420,
    "reservoir": [
     0.0002,
-    200.0
+    112.46826503806982
    ],
    "at_locked": 420,
    "wall_low": [
     "scan edge"
    ],
    "wall_high": [
-    "scan edge"
+    "U72:lyman_alpha"
    ],
    "reach": {
     "geometry": [],
-    "strings": [],
+    "strings": [
+     "dD_a",
+     "dD_e",
+     "dD_p"
+    ],
     "registry": []
    }
   },
@@ -1846,6 +1860,7 @@
     "U68",
     "U7",
     "U70",
+    "U72",
     "U73",
     "U8",
     "U9",
@@ -2010,6 +2025,7 @@
     "U68",
     "U7",
     "U70",
+    "U72",
     "U73",
     "U8",
     "U9",
@@ -2035,7 +2051,8 @@
     "U43:muon_mu_e_gamma",
     "U48:self_interaction",
     "U53:a2_a3_meet",
-    "U57:cluster"
+    "U57:cluster",
+    "U72:lyman_alpha"
    ],
    "wall_high": [
     "U12h:higgs_tanb",
@@ -2136,7 +2153,9 @@
     "U48:self_interaction",
     "U53:hypercharge_D7",
     "U57:cluster",
-    "U64:portal_higgs"
+    "U64:portal_higgs",
+    "U66:MW",
+    "U72:lyman_alpha"
    ],
    "wave": [
     "U12h",
@@ -2159,6 +2178,7 @@
     "U66",
     "U67",
     "U68",
+    "U72",
     "U75"
    ],
    "best_score": 420,
@@ -2184,7 +2204,9 @@
     "U48:self_interaction",
     "U57:cluster",
     "U64:portal_higgs",
-    "U67:bsgamma"
+    "U66:MW",
+    "U67:bsgamma",
+    "U72:lyman_alpha"
    ],
    "reach": {
     "geometry": [

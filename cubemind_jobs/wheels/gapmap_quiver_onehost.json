@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 08:30",
+ "t": "2026-12-01 08:34",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1725,6 +1725,15 @@
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U72:lyman_alpha": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live",
    "goalpost": null,
    "status": "open",
    "note": "",

@@ -947,11 +947,12 @@
    ]
   }
  ],
- "registry_unread": [
-  "pann_planck",
-  "tau_reion"
- ],
+ "registry_unread": [],
  "registry_stale": [
+  [
+   "LZ_SI_40GeV",
+   "2024-10"
+  ],
   [
    "bsg_exp",
    "2023"
@@ -975,7 +976,7 @@
   "assumptions": 5,
   "targets": 3,
   "goalposts_open": 28,
-  "registry_unread": 2,
-  "registry_stale": 3
+  "registry_unread": 0,
+  "registry_stale": 4
  }
 }

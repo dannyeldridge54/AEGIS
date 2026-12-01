@@ -50,6 +50,7 @@
    "U67",
    "U68",
    "U70",
+   "U72",
    "U73",
    "U74",
    "U75"
@@ -322,7 +323,8 @@
     "U56",
     "U57",
     "U64",
-    "U68"
+    "U68",
+    "U72"
    ],
    "best_score": 364,
    "reservoir": [
@@ -500,7 +502,9 @@
    "role": "knob",
    "v0": 0.0,
    "flips": [],
-   "wave": [],
+   "wave": [
+    "U72"
+   ],
    "best_score": 380,
    "reservoir": [
     0.5,
@@ -515,7 +519,11 @@
    ],
    "reach": {
     "geometry": [],
-    "strings": [],
+    "strings": [
+     "dD_a",
+     "dD_e",
+     "dD_p"
+    ],
     "registry": []
    }
   },
@@ -1627,22 +1635,28 @@
    "role": "master",
    "v0": 0.2,
    "flips": [],
-   "wave": [],
+   "wave": [
+    "U72"
+   ],
    "best_score": 380,
    "reservoir": [
     0.0002,
-    200.0
+    20.0
    ],
    "at_locked": 380,
    "wall_low": [
     "scan edge"
    ],
    "wall_high": [
-    "scan edge"
+    "U72:lyman_alpha"
    ],
    "reach": {
     "geometry": [],
-    "strings": [],
+    "strings": [
+     "dD_a",
+     "dD_e",
+     "dD_p"
+    ],
     "registry": []
    }
   },
@@ -1868,6 +1882,7 @@
     "U66",
     "U68",
     "U7",
+    "U72",
     "U9",
     "U9w"
    ],
@@ -1985,6 +2000,7 @@
     "U68",
     "U7",
     "U70",
+    "U72",
     "U73",
     "U8",
     "U9",
@@ -2084,7 +2100,10 @@
     "U57:cluster",
     "U64:portal_higgs",
     "U66:EW_precision",
+    "U66:MW",
+    "U67:Bsmumu",
     "U67:bsgamma",
+    "U72:lyman_alpha",
     "U75:higgs_couplings"
    ],
    "wave": [
@@ -2106,25 +2125,25 @@
     "U66",
     "U67",
     "U68",
+    "U72",
     "U75"
    ],
-   "best_score": 376,
+   "best_score": 380,
    "reservoir": [
-    1.5256329926462484,
+    0.8579264788388095,
     1.5256329926462484
    ],
    "at_locked": 380,
    "wall_low": [
-    "U36:asymmetry_tuning",
-    "U36:matter_asymmetry"
+    "U12h:higgs_tanb",
+    "U13:stability",
+    "U38:soft_scale"
    ],
    "wall_high": [
     "U12h:higgs_tanb",
     "U12t:ewsb",
     "U13w0:wino0",
     "U13w:wino",
-    "U36:asymmetry_tuning",
-    "U36:matter_asymmetry",
     "U43:electron_EDM",
     "U43:muon_mu_e_gamma",
     "U43:neutron_EDM",
@@ -2135,7 +2154,10 @@
     "U57:cluster",
     "U64:portal_higgs",
     "U66:EW_precision",
+    "U66:MW",
+    "U67:Bsmumu",
     "U67:bsgamma",
+    "U72:lyman_alpha",
     "U75:higgs_couplings"
    ],
    "reach": {

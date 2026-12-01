@@ -751,7 +751,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    2.4787874916915985e-15,
+    2.4615624485154297e-15,
     0.1
    ],
    "goalpost": "G65"
@@ -1004,11 +1004,12 @@
    ]
   }
  ],
- "registry_unread": [
-  "pann_planck",
-  "tau_reion"
- ],
+ "registry_unread": [],
  "registry_stale": [
+  [
+   "LZ_SI_40GeV",
+   "2024-10"
+  ],
   [
    "bsg_exp",
    "2023"
@@ -1031,7 +1032,7 @@
   "assumptions": 5,
   "targets": 3,
   "goalposts_open": 29,
-  "registry_unread": 2,
-  "registry_stale": 3
+  "registry_unread": 0,
+  "registry_stale": 4
  }
 }

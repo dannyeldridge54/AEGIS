@@ -1,6 +1,6 @@
 # Full gap table — `quiver_onehost_bu`
 
-Counts: {'walls': 41, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 29, 'registry_unread': 2, 'registry_stale': 3}
+Counts: {'walls': 41, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 29, 'registry_unread': 0, 'registry_stale': 4}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -86,7 +86,7 @@ Counts: {'walls': 41, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 | knob_zGM | open | [4.098491430381576, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08146304842934869] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [2.4787874916915985e-15, 0.1] | G65 |
+| knob_mgD | open | [2.4615624485154297e-15, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']
@@ -123,5 +123,5 @@ Counts: {'walls': 41, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 - G48 quartic superpotential at the dP3 point (hierarchy source): ['U42:up_masses', 'U42:down_masses']
 - G49 leptons at the dP3 point: ['U42:lepton_masses', 'U42:PMNS']
 
-## Registry data no unit reads (2): ['pann_planck', 'tau_reion']
-## Registry data older than 2025-06 (3): [('bsg_exp', '2023'), ('katrin_mnu', '2024-06'), ('pann_planck', '2018-07')]
+## Registry data no unit reads (0): []
+## Registry data older than 2025-06 (4): [('LZ_SI_40GeV', '2024-10'), ('bsg_exp', '2023'), ('katrin_mnu', '2024-06'), ('pann_planck', '2018-07')]

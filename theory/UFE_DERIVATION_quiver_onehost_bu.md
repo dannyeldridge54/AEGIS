@@ -1,8 +1,8 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_onehost_bu`
-Generated 2026-12-01 08:30 by equation.py from the live wheel. Lights: **{'IN': 91, 'EDGE': 13, 'OUT': 28}**.
+Generated 2026-12-01 08:34 by equation.py from the live wheel. Lights: **{'IN': 93, 'EDGE': 14, 'OUT': 28}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
-One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 21 master choices; everything else flows along strings and is scored by 135 lenses against 122 registry anchors plus 1645 cosmological notes.
+One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 21 master choices; everything else flows along strings and is scored by 138 lenses against 126 registry anchors plus 1645 cosmological notes.
 
 ## 1. Geometry (DERIVED from the host)
 - Host `a723d5aa1c7b:x2`: chi_eff = 72, D3 room 136, O7 spin 1, isolated O3 -1, shrinkable del Pezzo point 1.
@@ -67,6 +67,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - U60:moduli_split: OUT
 - U61:IGMF: OUT
 - U62:desi_dark_energy: OUT
+- U72:lyman_alpha: EDGE
 - U63:scalar_axion: OUT
 - U63:scalar_dark_energy: OUT
 - U55:knob_up: EDGE
@@ -91,9 +92,9 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - U19:Yp19: OUT
 - U19:DH19: OUT
 
-## 8. Referee gates: 82 closed of 132 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
+## 8. Referee gates: 84 closed of 135 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
 
-## 9. Open gaps: 170 (register 159 + deep 11); full list in gaps_quiver_onehost_bu.json. Locked forward predictions: PREREG C133 (P1-P10).
+## 9. Open gaps: 171 (register 160 + deep 11); full list in gaps_quiver_onehost_bu.json. Locked forward predictions: PREREG C133 (P1-P10).
 
 ## 10. Derived numbers reported (no lens scores them directly)
 - d_a4_aL: 0

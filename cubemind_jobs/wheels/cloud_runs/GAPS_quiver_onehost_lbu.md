@@ -1,6 +1,6 @@
 # Full gap table — `quiver_onehost_lbu`
 
-Counts: {'walls': 35, 'uncontained': 2, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 28, 'registry_unread': 2, 'registry_stale': 3}
+Counts: {'walls': 35, 'uncontained': 2, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 28, 'registry_unread': 0, 'registry_stale': 4}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -116,5 +116,5 @@ Counts: {'walls': 35, 'uncontained': 2, 'containers': {'open': 37}, 'assumptions
 - G48 quartic superpotential at the dP3 point (hierarchy source): ['U42:up_masses', 'U42:down_masses']
 - G49 leptons at the dP3 point: ['U42:lepton_masses', 'U42:PMNS']
 
-## Registry data no unit reads (2): ['pann_planck', 'tau_reion']
-## Registry data older than 2025-06 (3): [('bsg_exp', '2023'), ('katrin_mnu', '2024-06'), ('pann_planck', '2018-07')]
+## Registry data no unit reads (0): []
+## Registry data older than 2025-06 (4): [('LZ_SI_40GeV', '2024-10'), ('bsg_exp', '2023'), ('katrin_mnu', '2024-06'), ('pann_planck', '2018-07')]

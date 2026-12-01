@@ -157,13 +157,13 @@ def strings(master, src, branch):
     elif master.get('inflation') == 'loopblowup':   # C266 H2: loop blow-up inflation (2403.04831; 2502.14953): n_s = 1 - 5/(4 N*), r = (9/8) phi*^2/N*^2, phi* = 0.06 N*^(7/22)
         import sys as _s3; _s3.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/serapis_calc'); import nstar as _NS3
         _m32L = math.sqrt(_GS/(8*math.pi))*master.get('W0', 10.0)*MP/Vol; _miL = 2*_m32L*math.log(MP/_m32L); _GL = (master.get('kappa_decay') or 1.0)*_miL**3/(8*math.pi*MP**2)
-        _TrL = (90/(math.pi**2*228.75))**0.25*math.sqrt(_GL*MP); _rL = lambda N: (9/8)*(0.06*N**(7/22))**2/N**2; _NL = 52.0; d['infl_Nstar_converged'] = 0.0
+        _TrL = (90/(math.pi**2*228.75))**0.25*math.sqrt(_GL*MP); _rL = lambda N: (9/8)*(0.06*(N + 0.625)**(7/22))**2/(N + 0.625)**2; _NL = 52.0; d['infl_Nstar_converged'] = 0.0   # C286: e-folds counted from phi = 0 (N* + 0.625, the |eta| = 1 end)
         for _k in range(30):
             try: _Nn = float(_NS3.Nstar(_rL(_NL), 1.0, _TrL))
             except (ValueError, ZeroDivisionError): break
             _dN = abs(_Nn - _NL); _NL = _Nn
             if _dN < 1e-3: d['infl_Nstar_converged'] = 1.0; break
-        r = _rL(_NL); d['infl_Nstar'] = _NL; d['infl_ns'] = 1 - 5/(4*_NL); d['infl_As'] = 1.0; d['As_assumed'] = 1.0   # A_s normalisation not derived (b, LVS prefactor) - an assumption
+        r = _rL(_NL); d['infl_Nstar'] = _NL; d['infl_ns'] = 1 - 5/(4*(_NL + 0.625)); d['infl_As'] = 1.0; d['As_assumed'] = 1.0   # A_s normalisation not derived (b, LVS prefactor) - an assumption   # C286: n_s at N* + 0.625
     else: r = master.get('r', 4.0e-4)
     d.setdefault('infl_ns', 0.0); d.setdefault('infl_As', 0.0)
     H = math.sqrt(math.pi**2*_REGF()['A_s'][0]*r/2)*MP;  d.update(r_infl=r, H_INF=H)   # C280: A_s live from the registry
