@@ -7,8 +7,14 @@ import calc as CA, field as FD, wheel as WH, gaps as GP
 def latest(pattern):
     fs = sorted(glob.glob(os.path.join(HERE, 'cloud_runs', pattern))); return json.load(open(fs[-1])) if fs else None
 def build(cand='quiver_mirror'):
-    T, L = CA.evaluate(cand, {}); v = lambda k: T[k][1] if k in T else float('nan'); role = lambda k: T[k][0] if k in T else '?'
-    R = FD.spin_field(cand, quiet=True); led = R['ledger']; F = WH.CFG['candidates'][cand]['field']; M = F['master']
+    import lungs as _LG   # M4 (plan 16.2): write from the state of record, not the bare master (the doc showed default-dial lights before)
+    _fn = os.path.join(HERE, 'cloud_runs', f'C191_fitall_{cand}.json'); _st = (json.load(open(_fn)).get('state') or {}) if os.path.exists(_fn) else {}
+
+    _over, _force = _LG.setting(_st); _over.update(_force)
+    T, L = CA.evaluate(cand, _st)
+    if _st: L = _LG.score(cand, _st)[1]   # M4: the scored, deduped lights of the state of record (the path parity-checked against the sieve)
+    v = lambda k: T[k][1] if k in T else float('nan'); role = lambda k: T[k][0] if k in T else '?'
+    R = FD.spin_field(cand, quiet=True, over=_over); led = R['ledger']; F = WH.CFG['candidates'][cand]['field']; M = F['master']
     song = latest('C132_song.json'); thread = latest('C136_thread_field.json'); comp = latest(f'C139_compass_{cand}.json'); ferm = json.load(open(os.path.join(HERE, 'cloud_runs', 'C114_fermion.json')))
     G = GP.build(cand); D = [x for x in GP.deep(cand) if x['kind'] != 'info']
     out = []; w = out.append; N = {0.0: 'IN', 1.0: 'EDGE', 2.0: 'OUT'}

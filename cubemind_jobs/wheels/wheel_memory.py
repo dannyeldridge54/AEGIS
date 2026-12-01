@@ -208,7 +208,7 @@ def instrument(board, mem, epochs, verified=(), locks=None):
             fn = (lambda w, o: (lambda **kw: {o: float(W.spin(w, kw))}))(w, outs[0] if outs else n)
         ctx = dict(epoch=epochs.get(n.split()[0], '?'), status=board.status[n], verified=n in verified, lock=locks.get(n, ''), category=n.split()[0])
         def run(_n=n, _v=version, _fn=fn, _ctx=ctx, **kw):
-            inputs = {k: float(v) for k, v in kw.items()}
+            inputs = {k: (0.0 if v is None else float(v)) for k, v in kw.items()}   # M4: a retired (None) knob reaches a unit as 0 = off, as in sieve.core
             _l0_load(); k0 = (_n, _v, tuple(sorted(inputs.items())))   # C163 speed: in-process layer in front of the database (same key, same answer)
             if k0 in _L0: return dict(_L0[k0])
             if _NOREC:   # C168: exploratory spins (breath, squeeze) are computed, kept in the fast layers, not written to the database
