@@ -7,10 +7,13 @@ import sound as SO, chronometer as CH
 FS8 = [('6dFGS', 0.067, 0.423, 0.055), ('SDSS-MGS', 0.15, 0.490, 0.145), ('GAMA', 0.18, 0.360, 0.090), ('GAMA', 0.38, 0.440, 0.060), ('BOSS', 0.38, 0.497, 0.045),
        ('BOSS', 0.51, 0.458, 0.038), ('BOSS', 0.61, 0.436, 0.034), ('WiggleZ', 0.44, 0.413, 0.080), ('WiggleZ', 0.60, 0.390, 0.063), ('WiggleZ', 0.73, 0.437, 0.072),
        ('VIPERS', 0.80, 0.470, 0.080), ('FastSound', 1.40, 0.482, 0.116)]
+from functools import lru_cache
+@lru_cache(maxsize=4096)   # C228 speed: same (h, om, w0, wa) -> same growth solution (the LCDM reference was re-solved on every call)
 def growth(h, om, w0, wa):
     Om = om/h/h; Or = 4.18e-5/h/h; Ol = 1 - Om - Or
     def E2(a): return Om*a**-3 + Or*a**-4 + Ol*a**(-3*(1 + w0 + wa))*math.exp(-3*wa*(1 - a))
-    def dlnE(a, e=1e-5): return (math.log(E2(a*(1 + e))) - math.log(E2(a*(1 - e))))/(4*e)    # d ln E / d ln a
+    def dlnE(a):   # C228: analytic d ln E / d ln a (was a central difference)
+        de = Ol*a**(-3*(1 + w0 + wa))*math.exp(-3*wa*(1 - a)); return 0.5*(-3*Om*a**-3 - 4*Or*a**-4 + de*(-3*(1 + w0 + wa) + 3*wa*a))/E2(a)
     def rhs(lna, y):
         a = math.exp(lna); D, Dp = y; return [Dp, -(2 + dlnE(a))*Dp + 1.5*Om*a**-3/E2(a)*D]
     a0 = 1e-3; s = solve_ivp(rhs, [math.log(a0), 0], [a0, a0], dense_output=True, rtol=1e-8, atol=1e-11)

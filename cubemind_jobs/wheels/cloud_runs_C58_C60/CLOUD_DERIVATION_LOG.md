@@ -2648,3 +2648,4 @@ I profiled one lungs run on the mirror: 141 s and 3041 spins. Top costs were sou
 3. **blowup.** observables() is memoised on its exact arguments. The branch and U65 use a 40k grid: A_s within 1.3%, n_s within 2e-4 of the 200k grid. The control keeps 200k.
 
 Controls 26/26. Teeth all PASS on all three candidates. Next speed target: the growth ODE in interlace.py (580k RHS calls per lungs run).
+- **C228 (2).** interlace.growth is now cached (lru, exact args), and d ln E/d ln a is analytic (it was a central difference). fs8 pulls change ≤ 1.4e-8 σ; 2.1× faster. c_growth PASS (0.50%).
