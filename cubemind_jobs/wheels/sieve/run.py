@@ -35,6 +35,9 @@ def cycle(code_changed=True, log=print):
     if code_changed:
         t1 = time.time(); r = sh(sys.executable, 'controls.py'); n_pass = r.stdout.count(' PASS'); fails = [l for l in r.stdout.splitlines() if 'FAIL' in l]
         ev.append(f'controls {n_pass} PASS' + (f'; FAIL {fails[:4]}' if fails else '')); tm['controls'] = round(time.time() - t1, 1)
+    if code_changed:
+        t1 = time.time(); r = sh(sys.executable, '-m', 'sieve.tests', t=1800); summ = [l for l in r.stdout.splitlines() if 'PASS' in l and '/' in l]
+        ev.append('sieve tests ' + (summ[-1] if summ else 'FAILED to run: ' + (r.stderr or r.stdout)[-300:])); tm['sieve tests'] = round(time.time() - t1, 1)
     t1 = time.time(); r = sh(sys.executable, 'teeth.py'); fails = [l for l in r.stdout.splitlines() if ' FAIL ' in l]
     ev.append('TEETH: all PASS' if not fails and r.returncode == 0 else 'TEETH FAIL (verdicts held until fixed): ' + ' | '.join(fails[:6])); tm['teeth'] = round(time.time() - t1, 1)
     r = sh(sys.executable, 'regress.py', 'check'); drift = [l for l in r.stdout.splitlines() if 'DRIFT' in l or 'FAIL' in l]
@@ -54,10 +57,12 @@ def sync():
     for f in glob.glob(os.path.join(HERE, '*.py')) + [os.path.join(HERE, x) for x in ('wheel_config.json', 'data_registry.json', 'goalposts.json', 'regcache.py')] + glob.glob(os.path.join(HERE, 'gates_quiver_*.json')) + glob.glob(os.path.join(HERE, 'gapmap_quiver_*.json')) + glob.glob(os.path.join(HERE, '*.md')):
         if '_pre_' not in f and os.path.basename(f) not in out_scope: shutil.copy(f, W)
     for f in glob.glob(os.path.join(HERE, 'sieve', '*.py')): shutil.copy(f, os.path.join(W, 'sieve'))
+    os.makedirs(os.path.join(W, 'sieve', 'packs'), exist_ok=True)
+    for f in glob.glob(os.path.join(HERE, 'sieve', 'packs', '*.py')): shutil.copy(f, os.path.join(W, 'sieve', 'packs'))
     for d in ('specs', 'specs/done'):
         os.makedirs(os.path.join(W, 'sieve', d), exist_ok=True)
         for f in glob.glob(os.path.join(HERE, 'sieve', d, '*.json')): shutil.copy(f, os.path.join(W, 'sieve', d))
-    for pat in ('SIEVE_*.json', 'SYSTEM_MAP*.json', 'UFE_INVENTORY*.json', 'C191_fitall_*.json', 'CONTAINERS_*.json', 'GAPS_*.json', 'GAPS_*.md', 'TEETH.json', 'REGRESS_*.json'):
+    for pat in ('SIEVE_*.json', 'DISSECT_*.json', 'SYSTEM_MAP*.json', 'UFE_INVENTORY*.json', 'C191_fitall_*.json', 'CONTAINERS_*.json', 'GAPS_*.json', 'GAPS_*.md', 'TEETH.json', 'REGRESS_*.json'):
         for f in glob.glob(os.path.join(HERE, 'cloud_runs', pat)): shutil.copy(f, os.path.join(W, 'cloud_runs'))
     for f in glob.glob(os.path.join(HERE, 'UFE_DERIVATION_*.md')): shutil.copy(f, os.path.join(REPO, 'theory'))
 

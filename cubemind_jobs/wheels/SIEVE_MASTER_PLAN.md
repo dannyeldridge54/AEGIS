@@ -230,3 +230,30 @@ Request: `{"verb": ..., ...}` → response `{"ok": true|false, "result": ..., "e
 - The click-through page (10:00 task) reads the new DISSECT files.
 
 **Pass 6:** re-read sections 0–11 against the 6 requests, R1–R13 and the speed table. Every requirement has a module, a connection, a speed line and a test. **Null.**
+
+## 13. Build status (09:40 CT)
+| Step | Module | Exit check |
+|---|---|---|
+| 1 | system pieces + `exprtree.py` | T2 PASS: the U72 and U66 term trees reproduce the board values to 1e-12; shares sum to 1 |
+| 2 | `equation_system.py` | T5 PASS: pasted text read; N → infl_Nstar; code-like text refused |
+| 3 | `ufe_system.py` | 81 units placed in 6 rings (13 placed today); 645 nodes; 306 equations taken apart |
+| 4 | `dissect.py` (+ timeline) | T3 PASS (no unplaced units; P1–P5 found; explain works). T4 PASS (radiation 99.7% at z = 1e6, matter 79% at z = 1, dark energy 69% today). Built in about 1 s |
+| 5 | `datafit.py` | T6 PASS: Kepler k recovered exactly; compare picks a·x^b over a cubic |
+| 6 | `lenses.py` | T9 PASS: 7 prize problems, every probe labelled (PRIZE_SUITE.md) |
+| 7 | `agent.py` | T7 PASS: every verb answers; a malformed request gets a plain error |
+| 8 | `pack.py` + the sequences demo | T8 PASS: 100% of 800 hidden rules (8000 in 2.5 s); a rerun improves nothing (never backward); a changed item voids its old best |
+| 9 | runner wiring | the cycle runs the dissection every pass and the tests when code changes (takes effect at the next runner restart) |
+| 10 | AGENT_API.md | written |
+| T1 | parity | PASS after every module (12 / 60 / 72 / 148) |
+
+**Fixes found by the tests and recorded:**
+1. Explicit-formula probe: a single-point test is not a valid convergence check (the truncated sum oscillates); it now uses the mean error over 100–1000.
+2. Ising toy: in the ordered phase on a ring, the lowest excitation in the ground-state parity sector is a pair of domain walls, so the gap is (E2 − E0)/2.
+3. Pack fallback: a category's top solvers can miss an item; every other solver is now tried.
+4. Pack: a changed item voids its old best.
+
+**Still open:**
+- Santa 2026 adapter (waiting on the data and rules);
+- the click-through page (the 10:00 task);
+- discrete UFE lights → emitted pulls;
+- C287 data rail; O4; the geometry engine.

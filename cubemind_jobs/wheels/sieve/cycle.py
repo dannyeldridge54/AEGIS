@@ -37,6 +37,12 @@ def main(code_changed):
     tm['intake'] = round(time.time() - t, 1)
     t = time.time(); RP.run(CANDS, C, fits); GR.write(list(CANDS), C, fits); tm['report+map'] = round(time.time() - t, 1)
     t = time.time()
+    from sieve import dissect as DS
+    for c in CANDS:
+        try: DS.write(DS.dissect_ufe(c, C))
+        except Exception as e: ev.append(f'dissect {c} FAILED {type(e).__name__}: {e}')
+    tm['dissect'] = round(time.time() - t, 1)
+    t = time.time()
     import inventory as INV
     inv = INV.build(CANDS[0]); json.dump(inv, open(os.path.join(HERE, 'cloud_runs', 'UFE_INVENTORY.json'), 'w'), indent=1, default=str)
     open(os.path.join(HERE, 'UFE_INVENTORY.md'), 'w').write(INV.summary(inv, CANDS[0])); tm['inventory'] = round(time.time() - t, 1)

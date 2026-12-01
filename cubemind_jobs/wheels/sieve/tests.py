@@ -1,0 +1,75 @@
+"""THE SIEVE - exit checks T1-T9 (SIEVE_MASTER_PLAN section 9). python -m sieve.tests [--prize] -> cloud_runs/SIEVE_TESTS.json
+T9 (the prize suite) runs only with --prize (about 60 s); the runner runs it when the lens code changes."""
+import os, sys, json, time, random, shutil
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, HERE)
+os.environ.setdefault('WHEEL_NORECORD', '1')
+
+def T1():
+    from sieve import core as CO; P = CO.parity(); return P['PASS'] and P['SIGN_PASS'], {c: (v['score_old'], v['score_new']) for c, v in P.items() if isinstance(v, dict)}
+def T2():
+    from sieve import ufe_system as US
+    S = US.UFESystem('quiver_onehost_lbu'); T = S.expression('U72', 'dark_rec_T_GeV'); M = S.expression('U66', 'MW_pull')
+    ok = abs(T['value'] - S.vals['dark_rec_T_GeV']) <= 1e-12*abs(S.vals['dark_rec_T_GeV']) and abs(M['value'] - S.vals['MW_pull']) <= 1e-12
+    def sums(t):
+        sh = [c['share'] for c in t['children'] if isinstance(c.get('share'), float)]
+        good = (not sh) or abs(sum(abs(x) for x in sh) - 1) < 1e-9 or t['op'] not in ('add', 'mul')
+        return good and all(sums(c) for c in t['children'])
+    return ok and sums(T) and sums(M), dict(u72=T['value'], mw=M['value'])
+def T3():
+    from sieve import dissect as DS
+    D = DS.dissect_ufe('quiver_onehost_lbu'); unplaced = [n for n in D['nodes'] if n.startswith('unplaced')]
+    P = D['patterns']; pats = all(P[k] for k in ('P1_pairs', 'P2_shapes', 'P3_comoving', 'P4_knots', 'P5_time_chains'))
+    rng = random.Random(1); qs = [n for n, v in D['nodes'].items() if v['layer'] == 'quantity']; ex = []
+    for n in rng.sample(qs, 5):
+        u = n.split('/')[-2]; q = n.split('/')[-1]; ex.append(len(DS.explain(D, f'{u}:{q}')) > 20)
+    return not unplaced and pats and all(ex), dict(unplaced=unplaced, nodes=len(D['nodes']), terms=len(D['terms']), seconds=D['seconds'])
+def T4():
+    from sieve import dissect as DS
+    D = DS.dissect_ufe('quiver_onehost_lbu', with_terms=False); T = D['timeline']; h = {x['z']: x for x in T['densities']}
+    rings = [r['ring'] for r in T['rings']]
+    ok = rings == ['R1', 'R2', 'R3', 'R4', 'R5', 'R6'] and h[1e6]['radiation'] > 0.9 and h[1]['baryons'] + h[1]['dark_matter'] > 0.5 and h[0]['dark_energy'] > 0.5
+    return ok, dict(rings=rings, z1e6_rad=h[1e6]['radiation'], z1_matter=h[1]['baryons'] + h[1]['dark_matter'], z0_de=h[0]['dark_energy'])
+def T5():
+    from sieve import equation_system as EQ
+    ok = True; got = {}
+    for t in ('n_s = 1 − 5/(4(N+0.625))', 'E = m c²', 'y = a·x^b', 'ζ(s) = 0'):
+        e = EQ.parse(t)[0]; got[t] = str(e['lhs']) + ' = ' + str(e['rhs'])
+    ok = EQ.ufe_match(EQ.parse('n_s = 1 - 5/(4(N+0.625))')[0]).get('N') == 'infl_Nstar'
+    try: EQ.parse('__import__("os")'); ok = False
+    except ValueError: pass
+    return ok, got
+def T6():
+    from sieve import datafit as DF; r = DF.selftest(); return r['PASS'], r
+def T7():
+    from sieve import agent as AG
+    reqs = [dict(verb='examine', text='x^2 - 5x + 6 = 0', cross=False), dict(verb='fit', text='y = a*x', data=dict(x=[1, 2, 3], y=[2, 4, 6.0])),
+            dict(verb='compare', texts=['y = a*x', 'y = a*x + b*x^2'], data=dict(x=[1, 2, 3, 4], y=[2, 4, 6, 8.0])), dict(verb='explain', node='U72:dark_rec_T_GeV'),
+            dict(verb='query', what='holds', name='U39:lvs_barrier'), dict(verb='timeline'), dict(verb='status'), dict(verb='dissect', text='E = m c^2', values=dict(m=1, c=3)),
+            dict(verb='run', steps=[dict(verb='status'), dict(verb='examine', text='y = 2x', cross=False)])]
+    res = [AG.handle(r) for r in reqs]; bad = AG.handle('{not json'); unk = AG.handle(dict(verb='nope'))
+    return all(r['ok'] for r in res) and not bad['ok'] and not unk['ok'], {r['verb']: a['ok'] for r, a in zip(reqs, res)} | dict(malformed=bad['error'][:60])
+def T8():
+    from sieve import pack as PK
+    shutil.rmtree(os.path.join(HERE, 'cloud_runs', 'packs'), ignore_errors=True)
+    a = PK.solve('sequences'); b = PK.solve('sequences')
+    return a['truth']['fraction'] >= 0.95 and b['totals']['improved_this_run'] == 0, dict(recovered=a['truth']['fraction'], rerun_improved=b['totals']['improved_this_run'], seconds=a['totals']['seconds'])
+def T9():
+    from sieve import lenses as LS
+    out, ok = {}, True
+    for k, f in LS.PRIZE.items():
+        r = f(); out[k] = [dict(name=p['name'], PASS=p['PASS'], label=p['label'], value=str(p['value'])[:240]) for p in r]; ok = ok and all(p['PASS'] for p in r) and all(p.get('label') for p in r)
+    return ok, out
+
+if __name__ == '__main__':
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8] + ([T9] if '--prize' in sys.argv else []); res = {}
+    for t in tests:
+        t0 = time.time()
+        try: ok, info = t()
+        except Exception as e: ok, info = False, f'{type(e).__name__}: {e}'
+        res[t.__name__] = dict(PASS=bool(ok), seconds=round(time.time() - t0, 1), info=info); print(t.__name__, 'PASS' if ok else 'FAIL', res[t.__name__]['seconds'], 's', str(info)[:300], flush=True)
+    res['summary'] = f"{sum(v['PASS'] for v in res.values())}/{len(tests)} PASS"
+    fn = os.path.join(HERE, 'cloud_runs', 'SIEVE_TESTS.json')
+    if '--prize' not in sys.argv and os.path.exists(fn):
+        old = json.load(open(fn))
+        if 'T9' in old: res['T9'] = old['T9']   # keep the last prize-suite result
+    json.dump(res, open(fn, 'w'), indent=1, default=str); print(res['summary'])
