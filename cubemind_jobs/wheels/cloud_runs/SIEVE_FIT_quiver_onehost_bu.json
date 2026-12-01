@@ -1,20 +1,20 @@
 {
  "candidate": "quiver_onehost_bu",
- "seconds": 2.8,
+ "seconds": 3.3,
  "evals": 179,
  "start": {
-  "phi": 8862.725433983067,
+  "phi": 8862.725433985128,
   "score": 72
  },
  "end": {
-  "phi": 8862.725433983067,
+  "phi": 8862.725433985128,
   "score": 72
  },
  "kept": false,
  "history": [
   {
    "it": 0,
-   "phi": 8862.725433983067,
+   "phi": 8862.725433985128,
    "score": 72,
    "evals": 1
   }

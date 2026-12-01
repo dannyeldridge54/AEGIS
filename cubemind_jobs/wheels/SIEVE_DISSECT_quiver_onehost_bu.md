@@ -1,6 +1,6 @@
 # Dissection of the UFE field: quiver_onehost_bu
 
-714 nodes; 310 equations taken apart into their terms; 27 unit-to-unit strings; built in 0.67 s.
+720 nodes; 315 equations taken apart into their terms; 27 unit-to-unit strings; built in 0.67 s.
 
 ## Through time: Big Bang to today
 | ring | era | units | lights IN | not IN | hands to later rings |
@@ -10,7 +10,7 @@
 | R3 | R3 the particles (soft masses, Higgs, flavour) | 18 | 30 | - | R2: M_S; R1: M_S; R4: T_d_moduli, alpha_s; R5: dN_axion |
 | R4 | R4 nucleons and nuclei (proton, neutron, BBN) | 7 | 24 | - | - |
 | R5 | R5 atoms and the dark wall | 4 | 16 | U47:chain_energy_lattice, U47:chain_length_lattice, U72:lyman_alpha | - |
-| R6 | R6 the sky today | 16 | 24 | U57:cores, U63:scalar_axion, U63:scalar_dark_energy | - |
+| R6 | R6 the sky today | 17 | 25 | U57:cores, U63:scalar_axion, U63:scalar_dark_energy | - |
 
 **How the universe is shared out at each time (fractions of the total energy density):**
 | z | T [eV] | baryons | dark matter | radiation | dark energy |
