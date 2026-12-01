@@ -1,4 +1,4 @@
-# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 13:27 from SYSTEM_MAP)
+# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 13:50 from SYSTEM_MAP)
 
 Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - done: closed in writing;
@@ -72,3 +72,16 @@ Counts: {'done': 16, 'done (board)': 21, 'held by knobs': 22, 'open': 3}
 | G51 | dark sector anomalies and tadpoles | done | - | - | exact copy of an anomaly-free quiver + its own D7 stack (by construction) |
 | G56 | one candidate, one host | done | - | - | done: the one-host candidates (quiver_onehost, quiver_onehost_lbu) live on a723d5aa1c7b:x2 with both walls |
 | G60 | isolated O3 points | done | O3_poles=IN | - | C309 D1/C310: N_O3 = 4 from the toric resolution (clean flip, phase-stable, Lefschetz window); O3 light IN; old 72 was |chi(X)|, not chi(Fix) (96) |
+
+## Root problems (the open and held gaps tied together)
+
+| Root | Gaps | Status now |
+|---|---|---|
+| R1 flavour (dP3 four-arrow couplings) | G09, G10, G21, G28, G32, G41, G48, G49 | held by knobs |
+| R2 the flux number W0 (flux-vacuum search) | G13, G26 | held by knobs |
+| R3 hypercharge cycle size (loop stabilisation) | G31, G33 | held by knobs |
+| R4 dark energy evolution + volume-field decay (layer L2/L7) | G16, G30, G54, G62 | held by knobs |
+| R5 dark photon and hidden condensate | G39, G61 | held by knobs |
+| R6 the cosmological constant (no derivation exists) | G45 | held by knobs |
+| R7 data tensions (surveys disagree) | G22, G23, G58, G57 | held by knobs, open |
+| R8 waiting on data / exact brane placement | G19, G52 | open |

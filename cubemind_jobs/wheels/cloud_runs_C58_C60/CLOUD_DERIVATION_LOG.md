@@ -3380,3 +3380,9 @@ Each knob's lights are placed on the stage of their unit's epoch.
 
 - OmegaL and S8 take their unit's epoch label, not their own.
 - At the record, eps_up, pmns12, hid and W0flux move no light at first order: their lights are thresholds (conditions), or the knob is a placeholder.
+
+## C318: volume-field decay done fully (layer L2; 2026-12-01). Knob kept; two corrections adopted.
+- The quiver's 3 Higgs pairs replace nH = 1, which lowers the minimum Z from 4.08 to 2.35. The squark/slepton channel is open but tiny (c = 0.082).
+- The natural Z = 1 and Z = 2 break the matter asymmetry and the dark radiation, so Z ≳ 3 is needed. knob_zGM stays.
+- Teeth pass (44 controls, T16). Rails nH_quiver and sfermion_channel are on for the lead.
+- GAP_PLAN now groups the 25 open and held gaps into 8 root problems (R1–R8).

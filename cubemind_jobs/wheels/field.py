@@ -49,7 +49,7 @@ def source_quiver_dp3(spec):
                 visible_mode=2.0, NY_u=0.0, NY_d=0.0, quiver_D7_min=float(s18['D7_needed']), quiver_tadpole_solutions=1.0,
                 chi_geom=2.0*(hod[1] - hod[0]), fold_room_whitney=c['room'], fold_h21m=st['bulk']/0.39 - 1, bulk_min=st['bulk'],
                 dPn_available=1.0 if shrink.get('shrink_ratio', 0) > 1e3 else 0.0, fold_O7_spin=o7_spin(c), d7_tadpole_eff=1.0 if 2*s18['D7_needed'] <= c['room'] else 0.0,
-                dark_pair_present=1.0 if pairs else 0.0, N_O3=n_o3_toric(h, int(O7[1:])))   # C309 D1
+                dark_pair_present=1.0 if pairs else 0.0, N_O3=n_o3_toric(h, int(O7[1:])), quiver_higgs=float(s18['higgs']))   # C309 D1; C318 Higgs pairs
 def source_quiver(spec):
     if spec.get('kind') == 'dP3': return source_quiver_dp3(spec)
     import quiver as Q
@@ -234,7 +234,7 @@ def strings(master, src, branch):
     # C155 (PREREG_C155_AFFLECK_DINE): matter asymmetry by Affleck-Dine along L Hu; the mechanism counts only if its validity checks hold
     try:
         import adgen as AD_; _y1 = master.get('y_nu1') or math.sqrt(2)*math.sqrt(4*math.pi/d['alpha_G_inv']); d['y_nu1'] = _y1   # C156 A1: quiver coupling at the singular point
-        import moduli_dr as _MDad; _Td = _MDad.calc(d['m32'], Vol, T_rh, z=master.get('knob_zGM') or 1.0)['T_d']; T_AD = min(T_rh, _Td)   # C213 (T_AD not stored: T2 counts unread strings) (referee C211 #2): the volume modulus decays last - its entropy sets the AD yield (T_R -> min(T_rh, T_d))
+        import moduli_dr as _MDad; _nH, _cs = _MDad.chan(d['m32'], Vol, d['seq_power'], src.get('quiver_higgs', 0.0), master.get('nH_quiver') or 0.0, master.get('sfermion_channel') or 0.0); _Td = _MDad.calc(d['m32'], Vol, T_rh, z=master.get('knob_zGM') or 1.0, nH=_nH, c_sf=_cs)['T_d']; T_AD = min(T_rh, _Td)   # C213 (T_AD not stored: T2 counts unread strings) (referee C211 #2): the volume modulus decays last - its entropy sets the AD yield (T_R -> min(T_rh, T_d))
         _a = AD_.ad(T_AD, d['m32']*Vol**(-d['seq_power']), M_N=(__import__('scales').MX if (master.get('AD_cut_winding') and master.get('winding_running')) else __import__('scales').MS)(Vol, d.get('gs_m', _GS)), mu=d['m32']/math.sqrt(Vol), y_nu1=_y1)   # C156 A2: heavy partner at M_s
         d['mnu1_pred_eV'] = _a['m_nu1_pred_eV']; d['AD_delta_needed'] = _a['delta_needed']
         if not master.get('nu1_cubic_Ms', 1.0): _a['valid'] = False   # C156 assumptions A1+A2 as one assumption dial (1 = adopted)
@@ -264,7 +264,7 @@ def strings(master, src, branch):
         d[f'knob_eps_{s_}'] = master.get(f'knob_eps_{s_}') or 0.0; d[f'knob_q_{s_}'] = master.get(f'knob_q_{s_}') or 0.0   # 0 = off (the memory layer stores floats)
     d.setdefault('nu_m3_knob', 0.0)
     if all(k_ in d for k_ in ('m32', 'Vol', 'T_rh')):   # C186 D1: the volume-modulus axion radiation is part of N_eff - counted, not only reported
-        import moduli_dr as MD_; d['dN_axion'] = MD_.calc(d['m32'], d['Vol'], d['T_rh'], z=d.get('knob_zGM') or 1.0)['dN_axion']
+        import moduli_dr as MD_; _nH2, _cs2 = MD_.chan(d['m32'], d['Vol'], d['seq_power'], src.get('quiver_higgs', 0.0), master.get('nH_quiver') or 0.0, master.get('sfermion_channel') or 0.0); d['dN_axion'] = MD_.calc(d['m32'], d['Vol'], d['T_rh'], z=d.get('knob_zGM') or 1.0, nH=_nH2, c_sf=_cs2)['dN_axion']
     # provenance threads
     d['W0_explicit'] = 1.0 if master.get('W0_from') == 'flux' else 0.0
     d['dN_base'] = 0.0 if src.get('psi_massive', 1.0) >= 0.5 else 0.134

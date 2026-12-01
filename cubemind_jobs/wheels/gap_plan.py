@@ -20,6 +20,15 @@ WORK = {   # what this pass (2026-12-01, plan 16) did per gap; every line cites 
  'G33': 'see G31', 'G27': 'dark wall from one number r (C151); C305: a closed symmetric loop (action + regularised all-mode sum + Z3) returns r = 1, so the seed is external; C306: seed = 3/Vol keeps every light (post-hoc rail dark_seed_3vol; record switch waits on the C296 posterior); mgD still fit-held', 'G39': 'dark-wall small scales IN; held by dark_mismatch (C306 rail pending) and mgD',
  'G54': 'moduli lights IN; held by zD and zGM', 'G57': 'C301: knob retired - the model forbids a dark branch (C176); bottle and J-PARC beam IN, NIST proton-counting beam EDGE (-2.6 sigma)', 'G61': 'hidden condensate: hid knob (container)', 'G28': 'all registry lenses on the board',
 }
+ROOTS = {   # C316/C317 (Danny 13:46): the held gaps are labels of about 8 root problems; closing a root closes all its labels
+ 'R1 flavour (dP3 four-arrow couplings)': ['G09', 'G10', 'G21', 'G28', 'G32', 'G41', 'G48', 'G49'],
+ 'R2 the flux number W0 (flux-vacuum search)': ['G13', 'G26'],
+ 'R3 hypercharge cycle size (loop stabilisation)': ['G31', 'G33'],
+ 'R4 dark energy evolution + volume-field decay (layer L2/L7)': ['G16', 'G30', 'G54', 'G62'],
+ 'R5 dark photon and hidden condensate': ['G39', 'G61'],
+ 'R6 the cosmological constant (no derivation exists)': ['G45'],
+ 'R7 data tensions (surveys disagree)': ['G22', 'G23', 'G58', 'G57'],
+ 'R8 waiting on data / exact brane placement': ['G19', 'G52']}
 def build():
     M = json.load(open(os.path.join(HERE, 'cloud_runs', 'SYSTEM_MAP.json'))); G = M['gaps']
     c = collections.Counter(g['status'] for g in G.values())
@@ -35,5 +44,7 @@ def build():
     for k, g in sorted(G.items(), key=lambda kv: (order.get(kv[1]['status'], 9), kv[0])):
         ls = ', '.join(f'{a.split(":")[1]}={b}' for a, b in g.get('light_states', {}).items() if b) or '-'
         L.append(f"| {k} | {g['what']} | {g['status']} | {ls} | {', '.join(x.replace('knob_', '') for x in g.get('held_by', [])) or '-'} | {WORK.get(k, g.get('action', ''))[:300]} |")
+    L += ['', '## Root problems (the open and held gaps tied together)', '', '| Root | Gaps | Status now |', '|---|---|---|']
+    for r, gs in ROOTS.items(): L.append(f"| {r} | {', '.join(gs)} | {', '.join(sorted({G[g]['status'] for g in gs if g in G}))} |")
     open(os.path.join(HERE, 'GAP_PLAN.md'), 'w').write('\n'.join(L) + '\n'); return c
 if __name__ == '__main__': print(build())

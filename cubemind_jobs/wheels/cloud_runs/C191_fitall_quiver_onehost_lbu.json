@@ -97,7 +97,8 @@
    "step": "C301 knob_n_dark retired (model forbids a dark branch, C176); J-PARC beam light added; NIST beam EDGE",
    "score": 16
   },
-  "C306 (2026-12-01): dark_mismatch -> rail dark_seed_3vol (3/Vol), post-hoc postulate; board flat over x0.5-x2 of the seed"
+  "C306 (2026-12-01): dark_mismatch -> rail dark_seed_3vol (3/Vol), post-hoc postulate; board flat over x0.5-x2 of the seed",
+  "C318 (2026-12-01): modulus decay counts the quiver's 3 Higgs pairs and the sfermion channel (derived corrections); knob_zGM stays (Z = 1, 2 fail)"
  ],
  "final_not_in": {
   "U36:O3_poles": "EDGE",
@@ -156,6 +157,8 @@
   "thread_amp": 0.0003073016349198129,
   "lepton_circulant": 1.0,
   "ckm12_gst": 1.0,
-  "dark_seed_3vol": 1.0
+  "dark_seed_3vol": 1.0,
+  "nH_quiver": 1.0,
+  "sfermion_channel": 1.0
  }
 }

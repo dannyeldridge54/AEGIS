@@ -82,6 +82,13 @@ def T15():
     """teething of the gravitational-wave tool (C314): NANOGrav amplitude -> Omega, the inflation plateau at r = 0.1, the string plateau at Gmu = 1e-10"""
     import gw as GW; return GW.teeth()
 
+def T16():
+    """teething of the modulus decay channels (C318): the C186 control, the sfermion width against 1511.05447 eq 3.45, the rails-off default (n_H = 1, no sfermions)"""
+    import moduli_dr as M, math
+    c = 0.23; ok1 = M.control()['ok']; ok2 = abs(M.c0_sf(c) - 90*12.25*c**4*math.sqrt(1 - 4*c*c)) < 1e-12 and M.c0_sf(0.6) == 0.0
+    ok3 = M.chan(1e13, 4e4, 0.735, 3.0, 0.0, 0.0) == (1.0, 0.0) and M.chan(1e13, 4e4, 0.735, 3.0, 1.0, 1.0)[0] == 3.0
+    return ok1 and ok2 and ok3, dict(control=ok1, sfermion_width=ok2, rails_default=ok3)
+
 def T12():
     """teething of the background jobs: a good CMB result passes its check, a broken one (NaN, wrong scale) is withheld"""
     from sieve import jobs as JB
@@ -101,7 +108,7 @@ def T12():
     return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld, killed_reruns=rerun)
 
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15] + ([T9] if '--prize' in sys.argv else []); res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16] + ([T9] if '--prize' in sys.argv else []); res = {}
     for t in tests:
         t0 = time.time()
         try: ok, info = t()
