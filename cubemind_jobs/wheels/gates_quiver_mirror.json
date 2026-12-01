@@ -829,6 +829,21 @@
   "cups": [],
   "light": "IN"
  },
+ "U48:lensing_S8_KiDS": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: N_eff, omega_b, m_h, omega_c",
+   "2 locked": "C119",
+   "3 controlled": "c_breath",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "2/3 sigma",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
  "U48:extra_radiation": {
   "gate": "OPEN",
   "checks": {

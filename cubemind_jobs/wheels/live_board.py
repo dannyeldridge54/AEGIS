@@ -208,6 +208,11 @@ def u10(r_mod, Ginf, Gphi, knob_zGM=0.0, knob_zD=0.0, m32=0.0, Vol=1.0, seq_powe
     import moduli_dr as MD_; nH, csf = MD_.chan(m32, Vol, seq_power, quiver_higgs, nH_quiver, sfermion_channel)
     z = knob_zGM or 1.0; zr = knob_zD or 1.0; Ba = 1.0/(1.0 + 2*z*z*nH + MD_.c0_sf(csf) + 2*(zr*z)**2*nH)   # same channels as moduli_dr.u60 (C318 rails; off = n_H = n_HD = 1)
     dn = 1.65*r_mod*math.sqrt(Ginf/Gphi); return dict(dN_mod=dn*Ba, dN_mod_all=dn, B_axion=Ba)
+def u77(r_infl, T_d_moduli, H_INF, LamD_ratio, xi_D):   # C314/C327: the model's own gravitational-wave background (gw.py) scored against NANOGrav 15yr and LVK O3
+    import gw as GW_, numpy as _np
+    B = dict(r_infl=r_infl, T_d_moduli=T_d_moduli, Gmu=0.0, H_inf=H_INF, LamD_ratio=LamD_ratio, xi_D=xi_D); f, tot, _ = GW_.spectrum(B)
+    at = lambda fr: float(_np.interp(_np.log10(fr), _np.log10(f), tot)); ng, lvk = at(3.17e-8), at(25.0)
+    return dict(gw_omega_nHz=ng, gw_omega_25Hz=lvk, light_gw_pta=L['IN'] if ng < 3.6e-9 else L['OUT'], light_gw_lvk=L['IN'] if lvk < 5.8e-9 else L['OUT'])
 def u66(M_S):   # C279 electroweak precision: heavy states decouple, (S, T) = (0, 0) up to (M_Z/M_S)^2/pi; 2D chi2 with the PDG correlation
     R = __import__('regcache').load(); S, sS = R['EW_S'][:2]; T, sT = R['EW_T'][:2]; rho = R['EW_ST_corr'][0]
     dec = (91.1876/max(M_S, 1e-30))**2/math.pi; ps, pt = (dec - S)/sS, (dec - T)/sT; chi2 = (ps*ps - 2*rho*ps*pt + pt*pt)/(1 - rho*rho)
@@ -746,6 +751,7 @@ rows = [
  ('U68 dark-ion direct detection (C283)', E('U68', ['eps_D', 'dD_p', 'dD_e'], ['dd_sigma_n', 'dd_limit', 'dd_ratio', 'dd_eps_max', 'light_direct_detection'], u68), 'OPEN'),
  ('U67 FCNC b to s gamma (C282)', E('U67', ['M_S'], ['bsg_pred', 'bsg_pull', 'Bsmumu_pred', 'Bsmumu_pull', 'light_bsgamma', 'light_Bsmumu'], u67), 'OPEN'),
  ('U75 Higgs couplings kappa (C282)', E('U75', ['M_S'], ['kappa_pred', 'kappa_chi2', 'kappa_p', 'light_higgs_couplings'], u75), 'OPEN'),
+ ('U77 gravitational-wave background vs NANOGrav and LVK (C314)', E('U77', ['r_infl', 'T_d_moduli', 'H_INF', 'LamD_ratio', 'xi_D'], ['gw_omega_nHz', 'gw_omega_25Hz', 'light_gw_pta', 'light_gw_lvk'], u77), 'OPEN'),
  ('U76 CMB spectra vs Planck (C294)', E('U76', ['infl_ns', 'r_infl', 'sum_mnu_eV', 'dN_axion', 'dNeff_coupled', 'dN_mod_all', 'w0_thread', 'wa_thread'], ['cmb_dchi2', 'cmb_stale', 'margin_cmb_spectra', 'light_cmb_spectra'], u76), 'OPEN'),
  ('U66 electroweak precision S,T (C279)', E('U66', ['M_S'], ['ST_shift', 'chi2_ST', 'MW_pred', 'MW_pull', 'light_EW_precision', 'light_MW'], u66), 'OPEN'),
  ('U70 stellar cooling and SN1987A axion (C279)', E('U70', ['M_s_in'], ['f_a_GeV', 'm_a_eV', 'g_agamma_max', 'light_stellar_axion'], u70), 'OPEN'),
@@ -804,7 +810,7 @@ for name, spec, status in rows:
 for k, (v, _) in DIALS.items(): B.set(**{k: v})
 B.set(H_INF=KC.H_INF, Ginf=decays.GINF)
 mem = M.WheelMemory(os.environ.get('LB_MEM', os.path.join(HERE, 'live_board.sqlite')))
-epochs = {'U76': 4, 'U69': 13, 'U72': 13, 'U68': 13, 'U67': 4, 'U75': 4, 'U66': 4, 'U70': 6, 'U73': 6, 'U74': 6, 'U65': 1, 'U64': 2, 'U63': 6, 'U62': 6, 'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
+epochs = {'U77': 1, 'U76': 4, 'U69': 13, 'U72': 13, 'U68': 13, 'U67': 4, 'U75': 4, 'U66': 4, 'U70': 6, 'U73': 6, 'U74': 6, 'U65': 1, 'U64': 2, 'U63': 6, 'U62': 6, 'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
           'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U45': 1, 'U46': 4, 'U47': 4, 'U48': 4, 'U49': 4, 'U50': 4, 'U51': 4, 'U52': 4, 'U53': 4, 'U18': 7, 'U19': 4, 'U20': 4}
 M.instrument(B, mem, epochs, verified={n for n, _, s in rows if s in ('DERIVED', 'CONDITIONAL')})
 

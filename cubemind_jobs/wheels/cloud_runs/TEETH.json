@@ -2,7 +2,7 @@
  "quiver_mirror": {
   "T1 controls": {
    "PASS": true,
-   "detail": "44/44 PASS "
+   "detail": "45/45 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -17,8 +17,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": true,
-   "detail": "closed but should not be []; gate cards out of step with lenses []"
+   "PASS": false,
+   "detail": "closed but should not be []; gate cards out of step with lenses ['U77:gw_lvk', 'U77:gw_pta']"
   },
   "T6 numbers": {
    "PASS": true,
@@ -34,7 +34,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed ['U77 (new)']"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -44,7 +44,7 @@
  "quiver_onehost": {
   "T1 controls": {
    "PASS": true,
-   "detail": "44/44 PASS "
+   "detail": "45/45 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -59,8 +59,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": true,
-   "detail": "closed but should not be []; gate cards out of step with lenses []"
+   "PASS": false,
+   "detail": "closed but should not be []; gate cards out of step with lenses ['U77:gw_lvk', 'U77:gw_pta']"
   },
   "T6 numbers": {
    "PASS": true,
@@ -76,7 +76,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed ['U77 (new)']"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -86,7 +86,7 @@
  "quiver_onehost_bu": {
   "T1 controls": {
    "PASS": true,
-   "detail": "44/44 PASS "
+   "detail": "45/45 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -101,8 +101,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": true,
-   "detail": "closed but should not be []; gate cards out of step with lenses []"
+   "PASS": false,
+   "detail": "closed but should not be []; gate cards out of step with lenses ['U77:gw_lvk', 'U77:gw_pta']"
   },
   "T6 numbers": {
    "PASS": true,
@@ -118,7 +118,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed ['U77 (new)']"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -128,7 +128,7 @@
  "quiver_onehost_lbu": {
   "T1 controls": {
    "PASS": true,
-   "detail": "44/44 PASS "
+   "detail": "45/45 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -143,8 +143,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": true,
-   "detail": "closed but should not be []; gate cards out of step with lenses []"
+   "PASS": false,
+   "detail": "closed but should not be []; gate cards out of step with lenses ['U77:gw_lvk', 'U77:gw_pta']"
   },
   "T6 numbers": {
    "PASS": true,
@@ -160,7 +160,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed []"
+   "detail": "drift []; expected changes re-blessed ['U77 (new)']"
   },
   "T10 swallowed": {
    "PASS": true,

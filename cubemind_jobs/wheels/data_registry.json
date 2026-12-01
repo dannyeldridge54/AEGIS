@@ -678,6 +678,13 @@
   "2024",
   "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): PDG 2024/26 electroweak inputs unchanged at this precision"
  ],
+ "S8_KiDSLegacy": [
+  0.815,
+  0.018,
+  "KiDS-Legacy cosmic shear, arXiv:2503.19441 (+0.016 / -0.021, symmetrised)",
+  "2025-03",
+  "checked 2026-12-01 (web search, C326 pass)"
+ ],
  "S8_DESY6": [
   0.789,
   0.012,

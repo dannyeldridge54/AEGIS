@@ -1,8 +1,8 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_onehost`
-Generated 2026-12-01 14:42 by equation.py from the live wheel. Lights: **{'IN': 123, 'EDGE': 3, 'OUT': 3}**.
+Generated 2026-12-01 15:06 by equation.py from the live wheel. Lights: **{'IN': 124, 'EDGE': 3, 'OUT': 3}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
-One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 62 master choices; everything else flows along strings and is scored by 132 lenses against 128 registry anchors plus 1645 cosmological notes.
+One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 62 master choices; everything else flows along strings and is scored by 133 lenses against 129 registry anchors plus 1645 cosmological notes.
 
 ## 1. Geometry (DERIVED from the host)
 - Host `a723d5aa1c7b:x2`: chi_eff = 72, D3 room 136, O7 spin 1, isolated O3 4, shrinkable del Pezzo point 1.
@@ -28,7 +28,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 
 ## 4. The dark wall (mirror across the flip)
 - Dilations (chosen, compass-pinned): d_p = None, d_e = None, d_alpha = None, xi = 0.2; kappa from gravity = 0.00649.
-- Laces: Higgs 1e-06 (<= 2.8e-6), neutrino theta^2 1e-20 (<= 3.6e-20), photon eps 1e-12. Lenses: dark_amount IN, gravity_omega_m IN, lensing_S8_DES IN, lensing_S8_Planck IN, dark_condensation IN, self_interaction IN, lace_photon_eps IN, lace_Higgs IN, lace_neutrino IN
+- Laces: Higgs 1e-06 (<= 2.8e-6), neutrino theta^2 1e-20 (<= 3.6e-20), photon eps 1e-12. Lenses: dark_amount IN, gravity_omega_m IN, lensing_S8_DES IN, lensing_S8_Planck IN, lensing_S8_KiDS IN, dark_condensation IN, self_interaction IN, lace_photon_eps IN, lace_Higgs IN, lace_neutrino IN
 
 ## 5. Cosmology (the song, 1645 notes)
 - LCDM chi2 1443.5; w0waCDM 1439.6 (w0 -0.949 +- 0.046, wa -0.31 +- 0.18); AIC tie, BIC prefers LCDM.
@@ -53,7 +53,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - U57:cores: OUT
 - U76:cmb_spectra: EDGE
 
-## 8. Referee gates: 93 closed of 137 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
+## 8. Referee gates: 94 closed of 138 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
 
 ## 9. Open gaps: 161 (register 150 + deep 11); full list in gaps_quiver_onehost.json. Locked forward predictions: PREREG C133 (P1-P10).
 
