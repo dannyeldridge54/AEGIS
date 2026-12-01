@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 01:55",
+ "t": "2026-12-01 02:23",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -36,6 +36,15 @@
    "goalpost": null,
    "status": "closed",
    "note": "closed by the wheel 2026-11-30 15:45",
+   "prepared": []
+  },
+  "U36:asymmetry_tuning is EDGE": {
+   "source": "A lens",
+   "kind": "fit",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
    "prepared": []
   },
   "U39:lvs_barrier is OUT": {
@@ -339,6 +348,15 @@
    "source": "A lens",
    "kind": "fit",
    "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "AD_flat_n is chosen, not derived": {
+   "source": "B chosen",
+   "kind": "derivation",
+   "closes": "derive from the host / dynamics",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1497,6 +1515,15 @@
    "prepared": []
   },
   "[gate] U36:matter_asymmetry": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "it is EDGE: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U36:asymmetry_tuning": {
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is EDGE: the physics gap behind it",

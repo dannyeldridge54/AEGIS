@@ -6,6 +6,7 @@
    "U36:W0_explicit": "EDGE",
    "U36:O3_poles": "EDGE",
    "U36:matter_asymmetry": "EDGE",
+   "U36:asymmetry_tuning": "EDGE",
    "U39:lvs_barrier": "OUT",
    "U40:nu_inverse": "EDGE",
    "U40:nu_osc_scale": "OUT",
@@ -52,7 +53,7 @@
    "lane": "1 strings/geometry",
    "counts": {
     "IN": 16,
-    "EDGE": 4,
+    "EDGE": 5,
     "OUT": 0
    },
    "new_OUT": []
@@ -61,7 +62,7 @@
    "lane": "2 inflation",
    "counts": {
     "IN": 29,
-    "EDGE": 4,
+    "EDGE": 5,
     "OUT": 1
    },
    "new_OUT": [
@@ -72,7 +73,7 @@
    "lane": "3 reheating/moduli",
    "counts": {
     "IN": 35,
-    "EDGE": 4,
+    "EDGE": 5,
     "OUT": 3
    },
    "new_OUT": [
@@ -84,7 +85,7 @@
    "lane": "4 PS breaking",
    "counts": {
     "IN": 37,
-    "EDGE": 5,
+    "EDGE": 6,
     "OUT": 4
    },
    "new_OUT": [
@@ -95,7 +96,7 @@
    "lane": "5 particles/Higgs/SUSY",
    "counts": {
     "IN": 54,
-    "EDGE": 6,
+    "EDGE": 7,
     "OUT": 7
    },
    "new_OUT": [
@@ -108,7 +109,7 @@
    "lane": "6 flavour",
    "counts": {
     "IN": 59,
-    "EDGE": 8,
+    "EDGE": 9,
     "OUT": 12
    },
    "new_OUT": [
@@ -123,7 +124,7 @@
    "lane": "7 dark sector",
    "counts": {
     "IN": 69,
-    "EDGE": 9,
+    "EDGE": 10,
     "OUT": 17
    },
    "new_OUT": [
@@ -138,7 +139,7 @@
    "lane": "8 baryogenesis",
    "counts": {
     "IN": 69,
-    "EDGE": 9,
+    "EDGE": 10,
     "OUT": 17
    },
    "new_OUT": []
@@ -147,7 +148,7 @@
    "lane": "9 BBN/CMB/late",
    "counts": {
     "IN": 82,
-    "EDGE": 11,
+    "EDGE": 12,
     "OUT": 24
    },
    "new_OUT": [
@@ -164,7 +165,7 @@
    "lane": "10 atoms/light",
    "counts": {
     "IN": 89,
-    "EDGE": 11,
+    "EDGE": 12,
     "OUT": 24
    },
    "new_OUT": []
@@ -424,6 +425,7 @@
      "bulk_min"
     ],
     "strings": [
+     "AD_tuning_P",
      "M_PS",
      "Vol",
      "W0_explicit",
@@ -1116,6 +1118,7 @@
      "bulk_min"
     ],
     "strings": [
+     "AD_tuning_P",
      "M_PS",
      "Vol",
      "W0_explicit",
@@ -1567,6 +1570,7 @@
      "bulk_min"
     ],
     "strings": [
+     "AD_tuning_P",
      "M_PS",
      "Vol",
      "W0_explicit",
@@ -1842,6 +1846,7 @@
      "visible_mode"
     ],
     "strings": [
+     "AD_tuning_P",
      "H_INF",
      "LamD_ratio",
      "M_PS",
@@ -1915,6 +1920,7 @@
     "U22:hidden_cosmo",
     "U23:gluino",
     "U24:Neff",
+    "U36:asymmetry_tuning",
     "U38:radiative_EWSB",
     "U38:soft_scale",
     "U39:lvs_barrier",
@@ -2000,6 +2006,7 @@
     "U19:Yp19",
     "U23:gluino",
     "U24:Neff",
+    "U36:asymmetry_tuning",
     "U38:radiative_EWSB",
     "U39:r_prediction",
     "U43:electron_EDM",
@@ -2036,6 +2043,7 @@
      "visible_mode"
     ],
     "strings": [
+     "AD_tuning_P",
      "H_INF",
      "LamD_ratio",
      "M_PS",
@@ -2103,6 +2111,7 @@
     "U13:stability",
     "U13w0:wino0",
     "U13w:wino",
+    "U36:asymmetry_tuning",
     "U38:soft_scale",
     "U39:r_prediction",
     "U39:susy_inflation",
@@ -2125,6 +2134,7 @@
     "U23",
     "U24",
     "U25",
+    "U36",
     "U38",
     "U39",
     "U53",
@@ -2146,22 +2156,28 @@
     "U39:susy_inflation"
    ],
    "wall_high": [
+    "U36:asymmetry_tuning",
     "U39:r_prediction"
    ],
    "reach": {
     "geometry": [
      "NY_d",
      "NY_u",
+     "N_O3",
+     "bulk_min",
      "dPn_available",
      "ps_baryon_protected",
      "visible_local",
      "visible_mode"
     ],
     "strings": [
+     "AD_tuning_P",
      "H_INF",
      "LamD_ratio",
+     "M_PS",
      "T_rh",
      "Vol",
+     "W0_explicit",
      "a23_split",
      "alphaEM_inv_MZ",
      "alpha_G_inv",
@@ -2171,6 +2187,9 @@
      "dD_p",
      "hyperD7_dev",
      "knob_EWSB",
+     "knob_NO3",
+     "knob_W0flux",
+     "knob_beta",
      "knob_mgD",
      "knob_q_down",
      "knob_q_up",
@@ -2179,6 +2198,8 @@
      "ps_restored",
      "psi_massive",
      "r_infl",
+     "room_left",
+     "rotation_mechanism",
      "seq_power",
      "sin2w_pred",
      "visible_p",

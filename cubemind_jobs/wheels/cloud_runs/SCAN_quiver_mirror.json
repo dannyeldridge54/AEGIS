@@ -5,6 +5,7 @@
    "U36:birefringence": "EDGE",
    "U36:W0_explicit": "EDGE",
    "U36:matter_asymmetry": "EDGE",
+   "U36:asymmetry_tuning": "OUT",
    "U39:lvs_barrier": "EDGE",
    "U43:neutron_lifetime_beam": "EDGE",
    "U44:BBN_elements_Li7H": "OUT",
@@ -48,16 +49,18 @@
    "counts": {
     "IN": 21,
     "EDGE": 3,
-    "OUT": 0
+    "OUT": 1
    },
-   "new_OUT": []
+   "new_OUT": [
+    "U36:asymmetry_tuning"
+   ]
   },
   {
    "lane": "2 inflation",
    "counts": {
     "IN": 34,
     "EDGE": 4,
-    "OUT": 0
+    "OUT": 1
    },
    "new_OUT": []
   },
@@ -66,7 +69,7 @@
    "counts": {
     "IN": 40,
     "EDGE": 5,
-    "OUT": 2
+    "OUT": 3
    },
    "new_OUT": [
     "U60:moduli_axionDR",
@@ -78,7 +81,7 @@
    "counts": {
     "IN": 50,
     "EDGE": 5,
-    "OUT": 2
+    "OUT": 3
    },
    "new_OUT": []
   },
@@ -87,7 +90,7 @@
    "counts": {
     "IN": 67,
     "EDGE": 6,
-    "OUT": 2
+    "OUT": 3
    },
    "new_OUT": []
   },
@@ -96,7 +99,7 @@
    "counts": {
     "IN": 73,
     "EDGE": 8,
-    "OUT": 7
+    "OUT": 8
    },
    "new_OUT": [
     "U42:up_masses",
@@ -111,7 +114,7 @@
    "counts": {
     "IN": 83,
     "EDGE": 9,
-    "OUT": 12
+    "OUT": 13
    },
    "new_OUT": [
     "U48:lensing_S8_DES",
@@ -126,7 +129,7 @@
    "counts": {
     "IN": 83,
     "EDGE": 9,
-    "OUT": 12
+    "OUT": 13
    },
    "new_OUT": []
   },
@@ -135,7 +138,7 @@
    "counts": {
     "IN": 96,
     "EDGE": 11,
-    "OUT": 19
+    "OUT": 20
    },
    "new_OUT": [
     "U44:BBN_elements_Li7H",
@@ -152,7 +155,7 @@
    "counts": {
     "IN": 103,
     "EDGE": 11,
-    "OUT": 19
+    "OUT": 20
    },
    "new_OUT": []
   }
@@ -438,6 +441,7 @@
      "bulk_min"
     ],
     "strings": [
+     "AD_tuning_P",
      "M_PS",
      "Vol",
      "W0_explicit",
@@ -1562,6 +1566,7 @@
      "bulk_min"
     ],
     "strings": [
+     "AD_tuning_P",
      "M_PS",
      "Vol",
      "W0_explicit",
@@ -1822,6 +1827,7 @@
     "U22",
     "U23",
     "U24",
+    "U36",
     "U38",
     "U39",
     "U40",
@@ -1857,11 +1863,14 @@
     "geometry": [
      "NY_d",
      "NY_u",
+     "N_O3",
+     "bulk_min",
      "ps_baryon_protected",
      "quiver_singlets",
      "visible_local"
     ],
     "strings": [
+     "AD_tuning_P",
      "H_INF",
      "LamD_ratio",
      "M_PS",
@@ -1869,6 +1878,7 @@
      "T_rh",
      "Vol",
      "W0",
+     "W0_explicit",
      "W0_m",
      "alphaEM_inv_MZ",
      "alpha_G_inv",
@@ -1881,6 +1891,9 @@
      "gs_m",
      "knob_B",
      "knob_EWSB",
+     "knob_NO3",
+     "knob_W0flux",
+     "knob_beta",
      "knob_hid",
      "knob_mgD",
      "knob_q_down",
@@ -1893,6 +1906,8 @@
      "ps_restored",
      "psi_massive",
      "r_infl",
+     "room_left",
+     "rotation_mechanism",
      "seq_power",
      "visible_p",
      "w0_thread",
@@ -1930,6 +1945,7 @@
     "U22",
     "U23",
     "U24",
+    "U36",
     "U38",
     "U39",
     "U40",
@@ -1967,11 +1983,14 @@
     "geometry": [
      "NY_d",
      "NY_u",
+     "N_O3",
+     "bulk_min",
      "ps_baryon_protected",
      "quiver_singlets",
      "visible_local"
     ],
     "strings": [
+     "AD_tuning_P",
      "H_INF",
      "LamD_ratio",
      "M_PS",
@@ -1979,6 +1998,7 @@
      "T_rh",
      "Vol",
      "W0",
+     "W0_explicit",
      "W0_m",
      "alphaEM_inv_MZ",
      "alpha_G_inv",
@@ -1991,6 +2011,9 @@
      "gs_m",
      "knob_B",
      "knob_EWSB",
+     "knob_NO3",
+     "knob_W0flux",
+     "knob_beta",
      "knob_hid",
      "knob_mgD",
      "knob_q_down",
@@ -2003,6 +2026,8 @@
      "ps_restored",
      "psi_massive",
      "r_infl",
+     "room_left",
+     "rotation_mechanism",
      "seq_power",
      "visible_p",
      "w0_thread",
@@ -2025,6 +2050,7 @@
     "U13:stability",
     "U13w0:wino0",
     "U13w:wino",
+    "U36:asymmetry_tuning",
     "U38:soft_scale",
     "U39:r_prediction",
     "U39:susy_inflation",
@@ -2047,6 +2073,7 @@
     "U23",
     "U24",
     "U25",
+    "U36",
     "U38",
     "U39",
     "U54",
@@ -2072,16 +2099,21 @@
     "geometry": [
      "NY_d",
      "NY_u",
+     "N_O3",
+     "bulk_min",
      "dPn_available",
      "ps_baryon_protected",
      "visible_local",
      "visible_mode"
     ],
     "strings": [
+     "AD_tuning_P",
      "H_INF",
      "LamD_ratio",
+     "M_PS",
      "T_rh",
      "Vol",
+     "W0_explicit",
      "alphaEM_inv_MZ",
      "alpha_G_inv",
      "dD_a",
@@ -2089,6 +2121,9 @@
      "dD_h",
      "dD_p",
      "knob_EWSB",
+     "knob_NO3",
+     "knob_W0flux",
+     "knob_beta",
      "knob_mgD",
      "knob_q_down",
      "knob_q_up",
@@ -2097,6 +2132,8 @@
      "ps_restored",
      "psi_massive",
      "r_infl",
+     "room_left",
+     "rotation_mechanism",
      "seq_power",
      "visible_p",
      "yt_hi"
