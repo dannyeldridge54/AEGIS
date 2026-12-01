@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 00:13",
+ "t": "2026-12-01 00:37",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -23,6 +23,15 @@
   "U36:O3_poles is EDGE": {
    "source": "A lens",
    "kind": "fit",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U39:lvs_barrier is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
    "closes": "see goalposts",
    "goalpost": null,
    "status": "open",
@@ -1482,6 +1491,15 @@
    "source": "referee gate",
    "kind": "gate",
    "closes": "derive ['nu1_cubic_Ms']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U39:lvs_barrier": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "it is OUT: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",

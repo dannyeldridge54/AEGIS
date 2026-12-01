@@ -394,3 +394,24 @@ ZeroDivisionError: float division by zero
 - quiver_mirror: 94/132 gates closed; containers not solid both ways: none
 - quiver_onehost: 81/123 gates closed; containers not solid both ways: none
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U39:lvs_barrier'] | quiver_onehost  T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U39:lvs_barrier']
+
+## SLOW track 2026-12-01 00:23
+- controls: 24/24 PASS
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+- metronome quiver_mirror: swing 1 in moved 7 amp 2.336; swing 2 out moved 4 amp 0.860; swing 3 in moved 1 amp 0.216; swing 4 out moved 2 amp 0.425 -> still ticking
+- metronome quiver_onehost: swing 1 in moved 0 amp 0.000 -> settled
+
+## SLOW track 2026-12-01 00:29
+- controls: 25/25 PASS
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+
+## AUTO turn 2026-12-01 00:37
+- quiver_mirror gate U40:nu_inverse: CLOSED -> OPEN
+- quiver_mirror gate U40:nu_osc_scale: CLOSED -> OPEN
+- quiver_mirror gate U45:LVS_closure: CLOSED -> OPEN
+- quiver_mirror gate U45:small_cycle_control: CLOSED -> OPEN
+- quiver_mirror: 90/133 gates closed; containers not solid both ways: none
+- quiver_onehost: 81/124 gates closed; containers not solid both ways: none
+- TEETH: all PASS

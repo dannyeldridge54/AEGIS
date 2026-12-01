@@ -2,7 +2,7 @@
  "quiver_mirror": {
   "T1 controls": {
    "PASS": true,
-   "detail": "24/24 PASS "
+   "detail": "25/25 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -17,8 +17,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": false,
-   "detail": "closed but should not be []; gate cards out of step with lenses ['U39:lvs_barrier']"
+   "PASS": true,
+   "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
    "PASS": true,
@@ -40,7 +40,7 @@
  "quiver_onehost": {
   "T1 controls": {
    "PASS": true,
-   "detail": "24/24 PASS "
+   "detail": "25/25 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -55,8 +55,8 @@
    "detail": "dedupe names missing lenses []; alternatives names missing []"
   },
   "T5 gates": {
-   "PASS": false,
-   "detail": "closed but should not be []; gate cards out of step with lenses ['U39:lvs_barrier']"
+   "PASS": true,
+   "detail": "closed but should not be []; gate cards out of step with lenses []"
   },
   "T6 numbers": {
    "PASS": true,

@@ -305,15 +305,13 @@
   {
    "lens": "U62:desi_dark_energy",
    "light": "OUT",
-   "contained_by": [
-    "knob_w0"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_w0",
     "knob_zGM"
    ],
    "kind": "dial - evolving dark energy or the axion radiation z (C183/C186)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U63:scalar_axion",
@@ -348,7 +346,7 @@
    "status": "open",
    "window": [
     1e-06,
-    0.0030393860823067593
+    0.0028725357217338657
    ],
    "goalpost": "G27"
   },
@@ -566,15 +564,15 @@
    "status": "open",
    "window": [
     0.001,
-    0.3915217468541167
+    0.4168807398019107
    ],
    "goalpost": "G61"
   },
   "knob_w0": {
    "status": "open",
    "window": [
-    -0.8416666666666668,
-    -0.7333333333333334
+    -0.8579166666666668,
+    -0.7170833333333334
    ],
    "goalpost": "G62"
   },
@@ -597,8 +595,8 @@
   "knob_zGM": {
    "status": "open",
    "window": [
-    3.0468214071668407,
-    10.0
+    4.100957313092029,
+    6.7843319244410445
    ],
    "goalpost": "G63"
   },
@@ -621,7 +619,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    1.9707412594052627e-14,
+    3.249094955134599e-14,
     0.1
    ],
    "goalpost": "G65"
