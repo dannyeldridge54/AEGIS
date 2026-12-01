@@ -3393,3 +3393,15 @@ Each knob's lights are placed on the stage of their unit's epoch.
   - **This is a real tension:** the model needs one extra ingredient here, for example a Stückelberg coupling of the dark U(1) to a closed-string axion.
 - **Hidden condensate off:** U22 hidden_EFT goes OUT. The knob is needed.
 - **Speed:** full board 3.7 s, re-evaluation 0.02 s (cached); C318 added no measurable cost.
+
+## C320: did today's fixes move the other windows? (measurement, 2026-12-01 14:00)
+Each knob was re-scanned on the board, holding every light except the stale CMB cache.
+
+| Knob | Before | Now | What moved it |
+|---|---|---|---|
+| zGM | 5.07–10.0 | 3.12–7.89 | the C318 n_H = 3 correction; the whole window slides about 40% toward the natural O(1) values |
+| zD | up to 0.081 | 1e-4 to 0.068 | the upper edge tightens |
+| MN3 | | the record (8.71e12) and 9.07e12 both pass | the window shifts up slightly; the grid is too coarse (4.7% steps) to measure it better |
+| tauY | 80.8–85.4 | 80.5–85.0 | unchanged within the grid |
+
+**Reading:** fixing the particle content (counting the quiver's real Higgs pairs) moves the decay windows toward natural values. The flavour and hypercharge windows do not move, because they do not feed through the decay.
