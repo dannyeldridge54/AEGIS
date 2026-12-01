@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 14:07",
- "code_sig": "94fafc529dc41a0a",
+ "generated": "2026-12-01 14:10",
+ "code_sig": "495c5f0da5de52b9",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -20,6 +20,7 @@
      "nu1_cubic_Ms": 1.0,
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
+     "flavour_vev": 0.0,
      "dark_seed_3vol": 0.0,
      "lepton_circulant": 0.0,
      "ckm12_gst": 0.0
@@ -65,6 +66,14 @@
      "role": "assumption"
     },
     "dark_seed_3vol": {
+     "kind": "chord",
+     "value": 1.0,
+     "box": null,
+     "frozen": true,
+     "solid": false,
+     "role": "master"
+    },
+    "flavour_vev": {
      "kind": "chord",
      "value": 1.0,
      "box": null,
@@ -293,13 +302,13 @@
      "role": "knob"
     },
     "knob_eps_down": {
-     "kind": "dead",
-     "value": 0.018773006134969333,
+     "kind": "geometry_standin",
+     "value": null,
      "box": [
       0.0001,
       1.0
      ],
-     "frozen": false,
+     "frozen": true,
      "solid": false,
      "role": "knob"
     },
@@ -315,13 +324,13 @@
      "role": "knob"
     },
     "knob_eps_up": {
-     "kind": "dead",
-     "value": 0.0036814891416752865,
+     "kind": "geometry_standin",
+     "value": null,
      "box": [
       0.0001,
       1.0
      ],
-     "frozen": false,
+     "frozen": true,
      "solid": false,
      "role": "knob"
     },
@@ -331,6 +340,17 @@
      "box": [
       0.001,
       1000.0
+     ],
+     "frozen": false,
+     "solid": false,
+     "role": "knob"
+    },
+    "knob_kappa": {
+     "kind": "phenomenological",
+     "value": 0.08796962701756435,
+     "box": [
+      0.01,
+      1.0
      ],
      "frozen": false,
      "solid": false,
@@ -2083,8 +2103,8 @@
      "kind": "bound",
      "unit": "U55",
      "state": "IN",
-     "residual": 2.9833362924801834e-144,
-     "margin": -33.04792111556316,
+     "residual": 8.63930955138359e-48,
+     "margin": -10.836776179712576,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2099,8 +2119,8 @@
      "kind": "bound",
      "unit": "U55",
      "state": "IN",
-     "residual": 5.052306207522708e-149,
-     "margin": -34.14653340423128,
+     "residual": 0.07822313167970993,
+     "margin": -0.2508823368369325,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2282,8 +2302,8 @@
      "kind": "bound",
      "unit": "U42",
      "state": "IN",
-     "residual": 2.9134143481251247e-147,
-     "margin": -33.74106829612311,
+     "residual": 8.436825733773001e-51,
+     "margin": -11.529923360272521,
      "pull": null,
      "scored": true,
      "na": false,
@@ -2300,8 +2320,8 @@
      "kind": "bound",
      "unit": "U42",
      "state": "IN",
-     "residual": 4.933892780784083e-152,
-     "margin": -34.83968058479122,
+     "residual": 7.945379492869226e-05,
+     "margin": -0.9440295173968778,
      "pull": null,
      "scored": true,
      "na": false,
@@ -3238,6 +3258,26 @@
      "weight": -0.1712102260576453
     },
     {
+     "dial": "W0",
+     "light": "U42:down_masses",
+     "weight": -0.004270664859777056
+    },
+    {
+     "dial": "g_s",
+     "light": "U42:down_masses",
+     "weight": 0.19220635659392
+    },
+    {
+     "dial": "knob_kappa",
+     "light": "U42:down_masses",
+     "weight": -0.010470995162412022
+    },
+    {
+     "dial": "p",
+     "light": "U42:down_masses",
+     "weight": -0.037095609817226496
+    },
+    {
      "dial": "knob_nuCP",
      "light": "U42:nu_CP",
      "weight": 0.11920531555609237
@@ -3368,9 +3408,24 @@
      "weight": 2.160297719963436e-06
     },
     {
+     "dial": "W0",
+     "light": "U55:knob_down",
+     "weight": -4.044064107474026
+    },
+    {
      "dial": "g_s",
      "light": "U55:knob_down",
-     "weight": -8.392371706215627e-06
+     "weight": 164.34151151485946
+    },
+    {
+     "dial": "knob_kappa",
+     "light": "U55:knob_down",
+     "weight": -9.91084197947526
+    },
+    {
+     "dial": "p",
+     "light": "U55:knob_down",
+     "weight": -34.89753538658606
     },
     {
      "dial": "g_s",
@@ -3592,6 +3647,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "flavour_vev": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "flavour epsilons from one flat-direction coupling knob_kappa (orders 4 up, 5 down)",
+     "src": "C323",
+     "kind": "master",
+     "active": 0.0
+    },
     "dark_seed_3vol": {
      "options": [
       0.0,
@@ -3657,157 +3722,174 @@
    "score": 12,
    "fisher": {
     "eig": [
-     -9.598209187115149e-10,
-     -6.241693483036671e-10,
-     -2.412500797773562e-10,
-     -1.0556461554276128e-10,
-     -1.2799937900080598e-11,
-     -1.8469708191364007e-13,
+     -2.014122050382951e-09,
+     -3.7273100090483066e-10,
+     -1.3480239756883525e-10,
+     -2.549456714666297e-11,
+     -1.315259234076812e-12,
+     -7.828702720406745e-14,
      0.0,
      6.22354273093773e-24,
-     1.4210854715202004e-14,
-     1.847736829329485e-13,
-     2.9942623897553564e-12,
-     4.689482063267303e-12,
-     1.2449884996722081e-11,
-     6.320058274065135e-11,
-     1.7106513924606468e-10,
-     2.478496767396187e-10,
-     3.8620062965456895e-10,
-     9.097621228402458e-10,
-     1.251835747355509e-09,
-     1.593452099161926e-08,
-     0.0011152564340156132,
-     0.005568713018003184,
-     0.014209907481869646,
-     0.029312941470332757,
-     0.13131270870684697,
-     0.5580786222991256,
-     1.3529140150116248,
-     5.098656114274304,
-     98.87172028242577,
-     206.67724570789872,
-     1854.5045483897245,
-     3002.439482079355,
-     5242839.372613734,
-     9665785.5116298
+     3.1338820427606606e-13,
+     2.5011104298755527e-12,
+     4.6420270551796265e-12,
+     1.1482621914224448e-11,
+     2.47845115702469e-10,
+     2.7656778401200505e-10,
+     8.431570276797928e-10,
+     1.1518738537530626e-09,
+     1.5016789452396455e-09,
+     1.5934315043858688e-08,
+     8.668447806989121e-05,
+     0.005568713017893425,
+     0.014209907777879158,
+     0.029312941707194267,
+     0.13131270870681866,
+     0.5549205741327221,
+     1.3156791899144378,
+     4.914340050511367,
+     98.87172028258699,
+     206.6772457035591,
+     348.1520514540982,
+     3002.4394820793573,
+     7205.112199489406,
+     5243891.1468370855,
+     9687375.79151495
     ],
     "stiff": [
      {
-      "lam": 1.3529140150116248,
-      "sigma": 0.8597355836304343,
+      "lam": 1.3156791899144378,
+      "sigma": 0.8718163254062854,
       "dials": [
        [
         "knob_zGM",
-        0.929
+        0.907
        ],
        [
         "W0",
-        0.287
+        0.314
        ],
        [
         "knob_MN2",
-        0.22
+        0.232
        ]
       ]
      },
      {
-      "lam": 5.098656114274304,
-      "sigma": 0.44286579573413853,
+      "lam": 4.914340050511367,
+      "sigma": 0.45109436062722086,
       "dials": [
        [
         "W0",
-        0.946
+        0.938
        ],
        [
         "knob_zGM",
-        0.295
+        0.334
        ],
        [
         "p",
-        0.126
+        0.056
        ]
       ]
      },
      {
-      "lam": 98.87172028242577,
-      "sigma": 0.10056895899807253,
+      "lam": 98.87172028258699,
+      "sigma": 0.10056895899799055,
       "dials": [
        [
         "knob_Li7",
         1.0
        ],
        [
-        "knob_B",
+        "knob_MN2",
         0.0
        ],
        [
-        "knob_q_up",
+        "p",
         0.0
        ]
       ]
      },
      {
-      "lam": 206.67724570789872,
-      "sigma": 0.06955905406075716,
+      "lam": 206.6772457035591,
+      "sigma": 0.06955905406148742,
       "dials": [
        [
         "knob_S8",
         1.0
        ],
        [
+        "W0",
+        0.0
+       ],
+       [
         "p",
         0.0
-       ],
-       [
-        "knob_MN3",
-        0.0
        ]
       ]
      },
      {
-      "lam": 1854.5045483897245,
-      "sigma": 0.023221274300673292,
+      "lam": 348.1520514540982,
+      "sigma": 0.053593919639205595,
       "dials": [
        [
+        "p",
+        0.875
+       ],
+       [
         "knob_MN3",
-        0.91
+        0.347
        ],
        [
-        "g_s",
-        0.4
-       ],
-       [
-        "knob_q_down",
-        0.069
+        "knob_kappa",
+        0.249
        ]
       ]
      },
      {
-      "lam": 3002.439482079355,
-      "sigma": 0.018249999999999496,
+      "lam": 3002.4394820793573,
+      "sigma": 0.01824999999999949,
       "dials": [
        [
         "knob_OmegaL",
         1.0
        ],
        [
-        "knob_q_up",
+        "knob_B",
         0.0
        ],
        [
-        "knob_B",
+        "knob_q_up",
         0.0
        ]
       ]
      },
      {
-      "lam": 5242839.372613734,
-      "sigma": 0.0004367337189963761,
+      "lam": 7205.112199489406,
+      "sigma": 0.011780931368074237,
+      "dials": [
+       [
+        "knob_MN3",
+        0.842
+       ],
+       [
+        "g_s",
+        0.372
+       ],
+       [
+        "p",
+        0.369
+       ]
+      ]
+     },
+     {
+      "lam": 5243891.1468370855,
+      "sigma": 0.000436689918668487,
       "dials": [
        [
         "knob_q_down",
-        0.77
+        0.771
        ],
        [
         "knob_q_up",
@@ -3820,50 +3902,68 @@
       ]
      },
      {
-      "lam": 9665785.5116298,
-      "sigma": 0.00032164842055055874,
+      "lam": 9687375.79151495,
+      "sigma": 0.00032128979127951077,
       "dials": [
        [
         "g_s",
-        0.893
+        0.894
        ],
        [
         "knob_MN3",
-        0.37
+        0.369
        ],
        [
         "knob_q_down",
-        0.201
+        0.2
        ]
       ]
      }
     ],
     "solid": [
      {
-      "lam": 3002.439482079355,
-      "sigma": 0.018249999999999496,
+      "lam": 3002.4394820793573,
+      "sigma": 0.01824999999999949,
       "dials": [
        [
         "knob_OmegaL",
         1.0
        ],
        [
-        "knob_q_up",
+        "knob_B",
         0.0
        ],
        [
-        "knob_B",
+        "knob_q_up",
         0.0
        ]
       ]
      },
      {
-      "lam": 5242839.372613734,
-      "sigma": 0.0004367337189963761,
+      "lam": 7205.112199489406,
+      "sigma": 0.011780931368074237,
+      "dials": [
+       [
+        "knob_MN3",
+        0.842
+       ],
+       [
+        "g_s",
+        0.372
+       ],
+       [
+        "p",
+        0.369
+       ]
+      ]
+     },
+     {
+      "lam": 5243891.1468370855,
+      "sigma": 0.000436689918668487,
       "dials": [
        [
         "knob_q_down",
-        0.77
+        0.771
        ],
        [
         "knob_q_up",
@@ -3876,27 +3976,27 @@
       ]
      },
      {
-      "lam": 9665785.5116298,
-      "sigma": 0.00032164842055055874,
+      "lam": 9687375.79151495,
+      "sigma": 0.00032128979127951077,
       "dials": [
        [
         "g_s",
-        0.893
+        0.894
        ],
        [
         "knob_MN3",
-        0.37
+        0.369
        ],
        [
         "knob_q_down",
-        0.201
+        0.2
        ]
       ]
      }
     ],
-    "n_eff": 8,
-    "chi2_dof": 1.3734501333826932,
-    "p_value": 0.10091376090086035,
+    "n_eff": 9,
+    "chi2_dof": 1.4306772222736388,
+    "p_value": 0.0788679221834295,
     "edge_expected": 1.4123999999999999,
     "dead": [
      "knob_B",
@@ -3905,8 +4005,6 @@
      "knob_btau",
      "knob_ckm13",
      "knob_ckm23",
-     "knob_eps_down",
-     "knob_eps_up",
      "knob_hid",
      "knob_pmns12",
      "knob_pmns13",
@@ -3923,40 +4021,39 @@
      "knob_MN2",
      "knob_MN3",
      "knob_btau",
-     "knob_eps_down",
-     "knob_eps_up",
      "knob_pmns13",
      "knob_q_down",
      "knob_q_up",
      "knob_tauY",
      "lamHD",
-     "mp_scale"
+     "mp_scale",
+     "p"
     ],
     "centre_only_sigma": {
-     "W0": 3.9558742769565307,
-     "g_s": 0.18141092582020754,
+     "W0": 3.9558484359836785,
+     "g_s": 0.18141058284948286,
      "lamHD": Infinity,
      "mp_scale": Infinity,
-     "p": 29.902721801458107,
+     "p": 29.902465587295477,
      "theta2_D": Infinity,
      "thread_amp": Infinity
     },
     "chi2_pulls": 34.33625333456733,
     "n_pulls": 33,
-    "dof": 25
+    "dof": 24
    },
    "fit": {
     "start": {
-     "phi": 41.0287774503428,
+     "phi": 41.03489631498549,
      "score": 12
     },
     "end": {
-     "phi": 41.0287774503428,
+     "phi": 41.03489631498549,
      "score": 12
     },
     "kept": false,
-    "seconds": 1.3,
-    "evals": 151
+    "seconds": 1.2,
+    "evals": 147
    },
    "ledger": {
     "lights_total": 190,
@@ -3974,7 +4071,9 @@
       "knob_branch",
       "knob_ckm12",
       "knob_ckmd",
+      "knob_eps_down",
       "knob_eps_lepton",
+      "knob_eps_up",
       "knob_q_down",
       "knob_q_lepton",
       "knob_q_up"
@@ -3992,6 +4091,7 @@
       "knob_OmegaL",
       "knob_S8",
       "knob_dark_sign",
+      "knob_kappa",
       "knob_mgD",
       "knob_n_dark",
       "knob_w0",
@@ -4004,8 +4104,6 @@
       "knob_btau",
       "knob_ckm13",
       "knob_ckm23",
-      "knob_eps_down",
-      "knob_eps_up",
       "knob_hid",
       "knob_pmns12",
       "knob_pmns13",
@@ -4021,6 +4119,7 @@
       "ckm12_gst",
       "dark_mismatch",
       "dark_seed_3vol",
+      "flavour_vev",
       "g_s",
       "lepton_circulant",
       "nH_quiver",
@@ -5876,6 +5975,7 @@
      "nu1_cubic_Ms": 1.0,
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
+     "flavour_vev": 0.0,
      "dark_seed_3vol": 0.0,
      "lepton_circulant": 0.0,
      "ckm12_gst": 0.0
@@ -6171,6 +6271,17 @@
      "box": [
       0.001,
       1000.0
+     ],
+     "frozen": false,
+     "solid": false,
+     "role": "knob"
+    },
+    "knob_kappa": {
+     "kind": "phenomenological",
+     "value": 0.0,
+     "box": [
+      0.01,
+      1.0
      ],
      "frozen": false,
      "solid": false,
@@ -9465,6 +9576,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "flavour_vev": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "flavour epsilons from one flat-direction coupling knob_kappa (orders 4 up, 5 down)",
+     "src": "C323",
+     "kind": "master",
+     "active": 0.0
+    },
     "dark_seed_3vol": {
      "options": [
       0.0,
@@ -10003,6 +10124,7 @@
       "knob_OmegaL",
       "knob_S8",
       "knob_dark_sign",
+      "knob_kappa",
       "knob_mgD",
       "knob_n_dark",
       "knob_w0",
@@ -11888,6 +12010,7 @@
      "nu1_cubic_Ms": 1.0,
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
+     "flavour_vev": 0.0,
      "dark_seed_3vol": 0.0,
      "lepton_circulant": 0.0,
      "ckm12_gst": 0.0
@@ -12183,6 +12306,17 @@
      "box": [
       0.001,
       1000.0
+     ],
+     "frozen": false,
+     "solid": false,
+     "role": "knob"
+    },
+    "knob_kappa": {
+     "kind": "phenomenological",
+     "value": 0.0,
+     "box": [
+      0.01,
+      1.0
      ],
      "frozen": false,
      "solid": false,
@@ -15545,6 +15679,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "flavour_vev": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "flavour epsilons from one flat-direction coupling knob_kappa (orders 4 up, 5 down)",
+     "src": "C323",
+     "kind": "master",
+     "active": 0.0
+    },
     "dark_seed_3vol": {
      "options": [
       0.0,
@@ -15951,7 +16095,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 1.8,
+    "seconds": 1.6,
     "evals": 171
    },
    "ledger": {
@@ -15991,6 +16135,7 @@
       "knob_OmegaL",
       "knob_S8",
       "knob_dark_sign",
+      "knob_kappa",
       "knob_mgD",
       "knob_n_dark",
       "knob_w0",
@@ -17873,6 +18018,7 @@
      "nu1_cubic_Ms": 1.0,
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
+     "flavour_vev": 0.0,
      "dark_seed_3vol": 0.0,
      "lepton_circulant": 0.0,
      "ckm12_gst": 0.0
@@ -18168,6 +18314,17 @@
      "box": [
       0.001,
       1000.0
+     ],
+     "frozen": false,
+     "solid": false,
+     "role": "knob"
+    },
+    "knob_kappa": {
+     "kind": "phenomenological",
+     "value": 0.0,
+     "box": [
+      0.01,
+      1.0
      ],
      "frozen": false,
      "solid": false,
@@ -21312,6 +21469,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "flavour_vev": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "flavour epsilons from one flat-direction coupling knob_kappa (orders 4 up, 5 down)",
+     "src": "C323",
+     "kind": "master",
+     "active": 0.0
+    },
     "dark_seed_3vol": {
      "options": [
       0.0,
@@ -21822,7 +21989,7 @@
      "score": 152
     },
     "kept": false,
-    "seconds": 1.2,
+    "seconds": 1.3,
     "evals": 173
    },
    "ledger": {
@@ -21870,6 +22037,7 @@
       "knob_OmegaL",
       "knob_S8",
       "knob_dark_sign",
+      "knob_kappa",
       "knob_mgD",
       "knob_n_dark",
       "knob_w0",
@@ -23884,7 +24052,6 @@
     "U42:PMNS": "IN"
    },
    "held_by": [
-    "knob_eps_up",
     "knob_pmns12",
     "knob_q_up"
    ]
@@ -24068,7 +24235,6 @@
     "U42:PMNS": "IN"
    },
    "held_by": [
-    "knob_eps_up",
     "knob_pmns12",
     "knob_q_up"
    ]
@@ -24187,7 +24353,6 @@
     "U54:LHC_wino": "IN"
    },
    "held_by": [
-    "knob_eps_up",
     "knob_pmns12",
     "knob_q_up"
    ]
@@ -24258,7 +24423,6 @@
     "U42:CKM": "IN"
    },
    "held_by": [
-    "knob_eps_up",
     "knob_pmns12",
     "knob_q_up"
    ]
@@ -24401,7 +24565,6 @@
     "U4:sum_mnu": "IN"
    },
    "held_by": [
-    "knob_eps_up",
     "knob_pmns12",
     "knob_q_up"
    ]
@@ -24502,7 +24665,6 @@
     "U42:down_masses": "IN"
    },
    "held_by": [
-    "knob_eps_up",
     "knob_pmns12",
     "knob_q_up"
    ]
@@ -24521,7 +24683,6 @@
     "U42:PMNS": "IN"
    },
    "held_by": [
-    "knob_eps_up",
     "knob_pmns12",
     "knob_q_up"
    ]

@@ -1,0 +1,60 @@
+"""C324 (R2 build, Danny 14:14): explicit flux vacua at large complex structure (LCS).
+Prepotential (mirror data): F = -k/6 z^3 + a/2 z^2 + b z + xi,  a = k/2 (mod 1), b = c2/24,  xi = -zeta(3) chi / (2 (2 pi i)^3)   [chi of the CY whose
+complex structure is fixed]. Periods Pi = (1, z, F_z, 2F - z F_z); W = (F - tau H) . Sigma . Pi; e^{-K} = i Pi^dag Sigma Pi * (-i (tau - taubar)).
+Vacua: D_z W = D_tau W = 0, solved as 4 real equations (scipy root, hybr) from several starts. W0 := e^{K_cs/2} |W| (LVS normalisation).
+One-modulus model here; the host a723 enters along one ray v of its mirror's Kahler cone (aligned-flux approximation, LABELLED: the other 48
+directions are assumed stabilised by fluxes aligned with v; exact only if their F-terms vanish along the ray).
+Teeth: monodromy z -> z+1 is an integer symplectic matrix (quintic: k = 5, c2 = 50, chi = -200); vacua satisfy |DW| < 1e-9."""
+import math, cmath, numpy as np
+from scipy.optimize import root
+Z3 = 1.2020569031595942
+S = np.array([[0, 0, 1, 0], [0, 0, 0, 1], [-1, 0, 0, 0], [0, -1, 0, 0]], float)   # pairing (X^0, X^1 | F_0, F_1) reordered below
+
+class Model:
+    def __init__(self, k, c2, chi):
+        self.k, self.a, self.b = k, (k % 2)/2.0, c2/24.0; self.xi = -Z3*chi/(2*(2j*math.pi)**3)
+    def F(self, z): return -self.k/6*z**3 + self.a/2*z**2 + self.b*z + self.xi
+    def Fz(self, z): return -self.k/2*z**2 + self.a*z + self.b
+    def Pi(self, z): return np.array([1.0 + 0j, z, 2*self.F(z) - z*self.Fz(z), self.Fz(z)])   # (X^0, X^1, F_0, F_1)
+    def dPi(self, z): return np.array([0j, 1.0 + 0j, self.Fz(z) - z*(-self.k*z + self.a), -self.k*z + self.a])
+    def eK(self, z): P = self.Pi(z); return (1j*(np.conj(P) @ S @ P)).real   # e^{-K_cs}
+    def W(self, z, tau, f, h): return (f - tau*h) @ S @ self.Pi(z)
+    def DW(self, z, tau, f, h):
+        P, dP = self.Pi(z), self.dPi(z); w = (f - tau*h) @ S @ P; em = 1j*(np.conj(P) @ S @ P)
+        Kz = -(1j*(np.conj(P) @ S @ dP))/em; Dz = (f - tau*h) @ S @ dP + w*Kz
+        Dt = -(h @ S @ P) - w/(tau - np.conj(tau)); return Dz, Dt
+    def solve(self, f, h, starts):
+        out = []
+        for z0, t0 in starts:
+            fun = lambda x: (lambda d: [d[0].real, d[0].imag, d[1].real, d[1].imag])(self.DW(x[0] + 1j*x[1], x[2] + 1j*x[3], f, h))
+            r = root(fun, [z0.real, z0.imag, t0.real, t0.imag], method='hybr', options=dict(xtol=1e-13))
+            if not r.success: continue
+            z, tau = r.x[0] + 1j*r.x[1], r.x[2] + 1j*r.x[3]; e = self.eK(z)
+            if tau.imag <= 0 or e <= 0: continue
+            d = self.DW(z, tau, f, h); res = max(abs(d[0]), abs(d[1]))
+            if res < 1e-9: out.append(dict(z=z, tau=tau, W0=abs(self.W(z, tau, f, h))/math.sqrt(e), gs=1/tau.imag, res=res))
+        return out
+
+def tadpole(f, h): return float(h @ S @ f)   # N_flux = int F3 ^ H3 > 0 for physical (ISD) vacua in this basis (checked on the quintic: all solutions have h.S.f > 0)
+
+def monodromy(m):
+    zs = [0.3 + 1.7j, -0.4 + 2.2j, 0.9 + 1.1j, 0.1 + 3.0j]
+    A = np.array([m.Pi(z) for z in zs]).T; B = np.array([m.Pi(z + 1) for z in zs]).T; T = B @ np.linalg.inv(A); return T
+
+def teeth():
+    m = Model(5, 50, -200); T = monodromy(m)
+    integer = np.allclose(T.imag, 0, atol=1e-9) and np.allclose(T.real, np.round(T.real), atol=1e-9)
+    sympl = np.allclose(T.real.T @ S @ T.real, S, atol=1e-9)
+    rng = np.random.default_rng(324); found = []
+    starts = [(x + 1j*y, u + 1j*v) for x in (-0.4, 0.2) for y in (1.2, 2.5) for u in (0.0, 0.5) for v in (3, 8)]
+    for _ in range(3000):
+        f, h = rng.integers(-8, 9, 4).astype(float), rng.integers(-8, 9, 4).astype(float)
+        if not 0 < tadpole(f, h) <= 60: continue
+        found += m.solve(f, h, starts)
+        if len(found) >= 3: break
+    ok = integer and sympl and len(found) > 0 and all(v['res'] < 1e-9 for v in found)
+    return ok, dict(monodromy_integer=integer, symplectic=sympl, quintic_vacua=len(found), worst_res=max([v['res'] for v in found] or [None]))
+
+if __name__ == '__main__':
+    import json, time, sys
+    t = time.time(); ok, d = teeth(); print('teeth', ok, d, round(time.time() - t, 1), 's', flush=True)
