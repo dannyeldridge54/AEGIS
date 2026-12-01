@@ -1,0 +1,272 @@
+{
+ "cand": "quiver_mirror",
+ "rings": [
+  "R1 at the Big Bang (strings, inflation, unification)",
+  "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+  "R3 the particles (soft masses, Higgs, flavour)",
+  "R4 nucleons and nuclei (proton, neutron, BBN)",
+  "R5 atoms and the dark wall",
+  "R6 the sky today"
+ ],
+ "swings": [
+  {
+   "swing": 1,
+   "direction": "in (outer->inner)",
+   "moved": {
+    "knob_branch": [
+     "R5 atoms and the dark wall",
+     [
+      0.0,
+      0.0064
+     ],
+     [
+      0.0,
+      1.0
+     ]
+    ],
+    "knob_btau": [
+     "R3 the particles (soft masses, Higgs, flavour)",
+     [
+      0.3,
+      10.0
+     ],
+     [
+      1.22143,
+      2.20122
+     ]
+    ],
+    "knob_MN3": [
+     "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+     [
+      5341846168019.004,
+      5826766478734.917
+     ],
+     [
+      3849061015897.735,
+      5867539892480.398
+     ]
+    ],
+    "g_s": [
+     "R1 at the Big Bang (strings, inflation, unification)",
+     [
+      0.09703,
+      0.14066
+     ],
+     [
+      0.05294,
+      0.14066
+     ]
+    ]
+   },
+   "amplitude": 5.051562393687538
+  },
+  {
+   "swing": 2,
+   "direction": "out (inner->outer)",
+   "moved": {
+    "g_s": [
+     "R1 at the Big Bang (strings, inflation, unification)",
+     [
+      0.05294,
+      0.14066
+     ],
+     [
+      0.0968,
+      0.10228
+     ]
+    ],
+    "knob_MN3": [
+     "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+     [
+      3849061015897.735,
+      5867539892480.398
+     ],
+     [
+      3717171563471.904,
+      6247582390629.9375
+     ]
+    ],
+    "knob_cpAD": [
+     "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+     [
+      0.82998,
+      1.0
+     ],
+     [
+      0.73208,
+      1.0
+     ]
+    ],
+    "W0": [
+     "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+     [
+      7.8744,
+      9.52474
+     ],
+     [
+      5.79383,
+      8.97489
+     ]
+    ],
+    "knob_btau": [
+     "R3 the particles (soft masses, Higgs, flavour)",
+     [
+      1.22143,
+      2.20122
+     ],
+     [
+      0.3,
+      10.0
+     ]
+    ],
+    "dark_mismatch": [
+     "R6 the sky today",
+     [
+      0.00331,
+      0.02413
+     ],
+     [
+      0.00579,
+      0.03395
+     ]
+    ]
+   },
+   "amplitude": 1.513572842397883
+  },
+  {
+   "swing": 3,
+   "direction": "in (outer->inner)",
+   "moved": {
+    "dark_mismatch": [
+     "R6 the sky today",
+     [
+      0.00579,
+      0.03395
+     ],
+     [
+      0.0042,
+      0.03061
+     ]
+    ],
+    "knob_btau": [
+     "R3 the particles (soft masses, Higgs, flavour)",
+     [
+      0.3,
+      10.0
+     ],
+     [
+      1.22143,
+      2.20122
+     ]
+    ],
+    "knob_MN3": [
+     "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+     [
+      3717171563471.904,
+      6247582390629.9375
+     ],
+     [
+      3871058599485.8535,
+      5100659051002.845
+     ]
+    ],
+    "knob_cpAD": [
+     "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+     [
+      0.73208,
+      1.0
+     ],
+     [
+      0.61496,
+      1.0
+     ]
+    ],
+    "knob_hid": [
+     "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+     [
+      0.001,
+      0.55507
+     ],
+     [
+      0.001,
+      0.58692
+     ]
+    ],
+    "W0": [
+     "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+     [
+      5.79383,
+      8.97489
+     ],
+     [
+      6.41966,
+      7.77436
+     ]
+    ],
+    "g_s": [
+     "R1 at the Big Bang (strings, inflation, unification)",
+     [
+      0.0968,
+      0.10228
+     ],
+     [
+      0.08218,
+      0.12291
+     ]
+    ]
+   },
+   "amplitude": 1.513572842397883
+  },
+  {
+   "swing": 4,
+   "direction": "out (inner->outer)",
+   "moved": {
+    "knob_MN3": [
+     "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+     [
+      3871058599485.8535,
+      5100659051002.845
+     ],
+     [
+      4256080261356.0454,
+      4443529012218.77
+     ]
+    ],
+    "W0": [
+     "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+     [
+      6.41966,
+      7.77436
+     ],
+     [
+      4.56162,
+      7.72799
+     ]
+    ],
+    "knob_btau": [
+     "R3 the particles (soft masses, Higgs, flavour)",
+     [
+      1.22143,
+      2.20122
+     ],
+     [
+      0.3,
+      10.0
+     ]
+    ],
+    "dark_mismatch": [
+     "R6 the sky today",
+     [
+      0.0042,
+      0.03061
+     ],
+     [
+      0.00664,
+      0.03907
+     ]
+    ]
+   },
+   "amplitude": 1.513572842397883
+  }
+ ]
+}

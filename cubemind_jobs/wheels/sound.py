@@ -13,7 +13,8 @@ def REG(): return json.load(open(os.path.join(HERE, 'data_registry.json')))
 def model(h, om, ob, w0, wa, onu=0.00064, dN=0.0):
     Om = om/h/h; Or = 4.18e-5/h/h*(1 + 0.2271*(3.044 + dN))/(1 + 0.2271*3.044); Ol = 1 - Om - Or   # C184: extra radiation dN
     def E(z):
-        a = 1/(1 + z); return math.sqrt(Om*(1 + z)**3 + Or*(1 + z)**4 + Ol*a**(-3*(1 + w0 + wa))*math.exp(-3*wa*(1 - a)))
+        a = 1/(1 + z); x = Om*(1 + z)**3 + Or*(1 + z)**4 + Ol*a**(-3*(1 + w0 + wa))*math.exp(-3*wa*(1 - a))
+        return math.sqrt(x) if x > 1e-12 else 1e-6   # C189: an unphysical corner (H^2 <= 0) gets a huge chi2 instead of a crash
     DH = lambda z: C/(100*h)/E(z); DM = lambda z: quad(lambda x: C/(100*h)/E(x), 0, z, limit=200)[0]
     rd = 55.154*math.exp(-72.3*(onu + 0.0006)**2)/((om - onu)**0.25351*ob**0.12807)
     if dN:
@@ -128,7 +129,7 @@ def u58(w0_thread, wa_thread): return dict(_u58(round(float(w0_thread), 4), roun
 def u59(w0_thread, wa_thread): return dict(_u59(round(float(w0_thread), 4), round(float(wa_thread), 4)))
 
 # ---- C189 speed: U58/U59 depend only on (w0, wa) - a table on the knob box, built once and stored on disk, read by interpolation ----
-_W0G = [round(-1.6 + 0.1*k, 2) for k in range(14)]; _WAG = [round(-3.0 + 0.5*k, 2) for k in range(9)]; _TAB = None
+_W0G = [round(-1.6 + 0.1*k, 2) for k in range(14)]; _WAG = [round(-3.0 + 0.25*k, 2) for k in range(17)]; _TAB = None   # C189: 0.5 steps missed the 0.1-sigma control (0.14 sigma off-grid); 0.25 steps
 def _table():
     global _TAB
     if _TAB is not None: return _TAB

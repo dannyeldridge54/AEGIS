@@ -1830,3 +1830,9 @@ Gaps that were not on any list:
   - Fix: U58/U59 are cached by (w0, wa), so only dark-energy moves refit.
   - The metronome now runs at nice 19 and the running one was reniced, so fast turns come first.
   - Li7 marked checked.
+- Loop tick 6 (20:43):
+  - **Speed:** the lungs' w0/wa region map was refitting both rulers (U58 0.6 s, U59 2 s) at 625 points. The first post-restart turn took 2368 s (lungs 2192 s).
+    - U58/U59 now read a stored (w0, wa) table (14 × 17, interpolated) on the knob box; points off the box are fitted directly.
+    - Control: the interpolation must sit within 0.1σ of a direct fit off-grid. The first 14 × 9 grid gave 0.14σ, so it is refined to 0.25 steps in wa. The threshold was not changed.
+  - **Bug:** at unphysical corners of the box (H² ≤ 0) E(z) crashed with a math domain error. Both post.py runs and the teeth failed that turn, and the verdicts were held. These corners now get a huge χ² instead.
+  - **METRONOME (C185), mirror:** swing amplitudes 5.05 (in) → 1.51 (out) → 1.51 (in) → 1.51 (out). The first back-swing moves the inner rings, as Danny predicted; it then settles into a **steady tick that does not die out**. Four containers keep trading every swing: knob_MN3, knob_btau, W0 and dark_mismatch. These are two-home containers coupled across rings, and the clearest derivation targets. The one-host run crashed on the old code and reruns on the next slow pass.
