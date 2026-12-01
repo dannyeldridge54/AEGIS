@@ -135,9 +135,16 @@ def c_u6():   # C255: at the old point the refined U6 lands inside D2616's own s
             dm = 1.5*math.log(1 + LB.u6(float(k), 0.0)['eps_allowed']); old = v['delta_max']; direct = T['control'][f'{float(k):.3g}']['refined']
             inside = old*(1 - 1e-3) <= dm <= old*q*(1 + 1e-3); selfc = abs(dm/direct - 1) < 0.02; ok = ok and inside and selfc; out[f'dm_{k}'] = dm; out[f'self_{k}'] = dm/direct - 1
     return dict(PASS=ok and len(out) == 4, **out)
+def c_u10_branching():   # C265 self-check: B_a closed form = moduli_dr.calc's own rates; B_a = 1/3 at Z = 1 with no dark Higgs
+    import moduli_dr as MD
+    out = {}; ok = True
+    for z, zr in ((1.0, 0.0), (6.4, 0.009), (2.0, 1.0)):
+        c = MD.calc(1e12, 5e4, 1e9, z=z, zD_ratio=zr); Gd_over_Gv = c['branching']; Ga_over_Gv = c['dN_axion']/MD.pref(106.75)
+        from_rates = Ga_over_Gv/(Ga_over_Gv + 1 + Gd_over_Gv); closed = 1/(1 + 2*z*z + 2*(zr*z)**2); out[f'dev_{z}_{zr}'] = abs(from_rates/closed - 1); ok = ok and out[f'dev_{z}_{zr}'] < 1e-12
+    return dict(PASS=ok and abs(1/(1 + 2) - 1/3) < 1e-15, **out)
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

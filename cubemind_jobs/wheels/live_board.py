@@ -203,6 +203,9 @@ def u9win(m32, Vol=1.92e4, W0=0.0, gs_m=1.1547):   # C231 (+D1): the window from
 def u9win_control():   # the old fold point (Vol 1.92e4, g_s 1.1547) must give the old edges within 2%
     MP = 2.435e18; lo = math.sqrt(1.1547/(8*math.pi))*0.1*MP/1.92e4; Mkk = u9win(1e13, 1.92e4, 1.0, 1.1547)['M_KK']
     return dict(lo=lo, M_KK=Mkk, ok=abs(lo/2.72e12 - 1) < 0.02 and abs(Mkk/9.93e14 - 1) < 0.02)
+def u10(r_mod, Ginf, Gphi, knob_zGM=0.0, knob_zD=0.0):   # C265 (PREREG_C265_U10_BRANCHING): dN_mod = 1.65 r_mod sqrt(Ginf/Gphi) x B_a, B_a = the axion share of the same decay as U60
+    z = knob_zGM or 1.0; zr = knob_zD or 1.0; Ba = 1.0/(1.0 + 2*z*z + 2*(zr*z)**2)   # same channels and defaults as moduli_dr.u60 (n_H = n_HD = 1)
+    dn = 1.65*r_mod*math.sqrt(Ginf/Gphi); return dict(dN_mod=dn*Ba, dN_mod_all=dn, B_axion=Ba)
 def u11(T_rh):
     x = [math.log(a) for a, _ in pts11]; y = [math.log(b) for _, b in pts11]
     return dict(Br_min=math.exp(float(np.interp(math.log(T_rh), x, y))) if x[0] <= math.log(T_rh) <= x[-1] else float('nan'))
@@ -703,7 +706,7 @@ rows = [
  ('U10a modulus mass ratio', 'mu = 0.348·m32/√(Vol)/H_INF', 'CONDITIONAL'),
  ('U10b modulus decay rate', 'Gphi = 2·mu³·(H_INF/M_P)²/(48π)', 'CONDITIONAL'),
  ('U10c release residual', E('U10c', ['delta', 'mu'], ['r_mod'], lambda delta, mu: dict(r_mod=rz['r_of'](delta, mu))), 'CONDITIONAL'),
- ('U10 ΔN_eff (modulus)', 'dN_mod = 1.65·r_mod·√(Ginf/Gphi)', 'CONDITIONAL'),
+ ('U10 ΔN_eff (modulus)', E('U10', ['r_mod', 'Ginf', 'Gphi', 'knob_zGM', 'knob_zD'], ['dN_mod', 'dN_mod_all', 'B_axion'], u10), 'CONDITIONAL'),   # C265: only the axion share is dark radiation
  ('U11 baryogenesis', E('U11', ['T_rh'], ['Br_min'], u11), 'REQUIREMENT'),
  ('U12 Higgs split', E('U12', ['NY_u', 'NY_d'], ['cos2b', 'lambda_tree_over_g'], u12), 'OPEN'),
  ('U12h tan beta from the Higgs mass', E('U12h', ['gs_m', 'm32', 'Vol', 'seq_power', 'NY_u', 'NY_d', 'yt_hi'], ['tanb_Higgs', 'mu_needed', 'light_higgs_tanb'], u12h), 'CONDITIONAL'),
