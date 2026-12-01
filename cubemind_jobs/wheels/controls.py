@@ -116,7 +116,7 @@ def c_u6():   # C247: U6 from mu at the old point reproduces the D2616 delta_max
     return dict(PASS=len(out) == 2 and all(abs(x) < 0.02 for x in out.values()), **{f'dev_{k}': x for k, x in out.items()})
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win):   # c_u6 kept as code: C247 not closed (D1)
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

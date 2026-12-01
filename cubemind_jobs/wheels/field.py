@@ -100,10 +100,10 @@ def _yt_hi_at(msoft):   # C233 speed: one dense RG solution M_t -> 1e19 per boun
     if key not in _YT_DENSE: _YT_DENSE[key] = _ivp(_mh.beta, (_m.log(_mh.MT), _m.log(1e19)), list(_mh.Y0), rtol=1e-10, atol=1e-12, dense_output=True).sol
     return float(_YT_DENSE[key](_m.log(msoft))[3]) if msoft > _mh.MT else float(_mh.Y0[3])
 def strings(master, src, branch):
-    d = {}
+    d = {}; _GS = master.get('g_s', 0.12 if src.get('kind') == 'dP3' else 0.38)   # C253 (referee): ONE g_s default for the whole field (dP3 branch used 0.12, the rest 0.38)
     if branch == 'quiver' and src.get('kind') == 'dP3':
         # C146: no Pati-Salam -> the volume comes from the LVS closure itself (chi of the host, g_s, W0; a = 2 pi, A = 1), not from PS unification
-        chi_ = src['chi_geom']; gs_ = master.get('g_s', 0.12); W0_ = master.get('W0', 10.0); a_ = 2*math.pi
+        chi_ = src['chi_geom']; gs_ = _GS; W0_ = master.get('W0', 10.0); a_ = 2*math.pi
         xi_ = abs(chi_)*1.2020569/(2*(2*math.pi)**3); ts_ = (xi_/(2*gs_**1.5))**(2/3); Vol_ = 3*W0_*math.sqrt(ts_)/(4*a_)*math.exp(a_*ts_)
         _Ms0 = __import__('scales').MS(Vol_, gs_); d.update(Vol=Vol_, M_s_in=_Ms0, M_PS=_Ms0, alpha_G_inv=float('nan'), d_a4_aL=0.0, ps_coupling_match=1.0, tau_s_LVS=ts_)
         # C148: sin^2 theta_W from the dP quiver at its singular point (equal couplings, k_Y = 1.123 from the dP3 hypercharge solution)
@@ -125,8 +125,8 @@ def strings(master, src, branch):
                 _dev = abs(_c**2*_t/_need - 1); best_ = min(best_, (_dev, f'c={_c:.3g} on {_nm}'))
         d['hyperD7_dev'] = best_[0]; d['hyperD7_best'] = best_[1]; d['tauY_needed_c1'] = _need
     elif branch == 'quiver':
-        u = running_unify(); d['ps_coupling_match'] = 1.0 if u['unif_resid'] < 0.5 else 0.0; d.update(M_s_in=u['M_s'], M_PS=u['M_PS'], alpha_G_inv=u['alpha_inv'], d_a4_aL=u['unif_resid'], Vol=__import__('scales').VOL_from_MS(u['M_s'], master.get('g_s', 0.38)))   # C250: Vol from M_s in the locked convention (was (M_P/M_s)^2)
-    else: d.update(Vol=master['Vol'], M_s_in=__import__('scales').MS(master['Vol'], master.get('g_s', 0.38)), M_PS=master.get('M_PS', 6.55e12))
+        u = running_unify(); d['ps_coupling_match'] = 1.0 if u['unif_resid'] < 0.5 else 0.0; d.update(M_s_in=u['M_s'], M_PS=u['M_PS'], alpha_G_inv=u['alpha_inv'], d_a4_aL=u['unif_resid'], Vol=__import__('scales').VOL_from_MS(u['M_s'], _GS))   # C250: Vol from M_s in the locked convention (was (M_P/M_s)^2)
+    else: d.update(Vol=master['Vol'], M_s_in=__import__('scales').MS(master['Vol'], _GS), M_PS=master.get('M_PS', 6.55e12))
     Vol = d['Vol']
     # inflation branch -> H_inf, r (one thread)
     if master.get('inflation') == 'fibre':
@@ -134,13 +134,19 @@ def strings(master, src, branch):
     elif master.get('inflation') == 'serapis':
         r = 5.37e-4      # C148 G42: the plateau inflaton's own prediction (D1637: r 5.33-5.42e-4 across the derived reheating band) - derived, not chosen
     elif master.get('inflation') == 'blowup':   # C227: Conlon-Quevedo blow-up inflaton at the field's own point (blowup.py); r, n_s, A_s/A_obs threaded
-        import blowup as BU_; gs_b = master.get('g_s', 0.38); W0_b = master.get('W0', 10.0); chi_b = abs(src.get('chi_geom', master.get('chi', 72.0))) or 72.0
+        import blowup as BU_; gs_b = _GS; W0_b = master.get('W0', 10.0); chi_b = abs(src.get('chi_geom', master.get('chi', 72.0))) or 72.0
         _Ns = master.get('N_e')
         if _Ns is None and Vol > 0:   # C245: N* from the matching equation at this field's own reheating (was fixed at 55)
             import sys as _s2; _s2.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/serapis_calc'); import nstar as _NS
             _m32b = math.sqrt(gs_b/(8*math.pi))*W0_b*MP/Vol; _mib = 2*_m32b*math.log(MP/_m32b); _Gb = (master.get('kappa_decay') or 1.0)*_mib**3/(8*math.pi*MP**2)
             _Trb = (90/(math.pi**2*228.75))**0.25*math.sqrt(_Gb*MP); _o0 = BU_.observables(Vol, W0_b, Nstar=55, npts=40000, gs=gs_b, chi=chi_b)
-            try: _Ns = float(_NS.Nstar(_o0['r'], 1.0, _Trb)) if _o0 and _o0['r'] > 0 else 55.0
+            try:   # C245 D1 (referee): iterate N* with r taken at N* itself, from 55, until |dN| < 0.05
+                _Ns = float(_NS.Nstar(_o0['r'], 1.0, _Trb)) if _o0 and _o0['r'] > 0 else 55.0; d['infl_Nstar_converged'] = 0.0
+                for _k in range(8):
+                    _ok = BU_.observables(Vol, W0_b, Nstar=_Ns, npts=40000, gs=gs_b, chi=chi_b)
+                    if not _ok or _ok['r'] <= 0: break
+                    _Nn = float(_NS.Nstar(_ok['r'], 1.0, _Trb)); _dN = abs(_Nn - _Ns); _Ns = _Nn
+                    if _dN < 0.05: d['infl_Nstar_converged'] = 1.0; break
             except (ValueError, ZeroDivisionError): _Ns = 55.0
         _Ns = _Ns or 55.0; d['infl_Nstar'] = _Ns
         _o = BU_.observables(Vol, W0_b, Nstar=_Ns, npts=40000, gs=gs_b, chi=chi_b) if Vol > 0 else None   # C228: 40k grid
@@ -150,7 +156,7 @@ def strings(master, src, branch):
     d.setdefault('infl_ns', 0.0); d.setdefault('infl_As', 0.0)
     H = math.sqrt(math.pi**2*2.1e-9*r/2)*MP; d.update(r_infl=r, H_INF=H)
     # W0 -> m32 (one thread); soft masses follow from m32 in the lenses
-    gs = master.get('g_s', 0.38); W0 = master.get('W0', 10.0); d['m32'] = math.sqrt(gs/(8*math.pi))*W0*MP/Vol; d['W0'] = W0; d['W0_m'] = W0; d['gs_m'] = gs
+    gs = _GS; W0 = master.get('W0', 10.0); d['m32'] = math.sqrt(gs/(8*math.pi))*W0*MP/Vol; d['W0'] = W0; d['W0_m'] = W0; d['gs_m'] = gs
     d['seq_power'] = master.get('p', 1.0); d['visible_p'] = master.get('p', 1.0)
     # chi_eff: the global geometry's own value (no longer a free dial)
     d['chi'] = src.get('chi_geom', master.get('chi', 24.0))
@@ -205,12 +211,12 @@ def strings(master, src, branch):
     try:
         import adgen as AD_; _y1 = master.get('y_nu1') or math.sqrt(2)*math.sqrt(4*math.pi/d['alpha_G_inv']); d['y_nu1'] = _y1   # C156 A1: quiver coupling at the singular point
         import moduli_dr as _MDad; _Td = _MDad.calc(d['m32'], Vol, T_rh, z=master.get('knob_zGM') or 1.0)['T_d']; T_AD = min(T_rh, _Td)   # C213 (T_AD not stored: T2 counts unread strings) (referee C211 #2): the volume modulus decays last - its entropy sets the AD yield (T_R -> min(T_rh, T_d))
-        _a = AD_.ad(T_AD, d['m32']*Vol**(-d['seq_power']), M_N=__import__('scales').MS(Vol, d.get('gs_m', master.get('g_s', 0.38))), mu=d['m32']/math.sqrt(Vol), y_nu1=_y1)   # C156 A2: heavy partner at M_s
+        _a = AD_.ad(T_AD, d['m32']*Vol**(-d['seq_power']), M_N=__import__('scales').MS(Vol, d.get('gs_m', _GS)), mu=d['m32']/math.sqrt(Vol), y_nu1=_y1)   # C156 A2: heavy partner at M_s
         d['mnu1_pred_eV'] = _a['m_nu1_pred_eV']; d['AD_delta_needed'] = _a['delta_needed']
         if not master.get('nu1_cubic_Ms', 1.0): _a['valid'] = False   # C156 assumptions A1+A2 as one assumption dial (1 = adopted)
         d['rotation_mechanism'] = 1.0 if _a['valid'] else 0.0; d['mnu1_AD_max_eV'] = _a['m_nu1_max_eV']
         _n = float(master.get('AD_flat_n', 4.0)); _ms = d['m32']*Vol**(-d['seq_power'])   # C217: AD lift order (assumption dial) and the two-sided tuning chance
-        _Mcut = __import__('scales').MS(Vol, d.get('gs_m', master.get('g_s', 0.38)))   # C250 convention; C215 D1 (referee 4): the lift is cut off at the string scale, as the n = 4 route already is (was M_P)
+        _Mcut = __import__('scales').MS(Vol, d.get('gs_m', _GS))   # C250 convention; C215 D1 (referee 4): the lift is cut off at the string scale, as the n = 4 route already is (was M_P)
         if _n > 4: _ph = min((_ms*_Mcut**(_n - 3))**(1/(_n - 2)), _Mcut); _Y1 = (8/23)*T_AD*_ph*_ph/(4*_ms*MP*MP); _dn = 8.7e-11/_Y1
         else: _dn = _a['delta_needed'] if _a['delta_needed'] is not None else 1e9
         _as = lambda x: math.asin(min(x, 1.0)); d['AD_tuning_P'] = (2/math.pi)*(_as(2*_dn) - _as(_dn/2)) if _dn/2 <= 1 else 0.0

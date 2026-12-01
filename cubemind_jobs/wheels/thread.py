@@ -23,10 +23,14 @@ def solve(amp, Om, Or, beta=BETA):
     f = lambda VL: run(amp, Om, Or, VL, beta, n=120)['H20'] - 1.0
     base = 3*(1 - Om - Or)
     lo, hi = base, base*1.15; flo, fhi = f(lo), f(hi)   # C249 speed: bracket the root next to its LCDM value first (same brentq tolerance); fall back to the full scan
+    f05 = f(0.5*base)   # C253 (referee on C249): the old scan takes the LOWEST root from 0.5 base up; a sign change below the bracket sends us to that scan
     for _ in range(12):
-        if flo == flo and fhi == fhi and flo*fhi < 0: return run(amp, Om, Or, brentq(f, lo, hi, xtol=1e-10), beta)
         if not (flo == flo and fhi == fhi): break
-        lo, hi = (lo/1.3, hi) if abs(flo) < abs(fhi) and flo > 0 else (lo, hi*1.3); flo, fhi = f(lo), f(hi)
+        if flo*fhi < 0:
+            if lo > 0.5*base and f05 == f05 and f05*flo < 0: break   # a lower root exists - let the full scan find the lowest one
+            return run(amp, Om, Or, brentq(f, lo, hi, xtol=1e-10), beta)
+        if abs(flo) < abs(fhi): lo = max(lo/1.3, 0.5*base); flo = f(lo)   # C253: widen toward the smaller |f| whatever the sign (was: only when f > 0)
+        else: hi = hi*1.3; fhi = f(hi)
     grid = [base*x for x in np.geomspace(0.5, 20, 40)]; vals = []
     for g in grid:
         v = f(g); vals.append(v)
