@@ -185,7 +185,7 @@ def strings(master, src, branch):
     # C155 (PREREG_C155_AFFLECK_DINE): matter asymmetry by Affleck-Dine along L Hu; the mechanism counts only if its validity checks hold
     try:
         import adgen as AD_; _y1 = master.get('y_nu1') or math.sqrt(2)*math.sqrt(4*math.pi/d['alpha_G_inv']); d['y_nu1'] = _y1   # C156 A1: quiver coupling at the singular point
-        import moduli_dr as _MDad; _Td = _MDad.calc(d['m32'], Vol, T_rh, z=master.get('knob_zGM') or 1.0, zD_ratio=master.get('knob_zD') or 1.0)['T_d']; T_AD = min(T_rh, _Td); d['T_AD_eff'] = T_AD   # C213 (referee C211 #2): the volume modulus decays last - its entropy sets the AD yield (T_R -> min(T_rh, T_d))
+        import moduli_dr as _MDad; _Td = _MDad.calc(d['m32'], Vol, T_rh, z=master.get('knob_zGM') or 1.0, zD_ratio=master.get('knob_zD') or 1.0)['T_d']; T_AD = min(T_rh, _Td)   # C213 (T_AD not stored: T2 counts unread strings) (referee C211 #2): the volume modulus decays last - its entropy sets the AD yield (T_R -> min(T_rh, T_d))
         _a = AD_.ad(T_AD, d['m32']*Vol**(-d['seq_power']), M_N=MP/math.sqrt(Vol), mu=d['m32']/math.sqrt(Vol), y_nu1=_y1)   # C156 A2: heavy partner at M_s
         d['mnu1_pred_eV'] = _a['m_nu1_pred_eV']; d['AD_delta_needed'] = _a['delta_needed']
         if not master.get('nu1_cubic_Ms', 1.0): _a['valid'] = False   # C156 assumptions A1+A2 as one assumption dial (1 = adopted)
