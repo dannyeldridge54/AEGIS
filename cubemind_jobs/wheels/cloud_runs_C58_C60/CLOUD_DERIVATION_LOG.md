@@ -3500,3 +3500,8 @@ The dark-ion mean free path is λ = 1/(ρ σ/m), using U57's σ/m.
 
 ## C336: mass-varying neutrinos for the dark-energy drift (2026-12-01): MISS
 - With Ω_ν = 0.0015 the coupled fluid gives w ≈ −1 (wa about +0.04). Neutrinos are too light to drive the drift.
+
+## C337: the hypercharge cycle from string loops, natural coefficients (R3 step 1; 2026-12-01): MISS by 11%
+- τ_Y = 71.7 against the window 80.8–85.4.
+- The window needs C_KK1 = 1.10–1.14 (natural). That puts the mechanism one O(1) loop coefficient from deriving τ_Y.
+- Step 2 is the KK loop coefficient on the host's cycle.
