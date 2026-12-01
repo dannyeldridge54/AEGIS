@@ -117,7 +117,11 @@
   {
    "lens": "U42:nu_split",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_MN3",
+    "knob_wa",
+    "p"
+   ],
    "via_knob": [
     "knob_eps_up",
     "knob_q_up",
@@ -125,7 +129,7 @@
     "knob_pmns12"
    ],
    "kind": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U42:up_masses",
@@ -177,6 +181,17 @@
    "status": "contained"
   },
   {
+   "lens": "U48:extra_radiation",
+   "light": "OUT",
+   "contained_by": [],
+   "via_knob": [
+    "knob_zGM",
+    "knob_branch"
+   ],
+   "kind": "derivation - z (G63)",
+   "status": "held by a knob"
+  },
+  {
    "lens": "U48:lensing_S8_DES",
    "light": "OUT",
    "contained_by": [
@@ -196,6 +211,7 @@
     "knob_wa"
    ],
    "via_knob": [
+    "knob_zGM",
     "knob_w0"
    ],
    "kind": "dial - extra radiation z (C184/C186) or evolving dark energy",
@@ -209,7 +225,8 @@
     "p"
    ],
    "via_knob": [
-    "dark_mismatch"
+    "dark_mismatch",
+    "knob_mgD"
    ],
    "kind": "dial - dark_mismatch window (+ G65)",
    "status": "contained"
@@ -219,7 +236,8 @@
    "light": "OUT",
    "contained_by": [],
    "via_knob": [
-    "dark_mismatch"
+    "dark_mismatch",
+    "knob_mgD"
    ],
    "kind": "dial - dark_mismatch window (+ G65)",
    "status": "held by a knob"
@@ -228,9 +246,11 @@
    "lens": "U57:plasma",
    "light": "OUT",
    "contained_by": [],
-   "via_knob": [],
+   "via_knob": [
+    "knob_mgD"
+   ],
    "kind": "mechanism - a dark photon mass screens the dark plasma (G65)",
-   "status": "UNCONTAINED"
+   "status": "held by a knob"
   },
   {
    "lens": "U58:drift",
@@ -240,9 +260,52 @@
     "knob_wa"
    ],
    "via_knob": [
+    "knob_zGM",
     "knob_w0"
    ],
    "kind": "dial - extra radiation or evolving dark energy (C183/C184)",
+   "status": "contained"
+  },
+  {
+   "lens": "U60:moduli_axionDR",
+   "light": "OUT",
+   "contained_by": [],
+   "via_knob": [
+    "knob_zGM",
+    "knob_zD"
+   ],
+   "kind": "derivation - Giudice-Masiero z and the dark coupling (G63/G27)",
+   "status": "held by a knob"
+  },
+  {
+   "lens": "U60:moduli_split",
+   "light": "OUT",
+   "contained_by": [],
+   "via_knob": [
+    "knob_zGM",
+    "knob_zD"
+   ],
+   "kind": "derivation - Giudice-Masiero z and the dark coupling (G63/G27)",
+   "status": "held by a knob"
+  },
+  {
+   "lens": "U61:IGMF",
+   "light": "OUT",
+   "contained_by": [],
+   "via_knob": [
+    "knob_B"
+   ],
+   "kind": "mechanism - magnetogenesis at a flip (G64)",
+   "status": "held by a knob"
+  },
+  {
+   "lens": "U62:desi_dark_energy",
+   "light": "OUT",
+   "contained_by": [
+    "knob_w0"
+   ],
+   "via_knob": [],
+   "kind": "unclassified",
    "status": "contained"
   }
  ],
@@ -256,22 +319,22 @@
    "status": "open",
    "window": [
     1e-06,
-    0.006399327362894828
+    1.0
    ],
    "goalpost": "G27"
   },
   "knob_MN3": {
    "status": "open",
    "window": [
-    5341846168019.004,
-    5826766478734.917
+    4265668005585.0356,
+    4455228597861.864
    ],
    "goalpost": "G49"
   },
   "knob_cpAD": {
    "status": "open",
    "window": [
-    0.8250055082511721,
+    0.5399500766948292,
     1.0
    ],
    "goalpost": "G24"
@@ -474,23 +537,23 @@
    "status": "open",
    "window": [
     0.001,
-    0.5356023780947232
+    0.6205878167028046
    ],
    "goalpost": "G61"
   },
   "knob_w0": {
    "status": "open",
    "window": [
-    -1.0583333333333336,
-    -0.30000000000000004
+    -0.8416666666666668,
+    -0.7333333333333334
    ],
    "goalpost": "G62"
   },
   "knob_wa": {
    "status": "open",
    "window": [
-    -2.1666666666666665,
-    -0.16666666666666652
+    -1.0,
+    -0.5
    ],
    "goalpost": "G62"
   },
@@ -501,6 +564,26 @@
     1.0
    ],
    "goalpost": "G27"
+  },
+  "knob_zGM": {
+   "status": "open",
+   "window": null,
+   "goalpost": "G63"
+  },
+  "knob_zD": {
+   "status": "open",
+   "window": null,
+   "goalpost": "G27"
+  },
+  "knob_B": {
+   "status": "open",
+   "window": null,
+   "goalpost": "G64"
+  },
+  "knob_mgD": {
+   "status": "open",
+   "window": null,
+   "goalpost": "G65"
   }
  },
  "dials": {
@@ -648,6 +731,13 @@
    ]
   },
   {
+   "id": "G27",
+   "name": "dark wall from geometry",
+   "not_in": [
+    "U48:extra_radiation"
+   ]
+  },
+  {
    "id": "G30",
    "name": "dark energy from the geometry",
    "not_in": [
@@ -757,10 +847,6 @@
   [
    "KL_mue_90",
    "1998"
-  ],
-  [
-   "Li7_H",
-   "2024-06"
   ],
   [
    "Li7_H_SBBN",
@@ -924,17 +1010,17 @@
   ]
  ],
  "counts": {
-  "walls": 21,
-  "uncontained": 2,
+  "walls": 26,
+  "uncontained": 1,
   "containers": {
    "n/a": 2,
-   "open": 30,
+   "open": 34,
    "empty": 1
   },
   "assumptions": 5,
   "targets": 3,
-  "goalposts_open": 21,
+  "goalposts_open": 22,
   "registry_unread": 0,
-  "registry_stale": 59
+  "registry_stale": 58
  }
 }

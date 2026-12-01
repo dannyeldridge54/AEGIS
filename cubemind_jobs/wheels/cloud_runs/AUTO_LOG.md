@@ -195,3 +195,8 @@ AttributeError: module 'gaps' has no attribute 'build'
 - quiver_onehost gate U62:desi_dark_energy: None -> OPEN
 - quiver_onehost: 82/120 gates closed; containers not solid both ways: ['W0']
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T2 wiring    FAIL  unwired dials []; loose data/strings ['tau_reio'] | quiver_onehost  T2 wiring    FAIL  unwired dials []; loose data/strings ['tau_reio']
+
+## AUTO turn 2026-11-30 21:03
+- quiver_mirror: 95/129 gates closed; containers not solid both ways: ['W0']
+- quiver_onehost: 82/120 gates closed; containers not solid both ways: ['W0']
+- TEETH: all PASS

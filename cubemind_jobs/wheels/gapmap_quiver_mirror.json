@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-11-30 19:22",
+ "t": "2026-11-30 21:03",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -65,6 +65,15 @@
    "note": "",
    "prepared": []
   },
+  "U48:extra_radiation is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "U50:sound is EDGE": {
    "source": "A lens",
    "kind": "fit",
@@ -75,6 +84,42 @@
    "prepared": []
   },
   "U58:drift is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U60:moduli_axionDR is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U60:moduli_split is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U61:IGMF is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U62:desi_dark_energy is OUT": {
    "source": "A lens",
    "kind": "derivation",
    "closes": "see goalposts",
@@ -1343,6 +1388,24 @@
    "note": "",
    "prepared": []
   },
+  "FIRAS_mu_95: dated 1996 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "FIRAS_y_95: dated 1996 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "pulsing knob_branch crashes a wheel (CRASH:ZeroDivisionError)": {
    "source": "J crash",
    "kind": "wiring",
@@ -1353,15 +1416,6 @@
    "prepared": []
   },
   "pulsing knob_MN3 crashes a wheel (CRASH:ZeroDivisionError)": {
-   "source": "J crash",
-   "kind": "wiring",
-   "closes": "guard the unit against that input",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "pulsing knob_w0 crashes a wheel (CRASH:ValueError)": {
    "source": "J crash",
    "kind": "wiring",
    "closes": "guard the unit against that input",
@@ -1445,7 +1499,7 @@
   "[gate] U48:extra_radiation": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['xi_D']",
+   "closes": "it is OUT: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1461,6 +1515,51 @@
    "prepared": []
   },
   "[gate] U58:drift": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U60:moduli_axionDR": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live; it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U60:moduli_split": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live; it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U60:moduli_last": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U61:IGMF": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U62:desi_dark_energy": {
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is OUT: the physics gap behind it",
@@ -1634,7 +1733,7 @@
   "[container] knob_branch": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive branch_derived into [1e-06, 0.006399327362894828] (open)",
+   "closes": "derive branch_derived into [1e-06, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1643,7 +1742,7 @@
   "[container] knob_MN3": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN3_derived into [5341846168019.004, 5826766478734.917] (open)",
+   "closes": "derive MN3_derived into [4148330025470.8135, 4456371927145.174] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1652,7 +1751,7 @@
   "[container] knob_cpAD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive cpAD_derived into [0.8250055082511721, 1.0] (open)",
+   "closes": "derive cpAD_derived into [0.5000815019082997, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1832,7 +1931,7 @@
   "[container] knob_S8": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive S8_derived into [0.022836674998630003, 0.031161340554473903] (open)",
+   "closes": "derive S8_derived into [0.022836674998630003, 0.031076088075424477] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1877,7 +1976,7 @@
   "[container] knob_hid": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive hid_derived into [0.001, 0.5356023780947232] (open)",
+   "closes": "derive hid_derived into [0.001, 0.6249304454846814] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1886,7 +1985,7 @@
   "[container] knob_w0": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive w0_derived into [-1.0583333333333336, -0.30000000000000004] (open)",
+   "closes": "derive w0_derived into [-0.7875000000000001, -0.7089583333333334] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1895,7 +1994,7 @@
   "[container] knob_wa": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive wa_derived into [-2.1666666666666665, -0.16666666666666652] (open)",
+   "closes": "derive wa_derived into [-3.0, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1908,6 +2007,69 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "[container] knob_zGM": {
+   "source": "container",
+   "kind": "derivation",
+   "closes": "derive zGM_derived into None (open)",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[container] knob_zD": {
+   "source": "container",
+   "kind": "derivation",
+   "closes": "derive zD_derived into None (open)",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[container] knob_B": {
+   "source": "container",
+   "kind": "derivation",
+   "closes": "derive B_derived into None (open)",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[container] knob_mgD": {
+   "source": "container",
+   "kind": "derivation",
+   "closes": "derive mgD_derived into None (open)",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "registry tau_reio: copied into code, not read live": {
+   "source": "C data",
+   "kind": "wiring",
+   "closes": "read from the registry",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 21:03",
+   "prepared": []
+  },
+  "gaptable.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 21:03",
+   "prepared": []
+  },
+  "pulsing knob_w0 crashes a wheel (CRASH:ValueError)": {
+   "source": "J crash",
+   "kind": "wiring",
+   "closes": "guard the unit against that input",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 21:00",
    "prepared": []
   },
   "dupes.py not in the repo copy": {

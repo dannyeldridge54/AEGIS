@@ -170,6 +170,21 @@
   "what": "chosen/assumed dial thread_amp: the band the whole field allows",
   "pinned": false
  },
+ "dial_W0": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   9.921623950093228,
+   11.978793243627017
+  ],
+  "ties": [
+   "U4:n_s",
+   "U55:knob_up"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial W0: the band the whole field allows",
+  "pinned": true
+ },
  "dial_g_s": {
   "kind": "compass",
   "target": null,
@@ -190,8 +205,8 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.6865134065079002,
-   1.4136946041843839
+   0.6904705265872633,
+   1.4043737589787886
   ],
   "ties": [
    "U13:stability",
@@ -201,21 +216,6 @@
   ],
   "role": "?",
   "what": "chosen/assumed dial p: the band the whole field allows",
-  "pinned": true
- },
- "dial_W0": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   9.921623950093228,
-   12.459793586007095
-  ],
-  "ties": [
-   "U4:n_s",
-   "U55:knob_up"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial W0: the band the whole field allows",
   "pinned": true
  },
  "dial_lamHD": {
@@ -234,7 +234,7 @@
   "kind": "compass",
   "target": null,
   "band": [
-   1.1184383029235414e-05,
+   8.229259622371136e-06,
    1.0
   ],
   "ties": [
