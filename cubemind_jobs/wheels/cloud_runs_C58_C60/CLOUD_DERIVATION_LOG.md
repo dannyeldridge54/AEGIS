@@ -3416,3 +3416,9 @@ Each knob was re-scanned on the board, holding every light except the stale CMB 
 - **C322 (locked forward test): MISS.** The same quartic operator cannot serve both sectors; their κ windows differ by a factor of about 25.
 - **C323 (post-hoc): PASS.** With one κ = 0.088, quartic up and quintic down, both epsilons land in their windows and the board is unchanged. Changing κ breaks both sectors together.
 - **Adopted** as the rail flavour_vev with knob_kappa: 27 knobs become 26. flatdir.py; T17.
+
+## Paperwork pass (Danny 14:11, 2026-12-01)
+- **Status Paper:** abstract updated (26 knobs, 8 root problems) and an "Afternoon results" table added (C305–C323).
+- **Equation doc:** the flavour flat-direction term added; the knob counts set to 26.
+- **Field Explorer:** republished (version 5).
+- **UFE_DERIVATION:** regenerated.
