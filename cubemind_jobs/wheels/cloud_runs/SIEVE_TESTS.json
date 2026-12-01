@@ -1,7 +1,7 @@
 {
  "T1": {
   "PASS": true,
-  "seconds": 9.5,
+  "seconds": 4.9,
   "info": {
    "quiver_onehost_lbu": [
     8,
@@ -23,25 +23,25 @@
  },
  "T2": {
   "PASS": true,
-  "seconds": 0.7,
+  "seconds": 0.4,
   "info": {
-   "u72": 0.0008244448830909811,
+   "u72": 0.0008244448776268072,
    "mw": -0.5634287786987168
   }
  },
  "T3": {
   "PASS": true,
-  "seconds": 2.1,
+  "seconds": 1.5,
   "info": {
    "unplaced": [],
    "nodes": 739,
    "terms": 323,
-   "seconds": 1.0
+   "seconds": 0.66
   }
  },
  "T4": {
   "PASS": true,
-  "seconds": 0.5,
+  "seconds": 0.4,
   "info": {
    "rings": [
     "R1",
@@ -79,7 +79,7 @@
  },
  "T7": {
   "PASS": true,
-  "seconds": 2.0,
+  "seconds": 1.1,
   "info": {
    "examine": true,
    "fit": true,
@@ -104,7 +104,7 @@
  },
  "T10": {
   "PASS": true,
-  "seconds": 8.5,
+  "seconds": 5.1,
   "info": {
    "seq_markov": true,
    "seq_odd_fib": true,
@@ -122,7 +122,7 @@
  },
  "T11": {
   "PASS": true,
-  "seconds": 0.2,
+  "seconds": 0.1,
   "info": {
    "PASS": true,
    "planted_p_holm": 0.0,
@@ -217,7 +217,7 @@
  },
  "T18": {
   "PASS": true,
-  "seconds": 2.0,
+  "seconds": 1.3,
   "info": {
    "slow": {
     "monodromy_integer": true,
@@ -261,7 +261,7 @@
  },
  "T22": {
   "PASS": true,
-  "seconds": 0.7,
+  "seconds": 0.6,
   "info": {
    "identity": true,
    "broken": "OUT",
@@ -282,14 +282,14 @@
  },
  "T24": {
   "PASS": true,
-  "seconds": 0.5,
+  "seconds": 0.4,
   "info": {
    "files_bad": []
   }
  },
  "T25": {
   "PASS": true,
-  "seconds": 7.3,
+  "seconds": 3.9,
   "info": {
    "chi2": 588.4506692965629,
    "hit": true
@@ -297,7 +297,7 @@
  },
  "T26": {
   "PASS": true,
-  "seconds": 7.9,
+  "seconds": 3.7,
   "info": {
    "F0": true,
    "F1": true,
@@ -308,7 +308,7 @@
  },
  "T27": {
   "PASS": true,
-  "seconds": 1.0,
+  "seconds": 0.4,
   "info": {
    "out": 1.3542555469368927,
    "inward": 0.7384130729697497,
@@ -320,7 +320,7 @@
  },
  "T28": {
   "PASS": true,
-  "seconds": 0.7,
+  "seconds": 0.3,
   "info": {
    "flip_twice": true,
    "fold_idempotent": true,
@@ -328,7 +328,17 @@
    "identity_is_record": true
   }
  },
- "summary": "27/27 PASS",
+ "T29": {
+  "PASS": true,
+  "seconds": 0.0,
+  "info": {
+   "found": [
+    "a * b"
+   ],
+   "count_matches": true
+  }
+ },
+ "summary": "28/28 PASS",
  "T9": {
   "PASS": true,
   "seconds": 139.2,
