@@ -3427,3 +3427,14 @@ Each knob was re-scanned on the board, holding every light except the stale CMB 
 - **Built:** fluxvac.py (LCS periods from the mirror, slow and fast solvers, teeth, T18) and the mirror data (h11 = 49 with 43 toric, χ = +72). Speed: 157k flux choices in 14 s.
 - **Result:** along the Kähler-cone ray, κ_eff = 5.1e7 pushes every vacuum beyond the D3 room of 88, leaving 1 unphysical vacuum.
 - **Wall:** a real answer needs the full 43-moduli solve plus the 6 non-toric moduli, and special flux lattices rather than random search.
+
+## C325: is the dark plasma a liquid or a swarm? (R5, measurement from the board's own transport; 2026-12-01)
+The dark-ion mean free path is λ = 1/(ρ σ/m), using U57's σ/m.
+
+| Environment | σ/m | λ | λ / size | Regime |
+|---|---|---|---|---|
+| Cluster core (1000 km/s) | 1.6e-6 cm²/g | 2e6 Mpc | 7e6 | collisionless (swarm) |
+| Dwarf core (30 km/s) | 1.6 cm²/g | 20 kpc | about 20 | near the boundary, still collisionless |
+
+- In clusters the collisionless instability bound (2411.11958) does apply, so R5 stands. The dark photon still needs a mass, or some other screening.
+- The same dark plasma moves toward liquid behaviour at low speed in dense small systems, and toward a swarm at high speed in clusters. Its state depends on the scale and the speed at which it is probed.
