@@ -64,7 +64,7 @@ Get the real physics: a theory where the host geometry plus a few chord numbers 
 | 9 | Neutrinos | μ of the inverse seesaw | Tie μ to m32/√V | Predicted M_N3 inside its window [8.08e12, 8.87e12] |
 | 10 | Higgs / EWSB / SUSY | knob_EWSB dead | Frozen (done); tan β and stability stay as tests | Lights stay IN with the knob frozen |
 | 11 | Dark sector (mirror atoms, cores) | several dark knobs (G65) | Tie the dark couplings to the mirror symmetry (one mismatch parameter) | Fewer knobs and cores still IN |
-| 12 | Dark energy (thread) | phantom; w0/wa knobs (gap table: 'axion dark energy' mechanism, no G-number) | First test whether the crossing survives the SN-sample change (DESY5 recalibration 2511.07517; 2605.13546). Then the DE–DM coupling test (2611.12792, β ≥ 0.05), with β from the thread's effect on the dark masses | Prereg; scalar_axion light; clock/EP bounds (baryons uncoupled) |
+| 12 | Dark energy (thread) | phantom; w0/wa knobs (gap table: 'axion dark energy' mechanism, no G-number) | First test whether the crossing survives the SN-sample change (DESY5 recalibration 2511.07517; 2605.13546). Then the DE–DM coupling test (2611.12792, β ≥ 0.05), with β from the thread's effect on the dark masses | Prereg; scalar_axion light; clock/EP bounds (baryons uncoupled); the field excursion (~1 M_P for the coupled route) against the swampland distance conjecture |
 | 13 | Late universe (S8, growth, drift, GW) | S8 and birefringence knobs | Fisher degeneracy with DE; merge if degenerate | Eigenvector overlap reported |
 | 14 | Rare processes (proton, EDM, n–n̄) | none | Forecast bands + kill criteria | Preregistered kill values |
 
@@ -87,6 +87,76 @@ Get the real physics: a theory where the host geometry plus a few chord numbers 
 | Interface | The 10:00 click-through page reads SYSTEM_MAP.json | Opens, shows the tree and its edges |
 | Balancing (Danny's three directions) | **Top-down:** centre-out filtration (C273) + Schur centre. **Bottom-up:** data → residuals → the knobs that hold them (J columns). **Side to side:** J eigenvectors (sectors sharing directions). **Compress/expand:** the pinch + LM loop to a fixed point | The fixed point is reached, with every direction's change logged |
 | Reporting | Every step appends to CLOUD_DERIVATION_LOG; the auto tracks refresh the UFE_DERIVATION write-ups; MODEL_CARD is updated when a gap's status changes; the gap list (gaptable) is linked to these sections | The log entry exists for each C-number |
+
+## 4a. Field gap register (from the engine's own gap table, GAPS_quiver_onehost_lbu.md, 08:20 CT)
+Every open goalpost, every knob-held wall, every assumption and target, and every observable the field does not test yet. Each one maps to a section in 4 and has a check.
+
+### Open goalposts (29)
+| G | What | Lights | Section | Action / check |
+|---|---|---|---|---|
+| G01 | 3 families, no exotics | U30 PS_to_SM_library | 0 | Geometry engine: chiral index on the host quiver; check = 3 families, 0 exotics |
+| G02 | PS → SM breaking curve | U27 PS_vectorlike | 3 | A PS-free dP3 route (one-host) makes it moot; mark not-applicable for dP3 candidates; check = applies-table |
+| G04 | gauge couplings / g_s | U27 v6_fS, U31 PS_coupling_match | 2–3 | Winding running (C264) + τ_Y derivation; check = sin²θ_W and α_MZ IN without knobs |
+| G05 | volume balance | U35 volume_balance | 1 | Fisher Schur centre on Vol; check = the light IN at the island |
+| G06 | inflation n_s, r (fibre branch) | U37 fibre_ns, fibre_r | 4 | Superseded by the loop inflaton on lbu; keep the fibre lens as a reference only |
+| G08 | radiative EWSB at the weak scale | U38 radiative_EWSB | 10 | Derive the soft-term sign (G44) from sequestering; check = the light IN with knob_EWSB frozen |
+| G09 | neutrino masses | U34 neutrino_mass, U40 nu_inverse | 9 | μ = m32/√V tie; check = M_N3 inside its window |
+| G10 | θ12 | U4 theta12 | 8–9 | Fermion model or knob; check = the pull |
+| G11 | DM identity + abundance | U33, U34, U31 | 11 | Mirror dark baryons: abundance from the asymmetry ratio; check = Ω_DM/Ω_b IN |
+| G12 / G24 | matter asymmetry η_B | U36, U41 | 7 | AD at 1207.2771 normalisation + the O(1) nuisance; check = unsettled vs IN reported honestly |
+| G13 / G26 | explicit flux W0 in 10–100 at g_s 0.12 | U36 W0_explicit | 1 | Geometry engine: a flux vacuum search on the host (or accept as input); check = an explicit W0 inside the island 8–12 |
+| G14 | thread static after inflation | U37 fibre_visible | 12 | Thread dynamics; check = the light |
+| G15 | birefringence | U36 birefringence (knob_beta) | 12–13 | Rolling axion; tie β to the thread (c ≈ 18); check = the knob replaced |
+| G16 / G30 | dark energy evolution, DE from the geometry | U18, U50, U62 | 12 | SN-sample robustness + the DE–DM coupling test; check = U18/U62 pulls |
+| G19 | PS leptoquarks K_L → μe | U32 KL_mue | 14 | Bound only; forecast band |
+| G20 | monopoles, strings, proton, EP, clocks | U28, U36, U23, U40 | 14 | Bounds; forecast bands + kill criteria |
+| G21 / G32 / G48 / G49 | flavour hierarchy; the dP3 superpotential → Yukawas; quartic source; leptons | U42 | 8 | Geometry engine: Yukawa textures from the 18-field superpotential at the island; check = derived q and ε inside their solid windows |
+| G22 | lensing S8 vs DES | U48 lensing_S8_DES (knob_S8) | 13 | Dark-wall suppression; Fisher degeneracy with DE; check = the pull |
+| G23 / G58 | lithium-7 | U44 Li7 (knob_Li7) | 6 | Declared nuisance (the universal Li problem) |
+| G25 | PS field Hubble mass c_H > 0 | U29 breaking_during_inflation | 4 | Assumption dial c_H → derive from the Kähler potential; check = the light |
+| G27 | dark wall from geometry | U48 extra_radiation (knob_branch) | 11 | Second dP point geometry; check = knob_branch replaced |
+| G33 | unification without PS (τ_Y) | U31, U28, U53, U56 | 3 | τ_Y from the D7 cycle; check = inside [80.8, 85.4] |
+| G44 | soft-term sign for radiative EWSB | U38 | 10 | See G08 |
+| G45 | vacuum energy Ω_Λ | U44 dark_energy_Omega_Lambda (knob_OmegaL) | 12 | The cosmological-constant problem: declared input (not derivable here); the LVS uplift is recorded as the mechanism, with the de Sitter conjecture noted as a theory risk |
+| G57 | neutron lifetime beam vs bottle | U43 (knob_n_dark) | 11 | Dark-neutron branch; check = both lifetimes |
+| G61 | hidden-sector scale | U22 hidden_EFT (knob_hid) | 11 | Gaugino condensate scale from the hidden D7 stack: Λ = M_P (W0/V²)^{1/3}; check = knob_hid → 1 |
+| G63 | Giudice–Masiero Z | U60, U48 | 5 | Derive Z from the Kähler potential; natural prior |
+| — | sound-ruler drift; dark radiation ↔ ruler ↔ drift ↔ H0 (unclassified) | U58 drift, U59 coupled (knob_w0, knob_wa) | 12–13 | Tie to the DE thread and the axion-DR Z (one physics, not two dials); give U59 a gap kind; check = both lights IN without separate knobs |
+| G64 | magnetogenesis at a flip | U61 IGMF (knob_B) | 13 | Mechanism or declared input; check = IGMF bound |
+| G65 | cores (dark plasma) | U57 | 11 | Mirror-tied dark couplings + dark photon mass (knob_mgD) |
+
+### Assumption dials (5) → theory nuisances, each preregistered with a range and a source
+beta_calibrated, cS, c_H, c_tree, rho_w.
+
+### Targets (3) → stay as targets
+- **KL_bound.**
+- **N_star:** now derived on lbu.
+- **vol_balance_max.**
+
+### Registry flagged "older than 2025-06" (3)
+- **A_s (Planck 2018):** still the current Planck value. Re-check against ACT DR6 + Planck PR4 and refresh the date.
+- **fibre_ns_benchmark, fibre_Ne_benchmark:** literature constants, not data. Tag them as constants so the freshness tooth skips them.
+
+### Observables the field does not test yet (coverage audit, 08:22 CT) → new units, one prereg (C279), data with sources
+
+| # | Observable | Why it matters here | Unit to add | Data to source |
+|---|---|---|---|---|
+| O1 | Electroweak precision: M_W, S, T | heavy PS / SUSY states, the quiver Higgs sector | U66 EW precision | PDG 2025 M_W (with the CDF tension noted), S/T fit |
+| O2 | FCNC: B_s → μμ, b → sγ, ε_K | flavour knobs + sequestered soft terms | U67 FCNC | LHCb/CMS B_s→μμ BR, HFLAV b→sγ, ε_K (PDG) |
+| O3 | DM direct detection | mirror dark baryons via the Higgs/photon portals | U68 direct detection | LZ 2024/2025 spin-independent limit vs mass |
+| O4 | DM indirect detection | dark-atom annihilation/decay, dark photon | U69 indirect | Fermi-LAT dSph limits; CMB energy injection (Planck p_ann) |
+| O5 | Stellar cooling / SN1987A | the closed-string QCD axion (f_a ~ M_s), dark photons | U70 stellar | SN1987A f_a bound, red-giant/HB g_aγ, dark-photon cooling |
+| O6 | Reionization optical depth τ | late-time energy injection | U71 τ | Planck 2018 τ = 0.054 ± 0.007 (+ newer) |
+| O7 | Lyman-α forest | small-scale suppression by the dark wall (DAO), S8 | U72 Lyα | the Lyα bound on a suppression scale (WDM-equivalent mass) |
+| O8 | Black-hole superradiance | QCD axion with f_a ~ 1e15 GeV (m_a ~ 6e-9 eV), thread axion | U73 superradiance | the excluded f_a / m_a ranges from stellar and supermassive BH spins |
+| O9 | Direct neutrino mass (KATRIN m_β) | the inverse-seesaw spectrum (U40) | U74 m_β | KATRIN latest bound (2024/2025) |
+| O10 | Higgs couplings (LHC κ fits) | high-scale SUSY + quiver Higgs: should be SM-like; test, not assume | U75 Higgs couplings | ATLAS/CMS combined κ values |
+
+**Check for every new unit:**
+- a prereg (C279) locked before scoring;
+- a control (published benchmark reproduced);
+- registry entries with source and date;
+- teeth T2 and T3 pass.
 
 ## 4b. Standing checks (run on every pass, by the auto tracks and before every commit)
 - **controls.py.** Every positive control must PASS (29 now, 33 after step 3).
@@ -119,10 +189,13 @@ Get the real physics: a theory where the host geometry plus a few chord numbers 
 14. **Kill criteria** for every forecast.
 
 ## 6. Build order (each step has its exit check)
-0. **SYSTEM_MAP.json schema; Fisher-threshold prereg; kill-criteria template; verify and commit C278.**
-   - Exit: the schema is committed; the prereg is hashed; metronome and dupes run clean; C278 is committed with that evidence.
+0. **SYSTEM_MAP.json schema; Fisher-threshold prereg; kill-criteria template; verify and commit C278; registry date fixes (A_s re-check; fibre benchmarks tagged as constants).**
+   - Exit: the schema is committed; the prereg is hashed; metronome and dupes run clean; C278 is committed with that evidence; the freshness list is empty.
 1. **Geometry engine, plus the physics batch in parallel** (barrier depth, A_s, DE–DM coupling; one prereg; agent + main under the lock).
-   - Exit: exact h21±; O3 count agreeing two ways; batch results scored against its prereg.
+   - Geometry jobs from the register: h21± and the O3 count (G-none); the chiral index / 3 families (G01); a flux-vacuum W0 (G13/G26); Yukawa textures from the 18-field superpotential (G21/G32/G48/G49); τ_Y from the D7 cycle (G33); dark-wall geometry at the second dP point (G27); the hidden-condensate scale (G61).
+   - Exit: exact h21±; O3 count agreeing two ways; each geometry number compared to its pinched window; batch results scored against its prereg.
+1b. **Coverage units O1–O10** (EW precision, FCNC, direct detection, indirect detection, stellar cooling, τ_reion, Lyman-α, BH superradiance, KATRIN m_β, Higgs couplings): prereg C279 first; data sourced with dates; a published-benchmark control each.
+   - Exit: 10 units on the board; controls PASS; T2/T3 PASS; results scored against C279.
    - Risk: the host polytope may be missing. Fallback: Kreuzer–Skarke via pip or GitHub; report if unavailable.
 2. **Margin rewriter + light kinds + residuals by registry key + coverage audit.**
    - Exit: the sign control passes on all candidates; the coverage list is written.
