@@ -1,6 +1,6 @@
 """C349 (PREREG_C349_INFLATON_CYCLE): del Pezzo divisors on a weighted-projective CY host - the candidates for the blow-up inflaton.
-For every prime toric divisor: D^3, c2.D, chi(O_D) = (D^3 + c2.D)/12; dP_n if chi = 1 and D^3 = 9 - n in 1..9. Diagonal test: D^2.D_j for j != D.
-Every triangulation phase (up to ntri). Teeth: P(1,1,1,6,9)[18] has its dP8 (D^3 = 1, c2.D = 11)."""
+For every prime toric divisor: D^3, c2.D, chi(O_D) = (2 D^3 + c2.D)/12; dP_n if chi = 1 and D^3 = 9 - n in 1..9. Diagonal test: D^2.D_j for j != D.
+Every triangulation phase (up to ntri). Teeth: P(1,1,1,6,9)[18] has its P^2 = dP0 (D^3 = 9, c2.D = -6)."""
 import json, os, math, itertools
 import numpy as np
 
@@ -20,14 +20,14 @@ def scan(w, d, ntri=10, seed=349):
         for i in pr:
             D3 = K.get((i, i, i), 0); c2D = int(round(float(c2[i]))) if i < len(c2) else None
             if c2D is None: continue
-            chi = (D3 + c2D)/12; dp = (chi == 1 and 1 <= D3 <= 9)
+            chi = (2*D3 + c2D)/12; dp = (chi == 1 and 1 <= D3 <= 9)   # Riemann-Roch on a CY: chi(O_D) = D^3/6 + c2.D/12 (DEVIATION D1)
             mix = {j: K.get(tuple(sorted((i, i, j))), 0) for j in pr if j != i}
             rows.append(dict(div=i, point=pts[i], D3=D3, c2D=c2D, chi_O=chi, dP=(9 - D3) if dp else None, D2Dj_nonzero=sum(1 for v in mix.values() if v)))
         phases.append(dict(chi=int(X.chi()), h11=int(PN.h11(lattice='N')), divisors=rows, dP=[r for r in rows if r['dP'] is not None]))
     return phases
 
 def teeth():
-    ph = scan((1, 1, 1, 6, 9), 18, ntri=1); ok = any(r['dP'] == 8 and r['c2D'] == 11 for r in ph[0]['dP'])
+    ph = scan((1, 1, 1, 6, 9), 18, ntri=1); ok = any(r['dP'] == 0 and r['D3'] == 9 and r['c2D'] == -6 for r in ph[0]['dP'])   # its P^2 = dP0 (DEVIATION D1)
     return ok, dict(dP_found=[(r['div'], r['dP'], r['D3'], r['c2D']) for r in ph[0]['dP']])
 
 if __name__ == '__main__':

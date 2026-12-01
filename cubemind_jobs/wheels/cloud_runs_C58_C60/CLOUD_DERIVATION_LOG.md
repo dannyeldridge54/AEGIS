@@ -3599,3 +3599,8 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 ## C348 — string census: every board value, root, inverse, product and ratio, tried as the string behind every knob (Danny 17:23–17:24)
 - **Built:** sieve/census.py, vectorised over all pairs (≈ 500 values → 500k candidate strings per knob, 9 s for all 21 knobs). Circular strings excluded (any value the knob itself moves, and dials carrying the knob). Chance control: the same census on board values scrambled by ×[1/10, 10]. The simplest in-window candidates are put on the board in the knob's place and kept only if every light stays IN. Teeth T29 (planted product found; chance count = list count). Runs on its own as a job.
 - **Result:** hits sit at the chance rate for every knob (enrichment 0.56–2.3; the top ratios, Ω_Λ ×2.3 and q_up ×2.2, come from board values clustering near order one, not from a single string). Every knob has hundreds to tens of thousands of in-window strings that pass the board — so a number of the right size proves nothing here. No knob is closed by the census; its lists are candidates that each need a physical reason.
+
+## C349 — del Pezzo cycles on the host: the inflaton's dP3 exists (Danny 17:26: run it toward the derivations)
+- Locked PREREG_C349 + deviation D1 (Riemann-Roch χ(O_D) = (2D³ + c2·D)/12; test case P11169's P² — the teeth caught the wrong lock statement).
+- Host, all 3 phases: dP3 ×4, dP1 ×3, dP7 ×1 toric divisors. The C344 dP3 postulate now has a geometric source; any host dP keeps the LVS barrier IN (q 0.52–0.73).
+- Still postulated: which dP3, a_φ = 2π, the diagonal basis. T30 added. Record unchanged (134/136).
