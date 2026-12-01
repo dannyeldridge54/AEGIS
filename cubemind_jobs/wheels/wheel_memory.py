@@ -256,8 +256,14 @@ WheelMemory.__init__ = _init_v6
 def vocab_id(self, token):
     r = self.c.execute('SELECT id FROM vocab WHERE token=?', (token,)).fetchone()
     if r: return r[0]
-    nid = self.c.execute('SELECT COALESCE(MAX(id), -1) + 1 FROM vocab').fetchone()[0]
-    self.c.execute('INSERT INTO vocab VALUES (?,?,0)', (token, nid)); return nid
+    import sqlite3 as _sq
+    for _ in range(50):   # C181: two processes can read the same MAX(id); insert in one statement and retry on a clash
+        try:
+            self.c.execute('INSERT OR IGNORE INTO vocab SELECT ?, COALESCE(MAX(id), -1) + 1, 0 FROM vocab', (token,))
+            r = self.c.execute('SELECT id FROM vocab WHERE token=?', (token,)).fetchone()
+            if r: return r[0]
+        except _sq.IntegrityError: continue
+    raise RuntimeError('vocab id: could not insert ' + token)
 WheelMemory.vocab_id = vocab_id
 
 _record_v5 = WheelMemory.record
