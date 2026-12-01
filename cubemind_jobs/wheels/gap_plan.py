@@ -17,7 +17,7 @@ WORK = {   # what this pass (2026-12-01, plan 16) did per gap; every line cites 
  'G58': 'lithium-7: declared nuisance', 'G30': 'the thread computed on its own lands at w0 ~ -0.55, wa ~ -1.26 (C131); data want -0.79/-0.79: calculated, not yet matched (knobs hold)',
  'G62': 'see G30', 'G22': 'S8 knob: needs a dark-acoustic transfer function (CLASS/CAMB with dark atoms) - not in CAMB', 'G41': 'PMNS knobs: see G21/C298',
  'G13': 'W0 explicit flux solve on the host: needs the flux vacuum search on a723 (tool)', 'G26': 'see G13', 'G31': 'tau_Y knob: loop stabilisation of the spare Kahler moduli (open)',
- 'G33': 'see G31', 'G27': 'dark wall from one number r (C151); the remaining dilations are fit-held (dark_mismatch, mgD)', 'G39': 'dark-wall small scales IN; held by dark_mismatch and mgD',
+ 'G33': 'see G31', 'G27': 'dark wall from one number r (C151); C305: a closed symmetric loop (action + regularised all-mode sum + Z3) returns r = 1, so the seed is external; C306: seed = 3/Vol keeps every light (post-hoc rail dark_seed_3vol; record switch waits on the C296 posterior); mgD still fit-held', 'G39': 'dark-wall small scales IN; held by dark_mismatch (C306 rail pending) and mgD',
  'G54': 'moduli lights IN; held by zD and zGM', 'G57': 'C301: knob retired - the model forbids a dark branch (C176); bottle and J-PARC beam IN, NIST proton-counting beam EDGE (-2.6 sigma)', 'G61': 'hidden condensate: hid knob (container)', 'G28': 'all registry lenses on the board',
 }
 def build():

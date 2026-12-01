@@ -3211,3 +3211,12 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
 - **Mirror pairs:** 1, dark decoupling × proton (p = 0.36).
 - **Golden/silver/whole-number unfolding ratios:** 1 of 10, reheating → string scale at 1.630 ≈ φ (p = 0.56).
 - **Overall:** chance level on both parts.
+
+## C305 — closed loop: (∞) + 0-1-2→3 action + Z₃ vortex = the masses (PREREG C305; 2026-12-01): MISS
+- The tree |∂W|² term, plus the regularised CW sum over all modes with self-consistent logs, plus Z₃-neutral terms, is iterated to a fixed point.
+- There is one unique fixed point, v_D = v (r = 1), which puts the dark proton at the proton mass instead of 5276 GeV.
+- **Diagnosis:** every symmetric piece returns the symmetric point. The wall asymmetry (r = 5.8e5) needs one external seed, dark_mismatch.
+
+## C306 — dark seed = 3/Vol (PREREG C306, post-hoc; 2026-12-01): ADOPT on board survival
+- With Δ = 3/Vol (−4% from the fit) the score stays 16 and no light flips.
+- Wired as the rail `dark_seed_3vol`. The record switch waits for the C296 posterior on dark_mismatch.

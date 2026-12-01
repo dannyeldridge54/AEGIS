@@ -1,4 +1,4 @@
-# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 12:20 from SYSTEM_MAP)
+# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 12:38 from SYSTEM_MAP)
 
 Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - done: closed in writing;
@@ -6,7 +6,7 @@ Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - held by knobs: IN only through a fitted knob;
 - open: no scored light, or a light not IN.
 
-Counts: {'done': 12, 'done (board)': 22, 'held by knobs': 23, 'open': 5}
+Counts: {'done': 12, 'done (board)': 22, 'held by knobs': 22, 'open': 6}
 
 | Gap | What | Status | Lights (lead) | Held by | Work this pass / what is needed |
 |---|---|---|---|---|---|
@@ -14,6 +14,7 @@ Counts: {'done': 12, 'done (board)': 22, 'held by knobs': 23, 'open': 5}
 | G37 | real error bars | open | - | - | C296: emcee over the lead's free dials (see result) |
 | G47 | the equation write-up | open | - | - | the presentable write-up (Docs artifact), generated from the sieve outputs |
 | G52 | K-theory / global charge consistency | open | - | - | needs the explicit brane charges on the host (K-theory probe test): tool not in the engine |
+| G57 | neutron dark decay | open | neutron_lifetime_beam=EDGE, neutron_lifetime_bottle=IN | - | C301: knob retired - the model forbids a dark branch (C176); bottle and J-PARC beam IN, NIST proton-counting beam EDGE (-2.6 sigma) |
 | G60 | isolated O3 points | open | O3_poles=EDGE | - | wall: Lefschetz gives chi(Fix) = 72, so N_O3 = 72 - chi(O7 resolved); one O7 and one O3 candidate (Z12 vertex) pre-resolution; the resolved O7 Euler number needs a toric resolution tool |
 | G09 | neutrino masses | held by knobs | nu_inverse=IN, nu_osc_scale=IN | MN2, MN3 | D7 folds: E3 charge-forbidden. Quiver: PS-VEV Majorana gives m_nu ~ 5 keV (OUT); inverse seesaw with 77-sector singlets available (EDGE) - quantify |
 | G10 | neutrino mixing theta12 | held by knobs | PMNS=IN | eps_up, pmns12, q_up | derive mixing from the fold (replace the imposed TM1 ring) |
@@ -28,13 +29,12 @@ Counts: {'done': 12, 'done (board)': 22, 'held by knobs': 23, 'open': 5}
 | G31 | hypercharge massless at the dP3 point | held by knobs | hypercharge_D7=IN, hypercharge=IN | tauY | tau_Y knob: loop stabilisation of the spare Kahler moduli (open) |
 | G32 | dP3 18-field superpotential -> Yukawas | held by knobs | up_masses=IN, down_masses=IN, lepton_masses=IN, CKM=IN | eps_up, pmns12, q_up | see G21; the cubic dP3 superpotential leaves (0, M, M): the hierarchy needs the quartic loops (G48) - not computable without the dP3 operator coefficients |
 | G33 | unification without PS | held by knobs | a2_a3_meet=IN, sin2w=IN | tauY | see G31 |
-| G39 | dark-wall small-scale structure | held by knobs | lyman_alpha=IN, cores=IN, cluster=IN | dark_mismatch, mgD | dark-wall small scales IN; held by dark_mismatch and mgD |
+| G39 | dark-wall small-scale structure | held by knobs | lyman_alpha=IN, cores=IN, cluster=IN | dark_mismatch, mgD | dark-wall small scales IN; held by dark_mismatch (C306 rail pending) and mgD |
 | G41 | neutrino oscillation full fit | held by knobs | PMNS=IN, nu_split=IN, nu_CP=IN, katrin=IN, sum_mnu=IN | eps_up, pmns12, q_up | PMNS knobs: see G21/C298 |
 | G45 | the size of dark energy itself | held by knobs | dark_energy_Omega_Lambda=IN | OmegaL | the cosmological constant: no derivation exists anywhere; declared input |
 | G48 | quartic superpotential at the dP3 point (hierarchy source) | held by knobs | up_masses=IN, down_masses=IN | eps_up, pmns12, q_up | C290: the quark hierarchy is not a Vol power (MISS); the quartic coefficients Phi/Lambda remain the missing geometry input |
 | G49 | leptons at the dP3 point | held by knobs | lepton_masses=IN, PMNS=IN | eps_up, pmns12, q_up | C295: charged-lepton masses on the Z3 circulant (postulate); C298: the same Z3 cannot fix theta12 (TM2 3.1 sigma) |
 | G54 | moduli stabilisation of the blow-up and dilaton with both walls | held by knobs | moduli_BBN=IN, moduli_last=IN, small_cycle_control=IN, moduli_volume_modulus_decays_before_BBN=IN | zD, zGM | moduli lights IN; held by zD and zGM |
-| G57 | neutron dark decay | held by knobs | neutron_lifetime_beam=IN, neutron_lifetime_bottle=IN | n_dark | C301: knob retired - the model forbids a dark branch (C176); bottle and J-PARC beam IN, NIST proton-counting beam EDGE (-2.6 sigma) |
 | G58 | lithium-7 destruction | held by knobs | BBN_elements_Li7H=IN | Li7 | lithium-7: declared nuisance |
 | G61 | hidden condensate scale | held by knobs | hidden_cosmo=IN, hidden_EFT=IN | hid | hidden condensate: hid knob (container) |
 | G62 | dark energy (w0, wa) | held by knobs | desi_dark_energy=IN, drift=IN | w0, zGM | see G30 |
@@ -50,7 +50,7 @@ Counts: {'done': 12, 'done (board)': 22, 'held by knobs': 23, 'open': 5}
 | G18 | running of n_s | done (board) | running=IN | - | ACT/SO running |
 | G20 | monopoles, strings, proton, EP, clocks | done (board) | EP=IN, alpha_drift=IN | - | quiver: PS broken during inflation needs H_inf <= M_PS/3 -> r <= 1.0e-4 (prediction); fold 45 done |
 | G24 | matter asymmetry eta_B (both walls) | done (board) | matter_asymmetry=IN | - | one mechanism that makes visible and dark asymmetries together (kappa = 5.36 from gravity); wire eta_B registry |
-| G27 | dark wall from geometry | done (board) | self_interaction=IN | - | dark wall from one number r (C151); the remaining dilations are fit-held (dark_mismatch, mgD) |
+| G27 | dark wall from geometry | done (board) | self_interaction=IN | - | dark wall from one number r (C151); C305: a closed symmetric loop (action + regularised all-mode sum + Z3) returns r = 1, so the seed is external; C306: seed = 3/Vol keeps every light (post-hoc rail dark_seed_3vol; record switch waits on the C296 posterior); mgD still fit-held |
 | G35 | full CMB power spectra (TT/TE/EE) + CMB lensing | done (board) | cmb_spectra=IN | - | C294: fast cached check dchi2 3.19 (IN, U76); locked slow run 8.57 (EDGE) had a stuck optimiser; corrected rerun (D3) decides |
 | G38 | dark-wall direct detection | done (board) | direct_detection=IN | - | heavy dark proton (~3e8 GeV) with millicharge eps: XENONnT/LZ/PandaX limits and their reach |
 | G40 | GW backgrounds as notes | done (board) | nHz_GW=IN | - | NANOGrav/PTA spectrum, LIGO-Virgo O4 stochastic limit, LISA band forecast: one note per breaking point |
