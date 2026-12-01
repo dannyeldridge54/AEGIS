@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "t": "2026-12-01 08:39",
+ "t": "2026-12-01 08:43",
  "layers": {
   "R1 at the Big Bang (strings, inflation, unification)": {
    "visible": [
@@ -3258,32 +3258,6 @@
      },
      "centre": 3.977294921875
     },
-    "knob_cpAD": {
-     "window": [
-      0.001,
-      1.0
-     ],
-     "exhale_reach": [
-      0.001,
-      1.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 0.03162277660168379
-    },
     "knob_OmegaL": {
      "window": [
       0.6721999999999999,
@@ -3657,6 +3631,33 @@
       "hi": []
      },
      "centre": 1.571202091394648e-08
+    },
+    "knob_cpAD": {
+     "window": [
+      0.001,
+      1.0
+     ],
+     "exhale_reach": [
+      0.001,
+      1.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 0.03162277660168379,
+     "quiet": true
     }
    },
    "beats": [
@@ -7646,32 +7647,6 @@
     },
     "centre": 3.977294921875
    },
-   "knob_cpAD": {
-    "window": [
-     0.001,
-     1.0
-    ],
-    "exhale_reach": [
-     0.001,
-     1.0
-    ],
-    "solid": true,
-    "islands": null,
-    "region": null,
-    "walls": {
-     "lo": [
-      "box edge"
-     ],
-     "hi": [
-      "box edge"
-     ]
-    },
-    "levels": {
-     "lo": [],
-     "hi": []
-    },
-    "centre": 0.03162277660168379
-   },
    "knob_OmegaL": {
     "window": [
      0.6721999999999999,
@@ -8045,6 +8020,32 @@
      "hi": []
     },
     "centre": 1.571202091394648e-08
+   },
+   "knob_cpAD": {
+    "window": [
+     0.001,
+     1.0
+    ],
+    "exhale_reach": [
+     0.001,
+     1.0
+    ],
+    "solid": true,
+    "islands": null,
+    "region": null,
+    "walls": {
+     "lo": [
+      "box edge"
+     ],
+     "hi": [
+      "box edge"
+     ]
+    },
+    "levels": {
+     "lo": [],
+     "hi": []
+    },
+    "centre": 0.03162277660168379
    },
    "knob_branch": {
     "window": [
@@ -8838,5 +8839,5 @@
    "centre": 274655.5839235264
   }
  },
- "seconds": 6.0211827754974365
+ "seconds": 6.073852062225342
 }

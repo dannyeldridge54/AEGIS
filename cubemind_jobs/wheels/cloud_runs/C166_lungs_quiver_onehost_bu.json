@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 08:39",
+ "t": "2026-12-01 08:43",
  "layers": {
   "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)": {
    "visible": [
@@ -551,58 +551,6 @@
       ]
      },
      "centre": 0.5764896869701562
-    },
-    "knob_eps_lepton": {
-     "window": [
-      0.0001,
-      1.0
-     ],
-     "exhale_reach": [
-      0.0001,
-      1.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 0.01
-    },
-    "knob_q_lepton": {
-     "window": [
-      0.1,
-      3.0
-     ],
-     "exhale_reach": [
-      0.1,
-      3.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 0.5477225575051662
     },
     "knob_btau": {
      "window": [
@@ -2042,19 +1990,73 @@
       ]
      },
      "centre": 0.12078277491265929
+    },
+    "knob_eps_lepton": {
+     "window": [
+      0.0001,
+      1.0
+     ],
+     "exhale_reach": [
+      0.0001,
+      1.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 0.01,
+     "quiet": true
+    },
+    "knob_q_lepton": {
+     "window": [
+      0.1,
+      3.0
+     ],
+     "exhale_reach": [
+      0.1,
+      3.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 0.5477225575051662,
+     "quiet": true
     }
    },
    "beats": [
     {
      "beat": 1,
      "phase": "inhale",
-     "score": 200,
+     "score": 188,
      "open_walls": 28
     },
     {
      "beat": 2,
      "phase": "inhale",
-     "score": 200,
+     "score": 188,
      "open_walls": 0
     }
    ]
@@ -3542,32 +3544,6 @@
      },
      "centre": -0.7916666666666667
     },
-    "knob_beta": {
-     "window": [
-      0.01,
-      1.0
-     ],
-     "exhale_reach": [
-      0.01,
-      1.0
-     ],
-     "solid": true,
-     "islands": null,
-     "region": null,
-     "walls": {
-      "lo": [
-       "box edge"
-      ],
-      "hi": [
-       "box edge"
-      ]
-     },
-     "levels": {
-      "lo": [],
-      "hi": []
-     },
-     "centre": 0.1
-    },
     "knob_hid": {
      "window": [
       0.001,
@@ -3717,19 +3693,46 @@
       ]
      },
      "centre": 8.407983619561982e-13
+    },
+    "knob_beta": {
+     "window": [
+      0.01,
+      1.0
+     ],
+     "exhale_reach": [
+      0.01,
+      1.0
+     ],
+     "solid": true,
+     "islands": null,
+     "region": null,
+     "walls": {
+      "lo": [
+       "box edge"
+      ],
+      "hi": [
+       "box edge"
+      ]
+     },
+     "levels": {
+      "lo": [],
+      "hi": []
+     },
+     "centre": 0.1,
+     "quiet": true
     }
    },
    "beats": [
     {
      "beat": 1,
      "phase": "inhale",
-     "score": 200,
+     "score": 188,
      "open_walls": 5
     },
     {
      "beat": 2,
      "phase": "inhale",
-     "score": 200,
+     "score": 188,
      "open_walls": 0
     }
    ]
@@ -7509,5 +7512,5 @@
    "centre": 274538.72158758226
   }
  },
- "seconds": 6.192921161651611
+ "seconds": 6.703494071960449
 }
