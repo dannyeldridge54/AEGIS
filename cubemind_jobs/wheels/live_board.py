@@ -252,7 +252,10 @@ def u12h(m32, Vol, seq_power, NY_u, NY_d, yt_hi):
     if not (0 <= c2 < 1): return dict(tanb_Higgs=float('nan'), mu_needed=float('nan'), light_higgs_tanb=L['OUT'])
     c = math.sqrt(c2); tbH = math.sqrt((1 + c)/(1 - c))
     f = lambda lr: u12t(m32, Vol, seq_power, NY_u, NY_d, 10**lr, yt_hi)['tanb'] - tbH
-    xs = [i/100 for i in range(-100, 101)]; vs = [f(x) for x in xs]
+    xs = [i/100 for i in range(-100, 101)]   # C241 speed: the 201-point scan of u12t's tan(beta), vectorised (same formula)
+    _MX = 2.435e18/math.sqrt(Vol); _Lg = math.log(_MX/MS); _c = 5/(12*math.sqrt(2)); _hu, _hd = MS**2*(1 - _c*abs(NY_u)), MS**2*(1 - _c*abs(NY_d)); _hu -= 3*yt_hi**2/(8*math.pi**2)*(_hu + 2*MS**2)*_Lg
+    _mu = (10.0**np.array(xs))*MS; _a, _b = _hd + _mu*_mu, _hu + _mu*_mu; _ok = (_a > 0) & (_b > 0)
+    vs = list(np.where(_ok, np.sqrt(np.where(_ok, _a/np.where(_b == 0, 1, _b), 1.0)), np.nan) - tbH)
     for i in range(200):
         if vs[i] == vs[i] and vs[i+1] == vs[i+1] and vs[i]*vs[i+1] < 0:
             return dict(tanb_Higgs=tbH, mu_needed=10**brentq(f, xs[i], xs[i+1]), light_higgs_tanb=L['IN'])

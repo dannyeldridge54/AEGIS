@@ -2835,3 +2835,28 @@ One dial's breath: 4.3 → 3.5 s.
 regress: the only changes are U65's three numbers (the grid) and U64 lam_max_contact (2e-16). Controls 27/27. Teeth PASS on all three.
 
 What remains in a breath is mostly per-spin engine overhead (wheel_memory.run, about 12k unit calls per dial). The next lever is structural: fewer spins per breath, or sharing spins across dials.
+
+## C241 — U12h scan vectorised; Composer re-run on the one-host and the blow-up variant
+
+- **U12h** scanned u12t's tan β at 201 points per spin, about 50k calls per four dial breaths. The scan now uses the same formula in numpy. regress shows every number identical on all three candidates.
+- Breath profile across 4 dials: U57's dark-recombination solve is now ~35% of spin time. A log-x variable was tested: ×1.3 at 4e-6 error. Not adopted yet.
+
+**Composer run (stable code, C234–C240).**
+
+| | not IN | metronome | seconds (breathe / containers / lungs / fit-all / metronome / teeth) |
+|---|---|---|---|
+| quiver_onehost | **7** | settled (0 moved) | 171 / 2 / 16 / 3 / 5 / 3 = **200 s** |
+| quiver_onehost_bu | **11** (was 14 at C226) | settled (0 moved) | 131 / 4 / 27 / 6 / 6 / 3 = **176 s** |
+
+What took the blow-up variant from 14 to 11:
+- C231: U9w now reads the field's own window.
+- C234: real reheating, so U60 moduli_last is IN.
+- The fit closed U36 W0_explicit.
+
+Still not IN on _bu:
+- BBN (Yp, D/H), N_eff (OUT);
+- matter_asymmetry (OUT);
+- cores_ions (OUT);
+- U39 barrier and r (EDGE), U4 n_s (EDGE, −3σ), a2_a3_meet (EDGE), O3_poles (EDGE), axion dark energy (EDGE).
+
+So the one-host still balances best: 7, against 11 for the blow-up variant and 12 for the mirror. Both one-host candidates now settle in the metronome.

@@ -1,0 +1,36 @@
+{
+ "candidate": "quiver_onehost_bu",
+ "started": "2026-12-01 05:10",
+ "seconds": {
+  "breathe": 130.5,
+  "containers": 3.5,
+  "lungs": 26.8,
+  "fitall": 5.7,
+  "metronome": 6.4,
+  "teeth": 3.3
+ },
+ "ok": {
+  "breathe": true,
+  "containers": true,
+  "lungs": true,
+  "fitall": true,
+  "metronome": true,
+  "teeth": true
+ },
+ "not_in": {
+  "U19:DH19": "OUT",
+  "U19:Yp19": "OUT",
+  "U24:Neff": "OUT",
+  "U36:O3_poles": "EDGE",
+  "U36:matter_asymmetry": "OUT",
+  "U39:lvs_barrier": "EDGE",
+  "U39:r_prediction": "EDGE",
+  "U4:n_s": "EDGE",
+  "U53:a2_a3_meet": "EDGE",
+  "U57:cores_ions": "OUT",
+  "U63:scalar_axion": "EDGE"
+ },
+ "metronome": "swing 1 in (outer->inner): moved 0 amplitude 0.0000  (6s) []",
+ "settled": true,
+ "finished": "2026-12-01 05:13"
+}

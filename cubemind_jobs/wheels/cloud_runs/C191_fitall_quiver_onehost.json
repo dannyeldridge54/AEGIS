@@ -3,7 +3,7 @@
  "history": [
   {
    "step": "rest",
-   "score": 424,
+   "score": 404,
    "not_in": [
     "U22:hidden_EFT",
     "U36:O3_poles",
@@ -39,14 +39,12 @@
     "U60:moduli_split",
     "U61:IGMF",
     "U62:desi_dark_energy",
-    "U63:scalar_axion",
-    "U65:blowup_cobe",
-    "U65:blowup_ns"
+    "U63:scalar_axion"
    ]
   },
   {
    "step": "all centres",
-   "score": 96,
+   "score": 76,
    "not_in": [
     "U36:matter_asymmetry",
     "U39:lvs_barrier",
@@ -54,9 +52,7 @@
     "U42:nu_CP",
     "U57:cores",
     "U57:cores_ions",
-    "U63:scalar_axion",
-    "U65:blowup_cobe",
-    "U65:blowup_ns"
+    "U63:scalar_axion"
    ]
   },
   {
@@ -72,7 +68,7 @@
     "knob_w0",
     "knob_wa"
    ],
-   "score": 96,
+   "score": 76,
    "not_in": [
     "U36:matter_asymmetry",
     "U39:lvs_barrier",
@@ -80,9 +76,7 @@
     "U42:nu_CP",
     "U57:cores",
     "U57:cores_ions",
-    "U63:scalar_axion",
-    "U65:blowup_cobe",
-    "U65:blowup_ns"
+    "U63:scalar_axion"
    ],
    "closed": []
   }
@@ -94,9 +88,7 @@
   "U42:nu_CP": "EDGE",
   "U57:cores": "OUT",
   "U57:cores_ions": "OUT",
-  "U63:scalar_axion": "EDGE",
-  "U65:blowup_cobe": "OUT",
-  "U65:blowup_ns": "EDGE"
+  "U63:scalar_axion": "EDGE"
  },
  "kinds": {
   "U36:matter_asymmetry": "derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24)",
@@ -105,9 +97,7 @@
   "U42:nu_CP": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
   "U57:cores": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
   "U57:cores_ions": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
-  "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist",
-  "U65:blowup_cobe": "unclassified",
-  "U65:blowup_ns": "unclassified"
+  "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist"
  },
  "state": {
   "W0": 12.33158840405468,
@@ -136,7 +126,7 @@
   "knob_eps_lepton": 0.058870684917557696,
   "knob_eps_up": 0.003681504965914724,
   "knob_hid": 0.03442042258800562,
-  "knob_mgD": 3.6853687848560356e-08,
+  "knob_mgD": 3.933070936299484e-08,
   "knob_n_dark": 0.005202486207364301,
   "knob_nuCP": 18.947295321496416,
   "knob_pmns12": 0.3035992431640625,
@@ -150,9 +140,9 @@
   "knob_wa": -0.75,
   "knob_zD": 0.009035116933931577,
   "knob_zGM": 6.412611272863112,
-  "lamHD": 1.5822108449816116e-07,
+  "lamHD": 1.5901823846390104e-07,
   "mp_scale": 1.0247065981685055,
-  "p": 0.9708593668009239,
+  "p": 0.9976633362010235,
   "theta2_D": 6.306891398771103e-23,
   "thread_amp": 0.0003071166292016895
  }

@@ -3,7 +3,7 @@
  "history": [
   {
    "step": "rest",
-   "score": 452,
+   "score": 432,
    "not_in": [
     "U19:DH19",
     "U19:Yp19",
@@ -43,14 +43,12 @@
     "U60:moduli_split",
     "U61:IGMF",
     "U62:desi_dark_energy",
-    "U63:scalar_axion",
-    "U65:blowup_ns",
-    "U9w:window"
+    "U63:scalar_axion"
    ]
   },
   {
    "step": "all centres",
-   "score": 144,
+   "score": 108,
    "not_in": [
     "U19:DH19",
     "U19:Yp19",
@@ -63,10 +61,7 @@
     "U4:n_s",
     "U53:a2_a3_meet",
     "U57:cores_ions",
-    "U60:moduli_last",
-    "U63:scalar_axion",
-    "U65:blowup_ns",
-    "U9w:window"
+    "U63:scalar_axion"
    ]
   },
   {
@@ -78,11 +73,9 @@
     "knob_mgD",
     "knob_tauY",
     "knob_w0",
-    "knob_wa",
-    "knob_zD",
-    "knob_zGM"
+    "knob_wa"
    ],
-   "score": 156,
+   "score": 104,
    "not_in": [
     "U19:DH19",
     "U19:Yp19",
@@ -94,15 +87,37 @@
     "U4:n_s",
     "U53:a2_a3_meet",
     "U57:cores_ions",
-    "U60:moduli_axionDR",
-    "U60:moduli_last",
-    "U63:scalar_axion",
-    "U65:blowup_ns",
-    "U9w:window"
+    "U63:scalar_axion"
    ],
    "closed": [
     "U36:W0_explicit"
    ]
+  },
+  {
+   "step": "round 2",
+   "breathed": [
+    "dark_mismatch",
+    "knob_cpAD",
+    "knob_mgD",
+    "knob_tauY",
+    "knob_w0",
+    "knob_wa"
+   ],
+   "score": 104,
+   "not_in": [
+    "U19:DH19",
+    "U19:Yp19",
+    "U24:Neff",
+    "U36:O3_poles",
+    "U36:matter_asymmetry",
+    "U39:lvs_barrier",
+    "U39:r_prediction",
+    "U4:n_s",
+    "U53:a2_a3_meet",
+    "U57:cores_ions",
+    "U63:scalar_axion"
+   ],
+   "closed": []
   }
  ],
  "final_not_in": {
@@ -110,47 +125,40 @@
   "U19:Yp19": "OUT",
   "U24:Neff": "OUT",
   "U36:O3_poles": "EDGE",
-  "U36:W0_explicit": "EDGE",
   "U36:matter_asymmetry": "OUT",
   "U39:lvs_barrier": "EDGE",
   "U39:r_prediction": "EDGE",
   "U4:n_s": "EDGE",
   "U53:a2_a3_meet": "EDGE",
   "U57:cores_ions": "OUT",
-  "U60:moduli_last": "OUT",
-  "U63:scalar_axion": "EDGE",
-  "U65:blowup_ns": "EDGE",
-  "U9w:window": "OUT"
+  "U63:scalar_axion": "EDGE"
  },
  "kinds": {
   "U19:DH19": "unclassified",
   "U19:Yp19": "unclassified",
   "U24:Neff": "unclassified",
   "U36:O3_poles": "tool - O3-plane geometry on the host",
-  "U36:W0_explicit": "tool - an explicit flux vacuum for W0 (G26)",
   "U36:matter_asymmetry": "derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24)",
   "U39:lvs_barrier": "derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
   "U39:r_prediction": "derivation - inflation tensor ratio from the string inflaton; blow-up branch gives r ~1e-12 (LiteBIRD-invisible) (C206/C227)",
   "U4:n_s": "unclassified",
   "U53:a2_a3_meet": "derivation - tau_Y on the host (G33)",
   "U57:cores_ions": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
-  "U60:moduli_last": "derivation - Giudice-Masiero z and the dark coupling (G63/G27)",
-  "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist",
-  "U65:blowup_ns": "unclassified",
-  "U9w:window": "unclassified"
+  "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist"
  },
  "state": {
   "W0": 10.564987958909915,
-  "dark_mismatch": 0.15709287656343868,
+  "dark_mismatch": 0.15878062918179633,
   "g_s": 0.084,
   "knob_B": 8.407983619561982e-13,
   "knob_EWSB": 1e-06,
-  "knob_Li7": 4.0,
+  "knob_Li7": 3.977294921875,
   "knob_M1": 31622776601.683792,
-  "knob_MN2": 652375451898.6772,
-  "knob_MN3": 269824245299.76514,
+  "knob_MN2": 644884235325.352,
+  "knob_MN3": 268113513802.17874,
   "knob_OmegaL": 0.6847,
   "knob_S8": 0.026619258262890494,
+  "knob_W0flux": 0.75,
   "knob_beta": 0.25211335819578684,
   "knob_branch": 0.001,
   "knob_btau": 1.6402020567932538,
@@ -163,21 +171,21 @@
   "knob_eps_down": 0.018773006134969326,
   "knob_eps_lepton": 0.058870373724566806,
   "knob_eps_up": 0.003681489141675285,
-  "knob_hid": 0.032927225399135965,
-  "knob_mgD": 1.5762236065339046e-07,
+  "knob_hid": 0.032815055955779875,
+  "knob_mgD": 1.6615702806690114e-07,
   "knob_n_dark": 0.005205794655145198,
   "knob_nuCP": 1.0,
   "knob_pmns12": 0.3036,
   "knob_pmns13": 0.02157065981856815,
   "knob_pmns23": 0.5635,
   "knob_q_down": 0.4562791864433696,
-  "knob_q_lepton": 0.534218498569295,
+  "knob_q_lepton": 0.5323591260863708,
   "knob_q_up": 0.7696732848490491,
-  "knob_tauY": 94.85016803822435,
-  "knob_w0": -0.7875000000000001,
-  "knob_wa": -0.75,
+  "knob_tauY": 95.18145153428749,
+  "knob_w0": -0.7942708333333335,
+  "knob_wa": -0.7916666666666667,
   "knob_zD": 0.009025688252390989,
-  "knob_zGM": 6.396673156077238,
+  "knob_zGM": 6.402129134395647,
   "lamHD": 3.1622776601683796e-06,
   "mp_scale": 1.0247065981685055,
   "p": 0.75703125,
