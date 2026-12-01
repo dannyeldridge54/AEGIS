@@ -341,6 +341,7 @@
      "degree": 40
     },
     "master": {
+     "winding_running": 1.0,
      "inflation": "thread",
      "r": 4.869675251658631e-06,
      "W0": 10.026646925176768,
@@ -473,6 +474,7 @@
      "dark_point": "(9,-1)"
     },
     "master": {
+     "winding_running": 1.0,
      "inflation": "serapis",
      "W0": 10.026646925176768,
      "g_s": 0.12006688592959408,
@@ -553,6 +555,7 @@
      "dark_point": "(9,-1)"
     },
     "master": {
+     "winding_running": 1.0,
      "inflation": "blowup",
      "W0": 10.026646925176768,
      "g_s": 0.084,
@@ -1491,7 +1494,8 @@
   "mnu1_pred_eV",
   "AD_delta_needed",
   "mnu1_AD_max_eV",
-  "infl_Nstar_converged"
+  "infl_Nstar_converged",
+  "M_X_run"
  ],
  "reported_strings_why": "C160: derived numbers reported in the write-up (equation.py section 10) and the logs; no lens scores them directly by design (requirements, intermediate scales, predictions for future data)",
  "knob_units": [

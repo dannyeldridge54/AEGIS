@@ -108,7 +108,8 @@ def strings(master, src, branch):
         _Ms0 = __import__('scales').MS(Vol_, gs_); d.update(Vol=Vol_, M_s_in=_Ms0, M_PS=_Ms0, alpha_G_inv=float('nan'), d_a4_aL=0.0, ps_coupling_match=1.0, tau_s_LVS=ts_)
         # C148: sin^2 theta_W from the dP quiver at its singular point (equal couplings, k_Y = 1.123 from the dP3 hypercharge solution)
         Ms_ = _Ms0; Msoft_ = (math.sqrt(gs_/(8*math.pi))*W0_*MP/Vol_)*Vol_**(-master.get('p', 1.0))
-        t1_ = math.log(min(Msoft_, Ms_)/91.19)/(2*math.pi); t2_ = max(0.0, math.log(Ms_/Msoft_))/(2*math.pi)
+        MX_ = Ms_*Vol_**(1/6) if master.get('winding_running') else Ms_; d['M_X_run'] = MX_   # C264: D3 at a singularity - running continues to the winding scale V^(1/6) M_s (0901.4350)
+        t1_ = math.log(min(Msoft_, Ms_)/91.19)/(2*math.pi); t2_ = max(0.0, math.log(MX_/Msoft_))/(2*math.pi)
         _R = _REGF(); _a2 = _R['alpha2_inv_MZ'][0]; _a3 = 1/_R['alpha_s'][0]   # C151: anchors from the registry
         a2_ = _a2 - (-19/6)*t1_ - 1*t2_; a3_ = _a3 - (-7)*t1_ - (-3)*t2_; aG_ = (a2_ + a3_)/2
         aY_MZ = 1.123*aG_ + (3/5)*(33/5)*t2_ + (3/5)*(41/10)*t1_
@@ -125,7 +126,8 @@ def strings(master, src, branch):
                 _dev = abs(_c**2*_t/_need - 1); best_ = min(best_, (_dev, f'c={_c:.3g} on {_nm}'))
         d['hyperD7_dev'] = best_[0]; d['hyperD7_best'] = best_[1]; d['tauY_needed_c1'] = _need
     elif branch == 'quiver':
-        u = running_unify(); d['ps_coupling_match'] = 1.0 if u['unif_resid'] < 0.5 else 0.0; d.update(M_s_in=u['M_s'], M_PS=u['M_PS'], alpha_G_inv=u['alpha_inv'], d_a4_aL=u['unif_resid'], Vol=__import__('scales').VOL_from_MS(u['M_s'], _GS))   # C250: Vol from M_s in the locked convention (was (M_P/M_s)^2)
+        u = running_unify(); d['ps_coupling_match'] = 1.0 if u['unif_resid'] < 0.5 else 0.0; d.update(M_s_in=u['M_s'], M_PS=u['M_PS'], alpha_G_inv=u['alpha_inv'], d_a4_aL=u['unif_resid'], Vol=(__import__('scales').VOL_from_MX(u['M_s'], _GS) if master.get('winding_running') else __import__('scales').VOL_from_MS(u['M_s'], _GS)))   # C250: Vol from M_s in the locked convention (was (M_P/M_s)^2)
+        if master.get('winding_running'): d['M_X_run'] = u['M_s']; d['M_s_in'] = __import__('scales').MS(d['Vol'], _GS)   # C264: the couplings meet at the winding scale M_X; the string scale sits V^(1/6) below it
     else: d.update(Vol=master['Vol'], M_s_in=__import__('scales').MS(master['Vol'], _GS), M_PS=master.get('M_PS', 6.55e12))
     Vol = d['Vol']
     # inflation branch -> H_inf, r (one thread)
