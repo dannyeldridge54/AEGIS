@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 17:39",
+ "t": "2026-12-01 17:47",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1528,6 +1528,15 @@
    "source": "J crash",
    "kind": "wiring",
    "closes": "guard the unit against that input",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "fluxmm.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
    "goalpost": null,
    "status": "open",
    "note": "",
