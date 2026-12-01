@@ -147,7 +147,7 @@ ATTACH_WAYS = ('replace', 'times', 'over')   # input <- v ; input <- input * v/v
 def attach(C, st, base, light, span=1e3, control=200, seed=344):
     import numpy as np
     u = unit_of(C, light); ins, _ = C.B._io(u); V = base['values']; keep = [l for l in base['scored'] if base['lights'][l] == 'IN' and l != light]
-    num = {k: v for k, v in V.items() if isinstance(v, (int, float)) and not isinstance(v, bool) and v == v and abs(v) not in (0.0, float('inf'))}
+    num = {k: float(v) for k, v in V.items() if isinstance(v, (int, float)) and not isinstance(v, bool) and v == v and 1e-300 < abs(v) < 1e300}
     hits, tried, ctrl_hits, ctrl_tried = [], 0, 0, 0; rng = np.random.default_rng(seed)
     def test(i, new):
         x0 = V[i]; f = new/x0 if x0 else None
@@ -159,7 +159,7 @@ def attach(C, st, base, light, span=1e3, control=200, seed=344):
         for k, v in num.items():
             if k == i or k.startswith(('light_', 'pull_', 'margin_')): continue
             for way, new in (('replace', v), ('times', x0*abs(v)), ('over', x0/abs(v))):
-                if way == 'replace' and (v*x0 <= 0 or abs(math.log(abs(v/x0))) > math.log(span)): continue
+                if way == 'replace' and (v*x0 <= 0 or abs(math.log(abs(v)) - math.log(abs(x0))) > math.log(span)): continue
                 if way != 'replace' and not (1/span <= abs(v) <= span) or abs(v) == 1.0: continue
                 r = test(i, new); tried += 1
                 if r and r[0]: hits.append(dict(input=i, string=k, way=way, value=new, factor=new/x0, broke_local=r[1]))
