@@ -1,0 +1,121 @@
+# THE SIEVE: automatic filtration engine for the UFE (design, 2026-12-01)
+
+Danny (08:36–08:37 CT) asked for this in order:
+1. A full list of what the UFE contains, re-checked until a pass finds nothing new.
+2. A design for an engine that does the work faster, better and automatically from start to finish. It takes an instruction or an equation, examines it, fits it, and switches rails on and off for the equations underneath.
+3. The design layered and redone until a pass finds nothing new, before any programming.
+4. A check of the current engine's progress right before building.
+5. The build itself, as a new system.
+
+## 0. What the design stands on (the inventory, `inventory.py` → `UFE_INVENTORY.md`)
+
+The inventory is generated from code and data, never from memory. It was run until a pass found nothing new: code-graph passes 28 → 9 → 2 → 7 → 2 → 5 → 1 → 0; reference passes 67 → 0.
+
+**Contents**
+- 81 units carrying 175 lights, sorted into 16 sectors (S0–S15).
+  - S15 "everyday matter" was missing from the plan sheet.
+  - S2 "scales" has no light of its own; scales are tested only through other sectors.
+- 167 dials, 37 of them knobs, plus 10 field strings.
+- 126 data entries, all dated. 8 are read only outside the units: fermion, adgen, angles.
+- Physics code: 51 files, 5.3k lines, reached from live_board.py and field.py through imports and exec'd files.
+- Controls 38, preregs 102, goalposts 62 (58 open), live candidates 4.
+
+**Loose ends the new engine must carry**
+- 28 lights with no lock and 24 with no control (grandfathered RETRO units).
+- Preregs C107 and C112 have no sha.
+- 4 lights have no wall kind assigned.
+- 5 lights are not scored at the fit (alternatives and the reference lens).
+
+**Cost**
+- A cold score is 4.6 s. Of that, field.wire takes 2.8 s, the scipy.stats import inside u62 about 0.8 s, the BBN ODE (hex) 0.58 s and the background ODE (janus) 0.44 s.
+- A warm score is 1–4 ms (memo hit).
+- The machine has **2 cores**. Two auto tracks running nonstop plus a composer that starts a fresh Python per movement re-pay the cold cost every time and compete for both CPUs.
+
+## 1. Design passes (each pass reviews the previous one; stop when a pass finds nothing new)
+
+### Pass 1: architecture
+- **A. Graph.** One graph of nodes covering dials, data, derived strings, unit outputs and observables, with edges for the functions between them. It is built automatically from the existing board and field (adapter). SYSTEM_MAP.json is its serialisation.
+- **B. Rails.** Every node may have more than one implementation. A rail switch selects the one in use. Today's `inflation`, `AD_cut_winding`, `winding_running`, `fermion_model`, `alternatives` and the C287-style data slots all become rails.
+- **C. Residuals.** Every light becomes a continuous residual z (a pull, a one-sided bound or a condition margin) on the uniform ladder: |z| ≤ 2 is IN, ≤ 3 is EDGE, above that OUT. Lights stay as the human view.
+- **D. Evaluation core.** One warm process with incremental recompute: dirty flags flow down the graph, so only nodes downstream of a changed dial run again. The existing memo is kept.
+- **E. Fit.** Ring centre-out to reach the basin, then Levenberg–Marquardt on all dials at once with bounds, then Fisher, Schur and validation. It never goes backward.
+- **F. Intake.** An equation or an instruction becomes a structured spec, which is parsed and resolved, auto-locked, controlled, attached as a rail, scored with the rail on and off, and reported.
+- **G. Staged filtration, cheapest first.**
+  - F0: spec, symbol and dimension check.
+  - F1: control.
+  - F2: one evaluation at the current fit.
+  - F3: local refit of the adjacent knobs.
+  - F4: global refit, Fisher and validation.
+  - Each stage prunes before the next.
+- **H. Integrity, in-process.** Auto-prereg on intake (file plus sha, committed before scoring), controls, teeth, the drift check, swallow_guard and data freshness. A changed locked spec forces a deviation note.
+- **I. Data.** The registry with source, date and covariance; a refresh queue; a data change marks its nodes dirty and triggers a rescore.
+- **J. Outputs.** SYSTEM_MAP.json, scoreboards, write-ups, the plan-sheet status and the inventory.
+- **K. One runner, event-driven.** It replaces the two auto tracks, the composer and the pinch chaining. It reacts to code and data hash changes, is time-boxed, exits when it stops making progress, and never auto-blesses drift.
+
+### Pass 2: what pass 1 missed
+1. **Parity before replacement.** The new engine must reproduce the old lights and score exactly at the four fitted states. It runs in shadow mode until it does.
+2. **Non-closed-form equations** (the ODE engines) enter as callables with declared inputs and outputs, not only as sympy expressions.
+3. **Dimensions.** Each node carries a GeV power, checked at intake only, so the hot path pays nothing.
+4. **A new top-level equation re-roots the graph.** When it predicts existing nodes, those nodes gain a "derived from" rail and the old implementation stays as the alternative. This is the rails-for-the-equations-underneath behaviour.
+5. **Non-smooth lights.** Pure boolean conditions are rewritten to the signed margin of their inequality (AST). Where that is impossible the light stays a discrete residual and is listed in a coverage report.
+6. **Knob taxonomy is built in:** geometry stand-in, theory nuisance (gets a prior), phenomenological fit, or dead (zero Jacobian column → frozen). The ledger counts the fitted parameters.
+7. **Identifiability.** Fisher rank, effective parameters against constraints, and a "derived vs fitted" ledger in every report.
+8. **Multi-start** from the old fit, the centres and a few random draws, because it is cheap once warm.
+9. **Failure isolation.** A unit that crashes becomes an ERR node with a large residual. The run continues and reports it.
+10. **Determinism.** Seeds are fixed and every result is hashed (the drift check stays).
+
+### Pass 3: still missing
+1. **Queries** are answered from the graph plus J: what holds light X; what does dial Y move; what if rail Z is off.
+2. **New hosts and candidates** enter through intake as a candidate spec (geometry data: h11, h21, χ, quiver type, branches). This covers host robustness, item 5.6.
+3. **Forecasts and kill criteria.** Fisher plus experiment σ (LiteBIRD r, CMB-S4 N_eff, DESI DR3, JUNO, Hyper-K) gives the band each forecast should land in and the value that would kill it.
+4. **Evidence.** A Laplace approximation from Fisher compares rails and candidates (AIC/BIC alongside).
+5. **Balancing in three directions** (the 10:00 task), all read from the same J:
+   - top-down: centre-out ring fit;
+   - bottom-up: the data → residual → knob columns of J;
+   - side to side: the eigenvectors of JᵀJ, which show sectors sharing a direction.
+6. **Plain-words reports**, generated by the engine with no model calls and no cost.
+
+### Pass 4: could it be better?
+1. **Speed on 2 cores.** Parallel finite differences gain at most 2×. The big gains are elsewhere:
+   - incremental recompute: a knob column costs only its downstream units;
+   - Broyden rank-1 Jacobian updates between full Jacobians;
+   - warm memo;
+   - one process instead of a fresh Python per movement;
+   - no idle-busy tracks.
+2. **Heavy engines** (BBN hex 0.58 s, background ODE 0.44 s, sound) get validated emulators. Each is a cached table over its own few inputs, trusted only where its error at the fit point is under 0.05σ of the observable; otherwise the exact code runs. JAX is not installed, and rewriting the physics into it is out of scope; numba is available for hot kernels.
+3. **field.strings** is wrapped as one coarse node at first (1 s cold, ms warm, keyed by the master dials only, so knob moves never trigger it). It is split into finer nodes only if profiling shows a need.
+4. **Physics stays as is.** The new system is a new engine around the existing physics library (51 files). Rewriting the physics would add risk with no gain, and every function is already hashed and controlled.
+
+### Pass 5: review of the review
+1. **applies/na, dedupe and alternatives** move into the scoring layer, so the score matches the composer exactly. This is part of parity.
+2. **The residual ↔ light sign control:** every residual's band must equal its light on all four candidates.
+3. **Emulator error budget** is declared per observable in SYSTEM_MAP.json, and an emulator tooth fails when it is exceeded.
+4. **Migration.** The old engine stays runnable for rollback. The auto tracks stop only after parity. The runner respects MACHINE_LOCK.
+5. **Auto-prereg** commits the lock (file plus sha) before scoring. Commit and push to cloud-C58-C60 is standing permission. Nothing is published anywhere else.
+
+### Pass 6: against Danny's words ("examine it")
+1. Intake examination becomes an explicit report:
+   - attach points (which nodes and lights the equation feeds);
+   - overlap with existing nodes (does it duplicate one, or compete as a rail);
+   - new parameters it brings (ledger change);
+   - a two-way check against any existing implementation;
+   - limit checks declared in the spec (for example N → ∞);
+   - sensitivity (its row of J at the fit).
+2. The spec is plain JSON, so an instruction in words becomes a spec in one step.
+
+### Pass 7: nothing new
+Re-read against the inventory loose ends, the FISHER_PLAN sections (0–14 + S15, engine table, 4a, 4b, 5, 6) and Danny's five requests. Each is covered in section 2 below. **Null.**
+
+## 2. Final design (modules, each with its exit check)
+
+| # | Module | Does | Exit check |
+|---|---|---|---|
+| 1 | `sieve/graph.py` | Builds nodes and edges from board + field. Each node carries kind, sector, epoch, code hash, lock, control and data key. Rails registry. Writes SYSTEM_MAP.json | Every inventory unit, dial, light and data key appears once; schema valid |
+| 2 | `sieve/residuals.py` | AST margin rewriter: each light gives z (a pull, a bound in log space, or a condition margin); discrete fallback listed | Sign control: band(z) = light for every light on all 4 candidates; coverage report |
+| 3 | `sieve/core.py` | Warm evaluator: incremental dirty propagation, memo, batch evaluation, scoring with na/dedupe/alternatives | Parity: the same lights and score as `lungs.score` at all 4 fitted states; time per knob column reported |
+| 4 | `sieve/fit.py` | Bounded LM on residuals (all dials); FD Jacobian with incremental columns; Fisher, eigen, Schur, dead detection, solid lock (stiff and stable); never backward | Toy control recovers known parameters; on lbu the fit matches or beats score 12 |
+| 5 | `sieve/intake.py` | Spec (JSON) for an equation, rail, data, observable or candidate. sympy or callable; symbol resolution; dimension check; auto-prereg (file + sha + commit); control; staged filter F0–F4; rail on/off report | Re-entering C286 (loop inflaton) as a spec reproduces its numbers; a deliberately broken spec is stopped at F0 or F1 |
+| 6 | `sieve/report.py` | Scoreboard, ledger (derived vs fitted), three-direction balancing from J, forecasts and kill criteria, plain-words summary | Report written for all 4 candidates |
+| 7 | `sieve/run.py` | Event-driven runner: hash watch → dirty → rescore → refit when the residuals moved; time box; machine lock; replaces the auto tracks after parity | One end-to-end automatic pass; old tracks stopped only after parity PASS |
+
+**Build order:** 1 → 2 → 3 (parity gate) → 4 → 5 → 6 → 7. Each module is committed with its exit check result.
