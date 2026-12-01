@@ -2530,3 +2530,30 @@ One-host: Vol 4.52e4, m32 3.73e13 GeV (W0 10), χ_eff 72.
 **Exits.**
 - An inflaton outside the Kähler moduli (D3/open-string).
 - A lower W0 with the N_eff and neutrino walls re-fitted. That would be a global re-fit, so it is a candidate for the next session.
+
+## C222 — scan: what lowering W0 toward the modulus-inflaton value costs (G49/G50; scan, no claim)
+
+Rest field, W0 overridden through field.wire(over=...), lights compared with W0 = 10.
+
+**Mirror** (m32 scales with W0):
+
+| W0 | m32 | not IN (rest) | what breaks |
+|---|---|---|---|
+| 5 | 1.3e13 | 58 → 60 | U39 barrier, U40 ν_inverse, U40 ν_osc_scale |
+| 2 | 5.1e12 | → 62 | + U19 Yp (BBN), U24 N_eff |
+| 1 | 2.5e12 | → 63 | + U45 LVS closure, U9w window |
+| 0.5 | 1.3e12 | → 64 | + U19 D/H |
+| 0.2 | 5.1e11 | → 63 | the same eight break; U22, U36 tuning and U57 cores_ions improve |
+
+**One-host.**
+- W0 = 2, 1 and 0.5 crash in the SERAPIS N* engine (math-domain error; the known gap from C141). A wheel that throws is a wall.
+- W0 = 0.2 runs: 65 → 71 not IN. It breaks U4 n_s/r/running, U12h tanβ, U13 stability, U38 soft scale and U39 susy_inflation.
+- Its m32 stays at 3.7e13: on the dP3 branch, m32 is not set by the master W0, so the override does not reach it. This is a wiring note for the next session.
+
+**Reading.**
+- Pulling W0 down to the value the modulus inflaton needs costs the mirror BBN (Yp, D/H), N_eff, the neutrino scale and the LVS closure: about 8 lights.
+- So the global re-fit exit for G49/G50 is closed in practice. The remaining exit is an inflaton outside the Kähler moduli (D3/open-string), which is not on the board.
+
+**Bug list for the next session.**
+- The SERAPIS N* math-domain crash at low W0 (one-host).
+- The one-host's W0 does not thread into m32.
