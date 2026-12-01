@@ -3438,3 +3438,7 @@ The dark-ion mean free path is λ = 1/(ρ σ/m), using U57's σ/m.
 
 - In clusters the collisionless instability bound (2411.11958) does apply, so R5 stands. The dark photon still needs a mass, or some other screening.
 - The same dark plasma moves toward liquid behaviour at low speed in dense small systems, and toward a swarm at high speed in clusters. Its state depends on the scale and the speed at which it is probed.
+
+## C326: holographic dark energy, the 2D-boundary lens on R4 (2026-12-01): MISS
+- For every c, wa > 0. The best case, c = 1.39, gives (−0.75, +0.25) against the data's (−0.79, −0.79).
+- The future-horizon vacuum evolves the wrong way for DESI.
