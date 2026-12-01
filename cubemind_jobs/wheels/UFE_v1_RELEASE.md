@@ -1,0 +1,13 @@
+# UFE v1, frozen release (2026-12-01)
+- **Candidate:** quiver_onehost_lbu on the host a723d5aa1c7b:x2 (C3/Z3 / dP3 quiver; LVS; mirror dark wall).
+- **Board:** 133 of 136 scored lights IN and 3 EDGE (the LVS barrier, the NIST beam neutron lifetime, the scalar axion). The CMB has Δχ² = 3.77.
+- **Knobs:** 24 numbers are fitted to data (listed in GAP_PLAN.md and C316). Everything else is derived from the centre (W0, g_s, p) and the host geometry, or is a labelled postulate:
+  - the 3/𝒱 dark seed;
+  - the lepton circulant and the Cabibbo texture zero;
+  - one flavour coupling (quartic up, quintic down);
+  - the dark photon at the dark plasma frequency;
+  - the hidden condensate at √(m_soft M_s).
+- **Tests:** 19/19 tests, 45/45 controls, all teeth pass.
+- **Records:** every prediction was locked before scoring (field_tests/rules/PREREG_*), and every miss is recorded.
+- **Docs:** the Status Paper and the Equation doc (Docs artifacts) match this release.
+- **Open:** 23 gaps in 8 root problems (GAP_PLAN.md). Deriving the 24 knobs is the work after v1.
