@@ -87,6 +87,11 @@
    "step": "C295 lepton circulant rail on; eps/q_lepton retired (postulated)",
    "score": 12,
    "phi": 34.948
+  },
+  {
+   "step": "C299 Cabibbo texture-zero rail on; knob_ckm12 retired",
+   "score": 12,
+   "phi": 34.948
   }
  ],
  "final_not_in": {
@@ -117,7 +122,7 @@
   "knob_W0flux": 0.75,
   "knob_beta": 0.25211335819578684,
   "knob_btau": 1.6402020567932538,
-  "knob_ckm12": 0.22043988778767962,
+  "knob_ckm12": null,
   "knob_ckm13": 0.003636056552560459,
   "knob_ckm23": 0.04106194800061043,
   "knob_ckmd": 0.5450706070624003,
@@ -144,6 +149,7 @@
   "p": 0.735,
   "theta2_D": 6.30689139877112e-23,
   "thread_amp": 0.0003073016349198129,
-  "lepton_circulant": 1.0
+  "lepton_circulant": 1.0,
+  "ckm12_gst": 1.0
  }
 }

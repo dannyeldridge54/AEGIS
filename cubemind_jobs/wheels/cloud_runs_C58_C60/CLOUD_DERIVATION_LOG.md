@@ -3154,3 +3154,8 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
 
 ## C298 — does the lepton circulant fix θ12? (PREREG C298; 2026-12-01)
 **REJECT, as predicted.** TM2 (the Z3-invariant column) gives sin²θ12 = 0.341, which is +3.1σ. The neutrino side must break that direction, and knob_pmns12 stays. TM1 fits at 1.2σ but does not come from Z3.
+
+## C299 — the Cabibbo angle from a texture zero (PREREG C299; 2026-12-01)
+**ADOPT.** θ12 = √(m_d/m_s) = 0.2243 against 0.2251 (−0.36σ), with the score and Φ unchanged.
+- knob_ckm12 is retired; the texture zero is a postulate of the lock-and-key kind.
+- Flavour knobs on the lead: 14 → 11 (C295 took 2, C299 took 1).

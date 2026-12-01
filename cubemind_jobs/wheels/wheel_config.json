@@ -365,6 +365,7 @@
      "dark_mismatch": 1.0,
      "nu1_cubic_Ms": 1.0,
      "lepton_circulant": 0.0,
+     "ckm12_gst": 0.0,
      "AD_flat_n": 8.0
     },
     "fixed": {
@@ -498,6 +499,7 @@
      "dark_mismatch": 1.0,
      "nu1_cubic_Ms": 1.0,
      "lepton_circulant": 0.0,
+     "ckm12_gst": 0.0,
      "AD_flat_n": 6.0
     },
     "fixed": {
@@ -580,6 +582,7 @@
      "dark_mismatch": 1.0,
      "nu1_cubic_Ms": 1.0,
      "lepton_circulant": 0.0,
+     "ckm12_gst": 0.0,
      "AD_flat_n": 6.0
     },
     "fixed": {
@@ -664,6 +667,7 @@
         "dark_mismatch": 1.0,
         "nu1_cubic_Ms": 1.0,
         "lepton_circulant": 0.0,
+        "ckm12_gst": 0.0,
         "AD_flat_n": 6.0,
         "AD_cut_winding": 2.0
       },
@@ -1197,6 +1201,10 @@
   "lepton_circulant": {
    "role": "master",
    "note": "C295 Z3 circulant lepton rail (Koide-Brannen a = sqrt2, delta = 2/9), postulated"
+  },
+  "ckm12_gst": {
+   "role": "master",
+   "note": "C299 Cabibbo from the down-sector texture zero (GST)"
   },
   "fermion_model": {
    "role": "master",

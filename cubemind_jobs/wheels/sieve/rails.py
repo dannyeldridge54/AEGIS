@@ -14,6 +14,7 @@ MASTER = {
     'AD_flat_n': dict(options=[4.0, 6.0, 8.0], what='AD flat-direction lift order', src='C217'),
     'nu1_cubic_Ms': dict(options=[0.0, 1.0], what='assumptions A1+A2 of the AD route (1 = adopted)', src='C156'),
     'lepton_circulant': dict(options=[0.0, 1.0], what='Z3 circulant lepton rail (Koide-Brannen, postulated)', src='C295'),
+    'ckm12_gst': dict(options=[0.0, 1.0], what='Cabibbo from the down-sector texture zero (GST)', src='C299'),
 }
 EQUATIONS = {}   # filled by sieve.intake: name -> dict(node=..., fn=..., on=False, spec=..., lock=...)
 

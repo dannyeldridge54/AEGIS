@@ -1,0 +1,69 @@
+{
+ "control": {
+  "score": 12,
+  "phi": 34.948033109709534
+ },
+ "rail_on_start": {
+  "score": 12,
+  "phi": 34.948033109709534
+ },
+ "rail_on_refit": {
+  "score": 12,
+  "phi": 34.948033109709534
+ },
+ "lepton_light": "IN",
+ "not_in": [
+  "U36:O3_poles",
+  "U39:lvs_barrier",
+  "U63:scalar_axion"
+ ],
+ "PASS": true,
+ "state": {
+  "knob_EWSB": null,
+  "knob_M1": null,
+  "knob_branch": null,
+  "knob_cpAD": null,
+  "knob_dark_sign": null,
+  "knob_ckm12": null,
+  "knob_eps_lepton": null,
+  "knob_q_lepton": null,
+  "lepton_circulant": 1.0,
+  "ckm12_gst": 1.0,
+  "W0": 10.000000000000007,
+  "dark_mismatch": 7.53269044858802e-05,
+  "g_s": 0.121,
+  "knob_B": 8.407983619561978e-13,
+  "knob_Li7": 4.0,
+  "knob_MN2": 20366072711625.59,
+  "knob_MN3": 8705246869379.95,
+  "knob_OmegaL": 0.6847,
+  "knob_S8": 0.02671223143439172,
+  "knob_W0flux": 0.75,
+  "knob_beta": 0.25211335819578684,
+  "knob_btau": 1.6402020567932538,
+  "knob_ckm13": 0.003636056552560459,
+  "knob_ckm23": 0.04106194800061043,
+  "knob_ckmd": 0.5450706070624003,
+  "knob_eps_down": 0.018773006134969333,
+  "knob_eps_up": 0.0036814891416752865,
+  "knob_hid": 0.008875826620171837,
+  "knob_mgD": 1.846601445735982e-08,
+  "knob_n_dark": 0.005205794655145197,
+  "knob_nuCP": 1.0,
+  "knob_pmns12": 0.3036,
+  "knob_pmns13": 0.02157065981856816,
+  "knob_pmns23": 0.5635,
+  "knob_q_down": 0.6549792697335358,
+  "knob_q_up": 1.1125812756406805,
+  "knob_tauY": 83.06650133118379,
+  "knob_w0": -0.7942708333333335,
+  "knob_wa": -0.791666666666667,
+  "knob_zD": 0.009025688252390987,
+  "knob_zGM": 6.419014837596078,
+  "lamHD": 3.0668296553677923e-07,
+  "mp_scale": 1.0247065981685053,
+  "p": 0.735,
+  "theta2_D": 6.30689139877112e-23,
+  "thread_amp": 0.0003073016349198129
+ }
+}
