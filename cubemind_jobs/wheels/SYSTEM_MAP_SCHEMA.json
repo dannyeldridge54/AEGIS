@@ -1,0 +1,24 @@
+{
+ "_doc": "C281 single source of truth. Every component (pinch, Fisher layer, ledger, reports, the 10:00 click-through page) reads and writes cloud_runs/SYSTEM_MAP.json in this shape. One file per run; the previous one is rotated to SYSTEM_MAP_prev.json.",
+ "version": "1",
+ "generated": "YYYY-MM-DD HH:MM",
+ "code_sig": "lungs._solid_sig() at generation",
+ "candidates": {
+  "<cand>": {
+   "inputs": {"host": "a723d5aa1c7b:x2", "chord": {"W0": 0.0, "g_s": 0.0, "p": 0.0}, "discrete": {"inflation": "loopblowup", "fermion_model": 0}},
+   "scales": {"Vol": 0.0, "M_s": 0.0, "M_X": 0.0, "m32": 0.0, "H_INF": 0.0, "T_rh": 0.0},
+   "dials": {"<dial>": {"kind": "chord|geometry_standin|theory_nuisance|phenomenological|dead", "value": 0.0, "box": [0.0, 0.0], "window": [0.0, 0.0], "frozen": false, "solid": false, "prior": null, "source": ""}},
+   "lights": {"<unit:light>": {"kind": "pull|bound|condition", "unit": "U0", "state": "IN|EDGE|OUT", "residual": 0.0, "datum": "<registry key or null>", "gap": "G00 or null"}},
+   "edges": [{"dial": "<dial>", "light": "<unit:light>", "weight": 0.0}],
+   "fisher": {"eig": [], "stiff": [], "solid": [], "flat": [], "n_eff": 0, "chi2_dof": 0.0, "p_value": 0.0, "edge_expected": 0.0},
+   "centre_only": {"schur_sigma": {}, "note": "what the string centre determines with the knobs marginalised"},
+   "validation": {"leave_one_sector_out": {"<sector>": {"predicted_in": true, "pulls": {}}}},
+   "forecasts": [{"observable": "", "band_2sigma": [0.0, 0.0], "kill": "", "experiment": "", "date": ""}],
+   "ledger": {"lights_total": 0, "lights_no_knob_upstream": 0, "lights_no_knob_in": 0, "knobs_by_kind": {}},
+   "evidence": {"laplace_log_Z": 0.0, "aic": 0.0, "bic": 0.0}
+  }
+ },
+ "gaps": {"G00": {"what": "", "lights": [], "section": 0, "status": "open|derived|declared_input|wall", "action": "", "check": ""}},
+ "needs_physics": [],
+ "needs_geometry": []
+}
