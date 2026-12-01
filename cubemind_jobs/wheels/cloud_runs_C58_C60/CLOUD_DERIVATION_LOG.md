@@ -2358,3 +2358,31 @@ An independent referee (agent, sonnet) checked C204–C212. Lock order and hashe
 
 **Shared walls.** The baryon asymmetry (G24, both candidates) and the dark cores (G65 / C201).
 **Inflation walls.** One-host: the barrier (G49). Mirror: the inflaton (G50), which also drives its U60, U36 and U39 lights.
+
+## C214 — the volume modulus's own decay cannot make the asymmetry either (lock PREREG_C214)
+
+Script: `c214_modulus_lepto.py`. Non-thermal leptogenesis from τ_b → N N, with Y_B maximised over M1 in (T_d, m_φ/2].
+
+| | z | m_φ | T_d | Y_max | short by | light |
+|---|---|---|---|---|---|---|
+| one-host | 1 (rest) | 1.8e11 | 4.6e6 | 1.5e-11 | ×5.7 | EDGE |
+| one-host | 6.4 (fit) | 1.8e11 | 2.7e7 | 2.1e-12 | ×41 | OUT |
+| mirror | 1 (rest) | 9.8e10 | 2.0e6 | 6.4e-12 | ×14 | OUT |
+| mirror | 5.5 (fit) | 9.8e10 | 9.6e6 | 1.0e-12 | ×84 | OUT |
+
+**Why it fails.**
+- Y_B ∝ Br · T_d/m_φ ∝ (1/z²)(z) = 1/z. Raising the Higgs coupling heats the last reheating, but it starves the neutrino channel.
+- The only near-miss is the one-host at z = 1, which C186 already excludes: the axion dark radiation needs z ≥ 4.1.
+- So on the allowed z, the modulus route is OUT by ×40–80.
+
+**G24 now.** Four routes are tested and none works on the allowed field:
+- thermal leptogenesis (C203);
+- AD diluted by the modulus (C213);
+- modulus → N N (C214);
+- AD before the modulus, which is the same dilution.
+
+**What is left.**
+- AD along a flat direction with a much larger initial amplitude (n_B/s ∝ φ0²). That could beat the dilution; it needs φ0 near M_P and a lower m_soft.
+- An asymmetry made in the modulus decay through a direct CP-violating channel (e.g. moduli to squarks/gauginos with R-parity violation). Not on the board.
+
+G24 is now the deepest shared wall.
