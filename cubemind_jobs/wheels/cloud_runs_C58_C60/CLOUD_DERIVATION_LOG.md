@@ -2260,3 +2260,12 @@ Test: Oguiso's criterion. A K3 or T4 fibration needs a nef divisor D with D·D =
 - **Reading.** No fibre was found in the search window. This is not a proof: larger coefficients were not searched. On present evidence fibre inflation is not available, so G50's first exit is closed.
 - **What remains for G50:** an inflaton outside the Kähler moduli (an open-string or D3 inflaton, not on the board), or a different volume, which would mean a different unification scale.
 - **Housekeeping.** The 00:37 turn had all teeth passing. The monitor was re-armed.
+
+## C210 — the one-host's geometry can host the hypercharge cycle, but the test does not discriminate (lock PREREG_C210)
+
+Script: `c210_hypercharge_cycle.py`. Host a723d5aa1c7b:x2: 4400 Kähler-cone points, each rescaled to Vol 4.52e4.
+- **Control PASS.** Max Vol/τ_dP3^{3/2} = 2.5e12; C121 found 1.3e13.
+- **Needed size.** τ_need = [79, 89] · 0.25/c². Fourteen of the eighteen toric divisors can sit at that size for c = 1/2, and most for every allowed c. For example, (10, −1) and (11, −1) are effective with τ ranging from ~1 to 2e4. The swapped dP1 pair (16, 0/1) can sit at 84/c²·0.25 for c ≥ 1/3.
+- **Verdict: AVAILABLE, but not discriminating.** The geometry does not forbid a D7 U(1) on a cycle of the needed size, and nearly any divisor qualifies. So the hypercharge wall (G33) is not a geometric obstruction. It is a stabilisation question: what fixes τ_Y ≈ 84 (c = 1/2)?
+- **What would close G33.** A D-term or loop potential that fixes the chosen divisor at τ_Y = 84 given Vol and τ_s. The D-term from the D7's own flux sets τ_Y relative to the cycles the flux couples to. That is a derivation, not a fit: it needs the D7 flux choice and its FI term.
+- **Board.** U56/U53 stay OUT without the knob. G33 is narrowed: "is there a cycle?" is answered yes; "what holds it at 84?" is open.
