@@ -13,6 +13,7 @@ def run(cand, rounds=3):
         w = v.get('window')
         if v.get('status') == 'open' and w and k in B: state[k] = LG.mid(LG.is_lin(k, B[k]), w[0], w[1]) if not (not LG.is_lin(k, B[k]) and w[0] <= 0) else w[1]
     for k, v in LG.WH.CFG.get('knob_start', {}).items(): state.setdefault(k, v)
+    state.update(LG.frozen(cand))   # C272: frozen knobs sit at their frozen value
     s0, L0 = LG.score(cand, {}); s, L = LG.score(cand, state); hist = [dict(step='rest', score=s0, not_in=sorted(k for k, x in L0.items() if x != 'IN')),
                                                                      dict(step='all centres', score=s, not_in=sorted(k for k, x in L.items() if x != 'IN'))]
     # C258 never backward: the start is the best of (all centres, rest, the last fitted state) - the ring-by-ring centres can trade the whole board for one ring

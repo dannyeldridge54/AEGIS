@@ -26,8 +26,14 @@ _GB = {}
 def _G(cand):
     if cand not in _GB: _GB[cand] = __import__('field').wire(cand)[0]
     return _GB[cand]
+def frozen(cand):   # C272 pinch: knobs the pinch engine found dead (move no light anywhere in their box) leave the fit for this candidate
+    try: P = json.load(open(os.path.join(HERE, 'cloud_runs', 'PINCH_STATE.json')))
+    except Exception: return {}
+    return dict(P.get('frozen', {}).get(cand, {}))
 def boxes(cand):
-    import compass_field as CF; B = dict(WH.CFG['knob_boxes']); B.update({k: v for k, v in CF.BOX.items()}); B['mp_scale'] = (0.1, 10.0); B['dark_proton'] = (1e-3, 1e9); return B
+    import compass_field as CF; B = dict(WH.CFG['knob_boxes']); B.update({k: v for k, v in CF.BOX.items()}); B['mp_scale'] = (0.1, 10.0); B['dark_proton'] = (1e-3, 1e9)
+    for k in frozen(cand): B.pop(k, None)   # C272: a frozen knob has no box -> nothing fits it
+    return B
 def is_lin(k, box): return box[0] <= 0 or box[1]/box[0] < 20
 def mid(lin, a, b): return (a + b)/2 if lin else math.sqrt(a*b)
 def setting(state):
@@ -198,7 +204,8 @@ def run(cand):
     for name, vis, dark in epoch_rings(cand, prev):   # C167: from the Big Bang outward
         vis = [k for k in vis if k not in ('xi_D', 'dark_proton')]; dark = [k for k in dark if k not in ('xi_D', 'dark_proton')]   # xi_D is set by knob_branch; the dark proton is derived from dark_mismatch - both breathe elsewhere
         if not vis and not dark: continue
-        members = vis + dark
+        _fz = frozen(cand); members = [k for k in vis + dark if k not in _fz]   # C272: frozen knobs do not breathe
+        if not members: continue
         # C199: outer rings are not 'off' while an inner ring breathes - they sit at their last centres (else a paired knob in a later ring, e.g. q_up for eps_up, reads as off and the inner knob sees a flat box)
         outer = {k: c_ for k in (kk for _, v_, d_ in epoch_rings(cand, prev) for kk in v_ + d_) if k not in members and k not in held and k not in ('xi_D', 'dark_proton') for c_ in [centre_of(cand, k, prev)] if c_ is not None}
         res, log, centre = breathe_layer(cand, name, members, {**outer, **held}, prev)
