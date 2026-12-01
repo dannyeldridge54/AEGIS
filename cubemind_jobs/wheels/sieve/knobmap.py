@@ -6,7 +6,8 @@ Teeth: the slope's predicted flip point must agree with a direct sweep (checked 
 import json, math, os
 def pending(e):
     """C344 bug fix: lights whose background job has no result for this state yet (CMB cache keyed by inputs) are PENDING, not broken"""
-    return {'U76:cmb_spectra'} if e['values'].get('cmb_stale') == 1.0 else set(), hashlib
+    return {'U76:cmb_spectra'} if e['values'].get('cmb_stale') == 1.0 else set()
+import hashlib
 STEP, REACH = 1.1, 4.0
 SKIP = ('knob_branch', 'knob_dark_sign', 'knob_n_dark')   # discrete switches, not dials
 

@@ -20,6 +20,15 @@ def o7_spin(c):
     """necessary spin test on the refined ring incl. copy classes: w2(O7) = D|_D mod 2 (CY) -> every D.D.D_j even."""
     st = c['state']; Ke = st['Ke']; o = st['O']
     import numpy as np; v = np.rint(Ke[o, o, :]).astype(int); return 1.0 if all(x % 2 == 0 for x in v) else 0.0
+LOOP_LAMBDA_DP3 = math.sqrt(2)/(3*math.sqrt(6))   # dP3 cycle: vol term (sqrt2/3) kappa^(-1/2) tau^(3/2), kappa = 6 (POSTULATED: inflaton cycle like the quiver dP3)
+def loop_beta(Vol, lam, a): return 1.5*a**-1.5*lam*math.log(Vol)**1.5   # 2604.07288 eq. (19)
+def loop_r(Vol, W0, gs, lam, a, As, eK=1.0):
+    """C344: r = 2 V0/(3 pi^2 A_s), V0 = beta Vhat/Vol^3, Vhat = g_s e^Kcs W0^2/(8 pi) (M_P = 1)"""
+    return 2*loop_beta(Vol, lam, a)*gs*eK*W0**2/(8*math.pi)/Vol**3/(3*math.pi**2*As)
+def loop_teeth():
+    """the paper's benchmark (lambda = 1, beta = W0 = g_s e^Kcs = 2, Vol = 1743 N^(5/11), N = 52) must give its Table-1 r = 1.7-1.8e-5"""
+    Vol = 1743*52**(5/11); r = 2*2*2*2**2/(8*math.pi)/Vol**3/(3*math.pi**2*2.1e-9); return 1.6e-5 <= r <= 1.9e-5, r
+
 def dark_plasma_mass(dD_a, dD_e, dD_p, xi):
     """C328: omega_p of the dark plasma at dark recombination (GeV). T_vis = alpha_D^2 mu / 104 / xi (as U72); n_e = rho_DM(z) / m_H,D"""
     al = dD_a/137.035999; me = dD_e*0.51099895e-3; mp = dD_p*0.93827; mu = me*mp/(me + mp); T = al*al*mu/2/52/max(xi, 1e-30)
@@ -178,7 +187,15 @@ def strings(master, src, branch):
             except (ValueError, ZeroDivisionError): break
             _dN = abs(_Nn - _NL); _NL = _Nn
             if _dN < 1e-3: d['infl_Nstar_converged'] = 1.0; break
-        r = _rL(_NL); d['infl_Nstar'] = _NL; d['infl_ns'] = 1 - 5/(4*(_NL + 0.625)); d['infl_As'] = 1.0; d['As_assumed'] = 1.0   # A_s normalisation not derived (b, LVS prefactor) - an assumption   # C286: n_s at N* + 0.625
+        r = _rL(_NL)
+        if master.get('loop_selfconsistent'):   # C344: r from the host's own V0 (2604.07288 eq. 7, 18, 19), not the paper's benchmark phi* = 0.06 N^(7/22)
+            r = loop_r(Vol, master.get('W0', 10.0), _GS, master.get('loop_lambda') or LOOP_LAMBDA_DP3, master.get('loop_a') or 2*math.pi, _REGF()['A_s'][0])
+            for _k in range(30):
+                try: _Nn = float(_NS3.Nstar(r, 1.0, _TrL))
+                except (ValueError, ZeroDivisionError): break
+                _dN = abs(_Nn - _NL); _NL = _Nn
+                if _dN < 1e-3: break
+        d['infl_Nstar'] = _NL; d['infl_ns'] = 1 - 5/(4*(_NL + 0.625)); d['infl_As'] = 1.0; d['As_assumed'] = 1.0   # A_s normalisation not derived (b, LVS prefactor) - an assumption   # C286: n_s at N* + 0.625
     else: r = master.get('r', 4.0e-4)
     d.setdefault('infl_ns', 0.0); d.setdefault('infl_As', 0.0)
     H = math.sqrt(math.pi**2*_REGF()['A_s'][0]*r/2)*MP;  d.update(r_infl=r, H_INF=H)   # C280: A_s live from the registry

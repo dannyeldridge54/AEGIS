@@ -1,6 +1,6 @@
 # Dissection of the UFE field: quiver_onehost_lbu
 
-739 nodes; 323 equations taken apart into their terms; 32 unit-to-unit strings; built in 0.37 s.
+739 nodes; 323 equations taken apart into their terms; 32 unit-to-unit strings; built in 0.36 s.
 
 ## Through time: Big Bang to today
 | ring | era | units | lights IN | not IN | hands to later rings |
@@ -32,7 +32,7 @@
 | temperature ratio T_dark/T | 1 | 0.2 | 0.2 |
 | matter density omega (h^2) | 0.0225 | 0.12 | 5.333 |
 | recombination temperature [GeV] | 2.6e-10 | 0.0008245 | 3.171e+06 |
-| radiation (extra N_eff) | 3.044 | 0.3703 | 0.1217 |
+| radiation (extra N_eff) | 3.044 | 0.1341 | 0.04404 |
 | Higgs mass [GeV] | 125.2 | 7.11e+07 | 5.679e+05 |
 
 ## Patterns
@@ -48,7 +48,7 @@
 - U23:M_V, U22:M_s
 
 **P3: lights that move together across sectors** (2 groups):
-- U40:nu_inverse, U40:nu_osc_scale, U42:down_masses, U42:up_masses, U4:n_s, U4:running, U53:a2_a3_meet, U55:knob_down, U55:knob_up, U57:cores, U60:moduli_last, U74:katrin
+- U40:nu_inverse, U40:nu_osc_scale, U42:down_masses, U42:up_masses, U4:n_s, U4:running, U53:a2_a3_meet, U55:knob_down, U55:knob_up, U57:cores, U74:katrin
 - U49:chronometers, U50:sound, U51:growth
 
 **P4: knots, one quantity read in 3 or more sectors** (56):

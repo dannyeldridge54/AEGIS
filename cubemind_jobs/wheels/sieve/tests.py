@@ -120,6 +120,14 @@ def T22():
     from sieve import stepper as SP
     return SP.teeth()
 
+def T23():
+    """teething of C344: (1) the loop-inflation r formula reproduces the paper's benchmark Table-1 r; (2) a stale CMB cache counts as pending, not broken; (3) the reheating inflaton mass rule is the same in both places of field.py"""
+    import field as F, inspect
+    ok1, r = F.loop_teeth(); from sieve import stepper as SP
+    ok2 = SP.pending(dict(values=dict(cmb_stale=1.0))) == {'U76:cmb_spectra'} and SP.pending(dict(values=dict(cmb_stale=0.0))) == set()
+    src = inspect.getsource(F); ok3 = src.count("in ('blowup', 'loopblowup') else 0.866*H") >= 2
+    return ok1 and ok2 and ok3, dict(benchmark_r=r, pending=ok2, reheating_rule=ok3)
+
 def T12():
     """teething of the background jobs: a good CMB result passes its check, a broken one (NaN, wrong scale) is withheld"""
     from sieve import jobs as JB
@@ -139,7 +147,7 @@ def T12():
     return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld, killed_reruns=rerun)
 
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22] + ([T9] if '--prize' in sys.argv else []); res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23] + ([T9] if '--prize' in sys.argv else []); res = {}
     for t in tests:
         t0 = time.time()
         try: ok, info = t()

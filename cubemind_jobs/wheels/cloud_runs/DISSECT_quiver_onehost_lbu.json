@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "seconds": 0.37,
+ "seconds": 0.36,
  "nodes": {
   "field": {
    "id": "field",
@@ -1539,7 +1539,7 @@
    "layer": "quantity",
    "parent": "R4/S11/U44",
    "unit": "U44",
-   "value": -23.041006227786685
+   "value": -33.35544287722444
   },
   "R4/S11/U44/margin_PS_breaking_T_rh_lt_M_PS": {
    "id": "R4/S11/U44/margin_PS_breaking_T_rh_lt_M_PS",
@@ -1547,7 +1547,7 @@
    "layer": "quantity",
    "parent": "R4/S11/U44",
    "unit": "U44",
-   "value": -17.483665417083767
+   "value": -7.169228767646009
   },
   "R4/S11/U44/margin_moduli_volume_modulus_decays_before_BBN": {
    "id": "R4/S11/U44/margin_moduli_volume_modulus_decays_before_BBN",
@@ -1632,7 +1632,7 @@
    "layer": "quantity",
    "parent": "R4/S12/U44",
    "unit": "U44",
-   "value": -23.041006227786685
+   "value": -33.35544287722444
   },
   "R4/S12/U44/margin_PS_breaking_T_rh_lt_M_PS": {
    "id": "R4/S12/U44/margin_PS_breaking_T_rh_lt_M_PS",
@@ -1640,7 +1640,7 @@
    "layer": "quantity",
    "parent": "R4/S12/U44",
    "unit": "U44",
-   "value": -17.483665417083767
+   "value": -7.169228767646009
   },
   "R4/S12/U44/margin_moduli_volume_modulus_decays_before_BBN": {
    "id": "R4/S12/U44/margin_moduli_volume_modulus_decays_before_BBN",
@@ -1725,7 +1725,7 @@
    "layer": "quantity",
    "parent": "R4/S3/U44",
    "unit": "U44",
-   "value": -23.041006227786685
+   "value": -33.35544287722444
   },
   "R4/S3/U44/light_PS_breaking_T_rh_lt_M_PS": {
    "id": "R4/S3/U44/light_PS_breaking_T_rh_lt_M_PS",
@@ -1741,7 +1741,7 @@
    "layer": "quantity",
    "parent": "R4/S3/U44",
    "unit": "U44",
-   "value": -17.483665417083767
+   "value": -7.169228767646009
   },
   "R4/S3/U44/margin_moduli_volume_modulus_decays_before_BBN": {
    "id": "R4/S3/U44/margin_moduli_volume_modulus_decays_before_BBN",
@@ -1834,7 +1834,7 @@
    "layer": "quantity",
    "parent": "R4/S4/U44",
    "unit": "U44",
-   "value": -23.041006227786685
+   "value": -33.35544287722444
   },
   "R4/S4/U44/margin_PS_breaking_T_rh_lt_M_PS": {
    "id": "R4/S4/U44/margin_PS_breaking_T_rh_lt_M_PS",
@@ -1842,7 +1842,7 @@
    "layer": "quantity",
    "parent": "R4/S4/U44",
    "unit": "U44",
-   "value": -17.483665417083767
+   "value": -7.169228767646009
   },
   "R4/S4/U44/margin_moduli_volume_modulus_decays_before_BBN": {
    "id": "R4/S4/U44/margin_moduli_volume_modulus_decays_before_BBN",
@@ -1927,7 +1927,7 @@
    "layer": "quantity",
    "parent": "R4/S5/U44",
    "unit": "U44",
-   "value": -23.041006227786685
+   "value": -33.35544287722444
   },
   "R4/S5/U44/margin_PS_breaking_T_rh_lt_M_PS": {
    "id": "R4/S5/U44/margin_PS_breaking_T_rh_lt_M_PS",
@@ -1935,7 +1935,7 @@
    "layer": "quantity",
    "parent": "R4/S5/U44",
    "unit": "U44",
-   "value": -17.483665417083767
+   "value": -7.169228767646009
   },
   "R4/S5/U44/light_moduli_volume_modulus_decays_before_BBN": {
    "id": "R4/S5/U44/light_moduli_volume_modulus_decays_before_BBN",
@@ -2028,7 +2028,7 @@
    "layer": "quantity",
    "parent": "R4/S6/U44",
    "unit": "U44",
-   "value": -23.041006227786685
+   "value": -33.35544287722444
   },
   "R4/S6/U44/margin_PS_breaking_T_rh_lt_M_PS": {
    "id": "R4/S6/U44/margin_PS_breaking_T_rh_lt_M_PS",
@@ -2036,7 +2036,7 @@
    "layer": "quantity",
    "parent": "R4/S6/U44",
    "unit": "U44",
-   "value": -17.483665417083767
+   "value": -7.169228767646009
   },
   "R4/S6/U44/margin_moduli_volume_modulus_decays_before_BBN": {
    "id": "R4/S6/U44/margin_moduli_volume_modulus_decays_before_BBN",
@@ -5316,7 +5316,7 @@
    "layer": "quantity",
    "parent": "R2/S5/U24",
    "unit": "U24",
-   "value": 106.75
+   "value": 228.75
   },
   "R2/S5/U24/dN_dark": {
    "id": "R2/S5/U24/dN_dark",
@@ -5324,7 +5324,7 @@
    "layer": "quantity",
    "parent": "R2/S5/U24",
    "unit": "U24",
-   "value": 0.3703468376038558
+   "value": 0.13405541100248422
   },
   "R2/S5/U24/dN_total24": {
    "id": "R2/S5/U24/dN_total24",
@@ -6068,7 +6068,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7f7742ebe980>",
+           "value": "<function <lambda> at 0x7f91f0229620>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -14789,7 +14789,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7f775f3743c0>",
+       "value": "<generator object <genexpr> at 0x7f92137a8d60>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -16744,7 +16744,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7f7742e07920>",
+     "value": "<generator object <genexpr> at 0x7f91ed1428e0>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -21242,7 +21242,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f7742ebd1c0>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f92116540e0>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -23778,26 +23778,26 @@
   "U24:g_dec": {
    "label": "g",
    "src": "228.75 if M_S < T_rh else 106.75",
-   "value": 106.75,
+   "value": 228.75,
    "op": "branch",
    "share": null,
    "children": [
     {
-     "label": "106.75",
-     "src": "106.75",
-     "value": 106.75,
+     "label": "228.75",
+     "src": "228.75",
+     "value": 228.75,
      "op": "atom",
      "share": null,
      "children": [],
      "note": null
     }
    ],
-   "note": "test M_S < T_rh -> False; g = 228.75 if M_S < T_rh else 106.75"
+   "note": "test M_S < T_rh -> True; g = 228.75 if M_S < T_rh else 106.75"
   },
   "U24:dN_dark": {
    "label": "dn(g)",
    "src": "dn(g)",
-   "value": 0.3703468376038558,
+   "value": 0.13405541100248422,
    "op": "call",
    "share": null,
    "children": [
@@ -23935,14 +23935,14 @@
       {
        "label": "(10.75 / g) ** (4 / 3)",
        "src": "(10.75 / g) ** (4 / 3)",
-       "value": 0.046851205946277924,
+       "value": 0.016958853246125113,
        "op": "pow",
        "share": null,
        "children": [
         {
          "label": "10.75 / g",
          "src": "10.75 / g",
-         "value": 0.10070257611241218,
+         "value": 0.046994535519125684,
          "op": "mul",
          "share": 0.5,
          "children": [
@@ -23951,21 +23951,21 @@
            "src": "10.75",
            "value": 10.75,
            "op": "atom",
-           "share": 0.3370862268881495,
+           "share": 0.30418123198126257,
            "children": [],
            "note": null
           },
           {
            "label": "1/(g)",
            "src": "1/(g)",
-           "value": 0.00936768149882904,
+           "value": 0.004371584699453552,
            "op": "inv",
-           "share": 0.6629137731118505,
+           "share": 0.6958187680187373,
            "children": [
             {
              "label": "g",
              "src": "g",
-             "value": 106.75,
+             "value": 228.75,
              "op": "atom",
              "share": null,
              "children": [],
@@ -24212,7 +24212,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f7742dfce00>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f91ed134cc0>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -26314,7 +26314,6 @@
   "W0": {
    "U40:nu_osc_scale": -129.44013551696142,
    "U56:np": -79.65910030385565,
-   "U60:moduli_last": -4.776179003193697,
    "U55:knob_down": -4.044064107474026,
    "U53:a2_a3_meet": 3.0667099197149965,
    "U40:nu_inverse": 0.09192421833855327,
@@ -26323,13 +26322,13 @@
    "U60:moduli_axionDR": 0.00024756841338069414,
    "U57:cores": -0.0001371062476747638,
    "U48:lensing_S8_DES": -6.474654146160214e-05,
-   "U48:lensing_S8_Planck": -5.976603834056954e-05
+   "U48:lensing_S8_Planck": -5.976603834056954e-05,
+   "U48:lensing_S8_KiDS": -4.316436097440142e-05
   },
   "g_s": {
    "U40:nu_osc_scale": 2767.0903800924093,
    "U56:np": 498.94237284692935,
    "U55:knob_down": 164.34151151485946,
-   "U60:moduli_last": 104.7590312608329,
    "U53:a2_a3_meet": -19.094327703260426,
    "U4:n_s": 3.6029030358770666,
    "U40:nu_inverse": -1.9094856314495952,
@@ -26337,7 +26336,8 @@
    "U4:running": 0.04781045280188852,
    "U69:indirect_detection": -0.022699449608432305,
    "U57:cores": 0.0032114308423689523,
-   "U55:knob_up": -0.0016784572402770012
+   "U55:knob_up": -0.0016784572402770012,
+   "U60:moduli_axionDR": -0.0015060019389889754
   },
   "knob_MN3": {
    "U40:nu_osc_scale": -1220.496198134501,
@@ -26351,7 +26351,6 @@
    "U42:down_masses": -0.037095609817226496,
    "U69:indirect_detection": 0.022699449608432305,
    "U40:nu_inverse": -0.0067041142383305495,
-   "U60:moduli_last": -0.005034594836215984,
    "U60:moduli_axionDR": 0.002100057832410405,
    "U57:cores": -0.00019687877033419882,
    "U48:lensing_S8_DES": -0.00010444372222639932,
@@ -26403,11 +26402,7 @@
    "U56:np": -1871.538763725033
   },
   "knob_zGM": {
-   "U60:moduli_last": 2.7761151497367234,
    "U60:moduli_axionDR": -1.1577235046126277
-  },
-  "knob_zD": {
-   "U60:moduli_last": 0.00044541414687126985
   }
  },
  "light_dials": {
@@ -26522,13 +26517,6 @@
    "g_s": -0.0015060019389889754,
    "W0": 0.00024756841338069414
   },
-  "U60:moduli_last": {
-   "g_s": 104.7590312608329,
-   "W0": -4.776179003193697,
-   "knob_zGM": 2.7761151497367234,
-   "p": -0.005034594836215984,
-   "knob_zD": 0.00044541414687126985
-  },
   "U62:desi_dark_energy": {
    "knob_w0": -0.0851173579515505,
    "knob_wa": 0.022068742380720444
@@ -26583,8 +26571,8 @@
    {
     "pair": "radiation (extra N_eff)",
     "visible": 3.044,
-    "dark": 0.3703468376038558,
-    "ratio": 0.1216645327213718
+    "dark": 0.13405541100248422,
+    "ratio": 0.04403922831881873
    },
    {
     "pair": "Higgs mass [GeV]",
@@ -26680,7 +26668,6 @@
     "U55:knob_down",
     "U55:knob_up",
     "U57:cores",
-    "U60:moduli_last",
     "U74:katrin"
    ],
    [
@@ -28271,14 +28258,14 @@
   },
   "U44:reheating_T_rh_gt_5_MeV": {
    "kind": "bound",
-   "residual": 8.593723528411237e-101,
-   "margin": -23.041006227786685,
+   "residual": 1.3776921055589278e-145,
+   "margin": -33.35544287722444,
    "pull": null
   },
   "U44:PS_breaking_T_rh_lt_M_PS": {
    "kind": "bound",
-   "residual": 1.1732913237864337e-76,
-   "margin": -17.483665417083767,
+   "residual": 7.318718902591111e-32,
+   "margin": -7.169228767646009,
    "pull": null
   },
   "U44:moduli_volume_modulus_decays_before_BBN": {
@@ -28487,8 +28474,8 @@
   },
   "U60:moduli_last": {
    "kind": "bound",
-   "residual": 0.08283044632210079,
-   "margin": -0.24492584990385366,
+   "residual": 1.3844310822483477e-46,
+   "margin": -10.559362499341612,
    "pull": null
   },
   "U61:FIRAS": {
@@ -28781,8 +28768,8 @@
   },
   "U41:leptogenesis": {
    "kind": "bound",
-   "residual": 174.83665417083765,
-   "margin": 17.483665417083767,
+   "residual": 71.69228767646008,
+   "margin": 7.169228767646009,
    "pull": null
   },
   "U29:breaking_during_inflation": {
@@ -28985,8 +28972,8 @@
   },
   "U24:decoupling": {
    "kind": "bound",
-   "residual": 0.0009760859730554598,
-   "margin": -0.6931471805599453,
+   "residual": 2.0211322046635592e-20,
+   "margin": -4.534804400812958,
    "pull": null
   },
   "U24:Neff": {
