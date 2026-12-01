@@ -1522,3 +1522,11 @@ C172 step search (exploratory, PREREG_C172), every scale as M_P Vol^-k:
   a derivation target for the D7 lepton sector (G49). Chance of a 2 % near-fraction (q <= 6) per number is 79 %, so it is only a hint until derived.
 - Flavour log-ratios: 7 of 15 pairs near simple fractions (e.g. up/down lightest 5/3, up middle/lepton middle 2) - chance per pair 55 %: consistent with luck.
 - Ordinary particles sit at k 3.4-4.7: no step structure beyond the electroweak scale itself (k 3.44).
+
+## C173 — primes, vortex math, golden and silver ratios (exploratory, PREREG_C173) (2026-11-30)
+- Primes among the field's 15 integer counts: 4 (13 = h11, 3, 3, 2) vs ~6.7 expected -> no pattern (p = 0.96).
+- Golden ratio / silver ratio: 0 of 24 pure numbers within 2 % of a power (chance 3 % each) -> none.
+- Vortex (digital roots of the integer counts): 9 of 15 on the {3, 6, 9} axis vs 5 expected (p = 0.03). Digital root in {3,6,9} = divisible by 3; the field is built on threefold
+  symmetry (C^3/Z_3 point, three families, del Pezzo nodes), so this is the geometry's Z_3 showing through - explained, not new.
+- Structure noted (Danny's torus/vortex picture): the inflaton is the shape modulus tau of a torus; inflation ends at rho (the order-3 point of SL(2,Z)) and the dark-energy thread
+  settles at the image of i (order 2) - the only two stopping points of the torus's shape space: a threefold entry and a twofold (up/down) exit. Recorded as existing structure, not a claim.
