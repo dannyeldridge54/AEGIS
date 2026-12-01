@@ -86,9 +86,11 @@ def c_plasma_wall():   # C182
     import darkmirror as DM; r = DM.plasma_wall_control(); return dict(PASS=r['ok'], ratio=r['ratio'])
 def c_drift():   # C183: injected ruler drift beta = 0.01 recovered
     import sound as S; r = S.drift_control(); return dict(PASS=bool(r['ok']), beta_rec=float(r['beta_rec']))
+def c_neff():   # C184: CAMB r_drag at N_eff 3.044 = Planck control, falls with N_eff
+    import boltz as B; r = B.neff_control(); return dict(PASS=bool(r['ok']), r0=r['r0'], ratio_at_1=r['ratio_at_1'])
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

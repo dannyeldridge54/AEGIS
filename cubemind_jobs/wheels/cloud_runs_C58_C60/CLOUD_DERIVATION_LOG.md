@@ -1664,3 +1664,22 @@ On the wheel as **U58** (sound.py fit_drift). The control passes: an injected β
 **Reported, not scored:** on the w0/wa background the drift drops to β = −0.00016 ± 0.00014 (1.1σ). So "the ruler changes pitch" and "dark energy evolves" explain the same misfit. These data cannot tell them apart.
 
 **Return wave (the CMB's even, rarefaction peaks):** NOT TESTABLE here. The wheel reads θ* only (G35). It needs full spectra.
+
+## C184 — the fields act on each other: dark radiation → ruler → drift → H0 (PREREG C184, lock 0564819; 2026-11-30)
+On the wheel as **U59**. The control passes: CAMB r_drag at N_eff = 3.044 is 147.10 Mpc, equal to the Planck control, and it falls with N_eff (×0.968 at ΔN = 1).
+- Couple the dark wall's leftover heat (ΔN_eff) to the sound ruler, then fit the DESI DR2 + θ* data with ΔN_eff and h free (ΛCDM).
+- The result is **ΔN_eff = 0.154 and H0 = 69.5, with χ² 10.57** (it was 24.04 with no coupling, and 10.70 with the C183 drift).
+- With that ΔN_eff in place, the **drift vanishes: β = −0.000004 ± 0.00014 (0.0σ)**. U59:coupled is **IN** (ΔN_eff ≤ 0.3 allowance, drift < 2σ).
+
+**The chain, in words:**
+- A little of the reheating heat goes to the mirror side.
+- That makes extra dark radiation.
+- The extra radiation makes the sound ruler a bit shorter.
+- A shorter ruler explains the DESI-vs-CMB mismatch (the "pitch drift" of C183) and pushes H0 up from 68.05 to 69.5.
+
+**What the field needs:** branching = 0.0156 at the derived r. That is 1.6% of the reheating energy into the dark sector, inside the C152 limit of 3%. It is currently a knob (knob_branch) and is the next thing to derive.
+
+**Caveats:**
+- The fit uses compressed data (θ* only), so it can't see the CMB damping tail.
+- Planck alone gives N_eff = 2.99 ± 0.17. 3.20 sits about 1.2σ high, which is not excluded.
+- The same misfit is also absorbed by evolving dark energy (C183). These data cannot tell the two apart; the damping tail can.

@@ -10,12 +10,14 @@ DESI = [('BGS', 0.295, 'V', 7.942, 0.075, None, None, None),
         ('QSO', 1.484, 'MH', 30.512, 0.760, 12.817, 0.516, -0.500), ('Lya', 2.330, 'MH', 38.988, 0.531, 8.632, 0.101, -0.431)]
 TH = (1.04110, 0.00031)
 def REG(): return json.load(open(os.path.join(HERE, 'data_registry.json')))
-def model(h, om, ob, w0, wa, onu=0.00064):
-    Om = om/h/h; Or = 4.18e-5/h/h; Ol = 1 - Om - Or
+def model(h, om, ob, w0, wa, onu=0.00064, dN=0.0):
+    Om = om/h/h; Or = 4.18e-5/h/h*(1 + 0.2271*(3.044 + dN))/(1 + 0.2271*3.044); Ol = 1 - Om - Or   # C184: extra radiation dN
     def E(z):
         a = 1/(1 + z); return math.sqrt(Om*(1 + z)**3 + Or*(1 + z)**4 + Ol*a**(-3*(1 + w0 + wa))*math.exp(-3*wa*(1 - a)))
     DH = lambda z: C/(100*h)/E(z); DM = lambda z: quad(lambda x: C/(100*h)/E(x), 0, z, limit=200)[0]
     rd = 55.154*math.exp(-72.3*(onu + 0.0006)**2)/((om - onu)**0.25351*ob**0.12807)
+    if dN:
+        import boltz as B_; rd *= B_.rd_ratio(dN, ob, om - ob - onu)   # C184: CAMB-calibrated ruler shrink
     return DH, DM, rd
 def notes(h, om, ob, w0, wa):
     DH, DM, rd = model(h, om, ob, w0, wa); out = []
@@ -66,8 +68,8 @@ if __name__ == '__main__':
     json.dump(dict(u50={k: float(v) for k, v in u.items()}, breath={k: float(v) for k, v in b.items()}), open(os.path.join(HERE, 'cloud_runs', f'C128_sound_{cand}.json'), 'w'), indent=1)
 
 # ---- C183: does the ruler drift with time? r_d(z) = r_d (1 + beta ln(1+z)) ----
-def chi2_drift(h, om, ob, w0, wa, beta, data=None):
-    DH, DM, rd = model(h, om, ob, w0, wa); c = 0.0; f = lambda z: rd*(1 + beta*math.log(1 + z))
+def chi2_drift(h, om, ob, w0, wa, beta, data=None, dN=0.0):
+    DH, DM, rd = model(h, om, ob, w0, wa, dN=dN); c = 0.0; f = lambda z: rd*(1 + beta*math.log(1 + z))
     for name, z, kind, a, sa, b, sb, r in (data or DESI):
         R_ = f(z)
         if kind == 'V': c += (((z*DM(z)**2*DH(z))**(1/3)/R_ - a)/sa)**2
@@ -101,3 +103,21 @@ def u58(w0_thread, wa_thread):
     R = REG(); om, ob = R['omega_m'][0], R['omega_b'][0]; t = fit_drift(om, ob, w0_thread, wa_thread); l = fit_drift(om, ob, -1.0, 0.0)
     z = abs(t['beta'])/t['sigma']
     return dict(beta_drift=t['beta'], sigma_drift=t['sigma'], beta_drift_LCDM=l['beta'], sigma_drift_LCDM=l['sigma'], light_drift=0.0 if z < 2 else (1.0 if z < 3 else 2.0))
+
+# ---- C184: dark radiation shrinks the ruler; does it absorb the drift? ----
+def fit_coupled(om, ob, w0=-1.0, wa=0.0):
+    from scipy.optimize import minimize, minimize_scalar
+    F = lambda x: chi2_drift(x[0], om, ob, w0, wa, 0.0, dN=min(max(x[1], 0.0), 1.0)) + (1e4*(x[1]-1)**2 if x[1] > 1 else 0) + (1e4*x[1]**2 if x[1] < 0 else 0)
+    best = min((minimize(F, [h0, n0], method='Nelder-Mead', options=dict(xatol=1e-6, fatol=1e-8, maxiter=3000)) for h0 in (0.67, 0.70) for n0 in (0.05, 0.5)), key=lambda r: r.fun)
+    h, dN = best.x; dN = min(max(dN, 0.0), 1.0)
+    G = lambda b: minimize_scalar(lambda hh: chi2_drift(hh, om, ob, w0, wa, b, dN=dN), bounds=(0.55, 0.85), method='bounded')
+    bs = np.linspace(-0.0015, 0.0010, 51); prof = [G(b).fun for b in bs]; i = int(np.argmin(prof)); bb = bs[max(1, min(i, 49))]
+    e = 2e-4; p0 = G(bb).fun; c2 = (G(bb + e).fun - 2*p0 + G(bb - e).fun)/e**2
+    from scipy.optimize import minimize_scalar as ms
+    bref = ms(lambda b: G(b).fun, bounds=(bb - 3e-4, bb + 3e-4), method='bounded').x
+    return dict(dNeff=dN, h=h, chi2=best.fun, beta=bref, sigma=math.sqrt(2/c2) if c2 > 0 else float('inf'))
+def u59(w0_thread, wa_thread):
+    R = REG(); om, ob = R['omega_m'][0], R['omega_b'][0]; r = fit_coupled(om, ob, w0_thread, wa_thread); z = abs(r['beta'])/r['sigma']
+    ok = r['dNeff'] <= 0.3
+    return dict(dNeff_coupled=r['dNeff'], H0_coupled=100*r['h'], beta_coupled=r['beta'], sigma_coupled=r['sigma'],
+                light_coupled=0.0 if (ok and z < 2) else (1.0 if (ok and z < 3) else 2.0))
