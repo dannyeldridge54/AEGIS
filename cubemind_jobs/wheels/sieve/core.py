@@ -23,7 +23,7 @@ class Core:
         self.g = WH._board(); self.B = self.g['B']
         if not hasattr(self.B, '_values0'): self.B._values0 = dict(self.B.values)
         self.tables = dict(ifx={}, abs_of={}); self.fns = {}; self.memo = {}; self.stats = dict(calls=0, hits=0, seconds=0.0)
-        self.unit_of = {}; self.override = {}; self._ctx = ''; self._instrument()
+        self.unit_of = {}; self.override = {}; self._ctx = ''; self._uctx = {}; self._instrument()   # _uctx: per-unit memo context (C344 speed-up: only overridden units miss the memo)
     def _instrument(self):
         """re-compile, with recording comparisons, every top-level function of live_board.py (into the board namespace) and of each helper module the units use"""
         import ast, importlib, textwrap
@@ -79,7 +79,7 @@ class Core:
                     ins, outs = self.B._io(n)
                     if all(i in vals for i in ins):
                         if n in self.fns:
-                            key = (n, self._ctx, tuple(repr(vals[i]) for i in ins)); self.stats['calls'] += 1
+                            key = (n, self._ctx, self._uctx.get(n.split()[0], ''), tuple(repr(vals[i]) for i in ins)); self.stats['calls'] += 1
                             hit = self.memo.get(key)
                             if hit is None:
                                 t0 = time.perf_counter(); RS.start()

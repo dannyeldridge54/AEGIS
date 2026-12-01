@@ -8,6 +8,7 @@
 Every step is a toggle (STEPS). Wire knobs are DIAGNOSTICS (what physics would have to supply), never adoptions: nothing is written to the board.
 Teeth: (1) wire factor 1 reproduces the board exactly; (2) a light broken on purpose (b_tau, knob x1.6) is stepped back IN."""
 import json, math, os
+_DIALS = {}
 STEPS = dict(place=True, twist=True, connect=True, contain=True)
 CAND, STATE = 'quiver_onehost_lbu', 'cloud_runs/C191_fitall_quiver_onehost_lbu.json'
 
@@ -19,7 +20,9 @@ def unit_of(C, light):
 def evaluate(C, st, wires=None, glob=None, cand=CAND):
     """wires: {(unit, input): factor} local; glob: {dial: factor} applied to the dial before the spin (every reader sees it)"""
     wires, glob = dict(wires or {}), dict(glob or {})
-    d, F = C.dials(cand, st)
+    dk = (cand, repr(sorted(st.items())))
+    if _DIALS.get('k') != dk: _DIALS.update(k=dk, v=C.dials(cand, st))   # C344: dials computed once per state, not per probe
+    d, F = dict(_DIALS['v'][0]), _DIALS['v'][1]
     for k, f in glob.items():
         if isinstance(d.get(k), (int, float)): d[k] = d[k]*f
     by = {}
@@ -27,9 +30,9 @@ def evaluate(C, st, wires=None, glob=None, cand=CAND):
     def wrap(n, sc):
         fn = C.fns[n]; return lambda **kw: fn(**{k: (v*sc[k] if k in sc and isinstance(v, (int, float)) and not isinstance(v, bool) else v) for k, v in kw.items()})
     C.override = {u.split()[0]: wrap(u, sc) for u, sc in by.items()}
-    C._ctx = 'step:' + repr(sorted(wires.items())) + repr(sorted(glob.items()))
+    C._uctx = {u.split()[0]: 'step:' + repr(sorted(sc.items())) for u, sc in by.items()}   # only wrapped units miss the memo; glob dials change inputs, so memo stays exact
     try: done, recs, vals = C.spin(d)
-    finally: C.override = {}; C._ctx = ''
+    finally: C.override = {}; C._uctx = {}
     return C._finish(done, recs, vals, d, F)
 
 def _m(e, l):
