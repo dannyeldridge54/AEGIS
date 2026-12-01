@@ -204,6 +204,15 @@ beta_calibrated, cS, c_H, c_tree, rho_w.
 14. **Kill criteria** for every forecast.
 
 ## 6. Build order (each step has its exit check)
+
+**Status 09:10 CT:** steps 2–4 and 7–8 are now done inside THE SIEVE (SIEVE_DESIGN.md sections 2 and 4):
+- the residual rewriter;
+- Jacobian, Fisher, the toy control and the 4 controls;
+- LM fit, Schur and global goodness of fit;
+- the knob taxonomy, ledger and needs-geometry split;
+- one automatic runner and SYSTEM_MAP.json.
+
+Steps 5 and 6 are not done: leave-one-sector-out, and priors/evidence (Laplace evidence exists per rail in the intake) plus kill criteria with verified experiment σ. Step 1 (geometry engine) is still open; the O3 worker stays stopped unless Danny asks.
 0. **SYSTEM_MAP.json schema; Fisher-threshold prereg; kill-criteria template; verify and commit C278; registry date fixes (A_s re-check; fibre benchmarks tagged as constants).**
    - Exit: the schema is committed; the prereg is hashed; metronome and dupes run clean; C278 is committed with that evidence; the freshness list is empty.
 1. **Geometry engine, plus the physics batch in parallel** (barrier depth, A_s, DE–DM coupling; one prereg; agent + main under the lock).

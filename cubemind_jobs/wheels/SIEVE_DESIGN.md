@@ -119,3 +119,39 @@ Re-read against the inventory loose ends, the FISHER_PLAN sections (0–14 + S15
 | 7 | `sieve/run.py` | Event-driven runner: hash watch → dirty → rescore → refit when the residuals moved; time box; machine lock; replaces the auto tracks after parity | One end-to-end automatic pass; old tracks stopped only after parity PASS |
 
 **Build order:** 1 → 2 → 3 (parity gate) → 4 → 5 → 6 → 7. Each module is committed with its exit check result.
+
+## 3. Engine progress, checked right before building (08:55 CT)
+
+**Composer sheets (07:54–08:01)**
+- All four show fitall as failed. That was the pre-C278 frozen-knob crash.
+- A fresh fitall on lbu at 08:55 runs clean: score 12, not IN = O3_poles, lvs_barrier, scalar_axion (all EDGE).
+
+**Fitted scores of record:** lbu 12 · one-host 60 · blow-up 72 · mirror 148.
+
+**Pinch state:** frozen knobs 3–6 per candidate. Every solid lock is inactive, because its signature is stale after C280–C286 changed code and data; this is by design (C276).
+
+**Tracks:** two auto tracks running nonstop on a 2-core machine (fast turn about 79 s; the composer about 90 s per candidate). Teeth all PASS.
+
+## 4. Build results (exit checks)
+
+| # | Module | Exit check result |
+|---|---|---|
+| 1 | graph.py + rails.py | SYSTEM_MAP.json v2 written for 4 candidates (lights with residual kind, sector, wall kind, held_by; dials with knob kind; J edges; Fisher; ledger; rails; unit graph). Rails switch in ms (lbu inflaton: loopblowup 12 / blowup 40 / serapis 28) |
+| 2 | residuals.py | Sign control PASS on all 4. Per candidate: 23 pulls, 64–73 bounds, 38 conditions, 53–57 discrete (listed; the next step is for units to emit their pulls) |
+| 3 | core.py | **PARITY PASS:** the same lights and score as lungs.score at all 4 fitted states. Cold 1 s, warm 2–30 ms |
+| 4 | fit.py | Toy control PASS (error 1e-9). Full LM + Fisher per candidate in 3–16 s. lbu: n_eff 6 of 42 free dials; χ²/dof 1.62 over 18 pulls (p 0.08); centre-only σ reported |
+| 5 | intake.py | C286 re-entered as a spec reproduces field.py exactly on lbu (two-way 0.0; refit identical). A spec with an unknown symbol stops at F0; a wrong control stops at F1 |
+| 6 | report.py | SIEVE_REPORT.md: scoreboard, ledger, top-down / bottom-up / side-to-side, forecast bands with kill values. The experiment σ values are design goals still to be verified before any kill is locked |
+| 7 | run.py + cycle.py | One full cycle in 112 s: parity, fits (27 s for 4 candidates), report and map, bookkeeping, controls 37 PASS, teeth all PASS, no drift. **09:05: the two auto tracks are stopped and the sieve runner is the single automatic track** (it sleeps when nothing changes) |
+
+## 5. Operating notes
+- **Start the runner:** `python -m sieve.run --every 60 --hours 1.95` (time-boxed; restart before the box ends).
+- **Run one cycle:** `python -m sieve.run --once`.
+- **Intake:** drop a JSON spec in `sieve/specs/queue/` and it is examined in the next cycle. Examples are in `sieve/specs/`; `"dry": true` keeps a test out of the rules folder.
+- **Scheduled reminders still carry their pre-sieve text.** Editing them was refused here. When the restart reminder fires, restart `sieve.run`, not auto.py. When the 10:00 self-balancing task fires, build only the click-through page on SYSTEM_MAP.json, SIEVE_REPORT.json and UFE_INVENTORY.json; the inventory, the balancing and the runner already exist.
+- **Still open:**
+  - discrete lights → emitted pulls;
+  - C287 (DES-Dovekie) → a data rail through regcache.slot and U18/U62 (locked, paused);
+  - O4 symmetric fraction;
+  - verified experiment σ for kill values;
+  - the geometry engine (h21±, O3 count; the O3 worker is not to be restarted unless Danny asks).
