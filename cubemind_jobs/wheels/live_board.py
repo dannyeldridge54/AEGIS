@@ -178,6 +178,7 @@ def u4(C, dN_eff):
         terms = [(tab['ids'][k], tab['kinds'][k], float(ours[k]), float(pv[k]) if tab['kinds'][k] == 'gauss' else tab['pv'][i][k]) for k in range(len(tab['ids']))]
         pY, pD = float(sp['Yp'](x)), float(sp['DH'](x))
     out = {}; p = {tid: (pvv if kind == 'gauss' else ('ok' if pvv >= 0.5 else 'no')) for tid, kind, _, pvv in terms}; p['pull_Yp'] = pY; p['pull_DH'] = pD
+    out.update({'margin_' + tid: math.log(0.5/max(pvv, 1e-300)) for tid, kind, _, pvv in terms if kind != 'gauss' and isinstance(pvv, (int, float))})   # sieve companions: bound terms pass when p >= 0.5 (margin > 0 = violated)
     ev = dict(terms=[dict(id=tid, kind=kind, ours=o_) for tid, kind, o_, _ in terms])
     for t in ev['terms']:
         pv = p.get(t['id']); out[t['id']] = t['ours']
@@ -217,7 +218,7 @@ def u70(M_s_in):   # C279 stellar cooling / SN1987A for the closed-string QCD ax
 def u73(M_s_in):   # C279 black-hole superradiance: stellar-mass BH spins exclude 3e17 < f_a < 1e19 GeV (original); revised excludes m_a <~ 6e-12 eV
     R = __import__('regcache').load(); fa = M_s_in; lo, hi = R['superrad_fa_lo'][0], R['superrad_fa_hi'][0]; ma = 5.69e-6*(1e12/max(fa, 1e-30))
     in_orig = lo < fa < hi; in_rev = ma < R['superrad_ma_revised'][0]
-    return dict(superrad_margin=min(lo/fa, fa/hi) if not in_orig else 0.0, light_superradiance=L['OUT'] if (in_orig and in_rev) else (L['EDGE'] if in_orig else L['IN']))
+    return dict(superrad_margin=min(lo/fa, fa/hi) if not in_orig else 0.0, margin_superradiance=min(math.log(fa/lo), math.log(hi/fa)), light_superradiance=L['OUT'] if (in_orig and in_rev) else (L['EDGE'] if in_orig else L['IN']))
 def u74(sum_mnu_eV):   # C279 KATRIN: m_beta <= sum m_nu; sufficient test
     R = __import__('regcache').load(); return dict(light_katrin=L['IN'] if sum_mnu_eV < R['katrin_mnu'][0] else L['EDGE'])
 def u67(M_S):   # C282 FCNC b -> s gamma: heavy states at >= M_S shift the rate by (M_W/M_S)^2
@@ -587,7 +588,7 @@ def u62(w0_thread, wa_thread):
     """C189: the three DESI DR2 + CMB + SN dark-energy fits (2503.14738) as one lens - how far the field's dark energy sits from each (2-dof sigma)."""
     from scipy.stats import chi2 as _c2, norm as _n
     R_ = __import__('regcache').load(); out = {}; worst = 0.0
-    for tag, k in (('DESY5', 'DESI_w0wa_DESY5'), ('PantheonP', 'DESI_w0wa_PantheonP'), ('Union3', 'DESI_w0wa_Union3')):
+    for tag, k in (('DESY5', __import__('regcache').slot('DES_SN', 'DESI_w0wa_DESDovekie')), ('PantheonP', 'DESI_w0wa_PantheonP'), ('Union3', 'DESI_w0wa_Union3')):   # C287: the DES slot is a data rail (default DES-Dovekie 2511.07517; DES-SN5YR kept as the other option)
         (w0, wa), (s0, sa), src = R_[k][0], R_[k][1], R_[k][2]; rho = float(src.split('rho ')[1].split(',')[0].rstrip(')'))
         v = np.array([w0_thread - w0, wa_thread - wa]); C = np.array([[s0*s0, rho*s0*sa], [rho*s0*sa, sa*sa]]); d2 = float(v @ np.linalg.solve(C, v))
         sig = float(_n.isf(_c2.sf(d2, 2)/2)); out['desi_sigma_' + tag] = sig; worst = max(worst, sig)
@@ -668,9 +669,9 @@ def u18(w0_thread, wa_thread, rho_w):
     """DESI DR2+CMB with three SN sets; rho per set = D1627 calibration to DESI Table VI (-0.55, -0.54, -0.59; sourced, repo).
     Full-likelihood verdict lives in D1636 (beats LCDM on all three, not competitive with w0wa). rho_w dial overrides only if set away from -0.85."""
     res = {}
-    R_ = __import__('regcache').load(); ASY = {'PantheonP': (0.22, 0.19), 'Union3': (0.31, 0.27), 'DESY5': (0.23, 0.20)}   # C239: centres and sigma_w0 from the registry (as U62); the asymmetric w_a errors of 2503.14738 kept here (the registry holds their mean)
+    R_ = __import__('regcache').load(); ASY = {'PantheonP': (0.22, 0.19), 'Union3': (0.31, 0.27), 'DESY5': (0.23, 0.20) if __import__('regcache').slot('DES_SN', 'DESI_w0wa_DESDovekie') == 'DESI_w0wa_DESY5' else (0.21, 0.21)}   # C239: centres and sigma_w0 from the registry (as U62); the asymmetric w_a errors of 2503.14738 kept here (the registry holds their mean)
     for nm in ('PantheonP', 'Union3', 'DESY5'):
-        (c0, ca), (s0, _sa) = R_['DESI_w0wa_' + nm][0], R_['DESI_w0wa_' + nm][1]; su, sd = ASY[nm]
+        _k = __import__('regcache').slot('DES_SN', 'DESI_w0wa_DESDovekie') if nm == 'DESY5' else 'DESI_w0wa_' + nm; (c0, ca), (s0, _sa) = R_[_k][0], R_[_k][1]; su, sd = ASY[nm]   # C287 data rail
         rho = rho_w if abs(rho_w + 0.85) > 1e-9 else {'PantheonP': -0.55, 'Union3': -0.54, 'DESY5': -0.59}[nm]
         z0 = (w0_thread - c0)/s0; da = wa_thread - ca; za = da/(su if da > 0 else sd)
         d = (z0*z0 - 2*rho*z0*za + za*za)/(1 - rho*rho); res['dchi2_' + nm] = d; res['rho_' + nm] = rho

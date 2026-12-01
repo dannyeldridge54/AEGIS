@@ -36,30 +36,30 @@ def contain(m32, Vol, seq_power, tanb, M_PS, f_a=0.0):
     return rows
 def rails(M_s, H_INF, M_PS, T_rh, m32, Vol, f_a, theta_a, Om_axion):
     R = REG(); rows = []
-    def add(epoch, check, cls, ok, val, note=''): rows.append(dict(epoch=epoch, check=check, cls=cls, light=(0.0 if ok == 1 else 2.0 if ok == 0 else 1.0), val=val, note=note))
-    add('inflation', 'H_inf < M_s (EFT)', 'disc', 1 if H_INF < M_s else 0, H_INF/M_s)
-    add('reheating', 'T_rh > 5 MeV (BBN start)', 'disc', 1 if T_rh > 5e-3 else 0, T_rh)
-    add('PS breaking', 'T_rh < M_PS (not restored)', 'disc', 1 if T_rh < M_PS else 0, M_PS/T_rh)
+    def add(epoch, check, cls, ok, val, note='', margin=None, pull=None): rows.append(dict(epoch=epoch, check=check, cls=cls, light=(0.0 if ok == 1 else 2.0 if ok == 0 else 1.0), val=val, note=note, margin=margin, pull=pull))   # sieve companions: margin > 0 = violated (log ratio), pull = signed pull
+    add('inflation', 'H_inf < M_s (EFT)', 'disc', 1 if H_INF < M_s else 0, H_INF/M_s, margin=math.log(H_INF/M_s))
+    add('reheating', 'T_rh > 5 MeV (BBN start)', 'disc', 1 if T_rh > 5e-3 else 0, T_rh, margin=math.log(5e-3/T_rh))
+    add('PS breaking', 'T_rh < M_PS (not restored)', 'disc', 1 if T_rh < M_PS else 0, M_PS/T_rh, margin=math.log(T_rh/M_PS))
     mv = m32/math.sqrt(Vol); G = mv**3/(16*math.pi*MP**2); Td = 0.55*math.sqrt(G*MP)
-    add('moduli', 'volume modulus decays before BBN', 'disc', 1 if Td > 5e-3 else 0, Td, 'm_vol ~ m32/sqrt(Vol)')
+    add('moduli', 'volume modulus decays before BBN', 'disc', 1 if Td > 5e-3 else 0, Td, 'm_vol ~ m32/sqrt(Vol)', margin=math.log(5e-3/Td))
     G32 = m32**3/(MP**2*4*math.pi); T32 = 0.55*math.sqrt(G32*MP)
-    add('gravitino', 'decays before BBN', 'disc', 1 if T32 > 5e-3 else 0, T32)
-    add('electroweak', 'M_PS > 160 GeV', 'disc', 1 if M_PS > 160 else 0, M_PS)
+    add('gravitino', 'decays before BBN', 'disc', 1 if T32 > 5e-3 else 0, T32, margin=math.log(5e-3/T32))
+    add('electroweak', 'M_PS > 160 GeV', 'disc', 1 if M_PS > 160 else 0, M_PS, margin=math.log(160/M_PS))
     # elements
     _f = globals().get('KNOB_LI7', 0.0) or 1.0; pLi = (R['Li7_H_SBBN'][0]/_f - R['Li7_H'][0])/math.hypot(R['Li7_H_SBBN'][1]/_f, R['Li7_H'][1])
-    add('BBN elements', 'Li7/H (SBBN, no late decays)', 'disc', 1 if abs(pLi) <= 2 else (-1 if abs(pLi) <= 3 else 0), pLi, 'lithium problem: field adds nothing after BBN')
+    add('BBN elements', 'Li7/H (SBBN, no late decays)', 'disc', 1 if abs(pLi) <= 2 else (-1 if abs(pLi) <= 3 else 0), pLi, 'lithium problem: field adds nothing after BBN', pull=pLi)
     # C143: the same lithium with stellar diffusion (separate container; the raw lens above stays as locked in C115)
     pLd = (math.log10(R['Li7_H_SBBN'][0]) - math.log10(R['Li7_H_diffusion'][0]))/math.hypot(R['Li7_H_diffusion'][1], R['Li7_H_SBBN'][1]/R['Li7_H_SBBN'][0]/math.log(10))
-    add('BBN elements', 'Li7/H with stellar diffusion', 'disc', 1 if abs(pLd) <= 2 else (-1 if abs(pLd) <= 3 else 0), pLd, 'Korn 2006 depletion-corrected')
+    add('BBN elements', 'Li7/H with stellar diffusion', 'disc', 1 if abs(pLd) <= 2 else (-1 if abs(pLd) <= 3 else 0), pLd, 'Korn 2006 depletion-corrected', pull=pLd)
     # light
     Trec = R['T_cmb'][0]*8.617e-5*(1 + R['z_star'][0])
     add('recombination', 'T_cmb (1+z*) ~ 0.26 eV', 'inherited', 1 if abs(Trec - 0.2595) < 0.01 else 0, Trec)
     # dark proportions
     rc = R['omega_c'][0]/R['omega_b'][0]
     pc = (Om_axion - R['omega_c'][0])/R['omega_c'][1] if Om_axion > 0 else None
-    add('dark matter', 'Omega_c h2 from the field (axion)', 'disc' if pc is not None else 'open', (1 if abs(pc) <= 2 else -1 if abs(pc) <= 3 else 0) if pc is not None else -1, Om_axion, 'Omega_c/Omega_b data = %.2f; eta_B not derived -> ratio open' % rc)
+    add('dark matter', 'Omega_c h2 from the field (axion)', 'disc' if pc is not None else 'open', (1 if abs(pc) <= 2 else -1 if abs(pc) <= 3 else 0) if pc is not None else -1, Om_axion, 'Omega_c/Omega_b data = %.2f; eta_B not derived -> ratio open' % rc, pull=pc)
     _ol = globals().get('KNOB_OL', 0.0)
-    if _ol: _pl = (_ol - R['Omega_L'][0])/R['Omega_L'][1]; add('dark energy', 'Omega_Lambda', 'disc', 1 if abs(_pl) <= 2 else (-1 if abs(_pl) <= 3 else 0), _pl, 'C162 knob: vacuum energy the uplift/thread must give')
+    if _ol: _pl = (_ol - R['Omega_L'][0])/R['Omega_L'][1]; add('dark energy', 'Omega_Lambda', 'disc', 1 if abs(_pl) <= 2 else (-1 if abs(_pl) <= 3 else 0), _pl, 'C162 knob: vacuum energy the uplift/thread must give', pull=_pl)
     else: add('dark energy', 'Omega_Lambda', 'open', -1, R['Omega_L'][0], 'not derived (cosmological constant); w0-wa thread is U18')
     return rows
 def atoms(thread_static):
@@ -90,10 +90,17 @@ def ladder():
     out['H2_BO']['predicted_step'] = -lg(k); out['H2_BO']['step_light'] = 0.0 if abs(out['H2_BO']['mean'] + lg(k)) <= 0.3 else 2.0
     return out
 def board_u47(thread_static):
-    o = ladder(); return dict(light_chain_energy_lattice=o['chain_energy']['light'], light_chain_length_lattice=o['chain_length']['light'],
-                              light_H2_BO_lattice=o['H2_BO']['light'], light_H2_BO_step=o['H2_BO']['step_light'])
+    o = ladder(); k = math.sqrt(REG()['me_over_mp'][0]*2)
+    return dict(light_chain_energy_lattice=o['chain_energy']['light'], light_chain_length_lattice=o['chain_length']['light'],
+                light_H2_BO_lattice=o['H2_BO']['light'], light_H2_BO_step=o['H2_BO']['step_light'],
+                margin_chain_energy_lattice=math.log(o['chain_energy']['rms']/0.3), margin_chain_length_lattice=math.log(o['chain_length']['rms']/0.3),
+                margin_H2_BO_lattice=math.log(o['H2_BO']['rms']/0.3), margin_H2_BO_step=math.log(max(abs(o['H2_BO']['mean'] + math.log10(k)), 1e-300)/0.3))   # sieve companions (C281 margins)
 def board_u46(thread_static):
-    return {'light_' + r['name'].split(' (')[0].replace(' ', '_').replace('/', '_'): r['light'] for r in atoms(thread_static)}
+    out = {}
+    for r in atoms(thread_static):
+        k = r['name'].split(' (')[0].replace(' ', '_').replace('/', '_'); out['light_' + k] = r['light']
+        if r['cls'] != 'open': out['pull_' + k] = r['pull']   # sieve companion
+    return out
 def board_u43(m32, Vol, seq_power, tanb_in, M_PS, M_s_in, knob_n_dark=0.0):
     global KNOB_N_DARK; KNOB_N_DARK = knob_n_dark   # C162 knob
     rows = contain(m32, Vol, seq_power, tanb_in, M_PS, f_a=M_s_in)
@@ -102,6 +109,7 @@ def board_u43(m32, Vol, seq_power, tanb_in, M_PS, M_s_in, knob_n_dark=0.0):
         if r['cls'] == 'inherited': continue      # carried, not tested: listed in the container, no light
         k = 'light_' + (r['species'] + '_' + r['prop']).replace(' ', '_').replace('-', '_').replace('>', '').replace(',', '').replace('(', '').replace(')', '')
         out[k] = r['light']
+        if r['cls'] != 'open': out['pull_' + k[6:]] = r['pull']   # sieve companion (the signed pull behind the light)
     return out
 def board_u44(M_s_in, H_INF, M_PS, T_rh, m32, Vol, theta_a, knob_Li7=0.0, knob_OmegaL=0.0):
     global KNOB_LI7, KNOB_OL; KNOB_LI7, KNOB_OL = knob_Li7, knob_OmegaL   # C162 knobs
@@ -109,7 +117,9 @@ def board_u44(M_s_in, H_INF, M_PS, T_rh, m32, Vol, theta_a, knob_Li7=0.0, knob_O
     rows = rails(M_s_in, H_INF, M_PS, T_rh, m32, Vol, fa, th, Om); out = {}
     for r in rows:
         if r['cls'] == 'inherited': continue
-        out['light_' + (r['epoch'] + '_' + r['check'].split(' (')[0]).replace(' ', '_').replace('<', 'lt').replace('>', 'gt').replace('/', '').replace('~', '').replace('.', '')[:40]] = r['light']
+        k = (r['epoch'] + '_' + r['check'].split(' (')[0]).replace(' ', '_').replace('<', 'lt').replace('>', 'gt').replace('/', '').replace('~', '').replace('.', '')[:40]; out['light_' + k] = r['light']
+        if r.get('pull') is not None: out['pull_' + k] = r['pull']   # sieve companions
+        elif r.get('margin') is not None: out['margin_' + k] = r['margin']
     return out
 if __name__ == '__main__':
     sys.path.insert(0, HERE); import field as FD

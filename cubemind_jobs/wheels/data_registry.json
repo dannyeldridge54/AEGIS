@@ -136,7 +136,7 @@
   ],
   "DESI DR2+CMB (rho -0.59, D1627)",
   "2025-03",
-  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): DESI DR2 still the latest"
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): DESI DR2 still the latest; superseded in the DES slot by DES-Dovekie (C287, 2511.07517), kept as the other data-rail option"
  ],
  "m_h": [
   125.13,
@@ -802,5 +802,6 @@
  "MW_meas": [80.3625, 0.0077, "LHC-TeV MW WG May 2026 (excl. CDF 2022), PDG RPP 2026 W-mass review; GeV", "2026-05"],
  "MW_SM": [80.357, 0.006, "PDG RPP 2026 EW review (de Blas, Dittmaier, Kogler): fit excluding m_W and Gamma_W; GeV", "2026-05"],
  "Bsmumu_meas": [3.34e-09, 2.7e-10, "PDG RPP 2026 CKM review world average", "2026-05"],
- "Bsmumu_SM": [3.64e-09, 1.2e-10, "arXiv:2407.03810 abstract (SM prediction)", "2024-07"]
+ "Bsmumu_SM": [3.64e-09, 1.2e-10, "arXiv:2407.03810 abstract (SM prediction)", "2024-07"],
+ "DESI_w0wa_DESDovekie": [[-0.803, -0.72], [0.054, 0.21], "DES-Dovekie recalibration + DESI DR2 BAO + CMB, arXiv:2511.07517 abstract (rho -0.59, assumed = DES-SN5YR D1627 calibration; C287)", "2025-11"]
 }

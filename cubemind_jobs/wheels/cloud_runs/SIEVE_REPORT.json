@@ -1,40 +1,40 @@
 {
- "generated": "2026-12-01 09:32",
+ "generated": "2026-12-01 09:36",
  "candidates": {
   "quiver_onehost_lbu": {
    "score": 12,
-   "phi": 25.874959340729866,
+   "phi": 34.94803402191584,
    "not_in": {
     "U36:O3_poles": "EDGE",
     "U39:lvs_barrier": "EDGE",
     "U63:scalar_axion": "EDGE"
    },
    "fisher": {
-    "n_eff": 6,
-    "chi2_dof": 1.6154508417415112,
-    "p_value": 0.07964221891240414,
-    "n_pulls": 18,
-    "edge_expected": 0.7704,
+    "n_eff": 9,
+    "chi2_dof": 1.2373253009339802,
+    "p_value": 0.19893923997668003,
+    "n_pulls": 32,
+    "edge_expected": 1.3696,
     "centre_only_sigma": {
-     "W0": 45.34365194211904,
-     "dark_mismatch": Infinity,
-     "g_s": 0.2774932714759698,
+     "W0": 45.34253485032997,
+     "dark_mismatch": 498.3905654474004,
+     "g_s": 0.2774932062073235,
      "lamHD": Infinity,
      "mp_scale": Infinity,
-     "p": 475.1295352747594,
+     "p": 475.11780591733145,
      "theta2_D": Infinity,
      "thread_amp": Infinity
     }
    },
    "ledger": {
     "free_dials": 42,
-    "dead": 27,
-    "live_dials": 15,
-    "stiff": 6,
-    "residuals": 105,
-    "pulls": 18,
-    "residuals_no_knob": 81,
-    "residuals_knob_held": 24
+    "dead": 23,
+    "live_dials": 19,
+    "stiff": 9,
+    "residuals": 103,
+    "pulls": 32,
+    "residuals_no_knob": 75,
+    "residuals_knob_held": 28
    },
    "top_down": {
     "W0": [
@@ -54,7 +54,7 @@
     "dark_mismatch": [
      [
       1.0,
-      "S13"
+      "S11"
      ],
      [
       0.0,
@@ -62,7 +62,7 @@
      ],
      [
       0.0,
-      "S11"
+      "S13"
      ]
     ],
     "g_s": [
@@ -129,6 +129,18 @@
       ]
      ]
     },
+    "U43:neutron_lifetime_bottle": {
+     "residual": 1.686,
+     "light": "IN",
+     "kind": "pull",
+     "moved_by": "nothing (no free dial moves it: a physics wall)"
+    },
+    "U44:BBN_elements_Li7H_with_stellar_diffusion": {
+     "residual": 1.907,
+     "light": "IN",
+     "kind": "pull",
+     "moved_by": "nothing (no free dial moves it: a physics wall)"
+    },
     "U48:lensing_S8_DES": {
      "residual": 1.731,
      "light": "IN",
@@ -184,7 +196,7 @@
    },
    "side_to_side": [
     {
-     "lam": 9656990.893669244,
+     "lam": 9656990.9039189,
      "dials": [
       [
        "g_s",
@@ -211,7 +223,7 @@
      ]
     },
     {
-     "lam": 5242409.68133091,
+     "lam": 5242409.681834656,
      "dials": [
       [
        "knob_q_down",
@@ -238,7 +250,30 @@
      ]
     },
     {
-     "lam": 206.677264809043,
+     "lam": 3002.439482079364,
+     "dials": [
+      [
+       "knob_OmegaL",
+       -1.0
+      ],
+      [
+       "knob_q_up",
+       0.0
+      ],
+      [
+       "knob_q_down",
+       0.0
+      ]
+     ],
+     "sectors": [
+      [
+       1.0,
+       "S12"
+      ]
+     ]
+    },
+    {
+     "lam": 206.6772648090435,
      "dials": [
       [
        "knob_S8",
@@ -261,7 +296,53 @@
      ]
     },
     {
-     "lam": 78.21268511237221,
+     "lam": 138.4631461519057,
+     "dials": [
+      [
+       "knob_n_dark",
+       -1.0
+      ],
+      [
+       "knob_eps_down",
+       -0.0
+      ],
+      [
+       "knob_eps_lepton",
+       0.0
+      ]
+     ],
+     "sectors": [
+      [
+       1.0,
+       "S14"
+      ]
+     ]
+    },
+    {
+     "lam": 98.87172028297338,
+     "dials": [
+      [
+       "knob_Li7",
+       -1.0
+      ],
+      [
+       "knob_B",
+       0.0
+      ],
+      [
+       "knob_q_up",
+       -0.0
+      ]
+     ],
+     "sectors": [
+      [
+       1.0,
+       "S6"
+      ]
+     ]
+    },
+    {
+     "lam": 78.21459071412502,
      "dials": [
       [
        "knob_MN3",
@@ -288,19 +369,19 @@
      ]
     },
     {
-     "lam": 12.07276259944699,
+     "lam": 12.072762599444276,
      "dials": [
       [
        "knob_zGM",
-       1.0
+       -1.0
       ],
       [
        "W0",
-       0.0
+       -0.0
       ],
       [
        "knob_MN3",
-       -0.0
+       0.0
       ]
      ],
      "sectors": [
@@ -311,7 +392,7 @@
      ]
     },
     {
-     "lam": 1.435912466988358,
+     "lam": 1.4360144152211067,
      "dials": [
       [
        "W0",
@@ -346,10 +427,10 @@
     {
      "observable": "r",
      "value": 1.8256050629037227e-05,
-     "sigma_model": 1.2375216955874913e-06,
+     "sigma_model": 1.2374427005845308e-06,
      "band_2sigma": [
-      1.5781007237862243e-05,
-      2.073109402021221e-05
+      1.5781165227868165e-05,
+      2.073093603020629e-05
      ],
      "experiment": "LiteBIRD (~2032)",
      "sigma_exp": 0.001,
@@ -360,10 +441,10 @@
     {
      "observable": "n_s",
      "value": 0.9762056046944612,
-     "sigma_model": 0.001182828401745827,
+     "sigma_model": 0.0011827528979922923,
      "band_2sigma": [
-      0.9738399478909695,
-      0.9785712614979528
+      0.9738400988984766,
+      0.9785711104904458
      ],
      "experiment": "CMB-S4 / Simons Observatory",
      "sigma_exp": 0.002,
@@ -374,10 +455,10 @@
     {
      "observable": "sum_mnu_eV",
      "value": 0.06356971773192822,
-     "sigma_model": 0.015154786039096353,
+     "sigma_model": 0.015154182308675613,
      "band_2sigma": [
-      0.033260145653735515,
-      0.09387928981012093
+      0.033261353114576994,
+      0.09387808234927945
      ],
      "experiment": "DESI DR3 + CMB / KATRIN-final",
      "sigma_exp": 0.02,
@@ -388,10 +469,10 @@
     {
      "observable": "dN_total",
      "value": 9.202362705483546e-05,
-     "sigma_model": 0.0008612439323212153,
+     "sigma_model": 0.0008611871022023912,
      "band_2sigma": [
-      -0.001630464237587595,
-      0.001814511491697266
+      -0.001630350577349947,
+      0.0018143978314596179
      ],
      "experiment": "CMB-S4",
      "sigma_exp": 0.03,
@@ -402,10 +483,10 @@
     {
      "observable": "m_a_eV",
      "value": 2.8608888541930526e-09,
-     "sigma_model": 3.745867328416827e-09,
+     "sigma_model": 3.745809152391518e-09,
      "band_2sigma": [
-      -4.630845802640601e-09,
-      1.0352623511026707e-08
+      -4.6307294505899825e-09,
+      1.0352507158976089e-08
      ],
      "experiment": "haloscopes / ABRACADABRA-class",
      "sigma_exp": null,
@@ -416,56 +497,55 @@
    ]
   },
   "quiver_onehost": {
-   "score": 60,
-   "phi": 38.93970670935569,
+   "score": 56,
+   "phi": 1153.9643602359101,
    "not_in": {
     "U36:matter_asymmetry": "OUT",
     "U39:r_prediction": "EDGE",
     "U39:lvs_barrier": "OUT",
     "U63:scalar_axion": "EDGE",
-    "U57:cores": "OUT",
-    "U42:nu_CP": "EDGE"
+    "U57:cores": "OUT"
    },
    "fisher": {
-    "n_eff": 8,
-    "chi2_dof": 2.036931395356467,
-    "p_value": 0.02594687726675478,
-    "n_pulls": 18,
-    "edge_expected": 0.7704,
+    "n_eff": 12,
+    "chi2_dof": 1.4988610256255837,
+    "p_value": 0.07022361179955855,
+    "n_pulls": 32,
+    "edge_expected": 1.3696,
     "centre_only_sigma": {
-     "W0": 0.03409885219333222,
-     "dark_mismatch": 2.5772749571034232,
-     "g_s": 0.0036198115934194448,
+     "W0": 2.7172274091392645,
+     "dark_mismatch": 3.712960982444995,
+     "g_s": 0.44310244632347656,
      "lamHD": Infinity,
      "mp_scale": Infinity,
-     "p": 2.626841435539048,
+     "p": 3.128746325511419,
      "theta2_D": Infinity,
      "thread_amp": Infinity
     }
    },
    "ledger": {
     "free_dials": 43,
-    "dead": 25,
-    "live_dials": 18,
-    "stiff": 8,
-    "residuals": 104,
-    "pulls": 18,
-    "residuals_no_knob": 79,
-    "residuals_knob_held": 25
+    "dead": 24,
+    "live_dials": 19,
+    "stiff": 12,
+    "residuals": 102,
+    "pulls": 32,
+    "residuals_no_knob": 73,
+    "residuals_knob_held": 29
    },
    "top_down": {
     "W0": [
      [
-      0.987,
-      "S4"
+      0.405,
+      "S9"
      ],
      [
-      0.011,
-      "S3"
-     ],
-     [
-      0.001,
+      0.401,
       "S11"
+     ],
+     [
+      0.175,
+      "S8"
      ]
     ],
     "dark_mismatch": [
@@ -484,16 +564,16 @@
     ],
     "g_s": [
      [
-      0.564,
-      "S5"
+      0.53,
+      "S9"
      ],
      [
-      0.426,
-      "S4"
+      0.399,
+      "S11"
      ],
      [
-      0.005,
-      "S3"
+      0.067,
+      "S8"
      ]
     ],
     "lamHD": [
@@ -514,16 +594,16 @@
     ],
     "p": [
      [
-      0.984,
+      0.998,
       "S11"
      ],
      [
-      0.016,
-      "S3"
+      0.002,
+      "S9"
      ],
      [
       0.0,
-      "S9"
+      "S8"
      ]
     ],
     "theta2_D": [
@@ -536,67 +616,96 @@
    },
    "bottom_up": {
     "U42:nu_CP": {
-     "residual": 2.1,
-     "light": "EDGE",
+     "residual": 1.975,
+     "light": "IN",
      "kind": "pull",
      "moved_by": [
       [
        "knob_nuCP",
-       2.252
+       1.5189
       ]
      ]
     },
+    "U43:neutron_lifetime_bottle": {
+     "residual": 1.686,
+     "light": "IN",
+     "kind": "pull",
+     "moved_by": "nothing (no free dial moves it: a physics wall)"
+    },
+    "U44:BBN_elements_Li7H_with_stellar_diffusion": {
+     "residual": 1.907,
+     "light": "IN",
+     "kind": "pull",
+     "moved_by": "nothing (no free dial moves it: a physics wall)"
+    },
     "U48:lensing_S8_DES": {
-     "residual": 1.734,
+     "residual": 1.728,
      "light": "IN",
      "kind": "pull",
      "moved_by": [
       [
        "knob_S8",
-       10.5495
+       10.5828
       ],
       [
        "g_s",
-       0.0034
+       0.0008
       ],
       [
        "p",
-       0.0005
+       0.0001
       ],
       [
        "dark_mismatch",
-       0.0005
+       0.0001
       ]
      ]
     },
     "U48:lensing_S8_Planck": {
-     "residual": -1.707,
+     "residual": -1.713,
      "light": "IN",
      "kind": "pull",
      "moved_by": [
       [
        "knob_S8",
-       9.738
+       9.7687
       ],
       [
        "g_s",
-       0.0031
+       0.0008
       ],
       [
        "p",
-       0.0005
+       0.0001
       ],
       [
        "dark_mismatch",
-       0.0005
+       0.0001
       ]
      ]
     },
     "U57:cores": {
-     "residual": 3.5,
+     "residual": 33.424,
      "light": "OUT",
-     "kind": "discrete",
-     "moved_by": "not traced (discrete residual): what moves it cannot be read off J"
+     "kind": "bound",
+     "moved_by": [
+      [
+       "g_s",
+       2645.3583
+      ],
+      [
+       "p",
+       428.4537
+      ],
+      [
+       "dark_mismatch",
+       426.1528
+      ],
+      [
+       "W0",
+       209.436
+      ]
+     ]
     },
     "U63:scalar_axion": {
      "residual": 2.5,
@@ -607,95 +716,188 @@
    },
    "side_to_side": [
     {
-     "lam": 135909.80959662216,
+     "lam": 19173037.050045706,
      "dials": [
       [
        "g_s",
-       -0.998
+       0.955
+      ],
+      [
+       "knob_MN3",
+       -0.272
       ],
       [
        "W0",
-       0.07
-      ],
-      [
-       "dark_mismatch",
-       -0.001
+       -0.074
       ]
      ],
      "sectors": [
       [
-       0.559,
-       "S5"
+       0.586,
+       "S9"
       ],
       [
-       0.431,
-       "S4"
+       0.35,
+       "S11"
+      ],
+      [
+       0.06,
+       "S8"
       ]
      ]
     },
     {
-     "lam": 861.2310152030622,
+     "lam": 1314502.9830215888,
      "dials": [
       [
-       "W0",
-       0.998
-      ],
-      [
-       "g_s",
-       0.07
-      ],
-      [
-       "p",
-       -0.002
-      ]
-     ],
-     "sectors": [
-      [
-       0.556,
-       "S4"
-      ],
-      [
-       0.438,
-       "S5"
-      ]
-     ]
-    },
-    {
-     "lam": 611.3042281462516,
-     "dials": [
-      [
-       "knob_q_down",
-       0.985
+       "knob_MN3",
+       -0.858
       ],
       [
        "knob_q_up",
-       -0.172
+       0.308
+      ],
+      [
+       "p",
+       0.251
+      ]
+     ],
+     "sectors": [
+      [
+       0.42,
+       "S11"
+      ],
+      [
+       0.4,
+       "S9"
+      ],
+      [
+       0.158,
+       "S8"
+      ]
+     ]
+    },
+    {
+     "lam": 786947.2525463346,
+     "dials": [
+      [
+       "knob_q_up",
+       -0.785
+      ],
+      [
+       "knob_q_down",
+       0.512
+      ],
+      [
+       "knob_MN3",
+       -0.204
+      ]
+     ],
+     "sectors": [
+      [
+       0.478,
+       "S15"
+      ],
+      [
+       0.351,
+       "S8"
+      ],
+      [
+       0.157,
+       "S11"
+      ]
+     ]
+    },
+    {
+     "lam": 307154.87435082375,
+     "dials": [
+      [
+       "knob_q_down",
+       -0.841
+      ],
+      [
+       "knob_q_up",
+       -0.456
+      ],
+      [
+       "p",
+       0.2
+      ]
+     ],
+     "sectors": [
+      [
+       0.503,
+       "S15"
+      ],
+      [
+       0.43,
+       "S8"
+      ],
+      [
+       0.067,
+       "S11"
+      ]
+     ]
+    },
+    {
+     "lam": 3358.1262564071394,
+     "dials": [
+      [
+       "dark_mismatch",
+       0.551
+      ],
+      [
+       "p",
+       -0.551
       ],
       [
        "W0",
+       0.389
+      ]
+     ],
+     "sectors": [
+      [
+       0.984,
+       "S4"
+      ]
+     ]
+    },
+    {
+     "lam": 3002.4394820785633,
+     "dials": [
+      [
+       "knob_OmegaL",
+       -1.0
+      ],
+      [
+       "knob_NO3",
        0.0
+      ],
+      [
+       "knob_M1",
+       -0.0
       ]
      ],
      "sectors": [
       [
        1.0,
-       "S15"
+       "S12"
       ]
      ]
     },
     {
-     "lam": 206.12040696996212,
+     "lam": 207.4234760501,
      "dials": [
       [
        "knob_S8",
-       1.0
+       -1.0
       ],
       [
-       "p",
-       0.0
+       "knob_branch",
+       -0.0
       ],
       [
-       "dark_mismatch",
+       "knob_mgD",
        -0.0
       ]
      ],
@@ -707,41 +909,87 @@
      ]
     },
     {
-     "lam": 18.41760437156021,
+     "lam": 149.08743307163977,
      "dials": [
       [
-       "p",
-       -0.708
+       "knob_n_dark",
+       -1.0
       ],
       [
-       "dark_mismatch",
-       0.691
+       "knob_eps_up",
+       -0.0
       ],
       [
-       "knob_branch",
-       -0.147
+       "knob_hid",
+       0.0
       ]
      ],
      "sectors": [
       [
-       0.991,
-       "S11"
+       1.0,
+       "S14"
       ]
      ]
     },
     {
-     "lam": 12.120893340698148,
+     "lam": 102.91014401092869,
+     "dials": [
+      [
+       "knob_Li7",
+       -1.0
+      ],
+      [
+       "knob_B",
+       -0.0
+      ],
+      [
+       "knob_M1",
+       0.0
+      ]
+     ],
+     "sectors": [
+      [
+       1.0,
+       "S6"
+      ]
+     ]
+    },
+    {
+     "lam": 83.55025870169395,
+     "dials": [
+      [
+       "knob_q_lepton",
+       -0.961
+      ],
+      [
+       "W0",
+       0.255
+      ],
+      [
+       "dark_mismatch",
+       -0.06
+      ]
+     ],
+     "sectors": [
+      [
+       0.997,
+       "S8"
+      ]
+     ]
+    },
+    {
+     "lam": 8.485393731507369,
      "dials": [
       [
        "knob_zGM",
        -1.0
       ],
       [
-       "knob_branch",
-       0.0
+       "knob_NO3",
+       -0.0
       ],
       [
-       "knob_MN2",
+       "knob_mgD",
        -0.0
       ]
      ],
@@ -753,7 +1001,7 @@
      ]
     },
     {
-     "lam": 5.0714757791353,
+     "lam": 2.30716512188109,
      "dials": [
       [
        "knob_nuCP",
@@ -764,31 +1012,8 @@
        -0.0
       ],
       [
-       "knob_n_dark",
+       "knob_pmns13",
        -0.0
-      ]
-     ],
-     "sectors": [
-      [
-       1.0,
-       "S9"
-      ]
-     ]
-    },
-    {
-     "lam": 3.6020369093056726,
-     "dials": [
-      [
-       "knob_MN3",
-       -1.0
-      ],
-      [
-       "dark_mismatch",
-       0.006
-      ],
-      [
-       "p",
-       0.003
       ]
      ],
      "sectors": [
@@ -802,67 +1027,67 @@
    "forecasts": [
     {
      "observable": "r",
-     "value": 0.000488416751656743,
-     "sigma_model": 3.456714125892526e-05,
+     "value": 0.0005110516313102581,
+     "sigma_model": 3.5923627757165594e-05,
      "band_2sigma": [
-      0.0004192824691388925,
-      0.0005575510341745936
+      0.0004392043757959269,
+      0.0005828988868245892
      ],
      "experiment": "LiteBIRD (~2032)",
      "sigma_exp": 0.001,
-     "kill": "a detection above 0.00356",
+     "kill": "a detection above 0.00358",
      "note": "design goal delta r < 1e-3 (to verify)",
      "decisive": true
     },
     {
      "observable": "n_s",
-     "value": 0.9750484948123033,
-     "sigma_model": 0.0028828402950939573,
+     "value": 0.9769026459932771,
+     "sigma_model": 0.0028905404094928117,
      "band_2sigma": [
-      0.9692828142221154,
-      0.9808141754024912
+      0.9711215651742915,
+      0.9826837268122628
      ],
      "experiment": "CMB-S4 / Simons Observatory",
      "sigma_exp": 0.002,
-     "kill": "a measurement outside [0.963, 0.987]",
+     "kill": "a measurement outside [0.965, 0.989]",
      "note": "design goal sigma(n_s) ~ 2e-3 (to verify)",
      "decisive": false
     },
     {
      "observable": "sum_mnu_eV",
-     "value": 0.0588493929797546,
-     "sigma_model": 0.7542765558736164,
+     "value": 0.06403298923486914,
+     "sigma_model": 0.10373330448937816,
      "band_2sigma": [
       0.0,
-      1.5674025047269875
+      0.27149959821362546
      ],
      "experiment": "DESI DR3 + CMB / KATRIN-final",
      "sigma_exp": 0.02,
-     "kill": "a detection above 1.63",
+     "kill": "a detection above 0.331",
      "note": "cosmology sigma(sum m_nu) ~ 0.02 eV (to verify)",
      "decisive": false
     },
     {
      "observable": "dN_total",
-     "value": 0.0003050442796749584,
-     "sigma_model": 0.0005916675364445832,
+     "value": 0.00021903941984471867,
+     "sigma_model": 0.0023404756403303854,
      "band_2sigma": [
-      -0.0008782907932142081,
-      0.0014883793525641248
+      -0.004461911860816052,
+      0.0048999907005054895
      ],
      "experiment": "CMB-S4",
      "sigma_exp": 0.03,
-     "kill": "a measurement outside [-0.0909, 0.0915]",
+     "kill": "a measurement outside [-0.0945, 0.0949]",
      "note": "design goal sigma(N_eff) ~ 0.03 (to verify)",
      "decisive": true
     },
     {
      "observable": "m_a_eV",
-     "value": 3.3183897248500963e-09,
-     "sigma_model": 3.402573085515999e-10,
+     "value": 3.1180980212453284e-09,
+     "sigma_model": 5.55608456450302e-10,
      "band_2sigma": [
-      2.6378751077468964e-09,
-      3.998904341953296e-09
+      2.006881108344724e-09,
+      4.229314934145933e-09
      ],
      "experiment": "haloscopes / ABRACADABRA-class",
      "sigma_exp": null,
@@ -874,7 +1099,7 @@
   },
   "quiver_onehost_bu": {
    "score": 72,
-   "phi": 946.531092567696,
+   "phi": 8862.725433983067,
    "not_in": {
     "U36:O3_poles": "EDGE",
     "U36:matter_asymmetry": "OUT",
@@ -887,43 +1112,43 @@
     "U4:n_s": "OUT"
    },
    "fisher": {
-    "n_eff": 8,
-    "chi2_dof": 4.259097691853472,
-    "p_value": 5.88409297685606e-06,
-    "n_pulls": 18,
-    "edge_expected": 0.7704,
+    "n_eff": 12,
+    "chi2_dof": 2.581440157862776,
+    "p_value": 0.0001289420178468165,
+    "n_pulls": 32,
+    "edge_expected": 1.3696,
     "centre_only_sigma": {
-     "W0": 0.08814693194004776,
-     "dark_mismatch": 1.4120601644590147,
-     "g_s": 0.0047876140340465,
+     "W0": 0.0881469135402875,
+     "dark_mismatch": 1.4120592114400616,
+     "g_s": 0.004787613627305196,
      "mp_scale": Infinity,
-     "p": 1.0057701919758384,
+     "p": 1.0057695133935443,
      "theta2_D": Infinity,
      "thread_amp": Infinity
     }
    },
    "ledger": {
     "free_dials": 41,
-    "dead": 24,
-    "live_dials": 17,
-    "stiff": 8,
-    "residuals": 105,
-    "pulls": 18,
-    "residuals_no_knob": 78,
-    "residuals_knob_held": 27
+    "dead": 20,
+    "live_dials": 21,
+    "stiff": 12,
+    "residuals": 103,
+    "pulls": 32,
+    "residuals_no_knob": 72,
+    "residuals_knob_held": 31
    },
    "top_down": {
     "W0": [
      [
-      0.944,
+      0.947,
       "S11"
      ],
      [
-      0.032,
+      0.03,
       "S4"
      ],
      [
-      0.025,
+      0.023,
       "S3"
      ]
     ],
@@ -943,15 +1168,15 @@
     ],
     "g_s": [
      [
-      0.981,
+      0.983,
       "S11"
      ],
      [
-      0.013,
+      0.012,
       "S9"
      ],
      [
-      0.006,
+      0.005,
       "S3"
      ]
     ],
@@ -998,6 +1223,18 @@
        0.1192
       ]
      ]
+    },
+    "U43:neutron_lifetime_bottle": {
+     "residual": 1.686,
+     "light": "IN",
+     "kind": "pull",
+     "moved_by": "nothing (no free dial moves it: a physics wall)"
+    },
+    "U44:BBN_elements_Li7H_with_stellar_diffusion": {
+     "residual": 1.907,
+     "light": "IN",
+     "kind": "pull",
+     "moved_by": "nothing (no free dial moves it: a physics wall)"
     },
     "U48:lensing_S8_DES": {
      "residual": 1.737,
@@ -1080,10 +1317,27 @@
      ]
     },
     "U57:cores": {
-     "residual": 3.5,
+     "residual": 88.991,
      "light": "OUT",
-     "kind": "discrete",
-     "moved_by": "not traced (discrete residual): what moves it cannot be read off J"
+     "kind": "bound",
+     "moved_by": [
+      [
+       "g_s",
+       535.342
+      ],
+      [
+       "p",
+       66.5929
+      ],
+      [
+       "knob_branch",
+       58.6925
+      ],
+      [
+       "dark_mismatch",
+       44.4608
+      ]
+     ]
     },
     "U63:scalar_axion": {
      "residual": 2.5,
@@ -1117,7 +1371,7 @@
    },
    "side_to_side": [
     {
-     "lam": 3428381.9569491115,
+     "lam": 3720741.7684429483,
      "dials": [
       [
        "g_s",
@@ -1125,7 +1379,7 @@
       ],
       [
        "p",
-       0.127
+       0.126
       ],
       [
        "dark_mismatch",
@@ -1134,44 +1388,90 @@
      ],
      "sectors": [
       [
-       0.982,
+       0.983,
        "S11"
       ]
      ]
     },
     {
-     "lam": 2090.738157403608,
+     "lam": 4688.02575612658,
      "dials": [
       [
-       "p",
-       0.8
+       "knob_branch",
+       0.963
+      ],
+      [
+       "knob_mgD",
+       -0.236
       ],
       [
        "dark_mismatch",
-       -0.568
-      ],
-      [
-       "g_s",
-       0.158
+       -0.089
       ]
      ],
      "sectors": [
       [
-       0.52,
+       0.99,
+       "S11"
+      ]
+     ]
+    },
+    {
+     "lam": 3002.439482079355,
+     "dials": [
+      [
+       "knob_OmegaL",
+       1.0
+      ],
+      [
+       "knob_S8",
+       -0.0
+      ],
+      [
+       "knob_q_up",
+       0.0
+      ]
+     ],
+     "sectors": [
+      [
+       1.0,
+       "S12"
+      ]
+     ]
+    },
+    {
+     "lam": 2059.311993317502,
+     "dials": [
+      [
+       "p",
+       -0.797
+      ],
+      [
+       "dark_mismatch",
+       0.561
+      ],
+      [
+       "g_s",
+       -0.154
+      ]
+     ],
+     "sectors": [
+      [
+       0.506,
        "S9"
       ],
       [
-       0.292,
+       0.312,
        "S11"
       ],
       [
-       0.183,
+       0.178,
        "S3"
       ]
      ]
     },
     {
-     "lam": 205.2406902470936,
+     "lam": 205.2406900456946,
      "dials": [
       [
        "knob_S8",
@@ -1182,8 +1482,8 @@
        -0.0
       ],
       [
-       "knob_branch",
-       0.0
+       "dark_mismatch",
+       -0.0
       ]
      ],
      "sectors": [
@@ -1194,42 +1494,38 @@
      ]
     },
     {
-     "lam": 198.34227033006957,
+     "lam": 196.7447394242584,
      "dials": [
       [
        "W0",
-       -0.986
-      ],
-      [
-       "knob_branch",
-       0.128
+       0.993
       ],
       [
        "dark_mismatch",
-       -0.084
+       0.085
+      ],
+      [
+       "p",
+       -0.069
       ]
      ],
      "sectors": [
       [
-       0.595,
+       0.605,
        "S4"
       ],
       [
-       0.299,
+       0.294,
        "S3"
       ],
       [
-       0.054,
+       0.063,
        "S9"
-      ],
-      [
-       0.052,
-       "S11"
       ]
      ]
     },
     {
-     "lam": 143.72413946030807,
+     "lam": 143.72413424506175,
      "dials": [
       [
        "knob_q_down",
@@ -1252,45 +1548,64 @@
      ]
     },
     {
-     "lam": 31.969334575804886,
+     "lam": 138.46314615170675,
      "dials": [
       [
-       "knob_branch",
-       0.99
+       "knob_n_dark",
+       -1.0
       ],
       [
-       "W0",
-       0.124
+       "knob_beta",
+       0.0
       ],
       [
-       "p",
-       -0.061
+       "knob_btau",
+       -0.0
       ]
      ],
      "sectors": [
       [
-       0.674,
-       "S11"
-      ],
-      [
-       0.273,
-       "S9"
+       1.0,
+       "S14"
       ]
      ]
     },
     {
-     "lam": 12.184388363648077,
+     "lam": 100.93399740104448,
+     "dials": [
+      [
+       "knob_Li7",
+       -1.0
+      ],
+      [
+       "knob_M1",
+       -0.0
+      ],
+      [
+       "knob_q_down",
+       0.0
+      ]
+     ],
+     "sectors": [
+      [
+       1.0,
+       "S6"
+      ]
+     ]
+    },
+    {
+     "lam": 12.184388363648058,
      "dials": [
       [
        "knob_zGM",
        1.0
       ],
       [
-       "knob_ckm13",
-       0.0
+       "knob_eps_up",
+       -0.0
       ],
       [
-       "knob_ckm12",
+       "knob_eps_lepton",
        0.0
       ]
      ],
@@ -1302,24 +1617,51 @@
      ]
     },
     {
-     "lam": 3.8940010645821252,
+     "lam": 3.8964179697130294,
      "dials": [
       [
        "knob_MN3",
-       1.0
+       -1.0
+      ],
+      [
+       "knob_mgD",
+       0.022
       ],
       [
        "dark_mismatch",
-       -0.016
-      ],
-      [
-       "p",
-       -0.01
+       0.015
       ]
      ],
      "sectors": [
       [
        0.999,
+       "S9"
+      ]
+     ]
+    },
+    {
+     "lam": 1.8512420482923628,
+     "dials": [
+      [
+       "knob_mgD",
+       -0.97
+      ],
+      [
+       "knob_branch",
+       -0.237
+      ],
+      [
+       "p",
+       0.035
+      ]
+     ],
+     "sectors": [
+      [
+       0.675,
+       "S11"
+      ],
+      [
+       0.267,
        "S9"
       ]
      ]
@@ -1329,10 +1671,10 @@
     {
      "observable": "r",
      "value": 8.901333258779726e-13,
-     "sigma_model": 4.921310470675404e-13,
+     "sigma_model": 4.876980519111913e-13,
      "band_2sigma": [
       0.0,
-      1.8743954200130532e-12
+      1.8655294297003554e-12
      ],
      "experiment": "LiteBIRD (~2032)",
      "sigma_exp": 0.001,
@@ -1343,10 +1685,10 @@
     {
      "observable": "n_s",
      "value": 0.9585080469211311,
-     "sigma_model": 0.002461393623558735,
+     "sigma_model": 0.0024506349951957476,
      "band_2sigma": [
-      0.9535852596740136,
-      0.9634308341682486
+      0.9536067769307396,
+      0.9634093169115227
      ],
      "experiment": "CMB-S4 / Simons Observatory",
      "sigma_exp": 0.002,
@@ -1357,10 +1699,10 @@
     {
      "observable": "sum_mnu_eV",
      "value": 0.05865137472031593,
-     "sigma_model": 0.728320833964339,
+     "sigma_model": 0.7283184147865738,
      "band_2sigma": [
       0.0,
-      1.515293042648994
+      1.5152882042934634
      ],
      "experiment": "DESI DR3 + CMB / KATRIN-final",
      "sigma_exp": 0.02,
@@ -1371,24 +1713,24 @@
     {
      "observable": "dN_total",
      "value": 0.07005192433443058,
-     "sigma_model": 0.14713899360801447,
+     "sigma_model": 0.14607936248139436,
      "band_2sigma": [
-      -0.22422606288159835,
-      0.3643299115504595
+      -0.22210680062835814,
+      0.3622106492972193
      ],
      "experiment": "CMB-S4",
      "sigma_exp": 0.03,
-     "kill": "a measurement outside [-0.314, 0.454]",
+     "kill": "a measurement outside [-0.312, 0.452]",
      "note": "design goal sigma(N_eff) ~ 0.03 (to verify)",
      "decisive": false
     },
     {
      "observable": "m_a_eV",
      "value": 3.344052987748566e-08,
-     "sigma_model": 1.0622665098228116e-08,
+     "sigma_model": 1.0565745924900696e-08,
      "band_2sigma": [
-      1.219519968102943e-08,
-      5.468586007394189e-08
+      1.230903802768427e-08,
+      5.4572021727287056e-08
      ],
      "experiment": "haloscopes / ABRACADABRA-class",
      "sigma_exp": null,
@@ -1400,7 +1742,7 @@
   },
   "quiver_mirror": {
    "score": 148,
-   "phi": 2188.463640762776,
+   "phi": 2197.538718125635,
    "not_in": {
     "U36:matter_asymmetry": "OUT",
     "U39:r_prediction": "EDGE",
@@ -1417,31 +1759,31 @@
     "U29:breaking_during_inflation": "EDGE"
    },
    "fisher": {
-    "n_eff": 10,
-    "chi2_dof": 2.514860727271262,
-    "p_value": 0.009895503683356987,
-    "n_pulls": 18,
-    "edge_expected": 0.7704,
+    "n_eff": 13,
+    "chi2_dof": 1.536524172673606,
+    "p_value": 0.06299483455474018,
+    "n_pulls": 32,
+    "edge_expected": 1.3696,
     "centre_only_sigma": {
-     "W0": 0.035442061625587676,
-     "dark_mismatch": Infinity,
-     "g_s": 0.08951221199288865,
+     "W0": 0.03544206162558839,
+     "dark_mismatch": 3.2361037780551363,
+     "g_s": 0.089512211992869,
      "lamHD": Infinity,
      "mp_scale": Infinity,
-     "p": 7.117320027243207e-07,
+     "p": 3.4089304108727245,
      "theta2_D": Infinity,
      "thread_amp": Infinity
     }
    },
    "ledger": {
     "free_dials": 40,
-    "dead": 22,
-    "live_dials": 18,
-    "stiff": 10,
-    "residuals": 109,
-    "pulls": 18,
-    "residuals_no_knob": 84,
-    "residuals_knob_held": 25
+    "dead": 18,
+    "live_dials": 22,
+    "stiff": 13,
+    "residuals": 106,
+    "pulls": 32,
+    "residuals_no_knob": 77,
+    "residuals_knob_held": 29
    },
    "top_down": {
     "W0": [
@@ -1455,13 +1797,13 @@
      ],
      [
       0.0,
-      "S13"
+      "S14"
      ]
     ],
     "dark_mismatch": [
      [
       1.0,
-      "S13"
+      "S11"
      ],
      [
       0.0,
@@ -1469,7 +1811,7 @@
      ],
      [
       0.0,
-      "S11"
+      "S13"
      ]
     ],
     "g_s": [
@@ -1505,7 +1847,7 @@
     "p": [
      [
       1.0,
-      "S13"
+      "S11"
      ],
      [
       0.0,
@@ -1513,7 +1855,7 @@
      ],
      [
       0.0,
-      "S11"
+      "S14"
      ]
     ],
     "theta2_D": [
@@ -1579,6 +1921,18 @@
        92.173
       ]
      ]
+    },
+    "U43:neutron_lifetime_bottle": {
+     "residual": 1.686,
+     "light": "IN",
+     "kind": "pull",
+     "moved_by": "nothing (no free dial moves it: a physics wall)"
+    },
+    "U44:BBN_elements_Li7H_with_stellar_diffusion": {
+     "residual": 1.907,
+     "light": "IN",
+     "kind": "pull",
+     "moved_by": "nothing (no free dial moves it: a physics wall)"
     },
     "U48:lensing_S8_DES": {
      "residual": 1.732,
@@ -1668,7 +2022,7 @@
    },
    "side_to_side": [
     {
-     "lam": 5481569.174463056,
+     "lam": 5481569.174463308,
      "dials": [
       [
        "knob_q_down",
@@ -1691,7 +2045,7 @@
      ]
     },
     {
-     "lam": 1801406.4298850955,
+     "lam": 1801406.4303472596,
      "dials": [
       [
        "knob_MN3",
@@ -1714,18 +2068,18 @@
      ]
     },
     {
-     "lam": 42749.14846608649,
+     "lam": 42749.148466085666,
      "dials": [
       [
        "knob_eps_down",
-       1.0
-      ],
-      [
-       "knob_eps_lepton",
-       -0.0
+       -1.0
       ],
       [
        "knob_dark_sign",
+       0.0
+      ],
+      [
+       "knob_branch",
        0.0
       ]
      ],
@@ -1737,18 +2091,18 @@
      ]
     },
     {
-     "lam": 16991.80860307923,
+     "lam": 16991.80860307987,
      "dials": [
       [
        "knob_eps_up",
-       1.0
+       -1.0
       ],
       [
        "knob_dark_sign",
        -0.0
       ],
       [
-       "knob_eps_lepton",
+       "knob_hid",
        -0.0
       ]
      ],
@@ -1760,18 +2114,18 @@
      ]
     },
     {
-     "lam": 5398.744372952852,
+     "lam": 5398.744372952851,
      "dials": [
       [
        "knob_eps_lepton",
-       1.0
+       -1.0
       ],
       [
        "knob_dark_sign",
-       -0.0
+       0.0
       ],
       [
-       "knob_eps_up",
+       "knob_hid",
        0.0
       ]
      ],
@@ -1783,7 +2137,7 @@
      ]
     },
     {
-     "lam": 5082.779852415844,
+     "lam": 5082.785574119298,
      "dials": [
       [
        "W0",
@@ -1810,7 +2164,30 @@
      ]
     },
     {
-     "lam": 206.46442236566756,
+     "lam": 3002.439482079355,
+     "dials": [
+      [
+       "knob_OmegaL",
+       -1.0
+      ],
+      [
+       "knob_q_up",
+       0.0
+      ],
+      [
+       "knob_q_down",
+       0.0
+      ]
+     ],
+     "sectors": [
+      [
+       1.0,
+       "S12"
+      ]
+     ]
+    },
+    {
+     "lam": 206.4644223658968,
      "dials": [
       [
        "knob_S8",
@@ -1833,7 +2210,30 @@
      ]
     },
     {
-     "lam": 110.30950433878614,
+     "lam": 138.28536695632778,
+     "dials": [
+      [
+       "knob_n_dark",
+       -1.0
+      ],
+      [
+       "knob_hid",
+       -0.0
+      ],
+      [
+       "knob_mgD",
+       0.0
+      ]
+     ],
+     "sectors": [
+      [
+       1.0,
+       "S14"
+      ]
+     ]
+    },
+    {
+     "lam": 110.30958851376893,
      "dials": [
       [
        "g_s",
@@ -1856,7 +2256,30 @@
      ]
     },
     {
-     "lam": 42.44173956849677,
+     "lam": 98.87237275097519,
+     "dials": [
+      [
+       "knob_Li7",
+       1.0
+      ],
+      [
+       "knob_B",
+       -0.0
+      ],
+      [
+       "knob_q_up",
+       -0.0
+      ]
+     ],
+     "sectors": [
+      [
+       1.0,
+       "S6"
+      ]
+     ]
+    },
+    {
+     "lam": 42.44174206746054,
      "dials": [
       [
        "knob_zGM",
@@ -1883,18 +2306,18 @@
      ]
     },
     {
-     "lam": 5.071475779330683,
+     "lam": 5.071475779129194,
      "dials": [
       [
        "knob_nuCP",
-       1.0
+       -1.0
+      ],
+      [
+       "knob_pmns13",
+       -0.0
       ],
       [
        "knob_pmns12",
-       0.0
-      ],
-      [
-       "knob_hid",
        0.0
       ]
      ],
@@ -1910,10 +2333,10 @@
     {
      "observable": "r",
      "value": 0.00044152328882097574,
-     "sigma_model": 3.195132588990463e-05,
+     "sigma_model": 3.195131296922595e-05,
      "band_2sigma": [
-      0.0003776206370411665,
-      0.000505425940600785
+      0.00037762066288252383,
+      0.0005054259147594276
      ],
      "experiment": "LiteBIRD (~2032)",
      "sigma_exp": 0.001,
@@ -1924,10 +2347,10 @@
     {
      "observable": "n_s",
      "value": 0.9709810338055375,
-     "sigma_model": 0.0028868105188638196,
+     "sigma_model": 0.0028868093514771752,
      "band_2sigma": [
-      0.9652074127678099,
-      0.9767546548432651
+      0.9652074151025831,
+      0.9767546525084918
      ],
      "experiment": "CMB-S4 / Simons Observatory",
      "sigma_exp": 0.002,
@@ -1938,10 +2361,10 @@
     {
      "observable": "sum_mnu_eV",
      "value": 0.053984026471888526,
-     "sigma_model": 0.0012060382434649923,
+     "sigma_model": 0.0012060381348978461,
      "band_2sigma": [
-      0.051571949984958544,
-      0.05639610295881851
+      0.051571950202092834,
+      0.05639610274168422
      ],
      "experiment": "DESI DR3 + CMB / KATRIN-final",
      "sigma_exp": 0.02,
@@ -1952,10 +2375,10 @@
     {
      "observable": "dN_total",
      "value": 9.5113332444882e-05,
-     "sigma_model": 9.7251703912092e-05,
+     "sigma_model": 9.725170364807025e-05,
      "band_2sigma": [
-      -9.939007537930198e-05,
-      0.000289616740269066
+      -9.93900748512585e-05,
+      0.0002896167397410225
      ],
      "experiment": "CMB-S4",
      "sigma_exp": 0.03,
@@ -1966,10 +2389,10 @@
     {
      "observable": "m_a_eV",
      "value": 3.947559902732107e-09,
-     "sigma_model": 2.0015780338359675e-10,
+     "sigma_model": 2.0015772244252183e-10,
      "band_2sigma": [
-      3.5472442959649133e-09,
-      4.3478755094993e-09
+      3.547244457847063e-09,
+      4.34787534761715e-09
      ],
      "experiment": "haloscopes / ABRACADABRA-class",
      "sigma_exp": null,

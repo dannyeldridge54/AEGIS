@@ -1,13 +1,13 @@
 # Dissection of the UFE field: quiver_onehost
 
-645 nodes; 306 equations taken apart into their terms; 27 unit-to-unit strings; built in 0.67 s.
+714 nodes; 310 equations taken apart into their terms; 27 unit-to-unit strings; built in 0.8 s.
 
 ## Through time: Big Bang to today
 | ring | era | units | lights IN | not IN | hands to later rings |
 |---|---|---|---|---|---|
 | R1 | R1 at the Big Bang (strings, inflation, unification) | 15 | 36 | U31:dark_mixing, U31:hidden_clean, U31:hidden_weak, U33:dark_Neff, U33:dark_abundance, U33:dark_decoupled, U33:dark_slot, U37:fibre_EFT, U37:fibre_W0, U37:fibre_ns, U37:fibre_r, U39:lvs_barrier, U39:r_prediction, U4:theta12 | - |
 | R2 | R2 the first fracture (PS breaking, seesaw, asymmetry, reheating) | 21 | 22 | U28:PS_scale, U29:breaking_during_inflation, U34:dark_abundance_band, U34:neutrino_mass, U35:volume_balance, U36:asymmetry_tuning, U36:cosmic_strings, U36:matter_asymmetry, U41:axion_DM, U41:flavour_hierarchy, U41:leptogenesis, U41:nu_ordering, U65:blowup_cobe, U65:blowup_ns | R4: dN_mod; R6: sum_mnu_eV; R1: m_vol |
-| R3 | R3 the particles (soft masses, Higgs, flavour) | 18 | 29 | U42:nu_CP | R2: M_S; R1: M_S; R4: T_d_moduli, alpha_s; R5: dN_axion |
+| R3 | R3 the particles (soft masses, Higgs, flavour) | 18 | 30 | - | R2: M_S; R1: M_S; R4: T_d_moduli, alpha_s; R5: dN_axion |
 | R4 | R4 nucleons and nuclei (proton, neutron, BBN) | 7 | 24 | - | - |
 | R5 | R5 atoms and the dark wall | 4 | 17 | U47:chain_energy_lattice, U47:chain_length_lattice | - |
 | R6 | R6 the sky today | 16 | 24 | U57:cores, U63:scalar_axion, U63:scalar_dark_energy | - |
@@ -26,14 +26,14 @@
 ## Visible and dark side by side (P1)
 | pair | visible | dark | dark/visible |
 |---|---|---|---|
-| proton mass [GeV] | 0.9383 | 548.4 | 584.5 |
-| electron mass [GeV] | 0.000511 | 30.79 | 6.025e+04 |
-| fine-structure constant | 0.007297 | 0.007886 | 1.081 |
-| temperature ratio T_dark/T | 1 | 0.1071 | 0.1071 |
+| proton mass [GeV] | 0.9383 | 773.7 | 824.6 |
+| electron mass [GeV] | 0.000511 | 43.43 | 8.5e+04 |
+| fine-structure constant | 0.007297 | 0.00789 | 1.081 |
+| temperature ratio T_dark/T | 1 | 0.03803 | 0.03803 |
 | matter density omega (h^2) | 0.0225 | 0.12 | 5.333 |
-| recombination temperature [GeV] | 2.6e-10 | 0.0001627 | 6.257e+05 |
+| recombination temperature [GeV] | 2.6e-10 | 0.0006473 | 2.49e+06 |
 | radiation (extra N_eff) | 3.044 | 0.3703 | 0.1217 |
-| Higgs mass [GeV] | 125.2 | 7.543e+06 | 6.025e+04 |
+| Higgs mass [GeV] | 125.2 | 1.064e+07 | 8.5e+04 |
 
 ## Patterns
 **P2: the same equation shape in different units** (8 groups):
@@ -47,7 +47,7 @@
 - U23:M_V, U22:M_s
 
 **P3: lights that move together across sectors** (2 groups):
-- U24:decoupling, U40:nu_inverse, U40:nu_osc_scale, U42:down_masses, U42:up_masses, U4:n_s, U4:running, U53:a2_a3_meet, U55:knob_down, U55:knob_lepton, U55:knob_up, U72:lyman_alpha
+- U40:nu_inverse, U40:nu_osc_scale, U42:down_masses, U42:lepton_masses, U42:up_masses, U4:n_s, U4:running, U53:a2_a3_meet, U55:knob_down, U55:knob_lepton, U55:knob_up, U57:cores, U74:katrin
 - U49:chronometers, U50:sound, U51:growth, U58:drift, U59:coupled
 
 **P4: knots, one quantity read in 3 or more sectors** (55):

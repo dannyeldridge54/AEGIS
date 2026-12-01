@@ -1,45 +1,45 @@
-# Sieve report (2026-12-01 09:32)
+# Sieve report (2026-12-01 09:36)
 
 ## quiver_onehost_lbu: score 12, not IN ['U36:O3_poles', 'U39:lvs_barrier', 'U63:scalar_axion']
-- Fit: χ²/dof 1.62 over 18 data pulls (p 0.08); 0.8 EDGE expected by chance.
-- Ledger: 42 free dials, 27 do nothing at the fit, 6 directions the data actually fixes. 81 of 105 residuals are untouched by any knob (they test the theory); 24 are held by knobs.
-- What pins the centre: W0 by S9 (72%); dark_mismatch by S13 (100%); g_s by S9 (97%); lamHD by S11 (100%); mp_scale by S3 (100%); p by S9 (100%); theta2_D by S11 (100%); thread_amp by - (0%)
+- Fit: χ²/dof 1.24 over 32 data pulls (p 0.2); 1.4 EDGE expected by chance.
+- Ledger: 42 free dials, 23 do nothing at the fit, 9 directions the data actually fixes. 75 of 103 residuals are untouched by any knob (they test the theory); 28 are held by knobs.
+- What pins the centre: W0 by S9 (72%); dark_mismatch by S11 (100%); g_s by S9 (97%); lamHD by S11 (100%); mp_scale by S3 (100%); p by S9 (100%); theta2_D by S11 (100%); thread_amp by - (0%)
 - Walls and what moves them: U63:scalar_axion (EDGE, r 2.5) <- not traced (discrete residual): what moves it cannot be read off J
-- Directions shared across sectors: λ 9.66e+06: S9, S15; λ 5.24e+06: S15, S9; λ 207: S13; λ 78.2: S3, S9; λ 12.1: S5
+- Directions shared across sectors: λ 9.66e+06: S9, S15; λ 5.24e+06: S15, S9; λ 3e+03: S12; λ 207: S13; λ 138: S14
 - Forecast r: 1.826e-05 (2σ band 1.578e-05 to 2.073e-05); LiteBIRD (~2032); kill if a detection above 0.00302 [design goal delta r < 1e-3 (to verify)]
 - Forecast n_s: 0.9762 (2σ band 0.9738 to 0.9786); CMB-S4 / Simons Observatory; kill if a measurement outside [0.968, 0.985] [design goal sigma(n_s) ~ 2e-3 (to verify)]
 - Forecast sum_mnu_eV: 0.06357 (2σ band 0.03326 to 0.09388); DESI DR3 + CMB / KATRIN-final; kill if a detection above 0.154 [cosmology sigma(sum m_nu) ~ 0.02 eV (to verify)]
-- Forecast dN_total: 9.202e-05 (2σ band -0.00163 to 0.001815); CMB-S4; kill if a measurement outside [-0.0916, 0.0918] [design goal sigma(N_eff) ~ 0.03 (to verify)]
+- Forecast dN_total: 9.202e-05 (2σ band -0.00163 to 0.001814); CMB-S4; kill if a measurement outside [-0.0916, 0.0918] [design goal sigma(N_eff) ~ 0.03 (to verify)]
 - Forecast m_a_eV: 2.861e-09 (2σ band -4.631e-09 to 1.035e-08); haloscopes / ABRACADABRA-class [mass reach only (no sigma)]
 
-## quiver_onehost: score 60, not IN ['U36:matter_asymmetry', 'U39:r_prediction', 'U39:lvs_barrier', 'U63:scalar_axion', 'U57:cores', 'U42:nu_CP']
-- Fit: χ²/dof 2.04 over 18 data pulls (p 0.026); 0.8 EDGE expected by chance.
-- Ledger: 43 free dials, 25 do nothing at the fit, 8 directions the data actually fixes. 79 of 104 residuals are untouched by any knob (they test the theory); 25 are held by knobs.
-- What pins the centre: W0 by S4 (99%); dark_mismatch by S11 (100%); g_s by S5 (56%); lamHD by S11 (100%); mp_scale by S3 (100%); p by S11 (98%); theta2_D by S11 (100%); thread_amp by - (0%)
-- Walls and what moves them: U42:nu_CP (EDGE, r 2.1) <- knob_nuCP; U57:cores (OUT, r 3.5) <- not traced (discrete residual): what moves it cannot be read off J; U63:scalar_axion (EDGE, r 2.5) <- not traced (discrete residual): what moves it cannot be read off J
-- Directions shared across sectors: λ 1.36e+05: S5, S4; λ 861: S4, S5; λ 611: S15; λ 206: S13; λ 18.4: S11
-- Forecast r: 0.0004884 (2σ band 0.0004193 to 0.0005576); LiteBIRD (~2032); kill if a detection above 0.00356 [design goal delta r < 1e-3 (to verify)]
-- Forecast n_s: 0.975 (2σ band 0.9693 to 0.9808); CMB-S4 / Simons Observatory; kill if a measurement outside [0.963, 0.987] [design goal sigma(n_s) ~ 2e-3 (to verify)]
-- Forecast sum_mnu_eV: 0.05885 (2σ band 0 to 1.567); DESI DR3 + CMB / KATRIN-final; kill if a detection above 1.63 [cosmology sigma(sum m_nu) ~ 0.02 eV (to verify)]
-- Forecast dN_total: 0.000305 (2σ band -0.0008783 to 0.001488); CMB-S4; kill if a measurement outside [-0.0909, 0.0915] [design goal sigma(N_eff) ~ 0.03 (to verify)]
-- Forecast m_a_eV: 3.318e-09 (2σ band 2.638e-09 to 3.999e-09); haloscopes / ABRACADABRA-class [mass reach only (no sigma)]
+## quiver_onehost: score 56, not IN ['U36:matter_asymmetry', 'U39:r_prediction', 'U39:lvs_barrier', 'U63:scalar_axion', 'U57:cores']
+- Fit: χ²/dof 1.50 over 32 data pulls (p 0.07); 1.4 EDGE expected by chance.
+- Ledger: 43 free dials, 24 do nothing at the fit, 12 directions the data actually fixes. 73 of 102 residuals are untouched by any knob (they test the theory); 29 are held by knobs.
+- What pins the centre: W0 by S9 (40%); dark_mismatch by S11 (100%); g_s by S9 (53%); lamHD by S11 (100%); mp_scale by S3 (100%); p by S11 (100%); theta2_D by S11 (100%); thread_amp by - (0%)
+- Walls and what moves them: U57:cores (OUT, r 33.424) <- g_s, p, dark_mismatch, W0; U63:scalar_axion (EDGE, r 2.5) <- not traced (discrete residual): what moves it cannot be read off J
+- Directions shared across sectors: λ 1.92e+07: S9, S11, S8; λ 1.31e+06: S11, S9, S8; λ 7.87e+05: S15, S8, S11; λ 3.07e+05: S15, S8, S11; λ 3.36e+03: S4
+- Forecast r: 0.0005111 (2σ band 0.0004392 to 0.0005829); LiteBIRD (~2032); kill if a detection above 0.00358 [design goal delta r < 1e-3 (to verify)]
+- Forecast n_s: 0.9769 (2σ band 0.9711 to 0.9827); CMB-S4 / Simons Observatory; kill if a measurement outside [0.965, 0.989] [design goal sigma(n_s) ~ 2e-3 (to verify)]
+- Forecast sum_mnu_eV: 0.06403 (2σ band 0 to 0.2715); DESI DR3 + CMB / KATRIN-final; kill if a detection above 0.331 [cosmology sigma(sum m_nu) ~ 0.02 eV (to verify)]
+- Forecast dN_total: 0.000219 (2σ band -0.004462 to 0.0049); CMB-S4; kill if a measurement outside [-0.0945, 0.0949] [design goal sigma(N_eff) ~ 0.03 (to verify)]
+- Forecast m_a_eV: 3.118e-09 (2σ band 2.007e-09 to 4.229e-09); haloscopes / ABRACADABRA-class [mass reach only (no sigma)]
 
 ## quiver_onehost_bu: score 72, not IN ['U36:O3_poles', 'U36:matter_asymmetry', 'U39:r_prediction', 'U39:lvs_barrier', 'U72:lyman_alpha', 'U63:scalar_axion', 'U57:cores', 'U53:a2_a3_meet', 'U4:n_s']
-- Fit: χ²/dof 4.26 over 18 data pulls (p 5.9e-06); 0.8 EDGE expected by chance.
-- Ledger: 41 free dials, 24 do nothing at the fit, 8 directions the data actually fixes. 78 of 105 residuals are untouched by any knob (they test the theory); 27 are held by knobs.
-- What pins the centre: W0 by S11 (94%); dark_mismatch by S11 (100%); g_s by S11 (98%); mp_scale by S3 (100%); p by S11 (100%); theta2_D by S11 (100%); thread_amp by - (0%)
-- Walls and what moves them: U4:n_s (OUT, r -4.928) <- g_s, W0; U53:a2_a3_meet (EDGE, r 6.558) <- g_s, W0, p; U57:cores (OUT, r 3.5) <- not traced (discrete residual): what moves it cannot be read off J; U63:scalar_axion (EDGE, r 2.5) <- not traced (discrete residual): what moves it cannot be read off J; U72:lyman_alpha (EDGE, r 29.024) <- g_s, p, dark_mismatch, W0
-- Directions shared across sectors: λ 3.43e+06: S11; λ 2.09e+03: S9, S11, S3; λ 205: S13; λ 198: S4, S3, S9, S11; λ 144: S15
-- Forecast r: 8.901e-13 (2σ band 0 to 1.874e-12); LiteBIRD (~2032); kill if a detection above 0.003 [design goal delta r < 1e-3 (to verify)]
+- Fit: χ²/dof 2.58 over 32 data pulls (p 0.00013); 1.4 EDGE expected by chance.
+- Ledger: 41 free dials, 20 do nothing at the fit, 12 directions the data actually fixes. 72 of 103 residuals are untouched by any knob (they test the theory); 31 are held by knobs.
+- What pins the centre: W0 by S11 (95%); dark_mismatch by S11 (100%); g_s by S11 (98%); mp_scale by S3 (100%); p by S11 (100%); theta2_D by S11 (100%); thread_amp by - (0%)
+- Walls and what moves them: U4:n_s (OUT, r -4.928) <- g_s, W0; U53:a2_a3_meet (EDGE, r 6.558) <- g_s, W0, p; U57:cores (OUT, r 88.991) <- g_s, p, knob_branch, dark_mismatch; U63:scalar_axion (EDGE, r 2.5) <- not traced (discrete residual): what moves it cannot be read off J; U72:lyman_alpha (EDGE, r 29.024) <- g_s, p, dark_mismatch, W0
+- Directions shared across sectors: λ 3.72e+06: S11; λ 4.69e+03: S11; λ 3e+03: S12; λ 2.06e+03: S9, S11, S3; λ 205: S13
+- Forecast r: 8.901e-13 (2σ band 0 to 1.866e-12); LiteBIRD (~2032); kill if a detection above 0.003 [design goal delta r < 1e-3 (to verify)]
 - Forecast n_s: 0.9585 (2σ band 0.9536 to 0.9634); CMB-S4 / Simons Observatory; kill if a measurement outside [0.948, 0.969] [design goal sigma(n_s) ~ 2e-3 (to verify)]
 - Forecast sum_mnu_eV: 0.05865 (2σ band 0 to 1.515); DESI DR3 + CMB / KATRIN-final; kill if a detection above 1.58 [cosmology sigma(sum m_nu) ~ 0.02 eV (to verify)]
-- Forecast dN_total: 0.07005 (2σ band -0.2242 to 0.3643); CMB-S4; kill if a measurement outside [-0.314, 0.454] [design goal sigma(N_eff) ~ 0.03 (to verify)]
-- Forecast m_a_eV: 3.344e-08 (2σ band 1.22e-08 to 5.469e-08); haloscopes / ABRACADABRA-class [mass reach only (no sigma)]
+- Forecast dN_total: 0.07005 (2σ band -0.2221 to 0.3622); CMB-S4; kill if a measurement outside [-0.312, 0.452] [design goal sigma(N_eff) ~ 0.03 (to verify)]
+- Forecast m_a_eV: 3.344e-08 (2σ band 1.231e-08 to 5.457e-08); haloscopes / ABRACADABRA-class [mass reach only (no sigma)]
 
 ## quiver_mirror: score 148, not IN ['U36:matter_asymmetry', 'U39:r_prediction', 'U39:lvs_barrier', 'U63:scalar_axion', 'U55:knob_up', 'U55:knob_down', 'U55:knob_lepton', 'U42:nu_CP', 'U42:up_masses', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U29:breaking_during_inflation']
-- Fit: χ²/dof 2.51 over 18 data pulls (p 0.0099); 0.8 EDGE expected by chance.
-- Ledger: 40 free dials, 22 do nothing at the fit, 10 directions the data actually fixes. 84 of 109 residuals are untouched by any knob (they test the theory); 25 are held by knobs.
-- What pins the centre: W0 by S9 (100%); dark_mismatch by S13 (100%); g_s by S9 (93%); lamHD by S11 (100%); mp_scale by S3 (100%); p by S13 (100%); theta2_D by S11 (100%); thread_amp by - (0%)
+- Fit: χ²/dof 1.54 over 32 data pulls (p 0.063); 1.4 EDGE expected by chance.
+- Ledger: 40 free dials, 18 do nothing at the fit, 13 directions the data actually fixes. 77 of 106 residuals are untouched by any knob (they test the theory); 29 are held by knobs.
+- What pins the centre: W0 by S9 (100%); dark_mismatch by S11 (100%); g_s by S9 (93%); lamHD by S11 (100%); mp_scale by S3 (100%); p by S11 (100%); theta2_D by S11 (100%); thread_amp by - (0%)
 - Walls and what moves them: U42:down_masses (OUT, r 7.417) <- knob_eps_down; U42:lepton_masses (OUT, r 17.765) <- knob_eps_lepton; U42:nu_CP (EDGE, r 2.1) <- knob_nuCP; U42:nu_split (OUT, r 21.696) <- knob_MN3; U42:up_masses (OUT, r 12.032) <- knob_eps_up; U55:knob_down (OUT, r 14.348) <- knob_eps_down; U55:knob_lepton (OUT, r 24.697) <- knob_eps_lepton; U55:knob_up (OUT, r 18.964) <- knob_eps_up; U63:scalar_axion (EDGE, r 2.5) <- not traced (discrete residual): what moves it cannot be read off J
 - Directions shared across sectors: λ 5.48e+06: S15; λ 1.8e+06: S9; λ 4.27e+04: S8; λ 1.7e+04: S8; λ 5.4e+03: S8
 - Forecast r: 0.0004415 (2σ band 0.0003776 to 0.0005054); LiteBIRD (~2032); kill if a detection above 0.00351 [design goal delta r < 1e-3 (to verify)]

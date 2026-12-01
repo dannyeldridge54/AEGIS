@@ -40,15 +40,15 @@ reference passes until null: [28, 9, 2, 7, 2, 5, 1, 0, 67, 0] | fitted score 12 
 - **S14 rare processes and precision (EDMs, g-2, LFV, n lifetime, n-nbar, proton decay)**: 9 lights; not IN at the fit -; held only by knobs 1 ['U43:neutron_lifetime_beam']; n/a 2
 - **S15 everyday matter (nucleons, atoms, molecules) - not in the plan sheet before the inventory**: 9 lights; not IN at the fit -; held only by knobs 0 ; n/a 4
 
-## Cost: one uncached spin of every unit = 0.09 s; slowest: U1 0.071s, U19 0.006s, U58 0.001s, U59 0.001s, U62 0.001s, U4 0.001s, U51 0.001s, U63 0.001s, U6 0.000s, U12h 0.000s, U64 0.000s, U47 0.000s
+## Cost: one uncached spin of every unit = 0.13 s; slowest: U1 0.117s, U58 0.002s, U59 0.002s, U62 0.001s, U19 0.001s, U4 0.001s, U51 0.001s, U63 0.001s, U12h 0.001s, U42 0.000s, U64 0.000s, U47 0.000s
 dependency edges: 27; documents 60; ring cache {'ring_cache_files': 1277}
 
 ## Units by epoch
-- epoch 0: U1(-), U3(-), U4(EDGE/IN)
+- epoch 0: U1(-), U3(-), U4(IN/EDGE)
 - epoch 1: U45(IN), U65(OUT), U5(-), U5h(-), U6(IN), U7(-), U8(-), U9(-), U9w(IN)
 - epoch 2: U60(OUT/IN), U64(IN), U10a(-), U10b(-), U10c(-), U10(-), U11(-), U17(-)
 - epoch 3: U12(-), U12h(IN), U13(IN), U13w0(IN), U12t(IN), U13s(-), U14(-), U15(-), U16(IN), U22(OUT/IN)
-- epoch 4: U30(IN), U31(EDGE/IN), U32(IN), U33(OUT/EDGE), U34(OUT/EDGE/IN), U35(EDGE), U36(OUT/EDGE/IN), U37(EDGE/IN), U38(IN), U39(EDGE/IN), U40(OUT/EDGE/IN), U43(EDGE/IN), U44(OUT/EDGE/IN), U46(IN), U47(OUT/IN), U48(OUT/IN), U49(IN), U50(EDGE), U67(IN), U75(IN), U66(IN), U51(IN), U52(IN), U56(OUT/IN), U53(OUT/IN), U42(OUT/EDGE/IN), U41(OUT/EDGE), U29(EDGE), U28(OUT/IN), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
+- epoch 4: U30(IN), U31(IN/EDGE), U32(IN), U33(OUT/EDGE), U34(OUT/IN/EDGE), U35(EDGE), U36(OUT/IN/EDGE), U37(IN/EDGE), U38(IN), U39(IN/EDGE), U40(OUT/IN/EDGE), U43(IN/EDGE), U44(OUT/IN/EDGE), U46(IN), U47(OUT/IN), U48(OUT/IN), U49(IN), U50(EDGE), U67(IN), U75(IN), U66(IN), U51(IN), U52(IN), U56(OUT/IN), U53(OUT/IN), U42(OUT/IN/EDGE), U41(OUT/EDGE), U29(EDGE), U28(OUT/IN), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
 - epoch 5: U54(IN), U55(EDGE)
 - epoch 6: U58(OUT), U59(OUT), U61(OUT/IN), U62(OUT), U70(IN), U73(IN), U74(IN), U63(OUT), U57(OUT/IN)
 - epoch 7: U18(OUT)
@@ -61,7 +61,7 @@ dependency edges: 27; documents 60; ring cache {'ring_cache_files': 1277}
 - chronometer: 65 lines, used by ['U49', 'U20']
 - interlace: 121 lines, used by ['U51', 'U20']
 - moduli_dr: 41 lines, used by ['U60', 'U20']
-- particles: 127 lines, used by ['U43', 'U44', 'U46', 'U47', 'U20']
+- particles: 137 lines, used by ['U43', 'U44', 'U46', 'U47', 'U20']
 - portal: 45 lines, used by ['U64', 'U20']
 - regcache: 11 lines, used by ['U32', 'U36', 'U37', 'U39', 'U40', 'U61', 'U62', 'U68', 'U67', 'U75', 'U66', 'U70', 'U73', 'U74', 'U56', 'U41', 'U18', 'U20']
 - scalar_lens: 38 lines, used by ['U63', 'U20']
@@ -69,7 +69,7 @@ dependency edges: 27; documents 60; ring cache {'ring_cache_files': 1277}
 - sound: 316 lines, used by ['U50', 'U58', 'U59', 'U20']
 - wheel_memory: 346 lines, used by ['U3', 'U5', 'U7', 'U9', 'U10a', 'U10b', 'U17']
 
-## Physics code graph (51 files, 5296 lines, reached from live_board.py + field.py)
+## Physics code graph (51 files, 5307 lines, reached from live_board.py + field.py)
 - ../../wheels/adgen.py (25)
 - ../../wheels/blowup.py (51)
 - ../../wheels/boltz.py (33)
@@ -81,9 +81,9 @@ dependency edges: 27; documents 60; ring cache {'ring_cache_files': 1277}
 - ../../wheels/field.py (325)
 - ../../wheels/fold_wheel.py (263)
 - ../../wheels/interlace.py (121)
-- ../../wheels/live_board.py (808)
+- ../../wheels/live_board.py (809)
 - ../../wheels/moduli_dr.py (41)
-- ../../wheels/particles.py (127)
+- ../../wheels/particles.py (137)
 - ../../wheels/poles.py (31)
 - ../../wheels/portal.py (45)
 - ../../wheels/quiver.py (58)

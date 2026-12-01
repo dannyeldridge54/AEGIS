@@ -988,7 +988,7 @@
  "U62:desi_dark_energy": {
   "gate": "OPEN",
   "checks": {
-   "1 sourced": "registry: DESI_w0wa_PantheonP, DESI_w0wa_Union3, DESI_w0wa_DESY5",
+   "1 sourced": "registry: DESI_w0wa_PantheonP, DESI_w0wa_Union3, DESI_w0wa_DESDovekie",
    "2 locked": "C189 (fit-data lens, DESI DR2 2503.14738)",
    "3 controlled": "algebra (no engine; checked by inspection)",
    "4 derived": "all inputs derived or data-pinned",

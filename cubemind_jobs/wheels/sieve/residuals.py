@@ -99,8 +99,8 @@ class _T(ast.NodeTransformer):
         if lits:
             iid = self._id(); role = 'OUT' if 'OUT' in lits.values() or 'EDGE' in lits.values() else 'IN'
             self.t['ifx'][iid] = dict(role=role, struct=self._struct_of(test))
-            for lk in lits:   # the light's tag sees this test whether or not the branch returns
-                test = ast.Call(ast.Name('_SV_withk', ast.Load()), [ast.Constant(lk), ast.Lambda(ast.arguments(posonlyargs=[], args=[], kwonlyargs=[], kw_defaults=[], defaults=[]),
+            for lk in lits:   # the test is recorded under '@if:<light>' (the light's own tag is reset when the returned dict sets it)
+                test = ast.Call(ast.Name('_SV_with', ast.Load()), [ast.Constant('@if:' + lk), ast.Lambda(ast.arguments(posonlyargs=[], args=[], kwonlyargs=[], kw_defaults=[], defaults=[]),
                                 ast.Call(ast.Name('_SV_ifx', ast.Load()), [ast.Constant(iid), test], []))], [])
                 break
         node.test = test; node.body = [self.visit(s) for s in node.body]; node.orelse = [self.visit(s) for s in node.orelse]; return node
@@ -190,7 +190,7 @@ def softplus(x): return x + math.log1p(math.exp(-x)) if x > 0 else math.log1p(ma
 
 def light_residual(tag, rec, tables, light_value, condition=False):
     """one light -> dict(kind, residual, margin, pull, band_ok). rec = records of this unit call; tables = merged ifx/abs tables"""
-    seen, todo, ifx, cmp, absv = set(), [tag, '@[' + tag[6:] + ']'], [], {}, {}
+    seen, todo, ifx, cmp, absv = set(), [tag, '@[' + tag[6:] + ']', '@if:' + tag], [], {}, {}
     links = tables.get('links', {}); lk = {}
     for key, v in links.items():
         if key.split('|', 1)[1] == tag: lk.setdefault(tag, []).extend(v)

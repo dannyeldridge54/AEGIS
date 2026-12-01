@@ -1,6 +1,6 @@
 # Dissection of the UFE field: quiver_onehost_bu
 
-645 nodes; 306 equations taken apart into their terms; 27 unit-to-unit strings; built in 0.75 s.
+714 nodes; 310 equations taken apart into their terms; 27 unit-to-unit strings; built in 0.67 s.
 
 ## Through time: Big Bang to today
 | ring | era | units | lights IN | not IN | hands to later rings |
@@ -48,7 +48,7 @@
 - U23:M_V, U22:M_s
 
 **P3: lights that move together across sectors** (2 groups):
-- U40:nu_inverse, U40:nu_osc_scale, U42:down_masses, U42:lepton_masses, U42:up_masses, U4:cobe, U4:n_s, U4:running, U53:a2_a3_meet, U55:knob_down, U55:knob_lepton, U55:knob_up, U57:cluster, U66:MW, U67:Bsmumu, U68:direct_detection, U72:lyman_alpha, U74:katrin
+- U40:nu_inverse, U40:nu_osc_scale, U42:down_masses, U42:lepton_masses, U42:up_masses, U43:electron_EDM, U43:neutron_EDM, U4:cobe, U4:n_s, U4:running, U53:a2_a3_meet, U55:knob_down, U55:knob_lepton, U55:knob_up, U57:cluster, U57:cores, U66:MW, U67:Bsmumu, U68:direct_detection, U72:lyman_alpha, U74:katrin
 - U49:chronometers, U50:sound, U51:growth
 
 **P4: knots, one quantity read in 3 or more sectors** (55):
