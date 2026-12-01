@@ -2167,3 +2167,23 @@ PLAUSIBLE items, noted rather than changed:
 - **C204 follow-up.**
   - The control c_dark_ions FAILED after the allowance change (table error 0.37): the stored X_e table key held the source code but not the allowance, so a table built at 0.3 was reused. The key now includes the allowance value and _xtab's own source. The rebuilt table passes (error 3e-4).
   - Tooth T4 now also checks that every 'alternatives' name is a real lens (it passes on the mirror).
+
+## C205 — portal check (lock PREREG_C205 + D1): the portals stay cold after the last reheating
+
+New unit **U64** (`portal.py`, lane 3 reheating/moduli). If either portal (photon lace ε, Higgs lace λ_HD) reaches equilibrium after the volume modulus decays (T_d), it erases the visible/dark split (ξ → 1, ΔN_eff → 7.4). Each test is the max over T < T_d of Γ/H.
+
+- **Controls.** Kinetic ε_max at the exact mirror is 5.9e-9; literature Γ<H estimate is 5e-9 (0810.1317). The window was too tight as locked (D1). The singlet Higgs-portal threshold is λ 2.7e-7, inside 1e-8–1e-6. The control count is now 24/24.
+
+| | mirror (r 6009, T_d 7.9e6 GeV) | one-host (r 1.58e4, T_d 1.9e7 GeV) |
+|---|---|---|
+| kinetic Γ/H at ε 1e-12 | 5e-12 (ε_max 4.6e-7) | 2e-12 (ε_max 7.4e-7) |
+| Higgs contact Γ/H at fitted λ 3.2e-6 | 0.021 (λ_max 2.2e-5) | 0.008 (λ_max 3.6e-5) |
+| Higgs mixing (θ 2e-9 / 8e-10) | 2e-14 | 5e-16 |
+| lights | IN / IN | IN / IN |
+
+**Verdict.** Both portals are IN on both candidates.
+- The tightest test is the Higgs contact at T ≈ m_hD: the fitted λ_HD is 7× (mirror) and 11× (one-host) below the coupling that would thermalize. That is about one decade of margin, so it is a real constraint on the fit: λ_HD ≲ 2e-5. It is not a free dial.
+- The heavy dark electron (3 GeV) pushes the photon-lace limit up to ~5e-7, so ε is unconstrained here at 1e-12.
+- Gap closed: the C186 split survives the portals.
+
+Rates are order of magnitude (declared ×10 in Γ). Source: Berezhiani & Lepidi, arXiv:0810.1317.
