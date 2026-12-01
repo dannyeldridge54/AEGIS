@@ -1,6 +1,6 @@
 # Dissection of the UFE field: quiver_onehost_lbu
 
-733 nodes; 319 equations taken apart into their terms; 31 unit-to-unit strings; built in 0.31 s.
+733 nodes; 319 equations taken apart into their terms; 31 unit-to-unit strings; built in 0.45 s.
 
 ## Through time: Big Bang to today
 | ring | era | units | lights IN | not IN | hands to later rings |
@@ -9,7 +9,7 @@
 | R2 | R2 the first fracture (PS breaking, seesaw, asymmetry, reheating) | 21 | 24 | U28:PS_scale, U29:breaking_during_inflation, U34:dark_abundance_band, U34:neutrino_mass, U35:volume_balance, U36:cosmic_strings, U41:axion_DM, U41:flavour_hierarchy, U41:leptogenesis, U41:nu_ordering, U65:blowup_cobe, U65:blowup_ns | R4: dN_mod; R5: dN_mod_all, sum_mnu_eV; R6: sum_mnu_eV; R1: m_vol |
 | R3 | R3 the particles (soft masses, Higgs, flavour) | 18 | 30 | - | R2: M_S; R1: M_S; R4: T_d_moduli, alpha_s; R5: dN_axion |
 | R4 | R4 nucleons and nuclei (proton, neutron, BBN) | 7 | 24 | U43:neutron_lifetime_beam | - |
-| R5 | R5 atoms and the dark wall | 5 | 17 | U47:chain_energy_lattice, U47:chain_length_lattice, U76:cmb_spectra | - |
+| R5 | R5 atoms and the dark wall | 5 | 18 | U47:chain_energy_lattice, U47:chain_length_lattice | - |
 | R6 | R6 the sky today | 17 | 26 | U63:scalar_axion, U63:scalar_dark_energy | R5: dNeff_coupled |
 
 **How the universe is shared out at each time (fractions of the total energy density):**

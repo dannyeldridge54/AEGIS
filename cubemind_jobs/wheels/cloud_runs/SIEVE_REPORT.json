@@ -1,14 +1,13 @@
 {
- "generated": "2026-12-01 13:50",
+ "generated": "2026-12-01 14:07",
  "candidates": {
   "quiver_onehost_lbu": {
-   "score": 16,
-   "phi": 47.0826661810964,
+   "score": 12,
+   "phi": 41.0287774503428,
    "not_in": {
     "U39:lvs_barrier": "EDGE",
     "U43:neutron_lifetime_beam": "EDGE",
-    "U63:scalar_axion": "EDGE",
-    "U76:cmb_spectra": "EDGE"
+    "U63:scalar_axion": "EDGE"
    },
    "fisher": {
     "n_eff": 8,
@@ -180,12 +179,6 @@
      ]
     },
     "U63:scalar_axion": {
-     "residual": 2.5,
-     "light": "EDGE",
-     "kind": "discrete",
-     "moved_by": "not traced (discrete residual): what moves it cannot be read off J"
-    },
-    "U76:cmb_spectra": {
      "residual": 2.5,
      "light": "EDGE",
      "kind": "discrete",

@@ -837,3 +837,22 @@
 - TEETH: all PASS
 - drift check: none
 - timing build 1.3s parity 2.0s fit 6.1s intake 0.0s report+map 7.4s dissect 1.7s lens 0.4s inventory 1.2s bookkeeping 20.8s controls 7.0s sieve tests 28.2s teeth 8.1s total 93.8s
+
+## SIEVE cycle 2026-12-01 14:08
+- PARITY PASS / SIGN PASS
+- quiver_onehost_lbu: score 12 (island holds); not IN ['U39:lvs_barrier', 'U43:neutron_lifetime_beam', 'U63:scalar_axion']; chi2/dof 1.37 (p 0.1); n_eff 8; dead 17
+- quiver_onehost: score 60 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U57:cores', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.59 (p 0.042); n_eff 12; dead 23
+- quiver_onehost_bu: score 72 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U4:n_s', 'U53:a2_a3_meet', 'U57:cores', 'U63:scalar_axion', 'U72:lyman_alpha', 'U76:cmb_spectra']; chi2/dof 2.50 (p 0.00012); n_eff 11; dead 19
+- quiver_mirror: score 152 (island holds); not IN ['U29:breaking_during_inflation', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_CP', 'U42:nu_split', 'U42:up_masses', 'U55:knob_down', 'U55:knob_lepton', 'U55:knob_up', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.62 (p 0.038); n_eff 13; dead 17
+- lens: 14 cells, 0 Holm hits
+- inventory: 
+- bookkeeping for 4 of 4 candidates (the rest unchanged)
+- background explorer: started (inputs changed)
+- background cmb: cached or queued
+- background cmb_slow: cached or queued
+- background mcmc: cached or queued
+- controls 44 PASS
+- sieve tests 15/15 PASS
+- TEETH: all PASS
+- drift check: none
+- timing build 1.4s parity 2.0s fit 5.8s intake 0.0s report+map 8.0s dissect 1.8s lens 0.5s inventory 0.8s bookkeeping 19.7s controls 3.6s sieve tests 14.9s teeth 4.5s total 67.4s
