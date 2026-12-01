@@ -3354,3 +3354,7 @@ Each bond was scanned with everything else held at the record. The window is whe
 | Pions and muons leave | 1.9 nHz | step ×1.07 |
 | Dark atoms form | 0.11 nHz | step ×1.0005 |
 | Electrons and positrons annihilate | 9 pHz | step ×1.10 |
+
+## C315: onion layers as resonances (2026-12-01): MISS
+- **Tests:** even cavity 4/8 (chance 5.0), ratio lens 3/8 (chance 3.0), harmonics 0/8 (chance 0.7); all Holm p = 1.
+- **Reading:** the layers are set by the particle masses. The big gap (×5.3e4) is the desert between the dark/string layers and the Standard Model.

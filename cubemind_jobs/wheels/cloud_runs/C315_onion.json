@@ -1,0 +1,54 @@
+{
+ "layers": [
+  "volume_decay",
+  "dark_snap",
+  "top",
+  "electroweak",
+  "bct",
+  "QCD",
+  "pion_muon",
+  "dark_atoms",
+  "ee"
+ ],
+ "gaps_ln": [
+  0.937,
+  10.878,
+  0.77,
+  2.962,
+  3.359,
+  0.651,
+  2.888,
+  2.441
+ ],
+ "ratios": [
+  2.553,
+  53020.0,
+  2.159,
+  19.35,
+  28.76,
+  1.918,
+  17.96,
+  11.49
+ ],
+ "tests": {
+  "even_cavity": {
+   "hits": 4,
+   "of": 8,
+   "chance": 5.0052,
+   "p_holm": 1.0
+  },
+  "ratio_lens": {
+   "hits": 3,
+   "of": 8,
+   "chance": 2.9628,
+   "p_holm": 1.0
+  },
+  "harmonic": {
+   "hits": 0,
+   "of": 8,
+   "chance": 0.6976,
+   "p_holm": 1.0
+  }
+ },
+ "verdict": "MISS"
+}
