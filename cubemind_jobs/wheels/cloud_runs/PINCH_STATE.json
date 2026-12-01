@@ -1,28 +1,35 @@
 {
  "frozen": {
   "quiver_mirror": {
-   "knob_EWSB": 0.0,
-   "knob_MN2": 0.0,
+   "knob_EWSB": null,
+   "knob_MN2": null,
    "knob_NO3": 0.0,
-   "knob_cpAD": 0.0,
-   "knob_tauY": 0.0,
-   "xi_D": 0.0
+   "knob_cpAD": null,
+   "knob_tauY": null,
+   "xi_D": 0.0,
+   "knob_dark_sign": null
   },
   "quiver_onehost": {
-   "knob_EWSB": 0.0,
-   "knob_cpAD": 0.0,
-   "xi_D": 0.0
+   "knob_EWSB": null,
+   "knob_cpAD": null,
+   "xi_D": 0.0,
+   "knob_dark_sign": null
   },
   "quiver_onehost_bu": {
-   "knob_EWSB": 0.0,
-   "knob_cpAD": 0.0,
+   "knob_EWSB": null,
+   "knob_cpAD": null,
    "lamHD": 0.0,
-   "xi_D": 0.0
+   "xi_D": 0.0,
+   "knob_branch": null,
+   "knob_dark_sign": null
   },
   "quiver_onehost_lbu": {
-   "knob_EWSB": 0.0,
-   "knob_M1": 0.0,
-   "xi_D": 0.0
+   "knob_EWSB": null,
+   "knob_M1": null,
+   "xi_D": 0.0,
+   "knob_branch": null,
+   "knob_cpAD": null,
+   "knob_dark_sign": null
   }
  },
  "passes": [

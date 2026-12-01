@@ -117,6 +117,11 @@
    "step": "sieve LM 09:39",
    "score": 56,
    "phi": 1153.9640855981347
+  },
+  {
+   "step": "C289 knob census: retired knob_EWSB,knob_cpAD,knob_dark_sign",
+   "score": 56,
+   "phi": 1153.964085598134
   }
  ],
  "final_not_in": {
@@ -135,8 +140,9 @@
   "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist"
  },
  "state": {
-  "knob_EWSB": 1e-06,
-  "knob_cpAD": 0.03162277660168379,
+  "knob_EWSB": null,
+  "knob_cpAD": null,
+  "knob_dark_sign": null,
   "W0": 11.354061847972034,
   "dark_mismatch": 0.0005551633144819375,
   "g_s": 0.12051422374069629,
@@ -156,7 +162,6 @@
   "knob_ckm13": 0.0036252617150356343,
   "knob_ckm23": 0.041082888255762624,
   "knob_ckmd": 0.5494091731985165,
-  "knob_dark_sign": 1.0,
   "knob_eps_down": 0.01876611046049952,
   "knob_eps_lepton": 0.058870732965188605,
   "knob_eps_up": 0.003681577973352108,
