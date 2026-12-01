@@ -237,6 +237,15 @@ RESERVED_KINDS = ['WHEEL', 'EPOCH', 'STATUS', 'VERIFIED', 'LOCK', 'EQ', 'DIAL', 
 N_SPARE = 64   # spare slots for kinds nobody has thought of yet
 
 def _ensure_v6(self):
+    import sqlite3 as _sq, time as _t   # C228: schema DDL takes a write lock on every open; skip it when the tables exist, retry when a busy writer holds the file
+    have = {r[0] for r in self.c.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+    if {'schema', 'vocab', 'ctx', 'superseded'} <= have and self.c.execute('SELECT 1 FROM vocab LIMIT 1').fetchone(): return
+    for _try in range(30):
+        try: return _ensure_v6_raw(self)
+        except _sq.OperationalError as e:
+            if 'locked' not in str(e) or _try == 29: raise
+            _t.sleep(2 + _try)
+def _ensure_v6_raw(self):
     self.c.executescript('''
       CREATE TABLE IF NOT EXISTS schema (k TEXT PRIMARY KEY, v TEXT);
       CREATE TABLE IF NOT EXISTS vocab (token TEXT PRIMARY KEY, id INTEGER UNIQUE, reserved INTEGER);

@@ -2649,3 +2649,9 @@ I profiled one lungs run on the mirror: 141 s and 3041 spins. Top costs were sou
 
 Controls 26/26. Teeth all PASS on all three candidates. Next speed target: the growth ODE in interlace.py (580k RHS calls per lungs run).
 - **C228 (2).** interlace.growth is now cached (lru, exact args), and d ln E/d ln a is analytic (it was a central difference). fs8 pulls change ≤ 1.4e-8 σ; 2.1× faster. c_growth PASS (0.50%).
+- **C228 (3) bug fix.** The 04:28 POST for the mirror and _bu FAILED with "sqlite3 database is locked" in wheel_memory._ensure_v6. Its schema DDL (executescript) took a write lock on every connection while three wheel processes ran at once. It is now skipped when the tables exist, and retried with backoff when a writer is busy.
+- **C228 (4) note on the blow-up reheating** (Cicoli & Mazumdar, arXiv:1005.5076, intro/abstract read).
+  - Blow-up inflation with the inflaton cycle not wrapped by the visible D7 mostly reheats hidden fields. In the geometric regime it is ruled out by the reheating tension with TeV-scale SUSY.
+  - It survives (1) with the visible D7 wrapping the inflaton cycle (loops then threaten flatness) or (2) at the quiver locus.
+  - The same paper confirms COBE needs Vol ≈ 1e6–1e7, the window C223's g_s ≈ 0.084 (Vol 4.5e6) lands in.
+  - For the one-host (a dP3 quiver), route (2) is the relevant one. Its T_rh is not derived yet (the formulas sit in the part of the paper not read). The D1637 T_rh = 137 GeV on the _bu candidate is a placeholder. Logged for the next session.
