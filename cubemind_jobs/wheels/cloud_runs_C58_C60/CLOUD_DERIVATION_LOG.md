@@ -3180,3 +3180,6 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
   - The literature takes z = O(1) as natural and gives no mechanism for z ≈ 4–6.
   - With the quiver's three Higgs arrows the requirement drops to about 3.7 (computed earlier today). That is still above natural.
 - **Status:** calculated but not explained. The knob stays. A large z would need either several light Higgs pairs (the dP3 phases with more arrows) or a desequestered Kähler term. Each would be its own lock.
+
+## C300 — the dark-energy thread without knobs (R2; PREREG C300; 2026-12-01)
+**REJECT, as predicted.** The thread on its own sits at ΛCDM (w0 = −1), and the DESI, drift, sound and coupled lights flip. The w0/wa knobs stay. The thread needs a steeper late potential or the DE–DM coupling to reach the thawing data.
