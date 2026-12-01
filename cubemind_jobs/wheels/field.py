@@ -154,6 +154,16 @@ def strings(master, src, branch):
         _o = BU_.observables(Vol, W0_b, Nstar=_Ns, npts=40000, gs=gs_b, chi=chi_b) if Vol > 0 else None   # C228: 40k grid
         if _o: r = _o['r']; d['infl_ns'] = _o['n_s']; d['infl_As'] = _o['A_s']/2.1e-9
         else: r = 1e-30; d['infl_ns'] = 0.5; d['infl_As'] = 1e9   # no slow-roll solution: a wall, not a crash
+    elif master.get('inflation') == 'loopblowup':   # C266 H2: loop blow-up inflation (2403.04831; 2502.14953): n_s = 1 - 5/(4 N*), r = (9/8) phi*^2/N*^2, phi* = 0.06 N*^(7/22)
+        import sys as _s3; _s3.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/serapis_calc'); import nstar as _NS3
+        _m32L = math.sqrt(_GS/(8*math.pi))*master.get('W0', 10.0)*MP/Vol; _miL = 2*_m32L*math.log(MP/_m32L); _GL = (master.get('kappa_decay') or 1.0)*_miL**3/(8*math.pi*MP**2)
+        _TrL = (90/(math.pi**2*228.75))**0.25*math.sqrt(_GL*MP); _rL = lambda N: (9/8)*(0.06*N**(7/22))**2/N**2; _NL = 52.0; d['infl_Nstar_converged'] = 0.0
+        for _k in range(30):
+            try: _Nn = float(_NS3.Nstar(_rL(_NL), 1.0, _TrL))
+            except (ValueError, ZeroDivisionError): break
+            _dN = abs(_Nn - _NL); _NL = _Nn
+            if _dN < 1e-3: d['infl_Nstar_converged'] = 1.0; break
+        r = _rL(_NL); d['infl_Nstar'] = _NL; d['infl_ns'] = 1 - 5/(4*_NL); d['infl_As'] = 1.0; d['As_assumed'] = 1.0   # A_s normalisation not derived (b, LVS prefactor) - an assumption
     else: r = master.get('r', 4.0e-4)
     d.setdefault('infl_ns', 0.0); d.setdefault('infl_As', 0.0)
     H = math.sqrt(math.pi**2*2.1e-9*r/2)*MP; d.update(r_infl=r, H_INF=H)
@@ -171,7 +181,7 @@ def strings(master, src, branch):
     # Kibble relic only if PS breaks after inflation; same rule as U28 (M_PS > 3 H_inf and T_rh < M_PS -> diluted away)
     T_rh = master.get('T_rh') or 8.94e8
     if master.get('T_rh') is None and master.get('kappa_decay') is not None:
-        _mi = 2*d['m32']*math.log(MP/d['m32']) if master.get('inflation') == 'blowup' else 0.866*H   # C234: the blow-up modulus mass, not 0.866 H_inf
+        _mi = 2*d['m32']*math.log(MP/d['m32']) if master.get('inflation') in ('blowup', 'loopblowup') else 0.866*H   # C234: the blow-up modulus mass, not 0.866 H_inf
         T_rh = (90/(math.pi**2*228.75))**0.25*math.sqrt(master['kappa_decay']*_mi**3/(8*math.pi*MP**2)*MP)
     inflated = d['M_PS'] > 3*H and T_rh < d['M_PS']
     d['Omega_mono_in'] = 0.0 if inflated else 2.74e8*(4*math.pi*d['M_PS']/math.sqrt(0.5))*104*(d['M_PS']/MP)**3
@@ -213,12 +223,12 @@ def strings(master, src, branch):
     try:
         import adgen as AD_; _y1 = master.get('y_nu1') or math.sqrt(2)*math.sqrt(4*math.pi/d['alpha_G_inv']); d['y_nu1'] = _y1   # C156 A1: quiver coupling at the singular point
         import moduli_dr as _MDad; _Td = _MDad.calc(d['m32'], Vol, T_rh, z=master.get('knob_zGM') or 1.0)['T_d']; T_AD = min(T_rh, _Td)   # C213 (T_AD not stored: T2 counts unread strings) (referee C211 #2): the volume modulus decays last - its entropy sets the AD yield (T_R -> min(T_rh, T_d))
-        _a = AD_.ad(T_AD, d['m32']*Vol**(-d['seq_power']), M_N=__import__('scales').MS(Vol, d.get('gs_m', _GS)), mu=d['m32']/math.sqrt(Vol), y_nu1=_y1)   # C156 A2: heavy partner at M_s
+        _a = AD_.ad(T_AD, d['m32']*Vol**(-d['seq_power']), M_N=(__import__('scales').MX if (master.get('AD_cut_winding') and master.get('winding_running')) else __import__('scales').MS)(Vol, d.get('gs_m', _GS)), mu=d['m32']/math.sqrt(Vol), y_nu1=_y1)   # C156 A2: heavy partner at M_s
         d['mnu1_pred_eV'] = _a['m_nu1_pred_eV']; d['AD_delta_needed'] = _a['delta_needed']
         if not master.get('nu1_cubic_Ms', 1.0): _a['valid'] = False   # C156 assumptions A1+A2 as one assumption dial (1 = adopted)
         d['rotation_mechanism'] = 1.0 if _a['valid'] else 0.0; d['mnu1_AD_max_eV'] = _a['m_nu1_max_eV']
         _n = float(master.get('AD_flat_n', 4.0)); _ms = d['m32']*Vol**(-d['seq_power'])   # C217: AD lift order (assumption dial) and the two-sided tuning chance
-        _Mcut = __import__('scales').MS(Vol, d.get('gs_m', _GS))   # C250 convention; C215 D1 (referee 4): the lift is cut off at the string scale, as the n = 4 route already is (was M_P)
+        _Mcut = (__import__('scales').MX if (master.get('AD_cut_winding') and master.get('winding_running')) else __import__('scales').MS)(Vol, d.get('gs_m', _GS))   # C266 H1 (pattern hypothesis) winding scale when on; C250 convention; C215 D1 (referee 4): the lift is cut off at the string scale, as the n = 4 route already is (was M_P)
         if _n > 4: _ph = min((_ms*_Mcut**(_n - 3))**(1/(_n - 2)), _Mcut); _Y1 = (8/23)*T_AD*_ph*_ph/(4*_ms*MP*MP); _dn = 8.7e-11/_Y1
         else: _dn = _a['delta_needed'] if _a['delta_needed'] is not None else 1e9
         _as = lambda x: math.asin(min(x, 1.0)); d['AD_tuning_P'] = (2/math.pi)*(_as(2*_dn) - _as(_dn/2)) if _dn/2 <= 1 else 0.0
