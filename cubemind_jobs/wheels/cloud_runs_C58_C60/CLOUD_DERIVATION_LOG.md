@@ -1549,3 +1549,11 @@ PREREG_C176 + DEVIATIONS D1-D3 (scale bug in the rule, dark rule incomplete, dou
 Interaction map (every knob and dial pulsed; C176_interaction_map.json): dark n-p and the dark proton mass <- W0, g_s, p, dark_mismatch (through the soft scale -> the dark Higgs);
 alpha(M_Z) <- W0, g_s, p, hypercharge cycle; our n-p <- only the quark masses (data until the flavour derivation lands; the flavour knobs move it in pairs).
 Lights: one-host 85/11/10 -> 86/11/11 (n-p IN, alpha OUT with sin2w), mirror 99/10/7 -> 100/10/7.
+
+## Note (2026-11-30) — reionization (the second plasma) and the dark-energy hint: what the wheel can and cannot see
+The wheel's CMB lens uses compressed distance priors (R, l_A, omega_b), which are built to be blind to the optical depth tau; tau (0.0544) is a fixed CAMB input. So freeing tau on
+the wheel changes nothing until the full CMB spectra are wired in (G35; the Planck likelihood files are not reachable from this shell). Published check (arXiv 2504.16932, Jhaveri
+et al.): with tau = 0.09 instead of 0.06 the DESI-CMB tension in LCDM drops from 2.1 to 0.9 sigma; the dynamical-dark-energy preference from ~2.8 to ~1.4 sigma (best fit
+(w0, wa) moves from (-0.5, -1.5) to (-0.8, -0.6)); and the effective neutrino mass moves from -0.08 eV (2.4 sigma below the minimum) to 0.01 +- 0.06 eV - consistent with the
+minimum sum the wheel predicts (0.0588 eV, lightest neutrino ~3e-8 eV). tau = 0.09 is itself 3.8 sigma from Planck's low-l polarization (CMB without low-l pol gives 0.090 +- 0.012).
+Reading for the wheel: part of the dark-energy hint can be reionization; the wheel's own w0wa preference (1.1-1.6 sigma, C157) is already the weak version. To test it here: G35.
