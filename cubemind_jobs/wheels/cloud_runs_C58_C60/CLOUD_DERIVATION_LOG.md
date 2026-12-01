@@ -1489,3 +1489,8 @@ Result: LCDM fit 8 s, w0waCDM 25 s; chi2 1443.49 (same as direct CAMB) and 1439.
   (the pair found by hand in C167) - PASS on both; no other duplicates. Runs on the slow track whenever the field's code changes.
 - Supervisor: a scheduled reminder restarts both tracks before their 2-hour cap (next 19:57 CT) and re-schedules itself.
 - First automatic pass on the C168 engine landed 18:06: teething all PASS.
+
+## C157 result (locked rule, run by the engine's slow track) — the dark-energy hint holds on both supernova sets: SN-ROBUST (2026-11-30)
+Pantheon+: w0 = -0.949 (1.1 sigma from -1), Delta chi2 (LCDM - w0waCDM) 3.9. DES-SN5YR Dovekie: w0 = -0.926 (1.6 sigma), Delta chi2 4.4. Lensing note DES Y6 in both.
+Rule (PREREG_C157): |w0+1|/sigma changes by < 1 between the sets -> SN-ROBUST. The mild pull away from a cosmological constant does not rest on one supernova calibration;
+it stays weak (~1-1.6 sigma; AIC near-tie with two extra parameters).
