@@ -2907,3 +2907,10 @@ On quiver_onehost_bu: T_rh 1.8e9 GeV gives **N* = 46.8** (was fixed at 55). Then
 This settles referee 4's knife-edge point in the negative. With its own reheating, the blow-up inflaton inflates for ~47 e-folds, too few for the observed tilt. The other two candidates are unchanged (their inflaton has no branch n_s).
 
 The blow-up variant therefore has another OUT. The one-host (7) stays the best balance. Controls 27/27, teeth PASS on all three, gate cards regenerated.
+
+## C246 — fewer breath probe points: tested and REJECTED (lock PREREG_C246)
+
+I breathed all 158 dials of the three candidates at 17 and at 9 grid points (322 s for both).
+- **Points saved: only 10–15%** (1286 → 1153 one-host, 1228 → 1050 mirror, 1248 → 1097 blow-up). The bisection that resolves each light change dominates the count, not the starting grid.
+- **Dials that differ: 22/52, 22/54, 23/52 (~42%)**, mostly in island edges and transition lists: dark_proton, proton, the knobs τ_Y, M_N3, n_dark, Li7, Ω_Λ, S8, β.
+- The lock's acceptance bar (≤ 5% of dials) **fails**, and the speed gain is small. **Kept n = 17.** The setting stays configurable (wheel_config 'breath_points').
