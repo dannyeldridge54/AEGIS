@@ -275,7 +275,7 @@
   },
   {
    "lens": "U4:n_s",
-   "light": "EDGE",
+   "light": "OUT",
    "contained_by": [],
    "via_knob": [],
    "kind": "unclassified",

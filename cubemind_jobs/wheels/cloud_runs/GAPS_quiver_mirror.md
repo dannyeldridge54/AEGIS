@@ -69,18 +69,18 @@ Counts: {'walls': 31, 'uncontained': 2, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob_NO3 | n/a | None | G60 |
 | knob_EWSB | open | [1e-12, 1.0] | G44 |
 | knob_M1 | empty | None | G24 |
-| knob_hid | open | [0.001, 0.368806767741183] | G61 |
+| knob_hid | open | [0.001, 0.38456478184411574] | G61 |
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
 | knob_dark_sign | open | [1.0, 1.0] | G27 |
 | knob_zGM | open | [3.0393957092466914, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [3.1439747195142394e-14, 0.1] | G65 |
+| knob_mgD | open | [3.188480694710907e-14, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']
-## Unwired: none
+## Unwired: ['infl_Nstar']
 
 ## Goalposts still open
 - G01 3 families, no exotics: ['U30:PS_to_SM_library']

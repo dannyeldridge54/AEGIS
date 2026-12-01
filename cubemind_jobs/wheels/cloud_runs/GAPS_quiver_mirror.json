@@ -605,7 +605,7 @@
    "status": "open",
    "window": [
     0.001,
-    0.368806767741183
+    0.38456478184411574
    ],
    "goalpost": "G61"
   },
@@ -660,7 +660,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    3.1439747195142394e-14,
+    3.188480694710907e-14,
     0.1
    ],
    "goalpost": "G65"
@@ -679,7 +679,9 @@
    "N_star",
    "vol_balance_max"
   ],
-  "unwired": []
+  "unwired": [
+   "infl_Nstar"
+  ]
  },
  "goalposts_open": [
   {

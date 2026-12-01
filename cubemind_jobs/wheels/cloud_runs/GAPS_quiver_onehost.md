@@ -45,9 +45,9 @@ Counts: {'walls': 36, 'uncontained': 3, 'containers': {'open': 36, 'empty': 1}, 
 ## Containers
 | knob | status | window | goalpost |
 |---|---|---|---|
-| knob_tauY | open | [84.12634564136245, 88.32033498130791] | G33 |
+| knob_tauY | open | [84.12634564136245, 88.93836585202753] | G33 |
 | knob_branch | open | [1e-06, 0.003966511941395795] | G27 |
-| knob_MN3 | open | [7950903924661.98, 8753311582040.5] | G49 |
+| knob_MN3 | open | [7998825975995.22, 8814563804191.531] | G49 |
 | knob_cpAD | open | [0.001, 1.0] | G24 |
 | knob_eps_up | open | [0.0031743645876343156, 0.004269666712781552] | G48 |
 | knob_eps_down | open | [0.016186264530921677, 0.0217571448398673] | G48 |
@@ -55,7 +55,7 @@ Counts: {'walls': 36, 'uncontained': 3, 'containers': {'open': 36, 'empty': 1}, 
 | knob_q_up | open | [1.0770355619523753, 1.0888347615237055] | G48 |
 | knob_q_down | open | [0.6382558461090243, 0.6424165779822041] | G48 |
 | knob_q_lepton | open | [0.7358326328031066, 0.7625465496326544] | G48 |
-| knob_MN2 | open | [18674370070675.008, 21637439458214.734] | G49 |
+| knob_MN2 | open | [18847053138442.31, 21788849725752.03] | G49 |
 | knob_btau | open | [1.215100113667656, 2.214041141147945] | G48 |
 | knob_ckm12 | open | [0.18008010687044518, 0.2701199574521891] | G48 |
 | knob_ckm23 | open | [0.03354419302383059, 0.050315823851729696] | G48 |
@@ -81,11 +81,11 @@ Counts: {'walls': 36, 'uncontained': 3, 'containers': {'open': 36, 'empty': 1}, 
 | knob_zGM | open | [4.112158333685106, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [2.8122379572871132e-14, 0.1] | G65 |
+| knob_mgD | open | [2.4291529999439643e-14, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']
-## Unwired: none
+## Unwired: ['infl_Nstar']
 
 ## Goalposts still open
 - G01 3 families, no exotics: ['U30:PS_to_SM_library']

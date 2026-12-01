@@ -29,7 +29,7 @@ Counts: {'walls': 41, 'uncontained': 8, 'containers': {'open': 37}, 'assumptions
 | U44:dark_energy_Omega_Lambda | EDGE | knob_OmegaL | derivation - the vacuum energy Omega_L (G45) |
 | U48:extra_radiation | OUT | knob_zGM, knob_branch | derivation - z (G63) |
 | U48:lensing_S8_DES | OUT | knob_S8 | mechanism - extra small-scale suppression (G22) |
-| U4:n_s | EDGE | **UNCONTAINED** | unclassified |
+| U4:n_s | OUT | **UNCONTAINED** | unclassified |
 | U50:sound | EDGE | knob_w0, knob_wa | dial - extra radiation z (C184/C186) or evolving dark energy |
 | U53:a2_a3_meet | EDGE | knob_tauY | derivation - tau_Y on the host (G33) |
 | U53:hypercharge_D7 | OUT | knob_tauY | derivation - tau_Y on the host (G33) |

@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 05:30",
+ "t": "2026-12-01 05:35",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1505,6 +1505,15 @@
    "note": "",
    "prepared": []
   },
+  "u6hold_build.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "[gate] U36:birefringence": {
    "source": "referee gate",
    "kind": "gate",
@@ -2228,7 +2237,7 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [2.4291529999439643e-14, 0.1] (open)",
+   "closes": "derive mgD_derived into [2.2497903658296907e-14, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
