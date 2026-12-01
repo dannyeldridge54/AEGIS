@@ -100,7 +100,8 @@
   "C306 (2026-12-01): dark_mismatch -> rail dark_seed_3vol (3/Vol), post-hoc postulate; board flat over x0.5-x2 of the seed",
   "C318 (2026-12-01): modulus decay counts the quiver's 3 Higgs pairs and the sfermion channel (derived corrections); knob_zGM stays (Z = 1, 2 fail)",
   "C323 (2026-12-01): eps_up, eps_down -> one quiver flat-direction coupling knob_kappa (orders 4 up, 5 down; post-hoc postulate)",
-  "C328 (2026-12-01): knob_mgD -> dark plasma frequency at dark recombination (postulate; 26 -> 25 knobs)"
+  "C328 (2026-12-01): knob_mgD -> dark plasma frequency at dark recombination (postulate; 26 -> 25 knobs)",
+  "C331 (2026-12-01): knob_hid -> hidden condensate at sqrt(m_soft M_s) (locked balance point; 25 -> 24 knobs)"
  ],
  "final_not_in": {
   "U36:O3_poles": "EDGE",
@@ -137,7 +138,7 @@
   "knob_eps_down": null,
   "knob_eps_lepton": null,
   "knob_eps_up": null,
-  "knob_hid": 0.008875826620171837,
+  "knob_hid": null,
   "knob_mgD": null,
   "knob_n_dark": null,
   "knob_nuCP": 1.0,
@@ -164,6 +165,7 @@
   "sfermion_channel": 1.0,
   "flavour_vev": 1.0,
   "knob_kappa": 0.08796962701756435,
-  "dark_photon_plasma": 1.0
+  "dark_photon_plasma": 1.0,
+  "hid_balance": 1.0
  }
 }

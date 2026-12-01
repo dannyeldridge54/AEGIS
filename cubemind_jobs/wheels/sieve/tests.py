@@ -104,6 +104,12 @@ def T19():
     m = F.dark_plasma_mass(1.0826, 567885.375, 5509.336, 0.2); ok = 2.5e-15 < m < 0.1 and abs(m/r['omega_p_GeV'] - 1) < 0.05
     return ok, dict(m_GeV=m, run=r['omega_p_GeV'])
 
+def T20():
+    """teething of the condensate balance point (C331): Lambda_hid = sqrt(m_soft M_s) inside the measured hid window (0.001-0.079 of the LVS scale)"""
+    import math, scales as S
+    Vol, m32, p, W0, gs = 41491.40973884928, 4.072e13, 0.735, 10.0, 0.121; ms = m32*Vol**(-p); Ms = S.MS(Vol, gs)
+    hid = math.sqrt(ms*Ms)/(2.435e18*(W0/Vol**2)**(1/3)); return 0.001 <= hid <= 0.079, dict(hid=hid)
+
 def T12():
     """teething of the background jobs: a good CMB result passes its check, a broken one (NaN, wrong scale) is withheld"""
     from sieve import jobs as JB
@@ -123,7 +129,7 @@ def T12():
     return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld, killed_reruns=rerun)
 
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19] + ([T9] if '--prize' in sys.argv else []); res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20] + ([T9] if '--prize' in sys.argv else []); res = {}
     for t in tests:
         t0 = time.time()
         try: ok, info = t()

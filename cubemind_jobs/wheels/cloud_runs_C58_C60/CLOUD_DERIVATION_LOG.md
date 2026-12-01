@@ -3478,3 +3478,8 @@ The dark-ion mean free path is λ = 1/(ρ σ/m), using U57's σ/m.
 **Not attached: 14 knobs, which do not move with the centre:** B, OmegaL, W0flux, beta, btau, ckm13, ckm23, hid, nuCP, pmns12, pmns13, pmns23, tauY, zD.
 
 **Reading.** The attached knobs are a fixed pure number times a centre-derived scale. Deriving each one means deriving that pure number. The unattached knobs are threads not yet tied to the centre at all.
+
+## C331: balance points for the loose threads (2026-12-01)
+- **Condensate:** PASS, adopted (24 knobs).
+- **τ_Y:** MISS (44 against 83).
+- **Dark energy:** MISS (it predicts m_ν3 below the oscillation bound).

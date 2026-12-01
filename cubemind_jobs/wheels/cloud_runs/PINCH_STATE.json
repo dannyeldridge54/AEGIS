@@ -42,7 +42,9 @@
    "knob_eps_up": null,
    "knob_eps_down": null,
    "dark_photon_plasma": 1.0,
-   "knob_mgD": null
+   "knob_mgD": null,
+   "hid_balance": 1.0,
+   "knob_hid": null
   }
  },
  "passes": [

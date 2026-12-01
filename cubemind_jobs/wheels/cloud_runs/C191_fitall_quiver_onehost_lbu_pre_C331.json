@@ -1,0 +1,169 @@
+{
+ "candidate": "quiver_onehost_lbu",
+ "history": [
+  {
+   "step": "rest",
+   "score": 388,
+   "not_in": [
+    "U22:hidden_EFT",
+    "U36:O3_poles",
+    "U36:W0_explicit",
+    "U36:birefringence",
+    "U39:lvs_barrier",
+    "U40:nu_inverse",
+    "U40:nu_osc_scale",
+    "U41:leptogenesis",
+    "U42:CKM",
+    "U42:PMNS",
+    "U42:down_masses",
+    "U42:lepton_masses",
+    "U42:nu_split",
+    "U42:up_masses",
+    "U43:neutron_lifetime_beam",
+    "U44:BBN_elements_Li7H",
+    "U44:dark_energy_Omega_Lambda",
+    "U48:extra_radiation",
+    "U48:lensing_S8_DES",
+    "U50:sound",
+    "U53:hypercharge_D7",
+    "U53:sin2w",
+    "U55:knob_down",
+    "U55:knob_lepton",
+    "U55:knob_up",
+    "U57:cores",
+    "U57:plasma",
+    "U58:drift",
+    "U59:coupled",
+    "U60:moduli_axionDR",
+    "U60:moduli_split",
+    "U61:IGMF",
+    "U62:desi_dark_energy",
+    "U63:scalar_axion"
+   ]
+  },
+  {
+   "step": "all centres",
+   "score": 16,
+   "not_in": [
+    "U36:O3_poles",
+    "U36:W0_explicit",
+    "U39:lvs_barrier",
+    "U63:scalar_axion"
+   ]
+  },
+  {
+   "step": "last fitted state",
+   "score": 12,
+   "not_in": [
+    "U36:O3_poles",
+    "U39:lvs_barrier",
+    "U63:scalar_axion"
+   ]
+  },
+  {
+   "step": "start (best of the three)",
+   "score": 12
+  },
+  {
+   "step": "round 1",
+   "breathed": [
+    "knob_w0",
+    "knob_wa"
+   ],
+   "score": 12,
+   "not_in": [
+    "U36:O3_poles",
+    "U39:lvs_barrier",
+    "U63:scalar_axion"
+   ],
+   "closed": []
+  },
+  {
+   "step": "C289 knob census: retired knob_EWSB,knob_M1,knob_branch,knob_cpAD,knob_dark_sign",
+   "score": 12,
+   "phi": 34.94803310970954
+  },
+  {
+   "step": "C295 lepton circulant rail on; eps/q_lepton retired (postulated)",
+   "score": 12,
+   "phi": 34.948
+  },
+  {
+   "step": "C299 Cabibbo texture-zero rail on; knob_ckm12 retired",
+   "score": 12,
+   "phi": 34.948
+  },
+  {
+   "step": "C301 knob_n_dark retired (model forbids a dark branch, C176); J-PARC beam light added; NIST beam EDGE",
+   "score": 16
+  },
+  "C306 (2026-12-01): dark_mismatch -> rail dark_seed_3vol (3/Vol), post-hoc postulate; board flat over x0.5-x2 of the seed",
+  "C318 (2026-12-01): modulus decay counts the quiver's 3 Higgs pairs and the sfermion channel (derived corrections); knob_zGM stays (Z = 1, 2 fail)",
+  "C323 (2026-12-01): eps_up, eps_down -> one quiver flat-direction coupling knob_kappa (orders 4 up, 5 down; post-hoc postulate)",
+  "C328 (2026-12-01): knob_mgD -> dark plasma frequency at dark recombination (postulate; 26 -> 25 knobs)"
+ ],
+ "final_not_in": {
+  "U36:O3_poles": "EDGE",
+  "U39:lvs_barrier": "EDGE",
+  "U63:scalar_axion": "EDGE"
+ },
+ "kinds": {
+  "U36:O3_poles": "tool - O3-plane geometry on the host",
+  "U39:lvs_barrier": "derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
+  "U63:scalar_axion": "mechanism - axion dark energy, c ~ 18 gives the CMB twist"
+ },
+ "state": {
+  "knob_EWSB": null,
+  "knob_M1": null,
+  "knob_branch": null,
+  "knob_cpAD": null,
+  "knob_dark_sign": null,
+  "W0": 10.000000000000007,
+  "dark_mismatch": null,
+  "g_s": 0.121,
+  "knob_B": 8.407983619561978e-13,
+  "knob_Li7": 4.0,
+  "knob_MN2": 20366072711625.59,
+  "knob_MN3": 8705246869379.95,
+  "knob_OmegaL": 0.6847,
+  "knob_S8": 0.02671223143439172,
+  "knob_W0flux": 0.75,
+  "knob_beta": 0.25211335819578684,
+  "knob_btau": 1.6402020567932538,
+  "knob_ckm12": null,
+  "knob_ckm13": 0.003636056552560459,
+  "knob_ckm23": 0.04106194800061043,
+  "knob_ckmd": 0.5450706070624003,
+  "knob_eps_down": null,
+  "knob_eps_lepton": null,
+  "knob_eps_up": null,
+  "knob_hid": 0.008875826620171837,
+  "knob_mgD": null,
+  "knob_n_dark": null,
+  "knob_nuCP": 1.0,
+  "knob_pmns12": 0.3036,
+  "knob_pmns13": 0.02157065981856816,
+  "knob_pmns23": 0.5635,
+  "knob_q_down": 0.6549792697335358,
+  "knob_q_lepton": null,
+  "knob_q_up": 1.1125812756406805,
+  "knob_tauY": 83.06650133118379,
+  "knob_w0": -0.7942708333333335,
+  "knob_wa": -0.791666666666667,
+  "knob_zD": 0.009025688252390987,
+  "knob_zGM": 6.419014837596078,
+  "lamHD": 3.0668296553677923e-07,
+  "mp_scale": 1.0247065981685053,
+  "p": 0.735,
+  "theta2_D": 6.30689139877112e-23,
+  "thread_amp": 0.0003073016349198129,
+  "lepton_circulant": 1.0,
+  "ckm12_gst": 1.0,
+  "dark_seed_3vol": 1.0,
+  "nH_quiver": 1.0,
+  "sfermion_channel": 1.0,
+  "flavour_vev": 1.0,
+  "knob_kappa": 0.08796962701756435,
+  "dark_photon_plasma": 1.0
+ }
+}
