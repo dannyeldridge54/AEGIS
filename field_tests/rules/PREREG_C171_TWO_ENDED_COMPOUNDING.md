@@ -9,3 +9,8 @@ Score: the single free scale (T or the proportionality) is chosen to best fit; t
 2x the window half-width of the window centre, else FAILS.
 If a rule passes: predict the dark side's hierarchy, m1/m3 (dark) = (m1/m3)^(1/xi) for xi = the wheel's dark temperature ratio band, and run it through the dark-wall lenses.
 If both fail: reported as such; the hypothesis needs a different energy rule (Danny's, or the quiver's).
+
+## Addendum (2026-11-30, after R1/R2 FAILED; Danny: R is the positive pole, negative the cold) — R3 locked before computing
+ R3a poles by the SIGN of the electric charge, same energy: up (+2/3) at the + pole (T+), down (-1/3) and lepton (-1) at the - pole (T-). Two free scales -> the test is q_down = q_lepton.
+ R3b poles by sign, energy proportional to |Q|: up at T+; down (1/3) and lepton (1) at T- -> the test is q_lepton = 3 q_down.
+ Same scoring (inside every window PASS, within 2 half-widths EDGE, else FAIL). Also reported: which pole comes out COLDER (larger q = more suppression = colder).
