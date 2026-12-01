@@ -3322,3 +3322,12 @@ Each bond was scanned with everything else held at the record. The window is whe
 ## C294 final (D3 slow2, 2026-12-01): Δχ² = 3.25, IN
 - ΛCDM 587.59 against UFE 590.84; both converged (183 and 131 of 250 evaluations); 16 minutes with the two fits in parallel.
 - It agrees with the fast board check (3.19). The earlier 8.57 was the stuck optimiser. G35 is closed.
+
+## Close of the full pass (2026-12-01 13:35)
+- **G47 closed:** the Status Paper is complete. Section 6 now holds the error bars (C296) and the CMB verdict (C294 IN), and the counts are updated. The Equation doc is updated and the Field Explorer is republished (version 4).
+- **G35 closed:** CMB, Δχ² = 3.25 (IN).
+- **Gaps:** 37 done (16 in writing + 21 on the board), 22 held by knobs, 3 open:
+  - G19: waiting on data;
+  - G52: K-theory, with every necessary condition met;
+  - G57: neutron data tension.
+- **Final teething (runner cycle):** controls 44 PASS, tests 13/13 PASS (T13 toric, T14 braid included), teeth all PASS, no drift. The cycle takes 43 s.
