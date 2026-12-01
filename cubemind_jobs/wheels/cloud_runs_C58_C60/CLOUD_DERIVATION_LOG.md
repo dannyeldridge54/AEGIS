@@ -1847,3 +1847,12 @@ Gaps that were not on any list:
   - Teeth all PASS again.
   - The first fast turn on the ruler table: **lungs 57 s (was 2192 s), total 110 s**.
   - Gap table now (mirror): 26 walls; 1 uncontained (U29, theory); 34 open containers (mgD/B/zGM/zD included); 58 stale data.
+- Loop tick 8 (21:05): **bug: new knobs never breathed.**
+  - centre_of returned None for a knob with no history, so lungs silently dropped knob_mgD, knob_B, knob_zGM and knob_zD (their containers sat "open" with no window).
+  - Fix: a new knob starts at config knob_start (its locked fit point: z = 4.1, z_D/z = 0.05), else at the middle of its box.
+  - First windows (mirror):
+    - knob_mgD ≥ 5.9e-17 eV (walled by U57:plasma)
+    - knob_B 7.1e-16 to 1e-9 G (U61:IGMF)
+    - **knob_zGM 4.1–10** (walled by U48 extra radiation and U60 axion DR)
+    - **knob_zD ≤ 0.082** (U60 split)
+  - The one-host metronome has not rerun yet (the slow stage reruns when its files change).

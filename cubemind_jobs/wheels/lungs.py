@@ -52,7 +52,11 @@ def centre_of(cand, k, prev):
     if k == 'mp_scale': return 1.0
     if k == 'dark_proton':
         import field as FD; return FD.wire(cand)[1].get('dD_p', 1e4)
-    return WH.CFG['candidates'][cand]['field']['master'].get(k)
+    v = WH.CFG['candidates'][cand]['field']['master'].get(k)
+    if v is None and k in WH.CFG.get('knob_start', {}): return WH.CFG['knob_start'][k]   # C189: a new knob starts where its locked test says it fits
+    if v is None and k.startswith('knob_') and k in boxes(cand):   # C189: a new knob with no history starts at the middle of its box (else it never breathes)
+        B = boxes(cand)[k]; return mid(is_lin(k, B), B[0], B[1])
+    return v
 def breathe_layer(cand, name, members, held, prev, max_beats=14):
     B = boxes(cand); log = []; walls = {}
     members = [k for k in members if centre_of(cand, k, prev) is not None and k in B]
