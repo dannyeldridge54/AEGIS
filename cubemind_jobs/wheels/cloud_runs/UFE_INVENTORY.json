@@ -23,7 +23,7 @@
    "knob_unit": false,
    "code_hash": "89a85d447a",
    "equation": null,
-   "seconds": 0.03867
+   "seconds": 0.04039
   },
   "U3": {
    "title": "U3 tilt",
@@ -47,7 +47,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 8e-05
+   "seconds": 6e-05
   },
   "U30": {
    "title": "U30 fold library",
@@ -753,7 +753,7 @@
    "knob_unit": false,
    "code_hash": "ec33819ecb",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 6e-05
   },
   "U47": {
    "title": "U47 unfolding lattice",
@@ -959,7 +959,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.00057
+   "seconds": 0.0006
   },
   "U59": {
    "title": "U59 dark radiation <-> ruler <-> drift <-> H0 (C184)",
@@ -1116,7 +1116,7 @@
    "knob_unit": false,
    "code_hash": "6e7dcc5ea7",
    "equation": null,
-   "seconds": 0.00045
+   "seconds": 0.00048
   },
   "U65": {
    "title": "U65 blow-up inflation reference lens (C224, not counted)",
@@ -1152,7 +1152,7 @@
    "knob_unit": true,
    "code_hash": "f609627199",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 3e-05
   },
   "U69": {
    "title": "U69 dark-baryon indirect detection (C288)",
@@ -1248,7 +1248,7 @@
    "knob_unit": false,
    "code_hash": "a8695521a8",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U67": {
    "title": "U67 FCNC b to s gamma (C282)",
@@ -1348,7 +1348,7 @@
    "knob_unit": false,
    "code_hash": "53bdc554da",
    "equation": null,
-   "seconds": 0.00017
+   "seconds": 0.00018
   },
   "U76": {
    "title": "U76 CMB spectra vs Planck (C294)",
@@ -1449,7 +1449,7 @@
    "knob_unit": false,
    "code_hash": "5c1742393e",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 1e-05
   },
   "U73": {
    "title": "U73 black-hole superradiance (C279)",
@@ -1477,7 +1477,7 @@
    "knob_unit": false,
    "code_hash": "bad6988b43",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 1e-05
   },
   "U74": {
    "title": "U74 KATRIN m_beta (C279)",
@@ -1546,7 +1546,7 @@
    "knob_unit": false,
    "code_hash": "bafc9ca02a",
    "equation": null,
-   "seconds": 0.00014
+   "seconds": 0.00015
   },
   "U63": {
    "title": "U63 rolling dark energy through clocks, EP and birefringence (C194)",
@@ -1586,7 +1586,7 @@
    "knob_unit": false,
    "code_hash": "fde9bb7988",
    "equation": null,
-   "seconds": 0.00034
+   "seconds": 0.0003
   },
   "U51": {
    "title": "U51 growth and G drift",
@@ -1619,7 +1619,7 @@
    "knob_unit": false,
    "code_hash": "c3147941c1",
    "equation": null,
-   "seconds": 0.00026
+   "seconds": 0.00031
   },
   "U52": {
    "title": "U52 gravity sector",
@@ -1738,7 +1738,7 @@
    "knob_unit": true,
    "code_hash": "2856e3aa45",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 2e-05
   },
   "U56": {
    "title": "U56 everyday nucleons and their dark twins",
@@ -1940,7 +1940,7 @@
    "knob_unit": false,
    "code_hash": "3813083b5f",
    "equation": null,
-   "seconds": 0.00012
+   "seconds": 0.00011
   },
   "U41": {
    "title": "U41 quiver flavour, axion DM, leptogenesis",
@@ -2056,7 +2056,7 @@
    "knob_unit": false,
    "code_hash": "3382d6b34b",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U27": {
    "title": "U27 families on the fold",
@@ -2155,7 +2155,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 0.00036
+   "seconds": 0.00035
   },
   "U5": {
    "title": "U5 volume mode",
@@ -2395,7 +2395,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 3e-05
   },
   "U10c": {
    "title": "U10c release residual",
@@ -2502,7 +2502,7 @@
    "knob_unit": false,
    "code_hash": "712ff11706",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U12h": {
    "title": "U12h tan beta from the Higgs mass",
@@ -2537,7 +2537,7 @@
    "knob_unit": false,
    "code_hash": "2b67c46c79",
    "equation": null,
-   "seconds": 0.00022
+   "seconds": 0.00024
   },
   "U13": {
    "title": "U13 Higgs vs stability",
@@ -3082,7 +3082,7 @@
    "knob_unit": false,
    "code_hash": "d6586317ab",
    "equation": null,
-   "seconds": 0.00035
+   "seconds": 0.00042
   },
   "U20": {
    "title": "U20 proton",

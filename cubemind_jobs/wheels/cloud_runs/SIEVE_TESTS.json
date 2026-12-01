@@ -1,7 +1,7 @@
 {
  "T1": {
   "PASS": true,
-  "seconds": 3.2,
+  "seconds": 4.3,
   "info": {
    "quiver_onehost_lbu": [
     12,
@@ -23,7 +23,7 @@
  },
  "T2": {
   "PASS": true,
-  "seconds": 0.6,
+  "seconds": 0.7,
   "info": {
    "u72": 0.00082445528985408,
    "mw": -0.5634287786987168
@@ -36,12 +36,12 @@
    "unplaced": [],
    "nodes": 739,
    "terms": 323,
-   "seconds": 1.0
+   "seconds": 0.98
   }
  },
  "T4": {
   "PASS": true,
-  "seconds": 0.5,
+  "seconds": 0.4,
   "info": {
    "rings": [
     "R1",
@@ -79,7 +79,7 @@
  },
  "T7": {
   "PASS": true,
-  "seconds": 1.8,
+  "seconds": 2.0,
   "info": {
    "examine": true,
    "fit": true,
@@ -104,7 +104,7 @@
  },
  "T10": {
   "PASS": true,
-  "seconds": 7.6,
+  "seconds": 9.4,
   "info": {
    "seq_markov": true,
    "seq_odd_fib": true,
@@ -175,7 +175,7 @@
  },
  "T14": {
   "PASS": true,
-  "seconds": 0.1,
+  "seconds": 0.2,
   "info": {
    "single": [
     -0.9111,
@@ -217,7 +217,7 @@
  },
  "T18": {
   "PASS": true,
-  "seconds": 1.4,
+  "seconds": 2.6,
   "info": {
    "slow": {
     "monodromy_integer": true,
@@ -249,7 +249,7 @@
  },
  "T21": {
   "PASS": true,
-  "seconds": 0.4,
+  "seconds": 0.7,
   "info": {
    "edge_up": 2.2212527335095644,
    "edge_down": 1.2111466410480105,
@@ -261,7 +261,7 @@
  },
  "T22": {
   "PASS": true,
-  "seconds": 2.7,
+  "seconds": 5.1,
   "info": {
    "identity": true,
    "broken": "OUT",

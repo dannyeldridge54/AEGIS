@@ -141,3 +141,34 @@ if __name__ == '__main__':
     if 'teeth' in sys.argv: print(teeth()); raise SystemExit
     r = run([a for a in sys.argv[1:] if ':' in a] or None)
     for l, x in r.items(): print(l, '| placed', len(x.get('placed', [])), '| twist', {k: x.get('twist', {}).get(k) for k in ('closed', 'status', 'margin', 'broke', 'factors')}, '|', x.get('verdict', ''), '| connect', x.get('connect'))
+
+# ---- C344 attach (Danny 16:45): hang every other string of the board on the light's input wires, in different ways, and see what closes.
+ATTACH_WAYS = ('replace', 'times', 'over')   # input <- v ; input <- input * v/v_rec... (scale-free: ratio to its own record is 1, so use v directly) ; input <- input / v
+def attach(C, st, base, light, span=1e3, control=200, seed=344):
+    import numpy as np
+    u = unit_of(C, light); ins, _ = C.B._io(u); V = base['values']; keep = [l for l in base['scored'] if base['lights'][l] == 'IN' and l != light]
+    num = {k: v for k, v in V.items() if isinstance(v, (int, float)) and not isinstance(v, bool) and v == v and abs(v) not in (0.0, float('inf'))}
+    hits, tried, ctrl_hits, ctrl_tried = [], 0, 0, 0; rng = np.random.default_rng(seed)
+    def test(i, new):
+        x0 = V[i]; f = new/x0 if x0 else None
+        if f is None or not (f == f) or f <= 0: return None
+        e = evaluate(C, st, {(u, i): f}); return e['lights'].get(light) == 'IN', [l for l in keep if e['lights'].get(l) != 'IN']
+    for i in ins:
+        x0 = num.get(i)
+        if x0 is None: continue
+        for k, v in num.items():
+            if k == i or k.startswith(('light_', 'pull_', 'margin_')): continue
+            for way, new in (('replace', v), ('times', x0*abs(v)), ('over', x0/abs(v))):
+                if way == 'replace' and (v*x0 <= 0 or abs(math.log(abs(v/x0))) > math.log(span)): continue
+                if way != 'replace' and not (1/span <= abs(v) <= span) or abs(v) == 1.0: continue
+                r = test(i, new); tried += 1
+                if r and r[0]: hits.append(dict(input=i, string=k, way=way, value=new, factor=new/x0, broke_local=r[1]))
+        lo, hi = x0/span, x0*span   # chance control: random numbers on the same log span
+        for z in np.exp(rng.uniform(math.log(abs(lo)), math.log(abs(hi)), control))*math.copysign(1, x0):
+            r = test(i, float(z)); ctrl_tried += 1; ctrl_hits += bool(r and r[0])
+    for h in hits:   # connect: hang the same string globally where the input is a dial
+        d0, _ = C.dials(CAND, st)
+        if h['input'] in d0:
+            e = evaluate(C, st, glob={h['input']: h['factor']}); h['global'] = dict(target=e['lights'].get(light), broke=[l for l in keep if e['lights'].get(l) != 'IN'])
+        else: h['global'] = 'input is computed by another unit, not a dial'
+    return dict(unit=u, inputs=ins, tried=tried, hits=len(hits), hit_rate=len(hits)/max(tried, 1), control_rate=ctrl_hits/max(ctrl_tried, 1), clean_local=[h for h in hits if not h['broke_local']], all_hits=hits)
