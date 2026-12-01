@@ -3293,3 +3293,9 @@ Each bond was scanned with everything else held at the record. The window is whe
   - a spin O7, so no Freed–Witten half-flux;
   - even multiplicities.
   - The full probe-brane parity test needs the D7 placement per divisor. sieve.toric now supplies every intersection number it needs.
+
+## G22 (S8) reclassified as a data tension (2026-12-01)
+- The dark wall recombines at T ≈ 0.84 MeV, so its acoustic damping scale (k_D ≈ 170/Mpc, c_lya) is about 100× smaller than the S8 scales.
+- No dark-atom transfer function can move S8, so the CLASS install was stopped.
+- knob_S8 (2.7%) sets the compromise between DES Y6 (0.789 ± 0.012) and Planck (0.832 ± 0.013); KiDS-Legacy (0.815, arXiv:2503.19441) sits between them.
+- G22 is held by a data tension, not a missing derivation (like G57 for the neutron and G23/G58 for lithium-7).

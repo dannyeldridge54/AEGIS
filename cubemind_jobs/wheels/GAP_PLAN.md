@@ -1,4 +1,4 @@
-# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 13:08 from SYSTEM_MAP)
+# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 13:11 from SYSTEM_MAP)
 
 Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - done: closed in writing;
@@ -19,7 +19,7 @@ Counts: {'done': 14, 'done (board)': 22, 'held by knobs': 22, 'open': 4}
 | G13 | explicit flux W0 (twist / torsion) | held by knobs | W0_explicit=IN | W0flux | W0 explicit flux solve on the host: needs the flux vacuum search on a723 (tool) |
 | G16 | dark energy evolution | held by knobs | desi_dark_energy=IN, drift=IN, growth=IN | w0, zGM | DESI DR3 |
 | G21 | flavour hierarchy (masses, CKM, PMNS) | held by knobs | up_masses=IN, down_masses=IN, lepton_masses=IN, CKM=IN, PMNS=IN | eps_up, pmns12, q_up | C295 lepton circulant (2 knobs -> postulate), C299 Cabibbo texture zero (1 knob retired), C290 ladder MISS, C297 b-tau OUT, C298 TM2 REJECT. Left: eps/q up and down, ckm13/23/d, pmns, btau, nuCP |
-| G22 | lensing S8 (dark wall vs DES) | held by knobs | lensing_S8_DES=IN | S8 | S8 knob: needs a dark-acoustic transfer function (CLASS/CAMB with dark atoms) - not in CAMB |
+| G22 | lensing S8 (dark wall vs DES) | held by knobs | lensing_S8_DES=IN | S8 | S8 knob is a data-tension knob, not a missing derivation: the dark wall recombines at T ~ 0.84 MeV, so its acoustic cut sits at k ~ 170/Mpc, far below S8 scales (no dark-atom code can move S8); the knob (2.7 %) splits DES Y6 (0.789) and Planck (0.832); KiDS-Legacy (0.815, 2503.19441) sits between. C |
 | G23 | lithium-7 | held by knobs | BBN_elements_Li7H=IN | Li7 | lithium-7: declared nuisance (no standard-physics solution) |
 | G26 | explicit W0 in 10-100 at g_s = 0.12 | held by knobs | W0_explicit=IN, LVS_closure=IN | W0flux | see G13 |
 | G28 | uncaught data | held by knobs | delta_CP=IN, matter_asymmetry=IN, nHz_GW=IN, lepton_masses=IN, alpha_s=IN, m_bb=IN, LHC_wino=IN | eps_up, pmns12, q_up | all registry lenses on the board |
