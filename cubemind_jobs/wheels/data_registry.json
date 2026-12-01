@@ -720,22 +720,24 @@
   "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best/standard measurement known"
  ],
  "A_s": [
-  2.1e-09,
-  3e-11,
-  "Planck 2018 VI, 1807.06209 Table 2 (ln 10^10 A_s = 3.044 +- 0.014 -> 2.099e-9); value kept at the board literal 2.1e-9",
-  "2018-07",
-  "C251: added for u37 (the same literal is typed in u39, u40, u41); the code literal carries no citation - source from knowledge, not re-searched"
+  2.133e-09,
+  2.45e-11,
+  "ACT DR6 2503.14452 Table 9, P-ACT-LB: log(10^10 A_s) = 3.060 (+0.011, -0.012) -> 2.133e-9 (ACT alone 3.053 +- 0.013); was Planck 2018 2.1e-9",
+  "2025-03",
+  "C280: refreshed and checked 2026-12"
  ],
  "fibre_ns_benchmark": [
   0.97,
   null,
   "Cicoli-Burgess-Quevedo 0808.0691 fibre-inflation benchmark n_s at N_e ~ 58 (C105 lock, cited in u37)",
-  "2008-08"
+  "2008-08",
+  "constant: literature benchmark, not data (checked 2026-12)"
  ],
  "fibre_Ne_benchmark": [
   58.0,
   null,
   "Cicoli-Burgess-Quevedo 0808.0691 benchmark e-folds for fibre_ns_benchmark (C105 lock, cited in u37)",
-  "2008-08"
+  "2008-08",
+  "constant: literature benchmark, not data (checked 2026-12)"
  ]
 }

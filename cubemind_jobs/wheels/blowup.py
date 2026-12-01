@@ -47,5 +47,5 @@ def u65(m32=2.5e13, Vol=6.65e4, gs_m=0.12, chi=72.0):
     except Exception: o = None
     if not o: return dict(blowup_As_ratio=0.0, blowup_ns=0.0, blowup_r=0.0, light_blowup_cobe=2.0, light_blowup_ns=2.0)
     _R = __import__('regcache').load()['n_s']   # C227 D1: n_s from the registry (the engine's data of record)
-    q = o['A_s']/2.1e-9; lq = abs(math.log(q)); z = abs(o['n_s'] - _R[0])/_R[1]
+    q = o['A_s']/__import__('regcache').load()['A_s'][0];  lq = abs(math.log(q)); z = abs(o['n_s'] - _R[0])/_R[1]   # C280: A_s live from the registry
     return dict(blowup_As_ratio=q, blowup_ns=o['n_s'], blowup_r=o['r'], light_blowup_cobe=0.0 if lq <= math.log(3) else (1.0 if lq <= math.log(10) else 2.0), light_blowup_ns=0.0 if z <= 2 else (1.0 if z <= 3 else 2.0))

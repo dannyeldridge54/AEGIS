@@ -168,7 +168,7 @@ def seeds(cand=None):
         d = dict(d)
         if CFG['candidates'].get(cand, {}).get('derive') == 'fibre_m32':
             N = d.get('N_e_fibre', 58); ns = 0.970 + ((1 - 2/N - 9/N**2) - (1 - 2/58 - 9/58**2)); eps = 6*(ns - 1)**2/16
-            V0 = 24*_m.pi**2*eps*2.1e-9; W0 = _m.sqrt(V0*d['Vol']**(10/3)/d.get('C_loop', 1.0))
+            V0 = 24*_m.pi**2*eps*__import__('regcache').load()['A_s'][0]; W0 = _m.sqrt(V0*d['Vol']**(10/3)/d.get('C_loop', 1.0))
             d['m32'] = _m.sqrt(0.38/(8*_m.pi))*W0*2.435e18/d['Vol']
             d['chi'] = 24.0*d['Vol']/2.055e4
         return d
@@ -203,7 +203,7 @@ def goalposts(cand=None):
     G = json.load(open(os.path.join(HERE, 'goalposts.json')))['goalposts']; g = _board(); d = _dials(g, cand)
     if CFG['candidates'].get(cand, {}).get('derive') == 'fibre_m32':
         import math as _m
-        N = d.get('N_e_fibre', 58); ns = 0.970 + ((1 - 2/N - 9/N**2) - (1 - 2/58 - 9/58**2)); eps = 6*(ns - 1)**2/16; V0 = 24*_m.pi**2*eps*2.1e-9
+        N = d.get('N_e_fibre', 58); ns = 0.970 + ((1 - 2/N - 9/N**2) - (1 - 2/58 - 9/58**2)); eps = 6*(ns - 1)**2/16; V0 = 24*_m.pi**2*eps*__import__('regcache').load()['A_s'][0]
         W0 = _m.sqrt(V0*d['Vol']**(10/3)/d.get('C_loop', 1.0)); d['m32'] = _m.sqrt(0.38/(8*_m.pi))*W0*2.435e18/d['Vol']; d['chi'] = 24.0*d['Vol']/2.055e4
     L, _ = _lights(g, d); rank = {'OUT': 0, 'EDGE': 1, 'IN': 2}
     rows = []

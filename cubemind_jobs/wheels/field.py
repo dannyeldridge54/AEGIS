@@ -152,7 +152,7 @@ def strings(master, src, branch):
             except (ValueError, ZeroDivisionError): _Ns = 55.0
         _Ns = _Ns or 55.0; d['infl_Nstar'] = _Ns
         _o = BU_.observables(Vol, W0_b, Nstar=_Ns, npts=40000, gs=gs_b, chi=chi_b) if Vol > 0 else None   # C228: 40k grid
-        if _o: r = _o['r']; d['infl_ns'] = _o['n_s']; d['infl_As'] = _o['A_s']/2.1e-9
+        if _o: r = _o['r']; d['infl_ns'] = _o['n_s']; d['infl_As'] = _o['A_s']/_REGF()['A_s'][0]
         else: r = 1e-30; d['infl_ns'] = 0.5; d['infl_As'] = 1e9   # no slow-roll solution: a wall, not a crash
     elif master.get('inflation') == 'loopblowup':   # C266 H2: loop blow-up inflation (2403.04831; 2502.14953): n_s = 1 - 5/(4 N*), r = (9/8) phi*^2/N*^2, phi* = 0.06 N*^(7/22)
         import sys as _s3; _s3.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/serapis_calc'); import nstar as _NS3
@@ -166,7 +166,7 @@ def strings(master, src, branch):
         r = _rL(_NL); d['infl_Nstar'] = _NL; d['infl_ns'] = 1 - 5/(4*_NL); d['infl_As'] = 1.0; d['As_assumed'] = 1.0   # A_s normalisation not derived (b, LVS prefactor) - an assumption
     else: r = master.get('r', 4.0e-4)
     d.setdefault('infl_ns', 0.0); d.setdefault('infl_As', 0.0)
-    H = math.sqrt(math.pi**2*2.1e-9*r/2)*MP; d.update(r_infl=r, H_INF=H)
+    H = math.sqrt(math.pi**2*_REGF()['A_s'][0]*r/2)*MP;  d.update(r_infl=r, H_INF=H)   # C280: A_s live from the registry
     # W0 -> m32 (one thread); soft masses follow from m32 in the lenses
     gs = _GS; W0 = master.get('W0', 10.0); d['m32'] = math.sqrt(gs/(8*math.pi))*W0*MP/Vol; d['W0'] = W0; d['W0_m'] = W0; d['gs_m'] = gs
     d['seq_power'] = master.get('p', 1.0); d['visible_p'] = master.get('p', 1.0)

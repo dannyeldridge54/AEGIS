@@ -438,7 +438,7 @@ def lvs_barrier_control():   # C206: q = 1 at H = m32^(3/2)/M_P^(1/2); LVS bound
 def u39(Vol, visible_p, r_infl, KL_bound, H_INF, m32=0.0):
     """C108 (locked) SUSY scale vs inflation scale. H_inf from r (fibre-type plateau: eps = r/16, V0 = 24 pi^2 eps A_s); m32 >= H_inf (Kallosh-Linde) if KL_bound;
     M_1/2 = m32/Vol^p, m_stop ~ 2.1 M_1/2 (m0 ~ 0). r_max = the largest r that keeps m_stop <= 2.3e10 GeV at this volume and p."""
-    As = 2.1e-9
+    As = __import__('regcache').load()['A_s'][0]   # C280
     if r_infl <= 0: H = H_INF; r_infl = 2*H**2/(math.pi**2*As*2.435e18**2)   # C110: one inflation-scale thread (board H_INF) unless a branch sets r
     else: eps = r_infl/16; V0 = 24*math.pi**2*eps*As; H = math.sqrt(V0/3)*2.435e18
     m32_kl = H if KL_bound >= 0.5 else 0.0; Mh = m32_kl/Vol**visible_p; mst = 2.1*Mh   # C206: renamed (it shadowed the m32 input)
@@ -457,7 +457,7 @@ def u40(M_PS, M_s_in, H_INF, quiver_singlets, m32, Vol, w0_thread=-0.789, nu_m3_
     77-sector singlets S coupling (4b,1,2) nu_R . H(4,1,2) . S (quiver_singlets = 1 when present). Monopoles: PS broken during inflation needs M_PS >= 3 H_inf
     with no positive Hubble mass; r_max_mono = 2 (M_PS/3)^2/(pi^2 A_s M_P^2)."""
     _mt = __import__('regcache').load()['m_t'][0]; MR = M_PS**2/max(M_s_in, 1.0); mnu = _mt**2/MR;   # C235: m_t from the registry
-    rmax = 2*(M_PS/3)**2/(math.pi**2*2.1e-9*2.435e18**2)
+    rmax = 2*(M_PS/3)**2/(math.pi**2*__import__('regcache').load()['A_s'][0]*2.435e18**2)
     # C111 inverse seesaw: nu_R pairs with the 77 singlet S through <H(4,1,2)> ~ M_PS; S gets a Majorana mass mu at the unsequestered bulk-D7 soft scale m32/sqrt(Vol)
     mu = m32/math.sqrt(Vol); m3 = _mt**2*mu/M_PS**2*1e9   # eV
     if nu_m3_knob: m3 = nu_m3_knob   # C161 knob: heavy partner of nu_3 set on the field
@@ -609,7 +609,7 @@ def u41(M_s_in, H_INF, theta_a, T_rh, M_PS, quiver_flavour_corr, knob_M1=0.0):
     R = __import__('regcache').load(); fa = M_s_in
     th_need = math.sqrt(0.12/(0.12*(fa/1e12)**(7/6)))
     th = theta_a if theta_a > 0 else th_need
-    Om = 0.12*th**2*(fa/1e12)**(7/6); P_iso = (H_INF/(math.pi*th*fa))**2; beta = P_iso/(2.1e-9 + P_iso)
+    Om = 0.12*th**2*(fa/1e12)**(7/6); P_iso = (H_INF/(math.pi*th*fa))**2; beta = P_iso/(__import__('regcache').load()['A_s'][0] + P_iso)
     return dict(theta_needed=th_need, Omega_axion=Om, beta_iso=beta,
                 light_flavour_hierarchy=L['EDGE'] if quiver_flavour_corr >= 0.5 else L['OUT'],
                 light_nu_ordering=L['EDGE'] if quiver_flavour_corr >= 0.5 else L['OUT'],
