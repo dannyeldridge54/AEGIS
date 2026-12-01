@@ -1557,3 +1557,13 @@ et al.): with tau = 0.09 instead of 0.06 the DESI-CMB tension in LCDM drops from
 (w0, wa) moves from (-0.5, -1.5) to (-0.8, -0.6)); and the effective neutrino mass moves from -0.08 eV (2.4 sigma below the minimum) to 0.01 +- 0.06 eV - consistent with the
 minimum sum the wheel predicts (0.0588 eV, lightest neutrino ~3e-8 eV). tau = 0.09 is itself 3.8 sigma from Planck's low-l polarization (CMB without low-l pol gives 0.090 +- 0.012).
 Reading for the wheel: part of the dark-energy hint can be reionization; the wheel's own w0wa preference (1.1-1.6 sigma, C157) is already the weak version. To test it here: G35.
+
+## C177 — one asymmetry for both walls (G24 cup): a NEAR MISS - the dark proton would have to be 5.4 x ours, the dark atoms' collisions want >= 13.9 x (2026-11-30)
+PREREG_C177. With the same Affleck-Dine field on both sides, the dark lepton asymmetry per inflaton energy equals ours (M_eff = M_s^2/(y^2 mu) is the same on both sides), so
+Omega_DM/Omega_b = m_pD/m_p exactly. Data: 5.356.
+- T1 at the derived dark Higgs (r = sqrt(Delta) M_soft/v): d_p = 3.4e5 (one-host), 1.8e5 (mirror) -> 60 000x too much dark matter. FAIL as derived; the dark asymmetry would have to be
+  1.6e-5 (one-host) / 3.1e-5 (mirror) of ours.
+- T2 the copy that gives 5.36: r = 382 (dark mismatch Delta ~ 1e-11 one-host); the self-interaction wall needs r >= 1969, where the ratio is 13.9 - a factor 2.6 too much. FAIL, narrowly.
+- T3 dark sphalerons: ON at r = 382 on both (the dark lepton asymmetry does become dark baryons); at the derived r they are ON on one-host, OFF on the mirror.
+Reading: 'one asymmetry, one copy' predicts the famous m_DM ~ 5 m_p, and it misses the dark-atom collision bound by about 2.6x in mass (about 5x in r). The hard-sphere bound
+sigma/m <= 1 cm^2/g used by U48 is the strict end of the cluster/dwarf range; whether the window opens at a looser bound (a few cm^2/g) is a lens question, not a fit - logged, not changed.
