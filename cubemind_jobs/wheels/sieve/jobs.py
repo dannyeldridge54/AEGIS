@@ -45,6 +45,7 @@ JOBS = {   # cmb_slow tests the locked UFE constants, not the record: it keys on
     # C346: the pole maps run on their own whenever the record or the engine changes (seconds each)
     'knobmap': dict(key=lambda: _h(_engine_code(), _state_key()), cmd=[sys.executable, '-m', 'sieve.knobmap'], out='cloud_runs/C341_knobmap.json', check=lambda o: len(o.get('knobs', {})) > 10),
     'axes': dict(key=lambda: _h(_engine_code(), _state_key()), cmd=[sys.executable, '-m', 'sieve.axes'], out='cloud_runs/C346_axes.json', check=lambda o: len(o.get('axes', [])) > 5),
+    'cube': dict(key=lambda: _h(_engine_code(), _state_key()), cmd=[sys.executable, '-m', 'sieve.cube'], out='cloud_runs/C347_cube.json', check=lambda o: len(o.get('orientations', {})) > 5),
     'mcmc': dict(key=lambda: _h(_code('c296_mcmc.py'), _state_key()), cmd=[sys.executable, 'c296_mcmc.py', '300'], out='cloud_runs/C296_mcmc.json', check=_check_mcmc),
 }
 
@@ -81,7 +82,7 @@ def _src(fn, starts):
         if on: keep.append(x)
     return hashlib.sha1('\n'.join(keep).encode()).hexdigest()[:12]
 
-PRIORITY = ('cmb', 'axes', 'knobmap', 'explorer', 'mcmc', 'cmb_slow')   # C344 balance: the record's own light first, the long robustness run last
+PRIORITY = ('cmb', 'axes', 'knobmap', 'cube', 'explorer', 'mcmc', 'cmb_slow')   # C344 balance: the record's own light first, the long robustness run last
 def _busy(S): return sum(1 for n in JOBS if S.get(n, {}).get('pid') and _alive(S[n]['pid']))
 def kick(names=None):
     S = _load(); started = {}; S['_validated'] = validate(S)
