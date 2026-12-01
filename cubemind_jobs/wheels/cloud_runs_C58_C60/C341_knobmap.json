@@ -1,0 +1,1769 @@
+{
+ "knobs": {
+  "B": {
+   "record": 8.407983619561978e-13,
+   "flips": [],
+   "moved": {
+    "U61:IGMF": {
+     "margin": -7.0768421803109,
+     "shift": {
+      "lo": 0.09531017980432477,
+      "hi": 0.09099367351507404,
+      "wlo": 1.3862943611198908,
+      "whi": 1.38197785483064
+     }
+    }
+   },
+   "values": [
+    "B_today_G",
+    "knob_B"
+   ],
+   "edges": {}
+  },
+  "Li7": {
+   "record": 4.0,
+   "flips": [
+    "U44:BBN_elements_Li7H"
+   ],
+   "moved": {
+    "U44:BBN_elements_Li7H": {
+     "margin": -1.0335095108406394,
+     "shift": {
+      "lo": -0.9548528784321162,
+      "hi": 0.4505866232290421,
+      "wlo": 2.39448606397624,
+      "whi": 1.769006006009592
+     }
+    }
+   },
+   "values": [
+    "knob_Li7",
+    "light_BBN_elements_Li7H",
+    "pull_BBN_elements_Li7H"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.6010783657263516,
+     "flips": [
+      "U44:BBN_elements_Li7H"
+     ]
+    },
+    "1": {
+     "factor": 1.3989796725383112,
+     "flips": [
+      "U44:BBN_elements_Li7H"
+     ]
+    }
+   }
+  },
+  "MN2": {
+   "record": 20366072711625.59,
+   "flips": [
+    "U42:nu_split"
+   ],
+   "moved": {
+    "U42:nu_split": {
+     "margin": -0.9138909417558714,
+     "shift": {
+      "lo": 1.4277699788024913,
+      "hi": 0.7744464768961321,
+      "wlo": 3.852252855206754,
+      "whi": 3.8088612072993313
+     }
+    }
+   },
+   "values": [
+    "chi2_f",
+    "light_nu_split",
+    "nu_m2_knob"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.9472879907934828,
+     "flips": [
+      "U42:nu_split"
+     ]
+    },
+    "1": {
+     "factor": 1.1143867425958924,
+     "flips": [
+      "U42:nu_split"
+     ]
+    }
+   }
+  },
+  "MN3": {
+   "record": 8705246869379.95,
+   "flips": [
+    "U40:nu_inverse",
+    "U40:nu_osc_scale",
+    "U42:nu_split",
+    "U74:katrin",
+    "U76:cmb_spectra"
+   ],
+   "moved": {
+    "U40:nu_inverse": {
+     "margin": -0.6044883325819089,
+     "shift": {
+      "lo": -0.15185553500864968,
+      "hi": 0.19062035960864965,
+      "wlo": 2.3173981105826083,
+      "whi": 2.7725887222397816
+     }
+    },
+    "U40:nu_osc_scale": {
+     "margin": -0.09654499665208409,
+     "shift": {
+      "lo": 1.2592715101278522,
+      "hi": 0.08158317756953107,
+      "wlo": 5.199622754448158,
+      "whi": 2.3285200471281047
+     }
+    },
+    "U74:katrin": {
+     "margin": -1.957110362097603,
+     "shift": {
+      "lo": 0.16669272697650572,
+      "hi": -0.1624131498570478,
+      "wlo": 2.635946372567764,
+      "whi": -1.6595852444485784
+     }
+    },
+    "U42:nu_split": {
+     "margin": -0.9138909417558714,
+     "shift": {
+      "lo": 0.7744464768961321,
+      "hi": 1.4277699788024893,
+      "wlo": 3.8088612072993313,
+      "whi": 3.852252855206754
+     }
+    }
+   },
+   "values": [
+    "chi2_f",
+    "cmb_dchi2",
+    "cmb_stale",
+    "light_cmb_spectra",
+    "light_katrin",
+    "light_nu_inverse",
+    "light_nu_osc_scale",
+    "light_nu_split",
+    "m3_inverse_eV",
+    "margin_cmb_spectra",
+    "nu_m3_knob",
+    "sum_mnu_eV"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.9892280131939755,
+     "flips": [
+      "U40:nu_osc_scale",
+      "U76:cmb_spectra"
+     ]
+    },
+    "1": {
+     "factor": 1.0108892860517005,
+     "flips": [
+      "U76:cmb_spectra"
+     ]
+    }
+   }
+  },
+  "OmegaL": {
+   "record": 0.6847,
+   "flips": [
+    "U44:dark_energy_Omega_Lambda"
+   ],
+   "moved": {
+    "U44:dark_energy_Omega_Lambda": {
+     "margin": -1.0,
+     "shift": {
+      "lo": 2.4500639846143573,
+      "hi": 2.545374164418681,
+      "wlo": 4.560277184960945,
+      "whi": 5.946571546080836
+     }
+    }
+   },
+   "values": [
+    "knob_OmegaL",
+    "light_dark_energy_Omega_Lambda",
+    "pull_dark_energy_Omega_Lambda"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.9785720620877001,
+     "flips": [
+      "U44:dark_energy_Omega_Lambda"
+     ]
+    },
+    "1": {
+     "factor": 1.0218971486541166,
+     "flips": [
+      "U44:dark_energy_Omega_Lambda"
+     ]
+    }
+   }
+  },
+  "S8": {
+   "record": 0.02671223143439172,
+   "flips": [
+    "U48:lensing_S8_DES",
+    "U48:lensing_S8_KiDS",
+    "U48:lensing_S8_Planck"
+   ],
+   "moved": {
+    "U48:lensing_S8_DES": {
+     "margin": -0.14428688946088739,
+     "shift": {
+      "lo": 0.0928076446780701,
+      "hi": -0.11314150727847141,
+      "wlo": 0.5890735514855677,
+      "whi": 0.7926628448306966
+     }
+    },
+    "U48:lensing_S8_Planck": {
+     "margin": -0.1568942739921321,
+     "shift": {
+      "lo": -0.0953098165490868,
+      "hi": 0.09530984957218024,
+      "wlo": -1.3862834635202184,
+      "whi": 1.3862916367014153
+     }
+    },
+    "U48:lensing_S8_KiDS": {
+     "margin": -1.9301301467809648,
+     "shift": {
+      "lo": -0.48891408521613666,
+      "hi": 0.35443759093231963,
+      "wlo": 0.7840571807815306,
+      "whi": 2.621864918134641
+     }
+    }
+   },
+   "values": [
+    "knob_S8",
+    "light_lensing_S8_DES",
+    "light_lensing_S8_KiDS",
+    "light_lensing_S8_Planck"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.8500531768592617,
+     "flips": [
+      "U48:lensing_S8_DES"
+     ]
+    },
+    "1": {
+     "factor": 1.1763969916502812,
+     "flips": [
+      "U48:lensing_S8_Planck"
+     ]
+    }
+   }
+  },
+  "W0flux": {
+   "record": 0.75,
+   "flips": [],
+   "moved": {},
+   "values": [
+    "knob_W0flux"
+   ],
+   "edges": {}
+  },
+  "beta": {
+   "record": 0.25211335819578684,
+   "flips": [
+    "U36:birefringence"
+   ],
+   "moved": {
+    "U36:birefringence": {
+     "margin": -1.5218672626037284,
+     "shift": {
+      "lo": 0.6528207638009486,
+      "hi": -4.339203217107443,
+      "wlo": 2.1515123926629327,
+      "whi": 3.3807023727430305
+     }
+    }
+   },
+   "values": [
+    "knob_beta",
+    "light_birefringence"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.6414350080393891,
+     "flips": [
+      "U36:birefringence"
+     ]
+    },
+    "1": {
+     "factor": 1.559004400237837,
+     "flips": [
+      "U36:birefringence"
+     ]
+    }
+   }
+  },
+  "btau": {
+   "record": 1.6402020567932538,
+   "flips": [
+    "U42:b_tau"
+   ],
+   "moved": {
+    "U42:b_tau": {
+     "margin": -1.0,
+     "shift": {
+      "lo": -0.14664585118735807,
+      "hi": -0.14664585118735762,
+      "wlo": 2.530607064304217,
+      "whi": 2.530607064304217
+     }
+    }
+   },
+   "values": [
+    "chi2_f",
+    "knob_btau",
+    "light_b_tau"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.7384130729697497,
+     "flips": [
+      "U42:b_tau"
+     ]
+    },
+    "1": {
+     "factor": 1.3542555469368927,
+     "flips": [
+      "U42:b_tau"
+     ]
+    }
+   }
+  },
+  "ckm13": {
+   "record": 0.003636056552560459,
+   "flips": [
+    "U42:CKM"
+   ],
+   "moved": {
+    "U42:CKM": {
+     "margin": -0.5209948337931647,
+     "shift": {
+      "wlo": 1.8484948155003418,
+      "whi": 3.205732718401854
+     }
+    }
+   },
+   "values": [
+    "chi2_f",
+    "knob_ckm13",
+    "light_CKM"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.8140137109286739,
+     "flips": [
+      "U42:CKM"
+     ]
+    },
+    "1": {
+     "factor": 1.22848053610687,
+     "flips": [
+      "U42:CKM"
+     ]
+    }
+   }
+  },
+  "ckm23": {
+   "record": 0.04106194800061043,
+   "flips": [
+    "U42:CKM"
+   ],
+   "moved": {
+    "U42:CKM": {
+     "margin": -0.5209948337931647,
+     "shift": {
+      "wlo": 1.8496277751330688,
+      "whi": 3.2010536955087066
+     }
+    }
+   },
+   "values": [
+    "chi2_f",
+    "knob_ckm23",
+    "light_CKM"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.8140137109286739,
+     "flips": [
+      "U42:CKM"
+     ]
+    },
+    "1": {
+     "factor": 1.22848053610687,
+     "flips": [
+      "U42:CKM"
+     ]
+    }
+   }
+  },
+  "ckmd": {
+   "record": 0.5450706070624003,
+   "flips": [
+    "U42:CKM"
+   ],
+   "moved": {
+    "U42:CKM": {
+     "margin": -0.5209948337931647,
+     "shift": {
+      "lo": 0.08013246923526512,
+      "hi": -0.09626163335417515,
+      "wlo": 0.5237234559498789,
+      "whi": 0.561447891384177
+     }
+    }
+   },
+   "values": [
+    "chi2_f",
+    "knob_ckmd",
+    "light_CKM"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.25272232151292506,
+     "flips": [
+      "U42:CKM"
+     ]
+    },
+    "1": {
+     "factor": 3.9569120527759023,
+     "flips": [
+      "U42:CKM"
+     ]
+    }
+   }
+  },
+  "kappa": {
+   "record": 0.08796962701756435,
+   "flips": [
+    "U42:CKM",
+    "U42:down_masses",
+    "U42:up_masses",
+    "U55:knob_down",
+    "U55:knob_up"
+   ],
+   "moved": {
+    "U55:knob_up": {
+     "margin": -10.836776179712576,
+     "shift": {
+      "lo": 9.690192217947715,
+      "hi": 9.690068435272183,
+      "wlo": 12.36738749914625,
+      "whi": 12.367378988869229
+     }
+    },
+    "U55:knob_down": {
+     "margin": -0.2508823368369325,
+     "shift": {
+      "lo": 0.24074545287787133,
+      "hi": -0.3177250915904183,
+      "wlo": 1.6012303132429908,
+      "whi": 1.0848952913274692
+     }
+    },
+    "U42:up_masses": {
+     "margin": -11.529923360272521,
+     "shift": {
+      "lo": 9.690192217947715,
+      "hi": 9.690068435272183,
+      "wlo": 12.36738749914625,
+      "whi": 12.367378988869229
+     }
+    },
+    "U42:down_masses": {
+     "margin": -0.9440295173968778,
+     "shift": {
+      "lo": 0.2407454528778713,
+      "hi": -0.3177250915904184,
+      "wlo": 1.601230313242991,
+      "whi": 1.0848952913274692
+     }
+    },
+    "U42:CKM": {
+     "margin": -0.5209948337931647,
+     "shift": {
+      "wlo": 0.7593541148953609,
+      "whi": 0.4401439852377003
+     }
+    }
+   },
+   "values": [
+    "chi2_f",
+    "knob_eps_down",
+    "knob_eps_up",
+    "light_CKM",
+    "light_down_masses",
+    "light_knob_down",
+    "light_knob_up",
+    "light_up_masses",
+    "margin_knob_down",
+    "margin_knob_up"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.8973545375015536,
+     "flips": [
+      "U55:knob_down"
+     ]
+    },
+    "1": {
+     "factor": 1.3542555469368927,
+     "flips": [
+      "U55:knob_up"
+     ]
+    }
+   }
+  },
+  "pmns12": {
+   "record": 0.3036,
+   "flips": [
+    "U42:PMNS"
+   ],
+   "moved": {
+    "U42:PMNS": {
+     "margin": -0.4942963218147792,
+     "shift": {
+      "wlo": 1.8160521617970988,
+      "whi": 3.202346522916989
+     }
+    }
+   },
+   "values": [
+    "chi2_f",
+    "knob_pmns12",
+    "light_PMNS"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.7965710756711335,
+     "flips": [
+      "U42:PMNS"
+     ]
+    },
+    "1": {
+     "factor": 1.202156731452703,
+     "flips": [
+      "U42:PMNS"
+     ]
+    }
+   }
+  },
+  "pmns13": {
+   "record": 0.02157065981856816,
+   "flips": [
+    "U42:PMNS"
+   ],
+   "moved": {
+    "U42:PMNS": {
+     "margin": -0.4942963218147792,
+     "shift": {
+      "wlo": 1.821796303521956,
+      "whi": 3.17903420642347
+     }
+    }
+   },
+   "values": [
+    "chi2_f",
+    "knob_pmns13",
+    "light_PMNS"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.8140137109286739,
+     "flips": [
+      "U42:PMNS"
+     ]
+    },
+    "1": {
+     "factor": 1.22848053610687,
+     "flips": [
+      "U42:PMNS"
+     ]
+    }
+   }
+  },
+  "q_down": {
+   "record": 0.6549792697335358,
+   "flips": [
+    "U42:CKM",
+    "U42:down_masses",
+    "U55:knob_down",
+    "U56:np"
+   ],
+   "moved": {
+    "U55:knob_down": {
+     "margin": -0.2508823368369325,
+     "shift": {
+      "lo": 1.6909404584567147,
+      "hi": 1.7862506382610404,
+      "wlo": 3.8011536588033037,
+      "whi": 5.1874480199231945
+     }
+    },
+    "U56:np": {
+     "margin": -0.09964827491836867,
+     "shift": {
+      "lo": 3.146106668050361,
+      "hi": 2.4536461822767537,
+      "wlo": 8.444204879648241,
+      "whi": 3.1854513821849353
+     }
+    },
+    "U42:down_masses": {
+     "margin": -0.9440295173968778,
+     "shift": {
+      "lo": 1.6909404584567147,
+      "hi": 1.7862506382610404,
+      "wlo": 3.8011536588033037,
+      "whi": 5.1874480199231945
+     }
+    },
+    "U42:CKM": {
+     "margin": -0.5209948337931647,
+     "shift": {
+      "lo": 0.893321300357584,
+      "hi": 1.040798331964064,
+      "wlo": 4.599080440910175,
+      "whi": 2.1304054448245258
+     }
+    }
+   },
+   "values": [
+    "chi2_f",
+    "dark_neutron_fraction",
+    "dark_neutron_lifetime_s",
+    "dark_proton_stable",
+    "dnpD_MeV",
+    "dnp_MeV",
+    "knob_q_down",
+    "light_CKM",
+    "light_down_masses",
+    "light_knob_down",
+    "light_np",
+    "margin_knob_down"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.9892280131939755,
+     "flips": [
+      "U56:np"
+     ]
+    },
+    "1": {
+     "factor": 1.0218971486541166,
+     "flips": [
+      "U55:knob_down",
+      "U56:np"
+     ]
+    }
+   }
+  },
+  "q_up": {
+   "record": 1.1125812756406805,
+   "flips": [
+    "U42:up_masses",
+    "U55:knob_up",
+    "U56:np"
+   ],
+   "moved": {
+    "U55:knob_up": {
+     "margin": -10.836776179712576,
+     "shift": {
+      "lo": 12.80666878358728,
+      "hi": 12.901978963391606,
+      "wlo": 14.91688198393387,
+      "whi": 16.30317634505376
+     }
+    },
+    "U56:np": {
+     "margin": -0.09964827491836867,
+     "shift": {
+      "lo": 3.0554471578113733,
+      "hi": 2.1954409504174555,
+      "wlo": 11.315826044004767,
+      "whi": 2.526531049532051
+     }
+    },
+    "U42:up_masses": {
+     "margin": -11.529923360272521,
+     "shift": {
+      "lo": 12.80666878358728,
+      "hi": 12.901978963391606,
+      "wlo": 14.91688198393387,
+      "whi": 16.30317634505376
+     }
+    }
+   },
+   "values": [
+    "chi2_f",
+    "dark_neutron_fraction",
+    "dark_neutron_lifetime_s",
+    "dark_proton_stable",
+    "dnpD_MeV",
+    "dnp_MeV",
+    "knob_q_up",
+    "light_knob_up",
+    "light_np",
+    "light_up_masses",
+    "margin_knob_up"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.9785720620877001,
+     "flips": [
+      "U55:knob_up",
+      "U56:np"
+     ]
+    },
+    "1": {
+     "factor": 1.0108892860517005,
+     "flips": [
+      "U56:np"
+     ]
+    }
+   }
+  },
+  "tauY": {
+   "record": 83.06650133118379,
+   "flips": [
+    "U53:hypercharge_D7",
+    "U53:sin2w",
+    "U56:alpha_MZ"
+   ],
+   "moved": {
+    "U56:alpha_MZ": {
+     "margin": -2.0659629896403375,
+     "shift": {
+      "lo": 3.1042098077820053,
+      "hi": 3.2816912537314646,
+      "wlo": 5.253088165583399,
+      "whi": 6.645900411802592
+     }
+    },
+    "U53:sin2w": {
+     "margin": -3.0752435128059874,
+     "shift": {
+      "lo": 3.0392640633881194,
+      "hi": 3.162744171994065,
+      "wlo": 5.440578857942894,
+      "whi": 5.876081470175358
+     }
+    },
+    "U53:hypercharge_D7": {
+     "margin": -3.841669735949386,
+     "shift": {
+      "lo": 3.009348796273998,
+      "hi": 3.1946492077814916,
+      "whi": 4.859881837568487
+     }
+    }
+   },
+   "values": [
+    "alphaEM_inv_MZ",
+    "hyperD7_dev",
+    "light_alpha_MZ",
+    "light_hypercharge_D7",
+    "light_sin2w",
+    "sin2w_dev",
+    "sin2w_pred"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.9576032806985737,
+     "flips": [
+      "U56:alpha_MZ"
+     ]
+    },
+    "1": {
+     "factor": 1.0330248790212284,
+     "flips": [
+      "U56:alpha_MZ"
+     ]
+    }
+   }
+  },
+  "w0": {
+   "record": -0.7942708333333335,
+   "flips": [
+    "U18:DESY5",
+    "U18:PantheonP",
+    "U18:Union3",
+    "U49:chronometers",
+    "U50:sound",
+    "U51:growth",
+    "U58:drift",
+    "U59:coupled",
+    "U62:desi_dark_energy",
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy",
+    "U76:cmb_spectra"
+   ],
+   "moved": {
+    "U49:chronometers": {
+     "margin": -1.1466038839594166,
+     "shift": {
+      "lo": -0.007969488294801819,
+      "hi": 0.02032072972716681,
+      "wlo": 0.5512737876032773,
+      "whi": 1.5033655516822186
+     }
+    },
+    "U50:sound": {
+     "margin": -0.6007967711089797,
+     "shift": {
+      "lo": -0.0204924427037092,
+      "hi": 0.7245901706200586,
+      "wlo": 7.416637305108219,
+      "whi": 8.18433800016823
+     }
+    },
+    "U58:drift": {
+     "margin": -2.5874655427956412,
+     "shift": {
+      "lo": 2.4577332562519167,
+      "hi": 2.261002124959503,
+      "wlo": 5.023604303778034,
+      "whi": 5.937652771547883
+     }
+    },
+    "U59:coupled": {
+     "margin": -2.061534234945428,
+     "shift": {
+      "lo": 1.9056222195616899,
+      "hi": 1.7621449401859586,
+      "whi": 4.694016125517853
+     }
+    },
+    "U62:desi_dark_energy": {
+     "margin": -0.7328193539743525,
+     "shift": {
+      "lo": 0.5353705051308134,
+      "hi": 0.6679913098287035,
+      "wlo": 2.6355895446159785,
+      "whi": Infinity
+     }
+    },
+    "U51:growth": {
+     "margin": -0.6100197088949907,
+     "shift": {
+      "lo": -0.39849086642090426,
+      "hi": 0.39675088040628764,
+      "wlo": 1.5937048325475132,
+      "whi": 2.8963451700366583
+     }
+    },
+    "U18:PantheonP": {
+     "margin": -0.8907814951295256,
+     "shift": {
+      "lo": 1.5701766241954904,
+      "hi": 1.050813758029242,
+      "wlo": 5.241840472273702,
+      "whi": 7.942028712449847
+     }
+    },
+    "U18:Union3": {
+     "margin": -0.07298680668244709,
+     "shift": {
+      "lo": -0.8196458982837991,
+      "hi": 0.971597932749783,
+      "wlo": 3.134270836568529,
+      "whi": 6.25035479599532
+     }
+    },
+    "U18:DESY5": {
+     "margin": -2.9625284189577,
+     "shift": {
+      "lo": 3.122411722693706,
+      "hi": 3.4151890444603303,
+      "wlo": 7.352418211084123,
+      "whi": 10.1334262966989
+     }
+    }
+   },
+   "values": [
+    "H0_coupled",
+    "beta_coupled",
+    "beta_drift",
+    "c_birefringence",
+    "c_birefringence_nonphantom",
+    "chi2_CC_thread",
+    "chi2_CC_thread_Planck_h",
+    "chi2_growth",
+    "chi2_sound_thread",
+    "cmb_dchi2",
+    "cmb_stale",
+    "dNeff_coupled",
+    "dchi2_DESY5",
+    "dchi2_PantheonP",
+    "dchi2_Union3",
+    "desi_sigma_DESY5",
+    "desi_sigma_PantheonP",
+    "desi_sigma_Union3",
+    "dphi_MP",
+    "dphi_nonphantom_MP",
+    "h_CC_thread",
+    "h_sound_thread",
+    "light_DESY5",
+    "light_PantheonP",
+    "light_Union3",
+    "light_chronometers",
+    "light_cmb_spectra",
+    "light_coupled",
+    "light_desi_dark_energy",
+    "light_drift",
+    "light_growth",
+    "light_scalar_axion",
+    "light_scalar_dark_energy",
+    "light_sound",
+    "margin_cmb_spectra",
+    "phantom",
+    "phidot_per_yr",
+    "sigma_coupled",
+    "sigma_drift",
+    "w0_thread",
+    "zeta_max_clock"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.9892280131939755,
+     "flips": [
+      "U76:cmb_spectra"
+     ]
+    },
+    "1": {
+     "factor": 1.0108892860517005,
+     "flips": [
+      "U18:Union3",
+      "U76:cmb_spectra"
+     ]
+    }
+   }
+  },
+  "wa": {
+   "record": -0.791666666666667,
+   "flips": [
+    "U18:DESY5",
+    "U18:PantheonP",
+    "U18:Union3",
+    "U50:sound",
+    "U51:growth",
+    "U58:drift",
+    "U59:coupled",
+    "U62:desi_dark_energy",
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy",
+    "U76:cmb_spectra"
+   ],
+   "moved": {
+    "U49:chronometers": {
+     "margin": -1.1466038839594166,
+     "shift": {
+      "lo": -0.006436349832471322,
+      "hi": 0.008021633159608577,
+      "wlo": -0.01684830487406974,
+      "whi": 0.3421178736162831
+     }
+    },
+    "U50:sound": {
+     "margin": -0.6007967711089797,
+     "shift": {
+      "lo": -0.08535731906875854,
+      "hi": 0.2181639115305402,
+      "wlo": 1.8670949921903344,
+      "whi": 4.20307816724795
+     }
+    },
+    "U58:drift": {
+     "margin": -2.5874655427956412,
+     "shift": {
+      "lo": 1.7001215811084165,
+      "hi": 1.2562838612855738,
+      "wlo": 3.852480591700872,
+      "whi": 4.390728339984787
+     }
+    },
+    "U59:coupled": {
+     "margin": -2.061534234945428,
+     "shift": {
+      "lo": 0.9170787299756062,
+      "hi": 1.0097063260715533,
+      "wlo": 3.4297604635691465,
+      "whi": 3.6954702496220797
+     }
+    },
+    "U62:desi_dark_energy": {
+     "margin": -0.7328193539743525,
+     "shift": {
+      "lo": 0.08497846486243665,
+      "hi": -0.03055200927786539,
+      "wlo": 1.05145961946686,
+      "whi": 2.690877563144681
+     }
+    },
+    "U51:growth": {
+     "margin": -0.6100197088949907,
+     "shift": {
+      "lo": -0.09161837267072659,
+      "hi": 0.09644262540811233,
+      "wlo": -0.7405287592979165,
+      "whi": 1.5815721901897613
+     }
+    },
+    "U18:PantheonP": {
+     "margin": -0.8907814951295256,
+     "shift": {
+      "lo": -0.38357581132164764,
+      "hi": 0.6173080831166171,
+      "wlo": 2.2083770358053894,
+      "whi": 5.545438901747945
+     }
+    },
+    "U18:Union3": {
+     "margin": -0.07298680668244709,
+     "shift": {
+      "lo": 0.08726863958707971,
+      "hi": -0.018273278996268905,
+      "wlo": 1.3560272184636384,
+      "whi": 3.8788695268578333
+     }
+    },
+    "U18:DESY5": {
+     "margin": -2.9625284189577,
+     "shift": {
+      "lo": -1.076587686592125,
+      "hi": 1.6536498743058652,
+      "wlo": 4.456766258701404,
+      "whi": 7.451920048496641
+     }
+    }
+   },
+   "values": [
+    "H0_coupled",
+    "beta_coupled",
+    "beta_drift",
+    "c_birefringence",
+    "c_birefringence_nonphantom",
+    "chi2_CC_thread",
+    "chi2_CC_thread_Planck_h",
+    "chi2_growth",
+    "chi2_sound_thread",
+    "cmb_dchi2",
+    "cmb_stale",
+    "dNeff_coupled",
+    "dchi2_DESY5",
+    "dchi2_PantheonP",
+    "dchi2_Union3",
+    "desi_sigma_DESY5",
+    "desi_sigma_PantheonP",
+    "desi_sigma_Union3",
+    "dphi_MP",
+    "dphi_nonphantom_MP",
+    "h_CC_thread",
+    "h_sound_thread",
+    "light_DESY5",
+    "light_PantheonP",
+    "light_Union3",
+    "light_cmb_spectra",
+    "light_coupled",
+    "light_desi_dark_energy",
+    "light_drift",
+    "light_growth",
+    "light_scalar_axion",
+    "light_scalar_dark_energy",
+    "light_sound",
+    "margin_cmb_spectra",
+    "phantom",
+    "sigma_coupled",
+    "sigma_drift",
+    "wa_thread"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.9892280131939755,
+     "flips": [
+      "U76:cmb_spectra"
+     ]
+    },
+    "1": {
+     "factor": 1.0108892860517005,
+     "flips": [
+      "U76:cmb_spectra"
+     ]
+    }
+   }
+  },
+  "zD": {
+   "record": 0.009025688252390987,
+   "flips": [],
+   "moved": {
+    "U60:moduli_split": {
+     "margin": -4.409913922222389,
+     "shift": {
+      "lo": -0.19062035960864954,
+      "hi": 0.19062035960864954,
+      "wlo": -2.7725887222397807,
+      "whi": 2.7725887222397816
+     }
+    },
+    "U60:moduli_last": {
+     "margin": -0.24492584990385366,
+     "shift": {
+      "lo": -7.03870036519727e-06,
+      "hi": 8.516694960408744e-06,
+      "wlo": -3.8022729150488654e-05,
+      "whi": 0.0006079707570478543
+     }
+    },
+    "U77:gw_lvk": {
+     "margin": -32.435392176837674,
+     "shift": {
+      "lo": -1.3166556776411653e-05,
+      "hi": 1.5931310478833893e-05,
+      "wlo": -7.112490316529829e-05,
+      "whi": 0.0011373363863640407
+     }
+    },
+    "U64:portal_kinetic": {
+     "margin": -28.487357474927837,
+     "shift": {
+      "lo": -2.1571542525578025e-06,
+      "hi": 2.6101114976029294e-06,
+      "wlo": -1.1652886549029517e-05,
+      "whi": 0.00018631227909793324
+     }
+    },
+    "U24:Neff": {
+     "margin": -0.9520860306463964,
+     "shift": {
+      "lo": 8.054886868613664e-09,
+      "hi": -9.746109919106516e-09,
+      "wlo": 4.35134686060934e-08,
+      "whi": -6.953168337764382e-07
+     }
+    },
+    "U19:Yp19": {
+     "margin": -0.633622387427165,
+     "shift": {
+      "lo": 4.2449109782793926e-09,
+      "hi": -5.136288394602673e-09,
+      "wlo": 2.2931825993666166e-08,
+      "whi": -3.664365035849215e-07
+     }
+    },
+    "U19:DH19": {
+     "margin": -0.7592156451475636,
+     "shift": {
+      "lo": -2.062282122849979e-09,
+      "hi": 2.495299633586967e-09,
+      "wlo": -1.1140720679314597e-08,
+      "whi": 1.7802153062795867e-07
+     }
+    }
+   },
+   "values": [
+    "B_axion",
+    "T_d_moduli",
+    "dN_mod",
+    "dN_total",
+    "dN_total24",
+    "dark_split",
+    "eps_max",
+    "gw_omega_25Hz",
+    "knob_zD",
+    "lam_max_contact",
+    "portal_contact_ratio",
+    "portal_kinetic_ratio"
+   ],
+   "edges": {}
+  },
+  "zGM": {
+   "record": 6.419014837596078,
+   "flips": [
+    "U36:asymmetry_tuning",
+    "U36:matter_asymmetry",
+    "U48:extra_radiation",
+    "U60:moduli_axionDR",
+    "U60:moduli_last",
+    "U76:cmb_spectra"
+   ],
+   "moved": {
+    "U36:matter_asymmetry": {
+     "margin": -0.6931471805599453,
+     "shift": {
+      "wlo": 1.6931471805599454
+     }
+    },
+    "U36:asymmetry_tuning": {
+     "margin": -2.0326773793089083,
+     "shift": {
+      "lo": 0.03321764265121163,
+      "hi": -0.028870231286788783,
+      "wlo": 3.0326773793089083,
+      "whi": 1.4511695626973888
+     }
+    },
+    "U48:extra_radiation": {
+     "margin": -0.6190764545856011,
+     "shift": {
+      "lo": 0.03168288783233031,
+      "hi": -0.026965794053991243,
+      "wlo": 1.1916451158146206,
+      "whi": -0.15518009128917076
+     }
+    },
+    "U60:moduli_axionDR": {
+     "margin": -0.7587101096833386,
+     "shift": {
+      "lo": 0.03634533767758252,
+      "hi": -0.03107007214487556,
+      "wlo": 1.2908921767179926,
+      "whi": -0.18065737422661043
+     }
+    },
+    "U60:moduli_split": {
+     "margin": -4.409913922222389,
+     "shift": {
+      "lo": -4.2129447844097e-05,
+      "hi": 3.4819065104940705e-05,
+      "wlo": -0.00300479075572202,
+      "whi": 0.00018809954363874226
+     }
+    },
+    "U60:moduli_last": {
+     "margin": -0.24492584990385366,
+     "shift": {
+      "lo": -0.09486650934489879,
+      "hi": 0.09494321264250005,
+      "wlo": -1.3555541754490805,
+      "whi": 1.3843088734521443
+     }
+    },
+    "U61:FIRAS": {
+     "margin": -32.4146225809467,
+     "shift": {
+      "lo": 0.09508780741662548,
+      "hi": -0.09512632630015361,
+      "wlo": 1.3706542695543362,
+      "whi": -1.3853004191906422
+     }
+    },
+    "U77:gw_lvk": {
+     "margin": -32.435392176837674,
+     "shift": {
+      "lo": -0.1756317219164032,
+      "hi": 0.17913762119982835,
+      "wlo": -1.465721378510473,
+      "whi": 2.7252334835281857
+     }
+    },
+    "U64:portal_kinetic": {
+     "margin": -28.487357474927837,
+     "shift": {
+      "lo": 0.014364357970354291,
+      "hi": 0.02375026438433281,
+      "wlo": 0.009690704478984458,
+      "whi": -2.627701002566596e-05
+     }
+    },
+    "U24:Neff": {
+     "margin": -0.9520860306463964,
+     "shift": {
+      "lo": 0.0001195369306934424,
+      "hi": -9.896195984970824e-05,
+      "wlo": 0.008004707072948536,
+      "whi": -0.0005364218464368742
+     }
+    },
+    "U19:Yp19": {
+     "margin": -0.633622387427165,
+     "shift": {
+      "lo": 6.29984972617681e-05,
+      "hi": -5.2152400743521454e-05,
+      "wlo": 0.004226386204056687,
+      "whi": -0.0002826625531532345
+     }
+    },
+    "U19:DH19": {
+     "margin": -0.7592156451475636,
+     "shift": {
+      "lo": -3.060724990877617e-05,
+      "hi": 2.5335619335487003e-05,
+      "wlo": -0.0020596764846034787,
+      "whi": 0.00013729402635875854
+     }
+    }
+   },
+   "values": [
+    "AD_tuning_P",
+    "B_axion",
+    "T_d_moduli",
+    "T_d_vs_mu_era",
+    "axion_energy_nW",
+    "cmb_dchi2",
+    "cmb_stale",
+    "dN_axion",
+    "dN_mod",
+    "dN_total",
+    "dN_total24",
+    "dark_split",
+    "eps_max",
+    "g_dec_for_2sd",
+    "gw_omega_25Hz",
+    "knob_zGM",
+    "lam_max_contact",
+    "light_asymmetry_tuning",
+    "light_cmb_spectra",
+    "light_extra_radiation",
+    "light_matter_asymmetry",
+    "light_moduli_axionDR",
+    "light_moduli_last",
+    "margin_cmb_spectra",
+    "portal_contact_ratio",
+    "portal_kinetic_ratio",
+    "rotation_mechanism",
+    "z_Neff"
+   ],
+   "edges": {
+    "-1": {
+     "factor": 0.9892280131939755,
+     "flips": [
+      "U76:cmb_spectra"
+     ]
+    },
+    "1": {
+     "factor": 1.0108892860517005,
+     "flips": [
+      "U76:cmb_spectra"
+     ]
+    }
+   }
+  }
+ },
+ "clusters": [
+  {
+   "knobs": [
+    "MN2",
+    "MN3",
+    "w0",
+    "wa",
+    "zD",
+    "zGM"
+   ],
+   "lights": [
+    "U18:DESY5",
+    "U18:PantheonP",
+    "U18:Union3",
+    "U19:DH19",
+    "U19:Yp19",
+    "U24:Neff",
+    "U36:asymmetry_tuning",
+    "U36:matter_asymmetry",
+    "U40:nu_inverse",
+    "U40:nu_osc_scale",
+    "U42:nu_split",
+    "U48:extra_radiation",
+    "U49:chronometers",
+    "U50:sound",
+    "U51:growth",
+    "U58:drift",
+    "U59:coupled",
+    "U60:moduli_axionDR",
+    "U60:moduli_last",
+    "U60:moduli_split",
+    "U61:FIRAS",
+    "U62:desi_dark_energy",
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy",
+    "U64:portal_kinetic",
+    "U74:katrin",
+    "U76:cmb_spectra",
+    "U77:gw_lvk"
+   ],
+   "rounds": 4
+  },
+  {
+   "knobs": [
+    "ckm13",
+    "ckm23",
+    "ckmd",
+    "kappa",
+    "q_down",
+    "q_up"
+   ],
+   "lights": [
+    "U42:CKM",
+    "U42:down_masses",
+    "U42:up_masses",
+    "U55:knob_down",
+    "U55:knob_up",
+    "U56:np"
+   ],
+   "rounds": 3
+  },
+  {
+   "knobs": [
+    "pmns12",
+    "pmns13"
+   ],
+   "lights": [
+    "U42:PMNS"
+   ],
+   "rounds": 2
+  },
+  {
+   "knobs": [
+    "B"
+   ],
+   "lights": [
+    "U61:IGMF"
+   ],
+   "rounds": 2
+  },
+  {
+   "knobs": [
+    "Li7"
+   ],
+   "lights": [
+    "U44:BBN_elements_Li7H"
+   ],
+   "rounds": 2
+  },
+  {
+   "knobs": [
+    "OmegaL"
+   ],
+   "lights": [
+    "U44:dark_energy_Omega_Lambda"
+   ],
+   "rounds": 2
+  },
+  {
+   "knobs": [
+    "S8"
+   ],
+   "lights": [
+    "U48:lensing_S8_DES",
+    "U48:lensing_S8_KiDS",
+    "U48:lensing_S8_Planck"
+   ],
+   "rounds": 2
+  },
+  {
+   "knobs": [
+    "W0flux"
+   ],
+   "lights": [],
+   "rounds": 1
+  },
+  {
+   "knobs": [
+    "beta"
+   ],
+   "lights": [
+    "U36:birefringence"
+   ],
+   "rounds": 2
+  },
+  {
+   "knobs": [
+    "btau"
+   ],
+   "lights": [
+    "U42:b_tau"
+   ],
+   "rounds": 2
+  },
+  {
+   "knobs": [
+    "tauY"
+   ],
+   "lights": [
+    "U53:hypercharge_D7",
+    "U53:sin2w",
+    "U56:alpha_MZ"
+   ],
+   "rounds": 2
+  }
+ ],
+ "scored": [
+  "U12h:higgs_tanb",
+  "U12t:ewsb",
+  "U13:stability",
+  "U13w0:wino0",
+  "U13w:wino",
+  "U20:mp",
+  "U22:hidden_EFT",
+  "U22:hidden_cosmo",
+  "U23:gluino",
+  "U24:decoupling",
+  "U25:visible",
+  "U26:FW",
+  "U26:decoupling_assumption",
+  "U26:sequestering",
+  "U26:tadpole_room",
+  "U27:D7_tadpole",
+  "U27:hypercharge",
+  "U31:higgs_count",
+  "U31:thread_visible",
+  "U32:EP",
+  "U32:alpha_drift",
+  "U34:light_generation",
+  "U34:yukawa",
+  "U36:G3_room",
+  "U36:O3_poles",
+  "U36:W0_explicit",
+  "U36:birefringence",
+  "U36:matter_asymmetry",
+  "U38:no_tachyon",
+  "U38:soft_scale",
+  "U39:lvs_barrier",
+  "U39:r_prediction",
+  "U39:susy_inflation",
+  "U40:nu_inverse",
+  "U40:nu_osc_scale",
+  "U42:CKM",
+  "U42:PMNS",
+  "U42:b_tau",
+  "U42:down_masses",
+  "U42:fcontrol",
+  "U42:lepton_masses",
+  "U42:nu_CP",
+  "U42:nu_split",
+  "U42:up_masses",
+  "U43:electron_EDM",
+  "U43:muon_g_2",
+  "U43:muon_mu_e_gamma",
+  "U43:neutron_EDM",
+  "U43:neutron_lifetime_beam",
+  "U43:neutron_lifetime_beam_JPARC",
+  "U43:neutron_lifetime_bottle",
+  "U43:neutron_n_nbar",
+  "U44:BBN_elements_Li7H",
+  "U44:BBN_elements_Li7H_with_stellar_diffusion",
+  "U44:PS_breaking_T_rh_lt_M_PS",
+  "U44:dark_energy_Omega_Lambda",
+  "U44:electroweak_M_PS_gt_160_GeV",
+  "U44:gravitino_decays_before_BBN",
+  "U44:inflation_H_inf_lt_M_s",
+  "U44:moduli_volume_modulus_decays_before_BBN",
+  "U44:reheating_T_rh_gt_5_MeV",
+  "U45:LVS_closure",
+  "U45:small_cycle_control",
+  "U46:21_cm_line",
+  "U46:alpha_drift",
+  "U46:hydrogen_ionization",
+  "U46:m_p_m_e_drift",
+  "U48:dark_amount",
+  "U48:dark_condensation",
+  "U48:gravity_omega_m",
+  "U48:lace_Higgs",
+  "U48:lace_neutrino",
+  "U48:lace_photon_eps",
+  "U48:lensing_S8_DES",
+  "U48:lensing_S8_KiDS",
+  "U48:lensing_S8_Planck",
+  "U48:self_interaction",
+  "U49:chronometers",
+  "U4:DH",
+  "U4:Yp",
+  "U4:alpha_drift",
+  "U4:alpha_s",
+  "U4:cobe",
+  "U4:dNeff",
+  "U4:delta_CP",
+  "U4:m_bb",
+  "U4:n_s",
+  "U4:r",
+  "U4:running",
+  "U4:sum_mnu",
+  "U50:sound",
+  "U51:G_drift",
+  "U51:growth",
+  "U52:GW_speed",
+  "U52:fifth_force",
+  "U52:moduli_BBN",
+  "U53:a2_a3_meet",
+  "U53:hypercharge_D7",
+  "U53:sin2w",
+  "U54:0vbb",
+  "U54:LHC_wino",
+  "U54:nHz_GW",
+  "U55:knob_down",
+  "U55:knob_lepton",
+  "U55:knob_up",
+  "U56:np",
+  "U57:cluster",
+  "U57:cores",
+  "U57:plasma",
+  "U58:drift",
+  "U59:coupled",
+  "U60:moduli_axionDR",
+  "U60:moduli_last",
+  "U60:moduli_split",
+  "U61:FIRAS",
+  "U61:IGMF",
+  "U62:desi_dark_energy",
+  "U63:scalar_axion",
+  "U64:portal_higgs",
+  "U64:portal_kinetic",
+  "U66:EW_precision",
+  "U66:MW",
+  "U67:Bsmumu",
+  "U67:bsgamma",
+  "U68:direct_detection",
+  "U69:indirect_detection",
+  "U6:centring",
+  "U70:stellar_axion",
+  "U72:lyman_alpha",
+  "U73:superradiance",
+  "U74:katrin",
+  "U75:higgs_couplings",
+  "U76:cmb_spectra",
+  "U77:gw_lvk",
+  "U77:gw_pta",
+  "U9w:window"
+ ],
+ "untouched_scored": [
+  "U12h:higgs_tanb",
+  "U12t:ewsb",
+  "U13:stability",
+  "U13w0:wino0",
+  "U13w:wino",
+  "U20:mp",
+  "U22:hidden_EFT",
+  "U22:hidden_cosmo",
+  "U23:gluino",
+  "U24:decoupling",
+  "U25:visible",
+  "U26:FW",
+  "U26:decoupling_assumption",
+  "U26:sequestering",
+  "U26:tadpole_room",
+  "U27:D7_tadpole",
+  "U27:hypercharge",
+  "U31:higgs_count",
+  "U31:thread_visible",
+  "U32:EP",
+  "U32:alpha_drift",
+  "U34:light_generation",
+  "U34:yukawa",
+  "U36:G3_room",
+  "U36:O3_poles",
+  "U36:W0_explicit",
+  "U38:no_tachyon",
+  "U38:soft_scale",
+  "U39:lvs_barrier",
+  "U39:r_prediction",
+  "U39:susy_inflation",
+  "U42:fcontrol",
+  "U42:lepton_masses",
+  "U42:nu_CP",
+  "U43:electron_EDM",
+  "U43:muon_g_2",
+  "U43:muon_mu_e_gamma",
+  "U43:neutron_EDM",
+  "U43:neutron_lifetime_beam",
+  "U43:neutron_lifetime_beam_JPARC",
+  "U43:neutron_lifetime_bottle",
+  "U43:neutron_n_nbar",
+  "U44:BBN_elements_Li7H_with_stellar_diffusion",
+  "U44:PS_breaking_T_rh_lt_M_PS",
+  "U44:electroweak_M_PS_gt_160_GeV",
+  "U44:gravitino_decays_before_BBN",
+  "U44:inflation_H_inf_lt_M_s",
+  "U44:moduli_volume_modulus_decays_before_BBN",
+  "U44:reheating_T_rh_gt_5_MeV",
+  "U45:LVS_closure",
+  "U45:small_cycle_control",
+  "U46:21_cm_line",
+  "U46:alpha_drift",
+  "U46:hydrogen_ionization",
+  "U46:m_p_m_e_drift",
+  "U48:dark_amount",
+  "U48:dark_condensation",
+  "U48:gravity_omega_m",
+  "U48:lace_Higgs",
+  "U48:lace_neutrino",
+  "U48:lace_photon_eps",
+  "U48:self_interaction",
+  "U4:DH",
+  "U4:Yp",
+  "U4:alpha_drift",
+  "U4:alpha_s",
+  "U4:cobe",
+  "U4:dNeff",
+  "U4:delta_CP",
+  "U4:m_bb",
+  "U4:n_s",
+  "U4:r",
+  "U4:running",
+  "U4:sum_mnu",
+  "U51:G_drift",
+  "U52:GW_speed",
+  "U52:fifth_force",
+  "U52:moduli_BBN",
+  "U53:a2_a3_meet",
+  "U54:0vbb",
+  "U54:LHC_wino",
+  "U54:nHz_GW",
+  "U55:knob_lepton",
+  "U57:cluster",
+  "U57:cores",
+  "U57:plasma",
+  "U64:portal_higgs",
+  "U66:EW_precision",
+  "U66:MW",
+  "U67:Bsmumu",
+  "U67:bsgamma",
+  "U68:direct_detection",
+  "U69:indirect_detection",
+  "U6:centring",
+  "U70:stellar_axion",
+  "U72:lyman_alpha",
+  "U73:superradiance",
+  "U75:higgs_couplings",
+  "U77:gw_pta",
+  "U9w:window"
+ ],
+ "wide_edges": {
+  "knob_B": {
+   "-1": {
+    "factor": 0.0008429100850284548,
+    "flips": [
+     "U61:IGMF"
+    ]
+   },
+   "1": {
+    "factor": 1191.7135434683432,
+    "flips": [
+     "U61:IGMF"
+    ]
+   }
+  },
+  "knob_zD": {
+   "-1": {
+    "factor": null,
+    "flips": []
+   },
+   "1": {
+    "factor": 9.098805364596211,
+    "flips": [
+     "U60:moduli_split"
+    ]
+   }
+  }
+ }
+}

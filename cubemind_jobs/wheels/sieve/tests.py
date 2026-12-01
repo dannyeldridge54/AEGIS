@@ -110,6 +110,11 @@ def T20():
     Vol, m32, p, W0, gs = 41491.40973884928, 4.072e13, 0.735, 10.0, 0.121; ms = m32*Vol**(-p); Ms = S.MS(Vol, gs)
     hid = math.sqrt(ms*Ms)/(2.435e18*(W0/Vol**2)**(1/3)); return 0.001 <= hid <= 0.079, dict(hid=hid)
 
+def T21():
+    """teething of the knob map (C341): the bisected edge of a single-tie knob (btau) lands within one grid step of the direct C340 sweep"""
+    from sieve import knobmap as KM
+    return KM.teeth()
+
 def T12():
     """teething of the background jobs: a good CMB result passes its check, a broken one (NaN, wrong scale) is withheld"""
     from sieve import jobs as JB
@@ -129,7 +134,7 @@ def T12():
     return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld, killed_reruns=rerun)
 
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20] + ([T9] if '--prize' in sys.argv else []); res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21] + ([T9] if '--prize' in sys.argv else []); res = {}
     for t in tests:
         t0 = time.time()
         try: ok, info = t()

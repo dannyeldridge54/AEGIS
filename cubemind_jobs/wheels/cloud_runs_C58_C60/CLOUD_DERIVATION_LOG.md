@@ -3532,3 +3532,18 @@ Each knob outside the triangulated set (C339) swept x1/4..x4 on the lead (quiver
 - Pinned hard (any move flips): MN2 -> nu_split; OmegaL -> Omega_Lambda; tauY -> hypercharge D7, sin2w, alpha(MZ) (three lights, one knob).
 - Tied to nothing (flat over x16): B, W0flux, zD. Honest label: unconstrained by the board — dead/placeholder knobs, not evidence.
 Measurement only; no adoption. Data: cloud_runs_C58_C60/C340_single_ties.json.
+
+## C341 — knob map: every knob followed to every part it reaches, probed at that part, grown to closure (Danny 16:35)
+- **Built:** sieve/knobmap.py — per knob: lights it flips, lights it only moves, values it changes; a bisection probe at each part finds the exact edge factor and which light breaks first; the knob↔light web is grown round by round until nothing new joins. Teeth T21: the bisected btau edges (1.21, 2.22) sit within one grid step of the C340 sweep (1.30, 2.07). 22 dial knobs × (4 probes + 2 bisections).
+- **Clusters (closure):**
+  - Expansion/neutrino web — 6 knobs (w0, wa, zGM, MN3, MN2, zD) reaching 28 lights; closes in 4 rounds.
+  - Flavour web — 6 knobs (κ, q_up, q_down, ckm13, ckm23, ckmd) reaching 6 lights; 3 rounds.
+  - Neutrino mixing — pmns12 + pmns13 share the PMNS light.
+  - Islands (one knob, own lights): Li7, OmegaL, S8 (three lensing lights), beta, btau, tauY (three electroweak lights), B.
+  - 100 of 136 scored lights are reached by no knob at all: they are set by derived/rail quantities only.
+- **Edges (factor from the record where the first light breaks):** tightest — MN3, w0, wa, zGM, q_down ±1%; q_up, OmegaL ±2%; tauY −4%/+3%. Loosest — ckmd ×0.25/×3.96, beta ×0.64/×1.56, Li7 ×0.60/×1.40.
+- **The three "flat" knobs of C340, probed wider:**
+  - B: reaches U61 IGMF only; window 7.1e-16 – 1.0e-9 G (six decades; both ends are the IGMF bounds). Bounded, not measured.
+  - zD: moves 7 lights (moduli split, BBN, Neff, LVK, portal) but flips none down to 0; upper edge 0.082 (moduli split). Upper bound only.
+  - W0flux: reaches nothing. In code it is an on/off stand-in that declares U36 W0_explicit met (gap G26); its value is never read. Its real home is the multi-moduli flux solve (C324 wall). Labelled: placeholder switch, not a knob.
+Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
