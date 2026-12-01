@@ -227,6 +227,12 @@ def _kappa_chi2(kp, K):   # C282: side of the asymmetric error facing the predic
 def u75(M_S):   # C282 Higgs couplings: heavy doublet at ~M_S, kappa_i = 1 + (m_h/M_S)^2
     R = __import__('regcache').load(); kp = 1 + (125.2/max(M_S, 1e-30))**2; x = _kappa_chi2(kp, R['kappa_ATLAS'][0]); h = x/2; p = math.exp(-h)*(1 + h + h*h/2 + h**3/6)
     return dict(kappa_pred=kp, kappa_chi2=x, kappa_p=p, light_higgs_couplings=L['IN'] if p > 0.05 else (L['EDGE'] if p > 0.003 else L['OUT']))
+def _dd_sigma_xe(eps, ER=5e-6, mXe=122.3, Z=54):   # C283: Rutherford momentum-transfer cross-section on Xe at the threshold q (heavy DM, mu ~ m_Xe), cm^2
+    q2 = 2*mXe*ER; return 16*math.pi*(1/137.036)**2*eps*eps*Z*Z*mXe*mXe/(q2*q2)*0.3894e-27
+def u68(eps_D, dD_p, dD_e):   # C283 dark-ion direct detection through the photon lace, LZ 40 GeV point scaled n ~ 1/m, ion fraction 1 (upper bound)
+    R_ = __import__('regcache').load(); mH = dD_p*0.93827 + dD_e*0.000511; sn = _dd_sigma_xe(eps_D)*(0.9383/122.3)**2/131**2
+    lim = R_['LZ_SI_40GeV'][0]*max(mH, 40.0)/40.0; R = 2*sn/lim
+    return dict(dd_sigma_n=sn, dd_limit=lim, dd_ratio=R, dd_eps_max=eps_D*math.sqrt(0.1/R) if R > 0 else 1e30, light_direct_detection=L['IN'] if R < 0.1 else (L['EDGE'] if R <= 10 else L['OUT']))
 def u11(T_rh):
     x = [math.log(a) for a, _ in pts11]; y = [math.log(b) for _, b in pts11]
     return dict(Br_min=math.exp(float(np.interp(math.log(T_rh), x, y))) if x[0] <= math.log(T_rh) <= x[-1] else float('nan'))
@@ -703,6 +709,7 @@ rows = [
  ('U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)', E('U61', ['m32', 'Vol', 'T_rh', 'knob_zGM', 'knob_B'], ['T_d_vs_mu_era', 'B_today_G', 'axion_energy_nW', 'FIRAS_mu_limit', 'FIRAS_y_limit', 'COB_excess_room_nW', 'light_FIRAS', 'light_IGMF'], u61), 'OPEN'),
  ('U62 DESI DR2 dark energy, three SN sets (C189)', E('U62', ['w0_thread', 'wa_thread'], ['desi_sigma_DESY5', 'desi_sigma_PantheonP', 'desi_sigma_Union3', 'light_desi_dark_energy'], u62), 'OPEN'),
  ('U65 blow-up inflation reference lens (C224, not counted)', E('U65', ['m32', 'Vol', 'gs_m', 'chi'], ['blowup_As_ratio', 'blowup_ns', 'blowup_r', 'light_blowup_cobe', 'light_blowup_ns'], __import__('blowup').u65), 'OPEN'),
+ ('U68 dark-ion direct detection (C283)', E('U68', ['eps_D', 'dD_p', 'dD_e'], ['dd_sigma_n', 'dd_limit', 'dd_ratio', 'dd_eps_max', 'light_direct_detection'], u68), 'OPEN'),
  ('U67 FCNC b to s gamma (C282)', E('U67', ['M_S'], ['bsg_pred', 'bsg_pull', 'light_bsgamma'], u67), 'OPEN'),
  ('U75 Higgs couplings kappa (C282)', E('U75', ['M_S'], ['kappa_pred', 'kappa_chi2', 'kappa_p', 'light_higgs_couplings'], u75), 'OPEN'),
  ('U66 electroweak precision S,T (C279)', E('U66', ['M_S'], ['ST_shift', 'chi2_ST', 'light_EW_precision'], u66), 'OPEN'),
@@ -762,7 +769,7 @@ for name, spec, status in rows:
 for k, (v, _) in DIALS.items(): B.set(**{k: v})
 B.set(H_INF=KC.H_INF, Ginf=decays.GINF)
 mem = M.WheelMemory(os.environ.get('LB_MEM', os.path.join(HERE, 'live_board.sqlite')))
-epochs = {'U67': 4, 'U75': 4, 'U66': 4, 'U70': 6, 'U73': 6, 'U74': 6, 'U65': 1, 'U64': 2, 'U63': 6, 'U62': 6, 'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
+epochs = {'U68': 13, 'U67': 4, 'U75': 4, 'U66': 4, 'U70': 6, 'U73': 6, 'U74': 6, 'U65': 1, 'U64': 2, 'U63': 6, 'U62': 6, 'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
           'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U45': 1, 'U46': 4, 'U47': 4, 'U48': 4, 'U49': 4, 'U50': 4, 'U51': 4, 'U52': 4, 'U53': 4, 'U18': 7, 'U19': 4, 'U20': 4}
 M.instrument(B, mem, epochs, verified={n for n, _, s in rows if s in ('DERIVED', 'CONDITIONAL')})
 

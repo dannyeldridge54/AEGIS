@@ -158,9 +158,16 @@ def c_coverage2():   # C282: (a) b->s gamma pull vs hand value 0.2108; (b) kappa
     C = _np.array([v[0] for v in K.values()]); S = _np.where(1.0 > C, [v[1] for v in K.values()], [v[2] for v in K.values()]); x2 = float(_np.sum(((1.0 - C)/S)**2))
     h = x1/2; p1 = math.exp(-h)*(1 + h + h*h/2 + h**3/6); p2 = float(_c2.sf(x1, 8))
     return dict(PASS=a and abs(x1 - x2) < 1e-12 and abs(p1 - p2) < 1e-12, pull=pull, chi2=x1, p=p1)
+def c_dd():   # C283: (1) Rutherford sigma_Xe vs hand number; (2) exact-mirror order-of-magnitude cross-check (recorded, not gating)
+    ns = {}; exec(_cut('_dd_sigma_xe'), {'math': math}, ns); s = ns['_dd_sigma_xe'](1e-12)
+    h = 16*math.pi*(1/137.036)**2*1e-24*54**2*122.3**2/(2*122.3*5e-6)**2*0.3894e-27
+    sn = ns['_dd_sigma_xe'](2e-10)*(0.9383/122.3)**2/131**2; Rm = 2*sn/(2.2e-48*max(16*0.93827, 40.0)/40.0)
+    return dict(PASS=abs(s/h - 1) < 1e-12, sigma_xe=s, mirror_R_recorded=Rm)
+def _cut(name):
+    t = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'live_board.py')).read(); i = t.find(f'\ndef {name}('); j = t.find('\ndef ', i + 1); return t[i:j]
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage, c_coverage2):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage, c_coverage2, c_dd):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

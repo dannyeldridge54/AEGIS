@@ -1094,6 +1094,21 @@
   ],
   "light": "OUT"
  },
+ "U68:direct_detection": {
+  "gate": "CLOSED",
+  "checks": {
+   "1 sourced": "registry: LZ_SI_40GeV",
+   "2 locked": "C283",
+   "3 controlled": "controls.c_dd",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [],
+  "cups": [],
+  "light": "IN"
+ },
  "U70:stellar_axion": {
   "gate": "CLOSED",
   "checks": {
