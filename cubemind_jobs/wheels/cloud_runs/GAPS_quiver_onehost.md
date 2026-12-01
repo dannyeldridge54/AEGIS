@@ -1,6 +1,6 @@
 # Full gap table — `quiver_onehost`
 
-Counts: {'walls': 35, 'uncontained': 4, 'containers': {'open': 36, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 28, 'registry_unread': 0, 'registry_stale': 6}
+Counts: {'walls': 35, 'uncontained': 4, 'containers': {'open': 37, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 28, 'registry_unread': 0, 'registry_stale': 6}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -81,6 +81,7 @@ Counts: {'walls': 35, 'uncontained': 4, 'containers': {'open': 36, 'empty': 1}, 
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
 | knob_mgD | open | [1.5180481675485066e-13, 0.1] | G65 |
+| knob_kappa | open | None | G-new |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']

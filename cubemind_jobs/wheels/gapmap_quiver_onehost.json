@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 14:08",
+ "t": "2026-12-01 14:10",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -444,6 +444,15 @@
    "prepared": []
   },
   "fermion_model is chosen, not derived": {
+   "source": "B chosen",
+   "kind": "derivation",
+   "closes": "derive from the host / dynamics",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "flavour_vev is chosen, not derived": {
    "source": "B chosen",
    "kind": "derivation",
    "closes": "derive from the host / dynamics",
@@ -1470,15 +1479,6 @@
    "note": "",
    "prepared": []
   },
-  "flatdir.py not in the repo copy": {
-   "source": "M repo sync",
-   "kind": "wiring",
-   "closes": "copy and commit",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U36:birefringence": {
    "source": "referee gate",
    "kind": "gate",
@@ -2206,6 +2206,24 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "[container] knob_kappa": {
+   "source": "container",
+   "kind": "derivation",
+   "closes": "derive kappa_derived into None (open)",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "flatdir.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 14:10",
    "prepared": []
   },
   "c315_onion.py not in the repo copy": {

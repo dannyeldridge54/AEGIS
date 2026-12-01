@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "seconds": 0.45,
+ "seconds": 0.34,
  "nodes": {
   "field": {
    "id": "field",
@@ -3738,7 +3738,7 @@
    "layer": "quantity",
    "parent": "R3/S8/U55",
    "unit": "U55",
-   "value": -0.9999999999999956
+   "value": -0.999980337084923
   },
   "R3/S8/U55/margin_knob_down": {
    "id": "R3/S8/U55/margin_knob_down",
@@ -3746,7 +3746,7 @@
    "layer": "quantity",
    "parent": "R3/S8/U55",
    "unit": "U55",
-   "value": -0.9999999999999986
+   "value": -0.2218860784819445
   },
   "R3/S8/U55/margin_knob_lepton": {
    "id": "R3/S8/U55/margin_knob_lepton",
@@ -4105,7 +4105,7 @@
    "layer": "quantity",
    "parent": "R3/S8/U42",
    "unit": "U42",
-   "value": 2.2011535349659
+   "value": 3.16412732485311
   },
   "R3/S8/U42/k_f": {
    "id": "R3/S8/U42/k_f",
@@ -4190,7 +4190,7 @@
    "layer": "quantity",
    "parent": "R3/S9/U42",
    "unit": "U42",
-   "value": 2.2011535349659
+   "value": 3.16412732485311
   },
   "R3/S9/U42/k_f": {
    "id": "R3/S9/U42/k_f",
@@ -6021,7 +6021,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7f15ab911940>",
+           "value": "<function <lambda> at 0x7fee09671e40>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -14742,7 +14742,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7f15cda62c00>",
+       "value": "<generator object <genexpr> at 0x7fee2fa57e60>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -16505,7 +16505,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7f15ab856c20>",
+     "value": "<generator object <genexpr> at 0x7fee09588ad0>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -21003,7 +21003,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f15d1ec6ca0>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fee0c7c3420>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -23973,7 +23973,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f15ab929300>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fee094add00>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -26067,9 +26067,11 @@
    "U40:nu_osc_scale": -129.44013551696142,
    "U56:np": -79.65910030385565,
    "U60:moduli_last": -4.776179003193697,
+   "U55:knob_down": -4.044064107474026,
    "U53:a2_a3_meet": 3.0667099197149965,
    "U40:nu_inverse": 0.09192421833855327,
    "U69:indirect_detection": 0.022699449608432305,
+   "U42:down_masses": -0.004270664859777056,
    "U57:cores": -0.0028379523661048837,
    "U60:moduli_axionDR": 0.00024756841338069414,
    "U48:lensing_S8_DES": -6.474654146160214e-05,
@@ -26078,16 +26080,16 @@
   "g_s": {
    "U40:nu_osc_scale": 2767.0903800924093,
    "U56:np": 498.94237284692935,
+   "U55:knob_down": 164.34151151485946,
    "U60:moduli_last": 104.7590312608329,
    "U53:a2_a3_meet": -19.094327703260426,
    "U4:n_s": 3.6029030358770666,
    "U40:nu_inverse": -1.9094856314495952,
+   "U42:down_masses": 0.19220635659392,
    "U57:cores": 0.1266191532836896,
    "U4:running": 0.04781045280188852,
    "U69:indirect_detection": -0.022699449608432305,
-   "U55:knob_up": -0.0016784572402770012,
-   "U60:moduli_axionDR": -0.0015060019389889754,
-   "U48:lensing_S8_DES": 0.0007294153104853145
+   "U55:knob_up": -0.0016784572402770012
   },
   "knob_MN3": {
    "U40:nu_osc_scale": -1220.496198134501,
@@ -26095,8 +26097,10 @@
    "U40:nu_inverse": 0.7753510487815998
   },
   "p": {
+   "U55:knob_down": -34.89753538658606,
    "U40:nu_osc_scale": 9.394866971897834,
    "U53:a2_a3_meet": -0.29129617634067434,
+   "U42:down_masses": -0.037095609817226496,
    "U69:indirect_detection": 0.022699449608432305,
    "U40:nu_inverse": -0.0067041142383305495,
    "U60:moduli_last": -0.005034594836215984,
@@ -26107,6 +26111,10 @@
   },
   "knob_ckmd": {
    "U42:CKM": -0.1712102260576453
+  },
+  "knob_kappa": {
+   "U55:knob_down": -9.91084197947526,
+   "U42:down_masses": -0.010470995162412022
   },
   "knob_nuCP": {
    "U42:nu_CP": 0.11920531555609237
@@ -26177,6 +26185,12 @@
   "U42:CKM": {
    "knob_ckmd": -0.1712102260576453
   },
+  "U42:down_masses": {
+   "g_s": 0.19220635659392,
+   "p": -0.037095609817226496,
+   "knob_kappa": -0.010470995162412022,
+   "W0": -0.004270664859777056
+  },
   "U42:nu_CP": {
    "knob_nuCP": 0.11920531555609237
   },
@@ -26232,7 +26246,10 @@
    "knob_tauY": 2.160297719963436e-06
   },
   "U55:knob_down": {
-   "g_s": -8.392371706215627e-06
+   "g_s": 164.34151151485946,
+   "p": -34.89753538658606,
+   "knob_kappa": -9.91084197947526,
+   "W0": -4.044064107474026
   },
   "U55:knob_up": {
    "g_s": -0.0016784572402770012,
@@ -26409,6 +26426,7 @@
    [
     "U40:nu_inverse",
     "U40:nu_osc_scale",
+    "U42:down_masses",
     "U42:up_masses",
     "U4:n_s",
     "U4:running",
@@ -28346,14 +28364,14 @@
   },
   "U55:knob_up": {
    "kind": "bound",
-   "residual": 2.9833362924801834e-144,
-   "margin": -33.04792111556316,
+   "residual": 8.63930955138359e-48,
+   "margin": -10.836776179712576,
    "pull": null
   },
   "U55:knob_down": {
    "kind": "bound",
-   "residual": 5.052306207522708e-149,
-   "margin": -34.14653340423128,
+   "residual": 0.07822313167970993,
+   "margin": -0.2508823368369325,
    "pull": null
   },
   "U55:knob_lepton": {
@@ -28424,14 +28442,14 @@
   },
   "U42:up_masses": {
    "kind": "bound",
-   "residual": 2.9134143481251247e-147,
-   "margin": -33.74106829612311,
+   "residual": 8.436825733773001e-51,
+   "margin": -11.529923360272521,
    "pull": null
   },
   "U42:down_masses": {
    "kind": "bound",
-   "residual": 4.933892780784083e-152,
-   "margin": -34.83968058479122,
+   "residual": 7.945379492869226e-05,
+   "margin": -0.9440295173968778,
    "pull": null
   },
   "U42:lepton_masses": {

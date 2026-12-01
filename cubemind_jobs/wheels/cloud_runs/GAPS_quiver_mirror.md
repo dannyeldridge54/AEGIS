@@ -1,6 +1,6 @@
 # Full gap table — `quiver_mirror`
 
-Counts: {'walls': 34, 'uncontained': 4, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 0, 'registry_stale': 6}
+Counts: {'walls': 34, 'uncontained': 4, 'containers': {'n/a': 2, 'open': 35, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 0, 'registry_stale': 6}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -80,6 +80,7 @@ Counts: {'walls': 34, 'uncontained': 4, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
 | knob_mgD | open | [2.464060352517285e-15, 0.1] | G65 |
+| knob_kappa | open | None | G-new |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']

@@ -706,6 +706,11 @@
     0.1
    ],
    "goalpost": "G65"
+  },
+  "knob_kappa": {
+   "status": "open",
+   "window": null,
+   "goalpost": "G-new"
   }
  },
  "dials": {
@@ -978,7 +983,7 @@
   "walls": 35,
   "uncontained": 4,
   "containers": {
-   "open": 36,
+   "open": 37,
    "empty": 1
   },
   "assumptions": 5,
