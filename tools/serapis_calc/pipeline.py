@@ -41,12 +41,25 @@ def _egrid(model, lam, ymax, npts):
     except Exception:
         pass
     _EGRID[key] = (ph, E); return ph, E
+def _scalar_pp(P):
+    """C260: scalar evaluation of a scipy PPoly. Interval search as scipy's find_interval (x in [x_i, x_i+1) -> i; clamped to the end intervals,
+    extrapolating with the end polynomial), and the sum c[k-1-j]*dx**j accumulated lowest order first with z *= dx, as scipy's evaluate does."""
+    import bisect
+    xs = [float(v) for v in P.x]; cs = [[float(v) for v in P.c[:, i]] for i in range(P.c.shape[1])]; n = len(xs) - 2; k = P.c.shape[0]
+    def f(p):
+        p = float(p); i = bisect.bisect_right(xs, p) - 1
+        i = 0 if i < 0 else (n if i > n else i)
+        c = cs[i]; dx = p - xs[i]; res = 0.0; z = 1.0
+        for j in range(k): res += c[k - 1 - j]*z; z *= dx
+        return res
+    return f
 def build(model='serapis_e', C=1.15e-6, lam=1.0, ymax=3000, npts=4000):
     m = MODELS[model]
     ph, E = _egrid(model, lam, ymax, npts)
     S = CubicSpline(ph, E); dS = S.derivative()
-    V = lambda p: (lambda e: e/(e+1)*(1+C*e/lam))(float(S(p)))
-    dV = lambda p: (lambda e, de: de*((1+C*e/lam)/(e+1)**2 + (C/lam)*e/(e+1)))(float(S(p)), float(dS(p)))
+    sS, sdS = _scalar_pp(S), _scalar_pp(dS)   # C260 speed: same piecewise coefficients, same summation order as scipy's PPoly (bit-identical), no array overhead per call
+    V = lambda p: (lambda e: e/(e+1)*(1+C*e/lam))(sS(p))
+    dV = lambda p: (lambda e, de: de*((1+C*e/lam)/(e+1)**2 + (C/lam)*e/(e+1)))(sS(p), sdS(p))
     p0 = ph[np.searchsorted(E, 600*lam)]
     return m, V, dV, p0
 def predict(model='serapis_e', C=1.15e-6, TR=1e7, lam=1.0, tol=0.02000000848925, verbose=False):
