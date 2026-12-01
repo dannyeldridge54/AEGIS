@@ -1,0 +1,657 @@
+{
+ "quiver_mirror": {
+  "sight": {
+   "E_star_eV": 1.9707398330177104,
+   "shares": {
+    "below red": 0.2692307187632374,
+    "red": 0.10751479383905083,
+    "orange-yellow": 0.06169049448298165,
+    "green": 0.08943202323572723,
+    "blue-indigo": 0.10860874115665545,
+    "violet": 0.04840448077881596,
+    "near-UV": 0.29651079433657485,
+    "beyond UV": 0.018607953404004063
+   }
+  },
+  "hearing": {
+   "pitch": {
+    "chi2_sound_thread": 24.040615017941974,
+    "chi2_sound_LCDM": 24.040614438590364,
+    "h_sound_thread": 0.6782755041636229,
+    "h_sound_LCDM": 0.6782755063188922,
+    "light_sound": 1.0
+   },
+   "dark_flip_ringing": {
+    "f_Hz": 0.08251492870478064,
+    "Omega_h2": 7.787386924064295e-21,
+    "T_GeV": 42.958681874589814,
+    "alpha": 0.00201,
+    "heard_by": "nobody (too quiet or out of band)",
+    "band": [
+     "LISA",
+     "DECIGO/BBO"
+    ]
+   }
+  },
+  "taste": {
+   "ranked": [
+    {
+     "ingredient": "knob_dark_sign",
+     "tolerance": 0.0,
+     "status": "open",
+     "window": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "ingredient": "knob_q_down",
+     "tolerance": 0.0054,
+     "status": "open",
+     "window": [
+      0.6269885479912256,
+      0.6303735222290919
+     ]
+    },
+    {
+     "ingredient": "knob_q_up",
+     "tolerance": 0.007,
+     "status": "open",
+     "window": [
+      1.054779591242301,
+      1.0621605228174669
+     ]
+    },
+    {
+     "ingredient": "knob_q_lepton",
+     "tolerance": 0.0367,
+     "status": "open",
+     "window": [
+      0.7233179355831789,
+      0.7503295378995812
+     ]
+    },
+    {
+     "ingredient": "knob_OmegaL",
+     "tolerance": 0.0426,
+     "status": "open",
+     "window": [
+      0.6701005859375,
+      0.6992998046874999
+     ]
+    },
+    {
+     "ingredient": "knob_MN3",
+     "tolerance": 0.0868,
+     "status": "open",
+     "window": [
+      5341846168019.004,
+      5826766478734.917
+     ]
+    },
+    {
+     "ingredient": "knob_cpAD",
+     "tolerance": 0.1918,
+     "status": "open",
+     "window": [
+      0.8250055082511721,
+      1.0
+     ]
+    },
+    {
+     "ingredient": "knob_eps_lepton",
+     "tolerance": 0.2978,
+     "status": "open",
+     "window": [
+      0.050670957920210626,
+      0.06839731642965452
+     ]
+    },
+    {
+     "ingredient": "knob_S8",
+     "tolerance": 0.3083,
+     "status": "open",
+     "window": [
+      0.022836674998630003,
+      0.031161340554473903
+     ]
+    },
+    {
+     "ingredient": "knob_W0flux",
+     "tolerance": 0.6667,
+     "status": "open",
+     "window": [
+      0.5,
+      1.0
+     ]
+    },
+    {
+     "ingredient": "knob_Li7",
+     "tolerance": 0.797,
+     "status": "open",
+     "window": [
+      2.405999722516165,
+      5.593985729935206
+     ]
+    },
+    {
+     "ingredient": "knob_beta",
+     "tolerance": 0.8231,
+     "status": "open",
+     "window": [
+      0.16300362610305158,
+      0.3909920875675212
+     ]
+    },
+    {
+     "ingredient": "knob_w0",
+     "tolerance": 1.1166,
+     "status": "open",
+     "window": [
+      -1.0583333333333336,
+      -0.30000000000000004
+     ]
+    },
+    {
+     "ingredient": "knob_ckm12",
+     "tolerance": 1.4771,
+     "status": "open",
+     "window": [
+      0.02,
+      0.6
+     ]
+    },
+    {
+     "ingredient": "knob_ckmd",
+     "tolerance": 1.4914,
+     "status": "open",
+     "window": [
+      0.1,
+      3.1
+     ]
+    },
+    {
+     "ingredient": "knob_n_dark",
+     "tolerance": 1.5193,
+     "status": "open",
+     "window": [
+      0.0019226982579441483,
+      0.014077020471613709
+     ]
+    },
+    {
+     "ingredient": "knob_btau",
+     "tolerance": 1.5229,
+     "status": "open",
+     "window": [
+      0.3,
+      10.0
+     ]
+    },
+    {
+     "ingredient": "knob_pmns23",
+     "tolerance": 1.6,
+     "status": "open",
+     "window": [
+      0.1,
+      0.9
+     ]
+    },
+    {
+     "ingredient": "knob_wa",
+     "tolerance": 1.7143,
+     "status": "open",
+     "window": [
+      -2.1666666666666665,
+      -0.16666666666666652
+     ]
+    },
+    {
+     "ingredient": "knob_pmns12",
+     "tolerance": 1.7895,
+     "status": "open",
+     "window": [
+      0.05,
+      0.9
+     ]
+    },
+    {
+     "ingredient": "knob_ckm23",
+     "tolerance": 2.0,
+     "status": "open",
+     "window": [
+      0.003,
+      0.3
+     ]
+    },
+    {
+     "ingredient": "knob_pmns13",
+     "tolerance": 2.301,
+     "status": "open",
+     "window": [
+      0.001,
+      0.2
+     ]
+    },
+    {
+     "ingredient": "knob_nuCP",
+     "tolerance": 2.5551,
+     "status": "open",
+     "window": [
+      1.0,
+      359.0
+     ]
+    },
+    {
+     "ingredient": "knob_ckm13",
+     "tolerance": 2.699,
+     "status": "open",
+     "window": [
+      0.0001,
+      0.05
+     ]
+    },
+    {
+     "ingredient": "knob_hid",
+     "tolerance": 2.7288,
+     "status": "open",
+     "window": [
+      0.001,
+      0.5356023780947232
+     ]
+    },
+    {
+     "ingredient": "knob_branch",
+     "tolerance": 3.8061,
+     "status": "open",
+     "window": [
+      1e-06,
+      0.006399327362894828
+     ]
+    },
+    {
+     "ingredient": "knob_MN2",
+     "tolerance": 4.0,
+     "status": "open",
+     "window": [
+      100000000000.0,
+      1000000000000000.0
+     ]
+    },
+    {
+     "ingredient": "knob_eps_down",
+     "tolerance": 4.0,
+     "status": "open",
+     "window": [
+      0.0001,
+      1.0
+     ]
+    },
+    {
+     "ingredient": "knob_eps_up",
+     "tolerance": 4.0,
+     "status": "open",
+     "window": [
+      0.0001,
+      1.0
+     ]
+    },
+    {
+     "ingredient": "knob_EWSB",
+     "tolerance": 12.0,
+     "status": "open",
+     "window": [
+      1e-12,
+      1.0
+     ]
+    }
+   ],
+   "knife_edges": [
+    [
+     "knob_M1",
+     "EMPTY - no value works"
+    ],
+    [
+     "knob_dark_sign",
+     "pinned at 1"
+    ]
+   ]
+  }
+ },
+ "quiver_onehost": {
+  "sight": {
+   "E_star_eV": 1.4751318010875791,
+   "shares": {
+    "below red": 0.43976848754496156,
+    "red": 0.13655400529411177,
+    "orange-yellow": 0.0699606876430341,
+    "green": 0.09093009811969611,
+    "blue-indigo": 0.09391286716679502,
+    "violet": 0.035971188370830326,
+    "near-UV": 0.13157236588450735,
+    "beyond UV": 0.001330299969971975
+   }
+  },
+  "hearing": {
+   "pitch": {
+    "chi2_sound_thread": 24.040615017941974,
+    "chi2_sound_LCDM": 24.040614438590364,
+    "h_sound_thread": 0.6782755041636229,
+    "h_sound_LCDM": 0.6782755063188922,
+    "light_sound": 1.0
+   },
+   "dark_flip_ringing": {
+    "f_Hz": 0.10550441255840355,
+    "Omega_h2": 7.787386924064295e-21,
+    "T_GeV": 54.92740000633787,
+    "alpha": 0.00201,
+    "heard_by": "nobody (too quiet or out of band)",
+    "band": [
+     "DECIGO/BBO"
+    ]
+   }
+  },
+  "taste": {
+   "ranked": [
+    {
+     "ingredient": "knob_dark_sign",
+     "tolerance": 0.0,
+     "status": "open",
+     "window": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "ingredient": "knob_q_down",
+     "tolerance": 0.0063,
+     "status": "open",
+     "window": [
+      0.6422133022554978,
+      0.6462970569376223
+     ]
+    },
+    {
+     "ingredient": "knob_q_up",
+     "tolerance": 0.0139,
+     "status": "open",
+     "window": [
+      1.0805618328237527,
+      1.0957374352041138
+     ]
+    },
+    {
+     "ingredient": "knob_q_lepton",
+     "tolerance": 0.0316,
+     "status": "open",
+     "window": [
+      0.739000297149313,
+      0.7627485708105166
+     ]
+    },
+    {
+     "ingredient": "knob_OmegaL",
+     "tolerance": 0.0426,
+     "status": "open",
+     "window": [
+      0.6701005859375,
+      0.6992998046874999
+     ]
+    },
+    {
+     "ingredient": "knob_tauY",
+     "tolerance": 0.0524,
+     "status": "open",
+     "window": [
+      85.341579335817,
+      89.93103348692019
+     ]
+    },
+    {
+     "ingredient": "knob_MN3",
+     "tolerance": 0.0932,
+     "status": "open",
+     "window": [
+      8207117977239.45,
+      9009597469526.3
+     ]
+    },
+    {
+     "ingredient": "knob_MN2",
+     "tolerance": 0.145,
+     "status": "open",
+     "window": [
+      19249937014172.9,
+      22259640086965.293
+     ]
+    },
+    {
+     "ingredient": "knob_eps_up",
+     "tolerance": 0.2943,
+     "status": "open",
+     "window": [
+      0.0031743645876343156,
+      0.004269666712781552
+     ]
+    },
+    {
+     "ingredient": "knob_eps_lepton",
+     "tolerance": 0.2978,
+     "status": "open",
+     "window": [
+      0.050670957920210626,
+      0.06839731642965452
+     ]
+    },
+    {
+     "ingredient": "knob_S8",
+     "tolerance": 0.3083,
+     "status": "open",
+     "window": [
+      0.022836674998630003,
+      0.031161340554473903
+     ]
+    },
+    {
+     "ingredient": "knob_pmns23",
+     "tolerance": 0.3565,
+     "status": "open",
+     "window": [
+      0.4610045572916668,
+      0.661
+     ]
+    },
+    {
+     "ingredient": "knob_pmns13",
+     "tolerance": 0.4,
+     "status": "open",
+     "window": [
+      0.017560217879728255,
+      0.026339809230566356
+     ]
+    },
+    {
+     "ingredient": "knob_ckm13",
+     "tolerance": 0.4,
+     "status": "open",
+     "window": [
+      0.002960033798822571,
+      0.004439990687853252
+     ]
+    },
+    {
+     "ingredient": "knob_pmns12",
+     "tolerance": 0.4,
+     "status": "open",
+     "window": [
+      0.24288110351562503,
+      0.3643173828124999
+     ]
+    },
+    {
+     "ingredient": "knob_ckm23",
+     "tolerance": 0.4,
+     "status": "open",
+     "window": [
+      0.03354419302383059,
+      0.050315823851729696
+     ]
+    },
+    {
+     "ingredient": "knob_ckm12",
+     "tolerance": 0.4,
+     "status": "open",
+     "window": [
+      0.18008010687044518,
+      0.2701199574521891
+     ]
+    },
+    {
+     "ingredient": "knob_btau",
+     "tolerance": 0.5826,
+     "status": "open",
+     "window": [
+      1.215100113667656,
+      2.214041141147945
+     ]
+    },
+    {
+     "ingredient": "knob_W0flux",
+     "tolerance": 0.6667,
+     "status": "open",
+     "window": [
+      0.5,
+      1.0
+     ]
+    },
+    {
+     "ingredient": "knob_Li7",
+     "tolerance": 0.797,
+     "status": "open",
+     "window": [
+      2.405999722516165,
+      5.593985729935206
+     ]
+    },
+    {
+     "ingredient": "knob_beta",
+     "tolerance": 0.8231,
+     "status": "open",
+     "window": [
+      0.16300362610305158,
+      0.3909920875675212
+     ]
+    },
+    {
+     "ingredient": "knob_w0",
+     "tolerance": 1.1166,
+     "status": "open",
+     "window": [
+      -1.0583333333333336,
+      -0.30000000000000004
+     ]
+    },
+    {
+     "ingredient": "knob_cpAD",
+     "tolerance": 1.4101,
+     "status": "open",
+     "window": [
+      0.03889164059092306,
+      1.0
+     ]
+    },
+    {
+     "ingredient": "knob_n_dark",
+     "tolerance": 1.5193,
+     "status": "open",
+     "window": [
+      0.0019226982579441483,
+      0.014077020471613709
+     ]
+    },
+    {
+     "ingredient": "knob_wa",
+     "tolerance": 1.7143,
+     "status": "open",
+     "window": [
+      -2.1666666666666665,
+      -0.16666666666666652
+     ]
+    },
+    {
+     "ingredient": "knob_ckmd",
+     "tolerance": 1.7559,
+     "status": "open",
+     "window": [
+      0.13901611328125002,
+      2.13896484375
+     ]
+    },
+    {
+     "ingredient": "knob_NO3",
+     "tolerance": 2.1072,
+     "status": "open",
+     "window": [
+      0.5,
+      64.0
+     ]
+    },
+    {
+     "ingredient": "knob_hid",
+     "tolerance": 2.2944,
+     "status": "open",
+     "window": [
+      0.002408838571477888,
+      0.47446696433795205
+     ]
+    },
+    {
+     "ingredient": "knob_nuCP",
+     "tolerance": 2.5551,
+     "status": "open",
+     "window": [
+      1.0,
+      359.0
+     ]
+    },
+    {
+     "ingredient": "knob_branch",
+     "tolerance": 3.8248,
+     "status": "open",
+     "window": [
+      1e-06,
+      0.006680518304358266
+     ]
+    },
+    {
+     "ingredient": "knob_eps_down",
+     "tolerance": 4.0,
+     "status": "open",
+     "window": [
+      0.0001,
+      1.0
+     ]
+    },
+    {
+     "ingredient": "knob_EWSB",
+     "tolerance": 12.0,
+     "status": "open",
+     "window": [
+      1e-12,
+      1.0
+     ]
+    }
+   ],
+   "knife_edges": [
+    [
+     "knob_M1",
+     "EMPTY - no value works"
+    ],
+    [
+     "knob_dark_sign",
+     "pinned at 1"
+    ]
+   ]
+  }
+ }
+}

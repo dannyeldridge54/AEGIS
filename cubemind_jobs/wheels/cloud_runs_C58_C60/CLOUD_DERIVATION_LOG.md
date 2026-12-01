@@ -1739,3 +1739,27 @@ On the wheel as **U60** (moduli_dr.py). The control passes: the prefactor is 3.4
 - ΔN_a = 1.43/z². For z = 3.0–4.0 this gives ΔN_a = 0.09–0.16, exactly the extra radiation the sound ruler wanted in C184 (0.09–0.154).
 - So the volume modulus axion, not the dark side, can supply the radiation that removes the pitch drift and lifts H0.
 - That leaves one condition for the dark sector: it must couple weakly to τ_b. The visible and dark quivers sit on different singularities, so z_D ≠ z is allowed. Copy symmetry alone does not force it.
+
+## C187/C188 — the field through each sense (PREREG C187 + C188; 2026-11-30)
+Built in senses.py (report, no lights). Controls pass: the GW benchmark gives f = 1.9e-3 Hz, and the colour band shares sum to 1 with the peak at E*.
+
+**SIGHT (C187).** The volume-modulus axion glow is one smooth decay curve across the colours, not bands.
+- Mirror, peak 1.97 eV: below red 27%, red 11%, orange-yellow 6%, green 9%, blue-indigo 11%, violet 5%, near-UV 30%, beyond UV 2%.
+- One-host, peak 1.48 eV: redder.
+- The peak is uncertain by a factor of 3 either way (from infrared-only up to mostly UV).
+- To be compared with extragalactic background light. Only a tiny fraction converts to photons, in magnetic fields.
+
+**HEARING.**
+- Pitch: the sound fit puts h at 0.678 (U50 is EDGE).
+- Whammy-bar bend: the C183/C184 drift.
+- Distortion: the dark side's quarks are heavy, so dark confinement is close to a first-order pure-SU(3) flip.
+  - Mirror: at 43 GeV it would ring at 0.08 Hz (between the LISA and DECIGO/BBO bands).
+  - One-host: at 55 GeV, 0.11 Hz.
+  - Ω h² ≈ 8e-21 in both. That is too quiet for any planned detector (DECIGO/BBO ~1e-16), because the dark side carries at most 0.67% of the energy.
+  - So the field predicts **no audible ringing** from its flips. The nanohertz PTA hum is not from the field.
+
+**TASTE (the recipe's stability).** Each container is an ingredient, and its tolerance is its window width.
+- Most critical (baking soda): dark_sign (pinned), then the flavour charges q_down (0.5%), q_up (0.7–1.4%), q_lepton (3%), Ω_Λ (4%), M_N3 (9%), τ_Y (5%, one-host).
+- Most forgiving (salt to taste): knob_branch (3.8 decades), M_N2, ε_up/ε_down (4 decades), EWSB (12 decades).
+- Knife edges: knob_M1 is EMPTY (no value works, G24) and dark_sign is pinned at 1.
+- Reading: the recipe is most delicate in the flavour charges, the "seasoning" of the quark and lepton masses. Those need the most precise derivation (G48).

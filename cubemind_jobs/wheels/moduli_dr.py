@@ -24,3 +24,18 @@ if __name__ == '__main__':
     print('control', control())
     for cnd in ('quiver_mirror', 'quiver_onehost'):
         g, d, der, *_ = FD.wire(cnd); print(cnd, {k: (round(v, 4) if abs(v) > 1e-3 else v) for k, v in u60(d['m32'], d['Vol'], d['T_rh']).items()})
+
+# ---- C187: the colour scale of the axion glow (one smooth decay, not bands) ----
+BANDS = [('below red', 0.0, 1.65), ('red', 1.65, 2.0), ('orange-yellow', 2.0, 2.2), ('green', 2.2, 2.5), ('blue-indigo', 2.5, 2.9), ('violet', 2.9, 3.1), ('near-UV', 3.1, 6.0), ('beyond UV', 6.0, 1e4)]
+def E_star(m, Td, g=106.75): return (m/2)*(2.348e-13/Td)*(3.91/g)**(1/3)*1e9   # eV
+def colour_shares(Es):
+    from scipy.integrate import quad
+    f = lambda E: E**1.5*math.exp(-(E/Es)**1.5); tot = quad(f, 0, 50*Es, limit=200)[0]
+    return {n: quad(f, lo, min(hi, 50*Es), limit=200)[0]/tot if lo < 50*Es else 0.0 for n, lo, hi in BANDS}
+def colour_control():
+    import numpy as np
+    s = colour_shares(2.0); E = np.linspace(0.05, 8, 20000); y = E**1.5*np.exp(-(E/2.0)**1.5)
+    return dict(ok=abs(sum(s.values()) - 1) < 1e-6 and abs(E[np.argmax(y)]/2.0 - 1) < 0.01)
+def u61(m32, Vol, T_rh, knob_zGM=0.0, knob_zD=0.0):
+    c = calc(m32, Vol, T_rh, z=knob_zGM or 1.0, zD_ratio=knob_zD or 1.0); Es = E_star(c['m_taub'], c['T_d']); s = colour_shares(Es)
+    return dict(E_star_eV=Es, **{'share_' + n.replace(' ', '_').replace('-', '_'): v for n, v in s.items()})
