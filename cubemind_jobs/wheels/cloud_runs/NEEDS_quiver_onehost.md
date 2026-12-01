@@ -7,7 +7,7 @@
 
 ## Containers (fit windows a derivation must land in): {'open': 36, 'empty': 1}
 - knob_tauY: window (85.34, 89.34) -> derive tauY_derived (G33)
-- knob_branch: window (1e-06, 1.0) -> derive branch_derived (G27)
+- knob_branch: window (1e-06, 0.003967) -> derive branch_derived (G27)
 - knob_MN3: window (7774000000000.0, 9696000000000.0) -> derive MN3_derived (G49)
 - knob_cpAD: window (0.04285, 1.0) -> derive cpAD_derived (G24)
 - knob_eps_up: window (0.003174, 0.00427) -> derive eps_up_derived (G48)
@@ -38,7 +38,7 @@
 - knob_w0: window (-0.8417, -0.7333) -> derive w0_derived (G62)
 - knob_wa: window (-1.0, -0.5) -> derive wa_derived (G62)
 - knob_dark_sign: window (1.0, 1.0) -> derive dark_sign_derived (G27)
-- knob_zGM: window (0.3, 10.0) -> derive zGM_derived (G63)
+- knob_zGM: window (4.112, 10.0) -> derive zGM_derived (G63)
 - knob_zD: window (0.001, 0.08163) -> derive zD_derived (G27)
 - knob_B: window (7.116e-16, 9.935e-10) -> derive B_derived (G64)
 - knob_mgD: window (1.898e-15, 0.1) -> derive mgD_derived (G65)

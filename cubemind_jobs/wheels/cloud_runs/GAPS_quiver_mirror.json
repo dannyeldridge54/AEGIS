@@ -179,13 +179,16 @@
   {
    "lens": "U48:extra_radiation",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_branch",
+    "knob_zGM"
+   ],
    "via_knob": [
     "knob_zGM",
     "knob_branch"
    ],
    "kind": "derivation - z (G63)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U48:lensing_S8_DES",
@@ -203,8 +206,8 @@
    "lens": "U50:sound",
    "light": "EDGE",
    "contained_by": [
-    "W0",
-    "knob_w0"
+    "knob_w0",
+    "knob_wa"
    ],
    "via_knob": [
     "knob_zGM",
@@ -238,18 +241,21 @@
   {
    "lens": "U57:plasma",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_mgD"
+   ],
    "via_knob": [
     "knob_mgD"
    ],
    "kind": "mechanism - a dark photon mass screens the dark plasma (G65)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U58:drift",
    "light": "OUT",
    "contained_by": [
-    "W0"
+    "knob_w0",
+    "knob_wa"
    ],
    "via_knob": [
     "knob_zGM",
@@ -318,7 +324,7 @@
    "status": "open",
    "window": [
     1e-06,
-    1.0
+    0.003966511941395795
    ],
    "goalpost": "G27"
   },
@@ -397,8 +403,8 @@
   "knob_btau": {
    "status": "open",
    "window": [
-    0.3,
-    10.0
+    1.221427313220187,
+    2.2012210972663047
    ],
    "goalpost": "G48"
   },
@@ -536,23 +542,23 @@
    "status": "open",
    "window": [
     0.001,
-    0.5051084854333431
+    0.37292460936999083
    ],
    "goalpost": "G61"
   },
   "knob_w0": {
    "status": "open",
    "window": [
-    -0.7829084459940593,
-    -0.7114537092049917
+    -0.8416666666666668,
+    -0.7333333333333334
    ],
    "goalpost": "G62"
   },
   "knob_wa": {
    "status": "open",
    "window": [
-    -3.0,
-    1.0
+    -1.0,
+    -0.5
    ],
    "goalpost": "G62"
   },
@@ -567,7 +573,7 @@
   "knob_zGM": {
    "status": "open",
    "window": [
-    0.3,
+    4.112158333685106,
     10.0
    ],
    "goalpost": "G63"
@@ -591,7 +597,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    1e-20,
+    3.382960095533677e-15,
     0.1
    ],
    "goalpost": "G65"
@@ -864,10 +870,6 @@
    "2024-06"
   ],
   [
-   "M_W",
-   "2024-06"
-  ],
-  [
    "NANOGrav_A_GWB",
    "2023"
   ],
@@ -936,10 +938,6 @@
    "2022"
   ],
   [
-   "dm3l",
-   "2024-10"
-  ],
-  [
    "gA_lambda",
    "2024-06"
   ],
@@ -996,24 +994,8 @@
    "2025-03"
   ],
   [
-   "s2th13",
-   "2024-10"
-  ],
-  [
-   "s2th23",
-   "2024-10"
-  ],
-  [
    "sin2w_MZ",
    "2024"
-  ],
-  [
-   "sum_mnu_95",
-   "2025-03"
-  ],
-  [
-   "sum_mnu_95_w0wa",
-   "2025-03"
   ],
   [
    "z_star",
@@ -1032,6 +1014,6 @@
   "targets": 3,
   "goalposts_open": 22,
   "registry_unread": 0,
-  "registry_stale": 58
+  "registry_stale": 52
  }
 }
