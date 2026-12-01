@@ -1,6 +1,6 @@
 # Full gap table — `quiver_mirror`
 
-Counts: {'walls': 26, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 22, 'registry_unread': 0, 'registry_stale': 52}
+Counts: {'walls': 28, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 22, 'registry_unread': 0, 'registry_stale': 0}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -31,6 +31,8 @@ Counts: {'walls': 26, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | U60:moduli_split | OUT | knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U61:IGMF | OUT | knob_B | mechanism - magnetogenesis at a flip (G64) |
 | U62:desi_dark_energy | OUT | knob_w0 | dial - evolving dark energy or the axion radiation z (C183/C186) |
+| U63:scalar_axion | OUT | knob_w0, knob_wa | mechanism - axion dark energy, c ~ 18 gives the CMB twist |
+| U63:scalar_dilaton | OUT | knob_w0 | law - a modulus-like dark energy is excluded by MICROSCOPE (needs zeta ~ 1e-6) |
 
 ## Containers
 | knob | status | window | goalpost |
@@ -71,7 +73,7 @@ Counts: {'walls': 26, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob_zGM | open | [4.112158333685106, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [1.386869158431066e-14, 0.1] | G65 |
+| knob_mgD | open | [1.5100531584336165e-15, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']
@@ -102,4 +104,4 @@ Counts: {'walls': 26, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 - G49 leptons at the dP3 point: ['U42:lepton_masses', 'U42:PMNS']
 
 ## Registry data no unit reads (0): []
-## Registry data older than 2025-06 (52): [('BR_h_inv_95', '2023'), ('COB_excess_nW', '2024-07'), ('DESI_w0wa_DESY5', '2025-03'), ('DESI_w0wa_PantheonP', '2025-03'), ('DESI_w0wa_Union3', '2025-03'), ('EP_eta_microscope', '2022'), ('E_H_ion', '2024'), ('EotWash_lambda_um', '2020'), ('FIRAS_mu_95', '1996'), ('FIRAS_y_95', '1996'), ('Gmu_cosmic_strings_max', '2023'), ('H2_2Be_eV', '1979'), ('H2_Te_B_eV', '1979'), ('H2_omega_e_eV', '1979'), ('He4_BperA_MeV', '2021'), ('He4_radius_fm', '2021'), ('IGMF_lower_G', '2023-06'), ('KL_mue_90', '1998'), ('Li7_H_SBBN', '2024-06'), ('NANOGrav_A_GWB', '2023'), ('OH_bond_A', '1956'), ('Omega_L', '2018'), ('S8_DESY3', '2022'), ('T_cmb', '2009'), ('Vud', '2020-10'), ('a0_A', '2024'), ('a_e', '2023-02'), ('a_mu_SM', '2025-05'), ('alpha2_inv_MZ', '2024'), ('alpha_dot_over_alpha', '2021'), ('alpha_inv', '2024-05'), ('beta_birefringence_deg', '2025'), ('cRinf_Hz', '2024-05'), ('d_e_90', '2023-07'), ('d_n_90', '2020-02'), ('dalpha_quasar', '2022'), ('gA_lambda', '2024-06'), ('g_p', '2024-05'), ('m_bb_90', '2024-06'), ('m_e_MeV', '2024-05'), ('m_n_minus_m_p', '2024-05'), ('m_p_GeV', '2024'), ('m_tau_over_m_mu', '2024'), ('me_over_mp', '2024-05'), ('mu_e_gamma_90', '2025-04'), ('nnbar_free_90', '1994'), ('nu_21cm', '1971'), ('proton_e_pi0_90', '2020-12'), ('r_p', '2024-05'), ('running', '2025-03'), ('sin2w_MZ', '2024'), ('z_star', '2018')]
+## Registry data older than 2025-06 (0): []

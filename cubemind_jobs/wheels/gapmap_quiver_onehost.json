@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-11-30 21:38",
+ "t": "2026-11-30 21:41",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1424,24 +1424,6 @@
    "note": "",
    "prepared": []
   },
-  "FIRAS_mu_95: dated 1996 - check for a newer measurement (E18)": {
-   "source": "H registry",
-   "kind": "data",
-   "closes": "refresh",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "FIRAS_y_95: dated 1996 - check for a newer measurement (E18)": {
-   "source": "H registry",
-   "kind": "data",
-   "closes": "refresh",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "pulsing knob_branch crashes a wheel (CRASH:ZeroDivisionError)": {
    "source": "J crash",
    "kind": "wiring",
@@ -2151,6 +2133,24 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "FIRAS_mu_95: dated 1996 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 21:41",
+   "prepared": []
+  },
+  "FIRAS_y_95: dated 1996 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-11-30 21:41",
    "prepared": []
   },
   "pulsing knob_w0 crashes a wheel (CRASH:ValueError)": {
