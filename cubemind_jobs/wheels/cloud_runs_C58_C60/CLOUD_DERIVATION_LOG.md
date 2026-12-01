@@ -3547,3 +3547,16 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C340_single_ties.json.
   - zD: moves 7 lights (moduli split, BBN, Neff, LVK, portal) but flips none down to 0; upper edge 0.082 (moduli split). Upper bound only.
   - W0flux: reaches nothing. In code it is an on/off stand-in that declares U36 W0_explicit met (gap G26); its value is never read. Its real home is the multi-moduli flux solve (C324 wall). Labelled: placeholder switch, not a knob.
 Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
+
+## C342 — weave, twist, and the coupled-dark-energy route (Danny 16:38)
+- **Weave:** 21 knob pairs share lights. Strongest threads: w0–wa (12 shared lights, all dark-energy/expansion), zD–zGM (7: BBN, Neff, decay split, LVK, portal), κ–q_down and κ–q_up (quark masses), MN2–MN3 (ν split), MN3 to w0/wa/zGM through the CMB spectra.
+- **Twist (all 22 knobs moved together, 300 Latin-hypercube points inside each knob's C341 window):** 0 clean points (the ±1% knobs compound); the margins of U39 lvs_barrier (1.858) and U43 neutron_lifetime_beam (0.271) did not move at all at any point; U63 scalar_axion stayed EDGE. Knobs cannot reach the last three.
+- **Coupled DM↔DE (PREREG_C342_COUPLED_CROSSING, locked):** to make the board's dark energy a non-phantom field by a coupling needs |β| ≥ 0.775 vs the Planck bound 0.066 → MISS (RESULT_C342). Data: C342_weave_twist.json, C342_coupled_crossing.json.
+
+## C343 — the stepper: place → twist → connect → contain, stepping until a pass changes nothing (Danny 16:41)
+- **Built:** sieve/stepper.py. Places probe knobs on every input wire of a light's unit (local scale factor) plus every board knob that reaches it; twists them (coordinate + paired rotations) toward IN with every other IN light held; connects each wire fix back to its global source and re-spins to show the price; contains the fix by bisecting each knob's window. Every step toggleable (STEPS). Wire knobs are diagnostics, never adoptions. Teeth T22: wire factor 1 = board exactly; b_tau broken on purpose (×1.6, OUT) is stepped back IN.
+- **On the last three:**
+  - lvs_barrier: closes locally (r at U39 ×0.25, m32 at U39 ×16). Connected globally: r ×0.25 breaks the CMB spectra and the light stays EDGE; m32 ×16 closes it but breaks 6 (soft scale, moduli decay, W0 window, Higgs tanβ, stability, CMB). No consistent fix.
+  - neutron_lifetime_beam: nothing on the board moves it (no wire, no knob). The model's lifetime sits with the bottle measurements (pull +1.69) and the JPARC beam (+0.76); the NIST beam (−2.62) disagrees with the bottle data itself.
+  - scalar_axion: closes locally only by reading w0 ×0.25 at U63 (w0 ≈ −0.2); connected globally it breaks 6 dark-energy lights (sound, drift, coupled, DESI, growth, CMB).
+- Verdict: the stepper does not close them; each closing is local and costs 6 lights when connected. Data: C343_stepper.json.

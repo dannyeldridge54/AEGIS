@@ -1,0 +1,197 @@
+{
+ "weave": [
+  {
+   "a": "w0",
+   "b": "wa",
+   "shared": [
+    "U18:DESY5",
+    "U18:PantheonP",
+    "U18:Union3",
+    "U49:chronometers",
+    "U50:sound",
+    "U51:growth",
+    "U58:drift",
+    "U59:coupled",
+    "U62:desi_dark_energy",
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy",
+    "U76:cmb_spectra"
+   ]
+  },
+  {
+   "a": "zD",
+   "b": "zGM",
+   "shared": [
+    "U19:DH19",
+    "U19:Yp19",
+    "U24:Neff",
+    "U60:moduli_last",
+    "U60:moduli_split",
+    "U64:portal_kinetic",
+    "U77:gw_lvk"
+   ]
+  },
+  {
+   "a": "kappa",
+   "b": "q_down",
+   "shared": [
+    "U42:CKM",
+    "U42:down_masses",
+    "U55:knob_down"
+   ]
+  },
+  {
+   "a": "kappa",
+   "b": "q_up",
+   "shared": [
+    "U42:up_masses",
+    "U55:knob_up"
+   ]
+  },
+  {
+   "a": "MN2",
+   "b": "MN3",
+   "shared": [
+    "U42:nu_split"
+   ]
+  },
+  {
+   "a": "MN3",
+   "b": "w0",
+   "shared": [
+    "U76:cmb_spectra"
+   ]
+  },
+  {
+   "a": "MN3",
+   "b": "wa",
+   "shared": [
+    "U76:cmb_spectra"
+   ]
+  },
+  {
+   "a": "MN3",
+   "b": "zGM",
+   "shared": [
+    "U76:cmb_spectra"
+   ]
+  },
+  {
+   "a": "ckm13",
+   "b": "ckm23",
+   "shared": [
+    "U42:CKM"
+   ]
+  },
+  {
+   "a": "ckm13",
+   "b": "ckmd",
+   "shared": [
+    "U42:CKM"
+   ]
+  },
+  {
+   "a": "ckm13",
+   "b": "kappa",
+   "shared": [
+    "U42:CKM"
+   ]
+  },
+  {
+   "a": "ckm13",
+   "b": "q_down",
+   "shared": [
+    "U42:CKM"
+   ]
+  },
+  {
+   "a": "ckm23",
+   "b": "ckmd",
+   "shared": [
+    "U42:CKM"
+   ]
+  },
+  {
+   "a": "ckm23",
+   "b": "kappa",
+   "shared": [
+    "U42:CKM"
+   ]
+  },
+  {
+   "a": "ckm23",
+   "b": "q_down",
+   "shared": [
+    "U42:CKM"
+   ]
+  },
+  {
+   "a": "ckmd",
+   "b": "kappa",
+   "shared": [
+    "U42:CKM"
+   ]
+  },
+  {
+   "a": "ckmd",
+   "b": "q_down",
+   "shared": [
+    "U42:CKM"
+   ]
+  },
+  {
+   "a": "pmns12",
+   "b": "pmns13",
+   "shared": [
+    "U42:PMNS"
+   ]
+  },
+  {
+   "a": "q_down",
+   "b": "q_up",
+   "shared": [
+    "U56:np"
+   ]
+  },
+  {
+   "a": "w0",
+   "b": "zGM",
+   "shared": [
+    "U76:cmb_spectra"
+   ]
+  },
+  {
+   "a": "wa",
+   "b": "zGM",
+   "shared": [
+    "U76:cmb_spectra"
+   ]
+  }
+ ],
+ "edge": [
+  "U39:lvs_barrier",
+  "U43:neutron_lifetime_beam",
+  "U63:scalar_axion"
+ ],
+ "base_margins": {
+  "U39:lvs_barrier": 1.8578681180744545,
+  "U43:neutron_lifetime_beam": 0.27147031283229367,
+  "U63:scalar_axion": null
+ },
+ "twist": {
+  "samples": 300,
+  "closed": [],
+  "margin_range": {
+   "U39:lvs_barrier": [
+    1.8578681180744545,
+    1.8578681180744545
+   ],
+   "U43:neutron_lifetime_beam": [
+    0.27147031283229367,
+    0.27147031283229367
+   ],
+   "U63:scalar_axion": null
+  },
+  "clean": 0
+ }
+}
