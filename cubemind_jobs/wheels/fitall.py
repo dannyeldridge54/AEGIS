@@ -15,6 +15,15 @@ def run(cand, rounds=3):
     for k, v in LG.WH.CFG.get('knob_start', {}).items(): state.setdefault(k, v)
     s0, L0 = LG.score(cand, {}); s, L = LG.score(cand, state); hist = [dict(step='rest', score=s0, not_in=sorted(k for k, x in L0.items() if x != 'IN')),
                                                                      dict(step='all centres', score=s, not_in=sorted(k for k, x in L.items() if x != 'IN'))]
+    # C258 never backward: the start is the best of (all centres, rest, the last fitted state) - the ring-by-ring centres can trade the whole board for one ring
+    pf = os.path.join(HERE, 'cloud_runs', f'C191_fitall_{cand}.json')
+    try: prev = json.load(open(pf)).get('state') or {}
+    except Exception: prev = {}
+    if prev:
+        sp, Lp = LG.score(cand, prev); hist.append(dict(step='last fitted state', score=sp, not_in=sorted(k for k, x in Lp.items() if x != 'IN')))
+        if sp < s: state, s, L = dict(prev), sp, Lp
+    if s0 < s: state, s, L = {}, s0, L0
+    hist.append(dict(step='start (best of the three)', score=s))
     for r in range(rounds):
         walls = [k for k, x in L.items() if x != 'IN']; knobs = sorted({kn for w in walls for kn in GT.kind_of(w)[1] if kn in B} | ({'dark_mismatch'} if any(w.startswith('U57') for w in walls) else set()))
         if not knobs: break
