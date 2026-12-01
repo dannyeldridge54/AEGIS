@@ -1840,3 +1840,10 @@ Gaps that were not on any list:
   - Ruler table bug: the cache key lacked the grid, so the 14×17 code loaded the old 14×9 file (KeyError). The key now includes the grid, and the stale file was dropped.
   - The fast track was paused while the table rebuilt (441 s): 14 × 17, off-grid error 0.09σ, which passes the 0.1σ control.
   - c_ruler_table was added to the controls. The fast track was restarted on the table (task b0de1d481).
+- Loop tick 7b (21:05): **regression found by the engine and fixed.**
+  - My C189 gap table was named gaps.py and overwrote the C134 gap register (gaps.build/deep), which gapmap.py imports. The 20:59 post.py runs on both candidates failed.
+  - Restored the register from git (ac43523^); the table is now **gaptable.py**.
+  - T2 flagged τ_reio as loose (it is hard-coded in boltz PL): context data is now excluded from the scanner's uncaught and hard-coded lists. The duplicate retired_registry key is merged into the existing registry_retired.
+  - Teeth all PASS again.
+  - The first fast turn on the ruler table: **lungs 57 s (was 2192 s), total 110 s**.
+  - Gap table now (mirror): 26 walls; 1 uncontained (U29, theory); 34 open containers (mgD/B/zGM/zD included); 58 stale data.

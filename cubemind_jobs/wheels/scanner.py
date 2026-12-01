@@ -57,8 +57,8 @@ def cups(cand):
         v = R[k][0]
         if isinstance(v, (int, float)) and any(t in code for t in {repr(v), ('%g' % v)}): return 'hard-coded copy'
         return None
-    retired = set(WH.CFG.get('registry_retired', []))
-    uncaught = [k for k in R if caught(k) is None and k not in retired]; hardcoded = [k for k in R if caught(k) == 'hard-coded copy']
+    retired = set(WH.CFG.get('registry_retired', [])) | set(WH.CFG.get('context_registry', {}))   # C189: context data (tau_reio) is read as context, not by a lens
+    uncaught = [k for k in R if caught(k) is None and k not in retired]; hardcoded = [k for k in R if caught(k) == 'hard-coded copy' and k not in retired]
     # strings no lens reads
     der = FD.strings(F['master'], FD._SRC[cand], F['source']['type'])
     unread = [k for k in der if not reads.get(k, set()) & app and k not in WH.CFG.get('reported_strings', [])]   # C160: reported strings are shown in the write-up

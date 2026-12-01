@@ -1336,11 +1336,11 @@
   ]
  },
  "registry_retired": [
+  "DESI_w0wa_DESY5",
   "DESI_w0wa_PantheonP",
   "DESI_w0wa_Union3",
-  "DESI_w0wa_DESY5",
-  "m_tau_over_m_mu",
-  "alpha_s_lattice"
+  "alpha_s_lattice",
+  "m_tau_over_m_mu"
  ],
  "registry_retired_why": "C134: compressed DESI w0wa posteriors; superseded by the raw DESI DR2 + Pantheon+ in U50/song.py (no double count)",
  "out_of_scope_files": [
@@ -1648,10 +1648,6 @@
    0.0,
    "R6 the sky today"
   ]
- ],
- "retired_registry": [
-  "alpha_s_lattice",
-  "m_tau_over_m_mu"
  ],
  "context_registry": {
   "tau_reio": "astrophysical (reionization by the first stars); the field makes no prediction - read as context for U59/U62 (a higher tau halves the DESI dark-energy hint, arXiv 2504.16932)"
