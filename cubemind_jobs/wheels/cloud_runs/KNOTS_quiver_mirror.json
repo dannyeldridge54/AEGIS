@@ -148,26 +148,24 @@
   "kind": "compass",
   "target": null,
   "band": [
-   2.3605829551327475,
-   99.92737022497704
+   2.041315292345628,
+   300
   ],
   "ties": [
+   "U19:Yp19",
    "U24:Neff",
-   "U39:lvs_barrier",
-   "U40:nu_inverse",
-   "U45:LVS_closure",
-   "U60:moduli_last"
+   "U39:lvs_barrier"
   ],
   "role": "?",
   "what": "chosen/assumed dial W0: the band the whole field allows",
-  "pinned": true
+  "pinned": false
  },
  "dial_g_s": {
   "kind": "compass",
   "target": null,
   "band": [
    0.05,
-   0.159840629922111
+   0.159738188362045
   ],
   "ties": [
    "U45:LVS_closure"
@@ -180,14 +178,11 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.6691743655527678,
-   1.3581290656711444
+   0.8357722650442859,
+   1.3779457562863495
   ],
   "ties": [
-   "U13:stability",
-   "U38:soft_scale",
-   "U48:self_interaction",
-   "U57:cluster"
+   "U36:matter_asymmetry"
   ],
   "role": "?",
   "what": "chosen/assumed dial p: the band the whole field allows",
@@ -214,7 +209,7 @@
   "target": null,
   "band": [
    1e-09,
-   2.2798703798616934e-05
+   1.881551174817224e-05
   ],
   "ties": [
    "U64:portal_higgs"
@@ -227,12 +222,11 @@
   "kind": "compass",
   "target": null,
   "band": [
-   4.873479241752628e-07,
+   2.2347791027528115e-06,
    1.0
   ],
   "ties": [
-   "U48:self_interaction",
-   "U57:cluster"
+   "U48:self_interaction"
   ],
   "role": "assumption",
   "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",

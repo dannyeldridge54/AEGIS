@@ -191,13 +191,14 @@
   "target": null,
   "band": [
    0.6813764972798475,
-   1.3139501751221996
+   1.3983251751221997
   ],
   "ties": [
-   "U36:matter_asymmetry",
+   "U13:stability",
    "U38:soft_scale",
    "U48:self_interaction",
-   "U56:alpha_MZ"
+   "U56:alpha_MZ",
+   "U57:cluster"
   ],
   "role": "?",
   "what": "chosen/assumed dial p: the band the whole field allows",
@@ -222,7 +223,7 @@
   "target": null,
   "band": [
    1e-09,
-   2.5286800164162097e-05
+   2.1006700877993987e-05
   ],
   "ties": [
    "U64:portal_higgs"
@@ -235,7 +236,7 @@
   "kind": "compass",
   "target": null,
   "band": [
-   2.1471353584056821e-07,
+   9.65776172806693e-07,
    1.0
   ],
   "ties": [

@@ -42,7 +42,8 @@ def lights(cand, f, over=False):
         if over: L, *_ = S.spin(cand, over=f); return S.dedupe(L)
         L, *_ = S.spin(cand, force=f); return S.dedupe(L)
     except Exception as e: return {'CRASH:' + type(e).__name__: 'OUT'}   # C163: a setting outside a wheel's domain is a wall, not a crash of the breath
-def breathe(cand, name, n=17, D=None):
+def breathe(cand, name, n=None, D=None):
+    n = n or int(WH.CFG.get('breath_points', 17))   # C246: probe points per breath (config)
     D = D or DIALS[name]; g, d0, *_ = FD.wire(cand); c = float(D['centre']) if D.get('centre') is not None else float(d0.get(D['key'], WH.CFG['candidates'][cand]['field']['master'].get(D['key'], 1.0))); lo, hi = D['box']
     ov = D.get('over', False); F = (lambda v: {D['key']: v}) if (ov or not D.get('force')) else D['force']; lights_ = lambda x: lights(cand, F(x), ov)
     L0 = lights_(c); s0 = S.score(L0)

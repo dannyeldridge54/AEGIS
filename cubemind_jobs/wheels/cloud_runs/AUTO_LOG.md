@@ -717,3 +717,14 @@ sqlite3.OperationalError: database is locked
 - quiver_onehost: 81/125 gates closed; containers not solid both ways: none
 - quiver_onehost_bu: 77/126 gates closed; containers not solid both ways: ['knob_nuCP']
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T8 mirror    FAIL  differ ['field.py', 'live_board.py']; not in repo [] | quiver_onehost  T8 mirror    FAIL  differ ['field.py', 'live_board.py']; not in repo [] | quiver_onehost_bu T8 mirror    FAIL  differ ['field.py', 'live_board.py']; not in repo []
+
+## SLOW track 2026-12-01 05:27
+- controls: 27/27 PASS
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+
+## AUTO turn 2026-12-01 05:30
+- quiver_mirror: 90/134 gates closed; containers not solid both ways: none
+- quiver_onehost: 81/125 gates closed; containers not solid both ways: none
+- quiver_onehost_bu: 77/126 gates closed; containers not solid both ways: ['knob_nuCP']
+- TEETH: all PASS

@@ -52,12 +52,14 @@
   {
    "lens": "U36:matter_asymmetry",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "p"
+   ],
    "via_knob": [
     "knob_cpAD"
    ],
    "kind": "derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U39:lvs_barrier",
@@ -603,7 +605,7 @@
    "status": "open",
    "window": [
     0.001,
-    0.38411930186224724
+    0.368806767741183
    ],
    "goalpost": "G61"
   },
@@ -658,7 +660,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    1.9058903273015064e-14,
+    3.1439747195142394e-14,
     0.1
    ],
    "goalpost": "G65"

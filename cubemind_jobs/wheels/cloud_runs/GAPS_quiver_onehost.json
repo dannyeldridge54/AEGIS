@@ -33,7 +33,7 @@
   },
   {
    "lens": "U36:asymmetry_tuning",
-   "light": "EDGE",
+   "light": "OUT",
    "contained_by": [],
    "via_knob": [],
    "kind": "derivation - AD phase must land within x2 of delta_needed (C217, G24)",
@@ -51,7 +51,7 @@
   },
   {
    "lens": "U36:matter_asymmetry",
-   "light": "EDGE",
+   "light": "OUT",
    "contained_by": [],
    "via_knob": [
     "knob_cpAD"
@@ -435,7 +435,7 @@
   "knob_tauY": {
    "status": "open",
    "window": [
-    83.5436875342618,
+    84.12634564136245,
     88.32033498130791
    ],
    "goalpost": "G33"
@@ -720,7 +720,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    1.5469046989963696e-14,
+    2.8122379572871132e-14,
     0.1
    ],
    "goalpost": "G65"
