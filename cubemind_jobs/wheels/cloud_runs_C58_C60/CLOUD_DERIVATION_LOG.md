@@ -2602,3 +2602,19 @@ U65 evaluates the Conlon–Quevedo blow-up inflaton at the field's own m32, Vol,
 The C223 lead is confirmed on the board: at g_s ≈ 0.084 the one-host's own volume and gravitino mass give a blow-up inflaton that fits COBE and n_s, with r ~ 1e-12 (barrier-safe). The gate cards are regenerated and all teeth pass on both candidates.
 
 **Next session.** Make 'blowup' a real inflation branch, so that U4, U39 and the T_rh/D1637 decay read it. Then fit-all the one-host at g_s 0.084 to see whether BBN, N_eff and the a2/a3 meeting come back.
+
+## C225 — the one-host at g_s 0.084 with the blow-up tensor ratio: rest comparison (lock PREREG_C225; scan, not a verdict)
+
+Field: g_s 0.084 gives Vol 4.5e6 and m32 3.1e11. Inflation thread r = 7e-13 (from U65) gives H_inf 2.1e8 GeV, and then **T_rh = 137 GeV** by the D1637 decay rule.
+
+Not-IN at rest: 66 → 70 (one-host rest at g_s 0.12 is 66; the fitted count is 7).
+- **Better:** U39 lvs_barrier, U22 hidden_EFT, U41 axion_DM, U65 COBE.
+- **Worse:**
+  - U19 Yp and D/H, U24 N_eff: through the modulus, whose decay moves to T_d ~ TeV with axion dark radiation at z = 1.
+  - U36 tuning, U53 a2_a3_meet, U9w window.
+  - U39 r_prediction and U4 n_s. Ignore these two: U4 still scores the SERAPIS engine.
+
+**Reading.**
+- The blow-up branch removes the barrier wall. It moves the pressure onto reheating, where T_rh drops to 137 GeV, and onto the modulus (BBN, N_eff).
+- Whether a z / knob re-fit restores BBN and N_eff is the real test. It needs the fit-all machinery for a new candidate (lungs and containers files). Too heavy and too risky to set up unattended tonight, so it is left for the next session.
+- G49 status: exit found (COBE IN); viability open (reheating and BBN).
