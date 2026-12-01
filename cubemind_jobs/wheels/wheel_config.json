@@ -1490,7 +1490,8 @@
   "y_nu1",
   "mnu1_pred_eV",
   "AD_delta_needed",
-  "mnu1_AD_max_eV"
+  "mnu1_AD_max_eV",
+  "infl_Nstar_converged"
  ],
  "reported_strings_why": "C160: derived numbers reported in the write-up (equation.py section 10) and the logs; no lens scores them directly by design (requirements, intermediate scales, predictions for future data)",
  "knob_units": [
