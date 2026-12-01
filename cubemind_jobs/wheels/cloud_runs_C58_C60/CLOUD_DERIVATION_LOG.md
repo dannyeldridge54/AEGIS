@@ -2269,3 +2269,18 @@ Script: `c210_hypercharge_cycle.py`. Host a723d5aa1c7b:x2: 4400 Kähler-cone poi
 - **Verdict: AVAILABLE, but not discriminating.** The geometry does not forbid a D7 U(1) on a cycle of the needed size, and nearly any divisor qualifies. So the hypercharge wall (G33) is not a geometric obstruction. It is a stabilisation question: what fixes τ_Y ≈ 84 (c = 1/2)?
 - **What would close G33.** A D-term or loop potential that fixes the chosen divisor at τ_Y = 84 given Vol and τ_s. The D-term from the D7's own flux sets τ_Y relative to the cycles the flux couples to. That is a derivation, not a fit: it needs the D7 flux choice and its FI term.
 - **Board.** U56/U53 stay OUT without the knob. G33 is narrowed: "is there a cycle?" is answered yes; "what holds it at 84?" is open.
+
+## C211 — the AD CP phase (lock PREREG_C211): generic on the one-host, a 1-in-5 draw on the mirror (G24)
+
+`adgen.ad` on each rest field. Both pass validity V1–V4.
+
+| | T_rh | δ_needed | P (random phase suffices) | P if the yield is 5× lower | light |
+|---|---|---|---|---|---|
+| one-host | 6.3e8 GeV | 0.039 | 97.5% | 88% | **IN** |
+| mirror | 1.9e7 GeV | 0.956 | 19% | 0% (needs δ > 1) | **EDGE** |
+
+- **Why the mirror is tight.** The AD yield scales with T_rh, and the mirror reheats 33× colder (its T_rh is set by the inflaton decay, D1637). So it needs |sin δ| ≥ 0.96, a phase within ±17° of 90°. A random phase gets there one time in five.
+- **The ×5 yield uncertainty decides it.** If the yield normalisation sits at its low end, the mirror cannot make the asymmetry at all.
+- **What would sharpen it.** A real AD yield computation for the mirror's flat direction: thermal effects, Q-balls, the exact oscillation onset. The ×5 band would shrink to a factor of order 1.
+- **What closes G24.** A higher T_rh, which ties back to the inflation wall G50. The two mirror walls are linked: a different inflaton would move both.
+- **Summary.** On the one-host the phase is generic, so G24 is closed there. On the mirror G24 stays EDGE and is now linked to G50.
