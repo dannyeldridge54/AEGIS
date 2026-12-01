@@ -3453,3 +3453,7 @@ The dark-ion mean free path is λ = 1/(ρ σ/m), using U57's σ/m.
 ## C328: the dark photon mass from the dark plasma at its binding epoch (Danny 15:09; 2026-12-01): PASS, adopted (25 knobs)
 - m_γD = ω_p of the dark plasma at dark recombination = 1.6e-4 eV. The board is unchanged.
 - The window is wide, so this counts as a postulate retiring the knob. G39 (dark-wall small scales) now rests on no knob.
+
+## C329: every knob on one 0-to-infinity ladder, p = ln x / ln 𝒱 (Danny 15:17; 2026-12-01): MISS
+- 5 of 23 knobs on sixth-power rungs, against 5.1 by chance (p = 0.65).
+- No shared ladder: the remaining knobs are independent numbers.
