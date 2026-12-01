@@ -1,6 +1,6 @@
 # Full gap table — `quiver_onehost`
 
-Counts: {'walls': 33, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 27, 'registry_unread': 0, 'registry_stale': 0}
+Counts: {'walls': 34, 'uncontained': 2, 'containers': {'open': 36, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 27, 'registry_unread': 0, 'registry_stale': 0}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -9,6 +9,7 @@ Counts: {'walls': 33, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 | U36:O3_poles | EDGE | **UNCONTAINED** | tool - O3-plane geometry on the host |
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
+| U39:lvs_barrier | OUT | **UNCONTAINED** | unclassified |
 | U40:nu_inverse | EDGE | knob_MN3, knob_MN2 | derivation - the heavy neutrino partners (G49) |
 | U40:nu_osc_scale | OUT | g_s, knob_MN3 | derivation - the heavy neutrino partners (G49) |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |

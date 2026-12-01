@@ -1,6 +1,6 @@
 # Full gap table — `quiver_mirror`
 
-Counts: {'walls': 28, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 22, 'registry_unread': 0, 'registry_stale': 0}
+Counts: {'walls': 29, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 22, 'registry_unread': 0, 'registry_stale': 0}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -9,6 +9,7 @@ Counts: {'walls': 28, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | U29:breaking_during_inflation | EDGE | **UNCONTAINED** | theory - PS breaking during inflation rests on the assumption dial c_H |
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
+| U39:lvs_barrier | EDGE | W0 | unclassified |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |
 | U42:CKM | EDGE | knob_eps_up, knob_q_up, knob_ckm12, knob_pmns12 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:PMNS | OUT | knob_eps_up, knob_q_up, knob_ckm12, knob_pmns12 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
@@ -30,7 +31,7 @@ Counts: {'walls': 28, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | U60:moduli_axionDR | OUT | knob_zGM | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U60:moduli_split | OUT | knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U61:IGMF | OUT | knob_B | mechanism - magnetogenesis at a flip (G64) |
-| U62:desi_dark_energy | OUT | knob_w0, knob_zGM | dial - evolving dark energy or the axion radiation z (C183/C186) |
+| U62:desi_dark_energy | OUT | knob_w0 | dial - evolving dark energy or the axion radiation z (C183/C186) |
 | U63:scalar_axion | OUT | knob_w0, knob_wa | mechanism - axion dark energy, c ~ 18 gives the CMB twist |
 | U63:scalar_dark_energy | OUT | knob_w0, knob_wa | dial - rolling dark energy as an axion (C194) |
 
@@ -38,7 +39,7 @@ Counts: {'walls': 28, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob | status | window | goalpost |
 |---|---|---|---|
 | knob_tauY | n/a | None | G33 |
-| knob_branch | open | [1e-06, 0.0028725357217338657] | G27 |
+| knob_branch | open | [1e-06, 0.0030272673769060074] | G27 |
 | knob_MN3 | open | [10000000000.0, 1e+17] | G49 |
 | knob_cpAD | open | [0.001, 1.0] | G24 |
 | knob_eps_up | open | [0.003175353570368805, 0.004267766381317639] | G48 |
@@ -66,14 +67,14 @@ Counts: {'walls': 28, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob_NO3 | n/a | None | G60 |
 | knob_EWSB | open | [1e-12, 1.0] | G44 |
 | knob_M1 | empty | None | G24 |
-| knob_hid | open | [0.001, 0.4168807398019107] | G61 |
-| knob_w0 | open | [-0.8579166666666668, -0.7170833333333334] | G62 |
+| knob_hid | open | [0.001, 0.43773462031763477] | G61 |
+| knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
 | knob_dark_sign | open | [1.0, 1.0] | G27 |
-| knob_zGM | open | [4.100957313092029, 6.7843319244410445] | G63 |
+| knob_zGM | open | [3.0393957092466914, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [3.249094955134599e-14, 0.1] | G65 |
+| knob_mgD | open | [6.2668753695744464e-15, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']

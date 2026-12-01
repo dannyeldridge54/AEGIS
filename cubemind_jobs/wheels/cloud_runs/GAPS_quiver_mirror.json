@@ -42,6 +42,16 @@
    "status": "contained"
   },
   {
+   "lens": "U39:lvs_barrier",
+   "light": "EDGE",
+   "contained_by": [
+    "W0"
+   ],
+   "via_knob": [],
+   "kind": "unclassified",
+   "status": "contained"
+  },
+  {
    "lens": "U41:leptogenesis",
    "light": "EDGE",
    "contained_by": [],
@@ -305,13 +315,15 @@
   {
    "lens": "U62:desi_dark_energy",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_w0"
+   ],
    "via_knob": [
     "knob_w0",
     "knob_zGM"
    ],
    "kind": "dial - evolving dark energy or the axion radiation z (C183/C186)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U63:scalar_axion",
@@ -346,7 +358,7 @@
    "status": "open",
    "window": [
     1e-06,
-    0.0028725357217338657
+    0.0030272673769060074
    ],
    "goalpost": "G27"
   },
@@ -564,15 +576,15 @@
    "status": "open",
    "window": [
     0.001,
-    0.4168807398019107
+    0.43773462031763477
    ],
    "goalpost": "G61"
   },
   "knob_w0": {
    "status": "open",
    "window": [
-    -0.8579166666666668,
-    -0.7170833333333334
+    -0.8416666666666668,
+    -0.7333333333333334
    ],
    "goalpost": "G62"
   },
@@ -595,8 +607,8 @@
   "knob_zGM": {
    "status": "open",
    "window": [
-    4.100957313092029,
-    6.7843319244410445
+    3.0393957092466914,
+    10.0
    ],
    "goalpost": "G63"
   },
@@ -619,7 +631,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    3.249094955134599e-14,
+    6.2668753695744464e-15,
     0.1
    ],
    "goalpost": "G65"
@@ -816,7 +828,7 @@
  "registry_unread": [],
  "registry_stale": [],
  "counts": {
-  "walls": 28,
+  "walls": 29,
   "uncontained": 1,
   "containers": {
    "n/a": 2,

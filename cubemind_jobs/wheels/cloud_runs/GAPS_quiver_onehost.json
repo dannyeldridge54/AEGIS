@@ -42,6 +42,14 @@
    "status": "contained"
   },
   {
+   "lens": "U39:lvs_barrier",
+   "light": "OUT",
+   "contained_by": [],
+   "via_knob": [],
+   "kind": "unclassified",
+   "status": "UNCONTAINED"
+  },
+  {
    "lens": "U40:nu_inverse",
    "light": "EDGE",
    "contained_by": [],
@@ -932,8 +940,8 @@
  "registry_unread": [],
  "registry_stale": [],
  "counts": {
-  "walls": 33,
-  "uncontained": 1,
+  "walls": 34,
+  "uncontained": 2,
   "containers": {
    "open": 36,
    "empty": 1
