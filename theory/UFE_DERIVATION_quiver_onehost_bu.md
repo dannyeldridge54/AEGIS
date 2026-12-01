@@ -1,5 +1,5 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_onehost_bu`
-Generated 2026-12-01 04:35 by equation.py from the live wheel. Lights: **{'IN': 84, 'EDGE': 13, 'OUT': 29}**.
+Generated 2026-12-01 04:53 by equation.py from the live wheel. Lights: **{'IN': 85, 'EDGE': 13, 'OUT': 28}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
 One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 20 master choices; everything else flows along strings and is scored by 131 lenses against 105 registry anchors plus 1645 cosmological notes.
@@ -88,14 +88,13 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - U42:PMNS: OUT
 - U41:leptogenesis: EDGE
 - U4:n_s: EDGE
-- U9w:window: OUT
 - U24:Neff: OUT
 - U19:Yp19: OUT
 - U19:DH19: OUT
 
-## 8. Referee gates: 76 closed of 126 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
+## 8. Referee gates: 77 closed of 126 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
 
-## 9. Open gaps: 167 (register 160 + deep 7); full list in gaps_quiver_onehost_bu.json. Locked forward predictions: PREREG C133 (P1-P10).
+## 9. Open gaps: 166 (register 159 + deep 7); full list in gaps_quiver_onehost_bu.json. Locked forward predictions: PREREG C133 (P1-P10).
 
 ## 10. Derived numbers reported (no lens scores them directly)
 - d_a4_aL: 0
@@ -151,4 +150,4 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - knob_zGM: window [0.3, 10.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G63
 - knob_zD: window [0.001, 0.08146304842934869] [open] from lungs C166 (centre-out breath, both ways); goalpost G27
 - knob_B: window [7.115772151511247e-16, 9.934858373986664e-10] [open] from lungs C166 (centre-out breath, both ways); goalpost G64
-- knob_mgD: window [2.7251514895015534e-13, 0.1] [open] from lungs C166 (centre-out breath, both ways); goalpost G65
+- knob_mgD: window [2.7608157976024976e-13, 0.1] [open] from lungs C166 (centre-out breath, both ways); goalpost G65

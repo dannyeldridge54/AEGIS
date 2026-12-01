@@ -81,7 +81,7 @@ Counts: {'walls': 36, 'uncontained': 3, 'containers': {'open': 36, 'empty': 1}, 
 | knob_zGM | open | [4.112158333685106, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [1.3581943080391254e-14, 0.1] | G65 |
+| knob_mgD | open | [1.5029379134203748e-14, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']

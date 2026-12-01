@@ -196,6 +196,7 @@
   "ties": [
    "U12h:higgs_tanb",
    "U38:soft_scale",
+   "U48:self_interaction",
    "U56:alpha_MZ"
   ],
   "role": "?",
@@ -221,7 +222,7 @@
   "target": null,
   "band": [
    1e-09,
-   2.503391157977425e-05
+   2.5286800164162097e-05
   ],
   "ties": [
    "U64:portal_higgs"

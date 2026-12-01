@@ -174,12 +174,14 @@
   "kind": "compass",
   "target": null,
   "band": [
-   8.721415231492372,
-   12.798263539713579
+   6.880501203723415,
+   13.627211299206834
   ],
   "ties": [
    "U40:nu_osc_scale",
-   "U55:knob_up"
+   "U55:knob_down",
+   "U55:knob_up",
+   "U60:moduli_last"
   ],
   "role": "?",
   "what": "chosen/assumed dial W0: the band the whole field allows",
@@ -196,8 +198,8 @@
    "U40:nu_inverse",
    "U40:nu_osc_scale",
    "U48:self_interaction",
-   "U55:knob_down",
-   "U55:knob_up"
+   "U55:knob_up",
+   "U60:moduli_last"
   ],
   "role": "?",
   "what": "chosen/assumed dial g_s: the band the whole field allows",
@@ -211,7 +213,8 @@
    0.7828125
   ],
   "ties": [
-   "U57:cores"
+   "U57:cores",
+   "U60:moduli_last"
   ],
   "role": "?",
   "what": "chosen/assumed dial p: the band the whole field allows",
@@ -221,11 +224,12 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.05834534225752938,
-   0.42296729973832836
+   0.05875361995128458,
+   0.42910187022129004
   ],
   "ties": [
-   "U57:cores"
+   "U57:cores",
+   "U60:moduli_last"
   ],
   "role": "assumption",
   "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",
@@ -251,7 +255,8 @@
    3.977687911589291e-20
   ],
   "ties": [
-   "U48:lace_neutrino"
+   "U48:lace_neutrino",
+   "U60:moduli_last"
   ],
   "role": "master",
   "what": "chosen/assumed dial theta2_D: the band the whole field allows",

@@ -1819,7 +1819,8 @@
     "U65",
     "U7",
     "U8",
-    "U9"
+    "U9",
+    "U9w"
    ],
    "best_score": 424,
    "reservoir": [
@@ -2001,7 +2002,8 @@
     "U65",
     "U7",
     "U8",
-    "U9"
+    "U9",
+    "U9w"
    ],
    "best_score": 424,
    "reservoir": [
@@ -2025,8 +2027,7 @@
     "U48:self_interaction",
     "U4:n_s",
     "U53:a2_a3_meet",
-    "U57:cluster",
-    "U9w:window"
+    "U57:cluster"
    ],
    "wall_high": [
     "U12h:higgs_tanb",
@@ -2037,8 +2038,7 @@
     "U4:n_s",
     "U4:r",
     "U4:running",
-    "U60:moduli_last",
-    "U9w:window"
+    "U60:moduli_last"
    ],
    "reach": {
     "geometry": [
