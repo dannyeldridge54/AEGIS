@@ -40,7 +40,7 @@ reference passes until null: [28, 9, 2, 7, 2, 5, 1, 0, 102, 0] | fitted score 12
 - **S14 rare processes and precision (EDMs, g-2, LFV, n lifetime, n-nbar, proton decay)**: 9 lights; not IN at the fit -; held only by knobs 1 ['U43:neutron_lifetime_beam']; n/a 2
 - **S15 everyday matter (nucleons, atoms, molecules) - not in the plan sheet before the inventory**: 9 lights; not IN at the fit -; held only by knobs 0 ; n/a 4
 
-## Cost: one uncached spin of every unit = 0.08 s; slowest: U1 0.070s, U58 0.001s, U62 0.001s, U59 0.001s, U19 0.001s, U4 0.001s, U63 0.001s, U51 0.001s, U12h 0.000s, U64 0.000s, U47 0.000s, U42 0.000s
+## Cost: one uncached spin of every unit = 0.08 s; slowest: U1 0.073s, U58 0.001s, U62 0.001s, U59 0.001s, U4 0.001s, U19 0.001s, U63 0.001s, U51 0.001s, U12h 0.000s, U47 0.000s, U64 0.000s, U42 0.000s
 dependency edges: 27; documents 63; ring cache {'ring_cache_files': 1277}
 
 ## Units by epoch
@@ -48,7 +48,7 @@ dependency edges: 27; documents 63; ring cache {'ring_cache_files': 1277}
 - epoch 1: U45(IN), U65(OUT), U5(-), U5h(-), U6(IN), U7(-), U8(-), U9(-), U9w(IN)
 - epoch 2: U60(OUT/IN), U64(IN), U10a(-), U10b(-), U10c(-), U10(-), U11(-), U17(-)
 - epoch 3: U12(-), U12h(IN), U13(IN), U13w0(IN), U12t(IN), U13s(-), U14(-), U15(-), U16(IN), U22(OUT/IN)
-- epoch 4: U30(IN), U31(EDGE/IN), U32(IN), U33(OUT/EDGE), U34(EDGE/OUT/IN), U35(EDGE), U36(IN/OUT/EDGE), U37(IN/EDGE), U38(IN), U39(EDGE/IN), U40(EDGE/OUT/IN), U43(EDGE/IN), U44(EDGE/OUT/IN), U46(IN), U47(OUT/IN), U48(OUT/IN), U49(IN), U50(EDGE), U67(IN), U75(IN), U66(IN), U51(IN), U52(IN), U56(OUT/IN), U53(OUT/IN), U42(EDGE/OUT/IN), U41(OUT/EDGE), U29(EDGE), U28(OUT/IN), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
+- epoch 4: U30(IN), U31(EDGE/IN), U32(IN), U33(OUT/EDGE), U34(OUT/EDGE/IN), U35(EDGE), U36(OUT/EDGE/IN), U37(EDGE/IN), U38(IN), U39(EDGE/IN), U40(OUT/EDGE/IN), U43(EDGE/IN), U44(OUT/EDGE/IN), U46(IN), U47(OUT/IN), U48(OUT/IN), U49(IN), U50(EDGE), U67(IN), U75(IN), U66(IN), U51(IN), U52(IN), U56(OUT/IN), U53(OUT/IN), U42(OUT/EDGE/IN), U41(OUT/EDGE), U29(EDGE), U28(OUT/IN), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
 - epoch 5: U54(IN), U55(EDGE)
 - epoch 6: U58(OUT), U59(OUT), U61(OUT/IN), U62(OUT), U70(IN), U73(IN), U74(IN), U63(OUT), U57(OUT/IN)
 - epoch 7: U18(OUT)
