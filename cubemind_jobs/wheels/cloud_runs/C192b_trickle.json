@@ -1,0 +1,222 @@
+{
+ "quiver_mirror": {
+  "1.0": {
+   "r": 1549941.8754562251,
+   "breaks": {
+    "dark_recomb": [
+     0.018164005251695526,
+     0.0011309987788650812
+    ],
+    "dark_QCD": [
+     42.958681874589814,
+     15.652964122700206
+    ],
+    "dark_weak_dec": [
+     7268082.688992191,
+     179371.68281962315
+    ]
+   },
+   "moved": [
+    {
+     "T": 0.0,
+     "unit": "U56 everyday nucleons and their dark twins",
+     "value": "dnpD_MeV",
+     "was": 55582602.29995664,
+     "now": 3460804.1340444675
+    },
+    {
+     "T": 0.0,
+     "unit": "U56 everyday nucleons and their dark twins",
+     "value": "dark_neutron_fraction",
+     "was": 0.9891344727556487,
+     "now": 0.9728134790033223
+    },
+    {
+     "T": 0.0,
+     "unit": "U56 everyday nucleons and their dark twins",
+     "value": "m_pD_MeV",
+     "was": 164336770.52358064,
+     "now": 10232582.74864522
+    },
+    {
+     "T": 0.0,
+     "unit": "U56 everyday nucleons and their dark twins",
+     "value": "dark_neutron_lifetime_s",
+     "was": 2.3043277985044864e-06,
+     "now": 3.7013112176187575e-05
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "sidm_dwarf",
+     "was": 1.3761398338973751e-11,
+     "now": 5.700474594736527e-08
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "sidm_cluster",
+     "was": 1.4966081678056357e-13,
+     "now": 6.199498502044982e-10
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "dark_H_GeV",
+     "was": 177056.35316969684,
+     "now": 11024.579460884006
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "plasma_orders",
+     "was": 15.609019983829917,
+     "now": 18.020518949380573
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "plasma_freq_eV",
+     "was": 5.819742643969952e-17,
+     "now": 9.346591519281993e-16
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "dark_ionized",
+     "was": 0.9899489443264473,
+     "now": 0.9897933631163478
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "sidm_dwarf_ions",
+     "was": 5.770246661483902e-05,
+     "now": 0.22160078000720423
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "sidm_cluster_ions",
+     "was": 5.1025004235951824e-11,
+     "now": 1.9724525954377263e-07
+    }
+   ],
+   "lights": {
+    "U57:cores_ions": [
+     "OUT",
+     "EDGE"
+    ]
+   }
+  },
+  "1.5": {
+   "r": 6009.197064211294,
+   "breaks": {
+    "dark_recomb": [
+     0.018164005251695526,
+     4.307549187411977e-06
+    ],
+    "dark_QCD": [
+     42.958681874589814,
+     2.0782025581352674
+    ],
+    "dark_weak_dec": [
+     7268082.688992191,
+     109.2501214745252
+    ]
+   },
+   "moved": [
+    {
+     "T": 0.0,
+     "unit": "U56 everyday nucleons and their dark twins",
+     "value": "dnpD_MeV",
+     "was": 55582602.29995664,
+     "now": 13402.538827227621
+    },
+    {
+     "T": 0.0,
+     "unit": "U56 everyday nucleons and their dark twins",
+     "value": "dark_neutron_fraction",
+     "was": 0.9891344727556487,
+     "now": 0.8392441080711401
+    },
+    {
+     "T": 0.0,
+     "unit": "U56 everyday nucleons and their dark twins",
+     "value": "m_pD_MeV",
+     "was": 164336770.52358064,
+     "now": 39672.2013813315
+    },
+    {
+     "T": 0.0,
+     "unit": "U56 everyday nucleons and their dark twins",
+     "value": "dark_neutron_lifetime_s",
+     "was": 2.3043277985044864e-06,
+     "now": 0.009600845376508606
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "sidm_dwarf",
+     "was": 1.3761398338973751e-11,
+     "now": 0.9980296101004767
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "sidm_cluster",
+     "was": 1.4966081678056357e-13,
+     "now": 0.010554748386941641
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "dark_H_GeV",
+     "was": 177056.35316969684,
+     "now": 42.74281150237946
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "plasma_orders",
+     "was": 15.609019983829917,
+     "now": 22.838913231382083
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "plasma_freq_eV",
+     "was": 5.819742643969952e-17,
+     "now": 2.3980068166506825e-13
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "dark_ionized",
+     "was": 0.9899489443264473,
+     "now": 0.38987327429920965
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "sidm_dwarf_ions",
+     "was": 5.770246661483902e-05,
+     "now": 487151.9657501174
+    },
+    {
+     "T": 0.0,
+     "unit": "U57 dark atoms vs galaxy cores and clusters",
+     "value": "sidm_cluster_ions",
+     "was": 5.1025004235951824e-11,
+     "now": 0.44478238867811387
+    }
+   ],
+   "lights": {
+    "U57:cores": [
+     "OUT",
+     "IN"
+    ]
+   }
+  }
+ }
+}

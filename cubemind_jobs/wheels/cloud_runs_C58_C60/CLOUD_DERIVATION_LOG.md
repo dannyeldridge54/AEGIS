@@ -1918,3 +1918,26 @@ Closed jointly include: sound (U50), drift (U58), coupled ruler (U59), DESI dark
 - One shared asymmetry (m_pD = 5.4 m_p) is not reached by any ladder value. Only p_D = 2 comes close (2.2 GeV), and that breaks the cluster bound.
 - **Lead (reported, not scored):** at p_D = 3/2, a dark photon between ~2 MeV (above μv at dwarf speeds, screening the ion Coulomb) and ~20 MeV (below 1/a_0,D, keeping atoms) could make both core lights IN. This needs its own lock (its ΔN_eff and BBN costs come with it).
 - Loop tick (21:27): M_W refreshed to the PDG 2026 world average, 80.3625 ± 0.0077 GeV (excludes CDF 2022, includes CMS 2024); was PDG 2024, 80.3692 ± 0.0133.
+
+## C192b — trickle-down of the derived r (Danny 21:28: "sit in there and test it and see how it trickles down"; mirror, against p_D = 3/4)
+Every number that moves when r comes from the ladder, from the Big Bang outward (exploratory read-out of the locked C192 settings):
+
+| layer | p_D = 3/4 (now) | p_D = 1 | p_D = 3/2 |
+|---|---|---|---|
+| dark side's own weak decoupling | 7.3e6 GeV | 1.8e5 GeV | **109 GeV** (just below our electroweak) |
+| dark quarks confine | 43 GeV | 16 GeV | **2.1 GeV** |
+| dark n − p | 5.6e4 GeV | 3.5e3 GeV | 13 GeV |
+| dark neutron fraction at freeze | 0.99 | 0.97 | 0.84 |
+| dark neutron lifetime | 2e-6 s | 4e-5 s | **0.01 s** (all decay to dark protons) |
+| dark proton | 164 TeV | 10 TeV | **40 GeV** |
+| dark atoms try to form (our T) | 18 MeV | 1.1 MeV | **4.3 keV** (after our nuclei) |
+| still ionized | 99% | 99% | **39%** |
+| dark plasma frequency | 6e-17 eV | 9e-16 eV | 2.4e-13 eV |
+| σ/m dwarfs: atoms / with ions | 1e-11 / 6e-5 | 6e-8 / **0.22** | **1.0** / 5e5 |
+| σ/m clusters: atoms / with ions | 1e-13 / 5e-11 | 6e-10 / 2e-7 | 0.011 / 0.44 |
+| light that flips | — | cores_ions → EDGE | cores → IN |
+
+**Nothing on our side moves.** The flow stays on the dark side of the mirror: a derived r changes only the dark ladder and its products. The light count is otherwise identical.
+- At p_D = 3/2 the dark sector becomes a near-copy of ours, shifted down: dark protons of 40 GeV, mostly atoms by today, and collisions of 1 cm²/g in dwarfs — **exactly what cores need**.
+- What spoils it is the leftover 39% ionized fraction, whose long-range Coulomb force over-scatters (5e5 cm²/g).
+- Only one thing has to change: something that screens the dark Coulomb force at dwarf speeds while keeping dark atoms bound, i.e. a ~2–20 MeV dark photon (the C192 lead). That is the next lock.
