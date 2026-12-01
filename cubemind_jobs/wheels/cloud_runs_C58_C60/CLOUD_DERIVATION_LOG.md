@@ -3358,3 +3358,11 @@ Each bond was scanned with everything else held at the record. The window is whe
 ## C315: onion layers as resonances (2026-12-01): MISS
 - **Tests:** even cavity 4/8 (chance 5.0), ratio lens 3/8 (chance 3.0), harmonics 0/8 (chance 0.7); all Holm p = 1.
 - **Reading:** the layers are set by the particle masses. The big gap (×5.3e4) is the desert between the dark/string layers and the Standard Model.
+
+## C316: every knob-held gap measured and broken down (2026-12-01)
+- 15 live knobs hold the 22 gaps:
+  - 10 are sharp targets (the data pin them within ×1.5);
+  - 4 are loose (Li7, zD, hid, mgD);
+  - 1 is a placeholder (W0flux moves no light from 0.05 to 20).
+- The q_up record sits on the upper edge of its window (1.100–1.113); the stored window was stale.
+- One knob, the up-quark trio, holds 7 flavour gaps at once.
