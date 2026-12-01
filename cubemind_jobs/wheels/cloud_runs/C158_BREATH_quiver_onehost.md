@@ -1,8 +1,8 @@
-# Breath of every open dial — `quiver_onehost` (2026-12-01 07:09, 52 dials, 0 reused (nothing upstream moved), 63 s)
+# Breath of every open dial — `quiver_onehost` (2026-12-01 07:24, 52 dials, 0 reused (nothing upstream moved), 63 s)
 
 | dial | role | centre | centre on best? | best islands | walls walking out (down / up) |
 |---|---|---|---|---|---|
-| dark_proton | m_pD / m_p | 4.747e+05 | **no** | 2.9e+03..7.77e+03 | 1.07e+04 cores_ions OUT->EDGE, 7.83e+03 cores_ions EDGE->IN, 2.88e+03 cores_ions IN->EDGE / — |
+| dark_proton | m_pD / m_p | 4.747e+05 | **no** | 2.9e+03..7.77e+03 | 1.07e+04 cores OUT->EDGE, 7.83e+03 cores EDGE->IN, 2.88e+03 cores IN->EDGE / — |
 | proton | m_p / (QCD-derived m_p) | 1 | yes | 1..1.06 | 0.991 mp IN->OUT / 1.06 mp IN->OUT |
 | knob_tauY | knob | 83.07 | yes | 81.1..85 | 80.6 sin2w IN->None, 80.6 alpha_MZ None->EDGE, 75.8 alpha_MZ EDGE->OUT / 85.5 sin2w IN->None, 85.5 alpha_MZ None->EDGE, 90.6 alpha_MZ EDGE->OUT |
 | knob_branch | knob (quiet) | 0.008731 | yes | 1e-06..1 | — / — |
@@ -49,11 +49,11 @@
 | lamHD | master (quiet) | 1e-06 | yes | 1e-09..0.01 | — / — |
 | theta2_D | master | 1e-20 | yes | 1e-25..4e-20 | — / 0 lace_neutrino IN->OUT |
 | W0 | master | 10.03 | yes | 4.41..4.62; 4.92..5.83; 9.9..14.9 | 9.83 n_s IN->EDGE, 8.55 n_s EDGE->OUT, 8.29 hypercharge_D7 OUT->EDGE / 15 blowup_ns EDGE->OUT, 15.3 r_prediction IN->EDGE, 15.3 blowup_ns OUT->EDGE |
-| g_s | master | 0.1201 | yes | 0.119..0.12 | 0.117 r_prediction IN->EDGE, 0.112 Yp19 None->OUT, 0.112 Neff None->OUT / 0.122 stability IN->EDGE, 0.122 soft_scale IN->EDGE, 0.122 n_s IN->OUT |
-| p | master | 0.75 | **no** | 1.13..1.21; 1.58..1.66 | 0.691 stability IN->EDGE, 0.691 soft_scale IN->EDGE, 0.635 higgs_tanb IN->OUT / 0.777 r_prediction IN->EDGE, 1.11 cores_ions OUT->EDGE, 1.13 cores_ions EDGE->IN |
+| g_s | master | 0.1201 | yes | 0.119..0.12 | 0.117 r_prediction IN->EDGE, 0.112 a2_a3_meet IN->EDGE, 0.108 Yp19 None->EDGE / 0.122 stability IN->EDGE, 0.122 soft_scale IN->EDGE, 0.122 n_s IN->OUT |
+| p | master | 0.75 | **no** | 1.13..1.21 | 0.691 stability IN->EDGE, 0.691 soft_scale IN->EDGE, 0.635 higgs_tanb IN->OUT / 0.777 r_prediction IN->EDGE, 1.11 cores OUT->EDGE, 1.13 cores EDGE->IN |
 | thread_amp | master | 0.0001 | **no** | 0.00889..0.0943 | — / 0.00883 scalar_axion OUT->EDGE, 0.0949 EP IN->EDGE, 0.0949 alpha_drift IN->EDGE |
 | kappa_decay | assumption (quiet) | 1 | yes | 0.001..1e+03 | — / — |
-| dark_mismatch | assumption | 1 | **no** | 3.13e-09..2.28e-08; 3.78e-05..0.00027 | 0.000503 cores_ions OUT->EDGE, 0.000272 cores_ions EDGE->IN, 3.7e-05 cores_ions IN->EDGE / — |
+| dark_mismatch | assumption | 1 | **no** | 3.78e-05..0.00027 | 0.000503 cores OUT->EDGE, 0.000272 cores EDGE->IN, 3.7e-05 cores IN->EDGE / — |
 
 Dials whose current value is NOT on the best island (the engine says move them): ['dark_proton', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_hid', 'knob_w0', 'knob_zGM', 'p', 'thread_amp', 'dark_mismatch']
-Dials with more than one best island (a second home): ['W0', 'p', 'dark_mismatch']
+Dials with more than one best island (a second home): ['W0']

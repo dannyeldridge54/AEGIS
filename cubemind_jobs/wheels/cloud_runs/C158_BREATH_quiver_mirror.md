@@ -1,8 +1,8 @@
-# Breath of every open dial — `quiver_mirror` (2026-12-01 07:07, 54 dials, 0 reused (nothing upstream moved), 20 s)
+# Breath of every open dial — `quiver_mirror` (2026-12-01 07:33, 54 dials, 0 reused (nothing upstream moved), 17 s)
 
 | dial | role | centre | centre on best? | best islands | walls walking out (down / up) |
 |---|---|---|---|---|---|
-| dark_proton | m_pD / m_p | 1.805e+05 | **no** | 2.9e+03..7.77e+03 | 1.07e+04 cores_ions OUT->EDGE, 7.83e+03 cores_ions EDGE->IN, 2.88e+03 cores_ions IN->EDGE / — |
+| dark_proton | m_pD / m_p | 1.805e+05 | **no** | 2.9e+03..7.77e+03 | 1.07e+04 cores OUT->EDGE, 7.83e+03 cores EDGE->IN, 2.88e+03 cores IN->EDGE / — |
 | proton | m_p / (QCD-derived m_p) | 1 | yes | 1..1.06 | 0.991 mp IN->OUT / 1.06 mp IN->OUT |
 | knob_tauY | knob (quiet) | 100 | yes | 1..1e+04 | — / — |
 | knob_branch | knob (quiet) | 0.008731 | yes | 1e-06..1 | — / — |
@@ -52,10 +52,10 @@
 | r | master | 4.87e-06 | yes | 1.46e-07..6.61e-06 | 0 moduli_last IN->OUT / 7e-06 lvs_barrier EDGE->OUT, 0.000108 monopoles IN->EDGE, 0.000108 monopole_flux IN->OUT |
 | W0 | master | 10.03 | **no** | 12.1..14.5 | 9.33 nu_osc_scale EDGE->OUT, 9.33 blowup_ns EDGE->OUT, 9.21 blowup_ns OUT->EDGE / 11.6 blowup_ns EDGE->OUT, 11.7 blowup_ns OUT->EDGE, 12 nu_osc_scale EDGE->IN |
 | g_s | master | 0.1201 | **no** | 0.0844..0.0887; 0.0973..0.0973 | 0.0994 r_prediction EDGE->IN, 0.0951 LVS_closure IN->EDGE, 0.0908 nu_osc_scale EDGE->IN / 0.135 nu_osc_scale EDGE->OUT, 0.143 LVS_closure IN->EDGE, 0.177 nu_inverse IN->EDGE |
-| p | master | 0.75 | **no** | 1.53..1.53 | 0.738 r_prediction EDGE->IN, 0.611 stability IN->EDGE, 0.611 soft_scale IN->EDGE / 0.998 cores_ions OUT->EDGE, 1.03 cores_ions EDGE->IN, 1.11 cores_ions IN->EDGE |
+| p | master | 0.75 | **no** | 1.04..1.11 | 0.738 r_prediction EDGE->IN, 0.611 stability IN->EDGE, 0.611 soft_scale IN->EDGE / 0.998 cores OUT->EDGE, 1.03 cores EDGE->IN, 1.11 cores IN->EDGE |
 | thread_amp | master | 0.0001 | **no** | 0.00889..0.0943 | — / 0.00883 scalar_axion OUT->EDGE, 0.0949 EP IN->EDGE, 0.0949 alpha_drift IN->EDGE |
 | kappa_decay | assumption | 1 | yes | 0.00519..1e+03 | 0.00515 moduli_last IN->OUT / — |
-| dark_mismatch | assumption | 1 | **no** | 2.17e-08..1.58e-07; 0.000258..0.00187 | 0.00349 cores_ions OUT->EDGE, 0.00189 cores_ions EDGE->IN, 0.000256 cores_ions IN->EDGE / — |
+| dark_mismatch | assumption | 1 | **no** | 0.000258..0.00187 | 0.00349 cores OUT->EDGE, 0.00189 cores EDGE->IN, 0.000256 cores IN->EDGE / — |
 
 Dials whose current value is NOT on the best island (the engine says move them): ['dark_proton', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_hid', 'knob_w0', 'knob_zGM', 'W0', 'g_s', 'p', 'thread_amp', 'dark_mismatch']
-Dials with more than one best island (a second home): ['g_s', 'dark_mismatch']
+Dials with more than one best island (a second home): ['g_s']

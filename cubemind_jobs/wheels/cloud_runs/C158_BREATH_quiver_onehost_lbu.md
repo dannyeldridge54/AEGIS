@@ -1,19 +1,13 @@
-# Breath of every open dial — `quiver_onehost_lbu` (2026-12-01 07:18, 52 dials, 0 reused (nothing upstream moved), 95 s)
+# Breath of every open dial — `quiver_onehost_lbu` (2026-12-01 07:46, 52 dials, 43 reused (nothing upstream moved), 55 s)
 
 | dial | role | centre | centre on best? | best islands | walls walking out (down / up) |
 |---|---|---|---|---|---|
-| dark_proton | m_pD / m_p | 4.747e+05 | **no** | 2.9e+03..7.77e+03 | 1.07e+04 cores_ions OUT->EDGE, 7.83e+03 cores_ions EDGE->IN, 2.88e+03 cores_ions IN->EDGE / — |
-| proton | m_p / (QCD-derived m_p) | 1 | yes | 1..1.06 | 0.991 mp IN->OUT / 1.06 mp IN->OUT |
-| knob_tauY | knob | 83.07 | yes | 81.1..85 | 80.6 sin2w IN->None, 80.6 alpha_MZ None->EDGE, 75.8 alpha_MZ EDGE->OUT / 85.5 sin2w IN->None, 85.5 alpha_MZ None->EDGE, 90.6 alpha_MZ EDGE->OUT |
+| dark_proton | m_pD / m_p | 4.747e+05 | **no** | 2.9e+03..7.77e+03 | 1.07e+04 cores OUT->EDGE, 7.83e+03 cores EDGE->IN, 2.88e+03 cores IN->EDGE / — |
 | knob_branch | knob (quiet) | 0.008731 | yes | 1e-06..1 | — / — |
-| knob_MN3 | knob | 8.544e+12 | yes | 8.17e+12..8.87e+12 | 8.13e+12 nu_inverse IN->EDGE, 8.13e+12 nu_osc_scale IN->EDGE, 7.53e+12 nu_osc_scale EDGE->OUT / 8.96e+12 nu_osc_scale IN->EDGE, 1.02e+13 nu_osc_scale EDGE->OUT, 1.1e+13 nu_inverse IN->EDGE |
 | knob_cpAD | knob (quiet) | 1 | yes | 0.001..1 | — / — |
 | knob_eps_up | knob (quiet) | 0.003681 | yes | 0.0001..1 | — / — |
 | knob_eps_down | knob (quiet) | 0.01877 | yes | 0.0001..1 | — / — |
 | knob_eps_lepton | knob (quiet) | 0.05887 | yes | 0.0001..1 | — / — |
-| knob_q_up | knob (quiet) | 1.104 | yes | 0.1..3 | — / — |
-| knob_q_down | knob (quiet) | 0.6497 | yes | 0.1..3 | — / — |
-| knob_q_lepton | knob (quiet) | 0.7634 | yes | 0.1..3 | — / — |
 | knob_MN2 | knob (quiet) | 1e+13 | yes | 1e+11..1e+15 | — / — |
 | knob_btau | knob (quiet) | 1.732 | yes | 0.3..10 | — / — |
 | knob_ckm12 | knob (quiet) | 0.1095 | yes | 0.02..0.6 | — / — |
@@ -37,7 +31,7 @@
 | knob_w0 | knob | -0.95 | **no** | -1.1..-1.07 | -0.986 sound OUT->EDGE, -0.996 scalar_axion IN->EDGE, -1.03 sound EDGE->IN / -0.61 growth IN->EDGE, -0.579 growth EDGE->OUT |
 | knob_wa | knob (quiet) | -1 | yes | -3..1 | — / — |
 | knob_dark_sign | knob | 0 | yes | 0..1 | -0.00781 dark_condensation IN->OUT, -0.00781 lensing_S8_Planck IN->OUT, -0.00781 self_interaction IN->OUT / — |
-| knob_zGM | knob | 1.732 | **no** | 6.03..10 | — / 3.02 moduli_axionDR OUT->EDGE, 3.14 extra_radiation OUT->EDGE, 4.08 moduli_axionDR EDGE->IN |
+| knob_zGM | knob | 1.732 | **no** | 4.46..10 | — / 3.02 moduli_axionDR OUT->EDGE, 3.14 extra_radiation OUT->EDGE, 4.08 moduli_axionDR EDGE->IN |
 | knob_zD | knob | 0.03162 | yes | 0.001..0.0807 | — / 0.0813 moduli_split IN->EDGE, 0.142 moduli_split EDGE->OUT |
 | knob_B | knob | 1e-14 | yes | 7.1e-16..9.96e-10 | 0 IGMF IN->EDGE, 0 IGMF EDGE->OUT / 0 IGMF IN->OUT |
 | knob_mgD | knob | 3.162e-11 | yes | 2.57e-17..0.1 | 0 plasma IN->OUT / — |
@@ -48,12 +42,18 @@
 | eps_D | master (quiet) | 1e-12 | yes | 1e-15..1e-09 | — / — |
 | lamHD | master (quiet) | 1e-06 | yes | 1e-09..0.01 | — / — |
 | theta2_D | master | 1e-20 | yes | 1e-25..4e-20 | — / 0 lace_neutrino IN->OUT |
-| W0 | master | 10.03 | **no** | 4.41..4.62; 4.92..5.83 | 8.29 hypercharge_D7 OUT->EDGE, 5.88 hypercharge_D7 EDGE->IN, 4.88 blowup_ns EDGE->OUT / 15 blowup_ns EDGE->OUT, 15.3 r_prediction IN->EDGE, 15.3 blowup_ns OUT->EDGE |
-| g_s | master | 0.1201 | **no** | 0.124..0.124 | 0.117 lvs_barrier EDGE->OUT, 0.117 r_prediction IN->EDGE, 0.112 a2_a3_meet IN->EDGE / 0.122 stability IN->EDGE, 0.122 soft_scale IN->EDGE, 0.122 hypercharge_D7 OUT->EDGE |
-| p | master | 0.75 | **no** | 1.58..1.66 | 0.691 stability IN->EDGE, 0.691 soft_scale IN->EDGE, 0.635 higgs_tanb IN->OUT / 0.777 r_prediction IN->EDGE, 1.11 cores_ions OUT->EDGE, 1.13 cores_ions EDGE->IN |
 | thread_amp | master | 0.0001 | **no** | 0.00889..0.0943 | — / 0.00883 scalar_axion OUT->EDGE, 0.0949 EP IN->EDGE, 0.0949 alpha_drift IN->EDGE |
 | kappa_decay | assumption | 1 | yes | 0.00809..1e+03 | 0.00804 moduli_last IN->OUT / — |
-| dark_mismatch | assumption | 1 | **no** | 3.13e-09..2.28e-08; 3.78e-05..0.00027 | 0.000503 cores_ions OUT->EDGE, 0.000272 cores_ions EDGE->IN, 3.7e-05 cores_ions IN->EDGE / — |
+| dark_mismatch | assumption | 1 | **no** | 3.78e-05..0.00027 | 0.000503 cores OUT->EDGE, 0.000272 cores EDGE->IN, 3.7e-05 cores IN->EDGE / — |
+| proton | m_p / (QCD-derived m_p) | 1 | yes | 1..1.06 | 0.991 mp IN->OUT / 1.06 mp IN->OUT |
+| knob_tauY | knob | 82.71 | yes | 80.7..84.7 | 80.3 sin2w IN->None, 80.3 alpha_MZ None->EDGE, 75.6 sin2w None->EDGE / 85.2 sin2w IN->None, 85.2 alpha_MZ None->EDGE, 90.4 alpha_MZ EDGE->OUT |
+| knob_MN3 | knob | 9.092e+12 | yes | 8.77e+12..9.51e+12 | 8.72e+12 nu_osc_scale IN->EDGE, 8.61e+12 nu_inverse IN->EDGE, 8.02e+12 nu_osc_scale EDGE->OUT / 9.58e+12 nu_osc_scale IN->EDGE, 1.08e+13 nu_osc_scale EDGE->OUT, 1.18e+13 nu_inverse IN->EDGE |
+| knob_q_up | knob (quiet) | 1.113 | yes | 0.1..3 | — / — |
+| knob_q_down | knob (quiet) | 0.655 | yes | 0.1..3 | — / — |
+| knob_q_lepton | knob (quiet) | 0.7695 | yes | 0.1..3 | — / — |
+| W0 | master | 10 | **no** | 6.61..8.76 | 9.94 blowup_ns OUT->EDGE, 8.96 hypercharge_D7 OUT->EDGE, 8.96 blowup_ns EDGE->OUT / 15 blowup_ns OUT->EDGE, 20.2 blowup_ns EDGE->OUT, 20.5 blowup_ns OUT->EDGE |
+| g_s | master | 0.121 | **no** | 0.125..0.125 | 0.12 blowup_ns OUT->EDGE, 0.117 lvs_barrier EDGE->OUT, 0.117 blowup_ns EDGE->OUT / 0.123 stability IN->EDGE, 0.123 soft_scale IN->EDGE, 0.123 hypercharge_D7 OUT->EDGE |
+| p | master | 0.735 | **no** | 1.16..1.24 | 0.705 stability IN->EDGE, 0.705 soft_scale IN->EDGE, 0.646 higgs_tanb IN->OUT / 0.787 r_prediction IN->EDGE, 0.975 asymmetry_tuning None->IN, 0.975 leptogenesis EDGE->None |
 
-Dials whose current value is NOT on the best island (the engine says move them): ['dark_proton', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_hid', 'knob_w0', 'knob_zGM', 'W0', 'g_s', 'p', 'thread_amp', 'dark_mismatch']
-Dials with more than one best island (a second home): ['W0', 'dark_mismatch']
+Dials whose current value is NOT on the best island (the engine says move them): ['dark_proton', 'knob_OmegaL', 'knob_S8', 'knob_beta', 'knob_hid', 'knob_w0', 'knob_zGM', 'thread_amp', 'dark_mismatch', 'W0', 'g_s', 'p']
+Dials with more than one best island (a second home): []

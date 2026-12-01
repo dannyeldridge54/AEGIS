@@ -1,80 +1,56 @@
 {
  "dark_proton": {
   "centre": 127.1569367359808,
-  "centre_score": 448,
+  "centre_score": 432,
   "centre_counts": {
    "IN": 81,
    "EDGE": 16,
-   "OUT": 24
+   "OUT": 23
   },
   "inside_out_up": [
    {
     "at": 1950.019986,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "OUT",
     "to": "EDGE"
    },
    {
     "at": 2845.12638,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "EDGE",
     "to": "IN"
    },
    {
     "at": 7826.267493,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "IN",
     "to": "EDGE"
    },
    {
     "at": 10530.78964,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "EDGE",
     "to": "OUT"
    }
   ],
   "inside_out_down": [
    {
-    "at": 42.751003,
-    "lens": "U57:cores",
-    "frm": "OUT",
+    "at": 31.913585,
+    "lens": "U57:cluster",
+    "frm": "IN",
     "to": "EDGE"
    },
    {
-    "at": 20.397189,
-    "lens": "U57:cores",
+    "at": 20.123844,
+    "lens": "U57:cluster",
     "frm": "EDGE",
-    "to": "IN"
+    "to": "OUT"
    },
    {
     "at": 3.002888,
     "lens": "U48:self_interaction",
     "frm": "IN",
     "to": "EDGE"
-   },
-   {
-    "at": 2.732269,
-    "lens": "U57:cores",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 2.387425,
-    "lens": "U57:cluster",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.4689,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 1.249337,
-    "lens": "U57:cluster",
-    "frm": "EDGE",
-    "to": "OUT"
    },
    {
     "at": 1.232595,
@@ -104,25 +80,25 @@
   "outside_in_from_top": [
    {
     "at": 10530.78964,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "OUT",
     "to": "EDGE"
    },
    {
     "at": 7826.267493,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "EDGE",
     "to": "IN"
    },
    {
     "at": 2845.12638,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "IN",
     "to": "EDGE"
    },
    {
     "at": 1950.019986,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "EDGE",
     "to": "OUT"
    }
@@ -153,69 +129,41 @@
     "to": "EDGE"
    },
    {
-    "at": 1.249337,
-    "lens": "U57:cluster",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.4689,
-    "lens": "U57:cores",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 2.387425,
-    "lens": "U57:cluster",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 2.732269,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
     "at": 3.002888,
     "lens": "U48:self_interaction",
     "frm": "EDGE",
     "to": "IN"
    },
    {
-    "at": 20.397189,
-    "lens": "U57:cores",
-    "frm": "IN",
+    "at": 20.123844,
+    "lens": "U57:cluster",
+    "frm": "OUT",
     "to": "EDGE"
    },
    {
-    "at": 42.751003,
-    "lens": "U57:cores",
+    "at": 31.913585,
+    "lens": "U57:cluster",
     "frm": "EDGE",
-    "to": "OUT"
+    "to": "IN"
    }
   ],
-  "best_score": 432,
+  "best_score": 416,
   "islands": [
-   [
-    3.023213025020716,
-    20.26005523298627
-   ],
    [
     2864.38407149338,
     7773.650302387758
    ]
   ],
   "centre_on_best": false,
-  "n_points": 105
+  "n_points": 89
  },
  "proton": {
   "centre": 1.0,
-  "centre_score": 448,
+  "centre_score": 432,
   "centre_counts": {
    "IN": 81,
    "EDGE": 16,
-   "OUT": 24
+   "OUT": 23
   },
   "inside_out_up": [
    {
@@ -249,7 +197,7 @@
     "to": "IN"
    }
   ],
-  "best_score": 448,
+  "best_score": 432,
   "islands": [
    [
     1.0,
@@ -261,11 +209,11 @@
  },
  "knob_tauY": {
   "centre": 93.76919517528468,
-  "centre_score": 416,
+  "centre_score": 400,
   "centre_counts": {
    "IN": 83,
    "EDGE": 16,
-   "OUT": 22
+   "OUT": 21
   },
   "inside_out_up": [
    {
@@ -539,7 +487,7 @@
     "to": null
    }
   ],
-  "best_score": 416,
+  "best_score": 400,
   "islands": [
    [
     92.28280942735178,
@@ -551,7 +499,7 @@
  },
  "knob_branch": {
   "centre": 0.00893673056941085,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -560,7 +508,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -569,11 +517,11 @@
  },
  "knob_MN3": {
   "centre": 270121397025.20743,
-  "centre_score": 428,
+  "centre_score": 412,
   "centre_counts": {
    "IN": 83,
    "EDGE": 15,
-   "OUT": 23
+   "OUT": 22
   },
   "inside_out_up": [
    {
@@ -655,7 +603,7 @@
     "to": "IN"
    }
   ],
-  "best_score": 428,
+  "best_score": 412,
   "islands": [
    [
     261021699949.45645,
@@ -667,7 +615,7 @@
  },
  "knob_cpAD": {
   "centre": 1.0,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -676,7 +624,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -685,7 +633,7 @@
  },
  "knob_eps_up": {
   "centre": 0.0036814891416752844,
-  "centre_score": 492,
+  "centre_score": 476,
   "quiet": true,
   "islands": [
    [
@@ -694,7 +642,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 492,
+  "best_score": 476,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -703,7 +651,7 @@
  },
  "knob_eps_down": {
   "centre": 0.01877300613496933,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -712,7 +660,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -721,7 +669,7 @@
  },
  "knob_eps_lepton": {
   "centre": 0.058870373724566806,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -730,7 +678,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -739,7 +687,7 @@
  },
  "knob_q_up": {
   "centre": 0.7723615252802989,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -748,7 +696,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -757,7 +705,7 @@
  },
  "knob_q_down": {
   "centre": 0.4546910853834551,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -766,7 +714,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -775,7 +723,7 @@
  },
  "knob_q_lepton": {
   "centre": 0.534218498569295,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -784,7 +732,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -793,7 +741,7 @@
  },
  "knob_MN2": {
   "centre": 10000000000000.0,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -802,7 +750,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -811,7 +759,7 @@
  },
  "knob_btau": {
   "centre": 1.7320508075688772,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -820,7 +768,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -829,7 +777,7 @@
  },
  "knob_ckm12": {
   "centre": 0.10954451150103323,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -838,7 +786,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -847,7 +795,7 @@
  },
  "knob_ckm23": {
   "centre": 0.03,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -856,7 +804,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -865,7 +813,7 @@
  },
  "knob_ckm13": {
   "centre": 0.00223606797749979,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -874,7 +822,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -883,7 +831,7 @@
  },
  "knob_ckmd": {
   "centre": 0.5567764362830022,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -892,7 +840,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -901,7 +849,7 @@
  },
  "knob_pmns12": {
   "centre": 0.47500000000000003,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -910,7 +858,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -919,7 +867,7 @@
  },
  "knob_pmns13": {
   "centre": 0.01414213562373095,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -928,7 +876,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -937,7 +885,7 @@
  },
  "knob_pmns23": {
   "centre": 0.5,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -946,7 +894,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -955,7 +903,7 @@
  },
  "knob_nuCP": {
   "centre": 18.947295321496416,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -964,7 +912,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -973,11 +921,11 @@
  },
  "knob_n_dark": {
   "centre": 0.0031622776601683794,
-  "centre_score": 444,
+  "centre_score": 428,
   "centre_counts": {
    "IN": 82,
    "EDGE": 15,
-   "OUT": 24
+   "OUT": 23
   },
   "inside_out_up": [
    {
@@ -1023,7 +971,7 @@
     "to": "IN"
    }
   ],
-  "best_score": 444,
+  "best_score": 428,
   "islands": [
    [
     0.0019456400615886354,
@@ -1035,11 +983,11 @@
  },
  "knob_Li7": {
   "centre": 5.5,
-  "centre_score": 432,
+  "centre_score": 416,
   "centre_counts": {
    "IN": 82,
    "EDGE": 16,
-   "OUT": 23
+   "OUT": 22
   },
   "inside_out_up": [
    {
@@ -1097,7 +1045,7 @@
     "to": "IN"
    }
   ],
-  "best_score": 432,
+  "best_score": 416,
   "islands": [
    [
     2.40625,
@@ -1109,11 +1057,11 @@
  },
  "knob_OmegaL": {
   "centre": 0.7,
-  "centre_score": 448,
+  "centre_score": 432,
   "centre_counts": {
    "IN": 81,
    "EDGE": 16,
-   "OUT": 24
+   "OUT": 23
   },
   "inside_out_up": [
    {
@@ -1171,7 +1119,7 @@
     "to": "EDGE"
    }
   ],
-  "best_score": 444,
+  "best_score": 428,
   "islands": [
    [
     0.671875,
@@ -1183,11 +1131,11 @@
  },
  "knob_S8": {
   "centre": 0.017320508075688773,
-  "centre_score": 436,
+  "centre_score": 420,
   "centre_counts": {
    "IN": 81,
    "EDGE": 17,
-   "OUT": 23
+   "OUT": 22
   },
   "inside_out_up": [
    {
@@ -1269,7 +1217,7 @@
     "to": "EDGE"
    }
   ],
-  "best_score": 432,
+  "best_score": 416,
   "islands": [
    [
     0.022883044946284375,
@@ -1281,11 +1229,11 @@
  },
  "knob_beta": {
   "centre": 0.1,
-  "centre_score": 460,
+  "centre_score": 444,
   "centre_counts": {
    "IN": 81,
    "EDGE": 15,
-   "OUT": 25
+   "OUT": 24
   },
   "inside_out_up": [
    {
@@ -1341,7 +1289,7 @@
    }
   ],
   "outside_in_from_bottom": [],
-  "best_score": 444,
+  "best_score": 428,
   "islands": [
    [
     0.16548170999431816,
@@ -1353,7 +1301,7 @@
  },
  "knob_W0flux": {
   "centre": 0.75,
-  "centre_score": 444,
+  "centre_score": 428,
   "quiet": true,
   "islands": [
    [
@@ -1362,7 +1310,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 444,
+  "best_score": 428,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -1371,12 +1319,48 @@
  },
  "knob_NO3": {
   "centre": 5.656854249492381,
-  "centre_score": 444,
+  "centre_score": 428,
   "quiet": true,
   "islands": [
    [
     0.5,
     64.0
+   ]
+  ],
+  "centre_on_best": true,
+  "best_score": 428,
+  "inside_out_up": [],
+  "inside_out_down": [],
+  "outside_in_from_top": [],
+  "outside_in_from_bottom": [],
+  "n_points": 5
+ },
+ "knob_EWSB": {
+  "centre": 1e-06,
+  "centre_score": 432,
+  "quiet": true,
+  "islands": [
+   [
+    1e-12,
+    1.0
+   ]
+  ],
+  "centre_on_best": true,
+  "best_score": 432,
+  "inside_out_up": [],
+  "inside_out_down": [],
+  "outside_in_from_top": [],
+  "outside_in_from_bottom": [],
+  "n_points": 5
+ },
+ "knob_M1": {
+  "centre": 31622776601.683792,
+  "centre_score": 444,
+  "quiet": true,
+  "islands": [
+   [
+    10000000.0,
+    100000000000000.0
    ]
   ],
   "centre_on_best": true,
@@ -1387,49 +1371,13 @@
   "outside_in_from_bottom": [],
   "n_points": 5
  },
- "knob_EWSB": {
-  "centre": 1e-06,
-  "centre_score": 448,
-  "quiet": true,
-  "islands": [
-   [
-    1e-12,
-    1.0
-   ]
-  ],
-  "centre_on_best": true,
-  "best_score": 448,
-  "inside_out_up": [],
-  "inside_out_down": [],
-  "outside_in_from_top": [],
-  "outside_in_from_bottom": [],
-  "n_points": 5
- },
- "knob_M1": {
-  "centre": 31622776601.683792,
-  "centre_score": 460,
-  "quiet": true,
-  "islands": [
-   [
-    10000000.0,
-    100000000000000.0
-   ]
-  ],
-  "centre_on_best": true,
-  "best_score": 460,
-  "inside_out_up": [],
-  "inside_out_down": [],
-  "outside_in_from_top": [],
-  "outside_in_from_bottom": [],
-  "n_points": 5
- },
  "knob_hid": {
   "centre": 1.0,
-  "centre_score": 448,
+  "centre_score": 432,
   "centre_counts": {
    "IN": 81,
    "EDGE": 16,
-   "OUT": 24
+   "OUT": 23
   },
   "inside_out_up": [
    {
@@ -1463,7 +1411,7 @@
     "to": "EDGE"
    }
   ],
-  "best_score": 444,
+  "best_score": 428,
   "islands": [
    [
     0.001,
@@ -1475,11 +1423,11 @@
  },
  "knob_w0": {
   "centre": -0.9500000000000001,
-  "centre_score": 444,
+  "centre_score": 428,
   "centre_counts": {
    "IN": 82,
    "EDGE": 15,
-   "OUT": 24
+   "OUT": 23
   },
   "inside_out_up": [
    {
@@ -1681,7 +1629,7 @@
     "to": "OUT"
    }
   ],
-  "best_score": 400,
+  "best_score": 384,
   "islands": [
    [
     -1.1023437500000002,
@@ -1693,7 +1641,7 @@
  },
  "knob_wa": {
   "centre": -1.0,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -1702,7 +1650,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -1711,11 +1659,11 @@
  },
  "knob_dark_sign": {
   "centre": 0.0,
-  "centre_score": 448,
+  "centre_score": 432,
   "centre_counts": {
    "IN": 81,
    "EDGE": 16,
-   "OUT": 24
+   "OUT": 23
   },
   "inside_out_up": [],
   "inside_out_down": [
@@ -1795,7 +1743,7 @@
     "to": "IN"
    }
   ],
-  "best_score": 448,
+  "best_score": 432,
   "islands": [
    [
     0.0,
@@ -1807,13 +1755,31 @@
  },
  "knob_zGM": {
   "centre": 1.7320508075688772,
-  "centre_score": 448,
+  "centre_score": 416,
   "centre_counts": {
-   "IN": 81,
+   "IN": 82,
    "EDGE": 16,
-   "OUT": 24
+   "OUT": 22
   },
   "inside_out_up": [
+   {
+    "at": 2.703304,
+    "lens": "U19:Yp19",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 2.975336,
+    "lens": "U24:Neff",
+    "frm": "OUT",
+    "to": null
+   },
+   {
+    "at": 2.975336,
+    "lens": "U48:extra_radiation",
+    "frm": null,
+    "to": "OUT"
+   },
    {
     "at": 3.016371,
     "lens": "U60:moduli_axionDR",
@@ -1821,14 +1787,93 @@
     "to": "EDGE"
    },
    {
+    "at": 3.142903,
+    "lens": "U24:Neff",
+    "frm": null,
+    "to": "EDGE"
+   },
+   {
+    "at": 3.142903,
+    "lens": "U48:extra_radiation",
+    "frm": "OUT",
+    "to": null
+   },
+   {
+    "at": 3.91301,
+    "lens": "U19:Yp19",
+    "frm": "EDGE",
+    "to": null
+   },
+   {
+    "at": 3.91301,
+    "lens": "U4:Yp",
+    "frm": null,
+    "to": "IN"
+   },
+   {
+    "at": 4.021689,
+    "lens": "U24:Neff",
+    "frm": "EDGE",
+    "to": null
+   },
+   {
+    "at": 4.021689,
+    "lens": "U48:extra_radiation",
+    "frm": null,
+    "to": "EDGE"
+   },
+   {
     "at": 4.077155,
     "lens": "U60:moduli_axionDR",
     "frm": "EDGE",
     "to": "IN"
+   },
+   {
+    "at": 4.306775,
+    "lens": "U48:extra_radiation",
+    "frm": "EDGE",
+    "to": null
+   },
+   {
+    "at": 4.306775,
+    "lens": "U4:dNeff",
+    "frm": null,
+    "to": "IN"
    }
   ],
-  "inside_out_down": [],
+  "inside_out_down": [
+   {
+    "at": 1.308011,
+    "lens": "U19:DH19",
+    "frm": null,
+    "to": "EDGE"
+   },
+   {
+    "at": 1.308011,
+    "lens": "U4:DH",
+    "frm": "IN",
+    "to": null
+   },
+   {
+    "at": 1.079764,
+    "lens": "U19:DH19",
+    "frm": "EDGE",
+    "to": "OUT"
+   }
+  ],
   "outside_in_from_top": [
+   {
+    "at": 4.306775,
+    "lens": "U48:extra_radiation",
+    "frm": null,
+    "to": "EDGE"
+   },
+   {
+    "at": 4.306775,
+    "lens": "U4:dNeff",
+    "frm": "IN",
+    "to": null
+   },
    {
     "at": 4.077155,
     "lens": "U60:moduli_axionDR",
@@ -1836,30 +1881,103 @@
     "to": "EDGE"
    },
    {
+    "at": 4.021689,
+    "lens": "U24:Neff",
+    "frm": null,
+    "to": "EDGE"
+   },
+   {
+    "at": 4.021689,
+    "lens": "U48:extra_radiation",
+    "frm": "EDGE",
+    "to": null
+   },
+   {
+    "at": 3.91301,
+    "lens": "U19:Yp19",
+    "frm": null,
+    "to": "EDGE"
+   },
+   {
+    "at": 3.91301,
+    "lens": "U4:Yp",
+    "frm": "IN",
+    "to": null
+   },
+   {
+    "at": 3.142903,
+    "lens": "U24:Neff",
+    "frm": "EDGE",
+    "to": null
+   },
+   {
+    "at": 3.142903,
+    "lens": "U48:extra_radiation",
+    "frm": null,
+    "to": "OUT"
+   },
+   {
     "at": 3.016371,
     "lens": "U60:moduli_axionDR",
     "frm": "EDGE",
     "to": "OUT"
+   },
+   {
+    "at": 2.975336,
+    "lens": "U24:Neff",
+    "frm": null,
+    "to": "OUT"
+   },
+   {
+    "at": 2.975336,
+    "lens": "U48:extra_radiation",
+    "frm": "OUT",
+    "to": null
+   },
+   {
+    "at": 2.703304,
+    "lens": "U19:Yp19",
+    "frm": "EDGE",
+    "to": "OUT"
    }
   ],
-  "outside_in_from_bottom": [],
-  "best_score": 432,
+  "outside_in_from_bottom": [
+   {
+    "at": 1.079764,
+    "lens": "U19:DH19",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 1.308011,
+    "lens": "U19:DH19",
+    "frm": "EDGE",
+    "to": null
+   },
+   {
+    "at": 1.308011,
+    "lens": "U4:DH",
+    "frm": null,
+    "to": "IN"
+   }
+  ],
+  "best_score": 368,
   "islands": [
    [
-    4.105173989897367,
+    4.3363721743569785,
     10.0
    ]
   ],
   "centre_on_best": false,
-  "n_points": 28
+  "n_points": 49
  },
  "knob_zD": {
   "centre": 0.03162277660168379,
-  "centre_score": 432,
+  "centre_score": 416,
   "centre_counts": {
    "IN": 82,
    "EDGE": 16,
-   "OUT": 23
+   "OUT": 22
   },
   "inside_out_up": [
    {
@@ -1891,7 +2009,7 @@
    }
   ],
   "outside_in_from_bottom": [],
-  "best_score": 432,
+  "best_score": 416,
   "islands": [
    [
     0.001,
@@ -1903,11 +2021,11 @@
  },
  "knob_B": {
   "centre": 1e-14,
-  "centre_score": 432,
+  "centre_score": 416,
   "centre_counts": {
    "IN": 82,
    "EDGE": 16,
-   "OUT": 23
+   "OUT": 22
   },
   "inside_out_up": [
    {
@@ -1953,7 +2071,7 @@
     "to": "IN"
    }
   ],
-  "best_score": 432,
+  "best_score": 416,
   "islands": [
    [
     7.104974114426787e-16,
@@ -1965,11 +2083,11 @@
  },
  "knob_mgD": {
   "centre": 3.1622776601683794e-11,
-  "centre_score": 432,
+  "centre_score": 416,
   "centre_counts": {
    "IN": 82,
    "EDGE": 16,
-   "OUT": 23
+   "OUT": 22
   },
   "inside_out_up": [],
   "inside_out_down": [
@@ -1989,7 +2107,7 @@
     "to": "IN"
    }
   ],
-  "best_score": 432,
+  "best_score": 416,
   "islands": [
    [
     9.474635256553755e-14,
@@ -2001,7 +2119,7 @@
  },
  "mu_ratio": {
   "centre": 1.0898,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -2010,7 +2128,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -2019,7 +2137,7 @@
  },
  "tanb_in": {
   "centre": 1.0,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -2028,7 +2146,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -2037,7 +2155,7 @@
  },
  "dD_nu": {
   "centre": 1.0,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -2046,7 +2164,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -2055,17 +2173,17 @@
  },
  "xi_D": {
   "centre": 0.2,
-  "centre_score": 448,
+  "centre_score": 432,
   "centre_counts": {
    "IN": 81,
    "EDGE": 16,
-   "OUT": 24
+   "OUT": 23
   },
   "inside_out_up": [],
   "inside_out_down": [
    {
     "at": 0.002188,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "OUT",
     "to": "EDGE"
    },
@@ -2077,7 +2195,7 @@
    },
    {
     "at": 0.001267,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "EDGE",
     "to": "IN"
    }
@@ -2086,7 +2204,7 @@
   "outside_in_from_bottom": [
    {
     "at": 0.001267,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "IN",
     "to": "EDGE"
    },
@@ -2098,12 +2216,12 @@
    },
    {
     "at": 0.002188,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "EDGE",
     "to": "OUT"
    }
   ],
-  "best_score": 416,
+  "best_score": 400,
   "islands": [
    [
     0.001,
@@ -2115,7 +2233,7 @@
  },
  "eps_D": {
   "centre": 1e-12,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -2124,7 +2242,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -2133,7 +2251,7 @@
  },
  "lamHD": {
   "centre": 1e-06,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -2142,7 +2260,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -2151,11 +2269,11 @@
  },
  "theta2_D": {
   "centre": 1e-20,
-  "centre_score": 448,
+  "centre_score": 432,
   "centre_counts": {
    "IN": 81,
    "EDGE": 16,
-   "OUT": 24
+   "OUT": 23
   },
   "inside_out_up": [
    {
@@ -2175,7 +2293,7 @@
    }
   ],
   "outside_in_from_bottom": [],
-  "best_score": 448,
+  "best_score": 432,
   "islands": [
    [
     1e-25,
@@ -2187,19 +2305,13 @@
  },
  "W0": {
   "centre": 10.026646925176768,
-  "centre_score": 448,
+  "centre_score": 432,
   "centre_counts": {
    "IN": 81,
    "EDGE": 16,
-   "OUT": 24
+   "OUT": 23
   },
   "inside_out_up": [
-   {
-    "at": 14.268665,
-    "lens": "U57:cores",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
    {
     "at": 15.017457,
     "lens": "U22:hidden_EFT",
@@ -2207,28 +2319,10 @@
     "to": "OUT"
    },
    {
-    "at": 21.517669,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
     "at": 45.580106,
     "lens": "U39:lvs_barrier",
     "frm": "EDGE",
     "to": "IN"
-   },
-   {
-    "at": 81.292724,
-    "lens": "U57:cores",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 132.001997,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "OUT"
    },
    {
     "at": 147.271689,
@@ -2263,22 +2357,52 @@
   ],
   "inside_out_down": [
    {
+    "at": 7.666066,
+    "lens": "U19:DH19",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 4.053533,
+    "lens": "U19:DH19",
+    "frm": "EDGE",
+    "to": null
+   },
+   {
+    "at": 4.053533,
+    "lens": "U4:DH",
+    "frm": null,
+    "to": "IN"
+   },
+   {
     "at": 0.473947,
     "lens": "U39:lvs_barrier",
     "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 0.305897,
-    "lens": "U19:DH19",
+    "at": 0.27418,
+    "lens": "U19:Yp19",
     "frm": "OUT",
     "to": "EDGE"
    },
    {
     "at": 0.253559,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "OUT",
     "to": "EDGE"
+   },
+   {
+    "at": 0.185462,
+    "lens": "U24:Neff",
+    "frm": "OUT",
+    "to": null
+   },
+   {
+    "at": 0.185462,
+    "lens": "U48:extra_radiation",
+    "frm": null,
+    "to": "OUT"
    },
    {
     "at": 0.176962,
@@ -2293,20 +2417,8 @@
     "to": "OUT"
    },
    {
-    "at": 0.158614,
-    "lens": "U19:DH19",
-    "frm": "EDGE",
-    "to": null
-   },
-   {
-    "at": 0.158614,
-    "lens": "U4:DH",
-    "frm": null,
-    "to": "IN"
-   },
-   {
     "at": 0.156153,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "EDGE",
     "to": "IN"
    },
@@ -2349,26 +2461,8 @@
     "to": "IN"
    },
    {
-    "at": 132.001997,
-    "lens": "U57:cores",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 81.292724,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
     "at": 45.580106,
     "lens": "U39:lvs_barrier",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 21.517669,
-    "lens": "U57:cores",
     "frm": "IN",
     "to": "EDGE"
    },
@@ -2377,12 +2471,6 @@
     "lens": "U22:hidden_EFT",
     "frm": "OUT",
     "to": "EDGE"
-   },
-   {
-    "at": 14.268665,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "OUT"
    }
   ],
   "outside_in_from_bottom": [
@@ -2394,21 +2482,9 @@
    },
    {
     "at": 0.156153,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "IN",
     "to": "EDGE"
-   },
-   {
-    "at": 0.158614,
-    "lens": "U19:DH19",
-    "frm": null,
-    "to": "EDGE"
-   },
-   {
-    "at": 0.158614,
-    "lens": "U4:DH",
-    "frm": "IN",
-    "to": null
    },
    {
     "at": 0.166232,
@@ -2423,14 +2499,26 @@
     "to": "EDGE"
    },
    {
+    "at": 0.185462,
+    "lens": "U24:Neff",
+    "frm": null,
+    "to": "OUT"
+   },
+   {
+    "at": 0.185462,
+    "lens": "U48:extra_radiation",
+    "frm": "OUT",
+    "to": null
+   },
+   {
     "at": 0.253559,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 0.305897,
-    "lens": "U19:DH19",
+    "at": 0.27418,
+    "lens": "U19:Yp19",
     "frm": "EDGE",
     "to": "OUT"
    },
@@ -2439,9 +2527,27 @@
     "lens": "U39:lvs_barrier",
     "frm": "OUT",
     "to": "EDGE"
+   },
+   {
+    "at": 4.053533,
+    "lens": "U19:DH19",
+    "frm": null,
+    "to": "EDGE"
+   },
+   {
+    "at": 4.053533,
+    "lens": "U4:DH",
+    "frm": "IN",
+    "to": null
+   },
+   {
+    "at": 7.666066,
+    "lens": "U19:DH19",
+    "frm": "EDGE",
+    "to": "OUT"
    }
   ],
-  "best_score": 432,
+  "best_score": 400,
   "islands": [
    [
     0.16753723006667637,
@@ -2449,17 +2555,29 @@
    ]
   ],
   "centre_on_best": false,
-  "n_points": 96
+  "n_points": 89
  },
  "g_s": {
   "centre": 0.084,
-  "centre_score": 448,
+  "centre_score": 432,
   "centre_counts": {
    "IN": 81,
    "EDGE": 16,
-   "OUT": 24
+   "OUT": 23
   },
   "inside_out_up": [
+   {
+    "at": 0.084187,
+    "lens": "U19:DH19",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.086523,
+    "lens": "U19:DH19",
+    "frm": "EDGE",
+    "to": null
+   },
    {
     "at": 0.086523,
     "lens": "U22:hidden_EFT",
@@ -2474,68 +2592,44 @@
    },
    {
     "at": 0.086523,
-    "lens": "U4:cobe",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.09082,
-    "lens": "U19:DH19",
-    "frm": "OUT",
-    "to": null
-   },
-   {
-    "at": 0.09082,
     "lens": "U4:DH",
     "frm": null,
     "to": "IN"
    },
    {
-    "at": 0.09082,
+    "at": 0.086523,
     "lens": "U4:cobe",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.095117,
-    "lens": "U19:Yp19",
-    "frm": "OUT",
+    "frm": "IN",
     "to": "EDGE"
    },
    {
-    "at": 0.095117,
+    "at": 0.09082,
+    "lens": "U19:Yp19",
+    "frm": "OUT",
+    "to": null
+   },
+   {
+    "at": 0.09082,
     "lens": "U24:Neff",
     "frm": "OUT",
     "to": null
    },
    {
-    "at": 0.095117,
+    "at": 0.09082,
     "lens": "U48:extra_radiation",
     "frm": null,
     "to": "OUT"
    },
    {
-    "at": 0.095117,
-    "lens": "U57:cores_ions",
-    "frm": "OUT",
-    "to": "IN"
-   },
-   {
-    "at": 0.099414,
-    "lens": "U19:Yp19",
-    "frm": "EDGE",
-    "to": null
-   },
-   {
-    "at": 0.099414,
+    "at": 0.09082,
     "lens": "U4:Yp",
     "frm": null,
     "to": "IN"
    },
    {
-    "at": 0.099414,
-    "lens": "U57:cores_ions",
-    "frm": "IN",
+    "at": 0.09082,
+    "lens": "U4:cobe",
+    "frm": "EDGE",
     "to": "OUT"
    },
    {
@@ -4064,12 +4158,6 @@
    },
    {
     "at": 0.477539,
-    "lens": "U57:cores_ions",
-    "frm": "OUT",
-    "to": null
-   },
-   {
-    "at": 0.477539,
     "lens": "U57:plasma",
     "frm": "EDGE",
     "to": null
@@ -4161,12 +4249,6 @@
     "to": "EDGE"
    },
    {
-    "at": 0.081875,
-    "lens": "U57:cores",
-    "frm": "OUT",
-    "to": "IN"
-   },
-   {
     "at": 0.077625,
     "lens": "U13w0:wino0",
     "frm": "IN",
@@ -4193,12 +4275,6 @@
    {
     "at": 0.077625,
     "lens": "U57:cluster",
-    "frm": "IN",
-    "to": "OUT"
-   },
-   {
-    "at": 0.077625,
-    "lens": "U57:cores",
     "frm": "IN",
     "to": "OUT"
    },
@@ -4962,12 +5038,6 @@
    },
    {
     "at": 0.477539,
-    "lens": "U57:cores_ions",
-    "frm": null,
-    "to": "OUT"
-   },
-   {
-    "at": 0.477539,
     "lens": "U57:plasma",
     "frm": null,
     "to": "EDGE"
@@ -5933,56 +6003,26 @@
     "to": "EDGE"
    },
    {
-    "at": 0.099414,
+    "at": 0.09082,
     "lens": "U19:Yp19",
     "frm": null,
-    "to": "EDGE"
-   },
-   {
-    "at": 0.099414,
-    "lens": "U4:Yp",
-    "frm": "IN",
-    "to": null
-   },
-   {
-    "at": 0.099414,
-    "lens": "U57:cores_ions",
-    "frm": "OUT",
-    "to": "IN"
-   },
-   {
-    "at": 0.095117,
-    "lens": "U19:Yp19",
-    "frm": "EDGE",
     "to": "OUT"
    },
    {
-    "at": 0.095117,
+    "at": 0.09082,
     "lens": "U24:Neff",
     "frm": null,
     "to": "OUT"
    },
    {
-    "at": 0.095117,
+    "at": 0.09082,
     "lens": "U48:extra_radiation",
     "frm": "OUT",
     "to": null
    },
    {
-    "at": 0.095117,
-    "lens": "U57:cores_ions",
-    "frm": "IN",
-    "to": "OUT"
-   },
-   {
     "at": 0.09082,
-    "lens": "U19:DH19",
-    "frm": null,
-    "to": "OUT"
-   },
-   {
-    "at": 0.09082,
-    "lens": "U4:DH",
+    "lens": "U4:Yp",
     "frm": "IN",
     "to": null
    },
@@ -5990,6 +6030,12 @@
     "at": 0.09082,
     "lens": "U4:cobe",
     "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.086523,
+    "lens": "U19:DH19",
+    "frm": null,
     "to": "EDGE"
    },
    {
@@ -6006,9 +6052,21 @@
    },
    {
     "at": 0.086523,
+    "lens": "U4:DH",
+    "frm": "IN",
+    "to": null
+   },
+   {
+    "at": 0.086523,
     "lens": "U4:cobe",
     "frm": "EDGE",
     "to": "IN"
+   },
+   {
+    "at": 0.084187,
+    "lens": "U19:DH19",
+    "frm": "EDGE",
+    "to": "OUT"
    }
   ],
   "outside_in_from_bottom": [
@@ -6152,12 +6210,6 @@
    },
    {
     "at": 0.077625,
-    "lens": "U57:cores",
-    "frm": "OUT",
-    "to": "IN"
-   },
-   {
-    "at": 0.077625,
     "lens": "U57:plasma",
     "frm": null,
     "to": "OUT"
@@ -6167,15 +6219,9 @@
     "lens": "U4:cobe",
     "frm": "EDGE",
     "to": "IN"
-   },
-   {
-    "at": 0.081875,
-    "lens": "U57:cores",
-    "frm": "IN",
-    "to": "OUT"
    }
   ],
-  "best_score": 420,
+  "best_score": 404,
   "islands": [
    [
     0.12304687499999999,
@@ -6183,34 +6229,22 @@
    ]
   ],
   "centre_on_best": false,
-  "n_points": 79
+  "n_points": 78
  },
  "p": {
   "centre": 0.75,
-  "centre_score": 448,
+  "centre_score": 432,
   "centre_counts": {
    "IN": 81,
    "EDGE": 16,
-   "OUT": 24
+   "OUT": 23
   },
   "inside_out_up": [
-   {
-    "at": 0.769531,
-    "lens": "U57:cores",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
    {
     "at": 0.880859,
     "lens": "U48:self_interaction",
     "frm": "IN",
     "to": "EDGE"
-   },
-   {
-    "at": 0.880859,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "OUT"
    },
    {
     "at": 0.904297,
@@ -6378,7 +6412,7 @@
   "inside_out_down": [
    {
     "at": 0.564453,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "OUT",
     "to": "EDGE"
    },
@@ -6390,7 +6424,7 @@
    },
    {
     "at": 0.541016,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "EDGE",
     "to": "IN"
    }
@@ -6563,18 +6597,6 @@
     "lens": "U48:self_interaction",
     "frm": "EDGE",
     "to": "IN"
-   },
-   {
-    "at": 0.880859,
-    "lens": "U57:cores",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.769531,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "OUT"
    }
   ],
   "outside_in_from_bottom": [
@@ -6586,18 +6608,18 @@
    },
    {
     "at": 0.541016,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "IN",
     "to": "EDGE"
    },
    {
     "at": 0.564453,
-    "lens": "U57:cores_ions",
+    "lens": "U57:cores",
     "frm": "EDGE",
     "to": "OUT"
    }
   ],
-  "best_score": 428,
+  "best_score": 412,
   "islands": [
    [
     0.5,
@@ -6605,15 +6627,15 @@
    ]
   ],
   "centre_on_best": false,
-  "n_points": 57
+  "n_points": 55
  },
  "thread_amp": {
   "centre": 0.0001,
-  "centre_score": 448,
+  "centre_score": 432,
   "centre_counts": {
    "IN": 81,
    "EDGE": 16,
-   "OUT": 24
+   "OUT": 23
   },
   "inside_out_up": [
    {
@@ -6705,7 +6727,7 @@
    }
   ],
   "outside_in_from_bottom": [],
-  "best_score": 436,
+  "best_score": 420,
   "islands": [
    [
     0.008886999077514267,
@@ -6717,7 +6739,7 @@
  },
  "kappa_decay": {
   "centre": 1.0,
-  "centre_score": 448,
+  "centre_score": 432,
   "quiet": true,
   "islands": [
    [
@@ -6726,7 +6748,7 @@
    ]
   ],
   "centre_on_best": true,
-  "best_score": 448,
+  "best_score": 432,
   "inside_out_up": [],
   "inside_out_down": [],
   "outside_in_from_top": [],
@@ -6735,38 +6757,14 @@
  },
  "dark_mismatch": {
   "centre": 1.0,
-  "centre_score": 448,
+  "centre_score": 432,
   "centre_counts": {
    "IN": 81,
    "EDGE": 16,
-   "OUT": 24
+   "OUT": 23
   },
   "inside_out_up": [],
   "inside_out_down": [
-   {
-    "at": 0.592409,
-    "lens": "U57:cores",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.321615,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.043961,
-    "lens": "U57:cores",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.020979,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
    {
     "at": 0.017643,
     "lens": "U48:self_interaction",
@@ -6774,7 +6772,7 @@
     "to": "EDGE"
    },
    {
-    "at": 0.009549,
+    "at": 0.009701,
     "lens": "U57:cluster",
     "frm": "IN",
     "to": "EDGE"
@@ -6939,7 +6937,7 @@
     "to": "EDGE"
    },
    {
-    "at": 0.009549,
+    "at": 0.009701,
     "lens": "U57:cluster",
     "frm": "EDGE",
     "to": "IN"
@@ -6949,40 +6947,16 @@
     "lens": "U48:self_interaction",
     "frm": "EDGE",
     "to": "IN"
-   },
-   {
-    "at": 0.020979,
-    "lens": "U57:cores",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.043961,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.321615,
-    "lens": "U57:cores",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.592409,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "OUT"
    }
   ],
   "best_score": 432,
   "islands": [
    [
-    0.044308227303632965,
-    0.31932151353661237
+    0.01778279410038923,
+    1.0
    ]
   ],
-  "centre_on_best": false,
-  "n_points": 124
+  "centre_on_best": true,
+  "n_points": 100
  }
 }

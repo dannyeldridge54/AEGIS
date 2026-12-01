@@ -1,6 +1,6 @@
 # Full gap table — `quiver_mirror`
 
-Counts: {'walls': 33, 'uncontained': 4, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 0, 'registry_stale': 3}
+Counts: {'walls': 32, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 0, 'registry_stale': 3}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -11,7 +11,7 @@ Counts: {'walls': 33, 'uncontained': 4, 'containers': {'n/a': 2, 'open': 34, 'em
 | U36:asymmetry_tuning | OUT | **UNCONTAINED** | derivation - AD phase must land within x2 of delta_needed (C217, G24) |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
 | U36:matter_asymmetry | OUT | knob_cpAD | derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24) |
-| U39:lvs_barrier | EDGE | **UNCONTAINED** | derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227) |
+| U39:lvs_barrier | EDGE | W0 | derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227) |
 | U39:r_prediction | EDGE | **UNCONTAINED** | derivation - inflation tensor ratio from the string inflaton; blow-up branch gives r ~1e-12 (LiteBIRD-invisible) (C206/C227) |
 | U40:nu_osc_scale | EDGE | knob_MN3, knob_MN2 | derivation - the heavy neutrino partners (G49) |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |
@@ -28,7 +28,6 @@ Counts: {'walls': 33, 'uncontained': 4, 'containers': {'n/a': 2, 'open': 34, 'em
 | U48:lensing_S8_DES | OUT | knob_S8 | mechanism - extra small-scale suppression (G22) |
 | U50:sound | EDGE | knob_w0, knob_wa | dial - extra radiation z (C184/C186) or evolving dark energy |
 | U57:cores | OUT | dark_mismatch, knob_mgD | structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65) |
-| U57:cores_ions | OUT | W0, dark_mismatch, p | structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65) |
 | U57:plasma | OUT | knob_mgD | mechanism - a dark photon mass screens the dark plasma (G65) |
 | U58:drift | OUT | knob_w0, knob_wa | dial - extra radiation or evolving dark energy (C183/C184) |
 | U59:coupled | OUT | knob_wa | unclassified |
@@ -43,7 +42,7 @@ Counts: {'walls': 33, 'uncontained': 4, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob | status | window | goalpost |
 |---|---|---|---|
 | knob_tauY | n/a | None | G33 |
-| knob_branch | open | [1e-06, 0.0038692407013200033] | G27 |
+| knob_branch | open | [1e-06, 0.003978684474038423] | G27 |
 | knob_MN3 | open | [10000000000.0, 1e+17] | G49 |
 | knob_cpAD | open | [0.001, 1.0] | G24 |
 | knob_eps_up | open | [0.0001, 1.0] | G48 |
@@ -71,14 +70,14 @@ Counts: {'walls': 33, 'uncontained': 4, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob_NO3 | n/a | None | G60 |
 | knob_EWSB | open | [1e-12, 1.0] | G44 |
 | knob_M1 | empty | None | G24 |
-| knob_hid | open | [0.001, 0.07193508684860438] | G61 |
+| knob_hid | open | [0.001, 0.07606209366681552] | G61 |
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
 | knob_dark_sign | open | [1.0, 1.0] | G27 |
 | knob_zGM | open | [4.108527937423653, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [2.7111929566107708e-15, 0.1] | G65 |
+| knob_mgD | open | [2.4081136707307358e-15, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']

@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 07:21",
+ "t": "2026-12-01 07:49",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -264,15 +264,6 @@
    "prepared": []
   },
   "U57:plasma is OUT": {
-   "source": "A lens",
-   "kind": "derivation",
-   "closes": "see goalposts",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "U57:cores_ions is OUT": {
    "source": "A lens",
    "kind": "derivation",
    "closes": "see goalposts",
@@ -1811,15 +1802,6 @@
    "note": "",
    "prepared": []
   },
-  "[gate] U57:cores_ions": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "put its data in the registry with source/date and read it live; it is OUT: the physics gap behind it",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U53:sin2w": {
    "source": "referee gate",
    "kind": "gate",
@@ -1949,7 +1931,7 @@
   "[container] knob_tauY": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive tauY_derived into [86.44267562730172, 90.47910484479212] (open)",
+   "closes": "derive tauY_derived into [87.90168093675973, 92.60680965759454] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1958,7 +1940,7 @@
   "[container] knob_branch": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive branch_derived into [1e-06, 1.0] (open)",
+   "closes": "derive branch_derived into [1e-06, 0.003989266000036448] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2246,7 +2228,7 @@
   "[container] knob_zGM": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive zGM_derived into [4.084745520305841, 10.0] (open)",
+   "closes": "derive zGM_derived into [4.120414333989303, 10.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2273,10 +2255,28 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [2.5248305736605125e-15, 0.1] (open)",
+   "closes": "derive mgD_derived into [1.6390732737892085e-13, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "U57:cores_ions is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:24",
+   "prepared": []
+  },
+  "[gate] U57:cores_ions": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live; it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:24",
    "prepared": []
   },
   "[gate] U38:soft_scale": {

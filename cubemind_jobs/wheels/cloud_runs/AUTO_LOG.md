@@ -1048,3 +1048,16 @@ NameError: name 'w0' is not defined. Did you mean: 'W0'?
 - quiver_onehost_lbu gate U20:mp: None -> CLOSED
 - quiver_onehost_lbu: 82/126 gates closed; containers not solid both ways: ['knob_nuCP']
 - TEETH FAIL (verdicts held until fixed): quiver_onehost  T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U57:cores_ions'] | quiver_onehost_bu T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U57:cores_ions'] | quiver_onehost_lbu T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U57:cores_ions']
+
+## SLOW track 2026-12-01 07:32
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control FAIL; new duplicates none
+- metronome quiver_mirror: swing 1 in moved 6 amp 0.439 -> still ticking
+- metronome quiver_onehost: swing 1 in moved 5 amp 6.896; swing 2 out moved 6 amp 6.896; swing 3 in moved 2 amp 0.893; swing 4 out moved 5 amp 3.661 -> still ticking
+
+## AUTO turn 2026-12-01 07:49
+- quiver_mirror: 92/133 gates closed; containers not solid both ways: ['p', 'dark_mismatch']
+- quiver_onehost: 81/124 gates closed; containers not solid both ways: none
+- quiver_onehost_bu: 76/125 gates closed; containers not solid both ways: ['knob_nuCP', 'knob_tauY']
+- quiver_onehost_lbu: 82/125 gates closed; containers not solid both ways: ['knob_nuCP']
+- TEETH: all PASS

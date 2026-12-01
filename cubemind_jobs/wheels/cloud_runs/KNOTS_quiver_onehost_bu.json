@@ -170,33 +170,61 @@
   "what": "chosen/assumed dial thread_amp: the band the whole field allows",
   "pinned": false
  },
+ "dial_W0": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   6.23314813316588,
+   11.883888322515958
+  ],
+  "ties": [
+   "U53:hypercharge_D7",
+   "U57:cores"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial W0: the band the whole field allows",
+  "pinned": true
+ },
  "dial_g_s": {
   "kind": "compass",
   "target": null,
   "band": [
-   0.11956823190675551,
-   0.12087737297686404
+   0.12661099713536525,
+   0.12802668071506013
   ],
   "ties": [
-   "U13:stability",
-   "U38:soft_scale",
-   "U39:r_prediction",
-   "U57:cores_ions"
+   "U53:hypercharge_D7",
+   "U57:cores"
   ],
   "role": "?",
   "what": "chosen/assumed dial g_s: the band the whole field allows",
+  "pinned": true
+ },
+ "dial_p": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1.0056950317182598,
+   1.071019418635055
+  ],
+  "ties": [
+   "U53:hypercharge_D7",
+   "U57:cores"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial p: the band the whole field allows",
   "pinned": true
  },
  "dial_dark_mismatch": {
   "kind": "compass",
   "target": null,
   "band": [
-   3.5480549374991326e-05,
-   0.0002650385524013229
+   0.0007170509328168651,
+   0.003103749642696273
   ],
   "ties": [
    "U53:hypercharge_D7",
-   "U57:cores_ions"
+   "U57:cores"
   ],
   "role": "assumption",
   "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",
@@ -207,7 +235,7 @@
   "target": null,
   "band": [
    1e-09,
-   0.00010147407372580702
+   5.379813819516426e-05
   ],
   "ties": [
    "U64:portal_higgs"
@@ -228,30 +256,6 @@
   ],
   "role": "master",
   "what": "chosen/assumed dial theta2_D: the band the whole field allows",
-  "pinned": false
- },
- "dial_W0": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   0.1,
-   300
-  ],
-  "ties": [],
-  "role": "?",
-  "what": "chosen/assumed dial W0: the band the whole field allows",
-  "pinned": false
- },
- "dial_p": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   0.5,
-   2.0
-  ],
-  "ties": [],
-  "role": "?",
-  "what": "chosen/assumed dial p: the band the whole field allows",
   "pinned": false
  }
 }

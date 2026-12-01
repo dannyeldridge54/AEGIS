@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 07:21",
+ "t": "2026-12-01 07:49",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -255,15 +255,6 @@
    "prepared": []
   },
   "U57:plasma is OUT": {
-   "source": "A lens",
-   "kind": "derivation",
-   "closes": "see goalposts",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "U57:cores_ions is OUT": {
    "source": "A lens",
    "kind": "derivation",
    "closes": "see goalposts",
@@ -1832,7 +1823,7 @@
   "[gate] U57:cores": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "put its data in the registry with source/date and read it live; derive ['dark_mismatch']; it is OUT: the physics gap behind it",
+   "closes": "put its data in the registry with source/date and read it live; it is OUT: the physics gap behind it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1848,15 +1839,6 @@
    "prepared": []
   },
   "[gate] U57:plasma": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "put its data in the registry with source/date and read it live; it is OUT: the physics gap behind it",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "[gate] U57:cores_ions": {
    "source": "referee gate",
    "kind": "gate",
    "closes": "put its data in the registry with source/date and read it live; it is OUT: the physics gap behind it",
@@ -2039,7 +2021,7 @@
   "[container] knob_tauY": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive tauY_derived into [1.0, 10000.0] (open)",
+   "closes": "derive tauY_derived into [7.632281341148684, 250.1228437419977] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2291,7 +2273,7 @@
   "[container] knob_M1": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive M1_derived into [1006768659.2927225, 1383605219813.5325] (open)",
+   "closes": "derive M1_derived into [1006768659.2927225, 3538085522131.722] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2363,10 +2345,28 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [2.7596844501059503e-13, 0.1] (open)",
+   "closes": "derive mgD_derived into [3.04685123001883e-15, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "U57:cores_ions is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:27",
+   "prepared": []
+  },
+  "[gate] U57:cores_ions": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live; it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:27",
    "prepared": []
   },
   "[gate] U43:muon_mu_e_gamma": {

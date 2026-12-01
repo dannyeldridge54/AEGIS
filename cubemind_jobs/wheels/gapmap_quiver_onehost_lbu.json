@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "t": "2026-12-01 07:21",
+ "t": "2026-12-01 07:49",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -191,9 +191,9 @@
    "note": "",
    "prepared": []
   },
-  "U65:blowup_ns is EDGE": {
+  "U65:blowup_ns is OUT": {
    "source": "A lens",
-   "kind": "fit",
+   "kind": "derivation",
    "closes": "see goalposts",
    "goalpost": null,
    "status": "open",
@@ -264,15 +264,6 @@
    "prepared": []
   },
   "U57:plasma is OUT": {
-   "source": "A lens",
-   "kind": "derivation",
-   "closes": "see goalposts",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "U57:cores_ions is OUT": {
    "source": "A lens",
    "kind": "derivation",
    "closes": "see goalposts",
@@ -1820,15 +1811,6 @@
    "note": "",
    "prepared": []
   },
-  "[gate] U57:cores_ions": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "put its data in the registry with source/date and read it live; it is OUT: the physics gap behind it",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U53:sin2w": {
    "source": "referee gate",
    "kind": "gate",
@@ -1967,7 +1949,7 @@
   "[container] knob_branch": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive branch_derived into [1e-06, 0.0039797506858178875] (open)",
+   "closes": "derive branch_derived into [1e-06, 0.004500712508617444] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2039,7 +2021,7 @@
   "[container] knob_q_lepton": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive q_lepton_derived into [0.7527982439339498, 0.7740915896500292] (open)",
+   "closes": "derive q_lepton_derived into [0.7475670644568188, 0.7740915896500292] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2048,7 +2030,7 @@
   "[container] knob_MN2": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN2_derived into [19210741249207.38, 22085787061393.184] (open)",
+   "closes": "derive MN2_derived into [18944678813752.06, 21894111891415.758] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2147,7 +2129,7 @@
   "[container] knob_Li7": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive Li7_derived into [2.453125, 5.546875] (open)",
+   "closes": "derive Li7_derived into [2.40771484375, 5.546875] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2255,7 +2237,7 @@
   "[container] knob_zGM": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive zGM_derived into [4.120375148527861, 10.0] (open)",
+   "closes": "derive zGM_derived into [5.071373094165804, 10.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2282,10 +2264,37 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [3.409936899394237e-15, 0.1] (open)",
+   "closes": "derive mgD_derived into [2.468676012002916e-15, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "U65:blowup_ns is EDGE": {
+   "source": "A lens",
+   "kind": "fit",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:46",
+   "prepared": []
+  },
+  "U57:cores_ions is OUT": {
+   "source": "A lens",
+   "kind": "derivation",
+   "closes": "see goalposts",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:22",
+   "prepared": []
+  },
+  "[gate] U57:cores_ions": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live; it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 07:22",
    "prepared": []
   },
   "[gate] U38:soft_scale": {

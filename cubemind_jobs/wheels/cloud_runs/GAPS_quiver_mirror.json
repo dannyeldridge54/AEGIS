@@ -62,10 +62,12 @@
   {
    "lens": "U39:lvs_barrier",
    "light": "EDGE",
-   "contained_by": [],
+   "contained_by": [
+    "W0"
+   ],
    "via_knob": [],
    "kind": "derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227)",
-   "status": "UNCONTAINED"
+   "status": "contained"
   },
   {
    "lens": "U39:r_prediction",
@@ -272,21 +274,6 @@
    "status": "held by a knob"
   },
   {
-   "lens": "U57:cores_ions",
-   "light": "OUT",
-   "contained_by": [
-    "W0",
-    "dark_mismatch",
-    "p"
-   ],
-   "via_knob": [
-    "dark_mismatch",
-    "knob_mgD"
-   ],
-   "kind": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
-   "status": "contained"
-  },
-  {
    "lens": "U57:plasma",
    "light": "OUT",
    "contained_by": [
@@ -404,7 +391,7 @@
    "status": "open",
    "window": [
     1e-06,
-    0.0038692407013200033
+    0.003978684474038423
    ],
    "goalpost": "G27"
   },
@@ -622,7 +609,7 @@
    "status": "open",
    "window": [
     0.001,
-    0.07193508684860438
+    0.07606209366681552
    ],
    "goalpost": "G61"
   },
@@ -677,7 +664,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    2.7111929566107708e-15,
+    2.4081136707307358e-15,
     0.1
    ],
    "goalpost": "G65"
@@ -897,8 +884,8 @@
   ]
  ],
  "counts": {
-  "walls": 33,
-  "uncontained": 4,
+  "walls": 32,
+  "uncontained": 3,
   "containers": {
    "n/a": 2,
    "open": 34,
