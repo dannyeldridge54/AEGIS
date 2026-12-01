@@ -89,3 +89,13 @@
 - quiver_onehost gate U57:cores_ions: None -> OPEN
 - quiver_onehost: 80/111 gates closed; containers not solid both ways: none
 - TEETH: all PASS
+
+## SLOW track 2026-11-30 18:59
+- controls: 16/16 PASS
+- dupes quiver_onehost: control PASS; new duplicates [('dark_mismatch', 'dark_proton')]
+- dupes quiver_mirror: control PASS; new duplicates [('dark_mismatch', 'dark_proton')]
+
+## AUTO turn 2026-11-30 19:04
+- quiver_mirror: 93/120 gates closed; containers not solid both ways: none
+- quiver_onehost: 80/111 gates closed; containers not solid both ways: none
+- TEETH: all PASS
