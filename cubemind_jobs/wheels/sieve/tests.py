@@ -77,11 +77,12 @@ def T12():
     d = tempfile.mkdtemp(); out = os.path.join(d, 'r.json'); _j.dump(good, open(out, 'w')); saved = dict(JB.JOBS); HERE0 = JB.HERE
     try:
         JB.HERE = d; JB.JOBS = {'t': dict(key=lambda: 'k', cmd=[], out='r.json', check=JB._check_cmb)}
-        r1 = JB.validate({'t': dict(key='k', pid=999999999, t0=_t.time() + 100)}); kept = os.path.exists(out)
+        S1 = {'t': dict(key='k', pid=999999999, t0=_t.time() + 100)}; r1 = JB.validate(S1); kept = os.path.exists(out)
+        rerun = S1['t'].get('key') is None   # a killed run (no fresh output) must clear its key so the next kick reruns it (container-restart bug, 12:45)
         _j.dump(bad, open(out, 'w')); r2 = JB.validate({'t': dict(key='k', pid=999999999, t0=0)}); withheld = os.path.exists(out + '.failed') and not os.path.exists(out)
     finally: JB.JOBS = saved; JB.HERE = HERE0
-    ok = ok and kept and withheld
-    return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld)
+    ok = ok and kept and withheld and rerun
+    return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld, killed_reruns=rerun)
 
 if __name__ == '__main__':
     tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12] + ([T9] if '--prize' in sys.argv else []); res = {}

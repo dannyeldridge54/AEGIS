@@ -45,7 +45,7 @@ def validate(S):
         s = S.get(n, {}); out = os.path.join(HERE, j['out'])
         if not s.get('pid') or _alive(s['pid']) or s.get('checked') == s.get('key'): continue
         fresh = os.path.exists(out) and os.path.getmtime(out) >= s.get('t0', 0)
-        if not fresh: s.update(pid=None); rep[n] = 'died without output (old result kept; it reruns)'; continue   # a killed or crashed run never touches the last good result
+        if not fresh: s.update(pid=None, key=None); rep[n] = 'died without output (old result kept; it reruns)'; continue   # key cleared: a killed run on new inputs must rerun, not pass as current   # a killed or crashed run never touches the last good result
         try: ok = bool(j['check'](json.load(open(out))))
         except Exception: ok = False
         if not ok: os.replace(out, out + '.failed')
@@ -61,7 +61,8 @@ def kick(names=None):
             if s.get('key') == k: started[n] = False; continue   # already running on the current inputs: never two copies
             try: os.killpg(s['pid'], 15)   # its inputs changed while it ran: stop it and restart on the new inputs
             except Exception: pass
-        if s.get('key') == k and os.path.exists(os.path.join(HERE, j['out'])): started[n] = False; continue
+        o_ = os.path.join(HERE, j['out'])
+        if s.get('key') == k and os.path.exists(o_) and os.path.getmtime(o_) >= s.get('t0', 0) - 1: started[n] = False; continue   # current only if this key's run wrote the output (a killed run's old file is not current)
         env = dict(os.environ, OMP_NUM_THREADS='1', WHEEL_NORECORD='1')
         logf = open(os.path.join(HERE, 'cloud_runs', f'job_{n}.log'), 'w')
         p = subprocess.Popen(['nice', '-n', '10'] + j['cmd'], cwd=HERE, stdout=logf, stderr=subprocess.STDOUT, env=env, start_new_session=True)

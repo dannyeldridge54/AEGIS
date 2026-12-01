@@ -3227,3 +3227,13 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
 - Tight: g_s 0.1200 ± 0.0007, n_s 0.97619 ± 0.00002, r 1.83e-5.
 - Wide: W0 10.0 (+0.7/−1.0), dark_mismatch 6.5e-5 (×2.3 either way), Vol 41.7k–46.8k (the record sits at the low edge).
 - 3/Vol sits inside the dark_mismatch band: C306 condition met.
+
+## C307: light bond from the wall separation (2311.10817 eq. 98; 2026-12-01): MISS, now a constraint
+- Imported flux-induced mixing: χ ≈ 5e-9 (band 6e-12 to 4e-6). At that value dark-ion direct detection goes OUT, at 1.7e4 × the LZ limit.
+- The data need χ ≲ 3.8e-11, so the space between the walls must be flux-poor (about 11× below the bulk average) or sit where the mixing cancels.
+- The hand-set eps_D = 1e-12 stays. The flux search (G13) gets a new requirement.
+
+## Jobs bug fixed (teething after the container restart, 12:45)
+- A job killed mid-run kept its old output and its key, so it was treated as current and never rerun.
+- validate() now clears the key, and kick() treats an output as current only if this key's run wrote it.
+- T12 now checks killed_reruns.

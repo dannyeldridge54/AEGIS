@@ -1,0 +1,60 @@
+{
+ "prefactor": 0.007156651428712257,
+ "chi_A": 4.117626087652648e-08,
+ "chi_B": 6.028616354932242e-10,
+ "central": 4.982327566059704e-09,
+ "band": [
+  6.028616354932242e-12,
+  4.117626087652648e-06
+ ],
+ "record_eps": 1e-12,
+ "runs": {
+  "central": {
+   "eps": 4.982327566059704e-09,
+   "score": 36,
+   "changed": {
+    "U48:lace_photon_eps": [
+     "IN",
+     "EDGE"
+    ],
+    "U68:direct_detection": [
+     "IN",
+     "OUT"
+    ]
+   },
+   "eps_max": 4.828999574226994e-06,
+   "portal_kinetic_ratio": 1.0645111628166316e-06,
+   "dd_ratio": 17236.780614039457
+  },
+  "upper": {
+   "eps": 4.117626087652648e-06,
+   "score": 52,
+   "changed": {
+    "U48:lace_photon_eps": [
+     "IN",
+     "OUT"
+    ],
+    "U68:direct_detection": [
+     "IN",
+     "OUT"
+    ],
+    "U64:portal_kinetic": [
+     "IN",
+     "EDGE"
+    ]
+   },
+   "eps_max": 4.828999574226994e-06,
+   "portal_kinetic_ratio": 0.7270754475900769,
+   "dd_ratio": 11772953086.564754
+  },
+  "lower": {
+   "eps": 6.028616354932242e-12,
+   "score": 16,
+   "changed": {},
+   "eps_max": 4.828999574226994e-06,
+   "portal_kinetic_ratio": 1.5585507934798307e-12,
+   "dd_ratio": 0.025236370497015166
+  }
+ },
+ "verdict": "MISS"
+}
