@@ -1,8 +1,8 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_onehost`
-Generated 2026-12-01 08:11 by equation.py from the live wheel. Lights: **{'IN': 89, 'EDGE': 9, 'OUT': 26}**.
+Generated 2026-12-01 08:19 by equation.py from the live wheel. Lights: **{'IN': 89, 'EDGE': 9, 'OUT': 26}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
-One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 21 master choices; everything else flows along strings and is scored by 129 lenses against 108 registry anchors plus 1645 cosmological notes.
+One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 21 master choices; everything else flows along strings and is scored by 129 lenses against 117 registry anchors plus 1645 cosmological notes.
 
 ## 1. Geometry (DERIVED from the host)
 - Host `a723d5aa1c7b:x2`: chi_eff = 72, D3 room 136, O7 spin 1, isolated O3 -1, shrinkable del Pezzo point 1.
@@ -15,8 +15,8 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - unified alpha^-1: **36.35** [string]
 - volume (string units): **4.521e+04** [string]
 - gravitino m_3/2 [GeV]: **3.732e+13** [string]
-- inflation scale H_inf [GeV]: **5.744e+12** [string]
-- reheating T_rh [GeV]: **6.337e+08** [string]
+- inflation scale H_inf [GeV]: **5.789e+12** [string]
+- reheating T_rh [GeV]: **6.412e+08** [string]
 - tensor ratio r: **0.000537** [string]
 - soft (superpartner) scale m_3/2 Vol^-p: **1.2e+10 GeV** (p = 0.75, chosen, compass band 0.63-0.75)
 - LVS closure: g_s = 0.12006688592959408 closes the host's chi with Vol (U45 IN); W0 = 10.026646925176768 (band 10-11.4).
@@ -34,7 +34,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - LCDM chi2 1443.5; w0waCDM 1439.6 (w0 -0.949 +- 0.046, wa -0.31 +- 0.19); AIC tie, BIC prefers LCDM.
 - H0 without H0 notes 68.05 +- 0.54: SH0ES tension 4.3 sigma.
 - The reverse thread as a field: best starting height 1.2e-05 (cosmological-constant end), amp <= ~0.13 (sound wall); SN+DESI pull toward thawing, CMB+H0 push back.
-- Inflation: r = 0.00054 (monopoles need <= 1.1e-4, N_eff wall 4.9e-6); reheating 6.34e+08 GeV derived from the inflaton decay (kappa assumed 1).
+- Inflation: r = 0.00054 (monopoles need <= 1.1e-4, N_eff wall 4.9e-6); reheating 6.41e+08 GeV derived from the inflaton decay (kappa assumed 1).
 
 ## 6. The ledger (what is chosen vs derived)
 - **master** (21): AD_flat_n, W0, beta_dtheta, dD_nu, dark_mismatch, eps_D, eps_centre, fermion_model, g_s, kappa_decay, lamHD, mu_ratio, mu_sign, nu1_cubic_Ms, p, tanb_in, theta2_D, theta_a, thread_amp, winding_running, xi_D
@@ -89,7 +89,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 
 ## 8. Referee gates: 81 closed of 124 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
 
-## 9. Open gaps: 166 (register 155 + deep 11); full list in gaps_quiver_onehost.json. Locked forward predictions: PREREG C133 (P1-P10).
+## 9. Open gaps: 165 (register 155 + deep 10); full list in gaps_quiver_onehost.json. Locked forward predictions: PREREG C133 (P1-P10).
 
 ## 10. Derived numbers reported (no lens scores them directly)
 - d_a4_aL: 0
@@ -100,8 +100,8 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - visible_budget: 24
 - walls: 2
 - vD_ratio: 4.893e+07
-- m_inflaton: 4.974e+12
-- T_max: 1.029e+12
+- m_inflaton: 5.013e+12
+- T_max: 1.037e+12
 - ps_restored: 0
 - y_nu1: 0.8315
 - mnu1_pred_eV: 1.016e-06

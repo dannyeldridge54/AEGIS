@@ -1,8 +1,8 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_onehost_bu`
-Generated 2026-12-01 08:11 by equation.py from the live wheel. Lights: **{'IN': 84, 'EDGE': 13, 'OUT': 28}**.
+Generated 2026-12-01 08:19 by equation.py from the live wheel. Lights: **{'IN': 84, 'EDGE': 13, 'OUT': 28}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
-One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 21 master choices; everything else flows along strings and is scored by 128 lenses against 108 registry anchors plus 1645 cosmological notes.
+One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 21 master choices; everything else flows along strings and is scored by 128 lenses against 117 registry anchors plus 1645 cosmological notes.
 
 ## 1. Geometry (DERIVED from the host)
 - Host `a723d5aa1c7b:x2`: chi_eff = 72, D3 room 136, O7 spin 1, isolated O3 -1, shrinkable del Pezzo point 1.
@@ -15,7 +15,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - unified alpha^-1: **30.75** [string]
 - volume (string units): **4.489e+06** [string]
 - gravitino m_3/2 [GeV]: **3.144e+11** [string]
-- inflation scale H_inf [GeV]: **2.417e+08** [string]
+- inflation scale H_inf [GeV]: **2.436e+08** [string]
 - reheating T_rh [GeV]: **1.8e+09** [string]
 - tensor ratio r: **9.509e-13** [string]
 - soft (superpartner) scale m_3/2 Vol^-p: **3.22e+06 GeV** (p = 0.75, chosen, compass band 0.63-0.75)
@@ -43,7 +43,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - **geometry** (20): NY_d, NY_u, N_O3, Y_massless_clean, bulk_min, d7_tadpole_eff, dPn_available, fS_fold_over_v6, fold_O7_spin, fold_h21m, fold_room_whitney, higgs_genus, higgs_parity, ps_baryon_protected, ps_vectorlike, quiver_singlets, thread_on_visible, visible_local, visible_mode, yukawa_points
 - **string** (75): AD_tuning_P, H_INF, LamD_ratio, M_PS, M_s_in, Omega_mono_in, T_rh, Vol, W0, W0_explicit, W0_m, a23_split, alphaEM_inv_MZ, alpha_G_inv, chi, dD_a, dD_e, dD_h, dD_p, dN_axion, dN_base, fold_tadpole, gs_m, hyperD7_dev, infl_As, infl_Nstar, infl_ns, kappa_D, knob_B, knob_EWSB, knob_Li7, knob_M1, knob_NO3, knob_OmegaL, knob_S8, knob_W0flux, knob_beta, knob_btau, knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd, knob_eps_down, knob_eps_lepton, knob_eps_up, knob_hid, knob_mgD, knob_n_dark, knob_nuCP, knob_pmns12, knob_pmns13, knob_pmns23, knob_q_down, knob_q_lepton, knob_q_up, knob_zD, knob_zGM, m32, mnu1_pred_eV, nu_m2_knob, nu_m3_knob, ps_coupling_match, ps_first_order, ps_restored, psi_massive, r_infl, room_left, rotation_mechanism, seq_power, sin2w_pred, thread_static, visible_p, w0_thread, wa_thread, yt_hi
 - **registry** (4): alpha_s_in, m_h, m_t, wino_target_lo
-- Compass bands (C139): thread_amp 1e-06..0.0943; W0 32.3..54.1; g_s 0.12..0.121; p 0.75..0.82; dark_mismatch 0.000807..0.00525; theta2_D 1e-25..3.98e-20
+- Compass bands (C139): thread_amp 1e-06..0.0943; W0 32.3..54.1; g_s 0.12..0.121; p 0.76..0.829; dark_mismatch 0.000773..0.00579; theta2_D 1e-25..3.98e-20
 
 ## 7. What is still OUT / EDGE
 - U36:birefringence: EDGE
@@ -93,7 +93,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 
 ## 8. Referee gates: 76 closed of 125 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
 
-## 9. Open gaps: 170 (register 159 + deep 11); full list in gaps_quiver_onehost_bu.json. Locked forward predictions: PREREG C133 (P1-P10).
+## 9. Open gaps: 169 (register 159 + deep 10); full list in gaps_quiver_onehost_bu.json. Locked forward predictions: PREREG C133 (P1-P10).
 
 ## 10. Derived numbers reported (no lens scores them directly)
 - d_a4_aL: 0
@@ -105,7 +105,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - walls: 2
 - vD_ratio: 1.311e+04
 - m_inflaton: 9.976e+12
-- T_max: 1.397e+11
+- T_max: 1.399e+11
 - ps_restored: 0
 - y_nu1: 0.9041
 - mnu1_pred_eV: 1.206e-07
@@ -115,7 +115,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - M_X_run: 2.242e+15
 
 ## 11. Containers (fit windows measured by turning the knobs; a derivation must land inside)
-- knob_tauY: window [82.92978460356214, 87.1924010767281] [open] from lungs C166 (centre-out breath, both ways); goalpost G33
+- knob_tauY: window [82.92978460356214, 87.80253911083983] [open] from lungs C166 (centre-out breath, both ways); goalpost G33
 - knob_branch: window [1e-06, 0.003979938890562896] [open] from lungs C166 (centre-out breath, both ways); goalpost G27
 - knob_MN3: window [10000000000.0, 1e+17] [open] from lungs C166 (centre-out breath, both ways); goalpost G49
 - knob_cpAD: window [925319.6527650298, 1.0] [open] from data knot (inverse through the strings); goalpost G24
@@ -143,7 +143,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - knob_W0flux: window None [open] from none yet; goalpost G26
 - knob_NO3: window None [open] from none yet; goalpost G60
 - knob_EWSB: window None [open] from none yet; goalpost G44
-- knob_M1: window [1006768659.2927225, 1566735643363.887] [open] from lungs C166 (centre-out breath, both ways); goalpost G24
+- knob_M1: window [1006768659.2927225, 1479304941110.2576] [open] from lungs C166 (centre-out breath, both ways); goalpost G24
 - knob_hid: window [0.001, 1000.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G61
 - knob_w0: window [-0.8416666666666668, -0.7333333333333334] [open] from lungs C166 (centre-out breath, both ways); goalpost G62
 - knob_wa: window [-1.0, -0.5] [open] from lungs C166 (centre-out breath, both ways); goalpost G62
@@ -151,4 +151,4 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - knob_zGM: window [4.098491430381576, 10.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G63
 - knob_zD: window [0.001, 0.08146304842934869] [open] from lungs C166 (centre-out breath, both ways); goalpost G27
 - knob_B: window [7.115772151511247e-16, 9.934858373986664e-10] [open] from lungs C166 (centre-out breath, both ways); goalpost G64
-- knob_mgD: window [2.4620638306388694e-15, 0.1] [open] from lungs C166 (centre-out breath, both ways); goalpost G65
+- knob_mgD: window [2.6578084328116975e-15, 0.1] [open] from lungs C166 (centre-out breath, both ways); goalpost G65

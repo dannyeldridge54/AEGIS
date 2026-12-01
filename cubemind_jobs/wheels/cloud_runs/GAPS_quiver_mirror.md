@@ -1,6 +1,6 @@
 # Full gap table — `quiver_mirror`
 
-Counts: {'walls': 32, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 0, 'registry_stale': 3}
+Counts: {'walls': 33, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 23, 'registry_unread': 0, 'registry_stale': 3}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -13,7 +13,8 @@ Counts: {'walls': 32, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'em
 | U36:matter_asymmetry | OUT | knob_cpAD | derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24) |
 | U39:lvs_barrier | EDGE | W0 | derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227) |
 | U39:r_prediction | EDGE | **UNCONTAINED** | derivation - inflation tensor ratio from the string inflaton; blow-up branch gives r ~1e-12 (LiteBIRD-invisible) (C206/C227) |
-| U40:nu_osc_scale | EDGE | knob_MN3, knob_MN2 | derivation - the heavy neutrino partners (G49) |
+| U40:nu_inverse | EDGE | knob_MN3, knob_MN2 | derivation - the heavy neutrino partners (G49) |
+| U40:nu_osc_scale | OUT | knob_MN3, knob_MN2 | derivation - the heavy neutrino partners (G49) |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |
 | U42:CKM | EDGE | knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:PMNS | OUT | knob_pmns12, knob_pmns13, knob_pmns23 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
@@ -44,14 +45,14 @@ Counts: {'walls': 32, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob_tauY | n/a | None | G33 |
 | knob_branch | open | [1e-06, 0.003978684474038423] | G27 |
 | knob_MN3 | open | [10000000000.0, 1e+17] | G49 |
-| knob_cpAD | open | [0.001, 1.0] | G24 |
+| knob_cpAD | open | [0.9557176132461008, 1.0] | G24 |
 | knob_eps_up | open | [0.0001, 1.0] | G48 |
 | knob_eps_down | open | [0.0001, 1.0] | G48 |
 | knob_eps_lepton | open | [0.0001, 1.0] | G48 |
 | knob_q_up | open | [0.1, 3.0] | G48 |
 | knob_q_down | open | [0.1, 3.0] | G48 |
 | knob_q_lepton | open | [0.1, 3.0] | G48 |
-| knob_MN2 | open | [100000000000.0, 1000000000000000.0] | G49 |
+| knob_MN2 | open | [13424469589348.213, 15596740779572.898] | G49 |
 | knob_btau | open | [1.221427313220187, 2.2012210972663047] | G48 |
 | knob_ckm12 | open | [0.1811000927739598, 0.26846153932298883] | G48 |
 | knob_ckm23 | open | [0.03359919376187007, 0.05003858348917294] | G48 |
@@ -68,7 +69,7 @@ Counts: {'walls': 32, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob_beta | open | [0.16300362610305158, 0.3909920875675212] | G59 |
 | knob_W0flux | open | [0.5, 1.0] | G26 |
 | knob_NO3 | n/a | None | G60 |
-| knob_EWSB | open | [1e-12, 1.0] | G44 |
+| knob_EWSB | open | [1e-12, 9.110270035699162e-06] | G44 |
 | knob_M1 | empty | None | G24 |
 | knob_hid | open | [0.001, 0.07713032322540446] | G61 |
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
@@ -88,7 +89,7 @@ Counts: {'walls': 32, 'uncontained': 3, 'containers': {'n/a': 2, 'open': 34, 'em
 - G05 volume balance: ['U35:volume_balance']
 - G06 inflation n_s, r: ['U37:fibre_ns', 'U37:fibre_r']
 - G08 radiative EWSB at the weak scale: ['U38:radiative_EWSB']
-- G09 neutrino masses: ['U34:neutrino_mass']
+- G09 neutrino masses: ['U34:neutrino_mass', 'U40:nu_inverse']
 - G10 neutrino mixing theta12: ['U4:theta12']
 - G11 dark matter identity + abundance: ['U33:dark_abundance', 'U34:dark_abundance_band', 'U31:hidden_weak']
 - G12 matter asymmetry eta_B: ['U36:matter_asymmetry']

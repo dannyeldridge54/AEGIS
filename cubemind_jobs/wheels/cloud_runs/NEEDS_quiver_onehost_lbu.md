@@ -33,8 +33,8 @@
 - knob_beta: window (0.163, 0.3898) -> derive beta_derived (G59)
 - knob_W0flux: window None -> derive W0flux_derived (G26)
 - knob_NO3: window None -> derive NO3_derived (G60)
-- knob_EWSB: window (1e-12, 1.0) -> derive EWSB_derived (G44)
-- knob_M1: window (10000000.0, 100000000000000.0) -> derive M1_derived (G24)
+- knob_EWSB: window None -> derive EWSB_derived (G44)
+- knob_M1: window None -> derive M1_derived (G24)
 - knob_hid: window (0.001, 0.07878) -> derive hid_derived (G61)
 - knob_w0: window (-0.8417, -0.7333) -> derive w0_derived (G62)
 - knob_wa: window (-1.0, -0.5) -> derive wa_derived (G62)
@@ -50,4 +50,4 @@
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 247, 'closed': 31}
-## Teething: {'T8 mirror': "differ ['wheel_config.json']; not in repo []", 'T9 numbers hold': 'drift ["U3: [\'C\']", "U32: [\'BR_KL_mue\', \'reach_factor\', \'GW_peak_Hz_beta100\']", "U36: [\'Gmu\']", "U37: [\'W0_needed\', \'M_s_over_Minf\']"]; expected changes re-blessed ["U12h: [\'tanb_Higgs\', \'mu_needed\']", "U24: [\'dN_total24\', \'z_Neff\', \'g_dec_for_2sd\']", "U16: [\'eps\']"]'}
+## Teething: all PASS

@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-12-01 08:11",
+ "t": "2026-12-01 08:19",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1496,15 +1496,6 @@
    "note": "",
    "prepared": []
   },
-  "A_s: dated 2018-07 - check for a newer measurement (E18)": {
-   "source": "H registry",
-   "kind": "data",
-   "closes": "refresh",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "fibre_ns_benchmark: dated 2008-08 - check for a newer measurement (E18)": {
    "source": "H registry",
    "kind": "data",
@@ -2174,7 +2165,7 @@
   "[container] knob_hid": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive hid_derived into [0.001, 0.07713032322540446] (open)",
+   "closes": "derive hid_derived into [0.001, 0.07647846536761355] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2241,6 +2232,15 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "A_s: dated 2018-07 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 08:19",
    "prepared": []
   },
   "U40:nu_osc_scale is EDGE": {

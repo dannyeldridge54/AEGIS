@@ -47,7 +47,7 @@ Counts: {'walls': 35, 'uncontained': 4, 'containers': {'open': 36, 'empty': 1}, 
 | knob_tauY | open | [87.90168093675973, 92.60680965759454] | G33 |
 | knob_branch | open | [1e-06, 0.003989266000036448] | G27 |
 | knob_MN3 | open | [10000000000.0, 1e+17] | G49 |
-| knob_cpAD | open | [0.001, 1.0] | G24 |
+| knob_cpAD | open | [0.03870295639260585, 1.0] | G24 |
 | knob_eps_up | open | [0.0001, 1.0] | G48 |
 | knob_eps_down | open | [0.0001, 1.0] | G48 |
 | knob_eps_lepton | open | [0.0001, 1.0] | G48 |
@@ -71,7 +71,7 @@ Counts: {'walls': 35, 'uncontained': 4, 'containers': {'open': 36, 'empty': 1}, 
 | knob_beta | open | [0.01, 1.0] | G59 |
 | knob_W0flux | open | [0.5, 1.0] | G26 |
 | knob_NO3 | open | [0.5, 64.0] | G60 |
-| knob_EWSB | open | [1e-12, 1.0] | G44 |
+| knob_EWSB | open | [1e-12, 7.088378097931288e-06] | G44 |
 | knob_M1 | empty | None | G24 |
 | knob_hid | open | [0.001, 1000.0] | G61 |
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
@@ -80,7 +80,7 @@ Counts: {'walls': 35, 'uncontained': 4, 'containers': {'open': 36, 'empty': 1}, 
 | knob_zGM | open | [4.120414333989303, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [1.6390732737892085e-13, 0.1] | G65 |
+| knob_mgD | open | [1.5180481675485066e-13, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']

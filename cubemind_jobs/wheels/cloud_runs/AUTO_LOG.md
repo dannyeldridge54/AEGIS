@@ -1095,3 +1095,10 @@ KeyError: 'knob_EWSB'
 - quiver_onehost_bu: 76/125 gates closed; containers not solid both ways: ['knob_nuCP', 'dark_mismatch']
 - quiver_onehost_lbu: 82/125 gates closed; containers not solid both ways: ['knob_nuCP']
 - TEETH: all PASS
+
+## AUTO turn 2026-12-01 08:19
+- quiver_mirror: 91/133 gates closed; containers not solid both ways: ['p', 'dark_mismatch']
+- quiver_onehost: 81/124 gates closed; containers not solid both ways: none
+- quiver_onehost_bu: 76/125 gates closed; containers not solid both ways: ['knob_nuCP', 'dark_mismatch']
+- quiver_onehost_lbu: 82/125 gates closed; containers not solid both ways: ['knob_nuCP']
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U66:EW_precision', 'U70:stellar_axion', 'U73:superradiance', 'U74:katrin'] | quiver_onehost  T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U66:EW_precision', 'U70:stellar_axion', 'U73:superradiance', 'U74:katrin'] | quiver_onehost_bu T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U66:EW_precision', 'U70:stellar_axion', 'U73:superradiance', 'U74:katrin'] | quiver_onehost_lbu T5 gates     FAIL  closed but should not be []; gate cards out of step with lenses ['U66:EW_precision', 'U70:stellar_axion', 'U73:superradiance', 'U74:katrin']

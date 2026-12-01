@@ -206,6 +206,19 @@ def u9win_control():   # the old fold point (Vol 1.92e4, g_s 1.1547) must give t
 def u10(r_mod, Ginf, Gphi, knob_zGM=0.0, knob_zD=0.0):   # C265 (PREREG_C265_U10_BRANCHING): dN_mod = 1.65 r_mod sqrt(Ginf/Gphi) x B_a, B_a = the axion share of the same decay as U60
     z = knob_zGM or 1.0; zr = knob_zD or 1.0; Ba = 1.0/(1.0 + 2*z*z + 2*(zr*z)**2)   # same channels and defaults as moduli_dr.u60 (n_H = n_HD = 1)
     dn = 1.65*r_mod*math.sqrt(Ginf/Gphi); return dict(dN_mod=dn*Ba, dN_mod_all=dn, B_axion=Ba)
+def u66(M_S):   # C279 electroweak precision: heavy states decouple, (S, T) = (0, 0) up to (M_Z/M_S)^2/pi; 2D chi2 with the PDG correlation
+    R = __import__('regcache').load(); S, sS = R['EW_S'][:2]; T, sT = R['EW_T'][:2]; rho = R['EW_ST_corr'][0]
+    dec = (91.1876/max(M_S, 1e-30))**2/math.pi; ps, pt = (dec - S)/sS, (dec - T)/sT; chi2 = (ps*ps - 2*rho*ps*pt + pt*pt)/(1 - rho*rho)
+    return dict(ST_shift=dec, chi2_ST=chi2, light_EW_precision=L['IN'] if (chi2 < 6.18 and dec < 1e-2) else (L['EDGE'] if chi2 < 11.8 else L['OUT']))
+def u70(M_s_in):   # C279 stellar cooling / SN1987A for the closed-string QCD axion (f_a = M_s as U41); conservative |E/N - 1.92| <= 10
+    R = __import__('regcache').load(); fa = M_s_in; ma = 5.69e-6*(1e12/max(fa, 1e-30)); gag = (1/137.036)/(2*math.pi*max(fa, 1e-30))*10.0
+    return dict(f_a_GeV=fa, m_a_eV=ma, g_agamma_max=gag, light_stellar_axion=L['IN'] if (fa > R['axion_fa_SN1987A'][0] and gag < R['axion_gag_R2'][0]) else L['OUT'])
+def u73(M_s_in):   # C279 black-hole superradiance: stellar-mass BH spins exclude 3e17 < f_a < 1e19 GeV (original); revised excludes m_a <~ 6e-12 eV
+    R = __import__('regcache').load(); fa = M_s_in; lo, hi = R['superrad_fa_lo'][0], R['superrad_fa_hi'][0]; ma = 5.69e-6*(1e12/max(fa, 1e-30))
+    in_orig = lo < fa < hi; in_rev = ma < R['superrad_ma_revised'][0]
+    return dict(superrad_margin=min(lo/fa, fa/hi) if not in_orig else 0.0, light_superradiance=L['OUT'] if (in_orig and in_rev) else (L['EDGE'] if in_orig else L['IN']))
+def u74(sum_mnu_eV):   # C279 KATRIN: m_beta <= sum m_nu; sufficient test
+    R = __import__('regcache').load(); return dict(light_katrin=L['IN'] if sum_mnu_eV < R['katrin_mnu'][0] else L['EDGE'])
 def u11(T_rh):
     x = [math.log(a) for a, _ in pts11]; y = [math.log(b) for _, b in pts11]
     return dict(Br_min=math.exp(float(np.interp(math.log(T_rh), x, y))) if x[0] <= math.log(T_rh) <= x[-1] else float('nan'))
@@ -682,6 +695,10 @@ rows = [
  ('U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)', E('U61', ['m32', 'Vol', 'T_rh', 'knob_zGM', 'knob_B'], ['T_d_vs_mu_era', 'B_today_G', 'axion_energy_nW', 'FIRAS_mu_limit', 'FIRAS_y_limit', 'COB_excess_room_nW', 'light_FIRAS', 'light_IGMF'], u61), 'OPEN'),
  ('U62 DESI DR2 dark energy, three SN sets (C189)', E('U62', ['w0_thread', 'wa_thread'], ['desi_sigma_DESY5', 'desi_sigma_PantheonP', 'desi_sigma_Union3', 'light_desi_dark_energy'], u62), 'OPEN'),
  ('U65 blow-up inflation reference lens (C224, not counted)', E('U65', ['m32', 'Vol', 'gs_m', 'chi'], ['blowup_As_ratio', 'blowup_ns', 'blowup_r', 'light_blowup_cobe', 'light_blowup_ns'], __import__('blowup').u65), 'OPEN'),
+ ('U66 electroweak precision S,T (C279)', E('U66', ['M_S'], ['ST_shift', 'chi2_ST', 'light_EW_precision'], u66), 'OPEN'),
+ ('U70 stellar cooling and SN1987A axion (C279)', E('U70', ['M_s_in'], ['f_a_GeV', 'm_a_eV', 'g_agamma_max', 'light_stellar_axion'], u70), 'OPEN'),
+ ('U73 black-hole superradiance (C279)', E('U73', ['M_s_in'], ['superrad_margin', 'light_superradiance'], u73), 'OPEN'),
+ ('U74 KATRIN m_beta (C279)', E('U74', ['sum_mnu_eV'], ['light_katrin'], u74), 'OPEN'),
  ('U64 portals stay cold after the last reheating (C205)', E('U64', ['eps_D', 'lamHD', 'dD_h', 'dD_e', 'T_d_moduli', 'dD_p'], ['portal_kinetic_ratio', 'eps_max', 'portal_contact_ratio', 'lam_max_contact', 'portal_mixing_ratio', 'lam_max_mixing', 'higgs_mixing_angle', 'light_portal_kinetic', 'light_portal_higgs'], __import__('portal').u64), 'OPEN'),
  ('U63 rolling dark energy through clocks, EP and birefringence (C194)', E('U63', ['w0_thread', 'wa_thread'], ['dphi_MP', 'phidot_per_yr', 'phantom', 'zeta_max_clock', 'zeta_max_EP', 'c_birefringence', 'dphi_nonphantom_MP', 'c_birefringence_nonphantom', 'dilaton_verdict', 'light_scalar_axion', 'light_scalar_dark_energy'], __import__('scalar_lens').u63), 'OPEN'),
  ('U51 growth and G drift', E('U51', ['w0_thread', 'wa_thread'], ['chi2_growth', 'pull_G_drift', 'light_growth', 'light_G_drift'], __import__('interlace').u51), 'OPEN'),
@@ -735,7 +752,7 @@ for name, spec, status in rows:
 for k, (v, _) in DIALS.items(): B.set(**{k: v})
 B.set(H_INF=KC.H_INF, Ginf=decays.GINF)
 mem = M.WheelMemory(os.environ.get('LB_MEM', os.path.join(HERE, 'live_board.sqlite')))
-epochs = {'U65': 1, 'U64': 2, 'U63': 6, 'U62': 6, 'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
+epochs = {'U66': 4, 'U70': 6, 'U73': 6, 'U74': 6, 'U65': 1, 'U64': 2, 'U63': 6, 'U62': 6, 'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
           'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U45': 1, 'U46': 4, 'U47': 4, 'U48': 4, 'U49': 4, 'U50': 4, 'U51': 4, 'U52': 4, 'U53': 4, 'U18': 7, 'U19': 4, 'U20': 4}
 M.instrument(B, mem, epochs, verified={n for n, _, s in rows if s in ('DERIVED', 'CONDITIONAL')})
 

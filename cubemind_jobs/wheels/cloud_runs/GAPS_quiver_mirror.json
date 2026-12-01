@@ -78,8 +78,19 @@
    "status": "UNCONTAINED"
   },
   {
-   "lens": "U40:nu_osc_scale",
+   "lens": "U40:nu_inverse",
    "light": "EDGE",
+   "contained_by": [],
+   "via_knob": [
+    "knob_MN3",
+    "knob_MN2"
+   ],
+   "kind": "derivation - the heavy neutrino partners (G49)",
+   "status": "held by a knob"
+  },
+  {
+   "lens": "U40:nu_osc_scale",
+   "light": "OUT",
    "contained_by": [],
    "via_knob": [
     "knob_MN3",
@@ -409,7 +420,7 @@
   "knob_cpAD": {
    "status": "open",
    "window": [
-    0.001,
+    0.9557176132461008,
     1.0
    ],
    "goalpost": "G24"
@@ -465,8 +476,8 @@
   "knob_MN2": {
    "status": "open",
    "window": [
-    100000000000.0,
-    1000000000000000.0
+    13424469589348.213,
+    15596740779572.898
    ],
    "goalpost": "G49"
   },
@@ -599,7 +610,7 @@
    "status": "open",
    "window": [
     1e-12,
-    1.0
+    9.110270035699162e-06
    ],
    "goalpost": "G44"
   },
@@ -724,7 +735,8 @@
    "id": "G09",
    "name": "neutrino masses",
    "not_in": [
-    "U34:neutrino_mass"
+    "U34:neutrino_mass",
+    "U40:nu_inverse"
    ]
   },
   {
@@ -887,7 +899,7 @@
   ]
  ],
  "counts": {
-  "walls": 32,
+  "walls": 33,
   "uncontained": 3,
   "containers": {
    "n/a": 2,

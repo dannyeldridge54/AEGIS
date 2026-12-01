@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 08:11",
+ "t": "2026-12-01 08:19",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1523,15 +1523,6 @@
    "note": "",
    "prepared": []
   },
-  "A_s: dated 2018-07 - check for a newer measurement (E18)": {
-   "source": "H registry",
-   "kind": "data",
-   "closes": "refresh",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "fibre_ns_benchmark: dated 2008-08 - check for a newer measurement (E18)": {
    "source": "H registry",
    "kind": "data",
@@ -2021,7 +2012,7 @@
   "[container] knob_tauY": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive tauY_derived into [82.92978460356214, 87.1924010767281] (open)",
+   "closes": "derive tauY_derived into [82.92978460356214, 87.80253911083983] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2273,7 +2264,7 @@
   "[container] knob_M1": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive M1_derived into [1006768659.2927225, 1566735643363.887] (open)",
+   "closes": "derive M1_derived into [1006768659.2927225, 1479304941110.2576] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2345,10 +2336,19 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [2.4620638306388694e-15, 0.1] (open)",
+   "closes": "derive mgD_derived into [2.6578084328116975e-15, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "A_s: dated 2018-07 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 08:19",
    "prepared": []
   },
   "U57:cores_ions is OUT": {

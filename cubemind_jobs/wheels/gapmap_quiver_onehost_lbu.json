@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "t": "2026-12-01 08:11",
+ "t": "2026-12-01 08:19",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1496,15 +1496,6 @@
    "note": "",
    "prepared": []
   },
-  "A_s: dated 2018-07 - check for a newer measurement (E18)": {
-   "source": "H registry",
-   "kind": "data",
-   "closes": "refresh",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "fibre_ns_benchmark: dated 2008-08 - check for a newer measurement (E18)": {
    "source": "H registry",
    "kind": "data",
@@ -2268,6 +2259,15 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "A_s: dated 2018-07 - check for a newer measurement (E18)": {
+   "source": "H registry",
+   "kind": "data",
+   "closes": "refresh",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 08:19",
    "prepared": []
   },
   "U65:blowup_ns is EDGE": {

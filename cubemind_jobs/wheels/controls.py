@@ -142,9 +142,16 @@ def c_u10_branching():   # C265 self-check: B_a closed form = moduli_dr.calc's o
         c = MD.calc(1e12, 5e4, 1e9, z=z, zD_ratio=zr); Gd_over_Gv = c['branching']; Ga_over_Gv = c['dN_axion']/MD.pref(106.75)
         from_rates = Ga_over_Gv/(Ga_over_Gv + 1 + Gd_over_Gv); closed = 1/(1 + 2*z*z + 2*(zr*z)**2); out[f'dev_{z}_{zr}'] = abs(from_rates/closed - 1); ok = ok and out[f'dev_{z}_{zr}'] < 1e-12
     return dict(PASS=ok and abs(1/(1 + 2) - 1/3) < 1e-15, **out)
+def c_coverage():   # C279: (a) the f_a -> m_a conversion reproduces PDG's SN1987A pair (4e8 GeV <-> 16 meV) within 15%; (b) the U66 2D chi2 equals a hand computation
+    ma = 5.69e-6*(1e12/4e8); a = abs(ma/0.016 - 1) < 0.15
+    S, sS, T, sT, r = 0.008, 0.071, 0.021, 0.055, 0.92
+    def chi(x, y): ps, pt = (x - S)/sS, (y - T)/sT; return (ps*ps - 2*r*ps*pt + pt*pt)/(1 - r*r)
+    import numpy as _np; C = _np.array([[sS*sS, r*sS*sT], [r*sS*sT, sT*sT]]); hand = [float(_np.array([x - S, y - T]) @ _np.linalg.inv(C) @ _np.array([x - S, y - T])) for x, y in ((0, 0), (0.1, 0.1))]
+    b = all(abs(chi(x, y) - h) < 1e-9*max(1, h) for (x, y), h in zip(((0, 0), (0.1, 0.1)), hand))
+    return dict(PASS=a and b, m_a_at_4e8=ma, chi2_00=hand[0], chi2_11=hand[1])
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

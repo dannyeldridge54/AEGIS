@@ -270,7 +270,9 @@
    "role": "assumption",
    "v0": 1.0,
    "flips": [],
-   "wave": [],
+   "wave": [
+    "U11"
+   ],
    "best_score": 420,
    "reservoir": [
     0.001,
@@ -285,7 +287,9 @@
    ],
    "reach": {
     "geometry": [],
-    "strings": [],
+    "strings": [
+     "T_rh"
+    ],
     "registry": []
    }
   },

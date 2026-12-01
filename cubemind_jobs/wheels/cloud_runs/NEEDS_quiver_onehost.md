@@ -9,7 +9,7 @@
 - knob_tauY: window (87.9, 92.61) -> derive tauY_derived (G33)
 - knob_branch: window (1e-06, 0.003989) -> derive branch_derived (G27)
 - knob_MN3: window (10000000000.0, 1e+17) -> derive MN3_derived (G49)
-- knob_cpAD: window (0.001, 1.0) -> derive cpAD_derived (G24)
+- knob_cpAD: window (0.0387, 1.0) -> derive cpAD_derived (G24)
 - knob_eps_up: window (0.0001, 1.0) -> derive eps_up_derived (G48)
 - knob_eps_down: window (0.0001, 1.0) -> derive eps_down_derived (G48)
 - knob_eps_lepton: window (0.0001, 1.0) -> derive eps_lepton_derived (G48)
@@ -33,7 +33,7 @@
 - knob_beta: window (0.01, 1.0) -> derive beta_derived (G59)
 - knob_W0flux: window (0.5, 1.0) -> derive W0flux_derived (G26)
 - knob_NO3: window (0.5, 64.0) -> derive NO3_derived (G60)
-- knob_EWSB: window (1e-12, 1.0) -> derive EWSB_derived (G44)
+- knob_EWSB: window (1e-12, 7.088e-06) -> derive EWSB_derived (G44)
 - knob_hid: window (0.001, 1000.0) -> derive hid_derived (G61)
 - knob_w0: window (-0.8417, -0.7333) -> derive w0_derived (G62)
 - knob_wa: window (-1.0, -0.5) -> derive wa_derived (G62)
@@ -41,13 +41,13 @@
 - knob_zGM: window (4.12, 10.0) -> derive zGM_derived (G63)
 - knob_zD: window (0.001, 0.08163) -> derive zD_derived (G27)
 - knob_B: window (7.116e-16, 9.935e-10) -> derive B_derived (G64)
-- knob_mgD: window (1.639e-13, 0.1) -> derive mgD_derived (G65)
+- knob_mgD: window (1.518e-13, 0.1) -> derive mgD_derived (G65)
 - knob_M1: EMPTY - no value works; a different mechanism is needed (G24)
 
 ## Breath
 - not solid both ways (two homes or leaning): []
-- couplings between rings (joint breath): ['knob_mgD', 'dark_mismatch']
+- couplings between rings (joint breath): []
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 245, 'working': 1, 'closed': 69}
-## Teething: {}
+## Teething: all PASS

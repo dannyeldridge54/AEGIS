@@ -1,5 +1,5 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_mirror`
-Generated 2026-12-01 08:11 by equation.py from the live wheel. Lights: **{'IN': 100, 'EDGE': 11, 'OUT': 22}**.
+Generated 2026-12-01 08:19 by equation.py from the live wheel. Lights: **{'IN': 100, 'EDGE': 11, 'OUT': 22}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
 One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 22 master choices; everything else flows along strings and is scored by 138 lenses against 108 registry anchors plus 1645 cosmological notes.
@@ -15,8 +15,8 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - unified alpha^-1: **41.3** [string]
 - volume (string units): **7.894e+04** [string]
 - gravitino m_3/2 [GeV]: **4.421e+13** [string]
-- inflation scale H_inf [GeV]: **5.47e+11** [string]
-- reheating T_rh [GeV]: **1.862e+07** [string]
+- inflation scale H_inf [GeV]: **5.513e+11** [string]
+- reheating T_rh [GeV]: **1.884e+07** [string]
 - tensor ratio r: **4.87e-06** [string]
 - soft (superpartner) scale m_3/2 Vol^-p: **2.78e+09 GeV** (p = 0.858, chosen, compass band 0.63-0.75)
 - LVS closure: g_s = 0.12082465578591517 closes the host's chi with Vol (U45 IN); W0 = 20.66900572596758 (band 10-11.4).
@@ -34,7 +34,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - LCDM chi2 1443.5; w0waCDM 1439.6 (w0 -0.949 +- 0.046, wa -0.31 +- 0.19); AIC tie, BIC prefers LCDM.
 - H0 without H0 notes 68.05 +- 0.54: SH0ES tension 4.3 sigma.
 - The reverse thread as a field: best starting height 1.2e-05 (cosmological-constant end), amp <= ~0.13 (sound wall); SN+DESI pull toward thawing, CMB+H0 push back.
-- Inflation: r = 4.9e-06 (monopoles need <= 1.1e-4, N_eff wall 4.9e-6); reheating 1.86e+07 GeV derived from the inflaton decay (kappa assumed 1).
+- Inflation: r = 4.9e-06 (monopoles need <= 1.1e-4, N_eff wall 4.9e-6); reheating 1.88e+07 GeV derived from the inflaton decay (kappa assumed 1).
 
 ## 6. The ledger (what is chosen vs derived)
 - **master** (22): AD_flat_n, W0, beta_dtheta, dD_nu, dark_mismatch, eps_D, eps_centre, fermion_model, g_s, kappa_decay, lamHD, mu_ratio, mu_sign, nu1_cubic_Ms, p, r, tanb_in, theta2_D, theta_a, thread_amp, winding_running, xi_D
@@ -43,7 +43,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - **geometry** (20): NY_d, NY_u, N_O3, Y_massless_clean, bulk_min, d7_tadpole_eff, dPn_available, fS_fold_over_v6, fold_O7_spin, fold_h21m, fold_room_whitney, higgs_genus, higgs_parity, ps_baryon_protected, ps_vectorlike, quiver_singlets, thread_on_visible, visible_local, visible_mode, yukawa_points
 - **string** (72): AD_tuning_P, H_INF, LamD_ratio, M_PS, M_s_in, Omega_mono_in, T_rh, Vol, W0, W0_explicit, W0_m, alphaEM_inv_MZ, alpha_G_inv, chi, dD_a, dD_e, dD_h, dD_p, dN_axion, dN_base, d_a4_aL, fold_tadpole, gs_m, infl_As, infl_ns, kappa_D, knob_B, knob_EWSB, knob_Li7, knob_M1, knob_NO3, knob_OmegaL, knob_S8, knob_W0flux, knob_beta, knob_btau, knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd, knob_eps_down, knob_eps_lepton, knob_eps_up, knob_hid, knob_mgD, knob_n_dark, knob_nuCP, knob_pmns12, knob_pmns13, knob_pmns23, knob_q_down, knob_q_lepton, knob_q_up, knob_zD, knob_zGM, m32, mnu1_pred_eV, nu_m2_knob, nu_m3_knob, ps_coupling_match, ps_first_order, ps_restored, psi_massive, r_infl, room_left, rotation_mechanism, seq_power, thread_static, visible_p, w0_thread, wa_thread, yt_hi
 - **registry** (4): alpha_s_in, m_h, m_t, wino_target_lo
-- Compass bands (C139): W0 9.14..23; g_s 0.1..0.146; thread_amp 1e-06..0.0943; p 0.809..0.896; dark_mismatch 0.00135..0.0101; lamHD 1e-09..0.000447; theta2_D 1e-25..3.99e-20
+- Compass bands (C139): W0 9.21..23.2; g_s 0.1..0.146; thread_amp 1e-06..0.0943; p 0.809..0.896; dark_mismatch 0.00133..0.00999; lamHD 1e-09..0.000433; theta2_D 1e-25..3.99e-20
 
 ## 7. What is still OUT / EDGE
 - U36:birefringence: EDGE
@@ -87,15 +87,15 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 
 ## 8. Referee gates: 91 closed of 133 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
 
-## 9. Open gaps: 167 (register 156 + deep 11); full list in gaps_quiver_mirror.json. Locked forward predictions: PREREG C133 (P1-P10).
+## 9. Open gaps: 166 (register 156 + deep 10); full list in gaps_quiver_mirror.json. Locked forward predictions: PREREG C133 (P1-P10).
 
 ## 10. Derived numbers reported (no lens scores them directly)
 - d_a4_aL: 0.007999
 - visible_budget: 12
 - walls: 2
 - vD_ratio: 1.13e+07
-- m_inflaton: 4.737e+11
-- T_max: 9.8e+10
+- m_inflaton: 4.774e+11
+- T_max: 9.877e+10
 - ps_restored: 0
 - y_nu1: 0.7801
 - mnu1_pred_eV: 1.395e-06
@@ -133,7 +133,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - knob_NO3: window None [n/a] from not a gap on this candidate (the knob moves no lens); goalpost G60
 - knob_EWSB: window [1e-12, 9.110270035699162e-06] [open] from knob fit C162 (rolled with its group held at data centres); goalpost G44
 - knob_M1: window None [empty] from EMPTY: no value of the knob lights its lens; goalpost G24
-- knob_hid: window [0.001, 0.07713032322540446] [open] from lungs C166 (centre-out breath, both ways); goalpost G61
+- knob_hid: window [0.001, 0.07647846536761355] [open] from lungs C166 (centre-out breath, both ways); goalpost G61
 - knob_w0: window [-0.8416666666666668, -0.7333333333333334] [open] from lungs C166 (centre-out breath, both ways); goalpost G62
 - knob_wa: window [-1.0, -0.5] [open] from lungs C166 (centre-out breath, both ways); goalpost G62
 - knob_dark_sign: window [1.0, 1.0] [open] from knob fit C162 (rolled with its group held at data centres); goalpost G27

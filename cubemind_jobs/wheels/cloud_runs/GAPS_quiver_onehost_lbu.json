@@ -639,18 +639,12 @@
   },
   "knob_EWSB": {
    "status": "open",
-   "window": [
-    1e-12,
-    1.0
-   ],
+   "window": null,
    "goalpost": "G44"
   },
   "knob_M1": {
    "status": "open",
-   "window": [
-    10000000.0,
-    100000000000000.0
-   ],
+   "window": null,
    "goalpost": "G24"
   },
   "knob_hid": {

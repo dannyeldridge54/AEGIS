@@ -71,8 +71,8 @@ Counts: {'walls': 35, 'uncontained': 2, 'containers': {'open': 37}, 'assumptions
 | knob_beta | open | [0.16304913087745967, 0.3898281765667724] | G59 |
 | knob_W0flux | open | None | G26 |
 | knob_NO3 | open | None | G60 |
-| knob_EWSB | open | [1e-12, 1.0] | G44 |
-| knob_M1 | open | [10000000.0, 100000000000000.0] | G24 |
+| knob_EWSB | open | None | G44 |
+| knob_M1 | open | None | G24 |
 | knob_hid | open | [0.001, 0.078780298191351] | G61 |
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |

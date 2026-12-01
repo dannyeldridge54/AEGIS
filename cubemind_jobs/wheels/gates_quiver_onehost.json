@@ -1534,7 +1534,7 @@
  "U41:leptogenesis": {
   "gate": "OPEN",
   "checks": {
-   "1 sourced": "registry: beta_iso_axion",
+   "1 sourced": "registry: beta_iso_axion, A_s",
    "2 locked": "C109",
    "3 controlled": "c_field",
    "4 derived": "all inputs derived or data-pinned",

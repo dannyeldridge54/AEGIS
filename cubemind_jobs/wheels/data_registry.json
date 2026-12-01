@@ -739,5 +739,59 @@
   "Cicoli-Burgess-Quevedo 0808.0691 benchmark e-folds for fibre_ns_benchmark (C105 lock, cited in u37)",
   "2008-08",
   "constant: literature benchmark, not data (checked 2026-12)"
+ ],
+ "EW_S": [
+  0.008,
+  0.071,
+  "PDG RPP 2026 SM review Table 10.8 (U=0 fit); corr(S,T) = +0.92",
+  "2026-05"
+ ],
+ "EW_T": [
+  0.021,
+  0.055,
+  "PDG RPP 2026 SM review Table 10.8 (U=0 fit); corr(S,T) = +0.92",
+  "2026-05"
+ ],
+ "EW_ST_corr": [
+  0.92,
+  null,
+  "PDG RPP 2026 SM review Table 10.8 (U=0 fit)",
+  "2026-05"
+ ],
+ "axion_fa_SN1987A": [
+  400000000.0,
+  null,
+  "PDG RPP 2026 axions review Sec. 89: f_a > 4e8 GeV (m_a < 16 meV), indicative",
+  "2026-05"
+ ],
+ "axion_gag_R2": [
+  4.7e-11,
+  null,
+  "PDG RPP 2026 axions review Eq. 89.17 (R2, AGB/HB), 95% upper limit, GeV^-1",
+  "2026-05"
+ ],
+ "superrad_fa_lo": [
+  3e+17,
+  null,
+  "PDG RPP 2026 axions review: stellar-mass BH spins exclude 3e17 < f_a < 1e19 GeV (original analysis)",
+  "2026-05"
+ ],
+ "superrad_fa_hi": [
+  1e+19,
+  null,
+  "PDG RPP 2026 axions review (original analysis upper edge)",
+  "2026-05"
+ ],
+ "superrad_ma_revised": [
+  6e-12,
+  null,
+  "PDG RPP 2026 axions review: revised analysis excludes only m_a <~ 6e-12 eV",
+  "2026-05"
+ ],
+ "katrin_mnu": [
+  0.45,
+  null,
+  "KATRIN 2406.13516 (Science 2025), m_nu < 0.45 eV at 90% CL",
+  "2024-06"
  ]
 }
