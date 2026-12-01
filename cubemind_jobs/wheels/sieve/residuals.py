@@ -72,6 +72,11 @@ class _T(ast.NodeTransformer):
         if isinstance(node, ast.Compare) and len(node.ops) == 1 and type(node.ops[0]).__name__ in OPS: return ('cmp', getattr(node, '_cid', None))
         return ('opaque', None)
     def visit_Compare(self, node):
+        if len(node.ops) > 1 and all(type(o).__name__ in OPS for o in node.ops):
+            parts = []; left = node.left
+            for op, right in zip(node.ops, node.comparators):
+                parts.append(ast.copy_location(ast.Compare(left=left, ops=[op], comparators=[right]), node)); left = right
+            return self.visit(ast.copy_location(ast.BoolOp(op=ast.And(), values=parts), node))
         if len(node.ops) == 1 and type(node.ops[0]).__name__ in OPS:
             cid = self._id(); node._cid = cid
             L_ = node.left
@@ -82,6 +87,23 @@ class _T(ast.NodeTransformer):
             new = ast.Call(ast.Name('_SV_cmp', ast.Load()), [ast.Constant(cid), L_, ast.Constant(type(node.ops[0]).__name__), self.visit(node.comparators[0])], [])
             new._cid = cid; return ast.copy_location(new, node)
         return self.generic_visit(node)
+    def visit_If(self, node):
+        lits = {}
+        for st in node.body:
+            if isinstance(st, ast.Return) and isinstance(st.value, ast.Call) and getattr(st.value.func, 'id', '') == 'dict':
+                for k in st.value.keywords:
+                    if k.arg and k.arg.startswith('light_'):
+                        r = self._role(k.value)
+                        if r in ('IN', 'OUT', 'EDGE'): lits[k.arg] = r
+        test = self.visit(node.test)
+        if lits:
+            iid = self._id(); role = 'OUT' if 'OUT' in lits.values() or 'EDGE' in lits.values() else 'IN'
+            self.t['ifx'][iid] = dict(role=role, struct=self._struct_of(test))
+            for lk in lits:   # the light's tag sees this test whether or not the branch returns
+                test = ast.Call(ast.Name('_SV_withk', ast.Load()), [ast.Constant(lk), ast.Lambda(ast.arguments(posonlyargs=[], args=[], kwonlyargs=[], kw_defaults=[], defaults=[]),
+                                ast.Call(ast.Name('_SV_ifx', ast.Load()), [ast.Constant(iid), test], []))], [])
+                break
+        node.test = test; node.body = [self.visit(s) for s in node.body]; node.orelse = [self.visit(s) for s in node.orelse]; return node
     def visit_IfExp(self, node):
         role = self._role(node.body); test = self.visit(node.test)
         iid = self._id(); self.t['ifx'][iid] = dict(role=role, struct=self._struct_of(test))
@@ -196,6 +218,15 @@ def light_residual(tag, rec, tables, light_value, condition=False):
             p = absv.get(tables['abs_of'][st[1]])
             if p is not None: return dict(kind='condition' if condition else 'pull', residual=p, margin=m, pull=p)
     return dict(kind='condition' if condition else 'bound', residual=softplus(m/0.1), margin=m, pull=None)
+
+def companion(name, outputs, light_value, condition=False):
+    """a unit may emit pull_<light> (signed pull) or margin_<light> (violation margin, > 0 = violated) beside light_<light>"""
+    p, m = outputs.get('pull_' + name), outputs.get('margin_' + name)
+    try:
+        if p is not None and math.isfinite(float(p)): p = float(p); return dict(kind='condition' if condition else 'pull', residual=p, margin=margin(abs(p), 'LtE', 2.0), pull=p, note='companion')
+        if m is not None and math.isfinite(float(m)): m = float(m); return dict(kind='condition' if condition else 'bound', residual=softplus(m/0.1), margin=m, pull=None, note='companion')
+    except (TypeError, ValueError): pass
+    return None
 
 def checked(res, light_value):
     """attribution guard: a residual whose IN/not-IN sign disagrees with the light it explains was read from the wrong test -> discrete (counted)"""

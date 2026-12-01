@@ -135,7 +135,12 @@ class Core:
             if n.startswith('SV:') and '_res' in o: R[f"{n}:{o['_light']}"] = o['_res']; continue
             u = n.split()[0]; cond = u in GT.INTERNAL
             for k, x in o.items():
-                if k.startswith('light_'): R[f'{u}:{k[6:]}'] = RS.checked(RS.light_residual(k, recs.get(n, {}), self.tables, x, condition=cond), x)
+                if k.startswith('light_'):
+                    r_ = RS.checked(RS.light_residual(k, recs.get(n, {}), self.tables, x, condition=cond), x)
+                    if r_['kind'] == 'discrete':
+                        cp = RS.companion(k[6:], o, x, cond)
+                        if cp is not None: r_ = RS.checked(cp, x)
+                    R[f'{u}:{k[6:]}'] = r_
         return dict(lights=L, scored=Ld, score=score, residuals=R, na=sorted(na), crash=crash, values=vals, dials=d)
 
 def parity(cands=('quiver_onehost_lbu', 'quiver_onehost', 'quiver_onehost_bu', 'quiver_mirror')):
