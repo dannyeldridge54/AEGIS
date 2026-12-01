@@ -3307,3 +3307,8 @@ Each bond was scanned with everything else held at the record. The window is whe
   - dark energy and the data tensions meet only at the nuclei/Λ unit (U44).
 - **Reading:** the centre is the hub. Deriving W0 (the flux solve, G13/G26) would act on every wall at once.
 - The colour-band column is an analogy lens only.
+
+## C312: dark-energy thread decaying into dark matter, one rate for two knobs (2026-12-01): MISS
+- The locked direction (vacuum → dark matter) only makes the fit worse.
+- The reverse (dark matter → vacuum, ξ = −0.11) moves the result from (−0.55, −1.26) to (−0.66, −0.51). That is closer to the data (−0.79, −0.79) but still outside the box.
+- A constant-rate exchange cannot replace w0 and wa. The knobs stay.
