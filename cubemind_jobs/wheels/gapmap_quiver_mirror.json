@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-11-30 18:21",
+ "t": "2026-11-30 18:26",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1553,7 +1553,7 @@
   "[container] knob_MN3": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN3_derived into [5398672524553.653, 5946663752328.585] (open)",
+   "closes": "derive MN3_derived into [5391926397235.804, 5916345402752.387] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1562,7 +1562,7 @@
   "[container] knob_cpAD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive cpAD_derived into [0.8509116391455704, 1.0] (open)",
+   "closes": "derive cpAD_derived into [0.8428478892529971, 1.0] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1625,7 +1625,7 @@
   "[container] knob_MN2": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive MN2_derived into [12750931187148.52, 14631050657305.557] (open)",
+   "closes": "derive MN2_derived into [12574334992240.324, 14505815963471.875] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1787,7 +1787,7 @@
   "[container] knob_hid": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive hid_derived into [0.001, 0.5281844616643813] (open)",
+   "closes": "derive hid_derived into [0.001, 0.531880488211519] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
