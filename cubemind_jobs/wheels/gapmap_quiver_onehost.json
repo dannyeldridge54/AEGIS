@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 13:18",
+ "t": "2026-12-01 13:22",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1468,6 +1468,15 @@
    "source": "J crash",
    "kind": "wiring",
    "closes": "guard the unit against that input",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "braid.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
    "goalpost": null,
    "status": "open",
    "note": "",
