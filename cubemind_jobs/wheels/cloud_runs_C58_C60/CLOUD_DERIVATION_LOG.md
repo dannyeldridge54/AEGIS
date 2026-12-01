@@ -1610,3 +1610,24 @@ On the wheel as **U57** (inputs dD_e, dD_a, dD_p; lights cores, cluster). The co
 - (4) α_D ≈ 0.0078 is below 0.03, so leftover dark ions could add low-velocity scattering. That is not modelled; it is a caveat.
 
 Engine: U57 is on the dark lane (epoch 6, T ~ 1e-13 GeV), with a gates LOCK and CONTROL. NEEDS will list U57:cores, and the knob is dark_mismatch.
+
+## C180 D1 — leftover dark ions change the picture (exploratory, post-lock; 2026-11-30)
+- The field's dark matter is heavy and sparse, so dark recombination freezes out early.
+  - At the derived r it stays 99% ionized: a dark plasma, not dark atoms.
+  - Solver: Kaplan et al. 0909.0753. Its control on our hydrogen gives 4e-5, below the real 2e-4 as expected for C = 1.
+- Coulomb scattering goes as v^-4, so it is naturally large in dwarfs and tiny in clusters.
+- With ions included, the core window moves to r = 4.2e5 – 1.06e6:
+  - dark hydrogen mass 3.0–7.5 TeV
+  - σ/m ≈ 2.3 cm²/g at 30 km/s
+  - 2e-6 cm²/g at 1000 km/s
+- Required mismatch Δ = 7e-5 to 5e-4, i.e. r within ×46–116 of the derived value.
+  - The atoms-only window needed Δ ~ 1e-8, so the tuning drops by about four orders of magnitude.
+  - The derived r (Δ = 1) is still OUT: σ/m(30) ≈ 5e-6.
+- A fully ionized plasma at the derived r gives at most ~1e-3 cm²/g in any channel, so ions alone can't rescue Δ = 1.
+- Caveats, not modelled:
+  - Collective plasma instabilities in merging clusters, which can be far stronger than two-body Coulomb and may close this window.
+  - Dark acoustic oscillations.
+- Engine:
+  - U57 now takes dD_h and reports dark_ionized, sidm_*_ions and the light cores_ions.
+  - New controls c_sidm and c_dark_ions are in controls.py (now 16).
+  - The fast track lost a duplicate knots pass. knots and needs now run per candidate in parallel with their own caches, each turn prints a timing line, and the worker pool is closed before a reload (no more leaked semaphores).

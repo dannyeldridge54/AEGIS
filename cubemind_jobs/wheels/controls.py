@@ -78,9 +78,13 @@ def c_adgen():        # C155: Fujii-Hamaguchi-Yanagida benchmark reproduced; han
     import adgen as AD; r = AD.control(); return dict(PASS=r['PASS'], hand_over_target=r['r']['hand_over_target'])
 def c_dark_radiation():   # C152: r = 1 full mirror reproduces D1646 case A (dN_eff 7.40)
     import darkmirror as DM; v = DM.dark_radiation(1.0)['dNeff']; return dict(PASS=abs(v - 7.403) < 0.01, dNeff=v)
+def c_sidm():   # C180: dark-atom transport fit wired right (energy map, unit routes, fit limit)
+    import darkmirror as DM; r = DM.sidm_control(); return dict(PASS=r['all'], E_ratio=r['E_ratio'])
+def c_dark_ions():   # C180 D1: recombination solver on our hydrogen, C=1 -> below the real 2e-4
+    import darkmirror as DM; r = DM.ionization_control(); return dict(PASS=r['ok'], X_ours=r['X_ours'])
 if __name__ == '__main__':
     res = {}
-    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation):
+    for f in (c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions):
         try: r = f()
         except Exception as e: r = dict(PASS=False, error=repr(e))
         res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")

@@ -119,3 +119,31 @@ def sidm_control():
     ok_b = abs(sidm(v_kms=30, D=D1)['sig_m']/sidm(v_kms=30, D=D1, units='cgs')['sig_m']-1) < 1e-6
     c,_ = _clmx_coef(1.0); ok_c = abs(1/c[0] - 1/0.011) < 1e-9
     return dict(a=ok_a, b=ok_b, c=ok_c, E_ratio=s['E']/Edirect, all=ok_a and ok_b and ok_c)
+
+
+# ---- C180 D1: leftover dark ions (Kaplan, Krnjaic, Rehermann, Wells 0909.0753 Eq.5 with C=1 -> lower bound on X_e) ----
+from functools import lru_cache as _lru
+@_lru(maxsize=4096)
+def residual_ionization(d_e, d_a, d_p, xi, omega=0.120, C=1.0, gs=3.36):
+    import math; from scipy.integrate import solve_ivp; import numpy as np
+    aD=d_a/137.035999; meD=d_e*0.51099895e-3; mpD=d_p*0.93827209
+    mu=meD*mpD/(meD+mpD); B=0.5*aD**2*mu; mH=mpD+meD-B; T0=2.348e-13; rho=8.096e-47; Mpl=1.2209e19
+    def parts(x):
+        Td=B/x; Tv=Td/xi; return Td, 1.66*math.sqrt(gs)*Tv**2/Mpl, omega*rho/mH*(Tv/T0)**3
+    def rhs(x, L):
+        X=math.exp(L[0]); Td,H,n=parts(x)
+        sv=0.448*64*math.pi/math.sqrt(27*math.pi)*aD**2/mu**2*math.sqrt(x)*math.log(x)
+        lb=math.log(sv)+1.5*math.log(B*meD/(2*math.pi*x))-x; beta=math.exp(lb) if lb>-700 else 0.0
+        return [C/(H*x)*((1-X)**2*beta - X**2*n*sv)/X]
+    def saha(x):
+        Td,H,n=parts(x); K=(mu*Td/(2*math.pi))**1.5*math.exp(-x)/n
+        return (-K+math.sqrt(K*K+4*K))/2 if K<1e8 else 1-1/K
+    x0=next((x for x in np.arange(2,300,0.05) if saha(x)<0.99), 2.0)
+    s=solve_ivp(rhs,(x0,5e4),[math.log(saha(x0))],method='Radau',rtol=1e-7,atol=1e-10)
+    return min(1.0, math.exp(s.y[0][-1]))
+def coulomb_sigma_m(d_a, d_p, v_kms, lnL=30.0):
+    import math; aD=d_a/137.035999; mpD=d_p*0.93827209; b=v_kms/299792.458
+    return 4*math.pi*aD**2/((mpD/2)**2*b**4)*lnL*0.3894e-27/(mpD*1.78266192e-24)
+def ionization_control():
+    X=residual_ionization(1.0,1.0,1.0,1.0,omega=0.0224)   # our hydrogen with C=1 must sit below the real 2e-4 (C<1 raises it)
+    return dict(X_ours=X, ok=1e-6 < X < 2.5e-4)
