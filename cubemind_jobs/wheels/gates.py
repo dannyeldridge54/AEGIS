@@ -96,3 +96,13 @@ if __name__ == '__main__':
     print('closed:', closed)
     for k, v in sorted(C.items(), key=lambda kv: len(kv[1]['open_slits'])):
         if v['gate'] == 'OPEN' and len(v['open_slits']) <= 2: print(f'  nearly closed {k}: open {v["open_slits"]} -> {v["cups"]}')
+
+# M2 (plan 16.2, 2026-12-01): units from before the lock regime. LOCK_OLD cites the log's prereg ids; LEGACY lists units born in exploratory entries
+# (no prereg). Their lights are scored today, but nothing about them was locked in advance; the inventory lists them separately instead of as loose ends.
+LOCK_OLD = {'U22': 'C45 (PREREG 62f3421a, log)', 'U13w': 'C47 (PREREG d83f3477, log)', 'U25': 'C52 (PREREG afb609d1, log)', 'U24': 'C51/C144 (PREREG ca1f50ca; PREREG_C144)',
+            'U6': 'C255 (PREREG_C255_U6_REFINED)', 'U9w': 'C231 (PREREG_C231_U9W_WINDOW)', 'U37': 'C105 (PREREG_C105_fold_fibre_inflation)', 'U56': 'C176 (PREREG_C176_EVERYDAY_NUCLEONS)',
+            'U28': 'C237 (PREREG_C237_STABILITY_BOUND, the stability bound part)', 'U36': 'C162 (PREREG_C162_KNOBS_EVERY_GAP, the knob containers)'}
+LEGACY = {u: 'exploratory origin (' + c + ', no prereg); scored since the C162/C281 rules' for u, c in (('U12h', 'C57/C63'), ('U12t', 'E-rule era'), ('U13', 'E-rule era'), ('U13w0', 'C47 era'),
+          ('U16', 'E-rule era'), ('U18', 'D1627/D1636'), ('U19', 'C55'), ('U20', 'C158'), ('U23', 'C49'), ('U26', 'C56'), ('U27', 'C58'), ('U29', 'C71'), ('U30', 'C79'), ('U31', 'C93/C95'),
+          ('U32', 'C96'), ('U33', 'C97'), ('U34', 'C98'), ('U35', 'C99'), ('U38', 'C107'), ('U45', 'C116'), ('U47', 'C118'), ('U61', 'C189'), ('U62', 'C189'))}
+for _u, _c in LOCK_OLD.items(): LOCK.setdefault(_u, _c)

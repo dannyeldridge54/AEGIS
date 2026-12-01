@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 10:28",
- "code_sig": "475d1c2096054f86",
+ "generated": "2026-12-01 10:31",
+ "code_sig": "04efb500343fb23b",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -3858,7 +3858,7 @@
      "score": 12
     },
     "kept": false,
-    "seconds": 2.9,
+    "seconds": 3.6,
     "evals": 171
    },
    "ledger": {
@@ -4913,7 +4913,7 @@
       "lock": "C114",
       "control": "fermion.control",
       "epoch": 4,
-      "code_hash": "bc4ca6a905"
+      "code_hash": "57044054dc"
      },
      "U41": {
       "inputs": [
@@ -5548,7 +5548,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "8672d5698d"
+      "code_hash": "a85ee1515d"
      }
     },
     "unit_edges": [
@@ -9712,7 +9712,7 @@
      "score": 56
     },
     "kept": false,
-    "seconds": 2.9,
+    "seconds": 3.6,
     "evals": 183
    },
    "ledger": {
@@ -10769,7 +10769,7 @@
       "lock": "C114",
       "control": "fermion.control",
       "epoch": 4,
-      "code_hash": "bc4ca6a905"
+      "code_hash": "57044054dc"
      },
      "U41": {
       "inputs": [
@@ -11404,7 +11404,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "8672d5698d"
+      "code_hash": "a85ee1515d"
      }
     },
     "unit_edges": [
@@ -15538,7 +15538,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 3.2,
+    "seconds": 3.3,
     "evals": 171
    },
    "ledger": {
@@ -16599,7 +16599,7 @@
       "lock": "C114",
       "control": "fermion.control",
       "epoch": 4,
-      "code_hash": "bc4ca6a905"
+      "code_hash": "57044054dc"
      },
      "U41": {
       "inputs": [
@@ -17234,7 +17234,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "8672d5698d"
+      "code_hash": "a85ee1515d"
      }
     },
     "unit_edges": [
@@ -21254,7 +21254,7 @@
      "score": 148
     },
     "kept": false,
-    "seconds": 3.0,
+    "seconds": 2.7,
     "evals": 173
    },
    "ledger": {
@@ -22319,7 +22319,7 @@
       "lock": "C114",
       "control": "fermion.control",
       "epoch": 4,
-      "code_hash": "bc4ca6a905"
+      "code_hash": "57044054dc"
      },
      "U41": {
       "inputs": [
@@ -22954,7 +22954,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "8672d5698d"
+      "code_hash": "a85ee1515d"
      }
     },
     "unit_edges": [

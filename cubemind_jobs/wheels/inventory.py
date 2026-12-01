@@ -183,8 +183,9 @@ def build(cand):
     # ---- loose ends (what the null check must drive to zero or explain)
     lo = inv['loose'] = {}
     lo['unproduced_inputs'] = sorted({f'{u}:{i}' for u, x in inv['units'].items() for i in x['inputs'] if i not in produced})
-    lo['lights_without_lock'] = sorted(u for u, x in inv['units'].items() if x['lights'] and not x['lock'] and not x['knob_unit'])
-    lo['lights_without_control'] = sorted(u for u, x in inv['units'].items() if x['lights'] and not x['control'] and not x['knob_unit'])
+    lo['lights_without_lock'] = sorted(u for u, x in inv['units'].items() if x['lights'] and not x['lock'] and not x['knob_unit'] and u not in getattr(GT, 'LEGACY', {}))
+    lo['legacy_exploratory_units'] = sorted(u for u, x in inv['units'].items() if x['lights'] and not x['lock'] and u in getattr(GT, 'LEGACY', {}))
+    lo['lights_without_control'] = sorted(u for u, x in inv['units'].items() if x['lights'] and not x['control'] and not x['knob_unit'] and u not in getattr(GT, 'LEGACY', {}))
     lo['data_unread'] = sorted(k for k, x in inv['data'].items() if not x['readers'] and not x.get('read_elsewhere') and not x['context'] and not x['retired'])
     lo['data_read_only_outside_units'] = sorted(f"{k}<-{x['read_elsewhere']}" for k, x in inv['data'].items() if not x['readers'] and x.get('read_elsewhere'))
     lo['data_undated'] = sorted(k for k, x in inv['data'].items() if not x['date'] and not x['retired'])

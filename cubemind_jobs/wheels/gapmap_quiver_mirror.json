@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-12-01 10:29",
+ "t": "2026-12-01 10:34",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -435,6 +435,15 @@
    "prepared": []
   },
   "lamHD is chosen, not derived": {
+   "source": "B chosen",
+   "kind": "derivation",
+   "closes": "derive from the host / dynamics",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "lepton_circulant is chosen, not derived": {
    "source": "B chosen",
    "kind": "derivation",
    "closes": "derive from the host / dynamics",

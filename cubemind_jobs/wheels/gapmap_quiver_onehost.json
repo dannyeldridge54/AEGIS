@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-12-01 10:29",
+ "t": "2026-12-01 10:34",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -453,6 +453,15 @@
    "prepared": []
   },
   "lamHD is chosen, not derived": {
+   "source": "B chosen",
+   "kind": "derivation",
+   "closes": "derive from the host / dynamics",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "lepton_circulant is chosen, not derived": {
    "source": "B chosen",
    "kind": "derivation",
    "closes": "derive from the host / dynamics",
@@ -2941,8 +2950,8 @@
    "kind": "derivation",
    "closes": "dP3 quiver spectrum and anomalies on a723d5aa1c7b:x2",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G56 closed",
+   "status": "closed",
+   "note": "opened when G56 closed | closed by the wheel 2026-12-01 10:34",
    "prepared": []
   },
   "[G56 opened] LVS closure with a723 chi (72) and its room (136)": {
@@ -2950,8 +2959,8 @@
    "kind": "derivation",
    "closes": "LVS closure with a723 chi (72) and its room (136)",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G56 closed",
+   "status": "closed",
+   "note": "opened when G56 closed | closed by the wheel 2026-12-01 10:34",
    "prepared": []
   },
   "[G56 opened] D7 placement for 24 + mirror D7s within room 136": {
@@ -2959,8 +2968,8 @@
    "kind": "derivation",
    "closes": "D7 placement for 24 + mirror D7s within room 136",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G56 closed",
+   "status": "closed",
+   "note": "opened when G56 closed | closed by the wheel 2026-12-01 10:34",
    "prepared": []
   },
   "[G56 opened] unification for the SM-like quiver at dP3 (G33)": {
@@ -2968,8 +2977,8 @@
    "kind": "derivation",
    "closes": "unification for the SM-like quiver at dP3 (G33)",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G56 closed",
+   "status": "closed",
+   "note": "opened when G56 closed | closed by the wheel 2026-12-01 10:34",
    "prepared": []
   },
   "[G56 opened] U(1) mass matrix on a723 (which combination is hypercharge)": {
@@ -2977,8 +2986,8 @@
    "kind": "derivation",
    "closes": "U(1) mass matrix on a723 (which combination is hypercharge)",
    "goalpost": null,
-   "status": "open",
-   "note": "opened when G56 closed",
+   "status": "closed",
+   "note": "opened when G56 closed | closed by the wheel 2026-12-01 10:34",
    "prepared": []
   }
  }
