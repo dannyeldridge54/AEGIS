@@ -1,5 +1,5 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_onehost`
-Generated 2026-12-01 04:53 by equation.py from the live wheel. Lights: **{'IN': 89, 'EDGE': 12, 'OUT': 24}**.
+Generated 2026-12-01 05:01 by equation.py from the live wheel. Lights: **{'IN': 89, 'EDGE': 12, 'OUT': 24}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
 One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 20 master choices; everything else flows along strings and is scored by 130 lenses against 105 registry anchors plus 1645 cosmological notes.
