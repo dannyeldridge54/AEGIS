@@ -7,9 +7,9 @@
    {
     "p_D": 0.5,
     "r": 399773845.261316,
-    "dark_proton_GeV": 2638507.3787246854,
-    "score": 192,
-    "not_in": 15,
+    "dark_proton_GeV": 3637941.991877976,
+    "score": 136,
+    "not_in": 13,
     "U57": {
      "U57:cores": "OUT",
      "U57:cores_ions": "OUT",
@@ -18,14 +18,14 @@
     },
     "broke": [],
     "one_asym_needs_dp": 5.4,
-    "d_p": 2812907.6532246117
+    "d_p": 3878402.976415753
    },
    {
     "p_D": 0.75,
     "r": 24892292.45133262,
-    "dark_proton_GeV": 164289.1301787953,
-    "score": 192,
-    "not_in": 15,
+    "dark_proton_GeV": 226519.86130712688,
+    "score": 136,
+    "not_in": 13,
     "U57": {
      "U57:cores": "OUT",
      "U57:cores_ions": "OUT",
@@ -34,30 +34,14 @@
     },
     "broke": [],
     "one_asym_needs_dp": 5.4,
-    "d_p": 175148.32641662614
+    "d_p": 241492.38945322696
    },
    {
     "p_D": 1.0,
     "r": 1549941.8754562251,
-    "dark_proton_GeV": 10229.616378011086,
-    "score": 180,
-    "not_in": 15,
-    "U57": {
-     "U57:cores": "OUT",
-     "U57:cores_ions": "EDGE",
-     "U57:plasma": "IN",
-     "U57:cluster": "IN"
-    },
-    "broke": [],
-    "one_asym_needs_dp": 5.4,
-    "d_p": 10905.774390203716
-   },
-   {
-    "p_D": 1.25,
-    "r": 96508.58079823626,
-    "dark_proton_GeV": 636.9566332683593,
-    "score": 192,
-    "not_in": 15,
+    "dark_proton_GeV": 14104.47106665165,
+    "score": 136,
+    "not_in": 13,
     "U57": {
      "U57:cores": "OUT",
      "U57:cores_ions": "OUT",
@@ -66,14 +50,30 @@
     },
     "broke": [],
     "one_asym_needs_dp": 5.4,
-    "d_p": 679.0582444225579
+    "d_p": 15036.749538008156
+   },
+   {
+    "p_D": 1.25,
+    "r": 96508.58079823626,
+    "dark_proton_GeV": 878.22808526395,
+    "score": 136,
+    "not_in": 13,
+    "U57": {
+     "U57:cores": "OUT",
+     "U57:cores_ions": "OUT",
+     "U57:plasma": "IN",
+     "U57:cluster": "IN"
+    },
+    "broke": [],
+    "one_asym_needs_dp": 5.4,
+    "d_p": 936.2772764007996
    },
    {
     "p_D": 1.5,
     "r": 6009.197064211294,
-    "dark_proton_GeV": 39.66070062379454,
-    "score": 176,
-    "not_in": 14,
+    "dark_proton_GeV": 54.68369328432278,
+    "score": 120,
+    "not_in": 12,
     "U57": {
      "U57:cores": "IN",
      "U57:cores_ions": "OUT",
@@ -82,14 +82,14 @@
     },
     "broke": [],
     "one_asym_needs_dp": 5.4,
-    "d_p": 42.28219682707307
+    "d_p": 58.298180473691666
    },
    {
     "p_D": 2.0,
     "r": 23.297937766793055,
     "dark_proton_GeV": 2.1739451790346562,
-    "score": 224,
-    "not_in": 17,
+    "score": 168,
+    "not_in": 15,
     "U57": {
      "U57:cores": "OUT",
      "U57:cores_ions": "OUT",
@@ -114,8 +114,8 @@
    {
     "p_D": 0.5,
     "r": 713528485.2882546,
-    "dark_proton_GeV": 4709288.002902481,
-    "score": 92,
+    "dark_proton_GeV": 6493109.216123117,
+    "score": 68,
     "not_in": 8,
     "U57": {
      "U57:cores": "OUT",
@@ -125,13 +125,13 @@
     },
     "broke": [],
     "one_asym_needs_dp": 5.4,
-    "d_p": 5020562.90288111
+    "d_p": 6922291.275184561
    },
    {
     "p_D": 0.75,
     "r": 48932190.27289168,
-    "dark_proton_GeV": 322952.45580108505,
-    "score": 92,
+    "dark_proton_GeV": 445282.9314833143,
+    "score": 68,
     "not_in": 8,
     "U57": {
      "U57:cores": "OUT",
@@ -141,13 +141,13 @@
     },
     "broke": [],
     "one_asym_needs_dp": 5.4,
-    "d_p": 344298.9933913487
+    "d_p": 474715.2787668596
    },
    {
     "p_D": 1.0,
     "r": 3355660.347512533,
-    "dark_proton_GeV": 22147.358293582718,
-    "score": 92,
+    "dark_proton_GeV": 30536.50916236405,
+    "score": 68,
     "not_in": 8,
     "U57": {
      "U57:cores": "OUT",
@@ -157,29 +157,29 @@
     },
     "broke": [],
     "one_asym_needs_dp": 5.4,
-    "d_p": 23611.25617652742
+    "d_p": 32554.913819151443
    },
    {
     "p_D": 1.25,
     "r": 230123.69372940573,
-    "dark_proton_GeV": 1518.8163786140778,
-    "score": 92,
+    "dark_proton_GeV": 2094.1256129375925,
+    "score": 56,
     "not_in": 8,
     "U57": {
      "U57:cores": "OUT",
-     "U57:cores_ions": "OUT",
+     "U57:cores_ions": "EDGE",
      "U57:plasma": "IN",
      "U57:cluster": "IN"
     },
     "broke": [],
     "one_asym_needs_dp": 5.4,
-    "d_p": 1619.2072266674604
+    "d_p": 2232.543297374832
    },
    {
     "p_D": 1.5,
     "r": 15781.369069405659,
-    "dark_proton_GeV": 104.15703585807735,
-    "score": 92,
+    "dark_proton_GeV": 143.6104585315915,
+    "score": 68,
     "not_in": 8,
     "U57": {
      "U57:cores": "OUT",
@@ -189,13 +189,13 @@
     },
     "broke": [],
     "one_asym_needs_dp": 5.4,
-    "d_p": 111.04161605338737
+    "d_p": 153.10283425542804
    },
    {
     "p_D": 2.0,
     "r": 74.2183605946321,
     "dark_proton_GeV": 2.992682829863225,
-    "score": 124,
+    "score": 100,
     "not_in": 10,
     "U57": {
      "U57:cores": "OUT",

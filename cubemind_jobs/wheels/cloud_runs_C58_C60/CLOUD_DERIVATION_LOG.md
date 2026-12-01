@@ -2073,3 +2073,7 @@ What checked out:
   - On the mirror, the modulus decays before the inflaton reheating once z > 10.6 (one-host z > 19.9). So the C186 split argument holds only for **4.1 ≤ z ≤ 10.6** on the mirror. The fitted point fell outside that range; the knob_zGM box needs an upper wall from U60 (next tick).
   - Changes from the last count: +2 on the mirror and +1 on the one-host. They come from the honest fixes (U63 phantom EDGE, U60 can fail, U59 tighter allowance), not new physics failures.
 - Loop tick (22:19): U60 moduli_last is IN at the fitted knobs with the base master dials (T_d 7.9e6 < T_rh 1.86e7 at z = 6.4), so its OUT in the refit comes from the fitted master dials (W0/g_s/p move m32, Vol, T_rh). fit-all now saves the full state so this can be traced next tick.
+- **C199 addendum: C192 re-run** with the uud dark proton and the TYZ Yukawa scattering (at the refit state).
+  - **Mirror:** p_D = 1 is now OUT. Its EDGE in C192 came from the old Coulomb log and the uuu proton. **p_D = 3/2 keeps cores IN** (atoms) with a **55 GeV** dark proton (was 40 GeV); cores_ions stay OUT.
+  - **One-host:** **p_D = 5/4 gives cores_ions EDGE** (r = 2.3e5, m_pD = 2.1 TeV). It was OUT before.
+  - The C192 verdict stays EDGE overall, but the EDGE moved from the mirror at p_D = 1 to the one-host at p_D = 5/4. r still moves only the dark-side lights.
