@@ -311,12 +311,14 @@
   {
    "lens": "U57:plasma",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_mgD"
+   ],
    "via_knob": [
     "knob_mgD"
    ],
    "kind": "mechanism - a dark photon mass screens the dark plasma (G65)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U58:drift",
@@ -346,23 +348,27 @@
   {
    "lens": "U60:moduli_split",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_zD"
+   ],
    "via_knob": [
     "knob_zGM",
     "knob_zD"
    ],
    "kind": "derivation - Giudice-Masiero z and the dark coupling (G63/G27)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U61:IGMF",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_B"
+   ],
    "via_knob": [
     "knob_B"
    ],
    "kind": "mechanism - magnetogenesis at a flip (G64)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U62:desi_dark_energy",
@@ -443,8 +449,8 @@
   "knob_q_down": {
    "status": "open",
    "window": [
-    0.6341220619988909,
-    0.6508195888429555
+    0.6382558461090243,
+    0.6424165779822041
    ],
    "goalpost": "G48"
   },
@@ -639,22 +645,34 @@
   },
   "knob_zGM": {
    "status": "open",
-   "window": null,
+   "window": [
+    0.3,
+    10.0
+   ],
    "goalpost": "G63"
   },
   "knob_zD": {
    "status": "open",
-   "window": null,
+   "window": [
+    0.001,
+    0.08163333800981713
+   ],
    "goalpost": "G27"
   },
   "knob_B": {
    "status": "open",
-   "window": null,
+   "window": [
+    7.115772151511247e-16,
+    9.934858373986664e-10
+   ],
    "goalpost": "G64"
   },
   "knob_mgD": {
    "status": "open",
-   "window": null,
+   "window": [
+    1.8982681383147934e-15,
+    0.1
+   ],
    "goalpost": "G65"
   }
  },

@@ -2,7 +2,7 @@
  "quiver_mirror": {
   "T1 controls": {
    "PASS": true,
-   "detail": "21/21 PASS "
+   "detail": "22/22 PASS "
   },
   "T2 wiring": {
    "PASS": true,
@@ -40,7 +40,7 @@
  "quiver_onehost": {
   "T1 controls": {
    "PASS": true,
-   "detail": "21/21 PASS "
+   "detail": "22/22 PASS "
   },
   "T2 wiring": {
    "PASS": true,

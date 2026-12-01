@@ -206,10 +206,12 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.7953778425396211,
-   1.3950461444238926
+   0.6815370216666262,
+   1.3845407316883587
   ],
   "ties": [
+   "U13:stability",
+   "U38:soft_scale",
    "U48:self_interaction",
    "U56:alpha_MZ"
   ],
@@ -233,7 +235,7 @@
   "kind": "compass",
   "target": null,
   "band": [
-   7.947281098003319e-06,
+   6.402314429379943e-06,
    1.0
   ],
   "ties": [

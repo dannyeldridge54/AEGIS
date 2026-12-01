@@ -14,7 +14,7 @@
 - knob_eps_down: window (0.0001, 1.0) -> derive eps_down_derived (G48)
 - knob_eps_lepton: window (0.05067, 0.0684) -> derive eps_lepton_derived (G48)
 - knob_q_up: window (1.071, 1.095) -> derive q_up_derived (G48)
-- knob_q_down: window (0.6341, 0.6508) -> derive q_down_derived (G48)
+- knob_q_down: window (0.6383, 0.6424) -> derive q_down_derived (G48)
 - knob_q_lepton: window (0.741, 0.7625) -> derive q_lepton_derived (G48)
 - knob_MN2: window (19430000000000.0, 22410000000000.0) -> derive MN2_derived (G49)
 - knob_btau: window (1.215, 2.214) -> derive btau_derived (G48)
@@ -38,15 +38,15 @@
 - knob_w0: window (-0.8417, -0.7333) -> derive w0_derived (G62)
 - knob_wa: window (-1.0, -0.5) -> derive wa_derived (G62)
 - knob_dark_sign: window (1.0, 1.0) -> derive dark_sign_derived (G27)
-- knob_zGM: window None -> derive zGM_derived (G63)
-- knob_zD: window None -> derive zD_derived (G27)
-- knob_B: window None -> derive B_derived (G64)
-- knob_mgD: window None -> derive mgD_derived (G65)
+- knob_zGM: window (0.3, 10.0) -> derive zGM_derived (G63)
+- knob_zD: window (0.001, 0.08163) -> derive zD_derived (G27)
+- knob_B: window (7.116e-16, 9.935e-10) -> derive B_derived (G64)
+- knob_mgD: window (1.898e-15, 0.1) -> derive mgD_derived (G65)
 - knob_M1: EMPTY - no value works; a different mechanism is needed (G24)
 
 ## Breath
 - not solid both ways (two homes or leaning): ['W0']
-- couplings between rings (joint breath): ['W0', 'knob_MN3', 'knob_cpAD', 'p']
+- couplings between rings (joint breath): ['W0', 'knob_MN3', 'knob_cpAD', 'p', 'knob_mgD']
 - containers pressed against their box edge (box may be too small): []
 
 ## Gap map: {'open': 229, 'working': 1, 'closed': 39}

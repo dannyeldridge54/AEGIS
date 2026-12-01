@@ -1,5 +1,5 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_onehost`
-Generated 2026-11-30 21:07 by equation.py from the live wheel. Lights: **{'IN': 89, 'EDGE': 11, 'OUT': 20}**.
+Generated 2026-11-30 21:26 by equation.py from the live wheel. Lights: **{'IN': 89, 'EDGE': 11, 'OUT': 20}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
 One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 19 master choices; everything else flows along strings and is scored by 123 lenses against 105 registry anchors plus 1645 cosmological notes.
@@ -43,7 +43,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - **geometry** (20): NY_d, NY_u, N_O3, Y_massless_clean, bulk_min, d7_tadpole_eff, dPn_available, fS_fold_over_v6, fold_O7_spin, fold_h21m, fold_room_whitney, higgs_genus, higgs_parity, ps_baryon_protected, ps_vectorlike, quiver_singlets, thread_on_visible, visible_local, visible_mode, yukawa_points
 - **string** (71): H_INF, LamD_ratio, M_PS, M_s_in, Omega_mono_in, T_rh, Vol, W0, W0_explicit, W0_m, a23_split, alphaEM_inv_MZ, alpha_G_inv, chi, dD_a, dD_e, dD_h, dD_p, dN_axion, dN_base, fold_tadpole, gs_m, hyperD7_dev, kappa_D, knob_B, knob_EWSB, knob_Li7, knob_M1, knob_NO3, knob_OmegaL, knob_S8, knob_W0flux, knob_beta, knob_btau, knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd, knob_eps_down, knob_eps_lepton, knob_eps_up, knob_hid, knob_mgD, knob_n_dark, knob_nuCP, knob_pmns12, knob_pmns13, knob_pmns23, knob_q_down, knob_q_lepton, knob_q_up, knob_zD, knob_zGM, m32, mnu1_pred_eV, nu_m2_knob, nu_m3_knob, ps_coupling_match, ps_first_order, ps_restored, psi_massive, r_infl, room_left, rotation_mechanism, seq_power, sin2w_pred, thread_static, visible_p, w0_thread, wa_thread, yt_hi
 - **registry** (4): alpha_s_in, m_h, m_t, wino_target_lo
-- Compass bands (C139): W0 10.8..13.6; thread_amp 1e-06..0.0944; g_s 0.12..0.12; p 0.682..1.38; lamHD 1e-09..0.01; dark_mismatch 6.4e-06..1; theta2_D 1e-25..3.98e-20
+- Compass bands (C139): W0 10.8..13.6; g_s 0.12..0.12; thread_amp 1e-06..0.0944; p 0.682..1.38; lamHD 1e-09..0.01; dark_mismatch 6.4e-06..1; theta2_D 1e-25..3.98e-20
 
 ## 7. What is still OUT / EDGE
 - U36:birefringence: EDGE
@@ -103,7 +103,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - mnu1_AD_max_eV: 7.239e-07
 
 ## 11. Containers (fit windows measured by turning the knobs; a derivation must land inside)
-- knob_tauY: window [85.341579335817, 89.93103348692019] [open] from lungs C166 (centre-out breath, both ways); goalpost G33
+- knob_tauY: window [85.341579335817, 89.34411900955473] [open] from lungs C166 (centre-out breath, both ways); goalpost G33
 - knob_branch: window [1e-06, 1.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G27
 - knob_MN3: window [7773580989313.214, 9695745262989.744] [open] from lungs C166 (centre-out breath, both ways); goalpost G49
 - knob_cpAD: window [0.0428516728544169, 1.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G24

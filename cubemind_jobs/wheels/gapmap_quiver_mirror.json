@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-11-30 21:07",
+ "t": "2026-11-30 21:26",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1445,7 +1445,7 @@
   "[gate] U36:matter_asymmetry": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['kappa_decay', 'nu1_cubic_Ms', 'r']",
+   "closes": "derive ['g_s', 'kappa_decay', 'nu1_cubic_Ms', 'r']",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1458,6 +1458,24 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "[gate] U40:nu_inverse": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['g_s']",
+   "goalpost": null,
+   "status": "open",
+   "note": "closed by the wheel 2026-11-30 15:49",
+   "prepared": []
+  },
+  "[gate] U40:nu_osc_scale": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['g_s']",
+   "goalpost": null,
+   "status": "open",
+   "note": "closed by the wheel 2026-11-30 15:49",
    "prepared": []
   },
   "[gate] U43:neutron_lifetime_beam": {
@@ -1482,6 +1500,24 @@
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is EDGE: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U45:LVS_closure": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['g_s']",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U45:small_cycle_control": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['g_s']",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1931,7 +1967,7 @@
   "[container] knob_S8": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive S8_derived into [0.022900454356163082, 0.031210604004600396] (open)",
+   "closes": "derive S8_derived into [0.022900454356163082, 0.03112639300028437] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1976,7 +2012,7 @@
   "[container] knob_hid": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive hid_derived into [0.001, 0.6337070797021555] (open)",
+   "closes": "derive hid_derived into [0.001, 0.5051084854333431] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1985,7 +2021,7 @@
   "[container] knob_w0": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive w0_derived into [-0.9500846354166667, -0.6195833333333334] (open)",
+   "closes": "derive w0_derived into [-0.7829084459940593, -0.7114537092049917] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2142,24 +2178,6 @@
    "goalpost": null,
    "status": "closed",
    "note": "closed by the wheel 2026-11-30 16:09",
-   "prepared": []
-  },
-  "[gate] U40:nu_inverse": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['knob_MN3']",
-   "goalpost": null,
-   "status": "closed",
-   "note": "closed by the wheel 2026-11-30 15:49",
-   "prepared": []
-  },
-  "[gate] U40:nu_osc_scale": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['knob_MN3']",
-   "goalpost": null,
-   "status": "closed",
-   "note": "closed by the wheel 2026-11-30 15:49",
    "prepared": []
   },
   "[gate] U48:lensing_S8_Planck": {

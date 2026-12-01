@@ -117,9 +117,7 @@
   {
    "lens": "U42:nu_split",
    "light": "OUT",
-   "contained_by": [
-    "knob_MN3"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_eps_up",
     "knob_q_up",
@@ -127,7 +125,7 @@
     "knob_pmns12"
    ],
    "kind": "derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U42:up_masses",
@@ -205,6 +203,7 @@
    "lens": "U50:sound",
    "light": "EDGE",
    "contained_by": [
+    "dark_mismatch",
     "knob_w0"
    ],
    "via_knob": [
@@ -218,7 +217,7 @@
    "lens": "U57:cores",
    "light": "OUT",
    "contained_by": [
-    "dark_mismatch"
+    "W0"
    ],
    "via_knob": [
     "dark_mismatch",
@@ -230,43 +229,36 @@
   {
    "lens": "U57:cores_ions",
    "light": "OUT",
-   "contained_by": [
-    "p"
-   ],
+   "contained_by": [],
    "via_knob": [
     "dark_mismatch",
     "knob_mgD"
    ],
    "kind": "dial - dark_mismatch window (+ G65)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U57:plasma",
    "light": "OUT",
-   "contained_by": [
-    "knob_Li7",
-    "knob_OmegaL",
-    "knob_n_dark",
-    "knob_q_down",
-    "knob_q_up",
-    "mp_scale"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_mgD"
    ],
    "kind": "mechanism - a dark photon mass screens the dark plasma (G65)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U58:drift",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_w0"
+   ],
    "via_knob": [
     "knob_zGM",
     "knob_w0"
    ],
    "kind": "dial - extra radiation or evolving dark energy (C183/C184)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U60:moduli_axionDR",
@@ -282,23 +274,27 @@
   {
    "lens": "U60:moduli_split",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_zD"
+   ],
    "via_knob": [
     "knob_zGM",
     "knob_zD"
    ],
    "kind": "derivation - Giudice-Masiero z and the dark coupling (G63/G27)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U61:IGMF",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_B"
+   ],
    "via_knob": [
     "knob_B"
    ],
    "kind": "mechanism - magnetogenesis at a flip (G64)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U62:desi_dark_energy",
@@ -328,15 +324,15 @@
   "knob_MN3": {
    "status": "open",
    "window": [
-    4148330025470.8135,
-    4456371927145.174
+    10000000000.0,
+    1e+17
    ],
    "goalpost": "G49"
   },
   "knob_cpAD": {
    "status": "open",
    "window": [
-    0.5000815019082997,
+    0.001,
     1.0
    ],
    "goalpost": "G24"
@@ -496,8 +492,8 @@
   "knob_S8": {
    "status": "open",
    "window": [
-    0.022836674998630003,
-    0.031076088075424477
+    0.022900454356163082,
+    0.031210604004600396
    ],
    "goalpost": "G22"
   },
@@ -539,15 +535,15 @@
    "status": "open",
    "window": [
     0.001,
-    0.6249304454846814
+    0.6337070797021555
    ],
    "goalpost": "G61"
   },
   "knob_w0": {
    "status": "open",
    "window": [
-    -0.7875000000000001,
-    -0.7089583333333334
+    -0.9500846354166667,
+    -0.6195833333333334
    ],
    "goalpost": "G62"
   },
@@ -569,22 +565,34 @@
   },
   "knob_zGM": {
    "status": "open",
-   "window": null,
+   "window": [
+    0.3,
+    10.0
+   ],
    "goalpost": "G63"
   },
   "knob_zD": {
    "status": "open",
-   "window": null,
+   "window": [
+    0.001,
+    0.08163333800981713
+   ],
    "goalpost": "G27"
   },
   "knob_B": {
    "status": "open",
-   "window": null,
+   "window": [
+    7.115772151511247e-16,
+    9.934858373986664e-10
+   ],
    "goalpost": "G64"
   },
   "knob_mgD": {
    "status": "open",
-   "window": null,
+   "window": [
+    1e-20,
+    0.1
+   ],
    "goalpost": "G65"
   }
  },

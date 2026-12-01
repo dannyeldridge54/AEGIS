@@ -33,7 +33,7 @@ Counts: {'walls': 31, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 | U57:plasma | OUT | knob_mgD | mechanism - a dark photon mass screens the dark plasma (G65) |
 | U58:drift | OUT | knob_w0, knob_wa | dial - extra radiation or evolving dark energy (C183/C184) |
 | U60:moduli_axionDR | OUT | knob_zGM, knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
-| U60:moduli_split | OUT | knob_zGM, knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
+| U60:moduli_split | OUT | knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U61:IGMF | OUT | knob_B | mechanism - magnetogenesis at a flip (G64) |
 | U62:desi_dark_energy | OUT | knob_w0 | unclassified |
 
@@ -48,7 +48,7 @@ Counts: {'walls': 31, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 | knob_eps_down | open | [0.0001, 1.0] | G48 |
 | knob_eps_lepton | open | [0.050670957920210626, 0.06839731642965452] | G48 |
 | knob_q_up | open | [1.0711839975488822, 1.0947827468804667] | G48 |
-| knob_q_down | open | [0.6341220619988909, 0.6508195888429555] | G48 |
+| knob_q_down | open | [0.6382558461090243, 0.6424165779822041] | G48 |
 | knob_q_lepton | open | [0.7409816993555768, 0.7625465496326544] | G48 |
 | knob_MN2 | open | [19433133456778.297, 22411802588898.215] | G49 |
 | knob_btau | open | [1.215100113667656, 2.214041141147945] | G48 |
@@ -73,10 +73,10 @@ Counts: {'walls': 31, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
 | knob_dark_sign | open | [1.0, 1.0] | G27 |
-| knob_zGM | open | None | G63 |
-| knob_zD | open | None | G27 |
-| knob_B | open | None | G64 |
-| knob_mgD | open | None | G65 |
+| knob_zGM | open | [0.3, 10.0] | G63 |
+| knob_zD | open | [0.001, 0.08163333800981713] | G27 |
+| knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
+| knob_mgD | open | [1.8982681383147934e-15, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']
