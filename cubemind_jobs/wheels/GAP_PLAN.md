@@ -1,4 +1,4 @@
-# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 12:39 from SYSTEM_MAP)
+# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 12:40 from SYSTEM_MAP)
 
 Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - done: closed in writing;
@@ -11,7 +11,7 @@ Counts: {'done': 12, 'done (board)': 22, 'held by knobs': 22, 'open': 6}
 | Gap | What | Status | Lights (lead) | Held by | Work this pass / what is needed |
 |---|---|---|---|---|---|
 | G19 | PS leptoquarks K_L -> mu e | open | - | - | waiting on data (next K_L -> mu e search) |
-| G37 | real error bars | open | - | - | C296: emcee over the lead's free dials (see result) |
+| G37 | real error bars | open | - | - | C296 done: 3200 samples, acceptance 0.28, tau ~ 20 (indicative); g_s 0.1200 +- 0.0007, W0 10.0 +0.7/-1.0, Sigma m_nu 0.055-0.062 eV; rerun on the C306 record running |
 | G47 | the equation write-up | open | - | - | the presentable write-up (Docs artifact), generated from the sieve outputs |
 | G52 | K-theory / global charge consistency | open | - | - | needs the explicit brane charges on the host (K-theory probe test): tool not in the engine |
 | G57 | neutron dark decay | open | neutron_lifetime_beam=EDGE, neutron_lifetime_bottle=IN | - | C301: knob retired - the model forbids a dark branch (C176); bottle and J-PARC beam IN, NIST proton-counting beam EDGE (-2.6 sigma) |
@@ -29,7 +29,7 @@ Counts: {'done': 12, 'done (board)': 22, 'held by knobs': 22, 'open': 6}
 | G31 | hypercharge massless at the dP3 point | held by knobs | hypercharge_D7=IN, hypercharge=IN | tauY | tau_Y knob: loop stabilisation of the spare Kahler moduli (open) |
 | G32 | dP3 18-field superpotential -> Yukawas | held by knobs | up_masses=IN, down_masses=IN, lepton_masses=IN, CKM=IN | eps_up, pmns12, q_up | see G21; the cubic dP3 superpotential leaves (0, M, M): the hierarchy needs the quartic loops (G48) - not computable without the dP3 operator coefficients |
 | G33 | unification without PS | held by knobs | a2_a3_meet=IN, sin2w=IN | tauY | see G31 |
-| G39 | dark-wall small-scale structure | held by knobs | lyman_alpha=IN, cores=IN, cluster=IN | dark_mismatch, mgD | dark-wall small scales IN; held by dark_mismatch (C306 rail pending) and mgD |
+| G39 | dark-wall small-scale structure | held by knobs | lyman_alpha=IN, cores=IN, cluster=IN | mgD | dark-wall small scales IN; held by dark_mismatch (C306 rail pending) and mgD |
 | G41 | neutrino oscillation full fit | held by knobs | PMNS=IN, nu_split=IN, nu_CP=IN, katrin=IN, sum_mnu=IN | eps_up, pmns12, q_up | PMNS knobs: see G21/C298 |
 | G45 | the size of dark energy itself | held by knobs | dark_energy_Omega_Lambda=IN | OmegaL | the cosmological constant: no derivation exists anywhere; declared input |
 | G48 | quartic superpotential at the dP3 point (hierarchy source) | held by knobs | up_masses=IN, down_masses=IN | eps_up, pmns12, q_up | C290: the quark hierarchy is not a Vol power (MISS); the quartic coefficients Phi/Lambda remain the missing geometry input |

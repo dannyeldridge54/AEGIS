@@ -3221,3 +3221,9 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
 - With Δ = 3/Vol (−4% from the fit) the score stays 16 and no light flips.
 - Wired as the rail `dark_seed_3vol`. The record switch waits for the C296 posterior on dark_mismatch.
 - C306 D1: record switched (Danny 12:38). The board is flat for Δ across ×0.5–×2, so 3/Vol is allowed but not selected by the data. The lead is still 129 IN / 4 EDGE, score 16, with the dark proton at 5169 GeV.
+
+## C296 — MCMC error bars (G37; 2026-12-01)
+- 3200 samples, acceptance 0.28, τ ≈ 20 (indicative).
+- Tight: g_s 0.1200 ± 0.0007, n_s 0.97619 ± 0.00002, r 1.83e-5.
+- Wide: W0 10.0 (+0.7/−1.0), dark_mismatch 6.5e-5 (×2.3 either way), Vol 41.7k–46.8k (the record sits at the low edge).
+- 3/Vol sits inside the dark_mismatch band: C306 condition met.

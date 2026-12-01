@@ -8,7 +8,7 @@ WORK = {   # what this pass (2026-12-01, plan 16) did per gap; every line cites 
  'G48': 'C290: the quark hierarchy is not a Vol power (MISS); the quartic coefficients Phi/Lambda remain the missing geometry input',
  'G49': 'C295: charged-lepton masses on the Z3 circulant (postulate); C298: the same Z3 cannot fix theta12 (TM2 3.1 sigma)',
  'G35': 'C294: fast cached check dchi2 3.19 (IN, U76); locked slow run 8.57 (EDGE) had a stuck optimiser; corrected rerun (D3) decides',
- 'G37': 'C296: emcee over the lead\'s free dials (see result)',
+ 'G37': 'C296 done: 3200 samples, acceptance 0.28, tau ~ 20 (indicative); g_s 0.1200 +- 0.0007, W0 10.0 +0.7/-1.0, Sigma m_nu 0.055-0.062 eV; rerun on the C306 record running',
  'G47': 'the presentable write-up (Docs artifact), generated from the sieve outputs',
  'G50': 'C146 already counts the mirror wall\'s own charge (room 136 - 2 x 24 = 88)', 'G51': 'exact copy of an anomaly-free quiver + its own D7 stack (by construction)',
  'G52': 'needs the explicit brane charges on the host (K-theory probe test): tool not in the engine', 'G60': 'wall: Lefschetz gives chi(Fix) = 72, so N_O3 = 72 - chi(O7 resolved); one O7 and one O3 candidate (Z12 vertex) pre-resolution; the resolved O7 Euler number needs a toric resolution tool',

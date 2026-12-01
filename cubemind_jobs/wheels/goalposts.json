@@ -438,7 +438,7 @@
    "name": "real error bars",
    "lights": [],
    "kind": "test",
-   "next": "running: C296 MCMC (background job mcmc) over the centre dials; closes when its result passes its check",
+   "next": "done: C296 MCMC passed its check (3200 samples, acceptance 0.28, tau ~ 20, indicative); intervals in PREREG_C296_MCMC_RESULT; the rerun on each new record is automatic (background job mcmc)",
    "lights_lead": []
   },
   {
