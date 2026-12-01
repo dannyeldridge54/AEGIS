@@ -10,6 +10,7 @@ def _mt(*fs): return [round(os.path.getmtime(f), 1) for f in fs if os.path.exist
 def _state_key():   # the lead's state of record, by content (a rewrite with the same numbers is no change)
     try: return _h(json.dumps(json.load(open(os.path.join(HERE, 'cloud_runs', f'C191_fitall_{LEAD}.json')))['state'], sort_keys=True, default=str))
     except Exception: return 'none'
+def _engine_code(): return _h(*_mt(*sorted(f for f in glob.glob(os.path.join(HERE, '*.py')) + glob.glob(os.path.join(HERE, 'sieve', '*.py')) if '_pre_' not in f and '/c2' not in f and '/c3' not in f)))
 def _code(*names): return _mt(*[os.path.join(HERE, n) for n in names])
 
 def _finite(x):
@@ -36,7 +37,7 @@ def _cmb_inputs_key():   # speed (Danny 12:47): the fast CMB check depends only 
     return c['key']
 
 JOBS = {   # cmb_slow tests the locked UFE constants, not the record: it keys on its code only (a record change must not restart it)
-    'explorer': dict(key=lambda: _h(_code('sieve/explorer.py', 'sieve/dissect.py', 'live_board.py'), _state_key()),
+    'explorer': dict(key=lambda: _h(_engine_code(), _state_key()),   # every engine file: a change anywhere (e.g. field.py) can move a light
                      cmd=[sys.executable, '-m', 'sieve.explorer'], out='cloud_runs/explorer/data.json', check=_check_explorer),
     'cmb': dict(key=lambda: _h(_code('c294_cmb.py'), _cmb_inputs_key()), cmd=[sys.executable, 'c294_cmb.py', '--fast'], out='cloud_runs/C294_cmb_fast.json', check=_check_cmb),
     'cmb_slow': dict(key=lambda: _h(_code('c294_cmb.py')), cmd=[sys.executable, 'c294_cmb.py', '--slow2'], out='cloud_runs/C294_cmb_slow2.json', check=lambda o: _check_cmb(dict(o, key='k'))),
