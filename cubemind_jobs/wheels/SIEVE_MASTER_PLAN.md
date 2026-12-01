@@ -284,3 +284,163 @@ The cosmological constant and ⁷Li stay declared inputs.
 - **Patterns and ciphers (10:10).** `sieve/patterns.py` adds the agent verbs `pattern` and `cipher` and test T10 (PASS). PATTERNS_AND_PUZZLES.md lists the strategies and data sets.
   - **Waiting on Danny:** the OEIS file (attach `stripped.gz`, or OK a clone of GitHub oeis/oeisdata) and any Kaggle files.
   - **Next:** columnar, Playfair and homophonic solvers; a puzzle pack; the LMFDB curves.
+
+## 16. What is still missing, and the lensing phase (Danny 10:18: "plan what else is missing … review until no … then lensing … how to do it fastest")
+
+### 16.1 Review that found the gaps (each pass re-reads the board, the gap table G01–G65, the inventory's loose ends, and Danny's words from today)
+
+**Pass A (board, 10:20):**
+- 3 lights are not IN: the LVS barrier, the O3 count and scalar_axion.
+- 27 lights are held only by knobs. 31 knobs remain.
+- Ω_Λ and ⁷Li are declared inputs.
+
+**Pass B (gap table vs board):**
+- **The gap table is stale.** Of 59 "open" gaps, 22 have every one of their lights IN. Some of those (G21, G32, G48, G49) are IN only through knobs; others were closed by later C-tests:
+  - G38 by C283;
+  - G39 by C284;
+  - G17 and G18 by the data refreshes.
+- 5 lights listed under open gaps are OUT or EDGE on branches the lead does not score: U34 neutrino_mass, U36 cosmic_strings, U28 PS_scale, U37 fibre_ns/r and U4 theta12.
+- **Missing:** an automatic gap status. *Added as M1.*
+
+**Pass C (inventory loose ends):**
+- 28 lights have no lock and 24 have no control.
+- C107 and C112 have no sha256.
+- U69 has no sector.
+- 4 lights have no kind.
+- 8 data keys are read only by off-board scripts (D/H, the CKM angles, eta_B, running, s2th23).
+- *Added as M2.*
+
+**Pass D (Danny's words today, 08:36–10:18):**
+
+| Request | Covered by |
+|---|---|
+| inventory to null | done |
+| filtration engine | done |
+| layered design | done |
+| equations | done |
+| agent | done |
+| packs | done |
+| dissection | done |
+| prize equations | done |
+| equation doc | done; W0 typo fixed at 10:17 |
+| matter-generation scaling | C290 |
+| senses, chakras, sins, colours | C291 (the sins column is Danny's to fill) |
+| Vitruvian Man | lens L9, not yet built |
+| vortex 0-1-2 | C292 |
+| tree from the centre | C293 |
+| pattern and cipher data sets | patterns.py; OEIS waiting on Danny |
+| "what else can it do / which data sets" | answered 10:16; the AI Feynman benchmark is to add (M6) |
+| presentable equation | the write-up, M5 |
+
+**Missing:** the Vitruvian lens, the AI Feynman benchmark and the write-up. *Added below.*
+
+**Pass E (walls in LITERATURE_WALLS / needs_physics / needs_geometry):** every item maps to R1–R10 or G1–G4 below.
+
+**Pass F:** re-read 16.1–16.4 against Passes A–E. **Null.**
+
+### 16.2 The missing list, ranked by lights freed per unit of effort
+
+**Bookkeeping (minutes each; no physics claim):**
+- **M1. Automatic gap status.** gaptable reads the board: done when its lights are IN with no knob; "held" when IN through a knob; open otherwise. It also links the C-test that closed it.
+- **M2. Close the inventory loose ends:**
+  - sha256 for C107 and C112;
+  - a sector for U69;
+  - a kind for the 4 unkinded lights;
+  - controls and locks for the 24/28 lights that lack them (generated from the light type);
+  - put the 8 off-board data keys on the board, or mark them as references.
+- **M3. Explorer refresh.** The runner re-exports data.json after each cycle and republishes only when the code signature changes.
+- **M4. Equation doc refresh.** The values in "The UFE Equation" come from the state of record automatically, so nothing goes stale again (the W0 typo came from hand copying).
+
+**Writing:**
+- **M5. The presentable write-up (G47).**
+  - A paper-style doc: abstract, the action, a derivation chain per derived number with its sources, the locked-test methods, the scoreboard, and the open list up front.
+  - A short deck version.
+  - Built from the dissection, so every number is live.
+
+**Benchmarks:**
+- **M6. AI Feynman.** 100 known physics formulas hidden in data, run through sieve.datafit/compare. This is the honesty test of the law-finder. It is public on GitHub.
+- **M7. OEIS** into patterns.py, once Danny attaches stripped.gz or OKs the GitHub clone.
+
+**Physics research (each one locked before it is scored):**
+- **R1. Flavour (G21/G32/G48/G49; 14 knobs, 11 lights).**
+  - a. The lepton circulant rail (C292: a = √2, δ = 2/9) replaces eps_lepton and q_lepton as a postulate.
+  - b. The quartic and quintic dP3 loops with blow-up modes for the quarks (G48).
+  - c. The duality-cascade unit at the point (C293).
+- **R2. Dark-energy thread (G16/G30/G62; 2 knobs, 5 lights).** The DE–DM coupling test, then the thread potential from the late plateau.
+- **R3. Giudice–Masiero Z (1 knob, 5 lights).** Z from the Kähler potential with the 3 Higgs arrows (needs Z ≈ 3.7).
+- **R4. Neutrino partners M_N2/M_N3 (1–2 knobs, 3 lights).** A mechanism at the gravitino scale.
+- **R5. τ_Y (G31/G33; 1 knob, 2 lights).** Loop stabilisation of the spare Kähler moduli.
+- **R6. LVS barrier (U39 EDGE).** The exact barrier after uplift, or the lower-energy inflaton exit (C206–C227).
+- **R7. scalar_axion (U63 EDGE).** The DE–DM coupling; DES-Dovekie already weakens the phantom pull.
+- **R8. Asymmetry (G12/G24).** One mechanism for both walls (κ = 5.36).
+- **R9. Explicit flux W0 (G13/G26).** A flux solve on the host inside the W0 window.
+- **R10. c_H (G25).**
+
+**Geometry tools:**
+- **G1. O3 count (G60).** Only when Danny says go.
+- **G2. Line-bundle cohomology for the Higgs curve (G03).**
+- **G3. Global consistency (G34, G50–G54):** tadpoles with both walls, K-theory, Freed–Witten, moduli masses.
+- **G4. One-host rebuild (G56).**
+
+**Data (on release; the slots already exist):**
+- **D1.** DESI DR3, Simons Observatory/LiteBIRD r, ACT/SPT running and N_eff, JUNO/NuFIT.
+- **D2.** Full CMB likelihood (G35).
+- **D3.** SN swap (G36), already one rail flip.
+- **D4.** MCMC error bars (G37).
+
+### 16.3 The lensing phase (Danny's lenses as a layer of the engine)
+
+**What a lens is.** A lens maps UFE objects (numbers, scales, ratios, integers, the dissection tree, the timeline) onto a pattern family. It always carries:
+1. its source: Danny's words and the date;
+2. labels: FACT (exact math or physics), ANALOGY (organising) or TEST (scored);
+3. a null: what random structure would give;
+4. a promotion rule: a hit becomes a hypothesis spec in sieve/specs/queue. It is then locked automatically by intake (F0–F4) and only then scored.
+
+**The lenses (registry `sieve/lens.py`; existing work is reused, not redone):**
+
+| Lens | Covers | Existing work |
+|---|---|---|
+| L1 numbers | primes, golden, silver, Fibonacci, Pell, Markov, Catalan and the rest of the patterns.py families | C173, C195, C196 |
+| L2 vortex | digital roots mod 9 → Z3 charges, the 3-6-9 axis, the doubling cycle | C173, C292 |
+| L3 tree | the Markov/duality tree from the 0-1-2 centre; which UFE integers and ratios sit on it | C293 |
+| L4 unfolding ladder | U24 stages; every scale as a Vol power from the single point | C290, C192, C195 |
+| L5 senses | five gates on the atomic rung, with the dark copy | C187, C188, C291 |
+| L6 seven bands | colour, chakra and (Danny's) sin columns on the visible band and its dark copy | C291 |
+| L7 octave and music | ratios as intervals (the eye's octave; scale steps) | — |
+| L8 mirror | visible/dark pairs (P1) and the self-balance between them | — |
+| L9 Vitruvian | circle and square, two centres, body fractions (1/7, 1/10) against the two-centre visible/dark field | — |
+| L10 sky and lore | Danny's site lenses; organising only | — |
+| L11 prize | the 7 Millennium lenses | lenses.PRIZE, kept as is |
+
+**How lenses enter the engine:**
+1. **L-a.** `sieve/lens.py`: one registry, each lens with `map(D)`, `null(n)` and `labels`. It reads the warm DISSECT JSON, so no re-spin is needed.
+2. **L-b.** Every lens on every layer: field, rings, sectors, units, quantities and the timeline. The result is a lens table (`LENS_<cand>.json`) and a lens column in the explorer (toggle per lens).
+3. **L-c.** Honest nulls:
+   - vectorised Monte Carlo (10⁴ random sets in one numpy array per lens);
+   - a look-elsewhere correction across all lens × layer cells (Holm);
+   - only corrected p < 0.01 counts as a hit.
+4. **L-d.** Promotion: a hit writes a spec into sieve/specs/queue; the runner's intake locks it and tests it as a rail. Danny's lenses never enter the score unlocked.
+5. **L-e.** The agent verb `lens`: `{"verb": "lens", "name": "vortex", "target": "U42"}`.
+6. **L-f.** Test T11:
+   - each lens's planted control (for example, a φ-chain must score a hit and random chains must not);
+   - the Holm correction checked on a pure-noise run.
+
+### 16.4 Fastest way to do it (same method as the sieve build)
+
+**Order.** The bookkeeping (M1–M4) and the lens registry are independent, so they run together. Physics research runs one locked test at a time, highest lights-per-knob first (R1a, R3, R2).
+
+**Speed:**
+- **No re-spin.** Lenses read the dissection already in memory: one warm process, and maps as pure functions over JSON.
+- **Vectorised nulls.** One numpy draw per lens, not a Python loop. C290's 22,000 random sets took under 3 s.
+- **Cache by signature.** The lens table is recomputed only when the lens code or the dissection signature changes (the same code_sig as SYSTEM_MAP).
+- **Both cores.** The runner keeps one core and the lens/benchmark jobs take the other. No duplicate tracks; MACHINE_LOCK is respected.
+- **Locks in batches.** All lens specs found in a pass are locked in one commit before any is scored.
+- **Cheap probes first.** Trial division only below 10⁷ (the C293 hang taught this), and bounded tree depth.
+
+**Exit checks:**
+- tests T1–T11 PASS;
+- controls 38/38 and teeth PASS;
+- parity PASS;
+- the explorer shows the lens column;
+- the gap table is automatic;
+- a review pass finds nothing new.
