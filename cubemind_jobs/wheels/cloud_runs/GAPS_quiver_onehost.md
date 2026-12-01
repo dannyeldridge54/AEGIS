@@ -1,6 +1,6 @@
 # Full gap table — `quiver_onehost`
 
-Counts: {'walls': 36, 'uncontained': 4, 'containers': {'open': 36, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 28, 'registry_unread': 0, 'registry_stale': 3}
+Counts: {'walls': 35, 'uncontained': 4, 'containers': {'open': 36, 'empty': 1}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 28, 'registry_unread': 0, 'registry_stale': 3}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -10,10 +10,10 @@ Counts: {'walls': 36, 'uncontained': 4, 'containers': {'open': 36, 'empty': 1}, 
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
 | U36:asymmetry_tuning | OUT | **UNCONTAINED** | derivation - AD phase must land within x2 of delta_needed (C217, G24) |
 | U36:birefringence | EDGE | **UNCONTAINED** | mechanism - a rolling axion for the CMB twist |
-| U36:matter_asymmetry | OUT | knob_cpAD | derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24) |
+| U36:matter_asymmetry | OUT | g_s, p | derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24) |
 | U39:lvs_barrier | OUT | **UNCONTAINED** | derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227) |
 | U40:nu_inverse | EDGE | knob_MN3, knob_MN2 | derivation - the heavy neutrino partners (G49) |
-| U40:nu_osc_scale | OUT | g_s | derivation - the heavy neutrino partners (G49) |
+| U40:nu_osc_scale | OUT | knob_MN3, knob_MN2 | derivation - the heavy neutrino partners (G49) |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |
 | U42:CKM | EDGE | knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:PMNS | OUT | knob_pmns12, knob_pmns13, knob_pmns23 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
@@ -24,18 +24,17 @@ Counts: {'walls': 36, 'uncontained': 4, 'containers': {'open': 36, 'empty': 1}, 
 | U43:neutron_lifetime_beam | EDGE | knob_n_dark | experiment/mechanism - beam-bottle gap; dark leak closed (C176), knob G57 |
 | U44:BBN_elements_Li7H | OUT | knob_Li7 | mechanism - lithium-7 destruction (G58) |
 | U44:dark_energy_Omega_Lambda | EDGE | knob_OmegaL | derivation - the vacuum energy Omega_L (G45) |
-| U48:extra_radiation | OUT | knob_zGM, knob_branch | derivation - z (G63) |
+| U48:extra_radiation | OUT | knob_branch, knob_zGM | derivation - z (G63) |
 | U48:lensing_S8_DES | OUT | knob_S8 | mechanism - extra small-scale suppression (G22) |
 | U50:sound | EDGE | knob_w0, knob_wa | dial - extra radiation z (C184/C186) or evolving dark energy |
 | U53:hypercharge_D7 | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
 | U53:sin2w | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
 | U56:alpha_MZ | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
-| U57:cores | OUT | W0, g_s | structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65) |
-| U57:cores_ions | OUT | dark_mismatch, knob_mgD | structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65) |
+| U57:cores | OUT | dark_mismatch, knob_mgD | structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65) |
 | U57:plasma | OUT | knob_mgD | mechanism - a dark photon mass screens the dark plasma (G65) |
 | U58:drift | OUT | knob_w0, knob_wa | dial - extra radiation or evolving dark energy (C183/C184) |
 | U59:coupled | OUT | knob_wa | unclassified |
-| U60:moduli_axionDR | OUT | knob_zGM | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
+| U60:moduli_axionDR | OUT | knob_zGM, knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U60:moduli_split | OUT | knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U61:IGMF | OUT | knob_B | mechanism - magnetogenesis at a flip (G64) |
 | U62:desi_dark_energy | OUT | knob_w0 | dial - evolving dark energy or the axion radiation z (C183/C186) |
@@ -45,8 +44,8 @@ Counts: {'walls': 36, 'uncontained': 4, 'containers': {'open': 36, 'empty': 1}, 
 ## Containers
 | knob | status | window | goalpost |
 |---|---|---|---|
-| knob_tauY | open | [86.44267562730172, 90.47910484479212] | G33 |
-| knob_branch | open | [1e-06, 1.0] | G27 |
+| knob_tauY | open | [87.90168093675973, 92.60680965759454] | G33 |
+| knob_branch | open | [1e-06, 0.003989266000036448] | G27 |
 | knob_MN3 | open | [10000000000.0, 1e+17] | G49 |
 | knob_cpAD | open | [0.001, 1.0] | G24 |
 | knob_eps_up | open | [0.0001, 1.0] | G48 |
@@ -78,10 +77,10 @@ Counts: {'walls': 36, 'uncontained': 4, 'containers': {'open': 36, 'empty': 1}, 
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
 | knob_dark_sign | open | [1.0, 1.0] | G27 |
-| knob_zGM | open | [4.084745520305841, 10.0] | G63 |
+| knob_zGM | open | [4.120414333989303, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [2.5248305736605125e-15, 0.1] | G65 |
+| knob_mgD | open | [1.6390732737892085e-13, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']

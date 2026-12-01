@@ -1061,3 +1061,37 @@ NameError: name 'w0' is not defined. Did you mean: 'W0'?
 - quiver_onehost_bu: 76/125 gates closed; containers not solid both ways: ['knob_nuCP', 'knob_tauY']
 - quiver_onehost_lbu: 82/125 gates closed; containers not solid both ways: ['knob_nuCP']
 - TEETH: all PASS
+
+## SLOW track 2026-12-01 08:08
+- controls: 29/29 PASS
+- STAGE dupes FAILED: python dupes.py ::                                                         ~~~^^^
+  File "/home/claude/wheels/dupes.py", line 25, in run
+    off = moves(dict(BG), D)
+  File "/home/claude/wheels/dupes.py", line 19, in moves
+    for x in pulses(k, cen[k], B[k]):
+                               ~^^^
+KeyError: 'knob_EWSB'
+
+- dupes quiver_onehost: control PASS; new duplicates none
+- dupes quiver_mirror: control PASS; new duplicates none
+- STAGE metronome FAILED: nice -n 19 python metronome.py quiver_mirror :: ^^^^
+  File "/home/claude/wheels/lungs.py", line 66, in centre_of
+    if prev.get(k): w = prev[k]['window']; B = boxes(cand)[k]; return mid(is_lin(k, B), w[0], w[1]) if not (not is_lin(k, B) and w[0] <= 0) else w[1]
+                                               ~~~~~~~~~~~^^^
+KeyError: 'knob_cpAD'
+
+- STAGE metronome FAILED: nice -n 19 python metronome.py quiver_onehost :: ^^^^
+  File "/home/claude/wheels/lungs.py", line 66, in centre_of
+    if prev.get(k): w = prev[k]['window']; B = boxes(cand)[k]; return mid(is_lin(k, B), w[0], w[1]) if not (not is_lin(k, B) and w[0] <= 0) else w[1]
+                                               ~~~~~~~~~~~^^^
+KeyError: 'knob_EWSB'
+
+- metronome quiver_mirror: swing 1 in moved 0 amp 0.000 -> settled
+- metronome quiver_onehost: swing 1 in moved 0 amp 0.028 -> settled
+
+## AUTO turn 2026-12-01 08:11
+- quiver_mirror: 91/133 gates closed; containers not solid both ways: ['p', 'dark_mismatch']
+- quiver_onehost: 81/124 gates closed; containers not solid both ways: none
+- quiver_onehost_bu: 76/125 gates closed; containers not solid both ways: ['knob_nuCP', 'dark_mismatch']
+- quiver_onehost_lbu: 82/125 gates closed; containers not solid both ways: ['knob_nuCP']
+- TEETH: all PASS

@@ -1,6 +1,6 @@
 # Full gap table — `quiver_onehost_bu`
 
-Counts: {'walls': 42, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 29, 'registry_unread': 0, 'registry_stale': 3}
+Counts: {'walls': 41, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 29, 'registry_unread': 0, 'registry_stale': 3}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -32,12 +32,11 @@ Counts: {'walls': 42, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 | U48:lensing_S8_DES | OUT | knob_S8 | mechanism - extra small-scale suppression (G22) |
 | U4:n_s | OUT | **UNCONTAINED** | unclassified |
 | U50:sound | EDGE | knob_w0, knob_wa | dial - extra radiation z (C184/C186) or evolving dark energy |
-| U53:a2_a3_meet | EDGE | knob_tauY | derivation - tau_Y on the host (G33) |
-| U53:hypercharge_D7 | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
+| U53:a2_a3_meet | EDGE | W0, g_s | derivation - tau_Y on the host (G33) |
+| U53:hypercharge_D7 | OUT | dark_mismatch, g_s, knob_btau, knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd, knob_pmns12, knob_pmns13, knob_pmns23, knob_tauY, knob_w0, knob_wa, knob_zD, knob_zGM, p | derivation - tau_Y on the host (G33) |
 | U53:sin2w | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
 | U56:alpha_MZ | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
 | U57:cores | OUT | W0, dark_mismatch, g_s, p | structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65) |
-| U57:cores_ions | OUT | dark_mismatch, knob_mgD | structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65) |
 | U57:plasma | OUT | knob_mgD | mechanism - a dark photon mass screens the dark plasma (G65) |
 | U58:drift | OUT | knob_w0, knob_wa | dial - extra radiation or evolving dark energy (C183/C184) |
 | U59:coupled | OUT | knob_wa | unclassified |
@@ -51,7 +50,7 @@ Counts: {'walls': 42, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 ## Containers
 | knob | status | window | goalpost |
 |---|---|---|---|
-| knob_tauY | open | [1.0, 10000.0] | G33 |
+| knob_tauY | open | [7.632281341148684, 250.1228437419977] | G33 |
 | knob_branch | open | [1e-06, 0.003979938890562896] | G27 |
 | knob_MN3 | open | [10000000000.0, 1e+17] | G49 |
 | knob_cpAD | open | [0.001, 1.0] | G24 |
@@ -79,7 +78,7 @@ Counts: {'walls': 42, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 | knob_W0flux | open | None | G26 |
 | knob_NO3 | open | None | G60 |
 | knob_EWSB | open | [1e-12, 1.0] | G44 |
-| knob_M1 | open | [1006768659.2927225, 1383605219813.5325] | G24 |
+| knob_M1 | open | [1006768659.2927225, 3538085522131.722] | G24 |
 | knob_hid | open | [0.001, 1000.0] | G61 |
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
@@ -87,7 +86,7 @@ Counts: {'walls': 42, 'uncontained': 9, 'containers': {'open': 37}, 'assumptions
 | knob_zGM | open | [4.098491430381576, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08146304842934869] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [2.7596844501059503e-13, 0.1] | G65 |
+| knob_mgD | open | [3.04685123001883e-15, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']

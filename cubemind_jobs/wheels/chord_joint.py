@@ -14,7 +14,7 @@ def work(args):
         st.update(knob_q_up=-math.log(a['u_t'])/lv, knob_q_down=-math.log(a['d_b'])/lv, knob_q_lepton=-math.log(a['e_tau'])/lv)   # exact at this volume (knob mode)
         s, L = LG.score(c, st); B = LG.boxes(c)
         Lg = json.load(open(f'/home/claude/wheels/cloud_runs/C166_lungs_{c}.json')); cont = {k: v for L_ in Lg['layers'].values() for k, v in L_['containers'].items()}
-        walls = [k for k, x in L.items() if x != 'IN']; knobs = sorted({kn for w in walls for kn in GT.kind_of(w)[1] if kn in B and kn not in ('W0', 'g_s', 'p')})
+        walls = [k for k, x in L.items() if x != 'IN']; knobs = sorted({kn for w in walls for kn in GT.kind_of(w)[1] if kn in B and kn not in ('W0', 'g_s', 'p') and kn not in LG.frozen(c)})
         if knobs:
             res, _, cen = LG.breathe_layer(c, 'chord', knobs, {k: v for k, v in st.items() if k not in knobs}, {k: cont[k] for k in knobs if k in cont}, max_beats=6)
             s2, L2 = LG.score(c, dict(st, **cen))

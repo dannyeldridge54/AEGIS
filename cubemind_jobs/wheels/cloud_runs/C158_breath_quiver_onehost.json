@@ -141,57 +141,8 @@
    ]
   ],
   "centre_on_best": false,
-  "n_points": 81
- },
- "proton": {
-  "centre": 1.0,
-  "centre_score": 420,
-  "centre_counts": {
-   "IN": 85,
-   "EDGE": 13,
-   "OUT": 23
-  },
-  "inside_out_up": [
-   {
-    "at": 1.064986,
-    "lens": "U20:mp",
-    "frm": "IN",
-    "to": "OUT"
-   }
-  ],
-  "inside_out_down": [
-   {
-    "at": 0.991046,
-    "lens": "U20:mp",
-    "frm": "IN",
-    "to": "OUT"
-   }
-  ],
-  "outside_in_from_top": [
-   {
-    "at": 1.064986,
-    "lens": "U20:mp",
-    "frm": "OUT",
-    "to": "IN"
-   }
-  ],
-  "outside_in_from_bottom": [
-   {
-    "at": 0.991046,
-    "lens": "U20:mp",
-    "frm": "OUT",
-    "to": "IN"
-   }
-  ],
-  "best_score": 420,
-  "islands": [
-   [
-    1.0,
-    1.0554496008786032
-   ]
-  ],
-  "centre_on_best": true,
-  "n_points": 27
+  "n_points": 81,
+  "reused": true
  },
  "knob_tauY": {
   "centre": 83.06650133118377,
@@ -457,7 +408,8 @@
    ]
   ],
   "centre_on_best": true,
-  "n_points": 86
+  "n_points": 86,
+  "reused": true
  },
  "knob_branch": {
   "centre": 0.008731347596279334,
@@ -475,7 +427,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_MN3": {
   "centre": 8543624742090.839,
@@ -573,7 +526,8 @@
    ]
   ],
   "centre_on_best": true,
-  "n_points": 38
+  "n_points": 38,
+  "reused": true
  },
  "knob_cpAD": {
   "centre": 1.0,
@@ -591,7 +545,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 4
+  "n_points": 4,
+  "reused": true
  },
  "knob_eps_up": {
   "centre": 0.0036814891416752844,
@@ -609,7 +564,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_eps_down": {
   "centre": 0.01877300613496933,
@@ -627,7 +583,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_eps_lepton": {
   "centre": 0.058870373724566806,
@@ -645,7 +602,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_q_up": {
   "centre": 1.103664776544934,
@@ -663,7 +621,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 4
+  "n_points": 4,
+  "reused": true
  },
  "knob_q_down": {
   "centre": 0.6497301052956849,
@@ -681,7 +640,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_q_lepton": {
   "centre": 0.7633706762331008,
@@ -699,7 +659,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_MN2": {
   "centre": 10000000000000.0,
@@ -717,7 +678,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_btau": {
   "centre": 1.7320508075688772,
@@ -735,7 +697,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_ckm12": {
   "centre": 0.10954451150103323,
@@ -753,7 +716,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_ckm23": {
   "centre": 0.03,
@@ -771,7 +735,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_ckm13": {
   "centre": 0.00223606797749979,
@@ -789,7 +754,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_ckmd": {
   "centre": 0.5567764362830022,
@@ -807,7 +773,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_pmns12": {
   "centre": 0.47500000000000003,
@@ -825,7 +792,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_pmns13": {
   "centre": 0.01414213562373095,
@@ -843,7 +811,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_pmns23": {
   "centre": 0.5,
@@ -861,7 +830,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_nuCP": {
   "centre": 18.947295321496416,
@@ -879,7 +849,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_n_dark": {
   "centre": 0.0031622776601683794,
@@ -941,7 +912,8 @@
    ]
   ],
   "centre_on_best": true,
-  "n_points": 33
+  "n_points": 33,
+  "reused": true
  },
  "knob_Li7": {
   "centre": 5.5,
@@ -1015,7 +987,8 @@
    ]
   ],
   "centre_on_best": true,
-  "n_points": 29
+  "n_points": 29,
+  "reused": true
  },
  "knob_OmegaL": {
   "centre": 0.7,
@@ -1089,7 +1062,8 @@
    ]
   ],
   "centre_on_best": false,
-  "n_points": 28
+  "n_points": 28,
+  "reused": true
  },
  "knob_S8": {
   "centre": 0.017320508075688773,
@@ -1187,7 +1161,8 @@
    ]
   ],
   "centre_on_best": false,
-  "n_points": 49
+  "n_points": 49,
+  "reused": true
  },
  "knob_beta": {
   "centre": 0.1,
@@ -1259,7 +1234,8 @@
    ]
   ],
   "centre_on_best": false,
-  "n_points": 35
+  "n_points": 35,
+  "reused": true
  },
  "knob_W0flux": {
   "centre": 0.75,
@@ -1277,7 +1253,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_NO3": {
   "centre": 5.656854249492381,
@@ -1295,7 +1272,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_EWSB": {
   "centre": 1e-06,
@@ -1313,7 +1291,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_M1": {
   "centre": 31622776601.683792,
@@ -1331,7 +1310,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_hid": {
   "centre": 1.0,
@@ -1391,7 +1371,8 @@
    ]
   ],
   "centre_on_best": false,
-  "n_points": 37
+  "n_points": 37,
+  "reused": true
  },
  "knob_w0": {
   "centre": -0.9500000000000001,
@@ -1609,7 +1590,8 @@
    ]
   ],
   "centre_on_best": false,
-  "n_points": 44
+  "n_points": 44,
+  "reused": true
  },
  "knob_wa": {
   "centre": -1.0,
@@ -1627,7 +1609,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "knob_dark_sign": {
   "centre": 0.0,
@@ -1723,7 +1706,8 @@
    ]
   ],
   "centre_on_best": true,
-  "n_points": 20
+  "n_points": 20,
+  "reused": true
  },
  "knob_zGM": {
   "centre": 1.7320508075688772,
@@ -1807,7 +1791,8 @@
    ]
   ],
   "centre_on_best": false,
-  "n_points": 33
+  "n_points": 33,
+  "reused": true
  },
  "knob_zD": {
   "centre": 0.03162277660168379,
@@ -1855,7 +1840,8 @@
    ]
   ],
   "centre_on_best": true,
-  "n_points": 28
+  "n_points": 28,
+  "reused": true
  },
  "knob_B": {
   "centre": 1e-14,
@@ -1917,7 +1903,8 @@
    ]
   ],
   "centre_on_best": true,
-  "n_points": 40
+  "n_points": 40,
+  "reused": true
  },
  "knob_mgD": {
   "centre": 3.1622776601683794e-11,
@@ -1953,7 +1940,8 @@
    ]
   ],
   "centre_on_best": true,
-  "n_points": 28
+  "n_points": 28,
+  "reused": true
  },
  "mu_ratio": {
   "centre": 1.0898,
@@ -1971,7 +1959,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "tanb_in": {
   "centre": 1.0,
@@ -1989,7 +1978,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 4
+  "n_points": 4,
+  "reused": true
  },
  "dD_nu": {
   "centre": 1.0,
@@ -2007,7 +1997,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "xi_D": {
   "centre": 0.2,
@@ -2025,7 +2016,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 4
+  "n_points": 4,
+  "reused": true
  },
  "eps_D": {
   "centre": 1e-12,
@@ -2043,7 +2035,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "lamHD": {
   "centre": 1e-06,
@@ -2061,7 +2054,8 @@
   "inside_out_down": [],
   "outside_in_from_top": [],
   "outside_in_from_bottom": [],
-  "n_points": 5
+  "n_points": 5,
+  "reused": true
  },
  "theta2_D": {
   "centre": 1e-20,
@@ -2097,7 +2091,343 @@
    ]
   ],
   "centre_on_best": true,
-  "n_points": 28
+  "n_points": 28,
+  "reused": true
+ },
+ "thread_amp": {
+  "centre": 0.0001,
+  "centre_score": 420,
+  "centre_counts": {
+   "IN": 85,
+   "EDGE": 13,
+   "OUT": 23
+  },
+  "inside_out_up": [
+   {
+    "at": 0.008834,
+    "lens": "U63:scalar_axion",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.094882,
+    "lens": "U32:EP",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.094882,
+    "lens": "U32:alpha_drift",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.094882,
+    "lens": "U46:alpha_drift",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.094882,
+    "lens": "U46:m_p_m_e_drift",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.130728,
+    "lens": "U50:sound",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.150741,
+    "lens": "U62:desi_dark_energy",
+    "frm": "OUT",
+    "to": "EDGE"
+   }
+  ],
+  "inside_out_down": [],
+  "outside_in_from_top": [
+   {
+    "at": 0.150741,
+    "lens": "U62:desi_dark_energy",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.130728,
+    "lens": "U50:sound",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.094882,
+    "lens": "U32:EP",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 0.094882,
+    "lens": "U32:alpha_drift",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 0.094882,
+    "lens": "U46:alpha_drift",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 0.094882,
+    "lens": "U46:m_p_m_e_drift",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 0.008834,
+    "lens": "U63:scalar_axion",
+    "frm": "EDGE",
+    "to": "OUT"
+   }
+  ],
+  "outside_in_from_bottom": [],
+  "best_score": 408,
+  "islands": [
+   [
+    0.008886999077514267,
+    0.09432062393220804
+   ]
+  ],
+  "centre_on_best": false,
+  "n_points": 40,
+  "reused": true
+ },
+ "kappa_decay": {
+  "centre": 1.0,
+  "centre_score": 420,
+  "quiet": true,
+  "islands": [
+   [
+    0.001,
+    1000.0
+   ]
+  ],
+  "centre_on_best": true,
+  "best_score": 420,
+  "inside_out_up": [],
+  "inside_out_down": [],
+  "outside_in_from_top": [],
+  "outside_in_from_bottom": [],
+  "n_points": 5,
+  "reused": true
+ },
+ "dark_mismatch": {
+  "centre": 1.0,
+  "centre_score": 420,
+  "centre_counts": {
+   "IN": 85,
+   "EDGE": 13,
+   "OUT": 23
+  },
+  "inside_out_up": [],
+  "inside_out_down": [
+   {
+    "at": 0.000503,
+    "lens": "U57:cores",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.000272,
+    "lens": "U57:cores",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 3.7e-05,
+    "lens": "U57:cores",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 1.8e-05,
+    "lens": "U57:cores",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.0,
+    "lens": "U48:self_interaction",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.0,
+    "lens": "U57:cluster",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.0,
+    "lens": "U57:cluster",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.0,
+    "lens": "U57:plasma",
+    "frm": "OUT",
+    "to": null
+   },
+   {
+    "at": 0.0,
+    "lens": "U48:self_interaction",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.0,
+    "lens": "U64:portal_higgs",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.0,
+    "lens": "U48:lensing_S8_DES",
+    "frm": "OUT",
+    "to": "EDGE"
+   }
+  ],
+  "outside_in_from_top": [],
+  "outside_in_from_bottom": [
+   {
+    "at": 0.0,
+    "lens": "U48:lensing_S8_DES",
+    "frm": "EDGE",
+    "to": "OUT"
+   },
+   {
+    "at": 0.0,
+    "lens": "U64:portal_higgs",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 0.0,
+    "lens": "U48:self_interaction",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.0,
+    "lens": "U57:plasma",
+    "frm": null,
+    "to": "OUT"
+   },
+   {
+    "at": 0.0,
+    "lens": "U57:cluster",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.0,
+    "lens": "U57:cluster",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 0.0,
+    "lens": "U48:self_interaction",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 1.8e-05,
+    "lens": "U57:cores",
+    "frm": "OUT",
+    "to": "EDGE"
+   },
+   {
+    "at": 3.7e-05,
+    "lens": "U57:cores",
+    "frm": "EDGE",
+    "to": "IN"
+   },
+   {
+    "at": 0.000272,
+    "lens": "U57:cores",
+    "frm": "IN",
+    "to": "EDGE"
+   },
+   {
+    "at": 0.000503,
+    "lens": "U57:cores",
+    "frm": "EDGE",
+    "to": "OUT"
+   }
+  ],
+  "best_score": 404,
+  "islands": [
+   [
+    3.7770126337159293e-05,
+    0.000270172178699999
+   ]
+  ],
+  "centre_on_best": false,
+  "n_points": 83,
+  "reused": true
+ },
+ "proton": {
+  "centre": 1.0,
+  "centre_score": 420,
+  "centre_counts": {
+   "IN": 85,
+   "EDGE": 13,
+   "OUT": 23
+  },
+  "inside_out_up": [
+   {
+    "at": 1.064986,
+    "lens": "U20:mp",
+    "frm": "IN",
+    "to": "OUT"
+   }
+  ],
+  "inside_out_down": [
+   {
+    "at": 0.991046,
+    "lens": "U20:mp",
+    "frm": "IN",
+    "to": "OUT"
+   }
+  ],
+  "outside_in_from_top": [
+   {
+    "at": 1.064986,
+    "lens": "U20:mp",
+    "frm": "OUT",
+    "to": "IN"
+   }
+  ],
+  "outside_in_from_bottom": [
+   {
+    "at": 0.991046,
+    "lens": "U20:mp",
+    "frm": "OUT",
+    "to": "IN"
+   }
+  ],
+  "best_score": 420,
+  "islands": [
+   [
+    1.0,
+    1.0554496008786032
+   ]
+  ],
+  "centre_on_best": true,
+  "n_points": 27
  },
  "W0": {
   "centre": 10.026646925176768,
@@ -8760,287 +9090,5 @@
   ],
   "centre_on_best": false,
   "n_points": 55
- },
- "thread_amp": {
-  "centre": 0.0001,
-  "centre_score": 420,
-  "centre_counts": {
-   "IN": 85,
-   "EDGE": 13,
-   "OUT": 23
-  },
-  "inside_out_up": [
-   {
-    "at": 0.008834,
-    "lens": "U63:scalar_axion",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.094882,
-    "lens": "U32:EP",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.094882,
-    "lens": "U32:alpha_drift",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.094882,
-    "lens": "U46:alpha_drift",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.094882,
-    "lens": "U46:m_p_m_e_drift",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.130728,
-    "lens": "U50:sound",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.150741,
-    "lens": "U62:desi_dark_energy",
-    "frm": "OUT",
-    "to": "EDGE"
-   }
-  ],
-  "inside_out_down": [],
-  "outside_in_from_top": [
-   {
-    "at": 0.150741,
-    "lens": "U62:desi_dark_energy",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.130728,
-    "lens": "U50:sound",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.094882,
-    "lens": "U32:EP",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.094882,
-    "lens": "U32:alpha_drift",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.094882,
-    "lens": "U46:alpha_drift",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.094882,
-    "lens": "U46:m_p_m_e_drift",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.008834,
-    "lens": "U63:scalar_axion",
-    "frm": "EDGE",
-    "to": "OUT"
-   }
-  ],
-  "outside_in_from_bottom": [],
-  "best_score": 408,
-  "islands": [
-   [
-    0.008886999077514267,
-    0.09432062393220804
-   ]
-  ],
-  "centre_on_best": false,
-  "n_points": 40
- },
- "kappa_decay": {
-  "centre": 1.0,
-  "centre_score": 420,
-  "quiet": true,
-  "islands": [
-   [
-    0.001,
-    1000.0
-   ]
-  ],
-  "centre_on_best": true,
-  "best_score": 420,
-  "inside_out_up": [],
-  "inside_out_down": [],
-  "outside_in_from_top": [],
-  "outside_in_from_bottom": [],
-  "n_points": 5
- },
- "dark_mismatch": {
-  "centre": 1.0,
-  "centre_score": 420,
-  "centre_counts": {
-   "IN": 85,
-   "EDGE": 13,
-   "OUT": 23
-  },
-  "inside_out_up": [],
-  "inside_out_down": [
-   {
-    "at": 0.000503,
-    "lens": "U57:cores",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.000272,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 3.7e-05,
-    "lens": "U57:cores",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 1.8e-05,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.0,
-    "lens": "U48:self_interaction",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.0,
-    "lens": "U57:cluster",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.0,
-    "lens": "U57:cluster",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.0,
-    "lens": "U57:plasma",
-    "frm": "OUT",
-    "to": null
-   },
-   {
-    "at": 0.0,
-    "lens": "U48:self_interaction",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.0,
-    "lens": "U64:portal_higgs",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.0,
-    "lens": "U48:lensing_S8_DES",
-    "frm": "OUT",
-    "to": "EDGE"
-   }
-  ],
-  "outside_in_from_top": [],
-  "outside_in_from_bottom": [
-   {
-    "at": 0.0,
-    "lens": "U48:lensing_S8_DES",
-    "frm": "EDGE",
-    "to": "OUT"
-   },
-   {
-    "at": 0.0,
-    "lens": "U64:portal_higgs",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.0,
-    "lens": "U48:self_interaction",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.0,
-    "lens": "U57:plasma",
-    "frm": null,
-    "to": "OUT"
-   },
-   {
-    "at": 0.0,
-    "lens": "U57:cluster",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.0,
-    "lens": "U57:cluster",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.0,
-    "lens": "U48:self_interaction",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 1.8e-05,
-    "lens": "U57:cores",
-    "frm": "OUT",
-    "to": "EDGE"
-   },
-   {
-    "at": 3.7e-05,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "IN"
-   },
-   {
-    "at": 0.000272,
-    "lens": "U57:cores",
-    "frm": "IN",
-    "to": "EDGE"
-   },
-   {
-    "at": 0.000503,
-    "lens": "U57:cores",
-    "frm": "EDGE",
-    "to": "OUT"
-   }
-  ],
-  "best_score": 404,
-  "islands": [
-   [
-    3.7770126337159293e-05,
-    0.000270172178699999
-   ]
-  ],
-  "centre_on_best": false,
-  "n_points": 83
  }
 }

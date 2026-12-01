@@ -265,13 +265,16 @@
   {
    "lens": "U57:cores",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "dark_mismatch",
+    "p"
+   ],
    "via_knob": [
     "dark_mismatch",
     "knob_mgD"
    ],
    "kind": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U57:plasma",
@@ -609,7 +612,7 @@
    "status": "open",
    "window": [
     0.001,
-    0.07606209366681552
+    0.07713032322540446
    ],
    "goalpost": "G61"
   },
@@ -664,7 +667,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    2.4081136707307358e-15,
+    2.464060352517285e-15,
     0.1
    ],
    "goalpost": "G65"

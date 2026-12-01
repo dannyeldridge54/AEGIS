@@ -15,16 +15,16 @@
  },
  "flavour_rad_power_up": {
   "kind": "data",
-  "target": 1.0495591240862103,
+  "target": 1.0491199435495575,
   "band": [
-   1.043782378862313,
-   1.0553358693101076
+   1.0433456155635359,
+   1.0548942715355791
   ],
   "ties": [
    "U42:up_masses",
    "Vol"
   ],
-  "what": "lightest up mass from bulk loops, m1/m3 = Vol^-q (Vol = 7.86e+04)",
+  "what": "lightest up mass from bulk loops, m1/m3 = Vol^-q (Vol = 7.89e+04)",
   "goalpost": "G48"
  },
  "flavour_eps_down": {
@@ -43,16 +43,16 @@
  },
  "flavour_rad_power_down": {
   "kind": "data",
-  "target": 0.6178779777147455,
+  "target": 0.6176194310777707,
   "band": [
-   0.6141220262236933,
-   0.6216339292057977
+   0.6138650512378563,
+   0.6213738109176852
   ],
   "ties": [
    "U42:down_masses",
    "Vol"
   ],
-  "what": "lightest down mass from bulk loops, m1/m3 = Vol^-q (Vol = 7.86e+04)",
+  "what": "lightest down mass from bulk loops, m1/m3 = Vol^-q (Vol = 7.89e+04)",
   "goalpost": "G48"
  },
  "flavour_eps_lepton": {
@@ -71,16 +71,16 @@
  },
  "flavour_rad_power_lepton": {
   "kind": "data",
-  "target": 0.7259474754721338,
+  "target": 0.725643707923891,
   "band": [
-   0.725896522631835,
-   0.7259984283124326
+   0.7255927764044452,
+   0.7256946394433368
   ],
   "ties": [
    "U42:lepton_masses",
    "Vol"
   ],
-  "what": "lightest lepton mass from bulk loops, m1/m3 = Vol^-q (Vol = 7.86e+04)",
+  "what": "lightest lepton mass from bulk loops, m1/m3 = Vol^-q (Vol = 7.89e+04)",
   "goalpost": "G48"
  },
  "inflaton_branching_dark": {
@@ -101,39 +101,39 @@
  },
  "heavy_partner_m3": {
   "kind": "data",
-  "target": 5295958703664.698,
+  "target": 7588792389379.24,
   "band": [
-   5269834203350.6455,
-   5322083203978.75
+   7551357541365.333,
+   7626227237393.146
   ],
   "ties": [
    "U40:nu_osc_scale",
    "U42:nu_split",
    "mu_S"
   ],
-  "what": "inverse-seesaw heavy partner of m3 (y = 0.78, mu = 7.66e+10 GeV): a D7 or 3-7 mass scale to derive",
+  "what": "inverse-seesaw heavy partner of m3 (y = 0.78, mu = 1.57e+11 GeV): a D7 or 3-7 mass scale to derive",
   "goalpost": "G49"
  },
  "heavy_partner_m2": {
   "kind": "data",
-  "target": 12768236747557.26,
+  "target": 18296120358454.67,
   "band": [
-   12666090853576.8,
-   12870382641537.719
+   18149751395587.035,
+   18442489321322.31
   ],
   "ties": [
    "U40:nu_osc_scale",
    "U42:nu_split",
    "mu_S"
   ],
-  "what": "inverse-seesaw heavy partner of m2 (y = 0.78, mu = 7.66e+10 GeV): a D7 or 3-7 mass scale to derive",
+  "what": "inverse-seesaw heavy partner of m2 (y = 0.78, mu = 1.57e+11 GeV): a D7 or 3-7 mass scale to derive",
   "goalpost": "G49"
  },
  "AD_CP_phase": {
   "kind": "data",
-  "target": 443.86655323601997,
+  "target": 310.2468772696989,
   "band": [
-   443.86655323601997,
+   310.2468772696989,
    1.0
   ],
   "ties": [

@@ -48,12 +48,15 @@
   {
    "lens": "U36:matter_asymmetry",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "g_s",
+    "p"
+   ],
    "via_knob": [
     "knob_cpAD"
    ],
    "kind": "derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U39:lvs_barrier",
@@ -77,15 +80,13 @@
   {
    "lens": "U40:nu_osc_scale",
    "light": "OUT",
-   "contained_by": [
-    "g_s"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_MN3",
     "knob_MN2"
    ],
    "kind": "derivation - the heavy neutrino partners (G49)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U41:leptogenesis",
@@ -224,13 +225,16 @@
   {
    "lens": "U48:extra_radiation",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_branch",
+    "knob_zGM"
+   ],
    "via_knob": [
     "knob_zGM",
     "knob_branch"
    ],
    "kind": "derivation - z (G63)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U48:lensing_S8_DES",
@@ -293,20 +297,6 @@
   {
    "lens": "U57:cores",
    "light": "OUT",
-   "contained_by": [
-    "W0",
-    "g_s"
-   ],
-   "via_knob": [
-    "dark_mismatch",
-    "knob_mgD"
-   ],
-   "kind": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
-   "status": "contained"
-  },
-  {
-   "lens": "U57:cores_ions",
-   "light": "OUT",
    "contained_by": [],
    "via_knob": [
     "dark_mismatch",
@@ -354,15 +344,13 @@
   {
    "lens": "U60:moduli_axionDR",
    "light": "OUT",
-   "contained_by": [
-    "knob_zGM"
-   ],
+   "contained_by": [],
    "via_knob": [
     "knob_zGM",
     "knob_zD"
    ],
    "kind": "derivation - Giudice-Masiero z and the dark coupling (G63/G27)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U60:moduli_split",
@@ -429,8 +417,8 @@
   "knob_tauY": {
    "status": "open",
    "window": [
-    86.44267562730172,
-    90.47910484479212
+    87.90168093675973,
+    92.60680965759454
    ],
    "goalpost": "G33"
   },
@@ -438,7 +426,7 @@
    "status": "open",
    "window": [
     1e-06,
-    1.0
+    0.003989266000036448
    ],
    "goalpost": "G27"
   },
@@ -690,7 +678,7 @@
   "knob_zGM": {
    "status": "open",
    "window": [
-    4.084745520305841,
+    4.120414333989303,
     10.0
    ],
    "goalpost": "G63"
@@ -714,7 +702,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    2.5248305736605125e-15,
+    1.6390732737892085e-13,
     0.1
    ],
    "goalpost": "G65"
@@ -975,7 +963,7 @@
   ]
  ],
  "counts": {
-  "walls": 36,
+  "walls": 35,
   "uncontained": 4,
   "containers": {
    "open": 36,

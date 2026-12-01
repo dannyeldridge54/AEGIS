@@ -1,6 +1,6 @@
 # Full gap table — `quiver_onehost_lbu`
 
-Counts: {'walls': 36, 'uncontained': 2, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 28, 'registry_unread': 0, 'registry_stale': 3}
+Counts: {'walls': 35, 'uncontained': 2, 'containers': {'open': 37}, 'assumptions': 5, 'targets': 3, 'goalposts_open': 28, 'registry_unread': 0, 'registry_stale': 3}
 
 ## Walls (lenses not IN)
 | lens | light | held by | kind of work |
@@ -10,7 +10,7 @@ Counts: {'walls': 36, 'uncontained': 2, 'containers': {'open': 37}, 'assumptions
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
 | U36:asymmetry_tuning | OUT | **UNCONTAINED** | derivation - AD phase must land within x2 of delta_needed (C217, G24) |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
-| U36:matter_asymmetry | OUT | knob_cpAD | derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24) |
+| U36:matter_asymmetry | OUT | g_s, knob_zGM | derivation - AD diluted by the last modulus decay; L.Hu, thermal and modulus->NN routes fail; udd (n=6) / PS udd nu_H (n=8) overproduce: phase tuning (C213-C217, G24) |
 | U39:lvs_barrier | EDGE | g_s | derivation - inflation scale vs the LVS barrier; G49/G50 are one wall (m32 ~60x too high for a modulus inflaton); exit: blow-up branch at g_s ~0.084 on the one-host (n_s -3 sigma, T_rh to derive) (C206-C227) |
 | U40:nu_inverse | EDGE | knob_MN3, knob_MN2 | derivation - the heavy neutrino partners (G49) |
 | U40:nu_osc_scale | OUT | g_s, knob_MN3 | derivation - the heavy neutrino partners (G49) |
@@ -24,14 +24,13 @@ Counts: {'walls': 36, 'uncontained': 2, 'containers': {'open': 37}, 'assumptions
 | U43:neutron_lifetime_beam | EDGE | knob_n_dark | experiment/mechanism - beam-bottle gap; dark leak closed (C176), knob G57 |
 | U44:BBN_elements_Li7H | OUT | knob_Li7 | mechanism - lithium-7 destruction (G58) |
 | U44:dark_energy_Omega_Lambda | EDGE | knob_OmegaL | derivation - the vacuum energy Omega_L (G45) |
-| U48:extra_radiation | OUT | knob_branch, knob_zGM | derivation - z (G63) |
+| U48:extra_radiation | OUT | knob_branch | derivation - z (G63) |
 | U48:lensing_S8_DES | OUT | knob_S8 | mechanism - extra small-scale suppression (G22) |
 | U50:sound | EDGE | knob_w0, knob_wa | dial - extra radiation z (C184/C186) or evolving dark energy |
 | U53:hypercharge_D7 | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
 | U53:sin2w | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
 | U56:alpha_MZ | OUT | knob_tauY | derivation - tau_Y on the host (G33) |
-| U57:cores | OUT | dark_mismatch, knob_mgD | structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65) |
-| U57:cores_ions | OUT | dark_mismatch, knob_MN2, knob_btau, knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd, knob_eps_down, knob_eps_lepton, knob_eps_up, knob_pmns12, knob_pmns13, knob_pmns23, knob_q_down, knob_q_lepton, knob_q_up, p | structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65) |
+| U57:cores | OUT | dark_mismatch, p | structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65) |
 | U57:plasma | OUT | knob_mgD | mechanism - a dark photon mass screens the dark plasma (G65) |
 | U58:drift | OUT | knob_w0, knob_wa | dial - extra radiation or evolving dark energy (C183/C184) |
 | U59:coupled | OUT | knob_wa | unclassified |
@@ -46,7 +45,7 @@ Counts: {'walls': 36, 'uncontained': 2, 'containers': {'open': 37}, 'assumptions
 | knob | status | window | goalpost |
 |---|---|---|---|
 | knob_tauY | open | [80.78154725866925, 85.41608668758275] | G33 |
-| knob_branch | open | [1e-06, 0.0039797506858178875] | G27 |
+| knob_branch | open | [1e-06, 0.004500712508617444] | G27 |
 | knob_MN3 | open | [8080061410304.332, 8869926447437.068] | G49 |
 | knob_cpAD | open | [0.001, 1.0] | G24 |
 | knob_eps_up | open | [0.003179994199846663, 0.0042620713902329] | G48 |
@@ -54,8 +53,8 @@ Counts: {'walls': 36, 'uncontained': 2, 'containers': {'open': 37}, 'assumptions
 | knob_eps_lepton | open | [0.050851011583246966, 0.06815441413189033] | G48 |
 | knob_q_up | open | [1.0959954327662829, 1.103664776544934] | G48 |
 | knob_q_down | open | [0.6497301052956849, 0.6542766603194359] | G48 |
-| knob_q_lepton | open | [0.7527982439339498, 0.7740915896500292] | G48 |
-| knob_MN2 | open | [19210741249207.38, 22085787061393.184] | G49 |
+| knob_q_lepton | open | [0.7475670644568188, 0.7740915896500292] | G48 |
+| knob_MN2 | open | [18944678813752.06, 21894111891415.758] | G49 |
 | knob_btau | open | [1.215274883211598, 2.213707223175124] | G48 |
 | knob_ckm12 | open | [0.18008, 0.2698453139040693] | G48 |
 | knob_ckm23 | open | [0.033544000000000004, 0.0502648334606736] | G48 |
@@ -66,7 +65,7 @@ Counts: {'walls': 36, 'uncontained': 2, 'containers': {'open': 37}, 'assumptions
 | knob_pmns23 | open | [0.46599999999999997, 0.661] | G49 |
 | knob_nuCP | open | [1.0, 1.0] | G49 |
 | knob_n_dark | open | [0.0019256644324093142, 0.014073219370641597] | G57 |
-| knob_Li7 | open | [2.453125, 5.546875] | G58 |
+| knob_Li7 | open | [2.40771484375, 5.546875] | G58 |
 | knob_OmegaL | open | [0.6721999999999999, 0.6972] | G45 |
 | knob_S8 | open | [0.022993164891338513, 0.031032844394261516] | G22 |
 | knob_beta | open | [0.16304913087745967, 0.3898281765667724] | G59 |
@@ -78,10 +77,10 @@ Counts: {'walls': 36, 'uncontained': 2, 'containers': {'open': 37}, 'assumptions
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
 | knob_dark_sign | open | [0.0, 1.0] | G27 |
-| knob_zGM | open | [4.120375148527861, 10.0] | G63 |
+| knob_zGM | open | [5.071373094165804, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08146304842934869] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [3.409936899394237e-15, 0.1] | G65 |
+| knob_mgD | open | [2.468676012002916e-15, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']

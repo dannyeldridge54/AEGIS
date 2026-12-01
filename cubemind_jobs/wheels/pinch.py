@@ -50,7 +50,7 @@ def one_pass(cands, n):
     t0 = time.time(); P = json.load(open(PS)) if os.path.exists(PS) else {'frozen': {}, 'passes': []}
     rep = dict(pass_=n, t=time.strftime('%Y-%m-%d %H:%M'), candidates={})
     # 1 CENSUS (all candidates x all knobs in one pool)
-    jobs = [(c, k) for c in cands for k in LG.boxes(c) if k.startswith('knob_') or k in ('xi_D', 'lamHD', 'theta2_D', 'dark_mismatch', 'thread_amp')]
+    jobs = [(c, k) for c in cands for k in LG.boxes(c) if (k.startswith('knob_') or k in ('xi_D', 'lamHD', 'theta2_D', 'dark_mismatch', 'thread_amp')) and k not in LG.frozen(c)]   # C278: frozen knobs are not re-censused
     # 2 CHORD jobs (built now so both stages share one pool)
     cj = []
     for c in cands:

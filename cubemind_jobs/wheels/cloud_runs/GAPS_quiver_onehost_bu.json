@@ -304,22 +304,42 @@
   {
    "lens": "U53:a2_a3_meet",
    "light": "EDGE",
-   "contained_by": [],
+   "contained_by": [
+    "W0",
+    "g_s"
+   ],
    "via_knob": [
     "knob_tauY"
    ],
    "kind": "derivation - tau_Y on the host (G33)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U53:hypercharge_D7",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "dark_mismatch",
+    "g_s",
+    "knob_btau",
+    "knob_ckm12",
+    "knob_ckm13",
+    "knob_ckm23",
+    "knob_ckmd",
+    "knob_pmns12",
+    "knob_pmns13",
+    "knob_pmns23",
+    "knob_tauY",
+    "knob_w0",
+    "knob_wa",
+    "knob_zD",
+    "knob_zGM",
+    "p"
+   ],
    "via_knob": [
     "knob_tauY"
    ],
    "kind": "derivation - tau_Y on the host (G33)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U53:sin2w",
@@ -356,17 +376,6 @@
    ],
    "kind": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
    "status": "contained"
-  },
-  {
-   "lens": "U57:cores_ions",
-   "light": "OUT",
-   "contained_by": [],
-   "via_knob": [
-    "dark_mismatch",
-    "knob_mgD"
-   ],
-   "kind": "structural - dark plasma ions F 169-433 over the halo bound; alpha_D x9 or a different SIDM carrier needed; a sub-component explains no cores; DAO clear (C201/C213/C220, G65)",
-   "status": "held by a knob"
   },
   {
    "lens": "U57:plasma",
@@ -482,8 +491,8 @@
   "knob_tauY": {
    "status": "open",
    "window": [
-    1.0,
-    10000.0
+    7.632281341148684,
+    250.1228437419977
    ],
    "goalpost": "G33"
   },
@@ -701,7 +710,7 @@
    "status": "open",
    "window": [
     1006768659.2927225,
-    1383605219813.5325
+    3538085522131.722
    ],
    "goalpost": "G24"
   },
@@ -764,7 +773,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    2.7596844501059503e-13,
+    3.04685123001883e-15,
     0.1
    ],
    "goalpost": "G65"
@@ -1033,7 +1042,7 @@
   ]
  ],
  "counts": {
-  "walls": 42,
+  "walls": 41,
   "uncontained": 9,
   "containers": {
    "open": 37

@@ -180,7 +180,7 @@
    "U36:matter_asymmetry",
    "U48:self_interaction",
    "U4:n_s",
-   "U56:alpha_MZ",
+   "U57:cluster",
    "U60:moduli_last"
   ],
   "role": "?",
@@ -203,11 +203,40 @@
   "what": "chosen/assumed dial thread_amp: the band the whole field allows",
   "pinned": false
  },
+ "dial_p": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1.3974758423807945,
+   1.672324944154569
+  ],
+  "ties": [
+   "U36:matter_asymmetry",
+   "U48:self_interaction"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial p: the band the whole field allows",
+  "pinned": true
+ },
+ "dial_lamHD": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1e-09,
+   8.09398420467046e-06
+  ],
+  "ties": [
+   "U64:portal_higgs"
+  ],
+  "role": "master",
+  "what": "chosen/assumed dial lamHD: the band the whole field allows",
+  "pinned": false
+ },
  "dial_dark_mismatch": {
   "kind": "compass",
   "target": null,
   "band": [
-   0.0018210327683083952,
+   0.002009672527577473,
    1.0
   ],
   "ties": [
@@ -215,20 +244,6 @@
   ],
   "role": "assumption",
   "what": "chosen/assumed dial dark_mismatch: the band the whole field allows",
-  "pinned": false
- },
- "dial_lamHD": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   1e-09,
-   7.762323264127516e-06
-  ],
-  "ties": [
-   "U64:portal_higgs"
-  ],
-  "role": "master",
-  "what": "chosen/assumed dial lamHD: the band the whole field allows",
   "pinned": false
  },
  "dial_theta2_D": {
@@ -244,20 +259,5 @@
   "role": "master",
   "what": "chosen/assumed dial theta2_D: the band the whole field allows",
   "pinned": false
- },
- "dial_p": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   1.3974758423807945,
-   1.672324944154569
-  ],
-  "ties": [
-   "U36:matter_asymmetry",
-   "U48:self_interaction"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial p: the band the whole field allows",
-  "pinned": true
  }
 }

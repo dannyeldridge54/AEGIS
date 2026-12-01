@@ -26,7 +26,7 @@ def run(cand, rounds=3):
     if s0 < s: state, s, L = {}, s0, L0
     hist.append(dict(step='start (best of the three)', score=s))
     for r in range(rounds):
-        walls = [k for k, x in L.items() if x != 'IN']; knobs = sorted({kn for w in walls for kn in GT.kind_of(w)[1] if kn in B} | ({'dark_mismatch'} if any(w.startswith('U57') for w in walls) else set()))
+        walls = [k for k, x in L.items() if x != 'IN']; knobs = sorted({kn for w in walls for kn in GT.kind_of(w)[1] if kn in B and kn not in LG.frozen(cand)} | ({'dark_mismatch'} if any(w.startswith('U57') for w in walls) else set()))
         if not knobs: break
         res, _, cen = LG.breathe_layer(cand, f'fit-all round {r + 1}', knobs, {k: v for k, v in state.items() if k not in knobs}, {k: cont[k] for k in knobs if k in cont}, max_beats=8)
         prev_state = dict(state); state.update(cen)

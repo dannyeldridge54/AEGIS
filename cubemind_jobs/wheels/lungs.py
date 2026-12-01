@@ -41,8 +41,7 @@ def _solid_sig():   # C274: what a solid dial's lock depends on - the physics co
     return h.hexdigest()[:16]
 def boxes(cand):
     import compass_field as CF; B = dict(WH.CFG['knob_boxes']); B.update({k: v for k, v in CF.BOX.items()}); B['mp_scale'] = (0.1, 10.0); B['dark_proton'] = (1e-3, 1e9)
-    for k in frozen(cand): B.pop(k, None)   # C272: a frozen knob has no box -> nothing fits it
-    return B
+    return B   # C278: frozen knobs keep their box (other modules index it); the fitters skip them via frozen(cand)
 def is_lin(k, box): return box[0] <= 0 or box[1]/box[0] < 20
 def mid(lin, a, b): return (a + b)/2 if lin else math.sqrt(a*b)
 def setting(state):

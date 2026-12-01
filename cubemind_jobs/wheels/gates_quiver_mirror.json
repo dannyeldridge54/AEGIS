@@ -342,37 +342,20 @@
    "1 sourced": "internal check",
    "2 locked": "C108",
    "3 controlled": "c_field + c_lvs_barrier (C206)",
-   "4 derived": null,
+   "4 derived": "all inputs derived or data-pinned",
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
    "7 lit": null
   },
   "open_slits": [
-   "4 derived",
    "7 lit"
   ],
   "cups": [
-   "derive ['r']",
    "it is EDGE: the physics gap behind it"
   ],
   "light": "EDGE"
  },
  "U40:nu_inverse": {
-  "gate": "CLOSED",
-  "checks": {
-   "1 sourced": "registry: sum_mnu_95, m_t, dm21, dm3l",
-   "2 locked": "C109",
-   "3 controlled": "c_field",
-   "4 derived": "all inputs derived or data-pinned",
-   "5 independent": "yes",
-   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
-   "7 lit": "IN"
-  },
-  "open_slits": [],
-  "cups": [],
-  "light": "IN"
- },
- "U40:nu_osc_scale": {
   "gate": "OPEN",
   "checks": {
    "1 sourced": "registry: sum_mnu_95, m_t, dm21, dm3l",
@@ -390,6 +373,25 @@
    "it is EDGE: the physics gap behind it"
   ],
   "light": "EDGE"
+ },
+ "U40:nu_osc_scale": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": "registry: sum_mnu_95, m_t, dm21, dm3l",
+   "2 locked": "C109",
+   "3 controlled": "c_field",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": null
+  },
+  "open_slits": [
+   "7 lit"
+  ],
+  "cups": [
+   "it is OUT: the physics gap behind it"
+  ],
+  "light": "OUT"
  },
  "U40:mono_r": {
   "gate": "CLOSED",
