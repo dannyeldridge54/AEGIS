@@ -2496,3 +2496,17 @@ Total ≤ 7 of 12. **At least 5 Kähler directions are unfixed**, and τ_Y can s
 **Exit.** Add the g_s-loop potential for the non-dP divisors; it fixes them at τ ~ O(10–100), in the right range for 84. That is a larger derivation (the loop coefficients depend on the D7 configuration), logged as the G33 next step.
 
 No board change.
+
+## C220 — the mirror's dark plasma as a sub-component, and dark acoustic oscillations (G65; estimate, no light change)
+
+**DAO check (new; the board had no DAO lens).** Cyr-Racine et al. (arXiv:1310.3278) bound DM that stays tightly coupled to dark radiation to ≲ 5% of all DM. On the mirror (m_eD 3.1 GeV, α_D 7.8e-3, ξ 0.107, X 0.15), the dark-photon drag on the dark baryon fluid is Γ_drag/H = 4e-8 (z = 1e5), 3e-11 (z_eq), 2e-12 (z = 1100).
+- The heavy dark electron makes dark Thomson scattering weak, and the cold dark photons carry little momentum.
+- **The dark plasma is never tightly coupled to its radiation. No DAO, and the 5% bound does not apply.** A possible extra wall is cleared before it was raised.
+
+**Sub-component route for the cores wall.** The cluster and core collision rates scale with the plasma's share f of DM. With the ion budget F = 169–433 (C201/C213), the halo bounds allow only f ≲ 1/F ≈ 0.2–0.6%. At that share the plasma cannot give the σ/m ~ 1 for the bulk of DM that the cores light asks for. So shrinking f trades OUT for "unexplained": cores would need a different SIDM carrier (e.g. the dark atoms themselves, if X were ≲ 1e-3, which C201 shows needs α_D ×9).
+
+**Verdict.**
+- The cores wall (G65) stays structural.
+- DAO is a non-issue for the mirror at its fitted dark constants.
+
+Sources: arXiv:1310.3278 (abstract read; the drag estimate is mine, order of magnitude).
