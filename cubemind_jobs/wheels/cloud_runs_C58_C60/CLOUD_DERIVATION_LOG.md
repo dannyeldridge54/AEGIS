@@ -3442,3 +3442,10 @@ The dark-ion mean free path is λ = 1/(ρ σ/m), using U57's σ/m.
 ## C326: holographic dark energy, the 2D-boundary lens on R4 (2026-12-01): MISS
 - For every c, wa > 0. The best case, c = 1.39, gives (−0.75, +0.25) against the data's (−0.79, −0.79).
 - The future-horizon vacuum evolves the wrong way for DESI.
+
+## C327: new data lights (2026-12-01)
+- **U48 lensing_S8_KiDS:** KiDS-Legacy, S8 = 0.815 ± 0.018 (arXiv:2503.19441). IN.
+- **U77, the model's gravitational-wave background** (gw.py), scored against the NANOGrav 15-year signal and the LVK O3 bound. Both lights IN.
+  - Locked under C314; control c_gw added.
+  - Registered in gates, sectors and epochs.
+- **Lead:** 133 of 136 IN, 3 EDGE, score 12.
