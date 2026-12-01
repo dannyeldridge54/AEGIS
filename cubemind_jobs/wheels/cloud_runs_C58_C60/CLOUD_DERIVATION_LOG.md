@@ -3318,3 +3318,7 @@ Each bond was scanned with everything else held at the record. The window is whe
 - **Teeth:** 3/3 pass; T14 added.
 - **Result:** the winding unwinds, with the angular charge diluting as a⁻³ (≤ 0.03 turns survive) and the Z3 vortex never helping. The best setting reaches (−0.78, −0.40) against the data's (−0.79, −0.79).
 - **Side finding:** the plain thread at amp 0.18 matches w0 = −0.787 by itself, with wa about 2σ low.
+
+## C294 final (D3 slow2, 2026-12-01): Δχ² = 3.25, IN
+- ΛCDM 587.59 against UFE 590.84; both converged (183 and 131 of 250 evaluations); 16 minutes with the two fits in parallel.
+- It agrees with the fast board check (3.19). The earlier 8.57 was the stuck optimiser. G35 is closed.

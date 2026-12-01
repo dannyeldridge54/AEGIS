@@ -16,3 +16,15 @@
 **Optimizer note (written after the run):** the ΛCDM fit stopped after 7 evaluations at its start point, the Planck 2018 best fit. Nelder–Mead's default first step from zero is tiny. The Planck best fit is the published optimum of this likelihood family, so the reference χ² is close to its minimum. If anything, a further-minimised reference would only raise Δχ². The fast mode (D1) uses scaled steps; its value is the board's cached check.
 
 **Reading:** the field's derived n_s, 0.976, is where the CMB pulls. It passes P-ACT and ACT-only (U4 n_s IN) but sits 2.9σ-equivalent above Planck-only. The light stands at EDGE. It moves to IN if Planck+ACT spectra are used (the next likelihood upgrade), or if n_s comes down.
+
+## Final verdict (D3, slow2 rerun, 2026-12-01 13:30)
+The locked slow method was rerun with one-sigma first steps and 250 evaluations, with the two fits running in parallel.
+
+| Fit | χ² | Evaluations used (of 250) | Nuisances |
+|---|---|---|---|
+| ΛCDM (n_s free) | 587.59 | 183 | ω_b 0.02235, ω_c 0.1202, H0 67.22, τ 0.058, n_s 0.9648 |
+| UFE (n_s = 0.97621 fixed by inflation) | 590.84 | 131 | H0 68.61, τ 0.060 |
+
+**Δχ² = 3.25, so the result is IN.** Both fits converged inside the evaluation cap.
+
+The earlier locked slow run gave 8.57 (EDGE). That came from the stuck optimiser: the default Nelder–Mead first step from zero is about 0. The fast check (3.19) agrees with this rerun to 0.06. Under D3 the final light for U76 / G35 is **IN**.
