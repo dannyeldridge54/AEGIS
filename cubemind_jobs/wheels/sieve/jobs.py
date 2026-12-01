@@ -21,10 +21,24 @@ def _check_cmb(o): return all(k in o for k in ('key', 'dchi2', 'lcdm', 'ufe')) a
 def _check_mcmc(o): return o.get('samples', 0) > 100 and 0.05 < o.get('acceptance', 0) < 0.9 and _finite(o.get('marginals', {}))
 def _check_explorer(o): return len(o.get('nodes', [])) > 500 and len(o.get('lights', {})) > 100
 
+_CI = os.path.join(HERE, 'cloud_runs', 'jobs_cmb_inputs.json')
+def _cmb_inputs_key():   # speed (Danny 12:47): the fast CMB check depends only on six numbers; recompute them once per record change (cached), and rerun CAMB only when they move
+    sk = _state_key()
+    try: c = json.load(open(_CI))
+    except Exception: c = {}
+    if c.get('state') != sk:
+        os.environ.setdefault('WHEEL_NORECORD', '1'); sys.path.insert(0, HERE)
+        from sieve import ufe_system as US
+        v = US.UFESystem(LEAD).vals
+        inp = dict(ns=round(v['infl_ns'], 5), r=float(f"{v.get('r_infl', 0.0):.3g}"), mnu=round(v['sum_mnu_eV'], 5),
+                   nnu=round(3.044 + v.get('dN_axion', 0) + v.get('dNeff_coupled', 0) + v.get('dN_mod_all', 0), 4), w0=round(v['w0_thread'], 4), wa=round(v['wa_thread'], 4))
+        c = dict(state=sk, key='|'.join(f'{k}={inp[k]}' for k in sorted(inp))); json.dump(c, open(_CI, 'w'))
+    return c['key']
+
 JOBS = {   # cmb_slow tests the locked UFE constants, not the record: it keys on its code only (a record change must not restart it)
     'explorer': dict(key=lambda: _h(_code('sieve/explorer.py', 'sieve/dissect.py', 'live_board.py'), _state_key()),
                      cmd=[sys.executable, '-m', 'sieve.explorer'], out='cloud_runs/explorer/data.json', check=_check_explorer),
-    'cmb': dict(key=lambda: _h(_code('c294_cmb.py'), _state_key()), cmd=[sys.executable, 'c294_cmb.py', '--fast'], out='cloud_runs/C294_cmb_fast.json', check=_check_cmb),
+    'cmb': dict(key=lambda: _h(_code('c294_cmb.py'), _cmb_inputs_key()), cmd=[sys.executable, 'c294_cmb.py', '--fast'], out='cloud_runs/C294_cmb_fast.json', check=_check_cmb),
     'cmb_slow': dict(key=lambda: _h(_code('c294_cmb.py')), cmd=[sys.executable, 'c294_cmb.py', '--slow2'], out='cloud_runs/C294_cmb_slow2.json', check=lambda o: _check_cmb(dict(o, key='k'))),
     'mcmc': dict(key=lambda: _h(_code('c296_mcmc.py'), _state_key()), cmd=[sys.executable, 'c296_mcmc.py', '300'], out='cloud_runs/C296_mcmc.json', check=_check_mcmc),
 }
