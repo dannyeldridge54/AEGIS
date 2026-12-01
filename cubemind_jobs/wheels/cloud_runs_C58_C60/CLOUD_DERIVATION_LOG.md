@@ -3151,3 +3151,6 @@ Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the ce
 **OUT, as predicted.** y_b/y_τ at M_PS = 0.714 (it would be 1 for PS equality), and it barely moves with tan β.
 - knob_btau stays. A Clebsch factor or a large threshold correction would be needed.
 - **No standard lead:** Georgi–Jarlskog factors act on the second family, not on b/τ.
+
+## C298 — does the lepton circulant fix θ12? (PREREG C298; 2026-12-01)
+**REJECT, as predicted.** TM2 (the Z3-invariant column) gives sin²θ12 = 0.341, which is +3.1σ. The neutrino side must break that direction, and knob_pmns12 stays. TM1 fits at 1.2σ but does not come from Z3.
