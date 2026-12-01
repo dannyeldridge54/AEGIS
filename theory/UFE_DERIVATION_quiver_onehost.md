@@ -1,5 +1,5 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_onehost`
-Generated 2026-11-30 18:03 by equation.py from the live wheel. Lights: **{'IN': 85, 'EDGE': 11, 'OUT': 10}**.
+Generated 2026-11-30 18:06 by equation.py from the live wheel. Lights: **{'IN': 85, 'EDGE': 11, 'OUT': 10}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
 One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 19 master choices; everything else flows along strings and is scored by 109 lenses against 100 registry anchors plus 1645 cosmological notes.
@@ -73,7 +73,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 
 ## 8. Referee gates: 79 closed of 106 lenses (sourced, locked, controlled, derived, independent, ladder, lit)
 
-## 9. Open gaps: 144 (register 137 + deep 7); full list in gaps_quiver_onehost.json. Locked forward predictions: PREREG C133 (P1-P10).
+## 9. Open gaps: 145 (register 137 + deep 8); full list in gaps_quiver_onehost.json. Locked forward predictions: PREREG C133 (P1-P10).
 
 ## 10. Derived numbers reported (no lens scores them directly)
 - d_a4_aL: 0
@@ -123,6 +123,6 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - knob_EWSB: window [1e-12, 9.43436836269247e-06] [open] from lungs C166 (centre-out breath, both ways); goalpost G44
 - knob_M1: window None [empty] from EMPTY: no value of the knob lights its lens; goalpost G24
 - knob_hid: window [0.0025877663766306932, 0.4582091840995466] [open] from lungs C166 (centre-out breath, both ways); goalpost G61
-- knob_w0: window [-0.9594515653889323, -0.7836622765858967] [open] from lungs C166 (centre-out breath, both ways; NOT solid: in/out walls differ); goalpost G62
-- knob_wa: window [-0.7286017735799157, -0.3083267207313103] [open] from lungs C166 (centre-out breath, both ways); goalpost G62
+- knob_w0: window [-0.9484647348387425, -0.7792872765858967] [open] from lungs C166 (centre-out breath, both ways; NOT solid: in/out walls differ); goalpost G62
+- knob_wa: window [-0.7661017735799158, -0.3214603161328292] [open] from lungs C166 (centre-out breath, both ways); goalpost G62
 - knob_dark_sign: window [1.0, 1.0] [open] from knob fit C162 (rolled with its group held at data centres); goalpost G27
