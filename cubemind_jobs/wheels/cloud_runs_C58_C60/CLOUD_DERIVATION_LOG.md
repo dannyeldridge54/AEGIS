@@ -1465,3 +1465,19 @@ Result: LCDM fit 8 s, w0waCDM 25 s; chi2 1443.49 (same as direct CAMB) and 1439.
   overrides the dark proton derived from dark_mismatch (it biased dark_mismatch's wall to 3e-13 instead of 1.2e-9). The dark proton now breathes last as a free explorer
   (home from 2.4 m_p up). Windows compared on log scale for dials spanning decades.
 - Both candidates breathed side by side in ~75-100 s. 14/14 controls, teething 0 FAIL, lights 85/11/10 and 99/10/7, gates 79/106 and 92/116.
+
+## C168 — the engine, one pass of upgrades: a full self-checked pass of both candidates in 80 s (was ~1 h this morning) (2026-11-30)
+- Spin 5.5 ms -> 0.8 ms: exploratory spins (breath, squeeze, scanner) are no longer written to the memory database (WHEEL_NORECORD; the database still records controls and fits);
+  the dark wall reads the registry once per change of the file; the field copy is one level deep.
+- Fast results on disk: the in-process result layer is saved per code+data fingerprint and reloaded by every process (a second process ran 100 spins in 0.1 s).
+- Cache killer found: the fingerprint included every cloud_runs/C1*.json, i.e. results rewritten every pass - so every pass threw the cache away. Now only the files a unit reads as input.
+- U4 table refined 6 levels: no untrusted interval left where the candidates sit (C 1e-6..3e-6); 0 light flips in 30 random checks, worst pull error 0.0012 sigma.
+- Merged stages: the lungs are the only breath and write the compass bands (gates and knots read them); the old fast breath and the separate compass and knob-fit stages are gone.
+  Quiet containers (touched nothing, whole box) stay quiet until their upstream changes. Two lungs workers stay alive between turns. The bookkeeping (containers, scanner, gates,
+  gap map, write-up) runs as one process per candidate, both side by side (25 s for both).
+- Slow track = controls + cosmology fits (both SN sets, warm-started) only.
+- Not done, by engineering judgement (stated): wall prediction from continuous pulls, a learned whole-field emulator, joint prediction of every wall from a sensitivity map,
+  compiling hot units, an array rewrite of all units. With a spin at 0.8 ms and remembered walls costing ~5 spins, the remaining time is process start-up and bookkeeping, not spins;
+  these would add risk for small gains now.
+- Full fast pass (breath of both candidates, containers, gates, gap map, write-up, teething, push): 80 s warm, 155 s cold. Teething all PASS, lights and gates unchanged.
+- Note: GitHub reports the repository moved to dannyeldridge54/AEGIS; pushes to the old address still land.
