@@ -169,22 +169,6 @@
   "what": "chosen/assumed dial W0: the band the whole field allows",
   "pinned": true
  },
- "dial_thread_amp": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   1e-06,
-   0.09443429482439007
-  ],
-  "ties": [
-   "U32:EP",
-   "U32:alpha_drift",
-   "U46:alpha_drift"
-  ],
-  "role": "master",
-  "what": "chosen/assumed dial thread_amp: the band the whole field allows",
-  "pinned": false
- },
  "dial_g_s": {
   "kind": "compass",
   "target": null,
@@ -201,6 +185,22 @@
   "role": "?",
   "what": "chosen/assumed dial g_s: the band the whole field allows",
   "pinned": true
+ },
+ "dial_thread_amp": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1e-06,
+   0.09443429482439007
+  ],
+  "ties": [
+   "U32:EP",
+   "U32:alpha_drift",
+   "U46:alpha_drift"
+  ],
+  "role": "master",
+  "what": "chosen/assumed dial thread_amp: the band the whole field allows",
+  "pinned": false
  },
  "dial_p": {
   "kind": "compass",

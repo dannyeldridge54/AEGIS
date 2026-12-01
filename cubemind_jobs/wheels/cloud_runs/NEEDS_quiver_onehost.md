@@ -6,7 +6,7 @@
 - lenses not IN (the physics walls): ['U22:hidden_EFT', 'U36:O3_poles', 'U36:W0_explicit', 'U36:birefringence', 'U38:radiative_EWSB', 'U40:nu_inverse', 'U40:nu_osc_scale', 'U41:leptogenesis', 'U42:CKM', 'U42:PMNS', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U42:up_masses', 'U43:neutron_lifetime_beam', 'U44:BBN_elements_Li7H', 'U44:dark_energy_Omega_Lambda', 'U48:extra_radiation', 'U48:lensing_S8_DES', 'U50:sound', 'U53:hypercharge_D7', 'U53:sin2w', 'U56:alpha_MZ', 'U57:cores', 'U57:cores_ions', 'U57:plasma', 'U58:drift', 'U60:moduli_axionDR', 'U60:moduli_split', 'U61:IGMF', 'U62:desi_dark_energy']
 
 ## Containers (fit windows a derivation must land in): {'open': 36, 'empty': 1}
-- knob_tauY: window (85.34, 89.93) -> derive tauY_derived (G33)
+- knob_tauY: window (85.34, 89.34) -> derive tauY_derived (G33)
 - knob_branch: window (1e-06, 1.0) -> derive branch_derived (G27)
 - knob_MN3: window (7774000000000.0, 9696000000000.0) -> derive MN3_derived (G49)
 - knob_cpAD: window (0.04285, 1.0) -> derive cpAD_derived (G24)

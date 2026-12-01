@@ -1,5 +1,5 @@
 # The UFE as derived on the Potter's Wheel — candidate `quiver_onehost`
-Generated 2026-11-30 21:26 by equation.py from the live wheel. Lights: **{'IN': 89, 'EDGE': 11, 'OUT': 20}**.
+Generated 2026-11-30 21:30 by equation.py from the live wheel. Lights: **{'IN': 89, 'EDGE': 11, 'OUT': 20}**.
 
 ## 0. The frame (sources -> master -> strings -> lenses -> collection)
 One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a singularity, a mirror dark wall across the orientifold flip, one inflaton plateau whose late copy is the dark-energy thread. 19 master choices; everything else flows along strings and is scored by 123 lenses against 105 registry anchors plus 1645 cosmological notes.
@@ -104,7 +104,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 
 ## 11. Containers (fit windows measured by turning the knobs; a derivation must land inside)
 - knob_tauY: window [85.341579335817, 89.34411900955473] [open] from lungs C166 (centre-out breath, both ways); goalpost G33
-- knob_branch: window [1e-06, 1.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G27
+- knob_branch: window [1e-06, 0.003966511941395795] [open] from lungs C166 (centre-out breath, both ways); goalpost G27
 - knob_MN3: window [7773580989313.214, 9695745262989.744] [open] from lungs C166 (centre-out breath, both ways); goalpost G49
 - knob_cpAD: window [0.0428516728544169, 1.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G24
 - knob_eps_up: window [0.0031743645876343156, 0.004269666712781552] [open] from lungs C166 (centre-out breath, both ways); goalpost G48
@@ -136,7 +136,7 @@ One geometry (Calabi-Yau orientifold, LVS), one visible quiver of D3-branes at a
 - knob_w0: window [-0.8416666666666668, -0.7333333333333334] [open] from lungs C166 (centre-out breath, both ways); goalpost G62
 - knob_wa: window [-1.0, -0.5] [open] from lungs C166 (centre-out breath, both ways); goalpost G62
 - knob_dark_sign: window [1.0, 1.0] [open] from knob fit C162 (rolled with its group held at data centres); goalpost G27
-- knob_zGM: window [0.3, 10.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G63
+- knob_zGM: window [4.112158333685106, 10.0] [open] from lungs C166 (centre-out breath, both ways); goalpost G63
 - knob_zD: window [0.001, 0.08163333800981713] [open] from lungs C166 (centre-out breath, both ways); goalpost G27
 - knob_B: window [7.115772151511247e-16, 9.934858373986664e-10] [open] from lungs C166 (centre-out breath, both ways); goalpost G64
 - knob_mgD: window [1.8982681383147934e-15, 0.1] [open] from lungs C166 (centre-out breath, both ways); goalpost G65

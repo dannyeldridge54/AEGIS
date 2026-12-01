@@ -10,8 +10,8 @@ Counts: {'walls': 31, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 | U36:W0_explicit | EDGE | knob_W0flux | tool - an explicit flux vacuum for W0 (G26) |
 | U36:birefringence | EDGE | knob_beta | mechanism - a rolling axion for the CMB twist |
 | U38:radiative_EWSB | EDGE | knob_EWSB | derivation - the sign of the soft terms for radiative EWSB (G44) |
-| U40:nu_inverse | EDGE | g_s, knob_MN3 | derivation - the heavy neutrino partners (G49) |
-| U40:nu_osc_scale | OUT | g_s, knob_MN3 | derivation - the heavy neutrino partners (G49) |
+| U40:nu_inverse | EDGE | knob_MN3 | derivation - the heavy neutrino partners (G49) |
+| U40:nu_osc_scale | OUT | knob_MN3 | derivation - the heavy neutrino partners (G49) |
 | U41:leptogenesis | EDGE | knob_M1, knob_cpAD | mechanism - leptogenesis; knob_M1 is EMPTY (G24) |
 | U42:CKM | EDGE | knob_ckm12, knob_ckm13, knob_ckm23, knob_ckmd | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
 | U42:PMNS | OUT | knob_pmns12, knob_pmns13, knob_pmns23 | derivation - flavour from the fermion model (G48/G49); the knob versions on U55 hold the windows |
@@ -35,12 +35,12 @@ Counts: {'walls': 31, 'uncontained': 1, 'containers': {'open': 36, 'empty': 1}, 
 | U60:moduli_axionDR | OUT | knob_zGM, knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U60:moduli_split | OUT | knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U61:IGMF | OUT | knob_B | mechanism - magnetogenesis at a flip (G64) |
-| U62:desi_dark_energy | OUT | knob_w0 | unclassified |
+| U62:desi_dark_energy | OUT | knob_w0 | dial - evolving dark energy or the axion radiation z (C183/C186) |
 
 ## Containers
 | knob | status | window | goalpost |
 |---|---|---|---|
-| knob_tauY | open | [85.341579335817, 89.93103348692019] | G33 |
+| knob_tauY | open | [85.341579335817, 89.34411900955473] | G33 |
 | knob_branch | open | [1e-06, 1.0] | G27 |
 | knob_MN3 | open | [7773580989313.214, 9695745262989.744] | G49 |
 | knob_cpAD | open | [0.0428516728544169, 1.0] | G24 |

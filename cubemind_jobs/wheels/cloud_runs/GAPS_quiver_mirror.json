@@ -203,7 +203,7 @@
    "lens": "U50:sound",
    "light": "EDGE",
    "contained_by": [
-    "dark_mismatch",
+    "W0",
     "knob_w0"
    ],
    "via_knob": [
@@ -216,15 +216,13 @@
   {
    "lens": "U57:cores",
    "light": "OUT",
-   "contained_by": [
-    "W0"
-   ],
+   "contained_by": [],
    "via_knob": [
     "dark_mismatch",
     "knob_mgD"
    ],
    "kind": "dial - dark_mismatch window (+ G65)",
-   "status": "contained"
+   "status": "held by a knob"
   },
   {
    "lens": "U57:cores_ions",
@@ -251,7 +249,7 @@
    "lens": "U58:drift",
    "light": "OUT",
    "contained_by": [
-    "knob_w0"
+    "W0"
    ],
    "via_knob": [
     "knob_zGM",
@@ -302,8 +300,11 @@
    "contained_by": [
     "knob_w0"
    ],
-   "via_knob": [],
-   "kind": "unclassified",
+   "via_knob": [
+    "knob_w0",
+    "knob_zGM"
+   ],
+   "kind": "dial - evolving dark energy or the axion radiation z (C183/C186)",
    "status": "contained"
   }
  ],
@@ -493,7 +494,7 @@
    "status": "open",
    "window": [
     0.022900454356163082,
-    0.031210604004600396
+    0.03112639300028437
    ],
    "goalpost": "G22"
   },
@@ -535,15 +536,15 @@
    "status": "open",
    "window": [
     0.001,
-    0.6337070797021555
+    0.5051084854333431
    ],
    "goalpost": "G61"
   },
   "knob_w0": {
    "status": "open",
    "window": [
-    -0.9500846354166667,
-    -0.6195833333333334
+    -0.7829084459940593,
+    -0.7114537092049917
    ],
    "goalpost": "G62"
   },

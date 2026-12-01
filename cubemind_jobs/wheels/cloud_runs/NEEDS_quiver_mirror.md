@@ -1,8 +1,8 @@
 # What the engine says it needs — `quiver_mirror`
 
-## Gates: 95/129 closed
-- open slits by check: {'4 derived': 14, '7 lit': 26, '1 sourced': 7}
-- inputs still to DERIVE (lenses waiting on each): {'fermion_model': 9, 'beta_calibrated': 1, 'kappa_decay': 1, 'nu1_cubic_Ms': 1, 'r': 1, 'c_H': 1, 'eps_centre': 1, 'whitney_flux_ok': 1}
+## Gates: 91/129 closed
+- open slits by check: {'4 derived': 18, '7 lit': 26, '1 sourced': 7}
+- inputs still to DERIVE (lenses waiting on each): {'fermion_model': 9, 'g_s': 5, 'beta_calibrated': 1, 'kappa_decay': 1, 'nu1_cubic_Ms': 1, 'r': 1, 'c_H': 1, 'eps_centre': 1, 'whitney_flux_ok': 1}
 - lenses not IN (the physics walls): ['U22:hidden_EFT', 'U29:breaking_during_inflation', 'U36:W0_explicit', 'U36:birefringence', 'U38:radiative_EWSB', 'U41:leptogenesis', 'U42:CKM', 'U42:PMNS', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U42:up_masses', 'U43:neutron_lifetime_beam', 'U44:BBN_elements_Li7H', 'U44:dark_energy_Omega_Lambda', 'U48:extra_radiation', 'U48:lensing_S8_DES', 'U50:sound', 'U57:cores', 'U57:cores_ions', 'U57:plasma', 'U58:drift', 'U60:moduli_axionDR', 'U60:moduli_split', 'U61:IGMF', 'U62:desi_dark_energy']
 
 ## Containers (fit windows a derivation must land in): {'n/a': 2, 'open': 34, 'empty': 1}
@@ -28,12 +28,12 @@
 - knob_n_dark: window (0.001923, 0.01408) -> derive n_dark_derived (G57)
 - knob_Li7: window (2.406, 5.594) -> derive Li7_derived (G58)
 - knob_OmegaL: window (0.6701, 0.6993) -> derive OmegaL_derived (G45)
-- knob_S8: window (0.0229, 0.03121) -> derive S8_derived (G22)
+- knob_S8: window (0.0229, 0.03113) -> derive S8_derived (G22)
 - knob_beta: window (0.163, 0.391) -> derive beta_derived (G59)
 - knob_W0flux: window (0.5, 1.0) -> derive W0flux_derived (G26)
 - knob_EWSB: window (1e-12, 1.0) -> derive EWSB_derived (G44)
-- knob_hid: window (0.001, 0.6337) -> derive hid_derived (G61)
-- knob_w0: window (-0.9501, -0.6196) -> derive w0_derived (G62)
+- knob_hid: window (0.001, 0.5051) -> derive hid_derived (G61)
+- knob_w0: window (-0.7829, -0.7115) -> derive w0_derived (G62)
 - knob_wa: window (-3.0, 1.0) -> derive wa_derived (G62)
 - knob_dark_sign: window (1.0, 1.0) -> derive dark_sign_derived (G27)
 - knob_zGM: window (0.3, 10.0) -> derive zGM_derived (G63)
@@ -43,9 +43,9 @@
 - knob_M1: EMPTY - no value works; a different mechanism is needed (G24)
 
 ## Breath
-- not solid both ways (two homes or leaning): ['p']
-- couplings between rings (joint breath): ['g_s', 'knob_hid', 'W0', 'p', 'thread_amp', 'dark_mismatch', 'knob_mgD', 'knob_w0']
+- not solid both ways (two homes or leaning): ['W0']
+- couplings between rings (joint breath): ['g_s', 'knob_hid', 'thread_amp', 'W0', 'knob_w0', 'p']
 - containers pressed against their box edge (box may be too small): []
 
-## Gap map: {'open': 212, 'working': 5, 'closed': 66}
+## Gap map: {'open': 216, 'working': 5, 'closed': 64}
 ## Teething: all PASS

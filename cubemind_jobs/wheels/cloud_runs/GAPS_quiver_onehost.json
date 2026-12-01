@@ -55,7 +55,6 @@
    "lens": "U40:nu_inverse",
    "light": "EDGE",
    "contained_by": [
-    "g_s",
     "knob_MN3"
    ],
    "via_knob": [
@@ -69,7 +68,6 @@
    "lens": "U40:nu_osc_scale",
    "light": "OUT",
    "contained_by": [
-    "g_s",
     "knob_MN3"
    ],
    "via_knob": [
@@ -376,8 +374,11 @@
    "contained_by": [
     "knob_w0"
    ],
-   "via_knob": [],
-   "kind": "unclassified",
+   "via_knob": [
+    "knob_w0",
+    "knob_zGM"
+   ],
+   "kind": "dial - evolving dark energy or the axion radiation z (C183/C186)",
    "status": "contained"
   }
  ],
@@ -386,7 +387,7 @@
    "status": "open",
    "window": [
     85.341579335817,
-    89.93103348692019
+    89.34411900955473
    ],
    "goalpost": "G33"
   },
