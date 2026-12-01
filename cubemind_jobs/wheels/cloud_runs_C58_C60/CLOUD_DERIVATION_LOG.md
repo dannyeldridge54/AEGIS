@@ -1917,3 +1917,4 @@ Closed jointly include: sound (U50), drift (U58), coupled ruler (U59), DESI dark
 - No other light changes with r on either candidate. **r settles only the dark-side walls (cores); it does not touch flavour, EWSB, leptogenesis or r_tensor.**
 - One shared asymmetry (m_pD = 5.4 m_p) is not reached by any ladder value. Only p_D = 2 comes close (2.2 GeV), and that breaks the cluster bound.
 - **Lead (reported, not scored):** at p_D = 3/2, a dark photon between ~2 MeV (above μv at dwarf speeds, screening the ion Coulomb) and ~20 MeV (below 1/a_0,D, keeping atoms) could make both core lights IN. This needs its own lock (its ΔN_eff and BBN costs come with it).
+- Loop tick (21:27): M_W refreshed to the PDG 2026 world average, 80.3625 ± 0.0077 GeV (excludes CDF 2022, includes CMS 2024); was PDG 2024, 80.3692 ± 0.0133.
