@@ -353,3 +353,14 @@ AttributeError: module 'gaps' has no attribute 'build'
 - quiver_mirror: 92/130 gates closed; containers not solid both ways: none
 - quiver_onehost: 81/121 gates closed; containers not solid both ways: none
 - TEETH FAIL (verdicts held until fixed): quiver_mirror   T1 controls  FAIL  22/23 PASS ['c_dark_ions'] | quiver_onehost  T1 controls  FAIL  22/23 PASS ['c_dark_ions']
+
+## AUTO turn 2026-12-01 00:03
+- quiver_mirror gate U45:LVS_closure: CLOSED -> OPEN
+- quiver_mirror gate U45:small_cycle_control: CLOSED -> OPEN
+- quiver_mirror gate U64:portal_kinetic: None -> OPEN
+- quiver_mirror gate U64:portal_higgs: None -> OPEN
+- quiver_mirror: 90/132 gates closed; containers not solid both ways: ['g_s']
+- quiver_onehost gate U64:portal_kinetic: None -> OPEN
+- quiver_onehost gate U64:portal_higgs: None -> OPEN
+- quiver_onehost: 81/123 gates closed; containers not solid both ways: none
+- TEETH FAIL (verdicts held until fixed): quiver_mirror   T6 numbers   FAIL  crashed []; non-finite outputs ['U64 portals stay cold after the last reheating (C205).lam_max_contact', 'U64 portals stay cold after the last reheating (C205).lam_max_mixing'] | quiver_onehost  T6 numbers   FAIL  crashed []; non-finite outputs ['U64 portals stay cold after the last reheating (C205).lam_max_contact', 'U64 portals stay cold after the last reheating (C205).lam_max_mixing']

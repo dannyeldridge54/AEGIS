@@ -267,13 +267,15 @@
   {
    "lens": "U60:moduli_axionDR",
    "light": "OUT",
-   "contained_by": [],
+   "contained_by": [
+    "knob_zGM"
+   ],
    "via_knob": [
     "knob_zGM",
     "knob_zD"
    ],
    "kind": "derivation - Giudice-Masiero z and the dark coupling (G63/G27)",
-   "status": "held by a knob"
+   "status": "contained"
   },
   {
    "lens": "U60:moduli_split",
@@ -346,7 +348,7 @@
    "status": "open",
    "window": [
     1e-06,
-    0.0037785427464104514
+    0.0030393860823067593
    ],
    "goalpost": "G27"
   },
@@ -361,7 +363,7 @@
   "knob_cpAD": {
    "status": "open",
    "window": [
-    0.45882329081609224,
+    0.001,
     1.0
    ],
    "goalpost": "G24"
@@ -564,7 +566,7 @@
    "status": "open",
    "window": [
     0.001,
-    0.6479421177532078
+    0.4490441498984895
    ],
    "goalpost": "G61"
   },
@@ -595,8 +597,8 @@
   "knob_zGM": {
    "status": "open",
    "window": [
-    4.112158333685106,
-    9.329303147781891
+    3.0468214071668407,
+    10.0
    ],
    "goalpost": "G63"
   },
@@ -619,7 +621,7 @@
   "knob_mgD": {
    "status": "open",
    "window": [
-    6.353505362664063e-15,
+    3.769418297439391e-14,
     0.1
    ],
    "goalpost": "G65"

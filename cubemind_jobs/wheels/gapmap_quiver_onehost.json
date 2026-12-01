@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "t": "2026-11-30 23:58",
+ "t": "2026-12-01 00:03",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1617,6 +1617,24 @@
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U64:portal_kinetic": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U64:portal_higgs": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live",
    "goalpost": null,
    "status": "open",
    "note": "",

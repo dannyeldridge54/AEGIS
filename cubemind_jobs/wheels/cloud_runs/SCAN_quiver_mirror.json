@@ -62,7 +62,7 @@
   {
    "lane": "3 reheating/moduli",
    "counts": {
-    "IN": 39,
+    "IN": 41,
     "EDGE": 3,
     "OUT": 2
    },
@@ -74,7 +74,7 @@
   {
    "lane": "4 PS breaking",
    "counts": {
-    "IN": 49,
+    "IN": 51,
     "EDGE": 3,
     "OUT": 2
    },
@@ -83,7 +83,7 @@
   {
    "lane": "5 particles/Higgs/SUSY",
    "counts": {
-    "IN": 66,
+    "IN": 68,
     "EDGE": 4,
     "OUT": 2
    },
@@ -92,7 +92,7 @@
   {
    "lane": "6 flavour",
    "counts": {
-    "IN": 72,
+    "IN": 74,
     "EDGE": 6,
     "OUT": 7
    },
@@ -107,7 +107,7 @@
   {
    "lane": "7 dark sector",
    "counts": {
-    "IN": 82,
+    "IN": 84,
     "EDGE": 7,
     "OUT": 12
    },
@@ -122,7 +122,7 @@
   {
    "lane": "8 baryogenesis",
    "counts": {
-    "IN": 82,
+    "IN": 84,
     "EDGE": 7,
     "OUT": 12
    },
@@ -131,7 +131,7 @@
   {
    "lane": "9 BBN/CMB/late",
    "counts": {
-    "IN": 95,
+    "IN": 97,
     "EDGE": 9,
     "OUT": 19
    },
@@ -148,7 +148,7 @@
   {
    "lane": "10 atoms/light",
    "counts": {
-    "IN": 102,
+    "IN": 104,
     "EDGE": 9,
     "OUT": 19
    },
@@ -301,7 +301,8 @@
    "flips": [],
    "wave": [
     "U56",
-    "U57"
+    "U57",
+    "U64"
    ],
    "best_score": 316,
    "reservoir": [
@@ -1625,7 +1626,9 @@
    "role": "master",
    "v0": 1e-12,
    "flips": [],
-   "wave": [],
+   "wave": [
+    "U64"
+   ],
    "best_score": 332,
    "reservoir": [
     1e-15,
@@ -1640,7 +1643,10 @@
    ],
    "reach": {
     "geometry": [],
-    "strings": [],
+    "strings": [
+     "dD_e",
+     "dD_h"
+    ],
     "registry": []
    }
   },
@@ -1648,7 +1654,9 @@
    "role": "master",
    "v0": 1e-06,
    "flips": [],
-   "wave": [],
+   "wave": [
+    "U64"
+   ],
    "best_score": 332,
    "reservoir": [
     1e-09,
@@ -1663,7 +1671,10 @@
    ],
    "reach": {
     "geometry": [],
-    "strings": [],
+    "strings": [
+     "dD_e",
+     "dD_h"
+    ],
     "registry": []
    }
   },
@@ -1824,6 +1835,7 @@
     "U6",
     "U60",
     "U61",
+    "U64",
     "U7",
     "U9"
    ],
@@ -1928,6 +1940,7 @@
     "U6",
     "U60",
     "U61",
+    "U64",
     "U7",
     "U9"
    ],
@@ -2019,7 +2032,8 @@
     "U48:lensing_S8_Planck",
     "U48:self_interaction",
     "U54:LHC_wino",
-    "U57:cluster"
+    "U57:cluster",
+    "U64:portal_higgs"
    ],
    "wave": [
     "U12h",
@@ -2034,7 +2048,8 @@
     "U39",
     "U54",
     "U56",
-    "U57"
+    "U57",
+    "U64"
    ],
    "best_score": 332,
    "reservoir": [

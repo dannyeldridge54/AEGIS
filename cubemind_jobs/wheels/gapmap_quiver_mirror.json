@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-11-30 23:58",
+ "t": "2026-12-01 00:03",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1454,7 +1454,7 @@
   "[gate] U36:matter_asymmetry": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['W0', 'kappa_decay', 'nu1_cubic_Ms', 'r']",
+   "closes": "derive ['W0', 'g_s', 'kappa_decay', 'nu1_cubic_Ms', 'r']",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1463,7 +1463,7 @@
   "[gate] U40:nu_inverse": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['W0']",
+   "closes": "derive ['W0', 'g_s']",
    "goalpost": null,
    "status": "open",
    "note": "closed by the wheel 2026-11-30 15:49 | closed by the wheel 2026-11-30 22:22",
@@ -1472,7 +1472,7 @@
   "[gate] U40:nu_osc_scale": {
    "source": "referee gate",
    "kind": "gate",
-   "closes": "derive ['W0']",
+   "closes": "derive ['W0', 'g_s']",
    "goalpost": null,
    "status": "open",
    "note": "closed by the wheel 2026-11-30 15:49 | closed by the wheel 2026-11-30 22:22",
@@ -1503,6 +1503,24 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "[gate] U45:LVS_closure": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['g_s']",
+   "goalpost": null,
+   "status": "open",
+   "note": "closed by the wheel 2026-11-30 21:30 | closed by the wheel 2026-11-30 21:41",
+   "prepared": []
+  },
+  "[gate] U45:small_cycle_control": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "derive ['g_s']",
+   "goalpost": null,
+   "status": "open",
+   "note": "closed by the wheel 2026-11-30 21:30 | closed by the wheel 2026-11-30 21:41",
    "prepared": []
   },
   "[gate] U48:lensing_S8_DES": {
@@ -1590,6 +1608,24 @@
    "source": "referee gate",
    "kind": "gate",
    "closes": "it is OUT: the physics gap behind it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U64:portal_kinetic": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "[gate] U64:portal_higgs": {
+   "source": "referee gate",
+   "kind": "gate",
+   "closes": "put its data in the registry with source/date and read it live",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2021,7 +2057,7 @@
   "[container] knob_hid": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive hid_derived into [0.001, 0.4490441498984895] (open)",
+   "closes": "derive hid_derived into [0.001, 0.3754786625681695] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2084,7 +2120,7 @@
   "[container] knob_mgD": {
    "source": "container",
    "kind": "derivation",
-   "closes": "derive mgD_derived into [3.769418297439391e-14, 0.1] (open)",
+   "closes": "derive mgD_derived into [2.0264848471349122e-14, 0.1] (open)",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2268,24 +2304,6 @@
    "goalpost": null,
    "status": "closed",
    "note": "closed by the wheel 2026-11-30 21:41",
-   "prepared": []
-  },
-  "[gate] U45:LVS_closure": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['g_s']",
-   "goalpost": null,
-   "status": "closed",
-   "note": "closed by the wheel 2026-11-30 21:30 | closed by the wheel 2026-11-30 21:41",
-   "prepared": []
-  },
-  "[gate] U45:small_cycle_control": {
-   "source": "referee gate",
-   "kind": "gate",
-   "closes": "derive ['g_s']",
-   "goalpost": null,
-   "status": "closed",
-   "note": "closed by the wheel 2026-11-30 21:30 | closed by the wheel 2026-11-30 21:41",
    "prepared": []
   },
   "registry tau_reio: copied into code, not read live": {

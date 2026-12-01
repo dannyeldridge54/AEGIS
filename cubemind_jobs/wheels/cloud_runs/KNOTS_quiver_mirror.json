@@ -148,50 +148,47 @@
   "kind": "compass",
   "target": null,
   "band": [
-   0.09179469356768405,
-   0.18862063242988764
+   0.10448032385490075,
+   0.16112063242988767
   ],
   "ties": [
-   "U40:nu_osc_scale",
    "U45:LVS_closure"
   ],
   "role": "?",
   "what": "chosen/assumed dial g_s: the band the whole field allows",
   "pinned": true
  },
- "dial_W0": {
-  "kind": "compass",
-  "target": null,
-  "band": [
-   3.3911102436060783,
-   18.732706713882468
-  ],
-  "ties": [
-   "U24:Neff",
-   "U40:nu_inverse",
-   "U40:nu_osc_scale",
-   "U60:moduli_last"
-  ],
-  "role": "?",
-  "what": "chosen/assumed dial W0: the band the whole field allows",
-  "pinned": true
- },
  "dial_p": {
   "kind": "compass",
   "target": null,
   "band": [
-   0.6143111444100051,
-   1.2936867372010692
+   0.7247381406874596,
+   1.3581620190230812
   ],
   "ties": [
    "U13:stability",
    "U38:soft_scale",
-   "U48:self_interaction",
-   "U57:cluster"
+   "U48:self_interaction"
   ],
   "role": "?",
   "what": "chosen/assumed dial p: the band the whole field allows",
   "pinned": true
+ },
+ "dial_W0": {
+  "kind": "compass",
+  "target": null,
+  "band": [
+   1.8652949236415755,
+   300
+  ],
+  "ties": [
+   "U24:Neff",
+   "U40:nu_inverse",
+   "U45:LVS_closure"
+  ],
+  "role": "?",
+  "what": "chosen/assumed dial W0: the band the whole field allows",
+  "pinned": false
  },
  "dial_lamHD": {
   "kind": "compass",
@@ -209,11 +206,10 @@
   "kind": "compass",
   "target": null,
   "band": [
-   4.4485576362561124e-07,
+   5.341222220875829e-07,
    1.0
   ],
   "ties": [
-   "U40:nu_osc_scale",
    "U48:self_interaction"
   ],
   "role": "assumption",

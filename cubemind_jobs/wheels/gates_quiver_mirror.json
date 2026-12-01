@@ -249,7 +249,7 @@
    "4 derived"
   ],
   "cups": [
-   "derive ['W0', 'kappa_decay', 'nu1_cubic_Ms', 'r']"
+   "derive ['W0', 'g_s', 'kappa_decay', 'nu1_cubic_Ms', 'r']"
   ],
   "light": "IN"
  },
@@ -328,7 +328,7 @@
    "4 derived"
   ],
   "cups": [
-   "derive ['W0']"
+   "derive ['W0', 'g_s']"
   ],
   "light": "IN"
  },
@@ -347,7 +347,7 @@
    "4 derived"
   ],
   "cups": [
-   "derive ['W0']"
+   "derive ['W0', 'g_s']"
   ],
   "light": "IN"
  },
@@ -619,33 +619,41 @@
   "light": "EDGE"
  },
  "U45:LVS_closure": {
-  "gate": "CLOSED",
+  "gate": "OPEN",
   "checks": {
    "1 sourced": "internal check",
    "2 locked": "C144 retro",
    "3 controlled": "c_lvs",
-   "4 derived": "all inputs derived or data-pinned",
+   "4 derived": null,
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
    "7 lit": "IN"
   },
-  "open_slits": [],
-  "cups": [],
+  "open_slits": [
+   "4 derived"
+  ],
+  "cups": [
+   "derive ['g_s']"
+  ],
   "light": "IN"
  },
  "U45:small_cycle_control": {
-  "gate": "CLOSED",
+  "gate": "OPEN",
   "checks": {
    "1 sourced": "internal check",
    "2 locked": "C144 retro",
    "3 controlled": "c_lvs",
-   "4 derived": "all inputs derived or data-pinned",
+   "4 derived": null,
    "5 independent": "yes",
    "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
    "7 lit": "IN"
   },
-  "open_slits": [],
-  "cups": [],
+  "open_slits": [
+   "4 derived"
+  ],
+  "cups": [
+   "derive ['g_s']"
+  ],
   "light": "IN"
  },
  "U46:hydrogen_ionization": {
@@ -1051,6 +1059,44 @@
    "it is OUT: the physics gap behind it"
   ],
   "light": "OUT"
+ },
+ "U64:portal_kinetic": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C205 (+D1)",
+   "3 controlled": "portal.control (C205)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [
+   "1 sourced"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live"
+  ],
+  "light": "IN"
+ },
+ "U64:portal_higgs": {
+  "gate": "OPEN",
+  "checks": {
+   "1 sourced": null,
+   "2 locked": "C205 (+D1)",
+   "3 controlled": "portal.control (C205)",
+   "4 derived": "all inputs derived or data-pinned",
+   "5 independent": "yes",
+   "6 ladder": "n/a - threshold or yes/no lens, no sigma ladder",
+   "7 lit": "IN"
+  },
+  "open_slits": [
+   "1 sourced"
+  ],
+  "cups": [
+   "put its data in the registry with source/date and read it live"
+  ],
+  "light": "IN"
  },
  "U63:scalar_axion": {
   "gate": "OPEN",

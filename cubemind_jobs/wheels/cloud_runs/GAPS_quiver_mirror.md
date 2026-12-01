@@ -27,7 +27,7 @@ Counts: {'walls': 28, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | U57:plasma | OUT | knob_mgD | mechanism - a dark photon mass screens the dark plasma (G65) |
 | U58:drift | OUT | knob_w0, knob_wa | dial - extra radiation or evolving dark energy (C183/C184) |
 | U59:coupled | OUT | knob_wa | unclassified |
-| U60:moduli_axionDR | OUT | knob_zGM, knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
+| U60:moduli_axionDR | OUT | knob_zGM | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U60:moduli_split | OUT | knob_zD | derivation - Giudice-Masiero z and the dark coupling (G63/G27) |
 | U61:IGMF | OUT | knob_B | mechanism - magnetogenesis at a flip (G64) |
 | U62:desi_dark_energy | OUT | knob_w0 | dial - evolving dark energy or the axion radiation z (C183/C186) |
@@ -38,9 +38,9 @@ Counts: {'walls': 28, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob | status | window | goalpost |
 |---|---|---|---|
 | knob_tauY | n/a | None | G33 |
-| knob_branch | open | [1e-06, 0.0037785427464104514] | G27 |
+| knob_branch | open | [1e-06, 0.0030393860823067593] | G27 |
 | knob_MN3 | open | [10000000000.0, 1e+17] | G49 |
-| knob_cpAD | open | [0.45882329081609224, 1.0] | G24 |
+| knob_cpAD | open | [0.001, 1.0] | G24 |
 | knob_eps_up | open | [0.003175353570368805, 0.004267766381317639] | G48 |
 | knob_eps_down | open | [0.016186264530921677, 0.0217571448398673] | G48 |
 | knob_eps_lepton | open | [0.050670957920210626, 0.06839731642965452] | G48 |
@@ -66,14 +66,14 @@ Counts: {'walls': 28, 'uncontained': 1, 'containers': {'n/a': 2, 'open': 34, 'em
 | knob_NO3 | n/a | None | G60 |
 | knob_EWSB | open | [1e-12, 1.0] | G44 |
 | knob_M1 | empty | None | G24 |
-| knob_hid | open | [0.001, 0.6479421177532078] | G61 |
+| knob_hid | open | [0.001, 0.4490441498984895] | G61 |
 | knob_w0 | open | [-0.8416666666666668, -0.7333333333333334] | G62 |
 | knob_wa | open | [-1.0, -0.5] | G62 |
 | knob_dark_sign | open | [1.0, 1.0] | G27 |
-| knob_zGM | open | [4.112158333685106, 9.329303147781891] | G63 |
+| knob_zGM | open | [3.0468214071668407, 10.0] | G63 |
 | knob_zD | open | [0.001, 0.08163333800981713] | G27 |
 | knob_B | open | [7.115772151511247e-16, 9.934858373986664e-10] | G64 |
-| knob_mgD | open | [6.353505362664063e-15, 0.1] | G65 |
+| knob_mgD | open | [3.769418297439391e-14, 0.1] | G65 |
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']
