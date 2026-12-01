@@ -2821,3 +2821,17 @@ Controls 27/27. Teeth PASS on all three. Gate cards regenerated.
 - **C238 Composer guard.** If the fit-all result holds a CRASH entry, the score sheet is marked invalid. The 05:10 Composer run on the one-host had picked up the few-minute syntax error from C237's third slip, scoring 'all centres 1e6, 1 not IN'. That run was discarded and re-run on stable code. Movement times on that run: breathe 315 s, lungs 20 s, fit-all 1 s, metronome 26 s. Breathe is now the slowest movement.
 - **C239.** U18 reads the DESI DR2 centres and σ_w0 from the registry (the same keys as U62). The asymmetric w_a errors of 2503.14738 stay local, because the registry holds their mean. All numbers identical (regress OK, no flips).
 - **C239 note on U6 (audit item 1).** U6's δ_max table is from the old point (Vol 1.92e4). All three candidates sit at eps_centre = 0 (perfect centring, an assumption), so |eps_centre| ≤ allowed holds whatever the table says and the light is IN by construction. The stale table changes no verdict today. It would matter only if eps_centre is set: logged for a per-volume recomputation, with no change now.
+
+## C240 — breathe speed (Danny 05:10: "Continue with the composer upgrades. I want it gone as fast as we can get it.")
+
+One dial's breath on the mirror (W0, ~200 spins) took 4.3 s. Hot spots: the dark-recombination start search (6000 scalar Saha calls per solve), U64's portal scans (Python loops over 400-point grids), and the U65 reference lens's 40k slow-roll grid.
+
+1. **darkmirror.** The Saha start point is found on the same 0.05 grid, vectorised. X_e is identical (0 difference on 6 points).
+2. **portal.** The kinetic, contact and mixing scans are vectorised on the same grids. Max relative difference 2e-16; ×3.7 per call (2.6 → 0.7 ms).
+3. **U65 reference lens.** 20k grid (A_s ~4%, n_s ~6e-4 vs 200k), well inside its ln 3 / 2σ windows. The blow-up branch itself keeps 40k.
+
+One dial's breath: 4.3 → 3.5 s.
+
+regress: the only changes are U65's three numbers (the grid) and U64 lam_max_contact (2e-16). Controls 27/27. Teeth PASS on all three.
+
+What remains in a breath is mostly per-spin engine overhead (wheel_memory.run, about 12k unit calls per dial). The next lever is structural: fewer spins per breath, or sharing spins across dials.

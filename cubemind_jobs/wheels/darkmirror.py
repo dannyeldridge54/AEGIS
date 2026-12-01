@@ -141,7 +141,10 @@ def residual_ionization(d_e, d_a, d_p, xi, omega=0.120, C=1.0, gs=3.36):
         if lK > 18: return 1-math.exp(-lK)
         if lK < -60: return math.exp(lK/2)
         K=math.exp(lK); return (-K+math.sqrt(K*K+4*K))/2
-    x0=next((x for x in np.arange(2,300,0.05) if saha(x)<0.99), 2.0)
+    _xs=np.arange(2,300,0.05); _Td=B/_xs; _Tv=_Td/xi; _n=omega*rho/mH*(_Tv/T0)**3   # C240 speed: the same first-grid-point search, vectorised (was up to 6000 scalar saha calls)
+    _lK=1.5*np.log(mu*_Td/(2*math.pi))-_xs-np.log(_n); _K=np.exp(np.clip(_lK,-700,700))
+    _s=np.where(_lK>18, 1-np.exp(-np.clip(_lK,0,700)), np.where(_lK<-60, np.exp(np.clip(_lK,-1400,0)/2), (-_K+np.sqrt(_K*_K+4*_K))/2))
+    _i=np.nonzero(_s<0.99)[0]; x0=float(_xs[_i[0]]) if len(_i) else 2.0
     s=solve_ivp(rhs,(x0,5e4),[math.log(saha(x0))],method='LSODA',rtol=1e-7,atol=1e-10)   # C229 speed: LSODA x18 vs Radau, max rel err 7e-6 on 5 test points
     return min(1.0, math.exp(s.y[0][-1]))
 def coulomb_sigma_m(d_a, d_p, v_kms, lnL=30.0):   # lnL may be a number (C182 D1 passes the screened log)

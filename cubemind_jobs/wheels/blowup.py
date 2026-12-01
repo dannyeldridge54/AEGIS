@@ -43,7 +43,7 @@ if __name__ == '__main__':
 def u65(m32=2.5e13, Vol=6.65e4, gs_m=0.12, chi=72.0):
     """C224 reference lens (not counted): blow-up inflation at the field's own m32, Vol, g_s, chi."""
     MP = 2.435e18; W0 = m32*Vol/(math.sqrt(gs_m/(8*math.pi))*MP)
-    try: o = observables(Vol, W0, Nstar=55, npts=40000, gs=gs_m, chi=abs(chi) or 72)   # C228: 40k grid (A_s 1.3%, n_s 2e-4 vs 200k)
+    try: o = observables(Vol, W0, Nstar=55, npts=20000, gs=gs_m, chi=abs(chi) or 72)   # C240: 20k grid for the reference lens (A_s ~4%, n_s ~6e-4 vs 200k; its lights use ln3/2-sigma windows)
     except Exception: o = None
     if not o: return dict(blowup_As_ratio=0.0, blowup_ns=0.0, blowup_r=0.0, light_blowup_cobe=2.0, light_blowup_ns=2.0)
     _R = __import__('regcache').load()['n_s']   # C227 D1: n_s from the registry (the engine's data of record)
