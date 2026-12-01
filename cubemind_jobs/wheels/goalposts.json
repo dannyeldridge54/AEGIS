@@ -414,7 +414,11 @@
    "name": "full CMB power spectra (TT/TE/EE) + CMB lensing",
    "lights": [],
    "kind": "data",
-   "next": "Planck/ACT likelihood (or a CAMB-based compressed set with amplitude, n_s, N_eff, Y_p) - replaces distance priors and the toy S8"
+   "next": "Planck/ACT likelihood (or a CAMB-based compressed set with amplitude, n_s, N_eff, Y_p) - replaces distance priors and the toy S8",
+   "lights_lead": [
+    "U76:cmb_spectra"
+   ],
+   "closed_by": "C294 (U76 reads the fast cached fit; locked verdict EDGE pending the corrected slow rerun, D3)"
   },
   {
    "id": "G36",
@@ -434,7 +438,8 @@
    "name": "real error bars",
    "lights": [],
    "kind": "test",
-   "next": "MCMC (or nested sampling with evidence) over the master state, replacing the Laplace approximation; Bayesian evidence vs LCDM"
+   "next": "running: C296 MCMC (background job mcmc) over the centre dials; closes when its result passes its check",
+   "lights_lead": []
   },
   {
    "id": "G38",

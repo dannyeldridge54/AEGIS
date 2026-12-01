@@ -1,4 +1,4 @@
-# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 10:50 from SYSTEM_MAP)
+# GAP PLAN: every gap of the UFE, live status (generated 2026-12-01 12:12 from SYSTEM_MAP)
 
 Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - done: closed in writing;
@@ -6,12 +6,11 @@ Statuses are read off the lead (quiver_onehost_lbu) by sieve.graph:
 - held by knobs: IN only through a fitted knob;
 - open: no scored light, or a light not IN.
 
-Counts: {'done': 11, 'done (board)': 21, 'held by knobs': 23, 'open': 7}
+Counts: {'done': 12, 'done (board)': 21, 'held by knobs': 23, 'open': 6}
 
 | Gap | What | Status | Lights (lead) | Held by | Work this pass / what is needed |
 |---|---|---|---|---|---|
 | G19 | PS leptoquarks K_L -> mu e | open | - | - | waiting on data (next K_L -> mu e search) |
-| G25 | Hubble mass of the PS field c_H > 0 | open | - | - | unscored on the lead; leading-order sequestering gives c_H ~ 0 |
 | G35 | full CMB power spectra (TT/TE/EE) + CMB lensing | open | - | - | C294: Planck 2018 plik-lite TT/TE/EE + low-l with CAMB (see result) |
 | G37 | real error bars | open | - | - | C296: emcee over the lead's free dials (see result) |
 | G47 | the equation write-up | open | - | - | the presentable write-up (Docs artifact), generated from the sieve outputs |
@@ -65,6 +64,7 @@ Counts: {'done': 11, 'done (board)': 21, 'held by knobs': 23, 'open': 7}
 | G02 | PS -> SM breaking curve | done | - | - | done on fold 45 |
 | G04 | gauge couplings / g_s | done | - | - | done: g_s 0.29-0.44 |
 | G05 | volume balance | done | - | - | done on the fibre branch (Vol ~ 100) |
+| G25 | Hubble mass of the PS field c_H > 0 | done | - | - | unscored on the lead; leading-order sequestering gives c_H ~ 0 |
 | G29 | free cups | done | - | - | done: C281 Fisher + C289 census - free directions are Fisher-dead; 5 knobs retired; every remaining knob holds named lights |
 | G34 | D7 tadpole 24 on 8a75f0913562:x1 | done | D7_tadpole=IN, tadpole_room=IN | - | superseded: host 8a75f0913562 dropped; the lead host a723d5aa1c7b:x2 carries the D7 tadpole on U27:D7_tadpole / U26:tadpole_room |
 | G36 | supernova systematics swap | done | - | - | done: C287 data slots - the SN set is a rail (regcache.slot DES_SN); U18 carries Pantheon+, Union3 and DES-Y5 side by side |
