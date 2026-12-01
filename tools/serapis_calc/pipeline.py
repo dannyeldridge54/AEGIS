@@ -41,6 +41,10 @@ def _egrid(model, lam, ymax, npts):
     except Exception:
         pass
     _EGRID[key] = (ph, E); return ph, E
+class _VFn:   # C261: a callable V that also carries .vd -> (V, dV) in one evaluation
+    __slots__ = ('f', 'vd')
+    def __init__(self, f, vd): self.f, self.vd = f, vd
+    def __call__(self, p): return self.f(p)
 def _scalar_pp(P):
     """C260: scalar evaluation of a scipy PPoly. Interval search as scipy's find_interval (x in [x_i, x_i+1) -> i; clamped to the end intervals,
     extrapolating with the end polynomial), and the sum c[k-1-j]*dx**j accumulated lowest order first with z *= dx, as scipy's evaluate does."""
@@ -60,6 +64,9 @@ def build(model='serapis_e', C=1.15e-6, lam=1.0, ymax=3000, npts=4000):
     sS, sdS = _scalar_pp(S), _scalar_pp(dS)   # C260 speed: same piecewise coefficients, same summation order as scipy's PPoly (bit-identical), no array overhead per call
     V = lambda p: (lambda e: e/(e+1)*(1+C*e/lam))(sS(p))
     dV = lambda p: (lambda e, de: de*((1+C*e/lam)/(e+1)**2 + (C/lam)*e/(e+1)))(sS(p), sdS(p))
+    def _vd(p):   # C261: V and dV from one spline evaluation (identical formulas)
+        e = sS(p); de = sdS(p); return e/(e+1)*(1+C*e/lam), de*((1+C*e/lam)/(e+1)**2 + (C/lam)*e/(e+1))
+    V = _VFn(V, _vd)
     p0 = ph[np.searchsorted(E, 600*lam)]
     return m, V, dV, p0
 def predict(model='serapis_e', C=1.15e-6, TR=1e7, lam=1.0, tol=0.02000000848925, verbose=False):

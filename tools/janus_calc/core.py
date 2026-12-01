@@ -14,9 +14,15 @@ class Model:
         """end_y (J1d): end inflation when the field reaches end_y (for potentials where eps_H = 1 is never reached
         before a singular point, e.g. PSNI); default: eps_H = 1."""
         self.V, self.dV = V, dV
-        def rhs(N, y):
-            p, pn = y; eps = pn*pn/2
-            return [pn, -(3-eps)*pn - (3-eps)*dV(p)/V(p)]
+        _vd = getattr(V, 'vd', None)   # C261: a potential that can return (V, dV) from one evaluation supplies .vd (same arithmetic -> same numbers)
+        if _vd is not None:
+            def rhs(N, y):
+                p, pn = y; eps = pn*pn/2; v, dv = _vd(p)
+                return [pn, -(3-eps)*pn - (3-eps)*dv/v]
+        else:
+            def rhs(N, y):
+                p, pn = y; eps = pn*pn/2
+                return [pn, -(3-eps)*pn - (3-eps)*dV(p)/V(p)]
         ev = lambda N, y: y[1]**2/2 - 1.0; ev.terminal = True; ev.direction = 1
         if end_y is not None:
             ev = lambda N, y: y[0] - end_y; ev.terminal = True; ev.direction = 0
