@@ -3331,3 +3331,13 @@ Each bond was scanned with everything else held at the record. The window is whe
   - G52: K-theory, with every necessary condition met;
   - G57: neutron data tension.
 - **Final teething (runner cycle):** controls 44 PASS, tests 13/13 PASS (T13 toric, T14 braid included), teeth all PASS, no drift. The cycle takes 43 s.
+
+## C314: the model's gravitational-wave background, the returning waves (2026-12-01): PASS
+- **Teeth:** 3/3 pass; T15 added; the run takes 3 s.
+- **Spectrum:**
+  - inflation 2.6e-20, flat, with a matter-era step above 0.6 Hz (the fingerprint of T_d);
+  - reheating burst about 1e-11 at MHz (estimate);
+  - dark snap 2.6e-23 at 0.24 Hz (estimate).
+- **Detectors:** the model is far below NANOGrav and LVK, and no planned detector reaches it. The NANOGrav signal is astrophysical.
+- **Strings switch:** at Gμ = 6.7e-7 strings would be excluded by 7–10×, which is consistent with Pati–Salam breaking before inflation (network inflated away).
+- **Falsifier:** a primordial background ≳ 1e-17 anywhere from nHz to kHz.
