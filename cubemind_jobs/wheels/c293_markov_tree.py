@@ -1,7 +1,7 @@
 """C293 (exploratory, exact math): the tree that grows from the C^3/Z3 quiver's centre. Its node ranks under Seiberg duality are Markov triples
 x^2+y^2+z^2 = 3xyz (exceptional collections on P^2). Along the tree: primes, the Fibonacci branch (golden), the Pell branch (silver), Lagrange numbers."""
 import math, json, os
-def isprime(n): return n > 1 and all(n % p for p in range(2, int(n**0.5) + 1))
+def isprime(n): return n > 1 and all(n % p for p in range(2, min(int(n**0.5), 4000) + 1))  # n < 1e7: trial division to 3163 is exact
 def tree(depth):
     out, front = {(1, 1, 1)}, [(1, 1, 1)]
     for _ in range(depth):
@@ -12,7 +12,7 @@ def tree(depth):
                 if s not in out: out.add(s); new.append(s)
         front = new
     return sorted(out, key=max)
-T = tree(9); M = sorted({x for t in T for x in t})
+T = [t for t in tree(12) if max(t) < 10**7]; M = sorted({x for t in T for x in t})
 assert all(a*a + b*b + c*c == 3*a*b*c for a, b, c in T)
 fib = [m for m in M if m in {1, 2, 5, 13, 34, 89, 233, 610, 1597, 4181, 10946}]   # odd-index Fibonacci: the branch (1, 1, F_odd)
 pell = [m for m in M if m in {1, 2, 5, 29, 169, 985, 5741, 33461}]               # odd Pell: the branch (2, P, P')

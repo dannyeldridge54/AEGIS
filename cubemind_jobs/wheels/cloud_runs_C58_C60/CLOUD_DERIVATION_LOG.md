@@ -3119,3 +3119,25 @@ Danny 10:00: a connecting pattern through vortex math along the number scale, wi
 - What is new is the structural link: 0, 1, 2 → the Z3 at ρ → three Higgs arrows → a circulant → the Koide shape.
 - **Caveat:** a circulant Y gives masses linear in the Fourier components. The √m form needs a squared structure (Y = M Mᵀ with M circulant, or a seesaw-type square).
 - **As a rail,** the lepton circulant (a = √2, δ = 2/9, scale from m_τ) would swap the two lepton flavour knobs for two postulated constants. That is a postulate, not a derivation. It would need its own lock, and ideally a source for √2 and 2/9 in the geometry.
+
+## C293 — the tree that grows from the centre: the quiver's duality tree is the Markov tree (exact math, exploratory; 2026-12-01)
+Danny 10:02: the 0-1-2 centre builds up into a tree. Along each line from the centre outward we should see the strings and the rolling geometry, and with them the primes, the golden and silver ratios and the other classic sequences.
+
+**Facts (computed in c293_markov_tree.py; literature as cited).**
+- The C³/Z₃ point is the centre the quiver sits on. Seiberg duality on one node of its three-node quiver changes one rank: x → 3yz − x.
+- Starting from (1, 1, 1), that move grows a tree whose every node solves Markov's equation x² + y² + z² = 3xyz. The ranks are Markov numbers, which are the exceptional collections on P²:
+  - Cachazo–Fiol–Intriligator–Katz–Vafa, hep-th/0110028;
+  - the "duality trees and walls" of Franco–Hanany–He–Kazakopoulos, hep-th/0306092.
+- What lies along the tree (51 triples below 10⁷):
+  - **Fibonacci branch:** 1, 2, 5, 13, 34, 89, 233, 610, 1597 (every other Fibonacci number). Each step grows by 2.61798, approaching φ² = 2.61803. The **golden ratio** sits on this branch.
+  - **Pell branch:** 1, 2, 5, 29, 169, 985, 5741. Each step grows by 5.828426, approaching (1+√2)² = 5.828427. The **silver ratio** sits on this branch.
+  - **Lagrange numbers** √(9 − 4/m²): m = 1 gives √5 (golden), m = 2 gives √8 = 2√2 (silver), m = 5 gives 2.9732, and so on, closing on 3. These are the "most irrational" numbers, in order.
+  - **Primes** are everywhere along it: 2, 5, 13, 29, 89, 233, 433, 1597, 2897, 5741, 7561, … (37 % of the Markov numbers in range). Whether there are infinitely many is an open problem. No significance is claimed.
+
+**Reading.**
+- Danny's tree is a real mathematical object attached to our centre point. Golden and silver are its two outermost branches, and the ranks along each line are where the primes and sequences show up.
+- This is the "rolling geometry" read on the quiver. The modular group SL(2,Z) behind it is the same group whose fixed points ρ (order 3) and i (order 2) are where our inflaton stops and our dark-energy thread settles.
+
+**Open.**
+- The scales in our UFE do not sit on golden or silver powers (C195/C196: the spiral pitch is √Vol).
+- If the tree enters the physics, it is through a duality cascade at the point (unequal ranks from fractional branes). The engine does not have that yet; it would be a new unit under its own lock.

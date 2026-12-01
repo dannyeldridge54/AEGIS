@@ -1,0 +1,89 @@
+{
+ "triples": 51,
+ "markov": [
+  1,
+  2,
+  5,
+  13,
+  29,
+  34,
+  89,
+  169,
+  194,
+  233,
+  433,
+  610,
+  985,
+  1325,
+  1597,
+  2897,
+  4181,
+  5741,
+  6466,
+  7561
+ ],
+ "primes": [
+  2,
+  5,
+  13,
+  29,
+  89,
+  233,
+  433,
+  1597,
+  2897,
+  5741,
+  7561,
+  28657,
+  33461,
+  43261,
+  96557
+ ],
+ "prime_share": 0.37254901960784315,
+ "fibonacci_branch": [
+  1,
+  2,
+  5,
+  13,
+  34,
+  89,
+  233,
+  610,
+  1597,
+  4181,
+  10946
+ ],
+ "pell_branch": [
+  1,
+  2,
+  5,
+  29,
+  169,
+  985,
+  5741,
+  33461
+ ],
+ "growth_fib": 2.6179775280898876,
+ "golden_sq": 2.618033988749895,
+ "growth_pell": 5.828426395939086,
+ "silver_sq": 5.82842712474619,
+ "lagrange": {
+  "1": 2.236068,
+  "2": 2.828427,
+  "5": 2.973214,
+  "13": 2.996053,
+  "29": 2.999207,
+  "34": 2.999423,
+  "89": 2.999916,
+  "169": 2.999977
+ },
+ "lagrange_first": {
+  "sqrt5_golden": 2.23606797749979,
+  "sqrt8_silver": 2.8284271247461903,
+  "limit": 3.0
+ },
+ "labels": {
+  "fact": "Markov tree, primes, Fibonacci/Pell branches, Lagrange spectrum (Markov 1879, Hurwitz); Markov triples = ranks of exceptional collections on P^2, i.e. the Seiberg-duality tree of the C^3/Z3 quiver (Cachazo-Fiol-Intriligator-Katz-Vafa hep-th/0110028; Franco-Hanany-He-Kazakopoulos hep-th/0306092 duality trees and walls)",
+  "open": "whether the UFE runs this cascade (a duality cascade needs fractional branes / unequal ranks at the point); not in the engine yet"
+ }
+}
