@@ -4,7 +4,7 @@
  "helpers": "beea94aca7fb",
  "units": {
   "U1": {
-   "version": "5e2927f9e3da",
+   "version": "b1bb654a8264",
    "out": {
     "E_32": 8.89274510039729,
     "P": 7.298308147307765
@@ -427,7 +427,7 @@
    }
   },
   "U42": {
-   "version": "a37f827856d0",
+   "version": "a70c48ab7cc3",
    "out": {
     "chi2_f": 181.3494235750825,
     "k_f": 11.0,
@@ -593,9 +593,11 @@
    }
   },
   "U10": {
-   "version": "4a4dd0eaef0a",
+   "version": "bce655af4c5d",
    "out": {
-    "dN_mod": 5.6734339684396415
+    "dN_mod": 1.1346867936879284,
+    "dN_mod_all": 5.6734339684396415,
+    "B_axion": 0.2
    }
   },
   "U11": {
@@ -612,7 +614,7 @@
    }
   },
   "U12h": {
-   "version": "7461b711dd61",
+   "version": "97c87ae8c28c",
    "out": {
     "tanb_Higgs": 1.67163928891085,
     "mu_needed": 0.5578117869208019,
@@ -684,12 +686,12 @@
    }
   },
   "U24": {
-   "version": "30a094565b5e",
+   "version": "6fe83f07b779",
    "out": {
     "g_dec": 228.75,
     "dN_dark": 0.13405541100248422,
-    "dN_total24": 5.6734339684396415,
-    "z_Neff": 81.82048526342344,
+    "dN_total24": 1.1346867936879284,
+    "z_Neff": 16.981239909827543,
     "g_dec_for_2sd": Infinity,
     "m32_max_for_MSSM_plasma": NaN,
     "light_decoupling": 0.0,
@@ -722,7 +724,7 @@
    }
   },
   "U16": {
-   "version": "d374ed113280",
+   "version": "d98089290e40",
    "out": {
     "eps": 0.18034585766280203,
     "light_pattern": 0.0
@@ -763,13 +765,13 @@
   "U19": {
    "version": "5e01ee0fbbe7",
    "out": {
-    "dN_total": 5.6734339684396415,
+    "dN_total": 1.1346867936879284,
     "light_Yp19": 2.0,
     "light_DH19": 2.0
    }
   },
   "U20": {
-   "version": "27648559be8e",
+   "version": "769c68ad45cc",
    "out": {
     "m_p": 916.0570792682616,
     "light_mp": 0.0
