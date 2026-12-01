@@ -98,8 +98,7 @@
     "U40:nu_inverse",
     "U40:nu_osc_scale",
     "U42:nu_split",
-    "U74:katrin",
-    "U76:cmb_spectra"
+    "U74:katrin"
    ],
    "moved": {
     "U40:nu_inverse": {
@@ -157,14 +156,13 @@
     "-1": {
      "factor": 0.9892280131939755,
      "flips": [
-      "U40:nu_osc_scale",
-      "U76:cmb_spectra"
+      "U40:nu_osc_scale"
      ]
     },
     "1": {
-     "factor": 1.0108892860517005,
+     "factor": 1.0556451783605572,
      "flips": [
-      "U76:cmb_spectra"
+      "U42:nu_split"
      ]
     }
    }
@@ -808,8 +806,7 @@
     "U59:coupled",
     "U62:desi_dark_energy",
     "U63:scalar_axion",
-    "U63:scalar_dark_energy",
-    "U76:cmb_spectra"
+    "U63:scalar_dark_energy"
    ],
    "moved": {
     "U49:chronometers": {
@@ -938,16 +935,15 @@
    ],
    "edges": {
     "-1": {
-     "factor": 0.9892280131939755,
+     "factor": 0.9472879907934828,
      "flips": [
-      "U76:cmb_spectra"
+      "U18:PantheonP"
      ]
     },
     "1": {
      "factor": 1.0108892860517005,
      "flips": [
-      "U18:Union3",
-      "U76:cmb_spectra"
+      "U18:Union3"
      ]
     }
    }
@@ -964,8 +960,7 @@
     "U59:coupled",
     "U62:desi_dark_energy",
     "U63:scalar_axion",
-    "U63:scalar_dark_energy",
-    "U76:cmb_spectra"
+    "U63:scalar_dark_energy"
    ],
    "moved": {
     "U49:chronometers": {
@@ -1092,15 +1087,15 @@
    ],
    "edges": {
     "-1": {
-     "factor": 0.9892280131939755,
+     "factor": 0.9170040432046712,
      "flips": [
-      "U76:cmb_spectra"
+      "U18:Union3"
      ]
     },
     "1": {
-     "factor": 1.0108892860517005,
+     "factor": 1.1511892299529827,
      "flips": [
-      "U76:cmb_spectra"
+      "U18:PantheonP"
      ]
     }
    }
@@ -1119,12 +1114,12 @@
      }
     },
     "U60:moduli_last": {
-     "margin": -0.24492584990385366,
+     "margin": -10.559362499341612,
      "shift": {
-      "lo": -7.03870036519727e-06,
-      "hi": 8.516694960408744e-06,
-      "wlo": -3.8022729150488654e-05,
-      "whi": 0.0006079707570478543
+      "lo": -7.038700365669115e-06,
+      "hi": 8.516694959936899e-06,
+      "wlo": -3.802272915187643e-05,
+      "whi": 0.0006079707570467718
      }
     },
     "U77:gw_lvk": {
@@ -1195,9 +1190,7 @@
     "U36:asymmetry_tuning",
     "U36:matter_asymmetry",
     "U48:extra_radiation",
-    "U60:moduli_axionDR",
-    "U60:moduli_last",
-    "U76:cmb_spectra"
+    "U60:moduli_axionDR"
    ],
    "moved": {
     "U36:matter_asymmetry": {
@@ -1243,12 +1236,12 @@
      }
     },
     "U60:moduli_last": {
-     "margin": -0.24492584990385366,
+     "margin": -10.559362499341612,
      "shift": {
-      "lo": -0.09486650934489879,
-      "hi": 0.09494321264250005,
-      "wlo": -1.3555541754490805,
-      "whi": 1.3843088734521443
+      "lo": -0.09486650934490015,
+      "hi": 0.09494321264249983,
+      "wlo": -1.3555541754490807,
+      "whi": 1.3843088734521434
      }
     },
     "U61:FIRAS": {
@@ -1329,7 +1322,6 @@
     "light_extra_radiation",
     "light_matter_asymmetry",
     "light_moduli_axionDR",
-    "light_moduli_last",
     "margin_cmb_spectra",
     "portal_contact_ratio",
     "portal_kinetic_ratio",
@@ -1338,62 +1330,19 @@
    ],
    "edges": {
     "-1": {
-     "factor": 0.9892280131939755,
+     "factor": 0.468541908527575,
      "flips": [
-      "U76:cmb_spectra"
+      "U36:matter_asymmetry"
      ]
     },
     "1": {
-     "factor": 1.0108892860517005,
-     "flips": [
-      "U76:cmb_spectra"
-     ]
+     "factor": null,
+     "flips": []
     }
    }
   }
  },
  "clusters": [
-  {
-   "knobs": [
-    "MN2",
-    "MN3",
-    "w0",
-    "wa",
-    "zD",
-    "zGM"
-   ],
-   "lights": [
-    "U18:DESY5",
-    "U18:PantheonP",
-    "U18:Union3",
-    "U19:DH19",
-    "U19:Yp19",
-    "U24:Neff",
-    "U36:asymmetry_tuning",
-    "U36:matter_asymmetry",
-    "U40:nu_inverse",
-    "U40:nu_osc_scale",
-    "U42:nu_split",
-    "U48:extra_radiation",
-    "U49:chronometers",
-    "U50:sound",
-    "U51:growth",
-    "U58:drift",
-    "U59:coupled",
-    "U60:moduli_axionDR",
-    "U60:moduli_last",
-    "U60:moduli_split",
-    "U61:FIRAS",
-    "U62:desi_dark_energy",
-    "U63:scalar_axion",
-    "U63:scalar_dark_energy",
-    "U64:portal_kinetic",
-    "U74:katrin",
-    "U76:cmb_spectra",
-    "U77:gw_lvk"
-   ],
-   "rounds": 4
-  },
   {
    "knobs": [
     "ckm13",
@@ -1415,6 +1364,19 @@
   },
   {
    "knobs": [
+    "MN2",
+    "MN3"
+   ],
+   "lights": [
+    "U40:nu_inverse",
+    "U40:nu_osc_scale",
+    "U42:nu_split",
+    "U74:katrin"
+   ],
+   "rounds": 3
+  },
+  {
+   "knobs": [
     "pmns12",
     "pmns13"
    ],
@@ -1422,6 +1384,47 @@
     "U42:PMNS"
    ],
    "rounds": 2
+  },
+  {
+   "knobs": [
+    "w0",
+    "wa"
+   ],
+   "lights": [
+    "U18:DESY5",
+    "U18:PantheonP",
+    "U18:Union3",
+    "U49:chronometers",
+    "U50:sound",
+    "U51:growth",
+    "U58:drift",
+    "U59:coupled",
+    "U62:desi_dark_energy",
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy"
+   ],
+   "rounds": 2
+  },
+  {
+   "knobs": [
+    "zD",
+    "zGM"
+   ],
+   "lights": [
+    "U19:DH19",
+    "U19:Yp19",
+    "U24:Neff",
+    "U36:asymmetry_tuning",
+    "U36:matter_asymmetry",
+    "U48:extra_radiation",
+    "U60:moduli_axionDR",
+    "U60:moduli_last",
+    "U60:moduli_split",
+    "U61:FIRAS",
+    "U64:portal_kinetic",
+    "U77:gw_lvk"
+   ],
+   "rounds": 3
   },
   {
    "knobs": [
@@ -1735,35 +1738,8 @@
   "U72:lyman_alpha",
   "U73:superradiance",
   "U75:higgs_couplings",
+  "U76:cmb_spectra",
   "U77:gw_pta",
   "U9w:window"
- ],
- "wide_edges": {
-  "knob_B": {
-   "-1": {
-    "factor": 0.0008429100850284548,
-    "flips": [
-     "U61:IGMF"
-    ]
-   },
-   "1": {
-    "factor": 1191.7135434683432,
-    "flips": [
-     "U61:IGMF"
-    ]
-   }
-  },
-  "knob_zD": {
-   "-1": {
-    "factor": null,
-    "flips": []
-   },
-   "1": {
-    "factor": 9.098805364596211,
-    "flips": [
-     "U60:moduli_split"
-    ]
-   }
-  }
- }
+ ]
 }

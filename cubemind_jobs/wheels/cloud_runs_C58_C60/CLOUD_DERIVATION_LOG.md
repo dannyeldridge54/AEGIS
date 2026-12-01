@@ -3560,3 +3560,15 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
   - neutron_lifetime_beam: nothing on the board moves it (no wire, no knob). The model's lifetime sits with the bottle measurements (pull +1.69) and the JPARC beam (+0.76); the NIST beam (−2.62) disagrees with the bottle data itself.
   - scalar_axion: closes locally only by reading w0 ×0.25 at U63 (w0 ≈ −0.2); connected globally it breaks 6 dark-energy lights (sound, drift, coupled, DESI, growth, CMB).
 - Verdict: the stepper does not close them; each closing is local and costs 6 lights when connected. Data: C343_stepper.json.
+
+## C344 — attach every string, bug sweep, and the inflation branch on the host's own numbers (Danny 16:45–17:02)
+- **Attach (sieve/stepper.attach):** every board value hung on the input wires of the three EDGE lights in three ways (replace, times, over), plus a chance control of random numbers on the same span. U39: 2806 tries, hit rate 6.5% vs control 11.8%; U63: 30% vs 44%; U43: 0 of 2761 (nothing feeds it). No attachment beats random numbers: no hidden string. Data: C344_attach.json.
+- **Bug 1 (probing tools):** the CMB light shows EDGE when its cache key does not match the inputs (= not yet computed). knobmap/stepper/attach counted that as broken. Fixed: pending(e). C341 re-run (v1 kept as C341_knobmap_v1.json): the 6-knob expansion web was mostly this artifact — it splits into w0–wa (11 lights), zD–zGM (12), MN2/MN3; edges widen (w0 −5%/+1%, wa −8%/+15%, zGM ×0.47 to ≥×4). C342 twist "0 clean" and C343 connect lists contained the same artifact; their conclusions on U39/U43/U63 are re-stated below.
+- **Bug 2 (speed):** stepper probes re-keyed every unit's memo, so the whole board recomputed per probe. Per-unit memo context (core._uctx) + one dials call per state: 0.10 s → 0.0056 s per probe (18×); identity and after-wrap board checks pass.
+- **Bug 3 (field.py reheating):** loopblowup used the blow-up modulus mass for N* but 0.866 H for T_rh (the C234 fix was applied in one of two places). One rule now. Record board unchanged (score 12, same 3 EDGE); T_rh 5.1e7 → 1.5e12 GeV.
+- **Bug 4 / derivation (PREREG_C344_LOOP_SELFCONSISTENT, post-hoc labelled):** the loop-blowup branch used the paper benchmark φ* = 0.06 N^(7/22) (2403.04831 / 2604.07288 eq. 28–29: W0 = 2, Vol ≈ 1e4, λ = 1). On the host's own numbers r = 2V0/(3π²A_s), V0 = β g_s W0²/(8π Vol³), β = (3/2) a^(-3/2) λ (ln Vol)^(3/2). Teeth: benchmark reproduces the paper's r = 1.77e-5. Rail loop_selfconsistent (+ loop_lambda, loop_a), off by default.
+  - dP3 cycle (λ = 0.192), a = 2π: r = 1.36e-7, q = 0.553 → U39 lvs_barrier IN, nothing else broken (CMB pending).
+  - a = π: q = 0.929 IN. a = 2π/3, or λ = 1: q = 1.26 EDGE.
+  - Assumptions: inflaton cycle is a dP3; a = 2π. Not adopted until the CMB fit at the new point lands.
+- **Neutron beam and scalar axion:** unchanged (nothing reaches U43; U63 needs the phantom crossing, C342 coupling MISS).
+- Tests: T23 added (benchmark r, pending rule, reheating rule). 22/22 PASS.
