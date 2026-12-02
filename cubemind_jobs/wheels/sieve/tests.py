@@ -286,10 +286,11 @@ def T48():
 
 def T49():
     """teething of the built-backwards flux search (C378): the lattice rebuilds a planted quintic vacuum; the traced path returns to a planted vacuum on the quintic AND on the
-    full 43-modulus mirror with instantons; the acceptance gate refuses an unconverged row"""
+    full 43-modulus mirror with instantons; the acceptance gate refuses an unconverged row; Hodge length = 2 x tadpole on known vacua; the arclength (fold) catcher returns a
+    planted mirror path; the board reads the record at the record W0, g_s"""
     import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     import inverse_flux as IF
-    a, da = IF.teeth(); b, db = IF.teeth_trace(); return a and b, dict(lattice=da, trace=db)
+    return IF.teeth_full()
 
 def _run_one(name):
     import time as _t; t0 = _t.time()

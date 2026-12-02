@@ -72,7 +72,7 @@ def teeth():
     back = bool(exact) and r2[0] < 1e-8 and abs(z2[0, 0] - zs[0]) < 1e-6
     return bool(in_span and back), dict(planted_found=in_span, polish_returns_to_point=back, n_exact=len(exact))
 
-if __name__ == '__main__' and 'succession' not in sys.argv:
+if __name__ == '__main__' and 'succession' not in sys.argv and 'full' not in sys.argv:
     if 'teeth' in sys.argv: print(teeth()); raise SystemExit
     t = time.time(); WIN = json.load(open('cloud_runs/C351_windows.json')); tt = teeth(); res = []; vac = []
     with Pool(2) as P:
@@ -234,10 +234,11 @@ def arc(m, A, f, h, zs, ds0=1e-3, loops=600, corr=6, keep=1e-7, dsmin=1e-9, dsma
         Tn = np.linalg.svd(J)[2][:, -1, :]; sgn = np.sign(np.einsum('ij,ij->i', Tn, T[idx])); sgn[sgn == 0] = 1; Tn *= sgn[:, None]
         folds[idx] += (np.sign(Tn[:, -1]) != np.sign(T[idx, -1])) & (T[idx, -1] != 0)
         Yp = Y[idx] + ds[idx, None]*Tn; Yc = Yp.copy()
+        _, Jc = _J(m, Yp, X0[idx], X[idx], sig, n, L)   # speed (21:16): chord corrector - one Jacobian per step, reused by every correction (7x fewer evaluations)
         for _c in range(corr):   # bordered Newton: g(y) = 0 and Tn.(y - Yp) = 0
-            gc, Jc = _J(m, Yc, X0[idx], X[idx], sig, n, L)
+            gc = _g(m, Yc, X0[idx], X[idx], sig, n, L)
             if not (np.isfinite(Jc).all() and np.isfinite(gc).all()):
-                fin = np.isfinite(Jc).all((1, 2)) & np.isfinite(gc).all(1); Jc[~fin] = np.eye(2*n, 2*n + 1); gc[~fin] = 0
+                fin = np.isfinite(Jc).all((1, 2)) & np.isfinite(gc).all(1); Jc = Jc.copy(); Jc[~fin] = np.eye(2*n, 2*n + 1); gc[~fin] = 0
             M = np.concatenate([Jc, Tn[:, None, :]], 1); rhs = np.concatenate([gc, np.einsum('ij,ij->i', Tn, Yc - Yp)[:, None]], 1)
             try: Yc = Yc - np.linalg.solve(M, rhs[..., None])[..., 0]
             except np.linalg.LinAlgError: Yc = Yc - np.array([np.linalg.lstsq(M[i], rhs[i], rcond=None)[0] for i in range(len(idx))])
@@ -273,3 +274,113 @@ def hodge_candidates(m, zs, tau, mus=(1e2, 1e3, 1e4), K=24, light_mix=True):
             Xm = np.vstack([top] + [np.array([b + s*l for b in top for l in light for s in (1, -1)])]); N2, Q2, g2 = score(Xm)
         Xm = np.unique(Xm[(N2 >= 1) & (N2 <= 88)], axis=0); N2, Q2, g2 = score(Xm); best = Xm[np.argsort(g2/Q2)][:K]
     N, Q, gap = score(best); return best[:, :L], best[:, L:], N, gap/Q
+
+# ---- C378 D5 (Danny 21:16 "add more stuff to narrow it down"): a sieve before the expensive trace. Every check is exact at (z*, tau*) or a one-step prediction; the survivors
+# of each check are counted per layer. Hard cuts only where the physics is certain; the rest rank.
+def sieve(m, f, h, zs, tau, H, WIN, gap_rel=None):
+    L = f.shape[1]; B = len(f); X = np.hstack([f, h]); out = {}
+    # 0. one flux per sign pair (G and -G are the same vacuum)
+    key = [tuple(np.sign(x[np.nonzero(x)[0][0]])*x) for x in X]; _, u = np.unique(np.array(key), axis=0, return_index=True); u = np.sort(u)
+    f, h, X = f[u], h[u], X[u]; out['unique_sign'] = len(u)
+    Z = np.repeat(zs[None], len(f), 0); Da, Dt, tP, w, em = m.eqs(Z, f, h)
+    gs_p = np.where(tP.imag > 0, 1/np.where(tP.imag > 0, tP.imag, 1), np.inf); W0_p = np.abs(w)/np.sqrt(np.where(em > 0, em, np.inf))
+    ps = pred_step(m, f, h, zs)
+    # one-step landing point (Newton prediction) - where would this flux settle?
+    n = m.n; e = 1e-8*np.abs(zs).max(); E_ = np.concatenate([np.eye(n), 1j*np.eye(n)])*e; g0 = np.concatenate([Da.real, Da.imag], 1)
+    Dp = m.eqs((Z[:, None, :] + E_[None]).reshape(len(f)*2*n, n), np.repeat(f, 2*n, 0), np.repeat(h, 2*n, 0))[0].reshape(len(f), 2*n, n)
+    J = ((np.concatenate([Dp.real, Dp.imag], 2) - g0[:, None, :])/e).transpose(0, 2, 1); zl = Z.copy()
+    for i in range(len(f)):
+        if np.isfinite(J[i]).all(): d = np.linalg.lstsq(J[i], g0[i], rcond=None)[0]; zl[i] = zs - (d[:n] + 1j*d[n:])
+    cone_l = (zl.imag @ H.T).min(1); inst_l = np.array([m.inst_size(zl[i:i+1])[0] if np.isfinite(zl[i]).all() and (cone_l[i] > 0) else np.inf for i in range(len(f))])
+    # twin: the opposite-turn partner flux must be integer (C376) - exact, from the integer period map
+    PCP = FM.cp_map_mm(m, im_base=zs.imag); tw = np.zeros(len(X), bool)
+    if PCP is not None:
+        for i, x in enumerate(X):
+            f2, h2, _, _ = FM.cp_partner_mm(m, PCP, x[:L], x[L:], zs, tau); tw[i] = np.allclose(f2, np.round(f2), atol=1e-6) and np.allclose(h2, np.round(h2), atol=1e-6)
+    hard = (gs_p > 0) & (gs_p < 1) & (em > 0) & tw
+    out.update(gs_physical=int(((gs_p > 0) & (gs_p < 1)).sum()), metric_ok=int((em > 0).sum()), twin_integer=int(tw.sum()), pass_hard=int(hard.sum()),
+               landing_in_cone=int((cone_l >= CONE).sum()), landing_instantons_ok=int((inst_l < 0.1).sum()),
+               gs_window_now=int(((gs_p >= WIN['g_s']['window'][0]) & (gs_p <= WIN['g_s']['window'][1])).sum()),
+               W0_window_now=int(((W0_p >= WIN['W0']['window'][0]) & (W0_p <= WIN['W0']['window'][1])).sum()))
+    # rank: near-ISD first, then small predicted move, landing inside the cone with instantons under control, and closeness to the board windows
+    g = gap_rel[u] if gap_rel is not None else np.zeros(len(f))
+    rank = (np.log10(np.maximum(g, 1e-12)) + np.log10(np.maximum(ps, 1e-6)) + 2*(cone_l < CONE) + 2*(inst_l >= 0.1)
+            + np.abs(np.log(np.maximum(gs_p, 1e-9)/WIN['g_s']['record'])) + np.abs(np.log(np.maximum(W0_p, 1e-9)/WIN['W0']['record'])))
+    rank[~hard] = np.inf; o = np.argsort(rank); o = o[np.isfinite(rank[o])]
+    return f[o], h[o], dict(out, kept=len(o)), dict(gs_pred=gs_p[o], W0_pred=W0_p[o], pred_step=ps[o], landing_cone=cone_l[o], landing_inst=inst_l[o])
+
+
+# ---- C378 D6 (Danny 21:16 "tie the cheap ones to all the known observables and laws ... and that'll tie the counterparts"): every candidate's predicted (W0, g_s) is put on the
+# full board (all scored lights: observables and laws) before the expensive trace; candidates that would break more lights than the record are ranked down. The opposite-turn
+# twin carries the same W0 and g_s (C376, exact), so its board reading is the same and is recorded alongside.
+_CORE = [None]
+def board(W0, gs):
+    import os; os.environ.setdefault('WHEEL_NORECORD', '1')
+    if _CORE[0] is None:
+        from sieve import core as CO; _CORE[0] = (CO.Core(), json.load(open('cloud_runs/C191_fitall_quiver_onehost_lbu.json'))['state'])
+    C, st = _CORE[0]
+    try: r = C.evaluate('quiver_onehost_lbu', dict(st, W0=float(W0), g_s=float(gs)))
+    except Exception as e: return dict(IN=0, EDGE=0, OUT=999, err=str(e)[:80])
+    sc = r.get('scored'); lights = r['lights']; keys = sc if isinstance(sc, (list, tuple, set)) else (list(sc) if isinstance(sc, dict) else list(lights))
+    c = dict(IN=0, EDGE=0, OUT=0)
+    for k in keys:
+        v = lights.get(k)
+        if v in c: c[v] += 1
+    c['broken'] = sorted(k for k in keys if lights.get(k) == 'OUT')[:12]; return c
+
+# ---- C378 full structure (D3-D6): per layer: Hodge lattice -> sieve -> board -> arclength trace (fold catcher) -> acceptance + twin + board at the true vacuum -> carry
+def layer_pass(theta, layers, K=60, KB=30, KT=12, carry=6):
+    D = np.load('cloud_runs/C375_mirror.npz'); Gv = json.load(open('cloud_runs/C375_gv.json')); WIN = json.load(open('cloud_runs/C351_windows.json'))
+    m = FM.MMI(D['kap'], D['c2'], -72, np.array(Gv['Q'], float), np.array(Gv['N'], float)); L = 2*m.n + 2; tau = 1j/GS_T
+    carried = np.zeros((0, 2*L)); rows, vac = [], []; tag = 'up' if layers[0] < layers[-1] else 'down'
+    for s in layers:
+        t0 = time.time(); zs = theta + 1j*s*D['tip']; row = dict(s=s)
+        try:
+            f, h, N, gr = hodge_candidates(m, zs, tau, K=K)
+            if len(carried): f, h = np.vstack([f, carried[:, :L]]), np.vstack([h, carried[:, L:]]); gr = np.concatenate([gr, np.full(len(carried), np.nan)])
+            gr = np.where(np.isfinite(gr), gr, 1.0); row['lattice'] = len(f)
+            f, h, cnt, info = sieve(m, f, h, zs, tau, D['H'], WIN, gap_rel=gr); row['sieve'] = cnt
+            f, h = f[:KB], h[:KB]; bl = [board(info['W0_pred'][i], info['gs_pred'][i]) for i in range(len(f))]
+            outs = np.array([b['OUT'] for b in bl]); row['board_pred'] = dict(checked=len(bl), zero_OUT=int((outs == 0).sum()), min_OUT=int(outs.min()) if len(outs) else None)
+            o = np.argsort(outs, kind='stable')[:KT]; f, h = f[o], h[o]
+            A = system(m, zs, tau); z, tm, dn, why, fo = arc(m, A, f, h, zs)
+            r, tP, w, em = rel_res(m, z, f, h); W0 = np.abs(w)/np.sqrt(np.where(em > 0, em, np.inf)); tp = np.einsum('ij,ij->i', h, m._S(f))
+            v, rej = accept(m, FM.cp_map_mm(m, im_base=D['tip']), D['H'], f, h, tp, z, tP, W0, np.where(dn & (r < 1e-10), 0.0, np.inf), em)
+            for x in v: x.update(theta=theta, s=s, board=board(x['W0'], x['gs']))   # the twin has the same W0, g_s -> the same board reading (C376)
+            vac += v; best = np.argsort(-tm)[:carry]; carried = np.hstack([f[best], h[best]])
+            whyc = {}
+            for wy in why: whyc[wy or 'reached'] = whyc.get(wy or 'reached', 0) + 1
+            row.update(traced=len(f), light_max=float(tm.max()), light_med=float(np.median(tm)), folds=int(fo.sum()), reached=int(dn.sum()), lost=whyc, accepted=len(v), rej=rej)
+        except Exception as e: row['error'] = f'{type(e).__name__}: {e}'[:200]
+        row['sec'] = round(time.time() - t0, 1); rows.append(row)
+        json.dump(dict(theta=theta, direction=tag, layers_planned=list(layers), rows=rows, accepted=len(vac), t=time.strftime('%H:%M:%S')), open(PROG.replace('.json', f'_{theta}_{tag}.json'), 'w'), indent=1, default=float)
+    return dict(theta=theta, direction=tag, layers=rows, vac=vac)
+
+def _job3(a): th, d = a; return layer_pass(th, LAYERS if d > 0 else LAYERS[::-1])
+def run_full():
+    t = time.time(); WIN = json.load(open('cloud_runs/C351_windows.json')); done, vac = [], []; jobs = [(th, d) for th in THETAS for d in (1, -1)]
+    with Pool(2) as P:
+        for r in P.imap_unordered(_job3, jobs):
+            done.append({k: v for k, v in r.items() if k != 'vac'}); vac += r['vac']
+            json.dump(dict(seconds=round(time.time() - t), passes_done=len(done), of=len(jobs), accepted=len(vac), passes=done), open(PROG, 'w'), indent=1, default=float)
+            print(round(time.time() - t), r['theta'], r['direction'], [(x['s'], round(x.get('light_max', -1), 3), x.get('reached'), x.get('accepted'), x.get('error', '')) for x in r['layers']], flush=True)
+    W, G = WIN['W0']['window'], WIN['g_s']['window']; band = [v for v in vac if W[0] <= v['W0'] <= W[1] and G[0] <= v['gs'] <= G[1]]
+    near = sorted(vac, key=lambda v: abs(np.log(v['W0']/WIN['W0']['record'])) + abs(np.log(v['gs']/WIN['g_s']['record'])))[:10]
+    verdict = 'PASS' if band else ('PARTIAL' if vac else 'MISS')
+    json.dump(dict(verdict=verdict, accepted=len(vac), band=band[:20], nearest=near, passes=done, windows=WIN, seconds=round(time.time() - t)), open('cloud_runs/C378_inverse_flux.json', 'w'), indent=1, default=float)
+    print('VERDICT', verdict, 'accepted', len(vac), 'band', len(band), flush=True)
+
+def teeth_full():
+    """the whole structure: (1) lattice + trace teeth; (2) Hodge length = 2 x tadpole on known quintic vacua; (3) arclength catcher brings a planted mirror path home;
+    (4) the board reads the record (134 IN, 0 OUT) at the record W0, g_s"""
+    a, da = teeth(); b, db = teeth_trace(); rng = np.random.default_rng(1); mm = FM.MM(np.full((1, 1, 1), 5.0), [50.0], -200)
+    f = rng.integers(-8, 9, (4000, 4)).astype(float); h = rng.integers(-8, 9, (4000, 4)).astype(float); tp = np.einsum('ij,ij->i', h, mm._S(f)); k = (tp > 0) & (tp <= 60)
+    z, tau, W0, res, em = FM.newton(mm, f[k], h[k], (rng.uniform(-.5, .5, k.sum()) + 1j*rng.uniform(.8, 2.5, k.sum()))[:, None]); ok = np.nonzero((res < 1e-8) & (tau.imag > 0) & (em > 0))[0][:8]
+    ratio = [float(np.concatenate([f[k][i], h[k][i]]) @ hodge_gram(mm, z[i], tau[i]) @ np.concatenate([f[k][i], h[k][i]])/tp[k][i]) for i in ok]; c = bool(ok.size and np.allclose(ratio, 2.0, atol=1e-8))
+    D = np.load('cloud_runs/C375_mirror.npz'); Gv = json.load(open('cloud_runs/C375_gv.json')); m = FM.MMI(D['kap'], D['c2'], -72, np.array(Gv['Q'], float), np.array(Gv['N'], float)); L = 2*m.n + 2
+    za = 1j*D['tip']; Aa = system(m, za, 1j/GS_T); x = rng.normal(size=2*L); x0 = x - np.linalg.pinv(Aa) @ (Aa @ x); zb = 1.02*za
+    z3, tm, dn, why, fo = arc(m, system(m, zb, 1j/GS_T), x0[None, :L], x0[None, L:], zb); d = bool(dn[0] and np.abs(z3[0] - za).max() < 1e-6*np.abs(za).max())
+    bb = board(10.000072139993762, 0.12099997690832548); e = bb['IN'] == 134 and bb['OUT'] == 0
+    return a and b and c and d and e, dict(lattice=a, trace=b, hodge_is_2N=c, arc_catcher=d, board_record=dict(IN=bb['IN'], EDGE=bb['EDGE'], OUT=bb['OUT']))
+
+if __name__ == '__main__' and 'full' in sys.argv: run_full()
