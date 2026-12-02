@@ -3738,3 +3738,9 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 - Press 76d8 x3 at P1 = y1^10 + y2^5 + y3^6 + y4^2 y5 + y5^15 (mu 2880, untwisted rank 96): Omega part rank 8, CM field Q(sqrt-15), Gauss operator
   T^2 = -15 exactly, tadpole form definite (ISD), sigma-odd. N_flux x g_s = 31.0; half-step tau allowed. Exact SUSY flux with W0 != 0 AT the
   symmetric point: g_s 0.258 (N 120) or 0.172 (N 180) inside room 215; g_s 0.129 needs 240. Compare lead a723: impossible at its point, 60/g_s.
+
+## C399 — measuring tools folded into the board; twin + W0 coexist on 112 hosts
+- Board unit U82 (vacuum reach) from vacuum_reach.json: onehost twin IN, point EDGE, budget OUT (500 vs 88 at g_s 0.12).
+- Twin-first reach: 1704 -> 662 hosts with two disjoint dP3 (a723 included: 3 pairs). Weights rule: 0 overlap with W0; per-point orbit pass
+  (chain points, D4): 112 twin hosts have a W0-direct symmetric point. Calibration: N x g_s = 31.0 (76d8), 33.9 (w1-2-4-6-11, Q(sqrt-2)).
+- R6 running: O7 compatible with a W0 point, twin pair off the O7, room.

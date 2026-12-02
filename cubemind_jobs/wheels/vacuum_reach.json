@@ -17,5 +17,11 @@
   "vac_twin": 0,
   "vac_N_gs": -1.0,
   "src": "C396 P1: not induced, no induced base orbit; N_gs not measured (-1) ; twin from C399 twin pass (2 disjoint dP3): no"
+ },
+ "w1-2-4-6-11d24:x4": {
+  "vac_w0_point": 1,
+  "vac_twin": 0,
+  "vac_N_gs": 33.94,
+  "src": "C398 R5 press P1 (Q(sqrt-2), definite, rank 194, Omega 8); dP3 pair intersects (no twin)"
  }
 }
