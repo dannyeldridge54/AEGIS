@@ -41,7 +41,7 @@ reference passes until null: [32, 11, 4, 9, 2, 5, 1, 0, 104, 0] | fitted score 8
 - **S14 rare processes and precision (EDMs, g-2, LFV, n lifetime, n-nbar, proton decay)**: 10 lights; not IN at the fit ['U43:neutron_lifetime_beam']; held only by knobs 0 ; n/a 2
 - **S15 everyday matter (nucleons, atoms, molecules) - not in the plan sheet before the inventory**: 9 lights; not IN at the fit -; held only by knobs 0 ; n/a 4
 
-## Cost: one uncached spin of every unit = 0.05 s; slowest: U1 0.048s, U58 0.001s, U62 0.001s, U19 0.001s, U59 0.001s, U4 0.000s, U63 0.000s, U51 0.000s, U12h 0.000s, U77 0.000s, U64 0.000s, U48 0.000s
+## Cost: one uncached spin of every unit = 0.06 s; slowest: U1 0.049s, U58 0.001s, U62 0.001s, U19 0.000s, U4 0.000s, U59 0.000s, U63 0.000s, U12h 0.000s, U51 0.000s, U64 0.000s, U76 0.000s, U77 0.000s
 dependency edges: 32; documents 67; ring cache {'ring_cache_files': 1277}
 
 ## Units by epoch
@@ -49,7 +49,7 @@ dependency edges: 32; documents 67; ring cache {'ring_cache_files': 1277}
 - epoch 1: U45(IN), U65(OUT), U77(IN), U5(-), U5h(-), U6(IN), U7(-), U8(-), U9(-), U9w(IN)
 - epoch 2: U60(OUT/IN), U64(IN), U10a(-), U10b(-), U10c(-), U10(-), U11(-), U17(-)
 - epoch 3: U12(-), U12h(IN), U13(IN), U13w0(IN), U12t(IN), U13s(-), U14(-), U15(-), U16(IN), U22(OUT/IN)
-- epoch 4: U30(IN), U31(EDGE/IN), U32(IN), U33(EDGE/OUT), U34(EDGE/OUT/IN), U35(EDGE), U36(EDGE/OUT/IN), U37(EDGE/IN), U38(IN), U39(EDGE/IN), U40(EDGE/OUT/IN), U43(EDGE/IN), U44(EDGE/OUT/IN), U46(IN), U47(OUT/IN), U48(OUT/IN), U49(IN), U50(EDGE), U67(IN), U75(IN), U76(EDGE), U66(IN), U51(IN), U52(IN), U56(OUT/IN), U53(OUT/IN), U42(EDGE/OUT/IN), U41(EDGE/OUT), U29(EDGE), U28(OUT/IN), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
+- epoch 4: U30(IN), U31(EDGE/IN), U32(IN), U33(OUT/EDGE), U34(OUT/EDGE/IN), U35(EDGE), U36(OUT/EDGE/IN), U37(EDGE/IN), U38(IN), U39(EDGE/IN), U40(OUT/EDGE/IN), U43(EDGE/IN), U44(OUT/EDGE/IN), U46(IN), U47(OUT/IN), U48(OUT/IN), U49(IN), U50(EDGE), U67(IN), U75(IN), U76(EDGE), U66(IN), U51(IN), U52(IN), U56(OUT/IN), U53(OUT/IN), U42(OUT/EDGE/IN), U41(OUT/EDGE), U29(EDGE), U28(OUT/IN), U27(IN), U13w(IN), U23(IN), U24(IN), U25(IN), U26(IN), U19(IN), U20(IN)
 - epoch 5: U54(IN), U55(EDGE)
 - epoch 6: U58(OUT), U59(OUT), U61(OUT/IN), U62(OUT), U70(IN), U73(IN), U74(IN), U63(OUT), U57(OUT/IN)
 - epoch 7: U18(OUT)
@@ -148,7 +148,7 @@ dependency edges: 32; documents 67; ring cache {'ring_cache_files': 1277}
 - teeth (60 lines): C160 teething: does every tooth of the machine bite? Run every turn by auto.py; any FAIL line blocks verdicts until fixed.
 - regress (50 lines): C169 regression suite: every unit's outputs at each live candidate's own settings, saved ('blessed') with the unit's code version and the registry hash.
 - gates (114 lines): C144 referee gates: one card per lens, the checks a sceptical physicist would make. A gate CLOSES only when every check passes;
-- controls (235 lines): C135 positive controls (E21) for the modules that had none. Each must PASS before its verdicts count. python controls.py
+- controls (241 lines): C135 positive controls (E21) for the modules that had none. Each must PASS before its verdicts count. python controls.py
 - scanner (141 lines): Scanner loom with catcher cups (Danny, 30 Nov): find every gap, catch what each unknown is tied to, and measure how far it can move.
 - gaps (128 lines): Gap register (C134): every open gap the wheel can see, generated, never hand-listed (except the caveat list, which records approximations taken in the logs).
 - gapmap (66 lines): C146 the gap map: every open gap as a work item (open / working / closed / blocked), tied to its goalpost and gate, plus PREPARED cups -

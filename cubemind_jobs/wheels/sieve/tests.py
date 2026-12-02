@@ -206,6 +206,15 @@ def T36():
     from sieve import ladder as LD
     return LD.teeth()
 
+def _run_one(name):
+    import time as _t; t0 = _t.time()
+    try: ok, info = globals()[name]()
+    except Exception as e: ok, info = False, f'{type(e).__name__}: {e}'
+    return name, bool(ok), round(_t.time() - t0, 1), (info if isinstance(info, (dict, list, str, int, float, bool, type(None))) else str(info))
+
+try: _LAST = {k: v.get('seconds', 1.0) for k, v in json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'cloud_runs', 'SIEVE_TESTS.json'))).items() if isinstance(v, dict)}
+except Exception: _LAST = {}
+
 def T12():
     """teething of the background jobs: a good CMB result passes its check, a broken one (NaN, wrong scale) is withheld"""
     from sieve import jobs as JB
@@ -226,11 +235,13 @@ def T12():
 
 if __name__ == '__main__':
     tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, T28, T29, T30, T31, T32, T33, T34, T35, T36] + ([T9] if '--prize' in sys.argv else []); res = {}
-    for t in tests:
-        t0 = time.time()
-        try: ok, info = t()
-        except Exception as e: ok, info = False, f'{type(e).__name__}: {e}'
-        res[t.__name__] = dict(PASS=bool(ok), seconds=round(time.time() - t0, 1), info=info); print(t.__name__, 'PASS' if ok else 'FAIL', res[t.__name__]['seconds'], 's', str(info)[:300], flush=True)
+    # C359 speed: the tests are independent, so they run on every core at once (longest first); each returns (name, PASS, seconds, info)
+    from multiprocessing import Pool
+    order = sorted(tests, key=lambda t: -_LAST.get(t.__name__, 1.0)); names = {t.__name__: t for t in tests}
+    with Pool(os.cpu_count() or 2) as P:
+        for name, ok, sec, info in P.imap_unordered(_run_one, [t.__name__ for t in order]):
+            res[name] = dict(PASS=bool(ok), seconds=sec, info=info); print(name, 'PASS' if ok else 'FAIL', sec, 's', str(info)[:300], flush=True)
+    res = {k: res[k] for k in [t.__name__ for t in tests] if k in res}
     res['summary'] = f"{sum(v['PASS'] for v in res.values())}/{len(tests)} PASS"
     fn = os.path.join(HERE, 'cloud_runs', 'SIEVE_TESTS.json')
     if '--prize' not in sys.argv and os.path.exists(fn):

@@ -3640,3 +3640,9 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 ## C358 — the onion by states of matter: the axes turn at every change of state (Danny 18:39)
 - sieve/onion: toggle RINGS = 'phases' (P1 strings/inflation, P2 reheating plasma, P3 electroweak plasma, P4 electromagnetism on/quark-gluon plasma, P5 quarks bind (QCD), P6 nuclei/e⁺e⁻ (no lights with their own temperature there; BBN lights sit at the P5 edge), P7 plasma → neutral gas/atoms, P8 today).
 - Every change of state P1→P2→P3→P4→P5→P7 turns the main axis by 90°; the axis reverses (relative to the volume) at the last three: electromagnetism switching on, quarks binding, and atoms forming. The lean on the volume flips at P3→P4 (to −0.03) and back at P4→P5; the lean on m32 flips at P1→P2 and P4→P5. From atoms to today the axis holds (1.8°): the dark proton. Sensitivity directions, not dynamics.
+
+## C359 — whole-engine speed pass (Danny 18:42)
+- Tests: the 35 tests are independent, so they now run on every core at once, longest first (from the last run's timings): 45 s → 17.4 s wall, 35/35 PASS.
+- Controls: the 45 controls run on every core at once (each still cached on its own source): 4.4 s, 45 PASS.
+- Already in place from this evening: probes 0.1 → 0.004 s (memo per unit, dials cached per state); one pole container (2 min → 49 s, 97% memo reuse); CMB refit 9 → 2 min (ΛCDM reference reused, warm start, shared likelihood memo); flux equations 10× / Newton 6.5×; jobs capped at the core count in priority order; the scale map skips 224 leaf numbers.
+- Left as they are (bound by the physics code, not by the engine): CAMB spectra (~2 s each, memoised), the slow CMB robustness job, the cube's refits (~6 s per orientation).

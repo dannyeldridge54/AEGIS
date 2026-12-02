@@ -226,10 +226,16 @@ def c_cmb_lite():   # C294: planck-lite-py reproduces the official plik-lite on 
 def c_gw():   # C314: NANOGrav A -> Omega h^2 = 3.6e-9, inflation plateau at r = 0.1 = 1.4e-16, string plateau at Gmu = 1e-10 = 4.8e-10
     import gw as G_; ok, d = G_.teeth(); return dict(PASS=bool(ok), **{k: float(v) for k, v in d.items()})
 
+def _one(name):   # C359 speed: every control is independent, so they run on every core at once
+    try: r = globals()[name]()
+    except Exception as e: r = dict(PASS=False, error=repr(e))
+    return name, r
+
 if __name__ == '__main__':
+    from multiprocessing import Pool
+    fs = (c_cmb_lite, c_u56, c_u37, c_wino, c_u22, c_u36, c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage, c_coverage2, c_dd, c_lya, c_coverage3, c_scales, c_loopinfl, c_adcut, c_indirect, c_gw)
     res = {}
-    for f in (c_cmb_lite, c_u56, c_u37, c_wino, c_u22, c_u36, c_ruler, c_cmb_priors, c_growth, c_chronometer, c_breath, c_embed, c_lvs, c_joint, c_field, c_mh, c_boltz, c_darkmirror, c_adgen, c_dark_radiation, c_sidm, c_dark_ions, c_plasma_wall, c_drift, c_neff, c_breaks, c_moduli, c_ruler_table, c_scalar_lens, c_portal, c_lvs_barrier, c_blowup, c_u9win, c_u6, c_u10_branching, c_coverage, c_coverage2, c_dd, c_lya, c_coverage3, c_scales, c_loopinfl, c_adcut, c_indirect, c_gw):
-        try: r = f()
-        except Exception as e: r = dict(PASS=False, error=repr(e))
-        res[f.__name__] = r; print(f"{f.__name__:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")
+    with Pool(os.cpu_count() or 2) as P:
+        for name, r in P.imap(_one, [f.__name__ for f in fs]):
+            res[name] = r; print(f"{name:15s} {'PASS' if r['PASS'] else 'FAIL'}  {({k: (round(v, 5) if isinstance(v, float) else v) for k, v in r.items() if k != 'PASS'})}")
     json.dump(res, open(os.path.join(HERE, 'cloud_runs', 'C135_controls.json'), 'w'), indent=1, default=float)
