@@ -53,8 +53,10 @@ def check(cand):
     return out
 if __name__ == '__main__':
     import breathe_all as BA
-    res = {}
-    for c in (sys.argv[1:] or BA.live_cands()):
-        res[c] = check(c)
+    res = {}; cands = list(sys.argv[1:] or BA.live_cands())
+    from multiprocessing import Pool   # C359 speed: the candidates are checked on every core at once
+    with Pool(min(len(cands), os.cpu_count() or 2)) as P:
+        for c, r in zip(cands, P.map(check, cands)): res[c] = r
+    for c in cands:
         for k, (ok, msg) in res[c].items(): print(f"{c:15s} {k:12s} {'PASS' if ok else 'FAIL'}  {msg}")
     json.dump({c: {k: dict(PASS=ok, detail=m) for k, (ok, m) in r.items()} for c, r in res.items()}, open(os.path.join(HERE, 'cloud_runs', 'TEETH.json'), 'w'), indent=1)
