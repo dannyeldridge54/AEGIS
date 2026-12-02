@@ -35,3 +35,32 @@ def teeth():
 if __name__ == '__main__':
     import json, os; ok, d = teeth(); print(ok, d)
     json.dump(dict(ok=ok, **d), open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'cloud_runs', 'C372_blowup.json'), 'w'), indent=1, default=str)
+
+# ---- C374 (Danny 19:40): the next rung - the De Gregorio / Okamoto-Sakajo-Wunsch family  w_t + a u w_x = u_x w,  u_x = H w
+# a = 0 is CLM (blows up, exact); a = 1 is De Gregorio (advection fights stretching). For each a: run at two resolutions and call blow-up only if
+# max|u_x| grows > 50x AND the two resolutions agree on the fitted time to 2% (otherwise 'not resolved', never 'regular').
+def solve_family(a, N, t_end=6.0, dt=None, cap=1e3):
+    x = np.linspace(0, 2*math.pi, N, endpoint=False); w = np.cos(x); k = np.fft.fftfreq(N, 1/N); dt = dt or 0.5/N
+    def rhs(w):
+        W = np.fft.fft(w); Hw = np.real(np.fft.ifft(-1j*np.sign(k)*W)); Hh = np.fft.fft(Hw)
+        u = np.real(np.fft.ifft(np.where(k != 0, Hh/(1j*np.where(k != 0, k, 1)), 0))); wx = np.real(np.fft.ifft(1j*k*W))
+        return -a*u*wx + Hw*w, float(np.max(np.abs(Hw)))
+    t, hist = 0.0, []
+    while t < t_end:
+        k1, m = rhs(w); k2, _ = rhs(w + dt/2*k1); k3, _ = rhs(w + dt/2*k2); k4, _ = rhs(w + dt*k3); w = w + dt/6*(k1 + 2*k2 + 2*k3 + k4); t += dt
+        hist.append((t, m))
+        if not np.isfinite(m) or m > cap: break
+    return hist
+
+def family(avals=(-1.0, -0.5, 0.0, 0.5, 1.0)):
+    out = []
+    for a in avals:
+        r = {}
+        for N in (256, 512):
+            h = solve_family(a, N); t, m = np.array(h).T; grow = m[-1]/m[0]
+            T = blowup_time([(ti, mi) for ti, mi in h if mi > 3*m[0]], frac=(0.5, 1.0)) if grow > 10 else None
+            r[N] = dict(t_end=float(t[-1]), growth=float(grow), T_fit=T)
+        Ts = [r[N]['T_fit'] for N in r]; agree = all(x is not None for x in Ts) and abs(Ts[0] - Ts[1]) <= 0.02*abs(Ts[1])
+        verdict = 'blow-up' if agree and min(r[N]['growth'] for N in r) > 50 else 'not resolved'
+        out.append(dict(a=a, verdict=verdict, T_star=Ts[1] if agree else None, runs=r))
+    return out

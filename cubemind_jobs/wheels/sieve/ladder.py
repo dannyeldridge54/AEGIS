@@ -54,3 +54,21 @@ def polygon_teeth(found):
     from cytools import Polytope
     ok12 = all(len(Polytope(f['vertices']).boundary_points()) + len(Polytope(f['vertices']).dual().boundary_points()) == 12 for f in found)
     return len(found) == 16 and ok12, dict(count=len(found), twelve_rule=ok12)
+
+# ---- C373 (Danny 19:40): climb the ladder - one weighted hypersurface per rung, its Calabi-Yau's Hodge numbers from the same tool
+RUNGS = [('elliptic curve (CY1)', (1, 1, 1), 3), ('K3 surface (CY2)', (1, 1, 1, 1), 4), ('threefold (CY3): our host', (7, 2, 12, 6, 3), 30), ('fourfold (CY4)', (1, 1, 1, 1, 1, 1), 6)]
+def rungs():
+    from cytools import Polytope, config; config.enable_experimental_features()
+    from sieve import toric as TO
+    out = []
+    for name, w, d in RUNGS:
+        M, _ = TO.wp_polytope(w, d); P = Polytope(M.tolist()); N = P.dual(); r = dict(rung=name, weights=list(w), degree=d, dim=P.dim(), reflexive=P.is_reflexive(), points=len(N.points()))
+        if P.dim() >= 3: r['h11'] = int(N.h11(lattice='N'))
+        if P.dim() == 4: r['h21'] = int(N.h21(lattice='N'))
+        if P.dim() == 5: r['h31'] = int(N.h31(lattice='N')); r['chi'] = int(N.chi(lattice='N'))
+        out.append(r)
+    return out
+def rung_teeth():
+    R = {r['rung'].split()[0]: r for r in rungs()}
+    ok = R['elliptic']['reflexive'] and R['K3']['h11'] == 20 and (R['threefold']['h11'], R['threefold']['h21']) == (13, 49) and (R['fourfold']['h31'], R['fourfold']['chi']) == (426, 2610)
+    return ok, {k: {x: v for x, v in r.items() if x in ('h11', 'h21', 'h31', 'chi', 'dim')} for k, r in R.items()}
