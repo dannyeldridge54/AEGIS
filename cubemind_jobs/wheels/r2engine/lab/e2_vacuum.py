@@ -341,3 +341,116 @@ def new_targets(seed, n=30):
         rad = rng.uniform(0, 0.9); t0 = rng.normal(size=4) + 1j * rng.normal(size=4); t0 = t0 / np.abs(t0).max() * rad
         out.append((t0, (rng.uniform(0, 1), 1 / rng.uniform(0.10, 0.15))))
     return out
+
+# ---------------- C412 tandem layer: one series (slices for lower orders), one vectorised Newton for prefilter / screen / press ----------------
+class Series:
+    """the order-36 series loaded once; lower orders are slices of the same arrays (no separate builds)"""
+    def __init__(self, order=36):
+        P = periods_cached(order); self.P = P; self.Q = P.Qs; self.m = len(P.defs)
+        self.N = np.array(P.multi, dtype=int); self.tot = self.N.sum(1); self.Z = P.Z; self._sl = {}
+    def sl(self, k):
+        if k not in self._sl:
+            idx = np.nonzero(self.tot <= k)[0]; self._sl[k] = (self.N[idx], self.Z[idx])
+        return self._sl[k]
+    def zb(self, T, k, d=True):
+        """batched z (B x 10) and dz (B x m x 10) at points T (B x m), order-k slice; powers from tables t^n (n <= k), gathered by index"""
+        N, Z = self.sl(k); B, m = T.shape
+        pt = T[:, :, None] ** np.arange(k + 1)[None, None, :]                       # B x m x (k+1)
+        g = [pt[:, a, N[:, a]] for a in range(m)]                                   # each B x terms
+        mono = g[0].copy()
+        for a in range(1, m): mono *= g[a]
+        z = mono @ Z
+        if not d: return z, None
+        dpt = np.zeros_like(pt); dpt[:, :, 1:] = np.arange(1, k + 1)[None, None, :] * pt[:, :, :-1]
+        dz = np.empty((B, m, Z.shape[1]), complex)
+        for a in range(m):
+            prod = dpt[:, a, N[:, a]]
+            for c in range(m):
+                if c != a: prod = prod * g[c]
+            dz[:, a, :] = prod @ Z
+        return z, dz
+
+    def resid(self, X, FH, k):
+        """batched real residuals (B x 2(m+1)), normalised as Vacuum.eqs"""
+        m = self.m; T = X[:, :m] + 1j * X[:, m:2 * m]; tau = X[:, -2] + 1j * X[:, -1]
+        F, H = FH[:, :10], FH[:, 10:]; z, dz = self.zb(T, k); Q = self.Q
+        Qzc = np.einsum('ij,bj->bi', Q, z.conj()); nrm = 1j * np.einsum('bi,bi->b', z, Qzc)
+        Km = -(1j * np.einsum('bai,bi->ba', dz, Qzc)) / nrm[:, None]
+        Dz = dz + Km[:, :, None] * z[:, None, :]
+        Qz = np.einsum('ij,bj->bi', Q, z); QDz = np.einsum('ij,baj->bai', Q, Dz)
+        Gb = F - np.conj(tau)[:, None] * H; G = F - tau[:, None] * H
+        e = np.concatenate([np.einsum('bi,bi->b', Gb, Qz)[:, None], np.einsum('bi,bai->ba', G, QDz)], axis=1)
+        sc = np.linalg.norm(z, axis=1) * (np.linalg.norm(F, axis=1) + np.linalg.norm(H, axis=1))
+        return np.concatenate([e.real, e.imag], axis=1) / sc[:, None]
+    def newton(self, X, FH, k, iters=30, h=1e-7, tol=1e-13, max_step=None):
+        """batched damped Newton (finite-difference Jacobian, one batched 10x10 solve per iteration); rows stop when converged"""
+        X = X.copy(); r = self.resid(X, FH, k); nr = np.abs(r).max(1); act = nr > tol
+        for _ in range(iters):
+            ia = np.nonzero(act)[0]
+            if not len(ia): break
+            Xa, FHa, ra = X[ia], FH[ia], r[ia]
+            J = np.stack([(self.resid(Xa + h * e, FHa, k) - ra) / h for e in np.eye(X.shape[1])], axis=2)
+            try: dx = np.linalg.solve(J, -ra[:, :, None])[:, :, 0]
+            except np.linalg.LinAlgError: dx = np.stack([np.linalg.lstsq(Jb, -rb, rcond=None)[0] for Jb, rb in zip(J, ra)])
+            if max_step:                                                      # trust cap: stay on the nearest branch
+                nd = np.linalg.norm(dx, axis=1); dx *= np.minimum(1, max_step / np.maximum(nd, 1e-300))[:, None]
+            lam = np.ones(len(ia)); best = Xa.copy(); bestr = ra.copy()
+            for _ in range(4):                                                # backtracking per row
+                Xn = Xa + lam[:, None] * dx; rn = self.resid(Xn, FHa, k)
+                imp = np.abs(rn).max(1) < np.abs(bestr).max(1)
+                best[imp], bestr[imp] = Xn[imp], rn[imp]
+                lam = np.where(imp, 0, lam / 2)
+                if not lam.any(): break
+            stall = np.abs(bestr).max(1) >= np.abs(ra).max(1) * 0.999
+            X[ia], r[ia] = best, bestr; nr = np.abs(r).max(1)
+            act[ia] = (nr[ia] > tol) & ~stall
+        return X, np.abs(r).max(1)
+
+_SER = {}
+def series(): 
+    if 'S' not in _SER: _SER['S'] = Series(36)
+    return _SER['S']
+
+def batch_pipeline(chunk):
+    """one chunk of candidates (keys, X0) through prefilter (1 Newton step, order 12), screen (order 12), press (order 36), truncation (36 vs 30)"""
+    keys, X0 = chunk; S = series(); m = S.m
+    FH = np.array(keys, float)
+    Xp, _ = S.newton(X0, FH, 12, iters=1, tol=0)                                     # prefilter = one step prediction (2501.03984)
+    T = Xp[:, :m] + 1j * Xp[:, m:2 * m]; gs = np.where(Xp[:, -1] > 0, 1 / np.maximum(Xp[:, -1], 1e-9), -1)
+    keep = (np.abs(T).max(1) < 1.3) & (gs >= 0.05) & (gs <= 0.3)
+    out = dict(n=len(keys), pre=int(keep.sum()))
+    idx = np.nonzero(keep)[0]
+    if not len(idx): return dict(out, hits=0, sols=[])
+    Xs, rs = S.newton(X0[idx], FH[idx], 12, iters=40)
+    T = Xs[:, :m] + 1j * Xs[:, m:2 * m]; gs = np.where(Xs[:, -1] > 0, 1 / np.maximum(Xs[:, -1], 1e-9), -1)
+    ok = (rs < 1e-12) & (gs >= 0.08) & (gs <= 0.2) & (np.abs(T).max(1) < 0.95)
+    if (~ok).any():                                                                   # C412: rejected rows retried on the nearest branch (capped steps)
+        bad = np.nonzero(~ok)[0]
+        Xb, rb = S.newton(X0[idx[bad]], FH[idx[bad]], 12, iters=80, max_step=0.1)
+        Tb = Xb[:, :m] + 1j * Xb[:, m:2 * m]; gb = np.where(Xb[:, -1] > 0, 1 / np.maximum(Xb[:, -1], 1e-9), -1)
+        okb = (rb < 1e-12) & (gb >= 0.08) & (gb <= 0.2) & (np.abs(Tb).max(1) < 0.95)
+        Xs[bad[okb]] = Xb[okb]; ok[bad[okb]] = True
+    idx2 = idx[ok]; out['hits'] = len(idx2)
+    if not len(idx2): return dict(out, sols=[])
+    Xq, rq, trunc = [], [], []
+    for a in range(0, len(idx2), 20):                                                 # order-36 rows are heavy: sub-batches of 20
+        xq, r_ = S.newton(Xs[ok][a:a + 20], FH[idx2[a:a + 20]], 36, iters=15, tol=1e-14)
+        Tq = xq[:, :m] + 1j * xq[:, m:2 * m]; z36, _ = S.zb(Tq, 36, d=False); z30, _ = S.zb(Tq, 30, d=False)
+        Xq.append(xq); rq.append(r_); trunc.append(np.linalg.norm(z36 - z30, axis=1) / np.linalg.norm(z36, axis=1))
+    Xq, rq, trunc = np.vstack(Xq), np.concatenate(rq), np.concatenate(trunc)
+    T = Xq[:, :m] + 1j * Xq[:, m:2 * m]
+    V = Vacuum(S.P); sols = []
+    for j, i in enumerate(idx2):
+        F, H = FH[i, :10], FH[i, 10:]
+        d = V.describe(F, H, dict(t=T[j], tau=complex(Xq[j, -2], Xq[j, -1]), resid=float(rq[j]))); d['trunc'] = float(trunc[j])
+        d.update(F=[int(x) for x in F], H=[int(x) for x in H]); sols.append(d)
+    return dict(out, sols=sols)
+
+def run_batched(C, chunk=150, procs=None):
+    """C: {key: (t0, tau0, miss)} -> merged pipeline result; chunks split over the cores"""
+    from multiprocessing import Pool
+    ks = list(C); m = 4
+    X0 = np.array([np.concatenate([np.real(C[k][0]), np.imag(C[k][0]), [complex(C[k][1]).real, complex(C[k][1]).imag]]) for k in ks])
+    chunks = [(ks[i:i + chunk], X0[i:i + chunk]) for i in range(0, len(ks), chunk)]
+    with Pool(procs or os.cpu_count()) as pool: R = pool.map(batch_pipeline, chunks)
+    return dict(n=sum(r['n'] for r in R), pre=sum(r['pre'] for r in R), hits=sum(r['hits'] for r in R), sols=[s for r in R for s in r['sols']])

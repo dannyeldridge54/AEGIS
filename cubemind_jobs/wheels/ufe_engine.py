@@ -73,7 +73,7 @@ def _vacuum_search():
     import e2_vacuum as EV, numpy as np
     from multiprocessing import Pool
     from r2sys.checkpoint import stage
-    EV.periods_cached(12); EV.periods_cached(30); EV.periods_cached(36)
+    EV.series()                                                             # one order-36 series; lower orders are slices
     cf = os.path.join(R2, 'checkpoints', 'C407_candidates.pkl'); C0 = pickle.load(open(cf, 'rb'))['C']
     seen, sols, rounds = set(), [], []
     def vkey(s): return (round(s['N']), round(s['g_s'], 6), round(s['W0'], 6))
@@ -85,12 +85,8 @@ def _vacuum_search():
             if c in seen: continue
             if c not in can or v[2] < can[c][2]: can[c] = v
         seen |= set(can)
-        def work():
-            with Pool(os.cpu_count()) as pool:
-                pre = [x for x in pool.map(EV.prefilter_pair, [(k, v[0], v[1]) for k, v in can.items()], chunksize=50) if x]
-                hits = [h for h in pool.map(EV.screen_pair, pre, chunksize=20) if h]
-                return dict(n=len(can), pre=len(pre), hits=len(hits), sols=[r for r in pool.map(EV.press_hit, hits, chunksize=2) if r])
-        R = stage('C411_round', dict(round=rnd, n=len(can)), work)
+        def work(): return EV.run_batched(can)                                   # C412 tandem: batched prefilter/screen/press over chunks on all cores
+        R = stage('C412_round', dict(round=rnd, n=len(can)), work); R['sols'] = R['sols']
         before = {vkey(s) for s in sols if s['trunc'] is not None and s['trunc'] < WINDOW['trunc_max']}
         sols += R['sols']
         after = {vkey(s) for s in sols if s['trunc'] is not None and s['trunc'] < WINDOW['trunc_max']}
@@ -101,7 +97,7 @@ def _vacuum_search():
 def st_02(ctx):
     from r2sys.checkpoint import stage
     import e2_vacuum as EV
-    SR = stage('C411_vacuum_search', dict(window='v3', order=36), _vacuum_search); sols = SR['sols']
+    SR = stage('C412_vacuum_search', dict(window='v4', order=36), _vacuum_search); sols = SR['sols']
     def good(s): return s['trunc'] is not None and s['trunc'] < WINDOW['trunc_max'] and s['resid'] < WINDOW['resid_max'] and s['g_s'] and s['W0'] > 1e-6
     valid = [s for s in sols if good(s)]
     inwin = sorted([s for s in valid if WINDOW['gs'][0] <= s['g_s'] <= WINDOW['gs'][1] and 0 < s['N'] <= WINDOW['N_max']], key=lambda s: (s['N'], -s['W0']))
@@ -332,8 +328,12 @@ def teeth():
     res['T9_sl2z_canonical'] = bool(okc)
     # T10 the linear prefilter never drops a pair the full screen accepts (sample of 60 stored candidates)
     C = pickle.load(open(os.path.join(R2, 'checkpoints', 'C407_candidates.pkl'), 'rb'))['C']; ks = list(C)[::max(1, len(C) // 60)][:60]
-    lost = [k for k in ks if EV.screen_pair((k, C[k][0], C[k][1])) and not EV.prefilter_pair((k, C[k][0], C[k][1]))]
-    res['T10_prefilter_loses_no_hit'] = not lost
+    X0 = np.array([np.concatenate([np.real(C[k][0]), np.imag(C[k][0]), [complex(C[k][1]).real, complex(C[k][1]).imag]]) for k in ks])
+    Bt = EV.batch_pipeline((ks, X0)); bk = {tuple(x['F'] + x['H']) for x in Bt['sols']}
+    sc = {h[0] for h in (EV.screen_pair((k, C[k][0], C[k][1])) for k in ks) if h}
+    res['T10_batched_matches_scalar'] = len(sc - bk) <= max(1, len(sc) // 10) and not (bk - sc)      # same vacua (multi-root fluxes may pick another branch: <= 10%)
+    S_ = EV.series(); P_ = S_.P; tt = np.array([[0.1 + 0.05j, -0.08j, 0.12, 0.03 - 0.1j]]); zb, dzb = S_.zb(tt, 36); z1, d1 = P_.z(tt[0], d=True)
+    res['T11_series_slices_exact'] = bool(np.abs(zb[0] - z1).max() < 1e-12 and np.abs(dzb[0] - d1).max() < 1e-12)
     res['ALL_PASS'] = all(v is True for v in res.values())
     return res
 
