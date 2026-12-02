@@ -23,7 +23,7 @@
    "knob_unit": false,
    "code_hash": "89a85d447a",
    "equation": null,
-   "seconds": 0.05011
+   "seconds": 0.03901
   },
   "U3": {
    "title": "U3 tilt",
@@ -47,7 +47,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 9e-05
+   "seconds": 6e-05
   },
   "U30": {
    "title": "U30 fold library",
@@ -351,7 +351,7 @@
    "knob_unit": false,
    "code_hash": "9e05a6d251",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 2e-05
   },
   "U37": {
    "title": "U37 fold fibre inflation",
@@ -493,7 +493,7 @@
    "knob_unit": false,
    "code_hash": "9ffbb03d07",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 2e-05
   },
   "U40": {
    "title": "U40 quiver extras",
@@ -542,7 +542,7 @@
    "knob_unit": false,
    "code_hash": "cffb4be1ee",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U43": {
    "title": "U43 particle containers",
@@ -604,7 +604,7 @@
    "knob_unit": false,
    "code_hash": "ec33819ecb",
    "equation": null,
-   "seconds": 9e-05
+   "seconds": 8e-05
   },
   "U44": {
    "title": "U44 unfolding rails",
@@ -675,7 +675,7 @@
    "knob_unit": false,
    "code_hash": "ec33819ecb",
    "equation": null,
-   "seconds": 8e-05
+   "seconds": 7e-05
   },
   "U45": {
    "title": "U45 LVS closure",
@@ -753,7 +753,7 @@
    "knob_unit": false,
    "code_hash": "ec33819ecb",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 4e-05
   },
   "U47": {
    "title": "U47 unfolding lattice",
@@ -862,7 +862,7 @@
    "knob_unit": false,
    "code_hash": "ac75eca22b",
    "equation": null,
-   "seconds": 0.00014
+   "seconds": 0.00011
   },
   "U49": {
    "title": "U49 cosmic chronometers",
@@ -959,7 +959,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.00074
+   "seconds": 0.00057
   },
   "U59": {
    "title": "U59 dark radiation <-> ruler <-> drift <-> H0 (C184)",
@@ -991,7 +991,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.00043
+   "seconds": 0.00037
   },
   "U60": {
    "title": "U60 the last reheating: volume modulus split + axion dark radiation (C186)",
@@ -1041,7 +1041,7 @@
    "knob_unit": false,
    "code_hash": "3c1bc27892",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 3e-05
   },
   "U61": {
    "title": "U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)",
@@ -1085,7 +1085,7 @@
    "knob_unit": false,
    "code_hash": "99577cb592",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U62": {
    "title": "U62 DESI DR2 dark energy, three SN sets (C189)",
@@ -1116,7 +1116,7 @@
    "knob_unit": false,
    "code_hash": "6e7dcc5ea7",
    "equation": null,
-   "seconds": 0.00062
+   "seconds": 0.00051
   },
   "U65": {
    "title": "U65 blow-up inflation reference lens (C224, not counted)",
@@ -1348,7 +1348,7 @@
    "knob_unit": false,
    "code_hash": "53bdc554da",
    "equation": null,
-   "seconds": 0.00018
+   "seconds": 0.00017
   },
   "U79": {
    "title": "U79 the vacuum-energy ledger (C365; reported, not scored)",
@@ -1385,9 +1385,49 @@
    "algebra": false,
    "internal": false,
    "knob_unit": false,
-   "code_hash": "2d67c84e86",
+   "code_hash": "e1dfa417be",
    "equation": null,
    "seconds": 5e-05
+  },
+  "U80": {
+   "title": "U80 the field binding the proton, the neutron and the dark proton (C366; reported, not scored)",
+   "status": "OPEN",
+   "inputs": [
+    "Vol",
+    "m32",
+    "coupled_beta",
+    "coupled_dphi",
+    "dphi_MP",
+    "zeta_max_EP",
+    "zeta_max_clock",
+    "dnp_MeV",
+    "dnpD_MeV",
+    "dD_p"
+   ],
+   "outputs": [
+    "bind_dark",
+    "bind_visible_max",
+    "bind_mirror_ratio",
+    "bind_dark_mass_shift",
+    "bind_visible_mass_shift_max",
+    "bind_np_shift_MeV_max",
+    "bind_dark_np_shift_MeV",
+    "bind_centre_m32_over_Mp",
+    "bind_centre_volume"
+   ],
+   "lights": [],
+   "lit": {},
+   "fn": "u80",
+   "module": "vacuum",
+   "epoch": 6,
+   "lock": null,
+   "control": null,
+   "algebra": false,
+   "internal": false,
+   "knob_unit": false,
+   "code_hash": "e1dfa417be",
+   "equation": null,
+   "seconds": 0.0
   },
   "U76": {
    "title": "U76 CMB spectra vs Planck (C294)",
@@ -1424,7 +1464,7 @@
    "knob_unit": false,
    "code_hash": "fc6207303d",
    "equation": null,
-   "seconds": 0.00017
+   "seconds": 0.00011
   },
   "U66": {
    "title": "U66 electroweak precision S,T (C279)",
@@ -1488,7 +1528,7 @@
    "knob_unit": false,
    "code_hash": "5c1742393e",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U73": {
    "title": "U73 black-hole superradiance (C279)",
@@ -1516,7 +1556,7 @@
    "knob_unit": false,
    "code_hash": "bad6988b43",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U74": {
    "title": "U74 KATRIN m_beta (C279)",
@@ -1585,7 +1625,7 @@
    "knob_unit": false,
    "code_hash": "bafc9ca02a",
    "equation": null,
-   "seconds": 0.00018
+   "seconds": 0.00014
   },
   "U63": {
    "title": "U63 rolling dark energy through clocks, EP and birefringence (C194)",
@@ -1626,7 +1666,7 @@
    "knob_unit": false,
    "code_hash": "2c80bedae5",
    "equation": null,
-   "seconds": 0.00036
+   "seconds": 0.00027
   },
   "U51": {
    "title": "U51 growth and G drift",
@@ -1659,7 +1699,7 @@
    "knob_unit": false,
    "code_hash": "c3147941c1",
    "equation": null,
-   "seconds": 0.00033
+   "seconds": 0.00032
   },
   "U52": {
    "title": "U52 gravity sector",
@@ -1695,7 +1735,7 @@
    "knob_unit": false,
    "code_hash": "b946831def",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 0.0
   },
   "U54": {
    "title": "U54 direct searches and bounds",
@@ -1778,7 +1818,7 @@
    "knob_unit": true,
    "code_hash": "2856e3aa45",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 2e-05
   },
   "U56": {
    "title": "U56 everyday nucleons and their dark twins",
@@ -1870,7 +1910,7 @@
    "knob_unit": false,
    "code_hash": "c246e8899c",
    "equation": null,
-   "seconds": 8e-05
+   "seconds": 7e-05
   },
   "U53": {
    "title": "U53 weak mixing at the dP point",
@@ -1980,7 +2020,7 @@
    "knob_unit": false,
    "code_hash": "3813083b5f",
    "equation": null,
-   "seconds": 0.00013
+   "seconds": 0.00012
   },
   "U41": {
    "title": "U41 quiver flavour, axion DM, leptogenesis",
@@ -2195,7 +2235,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 0.00043
+   "seconds": 0.00036
   },
   "U5": {
    "title": "U5 volume mode",
@@ -2219,7 +2259,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 4e-05
+   "seconds": 3e-05
   },
   "U5h": {
    "title": "U5h hold strength",
@@ -2245,7 +2285,7 @@
    "knob_unit": false,
    "code_hash": "8d07feb29f",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 1e-05
   },
   "U6": {
    "title": "U6 hold alignment",
@@ -2278,7 +2318,7 @@
    "knob_unit": false,
    "code_hash": "02aae8e885",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U7": {
    "title": "U7 visible cycle",
@@ -2353,7 +2393,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U9w": {
    "title": "U9w window",
@@ -2494,7 +2534,7 @@
    "knob_unit": false,
    "code_hash": "aec64a9db7",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U11": {
    "title": "U11 baryogenesis",
@@ -2577,7 +2617,7 @@
    "knob_unit": false,
    "code_hash": "2b67c46c79",
    "equation": null,
-   "seconds": 0.00025
+   "seconds": 0.00022
   },
   "U13": {
    "title": "U13 Higgs vs stability",
@@ -2680,7 +2720,7 @@
    "knob_unit": false,
    "code_hash": "a1c3f417ff",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U13s": {
    "title": "U13s dilaton gaugino (1409.1931)",
@@ -2819,7 +2859,7 @@
    "knob_unit": false,
    "code_hash": "5c48823e39",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U24": {
    "title": "U24 dark-radiation decoupling",
@@ -2890,7 +2930,7 @@
    "knob_unit": false,
    "code_hash": "f3c2808ee6",
    "equation": null,
-   "seconds": 7e-05
+   "seconds": 4e-05
   },
   "U26": {
    "title": "U26 assumption lights",
@@ -3028,7 +3068,7 @@
    "knob_unit": false,
    "code_hash": "ec82beae7e",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U17": {
    "title": "U17 dark matter",
@@ -3090,7 +3130,7 @@
    "knob_unit": false,
    "code_hash": "4007b88792",
    "equation": null,
-   "seconds": 2e-05
+   "seconds": 1e-05
   },
   "U19": {
    "title": "U19 BBN",
@@ -3122,7 +3162,7 @@
    "knob_unit": false,
    "code_hash": "d6586317ab",
    "equation": null,
-   "seconds": 0.00057
+   "seconds": 0.00035
   },
   "U20": {
    "title": "U20 proton",
@@ -3149,9 +3189,9 @@
    "algebra": true,
    "internal": false,
    "knob_unit": false,
-   "code_hash": "9647dca4b8",
+   "code_hash": "e02b1f8ee0",
    "equation": null,
-   "seconds": 7e-05
+   "seconds": 5e-05
   }
  },
  "dials": {
@@ -4235,6 +4275,15 @@
    "in_master": false,
    "knob": false
   },
+  "coupled_beta": {
+   "default": 0.0,
+   "why": "C366: the field-dark matter coupling (string)",
+   "value": 0.0,
+   "role": null,
+   "box": null,
+   "in_master": false,
+   "knob": false
+  },
   "coupled_dphi": {
    "default": 0.0,
    "why": "C364: the coupled field excursion (string)",
@@ -5229,7 +5278,8 @@
     "U12h",
     "U20",
     "U48",
-    "U79"
+    "U79",
+    "U80"
    ],
    "context": false,
    "retired": false
@@ -6824,9 +6874,10 @@
   "vacuum": {
    "units": [
     "U79",
+    "U80",
     "U20"
    ],
-   "lines": 55
+   "lines": 66
   },
   "portal": {
    "units": [
@@ -9860,7 +9911,7 @@
  ],
  "code_graph": {
   "../../wheels/live_board.py": {
-   "lines": 841,
+   "lines": 842,
    "imports": [
     "aegis_engine/__init__.py",
     "aegis_engine/constants.py",
@@ -10108,7 +10159,7 @@
    "engine_tool": false
   },
   "../../wheels/vacuum.py": {
-   "lines": 55,
+   "lines": 66,
    "imports": [
     "../../wheels/sieve/__init__.py",
     "../../wheels/sieve/core.py"
@@ -13158,6 +13209,16 @@
    "soft_scale_GeV"
   ],
   [
+   "U56",
+   "U80",
+   "dnpD_MeV"
+  ],
+  [
+   "U56",
+   "U80",
+   "dnp_MeV"
+  ],
+  [
    "U59",
    "U76",
    "dNeff_coupled"
@@ -13186,6 +13247,21 @@
    "U60",
    "U79",
    "m_taub"
+  ],
+  [
+   "U63",
+   "U80",
+   "dphi_MP"
+  ],
+  [
+   "U63",
+   "U80",
+   "zeta_max_EP"
+  ],
+  [
+   "U63",
+   "U80",
+   "zeta_max_clock"
   ],
   [
    "U9",

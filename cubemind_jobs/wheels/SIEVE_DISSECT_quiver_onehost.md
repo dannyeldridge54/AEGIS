@@ -1,16 +1,16 @@
 # Dissection of the UFE field: quiver_onehost
 
-744 nodes; 326 equations taken apart into their terms; 40 unit-to-unit strings; built in 0.6 s.
+754 nodes; 335 equations taken apart into their terms; 45 unit-to-unit strings; built in 0.51 s.
 
 ## Through time: Big Bang to today
 | ring | era | units | lights IN | not IN | hands to later rings |
 |---|---|---|---|---|---|
-| R1 | R1 at the Big Bang (strings, inflation, unification) | 15 | 36 | U31:dark_mixing, U31:hidden_clean, U31:hidden_weak, U33:dark_Neff, U33:dark_abundance, U33:dark_decoupled, U33:dark_slot, U37:fibre_EFT, U37:fibre_W0, U37:fibre_ns, U37:fibre_r, U39:lvs_barrier, U39:r_prediction, U4:theta12 | - |
-| R2 | R2 the first fracture (PS breaking, seesaw, asymmetry, reheating) | 22 | 24 | U28:PS_scale, U29:breaking_during_inflation, U34:dark_abundance_band, U34:neutrino_mass, U35:volume_balance, U36:asymmetry_tuning, U36:cosmic_strings, U36:matter_asymmetry, U41:axion_DM, U41:flavour_hierarchy, U41:leptogenesis, U41:nu_ordering, U65:blowup_cobe, U65:blowup_ns | R4: dN_mod; R5: dN_mod_all, sum_mnu_eV; R6: sum_mnu_eV; R1: m_vol |
-| R3 | R3 the particles (soft masses, Higgs, flavour) | 18 | 30 | - | R2: M_S, T_d_moduli; R1: M_S; R4: T_d_moduli, alpha_s; R5: dN_axion |
-| R4 | R4 nucleons and nuclei (proton, neutron, BBN) | 7 | 25 | - | - |
+| R1 | R1 at the Big Bang (strings, inflation, unification) | 16 | 36 | U31:dark_mixing, U31:hidden_clean, U31:hidden_weak, U33:dark_Neff, U33:dark_abundance, U33:dark_decoupled, U33:dark_slot, U37:fibre_EFT, U37:fibre_W0, U37:fibre_ns, U37:fibre_r, U39:lvs_barrier, U39:r_prediction, U4:theta12 | - |
+| R2 | R2 the first fracture (PS breaking, seesaw, asymmetry, reheating) | 22 | 24 | U28:PS_scale, U29:breaking_during_inflation, U34:dark_abundance_band, U34:neutrino_mass, U35:volume_balance, U36:asymmetry_tuning, U36:cosmic_strings, U36:matter_asymmetry, U41:axion_DM, U41:flavour_hierarchy, U41:leptogenesis, U41:nu_ordering, U65:blowup_cobe, U65:blowup_ns | R4: dN_mod; R5: dN_mod_all, sum_mnu_eV; R1: Lambda_hid, M_KK, M_s, W0, m_vol, sum_mnu_eV; R6: sum_mnu_eV |
+| R3 | R3 the particles (soft masses, Higgs, flavour) | 18 | 30 | - | R2: M_S, T_d_moduli; R1: M_S, m_taub; R4: T_d_moduli, alpha_s; R5: dN_axion |
+| R4 | R4 nucleons and nuclei (proton, neutron, BBN) | 7 | 25 | - | R6: dnpD_MeV, dnp_MeV |
 | R5 | R5 atoms and the dark wall | 5 | 18 | U47:chain_energy_lattice, U47:chain_length_lattice, U76:cmb_spectra | - |
-| R6 | R6 the sky today | 17 | 25 | U57:cores, U63:scalar_axion, U63:scalar_dark_energy | R5: dNeff_coupled |
+| R6 | R6 the sky today | 18 | 25 | U57:cores, U63:scalar_axion, U63:scalar_dark_energy | R1: soft_scale_GeV; R5: dNeff_coupled |
 
 **How the universe is shared out at each time (fractions of the total energy density):**
 | z | T [eV] | baryons | dark matter | radiation | dark energy |
@@ -36,12 +36,13 @@
 | Higgs mass [GeV] | 125.2 | 1.064e+07 | 8.5e+04 |
 
 ## Patterns
-**P2: the same equation shape in different units** (8 groups):
+**P2: the same equation shape in different units** (9 groups):
 - U31:light_higgs_count, U32:light_alpha_drift, U32:light_EP, U36:light_matter_asymmetry, U40:light_nu_inverse, U73:light_superradiance, U57:light_cores, U41:light_leptogenesis
 - U75:kappa_chi2, U42:light_up_masses, U42:light_down_masses, U42:light_lepton_masses, U42:light_b_tau, U42:light_CKM, U42:light_nu_split, U42:light_PMNS
 - U36:room_shift_O3, U28:c_A_needed
 - U40:mu_S, U52:m_modulus_GeV
 - U67:Bsmumu_pull, U66:MW_pull
+- U80:bind_centre_m32_over_Mp, U28:M_PS_over_H
 - U54:soft_scale_GeV, U13:M_S
 - U9w:M_KK, U22:M_KK
 - U23:M_V, U22:M_s

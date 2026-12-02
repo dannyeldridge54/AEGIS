@@ -1,10 +1,10 @@
 {
  "reg": "201c19bc3534",
- "field": "df06944a131d",
+ "field": "470310b0950d",
  "helpers": "fa0485c8a153",
  "units": {
   "U1": {
-   "version": "d1ab2bbb6085",
+   "version": "b98ce2fbcfec",
    "out": {
     "E_32": 8.89274510039729,
     "P": 7.298308147307765
@@ -375,7 +375,7 @@
    }
   },
   "U77": {
-   "version": "3c61d07f0464",
+   "version": "0ba227fe3395",
    "out": {
     "gw_omega_nHz": 6.946226520847163e-21,
     "gw_omega_25Hz": 4.0178472567132736e-23,
@@ -467,7 +467,7 @@
    }
   },
   "U55": {
-   "version": "3155c2a11f09",
+   "version": "2c19c7f79cd0",
    "out": {
     "light_knob_up": 1.0,
     "light_knob_down": 1.0,
@@ -506,7 +506,7 @@
    }
   },
   "U42": {
-   "version": "cd482c32190d",
+   "version": "a0865a100b28",
    "out": {
     "chi2_f": 181.3494235750825,
     "k_f": 11.0,
@@ -697,7 +697,7 @@
    }
   },
   "U12h": {
-   "version": "0bcb10164fdb",
+   "version": "13fd02bd28c6",
    "out": {
     "tanb_Higgs": 1.2355412373784234,
     "mu_needed": 0.5557948262714317,
@@ -769,7 +769,7 @@
    }
   },
   "U24": {
-   "version": "b40a67f97c61",
+   "version": "333ec1275828",
    "out": {
     "g_dec": 106.75,
     "dN_dark": 0.3703468376038558,
@@ -807,7 +807,7 @@
    }
   },
   "U16": {
-   "version": "ec48aeb8f228",
+   "version": "c13a963ecad9",
    "out": {
     "eps": 0.15561126229217323,
     "light_pattern": 0.0
@@ -854,7 +854,7 @@
    }
   },
   "U20": {
-   "version": "9f221e0fddfc",
+   "version": "2e459918ba52",
    "out": {
     "m_p": 916.0570792682616,
     "light_mp": 0.0
@@ -888,8 +888,22 @@
     "vac_lvs_digits": 105.48
    }
   },
+  "U80": {
+   "version": "36ccafa0e513",
+   "out": {
+    "bind_dark": 0.0,
+    "bind_visible_max": 2.3237900077244503e-06,
+    "bind_mirror_ratio": 0.0,
+    "bind_dark_mass_shift": 0.0,
+    "bind_visible_mass_shift_max": 2.133167936556071e-10,
+    "bind_np_shift_MeV_max": 3.145065276960697e-10,
+    "bind_dark_np_shift_MeV": 0.0,
+    "bind_centre_m32_over_Mp": 1.8154264701735766e-05,
+    "bind_centre_volume": 78940.30054740199
+   }
+  },
   "U76": {
-   "version": "c5fbfd1ab7f6",
+   "version": "45d271d92371",
    "out": {
     "cmb_dchi2": -1.0,
     "cmb_stale": 1.0,

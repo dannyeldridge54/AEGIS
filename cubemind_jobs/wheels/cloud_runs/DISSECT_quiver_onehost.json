@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "seconds": 0.6,
+ "seconds": 0.51,
  "nodes": {
   "field": {
    "id": "field",
@@ -3183,42 +3183,121 @@
    "unit": "U77",
    "value": "IN"
   },
-  "unplaced/(no light)": {
-   "id": "unplaced/(no light)",
-   "label": "(no light) ",
-   "layer": "sector",
-   "parent": "unplaced"
-  },
-  "unplaced/(no light)/U79": {
-   "id": "unplaced/(no light)/U79",
+  "R1/(no light)/U79": {
+   "id": "R1/(no light)/U79",
    "label": "U79 the vacuum-energy ledger (C365; reported, not scored)",
    "layer": "unit",
-   "parent": "unplaced/(no light)",
+   "parent": "R1/(no light)",
    "unit": "U79"
   },
-  "unplaced/(no light)/U79/vac_digits_to_cancel": {
-   "id": "unplaced/(no light)/U79/vac_digits_to_cancel",
+  "R1/(no light)/U79/vac_digits_to_cancel": {
+   "id": "R1/(no light)/U79/vac_digits_to_cancel",
    "label": "vac_digits_to_cancel",
    "layer": "quantity",
-   "parent": "unplaced/(no light)/U79",
+   "parent": "R1/(no light)/U79",
    "unit": "U79",
    "value": 105.57
   },
-  "unplaced/(no light)/U79/vac_layers": {
-   "id": "unplaced/(no light)/U79/vac_layers",
+  "R1/(no light)/U79/vac_layers": {
+   "id": "R1/(no light)/U79/vac_layers",
    "label": "vac_layers",
    "layer": "quantity",
-   "parent": "unplaced/(no light)/U79",
+   "parent": "R1/(no light)/U79",
    "unit": "U79",
    "value": 14
   },
-  "unplaced/(no light)/U79/vac_lvs_digits": {
-   "id": "unplaced/(no light)/U79/vac_lvs_digits",
+  "R1/(no light)/U79/vac_lvs_digits": {
+   "id": "R1/(no light)/U79/vac_lvs_digits",
    "label": "vac_lvs_digits",
    "layer": "quantity",
-   "parent": "unplaced/(no light)/U79",
+   "parent": "R1/(no light)/U79",
    "unit": "U79",
    "value": 105.57
+  },
+  "R6/(no light)": {
+   "id": "R6/(no light)",
+   "label": "(no light) ",
+   "layer": "sector",
+   "parent": "R6"
+  },
+  "R6/(no light)/U80": {
+   "id": "R6/(no light)/U80",
+   "label": "U80 the field binding the proton, the neutron and the dark proton (C366; reported, not scored)",
+   "layer": "unit",
+   "parent": "R6/(no light)",
+   "unit": "U80"
+  },
+  "R6/(no light)/U80/bind_dark": {
+   "id": "R6/(no light)/U80/bind_dark",
+   "label": "bind_dark",
+   "layer": "quantity",
+   "parent": "R6/(no light)/U80",
+   "unit": "U80",
+   "value": 0.0
+  },
+  "R6/(no light)/U80/bind_visible_max": {
+   "id": "R6/(no light)/U80/bind_visible_max",
+   "label": "bind_visible_max",
+   "layer": "quantity",
+   "parent": "R6/(no light)/U80",
+   "unit": "U80",
+   "value": 7.006197016625628e-08
+  },
+  "R6/(no light)/U80/bind_mirror_ratio": {
+   "id": "R6/(no light)/U80/bind_mirror_ratio",
+   "label": "bind_mirror_ratio",
+   "layer": "quantity",
+   "parent": "R6/(no light)/U80",
+   "unit": "U80",
+   "value": 0.0
+  },
+  "R6/(no light)/U80/bind_dark_mass_shift": {
+   "id": "R6/(no light)/U80/bind_dark_mass_shift",
+   "label": "bind_dark_mass_shift",
+   "layer": "quantity",
+   "parent": "R6/(no light)/U80",
+   "unit": "U80",
+   "value": 0.0
+  },
+  "R6/(no light)/U80/bind_visible_mass_shift_max": {
+   "id": "R6/(no light)/U80/bind_visible_mass_shift_max",
+   "label": "bind_visible_mass_shift_max",
+   "layer": "quantity",
+   "parent": "R6/(no light)/U80",
+   "unit": "U80",
+   "value": 3.2822893476013456e-08
+  },
+  "R6/(no light)/U80/bind_np_shift_MeV_max": {
+   "id": "R6/(no light)/U80/bind_np_shift_MeV_max",
+   "label": "bind_np_shift_MeV_max",
+   "layer": "quantity",
+   "parent": "R6/(no light)/U80",
+   "unit": "U80",
+   "value": 4.598150276352789e-08
+  },
+  "R6/(no light)/U80/bind_dark_np_shift_MeV": {
+   "id": "R6/(no light)/U80/bind_dark_np_shift_MeV",
+   "label": "bind_dark_np_shift_MeV",
+   "layer": "quantity",
+   "parent": "R6/(no light)/U80",
+   "unit": "U80",
+   "value": 0.0
+  },
+  "R6/(no light)/U80/bind_centre_m32_over_Mp": {
+   "id": "R6/(no light)/U80/bind_centre_m32_over_Mp",
+   "label": "bind_centre_m32_over_Mp",
+   "layer": "quantity",
+   "parent": "R6/(no light)/U80",
+   "unit": "U80",
+   "value": 1.5984103196016993e-05
+  },
+  "R6/(no light)/U80/bind_centre_volume": {
+   "id": "R6/(no light)/U80/bind_centre_volume",
+   "label": "bind_centre_volume",
+   "layer": "quantity",
+   "parent": "R6/(no light)/U80",
+   "unit": "U80",
+   "value": 49188.34436400131
   },
   "R5/S13/U76": {
    "id": "R5/S13/U76",
@@ -6105,7 +6184,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7fdef96c1bc0>",
+           "value": "<function <lambda> at 0x7f404412c400>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -14836,7 +14915,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7fdefc91fae0>",
+       "value": "<generator object <genexpr> at 0x7f4047317ae0>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -15359,7 +15438,7 @@
     {
      "label": "(r['log10_rho_over_obs'] for r in L)",
      "src": "(r['log10_rho_over_obs'] for r in L)",
-     "value": "<generator object <genexpr> at 0x7fdef976b510>",
+     "value": "<generator object <genexpr> at 0x7f4044056400>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -15411,6 +15490,357 @@
    "label": "[r for r in L if r['name'] == 'V_LVS'][0]['log10_rho_over_obs']",
    "src": "[r for r in L if r['name'] == 'V_LVS'][0]['log10_rho_over_obs']",
    "value": 105.57,
+   "op": "atom",
+   "share": null,
+   "children": [],
+   "note": null
+  },
+  "U80:bind_dark": {
+   "label": "bD",
+   "src": "abs(coupled_beta)",
+   "value": 0.0,
+   "op": "call",
+   "share": null,
+   "children": [
+    {
+     "label": "coupled_beta",
+     "src": "coupled_beta",
+     "value": 0.0,
+     "op": "atom",
+     "share": null,
+     "children": [],
+     "note": null
+    }
+   ],
+   "note": "abs; bD = abs(coupled_beta)"
+  },
+  "U80:bind_visible_max": {
+   "label": "bV",
+   "src": "min(zeta_max_EP, zeta_max_clock)",
+   "value": 7.006197016625628e-08,
+   "op": "call",
+   "share": null,
+   "children": [
+    {
+     "label": "zeta_max_EP",
+     "src": "zeta_max_EP",
+     "value": 2.3237900077244503e-06,
+     "op": "atom",
+     "share": null,
+     "children": [],
+     "note": null
+    },
+    {
+     "label": "zeta_max_clock",
+     "src": "zeta_max_clock",
+     "value": 7.006197016625628e-08,
+     "op": "atom",
+     "share": null,
+     "children": [],
+     "note": null
+    }
+   ],
+   "note": "min; bV = min(zeta_max_EP, zeta_max_clock)"
+  },
+  "U80:bind_mirror_ratio": {
+   "label": "bD / bV if bV > 0 else float('inf')",
+   "src": "bD / bV if bV > 0 else float('inf')",
+   "value": 0.0,
+   "op": "branch",
+   "share": null,
+   "children": [
+    {
+     "label": "bD / bV",
+     "src": "bD / bV",
+     "value": 0.0,
+     "op": "mul",
+     "share": null,
+     "children": [
+      {
+       "label": "bD",
+       "src": "abs(coupled_beta)",
+       "value": 0.0,
+       "op": "call",
+       "share": null,
+       "children": [
+        {
+         "label": "coupled_beta",
+         "src": "coupled_beta",
+         "value": 0.0,
+         "op": "atom",
+         "share": null,
+         "children": [],
+         "note": null
+        }
+       ],
+       "note": "abs; bD = abs(coupled_beta)"
+      },
+      {
+       "label": "1/(bV)",
+       "src": "1/(min(zeta_max_EP, zeta_max_clock))",
+       "value": 14273078.499320116,
+       "op": "inv",
+       "share": null,
+       "children": [
+        {
+         "label": "bV",
+         "src": "min(zeta_max_EP, zeta_max_clock)",
+         "value": 7.006197016625628e-08,
+         "op": "call",
+         "share": null,
+         "children": [
+          {
+           "label": "zeta_max_EP",
+           "src": "zeta_max_EP",
+           "value": 2.3237900077244503e-06,
+           "op": "atom",
+           "share": null,
+           "children": [],
+           "note": null
+          },
+          {
+           "label": "zeta_max_clock",
+           "src": "zeta_max_clock",
+           "value": 7.006197016625628e-08,
+           "op": "atom",
+           "share": null,
+           "children": [],
+           "note": null
+          }
+         ],
+         "note": "min; bV = min(zeta_max_EP, zeta_max_clock)"
+        }
+       ],
+       "note": null
+      }
+     ],
+     "note": null
+    }
+   ],
+   "note": "test bV > 0 -> True"
+  },
+  "U80:bind_dark_mass_shift": {
+   "label": "math.expm1(bD * dphi) if bD else 0.0",
+   "src": "math.expm1(bD * dphi) if bD else 0.0",
+   "value": 0.0,
+   "op": "branch",
+   "share": null,
+   "children": [
+    {
+     "label": "0.0",
+     "src": "0.0",
+     "value": 0.0,
+     "op": "atom",
+     "share": null,
+     "children": [],
+     "note": null
+    }
+   ],
+   "note": "test bD -> False"
+  },
+  "U80:bind_visible_mass_shift_max": {
+   "label": "bV * dphi",
+   "src": "bV * dphi",
+   "value": 3.2822893476013456e-08,
+   "op": "mul",
+   "share": null,
+   "children": [
+    {
+     "label": "bV",
+     "src": "min(zeta_max_EP, zeta_max_clock)",
+     "value": 7.006197016625628e-08,
+     "op": "call",
+     "share": 0.9559976931099698,
+     "children": [
+      {
+       "label": "zeta_max_EP",
+       "src": "zeta_max_EP",
+       "value": 2.3237900077244503e-06,
+       "op": "atom",
+       "share": null,
+       "children": [],
+       "note": null
+      },
+      {
+       "label": "zeta_max_clock",
+       "src": "zeta_max_clock",
+       "value": 7.006197016625628e-08,
+       "op": "atom",
+       "share": null,
+       "children": [],
+       "note": null
+      }
+     ],
+     "note": "min; bV = min(zeta_max_EP, zeta_max_clock)"
+    },
+    {
+     "label": "dphi",
+     "src": "coupled_dphi if coupled_dphi > 0 else dphi_MP",
+     "value": 0.46848373515796216,
+     "op": "branch",
+     "share": 0.04400230689003011,
+     "children": [
+      {
+       "label": "dphi_MP",
+       "src": "dphi_MP",
+       "value": 0.46848373515796216,
+       "op": "atom",
+       "share": null,
+       "children": [],
+       "note": null
+      }
+     ],
+     "note": "test coupled_dphi > 0 -> False; dphi = coupled_dphi if coupled_dphi > 0 else dphi_MP"
+    }
+   ],
+   "note": null
+  },
+  "U80:bind_np_shift_MeV_max": {
+   "label": "dnp_MeV * bV * dphi",
+   "src": "dnp_MeV * bV * dphi",
+   "value": 4.598150276352789e-08,
+   "op": "mul",
+   "share": null,
+   "children": [
+    {
+     "label": "dnp_MeV",
+     "src": "dnp_MeV",
+     "value": 1.4008972974040383,
+     "op": "atom",
+     "share": 0.019187666467291267,
+     "children": [],
+     "note": null
+    },
+    {
+     "label": "bV",
+     "src": "min(zeta_max_EP, zeta_max_clock)",
+     "value": 7.006197016625628e-08,
+     "op": "call",
+     "share": 0.9376543282310759,
+     "children": [
+      {
+       "label": "zeta_max_EP",
+       "src": "zeta_max_EP",
+       "value": 2.3237900077244503e-06,
+       "op": "atom",
+       "share": null,
+       "children": [],
+       "note": null
+      },
+      {
+       "label": "zeta_max_clock",
+       "src": "zeta_max_clock",
+       "value": 7.006197016625628e-08,
+       "op": "atom",
+       "share": null,
+       "children": [],
+       "note": null
+      }
+     ],
+     "note": "min; bV = min(zeta_max_EP, zeta_max_clock)"
+    },
+    {
+     "label": "dphi",
+     "src": "coupled_dphi if coupled_dphi > 0 else dphi_MP",
+     "value": 0.46848373515796216,
+     "op": "branch",
+     "share": 0.04315800530163282,
+     "children": [
+      {
+       "label": "dphi_MP",
+       "src": "dphi_MP",
+       "value": 0.46848373515796216,
+       "op": "atom",
+       "share": null,
+       "children": [],
+       "note": null
+      }
+     ],
+     "note": "test coupled_dphi > 0 -> False; dphi = coupled_dphi if coupled_dphi > 0 else dphi_MP"
+    }
+   ],
+   "note": null
+  },
+  "U80:bind_dark_np_shift_MeV": {
+   "label": "dnpD_MeV * (math.expm1(bD * dphi) if bD else 0.0)",
+   "src": "dnpD_MeV * (math.expm1(bD * dphi) if bD else 0.0)",
+   "value": 0.0,
+   "op": "mul",
+   "share": null,
+   "children": [
+    {
+     "label": "dnpD_MeV",
+     "src": "dnpD_MeV",
+     "value": 204034.37190314138,
+     "op": "atom",
+     "share": null,
+     "children": [],
+     "note": null
+    },
+    {
+     "label": "math.expm1(bD * dphi) if bD else 0.0",
+     "src": "math.expm1(bD * dphi) if bD else 0.0",
+     "value": 0.0,
+     "op": "branch",
+     "share": null,
+     "children": [
+      {
+       "label": "0.0",
+       "src": "0.0",
+       "value": 0.0,
+       "op": "atom",
+       "share": null,
+       "children": [],
+       "note": null
+      }
+     ],
+     "note": "test bD -> False"
+    }
+   ],
+   "note": null
+  },
+  "U80:bind_centre_m32_over_Mp": {
+   "label": "m32 / 2.435e+18",
+   "src": "m32 / 2.435e+18",
+   "value": 1.5984103196016993e-05,
+   "op": "mul",
+   "share": null,
+   "children": [
+    {
+     "label": "m32",
+     "src": "m32",
+     "value": 38921291282301.38,
+     "op": "atom",
+     "share": 0.4250029897664695,
+     "children": [],
+     "note": null
+    },
+    {
+     "label": "1/(2.435e+18)",
+     "src": "1/(2.435e+18)",
+     "value": 4.106776180698152e-19,
+     "op": "inv",
+     "share": 0.5749970102335304,
+     "children": [
+      {
+       "label": "2.435e+18",
+       "src": "2.435e+18",
+       "value": 2.435e+18,
+       "op": "atom",
+       "share": null,
+       "children": [],
+       "note": null
+      }
+     ],
+     "note": null
+    }
+   ],
+   "note": null
+  },
+  "U80:bind_centre_volume": {
+   "label": "Vol",
+   "src": "Vol",
+   "value": 49188.34436400131,
    "op": "atom",
    "share": null,
    "children": [],
@@ -16858,7 +17288,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7fdef976dcb0>",
+     "value": "<generator object <genexpr> at 0x7f404434acf0>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -21358,7 +21788,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fdefb0f9d00>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f406a767380>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -24328,7 +24758,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fdf1fd6f7e0>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f404415ff60>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -26091,6 +26521,15 @@
   "U79:vac_digits_to_cancel": "call(x)",
   "U79:vac_layers": "call(call(call(x)))",
   "U79:vac_lvs_digits": "x",
+  "U80:bind_dark": "call(x)",
+  "U80:bind_visible_max": "call(x,x)",
+  "U80:bind_mirror_ratio": "branch(mul(call(x),inv(call(x,x))))",
+  "U80:bind_dark_mass_shift": "branch(c)",
+  "U80:bind_visible_mass_shift_max": "mul(branch(x),call(x,x))",
+  "U80:bind_np_shift_MeV_max": "mul(branch(x),call(x,x),x)",
+  "U80:bind_dark_np_shift_MeV": "mul(branch(c),x)",
+  "U80:bind_centre_m32_over_Mp": "mul(inv(x),x)",
+  "U80:bind_centre_volume": "x",
   "U76:cmb_dchi2": "neg(c)",
   "U76:cmb_stale": "c",
   "U76:margin_cmb_spectra": "c",
@@ -26416,6 +26855,16 @@
    "soft_scale_GeV"
   ],
   [
+   "U56",
+   "U80",
+   "dnpD_MeV"
+  ],
+  [
+   "U56",
+   "U80",
+   "dnp_MeV"
+  ],
+  [
    "U59",
    "U76",
    "dNeff_coupled"
@@ -26444,6 +26893,21 @@
    "U60",
    "U79",
    "m_taub"
+  ],
+  [
+   "U63",
+   "U80",
+   "dphi_MP"
+  ],
+  [
+   "U63",
+   "U80",
+   "zeta_max_EP"
+  ],
+  [
+   "U63",
+   "U80",
+   "zeta_max_clock"
   ],
   [
    "U9",
@@ -26828,6 +27292,13 @@
     [
      "U67:Bsmumu_pull",
      "U66:MW_pull"
+    ]
+   ],
+   [
+    "mul(inv(x),x)",
+    [
+     "U80:bind_centre_m32_over_Mp",
+     "U28:M_PS_over_H"
     ]
    ],
    [
@@ -27449,11 +27920,16 @@
      "dN_mod_all",
      "sum_mnu_eV"
     ],
-    "R6": [
+    "R1": [
+     "Lambda_hid",
+     "M_KK",
+     "M_s",
+     "W0",
+     "m_vol",
      "sum_mnu_eV"
     ],
-    "R1": [
-     "m_vol"
+    "R6": [
+     "sum_mnu_eV"
     ]
    },
    "R3": {
@@ -27462,7 +27938,8 @@
      "T_d_moduli"
     ],
     "R1": [
-     "M_S"
+     "M_S",
+     "m_taub"
     ],
     "R4": [
      "T_d_moduli",
@@ -27473,8 +27950,17 @@
     ]
    },
    "R6": {
+    "R1": [
+     "soft_scale_GeV"
+    ],
     "R5": [
      "dNeff_coupled"
+    ]
+   },
+   "R4": {
+    "R6": [
+     "dnpD_MeV",
+     "dnp_MeV"
     ]
    }
   }
@@ -27500,12 +27986,14 @@
      "U45",
      "U53",
      "U7",
+     "U79",
      "U8"
     ],
     "reads_from_centre": [
      "C_loop",
      "H_INF",
      "KL_bound",
+     "LamD_ratio",
      "N_e_fibre",
      "T_rh",
      "Vol",
@@ -27541,8 +28029,7 @@
      "lib_pairs_closed",
      "lib_pairs_screened",
      "lib_stage4_survivors",
-     "m32",
-     "m_dark_glueball"
+     "m32"
     ],
     "lights_IN": 36,
     "lights_not_IN": [
@@ -27658,11 +28145,16 @@
       "dN_mod_all",
       "sum_mnu_eV"
      ],
-     "R6": [
+     "R1": [
+      "Lambda_hid",
+      "M_KK",
+      "M_s",
+      "W0",
+      "m_vol",
       "sum_mnu_eV"
      ],
-     "R1": [
-      "m_vol"
+     "R6": [
+      "sum_mnu_eV"
      ]
     }
    },
@@ -27740,7 +28232,8 @@
       "T_d_moduli"
      ],
      "R1": [
-      "M_S"
+      "M_S",
+      "m_taub"
      ],
      "R4": [
       "T_d_moduli",
@@ -27791,7 +28284,12 @@
     ],
     "lights_IN": 25,
     "lights_not_IN": [],
-    "hands_to_later": {}
+    "hands_to_later": {
+     "R6": [
+      "dnpD_MeV",
+      "dnp_MeV"
+     ]
+    }
    },
    {
     "ring": "R5",
@@ -27852,12 +28350,14 @@
      "U69",
      "U70",
      "U73",
-     "U74"
+     "U74",
+     "U80"
     ],
     "reads_from_centre": [
      "M_s_in",
      "T_rh",
      "Vol",
+     "coupled_beta",
      "coupled_dphi",
      "dD_a",
      "dD_e",
@@ -27886,6 +28386,9 @@
      "U63:scalar_dark_energy"
     ],
     "hands_to_later": {
+     "R1": [
+      "soft_scale_GeV"
+     ],
      "R5": [
       "dNeff_coupled"
      ]
