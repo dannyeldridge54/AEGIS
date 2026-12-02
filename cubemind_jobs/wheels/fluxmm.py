@@ -128,3 +128,26 @@ def cp_map_mm(m, seed=376, im_base=None):
     return np.round(P) if np.allclose(P, np.round(P), atol=1e-6) else None
 def cp_partner_mm(m, P, f, h, z, tau):
     SP = m.S @ P; return np.linalg.solve(SP.T, m.S.T @ f), np.linalg.solve(SP.T, -(m.S.T @ h)), -np.conj(z), -np.conj(tau)
+
+# ---- C378 D11: MMI with the instanton sum continued THROUGH flop walls (polylog_c: exact Li_s(e^mu) on both sides; no 30-term truncation, no NaN at |x| -> 1).
+# Inside the cone it equals MMI (teeth); beyond a wall it is the analytic continuation, which carries the flop's change of kappa and c2 automatically.
+class MMIC(MMI):
+    def parts(self, z):
+        Pi, dPi = MM.parts(self, z)
+        if not len(self.NQ): return Pi, dPi
+        import polylog_c as PL
+        mu = 2j*np.pi*(z @ self.Q.T); n = self.n; c3 = -1/(2j*np.pi)**3
+        F3 = c3*(PL.li(mu, 3) @ self.NQ); Fa = c3*(2j*np.pi)*((PL.li(mu, 2)*self.NQ) @ self.Q)
+        Fab = (c3*(2j*np.pi)**2*((PL.li(mu, 1)*self.NQ) @ self.QQ)).reshape(len(z), n, n)
+        Pi = Pi.copy(); dPi = dPi.copy(); Pi[:, n + 1] += 2*F3 - np.einsum('ia,ia->i', z, Fa); Pi[:, n + 2:] += Fa
+        dPi[:, :, n + 1] += Fa - (Fab @ z[..., None])[..., 0]; dPi[:, :, n + 2:] += Fab; return Pi, dPi
+    def control(self, z):   # how close any line is to shrinking, on either side of its wall: max_q min(|x|, 1/|x|)
+        a = np.abs(np.exp(2j*np.pi*(z @ self.Q.T))); return np.minimum(a, 1/a).max(1)
+
+def teeth_mmic():
+    import json as _j; D = np.load('cloud_runs/C375_mirror.npz'); G = _j.load(open('cloud_runs/C375_gv.json'))
+    a = MMI(D['kap'], D['c2'], -72, np.array(G['Q'], float), np.array(G['N'], float)); b = MMIC(D['kap'], D['c2'], -72, np.array(G['Q'], float), np.array(G['N'], float))
+    rng = np.random.default_rng(5); z = rng.uniform(-.5, .5, (6, a.n)) + 1j*D['tip'][None]*rng.uniform(1.0, 2.0, (6, 1))
+    P1, d1 = a.parts(z); P2, d2 = b.parts(z); rel = float(max(np.abs(P1 - P2).max()/np.abs(P1).max(), np.abs(d1 - d2).max()/np.abs(d1).max()))
+    zw = 0.3 + 1j*D['tip']*0.05; ok_w = bool(np.isfinite(b.parts(zw[None])[0]).all())   # deep near/through walls: finite
+    return rel < 1e-12 and ok_w, dict(inside_cone_equal=rel, finite_beyond_walls=ok_w)
