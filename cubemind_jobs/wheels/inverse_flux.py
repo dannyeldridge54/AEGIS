@@ -72,7 +72,7 @@ def teeth():
     back = bool(exact) and r2[0] < 1e-8 and abs(z2[0, 0] - zs[0]) < 1e-6
     return bool(in_span and back), dict(planted_found=in_span, polish_returns_to_point=back, n_exact=len(exact))
 
-if __name__ == '__main__':
+if __name__ == '__main__' and 'succession' not in sys.argv:
     if 'teeth' in sys.argv: print(teeth()); raise SystemExit
     t = time.time(); WIN = json.load(open('cloud_runs/C351_windows.json')); tt = teeth(); res = []; vac = []
     with Pool(2) as P:
@@ -106,3 +106,89 @@ def trace(m, A, f, h, zs, steps=40, it=6, keep=1e-6):
         ok = np.isfinite(r) & (r < keep); z[idx[ok]] = zn[ok]; alive[idx[~ok]] = False; hist.append((round(float(t), 3), int(ok.sum())))
     for _ in range(3): z[alive] = FM.newton(m, f[alive], h[alive], z[alive], iters=20)[0] if alive.any() else z[alive]
     r, tau, w, em = rel_res(m, z, f, h); return z, tau, np.abs(w)/np.sqrt(np.where(em > 0, em, np.inf)), r, em, alive, hist
+
+# ---- C378 D2: rank by predicted displacement, trace with a geometric schedule, layers in succession both ways, carry the fluxes that caught light
+def pred_step(m, f, h, zs, e=None):
+    """first Newton step |dz| / min|Im z| for every flux, all finite-difference columns in one batched call"""
+    n = m.n; e = e or 1e-5*np.abs(zs).max(); E = np.concatenate([np.eye(n), 1j*np.eye(n)])*e; B = len(f); Z = np.repeat(zs[None], B, 0)
+    g0 = m.eqs(Z, f, h)[0]; g0 = np.concatenate([g0.real, g0.imag], 1)
+    Dp = m.eqs((Z[:, None, :] + E[None]).reshape(B*2*n, n), np.repeat(f, 2*n, 0), np.repeat(h, 2*n, 0))[0].reshape(B, 2*n, n)
+    J = ((np.concatenate([Dp.real, Dp.imag], 2) - g0[:, None, :])/e).transpose(0, 2, 1)
+    out = np.full(B, np.inf)
+    for i in range(B):
+        if np.isfinite(J[i]).all() and np.isfinite(g0[i]).all():
+            d = np.linalg.lstsq(J[i], g0[i], rcond=None)[0]; out[i] = np.abs(d[:n] + 1j*d[n:]).max()/np.abs(zs.imag).min()
+    return out
+
+def trace2(m, A, f, h, zs, it=8, keep=1e-7, dt0=1e-4, grow=1.6, dtmin=1e-7, loops=400):
+    """adaptive path trace (teeth fix: a fixed schedule lost a valid mirror path at t = 0.73 - late steps were 16% wide). Every row carries its own step:
+    held -> step x1.6, lost -> back to the last held point and step /2; a row dies only when its step falls below 1e-7. Finite-difference step scaled to |z|."""
+    L = f.shape[1]; X = np.hstack([f, h]); X0 = X - (np.linalg.pinv(A) @ (A @ X.T)).T; z = np.repeat(zs[None], len(X), 0)
+    alive = np.ones(len(X), bool); t = np.zeros(len(X)); dt = np.full(len(X), dt0); eps = 1e-8*max(1.0, np.abs(zs).max())
+    for _ in range(loops):
+        idx = np.nonzero(alive & (t < 1))[0]
+        if not len(idx): break
+        tn = np.minimum(1.0, t[idx] + dt[idx]); Xt = X0[idx] + tn[:, None]*(X[idx] - X0[idx])
+        zn = FM.newton(m, Xt[:, :L], Xt[:, L:], z[idx], iters=it, eps=eps, tol=0)[0]
+        r = rel_res(m, zn, Xt[:, :L], Xt[:, L:])[0]; ok = np.isfinite(r) & (r < keep)
+        z[idx[ok]] = zn[ok]; t[idx[ok]] = tn[ok]; dt[idx[ok]] *= grow; dt[idx[~ok]] /= 2; alive[idx[~ok] [dt[idx[~ok]] < dtmin]] = False
+    done = alive & (t >= 1)
+    if done.any(): z[done] = FM.newton(m, f[done], h[done], z[done], iters=30, eps=eps, tol=0)[0]   # final polish at the integer flux
+    return z, t, done
+
+def succession(theta, layers, K=24, carry=8, log=None):
+    D = np.load('cloud_runs/C375_mirror.npz'); Gv = json.load(open('cloud_runs/C375_gv.json'))
+    m = FM.MMI(D['kap'], D['c2'], -72, np.array(Gv['Q'], float), np.array(Gv['N'], float)); PCP = FM.cp_map_mm(m, im_base=D['tip']); L = 2*m.n + 2
+    carried = np.zeros((0, 2*L)); rows, vac = [], []
+    for s in layers:
+        t0 = time.time(); zs = theta + 1j*s*D['tip']; A = system(m, zs, 1j/GS_T); f, h, tp = candidates(m, A)
+        if len(carried):
+            cf, ch = carried[:, :L], carried[:, L:]; f, h = np.vstack([f, cf]), np.vstack([h, ch]); tp = np.einsum('ij,ij->i', h, m._S(f))
+        ps = pred_step(m, f, h, zs); o = np.argsort(ps)[:K]; f, h, tp, ps = f[o], h[o], tp[o], ps[o]
+        z, tmax, alive = trace2(m, A, f, h, zs)
+        r, tau, w, em = rel_res(m, z, f, h); W0 = np.abs(w)/np.sqrt(np.where(em > 0, em, np.inf)); res = np.where(alive & (r < 1e-10), 0.0, np.inf)  # teeth fix: the gate is rel < 1e-10 exactly (D1); r*1e-2 let 1e-6 through
+        v, rej = accept(m, PCP, D['H'], f, h, tp, z, tau, W0, res, em)
+        for x in v: x.update(theta=theta, s=s)
+        vac += v; best = np.argsort(-tmax)[:carry]; carried = np.hstack([f[best], h[best]])
+        rows.append(dict(s=s, cands=len(ps), pred_step_min=float(ps.min()), pred_step_med=float(np.median(ps)), light_max=float(tmax.max()), light_med=float(np.median(tmax)),
+                         reached_end=int(alive.sum()), accepted=len(v), rej=rej, sec=round(time.time() - t0, 1)))
+        if log: log(theta, layers, rows)
+        json.dump(dict(theta=theta, layers_planned=list(layers), rows=rows, accepted=len(vac), t=time.strftime('%H:%M:%S')), open(PROG.replace('.json', '_%s_%s.json' % (theta, 'up' if layers[0] < layers[-1] else 'down')), 'w'), indent=1, default=float)   # teeth fix: live per-layer progress
+    return dict(theta=theta, direction='in->out' if layers[0] < layers[-1] else 'out->in', layers=rows, vac=vac)
+
+def teeth_trace():
+    """(1) quintic, planted: a known vacuum (x, z_v, tau_v); start at the null of x at a point z* = z_v + 0.05(1+i) and trace -> must arrive at z_v with the integer flux.
+    (2) the acceptance gate refuses a row at rel 1e-7.  (3) mirror at full scale (43 moduli, instantons on): a real flux that is exactly null at z1 = i*tip, traced from
+    the null at z2 = 1.02 z1, must arrive back at z1."""
+    rng = np.random.default_rng(378); mm = FM.MM(np.full((1, 1, 1), 5.0), [50.0], -200)
+    f = rng.integers(-8, 9, (3000, 4)).astype(float); h = rng.integers(-8, 9, (3000, 4)).astype(float); tp = np.einsum('ij,ij->i', h, mm._S(f)); k = (tp > 0) & (tp <= 60)
+    z, tau, W0, res, em = FM.newton(mm, f[k], h[k], (rng.uniform(-.5, .5, k.sum()) + 1j*rng.uniform(.8, 2.5, k.sum()))[:, None])
+    i = int(np.nonzero((res < 1e-8) & (tau.imag > 0) & (em > 0))[0][0]); zv, tv, fv, hv = z[i], tau[i], f[k][i:i+1], h[k][i:i+1]
+    zs = zv + 0.05*(1 + 1j); A = system(mm, zs, tv); z1, tm, al = trace2(mm, A, fv, hv, zs); r1 = rel_res(mm, z1, fv, hv)[0][0]
+    ok1 = bool(al[0] and tm[0] == 1.0 and abs(z1[0, 0] - zv[0]) < 1e-6 and r1 < 1e-10)
+    v, _ = accept(mm, None, None, fv, hv, [1.0], z1, np.array([tv]), np.array([1.0]), np.array([np.inf]), np.array([1.0])); ok2 = len(v) == 0   # a row whose gate value is not passed is refused
+    D = np.load('cloud_runs/C375_mirror.npz'); Gv = json.load(open('cloud_runs/C375_gv.json')); m = FM.MMI(D['kap'], D['c2'], -72, np.array(Gv['Q'], float), np.array(Gv['N'], float)); L = 2*m.n + 2
+    za = 1j*D['tip']; Aa = system(m, za, 1j/GS_T); x = rng.normal(size=2*L); x0 = x - np.linalg.pinv(Aa) @ (Aa @ x)   # exact real null at za
+    zb = 1.02*za; Ab = system(m, zb, 1j/GS_T); z3, tm3, al3 = trace2(m, Ab, x0[None, :L], x0[None, L:], zb)
+    r3 = rel_res(m, z3, x0[None, :L], x0[None, L:])[0][0]; ok3 = bool(al3[0] and np.abs(z3[0] - za).max() < 1e-5*np.abs(za).max() and r3 < 1e-10)
+    return ok1 and ok2 and ok3, dict(quintic_planted=ok1, quintic_dz=float(abs(z1[0, 0] - zv[0])), gate_refuses=ok2, mirror_planted=ok3, mirror_reached_t=float(tm3[0]),
+                                      mirror_dz_rel=float(np.abs(z3[0] - za).max()/np.abs(za).max()), mirror_rel_res=float(r3))
+
+LAYERS = (0.6, 0.8, 1.0, 1.25, 1.5, 2.0, 3.0, 4.0)
+def _job(a): theta, d = a; return succession(theta, LAYERS if d > 0 else LAYERS[::-1])
+def run_succession():
+    t = time.time(); WIN = json.load(open('cloud_runs/C351_windows.json')); done, vac = [], []
+    jobs = [(th, d) for th in THETAS for d in (1, -1)]
+    with Pool(2) as P:
+        for r in P.imap_unordered(_job, jobs):
+            done.append({k: v for k, v in r.items() if k != 'vac'}); vac += r['vac']
+            json.dump(dict(seconds=round(time.time() - t), passes_done=len(done), of=len(jobs), accepted=len(vac), passes=done), open(PROG, 'w'), indent=1, default=float)
+            print(round(time.time() - t), r['theta'], r['direction'], [(x['s'], round(x['light_max'], 4), x['reached_end'], x['accepted']) for x in r['layers']], flush=True)
+    W, G = WIN['W0']['window'], WIN['g_s']['window']; band = [v for v in vac if W[0] <= v['W0'] <= W[1] and G[0] <= v['gs'] <= G[1]]
+    near = sorted(vac, key=lambda v: abs(np.log(v['W0']/WIN['W0']['record'])) + abs(np.log(v['gs']/WIN['g_s']['record'])))[:10]
+    verdict = 'PASS' if band else ('PARTIAL' if vac else 'MISS')
+    json.dump(dict(verdict=verdict, teeth=teeth(), accepted=len(vac), band=band[:20], nearest=near, passes=done, windows=WIN, seconds=round(time.time() - t)),
+              open('cloud_runs/C378_inverse_flux.json', 'w'), indent=1, default=float)
+    print('VERDICT', verdict, 'accepted', len(vac), 'band', len(band), flush=True)
+
+if __name__ == '__main__' and 'succession' in sys.argv: run_succession()
