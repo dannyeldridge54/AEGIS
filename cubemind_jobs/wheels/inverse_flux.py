@@ -87,3 +87,22 @@ if __name__ == '__main__':
     json.dump(dict(verdict=verdict, teeth=tt, candidates=sum(x['cands'] for x in res), converged=sum(x['conv'] for x in res), accepted=len(vac), band=band[:20], nearest=near,
                    targets=res, windows=WIN, seconds=round(time.time() - t)), open('cloud_runs/C378_inverse_flux.json', 'w'), indent=1, default=float)
     print('VERDICT', verdict, 'accepted', len(vac), 'band', len(band))
+
+# ---- C378 D1-D2 (Danny 20:56): start every candidate AT a null and trace it. The integer flux x is split into its exact null part x0 = x - A^+ A x (a real flux that solves
+# the vacuum equations exactly at (z*, tau*)) plus the small rest; the flux is then moved x(t) = x0 + t (x - x0), t: 0 -> 1, in steps, and the vacuum z(t) is followed
+# (Newton correction at every step). A path that keeps its residual small is 'catching light' and is traced to t = 1 (the integer flux). Residual is RELATIVE
+# (|D W| / (|G| |dPi|)): at the cone tip |Pi| ~ 2e6, so an absolute 1e-8 sits at machine precision (D1).
+def rel_res(m, z, f, h):
+    Da, Dt, tau, w, em = m.eqs(z, f, h); Pi, dPi = m.parts(z); G = f - tau[:, None]*h
+    sc = np.linalg.norm(G, axis=1)*np.abs(dPi).max((1, 2)); return np.maximum(np.abs(Da).max(1), np.abs(Dt))/np.where(sc > 0, sc, np.inf), tau, w, em
+
+def trace(m, A, f, h, zs, steps=40, it=6, keep=1e-6):
+    L = f.shape[1]; X = np.hstack([f, h]); X0 = X - (np.linalg.pinv(A) @ (A @ X.T)).T
+    z = np.repeat(zs[None], len(X), 0); alive = np.ones(len(X), bool); hist = []
+    for t in np.linspace(0, 1, steps + 1)[1:]:
+        Xt = X0 + t*(X - X0); idx = np.nonzero(alive)[0]
+        if not len(idx): break
+        zn = FM.newton(m, Xt[idx, :L], Xt[idx, L:], z[idx], iters=it)[0]; r = rel_res(m, zn, Xt[idx, :L], Xt[idx, L:])[0]
+        ok = np.isfinite(r) & (r < keep); z[idx[ok]] = zn[ok]; alive[idx[~ok]] = False; hist.append((round(float(t), 3), int(ok.sum())))
+    for _ in range(3): z[alive] = FM.newton(m, f[alive], h[alive], z[alive], iters=20)[0] if alive.any() else z[alive]
+    r, tau, w, em = rel_res(m, z, f, h); return z, tau, np.abs(w)/np.sqrt(np.where(em > 0, em, np.inf)), r, em, alive, hist
