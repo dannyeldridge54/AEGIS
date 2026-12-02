@@ -69,12 +69,58 @@ def teeth():
     r = {lv[l] for l in touch(C, 'quiver_onehost_lbu', st, 'Vol', base)}
     return one and (1 in r or 0 in r) and (len(names) - 1) in r, dict(assigned=len(lv), vol_levels=sorted(r))
 
+# ---- C353 (Danny 18:24): tie each level to the centre, then walk level to level and watch the axes turn and flip
+def jac_all(C, cand, st, base, strings, h=0.02):
+    import numpy as np
+    lights = sorted(base['scored']); J = np.zeros((len(lights), len(strings)))
+    def marg(e): return np.array([float(e['residuals'].get(l, {}).get('margin')) if isinstance(e['residuals'].get(l, {}).get('margin'), (int, float)) else 0.0 for l in lights])
+    for j, s in enumerate(strings):
+        if s.startswith('knob_'): C.glob = {}; up = C.evaluate(cand, dict(st, **{s: st[s]*math.exp(h)})); dn = C.evaluate(cand, dict(st, **{s: st[s]*math.exp(-h)}))
+        else: C.glob = {s: math.exp(h)}; up = C.evaluate(cand, st); C.glob = {s: math.exp(-h)}; dn = C.evaluate(cand, st)
+        J[:, j] = (marg(up) - marg(dn))/(2*h)
+    C.glob = {}; return lights, J
+
+def turning(cand='quiver_onehost_lbu', state_file='cloud_runs/C191_fitall_quiver_onehost_lbu.json', out='cloud_runs/C353_turning.json', k=3):
+    import numpy as np
+    from sieve import core as CO
+    C = CO.Core(); st = json.load(open(state_file))['state']; base = C.evaluate(cand, st); lv, names = levels(C, cand, base)
+    on = json.load(open('cloud_runs/C352_onion.json')) if os.path.exists('cloud_runs/C352_onion.json') else None
+    strings = sorted({s for s in (d['string'] for d in (on or {}).get('threads_4plus', []))} | {'Vol', 'm32', 'W0_m', 'gs_m'} |
+                     {kk for kk, v in st.items() if kk.startswith('knob_') and isinstance(v, (int, float)) and v} |
+                     {kk for kk in ('dD_p', 'dD_e', 'dD_a', 'xi_D', 'LamD_ratio', 'seq_power', 'quiver_higgs') if isinstance(base['dials'].get(kk), (int, float))})
+    lights, J = jac_all(C, cand, st, base, strings); ci = {s: i for i, s in enumerate(strings)}; per = []
+    for i, nm in enumerate(names):
+        rows = [r for r, l in enumerate(lights) if lv[l] == i]
+        if not rows: continue
+        U, S, Vt = np.linalg.svd(J[rows], full_matrices=False)
+        ax = []
+        for a in range(min(k, len(S))):
+            v = Vt[a]*np.sign(Vt[a][ci['Vol']] if abs(Vt[a][ci['Vol']]) > 1e-9 else (Vt[a][np.argmax(np.abs(Vt[a]))]))   # orient each axis by the centre (Vol) where it can
+            ax.append(dict(stiffness=float(S[a]), top=[(strings[j], round(float(v[j]), 3)) for j in np.argsort(-np.abs(v))[:5]], vec=v.tolist()))
+        cen = {s: float(np.sum(J[rows, ci[s]])) for s in ('Vol', 'm32') if s in ci}   # how the whole level leans when the centre breathes out
+        per.append(dict(level=nm, lights=len(rows), axes=ax, centre_lean=cen))
+    steps = []
+    for a, b in zip(per, per[1:]):
+        if not a['axes'] or not b['axes']: continue
+        va, vb = np.array(a['axes'][0]['vec']), np.array(b['axes'][0]['vec']); cos = float(va @ vb)
+        flips = [s for s in ('Vol', 'm32') if s in a['centre_lean'] and a['centre_lean'][s]*b['centre_lean'].get(s, 0) < 0]
+        steps.append(dict(frm=a['level'][:2], to=b['level'][:2], turn_deg=round(math.degrees(math.acos(min(1, abs(cos)))), 1), axis_flipped=cos < 0, centre_flips=flips))
+    res = dict(strings=strings, levels=[{kk: v for kk, v in p.items()} for p in per], steps=steps)
+    for p in res['levels']:
+        for a in p['axes']: a.pop('vec', None)
+    json.dump(res, open(out, 'w'), indent=1, default=float); return res
+
 if __name__ == '__main__':
     import sys, time; os.environ.setdefault('WHEEL_NORECORD', '1')
     if 'teeth' in sys.argv: print(teeth()); raise SystemExit
+    if 'turn' in sys.argv:
+        t = time.time(); r = turning()
+        for p in r['levels']: print('%-40s lights %3d | axis 1 %s | lean on centre %s' % (p['level'][:40], p['lights'], p['axes'][0]['top'][:3] if p['axes'] else '-', {k_: round(v, 2) for k_, v in p['centre_lean'].items()}))
+        for s_ in r['steps']: print('  %s -> %s : main axis turns %5.1f deg, flipped %s, centre flips %s' % (s_['frm'], s_['to'], s_['turn_deg'], s_['axis_flipped'], s_['centre_flips']))
+        print('seconds', round(time.time() - t, 1)); raise SystemExit
     t = time.time(); r = run()
     for x in r['levels']:
         if not x.get('lights'): print('%-60s (no lights)' % x['level'][:60]); continue
         print('%-55s lights %3d IN %3d | tied in %2d groups (largest %3d) | centre %3d knobs %3d nothing %2d | knobs: %s' % (x['level'][:55], x['lights'], x['IN'], x['ties_within'], x['largest_tie'], x['on_centre'], x['on_knobs'], x['on_nothing'], ','.join(x['knobs_entering'])))
     print('strings', r['n_strings'], '| threads through >= 4 levels:', [(d['string'], d['levels']) for d in r['threads_4plus'][:12]])
-    print('beginning-to-end threads:', r['full_thread'][:20]); print('seconds', round(time.time() - t, 1))
+    print('beginning-to-end threads:', r['full_thread'][:20]); turning(); print('seconds', round(time.time() - t, 1))   # C353: the turning runs with every onion job

@@ -1,0 +1,591 @@
+{
+ "strings": [
+  "LamD_ratio",
+  "Vol",
+  "W0_m",
+  "dD_a",
+  "dD_e",
+  "dD_p",
+  "gs_m",
+  "knob_B",
+  "knob_Li7",
+  "knob_MN2",
+  "knob_MN3",
+  "knob_OmegaL",
+  "knob_S8",
+  "knob_W0flux",
+  "knob_beta",
+  "knob_btau",
+  "knob_ckm13",
+  "knob_ckm23",
+  "knob_ckmd",
+  "knob_kappa",
+  "knob_pmns12",
+  "knob_pmns13",
+  "knob_q_down",
+  "knob_q_up",
+  "knob_tauY",
+  "knob_w0",
+  "knob_wa",
+  "knob_zD",
+  "knob_zGM",
+  "m32",
+  "nu_m3_knob",
+  "quiver_higgs",
+  "seq_power",
+  "xi_D"
+ ],
+ "levels": [
+  {
+   "level": "R1 at the Big Bang (strings, inflation, unification)",
+   "lights": 29,
+   "axes": [
+    {
+     "stiffness": 15.857856199266115,
+     "top": [
+      [
+       "knob_tauY",
+       1.0
+      ],
+      [
+       "LamD_ratio",
+       0.0
+      ],
+      [
+       "W0_m",
+       0.0
+      ],
+      [
+       "Vol",
+       0.0
+      ],
+      [
+       "dD_e",
+       0.0
+      ]
+     ]
+    },
+    {
+     "stiffness": 1.643509765873165,
+     "top": [
+      [
+       "Vol",
+       1.0
+      ],
+      [
+       "LamD_ratio",
+       0.0
+      ],
+      [
+       "W0_m",
+       0.0
+      ],
+      [
+       "dD_a",
+       0.0
+      ],
+      [
+       "dD_e",
+       0.0
+      ]
+     ]
+    },
+    {
+     "stiffness": 1.499999999999993,
+     "top": [
+      [
+       "m32",
+       1.0
+      ],
+      [
+       "LamD_ratio",
+       -0.0
+      ],
+      [
+       "W0_m",
+       -0.0
+      ],
+      [
+       "Vol",
+       -0.0
+      ],
+      [
+       "dD_e",
+       -0.0
+      ]
+     ]
+    }
+   ],
+   "centre_lean": {
+    "Vol": 0.7349999116354033,
+    "m32": -1.499999999999993
+   }
+  },
+  {
+   "level": "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+   "lights": 18,
+   "axes": [
+    {
+     "stiffness": 28.726528422665872,
+     "top": [
+      [
+       "knob_MN3",
+       0.904
+      ],
+      [
+       "nu_m3_knob",
+       -0.427
+      ],
+      [
+       "knob_S8",
+       -0.0
+      ],
+      [
+       "LamD_ratio",
+       -0.0
+      ],
+      [
+       "dD_e",
+       -0.0
+      ]
+     ]
+    },
+    {
+     "stiffness": 10.294763177072578,
+     "top": [
+      [
+       "knob_beta",
+       1.0
+      ],
+      [
+       "knob_Li7",
+       -0.0
+      ],
+      [
+       "knob_MN2",
+       -0.0
+      ],
+      [
+       "knob_B",
+       0.0
+      ],
+      [
+       "dD_p",
+       -0.0
+      ]
+     ]
+    },
+    {
+     "stiffness": 7.918471740707246,
+     "top": [
+      [
+       "seq_power",
+       0.986
+      ],
+      [
+       "m32",
+       -0.134
+      ],
+      [
+       "Vol",
+       0.095
+      ],
+      [
+       "knob_zGM",
+       -0.004
+      ],
+      [
+       "quiver_higgs",
+       -0.002
+      ]
+     ]
+    }
+   ],
+   "centre_lean": {
+    "Vol": 0.8168921078020253,
+    "m32": 0.8964558231404851
+   }
+  },
+  {
+   "level": "R3 the particles (soft masses, Higgs, flavour)",
+   "lights": 28,
+   "axes": [
+    {
+     "stiffness": 59.27237282015667,
+     "top": [
+      [
+       "knob_MN3",
+       0.676
+      ],
+      [
+       "knob_MN2",
+       -0.676
+      ],
+      [
+       "nu_m3_knob",
+       -0.292
+      ],
+      [
+       "quiver_higgs",
+       -0.0
+      ],
+      [
+       "knob_zGM",
+       0.0
+      ]
+     ]
+    },
+    {
+     "stiffness": 7.799042627972213,
+     "top": [
+      [
+       "seq_power",
+       0.986
+      ],
+      [
+       "m32",
+       -0.137
+      ],
+      [
+       "Vol",
+       0.1
+      ],
+      [
+       "knob_zGM",
+       -0.005
+      ],
+      [
+       "quiver_higgs",
+       -0.002
+      ]
+     ]
+    },
+    {
+     "stiffness": 4.1098597906631325,
+     "top": [
+      [
+       "knob_kappa",
+       0.983
+      ],
+      [
+       "knob_q_down",
+       -0.185
+      ],
+      [
+       "knob_ckmd",
+       0.011
+      ],
+      [
+       "knob_q_up",
+       0.001
+      ],
+      [
+       "Vol",
+       0.0
+      ]
+     ]
+    }
+   ],
+   "centre_lean": {
+    "Vol": 0.2678918120184254,
+    "m32": 0.5003824921581301
+   }
+  },
+  {
+   "level": "R4 nucleons and nuclei (proton, neutron, BBN)",
+   "lights": 21,
+   "axes": [
+    {
+     "stiffness": 38.77355931135681,
+     "top": [
+      [
+       "seq_power",
+       0.987
+      ],
+      [
+       "m32",
+       -0.127
+      ],
+      [
+       "Vol",
+       0.094
+      ],
+      [
+       "knob_q_down",
+       0.006
+      ],
+      [
+       "knob_q_up",
+       -0.005
+      ]
+     ]
+    },
+    {
+     "stiffness": 22.532351944380704,
+     "top": [
+      [
+       "knob_q_down",
+       0.796
+      ],
+      [
+       "knob_q_up",
+       -0.583
+      ],
+      [
+       "Vol",
+       0.162
+      ],
+      [
+       "seq_power",
+       -0.023
+      ],
+      [
+       "m32",
+       0.003
+      ]
+     ]
+    },
+    {
+     "stiffness": 6.2520762496289,
+     "top": [
+      [
+       "knob_Li7",
+       1.0
+      ],
+      [
+       "quiver_higgs",
+       -0.0
+      ],
+      [
+       "knob_zGM",
+       -0.0
+      ],
+      [
+       "gs_m",
+       0.0
+      ],
+      [
+       "knob_q_up",
+       -0.0
+      ]
+     ]
+    }
+   ],
+   "centre_lean": {
+    "Vol": 2.8747255822141327,
+    "m32": -10.88207390317475
+   }
+  },
+  {
+   "level": "R5 atoms and the dark wall",
+   "lights": 16,
+   "axes": [
+    {
+     "stiffness": 11.120416248350258,
+     "top": [
+      [
+       "dD_p",
+       1.0
+      ],
+      [
+       "dD_a",
+       0.023
+      ],
+      [
+       "dD_e",
+       0.02
+      ],
+      [
+       "xi_D",
+       -0.002
+      ],
+      [
+       "knob_S8",
+       -0.0
+      ]
+     ]
+    },
+    {
+     "stiffness": 5.1434223424133645,
+     "top": [
+      [
+       "Vol",
+       0.707
+      ],
+      [
+       "m32",
+       -0.707
+      ],
+      [
+       "W0_m",
+       -0.0
+      ],
+      [
+       "LamD_ratio",
+       -0.0
+      ],
+      [
+       "dD_e",
+       -0.0
+      ]
+     ]
+    },
+    {
+     "stiffness": 4.505507219201189,
+     "top": [
+      [
+       "knob_S8",
+       1.0
+      ],
+      [
+       "dD_a",
+       -0.0
+      ],
+      [
+       "dD_e",
+       -0.0
+      ],
+      [
+       "xi_D",
+       0.0
+      ],
+      [
+       "dD_p",
+       0.0
+      ]
+     ]
+    }
+   ],
+   "centre_lean": {
+    "Vol": 3.636948816826887,
+    "m32": -3.636948816826887
+   }
+  },
+  {
+   "level": "R6 the sky today",
+   "lights": 24,
+   "axes": [
+    {
+     "stiffness": 15696.095629818365,
+     "top": [
+      [
+       "dD_p",
+       1.0
+      ],
+      [
+       "dD_a",
+       -0.0
+      ],
+      [
+       "dD_e",
+       0.0
+      ],
+      [
+       "xi_D",
+       -0.0
+      ],
+      [
+       "seq_power",
+       -0.0
+      ]
+     ]
+    },
+    {
+     "stiffness": 79.59748619100394,
+     "top": [
+      [
+       "knob_wa",
+       0.938
+      ],
+      [
+       "knob_w0",
+       0.346
+      ],
+      [
+       "LamD_ratio",
+       -0.0
+      ],
+      [
+       "Vol",
+       0.0
+      ],
+      [
+       "dD_e",
+       0.0
+      ]
+     ]
+    },
+    {
+     "stiffness": 16.01532027669897,
+     "top": [
+      [
+       "knob_w0",
+       0.938
+      ],
+      [
+       "knob_wa",
+       -0.346
+      ],
+      [
+       "LamD_ratio",
+       0.0
+      ],
+      [
+       "Vol",
+       0.0
+      ],
+      [
+       "dD_e",
+       0.0
+      ]
+     ]
+    }
+   ],
+   "centre_lean": {
+    "Vol": 2.4850466428363305,
+    "m32": -4.5000000000001705
+   }
+  }
+ ],
+ "steps": [
+  {
+   "frm": "R1",
+   "to": "R2",
+   "turn_deg": 90.0,
+   "axis_flipped": false,
+   "centre_flips": [
+    "m32"
+   ]
+  },
+  {
+   "frm": "R2",
+   "to": "R3",
+   "turn_deg": 42.6,
+   "axis_flipped": false,
+   "centre_flips": []
+  },
+  {
+   "frm": "R3",
+   "to": "R4",
+   "turn_deg": 90.0,
+   "axis_flipped": false,
+   "centre_flips": [
+    "m32"
+   ]
+  },
+  {
+   "frm": "R4",
+   "to": "R5",
+   "turn_deg": 90.0,
+   "axis_flipped": false,
+   "centre_flips": []
+  },
+  {
+   "frm": "R5",
+   "to": "R6",
+   "turn_deg": 1.8,
+   "axis_flipped": false,
+   "centre_flips": []
+  }
+ ]
+}
