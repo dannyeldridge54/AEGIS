@@ -3769,3 +3769,12 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
   Top by the smallest g_s that fits room - 48 - cost/g_s: ead26 (route D, 0.079; rule Y = 1 but the O7-specific ring gives 0 - ring wins),
   w1-4-5-8-18d36 h(11,83) measured room 539, route C at the lead's combined cost 60 (assumed) -> g_s >= 0.122; w1-1-5-8-10d25 h(13,145) room 500 -> 0.133.
   Press next: authoritative ring gates (Y per O7, twin off the O7, base orbit) and the exact combined cost on w1-4-5-8-18d36.
+
+## C404 — press and grab: the pattern converges on the lead host
+- Exact per-O7 walk down the pluck: 3 hosts pass twin-off-O7 + O7-specific hypercharge + room + a base point: w3-3-5-16-24d51 x4 (room 307),
+  w1-8-9-13-22d53 x4 (room 184), and the lead a723 x2 (room 136, found independently - pipeline control).
+- Combined-vacuum closure check (generalised C394: base tau kills Omega components with chi_B = +1; leftovers need a base-induced mass partner):
+  control a723: 1 leftover, absorbed (shift along k3) - reproduces C394. w3-3-5-16-24 (n 238): 37 leftovers, 16 unabsorbed; w1-8-9-13-22 (n 200):
+  20 leftovers, 7 unabsorbed -> no linear-order combined vacuum at their symmetric points.
+- Verdict: of every host checked, only the lead a723 carries twin + hypercharge + room + a closing vacuum. Remaining gap = the budget on the lead:
+  N x g_s = 60 vs room_left 88 -> g_s >= 0.68 (board 0.12; gauge fits G04 allow 0.29-0.44). Levers: cheaper base flux, cheaper quiver walls, or g_s.
