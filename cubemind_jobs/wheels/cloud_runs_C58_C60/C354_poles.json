@@ -9,15 +9,15 @@
   "scales"
  ],
  "seconds": {
-  "knobmap": 12.0,
-  "axes": 4.4,
-  "cube": 52.3,
-  "census": 1.8,
-  "onion": 5.4,
+  "knobmap": 10.6,
+  "axes": 4.3,
+  "cube": 49.6,
+  "census": 1.9,
+  "onion": 4.0,
   "turning": 0.5,
-  "scales": 6.6
+  "scales": 4.8
  },
- "total": 83.2,
+ "total": 75.6,
  "memo_hits": 188262,
  "calls": 195228
 }
