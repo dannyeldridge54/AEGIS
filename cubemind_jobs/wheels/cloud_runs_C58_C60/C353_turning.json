@@ -37,7 +37,7 @@
  ],
  "levels": [
   {
-   "level": "P1 strings and inflation (before any matter)",
+   "level": "R1 at the Big Bang (strings, inflation, unification)",
    "lights": 29,
    "axes": [
     {
@@ -122,7 +122,7 @@
    }
   },
   {
-   "level": "P2 reheating: hot plasma of everything, heavy neutrinos",
+   "level": "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
    "lights": 18,
    "axes": [
     {
@@ -207,11 +207,36 @@
    }
   },
   {
-   "level": "P3 the electroweak plasma (before electricity and magnetism separate)",
-   "lights": 12,
+   "level": "R3 the particles (soft masses, Higgs, flavour)",
+   "lights": 28,
    "axes": [
     {
-     "stiffness": 7.799042264183446,
+     "stiffness": 59.27237282015667,
+     "top": [
+      [
+       "knob_MN3",
+       0.676
+      ],
+      [
+       "knob_MN2",
+       -0.676
+      ],
+      [
+       "nu_m3_knob",
+       -0.292
+      ],
+      [
+       "quiver_higgs",
+       -0.0
+      ],
+      [
+       "knob_zGM",
+       0.0
+      ]
+     ]
+    },
+    {
+     "stiffness": 7.799042627972213,
      "top": [
       [
        "seq_power",
@@ -236,92 +261,7 @@
      ]
     },
     {
-     "stiffness": 2.60779263681517,
-     "top": [
-      [
-       "m32",
-       -0.776
-      ],
-      [
-       "Vol",
-       0.518
-      ],
-      [
-       "knob_zGM",
-       -0.286
-      ],
-      [
-       "seq_power",
-       -0.162
-      ],
-      [
-       "quiver_higgs",
-       -0.143
-      ]
-     ]
-    },
-    {
-     "stiffness": 1.9999987639142793,
-     "top": [
-      [
-       "knob_zD",
-       1.0
-      ],
-      [
-       "m32",
-       -0.001
-      ],
-      [
-       "Vol",
-       0.0
-      ],
-      [
-       "seq_power",
-       -0.0
-      ],
-      [
-       "knob_zGM",
-       -0.0
-      ]
-     ]
-    }
-   ],
-   "centre_lean": {
-    "Vol": 0.23421631843472956,
-    "m32": 0.5003824921581301
-   }
-  },
-  {
-   "level": "P4 electromagnetism on: quark-gluon plasma",
-   "lights": 19,
-   "axes": [
-    {
-     "stiffness": 59.27237282015663,
-     "top": [
-      [
-       "knob_MN3",
-       0.676
-      ],
-      [
-       "knob_MN2",
-       -0.676
-      ],
-      [
-       "nu_m3_knob",
-       -0.292
-      ],
-      [
-       "m32",
-       0.0
-      ],
-      [
-       "dD_p",
-       -0.0
-      ]
-     ]
-    },
-    {
-     "stiffness": 4.109859789946717,
+     "stiffness": 4.1098597906631325,
      "top": [
       [
        "knob_kappa",
@@ -344,44 +284,19 @@
        0.0
       ]
      ]
-    },
-    {
-     "stiffness": 1.3627755342623125,
-     "top": [
-      [
-       "knob_q_down",
-       0.726
-      ],
-      [
-       "knob_ckmd",
-       -0.673
-      ],
-      [
-       "knob_kappa",
-       0.144
-      ],
-      [
-       "knob_q_up",
-       0.002
-      ],
-      [
-       "Vol",
-       0.0
-      ]
-     ]
     }
    ],
    "centre_lean": {
-    "Vol": -0.027241081543960544,
-    "m32": 0.11792609682537147
+    "Vol": 0.2678918120184254,
+    "m32": 0.5003824921581301
    }
   },
   {
-   "level": "P5 crystallised: quarks bind into protons and neutrons (QCD)",
-   "lights": 18,
+   "level": "R4 nucleons and nuclei (proton, neutron, BBN)",
+   "lights": 21,
    "axes": [
     {
-     "stiffness": 38.77355323990458,
+     "stiffness": 38.77355931135681,
      "top": [
       [
        "seq_power",
@@ -406,7 +321,7 @@
      ]
     },
     {
-     "stiffness": 22.53234991810475,
+     "stiffness": 22.532351944380704,
      "top": [
       [
        "knob_q_down",
@@ -431,38 +346,38 @@
      ]
     },
     {
-     "stiffness": 6.252076249628901,
+     "stiffness": 6.2520762496289,
      "top": [
       [
        "knob_Li7",
        1.0
       ],
       [
-       "gs_m",
+       "quiver_higgs",
        -0.0
       ],
       [
-       "knob_B",
+       "knob_zGM",
+       -0.0
+      ],
+      [
+       "gs_m",
        0.0
       ],
       [
-       "dD_p",
-       0.0
-      ],
-      [
-       "dD_a",
-       0.0
+       "knob_q_up",
+       -0.0
       ]
      ]
     }
    ],
    "centre_lean": {
-    "Vol": 2.935642157341789,
-    "m32": -11.00000000000012
+    "Vol": 2.8747255822141327,
+    "m32": -10.88207390317475
    }
   },
   {
-   "level": "P7 plasma -> neutral gas: atoms (recombination), dark atoms",
+   "level": "R5 atoms and the dark wall",
    "lights": 16,
    "axes": [
     {
@@ -547,7 +462,7 @@
    }
   },
   {
-   "level": "P8 the cold, clumped sky today",
+   "level": "R6 the sky today",
    "lights": 24,
    "axes": [
     {
@@ -634,8 +549,8 @@
  ],
  "steps": [
   {
-   "frm": "P1",
-   "to": "P2",
+   "frm": "R1",
+   "to": "R2",
    "turn_deg": 90.0,
    "axis_flipped": false,
    "centre_flips": [
@@ -643,41 +558,31 @@
    ]
   },
   {
-   "frm": "P2",
-   "to": "P3",
+   "frm": "R2",
+   "to": "R3",
+   "turn_deg": 42.6,
+   "axis_flipped": false,
+   "centre_flips": []
+  },
+  {
+   "frm": "R3",
+   "to": "R4",
+   "turn_deg": 90.0,
+   "axis_flipped": false,
+   "centre_flips": [
+    "m32"
+   ]
+  },
+  {
+   "frm": "R4",
+   "to": "R5",
    "turn_deg": 90.0,
    "axis_flipped": false,
    "centre_flips": []
   },
   {
-   "frm": "P3",
-   "to": "P4",
-   "turn_deg": 90.0,
-   "axis_flipped": true,
-   "centre_flips": [
-    "Vol"
-   ]
-  },
-  {
-   "frm": "P4",
-   "to": "P5",
-   "turn_deg": 90.0,
-   "axis_flipped": true,
-   "centre_flips": [
-    "Vol",
-    "m32"
-   ]
-  },
-  {
-   "frm": "P5",
-   "to": "P7",
-   "turn_deg": 90.0,
-   "axis_flipped": true,
-   "centre_flips": []
-  },
-  {
-   "frm": "P7",
-   "to": "P8",
+   "frm": "R5",
+   "to": "R6",
    "turn_deg": 1.8,
    "axis_flipped": false,
    "centre_flips": []
