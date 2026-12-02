@@ -10,10 +10,11 @@ class MM:
         self.k = np.asarray(kap, float); self.n = self.k.shape[0]; self.c2 = np.asarray(c2, float)
         d = np.array([self.k[a, a, b] for a in range(self.n) for b in range(self.n)]).reshape(self.n, self.n)
         self.A = (np.mod(d, 2)/2); self.A = (self.A + self.A.T)/2; self.b = self.c2/24; self.xi = -Z3*chi/(2*(2j*math.pi)**3)
-        N = self.n + 1; self.S = np.block([[np.zeros((N, N)), np.eye(N)], [-np.eye(N), np.zeros((N, N))]])
+        N = self.n + 1; self.S = np.block([[np.zeros((N, N)), np.eye(N)], [-np.eye(N), np.zeros((N, N))]]); self.N = N
+        self.Kmat = self.k.reshape(self.n*self.n, self.n)   # C351 speed: kappa contraction as one BLAS matmul (z @ Kmat.T) instead of einsum
     def parts(self, z):
         """z (B, n) complex -> Pi (B, 2n+2), dPi (B, n, 2n+2)"""
-        kz = np.einsum('abc,ic->iab', self.k, z); kzz = np.einsum('iab,ib->ia', kz, z); kzzz = np.einsum('ia,ia->i', kzz, z)
+        B_ = len(z); kz = (z @ self.Kmat.T).reshape(B_, self.n, self.n); kzz = np.einsum('iab,ib->ia', kz, z); kzzz = np.einsum('ia,ia->i', kzz, z)
         Az = z @ self.A.T; F = -kzzz/6 + 0.5*np.einsum('ia,ia->i', Az, z) + z @ self.b + self.xi
         Fa = -kzz/2 + Az + self.b; F0 = 2*F - np.einsum('ia,ia->i', z, Fa)
         Pi = np.concatenate([np.ones((len(z), 1)), z, F0[:, None], Fa], 1)
@@ -22,26 +23,34 @@ class MM:
         B, n = z.shape; dPi = np.zeros((B, n, 2*n + 2), complex)
         dPi[:, :, 1:n + 1] = np.eye(n)[None]; dPi[:, :, n + 1] = dF0; dPi[:, :, n + 2:] = dFab
         return Pi, dPi
+    def _S(self, X):   # X @ S.T for the block pairing S = [[0, I], [-I, 0]]: a signed swap, no matmul
+        N = self.N; return np.concatenate([X[..., N:], -X[..., :N]], -1)
     def eqs(self, z, f, h):
-        Pi, dPi = self.parts(z); SP = Pi @ self.S.T; fP, hP = np.einsum('ij,ij->i', f, SP), np.einsum('ij,ij->i', h, SP)
+        Pi, dPi = self.parts(z); SP = self._S(Pi); fP, hP = np.einsum('ij,ij->i', f, SP), np.einsum('ij,ij->i', h, SP)
         tau = np.conj(fP/hP); G = f - tau[:, None]*h; w = np.einsum('ij,ij->i', G, SP)
         em = 1j*np.einsum('ij,ij->i', np.conj(Pi), SP)
-        SdP = np.einsum('iak,lk->ial', dPi, self.S); Ka = -(1j*np.einsum('ij,iaj->ia', np.conj(Pi), SdP))/em[:, None]
+        SdP = self._S(dPi); Ka = -(1j*np.einsum('ij,iaj->ia', np.conj(Pi), SdP))/em[:, None]
         Da = np.einsum('ij,iaj->ia', G, SdP) + w[:, None]*Ka
         Dt = -hP - w/(tau - np.conj(tau)); return Da, Dt, tau, w, em.real
 
-def newton(m, f, h, z0, iters=40, eps=1e-7, cap=0.3):
-    z = z0.astype(complex).copy(); B, n = z.shape
+def newton(m, f, h, z0, iters=40, eps=1e-7, cap=0.3, tol=1e-10):
+    """batched Newton; the 2n finite-difference columns of every sample are evaluated in ONE call (C351 speed); converged rows stop early"""
+    z = z0.astype(complex).copy(); B, n = z.shape; E = np.concatenate([np.eye(n), 1j*np.eye(n)])*eps   # (2n, n) perturbations
+    act = np.ones(B, bool)
     for it in range(iters):
-        D = m.eqs(z, f, h)[0]; g = np.concatenate([D.real, D.imag], 1)
-        J = np.zeros((B, 2*n, 2*n))
-        for a in range(n):
-            for part, dz in ((a, eps), (n + a, 1j*eps)):
-                zz = z.copy(); zz[:, a] += dz; Dp = m.eqs(zz, f, h)[0]; J[:, :, part] = (np.concatenate([Dp.real, Dp.imag], 1) - g)/eps
+        idx = np.nonzero(act)[0]
+        if not len(idx): break
+        za, fa, ha = z[idx], f[idx], h[idx]; b = len(idx)
+        D = m.eqs(za, fa, ha)[0]; g = np.concatenate([D.real, D.imag], 1)
+        done = np.abs(g).max(1) < tol; act[idx[done]] = False
+        zz = (za[:, None, :] + E[None]).reshape(b*2*n, n)
+        Dp = m.eqs(zz, np.repeat(fa, 2*n, 0), np.repeat(ha, 2*n, 0))[0].reshape(b, 2*n, n)
+        J = (np.concatenate([Dp.real, Dp.imag], 2) - g[:, None, :]).transpose(0, 2, 1)/eps
         try: step = np.linalg.solve(J, g[..., None])[..., 0]
-        except np.linalg.LinAlgError: step = np.linalg.lstsq(J[0], g[0], rcond=None)[0][None]*0
-        nr = np.linalg.norm(step, axis=1, keepdims=True); step = np.where(nr > cap, step*cap/np.maximum(nr, 1e-300), step)
-        z = z - (step[:, :n] + 1j*step[:, n:])
+        except np.linalg.LinAlgError: step = np.stack([np.linalg.lstsq(J[i], g[i], rcond=None)[0] for i in range(b)])
+        capb = cap*np.maximum(1.0, np.abs(za).max(1, keepdims=True))   # C351 D1: the step cap scales with |z| (data: |Im z| ~ 150 at the cone tip, a fixed 0.3 cap could not move)
+        nr = np.linalg.norm(step, axis=1, keepdims=True); step = np.where(nr > capb, step*capb/np.maximum(nr, 1e-300), step)
+        step[done] = 0; z[idx] = za - (step[:, :n] + 1j*step[:, n:])
     Da, Dt, tau, w, em = m.eqs(z, f, h); res = np.maximum(np.abs(Da).max(1), np.abs(Dt))
     return z, tau, np.abs(w)/np.sqrt(np.where(em > 0, em, np.inf)), res, em
 

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 17:56",
+ "generated": "2026-12-01 17:59",
  "candidates": {
   "quiver_onehost_lbu": {
    "score": 8,
@@ -15,11 +15,11 @@
     "n_pulls": 34,
     "edge_expected": 1.4551999999999998,
     "centre_only_sigma": {
-     "W0": 4.5304111105518645,
-     "g_s": 0.18742584835131768,
+     "W0": 4.530411107673598,
+     "g_s": 0.18742584829318767,
      "lamHD": Infinity,
      "mp_scale": Infinity,
-     "p": 39.58160134714002,
+     "p": 39.581601322855,
      "theta2_D": Infinity,
      "thread_amp": Infinity
     }
