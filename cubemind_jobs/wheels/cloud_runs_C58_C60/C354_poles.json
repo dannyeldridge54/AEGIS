@@ -3,21 +3,15 @@
   "knobmap",
   "axes",
   "cube",
-  "census",
-  "onion",
-  "turning",
-  "scales"
+  "census"
  ],
  "seconds": {
-  "knobmap": 8.4,
-  "axes": 4.2,
-  "cube": 40.4,
-  "census": 1.6,
-  "onion": 3.7,
-  "turning": 0.4,
-  "scales": 4.5
+  "knobmap": 8.2,
+  "axes": 4.4,
+  "cube": 49.7,
+  "census": 2.7
  },
- "total": 63.2,
- "memo_hits": 520893,
- "calls": 543984
+ "total": 65.0,
+ "memo_hits": 422959,
+ "calls": 442932
 }

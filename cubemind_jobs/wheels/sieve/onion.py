@@ -7,9 +7,15 @@ Teeth: every scored light gets exactly one level; the volume (Vol) reaches both 
 import json, math, os
 H = 0.05
 
+# C358 (Danny 18:39): the states of matter as the layers - each boundary is a real change of state of the plasma (temperature in GeV)
+PHASES = [[1e15, 'P1 strings and inflation (before any matter)'], [1e9, 'P2 reheating: hot plasma of everything, heavy neutrinos'],
+          [160.0, 'P3 the electroweak plasma (before electricity and magnetism separate)'], [0.15, 'P4 electromagnetism on: quark-gluon plasma'],
+          [1e-3, 'P5 crystallised: quarks bind into protons and neutrons (QCD)'], [1e-6, 'P6 nuclei form (BBN), electrons and positrons annihilate'],
+          [1e-11, 'P7 plasma -> neutral gas: atoms (recombination), dark atoms'], [0.0, 'P8 the cold, clumped sky today']]
+RINGS = 'epoch'   # toggle: 'epoch' (the board's 6 rings) or 'phases' (the states of matter)
 def levels(C, cand, base):
     cfg = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'wheel_config.json')))
-    T, rings = cfg['epoch_T_GeV'], cfg['epoch_rings']
+    T, rings = cfg['epoch_T_GeV'], (PHASES if RINGS == 'phases' else cfg['epoch_rings'])
     def ring(T_):
         if T_ is None: return 0
         for i, (t0, _) in enumerate(rings, 1):
@@ -113,6 +119,7 @@ def turning(cand='quiver_onehost_lbu', state_file='cloud_runs/C191_fitall_quiver
 if __name__ == '__main__':
     import sys, time; os.environ.setdefault('WHEEL_NORECORD', '1')
     if 'teeth' in sys.argv: print(teeth()); raise SystemExit
+    if 'phases' in sys.argv: RINGS = 'phases'
     if 'turn' in sys.argv:
         t = time.time(); r = turning()
         for p in r['levels']: print('%-40s lights %3d | axis 1 %s | lean on centre %s' % (p['level'][:40], p['lights'], p['axes'][0]['top'][:3] if p['axes'] else '-', {k_: round(v, 2) for k_, v in p['centre_lean'].items()}))
