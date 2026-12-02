@@ -6,10 +6,10 @@ import fluxmm as FM
 _D = np.load(sys.argv[1] if len(sys.argv) > 1 and sys.argv[1].endswith('.npz') else 'cloud_runs/C375_mirror.npz')   # mirror kappa (43 toric), c2, Kahler-cone hyperplanes, stretched-cone tip
 KAP, C2, H, TIP = _D['kap'], _D['c2'], _D['H'], _D['tip']
 _G = json.load(open('cloud_runs/C375_gv.json')); GQ, GN = np.array(_G['Q'], float), np.array(_G['N'], float); CONE = 0.5
-WIN = json.load(open('cloud_runs/C351_windows.json')); BUDGET = 20*60; B = 120
+WIN = json.load(open('cloud_runs/C351_windows.json')); BUDGET = 20*60; B = 40   # C376: smaller batches keep both cores busy
 
 def batch(seed):
-    m = FM.MMI(KAP, C2, -72, GQ, GN); n = m.n; rng = np.random.default_rng(seed); L = 2*n + 2
+    m = FM.MMI(KAP, C2, -72, GQ, GN); n = m.n; PCP = FM.cp_map_mm(m, im_base=TIP); rng = np.random.default_rng(seed); L = 2*n + 2
     f = np.zeros((4*B, L)); h = np.zeros((4*B, L))
     for M_ in (f, h):
         for i in range(len(M_)):
@@ -29,17 +29,19 @@ def batch(seed):
         if m.inst_size(z[i:i+1])[0] > 0.1: rej['instantons_uncontrolled'] = rej.get('instantons_uncontrolled', 0) + 1; continue
         gs = 1/tau[i].imag
         if not (0 < gs < 1): rej['gs'] += 1; continue
-        out.append(dict(N=float(tp[i]), W0=float(W0[i]), gs=float(gs), cone_min=cone, f=f[i].tolist(), h=h[i].tolist()))
+        f2, h2, z2, t2 = FM.cp_partner_mm(m, PCP, f[i], h[i], z[i], tau[i]); Dt2 = m.eqs(z2[None], f2[None], h2[None])
+        twin = bool(np.allclose(f2, np.round(f2)) and np.allclose(h2, np.round(h2)) and max(np.abs(Dt2[0]).max(), abs(Dt2[1][0])) < 1e-6)   # C376: the opposite-turn twin must also be a vacuum
+        out.append(dict(N=float(tp[i]), W0=float(W0[i]), gs=float(gs), cone_min=cone, f=f[i].tolist(), h=h[i].tolist(), twin_ok=twin))
     return dict(tried=len(f), conv=int(conv.sum()), rej=rej, vac=out)
 
 if __name__ == '__main__':
     t = time.time(); tot = dict(tried=0, conv=0); rej = {}; vac = []; seed = 375000
     with Pool(2) as P:
         while time.time() - t < BUDGET:
-            for r in P.map(batch, [seed, seed + 1]):
+            for r in P.imap_unordered(batch, range(seed, seed + 8)):
                 tot['tried'] += r['tried']; tot['conv'] += r['conv']; vac += r['vac']
                 for k, v in r['rej'].items(): rej[k] = rej.get(k, 0) + v
-            seed += 2; print(round(time.time() - t), tot, rej, 'accepted', len(vac), flush=True)
+            seed += 8; print(round(time.time() - t), tot, rej, 'accepted', len(vac), flush=True)
             json.dump(dict(seconds=round(time.time() - t), budget=BUDGET, **tot, rejected=rej, accepted=len(vac), best=sorted(vac, key=lambda v: abs(np.log(v['W0']/WIN['W0']['record'])))[:3]),
                       open('cloud_runs/C375_progress.json', 'w'), indent=1, default=float)   # live progress on disk (Danny 17:55), readable any time
     W, G = WIN['W0']['window'], WIN['g_s']['window']

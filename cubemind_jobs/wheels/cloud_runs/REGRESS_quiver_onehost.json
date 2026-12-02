@@ -4,7 +4,7 @@
  "helpers": "fa0485c8a153",
  "units": {
   "U1": {
-   "version": "538f23e91944",
+   "version": "6eeddcec1493",
    "out": {
     "E_32": 8.89274510039729,
     "P": 7.298308147307765
@@ -375,7 +375,7 @@
    }
   },
   "U77": {
-   "version": "973b9f1a62eb",
+   "version": "cc21ab1e4d4d",
    "out": {
     "gw_omega_nHz": 7.65990225e-19,
     "gw_omega_25Hz": 2.1473938056344214e-23,
@@ -481,7 +481,7 @@
    }
   },
   "U55": {
-   "version": "025e9495d8a6",
+   "version": "d290e9e6cb48",
    "out": {
     "light_knob_up": 1.0,
     "light_knob_down": 1.0,
@@ -530,7 +530,7 @@
    }
   },
   "U42": {
-   "version": "b62a2362eff9",
+   "version": "35dc4c0680ab",
    "out": {
     "chi2_f": 181.3494235750825,
     "k_f": 11.0,
@@ -721,7 +721,7 @@
    }
   },
   "U12h": {
-   "version": "3ed8f8d87a23",
+   "version": "b49b7f986aa0",
    "out": {
     "tanb_Higgs": 1.1456392676393063,
     "mu_needed": 0.7901401981746685,
@@ -793,7 +793,7 @@
    }
   },
   "U24": {
-   "version": "0fcf42b82424",
+   "version": "160721985c72",
    "out": {
     "g_dec": 106.75,
     "dN_dark": 0.3703468376038558,
@@ -831,7 +831,7 @@
    }
   },
   "U16": {
-   "version": "a7908ac0046b",
+   "version": "d2f4f78a4567",
    "out": {
     "eps": 0.16586373008646255,
     "light_pattern": 0.0
@@ -878,7 +878,7 @@
    }
   },
   "U20": {
-   "version": "62755671aad3",
+   "version": "f94da31f30b1",
    "out": {
     "m_p": 916.0570792682616,
     "light_mp": 0.0
@@ -927,7 +927,7 @@
    }
   },
   "U76": {
-   "version": "5b1cadeff8e4",
+   "version": "2a7ed2a5d009",
    "out": {
     "cmb_dchi2": -1.0,
     "cmb_stale": 1.0,

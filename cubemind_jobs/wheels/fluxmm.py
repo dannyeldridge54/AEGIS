@@ -112,3 +112,13 @@ def teeth_inst():
         dW = (W(z + dz) - W(z - dz))/(2*e); dK = ((Km(z + dz) - Km(z - dz)) - 1j*(Km(z + 1j*dz) - Km(z - 1j*dz)))/(4*e); num.append(dW + dK*W(z))
     rel = float(np.max(np.abs(np.array(num) - Da[0]))/np.max(np.abs(Da[0])))
     return same and rel < 1e-6, dict(no_gv_equals_LCS=bool(same), derivative_check=rel)
+
+# ---- C376 for every modulus at once: the opposite turn z -> -conj z on the multi-moduli periods (integer map found from the periods themselves)
+def cp_map_mm(m, seed=376, im_base=None):
+    rng = np.random.default_rng(seed); L = 2*m.n + 2
+    im = (im_base[None]*rng.uniform(1.0, 2.0, (L + 6, 1))) if im_base is not None else rng.uniform(0.8, 2.0, (L + 6, m.n))   # inside the cone when instantons are on
+    zs = rng.uniform(-.4, .4, (L + 6, m.n)) + 1j*im
+    A = np.conj(m.parts(zs)[0]); B = m.parts(-np.conj(zs))[0]; P = np.linalg.lstsq(A, B, rcond=None)[0].T.real
+    return np.round(P) if np.allclose(P, np.round(P), atol=1e-6) else None
+def cp_partner_mm(m, P, f, h, z, tau):
+    SP = m.S @ P; return np.linalg.solve(SP.T, m.S.T @ f), np.linalg.solve(SP.T, -(m.S.T @ h)), -np.conj(z), -np.conj(tau)
