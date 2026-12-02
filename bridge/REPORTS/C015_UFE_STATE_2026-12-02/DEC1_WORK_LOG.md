@@ -1,0 +1,362 @@
+# Every result commit on 1 Dec 2026 (CT), newest first — the full record of yesterday's work (runner cycle commits left out)
+
+Branch cloud-C58-C60. Each line: time (CT) and the commit subject. Locked rules and results for each C-number are in field_tests/rules/.
+
+- 23:01 C378: flux vacua by construction - Hodge/IASD lattice, derived anchors (g_s, W0), board-tied sieve, arclength tracer with fold/conifold/leap catchers, flop-wall continuation (polylog_c, MMIC), exact Jacobian, endgame; C375 result recorded
+- 20:48 C375 D5: flux solver ~7x faster (matmul instanton terms, adaptive series, stall drop); search ~9x throughput
+- 20:43 C376 D4 twin checks for all moduli with instantons; C377 throat turned inward/mirror with catchers (nothing caught at this order)
+- 20:40 C376: opposite-turn twin vacua (exact symmetry) and the conifold pinch - 16 throats lift LVS within x10; T47-T48
+- 20:31 C375 D2: leading instantons from the 46 lines inside the mirror's 37 del Pezzo cycles; solver guard; search running
+- 20:19 C375 in progress: instanton-corrected flux solver (T46), directional GV grading, search script
+- 19:56 Set aside: off-LCS flux solve (Danny: can it)
+- 19:42 Runner cycle outputs
+- 19:42 C373 dimension ladder (CY1-CY4), C374 blow-up family map; flavour wall stated; T44-T45
+- 19:39 C369-C372: dark families (U81), rigorous zero count (all zeros to T=1000 on the line), 16 reflexive polygons by search, CLM blow-up framework; T40-T43; 42/42
+- 19:23 C368: hexagon three-fold rule across families - leptons only
+- 19:21 C367: two disjoint dP3 cycles - one quiver, one inflaton (PASS)
+- 19:18 C366: coupled_beta is a reported string (read by the reported binding unit); teeth all PASS
+- 19:17 C366: U80 the field binding proton, neutron and dark proton (reported); mirror ratio ~1e6
+- 19:15 C365: vacuum-energy ledger (U79, reported) tied to centre/dark/time; tie search at chance; T39; 38/38
+- 19:10 C364: scalar axion tied to the coupled field + drifting dark side (rail, off: net worse on the board); T38
+- 19:08 C362 shapes/growing coupling MISS (3 lights block); C363 dark-proton drift through time, centre-out/out-in; T37
+- 18:57 C361: coupled field on the board's lights - MISS (best breaks sound, drift, coupled)
+- 18:55 C360: explicit coupled quintessence - MISS under the 1% lock (best 1.26% at |beta| = 0.066)
+- 18:52 C342 correction: coupled-DE MISS withdrawn (2611.12792 gives beta ~0.05 < CMB 0.073); neutron beam status; comparison branches kept
+- 18:50 C359 pass 3: background jobs start after the cycle's checks; cycle 114 -> 61 s
+- 18:47 C359 pass 2: cube orientations on every core (48 -> 23 s, identical); teeth stays serial (measured)
+- 18:44 C359: tests and controls run on every core (45 s -> 17 s); 35/35, 45 controls PASS
+- 18:40 C358: onion by states of matter - main axis turns at every change of state
+- 18:37 C357: geometry ladder from the centre point outward, mirror inside-out duality; T36
+- 18:35 C355 universal scale toggles + every-number scale map (onion leaf skip); C356 rigorous ball-arithmetic layer, 79 zeros proven on the line to T=200; T34-T35
+- 18:28 C354: pole maps in one shared container (2.5x faster); 32/32 tests
+- 18:25 C353: level-to-level turning of the board's axes (onion job)
+- 18:23 C351 multi-moduli flux solve: MISS (LCS tadpole wall); C352 onion ladder - ties within and across every level; T32-T33
+- 17:38 C350: instanton exponent across every orientifold flip - a = 2pi supported on the host's off-O7 dP3s; T31
+- 17:28 C349: del Pezzo scan of the host - four dP3 cycles in every phase support the C344 inflaton cycle; T30
+- 17:25 C348: string census over every knob with chance control; job + T29
+- 17:22 C347: the cube - split/flip/turn of the dark half, middle and shells, refit after each move; job + T28
+- 17:14 C346: multi-axial probe (all knobs, every principal direction, in and out); pole maps run on their own as jobs; T27
+- 17:12 C344 adopted (LVS barrier IN, 134/136); C345 balance: job cap+priority, CMB reuse/warm-start/memo, probes through core with rails, intake F5 stepping, auto-sync of results; T24-T26; 25/25
+- 17:03 C344: attach search, CMB-pending fix, 18x probe speed-up, reheating rule fix, loop inflation on host numbers (rail, off); T23; 22/22
+- 16:43 C342 weave/twist + coupled-DE MISS; C343 stepper (place, twist, connect, contain) with T22 teeth
+- 16:37 C341: knob map — every knob traced to its parts, edge-probed, grown to closure; T21 teeth
+- 16:34 C340: single-tie knob test (what each untriangulated knob ties to)
+- 16:31 C339: multi-light knobs triangulated - every one has a common crossing (no internal tension)
+- 16:28 C338 rule scan MISS (19/20 hits vs chance 19.2: brute force fits anything)
+- 16:28 PREREG C338: candidate-rule scan for every knob vs chance (locked)
+- 16:25 C337: hypercharge cycle from string loops - 71.7 vs 80.8-85.4 (MISS by 11%; needs C_KK = 1.10-1.14, natural)
+- 16:25 PREREG C337: hypercharge cycle from string loops with natural coefficients (locked)
+- 16:21 C336 mass-varying neutrinos MISS (w ~ -1)
+- 16:21 PREREG C336: mass-varying neutrinos for the dark-energy drift (locked)
+- 16:17 C335: mu-tau mirror fixes theta23 = 45 deg and delta_CP = 270 deg - PASS, adopted (24 -> 22 knobs)
+- 16:16 PREREG C335: mu-tau mirror for the neutrino twist (locked)
+- 16:11 C333 MISS recorded; C334 neutrino/neutron poll - none of those dials moves the last three EDGE lights
+- 16:10 C333 dark-atom drift MISS (same as constant exchange; the thread starts too soft)
+- 16:09 PREREG C333: dark-energy drift tied to the dark atoms' clumping (locked)
+- 16:03 Remove the three-slits lens (C332, L12) at Danny's request
+- 16:03 C332: three-slits lens (past, present, future) woven through the centre; lens L12
+- 15:54 UFE v1 frozen release: 133/136 IN, 24 fitted knobs, all tests pass
+- 15:40 Runner sync: regenerated sieve outputs
+- 15:39 C331: hidden condensate at sqrt(m_soft M_s) PASS, adopted (24 knobs); tau_Y and dark-energy balance MISS; T20
+- 15:38 PREREG C331: balance points for the loose threads (condensate, hypercharge cycle, dark energy), locked
+- 15:21 C330: threads to the centre measured - 9 knobs move with the centre (mostly via the volume and soft scale), 14 do not
+- 15:18 C329 one-ladder test MISS (5/23 vs chance 5.1)
+- 15:18 PREREG C329: every remaining knob on one 0-to-infinity ladder (locked)
+- 15:16 Paperwork: Status Paper and Equation doc carry C324-C328 (25 knobs, 133/136 IN); gap plan regenerated
+- 15:12 C328: dark photon mass = dark plasma frequency at dark recombination - PASS, adopted (knob_mgD retired, 26 -> 25); T19; tests 18/18, controls 45
+- 15:10 PREREG C328: dark photon mass = dark plasma frequency at dark recombination (locked)
+- 15:07 C327: KiDS-Legacy S8 light and U77 gravitational-wave unit (NANOGrav, LVK) on the board; lead 133/136 IN
+- 15:01 C326 holographic dark energy MISS (wa always > 0)
+- 15:01 PREREG C326: holographic dark energy (2D-boundary lens), locked before computing
+- 15:01 C325: dark plasma is collisionless in clusters (lambda/size 7e6) - R5 stands; near the liquid boundary in dwarf cores
+- 14:42 C324: fast vectorised flux-vacuum solver (100x, teethed, T18); host aligned-ray search MISS (kappa_eff 5e7 vs tadpole 88) - full multi-moduli solve is the wall
+- 14:38 fluxvac.py (LCS flux vacua, teeth), T18; host mirror ray (kappa_eff 5.13e7, c2.v 7304)
+- 14:38 PREREG C324: explicit flux vacua on the host (locked before reading the running search)
+- 14:12 Paperwork pass: Status Paper (afternoon results, 26 knobs), Equation doc (flavour term), explorer v5, derivation regenerated
+- 14:10 C322 MISS / C323 PASS: flavour epsilons from one quiver flat-direction coupling (quartic up, quintic down); adopted as rail flavour_vev + knob_kappa (27 -> 26 knobs); flatdir.py, T17; tests 16/16, controls 44
+- 14:08 C322 MISS (one operator cannot serve both sectors); PREREG C323 (one coupling, orders 4/5; post-hoc) locked before the board run
+- 14:07 PREREG C322: one quartic coupling for both quark sectors, locked before reading the down values
+- 14:04 C321: flavour eps as flat-direction vev - MISS by 10% (scale right; O(1) coefficient 0.46-0.82 needed, not derived)
+- 14:04 PREREG C321: flavour epsilon as a flat-direction vev sqrt(m_soft/M_s) (post-hoc candidate), locked before the board run
+- 14:00 CMB fast rerun on the C318 N_eff: dchi2 3.77 IN; lead 130 IN / 3 EDGE
+- 13:57 C320: windows re-measured after today's fixes - zGM window slid 5-10 -> 3.1-7.9 (toward natural); zD tightened; others unchanged
+- 13:55 Plan: finish line = fully derived and presentable; eight roots with builds and acceptance windows (PROCESS.md, master plan 17)
+- 13:54 UFE_DERIVATION regenerated; Equation doc carries the afternoon's terms (O-planes, 3/Vol seed, decay channels, light bond, GW spectrum)
+- 13:51 C319: R5 natural values - massless mirror dark photon fails the plasma light by 18.6 orders (real tension); speed check
+- 13:50 C318: modulus decay with the quiver's 3 Higgs pairs + sfermion channel (adopted, toggleable, T16); zGM knob kept (natural Z=1,2 fail; Z>~3); GAP_PLAN grouped into 8 root problems
+- 13:48 PREREG C318: modulus decay channels (Higgs count from the quiver, sfermion channel), locked before the change
+- 13:45 C317: knobs measured layer by layer
+- 13:42 C316: every knob-held gap measured (15 knobs: 10 sharp, 4 loose, 1 placeholder)
+- 13:39 C315 onion resonance MISS (all three tests at chance)
+- 13:38 PREREG C315: onion layers as resonances (spacing, ratio lens, harmonics), locked before scoring
+- 13:36 C314 D1: stage map - each unfolding stage leaves its step in the returning-wave spectrum (QCD x1.64 at 3.7 nHz largest)
+- 13:34 C314 GW background PASS: model spectrum far below every detector (inflation 2.6e-20 with matter-era step at 0.6 Hz); strings switch excluded -> network inflated away; gw.py toggleable + T15
+- 13:33 PREREG C314: the model's gravitational-wave background (returning waves), locked before computing
+- 13:27 Full pass closed: G47 (Status Paper complete), G35 (CMB IN); 37 done / 22 held / 3 open; final teething 44 controls, 13/13 tests, all teeth PASS
+- 13:24 C294 final: slow2 dchi2 = 3.25 IN (converged; matches fast 3.19); G35 closed
+- 13:24 C313 braid MISS (helix unwinds as a^-3); toggleable braid.py + T14 teeth; side finding: plain thread at amp 0.18 matches w0
+- 13:22 PREREG C313: the braid (two-axis dark-energy thread), locked before the scan
+- 13:18 C312 follow-up: ionisation-tied exchange is flat at late times (X_D = 0.989) - reduces to the constant case
+- 13:17 C312: vacuum-dark matter exchange MISS (decay direction worsens; reverse direction halves the miss but stays outside)
+- 13:17 PREREG C312: dark-energy thread decaying into dark matter (one rate for two knobs), locked before computing
+- 13:14 C311: walls x forces x senses web from the engine's dependency map (centre dials are the hub)
+- 13:11 G22: S8 knob reclassified as a data tension (dark acoustic scale k~170/Mpc cannot move S8)
+- 13:09 jobs: explorer keyed on all engine code (a field.py change no longer leaves it stale)
+- 13:08 Reset + upgrade: slow CMB fits in parallel (2 cores); G52 necessary conditions met; teeth all PASS
+- 13:03 G60 closed: board's host flip is clean (O7 chi 92, N_O3 = 4, chi(Fix) 96); O3 light EDGE -> IN; lead 130 IN / 3 EDGE; tests 12/12
+- 13:02 C309 D1: index convention - the board's host flips the weight-12 coordinate: clean O3/O7, N_O3 = 4 (provisional), chi(Fix) = 96
+- 13:01 C310: all 15 host flips scanned (toggleable); clean O3/O7 flips are x3 and x2345; the board's x2 flip is inconsistent (O5 curve, parity)
+- 12:59 C309: toric tool (CYTools, teeth 4/4, T13); host O3 count no verdict; old chi(Fix)=72 retracted (deformation count gives 20-40)
+- 12:55 PREREG C309: O3 count from the host's toric resolution (CYTools), locked before computing
+- 12:50 C308: bonds reverse-engineered from observables - ceilings only, each set alone (box, not diagonal)
+- 12:48 jobs: fast CMB keyed on its six inputs (cached per record), no CAMB rerun when a record change leaves them unchanged
+- 12:47 C307 light bond MISS -> constraint (flux-poor gap between walls); jobs: killed runs rerun after a restart (T12 killed_reruns)
+- 12:45 PREREG C307: light bond from the wall separation (2311.10817 eq. 98), locked before computing
+- 12:42 Runner sync: regenerated sieve outputs
+- 12:41 C296 MCMC result (G37 closed in writing; 3/Vol inside the dark_mismatch band); jobs: slow CMB keyed on code only (record changes no longer restart it)
+- 12:39 C306 D1: record switched to the 3/Vol dark seed (board flat over x0.5-x2: allowed, not selected); teething 11/11 tests, 44 controls PASS
+- 12:38 C305 closed loop MISS (symmetric loop returns v_D = v); C306 dark seed = 3/Vol ADOPT on board survival, wired as rail dark_seed_3vol
+- 12:36 PREREG C306: dark seed = 3/Vol (post-hoc candidate, scored on board survival)
+- 12:32 PREREG C305: closed-loop fixed point - regularised sum over all modes + Z3 cubic action (locked before build)
+- 12:31 Runner sync: regenerated sieve reports, dissections and containers
+- 12:29 C304: dark-proton centre - mirrors and unfolding ratios at chance level (MISS)
+- 12:29 PREREG C304: dark-proton centre, mirrors and unfolding ratios (locked before scoring)
+- 12:27 C303: torus out/in mirror through the Higgs centre - MISS (closest: reheating x dark recombination)
+- 12:27 PREREG C303: torus out/in mirror through the Higgs centre (locked before scoring)
+- 12:24 C302: the 0-1-2 loop is the action term (fact); stage energies not on threefold Vol steps (MISS)
+- 12:23 C302 lock: threefold growth from the 0-1-2 centre (before running)
+- 12:20 GAP_PLAN: G25/G35/G57/G60 notes
+- 12:17 C301: knob_n_dark retired (model forbids a dark branch); J-PARC beam IN, NIST beam EDGE; knobs 27
+- 12:16 C301 lock: neutron dark branch = 0 (model consistency), J-PARC beam datum added (before running)
+- 12:13 Full teething pass: controls 44/44, teeth 40/40, fit control, lens control, patterns self-test, drift OK; loose ends closed (context data, prereg exceptions, U76/U55 margins, U76 epoch); G25 closed (scale argument), G60/G52 walls documented
+- 12:07 All-at-once jobs (kick every tick, zombie-safe), teeth after sync; C294 D3: fast 3.19 vs slow 8.57, corrected slow rerun running
+- 11:32 C294 EDGE: CMB spectra dchi2 = 8.57 vs LCDM (n_s pull); job result checks; T12
+- 11:30 M6 v2: 42/119 exact
+- 11:30 PROCESS: teething and full testing as the last step of every phase; reset rule; discover v2 42/119 exact
+- 11:21 C300 REJECT: the thread alone sits at LCDM; w0/wa knobs stay. Speed wiring: sieve.jobs, incremental bookkeeping, U76 CMB unit, one-pass sensitivities
+- 11:21 C300 lock: dark-energy thread without knobs (before running)
+- 11:20 R3 research note: mu-term/Z in sequestered LVS (1409.1931); zGM stays, calculated not explained
+- 11:19 PROCESS: whole-field loop - review/research, lens, fit, plan programming, wire it all up; speed rules
+- 11:17 PROCESS.md: the standing three-phase loop (research/review -> plan -> wire), hourly self-check
+- 11:10 C294 D1/D2: fast cached mode for the board check (verdict stays with the locked slow run)
+- 11:02 M6: AI Feynman benchmark - 36/119 exact, 40 with R2 > 0.9999
+- 10:50 Plan 16.6 status; GAP_PLAN.md (all 62 gaps, live); G50/G51 closed, G52 tool note
+- 10:46 M4: UFE_DERIVATION docs written from the state of record (scored lights match the sieve: 125 IN, 3 EDGE); None knobs = off in the legacy path
+- 10:44 C299 ADOPT: Cabibbo from the down-sector texture zero; knob_ckm12 retired
+- 10:43 C299 lock: Cabibbo angle from a texture zero (before running)
+- 10:43 C298 REJECT: TM2 from the circulant is 3.1 sigma off; pmns12 knob stays
+- 10:43 C298 lock: TM2 from the lepton circulant (before running)
+- 10:41 C297 note: GJ factors are second-family (correction)
+- 10:41 C297 OUT: b-tau unification at M_PS fails (R = 0.71); discover.py; MCMC script; G25/G46 notes
+- 10:40 C297 lock: b-tau unification at M_PS (before running)
+- 10:35 M2: lock references for pre-lock units (log prereg ids), legacy exploratory units listed separately
+- 10:33 C295 PASS: lepton circulant rail adopted on the lead (2 knobs -> 2 postulated constants); gap evidence (M1b); C294 script
+- 10:31 C295 lock: lepton circulant rail (before running)
+- 10:29 C294 lock: full CMB spectra vs Planck 2018 plik-lite (before running)
+- 10:24 SYSTEM_MAP with automatic gap status
+- 10:23 Lens layer (sieve.lens, verb lens, T11), automatic gap status (M1), U69 sector, explorer lens panel, cycle step
+- 10:19 Master plan section 16: missing list (M/R/G/D), review passes A-F, lensing phase design, speed plan
+- 10:15 Sieve: pattern library (sequences, constants) and classical-cipher bench; verbs pattern/cipher; T10
+- 10:08 Master plan section 15: explorer, C291-C293 leads
+- 10:08 Explorer page export (sieve.explorer) + C293 Markov duality tree from the centre
+- 10:01 Master plan: C292 lead on the flavour lever
+- 10:00 C292: vortex math mod 3 = Z3 charges; circulant family pattern gives the Koide shape for leptons (post-data, exploratory)
+- 09:59 C291: senses layer - one atomic rung under all five senses, dark copy, colour bands with lens columns
+- 09:55 Master plan: C290 status on the flavour lever
+- 09:54 C290 result: flavour does not ride the matter-generation ladder (MISS, as predicted)
+- 09:53 C290 lock: flavour on the matter-generation ladder (before running)
+- 09:49 Master plan: gap pass recorded; UFE equation doc published; remaining gaps ranked (research problems)
+- 09:46 C289 knob census: 3-5 knobs per candidate retired to the derived path (P1 failed honestly: Fisher-dead != switchable); per-knob map of the lights each remaining knob holds; honest scoreboard lbu: 131 scored, 128 IN, 96 IN with no knob holding them
+- 09:43 PREREG C289: knob census (retire every knob the derived physics does not need) - locked before running
+- 09:40 UFE equations through the sieve: 56 -> 21 unsteerable lights (chained comparisons, if-statement returns, companion pull/margin outputs from particles/U4/U73; the 21 left are yes/no structural flags or not applicable); refit: one-host 60 -> 56 (nu_CP cl
+- 09:38 PREREG C288: U69 indirect detection of the asymmetric dark baryons (CMB p_ann, conservative f_eff = 1, unitarity-scale sigma v) - locked before code
+- 09:32 sieve agent: shape cross-match requires real structure (a bare call matches everything); warm server tested
+- 09:30 SIEVE build complete for the master plan: datafit, lens library with the 7 Millennium Prize problems (PRIZE_SUITE.md, every probe labelled: evidence/known solution/toy/bookkeeping, not proof), agent JSON API (12 verbs + warm server), problem packs (cat
+- 09:22 SIEVE build steps 1-4: exprtree (the bits inside any expression, shares, shapes), equation_system (paste any equation: parse, classify, solve, UFE symbol matching, dissect), ufe_system (field->ring->sector->unit->quantity->equation->terms with captured
+- 09:17 SIEVE_MASTER_PLAN: one document with every request, requirement, module spec (code level), agent API, connections, speed plan, build method, test plan and the prize-equation suite; 6 review passes to null
+- 09:07 SIEVE_DESIGN: list the designed-but-not-built pieces honestly
+- 09:07 SIEVE_DESIGN: engine progress check, build results with exit checks, operating notes; FISHER_PLAN build-order status points to the sieve
+- 08:59 AUTO turn 2026-12-01 08:58: quiver_mirror: 100/143 gates closed; containers not solid both ways: ['p', 'dark_mismatch']; quiver_onehost: 90/134 gates closed; containers not solid both ways: none; quiver_onehost_bu: 84/135 gates closed; containers not s
+- 08:55 SIEVE modules 2-4: recording-comparison residuals (pull/bound/condition/discrete), warm core with PARITY PASS + SIGN PASS on all 4 candidates (same lights and score as lungs.score), LM+Fisher fit layer (toy control PASS, err 1e-9); full fit+Fisher per 
+- 08:45 SIEVE_DESIGN: automatic filtration engine designed in 7 layered passes until null (graph, rails, residuals, warm incremental core, LM+Fisher fit, intake with auto-prereg and staged F0-F4 filter, reports, one event-driven runner); build order with exit 
+- 08:43 AUTO turn 2026-12-01 08:43: quiver_mirror: 100/143 gates closed; containers not solid both ways: ['p', 'dark_mismatch']; quiver_onehost: 90/134 gates closed; containers not solid both ways: none; quiver_onehost_bu: 84/135 gates closed; containers not s
+- 08:43 UFE inventory generated from code and data (layered passes to null): 81 units, 175 lights in 16 sectors (S15 everyday matter added), 167 dials (37 knobs), 126 data, 51-file physics code graph (5.3k lines), 27 unit edges, per-unit cost; loose-end list f
+- 08:40 AUTO turn 2026-12-01 08:40: quiver_mirror: 100/143 gates closed; containers not solid both ways: ['p', 'dark_mismatch']; quiver_onehost: 90/134 gates closed; containers not solid both ways: none; quiver_onehost_bu: 84/135 gates closed; containers not s
+- 08:36 C287 paused before code (deviation note)
+- 08:36 PREREG C287: DES-Dovekie (2511.07517) replaces DES-SN5YR in U18/U62 - locked before code
+- 08:35 C286: loop blow-up n_s and r at N* + 0.625 (end of inflation at |eta| = 1); n_s +2.9e-4, r -1.6%, no light flips, as predicted
+- 08:35 AUTO turn 2026-12-01 08:34: quiver_mirror: 100/143 gates closed; containers not solid both ways: ['p', 'dark_mismatch']; quiver_onehost: 90/134 gates closed; containers not solid both ways: none; quiver_onehost_bu: 84/135 gates closed; containers not s
+- 08:34 PREREG C286: loop blow-up end-of-inflation offset (N* + 0.625) - locked before code
+- 08:34 Plan step 3 controls: c_scales (C250/C264), c_loopinfl (C266 direct slow-roll check; found the 0.62 e-fold end-of-inflation offset, dn_s 3e-4, logged as a field gap), c_adcut (C267); controls 37/37
+- 08:32 C285: M_W (pull -0.56) and Bs->mumu (pull +1.02) IN on all candidates; coverage register O1-O10 status in FISHER_PLAN (9/10 scored, O4 pending with reason); controls 34/34, teeth clean
+- 08:31 PREREG C285: M_W (PDG 2026 avg vs SM fit) in U66 and Bs->mumu (PDG vs 2407.03810) in U67 - locked before code
+- 08:30 C284: U72 Lyman-alpha reach of the dark acoustic scale - IN on lbu/one-host/mirror (k_D 2e5-1e6 /Mpc), EDGE on blow-up (dark recombination at 19 keV, k_D 172 /Mpc: needs the full DAO-Lya mapping) as predicted; control hand value corrected (deviation no
+- 08:30 AUTO turn 2026-12-01 08:30: quiver_mirror: 98/140 gates closed; containers not solid both ways: ['p', 'dark_mismatch']; quiver_onehost: 88/131 gates closed; containers not solid both ways: none; quiver_onehost_bu: 82/132 gates closed; containers not so
+- 08:29 PREREG C284: U72 Lyman-alpha reach of the dark acoustic scale (latest decoupling at dark recombination; x100 reach band) - locked before code
+- 08:28 C283: U68 dark-ion direct detection (photon lace, LZ scaled) IN on all candidates; new tightest ceiling on eps_D (lbu 1.3e-10; blow-up 1.8e-12, headroom 1.8x); exact-mirror cross-check recorded as conservative (deviation note)
+- 08:27 PREREG C283: U68 dark-ion direct detection via the photon lace (LZ 2410.17036 scaled n~1/m, Rutherford on Xe, ion fraction 1, x10 band) - locked before code
+- 08:25 AUTO turn 2026-12-01 08:25: quiver_mirror: 97/139 gates closed; containers not solid both ways: ['p', 'dark_mismatch']; quiver_onehost: 87/130 gates closed; containers not solid both ways: none; quiver_onehost_bu: 82/131 gates closed; containers not so
+- 08:23 C279 scored: U66/U70/U73/U74 IN on all candidates as predicted (deviation: lock-time label, chi2 arithmetic in the prereg text); PREREG C282 locked (b->s gamma, Higgs kappa from ATLAS 2608.07332)
+- 08:20 AUTO turn 2026-12-01 08:19: quiver_mirror: 91/133 gates closed; containers not solid both ways: ['p', 'dark_mismatch']; quiver_onehost: 81/124 gates closed; containers not solid both ways: none; quiver_onehost_bu: 76/125 gates closed; containers not so
+- 08:18 PREREG C279: coverage units U66 (EW precision S,T), U70 (stellar/SN1987A axion), U73 (BH superradiance), U74 (KATRIN) on verified data; predictions and pending list locked before scoring
+- 08:17 Step 0 done: PREREG C281 Fisher definitions and thresholds (locked before any Fisher run), kill-criteria template, SYSTEM_MAP.json schema (single source of truth)
+- 08:17 C280: A_s refreshed to ACT DR6 P-ACT-LB (2503.14452 Table 9: log 10^10 A_s = 3.060 -> 2.133e-9; was Planck 2018 2.1e-9) and read live everywhere
+- 08:14 FISHER_PLAN: field gap register - all 29 open goalposts, the knob-held walls (incl. U58/U59), 5 assumption dials, 3 targets, stale registry entries, and 10 observables the field does not test yet (EW precision, FCNC, direct and indirect detection, stel
+- 08:12 AUTO turn 2026-12-01 08:11: quiver_mirror: 91/133 gates closed; containers not solid both ways: ['p', 'dark_mismatch']; quiver_onehost: 81/124 gates closed; containers not solid both ways: none; quiver_onehost_bu: 76/125 gates closed; containers not so
+- 08:11 FISHER_PLAN: complete plan sheet - goal, standing rules, status, every section (physics 0-14 and engine) with its action and check, standing checks, cross-cutting items, build order with exit checks, decisions for Danny, design history; checked in 5 pa
+- 08:08 FISHER_PLAN: rounds 8-15 (coverage audit, global goodness of fit, preregistered thresholds, geometry data risk, SYSTEM_MAP.json single source of truth, no auto-bless, kill criteria); converged; final build order
+- 08:06 FISHER_PLAN: rounds 6-7 (controls for C250/C264/C266/C267, the physics batch, the 10:00 task builds on this plan); converged
+- 08:06 FISHER_PLAN: review rounds 1-5 (light kinds, leave-one-sector-out validation, geometry engine first, knob taxonomy, stop rules); revised build order
+- 08:06 C277: machine lock - heavy runs (pinch passes, direct composer runs) hold cloud_runs/MACHINE_LOCK and the auto tracks wait for it instead of competing or being paused and killed; a dead holder's lock is ignored
+- 08:05 C273-C276: centre-out filtration (rings by dependency on the string chord, read off the wiring), solid-lock (window <= 2% of box and stable two passes; reopens when code, data or the string centre change), needs-physics vs knob-fixable sort; pinch run 
+- 07:51 C272: the pinch engine (pinch.py) - one automatic pass pinches the whole field on every live candidate at once, repeated to a fixed point
+- 07:49 AUTO turn 2026-12-01 07:49: quiver_mirror: 92/133 gates closed; containers not solid both ways: ['p', 'dark_mismatch']; quiver_onehost: 81/124 gates closed; containers not solid both ways: none; quiver_onehost_bu: 76/125 gates closed; containers not so
+- 07:47 C271: regress re-blessed for quiver_onehost_lbu (master dials moved to the island point on purpose)
+- 07:47 C271: zoom-out joint scan on all candidates (only quiver_onehost_lbu has a clean island; all best points on Vol 5e4-2e5); quiver_onehost_lbu set to the island point W0 10, g_s 0.121, p 0.735 and squeezed jointly - holds 3 EDGE 0 OUT (score 12) in 109 s
+- 07:36 C270: joint chord scan (every dial refit at each W0, g_s, p) on quiver_onehost_lbu, three passes narrowing: island W0 8-12, g_s 0.119-0.121, p 0.70-0.77, Vol 3.6e4-5.4e4 (23/278 points, 3 EDGE 0 OUT); O3 poles and rolling dark energy chord-independent
+- 07:24 C269: quiver_onehost_lbu refit - 3 not IN, all EDGE, none OUT (score 12): O3 poles, LVS barrier (~7x), rolling dark energy; galaxy cores IN on the full mixture. Honest accounting logged: 61 of 120 lights fed by fitted knobs; flavour (17 knobs) and Giud
+- 07:22 C268: gate cards rebuilt for every candidate (cores_ions withdrawn) - T5 PASS
+- 07:21 AUTO turn 2026-12-01 07:21: quiver_mirror: 92/133 gates closed; containers not solid both ways: ['p', 'dark_mismatch']; quiver_onehost: 81/125 gates closed; containers not solid both ways: ['p', 'dark_mismatch', 'W0']; quiver_onehost_bu: 76/126 gates c
+- 07:21 C268: dwarf cores and clusters scored once, on the full dark mixture (neutral + ions); light_cores_ions withdrawn as a duplicate
+- 07:20 PREREG C268: dwarf cores and clusters scored once, with the full dark-matter mixture (the neutral-only light ignored the 94% ionised component and fought the full light); predictions locked
+- 07:19 C267: AD cutoff as written in 1207.2771 (M* = M_P/V^1/3, n = 6) adopted on quiver_onehost_lbu
+- 07:18 PREREG C267: AD as in 1207.2771 (n = 6, M* = M_P/V^1/3, the winding scale; their benchmark V 78559 = our rung); the g_s^1/4/sqrt(4 pi) normalisation gap stated; predictions locked before scoring
+- 07:16 C266 switch: loop blow-up inflaton (H2) and the AD cutoff at the winding scale (H1) on the new candidate quiver_onehost_lbu (one-host's host and rung)
+- 07:15 PREREG C266: the remaining volume-tied walls in one pass - H1 AD cutoff at the winding scale (pattern hypothesis, no literature support, labelled), H2 loop blow-up inflaton (2403.04831/2502.14953); test candidate quiver_onehost_lbu; P1-P4 locked before
+- 07:14 AUTO turn 2026-12-01 07:14: quiver_mirror: 92/134 gates closed; containers not solid both ways: ['p', 'dark_mismatch']; quiver_onehost: 75/125 gates closed; containers not solid both ways: none; quiver_onehost_bu: 65/126 gates closed; containers not so
+- 07:14 C264/C265 refit: mirror 28 -> 16 not IN (inflation wall clears at Vol 7.7e4), one-host 7, blow-up 8; pattern logged
+- 07:12 C265: regress re-blessed (U19 dN_total moves downstream of U10's dN_mod - intended)
+- 07:12 C265: U10 dark radiation takes the axion branching ratio of the same volume-modulus decay as U60
+- 07:11 PREREG C265: U10 dark radiation takes the axion branching ratio 1/(1+2Z^2 n_H+...) of the same volume-modulus decay as U60 (1208.3562, 1511.05447); P1 blow-up dN_mod 5.81 -> ~0.07 with BBN/N_eff to IN; locked before computing
+- 07:07 AUTO turn 2026-12-01 07:07: quiver_mirror: 77/134 gates closed; containers not solid both ways: none; quiver_onehost: 66/125 gates closed; containers not solid both ways: ['dark_mismatch']; quiver_onehost_bu: 65/126 gates closed; containers not solid b
+- 07:07 UFE derivation write-ups refreshed by the auto tracks after C264
+- 07:07 AUTO track outputs (lungs, containers, gaps, log) from the turns after C264
+- 07:07 C264 switch: gauge running to the winding scale M_X = V^1/6 M_s (D3 at singularities, 0901.4350), on for all three candidates
+- 07:05 PREREG C264: gauge running to the winding scale M_X = V^1/6 M_s for D3 at singularities (Conlon-Palti 0901.4350); predictions P1 (mirror Vol -> 1e4-1e5) and P2 (one-host gauge lights toward IN) locked before computing
+- 07:02 C255 closed: U6 reads each field's own mu with the refined delta_max (bisection past D2616's 4.1% steps)
+- 07:00 AUTO turn 2026-12-01 06:59: quiver_mirror: 77/134 gates closed; containers not solid both ways: none; quiver_onehost: 68/125 gates closed; containers not solid both ways: none; quiver_onehost_bu: 65/126 gates closed; containers not solid both ways: ['k
+- 06:54 C263: infl_Nstar_converged (C245 D1 diagnostic) listed as a reported string - T2 PASS on the blow-up
+- 06:53 C262: the auto tracks also watch the tool code the board runs (tools/rings, serapis_calc, janus_calc), so tool speedups like C256/C260/C261 reload on their own
+- 06:53 AUTO turn 2026-12-01 06:53: quiver_mirror: 77/134 gates closed; containers not solid both ways: ['knob_MN3']; quiver_onehost: 80/125 gates closed; containers not solid both ways: none; quiver_onehost_bu: 65/126 gates closed; containers not solid both w
+- 06:53 C261: V and dV from one spline evaluation in the inflaton ODE (opt-in .vd on the potential; identical formulas) - bit-identical (N_end, n_s, r, alpha_s: 0 difference); background solve x3-4 vs the original; regress OK x3, controls 27/27
+- 06:52 C260: SERAPIS potential evaluated by a scalar piecewise-polynomial (same coefficients, same interval rule and summation order as scipy PPoly) - bit-identical (spline, N_end, n_s, r: 0 difference), background solve x2.4; speeds the metronome's per-C inf
+- 06:43 C259: refit after C250-C258 - one-host 9 not IN (score 84), blow-up 12 (132), mirror 28 (376; loses large volume under the locked M_s convention - a wall, not a fit problem); per-layer walls logged
+- 06:29 C258: fit-all never moves backward - it starts from the best of (all centres, rest, the last fitted state)
+- 06:27 C257: pure controls cached on the hash of their own source + dependency files (+ library version): c_lvs 12 s -> 0, c_boltz 5 s -> 1 s (camb import); any edit reruns them; controls 27/27
+- 06:25 C256b: U4 wall wrapper learns its output names at the adopted point when a process's first U4 call is already a wall (was: re-raise -> crash; exposed when the drift check started on the mirror). Regress OK x3, controls 27/27
+- 06:24 C256: inflaton background cached on C alone (rings.pattern rebuilt it for every T_R) - identical output, x160 per new T_R; this was 97% of a cold W0/g_s spin (breathe: W0 103 s + g_s 56 s of 166 s). U12h outputs stay finite on OUT (T6)
+- 06:16 C255 builder (refined delta_max, control first) + upgrade plan status
+- 06:16 PREREG C255: U6 with a refined delta_max (bisection past D2616's 4.1% steps); exact bracket control; locked before computing
+- 06:15 C254: tooth T10 - no statement hidden inside a comment (the bug of C234/C235/C237/C250); its control catches the real C250 slip and passes prose; engine scan clean
+- 06:14 C253: referee items closed; C247 not closed (U6 back on the old m32 table, as D1 locked)
+- 06:09 C252: breathe workers skip the memory database (C168 intent; WHEEL_NORECORD now set before the import so spawned workers inherit it); referee fixes
+- 06:04 C247 + C251: U6 reads each field's own mu (table control exact; interpolation 3.9% at m32 1e13 -> D1 densify running, c_u6 FAIL until then); helper half merged
+- 06:02 AUTO turn 2026-12-01 06:02: quiver_mirror: 77/134 gates closed; containers not solid both ways: none; quiver_onehost: 68/125 gates closed; containers not solid both ways: ['knob_MN3']; quiver_onehost_bu: 65/126 gates closed; containers not solid both w
+- 05:50 C250: one string-scale convention, M_s = g_s^1/4 M_P/sqrt(4 pi V) (1409.1931 eq 1.1), via scales.py
+- 05:46 PREREG C250: one string-scale convention (M_s = g_s^1/4 M_P/sqrt(4 pi V), 1409.1931 eq 1.1), locked before change
+- 05:40 AUTO turn 2026-12-01 05:40: quiver_mirror: 90/134 gates closed; containers not solid both ways: none; quiver_onehost: 81/125 gates closed; containers not solid both ways: none; quiver_onehost_bu: 77/126 gates closed; containers not solid both ways: ['k
+- 05:40 Composer upgrade plan: speed levers, correctness items, physics walls
+- 05:39 C249: thread.solve brackets the shooting root next to its LCDM value first (x1.9, max diff 7e-12, regress OK)
+- 05:37 C248: scanner/gates registry-key search as one token scan (same 102/51 keys, gate cards byte-identical); post on the mirror 31 s -> 10 s
+- 05:36 AUTO turn 2026-12-01 05:36: quiver_mirror: 90/134 gates closed; containers not solid both ways: none; quiver_onehost: 81/125 gates closed; containers not solid both ways: none; quiver_onehost_bu: 77/126 gates closed; containers not solid both ways: ['k
+- 05:34 C247 lock: U6 hold alignment from each field's own mu
+- 05:33 C246: fewer breath points tested and rejected - only 10-15% fewer spins (bisection dominates) and 42% of dials shift; kept n=17 (configurable)
+- 05:30 AUTO turn 2026-12-01 05:30: quiver_mirror: 90/134 gates closed; containers not solid both ways: none; quiver_onehost: 81/125 gates closed; containers not solid both ways: none; quiver_onehost_bu: 77/126 gates closed; containers not solid both ways: ['k
+- 05:27 C246 lock: fewer breath probe points, with an acceptance test
+- 05:27 C245: N* derived from the blow-up branch's own reheating (46.8, was fixed 55): n_s 0.958 = -5.1 sigma -> U4 n_s OUT on the blow-up variant
+- 05:26 AUTO turn 2026-12-01 05:26: quiver_mirror: 90/134 gates closed; containers not solid both ways: none; quiver_onehost: 81/125 gates closed; containers not solid both ways: none; quiver_onehost_bu: 77/126 gates closed; containers not solid both ways: ['k
+- 05:25 C245 lock: N* derived for the blow-up branch
+- 05:25 C244: referee 4 - AD lift cut off at M_s (was M_P): AD fails on all candidates, C215-C217 claims withdrawn, G24 back to no mechanism; AD block no longer fails silently; composer pauses the slow track: full piece on the mirror 55 s
+- 05:22 AUTO turn 2026-12-01 05:22: quiver_mirror: 90/134 gates closed; containers not solid both ways: none; quiver_onehost: 81/125 gates closed; containers not solid both ways: none; quiver_onehost_bu: 77/126 gates closed; containers not solid both ways: ['k
+- 05:22 C243: U57 dark ion fraction from a stored (r, xi) table on the mirror line (0.23% max error, control added); breath x2.3 (4 dials 4.2 -> 1.8 s); no light flips
+- 05:15 C242: dark recombination in ln x (x1.3, rel err 4e-6)
+- 05:14 AUTO turn 2026-12-01 05:14: quiver_mirror: 90/134 gates closed; containers not solid both ways: none; quiver_onehost: 81/125 gates closed; containers not solid both ways: none; quiver_onehost_bu: 77/126 gates closed; containers not solid both ways: ['k
+- 05:14 C241: U12h tan-beta scan vectorised (identical); composer re-run - one-host 7 not IN settled (200 s), blow-up variant 11 not IN settled (176 s; was 14)
+- 05:12 C240: breathe speed - vectorised dark-recombination start search and portal scans (x3.7, identical to 2e-16), 20k grid for the U65 reference lens; one dial's breath 4.3 -> 3.5 s
+- 05:09 AUTO turn 2026-12-01 05:09: quiver_mirror: 90/134 gates closed; containers not solid both ways: none; quiver_onehost: 81/125 gates closed; containers not solid both ways: none; quiver_onehost_bu: 77/126 gates closed; containers not solid both ways: ['k
+- 05:08 C239 note: U6 stale table changes no verdict (eps_centre = 0 on all candidates); logged for later
+- 05:08 C239: U18 DESI centres/sigmas from the registry (as U62); identical numbers
+- 05:07 C238: composer marks a crashed fit-all invalid; discarded the 05:10 run that hit the C237 syntax slip; breathe is now the slowest movement (315 s)
+- 05:07 C236: sound.py chi2/chi2_drift as a fixed linear map (x5-9 on the fits, results identical to rounding), ruler table keyed on output fingerprints (no more 9-min rebuilds on speed edits); C237: Higgs-stability bound from the registry, one leptoquark reac
+- 05:05 C237 lock: Higgs-stability bound from the registry
+- 05:05 AUTO turn 2026-12-01 05:04: quiver_mirror: 90/134 gates closed; containers not solid both ways: none; quiver_onehost: 81/125 gates closed; containers not solid both ways: none; quiver_onehost_bu: 77/126 gates closed; containers not solid both ways: ['k
+- 05:04 C235: typed-in data literals (wino, m_t, dm21, sum mnu, m_n-m_p, m_p, alpha_s, alpha) read from the registry - no light flips; fixed a comment that swallowed U36's z statement before commit; audit list for U6/U11/2.3e10/U28/U18/U37
+- 05:01 C235 lock: typed-in data literals -> registry
+- 05:00 C234: blow-up reheating from the small-modulus mass (T_rh 137 GeV -> 1.8e9 on _bu), U65 hidden on _bu; fix my own edit that commented out the T_rh assignment for ~10 min
+- 04:55 C234 lock: blow-up inflaton reheating
+- 04:53 AUTO turn 2026-12-01 04:53: quiver_mirror: 90/134 gates closed; containers not solid both ways: none; quiver_onehost: 81/125 gates closed; containers not solid both ways: none; quiver_onehost_bu: 77/126 gates closed; containers not solid both ways: ['k
+- 04:52 C233: dense Higgs-RG solution per boundary (x300 per call, rel diff 6e-11), growth ODE LSODA (x2.7); lungs on the mirror 141 s -> 18 s tonight; controls 27/27, teeth PASS x3
+- 04:49 C232: metronome flags plateau wander (windows move, no light changes) as settled; the blow-up variant's W0<->dark_mismatch swing is a real pull through U57 cores, not an echo
+- 04:48 C232 lock: metronome plateau wander vs real tick
+- 04:47 C231: U9w window from each candidate's own W0/Vol/g_s (was a typed-in window from the old fold point); blow-up variant U9w now IN; control c_u9win PASS; controls 27/27, teeth PASS x3
+- 04:45 C231 lock: U9w window from the field's own W0 and volume
+- 04:45 C230: composer upgrades - regress hashes helper modules (intended changes no longer flagged as drift), shared mtime-cached registry (regcache.py, 17 call sites), sound grid built once; lungs 141 s -> 54 s overall; controls 26/26, teeth PASS x3
+- 04:36 AUTO turn 2026-12-01 04:35: quiver_mirror: 90/134 gates closed; containers not solid both ways: none; quiver_onehost: 81/125 gates closed; containers not solid both ways: none; quiver_onehost_bu: 76/126 gates closed; containers not solid both ways: ['k
+- 04:34 C229: THE COMPOSER (composer.py / wheel.py compose: breathe -> containers -> lungs -> fitall -> metronome -> controls -> teeth, timed score sheet); dark recombination LSODA x18 (rel err 7e-6), table rebuild 3.5 s; regress re-blessed
+- 04:30 C226 addendum: balance fit - one-host 7, mirror 12, blow-up variant 14 not IN (gains barrier, loses BBN/N_eff/moduli_last/U9w): balances worse; lungs.score now excludes the U65 reference lens
+- 04:29 C228 (3)(4): fix sqlite 'database is locked' in wheel_memory schema setup (skip DDL when present, retry); blow-up reheating note (1005.5076: viable at the quiver locus; COBE Vol 1e6-1e7 matches C223)
+- 04:28 AUTO turn 2026-12-01 04:28: POST quiver_mirror FAILED:  ~~~~~~~~~~~~~~~^^   File "/home/claude/wheels/wheel_memory.py", line 247, in _ensure_v6     self.c.execute('INSERT OR IGNORE INTO vocab VALUES (?,?,1)', (f'KIND:{k}', i))     ~~~~~~~~~~~~~~^^^^^^^
+- 04:28 C228 (2): growth ODE cached + analytic dlnE (x2.1, pulls within 1.4e-8 sigma, c_growth PASS)
+- 04:26 C228: speed - vectorised comoving distance in sound.py (x1.6, pulls within 1e-4 sigma, ruler table control unchanged), memoised Higgs RG and blow-up solver, 40k blow-up grid; controls 26/26, teeth PASS x3
+- 04:12 gaptable: refresh KIND notes for G24/G49-50/G33/G65 after C213-C227
+- 04:11 C227: engine upgrades - blow-up inflation branch, branch-aware U4 (+COBE light; n_s vs registry 0.9728: blow-up EDGE at -3.0 sigma), SERAPIS N* crash -> U4 wall, U36 can go OUT; onehost_bu on the real branch; teeth all PASS x3
+- 04:10 AUTO turn 2026-12-01 04:09: quiver_mirror: 90/134 gates closed; containers not solid both ways: none; quiver_onehost: 81/125 gates closed; containers not solid both ways: none; quiver_onehost_bu: 75/125 gates closed; containers not solid both ways: ['k
+- 04:09 C227 lock: engine upgrade loop (blowup branch, branch-aware U4, SERAPIS N* wall, U36 OUT)
+- 04:03 C226: add candidate quiver_onehost_bu (blow-up inflaton, g_s 0.084); balance fit of all three started
+- 04:02 C226 lock: balance - one-host blow-up variant as a fitted candidate
+- 03:58 C225: one-host at g_s 0.084 + blow-up r: barrier fixed but T_rh drops to 137 GeV and BBN/N_eff break at rest (66->70 not IN); needs a fit-all as a new candidate - next session
+- 03:58 C225 lock: one-host at g_s 0.084 with blow-up r (rest comparison)
+- 03:47 AUTO turn 2026-12-01 03:46: quiver_mirror: 90/134 gates closed; containers not solid both ways: none; quiver_onehost: 81/125 gates closed; containers not solid both ways: none
+- 03:46 C224: U65 blow-up inflation reference lens (not counted) - one-host at g_s 0.084: COBE IN (A_s x0.92), n_s 0.964 IN, r 7e-13; rest OUT on both; controls 26/26, teeth all PASS
+- 03:45 C224 lock: blow-up inflation reference lens U65
+- 03:33 C223: one-host m32 is set by g_s (W0 cancels in the LVS closure - not a bug); at g_s ~0.084 blow-up inflation fits COBE (n_s 0.964, r 1e-10) - G49 exit, costs BBN/Neff/a2a3/U9w at rest; next-session lead
+- 03:30 AUTO turn 2026-12-01 03:30: quiver_mirror: 90/134 gates closed; containers not solid both ways: none; quiver_onehost: 81/125 gates closed; containers not solid both ways: none
+- 03:21 C222 scan: lowering W0 to the modulus-inflaton value breaks ~8 mirror lights (BBN, N_eff, nu scale, LVS closure); one-host crashes in SERAPIS N* at W0 0.5-2 and its m32 ignores the W0 override (two bugs logged)
+- 03:09 C221: one-host blow-up inflation overshoots COBE x5000-7800; both candidates need m32 ~4-5e11 (60x lower) for a modulus inflaton - G49/G50 are one wall
+- 03:08 C221 lock: blow-up inflation on the one-host
+- 02:56 C220: mirror dark plasma never tightly coupled to dark radiation (drag/H 1e-8..1e-12) - no DAO, 5% bound n/a; sub-component would need f<~0.5% and then explains no cores - G65 stays structural
+- 02:44 C219: one-host host has 12 Kahler moduli, at most 7 fixed (LVS 2, dP3 points 4, hypercharge FI 1) - tau_Y slides on >=5 flat directions; G33 = leftover-moduli stabilisation (loops), stays a dial
+- 02:32 C218: blow-up COBE overshoot is convention-free (V0 = beta m32^2 MP^2/Vol; CQ eq.41 vs blowup.py agree within 10%: x2300-3700) - C208 stands, G50 restored to OUT
+- 02:32 C218 lock: convention-free check of the blow-up COBE overshoot
+- 02:23 AUTO turn 2026-12-01 02:23: quiver_mirror: 90/134 gates closed; containers not solid both ways: none; quiver_onehost: 81/125 gates closed; containers not solid both ways: none
+- 02:20 C217: AD route dial (n 6 one-host / 8 mirror) + two-sided tuning light on U36 - one-host EDGE (P 3.5% at rest), mirror OUT (0.2%); asymmetry vs N_eff tension in z now on the board
+- 02:19 C217 lock: AD route dial + two-sided tuning light
+- 02:07 C216: mirror PS AD direction udd nu_H^c (n=8 with matter parity) survives dilution; NEW flag - AD routes overproduce x16-2100 at generic phase, so G24 becomes a ~1-4% (one-host) / ~0.1% (mirror) phase tuning
+- 02:07 C216 lock: PS flat direction udd nu_H^c (n=8 with matter parity)
+- 01:55 AUTO turn 2026-12-01 01:55: quiver_mirror: 90/133 gates closed; containers not solid both ways: none; quiver_onehost: 81/124 gates closed; containers not solid both ways: none
+- 01:54 C215: AD along udd (n=6) beats the modulus dilution on both (delta needed 0.006-0.06, generic phase) - G24 conditional on D-flatness (mirror needs a B-L neutral direction) and Q-balls
+- 01:53 C215 lock: AD along n=6 udd after the modulus dilution
+- 01:44 AUTO turn 2026-12-01 01:44: quiver_mirror: 90/133 gates closed; containers not solid both ways: none; quiver_onehost: 81/124 gates closed; containers not solid both ways: none
+- 01:42 C214: modulus -> NN leptogenesis OUT on allowed z (short x40-84; Y ~ 1/z); G24 now the deepest shared wall
+- 01:41 C214 lock: non-thermal leptogenesis from the volume modulus decay
+- 01:39 AUTO turn 2026-12-01 01:39: quiver_mirror: 90/133 gates closed; containers not solid both ways: none; quiver_onehost: 81/124 gates closed; containers not solid both ways: none
+- 01:34 AUTO turn 2026-12-01 01:34: quiver_mirror: 90/133 gates closed; containers not solid both ways: none; quiver_onehost: 81/124 gates closed; containers not solid both ways: none
+- 01:31 C213 addendum: fresh fit-all - one-host 7 not IN (barrier OUT, asymmetry, nu CP, cores x2, axion DE, r), mirror 12 (+U60 moduli_last, barrier EDGE); gaptable classifies U39 barrier and U64
+- 01:31 AUTO turn 2026-12-01 01:30: quiver_mirror: 90/133 gates closed; containers not solid both ways: none; quiver_onehost: 81/124 gates closed; containers not solid both ways: none
+- 01:29 C213 fix 2: AD T_d uses z only (dupes flagged cpAD~zD)
+- 01:27 C213 fix: drop the unread T_AD_eff string (T2)
+- 01:27 AUTO turn 2026-12-01 01:26: quiver_mirror: 90/133 gates closed; containers not solid both ways: none; quiver_onehost: 81/124 gates closed; containers not solid both ways: none
+- 01:25 C213: referee 3 fixes - AD yield now uses the last reheating T_d (both candidates OUT: no working baryon-asymmetry mechanism, G24 reopened); C204 numbers 433/0.39; C208 downgraded pending frame convention; C209/C210/C205/C212 caveats
+- 01:21 AUTO turn 2026-12-01 01:21: quiver_mirror: 90/133 gates closed; containers not solid both ways: none; quiver_onehost: 81/124 gates closed; containers not solid both ways: none
+- 01:18 C212: flavour powers vs simple fractions - up OUT, down EDGE, lepton IN; chance P 0.42-0.43: no pattern, C161 hints retired
+- 01:18 C212 lock: flavour powers vs simple fractions, with chance baseline
+- 01:08 C211: AD CP phase - one-host generic (P 97%), mirror needs |sin d|>=0.96 (P 19%, 0 at the low-yield end) because T_rh is 33x colder: EDGE, linked to G50
+- 01:08 C211 lock: AD CP phase naturalness
+- 00:58 C210: one-host host can host a hypercharge D7 cycle at tau ~84 (14/18 divisors reach it) - G33 is a stabilisation question, not geometric; test non-discriminating
+- 00:58 C210 lock: hypercharge D7 cycle availability on the one-host host
+- 00:48 C209: mirror host has no nef D^2=0 class within |j|<=3 - fibre inflation not available; G50 first exit closed
+- 00:37 AUTO turn 2026-12-01 00:37: quiver_mirror: 90/133 gates closed; containers not solid both ways: none; quiver_onehost: 81/124 gates closed; containers not solid both ways: none
+- 00:35 C208: blow-up inflation on the mirror - n_s 0.964 IN, r 5e-11, but A_s 1100-3900x too large at Vol 6.65e4 (needs Vol 3.9e6 or W0 0.2): G50 structural wall; D1 control tolerance
+- 00:34 C208 lock: blow-up inflation on the mirror (COBE, n_s, r)
+- 00:23 C207: mirror host has a third shrinkable dP (P2 image pair, ratio 5.7e13 with D5+D6) - blow-up inflaton geometrically available; T5 gate cards regenerated
+- 00:23 C207 lock: third shrinkable dP on the mirror host (blow-up inflaton availability)
+- 00:13 C206: LVS barrier light on U39 - one-host OUT (q 39, SERAPIS r too high for its volume), mirror EDGE (q 6.7, needs r<~1e-7); m32 shadowing bug fixed
+- 00:13 AUTO turn 2026-12-01 00:13: quiver_mirror: 94/132 gates closed; containers not solid both ways: none; quiver_onehost: 81/123 gates closed; containers not solid both ways: none
+- 00:12 C206 lock: LVS barrier bound on H_inf (0806.0809) for U39
+- 00:08 C205 fix 3: U64 dD_h=0 means unset (follow dD_p), as U57/U48
+- 00:07 C205 fix 2: U64 guard when the Boltzmann factor underflows (ZeroDivision)
+- 00:07 AUTO turn 2026-12-01 00:07: POST quiver_mirror FAILED: m else math.exp(-(m/T - 1)))/H(T) for T in Ts); return x, 1/math.sqrt(x1)                                                                                                                            
+- 00:04 C205 fix: U64 limits finite at zero coupling (T6)
+- 00:04 AUTO turn 2026-12-01 00:03: quiver_mirror: 90/132 gates closed; containers not solid both ways: ['g_s']; quiver_onehost: 81/123 gates closed; containers not solid both ways: none
+- 00:01 C205: U64 portal lens - both portals IN on both candidates (Higgs contact 7-11x below thermalizing); D1 control window re-centred on 0810.1317
+- 00:00 C205 lock: portal thermalization after the last reheating
