@@ -3757,3 +3757,6 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
   efd774b3bbe3 P(15,12,13,20,12)[72] h(44,8) x0: n 8, Q(sqrt-2), N x g_s = 4.24 -> N = 35 (room 59).
 - Pricing rule phi(n) n / (2|g|) is exact for Fermat/2-chain points (3/3) but an upper bound for longer chains (true costs 33-75 % lower).
 - Budget with the board's two quiver walls (2 x 24 D7, C146): ead26 66 - 12 = 54 >= 48 fits; 63d6 47 (1 short); efd7 24 (no).
+- Board candidate quiver_ead26 (one-host recipe on ead26cec502d:x0): IN 81 / EDGE 18 / OUT 49 vs lead quiver_onehost IN 105 / EDGE 15 / OUT 28.
+  U82 vac_point + vac_budget turn IN; the losses root in the host geometry: no trivial 2-cycle at its dP3 (Y_massless_clean 0: hypercharge has no
+  massless home), no O7-swapped pair. dP3 shrinkable (Vol/tau^1.5 ~ 8e12). Gates folded into the reach (C402): hypercharge cycle + shrinkable dP3.

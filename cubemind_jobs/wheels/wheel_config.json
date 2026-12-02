@@ -757,6 +757,99 @@
     },
     "na_why": "no Pati-Salam on the dP3 SM-like quiver: PS scale, monopoles, PS leptoquarks, PS-VEV neutrinos and PS proton protection do not apply; proton stability at dP3 is a new gap (prepared cup); cosmic strings were scored on PS breaking (none here); U16 reads the unified coupling, not computed for the SM-like dP3 quiver (G33) - open, not OUT"
    }
+  },
+  "quiver_ead26": {
+   "model": "ONE HOST (G56): SM-like D3 quiver at the dP3 point (1,-1) of a723d5aa1c7b:x2 (18-field phase, unique superpotential); dark wall = the same quiver at a SECOND invariant dP3 point ((5,-1), (9,-1) or (14,-1)) - C150 correction: a sigma-swapped pair is one sector (image branes), not two; volume from the LVS closure | C401: twin host ead26cec502d (P(27,36,49,56,84)[252], h(86,2), O7 x0) with an exact W0 != 0 ISD flux at its symmetric point (n 8, Q(sqrt-2), N = 12 at g_s 0.12); otherwise the one-host recipe",
+   "field": {
+    "source": {
+     "type": "quiver",
+     "kind": "dP3",
+     "host": "ead26cec502d:x0",
+     "dark_point": null
+    },
+    "master": {
+     "winding_running": 1.0,
+     "inflation": "serapis",
+     "W0": 10.026646925176768,
+     "g_s": 0.12006688592959408,
+     "p": 0.75,
+     "T_rh": null,
+     "tanb_in": null,
+     "mu_sign": -1.0,
+     "mu_ratio": 1.0898,
+     "theta_a": null,
+     "beta_dtheta": 0.0,
+     "eps_centre": 0.0,
+     "fermion_model": 5.0,
+     "xi_D": 0.2,
+     "eps_D": 1e-12,
+     "lamHD": 1e-06,
+     "theta2_D": 1e-20,
+     "dD_nu": 1.0,
+     "thread_amp": 0.0001,
+     "kappa_decay": 1.0,
+     "dark_mismatch": 1.0,
+     "nu1_cubic_Ms": 1.0,
+     "lepton_circulant": 0.0,
+     "ckm12_gst": 0.0,
+     "dark_seed_3vol": 0.0,
+     "flavour_vev": 0.0,
+     "dark_photon_plasma": 0.0,
+     "hid_balance": 0.0,
+     "mu_tau_mirror": 0.0,
+     "nH_quiver": 0.0,
+     "sfermion_channel": 0.0,
+     "AD_flat_n": 6.0,
+     "loop_selfconsistent": 0.0,
+     "loop_lambda": 0.0,
+     "loop_a": 0.0
+    },
+    "fixed": {
+     "strings_scale": 2,
+     "lib_stage4_survivors": 1.0,
+     "lib_pairs_closed": 77.0,
+     "soft_corr_sign": 1.0
+    },
+    "locked": {},
+    "na": [
+     "U41:axion_DM",
+     "U44:dark_matter_Omega_c_h2_from_the_field",
+     "U28:PS_scale",
+     "U28:monopoles",
+     "U32:monopole_flux",
+     "U32:KL_mue",
+     "U32:GW_PS",
+     "U40:nu_PSvev",
+     "U40:mono_r",
+     "U31:PS_coupling_match",
+     "U27:PS_vectorlike",
+     "U27:v6_fS",
+     "U29:breaking_during_inflation",
+     "U23:proton",
+     "U36:cosmic_strings",
+     "U16:pattern"
+    ],
+    "inert": [
+     "MR_mechanism",
+     "beta_c_gamma",
+     "kin_mix_tree_zero",
+     "hidden_curlyF0",
+     "fw_visible",
+     "hidden_clean_n",
+     "hidden_tau_max",
+     "dark_abund_lo",
+     "dark_abund_hi",
+     "wino_target_hi",
+     "fam_cost_bifund",
+     "fam_cost_clean"
+    ],
+    "inert_why": "C124: sonar showed these move no applicable lens on the quiver branch (D7-fold hidden/dark slots, E3 M_R, birefringence anomaly coefficient)",
+    "master_notes": {
+     "thread_amp": "C136 song: best 0 (cosmological-constant end); amp <= ~0.12 within 1 sigma; SN+DESI prefer ~0.15, CMB+H0 push back",
+     "compass_C139": "settled by compass_field.py in 2 cycles; r 5e-5 -> 4.9e-6 (N_eff wall, 1-sigma ladder), p 1 -> 0.75 (between stability/soft scale and the r prediction)"
+    },
+    "na_why": "no Pati-Salam on the dP3 SM-like quiver: PS scale, monopoles, PS leptoquarks, PS-VEV neutrinos and PS proton protection do not apply; proton stability at dP3 is a new gap (prepared cup); cosmic strings were scored on PS breaking (none here); U16 reads the unified coupling, not computed for the SM-like dP3 quiver (G33) - open, not OUT"
+   }
   }
  },
  "compass": [

@@ -1,6 +1,8 @@
 {
- "spin_seconds": 0.004462242126464844,
- "memory": {},
+ "spin_seconds": 0.09252095222473145,
+ "memory": {
+  "miss": 4
+ },
  "spun": 62,
  "unspun": {
   "U36 refraction, poles, twist, spin": [
