@@ -1,9 +1,7 @@
 {
- "spin_seconds": 0.10229086875915527,
- "memory": {
-  "miss": 4
- },
- "spun": 61,
+ "spin_seconds": 0.004462242126464844,
+ "memory": {},
+ "spun": 62,
  "unspun": {
   "U36 refraction, poles, twist, spin": [
    "knob_beta",
@@ -223,6 +221,11 @@
   "U68 dark-ion direct detection (C283)": {
    "direct_detection": "IN"
   },
+  "U82 vacuum reach: W0 at the symmetric point, twin, flux budget (C399 measuring tool)": {
+   "vac_point": "EDGE",
+   "vac_twin": "IN",
+   "vac_budget": "EDGE"
+  },
   "U70 stellar cooling and SN1987A axion (C279)": {
    "stellar_axion": "IN"
   },
@@ -363,6 +366,8 @@
   "U45 LVS closure:small_cycle_control",
   "U62 DESI DR2 dark energy, three SN sets (C189):desi_dark_energy",
   "U65 blow-up inflation reference lens (C224, not counted):blowup_ns",
+  "U82 vacuum reach: W0 at the symmetric point, twin, flux budget (C399 measuring tool):vac_point",
+  "U82 vacuum reach: W0 at the symmetric point, twin, flux budget (C399 measuring tool):vac_budget",
   "U63 rolling dark energy through clocks, EP and birefringence (C194):scalar_axion",
   "U63 rolling dark energy through clocks, EP and birefringence (C194):scalar_dark_energy",
   "U29 inflaton-breaking coupling:breaking_during_inflation",
@@ -853,6 +858,18 @@
    "value": 0.0,
    "source": "C344: non-perturbative exponent a_phi (0 = 2 pi)"
   },
+  "vac_w0_point": {
+   "value": 0.0,
+   "source": "C399: exact W0 != 0 ISD flux at a symmetric point (vacuum_reach.json)"
+  },
+  "vac_twin": {
+   "value": 1.0,
+   "source": "C399: visible/dark twin geometry"
+  },
+  "vac_N_gs": {
+   "value": -1.0,
+   "source": "C399: N_flux x g_s of the cheapest measured W0 != 0 vacuum (-1 = not measured)"
+  },
   "coupled_de": {
    "value": 0.0,
    "source": "C364: the dark energy is the coupled field (dd_* settings); U63 read on the field (1 = on)"
@@ -1034,6 +1051,9 @@
    "dd_limit": 2.2e-48,
    "dd_ratio": 0.09477181927955933,
    "dd_eps_max": 1.027212726057341e-12
+  },
+  "U82 vacuum reach: W0 at the symmetric point, twin, flux budget (C399 measuring tool)": {
+   "vac_N_needed": -1.0
   },
   "U70 stellar cooling and SN1987A axion (C279)": {
    "f_a_GeV": 1.7e+16,
