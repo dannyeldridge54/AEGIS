@@ -43,7 +43,7 @@ JOBS = {   # cmb_slow tests the locked UFE constants, not the record: it keys on
     # C344 balance: cmb_slow is keyed on the slow path's own code, so a fast-path edit does not restart a long run
     'cmb_slow': dict(key=lambda: _h(_src('c294_cmb.py', ('def spectra', 'def chi2(', 'def best(', 'def best2', "'--slow2'"))), cmd=[sys.executable, 'c294_cmb.py', '--slow2'], out='cloud_runs/C294_cmb_slow2.json', check=lambda o: _check_cmb(dict(o, key='k'))),
     # C346: the pole maps run on their own whenever the record or the engine changes (seconds each)
-    'poles': dict(key=lambda: _h(_engine_code(), _state_key()), cmd=[sys.executable, '-m', 'sieve.poles'], out='cloud_runs/C354_poles.json', check=lambda o: len(o.get('done', [])) == 6),   # C354: all pole maps in one container
+    'poles': dict(key=lambda: _h(_engine_code(), _state_key()), cmd=[sys.executable, '-m', 'sieve.poles'], out='cloud_runs/C354_poles.json', check=lambda o: len(o.get('done', [])) == 7),   # C354: all pole maps in one container
     'mcmc': dict(key=lambda: _h(_code('c296_mcmc.py'), _state_key()), cmd=[sys.executable, 'c296_mcmc.py', '300'], out='cloud_runs/C296_mcmc.json', check=_check_mcmc),
 }
 

@@ -23,7 +23,7 @@ class Core:
         self.g = WH._board(); self.B = self.g['B']
         if not hasattr(self.B, '_values0'): self.B._values0 = dict(self.B.values)
         self.tables = dict(ifx={}, abs_of={}); self.fns = {}; self.memo = {}; self.stats = dict(calls=0, hits=0, seconds=0.0)
-        self.unit_of = {}; self.override = {}; self._ctx = ''; self._uctx = {}; self.wire = {}; self.glob = {}; self._dcache = {}; self._instrument()   # C344: wire/glob hooks (stepper probes through the full evaluate, rails included); dials cached per state   # _uctx: per-unit memo context (C344 speed-up: only overridden units miss the memo)
+        self.unit_of = {}; self.override = {}; self._ctx = ''; self._uctx = {}; self.wire = {}; self.glob = {}; self.oscale = {}; self._dcache = {}; self._instrument()   # C344: wire/glob hooks (stepper probes through the full evaluate, rails included); dials cached per state   # _uctx: per-unit memo context (C344 speed-up: only overridden units miss the memo)
     def _instrument(self):
         """re-compile, with recording comparisons, every top-level function of live_board.py (into the board namespace) and of each helper module the units use"""
         import ast, importlib, textwrap
@@ -90,13 +90,25 @@ class Core:
                             res, rc = hit; recs[n] = rc
                         else:
                             w = self.B.wheels[n]; import wheel_engine as W; res = {outs[0] if outs else n: float(W.spin(w, {i: vals[i] for i in ins}))}
+                        if self.oscale: res = {k: (v*self.oscale[k] if k in self.oscale and isinstance(v, (int, float)) and not isinstance(v, bool) and not k.startswith(('light_', 'pull_', 'margin_')) else v) for k, v in res.items()}   # C355: any computed value scaled at its source
                         done[n] = res
                         if self.B.switches['auto_strings']: vals.update({k: v for k, v in res.items() if k != 'CRASH'})
                         pending.remove(n); prog = True
                 if not prog: break
         finally: os.chdir(cwd)
         return done, recs, vals
-    def evaluate(self, cand, state=None, rails=None):
+    def evaluate(self, cand, state=None, rails=None, scales=None):
+        """C355 scales: {name: factor} for ANY number in the engine - a field dial (scaled after the field is built) or any unit output (scaled where it is
+        computed, so every reader downstream sees it); factor < 0 flips a sign. The record itself can carry toggles as state keys 'scale:<name>'."""
+        st_ = dict(state or {}); sc = dict(scales or {}); sc.update({k[6:]: float(v) for k, v in st_.items() if k.startswith('scale:') and isinstance(v, (int, float))})
+        if not sc: return self._evaluate(cand, state, rails)
+        g0, o0 = dict(self.glob), dict(self.oscale); d0, _ = self.dials(cand, {k: v for k, v in st_.items() if not k.startswith('scale:')})
+        for k, f in sc.items():
+            if k in d0: self.glob[k] = self.glob.get(k, 1.0)*f
+            else: self.oscale[k] = self.oscale.get(k, 1.0)*f
+        try: return self._evaluate(cand, {k: v for k, v in st_.items() if not k.startswith('scale:')}, rails)
+        finally: self.glob, self.oscale = g0, o0
+    def _evaluate(self, cand, state=None, rails=None):
         """rails: {'inflation': 'blowup', 'data:DES_SN': '<registry key>', 'equation:<name>': True, ...} (sieve.rails)"""
         from sieve import rails as RL
         rails = dict(rails or {}); st = dict(state or {})

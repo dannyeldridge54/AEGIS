@@ -1,0 +1,19 @@
+{
+ "teeth": [
+  true,
+  {
+   "x_minus_sinx": true,
+   "pieces": 43916,
+   "zeros_to_50": 10
+  }
+ ],
+ "zeros": {
+  "T": 200.0,
+  "proven_zeros_on_line": 79,
+  "grid": 0.25,
+  "refined_points": 0
+ },
+ "expected_N": 79.19324718991587,
+ "seconds": 0.1,
+ "label": "PROVEN lower bound on zeros on the critical line up to T (interval arithmetic); evidence for RH up to T, not a proof"
+}
