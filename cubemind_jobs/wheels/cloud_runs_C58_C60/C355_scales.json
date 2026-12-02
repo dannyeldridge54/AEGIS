@@ -1,7 +1,7 @@
 {
- "numbers": 130,
+ "numbers": 135,
  "leaves_skipped": 222,
- "free": 94,
+ "free": 99,
  "pinned": 36,
  "tightest": [
   {
@@ -713,6 +713,27 @@
    "held_down_by": [],
    "held_up_by": []
   },
+  "dnpD_MeV": {
+   "value": 1405044.5941158263,
+   "down": null,
+   "up": null,
+   "held_down_by": [],
+   "held_up_by": []
+  },
+  "dnp_MeV": {
+   "value": 1.4743459679418867,
+   "down": null,
+   "up": null,
+   "held_down_by": [],
+   "held_up_by": []
+  },
+  "dphi_MP": {
+   "value": 0.47622561064404983,
+   "down": null,
+   "up": null,
+   "held_down_by": [],
+   "held_up_by": []
+  },
   "eps_D": {
    "value": 1e-12,
    "down": null,
@@ -1371,6 +1392,20 @@
    "held_up_by": [
     "U34:light_generation"
    ]
+  },
+  "zeta_max_EP": {
+   "value": 2.3237900077244503e-06,
+   "down": null,
+   "up": null,
+   "held_down_by": [],
+   "held_up_by": []
+  },
+  "zeta_max_clock": {
+   "value": 7.140736887200541e-08,
+   "down": null,
+   "up": null,
+   "held_down_by": [],
+   "held_up_by": []
   }
  }
 }
