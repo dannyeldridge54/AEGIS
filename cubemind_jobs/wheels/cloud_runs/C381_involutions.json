@@ -1,0 +1,73 @@
+{
+ "teeth": {
+  "lambda_trivial": true,
+  "identity_rank": 35,
+  "identity_rank_ok": true
+ },
+ "involutions": [
+  {
+   "q": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "omega_sign": 1,
+   "type": "identity",
+   "h21_minus_poly": 0,
+   "h21_plus_poly": 43,
+   "flux_dirs": 0,
+   "mass_rank": 0,
+   "massless_poly": 0
+  },
+  {
+   "q": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "1/2"
+   ],
+   "omega_sign": -1,
+   "type": "O3/O7",
+   "h21_minus_poly": 29,
+   "h21_plus_poly": 14,
+   "flux_dirs": 4,
+   "mass_rank": 27,
+   "massless_poly": 2
+  },
+  {
+   "q": [
+    "0",
+    "0",
+    "1/2",
+    "0",
+    "0"
+   ],
+   "omega_sign": -1,
+   "type": "O3/O7",
+   "h21_minus_poly": 36,
+   "h21_plus_poly": 7,
+   "flux_dirs": 4,
+   "mass_rank": 32,
+   "massless_poly": 4
+  },
+  {
+   "q": [
+    "0",
+    "0",
+    "1/2",
+    "0",
+    "1/2"
+   ],
+   "omega_sign": 1,
+   "type": "O5/O9",
+   "h21_minus_poly": 17,
+   "h21_plus_poly": 26,
+   "flux_dirs": 0,
+   "mass_rank": 0,
+   "massless_poly": 17
+  }
+ ]
+}
