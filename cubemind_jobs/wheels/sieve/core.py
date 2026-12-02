@@ -108,6 +108,9 @@ class Core:
             else: self.oscale[k] = self.oscale.get(k, 1.0)*f
         try: return self._evaluate(cand, {k: v for k, v in st_.items() if not k.startswith('scale:')}, rails)
         finally: self.glob, self.oscale = g0, o0
+    def _epochT(self):
+        if not hasattr(self, '_eT'): self._eT = json.load(open(os.path.join(HERE, 'wheel_config.json')))['epoch_T_GeV']
+        return self._eT
     def _evaluate(self, cand, state=None, rails=None):
         """rails: {'inflation': 'blowup', 'data:DES_SN': '<registry key>', 'equation:<name>': True, ...} (sieve.rails)"""
         from sieve import rails as RL
@@ -128,6 +131,18 @@ class Core:
             for k_, f_ in self.glob.items():
                 if isinstance(d.get(k_), (int, float)): d[k_] = d[k_]*f_
             self.override.update(self.wire)
+            if st.get('dark_drift'):   # C363: the dark proton's mass at each dark unit's own epoch, from the coupled field (centre = today, out = earlier)
+                import coupled2 as Q2; cfgT = self._epochT()
+                sh = Q2.SHAPE_CODE[int(st.get('dd_shape', 0))]; args = (sh, float(st['dd_slope']), float(st['dd_beta']), bool(st.get('dd_growing', 0)))
+                for u_ in self.B.order:
+                    ins_ = self.B._io(u_)[0]; short = u_.split()[0]
+                    if not any(x in ins_ for x in ('dD_p', 'dD_h')) or short in self.override: continue
+                    f_ = Q2.drift_factor(*args, cfgT.get(short, 1e-13))
+                    if st.get('dd_anchor'): f_ = f_/Q2.drift_factor(*args, 1.0)   # out-in: the record's value is the EARLY (frozen) mass and today's is the drifted one
+                    fn_ = self.fns.get(u_)
+                    if fn_ is None or abs(f_ - 1) < 1e-12: continue
+                    self.override[short] = (lambda fn, f: lambda **kw: fn(**{k: (v*f if k in ('dD_p', 'dD_h') and isinstance(v, (int, float)) else v) for k, v in kw.items()}))(fn_, f_)
+                    self._uctx[short] = 'drift:%r:%r' % (args, f_)
             for k, v in rails.items():   # 'string' equation rails re-root a field string before the board spins
                 q = RL.EQUATIONS.get(k[9:]) if k.startswith('equation:') and v else None
                 if q and q['kind'] == 'string': d[q['target']] = float(q['fn'](**{i: d[i] for i in q['inputs']}))
@@ -139,7 +154,7 @@ class Core:
                     except Exception as ex: done['SV:' + q['name']] = {'CRASH': type(ex).__name__}
         finally:
             for k, v in saved.items(): slots[k]['active'] = v
-            self.override = {}; self._ctx = ''
+            self.override = {}; self._ctx = ''; self._uctx = {k: v for k, v in self._uctx.items() if not str(v).startswith('drift:')}   # C363: drift keys never outlive their call
         return self._finish(done, recs, vals, d, F)
     def _finish(self, done, recs, vals, d, F):
         L = {f'{n.split()[0]}:{k[6:]}': NAME.get(x, 'OUT') for n, o in done.items() for k, x in o.items() if k.startswith('light_')}

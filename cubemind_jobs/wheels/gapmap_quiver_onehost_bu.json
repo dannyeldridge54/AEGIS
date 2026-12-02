@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 18:58",
+ "t": "2026-12-01 19:06",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1578,15 +1578,6 @@
    "note": "",
    "prepared": []
   },
-  "coupled2.py not in the repo copy": {
-   "source": "M repo sync",
-   "kind": "wiring",
-   "closes": "copy and commit",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U36:birefringence": {
    "source": "referee gate",
    "kind": "gate",
@@ -2404,6 +2395,15 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "coupled2.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 19:06",
    "prepared": []
   },
   "coupled.py not in the repo copy": {

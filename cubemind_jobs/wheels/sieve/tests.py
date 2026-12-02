@@ -206,6 +206,16 @@ def T36():
     from sieve import ladder as LD
     return LD.teeth()
 
+def T37():
+    """teething of the dark-proton drift (C363): beta = 0 is the record; today's units see no change; the out-in anchor fixes the early value instead of today's"""
+    import json, os, warnings; warnings.filterwarnings('ignore'); import coupled2 as Q2
+    from sieve import core as CO
+    H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); C = CO.Core(); st = json.load(open(os.path.join(H, 'cloud_runs', 'C191_fitall_quiver_onehost_lbu.json')))['state']
+    b = C.evaluate('quiver_onehost_lbu', st); z = C.evaluate('quiver_onehost_lbu', dict(st, dark_drift=1, dd_shape=0, dd_slope=1.2, dd_beta=0.0, dd_growing=0))
+    f_today, f_early = Q2.drift_factor('exp', 1.2, -0.066, False, 1e-13), Q2.drift_factor('exp', 1.2, -0.066, False, 1.0)
+    back = C.evaluate('quiver_onehost_lbu', st)['lights'] == b['lights']
+    return z['lights'] == b['lights'] and abs(f_today - 1) < 1e-9 and f_early > 1 and back, dict(identity=z['lights'] == b['lights'], today=f_today, early=f_early, restored=back)
+
 def _run_one(name):
     import time as _t; t0 = _t.time()
     try: ok, info = globals()[name]()
@@ -234,7 +244,7 @@ def T12():
     return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld, killed_reruns=rerun)
 
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, T28, T29, T30, T31, T32, T33, T34, T35, T36] + ([T9] if '--prize' in sys.argv else []); res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, T28, T29, T30, T31, T32, T33, T34, T35, T36, T37] + ([T9] if '--prize' in sys.argv else []); res = {}
     # C359 speed: the tests are independent, so they run on every core at once (longest first); each returns (name, PASS, seconds, info)
     from multiprocessing import Pool
     order = sorted(tests, key=lambda t: -_LAST.get(t.__name__, 1.0)); names = {t.__name__: t for t in tests}

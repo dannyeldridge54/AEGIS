@@ -19,7 +19,7 @@ def job(args):
 if __name__ == '__main__':
     t = time.time(); allr = []
     with Pool(2) as P:
-        for r in P.imap_unordered(job, [(s, g) for s in SL for g in (False, True)]):
+        for r in P.imap_unordered(job, [(s, g) for s in SL for g in (False, True)]):   # (guarded points)
             allr += r; json.dump(dict(done=len(allr), seconds=round(time.time() - t)), open('cloud_runs/C362_progress.json', 'w'))
     allr.sort(key=lambda r: (len(r['broke']), abs(r['w0e'] + 0.7943) + abs(r['wae'] + 0.7917)))
     json.dump(dict(rows=allr, best=allr[:10], seconds=round(time.time() - t)), open('cloud_runs/C362_shapes.json', 'w'), indent=1, default=float)
