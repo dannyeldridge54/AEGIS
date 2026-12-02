@@ -1,0 +1,63 @@
+{
+ "rounds": [
+  {
+   "round": 0,
+   "paths": 3,
+   "pool": 1013,
+   "best_score": 0.06505370506542085,
+   "best": {
+    "gs": 0.12103765396046524,
+    "W0": 10.668843342928334,
+    "cone": 0.6714619209420576,
+    "control": 0.004819742153628317,
+    "t": 0.004759608856055909
+   },
+   "reached": 3,
+   "controlled": 0,
+   "held_max": 0.7842891340627666,
+   "sec": 479.6
+  }
+ ],
+ "found": [
+  {
+   "N": 83.0,
+   "gs": 4.325312604590517e-05,
+   "W0": 490.53215841375726,
+   "em": 3.739147537111248e+17,
+   "cone": -171263.79556162702,
+   "control": 0.0,
+   "phase": "far phase / runaway",
+   "controlled": false,
+   "in_windows": false,
+   "board": null,
+   "round": 0
+  },
+  {
+   "N": 83.0,
+   "gs": 2.6449286466506827e-07,
+   "W0": 6298.484658029085,
+   "em": 1.5938344464409048e+24,
+   "cone": -10128472.356831662,
+   "control": 0.0,
+   "phase": "far phase / runaway",
+   "controlled": false,
+   "in_windows": false,
+   "board": null,
+   "round": 0
+  },
+  {
+   "N": 83.0,
+   "gs": Infinity,
+   "W0": 215.58795366449,
+   "em": 3645445804614124.0,
+   "cone": -373817.2846701884,
+   "control": 0.0,
+   "phase": "far phase / runaway",
+   "controlled": false,
+   "in_windows": false,
+   "board": null,
+   "round": 0
+  }
+ ],
+ "time": "23:36:26"
+}

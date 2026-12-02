@@ -1,0 +1,83 @@
+{
+ "theta": 0.125,
+ "direction": "up",
+ "rows": [
+  {
+   "s": 0.7,
+   "traced": 10,
+   "held_max": 0.14785534520878613,
+   "held_med": 0.06775001176088041,
+   "reached": 4,
+   "controlled": 0,
+   "in_windows": 0,
+   "phases": [
+    "far phase / runaway",
+    "far phase / runaway",
+    "far phase / runaway",
+    "far phase / runaway"
+   ],
+   "sec": 469.0
+  }
+ ],
+ "reached": 4,
+ "controlled": 0,
+ "t": "23:34:27",
+ "found": [
+  {
+   "N": 73.0,
+   "gs": 0.1380482782414812,
+   "W0": 488.98593434420917,
+   "em": -149127.92678833008,
+   "cone": -82.12555810010919,
+   "control": 0.9999502104657219,
+   "phase": "far phase / runaway",
+   "controlled": false,
+   "in_windows": false,
+   "board": null,
+   "theta": 0.125,
+   "s": 0.7
+  },
+  {
+   "N": 73.0,
+   "gs": Infinity,
+   "W0": 21.30221963418844,
+   "em": -3505459631.6104174,
+   "cone": -2011.4115910412015,
+   "control": 0.1288518707145497,
+   "phase": "far phase / runaway",
+   "controlled": false,
+   "in_windows": false,
+   "board": null,
+   "theta": 0.125,
+   "s": 0.7
+  },
+  {
+   "N": 73.0,
+   "gs": Infinity,
+   "W0": 110.77639622014281,
+   "em": -93842129052.17618,
+   "cone": -11493.69308985379,
+   "control": 3.927597562033888e-09,
+   "phase": "far phase / runaway",
+   "controlled": false,
+   "in_windows": false,
+   "board": null,
+   "theta": 0.125,
+   "s": 0.7
+  },
+  {
+   "N": 73.0,
+   "gs": Infinity,
+   "W0": 10.2816164513348,
+   "em": -71070806.42462158,
+   "cone": -551.7376318545623,
+   "control": 0.7167738135414656,
+   "phase": "far phase / runaway",
+   "controlled": false,
+   "in_windows": false,
+   "board": null,
+   "theta": 0.125,
+   "s": 0.7
+  }
+ ]
+}

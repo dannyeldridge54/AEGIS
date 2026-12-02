@@ -42,3 +42,18 @@
   (damped exact Newton at t -> 1) brings paths to the integer flux. FIRST COMPLETED PATHS: every one ends at a runaway far past the walls (cone -1e5 ... -3e9, g_s 1e-7 ... 4e-5,
   W0 2e2 ... 6e3) - a boundary of moduli space, not a controlled vacuum. Classified 'far phase / runaway', not accepted. Full v2 sweep (4 angles x both directions x 4 layers) launched
   with this classification; verdict rules unchanged.
+- D14-D21 (Danny 23:27-23:43; all locked BEFORE the census below is scored): swarm (paths score themselves vs the goal g_s = 0.121, W0 = 10, cone >= 0.5, control < 0.1 and share one
+  pool; rounds re-aim at the best diverse pool points, each with its own g_s); re-lensing (a stopped path at t >= 0.25 gets a fresh anchored lattice at its own point and swaps
+  endpoint, depth <= 2); endgame only from t >= 0.5 (earlier jumps gave unphysical endpoints: e^-K < 0); leap cap 8; geared chain (centre + 4 outward rings, gear 1/(1 + k/2),
+  slip clutch 0.3 |Im z|) - tested: rings stay in unison at g_s 0.12, W0 8.7-11.2 but the clutched centre stalls at t = 0.06 (kept as a tool, not in the census); sphere decoding
+  (BKZ-20 + enumeration): exact closest points have tadpole ~1200 (gap 8e-5) - none within 88, LLL stays the picker; detoured homotopy: FAILED teeth (planted path lost at
+  t = 0.01; real paths did worse) - off (non-holomorphic system, the gamma-trick guarantee does not apply); Gmin stepping (1e-8, stepped down per correction): passes teeth, on;
+  conifold-aimed targets (slide Im z beside the most-hit faces, distance 0.5); folding of symmetric duplicates; independent re-check of any controlled hit (original
+  finite-difference solver from a perturbed start must return to the same vacuum; twin integer). Census: 4 angles x 3 tip layers + 12 conifold targets, then up to 2 swarm rounds.
+  Verdict rule unchanged: PASS needs a controlled, re-checked vacuum in both windows.
+- D22 (06:31 check-in; recorded before any pinch result is scored): census round 0 so far (9/24 targets): 22 endpoints, all 'far phase / runaway'; the four closest to the goal sit
+  AT a conifold-type point (one line at x_q = 1: control 1.0), g_s 0.031-0.039, W0 15.4-17.3, cone -36 ... -43. A GV = 1 line shrinking is a conifold, so the integer vacua want a
+  throat. PINCH (GKP) added as a separate search arm: throat flux M on the line's shrinking cycle (X-slots, M q_a) and -K on its dual (F-slots), (M, K) = (11, 2) and (18, 3) from C376;
+  target beside the conifold (q.Re z = 0, 2 pi q.Im z = exp(-2 pi K/(g_s M))); the rest of the flux by offset CVP to the derived W0 = 10 at g_s = 0.121; traced with every catcher.
+  classify_pinch treats the pinched line exactly (it is the throat) and takes control over the OTHER lines. A pinch hit counts for the verdict only if controlled_pinch, in both
+  windows, and re-checked (same rule as D21). First look: candidates N = 73 (throat included), W0 at target 10.05, IASD gap 5e-3; direct Newton runs away (as unpinched) - tracing.

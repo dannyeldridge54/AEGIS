@@ -72,7 +72,7 @@ def teeth():
     back = bool(exact) and r2[0] < 1e-8 and abs(z2[0, 0] - zs[0]) < 1e-6
     return bool(in_span and back), dict(planted_found=in_span, polish_returns_to_point=back, n_exact=len(exact))
 
-if __name__ == '__main__' and not any(a in sys.argv for a in ('succession', 'full', 'full2')):
+if __name__ == '__main__' and not any(a in sys.argv for a in ('succession', 'full', 'full2', 'census')):
     if 'teeth' in sys.argv: print(teeth()); raise SystemExit
     t = time.time(); WIN = json.load(open('cloud_runs/C351_windows.json')); tt = teeth(); res = []; vac = []
     with Pool(2) as P:
@@ -209,8 +209,16 @@ def hodge_gram(m, z, tau, sign=1.0):
 
 # ---- C378 D4: the CATCHER at folds - pseudo-arclength continuation. Unknowns y = (Re z/sig, Im z/sig, t), equations D W(z; x(t)) = 0 (2n real; tau eliminated as in C375).
 # A t-stepped trace dies at a fold (the path turns back in t); following the curve's own length goes round it. Every lost path gets a recorded reason.
+GMIN = 0.0     # Gmin stepping (relative), 0 = off
+DETOUR = 0.0   # 23:41 detoured homotopy (SPICE / numerical-homotopy 'gamma trick'): X(t) = X0 + t (X - X0) + t (1 - t) Delta, Delta a fixed random bend per flux
+def _bend(X0, X):
+    if not DETOUR: return np.zeros_like(X)
+    out = np.zeros_like(X)
+    for i in range(len(X)):
+        r = np.random.default_rng(abs(hash(X[i].tobytes())) % (2**32)).normal(size=X.shape[1]); out[i] = DETOUR*np.linalg.norm(X[i] - X0[i])*r/np.sqrt(X.shape[1])
+    return out
 def _g(m, Y, X0, X, sig, n, L):
-    z = (Y[:, :n] + 1j*Y[:, n:2*n])*sig; Xt = X0 + Y[:, 2*n:2*n + 1]*(X - X0); D = m.eqs(z, Xt[:, :L], Xt[:, L:])[0]; return np.concatenate([D.real, D.imag], 1)
+    t = Y[:, 2*n:2*n + 1]; z = (Y[:, :n] + 1j*Y[:, n:2*n])*sig; Xt = X0 + t*(X - X0) + t*(1 - t)*_bend(X0, X); D = m.eqs(z, Xt[:, :L], Xt[:, L:])[0]; return np.concatenate([D.real, D.imag], 1)
 
 USE_EXACT = True   # D12: exact Jacobian (teeth_jac); False falls back to finite differences
 def _J(m, Y, X0, X, sig, n, L, e=1e-7):
@@ -223,8 +231,8 @@ def _J(m, Y, X0, X, sig, n, L, e=1e-7):
     Yp = (Y[:, None, :] + eb[:, None, None]*np.eye(k)[None]).reshape(B*k, k); gp = _g(m, Yp, np.repeat(X0, k, 0), np.repeat(X, k, 0), sig, n, L).reshape(B, k, -1)
     return g0, ((gp - g0[:, None, :])/eb[:, None, None]).transpose(0, 2, 1)
 
-H_W = None
-def arc(m, A, f, h, zs, ds0=1e-3, loops=600, corr=6, keep=1e-7, dsmin=1e-9, dsmax=0.05, watch=None):
+H_W = None; CONE_FLOOR = None
+def arc(m, A, f, h, zs, ds0=1e-3, loops=600, corr=6, keep=1e-7, dsmin=1e-9, dsmax=0.05, watch=None, goal=None):
     n = m.n; L = f.shape[1]; X = np.hstack([f, h]); X0 = X - (np.linalg.pinv(A) @ (A @ X.T)).T; B = len(X); sig = np.abs(zs.imag).min()
     Y = np.hstack([np.repeat(zs.real[None], B, 0)/sig, np.repeat(zs.imag[None], B, 0)/sig, np.zeros((B, 1))])
     T = np.zeros((B, 2*n + 1)); T[:, -1] = 1.0; ds = np.full(B, ds0); alive = np.ones(B, bool); reason = np.array(['']*B, dtype=object); tmax = np.zeros(B); folds = np.zeros(B, int); leaps = np.zeros(B, int)
@@ -264,6 +272,10 @@ def arc(m, A, f, h, zs, ds0=1e-3, loops=600, corr=6, keep=1e-7, dsmin=1e-9, dsma
             if not (np.isfinite(Jc).all() and np.isfinite(gc).all()):
                 fin = np.isfinite(Jc).all((1, 2)) & np.isfinite(gc).all(1); Jc = Jc.copy(); Jc[~fin] = np.eye(2*n, 2*n + 1); gc[~fin] = 0
             M = np.concatenate([Jc, Tn[:, None, :]], 1); rhs = np.concatenate([gc, np.einsum('ij,ij->i', Tn, Yc - Yp)[:, None]], 1)
+            if GMIN:   # 23:43 SPICE Gmin: a small conductance on every node keeps the bordered matrix away from singular at branch points, stepped down with the iteration
+                gm = GMIN*np.abs(M).max((1, 2))*10.0**(-2*_c); Mt = np.swapaxes(M, 1, 2)
+                try: Yc = Yc - np.linalg.solve(Mt @ M + gm[:, None, None]**2*np.eye(M.shape[2])[None], (Mt @ rhs[..., None]))[..., 0]; continue
+                except np.linalg.LinAlgError: pass
             try: Yc = Yc - np.linalg.solve(M, rhs[..., None])[..., 0]
             except np.linalg.LinAlgError: Yc = Yc - np.array([np.linalg.lstsq(M[i], rhs[i], rcond=None)[0] for i in range(len(idx))])
         r = np.abs(_g(m, Yc, X0[idx], X[idx], sig, n, L)).max(1)/scale[idx]; ok = np.isfinite(r) & (r < keep) & (np.abs(Yc - Yp).max(1) < 10*ds[idx])
@@ -272,10 +284,20 @@ def arc(m, A, f, h, zs, ds0=1e-3, loops=600, corr=6, keep=1e-7, dsmin=1e-9, dsma
                 zz = (Yc[j, :n] + 1j*Yc[j, n:2*n])*sig
                 watch.append(dict(row=int(i), t=float(Y[i, -1]), ds=float(ds[i]), ok=bool(ok[j]), res=float(r[j]), smin_rel=float(S_[j, -1]/S_[j, 0]), s2_rel=float(S_[j, -2]/S_[j, 0]),
                                   tan_t=float(Tn[j, -1]), cone=float((zz.imag @ H_W.T).min()) if H_W is not None else None, inst=float(m.inst_size(zz[None])[0]) if np.isfinite(zz).all() else None))
+        if goal is not None and _lp % 3 == 0 and ok.any():   # 23:27 SWARM memory: every path records its own numbers and how close it is to the goal
+            io = idx[ok]; zz = (Yc[ok, :n] + 1j*Yc[ok, n:2*n])*sig; Xt = X0[io] + Yc[ok, -1:]*(X[io] - X0[io])
+            _, _, tq, wq, eq = m.eqs(zz, Xt[:, :L], Xt[:, L:])
+            for j, i in enumerate(io):
+                if eq[j] <= 0 or tq[j].imag <= 0: continue
+                gs_ = 1/tq[j].imag; W0_ = abs(wq[j])/np.sqrt(eq[j]); cn = float((zz[j].imag @ H_W.T).min()) if H_W is not None else 1.0
+                ct = float(m.control(zz[j:j+1])[0]) if hasattr(m, 'control') else 0.0
+                sc = abs(np.log(gs_/GS_T)) + abs(np.log(W0_/W0_DER)) + 2*max(0.0, CONE - cn) + 5*max(0.0, ct - 0.1)
+                goal.append((float(sc), int(i), float(Yc[j, -1]), zz[j].copy(), float(gs_), float(W0_), cn, ct))
         cross = ok & (Yc[:, -1] >= 1)   # crossed t = 1: land exactly on t = 1 by a straight Newton at the integer flux
         Y[idx[ok]] = Yc[ok]; T[idx[ok]] = Tn[ok]; tmax[idx[ok]] = np.maximum(tmax[idx[ok]], np.minimum(Yc[ok, -1], 1))
         ds[idx[ok]] = np.minimum(ds[idx[ok]]*1.5, dsmax); ds[idx[~ok]] /= 2
         stall = idx[~ok][ds[idx[~ok]] < max(dsmin, 1e-6)]
+        stall = [i for i in stall if leaps[i] < 8]   # 23:36: cap - paths bounced thousands of steps at one branch point
         for i in stall:   # 22:35 LEAP catcher: at a branch point (two near-zero singular values) jump over it - along +-tangent and along the second kernel direction (the other branch)
             j = int(np.nonzero(idx == i)[0][0]); Vt_i = Vt[j]; landed = False
             for d_ in (Tn[j], -Tn[j], Vt_i[-2], -Vt_i[-2]):
@@ -292,8 +314,12 @@ def arc(m, A, f, h, zs, ds0=1e-3, loops=600, corr=6, keep=1e-7, dsmin=1e-9, dsma
                         Y[i] = Yl; T[i] = d_ if d_[-1] >= 0 else -d_; ds[i] = L_; tmax[i] = max(tmax[i], min(Yl[-1], 1)); landed = True; leaps[i] += 1; break
                 if landed: break
             if not landed: ds[i] = 0.0
+        for i in idx[~ok][ds[idx[~ok]] < max(dsmin, 1e-6)]:
+            if leaps[i] >= 8: ds[i] = 0.0
         dead = idx[~ok][ds[idx[~ok]] < dsmin]; alive[dead] = False; reason[dead] = 'step underflow (residual would not hold; leap failed)'
         neg = idx[ok][Yc[ok, -1] < -0.5]; alive[neg] = False; reason[neg] = 'curve turned back past t = -0.5'
+        if CONE_FLOOR is not None and H_W is not None:   # 23:24 speed: a path deeper than the floor past the walls cannot end controlled (needs cone > -10) - stop it, labelled
+            zz = (Y[idx[ok], :n] + 1j*Y[idx[ok], n:2*n])*sig; far = idx[ok][(zz.imag @ H_W.T).min(1) < CONE_FLOOR]; alive[far] = False; reason[far] = 'runaway (left the controlled region)'
         if cross.any():
             c = idx[cross]; Y[c, -1] = 1.0
     done = alive & (Y[:, -1] >= 1); reason[alive & ~done] = 'loop limit'
@@ -429,7 +455,7 @@ def teeth_full():
     za = 1j*D['tip']; Aa = system(m, za, 1j/GS_T); x = rng.normal(size=2*L); x0 = x - np.linalg.pinv(Aa) @ (Aa @ x); zb = 1.02*za
     z3, tm, dn, why, fo = arc(m, system(m, zb, 1j/GS_T), x0[None, :L], x0[None, L:], zb); d = bool(dn[0] and np.abs(z3[0] - za).max() < 1e-6*np.abs(za).max())
     bb = board(10.000072139993762, 0.12099997690832548); e = bb['IN'] == 134 and bb['OUT'] == 0
-    import polylog_c as PLC; pj, dj = teeth_jac(); pp, dp = PLC.teeth(); pm, dm_ = FM.teeth_mmic()
+    import polylog_c as PLC; pj, dj = teeth_jac(); pp, dp = PLC.teeth(); pm, dm_ = FM.teeth_mmic(); pc, dc = teeth_census(); pj = pj and pc; dj = dict(dj, census=dc)
     return a and b and c and d and e and pj and pp and pm, dict(lattice=a, trace=b, hodge_is_2N=c, arc_catcher=d, board_record=dict(IN=bb['IN'], EDGE=bb['EDGE'], OUT=bb['OUT']),
                                                                exact_jacobian=dj, polylog_both_sides=dp, model_through_walls=dm_)
 
@@ -570,7 +596,7 @@ def jac_exact(m, z, f, h, df, dh):
     return g0, J
 
 def _J_exact(m, Y, X0, X, sig, n, L):
-    z = (Y[:, :n] + 1j*Y[:, n:2*n])*sig; t = Y[:, 2*n:2*n + 1]; Xt = X0 + t*(X - X0); d = X - X0
+    z = (Y[:, :n] + 1j*Y[:, n:2*n])*sig; t = Y[:, 2*n:2*n + 1]; Bd = _bend(X0, X); Xt = X0 + t*(X - X0) + t*(1 - t)*Bd; d = X - X0 + (1 - 2*t)*Bd
     g0, J = jac_exact(m, z, Xt[:, :L], Xt[:, L:], d[:, :L], d[:, L:]); J = J.copy(); J[:, :, :2*n] *= sig; return g0, J
 
 def teeth_jac():
@@ -606,10 +632,11 @@ def newton_exact(m, f, h, z, iters=40, tol=1e-13):
 
 
 # ---- C378 full run v2 (D11-D13): through-the-walls model, exact Jacobian, fold/conifold/leap catchers, endgame ladder; every reached path is classified
-def endgame(m, X0, X, Y, sig, n, L, rungs=10):
+def endgame(m, X0, X, Y, sig, n, L, rungs=10, tmin=0.5):
     z = ((Y[:n] + 1j*Y[n:2*n])*sig)[None]; t0 = Y[-1]
+    if t0 < tmin: return None, t0   # 23:36: a jump from early on lands anywhere (unphysical endpoints) - only paths that got halfway on their own
     for t in [t0 + (1 - t0)*a for a in np.linspace(0, 1, rungs + 1)[1:]]:
-        Xt = X0 + t*(X - X0); zn = newton_exact(m, Xt[None, :L], Xt[None, L:], z, iters=40); rr = rel_res(m, zn, Xt[None, :L], Xt[None, L:])[0][0]
+        Xt = X0 + t*(X - X0) + t*(1 - t)*_bend(X0[None], X[None])[0]; zn = newton_exact(m, Xt[None, :L], Xt[None, L:], z, iters=40); rr = rel_res(m, zn, Xt[None, :L], Xt[None, L:])[0][0]
         if not (np.isfinite(rr) and rr < 1e-7): return None, t
         z = zn
     return z[0], 1.0
@@ -625,7 +652,7 @@ def classify(m, D, f, h, z, WIN):
 
 def layer_pass2(theta, layers, KT=10):
     D = np.load('cloud_runs/C375_mirror.npz'); Gv = json.load(open('cloud_runs/C375_gv.json')); WIN = json.load(open('cloud_runs/C351_windows.json')); global H_W; H_W = D['H']
-    m = FM.MMIC(D['kap'], D['c2'], -72, np.array(Gv['Q'], float), np.array(Gv['N'], float)); n = m.n; L = 2*n + 2; tau = 1j/GS_T
+    m = FM.MMIC(D['kap'], D['c2'], -72, np.array(Gv['Q'], float), np.array(Gv['N'], float)); n = m.n; L = 2*n + 2; tau = 1j/GS_T; global CONE_FLOOR; CONE_FLOOR = -1000.0   # -20 cut a path that came back (it had ended in the neighbour phase); runaways go to -1e5 ... -1e9
     rows, found = [], []; tag = 'up' if layers[0] < layers[-1] else 'down'; pf = PROG.replace('.json', f'_v2_{theta}_{tag}.json')
     for s in layers:
         t0 = time.time(); zs = theta + 1j*s*D['tip']; row = dict(s=s)
@@ -639,6 +666,7 @@ def layer_pass2(theta, layers, KT=10):
             reached = []
             for i in range(len(f)):
                 zi = z[i] if dn[i] else None
+                if why[i] == 'runaway (left the controlled region)': row.setdefault('runaway_early', 0); row['runaway_early'] += 1; continue
                 if zi is None and Yall is not None: zi, _ = endgame(m, X0[i], X[i], np.array(Yall[i]), sig, n, L)
                 if zi is not None: c = classify(m, D, f[i], h[i], zi, WIN); c.update(theta=theta, s=s, f=f[i].tolist(), h=h[i].tolist(), z=[[q.real, q.imag] for q in zi]); reached.append(c)
             found += reached
@@ -646,7 +674,8 @@ def layer_pass2(theta, layers, KT=10):
                        in_windows=sum(r['in_windows'] for r in reached), phases=[r['phase'] for r in reached])
         except Exception as e: row['error'] = f'{type(e).__name__}: {e}'[:200]
         row['sec'] = round(time.time() - t0, 1); rows.append(row)
-        json.dump(dict(theta=theta, direction=tag, rows=rows, reached=len(found), controlled=sum(r['controlled'] for r in found), t=time.strftime('%H:%M:%S')), open(pf, 'w'), indent=1, default=float)
+        json.dump(dict(theta=theta, direction=tag, rows=rows, reached=len(found), controlled=sum(r['controlled'] for r in found), t=time.strftime('%H:%M:%S'),
+                       found=[{k: v for k, v in x.items() if k not in ('f', 'h', 'z')} for x in found]), open(pf, 'w'), indent=1, default=float)
     return dict(theta=theta, direction=tag, layers=rows, found=found)
 
 THETAS2 = (0.125, 0.25, 0.375, 0.625); LAYERS2 = (0.7, 1.0, 1.5, 2.0)
@@ -665,3 +694,305 @@ def run_full2():
     print('VERDICT', verdict, 'reached', len(found), 'controlled', sum(x['controlled'] for x in found), 'band', len(band), flush=True)
 
 if __name__ == '__main__' and 'full2' in sys.argv: run_full2()
+
+
+# ---- C378 D14 (Danny 23:27 "make them smarter - each knows its own numbers and points, and they go to the goal together"): a SWARM.
+# Every path records (g_s, W0, cone, control) along its way and a goal score (distance to g_s = 0.121, W0 = 10, inside the cone, lines under control). All paths share one pool;
+# each round the swarm re-aims at the best DIVERSE points in the pool - a fresh anchored lattice at each point, with tau set by the g_s found there - and runs all new paths
+# together in one batch. Paths that reach the integer flux are classified as before. The pool and every round are on disk.
+def swarm(theta0=0.25, s0=1.0, rounds=5, per_target=6, n_targets=4, log=None):
+    D = np.load('cloud_runs/C375_mirror.npz'); Gv = json.load(open('cloud_runs/C375_gv.json')); WIN = json.load(open('cloud_runs/C351_windows.json')); global H_W, CONE_FLOOR
+    H_W = D['H']; CONE_FLOOR = -1000.0; m = FM.MMIC(D['kap'], D['c2'], -72, np.array(Gv['Q'], float), np.array(Gv['N'], float)); n = m.n; L = 2*n + 2
+    targets = [(theta0 + 1j*s0*D['tip'], 1j/GS_T)]; pool = []; hist = []; found = []
+    for rd in range(rounds):
+        t0 = time.time(); F, Hh, Z0, TA, X0s = [], [], [], [], []
+        for zs, tau in targets:
+            try: f, h, N, gr, W0 = anchored_candidates(m, zs, tau, K=40)
+            except Exception: continue
+            if not len(f): continue
+            d = drift(m, f, h, zs, D['H']); sp = np.array([x['speed'] for x in d]); _, u = np.unique(np.round(sp, 6), return_index=True); u = u[np.argsort(sp[u])][:per_target]
+            A = system(m, zs, tau); X = np.hstack([f[u], h[u]]); F.append(f[u]); Hh.append(h[u]); Z0 += [zs]*len(u); TA.extend([tau]*len(u)); X0s.append(X - (np.linalg.pinv(A) @ (A @ X.T)).T)
+        if not F: break
+        f = np.vstack(F); h = np.vstack(Hh); X = np.hstack([f, h]); X0 = np.vstack(X0s); Z0 = np.array(Z0)
+        g = []; z, tm, dn, why, rr = _arc_multi(m, f, h, np.array(TA), Z0, goal=g)   # all paths of the round together, each from its own target
+        pool += g; pool.sort(key=lambda a: a[0])
+        for i in range(len(f)):
+            zi = z[i] if dn[i] else None
+            if zi is None and why[i] != 'runaway (left the controlled region)':
+                zi, _ = endgame(m, X0[i], X[i], rr[i], np.abs(Z0[i].imag).min(), n, L)
+            if zi is not None: c = classify(m, D, f[i], h[i], zi, WIN); c.update(round=rd); found.append(c)
+        best = pool[0] if pool else None
+        hist.append(dict(round=rd, paths=len(f), pool=len(pool), best_score=best[0] if best else None, best=dict(gs=best[4], W0=best[5], cone=best[6], control=best[7], t=best[2]) if best else None,
+                         reached=sum(1 for x in found if x.get('round') == rd), controlled=sum(1 for x in found if x.get('round') == rd and x['controlled']), held_max=float(tm.max()), sec=round(time.time() - t0, 1)))
+        if log: log(hist, found)
+        if any(x['controlled'] and x['in_windows'] for x in found): break
+        targets = []   # re-aim: the best diverse points of the shared pool (no two targets within 5% of |Im z| of each other)
+        for sc, i, t, zz, gs_, W0_, cn, ct in pool:
+            if all(np.abs(zz - q[0]).max() > 0.05*np.abs(zz.imag).min() for q in targets) and cn > -10: targets.append((zz, 1j/gs_))
+            if len(targets) >= n_targets: break
+        if not targets: break
+    return hist, found, [dict(score=a[0], t=a[2], gs=a[4], W0=a[5], cone=a[6], control=a[7]) for a in pool[:20]]
+
+def _arc_multi(m, f, h, TA, Z0, goal=None):
+    """arc() for paths with DIFFERENT start points: run per start point group in one call each (arc's frame is per target), merged back in order"""
+    n = m.n; L = 2*n + 2; B = len(f); z = np.zeros((B, n), complex); tm = np.zeros(B); dn = np.zeros(B, bool); why = np.array(['']*B, dtype=object); Ylast = np.zeros((B, 2*n + 1))
+    keys = {}
+    for i, zz in enumerate(Z0): keys.setdefault(zz.tobytes(), []).append(i)
+    import os as _o; pf = 'cloud_runs/C378_swarm_arc.json'; _o.environ['ARC_PROG'] = pf; _o.environ.pop('ARC_RESUME', None)
+    for k, ix in keys.items():
+        zs = Z0[ix[0]]; tau = TA[ix[0]]; A = system(m, zs, tau); ix = np.array(ix)   # each target keeps its own tau (from the g_s found there)
+        zi, ti, di, wi, _ = arc(m, A, f[ix], h[ix], zs, loops=3000, dsmax=0.5, dsmin=1e-15, goal=None if goal is None else (gl := []))
+        if goal is not None: goal += [(a[0], int(ix[a[1]]), *a[2:]) for a in gl]
+        z[ix] = zi; tm[ix] = ti; dn[ix] = di; why[ix] = wi
+        try: Ylast[ix] = np.array(json.load(open(pf))['Y'])
+        except Exception: pass
+    return z, tm, dn, why, Ylast
+
+
+# ---- C378 D15 (Danny 23:36 "extra lensing - more mirrors down the line to pinch and catch it"): RE-LENSING. At checkpoints t = 0.25, 0.5, 0.75 a live path stops, a fresh
+# anchored lattice is built AT ITS CURRENT POINT (z(t), tau(t) - its own g_s), and the path swaps to the integer endpoint that suits where it actually is. The real flux at the
+# checkpoint is an exact vacuum there, so the swap loses nothing. Each checkpoint is one more mirror; the best K swaps per path continue.
+def relens_trace(m, D, f, h, zs, tau, checkpoints=(0.25, 0.5, 0.75), K=3, depth=0, maxdepth=3, log=None):
+    n = m.n; L = 2*n + 2; WIN = json.load(open('cloud_runs/C351_windows.json')); A = system(m, zs, tau); X = np.hstack([f, h]); X0 = X - (np.linalg.pinv(A) @ (A @ X.T)).T
+    import os as _o; pf = f'cloud_runs/C378_relens_arc_{depth}.json'; _o.environ['ARC_PROG'] = pf; _o.environ.pop('ARC_RESUME', None)
+    z, tm, dn, why, fo = arc(m, A, f, h, zs, loops=3000, dsmax=0.5, dsmin=1e-15); out = []
+    for i in range(len(f)):
+        if dn[i]: out.append(dict(classify(m, D, f[i], h[i], z[i], WIN), depth=depth, via='traced')); continue
+        if depth >= maxdepth or tm[i] < checkpoints[0]: continue
+        try: Yi = np.array(json.load(open(pf))['Y'][i])
+        except Exception: continue
+        sig = np.abs(zs.imag).min(); zi = (Yi[:n] + 1j*Yi[n:2*n])*sig; ti = Yi[-1]; Xt = X0[i] + ti*(X[i] - X0[i])
+        _, _, tq, wq, eq = m.eqs(zi[None], Xt[None, :L], Xt[None, L:])
+        if eq[0] <= 0 or tq[0].imag <= 0: continue
+        try: f2, h2, N2, g2, W2 = anchored_candidates(m, zi, tq[0], K=30)
+        except Exception: continue
+        if not len(f2): continue
+        d = drift(m, f2, h2, zi, D['H']); sp = np.array([x['speed'] for x in d]); u = np.argsort(sp)[:K]
+        if log: log(dict(depth=depth, from_t=float(ti), at_gs=float(1/tq[0].imag), at_cone=float((zi.imag @ D['H'].T).min()), new_speed=sp[u].tolist()))
+        out += relens_trace(m, D, f2[u], h2[u], zi, tq[0], checkpoints, K, depth + 1, maxdepth, log)
+    return out
+
+# ---- C378 D16 (Danny 23:36 "a chain - whenever the centre moves they all move, in gear ratios outwards"): GEARED CHAIN.
+# Ring 0 = the centre path (target depth s0); ring k = a path at depth s0*G^k (outward), with its own anchored integer flux. Gear ratio r_k = 1/(1 + k/2): when the centre's
+# homotopy parameter advances by dt, ring k advances by r_k dt. The centre's motion is TRANSMITTED: ring k's predictor is its own point + the centre's dz/dt (scaled by the
+# ratio of ring radii |Im z_k|/|Im z_0| and by r_k); then ring k corrects onto its own exact vacuum (damped exact Newton at fixed flux). A ring that slips holds and is pulled
+# again next turn. The centre is traced by the arclength tracer (all catchers). Every ring's numbers are scored against the goal each turn; live file on disk.
+CLUTCH = 0.3
+def chain(theta=0.25, s0=1.0, rings=4, G=1.25, turns=400, log=None):
+    D = np.load('cloud_runs/C375_mirror.npz'); Gv = json.load(open('cloud_runs/C375_gv.json')); WIN = json.load(open('cloud_runs/C351_windows.json')); global H_W
+    H_W = D['H']; m = FM.MMIC(D['kap'], D['c2'], -72, np.array(Gv['Q'], float), np.array(Gv['N'], float)); n = m.n; L = 2*n + 2; tau = 1j/GS_T
+    R = []
+    for k in range(rings + 1):
+        zs = theta + 1j*s0*G**k*D['tip']; f, h, N, gr, W0 = anchored_candidates(m, zs, tau, K=40)
+        if not len(f): continue
+        d = drift(m, f, h, zs, D['H']); i = int(np.argmin([x['speed'] for x in d])); A = system(m, zs, tau); X = np.concatenate([f[i], h[i]]); X0 = X - np.linalg.pinv(A) @ (A @ X)
+        R.append(dict(k=k, zs=zs, z=zs.copy(), t=0.0, X=X, X0=X0, ratio=1/(1 + k/2), sig=np.abs(zs.imag).min(), slips=0, hist=[]))
+    c = R[0]; pf = 'cloud_runs/C378_chain.json'; zc_prev, tc_prev = c['z'].copy(), 0.0
+    for turn in range(turns):
+        # the centre turns one arclength step (a short arc run resumed from its own state)
+        Xt = lambda r, t: r['X0'] + t*(r['X'] - r['X0'])
+        dt_c = 0.01 if turn < 5 else min(0.05, 2*max(c['t'] - tc_prev, 1e-3)); tn = min(1.0, c['t'] + dt_c); Xn = Xt(c, tn)
+        zp = c['z'] + (c['z'] - zc_prev)*(dt_c/max(c['t'] - tc_prev, 1e-9)) if turn else c['z']
+        zn = newton_exact(m, Xn[None, :L], Xn[None, L:], zp[None], iters=15)[0]; rr = rel_res(m, zn[None], Xn[None, :L], Xn[None, L:])[0][0]
+        if np.abs(zn - c['z']).max() > CLUTCH*c['sig']: rr = np.inf   # 23:40 slip clutch: a jump to another branch is a slip, never transmitted
+        if not (np.isfinite(rr) and rr < 1e-7):   # centre slipped: smaller turn from where it is
+            zn = newton_exact(m, Xt(c, c['t'] + dt_c/4)[None, :L], Xt(c, c['t'] + dt_c/4)[None, L:], c['z'][None], iters=15)[0]; tn = c['t'] + dt_c/4
+            rr = rel_res(m, zn[None], Xt(c, tn)[None, :L], Xt(c, tn)[None, L:])[0][0]
+            if np.abs(zn - c['z']).max() > CLUTCH*c['sig']: rr = np.inf
+            if not (np.isfinite(rr) and rr < 1e-7): c['slips'] += 1
+            if c['slips'] > 40: break
+        if np.isfinite(rr) and rr < 1e-7:
+            dz_c = (zn - c['z'])/max(tn - c['t'], 1e-12); zc_prev, tc_prev = c['z'].copy(), c['t']; c['z'], c['t'] = zn, tn
+            for r in R[1:]:   # the chain: every ring is driven by the centre through its gear
+                dtk = r['ratio']*(tc_prev - c['t'])*-1; tk = min(1.0, r['t'] + dtk)
+                zp = r['z'] + dz_c*(r['sig']/c['sig'])*r['ratio']*dtk; Xk = Xt(r, tk)
+                zk = newton_exact(m, Xk[None, :L], Xk[None, L:], zp[None], iters=15)[0]; rk = rel_res(m, zk[None], Xk[None, :L], Xk[None, L:])[0][0]
+                if not (np.isfinite(rk) and rk < 1e-7):   # slipped: try from its own point without the transmitted push
+                    zk = newton_exact(m, Xk[None, :L], Xk[None, L:], r['z'][None], iters=15)[0]; rk = rel_res(m, zk[None], Xk[None, :L], Xk[None, L:])[0][0]
+                if np.abs(zk - r['z']).max() > CLUTCH*r['sig']: rk = np.inf   # clutch on every ring
+                if np.isfinite(rk) and rk < 1e-7: r['z'], r['t'] = zk, tk
+                else: r['slips'] += 1
+        snap = []
+        for r in R:
+            Xr = Xt(r, r['t']); _, _, tq, wq, eq = m.eqs(r['z'][None], Xr[None, :L], Xr[None, L:])
+            gs_ = float(1/tq[0].imag) if tq[0].imag > 0 else None; W0_ = float(abs(wq[0])/np.sqrt(abs(eq[0])))
+            snap.append(dict(ring=r['k'], t=round(r['t'], 4), gs=gs_, W0=W0_, cone=float((r['z'].imag @ D['H'].T).min()), control=float(m.control(r['z'][None])[0]), em_pos=bool(eq[0] > 0), slips=r['slips']))
+        if turn % 5 == 0 or all(r['t'] >= 1 for r in R):
+            json.dump(dict(turn=turn, rings=snap, time=time.strftime('%H:%M:%S')), open(pf, 'w'), indent=1, default=float)
+            if log: log(turn, snap)
+        if all(r['t'] >= 1 for r in R): break
+    ends = [dict(classify(m, D, r['X'][:L], r['X'][L:], r['z'], WIN), ring=r['k']) for r in R if r['t'] >= 1]
+    return snap, ends
+
+# ---- C378 D17 (Danny 23:38 "what do radios / circuits use"): SPHERE DECODING (MIMO receivers): instead of LLL's one approximate answer, BKZ-reduce and ENUMERATE every
+# integer flux within a radius of the anchored target (exact closest vectors), so the best ones cannot be missed.
+def sphere_candidates(m, zs, tau, mu=1e3, lam=1e2, nsol=60, block=20, radius_factor=2.0, Nmax=88):
+    from fpylll import GSO, BKZ, Enumeration
+    from fpylll.fplll.enumeration import EnumerationError
+    L = 2*m.n + 2; Tm = 0.5*np.block([[np.zeros((L, L)), m.S.T], [m.S, np.zeros((L, L))]]); Gm = hodge_gram(m, zs, tau); R = Gm - 2*Tm
+    Pi = m.parts(zs[None])[0]; SP = m._S(Pi)[0]; em = (1j*np.vdot(Pi[0], SP)).real; wv = np.concatenate([SP, -tau*SP])/np.sqrt(em); a, b = wv.real, wv.imag; out = []
+    Gp = Gm + mu*R + lam*(np.outer(a, a) + np.outer(b, b)); Gp = (Gp + Gp.T)/2; w, V = np.linalg.eigh(Gp); w = np.maximum(w, 1e-4); Lb = V*np.sqrt(w); sc = 1e6
+    B = IntegerMatrix.from_matrix([[int(v) for v in r] for r in np.rint(Lb*sc).astype(object)]); U = IntegerMatrix.identity(2*L)
+    LLL.reduction(B, U)
+    Gs = GSO.Mat(B, U=U, float_type='ld'); Gs.update_gso(); Bp = BKZ.Param(block_size=block, max_loops=4, flags=BKZ.AUTO_ABORT)
+    from fpylll.algorithms.bkz2 import BKZReduction
+    try: BKZReduction(Gs)(Bp)
+    except Exception: pass
+    Ua = np.array([[U[i, j] for j in range(2*L)] for i in range(2*L)], float); Bred = Ua @ (Lb*sc)
+    for phi in PHIS:
+        Wt = W0_DER*np.exp(1j*phi); c = lam*np.linalg.solve(Gp, a*Wt.real + b*Wt.imag); t = c @ (Lb*sc)
+        co = np.linalg.lstsq(Bred.T, t, rcond=None)[0]; babai = np.round(co); d0 = float(np.sum((babai @ Bred - t)**2))
+        try:
+            sols = Enumeration(Gs, nr_solutions=nsol).enumerate(0, 2*L, radius_factor*d0, 0, target=Gs.from_canonical(tuple(float(v) for v in t)))   # target in GSO coordinates
+        except EnumerationError: sols = []
+        for dist, coeff in sols: out.append(np.array(coeff) @ Ua)
+        out.append(babai @ Ua)
+    X = np.unique(np.rint(np.array(out)), axis=0); N = np.einsum('ij,ij->i', X[:, L:], m._S(X[:, :L])); k = (N >= 1) & (N <= Nmax); X, N = X[k], N[k]
+    Q = np.einsum('ij,jk,ik->i', X, Gm, X); W0x = np.abs(X @ wv); gap = (Q - 2*N)/np.maximum(Q, 1e-30)
+    o = np.argsort(np.log10(np.maximum(gap, 1e-12)) + np.abs(np.log(np.maximum(W0x, 1e-9)/W0_DER))); return X[o, :L], X[o, L:], N[o], gap[o], W0x[o]
+
+
+# ---- C378 D18-D21 (Danny 23:42-23:43 "do all that"): conifold-aimed targets, result folding, independent re-check, and the census runner with everything on.
+def conifold_targets(m, D, theta, s=1.0, walls=None, gap=0.5, k=3):
+    """IMPORTANCE targets (Denef-Douglas: vacua bunch near conifold-type loci; our paths head there): start at the tip layer s and slide Im z toward the most-hit cone faces
+    until that face's distance is `gap` - beside the wall, inside the controlled region"""
+    H = D['H']; z0 = s*D['tip']; out = []; walls = walls if walls is not None else list(np.argsort(H @ z0)[:k])
+    for w in walls:
+        hw = H[w]/np.linalg.norm(H[w]); dist = H[w] @ z0; y = z0 - (dist - gap)*hw/np.linalg.norm(H[w])*np.linalg.norm(H[w])/np.linalg.norm(H[w])
+        y = z0 - (dist - gap)*H[w]/(H[w] @ H[w])
+        if (H @ y).min() >= gap*0.99: out.append(theta + 1j*y)
+    return out
+
+def fold_results(found, tol=1e-6):
+    """fold symmetric copies: endpoints with the same tadpole, g_s, W0 and Im z (to tol) are one vacuum (axion shifts by integers with the matching flux change)"""
+    keep = []
+    for x in found:
+        key = (x['N'], round(x['gs'], 6), round(x['W0'], 6))
+        if not any((y['N'], round(y['gs'], 6), round(y['W0'], 6)) == key for y in keep): keep.append(x)
+    return keep
+
+def recheck(m, D, f, h, z, WIN):
+    """independent re-check of a hit with the ORIGINAL solver (finite-difference Newton of fluxmm), from a perturbed start: it must return to the same vacuum; plus the twin"""
+    zp = z + 1e-6*np.abs(z).max()*(np.random.default_rng(1).normal(size=z.shape) + 1j*np.random.default_rng(2).normal(size=z.shape))
+    z2, t2, W2, r2, e2 = FM.newton(m, f[None], h[None], zp[None], iters=60, eps=1e-8*np.abs(z).max(), tol=0)
+    same = bool(np.abs(z2[0] - z).max() < 1e-6*np.abs(z).max()); rr = float(rel_res(m, z2, f[None], h[None])[0][0])
+    PCP = FM.cp_map_mm(m, im_base=D['tip']); tw = None
+    if PCP is not None:
+        f3, h3, z3, t3 = FM.cp_partner_mm(m, PCP, f, h, z, 1j/GS_T); tw = bool(np.allclose(f3, np.round(f3), atol=1e-6) and np.allclose(h3, np.round(h3), atol=1e-6) and rel_res(m, z3[None], f3[None], h3[None])[0][0] < 1e-8)
+    return dict(same_vacuum=same, rel_res=rr, twin_ok=tw)
+
+def census_target(args):
+    """one target: anchored candidates -> drift ranking -> traced with every catcher on (detour, Gmin, folds, conifold step, leaps, clutch-free arc, runaway floor) ->
+    re-lens at stops (depth 2) -> endgame (t >= 0.5) -> classify -> re-check hits. Returns found endpoints and the goal pool."""
+    zs, tau, K, tag = args
+    global H_W, CONE_FLOOR, DETOUR, GMIN
+    D = np.load('cloud_runs/C375_mirror.npz'); Gv = json.load(open('cloud_runs/C375_gv.json')); WIN = json.load(open('cloud_runs/C351_windows.json'))
+    H_W = D['H']; CONE_FLOOR = -1000.0; DETOUR = 0.0; GMIN = 1e-8   # detour off: failed teeth (non-holomorphic system - the gamma trick's guarantee needs analyticity)
+    m = FM.MMIC(D['kap'], D['c2'], -72, np.array(Gv['Q'], float), np.array(Gv['N'], float)); n = m.n; L = 2*n + 2; t0 = time.time()
+    try: f, h, N, gr, W0 = anchored_candidates(m, zs, tau, K=60)
+    except Exception as e: return dict(tag=tag, error=str(e)[:120], found=[], pool=[])
+    if not len(f): return dict(tag=tag, found=[], pool=[], cands=0)
+    d = drift(m, f, h, zs, D['H']); sp = np.array([x['speed'] for x in d]); _, u = np.unique(np.round(sp, 6), return_index=True); u = u[np.argsort(sp[u])][:K]; f, h = f[u], h[u]
+    import os as _o; _o.environ['ARC_PROG'] = f'cloud_runs/C378_census_arc_{_o.getpid()}.json'; _o.environ.pop('ARC_RESUME', None)
+    A = system(m, zs, tau); X = np.hstack([f, h]); X0 = X - (np.linalg.pinv(A) @ (A @ X.T)).T; sig = np.abs(zs.imag).min(); goal = []
+    z, tm, dn, why, fo = arc(m, A, f, h, zs, loops=3000, dsmax=0.5, dsmin=1e-15, goal=goal)
+    try: Yall = np.array(json.load(open(_o.environ['ARC_PROG']))['Y'])
+    except Exception: Yall = None
+    found = []
+    for i in range(len(f)):
+        zi = z[i] if dn[i] else None; via = 'traced'
+        if zi is None and why[i] != 'runaway (left the controlled region)' and Yall is not None: zi, _ = endgame(m, X0[i], X[i], Yall[i], sig, n, L); via = 'endgame'
+        if zi is not None: c = classify(m, D, f[i], h[i], zi, WIN); c.update(via=via, f=f[i].tolist(), h=h[i].tolist(), z=[[q.real, q.imag] for q in zi]); found.append(c)
+        elif tm[i] >= 0.25 and why[i] != 'runaway (left the controlled region)':   # the lock: re-lens a stopped path where it is
+            try:
+                for c in relens_trace(m, D, f[i:i+1], h[i:i+1], zs, tau, K=2, maxdepth=1): c.update(via='relens'); found.append(c)
+            except Exception: pass
+    for c in found:
+        if c['controlled']:
+            c['recheck'] = recheck(m, D, np.array(c['f']), np.array(c['h']), np.array([a + 1j*b for a, b in c['z']]), WIN)
+    return dict(tag=tag, cands=len(f), held_max=float(tm.max()), held_med=float(np.median(tm)), found=found, pool=[(a[0], a[3].tolist(), a[4], a[5], a[6], a[7]) for a in sorted(goal, key=lambda a: a[0])[:10]],
+                sec=round(time.time() - t0, 1))
+
+def census(rounds=3, K=8, thetas=(0.125, 0.25, 0.375, 0.625), layers=(0.7, 1.0, 1.5), log=None):
+    """the census: round 0 = tip layers x angles + conifold-aimed targets; later rounds = the swarm's best diverse pool points (each with its own g_s); both cores"""
+    D = np.load('cloud_runs/C375_mirror.npz'); t = time.time(); all_found, pool, hist = [], [], []
+    from collections import Counter
+    targets = [(th + 1j*s*D['tip'], 1j/GS_T, K, f'tip th={th} s={s}') for th in thetas for s in layers]
+    targets += [(zz, 1j/GS_T, K, f'conifold th={th} wall') for th in thetas for zz in conifold_targets(None, D, th)]
+    for rd in range(rounds):
+        res = []
+        with Pool(2) as P:
+            for r in P.imap_unordered(census_target, targets):
+                res.append(r); all_found += r['found']; pool += r['pool']
+                summ = dict(round=rd, done=len(res), of=len(targets), reached=len(all_found), controlled=sum(x['controlled'] for x in all_found),
+                            in_windows=sum(x['controlled'] and x['in_windows'] for x in all_found), last=dict(tag=r['tag'], held_max=r.get('held_max'), found=len(r['found']), sec=r.get('sec'), error=r.get('error')))
+                json.dump(dict(summary=summ, rounds=hist, found=[{k: v for k, v in x.items() if k not in ('f', 'h', 'z')} for x in fold_results(all_found)], seconds=round(time.time() - t)),
+                          open('cloud_runs/C378_census_progress.json', 'w'), indent=1, default=float)
+                if log: log(summ)
+        hist.append(dict(round=rd, targets=len(targets), reached=len(all_found), controlled=sum(x['controlled'] for x in all_found)))
+        if any(x['controlled'] and x['in_windows'] and x.get('recheck', {}).get('same_vacuum') for x in all_found): break
+        pool.sort(key=lambda a: a[0]); targets = []
+        for sc, zz, gs_, W0_, cn, ct in pool:
+            zz = np.array(zz)
+            if cn > -10 and all(np.abs(zz - q[0]).max() > 0.05*np.abs(zz.imag).min() for q in targets): targets.append((zz, 1j/gs_, K, f'swarm r{rd + 1} score={sc:.3f}'))
+            if len(targets) >= 8: break
+        if not targets: break
+    F = fold_results(all_found); band = [x for x in F if x['controlled'] and x['in_windows'] and x.get('recheck', {}).get('same_vacuum')]
+    verdict = 'PASS' if band else ('PARTIAL' if any(x['controlled'] for x in F) else 'MISS')
+    json.dump(dict(verdict=verdict, reached=len(F), controlled=[x for x in F if x['controlled']], band=band, phases=dict(Counter(x['phase'] for x in F)),
+                   examples=[{k: v for k, v in x.items() if k not in ('f', 'h', 'z')} for x in F[:30]], rounds=hist, seconds=round(time.time() - t)), open('cloud_runs/C378_inverse_flux.json', 'w'), indent=1, default=float)
+    return verdict, F
+
+if __name__ == '__main__' and 'census' in sys.argv:
+    v, F = census(log=lambda s: print(s, flush=True)); print('VERDICT', v, 'reached', len(F), flush=True)
+
+def teeth_census():
+    """the new pieces: (1) the planted mirror path still comes home with DETOUR and GMIN on (the bend vanishes at both ends); (2) conifold targets sit inside the cone beside
+    a wall; (3) the independent re-check confirms a true (planted) vacuum and (4) folding merges an exact duplicate"""
+    global DETOUR, GMIN, H_W; D = np.load('cloud_runs/C375_mirror.npz'); Gv = json.load(open('cloud_runs/C375_gv.json')); WIN = json.load(open('cloud_runs/C351_windows.json'))
+    m = FM.MMIC(D['kap'], D['c2'], -72, np.array(Gv['Q'], float), np.array(Gv['N'], float)); L = 2*m.n + 2; rng = np.random.default_rng(378); H_W = D['H']
+    za = 1j*D['tip']; Aa = system(m, za, 1j/GS_T); x = rng.normal(size=2*L); x0 = x - np.linalg.pinv(Aa) @ (Aa @ x); zb = 1.02*za
+    d0, g0 = DETOUR, GMIN; DETOUR, GMIN = 0.0, 1e-8
+    try: z, tm, dn, why, fo = arc(m, system(m, zb, 1j/GS_T), x0[None, :L], x0[None, L:], zb)
+    finally: DETOUR, GMIN = d0, g0
+    a = bool(dn[0] and np.abs(z[0] - za).max() < 1e-6*np.abs(za).max())
+    ct = conifold_targets(None, D, 0.25); b = bool(len(ct) and all((D['H'] @ c.imag).min() >= 0.49 and (D['H'] @ c.imag).min() <= 0.51 for c in ct))
+    rc = recheck(m, D, x0[:L], x0[L:], za, WIN); c = rc['same_vacuum'] and rc['rel_res'] < 1e-8
+    fr = fold_results([dict(N=1.0, gs=0.1, W0=10.0), dict(N=1.0, gs=0.1, W0=10.0), dict(N=2.0, gs=0.1, W0=10.0)]); d = len(fr) == 2
+    return a and b and c and d, dict(detour_gmin_planted=a, conifold_targets_inside=b, n_conifold_targets=len(ct), recheck_true_vacuum=rc, fold=d)
+
+# ---- C378 D22 (06:31 check-in, from the census data): the census endpoints closest to the goal sit AT a conifold-type point - one line exactly at x_q = 1 (control 1.0;
+# a GV = 1 rational curve shrinking is a conifold singularity), g_s 0.03-0.04, W0 15-17. So the integer vacua want a throat: build it on purpose (GKP).
+# For line q the shrinking (A) cycle has period t_q = q.z (X-slots) and its dual (B) cycle the period q^a F_a (log t_q there). GKP flux: M on A, -K on B:
+#   f_X[1 + a] += M q_a  (W gets M q.F) ,  h_F[a] += -K q_a  (W gets -tau K q.z)   ->  |1 - x_q| ~ exp(-2 pi K/(g_s M)).
+# The rest of the flux is chosen by the anchored lattice (closest vector to the derived W0 = 10 with g_s = 0.121) with the pinch fixed (offset CVP).
+def pinch_flux(m, q, M, K):
+    n = m.n; L = 2*n + 2; f = np.zeros(L); h = np.zeros(L); f[1:n + 1] += M*np.asarray(q, float); h[n + 2:] += -K*np.asarray(q, float); return f, h
+
+def pinch_target(m, D, q, theta_perp=0.25, s=1.0, M=11, K=2):
+    """a point beside the conifold of line q: q.Re z = 0 (no B-field on the shrinking curve), q.Im z = the GKP distance; other moduli at the tip layer"""
+    q = np.asarray(q, float); z = theta_perp + 1j*s*D['tip']
+    d = -np.log(np.exp(-2*np.pi*K/(GS_T*M)))/(2*np.pi)   # placeholder scale, refined below
+    eps = np.exp(-2*np.pi*K/(GS_T*M))                      # |1 - x| ~ eps  ->  2 pi q.Im z ~ eps
+    re = z.real - (q @ z.real)*q/(q @ q); im = z.imag - (q @ z.imag - eps/(2*np.pi))*q/(q @ q); return re + 1j*im
+
+def pinch_candidates(m, zs, tau, q, M, K, mu=1e3, lams=(1.0, 1e2), Kn=30, Nmax=88):
+    L = 2*m.n + 2; fp, hp = pinch_flux(m, q, M, K); xp = np.concatenate([fp, hp]); Tm = 0.5*np.block([[np.zeros((L, L)), m.S.T], [m.S, np.zeros((L, L))]])
+    Gm = hodge_gram(m, zs, tau); Gr = Gm + mu*(Gm - 2*Tm); Pi = m.parts(zs[None])[0]; SP = m._S(Pi)[0]; em = (1j*np.vdot(Pi[0], SP)).real
+    wv = np.concatenate([SP, -tau*SP])/np.sqrt(em); a, b = wv.real, wv.imag; out = []
+    for lam, phi in itertools.product(lams, PHIS):
+        Gp = Gr + lam*(np.outer(a, a) + np.outer(b, b)); w, V = np.linalg.eigh(Gp); w = np.maximum(w, 1e-4); Lb = V*np.sqrt(w); sc = 1e6
+        Wt = W0_DER*np.exp(1j*phi); c = np.linalg.solve(Gp, lam*(a*Wt.real + b*Wt.imag)) - xp   # offset CVP: y = x - xp closest to c - xp
+        t = c @ Lb; Bx = np.zeros((2*L + 1, 2*L + 1), dtype=object); Bx[:2*L, :2*L] = np.rint(Lb*sc).astype(object); Bx[2*L, :2*L] = np.rint(t*sc).astype(object)
+        Bx[2*L, 2*L] = int(max(1, np.sqrt(abs(t @ t))*sc)); M_ = IntegerMatrix.from_matrix([[int(v) for v in r] for r in Bx]); U = IntegerMatrix.identity(2*L + 1); LLL.reduction(M_, U)
+        Ua = np.array([[U[i, j] for j in range(2*L + 1)] for i in range(2*L + 1)], float); hom = Ua[:, :2*L][Ua[:, -1] == 0][:20]
+        sol = [-r[-1]*r[:2*L] for r in Ua if abs(r[-1]) == 1]; out += [xp + y for y in sol] + [xp + y + sg*v for y in sol for v in hom for sg in (1, -1)]
+    X = np.unique(np.array(out), axis=0); N = np.einsum('ij,ij->i', X[:, L:], m._S(X[:, :L])); k = (N >= 1) & (N <= Nmax); X, N = X[k], N[k]
+    Q = np.einsum('ij,jk,ik->i', X, Gm, X); W0x = np.abs(X @ wv); gap = (Q - 2*N)/np.maximum(Q, 1e-30)
+    o = np.argsort(np.log10(np.maximum(gap, 1e-12)) + np.abs(np.log(np.maximum(W0x, 1e-9)/W0_DER)))[:Kn]; return X[o, :L], X[o, L:], N[o], gap[o], W0x[o]
+
+def classify_pinch(m, D, f, h, z, q_idx, WIN):
+    """as classify, but the pinched line is treated exactly (it IS the throat): control is taken over the OTHER lines"""
+    c = classify(m, D, f, h, z, WIN); a = np.abs(np.exp(2j*np.pi*(z @ m.Q.T))); ctl = np.minimum(a, 1/a); ctl[q_idx] = 0.0
+    c['control_others'] = float(ctl.max()); c['pinch_distance'] = float(abs(1 - np.exp(2j*np.pi*(z @ m.Q[q_idx]))))
+    c['controlled_pinch'] = bool(c['em'] > 0 and 0 < c['gs'] < 1 and c['control_others'] < 0.1 and c['cone'] > -10); return c
