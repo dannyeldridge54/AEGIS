@@ -3778,3 +3778,6 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
   20 leftovers, 7 unabsorbed -> no linear-order combined vacuum at their symmetric points.
 - Verdict: of every host checked, only the lead a723 carries twin + hypercharge + room + a closing vacuum. Remaining gap = the budget on the lead:
   N x g_s = 60 vs room_left 88 -> g_s >= 0.68 (board 0.12; gauge fits G04 allow 0.29-0.44). Levers: cheaper base flux, cheaper quiver walls, or g_s.
+- C404 levers 1-2-3 together on the lead (room 136): base 50 + Omega 10 per unit Im tau (Z[i]: whole steps, g_s = 1/b); quiver walls from C122 dP3
+  phases (18 fields: 2 x 24; 14: 2 x 14 or 2 x 10; 12: 2 x 4). Fits: b = 1 (g_s 1) with any phase; b = 2 (g_s 0.5, N 120) only with the 12-field phase
+  (120 + 8 = 128 <= 136). b = 3 (g_s 0.33) never. Gauge fit G04 window 0.29-0.44.
