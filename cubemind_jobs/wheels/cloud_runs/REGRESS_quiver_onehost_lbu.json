@@ -4,7 +4,7 @@
  "helpers": "fa0485c8a153",
  "units": {
   "U1": {
-   "version": "0588dd25d530",
+   "version": "fcfeb3bb2e83",
    "out": {
     "E_32": 8.89274510039729,
     "P": 7.298308147307765
@@ -375,12 +375,26 @@
    }
   },
   "U77": {
-   "version": "7aa5f13950de",
+   "version": "681977b6e7b6",
    "out": {
     "gw_omega_nHz": 2.6040887018524426e-20,
     "gw_omega_25Hz": 1.536583043128521e-23,
     "light_gw_pta": 0.0,
     "light_gw_lvk": 0.0
+   }
+  },
+  "U81": {
+   "version": "0041cc423724",
+   "out": {
+    "dark_eD_GeV": 34127.085672287976,
+    "dark_muD_GeV": 7056399.853613944,
+    "dark_tauD_GeV": 118667655.8029695,
+    "dark_tD_GeV": 11466990365.79689,
+    "dark_bD_GeV": 193008748.7312348,
+    "dark_Q_leptons": 0.6666604893935578,
+    "dark_Q_up": 0.888574274327727,
+    "dark_Q_down": 0.7456195368521205,
+    "dark_Q_nu": 1.0
    }
   },
   "U70": {
@@ -467,7 +481,7 @@
    }
   },
   "U55": {
-   "version": "e54d862ba84a",
+   "version": "da394aa7fc74",
    "out": {
     "light_knob_up": 1.0,
     "light_knob_down": 1.0,
@@ -516,7 +530,7 @@
    }
   },
   "U42": {
-   "version": "b5ddadcc1d8b",
+   "version": "d98157bbc946",
    "out": {
     "chi2_f": 181.3494235750825,
     "k_f": 11.0,
@@ -710,7 +724,7 @@
    }
   },
   "U12h": {
-   "version": "158c461bdb80",
+   "version": "eb31b5b12e7f",
    "out": {
     "tanb_Higgs": 1.1233288680592184,
     "mu_needed": 0.894210195747863,
@@ -782,7 +796,7 @@
    }
   },
   "U24": {
-   "version": "dd6f2630ff5a",
+   "version": "a17836b15087",
    "out": {
     "g_dec": 228.75,
     "dN_dark": 0.13405541100248422,
@@ -820,7 +834,7 @@
    }
   },
   "U16": {
-   "version": "abbe4aeeef66",
+   "version": "1af7f60bf93c",
    "out": {
     "eps": 0.16539344652514312,
     "light_pattern": 0.0
@@ -867,7 +881,7 @@
    }
   },
   "U20": {
-   "version": "331660f5face",
+   "version": "0bc57710a97a",
    "out": {
     "m_p": 916.0570792682616,
     "light_mp": 0.0
@@ -916,7 +930,7 @@
    }
   },
   "U76": {
-   "version": "ada79434aabc",
+   "version": "67b13fed8ce7",
    "out": {
     "cmb_dchi2": -1.0,
     "cmb_stale": 1.0,

@@ -3299,6 +3299,91 @@
    "unit": "U80",
    "value": 78940.30054740199
   },
+  "R3/(no light)": {
+   "id": "R3/(no light)",
+   "label": "(no light) ",
+   "layer": "sector",
+   "parent": "R3"
+  },
+  "R3/(no light)/U81": {
+   "id": "R3/(no light)/U81",
+   "label": "U81 the dark families (C369; reported, not scored)",
+   "layer": "unit",
+   "parent": "R3/(no light)",
+   "unit": "U81"
+  },
+  "R3/(no light)/U81/dark_eD_GeV": {
+   "id": "R3/(no light)/U81/dark_eD_GeV",
+   "label": "dark_eD_GeV",
+   "layer": "quantity",
+   "parent": "R3/(no light)/U81",
+   "unit": "U81",
+   "value": 318.32126720654543
+  },
+  "R3/(no light)/U81/dark_muD_GeV": {
+   "id": "R3/(no light)/U81/dark_muD_GeV",
+   "label": "dark_muD_GeV",
+   "layer": "quantity",
+   "parent": "R3/(no light)/U81",
+   "unit": "U81",
+   "value": 65818.75068056112
+  },
+  "R3/(no light)/U81/dark_tauD_GeV": {
+   "id": "R3/(no light)/U81/dark_tauD_GeV",
+   "label": "dark_tauD_GeV",
+   "layer": "quantity",
+   "parent": "R3/(no light)/U81",
+   "unit": "U81",
+   "value": 1106875.604156999
+  },
+  "R3/(no light)/U81/dark_tD_GeV": {
+   "id": "R3/(no light)/U81/dark_tD_GeV",
+   "label": "dark_tD_GeV",
+   "layer": "quantity",
+   "parent": "R3/(no light)/U81",
+   "unit": "U81",
+   "value": 106958646.84542209
+  },
+  "R3/(no light)/U81/dark_bD_GeV": {
+   "id": "R3/(no light)/U81/dark_bD_GeV",
+   "label": "dark_bD_GeV",
+   "layer": "quantity",
+   "parent": "R3/(no light)/U81",
+   "unit": "U81",
+   "value": 1800294.0558140352
+  },
+  "R3/(no light)/U81/dark_Q_leptons": {
+   "id": "R3/(no light)/U81/dark_Q_leptons",
+   "label": "dark_Q_leptons",
+   "layer": "quantity",
+   "parent": "R3/(no light)/U81",
+   "unit": "U81",
+   "value": 0.6666604893935578
+  },
+  "R3/(no light)/U81/dark_Q_up": {
+   "id": "R3/(no light)/U81/dark_Q_up",
+   "label": "dark_Q_up",
+   "layer": "quantity",
+   "parent": "R3/(no light)/U81",
+   "unit": "U81",
+   "value": 0.8885742743277272
+  },
+  "R3/(no light)/U81/dark_Q_down": {
+   "id": "R3/(no light)/U81/dark_Q_down",
+   "label": "dark_Q_down",
+   "layer": "quantity",
+   "parent": "R3/(no light)/U81",
+   "unit": "U81",
+   "value": 0.7456195368521202
+  },
+  "R3/(no light)/U81/dark_Q_nu": {
+   "id": "R3/(no light)/U81/dark_Q_nu",
+   "label": "dark_Q_nu",
+   "layer": "quantity",
+   "parent": "R3/(no light)/U81",
+   "unit": "U81",
+   "value": 0.576702953417113
+  },
   "R5/S13/U76": {
    "id": "R5/S13/U76",
    "label": "U76 CMB spectra vs Planck (C294)",
@@ -4995,12 +5080,6 @@
    "unit": "U11",
    "value": NaN
   },
-  "R3/(no light)": {
-   "id": "R3/(no light)",
-   "label": "(no light) ",
-   "layer": "sector",
-   "parent": "R3"
-  },
   "R3/(no light)/U12": {
    "id": "R3/(no light)/U12",
    "label": "U12 Higgs split",
@@ -6184,7 +6263,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7f404415eac0>",
+           "value": "<function <lambda> at 0x7fece0639800>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -14915,7 +14994,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7f4047317e60>",
+       "value": "<generator object <genexpr> at 0x7fece20b7e60>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -15438,7 +15517,7 @@
     {
      "label": "(r['log10_rho_over_obs'] for r in L)",
      "src": "(r['log10_rho_over_obs'] for r in L)",
-     "value": "<generator object <genexpr> at 0x7f40441b1be0>",
+     "value": "<generator object <genexpr> at 0x7fecdec43100>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -15845,6 +15924,403 @@
    "share": null,
    "children": [],
    "note": null
+  },
+  "U81:dark_eD_GeV": {
+   "label": "L[0]",
+   "src": "L[0]",
+   "value": 318.32126720654543,
+   "op": "atom",
+   "share": null,
+   "children": [],
+   "note": null
+  },
+  "U81:dark_muD_GeV": {
+   "label": "L[1]",
+   "src": "L[1]",
+   "value": 65818.75068056112,
+   "op": "atom",
+   "share": null,
+   "children": [],
+   "note": null
+  },
+  "U81:dark_tauD_GeV": {
+   "label": "L[2]",
+   "src": "L[2]",
+   "value": 1106875.604156999,
+   "op": "atom",
+   "share": null,
+   "children": [],
+   "note": null
+  },
+  "U81:dark_tD_GeV": {
+   "label": "U[2]",
+   "src": "U[2]",
+   "value": 106958646.84542209,
+   "op": "atom",
+   "share": null,
+   "children": [],
+   "note": null
+  },
+  "U81:dark_bD_GeV": {
+   "label": "D[2]",
+   "src": "D[2]",
+   "value": 1800294.0558140352,
+   "op": "atom",
+   "share": null,
+   "children": [],
+   "note": null
+  },
+  "U81:dark_Q_leptons": {
+   "label": "_Q(L)",
+   "src": "_Q(L)",
+   "value": 0.6666604893935578,
+   "op": "call",
+   "share": null,
+   "children": [
+    {
+     "label": "sum(m) / sum((math.sqrt(x) for x in m)) ** 2",
+     "src": "sum(m) / sum((math.sqrt(x) for x in m)) ** 2",
+     "value": 0.6666604893935578,
+     "op": "mul",
+     "share": null,
+     "children": [
+      {
+       "label": "sum(m)",
+       "src": "sum(m)",
+       "value": 1173012.6761047665,
+       "op": "call",
+       "share": 0.4928502004398838,
+       "children": [
+        {
+         "label": "m",
+         "src": "m",
+         "value": "[318.32126720654543, 65818.75068056112, 1106875.604156999]",
+         "op": "atom",
+         "share": null,
+         "children": [],
+         "note": null
+        }
+       ],
+       "note": "sum"
+      },
+      {
+       "label": "1/(sum((math.sqrt(x) for x in m)) ** 2)",
+       "src": "1/(sum((math.sqrt(x) for x in m)) ** 2)",
+       "value": 5.683318714059793e-07,
+       "op": "inv",
+       "share": 0.5071497995601162,
+       "children": [
+        {
+         "label": "sum((math.sqrt(x) for x in m)) ** 2",
+         "src": "sum((math.sqrt(x) for x in m)) ** 2",
+         "value": 1759535.3178524543,
+         "op": "pow",
+         "share": null,
+         "children": [
+          {
+           "label": "sum((math.sqrt(x) for x in m))",
+           "src": "sum((math.sqrt(x) for x in m))",
+           "value": 1326.474770906878,
+           "op": "call",
+           "share": 0.5,
+           "children": [
+            {
+             "label": "(math.sqrt(x) for x in m)",
+             "src": "(math.sqrt(x) for x in m)",
+             "value": "<generator object <genexpr> at 0x7fecdeec2c20>",
+             "op": "atom",
+             "share": null,
+             "children": [],
+             "note": null
+            }
+           ],
+           "note": "sum"
+          },
+          {
+           "label": "2",
+           "src": "2",
+           "value": 2,
+           "op": "atom",
+           "share": 0.5,
+           "children": [],
+           "note": null
+          }
+         ],
+         "note": null,
+         "signed": false
+        }
+       ],
+       "note": null
+      }
+     ],
+     "note": null
+    }
+   ],
+   "note": "_Q(...) expanded"
+  },
+  "U81:dark_Q_up": {
+   "label": "_Q(U)",
+   "src": "_Q(U)",
+   "value": 0.8885742743277272,
+   "op": "call",
+   "share": null,
+   "children": [
+    {
+     "label": "sum(m) / sum((math.sqrt(x) for x in m)) ** 2",
+     "src": "sum(m) / sum((math.sqrt(x) for x in m)) ** 2",
+     "value": 0.8885742743277272,
+     "op": "mul",
+     "share": null,
+     "children": [
+      {
+       "label": "sum(m)",
+       "src": "sum(m)",
+       "value": 107345037.29317288,
+       "op": "call",
+       "share": 0.4984079104533545,
+       "children": [
+        {
+         "label": "m",
+         "src": "m",
+         "value": "[791.1326819667214, 385599.31506881927, 106958646.84542209]",
+         "op": "atom",
+         "share": null,
+         "children": [],
+         "note": null
+        }
+       ],
+       "note": "sum"
+      },
+      {
+       "label": "1/(sum((math.sqrt(x) for x in m)) ** 2)",
+       "src": "1/(sum((math.sqrt(x) for x in m)) ** 2)",
+       "value": 8.277739676971917e-09,
+       "op": "inv",
+       "share": 0.5015920895466456,
+       "children": [
+        {
+         "label": "sum((math.sqrt(x) for x in m)) ** 2",
+         "src": "sum((math.sqrt(x) for x in m)) ** 2",
+         "value": 120805925.17084453,
+         "op": "pow",
+         "share": null,
+         "children": [
+          {
+           "label": "sum((math.sqrt(x) for x in m))",
+           "src": "sum((math.sqrt(x) for x in m))",
+           "value": 10991.174876729263,
+           "op": "call",
+           "share": 0.5,
+           "children": [
+            {
+             "label": "(math.sqrt(x) for x in m)",
+             "src": "(math.sqrt(x) for x in m)",
+             "value": "<generator object <genexpr> at 0x7fecded50790>",
+             "op": "atom",
+             "share": null,
+             "children": [],
+             "note": null
+            }
+           ],
+           "note": "sum"
+          },
+          {
+           "label": "2",
+           "src": "2",
+           "value": 2,
+           "op": "atom",
+           "share": 0.5,
+           "children": [],
+           "note": null
+          }
+         ],
+         "note": null,
+         "signed": false
+        }
+       ],
+       "note": null
+      }
+     ],
+     "note": null
+    }
+   ],
+   "note": "_Q(...) expanded"
+  },
+  "U81:dark_Q_down": {
+   "label": "_Q(D)",
+   "src": "_Q(D)",
+   "value": 0.7456195368521202,
+   "op": "call",
+   "share": null,
+   "children": [
+    {
+     "label": "sum(m) / sum((math.sqrt(x) for x in m)) ** 2",
+     "src": "sum(m) / sum((math.sqrt(x) for x in m)) ** 2",
+     "value": 0.7456195368521202,
+     "op": "mul",
+     "share": null,
+     "children": [
+      {
+       "label": "sum(m)",
+       "src": "sum(m)",
+       "value": 1836362.2308422818,
+       "op": "call",
+       "share": 0.4949633070926306,
+       "children": [
+        {
+         "label": "m",
+         "src": "m",
+         "value": "[1806.5234470106234, 34261.651581235965, 1800294.0558140352]",
+         "op": "atom",
+         "share": null,
+         "children": [],
+         "note": null
+        }
+       ],
+       "note": "sum"
+      },
+      {
+       "label": "1/(sum((math.sqrt(x) for x in m)) ** 2)",
+       "src": "1/(sum((math.sqrt(x) for x in m)) ** 2)",
+       "value": 4.060307516290661e-07,
+       "op": "inv",
+       "share": 0.5050366929073694,
+       "children": [
+        {
+         "label": "sum((math.sqrt(x) for x in m)) ** 2",
+         "src": "sum((math.sqrt(x) for x in m)) ** 2",
+         "value": 2462867.6423837994,
+         "op": "pow",
+         "share": null,
+         "children": [
+          {
+           "label": "sum((math.sqrt(x) for x in m))",
+           "src": "sum((math.sqrt(x) for x in m))",
+           "value": 1569.3526188794535,
+           "op": "call",
+           "share": 0.5,
+           "children": [
+            {
+             "label": "(math.sqrt(x) for x in m)",
+             "src": "(math.sqrt(x) for x in m)",
+             "value": "<generator object <genexpr> at 0x7fecded52cf0>",
+             "op": "atom",
+             "share": null,
+             "children": [],
+             "note": null
+            }
+           ],
+           "note": "sum"
+          },
+          {
+           "label": "2",
+           "src": "2",
+           "value": 2,
+           "op": "atom",
+           "share": 0.5,
+           "children": [],
+           "note": null
+          }
+         ],
+         "note": null,
+         "signed": false
+        }
+       ],
+       "note": null
+      }
+     ],
+     "note": null
+    }
+   ],
+   "note": "_Q(...) expanded"
+  },
+  "U81:dark_Q_nu": {
+   "label": "_Q(N)",
+   "src": "_Q(N)",
+   "value": 0.576702953417113,
+   "op": "call",
+   "share": null,
+   "children": [
+    {
+     "label": "sum(m) / sum((math.sqrt(x) for x in m)) ** 2",
+     "src": "sum(m) / sum((math.sqrt(x) for x in m)) ** 2",
+     "value": 0.576702953417113,
+     "op": "mul",
+     "share": null,
+     "children": [
+      {
+       "label": "sum(m)",
+       "src": "sum(m)",
+       "value": 5.398402647188853e-11,
+       "op": "call",
+       "share": 0.5058889155155993,
+       "children": [
+        {
+         "label": "m",
+         "src": "m",
+         "value": "[8.660254037844387e-12, 0.0, 4.532377243404414e-11]",
+         "op": "atom",
+         "share": null,
+         "children": [],
+         "note": null
+        }
+       ],
+       "note": "sum"
+      },
+      {
+       "label": "1/(sum((math.sqrt(x) for x in m)) ** 2)",
+       "src": "1/(sum((math.sqrt(x) for x in m)) ** 2)",
+       "value": 10682844372.815046,
+       "op": "inv",
+       "share": 0.4941110844844007,
+       "children": [
+        {
+         "label": "sum((math.sqrt(x) for x in m)) ** 2",
+         "src": "sum((math.sqrt(x) for x in m)) ** 2",
+         "value": 9.360802845211617e-11,
+         "op": "pow",
+         "share": null,
+         "children": [
+          {
+           "label": "sum((math.sqrt(x) for x in m))",
+           "src": "sum((math.sqrt(x) for x in m))",
+           "value": 9.675124208614387e-06,
+           "op": "call",
+           "share": 0.5,
+           "children": [
+            {
+             "label": "(math.sqrt(x) for x in m)",
+             "src": "(math.sqrt(x) for x in m)",
+             "value": "<generator object <genexpr> at 0x7fecded52190>",
+             "op": "atom",
+             "share": null,
+             "children": [],
+             "note": null
+            }
+           ],
+           "note": "sum"
+          },
+          {
+           "label": "2",
+           "src": "2",
+           "value": 2,
+           "op": "atom",
+           "share": 0.5,
+           "children": [],
+           "note": null
+          }
+         ],
+         "note": null,
+         "signed": false
+        }
+       ],
+       "note": null
+      }
+     ],
+     "note": null
+    }
+   ],
+   "note": "_Q(...) expanded"
   },
   "U76:cmb_dchi2": {
    "label": "-1.0",
@@ -17288,7 +17764,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7f4044155970>",
+     "value": "<generator object <genexpr> at 0x7fecdecd1560>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -21740,7 +22216,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f4045b167a0>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fece17fbc40>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -24710,7 +25186,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f40474891c0>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fece063a3e0>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -26482,6 +26958,15 @@
   "U80:bind_dark_np_shift_MeV": "mul(branch(c),x)",
   "U80:bind_centre_m32_over_Mp": "mul(inv(x),x)",
   "U80:bind_centre_volume": "x",
+  "U81:dark_eD_GeV": "x",
+  "U81:dark_muD_GeV": "x",
+  "U81:dark_tauD_GeV": "x",
+  "U81:dark_tD_GeV": "x",
+  "U81:dark_bD_GeV": "x",
+  "U81:dark_Q_leptons": "call(mul(call(x),inv(pow(c,x))))",
+  "U81:dark_Q_up": "call(mul(call(x),inv(pow(c,x))))",
+  "U81:dark_Q_down": "call(mul(call(x),inv(pow(c,x))))",
+  "U81:dark_Q_nu": "call(mul(call(x),inv(pow(c,x))))",
   "U76:cmb_dchi2": "neg(c)",
   "U76:cmb_stale": "c",
   "U76:margin_cmb_spectra": "c",
@@ -26784,6 +27269,11 @@
   [
    "U40",
    "U79",
+   "sum_mnu_eV"
+  ],
+  [
+   "U40",
+   "U81",
    "sum_mnu_eV"
   ],
   [
@@ -27849,6 +28339,9 @@
     ],
     "R6": [
      "sum_mnu_eV"
+    ],
+    "R3": [
+     "sum_mnu_eV"
     ]
    },
    "R3": {
@@ -28073,6 +28566,9 @@
      ],
      "R6": [
       "sum_mnu_eV"
+     ],
+     "R3": [
+      "sum_mnu_eV"
      ]
     }
    },
@@ -28098,7 +28594,8 @@
      "U60",
      "U66",
      "U67",
-     "U75"
+     "U75",
+     "U81"
     ],
     "reads_from_centre": [
      "NY_d",
@@ -28111,6 +28608,9 @@
      "cS",
      "c_tree",
      "ckm12_gst",
+     "dD_e",
+     "dD_h",
+     "dD_nu",
      "dP_available",
      "fermion_model",
      "gs_m",
@@ -28137,10 +28637,7 @@
      "m_h",
      "m_t",
      "mu_ratio",
-     "mu_sign",
-     "nH_quiver",
-     "nu_m2_knob",
-     "nu_m3_knob"
+     "mu_sign"
     ],
     "lights_IN": 22,
     "lights_not_IN": [

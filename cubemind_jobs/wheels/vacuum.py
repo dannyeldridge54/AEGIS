@@ -64,3 +64,12 @@ def u80(Vol, m32, coupled_beta, coupled_dphi, dphi_MP, zeta_max_EP, zeta_max_clo
     return dict(bind_dark=bD, bind_visible_max=bV, bind_mirror_ratio=(bD/bV if bV > 0 else float('inf')), bind_dark_mass_shift=math.expm1(bD*dphi) if bD else 0.0,
                 bind_visible_mass_shift_max=bV*dphi, bind_np_shift_MeV_max=dnp_MeV*bV*dphi, bind_dark_np_shift_MeV=dnpD_MeV*(math.expm1(bD*dphi) if bD else 0.0),
                 bind_centre_m32_over_Mp=m32/2.435e18, bind_centre_volume=Vol)
+
+# ---- C369 (Danny 19:24): the dark families on the board - every visible fermion mass dilated by its dark factor (leptons by dD_e, quarks by the dark Higgs dD_h,
+# neutrinos by dD_nu) - and the hexagon (Koide) rule read on each dark family. Reported, not scored.
+_VIS = dict(e=0.000510999, mu=0.1056584, tau=1.77686, u=1.27e-3, c=0.619, t=171.7, d=2.90e-3, s=0.055, b=2.89)   # GeV (quarks at M_Z)
+def _Q(m): return sum(m)/sum(math.sqrt(x) for x in m)**2
+def u81(dD_e, dD_h, dD_nu, nu_m2_knob, nu_m3_knob, sum_mnu_eV):
+    m1 = max(sum_mnu_eV - nu_m2_knob - nu_m3_knob, 1e-12)
+    L = [_VIS[k]*dD_e for k in ('e', 'mu', 'tau')]; U = [_VIS[k]*dD_h for k in ('u', 'c', 't')]; D = [_VIS[k]*dD_h for k in ('d', 's', 'b')]; N = [x*dD_nu*1e-9 for x in (m1, nu_m2_knob, nu_m3_knob)]
+    return dict(dark_eD_GeV=L[0], dark_muD_GeV=L[1], dark_tauD_GeV=L[2], dark_tD_GeV=U[2], dark_bD_GeV=D[2], dark_Q_leptons=_Q(L), dark_Q_up=_Q(U), dark_Q_down=_Q(D), dark_Q_nu=_Q(N))

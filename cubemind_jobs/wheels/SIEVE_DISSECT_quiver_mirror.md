@@ -1,13 +1,13 @@
 # Dissection of the UFE field: quiver_mirror
 
-754 nodes; 335 equations taken apart into their terms; 45 unit-to-unit strings; built in 0.4 s.
+764 nodes; 344 equations taken apart into their terms; 46 unit-to-unit strings; built in 0.4 s.
 
 ## Through time: Big Bang to today
 | ring | era | units | lights IN | not IN | hands to later rings |
 |---|---|---|---|---|---|
 | R1 | R1 at the Big Bang (strings, inflation, unification) | 16 | 33 | U31:dark_mixing, U31:hidden_clean, U31:hidden_weak, U33:dark_Neff, U33:dark_abundance, U33:dark_decoupled, U33:dark_slot, U37:fibre_EFT, U37:fibre_W0, U37:fibre_ns, U37:fibre_r, U39:lvs_barrier, U39:r_prediction, U4:theta12 | - |
-| R2 | R2 the first fracture (PS breaking, seesaw, asymmetry, reheating) | 22 | 25 | U29:breaking_during_inflation, U34:dark_abundance_band, U34:neutrino_mass, U35:volume_balance, U36:asymmetry_tuning, U36:matter_asymmetry, U40:nu_PSvev, U41:axion_DM, U41:flavour_hierarchy, U41:leptogenesis, U41:nu_ordering, U65:blowup_cobe, U65:blowup_ns | R4: dN_mod; R5: dN_mod_all, sum_mnu_eV; R1: Lambda_hid, M_KK, M_s, W0, m_vol, sum_mnu_eV; R6: sum_mnu_eV |
-| R3 | R3 the particles (soft masses, Higgs, flavour) | 18 | 22 | U42:down_masses, U42:lepton_masses, U42:nu_CP, U42:nu_split, U42:up_masses, U55:knob_down, U55:knob_lepton, U55:knob_up | R2: M_S, T_d_moduli; R1: M_S, m_taub; R4: T_d_moduli, alpha_s; R5: dN_axion |
+| R2 | R2 the first fracture (PS breaking, seesaw, asymmetry, reheating) | 22 | 25 | U29:breaking_during_inflation, U34:dark_abundance_band, U34:neutrino_mass, U35:volume_balance, U36:asymmetry_tuning, U36:matter_asymmetry, U40:nu_PSvev, U41:axion_DM, U41:flavour_hierarchy, U41:leptogenesis, U41:nu_ordering, U65:blowup_cobe, U65:blowup_ns | R4: dN_mod; R5: dN_mod_all, sum_mnu_eV; R1: Lambda_hid, M_KK, M_s, W0, m_vol, sum_mnu_eV; R6: sum_mnu_eV; R3: sum_mnu_eV |
+| R3 | R3 the particles (soft masses, Higgs, flavour) | 19 | 22 | U42:down_masses, U42:lepton_masses, U42:nu_CP, U42:nu_split, U42:up_masses, U55:knob_down, U55:knob_lepton, U55:knob_up | R2: M_S, T_d_moduli; R1: M_S, m_taub; R4: T_d_moduli, alpha_s; R5: dN_axion |
 | R4 | R4 nucleons and nuclei (proton, neutron, BBN) | 7 | 24 | - | R6: dnpD_MeV, dnp_MeV |
 | R5 | R5 atoms and the dark wall | 5 | 18 | U47:chain_energy_lattice, U47:chain_length_lattice, U76:cmb_spectra | - |
 | R6 | R6 the sky today | 18 | 26 | U63:scalar_axion, U63:scalar_dark_energy | R1: soft_scale_GeV; R5: dNeff_coupled |

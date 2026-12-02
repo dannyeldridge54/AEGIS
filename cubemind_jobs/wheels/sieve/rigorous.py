@@ -54,3 +54,29 @@ if __name__ == '__main__':
     out = dict(teeth=teeth(), zeros=z, expected_N=riemann_von_mangoldt(T), seconds=round(time.time() - t, 1),
                label='PROVEN lower bound on zeros on the critical line up to T (interval arithmetic); evidence for RH up to T, not a proof')
     json.dump(out, open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'cloud_runs', 'C356_rigorous.json'), 'w'), indent=1, default=str); print(out)
+
+# ---- C370 (Danny 19:24): the zero COUNT made rigorous (argument principle), so "every zero up to T is on the line" is proven, not estimated
+def _arg_change(f_ball, a, b, depth=0):
+    """rigorous change of arg f along the segment [a, b] (complex endpoints): split until f over each piece is a ball away from 0 whose argument range is < pi"""
+    from flint import acb, arb
+    mid = (a + b)/2; rad = abs(b - a)/2
+    z = acb(arb(mid.real, rad), arb(mid.imag, rad)); w = f_ball(z)
+    if not w.contains(0) and (w.real > 0 or w.real < 0 or w.imag > 0 or w.imag < 0):
+        fa, fb = f_ball(acb(a.real, a.imag)), f_ball(acb(b.real, b.imag))
+        d = (fb/fa).arg()   # principal value; valid because the ball lies in one open half-plane (arg range < pi)
+        return d
+    if depth > 40: raise ValueError('could not separate the path from a zero')
+    return _arg_change(f_ball, a, mid, depth + 1) + _arg_change(f_ball, mid, b, depth + 1)
+
+def zero_count(T, prec=100):
+    """N(T) = theta(T)/pi + 1 + S(T), S(T) = (1/pi) * arg zeta(1/2 + iT) followed from sigma = 4 (where zeta is near 1) down to 1/2; every step a ball"""
+    from flint import acb, arb, ctx
+    ctx.prec = prec; f = lambda z: z.zeta()
+    S = (acb(4.0, T).zeta().arg() + _arg_change(f, complex(4.0, T), complex(0.5, T)))/arb.pi()   # arg zeta at sigma = 4 is tiny (|zeta - 1| < 0.1), principal value exact
+    th = acb(0.25, arb(T)/2).lgamma().imag - arb(T)*arb.pi().log()/2
+    N = th/arb.pi() + 1 + S
+    n = int(round(float(N.mid()))); return dict(T=T, N_ball=str(N), N=n, certain=bool(float(N.rad()) < 0.25 and abs(float(N.mid()) - n) + float(N.rad()) < 0.5))
+
+def all_on_line(T):
+    z = zeros_on_line(T); n = zero_count(T)
+    return dict(T=T, proven_on_line=z['proven_zeros_on_line'], proven_total=n['N'], count_certain=n['certain'], all_on_the_line=bool(n['certain'] and z['proven_zeros_on_line'] == n['N']))

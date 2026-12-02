@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 19:13",
- "code_sig": "0f23229b39e54613",
+ "generated": "2026-12-01 19:17",
+ "code_sig": "c84d49afc9537f3b",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -4193,7 +4193,7 @@
      "score": 8
     },
     "kept": false,
-    "seconds": 1.0,
+    "seconds": 1.4,
     "evals": 133
    },
    "ledger": {
@@ -5026,7 +5026,36 @@
       "lock": null,
       "control": null,
       "epoch": 0,
-      "code_hash": "2d67c84e86"
+      "code_hash": "e1dfa417be"
+     },
+     "U80": {
+      "inputs": [
+       "Vol",
+       "m32",
+       "coupled_beta",
+       "coupled_dphi",
+       "dphi_MP",
+       "zeta_max_EP",
+       "zeta_max_clock",
+       "dnp_MeV",
+       "dnpD_MeV",
+       "dD_p"
+      ],
+      "outputs": [
+       "bind_dark",
+       "bind_visible_max",
+       "bind_mirror_ratio",
+       "bind_dark_mass_shift",
+       "bind_visible_mass_shift_max",
+       "bind_np_shift_MeV_max",
+       "bind_dark_np_shift_MeV",
+       "bind_centre_m32_over_Mp",
+       "bind_centre_volume"
+      ],
+      "lock": null,
+      "control": null,
+      "epoch": 6,
+      "code_hash": "e1dfa417be"
      },
      "U76": {
       "inputs": [
@@ -5989,7 +6018,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "9647dca4b8"
+      "code_hash": "e02b1f8ee0"
      }
     },
     "unit_edges": [
@@ -6144,6 +6173,16 @@
       "soft_scale_GeV"
      ],
      [
+      "U56",
+      "U80",
+      "dnpD_MeV"
+     ],
+     [
+      "U56",
+      "U80",
+      "dnp_MeV"
+     ],
+     [
       "U59",
       "U76",
       "dNeff_coupled"
@@ -6172,6 +6211,21 @@
       "U60",
       "U79",
       "m_taub"
+     ],
+     [
+      "U63",
+      "U80",
+      "dphi_MP"
+     ],
+     [
+      "U63",
+      "U80",
+      "zeta_max_EP"
+     ],
+     [
+      "U63",
+      "U80",
+      "zeta_max_clock"
      ],
      [
       "U9",
@@ -10454,7 +10508,7 @@
      "score": 60
     },
     "kept": false,
-    "seconds": 1.4,
+    "seconds": 1.3,
     "evals": 183
    },
    "ledger": {
@@ -11281,7 +11335,36 @@
       "lock": null,
       "control": null,
       "epoch": 0,
-      "code_hash": "2d67c84e86"
+      "code_hash": "e1dfa417be"
+     },
+     "U80": {
+      "inputs": [
+       "Vol",
+       "m32",
+       "coupled_beta",
+       "coupled_dphi",
+       "dphi_MP",
+       "zeta_max_EP",
+       "zeta_max_clock",
+       "dnp_MeV",
+       "dnpD_MeV",
+       "dD_p"
+      ],
+      "outputs": [
+       "bind_dark",
+       "bind_visible_max",
+       "bind_mirror_ratio",
+       "bind_dark_mass_shift",
+       "bind_visible_mass_shift_max",
+       "bind_np_shift_MeV_max",
+       "bind_dark_np_shift_MeV",
+       "bind_centre_m32_over_Mp",
+       "bind_centre_volume"
+      ],
+      "lock": null,
+      "control": null,
+      "epoch": 6,
+      "code_hash": "e1dfa417be"
      },
      "U76": {
       "inputs": [
@@ -12244,7 +12327,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "9647dca4b8"
+      "code_hash": "e02b1f8ee0"
      }
     },
     "unit_edges": [
@@ -12399,6 +12482,16 @@
       "soft_scale_GeV"
      ],
      [
+      "U56",
+      "U80",
+      "dnpD_MeV"
+     ],
+     [
+      "U56",
+      "U80",
+      "dnp_MeV"
+     ],
+     [
       "U59",
       "U76",
       "dNeff_coupled"
@@ -12427,6 +12520,21 @@
       "U60",
       "U79",
       "m_taub"
+     ],
+     [
+      "U63",
+      "U80",
+      "dphi_MP"
+     ],
+     [
+      "U63",
+      "U80",
+      "zeta_max_EP"
+     ],
+     [
+      "U63",
+      "U80",
+      "zeta_max_clock"
      ],
      [
       "U9",
@@ -16674,7 +16782,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 1.8,
+    "seconds": 1.7,
     "evals": 171
    },
    "ledger": {
@@ -17504,7 +17612,36 @@
       "lock": null,
       "control": null,
       "epoch": 0,
-      "code_hash": "2d67c84e86"
+      "code_hash": "e1dfa417be"
+     },
+     "U80": {
+      "inputs": [
+       "Vol",
+       "m32",
+       "coupled_beta",
+       "coupled_dphi",
+       "dphi_MP",
+       "zeta_max_EP",
+       "zeta_max_clock",
+       "dnp_MeV",
+       "dnpD_MeV",
+       "dD_p"
+      ],
+      "outputs": [
+       "bind_dark",
+       "bind_visible_max",
+       "bind_mirror_ratio",
+       "bind_dark_mass_shift",
+       "bind_visible_mass_shift_max",
+       "bind_np_shift_MeV_max",
+       "bind_dark_np_shift_MeV",
+       "bind_centre_m32_over_Mp",
+       "bind_centre_volume"
+      ],
+      "lock": null,
+      "control": null,
+      "epoch": 6,
+      "code_hash": "e1dfa417be"
      },
      "U76": {
       "inputs": [
@@ -18467,7 +18604,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "9647dca4b8"
+      "code_hash": "e02b1f8ee0"
      }
     },
     "unit_edges": [
@@ -18622,6 +18759,16 @@
       "soft_scale_GeV"
      ],
      [
+      "U56",
+      "U80",
+      "dnpD_MeV"
+     ],
+     [
+      "U56",
+      "U80",
+      "dnp_MeV"
+     ],
+     [
       "U59",
       "U76",
       "dNeff_coupled"
@@ -18650,6 +18797,21 @@
       "U60",
       "U79",
       "m_taub"
+     ],
+     [
+      "U63",
+      "U80",
+      "dphi_MP"
+     ],
+     [
+      "U63",
+      "U80",
+      "zeta_max_EP"
+     ],
+     [
+      "U63",
+      "U80",
+      "zeta_max_clock"
      ],
      [
       "U9",
@@ -22788,7 +22950,7 @@
      "score": 152
     },
     "kept": false,
-    "seconds": 1.2,
+    "seconds": 1.3,
     "evals": 173
    },
    "ledger": {
@@ -23623,7 +23785,36 @@
       "lock": null,
       "control": null,
       "epoch": 0,
-      "code_hash": "2d67c84e86"
+      "code_hash": "e1dfa417be"
+     },
+     "U80": {
+      "inputs": [
+       "Vol",
+       "m32",
+       "coupled_beta",
+       "coupled_dphi",
+       "dphi_MP",
+       "zeta_max_EP",
+       "zeta_max_clock",
+       "dnp_MeV",
+       "dnpD_MeV",
+       "dD_p"
+      ],
+      "outputs": [
+       "bind_dark",
+       "bind_visible_max",
+       "bind_mirror_ratio",
+       "bind_dark_mass_shift",
+       "bind_visible_mass_shift_max",
+       "bind_np_shift_MeV_max",
+       "bind_dark_np_shift_MeV",
+       "bind_centre_m32_over_Mp",
+       "bind_centre_volume"
+      ],
+      "lock": null,
+      "control": null,
+      "epoch": 6,
+      "code_hash": "e1dfa417be"
      },
      "U76": {
       "inputs": [
@@ -24586,7 +24777,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "9647dca4b8"
+      "code_hash": "e02b1f8ee0"
      }
     },
     "unit_edges": [
@@ -24741,6 +24932,16 @@
       "soft_scale_GeV"
      ],
      [
+      "U56",
+      "U80",
+      "dnpD_MeV"
+     ],
+     [
+      "U56",
+      "U80",
+      "dnp_MeV"
+     ],
+     [
       "U59",
       "U76",
       "dNeff_coupled"
@@ -24769,6 +24970,21 @@
       "U60",
       "U79",
       "m_taub"
+     ],
+     [
+      "U63",
+      "U80",
+      "dphi_MP"
+     ],
+     [
+      "U63",
+      "U80",
+      "zeta_max_EP"
+     ],
+     [
+      "U63",
+      "U80",
+      "zeta_max_clock"
      ],
      [
       "U9",

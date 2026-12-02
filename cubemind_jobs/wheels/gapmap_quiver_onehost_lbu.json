@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "t": "2026-12-01 19:18",
+ "t": "2026-12-01 19:26",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -726,15 +726,6 @@
    "source": "B target",
    "kind": "fit",
    "closes": "source the target value",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "thread coupled_beta: no lens reads it": {
-   "source": "C string",
-   "kind": "wiring",
-   "closes": "add the lens that uses it",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -1498,6 +1489,15 @@
    "prepared": []
   },
   "U80 computes ['bind_dark', 'bind_visible_max', 'bind_mirror_ratio', 'bind_dark_mass_shift'] with no light": {
+   "source": "G untested output",
+   "kind": "container",
+   "closes": "give it a lens or retire it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
+  "U81 computes ['dark_eD_GeV', 'dark_muD_GeV', 'dark_tauD_GeV', 'dark_tD_GeV'] with no light": {
    "source": "G untested output",
    "kind": "container",
    "closes": "give it a lens or retire it",
@@ -2323,6 +2323,15 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "thread coupled_beta: no lens reads it": {
+   "source": "C string",
+   "kind": "wiring",
+   "closes": "add the lens that uses it",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 19:26",
    "prepared": []
   },
   "vacuum.py not in the repo copy": {
