@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 19:17",
- "code_sig": "c84d49afc9537f3b",
+ "generated": "2026-12-01 19:26",
+ "code_sig": "b71ddfa1febf3d76",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -4193,7 +4193,7 @@
      "score": 8
     },
     "kept": false,
-    "seconds": 1.4,
+    "seconds": 1.3,
     "evals": 133
    },
    "ledger": {
@@ -5026,7 +5026,7 @@
       "lock": null,
       "control": null,
       "epoch": 0,
-      "code_hash": "e1dfa417be"
+      "code_hash": "a60db69d76"
      },
      "U80": {
       "inputs": [
@@ -5055,7 +5055,32 @@
       "lock": null,
       "control": null,
       "epoch": 6,
-      "code_hash": "e1dfa417be"
+      "code_hash": "a60db69d76"
+     },
+     "U81": {
+      "inputs": [
+       "dD_e",
+       "dD_h",
+       "dD_nu",
+       "nu_m2_knob",
+       "nu_m3_knob",
+       "sum_mnu_eV"
+      ],
+      "outputs": [
+       "dark_eD_GeV",
+       "dark_muD_GeV",
+       "dark_tauD_GeV",
+       "dark_tD_GeV",
+       "dark_bD_GeV",
+       "dark_Q_leptons",
+       "dark_Q_up",
+       "dark_Q_down",
+       "dark_Q_nu"
+      ],
+      "lock": null,
+      "control": null,
+      "epoch": 3,
+      "code_hash": "a60db69d76"
      },
      "U76": {
       "inputs": [
@@ -6018,7 +6043,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "e02b1f8ee0"
+      "code_hash": "7aa01d6deb"
      }
     },
     "unit_edges": [
@@ -6150,6 +6175,11 @@
      [
       "U40",
       "U79",
+      "sum_mnu_eV"
+     ],
+     [
+      "U40",
+      "U81",
       "sum_mnu_eV"
      ],
      [
@@ -10508,7 +10538,7 @@
      "score": 60
     },
     "kept": false,
-    "seconds": 1.3,
+    "seconds": 1.5,
     "evals": 183
    },
    "ledger": {
@@ -11335,7 +11365,7 @@
       "lock": null,
       "control": null,
       "epoch": 0,
-      "code_hash": "e1dfa417be"
+      "code_hash": "a60db69d76"
      },
      "U80": {
       "inputs": [
@@ -11364,7 +11394,32 @@
       "lock": null,
       "control": null,
       "epoch": 6,
-      "code_hash": "e1dfa417be"
+      "code_hash": "a60db69d76"
+     },
+     "U81": {
+      "inputs": [
+       "dD_e",
+       "dD_h",
+       "dD_nu",
+       "nu_m2_knob",
+       "nu_m3_knob",
+       "sum_mnu_eV"
+      ],
+      "outputs": [
+       "dark_eD_GeV",
+       "dark_muD_GeV",
+       "dark_tauD_GeV",
+       "dark_tD_GeV",
+       "dark_bD_GeV",
+       "dark_Q_leptons",
+       "dark_Q_up",
+       "dark_Q_down",
+       "dark_Q_nu"
+      ],
+      "lock": null,
+      "control": null,
+      "epoch": 3,
+      "code_hash": "a60db69d76"
      },
      "U76": {
       "inputs": [
@@ -12327,7 +12382,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "e02b1f8ee0"
+      "code_hash": "7aa01d6deb"
      }
     },
     "unit_edges": [
@@ -12459,6 +12514,11 @@
      [
       "U40",
       "U79",
+      "sum_mnu_eV"
+     ],
+     [
+      "U40",
+      "U81",
       "sum_mnu_eV"
      ],
      [
@@ -16782,7 +16842,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 1.7,
+    "seconds": 1.6,
     "evals": 171
    },
    "ledger": {
@@ -17612,7 +17672,7 @@
       "lock": null,
       "control": null,
       "epoch": 0,
-      "code_hash": "e1dfa417be"
+      "code_hash": "a60db69d76"
      },
      "U80": {
       "inputs": [
@@ -17641,7 +17701,32 @@
       "lock": null,
       "control": null,
       "epoch": 6,
-      "code_hash": "e1dfa417be"
+      "code_hash": "a60db69d76"
+     },
+     "U81": {
+      "inputs": [
+       "dD_e",
+       "dD_h",
+       "dD_nu",
+       "nu_m2_knob",
+       "nu_m3_knob",
+       "sum_mnu_eV"
+      ],
+      "outputs": [
+       "dark_eD_GeV",
+       "dark_muD_GeV",
+       "dark_tauD_GeV",
+       "dark_tD_GeV",
+       "dark_bD_GeV",
+       "dark_Q_leptons",
+       "dark_Q_up",
+       "dark_Q_down",
+       "dark_Q_nu"
+      ],
+      "lock": null,
+      "control": null,
+      "epoch": 3,
+      "code_hash": "a60db69d76"
      },
      "U76": {
       "inputs": [
@@ -18604,7 +18689,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "e02b1f8ee0"
+      "code_hash": "7aa01d6deb"
      }
     },
     "unit_edges": [
@@ -18736,6 +18821,11 @@
      [
       "U40",
       "U79",
+      "sum_mnu_eV"
+     ],
+     [
+      "U40",
+      "U81",
       "sum_mnu_eV"
      ],
      [
@@ -22950,7 +23040,7 @@
      "score": 152
     },
     "kept": false,
-    "seconds": 1.3,
+    "seconds": 1.2,
     "evals": 173
    },
    "ledger": {
@@ -23785,7 +23875,7 @@
       "lock": null,
       "control": null,
       "epoch": 0,
-      "code_hash": "e1dfa417be"
+      "code_hash": "a60db69d76"
      },
      "U80": {
       "inputs": [
@@ -23814,7 +23904,32 @@
       "lock": null,
       "control": null,
       "epoch": 6,
-      "code_hash": "e1dfa417be"
+      "code_hash": "a60db69d76"
+     },
+     "U81": {
+      "inputs": [
+       "dD_e",
+       "dD_h",
+       "dD_nu",
+       "nu_m2_knob",
+       "nu_m3_knob",
+       "sum_mnu_eV"
+      ],
+      "outputs": [
+       "dark_eD_GeV",
+       "dark_muD_GeV",
+       "dark_tauD_GeV",
+       "dark_tD_GeV",
+       "dark_bD_GeV",
+       "dark_Q_leptons",
+       "dark_Q_up",
+       "dark_Q_down",
+       "dark_Q_nu"
+      ],
+      "lock": null,
+      "control": null,
+      "epoch": 3,
+      "code_hash": "a60db69d76"
      },
      "U76": {
       "inputs": [
@@ -24777,7 +24892,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "e02b1f8ee0"
+      "code_hash": "7aa01d6deb"
      }
     },
     "unit_edges": [
@@ -24909,6 +25024,11 @@
      [
       "U40",
       "U79",
+      "sum_mnu_eV"
+     ],
+     [
+      "U40",
+      "U81",
       "sum_mnu_eV"
      ],
      [

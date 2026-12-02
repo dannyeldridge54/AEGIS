@@ -74,6 +74,7 @@
    },
    "values": [
     "chi2_f",
+    "dark_Q_nu",
     "light_nu_split",
     "nu_m2_knob"
    ],
@@ -142,6 +143,7 @@
     "chi2_f",
     "cmb_dchi2",
     "cmb_stale",
+    "dark_Q_nu",
     "light_cmb_spectra",
     "light_katrin",
     "light_nu_inverse",

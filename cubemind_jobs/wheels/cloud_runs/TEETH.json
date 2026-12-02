@@ -34,7 +34,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed ['U81 (new)']"
+   "detail": "drift []; expected changes re-blessed []"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -76,7 +76,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed ['U81 (new)']"
+   "detail": "drift []; expected changes re-blessed []"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -118,7 +118,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed ['U81 (new)']"
+   "detail": "drift []; expected changes re-blessed []"
   },
   "T10 swallowed": {
    "PASS": true,
@@ -160,7 +160,7 @@
   },
   "T9 numbers hold": {
    "PASS": true,
-   "detail": "drift []; expected changes re-blessed ['U81 (new)']"
+   "detail": "drift []; expected changes re-blessed []"
   },
   "T10 swallowed": {
    "PASS": true,

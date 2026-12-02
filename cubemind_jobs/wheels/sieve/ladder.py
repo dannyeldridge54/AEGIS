@@ -25,3 +25,32 @@ if __name__ == '__main__':
     if 'teeth' in sys.argv: print(teeth()); raise SystemExit
     r = ladder(); H = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     json.dump(r, open(os.path.join(H, 'cloud_runs', 'C357_ladder.json'), 'w'), indent=1); print(json.dumps(r, indent=1))
+
+# ---- C371 (Danny 19:24): the rung below - every reflexive POLYGON (one centre point), found by search, not typed in
+def polygons(box=2):
+    """all lattice polygons with vertices in [-box, box]^2 whose only interior lattice point is the origin and every edge at lattice distance 1 (reflexive),
+    up to GL(2, Z) (CYTools normal form). Expected: 16."""
+    import itertools, numpy as np
+    from scipy.spatial import ConvexHull
+    from cytools import Polytope
+    pts = [(x, y) for x in range(-box, box + 1) for y in range(-box, box + 1) if (x, y) != (0, 0)]; grid = [(x, y) for x in range(-2*box, 2*box + 1) for y in range(-2*box, 2*box + 1)]
+    seen, found = set(), []
+    for k in range(3, 7):
+        for S in itertools.combinations(pts, k):
+            A = np.array(S, float)
+            try: h = ConvexHull(A)
+            except Exception: continue
+            if len(h.vertices) != k: continue
+            if any(c >= -1e-9 for c in h.equations[:, 2]): continue   # the origin must be strictly inside
+            P = Polytope([list(map(int, v)) for v in A[h.vertices]])
+            if not P.is_reflexive(): continue
+            nf = tuple(map(tuple, P.normal_form()))
+            if nf in seen: continue
+            seen.add(nf); found.append(dict(vertices=[list(map(int, v)) for v in A[h.vertices]], corners=k, points=len(P.points()), boundary=len(P.boundary_points())))
+    return found
+
+def polygon_teeth(found):
+    """16 reflexive polygons; boundary points of a polygon and its dual add to 12 (the '12 theorem')"""
+    from cytools import Polytope
+    ok12 = all(len(Polytope(f['vertices']).boundary_points()) + len(Polytope(f['vertices']).dual().boundary_points()) == 12 for f in found)
+    return len(found) == 16 and ok12, dict(count=len(found), twelve_rule=ok12)

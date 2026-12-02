@@ -5,10 +5,10 @@
    2.101995904890494e-13,
    3.3631934478247916e-12
   ],
-  "n_values": 354,
-  "hits": 2173,
-  "control_mean": 2515.0,
-  "enrichment": 0.8640159045725646,
+  "n_values": 363,
+  "hits": 2246,
+  "control_mean": 2473.8,
+  "enrichment": 0.9079149486619774,
   "simplest": [
    "eps_D",
    "1/T_rh",
@@ -19,9 +19,9 @@
    "sum_mnu / m_vol",
    "m_nu_PSvev_eV / mu_h",
    "m_a_eV * running",
-   "eps_D * rho_w",
-   "Q_cross_over_soft / M_S",
-   "Q_cross_over_soft / soft_scale_GeV"
+   "bind_np_shift_MeV_max / dark_muD_GeV",
+   "dark_split / dark_tD_GeV",
+   "eps_D * rho_w"
   ],
   "verified": [
    {
@@ -70,19 +70,19 @@
     "ratio": 0.9939063845167224
    },
    {
+    "string": "bind_np_shift_MeV_max / dark_muD_GeV",
+    "value": 8.355952408264261e-13,
+    "ratio": 0.9938116897401345
+   },
+   {
+    "string": "dark_split / dark_tD_GeV",
+    "value": 8.353106694507353e-13,
+    "ratio": 0.9934732359698051
+   },
+   {
     "string": "eps_D * rho_w",
     "value": 8.499999999999999e-13,
     "ratio": 1.0109439295557066
-   },
-   {
-    "string": "Q_cross_over_soft / M_S",
-    "value": 8.313341110836067e-13,
-    "ratio": 0.9887437329794844
-   },
-   {
-    "string": "Q_cross_over_soft / soft_scale_GeV",
-    "value": 8.313341110836067e-13,
-    "ratio": 0.9887437329794844
    }
   ]
  },
@@ -92,10 +92,10 @@
    2.4041925428159865,
    5.595637254725278
   ],
-  "n_values": 355,
-  "hits": 5783,
-  "control_mean": 6629.2,
-  "enrichment": 0.872352621734146,
+  "n_values": 364,
+  "hits": 6000,
+  "control_mean": 7191.6,
+  "enrichment": 0.8343066911396629,
   "simplest": [
    "N_O3",
    "beta_eff",
@@ -179,10 +179,10 @@
    19292543800615.45,
    22695690488325.25
   ],
-  "n_values": 353,
-  "hits": 122,
-  "control_mean": 145.0,
-  "enrichment": 0.8413793103448276,
+  "n_values": 361,
+  "hits": 129,
+  "control_mean": 144.4,
+  "enrichment": 0.8933518005540166,
   "simplest": [
    "m32 * tau_x",
    "m32 / dilaton_verdict",
@@ -266,10 +266,10 @@
    8611485524307.142,
    9189664112831.775
   ],
-  "n_values": 350,
-  "hits": 40,
-  "control_mean": 61.4,
-  "enrichment": 0.6514657980456027,
+  "n_values": 358,
+  "hits": 41,
+  "control_mean": 69.8,
+  "enrichment": 0.5873925501432665,
   "simplest": [
    "m_h * m_vol",
    "Lambda_hid / rho_DESY5",
@@ -353,10 +353,10 @@
    0.6700282909114482,
    0.6996929776834736
   ],
-  "n_values": 355,
-  "hits": 838,
-  "control_mean": 349.4,
-  "enrichment": 2.398397252432742,
+  "n_values": 364,
+  "hits": 872,
+  "control_mean": 388.6,
+  "enrichment": 2.2439526505404013,
   "simplest": [
    "legacy_wino",
    "h_CC_LCDM",
@@ -440,10 +440,10 @@
    0.022706749967392734,
    0.03142409566715672
   ],
-  "n_values": 355,
-  "hits": 1174,
-  "control_mean": 1671.4,
-  "enrichment": 0.7024051693191337,
+  "n_values": 364,
+  "hits": 1205,
+  "control_mean": 1796.8,
+  "enrichment": 0.6706366874443456,
   "simplest": [
    "sqrt dd_ratio",
    "1/alpha_G_inv",
@@ -527,10 +527,10 @@
    0.16171433394115192,
    0.3930458347859696
   ],
-  "n_values": 355,
-  "hits": 5683,
-  "control_mean": 6886.0,
-  "enrichment": 0.8252977054893987,
+  "n_values": 364,
+  "hits": 5900,
+  "control_mean": 7148.8,
+  "enrichment": 0.8253133393017009,
   "simplest": [
    "sqrt sum_mnu_eV",
    "1/N_O3",
@@ -614,23 +614,23 @@
    1.2111466410480105,
    2.2212527335095644
   ],
-  "n_values": 354,
-  "hits": 5366,
-  "control_mean": 5008.0,
-  "enrichment": 1.0714856230031948,
+  "n_values": 363,
+  "hits": 5730,
+  "control_mean": 5348.4,
+  "enrichment": 1.0713484406551492,
   "simplest": [
    "tau_s",
    "tau_s_needed",
    "sqrt axion_energy_nW",
    "1/rho_DESY5",
+   "1/dark_Q_nu",
    "sqrt fam_cost_clean",
    "sqrt nH_used",
    "sqrt quiver_higgs",
    "sqrt z_needed",
    "1/MW_pull",
-   "1/z_EP",
-   "1/h_CC_thread",
-   "1/q_barrier"
+   "1/dark_Q_leptons",
+   "1/z_EP"
   ],
   "verified": [
    {
@@ -652,6 +652,11 @@
     "string": "1/rho_DESY5",
     "value": 1.6949152542372883,
     "ratio": 1.033357595923885
+   },
+   {
+    "string": "1/dark_Q_nu",
+    "value": 1.7228268400800546,
+    "ratio": 1.0503747589783785
    },
    {
     "string": "sqrt fam_cost_clean",
@@ -679,19 +684,14 @@
     "ratio": 1.0820905936029723
    },
    {
+    "string": "1/dark_Q_leptons",
+    "value": 1.5000138989932816,
+    "ratio": 0.9145299463445052
+   },
+   {
     "string": "1/z_EP",
     "value": 1.8000000000000003,
     "ratio": 1.097425766871166
-   },
-   {
-    "string": "1/h_CC_thread",
-    "value": 1.4892032762472078,
-    "ratio": 0.9079389152570247
-   },
-   {
-    "string": "1/q_barrier",
-    "value": 1.8097942994686054,
-    "ratio": 1.1033971649852214
    }
   ]
  },
@@ -701,13 +701,14 @@
    0.002959799887496261,
    0.004466824703004369
   ],
-  "n_values": 354,
-  "hits": 1449,
-  "control_mean": 1483.8,
-  "enrichment": 0.9765467044076022,
+  "n_values": 363,
+  "hits": 1560,
+  "control_mean": 1606.6,
+  "enrichment": 0.9709946470807918,
   "simplest": [
    "m_bb_hi_eV",
    "1/delta_CP_nu",
+   "1/dark_eD_GeV",
    "sqrt FIRAS_y_limit",
    "sqrt dN_mod",
    "sqrt dN_total",
@@ -716,8 +717,7 @@
    "sqrt beta_coupled",
    "sqrt bind_centre_m32_over_Mp",
    "1/g_dec_for_2sd",
-   "hyperD7_dev",
-   "sqrt r_mod"
+   "hyperD7_dev"
   ],
   "verified": [
    {
@@ -729,6 +729,11 @@
     "string": "1/delta_CP_nu",
     "value": 0.003703703703703704,
     "ratio": 1.0186045376812438
+   },
+   {
+    "string": "1/dark_eD_GeV",
+    "value": 0.003446075217341117,
+    "ratio": 0.947750720465126
    },
    {
     "string": "sqrt FIRAS_y_limit",
@@ -774,11 +779,6 @@
     "string": "hyperD7_dev",
     "value": 0.00429139143590751,
     "ratio": 1.1802323131870909
-   },
-   {
-    "string": "sqrt r_mod",
-    "value": 0.004294580443657019,
-    "ratio": 1.1811093643834656
    }
   ]
  },
@@ -788,10 +788,10 @@
    0.033424988669937136,
    0.05044380389338233
   ],
-  "n_values": 354,
-  "hits": 1364,
-  "control_mean": 2375.2,
-  "enrichment": 0.5742674301111486,
+  "n_values": 363,
+  "hits": 1444,
+  "control_mean": 2464.6,
+  "enrichment": 0.5858962914874625,
   "simplest": [
    "1/chi2_sound_LCDM",
    "sqrt m_bb_lo_eV",
@@ -875,10 +875,10 @@
    0.1377562110503584,
    2.1568700722070027
   ],
-  "n_values": 354,
-  "hits": 28696,
-  "control_mean": 21631.8,
-  "enrichment": 1.3265655192817982,
+  "n_values": 363,
+  "hits": 30309,
+  "control_mean": 23083.2,
+  "enrichment": 1.3130328550634227,
   "simplest": [
    "rho_PantheonP",
    "rho_Union3",
@@ -891,7 +891,7 @@
    "1/kappa_chi2",
    "sqrt theta12",
    "chi2_ST",
-   "rho_DESY5"
+   "dark_Q_nu"
   ],
   "verified": [
    {
@@ -950,9 +950,9 @@
     "ratio": 0.9473908684785748
    },
    {
-    "string": "rho_DESY5",
-    "value": 0.59,
-    "ratio": 1.0823916290650466
+    "string": "dark_Q_nu",
+    "value": 0.5804413866419291,
+    "ratio": 1.0648557594307326
    }
   ]
  },
@@ -962,10 +962,10 @@
    0.07894084033837322,
    0.11913470812300482
   ],
-  "n_values": 354,
-  "hits": 2689,
-  "control_mean": 2821.4,
-  "enrichment": 0.9530729425108102,
+  "n_values": 363,
+  "hits": 2782,
+  "control_mean": 2873.8,
+  "enrichment": 0.9680562321664694,
   "simplest": [
    "1/chi2_sound_thread",
    "c_sf",
@@ -1049,10 +1049,10 @@
    0.2418389785737561,
    0.36497478366904057
   ],
-  "n_values": 354,
-  "hits": 2373,
-  "control_mean": 3353.2,
-  "enrichment": 0.707682214004533,
+  "n_values": 363,
+  "hits": 2482,
+  "control_mean": 3410.6,
+  "enrichment": 0.7277311909927872,
   "simplest": [
    "sqrt C_K",
    "theta12",
@@ -1136,10 +1136,10 @@
    0.01755881284609271,
    0.026499135738093538
   ],
-  "n_values": 354,
-  "hits": 1492,
-  "control_mean": 2071.2,
-  "enrichment": 0.7203553495558132,
+  "n_values": 363,
+  "hits": 1532,
+  "control_mean": 2190.8,
+  "enrichment": 0.6992879313492787,
   "simplest": [
    "sqrt beta_drift_LCDM",
    "delta",
@@ -1218,11 +1218,12 @@
    0.6479239572228883,
    0.6693215675251297
   ],
-  "n_values": 348,
-  "hits": 144,
-  "control_mean": 262.4,
-  "enrichment": 0.5487804878048781,
+  "n_values": 357,
+  "hits": 266,
+  "control_mean": 279.6,
+  "enrichment": 0.9513590844062946,
   "simplest": [
+   "dark_Q_leptons",
    "tau_x / AD_tuning_P",
    "N_star * theta_needed",
    "mu * tau_y",
@@ -1233,8 +1234,7 @@
    "h_CC_thread * n_s",
    "h_CC_thread / mp_scale",
    "W0_m / chi2_CC_thread_Planck_h",
-   "seq_power / tanb_Higgs",
-   "visible_p / tanb_Higgs"
+   "seq_power / tanb_Higgs"
   ],
   "verified": [
    {
@@ -1295,10 +1295,10 @@
    1.0887406947715819,
    1.1246962245019017
   ],
-  "n_values": 348,
-  "hits": 599,
-  "control_mean": 269.6,
-  "enrichment": 2.2218100890207713,
+  "n_values": 357,
+  "hits": 620,
+  "control_mean": 274.0,
+  "enrichment": 2.2627737226277373,
   "simplest": [
    "1/mu_needed",
    "tanb_Higgs",
@@ -1307,11 +1307,11 @@
    "mu_ratio",
    "blowup_ns / tau_y",
    "blowup_ns * gs_fibre",
+   "dark_ionized / dark_Q_up",
    "dark_R / legacy_proton",
    "gs_fibre * ns_leading_order",
    "ns_leading_order / tau_y",
-   "rho_w / AD_tuning_P",
-   "fam_cost_bifund * theta12"
+   "rho_w / AD_tuning_P"
   ],
   "verified": [
    {
@@ -1328,6 +1328,11 @@
     "string": "blowup_ns * gs_fibre",
     "value": 1.1131169507914727,
     "ratio": 1.000481708006067
+   },
+   {
+    "string": "dark_ionized / dark_Q_up",
+    "value": 1.1133129800994623,
+    "ratio": 1.0006579012953143
    },
    {
     "string": "dark_R / legacy_proton",
@@ -1357,10 +1362,10 @@
    79.54475418622307,
    85.80976248332401
   ],
-  "n_values": 351,
-  "hits": 486,
-  "control_mean": 345.4,
-  "enrichment": 1.4070642733063117,
+  "n_values": 360,
+  "hits": 499,
+  "control_mean": 373.2,
+  "enrichment": 1.337084673097535,
   "simplest": [
    "1/theta_needed",
    "MW_pred",
@@ -1444,23 +1449,23 @@
    0.7523987057278626,
    0.8029150562991548
   ],
-  "n_values": 325,
-  "hits": 786,
-  "control_mean": 441.2,
-  "enrichment": 1.7815049864007253,
+  "n_values": 334,
+  "hits": 822,
+  "control_mean": 498.8,
+  "enrichment": 1.647955092221331,
   "simplest": [
    "wa_thread",
    "z_Neff",
    "sqrt rho_DESY5",
    "AD_tuning_P",
+   "sqrt dark_Q_nu",
    "mu",
    "mu_U6",
    "h_CC_LCDM / tau_y",
    "gs_fibre * h_CC_LCDM",
+   "dark_Q_up * mu_needed",
    "tau_y / mu_ratio",
-   "hyperD7_dev / r_fibre",
-   "c0_sf * legacy_proton",
-   "theta_needed / m_nu_PSvev_eV"
+   "hyperD7_dev / r_fibre"
   ],
   "verified": [
    {
@@ -1484,6 +1489,11 @@
     "ratio": 0.961198464030834
    },
    {
+    "string": "sqrt dark_Q_nu",
+    "value": -0.7618670400023413,
+    "ratio": 0.9592088504158492
+   },
+   {
     "string": "mu",
     "value": -0.7560848507675748,
     "ratio": 0.9519289356832862
@@ -1504,6 +1514,11 @@
     "ratio": 1.0002113957851033
    },
    {
+    "string": "dark_Q_up * mu_needed",
+    "value": -0.7945690406715289,
+    "ratio": 1.0003814524857502
+   },
+   {
     "string": "tau_y / mu_ratio",
     "value": -0.7946645290736268,
     "ratio": 1.000501674670981
@@ -1512,16 +1527,6 @@
     "string": "hyperD7_dev / r_fibre",
     "value": -0.7947021177606486,
     "ratio": 1.000548999728207
-   },
-   {
-    "string": "c0_sf * legacy_proton",
-    "value": -0.7937223648423024,
-    "ratio": 0.9993154673384932
-   },
-   {
-    "string": "theta_needed / m_nu_PSvev_eV",
-    "value": -0.7949483968530013,
-    "ratio": 1.0008590710039726
    }
   ]
  },
@@ -1531,23 +1536,23 @@
    0.7259462514008242,
    0.9113389546428035
   ],
-  "n_values": 328,
-  "hits": 2308,
-  "control_mean": 1593.8,
-  "enrichment": 1.4481114317982182,
+  "n_values": 337,
+  "hits": 2641,
+  "control_mean": 1682.4,
+  "enrichment": 1.569781264859724,
   "simplest": [
    "w0_thread",
    "z_Neff",
    "sqrt rho_DESY5",
+   "sqrt dark_Q_leptons",
    "AD_tuning_P",
+   "sqrt dark_Q_nu",
    "sqrt h_sound_LCDM",
    "sqrt legacy_wino",
    "mu",
    "mu_U6",
    "sqrt h_CC_LCDM",
-   "sqrt MW_pull",
-   "sqrt z_EP",
-   "sqrt q_barrier"
+   "sqrt MW_pull"
   ],
   "verified": [
    {
@@ -1566,9 +1571,19 @@
     "ratio": 0.9702704151509975
    },
    {
+    "string": "sqrt dark_Q_leptons",
+    "value": -0.8164927981271837,
+    "ratio": 1.031381036385737
+   },
+   {
     "string": "AD_tuning_P",
     "value": -0.7634473225809889,
     "ratio": 0.9643748145673706
+   },
+   {
+    "string": "sqrt dark_Q_nu",
+    "value": -0.7618670400023413,
+    "ratio": 0.9623786261288609
    },
    {
     "string": "sqrt h_sound_LCDM",
@@ -1599,16 +1614,6 @@
     "string": "sqrt MW_pull",
     "value": -0.7506189304159047,
     "ratio": 0.9481701885905885
-   },
-   {
-    "string": "sqrt z_EP",
-    "value": -0.7453559924999298,
-    "ratio": 0.9415221270587997
-   },
-   {
-    "string": "sqrt q_barrier",
-    "value": -0.7433363863118609,
-    "ratio": 0.9389709918520724
    }
   ]
  },
@@ -1618,10 +1623,10 @@
    0.0022564220630977463,
    0.036102753009563955
   ],
-  "n_values": 344,
-  "hits": 10072,
-  "control_mean": 11723.6,
-  "enrichment": 0.8591217714695144,
+  "n_values": 353,
+  "hits": 10496,
+  "control_mean": 12052.2,
+  "enrichment": 0.8708783458621662,
   "simplest": [
    "1/vac_digits_to_cancel",
    "1/vac_lvs_digits",
@@ -1705,10 +1710,10 @@
    3.0075780693220637,
    25.6760645277054
   ],
-  "n_values": 336,
-  "hits": 13466,
-  "control_mean": 14508.2,
-  "enrichment": 0.9281647619966639,
+  "n_values": 345,
+  "hits": 13926,
+  "control_mean": 15287.0,
+  "enrichment": 0.9109701053182443,
   "simplest": [
    "a_s",
    "sqrt alpha_G_inv",
