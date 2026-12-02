@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 19:10",
- "code_sig": "02284f8502a3eead",
+ "generated": "2026-12-01 19:13",
+ "code_sig": "0f23229b39e54613",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -4193,7 +4193,7 @@
      "score": 8
     },
     "kept": false,
-    "seconds": 1.2,
+    "seconds": 1.0,
     "evals": 133
    },
    "ledger": {
@@ -4999,6 +4999,34 @@
       "control": "controls.c_gw",
       "epoch": 1,
       "code_hash": "53bdc554da"
+     },
+     "U79": {
+      "inputs": [
+       "Vol",
+       "W0",
+       "gs_m",
+       "M_s",
+       "M_KK",
+       "H_INF",
+       "Lambda_hid",
+       "m32",
+       "T_rh",
+       "m_taub",
+       "m_vol",
+       "soft_scale_GeV",
+       "m_h",
+       "LamD_ratio",
+       "sum_mnu_eV"
+      ],
+      "outputs": [
+       "vac_digits_to_cancel",
+       "vac_layers",
+       "vac_lvs_digits"
+      ],
+      "lock": null,
+      "control": null,
+      "epoch": 0,
+      "code_hash": "2d67c84e86"
      },
      "U76": {
       "inputs": [
@@ -5961,7 +5989,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "0470b9f13f"
+      "code_hash": "9647dca4b8"
      }
     },
     "unit_edges": [
@@ -6066,6 +6094,16 @@
       "alpha_s"
      ],
      [
+      "U22",
+      "U79",
+      "Lambda_hid"
+     ],
+     [
+      "U22",
+      "U79",
+      "M_s"
+     ],
+     [
       "U3",
       "U4",
       "C"
@@ -6081,6 +6119,11 @@
       "sum_mnu_eV"
      ],
      [
+      "U40",
+      "U79",
+      "sum_mnu_eV"
+     ],
+     [
       "U5",
       "U22",
       "m_vol"
@@ -6089,6 +6132,16 @@
       "U5",
       "U7",
       "m_vol"
+     ],
+     [
+      "U5",
+      "U79",
+      "m_vol"
+     ],
+     [
+      "U54",
+      "U79",
+      "soft_scale_GeV"
      ],
      [
       "U59",
@@ -6116,14 +6169,29 @@
       "T_d_moduli"
      ],
      [
+      "U60",
+      "U79",
+      "m_taub"
+     ],
+     [
       "U9",
       "U22",
       "W0"
      ],
      [
       "U9",
+      "U79",
+      "W0"
+     ],
+     [
+      "U9",
       "U9w",
       "W0"
+     ],
+     [
+      "U9w",
+      "U79",
+      "M_KK"
      ]
     ]
    }
@@ -10386,7 +10454,7 @@
      "score": 60
     },
     "kept": false,
-    "seconds": 1.7,
+    "seconds": 1.4,
     "evals": 183
    },
    "ledger": {
@@ -11186,6 +11254,34 @@
       "control": "controls.c_gw",
       "epoch": 1,
       "code_hash": "53bdc554da"
+     },
+     "U79": {
+      "inputs": [
+       "Vol",
+       "W0",
+       "gs_m",
+       "M_s",
+       "M_KK",
+       "H_INF",
+       "Lambda_hid",
+       "m32",
+       "T_rh",
+       "m_taub",
+       "m_vol",
+       "soft_scale_GeV",
+       "m_h",
+       "LamD_ratio",
+       "sum_mnu_eV"
+      ],
+      "outputs": [
+       "vac_digits_to_cancel",
+       "vac_layers",
+       "vac_lvs_digits"
+      ],
+      "lock": null,
+      "control": null,
+      "epoch": 0,
+      "code_hash": "2d67c84e86"
      },
      "U76": {
       "inputs": [
@@ -12148,7 +12244,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "0470b9f13f"
+      "code_hash": "9647dca4b8"
      }
     },
     "unit_edges": [
@@ -12253,6 +12349,16 @@
       "alpha_s"
      ],
      [
+      "U22",
+      "U79",
+      "Lambda_hid"
+     ],
+     [
+      "U22",
+      "U79",
+      "M_s"
+     ],
+     [
       "U3",
       "U4",
       "C"
@@ -12268,6 +12374,11 @@
       "sum_mnu_eV"
      ],
      [
+      "U40",
+      "U79",
+      "sum_mnu_eV"
+     ],
+     [
       "U5",
       "U22",
       "m_vol"
@@ -12276,6 +12387,16 @@
       "U5",
       "U7",
       "m_vol"
+     ],
+     [
+      "U5",
+      "U79",
+      "m_vol"
+     ],
+     [
+      "U54",
+      "U79",
+      "soft_scale_GeV"
      ],
      [
       "U59",
@@ -12303,14 +12424,29 @@
       "T_d_moduli"
      ],
      [
+      "U60",
+      "U79",
+      "m_taub"
+     ],
+     [
       "U9",
       "U22",
       "W0"
      ],
      [
       "U9",
+      "U79",
+      "W0"
+     ],
+     [
+      "U9",
       "U9w",
       "W0"
+     ],
+     [
+      "U9w",
+      "U79",
+      "M_KK"
      ]
     ]
    }
@@ -16538,7 +16674,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 1.7,
+    "seconds": 1.8,
     "evals": 171
    },
    "ledger": {
@@ -17341,6 +17477,34 @@
       "control": "controls.c_gw",
       "epoch": 1,
       "code_hash": "53bdc554da"
+     },
+     "U79": {
+      "inputs": [
+       "Vol",
+       "W0",
+       "gs_m",
+       "M_s",
+       "M_KK",
+       "H_INF",
+       "Lambda_hid",
+       "m32",
+       "T_rh",
+       "m_taub",
+       "m_vol",
+       "soft_scale_GeV",
+       "m_h",
+       "LamD_ratio",
+       "sum_mnu_eV"
+      ],
+      "outputs": [
+       "vac_digits_to_cancel",
+       "vac_layers",
+       "vac_lvs_digits"
+      ],
+      "lock": null,
+      "control": null,
+      "epoch": 0,
+      "code_hash": "2d67c84e86"
      },
      "U76": {
       "inputs": [
@@ -18303,7 +18467,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "0470b9f13f"
+      "code_hash": "9647dca4b8"
      }
     },
     "unit_edges": [
@@ -18408,6 +18572,16 @@
       "alpha_s"
      ],
      [
+      "U22",
+      "U79",
+      "Lambda_hid"
+     ],
+     [
+      "U22",
+      "U79",
+      "M_s"
+     ],
+     [
       "U3",
       "U4",
       "C"
@@ -18423,6 +18597,11 @@
       "sum_mnu_eV"
      ],
      [
+      "U40",
+      "U79",
+      "sum_mnu_eV"
+     ],
+     [
       "U5",
       "U22",
       "m_vol"
@@ -18431,6 +18610,16 @@
       "U5",
       "U7",
       "m_vol"
+     ],
+     [
+      "U5",
+      "U79",
+      "m_vol"
+     ],
+     [
+      "U54",
+      "U79",
+      "soft_scale_GeV"
      ],
      [
       "U59",
@@ -18458,14 +18647,29 @@
       "T_d_moduli"
      ],
      [
+      "U60",
+      "U79",
+      "m_taub"
+     ],
+     [
       "U9",
       "U22",
       "W0"
      ],
      [
       "U9",
+      "U79",
+      "W0"
+     ],
+     [
+      "U9",
       "U9w",
       "W0"
+     ],
+     [
+      "U9w",
+      "U79",
+      "M_KK"
      ]
     ]
    }
@@ -22584,7 +22788,7 @@
      "score": 152
     },
     "kept": false,
-    "seconds": 1.4,
+    "seconds": 1.2,
     "evals": 173
    },
    "ledger": {
@@ -23392,6 +23596,34 @@
       "control": "controls.c_gw",
       "epoch": 1,
       "code_hash": "53bdc554da"
+     },
+     "U79": {
+      "inputs": [
+       "Vol",
+       "W0",
+       "gs_m",
+       "M_s",
+       "M_KK",
+       "H_INF",
+       "Lambda_hid",
+       "m32",
+       "T_rh",
+       "m_taub",
+       "m_vol",
+       "soft_scale_GeV",
+       "m_h",
+       "LamD_ratio",
+       "sum_mnu_eV"
+      ],
+      "outputs": [
+       "vac_digits_to_cancel",
+       "vac_layers",
+       "vac_lvs_digits"
+      ],
+      "lock": null,
+      "control": null,
+      "epoch": 0,
+      "code_hash": "2d67c84e86"
      },
      "U76": {
       "inputs": [
@@ -24354,7 +24586,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "0470b9f13f"
+      "code_hash": "9647dca4b8"
      }
     },
     "unit_edges": [
@@ -24459,6 +24691,16 @@
       "alpha_s"
      ],
      [
+      "U22",
+      "U79",
+      "Lambda_hid"
+     ],
+     [
+      "U22",
+      "U79",
+      "M_s"
+     ],
+     [
       "U3",
       "U4",
       "C"
@@ -24474,6 +24716,11 @@
       "sum_mnu_eV"
      ],
      [
+      "U40",
+      "U79",
+      "sum_mnu_eV"
+     ],
+     [
       "U5",
       "U22",
       "m_vol"
@@ -24482,6 +24729,16 @@
       "U5",
       "U7",
       "m_vol"
+     ],
+     [
+      "U5",
+      "U79",
+      "m_vol"
+     ],
+     [
+      "U54",
+      "U79",
+      "soft_scale_GeV"
      ],
      [
       "U59",
@@ -24509,14 +24766,29 @@
       "T_d_moduli"
      ],
      [
+      "U60",
+      "U79",
+      "m_taub"
+     ],
+     [
       "U9",
       "U22",
       "W0"
      ],
      [
       "U9",
+      "U79",
+      "W0"
+     ],
+     [
+      "U9",
       "U9w",
       "W0"
+     ],
+     [
+      "U9w",
+      "U79",
+      "M_KK"
      ]
     ]
    }

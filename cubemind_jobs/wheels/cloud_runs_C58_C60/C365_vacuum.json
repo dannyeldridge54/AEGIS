@@ -1,0 +1,107 @@
+{
+ "teeth": [
+  true,
+  {
+   "zero_digits": true,
+   "planted_tie": true
+  }
+ ],
+ "ledger": [
+  {
+   "layer": "string scale",
+   "name": "M_s",
+   "M_GeV": 1988883063320297.2,
+   "log10_rho_over_obs": 105.59
+  },
+  {
+   "layer": "LVS depth (AdS, cancelled by the uplift)",
+   "name": "V_LVS",
+   "M_GeV": 594195820818458.5,
+   "log10_rho_over_obs": 105.69
+  },
+  {
+   "layer": "Kaluza-Klein",
+   "name": "M_KK",
+   "M_GeV": 338025046200560.75,
+   "log10_rho_over_obs": 102.51
+  },
+  {
+   "layer": "gravitino",
+   "name": "m32",
+   "M_GeV": 40720452983770.68,
+   "log10_rho_over_obs": 98.83
+  },
+  {
+   "layer": "hidden condensate",
+   "name": "Lambda_hid",
+   "M_GeV": 5135935859941.742,
+   "log10_rho_over_obs": 95.24
+  },
+  {
+   "layer": "reheating",
+   "name": "T_rh",
+   "M_GeV": 1531276156048.6243,
+   "log10_rho_over_obs": 93.13
+  },
+  {
+   "layer": "blow-up modulus",
+   "name": "m_taub",
+   "M_GeV": 199908607776.52988,
+   "log10_rho_over_obs": 89.6
+  },
+  {
+   "layer": "inflation",
+   "name": "H_INF",
+   "M_GeV": 92011095627.17332,
+   "log10_rho_over_obs": 88.25
+  },
+  {
+   "layer": "volume modulus",
+   "name": "m_vol",
+   "M_GeV": 69568195506.23239,
+   "log10_rho_over_obs": 87.76
+  },
+  {
+   "layer": "soft masses",
+   "name": "soft_scale_GeV",
+   "M_GeV": 16428986883.801044,
+   "log10_rho_over_obs": 85.26
+  },
+  {
+   "layer": "electroweak (Higgs)",
+   "name": "m_h",
+   "M_GeV": 125.13,
+   "log10_rho_over_obs": 52.78
+  },
+  {
+   "layer": "dark confinement (negative space)",
+   "name": "Lambda_D",
+   "M_GeV": 15.248568600570245,
+   "log10_rho_over_obs": 49.13
+  },
+  {
+   "layer": "QCD binding",
+   "name": "Lambda_QCD",
+   "M_GeV": 0.2,
+   "log10_rho_over_obs": 41.6
+  },
+  {
+   "layer": "neutrinos",
+   "name": "sum_mnu",
+   "M_GeV": 6.356920846788996e-11,
+   "log10_rho_over_obs": 3.61
+  }
+ ],
+ "ties": {
+  "real": 1,
+  "hits": [
+   {
+    "expr": "H_INF^1 m_vol^3 / M_P^3",
+    "value_eV": 0.00215
+   }
+  ],
+  "chance_mean": 2.325,
+  "chance_95": 5.0,
+  "beats_chance": false
+ }
+}

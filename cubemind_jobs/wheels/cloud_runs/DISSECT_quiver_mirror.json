@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "seconds": 0.46,
+ "seconds": 0.34,
  "nodes": {
   "field": {
    "id": "field",
@@ -3183,6 +3183,43 @@
    "unit": "U77",
    "value": "IN"
   },
+  "unplaced/(no light)": {
+   "id": "unplaced/(no light)",
+   "label": "(no light) ",
+   "layer": "sector",
+   "parent": "unplaced"
+  },
+  "unplaced/(no light)/U79": {
+   "id": "unplaced/(no light)/U79",
+   "label": "U79 the vacuum-energy ledger (C365; reported, not scored)",
+   "layer": "unit",
+   "parent": "unplaced/(no light)",
+   "unit": "U79"
+  },
+  "unplaced/(no light)/U79/vac_digits_to_cancel": {
+   "id": "unplaced/(no light)/U79/vac_digits_to_cancel",
+   "label": "vac_digits_to_cancel",
+   "layer": "quantity",
+   "parent": "unplaced/(no light)/U79",
+   "unit": "U79",
+   "value": 105.48
+  },
+  "unplaced/(no light)/U79/vac_layers": {
+   "id": "unplaced/(no light)/U79/vac_layers",
+   "label": "vac_layers",
+   "layer": "quantity",
+   "parent": "unplaced/(no light)/U79",
+   "unit": "U79",
+   "value": 14
+  },
+  "unplaced/(no light)/U79/vac_lvs_digits": {
+   "id": "unplaced/(no light)/U79/vac_lvs_digits",
+   "label": "vac_lvs_digits",
+   "layer": "quantity",
+   "parent": "unplaced/(no light)/U79",
+   "unit": "U79",
+   "value": 105.48
+  },
   "R5/S13/U76": {
    "id": "R5/S13/U76",
    "label": "U76 CMB spectra vs Planck (C294)",
@@ -6068,7 +6105,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7fa3e0899440>",
+           "value": "<function <lambda> at 0x7fdf1fd6f4c0>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -14799,7 +14836,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7fa3e3b43ae0>",
+       "value": "<generator object <genexpr> at 0x7fdefc91f760>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -15311,6 +15348,73 @@
     }
    ],
    "note": "test lvk < 5.8e-09 -> True"
+  },
+  "U79:vac_digits_to_cancel": {
+   "label": "top",
+   "src": "max((r['log10_rho_over_obs'] for r in L))",
+   "value": 105.48,
+   "op": "call",
+   "share": null,
+   "children": [
+    {
+     "label": "(r['log10_rho_over_obs'] for r in L)",
+     "src": "(r['log10_rho_over_obs'] for r in L)",
+     "value": "<generator object <genexpr> at 0x7fdef98d8ba0>",
+     "op": "atom",
+     "share": null,
+     "children": [],
+     "note": null
+    }
+   ],
+   "note": "max; top = max((r['log10_rho_over_obs'] for r in L))"
+  },
+  "U79:vac_layers": {
+   "label": "len(L)",
+   "src": "len(L)",
+   "value": 14,
+   "op": "call",
+   "share": null,
+   "children": [
+    {
+     "label": "L",
+     "src": "ledger(dict(Vol=Vol, W0=W0, gs_m=gs_m, M_s=M_s, M_KK=M_KK, H_INF=H_INF, Lambda_hid=Lambda_hid, m32=m32, T_rh=T_rh, m_taub=m_taub, m_vol=m_vol, soft_scale_GeV=soft_scale_GeV, m_h=m_h, LamD_ratio=LamD_ratio, sum_mnu_eV=sum_mnu_eV))",
+     "value": "[{'layer': 'string scale', 'name': 'M_s', 'M_GeV': 1441396746395653.2, 'log10_rh",
+     "op": "call",
+     "share": null,
+     "children": [
+      {
+       "label": "sorted(rows, key=lambda r: -r['M_GeV'])",
+       "src": "sorted(rows, key=lambda r: -r['M_GeV'])",
+       "value": "[]",
+       "op": "call",
+       "share": null,
+       "children": [
+        {
+         "label": "rows",
+         "src": "[]",
+         "value": "[]",
+         "op": "atom",
+         "share": null,
+         "children": [],
+         "note": "rows = []"
+        }
+       ],
+       "note": "sorted"
+      }
+     ],
+     "note": "ledger(...) expanded; L = ledger(dict(Vol=Vol, W0=W0, gs_m=gs_m, M_s=M_s, M_KK=M_KK, H_INF=H_INF, Lambda_hid=Lambda_hid, m32=m32, T_rh=T_rh, m_tau"
+    }
+   ],
+   "note": "len"
+  },
+  "U79:vac_lvs_digits": {
+   "label": "[r for r in L if r['name'] == 'V_LVS'][0]['log10_rho_over_obs']",
+   "src": "[r for r in L if r['name'] == 'V_LVS'][0]['log10_rho_over_obs']",
+   "value": 105.48,
+   "op": "atom",
+   "share": null,
+   "children": [],
+   "note": null
   },
   "U76:cmb_dchi2": {
    "label": "-1.0",
@@ -16754,7 +16858,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7fa3e08b93c0>",
+     "value": "<generator object <genexpr> at 0x7fdef97560c0>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -21206,7 +21310,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fa3e0825b20>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fdefcc2b600>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -24176,7 +24280,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fa3e089b920>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fdefa8614e0>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -25936,6 +26040,9 @@
   "U77:gw_omega_25Hz": "call(call(call(call(x),call(x),x)))",
   "U77:light_gw_pta": "branch(x)",
   "U77:light_gw_lvk": "branch(x)",
+  "U79:vac_digits_to_cancel": "call(x)",
+  "U79:vac_layers": "call(call(call(x)))",
+  "U79:vac_lvs_digits": "x",
   "U76:cmb_dchi2": "neg(c)",
   "U76:cmb_stale": "c",
   "U76:margin_cmb_spectra": "c",
@@ -26211,6 +26318,16 @@
    "alpha_s"
   ],
   [
+   "U22",
+   "U79",
+   "Lambda_hid"
+  ],
+  [
+   "U22",
+   "U79",
+   "M_s"
+  ],
+  [
    "U3",
    "U4",
    "C"
@@ -26226,6 +26343,11 @@
    "sum_mnu_eV"
   ],
   [
+   "U40",
+   "U79",
+   "sum_mnu_eV"
+  ],
+  [
    "U5",
    "U22",
    "m_vol"
@@ -26234,6 +26356,16 @@
    "U5",
    "U7",
    "m_vol"
+  ],
+  [
+   "U5",
+   "U79",
+   "m_vol"
+  ],
+  [
+   "U54",
+   "U79",
+   "soft_scale_GeV"
   ],
   [
    "U59",
@@ -26261,14 +26393,29 @@
    "T_d_moduli"
   ],
   [
+   "U60",
+   "U79",
+   "m_taub"
+  ],
+  [
    "U9",
    "U22",
    "W0"
   ],
   [
    "U9",
+   "U79",
+   "W0"
+  ],
+  [
+   "U9",
    "U9w",
    "W0"
+  ],
+  [
+   "U9w",
+   "U79",
+   "M_KK"
   ]
  ],
  "dial_moves": {
