@@ -1,0 +1,15 @@
+{
+ "done": [
+  "knobmap",
+  "axes",
+  "cube"
+ ],
+ "seconds": {
+  "knobmap": 8.4,
+  "axes": 3.4,
+  "cube": 31.8
+ },
+ "total": 43.7,
+ "memo_hits": 402313,
+ "calls": 421680
+}
