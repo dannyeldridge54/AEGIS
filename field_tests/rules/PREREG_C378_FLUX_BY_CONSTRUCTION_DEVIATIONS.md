@@ -35,3 +35,10 @@
   as controlled. Paths at theta = 0 cross walls exactly at x = 1 (singular), so crossing runs use theta != 0.
   First crossing run: paths cross cleanly (residual 1e-19 past the wall), held t up to 0.29 (was 0.12); stopped by exp overflow deep past the wall (fixed) and, at theta = 0.5, by a line
   approaching x = 1 (a singular point of the mirror).
+- D12 (Danny 22:23-22:50, speed): exact Jacobian of D_a W (tau eliminated) from F_abc = -kappa_abc - sum n_q Li0 q q q (teeth vs central differences: 1.5e-10 quintic, 3.4e-8 mirror
+  inside and past a wall); full-Newton corrector; conifold-aware difference step; resume from saved paths. Paths reach the same stopping points ~5x faster (to 3 decimals) - those
+  points are geometry: e^-K > 0, g_s 0.07-0.12, W0 10.6-12.5 along the paths; two near-zero singular values (branch points), not conifold points.
+- D13 (leap catcher + endgame): at a branch point the tracer leaps (+-tangent, second kernel direction); stuck paths revived (0.015 -> 0.80, 0.246 -> 0.57). Endgame ladder
+  (damped exact Newton at t -> 1) brings paths to the integer flux. FIRST COMPLETED PATHS: every one ends at a runaway far past the walls (cone -1e5 ... -3e9, g_s 1e-7 ... 4e-5,
+  W0 2e2 ... 6e3) - a boundary of moduli space, not a controlled vacuum. Classified 'far phase / runaway', not accepted. Full v2 sweep (4 angles x both directions x 4 layers) launched
+  with this classification; verdict rules unchanged.

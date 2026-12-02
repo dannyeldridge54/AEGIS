@@ -1,0 +1,25 @@
+{
+ "theta": 0.25,
+ "direction": "down",
+ "rows": [
+  {
+   "s": 1.0,
+   "traced": 4,
+   "held_max": 0.7842891340627666,
+   "held_med": 0.7358517463948506,
+   "reached": 4,
+   "controlled": 0,
+   "in_windows": 0,
+   "phases": [
+    "far phase / runaway",
+    "far phase / runaway",
+    "far phase / runaway",
+    "far phase / runaway"
+   ],
+   "sec": 557.7
+  }
+ ],
+ "reached": 4,
+ "controlled": 0,
+ "t": "23:01:18"
+}
