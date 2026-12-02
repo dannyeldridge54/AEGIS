@@ -8,3 +8,6 @@
 - D2 also fixes a consistency issue found on the way: the mirror's intersection numbers, Kahler cone, tip and the line charges are now taken from ONE CY object and basis
   (C375_mirror.npz; every line has positive volume at the tip, min 1). C351 was internally consistent with its own saved object, so its verdict stands.
 - Rules, windows and the trust test are unchanged.
+- D3 (Danny 20:37, "all of them rotating at the same speed, counterclockwise"): the D2 run was stopped after 324 s (122 fluxes, 0 converged). Starting points now turn all
+  moduli together: Re z^a = theta for every a, theta stepped counterclockwise 0, 1/4, 1/2, 3/4 for every flux choice (one full turn; monodromy makes one turn complete).
+  Random real parts are dropped. Rules, windows, instantons and the trust test unchanged.

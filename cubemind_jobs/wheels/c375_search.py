@@ -16,7 +16,10 @@ def batch(seed):
             k = rng.integers(3, 9); M_[i, rng.choice(L, k, replace=False)] = rng.integers(-4, 5, k)
     tp = np.einsum('ij,ij->i', h, f @ m.S.T); keep = np.nonzero((tp >= 1) & (tp <= 88))[0][:B]; f, h, tp = f[keep], h[keep], tp[keep]
     if not len(f): return dict(tried=0, conv=0, rej={}, vac=[])
-    s = rng.uniform(0.3, 2.0, (len(f), 1)); z0 = rng.uniform(-0.5, 0.5, (len(f), n)) + 1j*TIP[None]*s
+    # C375 D3 (Danny 20:37): every flux choice is tried with ALL moduli turning together - one common phase Re z^a = theta for every a - stepped counterclockwise
+    # theta = 0, 1/4, 1/2, 3/4 (one full turn of the axion circle; z -> z + 1 with the matching flux change is the same vacuum, so one turn covers everything)
+    f = np.repeat(f, 4, 0); h = np.repeat(h, 4, 0); tp = np.repeat(tp, 4, 0); theta = np.tile([0.0, 0.25, 0.5, 0.75], len(f)//4)
+    s = np.repeat(rng.uniform(0.3, 2.0, (len(f)//4, 1)), 4, 0); z0 = theta[:, None]*np.ones((1, n)) + 1j*TIP[None]*s
     z, tau, W0, res, em = FM.newton(m, f, h, z0, iters=100)
     conv = (res < 1e-8) & np.isfinite(res); out, rej = [], dict(not_converged=int((~conv).sum()), outside_cone=0, gs=0, metric=0)
     for i in np.nonzero(conv)[0]:
