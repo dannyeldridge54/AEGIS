@@ -1,0 +1,200 @@
+{
+ "levels": [
+  {
+   "level": "R0 the centre (geometry)",
+   "lights": 0
+  },
+  {
+   "level": "R1 at the Big Bang (strings, inflation, unification)",
+   "lights": 29,
+   "IN": 29,
+   "ties_within": 14,
+   "largest_tie": 14,
+   "on_centre": 13,
+   "on_knobs": 2,
+   "on_nothing": 1,
+   "knobs_entering": [
+    "tauY"
+   ],
+   "not_in": []
+  },
+  {
+   "level": "R2 the first fracture (PS breaking, seesaw, asymmetry, reheating)",
+   "lights": 18,
+   "IN": 18,
+   "ties_within": 10,
+   "largest_tie": 6,
+   "on_centre": 4,
+   "on_knobs": 5,
+   "on_nothing": 4,
+   "knobs_entering": [
+    "MN3",
+    "beta",
+    "zD",
+    "zGM"
+   ],
+   "not_in": []
+  },
+  {
+   "level": "R3 the particles (soft masses, Higgs, flavour)",
+   "lights": 28,
+   "IN": 28,
+   "ties_within": 9,
+   "largest_tie": 20,
+   "on_centre": 13,
+   "on_knobs": 11,
+   "on_nothing": 5,
+   "knobs_entering": [
+    "MN2",
+    "MN3",
+    "btau",
+    "ckm13",
+    "ckm23",
+    "ckmd",
+    "kappa",
+    "pmns12",
+    "pmns13",
+    "q_down",
+    "q_up",
+    "zD",
+    "zGM"
+   ],
+   "not_in": []
+  },
+  {
+   "level": "R4 nucleons and nuclei (proton, neutron, BBN)",
+   "lights": 21,
+   "IN": 20,
+   "ties_within": 11,
+   "largest_tie": 8,
+   "on_centre": 7,
+   "on_knobs": 4,
+   "on_nothing": 5,
+   "knobs_entering": [
+    "Li7",
+    "OmegaL",
+    "q_down",
+    "q_up",
+    "zD",
+    "zGM"
+   ],
+   "not_in": [
+    "U43:neutron_lifetime_beam"
+   ]
+  },
+  {
+   "level": "R5 atoms and the dark wall",
+   "lights": 16,
+   "IN": 16,
+   "ties_within": 8,
+   "largest_tie": 8,
+   "on_centre": 1,
+   "on_knobs": 4,
+   "on_nothing": 2,
+   "knobs_entering": [
+    "MN3",
+    "S8",
+    "w0",
+    "wa",
+    "zGM"
+   ],
+   "not_in": []
+  },
+  {
+   "level": "R6 the sky today",
+   "lights": 24,
+   "IN": 23,
+   "ties_within": 11,
+   "largest_tie": 7,
+   "on_centre": 4,
+   "on_knobs": 10,
+   "on_nothing": 4,
+   "knobs_entering": [
+    "B",
+    "MN3",
+    "w0",
+    "wa",
+    "zGM"
+   ],
+   "not_in": [
+    "U63:scalar_axion"
+   ]
+  }
+ ],
+ "threads_4plus": [
+  {
+   "string": "Vol",
+   "levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "string": "m32",
+   "levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "string": "quiver_higgs",
+   "levels": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "string": "knob_zGM",
+   "levels": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "string": "seq_power",
+   "levels": [
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "string": "nu_m3_knob",
+   "levels": [
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "string": "knob_MN3",
+   "levels": [
+    2,
+    3,
+    5,
+    6
+   ]
+  }
+ ],
+ "n_strings": 88,
+ "full_thread": [
+  "Vol",
+  "m32"
+ ]
+}

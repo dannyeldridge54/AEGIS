@@ -3608,3 +3608,10 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 ## C350 — the instanton exponent, rotated through every orientifold (Danny 17:37)
 - Locked PREREG_C350. Board flip: O7 on divisors 3, 6, 12; the host's dP3s 4 and 9 sit off the O7 → O(1) E3, a = 2π (supported by topology); dP3s 6 and 12 are O7 components (χ = 6) → D7/gaugino sites (a = 2π/N). Every one of the 15 flips leaves ≥ 2 dP3 off its O7. Not checked: flux lifting of zero modes, E3–O7 intersections. T31 added.
 - With C349, both inflation assumptions of C344 now have a geometric source; what stays postulated is which dP3 (4 or 9) carries the inflaton.
+
+## C351 — full multi-moduli flux solve (43 toric moduli at LCS): MISS (Danny 17:45)
+- PREREG_C351 + D1–D2. fluxmm.py (batched Newton, BLAS κ contraction, all finite-difference columns in one call; teeth T32 vs fluxvac to 5e-16 and a 3-modulus derivative check to 5e-10). 1631 flux pairs (tadpole ≤ 88): 18 converged, all unphysical, 0 inside the Kähler cone. The LCS tadpole problem (κ ~ 2e7 at the cone tip). W0 stays fitted; W0flux stays a switch. RESULT_C351.
+
+## C352 — the onion ladder: everything from the centre, tied within each level and across all levels, beginning to end (Danny 18:21)
+- **Built:** sieve/onion.py. Levels = the board's temperature rings (R1 Big Bang … R6 today); 88 strings (every dial of the field and every knob) moved through core.glob; ties within a level (components), threads across levels, and per level what each light hangs on. Teeth T33. 9 s. Job.
+- **Read-out:** Vol and m32 are the only strings that run from the first ring to the sky today (all six levels). Per level: R1 29 lights (13 on the centre, 2 on knobs: τ_Y); R2 18 (4 / 5: MN3, β, zD, zGM); R3 28 (13 / 11: the flavour knobs); R4 21 (7 / 4: Li7, Ω_Λ, q_up, q_down); R5 16 (1 / 4: S8, w0, wa); R6 24 (4 / 10). The knobs enter mostly at R3 (particles/flavour) and R6 (today's sky); the Big Bang ring is almost all derived. The NIST beam (R4) and scalar axion (R6) are the only not-IN lights.

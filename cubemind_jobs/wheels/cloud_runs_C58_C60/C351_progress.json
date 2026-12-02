@@ -1,13 +1,13 @@
 {
- "seconds": 162,
+ "seconds": 1275,
  "budget": 1200,
- "tried": 108,
- "conv": 0,
+ "tried": 1631,
+ "conv": 18,
  "rejected": {
-  "not_converged": 108,
+  "not_converged": 1613,
   "outside_cone": 0,
   "gs": 0,
-  "metric": 0
+  "metric": 18
  },
  "accepted": 0,
  "best": []

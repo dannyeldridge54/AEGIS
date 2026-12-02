@@ -47,6 +47,7 @@ JOBS = {   # cmb_slow tests the locked UFE constants, not the record: it keys on
     'axes': dict(key=lambda: _h(_engine_code(), _state_key()), cmd=[sys.executable, '-m', 'sieve.axes'], out='cloud_runs/C346_axes.json', check=lambda o: len(o.get('axes', [])) > 5),
     'cube': dict(key=lambda: _h(_engine_code(), _state_key()), cmd=[sys.executable, '-m', 'sieve.cube'], out='cloud_runs/C347_cube.json', check=lambda o: len(o.get('orientations', {})) > 5),
     'census': dict(key=lambda: _h(_engine_code(), _state_key()), cmd=[sys.executable, '-m', 'sieve.census'], out='cloud_runs/C348_census.json', check=lambda o: len(o) > 10),
+    'onion': dict(key=lambda: _h(_engine_code(), _state_key()), cmd=[sys.executable, '-m', 'sieve.onion'], out='cloud_runs/C352_onion.json', check=lambda o: len(o.get('levels', [])) >= 6),
     'mcmc': dict(key=lambda: _h(_code('c296_mcmc.py'), _state_key()), cmd=[sys.executable, 'c296_mcmc.py', '300'], out='cloud_runs/C296_mcmc.json', check=_check_mcmc),
 }
 
@@ -83,7 +84,7 @@ def _src(fn, starts):
         if on: keep.append(x)
     return hashlib.sha1('\n'.join(keep).encode()).hexdigest()[:12]
 
-PRIORITY = ('cmb', 'axes', 'knobmap', 'cube', 'census', 'explorer', 'mcmc', 'cmb_slow')   # C344 balance: the record's own light first, the long robustness run last
+PRIORITY = ('cmb', 'axes', 'knobmap', 'cube', 'census', 'onion', 'explorer', 'mcmc', 'cmb_slow')   # C344 balance: the record's own light first, the long robustness run last
 def _busy(S): return sum(1 for n in JOBS if S.get(n, {}).get('pid') and _alive(S[n]['pid']))
 def kick(names=None):
     S = _load(); started = {}; S['_validated'] = validate(S)

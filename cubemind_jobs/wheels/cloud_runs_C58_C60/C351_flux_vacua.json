@@ -1,0 +1,31 @@
+{
+ "verdict": "MISS",
+ "tried": 1631,
+ "conv": 18,
+ "rejected": {
+  "not_converged": 1613,
+  "outside_cone": 0,
+  "gs": 0,
+  "metric": 18
+ },
+ "accepted": 0,
+ "band": [],
+ "nearest": [],
+ "windows": {
+  "W0": {
+   "record": 10.000072132427093,
+   "window": [
+    9.838927086223027,
+    11.434313741659341
+   ]
+  },
+  "g_s": {
+   "record": 0.12099997691074658,
+   "window": [
+    0.11977761697513986,
+    0.12099997691074658
+   ]
+  }
+ },
+ "seconds": 1275
+}
