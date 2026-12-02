@@ -3765,3 +3765,7 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
   cycle, none with both a twin off the O7 and room >= 48 + N. Room ~ 2.4 h21 + 3 (best flip, corr 0.72, 82 hosts).
   => On the W0-direct family the four needs (W0 at the point, twin, hypercharge, budget) never meet. The particle-carrying hosts sit at high h21
   (large room) where W0 needs the off-point (combined) vacuum, as on the lead host. Next reach: twin + hypercharge + room hosts, combined vacuum priced.
+- C403 pluck (all rules at once, Danny 16:09): 662 twin hosts in 81 s. Hypercharge by rule (4 - rank of I[a,b,dP3]) on 131; 94 also with room > 48.
+  Top by the smallest g_s that fits room - 48 - cost/g_s: ead26 (route D, 0.079; rule Y = 1 but the O7-specific ring gives 0 - ring wins),
+  w1-4-5-8-18d36 h(11,83) measured room 539, route C at the lead's combined cost 60 (assumed) -> g_s >= 0.122; w1-1-5-8-10d25 h(13,145) room 500 -> 0.133.
+  Press next: authoritative ring gates (Y per O7, twin off the O7, base orbit) and the exact combined cost on w1-4-5-8-18d36.
