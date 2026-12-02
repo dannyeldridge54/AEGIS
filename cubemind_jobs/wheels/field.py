@@ -54,7 +54,7 @@ def source_quiver_dp3(spec):
         for f in glob.glob(f'{CR}/C84_triangle_[01].json') + glob.glob(f'{CR}/C90tri_[01].json'):
             for r in json.load(open(f)):
                 if r.get('hash') == h and r.get('hodge'): hod = r['hodge']
-    sm = json.load(open(f'{CR}/C122_dPn_SM.json'))['dP3']; s18 = [x for x in sm if x['fields'] == 18][0]['best']
+    sm = json.load(open(f'{CR}/C122_dPn_SM.json'))['dP3']; s18 = [x for x in sm if x['fields'] == int(spec.get('fields', 18))][0]['best'] if not spec.get('d7') else [x for x in sm if x['fields'] == int(spec.get('fields', 18)) and x['best']['D7_needed'] == int(spec['d7'])][0]['best']   # C405: dP3 quiver phase (fields, D7 budget) selectable
     triv = DQ.trivial_cycles(host, 3); shrink = {r['key']: r for r in json.load(open(f'{CR}/C121_shrink_dP3.json'))}.get(host, {})
     pairs = [l for l in st['lab'] if st['sig'][st['lab'].index(l)] != st['lab'].index(l)]
     return dict(kind='dP3', visible_local=1.0, quiver_singlets=1.0, higgs_genus=1.0, higgs_parity=1.0, yukawa_points=2.0, ps_vectorlike=1.0,

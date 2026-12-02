@@ -3781,3 +3781,10 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 - C404 levers 1-2-3 together on the lead (room 136): base 50 + Omega 10 per unit Im tau (Z[i]: whole steps, g_s = 1/b); quiver walls from C122 dP3
   phases (18 fields: 2 x 24; 14: 2 x 14 or 2 x 10; 12: 2 x 4). Fits: b = 1 (g_s 1) with any phase; b = 2 (g_s 0.5, N 120) only with the 12-field phase
   (120 + 8 = 128 <= 136). b = 3 (g_s 0.33) never. Gauge fit G04 window 0.29-0.44.
+- C405: board phase selector (field.source_quiver_dp3 spec fields/d7). Spin at g_s = 0.5 (12-field walls): LVS volume collapses with g_s
+  (Vol 4.5e4 at 0.12, 573 at 0.2, 60 at 0.3, 8.9 at 0.5 -> U8 log domain): the coupling lever is closed; g_s stays ~0.12. Candidate removed.
+  Gap restated: on the lead a723 at g_s ~ 0.12 a W0 != 0 vacuum must cost N <= ~128 (12-field walls); symmetric-point constructions cost 60 per unit
+  Im tau (~500). Route: numerical vacuum search in the symmetric sector (20 flux integers; 4 moduli + tau) anywhere off P1.
+- Wall: period constants of the chain-block thimbles (phase factor per character). Otani-Takahashi 2101.11373: 2-chain distinguished cycle period =
+  (1 - e[-omega_2]) x orthant Gamma integral (conjecture-level for the stability function). A first Riemann-bilinear test (period_teeth.py) was set up
+  wrongly (pairs e^-W with e^-W; the control Fermat fails) - the correct test pairs with the dual e^+W periods through the variation form. Next phase.
