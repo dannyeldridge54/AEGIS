@@ -1,0 +1,27 @@
+[
+ {
+  "name": "lead_host_invertible",
+  "G_max": 6000,
+  "det_E": 6000,
+  "J_in_G": true,
+  "G_SL": 300,
+  "G_SL_mod_J": 10,
+  "dim_R_d": 43,
+  "poincare_R_d": 43,
+  "milnor_total": 2484,
+  "milnor_poincare": 2484,
+  "top_degree": 90,
+  "h21": 49,
+  "n_nonpoly": 6,
+  "h_inv": 4,
+  "invariant_monomials": [
+   "y2**3*y4**2*y5**4",
+   "y2**9*y4*y5**2",
+   "y1**2*y2**2*y4*y5**2",
+   "y1**2*y2**8"
+  ],
+  "n_sectors": 10,
+  "mass_rank": 35,
+  "massless_by_sector_min": 8
+ }
+]
