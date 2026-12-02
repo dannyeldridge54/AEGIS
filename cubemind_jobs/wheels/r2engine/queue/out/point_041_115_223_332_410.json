@@ -1,0 +1,32 @@
+{
+ "task_id": "point_041_115_223_332_410",
+ "kind": "point_scan",
+ "ok": 1,
+ "gate": "pass",
+ "data": {
+  "W": "y1**4*y2 + y2**15 + y3**2*y4 + y3*y4**3 + y5**10",
+  "G_max": 3000,
+  "det": 3000,
+  "G_SL": 150,
+  "G_SL_mod_J": 5,
+  "dim_R30": 43,
+  "h_inv": 7,
+  "rank": 39,
+  "massless": 4,
+  "involutions": [
+   {
+    "flip": [
+     "y5"
+    ],
+    "h21_minus_poly": 29,
+    "flux_dirs": 5,
+    "rank": 27,
+    "massless": 2
+   }
+  ],
+  "draws_agree": true,
+  "gate_note": "ok"
+ },
+ "seconds": 0.23011088371276855,
+ "t": 1796229565.0869129
+}
