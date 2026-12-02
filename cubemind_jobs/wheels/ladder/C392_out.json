@@ -1,0 +1,109 @@
+{
+ "T1": {
+  "teeth_quintic_101": true,
+  "P1": {
+   "R30": 43,
+   "even": 36,
+   "odd": 7
+  },
+  "generic": {
+   "R30": 43,
+   "even": 36,
+   "odd": 7
+  },
+  "generic_seed2": {
+   "R30": 43,
+   "even": 36,
+   "odd": 7
+  },
+  "method_PASS": true,
+  "verdict": "poly h21_- = 36 (generic) vs P1 36; c67 recorded 35"
+ },
+ "T2": {
+  "chi_D_y3": 80,
+  "N_O3": [
+   4
+  ],
+  "O5_present": false,
+  "toric_extra": {
+   "chi_fix": [
+    96
+   ],
+   "O7": [
+    [
+     3,
+     80
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     12,
+     6
+    ]
+   ],
+   "phases": 3
+  },
+  "L": {
+   "35": 68,
+   "36": 72,
+   "42": 96
+  },
+  "need_N_O3": {
+   "35": -12,
+   "36": -8,
+   "42": 16
+  },
+  "consistent": [
+   42
+  ]
+ },
+ "T3": {
+  "teeth_rel_dev": 3.177534863582345e-14,
+  "teeth_PASS": true,
+  "kernel_masses2": [
+   0.58,
+   0.58,
+   0.58,
+   0.58
+  ],
+  "W0_sq": 0.58,
+  "P1_G_max": 6000,
+  "P1_G_SL": 300,
+  "omega_direction_allowed": true,
+  "massless_10_get_m32": true,
+  "m32": 40700000000000.0,
+  "H_inf": 1067000000000.0,
+  "heavy_in_inflation": true,
+  "T_decay_GeV": 89957183841.34277,
+  "BBN_PASS": true,
+  "verdict": "CONDITIONAL on an explicit flux with W0 != 0 at P1 (G13/G26)"
+ },
+ "T4": {
+  "bulk_old": 14.04,
+  "bulk_new": 16.77,
+  "room": 136,
+  "room_left": 88,
+  "U26_tadpole_light": "IN",
+  "flip": false
+ },
+ "T5": {
+  "chi_O_D": 8.0,
+  "h20": 7.0,
+  "menace_cost_lower": 3.0625,
+  "room_left": 88,
+  "fits": true
+ },
+ "T6": {
+  "coupled_DE": "C360-C364 MISS (not rerun)",
+  "log10_Nvac": {
+   "h21m=35,L=88": 93.7,
+   "h21m=35,L=136": 107.3,
+   "h21m=42,L=88": 105.5,
+   "h21m=42,L=136": 121.7
+  },
+  "need": 120,
+  "kination": "absent on record (thread_static = 1): C391 palindrome stands"
+ }
+}

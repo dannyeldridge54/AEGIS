@@ -6,6 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); CR = os.path.join(HERE, 'clou
 from fold_wheel import FoldWheel
 exec(open('c67_inputs.py').read().split("if __name__")[0])
 IDX = json.load(open('c90_index.json'))
+H21M_RECORD = {'a723d5aa1c7b:x2': 42}   # C392: exact parity count 36 poly (c67's numeric 35 was off by one) + 6 twisted (C387); Lefschetz chi_fix 96 (sieve.toric) agrees
 class TO(Exception): pass
 def _h(a, b): raise TO()
 signal.signal(signal.SIGALRM, _h)
@@ -14,7 +15,7 @@ def build(h, O7, phase=0, jac=False, h21m=None):
     e = IDX[h]; inp = inputs(e['weights'], e['d'], int(O7[1:]), jac=jac)
     if not inp['nontoric_check']: return None, 'nontoric mismatch'
     pair = {r: (tuple((2*i, 2*i + 1) for i in range(kk//2)) if inp['pairing'][r] == 'swap' else ()) for r, kk in inp['clusters'].items()}
-    hm = inp.get('h21_minus') if h21m is None else h21m
+    hm = (H21M_RECORD.get(f'{h}:{O7}') or inp.get('h21_minus')) if h21m is None else h21m
     W = FoldWheel(inp['coords'], o7_ray=inp['o7_ray'], clusters=inp['clusters'], pair=pair, h11_minus=inp['h11_minus'], h21_minus=hm, phase=phase)
     g = W.guardrails()
     if g['light_guardrails'] != 0.0: return None, 'guardrails'

@@ -3716,3 +3716,8 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 
 ## C377 — the throat turned inward and mirror-turned, with catchers (Danny 20:42)
 - conifold.throat_turns: around the throat's circle (12 phases) and under the mirror turn (z_cf → conj, (M, K) → (−M, −K)) for the two best throats (11, 2) and (18, 3): catchers caught nothing — depth, uplift (0.96 and 1.02 of the LVS depth) and tadpole identical at every phase. Reading: the phase of the pinched cycle is a flat direction at this order (a throat axion); its mass comes only from next-order terms (not built).
+
+## C392 — closing pass on the half-turn (Danny 11:50 "do it all together"): h21_- = 42 settled, P1 fixed at tree level if W0 != 0, Lambda scanning borderline
+- PREREG_C392 (+ D1). Third count: exact parity split of R_30 gives 36 polynomial h21_- at P1 and at generic invariant points (c67's 35 was off by one); toric Lefschetz chi_fix = 96 (O7 80 + 6 + 6, N_O3 = 4) = L(42): **h21_- = 42**, three methods agree. Board fixed (build_rings H21M_RECORD): bulk_min 16.77, U26 IN.
+- Vacuum: with W0 != 0 (allowed at P1: Omega trivial on G_SL), the no-scale spectrum (m_3/2 +- m_lambda)^2 gives the 10 quadratically massless moduli m = m_3/2 = 4.07e13 GeV (teeth 3e-14). No moduli problem (m > H_inf, T_d ~ 9e10 GeV). CONDITIONAL on the explicit P1 flux (G13/G26).
+- D7: h^{2,0}(O7) = 7, menace cost >= 3.1 of room_left 88 (estimate). Return half: coupled DE stays MISS (C360-C364); Lambda by flux scanning reaches 1e121.7 only with the full room (1e105.5 at 88) - borderline estimate. Kination absent; palindrome stands. RESULT_C392.

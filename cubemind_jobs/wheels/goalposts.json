@@ -27,7 +27,7 @@
     "U31:higgs_count"
    ],
    "kind": "tool",
-   "next": "theta parity on B∩C needs line-bundle cohomology (install a cohomology tool)"
+   "next": "theta parity on B\u2229C needs line-bundle cohomology (install a cohomology tool)"
   },
   {
    "id": "G04",
@@ -151,7 +151,7 @@
     "U36:W0_explicit"
    ],
    "kind": "theory",
-   "next": "solve G3 = F3 - tau H3 for W0 ~ 0.03 inside the D3 room"
+   "next": "solve G3 = F3 - tau H3 for W0 ~ 0.03 inside the D3 room | C392: at P1 a W0 != 0 flux direction is allowed by the symmetry (Omega trivial on G_SL); with W0 != 0 the 10 quadratically massless moduli (4 poly + 6 twisted) get m = m_3/2 (no-scale spectrum, 2007.10381 eq 2.28) - P1 is fully stabilised at tree level once this flux is solved explicitly inside the room."
   },
   {
    "id": "G14",
@@ -535,7 +535,7 @@
    "name": "the size of dark energy itself",
    "lights": [],
    "kind": "theory",
-   "next": "Omega_Lambda is open: the uplift / vacuum energy on the host (the cosmological constant problem); the song says it is near-constant",
+   "next": "Omega_Lambda is open: the uplift / vacuum energy on the host (the cosmological constant problem); the song says it is near-constant | C392: Lambda by flux scanning (Ashok-Douglas, geometric factor 1, h21_- 42): log10 N_vac = 121.7 with the full room 136, 105.5 with room_left 88 - the landscape can tune Lambda only if most of the room goes to bulk flux (ESTIMATE). Coupled DE stays MISS (C360-C364); the return half is a cosmological constant.",
    "lights_lead": [
     "U44:dark_energy_Omega_Lambda"
    ],
@@ -619,7 +619,7 @@
    "name": "moduli stabilisation of the blow-up and dilaton with both walls",
    "lights": [],
    "kind": "theory",
-   "next": "the dP3 and dP1 blow-up modes and the dilaton need masses; check no light modulus spoils BBN or fifth-force bounds",
+   "next": "the dP3 and dP1 blow-up modes and the dilaton need masses; check no light modulus spoils BBN or fifth-force bounds | C392: complex-structure + dilaton sector at P1: all masses >= min(m_3/2 - m_lambda) generic; m_3/2 4.07e13 > H_inf, T_decay ~ 9e10 GeV: no moduli problem from this sector.",
    "lights_lead": [
     "U52:moduli_BBN",
     "U60:moduli_last",
