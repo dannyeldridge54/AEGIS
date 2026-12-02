@@ -267,7 +267,7 @@ def arc(m, A, f, h, zs, ds0=1e-3, loops=600, corr=6, keep=1e-7, dsmin=1e-9, dsma
     if done.any(): z[done] = FM.newton(m, f[done], h[done], z[done], iters=30, eps=1e-8*max(1.0, np.abs(zs).max()), tol=0)[0]
     return z, tmax, done, reason, folds
 
-def hodge_candidates(m, zs, tau, mus=(1e2, 1e3, 1e4), K=24, light_mix=True):
+def hodge_candidates(m, zs, tau, mus=(1e2, 1e3, 1e4), K=24, light_mix=True, Nmax=88):
     """D3: LLL in the metric Gm + mu (Gm - 2T); keeps N in 1..88, ranked by the IASD gap relative to Q. Light (N = 0, tiny Q) vectors are mixed into the best few
     to push the gap down further (a cheap closest-vector step)."""
     L = 2*m.n + 2; Tm = 0.5*np.block([[np.zeros((L, L)), m.S.T], [m.S, np.zeros((L, L))]]); Gm = hodge_gram(m, zs, tau); R = Gm - 2*Tm; pool = []
@@ -278,13 +278,13 @@ def hodge_candidates(m, zs, tau, mus=(1e2, 1e3, 1e4), K=24, light_mix=True):
     X = np.unique(np.vstack(pool), axis=0)
     def score(X): N = np.einsum('ij,ij->i', X[:, L:], m._S(X[:, :L])); Q = np.einsum('ij,jk,ik->i', X, Gm, X); return N, Q, Q - 2*N
     N, Q, gap = score(X); light = X[(np.abs(N) < 0.5) & (Q < 1e-2) & (np.abs(X).sum(1) > 0)]
-    k = (N >= 1) & (N <= 88); best = X[k][np.argsort((gap/Q)[k])][:K]
+    k = (N >= 1) & (N <= Nmax); best = X[k][np.argsort((gap/Q)[k])][:K]
     if light_mix and len(light) and len(best):
         mix = [b + s*l for b in best for l in light for s in (1, -1)]; Xm = np.vstack([best] + [np.array(mix)]); N2, Q2, g2 = score(Xm)
         for _ in range(3):   # greedy: keep each candidate's best light-shifted version, repeat
-            Xm = np.unique(Xm[(N2 >= 1) & (N2 <= 88)], axis=0); N2, Q2, g2 = score(Xm); top = Xm[np.argsort(g2/Q2)][:K]
+            Xm = np.unique(Xm[(N2 >= 1) & (N2 <= Nmax)], axis=0); N2, Q2, g2 = score(Xm); top = Xm[np.argsort(g2/Q2)][:K]
             Xm = np.vstack([top] + [np.array([b + s*l for b in top for l in light for s in (1, -1)])]); N2, Q2, g2 = score(Xm)
-        Xm = np.unique(Xm[(N2 >= 1) & (N2 <= 88)], axis=0); N2, Q2, g2 = score(Xm); best = Xm[np.argsort(g2/Q2)][:K]
+        Xm = np.unique(Xm[(N2 >= 1) & (N2 <= Nmax)], axis=0); N2, Q2, g2 = score(Xm); best = Xm[np.argsort(g2/Q2)][:K]
     N, Q, gap = score(best); return best[:, :L], best[:, L:], N, gap/Q
 
 # ---- C378 D5 (Danny 21:16 "add more stuff to narrow it down"): a sieve before the expensive trace. Every check is exact at (z*, tau*) or a one-step prediction; the survivors
@@ -405,7 +405,7 @@ if __name__ == '__main__' and 'full' in sys.argv: run_full()
 #   x.Gr.x + lam |x.w - W0 e^{i phi}|^2,  w = (S Pi, -tau S Pi) e^{K/2}
 # The phase phi of W is NOT derived, so it is turned both ways (0, +90, 180, -90 degrees), as the axion phases theta are (THETAS runs both senses).
 PHIS = (0.0, 0.5*np.pi, np.pi, -0.5*np.pi); W0_DER = 10.0
-def anchored_candidates(m, zs, tau, mu=1e3, lams=(1.0, 1e2, 1e4), K=30):
+def anchored_candidates(m, zs, tau, mu=1e3, lams=(1.0, 1e2, 1e4), K=30, Nmax=88):
     L = 2*m.n + 2; Tm = 0.5*np.block([[np.zeros((L, L)), m.S.T], [m.S, np.zeros((L, L))]]); Gm = hodge_gram(m, zs, tau); Gr = Gm + mu*(Gm - 2*Tm)
     Pi = m.parts(zs[None])[0]; SP = m._S(Pi)[0]; em = (1j*np.vdot(Pi[0], SP)).real; wv = np.concatenate([SP, -tau*SP])/np.sqrt(em); a, b = wv.real, wv.imag
     out = []
@@ -418,7 +418,7 @@ def anchored_candidates(m, zs, tau, mu=1e3, lams=(1.0, 1e2, 1e4), K=30):
         hom = Ua[:, :2*L][np.abs(Ua[:, -1]) == 0][:24]; sol = [-row[-1]*row[:2*L] for row in Ua if abs(row[-1]) == 1]
         out += sol + [x + sg*v for x in sol for v in hom for sg in (1, -1)]   # each anchored solution moved by the short homogeneous vectors (stays near W0, more choices)
     X = np.unique(np.array(out), axis=0); N = np.einsum('ij,ij->i', X[:, L:], m._S(X[:, :L])); Q = np.einsum('ij,jk,ik->i', X, Gm, X)
-    W0x = np.abs(X @ wv); k = (N >= 1) & (N <= 88)
+    W0x = np.abs(X @ wv); k = (N >= 1) & (N <= Nmax)
     sc2 = np.log10(np.maximum((Q - 2*N)/np.maximum(Q, 1e-30), 1e-12)) + np.abs(np.log(np.maximum(W0x, 1e-9)/W0_DER)); o = np.nonzero(k)[0][np.argsort(sc2[k])][:K]
     return X[o, :L], X[o, L:], N[o], ((Q - 2*N)/Q)[o], W0x[o]
 
