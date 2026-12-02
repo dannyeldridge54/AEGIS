@@ -69,3 +69,19 @@ if __name__ == '__main__':
     passed = bool(tt[0] and cpl[1] and cpl[0] <= 0.01 and abs(cpl[1]['beta']) <= 0.066 and cpl[0] < unc[0])
     out = dict(teeth=tt, uncoupled=unc[1], coupled=cpl[1], verdict='PASS' if passed else 'MISS', seconds=round(time.time() - t, 1))
     json.dump(out, open('cloud_runs/C360_coupled.json', 'w'), indent=1, default=float); print('VERDICT', out['verdict'], out['seconds'], 's')
+
+# ---- C361: the coupled field's expansion history projected onto (w0, wa), as the surveys read it (matter treated as uncoupled)
+def H_cpl(z, w0, wa):
+    a = 1/(1 + z); ODE = 1 - Om - Or
+    return np.sqrt(Or*a**-4 + Om*a**-3 + ODE*a**(-3*(1 + w0 + wa))*np.exp(-3*wa*(1 - a)))
+
+import functools
+@functools.lru_cache(maxsize=512)
+def project(lam, beta):
+    V0, rci, ok = shoot(lam, beta)
+    if not ok: return None
+    s = integrate(lam, beta, V0, rci); Hm = _H(lam, V0, s.y, s.t); z = np.expm1(-s.t)
+    f = lambda x: float(np.sum((H_cpl(z, x[0], x[1])/Hm - 1)**2))
+    r = minimize(f, [-0.9, -0.3], method='Nelder-Mead', options=dict(xatol=1e-6, fatol=1e-14, maxfev=600))
+    full = integrate(lam, beta, V0, rci, dense=True); p, dp, rc = s.y; V = V0*np.exp(-lam*p); H2 = Hm**2; w = (H2*dp*dp/2 - V)/(H2*dp*dp/2 + V)
+    return dict(w0e=float(r.x[0]), wae=float(r.x[1]), proj_rms=math.sqrt(r.fun/len(z)), dphi=abs(float(full.y[0, -1])), w_field_min=float(w.min()), dm_mass_ratio=math.exp(-beta*float(full.y[0, -1])))

@@ -3657,3 +3657,6 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 ## C360 — explicit coupled quintessence for the scalar axion: MISS under the lock (Danny 18:53: close it)
 - PREREG_C360. coupled.py integrates a canonical field coupled to dark matter from z = 1100 (teeth: ΛCDM limit, energy conservation). Against the board's CPL expansion history on z ≤ 2.33: uncoupled best 1.55%, coupled within |β| ≤ 0.066 best 1.26%; no |β| ≤ 0.19 reaches the locked 1%. U63 stays EDGE.
 - The lock's target (the CPL curve to 1%) is stricter than the data; the fair test is the board's DESI/SNe/CMB lights on the coupled H(z), which needs the dark-energy units to take an H(z) instead of (w0, wa) — the next build if pursued.
+
+## C361 — the coupled field judged by the board's lights: MISS (Danny 18:56: keep going)
+- PREREG_C361. Every coupled exponential field with |β| ≤ 0.066 projected onto (w0, wa) and put on the board: best (λ 1.2, β −0.066) → (−0.78, −0.48), breaking U50 sound, U58 drift, U59 coupled. The family's projection never reaches the record's (−0.79, −0.79). U63 stays EDGE. Open: other potentials, a growing coupling.
