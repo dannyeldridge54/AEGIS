@@ -1,7 +1,7 @@
 {
- "numbers": 125,
- "leaves_skipped": 224,
- "free": 89,
+ "numbers": 130,
+ "leaves_skipped": 222,
+ "free": 94,
  "pinned": 36,
  "tightest": [
   {
@@ -402,6 +402,20 @@
    "held_down_by": [],
    "held_up_by": []
   },
+  "Lambda_hid": {
+   "value": 5135935859941.742,
+   "down": null,
+   "up": null,
+   "held_down_by": [],
+   "held_up_by": []
+  },
+  "M_KK": {
+   "value": 338025046200560.75,
+   "down": null,
+   "up": null,
+   "held_down_by": [],
+   "held_up_by": []
+  },
   "M_P": {
    "value": 2.435e+18,
    "down": null,
@@ -425,6 +439,13 @@
   },
   "M_dil": {
    "value": 904222154.9372224,
+   "down": null,
+   "up": null,
+   "held_down_by": [],
+   "held_up_by": []
+  },
+  "M_s": {
+   "value": 1988883063320297.2,
    "down": null,
    "up": null,
    "held_down_by": [],
@@ -927,6 +948,13 @@
     "U13:stability"
    ]
   },
+  "m_taub": {
+   "value": 199908607776.52988,
+   "down": null,
+   "up": null,
+   "held_down_by": [],
+   "held_up_by": []
+  },
   "m_vol": {
    "value": 69568195506.23239,
    "down": null,
@@ -1165,6 +1193,13 @@
    "held_up_by": [
     "U38:soft_scale"
    ]
+  },
+  "soft_scale_GeV": {
+   "value": 16428986883.801044,
+   "down": null,
+   "up": null,
+   "held_down_by": [],
+   "held_up_by": []
   },
   "strings_scale": {
    "value": 2,

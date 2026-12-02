@@ -53,3 +53,14 @@ if __name__ == '__main__':
     for r in L: print('%-42s M = %9.3g GeV   vacuum energy 10^%-7s x observed' % (r['layer'], r['M_GeV'], r['log10_rho_over_obs']))
     print('tie search: %d hits vs chance mean %.1f (95%%: %.0f) -> beats chance: %s' % (T['real'], T['chance_mean'], T['chance_95'], T['beats_chance'])); print(T['hits'][:8])
     json.dump(dict(teeth=tt, ledger=L, ties=T), open('cloud_runs/C365_vacuum.json', 'w'), indent=1, default=float); print('teeth', tt)
+
+
+# ---- C366 (Danny 19:16): tie the field at the centre outward to the proton, the neutron and the dark proton
+def u80(Vol, m32, coupled_beta, coupled_dphi, dphi_MP, zeta_max_EP, zeta_max_clock, dnp_MeV, dnpD_MeV, dD_p):
+    """reported (not scored): how strongly the rolling field may bind each kind of nucleon.
+    dark proton: the coupling the dark side carries (C360-C363). visible proton/neutron: the largest coupling the equivalence-principle test (MICROSCOPE) and the
+    atomic clocks allow for the same field excursion. Mirror ratio = dark/visible. n-p and dark n-p mass splittings: their drift over the field's roll."""
+    dphi = coupled_dphi if coupled_dphi > 0 else dphi_MP; bD = abs(coupled_beta); bV = min(zeta_max_EP, zeta_max_clock)
+    return dict(bind_dark=bD, bind_visible_max=bV, bind_mirror_ratio=(bD/bV if bV > 0 else float('inf')), bind_dark_mass_shift=math.expm1(bD*dphi) if bD else 0.0,
+                bind_visible_mass_shift_max=bV*dphi, bind_np_shift_MeV_max=dnp_MeV*bV*dphi, bind_dark_np_shift_MeV=dnpD_MeV*(math.expm1(bD*dphi) if bD else 0.0),
+                bind_centre_m32_over_Mp=m32/2.435e18, bind_centre_volume=Vol)

@@ -289,7 +289,7 @@ def strings(master, src, branch):
     d.setdefault('nu_m2_knob', 0.0); d.setdefault('alphaEM_inv_MZ', 0.0); d.setdefault('LamD_ratio', 1.0)
     if master.get('knob_w0'): d['w0_thread'] = master['knob_w0']   # C162: dark energy not from the thread
     if master.get('knob_wa') is not None and master.get('knob_w0'): d['wa_thread'] = master['knob_wa']
-    d['coupled_dphi'] = 0.0
+    d['coupled_dphi'] = 0.0; d['coupled_beta'] = float(master.get('dd_beta', 0.0)) if (master.get('coupled_de') or master.get('dark_drift')) else 0.0
     if master.get('coupled_de'):   # C364: the dark energy IS the coupled field (C360-C363): its (w0, wa) as the surveys read them, its own excursion for the scalar axion
         import coupled2 as _Q2
         _p = _Q2.project(_Q2.SHAPE_CODE[int(master.get('dd_shape', 0))], float(master.get('dd_slope', 1.2)), float(master.get('dd_beta', -0.066)), bool(master.get('dd_growing', 0)))
