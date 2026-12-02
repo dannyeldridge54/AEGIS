@@ -289,6 +289,11 @@ def strings(master, src, branch):
     d.setdefault('nu_m2_knob', 0.0); d.setdefault('alphaEM_inv_MZ', 0.0); d.setdefault('LamD_ratio', 1.0)
     if master.get('knob_w0'): d['w0_thread'] = master['knob_w0']   # C162: dark energy not from the thread
     if master.get('knob_wa') is not None and master.get('knob_w0'): d['wa_thread'] = master['knob_wa']
+    d['coupled_dphi'] = 0.0
+    if master.get('coupled_de'):   # C364: the dark energy IS the coupled field (C360-C363): its (w0, wa) as the surveys read them, its own excursion for the scalar axion
+        import coupled2 as _Q2
+        _p = _Q2.project(_Q2.SHAPE_CODE[int(master.get('dd_shape', 0))], float(master.get('dd_slope', 1.2)), float(master.get('dd_beta', -0.066)), bool(master.get('dd_growing', 0)))
+        if _p: d['w0_thread'], d['wa_thread'], d['coupled_dphi'] = _p['w0e'], _p['wae'], max(_p['dphi'], 1e-12)
     for k_ in KNOB_ARGS:   # C162: every knob reaches its unit (0 = off); C328: a value a rail derived above is kept
         if not ((k_ == 'knob_mgD' and master.get('dark_photon_plasma') and d.get('knob_mgD')) or (k_ == 'knob_hid' and master.get('hid_balance') and d.get('knob_hid')) or (k_ in ('knob_pmns23', 'knob_nuCP') and master.get('mu_tau_mirror') and d.get(k_))): d[k_] = master.get(k_) or 0.0
     for s_ in ('up', 'down', 'lepton'):

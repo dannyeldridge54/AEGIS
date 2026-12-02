@@ -3667,3 +3667,8 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 
 ## C362 — other shapes and a growing coupling: MISS
 - 778 versions (exp, hilltop, pNGB, inverse power × constant/growing coupling). Best anywhere breaks 3 lights (sound, drift, coupled); no version reaches wa ≈ −0.79 at w0 ≈ −0.8. U63 stays EDGE. RESULT_C362.
+
+## C364 — the scalar axion tied to the coupled field, the drifting dark side and time (Danny 19:09)
+- Rail coupled_de (off by default; uses the dd_* settings of C363): the dark energy IS the coupled field — its (w0, wa) as surveys read them replace the w0/wa knobs, and U63 is read on the field itself (canonical, never phantom; its own excursion Δφ). With dark_drift out-in, the dark proton drifts with the same field through every dark unit. Teeth T38 (off = record; on = U63 IN).
+- On the board (exp λ 1.2, β −0.066; inverse power n 0.78; growing β −0.2): U63 goes IN in all three (photon coupling needed 21–51, inside 0.1–100; Δφ 0.16–0.40 M_P), every dark light stays IN, but U50 sound, U58 drift and U59 coupled break: one EDGE closed for three new breaks. Net worse — rail stays off. The record keeps the w0/wa knobs and U63 at EDGE.
+- Not tied yet: the field's own mass scale to the centre (a field rolling today needs a mass near H0 ≈ 1e-42 GeV; the centre's lightest scales are ~1e11 GeV and up) — the standard dark-energy fine-tuning, unsolved here.

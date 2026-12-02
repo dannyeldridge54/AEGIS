@@ -1,7 +1,7 @@
 {
  "version": "2",
- "generated": "2026-12-01 19:05",
- "code_sig": "c7be64357d4ccaf4",
+ "generated": "2026-12-01 19:10",
+ "code_sig": "02284f8502a3eead",
  "candidates": {
   "quiver_onehost_lbu": {
    "inputs": {
@@ -21,6 +21,7 @@
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
      "loop_selfconsistent": 0.0,
+     "coupled_de": null,
      "mu_tau_mirror": 0.0,
      "hid_balance": 0.0,
      "dark_photon_plasma": 0.0,
@@ -3734,6 +3735,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "coupled_de": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "dark energy as the coupled field (C360-C364), dark proton drifting with it via dark_drift",
+     "src": "C364",
+     "kind": "master",
+     "active": null
+    },
     "mu_tau_mirror": {
      "options": [
       0.0,
@@ -4182,7 +4193,7 @@
      "score": 8
     },
     "kept": false,
-    "seconds": 1.1,
+    "seconds": 1.2,
     "evals": 133
    },
    "ledger": {
@@ -5096,7 +5107,8 @@
      "U63": {
       "inputs": [
        "w0_thread",
-       "wa_thread"
+       "wa_thread",
+       "coupled_dphi"
       ],
       "outputs": [
        "dphi_MP",
@@ -5114,7 +5126,7 @@
       "lock": "C194",
       "control": "scalar_lens.control (C194)",
       "epoch": 6,
-      "code_hash": "fde9bb7988"
+      "code_hash": "2c80bedae5"
      },
      "U51": {
       "inputs": [
@@ -5949,7 +5961,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "44862e59c8"
+      "code_hash": "0470b9f13f"
      }
     },
     "unit_edges": [
@@ -6134,6 +6146,7 @@
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
      "loop_selfconsistent": 0.0,
+     "coupled_de": null,
      "mu_tau_mirror": 0.0,
      "hid_balance": 0.0,
      "dark_photon_plasma": 0.0,
@@ -9819,6 +9832,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "coupled_de": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "dark energy as the coupled field (C360-C364), dark proton drifting with it via dark_drift",
+     "src": "C364",
+     "kind": "master",
+     "active": null
+    },
     "mu_tau_mirror": {
      "options": [
       0.0,
@@ -10363,7 +10386,7 @@
      "score": 60
     },
     "kept": false,
-    "seconds": 1.4,
+    "seconds": 1.7,
     "evals": 183
    },
    "ledger": {
@@ -11271,7 +11294,8 @@
      "U63": {
       "inputs": [
        "w0_thread",
-       "wa_thread"
+       "wa_thread",
+       "coupled_dphi"
       ],
       "outputs": [
        "dphi_MP",
@@ -11289,7 +11313,7 @@
       "lock": "C194",
       "control": "scalar_lens.control (C194)",
       "epoch": 6,
-      "code_hash": "fde9bb7988"
+      "code_hash": "2c80bedae5"
      },
      "U51": {
       "inputs": [
@@ -12124,7 +12148,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "44862e59c8"
+      "code_hash": "0470b9f13f"
      }
     },
     "unit_edges": [
@@ -12309,6 +12333,7 @@
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
      "loop_selfconsistent": 0.0,
+     "coupled_de": null,
      "mu_tau_mirror": 0.0,
      "hid_balance": 0.0,
      "dark_photon_plasma": 0.0,
@@ -16057,6 +16082,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "coupled_de": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "dark energy as the coupled field (C360-C364), dark proton drifting with it via dark_drift",
+     "src": "C364",
+     "kind": "master",
+     "active": null
+    },
     "mu_tau_mirror": {
      "options": [
       0.0,
@@ -16503,7 +16538,7 @@
      "score": 72
     },
     "kept": false,
-    "seconds": 1.4,
+    "seconds": 1.7,
     "evals": 171
    },
    "ledger": {
@@ -17414,7 +17449,8 @@
      "U63": {
       "inputs": [
        "w0_thread",
-       "wa_thread"
+       "wa_thread",
+       "coupled_dphi"
       ],
       "outputs": [
        "dphi_MP",
@@ -17432,7 +17468,7 @@
       "lock": "C194",
       "control": "scalar_lens.control (C194)",
       "epoch": 6,
-      "code_hash": "fde9bb7988"
+      "code_hash": "2c80bedae5"
      },
      "U51": {
       "inputs": [
@@ -18267,7 +18303,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "44862e59c8"
+      "code_hash": "0470b9f13f"
      }
     },
     "unit_edges": [
@@ -18452,6 +18488,7 @@
      "nH_quiver": 0.0,
      "sfermion_channel": 0.0,
      "loop_selfconsistent": 0.0,
+     "coupled_de": null,
      "mu_tau_mirror": 0.0,
      "hid_balance": 0.0,
      "dark_photon_plasma": 0.0,
@@ -21987,6 +22024,16 @@
      "kind": "master",
      "active": 0.0
     },
+    "coupled_de": {
+     "options": [
+      0.0,
+      1.0
+     ],
+     "what": "dark energy as the coupled field (C360-C364), dark proton drifting with it via dark_drift",
+     "src": "C364",
+     "kind": "master",
+     "active": null
+    },
     "mu_tau_mirror": {
      "options": [
       0.0,
@@ -22537,7 +22584,7 @@
      "score": 152
     },
     "kept": false,
-    "seconds": 1.1,
+    "seconds": 1.4,
     "evals": 173
    },
    "ledger": {
@@ -23453,7 +23500,8 @@
      "U63": {
       "inputs": [
        "w0_thread",
-       "wa_thread"
+       "wa_thread",
+       "coupled_dphi"
       ],
       "outputs": [
        "dphi_MP",
@@ -23471,7 +23519,7 @@
       "lock": "C194",
       "control": "scalar_lens.control (C194)",
       "epoch": 6,
-      "code_hash": "fde9bb7988"
+      "code_hash": "2c80bedae5"
      },
      "U51": {
       "inputs": [
@@ -24306,7 +24354,7 @@
       "lock": null,
       "control": null,
       "epoch": 4,
-      "code_hash": "44862e59c8"
+      "code_hash": "0470b9f13f"
      }
     },
     "unit_edges": [

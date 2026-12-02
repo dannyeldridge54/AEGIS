@@ -16,6 +16,7 @@ MASTER = {
     'nH_quiver': dict(options=[0.0, 1.0], what='Higgs pairs in the modulus decay from the quiver', src='C318'),
     'sfermion_channel': dict(options=[0.0, 1.0], what='modulus decay into squarks and sleptons', src='C318'),
     'loop_selfconsistent': dict(options=[0.0, 1.0], what='loop blow-up inflation on the host V0 (r = 2 V0/3pi^2 A_s), not the paper benchmark', src='C344'),
+    'coupled_de': dict(options=[0.0, 1.0], what='dark energy as the coupled field (C360-C364), dark proton drifting with it via dark_drift', src='C364'),
     'mu_tau_mirror': dict(options=[0.0, 1.0], what='mu-tau reflection symmetry for the neutrino twist', src='C335'),
     'hid_balance': dict(options=[0.0, 1.0], what='hidden condensate at sqrt(m_soft M_s)', src='C331'),
     'dark_photon_plasma': dict(options=[0.0, 1.0], what='dark photon mass = dark plasma frequency at dark recombination', src='C328'),

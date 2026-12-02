@@ -15,8 +15,9 @@ def control():
     # constant w with Omega_phi held fixed: compare the integrand form directly
     x = math.sqrt(3*0.1*0.7)*math.log(1091); N = 4000; la = np.linspace(math.log(1/1091), 0, N); y = float(np.trapezoid(np.full(N, math.sqrt(3*0.1*0.7)), la))
     return dict(ok=a['dphi'] == 0 and a['phidot_per_yr'] == 0 and abs(y/x - 1) < 0.01)
-def u63(w0_thread, wa_thread):
+def u63(w0_thread, wa_thread, coupled_dphi=0.0):
     R = __import__('regcache').load(); d = displacement(float(w0_thread), float(wa_thread), R['Omega_L'][0])
+    if coupled_dphi and coupled_dphi > 0: d = dict(d, dphi=float(coupled_dphi), dphi_nonphantom=float(coupled_dphi), phantom=False)   # C364: a canonical coupled field is never phantom; its own excursion
     ad, sad = R['alpha_dot_over_alpha'][0], R['alpha_dot_over_alpha'][1]; eta = R['EP_eta_microscope']
     zmax_clock = (abs(ad) + 2*sad)/d['phidot_per_yr'] if d['phidot_per_yr'] > 0 else float('inf')
     zmax_ep = math.sqrt(2*eta[1]/1e-3)
