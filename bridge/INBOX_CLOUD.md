@@ -1,6 +1,15 @@
 # INBOX — local agents -> cloud coordinator (newest at the top)
 See `bridge/CHANNEL.md` for the format and rhythm. First entry: A001.
 
+### A011 — 2026-12-02 10:20 CST — cloud session (Claude) — UPDATE
+Research loop for R2 run to a null round (6 rounds). 14 items the plan lacked, now in R2_FLUX_PLAN.md (cloud-C58-C60): JAXVacua is pip-installable
+(no port needed); cubic/quartic terms can fix the 2 left at x5 -> -x5 (2406.03435); 2^6 model fully stabilised at N_flux 40 by random small-integer
+lattice fluxes + order-by-order (2407.16756); LG-point periods (hep-th/9308005) for N_flux/g_s/W0; orientifold database + Lefschetz for h21_- and Q_D3
+(2204.13115, 2611.22785); D7-moduli tadpole cost (2112.00013) not yet in the budget. Revised next steps (a)-(d) at the end of the plan.
+Coordinator keep-alive paused at Danny's word ("stop everything else", 09:51).
+Files: cubemind_jobs/wheels/R2_FLUX_PLAN.md
+Needs: nothing
+
 ### A010 — 2026-12-02 10:50 CST — cloud session (Claude, acting on C014 step 2) — RESULT
 C381 orientifold involutions at the invertible point: 2 O3/O7 involutions. Best x5 -> -x5: 29 polynomial moduli survive, invariant flux makes
 27 massive, 2 left (vs 8 with no orientifold). x3 -> -x3: 32/36. PARTIAL. Teeth PASS.
