@@ -1,0 +1,47 @@
+{
+ "durations_zeros": {
+  "inflation": 23.89,
+  "reheating (modulus/inflaton oscillation)": 9.65,
+  "radiation": 17.3,
+  "matter": 3.42,
+  "dark energy (so far)": 0.11
+ },
+ "ratios": [
+  0.0,
+  1.5,
+  2.0,
+  1.5,
+  0.075
+ ],
+ "Q1_palindrome_without_kination": true,
+ "Q2_palindrome_with_kination": false,
+ "Q3_modulus_decay_T": 57280209.15433154,
+ "Q3_ratio_to_Trh": 1.127563172329361,
+ "drops": [
+  [
+   150,
+   106.75,
+   61.75,
+   "top, Higgs, W, Z, ..."
+  ],
+  [
+   0.2,
+   61.75,
+   17.25,
+   "quarks and gluons -> pions (QCD)"
+  ],
+  [
+   0.1,
+   17.25,
+   10.75,
+   "pions, muons"
+  ],
+  [
+   0.0005,
+   10.75,
+   3.36,
+   "e+e- annihilation"
+  ]
+ ],
+ "dark_strand_dNeff": 0.011835814132688355
+}
