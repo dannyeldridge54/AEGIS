@@ -1,0 +1,310 @@
+"""C407 E2 vacuum solver on the lead a723:x2 (P1 = y1^4 y2 + y2^15 + y3^2 y4 + y4^5 + y5^10, O7 y3 -> -y3).
+Symmetric-sector method: fluxes in Lsym (G_SL-invariant, sigma-odd; rank 10), moduli = G_SL- and sigma-invariant deformations x^K (deg 1);
+non-invariant F-terms vanish by symmetry. Omega(t) = sum_n prod (-t_m)^n_m / n_m! * x^{K(n)} periods (E1 engine, homogeneity: no Gamma factors).
+W = c_G Qs z(t), e^{-K_cs} = i z Qs zbar (sign fixed by teeth), K_tau = -log(-i (tau - taubar)). SUSY: G = F - tau H in H^{2,1} + H^{0,3}."""
+import os, sys, itertools, math, json, time, pickle
+os.environ.setdefault('SYMPY_GROUND_TYPES', 'python')
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [HERE, os.path.dirname(HERE)]
+from fractions import Fraction as Fr
+import numpy as np, sympy as sp, flint
+from lattice import Block, int_kernel
+from periods import PBlock, e as E_
+from r2sys.checkpoint import stage
+import p1_lattice
+from mpmath import mpf
+EXPS = [(4, 15), (2, 5), (10,)]; NVAR = [2, 2, 1]; SIGVAR = 2          # variable index (0..4) flipped by the O7: y3
+
+def blocks(): return [PBlock(e) for e in EXPS]
+
+def sym_lattice():
+    def compute():
+        L = p1_lattice.get(); F, Q = L['F'], L['Q']; r = F.shape[0]
+        bl = [Block(e, q) for e, q in p1_lattice.SPEC]
+        for b in bl: b.set_phi(b.phi_varolin())
+        mus = [b.mu for b in bl]
+        def apply_right(M, mats):
+            T = M.reshape([M.shape[0]] + mus)
+            for ax, A in enumerate(mats): T = np.moveaxis(np.tensordot(T, A, axes=([1 + ax], [0])), -1, 1 + ax)
+            return T.reshape(M.shape[0], -1)
+        Ff = np.array(F, dtype=float); piv, cur = [], np.zeros((r, 0))
+        for j in range(F.shape[1]):
+            t = np.hstack([cur, Ff[:, j:j + 1]])
+            if np.linalg.matrix_rank(t) > cur.shape[1]: cur = t; piv.append(j)
+            if len(piv) == r: break
+        Fs_inv = flint.fmpq_mat(flint.fmpz_mat([[int(F[i, j]) for j in piv] for i in range(r)])).inv()
+        to_sp = lambda M: sp.Matrix([[sp.Rational(int(M[i, j].p), int(M[i, j].q)) for j in range(M.ncols())] for i in range(M.nrows())])
+        def R_of(qv):
+            FA = apply_right(F, [b.act(q) for b, q in zip(bl, qv)]); return to_sp(flint.fmpq_mat(flint.fmpz_mat([[int(FA[i, j]) for j in piv] for i in range(r)])) * Fs_inv)
+        def elem(ks): return [tuple((k * x) % 1 for x in b.g) for k, b in zip(ks, bl)]
+        def sumq(ks): return sum(sum(q) for q in elem(ks)) % 1
+        orders = [b.order for b in bl]
+        gsl = [ks for ks in itertools.product(*[range(o) for o in orders]) if sumq(ks) == 0]
+        gens, span = [], {tuple(0 for _ in bl)}
+        for ks in gsl:
+            if ks in span: continue
+            gens.append(ks); fr = list(span)
+            while fr:
+                nx = []
+                for a in fr:
+                    for c in gens:
+                        t_ = tuple((x + y) % o for x, y, o in zip(a, c, orders))
+                        if t_ not in span: span.add(t_); nx.append(t_)
+                fr = nx
+            if len(span) == len(gsl): break
+        sig = next(ks for ks in itertools.product(*[range(o) for o in orders]) if elem(ks) == [(Fr(0), Fr(0)), (Fr(1, 2), Fr(0)), (Fr(0),)])
+        rows = [(R_of(elem(ks)) - sp.eye(r)).T for ks in gens] + [(R_of(elem(sig)) + sp.eye(r)).T]
+        Ms = sp.Matrix.vstack(*rows); den = sp.ilcm(*[x.q for x in Ms if x != 0])
+        Ls = int_kernel(np.array((Ms * den).tolist(), dtype=object))
+        Qm = sp.Matrix(Q.tolist()) / 30; Lsm = sp.Matrix(Ls.tolist()); Qs = Lsm * Qm * Lsm.T
+        return dict(Ls=Ls, Qs=[[str(x) for x in row] for row in Qs.tolist()], gsl=[elem(k) for k in gsl], sig=elem(sig))
+    import lattice as _l; compute.deps = (_l, p1_lattice)
+    return stage('P1_symsector', dict(v=2), compute)
+
+def deformations(S):
+    """deg-1 monomials x^K (K in the product of block bases) invariant under G_SL and the O7 (y3 exponent even)"""
+    bl = blocks(); out = []
+    qs = [q for b in bl for q in b.q]
+    for Ks in itertools.product(*[b.basis for b in bl]):
+        K = [k for blk in Ks for k in blk]
+        if sum(Fr(k) * q for k, q in zip(K, qs)) != 1 or K[SIGVAR] % 2: continue
+        if all(sum(Fr(k) * g for k, g in zip(K, [x for blk in el for x in blk])) % 1 == 0 for el in S['gsl']): out.append(tuple(K))
+    return out
+
+def split(K):
+    o, i = [], 0
+    for n in NVAR: o.append(tuple(K[i:i + n])); i += n
+    return o
+
+class Periods:
+    def __init__(self, order=10):
+        self.S = sym_lattice(); self.bl = blocks(); self.defs = deformations(self.S); self.order = order
+        L = p1_lattice.get(); F = L['F']; Ls = np.array(self.S['Ls'], dtype=object); LF = Ls.dot(F)     # 10 x 2484 integer
+        self.LF = np.array(LF, dtype=float); r = LF.shape[0]
+        piv, cur = [], np.zeros((r, 0))
+        for j in range(LF.shape[1]):
+            t = np.hstack([cur, self.LF[:, j:j + 1]])
+            if np.linalg.matrix_rank(t) > cur.shape[1]: cur = t; piv.append(j)
+            if len(piv) == r: break
+        self.piv = piv; self.Minv = np.linalg.inv(self.LF[:, piv])
+        self.Qs = np.array([[float(sp.Rational(x)) for x in row] for row in self.S['Qs']])
+        self._cache = {}
+        nm = len(self.defs)
+        self.multi = [n for tot in range(order + 1) for n in itertools.product(range(tot + 1), repeat=nm) if sum(n) == tot]
+        self.Z, self.res = self._series()
+    def block_vec(self, bi, K):
+        key = (bi, K)
+        if key not in self._cache:
+            self._cache[key] = np.array([complex(x) for x in self.bl[bi].vec(K)])
+        return self._cache[key]
+    def Pi_term(self, K):
+        v = None
+        for bi, Kb in enumerate(split(K)):
+            p = self.block_vec(bi, Kb); v = p if v is None else np.kron(v, p)
+        return v
+    def _series(self):
+        def compute():
+            Z, worst = [], 0.0
+            for n in self.multi:
+                K = tuple(sum(nm * Km[i] for nm, Km in zip(n, self.defs)) for i in range(5))
+                c = np.prod([(-1) ** a / math.factorial(a) for a in n]); Pi = self.Pi_term(K) * c
+                z = Pi[self.piv] @ self.Minv
+                worst = max(worst, float(np.linalg.norm(z @ self.LF - Pi) / max(np.linalg.norm(Pi), 1e-300)))
+                Z.append(z)
+            return dict(Z=np.array(Z), worst=worst)
+        import periods as _p; compute.deps = (_p,)
+        r = stage('P1_period_series', dict(order=self.order, defs=self.defs), compute)
+        return r['Z'], r['worst']
+    def z(self, t, d=None):
+        """z(t) and dz/dt_m (array m x 10), vectorised over the series terms"""
+        if not hasattr(self, 'Narr'): self.Narr = np.array(self.multi, dtype=int)
+        t = np.asarray(t, dtype=complex); N = self.Narr
+        pw = np.ones((len(N), len(t)), dtype=complex)
+        for m in range(len(t)): pw[:, m] = t[m] ** N[:, m]
+        z = np.prod(pw, axis=1) @ self.Z
+        if d is None: return z
+        dz = []
+        for m in range(len(t)):
+            pm = pw.copy(); nm = N[:, m]
+            pm[:, m] = np.where(nm > 0, nm * t[m] ** np.maximum(nm - 1, 0), 0)
+            dz.append(np.prod(pm, axis=1) @ self.Z)
+        return z, np.array(dz)
+
+def teeth(P, ntest=6, seed=7, radius=0.05):
+    """CY-level teeth on the series (Omega wedge Omega vanishes identically for an antisymmetric form, so it is NOT a test):
+    Griffiths transversality <d_i Omega, Omega> = 0 and <d_i d_j Omega, Omega> = 0 (relative to |.||.||Q|), Hodge sign of i<Omega, Omegabar>,
+    span residual (Omega(t) inside the symmetric sector)."""
+    rng = np.random.default_rng(seed); Qs = P.Qs; nQ = np.linalg.norm(Qs, 2); out = dict(span_residual=P.res, order=P.order)
+    t1, t2, hs = 0.0, 0.0, []; h = 1e-4
+    for _ in range(ntest):
+        t = (rng.normal(size=len(P.defs)) + 1j * rng.normal(size=len(P.defs))) * radius
+        z, dz = P.z(t, d=True)
+        t1 = max(t1, max(abs(d @ Qs @ z) / (np.linalg.norm(d) * np.linalg.norm(z) * nQ) for d in dz))
+        for m in range(len(P.defs)):
+            e_ = np.zeros(len(P.defs)); e_[m] = h
+            d2 = (P.z(t + e_, d=True)[1] - P.z(t - e_, d=True)[1]) / (2 * h)       # d_m d_j z
+            t2 = max(t2, max(abs(d @ Qs @ z) / (np.linalg.norm(d) * np.linalg.norm(z) * nQ) for d in d2))
+        hs.append(complex(1j * z @ Qs @ z.conj()))
+    out.update(transversality_1=float(t1), transversality_2=float(t2), hodge=[round(x.real, 6) for x in hs], hodge_imag=max(abs(x.imag) for x in hs))
+    out['PASS'] = bool(P.res < 1e-12 and t1 < 1e-9 and t2 < 1e-7 and out['hodge_imag'] < 1e-9 * min(abs(x.real) for x in hs) and (all(x.real > 0 for x in hs) or all(x.real < 0 for x in hs)))
+    return out
+
+# ---------------- solver (C407) ----------------
+class Vacuum:
+    def __init__(self, P, P_lo=None):
+        self.P, self.P_lo = P, P_lo; self.Q = P.Qs; self.m = len(P.defs)
+    def frame(self, t):
+        z, dz = self.P.z(t, d=True); Q = self.Q
+        eK = (1j * z @ Q @ z.conj()).real; Km = np.array([-(1j * d @ Q @ z.conj()) / (1j * z @ Q @ z.conj()) for d in dz])
+        Dz = dz + Km[:, None] * z[None, :]
+        return z, Dz, eK, Km
+    def star(self, t):
+        """Hodge star on real 10-vectors (rows): eigen-decomposition over Omega (-i), D_m Omega (+i) and conjugates"""
+        z, Dz, _, _ = self.frame(t)
+        V = np.vstack([z, Dz, z.conj(), Dz.conj()]); s = np.array([-1j] + [1j] * self.m + [1j] + [-1j] * self.m)
+        S = np.linalg.solve(V, np.diag(s) @ V)             # row c -> c S  (c = alpha V, *c = alpha s V)
+        return S.real if np.abs(S.imag).max() < 1e-8 * np.abs(S).max() else S
+    def hodge_norm_form(self, t):
+        S = self.star(t); M = self.Q @ S.T if False else S @ self.Q.T      # ||c||^2 = c Q (c S)^T = c Q S^T c^T
+        M = self.Q @ S.T; return (M + M.T) / 2
+    def eqs(self, x, F, H):
+        t = x[:self.m] + 1j * x[self.m:2 * self.m]; tau = x[-2] + 1j * x[-1]
+        z, Dz, _, _ = self.frame(t); G = F - tau * H; Gb = F - np.conj(tau) * H
+        r = [Gb @ self.Q @ z] + [G @ self.Q @ d for d in Dz]
+        nz = np.linalg.norm(z)
+        return np.concatenate([np.real(r), np.imag(r)]) / (nz * (np.linalg.norm(F) + np.linalg.norm(H)))
+    def solve(self, F, H, t0, tau0, tmax=0.3, gs=(0.08, 0.2)):
+        """bounded solve inside the validated series region |Re t|,|Im t| <= tmax and Im tau in 1/gs"""
+        from scipy.optimize import least_squares
+        x0 = np.concatenate([np.real(t0), np.imag(t0), [tau0.real, tau0.imag]])
+        lo = np.concatenate([np.full(2 * self.m, -tmax), [-1.0, 1 / gs[1]]]); hi = np.concatenate([np.full(2 * self.m, tmax), [2.0, 1 / gs[0]]])
+        x0 = np.clip(x0, lo + 1e-9, hi - 1e-9)
+        r = least_squares(self.eqs, x0, args=(F, H), bounds=(lo, hi), xtol=1e-15, ftol=1e-15, gtol=1e-15, max_nfev=300)
+        x = r.x; t = x[:self.m] + 1j * x[self.m:2 * self.m]; tau = x[-2] + 1j * x[-1]
+        res = float(np.abs(self.eqs(x, F, H)).max())
+        return dict(ok=bool(res < 1e-11), resid=res, t=t, tau=tau)
+
+    def describe(self, F, H, sol):
+        t, tau = sol['t'], sol['tau']; z, Dz, eK, _ = self.frame(t)
+        W = (F - tau * H) @ self.Q @ z
+        W0 = abs(W) / np.sqrt(eK * 2 * tau.imag)                       # |W| e^{K/2} with K_tau = -log(2 Im tau), K_cs = -log(eK)
+        N = float(F @ self.Q @ H)
+        trunc = None
+        if self.P_lo is not None:
+            zl = self.P_lo.z(t); trunc = float(np.linalg.norm(zl - z) / np.linalg.norm(z))
+        return dict(tau=[tau.real, tau.imag], g_s=1 / tau.imag if tau.imag > 0 else None, t=[[x.real, x.imag] for x in t], t_abs=float(np.abs(t).max()),
+                    N=N, W0=float(W0), resid=sol['resid'], trunc=trunc)
+
+def short_vectors(M, bound):
+    """all nonzero integer x with x M x <= bound (M positive definite), Fincke-Pohst on the Cholesky factor; one of each +-x pair"""
+    n = M.shape[0]; R = np.linalg.cholesky(M).T            # M = R^T R, R upper
+    out = []; x = np.zeros(n)
+    def rec(i, rem):
+        # sum_{j>=i} (R x)_j^2 <= rem ; coordinate i given x_{i+1..}
+        c = -sum(R[i, j] * x[j] for j in range(i + 1, n)) / R[i, i]; w = math.sqrt(max(rem, 0)) / abs(R[i, i])
+        for v in range(math.ceil(c - w - 1e-12), math.floor(c + w + 1e-12) + 1):
+            x[i] = v; r_ = rem - (R[i, i] * (v - c)) ** 2
+            if r_ < -1e-9: continue
+            if i == 0:
+                if np.any(x): out.append(x.copy())
+            else: rec(i - 1, r_)
+        x[i] = 0
+    rec(n - 1, bound)
+    keep, seen = [], set()
+    for v in out:
+        k = tuple(v.astype(int)); mk = tuple(-a for a in k)
+        if mk in seen: continue
+        seen.add(k); keep.append(v)
+    return keep
+
+def gather(targets, Nmax=128, order=24):
+    """aim: every short H at every target, ISD F rounded; unique (F, H) pairs (mod overall sign) with their best seed"""
+    P = Periods(order=order); V = Vacuum(P); cand = {}
+    for t0, tau0 in targets:
+        t0 = np.array(t0, dtype=complex); tau0 = complex(*tau0); a, b = tau0.real, tau0.imag
+        M = V.hodge_norm_form(t0); S = V.star(t0)
+        for H in short_vectors(M, Nmax / b * 1.3):
+            F = np.round(a * H - b * (H @ S)); N = F @ V.Q @ H
+            if not (0 < N <= Nmax * 1.5): continue
+            miss = float(np.linalg.norm(F - (a * H - b * (H @ S))))
+            k = tuple(F.astype(int)) + tuple(H.astype(int)); km = tuple(-x for x in k)
+            if km in cand: k = km
+            if k not in cand or miss < cand[k][2]: cand[k] = (t0, tau0, miss)
+    return cand
+
+def press_pair(args):
+    k, t0, tau0, order, order_lo = args
+    P = Periods(order=order); Pl = Periods(order=order_lo); V = Vacuum(P, Pl)
+    F, H = np.array(k[:10], float), np.array(k[10:], float)
+    s = V.solve(F, H, t0, tau0, tmax=3.0, gs=(0.05, 0.5))
+    if not s['ok']: return None
+    d = V.describe(F, H, s); d.update(F=list(k[:10]), H=list(k[10:])); return d
+
+_PC = {}
+def periods_cached(order):
+    if order not in _PC: _PC[order] = Periods(order=order)
+    return _PC[order]
+
+def screen_pair(args):
+    """cheap screen: order-12 series, unbounded LM-type solve (0.1 s); keep solutions with g_s 0.08-0.2, |t| < 0.95, residual < 1e-12"""
+    k, t0, tau0 = args
+    P = periods_cached(12); V = Vacuum(P)
+    F, H = np.array(k[:10], float), np.array(k[10:], float)
+    from scipy.optimize import least_squares
+    m = V.m; x0 = np.concatenate([np.real(t0), np.imag(t0), [tau0.real, tau0.imag]])
+    try: r = least_squares(V.eqs, x0, args=(F, H), max_nfev=200, xtol=1e-14, ftol=1e-15, gtol=1e-15)
+    except Exception: return None
+    res = float(np.abs(r.fun).max()); x = r.x; t = x[:m] + 1j * x[m:2 * m]; tau = complex(x[-2], x[-1])
+    if res > 1e-12 or tau.imag <= 0 or not (0.08 <= 1 / tau.imag <= 0.2) or np.abs(t).max() > 0.95: return None
+    return (k, t, tau, res)
+
+def press_hit(args):
+    """press a screened hit on the order-36 series; truncation vs order 30 at the solution"""
+    k, t0, tau0, _ = args
+    P = periods_cached(36); Pl = periods_cached(30); V = Vacuum(P, Pl)
+    F, H = np.array(k[:10], float), np.array(k[10:], float)
+    from scipy.optimize import least_squares
+    m = V.m; x0 = np.concatenate([np.real(t0), np.imag(t0), [tau0.real, tau0.imag]])
+    r = least_squares(V.eqs, x0, args=(F, H), max_nfev=400, xtol=1e-15, ftol=1e-15, gtol=1e-15)
+    x = r.x; s = dict(ok=True, resid=float(np.abs(r.fun).max()), t=x[:m] + 1j * x[m:2 * m], tau=complex(x[-2], x[-1]))
+    d = V.describe(F, H, s); d.update(F=list(k[:10]), H=list(k[10:])); return d
+
+# ---------------- C410: non-invariant moduli (0.2b) ----------------
+def all_deformations(S):
+    """every deg-1 monomial x^K in the product of block bases that keeps the O7 (y3 exponent even): polynomial (untwisted) complex-structure moduli"""
+    bl = blocks(); qs = [q for b in bl for q in b.q]; out = []
+    for Ks in itertools.product(*[b.basis for b in bl]):
+        K = [k for blk in Ks for k in blk]
+        if sum(Fr(k) * q for k, q in zip(K, qs)) == 1 and K[SIGVAR] % 2 == 0: out.append(tuple(K))
+    return out
+
+def char_key(K, S):
+    return tuple(sum(Fr(k) * g for k, g in zip(K, [x for blk in el for x in blk])) % 1 for el in S['gsl'])
+
+def offsector_mass(sol, order=24):
+    """holomorphic mass matrix D_a D_b W for the non-invariant moduli at a symmetric-sector vacuum: only conjugate-character pairs couple.
+    d_a d_b Omega = sum_n coef_n x^{K(n) + K_a + K_b} (second-order term of exp(-sum s x^K)), projected to the symmetric sector."""
+    P = periods_cached(order); V = Vacuum(P); S = P.S
+    inv = set(P.defs); allD = all_deformations(S); non = [K for K in allD if K not in inv]
+    t = np.array([complex(*x) for x in sol['t']]); tau = complex(*sol['tau'])
+    F, H = np.array(sol['F'], float), np.array(sol['H'], float); G = F - tau * H
+    z, Dz, eK, Km = V.frame(t)
+    mono = np.array([np.prod(t ** np.array(n)) for n in P.multi])
+    coefs = [np.prod([(-1) ** a / math.factorial(a) for a in n]) for n in P.multi]
+    Kn = [tuple(sum(nm * Km_[i] for nm, Km_ in zip(n, P.defs)) for i in range(5)) for n in P.multi]
+    zero = tuple(0 for _ in S['gsl']); n = len(non); Mh = np.zeros((n, n), complex); Kab = np.zeros((n, n), complex)
+    keys = [char_key(K, S) for K in non]
+    for i in range(n):
+        for j in range(i, n):
+            if tuple((a + b) % 1 for a, b in zip(keys[i], keys[j])) != zero: continue
+            zab = np.zeros(10, complex)
+            for c, m_, K0 in zip(coefs, mono, Kn):
+                if m_ == 0: continue
+                Kt = tuple(a + b + c_ for a, b, c_ in zip(K0, non[i], non[j]))
+                Pi = P.Pi_term(Kt) * c
+                zab += m_ * (Pi[P.piv] @ P.Minv)
+            Mh[i, j] = Mh[j, i] = G @ V.Q @ zab
+            Kab[i, j] = Kab[j, i] = -(1j * zab @ V.Q @ z.conj()) / (1j * z @ V.Q @ z.conj())
+    W = G @ V.Q @ z; DD = Mh + Kab * W                         # D_a D_b W at W_a = K_a = 0 (symmetry)
+    sv = np.linalg.svd(DD, compute_uv=False)
+    return dict(n_polynomial_moduli=len(allD), n_invariant=len(inv), n_noninvariant=n, takagi=sorted(sv.tolist()),
+                min_over_max=float(sv.min() / sv.max()) if n else None, all_massive=bool(n and sv.min() > 1e-6 * sv.max()))

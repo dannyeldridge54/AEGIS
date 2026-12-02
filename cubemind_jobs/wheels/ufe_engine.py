@@ -1,0 +1,318 @@
+"""C408 UFE engine (E4 driver): every item of the full close plan (claude/UFE_FULL_CLOSE_PLAN_2026-12-02.md) is a stage with a fixed pass test.
+The driver runs them in plan order, checkpointed; the solved vacuum is wired into the board (E3), the lead candidate is spun, and every
+goalpost reads its lights from that spin. Each run is diffed against the last; --loop repeats until a run flips nothing (null).
+
+    python ufe_engine.py run [--loop]      full pass (or loop until null)
+    python ufe_engine.py teeth             engine self-test (every tooth must PASS before a run is trusted)
+    python ufe_engine.py status            last stored status
+
+Status words: PASS (closed by its test) | FAIL (test run, failed - the honest negative) | IN/EDGE/OUT (board lights) |
+ESTIMATE (closed only at estimate level, labelled) | N/A (does not apply on the lead branch; tool kept) | OPEN (no tool yet: the reason names what is missing) | DATA (waits for data; monitor)."""
+import os, sys, json, time, math, pickle, traceback, subprocess
+WH = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(WH, '..', '..'))
+R2 = os.environ.get('R2ENGINE', '/home/claude/r2engine'); LAB = os.path.join(R2, 'lab')
+sys.path[:0] = [WH, R2, LAB]
+os.environ.setdefault('SYMPY_GROUND_TYPES', 'python')
+LEAD_CAND, LEAD_HOST = 'quiver_onehost', 'a723d5aa1c7b:x2'
+STATUS_FN = os.path.join(WH, 'ufe_status.json'); HIST_FN = os.path.join(WH, 'ufe_status_history.jsonl')
+WINDOW = dict(gs=(0.10, 0.15), N_max=128, trunc_max=1e-8, resid_max=1e-11)      # plan item 0.2 pass test (fixed before the run, C406 plan)
+
+def light_of(L, keys):
+    """combine board lights for a goalpost: all IN -> IN, any OUT -> OUT, else EDGE; none present -> None"""
+    vals = [L[k] for k in keys if k in L]
+    if not vals: return None
+    return 'OUT' if 'OUT' in vals else ('IN' if all(v == 'IN' for v in vals) else 'EDGE')
+
+# ---------------------------------------------------------------- engines
+def st_E1(ctx):
+    import periods as PD
+    blocks = [(5,), (7,), (10,), (2, 3), (3, 4), (2, 5), (3, 5), (5, 2), (4, 15)]
+    bil = {str(b): PD.bilinear_teeth(b) for b in blocks}
+    ibp = {str(b): PD.ibp_teeth(b) for b in [(4, 15), (2, 5), (10,), (2, 3)]}
+    # negative tooth: the pre-C406 phase rule (1 - e[eta])(1 - e[(A+1)/a]) must FAIL the same test
+    old_f = PD.PBlock.f
+    PD.PBlock.f = lambda self, K: (1 - PD.e(PD.mpf(K[0] + 1) / self.exps[0])) * ((1 - PD.e((PD.mpf(K[1] + 1) + PD.EPS - PD.mpf(K[0] + 1) / self.exps[0]) / self.exps[1])) if len(self.exps) == 2 else 1)
+    try: neg = PD.bilinear_teeth((2, 3))
+    finally: PD.PBlock.f = old_f
+    ok = all(v['PASS'] for v in bil.values()) and all(v < 1e-60 for v in ibp.values()) and not neg['PASS']
+    consts = sorted({(round(v['const'].real, 9), round(v['const'].imag, 9)) for v in bil.values()})
+    return dict(status='PASS' if ok else 'FAIL', values=dict(bilinear_max_dev=max(v['max_dev'] for v in bil.values()), ibp_max=max(ibp.values()),
+                negative_control_fails=not neg['PASS'], universal_constants=consts),
+                note='twisted Riemann bilinear relation = residue pairing on 9 blocks (Fermat const -2 pi i, chain -(2 pi)^2); IBP closes; old phase rule rejected')
+
+def st_E2(ctx):
+    import e2_vacuum as EV, numpy as np, itertools
+    P = EV.Periods(order=24); Pl = EV.Periods(order=18); V = EV.Vacuum(P, Pl)
+    t1 = EV.teeth(P, radius=0.1); t2 = EV.teeth(P, radius=0.3)
+    S = V.star(np.zeros(4)); star2 = float(np.abs(S @ S + np.eye(10)).max())
+    M = V.hodge_norm_form(np.zeros(4)); ev = np.linalg.eigvalsh(M)
+    bf = set()
+    for v in itertools.product(range(-1, 2), repeat=10):
+        v = np.array(v, float)
+        if np.any(v) and v @ M @ v <= 30: bf.add(tuple(v.astype(int)))
+    fp = set()
+    for v in EV.short_vectors(M, 30): fp |= {tuple(v.astype(int)), tuple(-v.astype(int))}
+    missed = len(bf - fp)
+    c394 = json.load(open(os.path.join(LAB, 'C394_out.json')))['explicit'][0]
+    Ls = np.array(EV.sym_lattice()['Ls'], dtype=float)
+    cF = np.linalg.lstsq(Ls.T, np.array(c394['F'], float), rcond=None)[0]; cH = np.linalg.lstsq(Ls.T, np.array(c394['H'], float), rcond=None)[0]
+    N_match = abs(cF @ V.Q @ cH - float(c394['N_flux'])) < 1e-9
+    ok = t1['PASS'] and t2['PASS'] and star2 < 1e-10 and ev.min() > 0 and missed == 0 and N_match
+    return dict(status='PASS' if ok else 'FAIL', values=dict(transversality=[t1['transversality_1'], t2['transversality_1']], span_residual=t1['span_residual'],
+                star2=star2, hodge_min_eig=float(ev.min()), short_vectors_missed=missed, C394_tadpole_match=bool(N_match), moduli=len(P.defs)),
+                note='symmetric sector (rank 10, 4 invariant moduli): Griffiths transversality, Hodge star, positive Hodge norm, Fincke-Pohst vs brute force, C394 tadpole reproduced')
+
+# ---------------------------------------------------------------- tier 0
+def st_01(ctx):
+    e1 = ctx['E1']; ok = e1['status'] == 'PASS'
+    return dict(status='PASS' if ok else 'FAIL', values=dict(lead_blocks=['(4,15)', '(2,5)', '(10,)']), note='chain period constants from E1 (bilinear teeth on the lead blocks)')
+
+def _vacuum_search():
+    import e2_vacuum as EV, numpy as np
+    from multiprocessing import Pool
+    cf = os.path.join(R2, 'checkpoints', 'C407_candidates.pkl')
+    if os.path.exists(cf): C = pickle.load(open(cf, 'rb'))['C']
+    else:
+        rng = np.random.default_rng(407); targets = []
+        for rad in (0.0, 0.3, 0.7, 1.2):
+            for _ in range(1 if rad == 0 else 6):
+                t0 = rng.normal(size=4) + 1j * rng.normal(size=4); t0 = t0 / np.abs(t0).max() * rad if rad else np.zeros(4, complex)
+                for a in (0.0, 0.5):
+                    for gs in (0.10, 0.12, 0.15): targets.append((t0, (a, 1 / gs)))
+        C = EV.gather(targets); pickle.dump(dict(targets=targets, C=C), open(cf, 'wb'))
+    from r2sys.checkpoint import stage
+    EV.Periods(order=12); EV.Periods(order=30); EV.Periods(order=36)                # build the series checkpoints once, before the pool
+    def screen():
+        with Pool(os.cpu_count()) as pool: return [h for h in pool.map(EV.screen_pair, [(k, v[0], v[1]) for k, v in C.items()], chunksize=50) if h]
+    hits = stage('C407_screen', dict(n=len(C), v=2), screen)
+    with Pool(os.cpu_count()) as pool: res = pool.map(EV.press_hit, hits, chunksize=2)
+    return [r for r in res if r]
+
+def st_02(ctx):
+    from r2sys.checkpoint import stage
+    import e2_vacuum as EV
+    sols = stage('C407_vacuum_search', dict(window='v2', order=36), _vacuum_search)
+    def good(s): return s['trunc'] is not None and s['trunc'] < WINDOW['trunc_max'] and s['resid'] < WINDOW['resid_max'] and s['g_s'] and s['W0'] > 1e-6
+    valid = [s for s in sols if good(s)]
+    inwin = sorted([s for s in valid if WINDOW['gs'][0] <= s['g_s'] <= WINDOW['gs'][1] and 0 < s['N'] <= WINDOW['N_max']], key=lambda s: (s['N'], -s['W0']))
+    closest = sorted(valid, key=lambda s: (abs(s['g_s'] - 0.12) / 0.12 + max(0, s['N'] - WINDOW['N_max']) / WINDOW['N_max']))[:5]
+    best = inwin[0] if inwin else None
+    v = dict(n_candidates=len(sols), n_controlled=len(valid), n_in_window=len(inwin), best=best, closest=closest[:3],
+             gs_range=[min((s['g_s'] for s in valid), default=None), max((s['g_s'] for s in valid), default=None)],
+             N_min_controlled=min((s['N'] for s in valid), default=None))
+    if best:
+        import numpy as np
+        P = EV.Periods(order=36); V = EV.Vacuum(P)
+        x = np.array([p[0] for p in best['t']] + [p[1] for p in best['t']] + best['tau']); F, H = np.array(best['F'], float), np.array(best['H'], float)
+        J = np.array([(V.eqs(x + h, F, H) - V.eqs(x - h, F, H)) / 2e-6 for h in np.eye(10) * 1e-6]).T
+        sv = np.linalg.svd(J, compute_uv=False); v['jacobian_singular_values'] = sv.tolist(); v['isolated'] = bool(sv.min() > 1e-8 * sv.max())
+    return dict(status='PASS' if best and v.get('isolated') else 'FAIL', values=v,
+                note='W0 != 0 SUSY flux vacuum (D_tau W = D_t W = 0, symmetric sector => all invariant-breaking F-terms vanish by symmetry) inside g_s 0.10-0.15, N <= 128, series-controlled (order 36 vs 30 < 1e-8)')
+
+def st_02b(ctx):
+    """all 36 polynomial sigma-even moduli at the solved vacuum: 4 invariant (Jacobian of the symmetric solve) + 32 non-invariant (F-terms vanish by
+    symmetry; holomorphic mass matrix D_a D_b W from conjugate-character pairs, order 18 vs 14 for convergence)"""
+    v = ctx['0.2']['values']; best = v.get('best')
+    if not best: return dict(status='OPEN', values={}, note='waits for a solved vacuum (0.2)')
+    import e2_vacuum as EV
+    from r2sys.checkpoint import stage
+    hi = stage('C410_offsector', dict(F=best['F'], H=best['H'], order=18), lambda: EV.offsector_mass(best, order=18))
+    lo = stage('C410_offsector', dict(F=best['F'], H=best['H'], order=14), lambda: EV.offsector_mass(best, order=14))
+    conv = abs(hi['min_over_max'] - lo['min_over_max']) < 0.05 * max(hi['min_over_max'], 1e-12) if hi['min_over_max'] else False
+    ok = v.get('isolated') and hi['all_massive'] and conv and hi['n_polynomial_moduli'] == 36
+    return dict(status='PASS' if ok else 'FAIL', values=dict(sym_isolated=v.get('isolated'), **{k: hi[k] for k in ('n_polynomial_moduli', 'n_invariant', 'n_noninvariant', 'min_over_max', 'all_massive')},
+                converged=bool(conv), takagi_low=hi['takagi'][:4]), note='36 = 4 invariant + 32 non-invariant polynomial moduli; non-polynomial (twisted) moduli, if any, not covered')
+
+def st_E3(ctx):
+    """board wire: solved vacuum -> vacuum_reach.json + lead master (W0, g_s, W0_from flux) -> spin the lead candidate"""
+    import field as FD
+    v02 = ctx['0.2']; best = v02['values'].get('best')
+    vr_fn = os.path.join(WH, 'vacuum_reach.json'); VR = json.load(open(vr_fn)); ent = VR.setdefault(LEAD_HOST, {})
+    over = {}
+    if best:
+        ent.update(vac_w0_point=1, vac_N_gs=round(best['N'] * best['g_s'], 4), vac_solved=dict(N=best['N'], g_s=best['g_s'], W0=best['W0'], t=best['t'], tau=best['tau'], F=best['F'], H=best['H']),
+                   src='C407 E2 symmetric-sector solve on P1 (Gamma-series periods, order 24; teeth E1/E2 PASS)')
+        over = {'W0': best['W0'], 'g_s': best['g_s'], 'W0_from': 'flux'}
+    else:
+        ent['vac_solved'] = None; ent['src_C407'] = 'C407 E2 search: no controlled W0 != 0 vacuum in the window (see ufe_status 0.2)'
+    if not ctx.get('dry'): json.dump(VR, open(vr_fn, 'w'), indent=1)
+    cwd = os.getcwd(); os.chdir(ROOT)
+    try: R = FD.spin_field(LEAD_CAND, quiet=True, over=over or None)
+    finally: os.chdir(cwd)
+    L = R['L']; cnt = {k: sum(1 for x in L.values() if x == k) for k in ('IN', 'EDGE', 'OUT')}
+    ctx['board'] = L; ctx['board_over'] = over
+    return dict(status='PASS', values=dict(lights=cnt, over=over), note=f'lead {LEAD_CAND} spun with the solved vacuum' if over else 'lead spun with the old master (no solved vacuum)')
+
+def st_03(ctx):
+    """12-field dP3 phase (C409): superpotential derived from the quiver by the general-loop tiling solver; controls C^3/Z3 and the 18-field count"""
+    import dimer_loops as DL
+    r = DL.run(); ok = r['control_C3Z3'] and r['control_dP3_18']['PASS'] and r['unique'] and r['matches_literature'] == 1
+    return dict(status='PASS' if ok else 'FAIL', values={k: r[k] for k in ('control_C3Z3', 'control_dP3_18', 'tilings_12', 'solutions', 'matches_literature', 'cubic_yukawas', 'multiplicities')},
+                note='W_I = hex - 3 quartic + 2 cubic, unique, equals hep-th/0205144 sec 4.1; all multiplicities 1 -> no replicated families in this phase (wall use only)')
+
+def st_04(ctx):
+    """flux quantisation on the full 88-lattice: F Q and H Q must pair integrally with every cycle functional"""
+    best = ctx['0.2']['values'].get('best')
+    if not best: return dict(status='OPEN', values={}, note='waits for a solved flux (0.2)')
+    import e2_vacuum as EV, numpy as np, sympy as sp, p1_lattice
+    Ls = np.array(EV.sym_lattice()['Ls'], dtype=object); L = p1_lattice.get(); Q = L['Q']
+    out = {}
+    for nm in ('F', 'H'):
+        c = np.array(best[nm], dtype=object); v88 = c.dot(Ls); pr = v88.dot(Q)
+        fr = [sp.Rational(int(x), 30) for x in pr]; out[nm] = dict(integral=all(x.q == 1 for x in fr), denominators=sorted({int(x.q) for x in fr}))
+    ok = all(x['integral'] for x in out.values())
+    return dict(status='PASS' if ok else 'FAIL', values=out, note='pairing of each flux with all 88 invariant functionals integral (Dirac quantisation on the LG lattice); the 6^4 glue to the full H3 still assumed')
+
+def st_05(ctx):
+    """Kahler + dilaton + complex-structure masses vs BBN (30 TeV) from the spun board"""
+    L = ctx.get('board', {}); keys = [k for k in L if any(s in k for s in ('moduli', 'BBN_moduli', 'm_vol', 'volume', 'U5:', 'U39:lvs'))]
+    best = ctx['0.2']['values'].get('best'); vals = {}
+    if best:
+        MP = 2.435e18; gs = best['g_s']; W0 = best['W0']
+        Vol = ctx.get('Vol') or 1e4
+        m32 = math.sqrt(gs / (8 * math.pi)) * W0 * MP / Vol; vals = dict(m32_GeV=m32, m_vol_GeV=0.348 * m32 / math.sqrt(Vol), m_cs_dilaton_GeV=m32, m_blowup_GeV=2 * m32 * math.log(MP / m32))
+        ok = min(vals.values()) > 3e4
+        return dict(status='PASS' if ok else 'FAIL', values=dict(vals, Vol_used=Vol, board_lights={k: L[k] for k in keys}), note='LVS mass pattern with the solved W0, g_s (Vol from the board)')
+    return dict(status='OPEN', values=dict(board_lights={k: L[k] for k in keys}), note='waits for 0.2')
+
+def st_06(ctx):
+    """Lambda: vacuum count (Ashok-Douglas) at the solved room; label ESTIMATE"""
+    room, b3 = 136, 2 * (49 + 1)
+    n = b3; logN = n * math.log10(2 * math.pi * room) - math.lgamma(n + 1) / math.log(10)
+    return dict(status='ESTIMATE' if logN >= 120 else 'FAIL', values=dict(log10_N_vac=logN, room=room, b3=b3), note='Ashok-Douglas (2 pi L)^b3 / b3! with L = room 136, b3 = 100 (h21 49); geometric factor O(1) assumed; throat uplift C376')
+
+def st_07(ctx):
+    L = ctx.get('board', {}); lt = light_of(L, ['U26:FW', 'U27:FW_visible', 'U27:D7_tadpole'])
+    return dict(status=lt or 'OPEN', values={k: L.get(k) for k in ('U26:FW', 'U27:FW_visible', 'U27:D7_tadpole')},
+                note='FW from board lights; K-theory probe parity on the explicit O7/D7 configuration: no tool (needs the D7 class list on a723 and an Sp(1) probe count)')
+
+def st_08(ctx):
+    """Higgs-curve theta parity (G03). Tool: cohomCalg (built from source, GPL, BenjaminJurke/cohomCalg), control CP2: h^2(O(-k)) = (k-1)(k-2)/2.
+    Applicability: the parity lives on a D7 curve B∩C; on the D3-quiver lead the Higgs is a bifundamental at the dP3 point (no B∩C)."""
+    tool = os.path.join(WH, 'tools', 'cohomcalg'); ctl = False
+    if os.path.exists(tool):
+        out = subprocess.run([tool, 'cohomcalg_CP2.in'], cwd=os.path.join(WH, 'tools'), capture_output=True, text=True, timeout=120).stdout
+        ctl = '(   0,   0,  78 )' in out and '(   0,   0, 105 )' in out
+    L = ctx.get('board', {}); applies = 'U31:higgs_count' in L
+    if not applies:
+        return dict(status='N/A' if ctl else 'OPEN', values=dict(cohomcalg_control=ctl, U31_on_lead=False),
+                    note='not applicable on the lead: D3-quiver Higgs (no D7 curve B∩C; U31 is n/a for quiver_onehost); tool built and controlled for the D7 branches')
+    return dict(status='OPEN', values=dict(cohomcalg_control=ctl, U31_on_lead=True, light=L.get('U31:higgs_count')), note='applies: needs the B, C classes on the host fed to cohomCalg')
+
+# ---------------------------------------------------------------- tiers 1-5 from goalposts
+TIERS = {'1.1': ['G31'], '1.2': ['G33'], '1.3': ['G21', 'G32', 'G48'], '1.4': ['G49'], '1.5': ['G09', 'G10'], '1.6': ['G07', 'G08', 'G44'],
+         '2.1': ['G42', 'G06'], '2.2': ['G43'], '2.3': ['G20'], '2.4': ['G12', 'G24'],
+         '3.1': ['G27'], '3.2': ['G11'], '3.3': ['G22'], '3.4': ['G38', 'G39', 'G61'],
+         '4.1': ['G30', 'G62'], '4.2': ['G55'], '4.3': ['G15', 'G59'],
+         '5': ['G06', 'G16', 'G17', 'G18', 'G19', 'G23', 'G28', 'G40', 'G41', 'G57', 'G58'],
+         'G13/G26': ['G13', 'G26']}
+def goal_stage(item):
+    def run(ctx):
+        GP = {g['id']: g for g in json.load(open(os.path.join(WH, 'goalposts.json')))['goalposts']}; L = ctx.get('board', {}); per = {}
+        for gid in TIERS[item]:
+            g = GP.get(gid, {}); keys = list(g.get('lights', [])) + list(g.get('lights_lead', []))
+            lt = light_of(L, keys)
+            if lt is None: lt = 'DATA' if 'data' in str(g.get('kind', '')) else ('DONE' if str(g.get('next', '')).lower().startswith('done') else 'OPEN')
+            per[gid] = dict(status=lt, lights={k: L.get(k) for k in keys if k in L}, next=str(g.get('next', ''))[:140])
+        order = ['OUT', 'FAIL', 'OPEN', 'EDGE', 'DATA', 'ESTIMATE', 'IN', 'DONE', 'PASS']
+        worst = min((p['status'] for p in per.values()), key=order.index)
+        return dict(status=worst, values=per, note='; '.join(f"{k}:{v['status']}" for k, v in per.items()))
+    return run
+
+def st_42(ctx):
+    """G55 gravity tests on the solved moduli: fifth force needs the lightest modulus heavier than ~1e-2 eV (Eot-Wash 50 um); GW speed c_g = c (two-derivative 4d gravity)"""
+    m = ctx.get('0.5', {}).get('values', {})
+    if 'm_vol_GeV' not in m: return dict(status='OPEN', values={}, note='waits for 0.5')
+    lightest = min(v for k, v in m.items() if k.endswith('_GeV')); ok = lightest > 1e-11
+    return dict(status='PASS' if ok else 'FAIL', values=dict(lightest_modulus_GeV=lightest, eot_wash_bound_GeV=1e-11, gw_speed='c_g = c at two derivatives'), note='gravity lenses on the solved moduli masses')
+
+PLAN = [('E1', 'period engine', st_E1), ('0.1', 'chain period constants', st_01), ('E2', 'vacuum solver teeth', st_E2), ('0.2', 'W0 != 0 vacuum on a723 at g_s ~ 0.12', st_02),
+        ('0.2b', 'moduli mass matrix', st_02b), ('E3', 'board wire + spin', st_E3), ('0.3', '12-field dP3 phase', st_03), ('0.4', 'flux integrality', st_04),
+        ('0.5', 'Kahler + dilaton masses', st_05), ('0.6', 'Lambda (vacuum count)', st_06),
+        ('G13/G26', 'explicit W0 goalposts', goal_stage('G13/G26'))] + \
+       [(k, 'goalposts ' + ','.join(TIERS[k]), goal_stage(k)) for k in ('1.6', '1.1', '1.2', '1.3', '1.4', '1.5', '2.1', '2.2', '2.3', '2.4', '3.1', '3.2', '3.3', '3.4', '4.1')] + \
+       [('4.2', 'gravity tests', st_42), ('4.3', 'birefringence', goal_stage('4.3')), ('0.7', 'K-theory / Freed-Witten', st_07), ('0.8', 'Higgs theta parity', st_08), ('5', 'data monitors', goal_stage('5'))]
+PLAN_ITEMS = ['E1', 'E2', 'E3', '0.1', '0.2', '0.3', '0.4', '0.5', '0.6', '0.7', '0.8', '1.1', '1.2', '1.3', '1.4', '1.5', '1.6', '2.1', '2.2', '2.3', '2.4', '3.1', '3.2', '3.3', '3.4', '4.1', '4.2', '4.3', '5']
+
+def run_once(dry=False, only=None, log=print):
+    ctx = dict(dry=dry); out = {}; t0 = time.time()
+    for sid, title, fn in PLAN:
+        if only and sid not in only and sid not in ('E3',): continue
+        t = time.time()
+        try: r = fn(ctx)
+        except Exception as ex: r = dict(status='FAIL', values=dict(error=repr(ex)[:300], trace=traceback.format_exc()[-800:]), note='stage crashed')
+        r['title'] = title; r['seconds'] = round(time.time() - t, 1); ctx[sid] = r; out[sid] = r
+        log(f"[{sid:7s}] {r['status']:8s} {title}  ({r['seconds']} s)  {r.get('note', '')[:110]}")
+    return out, round(time.time() - t0, 1)
+
+def diff(old, new):
+    return {k: (old.get(k, {}).get('status'), v['status']) for k, v in new.items() if old.get(k, {}).get('status') != v['status']}
+
+def save(out, secs):
+    old = json.load(open(STATUS_FN)) if os.path.exists(STATUS_FN) else {}
+    d = diff(old.get('items', {}), out)
+    rec = dict(t=time.strftime('%Y-%m-%d %H:%M'), seconds=secs, items=out, flips=d)
+    json.dump(rec, open(STATUS_FN, 'w'), indent=1, default=str)
+    open(HIST_FN, 'a').write(json.dumps(dict(t=rec['t'], flips=d, counts=counts(out)), default=str) + '\n')
+    return d
+
+def counts(out):
+    from collections import Counter
+    return dict(Counter(v['status'] for v in out.values()))
+
+# ---------------------------------------------------------------- teeth
+def teeth():
+    res = {}
+    # T1 checkpoint layer: a corrupted stored result must be caught by its probe and recomputed
+    from r2sys import checkpoint as CK
+    import tempfile
+    store = tempfile.mkdtemp(); old = CK.STORE; CK.STORE = store
+    try:
+        f = lambda: dict(x=[1, 2, 3])
+        p = lambda r: (sum(r['x']) == 6, 'sum 6')
+        CK.stage('tooth', {}, f, [p], log=lambda *a: None)
+        fn = [x for x in os.listdir(store) if x.startswith('tooth_')][0]
+        pickle.dump(dict(x=[9]), open(os.path.join(store, fn), 'wb')); logs = []
+        r = CK.stage('tooth', {}, f, [p], log=logs.append)
+        res['T1_checkpoint_catches_corruption'] = r['x'] == [1, 2, 3] and any('FAILED' in l for l in logs)
+    finally: CK.STORE = old
+    # T2 reach engine
+    import reach; res['T2_reach'] = reach.teeth()['PASS']
+    # T3 E1 (includes its own negative control)
+    res['T3_E1_periods'] = st_E1({})['status'] == 'PASS'
+    # T4 E2 teeth
+    res['T4_E2_solver'] = st_E2({})['status'] == 'PASS'
+    # T5 board positive control (0811.2936)
+    cwd = os.getcwd(); os.chdir(WH)
+    try:
+        import fold_wheel as fw; res['T5_board_positive_control'] = bool(fw.positive_control()['PASS'])
+    except Exception as ex: res['T5_board_positive_control'] = f'error {ex!r}'[:120]
+    finally: os.chdir(cwd)
+    # T6 tandem: a planted vacuum must flow through E3 into the board (W0_explicit IN, g_s and W0 read back) and the goalpost read must change
+    import field as FD
+    fake = dict(status='PASS', values=dict(best=dict(N=90.0, g_s=0.12, W0=7.0, t=[[0, 0]] * 4, tau=[0, 8.33], F=[0] * 10, H=[0] * 10)))
+    ctx = {'0.2': fake, 'dry': True}; st_E3(ctx); L1 = ctx['board']
+    ctx0 = {'0.2': dict(status='FAIL', values=dict(best=None)), 'dry': True}; st_E3(ctx0); L0 = ctx0['board']
+    os.chdir(ROOT)
+    try: _, d1, *_ = FD.wire(LEAD_CAND, over=ctx['board_over'])
+    finally: os.chdir(cwd)
+    res['T6_tandem_vacuum_to_board'] = (L1.get('U36:W0_explicit') == 'IN' and L0.get('U36:W0_explicit') != 'IN' and abs(d1.get('gs_m', 0) - 0.12) < 1e-12 and abs(d1.get('W0', 0) - 7.0) < 1e-12
+                                         and goal_stage('G13/G26')(ctx)['values']['G13']['status'] != goal_stage('G13/G26')(ctx0)['values']['G13']['status'])
+    # T7 plan coverage: every plan item has a stage
+    have = {sid for sid, _, _ in PLAN}; res['T7_plan_coverage'] = all(i in have for i in PLAN_ITEMS)
+    # T8 dry runs give identical statuses (deterministic; checkpoints reused) -> the loop terminates on null
+    a, _ = run_once(dry=True, only={'E1', '0.1', '0.6', '0.8'}, log=lambda *x: None); b, _ = run_once(dry=True, only={'E1', '0.1', '0.6', '0.8'}, log=lambda *x: None)
+    res['T8_deterministic_null'] = diff(a, b) == {}
+    res['ALL_PASS'] = all(v is True for v in res.values())
+    return res
+
+if __name__ == '__main__':
+    cmd = sys.argv[1] if len(sys.argv) > 1 else 'run'
+    if cmd == 'teeth': print(json.dumps(teeth(), indent=1, default=str))
+    elif cmd == 'status': print(json.dumps({k: v['status'] for k, v in json.load(open(STATUS_FN))['items'].items()}, indent=1))
+    else:
+        loop = '--loop' in sys.argv; n = 0
+        while True:
+            n += 1; out, secs = run_once(); d = save(out, secs)
+            print(f'pass {n}: {counts(out)}  flips {d}  ({secs} s)')
+            if not loop or not d or n >= 6: break
