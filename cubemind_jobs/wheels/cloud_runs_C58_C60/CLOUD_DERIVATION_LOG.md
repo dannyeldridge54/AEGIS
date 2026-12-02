@@ -3684,3 +3684,6 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 
 ## C367 — the centre end: two separate dP3 cycles (Danny 19:21: close those)
 - PREREG_C367: the two dP3 cycles off the O7 (divisors 4, 9) are disjoint in every phase → one collapses for the visible dP3 quiver, the other stays finite for the inflaton. 'Which dP3' retired as an assumption. PASS. Still open at the centre: the flavour knobs (quiver Yukawas from the dP3 intersection/flux data), the instanton zero modes, W0 (flux wall).
+
+## C368 — fractal test of the hexagon's three-fold rule across the families (Danny 19:22): only the charged leptons
+- PREREG_C368. Koide Q = 2/3: leptons 0.66666 (yes); up 0.889, down 0.746 (no); neutrinos 0.580 and no lightest mass can reach 2/3 (no). Dark families not on the board. The pattern is not a fractal through the families. RESULT_C368.
