@@ -3,7 +3,7 @@ import json, time, warnings, os, sys, numpy as np
 from multiprocessing import Pool
 warnings.filterwarnings('ignore'); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fluxmm as FM
-_D = np.load(sys.argv[1] if len(sys.argv) > 1 and sys.argv[1].endswith('.npz') else 'cloud_runs/C351_mirror.npz')   # mirror kappa (43 toric), c2, Kahler-cone hyperplanes, stretched-cone tip
+_D = np.load(sys.argv[1] if len(sys.argv) > 1 and sys.argv[1].endswith('.npz') else 'cloud_runs/C375_mirror.npz')   # mirror kappa (43 toric), c2, Kahler-cone hyperplanes, stretched-cone tip
 KAP, C2, H, TIP = _D['kap'], _D['c2'], _D['H'], _D['tip']
 _G = json.load(open('cloud_runs/C375_gv.json')); GQ, GN = np.array(_G['Q'], float), np.array(_G['N'], float); CONE = 0.5
 WIN = json.load(open('cloud_runs/C351_windows.json')); BUDGET = 20*60; B = 120

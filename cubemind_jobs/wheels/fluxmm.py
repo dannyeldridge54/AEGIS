@@ -46,8 +46,14 @@ def newton(m, f, h, z0, iters=40, eps=1e-7, cap=0.3, tol=1e-10):
         zz = (za[:, None, :] + E[None]).reshape(b*2*n, n)
         Dp = m.eqs(zz, np.repeat(fa, 2*n, 0), np.repeat(ha, 2*n, 0))[0].reshape(b, 2*n, n)
         J = (np.concatenate([Dp.real, Dp.imag], 2) - g[:, None, :]).transpose(0, 2, 1)/eps
+        bad = ~(np.isfinite(J).all((1, 2)) & np.isfinite(g).all(1))   # C375: a row that ran out of the region (instanton series diverging) is dropped, never crashes the batch
+        if bad.any(): act[idx[bad]] = False; J[bad] = np.eye(2*n); g[bad] = 0.0
         try: step = np.linalg.solve(J, g[..., None])[..., 0]
-        except np.linalg.LinAlgError: step = np.stack([np.linalg.lstsq(J[i], g[i], rcond=None)[0] for i in range(b)])
+        except np.linalg.LinAlgError:
+            step = np.zeros_like(g)
+            for i in range(b):
+                try: step[i] = np.linalg.lstsq(J[i], g[i], rcond=None)[0]
+                except np.linalg.LinAlgError: act[idx[i]] = False
         capb = cap*np.maximum(1.0, np.abs(za).max(1, keepdims=True))   # C351 D1: the step cap scales with |z| (data: |Im z| ~ 150 at the cone tip, a fixed 0.3 cap could not move)
         nr = np.linalg.norm(step, axis=1, keepdims=True); step = np.where(nr > capb, step*capb/np.maximum(nr, 1e-300), step)
         step[done] = 0; z[idx] = za - (step[:, :n] + 1j*step[:, n:])
@@ -72,8 +78,8 @@ class MMI(MM):
     KMAX = 30
     def __init__(self, kap, c2, chi, Q, NQ):
         super().__init__(kap, c2, chi); self.Q = np.asarray(Q, float); self.NQ = np.asarray(NQ, float); self.kk = np.arange(1, self.KMAX + 1)
-    def _li(self, x, s):   # x: (B, nq) complex, |x| < 1
-        return np.sum(x[..., None]**self.kk/self.kk**s, -1)
+    def _li(self, x, s):   # x: (B, nq) complex; the series needs |x| < 1 - outside it the value is set to NaN so the row is dropped (never silently wrong)
+        r = np.sum(x[..., None]**self.kk/self.kk**s, -1); return np.where(np.abs(x) < 0.95, r, np.nan)
     def inst_size(self, z):
         x = np.exp(2j*np.pi*(z @ self.Q.T)); return np.abs(x).max(1) if x.size else np.zeros(len(z))
     def parts(self, z):
