@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_lbu",
- "seconds": 4.0,
+ "seconds": 1.0,
  "evals": 133,
  "start": {
   "phi": 37.66797858992885,

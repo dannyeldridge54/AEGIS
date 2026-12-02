@@ -47,13 +47,14 @@ def shells(links, middle, n=6):
         out.append(sorted(nxt)); seen |= nxt; ring = nxt
     return out
 
-def run(cand='quiver_onehost_lbu', state_file='cloud_runs/C191_fitall_quiver_onehost_lbu.json', out='cloud_runs/C347_cube.json'):
+def run_serial(cand='quiver_onehost_lbu', state_file='cloud_runs/C191_fitall_quiver_onehost_lbu.json', out='cloud_runs/C347_cube.json', only=None):
     from sieve import core as CO, axes as AX, stepper as SP
     C = CO.Core(); st = json.load(open(state_file))['state']; e0 = C.evaluate(cand, st); v0 = {k: e0['dials'][k] for k in DARK if isinstance(e0['dials'].get(k), (int, float))}
     knobs = [k for k, x in sorted(st.items()) if k.startswith('knob_') and k not in AX.SKIP and isinstance(x, (int, float)) and x != 0]
     words = [''] + [''.join(w) for d in range(1, DEPTH + 1) for w in itertools.product('SFT', repeat=d)]
     res = dict(record_dark=v0, orientations={}); seen_states = {}
     for w in words:
+        if only is not None and (w or 'I') not in only: continue
         v = orient(v0, w); glob0 = {k: (v[k]/v0[k] if v0[k] else 1.0) for k in v0}
         sig = json.dumps({k: round(x, 12) for k, x in sorted(v.items())})
         if sig in seen_states: res['orientations'][w or 'I'] = dict(same_as=seen_states[sig]); continue
@@ -77,6 +78,26 @@ def run(cand='quiver_onehost_lbu', state_file='cloud_runs/C191_fitall_quiver_one
             res['orientations'][w or 'I']['refit'] = dict(score_before=ev0['score'], score_after=ev['score'], not_in_after=sorted(k for k, x in ev['lights'].items() if x != 'IN'),
                                                           most_moved=[(k, round(math.exp(m), 4)) for m, k in moved if m > 1e-6], evals=P.nevals)
         C.glob = {}
+    if out: json.dump(res, open(out, 'w'), indent=1, default=float)
+    return res
+
+def _job(args): return run_serial(args[0], args[1], None, set(args[2]))
+def run(cand='quiver_onehost_lbu', state_file='cloud_runs/C191_fitall_quiver_onehost_lbu.json', out='cloud_runs/C347_cube.json'):
+    """C359 speed: the distinct orientations are independent - split across every core, then merged (same_as links rebuilt here)"""
+    from multiprocessing import get_context
+    from sieve import core as CO
+    C = CO.Core(); st = json.load(open(state_file))['state']; e0 = C.evaluate(cand, st); v0 = {k: e0['dials'][k] for k in DARK if isinstance(e0['dials'].get(k), (int, float))}
+    words = [''] + [''.join(w) for d in range(1, DEPTH + 1) for w in itertools.product('SFT', repeat=d)]; seen, same, distinct = {}, {}, []
+    for w in words:
+        sig = json.dumps({k: round(x, 12) for k, x in sorted(orient(v0, w).items())})
+        if sig in seen: same[w or 'I'] = seen[sig]
+        else: seen[sig] = w or 'I'; distinct.append(w or 'I')
+    n = min(os.cpu_count() or 2, len(distinct)); groups = [distinct[i::n] for i in range(n)]
+    with get_context('fork').Pool(n) as P: parts = P.map(_job, [(cand, state_file, g) for g in groups])
+    res = dict(record_dark=parts[0]['record_dark'], orientations={})
+    for w in [x or 'I' for x in words]:
+        if w in same: res['orientations'][w] = dict(same_as=same[w])
+        else: res['orientations'][w] = next(p['orientations'][w] for p in parts if w in p['orientations'])
     json.dump(res, open(out, 'w'), indent=1, default=float); return res
 
 def teeth():
