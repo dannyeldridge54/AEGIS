@@ -3744,3 +3744,6 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 - Twin-first reach: 1704 -> 662 hosts with two disjoint dP3 (a723 included: 3 pairs). Weights rule: 0 overlap with W0; per-point orbit pass
   (chain points, D4): 112 twin hosts have a W0-direct symmetric point. Calibration: N x g_s = 31.0 (76d8), 33.9 (w1-2-4-6-11, Q(sqrt-2)).
 - R6 running: O7 compatible with a W0 point, twin pair off the O7, room.
+- C400 pricing rule: N_flux x g_s = phi(n) n / (2 |g|) (n = order of Omega's character at the point, g = Gauss sum of the CM character).
+  Fitted on 76d8 (31.0) and w1-2-4-6-11 (33.9); predicted blind for ee57c8774a1b P5 (n 12): q_min 24, Q(i) -> 12.0; press gave 24 / 12.0 exactly.
+  The 30-50 min lattice press is no longer needed to price a host (kept for the final winner).

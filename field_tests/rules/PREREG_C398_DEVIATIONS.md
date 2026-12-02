@@ -8,3 +8,4 @@ D4 (screen correction, found by R5 on 7a634b246249): the weights-only test reads
 Fermat-type points. At chain points Omega's character order on G_max can differ (7a63: 70 vs d = 15; a723: 20 vs 30). The decisive test is per
 symmetric point on the true orbit (host_scan2: omega_order, forbidden set from the Milnor ring). R5 now re-scans the 14 surviving (host, flip)
 pairs point by point and presses only W0-direct points; the press takes its CM character from that point's own orbit.
+PREDICTION (written before the run, 15:2x): ee57c8774a1b P5: q_min = phi(12)*12/2 = 24; N*g_s = 24/sqrt|disc|
