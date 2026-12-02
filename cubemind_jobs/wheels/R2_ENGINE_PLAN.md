@@ -58,3 +58,12 @@
 3. Deliver to the PC job folder (cm_r2_flux), replacing the old task list. Lock PREREG_C383.
 4. Next kinds (each: lock -> teeth -> golden -> deliver): `periods` (LG-point Gamma series, hep-th/9308005) -> `flux_fit` (N_flux, g_s, W0 at
    the passing point P3) -> `higher_order` (cubic/quartic for leftover moduli) -> `lefschetz` (cloud, CYTools: h21_- of the twisted 6, Q_D3).
+
+## Load reduction (research loop 2 Dec 11:21, 5 rounds to null) — the lighter plan
+| Step | Before | Lighter route found | Source |
+|---|---|---|---|
+| 1 h21_- 35 vs 36, twisted 6 | CYTools Lefschetz on the resolved host (cloud only) | LG-orbifold twisted-sector states with their symmetry phases: a sign flip acts as (-1)^l per state - pure algebra, same engine, PC-capable; cross-check by the LG-orientifold counting of 2606.28511 | hep-th/9311127, 2606.28511 |
+| 2 periods / integral basis at P1 | numerical periods or LCS continuation | closed-form Gamma-function central charges at the LG-orbifold point (integral lattice via the Gamma class); local-basis Hodge splitting on the symmetric locus, no continuation from LCS; chain-type Gamma integral structure for the blocks (Thom-Sebastiani) | 2003.00182, 2503.00272, 2101.11373 |
+| 3 meet in the middle | random / anchored search over ~100 flux numbers | P1 with the board's y3 flip keeps only 4 invariant flux directions -> a ~20-integer lattice: enumerate exactly up to N_flux 88 (no ML needed); rank candidates by quadratic flux invariants (classifier recovering 47 % of SUSY solutions in the top 5 %); CVAE top-down generation kept as a fallback | 2610.30273 (code: github.com/Hamada-Yuta/FluxVacuaSearch), 2506.22551 |
+| 4 the 4 massless | open | order-by-order (cubic, quartic) on a 4-field system, recipe that fully stabilised 2^6 | 2406.03435, 2407.16756 |
+Caveats carried: a symmetric fixed locus is not automatically a SUSY vacuum (2503.00272); g_s,min ~ c/N^alpha on orbifolds (2404.18995) - g_s = 0.121 is not excluded at N ~ 10-90.
