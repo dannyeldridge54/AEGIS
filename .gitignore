@@ -71,3 +71,5 @@ tools/ramsey/circ
 tools/ramsey/glue4
 tools/ramsey/hcount
 cubemind_jobs/wheels/cloud_runs/ring_cache/
+cubemind_jobs/wheels/cloud_runs/.ruler_*
+cubemind_jobs/wheels/live_board.sqlite
