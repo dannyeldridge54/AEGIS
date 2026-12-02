@@ -1,6 +1,8 @@
 """C381 — orientifold involutions at the invertible point. Locked: field_tests/rules/PREREG_C381_INVOLUTIONS.md. Reuses r2_interior."""
 import json, itertools, random
 from fractions import Fraction as Fr
+import os
+os.environ.setdefault("SYMPY_GROUND_TYPES", "python")   # python-flint makes sympy switch backends, which breaks Poly.monoms(order=...)
 import sympy as sp
 import r2_interior as R
 

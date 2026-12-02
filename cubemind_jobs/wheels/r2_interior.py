@@ -8,6 +8,8 @@ Mass matrix with G_SL-invariant flux: M_ab = sum_{c inv} f_c C_abc (special geom
 usage: python r2_interior.py [teeth|run]"""
 import sys, json, itertools, random
 from fractions import Fraction as Fr
+import os
+os.environ.setdefault("SYMPY_GROUND_TYPES", "python")   # python-flint makes sympy switch backends, which breaks Poly.monoms(order=...)
 import sympy as sp
 
 
