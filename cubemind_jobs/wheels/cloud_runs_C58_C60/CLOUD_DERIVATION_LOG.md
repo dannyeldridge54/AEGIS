@@ -3760,3 +3760,8 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 - Board candidate quiver_ead26 (one-host recipe on ead26cec502d:x0): IN 81 / EDGE 18 / OUT 49 vs lead quiver_onehost IN 105 / EDGE 15 / OUT 28.
   U82 vac_point + vac_budget turn IN; the losses root in the host geometry: no trivial 2-cycle at its dP3 (Y_massless_clean 0: hypercharge has no
   massless home), no O7-swapped pair. dP3 shrinkable (Vol/tau^1.5 ~ 8e12). Gates folded into the reach (C402): hypercharge cycle + shrinkable dP3.
+- C402 tree verdict: budget margin = room - 48 (two quiver walls) - N(g_s 0.12). Exact costs: ead26 g_s >= 0.079, 63d6 >= 0.128, efd7 >= 0.39.
+  Hypercharge gate (trivial 2-cycle at a dP3): lead a723 has 1; ead26 / 63d6 / efd7 have 0. Over all 126 twin+W0 rings: 8 pairs with a hypercharge
+  cycle, none with both a twin off the O7 and room >= 48 + N. Room ~ 2.4 h21 + 3 (best flip, corr 0.72, 82 hosts).
+  => On the W0-direct family the four needs (W0 at the point, twin, hypercharge, budget) never meet. The particle-carrying hosts sit at high h21
+  (large room) where W0 needs the off-point (combined) vacuum, as on the lead host. Next reach: twin + hypercharge + room hosts, combined vacuum priced.
