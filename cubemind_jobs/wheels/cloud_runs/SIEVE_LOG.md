@@ -2130,3 +2130,29 @@
 - background cmb_slow: cached or queued
 - drift check: none
 - timing build 1.5s parity 1.8s fit 5.9s intake 0.0s report+map 9.0s dissect 2.0s lens 0.5s inventory 1.3s bookkeeping 23.2s controls 2.6s sieve tests 32.5s teeth 5.1s total 94.5s
+
+## SIEVE cycle 2026-12-02 03:09
+- PARITY PASS / SIGN PASS
+- quiver_onehost_lbu: score 8 (island holds); not IN ['U43:neutron_lifetime_beam', 'U63:scalar_axion']; chi2/dof 1.25 (p 0.18); n_eff 9; dead 14
+- quiver_onehost: score 60 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U57:cores', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.52 (p 0.055); n_eff 12; dead 23
+- quiver_onehost_bu: score 72 (island holds); not IN ['U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U4:n_s', 'U53:a2_a3_meet', 'U57:cores', 'U63:scalar_axion', 'U72:lyman_alpha', 'U76:cmb_spectra']; chi2/dof 2.39 (p 0.0002); n_eff 11; dead 19
+- quiver_mirror: score 152 (island holds); not IN ['U29:breaking_during_inflation', 'U36:matter_asymmetry', 'U39:lvs_barrier', 'U39:r_prediction', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_CP', 'U42:nu_split', 'U42:up_masses', 'U55:knob_down', 'U55:knob_lepton', 'U55:knob_up', 'U63:scalar_axion', 'U76:cmb_spectra']; chi2/dof 1.55 (p 0.051); n_eff 13; dead 17
+- lens: 14 cells, 0 Holm hits
+- inventory: 
+- bookkeeping for 4 of 4 candidates (the rest unchanged)
+- controls 45 PASS
+- sieve tests FAILED to run: in
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/claude/wheels/sieve/tests.py", line 329, in <module>
+    res[name] = dict(PASS=bool(ok), seconds=sec, info=info); print(name, 'PASS' if ok else 'FAIL', sec, 's', str(info)[:300], flush=True)
+    ^^^
+NameError: name 'res' is not defined
+
+- TEETH: all PASS
+- background cmb: cached or queued
+- background poles: started (inputs changed)
+- background explorer: started (inputs changed)
+- background mcmc: cached or queued
+- background cmb_slow: cached or queued
+- drift check: none
+- timing build 1.6s parity 2.8s fit 5.6s intake 0.0s report+map 8.0s dissect 1.9s lens 0.5s inventory 1.3s bookkeeping 12.4s controls 2.1s sieve tests 5.5s teeth 4.8s total 56.7s
