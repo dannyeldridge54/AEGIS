@@ -85,7 +85,7 @@ Counts: {'walls': 35, 'uncontained': 4, 'containers': {'open': 37, 'empty': 1}, 
 
 ## Assumption dials: ['beta_calibrated', 'cS', 'c_H', 'c_tree', 'rho_w']
 ## Targets: ['KL_bound', 'N_star', 'vol_balance_max']
-## Unwired: ['infl_Nstar', 'loop_a', 'loop_lambda']
+## Unwired: ['coupled_de', 'infl_Nstar', 'loop_a', 'loop_lambda']
 
 ## Goalposts still open
 - G01 3 families, no exotics: ['U30:PS_to_SM_library']

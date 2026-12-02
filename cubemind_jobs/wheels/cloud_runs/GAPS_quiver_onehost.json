@@ -727,6 +727,7 @@
    "vol_balance_max"
   ],
   "unwired": [
+   "coupled_de",
    "infl_Nstar",
    "loop_a",
    "loop_lambda"
