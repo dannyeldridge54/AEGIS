@@ -68,36 +68,52 @@ def st_01(ctx):
     return dict(status='PASS' if ok else 'FAIL', values=dict(lead_blocks=['(4,15)', '(2,5)', '(10,)']), note='chain period constants from E1 (bilinear teeth on the lead blocks)')
 
 def _vacuum_search():
+    """C411 pipeline: aim (Hodge-short H, ISD F rounded) -> SL(2,Z) canonical -> linear-shift prefilter (2501.03984) -> order-12 screen ->
+    order-36 press with order-30 truncation; exhaustive rounds with fresh targets until a round adds no new controlled vacuum (max 5)."""
     import e2_vacuum as EV, numpy as np
     from multiprocessing import Pool
-    cf = os.path.join(R2, 'checkpoints', 'C407_candidates.pkl')
-    if os.path.exists(cf): C = pickle.load(open(cf, 'rb'))['C']
-    else:
-        rng = np.random.default_rng(407); targets = []
-        for rad in (0.0, 0.3, 0.7, 1.2):
-            for _ in range(1 if rad == 0 else 6):
-                t0 = rng.normal(size=4) + 1j * rng.normal(size=4); t0 = t0 / np.abs(t0).max() * rad if rad else np.zeros(4, complex)
-                for a in (0.0, 0.5):
-                    for gs in (0.10, 0.12, 0.15): targets.append((t0, (a, 1 / gs)))
-        C = EV.gather(targets); pickle.dump(dict(targets=targets, C=C), open(cf, 'wb'))
     from r2sys.checkpoint import stage
-    EV.Periods(order=12); EV.Periods(order=30); EV.Periods(order=36)                # build the series checkpoints once, before the pool
-    def screen():
-        with Pool(os.cpu_count()) as pool: return [h for h in pool.map(EV.screen_pair, [(k, v[0], v[1]) for k, v in C.items()], chunksize=50) if h]
-    hits = stage('C407_screen', dict(n=len(C), v=2), screen)
-    with Pool(os.cpu_count()) as pool: res = pool.map(EV.press_hit, hits, chunksize=2)
-    return [r for r in res if r]
+    EV.periods_cached(12); EV.periods_cached(30); EV.periods_cached(36)
+    cf = os.path.join(R2, 'checkpoints', 'C407_candidates.pkl'); C0 = pickle.load(open(cf, 'rb'))['C']
+    seen, sols, rounds = set(), [], []
+    def vkey(s): return (round(s['N']), round(s['g_s'], 6), round(s['W0'], 6))
+    for rnd in range(5):
+        C = C0 if rnd == 0 else stage('C411_gather', dict(round=rnd), lambda: EV.gather(EV.new_targets(411 + rnd)))
+        can = {}
+        for k, v in C.items():
+            c = EV.canon_sl2z(k[:10], k[10:])
+            if c in seen: continue
+            if c not in can or v[2] < can[c][2]: can[c] = v
+        seen |= set(can)
+        def work():
+            with Pool(os.cpu_count()) as pool:
+                pre = [x for x in pool.map(EV.prefilter_pair, [(k, v[0], v[1]) for k, v in can.items()], chunksize=50) if x]
+                hits = [h for h in pool.map(EV.screen_pair, pre, chunksize=20) if h]
+                return dict(n=len(can), pre=len(pre), hits=len(hits), sols=[r for r in pool.map(EV.press_hit, hits, chunksize=2) if r])
+        R = stage('C411_round', dict(round=rnd, n=len(can)), work)
+        before = {vkey(s) for s in sols if s['trunc'] is not None and s['trunc'] < WINDOW['trunc_max']}
+        sols += R['sols']
+        after = {vkey(s) for s in sols if s['trunc'] is not None and s['trunc'] < WINDOW['trunc_max']}
+        rounds.append(dict(round=rnd, candidates=R['n'], prefiltered=R['pre'], screened=R['hits'], new_controlled=len(after - before)))
+        if rnd > 0 and not (after - before): break
+    return dict(sols=sols, rounds=rounds)
 
 def st_02(ctx):
     from r2sys.checkpoint import stage
     import e2_vacuum as EV
-    sols = stage('C407_vacuum_search', dict(window='v2', order=36), _vacuum_search)
+    SR = stage('C411_vacuum_search', dict(window='v3', order=36), _vacuum_search); sols = SR['sols']
     def good(s): return s['trunc'] is not None and s['trunc'] < WINDOW['trunc_max'] and s['resid'] < WINDOW['resid_max'] and s['g_s'] and s['W0'] > 1e-6
     valid = [s for s in sols if good(s)]
     inwin = sorted([s for s in valid if WINDOW['gs'][0] <= s['g_s'] <= WINDOW['gs'][1] and 0 < s['N'] <= WINDOW['N_max']], key=lambda s: (s['N'], -s['W0']))
     closest = sorted(valid, key=lambda s: (abs(s['g_s'] - 0.12) / 0.12 + max(0, s['N'] - WINDOW['N_max']) / WINDOW['N_max']))[:5]
     best = inwin[0] if inwin else None
-    v = dict(n_candidates=len(sols), n_controlled=len(valid), n_in_window=len(inwin), best=best, closest=closest[:3],
+    import numpy as np
+    uniq = {(round(s['N']), round(s['g_s'], 6), round(s['W0'], 6)): s for s in inwin}
+    W0s = sorted(s['W0'] for s in uniq.values())
+    v = dict(n_candidates=len(sols), n_controlled=len(valid), n_in_window=len(inwin), n_distinct_in_window=len(uniq), rounds=SR['rounds'],
+             W0_quartiles=[float(np.percentile(W0s, q)) for q in (0, 25, 50, 75, 100)] if W0s else None,
+             N_hist={int(n): sum(1 for s in uniq.values() if round(s['N']) == n) for n in sorted({round(s['N']) for s in uniq.values()})},
+             best=best, closest=closest[:3],
              gs_range=[min((s['g_s'] for s in valid), default=None), max((s['g_s'] for s in valid), default=None)],
              N_min_controlled=min((s['N'] for s in valid), default=None))
     if best:
@@ -119,9 +135,12 @@ def st_02b(ctx):
     hi = stage('C410_offsector', dict(F=best['F'], H=best['H'], order=18), lambda: EV.offsector_mass(best, order=18))
     lo = stage('C410_offsector', dict(F=best['F'], H=best['H'], order=14), lambda: EV.offsector_mass(best, order=14))
     conv = abs(hi['min_over_max'] - lo['min_over_max']) < 0.05 * max(hi['min_over_max'], 1e-12) if hi['min_over_max'] else False
+    import numpy as np
+    tk = np.array(hi['takagi']); n_flat = int((tk < 1e-6 * tk.max()).sum()) if len(tk) else 0
     ok = v.get('isolated') and hi['all_massive'] and conv and hi['n_polynomial_moduli'] == 36
-    return dict(status='PASS' if ok else 'FAIL', values=dict(sym_isolated=v.get('isolated'), **{k: hi[k] for k in ('n_polynomial_moduli', 'n_invariant', 'n_noninvariant', 'min_over_max', 'all_massive')},
-                converged=bool(conv), takagi_low=hi['takagi'][:4]), note='36 = 4 invariant + 32 non-invariant polynomial moduli; non-polynomial (twisted) moduli, if any, not covered')
+    st = 'PASS' if ok else ('EDGE' if v.get('isolated') and conv and n_flat > 0 else 'FAIL')     # 2406.03435: quadratic-order flat directions can be fixed at higher order
+    return dict(status=st, n_flat_quadratic=n_flat, values=dict(sym_isolated=v.get('isolated'), **{k: hi[k] for k in ('n_polynomial_moduli', 'n_invariant', 'n_noninvariant', 'min_over_max', 'all_massive')},
+                converged=bool(conv), n_flat_quadratic=n_flat, takagi_low=hi['takagi'][:4]), note='36 = 4 invariant + 32 non-invariant polynomial moduli; non-polynomial (twisted) moduli, if any, not covered')
 
 def st_E3(ctx):
     """board wire: solved vacuum -> vacuum_reach.json + lead master (W0, g_s, W0_from flux) -> spin the lead candidate"""
@@ -303,6 +322,18 @@ def teeth():
     # T8 dry runs give identical statuses (deterministic; checkpoints reused) -> the loop terminates on null
     a, _ = run_once(dry=True, only={'E1', '0.1', '0.6', '0.8'}, log=lambda *x: None); b, _ = run_once(dry=True, only={'E1', '0.1', '0.6', '0.8'}, log=lambda *x: None)
     res['T8_deterministic_null'] = diff(a, b) == {}
+    # T9 SL(2,Z) canonical form invariant along tau -> tau + n and under overall sign
+    import e2_vacuum as EV, numpy as np
+    rng = np.random.default_rng(9); okc = True
+    for _ in range(20):
+        F, H = rng.integers(-5, 6, 10), rng.integers(-3, 4, 10)
+        if not H.any(): continue
+        c = EV.canon_sl2z(F, H); okc &= all(EV.canon_sl2z(F + n * H, H) == c and EV.canon_sl2z(-(F + n * H), -H) == c for n in (-3, -1, 2, 5))
+    res['T9_sl2z_canonical'] = bool(okc)
+    # T10 the linear prefilter never drops a pair the full screen accepts (sample of 60 stored candidates)
+    C = pickle.load(open(os.path.join(R2, 'checkpoints', 'C407_candidates.pkl'), 'rb'))['C']; ks = list(C)[::max(1, len(C) // 60)][:60]
+    lost = [k for k in ks if EV.screen_pair((k, C[k][0], C[k][1])) and not EV.prefilter_pair((k, C[k][0], C[k][1]))]
+    res['T10_prefilter_loses_no_hit'] = not lost
     res['ALL_PASS'] = all(v is True for v in res.values())
     return res
 

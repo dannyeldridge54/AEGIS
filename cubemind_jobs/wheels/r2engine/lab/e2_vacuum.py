@@ -308,3 +308,36 @@ def offsector_mass(sol, order=24):
     sv = np.linalg.svd(DD, compute_uv=False)
     return dict(n_polynomial_moduli=len(allD), n_invariant=len(inv), n_noninvariant=n, takagi=sorted(sv.tolist()),
                 min_over_max=float(sv.min() / sv.max()) if n else None, all_massive=bool(n and sv.min() > 1e-6 * sv.max()))
+
+# ---------------- C411 search upgrades (2501.03984 linear prefilter + exhaustive resampling; SL(2,Z) canonical fluxes) ----------------
+def canon_sl2z(F, H):
+    """tau -> tau + n maps (F, H) -> (F + n H, H): canonical representative = smallest |F + n H| (ties: lexicographic), then overall sign"""
+    F, H = np.asarray(F, float), np.asarray(H, float)
+    hh = H @ H
+    n0 = -round(float(F @ H / hh)) if hh else 0
+    best = min((tuple((F + n * H).astype(int)) for n in (n0 - 1, n0, n0 + 1)), key=lambda f: (sum(x * x for x in f), f))
+    k = best + tuple(H.astype(int)); km = tuple(-x for x in k)
+    return min(k, km)
+
+def linear_predict(V, F, H, t0, tau0, h=1e-6):
+    """one Newton step from the seed (finite-difference Jacobian, 11 evaluations): predicted (t, tau) and the residual at the seed"""
+    m = V.m; x0 = np.concatenate([np.real(t0), np.imag(t0), [tau0.real, tau0.imag]])
+    r0 = V.eqs(x0, F, H); J = np.array([(V.eqs(x0 + e, F, H) - r0) / h for e in np.eye(len(x0)) * h]).T
+    dx = np.linalg.lstsq(J, -r0, rcond=None)[0]; x = x0 + dx
+    return x[:m] + 1j * x[m:2 * m], complex(x[-2], x[-1]), float(np.abs(r0).max())
+
+def prefilter_pair(args):
+    """drop a candidate whose predicted vacuum is far outside the window (generous margins: |t| < 1.3, g_s 0.05-0.3)"""
+    k, t0, tau0 = args
+    V = Vacuum(periods_cached(12)); F, H = np.array(k[:10], float), np.array(k[10:], float)
+    t, tau, r0 = linear_predict(V, F, H, np.asarray(t0, complex), complex(tau0))
+    if tau.imag <= 0: return None
+    gs = 1 / tau.imag
+    return (k, t0, tau0) if (np.abs(t).max() < 1.3 and 0.05 <= gs <= 0.3) else None
+
+def new_targets(seed, n=30):
+    rng = np.random.default_rng(seed); out = []
+    for _ in range(n):
+        rad = rng.uniform(0, 0.9); t0 = rng.normal(size=4) + 1j * rng.normal(size=4); t0 = t0 / np.abs(t0).max() * rad
+        out.append((t0, (rng.uniform(0, 1), 1 / rng.uniform(0.10, 0.15))))
+    return out
