@@ -16,7 +16,7 @@ def scan_point(terms, w_in, d_in, flip):
     for i, a, j in terms:
         E[i][i] = a
         if j is not None: E[i][j] = 1
-    o7_ok = all(row[flip] % 2 == 0 for row in E)                      # REACH 1: W even in the flipped variable
+    o7_ok = True if flip < 0 else all(row[flip] % 2 == 0 for row in E)   # REACH 1: W even in the flipped variable (flip < 0: Omega test only)
     if not o7_ok: return dict(O7_compatible=False)
     Ei = sp.Matrix(E).inv(); Einv = [[Fr(int(sp.fraction(Ei[i, j])[0]), int(sp.fraction(Ei[i, j])[1])) for j in range(n)] for i in range(n)]
     def ch(K1): return tuple(sum(Fr(K1[i]) * Einv[i][j] for i in range(n)) % 1 for j in range(n))   # character = values on the n generators
@@ -40,6 +40,7 @@ def scan_point(terms, w_in, d_in, flip):
     induced = len(Fb) * 2 == len(us) and 'mult' not in ty.values() and all((a * b) % o in Fb for a in Fb for b in Fb)
     out = dict(O7_compatible=True, mu=sum(len(v) for v in chmap.values()), omega_order=o, omega_hodge={k: sum(1 for t in ty.values() if t == k) for k in (1, 2, 3, 4)},
                forbidden=Fb, W0_direct=induced)
+    if flip < 0: return out
     seen, ind = set(), []                                                # PRESS: induced W0 = 0 base orbits among sigma-odd J-trivial characters
     for c, v in chmap.items():
         if c in seen or len(v) != 1 or v[0][0].denominator != 1 or v[0][1][flip] % 2: continue

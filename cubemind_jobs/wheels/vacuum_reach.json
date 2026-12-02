@@ -1,0 +1,21 @@
+{
+ "_doc": "C399 measuring tools (folded from C392-C398). Per (host:O7): vac_w0_point = 1 if an exact ISD flux with W0 != 0 exists AT a symmetric point (orbit CM test + press); vac_twin = 1 if the geometry carries the visible/dark twin (O7-swapped pair or two disjoint dP3); vac_N_gs = N_flux x g_s of the cheapest measured W0 != 0 vacuum (exact lattice). Sources in each entry.",
+ "a723d5aa1c7b:x2": {
+  "vac_w0_point": 0,
+  "vac_twin": 1,
+  "vac_N_gs": 60.0,
+  "src": "C393 no-go at P1-P4; C394 combined vacuum near P1 (base 50 + Omega 10 per unit Im tau); twin: swapped dP1 pair + disjoint dP3 (C367)"
+ },
+ "76d81854c6a2:x3": {
+  "vac_w0_point": 1,
+  "vac_twin": 0,
+  "vac_N_gs": 30.98,
+  "src": "C398 R5 press at P1 (Q(sqrt-15), T^2 = -15, definite); no swapped pair, one dP3"
+ },
+ "adf9c88ce30c:x1": {
+  "vac_w0_point": 0,
+  "vac_twin": 0,
+  "vac_N_gs": -1.0,
+  "src": "C396 P1: not induced, no induced base orbit; N_gs not measured (-1) ; twin from C399 twin pass (2 disjoint dP3): no"
+ }
+}

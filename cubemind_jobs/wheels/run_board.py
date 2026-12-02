@@ -18,4 +18,11 @@ if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] != 'none':
     for d in ds:
         for k in ('fold_h21m', 'bulk_min', 'room_left', 'fold_room_whitney'):
             if k in d and not isinstance(d[k], str): vals.setdefault(k, d[k])
-    print(json.dumps(vals))
+    for d in ds:
+        for k in ('vac_w0_point', 'vac_twin', 'vac_N_gs', 'gs_m'):
+            if k in d and not isinstance(d[k], str): vals.setdefault(k, d[k])
+    try:
+        import live_board as LB
+        vals['U82'] = LB.u82(vals.get('vac_w0_point', 0.0), vals.get('vac_twin', 0.0), vals.get('vac_N_gs', -1.0), vals.get('room_left', 0.0), vals.get('gs_m', 0.12))
+    except Exception as ex: vals['U82'] = 'error ' + repr(ex)[:80]
+    print(json.dumps(vals, default=str))
