@@ -1,0 +1,63 @@
+{
+ "done": 8,
+ "of": 8,
+ "seconds": 460,
+ "runs": [
+  {
+   "tag": "probe g_s=0.05 th=0.125 s=1.5",
+   "cands": 8,
+   "held_max": 0.0006354529589752481,
+   "found": [],
+   "sec": 113.9
+  },
+  {
+   "tag": "probe g_s=0.05 th=0.25 s=1.0",
+   "cands": 8,
+   "held_max": 0.0007465197366518657,
+   "found": [],
+   "sec": 116.7
+  },
+  {
+   "tag": "probe g_s=0.121 th=0.25 s=1.0",
+   "cands": 8,
+   "held_max": 0.00026167460224636323,
+   "found": [],
+   "sec": 117.0
+  },
+  {
+   "tag": "probe g_s=0.121 th=0.125 s=1.5",
+   "cands": 8,
+   "held_max": 0.0005792262150067625,
+   "found": [],
+   "sec": 114.4
+  },
+  {
+   "tag": "probe g_s=0.25 th=0.25 s=1.0",
+   "cands": 8,
+   "held_max": 0.007524822839330146,
+   "found": [],
+   "sec": 112.9
+  },
+  {
+   "tag": "probe g_s=0.25 th=0.125 s=1.5",
+   "cands": 8,
+   "held_max": 0.00018061695307316147,
+   "found": [],
+   "sec": 114.0
+  },
+  {
+   "tag": "probe g_s=0.5 th=0.25 s=1.0",
+   "cands": 8,
+   "held_max": 0.041733698013812576,
+   "found": [],
+   "sec": 116.3
+  },
+  {
+   "tag": "probe g_s=0.5 th=0.125 s=1.5",
+   "cands": 8,
+   "held_max": 0.002311448740688688,
+   "found": [],
+   "sec": 115.3
+  }
+ ]
+}

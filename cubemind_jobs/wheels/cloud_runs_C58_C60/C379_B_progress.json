@@ -1,0 +1,301 @@
+{
+ "done": 12,
+ "of": 12,
+ "seconds": 1910,
+ "runs": [
+  {
+   "tag": "B cap=(89, 300) th=0.25 s=1.0",
+   "held_max": null,
+   "found": [],
+   "sec": null,
+   "error": null
+  },
+  {
+   "tag": "B cap=(89, 300) th=0.125 s=1.0",
+   "held_max": null,
+   "found": [],
+   "sec": null,
+   "error": null
+  },
+  {
+   "tag": "B cap=(89, 300) th=0.125 s=1.5",
+   "held_max": 0.9323230268975988,
+   "found": [
+    {
+     "N": 115.0,
+     "gs": Infinity,
+     "W0": 1619.4378592092971,
+     "em": -4.957863690062056e+20,
+     "cone": -10811472.400975812,
+     "control": 0.0,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    },
+    {
+     "N": 115.0,
+     "gs": 1.597988834453243e-08,
+     "W0": 111361.5251680858,
+     "em": 1.8742823232417262e+23,
+     "cone": -94229830.86051145,
+     "control": 0.0,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    },
+    {
+     "N": 115.0,
+     "gs": Infinity,
+     "W0": 418.7855958394538,
+     "em": -1.5308927749960048e+17,
+     "cone": -729717.422185334,
+     "control": 0.0,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    },
+    {
+     "N": 115.0,
+     "gs": 1.8572290390372916e-05,
+     "W0": 725.3392078968502,
+     "em": 1.4303379573064905e+19,
+     "cone": -114914.05645618198,
+     "control": 0.0,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    },
+    {
+     "N": 115.0,
+     "gs": Infinity,
+     "W0": 4340.09341843866,
+     "em": -1.8488103346232e+23,
+     "cone": -77784589.00884463,
+     "control": 0.0,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    },
+    {
+     "N": 115.0,
+     "gs": Infinity,
+     "W0": 1007.1675775182865,
+     "em": -2.848089272573936e+19,
+     "cone": -4171585.3644732684,
+     "control": 0.0,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    },
+    {
+     "N": 115.0,
+     "gs": Infinity,
+     "W0": 2184.64959165148,
+     "em": -2.9848670252581236e+21,
+     "cone": -19662699.118120793,
+     "control": 0.0,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    },
+    {
+     "N": 115.0,
+     "gs": Infinity,
+     "W0": 381.06893464004264,
+     "em": -8.371486257943478e+16,
+     "cone": -597740.0235775806,
+     "control": 0.0,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    }
+   ],
+   "sec": 1003.3,
+   "error": null
+  },
+  {
+   "tag": "B cap=(301, 1000) th=0.25 s=1.0",
+   "held_max": null,
+   "found": [],
+   "sec": null,
+   "error": null
+  },
+  {
+   "tag": "B cap=(301, 1000) th=0.125 s=1.0",
+   "held_max": null,
+   "found": [],
+   "sec": null,
+   "error": null
+  },
+  {
+   "tag": "B cap=(301, 1000) th=0.25 s=1.5",
+   "held_max": null,
+   "found": [],
+   "sec": null,
+   "error": null
+  },
+  {
+   "tag": "B cap=(301, 1000) th=0.125 s=1.5",
+   "held_max": null,
+   "found": [],
+   "sec": null,
+   "error": null
+  },
+  {
+   "tag": "B cap=(1001, 3000) th=0.25 s=1.0",
+   "held_max": 0.0034585898948809595,
+   "found": [],
+   "sec": 128.7,
+   "error": null
+  },
+  {
+   "tag": "B cap=(1001, 3000) th=0.125 s=1.0",
+   "held_max": 0.0031669512892632014,
+   "found": [],
+   "sec": 130.3,
+   "error": null
+  },
+  {
+   "tag": "B cap=(89, 300) th=0.25 s=1.5",
+   "held_max": 0.9790617996503576,
+   "found": [
+    {
+     "N": 115.0,
+     "gs": 0.013746104535425768,
+     "W0": 26.689383861872983,
+     "em": 35052070099.522675,
+     "cone": -155.28307043898567,
+     "control": 0.003445826224868183,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    },
+    {
+     "N": 115.0,
+     "gs": 1.5919216149372426e-05,
+     "W0": 783.4519248679629,
+     "em": 2.268699638755876e+19,
+     "cone": -133500.56604131893,
+     "control": 0.0,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    },
+    {
+     "N": 115.0,
+     "gs": Infinity,
+     "W0": 2061.828679492394,
+     "em": -2.0566486192413462e+21,
+     "cone": -17386687.015118968,
+     "control": 0.0,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    },
+    {
+     "N": 115.0,
+     "gs": 0.0156966782551408,
+     "W0": 24.990970641305566,
+     "em": 23457484748.14702,
+     "cone": -135.82161509796072,
+     "control": 0.007185397676835387,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    },
+    {
+     "N": 115.0,
+     "gs": Infinity,
+     "W0": 12037.105530728919,
+     "em": -1.3020668803536918e+21,
+     "cone": -18325294.68163725,
+     "control": 0.0,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    },
+    {
+     "N": 115.0,
+     "gs": 0.04445502017858785,
+     "W0": 15.003745480744026,
+     "em": 941473704.557053,
+     "cone": -61.68998515945227,
+     "control": 0.0013352067976359096,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    },
+    {
+     "N": 115.0,
+     "gs": 0.017771891268939556,
+     "W0": 23.493330323604297,
+     "em": 16129806004.142956,
+     "cone": -119.96397926563156,
+     "control": 0.03512798552545301,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    },
+    {
+     "N": 115.0,
+     "gs": 0.02048651297511742,
+     "W0": 21.810913939123036,
+     "em": 10751449896.818626,
+     "cone": -103.44999227679332,
+     "control": 0.027116342765823146,
+     "phase": "far phase / runaway",
+     "controlled": false,
+     "in_windows": false,
+     "board": null,
+     "via": "endgame"
+    }
+   ],
+   "sec": 1356.3,
+   "error": null
+  },
+  {
+   "tag": "B cap=(1001, 3000) th=0.25 s=1.5",
+   "held_max": 0.1965363419417289,
+   "found": [],
+   "sec": 169.1,
+   "error": null
+  },
+  {
+   "tag": "B cap=(1001, 3000) th=0.125 s=1.5",
+   "held_max": 0.38892768186215065,
+   "found": [],
+   "sec": 534.6,
+   "error": null
+  }
+ ]
+}

@@ -72,7 +72,7 @@ def teeth():
     back = bool(exact) and r2[0] < 1e-8 and abs(z2[0, 0] - zs[0]) < 1e-6
     return bool(in_span and back), dict(planted_found=in_span, polish_returns_to_point=back, n_exact=len(exact))
 
-if __name__ == '__main__' and not any(a in sys.argv for a in ('succession', 'full', 'full2', 'census')):
+if __name__ == '__main__' and not any(a in sys.argv for a in ('succession', 'full', 'full2', 'census', 'c379A', 'c379B', 'c379probe')):
     if 'teeth' in sys.argv: print(teeth()); raise SystemExit
     t = time.time(); WIN = json.load(open('cloud_runs/C351_windows.json')); tt = teeth(); res = []; vac = []
     with Pool(2) as P:
@@ -467,7 +467,7 @@ if __name__ == '__main__' and 'full' in sys.argv: run_full()
 #   x.Gr.x + lam |x.w - W0 e^{i phi}|^2,  w = (S Pi, -tau S Pi) e^{K/2}
 # The phase phi of W is NOT derived, so it is turned both ways (0, +90, 180, -90 degrees), as the axion phases theta are (THETAS runs both senses).
 PHIS = (0.0, 0.5*np.pi, np.pi, -0.5*np.pi); W0_DER = 10.0
-def anchored_candidates(m, zs, tau, mu=1e3, lams=(1.0, 1e2, 1e4), K=30, Nmax=88):
+def anchored_candidates(m, zs, tau, mu=1e3, lams=(1.0, 1e2, 1e4), K=30, Nmax=88, Nmin=1):
     L = 2*m.n + 2; Tm = 0.5*np.block([[np.zeros((L, L)), m.S.T], [m.S, np.zeros((L, L))]]); Gm = hodge_gram(m, zs, tau); Gr = Gm + mu*(Gm - 2*Tm)
     Pi = m.parts(zs[None])[0]; SP = m._S(Pi)[0]; em = (1j*np.vdot(Pi[0], SP)).real; wv = np.concatenate([SP, -tau*SP])/np.sqrt(em); a, b = wv.real, wv.imag
     out = []
@@ -480,7 +480,7 @@ def anchored_candidates(m, zs, tau, mu=1e3, lams=(1.0, 1e2, 1e4), K=30, Nmax=88)
         hom = Ua[:, :2*L][np.abs(Ua[:, -1]) == 0][:24]; sol = [-row[-1]*row[:2*L] for row in Ua if abs(row[-1]) == 1]
         out += sol + [x + sg*v for x in sol for v in hom for sg in (1, -1)]   # each anchored solution moved by the short homogeneous vectors (stays near W0, more choices)
     X = np.unique(np.array(out), axis=0); N = np.einsum('ij,ij->i', X[:, L:], m._S(X[:, :L])); Q = np.einsum('ij,jk,ik->i', X, Gm, X)
-    W0x = np.abs(X @ wv); k = (N >= 1) & (N <= Nmax)
+    W0x = np.abs(X @ wv); k = (N >= Nmin) & (N <= Nmax)
     sc2 = np.log10(np.maximum((Q - 2*N)/np.maximum(Q, 1e-30), 1e-12)) + np.abs(np.log(np.maximum(W0x, 1e-9)/W0_DER)); o = np.nonzero(k)[0][np.argsort(sc2[k])][:K]
     return X[o, :L], X[o, L:], N[o], ((Q - 2*N)/Q)[o], W0x[o]
 
@@ -881,15 +881,18 @@ def recheck(m, D, f, h, z, WIN):
         f3, h3, z3, t3 = FM.cp_partner_mm(m, PCP, f, h, z, 1j/GS_T); tw = bool(np.allclose(f3, np.round(f3), atol=1e-6) and np.allclose(h3, np.round(h3), atol=1e-6) and rel_res(m, z3[None], f3[None], h3[None])[0][0] < 1e-8)
     return dict(same_vacuum=same, rel_res=rr, twin_ok=tw)
 
+NMAX_CENSUS = 88; MODEL_GV = 'cloud_runs/C375_gv.json'   # C379 arms B (tadpole cap) and A (GV data)
 def census_target(args):
     """one target: anchored candidates -> drift ranking -> traced with every catcher on (detour, Gmin, folds, conifold step, leaps, clutch-free arc, runaway floor) ->
     re-lens at stops (depth 2) -> endgame (t >= 0.5) -> classify -> re-check hits. Returns found endpoints and the goal pool."""
-    zs, tau, K, tag = args
+    zs, tau, K, tag = args[:4]
+    global NMAX_CENSUS, MODEL_GV
+    if len(args) > 4: NMAX_CENSUS, MODEL_GV = args[4], args[5]
     global H_W, CONE_FLOOR, DETOUR, GMIN
-    D = np.load('cloud_runs/C375_mirror.npz'); Gv = json.load(open('cloud_runs/C375_gv.json')); WIN = json.load(open('cloud_runs/C351_windows.json'))
+    D = np.load('cloud_runs/C375_mirror.npz'); Gv = json.load(open(MODEL_GV)); WIN = json.load(open('cloud_runs/C351_windows.json'))
     H_W = D['H']; CONE_FLOOR = -1000.0; DETOUR = 0.0; GMIN = 1e-8   # detour off: failed teeth (non-holomorphic system - the gamma trick's guarantee needs analyticity)
     m = FM.MMIC(D['kap'], D['c2'], -72, np.array(Gv['Q'], float), np.array(Gv['N'], float)); n = m.n; L = 2*n + 2; t0 = time.time()
-    try: f, h, N, gr, W0 = anchored_candidates(m, zs, tau, K=60)
+    try: f, h, N, gr, W0 = anchored_candidates(m, zs, tau, K=60, Nmax=NMAX_CENSUS[1] if isinstance(NMAX_CENSUS, tuple) else NMAX_CENSUS, Nmin=NMAX_CENSUS[0] if isinstance(NMAX_CENSUS, tuple) else 1)
     except Exception as e: return dict(tag=tag, error=str(e)[:120], found=[], pool=[])
     if not len(f): return dict(tag=tag, found=[], pool=[], cands=0)
     d = drift(m, f, h, zs, D['H']); sp = np.array([x['speed'] for x in d]); _, u = np.unique(np.round(sp, 6), return_index=True); u = u[np.argsort(sp[u])][:K]; f, h = f[u], h[u]
@@ -943,7 +946,7 @@ def census(rounds=3, K=8, thetas=(0.125, 0.25, 0.375, 0.625), layers=(0.7, 1.0, 
                    examples=[{k: v for k, v in x.items() if k not in ('f', 'h', 'z')} for x in F[:30]], rounds=hist, seconds=round(time.time() - t)), open('cloud_runs/C378_inverse_flux.json', 'w'), indent=1, default=float)
     return verdict, F
 
-if __name__ == '__main__' and 'census' in sys.argv:
+if __name__ == '__main__' and 'census' in sys.argv and 'c379' not in ' '.join(sys.argv):
     v, F = census(log=lambda s: print(s, flush=True)); print('VERDICT', v, 'reached', len(F), flush=True)
 
 def teeth_census():
@@ -1008,3 +1011,52 @@ def classify_pinch(m, D, f, h, z, q_idx, WIN):
     c = classify(m, D, f, h, z, WIN); a = np.abs(np.exp(2j*np.pi*(z @ m.Q.T))); ctl = np.minimum(a, 1/a); ctl[q_idx] = 0.0
     c['control_others'] = float(ctl.max()); c['pinch_distance'] = float(abs(1 - np.exp(2j*np.pi*(z @ m.Q[q_idx]))))
     c['controlled_pinch'] = bool(c['em'] > 0 and 0 < c['gs'] < 1 and c['control_others'] < 0.1 and c['cone'] > -10); return c
+
+
+# ---- C379 arms A/B: run census targets with a given tadpole cap and GV file, both cores, live progress
+def c379_run(tag, caps=(88,), gvfile='cloud_runs/C375_gv.json', targets=((0.25, 1.0), (0.125, 1.0), (0.25, 1.5), (0.125, 1.5)), K=8):
+    D = np.load('cloud_runs/C375_mirror.npz'); jobs = [(th + 1j*s*D['tip'], 1j/GS_T, K, f'{tag} cap={c} th={th} s={s}', c, gvfile) for c in caps for th, s in targets]
+    out = []; t = time.time(); pf = f'cloud_runs/C379_{tag}_progress.json'
+    with Pool(2) as P:
+        for r in P.imap_unordered(census_target, jobs):
+            out.append(dict(tag=r['tag'], held_max=r.get('held_max'), found=[{k: v for k, v in x.items() if k not in ('f', 'h', 'z')} for x in r['found']], sec=r.get('sec'), error=r.get('error')))
+            json.dump(dict(done=len(out), of=len(jobs), seconds=round(time.time() - t), runs=out), open(pf, 'w'), indent=1, default=float)
+            print(r['tag'], 'held', r.get('held_max'), 'reached', len(r['found']), 'controlled', sum(x['controlled'] for x in r['found']), flush=True)
+    return out
+
+if __name__ == '__main__' and 'c379B' in sys.argv: c379_run('B', caps=((89, 300), (301, 1000), (1001, 3000)))
+if __name__ == '__main__' and 'c379A' in sys.argv: c379_run('A', caps=(88,), gvfile='cloud_runs/C379_gv_full.json', targets=tuple((th, s) for th in (0.125, 0.25, 0.375, 0.625) for s in (0.7, 1.0, 1.5)))
+
+
+# ---- C379 probe (Danny 09:02 "can you help them"): does this mirror have ANY controlled flux vacuum with tadpole <= 88, at whatever g_s, W0? Anchors off: hodge_candidates
+# (near-ISD, small tadpole, no W0 target) at tau = i/g_s for g_s in 0.05 ... 0.5, the full tracer; every endpoint classified.
+def probe_target(args):
+    zs, gs, K, tag = args
+    global H_W, CONE_FLOOR, GMIN
+    D = np.load('cloud_runs/C375_mirror.npz'); Gv = json.load(open('cloud_runs/C375_gv.json')); WIN = json.load(open('cloud_runs/C351_windows.json')); H_W = D['H']; CONE_FLOOR = -1000.0; GMIN = 1e-8
+    m = FM.MMIC(D['kap'], D['c2'], -72, np.array(Gv['Q'], float), np.array(Gv['N'], float)); n = m.n; L = 2*n + 2; tau = 1j/gs; t0 = time.time()
+    try: f, h, N, gr = hodge_candidates(m, zs, tau, K=40)
+    except Exception as e: return dict(tag=tag, error=str(e)[:120], found=[])
+    if not len(f): return dict(tag=tag, found=[], cands=0)
+    d = drift(m, f, h, zs, D['H']); sp = np.array([x['speed'] for x in d]); _, u = np.unique(np.round(sp, 6), return_index=True); u = u[np.argsort(sp[u])][:K]; f, h = f[u], h[u]
+    import os as _o; _o.environ['ARC_PROG'] = f'cloud_runs/C379_probe_arc_{_o.getpid()}.json'
+    A = system(m, zs, tau); X = np.hstack([f, h]); X0 = X - (np.linalg.pinv(A) @ (A @ X.T)).T; sig = np.abs(zs.imag).min()
+    z, tm, dn, why, fo = arc(m, A, f, h, zs, loops=3000, dsmax=0.5, dsmin=1e-15)
+    try: Yall = np.array(json.load(open(_o.environ['ARC_PROG']))['Y'])
+    except Exception: Yall = None
+    found = []
+    for i in range(len(f)):
+        zi = z[i] if dn[i] else None
+        if zi is None and why[i] != 'runaway (left the controlled region)' and Yall is not None: zi, _ = endgame(m, X0[i], X[i], Yall[i], sig, n, L)
+        if zi is not None: c = classify(m, D, f[i], h[i], zi, WIN); found.append({k: v for k, v in c.items() if k != 'board'})
+    return dict(tag=tag, cands=len(f), held_max=float(tm.max()), found=found, sec=round(time.time() - t0, 1))
+
+def run_probe():
+    D = np.load('cloud_runs/C375_mirror.npz'); jobs = [(th + 1j*s*D['tip'], gs, 8, f'probe g_s={gs} th={th} s={s}') for gs in (0.05, 0.121, 0.25, 0.5) for th, s in ((0.25, 1.0), (0.125, 1.5))]
+    out = []; t = time.time()
+    with Pool(2) as P:
+        for r in P.imap_unordered(probe_target, jobs):
+            out.append(r); json.dump(dict(done=len(out), of=len(jobs), seconds=round(time.time() - t), runs=out), open('cloud_runs/C379_probe_progress.json', 'w'), indent=1, default=float)
+            print(r['tag'], 'held', r.get('held_max'), 'reached', len(r['found']), 'controlled', sum(x['controlled'] for x in r['found']), flush=True)
+
+if __name__ == '__main__' and 'c379probe' in sys.argv: run_probe()
