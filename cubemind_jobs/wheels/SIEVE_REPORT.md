@@ -1,4 +1,4 @@
-# Sieve report (2026-12-01 18:32)
+# Sieve report (2026-12-01 18:35)
 
 ## quiver_onehost_lbu: score 8, not IN ['U43:neutron_lifetime_beam', 'U63:scalar_axion']
 - Fit: χ²/dof 1.25 over 34 data pulls (p 0.18); 1.5 EDGE expected by chance.

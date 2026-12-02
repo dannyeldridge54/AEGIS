@@ -1,13 +1,23 @@
 {
  "done": [
   "knobmap",
-  "axes"
+  "axes",
+  "cube",
+  "census",
+  "onion",
+  "turning",
+  "scales"
  ],
  "seconds": {
-  "knobmap": 4.5,
-  "axes": 2.8
+  "knobmap": 8.4,
+  "axes": 4.2,
+  "cube": 40.4,
+  "census": 1.6,
+  "onion": 3.7,
+  "turning": 0.4,
+  "scales": 4.5
  },
- "total": 7.4,
- "memo_hits": 62485,
- "calls": 64428
+ "total": 63.2,
+ "memo_hits": 520893,
+ "calls": 543984
 }
