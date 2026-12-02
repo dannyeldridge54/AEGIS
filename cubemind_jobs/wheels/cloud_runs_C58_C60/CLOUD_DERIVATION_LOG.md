@@ -3747,3 +3747,13 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 - C400 pricing rule: N_flux x g_s = phi(n) n / (2 |g|) (n = order of Omega's character at the point, g = Gauss sum of the CM character).
   Fitted on 76d8 (31.0) and w1-2-4-6-11 (33.9); predicted blind for ee57c8774a1b P5 (n 12): q_min 24, Q(i) -> 12.0; press gave 24 / 12.0 exactly.
   The 30-50 min lattice press is no longer needed to price a host (kept for the final winner).
+
+## C401 — ladder forward, trace back: exact W0 != 0 vacua on twin hosts at the board's g_s = 0.12
+- Forward: 148 twin-host W0 points priced by fold number n in 17 s (rungs 6, 8, 9, 12, ...). Trace back (room, twin dP3 pair off the O7): 3 winners.
+- Lattice code extended to n-chains (Varolin phi = generator); teeth: 2-chain cubic (rank 2, det 1), 3-chain quintic (rank 204, unimodular).
+- Exact presses (all: T^2 exact, definite, sigma-odd, half-step tau allowed):
+  ead26cec502d P(27,36,49,56,84)[252] h(86,2) x0: n 8, Q(sqrt-2), N x g_s = 1.41 -> N = 12 at g_s 0.12 (room 66).
+  63d6637fe780 P(52,63,60,75,125)[375] h(103,1) x0: n 6, Q(sqrt-3), N x g_s = 2.31 -> N = 19 (room 66).
+  efd774b3bbe3 P(15,12,13,20,12)[72] h(44,8) x0: n 8, Q(sqrt-2), N x g_s = 4.24 -> N = 35 (room 59).
+- Pricing rule phi(n) n / (2|g|) is exact for Fermat/2-chain points (3/3) but an upper bound for longer chains (true costs 33-75 % lower).
+- Budget with the board's two quiver walls (2 x 24 D7, C146): ead26 66 - 12 = 54 >= 48 fits; 63d6 47 (1 short); efd7 24 (no).

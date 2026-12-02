@@ -23,5 +23,23 @@
   "vac_twin": 0,
   "vac_N_gs": 33.94,
   "src": "C398 R5 press P1 (Q(sqrt-2), definite, rank 194, Omega 8); dP3 pair intersects (no twin)"
+ },
+ "63d6637fe780:x0": {
+  "vac_w0_point": 1,
+  "vac_twin": 1,
+  "vac_N_gs": 2.309,
+  "src": "C401 press P1 (4-chain + Fermat; n 6, Q(sqrt-3), T^2=-3, definite); room 66; twin dP3 (7,24) off O7; h(103,1)"
+ },
+ "ead26cec502d:x0": {
+  "vac_w0_point": 1,
+  "vac_twin": 1,
+  "vac_N_gs": 1.414,
+  "src": "C401 press P1 (2-chain + 3-chain; n 8, Q(sqrt-2), T^2=-8, definite); room 66; twin dP3 (8,20) off O7; h(86,2)"
+ },
+ "efd774b3bbe3:x0": {
+  "vac_w0_point": 1,
+  "vac_twin": 1,
+  "vac_N_gs": 4.243,
+  "src": "C401 press P1 (2-chain + 3-chain; n 8, Q(sqrt-2), T^2=-8, definite); room 59; twin dP3 (8,16) off O7; h(44,8)"
  }
 }

@@ -14,14 +14,17 @@ from weight_screen import screen
 
 
 def block_specs(terms, w, d):
-    """terms -> list of (exps, q, var indices) for Fermat (1 var) and 2-chain blocks; None if another block type occurs"""
+    """terms -> list of (exps, q, var indices) for Fermat and n-chain blocks (z1^a1 z2 + ... + zn^an); None if a loop occurs"""
     pointer = {i: j for i, a, j in terms}; expo = {i: a for i, a, j in terms}; target = {j for _, _, j in terms if j is not None}
     blocks, used = [], set()
     for i, a, j in terms:
-        if i in used: continue
-        if j is None and i not in target: blocks.append(((a,), (Fr(w[i], d),), (i,))); used.add(i)
-        elif j is not None and pointer.get(j) is None and i not in target:
-            blocks.append(((a, expo[j]), (Fr(w[i], d), Fr(w[j], d)), (i, j))); used |= {i, j}
+        if i in target or i in used: continue                      # chains start at a variable nobody points to
+        chain = [i]
+        while pointer.get(chain[-1]) is not None:
+            nxt = pointer[chain[-1]]
+            if nxt in chain: return None                             # loop
+            chain.append(nxt)
+        blocks.append((tuple(expo[v] for v in chain), tuple(Fr(w[v], d) for v in chain), tuple(chain))); used |= set(chain)
     return blocks if len(used) == len(w) else None
 
 
