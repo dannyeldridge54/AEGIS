@@ -42,3 +42,22 @@
 
 ## Budget note
 Tadpole room on the lead host is 136; the dark wall (mirror sector) uses 2 x 24 = 48, leaving 88 (G50). C379 arm B showed 89-300 does not help at large volume, so freeing the dark wall's 48 would not change the R2 verdict by itself.
+
+## Research loop 2 Dec 2026 (6 rounds, stopped at a null round) — items the plan above did not have
+| Item | Why it helps | Source |
+|---|---|---|
+| JAXVacua is a released pip package (`pip install jaxvacua`), with FluxVacuaFinder (Newton refinement), tadpole, Hessian; periods: LCS, coniLCS, one-parameter hypergeometric, or user callables | replaces route 3 (no port needed); our interior periods can be plugged in as a callable | [docs](https://jaxvacua.readthedocs.io/), [pypi](https://pypi.org/project/jaxvacua/) |
+| Higher-order stabilisation: cubic/quartic terms fix quadratically massless fields at LG points | the 2 left after C381 (x5 -> -x5) may be fixed at cubic/quartic order | [2406.03435](https://arxiv.org/pdf/2406.03435), [2604.01384](https://arxiv.org/html/2604.01384v2) |
+| First fully stabilised Minkowski vacua (2^6 model): N_flux 40, 86 quadratic + 5 quartic = all 91; found by random small-integer flux combinations of the SUSY flux lattice basis | the recipe for the interior point: sample small integer fluxes, then order-by-order | [2407.16756](https://arxiv.org/abs/2407.16756v1) |
+| Periods of weighted hypersurfaces at the LG point (Gamma-function series), Mellin-Barnes | the missing input for N_flux / g_s / W0 at our invertible point | [hep-th/9308005](https://arxiv.org/pdf/hep-th/9308005), [hep-th/9609215](https://ar5iv.labs.arxiv.org/html/hep-th/9609215) |
+| Flux vacua at enhanced-symmetry loci of multi-parameter weighted models; invariant flux keeps the solution on the invariant subspace | confirms the C380 restriction; warns non-invariant moduli need separate treatment | [hep-th/0506245](https://arxiv.org/pdf/hep-th/0506245) |
+| Orientifold database (reflection involutions of KS hypersurfaces, h11 <= 12): h21_-, O-planes, Q_D3; h21_- via Lefschetz from the O-plane Euler characteristic | route 5 host screen, and Lefschetz gives the parity of our 6 twisted moduli | [2204.13115](https://www.arxiv.org/pdf/2204.13115), [data](https://github.com/AndreasSchachner/CY_Orientifold_database) |
+| Toric orientifold fixed loci and O-plane charges; D3 tadpole formula (2.30) from N_O3 and fixed-surface Euler characteristics; catalogue in progress | Q_D3 for x5 -> -x5 (O7 on {x5 = 0}) | [2611.22785](https://arxiv.org/pdf/2611.22785) |
+| Divisor-exchange / multi-reflection involutions | more involutions than the 2 sign flips of C381 | [2407.02565](https://arxiv.org/pdf/2407.02565), [2111.03078](https://arxiv.org/pdf/2111.03078) |
+| D7 moduli stabilisation costs D3 charge ("tadpole menace"); ratio >= 7/16 vs 15/58 allowed (weak-Fano F-theory) | a constraint the plan did not list: the O7/D7 sector also eats the 88 | [2112.00013](https://arxiv.org/pdf/2112.00013) |
+| Genetic algorithms / RL for flux vacua | backs route 4 | [1907.10072](https://arxiv.org/pdf/1907.10072), [2107.04039](https://arxiv.org/abs/2107.04039) |
+| Typical |W0| vs flux; JAX Kahler-moduli scan: W0 0.1-100 gives LVS / LVS-like coexisting vacua | sanity for W0 = 10 and the Kahler side | [1310.6694](https://arxiv.org/pdf/1310.6694), [2507.00615](https://arxiv.org/html/2507.00615v1) |
+| Mass spectra of IIB flux vacua (analytic) | null model for the C380/C381 rank fractions | [2212.02533](https://arxiv.org/pdf/2212.02533) |
+Revised next steps (best first): (a) higher-order terms for the 2 massless directions at x5 -> -x5 (algebra, same code); (b) Lefschetz for the twisted 6 and
+Q_D3 via (2.30); (c) LG-point periods (9308005) -> N_flux, g_s, W0 at the point; (d) random small-integer flux sampling on the SUSY lattice at the point
+(2407.16756 recipe), JAXVacua with our periods as a callable.
