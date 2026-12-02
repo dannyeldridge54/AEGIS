@@ -4,7 +4,7 @@ chi(E_i, E_j) = chi(S, E_j - E_i) with Riemann-Roch chi(L) = 1 + (L.L - L.K)/2. 
 (antisymmetric part of the DUAL collection's Euler form X^-1; first attempt with X itself failed the control: P^2 gave 3,6,3).
 CONTROL (E21): P^2 with O, O(1), O(2) must give the C^3/Z3 quiver: three nodes, 3 arrows each way round the triangle (AIQU / quiver.py).
 Anomaly (= twisted tadpole) at node i: sum_j A_ji n_j - sum_j A_ij n_j + (D7 fundamentals - antifundamentals)_i = 0."""
-import numpy as np, itertools, json, sys
+import numpy as np, itertools, json, sys, os
 def rr(L, Q, K): return 1 + (L @ Q @ L - L @ Q @ K)/2
 def euler(E, Q, K):
     n = len(E); return np.array([[rr(np.array(E[j]) - np.array(E[i]), Q, K) for j in range(n)] for i in range(n)])
@@ -109,7 +109,7 @@ if __name__ == '__main__' and len(sys.argv) > 1 and sys.argv[1] == 'sm':
 def trivial_cycles(host, n):
     """massless-U(1) room at a dP_n point of a host: the dP has n+1 two-cycles; the CY divisors restrict to it with pairing M_ab = D_a.D_b.D_dP.
     rank(M) = cycles seen globally; (n+1) - rank = local 2-cycles trivial in the CY -> U(1)s that can stay massless (hypercharge needs >= 1)."""
-    import pickle; h, O7 = host.split(':'); c = pickle.load(open(f'cloud_runs/ring_cache/{h}_{O7}.pkl', 'rb')); st = c['state']; Ke, c2, lab, sig = st['Ke'], st['c2e'], st['lab'], st['sig']
+    import pickle; h, O7 = host.split(':'); c = pickle.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cloud_runs', 'ring_cache', f'{h}_{O7}.pkl'), 'rb')); st = c['state']; Ke, c2, lab, sig = st['Ke'], st['c2e'], st['lab'], st['sig']
     xs = [x for x in range(len(lab)) if lab[x][0] not in (0, st['o7']) and sig[x] == x and abs(Ke[x, x, x] - (9 - n)) < 1e-9 and abs(c2[x] - (2*n - 6)) < 1e-9]
     out = []
     for x in xs:
