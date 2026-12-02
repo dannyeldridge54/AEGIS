@@ -14,3 +14,7 @@
 - D4 (Danny 20:41, "catch and turn everything like we did"): the opposite turn (C376) is carried to all 43 moduli with the del Pezzo instantons on (an integer 88x88
   period map, the same as at LCS); every accepted vacuum is checked for its twin (twin_ok). Batches 40 and eight per round on two cores (one worker had idled).
   The D3 run was stopped before its first round returned (one 120-row batch ran > 13 min).
+- D5 (Danny 20:43, speed): solver hot paths made faster without changing the equations (teeth unchanged: LCS match 5e-16, instanton derivative 6.5e-10): instanton second
+  derivatives as one matmul over precomputed curve outer products, series length cut to the terms above 1e-17, matmuls for the period contractions (2.5x); and rows
+  that have not improved 10% in 15 Newton steps are dropped as non-converging (quintic control: 33 vacua vs 34 - one slow converger lost; labelled). A full
+  100-step solve of 40 rows: ~21 s (about 7x faster than D4). The D4 run was stopped and restarted on the faster solver; its partial counts are in the log.

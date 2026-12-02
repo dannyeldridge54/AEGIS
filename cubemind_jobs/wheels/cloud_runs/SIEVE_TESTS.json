@@ -1,7 +1,7 @@
 {
  "T1": {
   "PASS": true,
-  "seconds": 1.3,
+  "seconds": 1.5,
   "info": {
    "quiver_onehost_lbu": [
     8,
@@ -23,7 +23,7 @@
  },
  "T2": {
   "PASS": true,
-  "seconds": 3.3,
+  "seconds": 0.7,
   "info": {
    "u72": 0.0008244448732554741,
    "mw": -0.5634287786987168
@@ -31,17 +31,17 @@
  },
  "T3": {
   "PASS": true,
-  "seconds": 4.1,
+  "seconds": 12.3,
   "info": {
    "unplaced": [],
    "nodes": 764,
    "terms": 344,
-   "seconds": 2.08
+   "seconds": 10.02
   }
  },
  "T4": {
   "PASS": true,
-  "seconds": 0.7,
+  "seconds": 0.8,
   "info": {
    "rings": [
     "R1",
@@ -79,7 +79,7 @@
  },
  "T7": {
   "PASS": true,
-  "seconds": 1.5,
+  "seconds": 3.3,
   "info": {
    "examine": true,
    "fit": true,
@@ -95,16 +95,16 @@
  },
  "T8": {
   "PASS": true,
-  "seconds": 0.8,
+  "seconds": 0.9,
   "info": {
    "recovered": 1.0,
    "rerun_improved": 0,
-   "seconds": 0.43
+   "seconds": 0.47
   }
  },
  "T10": {
   "PASS": true,
-  "seconds": 5.8,
+  "seconds": 15.1,
   "info": {
    "seq_markov": true,
    "seq_odd_fib": true,
@@ -217,7 +217,7 @@
  },
  "T18": {
   "PASS": true,
-  "seconds": 4.1,
+  "seconds": 4.2,
   "info": {
    "slow": {
     "monodromy_integer": true,
@@ -249,7 +249,7 @@
  },
  "T21": {
   "PASS": true,
-  "seconds": 1.1,
+  "seconds": 1.3,
   "info": {
    "edge_up": 2.2212527335095644,
    "edge_down": 1.2111466410480105,
@@ -261,7 +261,7 @@
  },
  "T22": {
   "PASS": true,
-  "seconds": 1.3,
+  "seconds": 1.4,
   "info": {
    "identity": true,
    "broken": "OUT",
@@ -282,14 +282,14 @@
  },
  "T24": {
   "PASS": true,
-  "seconds": 0.9,
+  "seconds": 1.0,
   "info": {
    "files_bad": []
   }
  },
  "T25": {
   "PASS": true,
-  "seconds": 3.8,
+  "seconds": 7.1,
   "info": {
    "chi2": 588.4506692965629,
    "hit": true
@@ -297,7 +297,7 @@
  },
  "T26": {
   "PASS": true,
-  "seconds": 5.8,
+  "seconds": 13.3,
   "info": {
    "F0": true,
    "F1": true,
@@ -308,7 +308,7 @@
  },
  "T27": {
   "PASS": true,
-  "seconds": 0.9,
+  "seconds": 1.1,
   "info": {
    "out": 1.3542555469368927,
    "inward": 0.7384130729697497,
@@ -320,7 +320,7 @@
  },
  "T28": {
   "PASS": true,
-  "seconds": 0.9,
+  "seconds": 0.7,
   "info": {
    "flip_twice": true,
    "fold_idempotent": true,
@@ -381,15 +381,15 @@
  },
  "T32": {
   "PASS": true,
-  "seconds": 0.2,
+  "seconds": 0.1,
   "info": {
    "match_fluxvac": 5.149440372442357e-16,
-   "quintic_vacua": 34
+   "quintic_vacua": 33
   }
  },
  "T33": {
   "PASS": true,
-  "seconds": 1.0,
+  "seconds": 1.2,
   "info": {
    "assigned": 136,
    "vol_levels": [
@@ -404,7 +404,7 @@
  },
  "T34": {
   "PASS": true,
-  "seconds": 0.8,
+  "seconds": 0.7,
   "info": {
    "identity": true,
    "output_scaled": true,
@@ -414,7 +414,7 @@
  },
  "T35": {
   "PASS": true,
-  "seconds": 0.2,
+  "seconds": 0.4,
   "info": {
    "x_minus_sinx": true,
    "pieces": 43916,
@@ -436,7 +436,7 @@
  },
  "T37": {
   "PASS": true,
-  "seconds": 1.5,
+  "seconds": 0.9,
   "info": {
    "identity": true,
    "today": 1.0,
@@ -446,7 +446,7 @@
  },
  "T38": {
   "PASS": true,
-  "seconds": 1.5,
+  "seconds": 0.9,
   "info": {
    "off_is_record": true,
    "U63_on": "IN"
@@ -485,7 +485,7 @@
  },
  "T43": {
   "PASS": true,
-  "seconds": 1.6,
+  "seconds": 1.3,
   "info": {
    "error_at_t1": 2.3203661214665772e-14,
    "T_star_estimated": 1.9999999999999383,
@@ -494,7 +494,7 @@
  },
  "T44": {
   "PASS": true,
-  "seconds": 3.7,
+  "seconds": 1.3,
   "info": {
    "elliptic": {
     "dim": 2
@@ -518,7 +518,7 @@
  },
  "T45": {
   "PASS": true,
-  "seconds": 4.1,
+  "seconds": 10.0,
   "info": {
    "T0": 2.0142067197705837,
    "growth_a1": 1.0000000000002554
@@ -529,12 +529,12 @@
   "seconds": 0.0,
   "info": {
    "no_gv_equals_LCS": true,
-   "derivative_check": 6.536186272697119e-10
+   "derivative_check": 6.536187611498489e-10
   }
  },
  "T47": {
   "PASS": true,
-  "seconds": 5.1,
+  "seconds": 7.5,
   "info": {
    "integral_fluxes": true,
    "residual": 9.155133597044475e-15,

@@ -14,12 +14,12 @@ class MM:
         self.Kmat = self.k.reshape(self.n*self.n, self.n)   # C351 speed: kappa contraction as one BLAS matmul (z @ Kmat.T) instead of einsum
     def parts(self, z):
         """z (B, n) complex -> Pi (B, 2n+2), dPi (B, n, 2n+2)"""
-        B_ = len(z); kz = (z @ self.Kmat.T).reshape(B_, self.n, self.n); kzz = np.einsum('iab,ib->ia', kz, z); kzzz = np.einsum('ia,ia->i', kzz, z)
+        B_ = len(z); kz = (z @ self.Kmat.T).reshape(B_, self.n, self.n); kzz = (kz @ z[..., None])[..., 0]; kzzz = np.einsum('ia,ia->i', kzz, z)
         Az = z @ self.A.T; F = -kzzz/6 + 0.5*np.einsum('ia,ia->i', Az, z) + z @ self.b + self.xi
         Fa = -kzz/2 + Az + self.b; F0 = 2*F - np.einsum('ia,ia->i', z, Fa)
         Pi = np.concatenate([np.ones((len(z), 1)), z, F0[:, None], Fa], 1)
         dFab = -kz + self.A[None]                                    # d_a F_b
-        dF0 = Fa - np.einsum('ib,iab->ia', z, dFab)                  # d_a F_0 = F_a - z^b d_a F_b
+        dF0 = Fa - (dFab @ z[..., None])[..., 0]                    # d_a F_0 = F_a - z^b d_a F_b (dFab symmetric)
         B, n = z.shape; dPi = np.zeros((B, n, 2*n + 2), complex)
         dPi[:, :, 1:n + 1] = np.eye(n)[None]; dPi[:, :, n + 1] = dF0; dPi[:, :, n + 2:] = dFab
         return Pi, dPi
@@ -29,20 +29,23 @@ class MM:
         Pi, dPi = self.parts(z); SP = self._S(Pi); fP, hP = np.einsum('ij,ij->i', f, SP), np.einsum('ij,ij->i', h, SP)
         tau = np.conj(fP/hP); G = f - tau[:, None]*h; w = np.einsum('ij,ij->i', G, SP)
         em = 1j*np.einsum('ij,ij->i', np.conj(Pi), SP)
-        SdP = self._S(dPi); Ka = -(1j*np.einsum('ij,iaj->ia', np.conj(Pi), SdP))/em[:, None]
-        Da = np.einsum('ij,iaj->ia', G, SdP) + w[:, None]*Ka
+        SdP = self._S(dPi); Ka = -(1j*(SdP @ np.conj(Pi)[..., None])[..., 0])/em[:, None]
+        Da = (SdP @ G[..., None])[..., 0] + w[:, None]*Ka
         Dt = -hP - w/(tau - np.conj(tau)); return Da, Dt, tau, w, em.real
 
+STALL = 15
 def newton(m, f, h, z0, iters=40, eps=1e-7, cap=0.3, tol=1e-10):
     """batched Newton; the 2n finite-difference columns of every sample are evaluated in ONE call (C351 speed); converged rows stop early"""
     z = z0.astype(complex).copy(); B, n = z.shape; E = np.concatenate([np.eye(n), 1j*np.eye(n)])*eps   # (2n, n) perturbations
-    act = np.ones(B, bool)
+    act = np.ones(B, bool); best = np.full(B, np.inf); since = np.zeros(B, int)
     for it in range(iters):
         idx = np.nonzero(act)[0]
         if not len(idx): break
         za, fa, ha = z[idx], f[idx], h[idx]; b = len(idx)
         D = m.eqs(za, fa, ha)[0]; g = np.concatenate([D.real, D.imag], 1)
         done = np.abs(g).max(1) < tol; act[idx[done]] = False
+        r = np.abs(g).max(1); imp = r < 0.9*best[idx]; best[idx] = np.where(imp, r, best[idx]); since[idx] = np.where(imp, 0, since[idx] + 1)
+        stuck = (since[idx] >= STALL) & ~done; act[idx[stuck]] = False   # C377 speed: a row that has not improved by 10% in STALL steps is dropped (it was not converging)
         zz = (za[:, None, :] + E[None]).reshape(b*2*n, n)
         Dp = m.eqs(zz, np.repeat(fa, 2*n, 0), np.repeat(ha, 2*n, 0))[0].reshape(b, 2*n, n)
         J = (np.concatenate([Dp.real, Dp.imag], 2) - g[:, None, :]).transpose(0, 2, 1)/eps
@@ -78,8 +81,11 @@ class MMI(MM):
     KMAX = 30
     def __init__(self, kap, c2, chi, Q, NQ):
         super().__init__(kap, c2, chi); self.Q = np.asarray(Q, float); self.NQ = np.asarray(NQ, float); self.kk = np.arange(1, self.KMAX + 1)
+        self.QQ = np.einsum('qa,qb->qab', self.Q, self.Q).reshape(len(self.NQ), -1) if len(self.NQ) else None   # C377 speed: d_a d_b F_inst as one matmul
     def _li(self, x, s):   # x: (B, nq) complex; the series needs |x| < 1 - outside it the value is set to NaN so the row is dropped (never silently wrong)
-        r = np.sum(x[..., None]**self.kk/self.kk**s, -1); return np.where(np.abs(x) < 0.95, r, np.nan)
+        ax = float(np.nanmax(np.abs(x))) if x.size else 0.0
+        K = self.KMAX if ax >= 0.95 or ax == 0 else int(min(self.KMAX, max(2, math.ceil(math.log(1e-17)/math.log(ax)) + 1)))   # C377 speed: only the terms that matter
+        kk = self.kk[:K]; r = np.sum(x[..., None]**kk/kk**s, -1); return np.where(np.abs(x) < 0.95, r, np.nan)
     def inst_size(self, z):
         x = np.exp(2j*np.pi*(z @ self.Q.T)); return np.abs(x).max(1) if x.size else np.zeros(len(z))
     def parts(self, z):
@@ -88,11 +94,11 @@ class MMI(MM):
         x = np.exp(2j*np.pi*(z @ self.Q.T)); n = self.n; c3 = -1/(2j*np.pi)**3
         F3 = c3*(self._li(x, 3) @ self.NQ)                                      # F_inst
         Fa = c3*(2j*np.pi)*((self._li(x, 2)*self.NQ) @ self.Q)                  # d_a F_inst
-        Fab = c3*(2j*np.pi)**2*np.einsum('iq,qa,qb->iab', self._li(x, 1)*self.NQ, self.Q, self.Q)   # d_a d_b F_inst
+        Fab = (c3*(2j*np.pi)**2*((self._li(x, 1)*self.NQ) @ self.QQ)).reshape(len(z), self.n, self.n)   # d_a d_b F_inst
         Pi = Pi.copy(); dPi = dPi.copy()
         F0add = 2*F3 - np.einsum('ia,ia->i', z, Fa)                             # F_0 = 2F - z^a F_a
         Pi[:, n + 1] += F0add; Pi[:, n + 2:] += Fa
-        dPi[:, :, n + 1] += Fa - np.einsum('ib,iab->ia', z, Fab)                # d_a F_0 = F_a - z^b d_a F_b (with the instanton parts)
+        dPi[:, :, n + 1] += Fa - (Fab @ z[..., None])[..., 0]                    # d_a F_0 = F_a - z^b d_a F_b (with the instanton parts; symmetric)
         dPi[:, :, n + 2:] += Fab
         return Pi, dPi
 
