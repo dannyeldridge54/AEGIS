@@ -192,3 +192,17 @@ def run_succession():
     print('VERDICT', verdict, 'accepted', len(vac), 'band', len(band), flush=True)
 
 if __name__ == '__main__' and 'succession' in sys.argv: run_succession()
+
+# ---- C378 D3 (Danny 21:05-21:06 "set it up properly, the entire structure, catchers and every upgrade"): the lattice measures length by the HODGE norm, so its short vectors
+# are small-tadpole AND near-ISD together (for an ISD flux the tadpole IS the Hodge norm; for any flux the Hodge norm bounds it). The Hodge star is built from the period basis
+# (Pi, D_a Pi, conj D_a Pi, conj Pi) with eigenvalues (-i, +i, -i, +i); the sign/normalisation is fixed by teeth on known quintic vacua (Q = c N with one constant c).
+def hodge(m, z):
+    Pi, dPi = m.parts(z[None]); Pi, dPi = Pi[0], dPi[0]; SP = m._S(Pi[None])[0]; SdP = m._S(dPi)
+    em = 1j*np.vdot(Pi, SP); Ka = -(1j*(SdP @ np.conj(Pi)))/em; DPi = dPi + Ka[:, None]*Pi[None]
+    E = np.column_stack([Pi[:, None], DPi.T, np.conj(DPi).T, np.conj(Pi)[:, None]]); n = m.n
+    lam = np.concatenate([[-1j], np.full(n, 1j), np.full(n, -1j), [1j]]); star = (E*lam) @ np.linalg.inv(E)
+    P = -(m.S @ star.real); P = (P + P.T)/2; return P, float(np.abs(star.imag).max()/max(np.abs(star.real).max(), 1))
+
+def hodge_gram(m, z, tau, sign=1.0):
+    P, _ = hodge(m, z); P = sign*P; a, b = tau.real, tau.imag
+    return np.block([[P/b, -a*P/b], [-a*P/b, (a*a/b + b)*P]])
