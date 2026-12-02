@@ -230,6 +230,29 @@ def T39():
     import vacuum as V
     return V.teeth()
 
+def T40():
+    """teething of the dark families (C369): every dark family is its visible family dilated, so the hexagon (Koide) value is carried over exactly"""
+    import vacuum as V
+    r = V.u81(5.7e5, 5.7e5, 1.0, 0.0100, 0.0549, 0.0636); Ql = V._Q([V._VIS[k] for k in ('e', 'mu', 'tau')])
+    return abs(r['dark_Q_leptons'] - Ql) < 1e-12 and abs(r['dark_eD_GeV']/V._VIS['e'] - 5.7e5) < 1e-6, dict(Q=r['dark_Q_leptons'])
+
+def T41():
+    """teething of the rigorous zero count (C370): exactly 10 zeros below T = 50 and 29 below T = 100, every one proven on the critical line"""
+    from sieve import rigorous as RG
+    a, b = RG.all_on_line(50.0), RG.all_on_line(100.0)
+    return a['all_on_the_line'] and a['proven_total'] == 10 and b['all_on_the_line'] and b['proven_total'] == 29, dict(T50=a['proven_total'], T100=b['proven_total'])
+
+def T42():
+    """teething of the polygon rung (C371): the search found 16 reflexive polygons and every one obeys the 12 rule with its dual"""
+    import json, os
+    from sieve import ladder as LD
+    H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); return LD.polygon_teeth(json.load(open(os.path.join(H, 'cloud_runs', 'C371_polygons.json'))))
+
+def T43():
+    """teething of the blow-up framework (C372): the solver matches the exact CLM solution to 1e-8 and finds the blow-up time T* = 2 to 1%"""
+    from sieve import blowup as BU
+    return BU.teeth()
+
 def _run_one(name):
     import time as _t; t0 = _t.time()
     try: ok, info = globals()[name]()
@@ -258,7 +281,7 @@ def T12():
     return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld, killed_reruns=rerun)
 
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, T28, T29, T30, T31, T32, T33, T34, T35, T36, T37, T38, T39] + ([T9] if '--prize' in sys.argv else []); res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, T28, T29, T30, T31, T32, T33, T34, T35, T36, T37, T38, T39, T40, T41, T42, T43] + ([T9] if '--prize' in sys.argv else []); res = {}
     # C359 speed: the tests are independent, so they run on every core at once (longest first); each returns (name, PASS, seconds, info)
     from multiprocessing import Pool
     order = sorted(tests, key=lambda t: -_LAST.get(t.__name__, 1.0)); names = {t.__name__: t for t in tests}

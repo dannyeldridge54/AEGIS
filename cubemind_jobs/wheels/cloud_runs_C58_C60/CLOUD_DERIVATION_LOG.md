@@ -3687,3 +3687,10 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 
 ## C368 — fractal test of the hexagon's three-fold rule across the families (Danny 19:22): only the charged leptons
 - PREREG_C368. Koide Q = 2/3: leptons 0.66666 (yes); up 0.889, down 0.746 (no); neutrinos 0.580 and no lightest mass can reach 2/3 (no). Dark families not on the board. The pattern is not a fractal through the families. RESULT_C368.
+
+## C369–C372 — lined up and run (Danny 19:24)
+- **C369 dark families:** unit U81 (reported): every dark fermion = its visible partner × its dark factor (leptons dD_e, quarks the dark Higgs dD_h, neutrinos dD_ν): dark electron 290 GeV, dark muon 60 TeV, dark tau 1.0 PeV, dark top 9.8e7 GeV. A pure dilation per family, so the hexagon value carries over exactly (dark leptons Q = 2/3; dark quarks and neutrinos miss like ours). T40.
+- **C370 rigorous zero count:** sieve/rigorous.zero_count follows arg ζ in ball arithmetic (argument principle), so N(T) is an exact integer; with the proven sign changes: ALL zeros up to T = 200 (79) and up to T = 1000 (649) are PROVEN on the critical line (0.6 s for T = 1000). Evidence for RH up to that height; not a proof of RH. T41.
+- **C371 the polygon rung:** a search (not a typed list) finds every reflexive polygon — exactly 16 — and each obeys the 12 rule with its dual. P² (triangle, 3 corners), dP1, dP2, dP3 (hexagon, 6 corners) are among them: the del Pezzo cycles of the host are this rung. T42.
+- **C372 blow-up framework:** Constantin–Lax–Majda model (1D vortex stretching) solved pseudo-spectrally to 2e-14 of the exact solution; the blow-up time is recovered as T* = 2.0000000000000 from the growth of |Hω + iω|. The framework a 3D search would use; not a Navier–Stokes result. T43.
+- **Not done:** the flavour calculation on the collapsed dP3 (research-level), the 3D Navier–Stokes search, K3/fourfold rungs. 42/42 tests PASS.
