@@ -16,7 +16,7 @@ def batch(seed):
     tp = np.einsum('ij,ij->i', h, f @ m.S.T); keep = np.nonzero((tp >= 1) & (tp <= 88))[0][:B]; f, h, tp = f[keep], h[keep], tp[keep]
     if not len(f): return dict(tried=0, conv=0, rej={}, vac=[])
     s = rng.uniform(0.5, 3.0, (len(f), 1)); z0 = rng.uniform(-0.5, 0.5, (len(f), n)) + 1j*TIP[None]*s
-    z, tau, W0, res, em = FM.newton(m, f, h, z0, iters=30)
+    z, tau, W0, res, em = FM.newton(m, f, h, z0, iters=100)
     conv = (res < 1e-8) & np.isfinite(res); out, rej = [], dict(not_converged=int((~conv).sum()), outside_cone=0, gs=0, metric=0)
     for i in np.nonzero(conv)[0]:
         if em[i] <= 0 or tau[i].imag <= 0: rej['metric'] += 1; continue
