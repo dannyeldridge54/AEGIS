@@ -44,6 +44,7 @@ def lattice(bs, tag):
         Jm = kron_all([b.act(b.J) for b in bl]); F = invariant_functionals([Jm], [1])
         LT = kron_all([np.array(flint.fmpz_mat([[int(x) for x in row] for row in b.S]).inv().tolist(), dtype=object) for b in bl]).T
         return dict(F=F, Q=F.dot(LT).dot(F.T))
+    import lattice as _lat; compute.deps = (_lat,)
     return stage(f'lattice_{tag}', dict(bs=[(e, [str(x) for x in q], v) for e, q, v in bs]), compute)
 
 
@@ -75,8 +76,14 @@ def press(w, d, flip):
         if np.linalg.matrix_rank(t) > cur.shape[1]: cur = t; piv.append(j)
         if len(piv) == r: break
     Fs_inv = flint.fmpq_mat(flint.fmpz_mat([[int(F[i, j]) for j in piv] for i in range(r)])).inv()
+    mus = [b.mu for b in bl]
+    def apply_right(M, mats):                          # M (r x prod mu) times kron(mats): blockwise along each tensor axis, never forming the kron
+        T = M.reshape([M.shape[0]] + mus)
+        for ax, A in enumerate(mats):
+            T = np.moveaxis(np.tensordot(T, A, axes=([1 + ax], [0])), -1, 1 + ax)
+        return T.reshape(M.shape[0], -1)
     def R_of(qv):
-        FA = F.dot(A_of(qv)); return flint.fmpq_mat(flint.fmpz_mat([[int(FA[i, j]) for j in piv] for i in range(r)])) * Fs_inv
+        FA = apply_right(F, [b.act(q) for b, q in zip(bl, qv)]); return flint.fmpq_mat(flint.fmpz_mat([[int(FA[i, j]) for j in piv] for i in range(r)])) * Fs_inv
     X = R_of(qvec(gstar)); S = R_of(sig_q)
     to_sp = lambda M: sp.Matrix([[sp.Rational(int(M[i, j].p), int(M[i, j].q)) for j in range(M.ncols())] for i in range(M.nrows())])
     Xs, Ss = to_sp(X), to_sp(S)
@@ -88,7 +95,24 @@ def press(w, d, flip):
     def lker(Mm):
         den = sp.ilcm(*[x.q for x in Mm if x != 0]) if any(x != 0 for x in Mm) else 1
         return sp.Matrix(int_kernel(np.array((Mm.T * den).tolist(), dtype=object)).tolist())
-    KO = lker(polyM(phi, Xs))                                                             # Omega isotypic part (sigma-odd automatically)
+    # G_SL-invariant sublattice first (Omega's orbit lives there), then the primitive part under X inside it
+    gsl = [ks for ks in itertools.product(*[range(b.order) for b in bl]) if sumq(ks) == 0]
+    gens, span = [], {tuple(0 for _ in bl)}
+    for ks in gsl:
+        if ks in span: continue
+        gens.append(ks); frontier = list(span)
+        while frontier:
+            nx = []
+            for a in frontier:
+                for c in gens:
+                    t_ = tuple((x + y) % b.order for x, y, b in zip(a, c, bl))
+                    if t_ not in span: span.add(t_); nx.append(t_)
+            frontier = nx
+        if len(span) == len(gsl): break
+    Rg = [to_sp(R_of(qvec(ks))) for ks in gens]
+    Lsym = lker(sp.Matrix.hstack(*[(Rm - sp.eye(r)) for Rm in Rg])) if Rg else sp.eye(r)
+    Xsym = Lsym * Xs * Lsym.T * (Lsym * Lsym.T).inv()
+    KO = lker(polyM(phi, Xsym)) * Lsym                                                    # Omega isotypic part (sigma-odd automatically)
     sig_odd = (KO * Ss + KO).is_zero_matrix
     # Gauss-sum operator T = sum_u chi(u) X^u with chi the quadratic character of the CM field (forbidden set = +1)
     Fb = set(scr['forbidden']); units = [u for u in range(1, d) if math.gcd(u, d) == 1]
@@ -106,17 +130,19 @@ def press(w, d, flip):
     # Gauss sum magnitude on Omega's character
     g = sum(c * sp.exp(2 * sp.pi * sp.I * k / ordO) for k, c in chi.items()); g_abs = float(sp.Abs(sp.N(g, 30)))
     # small vectors
-    n = KO.rows; vals = []
+    n = KO.rows
+    qf_np = np.array([[float(qf[i, j]) for j in range(n)] for i in range(n)])    # exact rationals, small denominators: float is exact enough
+    if n > 12: return dict(error=f'Omega part rank {n} too large for the grid', rank=r)
     R_ = 1 if n > 8 else 2
-    for v in itertools.product(range(-R_, R_ + 1), repeat=n):
-        if not any(v): continue
-        x = sp.Matrix([v]); val = (x * qf * x.T)[0]
-        if val != 0: vals.append(val)
-    pos = sorted(x for x in vals if x > 0); neg = sorted(x for x in vals if x < 0)
+    grid = np.array(list(itertools.product(range(-R_, R_ + 1), repeat=n)), dtype=float); grid = grid[np.any(grid != 0, axis=1)]
+    vals = np.einsum('ij,jk,ik->i', grid, qf_np, grid); vals = np.round(vals, 9)
+    pos = sorted(set(v for v in vals if v > 1e-9)); neg = sorted(set(v for v in vals if v < -1e-9))
+    if not pos and not neg: return dict(error='tadpole form vanishes on the Omega part', omega_rank=n, sym_rank=Lsym.rows, rank=r, T_ok=bool(T_ok))
     sign = 1 if pos and (not neg or len(pos) >= len(neg)) else -1
     qmin = float(min(pos)) if sign == 1 else float(-max(neg))
+    eig = sorted(np.linalg.eigvalsh(qf_np).round(6).tolist())
     return dict(weights=list(w), d=d, flip=flip, point=p, mu=mu, rank=r, omega_rank=n, ord_omega=ordO, field=scr['field'], gauss=g_abs,
-                q_min=qmin, definite=(not neg) or (not pos), T_squared=str(g2), T_ok=bool(T_ok), sigma_odd=bool(sig_odd), N_times_gs=qmin / g_abs, seconds=round(time.time() - t0, 1))
+                q_min=qmin, definite=(not neg) or (not pos), eigenvalues=eig, T_squared=str(g2), T_ok=bool(T_ok), sigma_odd=bool(sig_odd), N_times_gs=qmin / g_abs, seconds=round(time.time() - t0, 1))
 
 
 if __name__ == '__main__':
