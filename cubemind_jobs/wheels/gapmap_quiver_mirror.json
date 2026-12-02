@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_mirror",
- "t": "2026-12-01 22:01",
+ "t": "2026-12-01 22:07",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1578,15 +1578,6 @@
    "note": "",
    "prepared": []
   },
-  "polylog_c.py not in the repo copy": {
-   "source": "M repo sync",
-   "kind": "wiring",
-   "closes": "copy and commit",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
   "[gate] U36:birefringence": {
    "source": "referee gate",
    "kind": "gate",
@@ -2323,6 +2314,15 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "polylog_c.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 22:07",
    "prepared": []
   },
   "inverse_flux.py not in the repo copy": {

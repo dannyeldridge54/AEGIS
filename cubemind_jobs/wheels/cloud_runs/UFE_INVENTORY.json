@@ -23,7 +23,7 @@
    "knob_unit": false,
    "code_hash": "89a85d447a",
    "equation": null,
-   "seconds": 0.05622
+   "seconds": 0.04809
   },
   "U3": {
    "title": "U3 tilt",
@@ -176,7 +176,7 @@
    "knob_unit": false,
    "code_hash": "0822fa6cdf",
    "equation": null,
-   "seconds": 7e-05
+   "seconds": 3e-05
   },
   "U33": {
    "title": "U33 dark ladder",
@@ -604,7 +604,7 @@
    "knob_unit": false,
    "code_hash": "ec33819ecb",
    "equation": null,
-   "seconds": 0.0001
+   "seconds": 8e-05
   },
   "U44": {
    "title": "U44 unfolding rails",
@@ -753,7 +753,7 @@
    "knob_unit": false,
    "code_hash": "ec33819ecb",
    "equation": null,
-   "seconds": 6e-05
+   "seconds": 4e-05
   },
   "U47": {
    "title": "U47 unfolding lattice",
@@ -959,7 +959,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.00071
+   "seconds": 0.00072
   },
   "U59": {
    "title": "U59 dark radiation <-> ruler <-> drift <-> H0 (C184)",
@@ -991,7 +991,7 @@
    "knob_unit": false,
    "code_hash": "422720a5f9",
    "equation": null,
-   "seconds": 0.00042
+   "seconds": 0.00044
   },
   "U60": {
    "title": "U60 the last reheating: volume modulus split + axion dark radiation (C186)",
@@ -1116,7 +1116,7 @@
    "knob_unit": false,
    "code_hash": "6e7dcc5ea7",
    "equation": null,
-   "seconds": 0.00066
+   "seconds": 0.00053
   },
   "U65": {
    "title": "U65 blow-up inflation reference lens (C224, not counted)",
@@ -1152,7 +1152,7 @@
    "knob_unit": true,
    "code_hash": "f609627199",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 4e-05
   },
   "U69": {
    "title": "U69 dark-baryon indirect detection (C288)",
@@ -1183,7 +1183,7 @@
    "knob_unit": false,
    "code_hash": "3c60a9cc1c",
    "equation": null,
-   "seconds": 3e-05
+   "seconds": 2e-05
   },
   "U72": {
    "title": "U72 Lyman-alpha reach of the dark acoustic scale (C284)",
@@ -1348,7 +1348,7 @@
    "knob_unit": false,
    "code_hash": "53bdc554da",
    "equation": null,
-   "seconds": 0.00019
+   "seconds": 0.00016
   },
   "U79": {
    "title": "U79 the vacuum-energy ledger (C365; reported, not scored)",
@@ -1387,7 +1387,7 @@
    "knob_unit": false,
    "code_hash": "a60db69d76",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 9e-05
   },
   "U80": {
    "title": "U80 the field binding the proton, the neutron and the dark proton (C366; reported, not scored)",
@@ -1427,7 +1427,7 @@
    "knob_unit": false,
    "code_hash": "a60db69d76",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 1e-05
   },
   "U81": {
    "title": "U81 the dark families (C369; reported, not scored)",
@@ -1500,7 +1500,7 @@
    "knob_unit": false,
    "code_hash": "fc6207303d",
    "equation": null,
-   "seconds": 0.00014
+   "seconds": 0.00015
   },
   "U66": {
    "title": "U66 electroweak precision S,T (C279)",
@@ -1564,7 +1564,7 @@
    "knob_unit": false,
    "code_hash": "5c1742393e",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 1e-05
   },
   "U73": {
    "title": "U73 black-hole superradiance (C279)",
@@ -1661,7 +1661,7 @@
    "knob_unit": false,
    "code_hash": "bafc9ca02a",
    "equation": null,
-   "seconds": 0.00023
+   "seconds": 0.00018
   },
   "U63": {
    "title": "U63 rolling dark energy through clocks, EP and birefringence (C194)",
@@ -1702,7 +1702,7 @@
    "knob_unit": false,
    "code_hash": "2c80bedae5",
    "equation": null,
-   "seconds": 0.00039
+   "seconds": 0.00033
   },
   "U51": {
    "title": "U51 growth and G drift",
@@ -1735,7 +1735,7 @@
    "knob_unit": false,
    "code_hash": "c3147941c1",
    "equation": null,
-   "seconds": 0.00032
+   "seconds": 0.00033
   },
   "U52": {
    "title": "U52 gravity sector",
@@ -1946,7 +1946,7 @@
    "knob_unit": false,
    "code_hash": "c246e8899c",
    "equation": null,
-   "seconds": 0.0001
+   "seconds": 8e-05
   },
   "U53": {
    "title": "U53 weak mixing at the dP point",
@@ -2056,7 +2056,7 @@
    "knob_unit": false,
    "code_hash": "3813083b5f",
    "equation": null,
-   "seconds": 0.00016
+   "seconds": 0.00012
   },
   "U41": {
    "title": "U41 quiver flavour, axion DM, leptogenesis",
@@ -2101,7 +2101,7 @@
    "knob_unit": false,
    "code_hash": "f8e6cedf41",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 2e-05
   },
   "U29": {
    "title": "U29 inflaton-breaking coupling",
@@ -2172,7 +2172,7 @@
    "knob_unit": false,
    "code_hash": "3382d6b34b",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U27": {
    "title": "U27 families on the fold",
@@ -2231,7 +2231,7 @@
    "knob_unit": false,
    "code_hash": "5b750d6fbd",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 0.0
   },
   "U4": {
    "title": "U4 n_s, r, running",
@@ -2271,7 +2271,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 0.00045
+   "seconds": 0.00041
   },
   "U5": {
    "title": "U5 volume mode",
@@ -2378,7 +2378,7 @@
    "knob_unit": false,
    "code_hash": "dbf3ef54d0",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 2e-05
   },
   "U8": {
    "title": "U8 two couplings",
@@ -2461,7 +2461,7 @@
    "knob_unit": false,
    "code_hash": "e639b50016",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 3e-05
   },
   "U10a": {
    "title": "U10a modulus mass ratio",
@@ -2570,7 +2570,7 @@
    "knob_unit": false,
    "code_hash": "aec64a9db7",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 2e-05
   },
   "U11": {
    "title": "U11 baryogenesis",
@@ -2653,7 +2653,7 @@
    "knob_unit": false,
    "code_hash": "2b67c46c79",
    "equation": null,
-   "seconds": 0.00027
+   "seconds": 0.00029
   },
   "U13": {
    "title": "U13 Higgs vs stability",
@@ -2687,7 +2687,7 @@
    "knob_unit": false,
    "code_hash": "5e7f74246e",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 1e-05
   },
   "U13w0": {
    "title": "U13w0 wino (anomaly only)",
@@ -2829,7 +2829,7 @@
    "knob_unit": false,
    "code_hash": "da39a3ee5e",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 2e-05
   },
   "U14": {
    "title": "U14 alpha_s threshold",
@@ -2966,7 +2966,7 @@
    "knob_unit": false,
    "code_hash": "f3c2808ee6",
    "equation": null,
-   "seconds": 5e-05
+   "seconds": 6e-05
   },
   "U26": {
    "title": "U26 assumption lights",
@@ -3104,7 +3104,7 @@
    "knob_unit": false,
    "code_hash": "ec82beae7e",
    "equation": null,
-   "seconds": 0.0
+   "seconds": 1e-05
   },
   "U17": {
    "title": "U17 dark matter",
@@ -3166,7 +3166,7 @@
    "knob_unit": false,
    "code_hash": "4007b88792",
    "equation": null,
-   "seconds": 1e-05
+   "seconds": 2e-05
   },
   "U19": {
    "title": "U19 BBN",
@@ -3198,7 +3198,7 @@
    "knob_unit": false,
    "code_hash": "d6586317ab",
    "equation": null,
-   "seconds": 0.00043
+   "seconds": 0.00048
   },
   "U20": {
    "title": "U20 proton",
@@ -3227,7 +3227,7 @@
    "knob_unit": false,
    "code_hash": "7aa01d6deb",
    "equation": null,
-   "seconds": 7e-05
+   "seconds": 6e-05
   }
  },
  "dials": {

@@ -23,3 +23,15 @@
   a >1-dimensional kernel (flat directions), not folds -> fixed: the tangent keeps its heading inside the kernel.
 - D7 (Danny 21:22): the derived values anchor the target - tau* from g_s = 0.121 and W0 = 10 imposed in the lattice as a closest-vector problem (Kannan embedding, weights 1/1e2/1e4);
   the underived phase of W is turned both ways (0, +-90, 180 deg), as the axion phases are. First look (s = 1): tadpole 86, W0 at the target 10.04, IASD gap 1.1e-3.
+- D8 (Danny 21:25): aim -> catch -> re-aim (each path's last held point becomes the next target). Hold-gate scale fixed to the whole flux (|X - X0| made it 1e3-1e6x too strict).
+- D9 (21:30, watching the paths): every path was driven into the Kahler-cone wall (cone 1 -> 0.07, instantons 0.2% -> 50%, one real fold at t ~ 0.066). Drift (initial direction
+  extrapolated to t = 1) measured for every candidate: at s = 0.6, 0.8, 1, 2, 4, 8 and theta = 0, 0.25, 0.5, every candidate (80-120 per point) heads OUT of the cone, by 50-10^4 x |Im z|,
+  growing with depth; deeper targets also lose the W0 = 10 anchor (s >= 4). Raising the tadpole cap to 10^4 (diagnostic only) does not change it.
+- D10 (21:42): lattice in the predicted-move metric (move = -J_ext^-1 A x, near-flat direction capped at 1e3; eigenvalue floor for LLL). Linearised moves 0.07-0.2 but the drift of the
+  same fluxes is still 136-387 x |Im z| out: the flat directions depend on the flux itself, so one reference linearisation does not hold the path.
+- D11 (21:50): the paths' stall at residual ~1e-8 near the wall was the 30-term truncation of the instanton series (0.5^30), not physics. New polylog_c: exact Li_s(e^mu), s = 0..3,
+  on both sides of a flop wall (series / mu-expansion / inversion; teeth vs mpmath 2e-14 on both sides; continuous across), MMIC = MMI continued through flop walls (equal to MMI inside the
+  cone to 1e-19). Vacua found past a wall are in a flopped phase: the 46 lines are continued exactly, but curves that appear only in that phase are not in the data - labelled, not accepted
+  as controlled. Paths at theta = 0 cross walls exactly at x = 1 (singular), so crossing runs use theta != 0.
+  First crossing run: paths cross cleanly (residual 1e-19 past the wall), held t up to 0.29 (was 0.12); stopped by exp overflow deep past the wall (fixed) and, at theta = 0.5, by a line
+  approaching x = 1 (a singular point of the mirror).

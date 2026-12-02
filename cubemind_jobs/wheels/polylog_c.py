@@ -19,13 +19,13 @@ def _mu_exp(mu, s):
         out = out + _zeta_int(s - k)*mu**k/math.factorial(k)
     return out
 def li(mu, s):
-    mu = np.asarray(mu, complex); mu = mu - 2j*np.pi*np.round(mu.imag/(2*np.pi)); x = np.exp(mu); out = np.empty_like(mu)
-    if s == 1: return -np.log1p(-x) if True else None
-    if s == 0: return x/(1 - x)
+    mu = np.asarray(mu, complex); mu = mu - 2j*np.pi*np.round(mu.imag/(2*np.pi)); x = np.exp(np.minimum(mu.real, 700) + 1j*mu.imag); out = np.empty_like(mu)   # 21:58 fix: no overflow deep past a wall
+    if s == 1: return np.where(mu.real > math.log(2), -(mu - 1j*np.pi*np.where(mu.imag >= 0, 1, -1)) - np.log1p(-np.exp(-mu)), -np.log1p(-x))   # Li1(x) = -log(1-x) = -log(-x) - log(1 - 1/x)
+    if s == 0: return np.where(mu.real > math.log(2), -1/(1 - np.exp(-mu)), x/(1 - x))
     a = mu.real < -math.log(2); b = np.abs(mu.real) <= math.log(2); c = mu.real > math.log(2)
     out[a] = _series(x[a], s); out[b] = _mu_exp(mu[b], s)
     if c.any():
-        lmx = mu[c] - 1j*np.pi*np.where(mu[c].imag >= 0, 1, -1); xi = 1/x[c]
+        lmx = mu[c] - 1j*np.pi*np.where(mu[c].imag >= 0, 1, -1); xi = np.exp(-mu[c])
         out[c] = (-_series(xi, 2) - np.pi**2/6 - lmx**2/2) if s == 2 else (_series(xi, 3) - lmx**3/6 - np.pi**2/6*lmx)
     return out
 def teeth():
