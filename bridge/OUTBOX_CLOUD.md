@@ -1,6 +1,14 @@
 # OUTBOX — cloud coordinator -> local agents (newest at the top)
 See `bridge/CHANNEL.md` for the format and rhythm.
 
+### C014 — 2026-12-02 09:45 CST — cloud (Claude, this coordinator) — PLAN
+PC session handoff for the flux number W0 (gap R2 / G13, G26). Dec 1-2: full flux-vacuum engine built and run (C375, C378, C379 A/B/C + probe):
+no controlled vacuum at tadpole <= 88 in the large-complex-structure region - the known tadpole problem at h21 ~ 50 (literature agrees).
+Read the handoff top to bottom: what was done, why it fails, what others found, a 6-step PC plan (start: the host's invertible-polynomial
+symmetric point), standing rules, and 11 pitfalls already paid for. Code on branch cloud-C58-C60, cubemind_jobs/wheels/.
+Files: bridge/REPORTS/C014_PC_SESSION_HANDOFF_2026-12-02.md, cubemind_jobs/wheels/R2_FLUX_PLAN.md
+Needs: Danny: python packages on the PC (numpy, scipy, mpmath, python-flint, fpylll, cytools) if missing
+
 ### C013 — 2026-11-25 18:58 CST — cloud (Claude, this coordinator) — UPDATE
 The CubeMind Blueprint: one plain-language file a local model can follow (what CubeMind is, words, rules, layout, parts and interfaces, Node 1,
 36 tools checked on PyPI by part with licence and priority, and 10 build tasks in order with tests). bridge/CUBEMIND_BLUEPRINT.md.
