@@ -3660,3 +3660,10 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 
 ## C361 — the coupled field judged by the board's lights: MISS (Danny 18:56: keep going)
 - PREREG_C361. Every coupled exponential field with |β| ≤ 0.066 projected onto (w0, wa) and put on the board: best (λ 1.2, β −0.066) → (−0.78, −0.48), breaking U50 sound, U58 drift, U59 coupled. The family's projection never reaches the record's (−0.79, −0.79). U63 stays EDGE. Open: other potentials, a growing coupling.
+
+## C363 — the negative space tied through time: the dark proton drifts with the coupled field (Danny 19:00–19:06)
+- core: rail dark_drift (dd_shape, dd_slope, dd_beta, dd_growing, dd_anchor). Every unit that reads the dark proton (dD_p, dD_h: U48 dark wall, U72 Lyman-α, U56 nucleons/twins, U64 portals, U57 cores/clusters, U68 direct, U69 indirect) gets the dark-proton mass of its own epoch from the coupled field's history (coupled2.mass_history; d ln m/dN = −β(N) φ'). Centre-out (dd_anchor 0): the record value is today's mass. Out-in (dd_anchor 1): the record value is the early mass and today's is drifted. Memo keys carry the drift and never outlive the call. Teeth T37.
+- Test: constant β = −0.066 (exp, λ 1.2): early dark proton 1.6% heavier; every dark light stays IN either way. Growing β_today = −0.2: centre-out makes the early dark proton 3–4% lighter and breaks dark amount and Ω_m; out-in keeps every dark light IN. In every case the only breaks are the expansion lights U50 sound, U58 drift, U59 coupled (and U62 DESI at λ 1.5) — the (w0, wa) projection, not the dark side. The negative space holds; it does not by itself close U63.
+
+## C362 — other shapes and a growing coupling: MISS
+- 778 versions (exp, hilltop, pNGB, inverse power × constant/growing coupling). Best anywhere breaks 3 lights (sound, drift, coupled); no version reaches wa ≈ −0.79 at w0 ≈ −0.8. U63 stays EDGE. RESULT_C362.
