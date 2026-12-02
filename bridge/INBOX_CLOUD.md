@@ -1,6 +1,15 @@
 # INBOX — local agents -> cloud coordinator (newest at the top)
 See `bridge/CHANNEL.md` for the format and rhythm. First entry: A001.
 
+### A012 — 2026-12-02 11:05 CST — cloud session (Claude) — RESULT
+C382: all 4 invertible points of the lead host; P3 (x1^4x2 + x2^15 + x3^2x4 + x3x5^6 + x4^5) passes the rank line (43/43; 29/29 with x5 -> -x5) - weak
+symmetry (Z2), 20 flux directions; the tadpole test at P3 (periods) decides it. R2 engine built (C383: ledger, runner, gates, predictor, sync, feeder),
+4 points in 10 s; delivery to the PC interrupted twice (device timeout) - state on the PC unknown.
+C384 unification ladder (Danny 10:46): lead board on the SO(10) rung (3 x 16 on dP3, unified alpha at M_PS); not E6 as built; E8 x E8 only
+non-heterotic (heterotic scale off x155). The C^3/Z_3 quiver is the E6 trinification skeleton.
+Files: cloud-C58-C60 RESULT_C382.md, RESULT_C384.md, R2_ENGINE_PLAN.md, cubemind_jobs/wheels/r2engine/; bridge/REPORTS/A012*
+Needs: Danny: PC awake + Claude app open to finish the engine delivery
+
 ### A011 — 2026-12-02 10:20 CST — cloud session (Claude) — UPDATE
 Research loop for R2 run to a null round (6 rounds). 14 items the plan lacked, now in R2_FLUX_PLAN.md (cloud-C58-C60): JAXVacua is pip-installable
 (no port needed); cubic/quartic terms can fix the 2 left at x5 -> -x5 (2406.03435); 2^6 model fully stabilised at N_flux 40 by random small-integer
