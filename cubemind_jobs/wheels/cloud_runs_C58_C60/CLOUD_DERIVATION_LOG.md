@@ -3713,3 +3713,6 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 - Twist: turning the two sides opposite ways (z → −z̄) is an exact symmetry: integer period map, every vacuum has a twin with the same W0, g_s, tadpole (1e-14). T47.
 - Pinch: a conifold throat on the flux side. 174 allowed throats; 16 lift the LVS minimum to within ×10 — closest (M, K) = (11, 2) and (18, 3) — so the host has room for the uplift (order of magnitude, c'' ~ 1 assumed). T48. RESULT_C376.
 - C375 search (instantons + all moduli turning together) still running.
+
+## C377 — the throat turned inward and mirror-turned, with catchers (Danny 20:42)
+- conifold.throat_turns: around the throat's circle (12 phases) and under the mirror turn (z_cf → conj, (M, K) → (−M, −K)) for the two best throats (11, 2) and (18, 3): catchers caught nothing — depth, uplift (0.96 and 1.02 of the LVS depth) and tadpole identical at every phase. Reading: the phase of the pinched cycle is a flat direction at this order (a throat axion); its mass comes only from next-order terms (not built).

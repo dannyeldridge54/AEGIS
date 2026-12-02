@@ -1,0 +1,18 @@
+[
+ {
+  "M": 11,
+  "K": 2,
+  "steps": 12,
+  "uplift_over_lvs": 0.9575642228757115,
+  "caught": [],
+  "reading": "nothing changes at this order: the depth |z_cf| and the uplift are the same at every phase and under the mirror turn; the phase is a flat direction (a throat axion) whose mass needs the next-order terms"
+ },
+ {
+  "M": 18,
+  "K": 3,
+  "steps": 12,
+  "uplift_over_lvs": 1.020934008287204,
+  "caught": [],
+  "reading": "nothing changes at this order: the depth |z_cf| and the uplift are the same at every phase and under the mirror turn; the phase is a flat direction (a throat axion) whose mass needs the next-order terms"
+ }
+]
