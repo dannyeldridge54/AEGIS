@@ -467,3 +467,37 @@ def drift(m, f, h, zs, H):
         dz = (T[:n] + 1j*T[n:2*n])/T[-1]*sig; ze = zs + dz; ce = ze.imag @ H.T
         out.append(dict(cone_end=float(ce.min()), inst_end=float(m.inst_size(ze[None])[0]) if ce.min() > 0 else np.inf, wall=int(np.argmin(ce)), speed=float(np.abs(dz).max()/sig)))
     return out
+
+# ---- C378 D10 (Danny 21:42 "turn the mirrors, turn the dials, get it as close as you can"): the lattice measures the PREDICTED MOVE itself. Near-ISD was not enough: the
+# equations have near-flat directions (singular values 1e-5 of the largest), so a tiny leftover is magnified into a move 200x |Im z| - out through the cone wall.
+# Linearise around the target: g(z, tau; x) = A_raw(z, tau) x; for a reference real null flux x0 the move is d = -J_ext(x0)^-1 A_raw x, J_ext = d(A_raw x0)/d(z, tau).
+# Lattice metric: Gm + mu (Gm - 2T) + nu D^T D, D = (move in z in units of |Im z|, move in tau in units of tau) - short vectors are small-tadpole, near-ISD AND barely move.
+def system_raw(m, z, tau):
+    Pi, dPi = m.parts(z[None]); SP = m._S(Pi)[0]; SdP = m._S(dPi)[0]; em = 1j*np.vdot(Pi[0], SP); Ka = -(1j*(SdP @ np.conj(Pi[0])))/em; V = SdP + Ka[:, None]*SP[None]
+    Ac = np.array([np.concatenate([v, -tau*v]) for v in V] + [np.concatenate([SP, -np.conj(tau)*SP])]); return np.vstack([Ac.real, Ac.imag])
+
+def move_matrix(m, zs, tau, x0, e=None):
+    n = m.n; e = e or 1e-6*np.abs(zs).max(); base = system_raw(m, zs, tau) @ x0; cols = []
+    for k in range(2*n + 2):
+        dz = np.zeros(n, complex); dt = 0.0
+        if k < n: dz[k] = e
+        elif k < 2*n: dz[k - n] = 1j*e
+        elif k == 2*n: dt = e*abs(tau)/np.abs(zs).max()
+        else: dt = 1j*e*abs(tau)/np.abs(zs).max()
+        h_ = e if k < 2*n else e*abs(tau)/np.abs(zs).max(); cols.append((system_raw(m, zs + dz, tau + dt) @ x0 - base)/h_)
+    J = np.array(cols).T; Ar = system_raw(m, zs, tau); Dm = -np.linalg.lstsq(J, Ar, rcond=1e-12)[0]
+    sc = np.concatenate([np.full(2*n, 1/np.abs(zs.imag).min()), np.full(2, 1/abs(tau))]); return Dm*sc[:, None]
+
+def move_candidates(m, zs, tau, x0, mu=1e3, nus=(1e2, 1e4, 1e6), lam=1e2, K=40):
+    L = 2*m.n + 2; Tm = 0.5*np.block([[np.zeros((L, L)), m.S.T], [m.S, np.zeros((L, L))]]); Gm = hodge_gram(m, zs, tau); R = Gm - 2*Tm; Dm = move_matrix(m, zs, tau, x0)
+    Pi = m.parts(zs[None])[0]; SP = m._S(Pi)[0]; em = (1j*np.vdot(Pi[0], SP)).real; wv = np.concatenate([SP, -tau*SP])/np.sqrt(em); a, b = wv.real, wv.imag; out = []
+    for nu, phi in itertools.product(nus, PHIS):
+        Gp = Gm + mu*R + nu*(Dm.T @ Dm) + lam*(np.outer(a, a) + np.outer(b, b)); Gp = (Gp + Gp.T)/2; w, V = np.linalg.eigh(Gp); Lb = V*np.sqrt(np.maximum(w, 0))
+        sc = min(1e5/np.sqrt(max(w.min(), 1e-30)), 1e10); Wt = W0_DER*np.exp(1j*phi); c = lam*np.linalg.solve(Gp, a*Wt.real + b*Wt.imag); t = c @ Lb
+        Bx = np.zeros((2*L + 1, 2*L + 1), dtype=object); Bx[:2*L, :2*L] = np.rint(Lb*sc).astype(object); Bx[2*L, :2*L] = np.rint(t*sc).astype(object); Bx[2*L, 2*L] = int(max(1, np.sqrt(abs(t @ t))*sc))
+        M = IntegerMatrix.from_matrix([[int(v) for v in r] for r in Bx]); U = IntegerMatrix.identity(2*L + 1); LLL.reduction(M, U)
+        Ua = np.array([[U[i, j] for j in range(2*L + 1)] for i in range(2*L + 1)], float); hom = Ua[:, :2*L][Ua[:, -1] == 0][:24]; sol = [-r[-1]*r[:2*L] for r in Ua if abs(r[-1]) == 1]
+        out += sol + [x + sg*v for x in sol for v in hom for sg in (1, -1)] + list(hom)
+    X = np.unique(np.array(out), axis=0); N = np.einsum('ij,ij->i', X[:, L:], m._S(X[:, :L])); k = (N >= 1) & (N <= 88); X, N = X[k], N[k]
+    mv = np.abs(X @ Dm.T).max(1); W0x = np.abs(X @ wv); o = np.argsort(np.log10(np.maximum(mv, 1e-12)) + np.abs(np.log(np.maximum(W0x, 1e-9)/W0_DER)))[:K]
+    return X[o, :L], X[o, L:], N[o], mv[o], W0x[o]
