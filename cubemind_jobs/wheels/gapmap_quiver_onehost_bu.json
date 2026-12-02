@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost_bu",
- "t": "2026-12-01 19:13",
+ "t": "2026-12-01 19:18",
  "items": {
   "U36:birefringence is EDGE": {
    "source": "A lens",
@@ -1524,6 +1524,15 @@
    "note": "",
    "prepared": []
   },
+  "U80 computes ['bind_dark', 'bind_visible_max', 'bind_mirror_ratio', 'bind_dark_mass_shift'] with no light": {
+   "source": "G untested output",
+   "kind": "container",
+   "closes": "give it a lens or retire it",
+   "goalpost": null,
+   "status": "open",
+   "note": "",
+   "prepared": []
+  },
   "U10 computes ['B_axion'] with no light": {
    "source": "G untested output",
    "kind": "container",
@@ -1582,15 +1591,6 @@
    "source": "J crash",
    "kind": "wiring",
    "closes": "guard the unit against that input",
-   "goalpost": null,
-   "status": "open",
-   "note": "",
-   "prepared": []
-  },
-  "vacuum.py not in the repo copy": {
-   "source": "M repo sync",
-   "kind": "wiring",
-   "closes": "copy and commit",
    "goalpost": null,
    "status": "open",
    "note": "",
@@ -2413,6 +2413,15 @@
    "goalpost": null,
    "status": "open",
    "note": "",
+   "prepared": []
+  },
+  "vacuum.py not in the repo copy": {
+   "source": "M repo sync",
+   "kind": "wiring",
+   "closes": "copy and commit",
+   "goalpost": null,
+   "status": "closed",
+   "note": "closed by the wheel 2026-12-01 19:18",
    "prepared": []
   },
   "coupled2.py not in the repo copy": {
