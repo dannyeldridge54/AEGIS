@@ -1,0 +1,124 @@
+"""C398 R5 press: for (host weights, d, O7 flip): pick the smallest Fermat/2-chain invertible point compatible with the flip, build its exact
+cycle lattice (checkpointed), take the Omega-orbit isotypic sublattice, realise tau's imaginary unit by the Gauss-sum operator
+T = sum_u chi_D(u) X^u (eigenvalue chi_D(u0) * g on Omega's partner u0, g = Gauss sum, so F = a H + b T H is ISD on the forbidden set),
+and return the tadpole form q_T(H) = <T H, H> (N = b q_T(H), g_s = 1 / (b |g|)). usage: press_host.py w1,..,w5 d flip"""
+import os, sys, json, math, itertools, time
+os.environ.setdefault('SYMPY_GROUND_TYPES', 'python')
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [HERE, os.path.dirname(HERE)]
+from fractions import Fraction as Fr
+import numpy as np, sympy as sp, flint
+from lattice import Block, kron_all, invariant_functionals, int_kernel
+from r2sys import algebra as AL
+from r2sys.checkpoint import stage
+from weight_screen import screen
+
+
+def block_specs(terms, w, d):
+    """terms -> list of (exps, q, var indices) for Fermat (1 var) and 2-chain blocks; None if another block type occurs"""
+    pointer = {i: j for i, a, j in terms}; expo = {i: a for i, a, j in terms}; target = {j for _, _, j in terms if j is not None}
+    blocks, used = [], set()
+    for i, a, j in terms:
+        if i in used: continue
+        if j is None and i not in target: blocks.append(((a,), (Fr(w[i], d),), (i,))); used.add(i)
+        elif j is not None and pointer.get(j) is None and i not in target:
+            blocks.append(((a, expo[j]), (Fr(w[i], d), Fr(w[j], d)), (i, j))); used |= {i, j}
+    return blocks if len(used) == len(w) else None
+
+
+def pick_point(w, d, flip):
+    AL.W_, AL.D = tuple(w), d; best = None
+    for p in AL.enumerate_points():
+        if not all(a % 2 == 0 for i, a, j in p if i == flip) or any(j == flip for _, _, j in p): continue
+        bs = block_specs(p, w, d)
+        if not bs: continue
+        mu = 1
+        for e, q, v in bs: mu *= Block(e, q).mu
+        if best is None or mu < best[0]: best = (mu, p, bs)
+    return best
+
+
+def lattice(bs, tag):
+    def compute():
+        bl = [Block(e, q) for e, q, v in bs]
+        for b in bl: b.set_phi(b.phi_varolin())
+        Jm = kron_all([b.act(b.J) for b in bl]); F = invariant_functionals([Jm], [1])
+        LT = kron_all([np.array(flint.fmpz_mat([[int(x) for x in row] for row in b.S]).inv().tolist(), dtype=object) for b in bl]).T
+        return dict(F=F, Q=F.dot(LT).dot(F.T))
+    return stage(f'lattice_{tag}', dict(bs=[(e, [str(x) for x in q], v) for e, q, v in bs]), compute)
+
+
+def press(w, d, flip):
+    t0 = time.time(); scr = screen(tuple(w), d)
+    pk = pick_point(w, d, flip)
+    if not pk: return dict(error='no Fermat/2-chain point compatible with the flip')
+    mu, p, bs = pk; tag = f"{'_'.join(map(str, w))}_{d}_x{flip}"
+    L = lattice(bs, tag); F, Q = L['F'], L['Q']; r = F.shape[0]; dJ = d
+    bl = [Block(e, q) for e, q, v in bs]
+    for b in bl: b.set_phi(b.phi_varolin())
+    order = [v for e, q, vs in bs for v in vs]                                  # tensor variable order
+    # group elements as block exponent tuples (powers of each block generator)
+    def qvec(ks): return [tuple((k * x) % 1 for x in b.g) for k, b in zip(ks, bl)]
+    def sumq(ks): return sum(sum(v) for v in qvec(ks)) % 1
+    qs = [sum(Fr(1)*x for x in b.q) for b in bl]
+    # Omega's character value on an element = exp(2 pi i sum q(g)); its order = max order over block generators of sum q
+    ordO = math.lcm(*[(sum(b.g)).denominator for b in bl])
+    gstar = next(ks for ks in itertools.product(*[range(b.order) for b in bl]) if sumq(ks) == Fr(1, ordO))
+    fpos = order.index(flip); bi = next(i for i, (e, q, vs) in enumerate(bs) if flip in vs); within = bs[bi][2].index(flip)
+    sig_q = [tuple(Fr(0) for _ in b.g) for b in bl]; sig_q[bi] = tuple(Fr(1, 2) if k == within else Fr(0) for k in range(len(bl[bi].g)))
+    def A_of(qv): return kron_all([b.act(q) for b, q in zip(bl, qv)])
+    # columns basis for exact solves
+    Fl = flint.fmpz_mat([[int(x) for x in row] for row in F])
+    piv, cur = [], np.zeros((r, 0))
+    Ff = np.array(F, dtype=float)
+    for j in range(F.shape[1]):
+        t = np.hstack([cur, Ff[:, j:j + 1]])
+        if np.linalg.matrix_rank(t) > cur.shape[1]: cur = t; piv.append(j)
+        if len(piv) == r: break
+    Fs_inv = flint.fmpq_mat(flint.fmpz_mat([[int(F[i, j]) for j in piv] for i in range(r)])).inv()
+    def R_of(qv):
+        FA = F.dot(A_of(qv)); return flint.fmpq_mat(flint.fmpz_mat([[int(FA[i, j]) for j in piv] for i in range(r)])) * Fs_inv
+    X = R_of(qvec(gstar)); S = R_of(sig_q)
+    to_sp = lambda M: sp.Matrix([[sp.Rational(int(M[i, j].p), int(M[i, j].q)) for j in range(M.ncols())] for i in range(M.nrows())])
+    Xs, Ss = to_sp(X), to_sp(S)
+    xs = sp.symbols('xs'); phi = sp.cyclotomic_poly(ordO, xs)
+    def polyM(pol, M):
+        P = sp.zeros(M.rows); Mk = sp.eye(M.rows)
+        for c in reversed(sp.Poly(pol, xs).all_coeffs()): P += c * Mk; Mk = Mk * M
+        return P
+    def lker(Mm):
+        den = sp.ilcm(*[x.q for x in Mm if x != 0]) if any(x != 0 for x in Mm) else 1
+        return sp.Matrix(int_kernel(np.array((Mm.T * den).tolist(), dtype=object)).tolist())
+    KO = lker(polyM(phi, Xs))                                                             # Omega isotypic part (sigma-odd automatically)
+    sig_odd = (KO * Ss + KO).is_zero_matrix
+    # Gauss-sum operator T = sum_u chi(u) X^u with chi the quadratic character of the CM field (forbidden set = +1)
+    Fb = set(scr['forbidden']); units = [u for u in range(1, d) if math.gcd(u, d) == 1]
+    # map Omega partner u (mod d) to X-power: X acts on the Omega character as zeta_ordO; partner u -> u mod ordO
+    T = sp.zeros(r); Xp = sp.eye(r); powers = {}
+    for k in range(ordO): powers[k] = Xp; Xp = Xp * Xs
+    chi = {}
+    for u in units: chi[u % ordO] = 1 if u in Fb else -1
+    for k, c in chi.items(): T += c * powers[k]
+    g2 = sp.nsimplify(sp.expand(sp.N(sum(c * sp.exp(2 * sp.pi * sp.I * k / ordO) for k, c in chi.items()) ** 2, 40)), rational=True)
+    T_ok = ((KO * T * T) - g2 * KO).is_zero_matrix                                      # T^2 = g^2 on the Omega part (T realises sqrt(-D))
+    Qm = sp.Matrix(Q.tolist()) / dJ
+    TO = KO * T                                                                          # T acting on Omega-part rows: (row) T
+    B = TO * Qm * KO.T; qf = (B + B.T) / 2 * sp.Rational(1, 1)
+    # Gauss sum magnitude on Omega's character
+    g = sum(c * sp.exp(2 * sp.pi * sp.I * k / ordO) for k, c in chi.items()); g_abs = float(sp.Abs(sp.N(g, 30)))
+    # small vectors
+    n = KO.rows; vals = []
+    R_ = 1 if n > 8 else 2
+    for v in itertools.product(range(-R_, R_ + 1), repeat=n):
+        if not any(v): continue
+        x = sp.Matrix([v]); val = (x * qf * x.T)[0]
+        if val != 0: vals.append(val)
+    pos = sorted(x for x in vals if x > 0); neg = sorted(x for x in vals if x < 0)
+    sign = 1 if pos and (not neg or len(pos) >= len(neg)) else -1
+    qmin = float(min(pos)) if sign == 1 else float(-max(neg))
+    return dict(weights=list(w), d=d, flip=flip, point=p, mu=mu, rank=r, omega_rank=n, ord_omega=ordO, field=scr['field'], gauss=g_abs,
+                q_min=qmin, definite=(not neg) or (not pos), T_squared=str(g2), T_ok=bool(T_ok), sigma_odd=bool(sig_odd), N_times_gs=qmin / g_abs, seconds=round(time.time() - t0, 1))
+
+
+if __name__ == '__main__':
+    w = [int(x) for x in sys.argv[1].split(',')]; d = int(sys.argv[2]); flip = int(sys.argv[3])
+    print(json.dumps(press(w, d, flip), default=str), flush=True)
