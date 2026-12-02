@@ -2,7 +2,7 @@
 cycle lattice (checkpointed), take the Omega-orbit isotypic sublattice, realise tau's imaginary unit by the Gauss-sum operator
 T = sum_u chi_D(u) X^u (eigenvalue chi_D(u0) * g on Omega's partner u0, g = Gauss sum, so F = a H + b T H is ISD on the forbidden set),
 and return the tadpole form q_T(H) = <T H, H> (N = b q_T(H), g_s = 1 / (b |g|)). usage: press_host.py w1,..,w5 d flip"""
-import os, sys, json, math, itertools, time
+import os, sys, json, math, itertools, time, hashlib
 os.environ.setdefault('SYMPY_GROUND_TYPES', 'python')
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [HERE, os.path.dirname(HERE)]
 from fractions import Fraction as Fr
@@ -48,11 +48,17 @@ def lattice(bs, tag):
     return stage(f'lattice_{tag}', dict(bs=[(e, [str(x) for x in q], v) for e, q, v in bs]), compute)
 
 
-def press(w, d, flip):
+def press(w, d, flip, terms=None):
     t0 = time.time(); scr = screen(tuple(w), d)
-    pk = pick_point(w, d, flip)
+    if terms is not None:
+        bs_ = block_specs(terms, w, d); pk = None
+        if bs_:
+            mu_ = 1
+            for e, q, v in bs_: mu_ *= Block(e, q).mu
+            pk = (mu_, terms, bs_)
+    else: pk = pick_point(w, d, flip)
     if not pk: return dict(error='no Fermat/2-chain point compatible with the flip')
-    mu, p, bs = pk; tag = f"{'_'.join(map(str, w))}_{d}_x{flip}"
+    mu, p, bs = pk; tag = f"{'_'.join(map(str, w))}_{d}_x{flip}" + ('' if terms is None else '_' + hashlib.sha1(json.dumps(p).encode()).hexdigest()[:8])
     L = lattice(bs, tag); F, Q = L['F'], L['Q']; r = F.shape[0]; dJ = d
     bl = [Block(e, q) for e, q, v in bs]
     for b in bl: b.set_phi(b.phi_varolin())
@@ -115,14 +121,14 @@ def press(w, d, flip):
     KO = lker(polyM(phi, Xsym)) * Lsym                                                    # Omega isotypic part (sigma-odd automatically)
     sig_odd = (KO * Ss + KO).is_zero_matrix
     # Gauss-sum operator T = sum_u chi(u) X^u with chi the quadratic character of the CM field (forbidden set = +1)
-    Fb = set(scr['forbidden']); units = [u for u in range(1, d) if math.gcd(u, d) == 1]
-    # map Omega partner u (mod d) to X-power: X acts on the Omega character as zeta_ordO; partner u -> u mod ordO
+    import host_scan2 as HS
+    hs = HS.scan_point(p, tuple(w), d, flip); Fb = set(hs.get('forbidden', [])); assert hs.get('omega_order') == ordO, ('orbit order mismatch', hs.get('omega_order'), ordO)
     T = sp.zeros(r); Xp = sp.eye(r); powers = {}
     for k in range(ordO): powers[k] = Xp; Xp = Xp * Xs
-    chi = {}
-    for u in units: chi[u % ordO] = 1 if u in Fb else -1
+    chi = {u: (1 if u in Fb else -1) for u in range(1, ordO) if math.gcd(u, ordO) == 1}
     for k, c in chi.items(): T += c * powers[k]
-    g2 = sp.nsimplify(sp.expand(sp.N(sum(c * sp.exp(2 * sp.pi * sp.I * k / ordO) for k, c in chi.items()) ** 2, 40)), rational=True)
+    g2c = complex(sp.N(sum(c * sp.exp(2 * sp.pi * sp.I * k / ordO) for k, c in chi.items()) ** 2, 40))
+    g2 = sp.Integer(round(g2c.real)) if abs(g2c.imag) < 1e-9 and abs(g2c.real - round(g2c.real)) < 1e-9 else sp.nsimplify(g2c)   # a quadratic Gauss sum squared is an integer
     T_ok = ((KO * T * T) - g2 * KO).is_zero_matrix                                      # T^2 = g^2 on the Omega part (T realises sqrt(-D))
     Qm = sp.Matrix(Q.tolist()) / dJ
     TO = KO * T                                                                          # T acting on Omega-part rows: (row) T
@@ -141,10 +147,25 @@ def press(w, d, flip):
     sign = 1 if pos and (not neg or len(pos) >= len(neg)) else -1
     qmin = float(min(pos)) if sign == 1 else float(-max(neg))
     eig = sorted(np.linalg.eigvalsh(qf_np).round(6).tolist())
-    return dict(weights=list(w), d=d, flip=flip, point=p, mu=mu, rank=r, omega_rank=n, ord_omega=ordO, field=scr['field'], gauss=g_abs,
+    # half-step tau = a + b (1 + sqrt(-D))/2: needs (H + T H)/2 integral; tadpole N = b q(H)/2, Im tau = b |g| / 2
+    Tco = (KO * T) * KO.T * (KO * KO.T).inv()
+    half = []
+    if all(x.q == 1 for x in Tco):
+        Tn = np.array([[int(Tco[i, j]) for j in range(n)] for i in range(n)])
+        sub = [v for v in grid if np.all(np.mod((v.astype(int) @ (np.eye(n, dtype=int) + Tn)), 2) == 0)]
+        if sub:
+            sv = np.array(sub); hv = np.round(np.einsum('ij,jk,ik->i', sv, qf_np, sv) * sign, 9); hv = hv[hv > 1e-9]
+            if len(hv): half = [float(hv.min())]
+    steps = []
+    for b in range(1, 9):
+        steps.append(dict(step='full', b=b, g_s=1 / (b * g_abs), N=b * qmin))
+        if half: steps.append(dict(step='half', b=b, g_s=2 / (b * g_abs), N=b * half[0] / 2))
+    steps.sort(key=lambda x: -x['g_s'])
+    return dict(tau_steps=steps, half_step_allowed=bool(half), q_min_half=half[0] if half else None, weights=list(w), d=d, flip=flip, point=p, mu=mu, rank=r, omega_rank=n, ord_omega=ordO, field=scr['field'], gauss=g_abs,
                 q_min=qmin, definite=(not neg) or (not pos), eigenvalues=eig, T_squared=str(g2), T_ok=bool(T_ok), sigma_odd=bool(sig_odd), N_times_gs=qmin / g_abs, seconds=round(time.time() - t0, 1))
 
 
 if __name__ == '__main__':
     w = [int(x) for x in sys.argv[1].split(',')]; d = int(sys.argv[2]); flip = int(sys.argv[3])
-    print(json.dumps(press(w, d, flip), default=str), flush=True)
+    terms = json.loads(sys.argv[4]) if len(sys.argv) > 4 else None
+    print(json.dumps(press(w, d, flip, terms), default=str), flush=True)

@@ -3730,3 +3730,11 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 ## C394 — the combined vacuum (Danny 12:31 "fix it and combine the two"): W0 != 0 just off P1; explicit flux N = 60 at g_s = 1; weak coupling over budget
 - PREREG_C394. Base = the exact W0 = 0 flux at P1 (Q(i) orbit): exact Yukawas 1/75 make all 4 symmetric moduli massive. Add an Omega-orbit flux with the same Q(i) structure: the C393 obstruction reduces to ONE component (k = 7), absorbed by shifting the modulus y1^2 y2^2 y4 y5^2; W0 != 0; the leftover dilaton mix gets m_3/2. Chain period constants via the covering u^a + v^(ab) (exact for 42/46 and 4/6 characters).
 - Exact tadpole: N = (q5 + qO)/g_s with minima 50 + 10 -> explicit integral flux at tau = i with N = 60 <= 88. At the board's g_s 0.38 it needs >= 158 (> 136 room). Next: cheaper flux using non-symmetric or twisted directions, or accept g_s ~ 0.5-1. RESULT_C394.
+
+## C398 — pattern-first reach to a W0 != 0 vacuum: first exact hit on host 76d81854c6a2 (P(3,6,5,14,2)[30], Hodge (13,49), O7 x3)
+- Speed layer: checkpoint + Freivalds probes; blockwise symmetry action; reach engine. Reach: catalogue 1704 -> 79 (weights CM test) -> 66 (h11 >= 2 + dP)
+  -> dP3 + O7 room -> 14 (host, flip) pairs -> per-point orbit test (D4: chain points have their own orbit order) -> W0-direct points on 6 hosts
+  (3 are loop-type: lattice code pending).
+- Press 76d8 x3 at P1 = y1^10 + y2^5 + y3^6 + y4^2 y5 + y5^15 (mu 2880, untwisted rank 96): Omega part rank 8, CM field Q(sqrt-15), Gauss operator
+  T^2 = -15 exactly, tadpole form definite (ISD), sigma-odd. N_flux x g_s = 31.0; half-step tau allowed. Exact SUSY flux with W0 != 0 AT the
+  symmetric point: g_s 0.258 (N 120) or 0.172 (N 180) inside room 215; g_s 0.129 needs 240. Compare lead a723: impossible at its point, 60/g_s.
