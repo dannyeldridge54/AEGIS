@@ -320,7 +320,7 @@ def T12():
     return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld, killed_reruns=rerun)
 
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, T28, T29, T30, T31, T32, T33, T34, T35, T36, T37, T38, T39, T40, T41, T42, T43, T44, T45, T46, T47, T48] + ([T9] if '--prize' in sys.argv else []) + ([T49] if '--heavy' in sys.argv else [])   # T49 (C378 teeth, ~3 GB) only on demand: in the per-cycle pool it ran the container out of memory and hung the runner; res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, T28, T29, T30, T31, T32, T33, T34, T35, T36, T37, T38, T39, T40, T41, T42, T43, T44, T45, T46, T47, T48] + ([T9] if '--prize' in sys.argv else []) + ([T49] if '--heavy' in sys.argv else []); res = {}   # T49 (C378 teeth, ~3 GB) only on demand (--heavy): too heavy for the per-cycle parallel pool
     # C359 speed: the tests are independent, so they run on every core at once (longest first); each returns (name, PASS, seconds, info)
     from multiprocessing import Pool
     order = sorted(tests, key=lambda t: -_LAST.get(t.__name__, 1.0)); names = {t.__name__: t for t in tests}
