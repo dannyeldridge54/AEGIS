@@ -356,7 +356,7 @@
     "U50:sound"
    ],
    "kind": "theory",
-   "next": "C131 ping-pong over all 62 notes (4 compass orders agree): the thread must land at w0 -0.550, wa -1.256 (omega_m 0.1420, h 0.646), crossing w = -1 at z 0.56; walls: CMB theta* and DESI LRG1-LRG3+ELG1 (middle band). Derive the torsion thread F(a) on this host and test whether it gives that point."
+   "next": "C131 ping-pong over all 62 notes (4 compass orders agree): the thread must land at w0 -0.550, wa -1.256 (omega_m 0.1420, h 0.646), crossing w = -1 at z 0.56; walls: CMB theta* and DESI LRG1-LRG3+ELG1 (middle band). Derive the torsion thread F(a) on this host and test whether it gives that point. | RESOLVED as a cosmological constant (C390: data w0 1.1 sigma from -1, the thread target -0.55 misses by 8.7 sigma; C360-C364 coupled DE MISS; C392: thread_static, no kination). The thread target is retired; dark energy = uplifted vacuum energy (G45)."
   },
   {
    "id": "G31",
