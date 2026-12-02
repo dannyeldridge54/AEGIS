@@ -3624,3 +3624,11 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 
 ## C354 — all pole maps in one container (Danny 18:26: fastest)
 - sieve/poles.py runs knob map → axes → cube → census → onion → turning in one process on one shared engine (memo carried across maps); one job ('poles') replaces five. Timing: 8.4 + 3.4 + 31.8 + 1.6 + 3.5 + 0.5 = 49 s, against ~2 min as separate jobs; 97% of board points reused (62,485 of 64,428 calls in the first two maps). Full suite 32/32 PASS (T9 prize suite 7/7 checks PASS, evidence only).
+
+## C355 — every number, every direction: universal scale toggles (Danny 18:31)
+- core.evaluate(scales={name: f}) scales ANY number in the engine: a field dial (after the field is built) or any unit output (where it is computed, so every reader downstream sees it); f < 0 flips a sign; the record can carry toggles as 'scale:<name>' keys. Teeth T34 (identity, output reaches readers, record toggle = call, board restores).
+- sieve/scales.py (inside the poles container) walks every number that a deeper unit reads up and down to its first break. Onion speed-up: 224 leaf outputs (read by nothing) skipped; 125 numbers probed in ~20 s. 36 are pinned, 89 free over ×1/4–×4. Tightest (±2%): α_s, dD_p, κ_D, n_s, the Higgs parity, mp_scale and sin²θ_W (±4%); Vol −4%/+16%, m32 ×0.66–×1.38.
+
+## C356 — rigorous numbers by layers (Danny 18:31–18:32)
+- sieve/rigorous.py on python-flint ball arithmetic: prove_positive(f, a, b) proves an inequality on a whole interval, coarse layer first, splitting only the undecided pieces; zeros_on_line(T) proves sign changes of Hardy's Z. Teeth T35 (x − sin x > 0 on [0.01, 2] proven; exactly 10 zeros to T = 50).
+- Up to T = 200: 79 zeros PROVEN on the critical line; the Riemann–von Mangoldt count is 79.2, so every zero up to 200 is on the line (closing that count rigorously needs Turing's method, not built). Evidence for RH up to T = 200, not a proof. The Navier–Stokes self-similar blow-up search is not built yet.
