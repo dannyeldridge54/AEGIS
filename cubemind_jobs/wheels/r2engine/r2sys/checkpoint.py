@@ -14,6 +14,11 @@ STORE = os.environ.get('R2_CHECKPOINTS', os.path.join(os.path.dirname(os.path.di
 def _fp(name, inputs, fn):
     try: src = inspect.getsource(fn)
     except (OSError, TypeError): src = repr(fn)
+    try: src += inspect.getsource(inspect.getmodule(fn))      # C395a: any edit to the stage's module (its helpers) also invalidates the checkpoint
+    except (OSError, TypeError): pass
+    for dep in getattr(fn, 'deps', ()):                         # optional extra modules the stage relies on (e.g. lattice.py)
+        try: src += inspect.getsource(dep)
+        except (OSError, TypeError): pass
     blob = json.dumps(dict(name=name, inputs=inputs), sort_keys=True, default=str) + src
     return hashlib.sha256(blob.encode()).hexdigest()[:16]
 

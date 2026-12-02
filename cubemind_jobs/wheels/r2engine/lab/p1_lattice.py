@@ -28,6 +28,10 @@ def compute():
     return dict(F=F, Q=Q, d=30, spec=SPEC, v=[b.v for b in bl])
 
 
+import lattice as _lat
+compute.deps = (_lat,)
+
+
 def probes():
     """Freivalds-style whole-matrix probes: one random integer vector tests every entry at once (a wrong entry escapes with prob ~1e-9)."""
     bl = blocks(); Jm = kron_all([b.act(b.J) for b in bl]); LT = Linv_T(bl); rnd = random.Random()
