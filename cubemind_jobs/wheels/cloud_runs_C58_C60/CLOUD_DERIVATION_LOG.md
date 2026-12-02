@@ -3700,3 +3700,6 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 - **C374 the blow-up family:** De Gregorio / Okamoto–Sakajo–Wunsch w_t + a u w_x = u_x w, two resolutions, blow-up called only when both agree: a = 0 blows up at T* ≈ 2.01 (exact 2); a = 0.5 blows up at T* ≈ 3.15; a = 1 (De Gregorio) — cos x is an exact steady state, no growth; a < 0 grows fast but the resolutions disagree (not resolved, not called). Still a 1D model, not Navier–Stokes. T45.
 - **C370 note:** the proof to T = 10,000 did not finish in 15 min (the 0.25 grid is 40,000 ball evaluations); T = 1000 stands.
 - **Flavour — the wall, stated:** quiver Yukawas on the collapsed dP3 are fixed by the superpotential's coefficients, which depend on the Kähler and flux data at the singularity — the same data the flux solve could not reach (C351). The topology fixes which couplings exist (the dP3 quiver's terms), not their sizes. No honest number comes out without that data.
+
+## Set aside (Danny 19:56: "can it")
+- The flux solve away from large complex structure (full periods with worldsheet-instanton/GV corrections on the 49-modulus mirror) is set aside, not started. W0 stays fitted, W0flux stays a switch, and the 13 flavour knobs stay fitted (C351, C374 note).
