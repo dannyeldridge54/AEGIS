@@ -123,7 +123,7 @@ def _REGF():   # C163 speed: the registry is read once per change of the file, n
 def _reg_at(p, mt): return json.load(open(p))
 _YT_DENSE = {}
 def _yt_hi_at(msoft):   # C233 speed: one dense RG solution M_t -> 1e19 per boundary (same ODE, same tolerances), read at any scale (was one solve per scale)
-    import sys as _s, math as _m; _s.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/seed'); import mh as _mh
+    import sys as _s, math as _m; _s.path.insert(0, __import__('os').path.join(__import__('os').environ.get('AEGIS_REPO') or __import__('os').path.abspath(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..')), *'tools/seed'.split('/'))); import mh as _mh
     from scipy.integrate import solve_ivp as _ivp
     key = tuple(_mh.Y0)
     if key not in _YT_DENSE: _YT_DENSE[key] = _ivp(_mh.beta, (_m.log(_mh.MT), _m.log(1e19)), list(_mh.Y0), rtol=1e-10, atol=1e-12, dense_output=True).sol
@@ -168,7 +168,7 @@ def strings(master, src, branch):
         import blowup as BU_; gs_b = _GS; W0_b = master.get('W0', 10.0); chi_b = abs(src.get('chi_geom', master.get('chi', 72.0))) or 72.0
         _Ns = master.get('N_e')
         if _Ns is None and Vol > 0:   # C245: N* from the matching equation at this field's own reheating (was fixed at 55)
-            import sys as _s2; _s2.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/serapis_calc'); import nstar as _NS
+            import sys as _s2; _s2.path.insert(0, __import__('os').path.join(__import__('os').environ.get('AEGIS_REPO') or __import__('os').path.abspath(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..')), *'tools/serapis_calc'.split('/'))); import nstar as _NS
             _m32b = math.sqrt(gs_b/(8*math.pi))*W0_b*MP/Vol; _mib = 2*_m32b*math.log(MP/_m32b); _Gb = (master.get('kappa_decay') or 1.0)*_mib**3/(8*math.pi*MP**2)
             _Trb = (90/(math.pi**2*228.75))**0.25*math.sqrt(_Gb*MP); _o0 = BU_.observables(Vol, W0_b, Nstar=55, npts=40000, gs=gs_b, chi=chi_b)
             try:   # C245 D1 (referee): iterate N* with r taken at N* itself, from 55, until |dN| < 0.05
@@ -184,7 +184,7 @@ def strings(master, src, branch):
         if _o: r = _o['r']; d['infl_ns'] = _o['n_s']; d['infl_As'] = _o['A_s']/_REGF()['A_s'][0]
         else: r = 1e-30; d['infl_ns'] = 0.5; d['infl_As'] = 1e9   # no slow-roll solution: a wall, not a crash
     elif master.get('inflation') == 'loopblowup':   # C266 H2: loop blow-up inflation (2403.04831; 2502.14953): n_s = 1 - 5/(4 N*), r = (9/8) phi*^2/N*^2, phi* = 0.06 N*^(7/22)
-        import sys as _s3; _s3.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/serapis_calc'); import nstar as _NS3
+        import sys as _s3; _s3.path.insert(0, __import__('os').path.join(__import__('os').environ.get('AEGIS_REPO') or __import__('os').path.abspath(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..')), *'tools/serapis_calc'.split('/'))); import nstar as _NS3
         _m32L = math.sqrt(_GS/(8*math.pi))*master.get('W0', 10.0)*MP/Vol; _miL = 2*_m32L*math.log(MP/_m32L); _GL = (master.get('kappa_decay') or 1.0)*_miL**3/(8*math.pi*MP**2)
         _TrL = (90/(math.pi**2*228.75))**0.25*math.sqrt(_GL*MP); _cL = master.get('loop_phi_coeff') or 0.06; _rL = lambda N: (9/8)*(_cL*(N + 0.625)**(7/22))**2/(N + 0.625)**2; _NL = 52.0; d['infl_Nstar_converged'] = 0.0   # C286: e-folds counted from phi = 0 (N* + 0.625, the |eta| = 1 end); C344: phi* coefficient loop_phi_coeff toggleable (default 0.06, 2403.04831)
         for _k in range(30):
@@ -253,7 +253,7 @@ def strings(master, src, branch):
         d['thread_static'] = 1.0 if abs(inf_['w0'] + 1) < 0.02 and abs(inf_['wa_eff']) < 0.05 else 0.0   # C150: derived from the field (no drift of alpha, mu, G today)
     # C150: top Yukawa above the superpartner scale from the Higgs RG engine (was a carried-over 0.55)
     try:
-        import sys as _s; _s.path.insert(0, '/home/claude/dannyeldridge54/aegis/tools/seed'); import mh as _mh
+        import sys as _s; _s.path.insert(0, __import__('os').path.join(__import__('os').environ.get('AEGIS_REPO') or __import__('os').path.abspath(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', '..')), *'tools/seed'.split('/'))); import mh as _mh
         Msoft_ = d['m32']*d['Vol']**(-d['seq_power']); d['yt_hi'] = _yt_hi_at(float('%.12g' % min(Msoft_, 1e17)))   # C163 speed: cached
     except Exception: pass
     # C151: PS transition after inflation? Maximum temperature during reheating (Giudice-Kolb-Riotto): T_max = 0.8 g*^(-1/4) (T_rh^2 H_inf M_P)^(1/4).

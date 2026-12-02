@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UFE Engine</title>
+<style>
+:root { --bg:#f4f2ec; --panel:#fffdf8; --ink:#1d1f24; --mute:#6b6f78; --line:#ddd8cc; --pass:#1f7a4d; --pass-bg:#e1f2e8; --edge:#9a6400; --edge-bg:#fbefd6;
+        --out:#b3261e; --out-bg:#f9e0de; --open:#3d5a80; --open-bg:#e3eaf3; --na:#6b6f78; --na-bg:#ecebe6; --run:#5b3fb8; --run-bg:#ebe5fb; --bar:#2f6f9f; color-scheme: light }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#121418; --panel:#1a1d23; --ink:#e7e5df; --mute:#9aa0aa; --line:#2c3038;
+        --pass:#5fd49a; --pass-bg:#173326; --edge:#f0b44c; --edge-bg:#3a2c12; --out:#ff7b72; --out-bg:#3d1a18; --open:#8fb4e3; --open-bg:#1b2a3d; --na:#9aa0aa; --na-bg:#23262c; --run:#b8a2ff; --run-bg:#2a2245; --bar:#6fb1e6; color-scheme: dark } }
+:root[data-theme="dark"] { --bg:#121418; --panel:#1a1d23; --ink:#e7e5df; --mute:#9aa0aa; --line:#2c3038; --pass:#5fd49a; --pass-bg:#173326; --edge:#f0b44c; --edge-bg:#3a2c12;
+        --out:#ff7b72; --out-bg:#3d1a18; --open:#8fb4e3; --open-bg:#1b2a3d; --na:#9aa0aa; --na-bg:#23262c; --run:#b8a2ff; --run-bg:#2a2245; --bar:#6fb1e6; color-scheme: dark }
+* { box-sizing: border-box }
+body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.45 ui-sans-serif, "Segoe UI", system-ui, sans-serif; padding: 18px max(16px, env(safe-area-inset-left, 0px)) 40px max(16px, env(safe-area-inset-right, 0px)) }
+.mono { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace }
+header { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:baseline; margin-bottom:14px }
+h1 { font-size:22px; margin:0; letter-spacing:.02em }
+h2 { font-size:12px; text-transform:uppercase; letter-spacing:.09em; color:var(--mute); margin:0 0 10px }
+.sub { color:var(--mute) }
+.grid { display:grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1fr); gap:14px }
+@media (max-width: 900px) { .grid { grid-template-columns: minmax(0,1fr) } }
+.panel { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px 16px; min-width:0 }
+.stack { display:grid; gap:14px; min-width:0; align-content:start }
+.pill { display:inline-block; min-width:64px; text-align:center; padding:2px 8px; border-radius:999px; font-size:11.5px; font-weight:650; letter-spacing:.03em }
+.s-PASS,.s-IN,.s-DONE { color:var(--pass); background:var(--pass-bg) } .s-EDGE,.s-ESTIMATE { color:var(--edge); background:var(--edge-bg) }
+.s-OUT,.s-FAIL { color:var(--out); background:var(--out-bg) } .s-OPEN,.s-DATA { color:var(--open); background:var(--open-bg) }
+.s-NA,.s-WAIT { color:var(--na); background:var(--na-bg) } .s-RUN { color:var(--run); background:var(--run-bg); animation: pulse 1.4s ease-in-out infinite }
+@keyframes pulse { 50% { opacity:.55 } }
+table { width:100%; border-collapse:collapse }
+td, th { padding:6px 6px; border-bottom:1px solid var(--line); vertical-align:top; text-align:left }
+th { font-size:11px; color:var(--mute); font-weight:600; text-transform:uppercase; letter-spacing:.06em }
+.ladder td.id { width:62px; font-weight:650 } .ladder td.sec { width:58px; text-align:right; color:var(--mute) } .ladder td.st { width:86px }
+.note { color:var(--mute); font-size:12.5px; overflow-wrap:anywhere }
+.kv { display:grid; grid-template-columns: repeat(auto-fit, minmax(110px,1fr)); gap:10px }
+.kv div { border:1px solid var(--line); border-radius:8px; padding:8px 10px }
+.kv b { display:block; font-size:19px; font-variant-numeric: tabular-nums } .kv span { font-size:11px; color:var(--mute); text-transform:uppercase; letter-spacing:.06em }
+.bars { display:grid; gap:4px } .bar { display:grid; grid-template-columns: 54px minmax(0,1fr) 34px; gap:8px; align-items:center; font-size:12px }
+.bar i { display:block; height:10px; background:var(--bar); border-radius:3px }
+.lights { display:flex; height:14px; border-radius:4px; overflow:hidden; margin:6px 0 4px }
+.lights i:nth-child(1) { background:var(--pass) } .lights i:nth-child(2) { background:var(--edge) } .lights i:nth-child(3) { background:var(--out) }
+.teeth { display:grid; grid-template-columns: repeat(auto-fill, minmax(190px,1fr)); gap:6px }
+.teeth div { display:flex; justify-content:space-between; gap:8px; border:1px solid var(--line); border-radius:7px; padding:5px 8px; font-size:12.5px }
+pre { margin:0; max-height:300px; overflow:auto; font-size:11.5px; color:var(--mute); white-space:pre-wrap; overflow-wrap:anywhere }
+.toggle { margin-left:auto; background:none; border:1px solid var(--line); color:var(--ink); border-radius:7px; padding:3px 10px; cursor:pointer; font:inherit; font-size:12px }
+.empty { color:var(--mute); font-style:italic }
+</style>
+</head>
+<body>
+<header>
+  <h1>UFE Engine</h1>
+  <span id="state" class="pill s-WAIT">waiting</span>
+  <span class="sub" id="now"></span>
+  <button class="toggle" id="theme" type="button">theme</button>
+</header>
+<div class="grid">
+  <div class="stack">
+    <section class="panel">
+      <h2>Plan ladder</h2>
+      <table class="ladder"><tbody id="ladder"><tr><td class="empty">No run yet: start START_UFE.bat</td></tr></tbody></table>
+    </section>
+    <section class="panel"><h2>Log</h2><pre class="mono" id="log"></pre></section>
+  </div>
+  <div class="stack">
+    <section class="panel">
+      <h2>Vacuum on a723:x2 (item 0.2)</h2>
+      <div class="kv" id="vac"></div>
+      <div style="margin-top:12px" id="vacrounds"></div>
+      <div style="margin-top:12px"><h2>Tadpole N of distinct vacua in the window</h2><div class="bars" id="nhist"></div></div>
+    </section>
+    <section class="panel"><h2>All 36 moduli (item 0.2b)</h2><div class="kv" id="mod"></div></section>
+    <section class="panel"><h2>Board lights (lead spin)</h2><div id="lights"></div></section>
+    <section class="panel"><h2>Engine teeth</h2><div class="teeth" id="teeth"></div></section>
+    <section class="panel"><h2>Passes</h2><table><tbody id="hist"></tbody></table></section>
+  </div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const cls = s => { s = String(s || 'WAIT').toUpperCase().replace('/', ''); return 's-' + (s === 'NA' ? 'NA' : s) };
+const esc = s => String(s ?? '').replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const fmt = (x, d=4) => (x === null || x === undefined) ? '-' : (typeof x === 'number' ? (Math.abs(x) >= 1e4 || (Math.abs(x) < 1e-3 && x !== 0) ? x.toExponential(2) : +x.toFixed(d)) : esc(x));
+try { const t = localStorage.getItem('ufe-theme'); if (t) document.documentElement.dataset.theme = t } catch (e) {}
+$('theme').onclick = () => { const r = document.documentElement; const n = r.dataset.theme === 'dark' ? 'light' : (r.dataset.theme === 'light' ? '' : 'dark');
+  if (n) r.dataset.theme = n; else delete r.dataset.theme; try { localStorage.setItem('ufe-theme', n) } catch (e) {} };
+function render(d) {
+  const L = d.live || {}, S = d.status || {}, items = S.items || {};
+  const running = String(L.state || '').startsWith('running') || String(L.state || '').startsWith('teeth running');
+  $('state').className = 'pill ' + (running ? 's-RUN' : (L.state ? 's-DONE' : 's-WAIT'));
+  $('state').textContent = L.state ? (L.state + (L.pass_no ? ' · pass ' + L.pass_no : '')) : 'waiting';
+  $('now').textContent = (L.stage ? 'now: ' + L.stage + ' ' + (L.stage_title || '') + ' (since ' + (L.stage_started || '') + ') · ' : '') + 'updated ' + (L.t || S.t || '-');
+  const plan = L.plan || Object.entries(items).map(([k, v]) => [k, v.title]);
+  const liveSt = L.stages || {};
+  $('ladder').innerHTML = plan.length ? plan.map(([sid, title]) => {
+    const cur = L.stage === sid && running; const r = liveSt[sid] || items[sid] || {};
+    const st = cur ? 'running' : (r.status || 'waiting');
+    return `<tr><td class="id mono">${esc(sid)}</td><td><div>${esc(title)}</div><div class="note">${esc(r.note || '')}</div></td>
+      <td class="st"><span class="pill ${cur ? 's-RUN' : cls(r.status)}">${esc(st)}</span></td><td class="sec mono">${r.seconds != null ? r.seconds + ' s' : ''}</td></tr>` }).join('') : '<tr><td class="empty">No run yet</td></tr>';
+  const v = (items['0.2'] || {}).values || {}, b = v.best;
+  const vl = L.vacuum || {};
+  $('vac').innerHTML = [['status', `<span class="pill ${cls((items['0.2']||{}).status)}">${esc((items['0.2']||{}).status || (vl.phase ? 'running' : '-'))}</span>`],
+    ['N flux', b ? fmt(b.N, 0) : '-'], ['g_s', b ? fmt(b.g_s) : '-'], ['W0', b ? fmt(b.W0, 3) : '-'], ['|t| max', b ? fmt(b.t_abs, 3) : '-'],
+    ['in window', v.n_distinct_in_window ?? '-'], ['controlled', v.n_controlled ?? '-'],
+    ['W0 median', v.W0_quartiles ? fmt(v.W0_quartiles[2], 3) : '-']].map(([k, x]) => `<div><span>${k}</span><b>${x}</b></div>`).join('');
+  const rounds = (v.rounds && v.rounds.length ? v.rounds : vl.rounds) || [];
+  $('vacrounds').innerHTML = (vl.phase && running ? `<div class="note">round ${vl.round}: ${esc(vl.phase)}</div>` : '') + (rounds.length ? `<table><thead><tr><th>round</th><th>candidates</th><th>prefiltered</th><th>screened</th><th>new</th></tr></thead><tbody>` +
+    rounds.map(r => `<tr class="mono"><td>${r.round}</td><td>${r.candidates}</td><td>${r.prefiltered}</td><td>${r.screened}</td><td>${r.new_controlled}</td></tr>`).join('') + '</tbody></table>' : '');
+  const nh = v.N_hist || {}; const mx = Math.max(1, ...Object.values(nh));
+  $('nhist').innerHTML = Object.keys(nh).length ? Object.entries(nh).map(([n, c]) => `<div class="bar mono"><span>N ${n}</span><i style="width:${100 * c / mx}%"></i><span>${c}</span></div>`).join('') : '<div class="empty">no vacua yet</div>';
+  const m = (items['0.2b'] || {}).values || {};
+  $('mod').innerHTML = [['status', `<span class="pill ${cls((items['0.2b']||{}).status)}">${esc((items['0.2b']||{}).status || '-')}</span>`], ['polynomial', m.n_polynomial_moduli ?? '-'],
+    ['invariant', m.n_invariant ?? '-'], ['non-invariant', m.n_noninvariant ?? '-'], ['flat (quadratic)', m.n_flat_quadratic ?? '-'], ['converged', m.converged == null ? '-' : (m.converged ? 'yes' : 'no')]]
+    .map(([k, x]) => `<div><span>${k}</span><b>${x}</b></div>`).join('');
+  const lt = ((items.E3 || {}).values || {}).lights;
+  $('lights').innerHTML = lt ? (() => { const tot = (lt.IN || 0) + (lt.EDGE || 0) + (lt.OUT || 0) || 1;
+    return `<div class="lights"><i style="width:${100 * lt.IN / tot}%"></i><i style="width:${100 * lt.EDGE / tot}%"></i><i style="width:${100 * lt.OUT / tot}%"></i></div>
+      <div class="mono note">IN ${lt.IN} · EDGE ${lt.EDGE} · OUT ${lt.OUT} · master ${esc(JSON.stringify(((items.E3 || {}).values || {}).over || {}))}</div>` })() : '<div class="empty">board not spun yet</div>';
+  const T = (d.teeth || {}).teeth || {};
+  $('teeth').innerHTML = Object.keys(T).length ? Object.entries(T).map(([k, x]) => `<div><span class="mono">${esc(k.replace(/_/g, ' '))}</span><span class="pill ${x === true ? 's-PASS' : 's-FAIL'}">${x === true ? 'PASS' : esc(String(x)).slice(0, 18)}</span></div>`).join('')
+    : '<div class="empty">teeth not run yet</div>';
+  $('hist').innerHTML = (d.history || []).slice().reverse().map(h => `<tr><td class="mono">${esc(h.t)}</td><td class="note">${esc(Object.entries(h.counts || {}).map(([k, c]) => k + ' ' + c).join(' · '))}</td><td class="note">${Object.keys(h.flips || {}).length} flips</td></tr>`).join('') || '<tr><td class="empty">no passes yet</td></tr>';
+  $('log').textContent = (d.log || []).join('\n');
+}
+async function tick() { try { const r = await fetch('/api', {cache: 'no-store'}); render(await r.json()) } catch (e) { $('state').textContent = 'display offline' } }
+tick(); setInterval(tick, 2000);
+</script>
+</body>
+</html>

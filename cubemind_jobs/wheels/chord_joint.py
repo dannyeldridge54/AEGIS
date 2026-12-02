@@ -1,19 +1,19 @@
 """Joint chord scan: at each (W0, g_s, p) every dial re-fits (flavour powers exactly at that volume, then one joint fit-all round over every knob
 the remaining walls point to), then every light is scored. Pass 1 coarse; later passes narrow around the best points."""
 import sys, json, time, math, itertools, os
-os.environ['WHEEL_NORECORD'] = '1'; sys.path.insert(0, '/home/claude/wheels')
+os.environ['WHEEL_NORECORD'] = '1'; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 SP = '/tmp/claude-0/-home-claude/9a136476-2aef-52b8-a03c-c23a98d3f716/scratchpad'
 def work(args):
     c, W0, gs, p = args
     os.environ['LB_TRACK'] = f'_ch{os.getpid()}'
     import lungs as LG, gaptable as GT, field as F, fermion as FE
-    st = dict(json.load(open(f'/home/claude/wheels/cloud_runs/C191_fitall_{c}.json'))['state'], W0=W0, g_s=gs, p=p)
+    st = dict(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cloud_runs', ) + f'/C191_fitall_{c}.json'))['state'], W0=W0, g_s=gs, p=p)
     try:
         over, _ = LG.setting(st); Vol = F.wire(c, over=over)[1]['Vol']; a, _w = FE.anchors(); lv = math.log(Vol)
         st.update(knob_q_up=-math.log(a['u_t'])/lv, knob_q_down=-math.log(a['d_b'])/lv, knob_q_lepton=-math.log(a['e_tau'])/lv)   # exact at this volume (knob mode)
         s, L = LG.score(c, st); B = LG.boxes(c)
-        Lg = json.load(open(f'/home/claude/wheels/cloud_runs/C166_lungs_{c}.json')); cont = {k: v for L_ in Lg['layers'].values() for k, v in L_['containers'].items()}
+        Lg = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cloud_runs', ) + f'/C166_lungs_{c}.json')); cont = {k: v for L_ in Lg['layers'].values() for k, v in L_['containers'].items()}
         walls = [k for k, x in L.items() if x != 'IN']; knobs = sorted({kn for w in walls for kn in GT.kind_of(w)[1] if kn in B and kn not in ('W0', 'g_s', 'p') and kn not in LG.frozen(c)})
         if knobs:
             res, _, cen = LG.breathe_layer(c, 'chord', knobs, {k: v for k, v in st.items() if k not in knobs}, {k: cont[k] for k in knobs if k in cont}, max_beats=6)

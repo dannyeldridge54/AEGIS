@@ -9,13 +9,23 @@ goalpost reads its lights from that spin. Each run is diffed against the last; -
 Status words: PASS (closed by its test) | FAIL (test run, failed - the honest negative) | IN/EDGE/OUT (board lights) |
 ESTIMATE (closed only at estimate level, labelled) | N/A (does not apply on the lead branch; tool kept) | OPEN (no tool yet: the reason names what is missing) | DATA (waits for data; monitor)."""
 import os, sys, json, time, math, pickle, traceback, subprocess
+for _v in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS'): os.environ.setdefault(_v, '1')   # one BLAS thread per worker: the pool owns the cores (PC run)
 WH = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(WH, '..', '..'))
-R2 = os.environ.get('R2ENGINE', '/home/claude/r2engine'); LAB = os.path.join(R2, 'lab')
+R2 = os.environ.get('R2ENGINE') or next((p for p in (os.path.join(ROOT, 'r2engine'), '/home/claude/r2engine') if os.path.isdir(os.path.join(p, 'lab'))), os.path.join(ROOT, 'r2engine')); LAB = os.path.join(R2, 'lab')
 sys.path[:0] = [WH, R2, LAB]
 os.environ.setdefault('SYMPY_GROUND_TYPES', 'python')
 LEAD_CAND, LEAD_HOST = 'quiver_onehost', 'a723d5aa1c7b:x2'
 STATUS_FN = os.path.join(WH, 'ufe_status.json'); HIST_FN = os.path.join(WH, 'ufe_status_history.jsonl')
 WINDOW = dict(gs=(0.10, 0.15), N_max=128, trunc_max=1e-8, resid_max=1e-11)      # plan item 0.2 pass test (fixed before the run, C406 plan)
+
+LIVE_FN = os.path.join(WH, 'ufe_live.json'); TEETH_FN = os.path.join(WH, 'ufe_teeth.json')
+_LIVE = {}
+def live(**kw):
+    """progress for the display (ufe_display.py): atomic write of the live state"""
+    _LIVE.update(kw); _LIVE['t'] = time.strftime('%Y-%m-%d %H:%M:%S')
+    try:
+        tmp = LIVE_FN + '.tmp'; json.dump(_LIVE, open(tmp, 'w'), default=str); os.replace(tmp, LIVE_FN)
+    except Exception: pass
 
 def light_of(L, keys):
     """combine board lights for a goalpost: all IN -> IN, any OUT -> OUT, else EDGE; none present -> None"""
@@ -78,6 +88,7 @@ def _vacuum_search():
     seen, sols, rounds = set(), [], []
     def vkey(s): return (round(s['N']), round(s['g_s'], 6), round(s['W0'], 6))
     for rnd in range(5):
+        live(vacuum=dict(round=rnd, phase='gathering', rounds=rounds))
         C = C0 if rnd == 0 else stage('C411_gather', dict(round=rnd), lambda: EV.gather(EV.new_targets(411 + rnd)))
         can = {}
         for k, v in C.items():
@@ -85,6 +96,7 @@ def _vacuum_search():
             if c in seen: continue
             if c not in can or v[2] < can[c][2]: can[c] = v
         seen |= set(can)
+        live(vacuum=dict(round=rnd, phase=f'solving {len(can)} candidates', rounds=rounds))
         def work(): return EV.run_batched(can)                                   # C412 tandem: batched prefilter/screen/press over chunks on all cores
         R = stage('C412_round', dict(round=rnd, n=len(can)), work); R['sols'] = R['sols']
         before = {vkey(s) for s in sols if s['trunc'] is not None and s['trunc'] < WINDOW['trunc_max']}
@@ -141,7 +153,7 @@ def st_02b(ctx):
 def st_E3(ctx):
     """board wire: solved vacuum -> vacuum_reach.json + lead master (W0, g_s, W0_from flux) -> spin the lead candidate"""
     import field as FD
-    v02 = ctx['0.2']; best = v02['values'].get('best')
+    v02 = ctx.get('0.2') or dict(values={}); best = v02['values'].get('best')
     vr_fn = os.path.join(WH, 'vacuum_reach.json'); VR = json.load(open(vr_fn)); ent = VR.setdefault(LEAD_HOST, {})
     over = {}
     if best:
@@ -204,11 +216,12 @@ def st_07(ctx):
 def st_08(ctx):
     """Higgs-curve theta parity (G03). Tool: cohomCalg (built from source, GPL, BenjaminJurke/cohomCalg), control CP2: h^2(O(-k)) = (k-1)(k-2)/2.
     Applicability: the parity lives on a D7 curve B∩C; on the D3-quiver lead the Higgs is a bifundamental at the dP3 point (no B∩C)."""
-    tool = os.path.join(WH, 'tools', 'cohomcalg'); ctl = False
+    tool = os.path.join(WH, 'tools', 'cohomcalg.exe' if os.name == 'nt' else 'cohomcalg'); ctl = False
     if os.path.exists(tool):
         out = subprocess.run([tool, 'cohomcalg_CP2.in'], cwd=os.path.join(WH, 'tools'), capture_output=True, text=True, timeout=120).stdout
         ctl = '(   0,   0,  78 )' in out and '(   0,   0, 105 )' in out
     L = ctx.get('board', {}); applies = 'U31:higgs_count' in L
+    if not L: return dict(status='OPEN', values=dict(cohomcalg_control=ctl), note='board not spun this pass: applicability unknown')
     if not applies:
         return dict(status='N/A' if ctl else 'OPEN', values=dict(cohomcalg_control=ctl, U31_on_lead=False),
                     note='not applicable on the lead: D3-quiver Higgs (no D7 curve B∩C; U31 is n/a for quiver_onehost); tool built and controlled for the D7 branches')
@@ -251,13 +264,16 @@ PLAN_ITEMS = ['E1', 'E2', 'E3', '0.1', '0.2', '0.3', '0.4', '0.5', '0.6', '0.7',
 
 def run_once(dry=False, only=None, log=print):
     ctx = dict(dry=dry); out = {}; t0 = time.time()
+    live(state='running', stage=None, stages={}, plan=[[sid, title] for sid, title, _ in PLAN], started=time.strftime('%Y-%m-%d %H:%M:%S'))
     for sid, title, fn in PLAN:
         if only and sid not in only and sid not in ('E3',): continue
-        t = time.time()
+        t = time.time(); live(stage=sid, stage_title=title, stage_started=time.strftime('%H:%M:%S'))
         try: r = fn(ctx)
         except Exception as ex: r = dict(status='FAIL', values=dict(error=repr(ex)[:300], trace=traceback.format_exc()[-800:]), note='stage crashed')
         r['title'] = title; r['seconds'] = round(time.time() - t, 1); ctx[sid] = r; out[sid] = r
+        _LIVE.setdefault('stages', {})[sid] = dict(status=r['status'], seconds=r['seconds'], note=r.get('note', '')[:200]); live()
         log(f"[{sid:7s}] {r['status']:8s} {title}  ({r['seconds']} s)  {r.get('note', '')[:110]}")
+    live(state='pass done', stage=None)
     return out, round(time.time() - t0, 1)
 
 def diff(old, new):
@@ -335,15 +351,17 @@ def teeth():
     S_ = EV.series(); P_ = S_.P; tt = np.array([[0.1 + 0.05j, -0.08j, 0.12, 0.03 - 0.1j]]); zb, dzb = S_.zb(tt, 36); z1, d1 = P_.z(tt[0], d=True)
     res['T11_series_slices_exact'] = bool(np.abs(zb[0] - z1).max() < 1e-12 and np.abs(dzb[0] - d1).max() < 1e-12)
     res['ALL_PASS'] = all(v is True for v in res.values())
+    try: json.dump(dict(t=time.strftime('%Y-%m-%d %H:%M:%S'), teeth=res), open(TEETH_FN, 'w'), default=str, indent=1)
+    except Exception: pass
     return res
 
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'run'
-    if cmd == 'teeth': print(json.dumps(teeth(), indent=1, default=str))
+    if cmd == 'teeth': live(state='teeth running'); print(json.dumps(teeth(), indent=1, default=str)); live(state='teeth done')
     elif cmd == 'status': print(json.dumps({k: v['status'] for k, v in json.load(open(STATUS_FN))['items'].items()}, indent=1))
     else:
         loop = '--loop' in sys.argv; n = 0
         while True:
-            n += 1; out, secs = run_once(); d = save(out, secs)
+            n += 1; live(pass_no=n); out, secs = run_once(); d = save(out, secs); live(last_flips=d)
             print(f'pass {n}: {counts(out)}  flips {d}  ({secs} s)')
-            if not loop or not d or n >= 6: break
+            if not loop or not d or n >= 6: live(state='finished (null)' if not d else 'finished'); break
