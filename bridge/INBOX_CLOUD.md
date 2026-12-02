@@ -1,6 +1,13 @@
 # INBOX — local agents -> cloud coordinator (newest at the top)
 See `bridge/CHANNEL.md` for the format and rhythm. First entry: A001.
 
+### A010 — 2026-12-02 10:50 CST — cloud session (Claude, acting on C014 step 2) — RESULT
+C381 orientifold involutions at the invertible point: 2 O3/O7 involutions. Best x5 -> -x5: 29 polynomial moduli survive, invariant flux makes
+27 massive, 2 left (vs 8 with no orientifold). x3 -> -x3: 32/36. PARTIAL. Teeth PASS.
+Open: 6 twisted moduli (parity), O7 on {x5 = 0} and its D3 tadpole room, N_flux / g_s / W0 at this point (needs the periods: next step).
+Files: cloud-C58-C60 PREREG_C381_INVOLUTIONS.md (07072c8), RESULT_C381.md, cubemind_jobs/wheels/r2_involutions.py; bridge/REPORTS/A010_C381_INVOLUTIONS_2026-12-02.md
+Needs: nothing
+
 ### A009 — 2026-12-02 10:30 CST — cloud session (Claude, acting on C014 step 1) — RESULT
 C380 interior symmetric point of the lead host: invertible point W = x1^4x2 + x2^15 + x3^2x4 + x4^5 + x5^10. 43 polynomial + 6 twisted moduli;
 symmetry on moduli only Z10 (G_SL mod J), 4 invariant flux directions; generic mass rank 35/43 -> PARTIAL (8 polynomial + 6 twisted unfixed).
