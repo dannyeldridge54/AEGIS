@@ -1,0 +1,93 @@
+{
+ "weights": [
+  7,
+  2,
+  12,
+  6,
+  3
+ ],
+ "degree": 30,
+ "host": {
+  "centre": [
+   [
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "points": 17,
+  "strings_from_centre": 16,
+  "faces": {
+   "0": {
+    "count": 8,
+    "shapes": {
+     "1": 8
+    }
+   },
+   "1": {
+    "count": 20,
+    "shapes": {
+     "2": 20
+    }
+   },
+   "2": {
+    "count": 21,
+    "shapes": {
+     "3": 18,
+     "4": 3
+    }
+   },
+   "3": {
+    "count": 9,
+    "shapes": {
+     "4": 5,
+     "5": 2,
+     "6": 2
+    }
+   }
+  }
+ },
+ "mirror": {
+  "centre": [
+   [
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "points": 58,
+  "strings_from_centre": 57,
+  "faces": {
+   "0": {
+    "count": 9,
+    "shapes": {
+     "1": 9
+    }
+   },
+   "1": {
+    "count": 21,
+    "shapes": {
+     "2": 21
+    }
+   },
+   "2": {
+    "count": 20,
+    "shapes": {
+     "3": 14,
+     "4": 6
+    }
+   },
+   "3": {
+    "count": 8,
+    "shapes": {
+     "4": 2,
+     "5": 2,
+     "6": 4
+    }
+   }
+  }
+ },
+ "inside_out_duality": true
+}

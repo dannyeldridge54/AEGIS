@@ -3632,3 +3632,7 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 ## C356 — rigorous numbers by layers (Danny 18:31–18:32)
 - sieve/rigorous.py on python-flint ball arithmetic: prove_positive(f, a, b) proves an inequality on a whole interval, coarse layer first, splitting only the undecided pieces; zeros_on_line(T) proves sign changes of Hardy's Z. Teeth T35 (x − sin x > 0 on [0.01, 2] proven; exactly 10 zeros to T = 50).
 - Up to T = 200: 79 zeros PROVEN on the critical line; the Riemann–von Mangoldt count is 79.2, so every zero up to 200 is on the line (closing that count rigorously needs Turing's method, not built). Evidence for RH up to T = 200, not a proof. The Navier–Stokes self-similar blow-up search is not built yet.
+
+## C357 — the geometry ladder: from the one centre point out to the whole shape (Danny 18:37)
+- sieve/ladder.py reads the host's toric polytope from its single interior point (the centre) outward. Host: 16 strings from the centre (lattice points = divisors); 8 points, 20 lines, 21 faces (18 triangles, 3 squares), 9 cells (5 tetrahedra, 2 five-cornered, 2 six-cornered). Mirror: 9 points, 21 lines, 20 faces (14 triangles, 6 squares), 8 cells — the same ladder turned inside out (dimension d ↔ 3 − d), checked exactly. Any host by toggle. Teeth T36 (quintic = 4-simplex 5/10/10/5).
+- Not yet wired: other dimensions of the ladder (2D polygons → elliptic curves, 3D polyhedra → K3, 4D → our threefold, 5D → fourfolds) and the link from each string to the lights it feeds.
