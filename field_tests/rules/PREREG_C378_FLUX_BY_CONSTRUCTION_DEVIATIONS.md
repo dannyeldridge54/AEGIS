@@ -15,3 +15,11 @@
 - D4 (catcher at folds): the t-stepped trace held the best Hodge candidate to t = 0.61 and lost every path before t = 1, the signature of folds (the path turns back in t).
   Added pseudo-arclength continuation in y = (z/sigma, t): tangent from the null vector of [dg/dz | dg/dt], predictor along it, bordered-Newton corrector, adaptive arclength step;
   goes round folds (counted per path); every lost path carries its reason (left the instanton region / residual would not hold / turned back / loop limit).
+- D5 (Danny 21:16): a sieve before tracing - sign-pair dedupe; hard: g_s in (0,1), metric > 0, integer opposite-turn twin; ranked: IASD gap, predicted move, one-step landing inside
+  the cone with instantons < 10%, closeness of the predicted W0, g_s to the board. Survivors counted per check per layer.
+- D6 (Danny 21:16): every candidate's predicted (W0, g_s) is read on the FULL board (all scored observables and laws; teeth: 134 IN / 2 EDGE / 0 OUT at the record) before tracing;
+  ranked by broken lights. The twin has the same W0, g_s (C376), so the same reading. Accepted vacua are read on the board at their true values.
+  Smoke test (theta 0, s = 1): lattice 60 -> sieve 28 -> board min 18 OUT (predicted values off-window) -> 12 traced, best held t = 0.028, 0 reached; 1109 'folds' = tangent flipping in
+  a >1-dimensional kernel (flat directions), not folds -> fixed: the tangent keeps its heading inside the kernel.
+- D7 (Danny 21:22): the derived values anchor the target - tau* from g_s = 0.121 and W0 = 10 imposed in the lattice as a closest-vector problem (Kannan embedding, weights 1/1e2/1e4);
+  the underived phase of W is turned both ways (0, +-90, 180 deg), as the axion phases are. First look (s = 1): tadpole 86, W0 at the target 10.04, IASD gap 1.1e-3.

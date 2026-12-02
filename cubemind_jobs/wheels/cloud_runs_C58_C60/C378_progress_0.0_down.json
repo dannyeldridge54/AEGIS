@@ -1,0 +1,53 @@
+{
+ "theta": 0.0,
+ "direction": "down",
+ "layers_planned": [
+  1.0
+ ],
+ "rows": [
+  {
+   "s": 1.0,
+   "anchored": {
+    "n": 60,
+    "W0_target_med": 10.038686625759468
+   },
+   "lattice": 120,
+   "sieve": {
+    "unique_sign": 90,
+    "gs_physical": 58,
+    "metric_ok": 90,
+    "twin_integer": 90,
+    "pass_hard": 58,
+    "landing_in_cone": 6,
+    "landing_instantons_ok": 7,
+    "gs_window_now": 0,
+    "W0_window_now": 30,
+    "kept": 58
+   },
+   "board_pred": {
+    "checked": 30,
+    "zero_OUT": 24,
+    "min_OUT": 0
+   },
+   "traced": 12,
+   "light_max": 0.12192133800627103,
+   "light_med": 0.0433506152929232,
+   "folds": 1,
+   "reached": 0,
+   "lost": {
+    "step underflow (residual would not hold)": 12
+   },
+   "accepted": 0,
+   "rej": {
+    "not_converged": 12,
+    "metric": 0,
+    "outside_cone": 0,
+    "instantons_uncontrolled": 0,
+    "gs": 0
+   },
+   "sec": 45.0
+  }
+ ],
+ "accepted": 0,
+ "t": "21:25:16"
+}

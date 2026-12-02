@@ -221,7 +221,7 @@ def arc(m, A, f, h, zs, ds0=1e-3, loops=600, corr=6, keep=1e-7, dsmin=1e-9, dsma
     n = m.n; L = f.shape[1]; X = np.hstack([f, h]); X0 = X - (np.linalg.pinv(A) @ (A @ X.T)).T; B = len(X); sig = np.abs(zs.imag).min()
     Y = np.hstack([np.repeat(zs.real[None], B, 0)/sig, np.repeat(zs.imag[None], B, 0)/sig, np.zeros((B, 1))])
     T = np.zeros((B, 2*n + 1)); T[:, -1] = 1.0; ds = np.full(B, ds0); alive = np.ones(B, bool); reason = np.array(['']*B, dtype=object); tmax = np.zeros(B); folds = np.zeros(B, int)
-    scale = np.linalg.norm(X - X0, axis=1)*np.abs(m.parts(zs[None])[1]).max()   # residual scale for the relative gate
+    scale = np.linalg.norm(X, axis=1)*np.abs(m.parts(zs[None])[1]).max()   # 21:25 fix: relative to the WHOLE flux (as rel_res); |X - X0| made it 1e3-1e6x too strict for near-null fluxes
     for _ in range(loops):
         idx = np.nonzero(alive & (Y[:, -1] < 1))[0]
         if not len(idx): break
@@ -231,7 +231,13 @@ def arc(m, A, f, h, zs, ds0=1e-3, loops=600, corr=6, keep=1e-7, dsmin=1e-9, dsma
         good = np.nonzero(~bad)[0]
         if not len(good): continue
         idx, g0, J = idx[good], g0[good], J[good]
-        Tn = np.linalg.svd(J)[2][:, -1, :]; sgn = np.sign(np.einsum('ij,ij->i', Tn, T[idx])); sgn[sgn == 0] = 1; Tn *= sgn[:, None]
+        U_, S_, Vt = np.linalg.svd(J); Tn = Vt[:, -1, :].copy()
+        for i in range(len(idx)):   # smoke-test fix (21:22): where the kernel is more than 1-dimensional (flat directions), keep heading the way the path was going
+            k = np.nonzero(S_[i] < 1e-3*S_[i, 0])[0]
+            if len(k):
+                Nb = np.vstack([Vt[i, k], Vt[i, -1]]); pr = Nb.T @ (Nb @ T[idx[i]])
+                if np.linalg.norm(pr) > 1e-6: Tn[i] = pr/np.linalg.norm(pr)
+        sgn = np.sign(np.einsum('ij,ij->i', Tn, T[idx])); sgn[sgn == 0] = 1; Tn *= sgn[:, None]
         folds[idx] += (np.sign(Tn[:, -1]) != np.sign(T[idx, -1])) & (T[idx, -1] != 0)
         Yp = Y[idx] + ds[idx, None]*Tn; Yc = Yp.copy()
         _, Jc = _J(m, Yp, X0[idx], X[idx], sig, n, L)   # speed (21:16): chord corrector - one Jacobian per step, reused by every correction (7x fewer evaluations)
@@ -337,6 +343,8 @@ def layer_pass(theta, layers, K=60, KB=30, KT=12, carry=6):
         t0 = time.time(); zs = theta + 1j*s*D['tip']; row = dict(s=s)
         try:
             f, h, N, gr = hodge_candidates(m, zs, tau, K=K)
+            fa, ha, Na, ga, Wa = anchored_candidates(m, zs, tau, K=K); row['anchored'] = dict(n=len(fa), W0_target_med=float(np.median(Wa)) if len(Wa) else None)   # D7: derived W0, g_s
+            f, h, gr = np.vstack([fa, f]), np.vstack([ha, h]), np.concatenate([ga, gr])
             if len(carried): f, h = np.vstack([f, carried[:, :L]]), np.vstack([h, carried[:, L:]]); gr = np.concatenate([gr, np.full(len(carried), np.nan)])
             gr = np.where(np.isfinite(gr), gr, 1.0); row['lattice'] = len(f)
             f, h, cnt, info = sieve(m, f, h, zs, tau, D['H'], WIN, gap_rel=gr); row['sieve'] = cnt
@@ -384,3 +392,57 @@ def teeth_full():
     return a and b and c and d and e, dict(lattice=a, trace=b, hodge_is_2N=c, arc_catcher=d, board_record=dict(IN=bb['IN'], EDGE=bb['EDGE'], OUT=bb['OUT']))
 
 if __name__ == '__main__' and 'full' in sys.argv: run_full()
+
+
+# ---- C378 D7 (Danny 21:22 "use what we have derived to adjust the mirrors, and turn them the other way for what we haven't"): the DERIVED values set the target -
+# tau* from g_s = 0.121 and W0 = e^{K/2}|W| = 10 imposed IN the lattice as a closest-vector problem (Kannan embedding): minimise
+#   x.Gr.x + lam |x.w - W0 e^{i phi}|^2,  w = (S Pi, -tau S Pi) e^{K/2}
+# The phase phi of W is NOT derived, so it is turned both ways (0, +90, 180, -90 degrees), as the axion phases theta are (THETAS runs both senses).
+PHIS = (0.0, 0.5*np.pi, np.pi, -0.5*np.pi); W0_DER = 10.0
+def anchored_candidates(m, zs, tau, mu=1e3, lams=(1.0, 1e2, 1e4), K=30):
+    L = 2*m.n + 2; Tm = 0.5*np.block([[np.zeros((L, L)), m.S.T], [m.S, np.zeros((L, L))]]); Gm = hodge_gram(m, zs, tau); Gr = Gm + mu*(Gm - 2*Tm)
+    Pi = m.parts(zs[None])[0]; SP = m._S(Pi)[0]; em = (1j*np.vdot(Pi[0], SP)).real; wv = np.concatenate([SP, -tau*SP])/np.sqrt(em); a, b = wv.real, wv.imag
+    out = []
+    for lam, phi in itertools.product(lams, PHIS):
+        Gp = Gr + lam*(np.outer(a, a) + np.outer(b, b)); w, V = np.linalg.eigh(Gp); Lb = V*np.sqrt(np.maximum(w, 0)); sc = min(1e6/np.sqrt(max(w.min(), 1e-30)), 1e12)
+        Wt = W0_DER*np.exp(1j*phi); c = lam*np.linalg.solve(Gp, a*Wt.real + b*Wt.imag); t = c @ Lb; Mk = int(max(1, np.sqrt(np.abs(t @ t))*sc))
+        Bx = np.zeros((2*L + 1, 2*L + 1), dtype=object); Bx[:2*L, :2*L] = np.rint(Lb*sc).astype(object); Bx[2*L, :2*L] = np.rint(t*sc).astype(object); Bx[2*L, 2*L] = Mk
+        M = IntegerMatrix.from_matrix([[int(v) for v in r] for r in Bx]); U = IntegerMatrix.identity(2*L + 1); LLL.reduction(M, U)
+        Ua = np.array([[U[i, j] for j in range(2*L + 1)] for i in range(2*L + 1)], float)
+        hom = Ua[:, :2*L][np.abs(Ua[:, -1]) == 0][:24]; sol = [-row[-1]*row[:2*L] for row in Ua if abs(row[-1]) == 1]
+        out += sol + [x + sg*v for x in sol for v in hom for sg in (1, -1)]   # each anchored solution moved by the short homogeneous vectors (stays near W0, more choices)
+    X = np.unique(np.array(out), axis=0); N = np.einsum('ij,ij->i', X[:, L:], m._S(X[:, :L])); Q = np.einsum('ij,jk,ik->i', X, Gm, X)
+    W0x = np.abs(X @ wv); k = (N >= 1) & (N <= 88)
+    sc2 = np.log10(np.maximum((Q - 2*N)/np.maximum(Q, 1e-30), 1e-12)) + np.abs(np.log(np.maximum(W0x, 1e-9)/W0_DER)); o = np.nonzero(k)[0][np.argsort(sc2[k])][:K]
+    return X[o, :L], X[o, L:], N[o], ((Q - 2*N)/Q)[o], W0x[o]
+
+
+# ---- C378 D8 (Danny 21:25 "set it here, catch what we need, then better angle everything"): aim -> catch -> re-aim. Anchored at the derived values; every path's last held point
+# (a true vacuum of a flux near the integer one) becomes the next round's target, where a fresh anchored lattice is built. Rounds stop when a vacuum is accepted or nothing improves.
+def aim_catch(m, D, theta, s, rounds=3, KT=12, keep_targets=3, log=None):
+    tau = 1j/GS_T; WIN = json.load(open('cloud_runs/C351_windows.json')); targets = [theta + 1j*s*D['tip']]; hist, vac = [], []; L = 2*m.n + 2; best_t = 0.0
+    for rd in range(rounds):
+        nxt = []
+        for zs in targets:
+            fa, ha, Na, ga, Wa = anchored_candidates(m, zs, tau, K=40)
+            if not len(fa): continue
+            f, h, cnt, info = sieve(m, fa, ha, zs, tau, D['H'], WIN, gap_rel=ga); f, h = f[:30], h[:30]
+            outs = np.array([board(info['W0_pred'][i], info['gs_pred'][i])['OUT'] for i in range(len(f))]); o = np.argsort(outs, kind='stable')[:KT]; f, h = f[o], h[o]
+            z, tm, dn, why, fo = arc(m, system(m, zs, tau), f, h, zs)
+            r, tP, w, em = rel_res(m, z, f, h); W0 = np.abs(w)/np.sqrt(np.where(em > 0, em, np.inf)); tp = np.einsum('ij,ij->i', h, m._S(f))
+            v, rej = accept(m, FM.cp_map_mm(m, im_base=D['tip']), D['H'], f, h, tp, z, tP, W0, np.where(dn & (r < 1e-10), 0.0, np.inf), em)
+            for x in v: x.update(theta=theta, s=s, round=rd, board=board(x['W0'], x['gs']))
+            vac += v; whyc = {}
+            for wy in why: whyc[wy or 'reached'] = whyc.get(wy or 'reached', 0) + 1
+            hist.append(dict(round=rd, target_shift=float(np.abs(zs - (theta + 1j*s*D['tip'])).max()/np.abs(D['tip']).min()/s), board_zero_OUT=int((outs == 0).sum()),
+                             light_max=float(tm.max()), light_med=float(np.median(tm)), reached=int(dn.sum()), lost=whyc, accepted=len(v), rej=rej))
+            good = np.isfinite(z).all(1) & ((z.imag @ D['H'].T).min(1) > 0)
+            for i in np.argsort(-tm)[:keep_targets]:
+                if good[i] and tm[i] > 0: nxt.append((tm[i], z[i].copy()))
+            if log: log(hist)
+        if vac: break
+        nxt.sort(key=lambda a: -a[0]); top = nxt[0][0] if nxt else 0.0
+        if top <= best_t*1.01 and rd > 0: hist.append(dict(round=rd, stop='no improvement')); break
+        best_t = max(best_t, top); targets = [zz for _, zz in nxt[:keep_targets]]
+        if not targets: break
+    return hist, vac
