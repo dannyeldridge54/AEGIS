@@ -9,7 +9,7 @@
 | C379 B tadpole bands | 89-300 like <= 88 (hold 93-98 %, run away); 301-1000 no anchored candidates; 1001-3000 lost at t ~ 0.003 |
 | C379 C small-W0 (PFV) | full-rank N needs tadpole ~700 (rank 10 @ 62, 20 @ 132, 30 @ 248, 40 @ 606); board breaks at W0 <= 1 (14-17 OUT) |
 | C379 probe, anchors off | no controlled vacuum at g_s 0.05, 0.121, 0.25, 0.5 (best hold 4 %) |
-| C379 A higher-degree GVs | running (volume-graded, CYTools) |
+| C379 A higher-degree GVs | too heavy for the cloud container (h11 = 49): moved to the PC session (bridge C014 step 6) |
 
 ## What the literature says (read 2026-12-02)
 | Finding | Numbers | Source |

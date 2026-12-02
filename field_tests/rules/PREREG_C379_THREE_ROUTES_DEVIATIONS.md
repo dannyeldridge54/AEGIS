@@ -13,3 +13,6 @@
   each, tadpole <= 88, the full tracer. Question: does this mirror model hold ANY controlled flux vacuum? Yes -> the derived (g_s, W0) conflict with the geometry; no -> the
   mirror model (43/49 moduli, degree-one lines) is the limit (arm A).
   Arm B so far: band 89-300 behaves like <= 88 (held 0.93-0.98, endpoints runaway); 301-1000 has no anchored candidates; 1001-3000 paths lost at t ~ 0.003.
+- D6 (arm A, 10:10): CYTools compute_gvs on the rebuilt mirror (h11 = 49) did not finish even the volume-graded degree-1 pass in 90 min on the cloud
+  container (2 cores, 30/90-min background limits; first ungraded attempt also stopped). Arm A is moved to the PC session (bridge C014, step 6),
+  unchanged rules; its verdict is NOT scored here.
