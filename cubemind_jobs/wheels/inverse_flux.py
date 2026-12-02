@@ -206,3 +206,70 @@ def hodge(m, z):
 def hodge_gram(m, z, tau, sign=1.0):
     P, _ = hodge(m, z); P = sign*P; a, b = tau.real, tau.imag
     return np.block([[P/b, -a*P/b], [-a*P/b, (a*a/b + b)*P]])
+
+# ---- C378 D4: the CATCHER at folds - pseudo-arclength continuation. Unknowns y = (Re z/sig, Im z/sig, t), equations D W(z; x(t)) = 0 (2n real; tau eliminated as in C375).
+# A t-stepped trace dies at a fold (the path turns back in t); following the curve's own length goes round it. Every lost path gets a recorded reason.
+def _g(m, Y, X0, X, sig, n, L):
+    z = (Y[:, :n] + 1j*Y[:, n:2*n])*sig; Xt = X0 + Y[:, 2*n:2*n + 1]*(X - X0); D = m.eqs(z, Xt[:, :L], Xt[:, L:])[0]; return np.concatenate([D.real, D.imag], 1)
+
+def _J(m, Y, X0, X, sig, n, L, e=1e-7):
+    B, k = Y.shape; g0 = _g(m, Y, X0, X, sig, n, L); E = np.eye(k)*e
+    Yp = (Y[:, None, :] + E[None]).reshape(B*k, k); gp = _g(m, Yp, np.repeat(X0, k, 0), np.repeat(X, k, 0), sig, n, L).reshape(B, k, -1)
+    return g0, ((gp - g0[:, None, :])/e).transpose(0, 2, 1)
+
+def arc(m, A, f, h, zs, ds0=1e-3, loops=600, corr=6, keep=1e-7, dsmin=1e-9, dsmax=0.05):
+    n = m.n; L = f.shape[1]; X = np.hstack([f, h]); X0 = X - (np.linalg.pinv(A) @ (A @ X.T)).T; B = len(X); sig = np.abs(zs.imag).min()
+    Y = np.hstack([np.repeat(zs.real[None], B, 0)/sig, np.repeat(zs.imag[None], B, 0)/sig, np.zeros((B, 1))])
+    T = np.zeros((B, 2*n + 1)); T[:, -1] = 1.0; ds = np.full(B, ds0); alive = np.ones(B, bool); reason = np.array(['']*B, dtype=object); tmax = np.zeros(B); folds = np.zeros(B, int)
+    scale = np.linalg.norm(X - X0, axis=1)*np.abs(m.parts(zs[None])[1]).max()   # residual scale for the relative gate
+    for _ in range(loops):
+        idx = np.nonzero(alive & (Y[:, -1] < 1))[0]
+        if not len(idx): break
+        g0, J = _J(m, Y[idx], X0[idx], X[idx], sig, n, L)
+        bad = ~(np.isfinite(J).all((1, 2)) & np.isfinite(g0).all(1))
+        for i in np.nonzero(bad)[0]: alive[idx[i]] = False; reason[idx[i]] = 'left the region (instanton series)'
+        good = np.nonzero(~bad)[0]
+        if not len(good): continue
+        idx, g0, J = idx[good], g0[good], J[good]
+        Tn = np.linalg.svd(J)[2][:, -1, :]; sgn = np.sign(np.einsum('ij,ij->i', Tn, T[idx])); sgn[sgn == 0] = 1; Tn *= sgn[:, None]
+        folds[idx] += (np.sign(Tn[:, -1]) != np.sign(T[idx, -1])) & (T[idx, -1] != 0)
+        Yp = Y[idx] + ds[idx, None]*Tn; Yc = Yp.copy()
+        for _c in range(corr):   # bordered Newton: g(y) = 0 and Tn.(y - Yp) = 0
+            gc, Jc = _J(m, Yc, X0[idx], X[idx], sig, n, L)
+            if not (np.isfinite(Jc).all() and np.isfinite(gc).all()):
+                fin = np.isfinite(Jc).all((1, 2)) & np.isfinite(gc).all(1); Jc[~fin] = np.eye(2*n, 2*n + 1); gc[~fin] = 0
+            M = np.concatenate([Jc, Tn[:, None, :]], 1); rhs = np.concatenate([gc, np.einsum('ij,ij->i', Tn, Yc - Yp)[:, None]], 1)
+            try: Yc = Yc - np.linalg.solve(M, rhs[..., None])[..., 0]
+            except np.linalg.LinAlgError: Yc = Yc - np.array([np.linalg.lstsq(M[i], rhs[i], rcond=None)[0] for i in range(len(idx))])
+        r = np.abs(_g(m, Yc, X0[idx], X[idx], sig, n, L)).max(1)/scale[idx]; ok = np.isfinite(r) & (r < keep) & (np.abs(Yc - Yp).max(1) < 10*ds[idx])
+        cross = ok & (Yc[:, -1] >= 1)   # crossed t = 1: land exactly on t = 1 by a straight Newton at the integer flux
+        Y[idx[ok]] = Yc[ok]; T[idx[ok]] = Tn[ok]; tmax[idx[ok]] = np.maximum(tmax[idx[ok]], np.minimum(Yc[ok, -1], 1))
+        ds[idx[ok]] = np.minimum(ds[idx[ok]]*1.5, dsmax); ds[idx[~ok]] /= 2
+        dead = idx[~ok][ds[idx[~ok]] < dsmin]; alive[dead] = False; reason[dead] = 'step underflow (residual would not hold)'
+        neg = idx[ok][Yc[ok, -1] < -0.5]; alive[neg] = False; reason[neg] = 'curve turned back past t = -0.5'
+        if cross.any():
+            c = idx[cross]; Y[c, -1] = 1.0
+    done = alive & (Y[:, -1] >= 1); reason[alive & ~done] = 'loop limit'
+    z = (Y[:, :n] + 1j*Y[:, n:2*n])*sig
+    if done.any(): z[done] = FM.newton(m, f[done], h[done], z[done], iters=30, eps=1e-8*max(1.0, np.abs(zs).max()), tol=0)[0]
+    return z, tmax, done, reason, folds
+
+def hodge_candidates(m, zs, tau, mus=(1e2, 1e3, 1e4), K=24, light_mix=True):
+    """D3: LLL in the metric Gm + mu (Gm - 2T); keeps N in 1..88, ranked by the IASD gap relative to Q. Light (N = 0, tiny Q) vectors are mixed into the best few
+    to push the gap down further (a cheap closest-vector step)."""
+    L = 2*m.n + 2; Tm = 0.5*np.block([[np.zeros((L, L)), m.S.T], [m.S, np.zeros((L, L))]]); Gm = hodge_gram(m, zs, tau); R = Gm - 2*Tm; pool = []
+    for mu in mus:
+        Gr = Gm + mu*R; w, V = np.linalg.eigh(Gr); Lb = V*np.sqrt(np.maximum(w, 0)); sc = min(1e6/np.sqrt(max(w.min(), 1e-30)), 1e12)
+        M = IntegerMatrix.from_matrix([[int(v) for v in r] for r in np.rint(Lb*sc).astype(object)]); U = IntegerMatrix.identity(2*L); LLL.reduction(M, U)
+        pool.append(np.array([[U[i, j] for j in range(2*L)] for i in range(2*L)], float))
+    X = np.unique(np.vstack(pool), axis=0)
+    def score(X): N = np.einsum('ij,ij->i', X[:, L:], m._S(X[:, :L])); Q = np.einsum('ij,jk,ik->i', X, Gm, X); return N, Q, Q - 2*N
+    N, Q, gap = score(X); light = X[(np.abs(N) < 0.5) & (Q < 1e-2) & (np.abs(X).sum(1) > 0)]
+    k = (N >= 1) & (N <= 88); best = X[k][np.argsort((gap/Q)[k])][:K]
+    if light_mix and len(light) and len(best):
+        mix = [b + s*l for b in best for l in light for s in (1, -1)]; Xm = np.vstack([best] + [np.array(mix)]); N2, Q2, g2 = score(Xm)
+        for _ in range(3):   # greedy: keep each candidate's best light-shifted version, repeat
+            Xm = np.unique(Xm[(N2 >= 1) & (N2 <= 88)], axis=0); N2, Q2, g2 = score(Xm); top = Xm[np.argsort(g2/Q2)][:K]
+            Xm = np.vstack([top] + [np.array([b + s*l for b in top for l in light for s in (1, -1)])]); N2, Q2, g2 = score(Xm)
+        Xm = np.unique(Xm[(N2 >= 1) & (N2 <= 88)], axis=0); N2, Q2, g2 = score(Xm); best = Xm[np.argsort(g2/Q2)][:K]
+    N, Q, gap = score(best); return best[:, :L], best[:, L:], N, gap/Q

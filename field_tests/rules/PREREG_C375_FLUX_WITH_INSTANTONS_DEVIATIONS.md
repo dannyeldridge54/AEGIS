@@ -18,3 +18,5 @@
   derivatives as one matmul over precomputed curve outer products, series length cut to the terms above 1e-17, matmuls for the period contractions (2.5x); and rows
   that have not improved 10% in 15 Newton steps are dropped as non-converging (quintic control: 33 vacua vs 34 - one slow converger lost; labelled). A full
   100-step solve of 40 rows: ~21 s (about 7x faster than D4). The D4 run was stopped and restarted on the faster solver; its partial counts are in the log.
+- D6 (21:00, found while building C378): the acceptance gate |D W| < 1e-8 was ABSOLUTE; at the stretched-cone tip |Pi| ~ 2e6, so it sits at machine precision and an exact vacuum
+  could fail it. The C375 count of 0 converged is therefore an upper-bound statement about the gate, not proof that no random flux converged; C378 uses the relative gate.

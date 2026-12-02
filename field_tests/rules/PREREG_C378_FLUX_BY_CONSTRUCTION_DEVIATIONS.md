@@ -7,3 +7,11 @@
   the flux is moved x0 -> x in small steps (finest at the start) with the vacuum followed at every step; the fraction of the path held ('light caught') is recorded.
   Layers s (Im z = s * tip) are run in succession both ways - inner->outer and outer->inner - and the fluxes that carried furthest at one layer are carried into the next.
   Candidates are ranked by the predicted displacement (first Newton step / |Im z|) before tracing. Acceptance and windows unchanged.
+- D3 (Danny 21:05-21:06 "set it up properly ... catchers and every upgrade"): the lattice length is the HODGE norm plus mu x the IASD gap. Facts used (teeth): the Hodge form P built
+  from (Pi, D_a Pi, conj) is positive definite (mirror: eigenvalues 1e-8 ... 1e8), symplectic, and on every known quintic vacuum Q = x.Gm.x = 2N exactly (12/12); on the mirror an
+  exact null flux gives Q/N = 2.000000 at every layer. A flux is a vacuum at (z, tau) iff it is ISD there iff its IASD gap Q - 2N = 0 (a PSD form of rank 88). So the shortest
+  lattice vectors are small-tadpole and as close to ISD as integers allow - no row scaling to tune. First look (s = 1, mu = 1e3): 76 basis vectors with N in 1..88, best gap 5e-5 of Q.
+  (mu = 1e5 made LLL stall on big integers: mu capped at 1e4.)
+- D4 (catcher at folds): the t-stepped trace held the best Hodge candidate to t = 0.61 and lost every path before t = 1, the signature of folds (the path turns back in t).
+  Added pseudo-arclength continuation in y = (z/sigma, t): tangent from the null vector of [dg/dz | dg/dt], predictor along it, bordered-Newton corrector, adaptive arclength step;
+  goes round folds (counted per path); every lost path carries its reason (left the instanton region / residual would not hold / turned back / loop limit).

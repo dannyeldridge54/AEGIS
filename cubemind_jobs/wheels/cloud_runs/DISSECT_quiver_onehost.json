@@ -1,6 +1,6 @@
 {
  "candidate": "quiver_onehost",
- "seconds": 0.53,
+ "seconds": 0.63,
  "nodes": {
   "field": {
    "id": "field",
@@ -6263,7 +6263,7 @@
           {
            "label": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s -",
            "src": "lambda n: n ** (s - 0.5) * mp.fsum((d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0)) * mp.besselk(s - 0.5, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x)",
-           "value": "<function <lambda> at 0x7fef881c44a0>",
+           "value": "<function <lambda> at 0x7f455ac604a0>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -14994,7 +14994,7 @@
       {
        "label": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
        "src": "(((kp - c) / (up if kp > c else dn)) ** 2 for c, up, dn in K.values())",
-       "value": "<generator object <genexpr> at 0x7fef8b59fae0>",
+       "value": "<generator object <genexpr> at 0x7f455dfd3ae0>",
        "op": "atom",
        "share": null,
        "children": [],
@@ -15517,7 +15517,7 @@
     {
      "label": "(r['log10_rho_over_obs'] for r in L)",
      "src": "(r['log10_rho_over_obs'] for r in L)",
-     "value": "<generator object <genexpr> at 0x7fef88385a40>",
+     "value": "<generator object <genexpr> at 0x7f455ad8e5a0>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -16027,7 +16027,7 @@
             {
              "label": "(math.sqrt(x) for x in m)",
              "src": "(math.sqrt(x) for x in m)",
-             "value": "<generator object <genexpr> at 0x7fef884532a0>",
+             "value": "<generator object <genexpr> at 0x7f455ae58790>",
              "op": "atom",
              "share": null,
              "children": [],
@@ -16115,7 +16115,7 @@
             {
              "label": "(math.sqrt(x) for x in m)",
              "src": "(math.sqrt(x) for x in m)",
-             "value": "<generator object <genexpr> at 0x7fef88384110>",
+             "value": "<generator object <genexpr> at 0x7f455ad8f2a0>",
              "op": "atom",
              "share": null,
              "children": [],
@@ -16203,7 +16203,7 @@
             {
              "label": "(math.sqrt(x) for x in m)",
              "src": "(math.sqrt(x) for x in m)",
-             "value": "<generator object <genexpr> at 0x7fef884898a0>",
+             "value": "<generator object <genexpr> at 0x7f455aea58a0>",
              "op": "atom",
              "share": null,
              "children": [],
@@ -16291,7 +16291,7 @@
             {
              "label": "(math.sqrt(x) for x in m)",
              "src": "(math.sqrt(x) for x in m)",
-             "value": "<generator object <genexpr> at 0x7fef887764d0>",
+             "value": "<generator object <genexpr> at 0x7f455b1b24d0>",
              "op": "atom",
              "share": null,
              "children": [],
@@ -17764,7 +17764,7 @@
     {
      "label": "(p * p for p in ps)",
      "src": "(p * p for p in ps)",
-     "value": "<generator object <genexpr> at 0x7fef8844dcb0>",
+     "value": "<generator object <genexpr> at 0x7f455aec5cb0>",
      "op": "atom",
      "share": null,
      "children": [],
@@ -22264,7 +22264,7 @@
           {
            "label": "f",
            "src": "_wrap_nan_raise(f)",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fef8adafec0>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f455d7ebec0>",
            "op": "atom",
            "share": null,
            "children": [],
@@ -25234,7 +25234,7 @@
           {
            "label": "f",
            "src": "f",
-           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7fefaa1b1080>",
+           "value": "<function _wrap_nan_raise.<locals>.f_raise at 0x7f457cd99080>",
            "op": "atom",
            "share": null,
            "children": [],

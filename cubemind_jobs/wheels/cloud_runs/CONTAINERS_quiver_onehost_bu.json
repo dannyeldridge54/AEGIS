@@ -9,7 +9,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G33",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_branch": {
   "window": [
@@ -21,7 +21,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G27",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_MN3": {
   "window": [
@@ -33,7 +33,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_cpAD": {
   "window": [
@@ -45,7 +45,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G24",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_eps_up": {
   "window": [
@@ -57,7 +57,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_eps_down": {
   "window": [
@@ -69,7 +69,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_eps_lepton": {
   "window": [
@@ -81,7 +81,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_q_up": {
   "window": [
@@ -93,7 +93,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_q_down": {
   "window": [
@@ -105,7 +105,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_q_lepton": {
   "window": [
@@ -117,7 +117,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_MN2": {
   "window": [
@@ -129,7 +129,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_btau": {
   "window": [
@@ -141,7 +141,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_ckm12": {
   "window": [
@@ -153,7 +153,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_ckm23": {
   "window": [
@@ -165,7 +165,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_ckm13": {
   "window": [
@@ -177,7 +177,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_ckmd": {
   "window": [
@@ -189,7 +189,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G48",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_pmns12": {
   "window": [
@@ -201,7 +201,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_pmns13": {
   "window": [
@@ -213,7 +213,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_pmns23": {
   "window": [
@@ -225,7 +225,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_nuCP": {
   "window": [
@@ -237,7 +237,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G49",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_n_dark": {
   "window": [
@@ -249,7 +249,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G57",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_Li7": {
   "window": [
@@ -261,7 +261,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G58",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_OmegaL": {
   "window": [
@@ -273,7 +273,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G45",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_S8": {
   "window": [
@@ -285,7 +285,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G22",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_beta": {
   "window": [
@@ -297,7 +297,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G59",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_W0flux": {
   "window": null,
@@ -306,7 +306,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G26",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_NO3": {
   "window": null,
@@ -315,7 +315,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G60",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_EWSB": {
   "window": null,
@@ -324,7 +324,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G44",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_M1": {
   "window": [
@@ -336,7 +336,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G24",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_hid": {
   "window": [
@@ -348,7 +348,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G61",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_w0": {
   "window": [
@@ -360,7 +360,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G62",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_wa": {
   "window": [
@@ -372,7 +372,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G62",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_dark_sign": {
   "window": [
@@ -384,7 +384,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G27",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_zGM": {
   "window": [
@@ -396,7 +396,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G63",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_zD": {
   "window": [
@@ -408,7 +408,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G27",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_B": {
   "window": [
@@ -420,7 +420,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G64",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_mgD": {
   "window": [
@@ -432,7 +432,7 @@
   "derived": null,
   "status": "open",
   "goalpost": "G65",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  },
  "knob_kappa": {
   "window": null,
@@ -441,6 +441,6 @@
   "derived": null,
   "status": "open",
   "goalpost": "G-new",
-  "t": "2026-12-01 21:07"
+  "t": "2026-12-01 21:12"
  }
 }
