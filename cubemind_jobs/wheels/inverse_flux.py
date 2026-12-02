@@ -217,7 +217,8 @@ def _J(m, Y, X0, X, sig, n, L, e=1e-7):
     Yp = (Y[:, None, :] + E[None]).reshape(B*k, k); gp = _g(m, Yp, np.repeat(X0, k, 0), np.repeat(X, k, 0), sig, n, L).reshape(B, k, -1)
     return g0, ((gp - g0[:, None, :])/e).transpose(0, 2, 1)
 
-def arc(m, A, f, h, zs, ds0=1e-3, loops=600, corr=6, keep=1e-7, dsmin=1e-9, dsmax=0.05):
+H_W = None
+def arc(m, A, f, h, zs, ds0=1e-3, loops=600, corr=6, keep=1e-7, dsmin=1e-9, dsmax=0.05, watch=None):
     n = m.n; L = f.shape[1]; X = np.hstack([f, h]); X0 = X - (np.linalg.pinv(A) @ (A @ X.T)).T; B = len(X); sig = np.abs(zs.imag).min()
     Y = np.hstack([np.repeat(zs.real[None], B, 0)/sig, np.repeat(zs.imag[None], B, 0)/sig, np.zeros((B, 1))])
     T = np.zeros((B, 2*n + 1)); T[:, -1] = 1.0; ds = np.full(B, ds0); alive = np.ones(B, bool); reason = np.array(['']*B, dtype=object); tmax = np.zeros(B); folds = np.zeros(B, int)
@@ -249,6 +250,11 @@ def arc(m, A, f, h, zs, ds0=1e-3, loops=600, corr=6, keep=1e-7, dsmin=1e-9, dsma
             try: Yc = Yc - np.linalg.solve(M, rhs[..., None])[..., 0]
             except np.linalg.LinAlgError: Yc = Yc - np.array([np.linalg.lstsq(M[i], rhs[i], rcond=None)[0] for i in range(len(idx))])
         r = np.abs(_g(m, Yc, X0[idx], X[idx], sig, n, L)).max(1)/scale[idx]; ok = np.isfinite(r) & (r < keep) & (np.abs(Yc - Yp).max(1) < 10*ds[idx])
+        if watch is not None:   # 21:30 'sit in there with it': per step, for every row - t, step, Jacobian conditioning, residual, cone, instantons
+            for j, i in enumerate(idx):
+                zz = (Yc[j, :n] + 1j*Yc[j, n:2*n])*sig
+                watch.append(dict(row=int(i), t=float(Y[i, -1]), ds=float(ds[i]), ok=bool(ok[j]), res=float(r[j]), smin_rel=float(S_[j, -1]/S_[j, 0]), s2_rel=float(S_[j, -2]/S_[j, 0]),
+                                  tan_t=float(Tn[j, -1]), cone=float((zz.imag @ H_W.T).min()) if H_W is not None else None, inst=float(m.inst_size(zz[None])[0]) if np.isfinite(zz).all() else None))
         cross = ok & (Yc[:, -1] >= 1)   # crossed t = 1: land exactly on t = 1 by a straight Newton at the integer flux
         Y[idx[ok]] = Yc[ok]; T[idx[ok]] = Tn[ok]; tmax[idx[ok]] = np.maximum(tmax[idx[ok]], np.minimum(Yc[ok, -1], 1))
         ds[idx[ok]] = np.minimum(ds[idx[ok]]*1.5, dsmax); ds[idx[~ok]] /= 2
@@ -446,3 +452,18 @@ def aim_catch(m, D, theta, s, rounds=3, KT=12, keep_targets=3, log=None):
         best_t = max(best_t, top); targets = [zz for _, zz in nxt[:keep_targets]]
         if not targets: break
     return hist, vac
+
+# ---- C378 D9 (21:30, from watching the paths): every lost path was driven INTO the Kahler-cone wall - cone distance 1 -> 0.07, instantons 0.2% -> 50% (a curve shrinking),
+# a real fold at t ~ 0.066, then the instanton series fails. Control: the DRIFT - the path's initial direction dz/dt (from the null vector of [dg/dz | dg/dt] at t = 0)
+# extrapolated to t = 1. Candidates whose drift keeps them inside the cone with instantons small go first; the wall each one heads for is recorded.
+def drift(m, f, h, zs, H):
+    n = m.n; L = f.shape[1]; X = np.hstack([f, h]); A = system(m, zs, 1j/GS_T); X0 = X - (np.linalg.pinv(A) @ (A @ X.T)).T; sig = np.abs(zs.imag).min(); B = len(X)
+    Y = np.hstack([np.repeat(zs.real[None], B, 0)/sig, np.repeat(zs.imag[None], B, 0)/sig, np.zeros((B, 1))]); g0, J = _J(m, Y, X0, X, sig, n, L)
+    out = []
+    for i in range(B):
+        if not np.isfinite(J[i]).all(): out.append(dict(cone_end=-np.inf, inst_end=np.inf, wall=-1, speed=np.inf)); continue
+        T = np.linalg.svd(J[i])[2][-1]; T = T if T[-1] > 0 else -T
+        if abs(T[-1]) < 1e-12: out.append(dict(cone_end=-np.inf, inst_end=np.inf, wall=-1, speed=np.inf)); continue
+        dz = (T[:n] + 1j*T[n:2*n])/T[-1]*sig; ze = zs + dz; ce = ze.imag @ H.T
+        out.append(dict(cone_end=float(ce.min()), inst_end=float(m.inst_size(ze[None])[0]) if ce.min() > 0 else np.inf, wall=int(np.argmin(ce)), speed=float(np.abs(dz).max()/sig)))
+    return out
