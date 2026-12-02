@@ -39,7 +39,6 @@ def cycle(code_changed=True, log=print):
     for c in todo: _POSTK[c] = _post_key(c)
     if todo: sh(sys.executable, 'needs.py', *CANDS); sh(sys.executable, 'gaptable.py', *CANDS)
     tm['bookkeeping'] = round(time.time() - t1, 1); ev.append(f'bookkeeping for {len(todo)} of {len(CANDS)} candidates (the rest unchanged)')
-    _background(ev)
     if code_changed:
         t1 = time.time(); r = sh(sys.executable, 'controls.py'); n_pass = r.stdout.count(' PASS'); fails = [l for l in r.stdout.splitlines() if 'FAIL' in l]
         ev.append(f'controls {n_pass} PASS' + (f'; FAIL {fails[:4]}' if fails else '')); tm['controls'] = round(time.time() - t1, 1)
@@ -49,6 +48,7 @@ def cycle(code_changed=True, log=print):
     sync()   # mirror first, so the teeth's repo check sees this cycle's files
     t1 = time.time(); r = sh(sys.executable, 'teeth.py'); fails = [l for l in r.stdout.splitlines() if ' FAIL ' in l]
     ev.append('TEETH: all PASS' if not fails and r.returncode == 0 else 'TEETH FAIL (verdicts held until fixed): ' + ' | '.join(fails[:6])); tm['teeth'] = round(time.time() - t1, 1)
+    _background(ev)   # C359: background jobs start AFTER the cycle's own controls, tests and teeth, so they never starve the checks
     r = sh(sys.executable, 'regress.py', 'check'); drift = [l for l in r.stdout.splitlines() if 'DRIFT' in l or 'FAIL' in l]
     ev.append('drift check: ' + ('none' if not drift else ' | '.join(drift[:4]) + ' (NOT blessed - needs a written reason)'))
     sync(); stamp = time.strftime('%Y-%m-%d %H:%M'); tm['total'] = round(time.time() - T0, 1)
