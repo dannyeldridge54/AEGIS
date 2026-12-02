@@ -272,7 +272,7 @@ def hodge_candidates(m, zs, tau, mus=(1e2, 1e3, 1e4), K=24, light_mix=True):
     to push the gap down further (a cheap closest-vector step)."""
     L = 2*m.n + 2; Tm = 0.5*np.block([[np.zeros((L, L)), m.S.T], [m.S, np.zeros((L, L))]]); Gm = hodge_gram(m, zs, tau); R = Gm - 2*Tm; pool = []
     for mu in mus:
-        Gr = Gm + mu*R; w, V = np.linalg.eigh(Gr); Lb = V*np.sqrt(np.maximum(w, 0)); sc = min(1e6/np.sqrt(max(w.min(), 1e-30)), 1e12)
+        Gr = Gm + mu*R; w, V = np.linalg.eigh(Gr); w = np.maximum(w, 1e-4); Lb = V*np.sqrt(w); sc = 1e6   # floor: LLL hung at s = 2 on 1e16-size integers
         M = IntegerMatrix.from_matrix([[int(v) for v in r] for r in np.rint(Lb*sc).astype(object)]); U = IntegerMatrix.identity(2*L); LLL.reduction(M, U)
         pool.append(np.array([[U[i, j] for j in range(2*L)] for i in range(2*L)], float))
     X = np.unique(np.vstack(pool), axis=0)
@@ -410,7 +410,7 @@ def anchored_candidates(m, zs, tau, mu=1e3, lams=(1.0, 1e2, 1e4), K=30):
     Pi = m.parts(zs[None])[0]; SP = m._S(Pi)[0]; em = (1j*np.vdot(Pi[0], SP)).real; wv = np.concatenate([SP, -tau*SP])/np.sqrt(em); a, b = wv.real, wv.imag
     out = []
     for lam, phi in itertools.product(lams, PHIS):
-        Gp = Gr + lam*(np.outer(a, a) + np.outer(b, b)); w, V = np.linalg.eigh(Gp); Lb = V*np.sqrt(np.maximum(w, 0)); sc = min(1e6/np.sqrt(max(w.min(), 1e-30)), 1e12)
+        Gp = Gr + lam*(np.outer(a, a) + np.outer(b, b)); w, V = np.linalg.eigh(Gp); w = np.maximum(w, 1e-4); Lb = V*np.sqrt(w); sc = 1e6
         Wt = W0_DER*np.exp(1j*phi); c = lam*np.linalg.solve(Gp, a*Wt.real + b*Wt.imag); t = c @ Lb; Mk = int(max(1, np.sqrt(np.abs(t @ t))*sc))
         Bx = np.zeros((2*L + 1, 2*L + 1), dtype=object); Bx[:2*L, :2*L] = np.rint(Lb*sc).astype(object); Bx[2*L, :2*L] = np.rint(t*sc).astype(object); Bx[2*L, 2*L] = Mk
         M = IntegerMatrix.from_matrix([[int(v) for v in r] for r in Bx]); U = IntegerMatrix.identity(2*L + 1); LLL.reduction(M, U)
@@ -486,14 +486,15 @@ def move_matrix(m, zs, tau, x0, e=None):
         else: dt = 1j*e*abs(tau)/np.abs(zs).max()
         h_ = e if k < 2*n else e*abs(tau)/np.abs(zs).max(); cols.append((system_raw(m, zs + dz, tau + dt) @ x0 - base)/h_)
     J = np.array(cols).T; Ar = system_raw(m, zs, tau); Dm = -np.linalg.lstsq(J, Ar, rcond=1e-12)[0]
+    U_, S_, Vt_ = np.linalg.svd(Dm, full_matrices=False); Dm = (U_*np.minimum(S_, 1e3)) @ Vt_   # cap: one near-flat direction gave 2.5e8 and wrecked the Gram conditioning
     sc = np.concatenate([np.full(2*n, 1/np.abs(zs.imag).min()), np.full(2, 1/abs(tau))]); return Dm*sc[:, None]
 
-def move_candidates(m, zs, tau, x0, mu=1e3, nus=(1e2, 1e4, 1e6), lam=1e2, K=40):
+def move_candidates(m, zs, tau, x0, mu=1e3, nus=(1e2, 1e4), lam=1e2, K=40, floor=1e-3):
     L = 2*m.n + 2; Tm = 0.5*np.block([[np.zeros((L, L)), m.S.T], [m.S, np.zeros((L, L))]]); Gm = hodge_gram(m, zs, tau); R = Gm - 2*Tm; Dm = move_matrix(m, zs, tau, x0)
     Pi = m.parts(zs[None])[0]; SP = m._S(Pi)[0]; em = (1j*np.vdot(Pi[0], SP)).real; wv = np.concatenate([SP, -tau*SP])/np.sqrt(em); a, b = wv.real, wv.imag; out = []
     for nu, phi in itertools.product(nus, PHIS):
-        Gp = Gm + mu*R + nu*(Dm.T @ Dm) + lam*(np.outer(a, a) + np.outer(b, b)); Gp = (Gp + Gp.T)/2; w, V = np.linalg.eigh(Gp); Lb = V*np.sqrt(np.maximum(w, 0))
-        sc = min(1e5/np.sqrt(max(w.min(), 1e-30)), 1e10); Wt = W0_DER*np.exp(1j*phi); c = lam*np.linalg.solve(Gp, a*Wt.real + b*Wt.imag); t = c @ Lb
+        Gp = Gm + mu*R + nu*(Dm.T @ Dm) + lam*(np.outer(a, a) + np.outer(b, b)); Gp = (Gp + Gp.T)/2; w, V = np.linalg.eigh(Gp); w = np.maximum(w, floor)   # speed: eigenvalue floor keeps the integers small (LLL stalled on 1e16 entries)
+        Lb = V*np.sqrt(w); sc = 1e4/np.sqrt(floor); Wt = W0_DER*np.exp(1j*phi); c = lam*np.linalg.solve(Gp, a*Wt.real + b*Wt.imag); t = c @ Lb
         Bx = np.zeros((2*L + 1, 2*L + 1), dtype=object); Bx[:2*L, :2*L] = np.rint(Lb*sc).astype(object); Bx[2*L, :2*L] = np.rint(t*sc).astype(object); Bx[2*L, 2*L] = int(max(1, np.sqrt(abs(t @ t))*sc))
         M = IntegerMatrix.from_matrix([[int(v) for v in r] for r in Bx]); U = IntegerMatrix.identity(2*L + 1); LLL.reduction(M, U)
         Ua = np.array([[U[i, j] for j in range(2*L + 1)] for i in range(2*L + 1)], float); hom = Ua[:, :2*L][Ua[:, -1] == 0][:24]; sol = [-r[-1]*r[:2*L] for r in Ua if abs(r[-1]) == 1]
