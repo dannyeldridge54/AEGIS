@@ -3703,3 +3703,7 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 
 ## Set aside, then resumed (Danny 19:56 "can it" was a mishearing; 19:57 "keep going for it")
 - The flux solve away from large complex structure (full periods with worldsheet-instanton/GV corrections on the 49-modulus mirror) is set aside, not started. W0 stays fitted, W0flux stays a switch, and the 13 flavour knobs stay fitted (C351, C374 note).
+
+## C375 — flux vacua with instanton corrections (in progress; Danny 19:57 "keep going for it", 20:14 "follow how everything moves")
+- PREREG_C375. fluxmm.MMI adds F_inst = −(2πi)⁻³ Σ n_q Li3(e^{2πi q·z}) and its first and second derivatives (series polylogs). Teeth T46: no invariants = the LCS solver exactly; with invariants D_aW matches a numerical derivative to 6.5e-10. The GV tool gives the quintic's 2875, 609250. c375_search.py ready (cone c ≥ 0.5, instantons < 10% to trust a vacuum).
+- D1 (Danny 20:14): instead of every curve in all 49 directions, the invariants are graded by the direction the search actually moves (the stretched-cone tip) and only the lowest-degree curves along it are kept (50, then 200). A container restart stopped the first full-degree run; the directional run is going.
