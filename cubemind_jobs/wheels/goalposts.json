@@ -151,7 +151,7 @@
     "U36:W0_explicit"
    ],
    "kind": "theory",
-   "next": "solve G3 = F3 - tau H3 for W0 ~ 0.03 inside the D3 room | C392: at P1 a W0 != 0 flux direction is allowed by the symmetry (Omega trivial on G_SL); with W0 != 0 the 10 quadratically massless moduli (4 poly + 6 twisted) get m = m_3/2 (no-scale spectrum, 2007.10381 eq 2.28) - P1 is fully stabilised at tree level once this flux is solved explicitly inside the room."
+   "next": "solve G3 = F3 - tau H3 for W0 ~ 0.03 inside the D3 room | C392: at P1 a W0 != 0 flux direction is allowed by the symmetry (Omega trivial on G_SL); with W0 != 0 the 10 quadratically massless moduli (4 poly + 6 twisted) get m = m_3/2 (no-scale spectrum, 2007.10381 eq 2.28) - P1 is fully stabilised at tree level once this flux is solved explicitly inside the room. | C393: at P1 (and P2-P4) NO rational ISD flux has W0 != 0 (CM-type obstruction on the Omega orbit, Z_20 forbidden {1,7,9,17}); W0 = 0 Minkowski vacua exist with tau in Q(i) (5 flux directions, 18/36 massive). The W0 ~ 10 vacuum must sit off the symmetric point: next = flux search at generic moduli (Gamma-series periods continued from P1) or W0 from non-perturbative terms on a W0 = 0 vacuum."
   },
   {
    "id": "G14",

@@ -1,0 +1,316 @@
+[
+ {
+  "rep": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "size": 8,
+  "hodge": {
+   "1": 1,
+   "2": 3,
+   "3": 3,
+   "4": 1
+  },
+  "note": "contains Omega (W0 != 0 orbit)"
+ },
+ {
+  "rep": [
+   0,
+   0,
+   0,
+   1,
+   8
+  ],
+  "size": 8,
+  "char_order": 20,
+  "hodge": {
+   "1": 0,
+   "2": 4,
+   "3": 4,
+   "4": 0
+  },
+  "n21": 4,
+  "forbidden": [
+   1,
+   3,
+   9,
+   13
+  ],
+  "induced": false,
+  "tau_field": null
+ },
+ {
+  "rep": [
+   0,
+   0,
+   0,
+   2,
+   6
+  ],
+  "size": 8,
+  "char_order": 20,
+  "hodge": {
+   "1": 0,
+   "2": 4,
+   "3": 4,
+   "4": 0
+  },
+  "n21": 4,
+  "forbidden": [
+   1,
+   11,
+   13,
+   17
+  ],
+  "induced": false,
+  "tau_field": null
+ },
+ {
+  "rep": [
+   0,
+   0,
+   0,
+   3,
+   4
+  ],
+  "size": 8,
+  "char_order": 20,
+  "hodge": {
+   "1": 0,
+   "2": 4,
+   "3": 4,
+   "4": 0
+  },
+  "n21": 4,
+  "forbidden": [
+   1,
+   11,
+   13,
+   17
+  ],
+  "induced": false,
+  "tau_field": null
+ },
+ {
+  "rep": [
+   0,
+   0,
+   2,
+   0,
+   2
+  ],
+  "size": 8,
+  "char_order": 20,
+  "hodge": {
+   "1": 0,
+   "2": 4,
+   "3": 4,
+   "4": 0
+  },
+  "n21": 4,
+  "forbidden": [
+   1,
+   3,
+   9,
+   13
+  ],
+  "induced": false,
+  "tau_field": null
+ },
+ {
+  "rep": [
+   0,
+   3,
+   0,
+   0,
+   8
+  ],
+  "size": 8,
+  "char_order": 20,
+  "hodge": {
+   "1": 0,
+   "2": 4,
+   "3": 4,
+   "4": 0
+  },
+  "n21": 4,
+  "forbidden": [
+   1,
+   9,
+   13,
+   17
+  ],
+  "induced": true,
+  "tau_field": "Q(sqrt(-1))"
+ },
+ {
+  "rep": [
+   0,
+   3,
+   0,
+   2,
+   4
+  ],
+  "size": 2,
+  "char_order": 4,
+  "hodge": {
+   "1": 0,
+   "2": 1,
+   "3": 1,
+   "4": 0
+  },
+  "n21": 1,
+  "forbidden": [
+   1
+  ],
+  "induced": true,
+  "tau_field": "Q(sqrt(-1))"
+ },
+ {
+  "rep": [
+   1,
+   1,
+   0,
+   0,
+   7
+  ],
+  "size": 4,
+  "char_order": 10,
+  "hodge": {
+   "1": 0,
+   "2": 2,
+   "3": 2,
+   "4": 0
+  },
+  "n21": 2,
+  "forbidden": [
+   1,
+   7
+  ],
+  "induced": false,
+  "tau_field": null
+ },
+ {
+  "rep": [
+   1,
+   1,
+   0,
+   1,
+   5
+  ],
+  "size": 4,
+  "char_order": 10,
+  "hodge": {
+   "1": 0,
+   "2": 2,
+   "3": 2,
+   "4": 0
+  },
+  "n21": 2,
+  "forbidden": [
+   1,
+   3
+  ],
+  "induced": false,
+  "tau_field": null
+ },
+ {
+  "rep": [
+   1,
+   1,
+   0,
+   2,
+   3
+  ],
+  "size": 4,
+  "char_order": 10,
+  "hodge": {
+   "1": 0,
+   "2": 2,
+   "3": 2,
+   "4": 0
+  },
+  "n21": 2,
+  "forbidden": [
+   1,
+   7
+  ],
+  "induced": false,
+  "tau_field": null
+ },
+ {
+  "rep": [
+   1,
+   1,
+   0,
+   3,
+   1
+  ],
+  "size": 4,
+  "char_order": 10,
+  "hodge": {
+   "1": 0,
+   "2": 2,
+   "3": 2,
+   "4": 0
+  },
+  "n21": 2,
+  "forbidden": [
+   1,
+   7
+  ],
+  "induced": false,
+  "tau_field": null
+ },
+ {
+  "rep": [
+   1,
+   7,
+   0,
+   0,
+   3
+  ],
+  "size": 4,
+  "char_order": 10,
+  "hodge": {
+   "1": 0,
+   "2": 2,
+   "3": 2,
+   "4": 0
+  },
+  "n21": 2,
+  "forbidden": [
+   1,
+   7
+  ],
+  "induced": false,
+  "tau_field": null
+ },
+ {
+  "rep": [
+   3,
+   0,
+   0,
+   0,
+   3
+  ],
+  "size": 4,
+  "char_order": 10,
+  "hodge": {
+   "1": 0,
+   "2": 2,
+   "3": 2,
+   "4": 0
+  },
+  "n21": 2,
+  "forbidden": [
+   1,
+   7
+  ],
+  "induced": false,
+  "tau_field": null
+ }
+]
