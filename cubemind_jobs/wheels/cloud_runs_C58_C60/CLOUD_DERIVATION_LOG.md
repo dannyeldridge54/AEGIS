@@ -3701,5 +3701,5 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 - **C370 note:** the proof to T = 10,000 did not finish in 15 min (the 0.25 grid is 40,000 ball evaluations); T = 1000 stands.
 - **Flavour — the wall, stated:** quiver Yukawas on the collapsed dP3 are fixed by the superpotential's coefficients, which depend on the Kähler and flux data at the singularity — the same data the flux solve could not reach (C351). The topology fixes which couplings exist (the dP3 quiver's terms), not their sizes. No honest number comes out without that data.
 
-## Set aside (Danny 19:56: "can it")
+## Set aside, then resumed (Danny 19:56 "can it" was a mishearing; 19:57 "keep going for it")
 - The flux solve away from large complex structure (full periods with worldsheet-instanton/GV corrections on the 49-modulus mirror) is set aside, not started. W0 stays fitted, W0flux stays a switch, and the 13 flavour knobs stay fitted (C351, C374 note).

@@ -264,6 +264,12 @@ def T45():
     F = {x['a']: x for x in BU.family((0.0, 1.0))}
     return F[0.0]['verdict'] == 'blow-up' and abs(F[0.0]['T_star'] - 2) < 0.05 and F[1.0]['runs'][512]['growth'] < 1.01, dict(T0=F[0.0]['T_star'], growth_a1=F[1.0]['runs'][512]['growth'])
 
+def T46():
+    """teething of the instanton-corrected flux solver (C375): with no invariants it is the LCS solver exactly; with invariants D_a W matches a numerical derivative to 1e-6"""
+    import sys, os, warnings; warnings.filterwarnings('ignore'); sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    import fluxmm as FM
+    return FM.teeth_inst()
+
 def _run_one(name):
     import time as _t; t0 = _t.time()
     try: ok, info = globals()[name]()
@@ -292,7 +298,7 @@ def T12():
     return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld, killed_reruns=rerun)
 
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, T28, T29, T30, T31, T32, T33, T34, T35, T36, T37, T38, T39, T40, T41, T42, T43, T44, T45] + ([T9] if '--prize' in sys.argv else []); res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, T28, T29, T30, T31, T32, T33, T34, T35, T36, T37, T38, T39, T40, T41, T42, T43, T44, T45, T46] + ([T9] if '--prize' in sys.argv else []); res = {}
     # C359 speed: the tests are independent, so they run on every core at once (longest first); each returns (name, PASS, seconds, info)
     from multiprocessing import Pool
     order = sorted(tests, key=lambda t: -_LAST.get(t.__name__, 1.0)); names = {t.__name__: t for t in tests}

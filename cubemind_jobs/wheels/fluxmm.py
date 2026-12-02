@@ -65,3 +65,44 @@ def teeth():
     z, tau, W0, res, em = newton(mm, f[k], h[k], (rng.uniform(-.5, .5, k.sum()) + 1j*rng.uniform(.8, 2.5, k.sum()))[:, None])
     found = int(((res < 1e-8) & (tau.imag > 0) & (em > 0)).sum())
     return worst < 1e-10 and found > 0, dict(match_fluxvac=worst, quintic_vacua=found)
+
+# ---- C375: worldsheet-instanton corrections (Gopakumar-Vafa) - below the LCS limit
+class MMI(MM):
+    """MM + F_inst = -(1/(2 pi i)^3) sum_q n_q Li3(x_q), x_q = exp(2 pi i q.z); polylogs by series (|x| < 1). Q: (nq, n) curve charges, NQ: (nq,) invariants."""
+    KMAX = 30
+    def __init__(self, kap, c2, chi, Q, NQ):
+        super().__init__(kap, c2, chi); self.Q = np.asarray(Q, float); self.NQ = np.asarray(NQ, float); self.kk = np.arange(1, self.KMAX + 1)
+    def _li(self, x, s):   # x: (B, nq) complex, |x| < 1
+        return np.sum(x[..., None]**self.kk/self.kk**s, -1)
+    def inst_size(self, z):
+        x = np.exp(2j*np.pi*(z @ self.Q.T)); return np.abs(x).max(1) if x.size else np.zeros(len(z))
+    def parts(self, z):
+        Pi, dPi = super().parts(z)
+        if not len(self.NQ): return Pi, dPi
+        x = np.exp(2j*np.pi*(z @ self.Q.T)); n = self.n; c3 = -1/(2j*np.pi)**3
+        F3 = c3*(self._li(x, 3) @ self.NQ)                                      # F_inst
+        Fa = c3*(2j*np.pi)*((self._li(x, 2)*self.NQ) @ self.Q)                  # d_a F_inst
+        Fab = c3*(2j*np.pi)**2*np.einsum('iq,qa,qb->iab', self._li(x, 1)*self.NQ, self.Q, self.Q)   # d_a d_b F_inst
+        Pi = Pi.copy(); dPi = dPi.copy()
+        F0add = 2*F3 - np.einsum('ia,ia->i', z, Fa)                             # F_0 = 2F - z^a F_a
+        Pi[:, n + 1] += F0add; Pi[:, n + 2:] += Fa
+        dPi[:, :, n + 1] += Fa - np.einsum('ib,iab->ia', z, Fab)                # d_a F_0 = F_a - z^b d_a F_b (with the instanton parts)
+        dPi[:, :, n + 2:] += Fab
+        return Pi, dPi
+
+def teeth_inst():
+    """(1) with no invariants MMI = MM exactly; (2) the instanton-corrected D_a W agrees with a direct numerical derivative (3 moduli, random GV data)"""
+    rng = np.random.default_rng(375); n = 3; k = rng.integers(0, 6, (n, n, n)).astype(float); k = sum(np.transpose(k, p) for p in __import__('itertools').permutations(range(3)))
+    Q = rng.integers(0, 3, (4, n)); Q[Q.sum(1) == 0] = 1; NQ = rng.integers(-50, 300, 4)
+    m0, m1 = MM(k, [10, 20, 30], -72), MMI(k, [10, 20, 30], -72, Q, NQ); mE = MMI(k, [10, 20, 30], -72, np.zeros((0, n)), [])
+    z = rng.uniform(-.3, .3, (1, n)) + 1j*rng.uniform(.8, 1.5, (1, n)); f = rng.integers(-3, 4, (1, 2*n + 2)).astype(float); h = rng.integers(-3, 4, (1, 2*n + 2)).astype(float)
+    same = np.allclose(m0.eqs(z, f, h)[0], mE.eqs(z, f, h)[0], atol=1e-14)
+    Da, Dt, tau, w, em = m1.eqs(z, f, h); G = f - tau[:, None]*h
+    W = lambda zz: np.einsum('ij,ij->i', G, m1._S(m1.parts(zz)[0]))[0]
+    Km = lambda zz: -np.log((1j*np.einsum('ij,ij->i', np.conj(m1.parts(zz)[0]), m1._S(m1.parts(zz)[0]))).real[0])
+    e = 1e-6; num = []
+    for a in range(n):
+        dz = np.zeros((1, n), complex); dz[0, a] = e
+        dW = (W(z + dz) - W(z - dz))/(2*e); dK = ((Km(z + dz) - Km(z - dz)) - 1j*(Km(z + 1j*dz) - Km(z - 1j*dz)))/(4*e); num.append(dW + dK*W(z))
+    rel = float(np.max(np.abs(np.array(num) - Da[0]))/np.max(np.abs(Da[0])))
+    return same and rel < 1e-6, dict(no_gv_equals_LCS=bool(same), derivative_check=rel)
