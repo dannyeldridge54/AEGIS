@@ -966,8 +966,15 @@ def teeth_census():
 # For line q the shrinking (A) cycle has period t_q = q.z (X-slots) and its dual (B) cycle the period q^a F_a (log t_q there). GKP flux: M on A, -K on B:
 #   f_X[1 + a] += M q_a  (W gets M q.F) ,  h_F[a] += -K q_a  (W gets -tau K q.z)   ->  |1 - x_q| ~ exp(-2 pi K/(g_s M)).
 # The rest of the flux is chosen by the anchored lattice (closest vector to the derived W0 = 10 with g_s = 0.121) with the pinch fixed (offset CVP).
+KEEP_OFF_THROAT = 1e6
+def _bslot(q):
+    q = np.asarray(q, float); c = np.nonzero(np.abs(q) == 1)[0]; return int(c[0]) if len(c) else None
 def pinch_flux(m, q, M, K):
-    n = m.n; L = 2*n + 2; f = np.zeros(L); h = np.zeros(L); f[1:n + 1] += M*np.asarray(q, float); h[n + 2:] += -K*np.asarray(q, float); return f, h
+    """07:00 fix: a conifold pair has intersection 1. A = the shrinking cycle (X-slots along q), B = ONE basis cycle e^b with q_b = +-1 (A.B = q_b = +-1);
+    using q on both sides gave A.B = q.q (= 5 for line 0) and a throat tadpole 5 M K"""
+    n = m.n; L = 2*n + 2; f = np.zeros(L); h = np.zeros(L); b = _bslot(q)
+    if b is None: raise ValueError('line has no unit entry - no primitive dual cycle in this basis')
+    f[1:n + 1] += M*np.asarray(q, float); h[n + 2 + b] += -K*np.sign(q[b]); return f, h
 
 def pinch_target(m, D, q, theta_perp=0.25, s=1.0, M=11, K=2):
     """a point beside the conifold of line q: q.Re z = 0 (no B-field on the shrinking curve), q.Im z = the GKP distance; other moduli at the tip layer"""
@@ -981,8 +988,13 @@ def pinch_candidates(m, zs, tau, q, M, K, mu=1e3, lams=(1.0, 1e2), Kn=30, Nmax=8
     Gm = hodge_gram(m, zs, tau); Gr = Gm + mu*(Gm - 2*Tm); Pi = m.parts(zs[None])[0]; SP = m._S(Pi)[0]; em = (1j*np.vdot(Pi[0], SP)).real
     wv = np.concatenate([SP, -tau*SP])/np.sqrt(em); a, b = wv.real, wv.imag; out = []
     for lam, phi in itertools.product(lams, PHIS):
-        Gp = Gr + lam*(np.outer(a, a) + np.outer(b, b)); w, V = np.linalg.eigh(Gp); w = np.maximum(w, 1e-4); Lb = V*np.sqrt(w); sc = 1e6
-        Wt = W0_DER*np.exp(1j*phi); c = np.linalg.solve(Gp, lam*(a*Wt.real + b*Wt.imag)) - xp   # offset CVP: y = x - xp closest to c - xp
+        Gb = Gr + lam*(np.outer(a, a) + np.outer(b, b)); cb = np.linalg.solve(Gb, lam*(a*W0_DER*np.exp(1j*phi).real + b*W0_DER*np.exp(1j*phi).imag))
+        Vt = np.zeros((4, 2*L)); n_ = m.n; b_ = _bslot(q)   # leftover: no flux pairing with the throat's A-period (q.f_X, q.h_X) and none on its B cycle (slot b)
+        Vt[0, 1:n_ + 1] = q; Vt[1, L + 1:L + n_ + 1] = q; Vt[2, n_ + 2 + b_] = 1.0; Vt[3, L + n_ + 2 + b_] = 1.0
+        Gp = Gb + KEEP_OFF_THROAT*(Vt.T @ Vt)   # penalty on the LEFTOVER y = x - xp: (Vt y)^2 -> completing the square moves the centre
+        c2 = np.linalg.solve(Gp, Gb @ cb + KEEP_OFF_THROAT*(Vt.T @ (Vt @ xp)))
+        w, V = np.linalg.eigh(Gp); w = np.maximum(w, 1e-4); Lb = V*np.sqrt(w); sc = 1e6
+        c = c2 - xp   # offset CVP: y closest to c2 - xp
         t = c @ Lb; Bx = np.zeros((2*L + 1, 2*L + 1), dtype=object); Bx[:2*L, :2*L] = np.rint(Lb*sc).astype(object); Bx[2*L, :2*L] = np.rint(t*sc).astype(object)
         Bx[2*L, 2*L] = int(max(1, np.sqrt(abs(t @ t))*sc)); M_ = IntegerMatrix.from_matrix([[int(v) for v in r] for r in Bx]); U = IntegerMatrix.identity(2*L + 1); LLL.reduction(M_, U)
         Ua = np.array([[U[i, j] for j in range(2*L + 1)] for i in range(2*L + 1)], float); hom = Ua[:, :2*L][Ua[:, -1] == 0][:20]

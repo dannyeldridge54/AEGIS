@@ -1,0 +1,23 @@
+{
+ "line": 0,
+ "M": 11,
+ "K": 2,
+ "found": [],
+ "held": [
+  0.35284405931666507,
+  0.3506469742084927,
+  0.3520561562668081,
+  0.3539875186255904,
+  0.3542078203357132,
+  0.3512829053821938
+ ],
+ "why": [
+  "step underflow (residual would not hold; leap failed)",
+  "step underflow (residual would not hold; leap failed)",
+  "step underflow (residual would not hold; leap failed)",
+  "step underflow (residual would not hold; leap failed)",
+  "step underflow (residual would not hold; leap failed)",
+  "step underflow (residual would not hold; leap failed)"
+ ],
+ "sec": 106
+}

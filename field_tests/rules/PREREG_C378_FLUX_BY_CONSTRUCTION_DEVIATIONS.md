@@ -57,3 +57,9 @@
   target beside the conifold (q.Re z = 0, 2 pi q.Im z = exp(-2 pi K/(g_s M))); the rest of the flux by offset CVP to the derived W0 = 10 at g_s = 0.121; traced with every catcher.
   classify_pinch treats the pinched line exactly (it is the throat) and takes control over the OTHER lines. A pinch hit counts for the verdict only if controlled_pinch, in both
   windows, and re-checked (same rule as D21). First look: candidates N = 73 (throat included), W0 at target 10.05, IASD gap 5e-3; direct Newton runs away (as unpinched) - tracing.
+- D23 (07:00, pinch arm measured): (a) the throat flux first used q on both cycles - A.B = q.q (= 5 for line 0), throat tadpole 5MK = 110 > 88. Fixed: A = X-slots along q, B = ONE
+  basis cycle e^b with q_b = +-1 (all 46 lines have a unit entry): throat tadpole exactly MK (16, 22, 54). (b) Without a constraint, the anchored remaining flux overpowers the
+  throat (traced paths: the pinched line moved from 2 pi q.Im z = 8e-5 to q.Im z ~ 3.5; all 6 stopped at t ~ 0.35). (c) With the remaining flux kept off the throat's cycles
+  (no pairing with the A-period, nothing on B), reaching the derived W0 = 10 near-ISD at g_s = 0.121 needs a total tadpole of 1.9e4 (MK = 16), 3.6e4 (22), 9.6e4 (54) on line 0;
+  lines 1-2: the pinch target lands where the Hodge form is not positive (outside the physical region). So: a clean GKP throat + the derived (g_s, W0) does not fit under N <= 88
+  in this construction. Pinch arm: MISS (recorded; the census verdict stands on its own rules).
