@@ -3621,3 +3621,6 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 - **Main axis per level:** R1 Big Bang → τ_Y (hypercharge); R2 first fracture → the heavy neutrino MN3; R3 particles → MN3 against MN2 (the neutrino split); R4 nucleons → seq_power (how soft masses fall with the volume); R5 atoms/dark wall and R6 today → dD_p, the dark proton.
 - **Turns:** R1→R2 90°, R2→R3 43°, R3→R4 90°, R4→R5 90°, R5→R6 2° (the late universe keeps one axis: the dark proton). The lean on m32 flips sign twice (R1→R2 and R3→R4); the lean on the volume never flips (positive at every level).
 - Sensitivity directions of the board, not dynamics; measurement only.
+
+## C354 — all pole maps in one container (Danny 18:26: fastest)
+- sieve/poles.py runs knob map → axes → cube → census → onion → turning in one process on one shared engine (memo carried across maps); one job ('poles') replaces five. Timing: 8.4 + 3.4 + 31.8 + 1.6 + 3.5 + 0.5 = 49 s, against ~2 min as separate jobs; 97% of board points reused (62,485 of 64,428 calls in the first two maps). Full suite 32/32 PASS (T9 prize suite 7/7 checks PASS, evidence only).

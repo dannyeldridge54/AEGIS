@@ -2,14 +2,16 @@
  "done": [
   "knobmap",
   "axes",
-  "cube"
+  "cube",
+  "census"
  ],
  "seconds": {
-  "knobmap": 8.4,
-  "axes": 3.4,
-  "cube": 31.8
+  "knobmap": 9.1,
+  "axes": 3.8,
+  "cube": 40.4,
+  "census": 1.6
  },
- "total": 43.7,
- "memo_hits": 402313,
- "calls": 421680
+ "total": 54.9,
+ "memo_hits": 422959,
+ "calls": 442932
 }
