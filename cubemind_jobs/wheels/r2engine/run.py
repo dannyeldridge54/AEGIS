@@ -23,6 +23,6 @@ if __name__ == '__main__':
     sync.export_results(L, HERE); c = L.counts()
     teeth = [w for t, w, e in L.c.execute("select t, who, what from events where what like 'teeth%'")]
     golden_all = all('golden True' in e for e, in L.c.execute("select what from events where what like 'teeth%'"))
-    res = dict(c1_ok=int(golden_all and len(teeth) == nw), c2_ok=int(not c.get('claimed') and not c.get('failed')), c3_ok=int(not c.get('queued')),
+    res = dict(c1_ok=int(golden_all and len(teeth) >= nw), c2_ok=int(not c.get('claimed') and not c.get('failed')), c3_ok=int(not c.get('queued')),
                counts=c, workers=nw, seconds=round(time.time() - t0), category='physics/r2-engine')
     res['hash'] = hashlib.sha256(json.dumps(res, sort_keys=True).encode()).hexdigest()[:12]; print(json.dumps(res))

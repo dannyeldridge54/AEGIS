@@ -1,6 +1,6 @@
 """Kind registry: kind -> run, teeth, validate, golden. Teeth run once per worker process; a kind with failed teeth is disabled."""
 import sympy as sp
-from . import interior as R, algebra as A
+from . import interior as R, algebra as A, vortex as V
 
 def teeth_point_scan():
     x = sp.symbols('x1:6'); spec = [(x[i] ** 5, (x[i],), (1,)) for i in range(5)]
@@ -31,3 +31,10 @@ GOLDEN = {'point_scan': ([[0, 4, 1], [1, 15, None], [2, 2, 3], [3, 5, None], [4,
 KINDS = {'point_scan': dict(run=lambda p: A.point_scan(p['terms']), teeth=teeth_point_scan, validate=validate_point_scan,
                             golden=lambda: GOLDEN['point_scan'][1](A.point_scan(GOLDEN['point_scan'][0])),
                             score=lambda d: (d['rank'] / max(d['dim_R30'], 1) + max((i['rank'] / max(i['h21_minus_poly'], 1) for i in d['involutions']), default=0)) / 2)}
+
+def _vstage(p): return V.stage(p['strand'], p['i'])
+def _vval(d):
+    ok = all(k in d for k in ('stage', 'T_GeV', 'spin_rate_H_per_s', 'ledger')) and d['spin_rate_H_per_s'] > 0
+    return ok, 'ok' if ok else 'missing keys or non-positive rate'
+KINDS['vortex_stage'] = dict(run=_vstage, teeth=lambda: (V.teeth_stage(), dict(branch=V.teeth_branch(), confine=V.teeth_confine())), validate=_vval,
+                             golden=lambda: V.stage('visible', 0)['ledger']['family']['Q (quark doublet)']['n'] == 6, score=lambda d: 1.0)

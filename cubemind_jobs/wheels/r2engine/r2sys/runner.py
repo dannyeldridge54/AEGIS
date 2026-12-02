@@ -26,4 +26,6 @@ def worker(root, wid, t_end):
         except Exception: L.finish(tid, kind, False, 'run', dict(reason=traceback.format_exc()[-600:]), time.time() - t0); continue
         ok, why = KINDS[kind]['validate'](data)
         L.finish(tid, kind, ok, 'validate' if not ok else 'pass', dict(data, gate_note=why), time.time() - t0)
+        if ok:
+            for ch in data.get('children', []): L.add(ch['id'], ch['kind'], ch['params'], ch['lock'], ch.get('priority', 0.0))   # spawning: each result seeds its own next calculations
         L.event(wid, f'{tid} {"ok" if ok else "REJECT " + why} {time.time() - t0:.1f}s')

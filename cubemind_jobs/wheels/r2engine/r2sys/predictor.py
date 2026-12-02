@@ -22,6 +22,8 @@ def predicted(feat, a, b, n_mod=43):
 def reprioritise(L):
     res = L.results(); a, b, n = fit(res); total = len(res) + 1
     for tid, kind, params in L.queued():
+        if kind == 'vortex_stage':          # hottest stage first, visible before dark at equal stage
+            L.set_priority(tid, 10 - params.get('i', 0) - (0.5 if params.get('strand') == 'dark' else 0)); continue
         frac, tad, val = predicted(features(params), a, b)
         L.set_priority(tid, val + math.sqrt(2 * math.log(total + 1) / (1 + n)))
     return dict(a=a, b=b, n=n)
