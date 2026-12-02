@@ -3708,3 +3708,8 @@ Measurement only; no adoption. Data: cloud_runs_C58_C60/C341_knobmap.json.
 - PREREG_C375. fluxmm.MMI adds F_inst = −(2πi)⁻³ Σ n_q Li3(e^{2πi q·z}) and its first and second derivatives (series polylogs). Teeth T46: no invariants = the LCS solver exactly; with invariants D_aW matches a numerical derivative to 6.5e-10. The GV tool gives the quintic's 2875, 609250. c375_search.py ready (cone c ≥ 0.5, instantons < 10% to trust a vacuum).
 - D1 (Danny 20:14): instead of every curve in all 49 directions, the invariants are graded by the direction the search actually moves (the stretched-cone tip) and only the lowest-degree curves along it are kept (50, then 200). A container restart stopped the first full-degree run; the directional run is going.
 - C375 D2 (Danny 20:25 "start on the inside, the first mirrors"): the mirror has 37 del Pezzo divisors of 47 (dP1×9, dP2×9, dP3×8, dP4×3, dP5×3, dP6×3, dP7, dP8). Their 46 lines ((−1)-curves, rigid, GV = 1, multicovers via Li3) are the leading instantons; mirror data and line charges rebuilt from one CY object (every line has positive volume at the tip). Solver guard: rows whose instanton series leaves |x| < 0.95 are dropped, never crash a batch (teeth still pass). Search running.
+
+## C376 — the pinch and the twist (Danny 20:37–20:38)
+- Twist: turning the two sides opposite ways (z → −z̄) is an exact symmetry: integer period map, every vacuum has a twin with the same W0, g_s, tadpole (1e-14). T47.
+- Pinch: a conifold throat on the flux side. 174 allowed throats; 16 lift the LVS minimum to within ×10 — closest (M, K) = (11, 2) and (18, 3) — so the host has room for the uplift (order of magnitude, c'' ~ 1 assumed). T48. RESULT_C376.
+- C375 search (instantons + all moduli turning together) still running.

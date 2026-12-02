@@ -92,3 +92,26 @@ def teeth_fast():
     z0 = rng.uniform(-0.5, 0.5, len(f)) + 1j*rng.uniform(0.8, 2.5, len(f)); z, tau, W0, res, ok = solve_batch(m, f, h, z0)
     chk = [max(abs(x) for x in m.DW(z[i], tau[i], f[i], h[i])) for i in np.nonzero(ok)[0][:20]]
     return bool(ok.sum() > 0 and max(chk or [1]) < 1e-8), dict(rows=len(f), vacua=int(ok.sum()), slow_check_worst=max(chk or [None]))
+
+# ---- C376: the opposite turn (z -> -conj z, tau -> -conj tau): find the integer period map P with Pi(-conj z) = P conj(Pi(z)) and carry the fluxes across
+def cp_map(m):
+    zs = [0.3 + 1.7j, -0.4 + 2.2j, 0.9 + 1.1j, 0.1 + 3.0j, 0.7 + 2.6j]
+    A = np.array([np.conj(m.Pi(z)) for z in zs]); B = np.array([m.Pi(-np.conj(z)) for z in zs]); P = np.linalg.lstsq(A, B, rcond=None)[0].T.real
+    return np.round(P) if np.allclose(P, np.round(P), atol=1e-9) else None
+def cp_partner(m, f, h, z, tau):
+    """W'(z') = conj W(z) needs f'^T S P = f^T S and h'^T S P = -h^T S (tau' = -conj tau)"""
+    P = cp_map(m); SP = S @ P
+    f2 = np.linalg.solve(SP.T, S.T @ f); h2 = np.linalg.solve(SP.T, -(S.T @ h))
+    return f2, h2, -np.conj(z), -np.conj(tau)
+def cp_teeth():
+    m = Model(5, 50, -200); rng = np.random.default_rng(376); starts = [(x + 1j*y, u + 1j*v) for x in (-0.4, 0.2) for y in (1.2, 2.5) for u in (0.0, 0.5) for v in (3, 8)]
+    for _ in range(4000):
+        f, h = rng.integers(-8, 9, 4).astype(float), rng.integers(-8, 9, 4).astype(float)
+        if not 0 < tadpole(f, h) <= 60: continue
+        sol = m.solve(f, h, starts)
+        if sol: break
+    v = sol[0]; f2, h2, z2, t2 = cp_partner(m, f, h, v['z'], v['tau'])
+    integral = np.allclose(f2, np.round(f2)) and np.allclose(h2, np.round(h2)); d = m.DW(z2, t2, f2, h2)
+    W2 = abs(m.W(z2, t2, f2, h2))/math.sqrt(m.eK(z2))
+    ok = integral and max(abs(d[0]), abs(d[1])) < 1e-8 and abs(W2 - v['W0']) < 1e-9*max(1, v['W0']) and abs(tadpole(f2, h2) - tadpole(f, h)) < 1e-9
+    return ok, dict(integral_fluxes=integral, residual=max(abs(d[0]), abs(d[1])), W0=(v['W0'], W2), tadpole=(tadpole(f, h), tadpole(f2, h2)))

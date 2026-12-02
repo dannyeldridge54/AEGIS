@@ -270,6 +270,20 @@ def T46():
     import fluxmm as FM
     return FM.teeth_inst()
 
+def T47():
+    """teething of the opposite turn (C376): a quintic vacuum turned the other way (z -> -conj z) with its integer flux map is again a vacuum, same W0 and tadpole"""
+    import sys, os, warnings; warnings.filterwarnings('ignore'); sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    import fluxvac as FV
+    return FV.cp_teeth()
+
+def T48():
+    """teething of the throat scan (C376): GKP z_cf = exp(-2 pi K/(g_s M)) at M = 10, K = 1, g_s = 0.1 is e^(-2 pi); deeper throats lift less"""
+    import sys, os, math; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    import conifold as CF
+    z = math.exp(-2*math.pi*1/(0.1*10)); ok1 = abs(math.log10(z) + 2*math.pi/math.log(10)) < 1e-12
+    R = CF.throats(); mono = all(a['log10_uplift_over_lvs'] >= b['log10_uplift_over_lvs'] for a in R['hits'] for b in R['hits'] if a['M'] == b['M'] and a['K'] < b['K'])
+    return ok1 and mono and len(R['hits']) > 0, dict(z_check=ok1, deeper_lifts_less=mono, hits=len(R['hits']))
+
 def _run_one(name):
     import time as _t; t0 = _t.time()
     try: ok, info = globals()[name]()
@@ -298,7 +312,7 @@ def T12():
     return ok, dict(good=JB._check_cmb(good), bad=JB._check_cmb(bad), far=JB._check_cmb(far), died_keeps=kept, bad_withheld=withheld, killed_reruns=rerun)
 
 if __name__ == '__main__':
-    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, T28, T29, T30, T31, T32, T33, T34, T35, T36, T37, T38, T39, T40, T41, T42, T43, T44, T45, T46] + ([T9] if '--prize' in sys.argv else []); res = {}
+    tests = [T1, T2, T3, T4, T5, T6, T7, T8, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, T28, T29, T30, T31, T32, T33, T34, T35, T36, T37, T38, T39, T40, T41, T42, T43, T44, T45, T46, T47, T48] + ([T9] if '--prize' in sys.argv else []); res = {}
     # C359 speed: the tests are independent, so they run on every core at once (longest first); each returns (name, PASS, seconds, info)
     from multiprocessing import Pool
     order = sorted(tests, key=lambda t: -_LAST.get(t.__name__, 1.0)); names = {t.__name__: t for t in tests}
