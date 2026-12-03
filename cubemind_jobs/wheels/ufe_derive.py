@@ -352,6 +352,21 @@ def d_L5(ctx):
 def d_L6(ctx):
     return dict(status='OPEN', values={}, note='LENS element vortex (H-D2591): needs an r-process abundance table (data download - waits for Danny)')
 
+# ---------------------------------------------------------------- B3: leptons from 3-7 states (PREREG_C427_B3)
+def d_B3(ctx):
+    import dimer as D
+    arrows, _, _, _ = D.dp3(); rank = {0: 1, 1: 1, 2: 1, 3: 2, 4: 1, 5: 3}
+    net = {v: sum(rank[a[1]] for a in arrows if a[2] == v) - sum(rank[a[2]] for a in arrows if a[1] == v) for v in rank}
+    d7_colour = -net[5]                                                    # 3-7 states needed at the SU(3) node (sign: + = out of node 5)
+    nQ = sum(1 for a in arrows if a[1] == 3 and a[2] == 5) * rank[5]; nH = sum(1 for a in arrows if a[1] in (0, 1, 2, 4) and a[2] == 3)
+    allowed_L = [n for n in range(0, 7) if (nQ + nH + n) % 2 == 0]
+    loop = 'H_i (i -> 3), L (3 -> D7), e (D7 -> i): closes for every Higgs node i'
+    ok = 3 in allowed_L
+    return dict(status='EDGE' if ok else 'FAIL', values=dict(net_chirality=net, d7_colour_states=d7_colour, doublets_from_D3=nQ + nH, allowed_lepton_doublets=allowed_L, yukawa_loop=loop),
+                note=f'D3 fields alone: net chirality ' + ', '.join(f'{k}:{v:+d}' for k, v in net.items()) + f'; SU(3) anomaly needs {abs(d7_colour)} coloured 3-7 states; '
+                     f'Witten SU(2): {nQ} quark + {nH} Higgs doublets = {nQ + nH} -> lepton-type doublets allowed {allowed_L}: ' + ('3 allowed' if ok else '3 lepton doublets need one more doublet (a 4th Higgs or a vector-like doublet from D7)')
+                     + f'; renormalisable lepton Yukawa {loop}; the lepton masses need the D7 embedding (intersections, worldvolume flux) - not yet derived')
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('E1', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -360,4 +375,5 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('A1', '0.2b flat direction to sixth order', d_A1),
           ('A6', 'uplift to Minkowski / dS', d_A6),
           ('A2', 'twisted (non-polynomial) moduli', d_A2), ('A3', 'flux integrality on the full H3 (glue)', d_A3),
-          ('A5', 'tadpoles, Freed-Witten, K-theory', d_A5), ('L5', 'LENS stepped growth (data)', d_L5), ('L6', 'LENS element vortex (data)', d_L6)]
+          ('A5', 'tadpoles, Freed-Witten, K-theory', d_A5), ('L5', 'LENS stepped growth (data)', d_L5), ('L6', 'LENS element vortex (data)', d_L6),
+          ('B3', 'leptons from D7 states', d_B3)]
