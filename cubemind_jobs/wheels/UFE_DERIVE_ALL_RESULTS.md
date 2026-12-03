@@ -81,3 +81,15 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
 - **D2b S8: ESTIMATE.** A non-clustering DM fraction of ~1.3 % (DES Y6) or ~0.5 % (KiDS) gives the needed suppression (neutrino analogue).
 - **Fixes:** derive stages E1/E2 renamed DE and LI7 (they clashed with the engine's ids); CubeMind node parallel set to 1; STOP_OTHER_LLAMAS.bat added on the Desktop.
 - **Still with CubeMind (research):** B3 (D7 embedding), A2/A3 (twisted periods), B2 (E3 / Kahler numbers), H1 coverage (board pulls), D1/D3 (dark-atom parameters).
+
+## Update 3 Dec 16:45Z: research batch done by Claude (C428)
+- **D1b dark wall from r = v_D/v alone: FAIL.** The mirror model (r 1-1000, xi_D 0.05-0.4) never fixes U48 extra radiation, U57 cores or U57 cluster. These are structural for the mirror dark sector. Best point: r = 1, xi_D 0.1, with 4 dark lights OUT; the hand-set (non-derived) dials also leave 4 OUT.
+- **B3b 3-7 spectrum from RR tadpoles: EDGE.**
+  - Tadpole cancellation fixes the D7 states: 6 doublets, 3 coloured states and 15 singlets.
+  - That gives 18 doublets in total, so the Witten anomaly cancels and the "4th doublet" question is answered.
+  - But every renormalisable coupling with D7 states carries colour. There is no renormalisable lepton Yukawa, so lepton masses need higher-order or instanton terms.
+- **A2b Vafa count: EDGE.** The count reproduces h21 = 49, h11 = 13 (chi = -72) and the engine's 43 / 36 untwisted moduli. The 6 extra moduli come from twisted sectors 10, 15 and 20, and all 6 are sigma-even: the orientifold keeps them, and they are not in the period series. Deviation D1 corrected the control constant (4 + 2 h11 + 2 h21).
+- **Not closable without new machinery (stays as recorded):**
+  - B2: the actual E3 zero modes and the matter Kahler metric.
+  - A3: glue vectors, which need the twisted-cycle periods.
+  - H1 coverage: the board's threshold lights do not carry sigmas.
