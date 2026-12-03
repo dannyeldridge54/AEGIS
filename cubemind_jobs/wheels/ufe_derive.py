@@ -367,6 +367,37 @@ def d_B3(ctx):
                      f'Witten SU(2): {nQ} quark + {nH} Higgs doublets = {nQ + nH} -> lepton-type doublets allowed {allowed_L}: ' + ('3 allowed' if ok else '3 lepton doublets need one more doublet (a 4th Higgs or a vector-like doublet from D7)')
                      + f'; renormalisable lepton Yukawa {loop}; the lepton masses need the D7 embedding (intersections, worldvolume flux) - not yet derived')
 
+# ---------------------------------------------------------------- E2: lithium-7 (PREREG_C427_E2_B4_C3)
+def d_E2(ctx):
+    import regcache
+    R = regcache.load(); eta = R['eta_B'][0]
+    dN = ((ctx.get('C4') or {}).get('values') or d_C4(ctx)['values'])['dN_eff']
+    li = 5.5e-10 * (eta / 6.16e-10) ** 2.12 * ((3.044 + dN) / 3.044) ** (-0.28)
+    obs, so = R['Li7_H'][0], R['Li7_H'][1]; z1 = (li - obs) / math.hypot(so, 0.12 * li)
+    dif, sd = R['Li7_H_diffusion'][0], R['Li7_H_diffusion'][1]; z2 = math.log10(li / dif) / math.hypot(sd, math.log10(1.12))
+    st = 'PASS' if min(abs(z1), abs(z2)) <= 2 else ('EDGE' if abs(z2) <= 3 else 'FAIL')
+    return dict(status=st, values=dict(Li7_H_pred=li, dN_eff=dN, z_spite=z1, z_diffusion=z2),
+                note=f'standard BBN with Delta N_eff {dN:.2f}: Li7/H = {li:.2e} vs Spite plateau {obs:.1e} ({z1:+.1f} sigma) and diffusion-corrected {dif:.2e} ({z2:+.1f} sigma); '
+                     'no late decay at BBN (lightest modulus gone at ~1e6 GeV): the lithium problem stands unless stellar depletion')
+
+# ---------------------------------------------------------------- B4: neutrinos via an E3 Majorana mass (ESTIMATE)
+def d_B4(ctx):
+    v = _vac(ctx); Ms = MP / math.sqrt(v['Vol']); MR = Ms * math.exp(-2 * math.pi * v['tau_s']); vu = 174.0
+    y3 = math.sqrt(0.05e-9 * MR) / vu
+    y1_max = math.sqrt(7.3e-7 * 1e-9 * MR) / vu                            # m_nu1 <= 7.3e-7 eV (C155)
+    nat = 1e-3 <= y3 <= 1
+    return dict(status='ESTIMATE', values=dict(M_s=Ms, M_R=MR, y_nu3_needed=y3, y_nu1_max_from_mnu1=y1_max, natural=nat),
+                note=f'E3 Majorana mass on the small cycle M_R = M_s e^(-2 pi tau_s) = {MR:.1e} GeV; m_nu3 = 0.05 eV needs y_nu3 = {y3:.3f} ('
+                     + ('natural' if nat else 'unnatural') + f'); m_nu1 <= 7.3e-7 eV caps y_nu1 at {y1_max:.1e}; theta12 and the PMNS pattern need the D7 Yukawas (B3)')
+
+# ---------------------------------------------------------------- C3: matter asymmetry (Affleck-Dine along L H_u)
+def d_C3(ctx):
+    b4 = (ctx.get('B4') or {}).get('values') or d_B4(ctx)['values']
+    ok_y = b4['y_nu1_max_from_mnu1'] > 0.26
+    return dict(status='OPEN', values=dict(y_nu1_needed=0.26, y_nu1_max_seesaw=b4['y_nu1_max_from_mnu1'], seesaw_compatible=ok_y, reheating='needs the inflaton (C1: none at this vacuum)'),
+                note=f'Affleck-Dine along L H_u needs y_nu1 > 0.26 with m_nu1 <= 7.3e-7 eV; the E3 seesaw allows y_nu1 <= {b4["y_nu1_max_from_mnu1"]:.1e} -> '
+                     + ('compatible' if ok_y else 'INCOMPATIBLE (the AD route via L H_u fails with this seesaw)') + '; the reheating temperature waits for an inflaton sector (C1)')
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('E1', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -376,4 +407,5 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('A6', 'uplift to Minkowski / dS', d_A6),
           ('A2', 'twisted (non-polynomial) moduli', d_A2), ('A3', 'flux integrality on the full H3 (glue)', d_A3),
           ('A5', 'tadpoles, Freed-Witten, K-theory', d_A5), ('L5', 'LENS stepped growth (data)', d_L5), ('L6', 'LENS element vortex (data)', d_L6),
-          ('B3', 'leptons from D7 states', d_B3)]
+          ('B3', 'leptons from D7 states', d_B3),
+          ('E2', 'lithium-7', d_E2), ('B4', 'neutrino masses (E3 seesaw)', d_B4), ('C3', 'matter asymmetry (Affleck-Dine)', d_C3)]
