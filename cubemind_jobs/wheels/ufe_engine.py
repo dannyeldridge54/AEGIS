@@ -151,7 +151,7 @@ def board_cache_fn():
     import hashlib, glob as _g
     fp = hashlib.sha1()
     for f in sorted([os.path.join(WH, 'data_registry.json'), os.path.join(WH, 'wheel_config.json')] + _g.glob(os.path.join(WH, '*.py'))):
-        if os.path.basename(f) in ('ufe_engine.py', 'ufe_display.py', 'ufe_derive.py', 'h1_pulls.py') or os.path.basename(f).startswith('ufe_derive_'): continue   # C428: only board code and data key the board cache
+        if os.path.basename(f) in ('ufe_engine.py', 'ufe_display.py', 'ufe_derive.py', 'h1_pulls.py', 'ufe_steer.py', 'ufe_cond.py', 'golden_snap.py', 'c429_dflat.py') or os.path.basename(f).startswith(('ufe_derive_', 'ufe_target')): continue   # C429: steering/report tools do not key the board cache   # C428: only board code and data key the board cache
         try: fp.update(open(f, 'rb').read())
         except Exception: pass
     return os.path.join(R2, 'checkpoints', f'board_scores_{fp.hexdigest()[:12]}.json')
@@ -622,6 +622,12 @@ def teeth():
             _g, _d, *_r = _FD.wire(LEAD_CAND, over={'W0': W0_, 'g_s': gs_, 'W0_from': 'flux'}); ok15 &= abs(float(EV.lvs_vol(W0_, gs_)) / _d['Vol'] - 1) < 1e-9
     finally: os.chdir(_cw)
     res['T15_volume_law_formula'] = bool(ok15)
+    # T16 (C429 plan phase 0) golden snapshots: every light at 11 fixed points must match golden/GOLDEN_LIGHTS.json (any change must be a locked, re-snapshotted fix)
+    try:
+        import subprocess as _sp
+        _o = _sp.run([sys.executable, os.path.join(WH, 'golden_snap.py'), 'check'], capture_output=True, text=True, timeout=900, env=dict(os.environ, WHEEL_NORECORD='1'))
+        res['T16_golden_lights'] = 'GOLDEN PASS' in _o.stdout
+    except Exception: res['T16_golden_lights'] = False
     # T14 (C420) the fleet: its FP32 reach (card, or numpy when there is no card) + FP64 press finds the same window vacua as the CPU pipeline
     import fleet as FL
     sub = {k: C[k] for k in list(C)[::max(1, len(C) // 150)][:150]}
