@@ -117,8 +117,8 @@ function render(d) {
     rounds.map(r => `<tr class="mono"><td>${r.round}</td><td>${r.candidates}</td><td>${r.prefiltered}</td><td>${r.screened}</td><td>${r.new_controlled}</td></tr>`).join('') + '</tbody></table>' : '');
   const ref = v.board_reference, rk = v.board_rank || [];
   $('rank').innerHTML = rk.length ? (ref ? `<div class="note">hand-set master (W0 10.0, g_s 0.12): IN ${ref.IN} · OUT ${ref.OUT}</div>` : '') +
-    `<table><thead><tr><th>#</th><th>IN</th><th>OUT</th><th>N</th><th>g_s</th><th>W0</th></tr></thead><tbody>` +
-    rk.map((c, i) => `<tr class="mono"><td>${i + 1}</td><td>${(c.board||{}).IN ?? '-'}</td><td>${(c.board||{}).OUT ?? '-'}</td><td>${fmt(c.N, 0)}</td><td>${fmt(c.g_s)}</td><td>${fmt(c.W0, 3)}</td></tr>`).join('') + '</tbody></table>'
+    `<table><thead><tr><th>#</th><th>IN</th><th>OUT</th><th>N</th><th>g_s</th><th>W0</th><th>log Vol</th></tr></thead><tbody>` +
+    rk.map((c, i) => `<tr class="mono"><td>${i + 1}</td><td>${(c.board||{}).IN ?? '-'}</td><td>${(c.board||{}).OUT ?? '-'}</td><td>${fmt(c.N, 0)}</td><td>${fmt(c.g_s)}</td><td>${fmt(c.W0, 3)}</td><td>${c.log10_Vol ?? '-'}</td></tr>`).join('') + '</tbody></table>' + (v.volume_law ? `<div class="note">volume law: board accepts log10 Vol ${v.volume_law.band_log10_Vol[0]}-${v.volume_law.band_log10_Vol[1]}</div>` : '')
     : '<div class="empty">board walk not run yet</div>';
   const nh = v.N_hist || {}; const mx = Math.max(1, ...Object.values(nh));
   $('nhist').innerHTML = Object.keys(nh).length ? Object.entries(nh).map(([n, c]) => `<div class="bar mono"><span>N ${n}</span><i style="width:${100 * c / mx}%"></i><span>${c}</span></div>`).join('') : '<div class="empty">no vacua yet</div>';

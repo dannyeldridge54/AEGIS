@@ -520,3 +520,29 @@ def run_search(C):
         return fleet.run_fleet(C)
     except Exception as ex:
         R = run_batched(C); R['fleet'] = dict(mode=f'cpu (fleet unavailable: {type(ex).__name__})'); return R
+
+# ---------------- C421 volume law (pattern from the board: it accepts a vacuum iff its LVS volume is in a band) ----------------
+CHI_LEAD = 72                                       # a723:x2 chi used by the board's LVS closure (field.py C146); checked against the board's Vol (tooth T15)
+def lvs_vol(W0, gs, chi=CHI_LEAD):
+    a = 2 * math.pi; xi = abs(chi) * 1.2020569 / (2 * (2 * math.pi) ** 3)
+    ts = (xi / (2 * np.asarray(gs, float) ** 1.5)) ** (2 / 3); return 3 * np.asarray(W0, float) * np.sqrt(ts) / (4 * a) * np.exp(a * ts)
+
+def predict_vol(C, order=12, chunk=400):
+    """aim-point prediction: W0 = |W| e^{K/2} evaluated at each candidate's own (t0, tau0) with its rounded flux, then the LVS volume - before any solve"""
+    S = series(); m = S.m; ks = list(C); out = {}
+    for a in range(0, len(ks), chunk):
+        kk = ks[a:a + chunk]; FH = np.array(kk, float)
+        T = np.array([np.asarray(C[k][0], complex) for k in kk]); tau = np.array([complex(C[k][1]) for k in kk])
+        z, _ = S.zb(T, order, d=False)
+        W = np.einsum('bi,ij,bj->b', FH[:, :10] - tau[:, None] * FH[:, 10:], S.Q, z)
+        eK = np.real(1j * np.einsum('bi,ij,bj->b', z, S.Q, z.conj()))
+        W0 = np.abs(W) / np.sqrt(np.abs(eK) * 2 * tau.imag)
+        V = lvs_vol(W0, 1 / tau.imag)
+        for k, v, w in zip(kk, V, W0): out[k] = (float(v), float(w))
+    return out
+
+def vol_aim(C, lo=10 ** 3.8, hi=10 ** 5.4):
+    """keep only candidates whose aim-point volume lands near the board's band (generous edges), best-centred first"""
+    pv = predict_vol(C); c = 0.5 * (math.log10(lo) + math.log10(hi))
+    keep = sorted((k for k in C if lo <= pv[k][0] <= hi), key=lambda k: abs(math.log10(pv[k][0]) - c))
+    return {k: C[k] for k in keep}, pv

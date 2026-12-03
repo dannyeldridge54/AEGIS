@@ -144,9 +144,15 @@ def walk_candidates(cands, log=print):
         except Exception: pass
     cache_fn = os.path.join(R2, 'checkpoints', f'board_scores_{fp.hexdigest()[:12]}.json')
     cache = _load_json(cache_fn, {})
+    import e2_vacuum as EV, math as _m
+    for c in cands: c['log10_Vol'] = round(float(_m.log10(EV.lvs_vol(c['W0'], c['g_s']))), 3)
+    near = [c for c in cands if 3.9 <= c['log10_Vol'] <= 5.3]                # C421 volume law: far outside the band the board's verdict is known (OUT)
+    skipped = len(cands) - len(near)
+    if near: cands = near
     keys = {}
     for c in cands: keys.setdefault(f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}", c)
     todo = [k for k in keys if k not in cache]
+    if skipped: log(f'[walker] volume law: {skipped} vacua far from the band (log10 Vol outside 3.9-5.3) not spun')
     if todo:                                                               # C420: board spins in parallel workers, each with its own board cache
         from multiprocessing import Pool
         procs = max(1, min(len(todo), (os.cpu_count() or 2) - 1))
@@ -201,7 +207,8 @@ def st_02(ctx):
         for kk, vv in C.items():
             c = EV.canon_sl2z(kk[:10], kk[10:])
             if c not in seen and (c not in can or vv[2] < can[c][2]): can[c] = vv
-        R = stage('C416_focus_round', dict(round=k, n=len(can), band=band, seed=A['focus_seed']), lambda: EV.run_search(can))
+        can, _pv = EV.vol_aim(can)                                           # C421 volume law: solve only candidates aimed at the board's volume band
+        R = stage('C416_focus_round', dict(round=k, n=len(can), band=band, seed=A['focus_seed'], vol_aim=True), lambda: EV.run_search(can))
         new = [s for s in R['sols'] if good(s) and WINDOW['gs'][0] <= s['g_s'] <= WINDOW['gs'][1] and 0 < s['N'] <= WINDOW['N_max']]
         extra.append(dict(round=k, candidates=R['n'], screened=R['hits'], new_in_window=len(new)))
         if not new: break
@@ -229,7 +236,7 @@ def st_02(ctx):
              W0_quartiles=[float(np.percentile(W0s, q)) for q in (0, 25, 50, 75, 100)] if W0s else None,
              N_hist={int(n): sum(1 for s in uniq.values() if round(s['N']) == n) for n in sorted({round(s['N']) for s in uniq.values()})},
              board_reference=dict(ref, out=None), focused_rounds=extra, exhaust_rounds=exhaust, mass_scan=mass_scan, auto=A,
-             best=best, closest=closest[:3], board_rank=[{x: c.get(x) for x in ('N', 'g_s', 'W0', 't_abs', 'board')} for c in walk[:12]],
+             best=best, closest=closest[:3], board_rank=[{x: c.get(x) for x in ('N', 'g_s', 'W0', 't_abs', 'board', 'log10_Vol')} for c in walk[:12]], volume_law=dict(band_log10_Vol=[4.2, 5.0], rule='board accepts iff LVS volume ~1.6e4-1e5 (C421, 183/186 board points)'),
              lowest_N=min(inwin, key=lambda s: s['N']) if inwin else None,
              gs_range=[min((s['g_s'] for s in valid), default=None), max((s['g_s'] for s in valid), default=None)],
              N_min_controlled=min((s['N'] for s in valid), default=None))
@@ -491,6 +498,15 @@ def teeth():
     it = {'0.2': dict(status='PASS', values=dict(best=dict(board=dict(IN=90)), board_reference=dict(IN=105), focused_rounds=[dict(new_in_window=0)], rounds=[dict(new_controlled=0)]))}
     a3 = plan_next(it, A0, [])[0]; t3 = bool(a3) and a3[0]['id'] == 'band' and a3[0]['set']['band'] != A0['band']
     res['T13_planner_rules'] = t1 and t2 and t3
+    # T15 (C421) the volume law's formula reproduces the board's own LVS volume
+    import field as _FD
+    _cw = os.getcwd(); os.chdir(ROOT)
+    try:
+        ok15 = True
+        for W0_, gs_ in ((2.11, 0.1126), (5.61, 0.1060)):
+            _g, _d, *_r = _FD.wire(LEAD_CAND, over={'W0': W0_, 'g_s': gs_, 'W0_from': 'flux'}); ok15 &= abs(float(EV.lvs_vol(W0_, gs_)) / _d['Vol'] - 1) < 1e-9
+    finally: os.chdir(_cw)
+    res['T15_volume_law_formula'] = bool(ok15)
     # T14 (C420) the fleet: its FP32 reach (card, or numpy when there is no card) + FP64 press finds the same window vacua as the CPU pipeline
     import fleet as FL
     sub = {k: C[k] for k in list(C)[::max(1, len(C) // 150)][:150]}
