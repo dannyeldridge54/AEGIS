@@ -14,14 +14,12 @@
   "U42:PMNS",
   "U42:down_masses",
   "U42:lepton_masses",
-  "U42:nu_split",
   "U42:up_masses",
   "U43:neutron_lifetime_beam",
   "U44:BBN_elements_Li7H",
   "U44:dark_energy_Omega_Lambda",
   "U48:extra_radiation",
   "U48:lensing_S8_DES",
-  "U53:sin2w",
   "U55:knob_down",
   "U55:knob_up",
   "U56:alpha_MZ",
@@ -34,7 +32,7 @@
   "U86:proton",
   "U87:gauge_abs"
  ],
- "n_residue": 26,
+ "n_residue": 24,
  "hubs": [],
  "hub_reach": {},
  "ingredients": [
@@ -44,7 +42,6 @@
     "U42:PMNS",
     "U42:down_masses",
     "U42:lepton_masses",
-    "U42:nu_split",
     "U42:up_masses"
    ],
    "units": [
@@ -59,14 +56,15 @@
     "U42:PMNS": "NOT-EFT",
     "U42:down_masses": "EFT-WINDOW",
     "U42:lepton_masses": "NOT-EFT",
-    "U42:nu_split": "EFT-WINDOW",
     "U42:up_masses": "NOT-EFT"
    },
    "blocks": [
     "flavour"
    ],
    "conflicts": {},
-   "state_moves": [],
+   "state_moves": [
+    "fermion_model"
+   ],
    "isolated": false
   },
   {
@@ -233,24 +231,6 @@
   },
   {
    "lights": [
-    "U53:sin2w"
-   ],
-   "units": [
-    "U53"
-   ],
-   "inputs": [],
-   "eft": {
-    "U53:sin2w": "NOT-EFT"
-   },
-   "blocks": [
-    "hypercharge"
-   ],
-   "conflicts": {},
-   "state_moves": [],
-   "isolated": true
-  },
-  {
-   "lights": [
     "U56:alpha_MZ"
    ],
    "units": [
@@ -378,7 +358,7 @@
    "isolated": true
   }
  ],
- "n_ingredients": 16,
+ "n_ingredients": 15,
  "read_hubs": [
   "M_PS",
   "M_s_in",
@@ -449,7 +429,6 @@
     "U42:PMNS",
     "U42:down_masses",
     "U42:lepton_masses",
-    "U42:nu_split",
     "U42:up_masses",
     "U55:knob_down",
     "U55:knob_up"
@@ -468,7 +447,6 @@
     "U42:PMNS": "NOT-EFT",
     "U42:down_masses": "EFT-WINDOW",
     "U42:lepton_masses": "NOT-EFT",
-    "U42:nu_split": "EFT-WINDOW",
     "U42:up_masses": "NOT-EFT",
     "U55:knob_down": "STRUCTURE",
     "U55:knob_up": "STRUCTURE"
@@ -480,6 +458,7 @@
    ],
    "conflicts": {},
    "state_moves": [
+    "fermion_model",
     "lepton_circulant"
    ]
   },
@@ -681,29 +660,6 @@
   },
   {
    "lights": [
-    "U53:sin2w"
-   ],
-   "units": [
-    "U53"
-   ],
-   "shared_inputs": [
-    "a23_split",
-    "hyperD7_dev",
-    "sin2w_pred"
-   ],
-   "eft": {
-    "U53:sin2w": "NOT-EFT"
-   },
-   "blocks": [
-    "hypercharge"
-   ],
-   "conflicts": {},
-   "state_moves": [
-    "hyperD7_dev"
-   ]
-  },
-  {
-   "lights": [
     "U84:nu_osc_scale"
    ],
    "units": [
@@ -720,11 +676,13 @@
    "state_moves": []
   }
  ],
- "n_read_ingredients": 9,
+ "n_read_ingredients": 8,
  "state": {
   "wa_thread": -0.3,
   "coupled_dphi": 1.0,
-  "hyperD7_dev": 0.1808550212082248,
+  "sin2w_pred": 0.22525394982081293,
+  "fermion_model": 4.0,
+  "hyperD7_dev": 0.18150687135828855,
   "rotation_mechanism": 1.0,
   "vol_stab_inf": 1.0,
   "lepton_circulant": 1.0,
@@ -754,10 +712,21 @@
   },
   {
    "moves": [
-    "hyperD7_dev"
+    "hyperD7_dev",
+    "sin2w_pred"
    ],
    "units": [
     "U53"
+   ]
+  },
+  {
+   "moves": [
+    "fermion_model",
+    "lepton_circulant"
+   ],
+   "units": [
+    "U42",
+    "U55"
    ]
   },
   {
@@ -780,15 +749,6 @@
   },
   {
    "moves": [
-    "lepton_circulant"
-   ],
-   "units": [
-    "U42",
-    "U55"
-   ]
-  },
-  {
-   "moves": [
     "LamD_ratio",
     "xi_D"
    ],
@@ -803,7 +763,7 @@
    ]
   }
  ],
- "n_moves": 10,
+ "n_moves": 12,
  "n_sectors": 6,
- "seconds": 3.0
+ "seconds": 2.8
 }
