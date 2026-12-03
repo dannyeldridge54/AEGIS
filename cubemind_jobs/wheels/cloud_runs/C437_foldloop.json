@@ -1,0 +1,2256 @@
+{
+ "teeth": {
+  "T1_5pct": [
+   [
+    "2/1*pi^1",
+    3,
+    0.226,
+    false
+   ],
+   [
+    "6/1",
+    3,
+    0.226,
+    false
+   ],
+   [
+    "2/3*g_s^-1",
+    5,
+    0.683,
+    false
+   ],
+   [
+    "1/2*pi^-1*Vol^(1/3)",
+    5,
+    0.683,
+    false
+   ],
+   [
+    "2/1*pi^-1*g_s^-1",
+    5,
+    0.683,
+    false
+   ]
+  ],
+  "T1": true,
+  "T1_detail": [
+   [
+    "2/1*pi^1",
+    3,
+    0.104,
+    false
+   ],
+   [
+    "2/3*g_s^-1",
+    5,
+    0.426,
+    false
+   ],
+   [
+    "6/1*pi^2*g_s^1",
+    9,
+    0.988,
+    false
+   ],
+   [
+    "3/2*pi^-2*Vol^(1/3)",
+    9,
+    0.988,
+    false
+   ],
+   [
+    "2/13*Vol^(1/3)",
+    10,
+    1.0,
+    false
+   ]
+  ],
+  "T1b_reported": {
+   "light": "U12h:higgs_tanb",
+   "input": "seq_power",
+   "outcome": "LENS-WEAK",
+   "cands": [
+    [
+     "1/1*g_s^-1",
+     0.658
+    ],
+    [
+     "8/1",
+     0.759
+    ],
+    [
+     "2/1*pi^1",
+     0.759
+    ],
+    [
+     "6/1",
+     0.759
+    ],
+    [
+     "5/1",
+     0.759
+    ]
+   ]
+  },
+  "T2": true,
+  "T2_detail": {
+   "factor": 0.408248290463863,
+   "cands": [
+    [
+     "2/5",
+     4
+    ],
+    [
+     "4/1*g_s^1",
+     4
+    ],
+    [
+     "1/8*pi^1",
+     5
+    ],
+    [
+     "3/8",
+     5
+    ],
+    [
+     "4/1*pi^-2",
+     6
+    ]
+   ]
+  },
+  "T3": true
+ },
+ "lights": {
+  "U36:O3_poles": {
+   "key": "U36:O3_poles",
+   "status": "MECHANISM-SWITCH",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U36:O3_poles",
+     "input": "knob_NO3",
+     "result": "discrete switch 0.0 -> 1.0 turns it IN (mechanism choice, not a number)"
+    }
+   ]
+  },
+  "U36:asymmetry_tuning": {
+   "key": "U36:asymmetry_tuning",
+   "status": "MECHANISM-SWITCH",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U36:asymmetry_tuning",
+     "input": "AD_tuning_P",
+     "result": "discrete switch 0.0 -> 1.0 turns it IN (mechanism choice, not a number)"
+    }
+   ]
+  },
+  "U36:birefringence": {
+   "key": "U36:birefringence",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U36:birefringence",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U36:birefringence",
+     "new_mechanism_ticket": "no input of U36 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['beta_c_gamma', 'beta_dtheta', 'beta_calibrated', 'strings_scale', 'W0_explicit', 'rotation_mechanism', 'knob_beta', 'knob_W0flux', 'knob_NO3', 'AD_tuning_P']"
+    }
+   ]
+  },
+  "U36:matter_asymmetry": {
+   "key": "U36:matter_asymmetry",
+   "status": "MECHANISM-SWITCH",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U36:matter_asymmetry",
+     "input": "rotation_mechanism",
+     "result": "discrete switch 0.0 -> 1.0 turns it IN (mechanism choice, not a number)"
+    }
+   ]
+  },
+  "U39:lvs_barrier": {
+   "key": "U39:lvs_barrier",
+   "status": "CONFLICT",
+   "conflicts_with": [
+    "U12h:higgs_tanb",
+    "U13:stability",
+    "U38:soft_scale",
+    "U60:moduli_last",
+    "U9w:window"
+   ],
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U39:lvs_barrier",
+     "input": "m32",
+     "v0": 8922201595918.586,
+     "window": [
+      434482243019538.44,
+      8922201595918586.0
+     ],
+     "factor": [
+      48.69675251658627,
+      1000.0
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "U39:lvs_barrier",
+     "input": "m32",
+     "form": "2/1*Vol^(1/3)",
+     "value": 81.35772576185845,
+     "complexity": 3,
+     "p_LE": 0.866,
+     "hit": false,
+     "fit": {
+      "frac": 0.9285714285714286,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 3,
+      "broke": [
+       "U12h:higgs_tanb",
+       "U13:stability",
+       "U38:soft_scale",
+       "U9w:window"
+      ],
+      "fixed": [
+       "U39:lvs_barrier"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U12h:higgs_tanb', 'U13:stability', 'U38:soft_scale', 'U9w:window'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U39:lvs_barrier",
+     "input": "m32",
+     "form": "4/1*Vol^(1/3)",
+     "value": 162.7154515237169,
+     "complexity": 4,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 3,
+      "broke": [
+       "U12h:higgs_tanb",
+       "U13:stability",
+       "U38:soft_scale",
+       "U60:moduli_last",
+       "U9w:window"
+      ],
+      "fixed": [
+       "U39:lvs_barrier",
+       "U86:proton"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U12h:higgs_tanb', 'U13:stability', 'U38:soft_scale', 'U60:moduli_last', 'U9w:window'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U39:lvs_barrier",
+     "input": "m32",
+     "form": "1/1*pi^1*Vol^(1/3)",
+     "value": 127.79641678311377,
+     "complexity": 4,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 3,
+      "broke": [
+       "U12h:higgs_tanb",
+       "U13:stability",
+       "U38:soft_scale",
+       "U9w:window"
+      ],
+      "fixed": [
+       "U39:lvs_barrier"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U12h:higgs_tanb', 'U13:stability', 'U38:soft_scale', 'U9w:window'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U39:lvs_barrier",
+     "input": "m32",
+     "form": "1/1*g_s^-1*Vol^(1/3)",
+     "value": 381.96115381154203,
+     "complexity": 4,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 3,
+      "broke": [
+       "U12h:higgs_tanb",
+       "U13:stability",
+       "U38:soft_scale",
+       "U60:moduli_last",
+       "U9w:window"
+      ],
+      "fixed": [
+       "U39:lvs_barrier",
+       "U86:proton"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U12h:higgs_tanb', 'U13:stability', 'U38:soft_scale', 'U60:moduli_last', 'U9w:window'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U39:lvs_barrier",
+     "input": "m32",
+     "form": "3/1*Vol^(1/3)",
+     "value": 122.03658864278768,
+     "complexity": 4,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 3,
+      "broke": [
+       "U12h:higgs_tanb",
+       "U13:stability",
+       "U38:soft_scale",
+       "U9w:window"
+      ],
+      "fixed": [
+       "U39:lvs_barrier"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U12h:higgs_tanb', 'U13:stability', 'U38:soft_scale', 'U9w:window'] -> joint constraint"
+    },
+    {
+     "step": "FOLD",
+     "key": "U39:lvs_barrier",
+     "input": "vol_stab_inf",
+     "result": "discrete switch 0.0 -> 1.0 turns it IN (mechanism choice, not a number)"
+    }
+   ]
+  },
+  "U41:leptogenesis": {
+   "key": "U41:leptogenesis",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U41:leptogenesis",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U41:leptogenesis",
+     "new_mechanism_ticket": "no input of U41 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['theta_a', 'quiver_flavour_corr', 'knob_M1']"
+    }
+   ]
+  },
+  "U42:CKM": {
+   "key": "U42:CKM",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U42:CKM",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U42:CKM",
+     "new_mechanism_ticket": "no input of U42 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd', 'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'nu_m2_knob', 'nu_m3_knob', 'knob_nuCP', 'lepton_circulant', 'ckm12_gst']"
+    }
+   ]
+  },
+  "U42:PMNS": {
+   "key": "U42:PMNS",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U42:PMNS",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U42:PMNS",
+     "new_mechanism_ticket": "no input of U42 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd', 'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'nu_m2_knob', 'nu_m3_knob', 'knob_nuCP', 'lepton_circulant', 'ckm12_gst']"
+    }
+   ]
+  },
+  "U42:down_masses": {
+   "key": "U42:down_masses",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U42:down_masses",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U42:down_masses",
+     "new_mechanism_ticket": "no input of U42 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd', 'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'nu_m2_knob', 'nu_m3_knob', 'knob_nuCP', 'lepton_circulant', 'ckm12_gst']"
+    }
+   ]
+  },
+  "U42:lepton_masses": {
+   "key": "U42:lepton_masses",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U42:lepton_masses",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U42:lepton_masses",
+     "new_mechanism_ticket": "no input of U42 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd', 'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'nu_m2_knob', 'nu_m3_knob', 'knob_nuCP', 'lepton_circulant', 'ckm12_gst']"
+    }
+   ]
+  },
+  "U42:nu_split": {
+   "key": "U42:nu_split",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U42:nu_split",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U42:nu_split",
+     "new_mechanism_ticket": "no input of U42 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd', 'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'nu_m2_knob', 'nu_m3_knob', 'knob_nuCP', 'lepton_circulant', 'ckm12_gst']"
+    }
+   ]
+  },
+  "U42:up_masses": {
+   "key": "U42:up_masses",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U42:up_masses",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U42:up_masses",
+     "new_mechanism_ticket": "no input of U42 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd', 'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'nu_m2_knob', 'nu_m3_knob', 'knob_nuCP', 'lepton_circulant', 'ckm12_gst']"
+    }
+   ]
+  },
+  "U43:neutron_lifetime_beam": {
+   "key": "U43:neutron_lifetime_beam",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U43:neutron_lifetime_beam",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U43:neutron_lifetime_beam",
+     "new_mechanism_ticket": "no input of U43 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['tanb_in', 'knob_n_dark']"
+    }
+   ]
+  },
+  "U44:BBN_elements_Li7H": {
+   "key": "U44:BBN_elements_Li7H",
+   "status": "MECHANISM-SWITCH",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U44:BBN_elements_Li7H",
+     "input": "knob_Li7",
+     "result": "discrete switch 0.0 -> 3.0 turns it IN (mechanism choice, not a number)"
+    }
+   ]
+  },
+  "U44:dark_energy_Omega_Lambda": {
+   "key": "U44:dark_energy_Omega_Lambda",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U44:dark_energy_Omega_Lambda",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U44:dark_energy_Omega_Lambda",
+     "new_mechanism_ticket": "no input of U44 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['theta_a', 'knob_Li7', 'knob_OmegaL']"
+    }
+   ]
+  },
+  "U48:extra_radiation": {
+   "key": "U48:extra_radiation",
+   "status": "UPSTREAM-U60",
+   "target": {
+    "input": "dN_axion",
+    "window": [
+     0.001428961781361477,
+     0.07613478285540612
+    ]
+   },
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U48:extra_radiation",
+     "input": "dN_axion",
+     "v0": 1.4289617813614768,
+     "window": [
+      0.001428961781361477,
+      0.07613478285540612
+     ],
+     "factor": [
+      0.001,
+      0.053279789458656426
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "U48:extra_radiation",
+     "input": "dN_axion",
+     "form": "1/1*Vol^(-1/3)",
+     "value": 0.02458279138546945,
+     "complexity": 2,
+     "p_LE": 0.8375,
+     "hit": false,
+     "fit": {
+      "frac": 0.6428571428571429,
+      "n": 14,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "U48:extra_radiation",
+     "input": "dN_axion",
+     "form": "1/2*Vol^(-1/3)",
+     "value": 0.012291395692734726,
+     "complexity": 3,
+     "p_LE": 0.937,
+     "hit": false,
+     "fit": {
+      "frac": 0.7857142857142857,
+      "n": 14,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "U48:extra_radiation",
+     "input": "dN_axion",
+     "form": "2/1*Vol^(-1/3)",
+     "value": 0.0491655827709389,
+     "complexity": 3,
+     "p_LE": 0.937,
+     "hit": false,
+     "fit": {
+      "frac": 0.21428571428571427,
+      "n": 14,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "U48:extra_radiation",
+     "input": "dN_axion",
+     "form": "1/2*g_s^1",
+     "value": 0.05325,
+     "complexity": 3,
+     "p_LE": 0.937,
+     "hit": false,
+     "fit": {
+      "frac": 0.14285714285714285,
+      "n": 14,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "U48:extra_radiation",
+     "input": "dN_axion",
+     "form": "1/1*pi^-1*Vol^(-1/3)",
+     "value": 0.007824945527988651,
+     "complexity": 4,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 26,
+      "robust": true
+     },
+     "board": {
+      "net": 0,
+      "broke": [],
+      "fixed": []
+     },
+     "result": "BOARD-UNCONFIRMED (the full board does not turn it IN) -> next"
+    },
+    {
+     "step": "UPSTREAM",
+     "key": "U48:extra_radiation",
+     "input": "dN_axion",
+     "producer": "U60",
+     "target": [
+      0.001428961781361477,
+      0.07613478285540612
+     ]
+    }
+   ],
+   "upstream_lights": [
+    "U60:moduli_axionDR",
+    "U60:moduli_split",
+    "U60:moduli_last"
+   ]
+  },
+  "U48:lensing_S8_DES": {
+   "key": "U48:lensing_S8_DES",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U48:lensing_S8_DES",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U48:lensing_S8_DES",
+     "new_mechanism_ticket": "no input of U48 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['dD_nu', 'mp_scale', 'knob_S8']"
+    }
+   ]
+  },
+  "U50:sound": {
+   "key": "U50:sound",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U50:sound",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U50:sound",
+     "new_mechanism_ticket": "no input of U50 turns it IN over x10^+-3 (pairs tried); discrete switches present: []"
+    }
+   ]
+  },
+  "U53:hypercharge_D7": {
+   "key": "U53:hypercharge_D7",
+   "status": "CANDIDATE-FIX",
+   "lens_weak": true,
+   "p_LE": 0.9915,
+   "fix": {
+    "input": "hyperD7_dev",
+    "form": "1/1*Vol^(-1/3)",
+    "value": 0.02458279138546945,
+    "fit": {
+     "frac": 1.0,
+     "n": 14,
+     "ok": true
+    },
+    "perturb": {
+     "frac": 1.0,
+     "n": 8,
+     "robust": true
+    },
+    "board": {
+     "net": -1,
+     "broke": [],
+     "fixed": [
+      "U53:hypercharge_D7"
+     ]
+    }
+   },
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U53:hypercharge_D7",
+     "input": "hyperD7_dev",
+     "v0": 0.38706665206240287,
+     "window": [
+      0.00038706665206240286,
+      0.1989405233290473
+     ],
+     "factor": [
+      0.001,
+      0.5139696800771515
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "U53:hypercharge_D7",
+     "input": "hyperD7_dev",
+     "form": "1/2",
+     "value": 0.5,
+     "complexity": 1,
+     "p_LE": 0.5595,
+     "hit": false,
+     "fit": {
+      "frac": 0.6428571428571429,
+      "n": 14,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "U53:hypercharge_D7",
+     "input": "hyperD7_dev",
+     "form": "1/1*Vol^(-1/3)",
+     "value": 0.02458279138546945,
+     "complexity": 2,
+     "p_LE": 0.9915,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 8,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [],
+      "fixed": [
+       "U53:hypercharge_D7"
+      ]
+     },
+     "derive_ticket": {
+      "form": "1/1*Vol^(-1/3)",
+      "multiplies": "hyperD7_dev in unit U53",
+      "question": "is there a physical source of a factor 1/1*Vol^(-1/3) on hyperD7_dev (convention, loop, threshold, instanton, normalisation)?"
+     },
+     "result": "CANDIDATE-FIX (lens weak, p_LE=0.99)"
+    }
+   ]
+  },
+  "U53:sin2w": {
+   "key": "U53:sin2w",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U53:sin2w",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U53:sin2w",
+     "new_mechanism_ticket": "no input of U53 turns it IN over x10^+-3 (pairs tried); discrete switches present: []"
+    }
+   ]
+  },
+  "U55:knob_down": {
+   "key": "U55:knob_down",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U55:knob_down",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U55:knob_down",
+     "new_mechanism_ticket": "no input of U55 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'lepton_circulant']"
+    }
+   ]
+  },
+  "U55:knob_lepton": {
+   "key": "U55:knob_lepton",
+   "status": "MECHANISM-SWITCH",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U55:knob_lepton",
+     "input": "lepton_circulant",
+     "result": "discrete switch 0.0 -> 1.0 turns it IN (mechanism choice, not a number)"
+    }
+   ]
+  },
+  "U55:knob_up": {
+   "key": "U55:knob_up",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U55:knob_up",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U55:knob_up",
+     "new_mechanism_ticket": "no input of U55 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['knob_eps_up', 'knob_q_up', 'knob_eps_down', 'knob_q_down', 'knob_eps_lepton', 'knob_q_lepton', 'lepton_circulant']"
+    }
+   ]
+  },
+  "U56:alpha_MZ": {
+   "key": "U56:alpha_MZ",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U56:alpha_MZ",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U56:alpha_MZ",
+     "new_mechanism_ticket": "no input of U56 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['knob_q_up', 'knob_q_down']"
+    }
+   ]
+  },
+  "U58:drift": {
+   "key": "U58:drift",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U58:drift",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U58:drift",
+     "new_mechanism_ticket": "no input of U58 turns it IN over x10^+-3 (pairs tried); discrete switches present: []"
+    }
+   ]
+  },
+  "U59:coupled": {
+   "key": "U59:coupled",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U59:coupled",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U59:coupled",
+     "new_mechanism_ticket": "no input of U59 turns it IN over x10^+-3 (pairs tried); discrete switches present: []"
+    }
+   ]
+  },
+  "U60:moduli_axionDR": {
+   "key": "U60:moduli_axionDR",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U60:moduli_axionDR",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U60:moduli_axionDR",
+     "new_mechanism_ticket": "no input of U60 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['knob_zGM', 'knob_zD', 'quiver_higgs', 'nH_quiver', 'sfermion_channel', 'dark_higgs_pairs']"
+    }
+   ]
+  },
+  "U61:IGMF": {
+   "key": "U61:IGMF",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U61:IGMF",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U61:IGMF",
+     "new_mechanism_ticket": "no input of U61 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['knob_zGM', 'knob_B', 'quiver_higgs', 'nH_quiver', 'sfermion_channel']"
+    }
+   ]
+  },
+  "U62:desi_dark_energy": {
+   "key": "U62:desi_dark_energy",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U62:desi_dark_energy",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U62:desi_dark_energy",
+     "new_mechanism_ticket": "no input of U62 turns it IN over x10^+-3 (pairs tried); discrete switches present: []"
+    }
+   ]
+  },
+  "U63:scalar_axion": {
+   "key": "U63:scalar_axion",
+   "status": "CONFLICT",
+   "conflicts_with": [
+    "U49:chronometers",
+    "U51:growth"
+   ],
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U63:scalar_axion",
+     "input": "w0_thread",
+     "v0": -0.9999999876810697,
+     "window": [
+      -0.0009999999876810696,
+      -0.991045844040236
+     ],
+     "factor": [
+      0.001,
+      0.9910458562488609
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "U63:scalar_axion",
+     "input": "w0_thread",
+     "form": "1/2",
+     "value": 0.5,
+     "complexity": 1,
+     "p_LE": 0.607,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [
+       "U51:growth"
+      ],
+      "fixed": [
+       "U63:scalar_axion",
+       "U63:scalar_dark_energy"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U51:growth'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U63:scalar_axion",
+     "input": "w0_thread",
+     "form": "1/1*Vol^(-1/3)",
+     "value": 0.02458279138546945,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": 0,
+      "broke": [
+       "U49:chronometers",
+       "U51:growth"
+      ],
+      "fixed": [
+       "U63:scalar_axion",
+       "U63:scalar_dark_energy"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U49:chronometers', 'U51:growth'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U63:scalar_axion",
+     "input": "w0_thread",
+     "form": "1/1*g_s^1",
+     "value": 0.1065,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": 0,
+      "broke": [
+       "U49:chronometers",
+       "U51:growth"
+      ],
+      "fixed": [
+       "U63:scalar_axion",
+       "U63:scalar_dark_energy"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U49:chronometers', 'U51:growth'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U63:scalar_axion",
+     "input": "w0_thread",
+     "form": "1/4",
+     "value": 0.25,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": 0,
+      "broke": [
+       "U49:chronometers",
+       "U51:growth"
+      ],
+      "fixed": [
+       "U63:scalar_axion",
+       "U63:scalar_dark_energy"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U49:chronometers', 'U51:growth'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U63:scalar_axion",
+     "input": "w0_thread",
+     "form": "1/1*pi^-1",
+     "value": 0.3183098861837907,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [
+       "U51:growth"
+      ],
+      "fixed": [
+       "U63:scalar_axion",
+       "U63:scalar_dark_energy"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U51:growth'] -> joint constraint"
+    },
+    {
+     "step": "FOLD",
+     "key": "U63:scalar_axion",
+     "input": "coupled_dphi",
+     "result": "discrete switch 0.0 -> 1.0 turns it IN (mechanism choice, not a number)"
+    }
+   ]
+  },
+  "U63:scalar_dark_energy": {
+   "key": "U63:scalar_dark_energy",
+   "status": "CONFLICT",
+   "conflicts_with": [
+    "U49:chronometers",
+    "U51:growth"
+   ],
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U63:scalar_dark_energy",
+     "input": "w0_thread",
+     "v0": -0.9999999876810697,
+     "window": [
+      -0.0009999999876810696,
+      -0.991045844040236
+     ],
+     "factor": [
+      0.001,
+      0.9910458562488609
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "U63:scalar_dark_energy",
+     "input": "w0_thread",
+     "form": "1/2",
+     "value": 0.5,
+     "complexity": 1,
+     "p_LE": 0.607,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [
+       "U51:growth"
+      ],
+      "fixed": [
+       "U63:scalar_axion",
+       "U63:scalar_dark_energy"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U51:growth'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U63:scalar_dark_energy",
+     "input": "w0_thread",
+     "form": "1/1*Vol^(-1/3)",
+     "value": 0.02458279138546945,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": 0,
+      "broke": [
+       "U49:chronometers",
+       "U51:growth"
+      ],
+      "fixed": [
+       "U63:scalar_axion",
+       "U63:scalar_dark_energy"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U49:chronometers', 'U51:growth'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U63:scalar_dark_energy",
+     "input": "w0_thread",
+     "form": "1/1*g_s^1",
+     "value": 0.1065,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": 0,
+      "broke": [
+       "U49:chronometers",
+       "U51:growth"
+      ],
+      "fixed": [
+       "U63:scalar_axion",
+       "U63:scalar_dark_energy"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U49:chronometers', 'U51:growth'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U63:scalar_dark_energy",
+     "input": "w0_thread",
+     "form": "1/4",
+     "value": 0.25,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": 0,
+      "broke": [
+       "U49:chronometers",
+       "U51:growth"
+      ],
+      "fixed": [
+       "U63:scalar_axion",
+       "U63:scalar_dark_energy"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U49:chronometers', 'U51:growth'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U63:scalar_dark_energy",
+     "input": "w0_thread",
+     "form": "1/1*pi^-1",
+     "value": 0.3183098861837907,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [
+       "U51:growth"
+      ],
+      "fixed": [
+       "U63:scalar_axion",
+       "U63:scalar_dark_energy"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U51:growth'] -> joint constraint"
+    },
+    {
+     "step": "FOLD",
+     "key": "U63:scalar_dark_energy",
+     "input": "coupled_dphi",
+     "result": "discrete switch 0.0 -> 1.0 turns it IN (mechanism choice, not a number)"
+    }
+   ]
+  },
+  "U76:cmb_spectra": {
+   "key": "U76:cmb_spectra",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U76:cmb_spectra",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U76:cmb_spectra",
+     "new_mechanism_ticket": "no input of U76 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['infl_ns']"
+    }
+   ]
+  },
+  "U83:pi0_BBN": {
+   "key": "U83:pi0_BBN",
+   "status": "MECHANISM-SWITCH",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U83:pi0_BBN",
+     "input": "dark_U1_massless",
+     "result": "discrete switch 0.0 -> 1.0 turns it IN (mechanism choice, not a number)"
+    }
+   ]
+  },
+  "U83:relic": {
+   "key": "U83:relic",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U83:relic",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U83:relic",
+     "new_mechanism_ticket": "no input of U83 turns it IN over x10^+-3 (pairs tried); discrete switches present: ['dark_U1_massless', 'knob_etaD', 'dark_qD_set']"
+    }
+   ]
+  },
+  "U83:relic_pion": {
+   "key": "U83:relic_pion",
+   "status": "MECHANISM-SWITCH",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U83:relic_pion",
+     "input": "dark_U1_massless",
+     "result": "discrete switch 0.0 -> 1.0 turns it IN (mechanism choice, not a number)"
+    }
+   ]
+  },
+  "U84:nu_osc_scale": {
+   "key": "U84:nu_osc_scale",
+   "status": "STRUCTURAL",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U84:nu_osc_scale",
+     "result": "no single-input window -> pair scan"
+    },
+    {
+     "step": "STRUCTURAL",
+     "key": "U84:nu_osc_scale",
+     "new_mechanism_ticket": "no input of U84 turns it IN over x10^+-3 (pairs tried); discrete switches present: []"
+    }
+   ]
+  },
+  "U86:proton": {
+   "key": "U86:proton",
+   "status": "CONFLICT",
+   "conflicts_with": [
+    "U12h:higgs_tanb",
+    "U13:stability",
+    "U38:soft_scale",
+    "U45:LVS_closure",
+    "U60:moduli_last",
+    "U82:vac_budget",
+    "U9w:window"
+   ],
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U86:proton",
+     "input": "gs_m",
+     "v0": 0.1065,
+     "window": [
+      0.0001065,
+      0.07041450129471775
+     ],
+     "factor": [
+      0.001,
+      0.6611690262414813
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "gs_m",
+     "form": "1/2",
+     "value": 0.5,
+     "complexity": 1,
+     "p_LE": 0.579,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 1,
+      "broke": [
+       "U45:LVS_closure",
+       "U82:vac_budget"
+      ],
+      "fixed": [
+       "U86:proton"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U45:LVS_closure', 'U82:vac_budget'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "gs_m",
+     "form": "1/1*Vol^(-1/3)",
+     "value": 0.02458279138546945,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 0,
+      "broke": [
+       "U45:LVS_closure",
+       "U82:vac_budget"
+      ],
+      "fixed": [
+       "U86:proton",
+       "U87:gauge_abs"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U45:LVS_closure', 'U82:vac_budget'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "gs_m",
+     "form": "1/1*g_s^1",
+     "value": 0.1065,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 0,
+      "broke": [
+       "U45:LVS_closure",
+       "U82:vac_budget"
+      ],
+      "fixed": [
+       "U86:proton",
+       "U87:gauge_abs"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U45:LVS_closure', 'U82:vac_budget'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "gs_m",
+     "form": "1/4",
+     "value": 0.25,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 1,
+      "broke": [
+       "U45:LVS_closure",
+       "U82:vac_budget"
+      ],
+      "fixed": [
+       "U86:proton"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U45:LVS_closure', 'U82:vac_budget'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "gs_m",
+     "form": "1/1*pi^-1",
+     "value": 0.3183098861837907,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 1,
+      "broke": [
+       "U45:LVS_closure",
+       "U82:vac_budget"
+      ],
+      "fixed": [
+       "U86:proton"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U45:LVS_closure', 'U82:vac_budget'] -> joint constraint"
+    },
+    {
+     "step": "FOLD",
+     "key": "U86:proton",
+     "input": "seq_power",
+     "v0": 0.75,
+     "window": [
+      0.00075,
+      0.29697337416890945
+     ],
+     "factor": [
+      0.001,
+      0.3959644988918793
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "seq_power",
+     "form": "1/1*Vol^(-1/3)",
+     "value": 0.02458279138546945,
+     "complexity": 2,
+     "p_LE": 0.9725,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 2,
+      "broke": [
+       "U12h:higgs_tanb",
+       "U13:stability",
+       "U38:soft_scale"
+      ],
+      "fixed": [
+       "U86:proton"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U12h:higgs_tanb', 'U13:stability', 'U38:soft_scale'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "seq_power",
+     "form": "1/1*g_s^1",
+     "value": 0.1065,
+     "complexity": 2,
+     "p_LE": 0.9725,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 2,
+      "broke": [
+       "U12h:higgs_tanb",
+       "U13:stability",
+       "U38:soft_scale"
+      ],
+      "fixed": [
+       "U86:proton"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U12h:higgs_tanb', 'U13:stability', 'U38:soft_scale'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "seq_power",
+     "form": "1/4",
+     "value": 0.25,
+     "complexity": 2,
+     "p_LE": 0.9725,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 2,
+      "broke": [
+       "U12h:higgs_tanb",
+       "U13:stability",
+       "U38:soft_scale"
+      ],
+      "fixed": [
+       "U86:proton"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U12h:higgs_tanb', 'U13:stability', 'U38:soft_scale'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "seq_power",
+     "form": "1/1*pi^-1",
+     "value": 0.3183098861837907,
+     "complexity": 2,
+     "p_LE": 0.9725,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 0.9285714285714286,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 2,
+      "broke": [
+       "U12h:higgs_tanb",
+       "U13:stability",
+       "U38:soft_scale"
+      ],
+      "fixed": [
+       "U86:proton"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U12h:higgs_tanb', 'U13:stability', 'U38:soft_scale'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "seq_power",
+     "form": "1/3",
+     "value": 0.3333333333333333,
+     "complexity": 2,
+     "p_LE": 0.9725,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 0.9285714285714286,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 2,
+      "broke": [
+       "U12h:higgs_tanb",
+       "U13:stability",
+       "U38:soft_scale"
+      ],
+      "fixed": [
+       "U86:proton"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U12h:higgs_tanb', 'U13:stability', 'U38:soft_scale'] -> joint constraint"
+    },
+    {
+     "step": "FOLD",
+     "key": "U86:proton",
+     "input": "m32",
+     "v0": 8922201595918.586,
+     "window": [
+      1349458495755347.5,
+      8922201595918586.0
+     ],
+     "factor": [
+      151.24725453106217,
+      1000.0
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "m32",
+     "form": "1/1*g_s^-1*Vol^(1/3)",
+     "value": 381.96115381154203,
+     "complexity": 4,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 3,
+      "broke": [
+       "U12h:higgs_tanb",
+       "U13:stability",
+       "U38:soft_scale",
+       "U60:moduli_last",
+       "U9w:window"
+      ],
+      "fixed": [
+       "U39:lvs_barrier",
+       "U86:proton"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U12h:higgs_tanb', 'U13:stability', 'U38:soft_scale', 'U60:moduli_last', 'U9w:window'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "m32",
+     "form": "4/1*Vol^(1/3)",
+     "value": 162.7154515237169,
+     "complexity": 4,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.9285714285714286,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 0.7857142857142857,
+      "n": 14,
+      "robust": false
+     },
+     "result": "FRAGILE -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "m32",
+     "form": "8/1*Vol^(1/3)",
+     "value": 325.4309030474338,
+     "complexity": 5,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 0.8571428571428571,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 3,
+      "broke": [
+       "U12h:higgs_tanb",
+       "U13:stability",
+       "U38:soft_scale",
+       "U60:moduli_last",
+       "U9w:window"
+      ],
+      "fixed": [
+       "U39:lvs_barrier",
+       "U86:proton"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U12h:higgs_tanb', 'U13:stability', 'U38:soft_scale', 'U60:moduli_last', 'U9w:window'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "m32",
+     "form": "2/1*pi^1*Vol^(1/3)",
+     "value": 255.59283356622754,
+     "complexity": 5,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 0.8571428571428571,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 3,
+      "broke": [
+       "U12h:higgs_tanb",
+       "U13:stability",
+       "U38:soft_scale",
+       "U60:moduli_last",
+       "U9w:window"
+      ],
+      "fixed": [
+       "U39:lvs_barrier",
+       "U86:proton"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U12h:higgs_tanb', 'U13:stability', 'U38:soft_scale', 'U60:moduli_last', 'U9w:window'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "m32",
+     "form": "6/1*Vol^(1/3)",
+     "value": 244.07317728557535,
+     "complexity": 5,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 0.8571428571428571,
+      "n": 14,
+      "robust": true
+     },
+     "board": {
+      "net": 3,
+      "broke": [
+       "U12h:higgs_tanb",
+       "U13:stability",
+       "U38:soft_scale",
+       "U60:moduli_last",
+       "U9w:window"
+      ],
+      "fixed": [
+       "U39:lvs_barrier",
+       "U86:proton"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U12h:higgs_tanb', 'U13:stability', 'U38:soft_scale', 'U60:moduli_last', 'U9w:window'] -> joint constraint"
+    },
+    {
+     "step": "FOLD",
+     "key": "U86:proton",
+     "input": "Vol",
+     "v0": 67314.15726301749,
+     "window": [
+      67.31415726301749,
+      84.2874010865973
+     ],
+     "factor": [
+      0.001,
+      0.001252149689065556
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "Vol",
+     "form": "2/1*Vol^(-2/3)",
+     "value": 0.0012086272646030223,
+     "complexity": 5,
+     "p_LE": 0.893,
+     "hit": false,
+     "fit": {
+      "frac": 0.9285714285714286,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 0.7142857142857143,
+      "n": 14,
+      "robust": false
+     },
+     "result": "FRAGILE -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "Vol",
+     "form": "1/2*pi^-2*Vol^(-1/3)",
+     "value": 0.0012453787602042146,
+     "complexity": 7,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.9285714285714286,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 0.6428571428571429,
+      "n": 14,
+      "robust": false
+     },
+     "result": "FRAGILE -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "Vol",
+     "form": "4/1*g_s^2*Vol^(-1/3)",
+     "value": 0.0011152966623673634,
+     "complexity": 8,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.9285714285714286,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 0.7142857142857143,
+      "n": 14,
+      "robust": false
+     },
+     "result": "FRAGILE -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "Vol",
+     "form": "1/10*g_s^2",
+     "value": 0.001134225,
+     "complexity": 8,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.9285714285714286,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 0.7142857142857143,
+      "n": 14,
+      "robust": false
+     },
+     "result": "FRAGILE -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "U86:proton",
+     "input": "Vol",
+     "form": "1/1*pi^-2*g_s^2",
+     "value": 0.0011492101951673056,
+     "complexity": 8,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.9285714285714286,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 0.7142857142857143,
+      "n": 14,
+      "robust": false
+     },
+     "result": "FRAGILE -> next"
+    }
+   ]
+  },
+  "U87:gauge_abs": {
+   "key": "U87:gauge_abs",
+   "status": "CONFLICT",
+   "conflicts_with": [
+    "U45:LVS_closure",
+    "U82:vac_budget"
+   ],
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "U87:gauge_abs",
+     "input": "gs_m",
+     "v0": 0.1065,
+     "window": [
+      0.0001065,
+      0.02548331119700967
+     ],
+     "factor": [
+      0.001,
+      0.2392799173428138
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "U87:gauge_abs",
+     "input": "gs_m",
+     "form": "1/1*Vol^(-1/3)",
+     "value": 0.02458279138546945,
+     "complexity": 2,
+     "p_LE": 0.9465,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": 0,
+      "broke": [
+       "U45:LVS_closure",
+       "U82:vac_budget"
+      ],
+      "fixed": [
+       "U86:proton",
+       "U87:gauge_abs"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U45:LVS_closure', 'U82:vac_budget'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U87:gauge_abs",
+     "input": "gs_m",
+     "form": "1/1*g_s^1",
+     "value": 0.1065,
+     "complexity": 2,
+     "p_LE": 0.9465,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": 0,
+      "broke": [
+       "U45:LVS_closure",
+       "U82:vac_budget"
+      ],
+      "fixed": [
+       "U86:proton",
+       "U87:gauge_abs"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U45:LVS_closure', 'U82:vac_budget'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "U87:gauge_abs",
+     "input": "gs_m",
+     "form": "1/2*Vol^(-1/3)",
+     "value": 0.012291395692734726,
+     "complexity": 3,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": null,
+      "broke": [],
+      "fixed": [],
+      "crash": "OverflowError('math range error')"
+     },
+     "result": "BOARD-UNCONFIRMED (the full board does not turn it IN) -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "U87:gauge_abs",
+     "input": "gs_m",
+     "form": "2/1*Vol^(-1/3)",
+     "value": 0.0491655827709389,
+     "complexity": 3,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.7857142857142857,
+      "n": 14,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "U87:gauge_abs",
+     "input": "gs_m",
+     "form": "1/2*g_s^1",
+     "value": 0.05325,
+     "complexity": 3,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 14,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": 0,
+      "broke": [
+       "U45:LVS_closure",
+       "U82:vac_budget"
+      ],
+      "fixed": [
+       "U86:proton",
+       "U87:gauge_abs"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['U45:LVS_closure', 'U82:vac_budget'] -> joint constraint"
+    }
+   ]
+  }
+ },
+ "seconds": 28.8
+}

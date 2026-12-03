@@ -178,3 +178,11 @@ Four nodes demand four g_s values spanning x30: U87 gauge ~0.019, U86 proton <= 
 Q1-Q0, Q2-Q0, 2Q4-Q3, 9Q0+3Q3+Q5 survive every D3-instanton (rows 0-2 of the quiver matrix identical, rows 3-4 proportional). Every perturbatively forbidden operator is charged under one: dark radiation, Weinberg, N N stay exact zeros in the pure quiver. The cheapest neutral correction is a full regular instanton, e^-59.
 ## P27 node requirements cluster (C436)
 Of the 9 required failures: 3 need a discrete new mechanism (baryogenesis source, thawing field, Weinberg route), 3 need one number moved by x3-x60 (Vol hold via m32 x56, hyperD7_dev x0.32, axion branching x0.03), 1 is the g_s ladder, 2 are structural zeros (flavour, neutrino) fixed by the quiver's shape.
+
+## P28 fold loop map (C437 FOLDLOOP, engine mode `wheel.py foldloop`) - 38 failing lights
+- STRUCTURAL 24: no input of the light's own unit, alone or in its strongest pair, turns it IN over x10^+-3 -> the formula or the mechanism is missing (flavour 6, dark energy family 5, neutrino, S8, sin2w, alpha_MZ, IGMF, moduli DR, CMB, relic, neutron, Omega_L, birefringence, leptogenesis).
+- MECHANISM-SWITCH 7: only an on/off choice turns them IN (baryogenesis source x2, O3 poles, Li7, lepton circulant, dark U(1) x2).
+- CONFLICT 5: a single number turns them IN but breaks others: volume hold (m32 x49+) breaks the soft/Higgs chain; proton + gauge (g_s down) break LVS closure and the flux budget (the P25 g_s ladder, now confirmed on the full board); w0 -0.5 breaks chronometers + growth.
+- UPSTREAM 1: dark radiation U48 needs U60's axion output x<0.05, and U60 is itself structural.
+- CANDIDATE-FIX 1: hypercharge, hyperD7_dev 0.387 -> <= 0.20 (x<=0.51), board net -1, nothing broken, robust over 13 vacua and perturbations. Form not identifiable (lens weak).
+- Lens resolution limit (teeth): a constant factor matched inside a window of a few % has p_LE 0.1-0.2 against simple numbers; no single-factor match is evidence. Requirement windows here are one-sided bounds, so the lens identified nothing (all p_LE >= 0.6).
