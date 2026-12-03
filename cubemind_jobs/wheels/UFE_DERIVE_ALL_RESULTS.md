@@ -194,3 +194,6 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
 - Engine speed (plan S2): in-process vocabulary and equation-token caches in wheel_memory: recorded spins 0.236 -> 0.115 s (2x); lights unchanged (golden PASS).
 - **Fibration check (LOOPTAU's open point, done):** divisor (4,-1) of a723:x2 has c2.D = 24, D^3 = 0, D^2.D_j = 0 for every toric divisor, and D.C >= 0 on all 60
   Mori rows (nef): it is a **K3 fibre** - the host is K3-fibred, so the fibre-modulus loop stabilisation of 0805.1029 genuinely applies. LOOPTAU's only open input is R.
+- **Fibre inflation on the K3 fibre (checked, not an option here):** the engine's 'fibre' branch is a placeholder (r from n_s only). Analytic scale: fibre inflation
+  runs on the loop potential, V_inf ~ W0^2/V^(10/3) M_P^4 = 1.2e-15 (before g_s^2 C^2 ~ 1e-2), while A_s with r ~ 0.005 needs ~1.8e-10: short by ~1e5; it would need
+  Vol ~ 1e3, not 6.7e4. So the K3 fibre fixes the hypercharge cycle (LOOPTAU) but cannot also be the inflaton at this volume; SERAPIS stays, and the LVS barrier stays OUT.
