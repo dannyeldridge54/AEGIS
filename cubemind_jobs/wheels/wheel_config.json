@@ -555,7 +555,8 @@
      "U40:nu_inverse",
      "U57:plasma",
      "U57:cores",
-     "U57:cluster"
+     "U57:cluster",
+     "U83:cores"
     ],
     "inert": [
      "MR_mechanism",
@@ -576,7 +577,7 @@
      "thread_amp": "C136 song: best 0 (cosmological-constant end); amp <= ~0.12 within 1 sigma; SN+DESI prefer ~0.15, CMB+H0 push back",
      "compass_C139": "settled by compass_field.py in 2 cycles; r 5e-5 -> 4.9e-6 (N_eff wall, 1-sigma ladder), p 1 -> 0.75 (between stability/soft scale and the r prediction)"
     },
-    "na_why": "no Pati-Salam on the dP3 SM-like quiver: PS scale, monopoles, PS leptoquarks, PS-VEV neutrinos and PS proton protection do not apply; proton stability at dP3 is a new gap (prepared cup); cosmic strings were scored on PS breaking (none here); U16 reads the unified coupling, not computed for the SM-like dP3 quiver (G33) - open, not OUT | C430 SUPERSEDE: U40 neutrino lights (PS inverse seesaw) replaced by U84 (SM at dP3, Weinberg/LVS); U57 (full mirror) replaced by U83 (partial dark copy)."
+    "na_why": "no Pati-Salam on the dP3 SM-like quiver: PS scale, monopoles, PS leptoquarks, PS-VEV neutrinos and PS proton protection do not apply; proton stability at dP3 is a new gap (prepared cup); cosmic strings were scored on PS breaking (none here); U16 reads the unified coupling, not computed for the SM-like dP3 quiver (G33) - open, not OUT | C430 SUPERSEDE: U40 neutrino lights (PS inverse seesaw) replaced by U84 (SM at dP3, Weinberg/LVS); U57 (full mirror) replaced by U83 (partial dark copy). | C430 CORES: U83:cores is a LENS light (core requirement contested, P10) - value on the board, not in the OUT count."
    }
   },
   "quiver_onehost_bu": {
