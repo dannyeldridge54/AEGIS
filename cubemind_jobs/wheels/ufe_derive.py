@@ -233,13 +233,15 @@ def d_B7(ctx):
     b6 = (ctx.get('B6') or {}).get('values') or d_B6(ctx)['values']
     Mx = b6['M_s_GeV']; aX = 1 / float(np.mean(b6['inv_alpha_at_Ms'])); mp_ = 0.938272
     tau = Mx ** 4 / (aX ** 2 * mp_ ** 5) * 6.582e-25 / 3.156e7
-    ok = tau > 2.4e34
-    return dict(status='PASS' if ok else 'FAIL', values=dict(M_X_GeV=Mx, alpha_X=aX, tau_p_yr=tau, limit_yr=2.4e34),
-                note=f'dimension-6 at M_X = {Mx:.2g} GeV: tau_p ~ {tau:.1e} yr vs Super-K 2.4e34 yr; dimension-5 suppressed by m_soft ~ m_3/2 (reported, not scored). '
+    import proton_pd as _PP   # C430 RESCORE: U(1)_5 = 3B protection (U86) supersedes the generic dim-6 estimate
+    _d = _PP.proton(M_s=Mx, m_soft=8.9e12*67393.6**-0.75, g_s=0.1065); _w = _PP.proton(M_s=Mx, m_soft=8.9e12*67393.6**-0.75, g_s=0.1065, lifted=True, any_match=True)
+    td, tw = float(_d['tau_epi_yr']), float(_w['tau_epi_yr']); ok = td > 2.4e34
+    return dict(status=('PASS' if tw > 2.4e34 else 'EDGE') if ok else 'FAIL', values=dict(M_X_GeV=Mx, alpha_X=aX, tau_p_yr=min(td, 1e300), tau_worst_yr=min(tw, 1e300), tau_dim6_unprotected_yr=tau, limit_yr=2.4e34),
+                note=f'U(1)_5 = 3B protected: tau_p ~ {min(td,1e300):.1e} yr (worst case {min(tw,1e300):.1e}) vs Super-K 2.4e34 yr; unprotected dimension-6 at M_X = {Mx:.2g} GeV would be {tau:.1e} yr; dimension-5 suppressed by m_soft ~ m_3/2 (reported, not scored). '
                      'Caveat (not scored): the SM-like quiver has no X bosons and U(1)_B is a perturbative (Stueckelberg-massive) symmetry, so this generic M_s^-2 estimate is an upper bound on the rate')
 
 # ---------------------------------------------------------------- C4: dark radiation from the volume modulus
-def d_C4(ctx, nH=3, z=1.0):
+def d_C4(ctx, nH=1, z=1.0):   # C430 RESCORE: at most 1 true Higgs pair (NHIGGS)
     r = 1 / (2 * nH * z ** 2); dN = 43 / 7 * r * (10.75 / 106.75) ** (1 / 3)
     z_need = math.sqrt(43 / 7 * (10.75 / 106.75) ** (1 / 3) / (0.3 * 2 * nH))
     st = 'PASS' if dN < 0.3 else ('EDGE' if dN < 0.6 else 'FAIL')
