@@ -1,0 +1,1028 @@
+{
+ "base_OUT": [
+  "U22:hidden_EFT",
+  "U36:asymmetry_tuning",
+  "U36:matter_asymmetry",
+  "U39:lvs_barrier",
+  "U40:nu_osc_scale",
+  "U42:PMNS",
+  "U42:down_masses",
+  "U42:lepton_masses",
+  "U42:nu_split",
+  "U42:up_masses",
+  "U44:BBN_elements_Li7H",
+  "U48:extra_radiation",
+  "U48:lensing_S8_DES",
+  "U53:hypercharge_D7",
+  "U53:sin2w",
+  "U56:alpha_MZ",
+  "U57:plasma",
+  "U58:drift",
+  "U59:coupled",
+  "U60:moduli_axionDR",
+  "U60:moduli_split",
+  "U61:IGMF",
+  "U62:desi_dark_energy",
+  "U63:scalar_axion",
+  "U63:scalar_dark_energy",
+  "U65:blowup_cobe"
+ ],
+ "single": [
+  {
+   "cls": "RAIL",
+   "key": "winding_running",
+   "val": 0.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "fermion_model",
+   "val": 1.0,
+   "fixed": [],
+   "new": [
+    "U42:CKM"
+   ],
+   "net": -1
+  },
+  {
+   "cls": "RAIL",
+   "key": "fermion_model",
+   "val": 2.0,
+   "fixed": [
+    "U42:nu_split"
+   ],
+   "new": [
+    "U42:CKM"
+   ],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "fermion_model",
+   "val": 3.0,
+   "fixed": [],
+   "new": [
+    "U42:CKM"
+   ],
+   "net": -1
+  },
+  {
+   "cls": "RAIL",
+   "key": "fermion_model",
+   "val": 4.0,
+   "fixed": [
+    "U42:nu_split"
+   ],
+   "new": [
+    "U42:CKM"
+   ],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "lepton_circulant",
+   "val": 1.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "ckm12_gst",
+   "val": 1.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "flavour_vev",
+   "val": 1.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "dark_photon_plasma",
+   "val": 1.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "hid_balance",
+   "val": 1.0,
+   "fixed": [
+    "U22:hidden_EFT"
+   ],
+   "new": [
+    "U22:hidden_cosmo"
+   ],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "mu_tau_mirror",
+   "val": 1.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "nH_quiver",
+   "val": 1.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "sfermion_channel",
+   "val": 1.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "loop_selfconsistent",
+   "val": 1.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "AD_flat_n",
+   "val": 4.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "AD_flat_n",
+   "val": 5.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "AD_flat_n",
+   "val": 7.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "AD_flat_n",
+   "val": 8.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "dark_seed_3vol",
+   "val": 1.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "inflation",
+   "val": "blowup",
+   "fixed": [
+    "U39:lvs_barrier"
+   ],
+   "new": [
+    "U4:cobe",
+    "U4:n_s"
+   ],
+   "net": -1
+  },
+  {
+   "cls": "RAIL",
+   "key": "inflation",
+   "val": "loopblowup",
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "inflation",
+   "val": "fibre",
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "RAIL",
+   "key": "mu_sign",
+   "val": 1.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "p",
+   "val": 0.5,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "p",
+   "val": 0.6,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "p",
+   "val": 0.7,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "p",
+   "val": 0.8,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "p",
+   "val": 0.9,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "p",
+   "val": 1.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "mu_ratio",
+   "val": 0.010898000000000001,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "mu_ratio",
+   "val": 0.10898000000000002,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "mu_ratio",
+   "val": 0.34462501940515,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "mu_ratio",
+   "val": 3.4462501940515002,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "mu_ratio",
+   "val": 10.898000000000001,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "mu_ratio",
+   "val": 108.98,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "eps_D",
+   "val": 1e-14,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "eps_D",
+   "val": 1e-13,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "eps_D",
+   "val": 3.162277660168379e-13,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "eps_D",
+   "val": 3.1622776601683794e-12,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "eps_D",
+   "val": 1e-11,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "eps_D",
+   "val": 1e-10,
+   "fixed": [],
+   "new": [
+    "U68:direct_detection"
+   ],
+   "net": -1
+  },
+  {
+   "cls": "DIAL",
+   "key": "lamHD",
+   "val": 1e-08,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "lamHD",
+   "val": 1e-07,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "lamHD",
+   "val": 3.162277660168379e-07,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "lamHD",
+   "val": 3.162277660168379e-06,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "lamHD",
+   "val": 9.999999999999999e-06,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "lamHD",
+   "val": 9.999999999999999e-05,
+   "fixed": [],
+   "new": [
+    "U64:portal_higgs"
+   ],
+   "net": -1
+  },
+  {
+   "cls": "DIAL",
+   "key": "theta2_D",
+   "val": 9.999999999999999e-23,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "theta2_D",
+   "val": 1e-21,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "theta2_D",
+   "val": 3.1622776601683792e-21,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "theta2_D",
+   "val": 3.162277660168379e-20,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "theta2_D",
+   "val": 1e-19,
+   "fixed": [],
+   "new": [
+    "U48:lace_neutrino"
+   ],
+   "net": -1
+  },
+  {
+   "cls": "DIAL",
+   "key": "theta2_D",
+   "val": 9.999999999999999e-19,
+   "fixed": [],
+   "new": [
+    "U48:lace_neutrino"
+   ],
+   "net": -1
+  },
+  {
+   "cls": "DIAL",
+   "key": "dD_nu",
+   "val": 0.01,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "dD_nu",
+   "val": 0.1,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "dD_nu",
+   "val": 0.31622776601683794,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "dD_nu",
+   "val": 3.1622776601683795,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "dD_nu",
+   "val": 10.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "dD_nu",
+   "val": 100.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "thread_amp",
+   "val": 1.0000000000000002e-06,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "thread_amp",
+   "val": 1e-05,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "thread_amp",
+   "val": 3.1622776601683795e-05,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "thread_amp",
+   "val": 0.000316227766016838,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "thread_amp",
+   "val": 0.001,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "thread_amp",
+   "val": 0.01,
+   "fixed": [
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy"
+   ],
+   "new": [],
+   "net": 2
+  },
+  {
+   "cls": "DIAL",
+   "key": "kappa_decay",
+   "val": 0.01,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "kappa_decay",
+   "val": 0.1,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "kappa_decay",
+   "val": 0.31622776601683794,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "kappa_decay",
+   "val": 3.1622776601683795,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "kappa_decay",
+   "val": 10.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "kappa_decay",
+   "val": 100.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "nu1_cubic_Ms",
+   "val": 0.01,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "nu1_cubic_Ms",
+   "val": 0.1,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "nu1_cubic_Ms",
+   "val": 0.31622776601683794,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "nu1_cubic_Ms",
+   "val": 3.1622776601683795,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "nu1_cubic_Ms",
+   "val": 10.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "nu1_cubic_Ms",
+   "val": 100.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "eps_centre",
+   "val": -0.5,
+   "fixed": [],
+   "new": [
+    "U6:centring"
+   ],
+   "net": -1
+  },
+  {
+   "cls": "DIAL",
+   "key": "eps_centre",
+   "val": -0.2,
+   "fixed": [],
+   "new": [
+    "U6:centring"
+   ],
+   "net": -1
+  },
+  {
+   "cls": "DIAL",
+   "key": "eps_centre",
+   "val": 0.2,
+   "fixed": [],
+   "new": [
+    "U6:centring"
+   ],
+   "net": -1
+  },
+  {
+   "cls": "DIAL",
+   "key": "eps_centre",
+   "val": 0.5,
+   "fixed": [],
+   "new": [
+    "U6:centring"
+   ],
+   "net": -1
+  },
+  {
+   "cls": "DIAL",
+   "key": "beta_dtheta",
+   "val": -0.3,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "beta_dtheta",
+   "val": -0.1,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "beta_dtheta",
+   "val": 0.1,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "beta_dtheta",
+   "val": 0.3,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "loop_lambda",
+   "val": 0.1,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "loop_lambda",
+   "val": 0.3,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "loop_lambda",
+   "val": 1.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "loop_lambda",
+   "val": 3.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "loop_a",
+   "val": 0.1,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "loop_a",
+   "val": 0.3,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "loop_a",
+   "val": 1.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  },
+  {
+   "cls": "DIAL",
+   "key": "loop_a",
+   "val": 3.0,
+   "fixed": [],
+   "new": [],
+   "net": 0
+  }
+ ],
+ "rail_moves": {},
+ "rail_OUT": [
+  "U22:hidden_EFT",
+  "U36:asymmetry_tuning",
+  "U36:matter_asymmetry",
+  "U39:lvs_barrier",
+  "U40:nu_osc_scale",
+  "U42:PMNS",
+  "U42:down_masses",
+  "U42:lepton_masses",
+  "U42:nu_split",
+  "U42:up_masses",
+  "U44:BBN_elements_Li7H",
+  "U48:extra_radiation",
+  "U48:lensing_S8_DES",
+  "U53:hypercharge_D7",
+  "U53:sin2w",
+  "U56:alpha_MZ",
+  "U57:plasma",
+  "U58:drift",
+  "U59:coupled",
+  "U60:moduli_axionDR",
+  "U60:moduli_split",
+  "U61:IGMF",
+  "U62:desi_dark_energy",
+  "U63:scalar_axion",
+  "U63:scalar_dark_energy",
+  "U65:blowup_cobe"
+ ],
+ "all_moves": {
+  "thread_amp": 0.01
+ },
+ "all_OUT": [
+  "U22:hidden_EFT",
+  "U36:asymmetry_tuning",
+  "U36:matter_asymmetry",
+  "U39:lvs_barrier",
+  "U40:nu_osc_scale",
+  "U42:PMNS",
+  "U42:down_masses",
+  "U42:lepton_masses",
+  "U42:nu_split",
+  "U42:up_masses",
+  "U44:BBN_elements_Li7H",
+  "U48:extra_radiation",
+  "U48:lensing_S8_DES",
+  "U53:hypercharge_D7",
+  "U53:sin2w",
+  "U56:alpha_MZ",
+  "U57:plasma",
+  "U58:drift",
+  "U59:coupled",
+  "U60:moduli_axionDR",
+  "U60:moduli_split",
+  "U61:IGMF",
+  "U62:desi_dark_energy",
+  "U65:blowup_cobe"
+ ],
+ "pairs": [
+  [
+   24,
+   "thread_amp=0.01 + fermion_model=2.0",
+   [
+    "U42:nu_split",
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy"
+   ],
+   [
+    "U42:CKM"
+   ]
+  ],
+  [
+   24,
+   "thread_amp=0.01 + fermion_model=4.0",
+   [
+    "U42:nu_split",
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy"
+   ],
+   [
+    "U42:CKM"
+   ]
+  ],
+  [
+   24,
+   "thread_amp=0.01 + hid_balance=1.0",
+   [
+    "U22:hidden_EFT",
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy"
+   ],
+   [
+    "U22:hidden_cosmo"
+   ]
+  ],
+  [
+   25,
+   "thread_amp=0.01 + inflation=blowup",
+   [
+    "U39:lvs_barrier",
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy"
+   ],
+   [
+    "U4:cobe",
+    "U4:n_s"
+   ]
+  ],
+  [
+   26,
+   "fermion_model=2.0 + hid_balance=1.0",
+   [
+    "U22:hidden_EFT",
+    "U42:nu_split"
+   ],
+   [
+    "U22:hidden_cosmo",
+    "U42:CKM"
+   ]
+  ],
+  [
+   26,
+   "fermion_model=4.0 + hid_balance=1.0",
+   [
+    "U22:hidden_EFT",
+    "U42:nu_split"
+   ],
+   [
+    "U22:hidden_cosmo",
+    "U42:CKM"
+   ]
+  ],
+  [
+   26,
+   "hid_balance=1.0 + inflation=blowup",
+   [
+    "U22:hidden_EFT",
+    "U39:lvs_barrier"
+   ],
+   [
+    "U4:cobe",
+    "U4:n_s"
+   ]
+  ],
+  [
+   27,
+   "fermion_model=2.0 + inflation=blowup",
+   [
+    "U39:lvs_barrier",
+    "U42:nu_split"
+   ],
+   [
+    "U42:CKM",
+    "U4:cobe",
+    "U4:n_s"
+   ]
+  ],
+  [
+   27,
+   "fermion_model=4.0 + inflation=blowup",
+   [
+    "U39:lvs_barrier",
+    "U42:nu_split"
+   ],
+   [
+    "U42:CKM",
+    "U4:cobe",
+    "U4:n_s"
+   ]
+  ]
+ ],
+ "knob_needs": {
+  "U22:hidden_EFT": [
+   "knob_hid",
+   0.1
+  ],
+  "U44:BBN_elements_Li7H": [
+   "knob_Li7",
+   5.0
+  ],
+  "U48:extra_radiation": [
+   "knob_zGM",
+   5.0
+  ],
+  "U60:moduli_axionDR": [
+   "knob_zGM",
+   5.0
+  ],
+  "U60:moduli_split": [
+   "knob_zD",
+   -0.1
+  ],
+  "U57:plasma": [
+   "knob_mgD",
+   0.1
+  ]
+ },
+ "log": [
+  "base: 26 OUT; by cause {'baryogenesis': ['U36:asymmetry_tuning', 'U36:matter_asymmetry'], 'dark energy': ['U58:drift', 'U59:coupled', 'U62:desi_dark_energy', 'U63:scalar_axion', 'U63:scalar_dark_energy'], 'flavour': ['U40:nu_osc_scale', 'U42:PMNS', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U42:up_masses'], 'hypercharge': ['U53:hypercharge_D7', 'U53:sin2w', 'U56:alpha_MZ'], 'moduli radiation': ['U48:extra_radiation', 'U60:moduli_axionDR', 'U60:moduli_split'], 'single': ['U22:hidden_EFT', 'U39:lvs_barrier', 'U44:BBN_elements_Li7H', 'U48:lensing_S8_DES', 'U57:plasma', 'U61:IGMF', 'U65:blowup_cobe']}",
+  "single moves: 93 spun; moves that turn a target IN:",
+  "  DIAL thread_amp=0.01: fixes ['U63:scalar_axion', 'U63:scalar_dark_energy'] | new OUT []",
+  "  RAIL fermion_model=2.0: fixes ['U42:nu_split'] | new OUT ['U42:CKM']",
+  "  RAIL fermion_model=4.0: fixes ['U42:nu_split'] | new OUT ['U42:CKM']",
+  "  RAIL hid_balance=1.0: fixes ['U22:hidden_EFT'] | new OUT ['U22:hidden_cosmo']",
+  "  RAIL inflation=blowup: fixes ['U39:lvs_barrier'] | new OUT ['U4:cobe', 'U4:n_s']",
+  "after RAIL moves only: 26 OUT with {}",
+  "  ascent RAIL+DIAL: DIAL thread_amp=0.01 -> 24 OUT (cleared ['U63:scalar_axion', 'U63:scalar_dark_energy'])",
+  "after RAIL + DIAL moves: 24 OUT with {'thread_amp': 0.01}",
+  "best pairs: [(24, 'thread_amp=0.01 + fermion_model=2.0'), (24, 'thread_amp=0.01 + fermion_model=4.0'), (24, 'thread_amp=0.01 + hid_balance=1.0'), (25, 'thread_amp=0.01 + inflation=blowup'), (26, 'fermion_model=2.0 + hid_balance=1.0')]",
+  "still OUT after rails + dials, by cause: {'baryogenesis': ['U36:asymmetry_tuning', 'U36:matter_asymmetry'], 'dark energy': ['U58:drift', 'U59:coupled', 'U62:desi_dark_energy'], 'flavour': ['U40:nu_osc_scale', 'U42:PMNS', 'U42:down_masses', 'U42:lepton_masses', 'U42:nu_split', 'U42:up_masses'], 'hypercharge': ['U53:hypercharge_D7', 'U53:sin2w', 'U56:alpha_MZ'], 'moduli radiation': ['U48:extra_radiation', 'U60:moduli_axionDR', 'U60:moduli_split'], 'single': ['U22:hidden_EFT', 'U39:lvs_barrier', 'U44:BBN_elements_Li7H', 'U48:lensing_S8_DES', 'U57:plasma', 'U61:IGMF', 'U65:blowup_cobe']}",
+  "knob values that would clear them (KNOB = not derived): {'U22:hidden_EFT': ('knob_hid', 0.1), 'U44:BBN_elements_Li7H': ('knob_Li7', 5.0), 'U48:extra_radiation': ('knob_zGM', 5.0), 'U60:moduli_axionDR': ('knob_zGM', 5.0), 'U60:moduli_split': ('knob_zD', -0.1), 'U57:plasma': ('knob_mgD', 0.1)}"
+ ]
+}

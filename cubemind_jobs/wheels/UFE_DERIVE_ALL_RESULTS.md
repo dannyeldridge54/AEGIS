@@ -130,3 +130,8 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
 - **CURVE** (PREREG_C429_CURVE + D1-D2; fixed board PREREG_C429_U4WALL): 51 vacua in g_s 0.100-0.150 with N <= 112 (6 new; steered seeds aimed at g_s 0.100-0.115,
   N <= 112 before solving, volume aim). 2 601 spins. EDGE: all 8 pressed pass 4/4 hard checks (n_s, chi^2, uplift, eta_B) at 26 board OUT (the floor), chi^2 30.6-31.5/29.
   Top: N 105, W0 3.89, g_s 0.1081 + dark SU(3) n_f 4, r 300 (m_pD/m_p 2.5e3, xi_D 0.076 from the reheating split). No cliff on the fixed board (no vacuum >= 30 vacuum-side OUT).
+- **TARGET** (PREREG_C429_TARGET): all 26 OUT steered at once from the STEER best point; 93 single rail/dial moves + ascent + pairs + knob needs.
+  Rails alone: 26 (every rail that clears a light breaks another: fermion_model 2/4 fixes nu_split but breaks CKM; hid_balance fixes hidden_EFT, breaks hidden_cosmo;
+  blow-up inflation fixes the LVS barrier, breaks n_s and COBE). Rails + dials: 24 (DIAL thread_amp 1e-4 -> 1e-2 clears both U63 scalar dark-energy lights; an assumption).
+  Knob needs (not derived): z_GM 5 clears extra radiation + moduli axion DR (matches the derived need z >= 4.1), zD -0.1 the moduli split, knob_hid, knob_mgD, knob_Li7.
+  No move in the engine touches the other 18: flavour 6, hypercharge 3, DESI-type dark energy 3, baryogenesis 2, LVS barrier, S8 (DES), IGMF, COBE (blow-up lens) - these need new derivations.
