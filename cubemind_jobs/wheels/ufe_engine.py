@@ -350,6 +350,10 @@ def teeth():
     res['T10_batched_matches_scalar'] = len(sc - bk) <= max(1, len(sc) // 10) and not (bk - sc)      # same vacua (multi-root fluxes may pick another branch: <= 10%)
     S_ = EV.series(); P_ = S_.P; tt = np.array([[0.1 + 0.05j, -0.08j, 0.12, 0.03 - 0.1j]]); zb, dzb = S_.zb(tt, 36); z1, d1 = P_.z(tt[0], d=True)
     res['T11_series_slices_exact'] = bool(np.abs(zb[0] - z1).max() < 1e-12 and np.abs(dzb[0] - d1).max() < 1e-12)
+    # T12 (C415) the period engine is immune to other modules lowering mpmath's global precision (the live board sets mp.dps = 25)
+    import mpmath as _mpm; _old = _mpm.mp.dps; _mpm.mp.dps = 25
+    try: res['T12_E1_precision_guard'] = st_E1({})['status'] == 'PASS'
+    finally: _mpm.mp.dps = _old
     res['ALL_PASS'] = all(v is True for v in res.values())
     try: json.dump(dict(t=time.strftime('%Y-%m-%d %H:%M:%S'), teeth=res), open(TEETH_FN, 'w'), default=str, indent=1)
     except Exception: pass

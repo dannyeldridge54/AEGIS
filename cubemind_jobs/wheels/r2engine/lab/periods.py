@@ -107,3 +107,17 @@ def ibp_teeth(exps, n=10):
             chk([a * x for x in V((A + a - 1, B + 1))], [A * x for x in V((A - 1, B))])
             chk([x + b * y for x, y in zip(V((A + a, B)), V((A, B + b - 1)))], [B * x for x in V((A, B - 1))])
     return float(worst)
+
+# ---- C415: precision guard. Other modules (the live board sets mp.dps = 25) change mpmath's global precision; the regulator EPS = 1e-45 needs
+# 90 digits, so every entry point runs inside workdps(90) regardless of what ran before.
+import functools as _ft
+def _hold90(fn):
+    @_ft.wraps(fn)
+    def w(*a, **k):
+        with mp.workdps(90): return fn(*a, **k)
+    return w
+for _n in ('lam', 'f', 'I', 'P', 'vec', 'res'):
+    _orig = getattr(PBlock, _n)
+    if _n == 'res' and hasattr(_orig, '__wrapped__'): continue
+    setattr(PBlock, _n, _hold90(_orig))
+bilinear_teeth = _hold90(bilinear_teeth); ibp_teeth = _hold90(ibp_teeth)
