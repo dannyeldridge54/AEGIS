@@ -684,6 +684,9 @@ def plan_next(items, A, hist):
         st = x.get('status')
         if st in ('OUT', 'OPEN', 'EDGE', 'ESTIMATE', 'FAIL') and k not in ('0.2', '0.2b'):
             path.append(f"{k} [{st}] {x.get('title', '')}: {x.get('note', '')[:160]}")
+    cm = (items.get('CM') or {}).get('values') or {}                      # C427: hand-offs between the engine and CubeMind
+    for iid in cm.get('approved', []): path.insert(0, f'WIRE: CubeMind proposal {iid} is APPROVED - Claude locks it and turns it into an engine stage')
+    if cm.get('waiting'): path.append(f"CubeMind researching: {', '.join(cm['waiting'])} (UFE_DEEP_RESEARCH_TASK.md; proposals land in node1_data/workbench)")
     return acts, path
 
 def auto(max_iter=25):

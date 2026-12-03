@@ -546,6 +546,29 @@ def d_C1s(ctx):
                 note=f'SERAPIS at Vol {v["Vol"]:.3g}: n_s {ns["value"]:.4f} ({ns["pull"]:+.1f} sigma), r {r["value"]:.2e}, running {run["value"]:+.4f} ({run["pull"]:+.1f} sigma); '
                      + (f'n_s within 2 sigma for Vol {min(win):.2g}-{max(win):.2g}' if win else 'no Vol window'))
 
+# ---------------------------------------------------------------- CM: CubeMind research inbox (Danny 3 Dec: "give it to cubemind to research ... wire it in")
+CM_ITEMS = ['D2', 'B3', 'A2', 'A5b', 'B8', 'H1', 'B2']                  # UFE_DEEP_RESEARCH_TASK.md, in order
+def cm_home():
+    return os.environ.get('CUBEMIND_HOME') or os.path.join(os.path.expanduser('~'), 'CubeMind_janus')
+def d_CM(ctx):
+    """reads CubeMind's research proposals (node1_data/workbench/ufe_<id>.md). A proposal is only read and listed here: it becomes an
+    engine stage after Danny marks it APPROVED (a line 'APPROVED' in the file) and Claude locks and wires it - nothing runs automatically."""
+    import glob, re
+    wb = os.path.join(cm_home(), 'node1', 'node1_data', 'workbench'); props = {}
+    for fn in sorted(glob.glob(os.path.join(wb, 'ufe_*.md'))):
+        iid = os.path.basename(fn)[4:-3]
+        try: txt = open(fn, encoding='utf-8', errors='replace').read()
+        except OSError: continue
+        props[iid] = dict(file=fn, approved=bool(re.search(r'^\s*APPROVED\b', txt, re.M)), sources=len(re.findall(r'\b\d{4}\.\d{4,5}\b', txt)),
+                          bytes=len(txt), title=(txt.strip().splitlines() or [''])[0][:120])
+    have = [i for i in CM_ITEMS if any(k.lower().startswith(i.lower()) for k in props)]
+    task = os.path.exists(os.path.join(cm_home(), 'UFE_DEEP_RESEARCH_TASK.md'))
+    st = 'OPEN' if len(have) < len(CM_ITEMS) else 'PASS'
+    return dict(status=st, values=dict(cubemind_home=cm_home(), task_filed=task, proposals=props, covered=have, waiting=[i for i in CM_ITEMS if i not in have],
+                                       approved=[k for k, p in props.items() if p['approved']]),
+                note=(f'CubeMind research: {len(props)} proposal(s) in the workbench, items covered {have or "none"}, waiting {[i for i in CM_ITEMS if i not in have]}; '
+                      f'approved for wiring: {[k for k, p in props.items() if p["approved"]] or "none"}' if task else 'CubeMind task file not found (UFE_DEEP_RESEARCH_TASK.md)'))
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'reference model: blow-up inflation (not the lead inflaton)', d_C1), ('C1s', 'inflaton: SERAPIS at the solved volume', d_C1s), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('E1', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -561,4 +584,5 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('D1', 'dark wall r = v_D/v', d_D1), ('D2', 'S8 (lensing)', d_D2), ('D3', 'small scales (dark atoms)', d_D3), ('D4', 'hidden condensate scale', d_D4), ('D5', 'rolling-field lights vs w = -1', d_D5),
           ('A4', 'Lambda (vacuum count)', d_A4), ('A5b', 'O3-plane candidates', d_A5b),
           ('H1', 'pulls and chi^2 of the Gaussian lights', d_H1),
-          ('V1', 'volume tension probe (g_s 0.07-0.11)', d_V1)]
+          ('V1', 'volume tension probe (g_s 0.07-0.11)', d_V1),
+          ('CM', 'CubeMind research inbox', d_CM)]
