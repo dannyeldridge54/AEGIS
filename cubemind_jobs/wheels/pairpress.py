@@ -10,11 +10,11 @@ ES = [e for e in np.arange(-3, 3 + 1e-9, 0.5)]
 
 def g13(v):
     if float(v).is_integer() and v in (0, 1, 2, 3): return [0.0, 1.0, 2.0, 3.0]
-    if v == 0: return [0.0] + [s*x for s in (1, -1) for x in (1e-3, 1e-2, 0.1, 1.0, 10.0)]
+    if abs(v) < 1e-6: return [0.0] + [s*x for s in (1, -1) for x in (1e-3, 1e-2, 0.03, 0.1, 0.3, 1.0, 3.0)]   # C444 ZEROGRID
     return [v*10**e for e in ES]
 
 def cost(v, v0):
-    if v0 == 0 or v == 0 or v/v0 <= 0: return abs(v - v0) + 3.0
+    if abs(v0) < 1e-6 or v == 0 or v/v0 <= 0: return abs(v - v0) + 3.0
     return abs(math.log(v/v0))
 
 NAME = {0.0: 'IN', 1.0: 'EDGE', 2.0: 'OUT'}
