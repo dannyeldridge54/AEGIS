@@ -16,3 +16,7 @@ statistically identifiable against a simple-number library. The lens cannot be e
 D4a the lens becomes a proposer only: the top 5 candidates (complexity, then centre distance) all go on to FIT / PERTURB / BOARD; p_LE is carried on every result.
 D4b status: CANDIDATE-FIX if fit >= 0.9, robust, board net <= 0; it is labelled 'lens weak (p_LE = x)' whenever p_LE >= 0.05. Evidence only ever comes from a later referee/derivation.
 D4c T1 gate becomes: the synthetic +-2% window returns 2/1*pi^1 as its TOP candidate (identification as a proposal). T1_5pct and T1b reported.
+# D5 (written ~21:45Z after the first full run; stricter, applied to all lights)
+Observed: (a) U48 dN_axion x0.0078 passes node-local but the full-board spin does not fix U48 (other channels feed it); (b) g_s x0.025 on gs_m fixes U86+U87 and breaks U45 LVS_closure + U82 vac_budget (net 0).
+D5a CANDIDATE-FIX also requires the light itself to be in the board's 'fixed' list; otherwise BOARD-UNCONFIRMED (fold back: next candidate / upstream).
+D5b net == 0 with any broken light is a TRADE, not a fix: recorded with both lists and handled as CONFLICT (joint constraint).
