@@ -1,0 +1,10010 @@
+{
+ "lead_bad": 34,
+ "teeth": {
+  "T1": true,
+  "T2": true,
+  "T3": true
+ },
+ "n_dials": 185,
+ "skipped": [],
+ "n_evals": 898,
+ "lights": {
+  "U36:O3_poles": {
+   "lead": "EDGE",
+   "lead_margin": 1.0,
+   "movers": [
+    {
+     "dial": "knob_NO3",
+     "tier": "KNOB",
+     "v0": 0.0,
+     "swing": 2.0,
+     "law": {
+      "deg": 1,
+      "coef": [
+       0.40000000000000013,
+       -0.6
+      ],
+      "bic": -2.0433024950639633,
+      "rms": 0.5477225575051661
+     },
+     "var": "v",
+     "turns_IN_at": 1.0,
+     "board_net": -1,
+     "scan": [
+      [
+       1.0,
+       -1.0,
+       "IN"
+      ],
+      [
+       2.0,
+       -1.0,
+       "IN"
+      ],
+      [
+       3.0,
+       -1.0,
+       "IN"
+      ]
+     ]
+    }
+   ],
+   "class": "FIX-KNOB",
+   "fixers": [
+    {
+     "dial": "knob_NO3",
+     "tier": "KNOB",
+     "v0": 0.0,
+     "at": 1.0,
+     "board_net": -1
+    }
+   ]
+  },
+  "U36:birefringence": {
+   "lead": "EDGE",
+   "lead_margin": null,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U39:lvs_barrier": {
+   "lead": "OUT",
+   "lead_margin": 5.8275525712914265,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U41:leptogenesis": {
+   "lead": "EDGE",
+   "lead_margin": 14.673074269007092,
+   "movers": [
+    {
+     "dial": "knob_M1",
+     "tier": "KNOB",
+     "v0": 0.0,
+     "swing": 6.050191567939319,
+     "law": {
+      "deg": 1,
+      "coef": [
+       16.638539479066516,
+       1.4161590657253686
+      ],
+      "bic": 7.453416669123838,
+      "rms": 1.7951767649023782
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       20.72326583694641,
+       null
+      ],
+      [
+       2.0,
+       20.030118656386467,
+       null
+      ],
+      [
+       3.0,
+       19.624653548278303,
+       null
+      ]
+     ]
+    },
+    {
+     "dial": "T_rh",
+     "tier": "internal",
+     "v0": 641176294.3907572,
+     "swing": 0.3324013258159386,
+     "law": {
+      "deg": 0,
+      "coef": [
+       14.377606423837367
+      ],
+      "bic": -38.46326403266864,
+      "rms": 0.1044636584710441
+     },
+     "var": "ln(v/v0)",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       6411762.943907572,
+       14.340672943191153,
+       "EDGE"
+      ],
+      [
+       20275774.719814356,
+       14.340672943191153,
+       "EDGE"
+      ],
+      [
+       64117629.43907572,
+       14.340672943191153,
+       "EDGE"
+      ],
+      [
+       202757747.19814357,
+       14.340672943191153,
+       "EDGE"
+      ],
+      [
+       2027577471.9814358,
+       14.340672943191153,
+       "EDGE"
+      ],
+      [
+       6411762943.907572,
+       14.340672943191153,
+       "EDGE"
+      ],
+      [
+       20275774719.814358,
+       14.340672943191153,
+       "EDGE"
+      ],
+      [
+       64117629439.07572,
+       14.340672943191153,
+       "EDGE"
+      ]
+     ]
+    }
+   ],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U42:CKM": {
+   "lead": "EDGE",
+   "lead_margin": 0.19329264018805323,
+   "movers": [
+    {
+     "dial": "fermion_model",
+     "tier": "KNOBS",
+     "v0": 5.0,
+     "swing": 3.578517281190115,
+     "law": {
+      "deg": 1,
+      "coef": [
+       3.356414877801075,
+       -0.6084497719232321
+      ],
+      "bic": 2.2785812449123157,
+      "rms": 0.9102559475301283
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       0.0,
+       null,
+       "EDGE"
+      ],
+      [
+       1.0,
+       3.771809921378168,
+       "OUT"
+      ],
+      [
+       2.0,
+       0.5170697666134365,
+       "OUT"
+      ],
+      [
+       3.0,
+       1.583548872215898,
+       "OUT"
+      ],
+      [
+       4.0,
+       1.5896066097613415,
+       "OUT"
+      ],
+      [
+       6.0,
+       null,
+       "EDGE"
+      ],
+      [
+       7.0,
+       null,
+       "EDGE"
+      ]
+     ]
+    },
+    {
+     "dial": "knob_eps_up",
+     "tier": "KNOB",
+     "v0": 0.0,
+     "swing": 1.310784756588221,
+     "law": {
+      "deg": 1,
+      "coef": [
+       0.5865280671645192,
+       0.3932354269764664
+      ],
+      "bic": -5.423471870067997,
+      "rms": 0.3589731896086435
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       1.5040773967762742,
+       "OUT"
+      ],
+      [
+       2.0,
+       1.5040773967762742,
+       "OUT"
+      ],
+      [
+       3.0,
+       1.5040773967762742,
+       "OUT"
+      ]
+     ]
+    }
+   ],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U42:PMNS": {
+   "lead": "OUT",
+   "lead_margin": 1.405251496582717,
+   "movers": [
+    {
+     "dial": "fermion_model",
+     "tier": "KNOBS",
+     "v0": 5.0,
+     "swing": 2.757796889947624,
+     "law": {
+      "deg": 2,
+      "coef": [
+       6.045551052480296,
+       -2.527609296181482,
+       0.32850337872886287
+      ],
+      "bic": -3.8166923503341437,
+      "rms": 0.4212618745948598
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       0.0,
+       null,
+       "EDGE"
+      ],
+      [
+       1.0,
+       4.163048386530341,
+       "OUT"
+      ],
+      [
+       2.0,
+       1.569373763736536,
+       "OUT"
+      ],
+      [
+       3.0,
+       1.7245506973683702,
+       "OUT"
+      ],
+      [
+       4.0,
+       1.5190773055487525,
+       "OUT"
+      ],
+      [
+       6.0,
+       null,
+       "EDGE"
+      ],
+      [
+       7.0,
+       null,
+       "OUT"
+      ]
+     ]
+    },
+    {
+     "dial": "knob_eps_up",
+     "tier": "KNOB",
+     "v0": 0.0,
+     "swing": 0.09882590019355719,
+     "law": {
+      "deg": 1,
+      "coef": [
+       1.4348992666407843,
+       0.02964777005806717
+      ],
+      "bic": -26.10364442654314,
+      "rms": 0.027064587400882738
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       1.5040773967762742,
+       "OUT"
+      ],
+      [
+       2.0,
+       1.5040773967762742,
+       "OUT"
+      ],
+      [
+       3.0,
+       1.5040773967762742,
+       "OUT"
+      ]
+     ]
+    }
+   ],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U42:down_masses": {
+   "lead": "OUT",
+   "lead_margin": 0.4085525614922902,
+   "movers": [
+    {
+     "dial": "fermion_model",
+     "tier": "KNOBS",
+     "v0": 5.0,
+     "swing": 2.9899002925562534,
+     "law": {
+      "deg": 0,
+      "coef": [
+       2.029622443812078
+      ],
+      "bic": 3.327165901307641,
+      "rms": 1.1874080221405834
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       0.0,
+       null,
+       "EDGE"
+      ],
+      [
+       1.0,
+       3.3984528540485437,
+       "OUT"
+      ],
+      [
+       2.0,
+       1.6310774775448103,
+       "OUT"
+      ],
+      [
+       3.0,
+       1.3115764719262026,
+       "OUT"
+      ],
+      [
+       4.0,
+       3.3984528540485437,
+       "OUT"
+      ],
+      [
+       6.0,
+       null,
+       "EDGE"
+      ],
+      [
+       7.0,
+       null,
+       "EDGE"
+      ]
+     ]
+    },
+    {
+     "dial": "knob_eps_up",
+     "tier": "KNOB",
+     "v0": 0.0,
+     "swing": 1.095524835283984,
+     "law": {
+      "deg": 1,
+      "coef": [
+       0.7372100120774856,
+       0.32865745058519524
+      ],
+      "bic": -6.858611538988827,
+      "rms": 0.3000218322960847
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       1.5040773967762742,
+       "OUT"
+      ],
+      [
+       2.0,
+       1.5040773967762742,
+       "OUT"
+      ],
+      [
+       3.0,
+       1.5040773967762742,
+       "OUT"
+      ]
+     ]
+    }
+   ],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U42:lepton_masses": {
+   "lead": "OUT",
+   "lead_margin": 0.8809461214010361,
+   "movers": [
+    {
+     "dial": "fermion_model",
+     "tier": "KNOBS",
+     "v0": 5.0,
+     "swing": 2.616221139612657,
+     "law": {
+      "deg": 0,
+      "coef": [
+       1.903521055437051
+      ],
+      "bic": 3.289790217449065,
+      "rms": 1.1829782868319747
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       0.0,
+       null,
+       "EDGE"
+      ],
+      [
+       1.0,
+       3.337701985342039,
+       "OUT"
+      ],
+      [
+       2.0,
+       1.2397743393707592,
+       "OUT"
+      ],
+      [
+       3.0,
+       0.7214808457293824,
+       "OUT"
+      ],
+      [
+       4.0,
+       3.337701985342039,
+       "OUT"
+      ],
+      [
+       6.0,
+       null,
+       "EDGE"
+      ],
+      [
+       7.0,
+       null,
+       "OUT"
+      ]
+     ]
+    },
+    {
+     "dial": "knob_eps_up",
+     "tier": "KNOB",
+     "v0": 0.0,
+     "swing": 0.623131275375238,
+     "law": {
+      "deg": 1,
+      "coef": [
+       1.0678855040136073,
+       0.18693938261257154
+      ],
+      "bic": -11.37246447957493,
+      "rms": 0.1706515279049906
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       1.5040773967762742,
+       "OUT"
+      ],
+      [
+       2.0,
+       1.5040773967762742,
+       "OUT"
+      ],
+      [
+       3.0,
+       1.5040773967762742,
+       "OUT"
+      ]
+     ]
+    }
+   ],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U42:nu_split": {
+   "lead": "OUT",
+   "lead_margin": 0.5566378531591363,
+   "movers": [
+    {
+     "dial": "fermion_model",
+     "tier": "KNOBS",
+     "v0": 5.0,
+     "swing": 5.610998110210612,
+     "law": {
+      "deg": 0,
+      "coef": [
+       -0.18501338824579955
+      ],
+      "bic": 8.650427251575035,
+      "rms": 2.0220238866656657
+     },
+     "var": "v",
+     "turns_IN_at": 4.0,
+     "board_net": -1,
+     "scan": [
+      [
+       0.0,
+       null,
+       "EDGE"
+      ],
+      [
+       1.0,
+       1.4937042570127839,
+       "OUT"
+      ],
+      [
+       2.0,
+       0.08669270831835262,
+       "EDGE"
+      ],
+      [
+       3.0,
+       1.0551920934785575,
+       "OUT"
+      ],
+      [
+       4.0,
+       -4.117293853197828,
+       "IN"
+      ],
+      [
+       6.0,
+       null,
+       "EDGE"
+      ],
+      [
+       7.0,
+       null,
+       "OUT"
+      ]
+     ]
+    },
+    {
+     "dial": "knob_eps_up",
+     "tier": "KNOB",
+     "v0": 0.0,
+     "swing": 0.9474395436171379,
+     "law": {
+      "deg": 1,
+      "coef": [
+       0.8408697162442779,
+       0.2842318630851414
+      ],
+      "bic": -8.020417141704195,
+      "rms": 0.2594670049557531
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       1.5040773967762742,
+       "OUT"
+      ],
+      [
+       2.0,
+       1.5040773967762742,
+       "OUT"
+      ],
+      [
+       3.0,
+       1.5040773967762742,
+       "OUT"
+      ]
+     ]
+    }
+   ],
+   "class": "FIX-KNOB",
+   "fixers": [
+    {
+     "dial": "fermion_model",
+     "tier": "KNOBS",
+     "v0": 5.0,
+     "at": 4.0,
+     "board_net": -1
+    }
+   ]
+  },
+  "U42:up_masses": {
+   "lead": "OUT",
+   "lead_margin": 0.8292279757189285,
+   "movers": [
+    {
+     "dial": "fermion_model",
+     "tier": "KNOBS",
+     "v0": 5.0,
+     "swing": 2.3007650763807765,
+     "law": {
+      "deg": 1,
+      "coef": [
+       3.234991131548348,
+       -0.34982672642899615
+      ],
+      "bic": -0.11886857884270752,
+      "rms": 0.7162153132693628
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       0.0,
+       null,
+       "EDGE"
+      ],
+      [
+       1.0,
+       3.1299930520997052,
+       "OUT"
+      ],
+      [
+       2.0,
+       2.026730163628117,
+       "OUT"
+      ],
+      [
+       3.0,
+       1.811610517760349,
+       "OUT"
+      ],
+      [
+       4.0,
+       3.1299930520997052,
+       "OUT"
+      ],
+      [
+       6.0,
+       null,
+       "EDGE"
+      ],
+      [
+       7.0,
+       null,
+       "OUT"
+      ]
+     ]
+    },
+    {
+     "dial": "knob_eps_up",
+     "tier": "KNOB",
+     "v0": 0.0,
+     "swing": 2.2773075109953886,
+     "law": {
+      "deg": 1,
+      "coef": [
+       1.4345790225881832,
+       0.69485300053222
+      ],
+      "bic": -1.9706678481399442,
+      "rms": 0.5527181558550803
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       2.9275315793883854,
+       "OUT"
+      ],
+      [
+       2.0,
+       3.044139051724418,
+       "OUT"
+      ],
+      [
+       3.0,
+       3.1065354867143173,
+       "OUT"
+      ]
+     ]
+    }
+   ],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U43:neutron_lifetime_beam": {
+   "lead": "EDGE",
+   "lead_margin": -2.6237838498455774,
+   "movers": [
+    {
+     "dial": "knob_n_dark",
+     "tier": "KNOB",
+     "v0": 0.0,
+     "swing": 647.6435543523826,
+     "law": {
+      "deg": 0,
+      "coef": [
+       -380.41585722206884
+      ],
+      "bic": 34.80350485138958,
+      "rms": 275.19559345794903
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       null,
+       null
+      ],
+      [
+       2.0,
+       -650.2673382022282,
+       "OUT"
+      ],
+      [
+       3.0,
+       -488.3564496141326,
+       "OUT"
+      ]
+     ]
+    }
+   ],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U44:BBN_elements_Li7H": {
+   "lead": "OUT",
+   "lead_margin": 7.800000000000001,
+   "movers": [
+    {
+     "dial": "knob_Li7",
+     "tier": "KNOBS",
+     "v0": 0.0,
+     "swing": 7.089257684406467,
+     "law": {
+      "deg": 1,
+      "coef": [
+       8.756804149710804,
+       -2.5878246924924344
+      ],
+      "bic": 2.576805589132714,
+      "rms": 0.9758241415535653
+     },
+     "var": "v",
+     "turns_IN_at": 3.0,
+     "board_net": -1,
+     "scan": [
+      [
+       1.0,
+       7.800000000000001,
+       "OUT"
+      ],
+      [
+       2.0,
+       3.189526128295067,
+       "OUT"
+      ],
+      [
+       3.0,
+       0.7107423155935333,
+       "IN"
+      ]
+     ]
+    }
+   ],
+   "class": "FIX-KNOB",
+   "fixers": [
+    {
+     "dial": "knob_Li7",
+     "tier": "KNOBS",
+     "v0": 0.0,
+     "at": 3.0,
+     "board_net": -1
+    }
+   ]
+  },
+  "U44:dark_energy_Omega_Lambda": {
+   "lead": "EDGE",
+   "lead_margin": null,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U48:extra_radiation": {
+   "lead": "OUT",
+   "lead_margin": 21.325511162306803,
+   "movers": [
+    {
+     "dial": "xi_D",
+     "tier": "DARK",
+     "v0": 0.2,
+     "swing": 14034285.71428571,
+     "law": {
+      "deg": 3,
+      "coef": [
+       -1267077.0835664424,
+       -867673.038103759,
+       321644.9412598611,
+       107826.89465260334
+      ],
+      "bic": 267.27286481551994,
+      "rms": 1724107.9796536472
+     },
+     "var": "ln(v/v0)",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       0.002,
+       21.185168306567384,
+       "OUT"
+      ],
+      [
+       0.006324555320336759,
+       21.185168445506807,
+       "OUT"
+      ],
+      [
+       0.020000000000000004,
+       21.185182339449668,
+       "OUT"
+      ],
+      [
+       0.0632455532033676,
+       21.186571733735374,
+       "OUT"
+      ],
+      [
+       0.632455532033676,
+       35.21945401944967,
+       "OUT"
+      ],
+      [
+       2.0,
+       1424.6137397337352,
+       "OUT"
+      ],
+      [
+       6.324555320336759,
+       140364.0423111623,
+       "OUT"
+      ],
+      [
+       20.0,
+       14034306.899454018,
+       "OUT"
+      ]
+     ]
+    },
+    {
+     "dial": "T_rh",
+     "tier": "internal",
+     "v0": 641176294.3907572,
+     "swing": 20.413739733735376,
+     "law": {
+      "deg": 0,
+      "coef": [
+       3.179964732319802
+      ],
+      "bic": 35.653903489391894,
+      "rms": 6.4154194644895775
+     },
+     "var": "ln(v/v0)",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       6411762.943907572,
+       0.9117714285714268,
+       null
+      ],
+      [
+       20275774.719814356,
+       0.9117714285714268,
+       null
+      ],
+      [
+       64117629.43907572,
+       0.9117714285714268,
+       null
+      ],
+      [
+       202757747.19814357,
+       0.9117714285714268,
+       null
+      ],
+      [
+       2027577471.9814358,
+       0.9117714285714268,
+       null
+      ],
+      [
+       6411762943.907572,
+       0.9117714285714268,
+       null
+      ],
+      [
+       20275774719.814358,
+       0.9117714285714268,
+       null
+      ],
+      [
+       64117629439.07572,
+       0.9117714285714268,
+       null
+      ]
+     ]
+    },
+    {
+     "dial": "knob_zGM",
+     "tier": "KNOB",
+     "v0": 0.0,
+     "swing": 18.145546429987004,
+     "law": {
+      "deg": 1,
+      "coef": [
+       23.423589968274058,
+       -6.974694409026254
+      ],
+      "bic": 12.043565411532278,
+      "rms": 3.1863373345677037
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       21.325511162306803,
+       "OUT"
+      ],
+      [
+       2.0,
+       6.015206362005269,
+       "OUT"
+      ],
+      [
+       3.0,
+       3.1799647323198,
+       "OUT"
+      ]
+     ]
+    }
+   ],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U48:lensing_S8_DES": {
+   "lead": "OUT",
+   "lead_margin": 3.58333289223961,
+   "movers": [
+    {
+     "dial": "knob_S8",
+     "tier": "KNOBS",
+     "v0": 0.0,
+     "swing": 207.99999867671883,
+     "law": {
+      "deg": 1,
+      "coef": [
+       3.583332892239641,
+       -69.33333289223962
+      ],
+      "bic": -250.92454383218634,
+      "rms": 1.6888532234743552e-14
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       -65.75,
+       "OUT"
+      ],
+      [
+       2.0,
+       -135.0833328922396,
+       "OUT"
+      ],
+      [
+       3.0,
+       -204.41666578447922,
+       "OUT"
+      ]
+     ]
+    }
+   ],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U50:sound": {
+   "lead": "EDGE",
+   "lead_margin": 0.20932978771154886,
+   "movers": [
+    {
+     "dial": "coupled_de",
+     "tier": "RAILS",
+     "v0": 0.0,
+     "swing": 0.031723190869840906,
+     "law": {
+      "deg": 1,
+      "coef": [
+       0.19981283045059664,
+       -0.009516957260952273
+      ],
+      "bic": -35.194138278639684,
+      "rms": 0.008687753617726895
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       0.17760659684170796,
+       "EDGE"
+      ],
+      [
+       2.0,
+       0.17760659684170796,
+       "EDGE"
+      ],
+      [
+       3.0,
+       0.17760659684170796,
+       "EDGE"
+      ]
+     ]
+    }
+   ],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U53:hypercharge_D7": {
+   "lead": "EDGE",
+   "lead_margin": 0.6602503880035565,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U53:sin2w": {
+   "lead": "OUT",
+   "lead_margin": 1.3740322271731729,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U55:knob_down": {
+   "lead": "EDGE",
+   "lead_margin": null,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U55:knob_lepton": {
+   "lead": "EDGE",
+   "lead_margin": null,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U55:knob_up": {
+   "lead": "EDGE",
+   "lead_margin": null,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U58:drift": {
+   "lead": "OUT",
+   "lead_margin": 0.6003790181756672,
+   "movers": [
+    {
+     "dial": "coupled_de",
+     "tier": "RAILS",
+     "v0": 0.0,
+     "swing": 0.03050595099001141,
+     "law": {
+      "deg": 1,
+      "coef": [
+       0.6095308034726707,
+       0.009151785297003464
+      ],
+      "bic": -35.507147939339596,
+      "rms": 0.008354398747688173
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       0.6308849691656786,
+       "OUT"
+      ],
+      [
+       2.0,
+       0.6308849691656786,
+       "OUT"
+      ],
+      [
+       3.0,
+       0.6308849691656786,
+       "OUT"
+      ]
+     ]
+    }
+   ],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U59:coupled": {
+   "lead": "OUT",
+   "lead_margin": 0.5847675249297074,
+   "movers": [
+    {
+     "dial": "coupled_de",
+     "tier": "RAILS",
+     "v0": 0.0,
+     "swing": 0.06301338398276946,
+     "law": {
+      "deg": 1,
+      "coef": [
+       0.6036715401245383,
+       0.018904015194830873
+      ],
+      "bic": -29.70374498740535,
+      "rms": 0.017256925916048778
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       0.6477809089124769,
+       "OUT"
+      ],
+      [
+       2.0,
+       0.6477809089124769,
+       "OUT"
+      ],
+      [
+       3.0,
+       0.6477809089124769,
+       "OUT"
+      ]
+     ]
+    }
+   ],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U60:moduli_axionDR": {
+   "lead": "OUT",
+   "lead_margin": 21.185168305163945,
+   "movers": [
+    {
+     "dial": "knob_zGM",
+     "tier": "KNOB",
+     "v0": 0.0,
+     "swing": 18.145546429987004,
+     "law": {
+      "deg": 1,
+      "coef": [
+       23.283247111131203,
+       -6.974694409026254
+      ],
+      "bic": 12.043565411532278,
+      "rms": 3.186337334567703
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       21.185168305163945,
+       "OUT"
+      ],
+      [
+       2.0,
+       5.874863504862412,
+       "OUT"
+      ],
+      [
+       3.0,
+       3.039621875176942,
+       "OUT"
+      ]
+     ]
+    }
+   ],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U61:IGMF": {
+   "lead": "OUT",
+   "lead_margin": 1.0,
+   "movers": [
+    {
+     "dial": "knob_B",
+     "tier": "KNOBS",
+     "v0": 0.0,
+     "swing": 20.82187812561452,
+     "law": {
+      "deg": 1,
+      "coef": [
+       6.766572011406298,
+       6.315878155740351
+      ],
+      "bic": 16.06042261223031,
+      "rms": 5.264463474678985
+     },
+     "var": "v",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       1.0,
+       20.72326583694641,
+       "OUT"
+      ],
+      [
+       2.0,
+       21.416413017506358,
+       "OUT"
+      ],
+      [
+       3.0,
+       21.82187812561452,
+       "OUT"
+      ]
+     ]
+    }
+   ],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U62:desi_dark_energy": {
+   "lead": "OUT",
+   "lead_margin": 0.6670211027859827,
+   "movers": [
+    {
+     "dial": "coupled_de",
+     "tier": "RAILS",
+     "v0": 0.0,
+     "swing": 0.877857535575939,
+     "law": {
+      "deg": 1,
+      "coef": [
+       0.4036638421132011,
+       -0.26335726067278176
+      ],
+      "bic": -8.630647608957153,
+      "rms": 0.24041118725541782
+     },
+     "var": "v",
+     "turns_IN_at": 1.0,
+     "board_net": -1,
+     "scan": [
+      [
+       1.0,
+       -0.21083643278995634,
+       "IN"
+      ],
+      [
+       2.0,
+       -0.21083643278995634,
+       "IN"
+      ],
+      [
+       3.0,
+       -0.21083643278995634,
+       "IN"
+      ]
+     ]
+    }
+   ],
+   "class": "FIX-DERIVED",
+   "fixers": [
+    {
+     "dial": "coupled_de",
+     "tier": "RAILS",
+     "v0": 0.0,
+     "at": 1.0,
+     "board_net": -1
+    }
+   ]
+  },
+  "U63:scalar_axion": {
+   "lead": "OUT",
+   "lead_margin": null,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U76:cmb_spectra": {
+   "lead": "EDGE",
+   "lead_margin": null,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U83:pi0_BBN": {
+   "lead": "OUT",
+   "lead_margin": null,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U83:relic": {
+   "lead": "EDGE",
+   "lead_margin": null,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U83:relic_pion": {
+   "lead": "OUT",
+   "lead_margin": 23.781695015465598,
+   "movers": [
+    {
+     "dial": "dark_U1_massless",
+     "tier": "TUNED",
+     "v0": 0.0,
+     "swing": 40.71688553536018,
+     "law": {
+      "deg": 1,
+      "coef": [
+       11.566629354857547,
+       -12.215065660608055
+      ],
+      "bic": 22.064663135889578,
+      "rms": 11.150778339536291
+     },
+     "var": "v",
+     "turns_IN_at": 1.0,
+     "board_net": -1,
+     "scan": [
+      [
+       1.0,
+       -16.935190519894583,
+       "IN"
+      ],
+      [
+       2.0,
+       -16.935190519894583,
+       "IN"
+      ],
+      [
+       3.0,
+       -16.935190519894583,
+       "IN"
+      ]
+     ]
+    },
+    {
+     "dial": "xi_D",
+     "tier": "DARK",
+     "v0": 0.2,
+     "swing": 27.363229040530292,
+     "law": {
+      "deg": 3,
+      "coef": [
+       23.782192326885006,
+       2.9713337700515736,
+       0.0004584960451570197,
+       -1.9217509869651605e-05
+      ],
+      "bic": -128.18397610501592,
+      "rms": 0.000495668037702921
+     },
+     "var": "ln(v/v0)",
+     "turns_IN_at": null,
+     "board_net": null,
+     "scan": [
+      [
+       0.002,
+       10.110010498400223,
+       "OUT"
+      ],
+      [
+       0.006324555320336759,
+       13.52616376057838,
+       "OUT"
+      ],
+      [
+       0.020000000000000004,
+       16.943447173004664,
+       "OUT"
+      ],
+      [
+       0.0632455532033676,
+       20.36198295060376,
+       "OUT"
+      ],
+      [
+       0.632455532033676,
+       27.202860587438053,
+       "OUT"
+      ],
+      [
+       2.0,
+       30.627090409220813,
+       "OUT"
+      ],
+      [
+       6.324555320336759,
+       34.04970449805529,
+       "OUT"
+      ],
+      [
+       20.0,
+       37.473239538930514,
+       "OUT"
+      ]
+     ]
+    }
+   ],
+   "class": "FIX-TUNED",
+   "fixers": [
+    {
+     "dial": "dark_U1_massless",
+     "tier": "TUNED",
+     "v0": 0.0,
+     "at": 1.0,
+     "board_net": -1
+    }
+   ]
+  },
+  "U84:nu_osc_scale": {
+   "lead": "OUT",
+   "lead_margin": null,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U86:proton": {
+   "lead": "EDGE",
+   "lead_margin": null,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  },
+  "U87:gauge_abs": {
+   "lead": "OUT",
+   "lead_margin": 1.423864142668861,
+   "movers": [],
+   "class": "NO-SINGLE-DIAL",
+   "fixers": []
+  }
+ },
+ "n_pair_evals": 241,
+ "seconds": 6.4,
+ "node_local": {
+  "U36:O3_poles": {
+   "lead": "EDGE",
+   "unit_reproduces": "EDGE",
+   "inputs": [
+    {
+     "input": "gs_m",
+     "role": "string",
+     "v0": 0.1065,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "M_PS",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "beta_c_gamma",
+     "role": "inert",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "beta_dtheta",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "beta_calibrated",
+     "role": "assumption",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "strings_scale",
+     "role": "inherited",
+     "v0": 2.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "room_left",
+     "role": "string",
+     "v0": 112.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "bulk_min",
+     "role": "geometry",
+     "v0": 0.39,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "W0_explicit",
+     "role": "string",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "N_O3",
+     "role": "geometry",
+     "v0": -1.0,
+     "needed": 1.0,
+     "factor": -1.0,
+     "n_flips": 1,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "IN"
+     ]
+    },
+    {
+     "input": "rotation_mechanism",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_beta",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_W0flux",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_NO3",
+     "role": "string",
+     "v0": 0.0,
+     "needed": 1.0,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "IN",
+      "IN",
+      "IN"
+     ]
+    },
+    {
+     "input": "AD_tuning_P",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    }
+   ],
+   "class": "NODE-FIXABLE-DIAL"
+  },
+  "U36:asymmetry_tuning": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "gs_m",
+     "role": "string",
+     "v0": 0.1065,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "M_PS",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "beta_c_gamma",
+     "role": "inert",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "beta_dtheta",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "beta_calibrated",
+     "role": "assumption",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "strings_scale",
+     "role": "inherited",
+     "v0": 2.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "room_left",
+     "role": "string",
+     "v0": 112.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "bulk_min",
+     "role": "geometry",
+     "v0": 0.39,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "W0_explicit",
+     "role": "string",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "N_O3",
+     "role": "geometry",
+     "v0": -1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "rotation_mechanism",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_beta",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_W0flux",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_NO3",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "AD_tuning_P",
+     "role": "string",
+     "v0": 0.0,
+     "needed": 1.0,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "IN",
+      "IN",
+      "IN"
+     ]
+    }
+   ],
+   "class": "NODE-FIXABLE-DIAL"
+  },
+  "U36:birefringence": {
+   "lead": "EDGE",
+   "unit_reproduces": "EDGE",
+   "inputs": [
+    {
+     "input": "gs_m",
+     "role": "string",
+     "v0": 0.1065,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "M_PS",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "beta_c_gamma",
+     "role": "inert",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "beta_dtheta",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "beta_calibrated",
+     "role": "assumption",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "strings_scale",
+     "role": "inherited",
+     "v0": 2.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "room_left",
+     "role": "string",
+     "v0": 112.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "bulk_min",
+     "role": "geometry",
+     "v0": 0.39,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "W0_explicit",
+     "role": "string",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "N_O3",
+     "role": "geometry",
+     "v0": -1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "rotation_mechanism",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_beta",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_W0flux",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_NO3",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "AD_tuning_P",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "beta_calibrated",
+     "knob_beta"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U36:matter_asymmetry": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "gs_m",
+     "role": "string",
+     "v0": 0.1065,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "M_PS",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "beta_c_gamma",
+     "role": "inert",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "beta_dtheta",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "beta_calibrated",
+     "role": "assumption",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "strings_scale",
+     "role": "inherited",
+     "v0": 2.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "room_left",
+     "role": "string",
+     "v0": 112.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "bulk_min",
+     "role": "geometry",
+     "v0": 0.39,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "W0_explicit",
+     "role": "string",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "N_O3",
+     "role": "geometry",
+     "v0": -1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "rotation_mechanism",
+     "role": "string",
+     "v0": 0.0,
+     "needed": 1.0,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "IN",
+      "IN",
+      "IN"
+     ]
+    },
+    {
+     "input": "knob_beta",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_W0flux",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_NO3",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "AD_tuning_P",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    }
+   ],
+   "class": "NODE-FIXABLE-DIAL"
+  },
+  "U39:lvs_barrier": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "visible_p",
+     "role": "string",
+     "v0": 0.75,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "r_infl",
+     "role": "string",
+     "v0": 0.000537,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "KL_bound",
+     "role": "target",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "H_INF",
+     "role": "string",
+     "v0": 5789171440966.378,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "m32",
+     "role": "string",
+     "v0": 8922201595918.586,
+     "needed": 501732266906430.5,
+     "factor": 56.23413251903491,
+     "n_flips": 8,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "EDGE",
+      "EDGE",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN"
+     ]
+    },
+    {
+     "input": "vol_stab_inf",
+     "role": "string",
+     "v0": 0.0,
+     "needed": 1.0,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "IN",
+      "IN",
+      "IN"
+     ]
+    }
+   ],
+   "class": "NODE-FIXABLE-DIAL"
+  },
+  "U41:leptogenesis": {
+   "lead": "EDGE",
+   "unit_reproduces": "EDGE",
+   "inputs": [
+    {
+     "input": "M_s_in",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "H_INF",
+     "role": "string",
+     "v0": 5789171440966.378,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "theta_a",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "T_rh",
+     "role": "string",
+     "v0": 641176294.3907572,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "M_PS",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "quiver_flavour_corr",
+     "role": "inert",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_M1",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "knob_M1",
+     "M_s_in"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U42:CKM": {
+   "lead": "EDGE",
+   "unit_reproduces": "EDGE",
+   "inputs": [
+    {
+     "input": "fermion_model",
+     "role": "master",
+     "v0": 5.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "OUT",
+      "OUT",
+      "OUT",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_eps_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_eps_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_q_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_eps_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_q_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_btau",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_ckm12",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_ckm23",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_ckm13",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_ckmd",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_pmns12",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_pmns13",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_pmns23",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "nu_m2_knob",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "nu_m3_knob",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_nuCP",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "lepton_circulant",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "ckm12_gst",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "fermion_model",
+     "knob_eps_up"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U42:PMNS": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "fermion_model",
+     "role": "master",
+     "v0": 5.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 21,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "OUT",
+      "OUT",
+      "OUT",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_btau",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm12",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm23",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm13",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckmd",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns12",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns13",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns23",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "nu_m2_knob",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "nu_m3_knob",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_nuCP",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "lepton_circulant",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "ckm12_gst",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "fermion_model",
+     "Vol"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U42:down_masses": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "fermion_model",
+     "role": "master",
+     "v0": 5.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 21,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "OUT",
+      "OUT",
+      "OUT",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_btau",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm12",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm23",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm13",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckmd",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns12",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns13",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns23",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "nu_m2_knob",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "nu_m3_knob",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_nuCP",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "lepton_circulant",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "ckm12_gst",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "fermion_model",
+     "Vol"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U42:lepton_masses": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "fermion_model",
+     "role": "master",
+     "v0": 5.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 21,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "OUT",
+      "OUT",
+      "OUT",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_btau",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm12",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm23",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm13",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckmd",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns12",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns13",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns23",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "nu_m2_knob",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "nu_m3_knob",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_nuCP",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "lepton_circulant",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "ckm12_gst",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "fermion_model",
+     "Vol"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U42:nu_split": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "fermion_model",
+     "role": "master",
+     "v0": 5.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 22,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "OUT",
+      "EDGE",
+      "OUT",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_btau",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm12",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm23",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm13",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckmd",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns12",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns13",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns23",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "nu_m2_knob",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "nu_m3_knob",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_nuCP",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "lepton_circulant",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "ckm12_gst",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "fermion_model",
+     "Vol"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U42:up_masses": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "fermion_model",
+     "role": "master",
+     "v0": 5.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 21,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "OUT",
+      "OUT",
+      "OUT",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_eps_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_btau",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm12",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm23",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckm13",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_ckmd",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns12",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns13",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_pmns23",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "nu_m2_knob",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "nu_m3_knob",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_nuCP",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "lepton_circulant",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "ckm12_gst",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "fermion_model",
+     "Vol"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U43:neutron_lifetime_beam": {
+   "lead": "EDGE",
+   "unit_reproduces": "EDGE",
+   "inputs": [
+    {
+     "input": "m32",
+     "role": "string",
+     "v0": 8922201595918.586,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "seq_power",
+     "role": "string",
+     "v0": 0.75,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "tanb_in",
+     "role": "master",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "M_PS",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "M_s_in",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_n_dark",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "ERR",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "knob_n_dark",
+     "m32"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U44:BBN_elements_Li7H": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "M_s_in",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "H_INF",
+     "role": "string",
+     "v0": 5789171440966.378,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "M_PS",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "T_rh",
+     "role": "string",
+     "v0": 641176294.3907572,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "m32",
+     "role": "string",
+     "v0": 8922201595918.586,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "theta_a",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_Li7",
+     "role": "string",
+     "v0": 0.0,
+     "needed": 3.0,
+     "factor": null,
+     "n_flips": 1,
+     "lights": [
+      "OUT",
+      "OUT",
+      "IN"
+     ]
+    },
+    {
+     "input": "knob_OmegaL",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "class": "NODE-FIXABLE-KNOB"
+  },
+  "U44:dark_energy_Omega_Lambda": {
+   "lead": "EDGE",
+   "unit_reproduces": "EDGE",
+   "inputs": [
+    {
+     "input": "M_s_in",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "H_INF",
+     "role": "string",
+     "v0": 5789171440966.378,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "M_PS",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "T_rh",
+     "role": "string",
+     "v0": 641176294.3907572,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "m32",
+     "role": "string",
+     "v0": 8922201595918.586,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "theta_a",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_Li7",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_OmegaL",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "knob_OmegaL",
+     "M_s_in"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U48:extra_radiation": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "xi_D",
+     "role": "master",
+     "v0": 0.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_p",
+     "role": "string",
+     "v0": 84196.81608631944,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_e",
+     "role": "string",
+     "v0": 8678748.735051388,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_a",
+     "role": "string",
+     "v0": 1.0826033661744552,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "kappa_D",
+     "role": "string",
+     "v0": 6.360757810681326e-05,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "eps_D",
+     "role": "master",
+     "v0": 1e-12,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "lamHD",
+     "role": "master",
+     "v0": 1e-06,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "theta2_D",
+     "role": "master",
+     "v0": 1e-20,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_nu",
+     "role": "master",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_h",
+     "role": "string",
+     "v0": 8678748.735051388,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "mp_scale",
+     "role": "constant",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 1,
+     "lights": [
+      "ERR",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_S8",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dN_axion",
+     "role": "upstream:U60",
+     "v0": 1.4289617813614768,
+     "needed": 0.0451877391843381,
+     "factor": 0.03162277660168379,
+     "n_flips": 9,
+     "lights": [
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "EDGE",
+      "EDGE",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "class": "NODE-FIXABLE-UPSTREAM"
+  },
+  "U48:lensing_S8_DES": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "xi_D",
+     "role": "master",
+     "v0": 0.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_p",
+     "role": "string",
+     "v0": 84196.81608631944,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_e",
+     "role": "string",
+     "v0": 8678748.735051388,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_a",
+     "role": "string",
+     "v0": 1.0826033661744552,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "kappa_D",
+     "role": "string",
+     "v0": 6.360757810681326e-05,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "eps_D",
+     "role": "master",
+     "v0": 1e-12,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "lamHD",
+     "role": "master",
+     "v0": 1e-06,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "theta2_D",
+     "role": "master",
+     "v0": 1e-20,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_nu",
+     "role": "master",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_h",
+     "role": "string",
+     "v0": 8678748.735051388,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "mp_scale",
+     "role": "constant",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 1,
+     "lights": [
+      "ERR",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_S8",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dN_axion",
+     "role": "upstream:U60",
+     "v0": 1.4289617813614768,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "mp_scale",
+     "xi_D"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U50:sound": {
+   "lead": "EDGE",
+   "unit_reproduces": "EDGE",
+   "inputs": [
+    {
+     "input": "w0_thread",
+     "role": "string",
+     "v0": -0.9999999876810697,
+     "needed": null,
+     "factor": null,
+     "n_flips": 25,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "wa_thread",
+     "role": "string",
+     "v0": -1.8635462062377428e-08,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "w0_thread",
+     "wa_thread"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U53:hypercharge_D7": {
+   "lead": "EDGE",
+   "unit_reproduces": "EDGE",
+   "inputs": [
+    {
+     "input": "sin2w_pred",
+     "role": "string",
+     "v0": 0.2586261382432435,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "a23_split",
+     "role": "string",
+     "v0": 0.028483901974961538,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "hyperD7_dev",
+     "role": "string",
+     "v0": 0.38706665206240287,
+     "needed": 0.12240122268131036,
+     "factor": 0.31622776601683794,
+     "n_flips": 23,
+     "lights": [
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "EDGE",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "class": "NODE-FIXABLE-DIAL"
+  },
+  "U53:sin2w": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "sin2w_pred",
+     "role": "string",
+     "v0": 0.2586261382432435,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "a23_split",
+     "role": "string",
+     "v0": 0.028483901974961538,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "hyperD7_dev",
+     "role": "string",
+     "v0": 0.38706665206240287,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "sin2w_pred",
+     "a23_split"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U55:knob_down": {
+   "lead": "EDGE",
+   "unit_reproduces": "EDGE",
+   "inputs": [
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_eps_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_q_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_eps_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_q_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_eps_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_q_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "lepton_circulant",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "Vol",
+     "knob_eps_up"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U55:knob_lepton": {
+   "lead": "EDGE",
+   "unit_reproduces": "EDGE",
+   "inputs": [
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_eps_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_q_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_eps_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_q_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_eps_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_q_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "lepton_circulant",
+     "role": "master",
+     "v0": 0.0,
+     "needed": 1.0,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "IN",
+      "IN",
+      "IN"
+     ]
+    }
+   ],
+   "class": "NODE-FIXABLE-DIAL"
+  },
+  "U55:knob_up": {
+   "lead": "EDGE",
+   "unit_reproduces": "EDGE",
+   "inputs": [
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_eps_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_q_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_eps_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_q_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_eps_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_q_lepton",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "lepton_circulant",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "Vol",
+     "knob_eps_up"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U56:alpha_MZ": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "alphaEM_inv_MZ",
+     "role": "string",
+     "v0": 114.39292331765273,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_e",
+     "role": "string",
+     "v0": 8678748.735051388,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_a",
+     "role": "string",
+     "v0": 1.0826033661744552,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "LamD_ratio",
+     "role": "string",
+     "v0": 205.50290308915493,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_p",
+     "role": "string",
+     "v0": 84196.81608631944,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_up",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_q_down",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "Vol",
+     "alphaEM_inv_MZ"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U58:drift": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "w0_thread",
+     "role": "string",
+     "v0": -0.9999999876810697,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "wa_thread",
+     "role": "string",
+     "v0": -1.8635462062377428e-08,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "w0_thread",
+     "wa_thread"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U59:coupled": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "w0_thread",
+     "role": "string",
+     "v0": -0.9999999876810697,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "wa_thread",
+     "role": "string",
+     "v0": -1.8635462062377428e-08,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "w0_thread",
+     "wa_thread"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U60:moduli_axionDR": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "m32",
+     "role": "string",
+     "v0": 8922201595918.586,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "T_rh",
+     "role": "string",
+     "v0": 641176294.3907572,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_zGM",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_zD",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "seq_power",
+     "role": "string",
+     "v0": 0.75,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "quiver_higgs",
+     "role": "geometry",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "nH_quiver",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "sfermion_channel",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dark_higgs_pairs",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "m32",
+     "Vol"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U61:IGMF": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "m32",
+     "role": "string",
+     "v0": 8922201595918.586,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "T_rh",
+     "role": "string",
+     "v0": 641176294.3907572,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_zGM",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "knob_B",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "seq_power",
+     "role": "string",
+     "v0": 0.75,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "quiver_higgs",
+     "role": "geometry",
+     "v0": 1.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "nH_quiver",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "sfermion_channel",
+     "role": "master",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "m32",
+     "Vol"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U62:desi_dark_energy": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "w0_thread",
+     "role": "string",
+     "v0": -0.9999999876810697,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "wa_thread",
+     "role": "string",
+     "v0": -1.8635462062377428e-08,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "w0_thread",
+     "wa_thread"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U63:scalar_axion": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "w0_thread",
+     "role": "string",
+     "v0": -0.9999999876810697,
+     "needed": -0.5623413182629055,
+     "factor": 0.5623413251903491,
+     "n_flips": 19,
+     "lights": [
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "IN"
+     ]
+    },
+    {
+     "input": "wa_thread",
+     "role": "string",
+     "v0": -1.8635462062377428e-08,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "coupled_dphi",
+     "role": "string",
+     "v0": 0.0,
+     "needed": 1.0,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "IN",
+      "IN",
+      "IN"
+     ]
+    }
+   ],
+   "class": "NODE-FIXABLE-DIAL"
+  },
+  "U63:scalar_dark_energy": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "w0_thread",
+     "role": "string",
+     "v0": -0.9999999876810697,
+     "needed": -0.5623413182629055,
+     "factor": 0.5623413251903491,
+     "n_flips": 19,
+     "lights": [
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "IN"
+     ]
+    },
+    {
+     "input": "wa_thread",
+     "role": "string",
+     "v0": -1.8635462062377428e-08,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "coupled_dphi",
+     "role": "string",
+     "v0": 0.0,
+     "needed": 1.0,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "IN",
+      "IN",
+      "IN"
+     ]
+    }
+   ],
+   "class": "NODE-FIXABLE-DIAL"
+  },
+  "U76:cmb_spectra": {
+   "lead": "EDGE",
+   "unit_reproduces": "EDGE",
+   "inputs": [
+    {
+     "input": "infl_ns",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "r_infl",
+     "role": "string",
+     "v0": 0.000537,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "sum_mnu_eV",
+     "role": "upstream:U40",
+     "v0": 0.008595795440504409,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "dN_axion",
+     "role": "upstream:U60",
+     "v0": 1.4289617813614768,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "dNeff_coupled",
+     "role": "upstream:U59",
+     "v0": 0.15433334193974646,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "dN_mod_all",
+     "role": "upstream:U10",
+     "v0": 0.2507497022467011,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "w0_thread",
+     "role": "string",
+     "v0": -0.9999999876810697,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "wa_thread",
+     "role": "string",
+     "v0": -1.8635462062377428e-08,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "infl_ns",
+     "r_infl"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U83:pi0_BBN": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "dD_h",
+     "role": "string",
+     "v0": 8678748.735051388,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_p",
+     "role": "string",
+     "v0": 84196.81608631944,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "xi_D",
+     "role": "master",
+     "v0": 0.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "M_s_in",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dark_U1_massless",
+     "role": "string",
+     "v0": 0.0,
+     "needed": 1.0,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "IN",
+      "IN",
+      "IN"
+     ]
+    },
+    {
+     "input": "knob_etaD",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dark_qD_set",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 1,
+     "lights": [
+      "OUT",
+      "OUT",
+      "ERR"
+     ]
+    },
+    {
+     "input": "LamD_ratio",
+     "role": "string",
+     "v0": 205.50290308915493,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "class": "NODE-FIXABLE-DIAL"
+  },
+  "U83:relic": {
+   "lead": "EDGE",
+   "unit_reproduces": "EDGE",
+   "inputs": [
+    {
+     "input": "dD_h",
+     "role": "string",
+     "v0": 8678748.735051388,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "dD_p",
+     "role": "string",
+     "v0": 84196.81608631944,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "xi_D",
+     "role": "master",
+     "v0": 0.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "M_s_in",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "dark_U1_massless",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "knob_etaD",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dark_qD_set",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 1,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "ERR"
+     ]
+    },
+    {
+     "input": "LamD_ratio",
+     "role": "string",
+     "v0": 205.50290308915493,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "knob_etaD",
+     "dark_qD_set"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U83:relic_pion": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "dD_h",
+     "role": "string",
+     "v0": 8678748.735051388,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dD_p",
+     "role": "string",
+     "v0": 84196.81608631944,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "xi_D",
+     "role": "master",
+     "v0": 0.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "M_s_in",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dark_U1_massless",
+     "role": "string",
+     "v0": 0.0,
+     "needed": 1.0,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "IN",
+      "IN",
+      "IN"
+     ]
+    },
+    {
+     "input": "knob_etaD",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "dark_qD_set",
+     "role": "string",
+     "v0": 0.0,
+     "needed": null,
+     "factor": null,
+     "n_flips": 1,
+     "lights": [
+      "OUT",
+      "OUT",
+      "ERR"
+     ]
+    },
+    {
+     "input": "LamD_ratio",
+     "role": "string",
+     "v0": 205.50290308915493,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "class": "NODE-FIXABLE-DIAL"
+  },
+  "U84:nu_osc_scale": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "M_s_in",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "m32",
+     "role": "string",
+     "v0": 8922201595918.586,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "gs_m",
+     "role": "string",
+     "v0": 0.1065,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "pair": {
+    "inputs": [
+     "M_s_in",
+     "m32"
+    ],
+    "hits": [],
+    "n_hits": 0
+   },
+   "class": "NODE-STUCK"
+  },
+  "U86:proton": {
+   "lead": "EDGE",
+   "unit_reproduces": "EDGE",
+   "inputs": [
+    {
+     "input": "M_s_in",
+     "role": "string",
+     "v0": 1512440258391514.2,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "m32",
+     "role": "string",
+     "v0": 8922201595918.586,
+     "needed": 1586616739023843.8,
+     "factor": 177.82794100389228,
+     "n_flips": 4,
+     "lights": [
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "IN",
+      "IN",
+      "IN",
+      "IN"
+     ]
+    },
+    {
+     "input": "Vol",
+     "role": "string",
+     "v0": 67314.15726301749,
+     "needed": 67.31415726301749,
+     "factor": 0.001,
+     "n_flips": 1,
+     "lights": [
+      "IN",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "seq_power",
+     "role": "string",
+     "v0": 0.75,
+     "needed": 0.23717082451262844,
+     "factor": 0.31622776601683794,
+     "n_flips": 19,
+     "lights": [
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "OUT",
+      "ERR",
+      "ERR",
+      "ERR",
+      "ERR",
+      "ERR",
+      "ERR",
+      "ERR"
+     ]
+    },
+    {
+     "input": "gs_m",
+     "role": "string",
+     "v0": 0.1065,
+     "needed": 0.059889351132772176,
+     "factor": 0.5623413251903491,
+     "n_flips": 12,
+     "lights": [
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    },
+    {
+     "input": "alpha_G_inv",
+     "role": "string",
+     "v0": 35.196997327486905,
+     "needed": null,
+     "factor": null,
+     "n_flips": 3,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE",
+      "EDGE"
+     ]
+    }
+   ],
+   "class": "NODE-FIXABLE-DIAL"
+  },
+  "U87:gauge_abs": {
+   "lead": "OUT",
+   "unit_reproduces": "OUT",
+   "inputs": [
+    {
+     "input": "gs_m",
+     "role": "string",
+     "v0": 0.1065,
+     "needed": 0.01893867571691453,
+     "factor": 0.1778279410038923,
+     "n_flips": 11,
+     "lights": [
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "IN",
+      "EDGE",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    },
+    {
+     "input": "alpha_G_inv",
+     "role": "string",
+     "v0": 35.196997327486905,
+     "needed": null,
+     "factor": null,
+     "n_flips": 0,
+     "lights": [
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT",
+      "OUT"
+     ]
+    }
+   ],
+   "class": "NODE-FIXABLE-DIAL"
+  }
+ },
+ "node_local_seconds": 9.8
+}
