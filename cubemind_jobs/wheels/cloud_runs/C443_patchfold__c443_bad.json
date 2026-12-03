@@ -1,0 +1,9 @@
+{
+ "patch": "_c443_bad",
+ "path": "/tmp/_c443_bad.py",
+ "label": "X",
+ "source": "t",
+ "knobs": [],
+ "selfcheck": false,
+ "verdict": "REFUSED (selfcheck failed)"
+}
