@@ -217,3 +217,9 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   Diagnosis: the lights that stay OUT (c/t, mu/tau, Delta m^2 ratio, PMNS s^2 theta12, s^2 theta23) come from the texture's Pati-Salam relations, Y_e = Y_d and
   m_nu ~ Y_u Y_u^T (fermion.py "PS"). The lead is the SM at a dP3 point, not Pati-Salam - the flavour lights test a texture from the earlier PS branch.
   Next model-building step: an SM-at-dP3 texture (independent lepton couplings, G49; neutrinos from the inverse seesaw with the 77-sector singlets, G09) - then refit.
+- **CORRECTION (tier labels, 3 Dec):** the "derived record 14 OUT" above included assumption dials (p 0.57, dd_beta, dd_slope, thread_amp) and mechanism rails.
+  With one definition for every tier (ufe_tiers.py, WIRING_MAP_C429.md): **DERIVED 23** (derivations and board fixes only) | **RAILS 15** (+ leptogenesis,
+  coupled-field dark energy, hypercharge on the K3 fibre at R = 1) | **NATURAL 10** (+ inflaton-held volume, sfermion channel + p, dark-energy dials) |
+  **CONDITIONAL 5** (+ knobs and the fitted SM-at-dP3 texture M7). The TIERS stage now computes these every run.
+- **M7** (FITTED, PREREG_C429_M7_TIERS): SM-at-dP3 texture without the Pati-Salam relations (own lepton and neutrino vectors, 27 parameters): first Nelder-Mead fit
+  chi^2 178 (stuck - 27 dimensions); down masses move IN; a trust-region refit is running.

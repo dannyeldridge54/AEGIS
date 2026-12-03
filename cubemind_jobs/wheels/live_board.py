@@ -665,7 +665,7 @@ def u42(fermion_model, Vol=1.0, knob_eps_up=0.0, knob_q_up=0.0, knob_eps_down=0.
     cloud_runs/C114_fermion.json (fermion.py: control M0 must PASS). model 1 = quiver LO eps_ijk, 2 = + Leigh-Strassler cubic, 3 = + q-deformation."""
     import json as _j, os as _o
     p = _o.path.join(HERE, 'cloud_runs', 'C114_fermion.json'); R = _j.load(open(p)) if _o.path.exists(p) else {}
-    m = {1: 'M1', 2: 'M2', 3: 'M3', 4: 'M4', 5: 'M5'}.get(int(round(fermion_model))); f = R.get(m)
+    m = {1: 'M1', 2: 'M2', 3: 'M3', 4: 'M4', 5: 'M5', 7: 'M7'}.get(int(round(fermion_model))); f = R.get(m)   # C429: 7 = SM-at-dP3 fitted texture
     if not R.get('control', {}).get('PASS') or not f: return dict(chi2_f=-1.0, k_f=-1.0, delta_CP_nu=0.0, **{x: L['EDGE'] for x in ('light_nu_CP', 'light_fcontrol', 'light_up_masses', 'light_down_masses', 'light_lepton_masses', 'light_b_tau', 'light_CKM', 'light_nu_split', 'light_PMNS')})
     P = f['pulls']; worst = lambda ks: max(abs(P[k]) for k in ks)
     lt = lambda w: L['IN'] if w <= 2 else (L['EDGE'] if w <= 3 else L['OUT'])
