@@ -1,0 +1,30 @@
+{
+ "patch": "patch_flav",
+ "path": "patches/patch_flav.py",
+ "label": "CONDITIONAL",
+ "source": "arXiv:1002.1790 eqs.(10),(11),(17)-(21),(26)-(31); Sec.5.1.2 (dP>=2 tree-level CKM not realistic)",
+ "knobs": [
+  "r_u=<Phi>/Lambda (up)",
+  "r_d (down)",
+  "r_e (lepton)",
+  "vev ratios Lambda Y/(X Phi), Z/X (CKM)"
+ ],
+ "selfcheck": true,
+ "fixed": [],
+ "broke": [],
+ "net": 0,
+ "unit_lights": {
+  "U42:CKM": "OUT",
+  "U42:PMNS": "OUT",
+  "U42:b_tau": "IN",
+  "U42:down_masses": "OUT",
+  "U42:fcontrol": "IN",
+  "U42:lepton_masses": "OUT",
+  "U42:nu_CP": "IN",
+  "U42:nu_split": "OUT",
+  "U42:up_masses": "OUT"
+ },
+ "F3": null,
+ "F4": null,
+ "verdict": "REJECT"
+}
