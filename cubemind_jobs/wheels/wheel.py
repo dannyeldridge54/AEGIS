@@ -41,7 +41,7 @@ def _board():
     if not os.environ.get('LB_MEM_FIXED'): os.environ['LB_MEM'] = os.path.join(__import__('tempfile').gettempdir(), f'wheel_lb_{fp.hexdigest()[:16]}{os.environ.get("LB_TRACK", "")}_py{sys.version_info[0]}{sys.version_info[1]}.sqlite')   # C422: one cache per Python version   # C162: one cache per track (no lock fights)
     cwd = os.getcwd(); os.chdir(REPO)
     g = {'__file__': os.path.join(HERE, 'live_board.py'), '__name__': 'lb'}
-    with contextlib.redirect_stdout(io.StringIO()): exec(open(os.path.join(HERE, 'live_board.py')).read(), g)
+    with contextlib.redirect_stdout(io.StringIO()): exec(open(os.path.join(HERE, 'live_board.py'), encoding='utf-8').read(), g)   # C423: UTF-8 always (Python 3.12 on Windows reads cp1252 otherwise)
     os.chdir(cwd); _BOARD['g'] = g; return g
 
 def _lights(g, dials):
