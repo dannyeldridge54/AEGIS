@@ -73,3 +73,11 @@ Derive stages re-run on the v2 vacuum (cloud; A1, A3, L1 and V1 need the full v2
 
 Volume tension after v2: SERAPIS n_s, BBN, N_eff and hypercharge all sit at Vol 4.5e4-1.3e5. Only the reference blow-up inflaton and the hidden EFT want more.
 The main structural conflict is therefore gone. The hidden EFT (B8) remains.
+
+## Update 3 Dec 15:55Z: gaps batch (C428)
+- **A5c O3 planes: EDGE.** Resolving the Z12 point (C^3/Z12, weights 7, 2, 3) leaves 7 isolated fixed points: 7 O3-planes and a D3-charge shift of 1.75. The board's tadpole room assumes none.
+- **C3b leptogenesis: PASS by lock.** The SERAPIS inflaton (5.0e12 GeV) decays to right-handed neutrinos (M1 2.1e10). Thermal leptogenesis is closed (T_rh 6.4e8 < M1). The non-thermal route gives eta_B <= 9.9e-10, but only with maximal CP violation and a branching ratio >= 0.62.
+- **B8b hidden sector: ESTIMATE.** On its own rigid cycle the hidden glueball sits below M_s once tau_h >= 8.8 (N = 2) to 22 (N = 5). The B8 FAIL holds only for the LVS small cycle.
+- **D2b S8: ESTIMATE.** A non-clustering DM fraction of ~1.3 % (DES Y6) or ~0.5 % (KiDS) gives the needed suppression (neutrino analogue).
+- **Fixes:** derive stages E1/E2 renamed DE and LI7 (they clashed with the engine's ids); CubeMind node parallel set to 1; STOP_OTHER_LLAMAS.bat added on the Desktop.
+- **Still with CubeMind (research):** B3 (D7 embedding), A2/A3 (twisted periods), B2 (E3 / Kahler numbers), H1 coverage (board pulls), D1/D3 (dark-atom parameters).
