@@ -1,0 +1,865 @@
+{
+ "teeth": {
+  "T1": true,
+  "T2": true,
+  "T2_detail": {
+   "fixed": [
+    "U87:gauge_abs"
+   ],
+   "broke": [],
+   "net": -1,
+   "unit_lights": {
+    "U87:gauge_abs": "IN"
+   },
+   "F3": 0.42857142857142855,
+   "F4": 1.0
+  }
+ },
+ "slots": {
+  "U36:O3_poles": {
+   "light": "U36:O3_poles",
+   "unit": "U36",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U36:asymmetry_tuning": {
+   "light": "U36:asymmetry_tuning",
+   "unit": "U36",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U36:birefringence": {
+   "light": "U36:birefringence",
+   "unit": "U36",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U36:matter_asymmetry": {
+   "light": "U36:matter_asymmetry",
+   "unit": "U36",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U39:lvs_barrier": {
+   "light": "U39:lvs_barrier",
+   "unit": "U39",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U41:leptogenesis": {
+   "light": "U41:leptogenesis",
+   "unit": "U41",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U42:CKM": {
+   "light": "U42:CKM",
+   "unit": "U42",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U42:PMNS": {
+   "light": "U42:PMNS",
+   "unit": "U42",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U42:down_masses": {
+   "light": "U42:down_masses",
+   "unit": "U42",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U42:lepton_masses": {
+   "light": "U42:lepton_masses",
+   "unit": "U42",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U42:nu_split": {
+   "light": "U42:nu_split",
+   "unit": "U42",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U42:up_masses": {
+   "light": "U42:up_masses",
+   "unit": "U42",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U43:neutron_lifetime_beam": {
+   "light": "U43:neutron_lifetime_beam",
+   "unit": "U43",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U44:BBN_elements_Li7H": {
+   "light": "U44:BBN_elements_Li7H",
+   "unit": "U44",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U44:dark_energy_Omega_Lambda": {
+   "light": "U44:dark_energy_Omega_Lambda",
+   "unit": "U44",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U48:extra_radiation": {
+   "light": "U48:extra_radiation",
+   "unit": "U48",
+   "input": "dN_axion",
+   "factor": 0.048436172235142204,
+   "window": [
+    0.001,
+    0.053279789458656426
+   ],
+   "fixed": [
+    "U48:extra_radiation"
+   ],
+   "broke": [],
+   "F3": 1.0,
+   "F4": 1.0,
+   "status": "NODE-SLOT-FIX",
+   "eft_delta": 3.0275083841639296,
+   "eft_class": "not a correction",
+   "lens": [
+    [
+     "1/1*Vol^(-1/3)",
+     0.84
+    ],
+    [
+     "1/2*Vol^(-1/3)",
+     0.94
+    ],
+    [
+     "2/1*Vol^(-1/3)",
+     0.94
+    ]
+   ],
+   "ticket": "what term in U48's formula multiplies its reading of dN_axion by a factor in [0.001, 0.0533]?"
+  },
+  "U48:lensing_S8_DES": {
+   "light": "U48:lensing_S8_DES",
+   "unit": "U48",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U50:sound": {
+   "light": "U50:sound",
+   "unit": "U50",
+   "input": "w0_thread",
+   "factor": 1.0715193052376064,
+   "window": [
+    1.035142166679344,
+    1.109174815262401
+   ],
+   "fixed": [
+    "U50:sound"
+   ],
+   "broke": [],
+   "F3": 1.0,
+   "F4": 1.0,
+   "status": "NODE-SLOT-FIX",
+   "eft_delta": 0.06907755278982136,
+   "eft_class": "small correction",
+   "lens": [
+    [
+     "1/3*pi^1",
+     0.34
+    ],
+    [
+     "10/1*g_s^1",
+     0.82
+    ],
+    [
+     "1/4*g_s^1*Vol^(1/3)",
+     0.82
+    ]
+   ],
+   "ticket": "what term in U50's formula multiplies its reading of w0_thread by a factor in [1.04, 1.11]?"
+  },
+  "U53:hypercharge_D7": {
+   "light": "U53:hypercharge_D7",
+   "unit": "U53",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U53:sin2w": {
+   "light": "U53:sin2w",
+   "unit": "U53",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U55:knob_down": {
+   "light": "U55:knob_down",
+   "unit": "U55",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U55:knob_lepton": {
+   "light": "U55:knob_lepton",
+   "unit": "U55",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U55:knob_up": {
+   "light": "U55:knob_up",
+   "unit": "U55",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U56:alpha_MZ": {
+   "light": "U56:alpha_MZ",
+   "unit": "U56",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U58:drift": {
+   "light": "U58:drift",
+   "unit": "U58",
+   "input": "w0_thread",
+   "factor": 1.1481536214968828,
+   "window": [
+    1.0653688636675633,
+    1.2373711899353526
+   ],
+   "fixed": [
+    "U58:drift"
+   ],
+   "broke": [],
+   "F3": 1.0,
+   "F4": 1.0,
+   "status": "NODE-SLOT-FIX",
+   "eft_delta": 0.1381551055796428,
+   "eft_class": "O(1)",
+   "lens": [
+    [
+     "1/8*g_s^-1",
+     0.79
+    ],
+    [
+     "11/1*g_s^1",
+     0.93
+    ],
+    [
+     "6/5",
+     0.93
+    ]
+   ],
+   "ticket": "what term in U58's formula multiplies its reading of w0_thread by a factor in [1.07, 1.24]?"
+  },
+  "U59:coupled": {
+   "light": "U59:coupled",
+   "unit": "U59",
+   "input": "w0_thread",
+   "factor": 1.14485372094695,
+   "window": [
+    1.0592537251772889,
+    1.2373711899353526
+   ],
+   "fixed": [
+    "U59:coupled"
+   ],
+   "broke": [],
+   "F3": 1.0,
+   "F4": 1.0,
+   "status": "NODE-SLOT-FIX",
+   "eft_delta": 0.13527687421340026,
+   "eft_class": "O(1)",
+   "lens": [
+    [
+     "1/8*g_s^-1",
+     0.8
+    ],
+    [
+     "11/1*g_s^1",
+     0.94
+    ],
+    [
+     "6/5",
+     0.94
+    ]
+   ],
+   "ticket": "what term in U59's formula multiplies its reading of w0_thread by a factor in [1.06, 1.24]?"
+  },
+  "U60:moduli_axionDR": {
+   "light": "U60:moduli_axionDR",
+   "unit": "U60",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U61:IGMF": {
+   "light": "U61:IGMF",
+   "unit": "U61",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U62:desi_dark_energy": {
+   "light": "U62:desi_dark_energy",
+   "unit": "U62",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U63:scalar_axion": {
+   "light": "U63:scalar_axion",
+   "unit": "U63",
+   "input": "w0_thread",
+   "factor": 0.9038727945026879,
+   "window": [
+    0.001,
+    0.9942600739529567
+   ],
+   "fixed": [
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy"
+   ],
+   "broke": [],
+   "F3": 1.0,
+   "F4": 1.0,
+   "status": "NODE-SLOT-FIX",
+   "eft_delta": 0.10106664253680997,
+   "eft_class": "O(1)",
+   "lens": [
+    [
+     "1/2",
+     0.61
+    ],
+    [
+     "1/1*Vol^(-1/3)",
+     1.0
+    ],
+    [
+     "1/1*g_s^1",
+     1.0
+    ]
+   ],
+   "ticket": "what term in U63's formula multiplies its reading of w0_thread by a factor in [0.001, 0.994]?"
+  },
+  "U63:scalar_dark_energy": {
+   "light": "U63:scalar_dark_energy",
+   "unit": "U63",
+   "input": "w0_thread",
+   "factor": 0.9038727945026879,
+   "window": [
+    0.001,
+    0.9942600739529567
+   ],
+   "fixed": [
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy"
+   ],
+   "broke": [],
+   "F3": 1.0,
+   "F4": 1.0,
+   "status": "NODE-SLOT-FIX",
+   "eft_delta": 0.10106664253680997,
+   "eft_class": "O(1)",
+   "lens": [
+    [
+     "1/2",
+     0.61
+    ],
+    [
+     "1/1*Vol^(-1/3)",
+     1.0
+    ],
+    [
+     "1/1*g_s^1",
+     1.0
+    ]
+   ],
+   "ticket": "what term in U63's formula multiplies its reading of w0_thread by a factor in [0.001, 0.994]?"
+  },
+  "U76:cmb_spectra": {
+   "light": "U76:cmb_spectra",
+   "unit": "U76",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U83:pi0_BBN": {
+   "light": "U83:pi0_BBN",
+   "unit": "U83",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U83:relic": {
+   "light": "U83:relic",
+   "unit": "U83",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U83:relic_pion": {
+   "light": "U83:relic_pion",
+   "unit": "U83",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U84:nu_osc_scale": {
+   "light": "U84:nu_osc_scale",
+   "unit": "U84",
+   "status": "NODE-SLOT-NONE"
+  },
+  "U86:proton": {
+   "light": "U86:proton",
+   "unit": "U86",
+   "input": "gs_m",
+   "factor": 0.6006304072796327,
+   "window": [
+    0.001,
+    0.660693448007596
+   ],
+   "fixed": [
+    "U86:proton"
+   ],
+   "broke": [],
+   "F3": 1.0,
+   "F4": 1.0,
+   "status": "NODE-SLOT-FIX",
+   "eft_delta": 0.5097754965432532,
+   "eft_class": "O(1)",
+   "lens": [
+    [
+     "1/2",
+     0.58
+    ],
+    [
+     "1/1*Vol^(-1/3)",
+     1.0
+    ],
+    [
+     "1/1*g_s^1",
+     1.0
+    ]
+   ],
+   "ticket": "what term in U86's formula multiplies its reading of gs_m by a factor in [0.001, 0.661]?"
+  },
+  "U87:gauge_abs": {
+   "light": "U87:gauge_abs",
+   "unit": "U87",
+   "status": "NODE-SLOT-NONE"
+  }
+ },
+ "tried": {
+  "U36:O3_poles": [],
+  "U36:asymmetry_tuning": [],
+  "U36:birefringence": [],
+  "U36:matter_asymmetry": [],
+  "U39:lvs_barrier": [
+   {
+    "light": "U39:lvs_barrier",
+    "unit": "U39",
+    "input": "m32",
+    "factor": 53.56642776824491,
+    "window": [
+     48.69675251658627,
+     1000.0
+    ],
+    "fixed": [
+     "U39:lvs_barrier"
+    ],
+    "broke": [],
+    "F3": 0.9285714285714286,
+    "F4": 0.75
+   }
+  ],
+  "U41:leptogenesis": [],
+  "U42:CKM": [],
+  "U42:PMNS": [],
+  "U42:down_masses": [],
+  "U42:lepton_masses": [],
+  "U42:nu_split": [],
+  "U42:up_masses": [],
+  "U43:neutron_lifetime_beam": [],
+  "U44:BBN_elements_Li7H": [],
+  "U44:dark_energy_Omega_Lambda": [],
+  "U48:extra_radiation": [
+   {
+    "light": "U48:extra_radiation",
+    "unit": "U48",
+    "input": "dN_axion",
+    "factor": 0.048436172235142204,
+    "window": [
+     0.001,
+     0.053279789458656426
+    ],
+    "fixed": [
+     "U48:extra_radiation"
+    ],
+    "broke": [],
+    "F3": 1.0,
+    "F4": 1.0,
+    "status": "NODE-SLOT-FIX",
+    "eft_delta": 3.0275083841639296,
+    "eft_class": "not a correction",
+    "lens": [
+     [
+      "1/1*Vol^(-1/3)",
+      0.84
+     ],
+     [
+      "1/2*Vol^(-1/3)",
+      0.94
+     ],
+     [
+      "2/1*Vol^(-1/3)",
+      0.94
+     ]
+    ],
+    "ticket": "what term in U48's formula multiplies its reading of dN_axion by a factor in [0.001, 0.0533]?"
+   }
+  ],
+  "U48:lensing_S8_DES": [],
+  "U50:sound": [
+   {
+    "light": "U50:sound",
+    "unit": "U50",
+    "input": "w0_thread",
+    "factor": 1.0715193052376064,
+    "window": [
+     1.035142166679344,
+     1.109174815262401
+    ],
+    "fixed": [
+     "U50:sound"
+    ],
+    "broke": [],
+    "F3": 1.0,
+    "F4": 1.0,
+    "status": "NODE-SLOT-FIX",
+    "eft_delta": 0.06907755278982136,
+    "eft_class": "small correction",
+    "lens": [
+     [
+      "1/3*pi^1",
+      0.34
+     ],
+     [
+      "10/1*g_s^1",
+      0.82
+     ],
+     [
+      "1/4*g_s^1*Vol^(1/3)",
+      0.82
+     ]
+    ],
+    "ticket": "what term in U50's formula multiplies its reading of w0_thread by a factor in [1.04, 1.11]?"
+   }
+  ],
+  "U53:hypercharge_D7": [
+   {
+    "light": "U53:hypercharge_D7",
+    "unit": "U53",
+    "input": "hyperD7_dev",
+    "factor": 0.46892924097482314,
+    "window": [
+     0.001,
+     0.5158221650723055
+    ],
+    "fixed": [
+     "U53:hypercharge_D7"
+    ],
+    "broke": [],
+    "F3": 0.7857142857142857,
+    "F4": 1.0
+   }
+  ],
+  "U53:sin2w": [
+   {
+    "light": "U53:sin2w",
+    "unit": "U53",
+    "input": "sin2w_pred",
+    "factor": 0.8938198597409907,
+    "window": [
+     0.8709635899560806,
+     0.9172759353897796
+    ],
+    "fixed": [
+     "U53:sin2w"
+    ],
+    "broke": [],
+    "F3": 0.7857142857142857,
+    "F4": 1.0
+   }
+  ],
+  "U55:knob_down": [],
+  "U55:knob_lepton": [],
+  "U55:knob_up": [],
+  "U56:alpha_MZ": [],
+  "U58:drift": [
+   {
+    "light": "U58:drift",
+    "unit": "U58",
+    "input": "w0_thread",
+    "factor": 1.1481536214968828,
+    "window": [
+     1.0653688636675633,
+     1.2373711899353526
+    ],
+    "fixed": [
+     "U58:drift"
+    ],
+    "broke": [],
+    "F3": 1.0,
+    "F4": 1.0,
+    "status": "NODE-SLOT-FIX",
+    "eft_delta": 0.1381551055796428,
+    "eft_class": "O(1)",
+    "lens": [
+     [
+      "1/8*g_s^-1",
+      0.79
+     ],
+     [
+      "11/1*g_s^1",
+      0.93
+     ],
+     [
+      "6/5",
+      0.93
+     ]
+    ],
+    "ticket": "what term in U58's formula multiplies its reading of w0_thread by a factor in [1.07, 1.24]?"
+   }
+  ],
+  "U59:coupled": [
+   {
+    "light": "U59:coupled",
+    "unit": "U59",
+    "input": "w0_thread",
+    "factor": 1.14485372094695,
+    "window": [
+     1.0592537251772889,
+     1.2373711899353526
+    ],
+    "fixed": [
+     "U59:coupled"
+    ],
+    "broke": [],
+    "F3": 1.0,
+    "F4": 1.0,
+    "status": "NODE-SLOT-FIX",
+    "eft_delta": 0.13527687421340026,
+    "eft_class": "O(1)",
+    "lens": [
+     [
+      "1/8*g_s^-1",
+      0.8
+     ],
+     [
+      "11/1*g_s^1",
+      0.94
+     ],
+     [
+      "6/5",
+      0.94
+     ]
+    ],
+    "ticket": "what term in U59's formula multiplies its reading of w0_thread by a factor in [1.06, 1.24]?"
+   }
+  ],
+  "U60:moduli_axionDR": [],
+  "U61:IGMF": [],
+  "U62:desi_dark_energy": [],
+  "U63:scalar_axion": [
+   {
+    "light": "U63:scalar_axion",
+    "unit": "U63",
+    "input": "w0_thread",
+    "factor": 0.9038727945026879,
+    "window": [
+     0.001,
+     0.9942600739529567
+    ],
+    "fixed": [
+     "U63:scalar_axion",
+     "U63:scalar_dark_energy"
+    ],
+    "broke": [],
+    "F3": 1.0,
+    "F4": 1.0,
+    "status": "NODE-SLOT-FIX",
+    "eft_delta": 0.10106664253680997,
+    "eft_class": "O(1)",
+    "lens": [
+     [
+      "1/2",
+      0.61
+     ],
+     [
+      "1/1*Vol^(-1/3)",
+      1.0
+     ],
+     [
+      "1/1*g_s^1",
+      1.0
+     ]
+    ],
+    "ticket": "what term in U63's formula multiplies its reading of w0_thread by a factor in [0.001, 0.994]?"
+   }
+  ],
+  "U63:scalar_dark_energy": [
+   {
+    "light": "U63:scalar_dark_energy",
+    "unit": "U63",
+    "input": "w0_thread",
+    "factor": 0.9038727945026879,
+    "window": [
+     0.001,
+     0.9942600739529567
+    ],
+    "fixed": [
+     "U63:scalar_axion",
+     "U63:scalar_dark_energy"
+    ],
+    "broke": [],
+    "F3": 1.0,
+    "F4": 1.0,
+    "status": "NODE-SLOT-FIX",
+    "eft_delta": 0.10106664253680997,
+    "eft_class": "O(1)",
+    "lens": [
+     [
+      "1/2",
+      0.61
+     ],
+     [
+      "1/1*Vol^(-1/3)",
+      1.0
+     ],
+     [
+      "1/1*g_s^1",
+      1.0
+     ]
+    ],
+    "ticket": "what term in U63's formula multiplies its reading of w0_thread by a factor in [0.001, 0.994]?"
+   }
+  ],
+  "U76:cmb_spectra": [],
+  "U83:pi0_BBN": [],
+  "U83:relic": [],
+  "U83:relic_pion": [],
+  "U84:nu_osc_scale": [],
+  "U86:proton": [
+   {
+    "light": "U86:proton",
+    "unit": "U86",
+    "input": "m32",
+    "factor": 166.3719799841684,
+    "window": [
+     151.24725453106217,
+     1000.0
+    ],
+    "fixed": [
+     "U86:proton"
+    ],
+    "broke": [],
+    "F3": 0.9285714285714286,
+    "F4": 0.75
+   },
+   {
+    "light": "U86:proton",
+    "unit": "U86",
+    "input": "Vol",
+    "factor": 0.0011383178991505054,
+    "window": [
+     0.001,
+     0.001252149689065556
+    ],
+    "fixed": [
+     "U86:proton"
+    ],
+    "broke": [],
+    "F3": 0.9285714285714286,
+    "F4": 0.75
+   },
+   {
+    "light": "U86:proton",
+    "unit": "U86",
+    "input": "seq_power",
+    "factor": 0.36191560959408836,
+    "window": [
+     0.001,
+     0.39810717055349726
+    ],
+    "fixed": [
+     "U86:proton"
+    ],
+    "broke": [],
+    "F3": 1.0,
+    "F4": 0.75
+   },
+   {
+    "light": "U86:proton",
+    "unit": "U86",
+    "input": "gs_m",
+    "factor": 0.6006304072796327,
+    "window": [
+     0.001,
+     0.660693448007596
+    ],
+    "fixed": [
+     "U86:proton"
+    ],
+    "broke": [],
+    "F3": 1.0,
+    "F4": 1.0,
+    "status": "NODE-SLOT-FIX",
+    "eft_delta": 0.5097754965432532,
+    "eft_class": "O(1)",
+    "lens": [
+     [
+      "1/2",
+      0.58
+     ],
+     [
+      "1/1*Vol^(-1/3)",
+      1.0
+     ],
+     [
+      "1/1*g_s^1",
+      1.0
+     ]
+    ],
+    "ticket": "what term in U86's formula multiplies its reading of gs_m by a factor in [0.001, 0.661]?"
+   }
+  ],
+  "U87:gauge_abs": [
+   {
+    "light": "U87:gauge_abs",
+    "unit": "U87",
+    "input": "gs_m",
+    "factor": 0.21752719758437616,
+    "window": [
+     0.001,
+     0.2392799173428138
+    ],
+    "fixed": [
+     "U87:gauge_abs"
+    ],
+    "broke": [],
+    "F3": 0.35714285714285715,
+    "F4": 1.0
+   }
+  ]
+ },
+ "accepted": 7,
+ "joint_kept": [
+  "U48:extra_radiation",
+  "U50:sound",
+  "U58:drift",
+  "U59:coupled",
+  "U63:scalar_axion",
+  "U63:scalar_dark_energy",
+  "U86:proton"
+ ],
+ "joint_score": {
+  "fixed": [
+   "U48:extra_radiation",
+   "U50:sound",
+   "U58:drift",
+   "U59:coupled",
+   "U63:scalar_axion",
+   "U63:scalar_dark_energy",
+   "U86:proton"
+  ],
+  "broke": [],
+  "net": -7,
+  "unit_lights": {
+   "U48:dark_amount": "IN",
+   "U48:dark_condensation": "IN",
+   "U48:extra_radiation": "IN",
+   "U48:gravity_omega_m": "IN",
+   "U48:lace_Higgs": "IN",
+   "U48:lace_neutrino": "IN",
+   "U48:lace_photon_eps": "IN",
+   "U48:lensing_S8_DES": "OUT",
+   "U48:lensing_S8_KiDS": "IN",
+   "U48:lensing_S8_Planck": "IN",
+   "U48:self_interaction": "IN",
+   "U50:sound": "IN",
+   "U58:drift": "IN",
+   "U59:coupled": "IN",
+   "U63:scalar_axion": "IN",
+   "U63:scalar_dark_energy": "IN",
+   "U86:proton": "IN"
+  },
+  "F3": 1.0,
+  "F4": 1.0
+ },
+ "joint_log": [],
+ "lead_bad": 38,
+ "seconds": 25.4
+}
