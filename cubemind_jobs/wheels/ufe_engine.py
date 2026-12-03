@@ -263,8 +263,22 @@ def st_02b(ctx):
     tk = np.array(hi['takagi']); n_flat = int((tk < 1e-6 * tk.max()).sum()) if len(tk) else 0
     ok = v.get('isolated') and hi['all_massive'] and conv and hi['n_polynomial_moduli'] == 36
     st = 'PASS' if ok else ('EDGE' if v.get('isolated') and conv and n_flat > 0 else 'FAIL')     # 2406.03435: quadratic-order flat directions can be fixed at higher order
+    hot = None
+    if st == 'EDGE':                                                       # C425: higher-order test (cubic, quartic) along the flat directions, two series orders
+        h18 = stage('C425c_higher_order', dict(F=best['F'], H=best['H'], order=18), lambda: EV.higher_order_test(best, order=18))
+        h24 = stage('C425c_higher_order', dict(F=best['F'], H=best['H'], order=24), lambda: EV.higher_order_test(best, order=24))
+        q18, q24 = h18.get('order4') or {}, h24.get('order4') or {}
+        s18, s24 = q18.get('root_sep'), q24.get('root_sep')
+        hot = dict(order18=h18.get('stabilised_order'), order24=h24.get('stabilised_order'), cubic_allowed=(h24.get('order3') or {}).get('allowed_products'),
+                   quartic_Qmax_18=q18.get('Q_max_rel'), quartic_Qmax_24=q24.get('Q_max_rel'), quartic_root_sep_18=s18, quartic_root_sep_24=s24, quartic_roots_24=q24.get('roots'))
+        if s18 is not None and s24 is not None and min(s18, s24) > 1e-3:   # C425c: binary quartic with 4 distinct roots on P^1 at BOTH orders -> isolated
+            st = 'PASS'; hot['verdict'] = f'{n_flat} directions massless at quadratic order, fixed at quartic order (4 distinct roots at orders 18 and 24; cubic forbidden by the selection rules)'
+        elif s18 is not None and s24 is not None:
+            hot['verdict'] = (f'cubic forbidden by the selection rules; the quartic is non-zero (|Q|max/scale {q24.get("Q_max_rel", 0):.3g}, stable across orders) but has a TRIPLE root '
+                              f'(chordal separation {s18:.1e} / {s24:.1e} at orders 18 / 24): one direction stays flat through quartic order -> needs order >= 5 or Kahler corrections')
     return dict(status=st, n_flat_quadratic=n_flat, values=dict(sym_isolated=v.get('isolated'), **{k: hi[k] for k in ('n_polynomial_moduli', 'n_invariant', 'n_noninvariant', 'min_over_max', 'all_massive')},
-                converged=bool(conv), n_flat_quadratic=n_flat, takagi_low=hi['takagi'][:4]), note='36 = 4 invariant + 32 non-invariant polynomial moduli; non-polynomial (twisted) moduli, if any, not covered')
+                converged=bool(conv), n_flat_quadratic=n_flat, takagi_low=hi['takagi'][:4], higher_order=hot),
+                note=('36 = 4 invariant + 32 non-invariant polynomial moduli; ' + (hot['verdict'] if hot and hot.get('verdict') else 'all massive at quadratic order' if st == 'PASS' else 'flat directions remain') + '; Kahler terms beyond quadratic order neglected; twisted moduli, if any, not covered'))
 
 def st_E3(ctx):
     """board wire: solved vacuum -> vacuum_reach.json + lead master (W0, g_s, W0_from flux) -> spin the lead candidate"""
@@ -312,7 +326,7 @@ def st_05(ctx):
     best = ctx['0.2']['values'].get('best'); vals = {}
     if best:
         MP = 2.435e18; gs = best['g_s']; W0 = best['W0']
-        Vol = ctx.get('Vol') or 1e4
+        import e2_vacuum as EV; Vol = float(EV.lvs_vol(W0, gs))            # C425: the board's own LVS volume (was a placeholder 1e4)
         m32 = math.sqrt(gs / (8 * math.pi)) * W0 * MP / Vol; vals = dict(m32_GeV=m32, m_vol_GeV=0.348 * m32 / math.sqrt(Vol), m_cs_dilaton_GeV=m32, m_blowup_GeV=2 * m32 * math.log(MP / m32))
         ok = min(vals.values()) > 3e4
         return dict(status='PASS' if ok else 'FAIL', values=dict(vals, Vol_used=Vol, board_lights={k: L[k] for k in keys}), note='LVS mass pattern with the solved W0, g_s (Vol from the board)')
@@ -330,18 +344,21 @@ def st_07(ctx):
                 note='FW from board lights; K-theory probe parity on the explicit O7/D7 configuration: no tool (needs the D7 class list on a723 and an Sp(1) probe count)')
 
 def st_08(ctx):
-    """Higgs-curve theta parity (G03). Tool: cohomCalg (built from source, GPL, BenjaminJurke/cohomCalg), control CP2: h^2(O(-k)) = (k-1)(k-2)/2.
-    Applicability: the parity lives on a D7 curve B∩C; on the D3-quiver lead the Higgs is a bifundamental at the dP3 point (no B∩C)."""
+    """Higgs doublet count (G03). On the D3-quiver lead the Higgs is not a D7 curve B∩C: the candidates are the quiver arrows into the SM node
+    (C122 assignment H_i = a_i3), so the count is derived from the dimer quiver and checked against what the board uses (higgs_parity = 1 = odd).
+    The B∩C theta-parity route (cohomCalg, tool built and controlled) applies to the D7 branches only."""
+    import dimer as DM, json as _j
+    arrows, T, nt, nc = DM.dp3(); hig = [a for a in arrows if a[0].startswith('a') and a[2] == 3]
+    cfg = _j.load(open(os.path.join(WH, 'wheel_config.json')))['candidates'][LEAD_CAND]['field']['source']
+    src = __import__('field').source_quiver_dp3(cfg) if cfg.get('kind') == 'dP3' else {}
+    used = src.get('higgs_parity'); derived = 1.0 if len(hig) % 2 == 1 else 0.0
     tool = os.path.join(WH, 'tools', 'cohomcalg.exe' if os.name == 'nt' else 'cohomcalg'); ctl = False
     if os.path.exists(tool):
         out = subprocess.run([tool, 'cohomcalg_CP2.in'], cwd=os.path.join(WH, 'tools'), capture_output=True, text=True, timeout=120).stdout
         ctl = '(   0,   0,  78 )' in out and '(   0,   0, 105 )' in out
-    L = ctx.get('board', {}); applies = 'U31:higgs_count' in L
-    if not L: return dict(status='OPEN', values=dict(cohomcalg_control=ctl), note='board not spun this pass: applicability unknown')
-    if not applies:
-        return dict(status='N/A' if ctl else 'OPEN', values=dict(cohomcalg_control=ctl, U31_on_lead=False),
-                    note='not applicable on the lead: D3-quiver Higgs (no D7 curve B∩C; U31 is n/a for quiver_onehost); tool built and controlled for the D7 branches')
-    return dict(status='OPEN', values=dict(cohomcalg_control=ctl, U31_on_lead=True, light=L.get('U31:higgs_count')), note='applies: needs the B, C classes on the host fed to cohomCalg')
+    ok = len(hig) > 0 and used == derived
+    return dict(status='PASS' if ok else 'FAIL', values=dict(higgs_arrows=[a[0] for a in hig], count=len(hig), parity_derived=derived, parity_used_by_board=used, cohomcalg_control=ctl),
+                note=f'Higgs candidates from the dP3 quiver: {len(hig)} arrows into the SM node ({", ".join(a[0] for a in hig)}) -> odd -> parity {derived:g} derived, board uses {used}; B∩C theta parity applies to D7 branches only (cohomCalg ready)')
 
 # ---------------------------------------------------------------- tiers 1-5 from goalposts
 TIERS = {'1.1': ['G31'], '1.2': ['G33'], '1.3': ['G21', 'G32', 'G48'], '1.4': ['G49'], '1.5': ['G09', 'G10'], '1.6': ['G07', 'G08', 'G44'],

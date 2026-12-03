@@ -554,3 +554,85 @@ def vol_aim(C, lo=10 ** 3.8, hi=10 ** 5.4):
     pv = predict_vol(C); c = 0.5 * (math.log10(lo) + math.log10(hi))
     keep = sorted((k for k in C if lo <= pv[k][0] <= hi), key=lambda k: abs(math.log10(pv[k][0]) - c))
     return {k: C[k] for k in keep}, pv
+
+# ---------------- C425 higher-order stabilisation of the quadratic-flat moduli (2406.03435 method, holomorphic W Taylor coefficients) ----------------
+def _zsum(P, t, extra, order_mono):
+    """sum_n coef_n t^n * period-vector of x^{K(n) + sum(extra)} projected to the symmetric sector (z coordinates)"""
+    mono, coefs, Kn = order_mono; z = np.zeros(10, complex)
+    for c, m_, K0 in zip(coefs, mono, Kn):
+        if m_ == 0: continue
+        Kt = tuple(K0[i] + sum(e[i] for e in extra) for i in range(5))
+        z += m_ * c * (P.Pi_term(Kt)[P.piv] @ P.Minv)
+    return z
+
+def higher_order_test(sol, order=14, tol=1e-7, max_order=4):
+    """null directions of D_a D_b W among the non-invariant moduli, then the cubic (and quartic) superpotential coefficients along them.
+    A non-zero coefficient = the direction is fixed at that order (massless but stabilised). Kahler-connection terms beyond quadratic order are
+    neglected (labelled); selection rules (characters) decide which products can be non-zero."""
+    P = periods_cached(order); V = Vacuum(P); S = P.S
+    inv = set(P.defs); allD = all_deformations(S); non = [K for K in allD if K not in inv]
+    t = np.array([complex(*x) for x in sol['t']]); tau = complex(*sol['tau'])
+    F, H = np.array(sol['F'], float), np.array(sol['H'], float); G = F - tau * H
+    z, Dz, eK, Km = V.frame(t)
+    om = (np.array([np.prod(t ** np.array(n)) for n in P.multi]), [np.prod([(-1) ** a / math.factorial(a) for a in n]) for n in P.multi],
+          [tuple(sum(nm * Km_[i] for nm, Km_ in zip(n, P.defs)) for i in range(5)) for n in P.multi])
+    keys = [char_key(K, S) for K in non]; zero = tuple(0 for _ in S['gsl']); n = len(non)
+    def addk(*ix): return tuple(sum(keys[i][j] for i in ix) % 1 for j in range(len(zero)))
+    W = G @ V.Q @ z
+    DD = np.zeros((n, n), complex)
+    for i in range(n):
+        for j in range(i, n):
+            if addk(i, j) != zero: continue
+            zab = _zsum(P, t, (non[i], non[j]), om)
+            Kab = -(1j * zab @ V.Q @ z.conj()) / (1j * z @ V.Q @ z.conj())
+            DD[i, j] = DD[j, i] = G @ V.Q @ zab + Kab * W
+    U, s, Vh = np.linalg.svd(DD); smax = s.max(); null = [Vh[k].conj() for k in range(n) if s[k] < 1e-6 * smax]
+    out = dict(n_noninvariant=n, n_flat=len(null), s_max=float(smax), null_residual=float(max((np.linalg.norm(DD @ v) for v in null), default=0.0)))
+    if not null: out.update(stabilised_order=2); return out
+    # support of the flat directions
+    sup = sorted({i for v in null for i in range(n) if abs(v[i]) > 1e-6})
+    out['support'] = [list(map(int, non[i])) for i in sup]
+    found = None; coef = {}; store = {}
+    for k in range(3, max_order + 1):
+        Ck = 0.0; terms = 0
+        for combo in itertools.combinations_with_replacement(sup, k):
+            if addk(*combo) != zero: continue
+            zk = _zsum(P, t, tuple(non[i] for i in combo), om); gk = G @ V.Q @ zk; terms += 1
+            # symmetrised contraction along each flat vector (multinomial weight)
+            from collections import Counter
+            mult = math.factorial(k) / np.prod([math.factorial(c) for c in Counter(combo).values()])
+            for vi, v in enumerate(null):
+                coef.setdefault((k, vi), 0j); coef[(k, vi)] += mult * gk * np.prod([v[i] for i in combo])
+            store.setdefault(k, []).append((combo, mult * gk))
+        mags = [abs(coef.get((k, vi), 0)) for vi in range(len(null))]
+        out[f'order{k}'] = dict(allowed_products=terms, coef_abs=[float(x) for x in mags], rel=[float(x / smax) for x in mags])
+        # C425b basis-free test on the flat plane: Q_k(v) = sum mult*g*prod v_i; isolated iff min over |v| = 1 of |grad Q_k| > 0
+        Nb = np.array(null)                                                # (n_flat x n)
+        def Qk(c):                                                         # c = coordinates in the flat plane
+            v = c @ Nb; return sum(w * np.prod([v[i] for i in combo]) for combo, w in store.get(k, []))
+        def grad(c, h=1e-6):
+            return np.array([(Qk(c + h * e) - Qk(c - h * e)) / (2 * h) for e in np.eye(len(c))])
+        if store.get(k):
+            gmin, qmax = np.inf, 0.0
+            if len(null) == 1: pts = [np.array([1.0 + 0j])]
+            else:
+                pts = [np.array([np.cos(th), np.exp(1j * ph) * np.sin(th)]) for th in np.linspace(0, np.pi / 2, 25) for ph in np.linspace(0, 2 * np.pi, 48, endpoint=False)] if len(null) == 2 else []
+            for c in pts:
+                gmin = min(gmin, float(np.linalg.norm(grad(c)))); qmax = max(qmax, float(abs(Qk(c))))
+            out[f'order{k}'].update(grad_min_rel=gmin / smax, Q_max_rel=qmax / smax)
+            if len(null) == 2:                                             # C425c exact: binary form Q(1,t); isolated iff no repeated root on P^1
+                ts = np.exp(2j * np.pi * np.arange(12) / 12) * 0.9
+                A = np.array([[t ** j for j in range(k + 1)] for t in ts]); y = np.array([Qk(np.array([1.0 + 0j, t])) for t in ts])
+                cf = np.linalg.lstsq(A, y, rcond=None)[0]                  # cf[j] t^j, j = 0..k
+                rts = list(np.roots(cf[::-1])) if abs(cf[-1]) > 1e-9 * np.abs(cf).max() else list(np.roots(cf[::-1][1:])) + [np.inf]
+                def chord(a, b):
+                    if np.isinf(a) and np.isinf(b): return 0.0
+                    if np.isinf(a): return 1 / np.sqrt(1 + abs(b) ** 2)
+                    if np.isinf(b): return 1 / np.sqrt(1 + abs(a) ** 2)
+                    return abs(a - b) / np.sqrt((1 + abs(a) ** 2) * (1 + abs(b) ** 2))
+                sep = min(chord(rts[i], rts[j]) for i in range(len(rts)) for j in range(i + 1, len(rts))) if len(rts) > 1 else 1.0
+                out[f'order{k}'].update(root_sep=float(sep), roots=[str(complex(r)) if not np.isinf(r) else 'inf' for r in rts])
+            ok = (out[f'order{k}'].get('root_sep', 1.0) > 1e-3) if len(null) == 2 else (gmin / smax > tol)   # C425c: a repeated root = a direction still flat
+            if ok: found = k; break
+    out['stabilised_order'] = found
+    return out
