@@ -158,3 +158,15 @@ Map of the layer above (candidate moves, each changes a root, not a light):
 - SM on D7 branes (f = T, alpha^-1 = tau ~25-45 natural in LVS): fixes the D3 coupling root (U87, hypercharge) without moving g_s; changes the selection-rule ring (D7 Yukawas, Higgs pairs, z).
 - Inflaton = a cycle of the geometry with a held volume (fibre at small Vol, or a separate sector below the CKLQ ceiling): fixes the inflation-scale root (U39, baryogenesis).
 - Dark sector tied to the same geometry (one dark scale): removes the largest tuning pull.
+
+## P24 (Danny 14:05) both directions past the map
+- **Inward (back through the layers, 'negative space'):** past the 9 failures -> the 4 roots -> the construction (geometry, where the SM lives, which cycle inflates) -> the space of constructions (other Calabi-Yaus, D7 vs D3 visible sectors, F-theory). This is where the model changes; lane running: SM on D7 in this geometry.
+- **Outward (forward past what is marked):** the things this construction says exist but nobody has measured - where a discovery would show. Current list (each must be locked as a prediction before its data):
+  - tensor ratio r (SERAPIS 4.6e-4: LiteBIRD/CMB-S4);
+  - proton decay channels protected only by U(1)_5 = 3B (Hyper-K);
+  - a QCD axion with f_a ~ M_s (haloscopes);
+  - the dark sector: dark baryons ~TeV (or ~27 GeV on the running scale), a massless dark photon (tiny Delta N_eff ~1.6e-4), dark pions decaying to dark photons;
+  - neutrino mass sum and ordering (LVS Weinberg scale as a function of Vol);
+  - extra radiation Delta N_eff from the volume axion (CMB-S4 sigma ~0.03);
+  - dark energy w(z) (the lead says w = -1 unless a field is added: DESI DR3).
+- Rule: a forward item counts as evidence only if it is locked before the data arrives (WEAVE_TEST_PLAN gate G1).
