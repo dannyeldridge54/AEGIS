@@ -138,3 +138,9 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
 - **STEER** (PREREG_C429_STEER + D1): 3 batches, 2 583 spins, stopped by its rule (no gain in two batches); its 3 vacuum searches found 0 new vacua. EDGE: 7 of 8 pressed pass 4/4
   at 26 OUT (chi^2 30.6-31.5/29). Top: N 105, W0 3.89, g_s 0.1081 + dark SU(3) n_f 4, r 3000 (m_pD/m_p 5.8e3, xi_D 0.076): n_s +0.6 sigma, chi^2 30.6/29 (p 0.38).
   The 8th (N 85, g_s 0.1126, volume 1.9e4) has 26 board OUT but n_s +11.5 sigma and chi^2 162 (2/4): equal OUT counts can hide very different fits - the press is needed.
+- **TARGET2** (PREREG_C429_TARGET2 + D1): touch-based steering (conditional on rails). 26 -> 22 OUT with three moves, no new OUT:
+  DIAL thread_amp 1e-4 -> 1e-2 (clears U63 scalar axion + scalar dark energy) and RAIL sfermion_channel = 1 + DIAL p = 0.57 (m_0/m_Phi ~ 1/sqrt5; dN_axion 0.13;
+  clears extra radiation + moduli axion DR - the published sequestered-LVS result 1511.05447). Pressed: n_s -0.1 sigma, chi^2 29.6/29 (p 0.43), eta_B PASS, uplift PASS (4/4).
+  Both dial values are assumptions (labelled), not derivations; master unchanged (Danny decides).
+  Still OUT (22), by bridge root: R1 flavour 6, R3 hypercharge 3, R4 dark energy 3 + moduli split 1, R5 hidden EFT 1 + dark plasma 1, R7 Li7 1 + S8 1,
+  baryogenesis 2, LVS barrier 1, IGMF 1, COBE (blow-up lens) 1.
