@@ -5,7 +5,13 @@ ufe_status_history.jsonl (flips per pass) and the run log tail. Standard library
 import os, sys, json, http.server, socketserver, webbrowser, threading
 WH = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(WH, '..', '..'))
 PAGE = os.path.join(WH, 'ufe_display.html')
-JANUS = os.environ.get('JANUS_DASH') or os.path.join(os.path.expanduser('~'), 'CubeMind_janus', 'node1', 'node1_data', 'dashboard.html')
+_JC = [os.path.join(os.path.expanduser('~'), 'Desktop', 'Neural Net', 'node1', 'node1_data', 'dashboard.html'), os.path.join(os.path.expanduser('~'), 'CubeMind_janus', 'node1', 'node1_data', 'dashboard.html')]
+def janus_path():
+    """C428: the live CubeMind node's dashboard (most recently written), not a stale copy"""
+    if os.environ.get('JANUS_DASH'): return os.environ['JANUS_DASH']
+    have = [p for p in _JC if os.path.exists(p)]
+    return max(have, key=os.path.getmtime) if have else _JC[0]
+JANUS = janus_path()
 LOGS = [os.path.join(ROOT, 'ufe_run.log'), os.path.join(ROOT, 'ufe_teeth.txt')]
 
 def _load(fn, default=None):
@@ -46,7 +52,7 @@ class H(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path.startswith('/api'): return self._send(200, json.dumps(snapshot(), default=str), 'application/json')
         if self.path.startswith('/janus'):                       # C418: the Janus (CubeMind node1) dashboard, served from its own file
-            try: return self._send(200, open(JANUS, encoding='utf-8', errors='replace').read(), 'text/html; charset=utf-8')
+            try: return self._send(200, open(janus_path(), encoding='utf-8', errors='replace').read(), 'text/html; charset=utf-8')
             except OSError: return self._send(200, '<body style="background:#0f141a;color:#8d9aa7;font:14px Segoe UI,sans-serif;padding:24px">Janus dashboard not found at ' + JANUS + ' - start CubeMind node1 (Start_CubeMind_Node1.bat) or set JANUS_DASH.</body>', 'text/html; charset=utf-8')
         if self.path in ('/', '/index.html'): return self._send(200, open(PAGE, encoding='utf-8').read(), 'text/html; charset=utf-8')
         self._send(404, 'not found', 'text/plain')

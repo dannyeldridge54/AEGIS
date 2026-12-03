@@ -550,11 +550,16 @@ def d_C1s(ctx):
 CM_ITEMS = ['D2', 'B3', 'A2', 'A5b', 'B8', 'H1', 'B2']                  # UFE_DEEP_RESEARCH_TASK.md, in order
 def cm_home():
     return os.environ.get('CUBEMIND_HOME') or os.path.join(os.path.expanduser('~'), 'CubeMind_janus')
+def cm_node():
+    """the CubeMind node that is actually running: the candidate whose node1.log was written most recently"""
+    home = os.path.expanduser('~'); c = [os.environ.get('CUBEMIND_NODE') or '', os.path.join(home, 'Desktop', 'Neural Net', 'node1'), os.path.join(cm_home(), 'node1')]
+    c = [x for x in c if x and os.path.isdir(os.path.join(x, 'node1_data'))]
+    return max(c, key=lambda x: os.path.getmtime(os.path.join(x, 'node1_data', 'node1.log')) if os.path.exists(os.path.join(x, 'node1_data', 'node1.log')) else 0) if c else os.path.join(cm_home(), 'node1')
 def d_CM(ctx):
     """reads CubeMind's research proposals (node1_data/workbench/ufe_<id>.md). A proposal is only read and listed here: it becomes an
     engine stage after Danny marks it APPROVED (a line 'APPROVED' in the file) and Claude locks and wires it - nothing runs automatically."""
     import glob, re
-    wb = os.path.join(cm_home(), 'node1', 'node1_data', 'workbench'); props = {}
+    wb = os.path.join(cm_node(), 'node1_data', 'workbench'); props = {}
     for fn in sorted(glob.glob(os.path.join(wb, 'ufe_*.md'))):
         iid = os.path.basename(fn)[4:-3]
         try: txt = open(fn, encoding='utf-8', errors='replace').read()
@@ -567,7 +572,7 @@ def d_CM(ctx):
     want = dict(paper=any(f.lower().startswith(('ufe_paper', 'paper')) for f in pfiles), summary=any('summary' in f.lower() for f in pfiles),
                 graphs=sum(f.lower().endswith(('.png', '.svg')) for f in pfiles), slides=any('slide' in f.lower() for f in pfiles))
     st = 'OPEN' if len(have) < len(CM_ITEMS) else 'PASS'
-    return dict(status=st, values=dict(cubemind_home=cm_home(), task_filed=task, proposals=props, covered=have, waiting=[i for i in CM_ITEMS if i not in have],
+    return dict(status=st, values=dict(cubemind_home=cm_home(), cubemind_node=cm_node(), task_filed=task, proposals=props, covered=have, waiting=[i for i in CM_ITEMS if i not in have],
                                        approved=[k for k, p in props.items() if p['approved']], presentation=dict(want, files=pfiles[:40])),
                 note=(f'CubeMind research: {len(props)} proposal(s) in the workbench, items covered {have or "none"}, waiting {[i for i in CM_ITEMS if i not in have]}; '
                       f'approved for wiring: {[k for k, p in props.items() if p["approved"]] or "none"}; presentation: paper {want["paper"]}, summary {want["summary"]}, graphs {want["graphs"]}, slides {want["slides"]}' if task else 'CubeMind task file not found (UFE_DEEP_RESEARCH_TASK.md)'))
