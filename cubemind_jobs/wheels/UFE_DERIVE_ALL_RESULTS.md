@@ -163,3 +163,7 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
 - **DFLAT** (PREREG_C429_DFLAT): Kahler cone of a723:x2 enforced (6 600 points at Vol 6.74e4). 14 divisors stay positive; 11 of them reach tau_Y ~ 84 (c = 1/2), and
   556 (divisor, small D7 flux) pairs have a D-flat locus crossing that window. Verdict NON-UNIQUE: the D-term can hold the hypercharge cycle there but does not pick it;
   10 Kahler moduli stay free after Vol, tau_s and one D-term. Closing R3 needs the loop potential of the spare moduli (open research), not a search.
+- **COND** (PREREG_C429_COND): labelled CONDITIONAL build on top of the 15-OUT derived record. Greedy fewest-knob steering + fine tuning of two choices:
+  CHOICE knob_tauY 85 (inside DFLAT's 556 allowed D-flat choices; clears sin2w, hypercharge D7, alpha_MZ), knob_Li7 3 (lithium nuisance), knob_S8 0.01, knob_hid 0.01,
+  knob_mgD 0.01, knob_B 1e-15 G (IGMF) -> **7 OUT**, chi^2 29.6/29 (p 0.43). Left: flavour 6 (only a full Yukawa-texture fit would hold them: zero predictive power)
+  and the LVS barrier (no knob; structural - inflation scale above the volume barrier). Never reported as derived; the record stays 15 OUT.

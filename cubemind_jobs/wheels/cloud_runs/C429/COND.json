@@ -1,0 +1,37 @@
+{
+ "record_OUT": [
+  "U22:hidden_EFT",
+  "U39:lvs_barrier",
+  "U40:nu_osc_scale",
+  "U42:PMNS",
+  "U42:down_masses",
+  "U42:lepton_masses",
+  "U42:nu_split",
+  "U42:up_masses",
+  "U44:BBN_elements_Li7H",
+  "U48:lensing_S8_DES",
+  "U53:hypercharge_D7",
+  "U53:sin2w",
+  "U56:alpha_MZ",
+  "U57:plasma",
+  "U61:IGMF"
+ ],
+ "choices": {
+  "knob_tauY": 100.0,
+  "knob_Li7": 3.0,
+  "knob_S8": 0.01,
+  "knob_hid": 0.01,
+  "knob_mgD": 0.01
+ },
+ "cond_OUT": [
+  "U39:lvs_barrier",
+  "U40:nu_osc_scale",
+  "U42:PMNS",
+  "U42:down_masses",
+  "U42:lepton_masses",
+  "U42:nu_split",
+  "U42:up_masses",
+  "U56:alpha_MZ",
+  "U61:IGMF"
+ ]
+}
