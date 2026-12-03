@@ -60,7 +60,7 @@ def press(state, L0):
     for m in cands:
         L, _ = spin_state(dict(state, **{m['input']: m['value']}))
         if L is None: continue
-        b = bad(L); m.update(net=len(b) - len(B0), fixed=sorted(B0 - b), broke=sorted(b - B0), broke_IN=sorted(IN0 & b),
+        b = bad(L); m.update(net=len(b) - len(B0), fixed=sorted(B0 - b), broke=sorted(b - B0), broke_IN=sorted(IN0 & (b - B0)),
                             lnf=abs(math.log(abs(m['value']/m['v0']))) if m['v0'] and m['value'] and m['value']/m['v0'] > 0 else 9.0)
         res.append(m)
     res.sort(key=lambda m: (m['net'], len(m['broke']), m['lnf']))
@@ -69,7 +69,7 @@ def press(state, L0):
         if m['net'] >= 0 or m['broke_IN']: continue   # broke_IN = lead-IN lights broken
         trial = dict(cur, **{m['input']: m['value']}); Lt, _ = spin_state(trial)
         if Lt is None: continue
-        if len(bad(Lt)) < len(bad(Lc)) and not (IN0 & bad(Lt)):
+        if len(bad(Lt)) < len(bad(Lc)) and not (IN0 & (bad(Lt) - bad(Lc))):
             traded = sorted(bad(Lt) - bad(Lc)); cur = trial; Lc = Lt; accepted.append(dict(m, joint_bad_after=len(bad(Lt)), traded=traded))
     return cur, Lc, accepted, res
 

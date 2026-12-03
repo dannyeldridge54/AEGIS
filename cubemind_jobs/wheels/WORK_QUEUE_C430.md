@@ -28,3 +28,12 @@ Rule for every lane: lock first (PREREG + sha256), drop-in function returned, I 
 9. Kinetic-mixing millicharge bounds (massless U(1) branch).
 10. Lens track L1/L4 regressions refreshed; vortex funnel on the new landscape.
 11. Registry: decide omega_b / NuFIT 6.1 switch (Danny's call) — prepared as alt entries.
+
+## Fold-in ladder (3 Dec, C436-C441) - engine modes run in order
+1. `nodedials` (C436) - each failing node's own inputs -> requirement values. DONE.
+2. `foldloop` (C437) - fold / lens / fit / derive ticket / perturb / fold back per light. DONE (24 structural, 7 switch, 5 conflict, 1 upstream, 1 fix).
+3. `foldconflict` (C438) - every conflict compiled with its broken set. DONE (3 partial, 2 proven).
+4. `foldall` (C439) - requirement state by single-move presses to null. DONE (38 -> 32 with 5 moves).
+5. `pairpress` (C440) - two-input presses alternated with single presses to null. RUNNING.
+6. `eft` epoch fill (C441) - process scales for U82-U87 so the EFT stage can quantify them. NEXT.
+7. Simplification pass over the irreducible residue (group by missing ingredient). AFTER 5-6.
