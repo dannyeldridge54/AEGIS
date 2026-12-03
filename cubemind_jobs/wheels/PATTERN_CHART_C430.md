@@ -124,3 +124,12 @@ One centre, two ways out:
 Representation for the simplification pass: every derived quantity = (ring, station) x rung^n - one table replaces the per-unit selection guesses (P3) and the scattered scale formulas (P1).
 Caution: the number 7 appears three times (star weight, junior points, X^7 lift) - not yet shown to be one fact; lock before reading meaning into it.
 Next lockable tests: (a) twisted-sector charges vs the doubling cycle mod 9; (b) predict the sizes of the 7 resolved cycles from the Z12 weights and check them against the instanton scales the board needs (M1, M_R, flavour r).
+
+## P20 (new) the full vortex map and its reduction (c430_vortex_map.py; cloud_runs/C429/VORTEX_MAP.json)
+41 engine points, 66 'uses' links from today's engine and agent results; acyclic.
+- **Centres (roots):** WP4 shape weights (7,2,12,6,3); flux N 100; the dP3 quiver; the partial dark copy; and H_inf. H_inf being a root IS the inflation wall: it is not fed by anything in the vacuum.
+- **Layers out:** 0 roots -> 1 g_s, W0, chi, Z12 point, small cycle, fibre, flat direction, h21 -> 2 Vol, gauge couplings, twisted moduli, junior cycles -> 3 M_s, m32, tadpole room -> 4 M1, m_Phi, m_soft, flavour r, H ceiling -> 5 most lights -> 6 baryogenesis (the outermost light, which is why it breaks whenever anything inside it moves).
+- **Rings around:** Z30 (shape), Z12 (corner point), Z10 (flat direction), U(1)^6 with the D6 hexagon (quiver), and U(1)_B-L, U(1)_5 = 3B, U(1)_Y, U(1)_U2, dark U(1).
+- **Hubs:** shape weights and flux feed 13 of 13 lights; g_s 12; W0, chi, small cycle and Vol 10; quiver 6. g_s is the most central derived number (it feeds both the arm via Vol and the quiver via the couplings 1/(6 g_s)).
+- **No narrow throat:** the quiver and H_inf reach lights directly, so no small set of derived nodes carries everything; the true reduction is at the centre.
+- **Reduction target:** 5 centres -> 2 (shape + flux, and the quiver) if H_inf is derived from the shape (an inflaton that is a cycle of this geometry - P2 wall) and the dark copy is tied to the same geometry (P9, one dark scale). Everything else already spirals out of those two: rings decide what exists (P3/P18/P19), rungs decide the sizes (P1/P16).

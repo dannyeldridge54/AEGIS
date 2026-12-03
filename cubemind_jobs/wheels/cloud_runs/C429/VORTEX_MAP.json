@@ -1,0 +1,94 @@
+{
+ "roots": [
+  "WP4 weights (7,2,12,6,3)",
+  "flux N=100",
+  "dP3 quiver (18 fields)",
+  "dark copy (partial)",
+  "H_inf"
+ ],
+ "depth": {
+  "WP4 weights (7,2,12,6,3)": 0,
+  "flux N=100": 0,
+  "dP3 quiver (18 fields)": 0,
+  "dark copy (partial)": 0,
+  "H_inf": 0,
+  "Z12 point (7,2,3)": 1,
+  "chi = -72": 1,
+  "h21 = 43+6": 1,
+  "K3 fibre (alpha 1/2)": 1,
+  "small cycle tau_s (SU(3) condensate)": 1,
+  "flat direction (X^7 Y)": 1,
+  "tadpole room 112": 3,
+  "W0": 1,
+  "g_s": 1,
+  "T_d (modulus decay)": 5,
+  "flavour r = m32/M_s": 4,
+  "gauge couplings 1/(6 g_s)": 2,
+  "L:proton U86": 5,
+  "L:flavour U42": 5,
+  "L:dark radiation U48/U60": 5,
+  "Lambda_D (dark QCD)": 1,
+  "T_rh": 1,
+  "L:n_s / r": 3,
+  "L:volume hold U39": 5,
+  "7 junior cycles / 7 O3": 2,
+  "Vol": 2,
+  "twisted moduli (sectors 10,15,20)": 2,
+  "L:hypercharge U53/U56": 3,
+  "E3 Majorana M1": 4,
+  "L:O3/uplift A5c/A6": 3,
+  "m32": 3,
+  "M_s": 3,
+  "L:dark pions U83": 4,
+  "L:baryogenesis U36": 6,
+  "m_Phi (volume modulus)": 4,
+  "m_soft": 4,
+  "L:dark energy U62/U85": 3,
+  "L:gauge abs U87": 3,
+  "L:tadpole U82": 4,
+  "L:neutrino scale U84": 5,
+  "H ceiling (CKLQ)": 4,
+  "L:Higgs stability U13": 5
+ },
+ "hubs": [
+  [
+   "WP4 weights (7,2,12,6,3)",
+   13
+  ],
+  [
+   "flux N=100",
+   13
+  ],
+  [
+   "g_s",
+   12
+  ],
+  [
+   "W0",
+   10
+  ],
+  [
+   "chi = -72",
+   10
+  ],
+  [
+   "small cycle tau_s (SU(3) condensate)",
+   10
+  ],
+  [
+   "Vol",
+   10
+  ],
+  [
+   "dP3 quiver (18 fields)",
+   6
+  ]
+ ],
+ "throat": [
+  "H_inf",
+  "L:dark pions U83",
+  "WP4 weights (7,2,12,6,3)",
+  "dP3 quiver (18 fields)",
+  "flux N=100"
+ ]
+}
