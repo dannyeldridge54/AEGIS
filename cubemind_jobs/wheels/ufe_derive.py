@@ -563,11 +563,14 @@ def d_CM(ctx):
                           bytes=len(txt), title=(txt.strip().splitlines() or [''])[0][:120])
     have = [i for i in CM_ITEMS if any(k.lower().startswith(i.lower()) for k in props)]
     task = os.path.exists(os.path.join(cm_home(), 'UFE_DEEP_RESEARCH_TASK.md'))
+    pres = os.path.join(wb, 'presentation'); pfiles = sorted(os.listdir(pres)) if os.path.isdir(pres) else []
+    want = dict(paper=any(f.lower().startswith(('ufe_paper', 'paper')) for f in pfiles), summary=any('summary' in f.lower() for f in pfiles),
+                graphs=sum(f.lower().endswith(('.png', '.svg')) for f in pfiles), slides=any('slide' in f.lower() for f in pfiles))
     st = 'OPEN' if len(have) < len(CM_ITEMS) else 'PASS'
     return dict(status=st, values=dict(cubemind_home=cm_home(), task_filed=task, proposals=props, covered=have, waiting=[i for i in CM_ITEMS if i not in have],
-                                       approved=[k for k, p in props.items() if p['approved']]),
+                                       approved=[k for k, p in props.items() if p['approved']], presentation=dict(want, files=pfiles[:40])),
                 note=(f'CubeMind research: {len(props)} proposal(s) in the workbench, items covered {have or "none"}, waiting {[i for i in CM_ITEMS if i not in have]}; '
-                      f'approved for wiring: {[k for k, p in props.items() if p["approved"]] or "none"}' if task else 'CubeMind task file not found (UFE_DEEP_RESEARCH_TASK.md)'))
+                      f'approved for wiring: {[k for k, p in props.items() if p["approved"]] or "none"}; presentation: paper {want["paper"]}, summary {want["summary"]}, graphs {want["graphs"]}, slides {want["slides"]}' if task else 'CubeMind task file not found (UFE_DEEP_RESEARCH_TASK.md)'))
 
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'reference model: blow-up inflation (not the lead inflaton)', d_C1), ('C1s', 'inflaton: SERAPIS at the solved volume', d_C1s), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
