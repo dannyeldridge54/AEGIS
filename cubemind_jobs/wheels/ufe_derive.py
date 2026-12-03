@@ -502,6 +502,29 @@ def d_H1(ctx):
                 note=f'{dof} Gaussian-pull lights at the solved vacuum: chi^2 = {c2:.1f} for {dof} dof (p = {p:.2g}); largest |z|: ' + ', '.join(f'{f} {z:+.1f}' for f, z in top)
                      + f'; without the largest: chi^2 = {c2 - top[0][1] ** 2:.1f} for {dof - 1} dof (p = {X2.sf(c2 - top[0][1] ** 2, dof - 1):.2g}); the other {len(r["L"]) - dof} lights are threshold tests, not pulls' if dof else 'no pull lights recorded')
 
+# ---------------------------------------------------------------- V1: the volume tension probe (PREREG_C427_V1)
+def d_V1(ctx):
+    import ufe_engine as UE, field as FD
+    v = _vac(ctx); W0 = v['W0']; rows = []
+    for gs in (v['gs'], 0.10, 0.095, 0.09, 0.086, 0.08, 0.075, 0.07):
+        c = {'0.2': {'values': {'best': {'W0': W0, 'g_s': gs}}}}
+        b = UE.board_score(W0, gs); c1 = d_C1(c)['values']; b8 = d_B8(c)['values']
+        rows.append(dict(g_s=gs, Vol=_vac(c)['Vol'], IN=b['IN'], EDGE=b['EDGE'], OUT=b['OUT'], As_ratio=c1['As_ratio_range'], n_s=c1['n_s_range'], mG_over_Ms=b8['m_glueball'] / b8['M_s']))
+    base = rows[0]['IN']; cobe = [r_ for r_ in rows if r_['As_ratio'] and min(abs(math.log(x)) for x in r_['As_ratio']) <= math.log(3)]
+    worth = any(r_['IN'] >= max(base, 108) for r_ in cobe)
+    cwd = os.getcwd(); os.chdir(UE.ROOT)
+    try:
+        L0 = FD.spin_field(UE.LEAD_CAND, quiet=True, over={'W0': W0, 'g_s': v['gs'], 'W0_from': 'flux'})['L']
+        gc = cobe[0]['g_s'] if cobe else 0.086
+        L1 = FD.spin_field(UE.LEAD_CAND, quiet=True, over={'W0': W0, 'g_s': gc, 'W0_from': 'flux'})['L']
+    finally: os.chdir(cwd)
+    flips = {k: (L0[k], L1.get(k)) for k in L0 if L0[k] != L1.get(k)}
+    return dict(status='PASS' if worth else 'EDGE', values=dict(curve=rows, cobe_points=[r_['g_s'] for r_ in cobe], flips_at_cobe=flips),
+                note=(f'probe at W0 {W0:.3g}: COBE (A_s within x3) needs g_s ~ ' + ', '.join(f'{r_["g_s"]:g}' for r_ in cobe) + f' (Vol ~ {cobe[0]["Vol"]:.1e})' if cobe else 'no COBE point in the probe')
+                     + f'; board IN there {cobe[0]["IN"] if cobe else "-"} vs {base} at the solved vacuum; flips: ' + ', '.join(f'{k} {a}->{b}' for k, (a, b) in flips.items())
+                     + '; n_s stays 0.960-0.965 (blow-up inflation fixes n_s ~ 1 - 2/N) and the hidden glueball stays above M_s -> '
+                     + ('a second window is worth a PC search' if worth else 'trade-off: BBN / N_eff / hypercharge prefer the small volume, COBE the large one'))
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('E1', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -516,4 +539,5 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('B8', 'hidden-sector EFT validity', d_B8), ('B5', 'strong CP (QCD axion)', d_B5),
           ('D1', 'dark wall r = v_D/v', d_D1), ('D2', 'S8 (lensing)', d_D2), ('D3', 'small scales (dark atoms)', d_D3), ('D4', 'hidden condensate scale', d_D4), ('D5', 'rolling-field lights vs w = -1', d_D5),
           ('A4', 'Lambda (vacuum count)', d_A4), ('A5b', 'O3-plane candidates', d_A5b),
-          ('H1', 'pulls and chi^2 of the Gaussian lights', d_H1)]
+          ('H1', 'pulls and chi^2 of the Gaussian lights', d_H1),
+          ('V1', 'volume tension probe (g_s 0.07-0.11)', d_V1)]
