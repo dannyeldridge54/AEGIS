@@ -1,9 +1,7 @@
 {
- "spin_seconds": 0.08650565147399902,
- "memory": {
-  "miss": 4
- },
- "spun": 62,
+ "spin_seconds": 0.37258434295654297,
+ "memory": {},
+ "spun": 64,
  "unspun": {
   "U36 refraction, poles, twist, spin": [
    "knob_beta",
@@ -13,6 +11,9 @@
   ],
   "U38 soft masses and zero crossing": [
    "knob_EWSB"
+  ],
+  "U39 SUSY vs inflation scale": [
+   "vol_stab_inf"
   ],
   "U40 quiver extras": [
    "nu_m3_knob"
@@ -30,11 +31,23 @@
   ],
   "U60 the last reheating: volume modulus split + axion dark radiation (C186)": [
    "knob_zGM",
-   "knob_zD"
+   "knob_zD",
+   "dark_higgs_pairs"
   ],
   "U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)": [
    "knob_zGM",
    "knob_B"
+  ],
+  "U83 partial dark copy: dark atoms, cores, plasma, dark pions (C429 agent K + C430 agent P)": [
+   "dD_h",
+   "dark_U1_massless",
+   "knob_etaD",
+   "dark_qD_set",
+   "LamD_ratio"
+  ],
+  "U85 coupled-field growth: S8 and the CMB coupling bound (C430 agent S)": [
+   "dd_slope_used",
+   "coupled_on"
   ],
   "U77 gravitational-wave background vs NANOGrav and LVK (C314)": [
    "T_d_moduli",
@@ -174,11 +187,6 @@
    "fibre_EFT": "EDGE",
    "fibre_visible": "IN"
   },
-  "U39 SUSY vs inflation scale": {
-   "susy_inflation": "OUT",
-   "r_prediction": "IN",
-   "lvs_barrier": "OUT"
-  },
   "U45 LVS closure": {
    "LVS_closure": "OUT",
    "small_cycle_control": "EDGE"
@@ -209,6 +217,15 @@
   },
   "U62 DESI DR2 dark energy, three SN sets (C189)": {
    "desi_dark_energy": "EDGE"
+  },
+  "U84 neutrino scale, SM at dP3 (LVS Weinberg operator; C430 agent N)": {
+   "nu_osc_scale": "OUT"
+  },
+  "U86 proton stability at dP3 (U(1)_5 = 3B; instantons; C430 agent PD)": {
+   "proton": "EDGE"
+  },
+  "U87 absolute gauge coupling at the dP3 quiver point (C430 agent NC)": {
+   "gauge_abs": "OUT"
   },
   "U65 blow-up inflation reference lens (C224, not counted)": {
    "blowup_cobe": "OUT",
@@ -367,6 +384,7 @@
   "U37 fold fibre inflation:fibre_EFT",
   "U45 LVS closure:small_cycle_control",
   "U62 DESI DR2 dark energy, three SN sets (C189):desi_dark_energy",
+  "U86 proton stability at dP3 (U(1)_5 = 3B; instantons; C430 agent PD):proton",
   "U65 blow-up inflation reference lens (C224, not counted):blowup_ns",
   "U82 vacuum reach: W0 at the symmetric point, twin, flux budget (C399 measuring tool):vac_point",
   "U82 vacuum reach: W0 at the symmetric point, twin, flux budget (C399 measuring tool):vac_budget",
@@ -973,17 +991,6 @@
    "M_inf": 8799193545704567.0,
    "M_s_over_Minf": 0.4275541725378648
   },
-  "U39 SUSY vs inflation scale": {
-   "H_inf": 18358033078149.82,
-   "r_used": 0.0054,
-   "m32_min": 18358033078149.82,
-   "m_stop_min": 38551869464114.625,
-   "r_max_for_Higgs": 1.8685542991608446e-09,
-   "H_barrier": 151302311027.89517,
-   "q_barrier": 121.33346115754439,
-   "r_max_LVS": 3.668027532931319e-07,
-   "litebird_sees": 1.0
-  },
   "U45 LVS closure": {
    "xi": 0.058152269251522566,
    "tau_s": 0.24883273748804535,
@@ -1032,6 +1039,24 @@
    "desi_sigma_DESY5": 1.8644400525756333,
    "desi_sigma_PantheonP": 1.8190147592119676,
    "desi_sigma_Union3": 2.0509170120579525
+  },
+  "U84 neutrino scale, SM at dP3 (LVS Weinberg operator; C430 agent N)": {
+   "m3_eV": 0.00034095928273095914,
+   "Lambda_CC": 8.889862084769037e+16,
+   "Vol_needed_CC": 66132385057.18672,
+   "S_inst_needed": 3.3404861099306085
+  },
+  "U86 proton stability at dP3 (U(1)_5 = 3B; instantons; C430 agent PD)": {
+   "tau_epi_yr": 1e+300,
+   "tau_Knu_yr": 1e+300,
+   "tau_epi_worst_yr": 13809255802868.818
+  },
+  "U87 absolute gauge coupling at the dP3 quiver point (C430 agent NC)": {
+   "alpha_node_inv_sym": 0.43859649122807015,
+   "alpha_node_inv_literal": 2.6315789473684212,
+   "alpha_needed_inv": 42.9,
+   "gauge_gap_factor": 16.302,
+   "gs_needed_literal": 0.023310023310023312
   },
   "U65 blow-up inflation reference lens (C224, not counted)": {
    "blowup_As_ratio": 440.69319661051173,
