@@ -186,3 +186,9 @@ Of the 9 required failures: 3 need a discrete new mechanism (baryogenesis source
 - UPSTREAM 1: dark radiation U48 needs U60's axion output x<0.05, and U60 is itself structural.
 - CANDIDATE-FIX 1: hypercharge, hyperD7_dev 0.387 -> <= 0.20 (x<=0.51), board net -1, nothing broken, robust over 13 vacua and perturbations. Form not identifiable (lens weak).
 - Lens resolution limit (teeth): a constant factor matched inside a window of a few % has p_LE 0.1-0.2 against simple numbers; no single-factor match is evidence. Requirement windows here are one-sided bounds, so the lens identified nothing (all p_LE >= 0.6).
+
+## P29 conflict map (C438 CONFLICTFOLD, `wheel.py foldconflict`) - the 5 conflicts compiled and folded
+- g_s ladder (U86 proton, U87 gauge): lowering g_s breaks U82 flux budget and U45 LVS closure. U82 repairs on its own dial (tadpole room x2 or more). U45 repairs only by shrinking |chi| (x0.07-0.6): a GEOMETRY change, and it breaks n_s. Reading: the low-g_s branch needs a different Calabi-Yau (smaller |chi|) plus more tadpole room - not a number on this host.
+- Volume hold (U39, m32 x50+): breaks Higgs tan-beta, stability, soft scale, window. Stability repairs with seq_power x3 (lens weak); the other three have windows but no clean repair. PARTIAL.
+- Dark energy (U63, w0 above -0.9): U51 growth is a hard BLOCKER - no input of the growth unit repairs it. A rolling field that satisfies U63 must also suppress growth: needs new physics in the growth unit (coupling / clustering), proven at node level.
+- Data guard: one repair asked for m_t x1/2 - measured data, refused (reported only).

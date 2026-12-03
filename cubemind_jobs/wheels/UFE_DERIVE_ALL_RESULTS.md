@@ -309,3 +309,7 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
 ## C436-C437 (3 Dec 2026): node dials + fold loop (engine modes `nodedials`, `foldloop`)
 Method: for each failing light, its own unit's inputs scanned x10^+-3 (pairs if none), IN windows to 1%, simple-form lens with a look-elsewhere guard, fit over 13 vacua, +-5%/+-10% perturbation, full-board confirmation; failures fold back (next candidate, upstream unit, joint constraint).
 Result: 24 STRUCTURAL / 7 MECHANISM-SWITCH / 5 CONFLICT / 1 UPSTREAM / 1 CANDIDATE-FIX (hypercharge: D7 deviation <= 0.20). The g_s ladder is confirmed as a full-board conflict. No requirement has an identifiable simple form (lens weak everywhere). Locks: PREREG_C436_NODEDIALS (+DEV D1-D2), PREREG_C437_FOLDLOOP (+DEV D1-D5).
+
+## C438 (3 Dec 2026): conflict fold (`wheel.py foldconflict`)
+Every C437 conflict compiled as {target + broken lights} and folded at 3 fix points with lens/fit/perturb/full-board checks; data inputs refused, geometry inputs flagged as construction changes.
+Result: PARTIAL 3 (volume hold; proton + gauge g_s branch), PROVEN-CONFLICT 2 (dark-energy scalars vs U51 growth). The g_s ladder closes only with a geometry change (smaller |chi|, U45) plus more tadpole room (U82). Locks: PREREG_C438_CONFLICTFOLD (+DEV D1-D2).

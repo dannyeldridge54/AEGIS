@@ -245,6 +245,7 @@ def run(cmd, *a):
     elif cmd == 'prize': subprocess.run([sys.executable, os.path.join(HERE, 'prize_fold.py')] + list(a))   # C435: Millennium stress test of the fold
     elif cmd == 'fold': subprocess.run([sys.executable, os.path.join(HERE, 'fold_in.py')] + list(a))   # C434: margin laws, quadratization, theory fold-in ('fold theory "lhs = rhs"')
     elif cmd == 'foldloop': subprocess.run([sys.executable, os.path.join(HERE, 'foldloop.py')] + list(a))   # C437: fold in -> lens -> fit -> derive ticket -> perturb -> fold back, every failing light (or the named ones)
+    elif cmd == 'foldconflict': subprocess.run([sys.executable, os.path.join(HERE, 'conflictfold.py')] + list(a))   # C438: every conflict compiled (target + broken set) and folded; run after foldloop
     elif cmd == 'nodedials': subprocess.run([sys.executable, os.path.join(HERE, 'node_dials.py')] + list(a))   # C436: each failing node's own inputs
     elif cmd == 'nodes':   # C432-C434 in one pass: stations (+ twist rings) -> centre solver -> fold-in
         for m in ('node_station.py', 'centre_solver.py', 'fold_in.py', 'eft_stage.py'): subprocess.run([sys.executable, os.path.join(HERE, m)])   # C436: EFT stage last
