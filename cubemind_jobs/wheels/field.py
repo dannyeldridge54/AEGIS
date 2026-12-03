@@ -150,7 +150,7 @@ def strings(master, src, branch):
         from scipy.optimize import brentq as _bq
         _sw = _R['sin2w_MZ'][0]; _run = 11.0*t2_ + (41/6)*t1_   # C430 REFFIX R1
         _fk = lambda k: (1/(k*aG_ + _run))/((1/(k*aG_ + _run)) + 1/_a2) - _sw
-        try: _kn = _bq(_fk, -20, 20) if _fk(-20)*_fk(20) < 0 else float('nan')   # C430: corrected running can need k_Y < 0.01 (nan = no k_Y)
+        try: _kn = _bq(_fk, 0.01, 20) if _fk(0.01)*_fk(20) < 0 else float('nan')   # C430 REF2 N1: physical bracket; nan only without a sign change
         except Exception: _kn = float('nan')
         d['kY_needed'] = _kn
         _need = (_kn - 1.123)*aG_/2; _cyc = dict(tau_s=ts_, tau_b=Vol_**(2/3), **({'knob_tauY': master['knob_tauY']} if master.get('knob_tauY') else {}), **({'tau_fibre_loop': d['tauY_loop_val']} if master.get('tauY_loop') else {})); best_ = (9.9, None)   # C161: a knob cycle joins the available cycles while turned
@@ -238,7 +238,7 @@ def strings(master, src, branch):
         import darkmirror as DM_; _D = DM_.dilations(master['vD_ratio']); master = dict(master, dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'])
         d.update(dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'], dD_h=master['vD_ratio'], LamD_ratio=_D['Lambda_dark']/_D['Lambda_vis'])
     if master.get('dD_p_set') is not None:   # C429 DGP D3: a partial dark copy has its own confining group -> its own dark proton (absent = unchanged)
-        master = dict(master, dD_p=master['dD_p_set']); d['dD_p'] = master['dD_p_set']
+        master = dict(master, dD_p=master['dD_p_set']); d['dD_p'] = master['dD_p_set']; d['LamD_ratio'] = master['dD_p_set']   # C430 REF2 R6: one dark scale
     if master.get('mu_tau_mirror'):   # C335: mu-tau reflection symmetry fixes the neutrino twist: sin^2 theta23 = 1/2, delta_CP = 270 deg
         d['knob_pmns23'] = 0.5; d['knob_nuCP'] = 270.0
     if master.get('hid_balance'):   # C331: hidden condensate at the balance point of the soft and string scales, Lambda = sqrt(m_soft M_s)
@@ -300,7 +300,8 @@ def strings(master, src, branch):
         _M1 = SCB_.MS(Vol, _gsB)*math.exp(-2*math.pi*_tsB); _eps = 3*_M1*0.05e-9/(8*math.pi*174.0**2)   # C430 TIERFIX: SUSY DI bound (8 pi), consistent with g* MSSM
         _th = d['T_rh'] >= max(_M1, 1e9); _nt = d['m_inflaton'] > 2*_M1
         _eta = 1.0 if _th else (7.04*(8/23)*1.5*(d['T_rh']/d['m_inflaton'])*_eps if _nt else 0.0)   # thermal: eta_max reaches eta_obs (C3b thermal_ok); C430: MSSM sphaleron 8/23
-        _mm = d['m32']/math.sqrt(Vol); _Gm = 3*_mm**3/(48*math.pi*2.435e18**2); _Td = (90/(math.pi**2*106.75))**0.25*math.sqrt(_Gm*2.435e18)   # C430 TIERFIX: volume-modulus late entropy
+        _mm = d['m32']/math.sqrt(Vol); _Gm = 3*_mm**3/(48*math.pi*2.435e18**2); _Td = (90/(math.pi**2*106.75))**0.25*math.sqrt(_Gm*2.435e18)
+        if d.get('T_d_moduli'): _Td = d['T_d_moduli']   # C430 REF2 N6: the board's own decay temperature   # C430 TIERFIX: volume-modulus late entropy
         _DB = 1 + (master.get('lepto_phi0') if master.get('lepto_phi0') is not None else 1.0)**2*d['T_rh']/(6*_Td); d['lepto_dilution'] = _DB
         if not _th: _eta = _eta/_DB
         _eo = _REGF()['eta_B'][0]; d['lepto_M1'] = _M1; d['lepto_eta_max'] = _eta
@@ -312,7 +313,7 @@ def strings(master, src, branch):
     d.setdefault('nu_m2_knob', 0.0); d.setdefault('alphaEM_inv_MZ', 0.0); d.setdefault('LamD_ratio', 1.0)
     if master.get('knob_w0'): d['w0_thread'] = master['knob_w0']   # C162: dark energy not from the thread
     if master.get('knob_wa') is not None and master.get('knob_w0'): d['wa_thread'] = master['knob_wa']
-    d['dd_slope_used'] = float(master.get('dd_slope', 1.2)); d['coupled_dphi'] = 0.0; d['coupled_beta'] = float(master.get('dd_beta', 0.0)) if (master.get('coupled_de') or master.get('dark_drift')) else 0.0
+    d['dd_slope_used'] = float(master.get('dd_slope', 1.2)); d['coupled_on'] = 1.0 if (master.get('coupled_de') or master.get('dark_drift')) else 0.0; d['coupled_dphi'] = 0.0; d['coupled_beta'] = float(master.get('dd_beta', -0.066)) if (master.get('coupled_de') or master.get('dark_drift')) else 0.0
     if master.get('coupled_de'):   # C364: the dark energy IS the coupled field (C360-C363): its (w0, wa) as the surveys read them, its own excursion for the scalar axion
         import coupled2 as _Q2
         _p = _Q2.project(_Q2.SHAPE_CODE[int(master.get('dd_shape', 0))], float(master.get('dd_slope', 1.2)), float(master.get('dd_beta', -0.066)), bool(master.get('dd_growing', 0)))

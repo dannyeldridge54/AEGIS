@@ -16,9 +16,11 @@ import u57p as U
 import numpy as np
 from scipy.integrate import solve_ivp
 from scipy.optimize import brentq as _brentq0
+UNSOLVED = [False]
 def brentq(f, a, b, **k):   # C430 main-session guard: no sign change -> the endpoint with the smaller |f| (golden points outside the agent's range)
     fa, fb = f(a), f(b)
-    if fa*fb > 0: return a if abs(fa) < abs(fb) else b
+    if fa*fb > 0:
+        UNSOLVED[0] = True; return a if abs(fa) < abs(fb) else b   # C430 REF2 N4: flagged
     return _brentq0(f, a, b, **k)
 
 HBAR = 6.582e-25; MPL = 1.2209e19; MPbar = 2.435e18; GeV2cm3s = 1.1673e-17; OM_COEF = 2.744e8   # Omega h^2 = 2.744e8 (m/GeV) Y
@@ -220,7 +222,9 @@ if __name__ == '__main__':
 
 def u83r(dD_h=3000.0, dD_p=0.0, xi_D=0.075, M_s_in=1e16, dark_U1_massless=0.0, knob_etaD=0.0, dark_qD_set=0.0):
     """C430 REFFIX U83: agent P patch; S8 light dropped (no dynamics, R5); dNeff OUT above 0.3."""
-    o = u83p(dD_h, dD_p, xi_D, M_s_in, dark_U1_massless, knob_etaD, qD_set=dark_qD_set)
+    UNSOLVED[0] = False; o = u83p(dD_h, dD_p, xi_D, M_s_in, dark_U1_massless, knob_etaD, qD_set=dark_qD_set)
+    if UNSOLVED[0]:   # C430 REF2 N4: an unsolved freeze-out never reads IN
+        for k in ('light_relic_pion', 'light_pi0_BBN'): o[k] = max(o.get(k, 1.0), 1.0)
     o.pop('light_S8', None); o.pop('tau_channels', None)
     if o.get('dNeff_dark', 0.0) > 0.3: o['light_dNeff'] = 2.0
     import cores_c as _C   # C430 CORES: real sigma/m (natural scattering length), not the unitarity ceiling

@@ -20,7 +20,7 @@ import os, sys, math, functools
 import numpy as np
 from scipy.integrate import solve_ivp
 from scipy.optimize import fsolve
-WHEELS = '/home/claude/wheels_repo/cubemind_jobs/wheels'
+WHEELS = os.path.dirname(os.path.abspath(__file__))   # C430 REF2 N10
 if WHEELS not in sys.path: sys.path.insert(0, WHEELS)
 import coupled as Q          # read-only import: constants h, Oc, Ob, Or, NI
 import coupled2 as Q2
@@ -99,12 +99,11 @@ def test():
 if __name__ == '__main__': test()
 
 @functools.lru_cache(maxsize=256)
-def u85(coupled_beta=0.0, dd_slope_used=1.2):
-    """C430 U85 (PREREG_C430_TIERFIX): coupled-field growth x U48 condensation factor (0.8269/0.832) vs DES Y6; CMB bound |beta| < 0.073 (2611.12792)."""
-    b = float(coupled_beta or 0.0); L = {0: 0.0, 1: 1.0, 2: 2.0}
-    if b == 0.0: S = 0.8269; pull = (S - 0.789)/0.012
-    else:
-        r = s8_coupled(b, float(dd_slope_used or 1.2), cmb_anchored=True); S = float(r['S8'])*0.8269/0.832; pull = (S - 0.789)/0.012
+def u85(coupled_beta=0.0, dd_slope_used=1.2, coupled_on=0.0):
+    """C430 U85 (TIERFIX, REF2 N2): rail off -> light IN by construction (U48 carries S8); rail on -> the coupled background always (continuous at beta -> 0) x U48 condensation factor vs DES Y6; CMB bound |beta| < 0.073."""
+    b = float(coupled_beta or 0.0)
+    if not coupled_on: return dict(S8_coupled=0.8269, light_S8_coupled=0.0, light_beta_CMB=0.0)
+    r = s8_coupled(b if b else 1e-9, float(dd_slope_used or 1.2), cmb_anchored=True); S = float(r['S8'])*0.8269/0.832; pull = (S - 0.789)/0.012
     lS = 0.0 if abs(pull) <= 2 else (1.0 if abs(pull) <= 3 else 2.0)
     lB = 0.0 if abs(b) <= 0.073 else (1.0 if abs(b) <= 0.1 else 2.0)
     return dict(S8_coupled=S, light_S8_coupled=lS, light_beta_CMB=lB)

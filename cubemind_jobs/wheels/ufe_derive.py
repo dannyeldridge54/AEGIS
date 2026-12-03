@@ -606,14 +606,17 @@ def d_C3b(ctx):
     import ufe_engine as UE, field as FD
     v = _vac(ctx); cwd = os.getcwd(); os.chdir(UE.ROOT)
     try:
-        g, dd, der, src, where, Fm = FD.wire(UE.LEAD_CAND, over={'W0': v['W0'], 'g_s': v['gs'], 'W0_from': 'flux'})
+        _ov = dict(ctx.get('_over') or {}); g, dd, der, src, where, Fm = FD.wire(UE.LEAD_CAND, over=dict(_ov, W0=v['W0'], g_s=v['gs'], W0_from='flux'))   # C430 REF2 N3: same over as the board
     finally: os.chdir(cwd)
     T, mphi = {**dd, **der}.get('T_rh'), {**dd, **der}.get('m_inflaton')
+    _bd = {**dd, **der}
     M1 = ((ctx.get('B4') or {}).get('values') or d_B4(ctx)['values'])['M_R']; vu = 174.0
-    eps = 3 * M1 * 0.05e-9 / (16 * math.pi * vu ** 2)
+    eps = 3 * M1 * 0.05e-9 / (8 * math.pi * vu ** 2)   # C430 REF2 N3: SUSY DI, as the board rail
     thermal = bool(T and T >= max(M1, 1e9))
     nonth = bool(mphi and mphi > 2 * M1)
-    eta = 7.04 * (28 / 79) * 1.5 * (T / mphi) * eps if (T and mphi and nonth) else 0.0
+    eta = 7.04 * (8 / 23) * 1.5 * (T / mphi) * eps if (T and mphi and nonth) else 0.0
+    if _bd.get('lepto_eta_max') is not None: eta = _bd['lepto_eta_max']   # board rail (incl. modulus dilution) when it is on
+    elif eta and _bd.get('T_d_moduli'): eta = eta / (1 + (_ov.get('lepto_phi0') if _ov.get('lepto_phi0') is not None else 1.0) ** 2 * T / (6 * _bd['T_d_moduli']))   # same dilution
     st = 'PASS' if thermal or eta >= 6.1e-10 else ('EDGE' if eta >= 6.1e-10 / 3 else 'FAIL')
     return dict(status=st, values=dict(T_rh=T, m_inflaton=mphi, M1=M1, eps_max=eps, thermal_ok=thermal, nonthermal_kinematic=nonth, eta_B_max=eta),
                 note=f'SERAPIS reheating T_rh {T:.1e} GeV vs M1 = {M1:.1e} GeV: thermal leptogenesis ' + ('works' if thermal else 'closed (T_rh < M1)')

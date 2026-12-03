@@ -1,27 +1,20 @@
-import sys, numpy as np, math, json
-sys.path.insert(0, '/tmp/claude-0/agentS')
+import json, math, time, numpy as np, sys
 from multiprocessing import Pool
-def pt(a):
-    b, s = a
-    import s8_coupled as S, coupled2 as Q2
-    try:
-        w = Q2.project('exp', s, b, False)
-        if not w: return None
-        r = S.s8_coupled(b, s); ra = S.s8_coupled(b, s, cmb_anchored=True)
-    except Exception as e: return None
-    # DESI DR2 + CMB + DES-Dovekie (registry DESI_w0wa_DESDovekie): centre (-0.803,-0.72), sig (0.054,0.21), rho -0.59
-    c = np.array([-0.803, -0.72]); sg = np.array([0.054, 0.21]); C = np.array([[sg[0]**2, -0.59*sg[0]*sg[1]], [-0.59*sg[0]*sg[1], sg[1]**2]])
-    d = np.array([w['w0e'], w['wae']]) - c; chi2 = float(d @ np.linalg.solve(C, d))
-    return dict(beta=b, slope=s, w0=w['w0e'], wa=w['wae'], chi2_desi=chi2, S8=r['S8'], S8_cmb=ra['S8'], dln_mc=r['dln_mc'])
+sys.path.insert(0, '/tmp/claude-0/agentCA'); import coupled_anchored as CA
+def f(bl):
+    try: return CA.ca(*bl)
+    except Exception as e: return dict(beta=bl[0], lam=bl[1], ok=False, verdict='ERR ' + repr(e)[:80])
 if __name__ == '__main__':
-    grid = [(round(b, 4), round(s, 3)) for b in np.linspace(-0.12, 0.12, 25) for s in np.linspace(0.2, 2.2, 21)]
-    with Pool() as P: out = [o for o in P.map(pt, grid, chunksize=4) if o]
-    json.dump(out, open('/tmp/claude-0/agentS/scan.json', 'w'), indent=0)
-    ok = [o for o in out if o['chi2_desi'] < 6.18]   # 2-sigma, 2 dof
-    print(len(out), 'points;', len(ok), 'within DESI 2 sigma (2 dof)')
-    for o in sorted(ok, key=lambda o: o['chi2_desi'])[:25]: print({k: round(v, 4) for k, v in o.items()})
-    hit = [o for o in ok if 0.785 <= o['S8_cmb'] <= 0.805 and abs(o['beta']) <= 0.073]
-    print('DESI-2sig & |beta|<=0.073 & S8_cmb in [0.785,0.805]:', len(hit))
-    for o in hit: print({k: round(v, 4) for k, v in o.items()})
-    hit2 = [o for o in ok if 0.785 <= o['S8_cmb'] <= 0.805]
-    print('DESI-2sig & S8_cmb in band (any beta):', len(hit2)); [print({k: round(v, 4) for k, v in o.items()}) for o in hit2[:15]]
+    t = time.time(); CA.test()
+    B = np.round(np.linspace(-0.1, 0.1, 41), 4); Ls = sorted(set(np.round(np.linspace(0.3, 2.5, 23), 4).tolist() + [2/math.sqrt(3), 1/math.sqrt(3)]))
+    pts = [(float(b), float(l)) for l in Ls for b in B]
+    with Pool(2) as P: res = P.map(f, pts, chunksize=8)
+    ok = [r for r in res if r.get('ok')]
+    joint = [r for r in ok if r['verdict'].startswith('JOINT')]
+    desi_beta = [r for r in ok if r['light_desi'] == 0 and r['light_beta'] == 0]
+    best = min(desi_beta, key=lambda r: r['S8']) if desi_beta else None
+    summ = dict(n=len(pts), n_ok=len(ok), n_joint=len(joint), n_desiIN_betaIN=len(desi_beta), S8_min_overall=min(r['S8'] for r in ok), S8_max_overall=max(r['S8'] for r in ok),
+                best_S8_in_desi_beta_region=best, joint=joint, seconds=round(time.time() - t, 1),
+                theta_ref=CA.THETA_REF, zstar=CA.ZSTAR, ref=CA._ref())
+    json.dump(dict(summary=summ, points=res), open('/tmp/claude-0/agentCA/scan.json', 'w'), indent=1, default=float)
+    print(json.dumps({k: v for k, v in summ.items() if k not in ('joint',)}, indent=1, default=float)[:3000])
