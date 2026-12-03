@@ -9,8 +9,8 @@ import foldloop as FL, foldall as FA
 OUT = os.path.join(HERE, 'cloud_runs/C442_simplifold.json')
 PP = os.path.join(HERE, 'cloud_runs/C440_pairpress.json')
 
-def grid(v):
-    if float(v).is_integer() and 0 <= v <= 10: return [float(i) for i in range(0, int(max(3, v + 2)) + 1)]   # C447 D2
+def grid(v, name=None):
+    if FL.is_discrete(v, name): return [float(i) for i in range(0, int(max(3, v + 2)) + 1)]   # C447 D3
     if abs(v) < 1e-6: return [s*x for s in (1, -1) for x in (1e-3, 1e-2, 0.03, 0.1, 0.3, 1.0, 3.0)]   # C444 ZEROGRID
     return [v*10**e for e in np.arange(-3, 3 + 1e-9, 0.25)]
 
@@ -21,7 +21,7 @@ def edges(residue, V):
         for j in FL.inputs(c, f):
             v = V.get(j)
             if not FL.isnum(v): continue
-            if any(FL.call(c, f, {j: x}) not in (base, None, 'ERR') for x in grid(float(v))): E[f].add(j)
+            if any(FL.call(c, f, {j: x}) not in (base, None, 'ERR') for x in grid(float(v), j)): E[f].add(j)
     return E
 
 class UF:

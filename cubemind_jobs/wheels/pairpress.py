@@ -8,8 +8,8 @@ import foldloop as FL, foldall as FA
 OUT = os.path.join(HERE, 'cloud_runs/C440_pairpress.json')
 ES = [e for e in np.arange(-3, 3 + 1e-9, 0.5)]
 
-def g13(v):
-    if float(v).is_integer() and 0 <= v <= 10: return [float(i) for i in range(0, int(max(3, v + 2)) + 1)]   # C447 D2
+def g13(v, name=None):
+    if FL.is_discrete(v, name): return [float(i) for i in range(0, int(max(3, v + 2)) + 1)]   # C447 D3
     if abs(v) < 1e-6: return [0.0] + [s*x for s in (1, -1) for x in (1e-3, 1e-2, 0.03, 0.1, 0.3, 1.0, 3.0)]   # C444 ZEROGRID
     return [v*10**e for e in ES]
 
@@ -21,8 +21,8 @@ NAME = {0.0: 'IN', 1.0: 'EDGE', 2.0: 'OUT'}
 def _pair_job(args):
     unit, j, k, V, fails = args
     c = FL.ctx(*FL.LEAD); n = c['units'][unit]; w = c['B'].wheels[n]; ins, _ = c['B']._io(n); best = {}
-    for vj in g13(float(V[j])):
-        for vk in g13(float(V[k])):
+    for vj in g13(float(V[j]), j):
+        for vk in g13(float(V[k]), k):
             try: out = w.fn(**{i: ({j: vj, k: vk}).get(i, V.get(i)) for i in ins})
             except Exception: continue
             cc = cost(vj, V[j]) + cost(vk, V[k])

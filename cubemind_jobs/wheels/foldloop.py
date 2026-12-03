@@ -1,7 +1,7 @@
 """C437 FOLDLOOP (PREREG_C437_FOLDLOOP): fold in -> lens -> fit -> derive ticket -> perturb -> fold back, for every failing light.
 Engine capability: `python wheel.py foldloop [light ...]` (or `python foldloop.py teeth`).
 Labels: nothing here is DERIVED. CANDIDATE-FIX = a requirement with a simple form that fits across vacua and survives perturbation."""
-import os, sys, json, math, time, itertools, warnings
+import os, sys, json, math, time, itertools, warnings, re
 from functools import lru_cache
 from fractions import Fraction
 import numpy as np
@@ -53,14 +53,21 @@ def inputs(c, key):
 def isnum(v): return isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(float(v))
 
 # ---------------- STEP 1 fold: IN windows
-def grid(v0, step=0.25):
-    if float(v0).is_integer() and 0 <= v0 <= 10: return [float(i) for i in range(0, int(max(3, v0 + 2)) + 1) if i != v0], False   # C447 D2: integer selectors
+SEL_RX = re.compile(r'(model|mechanism|_set|switch|circulant|channel|pairs|^n[A-Z_]|^N_|_on$)')
+def is_discrete(v0, name=None):
+    if not float(v0).is_integer(): return False
+    if 0 <= v0 <= 3: return True
+    disc = getattr(DOMAIN.mod, 'DISCRETE', set()) if DOMAIN is not None else set()
+    return 0 <= v0 <= 10 and name is not None and (name in disc or bool(SEL_RX.search(name)))
+
+def grid(v0, step=0.25, name=None):
+    if is_discrete(v0, name): return [float(i) for i in range(0, int(max(3, v0 + 2)) + 1) if i != v0], False   # C447 D3
     if abs(v0) < 1e-6: return [s*x for s in (1, -1) for x in (1e-3, 1e-2, 0.03, 0.1, 0.3, 1.0, 3.0)], False   # C444 ZEROGRID
     es = set(np.round(np.arange(-3, 3 + 1e-9, step), 6)) | set(np.round(np.arange(-0.5, 0.5 + 1e-9, 0.02), 6))   # C447 D1: fine band x0.32..x3.2
     return [v0*10**e for e in sorted(es) if abs(e) > 1e-12], True
 
 def window(c, key, inp, v0, over0=None):
-    over0 = over0 or {}; g, mult = grid(v0); pts = sorted(g + [v0])
+    over0 = over0 or {}; g, mult = grid(v0, name=inp); pts = sorted(g + [v0])
     ls = [call(c, key, dict(over0, **{inp: v})) for v in pts]
     ins = [i for i, l in enumerate(ls) if l == 'IN']
     if not ins: return None

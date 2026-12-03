@@ -34,7 +34,7 @@ def rings(adj, n, kmax=9):
 def _unit_scan(args):
     u, inp, Vsub, lights = args
     c = FL.ctx(*FL.LEAD); n = c['units'][u]; w = c['B'].wheels[n]; ins = c['B']._io(n)[0]
-    v0 = Vsub[inp]; g, mult = FL.grid(float(v0)); pts = sorted(set(g) | {float(v0)})
+    v0 = Vsub[inp]; g, mult = FL.grid(float(v0), name=inp); pts = sorted(set(g) | {float(v0)})
     states = {k: [] for k in lights}
     for v in pts:
         try: o = w.fn(**{i: (v if i == inp else Vsub.get(i)) for i in ins})
@@ -88,7 +88,7 @@ def back_push(c, var, window):
     for j in ins:
         v0 = c['V'].get(j)
         if not FL.isnum(v0): continue
-        g, _ = FL.grid(float(v0)); ok = []
+        g, _ = FL.grid(float(v0), name=j); ok = []
         for v in sorted(set(g) | {float(v0)}):
             try: x = w.fn(**{i: (v if i == j else c['V'].get(i)) for i in ins}).get(var)
             except Exception: continue
