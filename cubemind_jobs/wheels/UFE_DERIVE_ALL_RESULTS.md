@@ -149,3 +149,10 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   scalar axion, scalar dark energy); RAIL sfermion_channel + DIAL p 0.57 clear extra radiation + moduli axion DR. Pressed: n_s PASS, chi^2 29.6/29 (p 0.43), eta_B PASS, uplift PASS.
   Dials are assumptions (labelled); master unchanged. Not moved by any mechanism the engine has (19): R1 flavour 6 (knob_kappa with flavour_vev does not clear them),
   R3 hypercharge 3, baryogenesis 2 (knob_cpAD, AD_cut_winding do not), moduli split, hidden EFT, dark plasma, Li7, S8 (DES), LVS barrier, IGMF, COBE (blow-up lens).
+- **DHIGGS** (PREREG_C429_DHIGGS): the modulus's dark Higgs channel now follows the chosen dark copy (partial copy: no dark Higgs; mirror: unchanged, control PASS).
+  U60:moduli_split goes IN -> **18 OUT** at the TARGET3 point (coupled-field dark energy, sfermion channel + p 0.57, partial dark SU(3) n_f 4 r 3000). This one is a
+  derivation (consistency with D6), not a dial.
+  Remaining 18 and the next derivation each needs: R1 flavour 6 (Kahler-side hierarchy from the dP3 blow-up - the quiver has no quartic loops, C148);
+  R3 hypercharge 3 (k_Y 1.123 is the minimum over the 12 dP3 hypercharge embeddings; needs blow-up/D7 U(1) mixing with real divisor volumes of a723);
+  baryogenesis 2 (wire the C3b leptogenesis route onto the board as a rail: CP-phase fraction from eta_max); hidden EFT, dark plasma (partial-copy dark-atom model);
+  Li7, S8 (data tensions, R7); LVS barrier, IGMF, COBE (blow-up lens).
