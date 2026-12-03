@@ -312,10 +312,10 @@
   "checked 2026-11-30: NuFIT 6.0 still the latest global fit found"
  ],
  "dm21": [
-  7.5e-05,
-  1.2e-06,
-  "JUNO first data (59 d), arXiv:2511.14593, normal ordering (was NuFIT 6.0 7.49+-0.19; 207-day dm21 not yet checked)",
-  "2025-11"
+  7.388e-05,
+  7.8e-07,
+  "JUNO 207 d, arXiv:2609.37895 (C429 refresh agent D, same kind as 59 d entry)",
+  "2026-09"
  ],
  "dm3l": [
   0.002534,
@@ -665,11 +665,10 @@
   "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): still the best bound"
  ],
  "sin2w_MZ": [
-  0.23129,
-  4e-05,
-  "PDG 2024 Electroweak review, MSbar sin^2 theta_W(M_Z)",
-  "2024",
-  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): PDG value unchanged at this precision"
+  0.23122,
+  6e-05,
+  "PDG RPP 2026 electroweak review Table 10.2 (C429 refresh agent D)",
+  "2026"
  ],
  "alpha2_inv_MZ": [
   29.59,
@@ -920,5 +919,60 @@
   "Planck + ACT DR6 + SPT-3G combined CMB, quoted in the 2026 S8 review arXiv:2602.12238 (+0.012/-0.013, symmetrised)",
   "2026-02",
   "added 2026-12-03 (web search); S8_Planck kept as the reference the lights use"
+ ],
+ "dm21_prev": [
+  7.5e-05,
+  1.2e-06,
+  "JUNO first data (59 d), arXiv:2511.14593, normal ordering (was NuFIT 6.0 7.49+-0.19; 207-day dm21 not yet checked)",
+  "2025-11"
+ ],
+ "sin2w_MZ_prev": [
+  0.23129,
+  4e-05,
+  "PDG 2024 Electroweak review, MSbar sin^2 theta_W(M_Z)",
+  "2024",
+  "checked 2026-11-30 (from knowledge, not re-searched - C199 referee R5): PDG value unchanged at this precision"
+ ],
+ "omega_b_alt": [
+  0.022381,
+  9.3e-05,
+  "CMB-SPA (SPT-3G D1 + Planck + ACT), 2506.20707 Table 1; different combination - not switched",
+  "2025-06"
+ ],
+ "eta_B_alt": [
+  6.13e-10,
+  2.5e-12,
+  "from omega_b_alt; not switched",
+  "2025-06"
+ ],
+ "s2th13_alt": [
+  0.02248,
+  0.00057,
+  "NuFIT 6.1 (IC24+SK) via 2608.19691; data-variant change - not switched",
+  "2025-11"
+ ],
+ "s2th23_alt": [
+  0.47,
+  0.0155,
+  "NuFIT 6.1 (IC24+SK) via 2608.19691; data-variant change - not switched",
+  "2025-11"
+ ],
+ "dm3l_alt": [
+  0.002509,
+  2.6e-05,
+  "JUNO 207 d single experiment, 2609.37895 - not switched",
+  "2026-09"
+ ],
+ "delta_CP_alt": [
+  -148.0,
+  31.0,
+  "NuFIT 6.1 global (212 +26/-36 deg) - for information",
+  "2025-11"
+ ],
+ "IGMF_lower_G_alt": [
+  2e-17,
+  0.0,
+  "conservative bound 2506.22285v2 (revised 2026-03), ~35x weaker - not switched",
+  "2026-03"
  ]
 }

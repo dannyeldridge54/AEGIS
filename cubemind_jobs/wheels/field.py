@@ -321,12 +321,13 @@ def strings(master, src, branch):
     # provenance threads
     d['vol_stab_inf'] = 1.0 if (master.get('infl_vol_coupling') and 3*(master.get('beta_vol') or 1.0) > 1) else 0.0   # C429 VOLSTAB
     d['dark_higgs_pairs'] = 0.0 if master.get('dark_copy') == 'partial' else -1.0   # C429 DHIGGS: a partial dark copy has no dark Higgs (-1 = mirror: as many as ours)
+    d['dark_U1_massless'] = float(master.get('dark_U1_massless') or 0.0)   # C429 AGENTS: U83 rail (0 = Stueckelberg U(1) at M_s)
     d['W0_explicit'] = 1.0 if master.get('W0_from') == 'flux' else 0.0
     d['dN_base'] = 0.0 if src.get('psi_massive', 1.0) >= 0.5 else 0.134
     return d
 
 KNOB_ARGS = ('knob_btau', 'knob_ckm12', 'knob_ckm23', 'knob_ckm13', 'knob_ckmd', 'knob_pmns12', 'knob_pmns13', 'knob_pmns23', 'knob_nuCP', 'knob_beta', 'knob_W0flux', 'knob_NO3',
-             'knob_EWSB', 'knob_M1', 'knob_hid', 'knob_n_dark', 'knob_Li7', 'knob_OmegaL', 'knob_S8', 'knob_zGM', 'knob_zD', 'knob_B', 'knob_mgD')
+             'knob_EWSB', 'knob_M1', 'knob_hid', 'knob_n_dark', 'knob_Li7', 'knob_OmegaL', 'knob_S8', 'knob_zGM', 'knob_zD', 'knob_B', 'knob_mgD', 'knob_etaD')
 ROLE_ORDER = ('master', 'registry', 'geometry', 'string', 'inherited', 'assumption', 'target', 'constant', 'inert', 'UNWIRED')
 _SRC = {}
 def wire(cand, quiet=False, over=None):

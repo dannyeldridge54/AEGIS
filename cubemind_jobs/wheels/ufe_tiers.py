@@ -5,7 +5,7 @@ LEAD = dict(W0=3.7894692544082362, g_s=0.10649071257958663, W0_from='flux')
 DARK = dict(vD_ratio=3000.0, dD_p_set=3460.0, xi_D=0.075, dark_mismatch=None)
 RAILS = dict(baryo_mech='lepto', coupled_de=1.0, tauY_loop=1.0)
 NATURAL = dict(infl_vol_coupling=1.0, sfermion_channel=1.0, p=0.57, thread_amp=0.01, dd_beta=-0.2, dd_slope=1.5)
-KNOBS = dict(knob_Li7=3.0, knob_S8=0.01, knob_mgD=0.01, knob_B=1e-15, fermion_model=7.0)
+KNOBS = dict(knob_Li7=3.0, knob_S8=0.01, knob_mgD=0.01, knob_B=1e-15, fermion_model=8.0)
 TIERS = {'DERIVED': dict(LEAD, **DARK), 'RAILS': dict(LEAD, **DARK, **RAILS), 'NATURAL': dict(LEAD, **DARK, **RAILS, **NATURAL),
          'CONDITIONAL': dict(LEAD, **DARK, **RAILS, **NATURAL, **KNOBS)}
 LABEL = {'DERIVED': 'derivations and board fixes only', 'RAILS': '+ leptogenesis, coupled-field dark energy, hypercharge on the K3 fibre (R = 1)',
@@ -58,9 +58,11 @@ def d_EXTRAS(ctx):
     m_st = (2.34e14 * math.sqrt(6.74e4 / Vol), 5.7e12 * math.sqrt(6.74e4 / Vol))   # 1103.3705 eq 2.15: isotropic .. max anisotropy (GeV), or exactly 0
     B_hel = (4e-13, 1e-12)                                 # agent: helical field from reheating, eps_rh = 0.1 (needs phi F Ftilde to U(1)_Y + gauge preheating)
     return dict(status='ESTIMATE', values=dict(H_barrier_est=Hb_est, H_barrier_exact_range=Hb_exact, r_max_LVS_exact=2e-11, dark_photon_stueckelberg_GeV=m_st,
-                dark_photon_window_eV=(4e-14, 1.3e7), IGMF_helical_G=B_hel, IGMF_needed_G=1.6e-15),
+                dark_photon_window_eV=(4e-14, 1.3e7), IGMF_helical_G=B_hel, IGMF_needed_G=1.6e-15,
+                loop_alpha_derived=0.5, tau_f_band={R_: round((764.5*R_)**(2/3), 1) for R_ in (0.004, 0.045, 1.0, 2.0)}, volstab_beta_tau_b=(0.150, 0.742), volstab_mV_over_H=6.0,
+                flavour_rail_predicts=0, M8_ordering='FAIL (r_d 0.0068 < r_u 0.0098)', ct_conditional=(0.00385, 0.00368)),
                 note=f'LVS barrier: estimate {Hb_est:.1e} GeV, exact (uplifted) {Hb_exact[0]:.1e}-{Hb_exact[1]:.1e} GeV (r_max ~2e-11); dark photon Stueckelberg 0 or '
-                     f'{m_st[1]:.1e}-{m_st[0]:.1e} GeV (window 4e-14 eV - 13 MeV: blocked); helical IGMF at reheating {B_hel[0]:.0e}-{B_hel[1]:.0e} G vs 1.6e-15 needed (conditional)')
+                     f'{m_st[1]:.1e}-{m_st[0]:.1e} GeV (window 4e-14 eV - 13 MeV: blocked); helical IGMF at reheating {B_hel[0]:.0e}-{B_hel[1]:.0e} G vs 1.6e-15 needed (conditional); loop alpha 1/2 DERIVED, tau_f 2-133 over R 0.004-2 (CONDITIONAL); VOLSTAB beta*tau_b 0.15-0.74 (tuned); dP flavour rail 0/15, M8 ordering FAIL')
 
 STAGES = [('EXTRAS', 'agent rails as reported values (barrier, dark photon, IGMF)', d_EXTRAS), ('RADMASS', 'radiative light-family masses (estimate)', d_RADMASS), ('TIERS', 'the four tiers: derived / rails / natural / conditional', d_TIERS)]
 if __name__ == '__main__':

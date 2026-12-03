@@ -144,18 +144,25 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "IN",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 107,
-   "EDGE": 13,
-   "OUT": 24
+   "IN": 111,
+   "EDGE": 14,
+   "OUT": 26
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "e121baf20b06"
+  "hash": "4277b4a85e14"
  },
  "lead": {
   "lights": {
@@ -302,18 +309,25 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "IN",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 108,
-   "EDGE": 12,
-   "OUT": 24
+   "IN": 112,
+   "EDGE": 13,
+   "OUT": 26
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "70680bd75c4d"
+  "hash": "6e8848311a12"
  },
  "lead_dark": {
   "lights": {
@@ -460,18 +474,25 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "IN",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 108,
-   "EDGE": 13,
-   "OUT": 23
+   "IN": 112,
+   "EDGE": 14,
+   "OUT": 25
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "14e05c1aad19"
+  "hash": "636ad86ccaf2"
  },
  "derived_record": {
   "lights": {
@@ -618,18 +639,25 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "IN",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 116,
-   "EDGE": 14,
-   "OUT": 14
+   "IN": 120,
+   "EDGE": 15,
+   "OUT": 16
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "4c72e983bb20"
+  "hash": "509d05bc1348"
  },
  "cond": {
   "lights": {
@@ -776,18 +804,25 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "IN",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 122,
-   "EDGE": 15,
-   "OUT": 7
+   "IN": 126,
+   "EDGE": 16,
+   "OUT": 9
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "731ae946c403"
+  "hash": "f5ca975aee12"
  },
  "below_cliff": {
   "lights": {
@@ -934,12 +969,19 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "IN",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 102,
-   "EDGE": 15,
-   "OUT": 27
+   "IN": 106,
+   "EDGE": 16,
+   "OUT": 29
   },
   "guard": [
    "U29:N_roll=inf",
@@ -949,7 +991,7 @@
    "U4:pull_running_ACT=nan",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "f4497a89b76a"
+  "hash": "7e5bb67fcb92"
  },
  "island": {
   "lights": {
@@ -1096,12 +1138,19 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "IN",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 101,
-   "EDGE": 15,
-   "OUT": 28
+   "IN": 105,
+   "EDGE": 16,
+   "OUT": 30
   },
   "guard": [
    "U29:N_roll=inf",
@@ -1111,7 +1160,7 @@
    "U4:pull_running_ACT=nan",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "a3a01cefa727"
+  "hash": "f028ffbbc008"
  },
  "n85": {
   "lights": {
@@ -1258,18 +1307,25 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "IN",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 108,
-   "EDGE": 12,
-   "OUT": 24
+   "IN": 112,
+   "EDGE": 13,
+   "OUT": 26
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "a6e840a8d5a8"
+  "hash": "b8bc9053899a"
  },
  "n110": {
   "lights": {
@@ -1416,18 +1472,25 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "IN",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 108,
-   "EDGE": 12,
-   "OUT": 24
+   "IN": 112,
+   "EDGE": 13,
+   "OUT": 26
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "70680bd75c4d"
+  "hash": "6e8848311a12"
  },
  "dark_r_low": {
   "lights": {
@@ -1573,19 +1636,26 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "OUT",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 101,
-   "EDGE": 12,
-   "OUT": 30
+   "IN": 104,
+   "EDGE": 13,
+   "OUT": 33
   },
   "guard": [
    "U56:dark_neutron_lifetime_s=inf",
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "3c14c69dadbf"
+  "hash": "b811ea520829"
  },
  "mirror": {
   "lights": {
@@ -1732,18 +1802,25 @@
    "U82:vac_budget": "EDGE",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "IN",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 106,
-   "EDGE": 13,
-   "OUT": 25
+   "IN": 110,
+   "EDGE": 14,
+   "OUT": 27
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "ac1001de2070"
+  "hash": "e82138b60c4c"
  },
  "tier_DERIVED": {
   "lights": {
@@ -1890,18 +1967,25 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "IN",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 108,
-   "EDGE": 13,
-   "OUT": 23
+   "IN": 112,
+   "EDGE": 14,
+   "OUT": 25
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "14e05c1aad19"
+  "hash": "636ad86ccaf2"
  },
  "tier_RAILS": {
   "lights": {
@@ -2048,18 +2132,25 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "IN",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 116,
-   "EDGE": 13,
-   "OUT": 15
+   "IN": 120,
+   "EDGE": 14,
+   "OUT": 17
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "952fa0e334fe"
+  "hash": "8ed192c20ae2"
  },
  "tier_NATURAL": {
   "lights": {
@@ -2206,18 +2297,25 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "IN",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 120,
-   "EDGE": 14,
-   "OUT": 10
+   "IN": 124,
+   "EDGE": 15,
+   "OUT": 12
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "25d21b217c35"
+  "hash": "29b1078e96bf"
  },
  "tier_CONDITIONAL": {
   "lights": {
@@ -2260,14 +2358,14 @@
    "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "IN",
-   "U42:PMNS": "OUT",
+   "U42:PMNS": "IN",
    "U42:b_tau": "IN",
    "U42:down_masses": "IN",
    "U42:fcontrol": "IN",
-   "U42:lepton_masses": "OUT",
+   "U42:lepton_masses": "IN",
    "U42:nu_CP": "IN",
-   "U42:nu_split": "OUT",
-   "U42:up_masses": "OUT",
+   "U42:nu_split": "IN",
+   "U42:up_masses": "IN",
    "U43:electron_EDM": "IN",
    "U43:muon_g_2": "IN",
    "U43:muon_mu_e_gamma": "IN",
@@ -2364,17 +2462,24 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
+   "U83:S8": "IN",
+   "U83:cluster": "IN",
+   "U83:cores": "OUT",
+   "U83:dNeff": "IN",
+   "U83:pi0_BBN": "OUT",
+   "U83:plasma": "IN",
+   "U83:relic": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 125,
-   "EDGE": 14,
-   "OUT": 5
+   "IN": 133,
+   "EDGE": 15,
+   "OUT": 3
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "fe38a42cb8d3"
+  "hash": "db88ca277469"
  }
 }

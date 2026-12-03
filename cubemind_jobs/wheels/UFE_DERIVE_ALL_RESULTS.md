@@ -223,3 +223,13 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   **CONDITIONAL 5** (+ knobs and the fitted SM-at-dP3 texture M7). The TIERS stage now computes these every run.
 - **M7** (FITTED, PREREG_C429_M7_TIERS): SM-at-dP3 texture without the Pati-Salam relations (own lepton and neutrino vectors, 27 parameters): first Nelder-Mead fit
   chi^2 178 (stuck - 27 dimensions); down masses move IN; a trust-region refit is running.
+
+## C429 agents round (3 Dec 2026, lock PREREG_C429_AGENTS)
+- **M8 (one blow-up per sector):** chi^2 0 with 29 params on 15 anchors - fitted, not predictive. Locked ordering test r_u < r_d < r_e **FAILS** (r_u 0.0098, r_d 0.0068, r_e 0.31). Enters CONDITIONAL as fermion_model 8: CONDITIONAL tier now 1 OUT (was 5).
+- **Flavour geometry (agent G2):** the dP texture's 2nd/3rd mass ratio is set by r AND the Higgs-VEV direction; the fits carry the hierarchy in the Higgs alignment. dP_higgsing_flavour rail predicts 0/15. Literature has no one-curve-per-sector rule; LVS D-terms set r = 0 by default (0810.5660). One conditional prediction: r_u = Vol^-1/2 with Y_H = 0 gives c/t 0.00385 vs 0.00368 (M_Z value; running not done) - lockable next.
+- **Loop ratio (agent R):** base coefficient alpha = 1/2 DERIVED (k = D_b^2 D_f = 2). tau_f = (g_s^2 V R)^(2/3), R not fixed by literature: tau_f 2-133 (CONDITIONAL).
+- **VOLSTAB (agent R):** sequestering alone BLOCKED (runaway); beta coupling works at beta*tau_b = 1/3 (m_V/H = 6), window 0.15-0.74 - tuned, CONDITIONAL.
+- **Partial dark copy, U83 (agent K), new on the board:** DM = asymmetric 3.2 TeV dark baryons (thermal freeze-out fails, symmetric part 3e-5); needs knob n_BD/n_b = 1.5e-3 (relic EDGE). Cores OUT (sigma/m 3e-5 cm^2/g at the unitarity ceiling). Plasma IN for neutral DM. Dark pi0 lifetime 5e27 s at M_s 3e15 -> **pi0_BBN OUT** unless M_s <~ 3e8 GeV or another portal (new open problem). Flag: board dD_p 3460 vs darkmirror running kappa ~11 - inconsistent, left as is.
+- **Registry refresh (agent D):** switched dm21 -> JUNO 207 d 7.388(78)e-5, sin2w_MZ -> PDG 2026 0.23122(6). Added *_alt (not switched): omega_b CMB-SPA, s2th13/s2th23 NuFIT 6.1, dm3l JUNO, delta_CP NuFIT 6.1, IGMF conservative 2e-17 G. Details cloud_runs/C429/REFRESH_agentD.md.
+- **LANDSCAPE stage:** 480 points (48 vacua x 2 dark contents x 5 r): separability residual 0.47 OUT (sides nearly independent); lights by side vacuum 13, dark 3, both 4, fixed 8; co-flip blocks: {flavour 6 + Li7 + IGMF} (move together), {n_s, sin2w, extra radiation, moduli DR}, {asymmetry pair}; one volume cliff Vol 2.9e4 -> 4.0e4 (17 -> 13 OUT); best 10 OUT at the lead (dark r = 1000).
+- Goldens re-snapped under this lock (U83 lights added; tier_CONDITIONAL uses M8).
