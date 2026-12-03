@@ -913,5 +913,12 @@
   4.1,
   "J-PARC electron-counting beam, arXiv:2412.19519: 877.2 +- 1.7 stat +4.0/-3.6 sys s (sys symmetrised 3.8, total 4.1)",
   "2024-12"
+ ],
+ "S8_CMB_combined": [
+  0.836,
+  0.0125,
+  "Planck + ACT DR6 + SPT-3G combined CMB, quoted in the 2026 S8 review arXiv:2602.12238 (+0.012/-0.013, symmetrised)",
+  "2026-02",
+  "added 2026-12-03 (web search); S8_Planck kept as the reference the lights use"
  ]
 }
