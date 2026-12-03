@@ -78,6 +78,9 @@ def dp1(v, r, delta=0.0):
     X, Y, Z = v; return np.array([[delta, Z, -Y], [-r*Z, 0, r*X], [Y, -X, 0]], complex)
 def build(model, x):
     u = x[0:3] + 1j*x[3:6]; d = x[6:9] + 1j*x[9:12]; T = EPS.astype(complex)
+    if model == 'M8':   # C429 H-3E: one blow-up per sector (three dP3 exceptional curves); FITTED
+        e = x[12:15] + 1j*x[15:18]; nu = x[18:21] + 1j*x[21:24]; ru, rd, re = abs(x[24]), abs(x[27]), abs(x[28]); de = x[25] + 1j*x[26]
+        return dp1(u, ru, de), dp1(d, rd, de), dp1(e, re, de), dp1(nu, re, de) @ dp1(nu, re, de).T
     if model == 'M7':   # C429: SM at the dP3 point - leptons and neutrinos on their own vectors (no Pati-Salam relations); FITTED, non-predictive
         e = x[12:15] + 1j*x[15:18]; nu = x[18:21] + 1j*x[21:24]; r = abs(x[24]); de = x[25] + 1j*x[26]
         Yu = dp1(u, r, de); Yd = dp1(d, r, de); Ye = dp1(e, r, de); Yn = dp1(nu, r, de); return Yu, Yd, Ye, Yn @ Yn.T
@@ -88,7 +91,7 @@ def build(model, x):
     if model == 'M3': T = T + (x[12] + 1j*x[13])*np.abs(EPS)
     Yu = np.einsum('ijk,k->ij', T, u); Yd = np.einsum('ijk,k->ij', T, d)
     return Yu, Yd, Yd.copy(), Yu @ Yu.T           # PS: Y_e = Y_d, m_nu ~ m_D m_D^T (inverse seesaw, M and mu ~ 1)
-NPAR = dict(M1=12, M2=14, M3=14, M4=13, M5=15, M7=27); KEFF = dict(M1=8, M2=10, M3=10, M4=9, M5=11, M7=21)   # norm + phase of u and d drop out of every ratio and angle
+NPAR = dict(M1=12, M2=14, M3=14, M4=13, M5=15, M7=27, M8=29); KEFF = dict(M1=8, M2=10, M3=10, M4=9, M5=11, M7=21, M8=23)   # norm + phase of u and d drop out of every ratio and angle
 def chi2(model, x):
     try: P = pulls(observables(*build(model, x)))
     except Exception: return 1e9
