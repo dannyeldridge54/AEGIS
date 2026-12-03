@@ -4,3 +4,6 @@ Observed: med_pk and cs_queue pass D4 (windows contain the truth; foldall fixes 
 This is a real blind spot of every stage that uses foldloop.window, the UFE included: windows narrower than ~x1.8 between grid points are invisible.
 D1 foldloop.grid (multiplicative case) adds a fine band e in [-0.5, 0.5] step 0.02 around the current value (x0.32 .. x3.2 at 4.7% steps) to the coarse x10^+-3 grid.
    Applies to every stage. After D1: re-run the pack teeth, the UFE regression (goldens, C437 teeth) and the UFE chain C439 -> C440 -> C442 -> C445 (requirement state may grow).
+# D2 (written ~23:20Z after the D1 UFE rerun's first stage, before its results are used)
+Observed: with the fine band, the C439 press accepted fermion_model 5 -> 4.07 - a non-integer value of a discrete model selector (only integers 0..3 were protected).
+D2 every input whose lead value is an integer in 0..10 is discrete: integer grid 0..max(3, v+2) (excluding v). The D1 UFE chain is stopped and re-run from the start with D1 + D2.

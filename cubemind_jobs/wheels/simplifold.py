@@ -10,7 +10,7 @@ OUT = os.path.join(HERE, 'cloud_runs/C442_simplifold.json')
 PP = os.path.join(HERE, 'cloud_runs/C440_pairpress.json')
 
 def grid(v):
-    if float(v).is_integer() and v in (0, 1, 2, 3): return [0.0, 1.0, 2.0, 3.0]
+    if float(v).is_integer() and 0 <= v <= 10: return [float(i) for i in range(0, int(max(3, v + 2)) + 1)]   # C447 D2
     if abs(v) < 1e-6: return [s*x for s in (1, -1) for x in (1e-3, 1e-2, 0.03, 0.1, 0.3, 1.0, 3.0)]   # C444 ZEROGRID
     return [v*10**e for e in np.arange(-3, 3 + 1e-9, 0.25)]
 

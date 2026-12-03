@@ -54,7 +54,7 @@ def isnum(v): return isinstance(v, (int, float)) and not isinstance(v, bool) and
 
 # ---------------- STEP 1 fold: IN windows
 def grid(v0, step=0.25):
-    if float(v0).is_integer() and v0 in (0, 1, 2, 3): return [float(i) for i in range(0, int(max(3, v0 + 2)) + 1) if i != v0], False
+    if float(v0).is_integer() and 0 <= v0 <= 10: return [float(i) for i in range(0, int(max(3, v0 + 2)) + 1) if i != v0], False   # C447 D2: integer selectors
     if abs(v0) < 1e-6: return [s*x for s in (1, -1) for x in (1e-3, 1e-2, 0.03, 0.1, 0.3, 1.0, 3.0)], False   # C444 ZEROGRID
     es = set(np.round(np.arange(-3, 3 + 1e-9, step), 6)) | set(np.round(np.arange(-0.5, 0.5 + 1e-9, 0.02), 6))   # C447 D1: fine band x0.32..x3.2
     return [v0*10**e for e in sorted(es) if abs(e) > 1e-12], True
