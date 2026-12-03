@@ -1,0 +1,88 @@
+# UFE pattern chart (C430, 3 Dec 2026) — every pattern seen, kept for the simplification pass
+
+Danny 13:23: "keep charting the pattern ... write down all the different patterns onto a plan ... so we can simplify it later."
+Each pattern: what it is, evidence (with source), status, and the simplification it allows. Updated as each lane lands.
+Labels: STRUCTURAL (real, derived), CO-FLIP (lights move together), TUNED (a dial fit), NUMEROLOGY (seen after the data, not a result), LENS.
+
+## P1. The volume ladder (STRUCTURAL) — one scale, many rungs
+Every mass scale of the lead is M_p x k x Vol^(-n/2), k = W0 sqrt(g_s/8pi) = 0.247:
+| rung n | scale | value | ladder (M_p Vol^-n/2) | ratio |
+|---|---|---|---|---|
+| 1 | M_s | 1.5e15 | 9.4e15 | 0.16 (convention) |
+| 2 | m_3/2 | 8.9e12 | 3.6e13 | 0.25 = k |
+| 3 | volume modulus m_Phi | 3.4e10 | 1.4e11 | 0.24 = k |
+| 3 | E3 Majorana M1 = M_s e^(-2 pi tau_s) | 1.4e10 | 1.4e11 | 0.10 |
+| 3 | CKLQ Hubble ceiling m32^(3/2)/M_p^(1/2) | 1.7e10 | 1.4e11 | 0.12 |
+| 3 | LVS E3 seesaw M_R | 2.7e10 | 1.4e11 | 0.19 |
+| 4 | m_3/2/Vol (sequestered soft, p = 1) | 1.3e8 | 5.4e8 | 0.25 = k |
+Why: in LVS e^(-2 pi tau_s) ~ W0/Vol, so instanton scales land on rungs too.
+Simplification: replace scattered scale formulas in field.py / units by one ladder function rung(n, k_n); every new unit reads its scale from the ladder.
+Consequences already seen: H_inf (5.8e12, rung ~2) sits two rungs above the CKLQ ceiling (rung 3) -> P2.
+
+## P2. The unheld volume (STRUCTURAL CONFLICT) — one root, several OUT lights
+High-scale inflation (r 4.6e-4, H 5.8e12 ~ rung 2) vs LVS well (holds only up to rung 3, 1.7e10): violated x312 (0806.0809).
+Same root drives: U39 lvs_barrier OUT; U36 leptogenesis diluted by the displaced volume (D ~345) OUT; Kahler-moduli inflation with this r needs Vol <~ 620.
+CO-FLIP block: {U39, U36 x2}. Fixing the root (low-r inflation from a modulus, or a smaller-volume vacuum) moves all three.
+Lane running: Kahler-moduli (blow-up / fibre) inflation at our vacuum (agent I).
+
+## P3. Selection-rule zeros (STRUCTURAL) — anomalous U(1)s forbid, instantons rescue at e^(-S)
+Perturbatively forbidden by the quiver's U(1)s (they act as global symmetries):
+- Giudice-Masiero H_u H_d (U(1)_U2 charge -2): z = 0 (agent Z);
+- renormalisable lepton Yukawas (B3b);
+- E3 lift of the massless quark (B2c);
+- a single-axis Higgs quartic (lambda2 >= 0, agent Q);
+- Majorana N N (needs an E3 on a B-L-charged cycle; agent LG).
+Every escape is an instanton e^(-S) with S ~ 2 pi tau or 2 pi/(6 g_s) -> lands on the ladder (P1).
+Simplification: one table of (operator, U(1) charge, cheapest instanton S) — a single 'selection' unit instead of per-unit guesses.
+
+## P4. The tuned-dial family (TUNED) — every "natural" fix needed one number set by hand
+| dial | needed | literature / derived | factor |
+|---|---|---|---|
+| volume hold beta*tau_b | 1/3 (beta ~2e-4) | none derived | tuned |
+| sfermion channel p | 0.57 +- 0.01 | 0.75 (equation.py) | tuned |
+| loop ratio R (hypercharge) | 0.185 | 0.0127 (0.0004-0.071) | x15 |
+| dark-energy beta | -0.2 | |beta| < 0.073 (CMB) | excluded |
+| modulus displacement phi0 | 0.014 M_p | ~1 M_p generic | x70 |
+| E3 Majorana prefactor x | 0.94-182 | O(1) assumed | open |
+Common root: uncomputed Kahler-sector coefficients (loop C^KK, C^W, matter metrics, X metric). Simplification: one 'Kahler coefficients' dial block with literature bands, so every tuned dial shows its distance from its band (sigma-like 'tuning pull').
+
+## P5. One-number blocks (CO-FLIP) — several lights that are really one number
+- Hypercharge triple {U53:sin2w, U56:alpha_MZ, U53:hypercharge_D7} = one aY_MZ (referee m7; RTWO circularity).
+- Landscape blocks (LANDSCAPE stage): {flavour x6 + Li7 + IGMF}; {n_s, sin2w, extra radiation, moduli DR}; {asymmetry pair}.
+Simplification: score each block once (one pull per independent number) so chi^2 and OUT counts are not inflated or deflated by copies.
+
+## P6. Two sides barely touch (STRUCTURAL)
+LANDSCAPE separability residual 0.47 OUT over 480 points: vacuum side and dark side nearly additive; lights split vacuum 13 / dark 3 / both 4 / fixed 8.
+One volume cliff at Vol 2.9e4 -> 4.0e4 (17 -> 13 OUT).
+Simplification: search the two sides separately and combine (product grid -> sum), ~an order of magnitude fewer spins.
+
+## P7. The flavour step = one rung (NUMEROLOGY -> CONDITIONAL mechanism)
+c/t ~ Vol^-1/2 (one ladder step); agent F: r = m32/(sqrt2 M_s) from a tachyonic bifundamental (CONDITIONAL). CT locked test EDGE (+18% at 1e16 GeV).
+NUMEROLOGY (post-hoc, not locked): r_u, r_d, r_e = Vol^-1/2, Vol^-1/3, Vol^-1/4 fits u, d, e to < 0.5 sigma. Exponent ladder 1/2, 1/3, 1/4 = 1/(n+1).
+Blocked so far by P3 (democratic Higgs vacuum). Next: S3 breaking lane (agent S3); two-loop targets (agent Y).
+If S3 breaking gives sector-dependent powers, this becomes a test: lock the exponents first.
+
+## P8. Model-mismatch units (HOUSEKEEPING)
+Units written for other models gave the lead's verdicts: U40 (Pati-Salam), U57 (full mirror), u57p cores (unitarity ceiling used as prediction, agent C), u57p chiral pion formula at kappa 11.
+Simplification: every unit declares its model assumptions; the lead's na list is generated from them, never by hand.
+
+## P9. Two dark scales (INCONSISTENCY)
+Board dD_p 3460 (kappa ~3500, a steered tie) vs darkmirror running kappa ~11 (LamD_ratio 11.33 in U56/U77). Results differ by regime (heavy-quark vs light-quark dark QCD).
+Simplification: one dark scale from one formula; the steered tie moves to its own label.
+
+## P10. Requirement vs lens (LABELS)
+Lights whose requirement status is itself contested: cores (feedback may suffice: 2206.05295, 2501.16602), IGMF (may be astrophysical: 2505.14774), Li7 (stellar depletion).
+Simplification: a 'requirement' field per light (REQUIRED / LENS / DATA-TENSION) so the OUT count separates model failures from contested data.
+
+## P11. Data-side tensions (DATA)
+Li7 (no late decayer works; D/H floor), S8 DES vs CMB (no coupling reaches 0.79 with DESI), DESI w0wa vs any LVS field.
+These are where data may move; keep them on the board as DATA, scored separately.
+
+## Simplification plan (to run after the lanes land)
+1. Ladder function (P1) -> refactor scale formulas; teeth: goldens unchanged.
+2. Selection table (P3) -> one unit for forbidden operators + instanton rescue.
+3. Kahler-coefficient block with tuning pulls (P4).
+4. Block scoring (P5) and requirement field (P10) in H1/TIERS.
+5. Two-sided search (P6) in LANDSCAPE/steer.
+6. Unit model-assumption declarations (P8); one dark scale (P9).
+Each step: lock, change, goldens, press, record.
