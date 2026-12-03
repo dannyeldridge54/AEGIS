@@ -461,6 +461,31 @@ def d_D5(ctx):
     return dict(status='DATA' if lt else 'OPEN', values=dict(lights=lt),
                 note='with the derived w = -1 (static thread) the rolling-field lights (' + ', '.join(f'{k} {v}' for k, v in lt.items()) + ') measure the same DESI-type data tension as E1')
 
+# ---------------------------------------------------------------- A4: Lambda; A5b: O3-plane candidates (PREREG_C427_A4_A5b)
+def d_A4(ctx):
+    v06 = (ctx.get('0.6') or {}).get('values') or {}
+    return dict(status='ESTIMATE', values=v06, note='the 0.2 search is local (series radius around the symmetric point): its counts cannot calibrate the Ashok-Douglas density over the '
+                f'whole moduli space; Lambda stays the 0.6 estimate (log10 N_vac {v06.get("log10_N_vac", "n/a")})')
+
+WEIGHTS_LEAD = (7, 2, 12, 6, 3)                                         # 30 x the LG charges; O7: y3 -> -y3 (index 2)
+def d_A5b(ctx):
+    from fractions import Fraction as Fr
+    w = WEIGHTS_LEAD; M = 2 * 30 * 12
+    mons = [(4, 1, 0, 0, 0), (0, 15, 0, 0, 0), (0, 0, 2, 1, 0), (0, 0, 0, 5, 0), (0, 0, 0, 0, 10)]   # P1 = y1^4 y2 + y2^15 + y3^2 y4 + y4^5 + y5^10
+    cands = []
+    for mask in range(1, 32):
+        S = [i for i in range(5) if mask >> i & 1]
+        if 2 not in S: continue
+        ok = any(Fr(12 * k, M).denominator == 2 and all(Fr(w[i] * k, M).denominator == 1 for i in S if i != 2) for k in range(M))
+        if not ok: continue
+        on = all(any(m[j] > 0 for j in range(5) if j not in S) for m in mons)  # every monomial vanishes when the coordinates outside S are 0
+        if on and len(S) == 1: cands.append(dict(nonzero=['y%d' % (i + 1) for i in S], isotropy=f'Z_{w[2]} (ambient orbifold point)'))
+        elif on: cands.append(dict(nonzero=['y%d' % (i + 1) for i in S], note='positive-dimensional fixed locus'))
+    iso = [c for c in cands if 'isotropy' in c]
+    return dict(status='PASS' if not cands else 'EDGE', values=dict(candidates=cands),
+                note=f'fixed points of y3 -> -y3 off the O7: {len(iso)} isolated candidate(s) ' + ', '.join(str(c['nonzero']) + ' at a ' + c['isotropy'] for c in iso)
+                     + '; whether it is an O3 plane after the resolution (h11 large) decides the D3-probe K-theory test - EDGE until resolved')
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('E1', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -473,4 +498,5 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('B3', 'leptons from D7 states', d_B3),
           ('E2', 'lithium-7', d_E2), ('B4', 'neutrino masses (E3 seesaw)', d_B4), ('C3', 'matter asymmetry (Affleck-Dine)', d_C3),
           ('B8', 'hidden-sector EFT validity', d_B8), ('B5', 'strong CP (QCD axion)', d_B5),
-          ('D1', 'dark wall r = v_D/v', d_D1), ('D2', 'S8 (lensing)', d_D2), ('D3', 'small scales (dark atoms)', d_D3), ('D4', 'hidden condensate scale', d_D4), ('D5', 'rolling-field lights vs w = -1', d_D5)]
+          ('D1', 'dark wall r = v_D/v', d_D1), ('D2', 'S8 (lensing)', d_D2), ('D3', 'small scales (dark atoms)', d_D3), ('D4', 'hidden condensate scale', d_D4), ('D5', 'rolling-field lights vs w = -1', d_D5),
+          ('A4', 'Lambda (vacuum count)', d_A4), ('A5b', 'O3-plane candidates', d_A5b)]
