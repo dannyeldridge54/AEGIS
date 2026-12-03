@@ -1,0 +1,83 @@
+{
+ "teeth": {
+  "T1": true,
+  "T2": true,
+  "T2_detail": "UFE-only planted test; packs use domainrun.pack_teeth",
+  "T3": true
+ },
+ "state": {
+  "A": 550315107163.277
+ },
+ "roles": {
+  "A": "DIAL"
+ },
+ "lead_values": {
+  "A": 10000000000.0
+ },
+ "lens": {},
+ "history": [
+  {
+   "round": 0,
+   "start_bad": 2,
+   "accepted": [
+    {
+     "input": "A",
+     "value": 550315107163.277,
+     "v0": 10000000000.0,
+     "role": "DIAL",
+     "discrete": false,
+     "for_lights": [
+      "R1:rate"
+     ],
+     "net": -2,
+     "fixed": [
+      "R1:rate",
+      "R3:halflife"
+     ],
+     "broke": [],
+     "lnf": 4.007905943290304,
+     "joint_bad_after": 0,
+     "traded": []
+    }
+   ],
+   "n_tried": 2,
+   "best_rejected": [
+    {
+     "input": "A",
+     "value": 550315107163.277,
+     "net": -2,
+     "broke": [],
+     "fixed": [
+      "R1:rate",
+      "R3:halflife"
+     ]
+    },
+    {
+     "input": "k",
+     "value": 16.710660697776525,
+     "net": -1,
+     "broke": [],
+     "fixed": [
+      "R3:halflife"
+     ]
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "start_bad": 0,
+   "accepted": [],
+   "n_tried": 0,
+   "best_rejected": []
+  }
+ ],
+ "lead_bad": 2,
+ "final_bad": 0,
+ "fixed": [
+  "R1:rate",
+  "R3:halflife"
+ ],
+ "residue": [],
+ "final_lights": {},
+ "seconds": 0.0
+}

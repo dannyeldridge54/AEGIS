@@ -12,11 +12,15 @@ VIS_SET = {'m_t', 'm_h', 'alpha_s_in', 'alphaEM_inv_MZ', 'tanb_in', 'fermion_mod
 VIS_RX = re.compile(r'^(mu_|knob_eps|knob_q|knob_ckm|knob_pmns)')
 
 def epoch(unit):
+    if FL.DOMAIN is not None:
+        E = FL.DOMAIN.EPOCHS.get(unit)
+        return 'MID' if E is None else ('HIGH' if E >= 1e9 else ('LOW' if E <= 1e-3 else 'MID'))
     E = json.load(open(os.path.join(HERE, 'wheel_config.json'))).get('epoch_T_GeV', {}).get(unit)
     if E is None: return 'MID'
     return 'HIGH' if E >= 1e9 else ('LOW' if E <= 1e-3 else 'MID')
 
 def sector(c, unit):
+    if FL.DOMAIN is not None and unit in FL.DOMAIN.SECTORS: return FL.DOMAIN.SECTORS[unit]
     n = c['units'].get(unit); ins = c['B']._io(n)[0] if n else []
     if any(DARK_RX.match(i) for i in ins): return 'DARK'
     if any(i in VIS_SET or VIS_RX.match(i) for i in ins): return 'VISIBLE'

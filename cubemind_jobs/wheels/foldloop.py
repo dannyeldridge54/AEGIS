@@ -13,8 +13,20 @@ NAME = {0.0: 'IN', 1.0: 'EDGE', 2.0: 'OUT'}
 GEO_INT = (7, 12, 13, 36, 49, 72, 100)
 
 # ---------------- board access
+DOMAIN = None   # C447: None = the UFE live board; else a packbase.Pack
+
+def use(pack):
+    global DOMAIN, LEAD
+    DOMAIN = pack; LEAD = pack.LEAD if pack else (0.1065, 3.789); ctx.cache_clear(); vacua.cache_clear()
+
+def lights(c, d):
+    if c.get('pack'): return c['pack'].lights(c, d)
+    import wheel as WH
+    return WH._lights(c['g'], d)
+
 @lru_cache(maxsize=64)
 def ctx(gs, W0):
+    if DOMAIN is not None: return DOMAIN.ctx((gs, W0))
     import field as FD, ufe_engine as UE, wheel as WH
     over = dict(W0=W0, g_s=gs, W0_from='flux')
     g, d, der, src, where, Fc = FD.wire(UE.LEAD_CAND, over=over)
@@ -44,7 +56,8 @@ def isnum(v): return isinstance(v, (int, float)) and not isinstance(v, bool) and
 def grid(v0, step=0.25):
     if float(v0).is_integer() and v0 in (0, 1, 2, 3): return [float(i) for i in range(0, int(max(3, v0 + 2)) + 1) if i != v0], False
     if abs(v0) < 1e-6: return [s*x for s in (1, -1) for x in (1e-3, 1e-2, 0.03, 0.1, 0.3, 1.0, 3.0)], False   # C444 ZEROGRID
-    return [v0*10**e for e in np.arange(-3, 3 + 1e-9, step) if abs(e) > 1e-12], True
+    es = set(np.round(np.arange(-3, 3 + 1e-9, step), 6)) | set(np.round(np.arange(-0.5, 0.5 + 1e-9, 0.02), 6))   # C447 D1: fine band x0.32..x3.2
+    return [v0*10**e for e in sorted(es) if abs(e) > 1e-12], True
 
 def window(c, key, inp, v0, over0=None):
     over0 = over0 or {}; g, mult = grid(v0); pts = sorted(g + [v0])
@@ -122,6 +135,7 @@ def lens(win, gs, Vol, maxc=5):
 # ---------------- STEP 3 fit across vacua, STEP 5 perturb + board net
 @lru_cache(maxsize=1)
 def vacua():
+    if DOMAIN is not None: return [LEAD] + [v for v in DOMAIN.VACUA if v != LEAD]
     cv = json.load(open(os.path.join(HERE, 'cloud_runs/C429/CURVE.json')))['values']['curve']
     return [LEAD] + [(round(p['g_s'], 6), round(p['W0'], 6)) for p in cv[::4]]
 
@@ -153,7 +167,7 @@ def board_net(inp, value):
         w.fn = (lambda f: (lambda **kw: dict(f(**kw), **{inp: value})))(saved); d = c['d']
     else: d = dict(c['d'], **{inp: value})
     try:
-        try: L, _ = WH._lights(c['g'], d)
+        try: L, _ = lights(c, d)
         except Exception as e: return dict(net=None, broke=[], fixed=[], crash=repr(e)[:120])
     finally:
         if saved: B.wheels[c['units'][p]].fn = saved
@@ -216,10 +230,10 @@ def teeth():
     c = ctx(*LEAD); T = {}
     # D1: synthetic T1 - light IN iff |ln(x/x_t)| < 0.05, x_t = 2 pi x0
     x0 = 1.7; xt = 2*math.pi*x0
-    c5 = lens(dict(discrete=False, flo=2*math.pi*math.exp(-0.05), fhi=2*math.pi*math.exp(0.05)), LEAD[0], c['V']['Vol'])
+    c5 = lens(dict(discrete=False, flo=2*math.pi*math.exp(-0.05), fhi=2*math.pi*math.exp(0.05)), LEAD[0], c['V'].get('Vol', 1.0))
     T['T1_5pct'] = [(cd['form'], cd['complexity'], round(cd['p_LE'], 3), cd['hit']) for cd in c5]
     lo = xt*math.exp(-0.02); hi = xt*math.exp(0.02)
-    cands = lens(dict(discrete=False, flo=lo/x0, fhi=hi/x0), LEAD[0], c['V']['Vol'])
+    cands = lens(dict(discrete=False, flo=lo/x0, fhi=hi/x0), LEAD[0], c['V'].get('Vol', 1.0))
     T['T1'] = bool(cands) and cands[0]['form'] == '2/1*pi^1'
     T['T1_detail'] = [(cd['form'], cd['complexity'], round(cd['p_LE'], 3), cd['hit']) for cd in cands]
     planted = None
@@ -232,15 +246,15 @@ def teeth():
         if planted: break
     if planted:
         key, i, x = planted; w = window(c, key, i, x/(2*math.pi), {})
-        cb = lens(dict(w, flo=w['lo']/(x/(2*math.pi)), fhi=w['hi']/(x/(2*math.pi))), LEAD[0], c['V']['Vol']) if w and not w.get('discrete') else []
+        cb = lens(dict(w, flo=w['lo']/(x/(2*math.pi)), fhi=w['hi']/(x/(2*math.pi))), LEAD[0], c['V'].get('Vol', 1.0)) if w and not w.get('discrete') else []
         T['T1b_reported'] = dict(light=key, input=i, outcome='LENS-HIT' if any(cd['hit'] for cd in cb) else 'LENS-WEAK', cands=[(cd['form'], round(cd['p_LE'], 3)) for cd in cb])
-    L, v, cx = _lib_arrays(LEAD[0], c['V']['Vol']); lv = np.sort(np.log(v[(cx <= 3) & (v > 0)]))
+    L, v, cx = _lib_arrays(LEAD[0], c['V'].get('Vol', 1.0)); lv = np.sort(np.log(v[(cx <= 3) & (v > 0)]))
     gaps = np.diff(lv); j = int(np.argmax(gaps[(lv[:-1] > math.log(0.1)) & (lv[1:] < math.log(10))])) if len(gaps) else 0
     sel = np.where((lv[:-1] > math.log(0.1)) & (lv[1:] < math.log(10)))[0]; k = sel[j]
     mid = math.exp(0.5*(lv[k] + lv[k + 1])); half = 0.25*(lv[k + 1] - lv[k])
-    cand = lens(dict(discrete=False, flo=mid*math.exp(-half), fhi=mid*math.exp(half)), LEAD[0], c['V']['Vol'])
+    cand = lens(dict(discrete=False, flo=mid*math.exp(-half), fhi=mid*math.exp(half)), LEAD[0], c['V'].get('Vol', 1.0))
     T['T2'] = not any(cd['hit'] and cd['complexity'] <= 3 for cd in cand); T['T2_detail'] = dict(factor=mid, cands=[(cd['form'], cd['complexity']) for cd in cand])
-    T['T3'] = p_LE(0.0, 5, LEAD[0], c['V']['Vol']) == 0.0
+    T['T3'] = p_LE(0.0, 5, LEAD[0], c['V'].get('Vol', 1.0)) == 0.0
     return T
 
 def strip(x):

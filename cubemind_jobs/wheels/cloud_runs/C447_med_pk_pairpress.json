@@ -1,0 +1,19 @@
+{
+ "state": {
+  "CL": 6.0753639778750985
+ },
+ "residue": [],
+ "final_bad": 0,
+ "lead_bad": 2,
+ "roles": {
+  "CL": "DIAL"
+ },
+ "lead_values": {
+  "CL": 8.0
+ },
+ "history": [],
+ "teeth": {},
+ "eft_class": {},
+ "residue_units": [],
+ "seconds": 0
+}

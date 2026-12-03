@@ -1,0 +1,633 @@
+{
+ "teeth": {
+  "T1_5pct": [
+   [
+    "2/1*pi^1",
+    3,
+    0.195,
+    false
+   ],
+   [
+    "6/1",
+    3,
+    0.195,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(-1/3)",
+    5,
+    0.554,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(1/3)",
+    5,
+    0.554,
+    false
+   ],
+   [
+    "6/1*Vol^(-1/3)",
+    5,
+    0.554,
+    false
+   ]
+  ],
+  "T1": true,
+  "T1_detail": [
+   [
+    "2/1*pi^1",
+    3,
+    0.089,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(-1/3)",
+    5,
+    0.295,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(1/3)",
+    5,
+    0.295,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(-2/3)",
+    7,
+    0.622,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(2/3)",
+    7,
+    0.622,
+    false
+   ]
+  ],
+  "T1b_reported": {
+   "light": "P1:peak",
+   "input": "Vd",
+   "outcome": "LENS-WEAK",
+   "cands": [
+    [
+     "1/1*g_s^1",
+     1.0
+    ],
+    [
+     "1/2*g_s^1",
+     1.0
+    ],
+    [
+     "8/1",
+     1.0
+    ],
+    [
+     "2/1*g_s^1",
+     1.0
+    ],
+    [
+     "2/1*pi^1",
+     1.0
+    ]
+   ]
+  },
+  "T2": true,
+  "T2_detail": {
+   "factor": 0.408248290463863,
+   "cands": [
+    [
+     "2/5",
+     4
+    ],
+    [
+     "1/8*pi^1",
+     5
+    ],
+    [
+     "3/8",
+     5
+    ],
+    [
+     "4/1*pi^-2",
+     6
+    ],
+    [
+     "2/5*Vol^(-1/3)",
+     6
+    ]
+   ]
+  },
+  "T3": true
+ },
+ "lights": {
+  "P2:trough": {
+   "key": "P2:trough",
+   "status": "CANDIDATE-FIX",
+   "lens_weak": true,
+   "p_LE": 0.1825,
+   "fix": {
+    "input": "Vd",
+    "form": "2/1",
+    "value": 2.0,
+    "fit": {
+     "frac": 1.0,
+     "n": 5,
+     "ok": true
+    },
+    "perturb": {
+     "frac": 1.0,
+     "n": 10,
+     "robust": true
+    },
+    "board": {
+     "net": -1,
+     "broke": [],
+     "fixed": [
+      "P2:trough"
+     ]
+    }
+   },
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "P2:trough",
+     "input": "D",
+     "v0": 300.0,
+     "window": [
+      441.66196945306234,
+      300000.0
+     ],
+     "factor": [
+      1.4722065648435412,
+      1000.0
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "P2:trough",
+     "input": "D",
+     "form": "2/1",
+     "value": 2.0,
+     "complexity": 1,
+     "p_LE": 0.582,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 5,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 10,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [
+       "P1:peak"
+      ],
+      "fixed": [
+       "P2:trough",
+       "P3:exposure"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['P1:peak'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "P2:trough",
+     "input": "D",
+     "form": "1/1*g_s^1",
+     "value": 300.0,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 5,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 10,
+      "robust": true
+     },
+     "board": {
+      "net": 0,
+      "broke": [
+       "P1:peak"
+      ],
+      "fixed": [
+       "P2:trough"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['P1:peak'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "P2:trough",
+     "input": "D",
+     "form": "4/1",
+     "value": 4.0,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 5,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 10,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [
+       "P1:peak"
+      ],
+      "fixed": [
+       "P2:trough",
+       "P3:exposure"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['P1:peak'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "P2:trough",
+     "input": "D",
+     "form": "1/1*pi^1",
+     "value": 3.141592653589793,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 5,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 10,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [
+       "P1:peak"
+      ],
+      "fixed": [
+       "P2:trough",
+       "P3:exposure"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['P1:peak'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "P2:trough",
+     "input": "D",
+     "form": "3/1",
+     "value": 3.0,
+     "complexity": 2,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 5,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 10,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [
+       "P1:peak"
+      ],
+      "fixed": [
+       "P2:trough",
+       "P3:exposure"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['P1:peak'] -> joint constraint"
+    },
+    {
+     "step": "FOLD",
+     "key": "P2:trough",
+     "input": "Vd",
+     "v0": 40.0,
+     "window": [
+      59.42032068691098,
+      170.20262009861645
+     ],
+     "factor": [
+      1.4855080171727746,
+      4.255065502465412
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "P2:trough",
+     "input": "Vd",
+     "form": "2/1",
+     "value": 2.0,
+     "complexity": 1,
+     "p_LE": 0.1825,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 5,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 10,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [],
+      "fixed": [
+       "P2:trough"
+      ]
+     },
+     "derive_ticket": {
+      "form": "2/1",
+      "multiplies": "Vd in unit P2",
+      "question": "is there a physical source of a factor 2/1 on Vd (convention, loop, threshold, instanton, normalisation)?"
+     },
+     "result": "CANDIDATE-FIX (lens weak, p_LE=0.18)"
+    }
+   ]
+  },
+  "P3:exposure": {
+   "key": "P3:exposure",
+   "status": "CANDIDATE-FIX",
+   "lens_weak": true,
+   "p_LE": 0.284,
+   "fix": {
+    "input": "CL",
+    "form": "1/2",
+    "value": 0.5,
+    "fit": {
+     "frac": 1.0,
+     "n": 5,
+     "ok": true
+    },
+    "perturb": {
+     "frac": 1.0,
+     "n": 10,
+     "robust": true
+    },
+    "board": {
+     "net": -2,
+     "broke": [],
+     "fixed": [
+      "P2:trough",
+      "P3:exposure"
+     ]
+    }
+   },
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "P3:exposure",
+     "input": "D",
+     "v0": 300.0,
+     "window": [
+      322.3823484963951,
+      3194.956906051285
+     ],
+     "factor": [
+      1.074607828321317,
+      10.649856353504283
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "P3:exposure",
+     "input": "D",
+     "form": "2/1",
+     "value": 2.0,
+     "complexity": 1,
+     "p_LE": 0.284,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 5,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 10,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [
+       "P1:peak"
+      ],
+      "fixed": [
+       "P2:trough",
+       "P3:exposure"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['P1:peak'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "P3:exposure",
+     "input": "D",
+     "form": "1/1*pi^1",
+     "value": 3.141592653589793,
+     "complexity": 2,
+     "p_LE": 0.713,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 5,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 10,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [
+       "P1:peak"
+      ],
+      "fixed": [
+       "P2:trough",
+       "P3:exposure"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['P1:peak'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "P3:exposure",
+     "input": "D",
+     "form": "3/1",
+     "value": 3.0,
+     "complexity": 2,
+     "p_LE": 0.713,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 5,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 10,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [
+       "P1:peak"
+      ],
+      "fixed": [
+       "P2:trough",
+       "P3:exposure"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['P1:peak'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "P3:exposure",
+     "input": "D",
+     "form": "4/1",
+     "value": 4.0,
+     "complexity": 2,
+     "p_LE": 0.713,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 5,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 10,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [
+       "P1:peak"
+      ],
+      "fixed": [
+       "P2:trough",
+       "P3:exposure"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['P1:peak'] -> joint constraint"
+    },
+    {
+     "step": "LENS",
+     "key": "P3:exposure",
+     "input": "D",
+     "form": "5/1",
+     "value": 5.0,
+     "complexity": 3,
+     "p_LE": 0.909,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 5,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 10,
+      "robust": true
+     },
+     "board": {
+      "net": -1,
+      "broke": [
+       "P1:peak"
+      ],
+      "fixed": [
+       "P2:trough",
+       "P3:exposure"
+      ]
+     },
+     "status": "CONFLICT",
+     "result": "BREAKS ['P1:peak'] -> joint constraint"
+    },
+    {
+     "step": "FOLD",
+     "key": "P3:exposure",
+     "input": "CL",
+     "v0": 8.0,
+     "window": [
+      0.7511838408381569,
+      7.44457632743759
+     ],
+     "factor": [
+      0.09389798010476962,
+      0.9305720409296987
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "P3:exposure",
+     "input": "CL",
+     "form": "1/2",
+     "value": 0.5,
+     "complexity": 1,
+     "p_LE": 0.284,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 5,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 10,
+      "robust": true
+     },
+     "board": {
+      "net": -2,
+      "broke": [],
+      "fixed": [
+       "P2:trough",
+       "P3:exposure"
+      ]
+     },
+     "derive_ticket": {
+      "form": "1/2",
+      "multiplies": "CL in unit P3",
+      "question": "is there a physical source of a factor 1/2 on CL (convention, loop, threshold, instanton, normalisation)?"
+     },
+     "result": "CANDIDATE-FIX (lens weak, p_LE=0.28)"
+    }
+   ]
+  }
+ },
+ "seconds": 0.0
+}

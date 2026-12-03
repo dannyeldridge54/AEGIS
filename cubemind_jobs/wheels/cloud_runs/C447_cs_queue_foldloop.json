@@ -1,0 +1,286 @@
+{
+ "teeth": {
+  "T1_5pct": [
+   [
+    "2/1*pi^1",
+    3,
+    0.183,
+    false
+   ],
+   [
+    "6/1",
+    3,
+    0.183,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(-1/3)",
+    5,
+    0.547,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(1/3)",
+    5,
+    0.547,
+    false
+   ],
+   [
+    "6/1*Vol^(-1/3)",
+    5,
+    0.547,
+    false
+   ]
+  ],
+  "T1": true,
+  "T1_detail": [
+   [
+    "2/1*pi^1",
+    3,
+    0.086,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(-1/3)",
+    5,
+    0.303,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(1/3)",
+    5,
+    0.303,
+    false
+   ],
+   [
+    "1/4*pi^-1*g_s^1",
+    6,
+    0.469,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(-2/3)",
+    7,
+    0.611,
+    false
+   ]
+  ],
+  "T1b_reported": {
+   "light": "Q3:cost",
+   "input": "mu_budget",
+   "outcome": "LENS-WEAK",
+   "cands": [
+    [
+     "1/1*g_s^1",
+     1.0
+    ],
+    [
+     "4/1",
+     1.0
+    ],
+    [
+     "1/1*pi^1",
+     1.0
+    ],
+    [
+     "3/1",
+     1.0
+    ],
+    [
+     "1/2*g_s^1",
+     1.0
+    ]
+   ]
+  },
+  "T2": true,
+  "T2_detail": {
+   "factor": 0.408248290463863,
+   "cands": [
+    [
+     "2/5",
+     4
+    ],
+    [
+     "1/8*pi^1",
+     5
+    ],
+    [
+     "3/8",
+     5
+    ],
+    [
+     "4/1*pi^-2",
+     6
+    ],
+    [
+     "2/5*Vol^(-1/3)",
+     6
+    ]
+   ]
+  },
+  "T3": true
+ },
+ "lights": {
+  "Q1:stable": {
+   "key": "Q1:stable",
+   "status": "CANDIDATE-FIX",
+   "lens_weak": true,
+   "p_LE": 0.6035,
+   "fix": {
+    "input": "mu",
+    "form": "2/1",
+    "value": 2.0,
+    "fit": {
+     "frac": 1.0,
+     "n": 5,
+     "ok": true
+    },
+    "perturb": {
+     "frac": 1.0,
+     "n": 6,
+     "robust": true
+    },
+    "board": {
+     "net": -2,
+     "broke": [],
+     "fixed": [
+      "Q1:stable",
+      "Q2:latency"
+     ]
+    }
+   },
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "Q1:stable",
+     "input": "mu",
+     "v0": 85.0,
+     "window": [
+      88.90991104157152,
+      85000.0
+     ],
+     "factor": [
+      1.0459989534302532,
+      1000.0
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "Q1:stable",
+     "input": "mu",
+     "form": "2/1",
+     "value": 2.0,
+     "complexity": 1,
+     "p_LE": 0.6035,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 5,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 6,
+      "robust": true
+     },
+     "board": {
+      "net": -2,
+      "broke": [],
+      "fixed": [
+       "Q1:stable",
+       "Q2:latency"
+      ]
+     },
+     "derive_ticket": {
+      "form": "2/1",
+      "multiplies": "mu in unit Q1",
+      "question": "is there a physical source of a factor 2/1 on mu (convention, loop, threshold, instanton, normalisation)?"
+     },
+     "result": "CANDIDATE-FIX (lens weak, p_LE=0.60)"
+    }
+   ]
+  },
+  "Q2:latency": {
+   "key": "Q2:latency",
+   "status": "CANDIDATE-FIX",
+   "lens_weak": true,
+   "p_LE": 0.6025,
+   "fix": {
+    "input": "mu",
+    "form": "2/1",
+    "value": 2.0,
+    "fit": {
+     "frac": 1.0,
+     "n": 5,
+     "ok": true
+    },
+    "perturb": {
+     "frac": 1.0,
+     "n": 8,
+     "robust": true
+    },
+    "board": {
+     "net": -2,
+     "broke": [],
+     "fixed": [
+      "Q1:stable",
+      "Q2:latency"
+     ]
+    }
+   },
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "Q2:latency",
+     "input": "mu",
+     "v0": 85.0,
+     "window": [
+      90.5237790047865,
+      85000.0
+     ],
+     "factor": [
+      1.0649856353504294,
+      1000.0
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "Q2:latency",
+     "input": "mu",
+     "form": "2/1",
+     "value": 2.0,
+     "complexity": 1,
+     "p_LE": 0.6025,
+     "hit": false,
+     "fit": {
+      "frac": 1.0,
+      "n": 5,
+      "ok": true
+     },
+     "perturb": {
+      "frac": 1.0,
+      "n": 8,
+      "robust": true
+     },
+     "board": {
+      "net": -2,
+      "broke": [],
+      "fixed": [
+       "Q1:stable",
+       "Q2:latency"
+      ]
+     },
+     "derive_ticket": {
+      "form": "2/1",
+      "multiplies": "mu in unit Q2",
+      "question": "is there a physical source of a factor 2/1 on mu (convention, loop, threshold, instanton, normalisation)?"
+     },
+     "result": "CANDIDATE-FIX (lens weak, p_LE=0.60)"
+    }
+   ]
+  }
+ },
+ "seconds": 0.1
+}

@@ -23,7 +23,7 @@ def board_with(gs, W0, patch):
     import wheel as WH
     c = FL.ctx(gs, W0); saved = apply(c, patch)
     try:
-        try: L, _ = WH._lights(c['g'], c['d'])
+        try: L, _ = FL.lights(c, c['d'])
         except Exception as e: return None, repr(e)[:150]
     finally: restore(c, saved)
     return {k: v for k, v in L.items() if k in c['L']}, None

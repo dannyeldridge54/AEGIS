@@ -1,0 +1,14 @@
+{
+ "teeth": {
+  "T_window_contains_truth": true,
+  "window": [
+   0.001,
+   0.8365655957558102
+  ],
+  "truth": 0.25,
+  "T_foldall_fixes": true,
+  "state": {
+   "CL": 6.08411342367862
+  }
+ }
+}

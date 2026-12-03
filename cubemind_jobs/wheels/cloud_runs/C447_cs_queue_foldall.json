@@ -1,0 +1,84 @@
+{
+ "teeth": {
+  "T1": true,
+  "T2": true,
+  "T2_detail": "UFE-only planted test; packs use domainrun.pack_teeth",
+  "T3": true
+ },
+ "state": {
+  "mu": 97.80090214572868
+ },
+ "roles": {
+  "mu": "DIAL"
+ },
+ "lead_values": {
+  "mu": 85.0
+ },
+ "lens": {},
+ "history": [
+  {
+   "round": 0,
+   "start_bad": 2,
+   "accepted": [
+    {
+     "input": "mu",
+     "value": 97.80090214572868,
+     "v0": 85.0,
+     "role": "DIAL",
+     "discrete": false,
+     "for_lights": [
+      "Q1:stable"
+     ],
+     "net": -2,
+     "fixed": [
+      "Q1:stable",
+      "Q2:latency"
+     ],
+     "broke": [],
+     "lnf": 0.14028254490186448,
+     "joint_bad_after": 0,
+     "traded": []
+    }
+   ],
+   "n_tried": 2,
+   "best_rejected": [
+    {
+     "input": "mu",
+     "value": 97.80090214572868,
+     "net": -2,
+     "broke": [],
+     "fixed": [
+      "Q1:stable",
+      "Q2:latency"
+     ]
+    },
+    {
+     "input": "mu",
+     "value": 99.57615690526517,
+     "net": -2,
+     "broke": [],
+     "fixed": [
+      "Q1:stable",
+      "Q2:latency"
+     ]
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "start_bad": 0,
+   "accepted": [],
+   "n_tried": 0,
+   "best_rejected": []
+  }
+ ],
+ "lead_bad": 2,
+ "final_bad": 0,
+ "fixed": [
+  "Q1:stable",
+  "Q2:latency"
+ ],
+ "residue": [],
+ "final_lights": {},
+ "seconds": 0.0
+}

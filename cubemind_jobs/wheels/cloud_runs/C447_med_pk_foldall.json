@@ -1,0 +1,113 @@
+{
+ "teeth": {
+  "T1": true,
+  "T2": true,
+  "T2_detail": "UFE-only planted test; packs use domainrun.pack_teeth",
+  "T3": true
+ },
+ "state": {
+  "CL": 6.0753639778750985
+ },
+ "roles": {
+  "CL": "DIAL"
+ },
+ "lead_values": {
+  "CL": 8.0
+ },
+ "lens": {},
+ "history": [
+  {
+   "round": 0,
+   "start_bad": 2,
+   "accepted": [
+    {
+     "input": "CL",
+     "value": 6.0753639778750985,
+     "v0": 8.0,
+     "role": "DIAL",
+     "discrete": false,
+     "for_lights": [
+      "P2:trough"
+     ],
+     "net": -2,
+     "fixed": [
+      "P2:trough",
+      "P3:exposure"
+     ],
+     "broke": [],
+     "lnf": 0.27519964019448484,
+     "joint_bad_after": 0,
+     "traded": []
+    }
+   ],
+   "n_tried": 5,
+   "best_rejected": [
+    {
+     "input": "CL",
+     "value": 6.0753639778750985,
+     "net": -2,
+     "broke": [],
+     "fixed": [
+      "P2:trough",
+      "P3:exposure"
+     ]
+    },
+    {
+     "input": "D",
+     "value": 354.6205833460346,
+     "net": -1,
+     "broke": [],
+     "fixed": [
+      "P3:exposure"
+     ]
+    },
+    {
+     "input": "CL",
+     "value": 6.767796661306899,
+     "net": -1,
+     "broke": [],
+     "fixed": [
+      "P3:exposure"
+     ]
+    },
+    {
+     "input": "Vd",
+     "value": 65.36235275560209,
+     "net": -1,
+     "broke": [],
+     "fixed": [
+      "P2:trough"
+     ]
+    },
+    {
+     "input": "D",
+     "value": 485.82816639836864,
+     "net": -1,
+     "broke": [
+      "P1:peak"
+     ],
+     "fixed": [
+      "P2:trough",
+      "P3:exposure"
+     ]
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "start_bad": 0,
+   "accepted": [],
+   "n_tried": 0,
+   "best_rejected": []
+  }
+ ],
+ "lead_bad": 2,
+ "final_bad": 0,
+ "fixed": [
+  "P2:trough",
+  "P3:exposure"
+ ],
+ "residue": [],
+ "final_lights": {},
+ "seconds": 0.0
+}

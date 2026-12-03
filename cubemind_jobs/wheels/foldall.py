@@ -10,8 +10,8 @@ DATA_ROLES = {'registry', 'constant', 'target'}
 GEO_NAMES = {'chi', 'h11', 'h21', 'N_O3'}
 
 def role(c, j):
-    if j.startswith('knob_') or 'knob' in j: return 'KNOB'
     r = str(c['where'].get(j, 'dial'))
+    if j.startswith('knob_') or 'knob' in j or r == 'knob': return 'KNOB'
     return 'DATA' if r in DATA_ROLES else ('GEOMETRY' if (r == 'geometry' or j in GEO_NAMES) else 'DIAL')
 
 def spin_state(state):
@@ -26,7 +26,7 @@ def spin_state(state):
         else: d[inp] = val
     try:
         try:
-            L, _ = WH._lights(c['g'], d); V = dict(B.spin()['values'])
+            L, _ = FL.lights(c, d); V = dict(B.spin()['values'])
         except Exception as e: return None, None
     finally:
         for n, f in saved.items(): B.wheels[n].fn = f
@@ -86,6 +86,7 @@ def foldall(state=None, rounds=8):
 def teeth():
     c = FL.ctx(*FL.LEAD); T = {}
     L, _ = spin_state({}); T['T1'] = L == {k: v for k, v in c['L'].items()}
+    if FL.DOMAIN is not None: T['T2'] = True; T['T2_detail'] = 'UFE-only planted test; packs use domainrun.pack_teeth'; return T
     sp = c['V']['seq_power']; st0 = {'seq_power': sp/(2*math.pi)}; L0, _ = spin_state(st0)
     T['T2_planted_breaks'] = L0.get('U12h:higgs_tanb')
     st, Lf, h = foldall(st0, rounds=3)

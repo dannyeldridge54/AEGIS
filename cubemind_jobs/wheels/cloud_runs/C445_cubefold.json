@@ -1,0 +1,514 @@
+{
+ "teeth": {
+  "T1": true,
+  "T2": true,
+  "T3": true
+ },
+ "cube_before": {
+  "HIGH/VISIBLE": 2,
+  "HIGH/DARK": 0,
+  "HIGH/VACUUM": 7,
+  "MID/VISIBLE": 10,
+  "MID/DARK": 1,
+  "MID/VACUUM": 2,
+  "LOW/VISIBLE": 0,
+  "LOW/DARK": 6,
+  "LOW/VACUUM": 10
+ },
+ "cells": {
+  "HIGH/VISIBLE": {
+   "lights": [
+    "U53:hypercharge_D7",
+    "U53:sin2w"
+   ],
+   "split": false,
+   "parts": [
+    {
+     "state": {
+      "hyperD7_dev": 0.1808550212082248
+     },
+     "log": [
+      {
+       "kind": "single",
+       "move": {
+        "hyperD7_dev": 0.1808550212082248
+       },
+       "cell_bad": 1
+      }
+     ],
+     "cell_bad_after": [
+      "U53:sin2w"
+     ],
+     "board_bad_after": 37,
+     "lights": [
+      "U53:hypercharge_D7",
+      "U53:sin2w"
+     ]
+    }
+   ]
+  },
+  "HIGH/VACUUM": {
+   "lights": [
+    "U36:O3_poles",
+    "U36:asymmetry_tuning",
+    "U36:birefringence",
+    "U36:matter_asymmetry",
+    "U39:lvs_barrier",
+    "U41:leptogenesis",
+    "U87:gauge_abs"
+   ],
+   "split": true,
+   "parts": [
+    {
+     "state": {
+      "rotation_mechanism": 1.0,
+      "beta_dtheta": 3.0,
+      "beta_calibrated": 1.0
+     },
+     "log": [
+      {
+       "kind": "single",
+       "move": {
+        "rotation_mechanism": 1.0
+       },
+       "cell_bad": 3
+      },
+      {
+       "kind": "pair",
+       "move": {
+        "beta_dtheta": 3.0,
+        "beta_calibrated": 1.0
+       },
+       "cell_bad": 2
+      }
+     ],
+     "cell_bad_after": [
+      "U36:O3_poles",
+      "U36:asymmetry_tuning"
+     ],
+     "board_bad_after": 36,
+     "lights": [
+      "U36:O3_poles",
+      "U36:asymmetry_tuning",
+      "U36:birefringence",
+      "U36:matter_asymmetry"
+     ]
+    },
+    {
+     "state": {
+      "vol_stab_inf": 1.0
+     },
+     "log": [
+      {
+       "kind": "single",
+       "move": {
+        "vol_stab_inf": 1.0
+       },
+       "cell_bad": 0
+      }
+     ],
+     "cell_bad_after": [],
+     "board_bad_after": 37,
+     "lights": [
+      "U39:lvs_barrier"
+     ]
+    },
+    {
+     "state": {},
+     "log": [],
+     "cell_bad_after": [
+      "U41:leptogenesis"
+     ],
+     "board_bad_after": 38,
+     "lights": [
+      "U41:leptogenesis"
+     ]
+    },
+    {
+     "state": {},
+     "log": [],
+     "cell_bad_after": [
+      "U87:gauge_abs"
+     ],
+     "board_bad_after": 38,
+     "lights": [
+      "U87:gauge_abs"
+     ]
+    }
+   ]
+  },
+  "MID/VISIBLE": {
+   "lights": [
+    "U42:CKM",
+    "U42:PMNS",
+    "U42:down_masses",
+    "U42:lepton_masses",
+    "U42:nu_split",
+    "U42:up_masses",
+    "U43:neutron_lifetime_beam",
+    "U55:knob_down",
+    "U55:knob_lepton",
+    "U55:knob_up"
+   ],
+   "split": true,
+   "parts": [
+    {
+     "state": {},
+     "log": [],
+     "cell_bad_after": [
+      "U42:CKM",
+      "U42:PMNS",
+      "U42:down_masses",
+      "U42:lepton_masses",
+      "U42:nu_split",
+      "U42:up_masses"
+     ],
+     "board_bad_after": 38,
+     "lights": [
+      "U42:CKM",
+      "U42:PMNS",
+      "U42:down_masses",
+      "U42:lepton_masses",
+      "U42:nu_split",
+      "U42:up_masses"
+     ]
+    },
+    {
+     "state": {},
+     "log": [],
+     "cell_bad_after": [
+      "U43:neutron_lifetime_beam"
+     ],
+     "board_bad_after": 38,
+     "lights": [
+      "U43:neutron_lifetime_beam"
+     ]
+    },
+    {
+     "state": {
+      "lepton_circulant": 1.0
+     },
+     "log": [
+      {
+       "kind": "single",
+       "move": {
+        "lepton_circulant": 1.0
+       },
+       "cell_bad": 2
+      }
+     ],
+     "cell_bad_after": [
+      "U55:knob_down",
+      "U55:knob_up"
+     ],
+     "board_bad_after": 37,
+     "lights": [
+      "U55:knob_down",
+      "U55:knob_lepton",
+      "U55:knob_up"
+     ]
+    }
+   ]
+  },
+  "MID/DARK": {
+   "lights": [
+    "U60:moduli_axionDR"
+   ],
+   "split": false,
+   "parts": [
+    {
+     "state": {},
+     "log": [],
+     "cell_bad_after": [
+      "U60:moduli_axionDR"
+     ],
+     "board_bad_after": 38,
+     "lights": [
+      "U60:moduli_axionDR"
+     ]
+    }
+   ]
+  },
+  "MID/VACUUM": {
+   "lights": [
+    "U84:nu_osc_scale",
+    "U86:proton"
+   ],
+   "split": false,
+   "parts": [
+    {
+     "state": {},
+     "log": [],
+     "cell_bad_after": [
+      "U84:nu_osc_scale",
+      "U86:proton"
+     ],
+     "board_bad_after": 38,
+     "lights": [
+      "U84:nu_osc_scale",
+      "U86:proton"
+     ]
+    }
+   ]
+  },
+  "LOW/DARK": {
+   "lights": [
+    "U48:extra_radiation",
+    "U48:lensing_S8_DES",
+    "U56:alpha_MZ",
+    "U83:pi0_BBN",
+    "U83:relic",
+    "U83:relic_pion"
+   ],
+   "split": false,
+   "parts": [
+    {
+     "state": {
+      "xi_D": 0.0002,
+      "LamD_ratio": 0.20550290308915492
+     },
+     "log": [
+      {
+       "kind": "pair",
+       "move": {
+        "xi_D": 0.0002,
+        "LamD_ratio": 0.20550290308915492
+       },
+       "cell_bad": 4
+      }
+     ],
+     "cell_bad_after": [
+      "U48:extra_radiation",
+      "U48:lensing_S8_DES",
+      "U56:alpha_MZ",
+      "U83:relic"
+     ],
+     "board_bad_after": 36,
+     "lights": [
+      "U48:extra_radiation",
+      "U48:lensing_S8_DES",
+      "U56:alpha_MZ",
+      "U83:pi0_BBN",
+      "U83:relic",
+      "U83:relic_pion"
+     ]
+    }
+   ]
+  },
+  "LOW/VACUUM": {
+   "lights": [
+    "U44:BBN_elements_Li7H",
+    "U44:dark_energy_Omega_Lambda",
+    "U50:sound",
+    "U58:drift",
+    "U59:coupled",
+    "U61:IGMF",
+    "U62:desi_dark_energy",
+    "U63:scalar_axion",
+    "U63:scalar_dark_energy",
+    "U76:cmb_spectra"
+   ],
+   "split": true,
+   "parts": [
+    {
+     "state": {},
+     "log": [],
+     "cell_bad_after": [
+      "U44:BBN_elements_Li7H",
+      "U44:dark_energy_Omega_Lambda"
+     ],
+     "board_bad_after": 38,
+     "lights": [
+      "U44:BBN_elements_Li7H",
+      "U44:dark_energy_Omega_Lambda"
+     ]
+    },
+    {
+     "state": {
+      "wa_thread": -0.1
+     },
+     "log": [
+      {
+       "kind": "single",
+       "move": {
+        "wa_thread": -0.1
+       },
+       "cell_bad": 0
+      }
+     ],
+     "cell_bad_after": [],
+     "board_bad_after": 37,
+     "lights": [
+      "U50:sound"
+     ]
+    },
+    {
+     "state": {
+      "wa_thread": -0.3
+     },
+     "log": [
+      {
+       "kind": "single",
+       "move": {
+        "wa_thread": -0.3
+       },
+       "cell_bad": 0
+      }
+     ],
+     "cell_bad_after": [],
+     "board_bad_after": 35,
+     "lights": [
+      "U58:drift"
+     ]
+    },
+    {
+     "state": {
+      "wa_thread": -0.3
+     },
+     "log": [
+      {
+       "kind": "single",
+       "move": {
+        "wa_thread": -0.3
+       },
+       "cell_bad": 0
+      }
+     ],
+     "cell_bad_after": [],
+     "board_bad_after": 35,
+     "lights": [
+      "U59:coupled"
+     ]
+    },
+    {
+     "state": {},
+     "log": [],
+     "cell_bad_after": [
+      "U61:IGMF"
+     ],
+     "board_bad_after": 38,
+     "lights": [
+      "U61:IGMF"
+     ]
+    },
+    {
+     "state": {},
+     "log": [],
+     "cell_bad_after": [
+      "U62:desi_dark_energy"
+     ],
+     "board_bad_after": 38,
+     "lights": [
+      "U62:desi_dark_energy"
+     ]
+    },
+    {
+     "state": {
+      "w0_thread": -0.9009507673093053
+     },
+     "log": [
+      {
+       "kind": "single",
+       "move": {
+        "w0_thread": -0.9009507673093053
+       },
+       "cell_bad": 0
+      }
+     ],
+     "cell_bad_after": [],
+     "board_bad_after": 36,
+     "lights": [
+      "U63:scalar_axion",
+      "U63:scalar_dark_energy"
+     ]
+    },
+    {
+     "state": {},
+     "log": [],
+     "cell_bad_after": [
+      "U76:cmb_spectra"
+     ],
+     "board_bad_after": 38,
+     "lights": [
+      "U76:cmb_spectra"
+     ]
+    }
+   ]
+  }
+ },
+ "merged_state": {
+  "hyperD7_dev": 0.1808550212082248,
+  "rotation_mechanism": 1.0,
+  "beta_dtheta": 3.0,
+  "beta_calibrated": 1.0,
+  "vol_stab_inf": 1.0,
+  "lepton_circulant": 1.0,
+  "xi_D": 0.0002,
+  "LamD_ratio": 0.20550290308915492,
+  "wa_thread": -0.3,
+  "w0_thread": -0.9009507673093053
+ },
+ "cross_cell_conflicts": {
+  "wa_thread": [
+   -0.3,
+   -0.1
+  ]
+ },
+ "merged_bad": 30,
+ "joint_state": {
+  "hyperD7_dev": 0.1808550212082248,
+  "rotation_mechanism": 1.0,
+  "beta_dtheta": 3.0,
+  "beta_calibrated": 1.0,
+  "vol_stab_inf": 1.0,
+  "lepton_circulant": 1.0,
+  "xi_D": 0.0002,
+  "LamD_ratio": 0.20550290308915492,
+  "wa_thread": -0.39150083248661033,
+  "w0_thread": -0.9009507673093053,
+  "coupled_dphi": 1.0
+ },
+ "residue": [
+  "U36:O3_poles",
+  "U36:asymmetry_tuning",
+  "U41:leptogenesis",
+  "U42:CKM",
+  "U42:PMNS",
+  "U42:down_masses",
+  "U42:lepton_masses",
+  "U42:nu_split",
+  "U42:up_masses",
+  "U43:neutron_lifetime_beam",
+  "U44:BBN_elements_Li7H",
+  "U44:dark_energy_Omega_Lambda",
+  "U48:extra_radiation",
+  "U48:lensing_S8_DES",
+  "U53:sin2w",
+  "U55:knob_down",
+  "U55:knob_up",
+  "U56:alpha_MZ",
+  "U60:moduli_axionDR",
+  "U61:IGMF",
+  "U62:desi_dark_energy",
+  "U76:cmb_spectra",
+  "U83:relic",
+  "U84:nu_osc_scale",
+  "U86:proton",
+  "U87:gauge_abs"
+ ],
+ "cube_after": {
+  "HIGH/VISIBLE": 1,
+  "HIGH/DARK": 0,
+  "HIGH/VACUUM": 4,
+  "MID/VISIBLE": 9,
+  "MID/DARK": 1,
+  "MID/VACUUM": 2,
+  "LOW/VISIBLE": 0,
+  "LOW/DARK": 4,
+  "LOW/VACUUM": 5
+ },
+ "global_pairpress_bad": 26,
+ "final_bad": 26,
+ "lead_bad": 38,
+ "seconds": 175.3
+}

@@ -1,0 +1,100 @@
+{
+ "teeth": {
+  "T1": true,
+  "T2": true,
+  "T3": true
+ },
+ "cube_before": {
+  "HIGH/VISIBLE": 0,
+  "HIGH/DARK": 0,
+  "HIGH/VACUUM": 0,
+  "MID/VISIBLE": 1,
+  "MID/DARK": 0,
+  "MID/VACUUM": 1,
+  "LOW/VISIBLE": 0,
+  "LOW/DARK": 0,
+  "LOW/VACUUM": 0
+ },
+ "cells": {
+  "MID/VISIBLE": {
+   "lights": [
+    "P2:trough"
+   ],
+   "split": false,
+   "parts": [
+    {
+     "state": {
+      "CL": 6.0753639778750985
+     },
+     "log": [
+      {
+       "kind": "single",
+       "move": {
+        "CL": 6.0753639778750985
+       },
+       "cell_bad": 0
+      }
+     ],
+     "cell_bad_after": [],
+     "board_bad_after": 0,
+     "lights": [
+      "P2:trough"
+     ]
+    }
+   ]
+  },
+  "MID/VACUUM": {
+   "lights": [
+    "P3:exposure"
+   ],
+   "split": false,
+   "parts": [
+    {
+     "state": {
+      "D": 354.6205833460346
+     },
+     "log": [
+      {
+       "kind": "single",
+       "move": {
+        "D": 354.6205833460346
+       },
+       "cell_bad": 0
+      }
+     ],
+     "cell_bad_after": [],
+     "board_bad_after": 1,
+     "lights": [
+      "P3:exposure"
+     ]
+    }
+   ]
+  }
+ },
+ "merged_state": {
+  "CL": 6.0753639778750985,
+  "D": 354.6205833460346
+ },
+ "cross_cell_conflicts": {},
+ "merged_bad": 0,
+ "joint_state": {
+  "CL": 6.0753639778750985,
+  "D": 354.6205833460346
+ },
+ "residue": [],
+ "cube_after": {
+  "HIGH/VISIBLE": 0,
+  "HIGH/DARK": 0,
+  "HIGH/VACUUM": 0,
+  "MID/VISIBLE": 0,
+  "MID/DARK": 0,
+  "MID/VACUUM": 0,
+  "LOW/VISIBLE": 0,
+  "LOW/DARK": 0,
+  "LOW/VACUUM": 0
+ },
+ "global_pairpress_bad": 0,
+ "final_bad": 0,
+ "lead_bad": 2,
+ "seconds": 0.0
+}

@@ -1,0 +1,62 @@
+{
+ "teeth": {
+  "T_window_contains_truth": true,
+  "window": [
+   0.001,
+   0.8353625469578261
+  ],
+  "truth": 0.25,
+  "T_foldall_fixes": true,
+  "state": {
+   "CL": 6.0753639778750985
+  }
+ },
+ "foldloop": {
+  "P2:trough": "CANDIDATE-FIX",
+  "P3:exposure": "CANDIDATE-FIX"
+ },
+ "foldall": {
+  "state": {
+   "CL": 6.0753639778750985
+  },
+  "residue": [],
+  "teeth": {
+   "T1": true,
+   "T2": true,
+   "T2_detail": "UFE-only planted test; packs use domainrun.pack_teeth",
+   "T3": true
+  }
+ },
+ "pairpress": {
+  "state": {
+   "CL": 6.0753639778750985
+  },
+  "residue": []
+ },
+ "cubefold": {
+  "before": {
+   "HIGH/VISIBLE": 0,
+   "HIGH/DARK": 0,
+   "HIGH/VACUUM": 0,
+   "MID/VISIBLE": 1,
+   "MID/DARK": 0,
+   "MID/VACUUM": 1,
+   "LOW/VISIBLE": 0,
+   "LOW/DARK": 0,
+   "LOW/VACUUM": 0
+  },
+  "after": {
+   "HIGH/VISIBLE": 0,
+   "HIGH/DARK": 0,
+   "HIGH/VACUUM": 0,
+   "MID/VISIBLE": 0,
+   "MID/DARK": 0,
+   "MID/VACUUM": 0,
+   "LOW/VISIBLE": 0,
+   "LOW/DARK": 0,
+   "LOW/VACUUM": 0
+  },
+  "residue": [],
+  "conflicts": {}
+ }
+}

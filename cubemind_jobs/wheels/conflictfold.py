@@ -20,7 +20,7 @@ def board(overs):
             w.fn = (lambda f, inp, val: (lambda **kw: dict(f(**kw), **{inp: val})))(w.fn, inp, val)
         else: d[inp] = val
     try:
-        try: L, _ = WH._lights(c['g'], d)
+        try: L, _ = FL.lights(c, d)
         except Exception as e: return dict(net=None, broke=[], fixed=[], crash=repr(e)[:120])
     finally:
         for n, f in saved.items(): B.wheels[n].fn = f

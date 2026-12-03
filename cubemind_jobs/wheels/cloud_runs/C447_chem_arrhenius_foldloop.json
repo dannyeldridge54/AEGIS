@@ -1,0 +1,422 @@
+{
+ "teeth": {
+  "T1_5pct": [
+   [
+    "2/1*pi^1",
+    3,
+    0.195,
+    false
+   ],
+   [
+    "6/1",
+    3,
+    0.195,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(-1/3)",
+    5,
+    0.554,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(1/3)",
+    5,
+    0.554,
+    false
+   ],
+   [
+    "6/1*Vol^(-1/3)",
+    5,
+    0.554,
+    false
+   ]
+  ],
+  "T1": true,
+  "T1_detail": [
+   [
+    "2/1*pi^1",
+    3,
+    0.089,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(-1/3)",
+    5,
+    0.295,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(1/3)",
+    5,
+    0.295,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(-2/3)",
+    7,
+    0.622,
+    false
+   ],
+   [
+    "2/1*pi^1*Vol^(2/3)",
+    7,
+    0.622,
+    false
+   ]
+  ],
+  "T1b_reported": {
+   "light": "R2:equilibrium",
+   "input": "T",
+   "outcome": "LENS-WEAK",
+   "cands": []
+  },
+  "T2": true,
+  "T2_detail": {
+   "factor": 0.408248290463863,
+   "cands": [
+    [
+     "2/5",
+     4
+    ],
+    [
+     "1/8*pi^1",
+     5
+    ],
+    [
+     "3/8",
+     5
+    ],
+    [
+     "4/1*pi^-2",
+     6
+    ],
+    [
+     "2/5*Vol^(-1/3)",
+     6
+    ]
+   ]
+  },
+  "T3": true
+ },
+ "lights": {
+  "R1:rate": {
+   "key": "R1:rate",
+   "status": "NO-FORM",
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "R1:rate",
+     "input": "A",
+     "v0": 10000000000.0,
+     "window": [
+      500286461057.5245,
+      604296390238.1335
+     ],
+     "factor": [
+      50.02864610575245,
+      60.42963902381335
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "R1:rate",
+     "input": "A",
+     "form": "1/5*g_s^1",
+     "value": 60.0,
+     "complexity": 5,
+     "p_LE": 0.7955,
+     "hit": false,
+     "fit": {
+      "frac": 0.4,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "R1:rate",
+     "input": "A",
+     "form": "2/11*g_s^1",
+     "value": 54.54545454545455,
+     "complexity": 7,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.2,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "R1:rate",
+     "input": "A",
+     "form": "6/1*pi^2",
+     "value": 59.21762640653615,
+     "complexity": 7,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.4,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "R1:rate",
+     "input": "A",
+     "form": "1/5*g_s^1*Vol^(-1/3)",
+     "value": 60.0,
+     "complexity": 7,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.4,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "R1:rate",
+     "input": "A",
+     "form": "1/5*g_s^1*Vol^(1/3)",
+     "value": 60.0,
+     "complexity": 7,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.4,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "FOLD",
+     "key": "R1:rate",
+     "input": "k_obs",
+     "v0": 19.67488661945756,
+     "window": [
+      0.3255833881732167,
+      0.3932724179236849
+     ],
+     "factor": [
+      0.016548170999431816,
+      0.019988548118735103
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "R1:rate",
+     "input": "k_obs",
+     "form": "5/1*g_s^-1",
+     "value": 0.016666666666666666,
+     "complexity": 5,
+     "p_LE": 0.7955,
+     "hit": false,
+     "fit": {
+      "frac": 0.4,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "R1:rate",
+     "input": "k_obs",
+     "form": "11/2*g_s^-1",
+     "value": 0.018333333333333333,
+     "complexity": 7,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.2,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "R1:rate",
+     "input": "k_obs",
+     "form": "1/6*pi^-2",
+     "value": 0.01688686394038963,
+     "complexity": 7,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.4,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "R1:rate",
+     "input": "k_obs",
+     "form": "5/1*g_s^-1*Vol^(-1/3)",
+     "value": 0.016666666666666666,
+     "complexity": 7,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.4,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "R1:rate",
+     "input": "k_obs",
+     "form": "5/1*g_s^-1*Vol^(1/3)",
+     "value": 0.016666666666666666,
+     "complexity": 7,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.4,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    }
+   ]
+  },
+  "R3:halflife": {
+   "key": "R3:halflife",
+   "status": "UPSTREAM-R1",
+   "target": {
+    "input": "k",
+    "window": [
+     15.191509725251386,
+     25.36630359613397
+    ]
+   },
+   "log": [
+    {
+     "step": "FOLD",
+     "key": "R3:halflife",
+     "input": "k",
+     "v0": 0.3570217595110894,
+     "window": [
+      15.191509725251386,
+      25.36630359613397
+     ],
+     "factor": [
+      42.550655024654105,
+      71.04974114426791
+     ],
+     "paired": null
+    },
+    {
+     "step": "LENS",
+     "key": "R3:halflife",
+     "input": "k",
+     "form": "1/5*g_s^1",
+     "value": 60.0,
+     "complexity": 5,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.6,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "R3:halflife",
+     "input": "k",
+     "form": "1/6*g_s^1",
+     "value": 50.0,
+     "complexity": 5,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.6,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "R3:halflife",
+     "input": "k",
+     "form": "1/2*pi^-1*g_s^1",
+     "value": 47.74648292756861,
+     "complexity": 5,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.6,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "R3:halflife",
+     "input": "k",
+     "form": "2/11*g_s^1",
+     "value": 54.54545454545455,
+     "complexity": 7,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.6,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "LENS",
+     "key": "R3:halflife",
+     "input": "k",
+     "form": "6/1*pi^2",
+     "value": 59.21762640653615,
+     "complexity": 7,
+     "p_LE": 1.0,
+     "hit": false,
+     "fit": {
+      "frac": 0.8,
+      "n": 5,
+      "ok": false
+     },
+     "result": "FIT-FAIL -> next"
+    },
+    {
+     "step": "UPSTREAM",
+     "key": "R3:halflife",
+     "input": "k",
+     "producer": "R1",
+     "target": [
+      15.191509725251386,
+      25.36630359613397
+     ]
+    }
+   ],
+   "upstream_lights": [
+    "R1:rate"
+   ]
+  }
+ },
+ "seconds": 0.1
+}
