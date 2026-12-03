@@ -144,6 +144,7 @@ def data_chi2(W0, gs):
 
 CHI_LEAD = 72
 LAST_CANDS = []
+LAST_RANKED = []
 
 def board_cache_fn():
     """board-score cache, keyed by the board's own code + data fingerprint"""
@@ -170,6 +171,15 @@ def walk_candidates(cands, log=print):
     """C416 candidate walker: every distinct window vacuum is spun on the board; rank = most IN, then fewest OUT, then smallest N.
     Board scores are cached per (W0, g_s) rounded and per board fingerprint, so reruns and new search rounds only walk what is new."""
     global LAST_CANDS; LAST_CANDS = list(cands)                         # C429: every window vacuum, for T1
+    try:                                                                  # C429 W3: a broken D3 tadpole is not a solution - veto before ranking
+        import field as _FD
+        _cwd = os.getcwd(); os.chdir(ROOT)
+        try: _room = float(_FD.wire(LEAD_CAND)[1].get('room_left', 1e9))
+        finally: os.chdir(_cwd)
+        _keep = [c for c in cands if c['N'] <= _room]
+        log(f'[walker] tadpole veto: room_left {_room:.0f}, {len(cands) - len(_keep)} of {len(cands)} candidates removed (N > room)')
+        if _keep: cands = _keep
+    except Exception as _ex: log(f'[walker] tadpole veto skipped ({type(_ex).__name__})')
     from r2sys.checkpoint import stage
     import hashlib, glob as _g
     cache_fn = board_cache_fn()
@@ -200,6 +210,7 @@ def walk_candidates(cands, log=print):
     ranked = sorted(cands, key=lambda c: (-cache[key_(c)]['IN'], cache[key_(c)]['OUT'], c['pull_chi2'] if c.get('pull_chi2') is not None else 1e30, c['N']))
     for c in ranked: c['board'] = {x: cache[f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}"][x] for x in ('IN', 'EDGE', 'OUT')}
     log(f'[walker] {len(keys)} distinct (W0, g_s) points, {len(todo)} new board spins; best IN {ranked[0]["board"]["IN"]} OUT {ranked[0]["board"]["OUT"]}' if ranked else '[walker] no candidates')
+    global LAST_RANKED; LAST_RANKED = ranked                              # C429 GP: the whole ranked list, for grab-and-press
     return ranked
 
 def _load_json(fn, default):

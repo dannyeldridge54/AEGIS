@@ -733,7 +733,7 @@ def d_H1b(ctx):
     import subprocess
     from scipy.stats import chi2 as X2
     v = _vac(ctx)
-    p_ = subprocess.run([sys.executable, os.path.join(WH, 'h1_pulls.py'), repr(v['W0']), repr(v['gs'])], capture_output=True, text=True, timeout=3000, env=dict(os.environ, LB_TRACK=f'_h1b_{os.getpid()}'))
+    p_ = subprocess.run([sys.executable, os.path.join(WH, 'h1_pulls.py'), repr(v['W0']), repr(v['gs'])], capture_output=True, text=True, timeout=3000, env=dict(os.environ, LB_TRACK=f'_h1b_{os.getpid()}_{ctx.get("_track", "")}'))
     line = [l for l in p_.stdout.splitlines() if l.startswith('H1JSON')]
     if not line: return dict(status='FAIL', values=dict(stderr=p_.stderr[-600:]), note='H1b helper failed')
     J = json.loads(line[-1][6:]); P = {}
@@ -825,6 +825,39 @@ def d_D6(ctx, room_N=100.0):
                      + f'; room left after the visible quiver and the N = {room_N:.0f} vacuum: {room:.0f} ({roomO3:.2f} with O3s) -> {len(fits)} assignments fit ({len(conf3)} with an SU(3)-like node). '
                      f'Ladder of minimal costs dP3->dP0: {ladder}, ratios {ratios} - ' + ('constant (self-similar)' if len(set(r for r in ratios if r)) == 1 else 'not a constant ratio (no fractal signal in the D7 cost)'))
 
+# ---------------------------------------------------------------- GP: grab (walker over every eligible vacuum) and press (derive stages on the top 8) (PREREG_C429_GP)
+def d_GP(ctx, K=8):
+    import ufe_engine as UE
+    ranked = list(getattr(UE, 'LAST_RANKED', []) or getattr(sys.modules.get('__main__'), 'LAST_RANKED', []) or [])
+    if not ranked: return dict(status='OPEN', values={}, note='no walker ranking in this process (run the full pass)')
+    rows = []; seen = set()
+    for c in ranked:
+        k = (round(c['W0'], 3), round(c['g_s'], 4))
+        if k in seen: continue
+        seen.add(k)
+        if len(rows) >= K: break
+        cx = {'0.2': {'values': {'best': c}}, '_track': f'gp{len(rows)}'}; r = dict(N=c['N'], W0=c['W0'], g_s=c['g_s'], IN=(c.get('board') or {}).get('IN'), OUT=(c.get('board') or {}).get('OUT'))
+        try: t = d_C1s(cx)['values']; r.update(ns_pull=t['n_s']['pull'], running_pull=(t.get('running') or {}).get('pull'))
+        except Exception: r.update(ns_pull=None)
+        try: h = d_H1b(cx)['values']; r.update(chi2=h['chi2'], dof=h['dof'], p=h['p'])
+        except Exception: r.update(chi2=None, p=None)
+        try: r['eta_B'] = d_C3b(cx)['values']['eta_B_max']
+        except Exception: r['eta_B'] = None
+        try: r['d23'] = d_B6(cx)['values']['d23']
+        except Exception: r['d23'] = None
+        try: r['dNeff'] = d_C4(cx)['values']['dN_eff']; r['Li7'] = d_E2(cx)['values']['Li7_H_pred']
+        except Exception: pass
+        try: r['uplift'] = d_A6(cx)['status']
+        except Exception: r['uplift'] = None
+        r['hard'] = sum([r.get('ns_pull') is not None and abs(r['ns_pull']) <= 2, (r.get('p') or 0) > 0.05, r.get('uplift') == 'PASS', (r.get('eta_B') or 0) >= 6.1e-10 / 3])
+        rows.append(r)
+    top = max(rows, key=lambda r: (r['hard'], -(r.get('chi2') or 1e9), r.get('IN') or 0))
+    rec = ranked[0]; same = abs(top['W0'] - rec['W0']) < 1e-6 and abs(top['g_s'] - rec['g_s']) < 1e-8
+    st = 'PASS' if top['hard'] == 4 else ('EDGE' if top['hard'] == 3 else 'FAIL')
+    fmt = lambda r: f"N {r['N']:.0f} W0 {r['W0']:.3g} g_s {r['g_s']:.4f}: IN {r['IN']}, n_s {r.get('ns_pull') if r.get('ns_pull') is None else round(r['ns_pull'], 1)}, chi2 {r.get('chi2') if r.get('chi2') is None else round(r['chi2'], 1)}/{r.get('dof')}, eta_B {r.get('eta_B') or 0:.1e}, uplift {r.get('uplift')}, hard {r['hard']}/4"
+    return dict(status=st, values=dict(pressed=rows, top=top, agrees_with_walker=same),
+                note=f'grabbed {len(ranked)} eligible vacua, pressed the top {len(rows)}; best: ' + fmt(top) + ('; agrees with the walker' if same else '; the walker picked ' + fmt(next(r for r in rows if abs(r['W0'] - rec['W0']) < 1e-6) if any(abs(r['W0'] - rec['W0']) < 1e-6 for r in rows) else rows[0]) + ' (vacuum of record unchanged - Danny decides)'))
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'reference model: blow-up inflation (not the lead inflaton)', d_C1), ('C1s', 'inflaton: SERAPIS at the solved volume', d_C1s), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('DE', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -841,7 +874,7 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('A4', 'Lambda (vacuum count)', d_A4), ('A5b', 'O3-plane candidates', d_A5b),
           ('H1', 'pulls and chi^2 of the Gaussian lights', d_H1),
           ('V1', 'volume tension probe (g_s 0.07-0.11)', d_V1),
-          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b), ('D2b', 'interacting DM fraction for S8', d_D2b), ('D1b', 'dark wall from r = v_D/v', d_D1b), ('B3b', '3-7 spectrum from RR tadpoles', d_B3b), ('A2b', 'Vafa count of all moduli + O7 parity', d_A2b), ('H1b', 'every board pull (chi^2)', d_H1b), ('T1', 'D3 tadpole vs SERAPIS n_s', d_T1), ('T1b', 'tadpole vs n_s with one D7 wall', d_T1b), ('D6', 'partial dark copy down the dP ladder (Danny H)', d_D6),
+          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b), ('D2b', 'interacting DM fraction for S8', d_D2b), ('D1b', 'dark wall from r = v_D/v', d_D1b), ('B3b', '3-7 spectrum from RR tadpoles', d_B3b), ('A2b', 'Vafa count of all moduli + O7 parity', d_A2b), ('H1b', 'every board pull (chi^2)', d_H1b), ('T1', 'D3 tadpole vs SERAPIS n_s', d_T1), ('T1b', 'tadpole vs n_s with one D7 wall', d_T1b), ('D6', 'partial dark copy down the dP ladder (Danny H)', d_D6), ('GP', 'grab and press over every eligible vacuum', d_GP),
           ('CM', 'CubeMind research inbox', d_CM)]
 
 # C429: stages built in parallel modules (ufe_derive_tw: twisted moduli; ufe_derive_e3: E3 instantons)

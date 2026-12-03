@@ -211,7 +211,7 @@ def strings(master, src, branch):
     d['chi'] = src.get('chi_geom', master.get('chi', 24.0))
     # D3 budget threads
     budget = src['quiver_D7_min'] if branch == 'quiver' and src.get('quiver_D7_min', -1) > 0 else master.get('visible_budget', 12.0); d['visible_budget'] = budget
-    walls = 2 if any(master.get(k) is not None for k in ('dD_p', 'vD_ratio', 'dark_mismatch')) or master.get('dark_seed_3vol') else 1      # C146: a mirror dark wall needs its own copy of the visible quiver's charge
+    walls = 2 if (any(master.get(k) is not None for k in ('dD_p', 'vD_ratio', 'dark_mismatch')) or master.get('dark_seed_3vol')) and master.get('dark_copy') != 'partial' else 1   # C429 W3: partial dark copy (D6) carries no D7 wall      # C146: a mirror dark wall needs its own copy of the visible quiver's charge
     d['walls'] = walls
     if 'fold_room_whitney' in src: d['room_left'] = src['fold_room_whitney'] - walls*budget; d['fold_tadpole'] = d['room_left']
     # monopole relic from M_PS (one thread)

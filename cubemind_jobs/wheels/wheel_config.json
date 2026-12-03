@@ -520,7 +520,8 @@
      "AD_flat_n": 6.0,
      "loop_selfconsistent": 0.0,
      "loop_lambda": 0.0,
-     "loop_a": 0.0
+     "loop_a": 0.0,
+     "dark_copy": "partial"
     },
     "fixed": {
      "strings_scale": 2,
