@@ -66,6 +66,7 @@ pre { margin:0; max-height:300px; overflow:auto; font-size:11.5px; color:var(--m
       <h2>Vacuum on a723:x2 (item 0.2)</h2>
       <div class="kv" id="vac"></div>
       <div style="margin-top:12px" id="vacrounds"></div>
+      <div style="margin-top:12px"><h2>Board walk: vacua ranked by the lead board</h2><div id="rank"></div></div>
       <div style="margin-top:12px"><h2>Tadpole N of distinct vacua in the window</h2><div class="bars" id="nhist"></div></div>
     </section>
     <section class="panel"><h2>All 36 moduli (item 0.2b)</h2><div class="kv" id="mod"></div></section>
@@ -99,11 +100,16 @@ function render(d) {
   const vl = L.vacuum || {};
   $('vac').innerHTML = [['status', `<span class="pill ${cls((items['0.2']||{}).status)}">${esc((items['0.2']||{}).status || (vl.phase ? 'running' : '-'))}</span>`],
     ['N flux', b ? fmt(b.N, 0) : '-'], ['g_s', b ? fmt(b.g_s) : '-'], ['W0', b ? fmt(b.W0, 3) : '-'], ['|t| max', b ? fmt(b.t_abs, 3) : '-'],
-    ['in window', v.n_distinct_in_window ?? '-'], ['controlled', v.n_controlled ?? '-'],
+    ['board IN / OUT', b && b.board ? b.board.IN + ' / ' + b.board.OUT : '-'], ['in window', v.n_distinct_in_window ?? '-'], ['controlled', v.n_controlled ?? '-'],
     ['W0 median', v.W0_quartiles ? fmt(v.W0_quartiles[2], 3) : '-']].map(([k, x]) => `<div><span>${k}</span><b>${x}</b></div>`).join('');
   const rounds = (v.rounds && v.rounds.length ? v.rounds : vl.rounds) || [];
   $('vacrounds').innerHTML = (vl.phase && running ? `<div class="note">round ${vl.round}: ${esc(vl.phase)}</div>` : '') + (rounds.length ? `<table><thead><tr><th>round</th><th>candidates</th><th>prefiltered</th><th>screened</th><th>new</th></tr></thead><tbody>` +
     rounds.map(r => `<tr class="mono"><td>${r.round}</td><td>${r.candidates}</td><td>${r.prefiltered}</td><td>${r.screened}</td><td>${r.new_controlled}</td></tr>`).join('') + '</tbody></table>' : '');
+  const ref = v.board_reference, rk = v.board_rank || [];
+  $('rank').innerHTML = rk.length ? (ref ? `<div class="note">hand-set master (W0 10.0, g_s 0.12): IN ${ref.IN} · OUT ${ref.OUT}</div>` : '') +
+    `<table><thead><tr><th>#</th><th>IN</th><th>OUT</th><th>N</th><th>g_s</th><th>W0</th></tr></thead><tbody>` +
+    rk.map((c, i) => `<tr class="mono"><td>${i + 1}</td><td>${(c.board||{}).IN ?? '-'}</td><td>${(c.board||{}).OUT ?? '-'}</td><td>${fmt(c.N, 0)}</td><td>${fmt(c.g_s)}</td><td>${fmt(c.W0, 3)}</td></tr>`).join('') + '</tbody></table>'
+    : '<div class="empty">board walk not run yet</div>';
   const nh = v.N_hist || {}; const mx = Math.max(1, ...Object.values(nh));
   $('nhist').innerHTML = Object.keys(nh).length ? Object.entries(nh).map(([n, c]) => `<div class="bar mono"><span>N ${n}</span><i style="width:${100 * c / mx}%"></i><span>${c}</span></div>`).join('') : '<div class="empty">no vacua yet</div>';
   const m = (items['0.2b'] || {}).values || {};

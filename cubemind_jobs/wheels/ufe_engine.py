@@ -16,7 +16,8 @@ sys.path[:0] = [WH, R2, LAB]
 os.environ.setdefault('SYMPY_GROUND_TYPES', 'python')
 LEAD_CAND, LEAD_HOST = 'quiver_onehost', 'a723d5aa1c7b:x2'
 STATUS_FN = os.path.join(WH, 'ufe_status.json'); HIST_FN = os.path.join(WH, 'ufe_status_history.jsonl')
-WINDOW = dict(gs=(0.10, 0.15), N_max=128, trunc_max=1e-8, resid_max=1e-11)      # plan item 0.2 pass test (fixed before the run, C406 plan)
+WINDOW = dict(gs=(0.10, 0.15), N_max=128, trunc_max=1e-8, resid_max=1e-11)
+BOARD_REF = dict(W0=10.026646925176768, g_s=0.12006688592959408, band=(0.105, 0.125), max_extra_rounds=4)   # C416: the hand-set master the solved vacuum must match or beat on the board      # plan item 0.2 pass test (fixed before the run, C406 plan)
 
 LIVE_FN = os.path.join(WH, 'ufe_live.json'); TEETH_FN = os.path.join(WH, 'ufe_teeth.json')
 _LIVE = {}
@@ -106,6 +107,44 @@ def _vacuum_search():
         if rnd > 0 and not (after - before): break
     return dict(sols=sols, rounds=rounds)
 
+def board_score(W0, gs):
+    """spin the lead with a candidate vacuum's (W0, g_s): the board sees the vacuum only through these two numbers"""
+    import field as FD
+    from collections import Counter
+    cwd = os.getcwd(); os.chdir(ROOT)
+    try: L = FD.spin_field(LEAD_CAND, quiet=True, over={'W0': W0, 'g_s': gs, 'W0_from': 'flux'})['L']
+    finally: os.chdir(cwd)
+    c = Counter(L.values()); return dict(IN=c['IN'], EDGE=c['EDGE'], OUT=c['OUT'], out=sorted(k for k, v in L.items() if v == 'OUT'))
+
+def walk_candidates(cands, log=print):
+    """C416 candidate walker: every distinct window vacuum is spun on the board; rank = most IN, then fewest OUT, then smallest N.
+    Board scores are cached per (W0, g_s) rounded and per board fingerprint, so reruns and new search rounds only walk what is new."""
+    from r2sys.checkpoint import stage
+    import hashlib, glob as _g
+    fp = hashlib.sha1()
+    for f in sorted([os.path.join(WH, 'data_registry.json'), os.path.join(WH, 'wheel_config.json')] + _g.glob(os.path.join(WH, '*.py'))):
+        if os.path.basename(f) in ('ufe_engine.py', 'ufe_display.py'): continue
+        try: fp.update(open(f, 'rb').read())
+        except Exception: pass
+    cache_fn = os.path.join(R2, 'checkpoints', f'board_scores_{fp.hexdigest()[:12]}.json')
+    cache = _load_json(cache_fn, {})
+    keys = {}
+    for c in cands: keys.setdefault(f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}", c)
+    todo = [k for k in keys if k not in cache]
+    for i, k in enumerate(todo):
+        W0, gs = map(float, k.split('|')); live(vacuum=dict(phase=f'board walk {i + 1}/{len(todo)} (W0 {W0}, g_s {gs})'))
+        try: cache[k] = board_score(W0, gs)
+        except Exception as ex: cache[k] = dict(IN=-1, EDGE=0, OUT=999, out=[repr(ex)[:80]])
+        if i % 5 == 4 or i == len(todo) - 1: json.dump(cache, open(cache_fn, 'w'))
+    ranked = sorted(cands, key=lambda c: (-cache[f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}"]['IN'], cache[f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}"]['OUT'], c['N']))
+    for c in ranked: c['board'] = {x: cache[f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}"][x] for x in ('IN', 'EDGE', 'OUT')}
+    log(f'[walker] {len(keys)} distinct (W0, g_s) points, {len(todo)} new board spins; best IN {ranked[0]["board"]["IN"]} OUT {ranked[0]["board"]["OUT"]}' if ranked else '[walker] no candidates')
+    return ranked
+
+def _load_json(fn, default):
+    try: return json.load(open(fn))
+    except Exception: return default
+
 def st_02(ctx):
     from r2sys.checkpoint import stage
     import e2_vacuum as EV
@@ -114,14 +153,35 @@ def st_02(ctx):
     valid = [s for s in sols if good(s)]
     inwin = sorted([s for s in valid if WINDOW['gs'][0] <= s['g_s'] <= WINDOW['gs'][1] and 0 < s['N'] <= WINDOW['N_max']], key=lambda s: (s['N'], -s['W0']))
     closest = sorted(valid, key=lambda s: (abs(s['g_s'] - 0.12) / 0.12 + max(0, s['N'] - WINDOW['N_max']) / WINDOW['N_max']))[:5]
-    best = inwin[0] if inwin else None
+    walk = walk_candidates([dict(s) for s in {(round(s['N']), round(s['g_s'], 6), round(s['W0'], 6)): s for s in inwin}.values()]) if inwin else []
+    # C416 keep going: until the best vacuum lights the board at least as well as the hand-set master, search more rounds in the board's good band
+    ref = board_score(BOARD_REF['W0'], BOARD_REF['g_s']); extra = []
+    band = BOARD_REF['band']
+    for k in range(BOARD_REF['max_extra_rounds']):
+        if walk and walk[0]['board']['IN'] >= ref['IN']: break
+        live(vacuum=dict(phase=f'focused round {k + 1}: best IN {walk[0]["board"]["IN"] if walk else None} < master {ref["IN"]}'))
+        C = stage('C416_focus_gather', dict(round=k, band=band), lambda: EV.gather(EV.targets_band(4160 + k, *band)))
+        seen = {tuple(s['F'] + s['H']) for s in sols}
+        can = {}
+        for kk, vv in C.items():
+            c = EV.canon_sl2z(kk[:10], kk[10:])
+            if c not in seen and (c not in can or vv[2] < can[c][2]): can[c] = vv
+        R = stage('C416_focus_round', dict(round=k, n=len(can), band=band), lambda: EV.run_batched(can))
+        new = [s for s in R['sols'] if good(s) and WINDOW['gs'][0] <= s['g_s'] <= WINDOW['gs'][1] and 0 < s['N'] <= WINDOW['N_max']]
+        extra.append(dict(round=k, candidates=R['n'], screened=R['hits'], new_in_window=len(new)))
+        if not new: break
+        sols += R['sols']; inwin += new
+        walk = walk_candidates([dict(s) for s in {(round(s['N']), round(s['g_s'], 6), round(s['W0'], 6)): s for s in inwin}.values()])
+    best = walk[0] if walk else None                                        # C416: the board picks the vacuum (most IN, fewest OUT, then smallest N)
     import numpy as np
     uniq = {(round(s['N']), round(s['g_s'], 6), round(s['W0'], 6)): s for s in inwin}
     W0s = sorted(s['W0'] for s in uniq.values())
     v = dict(n_candidates=len(sols), n_controlled=len(valid), n_in_window=len(inwin), n_distinct_in_window=len(uniq), rounds=SR['rounds'],
              W0_quartiles=[float(np.percentile(W0s, q)) for q in (0, 25, 50, 75, 100)] if W0s else None,
              N_hist={int(n): sum(1 for s in uniq.values() if round(s['N']) == n) for n in sorted({round(s['N']) for s in uniq.values()})},
-             best=best, closest=closest[:3],
+             board_reference=dict(ref, out=None), focused_rounds=extra,
+             best=best, closest=closest[:3], board_rank=[{x: c.get(x) for x in ('N', 'g_s', 'W0', 't_abs', 'board')} for c in walk[:12]],
+             lowest_N=min(inwin, key=lambda s: s['N']) if inwin else None,
              gs_range=[min((s['g_s'] for s in valid), default=None), max((s['g_s'] for s in valid), default=None)],
              N_min_controlled=min((s['N'] for s in valid), default=None))
     if best:

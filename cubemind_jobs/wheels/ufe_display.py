@@ -18,8 +18,8 @@ def snapshot():
         vals = v.get('values') or {}
         keep = {}
         if k == '0.2':
-            keep = {x: vals.get(x) for x in ('n_candidates', 'n_controlled', 'n_in_window', 'n_distinct_in_window', 'rounds', 'W0_quartiles', 'N_hist', 'best', 'isolated', 'N_min_controlled', 'gs_range')}
-            if keep.get('best'): keep['best'] = {x: keep['best'].get(x) for x in ('N', 'g_s', 'W0', 't_abs', 'trunc', 'resid', 'tau')}
+            keep = {x: vals.get(x) for x in ('n_candidates', 'n_controlled', 'n_in_window', 'n_distinct_in_window', 'rounds', 'W0_quartiles', 'N_hist', 'best', 'isolated', 'N_min_controlled', 'gs_range', 'board_rank', 'board_reference', 'focused_rounds')}
+            if keep.get('best'): keep['best'] = {x: keep['best'].get(x) for x in ('N', 'g_s', 'W0', 't_abs', 'trunc', 'resid', 'tau', 'board')}
         elif k == '0.2b': keep = {x: vals.get(x) for x in ('n_polynomial_moduli', 'n_invariant', 'n_noninvariant', 'n_flat_quadratic', 'all_massive', 'converged', 'min_over_max')}
         elif k == 'E3': keep = {x: vals.get(x) for x in ('lights', 'over')}
         items[k] = dict(status=v.get('status'), title=v.get('title'), seconds=v.get('seconds'), note=v.get('note'), values=keep)

@@ -454,3 +454,11 @@ def run_batched(C, chunk=150, procs=None):
     chunks = [(ks[i:i + chunk], X0[i:i + chunk]) for i in range(0, len(ks), chunk)]
     with Pool(procs or os.cpu_count()) as pool: R = pool.map(batch_pipeline, chunks)
     return dict(n=sum(r['n'] for r in R), pre=sum(r['pre'] for r in R), hits=sum(r['hits'] for r in R), sols=[s for r in R for s in r['sols']])
+
+def targets_band(seed, gs_lo, gs_hi, n=40, rad_max=0.9):
+    """C416 focused targets: seeds spread over the moduli ball with Im tau in the band the board prefers"""
+    rng = np.random.default_rng(seed); out = []
+    for _ in range(n):
+        rad = rng.uniform(0, rad_max); t0 = rng.normal(size=4) + 1j * rng.normal(size=4); t0 = t0 / np.abs(t0).max() * rad
+        out.append((t0, (rng.uniform(0, 1), 1 / rng.uniform(gs_lo, gs_hi))))
+    return out
