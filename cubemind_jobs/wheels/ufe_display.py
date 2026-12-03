@@ -30,6 +30,9 @@ def snapshot():
         elif k == '0.2b': keep = {x: vals.get(x) for x in ('n_polynomial_moduli', 'n_invariant', 'n_noninvariant', 'n_flat_quadratic', 'all_massive', 'converged', 'min_over_max', 'higher_order')}
         elif k == 'Q': keep = {x: vals.get(x) for x in ('n_lights', 'n_vacua', 'solid_IN', 'solid_OUT', 'vacuum_sensitive', 'selection', 'n_fragile', 'share_of_IN_that_is_solid', 'sensitive_list', 'convergence')}
         elif k == 'E3': keep = {x: vals.get(x) for x in ('lights', 'over')}
+        elif k == 'TIERS': keep = {t: dict(counts=(x or {}).get('counts'), OUT=(x or {}).get('OUT'), press=(x or {}).get('press')) for t, x in vals.items()}   # C429: the four tiers
+        elif k == 'LANDSCAPE': keep = {x: vals.get(x) for x in ('points', 'vacua', 'separability_residual', 'coflip_blocks', 'volume_cliffs', 'axis_spread', 'best')}
+        elif k in ('EXTRAS', 'RADMASS'): keep = {x: y for x, y in vals.items() if not isinstance(y, (list, dict)) or len(str(y)) < 300}
         items[k] = dict(status=v.get('status'), title=v.get('title'), seconds=v.get('seconds'), note=v.get('note'), values=keep)
     hist = []
     try:
