@@ -304,10 +304,40 @@ def d_A6(ctx):
                 note=f'LVS AdS minimum (Vol {math.exp(r0.x[0]):.3g}, tau_s {r0.x[1]:.2f}) uplifted by an anti-D3 term: Minkowski at {a_:.2f} x the AdS depth with Vol {math.exp(rM.x[0]):.3g}, '
                      f'Hessian eigenvalues positive ({eig[0]:.1e}, {eig[1]:.1e}); metastable dS up to V = {rX.fun / abs(r0.fun):.2f} x the AdS depth before the runaway (two-field truncation)')
 
+# ---------------------------------------------------------------- A2: twisted (non-polynomial) moduli; A3: glue integrality (PREREG_C427_A2_A3)
+H21_LEAD = 49
+def d_A2(ctx):
+    import e2_vacuum as EV
+    from fractions import Fraction as Fr
+    bl = EV.blocks(); qs = [q for b in bl for q in b.q]; tot = ev = 0
+    for Ks in itertools.product(*[b.basis for b in bl]):
+        K = [k for blk in Ks for k in blk]
+        if sum(Fr(k) * q for k, q in zip(K, qs)) == 1: tot += 1; ev += (K[EV.SIGVAR] % 2 == 0)
+    tw = H21_LEAD - tot
+    return dict(status='PASS' if tw == 0 else 'EDGE', values=dict(h21=H21_LEAD, polynomial=tot, polynomial_sigma_even=ev, polynomial_sigma_odd=tot - ev, non_polynomial=tw),
+                note=f'h21 = {H21_LEAD}: {tot} polynomial moduli ({ev} sigma-even, all in the period series) + {tw} non-polynomial (twisted-sector) moduli; '
+                     'their O7 parity and masses need the twisted-sector periods (Vafa LG-orbifold sectors) - not yet computed')
+
+def d_A3(ctx):
+    best = ((ctx.get('0.2') or {}).get('values') or {}).get('best')
+    if not best: return dict(status='OPEN', values={}, note='waits for a solved flux (0.2)')
+    import e2_vacuum as EV, p1_lattice
+    Ls = np.array(EV.sym_lattice()['Ls'], dtype=object); Q = p1_lattice.get()['Q']; out = {}
+    for nm in ('F', 'H'):
+        pr = [int(x) for x in np.array(best[nm], dtype=object).dot(Ls).dot(Q)]
+        g = 0
+        for x in pr: g = math.gcd(g, x // 30) if x % 30 == 0 else -1
+        out[nm] = dict(integral_on_88=all(x % 30 == 0 for x in pr), gcd=g)
+    ok6 = all(o['integral_on_88'] and o['gcd'] > 0 and o['gcd'] % 6 == 0 for o in out.values())
+    return dict(status='PASS' if ok6 else 'EDGE', values=out,
+                note='flux pairings integral on the 88 untwisted cycles; ' + ('divisible by 6: integral on any exponent-6 glue' if ok6 else
+                     f'gcd {out["F"]["gcd"]} / {out["H"]["gcd"]} (not divisible by 6): integrality on the full rank-100 H3 depends on the glue vectors, which need the 12 twisted cycles (A2)'))
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('E1', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
           ('L4', 'LENS E(rho, s) and zeros (prize lens)', d_L4), ('B6', 'gauge couplings at M_s (unification)', d_B6),
           ('B7', 'proton decay', d_B7), ('C4', 'dark radiation (moduli axions)', d_C4),
           ('A1', '0.2b flat direction to sixth order', d_A1),
-          ('A6', 'uplift to Minkowski / dS', d_A6)]
+          ('A6', 'uplift to Minkowski / dS', d_A6),
+          ('A2', 'twisted (non-polynomial) moduli', d_A2), ('A3', 'flux integrality on the full H3 (glue)', d_A3)]
