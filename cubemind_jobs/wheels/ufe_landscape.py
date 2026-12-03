@@ -3,7 +3,7 @@ import os, sys, json, math, collections, itertools
 import numpy as np
 os.environ.setdefault('WHEEL_NORECORD', '1')
 WH = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, WH)
-def d_LANDSCAPE(ctx, rs=(1.0, 10.0, 100.0, 1000.0, 3000.0), tier='NATURAL'):
+def d_LANDSCAPE(ctx, rs=(1.0, 10.0, 100.0, 1000.0, 3000.0), tier='NATURAL', return_rows=False):
     import ufe_engine as UE, field as FD, ufe_derive_dk as K, ufe_steer as ST, ufe_tiers as TI
     vacs = ST.grab_vacua(); _, _, content = K.reach_grab(); conts = [content[(3, 4.0)], content[(2, 1.0)]]
     base = {k: v for k, v in TI.TIERS[tier].items() if k not in ('W0', 'g_s', 'W0_from', 'vD_ratio', 'dD_p_set', 'xi_D')}
@@ -17,6 +17,7 @@ def d_LANDSCAPE(ctx, rs=(1.0, 10.0, 100.0, 1000.0, 3000.0), tier='NATURAL'):
                     L = FD.spin_field(UE.LEAD_CAND, quiet=True, over=dict(base, W0=v['W0'], g_s=v['g_s'], W0_from='flux', vD_ratio=r, dD_p_set=t['dD_p'], xi_D=t['xi_D']))['L']
                     rows.append(dict(vk=(round(v['W0'], 6), round(v['g_s'], 6)), g_s=v['g_s'], N=v['N'], Vol=t['Vol'], dk=(c['n_c'], c['n_f'], r), outs=frozenset(k for k, x in L.items() if x == 'OUT')))
     finally: os.chdir(cwd)
+    if return_rows: return rows
     O = np.array([len(x['outs']) for x in rows], float)
     vm = collections.defaultdict(list); dm = collections.defaultdict(list)
     for x, o in zip(rows, O): vm[x['vk']].append(o); dm[x['dk']].append(o)
