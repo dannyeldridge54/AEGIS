@@ -48,7 +48,7 @@ def _winit():
 def _spin(job):
     import ufe_engine as UE, field as FD
     key, r, xi, over = job
-    try: L = FD.spin_field(UE.LEAD_CAND, quiet=True, over=dict(over, xi_D=xi, dark_mismatch=None, vD_ratio=None))['L']   # DGP D1: stop the soft-scale block overwriting the dials
+    try: L = FD.spin_field(UE.LEAD_CAND, quiet=True, over=dict(xi_D=xi, dark_mismatch=None, vD_ratio=over['dD_h'], dD_p_set=over['dD_p']))['L']   # DGP D3: r through the mirror block, dD_p of the content after it   # DGP D1: stop the soft-scale block overwriting the dials
     except Exception as e: return key, r, xi, None, repr(e)[:120]
     dk = {k: v for k, v in L.items() if k.startswith(PRE)}
     return key, r, xi, dk, None

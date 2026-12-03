@@ -233,6 +233,8 @@ def strings(master, src, branch):
     if master.get('vD_ratio') is not None:   # C151 (PREREG_C151_DARK_MIRROR): exact quiver copy broken by one number -> the three dilations are strings
         import darkmirror as DM_; _D = DM_.dilations(master['vD_ratio']); master = dict(master, dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'])
         d.update(dD_e=_D['d_e'], dD_a=_D['d_a'], dD_p=_D['d_p'], dD_h=master['vD_ratio'], LamD_ratio=_D['Lambda_dark']/_D['Lambda_vis'])
+    if master.get('dD_p_set') is not None:   # C429 DGP D3: a partial dark copy has its own confining group -> its own dark proton (absent = unchanged)
+        master = dict(master, dD_p=master['dD_p_set']); d['dD_p'] = master['dD_p_set']
     if master.get('mu_tau_mirror'):   # C335: mu-tau reflection symmetry fixes the neutrino twist: sin^2 theta23 = 1/2, delta_CP = 270 deg
         d['knob_pmns23'] = 0.5; d['knob_nuCP'] = 270.0
     if master.get('hid_balance'):   # C331: hidden condensate at the balance point of the soft and string scales, Lambda = sqrt(m_soft M_s)
