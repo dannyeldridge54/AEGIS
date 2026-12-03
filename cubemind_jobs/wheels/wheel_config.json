@@ -548,7 +548,9 @@
      "U36:cosmic_strings",
      "U16:pattern",
      "U65:blowup_cobe",
-     "U65:blowup_ns"
+     "U65:blowup_ns",
+     "U22:hidden_EFT",
+     "U22:hidden_cosmo"
     ],
     "inert": [
      "MR_mechanism",

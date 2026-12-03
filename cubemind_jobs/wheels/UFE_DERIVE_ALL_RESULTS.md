@@ -171,3 +171,8 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   Dark copies p 0.73, vacua p 0.042, steered search p 0.48, steering ladder p 0.072, joint grid p 0.98 -> family NULL (best 0.042 x 5 = 0.21). Doubling-circle
   (ratio ~1/2) lens: 1 of 17 ratios, vs a null share of about 0.03-0.09 per cascade -> NULL. The cascades are set by physics cuts (tadpole, volume band, convergence),
   not a fixed ratio. Kept as a regression lens; the RNS dual engine (D2593, MAPS-EXACTLY) stays the vortex tool with real use (exact integer speed).
+- **E3SMALL** (PREREG_C429_E3SMALL): every LVS formula in the engine uses a = 2 pi on the small cycle = an E3 instanton, not a gaugino condensate (a = 2 pi/N);
+  U22's hidden-condensate lights test a sector the lead does not contain -> not applicable. Derived record: **14 OUT**.
+- **Dark photon mass (finding, not adopted):** for the dark SU(3) n_f 4 copies, 537 of 715 assignments have every dark U(1) anomalous -> Green-Schwarz / Stueckelberg
+  mass ~ M_s (generic). That clears U57 plasma but turns U57 cores OUT (no light mediator, no self-interaction): net 0. A light dark photon (~keV) would clear plasma and
+  keep cores (13 OUT), but nothing derives a keV mass: needs one of the 178 anomaly-free assignments plus a small Higgs/Stueckelberg mass - CONDITIONAL.
