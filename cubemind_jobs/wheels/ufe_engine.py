@@ -17,7 +17,15 @@ os.environ.setdefault('SYMPY_GROUND_TYPES', 'python')
 LEAD_CAND, LEAD_HOST = 'quiver_onehost', 'a723d5aa1c7b:x2'
 STATUS_FN = os.path.join(WH, 'ufe_status.json'); HIST_FN = os.path.join(WH, 'ufe_status_history.jsonl')
 WINDOW = dict(gs=(0.10, 0.15), N_max=128, trunc_max=1e-8, resid_max=1e-11)
-BOARD_REF = dict(W0=10.026646925176768, g_s=0.12006688592959408, band=(0.105, 0.125), max_extra_rounds=4)   # C416: the hand-set master the solved vacuum must match or beat on the board      # plan item 0.2 pass test (fixed before the run, C406 plan)
+BOARD_REF = dict(W0=10.026646925176768, g_s=0.12006688592959408, band=(0.105, 0.125), max_extra_rounds=4)
+AUTO_FN = os.path.join(WH, 'ufe_auto_state.json'); PLAN_FN = os.path.join(WH, 'ufe_plan.json')
+AUTO_DEFAULT = dict(extra_rounds=4, band=[0.105, 0.125], focus_seed=4160, exhaust_rounds=0, mass_top=0, bands_tried=[], iteration=0)
+BANDS = [[0.105, 0.125], [0.10, 0.115], [0.115, 0.13], [0.125, 0.15], [0.10, 0.15]]
+def auto_state():
+    a = dict(AUTO_DEFAULT)
+    try: a.update(json.load(open(AUTO_FN)))
+    except Exception: pass
+    return a   # C416: the hand-set master the solved vacuum must match or beat on the board      # plan item 0.2 pass test (fixed before the run, C406 plan)
 
 LIVE_FN = os.path.join(WH, 'ufe_live.json'); TEETH_FN = os.path.join(WH, 'ufe_teeth.json')
 _LIVE = {}
@@ -155,31 +163,56 @@ def st_02(ctx):
     closest = sorted(valid, key=lambda s: (abs(s['g_s'] - 0.12) / 0.12 + max(0, s['N'] - WINDOW['N_max']) / WINDOW['N_max']))[:5]
     walk = walk_candidates([dict(s) for s in {(round(s['N']), round(s['g_s'], 6), round(s['W0'], 6)): s for s in inwin}.values()]) if inwin else []
     # C416 keep going: until the best vacuum lights the board at least as well as the hand-set master, search more rounds in the board's good band
+    A = auto_state()
+    # C417 tool: exhaustive broad rounds (planner raises exhaust_rounds while new vacua keep appearing)
+    exhaust = []
+    for k in range(A['exhaust_rounds']):
+        live(vacuum=dict(phase=f'exhaust round {k + 1}/{A["exhaust_rounds"]}'))
+        C = stage('C417_exhaust_gather', dict(round=k), lambda: EV.gather(EV.new_targets(4170 + k)))
+        seen = {tuple(s['F'] + s['H']) for s in sols}; can = {}
+        for kk, vv in C.items():
+            c = EV.canon_sl2z(kk[:10], kk[10:])
+            if c not in seen and (c not in can or vv[2] < can[c][2]): can[c] = vv
+        R = stage('C417_exhaust_round', dict(round=k, n=len(can)), lambda: EV.run_batched(can))
+        new = [s for s in R['sols'] if good(s) and WINDOW['gs'][0] <= s['g_s'] <= WINDOW['gs'][1] and 0 < s['N'] <= WINDOW['N_max']]
+        exhaust.append(dict(round=k, candidates=R['n'], screened=R['hits'], new_in_window=len(new))); sols += R['sols']; inwin += new
+    if exhaust: walk = walk_candidates([dict(s) for s in {(round(s['N']), round(s['g_s'], 6), round(s['W0'], 6)): s for s in inwin}.values()])
     ref = board_score(BOARD_REF['W0'], BOARD_REF['g_s']); extra = []
-    band = BOARD_REF['band']
-    for k in range(BOARD_REF['max_extra_rounds']):
+    band = tuple(A['band'])
+    for k in range(A['extra_rounds']):
         if walk and walk[0]['board']['IN'] >= ref['IN']: break
         live(vacuum=dict(phase=f'focused round {k + 1}: best IN {walk[0]["board"]["IN"] if walk else None} < master {ref["IN"]}'))
-        C = stage('C416_focus_gather', dict(round=k, band=band), lambda: EV.gather(EV.targets_band(4160 + k, *band)))
+        C = stage('C416_focus_gather', dict(round=k, band=band, seed=A['focus_seed']), lambda: EV.gather(EV.targets_band(A['focus_seed'] + k, *band)))
         seen = {tuple(s['F'] + s['H']) for s in sols}
         can = {}
         for kk, vv in C.items():
             c = EV.canon_sl2z(kk[:10], kk[10:])
             if c not in seen and (c not in can or vv[2] < can[c][2]): can[c] = vv
-        R = stage('C416_focus_round', dict(round=k, n=len(can), band=band), lambda: EV.run_batched(can))
+        R = stage('C416_focus_round', dict(round=k, n=len(can), band=band, seed=A['focus_seed']), lambda: EV.run_batched(can))
         new = [s for s in R['sols'] if good(s) and WINDOW['gs'][0] <= s['g_s'] <= WINDOW['gs'][1] and 0 < s['N'] <= WINDOW['N_max']]
         extra.append(dict(round=k, candidates=R['n'], screened=R['hits'], new_in_window=len(new)))
         if not new: break
         sols += R['sols']; inwin += new
         walk = walk_candidates([dict(s) for s in {(round(s['N']), round(s['g_s'], 6), round(s['W0'], 6)): s for s in inwin}.values()])
+    import numpy as np
     best = walk[0] if walk else None                                        # C416: the board picks the vacuum (most IN, fewest OUT, then smallest N)
+    # C417 tool: mass-aware choice - among the top board candidates with the best IN, the first whose 36 moduli are all massive
+    mass_scan = []
+    if walk and A['mass_top']:
+        top_in = walk[0]['board']['IN']
+        for i, c in enumerate([c for c in walk if c['board']['IN'] >= top_in][:A['mass_top']]):
+            live(vacuum=dict(phase=f'mass check {i + 1}/{A["mass_top"]} (N {c["N"]}, g_s {round(c["g_s"], 4)})'))
+            r = stage('C410_offsector', dict(F=c['F'], H=c['H'], order=14), lambda: EV.offsector_mass(c, order=14))
+            tk = np.array(r['takagi']) if r['takagi'] else np.array([0.0]); nfl = int((tk < 1e-6 * tk.max()).sum())
+            mass_scan.append(dict(N=c['N'], g_s=c['g_s'], W0=c['W0'], n_flat=nfl, all_massive=r['all_massive']))
+            if r['all_massive']: best = c; break
     import numpy as np
     uniq = {(round(s['N']), round(s['g_s'], 6), round(s['W0'], 6)): s for s in inwin}
     W0s = sorted(s['W0'] for s in uniq.values())
     v = dict(n_candidates=len(sols), n_controlled=len(valid), n_in_window=len(inwin), n_distinct_in_window=len(uniq), rounds=SR['rounds'],
              W0_quartiles=[float(np.percentile(W0s, q)) for q in (0, 25, 50, 75, 100)] if W0s else None,
              N_hist={int(n): sum(1 for s in uniq.values() if round(s['N']) == n) for n in sorted({round(s['N']) for s in uniq.values()})},
-             board_reference=dict(ref, out=None), focused_rounds=extra,
+             board_reference=dict(ref, out=None), focused_rounds=extra, exhaust_rounds=exhaust, mass_scan=mass_scan, auto=A,
              best=best, closest=closest[:3], board_rank=[{x: c.get(x) for x in ('N', 'g_s', 'W0', 't_abs', 'board')} for c in walk[:12]],
              lowest_N=min(inwin, key=lambda s: s['N']) if inwin else None,
              gs_range=[min((s['g_s'] for s in valid), default=None), max((s['g_s'] for s in valid), default=None)],
@@ -414,14 +447,137 @@ def teeth():
     import mpmath as _mpm; _old = _mpm.mp.dps; _mpm.mp.dps = 25
     try: res['T12_E1_precision_guard'] = st_E1({})['status'] == 'PASS'
     finally: _mpm.mp.dps = _old
+    # T13 (C417) planner rules: a crash halts; a missing vacuum asks for more search; a dry band moves on
+    A0 = dict(AUTO_DEFAULT)
+    t1 = plan_next({'E3': dict(status='FAIL', note='stage crashed')}, A0, [])[0][0]['id'] == 'halt'
+    t2 = plan_next({'0.2': dict(status='FAIL', values={})}, A0, [])[0][0]['id'] == 'exhaust+3'
+    it = {'0.2': dict(status='PASS', values=dict(best=dict(board=dict(IN=90)), board_reference=dict(IN=105), focused_rounds=[dict(new_in_window=0)], rounds=[dict(new_controlled=0)]))}
+    a3 = plan_next(it, A0, [])[0]; t3 = bool(a3) and a3[0]['id'] == 'band' and a3[0]['set']['band'] != A0['band']
+    res['T13_planner_rules'] = t1 and t2 and t3
     res['ALL_PASS'] = all(v is True for v in res.values())
     try: json.dump(dict(t=time.strftime('%Y-%m-%d %H:%M:%S'), teeth=res), open(TEETH_FN, 'w'), default=str, indent=1)
     except Exception: pass
     return res
 
+# ---------------------------------------------------------------- C417 autonomous planner (auto mode)
+def compass(out_lights, log=print):
+    """diagnostic tool: for every light still OUT on the lead, which master dial (x0.8 / x1.25) would flip it - tells the planner what must be
+    DERIVED next. Diagnostic only: the master is never refit from this (no fitting after the fact)."""
+    import field as FD
+    cfg = json.load(open(os.path.join(WH, 'wheel_config.json')))['candidates'][LEAD_CAND]['field']['master']
+    dials = {k: v for k, v in cfg.items() if isinstance(v, (int, float)) and not isinstance(v, bool) and v not in (0, 0.0) and k not in ('W0', 'g_s')}
+    hits = {l: [] for l in out_lights}; cwd = os.getcwd(); os.chdir(ROOT)
+    try:
+        for i, (k, v) in enumerate(dials.items()):
+            live(plan=dict(phase=f'compass {i + 1}/{len(dials)}: {k}'))
+            for f in (0.8, 1.25):
+                try: L = FD.spin_field(LEAD_CAND, quiet=True, over={k: v * f, **CURRENT_OVER})['L']
+                except Exception: continue
+                for l in out_lights:
+                    if L.get(l) in ('IN', 'EDGE'): hits[l].append(f'{k} x{f} -> {L.get(l)}')
+    finally: os.chdir(cwd)
+    return hits
+
+CURRENT_OVER = {}
+
+def plan_next(items, A, hist):
+    """read a finished pass, return (actions that the engine can take itself, next-path items that need new physics/tools/data)"""
+    acts, path = [], []
+    v2 = (items.get('0.2') or {}).get('values') or {}
+    best = v2.get('best') or {}; ref = v2.get('board_reference') or {}
+    crashed = [k for k, x in items.items() if x.get('note') == 'stage crashed']
+    if crashed: return [dict(id='halt', why=f'stage crashed: {crashed}')], path
+    # vacuum exists?
+    if items.get('0.2', {}).get('status') != 'PASS':
+        if A['exhaust_rounds'] < 15: acts.append(dict(id='exhaust+3', why='no controlled vacuum in the window yet', set=dict(exhaust_rounds=A['exhaust_rounds'] + 3)))
+        else: path.append('0.2: no W0 != 0 vacuum in g_s 0.10-0.15, N <= 128 after 15 extra rounds - needs another symmetric point or host')
+        return acts, path
+    # board quality vs the hand-set master
+    if best.get('board') and ref and best['board']['IN'] < ref.get('IN', 0):
+        fr = v2.get('focused_rounds') or []
+        if fr and fr[-1].get('new_in_window', 0) > 0 and A['extra_rounds'] < 16:
+            acts.append(dict(id='focus+4', why=f"best IN {best['board']['IN']} < master {ref['IN']}; focused rounds still find vacua", set=dict(extra_rounds=A['extra_rounds'] + 4)))
+        else:
+            tried = A['bands_tried'] + [A['band']]; nxt = [b for b in BANDS if b not in tried]
+            if nxt: acts.append(dict(id='band', why=f"band {A['band']} dry; best IN {best['board']['IN']} < master {ref['IN']}", set=dict(band=nxt[0], bands_tried=tried, focus_seed=A['focus_seed'] + 100, extra_rounds=4)))
+            else: path.append(f"vacuum: every g_s band searched; best board IN {best['board']['IN']} < hand-set master {ref['IN']} - the remaining gap is not the vacuum choice")
+    # completeness: broad rounds still producing new vacua
+    rr = (v2.get('exhaust_rounds') or []) or (v2.get('rounds') or [])
+    last_new = rr[-1].get('new_in_window', rr[-1].get('new_controlled', 0)) if rr else 0
+    if last_new > 0 and A['exhaust_rounds'] < 15 and not acts:
+        acts.append(dict(id='exhaust+3', why=f'the last search round still found {last_new} new vacua (not exhausted)', set=dict(exhaust_rounds=A['exhaust_rounds'] + 3)))
+    # all 36 moduli massive?
+    if items.get('0.2b', {}).get('status') in ('EDGE', 'FAIL'):
+        n_top = sum(1 for c in (v2.get('board_rank') or []) if c.get('board', {}).get('IN') == best.get('board', {}).get('IN'))
+        steps = [10, 30, 80]; nxt = [x for x in steps if x > A['mass_top']]
+        scanned = len(v2.get('mass_scan') or [])
+        if nxt and (A['mass_top'] == 0 or scanned >= A['mass_top']):
+            acts.append(dict(id='mass_top', why=f"{(items['0.2b'].get('values') or {}).get('n_flat_quadratic')} flat moduli at quadratic order: scan the top board vacua for one with all 36 massive", set=dict(mass_top=nxt[0])))
+        else:
+            path.append('0.2b: no top-ranked vacuum with all 36 moduli massive at quadratic order - next tool: higher-order (cubic/quartic) stabilisation test (Krull codimension, 2406.03435)')
+    # everything else that is OUT / OPEN / EDGE is a derivation, tool or data item
+    for k, x in items.items():
+        st = x.get('status')
+        if st in ('OUT', 'OPEN', 'EDGE', 'ESTIMATE', 'FAIL') and k not in ('0.2', '0.2b'):
+            path.append(f"{k} [{st}] {x.get('title', '')}: {x.get('note', '')[:160]}")
+    return acts, path
+
+def auto(max_iter=25):
+    """run -> plan -> act until no automatic action is left (finalized)"""
+    global CURRENT_OVER
+    T = teeth()
+    if not T.get('ALL_PASS'):
+        json.dump(dict(state='halted', why='teeth failed', teeth=T), open(PLAN_FN, 'w'), indent=1, default=str); live(state='halted: teeth failed'); return
+    hist = []
+    for it in range(1, max_iter + 1):
+        A = auto_state(); A['iteration'] = it; json.dump(A, open(AUTO_FN, 'w'), indent=1)
+        live(state=f'auto iteration {it}', pass_no=it); out, secs = run_once(); d = save(out, secs)
+        best = ((out.get('0.2') or {}).get('values') or {}).get('best') or {}
+        CURRENT_OVER = {'W0': best['W0'], 'g_s': best['g_s'], 'W0_from': 'flux'} if best else {}
+        acts, path = plan_next(out, A, hist)
+        hist.append(dict(iteration=it, t=time.strftime('%H:%M:%S'), counts=counts(out), flips=d, actions=acts, best=dict(N=best.get('N'), g_s=best.get('g_s'), W0=best.get('W0'), board=best.get('board'))))
+        json.dump(dict(state='running', iteration=it, history=hist, auto=A, next_path=path), open(PLAN_FN, 'w'), indent=1, default=str)
+        live(plan=dict(iteration=it, actions=acts, next_path=path[:40]))
+        if any(a['id'] == 'halt' for a in acts):
+            live(state='halted: ' + acts[0]['why']); json.dump(dict(state='halted', iteration=it, history=hist, next_path=path), open(PLAN_FN, 'w'), indent=1, default=str); return
+        if not acts: break
+        for a in acts: A.update(a.get('set', {}))
+        json.dump(A, open(AUTO_FN, 'w'), indent=1)
+    # finalize: compass diagnostic on what is still OUT, then the final report
+    L = ((out.get('E3') or {}).get('values') or {}); out_lights = []
+    try:
+        import field as FD
+        cwd = os.getcwd(); os.chdir(ROOT)
+        try: Lb = FD.spin_field(LEAD_CAND, quiet=True, over=CURRENT_OVER or None)['L']
+        finally: os.chdir(cwd)
+        out_lights = sorted(k for k, v in Lb.items() if v == 'OUT')
+    except Exception as ex: out_lights = []
+    from r2sys.checkpoint import stage
+    cp = stage('C417_compass', dict(over=CURRENT_OVER, lights=out_lights), lambda: compass(out_lights)) if out_lights else {}
+    final = dict(state='FINALIZED', iterations=len(hist), history=hist, next_path=path, compass=cp, teeth=T, best=hist[-1]['best'] if hist else None)
+    json.dump(final, open(PLAN_FN, 'w'), indent=1, default=str)
+    write_final_report(final, out)
+    live(state='FINALIZED', plan=dict(iteration=len(hist), actions=[], next_path=path[:40]))
+
+def write_final_report(final, out):
+    b = final.get('best') or {}
+    lines = [f"# UFE engine - final report ({time.strftime('%Y-%m-%d %H:%M')})", '',
+             f"Finalized after {final['iterations']} autonomous iterations; engine teeth all PASS.", '',
+             f"Vacuum chosen by the board: N = {b.get('N')}, g_s = {b.get('g_s')}, W0 = {b.get('W0')}, board {b.get('board')}", '',
+             '## Status of every plan item', '', '| item | status | note |', '|---|---|---|']
+    lines += [f"| {k} | {v['status']} | {v.get('note', '')[:140].replace('|', '/')} |" for k, v in out.items()]
+    lines += ['', '## Next path (needs new physics, a new tool, or new data)', ''] + [f'- {p}' for p in final['next_path']]
+    cp = final.get('compass') or {}
+    if cp:
+        lines += ['', '## Compass: which master dial would flip each OUT light (derivation targets, NOT refits)', '']
+        lines += [f"- {l}: {', '.join(h[:4]) if h else 'no single dial flips it (structural gap)'}" for l, h in cp.items()]
+    lines += ['', '## Iterations', ''] + [f"- {h['iteration']} ({h['t']}): {h['counts']}; actions {[a['id'] + ': ' + a['why'] for a in h['actions']]}" for h in final['history']]
+    open(os.path.join(ROOT, 'UFE_FINAL_REPORT.md'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
+
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'run'
     if cmd == 'teeth': live(state='teeth running'); print(json.dumps(teeth(), indent=1, default=str)); live(state='teeth done')
+    elif cmd == 'auto': auto()
     elif cmd == 'status': print(json.dumps({k: v['status'] for k, v in json.load(open(STATUS_FN))['items'].items()}, indent=1))
     else:
         loop = '--loop' in sys.argv; n = 0

@@ -31,7 +31,9 @@ def snapshot():
     for fn in LOGS:
         try: tail += [f'[{os.path.basename(fn)}] ' + l for l in open(fn, errors='replace').read().splitlines()[-25:] if '[checkpoint]' not in l]
         except Exception: pass
-    return dict(live=_load(os.path.join(WH, 'ufe_live.json'), {}), status=dict(t=st.get('t'), seconds=st.get('seconds'), flips=st.get('flips'), items=items),
+    plan = _load(os.path.join(WH, 'ufe_plan.json'), {}) or {}
+    plan = dict(state=plan.get('state'), iteration=plan.get('iteration') or plan.get('iterations'), history=(plan.get('history') or [])[-12:], next_path=(plan.get('next_path') or [])[:40], compass=plan.get('compass'))
+    return dict(plan=plan, live=_load(os.path.join(WH, 'ufe_live.json'), {}), status=dict(t=st.get('t'), seconds=st.get('seconds'), flips=st.get('flips'), items=items),
                 teeth=_load(os.path.join(WH, 'ufe_teeth.json'), {}), history=hist, log=tail[-40:])
 
 class H(http.server.BaseHTTPRequestHandler):

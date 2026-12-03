@@ -59,6 +59,7 @@ pre { margin:0; max-height:300px; overflow:auto; font-size:11.5px; color:var(--m
       <h2>Plan ladder</h2>
       <table class="ladder"><tbody id="ladder"><tr><td class="empty">No run yet: start START_UFE.bat</td></tr></tbody></table>
     </section>
+    <section class="panel"><h2>Planner (auto mode)</h2><div id="plan"></div></section>
     <section class="panel"><h2>Log</h2><pre class="mono" id="log"></pre></section>
   </div>
   <div class="stack">
@@ -124,6 +125,12 @@ function render(d) {
   $('teeth').innerHTML = Object.keys(T).length ? Object.entries(T).map(([k, x]) => `<div><span class="mono">${esc(k.replace(/_/g, ' '))}</span><span class="pill ${x === true ? 's-PASS' : 's-FAIL'}">${x === true ? 'PASS' : esc(String(x)).slice(0, 18)}</span></div>`).join('')
     : '<div class="empty">teeth not run yet</div>';
   $('hist').innerHTML = (d.history || []).slice().reverse().map(h => `<tr><td class="mono">${esc(h.t)}</td><td class="note">${esc(Object.entries(h.counts || {}).map(([k, c]) => k + ' ' + c).join(' · '))}</td><td class="note">${Object.keys(h.flips || {}).length} flips</td></tr>`).join('') || '<tr><td class="empty">no passes yet</td></tr>';
+  const P = d.plan || {};
+  const hist = P.history || [];
+  $('plan').innerHTML = (P.state ? `<div style="margin-bottom:8px"><span class="pill ${P.state === 'FINALIZED' ? 's-PASS' : (P.state === 'halted' ? 's-FAIL' : 's-RUN')}">${esc(P.state)}</span> <span class="note">iteration ${esc(P.iteration ?? '-')}</span></div>` : '<div class="empty">auto mode not started</div>') +
+    (hist.length ? `<table><thead><tr><th>iter</th><th>best vacuum</th><th>actions it chose</th></tr></thead><tbody>` + hist.slice().reverse().map(h => `<tr><td class="mono">${h.iteration}</td><td class="mono note">${h.best && h.best.N != null ? 'N ' + fmt(h.best.N, 0) + ' · g_s ' + fmt(h.best.g_s) + ' · W0 ' + fmt(h.best.W0, 3) + (h.best.board ? ' · IN ' + h.best.board.IN + '/OUT ' + h.best.board.OUT : '') : '-'}</td><td class="note">${(h.actions || []).map(a => '<b>' + esc(a.id) + '</b> ' + esc(a.why)).join('<br>') || 'none: finalize'}</td></tr>`).join('') + '</tbody></table>' : '') +
+    ((P.next_path || []).length ? `<h2 style="margin-top:12px">Next path (new physics / tool / data)</h2><ul class="note">` + P.next_path.map(p => `<li>${esc(p)}</li>`).join('') + '</ul>' : '') +
+    (P.compass ? `<h2 style="margin-top:12px">Compass: dials that would flip each OUT light</h2><ul class="note">` + Object.entries(P.compass).map(([l, h]) => `<li><b>${esc(l)}</b>: ${h.length ? esc(h.slice(0, 3).join('; ')) : 'no single dial (structural)'}</li>`).join('') + '</ul>' : '');
   $('log').textContent = (d.log || []).join('\n');
 }
 async function tick() { try { const r = await fetch('/api', {cache: 'no-store'}); render(await r.json()) } catch (e) { $('state').textContent = 'display offline' } }
