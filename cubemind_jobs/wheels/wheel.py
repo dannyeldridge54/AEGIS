@@ -252,6 +252,7 @@ def run(cmd, *a):
     elif cmd == 'cubefold': subprocess.run([sys.executable, os.path.join(HERE, 'cubefold.py')] + list(a))   # C445: 9-cell cube (epoch x sector), split, fold each cell, fold back
     elif cmd == 'web': subprocess.run([sys.executable, os.path.join(HERE, 'nodeweb.py')] + list(a))   # C446: every node with rings 1-9, two-way messages, polar tension, fold at every failing node
     elif cmd == 'domain': subprocess.run([sys.executable, os.path.join(HERE, 'domainrun.py')] + list(a))   # C447: any domain pack through the fold stages (packs/: chem_arrhenius, med_pk, cs_queue)
+    elif cmd == 'nodeslot': subprocess.run([sys.executable, os.path.join(HERE, 'nodeslot.py')] + list(a))   # C449: each node folds its missing term into itself (node-local factor slots)
     elif cmd == 'nodedials': subprocess.run([sys.executable, os.path.join(HERE, 'node_dials.py')] + list(a))   # C436: each failing node's own inputs
     elif cmd == 'nodes':   # C432-C434 in one pass: stations (+ twist rings) -> centre solver -> fold-in
         for m in ('node_station.py', 'centre_solver.py', 'fold_in.py', 'eft_stage.py'): subprocess.run([sys.executable, os.path.join(HERE, m)])   # C436: EFT stage last

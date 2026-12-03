@@ -164,6 +164,13 @@ def run(full=True):
         node[u] = dict(rings=rs, n_rings=len(rs), lights={k: v for k, v in c['L'].items() if k.split(':')[0] == u}, tension=tens,
                        max_tension=max([t for t in tens.values() if t is not None] or [0.0]))
     folds = node_folds(c, adj) if full else {}
+    try:   # C449 S6: node slots as a node property
+        import nodeslot as NSL
+        SL = json.load(open(NSL.OUT))['slots'] if FL.DOMAIN is None and os.path.exists(NSL.OUT) else {}
+        for k, r in SL.items():
+            u = k.split(':')[0]
+            if u in node: node[u].setdefault('slots', []).append(dict(light=k, status=r['status'], input=r.get('input'), factor=r.get('factor')))
+    except Exception: pass
     R = dict(teeth=T, n_nodes=len(nodes), n_edges=sum(len(a) for a in adj.values())//2, variables={k: v for k, v in S.items()}, nodes=node, node_folds=folds,
              seconds=round(time.time() - t0, 1))
     json.dump(R, open(OUT, 'w'), indent=1, default=str); return R
@@ -182,7 +189,8 @@ def report(R=None, md='NODE_WEB.md', one=None):
     L.append("\n## Nodes: rings and the largest tension they read")
     for u, n in sorted(R['nodes'].items(), key=lambda kv: -kv[1]['max_tension'])[:30]:
         if one and u != one: continue
-        L.append(f"- {u}: rings {[len(r) for r in n['rings']]} (ring 1: {', '.join(n['rings'][0][:8]) if n['rings'] else '-'}), max tension {n['max_tension']:.2f} dec")
+        sl = '; '.join(f"{x['light']}: {x['status']}" + (f" {x['input']} x{x['factor']:.3g}" if x.get('factor') else '') for x in n.get('slots', []))
+        L.append(f"- {u}: rings {[len(r) for r in n['rings']]} (ring 1: {', '.join(n['rings'][0][:8]) if n['rings'] else '-'}), max tension {n['max_tension']:.2f} dec" + (f"; slots: {sl}" if sl else ''))
     if R.get('node_folds'):
         L.append("\n## Fold at every failing node (cube fold on rings 0-1)")
         for u, f in R['node_folds'].items(): L.append(f"- {u}: moves {f['moves'] or 'none'} -> still failing {len(f['still_failing'])}/{len(f['focus'])}")
