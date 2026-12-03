@@ -56,3 +56,20 @@ This conflict is the main structural tension.
 - an inflaton sector off the blow-up mode (C1);
 - the hierarchy routes (E3 zero modes, matter Kahler metric) (B2);
 - board units reporting pulls (H1 coverage).
+
+## Update 3 Dec 04:00Z: walker rule v2 and the SERAPIS inflaton
+- **Inflaton.** The lead's inflaton is SERAPIS, with tilt C = chi/(4 (2 pi)^3 Vol). Its n_s fits for Vol 4.5e4-1.3e5. Blow-up inflation (C1) is relabelled a reference model.
+- **Walker rule v2** (locked PREREG_C427_W2). At the IN 108 / OUT 27 tie, rule v1 picked 2.11|0.1126, whose n_s pull is +11.4 sigma. Rule v2 breaks ties by the Gaussian-pull chi^2 and picks W0 5.78, g_s 0.1104, Vol 6.7e4.
+
+Derive stages re-run on the v2 vacuum (cloud; A1, A3, L1 and V1 need the full v2 flux and run on the PC):
+- **C1s SERAPIS: PASS.** n_s 0.9727 (-0.0 sigma), r 4.6e-4, running -0.0010 (+0.5 sigma).
+- **H1 pulls: PASS.** chi^2 13.3 for 12 dof (p 0.35); it was 144 at the v1 vacuum.
+- **B6: EDGE.** Gap 2.42 at M_s 1.5e15; k_Y 1.49 needed.
+- **B7: FAIL by lock.** tau_p ~ 2.5e32 yr from the generic estimate (no X bosons; U(1)_B perturbative).
+- **C1 reference: FAIL.** COBE would need Vol 2.4e6.
+- **B8 / D4: FAIL.** The hidden glueball is still above M_s.
+- **Unchanged:** C2, A6, E2 PASS; C4, A7, A2, A5b EDGE; B1, B3, D2, D3 FAIL; E1, D5 DATA; B2, B4, B5, A4 ESTIMATE; C3, D1, L5, L6 OPEN.
+- **A5:** the cloud board reads the D3 tadpole budget as OUT because its vacuum_reach state is not the PC's. The PC run decides.
+
+Volume tension after v2: SERAPIS n_s, BBN, N_eff and hypercharge all sit at Vol 4.5e4-1.3e5. Only the reference blow-up inflaton and the hidden EFT want more.
+The main structural conflict is therefore gone. The hidden EFT (B8) remains.

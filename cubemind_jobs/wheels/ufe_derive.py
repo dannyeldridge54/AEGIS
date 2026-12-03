@@ -525,8 +525,29 @@ def d_V1(ctx):
                      + '; n_s stays 0.960-0.965 (blow-up inflation fixes n_s ~ 1 - 2/N) and the hidden glueball stays above M_s -> '
                      + ('a second window is worth a PC search' if worth else 'trade-off: BBN / N_eff / hypercharge prefer the small volume, COBE the large one'))
 
+# ---------------------------------------------------------------- C1s: SERAPIS inflaton (the lead's branch) at the solved volume (PREREG_C427_C1s)
+def _serapis(Vol):
+    import ufe_engine as UE, field as FD
+    C = 72 / (4 * (2 * math.pi) ** 3 * Vol); cwd = os.getcwd(); os.chdir(UE.ROOT)
+    try: terms, pY, pD = FD.WH._board()['_u4_raw'](C, 0.0)
+    finally: os.chdir(cwd)
+    return {t: dict(value=o, pull=p, kind=k) for t, k, o, p in terms}
+def d_C1s(ctx):
+    v = _vac(ctx); t = _serapis(v['Vol'])
+    ns, r, run = t['n_s'], t.get('r'), t.get('running')
+    win = []
+    for V in np.logspace(4, 5.5, 31):
+        try:
+            if abs(_serapis(float(V))['n_s']['pull']) <= 2: win.append(float(V))
+        except (ValueError, ZeroDivisionError, KeyError): pass
+    rok = (r['pull'] == 1.0) if r and r['kind'] != 'gauss' else True
+    st = 'PASS' if abs(ns['pull']) <= 2 and rok and (not run or abs(run['pull']) <= 2) else ('EDGE' if abs(ns['pull']) <= 3 else 'FAIL')
+    return dict(status=st, values=dict(Vol=v['Vol'], n_s=ns, r=r, running=run, vol_window=[min(win), max(win)] if win else None),
+                note=f'SERAPIS at Vol {v["Vol"]:.3g}: n_s {ns["value"]:.4f} ({ns["pull"]:+.1f} sigma), r {r["value"]:.2e}, running {run["value"]:+.4f} ({run["pull"]:+.1f} sigma); '
+                     + (f'n_s within 2 sigma for Vol {min(win):.2g}-{max(win):.2g}' if win else 'no Vol window'))
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
-          ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
+          ('C1', 'reference model: blow-up inflation (not the lead inflaton)', d_C1), ('C1s', 'inflaton: SERAPIS at the solved volume', d_C1s), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('E1', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
           ('L4', 'LENS E(rho, s) and zeros (prize lens)', d_L4), ('B6', 'gauge couplings at M_s (unification)', d_B6),
           ('B7', 'proton decay', d_B7), ('C4', 'dark radiation (moduli axions)', d_C4),
