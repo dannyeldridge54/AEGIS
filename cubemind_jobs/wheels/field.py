@@ -142,14 +142,15 @@ def strings(master, src, branch):
         _R = _REGF(); _a2 = _R['alpha2_inv_MZ'][0]; _a3 = 1/_R['alpha_s'][0]   # C151: anchors from the registry
         a2_ = _a2 - (-19/6)*t1_ - 1*t2_; a3_ = _a3 - (-7)*t1_ - (-3)*t2_; aG_ = (a2_ + a3_)/2
         aY_MZ = 1.123*aG_ + (3/5)*(33/5)*t2_ + (3/5)*(41/10)*t1_
-        if master.get('knob_tauY') is not None: aY_MZ += 2*0.25*master['knob_tauY']   # C161 knob: D7 U(1) on a spare cycle, c = 1/2: k_Y aG -> k_Y aG + 2 c^2 tau
+        if master.get('knob_tauY') is not None: aY_MZ += 2*0.25*master['knob_tauY']
+        if master.get('tauY_loop'): d['tauY_loop_val'] = (gs_**2*Vol_*(master.get('loop_R') or 1.0))**(2/3); aY_MZ += 2*0.25*d['tauY_loop_val']   # C429 LOOPTAU: fibre (4,-1) at its loop minimum, c = 1/2   # C161 knob: D7 U(1) on a spare cycle, c = 1/2: k_Y aG -> k_Y aG + 2 c^2 tau
         d['sin2w_pred'] = (1/aY_MZ)/((1/aY_MZ) + 1/_a2); d['a23_split'] = abs(a2_ - a3_)/aG_; d['alpha_G_inv'] = aG_
         d['alphaEM_inv_MZ'] = _a2 + aY_MZ   # C176: alpha_EM^-1(M_Z) = alpha_2^-1 + alpha_Y^-1 from the field's own running
         # C159 (PREREG_C159_HYPERCHARGE_D7): weight still needed, and whether one D7 U(1) on an available cycle supplies it with an allowed coefficient c
         from scipy.optimize import brentq as _bq
         _sw = _R['sin2w_MZ'][0]; _run = (3/5)*(33/5)*t2_ + (3/5)*(41/10)*t1_
         _kn = _bq(lambda k: (1/(k*aG_ + _run))/((1/(k*aG_ + _run)) + 1/_a2) - _sw, 0.01, 20); d['kY_needed'] = _kn
-        _need = (_kn - 1.123)*aG_/2; _cyc = dict(tau_s=ts_, tau_b=Vol_**(2/3), **({'knob_tauY': master['knob_tauY']} if master.get('knob_tauY') else {})); best_ = (9.9, None)   # C161: a knob cycle joins the available cycles while turned
+        _need = (_kn - 1.123)*aG_/2; _cyc = dict(tau_s=ts_, tau_b=Vol_**(2/3), **({'knob_tauY': master['knob_tauY']} if master.get('knob_tauY') else {}), **({'tau_fibre_loop': d['tauY_loop_val']} if master.get('tauY_loop') else {})); best_ = (9.9, None)   # C161: a knob cycle joins the available cycles while turned
         for _c in (1/6, 1/3, 1/2, 2/3, 1.0, 1.5):
             for _nm, _t in _cyc.items():
                 _dev = abs(_c**2*_t/_need - 1); best_ = min(best_, (_dev, f'c={_c:.3g} on {_nm}'))

@@ -183,3 +183,12 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
 - **IGMF**: the blazar lower bound is robust (beam-plasma instabilities measured too slow, 2509.09040), so U61 needs a magnetogenesis mechanism; none in the model (BLOCKED).
 - **Dark copy U(1)**: the record's example copy (dP1 ranks [2,3,1,3]) has an anomalous dark U(1) (mixed anomalies -2, -2, 4) -> Stueckelberg mass ~ M_s:
   then plasma IN, cores OUT (count unchanged at 14). Choosing among the 178 anomaly-free assignments keeps the massless-photon reading. Recorded, not changed.
+- **LOOPTAU** (NATURAL-O(1) tier, PREREG_C429_LOOPTAU; agent report): only divisor (4,-1) of a723:x2 is fibre-like; the published loop potential puts a fibre at
+  tau = (g_s^2 V R)^(2/3) = 83.6 R^(2/3) (g_s^2 V = 764.5). A D7 U(1) there with c = 1/2 and **R = 1** gives sin^2 theta_W(M_Z) = 0.2308 (data 0.2312) and
+  alpha_EM^-1(M_Z) = 128.2 (data 127.95): sin2w, alpha_MZ and hypercharge_D7 IN -> **11 OUT** in this tier; chi^2 29.6/29, n_s, eta_B, uplift PASS.
+  Open (why not DERIVED): R = (C^KK)^2/(alpha C^W) is O(1) but not computed (alpha from a two-modulus reduction), the fibration (c2.D > 0, nef) unchecked, c = 1/2 chosen.
+- **Radiative light masses** (agent, CONDITIONAL): BFPT gluino/bino loops (hep-ph/9902443 eq 3; 1002.0227 eq 13) with a first-family A-term A_11/m0 = Vol^-1/2
+  give m_d 3.0 MeV (data 2.9), m_u 3.9 (1.27), m_e 0.21 (0.487) with O(1) bands; needs the F-term of a modulus at zero vev (the dP3 blow-up) and isospin/lepton
+  O(1) factors ~1/3, ~2.5; with Vol^-1 it is 250x too small. Heavy hierarchy (m_c/m_t, m_s/m_b) blocked (needs the Kahler blow-up split, r ~ 0.004-0.02;
+  1/sqrt(Vol) = 0.0039 sits at its edge - hypothesis). The 6 flavour lights stay OUT.
+- Engine speed (plan S2): in-process vocabulary and equation-token caches in wheel_memory: recorded spins 0.236 -> 0.115 s (2x); lights unchanged (golden PASS).

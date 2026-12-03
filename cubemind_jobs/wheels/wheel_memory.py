@@ -84,8 +84,10 @@ class WheelMemory:
         t = [f'WHEEL:{engine.split()[0]}', f'EPOCH:{ctx.get("epoch", "?")}', f'STATUS:{ctx.get("status", "?")}',
              f'VERIFIED:{int(ctx.get("verified", False))}']
         if ctx.get('lock'): t.append(f'LOCK:{ctx["lock"]}')
-        t += [f'EQ:{x}' for x in json.loads(self.c.execute('SELECT seq FROM eqtok WHERE version=?', (version,)).fetchone()[0])] \
-             if self.c.execute('SELECT 1 FROM eqtok WHERE version=?', (version,)).fetchone() else ['EQ:engine']
+        _eqc = self.__dict__.setdefault('_eq_cache', {})   # C429 S2: equation tokens cached per version
+        if version not in _eqc:
+            _r = self.c.execute('SELECT seq FROM eqtok WHERE version=?', (version,)).fetchone(); _eqc[version] = [f'EQ:{x}' for x in json.loads(_r[0])] if _r else ['EQ:engine']
+        t += _eqc[version]
         for d, v in sorted(inputs.items()): t += [f'DIAL:{d}', f'DBIN:{d}:{_bin(v)}']
         for o, v in sorted(outputs.items()): t += [f'OUT:{o}', f'OBIN:{o}:{_bin(v)}']
         return t
@@ -100,7 +102,7 @@ class WheelMemory:
             seq.append(f'OP:{"Eq" if isinstance(e, sp.Equality) else e.func.__name__}/{len(e.args)}')
             for a in e.args: walk(a)
         walk(expr)
-        self.c.execute('INSERT OR REPLACE INTO eqtok VALUES (?,?,?)', (version, engine, json.dumps(seq)))
+        self.c.execute('INSERT OR REPLACE INTO eqtok VALUES (?,?,?)', (version, engine, json.dumps(seq))); self.__dict__.get('_eq_cache', {}).pop(version, None)   # C429 S2: keep the cache honest
 
     # ---------------- L3 lookup by any mix of fields
     def find(self, *tokens, prefix=None):
@@ -263,8 +265,10 @@ def _init_v6(self, path='wheels_runs.sqlite'):
 WheelMemory.__init__ = _init_v6
 
 def vocab_id(self, token):
+    _vc = self.__dict__.setdefault('_vocab_cache', {})   # C429 plan S2: in-process vocab cache (ids never change once assigned)
+    if token in _vc: return _vc[token]
     r = self.c.execute('SELECT id FROM vocab WHERE token=?', (token,)).fetchone()
-    if r: return r[0]
+    if r: _vc[token] = r[0]; return r[0]
     import sqlite3 as _sq
     for _ in range(50):   # C181: two processes can read the same MAX(id); insert in one statement and retry on a clash
         try:
@@ -279,7 +283,9 @@ _record_v5 = WheelMemory.record
 def _record_v6(self, engine, version, inputs, outputs, seconds, ctx):
     k = _record_v5(self, engine, version, inputs, outputs, seconds, ctx)
     self.c.execute('INSERT OR REPLACE INTO ctx VALUES (?,?)', (k, json.dumps(ctx, default=str)))
-    for (t,) in self.c.execute('SELECT token FROM tokens WHERE key=?', (k,)).fetchall(): self.vocab_id(t)
+    _vc = self.__dict__.setdefault('_vocab_cache', {})
+    for t in set(self.tokens_for(engine, version, inputs, outputs, ctx)):   # C429 S2: same tokens as just written, without re-reading them
+        if t not in _vc: self.vocab_id(t)
     return k
 WheelMemory.record = _record_v6
 
