@@ -197,3 +197,6 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
 - **Fibre inflation on the K3 fibre (checked, not an option here):** the engine's 'fibre' branch is a placeholder (r from n_s only). Analytic scale: fibre inflation
   runs on the loop potential, V_inf ~ W0^2/V^(10/3) M_P^4 = 1.2e-15 (before g_s^2 C^2 ~ 1e-2), while A_s with r ~ 0.005 needs ~1.8e-10: short by ~1e5; it would need
   Vol ~ 1e3, not 6.7e4. So the K3 fibre fixes the hypercharge cycle (LOOPTAU) but cannot also be the inflaton at this volume; SERAPIS stays, and the LVS barrier stays OUT.
+- **TARGET3b** (TARGET3 rerun with the new rails tauY_loop, baryo_mech, loop_R): from 23 OUT (rails off, U22/U65 n/a, DHIGGS in): **rails alone -> 15**
+  (tauY_loop, coupled_de, baryo_mech lepto - no dials); rails + dials -> **11** (+ thread_amp, sfermion channel + p 0.57, dd_beta -0.2, dd_slope 1.5).
+  Left (11): LVS barrier, flavour 6, Li7, S8 (DES), dark plasma, IGMF.
