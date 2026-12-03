@@ -128,6 +128,9 @@ if __name__ == '__main__':
     if a == ['full']:
         import subprocess
         for m in ('foldloop.py', 'conflictfold.py'): subprocess.run([sys.executable, os.path.join(HERE, m)])
-        a = []
+        R = run(); print(report(R))
+        subprocess.run([sys.executable, os.path.join(HERE, 'pairpress.py')])
+        subprocess.run([sys.executable, '-c', "import eft_stage as E; E.run(out='cloud_runs/C441_eft.json'); E.report(fn='cloud_runs/C441_eft.json', md='EFT_STAGE_C441.md')"], cwd=HERE)
+        subprocess.run([sys.executable, os.path.join(HERE, 'simplifold.py')]); sys.exit(0)
     if a == ['report']: print(report())
     else: R = run(); print(R['teeth']); print(report(R) if 'stopped' not in R else R)

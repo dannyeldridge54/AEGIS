@@ -1,0 +1,941 @@
+{
+ "teeth": {
+  "T1": true,
+  "T2": true,
+  "T3": "no hub",
+  "T1_read": true,
+  "T2_read": true
+ },
+ "residue": [
+  "U36:O3_poles",
+  "U36:asymmetry_tuning",
+  "U41:leptogenesis",
+  "U42:CKM",
+  "U42:PMNS",
+  "U42:down_masses",
+  "U42:lepton_masses",
+  "U42:nu_split",
+  "U42:up_masses",
+  "U43:neutron_lifetime_beam",
+  "U44:BBN_elements_Li7H",
+  "U44:dark_energy_Omega_Lambda",
+  "U48:extra_radiation",
+  "U48:lensing_S8_DES",
+  "U50:sound",
+  "U53:sin2w",
+  "U55:knob_down",
+  "U55:knob_up",
+  "U56:alpha_MZ",
+  "U58:drift",
+  "U59:coupled",
+  "U60:moduli_axionDR",
+  "U61:IGMF",
+  "U62:desi_dark_energy",
+  "U76:cmb_spectra",
+  "U83:relic",
+  "U84:nu_osc_scale",
+  "U86:proton",
+  "U87:gauge_abs"
+ ],
+ "n_residue": 29,
+ "hubs": [],
+ "hub_reach": {},
+ "ingredients": [
+  {
+   "lights": [
+    "U42:CKM",
+    "U42:PMNS",
+    "U42:down_masses",
+    "U42:lepton_masses",
+    "U42:nu_split",
+    "U42:up_masses"
+   ],
+   "units": [
+    "U42"
+   ],
+   "inputs": [
+    "fermion_model",
+    "knob_eps_up"
+   ],
+   "eft": {
+    "U42:CKM": "EFT-WINDOW",
+    "U42:PMNS": "NOT-EFT",
+    "U42:down_masses": "EFT-WINDOW",
+    "U42:lepton_masses": "NOT-EFT",
+    "U42:nu_split": "EFT-WINDOW",
+    "U42:up_masses": "NOT-EFT"
+   },
+   "blocks": [
+    "flavour"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": false
+  },
+  {
+   "lights": [
+    "U36:O3_poles",
+    "U36:asymmetry_tuning"
+   ],
+   "units": [
+    "U36"
+   ],
+   "inputs": [
+    "AD_tuning_P",
+    "knob_NO3"
+   ],
+   "eft": {
+    "U36:O3_poles": "NOT-EFT",
+    "U36:asymmetry_tuning": null
+   },
+   "blocks": [
+    "baryogenesis"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": false
+  },
+  {
+   "lights": [
+    "U44:BBN_elements_Li7H",
+    "U44:dark_energy_Omega_Lambda"
+   ],
+   "units": [
+    "U44"
+   ],
+   "inputs": [
+    "knob_Li7",
+    "knob_OmegaL"
+   ],
+   "eft": {
+    "U44:BBN_elements_Li7H": "TENSION",
+    "U44:dark_energy_Omega_Lambda": "STRUCTURE"
+   },
+   "blocks": [
+    "U44:BBN_elements_Li7H",
+    "U44:dark_energy_Omega_Lambda"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": false
+  },
+  {
+   "lights": [
+    "U48:extra_radiation",
+    "U48:lensing_S8_DES"
+   ],
+   "units": [
+    "U48"
+   ],
+   "inputs": [
+    "dN_axion"
+   ],
+   "eft": {
+    "U48:extra_radiation": "TENSION",
+    "U48:lensing_S8_DES": "TENSION"
+   },
+   "blocks": [
+    "S8",
+    "dark radiation"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": false
+  },
+  {
+   "lights": [
+    "U55:knob_down",
+    "U55:knob_up"
+   ],
+   "units": [
+    "U55"
+   ],
+   "inputs": [],
+   "eft": {
+    "U55:knob_down": "STRUCTURE",
+    "U55:knob_up": "STRUCTURE"
+   },
+   "blocks": [
+    "U55:knob_down",
+    "U55:knob_up"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": true
+  },
+  {
+   "lights": [
+    "U86:proton",
+    "U87:gauge_abs"
+   ],
+   "units": [
+    "U86",
+    "U87"
+   ],
+   "inputs": [
+    "Vol",
+    "alpha_G_inv",
+    "gs_m",
+    "m32",
+    "seq_power"
+   ],
+   "eft": {
+    "U86:proton": "STRUCTURE",
+    "U87:gauge_abs": "NOT-EFT"
+   },
+   "blocks": [
+    "U86:proton",
+    "U87:gauge_abs"
+   ],
+   "conflicts": {
+    "U86:proton": "PARTIAL",
+    "U87:gauge_abs": "PARTIAL"
+   },
+   "state_moves": [],
+   "isolated": false
+  },
+  {
+   "lights": [
+    "U41:leptogenesis"
+   ],
+   "units": [
+    "U41"
+   ],
+   "inputs": [
+    "knob_M1"
+   ],
+   "eft": {
+    "U41:leptogenesis": "NOT-EFT"
+   },
+   "blocks": [
+    "U41:leptogenesis"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": false
+  },
+  {
+   "lights": [
+    "U43:neutron_lifetime_beam"
+   ],
+   "units": [
+    "U43"
+   ],
+   "inputs": [
+    "knob_n_dark"
+   ],
+   "eft": {
+    "U43:neutron_lifetime_beam": "TENSION"
+   },
+   "blocks": [
+    "U43:neutron_lifetime_beam"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": false
+  },
+  {
+   "lights": [
+    "U50:sound"
+   ],
+   "units": [
+    "U50"
+   ],
+   "inputs": [],
+   "eft": {
+    "U50:sound": "EFT-WINDOW"
+   },
+   "blocks": [
+    "U50:sound"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": true
+  },
+  {
+   "lights": [
+    "U53:sin2w"
+   ],
+   "units": [
+    "U53"
+   ],
+   "inputs": [],
+   "eft": {
+    "U53:sin2w": "NOT-EFT"
+   },
+   "blocks": [
+    "hypercharge"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": true
+  },
+  {
+   "lights": [
+    "U56:alpha_MZ"
+   ],
+   "units": [
+    "U56"
+   ],
+   "inputs": [],
+   "eft": {
+    "U56:alpha_MZ": null
+   },
+   "blocks": [
+    "hypercharge"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": true
+  },
+  {
+   "lights": [
+    "U58:drift"
+   ],
+   "units": [
+    "U58"
+   ],
+   "inputs": [],
+   "eft": {
+    "U58:drift": "EFT-WINDOW"
+   },
+   "blocks": [
+    "dark energy"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": true
+  },
+  {
+   "lights": [
+    "U59:coupled"
+   ],
+   "units": [
+    "U59"
+   ],
+   "inputs": [],
+   "eft": {
+    "U59:coupled": "EFT-WINDOW"
+   },
+   "blocks": [
+    "dark energy"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": true
+  },
+  {
+   "lights": [
+    "U60:moduli_axionDR"
+   ],
+   "units": [
+    "U60"
+   ],
+   "inputs": [],
+   "eft": {
+    "U60:moduli_axionDR": "TENSION"
+   },
+   "blocks": [
+    "dark radiation"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": true
+  },
+  {
+   "lights": [
+    "U61:IGMF"
+   ],
+   "units": [
+    "U61"
+   ],
+   "inputs": [],
+   "eft": {
+    "U61:IGMF": "NOT-EFT"
+   },
+   "blocks": [
+    "U61:IGMF"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": true
+  },
+  {
+   "lights": [
+    "U62:desi_dark_energy"
+   ],
+   "units": [
+    "U62"
+   ],
+   "inputs": [],
+   "eft": {
+    "U62:desi_dark_energy": "EFT-WINDOW"
+   },
+   "blocks": [
+    "dark energy"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": true
+  },
+  {
+   "lights": [
+    "U76:cmb_spectra"
+   ],
+   "units": [
+    "U76"
+   ],
+   "inputs": [],
+   "eft": {
+    "U76:cmb_spectra": "STRUCTURE"
+   },
+   "blocks": [
+    "U76:cmb_spectra"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": true
+  },
+  {
+   "lights": [
+    "U83:relic"
+   ],
+   "units": [
+    "U83"
+   ],
+   "inputs": [
+    "knob_etaD"
+   ],
+   "eft": {
+    "U83:relic": "STRUCTURE"
+   },
+   "blocks": [
+    "U83:relic"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": false
+  },
+  {
+   "lights": [
+    "U84:nu_osc_scale"
+   ],
+   "units": [
+    "U84"
+   ],
+   "inputs": [],
+   "eft": {
+    "U84:nu_osc_scale": "STRUCTURE"
+   },
+   "blocks": [
+    "U84:nu_osc_scale"
+   ],
+   "conflicts": {},
+   "state_moves": [],
+   "isolated": true
+  }
+ ],
+ "n_ingredients": 19,
+ "read_hubs": [
+  "M_PS",
+  "M_s_in",
+  "T_rh",
+  "Vol",
+  "gs_m",
+  "m32",
+  "seq_power",
+  "w0_thread",
+  "wa_thread"
+ ],
+ "read_hub_reach": {
+  "M_PS": [
+   "U36",
+   "U41",
+   "U43",
+   "U44"
+  ],
+  "M_s_in": [
+   "U41",
+   "U43",
+   "U44",
+   "U83",
+   "U84",
+   "U86"
+  ],
+  "T_rh": [
+   "U41",
+   "U44",
+   "U60",
+   "U61"
+  ],
+  "Vol": [
+   "U36",
+   "U42",
+   "U43",
+   "U44",
+   "U55",
+   "U56",
+   "U60",
+   "U61",
+   "U84",
+   "U86"
+  ],
+  "gs_m": [
+   "U36",
+   "U84",
+   "U86",
+   "U87"
+  ],
+  "m32": [
+   "U43",
+   "U44",
+   "U60",
+   "U61",
+   "U84",
+   "U86"
+  ],
+  "seq_power": [
+   "U43",
+   "U60",
+   "U61",
+   "U86"
+  ],
+  "w0_thread": [
+   "U50",
+   "U58",
+   "U59",
+   "U62",
+   "U76"
+  ],
+  "wa_thread": [
+   "U50",
+   "U58",
+   "U59",
+   "U62",
+   "U76"
+  ]
+ },
+ "read_ingredients": [
+  {
+   "lights": [
+    "U42:CKM",
+    "U42:PMNS",
+    "U42:down_masses",
+    "U42:lepton_masses",
+    "U42:nu_split",
+    "U42:up_masses",
+    "U55:knob_down",
+    "U55:knob_up"
+   ],
+   "units": [
+    "U42",
+    "U55"
+   ],
+   "shared_inputs": [
+    "ckm12_gst",
+    "fermion_model",
+    "lepton_circulant"
+   ],
+   "eft": {
+    "U42:CKM": "EFT-WINDOW",
+    "U42:PMNS": "NOT-EFT",
+    "U42:down_masses": "EFT-WINDOW",
+    "U42:lepton_masses": "NOT-EFT",
+    "U42:nu_split": "EFT-WINDOW",
+    "U42:up_masses": "NOT-EFT",
+    "U55:knob_down": "STRUCTURE",
+    "U55:knob_up": "STRUCTURE"
+   },
+   "blocks": [
+    "U55:knob_down",
+    "U55:knob_up",
+    "flavour"
+   ],
+   "conflicts": {},
+   "state_moves": [
+    "lepton_circulant"
+   ]
+  },
+  {
+   "lights": [
+    "U48:extra_radiation",
+    "U48:lensing_S8_DES",
+    "U56:alpha_MZ",
+    "U76:cmb_spectra",
+    "U83:relic"
+   ],
+   "units": [
+    "U48",
+    "U56",
+    "U76",
+    "U83"
+   ],
+   "shared_inputs": [
+    "LamD_ratio",
+    "alphaEM_inv_MZ",
+    "dD_a",
+    "dD_e",
+    "dD_h",
+    "dD_nu",
+    "dD_p",
+    "dN_axion",
+    "dN_mod_all",
+    "dNeff_coupled",
+    "dark_U1_massless",
+    "dark_qD_set",
+    "eps_D",
+    "infl_ns",
+    "kappa_D",
+    "lamHD",
+    "r_infl",
+    "sum_mnu_eV",
+    "theta2_D",
+    "xi_D"
+   ],
+   "eft": {
+    "U48:extra_radiation": "TENSION",
+    "U48:lensing_S8_DES": "TENSION",
+    "U56:alpha_MZ": null,
+    "U76:cmb_spectra": "STRUCTURE",
+    "U83:relic": "STRUCTURE"
+   },
+   "blocks": [
+    "S8",
+    "U76:cmb_spectra",
+    "U83:relic",
+    "dark radiation",
+    "hypercharge"
+   ],
+   "conflicts": {},
+   "state_moves": [
+    "LamD_ratio",
+    "xi_D"
+   ]
+  },
+  {
+   "lights": [
+    "U41:leptogenesis",
+    "U44:BBN_elements_Li7H",
+    "U44:dark_energy_Omega_Lambda"
+   ],
+   "units": [
+    "U41",
+    "U44"
+   ],
+   "shared_inputs": [
+    "H_INF",
+    "quiver_flavour_corr",
+    "theta_a"
+   ],
+   "eft": {
+    "U41:leptogenesis": "NOT-EFT",
+    "U44:BBN_elements_Li7H": "TENSION",
+    "U44:dark_energy_Omega_Lambda": "STRUCTURE"
+   },
+   "blocks": [
+    "U41:leptogenesis",
+    "U44:BBN_elements_Li7H",
+    "U44:dark_energy_Omega_Lambda"
+   ],
+   "conflicts": {},
+   "state_moves": []
+  },
+  {
+   "lights": [
+    "U36:O3_poles",
+    "U36:asymmetry_tuning"
+   ],
+   "units": [
+    "U36"
+   ],
+   "shared_inputs": [
+    "AD_tuning_P",
+    "N_O3",
+    "W0_explicit",
+    "beta_c_gamma",
+    "beta_calibrated",
+    "beta_dtheta",
+    "bulk_min",
+    "room_left",
+    "rotation_mechanism",
+    "strings_scale"
+   ],
+   "eft": {
+    "U36:O3_poles": "NOT-EFT",
+    "U36:asymmetry_tuning": null
+   },
+   "blocks": [
+    "baryogenesis"
+   ],
+   "conflicts": {},
+   "state_moves": [
+    "beta_calibrated",
+    "beta_dtheta",
+    "rotation_mechanism"
+   ]
+  },
+  {
+   "lights": [
+    "U60:moduli_axionDR",
+    "U61:IGMF"
+   ],
+   "units": [
+    "U60",
+    "U61"
+   ],
+   "shared_inputs": [
+    "dark_higgs_pairs",
+    "nH_quiver",
+    "quiver_higgs",
+    "sfermion_channel"
+   ],
+   "eft": {
+    "U60:moduli_axionDR": "TENSION",
+    "U61:IGMF": "NOT-EFT"
+   },
+   "blocks": [
+    "U61:IGMF",
+    "dark radiation"
+   ],
+   "conflicts": {},
+   "state_moves": []
+  },
+  {
+   "lights": [
+    "U86:proton",
+    "U87:gauge_abs"
+   ],
+   "units": [
+    "U86",
+    "U87"
+   ],
+   "shared_inputs": [
+    "alpha_G_inv"
+   ],
+   "eft": {
+    "U86:proton": "STRUCTURE",
+    "U87:gauge_abs": "NOT-EFT"
+   },
+   "blocks": [
+    "U86:proton",
+    "U87:gauge_abs"
+   ],
+   "conflicts": {
+    "U86:proton": "PARTIAL",
+    "U87:gauge_abs": "PARTIAL"
+   },
+   "state_moves": []
+  },
+  {
+   "lights": [
+    "U43:neutron_lifetime_beam"
+   ],
+   "units": [
+    "U43"
+   ],
+   "shared_inputs": [
+    "tanb_in"
+   ],
+   "eft": {
+    "U43:neutron_lifetime_beam": "TENSION"
+   },
+   "blocks": [
+    "U43:neutron_lifetime_beam"
+   ],
+   "conflicts": {},
+   "state_moves": []
+  },
+  {
+   "lights": [
+    "U50:sound"
+   ],
+   "units": [
+    "U50"
+   ],
+   "shared_inputs": [],
+   "eft": {
+    "U50:sound": "EFT-WINDOW"
+   },
+   "blocks": [
+    "U50:sound"
+   ],
+   "conflicts": {},
+   "state_moves": []
+  },
+  {
+   "lights": [
+    "U53:sin2w"
+   ],
+   "units": [
+    "U53"
+   ],
+   "shared_inputs": [
+    "a23_split",
+    "hyperD7_dev",
+    "sin2w_pred"
+   ],
+   "eft": {
+    "U53:sin2w": "NOT-EFT"
+   },
+   "blocks": [
+    "hypercharge"
+   ],
+   "conflicts": {},
+   "state_moves": [
+    "hyperD7_dev"
+   ]
+  },
+  {
+   "lights": [
+    "U58:drift"
+   ],
+   "units": [
+    "U58"
+   ],
+   "shared_inputs": [],
+   "eft": {
+    "U58:drift": "EFT-WINDOW"
+   },
+   "blocks": [
+    "dark energy"
+   ],
+   "conflicts": {},
+   "state_moves": []
+  },
+  {
+   "lights": [
+    "U59:coupled"
+   ],
+   "units": [
+    "U59"
+   ],
+   "shared_inputs": [],
+   "eft": {
+    "U59:coupled": "EFT-WINDOW"
+   },
+   "blocks": [
+    "dark energy"
+   ],
+   "conflicts": {},
+   "state_moves": []
+  },
+  {
+   "lights": [
+    "U62:desi_dark_energy"
+   ],
+   "units": [
+    "U62"
+   ],
+   "shared_inputs": [],
+   "eft": {
+    "U62:desi_dark_energy": "EFT-WINDOW"
+   },
+   "blocks": [
+    "dark energy"
+   ],
+   "conflicts": {},
+   "state_moves": []
+  },
+  {
+   "lights": [
+    "U84:nu_osc_scale"
+   ],
+   "units": [
+    "U84"
+   ],
+   "shared_inputs": [],
+   "eft": {
+    "U84:nu_osc_scale": "STRUCTURE"
+   },
+   "blocks": [
+    "U84:nu_osc_scale"
+   ],
+   "conflicts": {},
+   "state_moves": []
+  }
+ ],
+ "n_read_ingredients": 13,
+ "state": {
+  "w0_thread": -0.9009507673093053,
+  "hyperD7_dev": 0.1808550212082248,
+  "rotation_mechanism": 1.0,
+  "vol_stab_inf": 1.0,
+  "lepton_circulant": 1.0,
+  "xi_D": 0.0002,
+  "LamD_ratio": 0.20550290308915492,
+  "beta_dtheta": 3.0,
+  "beta_calibrated": 1.0
+ },
+ "sectors": [
+  {
+   "moves": [
+    "w0_thread"
+   ],
+   "units": [
+    "U18",
+    "U40",
+    "U49",
+    "U50",
+    "U51",
+    "U58",
+    "U59",
+    "U62",
+    "U63",
+    "U76"
+   ]
+  },
+  {
+   "moves": [
+    "hyperD7_dev"
+   ],
+   "units": [
+    "U53"
+   ]
+  },
+  {
+   "moves": [
+    "beta_calibrated",
+    "beta_dtheta",
+    "rotation_mechanism"
+   ],
+   "units": [
+    "U36"
+   ]
+  },
+  {
+   "moves": [
+    "vol_stab_inf"
+   ],
+   "units": [
+    "U39"
+   ]
+  },
+  {
+   "moves": [
+    "lepton_circulant"
+   ],
+   "units": [
+    "U42",
+    "U55"
+   ]
+  },
+  {
+   "moves": [
+    "LamD_ratio",
+    "xi_D"
+   ],
+   "units": [
+    "U48",
+    "U56",
+    "U57",
+    "U72",
+    "U77",
+    "U79",
+    "U83"
+   ]
+  }
+ ],
+ "n_moves": 9,
+ "n_sectors": 6,
+ "seconds": 6.3
+}
