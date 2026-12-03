@@ -1,0 +1,58 @@
+# UFE derive-all results (C427, 2-3 Dec 2026)
+
+Every row of UFE_DERIVE_ALL_PLAN is now an engine stage (ufe_derive.py, 33 stages, between the plan items and Q). The solved vacuum is
+N = 85, g_s 0.1126, W0 2.107, Vol 1.94e4, M_s 2.9e15 GeV and m_3/2 1.8e13 GeV.
+
+Integrity:
+- Each pass test was locked in field_tests/rules/PREREG_C427_*.md before the run; deviations are written as *_DEVIATIONS.md.
+- One correction (M_s convention) changed three verdicts.
+- Teeth pass 15/15 after every batch.
+
+| id | stage | verdict | result |
+|---|---|---|---|
+| B1 | flavour, quiver route | FAIL | 576 tilings: m1 = 0 exactly, m2/m3 >= 0.17. The quiver is tripartite, so no holomorphic term of any order adds a quark mass. |
+| B2 | flavour, other routes | ESTIMATE | The E3 lift e^(-2 pi tau_s) = 1.7e-5 is close to m_u/m_t. The Kahler route needs node ratios 0.0045 (up) and 0.025 (down). |
+| B3 | leptons | FAIL | Three coloured 3-7 states are needed. Witten's SU(2) anomaly with 12 D3 doublets requires an even number of lepton doublets, so a 4th doublet is needed. The Yukawa loop closes. |
+| B4 | neutrinos | ESTIMATE | E3 Majorana mass M_R ~ 5e10 GeV; m_nu3 needs y ~ 0.009 (natural). |
+| B5 | strong CP | ESTIMATE | Bulk axion: f_a 9.5e14, quality ok, needs theta ~ 0.02. Local axion: quality spoiled. |
+| B6 | couplings at M_s | EDGE | 1/alpha2 - 1/alpha3 = 2.0. Hypercharge needs k_Y = 1.46, not 5/3. |
+| B7 | proton decay | FAIL (by lock) | Generic M_s^-2 estimate gives 3e33 yr < 2.4e34. Caveat: there are no X bosons and U(1)_B is perturbative. |
+| B8 / D4 | hidden sector | FAIL | Condensate is above M_s; it needs Vol ~ 1.7e10. |
+| C1 | inflaton (blow-up) | FAIL | A_s comes out 1.2e3-1.8e3 x observed and n_s 0.961-0.965. It needs Vol ~ 1.1e6. |
+| C2 | reheating / moduli | PASS | Lightest modulus decays at ~1e6 GeV; no gravitino problem. |
+| C3 | asymmetry | OPEN | Affleck-Dine along L H_u needs y_nu1 > 0.26; the E3 seesaw allows <= 3e-5. No inflaton yet, so no T_rh. |
+| C4 | dark radiation | EDGE | Delta N_eff = 0.48 with 3 Higgs pairs and z = 1; it needs z >= 1.26. |
+| A1 | 0.2b flat direction | ESTIMATE | F-flat in W through order 6 (odd orders forbidden). Its mass ~ m_3/2 comes from SUSY breaking. |
+| A2 | twisted moduli | EDGE | 6 non-polynomial complex-structure moduli (43 polynomial vs h21 = 49). |
+| A3 | full-lattice flux integrality | EDGE | Pairings have gcd 1, so the glue vectors are needed. |
+| A4 | Lambda | ESTIMATE | The local search cannot calibrate the Ashok-Douglas count. |
+| A5 / A5b | tadpoles, FW, K-theory | EDGE | Board tadpole and FW are IN. There is one O3 candidate at the Z12 point; it must be resolved. |
+| A6 | uplift | PASS | Minkowski with a positive Hessian; dS up to 0.19 x the AdS depth (two-field truncation). |
+| A7 | control | EDGE | tau_s = 1.75 < 3. |
+| D1 | dark wall r | OPEN | Set by the dark electroweak tuning. |
+| D2 | S8 | FAIL | Board toy formula. Planck vs DES Y6 is 2.4 sigma; DES Y6 needs a 5.2 % suppression. |
+| D3 | small scales | FAIL | Cores and plasma are OUT; the dark-atom dials are not derived. |
+| D5 | rolling-field lights | DATA | Same DESI tension as E1. |
+| E1 | dark energy | DATA | w = -1 (no light modulus). DESI DR2 is 2.95-4.31 sigma away. An axion quintessence would need a cycle with tau ~ 42. |
+| E2 | lithium-7 | PASS | 1.6 sigma vs the diffusion-corrected value (5.3 sigma vs the Spite plateau). |
+| H1 | pulls | FAIL | 12 pulls, chi^2 = 144. n_s is +11.4 sigma; without it chi^2 = 13.4 / 11 (p 0.27). |
+| L1 | vortex funnel | LENS | Not a constant-ratio funnel (p 0.08 vs random cascades). |
+| L3 | dual residue engines | LENS | 2000/2000 exact. |
+| L4 | E(rho, s) | LENS | Identity to 1e-41; 11 zeros on the line for t < 30. Known mathematics. |
+| L5, L6 | stepped growth, element vortex | OPEN | Need data downloads (Danny's yes). |
+
+## The pattern across sectors
+Inflation (C1, Vol ~ 1e6) and the hidden EFT (B8, Vol ~ 1e10) both need a much larger volume than the board's volume-law band
+(1.6e4-1e5). At the same W0, Vol ~ 1e6 means g_s ~ 0.086, just below the search window (0.098-0.152). The lights that set the band
+(n_s on the board's own inflation, +11 sigma at this vacuum) pull the other way.
+
+This conflict is the main structural tension.
+
+## Deep items still open (research, not one-stage work)
+- twisted-sector periods (A2, A3);
+- the resolution at the O3 candidate (A5b);
+- the D7 embedding, which sets the lepton masses (B3);
+- a dark-acoustic transfer function for S8 (D2);
+- an inflaton sector off the blow-up mode (C1);
+- the hierarchy routes (E3 zero modes, matter Kahler metric) (B2);
+- board units reporting pulls (H1 coverage).
