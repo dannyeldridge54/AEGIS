@@ -142,3 +142,4 @@ Inner numbers name the source structure, outer numbers what it opens into. Frame
 - P16 centre claim withdrawn (slope, not basin); P20 hubs corrected; GAUGEABS target fixed (D1, OUT unchanged).
 - TAUS (lock): the dP3 coefficient makes the small cycle an SU(3)-condensate cycle at tau_s ~5.5; the E3 Majorana on it is ~1 GeV -> leptogenesis needs a separate cycle with tau <= 1.86 (TUNED).
 - Z7 (agent): the 7 Z12 cycles do not set the board's rungs; one dP2, non-diagonal block; condensate N ~3 again (P13 confirmed twice).
+- **P18 follow-up (TW):** twisted-moduli charges do not follow the doubling cycle (LENS-NULL). The 3-6-9 'gap' placement of all untwisted moduli is just the degree 30 = 3 mod 9.
