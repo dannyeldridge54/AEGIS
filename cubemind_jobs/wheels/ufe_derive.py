@@ -69,7 +69,8 @@ def _vac(ctx):
     except Exception:
         ts = tau_s(gs); Vol = 3 * W0 * math.sqrt(ts) / (4 * 2 * math.pi) * math.exp(2 * math.pi * ts)
     m32 = math.sqrt(gs / (8 * math.pi)) * W0 * MP / Vol
-    return dict(W0=W0, gs=gs, Vol=Vol, tau_s=tau_s(gs), m32=m32, m_vol=0.348 * m32 / math.sqrt(Vol), solved=bool(b))
+    import scales
+    return dict(W0=W0, gs=gs, Vol=Vol, tau_s=tau_s(gs), m32=m32, m_vol=0.348 * m32 / math.sqrt(Vol), solved=bool(b), Ms=scales.MS(Vol, gs))   # C427 D1: board convention
 
 # ---------------------------------------------------------------- B2: flavour routes beyond the quiver (ESTIMATE; PREREG_C427_B2_C1_C2_A7)
 def d_B2(ctx):
@@ -214,7 +215,7 @@ def d_B6(ctx):
     v = _vac(ctx); MZ = 91.1876; a3 = 0.1180; s2 = 0.23129; aem = 1 / 127.951
     inv = np.array([3 / 5 * (1 - s2) / aem, s2 / aem, 1 / a3])                 # GUT-normalised 1/alpha_1, 1/alpha_2, 1/alpha_3 at MZ
     bSM, bMS = np.array([41 / 10, -19 / 6, -7]), np.array([33 / 5, 1, -3])
-    Ms, Mso = MP / math.sqrt(v['Vol']), max(v['m32'], MZ)
+    Ms, Mso = v['Ms'], max(v['m32'], MZ)
     def run(mu):
         if mu <= Mso: return inv - bSM / (2 * math.pi) * math.log(mu / MZ)
         return inv - bSM / (2 * math.pi) * math.log(Mso / MZ) - bMS / (2 * math.pi) * math.log(mu / Mso)
@@ -234,7 +235,8 @@ def d_B7(ctx):
     tau = Mx ** 4 / (aX ** 2 * mp_ ** 5) * 6.582e-25 / 3.156e7
     ok = tau > 2.4e34
     return dict(status='PASS' if ok else 'FAIL', values=dict(M_X_GeV=Mx, alpha_X=aX, tau_p_yr=tau, limit_yr=2.4e34),
-                note=f'dimension-6 at M_X = {Mx:.2g} GeV: tau_p ~ {tau:.1e} yr vs Super-K 2.4e34 yr; dimension-5 suppressed by m_soft ~ m_3/2 (reported, not scored)')
+                note=f'dimension-6 at M_X = {Mx:.2g} GeV: tau_p ~ {tau:.1e} yr vs Super-K 2.4e34 yr; dimension-5 suppressed by m_soft ~ m_3/2 (reported, not scored). '
+                     'Caveat (not scored): the SM-like quiver has no X bosons and U(1)_B is a perturbative (Stueckelberg-massive) symmetry, so this generic M_s^-2 estimate is an upper bound on the rate')
 
 # ---------------------------------------------------------------- C4: dark radiation from the volume modulus
 def d_C4(ctx, nH=3, z=1.0):
@@ -382,7 +384,7 @@ def d_E2(ctx):
 
 # ---------------------------------------------------------------- B4: neutrinos via an E3 Majorana mass (ESTIMATE)
 def d_B4(ctx):
-    v = _vac(ctx); Ms = MP / math.sqrt(v['Vol']); MR = Ms * math.exp(-2 * math.pi * v['tau_s']); vu = 174.0
+    v = _vac(ctx); Ms = v['Ms']; MR = Ms * math.exp(-2 * math.pi * v['tau_s']); vu = 174.0
     y3 = math.sqrt(0.05e-9 * MR) / vu
     y1_max = math.sqrt(7.3e-7 * 1e-9 * MR) / vu                            # m_nu1 <= 7.3e-7 eV (C155)
     nat = 1e-3 <= y3 <= 1
@@ -398,6 +400,32 @@ def d_C3(ctx):
                 note=f'Affleck-Dine along L H_u needs y_nu1 > 0.26 with m_nu1 <= 7.3e-7 eV; the E3 seesaw allows y_nu1 <= {b4["y_nu1_max_from_mnu1"]:.1e} -> '
                      + ('compatible' if ok_y else 'INCOMPATIBLE (the AD route via L H_u fails with this seesaw)') + '; the reheating temperature waits for an inflaton sector (C1)')
 
+# ---------------------------------------------------------------- B8: hidden-sector EFT validity (PREREG_C427_B5_B8)
+def _vol_lvs(W0, gs):
+    ts = tau_s(gs); return 3 * W0 * math.sqrt(ts) / (4 * 2 * math.pi) * math.exp(2 * math.pi * ts)
+def d_B8(ctx):
+    import scales
+    from scipy.optimize import brentq
+    v = _vac(ctx); W0, Vol, gs = v['W0'], v['Vol'], v['gs']
+    lam = lambda V_: MP * (W0 / V_ ** 2) ** (1 / 3); mG = lambda V_: 3.4 * 1.9 * lam(V_)
+    Ms = scales.MS(Vol, gs); st = 'PASS' if mG(Vol) < Ms else ('EDGE' if lam(Vol) < Ms else 'FAIL')
+    Vneed = brentq(lambda lv: math.log(mG(10 ** lv) / scales.MS(10 ** lv, gs)), 2, 12); Vneed = 10 ** Vneed
+    gs_need = brentq(lambda g: math.log(_vol_lvs(W0, g) / Vneed), 0.02, 0.5)
+    c1 = ((ctx.get('C1') or {}).get('values') or {}).get('vol_needed_for_COBE') or {}
+    return dict(status=st, values=dict(Lambda_hid=lam(Vol), m_glueball=mG(Vol), M_s=Ms, Vol_needed=Vneed, g_s_needed_same_W0=gs_need, C1_vol_needed=c1.get('Vol')),
+                note=f'hidden condensate {lam(Vol):.1e} GeV, glueball {mG(Vol):.1e} GeV vs M_s {Ms:.1e} GeV -> ' + ('EFT valid' if st == 'PASS' else 'above the string scale')
+                     + f'; valid for Vol >= {Vneed:.1e} (g_s ~ {gs_need:.3f} at the same W0). The blow-up inflaton (C1) also needs Vol ~ 1e6: two sectors point to a '
+                     'larger volume than the board band (1.6e4-1e5)')
+
+# ---------------------------------------------------------------- B5: strong CP / QCD axion (ESTIMATE)
+def d_B5(ctx):
+    v = _vac(ctx); tb = v['Vol'] ** (2 / 3); out = {}
+    for nm, f, S in (('bulk', MP / (math.sqrt(4 * math.pi) * tb), 2 * math.pi * tb), ('local', v['Ms'] / math.sqrt(4 * math.pi), 2 * math.pi * v['tau_s'])):
+        q = (S - 4 * math.log(v['Ms'] / 0.2) > -math.log(1e-10))           # e^-S M_s^4 < 1e-10 Lambda_QCD^4
+        th = min(1.0, (f / 9e11) ** (-1.165 / 2)); out[nm] = dict(f_a=f, quality_ok=bool(q), theta_needed=th, log10_suppression=-S / math.log(10))
+    return dict(status='ESTIMATE', values=out, note='QCD axion candidates: ' + '; '.join(f'{k} f_a {x["f_a"]:.1e} GeV, PQ quality ' + ('ok' if x['quality_ok'] else 'SPOILED')
+                + f', relic needs theta ~ {x["theta_needed"]:.1e}' for k, x in out.items()) + ' (which axion couples to QCD needs the D7/D3 placement)')
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('E1', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -408,4 +436,5 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('A2', 'twisted (non-polynomial) moduli', d_A2), ('A3', 'flux integrality on the full H3 (glue)', d_A3),
           ('A5', 'tadpoles, Freed-Witten, K-theory', d_A5), ('L5', 'LENS stepped growth (data)', d_L5), ('L6', 'LENS element vortex (data)', d_L6),
           ('B3', 'leptons from D7 states', d_B3),
-          ('E2', 'lithium-7', d_E2), ('B4', 'neutrino masses (E3 seesaw)', d_B4), ('C3', 'matter asymmetry (Affleck-Dine)', d_C3)]
+          ('E2', 'lithium-7', d_E2), ('B4', 'neutrino masses (E3 seesaw)', d_B4), ('C3', 'matter asymmetry (Affleck-Dine)', d_C3),
+          ('B8', 'hidden-sector EFT validity', d_B8), ('B5', 'strong CP (QCD axion)', d_B5)]
