@@ -93,3 +93,18 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   - B2: the actual E3 zero modes and the matter Kahler metric.
   - A3: glue vectors, which need the twisted-cycle periods.
   - H1 coverage: the board's threshold lights do not carry sigmas.
+
+## Update 3 Dec 16:30Z: full cloud run + machinery batch (C429)
+- **Full engine run** in the cloud on the PC's caches: 72 stages, teeth ALL_PASS, FINALIZED. Vacuum N = 125, g_s 0.1104, W0 5.78, board IN 107 / EDGE 13 / OUT 28.
+- **Q:** 89 solid IN, 25 solid OUT; chosen vacuum z = 0.82 vs the ensemble.
+- **H1b: PASS.** All 29 board pulls give chi^2 30.0 / 29 (p 0.41). With the Spite lithium value: 87.
+- **T1 (D3 tadpole vs SERAPIS n_s): FAIL.**
+  - Of 170 distinct window vacua, 3 fit the tadpole (N <= room_left 88 = 136 - 48 D7-wall budget) and 13 fit n_s. None fits both.
+  - The smallest N with a good n_s is 100, so 12 units of D3 charge are missing (a lighter D7-wall budget or a larger tadpole).
+  - The tadpole-fitting vacua: N 85 has n_s +11.5 sigma; the two N 80 vacua are outside the SERAPIS range.
+  - Correction: an earlier note said the v2 D3 budget "would sit at the edge". That was wrong: the wall budget is 48, not ~10, and U82 is correctly OUT for N = 125.
+- **A2c twisted moduli: EDGE** (parallel agent; lock hashed before its run).
+  - Twisted x twisted products (Krawitz 0906.0796 eq. 2.7) are degree 2, but none is G_SL-invariant. So D_aD_bW = 0 for all 6 sigma-even twisted moduli.
+  - They are massless at quadratic order by symmetry, whatever the OPE normalisation.
+  - 6 quartic terms are allowed; their coefficients need 4-point twisted correlators.
+  - Control: reproduces an untwisted D_aD_bW exactly.
