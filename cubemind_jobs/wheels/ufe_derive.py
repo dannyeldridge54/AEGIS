@@ -560,8 +560,14 @@ def d_CM(ctx):
     engine stage after Danny marks it APPROVED (a line 'APPROVED' in the file) and Claude locks and wires it - nothing runs automatically."""
     import glob, re
     wb = os.path.join(cm_node(), 'node1_data', 'workbench'); props = {}
-    for fn in sorted(glob.glob(os.path.join(wb, 'ufe_*.md'))):
-        iid = os.path.basename(fn)[4:-3]
+    files = sorted(set(glob.glob(os.path.join(wb, 'ufe_*.md')) + glob.glob(os.path.join(wb, '**', 'ufe_*.md'), recursive=True)))
+    for d_ in glob.glob(os.path.join(wb, '*research_task*')):                # the programmer files each instruction in its own folder (PLAN.md)
+        pl = os.path.join(d_, 'PLAN.md')
+        if os.path.exists(pl): files.append(pl)
+    for fn in files:
+        if os.path.basename(fn) == 'PLAN.md':
+            m_ = re.search(r'ufe_([A-Za-z0-9]+)\.md', open(fn, encoding='utf-8', errors='replace').read(400)); iid = m_.group(1) if m_ else os.path.basename(os.path.dirname(fn))[:30]
+        else: iid = os.path.basename(fn)[4:-3]
         try: txt = open(fn, encoding='utf-8', errors='replace').read()
         except OSError: continue
         props[iid] = dict(file=fn, approved=bool(re.search(r'^\s*APPROVED\b', txt, re.M)), sources=len(re.findall(r'\b\d{4}\.\d{4,5}\b', txt)),
