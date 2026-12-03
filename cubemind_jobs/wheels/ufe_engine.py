@@ -122,7 +122,7 @@ def board_score(W0, gs):
     cwd = os.getcwd(); os.chdir(ROOT)
     try: L = FD.spin_field(LEAD_CAND, quiet=True, over={'W0': W0, 'g_s': gs, 'W0_from': 'flux'})['L']
     finally: os.chdir(cwd)
-    c = Counter(L.values()); return dict(IN=c['IN'], EDGE=c['EDGE'], OUT=c['OUT'], out=sorted(k for k, v in L.items() if v == 'OUT'))
+    c = Counter(L.values()); return dict(IN=c['IN'], EDGE=c['EDGE'], OUT=c['OUT'], out=sorted(k for k, v in L.items() if v == 'OUT'), edge=sorted(k for k, v in L.items() if v == 'EDGE'), all=sorted(L))
 
 def _board_worker_init():
     os.environ['LB_TRACK'] = f'_w{os.getpid()}'                           # own board cache per worker: no sqlite lock fights
@@ -132,17 +132,33 @@ def _board_worker(k):
     try: return k, board_score(W0, gs)
     except Exception as ex: return k, dict(IN=-1, EDGE=0, OUT=999, out=[repr(ex)[:80]])
 
-def walk_candidates(cands, log=print):
-    """C416 candidate walker: every distinct window vacuum is spun on the board; rank = most IN, then fewest OUT, then smallest N.
-    Board scores are cached per (W0, g_s) rounded and per board fingerprint, so reruns and new search rounds only walk what is new."""
-    from r2sys.checkpoint import stage
+def board_cache_fn():
+    """board-score cache, keyed by the board's own code + data fingerprint"""
     import hashlib, glob as _g
     fp = hashlib.sha1()
     for f in sorted([os.path.join(WH, 'data_registry.json'), os.path.join(WH, 'wheel_config.json')] + _g.glob(os.path.join(WH, '*.py'))):
         if os.path.basename(f) in ('ufe_engine.py', 'ufe_display.py'): continue
         try: fp.update(open(f, 'rb').read())
         except Exception: pass
-    cache_fn = os.path.join(R2, 'checkpoints', f'board_scores_{fp.hexdigest()[:12]}.json')
+    return os.path.join(R2, 'checkpoints', f'board_scores_{fp.hexdigest()[:12]}.json')
+
+def spin_many(keys, log=print, tag='board'):
+    """spin a list of 'W0|g_s' keys in parallel spawn workers (own board cache each); returns {key: board_score}"""
+    import multiprocessing as _mpc
+    if not keys: return {}
+    procs = max(1, min(len(keys), (os.cpu_count() or 2) - 1)); out = {}
+    with _mpc.get_context('spawn').Pool(procs, initializer=_board_worker_init) as pool:
+        for i, (k, r) in enumerate(pool.imap_unordered(_board_worker, keys, chunksize=1)):
+            out[k] = r
+            if i % 10 == 9 or i == len(keys) - 1: live(vacuum=dict(phase=f'{tag} {i + 1}/{len(keys)} on {procs} workers'))
+    return out
+
+def walk_candidates(cands, log=print):
+    """C416 candidate walker: every distinct window vacuum is spun on the board; rank = most IN, then fewest OUT, then smallest N.
+    Board scores are cached per (W0, g_s) rounded and per board fingerprint, so reruns and new search rounds only walk what is new."""
+    from r2sys.checkpoint import stage
+    import hashlib, glob as _g
+    cache_fn = board_cache_fn()
     cache = _load_json(cache_fn, {})
     import e2_vacuum as EV, math as _m
     for c in cands: c['log10_Vol'] = round(float(_m.log10(EV.lvs_vol(c['W0'], c['g_s']))), 3)
@@ -387,13 +403,65 @@ def st_42(ctx):
     lightest = min(v for k, v in m.items() if k.endswith('_GeV')); ok = lightest > 1e-11
     return dict(status='PASS' if ok else 'FAIL', values=dict(lightest_modulus_GeV=lightest, eot_wash_bound_GeV=1e-11, gw_speed='c_g = c at two derivatives'), note='gravity lenses on the solved moduli masses')
 
+def st_Q(ctx):
+    """C426 SOLIDITY: put a number on how solid every light is.
+    Q1 vacuum robustness : every window vacuum spun on the board -> per light, the share of vacua where it is IN / EDGE / OUT.
+                           solid IN (IN in >= 95 %), solid OUT (OUT in >= 95 %: the vacuum cannot fix it - structural), vacuum-sensitive (the rest).
+    Q2 selection         : the chosen vacuum's IN count against the ensemble (z-score and the expected best of N), so the board-walk choice is
+                           not mistaken for evidence (look-elsewhere).
+    Q3 local stability   : the board re-spun at W0 and g_s moved by +-1 % (four spins); lights that flip are fragile at the chosen point.
+    Q4 convergence ledger: the numerical checks already in the pass, in one table (series truncation, Newton residual, 0.2b order-to-order).
+    Nothing here changes a light or a master value; it only measures."""
+    v02 = (ctx.get('0.2') or {}).get('values') or {}; best = v02.get('best')
+    if not best: return dict(status='OPEN', values={}, note='waits for a solved vacuum (0.2)')
+    import statistics as S, math as _m
+    cache_fn = board_cache_fn(); cache = _load_json(cache_fn, {})
+    pts = {k: r for k, r in cache.items() if r.get('IN', -1) >= 0}
+    miss = [k for k, r in pts.items() if 'all' not in r]                   # old entries lack the EDGE list: re-spin them once
+    if miss:
+        live(vacuum=dict(phase=f'solidity: re-spinning {len(miss)} vacua for full light maps'))
+        new = spin_many(miss, tag='solidity re-spin'); cache.update(new); pts.update(new); json.dump(cache, open(cache_fn, 'w'))
+    full = {k: r for k, r in pts.items() if 'all' in r}
+    if len(full) < 5: return dict(status='OPEN', values=dict(n_vacua=len(full)), note='fewer than 5 spun vacua: nothing to measure yet')
+    n = len(full); names = sorted(set().union(*[set(r['all']) for r in full.values()]))
+    per = {}
+    for x in names:
+        o = sum(x in r['out'] for r in full.values()); e = sum(x in r['edge'] for r in full.values()); seen = sum(x in r['all'] for r in full.values())
+        per[x] = dict(IN=round((seen - o - e) / seen, 3), EDGE=round(e / seen, 3), OUT=round(o / seen, 3), n=seen)
+    solid_in = sorted(x for x, p in per.items() if p['IN'] >= 0.95); solid_out = sorted(x for x, p in per.items() if p['OUT'] >= 0.95)
+    sens = sorted((x for x in per if x not in solid_in and x not in solid_out), key=lambda x: -per[x]['OUT'])
+    ins = [r['IN'] for r in full.values()]; mu, sd = S.mean(ins), (S.pstdev(ins) or 1e-9)
+    bk = f"{round(best['W0'], 2)}|{round(best['g_s'], 4)}"; b = full.get(bk) or board_score(best['W0'], best['g_s'])
+    sel = dict(chosen_IN=b['IN'], ensemble_mean=round(mu, 2), ensemble_sd=round(sd, 2), z=round((b['IN'] - mu) / sd, 2),
+               expected_best_of_N=round(mu + sd * _m.sqrt(2 * _m.log(n)), 1), n_vacua=n)
+    keys = [f"{best['W0'] * (1 + a)}|{best['g_s'] * (1 + c)}" for a, c in ((0.01, 0), (-0.01, 0), (0, 0.01), (0, -0.01))]
+    pert = spin_many(keys, tag='solidity +-1% spins')
+    base = {x: ('OUT' if x in b['out'] else 'EDGE' if x in b.get('edge', []) else 'IN') for x in b.get('all', names)}
+    flips = {}
+    for k, r in pert.items():
+        for x, st in base.items():
+            now = 'OUT' if x in r.get('out', []) else 'EDGE' if x in r.get('edge', []) else 'IN'
+            if now != st: flips.setdefault(x, set()).add(f'{st}->{now}')
+    flips = {x: sorted(f) for x, f in flips.items()}
+    b2 = ((ctx.get('0.2b') or {}).get('values') or {}).get('higher_order') or {}
+    ledger = dict(series_truncation=best.get('trunc'), newton_residual=best.get('resid'), offsector_converged=((ctx.get('0.2b') or {}).get('values') or {}).get('converged'),
+                  quartic_root_gap_18_24=[b2.get('quartic_root_sep_18'), b2.get('quartic_root_sep_24')], quartic_Qmax_18_24=[b2.get('quartic_Qmax_18'), b2.get('quartic_Qmax_24')])
+    solid_share = round((len([x for x in solid_in if base.get(x) == 'IN' and x not in flips])) / max(1, sum(1 for x in base.values() if x == 'IN')), 3)
+    vals = dict(n_lights=len(names), n_vacua=n, solid_IN=len(solid_in), solid_OUT=len(solid_out), vacuum_sensitive=len(sens),
+                solid_OUT_list=solid_out, sensitive_list=[dict(light=x, **per[x]) for x in sens], selection=sel, fragile_at_1pct=flips,
+                n_fragile=len(flips), share_of_IN_that_is_solid=solid_share, convergence=ledger, per_light=per)
+    note = (f'{len(names)} lights over {n} vacua: {len(solid_in)} solid IN, {len(solid_out)} solid OUT (no vacuum fixes them), {len(sens)} depend on the vacuum; '
+            f'chosen IN {b["IN"]} vs ensemble {mu:.1f} +- {sd:.1f} (z {sel["z"]}, best-of-{n} expected {sel["expected_best_of_N"]}); '
+            f'{len(flips)} lights flip under a 1 % move of W0 or g_s; {round(100 * solid_share)} % of the IN lights are solid')
+    return dict(status='PASS', values=vals, note=note)
+
 PLAN = [('E1', 'period engine', st_E1), ('0.1', 'chain period constants', st_01), ('E2', 'vacuum solver teeth', st_E2), ('0.2', 'W0 != 0 vacuum on a723 at g_s ~ 0.12', st_02),
         ('0.2b', 'moduli mass matrix', st_02b), ('E3', 'board wire + spin', st_E3), ('0.3', '12-field dP3 phase', st_03), ('0.4', 'flux integrality', st_04),
         ('0.5', 'Kahler + dilaton masses', st_05), ('0.6', 'Lambda (vacuum count)', st_06),
         ('G13/G26', 'explicit W0 goalposts', goal_stage('G13/G26'))] + \
        [(k, 'goalposts ' + ','.join(TIERS[k]), goal_stage(k)) for k in ('1.6', '1.1', '1.2', '1.3', '1.4', '1.5', '2.1', '2.2', '2.3', '2.4', '3.1', '3.2', '3.3', '3.4', '4.1')] + \
-       [('4.2', 'gravity tests', st_42), ('4.3', 'birefringence', goal_stage('4.3')), ('0.7', 'K-theory / Freed-Witten', st_07), ('0.8', 'Higgs theta parity', st_08), ('5', 'data monitors', goal_stage('5'))]
-PLAN_ITEMS = ['E1', 'E2', 'E3', '0.1', '0.2', '0.3', '0.4', '0.5', '0.6', '0.7', '0.8', '1.1', '1.2', '1.3', '1.4', '1.5', '1.6', '2.1', '2.2', '2.3', '2.4', '3.1', '3.2', '3.3', '3.4', '4.1', '4.2', '4.3', '5']
+       [('4.2', 'gravity tests', st_42), ('4.3', 'birefringence', goal_stage('4.3')), ('0.7', 'K-theory / Freed-Witten', st_07), ('0.8', 'Higgs theta parity', st_08), ('5', 'data monitors', goal_stage('5')), ('Q', 'solidity (quantify every light)', st_Q)]
+PLAN_ITEMS = ['E1', 'E2', 'E3', '0.1', '0.2', '0.3', '0.4', '0.5', '0.6', '0.7', '0.8', '1.1', '1.2', '1.3', '1.4', '1.5', '1.6', '2.1', '2.2', '2.3', '2.4', '3.1', '3.2', '3.3', '3.4', '4.1', '4.2', '4.3', '5', 'Q']
 
 def run_once(dry=False, only=None, log=print):
     ctx = dict(dry=dry); out = {}; t0 = time.time()
