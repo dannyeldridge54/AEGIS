@@ -278,6 +278,9 @@ def _spin_joint2(job):
     out = [k for k, v in L.items() if v == 'OUT']
     return i, dict(OUT=len(out), IN=sum(v == 'IN' for v in L.values()), dark_OUT=sum(1 for k in out if k.startswith(DARKP) and k != 'U56:alpha_MZ'), outs=sorted(out)), None
 
+def _spin_joint2_safe(job):
+    i, x, err = _spin_joint2(job); return i, x
+
 def d_JGP2(ctx, procs=None, K=8, ck=None):
     import ufe_derive as UD, collections
     import multiprocessing as mp
