@@ -10,3 +10,9 @@ Observed: synthetic T1 (+-5% window around 2 pi) FAILS: 2/1*pi^1 is in the windo
 D3a complexity becomes a description length: ceil(log2 p) + ceil(log2 q) + 2|a| + 2|b| + 2|c|, +3 if p or q is a geometry integer, exp forms 4 + ceil(log2 k) + ceil(log2 n).
 D3b T1 gate: synthetic window +-2% must return 2/1*pi^1 as LENS-HIT; the +-5% synthetic is reported (T1_5pct) as the resolution limit, not gated.
 Consequence stated before running: any real requirement window wider than a few % will come out LENS-WEAK; that is a resolution limit of the method, not a verdict on the physics.
+# D4 (written ~21:35Z after the D3 teeth run, before any light is run) - no further changes to the library or windows
+Observed: even at +-2%, 2/1*pi^1 is the top candidate but p_LE = 0.10 (0.23 at +-5%). Result recorded: a single constant factor matched inside a window of a few % is NOT
+statistically identifiable against a simple-number library. The lens cannot be evidence. I stop tuning the library (further tuning would be fitting the test).
+D4a the lens becomes a proposer only: the top 5 candidates (complexity, then centre distance) all go on to FIT / PERTURB / BOARD; p_LE is carried on every result.
+D4b status: CANDIDATE-FIX if fit >= 0.9, robust, board net <= 0; it is labelled 'lens weak (p_LE = x)' whenever p_LE >= 0.05. Evidence only ever comes from a later referee/derivation.
+D4c T1 gate becomes: the synthetic +-2% window returns 2/1*pi^1 as its TOP candidate (identification as a proposal). T1_5pct and T1b reported.
