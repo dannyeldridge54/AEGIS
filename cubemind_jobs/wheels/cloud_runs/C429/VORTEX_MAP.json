@@ -4,14 +4,24 @@
   "flux N=100",
   "dP3 quiver (18 fields)",
   "dark copy (partial)",
-  "H_inf"
+  "fitted textures M1-M8",
+  "dark-energy dials (beta, slope)",
+  "kappa_decay dial",
+  "A_s (data)",
+  "steered vD_ratio, xi_D",
+  "alpha_G running (registry)"
  ],
  "depth": {
   "WP4 weights (7,2,12,6,3)": 0,
   "flux N=100": 0,
   "dP3 quiver (18 fields)": 0,
   "dark copy (partial)": 0,
-  "H_inf": 0,
+  "fitted textures M1-M8": 0,
+  "dark-energy dials (beta, slope)": 0,
+  "kappa_decay dial": 0,
+  "A_s (data)": 0,
+  "steered vD_ratio, xi_D": 0,
+  "alpha_G running (registry)": 0,
   "Z12 point (7,2,3)": 1,
   "chi = -72": 1,
   "h21 = 43+6": 1,
@@ -25,26 +35,27 @@
   "flavour r = m32/M_s": 4,
   "gauge couplings 1/(6 g_s)": 2,
   "L:proton U86": 5,
-  "L:flavour U42": 5,
+  "L:flavour U42": 1,
   "L:dark radiation U48/U60": 5,
-  "Lambda_D (dark QCD)": 1,
-  "T_rh": 1,
-  "L:n_s / r": 3,
-  "L:volume hold U39": 5,
+  "Lambda_D (dark QCD)": 2,
+  "L:dark energy U62/U85": 1,
+  "T_rh": 2,
+  "H_inf": 1,
+  "L:dark pions U83": 4,
+  "L:hypercharge U53/U56": 5,
   "7 junior cycles / 7 O3": 2,
   "Vol": 2,
   "twisted moduli (sectors 10,15,20)": 2,
-  "L:hypercharge U53/U56": 3,
   "E3 Majorana M1": 4,
   "L:O3/uplift A5c/A6": 3,
   "m32": 3,
   "M_s": 3,
-  "L:dark pions U83": 4,
-  "L:baryogenesis U36": 6,
+  "L:n_s / r": 3,
+  "L:volume hold U39": 5,
   "m_Phi (volume modulus)": 4,
   "m_soft": 4,
-  "L:dark energy U62/U85": 3,
   "L:gauge abs U87": 3,
+  "L:baryogenesis U36": 6,
   "L:tadpole U82": 4,
   "L:neutrino scale U84": 5,
   "H ceiling (CKLQ)": 4,
@@ -53,41 +64,45 @@
  "hubs": [
   [
    "WP4 weights (7,2,12,6,3)",
-   13
+   11
   ],
   [
    "flux N=100",
-   13
+   11
   ],
   [
    "g_s",
-   12
+   10
   ],
   [
    "W0",
-   10
+   9
   ],
   [
    "chi = -72",
-   10
+   9
   ],
   [
    "small cycle tau_s (SU(3) condensate)",
-   10
+   9
   ],
   [
    "Vol",
-   10
+   9
   ],
   [
-   "dP3 quiver (18 fields)",
+   "m32",
    6
   ]
  ],
  "throat": [
   "H_inf",
+  "L:baryogenesis U36",
+  "L:dark energy U62/U85",
   "L:dark pions U83",
+  "L:flavour U42",
   "WP4 weights (7,2,12,6,3)",
+  "alpha_G running (registry)",
   "dP3 quiver (18 fields)",
   "flux N=100"
  ]

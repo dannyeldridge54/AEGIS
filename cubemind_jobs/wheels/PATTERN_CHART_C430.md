@@ -99,7 +99,7 @@ Each step: lock, change, goldens, press, record.
 - **P15 (new) the seesaw:** on the ladder, H_inf and m32 are tied (H <~ m32^(3/2) for a held volume); every vacuum choice trades inflation lights against SUSY/Higgs lights. A held volume with r ~1e-3 needs m32 ~1e15; Higgs stability needs m_soft < 10^10.4. Both cannot hold with sequestering p <= 1 unless r drops below ~1e-6 or the inflaton is not a modulus of this LVS.
 
 ## P16 (new) centre and spiral - Danny 13:36 "patterns coming from the center and spiraling out?" (VORTEX lens, lock PREREG_C430_VORTEX)
-- **Centre: YES (basin).** Around the lead, OUT grows with distance (OUT = 23.8 + 0.72 r over 47 flux vacua): the lead is the centre of a basin in (Vol, g_s).
+- **Centre: NO (corrected, referee round 4).** The lead ranks 8th of 48 vacua; OUT falls steadily toward larger Vol and smaller g_s (r = -0.57 with ln Vol, +0.62 with g_s); 19% of other vacua as 'centre' give as steep a radial slope. It is a slope, not a basin - and it points the same way as the convergence pull.
 - **Spiral in the landscape: not established.** Best log-spiral arm (k = 3) vs shuffled angles: p = 0.095 (LENS-NULL). With L1 (p 0.08) that is two weak hints; a third, pre-registered test on a larger vacuum set would settle it.
 - **Spiral in the scales: YES, exact, structural.** The volume ladder (P1) is a logarithmic spiral: every rung is the same ln sqrt(Vol) = 5.559 step out from the centre (M_p). In vortex terms: one centre (the volume), one pitch (1/2 power), everything else sits on the arm. That is the LVS power law itself - the spiral IS the derivation.
 - **Convergence pull (new):** three independent walls point the SAME way along the arm - small g_s / large volume: gauge couplings at dP3 need g_s ~0.004-0.035 (P14, agent NC); blow-up inflation is held only for xi_hat >~ 95 i.e. g_s <~ 0.015 (agent I); an E3 small cycle with A_s ~1 gives Vol ~1e12 (agent LV); hidden EFT wanted Vol ~1e10 (B8). Only fibre inflation pulls the other way (Vol ~700). Third lead lane: g_s ~0.01-0.03 on the whole board.
@@ -130,10 +130,15 @@ Next lockable tests: (a) twisted-sector charges vs the doubling cycle mod 9; (b)
 - **Centres (roots):** WP4 shape weights (7,2,12,6,3); flux N 100; the dP3 quiver; the partial dark copy; and H_inf. H_inf being a root IS the inflation wall: it is not fed by anything in the vacuum.
 - **Layers out:** 0 roots -> 1 g_s, W0, chi, Z12 point, small cycle, fibre, flat direction, h21 -> 2 Vol, gauge couplings, twisted moduli, junior cycles -> 3 M_s, m32, tadpole room -> 4 M1, m_Phi, m_soft, flavour r, H ceiling -> 5 most lights -> 6 baryogenesis (the outermost light, which is why it breaks whenever anything inside it moves).
 - **Rings around:** Z30 (shape), Z12 (corner point), Z10 (flat direction), U(1)^6 with the D6 hexagon (quiver), and U(1)_B-L, U(1)_5 = 3B, U(1)_Y, U(1)_U2, dark U(1).
-- **Hubs:** shape weights and flux feed 13 of 13 lights; g_s 12; W0, chi, small cycle and Vol 10; quiver 6. g_s is the most central derived number (it feeds both the arm via Vol and the quiver via the couplings 1/(6 g_s)).
+- **Hubs (corrected map, referee round 4: 4 wrong edges removed, put-in inputs added):** shape weights and flux feed 11 of 14 light groups (flavour, dark energy, dark pions are fed by fitted or steered inputs, not the shape); g_s 10; W0, chi, small cycle, Vol 9. g_s is the most central derived number (it feeds both the arm via Vol and the quiver via the couplings 1/(6 g_s)).
 - **No narrow throat:** the quiver and H_inf reach lights directly, so no small set of derived nodes carries everything; the true reduction is at the centre.
 - **Reduction target:** 5 centres -> 2 (shape + flux, and the quiver) if H_inf is derived from the shape (an inflaton that is a cycle of this geometry - P2 wall) and the dark copy is tied to the same geometry (P9, one dark scale). Everything else already spirals out of those two: rings decide what exists (P3/P18/P19), rungs decide the sizes (P1/P16).
 
 ## P21 naming layer (ANALOGY; Danny 13:46) - 1, 2, Trinity, 4 corners vs 5 senses, 7 chakras/virtues
 1 = the centre; 2 = the two sources after reduction (geometry, quiver), the coil's two wires, the two motions; 3 = the three roles of the Z12 corner (star, 6-loop, 3-6-9 axis); 4 = the {0,3,6,9} axis stations; 5 = the five centres before reduction; 7 = the seven cycles / O3 planes of the Z12 corner (and the step-7 star, the X^7 lift - not yet one fact).
 Inner numbers name the source structure, outer numbers what it opens into. Frame only; physical claims need locked tests. Also written into UFE_EQUATION_v6 section 7.
+
+## Round 5 corrections and results
+- P16 centre claim withdrawn (slope, not basin); P20 hubs corrected; GAUGEABS target fixed (D1, OUT unchanged).
+- TAUS (lock): the dP3 coefficient makes the small cycle an SU(3)-condensate cycle at tau_s ~5.5; the E3 Majorana on it is ~1 GeV -> leptogenesis needs a separate cycle with tau <= 1.86 (TUNED).
+- Z7 (agent): the 7 Z12 cycles do not set the board's rungs; one dP2, non-diagonal block; condensate N ~3 again (P13 confirmed twice).

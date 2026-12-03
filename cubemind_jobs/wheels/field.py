@@ -306,6 +306,7 @@ def strings(master, src, branch):
     if master.get('baryo_mech') == 'lepto' and d.get('T_rh') and d.get('m_inflaton'):   # C429 BARYO: the C3b leptogenesis route on the board
         import scales as SCB_
         _gsB = master.get('g_s') or _GS; _xiB = abs(src['chi_geom'])*1.2020569/(2*(2*math.pi)**3); _tsB = (_xiB/(2*_gsB**1.5))**(2/3)
+        _tsB = master['lepto_tau_M'] if master.get('lepto_tau_M') is not None else 3.0*_tsB   # C430 TAUS: dP3 lambda -> SU(3) condensate reading, tau_s x3; a separate Majorana cycle is a dial
         _M1 = SCB_.MS(Vol, _gsB)*math.exp(-2*math.pi*_tsB); _eps = 3*_M1*0.05e-9/(8*math.pi*174.0**2)   # C430 TIERFIX: SUSY DI bound (8 pi), consistent with g* MSSM
         _th = d['T_rh'] >= max(_M1, 1e9); _nt = d['m_inflaton'] > 2*_M1
         _eta = 1.0 if _th else (7.04*(8/23)*1.5*(d['T_rh']/d['m_inflaton'])*_eps if _nt else 0.0)   # thermal: eta_max reaches eta_obs (C3b thermal_ok); C430: MSSM sphaleron 8/23

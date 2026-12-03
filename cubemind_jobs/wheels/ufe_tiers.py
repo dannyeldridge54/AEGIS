@@ -5,7 +5,7 @@ LEAD = dict(W0=3.7894692544082362, g_s=0.10649071257958663, W0_from='flux')
 DARK = dict(vD_ratio=3000.0, xi_D=0.075, dark_mismatch=None)   # C430 REF2 R6: dark scale from running; the steered dD_p_set is TUNED
 RAILS = dict(baryo_mech='lepto', coupled_de=1.0, tauY_loop=1.0, loop_R=0.0127)   # C430 TIERFIX: literature-central loop ratio
 NATURAL = dict(thread_amp=0.01)
-TUNED = dict(infl_vol_coupling=1.0, sfermion_channel=1.0, p=0.57, loop_R=0.185, dd_beta=-0.2, dd_slope=1.5, lepto_phi0=0.014, beta_vol=(1/3)/67393.6**(2/3), dark_U1_massless=1.0, dark_qD_set=2.0, dD_p_set=3460.0)   # C430 TIERFIX: tuned, not natural
+TUNED = dict(infl_vol_coupling=1.0, sfermion_channel=1.0, p=0.57, loop_R=0.185, dd_beta=-0.2, dd_slope=1.5, lepto_phi0=0.014, beta_vol=(1/3)/67393.6**(2/3), dark_U1_massless=1.0, dark_qD_set=2.0, dD_p_set=3460.0, lepto_tau_M=1.847)   # C430 TIERFIX: tuned, not natural
 KNOBS = dict(knob_Li7=3.0, knob_S8=0.01, knob_mgD=0.01, knob_B=1e-15, fermion_model=8.0)
 TIERS = {'DERIVED': dict(LEAD, **DARK), 'RAILS': dict(LEAD, **DARK, **RAILS), 'NATURAL': dict(LEAD, **DARK, **RAILS, **NATURAL),
          'CONDITIONAL': {**LEAD, **DARK, **RAILS, **NATURAL, **TUNED, **KNOBS}}
