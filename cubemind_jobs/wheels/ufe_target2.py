@@ -18,7 +18,7 @@ def nums(extra):
             if isinstance(x, (int, float)) and not isinstance(x, bool) and x == x and not k.startswith('light_'): out[(uid, k)] = float(x)
     return Lx, out
 def main(outfn):
-    M = T1.master0(); L0, N0 = nums({}); T = T1.outs(L0); pr = lambda *a: print('[TARGET2]', *a, flush=True)
+    M = T1.master0(); _, N0 = nums({}); T = T1.outs(T1.spin({})); pr = lambda *a: print('[TARGET2]', *a, flush=True)   # D1a: lights from spin_field
     tunits = {k.split(':')[0] for k in T}
     moves = [m for m in [('RAIL', k, v) for k, o in T1.RAILS.items() for v in o if v != M.get(k)]]
     for k, opts in T1.DIALS.items():
@@ -29,14 +29,32 @@ def main(outfn):
         moves += [('DIAL', k, v) for v in grid if v != v0]
     pr(f'base {len(T)} OUT in units {sorted(tunits)}; {len(moves)} moves')
     touch = collections.defaultdict(list); single = {}
+    def touched(ctx, m, Nb):
+        try: _, Nn = nums(dict(ctx, **{m[1]: m[2]}))
+        except Exception: return set()
+        return {u for u in tunits if any(abs(Nn.get(key, 0) - x) > 0.01 * max(abs(x), 1e-12) for key, x in Nb.items() if key[0] == u)}
     for m in moves:
-        try: L, Nn = nums({m[1]: m[2]})
+        L = T1.spin({m[1]: m[2]})
+        if L is None: continue
+        single[m] = T1.outs(L)
+        for u in touched({}, m, N0): touch[u].append(m)
+    cond = []                                                                # D1b: conditional touches - dials that act only when a rail is on
+    for r in [m for m in moves if m[0] == 'RAIL']:
+        try: _, Nr = nums({r[1]: r[2]})
         except Exception: continue
-        o = T1.outs(L); single[m] = o
-        for u in tunits:
-            if any(abs(Nn.get(key, 0) - x) > 0.01 * max(abs(x), 1e-12) for key, x in N0.items() if key[0] == u): touch[u].append(m)
+        for m in moves:
+            if m[0] != 'DIAL': continue
+            us = touched({r[1]: r[2]}, m, Nr)
+            if us: cond.append((r, m, us))
+    pr(f'conditional touches (dial acts with a rail on): {len(cond)}')
+    tunits_l = tunits
     pr('moves touching each target unit:', {u: len({m[1] for m in ms}) for u, ms in touch.items()})
     pairs = {}
+    for r, m, us in cond:
+        L = T1.spin({r[1]: r[2], m[1]: m[2]})
+        if L is None: continue
+        o = T1.outs(L)
+        if o < T: pairs[(r, m)] = o
     for u, ms in touch.items():
         for a, b in itertools.combinations(ms, 2):
             if a[1] == b[1] or (a, b) in pairs: continue
