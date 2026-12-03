@@ -4,3 +4,6 @@ D1 (coding error, found after run 1): the lead master carries dark_mismatch = 1.
 Run 1 is void. Fix: each press spin also passes dark_mismatch = None and vD_ratio = None so the locked dD_e, dD_a, dD_p, dD_h are the ones the board reads.
 Control added before scoring: the dark lights must differ between r = 1e-3 and r = 1e3 for the mirror content (SU(3), n_f 6); if not, the run is void again.
 Nothing else in the lock changes.
+D2 (infrastructure, 3 Dec 16:45Z, before rerun 3; rerun 2 hung at 1500/1599 with no result printed): a fork worker deadlocked in the board-memory sqlite
+(wheel_memory._ensure_v6). Each worker now gets its own board-memory file (LB_TRACK per pid), spins are checkpointed to dgp_spins.jsonl, and a spin that
+hangs 300 s stops the pool (a rerun resumes). Scoring unchanged.

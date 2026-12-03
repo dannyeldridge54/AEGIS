@@ -42,6 +42,9 @@ def _init():
     import ufe_engine as UE
     os.chdir(UE.ROOT)
 
+def _winit():
+    os.environ['LB_TRACK'] = f'_dgp{os.getpid()}'                        # DGP D2: one board-memory file per worker (a forked sqlite handle deadlocked)
+
 def _spin(job):
     import ufe_engine as UE, field as FD
     key, r, xi, over = job
@@ -65,10 +68,21 @@ def d_DGP(ctx, procs=None):
     procs = procs or max(1, (os.cpu_count() or 2))
     res = []
     _init()
-    with mp.get_context('fork').Pool(procs) as pool:                      # fork: workers inherit the loaded board (spawn hung on re-import)
-        for i, x in enumerate(pool.imap_unordered(_spin, jobs, chunksize=4)):
-            res.append(x)
-            if i % 100 == 99: print(f'[DGP] {i + 1}/{len(jobs)} spins', flush=True)
+    ck = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])) if len(sys.argv) > 1 and __name__ != 'ufe_derive_dk' else WH, 'dgp_spins.jsonl')
+    done = {}
+    if os.path.exists(ck):
+        for l in open(ck):
+            k, r, xi, dk, err = json.loads(l); done[(tuple(k), r, xi)] = (tuple(k), r, xi, dk, err)
+    todo = [j for j in jobs if (j[0], j[1], j[2]) not in done]; res = list(done.values())
+    print(f'[DGP] {len(done)} spins from the checkpoint, {len(todo)} to run', flush=True)
+    with mp.get_context('fork').Pool(procs, initializer=_winit) as pool, open(ck, 'a') as fo:   # fork + per-worker board memory; checkpointed (DGP D2)
+        it = pool.imap_unordered(_spin, todo, chunksize=1)
+        for i in range(len(todo)):
+            try: x = it.next(timeout=300)
+            except mp.TimeoutError: print('[DGP] a spin hung for 300 s - stopping the pool; rerun resumes from the checkpoint', flush=True); pool.terminate(); break
+            res.append(x); fo.write(json.dumps(x) + '\n'); fo.flush()
+            if i % 100 == 99: print(f'[DGP] {i + 1}/{len(todo)} spins', flush=True)
+    if len(res) < len(jobs): return dict(status='OPEN', values=dict(spins=len(res), jobs=len(jobs)), note=f'DGP incomplete: {len(res)}/{len(jobs)} spins (rerun resumes)')
     rows = []
     for key, r, xi, dk, err in res:
         if dk is None: continue
