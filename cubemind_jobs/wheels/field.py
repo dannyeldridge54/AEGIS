@@ -294,6 +294,10 @@ def strings(master, src, branch):
         d['nu_m3_knob'] = (_y*174)**2*(d['m32']/math.sqrt(Vol))/master['knob_MN3']**2*1e9
     if master.get('knob_cpAD') is not None and d.get('AD_delta_needed') is not None:
         d['rotation_mechanism'] = 1.0 if d['AD_delta_needed'] <= master['knob_cpAD'] and master.get('nu1_cubic_Ms', 1.0) else 0.0
+    try:   # C430 REF3 N6b: the volume-modulus decay temperature, same inputs as U60
+        import moduli_dr as _MDT; _nHT, _csT = _MDT.chan(d['m32'], Vol, d['seq_power'], src.get('quiver_higgs', 0.0), master.get('nH_quiver') or 0.0, master.get('sfermion_channel') or 0.0)
+        d['T_d_moduli'] = _MDT.calc(d['m32'], Vol, d['T_rh'], z=master.get('knob_zGM') or 1.0, nH=_nHT, c_sf=_csT, nHD=0.0 if master.get('dark_copy') == 'partial' else None)['T_d'] if d.get('T_rh') else None
+    except Exception: d['T_d_moduli'] = None
     if master.get('baryo_mech') == 'lepto' and d.get('T_rh') and d.get('m_inflaton'):   # C429 BARYO: the C3b leptogenesis route on the board
         import scales as SCB_
         _gsB = master.get('g_s') or _GS; _xiB = abs(src['chi_geom'])*1.2020569/(2*(2*math.pi)**3); _tsB = (_xiB/(2*_gsB**1.5))**(2/3)

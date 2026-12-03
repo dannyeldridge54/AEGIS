@@ -149,19 +149,19 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 113,
-   "EDGE": 14,
+   "IN": 112,
+   "EDGE": 15,
    "OUT": 23
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "02080ae11535"
+  "hash": "6938ebabfc46"
  },
  "lead": {
   "lights": {
@@ -313,19 +313,19 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 114,
-   "EDGE": 13,
+   "IN": 113,
+   "EDGE": 14,
    "OUT": 23
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "c3ec15f2e9f0"
+  "hash": "7e3dc4482ac0"
  },
  "lead_dark": {
   "lights": {
@@ -477,19 +477,19 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 113,
-   "EDGE": 14,
+   "IN": 112,
+   "EDGE": 15,
    "OUT": 23
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "067f1b14287a"
+  "hash": "98d84683571d"
  },
  "derived_record": {
   "lights": {
@@ -641,19 +641,19 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "OUT",
    "U85:beta_CMB": "OUT",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 117,
-   "EDGE": 15,
+   "IN": 116,
+   "EDGE": 16,
    "OUT": 18
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "7e683fb5dcfb"
+  "hash": "295de386bcf2"
  },
  "cond": {
   "lights": {
@@ -805,19 +805,19 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "OUT",
    "U85:beta_CMB": "OUT",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 119,
-   "EDGE": 16,
+   "IN": 118,
+   "EDGE": 17,
    "OUT": 15
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "4f9c41462f0d"
+  "hash": "c2a296ff0b70"
  },
  "below_cliff": {
   "lights": {
@@ -969,12 +969,12 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 108,
-   "EDGE": 15,
+   "IN": 107,
+   "EDGE": 16,
    "OUT": 27
   },
   "guard": [
@@ -985,7 +985,7 @@
    "U4:pull_running_ACT=nan",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "6b33b2973bf8"
+  "hash": "0f0375f707dd"
  },
  "island": {
   "lights": {
@@ -1137,12 +1137,12 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 107,
-   "EDGE": 16,
+   "IN": 106,
+   "EDGE": 17,
    "OUT": 27
   },
   "guard": [
@@ -1153,7 +1153,7 @@
    "U4:pull_running_ACT=nan",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "c49253591a4e"
+  "hash": "f13396c2667b"
  },
  "n85": {
   "lights": {
@@ -1305,19 +1305,19 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 113,
-   "EDGE": 13,
+   "IN": 112,
+   "EDGE": 14,
    "OUT": 24
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "52f8071044e9"
+  "hash": "0a11ea382bca"
  },
  "n110": {
   "lights": {
@@ -1469,19 +1469,19 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 114,
-   "EDGE": 13,
+   "IN": 113,
+   "EDGE": 14,
    "OUT": 23
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "c3ec15f2e9f0"
+  "hash": "7e3dc4482ac0"
  },
  "dark_r_low": {
   "lights": {
@@ -1633,12 +1633,12 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 107,
-   "EDGE": 15,
+   "IN": 106,
+   "EDGE": 16,
    "OUT": 28
   },
   "guard": [
@@ -1646,7 +1646,7 @@
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "6e8077d21faf"
+  "hash": "34915edbf911"
  },
  "mirror": {
   "lights": {
@@ -1798,19 +1798,19 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 112,
-   "EDGE": 14,
+   "IN": 111,
+   "EDGE": 15,
    "OUT": 24
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "34647c449071"
+  "hash": "c06817d099da"
  },
  "tier_DERIVED": {
   "lights": {
@@ -1962,19 +1962,19 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 113,
-   "EDGE": 14,
+   "IN": 112,
+   "EDGE": 15,
    "OUT": 23
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "067f1b14287a"
+  "hash": "98d84683571d"
  },
  "tier_RAILS": {
   "lights": {
@@ -2126,19 +2126,19 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "EDGE",
    "U85:beta_CMB": "IN",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 115,
-   "EDGE": 16,
+   "IN": 114,
+   "EDGE": 17,
    "OUT": 19
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "0c17cfab7068"
+  "hash": "3d0ac86db070"
  },
  "tier_NATURAL": {
   "lights": {
@@ -2290,19 +2290,19 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "EDGE",
    "U85:beta_CMB": "IN",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 115,
-   "EDGE": 16,
+   "IN": 114,
+   "EDGE": 17,
    "OUT": 19
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "0c17cfab7068"
+  "hash": "3d0ac86db070"
  },
  "tier_CONDITIONAL": {
   "lights": {
@@ -2454,18 +2454,18 @@
    "U84:nu_osc_scale": "OUT",
    "U85:S8_coupled": "OUT",
    "U85:beta_CMB": "OUT",
-   "U86:proton": "IN",
+   "U86:proton": "EDGE",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 125,
-   "EDGE": 22,
+   "IN": 124,
+   "EDGE": 23,
    "OUT": 3
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "3614457d70fa"
+  "hash": "48b448d6ada9"
  }
 }

@@ -156,8 +156,10 @@ def aU1_threshold(M_s=1.5e15, m_soft=1e10, lifted=True, any_match=True):
         lo, hi = (lo, mid) if ok else (mid, hi)
     return hi
 
-def u86(M_s_in=1.5e15, m32=8.9e12, Vol=6.74e4, seq_power=0.75, gs_m=0.1065):
-    """C430 U86 (PREREG_C430_PROTON): proton stability of the dP3 SM quiver; m_soft = m32/Vol^p; M_s from scales.MS convention via the board M_s_in."""
-    r = proton(M_s=M_s_in, m_soft=m32*Vol**(-seq_power), g_s=gs_m)
-    w = proton(M_s=M_s_in, m_soft=m32*Vol**(-seq_power), g_s=gs_m, lifted=True, any_match=True)
-    return dict(tau_epi_yr=min(float(r['tau_epi_yr']), 1e300), tau_Knu_yr=min(float(r['tau_Knu_yr']), 1e300), tau_epi_worst_yr=min(float(w['tau_epi_yr']), 1e300), light_proton=float(r['light_proton']))
+def u86(M_s_in=1.5e15, m32=8.9e12, Vol=6.74e4, seq_power=0.75, gs_m=0.1065, alpha_G_inv=0.0):
+    """C430 U86 (PROTON, REF3 P1/P2): default node coupling = board alpha_G_inv; worst case (1/(6 g_s), lifted, any_match) in values; light EDGE if the worst case fails."""
+    ms = m32*Vol**(-seq_power); a = alpha_G_inv if alpha_G_inv and alpha_G_inv == alpha_G_inv else None
+    r = proton(M_s=M_s_in, m_soft=ms, g_s=gs_m, alpha_U1_inv=a)
+    w = proton(M_s=M_s_in, m_soft=ms, g_s=gs_m, lifted=True, any_match=True)
+    l = float(r['light_proton']); l = max(l, 1.0) if (l == 0.0 and float(w['light_proton']) >= 2.0) else l
+    return dict(tau_epi_yr=min(float(r['tau_epi_yr']), 1e300), tau_Knu_yr=min(float(r['tau_Knu_yr']), 1e300), tau_epi_worst_yr=min(float(w['tau_epi_yr']), 1e300), light_proton=l)

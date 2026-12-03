@@ -220,15 +220,16 @@ if __name__ == '__main__':
               % (Ms, ml, qs, c5, cf, o['tau_pi0D_s'], o['light_pi0_BBN'], o['Omega_pi_h2'], o['light_relic_pion'], o['light_charge_neutral'],
                  o['light_plasma'], o['light_cores'], ('%.2g' % o['rho_pi_over_rho_rad_at_decay']) if 'rho_pi_over_rho_rad_at_decay' in o else '-'))
 
-def u83r(dD_h=3000.0, dD_p=0.0, xi_D=0.075, M_s_in=1e16, dark_U1_massless=0.0, knob_etaD=0.0, dark_qD_set=0.0):
+def u83r(dD_h=3000.0, dD_p=0.0, xi_D=0.075, M_s_in=1e16, dark_U1_massless=0.0, knob_etaD=0.0, dark_qD_set=0.0, LamD_ratio=0.0):
     """C430 REFFIX U83: agent P patch; S8 light dropped (no dynamics, R5); dNeff OUT above 0.3."""
-    UNSOLVED[0] = False; o = u83p(dD_h, dD_p, xi_D, M_s_in, dark_U1_massless, knob_etaD, qD_set=dark_qD_set)
+    kap = LamD_ratio or dD_p   # C430 REF3 R6b: kappa = Lambda_D/Lambda_QCD
+    UNSOLVED[0] = False; o = u83p(dD_h, kap, xi_D, M_s_in, dark_U1_massless, knob_etaD, qD_set=dark_qD_set)
     if UNSOLVED[0]:   # C430 REF2 N4: an unsolved freeze-out never reads IN
         for k in ('light_relic_pion', 'light_pi0_BBN'): o[k] = max(o.get(k, 1.0), 1.0)
     o.pop('light_S8', None); o.pop('tau_channels', None)
     if o.get('dNeff_dark', 0.0) > 0.3: o['light_dNeff'] = 2.0
     import cores_c as _C   # C430 CORES: real sigma/m (natural scattering length), not the unitarity ceiling
-    c = _C.cores(kappa=dD_p or 11.0, r=dD_h or 3000.0)
+    c = _C.cores(kappa=kap or 11.0, r=dD_h or 3000.0)
     o['sidm_dwarf'] = float(c['sigma_m_dwarf']); o['sidm_cluster'] = float(c['sigma_m_cluster'])
     o['light_cores'] = 0.0 if 0.5 <= o['sidm_dwarf'] <= 10 else (1.0 if 0.2 <= o['sidm_dwarf'] <= 30 else 2.0)
     o['light_cluster'] = 0.0 if o['sidm_cluster'] < 0.13 else (1.0 if o['sidm_cluster'] < 1 else 2.0)
