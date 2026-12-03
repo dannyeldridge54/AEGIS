@@ -486,6 +486,22 @@ def d_A5b(ctx):
                 note=f'fixed points of y3 -> -y3 off the O7: {len(iso)} isolated candidate(s) ' + ', '.join(str(c['nonzero']) + ' at a ' + c['isotropy'] for c in iso)
                      + '; whether it is an O3 plane after the resolution (h11 large) decides the D3-probe K-theory test - EDGE until resolved')
 
+# ---------------------------------------------------------------- H1: pulls and chi^2 of the Gaussian lights (PREREG_C427_H1)
+def d_H1(ctx):
+    import subprocess
+    v = _vac(ctx)
+    p_ = subprocess.run([sys.executable, os.path.join(WH, 'h1_pulls.py'), repr(v['W0']), repr(v['gs'])], capture_output=True, text=True, timeout=3000)
+    line = [l for l in p_.stdout.splitlines() if l.startswith('H1JSON')]
+    if not line: return dict(status='FAIL', values=dict(stderr=p_.stderr[-600:]), note='H1 helper failed')
+    J = json.loads(line[-1][6:]); rec = [tuple(x) for x in J['pulls']]; r = dict(L=range(J['n_lights']))
+    from scipy.stats import chi2 as X2
+    zs = [z for _, z in rec if z == z]; c2 = float(sum(z * z for z in zs)); dof = len(zs); p = float(X2.sf(c2, dof)) if dof else None
+    top = sorted(rec, key=lambda x: -abs(x[1]))[:3]
+    st = 'OPEN' if not dof else ('PASS' if p > 0.05 else ('EDGE' if p > 0.003 else 'FAIL'))
+    return dict(status=st, values=dict(pulls=rec, chi2=c2, dof=dof, p=p, n_lights=len(r['L']), threshold_lights=len(r['L']) - dof),
+                note=f'{dof} Gaussian-pull lights at the solved vacuum: chi^2 = {c2:.1f} for {dof} dof (p = {p:.2g}); largest |z|: ' + ', '.join(f'{f} {z:+.1f}' for f, z in top)
+                     + f'; without the largest: chi^2 = {c2 - top[0][1] ** 2:.1f} for {dof - 1} dof (p = {X2.sf(c2 - top[0][1] ** 2, dof - 1):.2g}); the other {len(r["L"]) - dof} lights are threshold tests, not pulls' if dof else 'no pull lights recorded')
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('E1', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -499,4 +515,5 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('E2', 'lithium-7', d_E2), ('B4', 'neutrino masses (E3 seesaw)', d_B4), ('C3', 'matter asymmetry (Affleck-Dine)', d_C3),
           ('B8', 'hidden-sector EFT validity', d_B8), ('B5', 'strong CP (QCD axion)', d_B5),
           ('D1', 'dark wall r = v_D/v', d_D1), ('D2', 'S8 (lensing)', d_D2), ('D3', 'small scales (dark atoms)', d_D3), ('D4', 'hidden condensate scale', d_D4), ('D5', 'rolling-field lights vs w = -1', d_D5),
-          ('A4', 'Lambda (vacuum count)', d_A4), ('A5b', 'O3-plane candidates', d_A5b)]
+          ('A4', 'Lambda (vacuum count)', d_A4), ('A5b', 'O3-plane candidates', d_A5b),
+          ('H1', 'pulls and chi^2 of the Gaussian lights', d_H1)]
