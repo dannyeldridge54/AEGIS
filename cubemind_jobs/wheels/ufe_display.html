@@ -130,9 +130,10 @@ function render(d) {
   $('lights').innerHTML = lt ? (() => { const tot = (lt.IN || 0) + (lt.EDGE || 0) + (lt.OUT || 0) || 1;
     return `<div class="lights"><i style="width:${100 * lt.IN / tot}%"></i><i style="width:${100 * lt.EDGE / tot}%"></i><i style="width:${100 * lt.OUT / tot}%"></i></div>
       <div class="mono note">IN ${lt.IN} · EDGE ${lt.EDGE} · OUT ${lt.OUT} · master ${esc(JSON.stringify(((items.E3 || {}).values || {}).over || {}))}</div>` })() : '<div class="empty">board not spun yet</div>';
-  const T = (d.teeth || {}).teeth || {};
-  $('teeth').innerHTML = Object.keys(T).length ? Object.entries(T).map(([k, x]) => `<div><span class="mono">${esc(k.replace(/_/g, ' '))}</span><span class="pill ${x === true ? 's-PASS' : 's-FAIL'}">${x === true ? 'PASS' : esc(String(x)).slice(0, 18)}</span></div>`).join('')
+  const T = (d.teeth || {}).teeth || {}; const HW = T.fleet_hardware;
+  $('teeth').innerHTML = Object.keys(T).length ? Object.entries(T).filter(([k]) => k.startsWith('T') || k === 'ALL_PASS').map(([k, x]) => `<div><span class="mono">${esc(k.replace(/_/g, ' '))}</span><span class="pill ${x === true ? 's-PASS' : 's-FAIL'}">${x === true ? 'PASS' : esc(String(x)).slice(0, 18)}</span></div>`).join('')
     : '<div class="empty">teeth not run yet</div>';
+  if (HW) $('teeth').insertAdjacentHTML('beforebegin', '') , ($('teeth').previousElementSibling.textContent = 'Engine teeth · ' + (HW.gpu ? 'card: ' + HW.gpu + ' (' + HW.vram_gb + ' GB)' : 'no card (' + (HW.gpu_why || '') + ')') + ' · ' + HW.cores + ' cores · ' + HW.ram_gb + ' GB RAM');
   $('hist').innerHTML = (d.history || []).slice().reverse().map(h => `<tr><td class="mono">${esc(h.t)}</td><td class="note">${esc(Object.entries(h.counts || {}).map(([k, c]) => k + ' ' + c).join(' · '))}</td><td class="note">${Object.keys(h.flips || {}).length} flips</td></tr>`).join('') || '<tr><td class="empty">no passes yet</td></tr>';
   const P = d.plan || {};
   const hist = P.history || [];

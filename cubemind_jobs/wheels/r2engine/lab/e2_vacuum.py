@@ -432,11 +432,31 @@ def batch_pipeline(chunk):
         Xs[bad[okb]] = Xb[okb]; ok[bad[okb]] = True
     idx2 = idx[ok]; out['hits'] = len(idx2)
     if not len(idx2): return dict(out, sols=[])
+    return _window_press(S, FH, idx2, Xs[ok], out)
+
+def _window_press(S, FH, idx2, Xs_sel, out):
+    """C420: shared second half (window filter -> FP64 press at order 24, escalation to 36 -> describe); used by the CPU pipeline and the fleet"""
+    m = S.m
+    if not len(idx2): return dict(out, sols=[])
+    # C419 speed: only vacua that can pass the window are pressed (g_s 0.10-0.15 after the screen, N <= 128 from the fluxes)
+    Nf = np.einsum('bi,ij,bj->b', FH[idx2, :10], S.Q, FH[idx2, 10:])
+    gsx = 1 / np.maximum(Xs_sel[:, -1], 1e-9)
+    keepw = (gsx >= 0.098) & (gsx <= 0.152) & (Nf > 0) & (Nf <= 128.5)
+    Xs_ok = Xs_sel[keepw]; idx2 = idx2[keepw]; out['pressed'] = len(idx2)
+    if not len(idx2): return dict(out, sols=[])
+    # press at order 24 (truncation 24 vs 18); escalate to 36 (vs 30) only rows not converged at 24
     Xq, rq, trunc = [], [], []
-    for a in range(0, len(idx2), 20):                                                 # order-36 rows are heavy: sub-batches of 20
-        xq, r_ = S.newton(Xs[ok][a:a + 20], FH[idx2[a:a + 20]], 36, iters=15, tol=1e-14)
-        Tq = xq[:, :m] + 1j * xq[:, m:2 * m]; z36, _ = S.zb(Tq, 36, d=False); z30, _ = S.zb(Tq, 30, d=False)
-        Xq.append(xq); rq.append(r_); trunc.append(np.linalg.norm(z36 - z30, axis=1) / np.linalg.norm(z36, axis=1))
+    for a in range(0, len(idx2), 40):
+        xq, r_ = S.newton(Xs_ok[a:a + 40], FH[idx2[a:a + 40]], 24, iters=15, tol=1e-14)
+        Tq = xq[:, :m] + 1j * xq[:, m:2 * m]; z24, _ = S.zb(Tq, 24, d=False); z18, _ = S.zb(Tq, 18, d=False)
+        tr = np.linalg.norm(z24 - z18, axis=1) / np.linalg.norm(z24, axis=1)
+        hard = np.nonzero(tr > 1e-9)[0]
+        for b in range(0, len(hard), 20):
+            hb = hard[b:b + 20]
+            x36, r36 = S.newton(xq[hb], FH[idx2[a:a + 40]][hb], 36, iters=15, tol=1e-14)
+            T36 = x36[:, :m] + 1j * x36[:, m:2 * m]; z36, _ = S.zb(T36, 36, d=False); z30, _ = S.zb(T36, 30, d=False)
+            xq[hb], r_[hb], tr[hb] = x36, r36, np.linalg.norm(z36 - z30, axis=1) / np.linalg.norm(z36, axis=1)
+        Xq.append(xq); rq.append(r_); trunc.append(tr)
     Xq, rq, trunc = np.vstack(Xq), np.concatenate(rq), np.concatenate(trunc)
     T = Xq[:, :m] + 1j * Xq[:, m:2 * m]
     V = Vacuum(S.P); sols = []
@@ -445,6 +465,17 @@ def batch_pipeline(chunk):
         d = V.describe(F, H, dict(t=T[j], tau=complex(Xq[j, -2], Xq[j, -1]), resid=float(rq[j]))); d['trunc'] = float(trunc[j])
         d.update(F=[int(x) for x in F], H=[int(x) for x in H]); sols.append(d)
     return dict(out, sols=sols)
+
+
+def press_seeds(chunk):
+    """C420 press worker (CPU, FP64): seeds from the reach (card or CPU) -> polish at order 12 -> window -> press. chunk = (keys, Xseed)"""
+    keys, Xs0 = chunk; S = series(); m = S.m
+    FH = np.array(keys, float)
+    Xs, rs = S.newton(np.asarray(Xs0, float), FH, 12, iters=25)
+    T = Xs[:, :m] + 1j * Xs[:, m:2 * m]; gs = np.where(Xs[:, -1] > 0, 1 / np.maximum(Xs[:, -1], 1e-9), -1)
+    ok = (rs < 1e-12) & (gs >= 0.08) & (gs <= 0.2) & (np.abs(T).max(1) < 0.95)
+    out = dict(n=len(keys), pre=len(keys), hits=int(ok.sum()))
+    return _window_press(S, FH, np.nonzero(ok)[0], Xs[ok], out)
 
 def run_batched(C, chunk=150, procs=None):
     """C: {key: (t0, tau0, miss)} -> merged pipeline result; chunks split over the cores"""
@@ -462,3 +493,30 @@ def targets_band(seed, gs_lo, gs_hi, n=40, rad_max=0.9):
         rad = rng.uniform(0, rad_max); t0 = rng.normal(size=4) + 1j * rng.normal(size=4); t0 = t0 / np.abs(t0).max() * rad
         out.append((t0, (rng.uniform(0, 1), 1 / rng.uniform(gs_lo, gs_hi))))
     return out
+
+# ---------------- C419 speed: parallel gather (targets split over the cores, merged by smallest rounding miss) ----------------
+def _gather_one(args):
+    t0, tau0, Nmax, order = args
+    return gather([(t0, tau0)], Nmax=Nmax, order=order)
+
+def gather_parallel(targets, Nmax=128, order=24, procs=None):
+    from multiprocessing import Pool
+    with Pool(procs or os.cpu_count()) as pool: parts = pool.map(_gather_one, [(t, tau, Nmax, order) for t, tau in targets], chunksize=1)
+    out = {}
+    for P in parts:
+        for k, v in P.items():
+            km = tuple(-x for x in k); kk = km if km in out else k
+            if kk not in out or v[2] < out[kk][2]: out[kk] = v
+    return out
+
+def _mass_one(args):
+    c, order = args
+    return offsector_mass(c, order=order)
+
+def run_search(C):
+    """C420: the engine's search entry - the fleet (card reach + CPU press) when a card is usable, else the CPU pipeline"""
+    try:
+        import fleet
+        return fleet.run_fleet(C)
+    except Exception as ex:
+        R = run_batched(C); R['fleet'] = dict(mode=f'cpu (fleet unavailable: {type(ex).__name__})'); return R

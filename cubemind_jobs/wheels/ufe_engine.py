@@ -106,7 +106,7 @@ def _vacuum_search():
             if c not in can or v[2] < can[c][2]: can[c] = v
         seen |= set(can)
         live(vacuum=dict(round=rnd, phase=f'solving {len(can)} candidates', rounds=rounds))
-        def work(): return EV.run_batched(can)                                   # C412 tandem: batched prefilter/screen/press over chunks on all cores
+        def work(): return EV.run_search(can)                                   # C412 tandem: batched prefilter/screen/press over chunks on all cores
         R = stage('C412_round', dict(round=rnd, n=len(can)), work); R['sols'] = R['sols']
         before = {vkey(s) for s in sols if s['trunc'] is not None and s['trunc'] < WINDOW['trunc_max']}
         sols += R['sols']
@@ -124,6 +124,14 @@ def board_score(W0, gs):
     finally: os.chdir(cwd)
     c = Counter(L.values()); return dict(IN=c['IN'], EDGE=c['EDGE'], OUT=c['OUT'], out=sorted(k for k, v in L.items() if v == 'OUT'))
 
+def _board_worker_init():
+    os.environ['LB_TRACK'] = f'_w{os.getpid()}'                           # own board cache per worker: no sqlite lock fights
+
+def _board_worker(k):
+    W0, gs = map(float, k.split('|'))
+    try: return k, board_score(W0, gs)
+    except Exception as ex: return k, dict(IN=-1, EDGE=0, OUT=999, out=[repr(ex)[:80]])
+
 def walk_candidates(cands, log=print):
     """C416 candidate walker: every distinct window vacuum is spun on the board; rank = most IN, then fewest OUT, then smallest N.
     Board scores are cached per (W0, g_s) rounded and per board fingerprint, so reruns and new search rounds only walk what is new."""
@@ -139,11 +147,16 @@ def walk_candidates(cands, log=print):
     keys = {}
     for c in cands: keys.setdefault(f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}", c)
     todo = [k for k in keys if k not in cache]
-    for i, k in enumerate(todo):
-        W0, gs = map(float, k.split('|')); live(vacuum=dict(phase=f'board walk {i + 1}/{len(todo)} (W0 {W0}, g_s {gs})'))
-        try: cache[k] = board_score(W0, gs)
-        except Exception as ex: cache[k] = dict(IN=-1, EDGE=0, OUT=999, out=[repr(ex)[:80]])
-        if i % 5 == 4 or i == len(todo) - 1: json.dump(cache, open(cache_fn, 'w'))
+    if todo:                                                               # C420: board spins in parallel workers, each with its own board cache
+        from multiprocessing import Pool
+        procs = max(1, min(len(todo), (os.cpu_count() or 2) - 1))
+        live(vacuum=dict(phase=f'board walk: {len(todo)} new points on {procs} workers'))
+        import multiprocessing as _mpc
+        with _mpc.get_context('spawn').Pool(procs, initializer=_board_worker_init) as pool:
+            for i, (k, r) in enumerate(pool.imap_unordered(_board_worker, todo, chunksize=1)):
+                cache[k] = r
+                if i % 10 == 9 or i == len(todo) - 1:
+                    json.dump(cache, open(cache_fn, 'w')); live(vacuum=dict(phase=f'board walk {i + 1}/{len(todo)} on {procs} workers'))
     ranked = sorted(cands, key=lambda c: (-cache[f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}"]['IN'], cache[f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}"]['OUT'], c['N']))
     for c in ranked: c['board'] = {x: cache[f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}"][x] for x in ('IN', 'EDGE', 'OUT')}
     log(f'[walker] {len(keys)} distinct (W0, g_s) points, {len(todo)} new board spins; best IN {ranked[0]["board"]["IN"]} OUT {ranked[0]["board"]["OUT"]}' if ranked else '[walker] no candidates')
@@ -173,7 +186,7 @@ def st_02(ctx):
         for kk, vv in C.items():
             c = EV.canon_sl2z(kk[:10], kk[10:])
             if c not in seen and (c not in can or vv[2] < can[c][2]): can[c] = vv
-        R = stage('C417_exhaust_round', dict(round=k, n=len(can)), lambda: EV.run_batched(can))
+        R = stage('C417_exhaust_round', dict(round=k, n=len(can)), lambda: EV.run_search(can))
         new = [s for s in R['sols'] if good(s) and WINDOW['gs'][0] <= s['g_s'] <= WINDOW['gs'][1] and 0 < s['N'] <= WINDOW['N_max']]
         exhaust.append(dict(round=k, candidates=R['n'], screened=R['hits'], new_in_window=len(new))); sols += R['sols']; inwin += new
     if exhaust: walk = walk_candidates([dict(s) for s in {(round(s['N']), round(s['g_s'], 6), round(s['W0'], 6)): s for s in inwin}.values()])
@@ -188,7 +201,7 @@ def st_02(ctx):
         for kk, vv in C.items():
             c = EV.canon_sl2z(kk[:10], kk[10:])
             if c not in seen and (c not in can or vv[2] < can[c][2]): can[c] = vv
-        R = stage('C416_focus_round', dict(round=k, n=len(can), band=band, seed=A['focus_seed']), lambda: EV.run_batched(can))
+        R = stage('C416_focus_round', dict(round=k, n=len(can), band=band, seed=A['focus_seed']), lambda: EV.run_search(can))
         new = [s for s in R['sols'] if good(s) and WINDOW['gs'][0] <= s['g_s'] <= WINDOW['gs'][1] and 0 < s['N'] <= WINDOW['N_max']]
         extra.append(dict(round=k, candidates=R['n'], screened=R['hits'], new_in_window=len(new)))
         if not new: break
@@ -200,9 +213,12 @@ def st_02(ctx):
     mass_scan = []
     if walk and A['mass_top']:
         top_in = walk[0]['board']['IN']
-        for i, c in enumerate([c for c in walk if c['board']['IN'] >= top_in][:A['mass_top']]):
-            live(vacuum=dict(phase=f'mass check {i + 1}/{A["mass_top"]} (N {c["N"]}, g_s {round(c["g_s"], 4)})'))
-            r = stage('C410_offsector', dict(F=c['F'], H=c['H'], order=14), lambda: EV.offsector_mass(c, order=14))
+        cands_m = [c for c in walk if c['board']['IN'] >= top_in][:A['mass_top']]
+        live(vacuum=dict(phase=f'mass checks: {len(cands_m)} vacua in parallel'))
+        from multiprocessing import Pool                                     # C420: the mass checks run on all cores at once
+        with Pool(max(1, min(len(cands_m), (os.cpu_count() or 2) - 1))) as pool: pre = pool.map(EV._mass_one, [(c, 14) for c in cands_m])
+        for i, (c, rr) in enumerate(zip(cands_m, pre)):
+            r = stage('C410_offsector', dict(F=c['F'], H=c['H'], order=14), lambda: rr)
             tk = np.array(r['takagi']) if r['takagi'] else np.array([0.0]); nfl = int((tk < 1e-6 * tk.max()).sum())
             mass_scan.append(dict(N=c['N'], g_s=c['g_s'], W0=c['W0'], n_flat=nfl, all_massive=r['all_massive']))
             if r['all_massive']: best = c; break
@@ -385,6 +401,24 @@ def counts(out):
     return dict(Counter(v['status'] for v in out.values()))
 
 # ---------------------------------------------------------------- teeth
+def code_fingerprint():
+    import hashlib, glob as _g
+    h = hashlib.sha1()
+    for f in sorted(_g.glob(os.path.join(WH, '*.py')) + _g.glob(os.path.join(LAB, '*.py')) + _g.glob(os.path.join(R2, 'r2sys', '*.py')) + [os.path.join(WH, 'data_registry.json'), os.path.join(WH, 'wheel_config.json')]):
+        try: h.update(open(f, 'rb').read())
+        except Exception: pass
+    return h.hexdigest()[:16]
+
+def teeth_cached():
+    """C420: the full self-test reruns only when the code or data changed; otherwise the stored all-PASS result for this exact code is reused"""
+    fp = code_fingerprint(); old = _load_json(TEETH_FN, {})
+    if old.get('fingerprint') == fp and (old.get('teeth') or {}).get('ALL_PASS'):
+        live(state='teeth reused (code unchanged)'); return dict(old['teeth'], reused=True)
+    T = teeth()
+    try: json.dump(dict(t=time.strftime('%Y-%m-%d %H:%M:%S'), fingerprint=fp, teeth=T), open(TEETH_FN, 'w'), default=str, indent=1)
+    except Exception: pass
+    return T
+
 def teeth():
     res = {}
     # T1 checkpoint layer: a corrupted stored result must be caught by its probe and recomputed
@@ -436,11 +470,14 @@ def teeth():
         c = EV.canon_sl2z(F, H); okc &= all(EV.canon_sl2z(F + n * H, H) == c and EV.canon_sl2z(-(F + n * H), -H) == c for n in (-3, -1, 2, 5))
     res['T9_sl2z_canonical'] = bool(okc)
     # T10 the linear prefilter never drops a pair the full screen accepts (sample of 60 stored candidates)
-    C = pickle.load(open(os.path.join(R2, 'checkpoints', 'C407_candidates.pkl'), 'rb'))['C']; ks = list(C)[::max(1, len(C) // 60)][:60]
+    C = pickle.load(open(os.path.join(R2, 'checkpoints', 'C407_candidates.pkl'), 'rb'))['C']; ks = list(C)[::30][:400]   # C420: 400 so the window holds real vacua
     X0 = np.array([np.concatenate([np.real(C[k][0]), np.imag(C[k][0]), [complex(C[k][1]).real, complex(C[k][1]).imag]]) for k in ks])
     Bt = EV.batch_pipeline((ks, X0)); bk = {tuple(x['F'] + x['H']) for x in Bt['sols']}
-    sc = {h[0] for h in (EV.screen_pair((k, C[k][0], C[k][1])) for k in ks) if h}
-    res['T10_batched_matches_scalar'] = len(sc - bk) <= max(1, len(sc) // 10) and not (bk - sc)      # same vacua (multi-root fluxes may pick another branch: <= 10%)
+    S10 = EV.series()
+    def in_press_window(h): F_, H_ = np.array(h[0][:10], float), np.array(h[0][10:], float); n_ = F_ @ S10.Q @ H_; return 0.098 <= 1 / h[2].imag <= 0.152 and 0 < n_ <= 128.5
+    sc = {h[0] for h in (EV.screen_pair((k, C[k][0], C[k][1])) for k in ks) if h and in_press_window(h)}
+    # C420 deviation (logged): since C419 the batched pipeline presses only vacua that can pass the window, so T10 compares inside the window
+    res['T10_batched_matches_scalar'] = len(sc) >= 3 and len(sc - bk) <= max(1, len(sc) // 10) and not (bk - sc)   # >= 3: never passes empty      # same vacua (multi-root fluxes may pick another branch: <= 10%)
     S_ = EV.series(); P_ = S_.P; tt = np.array([[0.1 + 0.05j, -0.08j, 0.12, 0.03 - 0.1j]]); zb, dzb = S_.zb(tt, 36); z1, d1 = P_.z(tt[0], d=True)
     res['T11_series_slices_exact'] = bool(np.abs(zb[0] - z1).max() < 1e-12 and np.abs(dzb[0] - d1).max() < 1e-12)
     # T12 (C415) the period engine is immune to other modules lowering mpmath's global precision (the live board sets mp.dps = 25)
@@ -454,7 +491,16 @@ def teeth():
     it = {'0.2': dict(status='PASS', values=dict(best=dict(board=dict(IN=90)), board_reference=dict(IN=105), focused_rounds=[dict(new_in_window=0)], rounds=[dict(new_controlled=0)]))}
     a3 = plan_next(it, A0, [])[0]; t3 = bool(a3) and a3[0]['id'] == 'band' and a3[0]['set']['band'] != A0['band']
     res['T13_planner_rules'] = t1 and t2 and t3
-    res['ALL_PASS'] = all(v is True for v in res.values())
+    # T14 (C420) the fleet: its FP32 reach (card, or numpy when there is no card) + FP64 press finds the same window vacua as the CPU pipeline
+    import fleet as FL
+    sub = {k: C[k] for k in list(C)[::max(1, len(C) // 150)][:150]}
+    try: xp_ = __import__('cupy') if FL.detect().get('gpu') else np
+    except Exception: xp_ = np
+    wf = lambda sols: {tuple(x['F'] + x['H']) for x in sols if x['trunc'] < 1e-8 and 0.10 <= x['g_s'] <= 0.15 and 0 < x['N'] <= 128}
+    A_ = FL.run_fleet(sub, force_xp=xp_, gpu_chunk=150); B_ = EV.run_batched(sub)
+    res['T14_fleet_matches_cpu'] = wf(A_['sols']) == wf(B_['sols'])
+    res['fleet_hardware'] = {k: v for k, v in A_.get('fleet', {}).items() if k in ('cores', 'ram_gb', 'gpu', 'vram_gb', 'gpu_why', 'mode')}
+    res['ALL_PASS'] = all(v is True for k, v in res.items() if k != 'fleet_hardware')
     try: json.dump(dict(t=time.strftime('%Y-%m-%d %H:%M:%S'), teeth=res), open(TEETH_FN, 'w'), default=str, indent=1)
     except Exception: pass
     return res
@@ -525,7 +571,7 @@ def plan_next(items, A, hist):
 def auto(max_iter=25):
     """run -> plan -> act until no automatic action is left (finalized)"""
     global CURRENT_OVER
-    T = teeth()
+    T = teeth_cached()
     if not T.get('ALL_PASS'):
         json.dump(dict(state='halted', why='teeth failed', teeth=T), open(PLAN_FN, 'w'), indent=1, default=str); live(state='halted: teeth failed'); return
     hist = []
