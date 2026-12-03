@@ -192,3 +192,5 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   O(1) factors ~1/3, ~2.5; with Vol^-1 it is 250x too small. Heavy hierarchy (m_c/m_t, m_s/m_b) blocked (needs the Kahler blow-up split, r ~ 0.004-0.02;
   1/sqrt(Vol) = 0.0039 sits at its edge - hypothesis). The 6 flavour lights stay OUT.
 - Engine speed (plan S2): in-process vocabulary and equation-token caches in wheel_memory: recorded spins 0.236 -> 0.115 s (2x); lights unchanged (golden PASS).
+- **Fibration check (LOOPTAU's open point, done):** divisor (4,-1) of a723:x2 has c2.D = 24, D^3 = 0, D^2.D_j = 0 for every toric divisor, and D.C >= 0 on all 60
+  Mori rows (nef): it is a **K3 fibre** - the host is K3-fibred, so the fibre-modulus loop stabilisation of 0805.1029 genuinely applies. LOOPTAU's only open input is R.
