@@ -11,7 +11,7 @@ POINTS = {'master': {}, 'lead': LEAD, 'lead_dark': dict(LEAD, **DARK), 'derived_
           'cond': dict(LEAD, **DARK, **STEER, knob_tauY=85.0, knob_Li7=3.0, knob_S8=0.01, knob_hid=0.01, knob_mgD=0.01, knob_B=1e-15),
           'below_cliff': dict(W0=3.668, g_s=0.1241, W0_from='flux'), 'island': dict(W0=0.616, g_s=0.1465, W0_from='flux'),
           'n85': dict(W0=2.107, g_s=0.1126, W0_from='flux'), 'n110': dict(W0=3.98, g_s=0.1095, W0_from='flux'),
-          'dark_r_low': dict(LEAD, vD_ratio=1e-3, dD_p_set=0.34, xi_D=0.1, dark_mismatch=None), 'mirror': dict(LEAD, dark_copy=None)}
+          'dark_r_low': dict(LEAD, vD_ratio=1e-3, dD_p_set=0.34, xi_D=0.1, dark_mismatch=None), 'mirror': dict(LEAD, dark_copy=None), **{f'tier_{k}': v for k, v in __import__('ufe_tiers').TIERS.items()}}
 def guard(o):
     bad = []
     for u, v in o.items():

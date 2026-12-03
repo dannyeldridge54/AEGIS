@@ -33,7 +33,23 @@ def d_TIERS(ctx, press=True):
             out[name]['press'] = r
     note = '; '.join(f"{k} {len(v['OUT'])} OUT" + (f" (chi2 {v['press'].get('chi2')}/{v['press'].get('dof')})" if v.get('press') else '') for k, v in out.items())
     return dict(status='EDGE' if out['DERIVED']['OUT'] else 'PASS', values=out, note=note)
-STAGES = [('TIERS', 'the four tiers: derived / rails / natural / conditional', d_TIERS)]
+def d_RADMASS(ctx, a=1.0, r=1.0, eps_pow=0.5, tanb=1.3, p=0.57):
+    """C429 radiative light family (agent, hep-ph/9902443 eq 3 / 1002.0227 eq 13; ESTIMATE, report only): gluino/bino loops with a first-family A-term
+    A_11/m0 = Vol^-eps_pow. m_q = (2 alpha_s/3 pi) r f(r^2) a eps v_q eta_q, m_e = (alpha_Y/4 pi) r f(r^2) a eps v_d; f(1) = 1/2."""
+    import math, ufe_derive as UD
+    v = UD._vac(ctx); Vol = v['Vol']; m0 = v['m32'] * Vol ** (-p); eps = Vol ** (-eps_pow)
+    b0 = 7.0; aMZ = 0.118; aS = 1 / (1 / aMZ + b0 / (2 * math.pi) * math.log(m0 / 91.19))      # one-loop alpha_s up to m0
+    aY = 1 / (98.4 - 41 / 6 / (2 * math.pi) * math.log(m0 / 91.19))                          # hypercharge (alpha_Y^-1(MZ) ~ 98.4, b = 41/6)
+    f = 0.5 if abs(r - 1) < 1e-9 else (1 - r * r + r * r * math.log(r * r)) / (r * r - 1) ** 2
+    cb = 1 / math.sqrt(1 + tanb ** 2); sb = tanb * cb; eta = (aMZ / aS) ** (4 / 7)
+    mu = 2 * aS / (3 * math.pi) * r * f * a * eps * 174 * sb * eta; md = 2 * aS / (3 * math.pi) * r * f * a * eps * 174 * cb * eta; me = aY / (4 * math.pi) * r * f * a * eps * 174 * cb
+    data = dict(m_u=1.27e-3, m_d=2.90e-3, m_e=0.487e-3); pred = dict(m_u=mu, m_d=md, m_e=me)
+    within = {k: 0.5 <= pred[k] / data[k] <= 2 for k in data}
+    return dict(status='ESTIMATE', values=dict(pred_MeV={k: round(x * 1e3, 3) for k, x in pred.items()}, data_MeV={k: x * 1e3 for k, x in data.items()}, within_x2=within, alpha_s_m0=aS, eps=eps),
+                note=f"radiative light family (A_11/m0 = Vol^-{eps_pow}, O(1) factors 1): m_u {mu*1e3:.2f}, m_d {md*1e3:.2f}, m_e {me*1e3:.2f} MeV vs 1.27, 2.90, 0.487; within x2: "
+                     + ', '.join(k for k, w in within.items() if w))
+
+STAGES = [('RADMASS', 'radiative light-family masses (estimate)', d_RADMASS), ('TIERS', 'the four tiers: derived / rails / natural / conditional', d_TIERS)]
 if __name__ == '__main__':
     r = d_TIERS({}, press=('--press' in sys.argv)); print('TIERS', r['note'])
     for k, v in r['values'].items(): print(f"  {k:12s} {len(v['OUT']):2d} OUT  {v['OUT']}")

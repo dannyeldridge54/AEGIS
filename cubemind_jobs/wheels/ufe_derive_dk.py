@@ -465,7 +465,8 @@ def d_CURVE(ctx, rounds=6, band=(0.100, 0.150), procs=None, K=8):   # CURVE D1: 
 def _curve_worker(job): return _CURVE_SP(job)
 _CURVE_SP = None
 
-STAGES = [('DGP', 'reach, grab and press on the dark side (+ inverse hypothesis)', d_DGP), ('DGP2', 'the two lights no dark copy fixes', d_DGP2), ('JGP', 'both sides at once: scalar field x dark field', d_JGP), ('JGP2', 'both sides wired through the bulk and the flux', d_JGP2), ('CURVE', 'follow the g_s x dark-proton curve', d_CURVE)]
+_HEAVY = [('DGP', 'reach, grab and press on the dark side (+ inverse hypothesis)', d_DGP), ('DGP2', 'the two lights no dark copy fixes', d_DGP2), ('JGP', 'both sides at once: scalar field x dark field', d_JGP), ('JGP2', 'both sides wired through the bulk and the flux', d_JGP2), ('CURVE', 'follow the g_s x dark-proton curve', d_CURVE)]
+STAGES = _HEAVY if os.environ.get('UFE_HEAVY') else []   # C429: the dark/joint/curve searches take minutes-hours; run on demand (UFE_HEAVY=1), TIERS runs every pass
 
 if __name__ == '__main__':
     if len(sys.argv) > 2 and sys.argv[2] == 'CURVE':
