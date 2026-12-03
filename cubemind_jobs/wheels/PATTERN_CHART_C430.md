@@ -147,3 +147,6 @@ Inner numbers name the source structure, outer numbers what it opens into. Frame
 ## SIMPLIFY readout (lock PREREG_C430_SIMPLIFY; ufe_simplify.py, stage SIMPLIFY)
 24 OUT -> 12 blocks -> 9 required failures, the same 9 in DERIVED, RAILS and NATURAL (rails/natural dials only remove copies). Root merge: 4 of 9 (gauge abs, neutrino scale, volume hold, hypercharge) + baryogenesis (follows the hold) point to ONE move - smaller g_s, larger volume (the P16 pull and the landscape slope). Independent leftovers: dark radiation, dark pions, flavour, dark energy. Largest tuning pull: the steered dark scale (2.1 dex).
 Simplest next step implied: the third lead (g_s ~0.01-0.03, Vol >~ 1e6-1e10) tested on the whole board.
+
+## P22 (new) two constraints meet at one g_s (lock GN)
+Gauge coupling at the dP3 point (alpha^-1 = 2/g_s = 42.9 -> g_s 0.047) and the LVS Weinberg neutrino scale (m3 ~0.05 eV) point to the SAME g_s, with an SU(3)-condensate vacuum at Vol ~1e11. PASS for k = 2, FAIL for k = 1 - the convention decides it (being settled). If k = 2 holds, the small-g_s pull (P16) has a target: g_s ~0.047, Vol ~1e11, m32 ~7e5 GeV, M_s ~5e11 GeV - a third lead. Cost: inflation must live below H ~0.4 GeV (CKLQ) and the volume modulus is light (~GeV) - the P15 seesaw again.
