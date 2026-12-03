@@ -799,6 +799,32 @@ def d_T1b(ctx):
                      + (f'; best: N {best["N"]:.0f}, W0 {best["W0"]:.3g}, g_s {best["g_s"]:.4f}, n_s pull {best["ns_pull"]:+.1f}, board IN {best["IN"]}' if best else '')
                      + (f'; the current vacuum (N {cur["N"]:.0f}) ' + ('fits' if cur['fit'] else 'does not fit') if cur else '') + ' - adopting one wall is a model choice for Danny')
 
+# ---------------------------------------------------------------- D6: partial dark copy down the del Pezzo ladder (PREREG_C429_D6; Danny's hypothesis)
+def d_D6(ctx, room_N=100.0):
+    import dpquiver as DQ
+    cr = os.path.join(WH, 'cloud_runs')
+    Q = {'dP0': [np.array([[0, 3, -3], [-3, 0, 3], [3, -3, 0]])], 'dP1': [np.array(json.load(open(os.path.join(cr, 'C122_dP1_quiver.json')))['arrows'])]}
+    R = json.load(open(os.path.join(cr, 'C122_dPn_quivers.json')))
+    for k in ('dP2', 'dP3'): Q[k] = [np.array(b['A']) for b in R[k]]
+    room = (136 - 24) - room_N; roomO3 = room + 1.75; best = {}; fits = []
+    for k, As in Q.items():
+        for A in As:
+            N = len(A); fields = int(np.abs(A).sum() // 2)
+            for n in itertools.product(range(0, 4), repeat=N):
+                if not (max(n) >= 2 and 1 in n): continue
+                d7 = sum(abs(x) for x in DQ.anomaly(A, list(n))) // 2
+                row = dict(dP=k, fields=fields, ranks=list(n), D7=int(d7), confining=max(n))
+                if k not in best or (d7, -max(n)) < (best[k]['D7'], -best[k]['confining']): best[k] = row
+                if d7 <= room: fits.append(row)
+    ladder = [best[k]['D7'] for k in ('dP3', 'dP2', 'dP1', 'dP0') if k in best]
+    ratios = [round(ladder[i + 1] / ladder[i], 3) if ladder[i] else None for i in range(len(ladder) - 1)]
+    conf3 = [f for f in fits if f['confining'] >= 3]
+    st = 'PASS' if fits else 'FAIL'
+    return dict(status=st, values=dict(room=room, room_O3=roomO3, cheapest=best, ladder_D7=ladder, ladder_ratios=ratios, n_fitting=len(fits), fitting_examples=sorted(fits, key=lambda f: (f['D7'], -f['confining']))[:8], fitting_SU3=len(conf3)),
+                note=f'partial dark copies (a confining node + a dark U(1), ranks 0-3) down the ladder: cheapest D7 charge ' + ', '.join(f'{k} {v["D7"]} (ranks {v["ranks"]})' for k, v in best.items())
+                     + f'; room left after the visible quiver and the N = {room_N:.0f} vacuum: {room:.0f} ({roomO3:.2f} with O3s) -> {len(fits)} assignments fit ({len(conf3)} with an SU(3)-like node). '
+                     f'Ladder of minimal costs dP3->dP0: {ladder}, ratios {ratios} - ' + ('constant (self-similar)' if len(set(r for r in ratios if r)) == 1 else 'not a constant ratio (no fractal signal in the D7 cost)'))
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'reference model: blow-up inflation (not the lead inflaton)', d_C1), ('C1s', 'inflaton: SERAPIS at the solved volume', d_C1s), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('DE', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -815,7 +841,7 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('A4', 'Lambda (vacuum count)', d_A4), ('A5b', 'O3-plane candidates', d_A5b),
           ('H1', 'pulls and chi^2 of the Gaussian lights', d_H1),
           ('V1', 'volume tension probe (g_s 0.07-0.11)', d_V1),
-          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b), ('D2b', 'interacting DM fraction for S8', d_D2b), ('D1b', 'dark wall from r = v_D/v', d_D1b), ('B3b', '3-7 spectrum from RR tadpoles', d_B3b), ('A2b', 'Vafa count of all moduli + O7 parity', d_A2b), ('H1b', 'every board pull (chi^2)', d_H1b), ('T1', 'D3 tadpole vs SERAPIS n_s', d_T1), ('T1b', 'tadpole vs n_s with one D7 wall', d_T1b),
+          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b), ('D2b', 'interacting DM fraction for S8', d_D2b), ('D1b', 'dark wall from r = v_D/v', d_D1b), ('B3b', '3-7 spectrum from RR tadpoles', d_B3b), ('A2b', 'Vafa count of all moduli + O7 parity', d_A2b), ('H1b', 'every board pull (chi^2)', d_H1b), ('T1', 'D3 tadpole vs SERAPIS n_s', d_T1), ('T1b', 'tadpole vs n_s with one D7 wall', d_T1b), ('D6', 'partial dark copy down the dP ladder (Danny H)', d_D6),
           ('CM', 'CubeMind research inbox', d_CM)]
 
 # C429: stages built in parallel modules (ufe_derive_tw: twisted moduli; ufe_derive_e3: E3 instantons)
