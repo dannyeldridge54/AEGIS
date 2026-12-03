@@ -363,9 +363,105 @@ def d_JGP2(ctx, procs=None, K=8, ck=None):
                 note=f'{len(jobs)} wired joint points ({vetoed} removed by the shared D7 budget), {len(rows)} spun; additive residual {resid:.3f} (0 = the sides do not touch); '
                      f'{len(both)} lights read both sides; xi_D from the reheating split {min(x["xi_D"] for x in rows):.3f}-{max(x["xi_D"] for x in rows):.3f}. Top: ' + fmt(top))
 
-STAGES = [('DGP', 'reach, grab and press on the dark side (+ inverse hypothesis)', d_DGP), ('DGP2', 'the two lights no dark copy fixes', d_DGP2), ('JGP', 'both sides at once: scalar field x dark field', d_JGP), ('JGP2', 'both sides wired through the bulk and the flux', d_JGP2)]
+# ---------------------------------------------------------------- CURVE: follow the g_s x dark-proton curve (PREREG_C429_CURVE)
+def _all_sols():
+    import glob, pickle, r2sys.checkpoint as C
+    sols = []
+    for f in glob.glob(os.path.join(C.STORE, 'C41[267]_*round*.pkl')) + glob.glob(os.path.join(C.STORE, 'C412_vacuum_search*.pkl')) + glob.glob(os.path.join(C.STORE, 'C429_curve_round*.pkl')):
+        try: sols += pickle.load(open(f, 'rb')).get('sols', [])
+        except Exception: pass
+    return sols
+
+def d_CURVE(ctx, rounds=6, band=(0.100, 0.125), procs=None, K=8):
+    import ufe_engine as UE, ufe_derive as UD, e2_vacuum as EV, field as FD
+    import multiprocessing as mp
+    from r2sys.checkpoint import stage
+    W = UE.WINDOW; sols = _all_sols(); new_in = 0
+    good = lambda s: s['trunc'] is not None and s['trunc'] < W['trunc_max'] and s['resid'] < W['resid_max'] and s['g_s'] and s['W0'] > 1e-6
+    for k in range(rounds):
+        C = stage('C429_curve_gather', dict(round=k, band=band, seed=4290 + k, Nmax=112), lambda: EV.gather(EV.targets_band(4290 + k, *band), Nmax=112))
+        seen = {tuple(s['F'] + s['H']) for s in sols}; can = {}
+        for kk, vv in C.items():
+            c = EV.canon_sl2z(kk[:10], kk[10:])
+            if c not in seen and (c not in can or vv[2] < can[c][2]): can[c] = vv
+        R = stage('C429_curve_round', dict(round=k, n=len(can), band=band, seed=4290 + k), lambda: EV.run_search(can))
+        nw = [s for s in R['sols'] if good(s) and band[0] <= s['g_s'] <= band[1] and 0 < s['N'] <= 112]
+        new_in += len(nw); sols += R['sols']; print(f'[CURVE] round {k + 1}/{rounds}: {len(can)} new candidates, {len(nw)} controlled vacua in the band', flush=True)
+    u = {}
+    for s in sorted([s for s in sols if good(s) and band[0] <= s['g_s'] <= band[1] and 0 < s['N'] <= 112], key=lambda s: s['N']):
+        u.setdefault((round(s['W0'], 6), round(s['g_s'], 6)), dict(N=s['N'], W0=s['W0'], g_s=s['g_s']))
+    vacs = sorted(u.values(), key=lambda v: v['g_s'])
+    _, _, content = reach_grab(); conts = [content[(3, 4.0)], content[(2, 1.0)]]
+    rs = list(np.logspace(np.log10(0.3), np.log10(3000), 25)); jobs = []
+    for vac in vacs:
+        jobs.append((len(jobs), vac, None, None, None))
+        for c in conts:
+            for r in rs:
+                t = ties(vac, c, r)
+                if t: jobs.append((len(jobs), vac, (c['n_c'], c['n_f']), r, t))
+    print(f'[CURVE] grabbed {len(vacs)} vacua in g_s {band} with N <= 112 ({new_in} new); {len(jobs)} spins', flush=True)
+    def _sp(job):
+        i, vac, key, r, t = job
+        if key is None:
+            try: L = FD.spin_field(UE.LEAD_CAND, quiet=True, over=dict(W0=vac['W0'], g_s=vac['g_s'], W0_from='flux'))['L']
+            except Exception as e: return i, None
+            out = [k for k, v in L.items() if v == 'OUT']; return i, dict(OUT=len(out), dark_OUT=sum(1 for k in out if k.startswith(DARKP) and k != 'U56:alpha_MZ'), outs=sorted(out))
+        return _spin_joint2(job)[:2]
+    global _CURVE_SP; _CURVE_SP = _sp
+    _init(); res = {}
+    with mp.get_context('fork').Pool(procs or os.cpu_count() or 2, initializer=_winit) as pool:
+        it = pool.imap_unordered(_curve_worker, jobs, chunksize=1)
+        for n in range(len(jobs)):
+            try: i, x = it.next(timeout=300)
+            except mp.TimeoutError: pool.terminate(); break
+            if x is not None: res[i] = x
+            if n % 500 == 499: print(f'[CURVE] {n + 1}/{len(jobs)}', flush=True)
+    vside = {}; curve = []; rows = []
+    for i, x in res.items():
+        _, vac, key, r, t = jobs[i]; vk = (round(vac['W0'], 6), round(vac['g_s'], 6))
+        if key is None: vside[vk] = x['OUT'] - x['dark_OUT']
+        else: rows.append(dict(x, N=vac['N'], W0=vac['W0'], g_s=vac['g_s'], n_c=key[0], n_f=key[1], r=r, dD_p=t['dD_p'], xi_D=t['xi_D']))
+    for vac in vacs:
+        vk = (round(vac['W0'], 6), round(vac['g_s'], 6)); mine = [x for x in rows if (round(x['W0'], 6), round(x['g_s'], 6)) == vk]
+        if not mine: continue
+        b = min(mine, key=lambda x: (x['OUT'], x['dark_OUT']))
+        curve.append(dict(N=vac['N'], W0=vac['W0'], g_s=vac['g_s'], vac_OUT=vside.get(vk), best_OUT=b['OUT'], dark_OUT=b['dark_OUT'], best_r=b['r'], mpD_over_mp=b['dD_p'], content=f"SU({b['n_c']}) n_f {b['n_f']:g}"))
+    lowv = [c for c in curve if c['vac_OUT'] is not None and c['vac_OUT'] <= 25]; highv = [c for c in curve if c['vac_OUT'] is not None and c['vac_OUT'] >= 30]
+    cliff = dict(last_good_gs=max((c['g_s'] for c in lowv), default=None), first_bad_gs=min((c['g_s'] for c in highv if c['g_s'] > max((x['g_s'] for x in lowv), default=0)), default=None))
+    rows.sort(key=lambda x: (x['OUT'], x['dark_OUT'], -x['IN'])); pick = []; per = {}
+    for x in rows:
+        v = (round(x['W0'], 6), round(x['g_s'], 6))
+        if per.get(v, 0) >= 2: continue
+        per[v] = per.get(v, 0) + 1; pick.append(x)
+        if len(pick) >= K: break
+    pressed = []
+    for j, x in enumerate(pick):
+        cx = {'0.2': {'values': {'best': dict(W0=x['W0'], g_s=x['g_s'], N=x['N'])}}, '_track': f'curve{j}', '_over': dict(vD_ratio=x['r'], dD_p_set=x['dD_p'], xi_D=x['xi_D'], dark_mismatch=None)}
+        r_ = {k: v for k, v in x.items() if k != 'outs'}
+        try: r_['ns_pull'] = UD.d_C1s(cx)['values']['n_s']['pull']
+        except Exception: r_['ns_pull'] = None
+        try: h = UD.d_H1b(cx)['values']; r_.update(chi2=h['chi2'], dof=h['dof'], p=h['p'])
+        except Exception: r_.update(chi2=None, p=None)
+        try: r_['eta_B'] = UD.d_C3b(cx)['values']['eta_B_max']
+        except Exception: r_['eta_B'] = None
+        try: r_['uplift'] = UD.d_A6(cx)['status']
+        except Exception: r_['uplift'] = None
+        r_['hard'] = sum([r_.get('ns_pull') is not None and abs(r_['ns_pull']) <= 2, (r_.get('p') or 0) > 0.05, r_.get('uplift') == 'PASS', (r_.get('eta_B') or 0) >= 6.1e-10 / 3])
+        pressed.append(r_); print(f"[CURVE] pressed {j + 1}/{len(pick)}: N {x['N']:.0f} W0 {x['W0']:.3g} g_s {x['g_s']:.4f} {x['n_c']},{x['n_f']:g} r {x['r']:.3g} m_pD/m_p {x['dD_p']:.3g}: OUT {x['OUT']}, chi2 {r_.get('chi2')}, hard {r_['hard']}", flush=True)
+    top = max(pressed, key=lambda r: (r['hard'], -(r.get('chi2') or 1e9), -r['OUT'])) if pressed else None
+    st = 'FAIL' if not top else ('PASS' if top['hard'] == 4 and top['OUT'] < 26 else ('EDGE' if top['hard'] == 4 or top['hard'] == 3 else 'FAIL'))
+    return dict(status=st, values=dict(vacua=len(vacs), new_vacua=new_in, spins=len(res), cliff=cliff, curve=curve, pressed=pressed, top=top),
+                note=f'{len(vacs)} vacua in g_s {band[0]}-{band[1]} with N <= 112 ({new_in} new from {rounds} focused rounds), {len(res)} spins; g_s cliff between {cliff["last_good_gs"]} and {cliff["first_bad_gs"]}; '
+                     + (f"top: N {top['N']:.0f} W0 {top['W0']:.3g} g_s {top['g_s']:.4f} SU({top['n_c']}) n_f {top['n_f']:g} r {top['r']:.3g} (m_pD/m_p {top['dD_p']:.3g}, xi_D {top['xi_D']:.3f}): board OUT {top['OUT']}, chi2 {top.get('chi2')}, hard {top['hard']}/4" if top else 'nothing pressed'))
+
+def _curve_worker(job): return _CURVE_SP(job)
+_CURVE_SP = None
+
+STAGES = [('DGP', 'reach, grab and press on the dark side (+ inverse hypothesis)', d_DGP), ('DGP2', 'the two lights no dark copy fixes', d_DGP2), ('JGP', 'both sides at once: scalar field x dark field', d_JGP), ('JGP2', 'both sides wired through the bulk and the flux', d_JGP2), ('CURVE', 'follow the g_s x dark-proton curve', d_CURVE)]
 
 if __name__ == '__main__':
+    if len(sys.argv) > 2 and sys.argv[2] == 'CURVE':
+        out = d_CURVE({}); json.dump(out, open(sys.argv[1], 'w'), indent=1, default=str); print('CURVEJSON', out['status'], out['note']); sys.exit()
     if len(sys.argv) > 2 and sys.argv[2] == 'JGP2':
         out = d_JGP2({}, ck=sys.argv[3]); json.dump(out, open(sys.argv[1], 'w'), indent=1, default=str); print('JGP2JSON', out['status'], out['note']); sys.exit()
     if len(sys.argv) > 2 and sys.argv[2] == 'JGP':
