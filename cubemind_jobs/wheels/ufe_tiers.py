@@ -49,7 +49,20 @@ def d_RADMASS(ctx, a=1.0, r=1.0, eps_pow=0.5, tanb=1.3, p=0.57):
                 note=f"radiative light family (A_11/m0 = Vol^-{eps_pow}, O(1) factors 1): m_u {mu*1e3:.2f}, m_d {md*1e3:.2f}, m_e {me*1e3:.2f} MeV vs 1.27, 2.90, 0.487; within x2: "
                      + ', '.join(k for k, w in within.items() if w))
 
-STAGES = [('RADMASS', 'radiative light-family masses (estimate)', d_RADMASS), ('TIERS', 'the four tiers: derived / rails / natural / conditional', d_TIERS)]
+def d_EXTRAS(ctx):
+    """C429 agent rails on the board as reported values (no light changes): exact LVS barrier, dark-photon Stueckelberg mass, helical IGMF at reheating."""
+    import math, ufe_derive as UD
+    v = UD._vac(ctx); Vol, m32 = v['Vol'], v['m32']; MP = 2.435e18
+    Hb_est = m32 ** 1.5 / MP ** 0.5
+    Hb_exact = (0.055 * Hb_est, 0.22 * Hb_est)            # agent: uplifted LVS potential calibrated at (6.74e4, 1.8): 0.94e9-3.8e9 GeV
+    m_st = (2.34e14 * math.sqrt(6.74e4 / Vol), 5.7e12 * math.sqrt(6.74e4 / Vol))   # 1103.3705 eq 2.15: isotropic .. max anisotropy (GeV), or exactly 0
+    B_hel = (4e-13, 1e-12)                                 # agent: helical field from reheating, eps_rh = 0.1 (needs phi F Ftilde to U(1)_Y + gauge preheating)
+    return dict(status='ESTIMATE', values=dict(H_barrier_est=Hb_est, H_barrier_exact_range=Hb_exact, r_max_LVS_exact=2e-11, dark_photon_stueckelberg_GeV=m_st,
+                dark_photon_window_eV=(4e-14, 1.3e7), IGMF_helical_G=B_hel, IGMF_needed_G=1.6e-15),
+                note=f'LVS barrier: estimate {Hb_est:.1e} GeV, exact (uplifted) {Hb_exact[0]:.1e}-{Hb_exact[1]:.1e} GeV (r_max ~2e-11); dark photon Stueckelberg 0 or '
+                     f'{m_st[1]:.1e}-{m_st[0]:.1e} GeV (window 4e-14 eV - 13 MeV: blocked); helical IGMF at reheating {B_hel[0]:.0e}-{B_hel[1]:.0e} G vs 1.6e-15 needed (conditional)')
+
+STAGES = [('EXTRAS', 'agent rails as reported values (barrier, dark photon, IGMF)', d_EXTRAS), ('RADMASS', 'radiative light-family masses (estimate)', d_RADMASS), ('TIERS', 'the four tiers: derived / rails / natural / conditional', d_TIERS)]
 if __name__ == '__main__':
     r = d_TIERS({}, press=('--press' in sys.argv)); print('TIERS', r['note'])
     for k, v in r['values'].items(): print(f"  {k:12s} {len(v['OUT']):2d} OUT  {v['OUT']}")
