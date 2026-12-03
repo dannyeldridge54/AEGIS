@@ -150,3 +150,4 @@ Simplest next step implied: the third lead (g_s ~0.01-0.03, Vol >~ 1e6-1e10) tes
 
 ## P22 (new) two constraints meet at one g_s (lock GN)
 Gauge coupling at the dP3 point (alpha^-1 = 2/g_s = 42.9 -> g_s 0.047) and the LVS Weinberg neutrino scale (m3 ~0.05 eV) point to the SAME g_s, with an SU(3)-condensate vacuum at Vol ~1e11. PASS for k = 2, FAIL for k = 1 - the convention decides it (being settled). If k = 2 holds, the small-g_s pull (P16) has a target: g_s ~0.047, Vol ~1e11, m32 ~7e5 GeV, M_s ~5e11 GeV - a third lead. Cost: inflation must live below H ~0.4 GeV (CKLQ) and the volume modulus is light (~GeV) - the P15 seesaw again.
+- **P22 withdrawn (agent K2):** the convention is k = 1 (alpha^-1 = 1/g_s, nodes 1/(6 g_s)); on that branch the gauge-fixed g_s predicts m3 ~500+ eV. The gauge coupling and the neutrino scale want different g_s (0.004-0.023 vs ~0.05-0.06). Small g_s helps each, but not at one point.
