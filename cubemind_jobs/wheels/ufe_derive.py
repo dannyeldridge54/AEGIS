@@ -637,6 +637,97 @@ def d_D2b(ctx):
                 note='a non-clustering (dark-acoustic) dark-matter fraction f lowers S8 by ~4 f: ' + ', '.join(f'{k[3:]} needs f ~ {x["f_needed"] * 100:.1f} %' for k, x in out.items())
                      + ' - a few-percent atomic dark-matter fraction, not all of the dark matter' + (' (FLAG: f > 10 %)' if big else '') + '; the dark-atom model must supply this fraction')
 
+# ---------------------------------------------------------------- D1b: the dark wall from r = v_D/v alone (PREREG_C428_D1b)
+def d_D1b(ctx):
+    import ufe_engine as UE, field as FD
+    from collections import Counter
+    v = _vac(ctx); pre = ('U48:', 'U57:'); grid = []; cwd = os.getcwd(); os.chdir(UE.ROOT)
+    try:
+        base = FD.spin_field(UE.LEAD_CAND, quiet=True, over={'W0': v['W0'], 'g_s': v['gs'], 'W0_from': 'flux'})['L']
+        for r in (1, 2, 3, 5, 10, 30, 100, 300, 1000):
+            for xi in (0.05, 0.1, 0.2, 0.4):
+                L = FD.spin_field(UE.LEAD_CAND, quiet=True, over={'W0': v['W0'], 'g_s': v['gs'], 'W0_from': 'flux', 'vD_ratio': r, 'xi_D': xi})['L']
+                dk = {k: x for k, x in L.items() if k.startswith(pre)}
+                grid.append(dict(r=r, xi_D=xi, counts=dict(Counter(L.values())), bad={k: x for k, x in dk.items() if x != 'IN'}))
+    finally: os.chdir(cwd)
+    allin = [g_ for g_ in grid if not g_['bad']]; okedge = [g_ for g_ in grid if all(x == 'EDGE' for x in g_['bad'].values())]
+    never = sorted(set.intersection(*[set(k for k, x in g_['bad'].items() if x == 'OUT') for g_ in grid])) if grid else []
+    st = 'PASS' if allin else ('EDGE' if okedge else 'FAIL')
+    best = min(grid, key=lambda g_: (sum(x == 'OUT' for x in g_['bad'].values()), -g_['counts'].get('IN', 0)))
+    return dict(status=st, values=dict(grid=grid, never_fixed=never, best=best, hand_dials_dark={k: x for k, x in base.items() if k.startswith(pre) and x != 'IN'}),
+                note=f'dark wall from r = v_D/v (mirror at the second dP3 point), r 1-1000 x xi_D 0.05-0.4: ' + (f'all dark lights IN at {allin[0]["r"]}, {allin[0]["xi_D"]}' if allin else
+                     f'no point fixes {never} (structural for the mirror model); best r {best["r"]}, xi_D {best["xi_D"]} with {sum(x == "OUT" for x in best["bad"].values())} dark OUT')
+                     + f'; the hand-set dark dials (not derived) leave {len([1 for k, x in base.items() if k.startswith(pre) and x == "OUT"])} dark OUT')
+
+# ---------------------------------------------------------------- B3b: 3-7 spectrum from RR tadpoles (PREREG_C428_B3b)
+def d_B3b(ctx):
+    import dimer as D
+    arrows, _, _, _ = D.dp3(); rank = {0: 1, 1: 1, 2: 1, 3: 2, 4: 1, 5: 3}
+    net = {v: sum(rank[a[1]] for a in arrows if a[2] == v) - sum(rank[a[2]] for a in arrows if a[1] == v) for v in rank}
+    F = 'F'; s37 = []
+    for v, n in net.items():
+        k = abs(n) // 1
+        for j in range(k):
+            s37.append((f'x{v}_{j}', v, F) if n > 0 else (f'y{v}_{j}', F, v))
+    allarr = [(a[0], a[1], a[2]) for a in arrows] + s37
+    doublets = sum(rank[5] for a in arrows if a[1] == 3 and a[2] == 5) + sum(1 for a in arrows if a[2] == 3 and a[1] in (0, 1, 2, 4)) + sum(1 for a in s37 if 3 in (a[1], a[2]))
+    tri = []
+    out_ = {}
+    for a in allarr: out_.setdefault(a[1], []).append(a)
+    kinds = {}
+    for a in allarr:
+        if F not in (a[1], a[2]): continue
+        for b in out_.get(a[2], []):
+            for c in out_.get(b[2], []):
+                if c[2] == a[1] and len({a[1], b[1], c[1]}) == 3:
+                    nodes = sorted({a[1], b[1], c[1]}, key=str); key = tuple(nodes); kinds[key] = kinds.get(key, 0) + 1
+    tri = [dict(nodes=list(k), count=n, coloured=5 in k, doublet=3 in k) for k, n in kinds.items()]
+    lepton = any(t['doublet'] and not t['coloured'] for t in tri)
+    even = doublets % 2 == 0
+    st = 'PASS' if even and lepton else ('EDGE' if even else 'FAIL')
+    n37 = dict(doublets=sum(1 for a in s37 if 3 in (a[1], a[2])), coloured=sum(1 for a in s37 if 5 in (a[1], a[2])), singlets=sum(1 for a in s37 if not ({3, 5} & {a[1], a[2]})))
+    return dict(status=st, values=dict(net_chirality=net, spectrum_37=n37, total_doublets=doublets, triangles_with_D7=tri, lepton_yukawa=lepton),
+                note=f'RR tadpoles fix the 3-7 spectrum: {n37["doublets"]} doublets, {n37["coloured"]} coloured, {n37["singlets"]} singlets; total SU(2) doublets {doublets} ('
+                     + ('even: Witten anomaly cancels' if even else 'odd: Witten anomaly') + '); renormalisable couplings with D7 states: '
+                     + ', '.join(f'{t["nodes"]} x{t["count"]}' for t in tri) + ('; a lepton Yukawa exists' if lepton else
+                     '; every one carries colour or no doublet - no renormalisable lepton Yukawa: lepton masses need higher-order or instanton terms'))
+
+# ---------------------------------------------------------------- A2b: Vafa count of every complex-structure modulus (PREREG_C428_A2b)
+def d_A2b(ctx):
+    import e2_vacuum as EV
+    from fractions import Fraction as Fr
+    import collections
+    q = [Fr(x, 30) for x in WEIGHTS_LEAD]; bl = EV.blocks()
+    B12 = [{0: k[0], 1: k[1]} for k in bl[0].basis]; B34 = [{2: k[0], 3: k[1]} for k in bl[1].basis]
+    def parts(fixed):
+        p = []
+        if 0 in fixed: p.append(B12)
+        elif 1 in fixed: p.append([{1: j} for j in range(14)])
+        if 2 in fixed: p.append(B34)
+        elif 3 in fixed: p.append([{3: j} for j in range(4)])
+        if 4 in fixed: p.append([{4: j} for j in range(9)])
+        return p
+    C = collections.Counter(); mod = []
+    for k in range(30):
+        th = [(k * x) % 1 for x in q]; fixed = [i for i in range(5) if th[i] == 0]; tw = sum(t - Fr(1, 2) for t in th if t != 0)
+        sig_gs = -1 if 2 not in fixed else 1                               # sigma = -1 on y3 only: phase on the twisted ground state if y3 is not fixed
+        for combo in itertools.product(*parts(fixed)):
+            m = {}
+            for c_ in combo: m.update(c_)
+            base = sum(m.get(i, 0) * q[i] for i in fixed) - Fr(1, 2) * sum(1 - 2 * q[i] for i in fixed); qL, qR = base + tw, base - tw
+            if (qL + Fr(3, 2)) % 1 or (qR + Fr(3, 2)) % 1: continue
+            C[(qL, qR)] += 1
+            if (qL, qR) == (Fr(1, 2), Fr(1, 2)): mod.append(dict(sector=k, even=(sig_gs * (-1) ** m.get(2, 0)) == 1))
+    h21 = C[(Fr(1, 2), Fr(1, 2))]; h11 = C[(Fr(1, 2), Fr(-1, 2))]; tot = sum(C.values())
+    unt = [x for x in mod if x['sector'] == 0]; tws = [x for x in mod if x['sector'] != 0]
+    ctl = (h21 == H21_LEAD and tot == 4 + 2 * h11 + 2 * h21 and len(unt) == 43 and sum(x['even'] for x in unt) == 36)
+    if not ctl: return dict(status='FAIL', values=dict(h21=h21, h11=h11, total=tot, untwisted=len(unt), untwisted_even=sum(x['even'] for x in unt)), note='Vafa count control failed - no verdict')
+    ev = sum(x['even'] for x in tws)
+    return dict(status='EDGE' if ev else 'PASS', values=dict(h21=h21, h11=h11, chi=2 * (h11 - h21), untwisted=len(unt), twisted=len(tws), twisted_sigma_even=ev,
+                                                       twisted_sectors=sorted({x['sector'] for x in tws})),
+                note=f'Vafa count (control passed: h21 {h21}, h11 {h11}, chi {2 * (h11 - h21)}, 43 untwisted / 36 sigma-even reproduced): {len(tws)} twisted moduli from sectors '
+                     f'{sorted({x["sector"] for x in tws})}, {ev} of them sigma-even -> kept by the orientifold and not in the period series; their masses need the twisted-sector periods')
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'reference model: blow-up inflation (not the lead inflaton)', d_C1), ('C1s', 'inflaton: SERAPIS at the solved volume', d_C1s), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('DE', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -653,5 +744,5 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('A4', 'Lambda (vacuum count)', d_A4), ('A5b', 'O3-plane candidates', d_A5b),
           ('H1', 'pulls and chi^2 of the Gaussian lights', d_H1),
           ('V1', 'volume tension probe (g_s 0.07-0.11)', d_V1),
-          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b), ('D2b', 'interacting DM fraction for S8', d_D2b),
+          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b), ('D2b', 'interacting DM fraction for S8', d_D2b), ('D1b', 'dark wall from r = v_D/v', d_D1b), ('B3b', '3-7 spectrum from RR tadpoles', d_B3b), ('A2b', 'Vafa count of all moduli + O7 parity', d_A2b),
           ('CM', 'CubeMind research inbox', d_CM)]
