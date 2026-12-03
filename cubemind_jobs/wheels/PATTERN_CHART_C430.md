@@ -192,3 +192,9 @@ Of the 9 required failures: 3 need a discrete new mechanism (baryogenesis source
 - Volume hold (U39, m32 x50+): breaks Higgs tan-beta, stability, soft scale, window. Stability repairs with seq_power x3 (lens weak); the other three have windows but no clean repair. PARTIAL.
 - Dark energy (U63, w0 above -0.9): U51 growth is a hard BLOCKER - no input of the growth unit repairs it. A rolling field that satisfies U63 must also suppress growth: needs new physics in the growth unit (coupling / clustering), proven at node level.
 - Data guard: one repair asked for m_t x1/2 - measured data, refused (reported only).
+
+## P30 requirement state and ingredients (C439-C442, `wheel.py foldall full`)
+- Requirement state: 9 moves turn 38 failing lights into 29 (nothing that passes at the lead breaks). The 9 moves fall in 6 sectors: dark-energy thread (w0 -0.90), hypercharge (D7 deviation 0.18),
+  baryogenesis + birefringence switches (U36), volume-holding inflation (U39), lepton circulant (flavour), dark sector (xi_D and Lambda_D/Lambda_QCD both x0.001).
+- Residue 29 -> 13 ingredients + 9 hubs (READ graph); ~10 counting the dark-energy family once. Hubs = the centre numbers (Vol, m32, M_s, g_s, seq_power, T_rh, M_PS, w0, wa).
+- EFT stage, now complete with process scales for U82-U87: every residue light needs an O(1) change at its own scale -> the missing pieces are leading-order terms.

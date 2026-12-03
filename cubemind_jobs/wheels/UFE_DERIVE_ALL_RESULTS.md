@@ -313,3 +313,8 @@ Result: 24 STRUCTURAL / 7 MECHANISM-SWITCH / 5 CONFLICT / 1 UPSTREAM / 1 CANDIDA
 ## C438 (3 Dec 2026): conflict fold (`wheel.py foldconflict`)
 Every C437 conflict compiled as {target + broken lights} and folded at 3 fix points with lens/fit/perturb/full-board checks; data inputs refused, geometry inputs flagged as construction changes.
 Result: PARTIAL 3 (volume hold; proton + gauge g_s branch), PROVEN-CONFLICT 2 (dark-energy scalars vs U51 growth). The g_s ladder closes only with a geometry change (smaller |chi|, U45) plus more tadpole room (U82). Locks: PREREG_C438_CONFLICTFOLD (+DEV D1-D2).
+
+## C439-C442 (3 Dec 2026): requirement state, pair press, EFT scales, simplifold (`wheel.py foldall full`)
+C439 single-move presses to null: 38 -> 32 (5 moves). C440 pair presses alternated with single presses: 38 -> 29 (9 moves, 6 sectors), irreducible residue 29 lights in 20 units.
+C441 EFT stage with process scales for U82-U87: all NOT-EFT. C442 simplification: 29 residue lights -> 13 ingredients + 9 hubs (about 10 with the dark-energy family).
+All moves are requirements (what the theory must deliver), never derivations; the lead board is unchanged. Four literature agents are deriving the leading terms for flavour, dark sector, dark-energy field and the g_s ladder.
