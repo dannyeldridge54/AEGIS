@@ -149,7 +149,7 @@ def board_cache_fn():
     import hashlib, glob as _g
     fp = hashlib.sha1()
     for f in sorted([os.path.join(WH, 'data_registry.json'), os.path.join(WH, 'wheel_config.json')] + _g.glob(os.path.join(WH, '*.py'))):
-        if os.path.basename(f) in ('ufe_engine.py', 'ufe_display.py'): continue
+        if os.path.basename(f) in ('ufe_engine.py', 'ufe_display.py', 'ufe_derive.py', 'h1_pulls.py'): continue   # C428: only board code and data key the board cache
         try: fp.update(open(f, 'rb').read())
         except Exception: pass
     return os.path.join(R2, 'checkpoints', f'board_scores_{fp.hexdigest()[:12]}.json')
