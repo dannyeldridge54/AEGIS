@@ -135,3 +135,6 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   blow-up inflation fixes the LVS barrier, breaks n_s and COBE). Rails + dials: 24 (DIAL thread_amp 1e-4 -> 1e-2 clears both U63 scalar dark-energy lights; an assumption).
   Knob needs (not derived): z_GM 5 clears extra radiation + moduli axion DR (matches the derived need z >= 4.1), zD -0.1 the moduli split, knob_hid, knob_mgD, knob_Li7.
   No move in the engine touches the other 18: flavour 6, hypercharge 3, DESI-type dark energy 3, baryogenesis 2, LVS barrier, S8 (DES), IGMF, COBE (blow-up lens) - these need new derivations.
+- **STEER** (PREREG_C429_STEER + D1): 3 batches, 2 583 spins, stopped by its rule (no gain in two batches); its 3 vacuum searches found 0 new vacua. EDGE: 7 of 8 pressed pass 4/4
+  at 26 OUT (chi^2 30.6-31.5/29). Top: N 105, W0 3.89, g_s 0.1081 + dark SU(3) n_f 4, r 3000 (m_pD/m_p 5.8e3, xi_D 0.076): n_s +0.6 sigma, chi^2 30.6/29 (p 0.38).
+  The 8th (N 85, g_s 0.1126, volume 1.9e4) has 26 board OUT but n_s +11.5 sigma and chi^2 162 (2/4): equal OUT counts can hide very different fits - the press is needed.
