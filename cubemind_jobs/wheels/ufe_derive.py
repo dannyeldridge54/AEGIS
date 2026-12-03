@@ -133,5 +133,101 @@ def d_A7(ctx):
     return dict(status=st, values=c, note=f'1/Vol^(2/3) {c["inv_vol_23"]:.1e}, g_s {c["g_s"]:.3f}, exp(-2 pi tau_s) {c["e3"]:.1e} all small; '
                 f'tau_s = {c["tau_s"]:.2f}' + (' < 3: alpha\' and loop corrections on the small cycle are not parametrically small' if c['tau_s'] < 3 else ''))
 
+# ---------------------------------------------------------------- E1: dark energy from the solved spectrum vs DESI
+def d_E1(ctx):
+    import regcache
+    R = regcache.load(); v = _vac(ctx); H0 = 1.5e-42
+    m_light = min(v['m_vol'], v['m32'])                                    # lightest modulus of the solved LVS spectrum (C2)
+    tens = {}
+    for k, e in R.items():
+        if not k.startswith('DESI_w0wa_'): continue
+        (w0, wa), (s0, sa) = e[0], e[1]; src = str(e[2]); rho = -0.55
+        import re
+        mm = re.search(r'rho (-?[0-9.]+)', src)
+        if mm: rho = float(mm.group(1))
+        C = np.array([[s0 ** 2, rho * s0 * sa], [rho * s0 * sa, sa ** 2]]); d = np.array([-1 - w0, 0 - wa]); chi2 = float(d @ np.linalg.solve(C, d))
+        from scipy.stats import chi2 as X2, norm
+        p = float(X2.sf(chi2, 2)); tens[k] = dict(chi2=round(chi2, 2), sigma=round(float(norm.isf(p / 2)), 2))
+    worst = max(x['sigma'] for x in tens.values()) if tens else 0
+    st = 'PASS' if worst < 2 else ('EDGE' if worst < 3 else 'DATA')
+    return dict(status=st, values=dict(lightest_field_GeV=m_light, H0_GeV=H0, quintessence_possible=m_light < 10 * H0, w0=-1, wa=0, tension=tens),
+                note=f'lightest solved field {m_light:.1e} GeV >> H0: no thawing field -> w = -1 (cosmological constant); vs DESI DR2 combinations '
+                     + ', '.join(f'{k[10:]} {x["sigma"]} sigma' for k, x in tens.items()) + ' (data tension reported, nothing refit)')
+
+# ---------------------------------------------------------------- LENS track (labelled LENS; never PASS)
+def d_L1(ctx):
+    v = ((ctx.get('0.2') or {}).get('values') or {})
+    layers = [v.get('n_candidates'), v.get('n_controlled'), v.get('n_in_window'), v.get('n_distinct_in_window'), 1]
+    if any(not isinstance(x, (int, float)) or x <= 0 for x in layers):
+        return dict(status='OPEN', values=dict(layers=layers), note='L1 waits for the 0.2 layer counts')
+    lr = np.diff(np.log(np.array(layers, float)))
+    cv = float(np.std(lr) / abs(np.mean(lr))) if np.mean(lr) else 9.0
+    rng = np.random.default_rng(4271); tot = float(np.log(layers[-1]) - np.log(layers[0])); k = len(lr); null = []
+    for _ in range(20000):
+        cut = np.sort(rng.uniform(0, 1, k - 1)); parts = np.diff(np.concatenate([[0], cut, [1]])) * tot; null.append(np.std(parts) / abs(np.mean(parts)))
+    p = float(np.mean(np.array(null) <= cv))
+    return dict(status='LENS', values=dict(layers=layers, ratios=[float(x) for x in np.exp(lr)], cv=cv, p_null=p, funnel_constant=p < 0.05, backward_ratios=[float(x) for x in np.exp(-lr)]),
+                note=f'search funnel {layers}: survival ratios ' + ', '.join(f'{x:.3g}' for x in np.exp(lr)) + f'; CV {cv:.2f}, p = {p:.2f} vs random cascades -> '
+                     + ('constant-ratio funnel (vortex reading supported here)' if p < 0.05 else 'not a constant-ratio funnel (no support for the vortex reading in this cascade)'))
+
+def d_L3(ctx):
+    rng = np.random.default_rng(2593); ok = 0; n = 0; fuse = True
+    for k in range(1, 17):
+        P, M = 10 ** k - 1, 10 ** k + 1; fuse = fuse and (10 ** (2 * k) - 1 == P * M)
+        for _ in range(125):
+            a, b = int(rng.integers(0, P)), int(rng.integers(0, P))
+            rp, rm = (a % P) * (b % P) % P, (a % M) * (b % M) % M
+            x = (rp * M * pow(M, -1, P) + rm * P * pow(P, -1, M)) % (P * M); ok += (x == a * b); n += 1
+    return dict(status='LENS', values=dict(exact=ok, trials=n, layer_fusion=fuse), note=f'+/- residue engines with the CRT gatherer: {ok}/{n} products exact; layer fusion (10^2k - 1) = (10^k - 1)(10^k + 1) for k = 1..16: {fuse} (known number theory; D2593 regression)')
+
+def d_L4(ctx):
+    import mpmath as mp
+    with mp.workdps(40):
+        chi = [0, 1, -1]
+        Lf = lambda s: mp.dirichlet(s, chi)
+        def cs(s):                                                         # Chowla-Selberg (the board's u1 route) at tau = rho
+            x, y = mp.mpf(1) / 2, mp.sqrt(3) / 2
+            head = 2 * mp.zeta(2 * s) * y ** s + 2 * mp.sqrt(mp.pi) * mp.gamma(s - mp.mpf(1) / 2) * mp.zeta(2 * s - 1) / mp.gamma(s) * y ** (1 - s)
+            tail = mp.nsum(lambda n: n ** (s - mp.mpf(1) / 2) * mp.fsum(d ** (1 - 2 * s) for d in range(1, int(n) + 1) if int(n) % d == 0) * mp.besselk(s - mp.mpf(1) / 2, 2 * mp.pi * n * y) * mp.cos(2 * mp.pi * n * x), [1, 60])
+            return head + 8 * mp.pi ** s * mp.sqrt(y) / mp.gamma(s) * tail
+        ident = {}
+        for s in (mp.mpf(3) / 2, mp.mpf(2), mp.mpf(5) / 2):
+            lhs = cs(s); rhs = (mp.sqrt(3) / 2) ** s * 6 * mp.zeta(s) * Lf(s); ident[str(s)] = float(abs(lhs - rhs) / abs(rhs))
+        e32 = float((mp.sqrt(3) / 2) ** 1.5 * 6 * mp.zeta(1.5) * Lf(1.5))
+        Lam = lambda t: (3 / mp.pi) ** ((mp.mpf(1) / 2 + 1j * t + 1) / 2) * mp.gamma((mp.mpf(1) / 2 + 1j * t + 1) / 2) * Lf(mp.mpf(1) / 2 + 1j * t)
+        ph = mp.arg(Lam(mp.mpf(5))); Z = lambda t: mp.re(Lam(t) * mp.exp(-1j * ph))
+        zl, ts = [], [mp.mpf(i) / 20 for i in range(1, 600)]
+        prev = Z(ts[0])
+        for a, b in zip(ts, ts[1:]):
+            cur = Z(b)
+            if prev * cur < 0:
+                r = mp.findroot(lambda s: Lf(s), mp.mpc(0.5, (a + b) / 2)); zl.append((float(mp.im(r)), float(abs(mp.re(r) - mp.mpf(1) / 2))))
+            prev = cur
+        zz = [(float(mp.im(mp.zetazero(n))), float(abs(mp.re(mp.zetazero(n)) - mp.mpf(1) / 2))) for n in range(1, 4)]
+    off = max([d for _, d in zl + zz] or [1])
+    return dict(status='LENS', values=dict(identity_rel_err=ident, E_rho_3_2=e32, zeros_L=zl, zeros_zeta=zz, max_offline=off),
+                note=f'E(rho, s) = (sqrt3/2)^s 6 zeta(s) L(s, chi_-3): rel. error ' + ', '.join(f'{v_:.0e}' for v_ in ident.values()) + f' at s = 3/2, 2, 5/2 (E(rho, 3/2) = {e32:.11f}); '
+                     f'{len(zz) + len(zl)} zeros of zeta x L for t < 30, all on Re s = 1/2 to {off:.0e} (known mathematics, FACT check; proves nothing about RH)')
+
+# ---------------------------------------------------------------- B6: gauge couplings at the string scale
+def d_B6(ctx):
+    v = _vac(ctx); MZ = 91.1876; a3 = 0.1180; s2 = 0.23129; aem = 1 / 127.951
+    inv = np.array([3 / 5 * (1 - s2) / aem, s2 / aem, 1 / a3])                 # GUT-normalised 1/alpha_1, 1/alpha_2, 1/alpha_3 at MZ
+    bSM, bMS = np.array([41 / 10, -19 / 6, -7]), np.array([33 / 5, 1, -3])
+    Ms, Mso = MP / math.sqrt(v['Vol']), max(v['m32'], MZ)
+    def run(mu):
+        if mu <= Mso: return inv - bSM / (2 * math.pi) * math.log(mu / MZ)
+        return inv - bSM / (2 * math.pi) * math.log(Mso / MZ) - bMS / (2 * math.pi) * math.log(mu / Mso)
+    a_ms = run(Ms); d23 = float(a_ms[1] - a_ms[2])
+    mus = np.logspace(3, 19, 4000); d = np.array([run(m)[1] - run(m)[2] for m in mus]); i = np.where(np.sign(d[:-1]) != np.sign(d[1:]))[0]
+    m23 = float(mus[i[0]]) if len(i) else None
+    kY = float((a_ms[0] * 5 / 3) / a_ms[1])
+    st = 'PASS' if abs(d23) <= 1 else ('EDGE' if abs(d23) <= 3 else 'FAIL')
+    return dict(status=st, values=dict(M_s_GeV=Ms, M_soft_GeV=Mso, inv_alpha_at_Ms=[float(x) for x in a_ms], d23=d23, M_23_GeV=m23, k_Y_needed=kY),
+                note=f'at M_s = {Ms:.2g} GeV (soft scale {Mso:.2g}): 1/alpha_(1,2,3) = ' + ', '.join(f'{x:.1f}' for x in a_ms) + f'; 1/alpha_2 - 1/alpha_3 = {d23:.2f}'
+                     + (f' (alpha_2 = alpha_3 at {m23:.2g} GeV)' if m23 else '') + f'; hypercharge normalisation needed k_Y = {kY:.2f} (SU(5) value 5/3)')
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
-          ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7)]
+          ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
+          ('E1', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
+          ('L4', 'LENS E(rho, s) and zeros (prize lens)', d_L4), ('B6', 'gauge couplings at M_s (unification)', d_B6)]
