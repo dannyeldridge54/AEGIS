@@ -166,6 +166,11 @@ def strings(master, src, branch):
     # inflation branch -> H_inf, r (one thread)
     if master.get('inflation') == 'fibre':
         N = master.get('N_e', 58); ns = 0.970 + ((1 - 2/N - 9/N**2) - (1 - 2/58 - 9/58**2)); r = 6*(ns - 1)**2
+        d['infl_ns'] = ns; d['infl_Nstar'] = N   # C430 FIBRE: U4 sees the fibre n_s
+        try:
+            import kmi_i as _KMI; _ko = _KMI.kmi(Vol, d.get('W0') or master.get('W0', 3.79), master.get('g_s') or _GS, abs(src.get('chi_geom', -72)), 'fibre')
+            _a = float(_ko.get('A_s') or 'nan'); d['infl_As'] = _a/_REGF()['A_s'][0] if _a == _a and _a > 0 else 1e9   # nan/no solution -> wall
+        except Exception: d['infl_As'] = 1e9
     elif master.get('inflation') == 'serapis':
         r = 5.37e-4      # C148 G42: the plateau inflaton's own prediction (D1637: r 5.33-5.42e-4 across the derived reheating band) - derived, not chosen
     elif master.get('inflation') == 'blowup':   # C227: Conlon-Quevedo blow-up inflaton at the field's own point (blowup.py); r, n_s, A_s/A_obs threaded
