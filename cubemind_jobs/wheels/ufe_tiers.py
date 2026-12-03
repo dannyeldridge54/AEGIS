@@ -62,7 +62,7 @@ def d_EXTRAS(ctx):
                 loop_alpha_derived=0.5, tau_f_band={R_: round((764.5*R_)**(2/3), 1) for R_ in (0.004, 0.045, 1.0, 2.0)}, volstab_beta_tau_b=(0.150, 0.742), volstab_mV_over_H=6.0,
                 flavour_rail_predicts=0, M8_ordering='FAIL (r_d 0.0068 < r_u 0.0098)', ct_conditional=(0.00385, 0.00368)),
                 note=f'LVS barrier: estimate {Hb_est:.1e} GeV, exact (uplifted) {Hb_exact[0]:.1e}-{Hb_exact[1]:.1e} GeV (r_max ~2e-11); dark photon Stueckelberg 0 or '
-                     f'{m_st[1]:.1e}-{m_st[0]:.1e} GeV (window 4e-14 eV - 13 MeV: blocked); helical IGMF at reheating {B_hel[0]:.0e}-{B_hel[1]:.0e} G vs 1.6e-15 needed (conditional); loop alpha 1/2 DERIVED, tau_f 2-133 over R 0.004-2 (CONDITIONAL); VOLSTAB beta*tau_b 0.15-0.74 (tuned); dP flavour rail 0/15, M8 ordering FAIL')
+                     f'{m_st[1]:.1e}-{m_st[0]:.1e} GeV (window 4e-14 eV - 13 MeV: blocked); helical IGMF from the inflaton BLOCKED (inflaton absent from f_Y at a dP singularity; forced xi gives 1e-18 G; 4e-13-1e-12 G is only the equipartition ceiling and overproduces baryons x1e4); loop alpha 1/2 DERIVED, tau_f 2-133 over R 0.004-2 (CONDITIONAL); VOLSTAB beta*tau_b 0.15-0.74 (tuned); dP flavour rail 0/15, M8 ordering FAIL')
 
 STAGES = [('EXTRAS', 'agent rails as reported values (barrier, dark photon, IGMF)', d_EXTRAS), ('RADMASS', 'radiative light-family masses (estimate)', d_RADMASS), ('TIERS', 'the four tiers: derived / rails / natural / conditional', d_TIERS)]
 if __name__ == '__main__':
