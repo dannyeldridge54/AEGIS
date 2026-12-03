@@ -490,7 +490,7 @@ def d_A5b(ctx):
 def d_H1(ctx):
     import subprocess
     v = _vac(ctx)
-    p_ = subprocess.run([sys.executable, os.path.join(WH, 'h1_pulls.py'), repr(v['W0']), repr(v['gs'])], capture_output=True, text=True, timeout=3000)
+    p_ = subprocess.run([sys.executable, os.path.join(WH, 'h1_pulls.py'), repr(v['W0']), repr(v['gs']), json.dumps(ctx.get('_over') or {})], capture_output=True, text=True, timeout=3000)
     line = [l for l in p_.stdout.splitlines() if l.startswith('H1JSON')]
     if not line: return dict(status='FAIL', values=dict(stderr=p_.stderr[-600:]), note='H1 helper failed')
     J = json.loads(line[-1][6:]); rec = [tuple(x) for x in J['pulls']]; r = dict(L=range(J['n_lights']))
@@ -733,7 +733,7 @@ def d_H1b(ctx):
     import subprocess
     from scipy.stats import chi2 as X2
     v = _vac(ctx)
-    p_ = subprocess.run([sys.executable, os.path.join(WH, 'h1_pulls.py'), repr(v['W0']), repr(v['gs'])], capture_output=True, text=True, timeout=3000, env=dict(os.environ, LB_TRACK=f'_h1b_{os.getpid()}_{ctx.get("_track", "")}'))
+    p_ = subprocess.run([sys.executable, os.path.join(WH, 'h1_pulls.py'), repr(v['W0']), repr(v['gs']), json.dumps(ctx.get('_over') or {})], capture_output=True, text=True, timeout=3000, env=dict(os.environ, LB_TRACK=f'_h1b_{os.getpid()}_{ctx.get("_track", "")}'))
     line = [l for l in p_.stdout.splitlines() if l.startswith('H1JSON')]
     if not line: return dict(status='FAIL', values=dict(stderr=p_.stderr[-600:]), note='H1b helper failed')
     J = json.loads(line[-1][6:]); P = {}
