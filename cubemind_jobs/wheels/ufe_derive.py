@@ -776,6 +776,29 @@ def d_T1(ctx):
                      + ('' if both else f'; the smallest N with a good n_s is {need_room:.0f} (needs {need_room - room:.0f} more D3 charge: a lighter D7-wall budget or a larger tadpole); '
                         f'the tadpole-fitting vacua have n_s pulls ' + ', '.join(f'{r["ns_pull"]:+.1f}' if r['ns_pull'] is not None else 'n/a' for r in tad)))
 
+def d_T1b(ctx):
+    """PREREG_C429_T1b: T1 with one D7 wall (no mirror dark copy of the visible quiver)"""
+    import ufe_engine as UE, e2_vacuum as EV
+    cands = list(getattr(UE, 'LAST_CANDS', []) or getattr(sys.modules.get('__main__'), 'LAST_CANDS', []) or [])
+    if not cands: return dict(status='OPEN', values={}, note='no walker candidates in this process (run the full pass)')
+    room = 136 - 24.0; roomO3 = room + 1.75; rows = []; seen = set()
+    cache = UE._load_json(UE.board_cache_fn(), {}) if hasattr(UE, 'board_cache_fn') else {}
+    for c in cands:
+        k = (round(c['W0'], 4), round(c['g_s'], 5), c['N'])
+        if k in seen: continue
+        seen.add(k); Vol = float(EV.lvs_vol(c['W0'], c['g_s']))
+        try: pull = _serapis(Vol)['n_s']['pull']
+        except Exception: pull = None
+        b = cache.get(f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}", {})
+        rows.append(dict(N=c['N'], W0=c['W0'], g_s=c['g_s'], Vol=Vol, ns_pull=pull, IN=b.get('IN'), fit=c['N'] <= room, fit_O3=c['N'] <= roomO3))
+    both = [r for r in rows if r['fit'] and r['ns_pull'] is not None and abs(r['ns_pull']) <= 2]
+    best = max(both, key=lambda r: (r['IN'] or 0, -abs(r['ns_pull'])), default=None)
+    v = _vac(ctx); cur = next((r for r in rows if abs(r['W0'] - v['W0']) < 1e-3 and abs(r['g_s'] - v['gs']) < 1e-4), None)
+    return dict(status='PASS' if both else 'FAIL', values=dict(room_left=room, room_left_O3=roomO3, n_vacua=len(rows), both=len(both), best=best, both_list=sorted(both, key=lambda r: -(r['IN'] or 0))[:10], current=cur),
+                note=f'one D7 wall (room {room:.0f}, {roomO3:.2f} with the 7 O3s): {len(both)} window vacua fit both the tadpole and SERAPIS n_s'
+                     + (f'; best: N {best["N"]:.0f}, W0 {best["W0"]:.3g}, g_s {best["g_s"]:.4f}, n_s pull {best["ns_pull"]:+.1f}, board IN {best["IN"]}' if best else '')
+                     + (f'; the current vacuum (N {cur["N"]:.0f}) ' + ('fits' if cur['fit'] else 'does not fit') if cur else '') + ' - adopting one wall is a model choice for Danny')
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'reference model: blow-up inflation (not the lead inflaton)', d_C1), ('C1s', 'inflaton: SERAPIS at the solved volume', d_C1s), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('DE', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -792,7 +815,7 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('A4', 'Lambda (vacuum count)', d_A4), ('A5b', 'O3-plane candidates', d_A5b),
           ('H1', 'pulls and chi^2 of the Gaussian lights', d_H1),
           ('V1', 'volume tension probe (g_s 0.07-0.11)', d_V1),
-          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b), ('D2b', 'interacting DM fraction for S8', d_D2b), ('D1b', 'dark wall from r = v_D/v', d_D1b), ('B3b', '3-7 spectrum from RR tadpoles', d_B3b), ('A2b', 'Vafa count of all moduli + O7 parity', d_A2b), ('H1b', 'every board pull (chi^2)', d_H1b), ('T1', 'D3 tadpole vs SERAPIS n_s', d_T1),
+          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b), ('D2b', 'interacting DM fraction for S8', d_D2b), ('D1b', 'dark wall from r = v_D/v', d_D1b), ('B3b', '3-7 spectrum from RR tadpoles', d_B3b), ('A2b', 'Vafa count of all moduli + O7 parity', d_A2b), ('H1b', 'every board pull (chi^2)', d_H1b), ('T1', 'D3 tadpole vs SERAPIS n_s', d_T1), ('T1b', 'tadpole vs n_s with one D7 wall', d_T1b),
           ('CM', 'CubeMind research inbox', d_CM)]
 
 # C429: stages built in parallel modules (ufe_derive_tw: twisted moduli; ufe_derive_e3: E3 instantons)

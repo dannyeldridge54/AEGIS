@@ -108,3 +108,13 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   - They are massless at quadratic order by symmetry, whatever the OPE normalisation.
   - 6 quartic terms are allowed; their coefficients need 4-point twisted correlators.
   - Control: reproduces an untwisted D_aD_bW exactly.
+- **B2c E3 instantons: FAIL** (parallel agent; lock hashed before its run).
+  - The 18-field dP3 quiver has no arrow-reversing involution (0 even ignoring ranks), so the dP3 point cannot sit on the O7 in this phase.
+  - No E3 among 312 candidates (fractional, divisor, perfect-matching) lifts the massless quark: U(1)_5 charge rule plus zero modes.
+  - B2's E3 route is forbidden at the dP3 point. The Majorana N N term (B4) is undecided: it needs the O7 action on the divisors.
+  - Controls: the C^3/Z3 case of 0711.1316 (Ibanez-Uranga) is reproduced.
+- **T1b tadpole with one D7 wall: PASS.**
+  - With no mirror dark copy of the visible quiver (D1b showed the mirror fails anyway), room is 112 (113.75 with the 7 O3s).
+  - 3 window vacua fit both the tadpole and SERAPIS n_s. Best: N 100, W0 3.79, g_s 0.1065, n_s pull -0.1, board IN 107.
+  - The v2 vacuum (N 125) does not fit even then. A single-pass run's walker picks that N 100 vacuum.
+  - Adopting one wall is a model choice for Danny.
