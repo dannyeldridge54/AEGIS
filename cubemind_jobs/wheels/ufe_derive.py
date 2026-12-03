@@ -152,7 +152,7 @@ def d_E1(ctx):
     worst = max(x['sigma'] for x in tens.values()) if tens else 0
     st = 'PASS' if worst < 2 else ('EDGE' if worst < 3 else 'DATA')
     return dict(status=st, values=dict(lightest_field_GeV=m_light, H0_GeV=H0, quintessence_possible=m_light < 10 * H0, w0=-1, wa=0, tension=tens),
-                note=f'lightest solved field {m_light:.1e} GeV >> H0: no thawing field -> w = -1 (cosmological constant); vs DESI DR2 combinations '
+                note=f'lightest solved modulus {m_light:.1e} GeV >> H0: no thawing modulus -> w = -1 (cosmological constant; an axion quintessence would need an extra 4-cycle with tau ~ 42, not in the solved spectrum); vs DESI DR2 combinations '
                      + ', '.join(f'{k[10:]} {x["sigma"]} sigma' for k, x in tens.items()) + ' (data tension reported, nothing refit)')
 
 # ---------------------------------------------------------------- LENS track (labelled LENS; never PASS)
@@ -426,6 +426,41 @@ def d_B5(ctx):
     return dict(status='ESTIMATE', values=out, note='QCD axion candidates: ' + '; '.join(f'{k} f_a {x["f_a"]:.1e} GeV, PQ quality ' + ('ok' if x['quality_ok'] else 'SPOILED')
                 + f', relic needs theta ~ {x["theta_needed"]:.1e}' for k, x in out.items()) + ' (which axion couples to QCD needs the D7/D3 placement)')
 
+# ---------------------------------------------------------------- D1-D5: dark sector (PREREG_C427_D)
+def _board(ctx, prefixes):
+    L = ctx.get('board') or {}
+    return {k: v for k, v in L.items() if any(k.startswith(p) for p in prefixes)}
+_RANK = {'OUT': 3, 'FAIL': 3, 'EDGE': 2, 'IN': 1, None: 0}
+def _worst(d): return max(d.values(), key=lambda x: _RANK.get(x, 0)) if d else None
+def d_D1(ctx):
+    lt = _board(ctx, ('U48:', 'U57:'))
+    allin = bool(lt) and all(v == 'IN' for v in lt.values())
+    return dict(status='PASS' if allin else 'OPEN', values=dict(lights=lt),
+                note='r = v_D/v: both dP3 points share the soft scale, so r is set by the dark-side electroweak tuning (as unsolved as v itself); '
+                     f'board dark lights: {sum(v == "IN" for v in lt.values())} IN / {sum(v == "EDGE" for v in lt.values())} EDGE / {sum(v == "OUT" for v in lt.values())} OUT')
+def d_D2(ctx):
+    import regcache
+    R = regcache.load(); P = R['S8_Planck']; out = {}
+    for k in ('S8_DESY6', 'S8_KiDSLegacy'):
+        if k in R: out[k] = round((P[0] - R[k][0]) / math.hypot(P[1], R[k][1]), 2)
+    need = 1 - R['S8_DESY6'][0] / P[0]; lt = (ctx.get('board') or {}).get('U48:lensing_S8_DES')
+    st = {'IN': 'PASS', 'EDGE': 'EDGE', 'OUT': 'FAIL'}.get(lt, 'OPEN')
+    return dict(status=st, values=dict(LCDM_tension_sigma=out, suppression_needed=need, board_light=lt),
+                note=f'Planck LCDM vs ' + ', '.join(f'{k[3:]} {v} sigma' for k, v in out.items()) + f'; DES Y6 needs a {100 * need:.1f} % suppression of S8; '
+                     f'the dark-wall model (toy S8 formula, U48) reads {lt} - a dark-acoustic transfer function would replace the toy')
+def d_D3(ctx):
+    lt = _board(ctx, ('U57:',)); w = _worst(lt)
+    return dict(status={'IN': 'PASS', 'EDGE': 'EDGE', 'OUT': 'FAIL'}.get(w, 'OPEN'), values=dict(lights=lt, dials='dD_e, dD_a, dD_p, dD_h, knob_mgD, xi_D (dark-atom parameters, not derived)'),
+                note='small scales (dark atoms: cores, clusters, plasma): ' + ', '.join(f'{k[4:]} {v}' for k, v in lt.items()) + '; controlled by the dark-atom dials, none derived yet')
+def d_D4(ctx):
+    b8 = (ctx.get('B8') or {}).get('values') or d_B8(ctx)['values']
+    ok = b8['Lambda_hid'] < b8['M_s']
+    return dict(status='PASS' if ok else 'FAIL', values=b8, note=f'hidden condensate {b8["Lambda_hid"]:.1e} GeV vs M_s {b8["M_s"]:.1e} GeV (B8): ' + ('below' if ok else 'above') + ' the string scale')
+def d_D5(ctx):
+    lt = _board(ctx, ('U58:', 'U59:', 'U62:', 'U63:'))
+    return dict(status='DATA' if lt else 'OPEN', values=dict(lights=lt),
+                note='with the derived w = -1 (static thread) the rolling-field lights (' + ', '.join(f'{k} {v}' for k, v in lt.items()) + ') measure the same DESI-type data tension as E1')
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('E1', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -437,4 +472,5 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('A5', 'tadpoles, Freed-Witten, K-theory', d_A5), ('L5', 'LENS stepped growth (data)', d_L5), ('L6', 'LENS element vortex (data)', d_L6),
           ('B3', 'leptons from D7 states', d_B3),
           ('E2', 'lithium-7', d_E2), ('B4', 'neutrino masses (E3 seesaw)', d_B4), ('C3', 'matter asymmetry (Affleck-Dine)', d_C3),
-          ('B8', 'hidden-sector EFT validity', d_B8), ('B5', 'strong CP (QCD axion)', d_B5)]
+          ('B8', 'hidden-sector EFT validity', d_B8), ('B5', 'strong CP (QCD axion)', d_B5),
+          ('D1', 'dark wall r = v_D/v', d_D1), ('D2', 'S8 (lensing)', d_D2), ('D3', 'small scales (dark atoms)', d_D3), ('D4', 'hidden condensate scale', d_D4), ('D5', 'rolling-field lights vs w = -1', d_D5)]
