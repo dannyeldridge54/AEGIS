@@ -749,6 +749,33 @@ def d_H1b(ctx):
                 note=f'{dof} pulls (gl lights + unit outputs): chi^2 = {c2:.1f} for {dof} dof (p = {p:.2g}); largest |z|: ' + ', '.join(f'{k} {z:+.1f}' for k, z in top)
                      + f'; with the Spite lithium value instead: chi^2 = {c2s:.1f} (p = {ps:.2g})')
 
+# ---------------------------------------------------------------- T1: D3 tadpole vs SERAPIS n_s over every window vacuum (PREREG_C429_T1)
+def d_T1(ctx):
+    import ufe_engine as UE, field as FD, e2_vacuum as EV
+    cands = list(getattr(UE, 'LAST_CANDS', []) or getattr(sys.modules.get('__main__'), 'LAST_CANDS', []) or [])   # the engine may run as __main__
+    if not cands: return dict(status='OPEN', values={}, note='no walker candidates in this process (run the full pass)')
+    v = _vac(ctx); cwd = os.getcwd(); os.chdir(UE.ROOT)
+    try: g, dd, der, src, where, Fm = FD.wire(UE.LEAD_CAND, over={'W0': v['W0'], 'g_s': v['gs'], 'W0_from': 'flux'})
+    finally: os.chdir(cwd)
+    room = float(dd.get('room_left', 136)); rows = []; seen = set()
+    for c in cands:
+        k = (round(c['W0'], 4), round(c['g_s'], 5), c['N'])
+        if k in seen: continue
+        seen.add(k); Vol = float(EV.lvs_vol(c['W0'], c['g_s']))
+        try: pull = _serapis(Vol)['n_s']['pull']
+        except Exception: pull = None
+        rows.append(dict(N=c['N'], W0=c['W0'], g_s=c['g_s'], Vol=Vol, ns_pull=pull, tadpole_ok=c['N'] <= room, tadpole_ok_O3=c['N'] <= room + 1.75))
+    both = [r for r in rows if r['tadpole_ok'] and r['ns_pull'] is not None and abs(r['ns_pull']) <= 2]
+    tad = [r for r in rows if r['tadpole_ok']]; ns = [r for r in rows if r['ns_pull'] is not None and abs(r['ns_pull']) <= 2]
+    need_room = min((r['N'] for r in ns), default=None)
+    best_tad = min(tad, key=lambda r: abs(r['ns_pull']) if r['ns_pull'] is not None else 99, default=None)
+    st = 'PASS' if both else 'FAIL'
+    return dict(status=st, values=dict(room_left=room, n_vacua=len(rows), tadpole_ok=len(tad), ns_ok=len(ns), both=len(both), both_list=both[:10],
+                                       best_tadpole_ok=best_tad, smallest_N_with_ns_ok=need_room),
+                note=f'{len(rows)} window vacua: {len(tad)} fit the D3 tadpole (N <= {room:.0f} = 136 - 48 D7-wall budget), {len(ns)} fit SERAPIS n_s, {len(both)} fit both'
+                     + ('' if both else f'; the smallest N with a good n_s is {need_room:.0f} (needs {need_room - room:.0f} more D3 charge: a lighter D7-wall budget or a larger tadpole); '
+                        f'the tadpole-fitting vacua have n_s pulls ' + ', '.join(f'{r["ns_pull"]:+.1f}' if r['ns_pull'] is not None else 'n/a' for r in tad)))
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'reference model: blow-up inflation (not the lead inflaton)', d_C1), ('C1s', 'inflaton: SERAPIS at the solved volume', d_C1s), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('DE', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -765,5 +792,11 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('A4', 'Lambda (vacuum count)', d_A4), ('A5b', 'O3-plane candidates', d_A5b),
           ('H1', 'pulls and chi^2 of the Gaussian lights', d_H1),
           ('V1', 'volume tension probe (g_s 0.07-0.11)', d_V1),
-          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b), ('D2b', 'interacting DM fraction for S8', d_D2b), ('D1b', 'dark wall from r = v_D/v', d_D1b), ('B3b', '3-7 spectrum from RR tadpoles', d_B3b), ('A2b', 'Vafa count of all moduli + O7 parity', d_A2b), ('H1b', 'every board pull (chi^2)', d_H1b),
+          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b), ('D2b', 'interacting DM fraction for S8', d_D2b), ('D1b', 'dark wall from r = v_D/v', d_D1b), ('B3b', '3-7 spectrum from RR tadpoles', d_B3b), ('A2b', 'Vafa count of all moduli + O7 parity', d_A2b), ('H1b', 'every board pull (chi^2)', d_H1b), ('T1', 'D3 tadpole vs SERAPIS n_s', d_T1),
           ('CM', 'CubeMind research inbox', d_CM)]
+
+# C429: stages built in parallel modules (ufe_derive_tw: twisted moduli; ufe_derive_e3: E3 instantons)
+for _m in ('ufe_derive_tw', 'ufe_derive_e3'):
+    try:
+        _mod = __import__(_m); STAGES = STAGES[:-1] + [s for s in _mod.STAGES if s[0] not in {x[0] for x in STAGES}] + STAGES[-1:]   # keep CM last
+    except Exception: pass                                                # a broken parallel module never stops the engine

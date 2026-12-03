@@ -143,13 +143,14 @@ def data_chi2(W0, gs):
     return float(sum(p * p for _, k, _, p in terms if k == 'gauss') + pY * pY)
 
 CHI_LEAD = 72
+LAST_CANDS = []
 
 def board_cache_fn():
     """board-score cache, keyed by the board's own code + data fingerprint"""
     import hashlib, glob as _g
     fp = hashlib.sha1()
     for f in sorted([os.path.join(WH, 'data_registry.json'), os.path.join(WH, 'wheel_config.json')] + _g.glob(os.path.join(WH, '*.py'))):
-        if os.path.basename(f) in ('ufe_engine.py', 'ufe_display.py', 'ufe_derive.py', 'h1_pulls.py'): continue   # C428: only board code and data key the board cache
+        if os.path.basename(f) in ('ufe_engine.py', 'ufe_display.py', 'ufe_derive.py', 'h1_pulls.py') or os.path.basename(f).startswith('ufe_derive_'): continue   # C428: only board code and data key the board cache
         try: fp.update(open(f, 'rb').read())
         except Exception: pass
     return os.path.join(R2, 'checkpoints', f'board_scores_{fp.hexdigest()[:12]}.json')
@@ -168,6 +169,7 @@ def spin_many(keys, log=print, tag='board'):
 def walk_candidates(cands, log=print):
     """C416 candidate walker: every distinct window vacuum is spun on the board; rank = most IN, then fewest OUT, then smallest N.
     Board scores are cached per (W0, g_s) rounded and per board fingerprint, so reruns and new search rounds only walk what is new."""
+    global LAST_CANDS; LAST_CANDS = list(cands)                         # C429: every window vacuum, for T1
     from r2sys.checkpoint import stage
     import hashlib, glob as _g
     cache_fn = board_cache_fn()
