@@ -118,3 +118,12 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   - 3 window vacua fit both the tadpole and SERAPIS n_s. Best: N 100, W0 3.79, g_s 0.1065, n_s pull -0.1, board IN 107.
   - The v2 vacuum (N 125) does not fit even then. A single-pass run's walker picks that N 100 vacuum.
   - Adopting one wall is a model choice for Danny.
+
+## C429 dark-side reach, grab and press (3 Dec 2026)
+- **DGP** (PREREG_C429_DGP + DEVIATIONS D1-D3): reached 18 752 dark rank assignments, grabbed all 8 248 that fit the D7 room (41 distinct dark forces, all confining), 1 559 board spins.
+  FAIL: no copy lights every dark light IN. Best: SU(3) with 4 flavours at r = v_D/v = 1000, xi_D 0.1: 18 IN / 1 EDGE / 4 OUT (hand-set dark point: 5 OUT).
+  Danny's inverse hypothesis (dark scales below ours, r < 1): NOT SUPPORTED - best r < 1 has 8 OUT, best r >= 1 has 4 OUT; r 1e-3..0.1 sits at 9 OUT.
+- **DGP2** (PREREG_C429_DGP2): the two lights no copy fixes, over all 48 rail sets x 41 contents (1 468 of 1 968 spins returned; all 48 rail sets checked directly for both inputs).
+  - extra_radiation STRUCTURAL: it is the volume-modulus axion (dN_axion 0.47-1.43; limit <= 0.09). Needs a Giudice-Masiero z >= 4.1 with one Higgs pair - not derived.
+  - alpha_MZ STRUCTURAL and VISIBLE, not dark: alpha_EM^-1(M_Z) 83.6-87.7 vs 127.95 from the hypercharge running (k_Y 1.123). A D7 U(1) fix needs tau_Y ~ 83; the vacuum has tau_s 1.8, tau_b 1269 - no cycle of that size.
+  - Best full board: 26 OUT (lead master 27) with the master rails and the SU(3) n_f 4, r 1000 dark copy. Master unchanged (Danny decides).
