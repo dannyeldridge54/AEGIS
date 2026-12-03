@@ -335,7 +335,14 @@ def prefilter_pair(args):
     gs = 1 / tau.imag
     return (k, t0, tau0) if (np.abs(t).max() < 1.3 and 0.05 <= gs <= 0.3) else None
 
-def new_targets(seed, n=30):
+def _n_targets(n):
+    if n: return n
+    try:
+        import fleet; return fleet.budget()['targets_per_round']      # C424: breadth from the RAM budget
+    except Exception: return 30
+
+def new_targets(seed, n=None):
+    n = _n_targets(n)
     rng = np.random.default_rng(seed); out = []
     for _ in range(n):
         rad = rng.uniform(0, 0.9); t0 = rng.normal(size=4) + 1j * rng.normal(size=4); t0 = t0 / np.abs(t0).max() * rad
@@ -486,7 +493,8 @@ def run_batched(C, chunk=150, procs=None):
     with Pool(procs or os.cpu_count()) as pool: R = pool.map(batch_pipeline, chunks)
     return dict(n=sum(r['n'] for r in R), pre=sum(r['pre'] for r in R), hits=sum(r['hits'] for r in R), sols=[s for r in R for s in r['sols']])
 
-def targets_band(seed, gs_lo, gs_hi, n=40, rad_max=0.9):
+def targets_band(seed, gs_lo, gs_hi, n=None, rad_max=0.9):
+    n = _n_targets(n)
     """C416 focused targets: seeds spread over the moduli ball with Im tau in the band the board prefers"""
     rng = np.random.default_rng(seed); out = []
     for _ in range(n):

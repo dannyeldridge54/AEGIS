@@ -42,6 +42,16 @@ def detect():
     return info
 
 
+def budget():
+    """C424 RAM / VRAM budget: use up to UFE_RAM_GB (default 48) but never more than 85% of the RAM free at start; batch sizes and the
+    breadth of each search round scale with it (the heavy order-36 press stays sliced, so memory per worker stays bounded)"""
+    info = detect(); free = info.get('ram_free_gb') or 8.0
+    cap = min(float(os.environ.get('UFE_RAM_GB', 48)), 0.85 * free)
+    vram = info.get('vram_gb') or 0.0
+    return dict(ram_cap_gb=round(cap, 1), ram_free_gb=free, cores=info.get('cores'), gpu=info.get('gpu'),
+                cpu_chunk=int(max(120, min(1500, cap * 30))), gpu_chunk=int(max(2048, min(16384, vram * 1200))) if vram else 4096,
+                targets_per_round=int(max(30, min(240, cap * 5))))
+
 class Reach:
     """FP32 batched reach on xp (cupy on the card, numpy on the CPU): prefilter step + coarse Newton; returns seeds for the FP64 press"""
     def __init__(self, xp, order=12):
@@ -109,11 +119,12 @@ class Reach:
         return [keys[i] for i in idx_h[sel_h]], to(Xs[sel]).astype(np.float64), int(len(idx_h))
 
 
-def run_fleet(C, gpu_chunk=4096, cpu_chunk=120, log=print, force_xp=None):
+def run_fleet(C, gpu_chunk=None, cpu_chunk=None, log=print, force_xp=None):
     """C: {key: (t0, tau0, miss)} -> same result dict as EV.run_batched. The card (or the CPU) reaches chunk after chunk while the CPU pool presses
     the seeds of the previous chunks (apply_async: the conveyor)."""
     from multiprocessing import Pool
-    info = detect(); t0 = time.time()
+    info = detect(); t0 = time.time(); bud = budget()
+    gpu_chunk = gpu_chunk or bud['gpu_chunk']; cpu_chunk = cpu_chunk or bud['cpu_chunk']
     if force_xp is not None: xp = force_xp
     elif info.get('gpu'):
         import cupy as xp
@@ -130,6 +141,6 @@ def run_fleet(C, gpu_chunk=4096, cpu_chunk=120, log=print, force_xp=None):
             for b in range(0, len(kk), cpu_chunk): jobs.append(pool.apply_async(EV.press_seeds, ((kk[b:b + cpu_chunk], Xs[b:b + cpu_chunk]),)))
         R = [j.get() for j in jobs]
     out = dict(n=len(ks), pre=n_pre, hits=sum(r['hits'] for r in R), sols=[s for r in R for s in r['sols']])
-    out['fleet'] = dict(info, mode='card reach + cpu press' if force_xp is None else f'forced reach on {xp.__name__}', seeds=n_seed, press_workers=procs,
+    out['fleet'] = dict(info, budget=bud, mode='card reach + cpu press' if force_xp is None else f'forced reach on {xp.__name__}', seeds=n_seed, press_workers=procs,
                         reach_seconds=round(t_reach, 1), seconds=round(time.time() - t0, 1))
     return out
