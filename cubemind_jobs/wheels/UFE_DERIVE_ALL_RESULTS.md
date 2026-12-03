@@ -176,3 +176,10 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
 - **Dark photon mass (finding, not adopted):** for the dark SU(3) n_f 4 copies, 537 of 715 assignments have every dark U(1) anomalous -> Green-Schwarz / Stueckelberg
   mass ~ M_s (generic). That clears U57 plasma but turns U57 cores OUT (no light mediator, no self-interaction): net 0. A light dark photon (~keV) would clear plasma and
   keep cores (13 OUT), but nothing derives a keV mass: needs one of the 178 anomaly-free assignments plus a small Higgs/Stueckelberg mass - CONDITIONAL.
+- **RADFLAV** (ESTIMATE, PREREG_C429_RADFLAV): the light family at a dP singularity gets its mass from loops once the bulk breaks the local flavour U(1)
+  (1102.1973 sec. 6). Gravitino-dominated F-term (k = 1): m_rad ~ v/V = 174 GeV / 6.74e4 = **2.6 MeV**, vs m_d(M_Z) 2.9 MeV and m_u 1.27 MeV (chance P = 0.043):
+  SUGGESTIVE. k = 1/2 (670 MeV) and k = 3/2 (10 keV) miss. O(1) loop factors unknown; one number, not the 6 flavour lights. Next: the full loop computation
+  (gaugino + A-term + flavour-violating soft-mass diagrams of 1102.1973 sec. 6.3) on the lead's soft terms, for all three light masses.
+- **IGMF**: the blazar lower bound is robust (beam-plasma instabilities measured too slow, 2509.09040), so U61 needs a magnetogenesis mechanism; none in the model (BLOCKED).
+- **Dark copy U(1)**: the record's example copy (dP1 ranks [2,3,1,3]) has an anomalous dark U(1) (mixed anomalies -2, -2, 4) -> Stueckelberg mass ~ M_s:
+  then plasma IN, cores OUT (count unchanged at 14). Choosing among the 178 anomaly-free assignments keeps the massless-photon reading. Recorded, not changed.
