@@ -45,7 +45,7 @@ def _init():
 def _spin(job):
     import ufe_engine as UE, field as FD
     key, r, xi, over = job
-    try: L = FD.spin_field(UE.LEAD_CAND, quiet=True, over=dict(over, xi_D=xi))['L']
+    try: L = FD.spin_field(UE.LEAD_CAND, quiet=True, over=dict(over, xi_D=xi, dark_mismatch=None, vD_ratio=None))['L']   # DGP D1: stop the soft-scale block overwriting the dials
     except Exception as e: return key, r, xi, None, repr(e)[:120]
     dk = {k: v for k, v in L.items() if k.startswith(PRE)}
     return key, r, xi, dk, None
@@ -64,13 +64,18 @@ def d_DGP(ctx, procs=None):
     import multiprocessing as mp
     procs = procs or max(1, (os.cpu_count() or 2))
     res = []
-    with mp.get_context('spawn').Pool(procs, initializer=_init) as pool:
-        for x in pool.imap_unordered(_spin, jobs, chunksize=4): res.append(x)
+    _init()
+    with mp.get_context('fork').Pool(procs) as pool:                      # fork: workers inherit the loaded board (spawn hung on re-import)
+        for i, x in enumerate(pool.imap_unordered(_spin, jobs, chunksize=4)):
+            res.append(x)
+            if i % 100 == 99: print(f'[DGP] {i + 1}/{len(jobs)} spins', flush=True)
     rows = []
     for key, r, xi, dk, err in res:
         if dk is None: continue
         rows.append(dict(n_c=key[0], n_f=key[1], r=r, xi_D=xi, IN=sum(v == 'IN' for v in dk.values()), EDGE=sum(v == 'EDGE' for v in dk.values()),
                          OUT=sum(v == 'OUT' for v in dk.values()), bad={k: v for k, v in dk.items() if v != 'IN'}, dD_p=content[key]['pts'][r]['dD_p']))
+    ctl = [x for x in rows if (x['n_c'], x['n_f']) == (3, 6.0) and x['xi_D'] == 0.2 and x['r'] in (R_GRID[0], R_GRID[-1])]
+    if len(ctl) == 2 and ctl[0]['bad'] == ctl[1]['bad']: return dict(status='OPEN', values=dict(control=ctl), note='DGP control failed: the dark lights do not move with r (dials not reaching the board) - run void')
     sk = lambda x: (x['OUT'], -x['IN'], x['EDGE'])
     best = min(rows, key=sk); lo = [x for x in rows if x['r'] < 1]; hi = [x for x in rows if x['r'] >= 1]
     bl, bh = min(lo, key=sk), min(hi, key=sk)
