@@ -116,8 +116,63 @@ def d_DGP(ctx, procs=None):
                      f'pressed {len(rows)} board spins. Best: {fmt(best)}. Best with r < 1: {fmt(bl)}; best with r >= 1: {fmt(bh)}. Inverse hypothesis: {inv}'
                      + (f'; dark lights no grabbed copy fixes: {never}' if never else ''))
 
-STAGES = [('DGP', 'reach, grab and press on the dark side (+ inverse hypothesis)', d_DGP)]
+# ---------------------------------------------------------------- DGP2: the two lights no dark copy fixes (PREREG_C429_DGP2)
+TWO = ('U48:extra_radiation', 'U56:alpha_MZ')
+RAILS = [dict(nH_quiver=a, sfermion_channel=b, winding_running=c, dark_photon_plasma=e, p=p) for a in (0.0, 1.0) for b in (0.0, 1.0) for c in (0.0, 1.0) for e in (0.0, 1.0) for p in (0.5, 0.75, 1.0)]
+DARKP = ('U48:', 'U57:', 'U64:', 'U68:', 'U69:', 'U72:', 'U77:', 'U56:')
+
+def _spin_full(job):
+    import ufe_engine as UE, field as FD
+    i, rail, pt = job
+    over = dict(rail, xi_D=pt['xi_D'], dark_mismatch=None, vD_ratio=pt['r'], dD_p_set=pt['dD_p'])
+    try:
+        g, d, *_ = FD.wire(UE.LEAD_CAND, over=over); L = FD.spin_field(UE.LEAD_CAND, quiet=True, over=over)['L']
+        return i, L, dict(dN_axion=d.get('dN_axion'), alphaEM_inv_MZ=d.get('alphaEM_inv_MZ'), Vol=d.get('Vol'), m32=d.get('m32'), T_rh=d.get('T_rh'), seq_power=d.get('seq_power')), None
+    except Exception as e: return i, None, None, repr(e)[:160]
+
+def d_DGP2(ctx, dgp=None, procs=None):
+    import ufe_engine as UE, field as FD, moduli_dr as MD
+    import multiprocessing as mp
+    V = (ctx.get('DGP') or {}).get('values') or (json.load(open(dgp))['values'] if dgp else None)
+    if not V: return dict(status='OPEN', values={}, note='needs the DGP press')
+    pts = list(V['best_per_content'].values())
+    _init(); base = FD.spin_field(UE.LEAD_CAND, quiet=True)['L']; base_out = {k for k, v in base.items() if v == 'OUT'}
+    jobs = [(i, rail, pt) for i, (rail, pt) in enumerate((r_, p_) for r_ in RAILS for p_ in pts)]
+    res = []
+    with mp.get_context('fork').Pool(procs or os.cpu_count() or 2, initializer=_winit) as pool:
+        it = pool.imap_unordered(_spin_full, jobs, chunksize=1)
+        for k in range(len(jobs)):
+            try: res.append(it.next(timeout=300))
+            except mp.TimeoutError: pool.terminate(); break
+            if k % 200 == 199: print(f'[DGP2] {k + 1}/{len(jobs)} spins', flush=True)
+    rows = []
+    for i, L, d, err in res:
+        if L is None: continue
+        _, rail, pt = jobs[i]; out = {k for k, v in L.items() if v == 'OUT'}
+        rows.append(dict(rail=rail, dark=f"SU({pt['n_c']}) n_f {pt['n_f']:g} r {pt['r']:.3g} xi {pt['xi_D']}", OUT=len(out), IN=sum(v == 'IN' for v in L.values()),
+                         dark_OUT=sum(1 for k in out if k.startswith(DARKP) and k != 'U56:alpha_MZ'), two={k: L.get(k) for k in TWO}, new_out=sorted(out - base_out - set(TWO)), **(d or {})))
+    verdict = {}
+    for k in TWO:
+        fx = [r for r in rows if r['two'][k] == 'IN' and not r['new_out']]; ed = [r for r in rows if r['two'][k] in ('IN', 'EDGE')]
+        verdict[k] = dict(status='FIXED' if fx else ('EDGE' if ed else 'STRUCTURAL'), example=(fx or ed or [None])[0], range_dN=[min(r['dN_axion'] for r in rows), max(r['dN_axion'] for r in rows)] if k == TWO[0] else None,
+                          range_aEMinv=[min(r['alphaEM_inv_MZ'] for r in rows), max(r['alphaEM_inv_MZ'] for r in rows)] if k == TWO[1] else None)
+    best = min(rows, key=lambda r: (r['OUT'], r['dark_OUT'], -r['IN']))
+    b0 = min(rows, key=lambda r: abs(r['seq_power'] - 0.75) if r['seq_power'] else 9)
+    R = __import__('regcache').load(); N, sN = R['N_eff'][0], R['N_eff'][1]
+    z_need = math.sqrt(max(MD.pref(106.75) / max(N + 2 * sN - 3.044, 1e-6), 0.0) / 2)
+    gs = ((ctx.get('0.2') or {}).get('values') or {}).get('best', {}).get('g_s', 0.1065)
+    import ufe_derive as UD
+    tauY = (127.95 - best['alphaEM_inv_MZ']) / (2 * 0.25); tau_s = UD.tau_s(gs); tau_b = best['Vol'] ** (2 / 3)
+    st = 'PASS' if all(v['status'] == 'FIXED' for v in verdict.values()) else ('EDGE' if any(v['status'] != 'STRUCTURAL' for v in verdict.values()) else 'FAIL')
+    return dict(status=st, values=dict(spins=len(rows), base_OUT=len(base_out), verdict=verdict, best=best, z_needed_nH1=z_need, tauY_needed=tauY, tau_s=tau_s, tau_b=tau_b),
+                note=f'{len(rows)} full-board spins (48 rail sets x 41 dark contents): extra_radiation {verdict[TWO[0]]["status"]} (dN_axion {verdict[TWO[0]]["range_dN"][0]:.2f}-{verdict[TWO[0]]["range_dN"][1]:.2f}, '
+                     f'needs <= {N + 2 * sN - 3.044:.2f}; Giudice-Masiero z >= {z_need:.1f} with one Higgs pair would do it); alpha_MZ {verdict[TWO[1]]["status"]} (alpha_EM^-1 {verdict[TWO[1]]["range_aEMinv"][0]:.1f}-{verdict[TWO[1]]["range_aEMinv"][1]:.1f} vs 127.95; '
+                     f'a D7 U(1) would need tau_Y ~ {tauY:.0f} vs tau_s {tau_s:.1f}, tau_b {tau_b:.0f}). Best spin: {best["OUT"]} board OUT (lead master {len(base_out)}), rails {best["rail"]}, dark {best["dark"]}')
+
+STAGES = [('DGP', 'reach, grab and press on the dark side (+ inverse hypothesis)', d_DGP), ('DGP2', 'the two lights no dark copy fixes', d_DGP2)]
 
 if __name__ == '__main__':
+    if len(sys.argv) > 2 and sys.argv[2] == 'DGP2':
+        out = d_DGP2({}, dgp=sys.argv[3]); json.dump(out, open(sys.argv[1], 'w'), indent=1, default=str); print('DGP2JSON', out['status'], out['note']); sys.exit()
     out = d_DGP({}); json.dump(out, open(sys.argv[1] if len(sys.argv) > 1 else 'dgp.json', 'w'), indent=1, default=str)
     print('DGPJSON', out['status'], out['note'])
