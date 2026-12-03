@@ -1,0 +1,12 @@
+{
+ "sqrtVol": {
+  "score": 0.5193135975472445,
+  "p": 0.4716,
+  "replicated": false
+ },
+ "golden phi^2": {
+  "score": 0.5463867088889705,
+  "p": 0.55875,
+  "replicated": false
+ }
+}
