@@ -566,7 +566,7 @@ def teeth():
     res['T6_tandem_vacuum_to_board'] = (L1.get('U36:W0_explicit') == 'IN' and L0.get('U36:W0_explicit') != 'IN' and abs(d1.get('gs_m', 0) - 0.12) < 1e-12 and abs(d1.get('W0', 0) - 7.0) < 1e-12
                                          and goal_stage('G13/G26')(ctx)['values']['G13']['status'] != goal_stage('G13/G26')(ctx0)['values']['G13']['status'])
     # T7 plan coverage: every plan item has a stage
-    have = {sid for sid, _, _ in PLAN}; res['T7_plan_coverage'] = all(i in have for i in PLAN_ITEMS)
+    have = {sid for sid, _, _ in PLAN}; res['T7_plan_coverage'] = all(i in have for i in PLAN_ITEMS) and len(have) == len(PLAN)   # C428: stage ids unique
     # T8 dry runs give identical statuses (deterministic; checkpoints reused) -> the loop terminates on null
     a, _ = run_once(dry=True, only={'E1', '0.1', '0.6', '0.8'}, log=lambda *x: None); b, _ = run_once(dry=True, only={'E1', '0.1', '0.6', '0.8'}, log=lambda *x: None)
     res['T8_deterministic_null'] = diff(a, b) == {}
