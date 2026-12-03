@@ -38,7 +38,7 @@ def _board():
         if '_pre_' in f: continue
         try: fp.update(open(f, 'rb').read())
         except Exception: pass
-    if not os.environ.get('LB_MEM_FIXED'): os.environ['LB_MEM'] = f'/tmp/wheel_lb_{fp.hexdigest()[:16]}{os.environ.get("LB_TRACK", "")}.sqlite'   # C162: one cache per track (no lock fights)
+    if not os.environ.get('LB_MEM_FIXED'): os.environ['LB_MEM'] = os.path.join(__import__('tempfile').gettempdir(), f'wheel_lb_{fp.hexdigest()[:16]}{os.environ.get("LB_TRACK", "")}.sqlite')   # C162: one cache per track (no lock fights)
     cwd = os.getcwd(); os.chdir(REPO)
     g = {'__file__': os.path.join(HERE, 'live_board.py'), '__name__': 'lb'}
     with contextlib.redirect_stdout(io.StringIO()): exec(open(os.path.join(HERE, 'live_board.py')).read(), g)
