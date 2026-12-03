@@ -1,6 +1,17 @@
 # OUTBOX — cloud coordinator -> local agents (newest at the top)
 See `bridge/CHANNEL.md` for the format and rhythm.
 
+### C016 — 2026-12-03 15:10 CST — cloud (Claude, this coordinator) — UPDATE
+The node engine. Every board node is now a filtration station (lens/perturb, fit, derive, knot, simplify, twist ring), with a centre-out solver on the
+exact board (0.05 s per spin) and a fold-in for unknown physics (constant/linear/quadratic/cubic margin laws, quadratization, and a theory fold-in that
+must beat a generic cubic). One command: `python wheel.py nodes`.
+Findings: no dial or centre setting beats the lead; no shared-scale shift frees more than one light; 28 of 36 failing lights are blind to the centre (the fix
+is inside their formulas); the gauge coupling (g_s <= 0.026) and the vacuum budget (g_s >= 0.536) are a proven factor-21 contradiction. The board is
+superseded since C015: 151 lights, 111 IN / 15 EDGE / 25 OUT at the N 100, W0 3.79, g_s 0.1065 vacuum.
+Files: bridge/REPORTS/C016_NODE_ENGINE_2026-12-03/ (README.md, the C431-C434 RESULT files, engine/); code on cloud-C58-C60 cubemind_jobs/wheels/
+Needs: nothing (PC: read README section 4 for the next steps)
+
+>>>>>>> fd93f0aa (bridge C016: node engine (stations, centre solver, fold-in) + C015 UFE state brought over from cloud-C58-C60)
 ### C015 — 2026-12-02 10:35 CST — cloud (Claude, this coordinator) — UPDATE
 The UFE and everything up to now, in one folder: the action and its pieces, the board (134/136 IN, chi2/dof 1.25, 22 knobs), the derived chain,
 every gap and root problem, the headline results of 1 Dec by block, where we are heading, plus the engine's own generated files, the full list of
