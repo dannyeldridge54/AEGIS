@@ -132,6 +132,18 @@ def _board_worker(k):
     try: return k, board_score(W0, gs)
     except Exception as ex: return k, dict(IN=-1, EDGE=0, OUT=999, out=[repr(ex)[:80]])
 
+def data_chi2(W0, gs):
+    """C427 W2: chi^2 of the board's Gaussian data pulls (U4 solver terms) at a vacuum's C = chi/(4 (2 pi)^3 Vol)"""
+    import e2_vacuum as EV, field as FD
+    Vol = float(EV.lvs_vol(W0, gs)); C = CHI_LEAD / (4 * (2 * math.pi) ** 3 * Vol)
+    cwd = os.getcwd(); os.chdir(ROOT)
+    try:
+        terms, pY, pD = FD.WH._board()['_u4_raw'](C, 0.0)
+    finally: os.chdir(cwd)
+    return float(sum(p * p for _, k, _, p in terms if k == 'gauss') + pY * pY)
+
+CHI_LEAD = 72
+
 def board_cache_fn():
     """board-score cache, keyed by the board's own code + data fingerprint"""
     import hashlib, glob as _g
@@ -179,7 +191,11 @@ def walk_candidates(cands, log=print):
                 cache[k] = r
                 if i % 10 == 9 or i == len(todo) - 1:
                     json.dump(cache, open(cache_fn, 'w')); live(vacuum=dict(phase=f'board walk {i + 1}/{len(todo)} on {procs} workers'))
-    ranked = sorted(cands, key=lambda c: (-cache[f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}"]['IN'], cache[f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}"]['OUT'], c['N']))
+    key_ = lambda c: f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}"
+    top = min((-cache[key_(c)]['IN'], cache[key_(c)]['OUT']) for c in cands) if cands else None
+    for c in cands:                                                        # C427 W2 rule: Gaussian-pull chi^2 breaks ties at the top (PREREG_C427_W2_WALKER_RULE)
+        c['pull_chi2'] = data_chi2(c['W0'], c['g_s']) if (-cache[key_(c)]['IN'], cache[key_(c)]['OUT']) == top else None
+    ranked = sorted(cands, key=lambda c: (-cache[key_(c)]['IN'], cache[key_(c)]['OUT'], c['pull_chi2'] if c.get('pull_chi2') is not None else 1e30, c['N']))
     for c in ranked: c['board'] = {x: cache[f"{round(c['W0'], 2)}|{round(c['g_s'], 4)}"][x] for x in ('IN', 'EDGE', 'OUT')}
     log(f'[walker] {len(keys)} distinct (W0, g_s) points, {len(todo)} new board spins; best IN {ranked[0]["board"]["IN"]} OUT {ranked[0]["board"]["OUT"]}' if ranked else '[walker] no candidates')
     return ranked
