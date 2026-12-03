@@ -58,4 +58,80 @@ def d_B1(ctx):
             f'an E3 route needs tau ~ {need["up"]} (up) / {need["down"]} (down) vs tau_s {ts:.2f} of the solved vacuum (ESTIMATE)')
     return dict(status='PASS' if ok else 'FAIL', values=vals, note=note)
 
-STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1)]
+# ---------------------------------------------------------------- shared: the solved vacuum
+MP = 2.435e18
+def _vac(ctx):
+    b = ((ctx.get('0.2') or {}).get('values') or {}).get('best') or {}
+    W0, gs = b.get('W0', 2.107), b.get('g_s', 0.1126)
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(WH)), 'r2engine', 'lab')); sys.path.insert(0, '/home/claude/r2engine/lab')
+    try:
+        import e2_vacuum as EV; Vol = float(EV.lvs_vol(W0, gs))
+    except Exception:
+        ts = tau_s(gs); Vol = 3 * W0 * math.sqrt(ts) / (4 * 2 * math.pi) * math.exp(2 * math.pi * ts)
+    m32 = math.sqrt(gs / (8 * math.pi)) * W0 * MP / Vol
+    return dict(W0=W0, gs=gs, Vol=Vol, tau_s=tau_s(gs), m32=m32, m_vol=0.348 * m32 / math.sqrt(Vol), solved=bool(b))
+
+# ---------------------------------------------------------------- B2: flavour routes beyond the quiver (ESTIMATE; PREREG_C427_B2_C1_C2_A7)
+def d_B2(ctx):
+    import dimer as D
+    v = _vac(ctx); e3 = math.exp(-2 * math.pi * v['tau_s'])
+    zero = dict(up=1.3e-5, down=1.1e-3, lepton=2.9e-4)
+    arrows, T, _, _ = D.dp3(); p, m = T[0]; rng = np.random.default_rng(4272)
+    hv = (rng.normal(size=3) + 1j * rng.normal(size=3)) * 1e-4; fl = rng.normal(size=3) + 1j * rng.normal(size=3)
+    def m2m3(eps):
+        z = np.array([eps ** i for i in range(3) for _ in (0, 1)])            # right-quark node i gets wavefunction factor eps^i
+        rows = [f'c3_{k}' for k in range(3)] + [f'c4_{k}' for k in range(3)]; cols = [f'b{i}_{al}' for i in range(3) for al in (0, 1)]
+        M = np.zeros((6, 6), complex)
+        for sg, terms in ((1, p), (-1, m)):
+            for t in terms:
+                nm = [arrows[a][0] for a in t]; c = [x for x in nm if x.startswith('c')][0]; b = [x for x in nm if x.startswith('b')][0]; a = [x for x in nm if x.startswith('a')][0]
+                M[rows.index(c), cols.index(b)] += sg * (hv if a.endswith('3') else fl)[int(a[1])]
+        s = np.sort(np.linalg.svd(M * z[None, :], compute_uv=False)); return s[1] / s[2]
+    grid = np.logspace(0, -4, 81); curve = [(float(e), float(m2m3(e))) for e in grid]
+    need = {k: min(curve, key=lambda c: abs(math.log(c[1] / t)))[0] for k, t in TARGET_M2M3.items()}
+    hit = {k: abs(math.log(e3 / t)) <= math.log(10) for k, t in zero.items()}
+    vals = dict(e3_suppression=e3, tau_s=v['tau_s'], zero_mode_targets=zero, e3_within_x10=hit, kahler_eps_needed=need,
+                kahler_curve=curve[::10], label='ESTIMATE')
+    note = (f'E3 lift of the massless family: exp(-2 pi tau_s) = {e3:.1e} vs m_u/m_t 1.3e-5 (' + ('within x10' if hit['up'] else 'off') + '); '
+            f'Kahler route: wavefunction ratio per node eps = {need["up"]:.2g} (up) / {need["down"]:.2g} (down) gives the m2/m3 targets; '
+            'both routes need a computation of the E3 zero modes and the matter Kahler metric on a723 to become derived')
+    return dict(status='ESTIMATE', values=vals, note=note)
+
+# ---------------------------------------------------------------- C1: inflaton (blow-up inflation at the solved vacuum)
+def d_C1(ctx):
+    import blowup as BU, regcache
+    R = regcache.load(); As, (ns0, sns) = R['A_s'][0], R['n_s'][:2]
+    v = _vac(ctx); rows = []
+    for Ns in (50, 55):
+        for A in np.logspace(-3, 3, 13):
+            o = BU.observables(v['Vol'], v['W0'], Nstar=Ns, npts=20000, gs=v['gs'], A=float(A))
+            if o: rows.append(dict(N=Ns, A=float(A), As_ratio=o['A_s'] / As, n_s=o['n_s'], r=o['r']))
+    ok = any(abs(math.log(r_['As_ratio'])) <= math.log(3) and abs(r_['n_s'] - ns0) <= 2 * sns for r_ in rows)
+    vol_need = None
+    for Vol in np.logspace(math.log10(v['Vol']), 7.5, 25):
+        o = BU.observables(float(Vol), v['W0'], Nstar=55, npts=20000, gs=v['gs'], A=1.0)
+        if o and o['A_s'] / As <= 1.0: vol_need = dict(Vol=float(Vol), n_s=o['n_s'], r=o['r']); break
+    q = [r_['As_ratio'] for r_ in rows]; ns = [r_['n_s'] for r_ in rows]
+    vals = dict(Vol=v['Vol'], W0=v['W0'], g_s=v['gs'], grid=rows, As_ratio_range=[min(q), max(q)] if q else None, n_s_range=[min(ns), max(ns)] if ns else None,
+                n_s_pull=(min(ns, key=lambda x: abs(x - ns0)) - ns0) / sns if ns else None, vol_needed_for_COBE=vol_need)
+    note = (f'blow-up inflation at the solved Vol {v["Vol"]:.3g}: A_s/A_s,obs {min(q):.3g}-{max(q):.3g}, n_s {min(ns):.4f}-{max(ns):.4f} '
+            f'({vals["n_s_pull"]:+.1f} sigma vs 0.9728), r ~ {rows[0]["r"]:.1e}; COBE would need Vol ~ {vol_need["Vol"]:.2g}' if q and vol_need else 'no slow-roll solution on the grid')
+    return dict(status='PASS' if ok else 'FAIL', values=vals, note=note + ('' if ok else ' -> this vacuum cannot be the blow-up inflaton; inflation must sit on another sector (fibre needs a D^2 = 0 divisor: absent on the fold)'))
+
+# ---------------------------------------------------------------- C2: reheating + moduli problem
+def d_C2(ctx):
+    v = _vac(ctx); m = v['m_vol']; G = m ** 3 / (4 * math.pi * MP ** 2); T = (90 / (math.pi ** 2 * 106.75)) ** 0.25 * math.sqrt(G * MP)
+    ok = T > 5e-3 and v['m32'] > 3e4
+    return dict(status='PASS' if ok else 'FAIL', values=dict(m_vol_GeV=m, m32_GeV=v['m32'], Gamma_GeV=G, T_decay_GeV=T),
+                note=f'lightest modulus {m:.2g} GeV decays at T ~ {T:.2g} GeV (> 5 MeV: no cosmological moduli problem); m_3/2 {v["m32"]:.2g} GeV (> 30 TeV: no gravitino problem)')
+
+# ---------------------------------------------------------------- A7: control of the expansion at the point
+def d_A7(ctx):
+    v = _vac(ctx); c = dict(inv_vol_23=v['Vol'] ** (-2 / 3), g_s=v['gs'], e3=math.exp(-2 * math.pi * v['tau_s']), tau_s=v['tau_s'])
+    base = c['inv_vol_23'] < 0.1 and c['g_s'] < 0.3 and c['e3'] < 0.1
+    st = ('EDGE' if c['tau_s'] < 3 else 'PASS') if base else 'FAIL'
+    return dict(status=st, values=c, note=f'1/Vol^(2/3) {c["inv_vol_23"]:.1e}, g_s {c["g_s"]:.3f}, exp(-2 pi tau_s) {c["e3"]:.1e} all small; '
+                f'tau_s = {c["tau_s"]:.2f}' + (' < 3: alpha\' and loop corrections on the small cycle are not parametrically small' if c['tau_s'] < 3 else ''))
+
+STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
+          ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7)]
