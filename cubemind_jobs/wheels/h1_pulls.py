@@ -12,5 +12,7 @@ def gl(z):
     tid = t.get('id') if loop else 'line%d' % fr.lineno
     rec.append((fr.function + ':' + str(tid), float(z))); return old(z)
 G['gl'] = gl
-r = FD.spin_field(UE.LEAD_CAND, quiet=True, over={'W0': W0, 'g_s': gs, 'W0_from': 'flux'})
-print('H1JSON' + json.dumps(dict(pulls=rec, n_lights=len(r['L']))))
+g_, d_, der_, src_, where_, F_ = FD.wire(UE.LEAD_CAND, over={'W0': W0, 'g_s': gs, 'W0_from': 'flux'})
+Lx, o = FD.WH._lights(g_, d_)
+unit_pulls = {u.split()[0] + ':' + k: float(x) for u, v in o.items() for k, x in v.items() if (k.startswith('pull') or k.endswith('_pull')) and isinstance(x, (int, float)) and x == x}
+print('H1JSON' + json.dumps(dict(pulls=rec, n_lights=len(Lx), unit_pulls=unit_pulls)))

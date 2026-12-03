@@ -728,6 +728,27 @@ def d_A2b(ctx):
                 note=f'Vafa count (control passed: h21 {h21}, h11 {h11}, chi {2 * (h11 - h21)}, 43 untwisted / 36 sigma-even reproduced): {len(tws)} twisted moduli from sectors '
                      f'{sorted({x["sector"] for x in tws})}, {ev} of them sigma-even -> kept by the orientifold and not in the period series; their masses need the twisted-sector periods')
 
+# ---------------------------------------------------------------- H1b: every pull the board computes (PREREG_C428_H1b)
+def d_H1b(ctx):
+    import subprocess
+    from scipy.stats import chi2 as X2
+    v = _vac(ctx)
+    p_ = subprocess.run([sys.executable, os.path.join(WH, 'h1_pulls.py'), repr(v['W0']), repr(v['gs'])], capture_output=True, text=True, timeout=3000, env=dict(os.environ, LB_TRACK=f'_h1b_{os.getpid()}'))
+    line = [l for l in p_.stdout.splitlines() if l.startswith('H1JSON')]
+    if not line: return dict(status='FAIL', values=dict(stderr=p_.stderr[-600:]), note='H1b helper failed')
+    J = json.loads(line[-1][6:]); P = {}
+    for f, z in J['pulls']: P.setdefault('gl:' + f, z)
+    for k, z in J.get('unit_pulls', {}).items(): P[k] = z
+    for dup in ('U4:pull_running_ACT', 'U4:pull_theta12_JUNO'): P.pop(dup, None)          # already counted through gl (running, theta12)
+    spite = P.pop('U44:pull_BBN_elements_Li7H', None)
+    zs = [z for z in P.values()]; c2 = float(sum(z * z for z in zs)); dof = len(zs); p = float(X2.sf(c2, dof))
+    c2s = c2 - P.get('U44:pull_BBN_elements_Li7H_with_stellar_diffusion', 0) ** 2 + (spite or 0) ** 2; ps = float(X2.sf(c2s, dof))
+    top = sorted(P.items(), key=lambda kv: -abs(kv[1]))[:4]
+    st = 'PASS' if p > 0.05 else ('EDGE' if p > 0.003 else 'FAIL')
+    return dict(status=st, values=dict(pulls=P, chi2=c2, dof=dof, p=p, chi2_spite=c2s, p_spite=ps),
+                note=f'{dof} pulls (gl lights + unit outputs): chi^2 = {c2:.1f} for {dof} dof (p = {p:.2g}); largest |z|: ' + ', '.join(f'{k} {z:+.1f}' for k, z in top)
+                     + f'; with the Spite lithium value instead: chi^2 = {c2s:.1f} (p = {ps:.2g})')
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'reference model: blow-up inflation (not the lead inflaton)', d_C1), ('C1s', 'inflaton: SERAPIS at the solved volume', d_C1s), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('DE', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -744,5 +765,5 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('A4', 'Lambda (vacuum count)', d_A4), ('A5b', 'O3-plane candidates', d_A5b),
           ('H1', 'pulls and chi^2 of the Gaussian lights', d_H1),
           ('V1', 'volume tension probe (g_s 0.07-0.11)', d_V1),
-          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b), ('D2b', 'interacting DM fraction for S8', d_D2b), ('D1b', 'dark wall from r = v_D/v', d_D1b), ('B3b', '3-7 spectrum from RR tadpoles', d_B3b), ('A2b', 'Vafa count of all moduli + O7 parity', d_A2b),
+          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b), ('D2b', 'interacting DM fraction for S8', d_D2b), ('D1b', 'dark wall from r = v_D/v', d_D1b), ('B3b', '3-7 spectrum from RR tadpoles', d_B3b), ('A2b', 'Vafa count of all moduli + O7 parity', d_A2b), ('H1b', 'every board pull (chi^2)', d_H1b),
           ('CM', 'CubeMind research inbox', d_CM)]
