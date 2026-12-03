@@ -253,9 +253,102 @@ def d_JGP(ctx, procs=None, K=8, ck=None):
                 note=f'grabbed {len(vacs)} tadpole-eligible vacua x {len(content)} dark contents x {len(R_GRID)} dark scales = {len(jobs)} joint points ({len(rows)} spun); '
                      f'pressed the best {len(pressed)}. Top: ' + fmt(top) + f'. Same vacuum as the scalar side alone: {same_vac}; same dark copy as the dark side alone: {same_dark}')
 
-STAGES = [('DGP', 'reach, grab and press on the dark side (+ inverse hypothesis)', d_DGP), ('DGP2', 'the two lights no dark copy fixes', d_DGP2), ('JGP', 'both sides at once: scalar field x dark field', d_JGP)]
+# ---------------------------------------------------------------- JGP2: the sides wired through the bulk and the flux (PREREG_C429_JGP2)
+def ties(vac, c, r, lead_gs=0.1065, lead_vol=None):
+    import darkmirror as DM, scales
+    nc, nf = c['n_c'], c['n_f']; nU1 = min(c['U1']); b0 = (11 * nc - 2 * nf) / 3
+    if b0 <= 0: return None
+    import ufe_derive as UD
+    vol = UD._vol_lvs(vac['W0'], vac['g_s']); lead_vol = lead_vol or UD._vol_lvs(3.7894692544082362, lead_gs)
+    ainvD = 39.86 * lead_gs / vac['g_s']                                          # T2
+    D = DM.dilations(r)
+    lam = D['Lambda_dark'] * math.exp(-2 * math.pi * (ainvD / b0 - 39.86 / 7)) * scales.MS(vol, vac['g_s']) / scales.MS(lead_vol, lead_gs)
+    dDp = max(lam / D['Lambda_vis'] * 0.938, (2 * DM.MQ['u'] + DM.MQ['d']) * r) / 0.938
+    NgD = nc * nc - 1 + nU1; aV = 1 / 39.86; aD = 1 / ainvD                     # T1
+    Gv = 2 * 1 * 1 + 12 * (aV / (4 * math.pi)) ** 2; Gd = NgD * (aD / (4 * math.pi)) ** 2; B = Gd / Gv
+    gD = 2 * NgD + 7 / 8 * 4 * nc * nf; xi = (B * 106.75 / gD) ** 0.25
+    return dict(dD_p=dDp, xi_D=xi, B=B, ainvD=ainvD, Lambda_D=lam, Vol=vol)
+
+def _spin_joint2(job):
+    import ufe_engine as UE, field as FD
+    i, vac, key, r, t = job
+    over = dict(W0=vac['W0'], g_s=vac['g_s'], W0_from='flux', vD_ratio=r, dD_p_set=t['dD_p'], xi_D=t['xi_D'], dark_mismatch=None)
+    try: L = FD.spin_field(UE.LEAD_CAND, quiet=True, over=over)['L']
+    except Exception as e: return i, None, repr(e)[:120]
+    out = [k for k, v in L.items() if v == 'OUT']
+    return i, dict(OUT=len(out), IN=sum(v == 'IN' for v in L.values()), dark_OUT=sum(1 for k in out if k.startswith(DARKP) and k != 'U56:alpha_MZ'), outs=sorted(out)), None
+
+def d_JGP2(ctx, procs=None, K=8, ck=None):
+    import ufe_derive as UD, collections
+    import multiprocessing as mp
+    vacs = eligible_vacua(); _, grabbed, content = reach_grab()
+    jobs = []; vetoed = 0
+    for vac in vacs:
+        for key, c in sorted(content.items()):
+            if vac['N'] + min(c['D7']) > 112: vetoed += len(R_GRID); continue      # T3
+            for r in R_GRID:
+                t = ties(vac, c, r)
+                if t: jobs.append((len(jobs), vac, key, r, t))
+    ck = ck or os.path.join(WH, 'jgp2_spins.jsonl'); done = {}
+    if os.path.exists(ck):
+        for l in open(ck): i, x = json.loads(l); done[i] = x
+    todo = [j for j in jobs if j[0] not in done]
+    print(f'[JGP2] {len(vacs)} vacua x {len(content)} contents x {len(R_GRID)} r: {len(jobs)} allowed, {vetoed} removed by the shared D7 budget; {len(done)} from the checkpoint', flush=True)
+    _init()
+    with mp.get_context('fork').Pool(procs or os.cpu_count() or 2, initializer=_winit) as pool, open(ck, 'a') as fo:
+        it = pool.imap_unordered(_spin_joint2, todo, chunksize=1)
+        for n in range(len(todo)):
+            try: i, x, err = it.next(timeout=300)
+            except mp.TimeoutError: pool.terminate(); break
+            if x is not None: done[i] = x; fo.write(json.dumps([i, x]) + '\n')
+            if n % 2000 == 1999: fo.flush(); print(f'[JGP2] {n + 1}/{len(todo)}', flush=True)
+    rows = []
+    for i, x in done.items():
+        _, vac, key, r, t = jobs[i]; rows.append(dict(x, N=vac['N'], W0=vac['W0'], g_s=vac['g_s'], n_c=key[0], n_f=key[1], r=r, dD_p=t['dD_p'], xi_D=t['xi_D'], B=t['B']))
+    O = np.array([x['OUT'] for x in rows], float); vk = [(round(x['W0'], 6), round(x['g_s'], 6)) for x in rows]; dk = [(x['n_c'], x['n_f'], x['r']) for x in rows]
+    vm = collections.defaultdict(list); dm = collections.defaultdict(list)
+    for v, d, o in zip(vk, dk, O): vm[v].append(o); dm[d].append(o)
+    pred = np.array([np.mean(vm[v]) + np.mean(dm[d]) - O.mean() for v, d in zip(vk, dk)]); resid = float(np.sqrt(np.mean((O - pred) ** 2)))
+    lights = sorted({k for x in rows for k in x['outs']}); both = []
+    for L in lights:
+        gv = collections.defaultdict(set); gd = collections.defaultdict(set)
+        for x, v, d in zip(rows, vk, dk): gv[d].add(L in x['outs']); gd[v].add(L in x['outs'])
+        if any(len(s) > 1 for s in gv.values()) and any(len(s) > 1 for s in gd.values()): both.append(L)
+    sk = lambda x: (x['OUT'], x['dark_OUT'], -x['IN'])
+    rows.sort(key=sk); pick = []; per = {}
+    for x in rows:
+        v = (round(x['W0'], 6), round(x['g_s'], 6))
+        if per.get(v, 0) >= 2: continue
+        per[v] = per.get(v, 0) + 1; pick.append(x)
+        if len(pick) >= K: break
+    pressed = []
+    for j, x in enumerate(pick):
+        cx = {'0.2': {'values': {'best': dict(W0=x['W0'], g_s=x['g_s'], N=x['N'])}}, '_track': f'jgp2{j}', '_over': dict(vD_ratio=x['r'], dD_p_set=x['dD_p'], xi_D=x['xi_D'], dark_mismatch=None)}
+        r_ = {k: v for k, v in x.items() if k != 'outs'}
+        try: r_['ns_pull'] = UD.d_C1s(cx)['values']['n_s']['pull']
+        except Exception: r_['ns_pull'] = None
+        try: h = UD.d_H1b(cx)['values']; r_.update(chi2=h['chi2'], dof=h['dof'], p=h['p'])
+        except Exception: r_.update(chi2=None, p=None)
+        try: r_['eta_B'] = UD.d_C3b(cx)['values']['eta_B_max']
+        except Exception: r_['eta_B'] = None
+        try: r_['uplift'] = UD.d_A6(cx)['status']
+        except Exception: r_['uplift'] = None
+        r_['hard'] = sum([r_.get('ns_pull') is not None and abs(r_['ns_pull']) <= 2, (r_.get('p') or 0) > 0.05, r_.get('uplift') == 'PASS', (r_.get('eta_B') or 0) >= 6.1e-10 / 3])
+        pressed.append(r_); print(f"[JGP2] pressed {j + 1}/{len(pick)}: N {x['N']:.0f} W0 {x['W0']:.3g} g_s {x['g_s']:.4f} SU({x['n_c']}) n_f {x['n_f']:g} r {x['r']:.3g} xi {x['xi_D']:.3f}: OUT {x['OUT']}, chi2 {r_.get('chi2')}, hard {r_['hard']}", flush=True)
+    top = max(pressed, key=lambda r: (r['hard'], -(r.get('chi2') or 1e9), -r['OUT']))
+    st = 'PASS' if top['hard'] == 4 and top['OUT'] < 27 else ('EDGE' if top['hard'] >= 3 else 'FAIL')
+    fmt = lambda r: f"N {r['N']:.0f} W0 {r['W0']:.3g} g_s {r['g_s']:.4f} + SU({r['n_c']}) n_f {r['n_f']:g} r {r['r']:.3g} (xi_D {r['xi_D']:.3f} from the reheating split): board OUT {r['OUT']} (dark {r['dark_OUT']}), n_s {None if r.get('ns_pull') is None else round(r['ns_pull'], 1)} sigma, chi2 {None if r.get('chi2') is None else round(r['chi2'], 1)}/{r.get('dof')}, hard {r['hard']}/4"
+    return dict(status=st, values=dict(points=len(jobs), vetoed_by_budget=vetoed, spun=len(rows), additive_residual=resid, lights_reading_both_sides=both,
+                                       reach_top=[{k: v for k, v in x.items() if k != 'outs'} for x in rows[:20]], pressed=pressed, top=top, top_outs=next(x['outs'] for x in rows if x is pick[pressed.index(top)]),
+                                       xi_range=[min(x['xi_D'] for x in rows), max(x['xi_D'] for x in rows)]),
+                note=f'{len(jobs)} wired joint points ({vetoed} removed by the shared D7 budget), {len(rows)} spun; additive residual {resid:.3f} (0 = the sides do not touch); '
+                     f'{len(both)} lights read both sides; xi_D from the reheating split {min(x["xi_D"] for x in rows):.3f}-{max(x["xi_D"] for x in rows):.3f}. Top: ' + fmt(top))
+
+STAGES = [('DGP', 'reach, grab and press on the dark side (+ inverse hypothesis)', d_DGP), ('DGP2', 'the two lights no dark copy fixes', d_DGP2), ('JGP', 'both sides at once: scalar field x dark field', d_JGP), ('JGP2', 'both sides wired through the bulk and the flux', d_JGP2)]
 
 if __name__ == '__main__':
+    if len(sys.argv) > 2 and sys.argv[2] == 'JGP2':
+        out = d_JGP2({}, ck=sys.argv[3]); json.dump(out, open(sys.argv[1], 'w'), indent=1, default=str); print('JGP2JSON', out['status'], out['note']); sys.exit()
     if len(sys.argv) > 2 and sys.argv[2] == 'JGP':
         S = json.load(open(UE_STATUS)) if (UE_STATUS := os.path.join(WH, 'ufe_status.json')) and os.path.exists(UE_STATUS) else {}
         out = d_JGP({'0.2': (S.get('items') or {}).get('0.2') or {}}, ck=sys.argv[3]); json.dump(out, open(sys.argv[1], 'w'), indent=1, default=str); print('JGPJSON', out['status'], out['note']); sys.exit()
