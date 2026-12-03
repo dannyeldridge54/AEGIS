@@ -529,6 +529,7 @@
    "s2t13": -1.4541645538939976e-13,
    "s2t23": -9.50572953684059e-12
   },
-  "note": "C429 M8: one blow-up r per sector (H-3E); 29 params > 15 anchors: FITTED, non-predictive; locked ordering r_u<r_d<r_e FAILS (r_d 0.0068 < r_u 0.0098)"
+  "note": "C429 M8: one blow-up r per sector (H-3E); 29 params > 15 anchors: FITTED, non-predictive; locked ordering r_u<r_d<r_e FAILS (r_d 0.0068 < r_u 0.0098)",
+  "predictive": false
  }
 }

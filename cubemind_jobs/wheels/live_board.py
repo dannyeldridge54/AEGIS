@@ -668,7 +668,8 @@ def u42(fermion_model, Vol=1.0, knob_eps_up=0.0, knob_q_up=0.0, knob_eps_down=0.
     m = {1: 'M1', 2: 'M2', 3: 'M3', 4: 'M4', 5: 'M5', 7: 'M7', 8: 'M8'}.get(int(round(fermion_model))); f = R.get(m)   # C429: 7 = SM-at-dP3 fitted texture
     if not R.get('control', {}).get('PASS') or not f: return dict(chi2_f=-1.0, k_f=-1.0, delta_CP_nu=0.0, **{x: L['EDGE'] for x in ('light_nu_CP', 'light_fcontrol', 'light_up_masses', 'light_down_masses', 'light_lepton_masses', 'light_b_tau', 'light_CKM', 'light_nu_split', 'light_PMNS')})
     P = f['pulls']; worst = lambda ks: max(abs(P[k]) for k in ks)
-    lt = lambda w: L['IN'] if w <= 2 else (L['EDGE'] if w <= 3 else L['OUT'])
+    _sat = f.get('k', 0) >= len(P) or f.get('predictive') is False   # C430 REFFIX R8: a saturated / non-predictive fit cannot turn a light IN
+    lt = lambda w: (L['EDGE'] if w <= 3 else L['OUT']) if _sat else (L['IN'] if w <= 2 else (L['EDGE'] if w <= 3 else L['OUT']))
     import sys as _s; _s.path.insert(0, HERE); import fermion as _F, numpy as _np
     _Yu, _Yd, _Ye, _mn = _F.build(m, _np.array(f['x'])); _Ue = _F.svd_asc(_Ye)[0]; _Un = _F.svd_asc(_mn)[0]
     _dcp = math.degrees(_F.angles(_Ue.conj().T @ _Un)[3]); _dcp = (_dcp + 180) % 360 - 180
@@ -759,8 +760,9 @@ rows = [
  ('U60 the last reheating: volume modulus split + axion dark radiation (C186)', E('U60', ['m32', 'Vol', 'T_rh', 'knob_zGM', 'knob_zD', 'seq_power', 'quiver_higgs', 'nH_quiver', 'sfermion_channel', 'dark_higgs_pairs'], ['m_taub', 'T_d_moduli', 'dN_axion', 'dark_split', 'z_needed', 'zD_ratio_needed', 'nH_used', 'c_sf', 'c0_sf', 'light_moduli_axionDR', 'light_moduli_split', 'light_moduli_last'], __import__('moduli_dr').u60), 'OPEN'),
  ('U61 sky backgrounds: FIRAS, magnetic fields, optical glow (C189)', E('U61', ['m32', 'Vol', 'T_rh', 'knob_zGM', 'knob_B', 'seq_power', 'quiver_higgs', 'nH_quiver', 'sfermion_channel'], ['T_d_vs_mu_era', 'B_today_G', 'axion_energy_nW', 'FIRAS_mu_limit', 'FIRAS_y_limit', 'COB_excess_room_nW', 'light_FIRAS', 'light_IGMF'], u61), 'OPEN'),
  ('U62 DESI DR2 dark energy, three SN sets (C189)', E('U62', ['w0_thread', 'wa_thread'], ['desi_sigma_DESY5', 'desi_sigma_PantheonP', 'desi_sigma_Union3', 'light_desi_dark_energy'], u62), 'OPEN'),
- ('U83 partial dark copy: dark atoms, cores, plasma, pi0 lifetime (C429 agent K)', E('U83', ['dD_h', 'dD_p', 'xi_D', 'M_s_in', 'dark_U1_massless', 'knob_etaD'], list(__import__('u57p').u83(3000.0, 3460.0, 0.075, 3e15)), lambda dD_h, dD_p, xi_D, M_s_in, dark_U1_massless, knob_etaD: __import__('u57p').u83(dD_h, dD_p, xi_D, M_s_in, dark_U1_massless, knob_etaD)), 'OPEN'),
+ ('U83 partial dark copy: dark atoms, cores, plasma, dark pions (C429 agent K + C430 agent P)', E('U83', ['dD_h', 'dD_p', 'xi_D', 'M_s_in', 'dark_U1_massless', 'knob_etaD', 'dark_qD_set'], list(__import__('u57pp').u83r(3000.0, 3460.0, 0.075, 3e15)), __import__('u57pp').u83r), 'OPEN'),
  ('U84 neutrino scale, SM at dP3 (LVS Weinberg operator; C430 agent N)', E('U84', ['M_s_in', 'm32', 'Vol', 'gs_m'], ['m3_eV', 'Lambda_CC', 'Vol_needed_CC', 'S_inst_needed', 'light_nu_osc_scale'], lambda M_s_in, m32, Vol, gs_m: {k: v for k, v in __import__('u40sm').u40_sm(M_s_in, m32, Vol, gs_m).items() if k in ('m3_eV', 'Lambda_CC', 'Vol_needed_CC', 'S_inst_needed', 'light_nu_osc_scale')}), 'OPEN'),
+ ('U85 coupled-field growth: S8 and the CMB coupling bound (C430 agent S)', E('U85', ['coupled_beta', 'dd_slope_used'], ['S8_coupled', 'light_S8_coupled', 'light_beta_CMB'], lambda coupled_beta, dd_slope_used: __import__('s8c').u85(coupled_beta, dd_slope_used)), 'OPEN'),
  ('U65 blow-up inflation reference lens (C224, not counted)', E('U65', ['m32', 'Vol', 'gs_m', 'chi'], ['blowup_As_ratio', 'blowup_ns', 'blowup_r', 'light_blowup_cobe', 'light_blowup_ns'], __import__('blowup').u65), 'OPEN'),
  ('U69 dark-baryon indirect detection (C288)', E('U69', ['dD_p'], ['pann', 'pann_exponent', 'r_sym', 'margin_indirect_detection', 'light_indirect_detection'], u69), 'OPEN'),
  ('U72 Lyman-alpha reach of the dark acoustic scale (C284)', E('U72', ['dD_a', 'dD_e', 'dD_p', 'xi_D'], ['dark_rec_T_GeV', 'dao_kD_Mpc', 'light_lyman_alpha'], u72), 'OPEN'),
@@ -830,7 +832,7 @@ for name, spec, status in rows:
 for k, (v, _) in DIALS.items(): B.set(**{k: v})
 B.set(H_INF=KC.H_INF, Ginf=decays.GINF)
 mem = M.WheelMemory(os.environ.get('LB_MEM', os.path.join(HERE, 'live_board.sqlite')))
-epochs = {'U84': 4, 'U83': 6, 'U82': 0, 'U81': 3, 'U80': 6, 'U79': 0, 'U77': 1, 'U76': 4, 'U69': 13, 'U72': 13, 'U68': 13, 'U67': 4, 'U75': 4, 'U66': 4, 'U70': 6, 'U73': 6, 'U74': 6, 'U65': 1, 'U64': 2, 'U63': 6, 'U62': 6, 'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
+epochs = {'U85': 6, 'U84': 4, 'U83': 6, 'U82': 0, 'U81': 3, 'U80': 6, 'U79': 0, 'U77': 1, 'U76': 4, 'U69': 13, 'U72': 13, 'U68': 13, 'U67': 4, 'U75': 4, 'U66': 4, 'U70': 6, 'U73': 6, 'U74': 6, 'U65': 1, 'U64': 2, 'U63': 6, 'U62': 6, 'U61': 6, 'U60': 2, 'U59': 6, 'U58': 6, 'U57': 6, 'U56': 4, 'U55': 5, 'U54': 5, 'U1': 0, 'U3': 0, 'U4': 0, 'U5': 1, 'U5h': 1, 'U6': 1, 'U7': 1, 'U8': 1, 'U9': 1, 'U9w': 1, 'U10a': 2, 'U10b': 2, 'U10c': 2, 'U10': 2, 'U11': 2,
           'U12': 3, 'U12t': 3, 'U12h': 3, 'U13': 3, 'U13w0': 3, 'U13s': 3, 'U13w': 4, 'U14': 3, 'U15': 3, 'U16': 3, 'U17': 2, 'U22': 3, 'U23': 4, 'U24': 4, 'U25': 4, 'U26': 4, 'U27': 4, 'U28': 4, 'U29': 4, 'U30': 4, 'U31': 4, 'U32': 4, 'U33': 4, 'U34': 4, 'U35': 4, 'U36': 4, 'U37': 4, 'U38': 4, 'U39': 4, 'U40': 4, 'U41': 4, 'U42': 4, 'U43': 4, 'U44': 4, 'U45': 1, 'U46': 4, 'U47': 4, 'U48': 4, 'U49': 4, 'U50': 4, 'U51': 4, 'U52': 4, 'U53': 4, 'U18': 7, 'U19': 4, 'U20': 4}
 M.instrument(B, mem, epochs, verified={n for n, _, s in rows if s in ('DERIVED', 'CONDITIONAL')})
 

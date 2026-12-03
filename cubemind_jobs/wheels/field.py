@@ -141,14 +141,14 @@ def strings(master, src, branch):
         t1_ = math.log(min(Msoft_, Ms_)/91.19)/(2*math.pi); t2_ = max(0.0, math.log(MX_/Msoft_))/(2*math.pi)
         _R = _REGF(); _a2 = _R['alpha2_inv_MZ'][0]; _a3 = 1/_R['alpha_s'][0]   # C151: anchors from the registry
         a2_ = _a2 - (-19/6)*t1_ - 1*t2_; a3_ = _a3 - (-7)*t1_ - (-3)*t2_; aG_ = (a2_ + a3_)/2
-        aY_MZ = 1.123*aG_ + (3/5)*(33/5)*t2_ + (3/5)*(41/10)*t1_
+        aY_MZ = 1.123*aG_ + 11.0*t2_ + (41/6)*t1_   # C430 REFFIX R1: unnormalised alpha_Y^-1 runs with (5/3) b1
         if master.get('knob_tauY') is not None: aY_MZ += 2*0.25*master['knob_tauY']
         if master.get('tauY_loop'): d['tauY_loop_val'] = (gs_**2*Vol_*(master.get('loop_R') or 1.0))**(2/3); aY_MZ += 2*0.25*d['tauY_loop_val']   # C429 LOOPTAU: fibre (4,-1) at its loop minimum, c = 1/2   # C161 knob: D7 U(1) on a spare cycle, c = 1/2: k_Y aG -> k_Y aG + 2 c^2 tau
         d['sin2w_pred'] = (1/aY_MZ)/((1/aY_MZ) + 1/_a2); d['a23_split'] = abs(a2_ - a3_)/aG_; d['alpha_G_inv'] = aG_
         d['alphaEM_inv_MZ'] = _a2 + aY_MZ   # C176: alpha_EM^-1(M_Z) = alpha_2^-1 + alpha_Y^-1 from the field's own running
         # C159 (PREREG_C159_HYPERCHARGE_D7): weight still needed, and whether one D7 U(1) on an available cycle supplies it with an allowed coefficient c
         from scipy.optimize import brentq as _bq
-        _sw = _R['sin2w_MZ'][0]; _run = (3/5)*(33/5)*t2_ + (3/5)*(41/10)*t1_
+        _sw = _R['sin2w_MZ'][0]; _run = 11.0*t2_ + (41/6)*t1_   # C430 REFFIX R1
         _kn = _bq(lambda k: (1/(k*aG_ + _run))/((1/(k*aG_ + _run)) + 1/_a2) - _sw, 0.01, 20); d['kY_needed'] = _kn
         _need = (_kn - 1.123)*aG_/2; _cyc = dict(tau_s=ts_, tau_b=Vol_**(2/3), **({'knob_tauY': master['knob_tauY']} if master.get('knob_tauY') else {}), **({'tau_fibre_loop': d['tauY_loop_val']} if master.get('tauY_loop') else {})); best_ = (9.9, None)   # C161: a knob cycle joins the available cycles while turned
         for _c in (1/6, 1/3, 1/2, 2/3, 1.0, 1.5):
@@ -294,10 +294,13 @@ def strings(master, src, branch):
     if master.get('baryo_mech') == 'lepto' and d.get('T_rh') and d.get('m_inflaton'):   # C429 BARYO: the C3b leptogenesis route on the board
         import scales as SCB_
         _gsB = master.get('g_s') or _GS; _xiB = abs(src['chi_geom'])*1.2020569/(2*(2*math.pi)**3); _tsB = (_xiB/(2*_gsB**1.5))**(2/3)
-        _M1 = SCB_.MS(Vol, _gsB)*math.exp(-2*math.pi*_tsB); _eps = 3*_M1*0.05e-9/(16*math.pi*174.0**2)
+        _M1 = SCB_.MS(Vol, _gsB)*math.exp(-2*math.pi*_tsB); _eps = 3*_M1*0.05e-9/(8*math.pi*174.0**2)   # C430 TIERFIX: SUSY DI bound (8 pi), consistent with g* MSSM
         _th = d['T_rh'] >= max(_M1, 1e9); _nt = d['m_inflaton'] > 2*_M1
-        _eta = 1.0 if _th else (7.04*(28/79)*1.5*(d['T_rh']/d['m_inflaton'])*_eps if _nt else 0.0)   # thermal: eta_max reaches eta_obs (C3b thermal_ok)
-        _eo = 6.1e-10; d['lepto_M1'] = _M1; d['lepto_eta_max'] = _eta
+        _eta = 1.0 if _th else (7.04*(8/23)*1.5*(d['T_rh']/d['m_inflaton'])*_eps if _nt else 0.0)   # thermal: eta_max reaches eta_obs (C3b thermal_ok); C430: MSSM sphaleron 8/23
+        _mm = d['m32']/math.sqrt(Vol); _Gm = 3*_mm**3/(48*math.pi*2.435e18**2); _Td = (90/(math.pi**2*106.75))**0.25*math.sqrt(_Gm*2.435e18)   # C430 TIERFIX: volume-modulus late entropy
+        _DB = 1 + (master.get('lepto_phi0') if master.get('lepto_phi0') is not None else 1.0)**2*d['T_rh']/(6*_Td); d['lepto_dilution'] = _DB
+        if not _th: _eta = _eta/_DB
+        _eo = _REGF()['eta_B'][0]; d['lepto_M1'] = _M1; d['lepto_eta_max'] = _eta
         d['rotation_mechanism'] = 1.0 if _eta >= _eo else 0.0
         d['AD_tuning_P'] = (1 - (2/math.pi)*math.asin(_eo/_eta)) if _eta > _eo else 0.0
     if master.get('knob_MN2'):   # C162: heavy partner of nu_2
@@ -306,7 +309,7 @@ def strings(master, src, branch):
     d.setdefault('nu_m2_knob', 0.0); d.setdefault('alphaEM_inv_MZ', 0.0); d.setdefault('LamD_ratio', 1.0)
     if master.get('knob_w0'): d['w0_thread'] = master['knob_w0']   # C162: dark energy not from the thread
     if master.get('knob_wa') is not None and master.get('knob_w0'): d['wa_thread'] = master['knob_wa']
-    d['coupled_dphi'] = 0.0; d['coupled_beta'] = float(master.get('dd_beta', 0.0)) if (master.get('coupled_de') or master.get('dark_drift')) else 0.0
+    d['dd_slope_used'] = float(master.get('dd_slope', 1.2)); d['coupled_dphi'] = 0.0; d['coupled_beta'] = float(master.get('dd_beta', 0.0)) if (master.get('coupled_de') or master.get('dark_drift')) else 0.0
     if master.get('coupled_de'):   # C364: the dark energy IS the coupled field (C360-C363): its (w0, wa) as the surveys read them, its own excursion for the scalar axion
         import coupled2 as _Q2
         _p = _Q2.project(_Q2.SHAPE_CODE[int(master.get('dd_shape', 0))], float(master.get('dd_slope', 1.2)), float(master.get('dd_beta', -0.066)), bool(master.get('dd_growing', 0)))
@@ -319,9 +322,9 @@ def strings(master, src, branch):
     if all(k_ in d for k_ in ('m32', 'Vol', 'T_rh')):   # C186 D1: the volume-modulus axion radiation is part of N_eff - counted, not only reported
         import moduli_dr as MD_; _nH2, _cs2 = MD_.chan(d['m32'], d['Vol'], d['seq_power'], src.get('quiver_higgs', 0.0), master.get('nH_quiver') or 0.0, master.get('sfermion_channel') or 0.0); d['dN_axion'] = MD_.calc(d['m32'], d['Vol'], d['T_rh'], z=d.get('knob_zGM') or 1.0, nH=_nH2, c_sf=_cs2)['dN_axion']
     # provenance threads
-    d['vol_stab_inf'] = 1.0 if (master.get('infl_vol_coupling') and 3*(master.get('beta_vol') or 1.0) > 1) else 0.0   # C429 VOLSTAB
+    _bv = 1.0 if master.get('beta_vol') is None else float(master['beta_vol']); d['vol_stab_inf'] = 1.0 if (master.get('infl_vol_coupling') and 0.15 <= _bv*Vol**(2/3) <= 0.742) else 0.0   # C430 REFFIX R2: agent-R window
     d['dark_higgs_pairs'] = 0.0 if master.get('dark_copy') == 'partial' else -1.0   # C429 DHIGGS: a partial dark copy has no dark Higgs (-1 = mirror: as many as ours)
-    d['dark_U1_massless'] = float(master.get('dark_U1_massless') or 0.0)   # C429 AGENTS: U83 rail (0 = Stueckelberg U(1) at M_s)
+    d['dark_U1_massless'] = float(master.get('dark_U1_massless') or 0.0); d['dark_qD_set'] = float(master.get('dark_qD_set') or 0.0)   # C429 AGENTS: U83 rail (0 = Stueckelberg U(1) at M_s)
     d['W0_explicit'] = 1.0 if master.get('W0_from') == 'flux' else 0.0
     d['dN_base'] = 0.0 if src.get('psi_massive', 1.0) >= 0.5 else 0.134
     return d
