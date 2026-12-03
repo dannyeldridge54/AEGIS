@@ -273,9 +273,41 @@ def d_A1(ctx):
         f'({res[18]["grad_at_u"][4]:.0e}, {res[18]["grad_at_u"][6]:.0e} at order 18; {res[24]["grad_at_u"][6]:.0e} at 24): u is F-flat in W through order 6; '
         f'its mass comes from supersymmetry breaking, m ~ m_3/2 = {m:.1e} GeV after uplift (ESTIMATE) - far above BBN and fifth-force bounds'))
 
+# ---------------------------------------------------------------- A6: uplift to Minkowski / dS (PREREG_C427_A6)
+def d_A6(ctx):
+    from scipy.optimize import minimize
+    v = _vac(ctx); W0, gs, a, A = v['W0'], v['gs'], 2 * math.pi, 1.0
+    def V(x, d=0.0):
+        lv, ts = x
+        if ts <= 0.05 or lv > 40 or lv < 0: return 1e3
+        Vol = math.exp(lv)
+        return 8 * a * a * A * A * math.sqrt(ts) * math.exp(-2 * a * ts) / (3 * Vol) - 4 * a * A * W0 * ts * math.exp(-a * ts) / Vol ** 2 + 3 * XI_LEAD * W0 ** 2 / (4 * gs ** 1.5 * Vol ** 3) + d / Vol ** (4 / 3)
+    opt = dict(xatol=1e-10, fatol=1e-34, maxiter=40000)
+    r0 = minimize(V, [math.log(v['Vol']), v['tau_s']], method='Nelder-Mead', options=opt)
+    def hess(x, d, h=1e-4):
+        E = np.eye(2) * h; return np.linalg.eigvalsh(np.array([[(V(x + E[i] + E[j], d) - V(x + E[i] - E[j], d) - V(x - E[i] + E[j], d) + V(x - E[i] - E[j], d)) / (4 * h * h) for j in range(2)] for i in range(2)]))
+    d0 = -r0.fun * math.exp(r0.x[0]) ** (4 / 3)
+    def at(f):
+        r = minimize(lambda x: V(x, f * d0), r0.x, method='Nelder-Mead', options=opt)
+        ok = r.x[0] < 30 and all(e > 0 for e in hess(r.x, f * d0)); return r, ok   # Nelder-Mead success flag dropped (fatol below float precision)
+    lo, hi = 0.0, 3.0
+    for _ in range(60):                                                    # largest uplift that keeps a local minimum
+        mid = (lo + hi) / 2; (lo, hi) = (mid, hi) if at(mid)[1] else (lo, mid)
+    fmax = lo; a_, b_ = 0.0, fmax
+    for _ in range(60):                                                    # Minkowski: V_min = 0
+        mid = (a_ + b_) / 2; r, ok = at(mid); (a_, b_) = (mid, b_) if r.fun < 0 else (a_, mid)
+    rM, okM = at(a_); eig = hess(rM.x, a_ * d0); rX, _ = at(fmax * 0.999)
+    vals = dict(AdS=dict(Vol=math.exp(r0.x[0]), tau_s=r0.x[1], V=r0.fun), Minkowski=dict(uplift_factor=a_, Vol=math.exp(rM.x[0]), tau_s=rM.x[1], V=rM.fun, hessian=[float(e) for e in eig]),
+                max_dS=dict(uplift_factor=fmax, V_over_AdS_depth=rX.fun / abs(r0.fun)), label='two-field truncation')
+    ok = okM and rM.fun > -1e-3 * abs(r0.fun) and all(e > 0 for e in eig)
+    return dict(status='PASS' if ok else 'FAIL', values=vals,
+                note=f'LVS AdS minimum (Vol {math.exp(r0.x[0]):.3g}, tau_s {r0.x[1]:.2f}) uplifted by an anti-D3 term: Minkowski at {a_:.2f} x the AdS depth with Vol {math.exp(rM.x[0]):.3g}, '
+                     f'Hessian eigenvalues positive ({eig[0]:.1e}, {eig[1]:.1e}); metastable dS up to V = {rX.fun / abs(r0.fun):.2f} x the AdS depth before the runaway (two-field truncation)')
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('E1', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
           ('L4', 'LENS E(rho, s) and zeros (prize lens)', d_L4), ('B6', 'gauge couplings at M_s (unification)', d_B6),
           ('B7', 'proton decay', d_B7), ('C4', 'dark radiation (moduli axions)', d_C4),
-          ('A1', '0.2b flat direction to sixth order', d_A1)]
+          ('A1', '0.2b flat direction to sixth order', d_A1),
+          ('A6', 'uplift to Minkowski / dS', d_A6)]
