@@ -62,7 +62,7 @@ def source_quiver_dp3(spec):
                 visible_mode=2.0, NY_u=0.0, NY_d=0.0, quiver_D7_min=float(s18['D7_needed']), quiver_tadpole_solutions=1.0,
                 chi_geom=2.0*(hod[1] - hod[0]), fold_room_whitney=c['room'], fold_h21m=st['bulk']/0.39 - 1, bulk_min=st['bulk'],
                 dPn_available=1.0 if shrink.get('shrink_ratio', 0) > 1e3 else 0.0, fold_O7_spin=o7_spin(c), d7_tadpole_eff=1.0 if 2*s18['D7_needed'] <= c['room'] else 0.0,
-                **vacuum_reach(host), dark_pair_present=1.0 if pairs else 0.0, N_O3=n_o3_toric(h, int(O7[1:])), quiver_higgs=float(s18['higgs']))   # C309 D1; C318 Higgs pairs
+                **vacuum_reach(host), dark_pair_present=1.0 if pairs else 0.0, N_O3=n_o3_toric(h, int(O7[1:])), quiver_higgs=min(1.0, float(s18['higgs'])))   # C430 NHIGGS: arrows -> at most 1 true pair (agent Z)   # C309 D1; C318 Higgs pairs
 def vacuum_reach(host):
     """C399: folded measuring tools for the host (vacuum_reach.json); unmeasured hosts get -1 / 0 (honest holes, EDGE lights)"""
     t = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'vacuum_reach.json'))).get(host or '', {})
