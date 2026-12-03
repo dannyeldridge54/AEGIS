@@ -150,18 +150,19 @@
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 112,
    "EDGE": 15,
-   "OUT": 23
+   "OUT": 24
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "6938ebabfc46"
+  "hash": "69faa232990a"
  },
  "lead": {
   "lights": {
@@ -314,18 +315,19 @@
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 113,
    "EDGE": 14,
-   "OUT": 23
+   "OUT": 24
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "7e3dc4482ac0"
+  "hash": "3641d9ea70af"
  },
  "lead_dark": {
   "lights": {
@@ -478,18 +480,19 @@
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 112,
    "EDGE": 15,
-   "OUT": 23
+   "OUT": 24
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "98d84683571d"
+  "hash": "82c6e7d1ba0d"
  },
  "derived_record": {
   "lights": {
@@ -642,18 +645,19 @@
    "U85:S8_coupled": "OUT",
    "U85:beta_CMB": "OUT",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 116,
    "EDGE": 16,
-   "OUT": 18
+   "OUT": 19
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "295de386bcf2"
+  "hash": "cfbb10647696"
  },
  "cond": {
   "lights": {
@@ -806,18 +810,19 @@
    "U85:S8_coupled": "OUT",
    "U85:beta_CMB": "OUT",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 118,
    "EDGE": 17,
-   "OUT": 15
+   "OUT": 16
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "c2a296ff0b70"
+  "hash": "3d348bfe47bd"
  },
  "below_cliff": {
   "lights": {
@@ -970,12 +975,13 @@
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 107,
    "EDGE": 16,
-   "OUT": 27
+   "OUT": 28
   },
   "guard": [
    "U29:N_roll=inf",
@@ -985,7 +991,7 @@
    "U4:pull_running_ACT=nan",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "0f0375f707dd"
+  "hash": "f21b22a051d0"
  },
  "island": {
   "lights": {
@@ -1138,12 +1144,13 @@
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 106,
    "EDGE": 17,
-   "OUT": 27
+   "OUT": 28
   },
   "guard": [
    "U29:N_roll=inf",
@@ -1153,7 +1160,7 @@
    "U4:pull_running_ACT=nan",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "f13396c2667b"
+  "hash": "7c72da7f1622"
  },
  "n85": {
   "lights": {
@@ -1306,18 +1313,19 @@
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 112,
    "EDGE": 14,
-   "OUT": 24
+   "OUT": 25
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "0a11ea382bca"
+  "hash": "1a9fd7271917"
  },
  "n110": {
   "lights": {
@@ -1470,18 +1478,19 @@
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 113,
    "EDGE": 14,
-   "OUT": 23
+   "OUT": 24
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "7e3dc4482ac0"
+  "hash": "3641d9ea70af"
  },
  "dark_r_low": {
   "lights": {
@@ -1634,19 +1643,20 @@
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 106,
    "EDGE": 16,
-   "OUT": 28
+   "OUT": 29
   },
   "guard": [
    "U56:dark_neutron_lifetime_s=inf",
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "34915edbf911"
+  "hash": "755adda1e4ea"
  },
  "mirror": {
   "lights": {
@@ -1799,18 +1809,19 @@
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 111,
    "EDGE": 15,
-   "OUT": 24
+   "OUT": 25
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "c06817d099da"
+  "hash": "75cfaa617c41"
  },
  "tier_DERIVED": {
   "lights": {
@@ -1963,18 +1974,19 @@
    "U85:S8_coupled": "IN",
    "U85:beta_CMB": "IN",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 112,
    "EDGE": 15,
-   "OUT": 23
+   "OUT": 24
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "98d84683571d"
+  "hash": "82c6e7d1ba0d"
  },
  "tier_RAILS": {
   "lights": {
@@ -2127,18 +2139,19 @@
    "U85:S8_coupled": "EDGE",
    "U85:beta_CMB": "IN",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 114,
    "EDGE": 17,
-   "OUT": 19
+   "OUT": 20
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "3d0ac86db070"
+  "hash": "59c2a2040914"
  },
  "tier_NATURAL": {
   "lights": {
@@ -2291,18 +2304,19 @@
    "U85:S8_coupled": "EDGE",
    "U85:beta_CMB": "IN",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 114,
    "EDGE": 17,
-   "OUT": 19
+   "OUT": 20
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "3d0ac86db070"
+  "hash": "59c2a2040914"
  },
  "tier_CONDITIONAL": {
   "lights": {
@@ -2455,17 +2469,18 @@
    "U85:S8_coupled": "OUT",
    "U85:beta_CMB": "OUT",
    "U86:proton": "EDGE",
+   "U87:gauge_abs": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 124,
    "EDGE": 23,
-   "OUT": 3
+   "OUT": 4
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "48b448d6ada9"
+  "hash": "4e2665eb714c"
  }
 }
