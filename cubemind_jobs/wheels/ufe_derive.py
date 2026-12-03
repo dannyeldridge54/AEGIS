@@ -333,6 +333,25 @@ def d_A3(ctx):
                 note='flux pairings integral on the 88 untwisted cycles; ' + ('divisible by 6: integral on any exponent-6 glue' if ok6 else
                      f'gcd {out["F"]["gcd"]} / {out["H"]["gcd"]} (not divisible by 6): integrality on the full rank-100 H3 depends on the glue vectors, which need the 12 twisted cycles (A2)'))
 
+# ---------------------------------------------------------------- A5: D3/D7 tadpole, Freed-Witten, K-theory on the lead
+def d_A5(ctx):
+    L = ctx.get('board') or {}
+    keys = ['U82:vac_budget', 'U26:FW', 'U27:FW_visible', 'U27:D7_tadpole']
+    got = {k: L.get(k) for k in keys}
+    if not any(got.values()): return dict(status='OPEN', values=got, note='waits for the board spin (E3)')
+    bad = [k for k, x in got.items() if x == 'OUT']; edge = [k for k, x in got.items() if x in ('EDGE', None)]
+    st = 'FAIL' if bad else ('EDGE' if edge else 'EDGE')
+    return dict(status=st, values=dict(lights=got, k_theory='no spin sigma-invariant divisor on the fold (C63) -> no Sp(1) D7 probes; the D3-probe (O3) parity '
+                                       'needs the O3 count (N_O3 not counted) -> K-theory not decided'),
+                note='D3 tadpole budget ' + str(got['U82:vac_budget']) + ', Freed-Witten ' + str(got['U26:FW']) + '/' + str(got['U27:FW_visible']) + ', D7 tadpole ' + str(got['U27:D7_tadpole'])
+                     + '; K-theory: no Sp(1) D7 probes exist (no spin invariant divisor), the D3-probe test needs the O3-plane count - EDGE until counted')
+
+# ---------------------------------------------------------------- L5, L6: lens items that need data (Danny's yes for downloads)
+def d_L5(ctx):
+    return dict(status='OPEN', values={}, note='LENS stepped growth (H-D2590): needs a structure-count-per-epoch table (data download - waits for Danny)')
+def d_L6(ctx):
+    return dict(status='OPEN', values={}, note='LENS element vortex (H-D2591): needs an r-process abundance table (data download - waits for Danny)')
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('E1', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -340,4 +359,5 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('B7', 'proton decay', d_B7), ('C4', 'dark radiation (moduli axions)', d_C4),
           ('A1', '0.2b flat direction to sixth order', d_A1),
           ('A6', 'uplift to Minkowski / dS', d_A6),
-          ('A2', 'twisted (non-polynomial) moduli', d_A2), ('A3', 'flux integrality on the full H3 (glue)', d_A3)]
+          ('A2', 'twisted (non-polynomial) moduli', d_A2), ('A3', 'flux integrality on the full H3 (glue)', d_A3),
+          ('A5', 'tadpoles, Freed-Witten, K-theory', d_A5), ('L5', 'LENS stepped growth (data)', d_L5), ('L6', 'LENS element vortex (data)', d_L6)]
