@@ -308,12 +308,12 @@ def strings(master, src, branch):
         _gsB = master.get('g_s') or _GS; _xiB = abs(src['chi_geom'])*1.2020569/(2*(2*math.pi)**3); _tsB = (_xiB/(2*_gsB**1.5))**(2/3)
         _tsB = master['lepto_tau_M'] if master.get('lepto_tau_M') is not None else 3.0*_tsB   # C430 TAUS: dP3 lambda -> SU(3) condensate reading, tau_s x3; a separate Majorana cycle is a dial
         _M1 = SCB_.MS(Vol, _gsB)*math.exp(-2*math.pi*_tsB); _eps = 3*_M1*0.05e-9/(8*math.pi*174.0**2)   # C430 TIERFIX: SUSY DI bound (8 pi), consistent with g* MSSM
-        _th = d['T_rh'] >= max(_M1, 1e9); _nt = d['m_inflaton'] > 2*_M1
-        _eta = 1.0 if _th else (7.04*(8/23)*1.5*(d['T_rh']/d['m_inflaton'])*_eps if _nt else 0.0)   # thermal: eta_max reaches eta_obs (C3b thermal_ok); C430: MSSM sphaleron 8/23
+        _th = _M1 >= 1e9 and d['T_rh'] >= _M1; _nt = d['m_inflaton'] > 2*_M1   # C430 THERMAL: a tiny M1 is not thermal leptogenesis
+        _eta = (7.04*(8/23)*1e-2*_eps) if _th else (7.04*(8/23)*1.5*(d['T_rh']/d['m_inflaton'])*_eps if _nt else 0.0)   # C430 THERMAL: thermal = eps x efficiency ~1e-2 (ESTIMATE), no placeholder   # thermal: eta_max reaches eta_obs (C3b thermal_ok); C430: MSSM sphaleron 8/23
         _mm = d['m32']/math.sqrt(Vol); _Gm = 3*_mm**3/(48*math.pi*2.435e18**2); _Td = (90/(math.pi**2*106.75))**0.25*math.sqrt(_Gm*2.435e18)
         if d.get('T_d_moduli'): _Td = d['T_d_moduli']   # C430 REF2 N6: the board's own decay temperature   # C430 TIERFIX: volume-modulus late entropy
         _DB = 1 + (master.get('lepto_phi0') if master.get('lepto_phi0') is not None else 1.0)**2*d['T_rh']/(6*_Td); d['lepto_dilution'] = _DB
-        if not _th: _eta = _eta/_DB
+        _eta = _eta/_DB   # C430 THERMAL: dilution applies to both branches
         _eo = _REGF()['eta_B'][0]; d['lepto_M1'] = _M1; d['lepto_eta_max'] = _eta
         d['rotation_mechanism'] = 1.0 if _eta >= _eo else 0.0
         d['AD_tuning_P'] = (1 - (2/math.pi)*math.asin(_eo/_eta)) if _eta > _eo else 0.0

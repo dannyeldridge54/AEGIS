@@ -151,3 +151,10 @@ Simplest next step implied: the third lead (g_s ~0.01-0.03, Vol >~ 1e6-1e10) tes
 ## P22 (new) two constraints meet at one g_s (lock GN)
 Gauge coupling at the dP3 point (alpha^-1 = 2/g_s = 42.9 -> g_s 0.047) and the LVS Weinberg neutrino scale (m3 ~0.05 eV) point to the SAME g_s, with an SU(3)-condensate vacuum at Vol ~1e11. PASS for k = 2, FAIL for k = 1 - the convention decides it (being settled). If k = 2 holds, the small-g_s pull (P16) has a target: g_s ~0.047, Vol ~1e11, m32 ~7e5 GeV, M_s ~5e11 GeV - a third lead. Cost: inflation must live below H ~0.4 GeV (CKLQ) and the volume modulus is light (~GeV) - the P15 seesaw again.
 - **P22 withdrawn (agent K2):** the convention is k = 1 (alpha^-1 = 1/g_s, nodes 1/(6 g_s)); on that branch the gauge-fixed g_s predicts m3 ~500+ eV. The gauge coupling and the neutrino scale want different g_s (0.004-0.023 vs ~0.05-0.06). Small g_s helps each, but not at one point.
+
+## P23 (Danny 14:02) the 9 are the outer layer - connect to the layer above
+The 9 required failures are the last ring of the map. Above them sit the 4 roots (unheld volume / inflation scale put in; strong couplings at the D3 point; quiver U(1) selection zeros; no quintessence field). Above the roots sits one choice: the construction itself - which geometry, and WHERE the Standard Model lives (D3 at a dP singularity vs D7 on a 4-cycle) and which cycle inflates. Moving g_s inside the same construction does not reach the layer above (third lead: 9 -> 16-29 failures).
+Map of the layer above (candidate moves, each changes a root, not a light):
+- SM on D7 branes (f = T, alpha^-1 = tau ~25-45 natural in LVS): fixes the D3 coupling root (U87, hypercharge) without moving g_s; changes the selection-rule ring (D7 Yukawas, Higgs pairs, z).
+- Inflaton = a cycle of the geometry with a held volume (fibre at small Vol, or a separate sector below the CKLQ ceiling): fixes the inflation-scale root (U39, baryogenesis).
+- Dark sector tied to the same geometry (one dark scale): removes the largest tuning pull.
