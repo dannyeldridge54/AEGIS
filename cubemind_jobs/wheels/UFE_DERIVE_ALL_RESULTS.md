@@ -256,3 +256,4 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
 - **Higgs quartic (agent Q):** DERIVED negative: lambda2 >= 0 (F-terms 0, D-terms sum of squares, top loop convex) -> democratic branch, m2/m3 ~0.58-0.82: the dP3 quiver with S3-symmetric Higgses cannot make the hierarchy; also charge-breaking vacua and a D6 vs up/down clash. Hierarchy needs S3 breaking (e.g. anomalous-U(1) D-term soft masses).
 - **Saturated fits:** U42 lights from M8 (k 29 >= 15) now EDGE, not IN.
 - **Tiers now:** DERIVED 25, RAILS 19, NATURAL 19, CONDITIONAL 4 OUT (cores, neutrino scale, S8 coupled, beta CMB); press chi2 30.8/29 p 0.38 (DERIVED-NATURAL), 29.6/29 p 0.43 (CONDITIONAL); n_s, eta_B, uplift PASS.
+- **MINOR (m4, m9):** alpha2_inv_MZ rebuilt from sin2w 0.23122 (29.585); M7 k = 27. U53:hypercharge_D7 flips OUT at the margin: tiers DERIVED 26, RAILS 20, NATURAL 20, CONDITIONAL 5 OUT.
