@@ -8,7 +8,9 @@
     "seq_power": 0.5950097471657809,
     "wa_thread": -0.3,
     "coupled_dphi": 1.0,
-    "hyperD7_dev": 0.1808550212082248,
+    "sin2w_pred": 0.22525394982081293,
+    "fermion_model": 4.0,
+    "hyperD7_dev": 0.18150687135828855,
     "rotation_mechanism": 1.0,
     "vol_stab_inf": 1.0,
     "lepton_circulant": 1.0
@@ -20,7 +22,9 @@
  "state": {
   "wa_thread": -0.3,
   "coupled_dphi": 1.0,
-  "hyperD7_dev": 0.1808550212082248,
+  "sin2w_pred": 0.22525394982081293,
+  "fermion_model": 4.0,
+  "hyperD7_dev": 0.18150687135828855,
   "rotation_mechanism": 1.0,
   "vol_stab_inf": 1.0,
   "lepton_circulant": 1.0
@@ -28,6 +32,8 @@
  "roles": {
   "wa_thread": "DIAL",
   "coupled_dphi": "DIAL",
+  "sin2w_pred": "DIAL",
+  "fermion_model": "DIAL",
   "hyperD7_dev": "DIAL",
   "rotation_mechanism": "DIAL",
   "vol_stab_inf": "DIAL",
@@ -36,6 +42,8 @@
  "lead_values": {
   "wa_thread": -1.8635462062377428e-08,
   "coupled_dphi": 0.0,
+  "sin2w_pred": 0.2586261382432435,
+  "fermion_model": 5.0,
   "hyperD7_dev": 0.38706665206240287,
   "rotation_mechanism": 0.0,
   "vol_stab_inf": 0.0,
@@ -54,6 +62,20 @@
    [
     "11/4*g_s^-2*Vol^(3/3)",
     1.0
+   ]
+  ],
+  "sin2w_pred": [
+   [
+    "8/1*g_s^1",
+    0.68
+   ],
+   [
+    "1/11*g_s^-1",
+    0.88
+   ],
+   [
+    "5/6",
+    0.88
    ]
   ],
   "hyperD7_dev": [
@@ -118,8 +140,44 @@
      "traded": []
     },
     {
+     "input": "sin2w_pred",
+     "value": 0.22525394982081293,
+     "v0": 0.2586261382432435,
+     "role": "DIAL",
+     "discrete": false,
+     "for_lights": [
+      "U53:sin2w"
+     ],
+     "net": -1,
+     "fixed": [
+      "U53:sin2w"
+     ],
+     "broke": [],
+     "lnf": 0.1381551055796428,
+     "joint_bad_after": 32,
+     "traded": []
+    },
+    {
+     "input": "fermion_model",
+     "value": 4.0,
+     "v0": 5.0,
+     "role": "DIAL",
+     "discrete": true,
+     "for_lights": [
+      "U42:nu_split"
+     ],
+     "net": -1,
+     "fixed": [
+      "U42:nu_split"
+     ],
+     "broke": [],
+     "lnf": 0.2231435513142097,
+     "joint_bad_after": 31,
+     "traded": []
+    },
+    {
      "input": "hyperD7_dev",
-     "value": 0.1808550212082248,
+     "value": 0.18150687135828855,
      "v0": 0.38706665206240287,
      "role": "DIAL",
      "discrete": false,
@@ -131,8 +189,8 @@
       "U53:hypercharge_D7"
      ],
      "broke": [],
-     "lnf": 0.760901183247916,
-     "joint_bad_after": 32,
+     "lnf": 0.7573033940401133,
+     "joint_bad_after": 30,
      "traded": []
     },
     {
@@ -150,7 +208,7 @@
      ],
      "broke": [],
      "lnf": 9.0,
-     "joint_bad_after": 31,
+     "joint_bad_after": 29,
      "traded": []
     },
     {
@@ -168,7 +226,7 @@
      ],
      "broke": [],
      "lnf": 9.0,
-     "joint_bad_after": 30,
+     "joint_bad_after": 28,
      "traded": []
     },
     {
@@ -186,11 +244,11 @@
      ],
      "broke": [],
      "lnf": 9.0,
-     "joint_bad_after": 29,
+     "joint_bad_after": 27,
      "traded": []
     }
    ],
-   "n_tried": 18,
+   "n_tried": 23,
    "best_rejected": [
     {
      "input": "wa_thread",
@@ -205,7 +263,7 @@
     },
     {
      "input": "w0_thread",
-     "value": -0.9009507673093053,
+     "value": -0.9038727833679419,
      "net": -2,
      "broke": [],
      "fixed": [
@@ -234,46 +292,50 @@
      ]
     },
     {
+     "input": "w0_thread",
+     "value": -1.1091748015985539,
+     "net": -2,
+     "broke": [
+      "U51:growth"
+     ],
+     "fixed": [
+      "U50:sound",
+      "U58:drift",
+      "U59:coupled"
+     ]
+    },
+    {
+     "input": "sin2w_pred",
+     "value": 0.22525394982081293,
+     "net": -1,
+     "broke": [],
+     "fixed": [
+      "U53:sin2w"
+     ]
+    },
+    {
+     "input": "fermion_model",
+     "value": 4.0,
+     "net": -1,
+     "broke": [],
+     "fixed": [
+      "U42:nu_split"
+     ]
+    },
+    {
      "input": "hyperD7_dev",
-     "value": 0.1808550212082248,
+     "value": 0.18150687135828855,
      "net": -1,
      "broke": [],
      "fixed": [
       "U53:hypercharge_D7"
-     ]
-    },
-    {
-     "input": "rotation_mechanism",
-     "value": 1.0,
-     "net": -1,
-     "broke": [],
-     "fixed": [
-      "U36:matter_asymmetry"
-     ]
-    },
-    {
-     "input": "vol_stab_inf",
-     "value": 1.0,
-     "net": -1,
-     "broke": [],
-     "fixed": [
-      "U39:lvs_barrier"
-     ]
-    },
-    {
-     "input": "lepton_circulant",
-     "value": 1.0,
-     "net": -1,
-     "broke": [],
-     "fixed": [
-      "U55:knob_lepton"
      ]
     }
    ]
   },
   {
    "round": 1,
-   "start_bad": 29,
+   "start_bad": 27,
    "accepted": [],
    "n_tried": 8,
    "best_rejected": [
@@ -318,7 +380,7 @@
     },
     {
      "input": "gs_m",
-     "value": 0.06401318299519795,
+     "value": 0.06396713837528088,
      "net": 1,
      "broke": [
       "U45:LVS_closure",
@@ -330,7 +392,7 @@
     },
     {
      "input": "seq_power",
-     "value": 0.26997579469900856,
+     "value": 0.2714367071955663,
      "net": 2,
      "broke": [
       "U12h:higgs_tanb",
@@ -376,12 +438,14 @@
   }
  ],
  "lead_bad": 38,
- "final_bad": 29,
+ "final_bad": 27,
  "fixed": [
   "U36:matter_asymmetry",
   "U39:lvs_barrier",
+  "U42:nu_split",
   "U50:sound",
   "U53:hypercharge_D7",
+  "U53:sin2w",
   "U55:knob_lepton",
   "U58:drift",
   "U59:coupled",
@@ -397,14 +461,12 @@
   "U42:PMNS",
   "U42:down_masses",
   "U42:lepton_masses",
-  "U42:nu_split",
   "U42:up_masses",
   "U43:neutron_lifetime_beam",
   "U44:BBN_elements_Li7H",
   "U44:dark_energy_Omega_Lambda",
   "U48:extra_radiation",
   "U48:lensing_S8_DES",
-  "U53:sin2w",
   "U55:knob_down",
   "U55:knob_up",
   "U56:alpha_MZ",
@@ -424,18 +486,16 @@
   "U36:asymmetry_tuning": "OUT",
   "U36:birefringence": "EDGE",
   "U41:leptogenesis": "EDGE",
-  "U42:CKM": "EDGE",
+  "U42:CKM": "OUT",
   "U42:PMNS": "OUT",
   "U42:down_masses": "OUT",
   "U42:lepton_masses": "OUT",
-  "U42:nu_split": "OUT",
   "U42:up_masses": "OUT",
   "U43:neutron_lifetime_beam": "EDGE",
   "U44:BBN_elements_Li7H": "OUT",
   "U44:dark_energy_Omega_Lambda": "EDGE",
   "U48:extra_radiation": "OUT",
   "U48:lensing_S8_DES": "OUT",
-  "U53:sin2w": "OUT",
   "U55:knob_down": "EDGE",
   "U55:knob_up": "EDGE",
   "U56:alpha_MZ": "OUT",
@@ -450,5 +510,5 @@
   "U86:proton": "EDGE",
   "U87:gauge_abs": "OUT"
  },
- "seconds": 17.0
+ "seconds": 37.3
 }
