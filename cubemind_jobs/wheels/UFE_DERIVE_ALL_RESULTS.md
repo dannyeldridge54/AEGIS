@@ -210,3 +210,6 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   efficient gauge preheating (clashes with the perturbative T_rh 6.4e8 GeV) and a favourable baryon-isocurvature outcome: CONDITIONAL, not wired.
 - Tiers now: DERIVED 14 | rails only 15 (no dials) | NATURAL-O(1) (rails + natural O(1) coefficients + labelled dials) **10** | CONDITIONAL (knobs) 7.
   Remaining in the natural tier: flavour 6, Li7, S8 (DES), dark plasma, IGMF.
+- **Conditional tier updated:** natural tier (10) + 4 labelled knobs (Li7 3, S8 0.01, dark-photon mass 0.01, B 1e-15 G) -> **6 OUT, all flavour**; chi^2 29.6/29 (p 0.43),
+  n_s, eta_B, uplift PASS. The hypercharge knob is no longer needed (LOOPTAU). Flavour: the board's best texture (M5, 11 parameters, Y_e = Y_d, dP1 blow-up)
+  has chi^2 181 for 4 dof - the texture itself fails; a new texture (radiative light family + blow-up r = Vol^-1/2) is the next model-building step.
