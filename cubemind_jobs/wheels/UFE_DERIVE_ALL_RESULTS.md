@@ -234,3 +234,7 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
 - **LANDSCAPE stage:** 480 points (48 vacua x 2 dark contents x 5 r): separability residual 0.47 OUT (sides nearly independent); lights by side vacuum 13, dark 3, both 4, fixed 8; co-flip blocks: {flavour 6 + Li7 + IGMF} (move together), {n_s, sin2w, extra radiation, moduli DR}, {asymmetry pair}; one volume cliff Vol 2.9e4 -> 4.0e4 (17 -> 13 OUT); best 10 OUT at the lead (dark r = 1000).
 - Goldens re-snapped under this lock (U83 lights added; tier_CONDITIONAL uses M8).
 - **CT (lock PREREG_C429_CT):** r_u = Vol^-1/2, Y_H = 0 -> c/t 3.85e-3 vs SM y_c/y_t at 1e16 GeV 3.26e-3 (2510.01312 Table 2): +18% -> **EDGE** (MSSM bracket +37%). The 4% "match" at M_Z was the wrong scale.
+
+## C430 SUPERSEDE (lock PREREG_C430_SUPERSEDE)
+- **U84 (agent N), SM at dP3 neutrino scale:** LVS Weinberg operator (Conlon-Cremades hep-ph/0611144) gives m3 = 5.1e-4 eV vs 0.050 -> **OUT** (needs Vol 6.6e10). Instanton seesaw needs S ~11 with y_D ~7e-3 (CONDITIONAL); Dirac needs y ~3e-13 (BLOCKED perturbatively). The PS U40 neutrino lights and the mirror U57 lights are n/a for the lead, replaced by U84 and U83.
+- Tiers now: DERIVED 24, RAILS 16, NATURAL 11, CONDITIONAL 3 OUT (cores, dark pion, neutrino scale).

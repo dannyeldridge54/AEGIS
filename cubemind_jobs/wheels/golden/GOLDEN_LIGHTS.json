@@ -36,8 +36,6 @@
    "U39:lvs_barrier": "OUT",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
@@ -111,9 +109,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "OUT",
    "U56:np": "IN",
-   "U57:cluster": "IN",
-   "U57:cores": "OUT",
-   "U57:plasma": "OUT",
    "U58:drift": "OUT",
    "U59:coupled": "OUT",
    "U60:moduli_axionDR": "OUT",
@@ -151,18 +146,19 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 111,
-   "EDGE": 14,
-   "OUT": 26
+   "IN": 110,
+   "EDGE": 13,
+   "OUT": 24
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "4277b4a85e14"
+  "hash": "561ff5705f09"
  },
  "lead": {
   "lights": {
@@ -201,8 +197,6 @@
    "U39:lvs_barrier": "OUT",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
@@ -276,9 +270,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "OUT",
    "U56:np": "IN",
-   "U57:cluster": "IN",
-   "U57:cores": "OUT",
-   "U57:plasma": "OUT",
    "U58:drift": "OUT",
    "U59:coupled": "OUT",
    "U60:moduli_axionDR": "OUT",
@@ -316,18 +307,19 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 112,
-   "EDGE": 13,
-   "OUT": 26
+   "IN": 111,
+   "EDGE": 12,
+   "OUT": 24
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "6e8848311a12"
+  "hash": "bc409aa2fe34"
  },
  "lead_dark": {
   "lights": {
@@ -366,8 +358,6 @@
    "U39:lvs_barrier": "OUT",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
@@ -441,9 +431,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "OUT",
    "U56:np": "IN",
-   "U57:cluster": "IN",
-   "U57:cores": "IN",
-   "U57:plasma": "OUT",
    "U58:drift": "OUT",
    "U59:coupled": "OUT",
    "U60:moduli_axionDR": "OUT",
@@ -481,18 +468,19 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 112,
-   "EDGE": 14,
-   "OUT": 25
+   "IN": 110,
+   "EDGE": 13,
+   "OUT": 24
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "636ad86ccaf2"
+  "hash": "98131afd4be2"
  },
  "derived_record": {
   "lights": {
@@ -531,8 +519,6 @@
    "U39:lvs_barrier": "OUT",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
@@ -606,9 +592,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "OUT",
    "U56:np": "IN",
-   "U57:cluster": "IN",
-   "U57:cores": "IN",
-   "U57:plasma": "OUT",
    "U58:drift": "IN",
    "U59:coupled": "IN",
    "U60:moduli_axionDR": "EDGE",
@@ -646,18 +629,19 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 120,
-   "EDGE": 15,
-   "OUT": 16
+   "IN": 118,
+   "EDGE": 14,
+   "OUT": 15
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "509d05bc1348"
+  "hash": "49aafe3f7438"
  },
  "cond": {
   "lights": {
@@ -696,8 +680,6 @@
    "U39:lvs_barrier": "OUT",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
@@ -771,9 +753,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "IN",
    "U56:np": "IN",
-   "U57:cluster": "IN",
-   "U57:cores": "IN",
-   "U57:plasma": "IN",
    "U58:drift": "IN",
    "U59:coupled": "IN",
    "U60:moduli_axionDR": "EDGE",
@@ -811,18 +790,19 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 126,
-   "EDGE": 16,
+   "IN": 123,
+   "EDGE": 15,
    "OUT": 9
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "f5ca975aee12"
+  "hash": "87c913cd81ea"
  },
  "below_cliff": {
   "lights": {
@@ -861,8 +841,6 @@
    "U39:lvs_barrier": "OUT",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
@@ -936,9 +914,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "OUT",
    "U56:np": "IN",
-   "U57:cluster": "IN",
-   "U57:cores": "OUT",
-   "U57:plasma": "OUT",
    "U58:drift": "OUT",
    "U59:coupled": "OUT",
    "U60:moduli_axionDR": "OUT",
@@ -976,12 +951,13 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 106,
-   "EDGE": 16,
-   "OUT": 29
+   "IN": 105,
+   "EDGE": 15,
+   "OUT": 27
   },
   "guard": [
    "U29:N_roll=inf",
@@ -991,7 +967,7 @@
    "U4:pull_running_ACT=nan",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "7e5bb67fcb92"
+  "hash": "c33683b4ecb8"
  },
  "island": {
   "lights": {
@@ -1030,8 +1006,6 @@
    "U39:lvs_barrier": "EDGE",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "EDGE",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
@@ -1105,9 +1079,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "OUT",
    "U56:np": "IN",
-   "U57:cluster": "IN",
-   "U57:cores": "OUT",
-   "U57:plasma": "OUT",
    "U58:drift": "OUT",
    "U59:coupled": "OUT",
    "U60:moduli_axionDR": "OUT",
@@ -1145,12 +1116,13 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 105,
-   "EDGE": 16,
-   "OUT": 30
+   "IN": 104,
+   "EDGE": 15,
+   "OUT": 28
   },
   "guard": [
    "U29:N_roll=inf",
@@ -1160,7 +1132,7 @@
    "U4:pull_running_ACT=nan",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "f028ffbbc008"
+  "hash": "36c759f19fc5"
  },
  "n85": {
   "lights": {
@@ -1199,8 +1171,6 @@
    "U39:lvs_barrier": "OUT",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
@@ -1274,9 +1244,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "OUT",
    "U56:np": "IN",
-   "U57:cluster": "IN",
-   "U57:cores": "OUT",
-   "U57:plasma": "OUT",
    "U58:drift": "OUT",
    "U59:coupled": "OUT",
    "U60:moduli_axionDR": "OUT",
@@ -1314,18 +1281,19 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 112,
-   "EDGE": 13,
-   "OUT": 26
+   "IN": 111,
+   "EDGE": 12,
+   "OUT": 24
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "b8bc9053899a"
+  "hash": "d0947387904f"
  },
  "n110": {
   "lights": {
@@ -1364,8 +1332,6 @@
    "U39:lvs_barrier": "OUT",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
@@ -1439,9 +1405,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "OUT",
    "U56:np": "IN",
-   "U57:cluster": "IN",
-   "U57:cores": "OUT",
-   "U57:plasma": "OUT",
    "U58:drift": "OUT",
    "U59:coupled": "OUT",
    "U60:moduli_axionDR": "OUT",
@@ -1479,18 +1442,19 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 112,
-   "EDGE": 13,
-   "OUT": 26
+   "IN": 111,
+   "EDGE": 12,
+   "OUT": 24
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "6e8848311a12"
+  "hash": "bc409aa2fe34"
  },
  "dark_r_low": {
   "lights": {
@@ -1529,8 +1493,6 @@
    "U39:lvs_barrier": "OUT",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
@@ -1604,8 +1566,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "OUT",
    "U56:np": "IN",
-   "U57:cluster": "OUT",
-   "U57:cores": "OUT",
    "U58:drift": "OUT",
    "U59:coupled": "OUT",
    "U60:moduli_axionDR": "OUT",
@@ -1643,19 +1603,20 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 104,
-   "EDGE": 13,
-   "OUT": 33
+   "EDGE": 12,
+   "OUT": 31
   },
   "guard": [
    "U56:dark_neutron_lifetime_s=inf",
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "b811ea520829"
+  "hash": "da7598e5dbc0"
  },
  "mirror": {
   "lights": {
@@ -1694,8 +1655,6 @@
    "U39:lvs_barrier": "OUT",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
@@ -1769,9 +1728,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "OUT",
    "U56:np": "IN",
-   "U57:cluster": "IN",
-   "U57:cores": "OUT",
-   "U57:plasma": "OUT",
    "U58:drift": "OUT",
    "U59:coupled": "OUT",
    "U60:moduli_axionDR": "OUT",
@@ -1809,18 +1765,19 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 110,
-   "EDGE": 14,
-   "OUT": 27
+   "IN": 109,
+   "EDGE": 13,
+   "OUT": 25
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "e82138b60c4c"
+  "hash": "bfc5d55576ee"
  },
  "tier_DERIVED": {
   "lights": {
@@ -1859,8 +1816,6 @@
    "U39:lvs_barrier": "OUT",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
@@ -1934,9 +1889,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "OUT",
    "U56:np": "IN",
-   "U57:cluster": "IN",
-   "U57:cores": "IN",
-   "U57:plasma": "OUT",
    "U58:drift": "OUT",
    "U59:coupled": "OUT",
    "U60:moduli_axionDR": "OUT",
@@ -1974,18 +1926,19 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 112,
-   "EDGE": 14,
-   "OUT": 25
+   "IN": 110,
+   "EDGE": 13,
+   "OUT": 24
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "636ad86ccaf2"
+  "hash": "98131afd4be2"
  },
  "tier_RAILS": {
   "lights": {
@@ -2024,8 +1977,6 @@
    "U39:lvs_barrier": "OUT",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
@@ -2099,9 +2050,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "IN",
    "U56:np": "IN",
-   "U57:cluster": "IN",
-   "U57:cores": "IN",
-   "U57:plasma": "OUT",
    "U58:drift": "OUT",
    "U59:coupled": "OUT",
    "U60:moduli_axionDR": "OUT",
@@ -2139,18 +2087,19 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 120,
-   "EDGE": 14,
-   "OUT": 17
+   "IN": 118,
+   "EDGE": 13,
+   "OUT": 16
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "8ed192c20ae2"
+  "hash": "7394c3379ad3"
  },
  "tier_NATURAL": {
   "lights": {
@@ -2189,8 +2138,6 @@
    "U39:lvs_barrier": "IN",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
@@ -2264,9 +2211,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "IN",
    "U56:np": "IN",
-   "U57:cluster": "IN",
-   "U57:cores": "IN",
-   "U57:plasma": "OUT",
    "U58:drift": "IN",
    "U59:coupled": "IN",
    "U60:moduli_axionDR": "EDGE",
@@ -2304,18 +2248,19 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 124,
-   "EDGE": 15,
-   "OUT": 12
+   "IN": 122,
+   "EDGE": 14,
+   "OUT": 11
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "29b1078e96bf"
+  "hash": "a53131f72843"
  },
  "tier_CONDITIONAL": {
   "lights": {
@@ -2354,8 +2299,6 @@
    "U39:lvs_barrier": "IN",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
-   "U40:nu_inverse": "EDGE",
-   "U40:nu_osc_scale": "OUT",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "IN",
    "U42:PMNS": "IN",
@@ -2429,9 +2372,6 @@
    "U55:knob_up": "EDGE",
    "U56:alpha_MZ": "IN",
    "U56:np": "IN",
-   "U57:cluster": "IN",
-   "U57:cores": "IN",
-   "U57:plasma": "IN",
    "U58:drift": "IN",
    "U59:coupled": "IN",
    "U60:moduli_axionDR": "EDGE",
@@ -2469,17 +2409,18 @@
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U84:nu_osc_scale": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 133,
-   "EDGE": 15,
+   "IN": 130,
+   "EDGE": 14,
    "OUT": 3
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "db88ca277469"
+  "hash": "78176ab0fc3c"
  }
 }
