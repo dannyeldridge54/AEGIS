@@ -1,0 +1,56 @@
+{
+ "status": "FAIL",
+ "values": {
+  "spins": 1468,
+  "base_OUT": 27,
+  "verdict": {
+   "U48:extra_radiation": {
+    "status": "STRUCTURAL",
+    "example": null,
+    "range_dN": [
+     0.4744107781298446,
+     1.4289617813614768
+    ],
+    "range_aEMinv": null
+   },
+   "U56:alpha_MZ": {
+    "status": "STRUCTURAL",
+    "example": null,
+    "range_dN": null,
+    "range_aEMinv": [
+     83.64010062089783,
+     87.71738225457261
+    ]
+   }
+  },
+  "best": {
+   "rail": {
+    "nH_quiver": 0.0,
+    "sfermion_channel": 0.0,
+    "winding_running": 1.0,
+    "dark_photon_plasma": 0.0,
+    "p": 0.75
+   },
+   "dark": "SU(3) n_f 4 r 1e+03 xi 0.1",
+   "OUT": 26,
+   "IN": 107,
+   "dark_OUT": 3,
+   "two": {
+    "U48:extra_radiation": "OUT",
+    "U56:alpha_MZ": "OUT"
+   },
+   "new_out": [],
+   "dN_axion": 1.4289617813614768,
+   "alphaEM_inv_MZ": 86.40137685829588,
+   "Vol": 45213.34506215478,
+   "m32": 37323274784054.695,
+   "T_rh": 641176294.3907572,
+   "seq_power": 0.75
+  },
+  "z_needed_nH1": 4.076252527382701,
+  "tauY_needed": 83.09724628340825,
+  "tau_s": 1.8468105358179012,
+  "tau_b": 1269.1445603706056
+ },
+ "note": "1468 full-board spins (48 rail sets x 41 dark contents): extra_radiation STRUCTURAL (dN_axion 0.47-1.43, needs <= 0.09; Giudice-Masiero z >= 4.1 with one Higgs pair would do it); alpha_MZ STRUCTURAL (alpha_EM^-1 83.6-87.7 vs 127.95; a D7 U(1) would need tau_Y ~ 83 vs tau_s 1.8, tau_b 1269). Best spin: 26 board OUT (lead master 27), rails {'nH_quiver': 0.0, 'sfermion_channel': 0.0, 'winding_running': 1.0, 'dark_photon_plasma': 0.0, 'p': 0.75}, dark SU(3) n_f 4 r 1e+03 xi 0.1"
+}

@@ -127,3 +127,6 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   - extra_radiation STRUCTURAL: it is the volume-modulus axion (dN_axion 0.47-1.43; limit <= 0.09). Needs a Giudice-Masiero z >= 4.1 with one Higgs pair - not derived.
   - alpha_MZ STRUCTURAL and VISIBLE, not dark: alpha_EM^-1(M_Z) 83.6-87.7 vs 127.95 from the hypercharge running (k_Y 1.123). A D7 U(1) fix needs tau_Y ~ 83; the vacuum has tau_s 1.8, tau_b 1269 - no cycle of that size.
   - Best full board: 26 OUT (lead master 27) with the master rails and the SU(3) n_f 4, r 1000 dark copy. Master unchanged (Danny decides).
+- **CURVE** (PREREG_C429_CURVE + D1-D2; fixed board PREREG_C429_U4WALL): 51 vacua in g_s 0.100-0.150 with N <= 112 (6 new; steered seeds aimed at g_s 0.100-0.115,
+  N <= 112 before solving, volume aim). 2 601 spins. EDGE: all 8 pressed pass 4/4 hard checks (n_s, chi^2, uplift, eta_B) at 26 board OUT (the floor), chi^2 30.6-31.5/29.
+  Top: N 105, W0 3.89, g_s 0.1081 + dark SU(3) n_f 4, r 300 (m_pD/m_p 2.5e3, xi_D 0.076 from the reheating split). No cliff on the fixed board (no vacuum >= 30 vacuum-side OUT).
