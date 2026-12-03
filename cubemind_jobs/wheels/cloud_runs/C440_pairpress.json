@@ -1,0 +1,484 @@
+{
+ "teeth": {
+  "T1": true,
+  "T2": true,
+  "T2_detail": {
+   "broken": [
+    "U12h:higgs_tanb",
+    "U12t:ewsb",
+    "U13w0:wino0",
+    "U13w:wino",
+    "U43:electron_EDM",
+    "U43:muon_mu_e_gamma",
+    "U43:neutron_EDM",
+    "U4:n_s",
+    "U4:r",
+    "U4:running",
+    "U54:LHC_wino",
+    "U66:EW_precision",
+    "U66:MW",
+    "U67:Bsmumu",
+    "U67:bsgamma",
+    "U75:higgs_couplings"
+   ],
+   "restored_state": {
+    "seq_power": 1.7849963328991365,
+    "Vol": 6731.41572630175,
+    "C": 1.468977188786711e-06,
+    "w0_thread": -0.9009507673093053,
+    "hyperD7_dev": 0.1808550212082248,
+    "rotation_mechanism": 1.0,
+    "vol_stab_inf": 1.0,
+    "lepton_circulant": 1.0,
+    "xi_D": 0.0002,
+    "LamD_ratio": 0.20550290308915492,
+    "beta_dtheta": 3.0,
+    "beta_calibrated": 1.0
+   }
+  }
+ },
+ "start_state": {
+  "w0_thread": -0.9009507673093053,
+  "hyperD7_dev": 0.1808550212082248,
+  "rotation_mechanism": 1.0,
+  "vol_stab_inf": 1.0,
+  "lepton_circulant": 1.0
+ },
+ "state": {
+  "w0_thread": -0.9009507673093053,
+  "hyperD7_dev": 0.1808550212082248,
+  "rotation_mechanism": 1.0,
+  "vol_stab_inf": 1.0,
+  "lepton_circulant": 1.0,
+  "xi_D": 0.0002,
+  "LamD_ratio": 0.20550290308915492,
+  "beta_dtheta": 3.0,
+  "beta_calibrated": 1.0
+ },
+ "roles": {
+  "w0_thread": "DIAL",
+  "hyperD7_dev": "DIAL",
+  "rotation_mechanism": "DIAL",
+  "vol_stab_inf": "DIAL",
+  "lepton_circulant": "DIAL",
+  "xi_D": "DIAL",
+  "LamD_ratio": "DIAL",
+  "beta_dtheta": "DIAL",
+  "beta_calibrated": "DIAL"
+ },
+ "lead_values": {
+  "w0_thread": -0.9999999876810697,
+  "hyperD7_dev": 0.38706665206240287,
+  "rotation_mechanism": 0.0,
+  "vol_stab_inf": 0.0,
+  "lepton_circulant": 0.0,
+  "xi_D": 0.2,
+  "LamD_ratio": 205.50290308915493,
+  "beta_dtheta": 0.0,
+  "beta_calibrated": 0.0
+ },
+ "history": [
+  {
+   "cycle": 0,
+   "single_accepted": [],
+   "pair_accepted": [
+    {
+     "inputs": {
+      "xi_D": 0.0002,
+      "LamD_ratio": 0.20550290308915492
+     },
+     "fixed": [
+      "U83:pi0_BBN",
+      "U83:relic_pion"
+     ],
+     "traded": []
+    },
+    {
+     "inputs": {
+      "beta_dtheta": 3.0,
+      "beta_calibrated": 1.0
+     },
+     "fixed": [
+      "U36:birefringence"
+     ],
+     "traded": []
+    }
+   ],
+   "n_pair_tried": 50,
+   "pair_near_misses": [
+    {
+     "inputs": {
+      "xi_D": 0.0002,
+      "LamD_ratio": 0.20550290308915492
+     },
+     "net": -2,
+     "fixed": [
+      "U83:pi0_BBN",
+      "U83:relic_pion"
+     ],
+     "broke": []
+    },
+    {
+     "inputs": {
+      "dD_h": 867874.8735051388,
+      "xi_D": 0.0002
+     },
+     "net": -1,
+     "fixed": [
+      "U83:pi0_BBN"
+     ],
+     "broke": []
+    },
+    {
+     "inputs": {
+      "xi_D": 0.0002,
+      "LamD_ratio": 20.550290308915493
+     },
+     "net": -1,
+     "fixed": [
+      "U83:pi0_BBN"
+     ],
+     "broke": []
+    },
+    {
+     "inputs": {
+      "beta_dtheta": 3.0,
+      "beta_calibrated": 1.0
+     },
+     "net": -1,
+     "fixed": [
+      "U36:birefringence"
+     ],
+     "broke": []
+    },
+    {
+     "inputs": {
+      "dD_h": 8678748.735051388,
+      "dark_U1_massless": 1.0
+     },
+     "net": -1,
+     "fixed": [
+      "U83:pi0_BBN",
+      "U83:relic_pion"
+     ],
+     "broke": [
+      "U83:plasma"
+     ]
+    },
+    {
+     "inputs": {
+      "dD_p": 84196.81608631944,
+      "dark_U1_massless": 1.0
+     },
+     "net": -1,
+     "fixed": [
+      "U83:pi0_BBN",
+      "U83:relic_pion"
+     ],
+     "broke": [
+      "U83:plasma"
+     ]
+    },
+    {
+     "inputs": {
+      "xi_D": 0.2,
+      "dark_U1_massless": 1.0
+     },
+     "net": -1,
+     "fixed": [
+      "U83:pi0_BBN",
+      "U83:relic_pion"
+     ],
+     "broke": [
+      "U83:plasma"
+     ]
+    },
+    {
+     "inputs": {
+      "M_s_in": 1512440258391514.2,
+      "dark_U1_massless": 1.0
+     },
+     "net": -1,
+     "fixed": [
+      "U83:pi0_BBN",
+      "U83:relic_pion"
+     ],
+     "broke": [
+      "U83:plasma"
+     ]
+    },
+    {
+     "inputs": {
+      "dark_U1_massless": 1.0,
+      "LamD_ratio": 205.50290308915493
+     },
+     "net": -1,
+     "fixed": [
+      "U83:pi0_BBN",
+      "U83:relic_pion"
+     ],
+     "broke": [
+      "U83:plasma"
+     ]
+    },
+    {
+     "inputs": {
+      "dark_U1_massless": 1.0,
+      "dark_qD_set": 0.0
+     },
+     "net": -1,
+     "fixed": [
+      "U83:pi0_BBN",
+      "U83:relic_pion"
+     ],
+     "broke": [
+      "U83:plasma"
+     ]
+    }
+   ],
+   "bad_after": 29
+  },
+  {
+   "cycle": 1,
+   "single_accepted": [],
+   "pair_accepted": [],
+   "n_pair_tried": 37,
+   "pair_near_misses": [
+    {
+     "inputs": {
+      "gs_m": 0.01065,
+      "alpha_G_inv": 35.196997327486905
+     },
+     "net": 0,
+     "fixed": [
+      "U86:proton",
+      "U87:gauge_abs"
+     ],
+     "broke": [
+      "U45:LVS_closure",
+      "U82:vac_budget"
+     ]
+    },
+    {
+     "inputs": {
+      "M_s_in": 1512440258391514.2,
+      "gs_m": 0.03367825708079324
+     },
+     "net": 1,
+     "fixed": [
+      "U86:proton"
+     ],
+     "broke": [
+      "U45:LVS_closure",
+      "U82:vac_budget"
+     ]
+    },
+    {
+     "inputs": {
+      "m32": 8922201595918.586,
+      "gs_m": 0.03367825708079324
+     },
+     "net": 1,
+     "fixed": [
+      "U86:proton"
+     ],
+     "broke": [
+      "U45:LVS_closure",
+      "U82:vac_budget"
+     ]
+    },
+    {
+     "inputs": {
+      "Vol": 67314.15726301749,
+      "gs_m": 0.03367825708079324
+     },
+     "net": 1,
+     "fixed": [
+      "U86:proton"
+     ],
+     "broke": [
+      "U45:LVS_closure",
+      "U82:vac_budget"
+     ]
+    },
+    {
+     "inputs": {
+      "gs_m": 0.03367825708079324,
+      "alpha_G_inv": 35.196997327486905
+     },
+     "net": 1,
+     "fixed": [
+      "U86:proton"
+     ],
+     "broke": [
+      "U45:LVS_closure",
+      "U82:vac_budget"
+     ]
+    },
+    {
+     "inputs": {
+      "M_s_in": 1512440258391514.2,
+      "seq_power": 0.23717082451262844
+     },
+     "net": 2,
+     "fixed": [
+      "U86:proton"
+     ],
+     "broke": [
+      "U12h:higgs_tanb",
+      "U13:stability",
+      "U38:soft_scale"
+     ]
+    },
+    {
+     "inputs": {
+      "m32": 8922201595918.586,
+      "seq_power": 0.23717082451262844
+     },
+     "net": 2,
+     "fixed": [
+      "U86:proton"
+     ],
+     "broke": [
+      "U12h:higgs_tanb",
+      "U13:stability",
+      "U38:soft_scale"
+     ]
+    },
+    {
+     "inputs": {
+      "Vol": 67314.15726301749,
+      "seq_power": 0.23717082451262844
+     },
+     "net": 2,
+     "fixed": [
+      "U86:proton"
+     ],
+     "broke": [
+      "U12h:higgs_tanb",
+      "U13:stability",
+      "U38:soft_scale"
+     ]
+    },
+    {
+     "inputs": {
+      "seq_power": 0.23717082451262844,
+      "gs_m": 0.1065
+     },
+     "net": 2,
+     "fixed": [
+      "U86:proton"
+     ],
+     "broke": [
+      "U12h:higgs_tanb",
+      "U13:stability",
+      "U38:soft_scale"
+     ]
+    },
+    {
+     "inputs": {
+      "seq_power": 0.23717082451262844,
+      "alpha_G_inv": 35.196997327486905
+     },
+     "net": 2,
+     "fixed": [
+      "U86:proton"
+     ],
+     "broke": [
+      "U12h:higgs_tanb",
+      "U13:stability",
+      "U38:soft_scale"
+     ]
+    }
+   ],
+   "bad_after": 29
+  }
+ ],
+ "lead_bad": 38,
+ "final_bad": 29,
+ "residue": [
+  "U36:O3_poles",
+  "U36:asymmetry_tuning",
+  "U41:leptogenesis",
+  "U42:CKM",
+  "U42:PMNS",
+  "U42:down_masses",
+  "U42:lepton_masses",
+  "U42:nu_split",
+  "U42:up_masses",
+  "U43:neutron_lifetime_beam",
+  "U44:BBN_elements_Li7H",
+  "U44:dark_energy_Omega_Lambda",
+  "U48:extra_radiation",
+  "U48:lensing_S8_DES",
+  "U50:sound",
+  "U53:sin2w",
+  "U55:knob_down",
+  "U55:knob_up",
+  "U56:alpha_MZ",
+  "U58:drift",
+  "U59:coupled",
+  "U60:moduli_axionDR",
+  "U61:IGMF",
+  "U62:desi_dark_energy",
+  "U76:cmb_spectra",
+  "U83:relic",
+  "U84:nu_osc_scale",
+  "U86:proton",
+  "U87:gauge_abs"
+ ],
+ "residue_units": [
+  "U36",
+  "U41",
+  "U42",
+  "U43",
+  "U44",
+  "U48",
+  "U50",
+  "U53",
+  "U55",
+  "U56",
+  "U58",
+  "U59",
+  "U60",
+  "U61",
+  "U62",
+  "U76",
+  "U83",
+  "U84",
+  "U86",
+  "U87"
+ ],
+ "eft_class": {
+  "U36:O3_poles": "NOT-EFT",
+  "U36:asymmetry_tuning": null,
+  "U41:leptogenesis": "NOT-EFT",
+  "U42:CKM": "EFT-WINDOW",
+  "U42:PMNS": "NOT-EFT",
+  "U42:down_masses": "EFT-WINDOW",
+  "U42:lepton_masses": "NOT-EFT",
+  "U42:nu_split": "EFT-WINDOW",
+  "U42:up_masses": "NOT-EFT",
+  "U43:neutron_lifetime_beam": "TENSION",
+  "U44:BBN_elements_Li7H": "TENSION",
+  "U44:dark_energy_Omega_Lambda": "STRUCTURE",
+  "U48:extra_radiation": "TENSION",
+  "U48:lensing_S8_DES": "TENSION",
+  "U50:sound": "EFT-WINDOW",
+  "U53:sin2w": "NOT-EFT",
+  "U55:knob_down": "STRUCTURE",
+  "U55:knob_up": "STRUCTURE",
+  "U56:alpha_MZ": null,
+  "U58:drift": "EFT-WINDOW",
+  "U59:coupled": "EFT-WINDOW",
+  "U60:moduli_axionDR": "TENSION",
+  "U61:IGMF": "NOT-EFT",
+  "U62:desi_dark_energy": "EFT-WINDOW",
+  "U76:cmb_spectra": "STRUCTURE",
+  "U83:relic": "STRUCTURE",
+  "U84:nu_osc_scale": "STRUCTURE",
+  "U86:proton": "STRUCTURE",
+  "U87:gauge_abs": "NO-SCALE"
+ },
+ "seconds": 189.8
+}
