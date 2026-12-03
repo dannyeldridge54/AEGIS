@@ -1,3 +1,9 @@
+> **CURRENT STATUS (3 Dec 2026, 14:10; supersedes earlier lines where they disagree - catalogue UFE_CATALOGUE_C430.md S1-S29).**
+> Lead: LVS IIB, WP4[7,2,12,6,3] (h11 13, h21 49, chi -72), N 100, W0 3.79, g_s 0.1065, Vol 6.74e4; SM on D3s at dP3; partial dark copy.
+> Board (151 lights): DERIVED 24 / RAILS 20 / NATURAL 20 / CONDITIONAL 4 OUT -> 12 blocks -> 9 required failures (volume hold, baryogenesis, gauge abs, hypercharge, neutrino scale, dark radiation, dark pions, flavour, dark energy) in DERIVED-NATURAL; 3 in CONDITIONAL. chi2 30.8/29.
+> Superseded statements: baryogenesis IN (now OUT except CONDITIONAL with a tuned Majorana cycle); LOOPTAU hypercharge IN (was a running-coefficient bug); VOLSTAB barrier IN (tuned only); dark radiation 'cleared' (EDGE at best, BLOCKED for justified z); U86 proton IN (EDGE: worst case fails); eta_B PASS in DERIVED (FAIL once diluted); 3 Higgs pairs (at most 1); B7 proton FAIL by lock (superseded by U86); M1 on rung 3 (with the dP3 small cycle M1 ~1.5 GeV); 'basin' centre (a slope); P22 gauge-neutrino meeting (wrong convention; withdrawn); third lead g_s 0.047 (worse: 16-29 failures).
+> Small cycle: SU(3)-condensate reading (TAUS) is current; the E3-small-cycle statement (E3SMALL) is superseded for the Majorana mass; U22 hidden-EFT n/a status to be re-checked.
+
 # UFE derive-all results (C427, 2-3 Dec 2026)
 
 Every row of UFE_DERIVE_ALL_PLAN is now an engine stage (ufe_derive.py, 33 stages, between the plan items and Q). The solved vacuum is
