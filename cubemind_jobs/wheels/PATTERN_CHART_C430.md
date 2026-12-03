@@ -198,3 +198,9 @@ Of the 9 required failures: 3 need a discrete new mechanism (baryogenesis source
   baryogenesis + birefringence switches (U36), volume-holding inflation (U39), lepton circulant (flavour), dark sector (xi_D and Lambda_D/Lambda_QCD both x0.001).
 - Residue 29 -> 13 ingredients + 9 hubs (READ graph); ~10 counting the dark-energy family once. Hubs = the centre numbers (Vol, m32, M_s, g_s, seq_power, T_rh, M_PS, w0, wa).
 - EFT stage, now complete with process scales for U82-U87: every residue light needs an O(1) change at its own scale -> the missing pieces are leading-order terms.
+
+## P31 node sum rule (C443 agent GS) - DERIVED
+Sum over the six dP3 nodes of 1/alpha_a = 1/g_s, independent of B-periods and blow-ups. At the lead 1/g_s = 9.39, so the D3-quiver SM can never reach the observed 1/alpha ~ 25-43: the g_s ladder (P25) is a theorem, not a missing factor.
+Correction to P29: U45 LVS closure at small g_s does NOT need a new Calabi-Yau - a small-cycle gaugino condensate SU(N) (a = 2 pi/N, N ~ 6 at g_s 0.023) repairs it (N is a KNOB). The real wall at small g_s is U82 tadpole room (x5-10).
+## P32 literature fold results (C443)
+dark radiation: standard formula is scale-free; needs Giudice-Masiero z ~ 3 (KNOB) -> ACCEPT-CONDITIONAL-WITH-KNOB. flavour: standard dP Yukawas leave the first family massless; dP>=2 cannot give realistic tree-level CKM -> STRUCTURAL (construction). g_s ladder: sum-rule no-go -> needs g_s <= 0.019 + condensate + tadpole room, or D7 SM.

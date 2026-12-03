@@ -1,0 +1,20 @@
+{
+ "patch": "patch_gs",
+ "path": "patches/patch_gs.py",
+ "label": "CONDITIONAL",
+ "source": "hep-th/9905111 eq 3.8 (b_a = 1/|Gamma| point); hep-th/9803015, hep-th/9603167 (fractional-brane couplings sum to the D3 one); arXiv:1206.5237 eqs (59),(65),(71) and sec 4.3 (f = S + q T_+, D-terms fix tau_+ = b = 0); arXiv:0810.5660 sec 2.1",
+ "knobs": [
+  "B-period split b_U1 = 0.24 x4 (rank-1 nodes 0,1,2,4), b_SU3 = 0.02, b_SU2 = 0.02 (sum = 1)"
+ ],
+ "selfcheck": true,
+ "fixed": [],
+ "broke": [],
+ "net": 0,
+ "unit_lights": {
+  "U86:proton": "EDGE",
+  "U87:gauge_abs": "OUT"
+ },
+ "F3": null,
+ "F4": null,
+ "verdict": "REJECT"
+}
