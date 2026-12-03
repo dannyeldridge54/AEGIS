@@ -213,3 +213,7 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
 - **Conditional tier updated:** natural tier (10) + 4 labelled knobs (Li7 3, S8 0.01, dark-photon mass 0.01, B 1e-15 G) -> **6 OUT, all flavour**; chi^2 29.6/29 (p 0.43),
   n_s, eta_B, uplift PASS. The hypercharge knob is no longer needed (LOOPTAU). Flavour: the board's best texture (M5, 11 parameters, Y_e = Y_d, dP1 blow-up)
   has chi^2 181 for 4 dof - the texture itself fails; a new texture (radiative light family + blow-up r = Vol^-1/2) is the next model-building step.
+- **M6** (PREREG_C429_M6): FAIL. Radiative light family + r = Vol^-1/2 = 0.0039: chi^2 160 for 2 dof (a_u 6.3, a_d 0.69, a_e -0.45); with r free (M6r) 167 for 1 dof.
+  Diagnosis: the lights that stay OUT (c/t, mu/tau, Delta m^2 ratio, PMNS s^2 theta12, s^2 theta23) come from the texture's Pati-Salam relations, Y_e = Y_d and
+  m_nu ~ Y_u Y_u^T (fermion.py "PS"). The lead is the SM at a dP3 point, not Pati-Salam - the flavour lights test a texture from the earlier PS branch.
+  Next model-building step: an SM-at-dP3 texture (independent lepton couplings, G49; neutrinos from the inverse seesaw with the 77-sector singlets, G09) - then refit.
