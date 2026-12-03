@@ -5,17 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UFE Engine</title>
 <style>
-:root { --bg:#f4f2ec; --panel:#fffdf8; --ink:#1d1f24; --mute:#6b6f78; --line:#ddd8cc; --pass:#1f7a4d; --pass-bg:#e1f2e8; --edge:#9a6400; --edge-bg:#fbefd6;
-        --out:#b3261e; --out-bg:#f9e0de; --open:#3d5a80; --open-bg:#e3eaf3; --na:#6b6f78; --na-bg:#ecebe6; --run:#5b3fb8; --run-bg:#ebe5fb; --bar:#2f6f9f; color-scheme: light }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#121418; --panel:#1a1d23; --ink:#e7e5df; --mute:#9aa0aa; --line:#2c3038;
-        --pass:#5fd49a; --pass-bg:#173326; --edge:#f0b44c; --edge-bg:#3a2c12; --out:#ff7b72; --out-bg:#3d1a18; --open:#8fb4e3; --open-bg:#1b2a3d; --na:#9aa0aa; --na-bg:#23262c; --run:#b8a2ff; --run-bg:#2a2245; --bar:#6fb1e6; color-scheme: dark } }
-:root[data-theme="dark"] { --bg:#121418; --panel:#1a1d23; --ink:#e7e5df; --mute:#9aa0aa; --line:#2c3038; --pass:#5fd49a; --pass-bg:#173326; --edge:#f0b44c; --edge-bg:#3a2c12;
-        --out:#ff7b72; --out-bg:#3d1a18; --open:#8fb4e3; --open-bg:#1b2a3d; --na:#9aa0aa; --na-bg:#23262c; --run:#b8a2ff; --run-bg:#2a2245; --bar:#6fb1e6; color-scheme: dark }
+:root { --bg:#0f141a; --panel:#161d25; --ink:#e3e9ef; --mute:#8d9aa7; --line:#26313d; --accent:#5fb0d8;
+        --pass:#62c08a; --pass-bg:rgba(98,192,138,.14); --edge:#e2b257; --edge-bg:rgba(226,178,87,.14); --out:#e27d7d; --out-bg:rgba(226,125,125,.14);
+        --open:#5fb0d8; --open-bg:rgba(95,176,216,.13); --na:#8d9aa7; --na-bg:rgba(141,154,167,.12); --run:#a68be0; --run-bg:rgba(166,139,224,.16); --bar:#5fb0d8; color-scheme: dark }
+/* C418: Janus (CubeMind node1) visual language - one dark look, same tokens as the Janus dashboard */
 * { box-sizing: border-box }
-body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.45 ui-sans-serif, "Segoe UI", system-ui, sans-serif; padding: 18px max(16px, env(safe-area-inset-left, 0px)) 40px max(16px, env(safe-area-inset-right, 0px)) }
+body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.45 "Segoe UI", system-ui, sans-serif; padding: 0 0 40px }
+.wrap { padding: 14px max(18px, env(safe-area-inset-left, 0px)) 0 max(18px, env(safe-area-inset-right, 0px)) }
+header { padding:14px 18px; border-bottom:1px solid var(--line); margin:0 }
+nav button { background:none; border:1px solid var(--line); color:var(--ink); border-radius:6px; padding:4px 10px; margin-left:6px; cursor:pointer; font:inherit; font-size:12.5px }
+nav button.on { border-color:var(--accent); color:var(--accent) }
+#janus { display:none; width:100%; height:calc(100vh - 64px); border:0; background:var(--bg) }
+.pill { border:1px solid currentColor }
 .mono { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace }
 header { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:baseline; margin-bottom:14px }
-h1 { font-size:22px; margin:0; letter-spacing:.02em }
+h1 { font-size:18px; margin:0 }
 h2 { font-size:12px; text-transform:uppercase; letter-spacing:.09em; color:var(--mute); margin:0 0 10px }
 .sub { color:var(--mute) }
 .grid { display:grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1fr); gap:14px }
@@ -51,8 +55,10 @@ pre { margin:0; max-height:300px; overflow:auto; font-size:11.5px; color:var(--m
   <h1>UFE Engine</h1>
   <span id="state" class="pill s-WAIT">waiting</span>
   <span class="sub" id="now"></span>
-  <button class="toggle" id="theme" type="button">theme</button>
+  <nav style="margin-left:auto"><button id="v-ufe" class="on" type="button">UFE engine</button><button id="v-janus" type="button">Janus</button></nav>
 </header>
+<iframe id="janus" title="Janus (CubeMind node1) dashboard"></iframe>
+<div class="wrap" id="ufe">
 <div class="grid">
   <div class="stack">
     <section class="panel">
@@ -76,14 +82,17 @@ pre { margin:0; max-height:300px; overflow:auto; font-size:11.5px; color:var(--m
     <section class="panel"><h2>Passes</h2><table><tbody id="hist"></tbody></table></section>
   </div>
 </div>
+</div>
 <script>
 const $ = id => document.getElementById(id);
 const cls = s => { s = String(s || 'WAIT').toUpperCase().replace('/', ''); return 's-' + (s === 'NA' ? 'NA' : s) };
 const esc = s => String(s ?? '').replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const fmt = (x, d=4) => (x === null || x === undefined) ? '-' : (typeof x === 'number' ? (Math.abs(x) >= 1e4 || (Math.abs(x) < 1e-3 && x !== 0) ? x.toExponential(2) : +x.toFixed(d)) : esc(x));
-try { const t = localStorage.getItem('ufe-theme'); if (t) document.documentElement.dataset.theme = t } catch (e) {}
-$('theme').onclick = () => { const r = document.documentElement; const n = r.dataset.theme === 'dark' ? 'light' : (r.dataset.theme === 'light' ? '' : 'dark');
-  if (n) r.dataset.theme = n; else delete r.dataset.theme; try { localStorage.setItem('ufe-theme', n) } catch (e) {} };
+function view(v) { $('ufe').style.display = v === 'ufe' ? '' : 'none'; $('janus').style.display = v === 'janus' ? 'block' : 'none';
+  $('v-ufe').classList.toggle('on', v === 'ufe'); $('v-janus').classList.toggle('on', v === 'janus');
+  if (v === 'janus' && !$('janus').src) $('janus').src = '/janus'; try { localStorage.setItem('ufe-view', v) } catch (e) {} }
+$('v-ufe').onclick = () => view('ufe'); $('v-janus').onclick = () => view('janus');
+try { if (localStorage.getItem('ufe-view') === 'janus') view('janus') } catch (e) {}
 function render(d) {
   const L = d.live || {}, S = d.status || {}, items = S.items || {};
   const running = String(L.state || '').startsWith('running') || String(L.state || '').startsWith('teeth running');
