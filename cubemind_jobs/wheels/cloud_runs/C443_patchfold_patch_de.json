@@ -1,0 +1,28 @@
+{
+ "patch": "patch_de",
+ "path": "patches/patch_de.py",
+ "label": "CONDITIONAL",
+ "source": "arXiv:0808.0189 (thawing calibration wa=-1.58(1+w0)); arXiv:2112.10779, 2112.10783 (LVS moduli quintessence); arXiv:0808.0691 (fibre potential slope); arXiv:2503.14738 (DESI DR2)",
+ "knobs": [
+  "lam=2/sqrt3 (fibre slope; set by which modulus rolls, not by (gs, W0, Vol)); V0 tuned to Omega_DE (same cc tuning as Lambda)"
+ ],
+ "selfcheck": true,
+ "fixed": [],
+ "broke": [],
+ "net": 0,
+ "unit_lights": {
+  "U49:chronometers": "IN",
+  "U50:sound": "OUT",
+  "U51:G_drift": "IN",
+  "U51:growth": "IN",
+  "U58:drift": "OUT",
+  "U59:coupled": "OUT",
+  "U62:desi_dark_energy": "EDGE",
+  "U63:scalar_axion": "EDGE",
+  "U63:scalar_dark_energy": "EDGE",
+  "U76:cmb_spectra": "EDGE"
+ },
+ "F3": null,
+ "F4": null,
+ "verdict": "REJECT"
+}
