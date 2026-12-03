@@ -378,13 +378,18 @@ def d_CURVE(ctx, rounds=6, band=(0.100, 0.150), procs=None, K=8):   # CURVE D1: 
     from r2sys.checkpoint import stage
     W = UE.WINDOW; sols = _all_sols(); new_in = 0
     good = lambda s: s['trunc'] is not None and s['trunc'] < W['trunc_max'] and s['resid'] < W['resid_max'] and s['g_s'] and s['W0'] > 1e-6
+    Q = EV.Vacuum(EV.Periods(order=24)).Q; sband = (0.100, 0.115)              # CURVE D2: steer seeds to the low-flux, good-volume corner
     for k in range(rounds):
-        C = stage('C429_curve_gather', dict(round=k, band=band, seed=4290 + k, Nmax=112), lambda: EV.gather(EV.targets_band(4290 + k, *band), Nmax=112))
+        C = stage('C429_curve_gather', dict(round=k, band=sband, seed=4300 + k, Nmax=112), lambda: EV.gather(EV.targets_band(4300 + k, *sband), Nmax=112))
         seen = {tuple(s['F'] + s['H']) for s in sols}; can = {}
         for kk, vv in C.items():
             c = EV.canon_sl2z(kk[:10], kk[10:])
+            Nk = float(np.array(c[:10]) @ Q @ np.array(c[10:]))
+            if not (0 < abs(Nk) <= 112): continue                                # D2: flux budget before solving
             if c not in seen and (c not in can or vv[2] < can[c][2]): can[c] = vv
-        R = stage('C429_curve_round', dict(round=k, n=len(can), band=band, seed=4290 + k), lambda: EV.run_search(can))
+        n0 = len(can); can, _pv = EV.vol_aim(can, 2e4, 1.3e5)                    # D2: predicted volume in the good band
+        print(f'[CURVE] round {k + 1}: {len(C)} gathered, {n0} within N <= 112, {len(can)} aimed at Vol 2e4-1.3e5 -> solving', flush=True)
+        R = stage('C429_curve_round', dict(round=k, n=len(can), band=sband, seed=4300 + k, steer='D2'), lambda: EV.run_search(can))
         nw = [s for s in R['sols'] if good(s) and band[0] <= s['g_s'] <= band[1] and 0 < s['N'] <= 112]
         new_in += len(nw); sols += R['sols']; print(f'[CURVE] round {k + 1}/{rounds}: {len(can)} new candidates, {len(nw)} controlled vacua in the band', flush=True)
     u = {}
