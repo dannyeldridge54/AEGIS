@@ -144,3 +144,8 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   Both dial values are assumptions (labelled), not derivations; master unchanged (Danny decides).
   Still OUT (22), by bridge root: R1 flavour 6, R3 hypercharge 3, R4 dark energy 3 + moduli split 1, R5 hidden EFT 1 + dark plasma 1, R7 Li7 1 + S8 1,
   baryogenesis 2, LVS barrier 1, IGMF 1, COBE (blow-up lens) 1.
+- **TARGET3** (PREREG_C429_TARGET3): every mechanism field.py implements, spun together (261 moves, 3 261 conditional touches, 418 clearing pairs). 26 -> 19 OUT, no new OUT:
+  RAIL coupled_de = 1 (dark energy as the coupled field, C364) + DIAL dd_beta -0.2 + DIAL dd_slope 1.5 clear the whole R4 dark-energy group (DESI fit, drift, coupled,
+  scalar axion, scalar dark energy); RAIL sfermion_channel + DIAL p 0.57 clear extra radiation + moduli axion DR. Pressed: n_s PASS, chi^2 29.6/29 (p 0.43), eta_B PASS, uplift PASS.
+  Dials are assumptions (labelled); master unchanged. Not moved by any mechanism the engine has (19): R1 flavour 6 (knob_kappa with flavour_vev does not clear them),
+  R3 hypercharge 3, baryogenesis 2 (knob_cpAD, AD_cut_winding do not), moduli split, hidden EFT, dark plasma, Li7, S8 (DES), LVS barrier, IGMF, COBE (blow-up lens).
