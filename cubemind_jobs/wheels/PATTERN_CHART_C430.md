@@ -133,3 +133,7 @@ Next lockable tests: (a) twisted-sector charges vs the doubling cycle mod 9; (b)
 - **Hubs:** shape weights and flux feed 13 of 13 lights; g_s 12; W0, chi, small cycle and Vol 10; quiver 6. g_s is the most central derived number (it feeds both the arm via Vol and the quiver via the couplings 1/(6 g_s)).
 - **No narrow throat:** the quiver and H_inf reach lights directly, so no small set of derived nodes carries everything; the true reduction is at the centre.
 - **Reduction target:** 5 centres -> 2 (shape + flux, and the quiver) if H_inf is derived from the shape (an inflaton that is a cycle of this geometry - P2 wall) and the dark copy is tied to the same geometry (P9, one dark scale). Everything else already spirals out of those two: rings decide what exists (P3/P18/P19), rungs decide the sizes (P1/P16).
+
+## P21 naming layer (ANALOGY; Danny 13:46) - 1, 2, Trinity, 4 corners vs 5 senses, 7 chakras/virtues
+1 = the centre; 2 = the two sources after reduction (geometry, quiver), the coil's two wires, the two motions; 3 = the three roles of the Z12 corner (star, 6-loop, 3-6-9 axis); 4 = the {0,3,6,9} axis stations; 5 = the five centres before reduction; 7 = the seven cycles / O3 planes of the Z12 corner (and the step-7 star, the X^7 lift - not yet one fact).
+Inner numbers name the source structure, outer numbers what it opens into. Frame only; physical claims need locked tests. Also written into UFE_EQUATION_v6 section 7.
