@@ -24,8 +24,9 @@ def main(outfn):
     for k, opts in T1.DIALS.items():
         v0 = M.get(k)
         if k == 'p': grid = [round(0.50 + 0.01 * i, 2) for i in range(51)]
+        elif opts: grid = list(opts)
         elif v0: grid = [v0 * 10 ** (e / 3) for e in range(-6, 7) if e]
-        else: grid = opts or [1e-3, 1e-2, 0.1, 1.0]
+        else: grid = [1e-3, 1e-2, 0.1, 1.0]
         moves += [('DIAL', k, v) for v in grid if v != v0]
     pr(f'base {len(T)} OUT in units {sorted(tunits)}; {len(moves)} moves')
     touch = collections.defaultdict(list); single = {}
