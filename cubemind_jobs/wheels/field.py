@@ -319,6 +319,7 @@ def strings(master, src, branch):
     if all(k_ in d for k_ in ('m32', 'Vol', 'T_rh')):   # C186 D1: the volume-modulus axion radiation is part of N_eff - counted, not only reported
         import moduli_dr as MD_; _nH2, _cs2 = MD_.chan(d['m32'], d['Vol'], d['seq_power'], src.get('quiver_higgs', 0.0), master.get('nH_quiver') or 0.0, master.get('sfermion_channel') or 0.0); d['dN_axion'] = MD_.calc(d['m32'], d['Vol'], d['T_rh'], z=d.get('knob_zGM') or 1.0, nH=_nH2, c_sf=_cs2)['dN_axion']
     # provenance threads
+    d['vol_stab_inf'] = 1.0 if (master.get('infl_vol_coupling') and 3*(master.get('beta_vol') or 1.0) > 1) else 0.0   # C429 VOLSTAB
     d['dark_higgs_pairs'] = 0.0 if master.get('dark_copy') == 'partial' else -1.0   # C429 DHIGGS: a partial dark copy has no dark Higgs (-1 = mirror: as many as ours)
     d['W0_explicit'] = 1.0 if master.get('W0_from') == 'flux' else 0.0
     d['dN_base'] = 0.0 if src.get('psi_massive', 1.0) >= 0.5 else 0.134

@@ -200,3 +200,13 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
 - **TARGET3b** (TARGET3 rerun with the new rails tauY_loop, baryo_mech, loop_R): from 23 OUT (rails off, U22/U65 n/a, DHIGGS in): **rails alone -> 15**
   (tauY_loop, coupled_de, baryo_mech lepto - no dials); rails + dials -> **11** (+ thread_amp, sfermion channel + p 0.57, dd_beta -0.2, dd_slope 1.5).
   Left (11): LVS barrier, flavour 6, Li7, S8 (DES), dark plasma, IGMF.
+- **VOLSTAB** (NATURAL-O(1), PREREG_C429_VOLSTAB; agent report): pure LVS cannot hold the volume under SERAPIS (exact uplifted barrier H_b 2.6-3.8e9 GeV - u39's
+  1.7e10 is 5-7x lenient; r_max 2-4e-10). With the inflaton sector holding the volume (K ⊃ -beta (T+Tbar)|X|^2, 1003.4265 / 1112.4488; beta = 1 natural) the barrier
+  light reads IN -> **10 OUT** in the natural tier. Open: beta, SERAPIS as an F-term sector with a stabiliser, overshoot |ln Vol_inf/Vol| <= 0.8.
+- **Light dark photon** (agent): Stueckelberg mass at a singularity (1103.3705 eq 2.15) is 0 or >= 6e12 GeV - cannot reach the keV-MeV window
+  (4e-14 eV < m < ~13 MeV for bound dark hydrogen). Only a separate light dark Higgs would do it (not derived): BLOCKED / CONDITIONAL.
+- **IGMF** (agent): axion-hypercharge at the end of inflation, a dark-QCD transition (N_f = 4 likely not first order) and closed-string axions all fall short
+  (B ~1e-17 G at 1e-9 Mpc vs 3e-13 G needed). Only a helical field made at reheating reaches it (4e-13 - 1e-12 G), needing a phi F Ftilde coupling to U(1)_Y,
+  efficient gauge preheating (clashes with the perturbative T_rh 6.4e8 GeV) and a favourable baryon-isocurvature outcome: CONDITIONAL, not wired.
+- Tiers now: DERIVED 14 | rails only 15 (no dials) | NATURAL-O(1) (rails + natural O(1) coefficients + labelled dials) **10** | CONDITIONAL (knobs) 7.
+  Remaining in the natural tier: flavour 6, Li7, S8 (DES), dark plasma, IGMF.
