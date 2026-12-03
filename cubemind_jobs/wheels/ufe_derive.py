@@ -627,6 +627,16 @@ def d_B8b(ctx):
                 note='a hidden SU(N) condensate on its own rigid 4-cycle has its glueball below M_s once tau_h >= ' + ', '.join(f'{t:.1f} (N={N})' for N, t in out.items())
                      + ' - the B8 FAIL holds only if the hidden sector sits on the LVS small cycle; tau_h is not fixed by the solved vacuum')
 
+def d_D2b(ctx):
+    import regcache
+    R = regcache.load(); P = R['S8_Planck'][0]; out = {}
+    for k in ('S8_DESY6', 'S8_KiDSLegacy'):
+        if k in R: sup = max(0.0, 1 - R[k][0] / P); out[k] = dict(suppression=sup, f_needed=sup / 4)
+    big = any(x['f_needed'] > 0.1 for x in out.values())
+    return dict(status='ESTIMATE', values=dict(targets=out, analogue='Delta P/P ~ -8 f (astro-ph/9712057)', refs=['2306.01844', '2212.02487']),
+                note='a non-clustering (dark-acoustic) dark-matter fraction f lowers S8 by ~4 f: ' + ', '.join(f'{k[3:]} needs f ~ {x["f_needed"] * 100:.1f} %' for k, x in out.items())
+                     + ' - a few-percent atomic dark-matter fraction, not all of the dark matter' + (' (FLAG: f > 10 %)' if big else '') + '; the dark-atom model must supply this fraction')
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'reference model: blow-up inflation (not the lead inflaton)', d_C1), ('C1s', 'inflaton: SERAPIS at the solved volume', d_C1s), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('DE', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -643,5 +653,5 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('A4', 'Lambda (vacuum count)', d_A4), ('A5b', 'O3-plane candidates', d_A5b),
           ('H1', 'pulls and chi^2 of the Gaussian lights', d_H1),
           ('V1', 'volume tension probe (g_s 0.07-0.11)', d_V1),
-          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b),
+          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b), ('D2b', 'interacting DM fraction for S8', d_D2b),
           ('CM', 'CubeMind research inbox', d_CM)]
