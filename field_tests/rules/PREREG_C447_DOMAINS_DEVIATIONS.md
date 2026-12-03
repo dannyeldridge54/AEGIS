@@ -1,0 +1,6 @@
+# DEVIATIONS for PREREG_C447_DOMAINS (written 3 Dec 2026 ~23:05Z after the first pack run, before any rerun)
+Observed: med_pk and cs_queue pass D4 (windows contain the truth; foldall fixes the planted light, no lead-IN break). chem_arrhenius FAILS T_window: the Ea IN window is
+~+-0.5% wide around 50 kJ/mol and the x10^0.25 grid jumps from 33.7 to 60, so the window scan never lands inside it (foldall still fixed the light through A x55).
+This is a real blind spot of every stage that uses foldloop.window, the UFE included: windows narrower than ~x1.8 between grid points are invisible.
+D1 foldloop.grid (multiplicative case) adds a fine band e in [-0.5, 0.5] step 0.02 around the current value (x0.32 .. x3.2 at 4.7% steps) to the coarse x10^+-3 grid.
+   Applies to every stage. After D1: re-run the pack teeth, the UFE regression (goldens, C437 teeth) and the UFE chain C439 -> C440 -> C442 -> C445 (requirement state may grow).
