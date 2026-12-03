@@ -170,3 +170,11 @@ Map of the layer above (candidate moves, each changes a root, not a light):
   - extra radiation Delta N_eff from the volume axion (CMB-S4 sigma ~0.03);
   - dark energy w(z) (the lead says w = -1 unless a field is added: DESI DR3).
 - Rule: a forward item counts as evidence only if it is locked before the data arrives (WEAVE_TEST_PLAN gate G1).
+
+## P25 g_s ladder (C436 NODEDIALS) - DERIVED requirement map
+Four nodes demand four g_s values spanning x30: U87 gauge ~0.019, U86 proton <= 0.06, lead 0.106, U82 flux budget >= 0.54. One dial cannot serve them; a missing factor sits in at least one formula. Simplification target: find the one factor that collapses the ladder.
+
+## P26 four unbreakable U(1)s (C436 agent SEL) - DERIVED
+Q1-Q0, Q2-Q0, 2Q4-Q3, 9Q0+3Q3+Q5 survive every D3-instanton (rows 0-2 of the quiver matrix identical, rows 3-4 proportional). Every perturbatively forbidden operator is charged under one: dark radiation, Weinberg, N N stay exact zeros in the pure quiver. The cheapest neutral correction is a full regular instanton, e^-59.
+## P27 node requirements cluster (C436)
+Of the 9 required failures: 3 need a discrete new mechanism (baryogenesis source, thawing field, Weinberg route), 3 need one number moved by x3-x60 (Vol hold via m32 x56, hyperD7_dev x0.32, axion branching x0.03), 1 is the g_s ladder, 2 are structural zeros (flavour, neutrino) fixed by the quiver's shape.
