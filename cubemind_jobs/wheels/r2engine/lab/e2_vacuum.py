@@ -565,7 +565,7 @@ def _zsum(P, t, extra, order_mono):
         z += m_ * c * (P.Pi_term(Kt)[P.piv] @ P.Minv)
     return z
 
-def higher_order_test(sol, order=14, tol=1e-7, max_order=4):
+def higher_order_test(sol, order=14, tol=1e-7, max_order=4, return_store=False):
     """null directions of D_a D_b W among the non-invariant moduli, then the cubic (and quartic) superpotential coefficients along them.
     A non-zero coefficient = the direction is fixed at that order (massless but stabilised). Kahler-connection terms beyond quadratic order are
     neglected (labelled); selection rules (characters) decide which products can be non-zero."""
@@ -635,4 +635,5 @@ def higher_order_test(sol, order=14, tol=1e-7, max_order=4):
             ok = (out[f'order{k}'].get('root_sep', 1.0) > 1e-3) if len(null) == 2 else (gmin / smax > tol)   # C425c: a repeated root = a direction still flat
             if ok: found = k; break
     out['stabilised_order'] = found
+    if return_store: out['_store'] = store; out['_null'] = null; out['_smax'] = smax
     return out

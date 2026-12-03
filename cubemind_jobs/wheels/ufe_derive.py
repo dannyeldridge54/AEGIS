@@ -227,7 +227,55 @@ def d_B6(ctx):
                 note=f'at M_s = {Ms:.2g} GeV (soft scale {Mso:.2g}): 1/alpha_(1,2,3) = ' + ', '.join(f'{x:.1f}' for x in a_ms) + f'; 1/alpha_2 - 1/alpha_3 = {d23:.2f}'
                      + (f' (alpha_2 = alpha_3 at {m23:.2g} GeV)' if m23 else '') + f'; hypercharge normalisation needed k_Y = {kY:.2f} (SU(5) value 5/3)')
 
+# ---------------------------------------------------------------- B7: proton decay
+def d_B7(ctx):
+    b6 = (ctx.get('B6') or {}).get('values') or d_B6(ctx)['values']
+    Mx = b6['M_s_GeV']; aX = 1 / float(np.mean(b6['inv_alpha_at_Ms'])); mp_ = 0.938272
+    tau = Mx ** 4 / (aX ** 2 * mp_ ** 5) * 6.582e-25 / 3.156e7
+    ok = tau > 2.4e34
+    return dict(status='PASS' if ok else 'FAIL', values=dict(M_X_GeV=Mx, alpha_X=aX, tau_p_yr=tau, limit_yr=2.4e34),
+                note=f'dimension-6 at M_X = {Mx:.2g} GeV: tau_p ~ {tau:.1e} yr vs Super-K 2.4e34 yr; dimension-5 suppressed by m_soft ~ m_3/2 (reported, not scored)')
+
+# ---------------------------------------------------------------- C4: dark radiation from the volume modulus
+def d_C4(ctx, nH=3, z=1.0):
+    r = 1 / (2 * nH * z ** 2); dN = 43 / 7 * r * (10.75 / 106.75) ** (1 / 3)
+    z_need = math.sqrt(43 / 7 * (10.75 / 106.75) ** (1 / 3) / (0.3 * 2 * nH))
+    st = 'PASS' if dN < 0.3 else ('EDGE' if dN < 0.6 else 'FAIL')
+    return dict(status=st, values=dict(n_H=nH, z=z, ratio_axion_to_visible=r, dN_eff=dN, z_needed_for_0p3=z_need),
+                note=f'volume-modulus decay: axions : Higgses = 1 : {2 * nH * z ** 2:g} -> Delta N_eff = {dN:.2f} (bound ~0.3); needs Giudice-Masiero z >= {z_need:.2f} with {nH} Higgs pairs')
+
+# ---------------------------------------------------------------- A1: the quartic flat direction to sixth order (PREREG_C427_A1)
+def d_A1(ctx):
+    best = ((ctx.get('0.2') or {}).get('values') or {}).get('best')
+    if not best: return dict(status='OPEN', values={}, note='waits for a solved vacuum (0.2)')
+    import e2_vacuum as EV
+    from r2sys.checkpoint import stage
+    v = _vac(ctx); res = {}
+    for o in (18, 24):
+        def job(o=o):
+            r = EV.higher_order_test(best, order=o, max_order=6, return_store=True)
+            st, null, smax = r['_store'], np.array(r['_null']), r['_smax']
+            roots = [complex(x) for x in (r.get('order4') or {}).get('roots', []) if x != 'inf']
+            if len(null) != 2 or len(roots) < 3: return dict(n_flat=len(null), note='not the two-dimensional flat plane')
+            tri = min(itertools.combinations(roots, 3), key=lambda c: max(abs(a - b) for a, b in itertools.combinations(c, 2)))
+            c = np.array([1.0 + 0j, np.mean(tri)]); c = c / np.linalg.norm(c)
+            Q = lambda k, c: (lambda vv: sum(w * np.prod([vv[i] for i in combo]) for combo, w in st.get(k, [])))(c @ null)
+            g = lambda k: float(np.linalg.norm([(Q(k, c + 1e-6 * e) - Q(k, c - 1e-6 * e)) / 2e-6 for e in np.eye(2)]) / smax)
+            return dict(n_flat=2, u=[str(x) for x in c], allowed={k: (r.get(f'order{k}') or {}).get('allowed_products') for k in (3, 4, 5, 6)},
+                        grad_at_u={k: g(k) for k in (4, 5, 6)}, Q6_max=(r.get('order6') or {}).get('Q_max_rel'))
+        res[o] = stage('C427_A1_flat', dict(F=best['F'], H=best['H'], order=o), job)
+    if any('grad_at_u' not in r for r in res.values()): return dict(status='EDGE', values=res, note='flat plane not two-dimensional; A1 method does not apply')
+    lift = [k for k in (4, 5, 6) if all(r['grad_at_u'][k] > 1e-6 for r in res.values())]
+    if lift: return dict(status='PASS', values=res, note=f'the quartic triple-root direction is stabilised by the order-{lift[0]} superpotential at both series orders')
+    m = v['m32']
+    return dict(status='ESTIMATE', values=dict(res, m_flat_GeV=m), note=(
+        f'odd orders forbidden by the characters; at the quartic triple-root direction u the gradients of Q4 and Q6 vanish '
+        f'({res[18]["grad_at_u"][4]:.0e}, {res[18]["grad_at_u"][6]:.0e} at order 18; {res[24]["grad_at_u"][6]:.0e} at 24): u is F-flat in W through order 6; '
+        f'its mass comes from supersymmetry breaking, m ~ m_3/2 = {m:.1e} GeV after uplift (ESTIMATE) - far above BBN and fifth-force bounds'))
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'inflaton: blow-up inflation at the solved vacuum', d_C1), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('E1', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
-          ('L4', 'LENS E(rho, s) and zeros (prize lens)', d_L4), ('B6', 'gauge couplings at M_s (unification)', d_B6)]
+          ('L4', 'LENS E(rho, s) and zeros (prize lens)', d_L4), ('B6', 'gauge couplings at M_s (unification)', d_B6),
+          ('B7', 'proton decay', d_B7), ('C4', 'dark radiation (moduli axions)', d_C4),
+          ('A1', '0.2b flat direction to sixth order', d_A1)]
