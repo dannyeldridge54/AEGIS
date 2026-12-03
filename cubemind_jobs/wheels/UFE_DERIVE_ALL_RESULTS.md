@@ -167,3 +167,7 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   CHOICE knob_tauY 85 (inside DFLAT's 556 allowed D-flat choices; clears sin2w, hypercharge D7, alpha_MZ), knob_Li7 3 (lithium nuisance), knob_S8 0.01, knob_hid 0.01,
   knob_mgD 0.01, knob_B 1e-15 G (IGMF) -> **7 OUT**, chi^2 29.6/29 (p 0.43). Left: flavour 6 (only a full Yukawa-texture fit would hold them: zero predictive power)
   and the LVS barrier (no knob; structural - inflation scale above the volume barrier). Never reported as derived; the record stays 15 OUT.
+- **VFUNNEL** (LENS, PREREG_C429_VFUNNEL + D1): vortex-funnel constant-contraction test on 5 of today's cascades, Dirichlet null, Bonferroni x5.
+  Dark copies p 0.73, vacua p 0.042, steered search p 0.48, steering ladder p 0.072, joint grid p 0.98 -> family NULL (best 0.042 x 5 = 0.21). Doubling-circle
+  (ratio ~1/2) lens: 1 of 17 ratios, vs a null share of about 0.03-0.09 per cascade -> NULL. The cascades are set by physics cuts (tadpole, volume band, convergence),
+  not a fixed ratio. Kept as a regression lens; the RNS dual engine (D2593, MAPS-EXACTLY) stays the vortex tool with real use (exact integer speed).
