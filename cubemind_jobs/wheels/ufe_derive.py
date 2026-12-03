@@ -583,6 +583,50 @@ def d_CM(ctx):
                 note=(f'CubeMind research: {len(props)} proposal(s) in the workbench, items covered {have or "none"}, waiting {[i for i in CM_ITEMS if i not in have]}; '
                       f'approved for wiring: {[k for k, p in props.items() if p["approved"]] or "none"}; presentation: paper {want["paper"]}, summary {want["summary"]}, graphs {want["graphs"]}, slides {want["slides"]}' if task else 'CubeMind task file not found (UFE_DEEP_RESEARCH_TASK.md)'))
 
+# ---------------------------------------------------------------- C428 gaps batch 1 (PREREG_C428_GAPS1)
+def d_A5c(ctx):
+    from fractions import Fraction as Fr
+    from scipy.spatial import ConvexHull
+    w = (WEIGHTS_LEAD[0], WEIGHTS_LEAD[1], WEIGHTS_LEAD[4]); n = WEIGHTS_LEAD[2]       # local C^3/Z12 at (0,0,1,0,0): coordinates y1, y2, y5
+    pts = [(Fr(1), Fr(0), Fr(0)), (Fr(0), Fr(1), Fr(0)), (Fr(0), Fr(0), Fr(1))] + [p for p in (tuple(Fr(k * x, n) % 1 for x in w) for k in range(1, n)) if sum(p) == 1]
+    X = np.array([[float(c) for c in p] for p in pts]); v = np.array(w) / (2 * n); rng = np.random.default_rng(428); seen = {}
+    for trial in range(400):
+        h = np.sum(X[:, :2] ** 2, 1) if trial == 0 else rng.random(len(pts))
+        hull = ConvexHull(np.c_[X[:, :2], h]); simp = [tuple(sorted(s_)) for s_, eq in zip(hull.simplices, hull.equations) if eq[2] < -1e-12]
+        if len(simp) != n or any(abs(abs(np.linalg.det(X[list(s_)])) - 1 / n) > 1e-9 for s_ in simp): continue
+        key = tuple(sorted(simp))
+        if key in seen: continue
+        seen[key] = sum(all(abs((x % 1) - 0.5) < 1e-9 for x in np.linalg.inv(X[list(s_)]).T @ v) for s_ in simp)
+    counts = sorted(set(seen.values()))
+    return dict(status='EDGE', values=dict(junior_points=len(pts) - 3, triangulations=len(seen), n_O3=counts, d3_charge_shift=[c / 4 for c in counts]),
+                note=f'Z12 point resolved (C^3/Z12 weights {w}, {len(pts) - 3} junior points, {len(seen)} fine triangulation(s) found): the involution leaves {counts} isolated fixed points '
+                     f'-> {counts} O3-planes, D3 charge shift {[c / 4 for c in counts]}; the board tadpole room assumes none - global O3/O7 bookkeeping and the K-theory probe parity next')
+
+def d_C3b(ctx):
+    import ufe_engine as UE, field as FD
+    v = _vac(ctx); cwd = os.getcwd(); os.chdir(UE.ROOT)
+    try:
+        g, dd, der, src, where, Fm = FD.wire(UE.LEAD_CAND, over={'W0': v['W0'], 'g_s': v['gs'], 'W0_from': 'flux'})
+    finally: os.chdir(cwd)
+    T, mphi = {**dd, **der}.get('T_rh'), {**dd, **der}.get('m_inflaton')
+    M1 = ((ctx.get('B4') or {}).get('values') or d_B4(ctx)['values'])['M_R']; vu = 174.0
+    eps = 3 * M1 * 0.05e-9 / (16 * math.pi * vu ** 2)
+    thermal = bool(T and T >= max(M1, 1e9))
+    nonth = bool(mphi and mphi > 2 * M1)
+    eta = 7.04 * (28 / 79) * 1.5 * (T / mphi) * eps if (T and mphi and nonth) else 0.0
+    st = 'PASS' if thermal or eta >= 6.1e-10 else ('EDGE' if eta >= 6.1e-10 / 3 else 'FAIL')
+    return dict(status=st, values=dict(T_rh=T, m_inflaton=mphi, M1=M1, eps_max=eps, thermal_ok=thermal, nonthermal_kinematic=nonth, eta_B_max=eta),
+                note=f'SERAPIS reheating T_rh {T:.1e} GeV vs M1 = {M1:.1e} GeV: thermal leptogenesis ' + ('works' if thermal else 'closed (T_rh < M1)')
+                     + f'; inflaton ({mphi:.1e} GeV) -> N N open: eta_B <= {eta:.1e} at BR = 1 with the Davidson-Ibarra maximum eps {eps:.1e} (target 6.1e-10)')
+
+def d_B8b(ctx):
+    v = _vac(ctx); out = {}
+    for N in (2, 3, 4, 5):
+        out[N] = 3 * N / (2 * math.pi) * math.log(6.5 * MP / v['Ms'])
+    return dict(status='ESTIMATE', values=dict(tau_h_min=out, M_s=v['Ms']),
+                note='a hidden SU(N) condensate on its own rigid 4-cycle has its glueball below M_s once tau_h >= ' + ', '.join(f'{t:.1f} (N={N})' for N, t in out.items())
+                     + ' - the B8 FAIL holds only if the hidden sector sits on the LVS small cycle; tau_h is not fixed by the solved vacuum')
+
 STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flavour: E3 / Kahler routes (ESTIMATE)', d_B2),
           ('C1', 'reference model: blow-up inflation (not the lead inflaton)', d_C1), ('C1s', 'inflaton: SERAPIS at the solved volume', d_C1s), ('C2', 'reheating + moduli problem', d_C2), ('A7', 'control of the expansion', d_A7),
           ('DE', 'dark energy from the solved spectrum vs DESI', d_E1), ('L1', 'LENS vortex funnel (H-D2592)', d_L1), ('L3', 'LENS dual residue engines (D2593)', d_L3),
@@ -599,4 +643,5 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('A4', 'Lambda (vacuum count)', d_A4), ('A5b', 'O3-plane candidates', d_A5b),
           ('H1', 'pulls and chi^2 of the Gaussian lights', d_H1),
           ('V1', 'volume tension probe (g_s 0.07-0.11)', d_V1),
+          ('A5c', 'O3 planes after resolving the Z12 point', d_A5c), ('C3b', 'leptogenesis with the SERAPIS inflaton', d_C3b), ('B8b', 'hidden condensate on its own cycle', d_B8b),
           ('CM', 'CubeMind research inbox', d_CM)]
