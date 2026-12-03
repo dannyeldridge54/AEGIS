@@ -1,0 +1,6090 @@
+{
+ "t": "2026-12-03 10:39",
+ "seconds": 1391.8,
+ "items": {
+  "E1": {
+   "status": "PASS",
+   "values": {
+    "bilinear_max_dev": 5.17504846674571e-46,
+    "ibp_max": 6.979299086798838e-91,
+    "negative_control_fails": true,
+    "universal_constants": [
+     [
+      -39.478417604,
+      0.0
+     ],
+     [
+      0.0,
+      -6.283185307
+     ]
+    ]
+   },
+   "note": "twisted Riemann bilinear relation = residue pairing on 9 blocks (Fermat const -2 pi i, chain -(2 pi)^2); IBP closes; old phase rule rejected",
+   "title": "period engine",
+   "seconds": 1.4
+  },
+  "0.1": {
+   "status": "PASS",
+   "values": {
+    "lead_blocks": [
+     "(4,15)",
+     "(2,5)",
+     "(10,)"
+    ]
+   },
+   "note": "chain period constants from E1 (bilinear teeth on the lead blocks)",
+   "title": "chain period constants",
+   "seconds": 0.0
+  },
+  "E2": {
+   "status": "PASS",
+   "values": {
+    "transversality": [
+     3.9824599082934455e-16,
+     2.1008298414575536e-13
+    ],
+    "span_residual": 2.8419845781687093e-16,
+    "star2": 3.743226969576545e-16,
+    "hodge_min_eig": 2.212317420824745,
+    "short_vectors_missed": 0,
+    "C394_tadpole_match": true,
+    "moduli": 4
+   },
+   "note": "symmetric sector (rank 10, 4 invariant moduli): Griffiths transversality, Hodge star, positive Hodge norm, Fincke-Pohst vs brute force, C394 tadpole reproduced",
+   "title": "vacuum solver teeth",
+   "seconds": 5.2
+  },
+  "0.2": {
+   "status": "PASS",
+   "values": {
+    "n_candidates": 1259,
+    "n_controlled": 611,
+    "n_in_window": 1195,
+    "n_distinct_in_window": 220,
+    "rounds": [
+     {
+      "round": 0,
+      "candidates": 19729,
+      "prefiltered": 10790,
+      "screened": 3086,
+      "new_controlled": 100
+     },
+     {
+      "round": 1,
+      "candidates": 4597,
+      "prefiltered": 2976,
+      "screened": 1083,
+      "new_controlled": 34
+     },
+     {
+      "round": 2,
+      "candidates": 5091,
+      "prefiltered": 3131,
+      "screened": 1058,
+      "new_controlled": 23
+     },
+     {
+      "round": 3,
+      "candidates": 3981,
+      "prefiltered": 2423,
+      "screened": 868,
+      "new_controlled": 14
+     },
+     {
+      "round": 4,
+      "candidates": 4056,
+      "prefiltered": 2478,
+      "screened": 856,
+      "new_controlled": 8
+     }
+    ],
+    "W0_quartiles": [
+     0.6161195723214686,
+     2.764675708185316,
+     4.133161938403775,
+     6.613948796866842,
+     9.156610644176801
+    ],
+    "N_hist": {
+     "80": 2,
+     "85": 1,
+     "95": 2,
+     "100": 4,
+     "105": 12,
+     "110": 22,
+     "115": 26,
+     "120": 60,
+     "125": 91
+    },
+    "board_reference": {
+     "IN": 107,
+     "EDGE": 14,
+     "OUT": 27,
+     "out": null,
+     "edge": [
+      "U36:O3_poles",
+      "U36:birefringence",
+      "U40:nu_inverse",
+      "U41:leptogenesis",
+      "U42:CKM",
+      "U43:neutron_lifetime_beam",
+      "U44:dark_energy_Omega_Lambda",
+      "U50:sound",
+      "U55:knob_down",
+      "U55:knob_lepton",
+      "U55:knob_up",
+      "U65:blowup_ns",
+      "U76:cmb_spectra",
+      "U82:vac_budget"
+     ],
+     "all": [
+      "U12h:higgs_tanb",
+      "U12t:ewsb",
+      "U13:stability",
+      "U13w0:wino0",
+      "U13w:wino",
+      "U19:DH19",
+      "U19:Yp19",
+      "U20:mp",
+      "U22:hidden_EFT",
+      "U22:hidden_cosmo",
+      "U23:gluino",
+      "U24:Neff",
+      "U24:decoupling",
+      "U25:visible",
+      "U26:FW",
+      "U26:decoupling_assumption",
+      "U26:sequestering",
+      "U26:tadpole_room",
+      "U27:D7_tadpole",
+      "U27:hypercharge",
+      "U31:higgs_count",
+      "U31:thread_visible",
+      "U32:EP",
+      "U32:alpha_drift",
+      "U34:light_generation",
+      "U34:yukawa",
+      "U36:G3_room",
+      "U36:O3_poles",
+      "U36:W0_explicit",
+      "U36:asymmetry_tuning",
+      "U36:birefringence",
+      "U36:matter_asymmetry",
+      "U38:no_tachyon",
+      "U38:soft_scale",
+      "U39:lvs_barrier",
+      "U39:r_prediction",
+      "U39:susy_inflation",
+      "U40:nu_inverse",
+      "U40:nu_osc_scale",
+      "U41:leptogenesis",
+      "U42:CKM",
+      "U42:PMNS",
+      "U42:b_tau",
+      "U42:down_masses",
+      "U42:fcontrol",
+      "U42:lepton_masses",
+      "U42:nu_CP",
+      "U42:nu_split",
+      "U42:up_masses",
+      "U43:electron_EDM",
+      "U43:muon_g_2",
+      "U43:muon_mu_e_gamma",
+      "U43:neutron_EDM",
+      "U43:neutron_lifetime_beam",
+      "U43:neutron_lifetime_beam_JPARC",
+      "U43:neutron_lifetime_bottle",
+      "U43:neutron_n_nbar",
+      "U44:BBN_elements_Li7H",
+      "U44:BBN_elements_Li7H_with_stellar_diffusion",
+      "U44:PS_breaking_T_rh_lt_M_PS",
+      "U44:dark_energy_Omega_Lambda",
+      "U44:electroweak_M_PS_gt_160_GeV",
+      "U44:gravitino_decays_before_BBN",
+      "U44:inflation_H_inf_lt_M_s",
+      "U44:moduli_volume_modulus_decays_before_BBN",
+      "U44:reheating_T_rh_gt_5_MeV",
+      "U45:LVS_closure",
+      "U45:small_cycle_control",
+      "U46:21_cm_line",
+      "U46:alpha_drift",
+      "U46:hydrogen_ionization",
+      "U46:m_p_m_e_drift",
+      "U48:dark_amount",
+      "U48:dark_condensation",
+      "U48:extra_radiation",
+      "U48:gravity_omega_m",
+      "U48:lace_Higgs",
+      "U48:lace_neutrino",
+      "U48:lace_photon_eps",
+      "U48:lensing_S8_DES",
+      "U48:lensing_S8_KiDS",
+      "U48:lensing_S8_Planck",
+      "U48:self_interaction",
+      "U49:chronometers",
+      "U4:DH",
+      "U4:Yp",
+      "U4:alpha_drift",
+      "U4:alpha_s",
+      "U4:dNeff",
+      "U4:delta_CP",
+      "U4:m_bb",
+      "U4:n_s",
+      "U4:r",
+      "U4:running",
+      "U4:sum_mnu",
+      "U50:sound",
+      "U51:G_drift",
+      "U51:growth",
+      "U52:GW_speed",
+      "U52:fifth_force",
+      "U52:moduli_BBN",
+      "U53:a2_a3_meet",
+      "U53:hypercharge_D7",
+      "U53:sin2w",
+      "U54:0vbb",
+      "U54:LHC_wino",
+      "U54:nHz_GW",
+      "U55:knob_down",
+      "U55:knob_lepton",
+      "U55:knob_up",
+      "U56:alpha_MZ",
+      "U56:np",
+      "U57:cluster",
+      "U57:cores",
+      "U57:plasma",
+      "U58:drift",
+      "U59:coupled",
+      "U60:moduli_axionDR",
+      "U60:moduli_last",
+      "U60:moduli_split",
+      "U61:FIRAS",
+      "U61:IGMF",
+      "U62:desi_dark_energy",
+      "U63:scalar_axion",
+      "U63:scalar_dark_energy",
+      "U64:portal_higgs",
+      "U64:portal_kinetic",
+      "U65:blowup_cobe",
+      "U65:blowup_ns",
+      "U66:EW_precision",
+      "U66:MW",
+      "U67:Bsmumu",
+      "U67:bsgamma",
+      "U68:direct_detection",
+      "U69:indirect_detection",
+      "U6:centring",
+      "U70:stellar_axion",
+      "U72:lyman_alpha",
+      "U73:superradiance",
+      "U74:katrin",
+      "U75:higgs_couplings",
+      "U76:cmb_spectra",
+      "U77:gw_lvk",
+      "U77:gw_pta",
+      "U82:vac_budget",
+      "U82:vac_point",
+      "U82:vac_twin",
+      "U9w:window"
+     ]
+    },
+    "focused_rounds": [],
+    "exhaust_rounds": [
+     {
+      "round": 0,
+      "candidates": 6779,
+      "screened": 1499,
+      "new_in_window": 60
+     },
+     {
+      "round": 1,
+      "candidates": 5100,
+      "screened": 1333,
+      "new_in_window": 44
+     },
+     {
+      "round": 2,
+      "candidates": 6375,
+      "screened": 1628,
+      "new_in_window": 58
+     },
+     {
+      "round": 3,
+      "candidates": 5992,
+      "screened": 1428,
+      "new_in_window": 56
+     },
+     {
+      "round": 4,
+      "candidates": 4903,
+      "screened": 1008,
+      "new_in_window": 32
+     },
+     {
+      "round": 5,
+      "candidates": 4691,
+      "screened": 1249,
+      "new_in_window": 33
+     },
+     {
+      "round": 6,
+      "candidates": 4883,
+      "screened": 1208,
+      "new_in_window": 40
+     },
+     {
+      "round": 7,
+      "candidates": 7862,
+      "screened": 1673,
+      "new_in_window": 48
+     },
+     {
+      "round": 8,
+      "candidates": 6307,
+      "screened": 1575,
+      "new_in_window": 26
+     },
+     {
+      "round": 9,
+      "candidates": 5264,
+      "screened": 1447,
+      "new_in_window": 33
+     },
+     {
+      "round": 10,
+      "candidates": 5077,
+      "screened": 1259,
+      "new_in_window": 29
+     },
+     {
+      "round": 11,
+      "candidates": 5383,
+      "screened": 1125,
+      "new_in_window": 32
+     },
+     {
+      "round": 12,
+      "candidates": 6258,
+      "screened": 1398,
+      "new_in_window": 41
+     },
+     {
+      "round": 13,
+      "candidates": 5962,
+      "screened": 1340,
+      "new_in_window": 55
+     },
+     {
+      "round": 14,
+      "candidates": 4922,
+      "screened": 1222,
+      "new_in_window": 18
+     }
+    ],
+    "mass_scan": [
+     {
+      "N": 100.0,
+      "g_s": 0.10649071257958663,
+      "W0": 3.7894692544082362,
+      "n_flat": 2,
+      "all_massive": false
+     },
+     {
+      "N": 105.0,
+      "g_s": 0.10808514991040127,
+      "W0": 3.889746500952015,
+      "n_flat": 2,
+      "all_massive": false
+     },
+     {
+      "N": 100.0,
+      "g_s": 0.10832783065130137,
+      "W0": 3.7551281463730892,
+      "n_flat": 2,
+      "all_massive": false
+     },
+     {
+      "N": 100.0,
+      "g_s": 0.10898178078249367,
+      "W0": 3.774870951516639,
+      "n_flat": 2,
+      "all_massive": false
+     },
+     {
+      "N": 110.0,
+      "g_s": 0.11608459715410949,
+      "W0": 3.965130868824754,
+      "n_flat": 2,
+      "all_massive": false
+     },
+     {
+      "N": 85.0,
+      "g_s": 0.11263384045485103,
+      "W0": 2.1074272764740076,
+      "n_flat": 2,
+      "all_massive": false
+     }
+    ],
+    "auto": {
+     "extra_rounds": 4,
+     "band": [
+      0.105,
+      0.125
+     ],
+     "focus_seed": 4160,
+     "exhaust_rounds": 15,
+     "mass_top": 30,
+     "bands_tried": [],
+     "iteration": 1
+    },
+    "best": {
+     "tau": [
+      -0.8830320975270199,
+      9.390490266957718
+     ],
+     "g_s": 0.10649071257958663,
+     "t": [
+      [
+       -0.4314264802075142,
+       -0.23662923762327623
+      ],
+      [
+       0.008710487398116864,
+       -0.6853315533982965
+      ],
+      [
+       0.5512587082170195,
+       0.7183263880354319
+      ],
+      [
+       -0.24068807994410008,
+       -0.6412101999649676
+      ]
+     ],
+     "t_abs": 0.9054716799177801,
+     "N": 100.0,
+     "W0": 3.7894692544082362,
+     "resid": 3.213701063827056e-15,
+     "trunc": 1.6234630317276715e-12,
+     "F": [
+      -6,
+      -1,
+      4,
+      -3,
+      0,
+      5,
+      2,
+      -6,
+      0,
+      4
+     ],
+     "H": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0
+     ],
+     "log10_Vol": 4.829,
+     "pull_chi2": 2.8824023791408404,
+     "board": {
+      "IN": 107,
+      "EDGE": 14,
+      "OUT": 27
+     }
+    },
+    "closest": [
+     {
+      "tau": [
+       0.3395627633565232,
+       8.330583187408404
+      ],
+      "g_s": 0.12003961517502043,
+      "t": [
+       [
+        -0.5868497230378671,
+        -0.27081018705371845
+       ],
+       [
+        0.644685433468558,
+        0.3586780953280966
+       ],
+       [
+        0.38844203758126467,
+        -0.06518992665874027
+       ],
+       [
+        0.17523926135522477,
+        0.8380729800524923
+       ]
+      ],
+      "t_abs": 0.8561980603892945,
+      "N": 125.0,
+      "W0": 7.2205734096163114,
+      "resid": 9.724694434881477e-15,
+      "trunc": 1.5623521129459767e-12,
+      "F": [
+       -1,
+       -10,
+       3,
+       6,
+       2,
+       5,
+       3,
+       0,
+       9,
+       -3
+      ],
+      "H": [
+       -1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       -1,
+       0,
+       1
+      ]
+     },
+     {
+      "tau": [
+       -0.505010435240723,
+       8.34210088142749
+      ],
+      "g_s": 0.11987387999902506,
+      "t": [
+       [
+        -0.8287623512511381,
+        0.34519818100729494
+       ],
+       [
+        0.00012189979894166587,
+        -0.6012819665153277
+       ],
+       [
+        -0.17716153867978396,
+        -0.354430638908039
+       ],
+       [
+        -0.6749909237143606,
+        0.22800163966764575
+       ]
+      ],
+      "t_abs": 0.8977799390842166,
+      "N": 120.0,
+      "W0": 7.149925178018683,
+      "resid": 7.893015884981265e-16,
+      "trunc": 1.7449610324494247e-10,
+      "F": [
+       -2,
+       0,
+       10,
+       -2,
+       -5,
+       -3,
+       1,
+       -9,
+       3,
+       5
+      ],
+      "H": [
+       0,
+       1,
+       0,
+       -1,
+       0,
+       0,
+       -1,
+       0,
+       -1,
+       0
+      ]
+     },
+     {
+      "tau": [
+       -0.5050104352407185,
+       8.342100881427498
+      ],
+      "g_s": 0.11987387999902492,
+      "t": [
+       [
+        0.8733852263745917,
+        0.2078630928584406
+       ],
+       [
+        -0.5718154632756983,
+        -0.18592227966254304
+       ],
+       [
+        -0.39182949490982183,
+        0.05896554504851101
+       ],
+       [
+        -0.6749909237143584,
+        0.22800163966765016
+       ]
+      ],
+      "t_abs": 0.8977799390842244,
+      "N": 120.0,
+      "W0": 7.149925178018647,
+      "resid": 2.5558337151367913e-15,
+      "trunc": 1.7449592163001843e-10,
+      "F": [
+       -2,
+       -5,
+       -2,
+       0,
+       10,
+       9,
+       -3,
+       5,
+       3,
+       -1
+      ],
+      "H": [
+       -1,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1,
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    "board_rank": [
+     {
+      "N": 100.0,
+      "g_s": 0.10649071257958663,
+      "W0": 3.7894692544082362,
+      "t_abs": 0.9054716799177801,
+      "board": {
+       "IN": 107,
+       "EDGE": 14,
+       "OUT": 27
+      },
+      "log10_Vol": 4.829
+     },
+     {
+      "N": 105.0,
+      "g_s": 0.10808514991040127,
+      "W0": 3.889746500952015,
+      "t_abs": 0.8895730679742889,
+      "board": {
+       "IN": 107,
+       "EDGE": 14,
+       "OUT": 27
+      },
+      "log10_Vol": 4.762
+     },
+     {
+      "N": 100.0,
+      "g_s": 0.10832783065130137,
+      "W0": 3.7551281463730892,
+      "t_abs": 0.7489712153191419,
+      "board": {
+       "IN": 107,
+       "EDGE": 14,
+       "OUT": 27
+      },
+      "log10_Vol": 4.735
+     },
+     {
+      "N": 100.0,
+      "g_s": 0.10898178078249367,
+      "W0": 3.774870951516639,
+      "t_abs": 0.9471174593160794,
+      "board": {
+       "IN": 107,
+       "EDGE": 14,
+       "OUT": 27
+      },
+      "log10_Vol": 4.707
+     },
+     {
+      "N": 110.0,
+      "g_s": 0.11608459715410949,
+      "W0": 3.965130868824754,
+      "t_abs": 0.4683882820018215,
+      "board": {
+       "IN": 107,
+       "EDGE": 14,
+       "OUT": 27
+      },
+      "log10_Vol": 4.413
+     },
+     {
+      "N": 85.0,
+      "g_s": 0.11263384045485103,
+      "W0": 2.1074272764740076,
+      "t_abs": 0.8236003732299437,
+      "board": {
+       "IN": 107,
+       "EDGE": 14,
+       "OUT": 27
+      },
+      "log10_Vol": 4.287
+     },
+     {
+      "N": 110.0,
+      "g_s": 0.1154547408705739,
+      "W0": 5.714739386570607,
+      "t_abs": 0.9213649452658176,
+      "board": {
+       "IN": 106,
+       "EDGE": 15,
+       "OUT": 27
+      },
+      "log10_Vol": 4.598
+     },
+     {
+      "N": 110.0,
+      "g_s": 0.11479005877926693,
+      "W0": 3.940662983566626,
+      "t_abs": 0.6286143376814582,
+      "board": {
+       "IN": 106,
+       "EDGE": 15,
+       "OUT": 27
+      },
+      "log10_Vol": 4.465
+     },
+     {
+      "N": 110.0,
+      "g_s": 0.11087391388609513,
+      "W0": 4.000116512167188,
+      "t_abs": 0.8024019860794864,
+      "board": {
+       "IN": 106,
+       "EDGE": 15,
+       "OUT": 27
+      },
+      "log10_Vol": 4.644
+     },
+     {
+      "N": 105.0,
+      "g_s": 0.12269722133563848,
+      "W0": 5.26586366537451,
+      "t_abs": 0.7373614860366385,
+      "board": {
+       "IN": 105,
+       "EDGE": 16,
+       "OUT": 27
+      },
+      "log10_Vol": 4.275
+     },
+     {
+      "N": 110.0,
+      "g_s": 0.12531493640211264,
+      "W0": 5.456221111712199,
+      "t_abs": 0.8938977543946417,
+      "board": {
+       "IN": 105,
+       "EDGE": 15,
+       "OUT": 28
+      },
+      "log10_Vol": 4.195
+     },
+     {
+      "N": 110.0,
+      "g_s": 0.12845085274593077,
+      "W0": 6.761979705101901,
+      "t_abs": 0.8914749802135744,
+      "board": {
+       "IN": 104,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "log10_Vol": 4.178
+     }
+    ],
+    "volume_law": {
+     "band_log10_Vol": [
+      4.2,
+      5.0
+     ],
+     "rule": "board accepts iff LVS volume ~1.6e4-1e5 (C421, 183/186 board points)"
+    },
+    "lowest_N": {
+     "tau": [
+      0.4999999999999944,
+      7.355739926096769
+     ],
+     "g_s": 0.13594825402298277,
+     "t": [
+      [
+       0.04333715278537844,
+       -0.13337804167558934
+      ],
+      [
+       -0.2520768509520972,
+       0.18314455254236958
+      ],
+      [
+       0.21151417017767485,
+       -0.15367403990985068
+      ],
+      [
+       -0.005298059435112654,
+       -9.00326655820498e-15
+      ]
+     ],
+     "t_abs": 0.3115841233308761,
+     "N": 80.0,
+     "W0": 3.417203738799238,
+     "resid": 3.546909884163e-15,
+     "trunc": 0.0,
+     "F": [
+      -3,
+      -1,
+      -5,
+      0,
+      3,
+      5,
+      1,
+      3,
+      -3,
+      -1
+     ],
+     "H": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
+    "gs_range": [
+     0.09873091103161444,
+     0.1519743710868948
+    ],
+    "N_min_controlled": 80.0,
+    "jacobian_singular_values": [
+     0.20069875481186727,
+     0.19962907564074567,
+     0.021481435745709345,
+     0.019833751622585362,
+     0.016115245967618527,
+     0.012270181440410132,
+     0.01203380813860155,
+     0.010208181284991418,
+     0.0033660655251895894,
+     0.0024696296991739454
+    ],
+    "isolated": true
+   },
+   "note": "W0 != 0 SUSY flux vacuum (D_tau W = D_t W = 0, symmetric sector => all invariant-breaking F-terms vanish by symmetry) inside g_s 0.10-0.15, N <= 128, series-controlled (order 36 vs 30 < 1e-8)",
+   "title": "W0 != 0 vacuum on a723 at g_s ~ 0.12",
+   "seconds": 1162.3
+  },
+  "0.2b": {
+   "status": "EDGE",
+   "n_flat_quadratic": 2,
+   "values": {
+    "sym_isolated": true,
+    "n_polynomial_moduli": 36,
+    "n_invariant": 4,
+    "n_noninvariant": 32,
+    "min_over_max": 9.394483283896937e-18,
+    "all_massive": false,
+    "converged": true,
+    "n_flat_quadratic": 2,
+    "takagi_low": [
+     2.8890663226184215e-17,
+     8.960385612427364e-17,
+     0.06813618631173556,
+     0.0681361863117356
+    ],
+    "higher_order": {
+     "order18": null,
+     "order24": null,
+     "cubic_allowed": 0,
+     "quartic_Qmax_18": 2.0972630089750077,
+     "quartic_Qmax_24": 2.098791563231671,
+     "quartic_root_sep_18": 1.0804160944092838e-05,
+     "quartic_root_sep_24": 8.793346109182213e-06,
+     "quartic_roots_24": [
+      "(-2.8468482563773714-2.3857232100565082j)",
+      "(-2.8467205969227094-2.3856981036097786j)",
+      "(-2.8467626810092996-2.3858212151580966j)",
+      "(0.20634903717428313+0.17293123793995255j)"
+     ],
+     "verdict": "cubic forbidden by the selection rules; the quartic is non-zero (|Q|max/scale 2.1, stable across orders) but has a TRIPLE root (chordal separation 1.1e-05 / 8.8e-06 at orders 18 / 24): one direction stays flat through quartic order -> needs order >= 5 or Kahler corrections"
+    }
+   },
+   "note": "36 = 4 invariant + 32 non-invariant polynomial moduli; cubic forbidden by the selection rules; the quartic is non-zero (|Q|max/scale 2.1, stable across orders) but has a TRIPLE root (chordal separation 1.1e-05 / 8.8e-06 at orders 18 / 24): one direction stays flat through quartic order -> needs order >= 5 or Kahler corrections; Kahler terms beyond quadratic order neglected; twisted moduli, if any, not covered",
+   "title": "moduli mass matrix",
+   "seconds": 120.2
+  },
+  "E3": {
+   "status": "PASS",
+   "values": {
+    "lights": {
+     "IN": 107,
+     "EDGE": 14,
+     "OUT": 27
+    },
+    "over": {
+     "W0": 3.7894692544082362,
+     "g_s": 0.10649071257958663,
+     "W0_from": "flux"
+    }
+   },
+   "note": "lead quiver_onehost spun with the solved vacuum",
+   "title": "board wire + spin",
+   "seconds": 0.1
+  },
+  "0.3": {
+   "status": "PASS",
+   "values": {
+    "control_C3Z3": true,
+    "control_dP3_18": {
+     "PASS": true,
+     "triangle_solver": 576,
+     "loop_solver": 288
+    },
+    "tilings_12": 1,
+    "solutions": [
+     [
+      [
+       "X12X24X45X51",
+       "X13X34X46X61",
+       "X23X35X56X62"
+      ],
+      [
+       "X12X23X34X45X56X61",
+       "X13X35X51",
+       "X24X46X62"
+      ]
+     ]
+    ],
+    "matches_literature": 1,
+    "cubic_yukawas": [
+     "X13X35X51",
+     "X24X46X62"
+    ],
+    "multiplicities": "all 1 (12 distinct bifundamentals): no replicated families in this phase"
+   },
+   "note": "W_I = hex - 3 quartic + 2 cubic, unique, equals hep-th/0205144 sec 4.1; all multiplicities 1 -> no replicated families in this phase (wall use only)",
+   "title": "12-field dP3 phase",
+   "seconds": 0.8
+  },
+  "0.4": {
+   "status": "PASS",
+   "values": {
+    "F": {
+     "integral": true,
+     "denominators": [
+      1
+     ]
+    },
+    "H": {
+     "integral": true,
+     "denominators": [
+      1
+     ]
+    }
+   },
+   "note": "pairing of each flux with all 88 invariant functionals integral (Dirac quantisation on the LG lattice); the 6^4 glue to the full H3 still assumed",
+   "title": "flux integrality",
+   "seconds": 2.0
+  },
+  "0.5": {
+   "status": "PASS",
+   "values": {
+    "m32_GeV": 8912399508916.65,
+    "m_vol_GeV": 11947156919.747673,
+    "m_cs_dilaton_GeV": 8912399508916.65,
+    "m_blowup_GeV": 223131080160881.38,
+    "Vol_used": 67393.59815307437,
+    "board_lights": {
+     "U39:lvs_barrier": "OUT",
+     "U44:moduli_volume_modulus_decays_before_BBN": "IN",
+     "U60:moduli_axionDR": "OUT",
+     "U60:moduli_split": "OUT",
+     "U60:moduli_last": "IN",
+     "U52:moduli_BBN": "IN"
+    }
+   },
+   "note": "LVS mass pattern with the solved W0, g_s (Vol from the board)",
+   "title": "Kahler + dilaton masses",
+   "seconds": 0.0
+  },
+  "0.6": {
+   "status": "ESTIMATE",
+   "values": {
+    "log10_N_vac": 135.2018740181175,
+    "room": 136,
+    "b3": 100
+   },
+   "note": "Ashok-Douglas (2 pi L)^b3 / b3! with L = room 136, b3 = 100 (h21 49); geometric factor O(1) assumed; throat uplift C376",
+   "title": "Lambda (vacuum count)",
+   "seconds": 0.0
+  },
+  "G13/G26": {
+   "status": "IN",
+   "values": {
+    "G13": {
+     "status": "IN",
+     "lights": {
+      "U36:W0_explicit": "IN"
+     },
+     "next": "solve G3 = F3 - tau H3 for W0 ~ 0.03 inside the D3 room | C392: at P1 a W0 != 0 flux direction is allowed by the symmetry (Omega trivial on "
+    },
+    "G26": {
+     "status": "IN",
+     "lights": {
+      "U36:W0_explicit": "IN",
+      "U45:LVS_closure": "IN"
+     },
+     "next": "flux solve on adf9c88ce30c:x1 with W0 window 10-100, g_s 0.12"
+    }
+   },
+   "note": "G13:IN; G26:IN",
+   "title": "explicit W0 goalposts",
+   "seconds": 0.0
+  },
+  "1.6": {
+   "status": "IN",
+   "values": {
+    "G07": {
+     "status": "IN",
+     "lights": {
+      "U38:soft_scale": "IN",
+      "U13:stability": "IN",
+      "U12h:higgs_tanb": "IN",
+      "U39:susy_inflation": "IN"
+     },
+     "next": "IN for the quiver (sequestered p = 1, m_stop 1.5e9, tan beta 1.3). Fold 45 (bulk D7) OUT."
+    },
+    "G08": {
+     "status": "IN",
+     "lights": {
+      "U12t:ewsb": "IN",
+      "U38:no_tachyon": "IN"
+     },
+     "next": "after G07: m_Hu^2 zero crossing near 1e2-1e3 GeV"
+    },
+    "G44": {
+     "status": "IN",
+     "lights": {
+      "U75:higgs_couplings": "IN",
+      "U12h:higgs_tanb": "IN",
+      "U12t:ewsb": "IN"
+     },
+     "next": "radiative EWSB is EDGE: soft terms at the dP point -> m_h 125 GeV"
+    }
+   },
+   "note": "G07:IN; G08:IN; G44:IN",
+   "title": "goalposts G07,G08,G44",
+   "seconds": 0.0
+  },
+  "1.1": {
+   "status": "OUT",
+   "values": {
+    "G31": {
+     "status": "OUT",
+     "lights": {
+      "U53:hypercharge_D7": "OUT",
+      "U27:hypercharge": "IN"
+     },
+     "next": "map dual-collection c1 classes onto the host lattice; anomaly-free combination on the trivial 2-cycle C159: hypercharge at dP3 needs k_Y 2.2"
+    }
+   },
+   "note": "G31:OUT",
+   "title": "goalposts G31",
+   "seconds": 0.0
+  },
+  "1.2": {
+   "status": "OUT",
+   "values": {
+    "G33": {
+     "status": "OUT",
+     "lights": {
+      "U53:a2_a3_meet": "IN",
+      "U53:sin2w": "OUT"
+     },
+     "next": "SM-like quiver: gauge couplings from fractional-brane volumes (blow-up modes); redo running_unify for U(3)xU(2)xU(1)s; monopole/PS lenses n/"
+    }
+   },
+   "note": "G33:OUT",
+   "title": "goalposts G33",
+   "seconds": 0.0
+  },
+  "1.3": {
+   "status": "OUT",
+   "values": {
+    "G21": {
+     "status": "OUT",
+     "lights": {
+      "U42:up_masses": "OUT",
+      "U42:down_masses": "OUT",
+      "U42:lepton_masses": "OUT",
+      "U42:CKM": "EDGE",
+      "U42:PMNS": "OUT"
+     },
+     "next": "C137: at every dP point checked (Z3, dP1 eq. 47, dP3 unique tiling) the cubic superpotential leaves (0, M, M); one higher-order ratio Phi/La"
+    },
+    "G32": {
+     "status": "OUT",
+     "lights": {
+      "U42:up_masses": "OUT",
+      "U42:down_masses": "OUT",
+      "U42:lepton_masses": "OUT",
+      "U42:CKM": "EDGE"
+     },
+     "next": "C137: superpotential DERIVED and unique (dimer face rule; Z3 control PASS). Cubic order: each sector rank 2 with a DEGENERATE pair (one Higg"
+    },
+    "G48": {
+     "status": "OUT",
+     "lights": {
+      "U42:up_masses": "OUT",
+      "U42:down_masses": "OUT"
+     },
+     "next": "gauge-invariant 4- and 5-loops of the 18-field quiver times blow-up modes; their coefficient Phi/Lambda sets m2/m3 = 3.6e-3 (up), 1.9e-2 (do"
+    }
+   },
+   "note": "G21:OUT; G32:OUT; G48:OUT",
+   "title": "goalposts G21,G32,G48",
+   "seconds": 0.0
+  },
+  "1.4": {
+   "status": "OUT",
+   "values": {
+    "G49": {
+     "status": "OUT",
+     "lights": {
+      "U42:lepton_masses": "OUT",
+      "U42:PMNS": "OUT"
+     },
+     "next": "U2-U1 arrows are only the 3 Higgs candidates a_i3: lepton doublets and e_R must come from D7 (37) states - place them and their Yukawas C155"
+    }
+   },
+   "note": "G49:OUT",
+   "title": "goalposts G49",
+   "seconds": 0.0
+  },
+  "1.5": {
+   "status": "OUT",
+   "values": {
+    "G09": {
+     "status": "OUT",
+     "lights": {
+      "U40:nu_inverse": "EDGE",
+      "U40:nu_osc_scale": "OUT"
+     },
+     "next": "D7 folds: E3 charge-forbidden. Quiver: PS-VEV Majorana gives m_nu ~ 5 keV (OUT); inverse seesaw with 77-sector singlets available (EDGE) - q"
+    },
+    "G10": {
+     "status": "OUT",
+     "lights": {
+      "U42:PMNS": "OUT"
+     },
+     "next": "derive mixing from the fold (replace the imposed TM1 ring)"
+    }
+   },
+   "note": "G09:OUT; G10:OUT",
+   "title": "goalposts G09,G10",
+   "seconds": 0.0
+  },
+  "2.1": {
+   "status": "IN",
+   "values": {
+    "G42": {
+     "status": "IN",
+     "lights": {
+      "U4:n_s": "IN",
+      "U4:r": "IN"
+     },
+     "next": "which field inflates (thread branch), its potential on the host, and the r <= 5e-5 prediction from it, not a dial"
+    },
+    "G06": {
+     "status": "IN",
+     "lights": {
+      "U4:n_s": "IN",
+      "U4:r": "IN",
+      "U4:running": "IN"
+     },
+     "next": "r ~ 0.005: Simons Observatory / LiteBIRD"
+    }
+   },
+   "note": "G42:IN; G06:IN",
+   "title": "goalposts G42,G06",
+   "seconds": 0.0
+  },
+  "2.2": {
+   "status": "IN",
+   "values": {
+    "G43": {
+     "status": "IN",
+     "lights": {
+      "U44:reheating_T_rh_gt_5_MeV": "IN",
+      "U44:moduli_volume_modulus_decays_before_BBN": "IN"
+     },
+     "next": "T_rh from the inflaton decay width on the host (now a free master choice)"
+    }
+   },
+   "note": "G43:IN",
+   "title": "goalposts G43",
+   "seconds": 0.0
+  },
+  "2.3": {
+   "status": "IN",
+   "values": {
+    "G20": {
+     "status": "IN",
+     "lights": {
+      "U32:EP": "IN",
+      "U32:alpha_drift": "IN"
+     },
+     "next": "quiver: PS broken during inflation needs H_inf <= M_PS/3 -> r <= 1.0e-4 (prediction); fold 45 done"
+    }
+   },
+   "note": "G20:IN",
+   "title": "goalposts G20",
+   "seconds": 0.0
+  },
+  "2.4": {
+   "status": "OUT",
+   "values": {
+    "G12": {
+     "status": "OUT",
+     "lights": {
+      "U36:matter_asymmetry": "OUT"
+     },
+     "next": "axiogenesis / Affleck-Dine unit (rotating field)"
+    },
+    "G24": {
+     "status": "OUT",
+     "lights": {
+      "U36:matter_asymmetry": "OUT",
+      "U41:leptogenesis": "EDGE",
+      "U36:asymmetry_tuning": "OUT"
+     },
+     "next": "one mechanism that makes visible and dark asymmetries together (kappa = 5.36 from gravity); wire eta_B registry"
+    }
+   },
+   "note": "G12:OUT; G24:OUT",
+   "title": "goalposts G12,G24",
+   "seconds": 0.0
+  },
+  "3.1": {
+   "status": "OUT",
+   "values": {
+    "G27": {
+     "status": "OUT",
+     "lights": {
+      "U48:self_interaction": "IN",
+      "U48:extra_radiation": "OUT"
+     },
+     "next": "C151: exact copy at a second invariant dP3 point (a723) broken by ONE number r = v_D/v gives d_e = r, d_a = 1.07, d_p = 70 at r = 1e4 (QED/Q"
+    }
+   },
+   "note": "G27:OUT",
+   "title": "goalposts G27",
+   "seconds": 0.0
+  },
+  "3.2": {
+   "status": "IN",
+   "values": {
+    "G11": {
+     "status": "IN",
+     "lights": {
+      "U48:dark_amount": "IN"
+     },
+     "next": "Bogoliubov integral for the portal dark glueballs; or LSP/axion DM"
+    }
+   },
+   "note": "G11:IN",
+   "title": "goalposts G11",
+   "seconds": 0.0
+  },
+  "3.3": {
+   "status": "OUT",
+   "values": {
+    "G22": {
+     "status": "OUT",
+     "lights": {
+      "U48:lensing_S8_DES": "OUT"
+     },
+     "next": "replace the toy S8 formula with a dark-acoustic transfer function; scan d_p > 1e3 (DES needs ~3e4)"
+    }
+   },
+   "note": "G22:OUT",
+   "title": "goalposts G22",
+   "seconds": 0.0
+  },
+  "3.4": {
+   "status": "OUT",
+   "values": {
+    "G38": {
+     "status": "IN",
+     "lights": {
+      "U68:direct_detection": "IN"
+     },
+     "next": "heavy dark proton (~3e8 GeV) with millicharge eps: XENONnT/LZ/PandaX limits and their reach"
+    },
+    "G39": {
+     "status": "OUT",
+     "lights": {
+      "U72:lyman_alpha": "IN",
+      "U57:cores": "OUT",
+      "U57:cluster": "IN"
+     },
+     "next": "Lyman-alpha forest power, Milky Way satellites, dwarf-galaxy cores, Gaia dark-disk limits: dark atoms that cool and clump"
+    },
+    "G61": {
+     "status": "OUT",
+     "lights": {
+      "U22:hidden_cosmo": "IN",
+      "U22:hidden_EFT": "OUT"
+     },
+     "next": "hidden sector scale x0.002-0.5 of the LVS estimate (knob container)"
+    }
+   },
+   "note": "G38:IN; G39:OUT; G61:OUT",
+   "title": "goalposts G38,G39,G61",
+   "seconds": 0.0
+  },
+  "4.1": {
+   "status": "OUT",
+   "values": {
+    "G30": {
+     "status": "EDGE",
+     "lights": {
+      "U50:sound": "EDGE"
+     },
+     "next": "C131 ping-pong over all 62 notes (4 compass orders agree): the thread must land at w0 -0.550, wa -1.256 (omega_m 0.1420, h 0.646), crossing "
+    },
+    "G62": {
+     "status": "OUT",
+     "lights": {
+      "U62:desi_dark_energy": "OUT",
+      "U58:drift": "OUT"
+     },
+     "next": "sound + growth prefer w0 ~ -1.03..-1.1, wa ~ -0.06..-0.38 (joint band C162_w0wa_joint)"
+    }
+   },
+   "note": "G30:EDGE; G62:OUT",
+   "title": "goalposts G30,G62",
+   "seconds": 0.0
+  },
+  "4.2": {
+   "status": "PASS",
+   "values": {
+    "lightest_modulus_GeV": 11947156919.747673,
+    "eot_wash_bound_GeV": 1e-11,
+    "gw_speed": "c_g = c at two derivatives"
+   },
+   "note": "gravity lenses on the solved moduli masses",
+   "title": "gravity tests",
+   "seconds": 0.0
+  },
+  "4.3": {
+   "status": "EDGE",
+   "values": {
+    "G15": {
+     "status": "EDGE",
+     "lights": {
+      "U36:birefringence": "EDGE"
+     },
+     "next": "calibrated beta (SO / CLASS); record lock BIREF-NULL"
+    },
+    "G59": {
+     "status": "EDGE",
+     "lights": {
+      "U36:birefringence": "EDGE"
+     },
+     "next": "a light-axion rotation of 0.16-0.39 deg if the angle is calibrated (knob container)"
+    }
+   },
+   "note": "G15:EDGE; G59:EDGE",
+   "title": "birefringence",
+   "seconds": 0.0
+  },
+  "0.7": {
+   "status": "IN",
+   "values": {
+    "U26:FW": "IN",
+    "U27:FW_visible": null,
+    "U27:D7_tadpole": "IN"
+   },
+   "note": "FW from board lights; K-theory probe parity on the explicit O7/D7 configuration: no tool (needs the D7 class list on a723 and an Sp(1) probe count)",
+   "title": "K-theory / Freed-Witten",
+   "seconds": 0.0
+  },
+  "0.8": {
+   "status": "PASS",
+   "values": {
+    "higgs_arrows": [
+     "a03",
+     "a13",
+     "a23"
+    ],
+    "count": 3,
+    "parity_derived": 1.0,
+    "parity_used_by_board": 1.0,
+    "cohomcalg_control": true
+   },
+   "note": "Higgs candidates from the dP3 quiver: 3 arrows into the SM node (a03, a13, a23) -> odd -> parity 1 derived, board uses 1.0; B\u2229C theta parity applies to D7 branches only (cohomCalg ready)",
+   "title": "Higgs theta parity",
+   "seconds": 0.4
+  },
+  "5": {
+   "status": "OUT",
+   "values": {
+    "G06": {
+     "status": "IN",
+     "lights": {
+      "U4:n_s": "IN",
+      "U4:r": "IN",
+      "U4:running": "IN"
+     },
+     "next": "r ~ 0.005: Simons Observatory / LiteBIRD"
+    },
+    "G16": {
+     "status": "OUT",
+     "lights": {
+      "U62:desi_dark_energy": "OUT",
+      "U58:drift": "OUT",
+      "U51:growth": "IN"
+     },
+     "next": "DESI DR3"
+    },
+    "G17": {
+     "status": "IN",
+     "lights": {
+      "U4:DH": "IN",
+      "U19:DH19": "IN",
+      "U19:Yp19": "IN",
+      "U24:Neff": "IN"
+     },
+     "next": "D/H, Y_p, N_eff refreshes"
+    },
+    "G18": {
+     "status": "IN",
+     "lights": {
+      "U4:running": "IN"
+     },
+     "next": "ACT/SO running"
+    },
+    "G19": {
+     "status": "DATA",
+     "lights": {},
+     "next": "waiting on data: fold-45 prediction BR(K_L -> mu e) 4e-14..4e-12; the quiver lead has no leptoquark light scored - next K_L -> mu e search"
+    },
+    "G23": {
+     "status": "OUT",
+     "lights": {
+      "U44:BBN_elements_Li7H": "OUT"
+     },
+     "next": "stellar-depletion container (Spite plateau systematics) or a late decay on the field"
+    },
+    "G28": {
+     "status": "OUT",
+     "lights": {
+      "U4:delta_CP": "IN",
+      "U36:matter_asymmetry": "OUT",
+      "U54:nHz_GW": "IN",
+      "U42:lepton_masses": "OUT",
+      "U4:alpha_s": "IN",
+      "U4:m_bb": "IN",
+      "U54:LHC_wino": "IN"
+     },
+     "next": "lenses for delta_CP, eta_B, NANOGrav, m_tau/m_mu, alpha_s lattice; read m_bb, gluino/wino limits from the registry"
+    },
+    "G40": {
+     "status": "IN",
+     "lights": {
+      "U54:nHz_GW": "IN"
+     },
+     "next": "NANOGrav/PTA spectrum, LIGO-Virgo O4 stochastic limit, LISA band forecast: one note per breaking point"
+    },
+    "G41": {
+     "status": "OUT",
+     "lights": {
+      "U42:PMNS": "OUT",
+      "U42:nu_split": "OUT",
+      "U42:nu_CP": "IN",
+      "U74:katrin": "IN",
+      "U4:sum_mnu": "IN"
+     },
+     "next": "NuFIT/JUNO/T2K/NOvA likelihood for ordering, delta_CP and the dark-neutrino lace (pseudo-Dirac search)"
+    },
+    "G57": {
+     "status": "EDGE",
+     "lights": {
+      "U43:neutron_lifetime_beam": "EDGE",
+      "U43:neutron_lifetime_bottle": "IN"
+     },
+     "next": "beam vs bottle lifetime: a dark n branch of ~0.2-1.4 % (knob container)"
+    },
+    "G58": {
+     "status": "OUT",
+     "lights": {
+      "U44:BBN_elements_Li7H": "OUT"
+     },
+     "next": "late Li7 destruction factor 2.4-5.6 (knob container)"
+    }
+   },
+   "note": "G06:IN; G16:OUT; G17:IN; G18:IN; G19:DATA; G23:OUT; G28:OUT; G40:IN; G41:OUT; G57:EDGE; G58:OUT",
+   "title": "data monitors",
+   "seconds": 0.0
+  },
+  "B1": {
+   "status": "FAIL",
+   "values": {
+    "control": {
+     "tilings": 72,
+     "triangles": 27,
+     "covers": 36,
+     "mass_patterns": [
+      [
+       0.0,
+       1.0
+      ]
+     ],
+     "PASS": true
+    },
+    "n_tilings": 576,
+    "draws": 2310,
+    "m1_over_m3_max": 6.642254644047677e-12,
+    "m2_over_m3_min": 0.16849337459700967,
+    "m2_over_m3_median": 0.8098972831484514,
+    "targets": {
+     "up": 0.0036,
+     "down": 0.019
+    },
+    "tripartite": {
+     "n_arrows": 18,
+     "class_cycle": "{0,1,2} -> {3,4} -> {5} -> {0,1,2}",
+     "violations": 0
+    },
+    "nonpert": {
+     "tau_needed_E3": {
+      "up": 0.612,
+      "down": 0.347
+     },
+     "tau_s_solved": 1.847,
+     "e3_suppression_at_tau_s": 9.121604515704392e-06,
+     "label": "ESTIMATE"
+    }
+   },
+   "note": "576 tilings x draws: m1 = 0 always (max m1/m3 6.6e-12), m2/m3 >= 0.17 (median 0.81) vs targets 3.6e-3 / 1.9e-2; no holomorphic term of any order adds a quark mass (the quiver is tripartite: every closed path, any length, has equal a, b, c) -> the perturbative route is closed; an E3 route needs tau ~ 0.612 (up) / 0.347 (down) vs tau_s 1.85 of the solved vacuum (ESTIMATE)",
+   "title": "flavour: perturbative route at dP3 (G48)",
+   "seconds": 0.4
+  },
+  "B2": {
+   "status": "ESTIMATE",
+   "values": {
+    "e3_suppression": 9.121604515704392e-06,
+    "tau_s": 1.8469716025011311,
+    "zero_mode_targets": {
+     "up": 1.3e-05,
+     "down": 0.0011,
+     "lepton": 0.00029
+    },
+    "e3_within_x10": {
+     "up": true,
+     "down": false,
+     "lepton": false
+    },
+    "kahler_eps_needed": {
+     "up": 0.0044668359215096305,
+     "down": 0.025118864315095794
+    },
+    "kahler_curve": [
+     [
+      1.0,
+      0.8501140166989702
+     ],
+     [
+      0.31622776601683794,
+      0.25477651990033684
+     ],
+     [
+      0.1,
+      0.07766840706724742
+     ],
+     [
+      0.03162277660168379,
+      0.024457375750374905
+     ],
+     [
+      0.01,
+      0.007730788792186117
+     ],
+     [
+      0.0031622776601683794,
+      0.002444585196545763
+     ],
+     [
+      0.001,
+      0.0007730423984540721
+     ],
+     [
+      0.00031622776601683794,
+      0.0002444573660470758
+     ],
+     [
+      0.0001,
+      7.730420375269556e-05
+     ]
+    ],
+    "label": "ESTIMATE"
+   },
+   "note": "E3 lift of the massless family: exp(-2 pi tau_s) = 9.1e-06 vs m_u/m_t 1.3e-5 (within x10); Kahler route: wavefunction ratio per node eps = 0.0045 (up) / 0.025 (down) gives the m2/m3 targets; both routes need a computation of the E3 zero modes and the matter Kahler metric on a723 to become derived",
+   "title": "flavour: E3 / Kahler routes (ESTIMATE)",
+   "seconds": 0.6
+  },
+  "C1": {
+   "status": "FAIL",
+   "values": {
+    "Vol": 67393.59815307437,
+    "W0": 3.7894692544082362,
+    "g_s": 0.10649071257958663,
+    "grid": [
+     {
+      "N": 50,
+      "A": 0.001,
+      "As_ratio": 326.2993762102841,
+      "n_s": 0.9604038348297891,
+      "r": 7.263671557939212e-11
+     },
+     {
+      "N": 50,
+      "A": 0.0031622776601683794,
+      "As_ratio": 340.33862425927947,
+      "n_s": 0.9607245692240319,
+      "r": 6.964039134687508e-11
+     },
+     {
+      "N": 50,
+      "A": 0.01,
+      "As_ratio": 356.6708362403687,
+      "n_s": 0.9611594893937295,
+      "r": 6.645150815824101e-11
+     },
+     {
+      "N": 50,
+      "A": 0.03162277660168379,
+      "As_ratio": 354.4560923859208,
+      "n_s": 0.9605896622047569,
+      "r": 6.686671633931824e-11
+     },
+     {
+      "N": 50,
+      "A": 0.1,
+      "As_ratio": 374.55409231612765,
+      "n_s": 0.9612289715742561,
+      "r": 6.327875057545366e-11
+     },
+     {
+      "N": 50,
+      "A": 0.31622776601683794,
+      "As_ratio": 375.0158583908562,
+      "n_s": 0.9608443894745134,
+      "r": 6.320083392336875e-11
+     },
+     {
+      "N": 50,
+      "A": 1.0,
+      "As_ratio": 376.71455766813546,
+      "n_s": 0.9605374651510952,
+      "r": 6.291584570454177e-11
+     },
+     {
+      "N": 50,
+      "A": 3.1622776601683795,
+      "As_ratio": 402.16400200405945,
+      "n_s": 0.9614257906584658,
+      "r": 5.89344517838069e-11
+     },
+     {
+      "N": 50,
+      "A": 10.0,
+      "As_ratio": 406.4119269330822,
+      "n_s": 0.9612688473684664,
+      "r": 5.831845330986301e-11
+     },
+     {
+      "N": 50,
+      "A": 31.622776601683793,
+      "As_ratio": 411.80248674547084,
+      "n_s": 0.9611760375002191,
+      "r": 5.755505551427695e-11
+     },
+     {
+      "N": 50,
+      "A": 100.0,
+      "As_ratio": 418.3102655342928,
+      "n_s": 0.961143708325291,
+      "r": 5.665965418137825e-11
+     },
+     {
+      "N": 50,
+      "A": 316.2277660168379,
+      "As_ratio": 425.92137289889746,
+      "n_s": 0.9611682779812227,
+      "r": 5.564716047124879e-11
+     },
+     {
+      "N": 50,
+      "A": 1000.0,
+      "As_ratio": 434.63209597659653,
+      "n_s": 0.9612462470174842,
+      "r": 5.453190228101874e-11
+     },
+     {
+      "N": 55,
+      "A": 0.001,
+      "As_ratio": 410.07773025137277,
+      "n_s": 0.9646337674847706,
+      "r": 5.779712780346254e-11
+     },
+     {
+      "N": 55,
+      "A": 0.0031622776601683794,
+      "As_ratio": 404.11385159927966,
+      "n_s": 0.9639234886517674,
+      "r": 5.865009301447999e-11
+     },
+     {
+      "N": 55,
+      "A": 0.01,
+      "As_ratio": 423.6469132052348,
+      "n_s": 0.9643304544952331,
+      "r": 5.594591686210845e-11
+     },
+     {
+      "N": 55,
+      "A": 0.03162277660168379,
+      "As_ratio": 446.0520521367731,
+      "n_s": 0.9648290826850979,
+      "r": 5.3135760438416e-11
+     },
+     {
+      "N": 55,
+      "A": 0.1,
+      "As_ratio": 445.14632367490316,
+      "n_s": 0.9644072609484913,
+      "r": 5.324387448563244e-11
+     },
+     {
+      "N": 55,
+      "A": 0.31622776601683794,
+      "As_ratio": 445.8087648067745,
+      "n_s": 0.9640599589921459,
+      "r": 5.316475775404446e-11
+     },
+     {
+      "N": 55,
+      "A": 1.0,
+      "As_ratio": 474.5514799333378,
+      "n_s": 0.9648052976703241,
+      "r": 4.994466562249896e-11
+     },
+     {
+      "N": 55,
+      "A": 3.1622776601683795,
+      "As_ratio": 478.3034354070233,
+      "n_s": 0.9646038929519428,
+      "r": 4.955288469938205e-11
+     },
+     {
+      "N": 55,
+      "A": 10.0,
+      "As_ratio": 483.4553399251415,
+      "n_s": 0.9644644622197704,
+      "r": 4.9024828208185305e-11
+     },
+     {
+      "N": 55,
+      "A": 31.622776601683793,
+      "As_ratio": 489.9624850190553,
+      "n_s": 0.9643836062581266,
+      "r": 4.8373734134689736e-11
+     },
+     {
+      "N": 55,
+      "A": 100.0,
+      "As_ratio": 497.79575647562194,
+      "n_s": 0.9643579789645762,
+      "r": 4.76125291911238e-11
+     },
+     {
+      "N": 55,
+      "A": 316.2277660168379,
+      "As_ratio": 506.9396031909187,
+      "n_s": 0.9643843001122508,
+      "r": 4.6753725369570725e-11
+     },
+     {
+      "N": 55,
+      "A": 1000.0,
+      "As_ratio": 517.3904658449305,
+      "n_s": 0.9644593657771721,
+      "r": 4.580933850023708e-11
+     }
+    ],
+    "As_ratio_range": [
+     326.2993762102841,
+     517.3904658449305
+    ],
+    "n_s_range": [
+     0.9604038348297891,
+     0.9648290826850979
+    ],
+    "n_s_pull": -2.7485921775524385,
+    "vol_needed_for_COBE": {
+     "Vol": 1886326.5545261719,
+     "n_s": 0.9649287824610334,
+     "r": 1.5988033768959946e-12
+    }
+   },
+   "note": "blow-up inflation at the solved Vol 6.74e+04: A_s/A_s,obs 326-517, n_s 0.9604-0.9648 (-2.7 sigma vs 0.9728), r ~ 7.3e-11; COBE would need Vol ~ 1.9e+06 -> this vacuum cannot be the blow-up inflaton; inflation must sit on another sector (fibre needs a D^2 = 0 divisor: absent on the fold)",
+   "title": "reference model: blow-up inflation (not the lead inflaton)",
+   "seconds": 0.1
+  },
+  "C1s": {
+   "status": "PASS",
+   "values": {
+    "Vol": 67393.59815307437,
+    "n_s": {
+     "value": 0.9726197263245705,
+     "pull": -0.06216333635499955,
+     "kind": "gauss"
+    },
+    "r": {
+     "value": 0.0004599743207978169,
+     "pull": 1.0,
+     "kind": "upper"
+    },
+    "running": {
+     "value": -0.0009550296169695135,
+     "pull": 0.5291000571687293,
+     "kind": "gauss"
+    },
+    "vol_window": [
+     44668.359215096345,
+     125892.54117941661
+    ]
+   },
+   "note": "SERAPIS at Vol 6.74e+04: n_s 0.9726 (-0.1 sigma), r 4.60e-04, running -0.0010 (+0.5 sigma); n_s within 2 sigma for Vol 4.5e+04-1.3e+05",
+   "title": "inflaton: SERAPIS at the solved volume",
+   "seconds": 4.3
+  },
+  "C2": {
+   "status": "PASS",
+   "values": {
+    "m_vol_GeV": 11947156919.747673,
+    "m32_GeV": 8912399508916.65,
+    "Gamma_GeV": 2.288684396618955e-08,
+    "T_decay_GeV": 127625.11818001389
+   },
+   "note": "lightest modulus 1.2e+10 GeV decays at T ~ 1.3e+05 GeV (> 5 MeV: no cosmological moduli problem); m_3/2 8.9e+12 GeV (> 30 TeV: no gravitino problem)",
+   "title": "reheating + moduli problem",
+   "seconds": 0.0
+  },
+  "A7": {
+   "status": "EDGE",
+   "values": {
+    "inv_vol_23": 0.0006038386450566053,
+    "g_s": 0.10649071257958663,
+    "e3": 9.121604515704392e-06,
+    "tau_s": 1.8469716025011311
+   },
+   "note": "1/Vol^(2/3) 6.0e-04, g_s 0.106, exp(-2 pi tau_s) 9.1e-06 all small; tau_s = 1.85 < 3: alpha' and loop corrections on the small cycle are not parametrically small",
+   "title": "control of the expansion",
+   "seconds": 0.0
+  },
+  "DE": {
+   "status": "DATA",
+   "values": {
+    "lightest_field_GeV": 11947156919.747673,
+    "H0_GeV": 1.5e-42,
+    "quintessence_possible": false,
+    "w0": -1,
+    "wa": 0,
+    "tension": {
+     "DESI_w0wa_PantheonP": {
+      "chi2": 11.5,
+      "sigma": 2.95
+     },
+     "DESI_w0wa_Union3": {
+      "chi2": 18.47,
+      "sigma": 3.9
+     },
+     "DESI_w0wa_DESY5": {
+      "chi2": 22.08,
+      "sigma": 4.31
+     },
+     "DESI_w0wa_DESDovekie": {
+      "chi2": 15.81,
+      "sigma": 3.56
+     }
+    }
+   },
+   "note": "lightest solved modulus 1.2e+10 GeV >> H0: no thawing modulus -> w = -1 (cosmological constant; an axion quintessence would need an extra 4-cycle with tau ~ 42, not in the solved spectrum); vs DESI DR2 combinations PantheonP 2.95 sigma, Union3 3.9 sigma, DESY5 4.31 sigma, DESDovekie 3.56 sigma (data tension reported, nothing refit)",
+   "title": "dark energy from the solved spectrum vs DESI",
+   "seconds": 0.0
+  },
+  "L1": {
+   "status": "LENS",
+   "values": {
+    "layers": [
+     1259,
+     611,
+     1195,
+     220,
+     1
+    ],
+    "ratios": [
+     0.4853057982525815,
+     1.9558101472995075,
+     0.184100418410042,
+     0.0045454545454545435
+    ],
+    "cv": 1.2589645955281485,
+    "p_null": 0.96315,
+    "funnel_constant": false,
+    "backward_ratios": [
+     2.0605564648117833,
+     0.5112970711297075,
+     5.431818181818177,
+     220.00000000000009
+    ]
+   },
+   "note": "search funnel [1259, 611, 1195, 220, 1]: survival ratios 0.485, 1.96, 0.184, 0.00455; CV 1.26, p = 0.96 vs random cascades -> not a constant-ratio funnel (no support for the vortex reading in this cascade)",
+   "title": "LENS vortex funnel (H-D2592)",
+   "seconds": 0.3
+  },
+  "L3": {
+   "status": "LENS",
+   "values": {
+    "exact": 2000,
+    "trials": 2000,
+    "layer_fusion": true
+   },
+   "note": "+/- residue engines with the CRT gatherer: 2000/2000 products exact; layer fusion (10^2k - 1) = (10^k - 1)(10^k + 1) for k = 1..16: True (known number theory; D2593 regression)",
+   "title": "LENS dual residue engines (D2593)",
+   "seconds": 0.0
+  },
+  "L4": {
+   "status": "LENS",
+   "values": {
+    "identity_rel_err": {
+     "1.5": 0.0,
+     "2.0": 1.5879265215822517e-41,
+     "2.5": 1.9458768369937772e-41
+    },
+    "E_rho_3_2": 8.89274510039729,
+    "zeros_L": [
+     [
+      8.039737155681467,
+      0.0
+     ],
+     [
+      11.249206207772936,
+      0.0
+     ],
+     [
+      15.704619176721625,
+      0.0
+     ],
+     [
+      18.261997495693127,
+      0.0
+     ],
+     [
+      20.455770807742493,
+      0.0
+     ],
+     [
+      24.05941485649345,
+      0.0
+     ],
+     [
+      26.577868735774587,
+      0.0
+     ],
+     [
+      28.218164506233386,
+      0.0
+     ]
+    ],
+    "zeros_zeta": [
+     [
+      14.134725141734695,
+      0.0
+     ],
+     [
+      21.022039638771556,
+      0.0
+     ],
+     [
+      25.01085758014569,
+      0.0
+     ]
+    ],
+    "max_offline": 0.0
+   },
+   "note": "E(rho, s) = (sqrt3/2)^s 6 zeta(s) L(s, chi_-3): rel. error 0e+00, 2e-41, 2e-41 at s = 3/2, 2, 5/2 (E(rho, 3/2) = 8.89274510040); 11 zeros of zeta x L for t < 30, all on Re s = 1/2 to 0e+00 (known mathematics, FACT check; proves nothing about RH)",
+   "title": "LENS E(rho, s) and zeros (prize lens)",
+   "seconds": 3.3
+  },
+  "B6": {
+   "status": "EDGE",
+   "values": {
+    "M_s_GeV": 1511515638333313.5,
+    "M_soft_GeV": 8912399508916.65,
+    "inv_alpha_at_Ms": [
+     37.1093015189732,
+     41.53053538867598,
+     39.11812479962876
+    ],
+    "d23": 2.4124105890472194,
+    "M_23_GeV": 6.659718371566557e+16,
+    "k_Y_needed": 1.4892376244641308
+   },
+   "note": "at M_s = 1.5e+15 GeV (soft scale 8.9e+12): 1/alpha_(1,2,3) = 37.1, 41.5, 39.1; 1/alpha_2 - 1/alpha_3 = 2.41 (alpha_2 = alpha_3 at 6.7e+16 GeV); hypercharge normalisation needed k_Y = 1.49 (SU(5) value 5/3)",
+   "title": "gauge couplings at M_s (unification)",
+   "seconds": 0.0
+  },
+  "B7": {
+   "status": "FAIL",
+   "values": {
+    "M_X_GeV": 1511515638333313.5,
+    "alpha_X": 0.025475984438804937,
+    "tau_p_yr": 2.3065651790786512e+32,
+    "limit_yr": 2.4e+34
+   },
+   "note": "dimension-6 at M_X = 1.5e+15 GeV: tau_p ~ 2.3e+32 yr vs Super-K 2.4e34 yr; dimension-5 suppressed by m_soft ~ m_3/2 (reported, not scored). Caveat (not scored): the SM-like quiver has no X bosons and U(1)_B is a perturbative (Stueckelberg-massive) symmetry, so this generic M_s^-2 estimate is an upper bound on the rate",
+   "title": "proton decay",
+   "seconds": 0.0
+  },
+  "C4": {
+   "status": "EDGE",
+   "values": {
+    "n_H": 3,
+    "z": 1.0,
+    "ratio_axion_to_visible": 0.16666666666666666,
+    "dN_eff": 0.47632059378715885,
+    "z_needed_for_0p3": 1.2600536943415797
+   },
+   "note": "volume-modulus decay: axions : Higgses = 1 : 6 -> Delta N_eff = 0.48 (bound ~0.3); needs Giudice-Masiero z >= 1.26 with 3 Higgs pairs",
+   "title": "dark radiation (moduli axions)",
+   "seconds": 0.0
+  },
+  "A1": {
+   "status": "ESTIMATE",
+   "values": {
+    "18": {
+     "n_flat": 2,
+     "u": [
+      "(0.5546438720737963+0j)",
+      "(0.6892775302024029-0.46611872042330804j)"
+     ],
+     "allowed": {
+      "3": 0,
+      "4": 30,
+      "5": 0,
+      "6": 90
+     },
+     "grad_at_u": {
+      "4": 3.8802166704579984e-12,
+      "5": 0.0,
+      "6": 1.4740957909090018e-10
+     },
+     "Q6_max": 11.836965420057284
+    },
+    "24": {
+     "n_flat": 2,
+     "u": [
+      "(0.2599733582371833+0j)",
+      "(-0.740086223144442-0.6202307919788217j)"
+     ],
+     "allowed": {
+      "3": 0,
+      "4": 30,
+      "5": 0,
+      "6": 90
+     },
+     "grad_at_u": {
+      "4": 5.81973459772975e-12,
+      "5": 0.0,
+      "6": 8.135814773412256e-11
+     },
+     "Q6_max": 11.977366283325901
+    },
+    "m_flat_GeV": 8912399508916.65
+   },
+   "note": "odd orders forbidden by the characters; at the quartic triple-root direction u the gradients of Q4 and Q6 vanish (4e-12, 1e-10 at order 18; 8e-11 at 24): u is F-flat in W through order 6; its mass comes from supersymmetry breaking, m ~ m_3/2 = 8.9e+12 GeV after uplift (ESTIMATE) - far above BBN and fifth-force bounds",
+   "title": "0.2b flat direction to sixth order",
+   "seconds": 0.0
+  },
+  "A6": {
+   "status": "PASS",
+   "values": {
+    "AdS": {
+     "Vol": 91228.08372305651,
+     "tau_s": 1.9033103326372578,
+     "V": -2.9773728718276124e-15
+    },
+    "Minkowski": {
+     "uplift_factor": 1.15715614444185,
+     "Vol": 119764.19993959491,
+     "tau_s": 1.9446788066892444,
+     "V": -3.944304526105059e-31,
+     "hessian": [
+      6.339766393088625e-15,
+      2.474231771258028e-12
+     ]
+    },
+    "max_dS": {
+     "uplift_factor": 1.469288221572665,
+     "V_over_AdS_depth": 0.19211131669048923
+    },
+    "label": "two-field truncation"
+   },
+   "note": "LVS AdS minimum (Vol 9.12e+04, tau_s 1.90) uplifted by an anti-D3 term: Minkowski at 1.16 x the AdS depth with Vol 1.2e+05, Hessian eigenvalues positive (6.3e-15, 2.5e-12); metastable dS up to V = 0.19 x the AdS depth before the runaway (two-field truncation)",
+   "title": "uplift to Minkowski / dS",
+   "seconds": 28.8
+  },
+  "A2": {
+   "status": "EDGE",
+   "values": {
+    "h21": 49,
+    "polynomial": 43,
+    "polynomial_sigma_even": 36,
+    "polynomial_sigma_odd": 7,
+    "non_polynomial": 6
+   },
+   "note": "h21 = 49: 43 polynomial moduli (36 sigma-even, all in the period series) + 6 non-polynomial (twisted-sector) moduli; their O7 parity and masses need the twisted-sector periods (Vafa LG-orbifold sectors) - not yet computed",
+   "title": "twisted (non-polynomial) moduli",
+   "seconds": 0.0
+  },
+  "A3": {
+   "status": "EDGE",
+   "values": {
+    "F": {
+     "integral_on_88": true,
+     "gcd": 1
+    },
+    "H": {
+     "integral_on_88": true,
+     "gcd": 1
+    }
+   },
+   "note": "flux pairings integral on the 88 untwisted cycles; gcd 1 / 1 (not divisible by 6): integrality on the full rank-100 H3 depends on the glue vectors, which need the 12 twisted cycles (A2)",
+   "title": "flux integrality on the full H3 (glue)",
+   "seconds": 2.2
+  },
+  "A5": {
+   "status": "EDGE",
+   "values": {
+    "lights": {
+     "U82:vac_budget": "EDGE",
+     "U26:FW": "IN",
+     "U27:FW_visible": null,
+     "U27:D7_tadpole": "IN"
+    },
+    "k_theory": "no spin sigma-invariant divisor on the fold (C63) -> no Sp(1) D7 probes; the D3-probe (O3) parity needs the O3 count (N_O3 not counted) -> K-theory not decided"
+   },
+   "note": "D3 tadpole budget EDGE, Freed-Witten IN/None, D7 tadpole IN; K-theory: no Sp(1) D7 probes exist (no spin invariant divisor), the D3-probe test needs the O3-plane count - EDGE until counted",
+   "title": "tadpoles, Freed-Witten, K-theory",
+   "seconds": 0.0
+  },
+  "L5": {
+   "status": "OPEN",
+   "values": {},
+   "note": "LENS stepped growth (H-D2590): needs a structure-count-per-epoch table (data download - waits for Danny)",
+   "title": "LENS stepped growth (data)",
+   "seconds": 0.0
+  },
+  "L6": {
+   "status": "OPEN",
+   "values": {},
+   "note": "LENS element vortex (H-D2591): needs an r-process abundance table (data download - waits for Danny)",
+   "title": "LENS element vortex (data)",
+   "seconds": 0.0
+  },
+  "B3": {
+   "status": "FAIL",
+   "values": {
+    "net_chirality": {
+     "0": 3,
+     "1": 3,
+     "2": 3,
+     "3": -6,
+     "4": -6,
+     "5": 3
+    },
+    "d7_colour_states": -3,
+    "doublets_from_D3": 12,
+    "allowed_lepton_doublets": [
+     0,
+     2,
+     4,
+     6
+    ],
+    "yukawa_loop": "H_i (i -> 3), L (3 -> D7), e (D7 -> i): closes for every Higgs node i"
+   },
+   "note": "D3 fields alone: net chirality 0:+3, 1:+3, 2:+3, 3:-6, 4:-6, 5:+3; SU(3) anomaly needs 3 coloured 3-7 states; Witten SU(2): 9 quark + 3 Higgs doublets = 12 -> lepton-type doublets allowed [0, 2, 4, 6]: 3 lepton doublets need one more doublet (a 4th Higgs or a vector-like doublet from D7); renormalisable lepton Yukawa H_i (i -> 3), L (3 -> D7), e (D7 -> i): closes for every Higgs node i; the lepton masses need the D7 embedding (intersections, worldvolume flux) - not yet derived",
+   "title": "leptons from D7 states",
+   "seconds": 0.4
+  },
+  "LI7": {
+   "status": "PASS",
+   "values": {
+    "Li7_H_pred": 5.285609901917846e-10,
+    "dN_eff": 0.47632059378715885,
+    "z_spite": 5.252830117442627,
+    "z_diffusion": 1.639802479869008
+   },
+   "note": "standard BBN with Delta N_eff 0.48: Li7/H = 5.29e-10 vs Spite plateau 1.6e-10 (+5.3 sigma) and diffusion-corrected 3.47e-10 (+1.6 sigma); no late decay at BBN (lightest modulus gone at ~1e6 GeV): the lithium problem stands unless stellar depletion",
+   "title": "lithium-7",
+   "seconds": 0.0
+  },
+  "B4": {
+   "status": "ESTIMATE",
+   "values": {
+    "M_s": 1511515638333313.5,
+    "M_R": 13787447872.178959,
+    "y_nu3_needed": 0.004771750147673718,
+    "y_nu1_max_from_mnu1": 1.8232831713385406e-05,
+    "natural": true
+   },
+   "note": "E3 Majorana mass on the small cycle M_R = M_s e^(-2 pi tau_s) = 1.4e+10 GeV; m_nu3 = 0.05 eV needs y_nu3 = 0.005 (natural); m_nu1 <= 7.3e-7 eV caps y_nu1 at 1.8e-05; theta12 and the PMNS pattern need the D7 Yukawas (B3)",
+   "title": "neutrino masses (E3 seesaw)",
+   "seconds": 0.0
+  },
+  "C3": {
+   "status": "OPEN",
+   "values": {
+    "y_nu1_needed": 0.26,
+    "y_nu1_max_seesaw": 1.8232831713385406e-05,
+    "seesaw_compatible": false,
+    "reheating": "needs the inflaton (C1: none at this vacuum)"
+   },
+   "note": "Affleck-Dine along L H_u needs y_nu1 > 0.26 with m_nu1 <= 7.3e-7 eV; the E3 seesaw allows y_nu1 <= 1.8e-05 -> INCOMPATIBLE (the AD route via L H_u fails with this seesaw); the reheating temperature waits for an inflaton sector (C1)",
+   "title": "matter asymmetry (Affleck-Dine)",
+   "seconds": 0.0
+  },
+  "B8": {
+   "status": "FAIL",
+   "values": {
+    "Lambda_hid": 2292341580720546.5,
+    "m_glueball": 1.480852661145473e+16,
+    "M_s": 1511515638333313.5,
+    "Vol_needed": 59595556007.95372,
+    "g_s_needed_same_W0": 0.049600308118796496,
+    "C1_vol_needed": 1886326.5545261719
+   },
+   "note": "hidden condensate 2.3e+15 GeV, glueball 1.5e+16 GeV vs M_s 1.5e+15 GeV -> above the string scale; valid for Vol >= 6.0e+10 (g_s ~ 0.050 at the same W0). The blow-up inflaton (C1) also needs Vol ~ 1e6: two sectors point to a larger volume than the board band (1.6e4-1e5)",
+   "title": "hidden-sector EFT validity",
+   "seconds": 0.0
+  },
+  "B5": {
+   "status": "ESTIMATE",
+   "values": {
+    "bulk": {
+     "f_a": 414777259210912.3,
+     "quality_ok": true,
+     "theta_needed": 0.02808465289165468,
+     "log10_suppression": -4519.009722254332
+    },
+    "local": {
+     "f_a": 426390689258596.6,
+     "quality_ok": false,
+     "theta_needed": 0.02763651448987105,
+     "log10_suppression": -5.039928761339832
+    }
+   },
+   "note": "QCD axion candidates: bulk f_a 4.1e+14 GeV, PQ quality ok, relic needs theta ~ 2.8e-02; local f_a 4.3e+14 GeV, PQ quality SPOILED, relic needs theta ~ 2.8e-02 (which axion couples to QCD needs the D7/D3 placement)",
+   "title": "strong CP (QCD axion)",
+   "seconds": 0.0
+  },
+  "D1": {
+   "status": "OPEN",
+   "values": {
+    "lights": {
+     "U48:dark_amount": "IN",
+     "U48:gravity_omega_m": "IN",
+     "U48:lensing_S8_DES": "OUT",
+     "U48:lensing_S8_Planck": "IN",
+     "U48:lensing_S8_KiDS": "IN",
+     "U48:extra_radiation": "OUT",
+     "U48:dark_condensation": "IN",
+     "U48:self_interaction": "IN",
+     "U48:lace_photon_eps": "IN",
+     "U48:lace_Higgs": "IN",
+     "U48:lace_neutrino": "IN",
+     "U57:cores": "OUT",
+     "U57:cluster": "IN",
+     "U57:plasma": "OUT"
+    }
+   },
+   "note": "r = v_D/v: both dP3 points share the soft scale, so r is set by the dark-side electroweak tuning (as unsolved as v itself); board dark lights: 10 IN / 0 EDGE / 4 OUT",
+   "title": "dark wall r = v_D/v",
+   "seconds": 0.0
+  },
+  "D2": {
+   "status": "FAIL",
+   "values": {
+    "LCDM_tension_sigma": {
+     "S8_DESY6": 2.43,
+     "S8_KiDSLegacy": 0.77
+    },
+    "suppression_needed": 0.05168269230769218,
+    "board_light": "OUT"
+   },
+   "note": "Planck LCDM vs DESY6 2.43 sigma, KiDSLegacy 0.77 sigma; DES Y6 needs a 5.2 % suppression of S8; the dark-wall model (toy S8 formula, U48) reads OUT - a dark-acoustic transfer function would replace the toy",
+   "title": "S8 (lensing)",
+   "seconds": 0.0
+  },
+  "D3": {
+   "status": "FAIL",
+   "values": {
+    "lights": {
+     "U57:cores": "OUT",
+     "U57:cluster": "IN",
+     "U57:plasma": "OUT"
+    },
+    "dials": "dD_e, dD_a, dD_p, dD_h, knob_mgD, xi_D (dark-atom parameters, not derived)"
+   },
+   "note": "small scales (dark atoms: cores, clusters, plasma): cores OUT, cluster IN, plasma OUT; controlled by the dark-atom dials, none derived yet",
+   "title": "small scales (dark atoms)",
+   "seconds": 0.0
+  },
+  "D4": {
+   "status": "FAIL",
+   "values": {
+    "Lambda_hid": 2292341580720546.5,
+    "m_glueball": 1.480852661145473e+16,
+    "M_s": 1511515638333313.5,
+    "Vol_needed": 59595556007.95372,
+    "g_s_needed_same_W0": 0.049600308118796496,
+    "C1_vol_needed": 1886326.5545261719
+   },
+   "note": "hidden condensate 2.3e+15 GeV vs M_s 1.5e+15 GeV (B8): above the string scale",
+   "title": "hidden condensate scale",
+   "seconds": 0.0
+  },
+  "D5": {
+   "status": "DATA",
+   "values": {
+    "lights": {
+     "U58:drift": "OUT",
+     "U59:coupled": "OUT",
+     "U62:desi_dark_energy": "OUT",
+     "U63:scalar_axion": "OUT",
+     "U63:scalar_dark_energy": "OUT"
+    }
+   },
+   "note": "with the derived w = -1 (static thread) the rolling-field lights (U58:drift OUT, U59:coupled OUT, U62:desi_dark_energy OUT, U63:scalar_axion OUT, U63:scalar_dark_energy OUT) measure the same DESI-type data tension as E1",
+   "title": "rolling-field lights vs w = -1",
+   "seconds": 0.0
+  },
+  "A4": {
+   "status": "ESTIMATE",
+   "values": {
+    "log10_N_vac": 135.2018740181175,
+    "room": 136,
+    "b3": 100
+   },
+   "note": "the 0.2 search is local (series radius around the symmetric point): its counts cannot calibrate the Ashok-Douglas density over the whole moduli space; Lambda stays the 0.6 estimate (log10 N_vac 135.2018740181175)",
+   "title": "Lambda (vacuum count)",
+   "seconds": 0.0
+  },
+  "A5b": {
+   "status": "EDGE",
+   "values": {
+    "candidates": [
+     {
+      "nonzero": [
+       "y3"
+      ],
+      "isotropy": "Z_12 (ambient orbifold point)"
+     }
+    ]
+   },
+   "note": "fixed points of y3 -> -y3 off the O7: 1 isolated candidate(s) ['y3'] at a Z_12 (ambient orbifold point); whether it is an O3 plane after the resolution (h11 large) decides the D3-probe K-theory test - EDGE until resolved",
+   "title": "O3-plane candidates",
+   "seconds": 0.0
+  },
+  "H1": {
+   "status": "PASS",
+   "values": {
+    "pulls": [
+     [
+      "u4:alpha_s",
+      -0.5555555555555406
+     ],
+     [
+      "u4:n_s",
+      -0.06226823842949467
+     ],
+     [
+      "u4:running",
+      0.5288207851616412
+     ],
+     [
+      "u4:dNeff",
+      0.3176470588235294
+     ],
+     [
+      "u4:theta12",
+      1.030967961172958
+     ],
+     [
+      "u4:delta_CP",
+      -0.020202020202020204
+     ],
+     [
+      "u4:line187",
+      1.0610120359283726
+     ],
+     [
+      "dh_light:line80",
+      -0.9362039046248583
+     ],
+     [
+      "u4:line188",
+      -1.3763270652725006
+     ],
+     [
+      "u4:line190",
+      2.2764720722194887
+     ],
+     [
+      "u19:line717",
+      1.5796088928770995
+     ],
+     [
+      "dh_light:line80",
+      -0.7145460470015507
+     ]
+    ],
+    "chi2": 13.840939329567886,
+    "dof": 12,
+    "p": 0.3109807895212507,
+    "n_lights": 195,
+    "threshold_lights": 183
+   },
+   "note": "12 Gaussian-pull lights at the solved vacuum: chi^2 = 13.8 for 12 dof (p = 0.31); largest |z|: u4:line190 +2.3, u19:line717 +1.6, u4:line188 -1.4; without the largest: chi^2 = 8.7 for 11 dof (p = 0.65); the other 183 lights are threshold tests, not pulls",
+   "title": "pulls and chi^2 of the Gaussian lights",
+   "seconds": 1.5
+  },
+  "V1": {
+   "status": "EDGE",
+   "values": {
+    "curve": [
+     {
+      "g_s": 0.10649071257958663,
+      "Vol": 67393.59815307437,
+      "IN": 107,
+      "EDGE": 14,
+      "OUT": 27,
+      "As_ratio": [
+       326.2993762102841,
+       517.3904658449305
+      ],
+      "n_s": [
+       0.9604038348297891,
+       0.9648290826850979
+      ],
+      "mG_over_Ms": 9.797137545849997
+     },
+     {
+      "g_s": 0.1,
+      "Vol": 147707.24577160526,
+      "IN": 102,
+      "EDGE": 17,
+      "OUT": 29,
+      "As_ratio": [
+       75.37761606538595,
+       112.8008538658514
+      ],
+      "n_s": [
+       0.9604713733197062,
+       0.9647413434846785
+      ],
+      "mG_over_Ms": 8.732326105704983
+     },
+     {
+      "g_s": 0.095,
+      "Vol": 290413.386593557,
+      "IN": 102,
+      "EDGE": 16,
+      "OUT": 30,
+      "As_ratio": [
+       20.687677402433046,
+       30.53440670529597
+      ],
+      "n_s": [
+       0.9604507849750894,
+       0.9649940558854442
+      ],
+      "mG_over_Ms": 7.90247697990955
+     },
+     {
+      "g_s": 0.09,
+      "Vol": 614638.9887357365,
+      "IN": 101,
+      "EDGE": 17,
+      "OUT": 30,
+      "As_ratio": [
+       4.671516542351312,
+       7.277518651293289
+      ],
+      "n_s": [
+       0.9604701248789757,
+       0.9650352780525941
+      ],
+      "mG_over_Ms": 7.0691348719412
+     },
+     {
+      "g_s": 0.086,
+      "Vol": 1190856.336992836,
+      "IN": 101,
+      "EDGE": 17,
+      "OUT": 30,
+      "As_ratio": [
+       1.3035766401710835,
+       2.0332182684962854
+      ],
+      "n_s": [
+       0.960475477833489,
+       0.9650219156427395
+      ],
+      "mG_over_Ms": 6.403671883986932
+     },
+     {
+      "g_s": 0.08,
+      "Vol": 3627611.8938181456,
+      "IN": 100,
+      "EDGE": 18,
+      "OUT": 30,
+      "As_ratio": [
+       0.1590420435877232,
+       0.23200915083181253
+      ],
+      "n_s": [
+       0.9605656893234675,
+       0.9650197403226906
+      ],
+      "mG_over_Ms": 5.415696020160604
+     },
+     {
+      "g_s": 0.075,
+      "Vol": 10492762.65089649,
+      "IN": 97,
+      "EDGE": 19,
+      "OUT": 32,
+      "As_ratio": [
+       0.019490111040628925,
+       0.029643519223135264
+      ],
+      "n_s": [
+       0.9605896176723203,
+       0.965095764397804
+      ],
+      "mG_over_Ms": 4.6108743612721375
+     },
+     {
+      "g_s": 0.07,
+      "Vol": 35238681.899291076,
+      "IN": 96,
+      "EDGE": 17,
+      "OUT": 35,
+      "As_ratio": [
+       0.0018891933596564224,
+       0.0027268598519151126
+      ],
+      "n_s": [
+       0.9605900526800231,
+       0.9649411838405404
+      ],
+      "mG_over_Ms": 3.833414607135656
+     }
+    ],
+    "cobe_points": [
+     0.086
+    ],
+    "flips_at_cobe": {
+     "U39:r_prediction": [
+      "IN",
+      "EDGE"
+     ],
+     "U65:blowup_cobe": [
+      "OUT",
+      "IN"
+     ],
+     "U72:lyman_alpha": [
+      "IN",
+      "EDGE"
+     ],
+     "U82:vac_budget": [
+      "EDGE",
+      "OUT"
+     ],
+     "U53:a2_a3_meet": [
+      "IN",
+      "EDGE"
+     ],
+     "U4:n_s": [
+      "IN",
+      "OUT"
+     ],
+     "U24:Neff": [
+      "IN",
+      "OUT"
+     ],
+     "U22:hidden_EFT": [
+      "OUT",
+      "EDGE"
+     ],
+     "U19:Yp19": [
+      "IN",
+      "OUT"
+     ],
+     "U19:DH19": [
+      "IN",
+      "OUT"
+     ]
+    }
+   },
+   "note": "probe at W0 3.79: COBE (A_s within x3) needs g_s ~ 0.086 (Vol ~ 1.2e+06); board IN there 101 vs 107 at the solved vacuum; flips: U39:r_prediction IN->EDGE, U65:blowup_cobe OUT->IN, U72:lyman_alpha IN->EDGE, U82:vac_budget EDGE->OUT, U53:a2_a3_meet IN->EDGE, U4:n_s IN->OUT, U24:Neff IN->OUT, U22:hidden_EFT OUT->EDGE, U19:Yp19 IN->OUT, U19:DH19 IN->OUT; n_s stays 0.960-0.965 (blow-up inflation fixes n_s ~ 1 - 2/N) and the hidden glueball stays above M_s -> trade-off: BBN / N_eff / hypercharge prefer the small volume, COBE the large one",
+   "title": "volume tension probe (g_s 0.07-0.11)",
+   "seconds": 1.3
+  },
+  "A5c": {
+   "status": "EDGE",
+   "values": {
+    "junior_points": 7,
+    "triangulations": 1,
+    "n_O3": [
+     7
+    ],
+    "d3_charge_shift": [
+     1.75
+    ]
+   },
+   "note": "Z12 point resolved (C^3/Z12 weights (7, 2, 3), 7 junior points, 1 fine triangulation(s) found): the involution leaves [7] isolated fixed points -> [7] O3-planes, D3 charge shift [1.75]; the board tadpole room assumes none - global O3/O7 bookkeeping and the K-theory probe parity next",
+   "title": "O3 planes after resolving the Z12 point",
+   "seconds": 0.0
+  },
+  "C3b": {
+   "status": "PASS",
+   "values": {
+    "T_rh": 641176294.3907572,
+    "m_inflaton": 5013422467876.883,
+    "M1": 13787447872.178959,
+    "eps_max": 1.3589603655612838e-06,
+    "thermal_ok": false,
+    "nonthermal_kinematic": true,
+    "eta_B_max": 6.504962586786875e-10
+   },
+   "note": "SERAPIS reheating T_rh 6.4e+08 GeV vs M1 = 1.4e+10 GeV: thermal leptogenesis closed (T_rh < M1); inflaton (5.0e+12 GeV) -> N N open: eta_B <= 6.5e-10 at BR = 1 with the Davidson-Ibarra maximum eps 1.4e-06 (target 6.1e-10)",
+   "title": "leptogenesis with the SERAPIS inflaton",
+   "seconds": 0.0
+  },
+  "B8b": {
+   "status": "ESTIMATE",
+   "values": {
+    "tau_h_min": {
+     "2": 8.839202613129725,
+     "3": 13.258803919694587,
+     "4": 17.67840522625945,
+     "5": 22.098006532824314
+    },
+    "M_s": 1511515638333313.5
+   },
+   "note": "a hidden SU(N) condensate on its own rigid 4-cycle has its glueball below M_s once tau_h >= 8.8 (N=2), 13.3 (N=3), 17.7 (N=4), 22.1 (N=5) - the B8 FAIL holds only if the hidden sector sits on the LVS small cycle; tau_h is not fixed by the solved vacuum",
+   "title": "hidden condensate on its own cycle",
+   "seconds": 0.0
+  },
+  "D2b": {
+   "status": "ESTIMATE",
+   "values": {
+    "targets": {
+     "S8_DESY6": {
+      "suppression": 0.05168269230769218,
+      "f_needed": 0.012920673076923045
+     },
+     "S8_KiDSLegacy": {
+      "suppression": 0.02043269230769229,
+      "f_needed": 0.005108173076923073
+     }
+    },
+    "analogue": "Delta P/P ~ -8 f (astro-ph/9712057)",
+    "refs": [
+     "2306.01844",
+     "2212.02487"
+    ]
+   },
+   "note": "a non-clustering (dark-acoustic) dark-matter fraction f lowers S8 by ~4 f: DESY6 needs f ~ 1.3 %, KiDSLegacy needs f ~ 0.5 % - a few-percent atomic dark-matter fraction, not all of the dark matter; the dark-atom model must supply this fraction",
+   "title": "interacting DM fraction for S8",
+   "seconds": 0.0
+  },
+  "D1b": {
+   "status": "FAIL",
+   "values": {
+    "grid": [
+     {
+      "r": 1,
+      "xi_D": 0.05,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "EDGE",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 1,
+      "xi_D": 0.1,
+      "counts": {
+       "IN": 104,
+       "EDGE": 14,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 1,
+      "xi_D": 0.2,
+      "counts": {
+       "IN": 103,
+       "EDGE": 14,
+       "OUT": 30
+      },
+      "bad": {
+       "U48:lensing_S8_Planck": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 1,
+      "xi_D": 0.4,
+      "counts": {
+       "IN": 100,
+       "EDGE": 15,
+       "OUT": 32
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:lensing_S8_Planck": "OUT",
+       "U48:lensing_S8_KiDS": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:dark_condensation": "EDGE",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 2,
+      "xi_D": 0.05,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 2,
+      "xi_D": 0.1,
+      "counts": {
+       "IN": 103,
+       "EDGE": 16,
+       "OUT": 28
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "EDGE",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 2,
+      "xi_D": 0.2,
+      "counts": {
+       "IN": 104,
+       "EDGE": 15,
+       "OUT": 28
+      },
+      "bad": {
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 2,
+      "xi_D": 0.4,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_Planck": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 3,
+      "xi_D": 0.05,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 3,
+      "xi_D": 0.1,
+      "counts": {
+       "IN": 103,
+       "EDGE": 16,
+       "OUT": 28
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "EDGE",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 3,
+      "xi_D": 0.2,
+      "counts": {
+       "IN": 103,
+       "EDGE": 16,
+       "OUT": 28
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "EDGE",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 3,
+      "xi_D": 0.4,
+      "counts": {
+       "IN": 103,
+       "EDGE": 16,
+       "OUT": 28
+      },
+      "bad": {
+       "U48:lensing_S8_Planck": "EDGE",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 5,
+      "xi_D": 0.05,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 5,
+      "xi_D": 0.1,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 5,
+      "xi_D": 0.2,
+      "counts": {
+       "IN": 103,
+       "EDGE": 16,
+       "OUT": 28
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "EDGE",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 5,
+      "xi_D": 0.4,
+      "counts": {
+       "IN": 104,
+       "EDGE": 15,
+       "OUT": 28
+      },
+      "bad": {
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 10,
+      "xi_D": 0.05,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 10,
+      "xi_D": 0.1,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 10,
+      "xi_D": 0.2,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 10,
+      "xi_D": 0.4,
+      "counts": {
+       "IN": 103,
+       "EDGE": 16,
+       "OUT": 28
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "EDGE",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 30,
+      "xi_D": 0.05,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 30,
+      "xi_D": 0.1,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 30,
+      "xi_D": 0.2,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 30,
+      "xi_D": 0.4,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 100,
+      "xi_D": 0.05,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 100,
+      "xi_D": 0.1,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 100,
+      "xi_D": 0.2,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 100,
+      "xi_D": 0.4,
+      "counts": {
+       "IN": 103,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 300,
+      "xi_D": 0.05,
+      "counts": {
+       "IN": 104,
+       "EDGE": 15,
+       "OUT": 28
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 300,
+      "xi_D": 0.1,
+      "counts": {
+       "IN": 104,
+       "EDGE": 14,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 300,
+      "xi_D": 0.2,
+      "counts": {
+       "IN": 104,
+       "EDGE": 14,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 300,
+      "xi_D": 0.4,
+      "counts": {
+       "IN": 104,
+       "EDGE": 14,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "OUT",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 1000,
+      "xi_D": 0.05,
+      "counts": {
+       "IN": 104,
+       "EDGE": 16,
+       "OUT": 27
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "EDGE",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 1000,
+      "xi_D": 0.1,
+      "counts": {
+       "IN": 104,
+       "EDGE": 16,
+       "OUT": 27
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "EDGE",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT"
+      }
+     },
+     {
+      "r": 1000,
+      "xi_D": 0.2,
+      "counts": {
+       "IN": 104,
+       "EDGE": 16,
+       "OUT": 28
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "EDGE",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT",
+       "U57:plasma": "OUT"
+      }
+     },
+     {
+      "r": 1000,
+      "xi_D": 0.4,
+      "counts": {
+       "IN": 104,
+       "EDGE": 15,
+       "OUT": 29
+      },
+      "bad": {
+       "U48:lensing_S8_DES": "OUT",
+       "U48:extra_radiation": "OUT",
+       "U48:self_interaction": "EDGE",
+       "U57:cores": "OUT",
+       "U57:cluster": "OUT",
+       "U57:plasma": "OUT"
+      }
+     }
+    ],
+    "never_fixed": [
+     "U48:extra_radiation",
+     "U57:cluster",
+     "U57:cores"
+    ],
+    "best": {
+     "r": 1,
+     "xi_D": 0.1,
+     "counts": {
+      "IN": 104,
+      "EDGE": 14,
+      "OUT": 29
+     },
+     "bad": {
+      "U48:extra_radiation": "OUT",
+      "U48:self_interaction": "OUT",
+      "U57:cores": "OUT",
+      "U57:cluster": "OUT"
+     }
+    },
+    "hand_dials_dark": {
+     "U48:lensing_S8_DES": "OUT",
+     "U48:extra_radiation": "OUT",
+     "U57:cores": "OUT",
+     "U57:plasma": "OUT"
+    }
+   },
+   "note": "dark wall from r = v_D/v (mirror at the second dP3 point), r 1-1000 x xi_D 0.05-0.4: no point fixes ['U48:extra_radiation', 'U57:cluster', 'U57:cores'] (structural for the mirror model); best r 1, xi_D 0.1 with 4 dark OUT; the hand-set dark dials (not derived) leave 4 dark OUT",
+   "title": "dark wall from r = v_D/v",
+   "seconds": 0.7
+  },
+  "B3b": {
+   "status": "EDGE",
+   "values": {
+    "net_chirality": {
+     "0": 3,
+     "1": 3,
+     "2": 3,
+     "3": -6,
+     "4": -6,
+     "5": 3
+    },
+    "spectrum_37": {
+     "doublets": 6,
+     "coloured": 3,
+     "singlets": 15
+    },
+    "total_doublets": 18,
+    "triangles_with_D7": [
+     {
+      "nodes": [
+       3,
+       5,
+       "F"
+      ],
+      "count": 108,
+      "coloured": true,
+      "doublet": true
+     },
+     {
+      "nodes": [
+       4,
+       5,
+       "F"
+      ],
+      "count": 108,
+      "coloured": true,
+      "doublet": false
+     }
+    ],
+    "lepton_yukawa": false
+   },
+   "note": "RR tadpoles fix the 3-7 spectrum: 6 doublets, 3 coloured, 15 singlets; total SU(2) doublets 18 (even: Witten anomaly cancels); renormalisable couplings with D7 states: [3, 5, 'F'] x108, [4, 5, 'F'] x108; every one carries colour or no doublet - no renormalisable lepton Yukawa: lepton masses need higher-order or instanton terms",
+   "title": "3-7 spectrum from RR tadpoles",
+   "seconds": 0.5
+  },
+  "A2b": {
+   "status": "EDGE",
+   "values": {
+    "h21": 49,
+    "h11": 13,
+    "chi": -72,
+    "untwisted": 43,
+    "twisted": 6,
+    "twisted_sigma_even": 6,
+    "twisted_sectors": [
+     10,
+     15,
+     20
+    ]
+   },
+   "note": "Vafa count (control passed: h21 49, h11 13, chi -72, 43 untwisted / 36 sigma-even reproduced): 6 twisted moduli from sectors [10, 15, 20], 6 of them sigma-even -> kept by the orientifold and not in the period series; their masses need the twisted-sector periods",
+   "title": "Vafa count of all moduli + O7 parity",
+   "seconds": 0.1
+  },
+  "H1b": {
+   "status": "PASS",
+   "values": {
+    "pulls": {
+     "gl:u4:alpha_s": -0.5555555555555406,
+     "gl:u4:n_s": -0.06226823842949467,
+     "gl:u4:running": 0.5288207851616412,
+     "gl:u4:dNeff": 0.3176470588235294,
+     "gl:u4:theta12": 1.030967961172958,
+     "gl:u4:delta_CP": -0.020202020202020204,
+     "gl:u4:line187": 1.0610120359283726,
+     "gl:dh_light:line80": -0.9362039046248583,
+     "gl:u4:line188": -1.3763270652725006,
+     "gl:u4:line190": 2.2764720722194887,
+     "gl:u19:line717": 1.5796088928770995,
+     "U43:pull_muon_g_2": 0.5887354677458667,
+     "U43:pull_muon_mu_e_gamma": 1.5912968081722842e-21,
+     "U43:pull_electron_EDM": 4.405230826670422e-11,
+     "U43:pull_neutron_EDM": 2.0068273765943033e-12,
+     "U43:pull_neutron_lifetime_bottle": 1.6856388240786306,
+     "U43:pull_neutron_lifetime_beam": -2.6237838498455774,
+     "U43:pull_neutron_lifetime_beam_JPARC": 0.7647222488674685,
+     "U43:pull_neutron_n_nbar": 6.630728554611666e-48,
+     "U44:pull_BBN_elements_Li7H_with_stellar_diffusion": 1.9074486132989468,
+     "U44:pull_dark_matter_Omega_c_h2_from_the_field": 0.0,
+     "U46:pull_hydrogen_ionization": -0.10791006745598176,
+     "U46:pull_21_cm_line": 0.056110667780372936,
+     "U46:pull_alpha_drift": -0.9285714285714286,
+     "U46:pull_m_p_m_e_drift": 0.0,
+     "U51:pull_G_drift": -0.9342105263157894,
+     "U67:bsg_pull": 0.21185679930353682,
+     "U67:Bsmumu_pull": 1.015346165133635,
+     "U66:MW_pull": -0.5634287786928937
+    },
+    "chi2": 30.768803315762554,
+    "dof": 29,
+    "p": 0.37640390205327323,
+    "chi2_spite": 87.97044310338649,
+    "p_spite": 7.448973911653164e-08
+   },
+   "note": "29 pulls (gl lights + unit outputs): chi^2 = 30.8 for 29 dof (p = 0.38); largest |z|: U43:pull_neutron_lifetime_beam -2.6, gl:u4:line190 +2.3, U44:pull_BBN_elements_Li7H_with_stellar_diffusion +1.9, U43:pull_neutron_lifetime_bottle +1.7; with the Spite lithium value instead: chi^2 = 88.0 (p = 7.4e-08)",
+   "title": "every board pull (chi^2)",
+   "seconds": 1.7
+  },
+  "T1": {
+   "status": "PASS",
+   "values": {
+    "room_left": 112.0,
+    "n_vacua": 220,
+    "tadpole_ok": 43,
+    "ns_ok": 16,
+    "both": 4,
+    "both_list": [
+     {
+      "N": 100.0,
+      "W0": 3.7894692544082362,
+      "g_s": 0.10649071257958663,
+      "Vol": 67393.59815307437,
+      "ns_pull": -0.06216333635499955,
+      "tadpole_ok": true,
+      "tadpole_ok_O3": true
+     },
+     {
+      "N": 100.0,
+      "W0": 3.774870951516639,
+      "g_s": 0.10898178078249367,
+      "Vol": 50900.29713546984,
+      "ns_pull": 1.2269306342630575,
+      "tadpole_ok": true,
+      "tadpole_ok_O3": true
+     },
+     {
+      "N": 100.0,
+      "W0": 3.7551281463730892,
+      "g_s": 0.10832783065130137,
+      "Vol": 54385.02635389252,
+      "ns_pull": 0.8840491554173225,
+      "tadpole_ok": true,
+      "tadpole_ok_O3": true
+     },
+     {
+      "N": 105.0,
+      "W0": 3.889746500952015,
+      "g_s": 0.10808514991040127,
+      "Vol": 57861.14196158794,
+      "ns_pull": 0.5866854600303133,
+      "tadpole_ok": true,
+      "tadpole_ok_O3": true
+     }
+    ],
+    "best_tadpole_ok": {
+     "N": 100.0,
+     "W0": 3.7894692544082362,
+     "g_s": 0.10649071257958663,
+     "Vol": 67393.59815307437,
+     "ns_pull": -0.06216333635499955,
+     "tadpole_ok": true,
+     "tadpole_ok_O3": true
+    },
+    "smallest_N_with_ns_ok": 100.0
+   },
+   "note": "220 window vacua: 43 fit the D3 tadpole (N <= 112 = 136 - 48 D7-wall budget), 16 fit SERAPIS n_s, 4 fit both",
+   "title": "D3 tadpole vs SERAPIS n_s",
+   "seconds": 28.3
+  },
+  "T1b": {
+   "status": "PASS",
+   "values": {
+    "room_left": 112.0,
+    "room_left_O3": 113.75,
+    "n_vacua": 220,
+    "both": 4,
+    "best": {
+     "N": 100.0,
+     "W0": 3.7894692544082362,
+     "g_s": 0.10649071257958663,
+     "Vol": 67393.59815307437,
+     "ns_pull": -0.06216333635499955,
+     "IN": 107,
+     "fit": true,
+     "fit_O3": true
+    },
+    "both_list": [
+     {
+      "N": 100.0,
+      "W0": 3.7894692544082362,
+      "g_s": 0.10649071257958663,
+      "Vol": 67393.59815307437,
+      "ns_pull": -0.06216333635499955,
+      "IN": 107,
+      "fit": true,
+      "fit_O3": true
+     },
+     {
+      "N": 100.0,
+      "W0": 3.774870951516639,
+      "g_s": 0.10898178078249367,
+      "Vol": 50900.29713546984,
+      "ns_pull": 1.2269306342630575,
+      "IN": 107,
+      "fit": true,
+      "fit_O3": true
+     },
+     {
+      "N": 100.0,
+      "W0": 3.7551281463730892,
+      "g_s": 0.10832783065130137,
+      "Vol": 54385.02635389252,
+      "ns_pull": 0.8840491554173225,
+      "IN": 107,
+      "fit": true,
+      "fit_O3": true
+     },
+     {
+      "N": 105.0,
+      "W0": 3.889746500952015,
+      "g_s": 0.10808514991040127,
+      "Vol": 57861.14196158794,
+      "ns_pull": 0.5866854600303133,
+      "IN": 107,
+      "fit": true,
+      "fit_O3": true
+     }
+    ],
+    "current": {
+     "N": 100.0,
+     "W0": 3.7894692544082362,
+     "g_s": 0.10649071257958663,
+     "Vol": 67393.59815307437,
+     "ns_pull": -0.06216333635499955,
+     "IN": 107,
+     "fit": true,
+     "fit_O3": true
+    }
+   },
+   "note": "one D7 wall (room 112, 113.75 with the 7 O3s): 4 window vacua fit both the tadpole and SERAPIS n_s; best: N 100, W0 3.79, g_s 0.1065, n_s pull -0.1, board IN 107; the current vacuum (N 100) fits - adopting one wall is a model choice for Danny",
+   "title": "tadpole vs n_s with one D7 wall",
+   "seconds": 16.5
+  },
+  "D6": {
+   "status": "PASS",
+   "values": {
+    "room": 12.0,
+    "room_O3": 13.75,
+    "cheapest": {
+     "dP0": {
+      "dP": "dP0",
+      "fields": 9,
+      "ranks": [
+       1,
+       1,
+       2
+      ],
+      "D7": 6,
+      "confining": 2
+     },
+     "dP1": {
+      "dP": "dP1",
+      "fields": 10,
+      "ranks": [
+       1,
+       3,
+       0,
+       2
+      ],
+      "D7": 0,
+      "confining": 3
+     },
+     "dP2": {
+      "dP": "dP2",
+      "fields": 13,
+      "ranks": [
+       0,
+       3,
+       0,
+       2,
+       1
+      ],
+      "D7": 0,
+      "confining": 3
+     },
+     "dP3": {
+      "dP": "dP3",
+      "fields": 18,
+      "ranks": [
+       0,
+       0,
+       3,
+       0,
+       2,
+       1
+      ],
+      "D7": 0,
+      "confining": 3
+     }
+    },
+    "ladder_D7": [
+     0,
+     0,
+     0,
+     6
+    ],
+    "ladder_ratios": [
+     null,
+     null,
+     null
+    ],
+    "n_fitting": 8248,
+    "fitting_examples": [
+     {
+      "dP": "dP1",
+      "fields": 10,
+      "ranks": [
+       1,
+       3,
+       0,
+       2
+      ],
+      "D7": 0,
+      "confining": 3
+     },
+     {
+      "dP": "dP1",
+      "fields": 10,
+      "ranks": [
+       2,
+       0,
+       3,
+       1
+      ],
+      "D7": 0,
+      "confining": 3
+     },
+     {
+      "dP": "dP2",
+      "fields": 13,
+      "ranks": [
+       0,
+       3,
+       0,
+       2,
+       1
+      ],
+      "D7": 0,
+      "confining": 3
+     },
+     {
+      "dP": "dP2",
+      "fields": 13,
+      "ranks": [
+       0,
+       3,
+       3,
+       1,
+       2
+      ],
+      "D7": 0,
+      "confining": 3
+     },
+     {
+      "dP": "dP2",
+      "fields": 13,
+      "ranks": [
+       1,
+       2,
+       3,
+       1,
+       2
+      ],
+      "D7": 0,
+      "confining": 3
+     },
+     {
+      "dP": "dP2",
+      "fields": 13,
+      "ranks": [
+       1,
+       3,
+       2,
+       2,
+       2
+      ],
+      "D7": 0,
+      "confining": 3
+     },
+     {
+      "dP": "dP2",
+      "fields": 13,
+      "ranks": [
+       2,
+       1,
+       3,
+       1,
+       2
+      ],
+      "D7": 0,
+      "confining": 3
+     },
+     {
+      "dP": "dP2",
+      "fields": 13,
+      "ranks": [
+       2,
+       3,
+       1,
+       3,
+       2
+      ],
+      "D7": 0,
+      "confining": 3
+     }
+    ],
+    "fitting_SU3": 6056
+   },
+   "note": "partial dark copies (a confining node + a dark U(1), ranks 0-3) down the ladder: cheapest D7 charge dP0 6 (ranks [1, 1, 2]), dP1 0 (ranks [1, 3, 0, 2]), dP2 0 (ranks [0, 3, 0, 2, 1]), dP3 0 (ranks [0, 0, 3, 0, 2, 1]); room left after the visible quiver and the N = 100 vacuum: 12 (13.75 with O3s) -> 8248 assignments fit (6056 with an SU(3)-like node). Ladder of minimal costs dP3->dP0: [0, 0, 0, 6], ratios [None, None, None] - not a constant ratio (no fractal signal in the D7 cost)",
+   "title": "partial dark copy down the dP ladder (Danny H)",
+   "seconds": 0.2
+  },
+  "A2c": {
+   "status": "EDGE",
+   "values": {
+    "vacuum_source": "ctx['0.2'].best",
+    "invariant_deformations": [
+     [
+      0,
+      3,
+      0,
+      2,
+      4
+     ],
+     [
+      0,
+      9,
+      0,
+      1,
+      2
+     ],
+     [
+      2,
+      2,
+      0,
+      1,
+      2
+     ],
+     [
+      2,
+      8,
+      0,
+      0,
+      0
+     ]
+    ],
+    "gamma": {
+     "10": {
+      "gamma": "-8*y1**2*(2*y1**4 - 315*y2**14)",
+      "hess_fix": "-360*y5**8*(y3**2 - 10*y4**4)",
+      "ratio": "1",
+      "ok": true
+     },
+     "15": {
+      "gamma": "1080*y1**2*y2*y5**8",
+      "hess_fix": "-840*y2**13*(y3**2 - 10*y4**4)",
+      "ratio": "21/23",
+      "ok": true
+     }
+    },
+    "product_degrees": {
+     "10:y5^3 x 20:y5^3": "2",
+     "10:y5^3 x 20:y4y5": "2",
+     "10:y4y5 x 20:y5^3": "2",
+     "10:y4y5 x 20:y4y5": "2",
+     "15:y2^2y4 x 15:y2^2y4": "2",
+     "15:y2^2y4 x 15:y2^5": "2",
+     "15:y2^5 x 15:y2^5": "2"
+    },
+    "twisted_characters": {
+     "10:y5^3": {
+      "invariant": false,
+      "order": 10
+     },
+     "10:y4y5": {
+      "invariant": false,
+      "order": 10
+     },
+     "20:y5^3": {
+      "invariant": false,
+      "order": 10
+     },
+     "20:y4y5": {
+      "invariant": false,
+      "order": 10
+     },
+     "15:y2^2y4": {
+      "invariant": false,
+      "order": 10
+     },
+     "15:y2^5": {
+      "invariant": false,
+      "order": 10
+     }
+    },
+    "gamma_t_selection": {
+     "(0, 1)": {
+      "n_monomials": 10,
+      "one_character": true,
+      "same_as_t0": true
+     },
+     "(0, 4)": {
+      "n_monomials": 9,
+      "one_character": true,
+      "same_as_t0": true
+     }
+    },
+    "control": {
+     "pair": [
+      [
+       0,
+       0,
+       0,
+       1,
+       8
+      ],
+      [
+       0,
+       0,
+       0,
+       4,
+       2
+      ]
+     ],
+     "engine": [
+      -0.09985741160413986,
+      -0.11504854058562541
+     ],
+     "this_route": [
+      -0.09985741160413986,
+      -0.11504854058562541
+     ],
+     "rel_diff": 0.0,
+     "ok": true
+    },
+    "higher_order_allowed_by_symmetry": {
+     "order3": [],
+     "order4": [
+      "10:y5^3 10:y4y5 20:y4y5 20:y4y5",
+      "10:y5^3 20:y5^3 15:y2^2y4 15:y2^2y4",
+      "10:y5^3 20:y4y5 15:y2^5 15:y2^5",
+      "10:y4y5 10:y4y5 20:y5^3 20:y4y5",
+      "10:y4y5 20:y5^3 15:y2^5 15:y2^5",
+      "15:y2^2y4 15:y2^2y4 15:y2^2y4 15:y2^5"
+     ]
+    },
+    "pairs": {
+     "10:y5^3 x 20:y5^3": {
+      "allowed": false,
+      "consistent": true,
+      "n_gsl_elements_acting_nontrivially": 240,
+      "allowed_opposite_convention": false,
+      "complement": [
+       0,
+       0,
+       0,
+       4,
+       2
+      ],
+      "complement_is_invariant_modulus": false
+     },
+     "10:y5^3 x 20:y4y5": {
+      "allowed": false,
+      "consistent": true,
+      "n_gsl_elements_acting_nontrivially": 240,
+      "allowed_opposite_convention": false,
+      "complement": [
+       0,
+       0,
+       0,
+       3,
+       4
+      ],
+      "complement_is_invariant_modulus": false
+     },
+     "10:y4y5 x 20:y5^3": {
+      "allowed": false,
+      "consistent": true,
+      "n_gsl_elements_acting_nontrivially": 240,
+      "allowed_opposite_convention": false,
+      "complement": [
+       0,
+       0,
+       0,
+       3,
+       4
+      ],
+      "complement_is_invariant_modulus": false
+     },
+     "10:y4y5 x 20:y4y5": {
+      "allowed": false,
+      "consistent": true,
+      "n_gsl_elements_acting_nontrivially": 240,
+      "allowed_opposite_convention": false,
+      "complement": [
+       0,
+       0,
+       0,
+       2,
+       6
+      ],
+      "complement_is_invariant_modulus": false
+     },
+     "15:y2^2y4 x 15:y2^2y4": {
+      "allowed": false,
+      "consistent": true,
+      "n_gsl_elements_acting_nontrivially": 240,
+      "allowed_opposite_convention": false,
+      "complement": [
+       0,
+       9,
+       0,
+       2,
+       0
+      ],
+      "complement_is_invariant_modulus": false
+     },
+     "15:y2^2y4 x 15:y2^5": {
+      "allowed": false,
+      "consistent": true,
+      "n_gsl_elements_acting_nontrivially": 240,
+      "allowed_opposite_convention": false,
+      "complement": [
+       0,
+       6,
+       0,
+       3,
+       0
+      ],
+      "complement_is_invariant_modulus": false
+     },
+     "15:y2^5 x 15:y2^5": {
+      "allowed": false,
+      "consistent": true,
+      "n_gsl_elements_acting_nontrivially": 240,
+      "allowed_opposite_convention": false,
+      "complement": [
+       0,
+       3,
+       0,
+       4,
+       0
+      ],
+      "complement_is_invariant_modulus": false
+     }
+    },
+    "block_rank": {
+     "10x20": 0,
+     "15x15": 0
+    },
+    "n_massive_quadratic": 0,
+    "n_twisted": 6,
+    "seconds": 0.9,
+    "normalisation": "N_10*N_20 and N_15^2 (twist-field OPE normalisations) UNKNOWN; physical masses also need the twisted Kahler metric"
+   },
+   "note": "twisted x twisted -> untwisted products (Krawitz eq. 2.7 / Intriligator-Vafa): all degree 2, gamma checks passed; control reproduces the engine D_aD_bW (rel 0.0e+00). G_SL selection: 0 of 7 pair products invariant (0 with the opposite ground-state convention); quadratic rank 10x20 = 0, 15x15 = 0 -> 0 of 6 sigma-even twisted moduli massive at quadratic order, 6 massless. FACT (symmetry): the residue partner of every product is a NON-invariant degree-1 monomial, so each Yukawa C_abc with an invariant untwisted c vanishes and D_aD_bW = 0 for any value of the unknown OPE normalisation. Symmetry allows 0 cubic / 6 quartic pure-twisted terms (necessary condition only): stabilisation at higher order or by flux that breaks G_SL is OPEN.",
+   "title": "twisted-sector moduli masses",
+   "seconds": 0.9
+  },
+  "B2c": {
+   "status": "FAIL",
+   "values": {
+    "controls": {
+     "dimer": true,
+     "trinification": {
+      "degree": [
+       3
+      ],
+      "monomials": 6,
+      "charge": {
+       "L": 3,
+       "R": -3
+      },
+      "eq": "4.6/4.7",
+      "PASS": true
+     },
+     "z3_orientifold": {
+      "n_involutions": 3,
+      "fixed_nodes": [
+       0,
+       1,
+       2
+      ],
+      "sec44_fixed": [
+       [
+        0
+       ]
+      ],
+      "PASS": true
+     },
+     "harness_positive": {
+      "ratio_at_1e3": 2.6149761848542167e-09,
+      "slope": 1.0002786298731554,
+      "LIFT": true,
+      "sig0": 9.02511768934478e-18
+     },
+     "harness_negative": {
+      "ratio_at_1e3": 3.114377894342397e-18,
+      "slope": 0.0,
+      "LIFT": false,
+      "sig0": 9.02511768934478e-18
+     }
+    },
+    "net_chirality": {
+     "0": 3,
+     "1": 3,
+     "2": 3,
+     "3": -6,
+     "4": -6,
+     "5": 3
+    },
+    "n_37": 24,
+    "involutions": {
+     "with_ranks": 0,
+     "W_compatible": 0,
+     "ignoring_ranks": 0,
+     "scenario_a": "none: the 18-field quiver has no arrow-reversing involution (even ignoring ranks: 0)",
+     "invariant_nodes": []
+    },
+    "tilings_tested": [
+     0,
+     72,
+     144,
+     216,
+     288,
+     360,
+     432,
+     504
+    ],
+    "n_candidates": 312,
+    "n_fractional": 32,
+    "n_divisor": 144,
+    "n_perfect_matching": 136,
+    "n_perfect_matchings_T0": 17,
+    "lifts": 0,
+    "edge_cases": [],
+    "fractional": [
+     {
+      "tiling": 0,
+      "e3": "F_0",
+      "n_alpha": 6,
+      "n_beta": 6,
+      "unpaired": 3,
+      "Q5": -6,
+      "colour_degree": null,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "tiling": 0,
+      "e3": "F_1",
+      "n_alpha": 6,
+      "n_beta": 6,
+      "unpaired": 3,
+      "Q5": -6,
+      "colour_degree": null,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "tiling": 0,
+      "e3": "F_2",
+      "n_alpha": 6,
+      "n_beta": 6,
+      "unpaired": 3,
+      "Q5": -6,
+      "colour_degree": null,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "tiling": 0,
+      "e3": "F_4",
+      "n_alpha": 9,
+      "n_beta": 9,
+      "unpaired": 0,
+      "Q5": 9,
+      "colour_degree": 9,
+      "hess_max": 0.0,
+      "lift": false
+     }
+    ],
+    "divisor": [
+     {
+      "e3": "D_a03",
+      "n_alpha": 2,
+      "n_beta": 2,
+      "unpaired": 0,
+      "charge": {
+       "0": 1,
+       "F": 1,
+       "3": -2
+      },
+      "colour_degree": 0,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_a04",
+      "n_alpha": 1,
+      "n_beta": 1,
+      "unpaired": 0,
+      "charge": {
+       "0": 1,
+       "4": -1
+      },
+      "colour_degree": 0,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_a13",
+      "n_alpha": 2,
+      "n_beta": 2,
+      "unpaired": 0,
+      "charge": {
+       "1": 1,
+       "F": 1,
+       "3": -2
+      },
+      "colour_degree": 0,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_a14",
+      "n_alpha": 1,
+      "n_beta": 1,
+      "unpaired": 0,
+      "charge": {
+       "1": 1,
+       "4": -1
+      },
+      "colour_degree": 0,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_a23",
+      "n_alpha": 2,
+      "n_beta": 2,
+      "unpaired": 0,
+      "charge": {
+       "2": 1,
+       "F": 1,
+       "3": -2
+      },
+      "colour_degree": 0,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_a24",
+      "n_alpha": 1,
+      "n_beta": 1,
+      "unpaired": 0,
+      "charge": {
+       "2": 1,
+       "4": -1
+      },
+      "colour_degree": 0,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_b0_0",
+      "n_alpha": 3,
+      "n_beta": 3,
+      "unpaired": 0,
+      "charge": {
+       "5": 3,
+       "0": -1,
+       "F": -2
+      },
+      "colour_degree": 3,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_b0_1",
+      "n_alpha": 3,
+      "n_beta": 3,
+      "unpaired": 0,
+      "charge": {
+       "5": 3,
+       "0": -1,
+       "F": -2
+      },
+      "colour_degree": 3,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_b1_0",
+      "n_alpha": 3,
+      "n_beta": 3,
+      "unpaired": 0,
+      "charge": {
+       "5": 3,
+       "1": -1,
+       "F": -2
+      },
+      "colour_degree": 3,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_b1_1",
+      "n_alpha": 3,
+      "n_beta": 3,
+      "unpaired": 0,
+      "charge": {
+       "5": 3,
+       "1": -1,
+       "F": -2
+      },
+      "colour_degree": 3,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_b2_0",
+      "n_alpha": 3,
+      "n_beta": 3,
+      "unpaired": 0,
+      "charge": {
+       "5": 3,
+       "2": -1,
+       "F": -2
+      },
+      "colour_degree": 3,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_b2_1",
+      "n_alpha": 3,
+      "n_beta": 3,
+      "unpaired": 0,
+      "charge": {
+       "5": 3,
+       "2": -1,
+       "F": -2
+      },
+      "colour_degree": 3,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_c3_0",
+      "n_alpha": 3,
+      "n_beta": 3,
+      "unpaired": 1,
+      "charge": {
+       "3": 2,
+       "F": 1,
+       "5": -3
+      },
+      "colour_degree": null,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_c3_1",
+      "n_alpha": 3,
+      "n_beta": 3,
+      "unpaired": 1,
+      "charge": {
+       "3": 2,
+       "F": 1,
+       "5": -3
+      },
+      "colour_degree": null,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_c3_2",
+      "n_alpha": 3,
+      "n_beta": 3,
+      "unpaired": 1,
+      "charge": {
+       "3": 2,
+       "F": 1,
+       "5": -3
+      },
+      "colour_degree": null,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_c4_0",
+      "n_alpha": 3,
+      "n_beta": 3,
+      "unpaired": 2,
+      "charge": {
+       "4": 1,
+       "F": 2,
+       "5": -3
+      },
+      "colour_degree": null,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_c4_1",
+      "n_alpha": 3,
+      "n_beta": 3,
+      "unpaired": 2,
+      "charge": {
+       "4": 1,
+       "F": 2,
+       "5": -3
+      },
+      "colour_degree": null,
+      "hess_max": 0.0,
+      "lift": false
+     },
+     {
+      "e3": "D_c4_2",
+      "n_alpha": 3,
+      "n_beta": 3,
+      "unpaired": 2,
+      "charge": {
+       "4": 1,
+       "F": 2,
+       "5": -3
+      },
+      "colour_degree": null,
+      "hess_max": 0.0,
+      "lift": false
+     }
+    ],
+    "divisor_generated": [
+     "D_a03",
+     "D_a04",
+     "D_a13",
+     "D_a14",
+     "D_a23",
+     "D_a24",
+     "D_b0_0",
+     "D_b0_1",
+     "D_b1_0",
+     "D_b1_1",
+     "D_b2_0",
+     "D_b2_1"
+    ],
+    "pm_min_colour_degree": 0,
+    "pm_nonvanishing": 64,
+    "gauge_nodes_ADS": {
+     "3": {
+      "N_c": 2,
+      "N_f": 9,
+      "N_fbar": 9,
+      "one_instanton_W": false
+     },
+     "5": {
+      "N_c": 3,
+      "N_f": 9,
+      "N_fbar": 9,
+      "one_instanton_W": false
+     }
+    },
+    "Q5_fractional": {
+     "0": 6,
+     "1": 6,
+     "2": 6,
+     "3": -9,
+     "4": -9
+    },
+    "min_E3_count_with_Q5_0": 5,
+    "isometry": {
+     "a04": {
+      "quark_paths": 36,
+      "same_isometry_charge": 0
+     },
+     "a14": {
+      "quark_paths": 36,
+      "same_isometry_charge": 0
+     },
+     "a24": {
+      "quark_paths": 36,
+      "same_isometry_charge": 0
+     }
+    },
+    "isometry_allows_lift": false,
+    "majorana_charge_hits": {
+     "a04": [],
+     "a14": [],
+     "a24": [],
+     "x0_0": [],
+     "x0_1": [],
+     "x0_2": [],
+     "x1_0": [],
+     "x1_1": [],
+     "x1_2": [],
+     "x2_0": [],
+     "x2_1": [],
+     "x2_2": [],
+     "y4_0": [],
+     "y4_1": [],
+     "y4_2": [],
+     "y4_3": [],
+     "y4_4": [],
+     "y4_5": []
+    },
+    "majorana_massless_U1_charge": {
+     "a04": 1.7888543819998317,
+     "a14": 1.7888543819998317,
+     "a24": 1.7888543819998324,
+     "x0_0": 1.9031028921486937,
+     "x0_1": 1.9031028921486937,
+     "x0_2": 1.9031028921486937,
+     "x1_0": 1.8465647785584003,
+     "x1_1": 1.8465647785584003,
+     "x1_2": 1.8465647785584003,
+     "x2_0": 1.8836595187269862,
+     "x2_1": 1.8836595187269862,
+     "x2_2": 1.8836595187269862,
+     "y4_0": 1.7888543819998317,
+     "y4_1": 1.7888543819998317,
+     "y4_2": 1.7888543819998317,
+     "y4_3": 1.7888543819998317,
+     "y4_4": 1.7888543819998317,
+     "y4_5": 1.7888543819998317
+    },
+    "stuckelberg_free_U1_dim": 4,
+    "stuckelberg_free_U1_basis": [
+     [
+      -0.064,
+      0.9233,
+      0.183,
+      0.2779,
+      0.139,
+      0.1158
+     ],
+     [
+      -0.9516,
+      0.0503,
+      -0.0427,
+      -0.2517,
+      -0.1259,
+      -0.1049
+     ],
+     [
+      -0.1131,
+      -0.2595,
+      0.9418,
+      0.1518,
+      0.0759,
+      0.0632
+     ],
+     [
+      -0.0,
+      -0.0,
+      0.0,
+      0.4472,
+      -0.8944,
+      0.0
+     ]
+    ],
+    "dirac_LHN_triangles": [],
+    "estimate": {
+     "tau_s": 1.8469716025011311,
+     "e3_suppression": 9.121604515704392e-06,
+     "label": "ESTIMATE (identification T = 2 pi tau_s not derived)"
+    },
+    "deviations": [
+     "colour-degree DFT on |t| = 1 with 64 points instead of |t| = 0.5 with 16 (16 points alias for the perfect-matching determinants, size up to ~30); the verdict does not use it (the Hessian/eps test decides)",
+     "B4 status rule was not fixed in the PREREG beyond per-term labels; B4 does not set the stage status"
+    ],
+    "verdict": {
+     "B2_quark_lift": "FORBIDDEN",
+     "B2_reason": "fractional E3 on nodes 0-4: |U(1)_5 charge| = {0: 6, 1: 6, 2: 6, 3: 9, 4: 9} != 0 (a quark mass has 0) and 4 neutral modes (no O(1): no involution); SU(3)/SU(2) gauge instantons: N_f = 9 / 9 > N_c - 1 (ADS: no W); divisor E3s: rank-matched only a_i4 -> W = e^-T a_i4 (linear, no quark bilinear); all others vanish or are colour-baryonic (degree >= 3); higher-order a_i4 couplings to quark paths: 108 paths, 0 with the a_i4 isometry charge -> forbidden by the local U(1)^3",
+     "B4_majorana": "UNDECIDED",
+     "B4_reason": "no local unprojected E3 (fractional, divisor, perfect matching) has charge 2 dN for any of the 18 singlets (0 hits) -> FORBIDDEN locally; a_i4^2 would need an O(1) E3 on an orientifold-invariant divisor through the dP3 point AND its image (unknown: O7 action on the divisors), and a_i4 has no renormalisable Dirac coupling L H N (0 triangles) so it is not a seesaw N; 3-7 singlets x_i, y4_j: need the D7 divisor and its intersection with an O(1) E3 (unknown); every candidate 2 dN is charged under the 4-dim locally Stuckelberg-free U(1)s, so an N N term needs those U(1)s massive through global cycles (unknown)"
+    },
+    "residuals": [
+     "multi-instantons (>= 5 E3s for Q5 = 0)",
+     "global breaking of the local toric isometries",
+     "E3s on cycles not through the dP3 point (e.g. the LVS cycle tau_s)",
+     "other toric phases of dP3",
+     "3-7 superpotential coefficients (random here)",
+     "orientifold action on divisors of WP4[7,2,12,6,3] (O7 at y3 = 0)"
+    ]
+   },
+   "note": "controls PASS (C^3/Z3 dimer; Ibanez-Uranga 4.1 det -> cubic, 6 monomials, charge L+3 R-3; Z3 orientifold involutions 3; harness lift slope 1.00). Orientifold: none: the 18-field quiver has no arrow-reversing involution (even ignoring ranks: 0) -> the dP3 point cannot sit on the O7 in this phase (O(1) at a quiver node impossible). 312 E3 candidates on 8 tilings (32 fractional, 144 divisor, 136 perfect-matching): 0 lift the massless quark. B2: FORBIDDEN - fractional E3 on nodes 0-4: |U(1)_5 charge| = {0: 6, 1: 6, 2: 6, 3: 9, 4: 9} != 0 (a quark mass has 0) and 4 neutral modes (no O(1): no involution); SU(3)/SU(2) gauge instantons: N_f = 9 / 9 > N_c - 1 (ADS: no W); divisor E3s: rank-matched only a_i4 -> W = e^-T a_i4 (linear, no quark bilinear); all others vanish or are colour-baryonic (degree >= 3); higher-order a_i4 couplings to quark paths: 108 paths, 0 with the a_i4 isometry charge -> forbidden by the local U(1)^3. B4 (Majorana): UNDECIDED - no local unprojected E3 (fractional, divisor, perfect matching) has charge 2 dN for any of the 18 singlets (0 hits) -> FORBIDDEN locally; a_i4^2 would need an O(1) E3 on an orientifold-invariant divisor through the dP3 point AND its image (unknown: O7 action on the divisors), and a_i4 has no renormalisable Dirac coupling L H N (0 triangles) so it is not a seesaw N; 3-7 singlets x_i, y4_j: need the D7 divisor and its intersection with an O(1) E3 (unknown); every candidate 2 dN is charged under the 4-dim locally Stuckelberg-free U(1)s, so an N N term needs those U(1)s massive through global cycles (unknown). The e^(-2 pi tau_s) = 9.1e-06 of B2/B4 is not the action of any E3 at the dP3 point (ESTIMATE stays an estimate).",
+   "title": "E3 instanton zero modes at the dP3 point",
+   "seconds": 5.6
+  },
+  "CM": {
+   "status": "OPEN",
+   "values": {
+    "cubemind_home": "/root/CubeMind_janus",
+    "cubemind_node": "/root/CubeMind_janus/node1",
+    "task_filed": false,
+    "proposals": {},
+    "covered": [],
+    "waiting": [
+     "D2",
+     "B3",
+     "A2",
+     "A5b",
+     "B8",
+     "H1",
+     "B2"
+    ],
+    "approved": [],
+    "presentation": {
+     "paper": false,
+     "summary": false,
+     "graphs": 0,
+     "slides": false,
+     "files": []
+    }
+   },
+   "note": "CubeMind task file not found (UFE_DEEP_RESEARCH_TASK.md)",
+   "title": "CubeMind research inbox",
+   "seconds": 0.0
+  },
+  "Q": {
+   "status": "PASS",
+   "values": {
+    "n_lights": 148,
+    "n_vacua": 20,
+    "solid_IN": 93,
+    "solid_OUT": 25,
+    "vacuum_sensitive": 30,
+    "solid_OUT_list": [
+     "U22:hidden_EFT",
+     "U36:asymmetry_tuning",
+     "U36:matter_asymmetry",
+     "U40:nu_osc_scale",
+     "U42:PMNS",
+     "U42:down_masses",
+     "U42:lepton_masses",
+     "U42:nu_split",
+     "U42:up_masses",
+     "U44:BBN_elements_Li7H",
+     "U48:extra_radiation",
+     "U48:lensing_S8_DES",
+     "U53:sin2w",
+     "U56:alpha_MZ",
+     "U57:cores",
+     "U57:plasma",
+     "U58:drift",
+     "U59:coupled",
+     "U60:moduli_axionDR",
+     "U60:moduli_split",
+     "U61:IGMF",
+     "U62:desi_dark_energy",
+     "U63:scalar_axion",
+     "U63:scalar_dark_energy",
+     "U65:blowup_cobe"
+    ],
+    "sensitive_list": [
+     {
+      "light": "U39:lvs_barrier",
+      "IN": 0.0,
+      "EDGE": 0.15,
+      "OUT": 0.85,
+      "n": 20
+     },
+     {
+      "light": "U4:n_s",
+      "IN": 0.25,
+      "EDGE": 0.1,
+      "OUT": 0.65,
+      "n": 20
+     },
+     {
+      "light": "U12h:higgs_tanb",
+      "IN": 0.5,
+      "EDGE": 0.0,
+      "OUT": 0.5,
+      "n": 20
+     },
+     {
+      "light": "U4:running",
+      "IN": 0.5,
+      "EDGE": 0.0,
+      "OUT": 0.5,
+      "n": 20
+     },
+     {
+      "light": "U4:r",
+      "IN": 0.6,
+      "EDGE": 0.0,
+      "OUT": 0.4,
+      "n": 20
+     },
+     {
+      "light": "U53:hypercharge_D7",
+      "IN": 0.25,
+      "EDGE": 0.45,
+      "OUT": 0.3,
+      "n": 20
+     },
+     {
+      "light": "U4:DH",
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     {
+      "light": "U4:Yp",
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     {
+      "light": "U4:alpha_drift",
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     {
+      "light": "U4:alpha_s",
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     {
+      "light": "U4:dNeff",
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     {
+      "light": "U4:delta_CP",
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     {
+      "light": "U4:m_bb",
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     {
+      "light": "U4:sum_mnu",
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     {
+      "light": "U38:soft_scale",
+      "IN": 0.45,
+      "EDGE": 0.45,
+      "OUT": 0.1,
+      "n": 20
+     },
+     {
+      "light": "U65:blowup_ns",
+      "IN": 0.0,
+      "EDGE": 0.9,
+      "OUT": 0.1,
+      "n": 20
+     },
+     {
+      "light": "U13:stability",
+      "IN": 0.45,
+      "EDGE": 0.55,
+      "OUT": 0.0,
+      "n": 20
+     },
+     {
+      "light": "U36:O3_poles",
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     {
+      "light": "U36:birefringence",
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     {
+      "light": "U40:nu_inverse",
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     {
+      "light": "U41:leptogenesis",
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     {
+      "light": "U42:CKM",
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     {
+      "light": "U43:neutron_lifetime_beam",
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     {
+      "light": "U44:dark_energy_Omega_Lambda",
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     {
+      "light": "U50:sound",
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     {
+      "light": "U55:knob_down",
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     {
+      "light": "U55:knob_lepton",
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     {
+      "light": "U55:knob_up",
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     {
+      "light": "U76:cmb_spectra",
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     {
+      "light": "U82:vac_budget",
+      "IN": 0.5,
+      "EDGE": 0.5,
+      "OUT": 0.0,
+      "n": 20
+     }
+    ],
+    "selection": {
+     "chosen_IN": 107,
+     "ensemble_mean": 102.9,
+     "ensemble_sd": 4.79,
+     "z": 0.86,
+     "expected_best_of_N": 114.6,
+     "n_vacua": 20
+    },
+    "fragile_at_1pct": {
+     "U82:vac_budget": [
+      "EDGE->IN"
+     ],
+     "U39:r_prediction": [
+      "IN->EDGE"
+     ]
+    },
+    "n_fragile": 2,
+    "share_of_IN_that_is_solid": 0.86,
+    "convergence": {
+     "series_truncation": 1.6234630317276715e-12,
+     "newton_residual": 3.213701063827056e-15,
+     "offsector_converged": true,
+     "quartic_root_gap_18_24": [
+      1.0804160944092838e-05,
+      8.793346109182213e-06
+     ],
+     "quartic_Qmax_18_24": [
+      2.0972630089750077,
+      2.098791563231671
+     ]
+    },
+    "per_light": {
+     "U12h:higgs_tanb": {
+      "IN": 0.5,
+      "EDGE": 0.0,
+      "OUT": 0.5,
+      "n": 20
+     },
+     "U12t:ewsb": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U13:stability": {
+      "IN": 0.45,
+      "EDGE": 0.55,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U13w0:wino0": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U13w:wino": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U19:DH19": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U19:Yp19": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U20:mp": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U22:hidden_EFT": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U22:hidden_cosmo": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U23:gluino": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U24:Neff": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U24:decoupling": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U25:visible": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U26:FW": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U26:decoupling_assumption": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U26:sequestering": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U26:tadpole_room": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U27:D7_tadpole": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U27:hypercharge": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U31:higgs_count": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U31:thread_visible": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U32:EP": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U32:alpha_drift": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U34:light_generation": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U34:yukawa": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U36:G3_room": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U36:O3_poles": {
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U36:W0_explicit": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U36:asymmetry_tuning": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U36:birefringence": {
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U36:matter_asymmetry": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U38:no_tachyon": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U38:soft_scale": {
+      "IN": 0.45,
+      "EDGE": 0.45,
+      "OUT": 0.1,
+      "n": 20
+     },
+     "U39:lvs_barrier": {
+      "IN": 0.0,
+      "EDGE": 0.15,
+      "OUT": 0.85,
+      "n": 20
+     },
+     "U39:r_prediction": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U39:susy_inflation": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U40:nu_inverse": {
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U40:nu_osc_scale": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U41:leptogenesis": {
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U42:CKM": {
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U42:PMNS": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U42:b_tau": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U42:down_masses": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U42:fcontrol": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U42:lepton_masses": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U42:nu_CP": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U42:nu_split": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U42:up_masses": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U43:electron_EDM": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U43:muon_g_2": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U43:muon_mu_e_gamma": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U43:neutron_EDM": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U43:neutron_lifetime_beam": {
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U43:neutron_lifetime_beam_JPARC": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U43:neutron_lifetime_bottle": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U43:neutron_n_nbar": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U44:BBN_elements_Li7H": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U44:BBN_elements_Li7H_with_stellar_diffusion": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U44:PS_breaking_T_rh_lt_M_PS": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U44:dark_energy_Omega_Lambda": {
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U44:electroweak_M_PS_gt_160_GeV": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U44:gravitino_decays_before_BBN": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U44:inflation_H_inf_lt_M_s": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U44:moduli_volume_modulus_decays_before_BBN": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U44:reheating_T_rh_gt_5_MeV": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U45:LVS_closure": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U45:small_cycle_control": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U46:21_cm_line": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U46:alpha_drift": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U46:hydrogen_ionization": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U46:m_p_m_e_drift": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U48:dark_amount": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U48:dark_condensation": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U48:extra_radiation": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U48:gravity_omega_m": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U48:lace_Higgs": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U48:lace_neutrino": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U48:lace_photon_eps": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U48:lensing_S8_DES": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U48:lensing_S8_KiDS": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U48:lensing_S8_Planck": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U48:self_interaction": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U49:chronometers": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U4:DH": {
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     "U4:Yp": {
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     "U4:alpha_drift": {
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     "U4:alpha_s": {
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     "U4:dNeff": {
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     "U4:delta_CP": {
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     "U4:m_bb": {
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     "U4:n_s": {
+      "IN": 0.25,
+      "EDGE": 0.1,
+      "OUT": 0.65,
+      "n": 20
+     },
+     "U4:r": {
+      "IN": 0.6,
+      "EDGE": 0.0,
+      "OUT": 0.4,
+      "n": 20
+     },
+     "U4:running": {
+      "IN": 0.5,
+      "EDGE": 0.0,
+      "OUT": 0.5,
+      "n": 20
+     },
+     "U4:sum_mnu": {
+      "IN": 0.8,
+      "EDGE": 0.0,
+      "OUT": 0.2,
+      "n": 20
+     },
+     "U50:sound": {
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U51:G_drift": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U51:growth": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U52:GW_speed": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U52:fifth_force": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U52:moduli_BBN": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U53:a2_a3_meet": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U53:hypercharge_D7": {
+      "IN": 0.25,
+      "EDGE": 0.45,
+      "OUT": 0.3,
+      "n": 20
+     },
+     "U53:sin2w": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U54:0vbb": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U54:LHC_wino": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U54:nHz_GW": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U55:knob_down": {
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U55:knob_lepton": {
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U55:knob_up": {
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U56:alpha_MZ": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U56:np": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U57:cluster": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U57:cores": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U57:plasma": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U58:drift": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U59:coupled": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U60:moduli_axionDR": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U60:moduli_last": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U60:moduli_split": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U61:FIRAS": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U61:IGMF": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U62:desi_dark_energy": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U63:scalar_axion": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U63:scalar_dark_energy": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U64:portal_higgs": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U64:portal_kinetic": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U65:blowup_cobe": {
+      "IN": 0.0,
+      "EDGE": 0.0,
+      "OUT": 1.0,
+      "n": 20
+     },
+     "U65:blowup_ns": {
+      "IN": 0.0,
+      "EDGE": 0.9,
+      "OUT": 0.1,
+      "n": 20
+     },
+     "U66:EW_precision": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U66:MW": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U67:Bsmumu": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U67:bsgamma": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U68:direct_detection": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U69:indirect_detection": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U6:centring": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U70:stellar_axion": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U72:lyman_alpha": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U73:superradiance": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U74:katrin": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U75:higgs_couplings": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U76:cmb_spectra": {
+      "IN": 0.0,
+      "EDGE": 1.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U77:gw_lvk": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U77:gw_pta": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U82:vac_budget": {
+      "IN": 0.5,
+      "EDGE": 0.5,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U82:vac_point": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U82:vac_twin": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     },
+     "U9w:window": {
+      "IN": 1.0,
+      "EDGE": 0.0,
+      "OUT": 0.0,
+      "n": 20
+     }
+    }
+   },
+   "note": "148 lights over 20 vacua: 93 solid IN, 25 solid OUT (no vacuum fixes them), 30 depend on the vacuum; chosen IN 107 vs ensemble 102.9 +- 4.8 (z 0.86, best-of-20 expected 114.6); 2 lights flip under a 1 % move of W0 or g_s; 86 % of the IN lights are solid",
+   "title": "solidity (quantify every light)",
+   "seconds": 1.6
+  }
+ },
+ "flips": {
+  "E1": [
+   null,
+   "PASS"
+  ],
+  "0.1": [
+   null,
+   "PASS"
+  ],
+  "E2": [
+   null,
+   "PASS"
+  ],
+  "0.2": [
+   null,
+   "PASS"
+  ],
+  "0.2b": [
+   null,
+   "EDGE"
+  ],
+  "E3": [
+   null,
+   "PASS"
+  ],
+  "0.3": [
+   null,
+   "PASS"
+  ],
+  "0.4": [
+   null,
+   "PASS"
+  ],
+  "0.5": [
+   null,
+   "PASS"
+  ],
+  "0.6": [
+   null,
+   "ESTIMATE"
+  ],
+  "G13/G26": [
+   null,
+   "IN"
+  ],
+  "1.6": [
+   null,
+   "IN"
+  ],
+  "1.1": [
+   null,
+   "OUT"
+  ],
+  "1.2": [
+   null,
+   "OUT"
+  ],
+  "1.3": [
+   null,
+   "OUT"
+  ],
+  "1.4": [
+   null,
+   "OUT"
+  ],
+  "1.5": [
+   null,
+   "OUT"
+  ],
+  "2.1": [
+   null,
+   "IN"
+  ],
+  "2.2": [
+   null,
+   "IN"
+  ],
+  "2.3": [
+   null,
+   "IN"
+  ],
+  "2.4": [
+   null,
+   "OUT"
+  ],
+  "3.1": [
+   null,
+   "OUT"
+  ],
+  "3.2": [
+   null,
+   "IN"
+  ],
+  "3.3": [
+   null,
+   "OUT"
+  ],
+  "3.4": [
+   null,
+   "OUT"
+  ],
+  "4.1": [
+   null,
+   "OUT"
+  ],
+  "4.2": [
+   null,
+   "PASS"
+  ],
+  "4.3": [
+   null,
+   "EDGE"
+  ],
+  "0.7": [
+   null,
+   "IN"
+  ],
+  "0.8": [
+   null,
+   "PASS"
+  ],
+  "5": [
+   null,
+   "OUT"
+  ],
+  "B1": [
+   null,
+   "FAIL"
+  ],
+  "B2": [
+   null,
+   "ESTIMATE"
+  ],
+  "C1": [
+   null,
+   "FAIL"
+  ],
+  "C1s": [
+   null,
+   "PASS"
+  ],
+  "C2": [
+   null,
+   "PASS"
+  ],
+  "A7": [
+   null,
+   "EDGE"
+  ],
+  "DE": [
+   null,
+   "DATA"
+  ],
+  "L1": [
+   null,
+   "LENS"
+  ],
+  "L3": [
+   null,
+   "LENS"
+  ],
+  "L4": [
+   null,
+   "LENS"
+  ],
+  "B6": [
+   null,
+   "EDGE"
+  ],
+  "B7": [
+   null,
+   "FAIL"
+  ],
+  "C4": [
+   null,
+   "EDGE"
+  ],
+  "A1": [
+   null,
+   "ESTIMATE"
+  ],
+  "A6": [
+   null,
+   "PASS"
+  ],
+  "A2": [
+   null,
+   "EDGE"
+  ],
+  "A3": [
+   null,
+   "EDGE"
+  ],
+  "A5": [
+   null,
+   "EDGE"
+  ],
+  "L5": [
+   null,
+   "OPEN"
+  ],
+  "L6": [
+   null,
+   "OPEN"
+  ],
+  "B3": [
+   null,
+   "FAIL"
+  ],
+  "LI7": [
+   null,
+   "PASS"
+  ],
+  "B4": [
+   null,
+   "ESTIMATE"
+  ],
+  "C3": [
+   null,
+   "OPEN"
+  ],
+  "B8": [
+   null,
+   "FAIL"
+  ],
+  "B5": [
+   null,
+   "ESTIMATE"
+  ],
+  "D1": [
+   null,
+   "OPEN"
+  ],
+  "D2": [
+   null,
+   "FAIL"
+  ],
+  "D3": [
+   null,
+   "FAIL"
+  ],
+  "D4": [
+   null,
+   "FAIL"
+  ],
+  "D5": [
+   null,
+   "DATA"
+  ],
+  "A4": [
+   null,
+   "ESTIMATE"
+  ],
+  "A5b": [
+   null,
+   "EDGE"
+  ],
+  "H1": [
+   null,
+   "PASS"
+  ],
+  "V1": [
+   null,
+   "EDGE"
+  ],
+  "A5c": [
+   null,
+   "EDGE"
+  ],
+  "C3b": [
+   null,
+   "PASS"
+  ],
+  "B8b": [
+   null,
+   "ESTIMATE"
+  ],
+  "D2b": [
+   null,
+   "ESTIMATE"
+  ],
+  "D1b": [
+   null,
+   "FAIL"
+  ],
+  "B3b": [
+   null,
+   "EDGE"
+  ],
+  "A2b": [
+   null,
+   "EDGE"
+  ],
+  "H1b": [
+   null,
+   "PASS"
+  ],
+  "T1": [
+   null,
+   "PASS"
+  ],
+  "T1b": [
+   null,
+   "PASS"
+  ],
+  "D6": [
+   null,
+   "PASS"
+  ],
+  "A2c": [
+   null,
+   "EDGE"
+  ],
+  "B2c": [
+   null,
+   "FAIL"
+  ],
+  "CM": [
+   null,
+   "OPEN"
+  ],
+  "Q": [
+   null,
+   "PASS"
+  ]
+ }
+}
