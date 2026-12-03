@@ -293,6 +293,17 @@ def d_JGP2(ctx, procs=None, K=8, ck=None):
     if os.path.exists(ck):
         for l in open(ck): i, x = json.loads(l); done[i] = x
     todo = [j for j in jobs if j[0] not in done]
+    if os.environ.get('JGP2_PRUNE'):                                         # D1: P1 r < 0.1 skipped (r = 1e-3 sentinel), P2 dD_p < 1e-4 skipped (one sentinel per vacuum)
+        sent_v = set(); keep = []; skipped = []
+        for j in todo:
+            _, vac, key, r, t = j; vk_ = (round(vac['W0'], 6), round(vac['g_s'], 6))
+            if t['dD_p'] < 1e-4:
+                if vk_ not in sent_v: sent_v.add(vk_); keep.append(j)
+                else: skipped.append(j[0])
+                continue
+            if r < 0.1 and r != R_GRID[0]: skipped.append(j[0]); continue
+            keep.append(j)
+        print(f'[JGP2] pruning (D1): {len(skipped)} points skipped, {len(keep)} to spin', flush=True); todo = keep; ctx['_skipped'] = skipped
     print(f'[JGP2] {len(vacs)} vacua x {len(content)} contents x {len(R_GRID)} r: {len(jobs)} allowed, {vetoed} removed by the shared D7 budget; {len(done)} from the checkpoint', flush=True)
     _init()
     with mp.get_context('fork').Pool(procs or os.cpu_count() or 2, initializer=_winit) as pool, open(ck, 'a') as fo:
@@ -305,6 +316,14 @@ def d_JGP2(ctx, procs=None, K=8, ck=None):
     rows = []
     for i, x in done.items():
         _, vac, key, r, t = jobs[i]; rows.append(dict(x, N=vac['N'], W0=vac['W0'], g_s=vac['g_s'], n_c=key[0], n_f=key[1], r=r, dD_p=t['dD_p'], xi_D=t['xi_D'], B=t['B']))
+    if ctx.get('_skipped') is not None:                                      # D1 sentinel check
+        bestv = {}; broken = []
+        for x in rows:
+            if x['r'] >= 0.1 and x['dD_p'] >= 1e-4: v = (round(x['W0'], 6), round(x['g_s'], 6)); bestv[v] = min(bestv.get(v, 99), x['OUT'])
+        for x in rows:
+            v = (round(x['W0'], 6), round(x['g_s'], 6))
+            if (x['r'] == R_GRID[0] or x['dD_p'] < 1e-4) and x['OUT'] < bestv.get(v, 99): broken.append(dict(W0=x['W0'], g_s=x['g_s'], r=x['r'], dD_p=x['dD_p'], OUT=x['OUT']))
+        ctx['_broken'] = broken
     O = np.array([x['OUT'] for x in rows], float); vk = [(round(x['W0'], 6), round(x['g_s'], 6)) for x in rows]; dk = [(x['n_c'], x['n_f'], x['r']) for x in rows]
     vm = collections.defaultdict(list); dm = collections.defaultdict(list)
     for v, d, o in zip(vk, dk, O): vm[v].append(o); dm[d].append(o)
@@ -338,7 +357,7 @@ def d_JGP2(ctx, procs=None, K=8, ck=None):
     top = max(pressed, key=lambda r: (r['hard'], -(r.get('chi2') or 1e9), -r['OUT']))
     st = 'PASS' if top['hard'] == 4 and top['OUT'] < 27 else ('EDGE' if top['hard'] >= 3 else 'FAIL')
     fmt = lambda r: f"N {r['N']:.0f} W0 {r['W0']:.3g} g_s {r['g_s']:.4f} + SU({r['n_c']}) n_f {r['n_f']:g} r {r['r']:.3g} (xi_D {r['xi_D']:.3f} from the reheating split): board OUT {r['OUT']} (dark {r['dark_OUT']}), n_s {None if r.get('ns_pull') is None else round(r['ns_pull'], 1)} sigma, chi2 {None if r.get('chi2') is None else round(r['chi2'], 1)}/{r.get('dof')}, hard {r['hard']}/4"
-    return dict(status=st, values=dict(points=len(jobs), vetoed_by_budget=vetoed, spun=len(rows), additive_residual=resid, lights_reading_both_sides=both,
+    return dict(status=st, values=dict(points=len(jobs), vetoed_by_budget=vetoed, spun=len(rows), skipped_D1=len(ctx.get('_skipped') or []), sentinels_broken=ctx.get('_broken'), additive_residual=resid, lights_reading_both_sides=both,
                                        reach_top=[{k: v for k, v in x.items() if k != 'outs'} for x in rows[:20]], pressed=pressed, top=top, top_outs=next(x['outs'] for x in rows if x is pick[pressed.index(top)]),
                                        xi_range=[min(x['xi_D'] for x in rows), max(x['xi_D'] for x in rows)]),
                 note=f'{len(jobs)} wired joint points ({vetoed} removed by the shared D7 budget), {len(rows)} spun; additive residual {resid:.3f} (0 = the sides do not touch); '
