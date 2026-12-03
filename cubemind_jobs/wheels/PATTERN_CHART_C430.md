@@ -86,3 +86,11 @@ These are where data may move; keep them on the board as DATA, scored separately
 5. Two-sided search (P6) in LANDSCAPE/steer.
 6. Unit model-assumption declarations (P8); one dark scale (P9).
 Each step: lock, change, goldens, press, record.
+
+## Updates (round 3)
+- **P2 is now a WALL (agent I):** no Kahler-moduli inflation fits this vacuum. Blow-up: volume runs away (CQ index 52.8), n_s 0.957 even if held. Fibre: needs Vol ~700, m32 ~8e14, r ~0.008, tuned loop ratio for n_s. Every inflation route pushes toward ONE of two vacua: (a) Vol ~6.7e4 with an inflaton outside the Kahler moduli and a tuned volume hold, or (b) Vol ~700 fibre inflation. Next: test (b) as a second lead on the whole board (lane running).
+- **P3 gains a positive member:** U(1)_5 = 3B (anomalous) makes the proton perturbatively stable - the same selection-rule mechanism that forbids z, lepton Yukawas and the quark lift also protects the proton. One table, both signs.
+- **P12 (new) DESI vs S8 (STRUCTURAL for this rail):** a coupled field that fits DESI raises S8 (fifth force + lower h); anchored at recombination no point meets DESI, |beta| < 0.073 and S8 together (agent CA, 1025 points). DESI and DES-Y6 pull a coupled DE-DM field in opposite directions.
+- **P13 (new) small-cycle closure:** the vacuum's tau_s 1.85 assumes lambda = 1; dP3 geometry gives lambda 0.192 -> tau_s 4.8 and a condensate prefactor 3.4e7 (agent I). Every rung-3 scale (M1, M_R, H ceiling) inherits this; lane running.
+- **P14 (new) node-coupling sum rule:** D3 quiver sum alpha_a^-1 = 1/g_s (9.4) vs SM-like node couplings ~35-37 at M_s (agent PD) - the same gap as B6/G33 (k_Y, a23 split). One root for gauge-coupling questions; lane running.
+- **P7 note:** threshold-correct targets (agent Y) put c/t at 2.9-3.2e-3 at M_s; the one-rung prediction 3.85e-3 is +21-33% -> the rung step alone is too big; tan beta (unfixed) moves it 10%.
