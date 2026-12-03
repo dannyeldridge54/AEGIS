@@ -1,0 +1,18 @@
+cone points 6600
+divisors with tau > 0 on the whole cone sample: [(2, -1), (3, -1), (4, -1), (6, -1), (8, -1), (9, -1), (10, -1), (11, -1), (12, -1), (13, -1), (14, -1), (15, -1), (16, 0), (16, 1)]
+(2, -1) window points 0 fluxes whose D-flat locus crosses 0
+(3, -1) window points 0 fluxes whose D-flat locus crosses 0
+(4, -1) window points 3 fluxes whose D-flat locus crosses 0
+(6, -1) window points 11 fluxes whose D-flat locus crosses 102
+(8, -1) window points 65 fluxes whose D-flat locus crosses 106
+(9, -1) window points 245 fluxes whose D-flat locus crosses 92
+(10, -1) window points 1 fluxes whose D-flat locus crosses 0
+(11, -1) window points 2 fluxes whose D-flat locus crosses 0
+(12, -1) window points 51 fluxes whose D-flat locus crosses 34
+(13, -1) window points 19 fluxes whose D-flat locus crosses 38
+(14, -1) window points 47 fluxes whose D-flat locus crosses 122
+(15, -1) window points 59 fluxes whose D-flat locus crosses 18
+(16, 0) window points 129 fluxes whose D-flat locus crosses 22
+(16, 1) window points 129 fluxes whose D-flat locus crosses 22
+free Kahler moduli after Vol, tau_s and one D-term: 10
+VERDICT NON-UNIQUE crossings 556

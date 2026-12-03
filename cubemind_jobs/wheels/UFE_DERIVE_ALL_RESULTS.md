@@ -160,3 +160,6 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   C3b route on the board: M1 = M_s e^(-2 pi tau_s), non-thermal leptogenesis from the inflaton (T_rh 6.4e8 GeV < 1e9, m_inflaton 5.0e12 > 2 M1). eta_max ~ 6.5e-10, just
   above 6.1e-10: matter_asymmetry IN, asymmetry_tuning IN with 23 % of CP phases working (marginal: it needs a near-maximal phase). Control: rail off -> identical lights.
   Lead at the steered point + DHIGGS + lepto: **15 OUT**: flavour 6 (U40, U42 x5), hypercharge 3 (U53 x2, U56), hidden EFT, dark plasma, Li7, S8 (DES), LVS barrier, IGMF.
+- **DFLAT** (PREREG_C429_DFLAT): Kahler cone of a723:x2 enforced (6 600 points at Vol 6.74e4). 14 divisors stay positive; 11 of them reach tau_Y ~ 84 (c = 1/2), and
+  556 (divisor, small D7 flux) pairs have a D-flat locus crossing that window. Verdict NON-UNIQUE: the D-term can hold the hypercharge cycle there but does not pick it;
+  10 Kahler moduli stay free after Vol, tau_s and one D-term. Closing R3 needs the loop potential of the spare moduli (open research), not a search.
