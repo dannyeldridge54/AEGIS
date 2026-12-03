@@ -460,8 +460,9 @@ PLAN = [('E1', 'period engine', st_E1), ('0.1', 'chain period constants', st_01)
         ('0.5', 'Kahler + dilaton masses', st_05), ('0.6', 'Lambda (vacuum count)', st_06),
         ('G13/G26', 'explicit W0 goalposts', goal_stage('G13/G26'))] + \
        [(k, 'goalposts ' + ','.join(TIERS[k]), goal_stage(k)) for k in ('1.6', '1.1', '1.2', '1.3', '1.4', '1.5', '2.1', '2.2', '2.3', '2.4', '3.1', '3.2', '3.3', '3.4', '4.1')] + \
-       [('4.2', 'gravity tests', st_42), ('4.3', 'birefringence', goal_stage('4.3')), ('0.7', 'K-theory / Freed-Witten', st_07), ('0.8', 'Higgs theta parity', st_08), ('5', 'data monitors', goal_stage('5')), ('Q', 'solidity (quantify every light)', st_Q)]
-PLAN_ITEMS = ['E1', 'E2', 'E3', '0.1', '0.2', '0.3', '0.4', '0.5', '0.6', '0.7', '0.8', '1.1', '1.2', '1.3', '1.4', '1.5', '1.6', '2.1', '2.2', '2.3', '2.4', '3.1', '3.2', '3.3', '3.4', '4.1', '4.2', '4.3', '5', 'Q']
+       [('4.2', 'gravity tests', st_42), ('4.3', 'birefringence', goal_stage('4.3')), ('0.7', 'K-theory / Freed-Witten', st_07), ('0.8', 'Higgs theta parity', st_08), ('5', 'data monitors', goal_stage('5'))] + \
+       [(sid, title, fn) for sid, title, fn in __import__('ufe_derive').STAGES] + [('Q', 'solidity (quantify every light)', st_Q)]   # C427 derive-all stages
+PLAN_ITEMS = ['E1', 'E2', 'E3', '0.1', '0.2', '0.3', '0.4', '0.5', '0.6', '0.7', '0.8', '1.1', '1.2', '1.3', '1.4', '1.5', '1.6', '2.1', '2.2', '2.3', '2.4', '3.1', '3.2', '3.3', '3.4', '4.1', '4.2', '4.3', '5', 'Q'] + [x[0] for x in __import__('ufe_derive').STAGES]
 
 def run_once(dry=False, only=None, log=print):
     ctx = dict(dry=dry); out = {}; t0 = time.time()
