@@ -1,0 +1,6732 @@
+{
+ "base": {
+  "OUT": [
+   "U36:asymmetry_tuning",
+   "U36:matter_asymmetry",
+   "U39:lvs_barrier",
+   "U42:PMNS",
+   "U42:down_masses",
+   "U42:lepton_masses",
+   "U42:nu_split",
+   "U42:up_masses",
+   "U44:BBN_elements_Li7H",
+   "U48:extra_radiation",
+   "U48:lensing_S8_DES",
+   "U53:sin2w",
+   "U56:alpha_MZ",
+   "U58:drift",
+   "U59:coupled",
+   "U60:moduli_axionDR",
+   "U61:IGMF",
+   "U62:desi_dark_energy",
+   "U63:scalar_axion",
+   "U63:scalar_dark_energy",
+   "U82:vac_budget",
+   "U83:pi0_BBN",
+   "U83:relic_pion",
+   "U84:nu_osc_scale",
+   "U87:gauge_abs"
+  ],
+  "EDGE": [
+   "U36:O3_poles",
+   "U36:birefringence",
+   "U41:leptogenesis",
+   "U42:CKM",
+   "U43:neutron_lifetime_beam",
+   "U44:dark_energy_Omega_Lambda",
+   "U50:sound",
+   "U53:hypercharge_D7",
+   "U55:knob_down",
+   "U55:knob_lepton",
+   "U55:knob_up",
+   "U76:cmb_spectra",
+   "U82:vac_point",
+   "U83:relic",
+   "U86:proton"
+  ]
+ },
+ "units": {
+  "U1": {
+   "inputs": [
+    "tau_x",
+    "tau_y"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U3": {
+   "inputs": [
+    "Vol",
+    "chi"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "Vol": {
+      "C": -1.0
+     },
+     "chi": {
+      "C": 1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U30": {
+   "inputs": [
+    "lib_pairs_screened",
+    "lib_pairs_closed",
+    "lib_stage4_survivors"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "lib_pairs_screened": {
+      "coverage": -1.0
+     },
+     "lib_pairs_closed": {
+      "coverage": 1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U31": {
+   "inputs": [
+    "ps_coupling_match",
+    "higgs_genus",
+    "higgs_parity",
+    "hidden_clean_n",
+    "kin_mix_tree_zero",
+    "hidden_tau_max",
+    "thread_on_visible"
+   ],
+   "s1": {
+    "lights": {
+     "U31:higgs_count": "IN",
+     "U31:thread_visible": "IN"
+    },
+    "elasticity": {},
+    "fragility": {
+     "higgs_genus": {
+      "-10%": {
+       "U31:higgs_count": "IN->OUT"
+      },
+      "/3": {
+       "U31:higgs_count": "IN->OUT"
+      }
+     },
+     "higgs_parity": {
+      "+10%": {
+       "U31:higgs_count": "IN->EDGE"
+      },
+      "-10%": {
+       "U31:higgs_count": "IN->EDGE"
+      },
+      "x3": {
+       "U31:higgs_count": "IN->EDGE"
+      },
+      "/3": {
+       "U31:higgs_count": "IN->EDGE"
+      }
+     }
+    }
+   }
+  },
+  "U32": {
+   "inputs": [
+    "M_PS",
+    "thread_static",
+    "Omega_mono_in",
+    "ps_first_order"
+   ],
+   "s1": {
+    "lights": {
+     "U32:alpha_drift": "IN",
+     "U32:EP": "IN"
+    },
+    "elasticity": {
+     "M_PS": {
+      "BR_KL_mue": -4.0,
+      "reach_factor": 4.0,
+      "GW_peak_Hz_beta100": 1.0
+     }
+    },
+    "fragility": {
+     "thread_static": {
+      "/3": {
+       "U32:alpha_drift": "IN->EDGE",
+       "U32:EP": "IN->EDGE"
+      }
+     }
+    }
+   }
+  },
+  "U33": {
+   "inputs": [
+    "dark_slot_decoupled",
+    "dark_slot_portal",
+    "m_dark_glueball",
+    "H_INF"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U34": {
+   "inputs": [
+    "yukawa_points",
+    "MR_mechanism",
+    "dark_abund_lo",
+    "dark_abund_hi"
+   ],
+   "s1": {
+    "lights": {
+     "U34:yukawa": "IN",
+     "U34:light_generation": "IN"
+    },
+    "elasticity": {},
+    "fragility": {
+     "yukawa_points": {
+      "+10%": {
+       "U34:light_generation": "IN->EDGE"
+      },
+      "x3": {
+       "U34:light_generation": "IN->EDGE"
+      },
+      "/3": {
+       "U34:yukawa": "IN->OUT",
+       "U34:light_generation": "IN->EDGE"
+      }
+     }
+    }
+   }
+  },
+  "U35": {
+   "inputs": [
+    "vol_balance_max",
+    "Vol"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U36": {
+   "inputs": [
+    "gs_m",
+    "Vol",
+    "M_PS",
+    "beta_c_gamma",
+    "beta_dtheta",
+    "beta_calibrated",
+    "strings_scale",
+    "room_left",
+    "bulk_min",
+    "W0_explicit",
+    "N_O3",
+    "rotation_mechanism",
+    "knob_beta",
+    "knob_W0flux",
+    "knob_NO3",
+    "AD_tuning_P"
+   ],
+   "s1": {
+    "lights": {
+     "U36:birefringence": "EDGE",
+     "U36:G3_room": "IN",
+     "U36:W0_explicit": "IN",
+     "U36:O3_poles": "EDGE",
+     "U36:matter_asymmetry": "OUT",
+     "U36:asymmetry_tuning": "OUT"
+    },
+    "elasticity": {
+     "M_PS": {
+      "Gmu": 2.0
+     },
+     "room_left": {
+      "flux_margin": 1.143324
+     },
+     "bulk_min": {
+      "flux_margin": -0.143324
+     },
+     "N_O3": {
+      "room_shift_O3": 1.0
+     }
+    },
+    "fragility": {
+     "W0_explicit": {
+      "/3": {
+       "U36:W0_explicit": "IN->EDGE"
+      }
+     }
+    }
+   }
+  },
+  "U37": {
+   "inputs": [
+    "gs_m",
+    "Vol",
+    "fibre_present",
+    "N_e_fibre",
+    "C_loop",
+    "thread_on_visible"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "gs_m": {
+      "M_s_over_Minf": 0.25
+     },
+     "Vol": {
+      "W0_needed": 1.666667,
+      "M_s_over_Minf": -0.5
+     },
+     "N_e_fibre": {
+      "ns_fibre": 0.041066,
+      "ns_leading_order": 0.041371,
+      "r_fibre": -2.655569,
+      "W0_needed": -1.327784,
+      "M_inf": -0.663892,
+      "M_s_over_Minf": 0.663892
+     },
+     "C_loop": {
+      "W0_needed": -0.5
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U38": {
+   "inputs": [
+    "gs_m",
+    "m32",
+    "Vol",
+    "visible_local",
+    "soft_corr_sign",
+    "tanb_in",
+    "seq_power",
+    "knob_EWSB"
+   ],
+   "s1": {
+    "lights": {
+     "U38:soft_scale": "IN",
+     "U38:no_tachyon": "IN"
+    },
+    "elasticity": {
+     "gs_m": {
+      "Q_cross": 0.25,
+      "Q_cross_over_soft": 0.25
+     },
+     "m32": {
+      "M_half": 1.0,
+      "m0_sq": 2.0,
+      "m_stop": 1.0,
+      "log10_MS_soft": 0.046533,
+      "Q_cross_over_soft": -1.0
+     },
+     "Vol": {
+      "M_half": -1.0,
+      "m0_sq": -1.5,
+      "m_stop": -0.754262,
+      "Q_cross": -0.636128,
+      "log10_MS_soft": -0.035098,
+      "Q_cross_over_soft": 0.118134
+     },
+     "soft_corr_sign": {
+      "m0_sq": 1.0,
+      "m_stop": 0.491476,
+      "Q_cross": -0.272256,
+      "log10_MS_soft": 0.02287,
+      "Q_cross_over_soft": -0.763731
+     },
+     "seq_power": {
+      "m0_sq": -16.675683,
+      "m_stop": -8.195686,
+      "Q_cross": 4.540237,
+      "log10_MS_soft": -0.381366,
+      "Q_cross_over_soft": 12.735923
+     }
+    },
+    "fragility": {
+     "visible_local": {
+      "/3": {
+       "U38:soft_scale": "IN->OUT"
+      }
+     },
+     "seq_power": {
+      "/3": {
+       "U38:soft_scale": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U39": {
+   "inputs": [
+    "Vol",
+    "visible_p",
+    "r_infl",
+    "KL_bound",
+    "H_INF",
+    "m32",
+    "vol_stab_inf"
+   ],
+   "s1": {
+    "lights": {
+     "U39:susy_inflation": "IN",
+     "U39:r_prediction": "IN",
+     "U39:lvs_barrier": "OUT"
+    },
+    "elasticity": {
+     "Vol": {
+      "m_stop_min": -0.75,
+      "r_max_for_Higgs": 1.5
+     },
+     "visible_p": {
+      "m_stop_min": -8.337842,
+      "r_max_for_Higgs": 16.675683
+     },
+     "r_infl": {
+      "H_inf": 0.5,
+      "r_used": 1.0,
+      "m32_min": 0.5,
+      "m_stop_min": 0.5,
+      "q_barrier": 0.5
+     },
+     "m32": {
+      "H_barrier": 1.5,
+      "q_barrier": -1.5,
+      "r_max_LVS": 3.0
+     }
+    },
+    "fragility": {
+     "Vol": {
+      "+10%": {
+       "U39:r_prediction": "IN->EDGE"
+      },
+      "x3": {
+       "U39:r_prediction": "IN->EDGE"
+      }
+     },
+     "visible_p": {
+      "+10%": {
+       "U39:r_prediction": "IN->EDGE"
+      },
+      "x3": {
+       "U39:r_prediction": "IN->EDGE"
+      },
+      "/3": {
+       "U39:susy_inflation": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U40": {
+   "inputs": [
+    "M_PS",
+    "M_s_in",
+    "H_INF",
+    "quiver_singlets",
+    "m32",
+    "Vol",
+    "w0_thread",
+    "nu_m3_knob"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "M_PS": {
+      "M_R_PSvev": 2.0,
+      "m_nu_PSvev_eV": -2.0,
+      "r_max_monopole": 2.0,
+      "m3_inverse_eV": -2.0,
+      "sum_mnu_eV": -0.000104
+     },
+     "M_s_in": {
+      "M_R_PSvev": -1.0,
+      "m_nu_PSvev_eV": 1.0
+     },
+     "m32": {
+      "mu_S": 1.0,
+      "m3_inverse_eV": 1.0,
+      "sum_mnu_eV": 5.2e-05
+     },
+     "Vol": {
+      "mu_S": -0.5,
+      "m3_inverse_eV": -0.5,
+      "sum_mnu_eV": -2.6e-05
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U43": {
+   "inputs": [
+    "m32",
+    "Vol",
+    "seq_power",
+    "tanb_in",
+    "M_PS",
+    "M_s_in",
+    "knob_n_dark"
+   ],
+   "s1": {
+    "lights": {
+     "U43:muon_g_2": "IN",
+     "U43:muon_mu_e_gamma": "IN",
+     "U43:electron_EDM": "IN",
+     "U43:neutron_EDM": "IN",
+     "U43:neutron_lifetime_bottle": "IN",
+     "U43:neutron_lifetime_beam": "EDGE",
+     "U43:neutron_lifetime_beam_JPARC": "IN",
+     "U43:neutron_n_nbar": "IN"
+    },
+    "elasticity": {
+     "m32": {
+      "pull_muon_mu_e_gamma": -4.0,
+      "pull_electron_EDM": -2.0,
+      "pull_neutron_EDM": -2.0
+     },
+     "Vol": {
+      "pull_muon_mu_e_gamma": 3.0,
+      "pull_electron_EDM": 1.5,
+      "pull_neutron_EDM": 1.5
+     },
+     "seq_power": {
+      "pull_muon_mu_e_gamma": 33.351366,
+      "pull_electron_EDM": 16.675683,
+      "pull_neutron_EDM": 16.675683
+     },
+     "tanb_in": {
+      "pull_muon_mu_e_gamma": 2.0,
+      "pull_electron_EDM": 1.0
+     },
+     "M_PS": {
+      "pull_neutron_n_nbar": -5.0
+     }
+    },
+    "fragility": {
+     "seq_power": {
+      "x3": {
+       "U43:muon_mu_e_gamma": "IN->OUT",
+       "U43:electron_EDM": "IN->OUT",
+       "U43:neutron_EDM": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U44": {
+   "inputs": [
+    "M_s_in",
+    "H_INF",
+    "M_PS",
+    "T_rh",
+    "m32",
+    "Vol",
+    "theta_a",
+    "knob_Li7",
+    "knob_OmegaL"
+   ],
+   "s1": {
+    "lights": {
+     "U44:inflation_H_inf_lt_M_s": "IN",
+     "U44:reheating_T_rh_gt_5_MeV": "IN",
+     "U44:PS_breaking_T_rh_lt_M_PS": "IN",
+     "U44:moduli_volume_modulus_decays_before_BBN": "IN",
+     "U44:gravitino_decays_before_BBN": "IN",
+     "U44:electroweak_M_PS_gt_160_GeV": "IN",
+     "U44:BBN_elements_Li7H": "OUT",
+     "U44:BBN_elements_Li7H_with_stellar_diffusion": "IN",
+     "U44:dark_energy_Omega_Lambda": "EDGE"
+    },
+    "elasticity": {
+     "M_s_in": {
+      "margin_inflation_H_inf_lt_M_s": 0.179679
+     },
+     "H_INF": {
+      "margin_inflation_H_inf_lt_M_s": -0.179679
+     },
+     "M_PS": {
+      "margin_PS_breaking_T_rh_lt_M_PS": 0.068149,
+      "margin_electroweak_M_PS_gt_160_GeV": 0.03347
+     },
+     "T_rh": {
+      "margin_reheating_T_rh_gt_5_MeV": 0.039097,
+      "margin_PS_breaking_T_rh_lt_M_PS": -0.068149
+     },
+     "m32": {
+      "margin_moduli_volume_modulus_decays_before_BBN": 0.083495,
+      "margin_gravitino_decays_before_BBN": 0.055564
+     },
+     "Vol": {
+      "margin_moduli_volume_modulus_decays_before_BBN": -0.041748
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U45": {
+   "inputs": [
+    "chi",
+    "Vol",
+    "W0_m",
+    "gs_m"
+   ],
+   "s1": {
+    "lights": {
+     "U45:LVS_closure": "IN",
+     "U45:small_cycle_control": "IN"
+    },
+    "elasticity": {
+     "chi": {
+      "xi": 1.0,
+      "tau_s": 0.666667,
+      "Vol_LVS": 8.069233,
+      "gs_needed": 0.666667
+     },
+     "Vol": {
+      "gs_needed": -0.082618,
+      "tau_s_needed": 0.082618
+     },
+     "W0_m": {
+      "Vol_LVS": 1.0,
+      "gs_needed": 0.082618,
+      "tau_s_needed": -0.082618
+     },
+     "gs_m": {
+      "tau_s": -1.0,
+      "Vol_LVS": -12.103861
+     }
+    },
+    "fragility": {
+     "chi": {
+      "x3": {
+       "U45:LVS_closure": "IN->OUT"
+      },
+      "/3": {
+       "U45:LVS_closure": "IN->OUT",
+       "U45:small_cycle_control": "IN->EDGE"
+      }
+     },
+     "gs_m": {
+      "x3": {
+       "U45:LVS_closure": "IN->OUT",
+       "U45:small_cycle_control": "IN->EDGE"
+      },
+      "/3": {
+       "U45:LVS_closure": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U46": {
+   "inputs": [
+    "thread_static"
+   ],
+   "s1": {
+    "lights": {
+     "U46:hydrogen_ionization": "IN",
+     "U46:21_cm_line": "IN",
+     "U46:alpha_drift": "IN",
+     "U46:m_p_m_e_drift": "IN"
+    },
+    "elasticity": {},
+    "fragility": {
+     "thread_static": {
+      "/3": {
+       "U46:alpha_drift": "IN->EDGE",
+       "U46:m_p_m_e_drift": "IN->EDGE"
+      }
+     }
+    }
+   }
+  },
+  "U47": {
+   "inputs": [
+    "thread_static"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U48": {
+   "inputs": [
+    "xi_D",
+    "dD_p",
+    "dD_e",
+    "dD_a",
+    "kappa_D",
+    "eps_D",
+    "lamHD",
+    "theta2_D",
+    "dD_nu",
+    "dD_h",
+    "mp_scale",
+    "knob_S8",
+    "dN_axion"
+   ],
+   "s1": {
+    "lights": {
+     "U48:dark_amount": "IN",
+     "U48:gravity_omega_m": "IN",
+     "U48:lensing_S8_DES": "OUT",
+     "U48:lensing_S8_Planck": "IN",
+     "U48:lensing_S8_KiDS": "IN",
+     "U48:extra_radiation": "OUT",
+     "U48:dark_condensation": "IN",
+     "U48:self_interaction": "IN",
+     "U48:lace_photon_eps": "IN",
+     "U48:lace_Higgs": "IN",
+     "U48:lace_neutrino": "IN"
+    },
+    "elasticity": {},
+    "fragility": {
+     "dD_p": {
+      "+10%": {
+       "U48:dark_amount": "IN->OUT",
+       "U48:gravity_omega_m": "IN->OUT"
+      },
+      "-10%": {
+       "U48:dark_amount": "IN->OUT",
+       "U48:gravity_omega_m": "IN->OUT"
+      },
+      "x3": {
+       "U48:dark_amount": "IN->OUT",
+       "U48:gravity_omega_m": "IN->OUT"
+      },
+      "/3": {
+       "U48:dark_amount": "IN->OUT",
+       "U48:gravity_omega_m": "IN->OUT"
+      }
+     },
+     "kappa_D": {
+      "+10%": {
+       "U48:dark_amount": "IN->OUT",
+       "U48:gravity_omega_m": "IN->OUT"
+      },
+      "-10%": {
+       "U48:dark_amount": "IN->OUT",
+       "U48:gravity_omega_m": "IN->OUT"
+      },
+      "x3": {
+       "U48:dark_amount": "IN->OUT",
+       "U48:gravity_omega_m": "IN->OUT"
+      },
+      "/3": {
+       "U48:dark_amount": "IN->OUT",
+       "U48:gravity_omega_m": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U49": {
+   "inputs": [
+    "w0_thread",
+    "wa_thread"
+   ],
+   "s1": {
+    "lights": {
+     "U49:chronometers": "IN"
+    },
+    "elasticity": {
+     "w0_thread": {
+      "chi2_CC_thread": 0.12704,
+      "chi2_CC_thread_Planck_h": 0.669447,
+      "h_CC_thread": 0.363504
+     }
+    },
+    "fragility": {
+     "w0_thread": {
+      "x3": {
+       "U49:chronometers": "IN->EDGE"
+      }
+     }
+    }
+   }
+  },
+  "U50": {
+   "inputs": [
+    "w0_thread",
+    "wa_thread"
+   ],
+   "s1": {
+    "lights": {
+     "U50:sound": "EDGE"
+    },
+    "elasticity": {
+     "w0_thread": {
+      "chi2_sound_thread": -7.962284,
+      "h_sound_thread": 0.429722
+     }
+    },
+    "fragility": {
+     "w0_thread": {
+      "+10%": {
+       "U50:sound": "EDGE->IN"
+      },
+      "-10%": {
+       "U50:sound": "EDGE->OUT"
+      },
+      "x3": {
+       "U50:sound": "EDGE->OUT"
+      },
+      "/3": {
+       "U50:sound": "EDGE->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U58": {
+   "inputs": [
+    "w0_thread",
+    "wa_thread"
+   ],
+   "s1": {
+    "lights": {
+     "U58:drift": "OUT"
+    },
+    "elasticity": {
+     "w0_thread": {
+      "beta_drift": -7.886769,
+      "sigma_drift": -0.268052
+     }
+    },
+    "fragility": {
+     "w0_thread": {
+      "+10%": {
+       "U58:drift": "OUT->IN"
+      }
+     }
+    }
+   }
+  },
+  "U59": {
+   "inputs": [
+    "w0_thread",
+    "wa_thread"
+   ],
+   "s1": {
+    "lights": {
+     "U59:coupled": "OUT"
+    },
+    "elasticity": {
+     "w0_thread": {
+      "dNeff_coupled": -8.929938,
+      "H0_coupled": 0.232444,
+      "beta_coupled": 103.910149,
+      "sigma_coupled": -0.296214
+     }
+    },
+    "fragility": {
+     "w0_thread": {
+      "+10%": {
+       "U59:coupled": "OUT->IN"
+      }
+     }
+    }
+   }
+  },
+  "U60": {
+   "inputs": [
+    "m32",
+    "Vol",
+    "T_rh",
+    "knob_zGM",
+    "knob_zD",
+    "seq_power",
+    "quiver_higgs",
+    "nH_quiver",
+    "sfermion_channel",
+    "dark_higgs_pairs"
+   ],
+   "s1": {
+    "lights": {
+     "U60:moduli_axionDR": "OUT",
+     "U60:moduli_split": "IN",
+     "U60:moduli_last": "IN"
+    },
+    "elasticity": {
+     "m32": {
+      "m_taub": 1.0,
+      "T_d_moduli": 1.5
+     },
+     "Vol": {
+      "m_taub": -0.5,
+      "T_d_moduli": -0.75
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U61": {
+   "inputs": [
+    "m32",
+    "Vol",
+    "T_rh",
+    "knob_zGM",
+    "knob_B",
+    "seq_power",
+    "quiver_higgs",
+    "nH_quiver",
+    "sfermion_channel"
+   ],
+   "s1": {
+    "lights": {
+     "U61:FIRAS": "IN",
+     "U61:IGMF": "OUT"
+    },
+    "elasticity": {
+     "m32": {
+      "T_d_vs_mu_era": 1.5
+     },
+     "Vol": {
+      "T_d_vs_mu_era": -0.75
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U62": {
+   "inputs": [
+    "w0_thread",
+    "wa_thread"
+   ],
+   "s1": {
+    "lights": {
+     "U62:desi_dark_energy": "OUT"
+    },
+    "elasticity": {
+     "w0_thread": {
+      "desi_sigma_DESY5": 3.403782,
+      "desi_sigma_PantheonP": 3.499865,
+      "desi_sigma_Union3": 1.749791
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U83": {
+   "inputs": [
+    "dD_h",
+    "dD_p",
+    "xi_D",
+    "M_s_in",
+    "dark_U1_massless",
+    "knob_etaD",
+    "dark_qD_set",
+    "LamD_ratio"
+   ],
+   "s1": {
+    "lights": {
+     "U83:relic": "EDGE",
+     "U83:plasma": "IN",
+     "U83:cluster": "IN",
+     "U83:dNeff": "IN",
+     "U83:pi0_BBN": "OUT",
+     "U83:relic_pion": "OUT",
+     "U83:charge_neutral": "IN"
+    },
+    "elasticity": {
+     "dD_h": {
+      "m_BD_GeV": 1.0,
+      "m_piD_GeV": 0.5,
+      "eta_ratio_needed": -1.0,
+      "sidm_dwarf": -1.00032,
+      "sidm_cluster": -4.959905,
+      "tau_pi0D_s": -0.5,
+      "Omega_pi_stable_h2": 0.448458,
+      "t_darkFO_s": -0.043794,
+      "Omega_pi_h2": 0.448458
+     },
+     "xi_D": {
+      "Omega_sym_frac": 1.0,
+      "Omega_pi_stable_h2": 2.970804,
+      "t_darkFO_s": 2.524209,
+      "Omega_pi_h2": 2.970804
+     },
+     "M_s_in": {
+      "tau_pi0D_s": 4.0
+     },
+     "LamD_ratio": {
+      "m_piD_GeV": 0.5,
+      "f_piD_GeV": 1.0,
+      "Omega_sym_frac": 2.0,
+      "sidm_dwarf": -1.99968,
+      "sidm_cluster": 1.959905,
+      "tau_pi0D_s": -2.5,
+      "Omega_pi_stable_h2": 0.56604,
+      "t_darkFO_s": -2.20968,
+      "Omega_pi_h2": 0.56604
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U84": {
+   "inputs": [
+    "M_s_in",
+    "m32",
+    "Vol",
+    "gs_m"
+   ],
+   "s1": {
+    "lights": {
+     "U84:nu_osc_scale": "OUT"
+    },
+    "elasticity": {
+     "M_s_in": {
+      "S_inst_needed": 1.085781
+     },
+     "Vol": {
+      "m3_eV": 0.333333,
+      "Lambda_CC": -0.333333
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U85": {
+   "inputs": [
+    "coupled_beta",
+    "dd_slope_used",
+    "coupled_on"
+   ],
+   "s1": {
+    "lights": {
+     "U85:S8_coupled": "IN",
+     "U85:beta_CMB": "IN"
+    },
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U86": {
+   "inputs": [
+    "M_s_in",
+    "m32",
+    "Vol",
+    "seq_power",
+    "gs_m",
+    "alpha_G_inv"
+   ],
+   "s1": {
+    "lights": {
+     "U86:proton": "EDGE"
+    },
+    "elasticity": {
+     "m32": {
+      "tau_epi_worst_yr": 4.0
+     },
+     "Vol": {
+      "tau_epi_worst_yr": -3.0
+     },
+     "seq_power": {
+      "tau_epi_worst_yr": -33.351366
+     },
+     "gs_m": {
+      "tau_epi_worst_yr": -39.33139
+     }
+    },
+    "fragility": {
+     "seq_power": {
+      "/3": {
+       "U86:proton": "EDGE->IN"
+      }
+     },
+     "gs_m": {
+      "/3": {
+       "U86:proton": "EDGE->IN"
+      }
+     }
+    }
+   }
+  },
+  "U87": {
+   "inputs": [
+    "gs_m",
+    "alpha_G_inv"
+   ],
+   "s1": {
+    "lights": {
+     "U87:gauge_abs": "OUT"
+    },
+    "elasticity": {
+     "gs_m": {
+      "alpha_node_inv_sym": -1.0,
+      "alpha_node_inv_literal": -1.0,
+      "gauge_gap_factor": 1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U65": {
+   "inputs": [
+    "m32",
+    "Vol",
+    "gs_m",
+    "chi"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "m32": {
+      "blowup_As_ratio": 4.0,
+      "blowup_ns": 0.036399,
+      "blowup_r": -2.0
+     },
+     "Vol": {
+      "blowup_As_ratio": -2.0,
+      "blowup_ns": -0.036399,
+      "blowup_r": 1.0
+     },
+     "gs_m": {
+      "blowup_As_ratio": -5.5,
+      "blowup_ns": -0.072798,
+      "blowup_r": 4.0
+     },
+     "chi": {
+      "blowup_As_ratio": 3.0,
+      "blowup_ns": 0.036399,
+      "blowup_r": -2.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U69": {
+   "inputs": [
+    "dD_p"
+   ],
+   "s1": {
+    "lights": {
+     "U69:indirect_detection": "IN"
+    },
+    "elasticity": {
+     "dD_p": {
+      "pann": 2.635238,
+      "pann_exponent": -2.0,
+      "r_sym": 5.635238,
+      "margin_indirect_detection": -0.268954
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U72": {
+   "inputs": [
+    "dD_a",
+    "dD_e",
+    "dD_p",
+    "xi_D"
+   ],
+   "s1": {
+    "lights": {
+     "U72:lyman_alpha": "IN"
+    },
+    "elasticity": {
+     "dD_a": {
+      "dark_rec_T_GeV": 2.0,
+      "dao_kD_Mpc": 2.0
+     },
+     "dD_e": {
+      "dark_rec_T_GeV": 0.946846,
+      "dao_kD_Mpc": 0.946846
+     },
+     "dD_p": {
+      "dark_rec_T_GeV": 0.053154,
+      "dao_kD_Mpc": 0.053154
+     },
+     "xi_D": {
+      "dark_rec_T_GeV": -1.0,
+      "dao_kD_Mpc": -1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U68": {
+   "inputs": [
+    "eps_D",
+    "dD_p",
+    "dD_e"
+   ],
+   "s1": {
+    "lights": {
+     "U68:direct_detection": "IN"
+    },
+    "elasticity": {
+     "eps_D": {
+      "dd_sigma_n": 2.0,
+      "dd_ratio": 2.0
+     },
+     "dD_p": {
+      "dd_limit": 0.946846,
+      "dd_ratio": -0.946846,
+      "dd_eps_max": 0.473423
+     },
+     "dD_e": {
+      "dd_limit": 0.053154,
+      "dd_ratio": -0.053154,
+      "dd_eps_max": 0.026577
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U67": {
+   "inputs": [
+    "M_S"
+   ],
+   "s1": {
+    "lights": {
+     "U67:bsgamma": "IN",
+     "U67:Bsmumu": "IN"
+    },
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U75": {
+   "inputs": [
+    "M_S"
+   ],
+   "s1": {
+    "lights": {
+     "U75:higgs_couplings": "IN"
+    },
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U77": {
+   "inputs": [
+    "r_infl",
+    "T_d_moduli",
+    "H_INF",
+    "LamD_ratio",
+    "xi_D"
+   ],
+   "s1": {
+    "lights": {
+     "U77:gw_pta": "IN",
+     "U77:gw_lvk": "IN"
+    },
+    "elasticity": {
+     "r_infl": {
+      "gw_omega_nHz": 1.0,
+      "gw_omega_25Hz": 0.001704
+     },
+     "T_d_moduli": {
+      "gw_omega_25Hz": -0.994883
+     },
+     "H_INF": {
+      "gw_omega_25Hz": -0.998291
+     },
+     "LamD_ratio": {
+      "gw_omega_25Hz": 1.9e-05
+     },
+     "xi_D": {
+      "gw_omega_25Hz": 5.7e-05
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U79": {
+   "inputs": [
+    "Vol",
+    "W0",
+    "gs_m",
+    "M_s",
+    "M_KK",
+    "H_INF",
+    "Lambda_hid",
+    "m32",
+    "T_rh",
+    "m_taub",
+    "m_vol",
+    "soft_scale_GeV",
+    "m_h",
+    "LamD_ratio",
+    "sum_mnu_eV"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U80": {
+   "inputs": [
+    "Vol",
+    "m32",
+    "coupled_beta",
+    "coupled_dphi",
+    "dphi_MP",
+    "zeta_max_EP",
+    "zeta_max_clock",
+    "dnp_MeV",
+    "dnpD_MeV",
+    "dD_p"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "Vol": {
+      "bind_centre_volume": 1.0
+     },
+     "m32": {
+      "bind_centre_m32_over_Mp": 1.0
+     },
+     "dphi_MP": {
+      "bind_visible_mass_shift_max": 1.0,
+      "bind_np_shift_MeV_max": 1.0
+     },
+     "zeta_max_EP": {
+      "bind_visible_max": 1.0,
+      "bind_visible_mass_shift_max": 1.0,
+      "bind_np_shift_MeV_max": 1.0
+     },
+     "dnp_MeV": {
+      "bind_np_shift_MeV_max": 1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U82": {
+   "inputs": [
+    "vac_w0_point",
+    "vac_twin",
+    "vac_N_gs",
+    "room_left",
+    "gs_m"
+   ],
+   "s1": {
+    "lights": {
+     "U82:vac_point": "EDGE",
+     "U82:vac_twin": "IN",
+     "U82:vac_budget": "OUT"
+    },
+    "elasticity": {
+     "vac_N_gs": {
+      "vac_N_needed": 1.0
+     },
+     "gs_m": {
+      "vac_N_needed": -1.0
+     }
+    },
+    "fragility": {
+     "vac_twin": {
+      "/3": {
+       "U82:vac_twin": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U81": {
+   "inputs": [
+    "dD_e",
+    "dD_h",
+    "dD_nu",
+    "nu_m2_knob",
+    "nu_m3_knob",
+    "sum_mnu_eV"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "dD_e": {
+      "dark_eD_GeV": 1.0,
+      "dark_muD_GeV": 1.0,
+      "dark_tauD_GeV": 1.0
+     },
+     "dD_h": {
+      "dark_tD_GeV": 1.0,
+      "dark_bD_GeV": 1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U76": {
+   "inputs": [
+    "infl_ns",
+    "r_infl",
+    "sum_mnu_eV",
+    "dN_axion",
+    "dNeff_coupled",
+    "dN_mod_all",
+    "w0_thread",
+    "wa_thread"
+   ],
+   "s1": {
+    "lights": {
+     "U76:cmb_spectra": "EDGE"
+    },
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U66": {
+   "inputs": [
+    "M_S"
+   ],
+   "s1": {
+    "lights": {
+     "U66:EW_precision": "IN",
+     "U66:MW": "IN"
+    },
+    "elasticity": {
+     "M_S": {
+      "ST_shift": -2.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U70": {
+   "inputs": [
+    "M_s_in"
+   ],
+   "s1": {
+    "lights": {
+     "U70:stellar_axion": "IN"
+    },
+    "elasticity": {
+     "M_s_in": {
+      "f_a_GeV": 1.0,
+      "m_a_eV": -1.0,
+      "g_agamma_max": -1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U73": {
+   "inputs": [
+    "M_s_in"
+   ],
+   "s1": {
+    "lights": {
+     "U73:superradiance": "IN"
+    },
+    "elasticity": {
+     "M_s_in": {
+      "superrad_margin": 1.0,
+      "margin_superradiance": -0.189034
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U74": {
+   "inputs": [
+    "sum_mnu_eV"
+   ],
+   "s1": {
+    "lights": {
+     "U74:katrin": "IN"
+    },
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U64": {
+   "inputs": [
+    "eps_D",
+    "lamHD",
+    "dD_h",
+    "dD_e",
+    "T_d_moduli",
+    "dD_p"
+   ],
+   "s1": {
+    "lights": {
+     "U64:portal_kinetic": "IN",
+     "U64:portal_higgs": "IN"
+    },
+    "elasticity": {
+     "eps_D": {
+      "portal_kinetic_ratio": 2.0
+     },
+     "lamHD": {
+      "higgs_mixing_angle": 1.0
+     },
+     "dD_h": {
+      "higgs_mixing_angle": -1.0
+     },
+     "dD_e": {
+      "portal_kinetic_ratio": -1.602203,
+      "eps_max": 0.801102
+     },
+     "T_d_moduli": {
+      "portal_kinetic_ratio": 0.602203,
+      "eps_max": -0.301102,
+      "lam_max_contact": 0.635303
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U63": {
+   "inputs": [
+    "w0_thread",
+    "wa_thread",
+    "coupled_dphi"
+   ],
+   "s1": {
+    "lights": {
+     "U63:scalar_axion": "OUT",
+     "U63:scalar_dark_energy": "OUT"
+    },
+    "elasticity": {
+     "w0_thread": {
+      "dphi_MP": -1.000845,
+      "phidot_per_yr": -0.006159,
+      "zeta_max_clock": 0.006159,
+      "c_birefringence": 1.000845
+     },
+     "wa_thread": {
+      "dphi_MP": -0.076615,
+      "c_birefringence": 0.076615,
+      "dphi_nonphantom_MP": -0.978909,
+      "c_birefringence_nonphantom": 0.978909
+     }
+    },
+    "fragility": {
+     "w0_thread": {
+      "+10%": {
+       "U63:scalar_axion": "OUT->EDGE",
+       "U63:scalar_dark_energy": "OUT->EDGE"
+      },
+      "-10%": {
+       "U63:scalar_axion": "OUT->IN",
+       "U63:scalar_dark_energy": "OUT->IN"
+      },
+      "x3": {
+       "U63:scalar_axion": "OUT->EDGE",
+       "U63:scalar_dark_energy": "OUT->EDGE"
+      },
+      "/3": {
+       "U63:scalar_axion": "OUT->IN",
+       "U63:scalar_dark_energy": "OUT->IN"
+      }
+     }
+    }
+   }
+  },
+  "U51": {
+   "inputs": [
+    "w0_thread",
+    "wa_thread"
+   ],
+   "s1": {
+    "lights": {
+     "U51:growth": "IN",
+     "U51:G_drift": "IN"
+    },
+    "elasticity": {
+     "w0_thread": {
+      "chi2_growth": 5.677304
+     }
+    },
+    "fragility": {
+     "w0_thread": {
+      "x3": {
+       "U51:growth": "IN->OUT"
+      },
+      "/3": {
+       "U51:growth": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U52": {
+   "inputs": [
+    "m32",
+    "Vol"
+   ],
+   "s1": {
+    "lights": {
+     "U52:fifth_force": "IN",
+     "U52:moduli_BBN": "IN",
+     "U52:GW_speed": "IN"
+    },
+    "elasticity": {
+     "m32": {
+      "m_modulus_GeV": 1.0,
+      "fifth_force_range_m": -1.0
+     },
+     "Vol": {
+      "m_modulus_GeV": -0.5,
+      "fifth_force_range_m": 0.5
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U54": {
+   "inputs": [
+    "mnu1_pred_eV",
+    "m32",
+    "Vol",
+    "seq_power",
+    "ps_restored"
+   ],
+   "s1": {
+    "lights": {
+     "U54:0vbb": "IN",
+     "U54:LHC_wino": "IN",
+     "U54:nHz_GW": "IN"
+    },
+    "elasticity": {
+     "mnu1_pred_eV": {
+      "m_bb_lo_eV": -0.000153,
+      "m_bb_hi_eV": 6.1e-05
+     },
+     "m32": {
+      "soft_scale_GeV": 1.0
+     },
+     "Vol": {
+      "soft_scale_GeV": -0.75
+     },
+     "seq_power": {
+      "soft_scale_GeV": -8.337842
+     }
+    },
+    "fragility": {
+     "seq_power": {
+      "x3": {
+       "U54:LHC_wino": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U55": {
+   "inputs": [
+    "Vol",
+    "knob_eps_up",
+    "knob_q_up",
+    "knob_eps_down",
+    "knob_q_down",
+    "knob_eps_lepton",
+    "knob_q_lepton",
+    "lepton_circulant"
+   ],
+   "s1": {
+    "lights": {
+     "U55:knob_up": "EDGE",
+     "U55:knob_down": "EDGE",
+     "U55:knob_lepton": "EDGE"
+    },
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U56": {
+   "inputs": [
+    "Vol",
+    "alphaEM_inv_MZ",
+    "dD_e",
+    "dD_a",
+    "LamD_ratio",
+    "dD_p",
+    "knob_q_up",
+    "knob_q_down"
+   ],
+   "s1": {
+    "lights": {
+     "U56:np": "IN",
+     "U56:alpha_MZ": "OUT"
+    },
+    "elasticity": {
+     "alphaEM_inv_MZ": {
+      "alphaEM_inv_MZ": 1.0
+     },
+     "dD_e": {
+      "dnpD_MeV": 1.00001,
+      "dark_neutron_fraction": 0.005733,
+      "dark_neutron_lifetime_s": -1.000052
+     },
+     "dD_a": {
+      "dnpD_MeV": -1e-05,
+      "dark_neutron_lifetime_s": 5.2e-05
+     },
+     "LamD_ratio": {
+      "dnpD_MeV": -1e-05,
+      "dark_neutron_lifetime_s": 5.2e-05
+     },
+     "dD_p": {
+      "m_pD_MeV": 1.0
+     }
+    },
+    "fragility": {
+     "alphaEM_inv_MZ": {
+      "+10%": {
+       "U56:alpha_MZ": "OUT->EDGE"
+      }
+     }
+    }
+   }
+  },
+  "U57": {
+   "inputs": [
+    "dD_e",
+    "dD_a",
+    "dD_p",
+    "dD_h",
+    "knob_mgD",
+    "xi_D"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "dD_e": {
+      "sidm_dwarf": -2.939583,
+      "sidm_cluster": -0.613303,
+      "dark_R": -1.0,
+      "dark_H_GeV": 0.053152,
+      "plasma_orders": -0.002839,
+      "plasma_freq_eV": -0.526576,
+      "dark_ionized": 0.000544,
+      "sidm_dwarf_ions": 0.001089,
+      "sidm_cluster_ions": 0.001089
+     },
+     "dD_a": {
+      "sidm_dwarf": -1.801292,
+      "sidm_cluster": 0.794719,
+      "dark_H_GeV": -3e-06,
+      "plasma_orders": 0.026705,
+      "plasma_freq_eV": 0.500002,
+      "dark_ionized": -0.030664,
+      "sidm_dwarf_ions": 1.938671,
+      "sidm_cluster_ions": 1.938674
+     },
+     "dD_p": {
+      "sidm_dwarf": -0.060418,
+      "sidm_cluster": -2.386697,
+      "dark_R": 1.0,
+      "dark_H_GeV": 0.946848,
+      "plasma_orders": -0.050571,
+      "plasma_freq_eV": -0.473424,
+      "dark_ionized": 0.009678,
+      "sidm_dwarf_ions": -2.980644,
+      "sidm_cluster_ions": -2.980645
+     },
+     "xi_D": {
+      "dark_ionized": -0.000138,
+      "sidm_dwarf_ions": -0.000276,
+      "sidm_cluster_ions": -0.000276
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U53": {
+   "inputs": [
+    "sin2w_pred",
+    "a23_split",
+    "hyperD7_dev"
+   ],
+   "s1": {
+    "lights": {
+     "U53:sin2w": "OUT",
+     "U53:a2_a3_meet": "IN",
+     "U53:hypercharge_D7": "EDGE"
+    },
+    "elasticity": {
+     "sin2w_pred": {
+      "sin2w_dev": 9.437073
+     }
+    },
+    "fragility": {
+     "sin2w_pred": {
+      "-10%": {
+       "U53:sin2w": "OUT->IN"
+      }
+     },
+     "a23_split": {
+      "+10%": {
+       "U53:a2_a3_meet": "IN->EDGE"
+      },
+      "x3": {
+       "U53:a2_a3_meet": "IN->OUT"
+      }
+     },
+     "hyperD7_dev": {
+      "x3": {
+       "U53:hypercharge_D7": "EDGE->OUT"
+      },
+      "/3": {
+       "U53:hypercharge_D7": "EDGE->IN"
+      }
+     }
+    }
+   }
+  },
+  "U42": {
+   "inputs": [
+    "fermion_model",
+    "Vol",
+    "knob_eps_up",
+    "knob_q_up",
+    "knob_eps_down",
+    "knob_q_down",
+    "knob_eps_lepton",
+    "knob_q_lepton",
+    "knob_btau",
+    "knob_ckm12",
+    "knob_ckm23",
+    "knob_ckm13",
+    "knob_ckmd",
+    "knob_pmns12",
+    "knob_pmns13",
+    "knob_pmns23",
+    "nu_m2_knob",
+    "nu_m3_knob",
+    "knob_nuCP",
+    "lepton_circulant",
+    "ckm12_gst"
+   ],
+   "s1": {
+    "lights": {
+     "U42:nu_CP": "IN",
+     "U42:fcontrol": "IN",
+     "U42:up_masses": "OUT",
+     "U42:down_masses": "OUT",
+     "U42:lepton_masses": "OUT",
+     "U42:b_tau": "IN",
+     "U42:CKM": "EDGE",
+     "U42:nu_split": "OUT",
+     "U42:PMNS": "OUT"
+    },
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U41": {
+   "inputs": [
+    "M_s_in",
+    "H_INF",
+    "theta_a",
+    "T_rh",
+    "M_PS",
+    "quiver_flavour_corr",
+    "knob_M1"
+   ],
+   "s1": {
+    "lights": {
+     "U41:leptogenesis": "EDGE"
+    },
+    "elasticity": {
+     "M_s_in": {
+      "theta_needed": -0.583333
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U29": {
+   "inputs": [
+    "c_H",
+    "M_PS",
+    "H_INF",
+    "T_rh",
+    "N_star"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "M_PS": {
+      "c_H_min": 0.14397
+     },
+     "H_INF": {
+      "c_H_min": -0.14397
+     },
+     "N_star": {
+      "c_H_min": -1.674931
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U28": {
+   "inputs": [
+    "gs_m",
+    "M_PS",
+    "H_INF",
+    "T_rh",
+    "Vol",
+    "d_a4_aL"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "M_PS": {
+      "M_PS_over_H": 1.0,
+      "Omega_monopole": 4.0
+     },
+     "H_INF": {
+      "M_PS_over_H": -1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U27": {
+   "inputs": [
+    "fold_room_whitney",
+    "fold_h21m",
+    "fam_cost_bifund",
+    "fam_cost_clean",
+    "Y_massless_clean",
+    "hidden_curlyF0",
+    "fw_visible",
+    "d7_tadpole_eff",
+    "ps_vectorlike",
+    "fS_fold_over_v6"
+   ],
+   "s1": {
+    "lights": {
+     "U27:hypercharge": "IN",
+     "U27:D7_tadpole": "IN"
+    },
+    "elasticity": {
+     "fold_h21m": {
+      "budget_bifund": 0.778221,
+      "budget_clean": 0.801056
+     },
+     "fam_cost_bifund": {
+      "budget_bifund": 0.199544
+     },
+     "fam_cost_clean": {
+      "budget_clean": 0.176056
+     }
+    },
+    "fragility": {
+     "Y_massless_clean": {
+      "/3": {
+       "U27:hypercharge": "IN->OUT"
+      }
+     },
+     "d7_tadpole_eff": {
+      "/3": {
+       "U27:D7_tadpole": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U4": {
+   "inputs": [
+    "C",
+    "dN_base",
+    "infl_ns",
+    "r_infl",
+    "infl_As",
+    "infl_Nstar"
+   ],
+   "s1": {
+    "lights": {
+     "U4:alpha_s": "IN",
+     "U4:n_s": "IN",
+     "U4:r": "IN",
+     "U4:running": "IN",
+     "U4:dNeff": "IN",
+     "U4:alpha_drift": "IN",
+     "U4:sum_mnu": "IN",
+     "U4:delta_CP": "IN",
+     "U4:m_bb": "IN",
+     "U4:Yp": "IN",
+     "U4:DH": "IN"
+    },
+    "elasticity": {
+     "C": {
+      "n_s": 0.011633,
+      "r": 0.281524,
+      "running": 0.304181,
+      "pull_running_ACT": 0.040683
+     }
+    },
+    "fragility": {
+     "C": {
+      "x3": {
+       "U4:n_s": "IN->OUT"
+      },
+      "/3": {
+       "U4:n_s": "IN->EDGE"
+      }
+     }
+    }
+   }
+  },
+  "U5": {
+   "inputs": [
+    "Vol",
+    "m32"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "Vol": {
+      "m_vol": -0.5
+     },
+     "m32": {
+      "m_vol": 1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U5h": {
+   "inputs": [
+    "n1",
+    "n2"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "n2": {
+      "beta_eff": 0.25,
+      "mT_over_H": 0.125
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U6": {
+   "inputs": [
+    "m32",
+    "eps_centre",
+    "Vol",
+    "H_INF"
+   ],
+   "s1": {
+    "lights": {
+     "U6:centring": "IN"
+    },
+    "elasticity": {
+     "m32": {
+      "eps_allowed": 0.664656,
+      "mu_U6": 1.0
+     },
+     "Vol": {
+      "eps_allowed": -0.330969,
+      "mu_U6": -0.5
+     },
+     "H_INF": {
+      "eps_allowed": -0.6647,
+      "mu_U6": -1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U7": {
+   "inputs": [
+    "m_vol",
+    "sigma_rt"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "m_vol": {
+      "rt_ratio": -1.0
+     },
+     "sigma_rt": {
+      "rt_ratio": 0.5
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U8": {
+   "inputs": [
+    "tau_y",
+    "Vol"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "tau_y": {
+      "gs_fibre": -1.0
+     },
+     "Vol": {
+      "gs_hold": -0.056923
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U9": {
+   "inputs": [
+    "C_K",
+    "M_P",
+    "Vol",
+    "m32"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "C_K": {
+      "W0": -1.0
+     },
+     "M_P": {
+      "W0": -1.0
+     },
+     "Vol": {
+      "W0": 1.0
+     },
+     "m32": {
+      "W0": 1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U9w": {
+   "inputs": [
+    "m32",
+    "Vol",
+    "W0",
+    "gs_m"
+   ],
+   "s1": {
+    "lights": {
+     "U9w:window": "IN"
+    },
+    "elasticity": {
+     "Vol": {
+      "M_KK": -0.666667
+     },
+     "W0": {
+      "W0_window": 1.0
+     },
+     "gs_m": {
+      "M_KK": 0.25
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U10a": {
+   "inputs": [
+    "H_INF",
+    "Vol",
+    "m32"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "H_INF": {
+      "mu": -1.0
+     },
+     "Vol": {
+      "mu": -0.5
+     },
+     "m32": {
+      "mu": 1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U10b": {
+   "inputs": [
+    "H_INF",
+    "M_P",
+    "mu"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "H_INF": {
+      "Gphi": 2.0
+     },
+     "M_P": {
+      "Gphi": -2.0
+     },
+     "mu": {
+      "Gphi": 3.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U10c": {
+   "inputs": [
+    "delta",
+    "mu"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "delta": {
+      "r_mod": 2.190829
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U10": {
+   "inputs": [
+    "r_mod",
+    "Ginf",
+    "Gphi",
+    "knob_zGM",
+    "knob_zD",
+    "m32",
+    "Vol",
+    "seq_power",
+    "quiver_higgs",
+    "nH_quiver",
+    "sfermion_channel"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "r_mod": {
+      "dN_mod": 1.0,
+      "dN_mod_all": 1.0
+     },
+     "Ginf": {
+      "dN_mod": 0.5,
+      "dN_mod_all": 0.5
+     },
+     "Gphi": {
+      "dN_mod": -0.5,
+      "dN_mod_all": -0.5
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U11": {
+   "inputs": [
+    "T_rh"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "T_rh": {
+      "Br_min": -1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U12": {
+   "inputs": [
+    "NY_u",
+    "NY_d"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U12h": {
+   "inputs": [
+    "gs_m",
+    "m32",
+    "Vol",
+    "seq_power",
+    "NY_u",
+    "NY_d",
+    "yt_hi"
+   ],
+   "s1": {
+    "lights": {
+     "U12h:higgs_tanb": "IN"
+    },
+    "elasticity": {
+     "gs_m": {
+      "mu_needed": 0.040635
+     },
+     "m32": {
+      "tanb_Higgs": -0.045485,
+      "mu_needed": 0.190601
+     },
+     "Vol": {
+      "tanb_Higgs": 0.034114,
+      "mu_needed": -0.22422
+     },
+     "seq_power": {
+      "tanb_Higgs": 0.379249,
+      "mu_needed": -1.589205
+     },
+     "yt_hi": {
+      "mu_needed": 4.379129
+     }
+    },
+    "fragility": {
+     "seq_power": {
+      "/3": {
+       "U12h:higgs_tanb": "IN->OUT"
+      }
+     },
+     "yt_hi": {
+      "/3": {
+       "U12h:higgs_tanb": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U13": {
+   "inputs": [
+    "m32",
+    "Vol",
+    "seq_power",
+    "m_t",
+    "m_h",
+    "alpha_s_in"
+   ],
+   "s1": {
+    "lights": {
+     "U13:stability": "IN"
+    },
+    "elasticity": {
+     "m32": {
+      "M_S": 1.0
+     },
+     "Vol": {
+      "M_S": -0.75
+     },
+     "seq_power": {
+      "M_S": -8.337842
+     },
+     "m_t": {
+      "log10_bound": -16.668846
+     },
+     "m_h": {
+      "log10_bound": 8.45852
+     },
+     "alpha_s_in": {
+      "log10_bound": 4.883523
+     }
+    },
+    "fragility": {
+     "seq_power": {
+      "/3": {
+       "U13:stability": "IN->EDGE"
+      }
+     },
+     "m_t": {
+      "+10%": {
+       "U13:stability": "IN->OUT"
+      },
+      "x3": {
+       "U13:stability": "IN->OUT"
+      }
+     },
+     "m_h": {
+      "-10%": {
+       "U13:stability": "IN->OUT"
+      },
+      "/3": {
+       "U13:stability": "IN->OUT"
+      }
+     },
+     "alpha_s_in": {
+      "-10%": {
+       "U13:stability": "IN->OUT"
+      },
+      "/3": {
+       "U13:stability": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U13w0": {
+   "inputs": [
+    "m32",
+    "Vol",
+    "seq_power",
+    "wino_target_lo",
+    "wino_target_hi"
+   ],
+   "s1": {
+    "lights": {
+     "U13w0:wino0": "IN"
+    },
+    "elasticity": {
+     "m32": {
+      "m_wino": 1.0
+     },
+     "Vol": {
+      "m_wino": -0.75
+     },
+     "seq_power": {
+      "m_wino": -8.337842
+     }
+    },
+    "fragility": {
+     "seq_power": {
+      "x3": {
+       "U13w0:wino0": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U12t": {
+   "inputs": [
+    "gs_m",
+    "m32",
+    "Vol",
+    "seq_power",
+    "NY_u",
+    "NY_d",
+    "mu_ratio",
+    "yt_hi"
+   ],
+   "s1": {
+    "lights": {
+     "U12t:ewsb": "IN"
+    },
+    "elasticity": {
+     "gs_m": {
+      "tanb": 0.002521,
+      "mA": -0.00111
+     },
+     "m32": {
+      "tanb": -0.010084,
+      "mA": 1.004439,
+      "mu_h": 1.0
+     },
+     "Vol": {
+      "tanb": 0.002521,
+      "mA": -0.75111,
+      "mu_h": -0.75
+     },
+     "seq_power": {
+      "tanb": 0.084075,
+      "mA": -8.374852,
+      "mu_h": -8.337842
+     },
+     "mu_ratio": {
+      "tanb": -0.147485,
+      "mA": 0.607815,
+      "mu_h": 1.0
+     },
+     "yt_hi": {
+      "tanb": 0.271666,
+      "mA": -0.119589
+     }
+    },
+    "fragility": {
+     "yt_hi": {
+      "x3": {
+       "U12t:ewsb": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U13s": {
+   "inputs": [
+    "m32",
+    "Vol",
+    "omega_p",
+    "a_s",
+    "phi_dil"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "m32": {
+      "M_dil": 1.0,
+      "M12_S3": 1.0,
+      "omega_needed": -1.0
+     },
+     "Vol": {
+      "M_dil": -0.865073,
+      "M12_S3": -0.865073,
+      "omega_needed": 0.865073
+     },
+     "omega_p": {
+      "M_dil": 1.0,
+      "M12_S3": 1.0
+     },
+     "a_s": {
+      "M_dil": -1.5,
+      "M12_S3": -1.5,
+      "omega_needed": 1.5
+     },
+     "phi_dil": {
+      "M_dil": 1.0,
+      "omega_needed": -1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U13w": {
+   "inputs": [
+    "m32",
+    "Vol",
+    "seq_power",
+    "tanb",
+    "mA",
+    "mu_h",
+    "mu_sign",
+    "cS",
+    "c_tree",
+    "alpha_G_inv",
+    "wino_target_lo",
+    "wino_target_hi",
+    "M_dil"
+   ],
+   "s1": {
+    "lights": {
+     "U13w:wino": "IN"
+    },
+    "elasticity": {
+     "m32": {
+      "m_wino2": 0.045447,
+      "A": 1.0
+     },
+     "Vol": {
+      "m_wino2": -0.034085,
+      "A": -0.75
+     },
+     "seq_power": {
+      "m_wino2": -0.378933,
+      "A": -8.337842
+     },
+     "tanb": {
+      "m_wino2": 0.010062,
+      "T": -0.119588
+     },
+     "mA": {
+      "m_wino2": -0.067816,
+      "T": 0.806035
+     },
+     "mu_h": {
+      "m_wino2": -0.016319,
+      "T": 0.193965
+     },
+     "mu_sign": {
+      "m_wino2": -0.084136,
+      "T": 1.0
+     },
+     "M_dil": {
+      "m_wino2": 1.038689,
+      "D": 1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U14": {
+   "inputs": [
+    "tau_x"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U23": {
+   "inputs": [
+    "gs_m",
+    "M_dil",
+    "M_S",
+    "Vol",
+    "alpha_G_inv",
+    "ps_baryon_protected"
+   ],
+   "s1": {
+    "lights": {
+     "U23:gluino": "IN"
+    },
+    "elasticity": {
+     "gs_m": {
+      "tau_p_yr": 1.0,
+      "tau_p_lo": 1.0,
+      "tau_p_hi": 1.0,
+      "M_V": 0.25
+     },
+     "M_dil": {
+      "m_gluino": 1.0,
+      "m_LSP": 1.0,
+      "lambda_RPV_min": -0.5
+     },
+     "M_S": {
+      "lam_prime_lam_dprime_max": 2.0
+     },
+     "Vol": {
+      "tau_p_yr": -2.0,
+      "tau_p_lo": -2.0,
+      "tau_p_hi": -2.0,
+      "M_V": -0.5
+     },
+     "alpha_G_inv": {
+      "tau_p_yr": 2.0,
+      "tau_p_lo": 2.0,
+      "tau_p_hi": 2.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U24": {
+   "inputs": [
+    "M_S",
+    "T_rh",
+    "dN_mod",
+    "psi_massive"
+   ],
+   "s1": {
+    "lights": {
+     "U24:decoupling": "IN",
+     "U24:Neff": "IN"
+    },
+    "elasticity": {
+     "dN_mod": {
+      "dN_total24": 1.0,
+      "z_Neff": 0.481517,
+      "g_dec_for_2sd": 1.049161
+     }
+    },
+    "fragility": {
+     "dN_mod": {
+      "x3": {
+       "U24:Neff": "IN->EDGE"
+      }
+     },
+     "psi_massive": {
+      "/3": {
+       "U24:decoupling": "IN->OUT",
+       "U24:Neff": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U25": {
+   "inputs": [
+    "gs_m",
+    "M_S",
+    "Vol",
+    "visible_mode",
+    "dPn_available"
+   ],
+   "s1": {
+    "lights": {
+     "U25:visible": "IN"
+    },
+    "elasticity": {
+     "gs_m": {
+      "sin2w_Ms": 0.004069
+     },
+     "M_S": {
+      "sin2w_Ms": 0.004084
+     },
+     "Vol": {
+      "sin2w_Ms": -0.008139
+     }
+    },
+    "fragility": {
+     "dPn_available": {
+      "/3": {
+       "U25:visible": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U26": {
+   "inputs": [
+    "fold_tadpole",
+    "fold_h21m",
+    "fold_O7_spin",
+    "psi_massive",
+    "M_S",
+    "T_rh",
+    "visible_mode",
+    "whitney_flux_ok"
+   ],
+   "s1": {
+    "lights": {
+     "U26:tadpole_room": "IN",
+     "U26:FW": "IN",
+     "U26:decoupling_assumption": "IN",
+     "U26:sequestering": "IN"
+    },
+    "elasticity": {
+     "fold_h21m": {
+      "N_flux_min": 0.972222
+     }
+    },
+    "fragility": {
+     "psi_massive": {
+      "/3": {
+       "U26:decoupling_assumption": "IN->OUT"
+      }
+     }
+    }
+   }
+  },
+  "U15": {
+   "inputs": [
+    "rigid_divisor",
+    "dP_available"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "rigid_divisor": {
+      "rigid_ok": 1.0
+     },
+     "dP_available": {
+      "dP_ok": 1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U16": {
+   "inputs": [
+    "alpha_G_inv"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "alpha_G_inv": {
+      "eps": -0.5
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U22": {
+   "inputs": [
+    "gs_m",
+    "W0",
+    "Vol",
+    "m_vol",
+    "T_rh",
+    "H_INF",
+    "knob_hid"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "gs_m": {
+      "M_s": 0.25,
+      "M_KK": 0.25
+     },
+     "W0": {
+      "Lambda_hid": 0.333333,
+      "m_glueball": 0.333333,
+      "V_clean": 2.0
+     },
+     "Vol": {
+      "Lambda_hid": -0.666667,
+      "m_glueball": -0.666667,
+      "M_s": -0.5,
+      "M_KK": -0.666667
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U17": {
+   "inputs": [],
+   "s1": {
+    "lights": {},
+    "elasticity": {},
+    "fragility": {}
+   }
+  },
+  "U18": {
+   "inputs": [
+    "w0_thread",
+    "wa_thread",
+    "rho_w"
+   ],
+   "s1": {
+    "lights": {},
+    "elasticity": {
+     "w0_thread": {
+      "dchi2_PantheonP": 6.777442,
+      "dchi2_Union3": 3.48008,
+      "dchi2_DESY5": 5.84146
+     },
+     "rho_w": {
+      "dchi2_PantheonP": -0.422836,
+      "rho_PantheonP": 1.0,
+      "dchi2_Union3": -0.359322,
+      "rho_Union3": 1.0,
+      "dchi2_DESY5": -0.38757,
+      "rho_DESY5": 1.0
+     }
+    },
+    "fragility": {}
+   }
+  },
+  "U19": {
+   "inputs": [
+    "dN_mod",
+    "dN_base"
+   ],
+   "s1": {
+    "lights": {
+     "U19:Yp19": "IN",
+     "U19:DH19": "IN"
+    },
+    "elasticity": {
+     "dN_mod": {
+      "dN_total": 1.0
+     }
+    },
+    "fragility": {
+     "dN_mod": {
+      "x3": {
+       "U19:Yp19": "IN->EDGE"
+      }
+     }
+    }
+   }
+  },
+  "U20": {
+   "inputs": [
+    "alpha_s",
+    "mp_scale"
+   ],
+   "s1": {
+    "lights": {
+     "U20:mp": "IN"
+    },
+    "elasticity": {
+     "alpha_s": {
+      "m_p": 5.643537
+     },
+     "mp_scale": {
+      "m_p": 1.0
+     }
+    },
+    "fragility": {
+     "alpha_s": {
+      "+10%": {
+       "U20:mp": "IN->OUT"
+      },
+      "-10%": {
+       "U20:mp": "IN->OUT"
+      }
+     },
+     "mp_scale": {
+      "+10%": {
+       "U20:mp": "IN->OUT"
+      },
+      "-10%": {
+       "U20:mp": "IN->OUT"
+      },
+      "x3": {
+       "U20:mp": "IN->OUT"
+      },
+      "/3": {
+       "U20:mp": "IN->OUT"
+      }
+     }
+    }
+   }
+  }
+ },
+ "progress": {
+  "stage": "S2-S5",
+  "done": 44,
+  "of": 44,
+  "input": "xi_D",
+  "t": 20,
+  "finished": 20
+ },
+ "knots": {
+  "H_INF": {
+   "consumers": 13,
+   "keep_band": [
+    0.001,
+    237.13737056616552
+   ],
+   "role": "string"
+  },
+  "KL_bound": {
+   "consumers": 1,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "target"
+  },
+  "LamD_ratio": {
+   "consumers": 4,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "string"
+  },
+  "M_PS": {
+   "consumers": 8,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "string"
+  },
+  "M_s_in": {
+   "consumers": 9,
+   "keep_band": [
+    0.004216965034285822,
+    177.82794100389228
+   ],
+   "role": "string"
+  },
+  "N_O3": {
+   "consumers": 1,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "geometry"
+  },
+  "T_rh": {
+   "consumers": 11,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "string"
+  },
+  "Vol": {
+   "consumers": 39,
+   "keep_band": [
+    0.1,
+    1.0
+   ],
+   "role": "string"
+  },
+  "W0_explicit": {
+   "consumers": 1,
+   "keep_band": [
+    0.5623413251903491,
+    1000.0
+   ],
+   "role": "string"
+  },
+  "a23_split": {
+   "consumers": 1,
+   "keep_band": [
+    0.001,
+    1.0
+   ],
+   "role": "string"
+  },
+  "alphaEM_inv_MZ": {
+   "consumers": 1,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "string"
+  },
+  "alpha_G_inv": {
+   "consumers": 5,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "string"
+  },
+  "beta_c_gamma": {
+   "consumers": 1,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "inert"
+  },
+  "bulk_min": {
+   "consumers": 1,
+   "keep_band": [
+    0.001,
+    7.498942093324558
+   ],
+   "role": "geometry"
+  },
+  "dD_a": {
+   "consumers": 4,
+   "keep_band": [
+    0.1,
+    1000.0
+   ],
+   "role": "string"
+  },
+  "dD_e": {
+   "consumers": 7,
+   "keep_band": [
+    0.01,
+    1000.0
+   ],
+   "role": "string"
+  },
+  "dD_h": {
+   "consumers": 5,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "string"
+  },
+  "dD_nu": {
+   "consumers": 2,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "master"
+  },
+  "dD_p": {
+   "consumers": 9,
+   "keep_band": [
+    1.0,
+    1.0
+   ],
+   "role": "string"
+  },
+  "dN_axion": {
+   "consumers": 2,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "string"
+  },
+  "dN_mod_all": {
+   "consumers": 1,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "internal (unit output)"
+  },
+  "dNeff_coupled": {
+   "consumers": 1,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "internal (unit output)"
+  },
+  "eps_D": {
+   "consumers": 3,
+   "keep_band": [
+    0.001,
+    42.169650342858226
+   ],
+   "role": "master"
+  },
+  "gs_m": {
+   "consumers": 17,
+   "keep_band": [
+    1.0,
+    1.0
+   ],
+   "role": "string"
+  },
+  "hyperD7_dev": {
+   "consumers": 1,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "string"
+  },
+  "kappa_D": {
+   "consumers": 1,
+   "keep_band": [
+    1.0,
+    1.0
+   ],
+   "role": "string"
+  },
+  "lamHD": {
+   "consumers": 2,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "master"
+  },
+  "m32": {
+   "consumers": 26,
+   "keep_band": [
+    0.001,
+    10.0
+   ],
+   "role": "string"
+  },
+  "mp_scale": {
+   "consumers": 2,
+   "keep_band": [
+    1.0,
+    1.0
+   ],
+   "role": "constant"
+  },
+  "quiver_higgs": {
+   "consumers": 3,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "geometry"
+  },
+  "r_infl": {
+   "consumers": 4,
+   "keep_band": [
+    0.001,
+    56.23413251903491
+   ],
+   "role": "string"
+  },
+  "room_left": {
+   "consumers": 2,
+   "keep_band": [
+    0.1333521432163324,
+    1000.0
+   ],
+   "role": "string"
+  },
+  "seq_power": {
+   "consumers": 12,
+   "keep_band": [
+    0.7498942093324558,
+    1.7782794100389228
+   ],
+   "role": "string"
+  },
+  "sin2w_pred": {
+   "consumers": 1,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "string"
+  },
+  "strings_scale": {
+   "consumers": 1,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "inherited"
+  },
+  "sum_mnu_eV": {
+   "consumers": 4,
+   "keep_band": [
+    0.001,
+    42.169650342858226
+   ],
+   "role": "internal (unit output)"
+  },
+  "tanb_in": {
+   "consumers": 2,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "master"
+  },
+  "theta2_D": {
+   "consumers": 1,
+   "keep_band": [
+    0.001,
+    3.1622776601683795
+   ],
+   "role": "master"
+  },
+  "vac_N_gs": {
+   "consumers": 1,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "geometry"
+  },
+  "vac_twin": {
+   "consumers": 1,
+   "keep_band": [
+    0.5623413251903491,
+    1000.0
+   ],
+   "role": "geometry"
+  },
+  "visible_p": {
+   "consumers": 1,
+   "keep_band": [
+    1.0,
+    1.0
+   ],
+   "role": "string"
+  },
+  "w0_thread": {
+   "consumers": 10,
+   "keep_band": [
+    0.7498942093324558,
+    1.0
+   ],
+   "role": "string"
+  },
+  "wa_thread": {
+   "consumers": 9,
+   "keep_band": [
+    0.001,
+    1000.0
+   ],
+   "role": "string"
+  },
+  "xi_D": {
+   "consumers": 5,
+   "keep_band": [
+    0.001,
+    100.0
+   ],
+   "role": "master"
+  }
+ },
+ "wants": {
+  "U39:lvs_barrier": {
+   "H_INF": "RIGID",
+   "KL_bound": "RIGID",
+   "Vol": "RIGID",
+   "m32": {
+    "factor": 48.61517973691246,
+    "direction": "up",
+    "dex": 1.687,
+    "bands": [
+     [
+      56.23413251903491,
+      1000.0
+     ]
+    ],
+    "role": "string",
+    "compatible_with_IN_consumers": false,
+    "simplify": {
+     "form": "2^4 3^1",
+     "value": 48.0,
+     "rel": 0.012816,
+     "p_null": 0.2627,
+     "lens_hit": false,
+     "dr9": 6,
+     "dr12": 6
+    }
+   },
+   "r_infl": "RIGID",
+   "visible_p": "RIGID"
+  },
+  "U44:BBN_elements_Li7H": {
+   "H_INF": "RIGID",
+   "M_PS": "RIGID",
+   "M_s_in": "RIGID",
+   "T_rh": "RIGID",
+   "Vol": "RIGID",
+   "m32": "RIGID"
+  },
+  "U44:dark_energy_Omega_Lambda": {
+   "H_INF": "RIGID",
+   "M_PS": "RIGID",
+   "M_s_in": "RIGID",
+   "T_rh": "RIGID",
+   "Vol": "RIGID",
+   "m32": "RIGID"
+  },
+  "U41:leptogenesis": {
+   "H_INF": "RIGID",
+   "M_PS": "RIGID",
+   "M_s_in": "RIGID",
+   "T_rh": "RIGID"
+  },
+  "U83:relic": {
+   "LamD_ratio": "RIGID",
+   "M_s_in": "RIGID",
+   "dD_h": "RIGID",
+   "dD_p": "RIGID",
+   "xi_D": "RIGID"
+  },
+  "U83:pi0_BBN": {
+   "LamD_ratio": "RIGID",
+   "M_s_in": "RIGID",
+   "dD_h": "RIGID",
+   "dD_p": "RIGID",
+   "xi_D": "RIGID"
+  },
+  "U83:relic_pion": {
+   "LamD_ratio": "RIGID",
+   "M_s_in": "RIGID",
+   "dD_h": "RIGID",
+   "dD_p": "RIGID",
+   "xi_D": "RIGID"
+  },
+  "U56:alpha_MZ": {
+   "LamD_ratio": "RIGID",
+   "Vol": "RIGID",
+   "alphaEM_inv_MZ": "RIGID",
+   "dD_a": "RIGID",
+   "dD_e": "RIGID",
+   "dD_p": "RIGID"
+  },
+  "U36:birefringence": {
+   "M_PS": "RIGID",
+   "N_O3": "RIGID",
+   "Vol": "RIGID",
+   "W0_explicit": "RIGID",
+   "beta_c_gamma": "RIGID",
+   "bulk_min": "RIGID",
+   "gs_m": "RIGID",
+   "room_left": "RIGID",
+   "strings_scale": "RIGID"
+  },
+  "U36:O3_poles": {
+   "M_PS": "RIGID",
+   "N_O3": "RIGID",
+   "Vol": "RIGID",
+   "W0_explicit": "RIGID",
+   "beta_c_gamma": "RIGID",
+   "bulk_min": "RIGID",
+   "gs_m": "RIGID",
+   "room_left": "RIGID",
+   "strings_scale": "RIGID"
+  },
+  "U36:matter_asymmetry": {
+   "M_PS": "RIGID",
+   "N_O3": "RIGID",
+   "Vol": "RIGID",
+   "W0_explicit": "RIGID",
+   "beta_c_gamma": "RIGID",
+   "bulk_min": "RIGID",
+   "gs_m": "RIGID",
+   "room_left": "RIGID",
+   "strings_scale": "RIGID"
+  },
+  "U36:asymmetry_tuning": {
+   "M_PS": "RIGID",
+   "N_O3": "RIGID",
+   "Vol": "RIGID",
+   "W0_explicit": "RIGID",
+   "beta_c_gamma": "RIGID",
+   "bulk_min": "RIGID",
+   "gs_m": "RIGID",
+   "room_left": "RIGID",
+   "strings_scale": "RIGID"
+  },
+  "U43:neutron_lifetime_beam": {
+   "M_PS": "RIGID",
+   "M_s_in": "RIGID",
+   "Vol": "RIGID",
+   "m32": "RIGID",
+   "seq_power": "RIGID",
+   "tanb_in": "RIGID"
+  },
+  "U84:nu_osc_scale": {
+   "M_s_in": "RIGID",
+   "Vol": "RIGID",
+   "gs_m": "RIGID",
+   "m32": "RIGID"
+  },
+  "U86:proton": {
+   "M_s_in": "RIGID",
+   "Vol": {
+    "factor": 0.0012537476869282763,
+    "direction": "down",
+    "dex": -2.902,
+    "bands": [
+     [
+      0.001,
+      0.001
+     ]
+    ],
+    "role": "string",
+    "compatible_with_IN_consumers": false,
+    "simplify": {
+     "form": "2^-3 3^-4",
+     "value": 0.0015432098765432098,
+     "rel": 0.230878,
+     "p_null": 0.9673,
+     "lens_hit": false,
+     "dr9": 1,
+     "dr12": 1
+    }
+   },
+   "alpha_G_inv": "RIGID",
+   "gs_m": {
+    "factor": 0.6624093778479178,
+    "direction": "down",
+    "dex": -0.179,
+    "bands": [
+     [
+      0.001,
+      0.5623413251903491
+     ]
+    ],
+    "role": "string",
+    "compatible_with_IN_consumers": false,
+    "simplify": {
+     "form": "2/3",
+     "value": 0.6666666666666666,
+     "rel": 0.006427,
+     "p_null": 0.1472,
+     "lens_hit": false,
+     "dr9": 5,
+     "dr12": 2
+    }
+   },
+   "m32": {
+    "factor": 150.08676409064944,
+    "direction": "up",
+    "dex": 2.176,
+    "bands": [
+     [
+      177.82794100389228,
+      1000.0
+     ]
+    ],
+    "role": "string",
+    "compatible_with_IN_consumers": false,
+    "simplify": {
+     "form": "2^4 3^2",
+     "value": 144.0,
+     "rel": 0.042269,
+     "p_null": 0.5955,
+     "lens_hit": false,
+     "dr9": 3,
+     "dr12": 3
+    }
+   },
+   "seq_power": {
+    "factor": 0.39897972436256846,
+    "direction": "down",
+    "dex": -0.399,
+    "bands": [
+     [
+      0.001,
+      0.31622776601683794
+     ]
+    ],
+    "role": "string",
+    "compatible_with_IN_consumers": false,
+    "simplify": {
+     "form": "2/5",
+     "value": 0.4,
+     "rel": 0.002557,
+     "p_null": 0.0566,
+     "lens_hit": false,
+     "dr9": 3,
+     "dr12": 3
+    }
+   }
+  },
+  "U60:moduli_axionDR": {
+   "T_rh": "RIGID",
+   "Vol": "RIGID",
+   "m32": "RIGID",
+   "quiver_higgs": "RIGID",
+   "seq_power": "RIGID"
+  },
+  "U61:IGMF": {
+   "T_rh": "RIGID",
+   "Vol": "RIGID",
+   "m32": "RIGID",
+   "quiver_higgs": "RIGID",
+   "seq_power": "RIGID"
+  },
+  "U55:knob_up": {
+   "Vol": "RIGID"
+  },
+  "U55:knob_down": {
+   "Vol": "RIGID"
+  },
+  "U55:knob_lepton": {
+   "Vol": "RIGID"
+  },
+  "U42:up_masses": {
+   "Vol": "RIGID"
+  },
+  "U42:down_masses": {
+   "Vol": "RIGID"
+  },
+  "U42:lepton_masses": {
+   "Vol": "RIGID"
+  },
+  "U42:CKM": {
+   "Vol": "RIGID"
+  },
+  "U42:nu_split": {
+   "Vol": "RIGID"
+  },
+  "U42:PMNS": {
+   "Vol": "RIGID"
+  },
+  "U53:sin2w": {
+   "a23_split": "RIGID",
+   "hyperD7_dev": "RIGID",
+   "sin2w_pred": "RIGID"
+  },
+  "U53:hypercharge_D7": {
+   "a23_split": "RIGID",
+   "hyperD7_dev": {
+    "factor": 0.5167068758067564,
+    "direction": "down",
+    "dex": -0.287,
+    "bands": [
+     [
+      0.001,
+      0.4216965034285822
+     ]
+    ],
+    "role": "string",
+    "compatible_with_IN_consumers": true,
+    "simplify": {
+     "form": "1/2",
+     "value": 0.5,
+     "rel": 0.033414,
+     "p_null": 0.5088,
+     "lens_hit": false,
+     "dr9": 4,
+     "dr12": 11
+    }
+   },
+   "sin2w_pred": "RIGID"
+  },
+  "U87:gauge_abs": {
+   "alpha_G_inv": "RIGID",
+   "gs_m": {
+    "factor": 0.2407608056839062,
+    "direction": "down",
+    "dex": -0.618,
+    "bands": [
+     [
+      0.001,
+      0.23713737056616552
+     ]
+    ],
+    "role": "string",
+    "compatible_with_IN_consumers": false,
+    "simplify": {
+     "form": "phi^-3",
+     "value": 0.23606797749978967,
+     "rel": 0.019879,
+     "p_null": 0.3621,
+     "lens_hit": false,
+     "dr9": 7,
+     "dr12": 10
+    }
+   }
+  },
+  "U48:lensing_S8_DES": {
+   "dD_a": "RIGID",
+   "dD_e": "RIGID",
+   "dD_h": "RIGID",
+   "dD_nu": "RIGID",
+   "dD_p": "RIGID",
+   "dN_axion": "RIGID",
+   "eps_D": "RIGID",
+   "kappa_D": "RIGID",
+   "lamHD": "RIGID",
+   "mp_scale": "RIGID",
+   "theta2_D": "RIGID",
+   "xi_D": "RIGID"
+  },
+  "U48:extra_radiation": {
+   "dD_a": "RIGID",
+   "dD_e": "RIGID",
+   "dD_h": "RIGID",
+   "dD_nu": "RIGID",
+   "dD_p": "RIGID",
+   "dN_axion": {
+    "factor": 0.05330863314629173,
+    "direction": "down",
+    "dex": -1.273,
+    "bands": [
+     [
+      0.001,
+      0.042169650342858224
+     ]
+    ],
+    "role": "string",
+    "compatible_with_IN_consumers": true,
+    "simplify": {
+     "form": "2^-1 3^-2",
+     "value": 0.05555555555555555,
+     "rel": 0.042149,
+     "p_null": 0.5948,
+     "lens_hit": false,
+     "dr9": 8,
+     "dr12": 9
+    }
+   },
+   "eps_D": "RIGID",
+   "kappa_D": "RIGID",
+   "lamHD": "RIGID",
+   "mp_scale": "RIGID",
+   "theta2_D": "RIGID",
+   "xi_D": "RIGID"
+  },
+  "U76:cmb_spectra": {
+   "dN_axion": "RIGID",
+   "dN_mod_all": "RIGID",
+   "dNeff_coupled": "RIGID",
+   "r_infl": "RIGID",
+   "sum_mnu_eV": "RIGID",
+   "w0_thread": "RIGID",
+   "wa_thread": "RIGID"
+  },
+  "U82:vac_point": {
+   "gs_m": "RIGID",
+   "room_left": "RIGID",
+   "vac_N_gs": "RIGID",
+   "vac_twin": "RIGID"
+  },
+  "U82:vac_budget": {
+   "gs_m": {
+    "factor": 5.030181089091716,
+    "direction": "up",
+    "dex": 0.702,
+    "bands": [
+     [
+      5.62341325190349,
+      1000.0
+     ]
+    ],
+    "role": "string",
+    "compatible_with_IN_consumers": false,
+    "simplify": {
+     "form": "5/1",
+     "value": 5.0,
+     "rel": 0.006036,
+     "p_null": 0.1384,
+     "lens_hit": false,
+     "dr9": 8,
+     "dr12": 3
+    }
+   },
+   "room_left": {
+    "factor": 5.030181089091716,
+    "direction": "up",
+    "dex": 0.702,
+    "bands": [
+     [
+      5.62341325190349,
+      1000.0
+     ]
+    ],
+    "role": "string",
+    "compatible_with_IN_consumers": true,
+    "simplify": {
+     "form": "5/1",
+     "value": 5.0,
+     "rel": 0.006036,
+     "p_null": 0.1384,
+     "lens_hit": false,
+     "dr9": 8,
+     "dr12": 3
+    }
+   },
+   "vac_N_gs": {
+    "factor": 0.19879999989832708,
+    "direction": "down",
+    "dex": -0.702,
+    "bands": [
+     [
+      0.001,
+      0.1778279410038923
+     ]
+    ],
+    "role": "geometry",
+    "compatible_with_IN_consumers": true,
+    "simplify": {
+     "form": "1/5",
+     "value": 0.2,
+     "rel": 0.006036,
+     "p_null": 0.1384,
+     "lens_hit": false,
+     "dr9": 1,
+     "dr12": 1
+    }
+   },
+   "vac_twin": "RIGID"
+  },
+  "U50:sound": {
+   "w0_thread": "RIGID",
+   "wa_thread": "RIGID"
+  },
+  "U58:drift": {
+   "w0_thread": "RIGID",
+   "wa_thread": "RIGID"
+  },
+  "U59:coupled": {
+   "w0_thread": "RIGID",
+   "wa_thread": "RIGID"
+  },
+  "U62:desi_dark_energy": {
+   "w0_thread": "RIGID",
+   "wa_thread": "RIGID"
+  },
+  "U63:scalar_axion": {
+   "w0_thread": {
+    "factor": 0.9962912753840812,
+    "direction": "down",
+    "dex": -0.002,
+    "bands": [
+     [
+      0.001,
+      0.7498942093324558
+     ]
+    ],
+    "role": "string",
+    "compatible_with_IN_consumers": true,
+    "simplify": {
+     "form": "1/1",
+     "value": 1.0,
+     "rel": 0.003723,
+     "p_null": 0.0843,
+     "lens_hit": false,
+     "dr9": 6,
+     "dr12": 6
+    }
+   },
+   "wa_thread": "RIGID"
+  },
+  "U63:scalar_dark_energy": {
+   "w0_thread": {
+    "factor": 0.9962912753840812,
+    "direction": "down",
+    "dex": -0.002,
+    "bands": [
+     [
+      0.001,
+      0.7498942093324558
+     ]
+    ],
+    "role": "string",
+    "compatible_with_IN_consumers": true,
+    "simplify": {
+     "form": "1/1",
+     "value": 1.0,
+     "rel": 0.003723,
+     "p_null": 0.0843,
+     "lens_hit": false,
+     "dr9": 6,
+     "dr12": 6
+    }
+   },
+   "wa_thread": "RIGID"
+  }
+ },
+ "verdict": {
+  "U39:lvs_barrier": {
+   "best_input": "m32",
+   "factor": 48.61517973691246,
+   "role": "string",
+   "knot": true,
+   "n_inputs_that_flip": 1,
+   "free_inputs": []
+  },
+  "U44:BBN_elements_Li7H": "RIGID (no single input flips it)",
+  "U44:dark_energy_Omega_Lambda": "RIGID (no single input flips it)",
+  "U41:leptogenesis": "RIGID (no single input flips it)",
+  "U83:relic": "RIGID (no single input flips it)",
+  "U83:pi0_BBN": "RIGID (no single input flips it)",
+  "U83:relic_pion": "RIGID (no single input flips it)",
+  "U56:alpha_MZ": "RIGID (no single input flips it)",
+  "U36:birefringence": "RIGID (no single input flips it)",
+  "U36:O3_poles": "RIGID (no single input flips it)",
+  "U36:matter_asymmetry": "RIGID (no single input flips it)",
+  "U36:asymmetry_tuning": "RIGID (no single input flips it)",
+  "U43:neutron_lifetime_beam": "RIGID (no single input flips it)",
+  "U84:nu_osc_scale": "RIGID (no single input flips it)",
+  "U86:proton": {
+   "best_input": "gs_m",
+   "factor": 0.6624093778479178,
+   "role": "string",
+   "knot": true,
+   "n_inputs_that_flip": 4,
+   "free_inputs": []
+  },
+  "U60:moduli_axionDR": "RIGID (no single input flips it)",
+  "U61:IGMF": "RIGID (no single input flips it)",
+  "U55:knob_up": "RIGID (no single input flips it)",
+  "U55:knob_down": "RIGID (no single input flips it)",
+  "U55:knob_lepton": "RIGID (no single input flips it)",
+  "U42:up_masses": "RIGID (no single input flips it)",
+  "U42:down_masses": "RIGID (no single input flips it)",
+  "U42:lepton_masses": "RIGID (no single input flips it)",
+  "U42:CKM": "RIGID (no single input flips it)",
+  "U42:nu_split": "RIGID (no single input flips it)",
+  "U42:PMNS": "RIGID (no single input flips it)",
+  "U53:sin2w": "RIGID (no single input flips it)",
+  "U53:hypercharge_D7": {
+   "best_input": "hyperD7_dev",
+   "factor": 0.5167068758067564,
+   "role": "string",
+   "knot": false,
+   "n_inputs_that_flip": 1,
+   "free_inputs": [
+    "hyperD7_dev"
+   ]
+  },
+  "U87:gauge_abs": {
+   "best_input": "gs_m",
+   "factor": 0.2407608056839062,
+   "role": "string",
+   "knot": true,
+   "n_inputs_that_flip": 1,
+   "free_inputs": []
+  },
+  "U48:lensing_S8_DES": "RIGID (no single input flips it)",
+  "U48:extra_radiation": {
+   "best_input": "dN_axion",
+   "factor": 0.05330863314629173,
+   "role": "string",
+   "knot": false,
+   "n_inputs_that_flip": 1,
+   "free_inputs": [
+    "dN_axion"
+   ]
+  },
+  "U76:cmb_spectra": "RIGID (no single input flips it)",
+  "U82:vac_point": "RIGID (no single input flips it)",
+  "U82:vac_budget": {
+   "best_input": "gs_m",
+   "factor": 5.030181089091716,
+   "role": "string",
+   "knot": false,
+   "n_inputs_that_flip": 3,
+   "free_inputs": [
+    "room_left",
+    "vac_N_gs"
+   ]
+  },
+  "U50:sound": "RIGID (no single input flips it)",
+  "U58:drift": "RIGID (no single input flips it)",
+  "U59:coupled": "RIGID (no single input flips it)",
+  "U62:desi_dark_energy": "RIGID (no single input flips it)",
+  "U63:scalar_axion": {
+   "best_input": "w0_thread",
+   "factor": 0.9962912753840812,
+   "role": "string",
+   "knot": false,
+   "n_inputs_that_flip": 1,
+   "free_inputs": [
+    "w0_thread"
+   ]
+  },
+  "U63:scalar_dark_energy": {
+   "best_input": "w0_thread",
+   "factor": 0.9962912753840812,
+   "role": "string",
+   "knot": false,
+   "n_inputs_that_flip": 1,
+   "free_inputs": [
+    "w0_thread"
+   ]
+  }
+ },
+ "rings": {
+  "U1": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U3": {
+   "summary": {
+    "reach_units": 1,
+    "reach_lights": 11,
+    "drive": 2.0,
+    "reversed_share": 0.5,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [
+    {
+     "path": [
+      "U3<Vol",
+      "U3.C>U4"
+     ],
+     "gain": -1.0,
+     "winding": 1,
+     "lights": [
+      "U4:DH",
+      "U4:Yp",
+      "U4:alpha_drift",
+      "U4:alpha_s",
+      "U4:dNeff",
+      "U4:delta_CP",
+      "U4:m_bb",
+      "U4:n_s",
+      "U4:r",
+      "U4:running",
+      "U4:sum_mnu"
+     ]
+    },
+    {
+     "path": [
+      "U3<chi",
+      "U3.C>U4"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U4:DH",
+      "U4:Yp",
+      "U4:alpha_drift",
+      "U4:alpha_s",
+      "U4:dNeff",
+      "U4:delta_CP",
+      "U4:m_bb",
+      "U4:n_s",
+      "U4:r",
+      "U4:running",
+      "U4:sum_mnu"
+     ]
+    }
+   ],
+   "loops": []
+  },
+  "U30": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U31": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U32": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U33": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U34": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U35": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U36": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U37": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U38": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U39": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U40": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U43": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U44": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U45": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U46": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U47": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U48": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U49": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U50": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U58": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U59": {
+   "summary": {
+    "reach_units": 1,
+    "reach_lights": 1,
+    "drive": 8.929938,
+    "reversed_share": 1.0,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [
+    {
+     "path": [
+      "U59<w0_thread",
+      "U59.dNeff_coupled>U76"
+     ],
+     "gain": -8.929938,
+     "winding": 1,
+     "lights": [
+      "U76:cmb_spectra"
+     ]
+    }
+   ],
+   "loops": []
+  },
+  "U60": {
+   "summary": {
+    "reach_units": 3,
+    "reach_lights": 4,
+    "drive": 4.5,
+    "reversed_share": 0.5,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [
+    {
+     "path": [
+      "U60<m32",
+      "U60.T_d_moduli>U77"
+     ],
+     "gain": 1.5,
+     "winding": 0,
+     "lights": [
+      "U77:gw_lvk",
+      "U77:gw_pta"
+     ]
+    },
+    {
+     "path": [
+      "U60<m32",
+      "U60.T_d_moduli>U64"
+     ],
+     "gain": 1.5,
+     "winding": 0,
+     "lights": [
+      "U64:portal_higgs",
+      "U64:portal_kinetic"
+     ]
+    },
+    {
+     "path": [
+      "U60<Vol",
+      "U60.T_d_moduli>U77"
+     ],
+     "gain": -0.75,
+     "winding": 1,
+     "lights": [
+      "U77:gw_lvk",
+      "U77:gw_pta"
+     ]
+    },
+    {
+     "path": [
+      "U60<Vol",
+      "U60.T_d_moduli>U64"
+     ],
+     "gain": -0.75,
+     "winding": 1,
+     "lights": [
+      "U64:portal_higgs",
+      "U64:portal_kinetic"
+     ]
+    }
+   ],
+   "loops": []
+  },
+  "U61": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U62": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U83": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U84": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U85": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U86": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U87": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U65": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U69": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U72": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U68": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U67": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U75": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U77": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U79": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U80": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U82": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U81": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U76": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U66": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U70": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U73": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U74": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U64": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U63": {
+   "summary": {
+    "reach_units": 1,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": 0.667,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U51": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U52": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U54": {
+   "summary": {
+    "reach_units": 1,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": 0.667,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U55": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U56": {
+   "summary": {
+    "reach_units": 1,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": 0.0,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U57": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U53": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U42": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U41": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U29": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U28": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U27": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U4": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U5": {
+   "summary": {
+    "reach_units": 3,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": 0.5,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U5h": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U6": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U7": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U8": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U9": {
+   "summary": {
+    "reach_units": 3,
+    "reach_lights": 1,
+    "drive": 4.0,
+    "reversed_share": 0.5,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [
+    {
+     "path": [
+      "U9<C_K",
+      "U9.W0>U9w"
+     ],
+     "gain": -1.0,
+     "winding": 1,
+     "lights": [
+      "U9w:window"
+     ]
+    },
+    {
+     "path": [
+      "U9<M_P",
+      "U9.W0>U9w"
+     ],
+     "gain": -1.0,
+     "winding": 1,
+     "lights": [
+      "U9w:window"
+     ]
+    },
+    {
+     "path": [
+      "U9<Vol",
+      "U9.W0>U9w"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U9w:window"
+     ]
+    },
+    {
+     "path": [
+      "U9<m32",
+      "U9.W0>U9w"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U9w:window"
+     ]
+    }
+   ],
+   "loops": []
+  },
+  "U9w": {
+   "summary": {
+    "reach_units": 1,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": 0.5,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U10a": {
+   "summary": {
+    "reach_units": 3,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": 0.667,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U10b": {
+   "summary": {
+    "reach_units": 4,
+    "reach_lights": 5,
+    "drive": 10.5,
+    "reversed_share": 0.583,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [
+    {
+     "path": [
+      "U10b<mu",
+      "U10b.Gphi>U10",
+      "U10.dN_mod>U24"
+     ],
+     "gain": -1.5,
+     "winding": 1,
+     "lights": [
+      "U24:Neff",
+      "U24:decoupling"
+     ]
+    },
+    {
+     "path": [
+      "U10b<mu",
+      "U10b.Gphi>U10",
+      "U10.dN_mod>U19"
+     ],
+     "gain": -1.5,
+     "winding": 1,
+     "lights": [
+      "U19:DH19",
+      "U19:Yp19"
+     ]
+    },
+    {
+     "path": [
+      "U10b<mu",
+      "U10b.Gphi>U10",
+      "U10.dN_mod_all>U76"
+     ],
+     "gain": -1.5,
+     "winding": 1,
+     "lights": [
+      "U76:cmb_spectra"
+     ]
+    },
+    {
+     "path": [
+      "U10b<H_INF",
+      "U10b.Gphi>U10",
+      "U10.dN_mod>U24"
+     ],
+     "gain": -1.0,
+     "winding": 1,
+     "lights": [
+      "U24:Neff",
+      "U24:decoupling"
+     ]
+    },
+    {
+     "path": [
+      "U10b<H_INF",
+      "U10b.Gphi>U10",
+      "U10.dN_mod>U19"
+     ],
+     "gain": -1.0,
+     "winding": 1,
+     "lights": [
+      "U19:DH19",
+      "U19:Yp19"
+     ]
+    },
+    {
+     "path": [
+      "U10b<H_INF",
+      "U10b.Gphi>U10",
+      "U10.dN_mod_all>U76"
+     ],
+     "gain": -1.0,
+     "winding": 1,
+     "lights": [
+      "U76:cmb_spectra"
+     ]
+    },
+    {
+     "path": [
+      "U10b<M_P",
+      "U10b.Gphi>U10",
+      "U10.dN_mod>U24"
+     ],
+     "gain": 1.0,
+     "winding": 2,
+     "lights": [
+      "U24:Neff",
+      "U24:decoupling"
+     ]
+    },
+    {
+     "path": [
+      "U10b<M_P",
+      "U10b.Gphi>U10",
+      "U10.dN_mod>U19"
+     ],
+     "gain": 1.0,
+     "winding": 2,
+     "lights": [
+      "U19:DH19",
+      "U19:Yp19"
+     ]
+    },
+    {
+     "path": [
+      "U10b<M_P",
+      "U10b.Gphi>U10",
+      "U10.dN_mod_all>U76"
+     ],
+     "gain": 1.0,
+     "winding": 2,
+     "lights": [
+      "U76:cmb_spectra"
+     ]
+    }
+   ],
+   "loops": []
+  },
+  "U10c": {
+   "summary": {
+    "reach_units": 4,
+    "reach_lights": 5,
+    "drive": 6.572487,
+    "reversed_share": 0.0,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [
+    {
+     "path": [
+      "U10c<delta",
+      "U10c.r_mod>U10",
+      "U10.dN_mod>U24"
+     ],
+     "gain": 2.190829,
+     "winding": 0,
+     "lights": [
+      "U24:Neff",
+      "U24:decoupling"
+     ]
+    },
+    {
+     "path": [
+      "U10c<delta",
+      "U10c.r_mod>U10",
+      "U10.dN_mod>U19"
+     ],
+     "gain": 2.190829,
+     "winding": 0,
+     "lights": [
+      "U19:DH19",
+      "U19:Yp19"
+     ]
+    },
+    {
+     "path": [
+      "U10c<delta",
+      "U10c.r_mod>U10",
+      "U10.dN_mod_all>U76"
+     ],
+     "gain": 2.190829,
+     "winding": 0,
+     "lights": [
+      "U76:cmb_spectra"
+     ]
+    }
+   ],
+   "loops": []
+  },
+  "U10": {
+   "summary": {
+    "reach_units": 3,
+    "reach_lights": 5,
+    "drive": 6.0,
+    "reversed_share": 0.333,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [
+    {
+     "path": [
+      "U10<r_mod",
+      "U10.dN_mod>U24"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U24:Neff",
+      "U24:decoupling"
+     ]
+    },
+    {
+     "path": [
+      "U10<r_mod",
+      "U10.dN_mod>U19"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U19:DH19",
+      "U19:Yp19"
+     ]
+    },
+    {
+     "path": [
+      "U10<r_mod",
+      "U10.dN_mod_all>U76"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U76:cmb_spectra"
+     ]
+    },
+    {
+     "path": [
+      "U10<Ginf",
+      "U10.dN_mod>U24"
+     ],
+     "gain": 0.5,
+     "winding": 0,
+     "lights": [
+      "U24:Neff",
+      "U24:decoupling"
+     ]
+    },
+    {
+     "path": [
+      "U10<Ginf",
+      "U10.dN_mod>U19"
+     ],
+     "gain": 0.5,
+     "winding": 0,
+     "lights": [
+      "U19:DH19",
+      "U19:Yp19"
+     ]
+    },
+    {
+     "path": [
+      "U10<Ginf",
+      "U10.dN_mod_all>U76"
+     ],
+     "gain": 0.5,
+     "winding": 0,
+     "lights": [
+      "U76:cmb_spectra"
+     ]
+    },
+    {
+     "path": [
+      "U10<Gphi",
+      "U10.dN_mod>U24"
+     ],
+     "gain": -0.5,
+     "winding": 1,
+     "lights": [
+      "U24:Neff",
+      "U24:decoupling"
+     ]
+    },
+    {
+     "path": [
+      "U10<Gphi",
+      "U10.dN_mod>U19"
+     ],
+     "gain": -0.5,
+     "winding": 1,
+     "lights": [
+      "U19:DH19",
+      "U19:Yp19"
+     ]
+    },
+    {
+     "path": [
+      "U10<Gphi",
+      "U10.dN_mod_all>U76"
+     ],
+     "gain": -0.5,
+     "winding": 1,
+     "lights": [
+      "U76:cmb_spectra"
+     ]
+    }
+   ],
+   "loops": []
+  },
+  "U11": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U12": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U12h": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U13": {
+   "summary": {
+    "reach_units": 7,
+    "reach_lights": 13,
+    "drive": 70.614894,
+    "reversed_share": 0.667,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [
+    {
+     "path": [
+      "U13<seq_power",
+      "U13.M_S>U67"
+     ],
+     "gain": -8.337842,
+     "winding": 1,
+     "lights": [
+      "U67:Bsmumu",
+      "U67:bsgamma"
+     ]
+    },
+    {
+     "path": [
+      "U13<seq_power",
+      "U13.M_S>U75"
+     ],
+     "gain": -8.337842,
+     "winding": 1,
+     "lights": [
+      "U75:higgs_couplings"
+     ]
+    },
+    {
+     "path": [
+      "U13<seq_power",
+      "U13.M_S>U66"
+     ],
+     "gain": -8.337842,
+     "winding": 1,
+     "lights": [
+      "U66:EW_precision",
+      "U66:MW"
+     ]
+    },
+    {
+     "path": [
+      "U13<seq_power",
+      "U13.M_S>U23"
+     ],
+     "gain": -8.337842,
+     "winding": 1,
+     "lights": [
+      "U23:gluino"
+     ]
+    },
+    {
+     "path": [
+      "U13<seq_power",
+      "U13.M_S>U24"
+     ],
+     "gain": -8.337842,
+     "winding": 1,
+     "lights": [
+      "U24:Neff",
+      "U24:decoupling"
+     ]
+    },
+    {
+     "path": [
+      "U13<seq_power",
+      "U13.M_S>U25"
+     ],
+     "gain": -8.337842,
+     "winding": 1,
+     "lights": [
+      "U25:visible"
+     ]
+    },
+    {
+     "path": [
+      "U13<seq_power",
+      "U13.M_S>U26"
+     ],
+     "gain": -8.337842,
+     "winding": 1,
+     "lights": [
+      "U26:FW",
+      "U26:decoupling_assumption",
+      "U26:sequestering",
+      "U26:tadpole_room"
+     ]
+    },
+    {
+     "path": [
+      "U13<m32",
+      "U13.M_S>U67"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U67:Bsmumu",
+      "U67:bsgamma"
+     ]
+    },
+    {
+     "path": [
+      "U13<m32",
+      "U13.M_S>U75"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U75:higgs_couplings"
+     ]
+    },
+    {
+     "path": [
+      "U13<m32",
+      "U13.M_S>U66"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U66:EW_precision",
+      "U66:MW"
+     ]
+    },
+    {
+     "path": [
+      "U13<m32",
+      "U13.M_S>U23"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U23:gluino"
+     ]
+    },
+    {
+     "path": [
+      "U13<m32",
+      "U13.M_S>U24"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U24:Neff",
+      "U24:decoupling"
+     ]
+    },
+    {
+     "path": [
+      "U13<m32",
+      "U13.M_S>U25"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U25:visible"
+     ]
+    },
+    {
+     "path": [
+      "U13<m32",
+      "U13.M_S>U26"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U26:FW",
+      "U26:decoupling_assumption",
+      "U26:sequestering",
+      "U26:tadpole_room"
+     ]
+    },
+    {
+     "path": [
+      "U13<Vol",
+      "U13.M_S>U67"
+     ],
+     "gain": -0.75,
+     "winding": 1,
+     "lights": [
+      "U67:Bsmumu",
+      "U67:bsgamma"
+     ]
+    },
+    {
+     "path": [
+      "U13<Vol",
+      "U13.M_S>U75"
+     ],
+     "gain": -0.75,
+     "winding": 1,
+     "lights": [
+      "U75:higgs_couplings"
+     ]
+    },
+    {
+     "path": [
+      "U13<Vol",
+      "U13.M_S>U66"
+     ],
+     "gain": -0.75,
+     "winding": 1,
+     "lights": [
+      "U66:EW_precision",
+      "U66:MW"
+     ]
+    },
+    {
+     "path": [
+      "U13<Vol",
+      "U13.M_S>U23"
+     ],
+     "gain": -0.75,
+     "winding": 1,
+     "lights": [
+      "U23:gluino"
+     ]
+    },
+    {
+     "path": [
+      "U13<Vol",
+      "U13.M_S>U24"
+     ],
+     "gain": -0.75,
+     "winding": 1,
+     "lights": [
+      "U24:Neff",
+      "U24:decoupling"
+     ]
+    },
+    {
+     "path": [
+      "U13<Vol",
+      "U13.M_S>U25"
+     ],
+     "gain": -0.75,
+     "winding": 1,
+     "lights": [
+      "U25:visible"
+     ]
+    }
+   ],
+   "loops": []
+  },
+  "U13w0": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U12t": {
+   "summary": {
+    "reach_units": 1,
+    "reach_lights": 1,
+    "drive": 22.465109,
+    "reversed_share": 0.5,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [
+    {
+     "path": [
+      "U12t<seq_power",
+      "U12t.mA>U13w"
+     ],
+     "gain": -8.374852,
+     "winding": 1,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<seq_power",
+      "U12t.mu_h>U13w"
+     ],
+     "gain": -8.337842,
+     "winding": 1,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<m32",
+      "U12t.mA>U13w"
+     ],
+     "gain": 1.004439,
+     "winding": 0,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<m32",
+      "U12t.mu_h>U13w"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<mu_ratio",
+      "U12t.mu_h>U13w"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<Vol",
+      "U12t.mA>U13w"
+     ],
+     "gain": -0.75111,
+     "winding": 1,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<Vol",
+      "U12t.mu_h>U13w"
+     ],
+     "gain": -0.75,
+     "winding": 1,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<mu_ratio",
+      "U12t.mA>U13w"
+     ],
+     "gain": 0.607815,
+     "winding": 0,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<yt_hi",
+      "U12t.tanb>U13w"
+     ],
+     "gain": 0.271666,
+     "winding": 0,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<mu_ratio",
+      "U12t.tanb>U13w"
+     ],
+     "gain": -0.147485,
+     "winding": 1,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<yt_hi",
+      "U12t.mA>U13w"
+     ],
+     "gain": -0.119589,
+     "winding": 1,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<seq_power",
+      "U12t.tanb>U13w"
+     ],
+     "gain": 0.084075,
+     "winding": 0,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<m32",
+      "U12t.tanb>U13w"
+     ],
+     "gain": -0.010084,
+     "winding": 1,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<gs_m",
+      "U12t.tanb>U13w"
+     ],
+     "gain": 0.002521,
+     "winding": 0,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<Vol",
+      "U12t.tanb>U13w"
+     ],
+     "gain": 0.002521,
+     "winding": 0,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U12t<gs_m",
+      "U12t.mA>U13w"
+     ],
+     "gain": -0.00111,
+     "winding": 1,
+     "lights": [
+      "U13w:wino"
+     ]
+    }
+   ],
+   "loops": []
+  },
+  "U13s": {
+   "summary": {
+    "reach_units": 2,
+    "reach_lights": 2,
+    "drive": 10.730146,
+    "reversed_share": 0.4,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [
+    {
+     "path": [
+      "U13s<a_s",
+      "U13s.M_dil>U13w"
+     ],
+     "gain": -1.5,
+     "winding": 1,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U13s<a_s",
+      "U13s.M_dil>U23"
+     ],
+     "gain": -1.5,
+     "winding": 1,
+     "lights": [
+      "U23:gluino"
+     ]
+    },
+    {
+     "path": [
+      "U13s<m32",
+      "U13s.M_dil>U13w"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U13s<m32",
+      "U13s.M_dil>U23"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U23:gluino"
+     ]
+    },
+    {
+     "path": [
+      "U13s<omega_p",
+      "U13s.M_dil>U13w"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U13s<omega_p",
+      "U13s.M_dil>U23"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U23:gluino"
+     ]
+    },
+    {
+     "path": [
+      "U13s<phi_dil",
+      "U13s.M_dil>U13w"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U13s<phi_dil",
+      "U13s.M_dil>U23"
+     ],
+     "gain": 1.0,
+     "winding": 0,
+     "lights": [
+      "U23:gluino"
+     ]
+    },
+    {
+     "path": [
+      "U13s<Vol",
+      "U13s.M_dil>U13w"
+     ],
+     "gain": -0.865073,
+     "winding": 1,
+     "lights": [
+      "U13w:wino"
+     ]
+    },
+    {
+     "path": [
+      "U13s<Vol",
+      "U13s.M_dil>U23"
+     ],
+     "gain": -0.865073,
+     "winding": 1,
+     "lights": [
+      "U23:gluino"
+     ]
+    }
+   ],
+   "loops": []
+  },
+  "U13w": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U14": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U23": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U24": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U25": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U26": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U15": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U16": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U22": {
+   "summary": {
+    "reach_units": 1,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": 0.5,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U17": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U18": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U19": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  },
+  "U20": {
+   "summary": {
+    "reach_units": 0,
+    "reach_lights": 0,
+    "drive": 0,
+    "reversed_share": null,
+    "loops": 0,
+    "runaway_loops": 0
+   },
+   "top": [],
+   "loops": []
+  }
+ },
+ "gears": {
+  "W0": {
+   "Vol": 1.0,
+   "alpha_G_inv": -0.015355,
+   "M_PS": -0.5,
+   "M_s_in": -0.5,
+   "sin2w_pred": 0.006059,
+   "a23_split": 0.207179,
+   "dD_p": -0.75,
+   "dD_e": -0.75,
+   "kappa_D": 0.75,
+   "W0_m": 1.0,
+   "yt_hi": 0.015858,
+   "alphaEM_inv_MZ": -0.006059,
+   "hyperD7_dev": 0.080953,
+   "W0": 1.0,
+   "dD_h": -0.75,
+   "LamD_ratio": -0.272727,
+   "mnu1_pred_eV": 0.515355,
+   "T_d_moduli": -0.75
+  },
+  "g_s": {
+   "Vol": -12.103861,
+   "m32": 12.603861,
+   "alpha_G_inv": 0.41971,
+   "M_PS": 6.30193,
+   "M_s_in": 6.30193,
+   "sin2w_pred": -0.084905,
+   "a23_split": -2.566786,
+   "dD_p": 21.681756,
+   "dD_e": 21.681756,
+   "kappa_D": -21.681756,
+   "gs_m": 1.0,
+   "yt_hi": -0.458441,
+   "alphaEM_inv_MZ": 0.084905,
+   "hyperD7_dev": 0.449214,
+   "dD_h": 21.681756,
+   "LamD_ratio": 7.884275,
+   "mnu1_pred_eV": 5.632221,
+   "T_d_moduli": 27.983686
+  },
+  "p": {
+   "seq_power": 1.0,
+   "alpha_G_inv": -0.153951,
+   "visible_p": 1.0,
+   "sin2w_pred": 0.00486,
+   "a23_split": -0.066655,
+   "dD_p": -8.337842,
+   "dD_e": -8.337842,
+   "kappa_D": 8.337842,
+   "yt_hi": 0.176296,
+   "alphaEM_inv_MZ": -0.00486,
+   "hyperD7_dev": 0.064924,
+   "dD_h": -8.337842,
+   "LamD_ratio": -3.031942,
+   "mnu1_pred_eV": 0.153951
+  }
+ },
+ "shared": {
+  "U1": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U3": {
+   "access_points": 2,
+   "neighbours": 30,
+   "counter_share": 0.188,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "Vol",
+    "gain": 12.1039
+   }
+  },
+  "U30": {
+   "access_points": 2,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U31": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U32": {
+   "access_points": 1,
+   "neighbours": 6,
+   "counter_share": 0.833,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "M_PS",
+    "gain": -25.2077
+   }
+  },
+  "U33": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U34": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U35": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U36": {
+   "access_points": 4,
+   "neighbours": 6,
+   "counter_share": 0.333,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "M_PS",
+    "gain": 12.6039
+   }
+  },
+  "U37": {
+   "access_points": 4,
+   "neighbours": 32,
+   "counter_share": 0.714,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "Vol",
+    "gain": -20.1731
+   }
+  },
+  "U38": {
+   "access_points": 5,
+   "neighbours": 32,
+   "counter_share": 0.183,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 25.2077
+   }
+  },
+  "U39": {
+   "access_points": 4,
+   "neighbours": 31,
+   "counter_share": 0.5,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 37.8116
+   }
+  },
+  "U40": {
+   "access_points": 4,
+   "neighbours": 38,
+   "counter_share": 0.222,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 12.6039
+   }
+  },
+  "U43": {
+   "access_points": 5,
+   "neighbours": 34,
+   "counter_share": 0.908,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": -50.4154
+   }
+  },
+  "U44": {
+   "access_points": 6,
+   "neighbours": 41,
+   "counter_share": 0.171,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "M_s_in",
+    "gain": 1.1323
+   }
+  },
+  "U45": {
+   "access_points": 4,
+   "neighbours": 32,
+   "counter_share": 0.318,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "gs_m",
+    "gain": -12.1039
+   }
+  },
+  "U46": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U47": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U48": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U49": {
+   "access_points": 1,
+   "neighbours": 7,
+   "counter_share": 0.429,
+   "centre_gear": null
+  },
+  "U50": {
+   "access_points": 1,
+   "neighbours": 7,
+   "counter_share": 0.714,
+   "centre_gear": null
+  },
+  "U58": {
+   "access_points": 1,
+   "neighbours": 7,
+   "counter_share": 0.714,
+   "centre_gear": null
+  },
+  "U59": {
+   "access_points": 1,
+   "neighbours": 7,
+   "counter_share": 0.429,
+   "centre_gear": null
+  },
+  "U60": {
+   "access_points": 2,
+   "neighbours": 30,
+   "counter_share": 0.137,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 18.9058
+   }
+  },
+  "U61": {
+   "access_points": 2,
+   "neighbours": 30,
+   "counter_share": 0.137,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 18.9058
+   }
+  },
+  "U62": {
+   "access_points": 1,
+   "neighbours": 7,
+   "counter_share": 0.429,
+   "centre_gear": null
+  },
+  "U83": {
+   "access_points": 4,
+   "neighbours": 12,
+   "counter_share": 0.538,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "dD_h",
+    "gain": -107.5394
+   }
+  },
+  "U84": {
+   "access_points": 2,
+   "neighbours": 34,
+   "counter_share": 0.75,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "M_s_in",
+    "gain": 6.8425
+   }
+  },
+  "U85": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U86": {
+   "access_points": 4,
+   "neighbours": 32,
+   "counter_share": 0.225,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 50.4154
+   }
+  },
+  "U87": {
+   "access_points": 1,
+   "neighbours": 12,
+   "counter_share": 0.667,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "gs_m",
+    "gain": -1.0
+   }
+  },
+  "U65": {
+   "access_points": 4,
+   "neighbours": 32,
+   "counter_share": 0.231,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 50.4154
+   }
+  },
+  "U69": {
+   "access_points": 1,
+   "neighbours": 4,
+   "counter_share": 0.25,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "dD_p",
+    "gain": 122.1819
+   }
+  },
+  "U72": {
+   "access_points": 4,
+   "neighbours": 8,
+   "counter_share": 0.429,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "dD_e",
+    "gain": 20.5293
+   }
+  },
+  "U68": {
+   "access_points": 3,
+   "neighbours": 6,
+   "counter_share": 0.4,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "dD_p",
+    "gain": 20.5293
+   }
+  },
+  "U67": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U75": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U77": {
+   "access_points": 5,
+   "neighbours": 12,
+   "counter_share": 0.385,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "T_d_moduli",
+    "gain": -27.8405
+   }
+  },
+  "U79": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U80": {
+   "access_points": 5,
+   "neighbours": 30,
+   "counter_share": 0.51,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 12.6039
+   }
+  },
+  "U82": {
+   "access_points": 2,
+   "neighbours": 12,
+   "counter_share": 0.667,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "gs_m",
+    "gain": -1.0
+   }
+  },
+  "U81": {
+   "access_points": 2,
+   "neighbours": 6,
+   "counter_share": 0.714,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "dD_e",
+    "gain": 21.6818
+   }
+  },
+  "U76": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U66": {
+   "access_points": 1,
+   "neighbours": 2,
+   "counter_share": 1.0,
+   "centre_gear": null
+  },
+  "U70": {
+   "access_points": 1,
+   "neighbours": 6,
+   "counter_share": 0.333,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "M_s_in",
+    "gain": 6.3019
+   }
+  },
+  "U73": {
+   "access_points": 1,
+   "neighbours": 6,
+   "counter_share": 0.333,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "M_s_in",
+    "gain": 6.3019
+   }
+  },
+  "U74": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U64": {
+   "access_points": 5,
+   "neighbours": 7,
+   "counter_share": 0.556,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "dD_e",
+    "gain": -34.7386
+   }
+  },
+  "U63": {
+   "access_points": 2,
+   "neighbours": 7,
+   "counter_share": 0.714,
+   "centre_gear": null
+  },
+  "U51": {
+   "access_points": 1,
+   "neighbours": 7,
+   "counter_share": 0.429,
+   "centre_gear": null
+  },
+  "U52": {
+   "access_points": 2,
+   "neighbours": 30,
+   "counter_share": 0.137,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 12.6039
+   }
+  },
+  "U54": {
+   "access_points": 4,
+   "neighbours": 30,
+   "counter_share": 0.136,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 12.6039
+   }
+  },
+  "U55": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U56": {
+   "access_points": 5,
+   "neighbours": 8,
+   "counter_share": 0.385,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "dD_e",
+    "gain": -21.6829
+   }
+  },
+  "U57": {
+   "access_points": 4,
+   "neighbours": 8,
+   "counter_share": 0.643,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "dD_p",
+    "gain": -64.6256
+   }
+  },
+  "U53": {
+   "access_points": 1,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "sin2w_pred",
+    "gain": -0.8013
+   }
+  },
+  "U42": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U41": {
+   "access_points": 1,
+   "neighbours": 6,
+   "counter_share": 0.833,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "M_s_in",
+    "gain": -3.6761
+   }
+  },
+  "U29": {
+   "access_points": 3,
+   "neighbours": 10,
+   "counter_share": 0.25,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "M_PS",
+    "gain": 0.9073
+   }
+  },
+  "U28": {
+   "access_points": 2,
+   "neighbours": 10,
+   "counter_share": 0.25,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "M_PS",
+    "gain": 25.2077
+   }
+  },
+  "U27": {
+   "access_points": 3,
+   "neighbours": 1,
+   "counter_share": 0.0,
+   "centre_gear": null
+  },
+  "U4": {
+   "access_points": 1,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U5": {
+   "access_points": 2,
+   "neighbours": 30,
+   "counter_share": 0.137,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 12.6039
+   }
+  },
+  "U5h": {
+   "access_points": 1,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U6": {
+   "access_points": 3,
+   "neighbours": 34,
+   "counter_share": 0.14,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 12.6039
+   }
+  },
+  "U7": {
+   "access_points": 2,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U8": {
+   "access_points": 2,
+   "neighbours": 30,
+   "counter_share": 0.2,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "Vol",
+    "gain": 0.689
+   }
+  },
+  "U9": {
+   "access_points": 4,
+   "neighbours": 31,
+   "counter_share": 0.5,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 12.6039
+   }
+  },
+  "U9w": {
+   "access_points": 3,
+   "neighbours": 32,
+   "counter_share": 0.256,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "Vol",
+    "gain": 8.0692
+   }
+  },
+  "U10a": {
+   "access_points": 3,
+   "neighbours": 34,
+   "counter_share": 0.14,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 12.6039
+   }
+  },
+  "U10b": {
+   "access_points": 3,
+   "neighbours": 7,
+   "counter_share": 0.857,
+   "centre_gear": null
+  },
+  "U10c": {
+   "access_points": 1,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U10": {
+   "access_points": 3,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U11": {
+   "access_points": 1,
+   "neighbours": 1,
+   "counter_share": 0.0,
+   "centre_gear": null
+  },
+  "U12": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U12h": {
+   "access_points": 5,
+   "neighbours": 32,
+   "counter_share": 0.181,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "Vol",
+    "gain": 2.7139
+   }
+  },
+  "U13": {
+   "access_points": 6,
+   "neighbours": 30,
+   "counter_share": 0.136,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 12.6039
+   }
+  },
+  "U13w0": {
+   "access_points": 3,
+   "neighbours": 30,
+   "counter_share": 0.136,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 12.6039
+   }
+  },
+  "U12t": {
+   "access_points": 6,
+   "neighbours": 32,
+   "counter_share": 0.181,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 12.6598
+   }
+  },
+  "U13s": {
+   "access_points": 5,
+   "neighbours": 30,
+   "counter_share": 0.137,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 12.6039
+   }
+  },
+  "U13w": {
+   "access_points": 8,
+   "neighbours": 30,
+   "counter_share": 0.133,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "m32",
+    "gain": 12.6039
+   }
+  },
+  "U14": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U23": {
+   "access_points": 5,
+   "neighbours": 34,
+   "counter_share": 0.283,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "Vol",
+    "gain": 24.2077
+   }
+  },
+  "U24": {
+   "access_points": 1,
+   "neighbours": 1,
+   "counter_share": 0.0,
+   "centre_gear": null
+  },
+  "U25": {
+   "access_points": 3,
+   "neighbours": 33,
+   "counter_share": 0.273,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "Vol",
+    "gain": 0.0985
+   }
+  },
+  "U26": {
+   "access_points": 1,
+   "neighbours": 1,
+   "counter_share": 0.0,
+   "centre_gear": null
+  },
+  "U15": {
+   "access_points": 2,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U16": {
+   "access_points": 1,
+   "neighbours": 1,
+   "counter_share": 1.0,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "alpha_G_inv",
+    "gain": -0.2099
+   }
+  },
+  "U22": {
+   "access_points": 3,
+   "neighbours": 32,
+   "counter_share": 0.256,
+   "centre_gear": {
+    "master": "g_s",
+    "via": "Vol",
+    "gain": 8.0692
+   }
+  },
+  "U17": {
+   "access_points": 0,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  },
+  "U18": {
+   "access_points": 2,
+   "neighbours": 7,
+   "counter_share": 0.429,
+   "centre_gear": null
+  },
+  "U19": {
+   "access_points": 1,
+   "neighbours": 1,
+   "counter_share": 0.0,
+   "centre_gear": null
+  },
+  "U20": {
+   "access_points": 2,
+   "neighbours": 0,
+   "counter_share": null,
+   "centre_gear": null
+  }
+ }
+}
