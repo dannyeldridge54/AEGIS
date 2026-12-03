@@ -1,0 +1,760 @@
+{
+ "teeth": {
+  "planted_Lambda": true,
+  "seesaw": {
+   "ok": true,
+   "Lambda": 1210319999999999.8
+  },
+  "planted_order": {
+   "ok": true,
+   "order": 3
+  }
+ },
+ "UFE": {
+  "M_s": 1511515638333299.2,
+  "lights": {
+   "U36:O3_poles": {
+    "cls": "NOT-EFT",
+    "delta": 1.718281828459045,
+    "E_GeV": 1000000000000.0,
+    "Lambda_d6_tree": 762873978366.8901,
+    "Lambda_grid": {
+     "d5_loop": 3685410549.5168757,
+     "d5_tree": 581976706869.3264,
+     "d5_strong": 91902077879183.94,
+     "d6_loop": 60707582306.6351,
+     "d6_tree": 762873978366.8901,
+     "d6_strong": 9586557144208.965,
+     "d8_loop": 246389087231.22278,
+     "d8_tree": 873426572968.1519,
+     "d8_strong": 3096216585481.2163
+    },
+    "law": "CONST",
+    "assumption": "margin read as a log ratio"
+   },
+   "U36:birefringence": {
+    "cls": "STRUCTURE",
+    "why": "discrete light: no margin; recast as a continuous quantity first"
+   },
+   "U39:lvs_barrier": {
+    "cls": "NOT-EFT",
+    "delta": 338.52669399674795,
+    "E_GeV": 1e+16,
+    "Lambda_d6_tree": 543504995310079.4,
+    "Lambda_grid": {
+     "d5_loop": 187062766096.28146,
+     "d5_tree": 29539767992700.938,
+     "d5_strong": 4664733187006715.0,
+     "d6_loop": 43250753299368.266,
+     "d6_tree": 543504995310079.4,
+     "d6_strong": 6829885201822001.0,
+     "d8_loop": 657653049102399.2,
+     "d8_tree": 2331319358882603.5,
+     "d8_strong": 8264311950684099.0
+    },
+    "law": "LAW",
+    "assumption": "margin read as a log ratio"
+   },
+   "U41:leptogenesis": {
+    "cls": "NOT-EFT",
+    "delta": 2357409.358986422,
+    "E_GeV": 100000000000.0,
+    "Lambda_d6_tree": 65130212.9758103,
+    "Lambda_grid": {
+     "d5_loop": 268.6242825628226,
+     "d5_tree": 42419.446422744084,
+     "d5_strong": 6698610.481691028,
+     "d6_loop": 5182897.669864056,
+     "d6_tree": 65130212.9758103,
+     "d6_strong": 818450394.446177,
+     "d8_loop": 719923445.2262307,
+     "d8_tree": 2552062165.696798,
+     "d8_strong": 9046824826.679121
+    },
+    "law": "LAW",
+    "assumption": "margin read as a log ratio"
+   },
+   "U42:CKM": {
+    "cls": "EFT-WINDOW",
+    "delta": 0.21323778370756585,
+    "E_GeV": 100.0,
+    "Lambda_d6_tree": 216.55485263176334,
+    "Lambda_grid": {
+     "d5_loop": 2.969724158421473,
+     "d5_tree": 468.96004198364733,
+     "d5_strong": 74055.2015087497,
+     "d6_loop": 17.232887623441037,
+     "d6_tree": 216.55485263176334,
+     "d6_strong": 2721.3085365086718,
+     "d8_loop": 41.51251332242007,
+     "d8_tree": 147.15802819817998,
+     "d8_strong": 521.6616275430533
+    },
+    "law": "CONST",
+    "assumption": "margin read as a log ratio"
+   },
+   "U42:PMNS": {
+    "cls": "NOT-EFT",
+    "delta": 3.0765518512161476,
+    "E_GeV": 100.0,
+    "Lambda_d6_tree": 57.01221057340028,
+    "Lambda_grid": {
+     "d5_loop": 0.20583348774514793,
+     "d5_tree": 32.50392154465735,
+     "d5_strong": 5132.8135540770145,
+     "d6_loop": 4.536887564676338,
+     "d6_tree": 57.01221057340028,
+     "d6_strong": 716.4365676092347,
+     "d8_loop": 21.299970809079383,
+     "d8_tree": 75.50643056945566,
+     "d8_strong": 267.6633272619233
+    },
+    "law": "CONST",
+    "assumption": "margin read as a log ratio"
+   },
+   "U42:down_masses": {
+    "cls": "EFT-WINDOW",
+    "delta": 0.5046383367158565,
+    "E_GeV": 100.0,
+    "Lambda_d6_tree": 140.76992521531744,
+    "Lambda_grid": {
+     "d5_loop": 1.2548737416300881,
+     "d5_tree": 198.16171845126064,
+     "d5_strong": 31292.444296863876,
+     "d6_loop": 11.202114718347104,
+     "d6_tree": 140.76992521531744,
+     "d6_strong": 1768.9670516113033,
+     "d8_loop": 33.46956037707562,
+     "d8_tree": 118.64650235692471,
+     "d8_strong": 420.59089999800324
+    },
+    "law": "CONST",
+    "assumption": "margin read as a log ratio"
+   },
+   "U42:lepton_masses": {
+    "cls": "NOT-EFT",
+    "delta": 1.4131817896188479,
+    "E_GeV": 100.0,
+    "Lambda_d6_tree": 84.12033310772739,
+    "Lambda_grid": {
+     "d5_loop": 0.448107527578181,
+     "d5_tree": 70.76230442155018,
+     "d5_strong": 11174.335218402506,
+     "d6_loop": 6.694083414315817,
+     "d6_tree": 84.12033310772739,
+     "d6_strong": 1057.0872820350505,
+     "d8_loop": 25.87292680451096,
+     "d8_tree": 91.71713749770399,
+     "d8_strong": 325.12878710367227
+    },
+    "law": "CONST",
+    "assumption": "margin read as a log ratio"
+   },
+   "U42:nu_split": {
+    "cls": "EFT-WINDOW",
+    "delta": 0.7447963660283088,
+    "E_GeV": 100.0,
+    "Lambda_d6_tree": 115.87272634388579,
+    "Lambda_grid": {
+     "d5_loop": 0.8502423301841697,
+     "d5_tree": 134.26488710365047,
+     "d5_strong": 21202.261130719267,
+     "d6_loop": 9.220858583581954,
+     "d6_tree": 115.87272634388579,
+     "d6_strong": 1456.0996233334884,
+     "d8_loop": 30.365866665685594,
+     "d8_tree": 107.64419461535573,
+     "d8_strong": 381.58873454722016
+    },
+    "law": "CONST",
+    "assumption": "margin read as a log ratio"
+   },
+   "U42:up_masses": {
+    "cls": "NOT-EFT",
+    "delta": 1.2915489257702477,
+    "E_GeV": 100.0,
+    "Lambda_d6_tree": 87.9922795389969,
+    "Lambda_grid": {
+     "d5_loop": 0.4903084855162975,
+     "d5_tree": 77.42641258468971,
+     "d5_strong": 12226.688998502626,
+     "d6_loop": 7.002203121277599,
+     "d6_tree": 87.9922795389969,
+     "d6_strong": 1105.7435958893284,
+     "d8_loop": 26.461676290963883,
+     "d8_tree": 93.80420008666825,
+     "d8_strong": 332.52723134945336
+    },
+    "law": "CONST",
+    "assumption": "margin read as a log ratio"
+   },
+   "U43:neutron_lifetime_beam": {
+    "cls": "TENSION",
+    "sigma": 2.6237838498455774,
+    "E_GeV": 0.1,
+    "why": "pull: standard tension in sigma (relative error of the datum not carried)"
+   },
+   "U44:BBN_elements_Li7H": {
+    "cls": "TENSION",
+    "sigma": 7.800000000000001,
+    "E_GeV": 0.001,
+    "why": "pull: standard tension in sigma (relative error of the datum not carried)"
+   },
+   "U44:dark_energy_Omega_Lambda": {
+    "cls": "STRUCTURE",
+    "why": "discrete light: no margin; recast as a continuous quantity first"
+   },
+   "U48:extra_radiation": {
+    "cls": "TENSION",
+    "sigma": 21.325511162306803,
+    "E_GeV": 1e-09,
+    "why": "pull: standard tension in sigma (relative error of the datum not carried)"
+   },
+   "U48:lensing_S8_DES": {
+    "cls": "TENSION",
+    "sigma": 3.58333289223961,
+    "E_GeV": 1e-09,
+    "why": "pull: standard tension in sigma (relative error of the datum not carried)"
+   },
+   "U50:sound": {
+    "cls": "EFT-WINDOW",
+    "delta": 0.23285151077361688,
+    "E_GeV": 1e-12,
+    "Lambda_d6_tree": 2.072337424281631e-12,
+    "Lambda_grid": {
+     "d5_loop": 2.719576075159234e-14,
+     "d5_tree": 4.294582400078224e-12,
+     "d5_strong": 6.781732697064471e-10,
+     "d6_loop": 1.6491137241437395e-13,
+     "d6_tree": 2.072337424281631e-12,
+     "d6_strong": 2.6041760111529463e-11,
+     "d8_loop": 4.060928125618255e-13,
+     "d8_tree": 1.4395615389005192e-12,
+     "d8_strong": 5.103112786479392e-12
+    },
+    "law": "CONST",
+    "assumption": "margin read as a log ratio"
+   },
+   "U53:hypercharge_D7": {
+    "cls": "SUB-STRING",
+    "delta": 0.935276843847084,
+    "E_GeV": 1e+16,
+    "Lambda_d6_tree": 1.0340223096545018e+16,
+    "Lambda_grid": {
+     "d5_loop": 67708016287437.08,
+     "d5_tree": 1.0692021368632302e+16,
+     "d5_strong": 1.6884163385023176e+18,
+     "d6_loop": 822848809244062.1,
+     "d6_tree": 1.0340223096545018e+16,
+     "d6_strong": 1.2993907566634131e+17,
+     "d8_loop": 2868534136530471.5,
+     "d8_tree": 1.0168688753494728e+16,
+     "d8_strong": 3.604706307958269e+16
+    },
+    "law": "LAW",
+    "assumption": "margin read as a log ratio"
+   },
+   "U53:sin2w": {
+    "cls": "NOT-EFT",
+    "delta": 2.951250958674054,
+    "E_GeV": 1e+16,
+    "Lambda_d6_tree": 5820991021564820.0,
+    "Lambda_grid": {
+     "d5_loop": 21457253437000.92,
+     "d5_tree": 3388393647313825.0,
+     "d5_strong": 5.35073677666428e+17,
+     "d6_loop": 463219747387791.3,
+     "d6_tree": 5820991021564820.0,
+     "d6_strong": 7.314873051984074e+16,
+     "d8_loop": 2152254044920792.8,
+     "d8_tree": 7629541940093665.0,
+     "d8_strong": 2.7046021984728316e+16
+    },
+    "law": "LAW",
+    "assumption": "margin read as a log ratio"
+   },
+   "U55:knob_down": {
+    "cls": "STRUCTURE",
+    "why": "discrete light: no margin; recast as a continuous quantity first"
+   },
+   "U55:knob_lepton": {
+    "cls": "STRUCTURE",
+    "why": "discrete light: no margin; recast as a continuous quantity first"
+   },
+   "U55:knob_up": {
+    "cls": "STRUCTURE",
+    "why": "discrete light: no margin; recast as a continuous quantity first"
+   },
+   "U58:drift": {
+    "cls": "EFT-WINDOW",
+    "delta": 0.8228095474286539,
+    "E_GeV": 1e-13,
+    "Lambda_d6_tree": 1.1024282632153102e-13,
+    "Lambda_grid": {
+     "d5_loop": 7.69628159692108e-16,
+     "d5_tree": 1.2153480755359253e-13,
+     "d5_strong": 1.919200754426376e-11,
+     "d6_loop": 8.772845374746485e-15,
+     "d6_tree": 1.1024282632153102e-13,
+     "d6_strong": 1.3853522131307892e-12,
+     "d8_loop": 2.961898947423171e-14,
+     "d8_tree": 1.0499658390706386e-13,
+     "d8_strong": 3.7220319895599896e-13
+    },
+    "law": "CONST",
+    "assumption": "margin read as a log ratio"
+   },
+   "U59:coupled": {
+    "cls": "EFT-WINDOW",
+    "delta": 0.7945737434854176,
+    "E_GeV": 1e-13,
+    "Lambda_d6_tree": 1.1218450993146672e-13,
+    "Lambda_grid": {
+     "d5_loop": 7.969775026630148e-16,
+     "d5_tree": 1.2585364268563355e-13,
+     "d5_strong": 1.9874010651892103e-11,
+     "d6_loop": 8.927359646967377e-15,
+     "d6_tree": 1.1218450993146672e-13,
+     "d6_strong": 1.4097521289890681e-12,
+     "d8_loop": 2.98786874660976e-14,
+     "d8_tree": 1.0591718931857413e-13,
+     "d8_strong": 3.754666601695906e-13
+    },
+    "law": "CONST",
+    "assumption": "margin read as a log ratio"
+   },
+   "U60:moduli_axionDR": {
+    "cls": "TENSION",
+    "sigma": 21.185168305163945,
+    "E_GeV": 2000000.0,
+    "why": "pull: standard tension in sigma (relative error of the datum not carried)"
+   },
+   "U61:IGMF": {
+    "cls": "NOT-EFT",
+    "delta": 1.718281828459045,
+    "E_GeV": 1e-13,
+    "Lambda_d6_tree": 7.628739783668902e-14,
+    "Lambda_grid": {
+     "d5_loop": 3.6854105495168757e-16,
+     "d5_tree": 5.819767068693265e-14,
+     "d5_strong": 9.190207787918394e-12,
+     "d6_loop": 6.0707582306635105e-15,
+     "d6_tree": 7.628739783668902e-14,
+     "d6_strong": 9.586557144208964e-13,
+     "d8_loop": 2.4638908723122277e-14,
+     "d8_tree": 8.734265729681519e-14,
+     "d8_strong": 3.0962165854812165e-13
+    },
+    "law": "CONST",
+    "assumption": "margin read as a log ratio"
+   },
+   "U62:desi_dark_energy": {
+    "cls": "EFT-WINDOW",
+    "delta": 0.9484245107061104,
+    "E_GeV": 1e-13,
+    "Lambda_d6_tree": 1.0268301579822652e-13,
+    "Lambda_grid": {
+     "d5_loop": 6.676940448250809e-16,
+     "d5_tree": 1.0543801733418839e-13,
+     "d5_strong": 1.6650104318778264e-11,
+     "d6_loop": 8.171254767935467e-15,
+     "d6_tree": 1.0268301579822652e-13,
+     "d6_strong": 1.2903528323206125e-12,
+     "d8_loop": 2.858540671030494e-14,
+     "d8_tree": 1.0133262840676074e-13,
+     "d8_strong": 3.592148148838815e-13
+    },
+    "law": "CONST",
+    "assumption": "margin read as a log ratio"
+   },
+   "U63:scalar_axion": {
+    "cls": "STRUCTURE",
+    "why": "discrete light: no margin; recast as a continuous quantity first"
+   },
+   "U76:cmb_spectra": {
+    "cls": "STRUCTURE",
+    "why": "discrete light: no margin; recast as a continuous quantity first"
+   },
+   "U82:vac_budget": {
+    "cls": "NOT-EFT",
+    "delta": 4.030619785870213,
+    "E_GeV": 1000000000000000.0,
+    "Lambda_d6_tree": 498097180924417.2,
+    "Lambda_grid": {
+     "d5_loop": 1571116680329.3267,
+     "d5_tree": 248100801644851.6,
+     "d5_strong": 3.91785082212452e+16,
+     "d6_loop": 39637314242129.56,
+     "d6_tree": 498097180924417.2,
+     "d6_strong": 6259273777463741.0,
+     "d8_loop": 199091220906722.97,
+     "d8_tree": 705760002355203.8,
+     "d8_strong": 2501854067979133.5
+    },
+    "law": "LAW",
+    "assumption": "margin read as a log ratio"
+   },
+   "U82:vac_point": {
+    "cls": "NOT-EFT",
+    "delta": 1.718281828459045,
+    "E_GeV": 1000000000000000.0,
+    "Lambda_d6_tree": 762873978366890.2,
+    "Lambda_grid": {
+     "d5_loop": 3685410549516.8755,
+     "d5_tree": 581976706869326.5,
+     "d5_strong": 9.190207787918394e+16,
+     "d6_loop": 60707582306635.1,
+     "d6_tree": 762873978366890.2,
+     "d6_strong": 9586557144208964.0,
+     "d8_loop": 246389087231222.78,
+     "d8_tree": 873426572968151.9,
+     "d8_strong": 3096216585481216.5
+    },
+    "law": "CONST",
+    "assumption": "margin read as a log ratio"
+   },
+   "U83:pi0_BBN": {
+    "cls": "STRUCTURE",
+    "why": "discrete light: no margin; recast as a continuous quantity first"
+   },
+   "U83:relic": {
+    "cls": "STRUCTURE",
+    "why": "discrete light: no margin; recast as a continuous quantity first"
+   },
+   "U83:relic_pion": {
+    "cls": "NOT-EFT",
+    "delta": 21294081674.993126,
+    "E_GeV": 0.001,
+    "Lambda_d6_tree": 6.85283921441036e-09,
+    "Lambda_grid": {
+     "d5_loop": 2.9738657314735574e-16,
+     "d5_tree": 4.69614052985604e-14,
+     "d5_strong": 7.415847878656205e-12,
+     "d6_loop": 5.453316175936948e-10,
+     "d6_tree": 6.85283921441036e-09,
+     "d6_strong": 8.611531732889454e-08,
+     "d8_loop": 7.384657186313355e-07,
+     "d8_tree": 2.61779281349964e-06,
+     "d8_strong": 9.279833906320443e-06
+    },
+    "law": "LAW",
+    "assumption": "margin read as a log ratio"
+   },
+   "U84:nu_osc_scale": {
+    "cls": "STRUCTURE",
+    "why": "discrete light: no margin; recast as a continuous quantity first"
+   },
+   "U86:proton": {
+    "cls": "STRUCTURE",
+    "why": "discrete light: no margin; recast as a continuous quantity first"
+   },
+   "U87:gauge_abs": {
+    "cls": "NOT-EFT",
+    "delta": 3.1531377906038722,
+    "E_GeV": 1000000000000000.0,
+    "Lambda_d6_tree": 563155753152999.0,
+    "Lambda_grid": {
+     "d5_loop": 2008340389220.1392,
+     "d5_tree": 317144402309321.6,
+     "d5_strong": 5.008143662100696e+16,
+     "d6_loop": 44814510922469.516,
+     "d6_tree": 563155753152999.0,
+     "d6_strong": 7076823907729156.0,
+     "d8_loop": 211694380942124.94,
+     "d8_tree": 750437041431857.2,
+     "d8_strong": 2660230047896075.5
+    },
+    "law": "LAW",
+    "assumption": "margin read as a log ratio"
+   }
+  }
+ },
+ "PRIZE": {
+  "YM_h=0.5": {
+   "best": {
+    "order": 4,
+    "coef": [
+     1.0001086476462409,
+     9.829764551210394,
+     -51.78478279533413,
+     285.26316338418934
+    ],
+    "err": [
+     1.637432425893172e-05,
+     0.003971789142306455,
+     0.2759037384657189,
+     5.642284446938552
+    ],
+    "rss": 9.446615211310198e-11,
+    "bic": -218.73113860526854
+   },
+   "all": [
+    {
+     "order": 1,
+     "coef": [
+      1.1133401097990918
+     ],
+     "err": [
+      0.02128455231771957
+     ],
+     "rss": 0.0326183160503334,
+     "bic": -48.38372837582941
+    },
+    {
+     "order": 2,
+     "coef": [
+      1.0081031283618125,
+      8.427593772948793
+     ],
+     "err": [
+      0.0013535352424193677,
+      0.09409678329923644
+     ],
+     "rss": 2.8439576298809123e-05,
+     "bic": -109.59013170227077
+    },
+    {
+     "order": 3,
+     "coef": [
+      1.00086659839065,
+      9.635507010757616,
+      -37.92358110651623
+     ],
+     "err": [
+      0.0001360581163910199,
+      0.020785244678507248,
+      0.6391607560528231
+     ],
+     "rss": 4.838785211397319e-08,
+     "bic": -164.77950086098616
+    },
+    {
+     "order": 4,
+     "coef": [
+      1.0001086476462409,
+      9.829764551210394,
+      -51.78478279533413,
+      285.26316338418934
+     ],
+     "err": [
+      1.637432425893172e-05,
+      0.003971789142306455,
+      0.2759037384657189,
+      5.642284446938552
+     ],
+     "rss": 9.446615211310198e-11,
+     "bic": -218.73113860526854
+    }
+   ],
+   "g_inf": 1.0001086476462409,
+   "g_err": 1.637432425893172e-05,
+   "exact": 1.0,
+   "pass_evidence": false,
+   "label": "toy finite-size scaling (not 4D Yang-Mills)"
+  },
+  "BSD": {
+   "curves": {
+    "32a2 (rank 0): y^2 = x^3 - x": {
+     "known_rank": 0,
+     "r": -4.610375918342498,
+     "r_err": 1.3990017092783722,
+     "order": 4,
+     "all": [
+      {
+       "order": 1,
+       "bic": -2462.02,
+       "r": null
+      },
+      {
+       "order": 2,
+       "bic": -2460.7,
+       "r": -0.04104025647138566
+      },
+      {
+       "order": 3,
+       "bic": -2458.92,
+       "r": 0.34633190226590305
+      },
+      {
+       "order": 4,
+       "bic": -2465.43,
+       "r": -4.610375918342498
+      }
+     ]
+    },
+    "37a1 (rank 1): y^2 + y = x^3 - x": {
+     "known_rank": 1,
+     "r": 1.0500437801893119,
+     "r_err": 0.01792287386046656,
+     "order": 2,
+     "all": [
+      {
+       "order": 1,
+       "bic": -1476.1,
+       "r": null
+      },
+      {
+       "order": 2,
+       "bic": -2495.68,
+       "r": 1.0500437801893119
+      },
+      {
+       "order": 3,
+       "bic": -2492.21,
+       "r": 1.344145600888294
+      },
+      {
+       "order": 4,
+       "bic": -2493.89,
+       "r": -2.4383814225522777
+      }
+     ]
+    },
+    "389a1 (rank 2): y^2 + y = x^3 + x^2 - 2x": {
+     "known_rank": 2,
+     "r": 1.072369041733902,
+     "r_err": 0.2255126033611054,
+     "order": 3,
+     "all": [
+      {
+       "order": 1,
+       "bic": -834.54,
+       "r": null
+      },
+      {
+       "order": 2,
+       "bic": -2248.06,
+       "r": 2.089905084476075
+      },
+      {
+       "order": 3,
+       "bic": -2262.13,
+       "r": 1.072369041733902
+      },
+      {
+       "order": 4,
+       "bic": -2257.65,
+       "r": 3.299832844225066
+      }
+     ]
+    },
+    "5077a1 (rank 3): y^2 + y = x^3 - 7x + 6": {
+     "known_rank": 3,
+     "r": 7.926338763075058,
+     "r_err": 2.21724920817329,
+     "order": 4,
+     "all": [
+      {
+       "order": 1,
+       "bic": -478.3,
+       "r": null
+      },
+      {
+       "order": 2,
+       "bic": -1994.58,
+       "r": 3.0109191800650397
+      },
+      {
+       "order": 3,
+       "bic": -2008.61,
+       "r": 1.6934795769307298
+      },
+      {
+       "order": 4,
+       "bic": -2010.44,
+       "r": 7.926338763075058
+      }
+     ]
+    }
+   },
+   "label": "evidence for these curves (not a proof of BSD)"
+  },
+  "PNP": {
+   "best": {
+    "order": 2,
+    "coef": [
+     1.3246262875208288,
+     0.062456918551559985
+    ],
+    "err": [
+     0.0832744556751528,
+     0.0031252346318661386
+    ],
+    "rss": 0.1859654222402628,
+    "bic": -65.73135450311555
+   },
+   "all": [
+    {
+     "order": 1,
+     "coef": [
+      2.886049251309829
+     ],
+     "err": [
+      0.15126059329543246
+     ],
+     "rss": 5.491144100180695,
+     "bic": -14.33864473874392
+    },
+    {
+     "order": 2,
+     "coef": [
+      1.3246262875208288,
+      0.062456918551559985
+     ],
+     "err": [
+      0.0832744556751528,
+      0.0031252346318661386
+     ],
+     "rss": 0.1859654222402628,
+     "bic": -65.73135450311555
+    },
+    {
+     "order": 3,
+     "coef": [
+      1.2292852773640184,
+      0.06040259265731287,
+      0.046712115368800794
+     ],
+     "err": [
+      0.8047164679028543,
+      0.017541266814039398,
+      0.39199149293995206
+     ],
+     "rss": 0.18576250427884078,
+     "bic": -62.976233866933434
+    }
+   ],
+   "label": "empirical: one algorithm on random instances"
+  },
+  "RH_S": {
+   "windows": [
+    {
+     "T": 327.48183342607666,
+     "mean": -0.00047953886194067915,
+     "var": 0.13937311067586233,
+     "selberg": 0.0889792342873696
+    },
+    {
+     "T": 952.3010138308414,
+     "mean": -0.0022970505501116348,
+     "var": 0.15396783256868024,
+     "selberg": 0.09754921556527095
+    },
+    {
+     "T": 1577.120194235606,
+     "mean": 0.002876530353717476,
+     "var": 0.15910016928980653,
+     "selberg": 0.10114467099812688
+    },
+    {
+     "T": 2201.939374640371,
+     "mean": 0.002433355661575342,
+     "var": 0.16298587316224233,
+     "selberg": 0.10339030543431454
+    }
+   ],
+   "label": "evidence of statistics (Selberg: S(T) has mean ~0 and variance ~ ln ln T/(2 pi^2) + O(1)); not a proof of RH"
+  }
+ },
+ "seconds": 33
+}
