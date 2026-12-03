@@ -248,6 +248,7 @@ def run(cmd, *a):
     elif cmd == 'foldconflict': subprocess.run([sys.executable, os.path.join(HERE, 'conflictfold.py')] + list(a))   # C438: every conflict compiled (target + broken set) and folded; run after foldloop
     elif cmd == 'simplifold': subprocess.run([sys.executable, os.path.join(HERE, 'simplifold.py')] + list(a))   # C442: residue -> hubs + ingredients; moves -> sectors (last fold stage)
     elif cmd == 'pairpress': subprocess.run([sys.executable, os.path.join(HERE, 'pairpress.py')] + list(a))   # C440: two-input presses alternated with single presses to null
+    elif cmd == 'foldpatch': subprocess.run([sys.executable, os.path.join(HERE, 'patchfold.py')] + list(a))   # C443: fold a candidate term (patch module) into its unit, score on the board, vacua, perturbations
     elif cmd == 'nodedials': subprocess.run([sys.executable, os.path.join(HERE, 'node_dials.py')] + list(a))   # C436: each failing node's own inputs
     elif cmd == 'nodes':   # C432-C434 in one pass: stations (+ twist rings) -> centre solver -> fold-in
         for m in ('node_station.py', 'centre_solver.py', 'fold_in.py', 'eft_stage.py'): subprocess.run([sys.executable, os.path.join(HERE, m)])   # C436: EFT stage last
