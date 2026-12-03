@@ -241,11 +241,13 @@ def run(cmd, *a):
     elif cmd == 'twist': subprocess.run([sys.executable, 'c93_axes.py'])
     elif cmd == 'gps': subprocess.run([sys.executable, os.path.join(HERE, 'gps.py')], env=dict(os.environ, JOINT='1'))
     elif cmd == 'field': subprocess.run([sys.executable, os.path.join(HERE, 'field.py')] + list(a))
+    elif cmd == 'eft': subprocess.run([sys.executable, os.path.join(HERE, 'eft_stage.py')] + list(a))   # C436: quantify the unsolved the standard way (EFT Lambda, tensions, series)
+    elif cmd == 'prize': subprocess.run([sys.executable, os.path.join(HERE, 'prize_fold.py')] + list(a))   # C435: Millennium stress test of the fold
     elif cmd == 'fold': subprocess.run([sys.executable, os.path.join(HERE, 'fold_in.py')] + list(a))   # C434: margin laws, quadratization, theory fold-in ('fold theory "lhs = rhs"')
     elif cmd == 'foldloop': subprocess.run([sys.executable, os.path.join(HERE, 'foldloop.py')] + list(a))   # C437: fold in -> lens -> fit -> derive ticket -> perturb -> fold back, every failing light (or the named ones)
     elif cmd == 'nodedials': subprocess.run([sys.executable, os.path.join(HERE, 'node_dials.py')] + list(a))   # C436: each failing node's own inputs
     elif cmd == 'nodes':   # C432-C434 in one pass: stations (+ twist rings) -> centre solver -> fold-in
-        for m in ('node_station.py', 'centre_solver.py', 'fold_in.py'): subprocess.run([sys.executable, os.path.join(HERE, m)])
+        for m in ('node_station.py', 'centre_solver.py', 'fold_in.py', 'eft_stage.py'): subprocess.run([sys.executable, os.path.join(HERE, m)])   # C436: EFT stage last
     elif cmd == 'centre': subprocess.run([sys.executable, os.path.join(HERE, 'centre_solver.py')] + list(a))   # C433: centre-out solver + fourth-dial spec
     elif cmd == 'stations': subprocess.run([sys.executable, os.path.join(HERE, 'node_station.py')] + list(a))   # C432: every node a filtration station + twist ring
     elif cmd == 'run': subprocess.run([sys.executable, os.path.join(HERE, 'run_all.py')] + list(a))
