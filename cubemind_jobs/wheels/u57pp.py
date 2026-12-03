@@ -15,7 +15,11 @@ import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import u57p as U
 import numpy as np
 from scipy.integrate import solve_ivp
-from scipy.optimize import brentq
+from scipy.optimize import brentq as _brentq0
+def brentq(f, a, b, **k):   # C430 main-session guard: no sign change -> the endpoint with the smaller |f| (golden points outside the agent's range)
+    fa, fb = f(a), f(b)
+    if fa*fb > 0: return a if abs(fa) < abs(fb) else b
+    return _brentq0(f, a, b, **k)
 
 HBAR = 6.582e-25; MPL = 1.2209e19; MPbar = 2.435e18; GeV2cm3s = 1.1673e-17; OM_COEF = 2.744e8   # Omega h^2 = 2.744e8 (m/GeV) Y
 NC = 3; ALPHA_EM = 1/137.036; V_EW = 246.22; MT, MW, MZ, MH = 172.7, 80.38, 91.19, 125.1
@@ -33,7 +37,9 @@ def H_of_T(T): return 1.66*math.sqrt(gstar(T))*T*T/MPL
 def s_SM(T): return 2*math.pi**2/45*gstar(T)*T**3
 def t_of_T(T): return 0.301/math.sqrt(gstar(T))*MPL/T**2*HBAR      # seconds (radiation era)
 def T_of_t(t):
-    return math.exp(brentq(lambda lT: math.log(t_of_T(math.exp(lT))) - math.log(t), math.log(1e-7), math.log(1e7)))
+    f = lambda lT: math.log(t_of_T(math.exp(lT))) - math.log(t); lo, hi = math.log(1e-7), math.log(1e7)   # C430: clamp out-of-range times (main session guard)
+    if f(lo)*f(hi) > 0: return 1e-7 if f(lo) < 0 else 1e7
+    return math.exp(brentq(f, lo, hi))
 
 # ---------------- task 1: anomaly decays ----------------
 def anomaly_amp(q, eps_pieta=0.012, eps_pietap=0.003):

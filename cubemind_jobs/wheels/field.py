@@ -149,7 +149,10 @@ def strings(master, src, branch):
         # C159 (PREREG_C159_HYPERCHARGE_D7): weight still needed, and whether one D7 U(1) on an available cycle supplies it with an allowed coefficient c
         from scipy.optimize import brentq as _bq
         _sw = _R['sin2w_MZ'][0]; _run = 11.0*t2_ + (41/6)*t1_   # C430 REFFIX R1
-        _kn = _bq(lambda k: (1/(k*aG_ + _run))/((1/(k*aG_ + _run)) + 1/_a2) - _sw, 0.01, 20); d['kY_needed'] = _kn
+        _fk = lambda k: (1/(k*aG_ + _run))/((1/(k*aG_ + _run)) + 1/_a2) - _sw
+        try: _kn = _bq(_fk, -20, 20) if _fk(-20)*_fk(20) < 0 else float('nan')   # C430: corrected running can need k_Y < 0.01 (nan = no k_Y)
+        except Exception: _kn = float('nan')
+        d['kY_needed'] = _kn
         _need = (_kn - 1.123)*aG_/2; _cyc = dict(tau_s=ts_, tau_b=Vol_**(2/3), **({'knob_tauY': master['knob_tauY']} if master.get('knob_tauY') else {}), **({'tau_fibre_loop': d['tauY_loop_val']} if master.get('tauY_loop') else {})); best_ = (9.9, None)   # C161: a knob cycle joins the available cycles while turned
         for _c in (1/6, 1/3, 1/2, 2/3, 1.0, 1.5):
             for _nm, _t in _cyc.items():

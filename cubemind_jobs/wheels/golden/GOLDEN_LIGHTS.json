@@ -39,7 +39,7 @@
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
-   "U42:b_tau": "IN",
+   "U42:b_tau": "EDGE",
    "U42:down_masses": "OUT",
    "U42:fcontrol": "IN",
    "U42:lepton_masses": "OUT",
@@ -139,26 +139,29 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "IN",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "OUT",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "IN",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 110,
-   "EDGE": 13,
-   "OUT": 24
+   "EDGE": 14,
+   "OUT": 26
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "561ff5705f09"
+  "hash": "a1c4b5ea7ed7"
  },
  "lead": {
   "lights": {
@@ -200,7 +203,7 @@
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
-   "U42:b_tau": "IN",
+   "U42:b_tau": "EDGE",
    "U42:down_masses": "OUT",
    "U42:fcontrol": "IN",
    "U42:lepton_masses": "OUT",
@@ -300,26 +303,29 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "IN",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "OUT",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "IN",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 111,
-   "EDGE": 12,
-   "OUT": 24
+   "EDGE": 13,
+   "OUT": 26
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "bc409aa2fe34"
+  "hash": "78e5565041a3"
  },
  "lead_dark": {
   "lights": {
@@ -361,7 +367,7 @@
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
-   "U42:b_tau": "IN",
+   "U42:b_tau": "EDGE",
    "U42:down_masses": "OUT",
    "U42:fcontrol": "IN",
    "U42:lepton_masses": "OUT",
@@ -461,26 +467,29 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "IN",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "OUT",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "IN",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 110,
-   "EDGE": 13,
-   "OUT": 24
+   "EDGE": 14,
+   "OUT": 26
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "98131afd4be2"
+  "hash": "a7bfd61d8f10"
  },
  "derived_record": {
   "lights": {
@@ -511,9 +520,9 @@
    "U36:G3_room": "IN",
    "U36:O3_poles": "EDGE",
    "U36:W0_explicit": "IN",
-   "U36:asymmetry_tuning": "IN",
+   "U36:asymmetry_tuning": "OUT",
    "U36:birefringence": "EDGE",
-   "U36:matter_asymmetry": "IN",
+   "U36:matter_asymmetry": "OUT",
    "U38:no_tachyon": "IN",
    "U38:soft_scale": "IN",
    "U39:lvs_barrier": "OUT",
@@ -522,7 +531,7 @@
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
-   "U42:b_tau": "IN",
+   "U42:b_tau": "EDGE",
    "U42:down_masses": "OUT",
    "U42:fcontrol": "IN",
    "U42:lepton_masses": "OUT",
@@ -622,26 +631,29 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "IN",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "OUT",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 118,
-   "EDGE": 14,
-   "OUT": 15
+   "IN": 115,
+   "EDGE": 15,
+   "OUT": 20
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "49aafe3f7438"
+  "hash": "a67e2b3d2fc0"
  },
  "cond": {
   "lights": {
@@ -672,9 +684,9 @@
    "U36:G3_room": "IN",
    "U36:O3_poles": "EDGE",
    "U36:W0_explicit": "IN",
-   "U36:asymmetry_tuning": "IN",
+   "U36:asymmetry_tuning": "OUT",
    "U36:birefringence": "EDGE",
-   "U36:matter_asymmetry": "IN",
+   "U36:matter_asymmetry": "OUT",
    "U38:no_tachyon": "IN",
    "U38:soft_scale": "IN",
    "U39:lvs_barrier": "OUT",
@@ -683,7 +695,7 @@
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
-   "U42:b_tau": "IN",
+   "U42:b_tau": "EDGE",
    "U42:down_masses": "OUT",
    "U42:fcontrol": "IN",
    "U42:lepton_masses": "OUT",
@@ -743,15 +755,15 @@
    "U52:fifth_force": "IN",
    "U52:moduli_BBN": "IN",
    "U53:a2_a3_meet": "IN",
-   "U53:hypercharge_D7": "IN",
-   "U53:sin2w": "IN",
+   "U53:hypercharge_D7": "OUT",
+   "U53:sin2w": "OUT",
    "U54:0vbb": "IN",
    "U54:LHC_wino": "IN",
    "U54:nHz_GW": "IN",
    "U55:knob_down": "EDGE",
    "U55:knob_lepton": "EDGE",
    "U55:knob_up": "EDGE",
-   "U56:alpha_MZ": "IN",
+   "U56:alpha_MZ": "OUT",
    "U56:np": "IN",
    "U58:drift": "IN",
    "U59:coupled": "IN",
@@ -783,26 +795,29 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "IN",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "OUT",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 123,
-   "EDGE": 15,
-   "OUT": 9
+   "IN": 117,
+   "EDGE": 16,
+   "OUT": 17
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "87c913cd81ea"
+  "hash": "45b6e0a422a3"
  },
  "below_cliff": {
   "lights": {
@@ -844,7 +859,7 @@
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
-   "U42:b_tau": "IN",
+   "U42:b_tau": "EDGE",
    "U42:down_masses": "OUT",
    "U42:fcontrol": "IN",
    "U42:lepton_masses": "OUT",
@@ -904,7 +919,7 @@
    "U52:fifth_force": "IN",
    "U52:moduli_BBN": "IN",
    "U53:a2_a3_meet": "IN",
-   "U53:hypercharge_D7": "EDGE",
+   "U53:hypercharge_D7": "OUT",
    "U53:sin2w": "OUT",
    "U54:0vbb": "IN",
    "U54:LHC_wino": "IN",
@@ -944,20 +959,23 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "IN",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "OUT",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "IN",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 105,
    "EDGE": 15,
-   "OUT": 27
+   "OUT": 30
   },
   "guard": [
    "U29:N_roll=inf",
@@ -967,7 +985,7 @@
    "U4:pull_running_ACT=nan",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "c33683b4ecb8"
+  "hash": "23e3505f0c18"
  },
  "island": {
   "lights": {
@@ -1009,7 +1027,7 @@
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
-   "U42:b_tau": "IN",
+   "U42:b_tau": "EDGE",
    "U42:down_masses": "OUT",
    "U42:fcontrol": "IN",
    "U42:lepton_masses": "OUT",
@@ -1069,8 +1087,8 @@
    "U52:fifth_force": "IN",
    "U52:moduli_BBN": "IN",
    "U53:a2_a3_meet": "IN",
-   "U53:hypercharge_D7": "EDGE",
-   "U53:sin2w": "OUT",
+   "U53:hypercharge_D7": "OUT",
+   "U53:sin2w": "EDGE",
    "U54:0vbb": "IN",
    "U54:LHC_wino": "IN",
    "U54:nHz_GW": "IN",
@@ -1109,20 +1127,23 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "IN",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "OUT",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "IN",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 104,
-   "EDGE": 15,
-   "OUT": 28
+   "EDGE": 16,
+   "OUT": 30
   },
   "guard": [
    "U29:N_roll=inf",
@@ -1132,7 +1153,7 @@
    "U4:pull_running_ACT=nan",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "36c759f19fc5"
+  "hash": "580f0b6fbc0f"
  },
  "n85": {
   "lights": {
@@ -1174,7 +1195,7 @@
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
-   "U42:b_tau": "IN",
+   "U42:b_tau": "EDGE",
    "U42:down_masses": "OUT",
    "U42:fcontrol": "IN",
    "U42:lepton_masses": "OUT",
@@ -1234,7 +1255,7 @@
    "U52:fifth_force": "IN",
    "U52:moduli_BBN": "IN",
    "U53:a2_a3_meet": "IN",
-   "U53:hypercharge_D7": "IN",
+   "U53:hypercharge_D7": "OUT",
    "U53:sin2w": "OUT",
    "U54:0vbb": "IN",
    "U54:LHC_wino": "IN",
@@ -1274,26 +1295,29 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "IN",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "OUT",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "IN",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 111,
-   "EDGE": 12,
-   "OUT": 24
+   "IN": 110,
+   "EDGE": 13,
+   "OUT": 27
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "d0947387904f"
+  "hash": "57cecbba3768"
  },
  "n110": {
   "lights": {
@@ -1335,7 +1359,7 @@
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
-   "U42:b_tau": "IN",
+   "U42:b_tau": "EDGE",
    "U42:down_masses": "OUT",
    "U42:fcontrol": "IN",
    "U42:lepton_masses": "OUT",
@@ -1435,26 +1459,29 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "IN",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "OUT",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "IN",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 111,
-   "EDGE": 12,
-   "OUT": 24
+   "EDGE": 13,
+   "OUT": 26
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "bc409aa2fe34"
+  "hash": "78e5565041a3"
  },
  "dark_r_low": {
   "lights": {
@@ -1496,7 +1523,7 @@
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
-   "U42:b_tau": "IN",
+   "U42:b_tau": "EDGE",
    "U42:down_masses": "OUT",
    "U42:fcontrol": "IN",
    "U42:lepton_masses": "OUT",
@@ -1596,19 +1623,22 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "OUT",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
-   "U83:pi0_BBN": "OUT",
+   "U83:pi0_BBN": "IN",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "IN",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "IN",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 104,
-   "EDGE": 12,
+   "IN": 106,
+   "EDGE": 13,
    "OUT": 31
   },
   "guard": [
@@ -1616,7 +1646,7 @@
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "da7598e5dbc0"
+  "hash": "73f1e9ba007d"
  },
  "mirror": {
   "lights": {
@@ -1658,7 +1688,7 @@
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
-   "U42:b_tau": "IN",
+   "U42:b_tau": "EDGE",
    "U42:down_masses": "OUT",
    "U42:fcontrol": "IN",
    "U42:lepton_masses": "OUT",
@@ -1758,26 +1788,29 @@
    "U82:vac_budget": "EDGE",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "IN",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "OUT",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "IN",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 109,
-   "EDGE": 13,
-   "OUT": 25
+   "EDGE": 14,
+   "OUT": 27
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "bfc5d55576ee"
+  "hash": "fb5971eca31a"
  },
  "tier_DERIVED": {
   "lights": {
@@ -1819,7 +1852,7 @@
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
-   "U42:b_tau": "IN",
+   "U42:b_tau": "EDGE",
    "U42:down_masses": "OUT",
    "U42:fcontrol": "IN",
    "U42:lepton_masses": "OUT",
@@ -1919,26 +1952,29 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "IN",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
    "U83:pi0_BBN": "OUT",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "OUT",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "IN",
    "U9w:window": "IN"
   },
   "counts": {
    "IN": 110,
-   "EDGE": 13,
-   "OUT": 24
+   "EDGE": 14,
+   "OUT": 26
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "98131afd4be2"
+  "hash": "a7bfd61d8f10"
  },
  "tier_RAILS": {
   "lights": {
@@ -1969,9 +2005,9 @@
    "U36:G3_room": "IN",
    "U36:O3_poles": "EDGE",
    "U36:W0_explicit": "IN",
-   "U36:asymmetry_tuning": "IN",
+   "U36:asymmetry_tuning": "OUT",
    "U36:birefringence": "EDGE",
-   "U36:matter_asymmetry": "IN",
+   "U36:matter_asymmetry": "OUT",
    "U38:no_tachyon": "IN",
    "U38:soft_scale": "IN",
    "U39:lvs_barrier": "OUT",
@@ -1980,7 +2016,7 @@
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
-   "U42:b_tau": "IN",
+   "U42:b_tau": "EDGE",
    "U42:down_masses": "OUT",
    "U42:fcontrol": "IN",
    "U42:lepton_masses": "OUT",
@@ -2040,15 +2076,15 @@
    "U52:fifth_force": "IN",
    "U52:moduli_BBN": "IN",
    "U53:a2_a3_meet": "IN",
-   "U53:hypercharge_D7": "IN",
-   "U53:sin2w": "IN",
+   "U53:hypercharge_D7": "OUT",
+   "U53:sin2w": "EDGE",
    "U54:0vbb": "IN",
    "U54:LHC_wino": "IN",
    "U54:nHz_GW": "IN",
    "U55:knob_down": "EDGE",
    "U55:knob_lepton": "EDGE",
    "U55:knob_up": "EDGE",
-   "U56:alpha_MZ": "IN",
+   "U56:alpha_MZ": "OUT",
    "U56:np": "IN",
    "U58:drift": "OUT",
    "U59:coupled": "OUT",
@@ -2080,26 +2116,29 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "IN",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
-   "U83:pi0_BBN": "OUT",
+   "U83:pi0_BBN": "IN",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "IN",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "IN",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 118,
-   "EDGE": 13,
-   "OUT": 16
+   "IN": 115,
+   "EDGE": 15,
+   "OUT": 20
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "7394c3379ad3"
+  "hash": "eaba5000ddf2"
  },
  "tier_NATURAL": {
   "lights": {
@@ -2130,18 +2169,18 @@
    "U36:G3_room": "IN",
    "U36:O3_poles": "EDGE",
    "U36:W0_explicit": "IN",
-   "U36:asymmetry_tuning": "IN",
+   "U36:asymmetry_tuning": "OUT",
    "U36:birefringence": "EDGE",
-   "U36:matter_asymmetry": "IN",
+   "U36:matter_asymmetry": "OUT",
    "U38:no_tachyon": "IN",
    "U38:soft_scale": "IN",
-   "U39:lvs_barrier": "IN",
+   "U39:lvs_barrier": "OUT",
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
    "U41:leptogenesis": "EDGE",
    "U42:CKM": "EDGE",
    "U42:PMNS": "OUT",
-   "U42:b_tau": "IN",
+   "U42:b_tau": "EDGE",
    "U42:down_masses": "OUT",
    "U42:fcontrol": "IN",
    "U42:lepton_masses": "OUT",
@@ -2173,7 +2212,7 @@
    "U46:m_p_m_e_drift": "IN",
    "U48:dark_amount": "IN",
    "U48:dark_condensation": "IN",
-   "U48:extra_radiation": "EDGE",
+   "U48:extra_radiation": "OUT",
    "U48:gravity_omega_m": "IN",
    "U48:lace_Higgs": "IN",
    "U48:lace_neutrino": "IN",
@@ -2194,26 +2233,26 @@
    "U4:r": "IN",
    "U4:running": "IN",
    "U4:sum_mnu": "IN",
-   "U50:sound": "IN",
+   "U50:sound": "EDGE",
    "U51:G_drift": "IN",
    "U51:growth": "IN",
    "U52:GW_speed": "IN",
    "U52:fifth_force": "IN",
    "U52:moduli_BBN": "IN",
    "U53:a2_a3_meet": "IN",
-   "U53:hypercharge_D7": "IN",
-   "U53:sin2w": "IN",
+   "U53:hypercharge_D7": "OUT",
+   "U53:sin2w": "EDGE",
    "U54:0vbb": "IN",
    "U54:LHC_wino": "IN",
    "U54:nHz_GW": "IN",
    "U55:knob_down": "EDGE",
    "U55:knob_lepton": "EDGE",
    "U55:knob_up": "EDGE",
-   "U56:alpha_MZ": "IN",
+   "U56:alpha_MZ": "OUT",
    "U56:np": "IN",
-   "U58:drift": "IN",
-   "U59:coupled": "IN",
-   "U60:moduli_axionDR": "EDGE",
+   "U58:drift": "OUT",
+   "U59:coupled": "OUT",
+   "U60:moduli_axionDR": "OUT",
    "U60:moduli_last": "IN",
    "U60:moduli_split": "IN",
    "U61:FIRAS": "IN",
@@ -2241,26 +2280,29 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "IN",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
-   "U83:pi0_BBN": "OUT",
+   "U83:pi0_BBN": "IN",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "IN",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "IN",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 122,
-   "EDGE": 14,
-   "OUT": 11
+   "IN": 115,
+   "EDGE": 15,
+   "OUT": 20
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "a53131f72843"
+  "hash": "eaba5000ddf2"
  },
  "tier_CONDITIONAL": {
   "lights": {
@@ -2300,15 +2342,15 @@
    "U39:r_prediction": "IN",
    "U39:susy_inflation": "IN",
    "U41:leptogenesis": "EDGE",
-   "U42:CKM": "IN",
-   "U42:PMNS": "IN",
-   "U42:b_tau": "IN",
-   "U42:down_masses": "IN",
+   "U42:CKM": "EDGE",
+   "U42:PMNS": "EDGE",
+   "U42:b_tau": "EDGE",
+   "U42:down_masses": "EDGE",
    "U42:fcontrol": "IN",
-   "U42:lepton_masses": "IN",
+   "U42:lepton_masses": "EDGE",
    "U42:nu_CP": "IN",
-   "U42:nu_split": "IN",
-   "U42:up_masses": "IN",
+   "U42:nu_split": "EDGE",
+   "U42:up_masses": "EDGE",
    "U43:electron_EDM": "IN",
    "U43:muon_g_2": "IN",
    "U43:muon_mu_e_gamma": "IN",
@@ -2362,7 +2404,7 @@
    "U52:fifth_force": "IN",
    "U52:moduli_BBN": "IN",
    "U53:a2_a3_meet": "IN",
-   "U53:hypercharge_D7": "IN",
+   "U53:hypercharge_D7": "OUT",
    "U53:sin2w": "IN",
    "U54:0vbb": "IN",
    "U54:LHC_wino": "IN",
@@ -2402,25 +2444,28 @@
    "U82:vac_budget": "IN",
    "U82:vac_point": "IN",
    "U82:vac_twin": "IN",
-   "U83:S8": "IN",
+   "U83:charge_neutral": "IN",
    "U83:cluster": "IN",
    "U83:cores": "OUT",
    "U83:dNeff": "IN",
-   "U83:pi0_BBN": "OUT",
+   "U83:pi0_BBN": "IN",
    "U83:plasma": "IN",
    "U83:relic": "EDGE",
+   "U83:relic_pion": "IN",
    "U84:nu_osc_scale": "OUT",
+   "U85:S8_coupled": "OUT",
+   "U85:beta_CMB": "OUT",
    "U9w:window": "IN"
   },
   "counts": {
-   "IN": 130,
-   "EDGE": 14,
-   "OUT": 3
+   "IN": 124,
+   "EDGE": 21,
+   "OUT": 5
   },
   "guard": [
    "U29:N_roll=inf",
    "U24:m32_max_for_MSSM_plasma=nan"
   ],
-  "hash": "78176ab0fc3c"
+  "hash": "a7cbd5004afb"
  }
 }
