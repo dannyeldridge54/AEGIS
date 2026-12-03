@@ -209,7 +209,7 @@ def d_JGP(ctx, procs=None, K=8, ck=None):
     print(f'[JGP] grabbed {len(vacs)} vacua x {len(content)} dark contents x {len(R_GRID)} r = {len(jobs)} points; {len(done)} from the checkpoint', flush=True)
     _init()
     with mp.get_context('fork').Pool(procs or os.cpu_count() or 2, initializer=_winit) as pool, open(ck, 'a') as fo:
-        it = pool.imap_unordered(_spin_joint, todo, chunksize=8)
+        it = pool.imap_unordered(_spin_joint, todo, chunksize=1)
         for n in range(len(todo)):
             try: i, x, err = it.next(timeout=300)
             except mp.TimeoutError: pool.terminate(); break
