@@ -1,0 +1,186 @@
+{
+ "DERIVED": {
+  "OUT": 24,
+  "OUT_blocks": 12,
+  "REQUIRED_blocks": [
+   "U39:lvs_barrier",
+   "U84:nu_osc_scale",
+   "U87:gauge_abs",
+   "baryogenesis",
+   "dark energy",
+   "dark pions",
+   "dark radiation",
+   "flavour",
+   "hypercharge"
+  ],
+  "LENS": [
+   "U61:IGMF"
+  ],
+  "DATA": [
+   "S8",
+   "U44:BBN_elements_Li7H"
+  ]
+ },
+ "ladder": {
+  "M_s": {
+   "value": 1511515638333313.5,
+   "rung": 1,
+   "coeff": 0.161,
+   "on_ladder": true
+  },
+  "m32": {
+   "value": 8912399508916.65,
+   "rung": 2,
+   "coeff": 0.247,
+   "on_ladder": true
+  },
+  "m_Phi": {
+   "value": 34330910688.9301,
+   "rung": 3,
+   "coeff": 0.247,
+   "on_ladder": true
+  },
+  "T_rh": {
+   "value": 641176294.3907572,
+   "rung": 4,
+   "coeff": 1.196,
+   "on_ladder": false
+  },
+  "T_d": {
+   "value": 310840.28298548923,
+   "rung": 5,
+   "coeff": 0.151,
+   "on_ladder": true
+  },
+  "m_soft": {
+   "value": 2130741001.4760227,
+   "rung": 4,
+   "coeff": 3.974,
+   "on_ladder": false
+  },
+  "H_inf": {
+   "value": 5789171440966.378,
+   "rung": 2,
+   "coeff": 0.16,
+   "on_ladder": true
+  },
+  "H ceiling": {
+   "value": 17050710719.735027,
+   "rung": 3,
+   "coeff": 0.123,
+   "on_ladder": true
+  }
+ },
+ "RAILS": {
+  "OUT": 20,
+  "OUT_blocks": 12,
+  "REQUIRED_blocks": [
+   "U39:lvs_barrier",
+   "U84:nu_osc_scale",
+   "U87:gauge_abs",
+   "baryogenesis",
+   "dark energy",
+   "dark pions",
+   "dark radiation",
+   "flavour",
+   "hypercharge"
+  ],
+  "LENS": [
+   "U61:IGMF"
+  ],
+  "DATA": [
+   "S8",
+   "U44:BBN_elements_Li7H"
+  ]
+ },
+ "NATURAL": {
+  "OUT": 20,
+  "OUT_blocks": 12,
+  "REQUIRED_blocks": [
+   "U39:lvs_barrier",
+   "U84:nu_osc_scale",
+   "U87:gauge_abs",
+   "baryogenesis",
+   "dark energy",
+   "dark pions",
+   "dark radiation",
+   "flavour",
+   "hypercharge"
+  ],
+  "LENS": [
+   "U61:IGMF"
+  ],
+  "DATA": [
+   "S8",
+   "U44:BBN_elements_Li7H"
+  ]
+ },
+ "CONDITIONAL": {
+  "OUT": 4,
+  "OUT_blocks": 4,
+  "REQUIRED_blocks": [
+   "U84:nu_osc_scale",
+   "U85:beta_CMB",
+   "U87:gauge_abs"
+  ],
+  "LENS": [],
+  "DATA": [
+   "S8"
+  ]
+ },
+ "tuning_pulls": {
+  "loop_R": {
+   "value": 0.185,
+   "band": [
+    0.00043,
+    0.071
+   ],
+   "pull": 0.42
+  },
+  "p": {
+   "value": 0.57,
+   "band": [
+    0.63,
+    0.75
+   ],
+   "pull": 0.04
+  },
+  "dd_beta": {
+   "value": -0.2,
+   "band": [
+    -0.073,
+    0.073
+   ],
+   "pull": 0.44
+  },
+  "lepto_phi0": {
+   "value": 0.014,
+   "band": [
+    0.1,
+    1.0
+   ],
+   "pull": 0.85
+  },
+  "lepto_tau_M": {
+   "value": 1.847,
+   "band": [
+    5.0,
+    6.2
+   ],
+   "pull": 0.43
+  },
+  "dD_p_set": {
+   "value": 3460.0,
+   "band": [
+    5.0,
+    30.0
+   ],
+   "pull": 2.06
+  },
+  "beta_vol": {
+   "value": 0.00020127954467481638,
+   "band": null,
+   "pull": "no derived band"
+  }
+ }
+}

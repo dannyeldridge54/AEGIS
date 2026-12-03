@@ -143,3 +143,7 @@ Inner numbers name the source structure, outer numbers what it opens into. Frame
 - TAUS (lock): the dP3 coefficient makes the small cycle an SU(3)-condensate cycle at tau_s ~5.5; the E3 Majorana on it is ~1 GeV -> leptogenesis needs a separate cycle with tau <= 1.86 (TUNED).
 - Z7 (agent): the 7 Z12 cycles do not set the board's rungs; one dP2, non-diagonal block; condensate N ~3 again (P13 confirmed twice).
 - **P18 follow-up (TW):** twisted-moduli charges do not follow the doubling cycle (LENS-NULL). The 3-6-9 'gap' placement of all untwisted moduli is just the degree 30 = 3 mod 9.
+
+## SIMPLIFY readout (lock PREREG_C430_SIMPLIFY; ufe_simplify.py, stage SIMPLIFY)
+24 OUT -> 12 blocks -> 9 required failures, the same 9 in DERIVED, RAILS and NATURAL (rails/natural dials only remove copies). Root merge: 4 of 9 (gauge abs, neutrino scale, volume hold, hypercharge) + baryogenesis (follows the hold) point to ONE move - smaller g_s, larger volume (the P16 pull and the landscape slope). Independent leftovers: dark radiation, dark pions, flavour, dark energy. Largest tuning pull: the steered dark scale (2.1 dex).
+Simplest next step implied: the third lead (g_s ~0.01-0.03, Vol >~ 1e6-1e10) tested on the whole board.

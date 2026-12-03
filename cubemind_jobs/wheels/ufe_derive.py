@@ -881,7 +881,7 @@ STAGES = [('B1', 'flavour: perturbative route at dP3 (G48)', d_B1), ('B2', 'flav
           ('CM', 'CubeMind research inbox', d_CM)]
 
 # C429: stages built in parallel modules (ufe_derive_tw: twisted moduli; ufe_derive_e3: E3 instantons)
-for _m in ('ufe_derive_tw', 'ufe_derive_e3', 'ufe_derive_dk', 'ufe_tiers', 'ufe_landscape'):
+for _m in ('ufe_derive_tw', 'ufe_derive_e3', 'ufe_derive_dk', 'ufe_tiers', 'ufe_landscape', 'ufe_simplify'):
     try:
         _mod = __import__(_m); STAGES = STAGES[:-1] + [s for s in _mod.STAGES if s[0] not in {x[0] for x in STAGES}] + STAGES[-1:]   # keep CM last
     except Exception: pass                                                # a broken parallel module never stops the engine
