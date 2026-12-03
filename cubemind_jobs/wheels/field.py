@@ -290,6 +290,15 @@ def strings(master, src, branch):
         d['nu_m3_knob'] = (_y*174)**2*(d['m32']/math.sqrt(Vol))/master['knob_MN3']**2*1e9
     if master.get('knob_cpAD') is not None and d.get('AD_delta_needed') is not None:
         d['rotation_mechanism'] = 1.0 if d['AD_delta_needed'] <= master['knob_cpAD'] and master.get('nu1_cubic_Ms', 1.0) else 0.0
+    if master.get('baryo_mech') == 'lepto' and d.get('T_rh') and d.get('m_inflaton'):   # C429 BARYO: the C3b leptogenesis route on the board
+        import scales as SCB_
+        _gsB = master.get('g_s') or _GS; _xiB = abs(src['chi_geom'])*1.2020569/(2*(2*math.pi)**3); _tsB = (_xiB/(2*_gsB**1.5))**(2/3)
+        _M1 = SCB_.MS(Vol, _gsB)*math.exp(-2*math.pi*_tsB); _eps = 3*_M1*0.05e-9/(16*math.pi*174.0**2)
+        _th = d['T_rh'] >= max(_M1, 1e9); _nt = d['m_inflaton'] > 2*_M1
+        _eta = 1.0 if _th else (7.04*(28/79)*1.5*(d['T_rh']/d['m_inflaton'])*_eps if _nt else 0.0)   # thermal: eta_max reaches eta_obs (C3b thermal_ok)
+        _eo = 6.1e-10; d['lepto_M1'] = _M1; d['lepto_eta_max'] = _eta
+        d['rotation_mechanism'] = 1.0 if _eta >= _eo else 0.0
+        d['AD_tuning_P'] = (1 - (2/math.pi)*math.asin(_eo/_eta)) if _eta > _eo else 0.0
     if master.get('knob_MN2'):   # C162: heavy partner of nu_2
         _y2 = math.sqrt(8*math.pi/d['alpha_G_inv']) if d.get('alpha_G_inv') == d.get('alpha_G_inv') and d.get('alpha_G_inv') else 0.8
         d['nu_m2_knob'] = (_y2*174)**2*(d['m32']/math.sqrt(Vol))/master['knob_MN2']**2*1e9

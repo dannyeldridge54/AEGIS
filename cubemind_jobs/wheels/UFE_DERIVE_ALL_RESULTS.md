@@ -156,3 +156,7 @@ The main structural conflict is therefore gone. The hidden EFT (B8) remains.
   R3 hypercharge 3 (k_Y 1.123 is the minimum over the 12 dP3 hypercharge embeddings; needs blow-up/D7 U(1) mixing with real divisor volumes of a723);
   baryogenesis 2 (wire the C3b leptogenesis route onto the board as a rail: CP-phase fraction from eta_max); hidden EFT, dark plasma (partial-copy dark-atom model);
   Li7, S8 (data tensions, R7); LVS barrier, IGMF, COBE (blow-up lens).
+- **BARYO + U65** (PREREG_C429_BARYO_U65): U65 (blow-up reference lens, "not counted") taken off the lead's scored lights (-1). New RAIL baryo_mech = 'lepto' puts the
+  C3b route on the board: M1 = M_s e^(-2 pi tau_s), non-thermal leptogenesis from the inflaton (T_rh 6.4e8 GeV < 1e9, m_inflaton 5.0e12 > 2 M1). eta_max ~ 6.5e-10, just
+  above 6.1e-10: matter_asymmetry IN, asymmetry_tuning IN with 23 % of CP phases working (marginal: it needs a near-maximal phase). Control: rail off -> identical lights.
+  Lead at the steered point + DHIGGS + lepto: **15 OUT**: flavour 6 (U40, U42 x5), hypercharge 3 (U53 x2, U56), hidden EFT, dark plasma, Li7, S8 (DES), LVS barrier, IGMF.

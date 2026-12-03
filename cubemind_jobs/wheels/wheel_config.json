@@ -546,7 +546,9 @@
      "U29:breaking_during_inflation",
      "U23:proton",
      "U36:cosmic_strings",
-     "U16:pattern"
+     "U16:pattern",
+     "U65:blowup_cobe",
+     "U65:blowup_ns"
     ],
     "inert": [
      "MR_mechanism",
