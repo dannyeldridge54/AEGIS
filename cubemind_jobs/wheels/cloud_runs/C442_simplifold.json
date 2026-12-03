@@ -21,13 +21,10 @@
   "U44:dark_energy_Omega_Lambda",
   "U48:extra_radiation",
   "U48:lensing_S8_DES",
-  "U50:sound",
   "U53:sin2w",
   "U55:knob_down",
   "U55:knob_up",
   "U56:alpha_MZ",
-  "U58:drift",
-  "U59:coupled",
   "U60:moduli_axionDR",
   "U61:IGMF",
   "U62:desi_dark_energy",
@@ -37,7 +34,7 @@
   "U86:proton",
   "U87:gauge_abs"
  ],
- "n_residue": 29,
+ "n_residue": 26,
  "hubs": [],
  "hub_reach": {},
  "ingredients": [
@@ -236,24 +233,6 @@
   },
   {
    "lights": [
-    "U50:sound"
-   ],
-   "units": [
-    "U50"
-   ],
-   "inputs": [],
-   "eft": {
-    "U50:sound": "EFT-WINDOW"
-   },
-   "blocks": [
-    "U50:sound"
-   ],
-   "conflicts": {},
-   "state_moves": [],
-   "isolated": true
-  },
-  {
-   "lights": [
     "U53:sin2w"
    ],
    "units": [
@@ -283,42 +262,6 @@
    },
    "blocks": [
     "hypercharge"
-   ],
-   "conflicts": {},
-   "state_moves": [],
-   "isolated": true
-  },
-  {
-   "lights": [
-    "U58:drift"
-   ],
-   "units": [
-    "U58"
-   ],
-   "inputs": [],
-   "eft": {
-    "U58:drift": "EFT-WINDOW"
-   },
-   "blocks": [
-    "dark energy"
-   ],
-   "conflicts": {},
-   "state_moves": [],
-   "isolated": true
-  },
-  {
-   "lights": [
-    "U59:coupled"
-   ],
-   "units": [
-    "U59"
-   ],
-   "inputs": [],
-   "eft": {
-    "U59:coupled": "EFT-WINDOW"
-   },
-   "blocks": [
-    "dark energy"
    ],
    "conflicts": {},
    "state_moves": [],
@@ -435,7 +378,7 @@
    "isolated": true
   }
  ],
- "n_ingredients": 19,
+ "n_ingredients": 16,
  "read_hubs": [
   "M_PS",
   "M_s_in",
@@ -443,9 +386,7 @@
   "Vol",
   "gs_m",
   "m32",
-  "seq_power",
-  "w0_thread",
-  "wa_thread"
+  "seq_power"
  ],
  "read_hub_reach": {
   "M_PS": [
@@ -499,20 +440,6 @@
    "U60",
    "U61",
    "U86"
-  ],
-  "w0_thread": [
-   "U50",
-   "U58",
-   "U59",
-   "U62",
-   "U76"
-  ],
-  "wa_thread": [
-   "U50",
-   "U58",
-   "U59",
-   "U62",
-   "U76"
   ]
  },
  "read_ingredients": [
@@ -561,12 +488,14 @@
     "U48:extra_radiation",
     "U48:lensing_S8_DES",
     "U56:alpha_MZ",
+    "U62:desi_dark_energy",
     "U76:cmb_spectra",
     "U83:relic"
    ],
    "units": [
     "U48",
     "U56",
+    "U62",
     "U76",
     "U83"
    ],
@@ -590,12 +519,15 @@
     "r_infl",
     "sum_mnu_eV",
     "theta2_D",
+    "w0_thread",
+    "wa_thread",
     "xi_D"
    ],
    "eft": {
     "U48:extra_radiation": "TENSION",
     "U48:lensing_S8_DES": "TENSION",
     "U56:alpha_MZ": null,
+    "U62:desi_dark_energy": "EFT-WINDOW",
     "U76:cmb_spectra": "STRUCTURE",
     "U83:relic": "STRUCTURE"
    },
@@ -603,12 +535,14 @@
     "S8",
     "U76:cmb_spectra",
     "U83:relic",
+    "dark energy",
     "dark radiation",
     "hypercharge"
    ],
    "conflicts": {},
    "state_moves": [
     "LamD_ratio",
+    "wa_thread",
     "xi_D"
    ]
   },
@@ -747,23 +681,6 @@
   },
   {
    "lights": [
-    "U50:sound"
-   ],
-   "units": [
-    "U50"
-   ],
-   "shared_inputs": [],
-   "eft": {
-    "U50:sound": "EFT-WINDOW"
-   },
-   "blocks": [
-    "U50:sound"
-   ],
-   "conflicts": {},
-   "state_moves": []
-  },
-  {
-   "lights": [
     "U53:sin2w"
    ],
    "units": [
@@ -787,57 +704,6 @@
   },
   {
    "lights": [
-    "U58:drift"
-   ],
-   "units": [
-    "U58"
-   ],
-   "shared_inputs": [],
-   "eft": {
-    "U58:drift": "EFT-WINDOW"
-   },
-   "blocks": [
-    "dark energy"
-   ],
-   "conflicts": {},
-   "state_moves": []
-  },
-  {
-   "lights": [
-    "U59:coupled"
-   ],
-   "units": [
-    "U59"
-   ],
-   "shared_inputs": [],
-   "eft": {
-    "U59:coupled": "EFT-WINDOW"
-   },
-   "blocks": [
-    "dark energy"
-   ],
-   "conflicts": {},
-   "state_moves": []
-  },
-  {
-   "lights": [
-    "U62:desi_dark_energy"
-   ],
-   "units": [
-    "U62"
-   ],
-   "shared_inputs": [],
-   "eft": {
-    "U62:desi_dark_energy": "EFT-WINDOW"
-   },
-   "blocks": [
-    "dark energy"
-   ],
-   "conflicts": {},
-   "state_moves": []
-  },
-  {
-   "lights": [
     "U84:nu_osc_scale"
    ],
    "units": [
@@ -854,9 +720,10 @@
    "state_moves": []
   }
  ],
- "n_read_ingredients": 13,
+ "n_read_ingredients": 9,
  "state": {
-  "w0_thread": -0.9009507673093053,
+  "wa_thread": -0.3,
+  "coupled_dphi": 1.0,
   "hyperD7_dev": 0.1808550212082248,
   "rotation_mechanism": 1.0,
   "vol_stab_inf": 1.0,
@@ -869,11 +736,11 @@
  "sectors": [
   {
    "moves": [
-    "w0_thread"
+    "coupled_dphi",
+    "wa_thread"
    ],
    "units": [
     "U18",
-    "U40",
     "U49",
     "U50",
     "U51",
@@ -881,7 +748,8 @@
     "U59",
     "U62",
     "U63",
-    "U76"
+    "U76",
+    "U80"
    ]
   },
   {
@@ -935,7 +803,7 @@
    ]
   }
  ],
- "n_moves": 9,
+ "n_moves": 10,
  "n_sectors": 6,
- "seconds": 6.3
+ "seconds": 3.0
 }

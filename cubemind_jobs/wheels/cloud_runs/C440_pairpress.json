@@ -25,7 +25,8 @@
     "seq_power": 1.7849963328991365,
     "Vol": 6731.41572630175,
     "C": 1.468977188786711e-06,
-    "w0_thread": -0.9009507673093053,
+    "wa_thread": -0.3,
+    "coupled_dphi": 1.0,
     "hyperD7_dev": 0.1808550212082248,
     "rotation_mechanism": 1.0,
     "vol_stab_inf": 1.0,
@@ -38,14 +39,16 @@
   }
  },
  "start_state": {
-  "w0_thread": -0.9009507673093053,
+  "wa_thread": -0.3,
+  "coupled_dphi": 1.0,
   "hyperD7_dev": 0.1808550212082248,
   "rotation_mechanism": 1.0,
   "vol_stab_inf": 1.0,
   "lepton_circulant": 1.0
  },
  "state": {
-  "w0_thread": -0.9009507673093053,
+  "wa_thread": -0.3,
+  "coupled_dphi": 1.0,
   "hyperD7_dev": 0.1808550212082248,
   "rotation_mechanism": 1.0,
   "vol_stab_inf": 1.0,
@@ -56,7 +59,8 @@
   "beta_calibrated": 1.0
  },
  "roles": {
-  "w0_thread": "DIAL",
+  "wa_thread": "DIAL",
+  "coupled_dphi": "DIAL",
   "hyperD7_dev": "DIAL",
   "rotation_mechanism": "DIAL",
   "vol_stab_inf": "DIAL",
@@ -67,7 +71,8 @@
   "beta_calibrated": "DIAL"
  },
  "lead_values": {
-  "w0_thread": -0.9999999876810697,
+  "wa_thread": -1.8635462062377428e-08,
+  "coupled_dphi": 0.0,
   "hyperD7_dev": 0.38706665206240287,
   "rotation_mechanism": 0.0,
   "vol_stab_inf": 0.0,
@@ -236,7 +241,7 @@
      ]
     }
    ],
-   "bad_after": 29
+   "bad_after": 26
   },
   {
    "cycle": 1,
@@ -391,11 +396,11 @@
      ]
     }
    ],
-   "bad_after": 29
+   "bad_after": 26
   }
  ],
  "lead_bad": 38,
- "final_bad": 29,
+ "final_bad": 26,
  "residue": [
   "U36:O3_poles",
   "U36:asymmetry_tuning",
@@ -411,13 +416,10 @@
   "U44:dark_energy_Omega_Lambda",
   "U48:extra_radiation",
   "U48:lensing_S8_DES",
-  "U50:sound",
   "U53:sin2w",
   "U55:knob_down",
   "U55:knob_up",
   "U56:alpha_MZ",
-  "U58:drift",
-  "U59:coupled",
   "U60:moduli_axionDR",
   "U61:IGMF",
   "U62:desi_dark_energy",
@@ -434,12 +436,9 @@
   "U43",
   "U44",
   "U48",
-  "U50",
   "U53",
   "U55",
   "U56",
-  "U58",
-  "U59",
   "U60",
   "U61",
   "U62",
@@ -464,13 +463,10 @@
   "U44:dark_energy_Omega_Lambda": "STRUCTURE",
   "U48:extra_radiation": "TENSION",
   "U48:lensing_S8_DES": "TENSION",
-  "U50:sound": "EFT-WINDOW",
   "U53:sin2w": "NOT-EFT",
   "U55:knob_down": "STRUCTURE",
   "U55:knob_up": "STRUCTURE",
   "U56:alpha_MZ": null,
-  "U58:drift": "EFT-WINDOW",
-  "U59:coupled": "EFT-WINDOW",
   "U60:moduli_axionDR": "TENSION",
   "U61:IGMF": "NOT-EFT",
   "U62:desi_dark_energy": "EFT-WINDOW",
@@ -480,5 +476,5 @@
   "U86:proton": "STRUCTURE",
   "U87:gauge_abs": "NO-SCALE"
  },
- "seconds": 189.8
+ "seconds": 187.7
 }
