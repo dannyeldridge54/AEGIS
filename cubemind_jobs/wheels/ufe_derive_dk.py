@@ -372,7 +372,7 @@ def _all_sols():
         except Exception: pass
     return sols
 
-def d_CURVE(ctx, rounds=6, band=(0.100, 0.125), procs=None, K=8):
+def d_CURVE(ctx, rounds=6, band=(0.100, 0.150), procs=None, K=8):   # CURVE D1: band to 0.150
     import ufe_engine as UE, ufe_derive as UD, e2_vacuum as EV, field as FD
     import multiprocessing as mp
     from r2sys.checkpoint import stage

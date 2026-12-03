@@ -152,13 +152,20 @@ def _u4_splines(tab):
 _U4_KEYS = []
 def _u4_safe(C, dN_eff):
     """C227 (3): the SERAPIS hex engine throws a math-domain error at some field points (N* matching with r <= 0). That is a wall, not a crash: every U4 light OUT, u4_wall = 1."""
+    INF = ('n_s', 'r', 'running', 'pull_running_ACT')
+    def _infl_wall(dN):   # C429 U4WALL: only the inflation outputs depend on C (checked at 7 C values); the rest is read at the adopted C
+        ref = u4(1.25e-6, dN)
+        if not _U4_KEYS: _U4_KEYS.extend(ref.keys())
+        out = dict(ref); out.update({k: float('nan') for k in INF if k in out}); out.update(light_n_s=L['OUT'], light_r=L['OUT'], light_running=L['OUT'])
+        return dict(out, u4_wall=1.0)
     try:
         out = u4(C, dN_eff)
         if not _U4_KEYS: _U4_KEYS.extend(out.keys())
+        ns = out.get('n_s')
+        if isinstance(ns, (int, float)) and not (0.5 <= ns <= 1.5): return _infl_wall(dN_eff)   # C429 U4WALL: unphysical n_s returned without an exception
         return dict(out, u4_wall=0.0)
     except (ValueError, ZeroDivisionError):
-        if not _U4_KEYS: _U4_KEYS.extend(u4(1.25e-6, 0.0).keys())   # C256: learn the output names at the adopted point (rings.ADOPTED C) when the first call of a process is already a wall (was: re-raise -> crash)
-        return dict({k: (L['OUT'] if k.startswith('light_') else 0.0) for k in _U4_KEYS}, u4_wall=1.0)
+        return _infl_wall(dN_eff)   # C429 U4WALL (was: every U4 light OUT)
 def _u4_branch(out, infl_ns, r_infl, infl_As):
     """C227: when the inflation branch carries its own n_s (blow-up), U4's inflation lights read it; every other U4 term is untouched."""
     if not infl_ns: return out
