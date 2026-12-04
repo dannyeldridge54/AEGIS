@@ -1,5 +1,5 @@
 {
- "spin_seconds": 0.4369816780090332,
+ "spin_seconds": 0.10292387008666992,
  "memory": {},
  "spun": 64,
  "unspun": {
@@ -48,6 +48,10 @@
   "U85 coupled-field growth: S8 and the CMB coupling bound (C430 agent S)": [
    "dd_slope_used",
    "coupled_on"
+  ],
+  "U90 test ledger: the 45 C437 datasets as lights (C438; sources BOARD/INHERITED/DECOUPLED/ESTIMATE)": [
+   "sidm_cluster",
+   "sidm_cluster_ions"
   ],
   "U77 gravitational-wave background vs NANOGrav and LVK (C314)": [
    "T_d_moduli",
