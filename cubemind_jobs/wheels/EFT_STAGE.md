@@ -1,11 +1,10 @@
 # EFT stage (C436): what is still unsolved, quantified the standard way
 
-Teeth: {'planted_Lambda': True, 'seesaw': {'ok': True, 'Lambda': 1210319999999999.8}, 'planted_order': {'ok': True, 'order': 3}}. 226 s.
+Teeth: {'planted_Lambda': True, 'seesaw': {'ok': True, 'Lambda': 1210319999999999.8}, 'planted_order': {'ok': True, 'order': 3}}. 39 s.
 
 ## A. UFE failing lights (string scale M_s = 1.51e+15 GeV)
 - EFT-WINDOW: 7
-- NO-SCALE: 4
-- NOT-EFT: 8
+- NOT-EFT: 12
 - STRUCTURE: 11
 - SUB-STRING: 1
 - TENSION: 5
@@ -19,10 +18,6 @@ Teeth: {'planted_Lambda': True, 'seesaw': {'ok': True, 'Lambda': 121031999999999
 | U58:drift | EFT-WINDOW | 1e-13 | 0.823 | 1.1e-13 | 8.8e-15 .. 1.4e-12 | |
 | U59:coupled | EFT-WINDOW | 1e-13 | 0.795 | 1.12e-13 | 8.9e-15 .. 1.4e-12 | |
 | U62:desi_dark_energy | EFT-WINDOW | 1e-13 | 0.948 | 1.03e-13 | 8.2e-15 .. 1.3e-12 | |
-| U82:vac_budget | NO-SCALE | | | | | |
-| U82:vac_point | NO-SCALE | | | | | |
-| U83:relic_pion | NO-SCALE | | | | | |
-| U87:gauge_abs | NO-SCALE | | | | | |
 | U36:O3_poles | NOT-EFT | 1e+12 | 1.72 | 7.63e+11 | 6.1e+10 .. 9.6e+12 | |
 | U39:lvs_barrier | NOT-EFT | 1e+16 | 339 | 5.44e+14 | 4.3e+13 .. 6.8e+15 | |
 | U41:leptogenesis | NOT-EFT | 1e+11 | 2.36e+06 | 6.51e+07 | 5.2e+06 .. 8.2e+08 | |
@@ -31,6 +26,10 @@ Teeth: {'planted_Lambda': True, 'seesaw': {'ok': True, 'Lambda': 121031999999999
 | U42:up_masses | NOT-EFT | 100 | 1.29 | 88 | 7 .. 1.1e+03 | |
 | U53:sin2w | NOT-EFT | 1e+16 | 2.95 | 5.82e+15 | 4.6e+14 .. 7.3e+16 | |
 | U61:IGMF | NOT-EFT | 1e-13 | 1.72 | 7.63e-14 | 6.1e-15 .. 9.6e-13 | |
+| U82:vac_budget | NOT-EFT | 1e+15 | 4.03 | 4.98e+14 | 4e+13 .. 6.3e+15 | |
+| U82:vac_point | NOT-EFT | 1e+15 | 1.72 | 7.63e+14 | 6.1e+13 .. 9.6e+15 | |
+| U83:relic_pion | NOT-EFT | 0.001 | 2.13e+10 | 6.85e-09 | 5.5e-10 .. 8.6e-08 | |
+| U87:gauge_abs | NOT-EFT | 1e+15 | 3.15 | 5.63e+14 | 4.5e+13 .. 7.1e+15 | |
 | U36:birefringence | STRUCTURE | | | | | |
 | U44:dark_energy_Omega_Lambda | STRUCTURE | | | | | |
 | U55:knob_down | STRUCTURE | | | | | |
