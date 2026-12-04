@@ -1,0 +1,10 @@
+{
+  "title": "AEGIS UFE engine: the Potter's Wheel board, node stations, fold-in and EFT stage, with a locked test record (December 2026)",
+  "upload_type": "software",
+  "creators": [{"name": "Eldridge, Danny Lee"}],
+  "description": "<p>The AEGIS UFE engine: a type IIB Large-Volume-Scenario candidate (host P(7,2,12,6,3)[30]) scored as a board of 184 lights against 184 measurements (particle physics, neutrinos, cosmology, gravity, dark matter and axions, atomic and nuclear data). Every node of the board is a filtration station (lens and perturb, fit, derive, knot check, twist ring), with a centre-out solver, a fold-in of unknown physics (constant to cubic margin laws, quadratization, a theory fold-in that must beat a generic cubic) and a last stage that quantifies what stays unsolved the standard way (EFT power counting, sigma tensions, asymptotic series).</p><p>Every test was locked before scoring (PREREG files with SHA-256 hashes); deviations are recorded before the results they touch, and post-hoc ones are disclosed. Board at release: 141 IN, 16 EDGE, 27 OUT. The prize suite runs the computable side of the seven Millennium problems plus the Beal and Collatz conjectures as engine stress tests: numerical evidence only, never a proof.</p><p>Licensed under the AEGIS Community License 1.0 (LICENSE file).</p>",
+  "keywords": ["string phenomenology", "large volume scenario", "model testing", "pre-registration", "effective field theory", "flux vacua", "open science"],
+  "version": "2026.12.04",
+  "language": "eng",
+  "notes": "Independent research. Numerical evidence is not proof. Code and records: github.com/dannyeldridge54/AEGIS, branch cloud-C58-C60."
+}

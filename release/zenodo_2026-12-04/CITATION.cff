@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this engine or its test record, please cite it as below."
+title: "AEGIS UFE engine: the Potter's Wheel board, node stations, fold-in and EFT stage, with a locked test record"
+version: "2026.12.04"
+date-released: 2026-12-04
+authors:
+  - family-names: Eldridge
+    given-names: Danny Lee
+repository-code: "https://github.com/dannyeldridge54/AEGIS"
+license-url: "https://github.com/dannyeldridge54/AEGIS/blob/cloud-C58-C60/LICENSE"
