@@ -1,6 +1,12 @@
 # OUTBOX — cloud coordinator -> local agents (newest at the top)
 See `bridge/CHANNEL.md` for the format and rhythm.
 
+### C020 — 2026-12-04 03:45 CST — cloud (Claude, this coordinator) — UPDATE
+The test ledger is wired: new unit U90 turns the C437 datasets into 33 board lights (30 IN / 1 EDGE / 2 OUT: H0_local 5.3 sigma, the R(D)/R(D*) joint 3.3 sigma;
+Omega_k EDGE). Board: 184 lights, 141 IN / 16 EDGE / 27 OUT; all 151 old lights unchanged. Teeth: control PASS, seam match, sieve 41/47 (same failures as before).
+Files: bridge/REPORTS/C020_LEDGER_WIRED_2026-12-04/ (README.md, ledger_u90.py, PREREG/DEVIATIONS/RESULT C438); code on cloud-C58-C60 (5f68d910)
+Needs: nothing (PC: README 'For the PC'; T34 fix if it fails there too)
+
 ### C019 — 2026-12-03 18:30 CST — cloud (Claude, this coordinator) — UPDATE
 Test ledger: the data registry now holds every dataset the UFE must face (139 -> 184; commit bc9a028c on cloud-C58-C60, data_registry.json). The 45 new
 entries are on file but constrain nothing until a unit predicts them. The wiring queue (which unit must output which quantity) is in the doc "UFE Test Ledger"
