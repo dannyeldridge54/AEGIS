@@ -973,5 +973,323 @@
   0.0,
   "conservative bound 2506.22285v2 (revised 2026-03), ~35x weaker - not switched",
   "2026-03"
+ ],
+ "m_Z": [
+  91.188,
+  0.002,
+  "PDG 2024 Z mass, GeV",
+  "2024-06",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "Gamma_Z": [
+  2.4955,
+  0.0023,
+  "PDG 2024 Z total width, GeV",
+  "2024-06",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "G_F": [
+  1.1663788e-05,
+  6e-12,
+  "PDG 2024 Fermi constant (MuLan), GeV^-2",
+  "2024-06",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "m_mu_MeV": [
+  105.6583755,
+  2.3e-06,
+  "CODATA 2022 muon mass, MeV",
+  "2024-05",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "m_tau_MeV": [
+  1776.93,
+  0.09,
+  "PDG 2024 tau mass, MeV",
+  "2024-06",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "m_b_MSbar": [
+  4.183,
+  0.007,
+  "PDG 2024 m_b(m_b) MSbar, GeV",
+  "2024-06",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "m_c_MSbar": [
+  1.273,
+  0.0046,
+  "PDG 2024 m_c(m_c) MSbar, GeV",
+  "2024-06",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "kappa_lambda_95": [
+  [
+   -1.2,
+   7.2
+  ],
+  null,
+  "ATLAS HH combination 2024: -1.2 < kappa_lambda < 7.2 (95% CL)",
+  "2024-06",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "Gamma_H_MeV": [
+  3.2,
+  2.0,
+  "CMS off-shell Higgs width (Nature Phys. 2022): 3.2 +2.4 -1.7 MeV (symmetrised)",
+  "2022-08",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "proton_Knu_90": [
+  5.9e+33,
+  null,
+  "Super-K p -> K+ nubar, tau/B > 5.9e33 yr (90% CL), PRD 90 (2014) 072005",
+  "2014-10",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "mu_3e_90": [
+  1e-12,
+  null,
+  "SINDRUM BR(mu -> 3e) < 1.0e-12 (90% CL), NPB 299 (1988) 1",
+  "1988-01",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "mu_e_conv_Au_90": [
+  7e-13,
+  null,
+  "SINDRUM II mu-e conversion on Au < 7e-13 (90% CL), EPJC 47 (2006) 337",
+  "2006-01",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "tau_mu_gamma_90": [
+  4.2e-08,
+  null,
+  "Belle BR(tau -> mu gamma) < 4.2e-8 (90% CL), JHEP 10 (2021) 019",
+  "2021-10",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "R_D": [
+  0.342,
+  0.026,
+  "HFLAV 2024 world average R(D)",
+  "2024-07",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "R_Dstar": [
+  0.287,
+  0.012,
+  "HFLAV 2024 world average R(D*) (corr with R(D) -0.39)",
+  "2024-07",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "R_D_SM": [
+  0.298,
+  0.004,
+  "HFLAV 2024 SM average R(D)",
+  "2024-07",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "R_Dstar_SM": [
+  0.254,
+  0.005,
+  "HFLAV 2024 SM average R(D*)",
+  "2024-07",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "R_K_central": [
+  0.949,
+  0.047,
+  "LHCb 2022 R_K central q^2 (PRL 131 (2023) 051803)",
+  "2022-12",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "Zprime_SSM_lower_GeV": [
+  5100.0,
+  null,
+  "ATLAS dilepton 139/fb: sequential Z' > 5.1 TeV (95% CL), PLB 796 (2019) 68",
+  "2019-07",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "dark_photon_eps_babar": [
+  0.001,
+  null,
+  "BaBar visible dark photon: eps < ~(0.5-1)e-3 for 0.02-10.2 GeV (PRL 113 (2014) 201801)",
+  "2014-11",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "d_mu_95": [
+  1.8e-19,
+  null,
+  "BNL E821 muon EDM < 1.8e-19 e cm (95% CL), PRD 80 (2009) 052008",
+  "2009-09",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "d_Hg_95": [
+  7.4e-30,
+  null,
+  "Hg-199 EDM < 7.4e-30 e cm (95% CL), Graner et al. PRL 116 (2016) 161601",
+  "2016-04",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "photon_mass_eV": [
+  1e-18,
+  null,
+  "PDG photon mass limit < 1e-18 eV",
+  "2024-06",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "nu_magnetic_moment_xenonnt": [
+  6.4e-12,
+  null,
+  "XENONnT solar-nu magnetic moment < 6.4e-12 mu_B (90% CL), PRL 129 (2022) 161805",
+  "2022-10",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "H0_local": [
+  73.5,
+  0.81,
+  "H0 Distance Network consensus, Casertano et al. A&A 2026 (doi 10.1051/0004-6361/202557993); ICC Barcelona news 10 Apr 2026",
+  "2026-04",
+  "C437 add; fetched 2026-12-03"
+ ],
+ "H0_CMB": [
+  68.22,
+  0.36,
+  "ACT DR6 P-ACT-LB LCDM, 2503.14452",
+  "2025-03",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "H0_CCHP": [
+  70.39,
+  1.8,
+  "CCHP TRGB/JWST, Freedman et al. 2025 (stat 1.22 + sys 1.33 in quadrature)",
+  "2025-03",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "Omega_m_DESI": [
+  0.2975,
+  0.0086,
+  "DESI DR2 BAO alone, LCDM, 2503.14738 (no DR3 as of 2026-12-03 search)",
+  "2025-03",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "hrd_DESI_Mpc": [
+  101.54,
+  0.73,
+  "DESI DR2 BAO alone, h r_d in Mpc, 2503.14738",
+  "2025-03",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "Omega_k": [
+  0.0023,
+  0.0011,
+  "DESI DR2 BAO + CMB, oLCDM, 2503.14738",
+  "2025-03",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "fNL_local": [
+  -0.9,
+  5.1,
+  "Planck 2018 IX, local f_NL",
+  "2019-05",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "age_Gyr": [
+  13.797,
+  0.023,
+  "Planck 2018 LCDM age of the universe, Gyr",
+  "2018-07",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "oldest_stars_Gyr": [
+  13.5,
+  0.3,
+  "globular-cluster ages, Valcin et al. JCAP 2021 (13.5 +0.16 -0.14 stat +-0.23 sys)",
+  "2021-12",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "m_WDM_lyA_keV": [
+  5.7,
+  null,
+  "Lyman-alpha thermal WDM mass > 5.7 keV (95% CL), Irsic et al. 2024",
+  "2024-01",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "m_FDM_lyA_eV": [
+  2e-20,
+  null,
+  "Lyman-alpha fuzzy DM mass > 2e-20 eV (95% CL), Rogers & Peiris PRL 126 (2021) 071302",
+  "2021-02",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "SIDM_sigma_over_m": [
+  0.7,
+  null,
+  "Bullet Cluster sigma/m < 0.7 cm^2/g, Randall et al. ApJ 679 (2008) 1173",
+  "2008-06",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "fermi_dwarfs_sv": [
+  2.6e-26,
+  null,
+  "Fermi-LAT+DES dwarfs: <sigma v>(bb) excludes the thermal 2.6e-26 cm^3/s below ~100 GeV (ApJ 834 (2017) 110) - approximate",
+  "2017-01",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "G_newton": [
+  6.6743e-11,
+  1.5e-15,
+  "CODATA 2022 G, m^3 kg^-1 s^-2",
+  "2024-05",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "PPN_gamma_minus_1": [
+  2.1e-05,
+  2.3e-05,
+  "Cassini Shapiro delay, Bertotti et al. Nature 425 (2003) 374",
+  "2003-09",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "Gdot_over_G_per_yr": [
+  7.1e-14,
+  7.6e-14,
+  "Lunar laser ranging, Hofmann & Mueller CQG 35 (2018) 035015",
+  "2018-01",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "graviton_mass_eV": [
+  1.27e-23,
+  null,
+  "LVK GWTC-3 graviton mass < 1.27e-23 eV (90% CL), 2112.06861",
+  "2021-12",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "axion_gag_CAST": [
+  5.8e-11,
+  null,
+  "CAST 2024 g_agamma < 5.8e-11 GeV^-1 (95% CL), 2406.16840",
+  "2024-06",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "axion_gae_TRGB": [
+  1.6e-13,
+  null,
+  "TRGB g_ae < 1.6e-13 (95% CL), Capozzi & Raffelt PRD 102 (2020) 083007",
+  "2020-10",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "nu_magnetic_moment_RGB": [
+  1.2e-12,
+  null,
+  "TRGB mu_nu < 1.2e-12 mu_B (95% CL), Capozzi & Raffelt 2020",
+  "2020-10",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
+ ],
+ "deuteron_BE_MeV": [
+  2.22456614,
+  4.1e-07,
+  "CODATA deuteron binding energy, MeV",
+  "2024-05",
+  "C437 add; value from knowledge (training to 2026-06), not re-searched"
  ]
 }
