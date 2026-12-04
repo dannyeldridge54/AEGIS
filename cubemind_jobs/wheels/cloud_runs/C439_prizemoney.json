@@ -1,0 +1,126 @@
+{
+ "teeth": {
+  "beal_3_6": true,
+  "beal_2_2": true,
+  "planted_flag": true,
+  "collatz_known": true
+ },
+ "teeth_fold": [
+  true,
+  {
+   "T_law_beats_cubic": true,
+   "T_wrong_law_rejected": true
+  }
+ ],
+ "BEAL": {
+  "bound": {
+   "A_B_max": 200,
+   "x_y_max": 7
+  },
+  "common_factor_solutions": 153,
+  "examples": [
+   [
+    2,
+    3,
+    2,
+    3,
+    2,
+    4
+   ],
+   [
+    2,
+    4,
+    2,
+    4,
+    2,
+    5
+   ],
+   [
+    2,
+    5,
+    2,
+    5,
+    4,
+    3
+   ],
+   [
+    2,
+    5,
+    2,
+    5,
+    2,
+    6
+   ],
+   [
+    2,
+    6,
+    2,
+    6,
+    2,
+    7
+   ],
+   [
+    2,
+    7,
+    2,
+    7,
+    4,
+    4
+   ],
+   [
+    2,
+    7,
+    2,
+    7,
+    2,
+    8
+   ],
+   [
+    2,
+    6,
+    4,
+    3,
+    2,
+    7
+   ]
+  ],
+  "coprime_counterexamples": [],
+  "seconds": 0.4,
+  "label": "evidence up to the bound (searched far beyond by others); not a proof - the $1M AMS prize pays for a refereed proof or counterexample"
+ },
+ "COLLATZ": {
+  "N": 10000000,
+  "all_reach_1": true,
+  "max_T": 685,
+  "argmax_n": 8400511,
+  "fold": {
+   "cubic": {
+    "k": 4,
+    "rss": 174.3686240695453,
+    "bic": 73.64720314915459
+   },
+   "a_ln_n_plus_b": {
+    "k": 2,
+    "p": [
+     10.793641640490845,
+     -6.1722352159994935
+    ],
+    "err": [
+     0.1427378236599272,
+     1.4324122227371412
+    ],
+    "rss": 493.22009269362553,
+    "rms": 3.511481498931845,
+    "bic": 107.86080113983225
+   },
+   "_best": "cubic",
+   "_preferred": []
+  },
+  "a_fit": 10.793641640490845,
+  "a_err": 0.1427378236599272,
+  "a_expected": 6.952118993564416,
+  "pass_evidence": false,
+  "seconds": 4.3,
+  "label": "evidence up to N (verified by others to ~2^71); not a proof - the JPY 120M Bakuage prize pays for settling the conjecture"
+ }
+}

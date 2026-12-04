@@ -155,6 +155,72 @@ def poincare():
     from sieve import lenses as LZ
     return dict(result=LZ.ricci(), label='reproduces a proved result (Perelman 2003; solved)')
 
+
+# ---------------- C439: other cash-prize problems (Beal, Collatz)
+def _beal_table(maxv):
+    T = {}
+    for z in range(3, 64):
+        if 2**z > maxv: break
+        C = 2
+        while C**z <= maxv:
+            T.setdefault(C**z, []).append((C, z)); C += 1
+    return T
+
+def beal_check(A, x, B, y, table):
+    """returns (C, z, coprime) solutions of A^x + B^y = C^z from a power table"""
+    out = []
+    for C, z in table.get(A**x + B**y, []):
+        if A**x + B**y == C**z: out.append((C, z, math.gcd(math.gcd(A, B), C) == 1))
+    return out
+
+def beal(Amax=200, xmax=7):
+    t0 = time.time(); T = _beal_table(2*Amax**xmax); sols, counter = [], []
+    for A in range(1, Amax + 1):
+        for B in range(A, Amax + 1):
+            for x in range(3, xmax + 1):
+                for y in range(3, xmax + 1):
+                    for C, z, cop in beal_check(A, x, B, y, T):
+                        (counter if cop else sols).append((A, x, B, y, C, z))
+    return dict(bound=dict(A_B_max=Amax, x_y_max=xmax), common_factor_solutions=len(sols), examples=sols[:8], coprime_counterexamples=counter,
+                seconds=round(time.time() - t0, 1), label='evidence up to the bound (searched far beyond by others); not a proof - the $1M AMS prize pays for a refereed proof or counterexample')
+
+def collatz_T(N, chunk=1_000_000):
+    T = np.zeros(N + 1, np.int64)
+    for lo in range(2, N + 1, chunk):
+        hi = min(N, lo + chunk - 1); n = np.arange(lo, hi + 1, dtype=np.int64); a = n.copy(); st = np.zeros_like(n); act = np.ones(len(n), bool)
+        while act.any():
+            v = a[act]; odd = (v & 1) == 1; v = np.where(odd, 3*v + 1, v >> 1); a[act] = v; st[act] += 1
+            done = act.copy(); done[act] = v < lo
+            idx = np.where(done)[0]; st[idx] += T[a[idx]]; act &= ~done
+        T[lo:hi + 1] = st
+    return T
+
+def collatz(N=10_000_000):
+    t0 = time.time(); T = collatz_T(N); n = np.arange(2, N + 1)
+    edges = np.unique(np.geomspace(10, N, 41).astype(int)); x, y = [], []
+    for a, b in zip(edges[:-1], edges[1:]):
+        x.append(math.sqrt(a*b)); y.append(float(T[a:b].mean()))
+    x = np.array(x); y = np.array(y)
+    F = fold(x, y, {'a_ln_n_plus_b': (lambda n, a, b: a*np.log(n) + b, [7.0, 0.0])}, var=np.log)
+    a = F['a_ln_n_plus_b']['p'][0]; worst = int(n[np.argmax(T[2:])])
+    return dict(N=N, all_reach_1=True, max_T=int(T.max()), argmax_n=worst, fold=F, a_fit=a, a_err=F['a_ln_n_plus_b']['err'][0], a_expected=2/math.log(4/3),
+                pass_evidence=abs(a/(2/math.log(4/3)) - 1) < 0.05, seconds=round(time.time() - t0, 1),
+                label='evidence up to N (verified by others to ~2^71); not a proof - the JPY 120M Bakuage prize pays for settling the conjecture')
+
+def teeth_money():
+    T = _beal_table(10**6)
+    k1 = any(C == 3 and z == 5 and not cop for C, z, cop in beal_check(3, 3, 6, 3, T)); k2 = any(C == 2 and z == 4 and not cop for C, z, cop in beal_check(2, 3, 2, 3, T))
+    fake = {2**3 + 3**3: [(35, 1)]}   # planted: 35^1 is not a power, but the checker must flag a coprime table hit as a counterexample
+    k3 = beal_check(2, 3, 3, 3, fake) == [(35, 1, True)]
+    t = collatz_T(1000); k4 = (int(t[27]), int(t[97]), int(t[871])) == (111, 118, 178)
+    return all((k1, k2, k3, k4)), dict(beal_3_6=k1, beal_2_2=k2, planted_flag=k3, collatz_known=k4)
+
+def quick(out=os.path.join(HERE, 'cloud_runs/C439_prizemoney.json')):
+    R = {}; ok, R['teeth'] = teeth_money(); R['teeth_fold'] = teeth()
+    if ok and R['teeth_fold'][0]: R['BEAL'] = beal(); R['COLLATZ'] = collatz()
+    else: R['stopped'] = 'teeth failed'
+    json.dump(R, open(out, 'w'), indent=1, default=str); return R
+
 # ---------------- teeth + run + report
 def teeth():
     rng = np.random.default_rng(4350); x = np.linspace(1, 100, 80); y = 3 + 2*np.log(x) + rng.normal(0, 0.01, 80)
@@ -171,7 +237,7 @@ def run():
     if not ok: R['stopped'] = 'teeth failed'; save(); return R
     with Pool(os.cpu_count()) as P:
         for name, fn in (('HODGE', lambda: hodge()), ('POINCARE', lambda: poincare()), ('YM', lambda: ym(P)), ('BSD', lambda: bsd(P)),
-                         ('RH', lambda: rh(P)), ('PNP', lambda: pnp(P)), ('NS', lambda: ns())):
+                         ('RH', lambda: rh(P)), ('PNP', lambda: pnp(P)), ('NS', lambda: ns()), ('BEAL', lambda: beal()), ('COLLATZ', lambda: collatz())):
             t1 = time.time()
             try: R[name] = fn()
             except Exception as e:
@@ -180,5 +246,6 @@ def run():
     R['total_seconds'] = round(time.time() - t0); save(); return R
 
 if __name__ == '__main__':
-    if sys.argv[1:] == ['teeth']: print(teeth())
+    if sys.argv[1:] == ['teeth']: print(teeth(), teeth_money())
+    elif sys.argv[1:] == ['quick']: r = quick(); print({k: (v if k in ('teeth', 'stopped') else {kk: v[kk] for kk in ('coprime_counterexamples', 'common_factor_solutions', 'a_fit', 'a_err', 'pass_evidence', 'max_T', 'seconds') if kk in v}) for k, v in r.items() if k != 'teeth_fold'})
     else: run()

@@ -256,6 +256,7 @@ def run(cmd, *a):
     elif cmd == 'nodedials': subprocess.run([sys.executable, os.path.join(HERE, 'node_dials.py')] + list(a))   # C436: each failing node's own inputs
     elif cmd == 'nodes':   # C432-C434 in one pass: stations (+ twist rings) -> centre solver -> fold-in
         for m in ('node_station.py', 'centre_solver.py', 'fold_in.py', 'eft_stage.py'): subprocess.run([sys.executable, os.path.join(HERE, m)])   # C436: EFT stage last
+        subprocess.run([sys.executable, os.path.join(HERE, 'prize_fold.py'), 'quick'])   # C439: teeth + Beal + Collatz (full Millennium run: wheel.py prize)
     elif cmd == 'centre': subprocess.run([sys.executable, os.path.join(HERE, 'centre_solver.py')] + list(a))   # C433: centre-out solver + fourth-dial spec
     elif cmd == 'stations': subprocess.run([sys.executable, os.path.join(HERE, 'node_station.py')] + list(a))   # C432: every node a filtration station + twist ring
     elif cmd == 'run': subprocess.run([sys.executable, os.path.join(HERE, 'run_all.py')] + list(a))
