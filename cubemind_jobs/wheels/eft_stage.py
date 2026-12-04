@@ -103,6 +103,43 @@ def prize(pf='cloud_runs/C435_prizefold.json'):
     R['RH_S'] = dict(windows=sel, label='evidence of statistics (Selberg: S(T) has mean ~0 and variance ~ ln ln T/(2 pi^2) + O(1)); not a proof of RH')
     return R
 
+
+# ---------------- C440: Beal and Collatz fold-back
+def beal_foldback(As=(25, 50, 100, 150, 200)):
+    import prize_fold as PF
+    rows = [(A, PF.beal(Amax=A)) for A in As]; x = np.array([a for a, _ in rows], float); y = np.array([r['common_factor_solutions'] for _, r in rows], float)
+    F = PF.fold(x, np.log(y), {'c_A_pow_k': (lambda A, lc, k: lc + k*np.log(A), [0.0, 1.0])}, var=np.log, deg=2 if len(x) < 6 else 3)
+    return dict(counts=dict(zip(map(int, x), map(int, y))), coprime=[len(r['coprime_counterexamples']) for _, r in rows], fold=F, k=F['c_A_pow_k']['p'][1], k_err=F['c_A_pow_k']['err'][1],
+                label='solution density (common-factor solutions only; 0 counterexamples) - evidence, not a proof')
+
+def collatz_foldback(N=10_000_000, T=None):
+    import prize_fold as PF
+    T = PF.collatz_T(N) if T is None else T; edges = np.unique(np.geomspace(10, N, 41).astype(int)); x, m, v = [], [], []
+    for a, b in zip(edges[:-1], edges[1:]):
+        seg = T[a:b].astype(float); x.append(math.sqrt(a*b)); m.append(seg.mean()); v.append(seg.var())
+    x = np.array(x); v = np.array(v); m = np.array(m)
+    Fv = PF.fold(x, v, {'c_ln_n_plus_d': (lambda n, c, d: c*np.log(n) + d, [5.0, 0.0])}, var=np.log)
+    Fm = PF.fold(x, m, {'a_ln_n_plus_b': (lambda n, a, b: a*np.log(n) + b, [10.0, 0.0])}, var=np.log)
+    a = Fm['a_ln_n_plus_b']['p'][0]
+    return dict(var_fold=Fv, var_c=Fv['c_ln_n_plus_d']['p'][0], var_c_err=Fv['c_ln_n_plus_d']['err'][0], mean_a=a, mean_a_err=Fm['a_ln_n_plus_b']['err'][0],
+                mean_a_vs_10428=a/10.428 - 1, label='stopping-time statistics up to N - evidence, not a proof')
+
+def teeth_c440():
+    import prize_fold as PF
+    direct = 0; Tb = PF._beal_table(2*25**7)
+    for A in range(1, 26):
+        for B in range(A, 26):
+            for x in range(3, 8):
+                for y in range(3, 8): direct += sum(1 for c in PF.beal_check(A, x, B, y, Tb) if not c[2])
+    t1 = PF.beal(Amax=25)['common_factor_solutions'] == direct
+    rng = np.random.default_rng(440); N = 10_000_000; n = np.arange(N + 1, dtype=float); n[0] = 1   # D1: every integer, as in the real fold-back
+    Tp = 10.4*np.log(n) + rng.standard_normal(N + 1)*np.sqrt(3*np.log(n))
+    edges = np.unique(np.geomspace(10, N, 41).astype(int)); xs, vs = [], []
+    for a, b in zip(edges[:-1], edges[1:]): xs.append(math.sqrt(a*b)); vs.append(Tp[a:b].var())
+    c = PF.fold(np.array(xs), np.array(vs), {'c': (lambda n, c, d: c*np.log(n) + d, [1.0, 0.0])}, var=np.log)['c']['p'][0]
+    t2 = abs(c/3 - 1) < 0.05
+    return t1 and t2, dict(beal_recount=t1, planted_var_c=c)
+
 # ---------------- teeth, run, report
 def teeth():
     t1 = abs(lam((100/1000.0)**2, 100.0, 6, 1.0) - 1000.0) < 1e-9
@@ -118,6 +155,8 @@ def run(out='cloud_runs/C436_eft.json'):
     if not ok: R['stopped'] = 'teeth failed'; save(); return R
     R['UFE'] = ufe(); save()
     if os.path.exists(os.path.join(HERE, 'cloud_runs/C435_prizefold.json')): R['PRIZE'] = prize(); save()
+    ok2, R['teeth_c440'] = teeth_c440(); save()
+    if ok2: R['BEAL_FOLD'] = beal_foldback(); save(); R['COLLATZ_FOLD'] = collatz_foldback(); save()
     R['seconds'] = round(time.time() - t0); save(); return R
 
 def report(fn='cloud_runs/C436_eft.json', md='EFT_STAGE.md'):
