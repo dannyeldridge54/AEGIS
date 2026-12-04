@@ -19,6 +19,8 @@ SECTORS = {
     'S15': 'everyday matter (nucleons, atoms, molecules) - not in the plan sheet before the inventory',
 }
 RULES = [
+    # C438 U90 ledger
+    ('U90:led_H0_CMB', 'S13'), ('U90:led_H0_local', 'S13'), ('U90:led_H0_CCHP', 'S13'), ('U90:led_Omega_m_DESI', 'S13'), ('U90:led_hrd_DESI', 'S13'), ('U90:led_age', 'S13'), ('U90:led_oldest_stars', 'S13'), ('U90:led_Omega_k', 'S4'), ('U90:led_fNL', 'S4'), ('U90:led_mu_3e', 'S14'), ('U90:led_mu_e_conv_Au', 'S14'), ('U90:led_tau_mu_gamma', 'S14'), ('U90:led_d_mu', 'S14'), ('U90:led_d_Hg', 'S14'), ('U90:led_R_D_joint', 'S8'), ('U90:led_R_K', 'S8'), ('U90:led_kappa_lambda', 'S10'), ('U90:led_Gamma_H', 'S10'), ('U90:led_proton_Knu', 'S14'), ('U90:led_Zprime', 'S3'), ('U90:led_dark_photon', 'S11'), ('U90:led_photon_mass', 'S3'), ('U90:led_nu_mm_xenonnt', 'S9'), ('U90:led_nu_mm_RGB', 'S9'), ('U90:led_PPN_gamma', 'S13'), ('U90:led_Gdot', 'S13'), ('U90:led_graviton_mass', 'S13'), ('U90:led_fermi_dwarfs', 'S11'), ('U90:led_SIDM', 'S11'), ('U90:led_WDM', 'S11'), ('U90:led_FDM', 'S11'), ('U90:led_axion_CAST', 'S11'), ('U90:led_axion_gae', 'S11'), 
     ('U4:alpha_s', 'S3'), ('U4:dNeff', 'S5'), ('U4:alpha_drift', 'S13'), ('U4:sum_mnu', 'S9'), ('U4:theta12', 'S9'), ('U4:delta_CP', 'S9'), ('U4:m_bb', 'S9'),
     ('U4:Yp', 'S6'), ('U4:DH', 'S6'), ('U4:', 'S4'),
     ('U30:', 'S0'), ('U31:dark_mixing', 'S11'), ('U31:thread_visible', 'S12'), ('U31:', 'S0'), ('U27:', 'S0'), ('U16:', 'S0'), ('U25:', 'S0'), ('U26:', 'S0'), ('U6:', 'S0'),
